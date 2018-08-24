@@ -34,7 +34,7 @@
     * leanpkg tracking specified branches
     * leanpkg installing `olean` files
 
-*  Partial formalisations of significant modern results
+* Partial formalisations of significant modern results
   * Formal abstracts is slow to get started
   * Should we do some of this?
   * Should it be in mathlib, even with `sorry`?
