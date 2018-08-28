@@ -43,7 +43,7 @@ This is a rough list (from the Orsay meeting) of mathematics that we'd like to s
 # Algebraic topology
 * connectedness
 * fundamental groups (higher homotopy groups?)
-* singular/cellular/... homology
+* singular/cellular/... homology ([Johan](https://github.com/leanprover/mathlib/pull/144))
 * Brouwer fixed point theorem
 * Eilenberg-Steenrod axioms
 * suspensions, mapping spaces, loop spaces
