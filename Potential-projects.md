@@ -10,8 +10,9 @@ This is a rough list (from the Orsay meeting) of mathematics that we'd like to s
 
 # Linear algebra
 * finite dimensional vector spaces ([UROP](https://github.com/ImperialCollegeLondon/xena-UROP-2018/tree/master/src/finite_dimensional_vector_spaces))
-* matrices
-  * determinant and trace
+* matrices (work done by Ellen Arlt [here](https://github.com/ImperialCollegeLondon/xena-UROP-2018/blob/master/src/xenalib/Ellen_Arlt_matrix_rings.lean
+  * links to linear maps (work done by Blair Shi and Keji Neri [here](https://github.com/ImperialCollegeLondon/xena-UROP-2018/blob/master/src/finite_dimensional_vector_spaces/linear_map.lean))
+  * determinant and trace (work done by Keji Neri somewhere...)
   * Gaussian elimination
 * tensor and exterior algebra
 * classification of quadratic forms by signature
