@@ -15,7 +15,7 @@ This is a rough list (from the Orsay meeting) of mathematics that we'd like to s
   * Gaussian elimination
 * tensor and exterior algebra
 * classification of quadratic forms by signature
-* [Ellenberg-Giĳswĳt](https://arxiv.org/abs/1605.09223) ([Johannes](https://github.com/johoelzl))
+* [Ellenberg-Gĳswĳt](https://arxiv.org/abs/1605.09223) ([Johannes](https://github.com/johoelzl))
 
 # Galois theory
 * field homomorphisms are injective
