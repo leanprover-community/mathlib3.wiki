@@ -1,11 +1,12 @@
 This is a rough list (from the Orsay meeting) of mathematics that we'd like to see in Lean, and that should be not-too-hard from where we are now.
 
 # Analysis
-* trigonometric functions
+* trigonometric functions, `π`
 * integrals on measure spaces
 * Bochner integrals
 * Fréchet derivatives
 * Stone-Weierstrauss
+* smooth manifolds
 
 # Linear algebra
 * finite dimensional vector spaces
