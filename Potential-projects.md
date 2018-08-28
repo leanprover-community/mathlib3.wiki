@@ -9,7 +9,7 @@ This is a rough list (from the Orsay meeting) of mathematics that we'd like to s
 * smooth manifolds
 
 # Linear algebra
-* finite dimensional vector spaces
+* finite dimensional vector spaces ([UROP](https://github.com/ImperialCollegeLondon/xena-UROP-2018/tree/master/src/finite_dimensional_vector_spaces))
 * matrices
   * determinant and trace
   * Gaussian elimination
@@ -41,11 +41,11 @@ This is a rough list (from the Orsay meeting) of mathematics that we'd like to s
 * adjunctions
 
 # Algebraic topology
-* connectedness
-* fundamental groups (higher homotopy groups?)
+* connectedness ([UROP](https://github.com/ImperialCollegeLondon/xena-UROP-2018/tree/master/src/Topology/Material))
+* fundamental groups (higher homotopy groups?) ([UROP](https://github.com/ImperialCollegeLondon/xena-UROP-2018/blob/master/src/Topology/Material/fundamental_group.lean))
 * singular/cellular/... homology ([Johan](https://github.com/leanprover/mathlib/pull/144))
 * Brouwer fixed point theorem
-* Eilenberg-Steenrod axioms
+* Eilenberg–Steenrod axioms
 * suspensions, mapping spaces, loop spaces
 * `O(n)` is homotopy equivalent to `GL(n)`
 
