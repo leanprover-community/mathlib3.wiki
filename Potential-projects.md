@@ -32,7 +32,8 @@ This is a rough list (from the Orsay meeting) of mathematics that we'd like to s
 * PIDs
 * Smith normal form (do Gaussian elimination first!) and the structure theorem for modules over a PID
 * Noetherian rings
-  * modules over Noetherian rings
+  * Noetherian modules over Noetherian rings
+  * Hilbert basis theorem
 
 # Category theory
 * limits/colimits ([Scott](https://github.com/semorrison))
