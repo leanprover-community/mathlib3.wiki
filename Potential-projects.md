@@ -15,7 +15,7 @@ This is a rough list (from the Orsay meeting) of mathematics that we'd like to s
   * Gaussian elimination
 * tensor and exterior algebra
 * classification of quadratic forms by signature
-* Ellenberg-Gÿswÿt
+* [Ellenberg-Gÿswÿt](https://arxiv.org/abs/1605.09223) ([Johannes](https://github.com/johoelzl))
 
 # Galois theory
 * field homomorphisms are injective
@@ -23,6 +23,9 @@ This is a rough list (from the Orsay meeting) of mathematics that we'd like to s
 * finite fields
   * e.g. as splitting fields for `x^(p^k) - x`
 * finite extensions
+
+# Number theory
+* Quadratic reciprocity ([Chris](https://github.com/dorhinj))
 
 # Commutative algebra
 * PIDs
