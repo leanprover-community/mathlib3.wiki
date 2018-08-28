@@ -34,7 +34,7 @@ This is a rough list (from the Orsay meeting) of mathematics that we'd like to s
   * modules over Noetherian rings
 
 # Category theory
-* limits/colimits
+* limits/colimits ([Scott](https://github.com/semorrison))
 * sheaves
 * enriched categories
 * 'concrete' categories
