@@ -21,7 +21,7 @@ This is a rough list (from the Orsay meeting) of mathematics that we'd like to s
 
 # Galois theory
 * field homomorphisms are injective
-* splitting fields
+* splitting fields ([community](https://github.com/leanprover-community/mathlib/tree/splitting_fields))
 * finite fields
   * e.g. as splitting fields for `x^(p^k) - x`
 * finite extensions
@@ -33,7 +33,7 @@ This is a rough list (from the Orsay meeting) of mathematics that we'd like to s
 * PIDs
 * Smith normal form (do Gaussian elimination first!) and the structure theorem for modules over a PID
 * Noetherian rings
-  * Noetherian modules over Noetherian rings
+  * Noetherian modules over Noetherian rings ([community](https://github.com/leanprover-community/mathlib/tree/noetherian))
   * Hilbert basis theorem
 
 # Category theory
