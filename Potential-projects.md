@@ -1,7 +1,7 @@
 This is a rough list (from the Orsay meeting) of mathematics that we'd like to see in Lean, and that should be not-too-hard from where we are now.
 
 # Analysis
-* trigonometric functions, `π`
+* trigonometric functions, `π` ([see also](https://github.com/leanprover/mathlib/pull/41))
 * integrals on measure spaces
 * Bochner integrals
 * Fréchet derivatives
