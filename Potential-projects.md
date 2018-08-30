@@ -30,7 +30,7 @@ This is a rough list (from the Orsay meeting) of mathematics that we'd like to s
 * Quadratic reciprocity ([Chris](https://github.com/dorhinj))
 
 # Commutative algebra
-* PIDs
+* PIDs (definition is in mathlib, by Chris)
 * Smith normal form (do Gaussian elimination first!) and the structure theorem for modules over a PID
 * Noetherian rings
   * Noetherian modules over Noetherian rings ([community](https://github.com/leanprover-community/mathlib/tree/noetherian))
