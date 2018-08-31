@@ -44,7 +44,7 @@ This is a rough list (from the Orsay meeting) of mathematics that we'd like to s
 * adjunctions
 
 # Algebraic topology
-* connectedness ([UROP](https://github.com/ImperialCollegeLondon/xena-UROP-2018/tree/master/src/Topology/Material))
+* connectedness ([UROP](https://github.com/ImperialCollegeLondon/xena-UROP-2018/tree/master/src/Topology/Material) -- see connected_spaces, path_connectedness and local_connectedness files)
 * fundamental groups (higher homotopy groups?) ([UROP](https://github.com/ImperialCollegeLondon/xena-UROP-2018/blob/master/src/Topology/Material/fundamental_group.lean), [Reid](https://github.com/rwbarton/lean-homotopy-theory))
 * singular/cellular/... homology ([Johan](https://github.com/leanprover/mathlib/pull/144))
 * Brouwer fixed point theorem
