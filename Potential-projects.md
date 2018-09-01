@@ -15,7 +15,7 @@ This is a rough list (from the Orsay meeting) of mathematics that we'd like to s
   * determinant and trace (work done by Keji Neri somewhere...)
   * Cayley--Hamilton
   * Gaussian elimination
-* tensor and exterior algebra
+* tensor and exterior algebra (note [Kenny Lau's work on tensor products](https://github.com/kckennylau/Lean/blob/master/constructive_tensor_product.lean))
 * classification of quadratic forms by signature
 * [Ellenberg-Gĳswĳt](https://arxiv.org/abs/1605.09223) ([Johannes](https://github.com/johoelzl))
 
