@@ -1,4 +1,4 @@
-This is a rough list (from the Orsay meeting) of mathematics that we'd like to see in Lean, and that should be not-too-hard from where we are now.
+This is a rough list (initially inspired by the Orsay meeting) of mathematics that we'd like to see in Lean, and that should be not-too-hard from where we are now.
 
 # Analysis
 * trigonometric functions, `π` ([see also](https://github.com/leanprover/mathlib/pull/41))
@@ -59,3 +59,4 @@ This is a rough list (from the Orsay meeting) of mathematics that we'd like to s
 * some Lie theory?
 * simplicial sets are a model category
 * Bott periodicity
+* https://mathoverflow.net/questions/311071/which-mathematical-definitions-should-be-formalised-in-lean
