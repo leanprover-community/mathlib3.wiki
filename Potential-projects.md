@@ -27,7 +27,9 @@ This is a rough list (from the Orsay meeting) of mathematics that we'd like to s
 * finite extensions
 
 # Number theory
-* Quadratic reciprocity ([Chris](https://github.com/dorhinj))
+* Quadratic reciprocity ([Chris](https://github.com/dorhinj)) (this has been PR'ed!)
+* Number fields (waiting for module refactoring)
+* Adeles (see [former issue](https://github.com/leanprover/mathlib/issues/40))
 
 # Commutative algebra
 * PIDs (definition is in mathlib, by Chris)
