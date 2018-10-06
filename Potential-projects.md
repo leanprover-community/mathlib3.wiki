@@ -36,7 +36,8 @@ This is a rough list (initially inspired by the Orsay meeting) of mathematics th
 * Smith normal form (do Gaussian elimination first!) and the structure theorem for modules over a PID
 * Noetherian rings
   * Noetherian modules over Noetherian rings ([community](https://github.com/leanprover-community/mathlib/tree/noetherian))
-  * Hilbert basis theorem
+  * Hilbert basis theorem ([Kevin](https://github.com/leanprover-community/mathlib/tree/kmb_hilbert2/data); waiting for module refactoring)
+* Perfectoid spaces (needs Noetherian rings plus Patrick/Johannes's work on completions and plenty more).
 
 # Category theory
 * limits/colimits ([Scott](https://github.com/semorrison))
