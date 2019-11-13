@@ -7,7 +7,7 @@ Maybe a good workflow is something like: idea -> this list -> coding -> write do
 * ~~integrals on measure spaces~~
 * ~~Bochner integrals~~
 * ~~Fréchet derivatives~~
-* Stone-Weierstrauss
+* Stone-Weierstrass
 * ~~smooth manifolds~~
 
 # Linear algebra
