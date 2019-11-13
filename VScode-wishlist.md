@@ -1,4 +1,4 @@
-* Turn current goal into `lemma`
+* ~~Turn current goal into `lemma`~~ Done by `extract_goal`.
 * Help with naming conventions
 * Help with formatting
 * Translate between tactic and term-mode proofs
