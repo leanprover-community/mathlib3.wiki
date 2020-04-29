@@ -24,4 +24,6 @@ def my_nat : n := 5
 #check my_nat
 ```
 
-If you want to quote normal text on Zulip, you can use ` ```text `
+If you want to quote normal text on Zulip, you can use ` ```text `.
+
+To post a snippet of code inline, enclose it in single backticks: `` `my code here` ``. If your code contains backticks itself, enclose it in more backticks than it contains: ``` `` my`code`contains`backticks `` ```.
