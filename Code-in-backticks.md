@@ -23,3 +23,5 @@ This produces the pretty code block:
 def my_nat : n := 5
 #check my_nat
 ```
+
+If you want to quote normal text on Zulip, you can use ` ```text `
