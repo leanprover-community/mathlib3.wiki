@@ -1,4 +1,4 @@
-[This zulip chat](https://leanprover.zulipchat.com/) is where the Lean research community hangs out. There are lots of people there willing to answer basic questions from newcomers, and indeed are interested in figuring out the best answers to such questions. This page is an attempt to compile a community answer to one very frequent and important question: "I just finished <introductory material X>, what should I do next?" (where X is often the natural numbers game.)
+[This zulip chat](https://leanprover.zulipchat.com/) is where the Lean research community hangs out. There are lots of people there willing to answer basic questions from newcomers, and indeed are interested in figuring out the best answers to such questions. This page is an attempt to compile a community answer to one very frequent and important question: "I just finished introductory material X, what should I do next?" (where X is often the natural numbers game.)
 
 ## This article is too long, just give me a list of links
 * [The zulip chat](https://leanprover.zulipchat.com/)
