@@ -1,19 +1,13 @@
 [This zulip chat](https://leanprover.zulipchat.com/) is where the Lean research community hangs out. There are lots of people there willing to answer basic questions from newcomers, and indeed are interested in figuring out the best answers to such questions. This page is an attempt to compile a community answer to one very frequent and important question: "I just finished <introductory material X>, what should I do next?" (where X is often the natural numbers game.)
 
 ## This article is too long, just give me a list of links
-[The zulip chat](https://leanprover.zulipchat.com/)
-
-[Play the natural number game](https://wwwf.imperial.ac.uk/~buzzard/xena/natural_number_game/)
-
-[Install Lean](https://github.com/leanprover-community/mathlib/blob/master/docs/install/)
-
-[Theorem Proving in Lean textbook](https://leanprover.github.io/theorem_proving_in_lean/introduction.html)
-
-[Mathematics in Lean textbook](https://leanprover-community.github.io/mathematics_in_lean/)
-
-Hitchhiker's guide to logical verification [(pdf link)](https://github.com/blanchette/logical_verification_2020/raw/master/hitchhikers_guide.pdf)
-
-[Codewars](https://www.codewars.com/kata/search/lean?q=&)
+* [The zulip chat](https://leanprover.zulipchat.com/)
+* [Play the natural number game](https://wwwf.imperial.ac.uk/~buzzard/xena/natural_number_game/)
+* [Install Lean](https://github.com/leanprover-community/mathlib/blob/master/docs/install/)
+* [Theorem Proving in Lean textbook](https://leanprover.github.io/theorem_proving_in_lean/introduction.html)
+* [Mathematics in Lean textbook](https://leanprover-community.github.io/mathematics_in_lean/)
+* Hitchhiker's guide to logical verification [(pdf link)](https://github.com/blanchette/logical_verification_2020/raw/master/hitchhikers_guide.pdf)
+* [Codewars](https://www.codewars.com/kata/search/lean?q=&)
 
 ## [Natural number game](https://wwwf.imperial.ac.uk/~buzzard/xena/natural_number_game/)
 This game/textbook/tutorial gets you from 0 to "writing nontrivial lean code" in just a few minutes, without any fussy software installation. After a few hours you'll have proved many of the basic properties of the natural numbers as an ordered ring, and maybe learned something about how subtle mathematical induction can be. 
