@@ -2,11 +2,17 @@
 
 ## This article is too long, just give me a list of links
 [The zulip chat](https://leanprover.zulipchat.com/)
+
 [Play the natural number game](https://wwwf.imperial.ac.uk/~buzzard/xena/natural_number_game/)
+
 [Install Lean](https://github.com/leanprover-community/mathlib/blob/master/docs/install/)
+
 [Theorem Proving in Lean textbook](https://leanprover.github.io/theorem_proving_in_lean/introduction.html)
+
 [Mathematics in Lean textbook](https://leanprover-community.github.io/mathematics_in_lean/)
-Hitchiker's guide to logical verification [(pdf link)](https://github.com/blanchette/logical_verification_2020/raw/master/hitchhikers_guide.pdf)
+
+Hitchhiker's guide to logical verification [(pdf link)](https://github.com/blanchette/logical_verification_2020/raw/master/hitchhikers_guide.pdf)
+
 [Codewars](https://www.codewars.com/kata/search/lean?q=&)
 
 ## [Natural number game](https://wwwf.imperial.ac.uk/~buzzard/xena/natural_number_game/)
@@ -32,7 +38,7 @@ Using the latest version of Lean+mathlib means having access to more power and u
 
 [Mathematics in Lean](https://leanprover-community.github.io/mathematics_in_lean/)
 
-Hitchiker's guide to logical verification [(pdf link)](https://github.com/blanchette/logical_verification_2020/raw/master/hitchhikers_guide.pdf)
+Hitchhiker's guide to logical verification [(pdf link)](https://github.com/blanchette/logical_verification_2020/raw/master/hitchhikers_guide.pdf)
 
 ## [Codewars](https://www.codewars.com/kata/search/lean?q=&)
 Codewars is a website for programming exercises. It has the quirk that exercises are called "kata" (and users are sometimes referred to as "codewarriors"). Codewars has over 50 Lean kata. Each kata requires you to write some Lean code to prove some specific theorem. (In principle you could also have Lean kata that are about writing tactics, but none exist as of May 8, 2020.) After you submit working code, you get to compare your solutions with other people's. It's a great way to find tricks that you didn't know you were missing.
