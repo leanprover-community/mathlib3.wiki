@@ -7,7 +7,7 @@ Please make sure that your code snippet has:
 - correct imports; and
 - all the relevant definitions / theorems.
 
-(If your example comes from e.g. natural number game, then adding a link to the webpage works fine in lieu of finding the correct imports.)
+(If your example comes from e.g. the natural number game, then adding a link to the webpage works fine in lieu of finding the correct imports.)
 
 In particular, you should *test* this by making a new Lean file, pasting your code snippet into it, and seeing if you get the expected behavior. This is exactly what people who try to help you will do!
 
