@@ -43,7 +43,7 @@ Maybe a good workflow is something like: idea -> this list -> coding -> write do
 
 # Category theory
 * ~~limits/colimits ([Scott](https://github.com/semorrison))~~
-* sheaves
+* sheaves (being [actively worked on by Bhavik](https://github.com/b-mehta/topos))
 * enriched categories
 * ~~'concrete' categories~~
 * ~~adjunctions~~
