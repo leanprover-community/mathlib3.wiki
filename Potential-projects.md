@@ -15,7 +15,7 @@ Maybe a good workflow is something like: idea -> this list -> coding -> write do
 * ~~matrices (work done by Ellen Arlt [here](https://github.com/ImperialCollegeLondon/xena-UROP-2018/blob/master/src/xenalib/Ellen_Arlt_matrix_rings.lean))~~
   * links to linear maps (work done by Blair Shi and Keji Neri [here](https://github.com/ImperialCollegeLondon/xena-UROP-2018/blob/master/src/finite_dimensional_vector_spaces/linear_map.lean))
   * ~~determinant and trace (work done by Keji Neri [here](https://github.com/ImperialCollegeLondon/xena-UROP-2018/blob/master/src/xenalib/Keji_further_matrix_things.lean))~~
-  * Cayley--Hamilton
+  * ~~Cayley--Hamilton~~
   * Gaussian elimination
 * tensor and exterior algebra (note [Kenny Lau's work on tensor products](https://github.com/kckennylau/Lean/blob/master/constructive_tensor_product.lean))
 * classification of quadratic forms by signature
