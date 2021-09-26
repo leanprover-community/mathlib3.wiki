@@ -11,7 +11,6 @@ including the case of finite abelian groups
 
 ## Group theory
 
-* [Maschke theorem](https://en.wikipedia.org/wiki/Maschke%27s_theorem)
 * [orthogonality of irreducible characters](https://en.wikipedia.org/wiki/Schur_orthogonality_relations)
 
 
