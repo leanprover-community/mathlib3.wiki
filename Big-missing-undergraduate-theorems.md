@@ -7,7 +7,7 @@ including the case of finite abelian groups
 
 ## Bilinear algebra
 
-* [diagonalization of normal endomorphisms](https://en.wikipedia.org/wiki/Normal_matrix)
+* [diagonalization of normal endomorphisms](https://en.wikipedia.org/wiki/Normal_matrix) This is coming, self-adjoint maps are done in #9995
 
 ## Group theory
 
@@ -17,11 +17,11 @@ including the case of finite abelian groups
 ## Real analysis
 
 * Various forms of [Taylor's theorem](https://en.wikipedia.org/wiki/Taylor%27s_theorem)
-* [Cauchy-Lipschitz Theorem](https://en.wikipedia.org/wiki/Picard%E2%80%93Lindel%C3%B6f_theorem)
+* [Cauchy-Lipschitz Theorem](https://en.wikipedia.org/wiki/Picard%E2%80%93Lindel%C3%B6f_theorem) this is coming in #9791
 
 ## Complex analysis
 
-* [Cauchy formula](https://en.wikipedia.org/wiki/Cauchy%27s_integral_formula)
+* [Cauchy formula](https://en.wikipedia.org/wiki/Cauchy%27s_integral_formula) Yury is working on it
 * [Analyticity of holomorphic functions](https://en.wikipedia.org/wiki/Analyticity_of_holomorphic_functions)
 * [residue theorem](https://en.wikipedia.org/wiki/Residue_theorem)
 * [zeros and poles of a meromorphic function are isolated](https://en.wikipedia.org/wiki/Zeros_and_poles)
