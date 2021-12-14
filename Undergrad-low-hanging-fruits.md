@@ -1,5 +1,7 @@
 The purpose of this page is to list items from the [Missing undergraduate mathematics in mathlib](https://leanprover-community.github.io/undergrad_todo.html) that are expected to be rather easy to get. The structure of this file follows the undergrad list structure.
 
+There is also another page listing [trivial targets](https://github.com/leanprover-community/mathlib/wiki/Undergrad-TODO-trivial-targets), and a page for [big missing theorems](https://github.com/leanprover-community/mathlib/wiki/Big-missing-undergraduate-theorems).
+
 ## Linear algebra
 
 ### Matrices
