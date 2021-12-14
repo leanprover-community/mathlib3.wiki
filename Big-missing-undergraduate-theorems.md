@@ -1,3 +1,7 @@
+The purpose of this page is to list items from the [Missing undergraduate mathematics in mathlib](https://leanprover-community.github.io/undergrad_todo.html) that milestone results. The structure of this file follows the undergrad list structure.
+
+There is also another page listing [trivial targets](https://github.com/leanprover-community/mathlib/wiki/Undergrad-TODO-trivial-targets), and a page for [low hanging fruits](https://github.com/leanprover-community/mathlib/wiki/Undergrad-low-hanging-fruits).
+
 ## Linear algebra
 
 * [Classification of finite type modules over principal ideal domains](https://en.wikipedia.org/wiki/Structure_theorem_for_finitely_generated_modules_over_a_principal_ideal_domain),
