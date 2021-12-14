@@ -1,6 +1,6 @@
-# Undergrad TODO trivial targets
-
 The purpose of this page is to list items from the [Missing undergraduate mathematics in mathlib](https://leanprover-community.github.io/undergrad_todo.html) that are expected to be very easy to get. Some of them are definitely there, but missing from the [data file](https://github.com/leanprover-community/mathlib/blob/master/docs/undergrad.yaml) so it's only a matter of taking time to figure out the best declaration to use. Some may or may not be there. Others are presumably obtainable within at most one hour of work. The structure of this file follows the undergrad list structure.
+
+There is also another page listing [low hanging](https://github.com/leanprover-community/mathlib/wiki/Undergrad-low-hanging-fruits) (but not trivial) fruits, and a page for [big missing theorems](https://github.com/leanprover-community/mathlib/wiki/Big-missing-undergraduate-theorems).
 
 ## Linear algebra
 
