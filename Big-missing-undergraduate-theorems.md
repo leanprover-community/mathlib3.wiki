@@ -17,7 +17,6 @@ including the case of finite abelian groups
 ## Real analysis
 
 * Various forms of [Taylor's theorem](https://en.wikipedia.org/wiki/Taylor%27s_theorem)
-* [Cauchy-Lipschitz Theorem](https://en.wikipedia.org/wiki/Picard%E2%80%93Lindel%C3%B6f_theorem) this is coming in #9791
 
 ## Complex analysis
 
