@@ -41,7 +41,7 @@ We need to hook things in `analysis.special_functions.exponential` to finite dim
 * endomorphism exponential
 * [matrix exponential](https://en.wikipedia.org/wiki/Matrix_exponential)
 
-### Missing classical automorphism groups
+### Classical automorphism groups
 
 We need both the matrix and endomorphism versions of these eventually, but note that only the matrix version is currently a "trivial target", the endomorphism version needs to wait for WIP on defining the adjoint.
 
@@ -63,12 +63,6 @@ We need both the matrix and endomorphism versions of these eventually, but note 
 
 * rank of a bilinear form
 
-
-### Endomorphisms
-
-* [normal endomorphism](https://en.wikipedia.org/wiki/Normal_operator)
-* [simultaneous diagonalization of two real quadratic forms, with one positive-definite](https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_spectral#Formalisation_alg%C3%A9brique) This should very easily follow from what we already have.
-
 ### Low dimensions
 
 * [cross product](https://en.wikipedia.org/wiki/Cross_product)
@@ -86,17 +80,12 @@ We need both the matrix and endomorphism versions of these eventually, but note 
 
 ## Single Variable Real Analysis
 
-### Differentiability
-
-* [piecewise $C^k$ functions](https://en.wikipedia.org/wiki/Piecewise#Continuity_and_differentiability_of_piecewise_functions)
-
 ### Taylor-like theorems
 
 * [Taylor's theorem with little-o remainder](https://en.wikipedia.org/wiki/Taylor%27s_theorem#Taylor's_theorem_in_one_real_variable)
 * [Taylor's theorem with integral form for remainder](https://en.wikipedia.org/wiki/Taylor%27s_theorem#Explicit_formulas_for_the_remainder)
 * [Taylor's theorem with Lagrange form for remainder](https://en.wikipedia.org/wiki/Taylor%27s_theorem#Explicit_formulas_for_the_remainder)
 * [Taylor series expansions](https://en.wikipedia.org/wiki/Taylor_series)
-
 
 ### Integration
 
