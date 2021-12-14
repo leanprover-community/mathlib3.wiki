@@ -1,5 +1,3 @@
-# Undergrad TODO low-hanging fruits
-
 The purpose of this page is to list items from the [Missing undergraduate mathematics in mathlib](https://leanprover-community.github.io/undergrad_todo.html) that are expected to be rather easy to get. The structure of this file follows the undergrad list structure.
 
 ## Linear algebra
