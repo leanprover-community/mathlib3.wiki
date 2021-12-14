@@ -13,11 +13,6 @@ including the case of finite abelian groups
 
 * [orthogonality of irreducible characters](https://en.wikipedia.org/wiki/Schur_orthogonality_relations)
 
-
-## Real analysis
-
-* Various forms of [Taylor's theorem](https://en.wikipedia.org/wiki/Taylor%27s_theorem)
-
 ## Complex analysis
 
 * [Cauchy formula](https://en.wikipedia.org/wiki/Cauchy%27s_integral_formula) Yury is working on it
