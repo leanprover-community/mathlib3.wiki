@@ -15,7 +15,7 @@ There is also another page listing [low hanging](https://github.com/leanprover-c
 
 ### Multilinearity
 
-* [special linear group](https://en.wikipedia.org/wiki/Special_linear_group) We need both the matrix and endomorphism versions
+* [special linear group](https://en.wikipedia.org/wiki/Special_linear_group) We have the matrix version but need the endomorphism versions
 
 ### Matrices
 
@@ -41,9 +41,9 @@ We need to hook things in `analysis.special_functions.exponential` to finite dim
 * endomorphism exponential
 * [matrix exponential](https://en.wikipedia.org/wiki/Matrix_exponential)
 
-### Classical automorphism groups
+### Missing classical automorphism groups
 
-We need both the matrix and endomorphism versions
+We need both the matrix and endomorphism versions of these eventually, but note that only the matrix version is currently a "trivial target", the endomorphism version needs to wait for WIP on defining the adjoint.
 
 * [special orthogonal group](https://en.wikipedia.org/wiki/Orthogonal_group#SO(n))
 * [special unitary group](https://en.wikipedia.org/wiki/Special_unitary_group)
@@ -65,13 +65,6 @@ We need both the matrix and endomorphism versions
 
 
 ### Endomorphisms
-
-The classical groups are already mentioned above in matrix form. In each case it would be nice to have a group isomorphism from endomorphisms groups to matrix groups given an appropriate basis.
-
-* orthogonal group
-* unitary group
-* special orthogonal group
-* special unitary group
 
 * [normal endomorphism](https://en.wikipedia.org/wiki/Normal_operator)
 * [simultaneous diagonalization of two real quadratic forms, with one positive-definite](https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_spectral#Formalisation_alg%C3%A9brique) This should very easily follow from what we already have.
