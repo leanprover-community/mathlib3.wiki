@@ -19,8 +19,8 @@ including the case of finite abelian groups
 
 ## Complex analysis
 
-* [Cauchy formula](https://en.wikipedia.org/wiki/Cauchy%27s_integral_formula) Yury is working on it
-* [Analyticity of holomorphic functions](https://en.wikipedia.org/wiki/Analyticity_of_holomorphic_functions)
+* [Cauchy formula](https://en.wikipedia.org/wiki/Cauchy%27s_integral_formula) part of #10000
+* [Analyticity of holomorphic functions](https://en.wikipedia.org/wiki/Analyticity_of_holomorphic_functions) part of #10000
 * [residue theorem](https://en.wikipedia.org/wiki/Residue_theorem)
 * [zeros and poles of a meromorphic function are isolated](https://en.wikipedia.org/wiki/Zeros_and_poles)
 
