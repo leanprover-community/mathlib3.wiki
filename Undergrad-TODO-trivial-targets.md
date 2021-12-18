@@ -19,7 +19,7 @@ There is also another page listing [low hanging](https://github.com/leanprover-c
 
 ### Matrices
 
-* [rank of a matrix](https://en.wikipedia.org/wiki/Rank_(linear_algebra))
+* [rank of a matrix](https://en.wikipedia.org/wiki/Rank_(linear_algebra)) -- PR: #10826
 
 ### Endomorphism polynomials
 
