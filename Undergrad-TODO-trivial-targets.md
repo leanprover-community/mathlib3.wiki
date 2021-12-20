@@ -54,7 +54,7 @@ We need both the matrix and endomorphism versions of these eventually, but note 
 
 ### Divisibility in integral domains
 
-* [#10810](https://github.com/leanprover-community/mathlib/pull/10810): [Bézout's identity](https://en.wikipedia.org/wiki/B%C3%A9zout%27s_identity) We want this in a PID, we already have it in ℤ.
+* ~~[#10810](https://github.com/leanprover-community/mathlib/pull/10810): [Bézout's identity](https://en.wikipedia.org/wiki/B%C3%A9zout%27s_identity) We want this in a PID, we already have it in ℤ.~~
 
 
 ## Bilinear and Quadratic Forms Over a Vector Space
