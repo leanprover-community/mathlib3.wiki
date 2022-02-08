@@ -10,7 +10,7 @@ There is also another page listing [low hanging](https://github.com/leanprover-c
 
 ### Finite-dimensional vector spaces
 
-* [rank of a set of vectors](https://encyclopediaofmath.org/wiki/Rank)
+* ~~[rank of a set of vectors](https://encyclopediaofmath.org/wiki/Rank)~~
 * [rank of a system of linear equations](https://www.math.tamu.edu/~fnarc/psfiles/rank2005.pdf)
 
 ### Multilinearity
