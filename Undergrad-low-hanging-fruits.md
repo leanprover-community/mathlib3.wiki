@@ -39,7 +39,6 @@ Note that we already have declaration whose docstring-pretend to be Sylvester's 
 * [Sylvester's law of inertia](https://en.wikipedia.org/wiki/Sylvester%27s_law_of_inertia)
 * [real classification](https://en.wikipedia.org/wiki/Sylvester%27s_law_of_inertia)
 * complex classification
-* [Gram-Schmidt orthogonalisation](https://en.wikipedia.org/wiki/Gram%E2%80%93Schmidt_process)
 
 
 ### Endomorphisms
