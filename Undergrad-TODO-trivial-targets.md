@@ -39,7 +39,7 @@ The first three items below are only definitions. We should have a look at how t
 We need to hook things in `analysis.special_functions.exponential` to finite dimensions and matrices
 
 * endomorphism exponential
-* [matrix exponential](https://en.wikipedia.org/wiki/Matrix_exponential)
+* ~~[matrix exponential](https://en.wikipedia.org/wiki/Matrix_exponential)~~ PR #13520
 
 ### Classical automorphism groups
 
