@@ -23,7 +23,7 @@ There is also another page listing [low hanging](https://github.com/leanprover-c
 
 ### Endomorphism polynomials
 
-* [annihilating polynomials](https://en.wikipedia.org/wiki/Minimal_polynomial_(linear_algebra)#Formal_definition) This is a very easy target, adding one declaration.
+* [annihilating polynomials](https://en.wikipedia.org/wiki/Minimal_polynomial_(linear_algebra)#Formal_definition) This is a very easy target, adding one declaration. This is in progress at https://github.com/leanprover-community/mathlib/pull/12140.
 
 ### Structure theory of endomorphisms
 
