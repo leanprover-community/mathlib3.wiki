@@ -67,7 +67,7 @@ We need both the matrix and endomorphism versions of these eventually, but note 
 
 * [cross product](https://en.wikipedia.org/wiki/Cross_product)
 * [triple product](https://en.wikipedia.org/wiki/Triple_product)
-* classification of elements of $\mathrm{O}(2, \R)$
+* classification of elements of O(2, ℝ)
 
 ## Affine and Euclidean Geometry
 
