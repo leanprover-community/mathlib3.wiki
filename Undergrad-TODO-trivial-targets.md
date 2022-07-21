@@ -65,8 +65,8 @@ We need both the matrix and endomorphism versions of these eventually, but note 
 
 ### Low dimensions
 
-* [cross product](https://en.wikipedia.org/wiki/Cross_product)
-* [triple product](https://en.wikipedia.org/wiki/Triple_product)
+* ~~[cross product](https://en.wikipedia.org/wiki/Cross_product)~~
+* ~~[triple product](https://en.wikipedia.org/wiki/Triple_product)~~
 * classification of elements of O(2, ℝ)
 
 ## Affine and Euclidean Geometry
