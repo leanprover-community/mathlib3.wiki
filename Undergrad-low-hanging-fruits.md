@@ -43,7 +43,6 @@ Note that we already have declaration whose docstring-pretend to be Sylvester's 
 
 ### Endomorphisms
 
-* [diagonalization of normal endomorphisms](https://en.wikipedia.org/wiki/Spectral_theorem#Normal_matrices)
 * [simultaneous diagonalization of two real quadratic forms, with one positive-definite](https://fr.wikipedia.org/wiki/Th%C3%A9or%C3%A8me_spectral#Formalisation_alg%C3%A9brique)
 * [polar decompositions in GL(n, ℝ)](https://en.wikipedia.org/wiki/Polar_decomposition)   
 * [polar decompositions in GL(n, ℂ)](https://en.wikipedia.org/wiki/Polar_decomposition)   
