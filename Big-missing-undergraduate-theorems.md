@@ -25,7 +25,7 @@ including the case of finite abelian groups.  We have existence, not yet uniquen
 
 ## Integration and Fourier theory
 
-* The change of variables formula in higher dimensions is done, but we need specialization to polar and spherical coordinates
+* The change of variables formula in higher dimensions is done, but we need specialization to ~~polar and~~ spherical coordinates
 * [Dirichlet theorem](https://en.wikipedia.org/wiki/Dirichlet_conditions) and [Fejer theorem](https://en.wikipedia.org/wiki/Fej%C3%A9r%27s_theorem) for Fourier series
 * [Fourier inversion theorem](https://en.wikipedia.org/wiki/Fourier_inversion_theorem), [Plancherel’s theorem](https://en.wikipedia.org/wiki/Plancherel_theorem)
 
