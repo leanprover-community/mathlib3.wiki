@@ -15,7 +15,7 @@ including the case of finite abelian groups.  We have existence, not yet uniquen
 
 ## Group theory
 
-* [orthogonality of irreducible characters](https://en.wikipedia.org/wiki/Schur_orthogonality_relations)
+* [orthogonality of irreducible characters](https://en.wikipedia.org/wiki/Schur_orthogonality_relations) see https://leanprover.zulipchat.com/#narrow/stream/116395-maths/topic/Subrepresentations for the state of representation theory
 
 ## Complex analysis
 
