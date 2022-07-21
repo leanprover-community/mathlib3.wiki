@@ -5,13 +5,13 @@ There is also another page listing [trivial targets](https://github.com/leanprov
 ## Linear algebra
 
 * [Classification of finite type modules over principal ideal domains](https://en.wikipedia.org/wiki/Structure_theorem_for_finitely_generated_modules_over_a_principal_ideal_domain),
-including the case of finite abelian groups
+including the case of finite abelian groups.  We have existence, not yet uniqueness.
 * [Frobenius normal form](https://en.wikipedia.org/wiki/Frobenius_normal_form) (using the above point),
 [Jordan normal form](https://en.wikipedia.org/wiki/Jordan_normal_form)
 
 ## Bilinear algebra
 
-* [diagonalization of normal endomorphisms](https://en.wikipedia.org/wiki/Normal_matrix) This is coming, self-adjoint maps are done in #9995
+* [diagonalization of normal endomorphisms](https://en.wikipedia.org/wiki/Normal_matrix) Done in the semilinear paper, needs to be PR'd.
 
 ## Group theory
 
