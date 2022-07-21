@@ -21,7 +21,7 @@ There is also another page listing [trivial targets](https://github.com/leanprov
 
 ### Polynomial rings
 
-* [relationship between the coefficients and the roots of a split polynomial](https://en.wikipedia.org/wiki/Vieta%27s_formulas)
+* [relationship between the coefficients and the roots of a split polynomial](https://en.wikipedia.org/wiki/Vieta%27s_formulas) see [#14908](https://github.com/leanprover-community/mathlib/pull/14908), [#15008](https://github.com/leanprover-community/mathlib/pull/15008)
 * [Newton's identities](https://en.wikipedia.org/wiki/Newton%27s_identities)
 
 ### Field Theory
