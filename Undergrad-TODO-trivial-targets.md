@@ -94,7 +94,7 @@ We need both the matrix and endomorphism versions of these eventually, but note 
 
 ### Sequences and series of functions
 
-* [pointwise convergence](https://en.wikipedia.org/wiki/Pointwise_convergence)
+* ~~[pointwise convergence](https://en.wikipedia.org/wiki/Pointwise_convergence)~~
 * [normal convergence](https://en.wikipedia.org/wiki/Normal_convergence) it would be nice to include continuuity and differentiability of the limit
 * [differentiability of the limit](https://en.wikipedia.org/wiki/Uniform_convergence#To_differentiability)
 
