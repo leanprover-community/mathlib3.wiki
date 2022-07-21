@@ -50,7 +50,7 @@ Note that we already have declaration whose docstring-pretend to be Sylvester's 
                                                               
 ### Low dimensions
 
-* classification of elements of $\mathrm{O}(3, \R)$
+* classification of elements of O(3, ℝ)
 
 
 ## Single Variable Real Analysis
