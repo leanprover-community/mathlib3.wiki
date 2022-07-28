@@ -84,7 +84,7 @@ We need both the matrix and endomorphism versions of these eventually, but note 
 
 * [Taylor's theorem with little-o remainder](https://en.wikipedia.org/wiki/Taylor%27s_theorem#Taylor's_theorem_in_one_real_variable)
 * [Taylor's theorem with integral form for remainder](https://en.wikipedia.org/wiki/Taylor%27s_theorem#Explicit_formulas_for_the_remainder)
-* [Taylor's theorem with Lagrange form for remainder](https://en.wikipedia.org/wiki/Taylor%27s_theorem#Explicit_formulas_for_the_remainder)
+* ~~[Taylor's theorem with Lagrange form for remainder](https://en.wikipedia.org/wiki/Taylor%27s_theorem#Explicit_formulas_for_the_remainder)~~ #15087
 * [Taylor series expansions](https://en.wikipedia.org/wiki/Taylor_series)
 
 ### Integration
