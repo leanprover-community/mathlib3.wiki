@@ -101,7 +101,7 @@ We need both the matrix and endomorphism versions of these eventually, but note 
 
 ## Topology
 
-### Normed vector spaces on $\R$ and $\C$
+### Normed vector spaces on $\mathbb{R}$ and $\mathbb{C}$
 
 * equivalent norms: the content is already there, but we may need to add a recognizable declaration
 
