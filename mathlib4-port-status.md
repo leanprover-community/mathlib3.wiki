@@ -1,5 +1,6 @@
-# This document tracks the status of porting mathlib3 to mathlib4.
-# Valid values are 'Yes' (for fairly-completely-ported files) and 'No' (for everything else).
+### This document tracks the status of porting mathlib3 to mathlib4.
+### Valid values are 'Yes' (for fairly-completely-ported files) and 'No' (for everything else).
+### It is a YAML file, which doesn't format properly as markdown. Click edit!
 
 algebra.abs: 'No'
 algebra.add_torsor: 'No'
