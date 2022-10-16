@@ -1,8 +1,8 @@
 ### This document tracks the status of porting mathlib3 to mathlib4.
-### Valid values are 'Yes' (for fairly-completely-ported files) and 'No' (for everything else).
+### Valid values are 'Yes' (for completely files) and 'No' (for everything else).
 ### It is a YAML file, which doesn't format properly as markdown. Click edit!
 
-### This file can be regenerated (i.e. add lines for files newly added to mathlib
+### This file can be regenerated (i.e. add lines for files newly added to mathlib)
 ### by running `scripts/port_status.py` and copying the contents of `port_status.yaml` here.
 
 algebra.abs: 'No'
