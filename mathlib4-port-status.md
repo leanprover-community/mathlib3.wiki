@@ -2,7 +2,7 @@
 ### It is a YAML file, which doesn't format properly as markdown. Click edit!
 ### Valid values must start with 'Yes' (for completely files), or 'No' (for everything else).
 ### For completely ported files, we would like the information 'Yes mathlib4#XXX YYYYYY', recording the mathlib4 PR, and mathlib commit sha.
-### For other files, explanations such as 'No: blocked by ring tactic' or 'No: PR'd as mathlib4#XXX' are helpful.
+### For other files, explanations such as 'No: blocked by ring tactic' or 'No: PRd as mathlib4#XXX' are helpful.
 
 ### This file can be regenerated (i.e. add lines for files newly added to mathlib)
 ### by running `scripts/port_status.py` and copying the contents of `port_status.yaml` here.
