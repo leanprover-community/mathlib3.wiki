@@ -5,7 +5,7 @@
 ### This file can be regenerated (i.e. add lines for files newly added to mathlib)
 ### by running `scripts/port_status.py` and copying the contents of `port_status.yaml` here.
 
-algebra.abs: 'WIP'
+algebra.abs: 'PRed as #477'
 algebra.add_torsor: 'No'
 algebra.algebra.basic: 'No'
 algebra.algebra.bilinear: 'No'
