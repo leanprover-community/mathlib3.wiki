@@ -1,6 +1,8 @@
 ### This document tracks the status of porting mathlib3 to mathlib4.
 ### It is a YAML file, which doesn't format properly as markdown. Click edit!
-### Valid values are 'Yes' (for completely files), 'No' (for everything not touched) or a comment such as `WIP by ...`.
+### Valid values must start with 'Yes' (for completely files), or 'No' (for everything else).
+### For completely ported files, we would like the information 'Yes mathlib4#XXX YYYYYY', recording the mathlib4 PR, and mathlib commit sha.
+### For other files, explanations such as 'No: blocked by ring tactic' or 'No: PR'd as mathlib4#XXX' are helpful.
 
 ### This file can be regenerated (i.e. add lines for files newly added to mathlib)
 ### by running `scripts/port_status.py` and copying the contents of `port_status.yaml` here.
@@ -164,7 +166,7 @@ algebra.group.units: 'No'
 algebra.group.with_one: 'No'
 algebra.group_power.basic: 'No'
 algebra.group_power.default: 'No'
-algebra.group_power.identities: 'Blocked by current status of ring tactic: https://leanprover.zulipchat.com/#narrow/stream/287929-mathlib4/topic/status.20of.20.60ring.60/near/303965507'
+algebra.group_power.identities: 'No: Blocked by current status of ring tactic: https://leanprover.zulipchat.com/#narrow/stream/287929-mathlib4/topic/status.20of.20.60ring.60/near/303965507'
 algebra.group_power.lemmas: 'No'
 algebra.group_power.order: 'No'
 algebra.group_power.ring: 'No'
@@ -1137,7 +1139,7 @@ data.dlist.basic: 'No'
 data.dlist.instances: 'No'
 data.erased: 'No'
 data.fin.basic: 'No'
-data.fin.fin2: 'PR, #478'
+data.fin.fin2: 'No: PR'd as #478'
 data.fin.interval: 'No'
 data.fin.succ_pred: 'No'
 data.fin.tuple.basic: 'No'
@@ -1424,7 +1426,7 @@ data.polynomial.reverse: 'No'
 data.polynomial.ring_division: 'No'
 data.polynomial.taylor: 'No'
 data.polynomial.unit_trinomial: 'No'
-data.prod.basic: 'WIP'
+data.prod.basic: 'No: WIP'
 data.prod.lex: 'No'
 data.prod.pprod: 'No'
 data.prod.tprod: 'No'
