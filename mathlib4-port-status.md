@@ -1,6 +1,6 @@
 ### This document tracks the status of porting mathlib3 to mathlib4.
 ### It is a YAML file, which doesn't format properly as markdown. Click edit!
-### Valid values are 'Yes' (for completely files), 'No' (for everything no touched) or a comment such as `WIP by ...`.
+### Valid values are 'Yes' (for completely files), 'No' (for everything not touched) or a comment such as `WIP by ...`.
 
 ### This file can be regenerated (i.e. add lines for files newly added to mathlib)
 ### by running `scripts/port_status.py` and copying the contents of `port_status.yaml` here.
@@ -164,7 +164,7 @@ algebra.group.units: 'No'
 algebra.group.with_one: 'No'
 algebra.group_power.basic: 'No'
 algebra.group_power.default: 'No'
-algebra.group_power.identities: 'Blocked by current status of ring tactic'
+algebra.group_power.identities: 'Blocked by current status of ring tactic: https://leanprover.zulipchat.com/#narrow/stream/287929-mathlib4/topic/status.20of.20.60ring.60/near/303965507'
 algebra.group_power.lemmas: 'No'
 algebra.group_power.order: 'No'
 algebra.group_power.ring: 'No'
