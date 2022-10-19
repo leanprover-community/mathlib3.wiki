@@ -1,5 +1,4 @@
 ### This document tracks the status of porting mathlib3 to mathlib4.
-### It is a YAML file, which doesn't format properly as markdown. Click edit!
 ### Valid values must start with 'Yes' (for completely ported files), or 'No' (for everything else).
 ### For completely ported files, we would like the information 'Yes mathlib4#XXX YYYYYY', recording the mathlib4 PR, and mathlib commit sha.
 ### For other files, explanations such as 'No: blocked by ring tactic' or 'No: PRd as mathlib4#XXX' are helpful.
