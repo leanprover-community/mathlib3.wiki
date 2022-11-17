@@ -5,7 +5,7 @@
 # Here 'XXX' is the *merged* mathlib4 PR, and YYYYYY is the mathlib commit sha for which someone has *verified* that the port was complete.
 # For other files, explanations such as 'No: blocked by ring tactic' or 'No: PRd as mathlib4#XXX' are helpful.
 
-# This file can be regenerated (i.e. add lines for files newly added to mathlib)
+# This file can be regenerated (i.e. have lines added for files newly added to mathlib)
 # by running `scripts/port_status.py` and copying the contents of `port_status.yaml` here.
 
 # You can see the current list of port-able files 
