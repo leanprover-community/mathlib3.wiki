@@ -1397,7 +1397,7 @@ data.pi.algebra: 'No: PRed as mathlib4#564 against mathlib3 SHA 17a9f8f7a4ef32ee
 data.pi.interval: 'No'
 data.pi.lex: 'No'
 data.pnat.basic: 'No'
-data.pnat.defs: 'No: WIP PR mathlib4#604'
+data.pnat.defs: 'Yes mathlib4#604 70fd9563a21e7b963887c9360bd29b2393e6225a'
 data.pnat.factors: 'No'
 data.pnat.find: 'No'
 data.pnat.interval: 'No'
