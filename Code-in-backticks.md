@@ -28,4 +28,4 @@ If you want to quote normal text on Zulip, you can use ` ```text ` or ` ```quote
 
 To post a snippet of code inline, enclose it in single backticks: `` `my code here` ``. If your code contains backticks itself, enclose it in more backticks than it contains: ``` `` my`code`contains`backticks `` ```.
 
-Note that if you have already posted code without backticks, you can edit your message to add them.
+**If you have already posted code without backticks, please edit your message to add them instead of posting again.**
