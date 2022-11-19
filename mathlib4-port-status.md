@@ -204,7 +204,7 @@ algebra.group_with_zero.semiconj: 'No'
 algebra.group_with_zero.units: 'No'
 algebra.group_with_zero.units.basic: 'No'
 algebra.group_with_zero.units.lemmas: 'No'
-algebra.hierarchy_design: 'No'
+algebra.hierarchy_design: No PRd as mathlib4#656
 algebra.hom.aut: 'No'
 algebra.hom.centroid: 'No'
 algebra.hom.commute: 'No'
@@ -1505,7 +1505,7 @@ data.num.prime: 'No'
 data.opposite: WIP by joelriou fd47bdf09e90f553519c712378e651975fe8c829
 data.option.basic: Yes mathlib4#493 16672f9c9dd00c9cf18615f9698d82820baaa663
 data.option.defs: Yes mathlib4#504 c4658a649d216f57e99621708b09dcb3dcccbd23
-data.option.n_ary: No PR'd as mathlib4#656
+data.option.n_ary: No PRd as mathlib4#656
 data.ordmap.ordnode: 'No'
 data.ordmap.ordset: 'No'
 data.part: 'No'
