@@ -1241,7 +1241,7 @@ data.int.sqrt: 'No'
 data.int.succ_pred: 'No'
 data.json: 'No'
 data.lazy_list: 'No'
-data.lazy_list.basic: 'No' -- mathlib4#653
+data.lazy_list.basic: 'No: PRed as mathlib4#653'
 data.list.alist: 'No'
 data.list.basic: 'No'
 data.list.big_operators: 'No'
