@@ -1241,7 +1241,7 @@ data.int.sqrt: 'No'
 data.int.succ_pred: 'No'
 data.json: 'No'
 data.lazy_list: 'No'
-data.lazy_list.basic: 'No'
+data.lazy_list.basic: 'No' -- claimed by Siddhartha Gadgil
 data.list.alist: 'No'
 data.list.basic: 'No'
 data.list.big_operators: 'No'
