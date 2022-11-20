@@ -1,9 +1,13 @@
 ```
 # This document tracks the status of porting mathlib3 to mathlib4.
-# Valid values must start with 'Yes' (for completely ported files), or 'No' (for everything else).
-# For completely ported files, we would like the information 'Yes mathlib4#XXX YYYYYY'.
+# Valid values are yaml-style dictionaries
+# For completely ported files, we would like the information
+# your.file.here:
+#  mathlib3_has: YYYYYY
+#  mathlib4_pr: XXX
+#  ported: true
 # Here 'XXX' is the *merged* mathlib4 PR, and YYYYYY is the mathlib commit sha for which someone has *verified* that the port was complete.
-# For other files, explanations such as 'No: blocked by ring tactic' or 'No: PRd as mathlib4#XXX' are helpful.
+# For other files, comments such as 'blocked by ring tactic' or leaving `mathlib4_pr` set but `ported: false` or unset, is helpful.
 
 # This file can be regenerated (i.e. add lines for files newly added to mathlib)
 # by running `scripts/port_status.py` and copying the contents of `port_status.yaml` to this page.
@@ -16,2812 +20,3007 @@
 ```
 
 ```
-algebra.abs: Yes mathlib4#477 c4658a649d216f57e99621708b09dcb3dcccbd23
-algebra.add_torsor: 'No'
-algebra.algebra.basic: 'No'
-algebra.algebra.bilinear: 'No'
-algebra.algebra.operations: 'No'
-algebra.algebra.restrict_scalars: 'No'
-algebra.algebra.spectrum: 'No'
-algebra.algebra.subalgebra.basic: 'No'
-algebra.algebra.subalgebra.pointwise: 'No'
-algebra.algebra.subalgebra.tower: 'No'
-algebra.algebra.tower: 'No'
-algebra.algebra.unitization: 'No'
-algebra.algebraic_card: 'No'
-algebra.associated: 'No'
-algebra.big_operators.associated: 'No'
-algebra.big_operators.basic: 'No'
-algebra.big_operators.default: 'No'
-algebra.big_operators.fin: 'No'
-algebra.big_operators.finprod: 'No'
-algebra.big_operators.finsupp: 'No'
-algebra.big_operators.intervals: 'No'
-algebra.big_operators.multiset: 'No'
-algebra.big_operators.nat_antidiagonal: 'No'
-algebra.big_operators.norm_num: 'No'
-algebra.big_operators.option: 'No'
-algebra.big_operators.order: 'No'
-algebra.big_operators.part_enat: 'No'
-algebra.big_operators.pi: 'No'
-algebra.big_operators.ring: 'No'
-algebra.bounds: 'No'
-algebra.category.Algebra.basic: 'No'
-algebra.category.Algebra.limits: 'No'
-algebra.category.BoolRing: 'No'
-algebra.category.Group.Z_Module_equivalence: 'No'
-algebra.category.Group.abelian: 'No'
-algebra.category.Group.adjunctions: 'No'
-algebra.category.Group.basic: 'No'
-algebra.category.Group.biproducts: 'No'
-algebra.category.Group.colimits: 'No'
-algebra.category.Group.default: 'No'
-algebra.category.Group.epi_mono: 'No'
-algebra.category.Group.equivalence_Group_AddGroup: 'No'
-algebra.category.Group.filtered_colimits: 'No'
-algebra.category.Group.images: 'No'
-algebra.category.Group.injective: 'No'
-algebra.category.Group.limits: 'No'
-algebra.category.Group.preadditive: 'No'
-algebra.category.Group.subobject: 'No'
-algebra.category.Group.zero: 'No'
-algebra.category.GroupWithZero: 'No'
-algebra.category.Module.abelian: 'No'
-algebra.category.Module.adjunctions: 'No'
-algebra.category.Module.algebra: 'No'
-algebra.category.Module.basic: 'No'
-algebra.category.Module.biproducts: 'No'
-algebra.category.Module.change_of_rings: 'No'
-algebra.category.Module.colimits: 'No'
-algebra.category.Module.epi_mono: 'No'
-algebra.category.Module.filtered_colimits: 'No'
-algebra.category.Module.images: 'No'
-algebra.category.Module.kernels: 'No'
-algebra.category.Module.limits: 'No'
-algebra.category.Module.monoidal: 'No'
-algebra.category.Module.products: 'No'
-algebra.category.Module.projective: 'No'
-algebra.category.Module.simple: 'No'
-algebra.category.Module.subobject: 'No'
-algebra.category.Module.tannaka: 'No'
-algebra.category.Mon.adjunctions: 'No'
-algebra.category.Mon.basic: 'No'
-algebra.category.Mon.colimits: 'No'
-algebra.category.Mon.default: 'No'
-algebra.category.Mon.filtered_colimits: 'No'
-algebra.category.Mon.limits: 'No'
-algebra.category.Ring.adjunctions: 'No'
-algebra.category.Ring.basic: 'No'
-algebra.category.Ring.colimits: 'No'
-algebra.category.Ring.constructions: 'No'
-algebra.category.Ring.default: 'No'
-algebra.category.Ring.filtered_colimits: 'No'
-algebra.category.Ring.instances: 'No'
-algebra.category.Ring.limits: 'No'
-algebra.category.Semigroup.basic: 'No'
-algebra.category.fgModule.basic: 'No'
-algebra.category.fgModule.limits: 'No'
-algebra.char_p.algebra: 'No'
-algebra.char_p.basic: 'No'
-algebra.char_p.char_and_card: 'No'
-algebra.char_p.default: 'No'
-algebra.char_p.exp_char: 'No'
-algebra.char_p.invertible: 'No'
-algebra.char_p.local_ring: 'No'
-algebra.char_p.mixed_char_zero: 'No'
-algebra.char_p.pi: 'No'
-algebra.char_p.quotient: 'No'
-algebra.char_p.subring: 'No'
-algebra.char_p.two: 'No'
-algebra.char_zero: 'No'
-algebra.char_zero.defs: 'Yes mathlib#661 39af7d3bf61a98e928812dbc3e16f4ea8b795ca3'
-algebra.char_zero.quotient: 'No'
-algebra.continued_fractions.basic: 'No'
-algebra.continued_fractions.computation.approximation_corollaries: 'No'
-algebra.continued_fractions.computation.approximations: 'No'
-algebra.continued_fractions.computation.basic: 'No'
-algebra.continued_fractions.computation.correctness_terminating: 'No'
-algebra.continued_fractions.computation.default: 'No'
-algebra.continued_fractions.computation.terminates_iff_rat: 'No'
-algebra.continued_fractions.computation.translations: 'No'
-algebra.continued_fractions.continuants_recurrence: 'No'
-algebra.continued_fractions.convergents_equiv: 'No'
-algebra.continued_fractions.default: 'No'
-algebra.continued_fractions.terminated_stable: 'No'
-algebra.continued_fractions.translations: 'No'
-algebra.covariant_and_contravariant: Yes mathlib4#467 c4658a649d216f57e99621708b09dcb3dcccbd23
-algebra.cubic_discriminant: 'No'
-algebra.default: 'No'
-algebra.direct_limit: 'No'
-algebra.direct_sum.algebra: 'No'
-algebra.direct_sum.basic: 'No'
-algebra.direct_sum.decomposition: 'No'
-algebra.direct_sum.finsupp: 'No'
-algebra.direct_sum.internal: 'No'
-algebra.direct_sum.module: 'No'
-algebra.direct_sum.ring: 'No'
-algebra.divisibility: 'No'
-algebra.divisibility.basic: 'No'
-algebra.divisibility.units: 'No'
-algebra.dual_number: 'No'
-algebra.euclidean_domain: 'No'
-algebra.euclidean_domain.basic: 'No'
-algebra.euclidean_domain.defs: 'No'
-algebra.euclidean_domain.instances: 'No'
-algebra.field.basic: 'No'
-algebra.field.defs: 'No'
-algebra.field.opposite: 'No'
-algebra.field.power: 'No'
-algebra.free: 'No'
-algebra.free_algebra: 'No'
-algebra.free_monoid.basic: 'No'
-algebra.free_monoid.count: 'No'
-algebra.free_non_unital_non_assoc_algebra: 'No'
-algebra.gcd_monoid.basic: 'No'
-algebra.gcd_monoid.div: 'No'
-algebra.gcd_monoid.finset: 'No'
-algebra.gcd_monoid.integrally_closed: 'No'
-algebra.gcd_monoid.multiset: 'No'
-algebra.gcd_monoid.nat: 'No'
-algebra.geom_sum: 'No'
-algebra.graded_monoid: 'No'
-algebra.group.basic: Yes mathlib4#457 e36abd0e2fd9bf352cd0ffacc04ef7abedec5578
-algebra.group.commutator: Yes mathlib4#582 c4658a649d216f57e99621708b09dcb3dcccbd23
-algebra.group.commute: 'No'
-algebra.group.conj: 'No'
-algebra.group.default: 'No'
-algebra.group.defs: Yes mathlib4#457 e36abd0e2fd9bf352cd0ffacc04ef7abedec5578
-algebra.group.ext: 'No'
-algebra.group.inj_surj: 'No'
-algebra.group.opposite: 'No'
-algebra.group.order_synonym: No WIP mathlib4#651
-algebra.group.pi: 'No'
-algebra.group.prod: 'No'
-algebra.group.semiconj: 'No'
-algebra.group.to_additive: 'No'
-algebra.group.type_tags: 'No'
-algebra.group.ulift: 'No'
-algebra.group.unique_prods: 'No'
-algebra.group.units: 'No: PRd as mathlib4#549 7cca171008afb30576d2d4c51173700a780c23d0'
-algebra.group.with_one: 'No'
-algebra.group_power.basic: 'No'
-algebra.group_power.default: 'No'
-algebra.group_power.identities: Yes mathlib4#531 c4658a649d216f57e99621708b09dcb3dcccbd23
-algebra.group_power.lemmas: 'No'
-algebra.group_power.order: 'No'
-algebra.group_power.ring: 'No'
-algebra.group_ring_action: 'No'
-algebra.group_with_zero.basic: 'No'
-algebra.group_with_zero.commute: 'No'
-algebra.group_with_zero.default: 'No'
-algebra.group_with_zero.defs: 'Yes mathlib4#563 39af7d3bf61a98e928812dbc3e16f4ea8b795ca3'
-algebra.group_with_zero.divisibility: 'No'
-algebra.group_with_zero.inj_surj: 'No'
-algebra.group_with_zero.power: 'No'
-algebra.group_with_zero.semiconj: 'No'
-algebra.group_with_zero.units: 'No'
-algebra.group_with_zero.units.basic: 'No'
-algebra.group_with_zero.units.lemmas: 'No'
-algebra.hierarchy_design: Yes mathlib4#656 d8ac338019a0b33162d0e09cd823cae696a718f8
-algebra.hom.aut: 'No'
-algebra.hom.centroid: 'No'
-algebra.hom.commute: 'No'
-algebra.hom.embedding: 'No'
-algebra.hom.equiv: 'No'
-algebra.hom.equiv.basic: 'No'
-algebra.hom.equiv.type_tags: 'No'
-algebra.hom.equiv.units.basic: 'No'
-algebra.hom.equiv.units.group_with_zero: 'No'
-algebra.hom.freiman: 'No'
-algebra.hom.group: 'No: WIP @winstonyin mathlib4#659'
-algebra.hom.group_action: 'No'
-algebra.hom.group_instances: 'No'
-algebra.hom.iterate: 'No'
-algebra.hom.non_unital_alg: 'No'
-algebra.hom.ring: 'No'
-algebra.hom.units: 'No'
-algebra.homology.Module: 'No'
-algebra.homology.additive: 'No'
-algebra.homology.augment: 'No'
-algebra.homology.complex_shape: Yes mathlib4#635 c4658a649d216f57e99621708b09dcb3dcccbd23
-algebra.homology.differential_object: 'No'
-algebra.homology.exact: 'No'
-algebra.homology.flip: 'No'
-algebra.homology.functor: 'No'
-algebra.homology.homological_complex: 'No'
-algebra.homology.homology: 'No'
-algebra.homology.homotopy: 'No'
-algebra.homology.homotopy_category: 'No'
-algebra.homology.image_to_kernel: 'No'
-algebra.homology.quasi_iso: 'No'
-algebra.homology.short_exact.abelian: 'No'
-algebra.homology.short_exact.preadditive: 'No'
-algebra.homology.single: 'No'
-algebra.indicator_function: 'No'
-algebra.invertible: 'No'
-algebra.is_prime_pow: 'No'
-algebra.jordan.basic: 'No'
-algebra.lie.abelian: 'No'
-algebra.lie.base_change: 'No'
-algebra.lie.basic: 'No'
-algebra.lie.cartan_matrix: 'No'
-algebra.lie.cartan_subalgebra: 'No'
-algebra.lie.centralizer: 'No'
-algebra.lie.character: 'No'
-algebra.lie.classical: 'No'
-algebra.lie.direct_sum: 'No'
-algebra.lie.engel: 'No'
-algebra.lie.free: 'No'
-algebra.lie.ideal_operations: 'No'
-algebra.lie.matrix: 'No'
-algebra.lie.nilpotent: 'No'
-algebra.lie.non_unital_non_assoc_algebra: 'No'
-algebra.lie.of_associative: 'No'
-algebra.lie.quotient: 'No'
-algebra.lie.semisimple: 'No'
-algebra.lie.skew_adjoint: 'No'
-algebra.lie.solvable: 'No'
-algebra.lie.subalgebra: 'No'
-algebra.lie.submodule: 'No'
-algebra.lie.tensor_product: 'No'
-algebra.lie.universal_enveloping: 'No'
-algebra.lie.weights: 'No'
-algebra.linear_recurrence: 'No'
-algebra.module.algebra: 'No'
-algebra.module.basic: 'No'
-algebra.module.bimodule: 'No'
-algebra.module.dedekind_domain: 'No'
-algebra.module.default: 'No'
-algebra.module.equiv: 'No'
-algebra.module.hom: 'No'
-algebra.module.injective: 'No'
-algebra.module.linear_map: 'No'
-algebra.module.localized_module: 'No'
-algebra.module.opposites: 'No'
-algebra.module.pi: 'No'
-algebra.module.pid: 'No'
-algebra.module.pointwise_pi: 'No'
-algebra.module.prod: 'No'
-algebra.module.projective: 'No'
-algebra.module.submodule.basic: 'No'
-algebra.module.submodule.bilinear: 'No'
-algebra.module.submodule.lattice: 'No'
-algebra.module.submodule.pointwise: 'No'
-algebra.module.torsion: 'No'
-algebra.module.ulift: 'No'
-algebra.monoid_algebra.basic: 'No'
-algebra.monoid_algebra.degree: 'No'
-algebra.monoid_algebra.grading: 'No'
-algebra.monoid_algebra.no_zero_divisors: 'No'
-algebra.monoid_algebra.support: 'No'
-algebra.monoid_algebra.to_direct_sum: 'No'
-algebra.ne_zero: Yes mathlib4#557 ad7038e538b2112a0c88b985b925e64b3b022947
-algebra.opposites: No PRd as mathlib4#644 fd47bdf09e90f553519c712378e651975fe8c829
-algebra.order.absolute_value: 'No'
-algebra.order.algebra: 'No'
-algebra.order.archimedean: 'No'
-algebra.order.complete_field: 'No'
-algebra.order.euclidean_absolute_value: 'No'
-algebra.order.field: 'No'
-algebra.order.field.basic: 'No'
-algebra.order.field.canonical.basic: 'No'
-algebra.order.field.canonical.defs: 'No'
-algebra.order.field.defs: 'No'
-algebra.order.field.inj_surj: 'No'
-algebra.order.field.pi: 'No'
-algebra.order.field.power: 'No'
-algebra.order.field_defs: 'No'
-algebra.order.floor: 'No: Blocked by tactic.abel and tactic.linarith'
-algebra.order.group.abs: 'No'
-algebra.order.group.basic: 'No'
-algebra.order.group.bounds: 'No'
-algebra.order.group.defs: 'No'
-algebra.order.group.densely_ordered: 'No'
-algebra.order.group.inj_surj: 'No'
-algebra.order.group.instances: 'No'
-algebra.order.group.min_max: 'No'
-algebra.order.group.prod: 'No'
-algebra.order.group.type_tags: 'No'
-algebra.order.group.units: 'No'
-algebra.order.group.with_top: 'No'
-algebra.order.hom.basic: Yes mathlib4#627 17ef379e997badd73e5eabb4d38f11919ab3c4b3
-algebra.order.hom.monoid: 'No'
-algebra.order.hom.ring: 'No'
-algebra.order.invertible: 'No'
-algebra.order.lattice_group: 'No'
-algebra.order.module: 'No'
-algebra.order.monoid.basic: 'No'
-algebra.order.monoid.cancel: 'No'
-algebra.order.monoid.cancel.basic: 'No'
-algebra.order.monoid.cancel.defs: 'No'
-algebra.order.monoid.canonical: 'No'
-algebra.order.monoid.canonical.defs: 'No'
-algebra.order.monoid.defs: 'No'
-algebra.order.monoid.lemmas: 'Yes mathlib4#608 7cca171008afb30576d2d4c51173700a780c23d0'
-algebra.order.monoid.min_max: 'No'
-algebra.order.monoid.order_dual: 'No'
-algebra.order.monoid.prod: 'No'
-algebra.order.monoid.to_mul_bot: 'No'
-algebra.order.monoid.type_tags: 'No'
-algebra.order.monoid.units: 'No'
-algebra.order.monoid.with_top: 'No'
-algebra.order.monoid.with_zero: 'No'
-algebra.order.nonneg: 'No'
-algebra.order.nonneg.field: 'No'
-algebra.order.nonneg.ring: 'No'
-algebra.order.pi: 'No'
-algebra.order.pointwise: 'No'
-algebra.order.positive.field: 'No'
-algebra.order.positive.ring: 'No'
-algebra.order.rearrangement: 'No'
-algebra.order.ring: 'No'
-algebra.order.ring.abs: 'No'
-algebra.order.ring.canonical: 'No'
-algebra.order.ring.char_zero: 'No'
-algebra.order.ring.cone: 'No'
-algebra.order.ring.defs: 'No'
-algebra.order.ring.inj_surj: 'No'
-algebra.order.ring.lemmas: Yes mathlib4#482 c4658a649d216f57e99621708b09dcb3dcccbd23
-algebra.order.ring.with_top: 'No'
-algebra.order.smul: 'No'
-algebra.order.sub.basic: 'No'
-algebra.order.sub.canonical: 'No'
-algebra.order.sub.defs: 'No'
-algebra.order.sub.with_top: 'No'
-algebra.order.to_interval_mod: 'No'
-algebra.order.upper_lower: 'No'
-algebra.order.with_zero: 'No'
-algebra.order.zero_le_one: 'No WIP Moritz Doll'
-algebra.parity: 'No'
-algebra.pempty_instances: Yes mathlib4#615 c3019c79074b0619edb4b27553a91b2e82242395
-algebra.periodic: 'No'
-algebra.polynomial.big_operators: 'No'
-algebra.polynomial.group_ring_action: 'No'
-algebra.punit_instances: 'No'
-algebra.quadratic_discriminant: 'No'
-algebra.quandle: 'No'
-algebra.quaternion: 'No'
-algebra.quaternion_basis: 'No'
-algebra.quotient: 'Yes mathlib#643 c3019c79074b0619edb4b27553a91b2e82242395'
-algebra.regular.basic: 'No'
-algebra.regular.pow: 'No'
-algebra.regular.smul: 'No'
-algebra.ring.aut: 'No'
-algebra.ring.basic: 'No'
-algebra.ring.boolean_ring: 'No'
-algebra.ring.commute: 'No'
-algebra.ring.comp_typeclasses: 'No'
-algebra.ring.default: 'No'
-algebra.ring.defs: 'No PRd as mathlib4#655'
-algebra.ring.divisibility: 'No'
-algebra.ring.equiv: 'No'
-algebra.ring.fin: 'No'
-algebra.ring.idempotents: 'No'
-algebra.ring.inj_surj: 'No'
-algebra.ring.opposite: 'No'
-algebra.ring.order_synonym: 'No'
-algebra.ring.pi: 'No'
-algebra.ring.prod: 'No'
-algebra.ring.regular: 'No'
-algebra.ring.semiconj: 'No'
-algebra.ring.ulift: 'No'
-algebra.ring.units: 'No'
-algebra.ring_quot: 'No'
-algebra.smul_with_zero: 'No'
-algebra.squarefree: 'No'
-algebra.star.basic: 'No'
-algebra.star.chsh: 'No'
-algebra.star.free: 'No'
-algebra.star.module: 'No'
-algebra.star.pi: 'No'
-algebra.star.pointwise: 'No'
-algebra.star.prod: 'No'
-algebra.star.self_adjoint: 'No'
-algebra.star.star_alg_hom: 'No'
-algebra.star.subalgebra: 'No'
-algebra.star.unitary: 'No'
-algebra.support: 'No'
-algebra.symmetrized: 'No'
-algebra.triv_sq_zero_ext: 'No'
-algebra.tropical.basic: 'No'
-algebra.tropical.big_operators: 'No'
-algebra.tropical.lattice: 'No'
-algebraic_geometry.AffineScheme: 'No'
-algebraic_geometry.EllipticCurve: 'No'
-algebraic_geometry.Gamma_Spec_adjunction: 'No'
-algebraic_geometry.Scheme: 'No'
-algebraic_geometry.Spec: 'No'
-algebraic_geometry.function_field: 'No'
-algebraic_geometry.gluing: 'No'
-algebraic_geometry.limits: 'No'
-algebraic_geometry.locally_ringed_space: 'No'
-algebraic_geometry.locally_ringed_space.has_colimits: 'No'
-algebraic_geometry.morphisms.basic: 'No'
-algebraic_geometry.morphisms.finite_type: 'No'
-algebraic_geometry.morphisms.quasi_compact: 'No'
-algebraic_geometry.morphisms.quasi_separated: 'No'
-algebraic_geometry.morphisms.ring_hom_properties: 'No'
-algebraic_geometry.morphisms.universally_closed: 'No'
-algebraic_geometry.open_immersion: 'No'
-algebraic_geometry.presheafed_space: 'No'
-algebraic_geometry.presheafed_space.gluing: 'No'
-algebraic_geometry.presheafed_space.has_colimits: 'No'
-algebraic_geometry.prime_spectrum.basic: 'No'
-algebraic_geometry.prime_spectrum.is_open_comap_C: 'No'
-algebraic_geometry.prime_spectrum.maximal: 'No'
-algebraic_geometry.prime_spectrum.noetherian: 'No'
-algebraic_geometry.projective_spectrum.scheme: 'No'
-algebraic_geometry.projective_spectrum.structure_sheaf: 'No'
-algebraic_geometry.projective_spectrum.topology: 'No'
-algebraic_geometry.properties: 'No'
-algebraic_geometry.pullbacks: 'No'
-algebraic_geometry.ringed_space: 'No'
-algebraic_geometry.sheafed_space: 'No'
-algebraic_geometry.stalks: 'No'
-algebraic_geometry.structure_sheaf: 'No'
-algebraic_topology.Moore_complex: 'No'
-algebraic_topology.alternating_face_map_complex: 'No'
-algebraic_topology.cech_nerve: 'No'
-algebraic_topology.dold_kan.decomposition: 'No'
-algebraic_topology.dold_kan.degeneracies: 'No'
-algebraic_topology.dold_kan.faces: 'No'
-algebraic_topology.dold_kan.functor_n: 'No'
-algebraic_topology.dold_kan.homotopies: 'No'
-algebraic_topology.dold_kan.homotopy_equivalence: 'No'
-algebraic_topology.dold_kan.n_reflects_iso: 'No'
-algebraic_topology.dold_kan.normalized: 'No'
-algebraic_topology.dold_kan.notations: 'No'
-algebraic_topology.dold_kan.p_infty: 'No'
-algebraic_topology.dold_kan.projections: 'No'
-algebraic_topology.dold_kan.split_simplicial_object: 'No'
-algebraic_topology.extra_degeneracy: 'No'
-algebraic_topology.fundamental_groupoid.basic: 'No'
-algebraic_topology.fundamental_groupoid.fundamental_group: 'No'
-algebraic_topology.fundamental_groupoid.induced_maps: 'No'
-algebraic_topology.fundamental_groupoid.product: 'No'
-algebraic_topology.fundamental_groupoid.punit: 'No'
-algebraic_topology.fundamental_groupoid.simply_connected: 'No'
-algebraic_topology.nerve: 'No'
-algebraic_topology.simplex_category: 'No'
-algebraic_topology.simplicial_object: 'No'
-algebraic_topology.simplicial_set: 'No'
-algebraic_topology.split_simplicial_object: 'No'
-algebraic_topology.topological_simplex: 'No'
-all: 'No'
-analysis.ODE.gronwall: 'No'
-analysis.ODE.picard_lindelof: 'No'
-analysis.analytic.basic: 'No'
-analysis.analytic.composition: 'No'
-analysis.analytic.inverse: 'No'
-analysis.analytic.isolated_zeros: 'No'
-analysis.analytic.linear: 'No'
-analysis.analytic.radius_liminf: 'No'
-analysis.analytic.uniqueness: 'No'
-analysis.asymptotics.asymptotic_equivalent: 'No'
-analysis.asymptotics.asymptotics: 'No'
-analysis.asymptotics.specific_asymptotics: 'No'
-analysis.asymptotics.superpolynomial_decay: 'No'
-analysis.asymptotics.theta: 'No'
-analysis.bounded_variation: 'No'
-analysis.box_integral.basic: 'No'
-analysis.box_integral.box.basic: 'No'
-analysis.box_integral.box.subbox_induction: 'No'
-analysis.box_integral.divergence_theorem: 'No'
-analysis.box_integral.integrability: 'No'
-analysis.box_integral.partition.additive: 'No'
-analysis.box_integral.partition.basic: 'No'
-analysis.box_integral.partition.filter: 'No'
-analysis.box_integral.partition.measure: 'No'
-analysis.box_integral.partition.split: 'No'
-analysis.box_integral.partition.subbox_induction: 'No'
-analysis.box_integral.partition.tagged: 'No'
-analysis.calculus.affine_map: 'No'
-analysis.calculus.conformal.inner_product: 'No'
-analysis.calculus.conformal.normed_space: 'No'
-analysis.calculus.cont_diff: 'No'
-analysis.calculus.darboux: 'No'
-analysis.calculus.deriv: 'No'
-analysis.calculus.diff_cont_on_cl: 'No'
-analysis.calculus.dslope: 'No'
-analysis.calculus.extend_deriv: 'No'
-analysis.calculus.fderiv: 'No'
-analysis.calculus.fderiv_analytic: 'No'
-analysis.calculus.fderiv_measurable: 'No'
-analysis.calculus.fderiv_symmetric: 'No'
-analysis.calculus.formal_multilinear_series: 'No'
-analysis.calculus.implicit: 'No'
-analysis.calculus.inverse: 'No'
-analysis.calculus.iterated_deriv: 'No'
-analysis.calculus.lagrange_multipliers: 'No'
-analysis.calculus.lhopital: 'No'
-analysis.calculus.local_extr: 'No'
-analysis.calculus.mean_value: 'No'
-analysis.calculus.monotone: 'No'
-analysis.calculus.parametric_integral: 'No'
-analysis.calculus.parametric_interval_integral: 'No'
-analysis.calculus.specific_functions: 'No'
-analysis.calculus.tangent_cone: 'No'
-analysis.calculus.taylor: 'No'
-analysis.calculus.uniform_limits_deriv: 'No'
-analysis.complex.abs_max: 'No'
-analysis.complex.arg: 'No'
-analysis.complex.basic: 'No'
-analysis.complex.cauchy_integral: 'No'
-analysis.complex.circle: 'No'
-analysis.complex.conformal: 'No'
-analysis.complex.isometry: 'No'
-analysis.complex.liouville: 'No'
-analysis.complex.open_mapping: 'No'
-analysis.complex.phragmen_lindelof: 'No'
-analysis.complex.polynomial: 'No'
-analysis.complex.re_im_topology: 'No'
-analysis.complex.real_deriv: 'No'
-analysis.complex.removable_singularity: 'No'
-analysis.complex.roots_of_unity: 'No'
-analysis.complex.schwarz: 'No'
-analysis.complex.unit_disc.basic: 'No'
-analysis.complex.upper_half_plane.basic: 'No'
-analysis.complex.upper_half_plane.functions_bounded_at_infty: 'No'
-analysis.complex.upper_half_plane.metric: 'No'
-analysis.complex.upper_half_plane.topology: 'No'
-analysis.convex.basic: 'No'
-analysis.convex.between: 'No'
-analysis.convex.body: 'No'
-analysis.convex.caratheodory: 'No'
-analysis.convex.combination: 'No'
-analysis.convex.complex: 'No'
-analysis.convex.cone.basic: 'No'
-analysis.convex.contractible: 'No'
-analysis.convex.exposed: 'No'
-analysis.convex.extrema: 'No'
-analysis.convex.extreme: 'No'
-analysis.convex.function: 'No'
-analysis.convex.gauge: 'No'
-analysis.convex.hull: 'No'
-analysis.convex.independent: 'No'
-analysis.convex.integral: 'No'
-analysis.convex.jensen: 'No'
-analysis.convex.join: 'No'
-analysis.convex.krein_milman: 'No'
-analysis.convex.measure: 'No'
-analysis.convex.partition_of_unity: 'No'
-analysis.convex.quasiconvex: 'No'
-analysis.convex.segment: 'No'
-analysis.convex.side: 'No'
-analysis.convex.simplicial_complex.basic: 'No'
-analysis.convex.slope: 'No'
-analysis.convex.specific_functions: 'No'
-analysis.convex.star: 'No'
-analysis.convex.stone_separation: 'No'
-analysis.convex.strict: 'No'
-analysis.convex.strict_convex_space: 'No'
-analysis.convex.topology: 'No'
-analysis.convex.uniform: 'No'
-analysis.convolution: 'No'
-analysis.fourier: 'No'
-analysis.hofer: 'No'
-analysis.inner_product_space.adjoint: 'No'
-analysis.inner_product_space.basic: 'No'
-analysis.inner_product_space.calculus: 'No'
-analysis.inner_product_space.conformal_linear_map: 'No'
-analysis.inner_product_space.dual: 'No'
-analysis.inner_product_space.euclidean_dist: 'No'
-analysis.inner_product_space.gram_schmidt_ortho: 'No'
-analysis.inner_product_space.l2_space: 'No'
-analysis.inner_product_space.lax_milgram: 'No'
-analysis.inner_product_space.orientation: 'No'
-analysis.inner_product_space.pi_L2: 'No'
-analysis.inner_product_space.positive: 'No'
-analysis.inner_product_space.projection: 'No'
-analysis.inner_product_space.rayleigh: 'No'
-analysis.inner_product_space.spectrum: 'No'
-analysis.inner_product_space.symmetric: 'No'
-analysis.inner_product_space.two_dim: 'No'
-analysis.locally_convex.abs_convex: 'No'
-analysis.locally_convex.balanced_core_hull: 'No'
-analysis.locally_convex.basic: 'No'
-analysis.locally_convex.bounded: 'No'
-analysis.locally_convex.continuous_of_bounded: 'No'
-analysis.locally_convex.polar: 'No'
-analysis.locally_convex.weak_dual: 'No'
-analysis.locally_convex.with_seminorms: 'No'
-analysis.matrix: 'No'
-analysis.mean_inequalities: 'No'
-analysis.mean_inequalities_pow: 'No'
-analysis.normed.field.basic: 'No'
-analysis.normed.field.unit_ball: 'No'
-analysis.normed.group.SemiNormedGroup: 'No'
-analysis.normed.group.SemiNormedGroup.completion: 'No'
-analysis.normed.group.SemiNormedGroup.kernels: 'No'
-analysis.normed.group.add_circle: 'No'
-analysis.normed.group.add_torsor: 'No'
-analysis.normed.group.ball_sphere: 'No'
-analysis.normed.group.basic: 'No'
-analysis.normed.group.completion: 'No'
-analysis.normed.group.hom: 'No'
-analysis.normed.group.hom_completion: 'No'
-analysis.normed.group.infinite_sum: 'No'
-analysis.normed.group.pointwise: 'No'
-analysis.normed.group.quotient: 'No'
-analysis.normed.group.seminorm: 'No'
-analysis.normed.order.basic: 'No'
-analysis.normed.order.lattice: 'No'
-analysis.normed.ring.seminorm: 'No'
-analysis.normed_space.M_structure: 'No'
-analysis.normed_space.add_torsor: 'No'
-analysis.normed_space.add_torsor_bases: 'No'
-analysis.normed_space.affine_isometry: 'No'
-analysis.normed_space.algebra: 'No'
-analysis.normed_space.ball_action: 'No'
-analysis.normed_space.banach: 'No'
-analysis.normed_space.banach_steinhaus: 'No'
-analysis.normed_space.basic: 'No'
-analysis.normed_space.bounded_linear_maps: 'No'
-analysis.normed_space.compact_operator: 'No'
-analysis.normed_space.complemented: 'No'
-analysis.normed_space.completion: 'No'
-analysis.normed_space.conformal_linear_map: 'No'
-analysis.normed_space.continuous_affine_map: 'No'
-analysis.normed_space.dual: 'No'
-analysis.normed_space.enorm: 'No'
-analysis.normed_space.exponential: 'No'
-analysis.normed_space.extend: 'No'
-analysis.normed_space.extr: 'No'
-analysis.normed_space.finite_dimension: 'No'
-analysis.normed_space.hahn_banach.extension: 'No'
-analysis.normed_space.hahn_banach.separation: 'No'
-analysis.normed_space.indicator_function: 'No'
-analysis.normed_space.int: 'No'
-analysis.normed_space.is_R_or_C: 'No'
-analysis.normed_space.lattice_ordered_group: 'No'
-analysis.normed_space.linear_isometry: 'No'
-analysis.normed_space.lp_equiv: 'No'
-analysis.normed_space.lp_space: 'No'
-analysis.normed_space.matrix_exponential: 'No'
-analysis.normed_space.mazur_ulam: 'No'
-analysis.normed_space.multilinear: 'No'
-analysis.normed_space.operator_norm: 'No'
-analysis.normed_space.ordered: 'No'
-analysis.normed_space.pi_Lp: 'No'
-analysis.normed_space.pointwise: 'No'
-analysis.normed_space.ray: 'No'
-analysis.normed_space.riesz_lemma: 'No'
-analysis.normed_space.spectrum: 'No'
-analysis.normed_space.star.basic: 'No'
-analysis.normed_space.star.exponential: 'No'
-analysis.normed_space.star.gelfand_duality: 'No'
-analysis.normed_space.star.matrix: 'No'
-analysis.normed_space.star.spectrum: 'No'
-analysis.normed_space.units: 'No'
-analysis.normed_space.weak_dual: 'No'
-analysis.p_series: 'No'
-analysis.quaternion: 'No'
-analysis.schwartz_space: 'No'
-analysis.seminorm: 'No'
-analysis.special_functions.arsinh: 'No'
-analysis.special_functions.bernstein: 'No'
-analysis.special_functions.compare_exp: 'No'
-analysis.special_functions.complex.arg: 'No'
-analysis.special_functions.complex.circle: 'No'
-analysis.special_functions.complex.log: 'No'
-analysis.special_functions.complex.log_deriv: 'No'
-analysis.special_functions.exp: 'No'
-analysis.special_functions.exp_deriv: 'No'
-analysis.special_functions.exponential: 'No'
-analysis.special_functions.gamma: 'No'
-analysis.special_functions.gaussian: 'No'
-analysis.special_functions.integrals: 'No'
-analysis.special_functions.japanese_bracket: 'No'
-analysis.special_functions.log.base: 'No'
-analysis.special_functions.log.basic: 'No'
-analysis.special_functions.log.deriv: 'No'
-analysis.special_functions.log.monotone: 'No'
-analysis.special_functions.non_integrable: 'No'
-analysis.special_functions.polar_coord: 'No'
-analysis.special_functions.polynomials: 'No'
-analysis.special_functions.pow: 'No'
-analysis.special_functions.pow_deriv: 'No'
-analysis.special_functions.sqrt: 'No'
-analysis.special_functions.stirling: 'No'
-analysis.special_functions.trigonometric.angle: 'No'
-analysis.special_functions.trigonometric.arctan: 'No'
-analysis.special_functions.trigonometric.arctan_deriv: 'No'
-analysis.special_functions.trigonometric.basic: 'No'
-analysis.special_functions.trigonometric.bounds: 'No'
-analysis.special_functions.trigonometric.chebyshev: 'No'
-analysis.special_functions.trigonometric.complex: 'No'
-analysis.special_functions.trigonometric.complex_deriv: 'No'
-analysis.special_functions.trigonometric.deriv: 'No'
-analysis.special_functions.trigonometric.inverse: 'No'
-analysis.special_functions.trigonometric.inverse_deriv: 'No'
-analysis.specific_limits.basic: 'No'
-analysis.specific_limits.floor_pow: 'No'
-analysis.specific_limits.normed: 'No'
-analysis.subadditive: 'No'
-analysis.sum_integral_comparisons: 'No'
-analysis.von_neumann_algebra.basic: 'No'
-category_theory.Fintype: 'No'
-category_theory.abelian.basic: 'No'
-category_theory.abelian.diagram_lemmas.four: 'No'
-category_theory.abelian.exact: 'No'
-category_theory.abelian.ext: 'No'
-category_theory.abelian.functor_category: 'No'
-category_theory.abelian.generator: 'No'
-category_theory.abelian.homology: 'No'
-category_theory.abelian.images: 'No'
-category_theory.abelian.injective: 'No'
-category_theory.abelian.injective_resolution: 'No'
-category_theory.abelian.left_derived: 'No'
-category_theory.abelian.non_preadditive: 'No'
-category_theory.abelian.opposite: 'No'
-category_theory.abelian.projective: 'No'
-category_theory.abelian.pseudoelements: 'No'
-category_theory.abelian.right_derived: 'No'
-category_theory.abelian.subobject: 'No'
-category_theory.abelian.transfer: 'No'
-category_theory.action: 'No'
-category_theory.additive.basic: 'No'
-category_theory.adhesive: 'No'
-category_theory.adjunction.adjoint_functor_theorems: 'No'
-category_theory.adjunction.basic: 'No'
-category_theory.adjunction.comma: 'No'
-category_theory.adjunction.default: 'No'
-category_theory.adjunction.evaluation: 'No'
-category_theory.adjunction.fully_faithful: 'No'
-category_theory.adjunction.lifting: 'No'
-category_theory.adjunction.limits: 'No'
-category_theory.adjunction.mates: 'No'
-category_theory.adjunction.opposites: 'No'
-category_theory.adjunction.over: 'No'
-category_theory.adjunction.reflective: 'No'
-category_theory.adjunction.whiskering: 'No'
-category_theory.arrow: 'No'
-category_theory.balanced: 'No'
-category_theory.bicategory.End: 'No'
-category_theory.bicategory.basic: 'No'
-category_theory.bicategory.coherence: 'No'
-category_theory.bicategory.coherence_tactic: 'No'
-category_theory.bicategory.free: 'No'
-category_theory.bicategory.functor: 'No'
-category_theory.bicategory.functor_bicategory: 'No'
-category_theory.bicategory.locally_discrete: 'No'
-category_theory.bicategory.natural_transformation: 'No'
-category_theory.bicategory.single_obj: 'No'
-category_theory.bicategory.strict: 'No'
-category_theory.category.Bipointed: 'No'
-category_theory.category.Cat: 'No'
-category_theory.category.Cat.limit: 'No'
-category_theory.category.Groupoid: 'No'
-category_theory.category.Kleisli: 'No'
-category_theory.category.PartialFun: 'No'
-category_theory.category.Pointed: 'No'
-category_theory.category.Quiv: 'No'
-category_theory.category.Rel: 'No'
-category_theory.category.Twop: 'No'
-category_theory.category.basic: 'No: WIP @semorrison'
-category_theory.category.galois_connection: 'No'
-category_theory.category.pairwise: 'No'
-category_theory.category.preorder: 'No'
-category_theory.category.ulift: 'No'
-category_theory.closed.cartesian: 'No'
-category_theory.closed.functor: 'No'
-category_theory.closed.functor_category: 'No'
-category_theory.closed.ideal: 'No'
-category_theory.closed.monoidal: 'No'
-category_theory.closed.types: 'No'
-category_theory.closed.zero: 'No'
-category_theory.comm_sq: 'No'
-category_theory.comma: 'No'
-category_theory.concrete_category.basic: 'No'
-category_theory.concrete_category.bundled: Yes mathlib4#514 c4658a649d216f57e99621708b09dcb3dcccbd23
-category_theory.concrete_category.bundled_hom: 'No'
-category_theory.concrete_category.default: 'No'
-category_theory.concrete_category.elementwise: 'No'
-category_theory.concrete_category.reflects_isomorphisms: 'No'
-category_theory.concrete_category.unbundled_hom: 'No'
-category_theory.conj: 'No'
-category_theory.connected_components: 'No'
-category_theory.core: 'No'
-category_theory.differential_object: 'No'
-category_theory.discrete_category: 'No'
-category_theory.elements: 'No'
-category_theory.elementwise: 'No'
-category_theory.endofunctor.algebra: 'No'
-category_theory.endomorphism: 'No'
-category_theory.enriched.basic: 'No'
-category_theory.epi_mono: 'No'
-category_theory.eq_to_hom: 'No'
-category_theory.equivalence: 'No'
-category_theory.essential_image: 'No'
-category_theory.essentially_small: 'No'
-category_theory.extensive: 'No'
-category_theory.filtered: 'No'
-category_theory.fin_category: 'No'
-category_theory.full_subcategory: 'No'
-category_theory.functor.basic: 'No'
-category_theory.functor.category: 'No'
-category_theory.functor.const: 'No'
-category_theory.functor.currying: 'No'
-category_theory.functor.default: 'No'
-category_theory.functor.epi_mono: 'No'
-category_theory.functor.flat: 'No'
-category_theory.functor.fully_faithful: 'No'
-category_theory.functor.functorial: 'No'
-category_theory.functor.hom: 'No'
-category_theory.functor.inv_isos: 'No'
-category_theory.functor.left_derived: 'No'
-category_theory.functor.reflects_isomorphisms: 'No'
-category_theory.generator: 'No'
-category_theory.glue_data: 'No'
-category_theory.graded_object: 'No'
-category_theory.grothendieck: 'No'
-category_theory.groupoid: 'No'
-category_theory.groupoid.basic: 'No'
-category_theory.groupoid.free_groupoid: 'No'
-category_theory.groupoid.subgroupoid: 'No'
-category_theory.groupoid.vertex_group: 'No'
-category_theory.idempotents.basic: 'No'
-category_theory.idempotents.biproducts: 'No'
-category_theory.idempotents.functor_categories: 'No'
-category_theory.idempotents.functor_extension: 'No'
-category_theory.idempotents.homological_complex: 'No'
-category_theory.idempotents.karoubi: 'No'
-category_theory.idempotents.karoubi_karoubi: 'No'
-category_theory.idempotents.simplicial_object: 'No'
-category_theory.is_connected: 'No'
-category_theory.isomorphism: 'No'
-category_theory.isomorphism_classes: 'No'
-category_theory.lifting_properties.adjunction: 'No'
-category_theory.lifting_properties.basic: 'No'
-category_theory.limits.bicones: 'No'
-category_theory.limits.colimit_limit: 'No'
-category_theory.limits.comma: 'No'
-category_theory.limits.concrete_category: 'No'
-category_theory.limits.cone_category: 'No'
-category_theory.limits.cones: 'No'
-category_theory.limits.connected: 'No'
-category_theory.limits.constructions.binary_products: 'No'
-category_theory.limits.constructions.epi_mono: 'No'
-category_theory.limits.constructions.equalizers: 'No'
-category_theory.limits.constructions.filtered: 'No'
-category_theory.limits.constructions.finite_products_of_binary_products: 'No'
-category_theory.limits.constructions.limits_of_products_and_equalizers: 'No'
-category_theory.limits.constructions.over.connected: 'No'
-category_theory.limits.constructions.over.default: 'No'
-category_theory.limits.constructions.over.products: 'No'
-category_theory.limits.constructions.pullbacks: 'No'
-category_theory.limits.constructions.weakly_initial: 'No'
-category_theory.limits.constructions.zero_objects: 'No'
-category_theory.limits.creates: 'No'
-category_theory.limits.essentially_small: 'No'
-category_theory.limits.exact_functor: 'No'
-category_theory.limits.filtered: 'No'
-category_theory.limits.filtered_colimit_commutes_finite_limit: 'No'
-category_theory.limits.final: 'No'
-category_theory.limits.fubini: 'No'
-category_theory.limits.full_subcategory: 'No'
-category_theory.limits.functor_category: 'No'
-category_theory.limits.has_limits: 'No'
-category_theory.limits.is_limit: 'No'
-category_theory.limits.kan_extension: 'No'
-category_theory.limits.lattice: 'No'
-category_theory.limits.mono_coprod: 'No'
-category_theory.limits.opposites: 'No'
-category_theory.limits.over: 'No'
-category_theory.limits.pi: 'No'
-category_theory.limits.preserves.basic: 'No'
-category_theory.limits.preserves.filtered: 'No'
-category_theory.limits.preserves.finite: 'No'
-category_theory.limits.preserves.functor_category: 'No'
-category_theory.limits.preserves.limits: 'No'
-category_theory.limits.preserves.opposites: 'No'
-category_theory.limits.preserves.shapes.binary_products: 'No'
-category_theory.limits.preserves.shapes.biproducts: 'No'
-category_theory.limits.preserves.shapes.equalizers: 'No'
-category_theory.limits.preserves.shapes.images: 'No'
-category_theory.limits.preserves.shapes.kernels: 'No'
-category_theory.limits.preserves.shapes.products: 'No'
-category_theory.limits.preserves.shapes.pullbacks: 'No'
-category_theory.limits.preserves.shapes.terminal: 'No'
-category_theory.limits.preserves.shapes.zero: 'No'
-category_theory.limits.presheaf: 'No'
-category_theory.limits.shapes.binary_products: 'No'
-category_theory.limits.shapes.biproducts: 'No'
-category_theory.limits.shapes.comm_sq: 'No'
-category_theory.limits.shapes.concrete_category: 'No'
-category_theory.limits.shapes.default: 'No'
-category_theory.limits.shapes.diagonal: 'No'
-category_theory.limits.shapes.disjoint_coproduct: 'No'
-category_theory.limits.shapes.equalizers: 'No'
-category_theory.limits.shapes.equivalence: 'No'
-category_theory.limits.shapes.finite_limits: 'No'
-category_theory.limits.shapes.finite_products: 'No'
-category_theory.limits.shapes.functor_category: 'No'
-category_theory.limits.shapes.images: 'No'
-category_theory.limits.shapes.kernel_pair: 'No'
-category_theory.limits.shapes.kernels: 'No'
-category_theory.limits.shapes.multiequalizer: 'No'
-category_theory.limits.shapes.normal_mono.basic: 'No'
-category_theory.limits.shapes.normal_mono.equalizers: 'No'
-category_theory.limits.shapes.products: 'No'
-category_theory.limits.shapes.pullbacks: 'No'
-category_theory.limits.shapes.reflexive: 'No'
-category_theory.limits.shapes.regular_mono: 'No'
-category_theory.limits.shapes.split_coequalizer: 'No'
-category_theory.limits.shapes.strict_initial: 'No'
-category_theory.limits.shapes.strong_epi: 'No'
-category_theory.limits.shapes.terminal: 'No'
-category_theory.limits.shapes.types: 'No'
-category_theory.limits.shapes.wide_equalizers: 'No'
-category_theory.limits.shapes.wide_pullbacks: 'No'
-category_theory.limits.shapes.zero_morphisms: 'No'
-category_theory.limits.shapes.zero_objects: 'No'
-category_theory.limits.small_complete: 'No'
-category_theory.limits.types: 'No'
-category_theory.limits.unit: 'No'
-category_theory.limits.yoneda: 'No'
-category_theory.linear.default: 'No'
-category_theory.linear.functor_category: 'No'
-category_theory.linear.linear_functor: 'No'
-category_theory.linear.yoneda: 'No'
-category_theory.localization.construction: 'No'
-category_theory.localization.opposite: 'No'
-category_theory.localization.predicate: 'No'
-category_theory.monad.adjunction: 'No'
-category_theory.monad.algebra: 'No'
-category_theory.monad.basic: 'No'
-category_theory.monad.coequalizer: 'No'
-category_theory.monad.default: 'No'
-category_theory.monad.equiv_mon: 'No'
-category_theory.monad.kleisli: 'No'
-category_theory.monad.limits: 'No'
-category_theory.monad.monadicity: 'No'
-category_theory.monad.products: 'No'
-category_theory.monad.types: 'No'
-category_theory.monoidal.Bimod: 'No'
-category_theory.monoidal.CommMon_: 'No'
-category_theory.monoidal.End: 'No'
-category_theory.monoidal.Mod: 'No'
-category_theory.monoidal.Mon_: 'No'
-category_theory.monoidal.braided: 'No'
-category_theory.monoidal.category: 'No'
-category_theory.monoidal.center: 'No'
-category_theory.monoidal.coherence: 'No'
-category_theory.monoidal.coherence_lemmas: 'No'
-category_theory.monoidal.discrete: 'No'
-category_theory.monoidal.free.basic: 'No'
-category_theory.monoidal.free.coherence: 'No'
-category_theory.monoidal.functor: 'No'
-category_theory.monoidal.functor_category: 'No'
-category_theory.monoidal.functorial: 'No'
-category_theory.monoidal.internal.Module: 'No'
-category_theory.monoidal.internal.functor_category: 'No'
-category_theory.monoidal.internal.limits: 'No'
-category_theory.monoidal.internal.types: 'No'
-category_theory.monoidal.limits: 'No'
-category_theory.monoidal.linear: 'No'
-category_theory.monoidal.natural_transformation: 'No'
-category_theory.monoidal.of_chosen_finite_products: 'No'
-category_theory.monoidal.of_has_finite_products: 'No'
-category_theory.monoidal.opposite: 'No'
-category_theory.monoidal.preadditive: 'No'
-category_theory.monoidal.rigid.basic: 'No'
-category_theory.monoidal.rigid.functor_category: 'No'
-category_theory.monoidal.rigid.of_equivalence: 'No'
-category_theory.monoidal.skeleton: 'No'
-category_theory.monoidal.subcategory: 'No'
-category_theory.monoidal.tor: 'No'
-category_theory.monoidal.transport: 'No'
-category_theory.monoidal.types: 'No'
-category_theory.morphism_property: 'No'
-category_theory.natural_isomorphism: 'No'
-category_theory.natural_transformation: 'No'
-category_theory.noetherian: 'No'
-category_theory.opposites: 'No'
-category_theory.over: 'No'
-category_theory.path_category: 'No'
-category_theory.pempty: 'No'
-category_theory.pi.basic: 'No'
-category_theory.preadditive.Mat: 'No'
-category_theory.preadditive.additive_functor: 'No'
-category_theory.preadditive.biproducts: 'No'
-category_theory.preadditive.default: 'No'
-category_theory.preadditive.eilenberg_moore: 'No'
-category_theory.preadditive.endo_functor: 'No'
-category_theory.preadditive.functor_category: 'No'
-category_theory.preadditive.generator: 'No'
-category_theory.preadditive.hom_orthogonal: 'No'
-category_theory.preadditive.injective: 'No'
-category_theory.preadditive.injective_resolution: 'No'
-category_theory.preadditive.left_exact: 'No'
-category_theory.preadditive.of_biproducts: 'No'
-category_theory.preadditive.opposite: 'No'
-category_theory.preadditive.projective: 'No'
-category_theory.preadditive.projective_resolution: 'No'
-category_theory.preadditive.schur: 'No'
-category_theory.preadditive.single_obj: 'No'
-category_theory.preadditive.yoneda: 'No'
-category_theory.products.associator: 'No'
-category_theory.products.basic: 'No'
-category_theory.products.bifunctor: 'No'
-category_theory.products.default: 'No'
-category_theory.punit: 'No'
-category_theory.quotient: 'No'
-category_theory.shift: 'No'
-category_theory.sigma.basic: 'No'
-category_theory.simple: 'No'
-category_theory.single_obj: 'No'
-category_theory.sites.adjunction: 'No'
-category_theory.sites.canonical: 'No'
-category_theory.sites.closed: 'No'
-category_theory.sites.compatible_plus: 'No'
-category_theory.sites.compatible_sheafification: 'No'
-category_theory.sites.cover_lifting: 'No'
-category_theory.sites.cover_preserving: 'No'
-category_theory.sites.dense_subsite: 'No'
-category_theory.sites.grothendieck: 'No'
-category_theory.sites.induced_topology: 'No'
-category_theory.sites.left_exact: 'No'
-category_theory.sites.limits: 'No'
-category_theory.sites.plus: 'No'
-category_theory.sites.pretopology: 'No'
-category_theory.sites.sheaf: 'No'
-category_theory.sites.sheaf_of_types: 'No'
-category_theory.sites.sheafification: 'No'
-category_theory.sites.sieves: 'No'
-category_theory.sites.spaces: 'No'
-category_theory.sites.subsheaf: 'No'
-category_theory.sites.surjective: 'No'
-category_theory.sites.types: 'No'
-category_theory.sites.whiskering: 'No'
-category_theory.skeletal: 'No'
-category_theory.structured_arrow: 'No'
-category_theory.subobject.basic: 'No'
-category_theory.subobject.comma: 'No'
-category_theory.subobject.default: 'No'
-category_theory.subobject.factor_thru: 'No'
-category_theory.subobject.lattice: 'No'
-category_theory.subobject.limits: 'No'
-category_theory.subobject.mono_over: 'No'
-category_theory.subobject.types: 'No'
-category_theory.subobject.well_powered: 'No'
-category_theory.subterminal: 'No'
-category_theory.sums.associator: 'No'
-category_theory.sums.basic: 'No'
-category_theory.sums.default: 'No'
-category_theory.thin: 'No'
-category_theory.triangulated.basic: 'No'
-category_theory.triangulated.pretriangulated: 'No'
-category_theory.triangulated.rotate: 'No'
-category_theory.triangulated.triangulated: 'No'
-category_theory.types: 'No'
-category_theory.whiskering: 'No'
-category_theory.with_terminal: 'No'
-category_theory.yoneda: 'No'
-combinatorics.additive.behrend: 'No'
-combinatorics.additive.pluennecke_ruzsa: 'No'
-combinatorics.additive.ruzsa_covering: 'No'
-combinatorics.additive.salem_spencer: 'No'
-combinatorics.catalan: 'No'
-combinatorics.colex: 'No'
-combinatorics.composition: 'No'
-combinatorics.configuration: 'No'
-combinatorics.derangements.basic: 'No'
-combinatorics.derangements.exponential: 'No'
-combinatorics.derangements.finite: 'No'
-combinatorics.double_counting: 'No'
-combinatorics.hales_jewett: 'No'
-combinatorics.hall.basic: 'No'
-combinatorics.hall.finite: 'No'
-combinatorics.hindman: 'No'
-combinatorics.partition: 'No'
-combinatorics.pigeonhole: 'No'
-combinatorics.quiver.arborescence: 'No'
-combinatorics.quiver.basic: 'No: WIP @semorrison'
-combinatorics.quiver.connected_component: 'No'
-combinatorics.quiver.path: 'No'
-combinatorics.quiver.subquiver: 'No'
-combinatorics.set_family.compression.down: 'No'
-combinatorics.set_family.compression.uv: 'No'
-combinatorics.set_family.harris_kleitman: 'No'
-combinatorics.set_family.intersecting: 'No'
-combinatorics.set_family.kleitman: 'No'
-combinatorics.set_family.lym: 'No'
-combinatorics.set_family.shadow: 'No'
-combinatorics.simple_graph.acyclic: 'No'
-combinatorics.simple_graph.adj_matrix: 'No'
-combinatorics.simple_graph.basic: 'No'
-combinatorics.simple_graph.clique: 'No'
-combinatorics.simple_graph.coloring: 'No'
-combinatorics.simple_graph.connectivity: 'No'
-combinatorics.simple_graph.degree_sum: 'No'
-combinatorics.simple_graph.density: 'No'
-combinatorics.simple_graph.hasse: 'No'
-combinatorics.simple_graph.inc_matrix: 'No'
-combinatorics.simple_graph.matching: 'No'
-combinatorics.simple_graph.metric: 'No'
-combinatorics.simple_graph.partition: 'No'
-combinatorics.simple_graph.prod: 'No'
-combinatorics.simple_graph.regularity.bound: 'No'
-combinatorics.simple_graph.regularity.energy: 'No'
-combinatorics.simple_graph.regularity.equitabilise: 'No'
-combinatorics.simple_graph.regularity.uniform: 'No'
-combinatorics.simple_graph.strongly_regular: 'No'
-combinatorics.simple_graph.subgraph: 'No'
-combinatorics.simple_graph.trails: 'No'
-combinatorics.simple_graph.triangle.basic: 'No'
-combinatorics.young.semistandard_tableau: 'No'
-combinatorics.young.young_diagram: 'No'
-computability.DFA: 'No'
-computability.NFA: 'No'
-computability.ackermann: 'No'
-computability.encoding: 'No'
-computability.epsilon_NFA: 'No'
-computability.halting: 'No'
-computability.language: 'No'
-computability.partrec: 'No'
-computability.partrec_code: 'No'
-computability.primrec: 'No'
-computability.reduce: 'No'
-computability.regular_expressions: 'No'
-computability.tm_computable: 'No'
-computability.tm_to_partrec: 'No'
-computability.turing_machine: 'No'
-control.applicative: 'No'
-control.basic: 'No: PR mathlib4#588 08aeb33b5b693fb1392a7568ae2c0b253516535e'
-control.bifunctor: 'No'
-control.bitraversable.basic: 'No'
-control.bitraversable.instances: 'No'
-control.bitraversable.lemmas: 'No'
-control.equiv_functor: 'No: PR mathlib4#649 fd47bdf09e90f553519c712378e651975fe8c829'
-control.equiv_functor.instances: 'No'
-control.fix: 'No'
-control.fold: 'No'
-control.functor: 'No: PRed as mathlib4#612 against mathlib3 8c53048add6ffacdda0b36c4917bfe37e209b0ba'
-control.functor.multivariate: 'No'
-control.lawful_fix: 'No'
-control.monad.basic: 'No'
-control.monad.cont: 'No'
-control.monad.writer: 'No'
-control.random: 'No'
-control.traversable.basic: 'No'
-control.traversable.default: 'No'
-control.traversable.derive: 'No'
-control.traversable.equiv: 'No'
-control.traversable.instances: 'No'
-control.traversable.lemmas: 'No'
-control.ulift: Yes mathlib4#638 fd47bdf09e90f553519c712378e651975fe8c829
-control.uliftable: 'No'
-data.W.basic: 'No'
-data.W.cardinal: 'No'
-data.W.constructions: 'No'
-data.analysis.filter: 'No'
-data.analysis.topology: 'No'
-data.array.lemmas: 'No'
-data.bitvec.basic: 'No'
-data.bitvec.core: 'No'
-data.bool.all_any: 'No'
-data.bool.basic: Yes mathlib4#534 c4658a649d216f57e99621708b09dcb3dcccbd23
-data.bool.set: 'No'
-data.bracket: Yes mathlib4#480 c4658a649d216f57e99621708b09dcb3dcccbd23
-data.buffer.basic: 'No'
-data.buffer.parser.basic: 'No'
-data.buffer.parser.numeral: 'No'
-data.bundle: 'No'
-data.char: Yes mathlib4#609 c4658a649d216f57e99621708b09dcb3dcccbd23
-data.complex.basic: 'No'
-data.complex.cardinality: 'No'
-data.complex.determinant: 'No'
-data.complex.exponential: 'No'
-data.complex.exponential_bounds: 'No'
-data.complex.is_R_or_C: 'No'
-data.complex.module: 'No'
-data.countable.basic: 'No'
-data.countable.defs: 'No'
-data.countable.small: 'No'
-data.dfinsupp.basic: 'No'
-data.dfinsupp.interval: 'No'
-data.dfinsupp.lex: 'No'
-data.dfinsupp.multiset: 'No'
-data.dfinsupp.ne_locus: 'No'
-data.dfinsupp.order: 'No'
-data.dfinsupp.well_founded: 'No'
-data.dlist.basic: No mathlib4##616 8c53048add6ffacdda0b36c4917bfe37e209b0ba
-data.dlist.instances: 'No'
-data.enat.basic: 'No'
-data.erased: 'No'
-data.fin.basic: 'No'
-data.fin.fin2: Yes mathlib4#478 c4658a649d216f57e99621708b09dcb3dcccbd23
-data.fin.interval: 'No'
-data.fin.succ_pred: 'No'
-data.fin.tuple.basic: 'No'
-data.fin.tuple.bubble_sort_induction: 'No'
-data.fin.tuple.default: 'No'
-data.fin.tuple.monotone: 'No'
-data.fin.tuple.nat_antidiagonal: 'No'
-data.fin.tuple.sort: 'No'
-data.fin.vec_notation: 'No'
-data.fin_enum: 'No'
-data.finite.basic: 'No'
-data.finite.card: 'No'
-data.finite.default: 'No'
-data.finite.defs: 'No'
-data.finite.set: 'No'
-data.finmap: 'No'
-data.finset.basic: 'No'
-data.finset.card: 'No'
-data.finset.default: 'No'
-data.finset.fin: 'No'
-data.finset.finsupp: 'No'
-data.finset.fold: 'No'
-data.finset.functor: 'No'
-data.finset.interval: 'No'
-data.finset.lattice: 'No'
-data.finset.locally_finite: 'No'
-data.finset.mul_antidiagonal: 'No'
-data.finset.n_ary: 'No'
-data.finset.nat_antidiagonal: 'No'
-data.finset.noncomm_prod: 'No'
-data.finset.option: 'No'
-data.finset.order: 'No'
-data.finset.pairwise: 'No'
-data.finset.pi: 'No'
-data.finset.pi_induction: 'No'
-data.finset.pimage: 'No'
-data.finset.pointwise: 'No'
-data.finset.powerset: 'No'
-data.finset.preimage: 'No'
-data.finset.prod: 'No'
-data.finset.sigma: 'No'
-data.finset.slice: 'No'
-data.finset.sort: 'No'
-data.finset.sum: 'No'
-data.finset.sym: 'No'
-data.finsupp.antidiagonal: 'No'
-data.finsupp.basic: 'No'
-data.finsupp.big_operators: 'No'
-data.finsupp.default: 'No'
-data.finsupp.defs: 'No'
-data.finsupp.fin: 'No'
-data.finsupp.fintype: 'No'
-data.finsupp.indicator: 'No'
-data.finsupp.interval: 'No'
-data.finsupp.lex: 'No'
-data.finsupp.multiset: 'No'
-data.finsupp.ne_locus: 'No'
-data.finsupp.order: 'No'
-data.finsupp.pointwise: 'No'
-data.finsupp.pwo: 'No'
-data.finsupp.to_dfinsupp: 'No'
-data.finsupp.well_founded: 'No'
-data.fintype.basic: 'No'
-data.fintype.big_operators: 'No'
-data.fintype.card: 'No'
-data.fintype.card_embedding: 'No'
-data.fintype.fin: 'No'
-data.fintype.lattice: 'No'
-data.fintype.list: 'No'
-data.fintype.option: 'No'
-data.fintype.order: 'No'
-data.fintype.parity: 'No'
-data.fintype.perm: 'No'
-data.fintype.pi: 'No'
-data.fintype.powerset: 'No'
-data.fintype.prod: 'No'
-data.fintype.sigma: 'No'
-data.fintype.small: 'No'
-data.fintype.sort: 'No'
-data.fintype.sum: 'No'
-data.fintype.units: 'No'
-data.fintype.vector: 'No'
-data.fp.basic: 'No'
-data.fun_like.basic: Yes mathlib4#541 4b78839792dd797d1be87cb2fd8c1206a878224b
-data.fun_like.embedding: Yes mathlib4#541 c4658a649d216f57e99621708b09dcb3dcccbd23
-data.fun_like.equiv: Yes mathlib4#541 4b78839792dd797d1be87cb2fd8c1206a878224b
-data.fun_like.fintype: 'No'
-data.hash_map: 'No'
-data.holor: 'No'
-data.int.absolute_value: 'No'
-data.int.basic: Yes mathlib4#584 825b341b92033af3558e850a26648ce24e8534de
-data.int.bitwise: 'No'
-data.int.cast: 'No'
-data.int.cast.basic: 'No'
-data.int.cast.defs: 'Yes mathlib4#641 bb168510ef455e9280a152e7f31673cabd3d7496'
-data.int.cast.field: 'No'
-data.int.cast.lemmas: 'No'
-data.int.cast.prod: 'No'
-data.int.cast_field: 'No'
-data.int.char_zero: 'No'
-data.int.conditionally_complete_order: 'No'
-data.int.div: 'No'
-data.int.dvd.basic: 'No'
-data.int.dvd.pow: 'No'
-data.int.gcd: 'No'
-data.int.interval: 'No'
-data.int.least_greatest: 'No'
-data.int.lemmas: 'No'
-data.int.log: 'No'
-data.int.modeq: 'No'
-data.int.nat_prime: 'No'
-data.int.order: 'No'
-data.int.order.basic: 'No'
-data.int.order.lemmas: 'No'
-data.int.order.units: 'No'
-data.int.parity: 'No'
-data.int.range: 'No'
-data.int.sqrt: 'No'
-data.int.succ_pred: 'No'
-data.int.units: 'No'
-data.json: 'No'
-data.lazy_list: 'No: PRed as mathlib4#653'
-data.lazy_list.basic: 'No'
-data.list.alist: 'No'
-data.list.basic: 'No'
-data.list.big_operators: 'No'
-data.list.chain: 'No'
-data.list.count: 'No'
-data.list.cycle: 'No'
-data.list.dedup: 'No'
-data.list.default: 'No'
-data.list.defs: 'No'
-data.list.destutter: 'No'
-data.list.duplicate: 'No'
-data.list.forall2: 'No'
-data.list.func: 'No'
-data.list.indexes: 'No'
-data.list.infix: 'No'
-data.list.intervals: 'No'
-data.list.join: 'No'
-data.list.lattice: 'No'
-data.list.lex: 'No: WIP j-loreaux'
-data.list.min_max: 'No'
-data.list.nat_antidiagonal: 'No'
-data.list.nodup: 'No'
-data.list.nodup_equiv_fin: 'No'
-data.list.of_fn: 'No'
-data.list.pairwise: 'No'
-data.list.palindrome: 'No'
-data.list.perm: 'No'
-data.list.permutation: 'No'
-data.list.prime: 'No'
-data.list.prod_sigma: 'No'
-data.list.range: 'No'
-data.list.rdrop: 'No'
-data.list.rotate: 'No'
-data.list.sections: 'No'
-data.list.sigma: 'No'
-data.list.sort: 'No'
-data.list.sublists: 'No'
-data.list.tfae: 'No'
-data.list.zip: 'No'
-data.matrix.basic: 'No'
-data.matrix.basis: 'No'
-data.matrix.block: 'No'
-data.matrix.char_p: 'No'
-data.matrix.dmatrix: 'No'
-data.matrix.hadamard: 'No'
-data.matrix.kronecker: 'No'
-data.matrix.notation: 'No'
-data.matrix.pequiv: 'No'
-data.matrix.rank: 'No'
-data.mllist: 'No: probably not needed'
-data.multiset.antidiagonal: 'No'
-data.multiset.basic: 'No'
-data.multiset.bind: 'No'
-data.multiset.dedup: 'No'
-data.multiset.default: 'No'
-data.multiset.finset_ops: 'No'
-data.multiset.fintype: 'No'
-data.multiset.fold: 'No'
-data.multiset.functor: 'No'
-data.multiset.interval: 'No'
-data.multiset.lattice: 'No'
-data.multiset.locally_finite: 'No'
-data.multiset.nat_antidiagonal: 'No'
-data.multiset.nodup: 'No'
-data.multiset.pi: 'No'
-data.multiset.powerset: 'No'
-data.multiset.range: 'No'
-data.multiset.sections: 'No'
-data.multiset.sort: 'No'
-data.multiset.sum: 'No'
-data.mv_polynomial.basic: 'No'
-data.mv_polynomial.cardinal: 'No'
-data.mv_polynomial.comap: 'No'
-data.mv_polynomial.comm_ring: 'No'
-data.mv_polynomial.counit: 'No'
-data.mv_polynomial.default: 'No'
-data.mv_polynomial.derivation: 'No'
-data.mv_polynomial.equiv: 'No'
-data.mv_polynomial.expand: 'No'
-data.mv_polynomial.funext: 'No'
-data.mv_polynomial.invertible: 'No'
-data.mv_polynomial.monad: 'No'
-data.mv_polynomial.pderiv: 'No'
-data.mv_polynomial.rename: 'No'
-data.mv_polynomial.supported: 'No'
-data.mv_polynomial.variables: 'No'
-data.nat.basic: 'No'
-data.nat.bits: 'No'
-data.nat.bitwise: 'No'
-data.nat.cast: 'No'
-data.nat.cast.basic: 'No'
-data.nat.cast.defs: 'Yes mathlib4#641 bb168510ef455e9280a152e7f31673cabd3d7496'
-data.nat.cast.field: 'No'
-data.nat.cast.prod: 'No'
-data.nat.cast.with_top: 'No'
-data.nat.cast_field: 'No'
-data.nat.choose.basic: 'No'
-data.nat.choose.bounds: 'No'
-data.nat.choose.cast: 'No'
-data.nat.choose.central: 'No'
-data.nat.choose.default: 'No'
-data.nat.choose.dvd: 'No'
-data.nat.choose.factorization: 'No'
-data.nat.choose.multinomial: 'No'
-data.nat.choose.sum: 'No'
-data.nat.choose.vandermonde: 'No'
-data.nat.count: 'No'
-data.nat.digits: 'No'
-data.nat.dist: 'No'
-data.nat.enat: 'No'
-data.nat.factorial.basic: 'No'
-data.nat.factorial.big_operators: 'No'
-data.nat.factorial.cast: 'No'
-data.nat.factorization.basic: 'No'
-data.nat.factorization.prime_pow: 'No'
-data.nat.fib: 'No'
-data.nat.gcd.basic: 'No'
-data.nat.gcd.big_operators: 'No'
-data.nat.interval: 'No'
-data.nat.lattice: 'No'
-data.nat.log: 'No'
-data.nat.modeq: 'No'
-data.nat.multiplicity: 'No'
-data.nat.nth: 'No'
-data.nat.order.basic: 'No'
-data.nat.order.lemmas: 'No'
-data.nat.pairing: 'No'
-data.nat.parity: 'No'
-data.nat.part_enat: 'No'
-data.nat.periodic: 'No'
-data.nat.pow: 'No'
-data.nat.prime: 'No'
-data.nat.psub: 'No'
-data.nat.set: 'No'
-data.nat.sqrt: 'No'
-data.nat.sqrt_norm_num: 'No'
-data.nat.squarefree: 'No'
-data.nat.succ_pred: 'No'
-data.nat.totient: 'No'
-data.nat.units: 'No'
-data.nat.upto: 'No'
-data.nat.with_bot: 'No'
-data.num.basic: Yes mathlib4#607 c4658a649d216f57e99621708b09dcb3dcccbd23
-data.num.bitwise: 'No'
-data.num.lemmas: 'No'
-data.num.prime: 'No'
-data.opposite: Yes mathlib4#650 fd47bdf09e90f553519c712378e651975fe8c829
-data.option.basic: Yes mathlib4#493 16672f9c9dd00c9cf18615f9698d82820baaa663
-data.option.defs: Yes mathlib4#504 c4658a649d216f57e99621708b09dcb3dcccbd23
-data.option.n_ary: No PRd as mathlib4#656
-data.ordmap.ordnode: 'No'
-data.ordmap.ordset: 'No'
-data.part: 'No'
-data.pequiv: 'No'
-data.pfun: 'No'
-data.pfunctor.multivariate.M: 'No'
-data.pfunctor.multivariate.W: 'No'
-data.pfunctor.multivariate.basic: 'No'
-data.pfunctor.univariate.M: 'No'
-data.pfunctor.univariate.basic: 'No'
-data.pfunctor.univariate.default: 'No'
-data.pi.algebra: 'No: PRed as mathlib4#564 against mathlib3 SHA 17a9f8f7a4ef32ee65d418103367cf30e84e631d'
-data.pi.interval: 'No'
-data.pi.lex: 'No'
-data.pnat.basic: 'No'
-data.pnat.defs: Yes mathlib4#604 c4658a649d216f57e99621708b09dcb3dcccbd23
-data.pnat.factors: 'No'
-data.pnat.find: 'No'
-data.pnat.interval: 'No'
-data.pnat.prime: 'No'
-data.pnat.xgcd: 'No'
-data.polynomial.algebra_map: 'No'
-data.polynomial.basic: 'No'
-data.polynomial.cancel_leads: 'No'
-data.polynomial.cardinal: 'No'
-data.polynomial.coeff: 'No'
-data.polynomial.default: 'No'
-data.polynomial.degree.card_pow_degree: 'No'
-data.polynomial.degree.default: 'No'
-data.polynomial.degree.definitions: 'No'
-data.polynomial.degree.lemmas: 'No'
-data.polynomial.degree.trailing_degree: 'No'
-data.polynomial.denoms_clearable: 'No'
-data.polynomial.derivative: 'No'
-data.polynomial.div: 'No'
-data.polynomial.erase_lead: 'No'
-data.polynomial.eval: 'No'
-data.polynomial.expand: 'No'
-data.polynomial.field_division: 'No'
-data.polynomial.hasse_deriv: 'No'
-data.polynomial.identities: 'No'
-data.polynomial.induction: 'No'
-data.polynomial.inductions: 'No'
-data.polynomial.integral_normalization: 'No'
-data.polynomial.laurent: 'No'
-data.polynomial.lifts: 'No'
-data.polynomial.mirror: 'No'
-data.polynomial.module: 'No'
-data.polynomial.monic: 'No'
-data.polynomial.monomial: 'No'
-data.polynomial.reverse: 'No'
-data.polynomial.ring_division: 'No'
-data.polynomial.splits: 'No'
-data.polynomial.taylor: 'No'
-data.polynomial.unit_trinomial: 'No'
-data.prod.basic: Yes mathlib4#545 16672f9c9dd00c9cf18615f9698d82820baaa663
-data.prod.lex: 'No'
-data.prod.pprod: Yes mathlib4#496 c4658a649d216f57e99621708b09dcb3dcccbd23
-data.prod.tprod: 'No'
-data.psigma.order: 'No'
-data.qpf.multivariate.basic: 'No'
-data.qpf.multivariate.constructions.cofix: 'No'
-data.qpf.multivariate.constructions.comp: 'No'
-data.qpf.multivariate.constructions.const: 'No'
-data.qpf.multivariate.constructions.fix: 'No'
-data.qpf.multivariate.constructions.prj: 'No'
-data.qpf.multivariate.constructions.quot: 'No'
-data.qpf.multivariate.constructions.sigma: 'No'
-data.qpf.multivariate.default: 'No'
-data.qpf.univariate.basic: 'No'
-data.quot: Yes mathlib4#559 c4658a649d216f57e99621708b09dcb3dcccbd23
-data.rat.basic: 'No'
-data.rat.cast: 'No'
-data.rat.default: 'No'
-data.rat.defs: 'No'
-data.rat.denumerable: 'No'
-data.rat.encodable: 'No'
-data.rat.floor: 'No'
-data.rat.init: Yes mathlib4#575 cead93130da7100f8a9fe22ee210f7636a91168f
-data.rat.lemmas: 'No'
-data.rat.meta_defs: 'No'
-data.rat.nnrat: 'No'
-data.rat.order: 'No'
-data.rat.sqrt: 'No'
-data.rbmap.basic: No WIP @digama
-data.rbmap.default: No WIP @digama
-data.rbtree.basic: No WIP @digama
-data.rbtree.default: No WIP @digama
-data.rbtree.default_lt: No WIP @digama
-data.rbtree.find: No WIP @digama
-data.rbtree.init: No WIP @digama
-data.rbtree.insert: No WIP @digama
-data.rbtree.main: No WIP @digama
-data.rbtree.min_max: No WIP @digama
-data.real.basic: 'No'
-data.real.cardinality: 'No'
-data.real.cau_seq: 'No'
-data.real.cau_seq_completion: 'No'
-data.real.conjugate_exponents: 'No'
-data.real.enat_ennreal: 'No'
-data.real.ennreal: 'No'
-data.real.ereal: 'No'
-data.real.golden_ratio: 'No'
-data.real.hyperreal: 'No'
-data.real.irrational: 'No'
-data.real.nnreal: 'No'
-data.real.pi.bounds: 'No'
-data.real.pi.leibniz: 'No'
-data.real.pi.wallis: 'No'
-data.real.pointwise: 'No'
-data.real.sign: 'No'
-data.real.sqrt: 'No'
-data.rel: 'No'
-data.semiquot: 'No'
-data.seq.computation: 'No'
-data.seq.parallel: 'No'
-data.seq.seq: 'No'
-data.seq.wseq: 'No'
-data.set.Union_lift: 'No'
-data.set.accumulate: 'No'
-data.set.basic: 'No'
-data.set.constructions: 'No'
-data.set.countable: 'No'
-data.set.default: 'No'
-data.set.enumerate: 'No'
-data.set.equitable: 'No'
-data.set.finite: 'No'
-data.set.function: 'No'
-data.set.functor: 'No'
-data.set.intervals.basic: 'No'
-data.set.intervals.default: 'No'
-data.set.intervals.disjoint: 'No'
-data.set.intervals.group: 'No'
-data.set.intervals.image_preimage: 'No'
-data.set.intervals.infinite: 'No'
-data.set.intervals.instances: 'No'
-data.set.intervals.monotone: 'No'
-data.set.intervals.ord_connected: 'No'
-data.set.intervals.ord_connected_component: 'No'
-data.set.intervals.order_iso: 'No'
-data.set.intervals.pi: 'No'
-data.set.intervals.proj_Icc: 'No'
-data.set.intervals.surj_on: 'No'
-data.set.intervals.unordered_interval: 'No'
-data.set.intervals.with_bot_top: 'No'
-data.set.lattice: 'No'
-data.set.mul_antidiagonal: 'No'
-data.set.opposite: 'No'
-data.set.pairwise: 'No'
-data.set.pointwise: 'No'
-data.set.pointwise.basic: 'No'
-data.set.pointwise.big_operators: 'No'
-data.set.pointwise.interval: 'No'
-data.set.pointwise.support: 'No'
-data.set.prod: 'No'
-data.set.semiring: 'No'
-data.set.sigma: 'No'
-data.set_like.basic: 'No'
-data.set_like.fintype: 'No'
-data.setoid.basic: 'No'
-data.setoid.partition: 'No'
-data.sigma.basic: Yes mathlib4#479 9a146627e88b70ff111ac1ad50c7648f71d2a181
-data.sigma.default: 'No'
-data.sigma.interval: 'No'
-data.sigma.lex: No PRed as mathlib4#646 fd47bdf09e90f553519c712378e651975fe8c829
-data.sigma.order: 'No'
-data.sign: 'No'
-data.stream.defs: 'No PRed as mathlib4#665 39af7d3bf61a98e928812dbc3e16f4ea8b795ca3'
-data.stream.init: 'No'
-data.string.basic: 'No'
-data.string.defs: 'No'
-data.subtype: Yes mathlib4#546 c4658a649d216f57e99621708b09dcb3dcccbd23
-data.sum.basic: Yes mathlib4#497 3fbddc20fee0234add04708c7de3a0df7c2a2b6e
-data.sum.interval: 'No'
-data.sum.order: 'No'
-data.sym.basic: 'No'
-data.sym.card: 'No'
-data.sym.sym2: 'No'
-data.tree: 'No'
-data.two_pointing: "No WIP Ya\xEBl"
-data.typevec: 'No'
-data.ulift: 'No'
-data.vector.basic: 'No'
-data.vector.mem: 'No'
-data.vector.zip: 'No'
-data.vector3: No WIP Thomas
-data.zmod.algebra: 'No'
-data.zmod.basic: 'No'
-data.zmod.coprime: 'No'
-data.zmod.defs: 'No'
-data.zmod.parity: 'No'
-data.zmod.quotient: 'No'
-deprecated.group: 'No'
-deprecated.ring: 'No'
-deprecated.subfield: 'No'
-deprecated.subgroup: 'No'
-deprecated.submonoid: 'No'
-deprecated.subring: 'No'
-dynamics.circle.rotation_number.translation_number: 'No'
-dynamics.ergodic.conservative: 'No'
-dynamics.ergodic.ergodic: 'No'
-dynamics.ergodic.measure_preserving: 'No'
-dynamics.fixed_points.basic: 'No'
-dynamics.fixed_points.topology: 'No'
-dynamics.flow: 'No'
-dynamics.minimal: 'No'
-dynamics.omega_limit: 'No'
-dynamics.periodic_pts: 'No'
-field_theory.abel_ruffini: 'No'
-field_theory.adjoin: 'No'
-field_theory.cardinality: 'No'
-field_theory.chevalley_warning: 'No'
-field_theory.finite.basic: 'No'
-field_theory.finite.galois_field: 'No'
-field_theory.finite.polynomial: 'No'
-field_theory.finite.trace: 'No'
-field_theory.finiteness: 'No'
-field_theory.fixed: 'No'
-field_theory.galois: 'No'
-field_theory.intermediate_field: 'No'
-field_theory.is_alg_closed.algebraic_closure: 'No'
-field_theory.is_alg_closed.basic: 'No'
-field_theory.is_alg_closed.classification: 'No'
-field_theory.krull_topology: 'No'
-field_theory.laurent: 'No'
-field_theory.minpoly: 'No'
-field_theory.mv_polynomial: 'No'
-field_theory.normal: 'No'
-field_theory.perfect_closure: 'No'
-field_theory.polynomial_galois_group: 'No'
-field_theory.primitive_element: 'No'
-field_theory.ratfunc: 'No'
-field_theory.separable: 'No'
-field_theory.separable_degree: 'No'
-field_theory.splitting_field: 'No'
-field_theory.subfield: 'No'
-field_theory.tower: 'No'
-geometry.euclidean.angle.oriented.affine: 'No'
-geometry.euclidean.angle.oriented.basic: 'No'
-geometry.euclidean.angle.sphere: 'No'
-geometry.euclidean.angle.unoriented.affine: 'No'
-geometry.euclidean.angle.unoriented.basic: 'No'
-geometry.euclidean.angle.unoriented.right_angle: 'No'
-geometry.euclidean.basic: 'No'
-geometry.euclidean.circumcenter: 'No'
-geometry.euclidean.default: 'No'
-geometry.euclidean.inversion: 'No'
-geometry.euclidean.monge_point: 'No'
-geometry.euclidean.oriented_angle: 'No'
-geometry.euclidean.sphere: 'No'
-geometry.euclidean.triangle: 'No'
-geometry.manifold.algebra.left_invariant_derivation: 'No'
-geometry.manifold.algebra.lie_group: 'No'
-geometry.manifold.algebra.monoid: 'No'
-geometry.manifold.algebra.smooth_functions: 'No'
-geometry.manifold.algebra.structures: 'No'
-geometry.manifold.bump_function: 'No'
-geometry.manifold.charted_space: 'No'
-geometry.manifold.complex: 'No'
-geometry.manifold.conformal_groupoid: 'No'
-geometry.manifold.cont_mdiff: 'No'
-geometry.manifold.cont_mdiff_map: 'No'
-geometry.manifold.cont_mdiff_mfderiv: 'No'
-geometry.manifold.derivation_bundle: 'No'
-geometry.manifold.diffeomorph: 'No'
-geometry.manifold.instances.real: 'No'
-geometry.manifold.instances.sphere: 'No'
-geometry.manifold.instances.units_of_normed_algebra: 'No'
-geometry.manifold.local_invariant_properties: 'No'
-geometry.manifold.metrizable: 'No'
-geometry.manifold.mfderiv: 'No'
-geometry.manifold.partition_of_unity: 'No'
-geometry.manifold.smooth_manifold_with_corners: 'No'
-geometry.manifold.tangent_bundle: 'No'
-geometry.manifold.whitney_embedding: 'No'
-group_theory.abelianization: 'No'
-group_theory.archimedean: 'No'
-group_theory.commensurable: 'No'
-group_theory.commutator: 'No'
-group_theory.commuting_probability: 'No'
-group_theory.complement: 'No'
-group_theory.congruence: 'No'
-group_theory.coset: 'No'
-group_theory.divisible: 'No'
-group_theory.double_coset: 'No'
-group_theory.eckmann_hilton: No PRed as mathlib4#626
-group_theory.exponent: 'No'
-group_theory.finite_abelian: 'No'
-group_theory.finiteness: 'No'
-group_theory.free_abelian_group: 'No'
-group_theory.free_abelian_group_finsupp: 'No'
-group_theory.free_group: 'No'
-group_theory.free_product: 'No'
-group_theory.group_action.basic: 'No'
-group_theory.group_action.big_operators: 'No'
-group_theory.group_action.conj_act: 'No'
-group_theory.group_action.default: 'No'
-group_theory.group_action.defs: 'No'
-group_theory.group_action.embedding: 'No'
-group_theory.group_action.fixing_subgroup: 'No'
-group_theory.group_action.group: 'No'
-group_theory.group_action.opposite: 'No'
-group_theory.group_action.option: 'No'
-group_theory.group_action.pi: 'No'
-group_theory.group_action.prod: 'No'
-group_theory.group_action.quotient: 'No'
-group_theory.group_action.sigma: 'No'
-group_theory.group_action.sub_mul_action: 'No'
-group_theory.group_action.sub_mul_action.pointwise: 'No'
-group_theory.group_action.sum: 'No'
-group_theory.group_action.units: 'No'
-group_theory.index: 'No'
-group_theory.is_free_group: 'No'
-group_theory.monoid_localization: 'No'
-group_theory.nielsen_schreier: 'No'
-group_theory.nilpotent: 'No'
-group_theory.noncomm_pi_coprod: 'No'
-group_theory.order_of_element: 'No'
-group_theory.p_group: 'No'
-group_theory.perm.basic: 'No'
-group_theory.perm.cycle.basic: 'No'
-group_theory.perm.cycle.concrete: 'No'
-group_theory.perm.cycle.type: 'No'
-group_theory.perm.fin: 'No'
-group_theory.perm.list: 'No'
-group_theory.perm.option: 'No'
-group_theory.perm.sign: 'No'
-group_theory.perm.subgroup: 'No'
-group_theory.perm.support: 'No'
-group_theory.perm.via_embedding: 'No'
-group_theory.presented_group: 'No'
-group_theory.quotient_group: 'No'
-group_theory.schreier: 'No'
-group_theory.schur_zassenhaus: 'No'
-group_theory.semidirect_product: 'No'
-group_theory.solvable: 'No'
-group_theory.specific_groups.alternating: 'No'
-group_theory.specific_groups.cyclic: 'No'
-group_theory.specific_groups.dihedral: 'No'
-group_theory.specific_groups.quaternion: 'No'
-group_theory.subgroup.basic: 'No'
-group_theory.subgroup.pointwise: 'No'
-group_theory.submonoid.basic: 'No'
-group_theory.submonoid.center: 'No'
-group_theory.submonoid.centralizer: 'No'
-group_theory.submonoid.default: 'No'
-group_theory.submonoid.inverses: 'No'
-group_theory.submonoid.membership: 'No'
-group_theory.submonoid.operations: 'No'
-group_theory.submonoid.pointwise: 'No'
-group_theory.subsemigroup.basic: 'No'
-group_theory.subsemigroup.center: 'No'
-group_theory.subsemigroup.centralizer: 'No'
-group_theory.subsemigroup.membership: 'No'
-group_theory.subsemigroup.operations: 'No'
-group_theory.sylow: 'No'
-group_theory.torsion: 'No'
-group_theory.transfer: 'No'
-information_theory.hamming: 'No'
-lean_core.data.buffer: 'No'
-lean_core.data.buffer.parser: 'No'
-lean_core.data.dlist: 'No'
-lean_core.data.vector: 'No'
-linear_algebra.adic_completion: 'No'
-linear_algebra.affine_space.affine_equiv: 'No'
-linear_algebra.affine_space.affine_map: 'No'
-linear_algebra.affine_space.affine_subspace: 'No'
-linear_algebra.affine_space.basic: 'No'
-linear_algebra.affine_space.basis: 'No'
-linear_algebra.affine_space.combination: 'No'
-linear_algebra.affine_space.finite_dimensional: 'No'
-linear_algebra.affine_space.independent: 'No'
-linear_algebra.affine_space.midpoint: 'No'
-linear_algebra.affine_space.ordered: 'No'
-linear_algebra.affine_space.pointwise: 'No'
-linear_algebra.affine_space.restrict: 'No'
-linear_algebra.affine_space.slope: 'No'
-linear_algebra.alternating: 'No'
-linear_algebra.annihilating_polynomial: 'No'
-linear_algebra.basic: 'No'
-linear_algebra.basis: 'No'
-linear_algebra.bilinear_form: 'No'
-linear_algebra.bilinear_map: 'No'
-linear_algebra.charpoly.basic: 'No'
-linear_algebra.charpoly.to_matrix: 'No'
-linear_algebra.clifford_algebra.basic: 'No'
-linear_algebra.clifford_algebra.conjugation: 'No'
-linear_algebra.clifford_algebra.contraction: 'No'
-linear_algebra.clifford_algebra.default: 'No'
-linear_algebra.clifford_algebra.equivs: 'No'
-linear_algebra.clifford_algebra.even: 'No'
-linear_algebra.clifford_algebra.even_equiv: 'No'
-linear_algebra.clifford_algebra.fold: 'No'
-linear_algebra.clifford_algebra.grading: 'No'
-linear_algebra.clifford_algebra.star: 'No'
-linear_algebra.coevaluation: 'No'
-linear_algebra.contraction: 'No'
-linear_algebra.cross_product: 'No'
-linear_algebra.default: 'No'
-linear_algebra.determinant: 'No'
-linear_algebra.dfinsupp: 'No'
-linear_algebra.dimension: 'No'
-linear_algebra.direct_sum.finsupp: 'No'
-linear_algebra.direct_sum.tensor_product: 'No'
-linear_algebra.dual: 'No'
-linear_algebra.eigenspace: 'No'
-linear_algebra.exterior_algebra.basic: 'No'
-linear_algebra.exterior_algebra.grading: 'No'
-linear_algebra.exterior_algebra.of_alternating: 'No'
-linear_algebra.finite_dimensional: 'No'
-linear_algebra.finrank: 'No'
-linear_algebra.finsupp: 'No'
-linear_algebra.finsupp_vector_space: 'No'
-linear_algebra.free_algebra: 'No'
-linear_algebra.free_module.basic: 'No'
-linear_algebra.free_module.finite.basic: 'No'
-linear_algebra.free_module.finite.matrix: 'No'
-linear_algebra.free_module.finite.rank: 'No'
-linear_algebra.free_module.ideal_quotient: 'No'
-linear_algebra.free_module.pid: 'No'
-linear_algebra.free_module.rank: 'No'
-linear_algebra.free_module.strong_rank_condition: 'No'
-linear_algebra.general_linear_group: 'No'
-linear_algebra.invariant_basis_number: 'No'
-linear_algebra.isomorphisms: 'No'
-linear_algebra.lagrange: 'No'
-linear_algebra.linear_independent: 'No'
-linear_algebra.linear_pmap: 'No'
-linear_algebra.matrix.absolute_value: 'No'
-linear_algebra.matrix.adjugate: 'No'
-linear_algebra.matrix.basis: 'No'
-linear_algebra.matrix.bilinear_form: 'No'
-linear_algebra.matrix.block: 'No'
-linear_algebra.matrix.charpoly.basic: 'No'
-linear_algebra.matrix.charpoly.coeff: 'No'
-linear_algebra.matrix.charpoly.finite_field: 'No'
-linear_algebra.matrix.charpoly.linear_map: 'No'
-linear_algebra.matrix.charpoly.minpoly: 'No'
-linear_algebra.matrix.circulant: 'No'
-linear_algebra.matrix.default: 'No'
-linear_algebra.matrix.determinant: 'No'
-linear_algebra.matrix.diagonal: 'No'
-linear_algebra.matrix.dot_product: 'No'
-linear_algebra.matrix.dual: 'No'
-linear_algebra.matrix.finite_dimensional: 'No'
-linear_algebra.matrix.hermitian: 'No'
-linear_algebra.matrix.invariant_basis_number: 'No'
-linear_algebra.matrix.is_diag: 'No'
-linear_algebra.matrix.ldl: 'No'
-linear_algebra.matrix.mv_polynomial: 'No'
-linear_algebra.matrix.nondegenerate: 'No'
-linear_algebra.matrix.nonsingular_inverse: 'No'
-linear_algebra.matrix.orthogonal: 'No'
-linear_algebra.matrix.polynomial: 'No'
-linear_algebra.matrix.pos_def: 'No'
-linear_algebra.matrix.reindex: 'No'
-linear_algebra.matrix.schur_complement: 'No'
-linear_algebra.matrix.sesquilinear_form: 'No'
-linear_algebra.matrix.spectrum: 'No'
-linear_algebra.matrix.symmetric: 'No'
-linear_algebra.matrix.to_lin: 'No'
-linear_algebra.matrix.to_linear_equiv: 'No'
-linear_algebra.matrix.trace: 'No'
-linear_algebra.matrix.transvection: 'No'
-linear_algebra.matrix.zpow: 'No'
-linear_algebra.multilinear.basic: 'No'
-linear_algebra.multilinear.basis: 'No'
-linear_algebra.multilinear.finite_dimensional: 'No'
-linear_algebra.multilinear.tensor_product: 'No'
-linear_algebra.orientation: 'No'
-linear_algebra.pi: 'No'
-linear_algebra.pi_tensor_product: 'No'
-linear_algebra.prod: 'No'
-linear_algebra.projection: 'No'
-linear_algebra.projective_space.basic: 'No'
-linear_algebra.projective_space.independence: 'No'
-linear_algebra.projective_space.subspace: 'No'
-linear_algebra.quadratic_form.basic: 'No'
-linear_algebra.quadratic_form.complex: 'No'
-linear_algebra.quadratic_form.isometry: 'No'
-linear_algebra.quadratic_form.prod: 'No'
-linear_algebra.quadratic_form.real: 'No'
-linear_algebra.quotient: 'No'
-linear_algebra.quotient_pi: 'No'
-linear_algebra.ray: 'No'
-linear_algebra.sesquilinear_form: 'No'
-linear_algebra.smodeq: 'No'
-linear_algebra.span: 'No'
-linear_algebra.special_linear_group: 'No'
-linear_algebra.std_basis: 'No'
-linear_algebra.symplectic_group: 'No'
-linear_algebra.tensor_algebra.basic: 'No'
-linear_algebra.tensor_algebra.grading: 'No'
-linear_algebra.tensor_power: 'No'
-linear_algebra.tensor_product: 'No'
-linear_algebra.tensor_product_basis: 'No'
-linear_algebra.trace: 'No'
-linear_algebra.unitary_group: 'No'
-linear_algebra.vandermonde: 'No'
-logic.basic: Yes mathlib4#484 eed79d6e62369f3c24f6ff5caf170d19c918cee4
-logic.denumerable: 'No'
-logic.embedding: 'No'
-logic.embedding.basic: 'No'
-logic.embedding.set: 'No'
-logic.encodable.basic: 'No'
-logic.encodable.lattice: 'No'
-logic.equiv.basic: 'No: PRd as mathlib4#631'
-logic.equiv.defs: Yes mathlib4#550 c4658a649d216f57e99621708b09dcb3dcccbd23
-logic.equiv.embedding: 'No'
-logic.equiv.fin: 'No'
-logic.equiv.fintype: 'No'
-logic.equiv.functor: 'No'
-logic.equiv.list: 'No'
-logic.equiv.local_equiv: 'No'
-logic.equiv.nat: 'No'
-logic.equiv.option: 'No'
-logic.equiv.set: 'No'
-logic.equiv.transfer_instance: 'No'
-logic.function.basic: Yes mathlib4#511 bcf8d82b01a7bbb05939239f1686650da0f5ee13
-logic.function.conjugate: Yes mathlib4#533 c4658a649d216f57e99621708b09dcb3dcccbd23
-logic.function.iterate: Yes mathlib4#585 c4658a649d216f57e99621708b09dcb3dcccbd23
-logic.hydra: 'No'
-logic.is_empty: Yes mathlib4#486 c4658a649d216f57e99621708b09dcb3dcccbd23
-logic.lemmas: Yes mathlib4#537 bf3b52dac99ef3ef05166c9a15a9e5717297ea4b
-logic.nonempty: Yes mathlib4#487 c4658a649d216f57e99621708b09dcb3dcccbd23
-logic.nontrivial: Yes mathlib4#547 4b78839792dd797d1be87cb2fd8c1206a878224b
-logic.pairwise: Yes mathlib4#622 c4658a649d216f57e99621708b09dcb3dcccbd23
-logic.relation: Yes mathlib4#565 c4658a649d216f57e99621708b09dcb3dcccbd23
-logic.relator: Yes mathlib4#385 c4658a649d216f57e99621708b09dcb3dcccbd23
-logic.small: 'No'
-logic.small.basic: 'No'
-logic.small.list: 'No'
-logic.unique: Yes mathlib4#512 c4658a649d216f57e99621708b09dcb3dcccbd23
-measure_theory.card_measurable_space: 'No'
-measure_theory.category.Meas: 'No'
-measure_theory.constructions.borel_space: 'No'
-measure_theory.constructions.pi: 'No'
-measure_theory.constructions.polish: 'No'
-measure_theory.constructions.prod: 'No'
-measure_theory.covering.besicovitch: 'No'
-measure_theory.covering.besicovitch_vector_space: 'No'
-measure_theory.covering.density_theorem: 'No'
-measure_theory.covering.differentiation: 'No'
-measure_theory.covering.one_dim: 'No'
-measure_theory.covering.vitali: 'No'
-measure_theory.covering.vitali_family: 'No'
-measure_theory.decomposition.jordan: 'No'
-measure_theory.decomposition.lebesgue: 'No'
-measure_theory.decomposition.radon_nikodym: 'No'
-measure_theory.decomposition.signed_hahn: 'No'
-measure_theory.decomposition.unsigned_hahn: 'No'
-measure_theory.function.ae_eq_fun: 'No'
-measure_theory.function.ae_eq_of_integral: 'No'
-measure_theory.function.ae_measurable_order: 'No'
-measure_theory.function.ae_measurable_sequence: 'No'
-measure_theory.function.conditional_expectation.basic: 'No'
-measure_theory.function.conditional_expectation.indicator: 'No'
-measure_theory.function.conditional_expectation.real: 'No'
-measure_theory.function.continuous_map_dense: 'No'
-measure_theory.function.convergence_in_measure: 'No'
-measure_theory.function.egorov: 'No'
-measure_theory.function.ess_sup: 'No'
-measure_theory.function.floor: 'No'
-measure_theory.function.jacobian: 'No'
-measure_theory.function.l1_space: 'No'
-measure_theory.function.l2_space: 'No'
-measure_theory.function.locally_integrable: 'No'
-measure_theory.function.lp_order: 'No'
-measure_theory.function.lp_space: 'No'
-measure_theory.function.simple_func_dense: 'No'
-measure_theory.function.simple_func_dense_lp: 'No'
-measure_theory.function.special_functions: 'No'
-measure_theory.function.special_functions.arctan: 'No'
-measure_theory.function.special_functions.basic: 'No'
-measure_theory.function.special_functions.inner: 'No'
-measure_theory.function.strongly_measurable: 'No'
-measure_theory.function.strongly_measurable.basic: 'No'
-measure_theory.function.strongly_measurable.inner: 'No'
-measure_theory.function.strongly_measurable.lp: 'No'
-measure_theory.function.strongly_measurable_lp: 'No'
-measure_theory.function.uniform_integrable: 'No'
-measure_theory.group.action: 'No'
-measure_theory.group.arithmetic: 'No'
-measure_theory.group.fundamental_domain: 'No'
-measure_theory.group.integration: 'No'
-measure_theory.group.measurable_equiv: 'No'
-measure_theory.group.measure: 'No'
-measure_theory.group.pointwise: 'No'
-measure_theory.group.prod: 'No'
-measure_theory.integral.average: 'No'
-measure_theory.integral.bochner: 'No'
-measure_theory.integral.circle_integral: 'No'
-measure_theory.integral.circle_transform: 'No'
-measure_theory.integral.divergence_theorem: 'No'
-measure_theory.integral.exp_decay: 'No'
-measure_theory.integral.integrable_on: 'No'
-measure_theory.integral.integral_eq_improper: 'No'
-measure_theory.integral.interval_average: 'No'
-measure_theory.integral.interval_integral: 'No'
-measure_theory.integral.layercake: 'No'
-measure_theory.integral.lebesgue: 'No'
-measure_theory.integral.mean_inequalities: 'No'
-measure_theory.integral.periodic: 'No'
-measure_theory.integral.riesz_markov_kakutani: 'No'
-measure_theory.integral.set_integral: 'No'
-measure_theory.integral.set_to_l1: 'No'
-measure_theory.integral.torus_integral: 'No'
-measure_theory.integral.vitali_caratheodory: 'No'
-measure_theory.lattice: 'No'
-measure_theory.measurable_space: 'No'
-measure_theory.measurable_space_def: 'No'
-measure_theory.measure.ae_disjoint: 'No'
-measure_theory.measure.ae_measurable: 'No'
-measure_theory.measure.complex: 'No'
-measure_theory.measure.complex_lebesgue: 'No'
-measure_theory.measure.content: 'No'
-measure_theory.measure.doubling: 'No'
-measure_theory.measure.finite_measure: 'No'
-measure_theory.measure.finite_measure_weak_convergence: 'No'
-measure_theory.measure.giry_monad: 'No'
-measure_theory.measure.haar: 'No'
-measure_theory.measure.haar_lebesgue: 'No'
-measure_theory.measure.haar_quotient: 'No'
-measure_theory.measure.hausdorff: 'No'
-measure_theory.measure.lebesgue: 'No'
-measure_theory.measure.measure_space: 'No'
-measure_theory.measure.measure_space_def: 'No'
-measure_theory.measure.mutually_singular: 'No'
-measure_theory.measure.null_measurable: 'No'
-measure_theory.measure.open_pos: 'No'
-measure_theory.measure.outer_measure: 'No'
-measure_theory.measure.portmanteau: 'No'
-measure_theory.measure.probability_measure: 'No'
-measure_theory.measure.regular: 'No'
-measure_theory.measure.stieltjes: 'No'
-measure_theory.measure.sub: 'No'
-measure_theory.measure.vector_measure: 'No'
-measure_theory.measure.with_density_vector_measure: 'No'
-measure_theory.pi_system: 'No'
-measure_theory.tactic: 'No'
-model_theory.basic: 'No'
-model_theory.bundled: 'No'
-model_theory.definability: 'No'
-model_theory.direct_limit: 'No'
-model_theory.elementary_maps: 'No'
-model_theory.encoding: 'No'
-model_theory.finitely_generated: 'No'
-model_theory.fraisse: 'No'
-model_theory.graph: 'No'
-model_theory.language_map: 'No'
-model_theory.order: 'No'
-model_theory.quotients: 'No'
-model_theory.satisfiability: 'No'
-model_theory.semantics: 'No'
-model_theory.skolem: 'No'
-model_theory.substructures: 'No'
-model_theory.syntax: 'No'
-model_theory.types: 'No'
-model_theory.ultraproducts: 'No'
-number_theory.ADE_inequality: 'No'
-number_theory.arithmetic_function: 'No'
-number_theory.basic: 'No'
-number_theory.bernoulli: 'No'
-number_theory.bernoulli_polynomials: 'No'
-number_theory.bertrand: 'No'
-number_theory.class_number.admissible_abs: 'No'
-number_theory.class_number.admissible_absolute_value: 'No'
-number_theory.class_number.admissible_card_pow_degree: 'No'
-number_theory.class_number.finite: 'No'
-number_theory.class_number.function_field: 'No'
-number_theory.cyclotomic.basic: 'No'
-number_theory.cyclotomic.discriminant: 'No'
-number_theory.cyclotomic.gal: 'No'
-number_theory.cyclotomic.primitive_roots: 'No'
-number_theory.cyclotomic.rat: 'No'
-number_theory.dioph: 'No'
-number_theory.divisors: 'No'
-number_theory.fermat4: 'No'
-number_theory.frobenius_number: 'No'
-number_theory.function_field: 'No'
-number_theory.kummer_dedekind: 'No'
-number_theory.l_series: 'No'
-number_theory.legendre_symbol.add_character: 'No'
-number_theory.legendre_symbol.gauss_eisenstein_lemmas: 'No'
-number_theory.legendre_symbol.gauss_sum: 'No'
-number_theory.legendre_symbol.jacobi_symbol: 'No'
-number_theory.legendre_symbol.mul_character: 'No'
-number_theory.legendre_symbol.norm_num: 'No'
-number_theory.legendre_symbol.quadratic_char: 'No'
-number_theory.legendre_symbol.quadratic_reciprocity: 'No'
-number_theory.legendre_symbol.zmod_char: 'No'
-number_theory.liouville.basic: 'No'
-number_theory.liouville.liouville_constant: 'No'
-number_theory.liouville.liouville_with: 'No'
-number_theory.liouville.measure: 'No'
-number_theory.liouville.residual: 'No'
-number_theory.lucas_lehmer: 'No'
-number_theory.lucas_primality: 'No'
-number_theory.modular: 'No'
-number_theory.modular_forms.congruence_subgroups: 'No'
-number_theory.modular_forms.slash_actions: 'No'
-number_theory.multiplicity: 'No'
-number_theory.number_field.basic: 'No'
-number_theory.number_field.class_number: 'No'
-number_theory.number_field.embeddings: 'No'
-number_theory.padics.default: 'No'
-number_theory.padics.hensel: 'No'
-number_theory.padics.padic_integers: 'No'
-number_theory.padics.padic_norm: 'No'
-number_theory.padics.padic_numbers: 'No'
-number_theory.padics.padic_val: 'No'
-number_theory.padics.ring_homs: 'No'
-number_theory.pell: 'No'
-number_theory.prime_counting: 'No'
-number_theory.primes_congruent_one: 'No'
-number_theory.primorial: 'No'
-number_theory.pythagorean_triples: 'No'
-number_theory.ramification_inertia: 'No'
-number_theory.sum_four_squares: 'No'
-number_theory.sum_two_squares: 'No'
-number_theory.von_mangoldt: 'No'
-number_theory.wilson: 'No'
-number_theory.zsqrtd.basic: 'No'
-number_theory.zsqrtd.gaussian_int: 'No'
-number_theory.zsqrtd.to_real: 'No'
-order.antichain: 'No'
-order.antisymmetrization: 'No'
-order.atoms: 'No'
-order.basic: Yes mathlib4#556 77b0b36c9b50a698f396e9e10b0c524c76e7040c
-order.boolean_algebra: 'No'
-order.bounded: 'No'
-order.bounded_order: 'No'
-order.bounds: 'No'
-order.bounds.basic: 'No'
-order.bounds.order_iso: 'No'
-order.category.BoolAlg: 'No'
-order.category.BoundedDistribLattice: 'No'
-order.category.BoundedLattice: 'No'
-order.category.BoundedOrder: 'No'
-order.category.CompleteLattice: 'No'
-order.category.DistribLattice: 'No'
-order.category.FinBoolAlg: 'No'
-order.category.FinPartialOrder: 'No'
-order.category.Frame: 'No'
-order.category.HeytAlg: 'No'
-order.category.Lattice: 'No'
-order.category.LinearOrder: 'No'
-order.category.NonemptyFinLinOrd: 'No'
-order.category.PartialOrder: 'No'
-order.category.Preorder: 'No'
-order.category.Semilattice: 'No'
-order.category.omega_complete_partial_order: 'No'
-order.chain: 'No'
-order.circular: 'No'
-order.closure: 'No'
-order.compactly_generated: 'No'
-order.compare: Yes mathlib4#569 c4658a649d216f57e99621708b09dcb3dcccbd23
-order.complete_boolean_algebra: 'No'
-order.complete_lattice: 'No'
-order.complete_lattice_intervals: 'No'
-order.concept: 'No'
-order.conditionally_complete_lattice: 'No'
-order.copy: 'No'
-order.countable_dense_linear_order: 'No'
-order.cover: 'No'
-order.default: 'No'
-order.directed: 'No'
-order.disjointed: 'No'
-order.extension: 'No'
-order.extension.linear: 'No'
-order.extension.well: 'No'
-order.filter.archimedean: 'No'
-order.filter.at_top_bot: 'No'
-order.filter.bases: 'No'
-order.filter.basic: 'No'
-order.filter.cofinite: 'No'
-order.filter.countable_Inter: 'No'
-order.filter.curry: 'No'
-order.filter.default: 'No'
-order.filter.ennreal: 'No'
-order.filter.extr: 'No'
-order.filter.filter_product: 'No'
-order.filter.germ: 'No'
-order.filter.indicator_function: 'No'
-order.filter.interval: 'No'
-order.filter.lift: 'No'
-order.filter.modeq: 'No'
-order.filter.n_ary: 'No'
-order.filter.partial: 'No'
-order.filter.pi: 'No'
-order.filter.pointwise: 'No'
-order.filter.prod: 'No'
-order.filter.small_sets: 'No'
-order.filter.ultrafilter: 'No'
-order.filter.zero_and_bounded_at_filter: 'No'
-order.fixed_points: 'No'
-order.galois_connection: 'No'
-order.game_add: 'Yes mathlib4#645 fd47bdf09e90f553519c712378e651975fe8c829'
-order.grade: 'No'
-order.heyting.basic: 'No'
-order.heyting.boundary: 'No'
-order.heyting.hom: 'No'
-order.heyting.regular: 'No'
-order.hom.basic: 'No'
-order.hom.bounded: 'No'
-order.hom.complete_lattice: 'No'
-order.hom.lattice: 'No'
-order.hom.order: 'No'
-order.hom.set: 'No'
-order.ideal: 'No'
-order.initial_seg: 'No'
-order.interval: 'No'
-order.iterate: 'No: PRd as #648 fd47bdf09e90f553519c712378e651975fe8c829'
-order.jordan_holder: 'No'
-order.lattice: No WIP mathlib4#642
-order.lattice_intervals: 'No'
-order.liminf_limsup: 'No'
-order.locally_finite: 'No'
-order.max: Yes mathlib4#567 c4658a649d216f57e99621708b09dcb3dcccbd23
-order.min_max: 'No'
-order.minimal: 'No'
-order.modular_lattice: 'No'
-order.monotone: Yes mathlib4#591 c4658a649d216f57e99621708b09dcb3dcccbd23
-order.monovary: 'No'
-order.omega_complete_partial_order: 'No'
-order.ord_continuous: 'No'
-order.order_iso_nat: 'No'
-order.partial_sups: 'No'
-order.partition.equipartition: 'No'
-order.partition.finpartition: 'No'
-order.pfilter: 'No'
-order.prime_ideal: 'No'
-order.rel_classes: Yes mathlib4#560 c4658a649d216f57e99621708b09dcb3dcccbd23
-order.rel_iso: 'No'
-order.rel_iso.basic: 'No'
-order.rel_iso.group: 'No'
-order.rel_iso.set: 'No'
-order.semiconj_Sup: 'No'
-order.succ_pred.basic: 'No'
-order.succ_pred.interval_succ: 'No'
-order.succ_pred.limit: 'No'
-order.succ_pred.linear_locally_finite: 'No'
-order.succ_pred.relation: 'No'
-order.sup_indep: 'No'
-order.symm_diff: 'No'
-order.synonym: Yes mathlib4#562 c4658a649d216f57e99621708b09dcb3dcccbd23
-order.upper_lower: 'No'
-order.well_founded: 'No'
-order.well_founded_set: 'No'
-order.zorn: 'No'
-order.zorn_atoms: 'No'
-probability.borel_cantelli: 'No'
-probability.cond_count: 'No'
-probability.conditional_expectation: 'No'
-probability.conditional_probability: 'No'
-probability.density: 'No'
-probability.ident_distrib: 'No'
-probability.independence: 'No'
-probability.integration: 'No'
-probability.martingale.basic: 'No'
-probability.martingale.borel_cantelli: 'No'
-probability.martingale.centering: 'No'
-probability.martingale.convergence: 'No'
-probability.martingale.optional_stopping: 'No'
-probability.martingale.upcrossing: 'No'
-probability.moments: 'No'
-probability.notation: 'No'
-probability.probability_mass_function.basic: 'No'
-probability.probability_mass_function.constructions: 'No'
-probability.probability_mass_function.monad: 'No'
-probability.probability_mass_function.uniform: 'No'
-probability.process.adapted: 'No'
-probability.process.filtration: 'No'
-probability.process.hitting_time: 'No'
-probability.process.stopping: 'No'
-probability.strong_law: 'No'
-probability.variance: 'No'
-representation_theory.Action: 'No'
-representation_theory.Rep: 'No'
-representation_theory.basic: 'No'
-representation_theory.character: 'No'
-representation_theory.fdRep: 'No'
-representation_theory.group_cohomology_resolution: 'No'
-representation_theory.invariants: 'No'
-representation_theory.maschke: 'No'
-ring_theory.adjoin.basic: 'No'
-ring_theory.adjoin.default: 'No'
-ring_theory.adjoin.fg: 'No'
-ring_theory.adjoin.field: 'No'
-ring_theory.adjoin.power_basis: 'No'
-ring_theory.adjoin.tower: 'No'
-ring_theory.adjoin_root: 'No'
-ring_theory.algebra_tower: 'No'
-ring_theory.algebraic: 'No'
-ring_theory.algebraic_independent: 'No'
-ring_theory.artinian: 'No'
-ring_theory.bezout: 'No'
-ring_theory.chain_of_divisors: 'No'
-ring_theory.class_group: 'No'
-ring_theory.coprime.basic: 'No'
-ring_theory.coprime.ideal: 'No'
-ring_theory.coprime.lemmas: 'No'
-ring_theory.dedekind_domain.S_integer: 'No'
-ring_theory.dedekind_domain.adic_valuation: 'No'
-ring_theory.dedekind_domain.basic: 'No'
-ring_theory.dedekind_domain.dvr: 'No'
-ring_theory.dedekind_domain.ideal: 'No'
-ring_theory.dedekind_domain.integral_closure: 'No'
-ring_theory.dedekind_domain.selmer_group: 'No'
-ring_theory.derivation: 'No'
-ring_theory.discrete_valuation_ring: 'No'
-ring_theory.discriminant: 'No'
-ring_theory.eisenstein_criterion: 'No'
-ring_theory.etale: 'No'
-ring_theory.euclidean_domain: 'No'
-ring_theory.filtration: 'No'
-ring_theory.finite_presentation: 'No'
-ring_theory.finite_type: 'No'
-ring_theory.finiteness: 'No'
-ring_theory.fintype: 'No'
-ring_theory.flat: 'No'
-ring_theory.fractional_ideal: 'No'
-ring_theory.free_comm_ring: 'No'
-ring_theory.free_ring: 'No'
-ring_theory.graded_algebra.basic: 'No'
-ring_theory.graded_algebra.homogeneous_ideal: 'No'
-ring_theory.graded_algebra.homogeneous_localization: 'No'
-ring_theory.graded_algebra.radical: 'No'
-ring_theory.hahn_series: 'No'
-ring_theory.henselian: 'No'
-ring_theory.ideal.basic: 'No'
-ring_theory.ideal.cotangent: 'No'
-ring_theory.ideal.idempotent_fg: 'No'
-ring_theory.ideal.local_ring: 'No'
-ring_theory.ideal.minimal_prime: 'No'
-ring_theory.ideal.norm: 'No'
-ring_theory.ideal.operations: 'No'
-ring_theory.ideal.over: 'No'
-ring_theory.ideal.prod: 'No'
-ring_theory.ideal.quotient: 'No'
-ring_theory.int.basic: 'No'
-ring_theory.integral_closure: 'No'
-ring_theory.integral_domain: 'No'
-ring_theory.integrally_closed: 'No'
-ring_theory.is_tensor_product: 'No'
-ring_theory.jacobson: 'No'
-ring_theory.jacobson_ideal: 'No'
-ring_theory.laurent_series: 'No'
-ring_theory.local_properties: 'No'
-ring_theory.localization.as_subring: 'No'
-ring_theory.localization.at_prime: 'No'
-ring_theory.localization.away: 'No'
-ring_theory.localization.basic: 'No'
-ring_theory.localization.cardinality: 'No'
-ring_theory.localization.fraction_ring: 'No'
-ring_theory.localization.ideal: 'No'
-ring_theory.localization.integer: 'No'
-ring_theory.localization.integral: 'No'
-ring_theory.localization.inv_submonoid: 'No'
-ring_theory.localization.localization_localization: 'No'
-ring_theory.localization.module: 'No'
-ring_theory.localization.num_denom: 'No'
-ring_theory.localization.submodule: 'No'
-ring_theory.matrix_algebra: 'No'
-ring_theory.multiplicity: 'No'
-ring_theory.mv_polynomial.basic: 'No'
-ring_theory.mv_polynomial.homogeneous: 'No'
-ring_theory.mv_polynomial.symmetric: 'No'
-ring_theory.mv_polynomial.tower: 'No'
-ring_theory.nakayama: 'No'
-ring_theory.nilpotent: 'No'
-ring_theory.noetherian: 'No'
-ring_theory.non_unital_subsemiring.basic: 'No'
-ring_theory.non_zero_divisors: 'No'
-ring_theory.norm: 'No'
-ring_theory.nullstellensatz: 'No'
-ring_theory.ore_localization.basic: 'No'
-ring_theory.ore_localization.ore_set: 'No'
-ring_theory.perfection: 'No'
-ring_theory.polynomial.basic: 'No'
-ring_theory.polynomial.bernstein: 'No'
-ring_theory.polynomial.chebyshev: 'No'
-ring_theory.polynomial.content: 'No'
-ring_theory.polynomial.cyclotomic.basic: 'No'
-ring_theory.polynomial.cyclotomic.eval: 'No'
-ring_theory.polynomial.default: 'No'
-ring_theory.polynomial.dickson: 'No'
-ring_theory.polynomial.eisenstein: 'No'
-ring_theory.polynomial.gauss_lemma: 'No'
-ring_theory.polynomial.opposites: 'No'
-ring_theory.polynomial.pochhammer: 'No'
-ring_theory.polynomial.rational_root: 'No'
-ring_theory.polynomial.scale_roots: 'No'
-ring_theory.polynomial.selmer: 'No'
-ring_theory.polynomial.tower: 'No'
-ring_theory.polynomial.vieta: 'No'
-ring_theory.polynomial_algebra: 'No'
-ring_theory.power_basis: 'No'
-ring_theory.power_series.basic: 'No'
-ring_theory.power_series.well_known: 'No'
-ring_theory.prime: 'No'
-ring_theory.principal_ideal_domain: 'No'
-ring_theory.rees_algebra: 'No'
-ring_theory.ring_hom.finite: 'No'
-ring_theory.ring_hom.finite_type: 'No'
-ring_theory.ring_hom.integral: 'No'
-ring_theory.ring_hom.surjective: 'No'
-ring_theory.ring_hom_properties: 'No'
-ring_theory.ring_invo: 'No'
-ring_theory.roots_of_unity: 'No'
-ring_theory.simple_module: 'No'
-ring_theory.subring.basic: 'No'
-ring_theory.subring.pointwise: 'No'
-ring_theory.subsemiring.basic: 'No'
-ring_theory.subsemiring.pointwise: 'No'
-ring_theory.tensor_product: 'No'
-ring_theory.trace: 'No'
-ring_theory.unique_factorization_domain: 'No'
-ring_theory.valuation.basic: 'No'
-ring_theory.valuation.extend_to_localization: 'No'
-ring_theory.valuation.integers: 'No'
-ring_theory.valuation.integral: 'No'
-ring_theory.valuation.tfae: 'No'
-ring_theory.valuation.valuation_ring: 'No'
-ring_theory.valuation.valuation_subring: 'No'
-ring_theory.witt_vector.basic: 'No'
-ring_theory.witt_vector.compare: 'No'
-ring_theory.witt_vector.defs: 'No'
-ring_theory.witt_vector.discrete_valuation_ring: 'No'
-ring_theory.witt_vector.domain: 'No'
-ring_theory.witt_vector.frobenius: 'No'
-ring_theory.witt_vector.frobenius_fraction_field: 'No'
-ring_theory.witt_vector.identities: 'No'
-ring_theory.witt_vector.init_tail: 'No'
-ring_theory.witt_vector.is_poly: 'No'
-ring_theory.witt_vector.isocrystal: 'No'
-ring_theory.witt_vector.mul_coeff: 'No'
-ring_theory.witt_vector.mul_p: 'No'
-ring_theory.witt_vector.structure_polynomial: 'No'
-ring_theory.witt_vector.teichmuller: 'No'
-ring_theory.witt_vector.truncated: 'No'
-ring_theory.witt_vector.verschiebung: 'No'
-ring_theory.witt_vector.witt_polynomial: 'No'
-set_theory.cardinal.basic: 'No'
-set_theory.cardinal.cofinality: 'No'
-set_theory.cardinal.continuum: 'No'
-set_theory.cardinal.divisibility: 'No'
-set_theory.cardinal.finite: 'No'
-set_theory.cardinal.ordinal: 'No'
-set_theory.cardinal.schroeder_bernstein: 'No'
-set_theory.game.basic: 'No'
-set_theory.game.birthday: 'No'
-set_theory.game.domineering: 'No'
-set_theory.game.impartial: 'No'
-set_theory.game.nim: 'No'
-set_theory.game.ordinal: 'No'
-set_theory.game.pgame: 'No'
-set_theory.game.short: 'No'
-set_theory.game.state: 'No'
-set_theory.lists: 'No'
-set_theory.ordinal.arithmetic: 'No'
-set_theory.ordinal.basic: 'No'
-set_theory.ordinal.cantor_normal_form: 'No'
-set_theory.ordinal.fixed_point: 'No'
-set_theory.ordinal.natural_ops: 'No'
-set_theory.ordinal.notation: 'No'
-set_theory.ordinal.principal: 'No'
-set_theory.ordinal.topology: 'No'
-set_theory.surreal.basic: 'No'
-set_theory.surreal.dyadic: 'No'
-set_theory.zfc.basic: 'No'
-set_theory.zfc.ordinal: 'No'
-testing.slim_check.functions: 'No'
-testing.slim_check.gen: 'No'
-testing.slim_check.sampleable: 'No'
-testing.slim_check.testable: 'No'
-topology.G_delta: 'No'
-topology.alexandroff: 'No'
-topology.algebra.affine: 'No'
-topology.algebra.algebra: 'No'
-topology.algebra.const_mul_action: 'No'
-topology.algebra.constructions: 'No'
-topology.algebra.continuous_affine_map: 'No'
-topology.algebra.continuous_monoid_hom: 'No'
-topology.algebra.field: 'No'
-topology.algebra.filter_basis: 'No'
-topology.algebra.group: 'No'
-topology.algebra.group_completion: 'No'
-topology.algebra.group_with_zero: 'No'
-topology.algebra.infinite_sum: 'No'
-topology.algebra.localization: 'No'
-topology.algebra.module.basic: 'No'
-topology.algebra.module.character_space: 'No'
-topology.algebra.module.determinant: 'No'
-topology.algebra.module.finite_dimension: 'No'
-topology.algebra.module.linear_pmap: 'No'
-topology.algebra.module.locally_convex: 'No'
-topology.algebra.module.multilinear: 'No'
-topology.algebra.module.strong_topology: 'No'
-topology.algebra.module.weak_dual: 'No'
-topology.algebra.monoid: 'No'
-topology.algebra.mul_action: 'No'
-topology.algebra.nonarchimedean.adic_topology: 'No'
-topology.algebra.nonarchimedean.bases: 'No'
-topology.algebra.nonarchimedean.basic: 'No'
-topology.algebra.open_subgroup: 'No'
-topology.algebra.order.archimedean: 'No'
-topology.algebra.order.basic: 'No'
-topology.algebra.order.compact: 'No'
-topology.algebra.order.extend_from: 'No'
-topology.algebra.order.extr_closure: 'No'
-topology.algebra.order.field: 'No'
-topology.algebra.order.filter: 'No'
-topology.algebra.order.floor: 'No'
-topology.algebra.order.intermediate_value: 'No'
-topology.algebra.order.left_right: 'No'
-topology.algebra.order.left_right_lim: 'No'
-topology.algebra.order.liminf_limsup: 'No'
-topology.algebra.order.monotone_continuity: 'No'
-topology.algebra.order.monotone_convergence: 'No'
-topology.algebra.order.proj_Icc: 'No'
-topology.algebra.order.t5: 'No'
-topology.algebra.polynomial: 'No'
-topology.algebra.ring: 'No'
-topology.algebra.semigroup: 'No'
-topology.algebra.star: 'No'
-topology.algebra.star_subalgebra: 'No'
-topology.algebra.uniform_convergence: 'No'
-topology.algebra.uniform_field: 'No'
-topology.algebra.uniform_filter_basis: 'No'
-topology.algebra.uniform_group: 'No'
-topology.algebra.uniform_mul_action: 'No'
-topology.algebra.uniform_ring: 'No'
-topology.algebra.valuation: 'No'
-topology.algebra.valued_field: 'No'
-topology.algebra.with_zero_topology: 'No'
-topology.bases: 'No'
-topology.basic: 'No'
-topology.bornology.basic: 'No'
-topology.bornology.constructions: 'No'
-topology.bornology.hom: 'No'
-topology.category.Born: 'No'
-topology.category.CompHaus.default: 'No'
-topology.category.CompHaus.projective: 'No'
-topology.category.Compactum: 'No'
-topology.category.Locale: 'No'
-topology.category.Profinite.as_limit: 'No'
-topology.category.Profinite.cofiltered_limit: 'No'
-topology.category.Profinite.default: 'No'
-topology.category.Profinite.projective: 'No'
-topology.category.Top.adjunctions: 'No'
-topology.category.Top.basic: 'No'
-topology.category.Top.default: 'No'
-topology.category.Top.epi_mono: 'No'
-topology.category.Top.limits: 'No'
-topology.category.Top.open_nhds: 'No'
-topology.category.Top.opens: 'No'
-topology.category.TopCommRing: 'No'
-topology.category.UniformSpace: 'No'
-topology.compact_open: 'No'
-topology.connected: 'No'
-topology.constructions: 'No'
-topology.continuous_function.algebra: 'No'
-topology.continuous_function.basic: 'No'
-topology.continuous_function.bounded: 'No'
-topology.continuous_function.cocompact_map: 'No'
-topology.continuous_function.compact: 'No'
-topology.continuous_function.ideals: 'No'
-topology.continuous_function.locally_constant: 'No'
-topology.continuous_function.ordered: 'No'
-topology.continuous_function.polynomial: 'No'
-topology.continuous_function.stone_weierstrass: 'No'
-topology.continuous_function.t0_sierpinski: 'No'
-topology.continuous_function.units: 'No'
-topology.continuous_function.weierstrass: 'No'
-topology.continuous_function.zero_at_infty: 'No'
-topology.continuous_on: 'No'
-topology.covering: 'No'
-topology.dense_embedding: 'No'
-topology.discrete_quotient: 'No'
-topology.extend_from: 'No'
-topology.fiber_bundle: 'No'
-topology.fiber_bundle.basic: 'No'
-topology.fiber_bundle.constructions: 'No'
-topology.fiber_bundle.is_homeomorphic_trivial_bundle: 'No'
-topology.fiber_bundle.trivialization: 'No'
-topology.filter: 'No'
-topology.gluing: 'No'
-topology.hom.open: 'No'
-topology.homeomorph: 'No'
-topology.homotopy.basic: 'No'
-topology.homotopy.contractible: 'No'
-topology.homotopy.equiv: 'No'
-topology.homotopy.homotopy_group: 'No'
-topology.homotopy.path: 'No'
-topology.homotopy.product: 'No'
-topology.inseparable: 'No'
-topology.instances.add_circle: 'No'
-topology.instances.discrete: 'No'
-topology.instances.ennreal: 'No'
-topology.instances.ereal: 'No'
-topology.instances.int: 'No'
-topology.instances.irrational: 'No'
-topology.instances.matrix: 'No'
-topology.instances.nat: 'No'
-topology.instances.nnreal: 'No'
-topology.instances.rat: 'No'
-topology.instances.rat_lemmas: 'No'
-topology.instances.real: 'No'
-topology.instances.real_vector_space: 'No'
-topology.instances.sign: 'No'
-topology.is_locally_homeomorph: 'No'
-topology.list: 'No'
-topology.local_at_target: 'No'
-topology.local_extr: 'No'
-topology.local_homeomorph: 'No'
-topology.locally_constant.algebra: 'No'
-topology.locally_constant.basic: 'No'
-topology.locally_finite: 'No'
-topology.maps: 'No'
-topology.metric_space.algebra: 'No'
-topology.metric_space.antilipschitz: 'No'
-topology.metric_space.baire: 'No'
-topology.metric_space.basic: 'No'
-topology.metric_space.cau_seq_filter: 'No'
-topology.metric_space.closeds: 'No'
-topology.metric_space.completion: 'No'
-topology.metric_space.contracting: 'No'
-topology.metric_space.emetric_paracompact: 'No'
-topology.metric_space.emetric_space: 'No'
-topology.metric_space.gluing: 'No'
-topology.metric_space.gromov_hausdorff: 'No'
-topology.metric_space.gromov_hausdorff_realized: 'No'
-topology.metric_space.hausdorff_dimension: 'No'
-topology.metric_space.hausdorff_distance: 'No'
-topology.metric_space.holder: 'No'
-topology.metric_space.infsep: 'No'
-topology.metric_space.isometry: 'No'
-topology.metric_space.kuratowski: 'No'
-topology.metric_space.lipschitz: 'No'
-topology.metric_space.metric_separated: 'No'
-topology.metric_space.metrizable: 'No'
-topology.metric_space.metrizable_uniformity: 'No'
-topology.metric_space.partition_of_unity: 'No'
-topology.metric_space.pi_nat: 'No'
-topology.metric_space.polish: 'No'
-topology.metric_space.shrinking_lemma: 'No'
-topology.metric_space.thickened_indicator: 'No'
-topology.nhds_set: 'No'
-topology.noetherian_space: 'No'
-topology.omega_complete_partial_order: 'No'
-topology.order: 'No'
-topology.order.hom.basic: 'No'
-topology.order.hom.esakia: 'No'
-topology.order.lattice: 'No'
-topology.order.priestley: 'No'
-topology.paracompact: 'No'
-topology.partition_of_unity: 'No'
-topology.path_connected: 'No'
-topology.quasi_separated: 'No'
-topology.semicontinuous: 'No'
-topology.separation: 'No'
-topology.sequences: 'No'
-topology.sets.closeds: 'No'
-topology.sets.compacts: 'No'
-topology.sets.opens: 'No'
-topology.sets.order: 'No'
-topology.sheaves.abelian: 'No'
-topology.sheaves.forget: 'No'
-topology.sheaves.functors: 'No'
-topology.sheaves.limits: 'No'
-topology.sheaves.local_predicate: 'No'
-topology.sheaves.locally_surjective: 'No'
-topology.sheaves.operations: 'No'
-topology.sheaves.presheaf: 'No'
-topology.sheaves.presheaf_of_functions: 'No'
-topology.sheaves.punit: 'No'
-topology.sheaves.sheaf: 'No'
-topology.sheaves.sheaf_condition.equalizer_products: 'No'
-topology.sheaves.sheaf_condition.opens_le_cover: 'No'
-topology.sheaves.sheaf_condition.pairwise_intersections: 'No'
-topology.sheaves.sheaf_condition.sites: 'No'
-topology.sheaves.sheaf_condition.unique_gluing: 'No'
-topology.sheaves.sheaf_of_functions: 'No'
-topology.sheaves.sheafify: 'No'
-topology.sheaves.skyscraper: 'No'
-topology.sheaves.stalks: 'No'
-topology.shrinking_lemma: 'No'
-topology.sober: 'No'
-topology.spectral.hom: 'No'
-topology.stone_cech: 'No'
-topology.subset_properties: 'No'
-topology.support: 'No'
-topology.tactic: 'No'
-topology.tietze_extension: 'No'
-topology.uniform_space.absolute_value: 'No'
-topology.uniform_space.abstract_completion: 'No'
-topology.uniform_space.basic: 'No'
-topology.uniform_space.cauchy: 'No'
-topology.uniform_space.compact: 'No'
-topology.uniform_space.compact_convergence: 'No'
-topology.uniform_space.compare_reals: 'No'
-topology.uniform_space.complete_separated: 'No'
-topology.uniform_space.completion: 'No'
-topology.uniform_space.equiv: 'No'
-topology.uniform_space.matrix: 'No'
-topology.uniform_space.pi: 'No'
-topology.uniform_space.separation: 'No'
-topology.uniform_space.uniform_convergence: 'No'
-topology.uniform_space.uniform_convergence_topology: 'No'
-topology.uniform_space.uniform_embedding: 'No'
-topology.unit_interval: 'No'
-topology.urysohns_bounded: 'No'
-topology.urysohns_lemma: 'No'
-topology.vector_bundle.basic: 'No'
-topology.vector_bundle.constructions: 'No'
-topology.vector_bundle.hom: 'No'
-topology.vector_bundle.prod: 'No'
-topology.vector_bundle.pullback: 'No'
+algebra.abs:
+  mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
+  mathlib4_pr: 477
+  ported: true
+algebra.add_torsor:
+algebra.algebra.basic:
+algebra.algebra.bilinear:
+algebra.algebra.operations:
+algebra.algebra.restrict_scalars:
+algebra.algebra.spectrum:
+algebra.algebra.subalgebra.basic:
+algebra.algebra.subalgebra.pointwise:
+algebra.algebra.subalgebra.tower:
+algebra.algebra.tower:
+algebra.algebra.unitization:
+algebra.algebraic_card:
+algebra.associated:
+algebra.big_operators.associated:
+algebra.big_operators.basic:
+algebra.big_operators.default:
+algebra.big_operators.fin:
+algebra.big_operators.finprod:
+algebra.big_operators.finsupp:
+algebra.big_operators.intervals:
+algebra.big_operators.multiset:
+algebra.big_operators.nat_antidiagonal:
+algebra.big_operators.norm_num:
+algebra.big_operators.option:
+algebra.big_operators.order:
+algebra.big_operators.part_enat:
+algebra.big_operators.pi:
+algebra.big_operators.ring:
+algebra.bounds:
+algebra.category.Algebra.basic:
+algebra.category.Algebra.limits:
+algebra.category.BoolRing:
+algebra.category.Group.Z_Module_equivalence:
+algebra.category.Group.abelian:
+algebra.category.Group.adjunctions:
+algebra.category.Group.basic:
+algebra.category.Group.biproducts:
+algebra.category.Group.colimits:
+algebra.category.Group.default:
+algebra.category.Group.epi_mono:
+algebra.category.Group.equivalence_Group_AddGroup:
+algebra.category.Group.filtered_colimits:
+algebra.category.Group.images:
+algebra.category.Group.injective:
+algebra.category.Group.limits:
+algebra.category.Group.preadditive:
+algebra.category.Group.subobject:
+algebra.category.Group.zero:
+algebra.category.GroupWithZero:
+algebra.category.Module.abelian:
+algebra.category.Module.adjunctions:
+algebra.category.Module.algebra:
+algebra.category.Module.basic:
+algebra.category.Module.biproducts:
+algebra.category.Module.change_of_rings:
+algebra.category.Module.colimits:
+algebra.category.Module.epi_mono:
+algebra.category.Module.filtered_colimits:
+algebra.category.Module.images:
+algebra.category.Module.kernels:
+algebra.category.Module.limits:
+algebra.category.Module.monoidal:
+algebra.category.Module.products:
+algebra.category.Module.projective:
+algebra.category.Module.simple:
+algebra.category.Module.subobject:
+algebra.category.Module.tannaka:
+algebra.category.Mon.adjunctions:
+algebra.category.Mon.basic:
+algebra.category.Mon.colimits:
+algebra.category.Mon.default:
+algebra.category.Mon.filtered_colimits:
+algebra.category.Mon.limits:
+algebra.category.Ring.adjunctions:
+algebra.category.Ring.basic:
+algebra.category.Ring.colimits:
+algebra.category.Ring.constructions:
+algebra.category.Ring.default:
+algebra.category.Ring.filtered_colimits:
+algebra.category.Ring.instances:
+algebra.category.Ring.limits:
+algebra.category.Semigroup.basic:
+algebra.category.fgModule.basic:
+algebra.category.fgModule.limits:
+algebra.char_p.algebra:
+algebra.char_p.basic:
+algebra.char_p.char_and_card:
+algebra.char_p.default:
+algebra.char_p.exp_char:
+algebra.char_p.invertible:
+algebra.char_p.local_ring:
+algebra.char_p.mixed_char_zero:
+algebra.char_p.pi:
+algebra.char_p.quotient:
+algebra.char_p.subring:
+algebra.char_p.two:
+algebra.char_zero:
+algebra.char_zero.defs:
+  mathlib3_hash: 39af7d3bf61a98e928812dbc3e16f4ea8b795ca3
+  ported: true
+algebra.char_zero.quotient:
+algebra.continued_fractions.basic:
+algebra.continued_fractions.computation.approximation_corollaries:
+algebra.continued_fractions.computation.approximations:
+algebra.continued_fractions.computation.basic:
+algebra.continued_fractions.computation.correctness_terminating:
+algebra.continued_fractions.computation.default:
+algebra.continued_fractions.computation.terminates_iff_rat:
+algebra.continued_fractions.computation.translations:
+algebra.continued_fractions.continuants_recurrence:
+algebra.continued_fractions.convergents_equiv:
+algebra.continued_fractions.default:
+algebra.continued_fractions.terminated_stable:
+algebra.continued_fractions.translations:
+algebra.covariant_and_contravariant:
+  mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
+  mathlib4_pr: 467
+  ported: true
+algebra.cubic_discriminant:
+algebra.default:
+algebra.direct_limit:
+algebra.direct_sum.algebra:
+algebra.direct_sum.basic:
+algebra.direct_sum.decomposition:
+algebra.direct_sum.finsupp:
+algebra.direct_sum.internal:
+algebra.direct_sum.module:
+algebra.direct_sum.ring:
+algebra.divisibility:
+algebra.divisibility.basic:
+algebra.divisibility.units:
+algebra.dual_number:
+algebra.euclidean_domain:
+algebra.euclidean_domain.basic:
+algebra.euclidean_domain.defs:
+algebra.euclidean_domain.instances:
+algebra.field.basic:
+algebra.field.defs:
+algebra.field.opposite:
+algebra.field.power:
+algebra.free:
+algebra.free_algebra:
+algebra.free_monoid.basic:
+algebra.free_monoid.count:
+algebra.free_non_unital_non_assoc_algebra:
+algebra.gcd_monoid.basic:
+algebra.gcd_monoid.div:
+algebra.gcd_monoid.finset:
+algebra.gcd_monoid.integrally_closed:
+algebra.gcd_monoid.multiset:
+algebra.gcd_monoid.nat:
+algebra.geom_sum:
+algebra.graded_monoid:
+algebra.group.basic:
+  mathlib3_hash: e36abd0e2fd9bf352cd0ffacc04ef7abedec5578
+  mathlib4_pr: 457
+  ported: true
+algebra.group.commutator:
+  mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
+  mathlib4_pr: 582
+  ported: true
+algebra.group.commute:
+algebra.group.conj:
+algebra.group.default:
+algebra.group.defs:
+  mathlib3_hash: e36abd0e2fd9bf352cd0ffacc04ef7abedec5578
+  mathlib4_pr: 457
+  ported: true
+algebra.group.ext:
+algebra.group.inj_surj:
+algebra.group.opposite:
+algebra.group.order_synonym:
+  mathlib4_pr: 651
+algebra.group.pi:
+algebra.group.prod:
+algebra.group.semiconj:
+algebra.group.to_additive:
+algebra.group.type_tags:
+algebra.group.ulift:
+algebra.group.unique_prods:
+algebra.group.units:
+  mathlib4_pr: 549
+algebra.group.with_one:
+algebra.group_power.basic:
+algebra.group_power.default:
+algebra.group_power.identities:
+  mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
+  mathlib4_pr: 531
+  ported: true
+algebra.group_power.lemmas:
+algebra.group_power.order:
+algebra.group_power.ring:
+algebra.group_ring_action:
+algebra.group_with_zero.basic:
+algebra.group_with_zero.commute:
+algebra.group_with_zero.default:
+algebra.group_with_zero.defs:
+  mathlib3_hash: 39af7d3bf61a98e928812dbc3e16f4ea8b795ca3
+  mathlib4_pr: 563
+  ported: true
+algebra.group_with_zero.divisibility:
+algebra.group_with_zero.inj_surj:
+algebra.group_with_zero.power:
+algebra.group_with_zero.semiconj:
+algebra.group_with_zero.units:
+algebra.group_with_zero.units.basic:
+algebra.group_with_zero.units.lemmas:
+algebra.hierarchy_design:
+  mathlib3_hash: d8ac338019a0b33162d0e09cd823cae696a718f8
+  mathlib4_pr: 656
+  ported: true
+algebra.hom.aut:
+algebra.hom.centroid:
+algebra.hom.commute:
+algebra.hom.embedding:
+algebra.hom.equiv:
+algebra.hom.equiv.basic:
+algebra.hom.equiv.type_tags:
+algebra.hom.equiv.units.basic:
+algebra.hom.equiv.units.group_with_zero:
+algebra.hom.freiman:
+algebra.hom.group:
+  mathlib4_pr: 659
+algebra.hom.group_action:
+algebra.hom.group_instances:
+algebra.hom.iterate:
+algebra.hom.non_unital_alg:
+algebra.hom.ring:
+algebra.hom.units:
+algebra.homology.Module:
+algebra.homology.additive:
+algebra.homology.augment:
+algebra.homology.complex_shape:
+  mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
+  mathlib4_pr: 635
+  ported: true
+algebra.homology.differential_object:
+algebra.homology.exact:
+algebra.homology.flip:
+algebra.homology.functor:
+algebra.homology.homological_complex:
+algebra.homology.homology:
+algebra.homology.homotopy:
+algebra.homology.homotopy_category:
+algebra.homology.image_to_kernel:
+algebra.homology.quasi_iso:
+algebra.homology.short_exact.abelian:
+algebra.homology.short_exact.preadditive:
+algebra.homology.single:
+algebra.indicator_function:
+algebra.invertible:
+algebra.is_prime_pow:
+algebra.jordan.basic:
+algebra.lie.abelian:
+algebra.lie.base_change:
+algebra.lie.basic:
+algebra.lie.cartan_matrix:
+algebra.lie.cartan_subalgebra:
+algebra.lie.centralizer:
+algebra.lie.character:
+algebra.lie.classical:
+algebra.lie.direct_sum:
+algebra.lie.engel:
+algebra.lie.free:
+algebra.lie.ideal_operations:
+algebra.lie.matrix:
+algebra.lie.nilpotent:
+algebra.lie.non_unital_non_assoc_algebra:
+algebra.lie.of_associative:
+algebra.lie.quotient:
+algebra.lie.semisimple:
+algebra.lie.skew_adjoint:
+algebra.lie.solvable:
+algebra.lie.subalgebra:
+algebra.lie.submodule:
+algebra.lie.tensor_product:
+algebra.lie.universal_enveloping:
+algebra.lie.weights:
+algebra.linear_recurrence:
+algebra.module.algebra:
+algebra.module.basic:
+algebra.module.bimodule:
+algebra.module.dedekind_domain:
+algebra.module.default:
+algebra.module.equiv:
+algebra.module.hom:
+algebra.module.injective:
+algebra.module.linear_map:
+algebra.module.localized_module:
+algebra.module.opposites:
+algebra.module.pi:
+algebra.module.pid:
+algebra.module.pointwise_pi:
+algebra.module.prod:
+algebra.module.projective:
+algebra.module.submodule.basic:
+algebra.module.submodule.bilinear:
+algebra.module.submodule.lattice:
+algebra.module.submodule.pointwise:
+algebra.module.torsion:
+algebra.module.ulift:
+algebra.monoid_algebra.basic:
+algebra.monoid_algebra.degree:
+algebra.monoid_algebra.grading:
+algebra.monoid_algebra.no_zero_divisors:
+algebra.monoid_algebra.support:
+algebra.monoid_algebra.to_direct_sum:
+algebra.ne_zero:
+  mathlib3_hash: ad7038e538b2112a0c88b985b925e64b3b022947
+  mathlib4_pr: 557
+  ported: true
+algebra.opposites:
+  mathlib4_pr: 644
+algebra.order.absolute_value:
+algebra.order.algebra:
+algebra.order.archimedean:
+algebra.order.complete_field:
+algebra.order.euclidean_absolute_value:
+algebra.order.field:
+algebra.order.field.basic:
+algebra.order.field.canonical.basic:
+algebra.order.field.canonical.defs:
+algebra.order.field.defs:
+algebra.order.field.inj_surj:
+algebra.order.field.pi:
+algebra.order.field.power:
+algebra.order.field_defs:
+algebra.order.floor:
+algebra.order.group.abs:
+algebra.order.group.basic:
+algebra.order.group.bounds:
+algebra.order.group.defs:
+algebra.order.group.densely_ordered:
+algebra.order.group.inj_surj:
+algebra.order.group.instances:
+algebra.order.group.min_max:
+algebra.order.group.prod:
+algebra.order.group.type_tags:
+algebra.order.group.units:
+algebra.order.group.with_top:
+algebra.order.hom.basic:
+  mathlib3_hash: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
+  mathlib4_pr: 627
+  ported: true
+algebra.order.hom.monoid:
+algebra.order.hom.ring:
+algebra.order.invertible:
+algebra.order.lattice_group:
+algebra.order.module:
+algebra.order.monoid.basic:
+algebra.order.monoid.cancel:
+algebra.order.monoid.cancel.basic:
+algebra.order.monoid.cancel.defs:
+algebra.order.monoid.canonical:
+algebra.order.monoid.canonical.defs:
+algebra.order.monoid.defs:
+algebra.order.monoid.lemmas:
+  mathlib3_hash: 7cca171008afb30576d2d4c51173700a780c23d0
+  mathlib4_pr: 608
+  ported: true
+algebra.order.monoid.min_max:
+algebra.order.monoid.order_dual:
+algebra.order.monoid.prod:
+algebra.order.monoid.to_mul_bot:
+algebra.order.monoid.type_tags:
+algebra.order.monoid.units:
+algebra.order.monoid.with_top:
+algebra.order.monoid.with_zero:
+algebra.order.nonneg:
+algebra.order.nonneg.field:
+algebra.order.nonneg.ring:
+algebra.order.pi:
+algebra.order.pointwise:
+algebra.order.positive.field:
+algebra.order.positive.ring:
+algebra.order.rearrangement:
+algebra.order.ring:
+algebra.order.ring.abs:
+algebra.order.ring.canonical:
+algebra.order.ring.char_zero:
+algebra.order.ring.cone:
+algebra.order.ring.defs:
+algebra.order.ring.inj_surj:
+algebra.order.ring.lemmas:
+  mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
+  mathlib4_pr: 482
+  ported: true
+algebra.order.ring.with_top:
+algebra.order.smul:
+algebra.order.sub.basic:
+algebra.order.sub.canonical:
+algebra.order.sub.defs:
+algebra.order.sub.with_top:
+algebra.order.to_interval_mod:
+algebra.order.upper_lower:
+algebra.order.with_zero:
+algebra.order.zero_le_one:
+algebra.parity:
+algebra.pempty_instances:
+  mathlib3_hash: c3019c79074b0619edb4b27553a91b2e82242395
+  mathlib4_pr: 615
+  ported: true
+algebra.periodic:
+algebra.polynomial.big_operators:
+algebra.polynomial.group_ring_action:
+algebra.punit_instances:
+algebra.quadratic_discriminant:
+algebra.quandle:
+algebra.quaternion:
+algebra.quaternion_basis:
+algebra.quotient:
+  mathlib3_hash: c3019c79074b0619edb4b27553a91b2e82242395
+  ported: true
+algebra.regular.basic:
+algebra.regular.pow:
+algebra.regular.smul:
+algebra.ring.aut:
+algebra.ring.basic:
+algebra.ring.boolean_ring:
+algebra.ring.commute:
+algebra.ring.comp_typeclasses:
+algebra.ring.default:
+algebra.ring.defs:
+  mathlib4_pr: 655
+algebra.ring.divisibility:
+algebra.ring.equiv:
+algebra.ring.fin:
+algebra.ring.idempotents:
+algebra.ring.inj_surj:
+algebra.ring.opposite:
+algebra.ring.order_synonym:
+algebra.ring.pi:
+algebra.ring.prod:
+algebra.ring.regular:
+algebra.ring.semiconj:
+algebra.ring.ulift:
+algebra.ring.units:
+algebra.ring_quot:
+algebra.smul_with_zero:
+algebra.squarefree:
+algebra.star.basic:
+algebra.star.chsh:
+algebra.star.free:
+algebra.star.module:
+algebra.star.pi:
+algebra.star.pointwise:
+algebra.star.prod:
+algebra.star.self_adjoint:
+algebra.star.star_alg_hom:
+algebra.star.subalgebra:
+algebra.star.unitary:
+algebra.support:
+algebra.symmetrized:
+algebra.triv_sq_zero_ext:
+algebra.tropical.basic:
+algebra.tropical.big_operators:
+algebra.tropical.lattice:
+algebraic_geometry.AffineScheme:
+algebraic_geometry.EllipticCurve:
+algebraic_geometry.Gamma_Spec_adjunction:
+algebraic_geometry.Scheme:
+algebraic_geometry.Spec:
+algebraic_geometry.function_field:
+algebraic_geometry.gluing:
+algebraic_geometry.limits:
+algebraic_geometry.locally_ringed_space:
+algebraic_geometry.locally_ringed_space.has_colimits:
+algebraic_geometry.morphisms.basic:
+algebraic_geometry.morphisms.finite_type:
+algebraic_geometry.morphisms.quasi_compact:
+algebraic_geometry.morphisms.quasi_separated:
+algebraic_geometry.morphisms.ring_hom_properties:
+algebraic_geometry.morphisms.universally_closed:
+algebraic_geometry.open_immersion:
+algebraic_geometry.presheafed_space:
+algebraic_geometry.presheafed_space.gluing:
+algebraic_geometry.presheafed_space.has_colimits:
+algebraic_geometry.prime_spectrum.basic:
+algebraic_geometry.prime_spectrum.is_open_comap_C:
+algebraic_geometry.prime_spectrum.maximal:
+algebraic_geometry.prime_spectrum.noetherian:
+algebraic_geometry.projective_spectrum.scheme:
+algebraic_geometry.projective_spectrum.structure_sheaf:
+algebraic_geometry.projective_spectrum.topology:
+algebraic_geometry.properties:
+algebraic_geometry.pullbacks:
+algebraic_geometry.ringed_space:
+algebraic_geometry.sheafed_space:
+algebraic_geometry.stalks:
+algebraic_geometry.structure_sheaf:
+algebraic_topology.Moore_complex:
+algebraic_topology.alternating_face_map_complex:
+algebraic_topology.cech_nerve:
+algebraic_topology.dold_kan.decomposition:
+algebraic_topology.dold_kan.degeneracies:
+algebraic_topology.dold_kan.faces:
+algebraic_topology.dold_kan.functor_n:
+algebraic_topology.dold_kan.homotopies:
+algebraic_topology.dold_kan.homotopy_equivalence:
+algebraic_topology.dold_kan.n_reflects_iso:
+algebraic_topology.dold_kan.normalized:
+algebraic_topology.dold_kan.notations:
+algebraic_topology.dold_kan.p_infty:
+algebraic_topology.dold_kan.projections:
+algebraic_topology.dold_kan.split_simplicial_object:
+algebraic_topology.extra_degeneracy:
+algebraic_topology.fundamental_groupoid.basic:
+algebraic_topology.fundamental_groupoid.fundamental_group:
+algebraic_topology.fundamental_groupoid.induced_maps:
+algebraic_topology.fundamental_groupoid.product:
+algebraic_topology.fundamental_groupoid.punit:
+algebraic_topology.fundamental_groupoid.simply_connected:
+algebraic_topology.nerve:
+algebraic_topology.simplex_category:
+algebraic_topology.simplicial_object:
+algebraic_topology.simplicial_set:
+algebraic_topology.split_simplicial_object:
+algebraic_topology.topological_simplex:
+all:
+analysis.ODE.gronwall:
+analysis.ODE.picard_lindelof:
+analysis.analytic.basic:
+analysis.analytic.composition:
+analysis.analytic.inverse:
+analysis.analytic.isolated_zeros:
+analysis.analytic.linear:
+analysis.analytic.radius_liminf:
+analysis.analytic.uniqueness:
+analysis.asymptotics.asymptotic_equivalent:
+analysis.asymptotics.asymptotics:
+analysis.asymptotics.specific_asymptotics:
+analysis.asymptotics.superpolynomial_decay:
+analysis.asymptotics.theta:
+analysis.bounded_variation:
+analysis.box_integral.basic:
+analysis.box_integral.box.basic:
+analysis.box_integral.box.subbox_induction:
+analysis.box_integral.divergence_theorem:
+analysis.box_integral.integrability:
+analysis.box_integral.partition.additive:
+analysis.box_integral.partition.basic:
+analysis.box_integral.partition.filter:
+analysis.box_integral.partition.measure:
+analysis.box_integral.partition.split:
+analysis.box_integral.partition.subbox_induction:
+analysis.box_integral.partition.tagged:
+analysis.calculus.affine_map:
+analysis.calculus.conformal.inner_product:
+analysis.calculus.conformal.normed_space:
+analysis.calculus.cont_diff:
+analysis.calculus.darboux:
+analysis.calculus.deriv:
+analysis.calculus.diff_cont_on_cl:
+analysis.calculus.dslope:
+analysis.calculus.extend_deriv:
+analysis.calculus.fderiv:
+analysis.calculus.fderiv_analytic:
+analysis.calculus.fderiv_measurable:
+analysis.calculus.fderiv_symmetric:
+analysis.calculus.formal_multilinear_series:
+analysis.calculus.implicit:
+analysis.calculus.inverse:
+analysis.calculus.iterated_deriv:
+analysis.calculus.lagrange_multipliers:
+analysis.calculus.lhopital:
+analysis.calculus.local_extr:
+analysis.calculus.mean_value:
+analysis.calculus.monotone:
+analysis.calculus.parametric_integral:
+analysis.calculus.parametric_interval_integral:
+analysis.calculus.specific_functions:
+analysis.calculus.tangent_cone:
+analysis.calculus.taylor:
+analysis.calculus.uniform_limits_deriv:
+analysis.complex.abs_max:
+analysis.complex.arg:
+analysis.complex.basic:
+analysis.complex.cauchy_integral:
+analysis.complex.circle:
+analysis.complex.conformal:
+analysis.complex.isometry:
+analysis.complex.liouville:
+analysis.complex.open_mapping:
+analysis.complex.phragmen_lindelof:
+analysis.complex.polynomial:
+analysis.complex.re_im_topology:
+analysis.complex.real_deriv:
+analysis.complex.removable_singularity:
+analysis.complex.roots_of_unity:
+analysis.complex.schwarz:
+analysis.complex.unit_disc.basic:
+analysis.complex.upper_half_plane.basic:
+analysis.complex.upper_half_plane.functions_bounded_at_infty:
+analysis.complex.upper_half_plane.metric:
+analysis.complex.upper_half_plane.topology:
+analysis.convex.basic:
+analysis.convex.between:
+analysis.convex.body:
+analysis.convex.caratheodory:
+analysis.convex.combination:
+analysis.convex.complex:
+analysis.convex.cone.basic:
+analysis.convex.contractible:
+analysis.convex.exposed:
+analysis.convex.extrema:
+analysis.convex.extreme:
+analysis.convex.function:
+analysis.convex.gauge:
+analysis.convex.hull:
+analysis.convex.independent:
+analysis.convex.integral:
+analysis.convex.jensen:
+analysis.convex.join:
+analysis.convex.krein_milman:
+analysis.convex.measure:
+analysis.convex.partition_of_unity:
+analysis.convex.quasiconvex:
+analysis.convex.segment:
+analysis.convex.side:
+analysis.convex.simplicial_complex.basic:
+analysis.convex.slope:
+analysis.convex.specific_functions:
+analysis.convex.star:
+analysis.convex.stone_separation:
+analysis.convex.strict:
+analysis.convex.strict_convex_space:
+analysis.convex.topology:
+analysis.convex.uniform:
+analysis.convolution:
+analysis.fourier:
+analysis.hofer:
+analysis.inner_product_space.adjoint:
+analysis.inner_product_space.basic:
+analysis.inner_product_space.calculus:
+analysis.inner_product_space.conformal_linear_map:
+analysis.inner_product_space.dual:
+analysis.inner_product_space.euclidean_dist:
+analysis.inner_product_space.gram_schmidt_ortho:
+analysis.inner_product_space.l2_space:
+analysis.inner_product_space.lax_milgram:
+analysis.inner_product_space.orientation:
+analysis.inner_product_space.pi_L2:
+analysis.inner_product_space.positive:
+analysis.inner_product_space.projection:
+analysis.inner_product_space.rayleigh:
+analysis.inner_product_space.spectrum:
+analysis.inner_product_space.symmetric:
+analysis.inner_product_space.two_dim:
+analysis.locally_convex.abs_convex:
+analysis.locally_convex.balanced_core_hull:
+analysis.locally_convex.basic:
+analysis.locally_convex.bounded:
+analysis.locally_convex.continuous_of_bounded:
+analysis.locally_convex.polar:
+analysis.locally_convex.weak_dual:
+analysis.locally_convex.with_seminorms:
+analysis.matrix:
+analysis.mean_inequalities:
+analysis.mean_inequalities_pow:
+analysis.normed.field.basic:
+analysis.normed.field.unit_ball:
+analysis.normed.group.SemiNormedGroup:
+analysis.normed.group.SemiNormedGroup.completion:
+analysis.normed.group.SemiNormedGroup.kernels:
+analysis.normed.group.add_circle:
+analysis.normed.group.add_torsor:
+analysis.normed.group.ball_sphere:
+analysis.normed.group.basic:
+analysis.normed.group.completion:
+analysis.normed.group.hom:
+analysis.normed.group.hom_completion:
+analysis.normed.group.infinite_sum:
+analysis.normed.group.pointwise:
+analysis.normed.group.quotient:
+analysis.normed.group.seminorm:
+analysis.normed.order.basic:
+analysis.normed.order.lattice:
+analysis.normed.ring.seminorm:
+analysis.normed_space.M_structure:
+analysis.normed_space.add_torsor:
+analysis.normed_space.add_torsor_bases:
+analysis.normed_space.affine_isometry:
+analysis.normed_space.algebra:
+analysis.normed_space.ball_action:
+analysis.normed_space.banach:
+analysis.normed_space.banach_steinhaus:
+analysis.normed_space.basic:
+analysis.normed_space.bounded_linear_maps:
+analysis.normed_space.compact_operator:
+analysis.normed_space.complemented:
+analysis.normed_space.completion:
+analysis.normed_space.conformal_linear_map:
+analysis.normed_space.continuous_affine_map:
+analysis.normed_space.dual:
+analysis.normed_space.enorm:
+analysis.normed_space.exponential:
+analysis.normed_space.extend:
+analysis.normed_space.extr:
+analysis.normed_space.finite_dimension:
+analysis.normed_space.hahn_banach.extension:
+analysis.normed_space.hahn_banach.separation:
+analysis.normed_space.indicator_function:
+analysis.normed_space.int:
+analysis.normed_space.is_R_or_C:
+analysis.normed_space.lattice_ordered_group:
+analysis.normed_space.linear_isometry:
+analysis.normed_space.lp_equiv:
+analysis.normed_space.lp_space:
+analysis.normed_space.matrix_exponential:
+analysis.normed_space.mazur_ulam:
+analysis.normed_space.multilinear:
+analysis.normed_space.operator_norm:
+analysis.normed_space.ordered:
+analysis.normed_space.pi_Lp:
+analysis.normed_space.pointwise:
+analysis.normed_space.ray:
+analysis.normed_space.riesz_lemma:
+analysis.normed_space.spectrum:
+analysis.normed_space.star.basic:
+analysis.normed_space.star.exponential:
+analysis.normed_space.star.gelfand_duality:
+analysis.normed_space.star.matrix:
+analysis.normed_space.star.spectrum:
+analysis.normed_space.units:
+analysis.normed_space.weak_dual:
+analysis.p_series:
+analysis.quaternion:
+analysis.schwartz_space:
+analysis.seminorm:
+analysis.special_functions.arsinh:
+analysis.special_functions.bernstein:
+analysis.special_functions.compare_exp:
+analysis.special_functions.complex.arg:
+analysis.special_functions.complex.circle:
+analysis.special_functions.complex.log:
+analysis.special_functions.complex.log_deriv:
+analysis.special_functions.exp:
+analysis.special_functions.exp_deriv:
+analysis.special_functions.exponential:
+analysis.special_functions.gamma:
+analysis.special_functions.gaussian:
+analysis.special_functions.integrals:
+analysis.special_functions.japanese_bracket:
+analysis.special_functions.log.base:
+analysis.special_functions.log.basic:
+analysis.special_functions.log.deriv:
+analysis.special_functions.log.monotone:
+analysis.special_functions.non_integrable:
+analysis.special_functions.polar_coord:
+analysis.special_functions.polynomials:
+analysis.special_functions.pow:
+analysis.special_functions.pow_deriv:
+analysis.special_functions.sqrt:
+analysis.special_functions.stirling:
+analysis.special_functions.trigonometric.angle:
+analysis.special_functions.trigonometric.arctan:
+analysis.special_functions.trigonometric.arctan_deriv:
+analysis.special_functions.trigonometric.basic:
+analysis.special_functions.trigonometric.bounds:
+analysis.special_functions.trigonometric.chebyshev:
+analysis.special_functions.trigonometric.complex:
+analysis.special_functions.trigonometric.complex_deriv:
+analysis.special_functions.trigonometric.deriv:
+analysis.special_functions.trigonometric.inverse:
+analysis.special_functions.trigonometric.inverse_deriv:
+analysis.specific_limits.basic:
+analysis.specific_limits.floor_pow:
+analysis.specific_limits.normed:
+analysis.subadditive:
+analysis.sum_integral_comparisons:
+analysis.von_neumann_algebra.basic:
+category_theory.Fintype:
+category_theory.abelian.basic:
+category_theory.abelian.diagram_lemmas.four:
+category_theory.abelian.exact:
+category_theory.abelian.ext:
+category_theory.abelian.functor_category:
+category_theory.abelian.generator:
+category_theory.abelian.homology:
+category_theory.abelian.images:
+category_theory.abelian.injective:
+category_theory.abelian.injective_resolution:
+category_theory.abelian.left_derived:
+category_theory.abelian.non_preadditive:
+category_theory.abelian.opposite:
+category_theory.abelian.projective:
+category_theory.abelian.pseudoelements:
+category_theory.abelian.right_derived:
+category_theory.abelian.subobject:
+category_theory.abelian.transfer:
+category_theory.action:
+category_theory.additive.basic:
+category_theory.adhesive:
+category_theory.adjunction.adjoint_functor_theorems:
+category_theory.adjunction.basic:
+category_theory.adjunction.comma:
+category_theory.adjunction.default:
+category_theory.adjunction.evaluation:
+category_theory.adjunction.fully_faithful:
+category_theory.adjunction.lifting:
+category_theory.adjunction.limits:
+category_theory.adjunction.mates:
+category_theory.adjunction.opposites:
+category_theory.adjunction.over:
+category_theory.adjunction.reflective:
+category_theory.adjunction.whiskering:
+category_theory.arrow:
+category_theory.balanced:
+category_theory.bicategory.End:
+category_theory.bicategory.basic:
+category_theory.bicategory.coherence:
+category_theory.bicategory.coherence_tactic:
+category_theory.bicategory.free:
+category_theory.bicategory.functor:
+category_theory.bicategory.functor_bicategory:
+category_theory.bicategory.locally_discrete:
+category_theory.bicategory.natural_transformation:
+category_theory.bicategory.single_obj:
+category_theory.bicategory.strict:
+category_theory.category.Bipointed:
+category_theory.category.Cat:
+category_theory.category.Cat.limit:
+category_theory.category.Groupoid:
+category_theory.category.Kleisli:
+category_theory.category.PartialFun:
+category_theory.category.Pointed:
+category_theory.category.Quiv:
+category_theory.category.Rel:
+category_theory.category.Twop:
+category_theory.category.basic:
+category_theory.category.galois_connection:
+category_theory.category.pairwise:
+category_theory.category.preorder:
+category_theory.category.ulift:
+category_theory.closed.cartesian:
+category_theory.closed.functor:
+category_theory.closed.functor_category:
+category_theory.closed.ideal:
+category_theory.closed.monoidal:
+category_theory.closed.types:
+category_theory.closed.zero:
+category_theory.comm_sq:
+category_theory.comma:
+category_theory.concrete_category.basic:
+category_theory.concrete_category.bundled:
+  mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
+  mathlib4_pr: 514
+  ported: true
+category_theory.concrete_category.bundled_hom:
+category_theory.concrete_category.default:
+category_theory.concrete_category.elementwise:
+category_theory.concrete_category.reflects_isomorphisms:
+category_theory.concrete_category.unbundled_hom:
+category_theory.conj:
+category_theory.connected_components:
+category_theory.core:
+category_theory.differential_object:
+category_theory.discrete_category:
+category_theory.elements:
+category_theory.elementwise:
+category_theory.endofunctor.algebra:
+category_theory.endomorphism:
+category_theory.enriched.basic:
+category_theory.epi_mono:
+category_theory.eq_to_hom:
+category_theory.equivalence:
+category_theory.essential_image:
+category_theory.essentially_small:
+category_theory.extensive:
+category_theory.filtered:
+category_theory.fin_category:
+category_theory.full_subcategory:
+category_theory.functor.basic:
+category_theory.functor.category:
+category_theory.functor.const:
+category_theory.functor.currying:
+category_theory.functor.default:
+category_theory.functor.epi_mono:
+category_theory.functor.flat:
+category_theory.functor.fully_faithful:
+category_theory.functor.functorial:
+category_theory.functor.hom:
+category_theory.functor.inv_isos:
+category_theory.functor.left_derived:
+category_theory.functor.reflects_isomorphisms:
+category_theory.generator:
+category_theory.glue_data:
+category_theory.graded_object:
+category_theory.grothendieck:
+category_theory.groupoid:
+category_theory.groupoid.basic:
+category_theory.groupoid.free_groupoid:
+category_theory.groupoid.subgroupoid:
+category_theory.groupoid.vertex_group:
+category_theory.idempotents.basic:
+category_theory.idempotents.biproducts:
+category_theory.idempotents.functor_categories:
+category_theory.idempotents.functor_extension:
+category_theory.idempotents.homological_complex:
+category_theory.idempotents.karoubi:
+category_theory.idempotents.karoubi_karoubi:
+category_theory.idempotents.simplicial_object:
+category_theory.is_connected:
+category_theory.isomorphism:
+category_theory.isomorphism_classes:
+category_theory.lifting_properties.adjunction:
+category_theory.lifting_properties.basic:
+category_theory.limits.bicones:
+category_theory.limits.colimit_limit:
+category_theory.limits.comma:
+category_theory.limits.concrete_category:
+category_theory.limits.cone_category:
+category_theory.limits.cones:
+category_theory.limits.connected:
+category_theory.limits.constructions.binary_products:
+category_theory.limits.constructions.epi_mono:
+category_theory.limits.constructions.equalizers:
+category_theory.limits.constructions.filtered:
+category_theory.limits.constructions.finite_products_of_binary_products:
+category_theory.limits.constructions.limits_of_products_and_equalizers:
+category_theory.limits.constructions.over.connected:
+category_theory.limits.constructions.over.default:
+category_theory.limits.constructions.over.products:
+category_theory.limits.constructions.pullbacks:
+category_theory.limits.constructions.weakly_initial:
+category_theory.limits.constructions.zero_objects:
+category_theory.limits.creates:
+category_theory.limits.essentially_small:
+category_theory.limits.exact_functor:
+category_theory.limits.filtered:
+category_theory.limits.filtered_colimit_commutes_finite_limit:
+category_theory.limits.final:
+category_theory.limits.fubini:
+category_theory.limits.full_subcategory:
+category_theory.limits.functor_category:
+category_theory.limits.has_limits:
+category_theory.limits.is_limit:
+category_theory.limits.kan_extension:
+category_theory.limits.lattice:
+category_theory.limits.mono_coprod:
+category_theory.limits.opposites:
+category_theory.limits.over:
+category_theory.limits.pi:
+category_theory.limits.preserves.basic:
+category_theory.limits.preserves.filtered:
+category_theory.limits.preserves.finite:
+category_theory.limits.preserves.functor_category:
+category_theory.limits.preserves.limits:
+category_theory.limits.preserves.opposites:
+category_theory.limits.preserves.shapes.binary_products:
+category_theory.limits.preserves.shapes.biproducts:
+category_theory.limits.preserves.shapes.equalizers:
+category_theory.limits.preserves.shapes.images:
+category_theory.limits.preserves.shapes.kernels:
+category_theory.limits.preserves.shapes.products:
+category_theory.limits.preserves.shapes.pullbacks:
+category_theory.limits.preserves.shapes.terminal:
+category_theory.limits.preserves.shapes.zero:
+category_theory.limits.presheaf:
+category_theory.limits.shapes.binary_products:
+category_theory.limits.shapes.biproducts:
+category_theory.limits.shapes.comm_sq:
+category_theory.limits.shapes.concrete_category:
+category_theory.limits.shapes.default:
+category_theory.limits.shapes.diagonal:
+category_theory.limits.shapes.disjoint_coproduct:
+category_theory.limits.shapes.equalizers:
+category_theory.limits.shapes.equivalence:
+category_theory.limits.shapes.finite_limits:
+category_theory.limits.shapes.finite_products:
+category_theory.limits.shapes.functor_category:
+category_theory.limits.shapes.images:
+category_theory.limits.shapes.kernel_pair:
+category_theory.limits.shapes.kernels:
+category_theory.limits.shapes.multiequalizer:
+category_theory.limits.shapes.normal_mono.basic:
+category_theory.limits.shapes.normal_mono.equalizers:
+category_theory.limits.shapes.products:
+category_theory.limits.shapes.pullbacks:
+category_theory.limits.shapes.reflexive:
+category_theory.limits.shapes.regular_mono:
+category_theory.limits.shapes.split_coequalizer:
+category_theory.limits.shapes.strict_initial:
+category_theory.limits.shapes.strong_epi:
+category_theory.limits.shapes.terminal:
+category_theory.limits.shapes.types:
+category_theory.limits.shapes.wide_equalizers:
+category_theory.limits.shapes.wide_pullbacks:
+category_theory.limits.shapes.zero_morphisms:
+category_theory.limits.shapes.zero_objects:
+category_theory.limits.small_complete:
+category_theory.limits.types:
+category_theory.limits.unit:
+category_theory.limits.yoneda:
+category_theory.linear.default:
+category_theory.linear.functor_category:
+category_theory.linear.linear_functor:
+category_theory.linear.yoneda:
+category_theory.localization.construction:
+category_theory.localization.opposite:
+category_theory.localization.predicate:
+category_theory.monad.adjunction:
+category_theory.monad.algebra:
+category_theory.monad.basic:
+category_theory.monad.coequalizer:
+category_theory.monad.default:
+category_theory.monad.equiv_mon:
+category_theory.monad.kleisli:
+category_theory.monad.limits:
+category_theory.monad.monadicity:
+category_theory.monad.products:
+category_theory.monad.types:
+category_theory.monoidal.Bimod:
+category_theory.monoidal.CommMon_:
+category_theory.monoidal.End:
+category_theory.monoidal.Mod:
+category_theory.monoidal.Mon_:
+category_theory.monoidal.braided:
+category_theory.monoidal.category:
+category_theory.monoidal.center:
+category_theory.monoidal.coherence:
+category_theory.monoidal.coherence_lemmas:
+category_theory.monoidal.discrete:
+category_theory.monoidal.free.basic:
+category_theory.monoidal.free.coherence:
+category_theory.monoidal.functor:
+category_theory.monoidal.functor_category:
+category_theory.monoidal.functorial:
+category_theory.monoidal.internal.Module:
+category_theory.monoidal.internal.functor_category:
+category_theory.monoidal.internal.limits:
+category_theory.monoidal.internal.types:
+category_theory.monoidal.limits:
+category_theory.monoidal.linear:
+category_theory.monoidal.natural_transformation:
+category_theory.monoidal.of_chosen_finite_products:
+category_theory.monoidal.of_has_finite_products:
+category_theory.monoidal.opposite:
+category_theory.monoidal.preadditive:
+category_theory.monoidal.rigid.basic:
+category_theory.monoidal.rigid.functor_category:
+category_theory.monoidal.rigid.of_equivalence:
+category_theory.monoidal.skeleton:
+category_theory.monoidal.subcategory:
+category_theory.monoidal.tor:
+category_theory.monoidal.transport:
+category_theory.monoidal.types:
+category_theory.morphism_property:
+category_theory.natural_isomorphism:
+category_theory.natural_transformation:
+category_theory.noetherian:
+category_theory.opposites:
+category_theory.over:
+category_theory.path_category:
+category_theory.pempty:
+category_theory.pi.basic:
+category_theory.preadditive.Mat:
+category_theory.preadditive.additive_functor:
+category_theory.preadditive.biproducts:
+category_theory.preadditive.default:
+category_theory.preadditive.eilenberg_moore:
+category_theory.preadditive.endo_functor:
+category_theory.preadditive.functor_category:
+category_theory.preadditive.generator:
+category_theory.preadditive.hom_orthogonal:
+category_theory.preadditive.injective:
+category_theory.preadditive.injective_resolution:
+category_theory.preadditive.left_exact:
+category_theory.preadditive.of_biproducts:
+category_theory.preadditive.opposite:
+category_theory.preadditive.projective:
+category_theory.preadditive.projective_resolution:
+category_theory.preadditive.schur:
+category_theory.preadditive.single_obj:
+category_theory.preadditive.yoneda:
+category_theory.products.associator:
+category_theory.products.basic:
+category_theory.products.bifunctor:
+category_theory.products.default:
+category_theory.punit:
+category_theory.quotient:
+category_theory.shift:
+category_theory.sigma.basic:
+category_theory.simple:
+category_theory.single_obj:
+category_theory.sites.adjunction:
+category_theory.sites.canonical:
+category_theory.sites.closed:
+category_theory.sites.compatible_plus:
+category_theory.sites.compatible_sheafification:
+category_theory.sites.cover_lifting:
+category_theory.sites.cover_preserving:
+category_theory.sites.dense_subsite:
+category_theory.sites.grothendieck:
+category_theory.sites.induced_topology:
+category_theory.sites.left_exact:
+category_theory.sites.limits:
+category_theory.sites.plus:
+category_theory.sites.pretopology:
+category_theory.sites.sheaf:
+category_theory.sites.sheaf_of_types:
+category_theory.sites.sheafification:
+category_theory.sites.sieves:
+category_theory.sites.spaces:
+category_theory.sites.subsheaf:
+category_theory.sites.surjective:
+category_theory.sites.types:
+category_theory.sites.whiskering:
+category_theory.skeletal:
+category_theory.structured_arrow:
+category_theory.subobject.basic:
+category_theory.subobject.comma:
+category_theory.subobject.default:
+category_theory.subobject.factor_thru:
+category_theory.subobject.lattice:
+category_theory.subobject.limits:
+category_theory.subobject.mono_over:
+category_theory.subobject.types:
+category_theory.subobject.well_powered:
+category_theory.subterminal:
+category_theory.sums.associator:
+category_theory.sums.basic:
+category_theory.sums.default:
+category_theory.thin:
+category_theory.triangulated.basic:
+category_theory.triangulated.pretriangulated:
+category_theory.triangulated.rotate:
+category_theory.triangulated.triangulated:
+category_theory.types:
+category_theory.whiskering:
+category_theory.with_terminal:
+category_theory.yoneda:
+combinatorics.additive.behrend:
+combinatorics.additive.pluennecke_ruzsa:
+combinatorics.additive.ruzsa_covering:
+combinatorics.additive.salem_spencer:
+combinatorics.catalan:
+combinatorics.colex:
+combinatorics.composition:
+combinatorics.configuration:
+combinatorics.derangements.basic:
+combinatorics.derangements.exponential:
+combinatorics.derangements.finite:
+combinatorics.double_counting:
+combinatorics.hales_jewett:
+combinatorics.hall.basic:
+combinatorics.hall.finite:
+combinatorics.hindman:
+combinatorics.partition:
+combinatorics.pigeonhole:
+combinatorics.quiver.arborescence:
+combinatorics.quiver.basic:
+combinatorics.quiver.connected_component:
+combinatorics.quiver.path:
+combinatorics.quiver.subquiver:
+combinatorics.set_family.compression.down:
+combinatorics.set_family.compression.uv:
+combinatorics.set_family.harris_kleitman:
+combinatorics.set_family.intersecting:
+combinatorics.set_family.kleitman:
+combinatorics.set_family.lym:
+combinatorics.set_family.shadow:
+combinatorics.simple_graph.acyclic:
+combinatorics.simple_graph.adj_matrix:
+combinatorics.simple_graph.basic:
+combinatorics.simple_graph.clique:
+combinatorics.simple_graph.coloring:
+combinatorics.simple_graph.connectivity:
+combinatorics.simple_graph.degree_sum:
+combinatorics.simple_graph.density:
+combinatorics.simple_graph.hasse:
+combinatorics.simple_graph.inc_matrix:
+combinatorics.simple_graph.matching:
+combinatorics.simple_graph.metric:
+combinatorics.simple_graph.partition:
+combinatorics.simple_graph.prod:
+combinatorics.simple_graph.regularity.bound:
+combinatorics.simple_graph.regularity.energy:
+combinatorics.simple_graph.regularity.equitabilise:
+combinatorics.simple_graph.regularity.uniform:
+combinatorics.simple_graph.strongly_regular:
+combinatorics.simple_graph.subgraph:
+combinatorics.simple_graph.trails:
+combinatorics.simple_graph.triangle.basic:
+combinatorics.young.semistandard_tableau:
+combinatorics.young.young_diagram:
+computability.DFA:
+computability.NFA:
+computability.ackermann:
+computability.encoding:
+computability.epsilon_NFA:
+computability.halting:
+computability.language:
+computability.partrec:
+computability.partrec_code:
+computability.primrec:
+computability.reduce:
+computability.regular_expressions:
+computability.tm_computable:
+computability.tm_to_partrec:
+computability.turing_machine:
+control.applicative:
+control.basic:
+  mathlib4_pr: 588
+control.bifunctor:
+control.bitraversable.basic:
+control.bitraversable.instances:
+control.bitraversable.lemmas:
+control.equiv_functor:
+  mathlib4_pr: 649
+control.equiv_functor.instances:
+control.fix:
+control.fold:
+control.functor:
+  mathlib4_pr: 612
+control.functor.multivariate:
+control.lawful_fix:
+control.monad.basic:
+control.monad.cont:
+control.monad.writer:
+control.random:
+control.traversable.basic:
+control.traversable.default:
+control.traversable.derive:
+control.traversable.equiv:
+control.traversable.instances:
+control.traversable.lemmas:
+control.ulift:
+  mathlib3_hash: fd47bdf09e90f553519c712378e651975fe8c829
+  mathlib4_pr: 638
+  ported: true
+control.uliftable:
+data.W.basic:
+data.W.cardinal:
+data.W.constructions:
+data.analysis.filter:
+data.analysis.topology:
+data.array.lemmas:
+data.bitvec.basic:
+data.bitvec.core:
+data.bool.all_any:
+data.bool.basic:
+  mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
+  mathlib4_pr: 534
+  ported: true
+data.bool.set:
+data.bracket:
+  mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
+  mathlib4_pr: 480
+  ported: true
+data.buffer.basic:
+data.buffer.parser.basic:
+data.buffer.parser.numeral:
+data.bundle:
+data.char:
+  mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
+  mathlib4_pr: 609
+  ported: true
+data.complex.basic:
+data.complex.cardinality:
+data.complex.determinant:
+data.complex.exponential:
+data.complex.exponential_bounds:
+data.complex.is_R_or_C:
+data.complex.module:
+data.countable.basic:
+data.countable.defs:
+data.countable.small:
+data.dfinsupp.basic:
+data.dfinsupp.interval:
+data.dfinsupp.lex:
+data.dfinsupp.multiset:
+data.dfinsupp.ne_locus:
+data.dfinsupp.order:
+data.dfinsupp.well_founded:
+data.dlist.basic:
+  mathlib4_pr: 616
+data.dlist.instances:
+data.enat.basic:
+data.erased:
+data.fin.basic:
+data.fin.fin2:
+  mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
+  mathlib4_pr: 478
+  ported: true
+data.fin.interval:
+data.fin.succ_pred:
+data.fin.tuple.basic:
+data.fin.tuple.bubble_sort_induction:
+data.fin.tuple.default:
+data.fin.tuple.monotone:
+data.fin.tuple.nat_antidiagonal:
+data.fin.tuple.sort:
+data.fin.vec_notation:
+data.fin_enum:
+data.finite.basic:
+data.finite.card:
+data.finite.default:
+data.finite.defs:
+data.finite.set:
+data.finmap:
+data.finset.basic:
+data.finset.card:
+data.finset.default:
+data.finset.fin:
+data.finset.finsupp:
+data.finset.fold:
+data.finset.functor:
+data.finset.interval:
+data.finset.lattice:
+data.finset.locally_finite:
+data.finset.mul_antidiagonal:
+data.finset.n_ary:
+data.finset.nat_antidiagonal:
+data.finset.noncomm_prod:
+data.finset.option:
+data.finset.order:
+data.finset.pairwise:
+data.finset.pi:
+data.finset.pi_induction:
+data.finset.pimage:
+data.finset.pointwise:
+data.finset.powerset:
+data.finset.preimage:
+data.finset.prod:
+data.finset.sigma:
+data.finset.slice:
+data.finset.sort:
+data.finset.sum:
+data.finset.sym:
+data.finsupp.antidiagonal:
+data.finsupp.basic:
+data.finsupp.big_operators:
+data.finsupp.default:
+data.finsupp.defs:
+data.finsupp.fin:
+data.finsupp.fintype:
+data.finsupp.indicator:
+data.finsupp.interval:
+data.finsupp.lex:
+data.finsupp.multiset:
+data.finsupp.ne_locus:
+data.finsupp.order:
+data.finsupp.pointwise:
+data.finsupp.pwo:
+data.finsupp.to_dfinsupp:
+data.finsupp.well_founded:
+data.fintype.basic:
+data.fintype.big_operators:
+data.fintype.card:
+data.fintype.card_embedding:
+data.fintype.fin:
+data.fintype.lattice:
+data.fintype.list:
+data.fintype.option:
+data.fintype.order:
+data.fintype.parity:
+data.fintype.perm:
+data.fintype.pi:
+data.fintype.powerset:
+data.fintype.prod:
+data.fintype.sigma:
+data.fintype.small:
+data.fintype.sort:
+data.fintype.sum:
+data.fintype.units:
+data.fintype.vector:
+data.fp.basic:
+data.fun_like.basic:
+  mathlib3_hash: 4b78839792dd797d1be87cb2fd8c1206a878224b
+  mathlib4_pr: 541
+  ported: true
+data.fun_like.embedding:
+  mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
+  mathlib4_pr: 541
+  ported: true
+data.fun_like.equiv:
+  mathlib3_hash: 4b78839792dd797d1be87cb2fd8c1206a878224b
+  mathlib4_pr: 541
+  ported: true
+data.fun_like.fintype:
+data.hash_map:
+data.holor:
+data.int.absolute_value:
+data.int.basic:
+  mathlib3_hash: 825b341b92033af3558e850a26648ce24e8534de
+  mathlib4_pr: 584
+  ported: true
+data.int.bitwise:
+data.int.cast:
+data.int.cast.basic:
+data.int.cast.defs:
+  mathlib3_hash: bb168510ef455e9280a152e7f31673cabd3d7496
+  mathlib4_pr: 641
+  ported: true
+data.int.cast.field:
+data.int.cast.lemmas:
+data.int.cast.prod:
+data.int.cast_field:
+data.int.char_zero:
+data.int.conditionally_complete_order:
+data.int.div:
+data.int.dvd.basic:
+data.int.dvd.pow:
+data.int.gcd:
+data.int.interval:
+data.int.least_greatest:
+data.int.lemmas:
+data.int.log:
+data.int.modeq:
+data.int.nat_prime:
+data.int.order:
+data.int.order.basic:
+data.int.order.lemmas:
+data.int.order.units:
+data.int.parity:
+data.int.range:
+data.int.sqrt:
+data.int.succ_pred:
+data.int.units:
+data.json:
+data.lazy_list:
+  mathlib4_pr: 653
+data.lazy_list.basic:
+data.list.alist:
+data.list.basic:
+data.list.big_operators:
+data.list.chain:
+data.list.count:
+data.list.cycle:
+data.list.dedup:
+data.list.default:
+data.list.defs:
+data.list.destutter:
+data.list.duplicate:
+data.list.forall2:
+data.list.func:
+data.list.indexes:
+data.list.infix:
+data.list.intervals:
+data.list.join:
+data.list.lattice:
+data.list.lex:
+data.list.min_max:
+data.list.nat_antidiagonal:
+data.list.nodup:
+data.list.nodup_equiv_fin:
+data.list.of_fn:
+data.list.pairwise:
+data.list.palindrome:
+data.list.perm:
+data.list.permutation:
+data.list.prime:
+data.list.prod_sigma:
+data.list.range:
+data.list.rdrop:
+data.list.rotate:
+data.list.sections:
+data.list.sigma:
+data.list.sort:
+data.list.sublists:
+data.list.tfae:
+data.list.zip:
+data.matrix.basic:
+data.matrix.basis:
+data.matrix.block:
+data.matrix.char_p:
+data.matrix.dmatrix:
+data.matrix.hadamard:
+data.matrix.kronecker:
+data.matrix.notation:
+data.matrix.pequiv:
+data.matrix.rank:
+data.mllist:
+data.multiset.antidiagonal:
+data.multiset.basic:
+data.multiset.bind:
+data.multiset.dedup:
+data.multiset.default:
+data.multiset.finset_ops:
+data.multiset.fintype:
+data.multiset.fold:
+data.multiset.functor:
+data.multiset.interval:
+data.multiset.lattice:
+data.multiset.locally_finite:
+data.multiset.nat_antidiagonal:
+data.multiset.nodup:
+data.multiset.pi:
+data.multiset.powerset:
+data.multiset.range:
+data.multiset.sections:
+data.multiset.sort:
+data.multiset.sum:
+data.mv_polynomial.basic:
+data.mv_polynomial.cardinal:
+data.mv_polynomial.comap:
+data.mv_polynomial.comm_ring:
+data.mv_polynomial.counit:
+data.mv_polynomial.default:
+data.mv_polynomial.derivation:
+data.mv_polynomial.equiv:
+data.mv_polynomial.expand:
+data.mv_polynomial.funext:
+data.mv_polynomial.invertible:
+data.mv_polynomial.monad:
+data.mv_polynomial.pderiv:
+data.mv_polynomial.rename:
+data.mv_polynomial.supported:
+data.mv_polynomial.variables:
+data.nat.basic:
+data.nat.bits:
+data.nat.bitwise:
+data.nat.cast:
+data.nat.cast.basic:
+data.nat.cast.defs:
+  mathlib3_hash: bb168510ef455e9280a152e7f31673cabd3d7496
+  mathlib4_pr: 641
+  ported: true
+data.nat.cast.field:
+data.nat.cast.prod:
+data.nat.cast.with_top:
+data.nat.cast_field:
+data.nat.choose.basic:
+data.nat.choose.bounds:
+data.nat.choose.cast:
+data.nat.choose.central:
+data.nat.choose.default:
+data.nat.choose.dvd:
+data.nat.choose.factorization:
+data.nat.choose.multinomial:
+data.nat.choose.sum:
+data.nat.choose.vandermonde:
+data.nat.count:
+data.nat.digits:
+data.nat.dist:
+data.nat.enat:
+data.nat.factorial.basic:
+data.nat.factorial.big_operators:
+data.nat.factorial.cast:
+data.nat.factorization.basic:
+data.nat.factorization.prime_pow:
+data.nat.fib:
+data.nat.gcd.basic:
+data.nat.gcd.big_operators:
+data.nat.interval:
+data.nat.lattice:
+data.nat.log:
+data.nat.modeq:
+data.nat.multiplicity:
+data.nat.nth:
+data.nat.order.basic:
+data.nat.order.lemmas:
+data.nat.pairing:
+data.nat.parity:
+data.nat.part_enat:
+data.nat.periodic:
+data.nat.pow:
+data.nat.prime:
+data.nat.psub:
+data.nat.set:
+data.nat.sqrt:
+data.nat.sqrt_norm_num:
+data.nat.squarefree:
+data.nat.succ_pred:
+data.nat.totient:
+data.nat.units:
+data.nat.upto:
+data.nat.with_bot:
+data.num.basic:
+  mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
+  mathlib4_pr: 607
+  ported: true
+data.num.bitwise:
+data.num.lemmas:
+data.num.prime:
+data.opposite:
+  mathlib3_hash: fd47bdf09e90f553519c712378e651975fe8c829
+  mathlib4_pr: 650
+  ported: true
+data.option.basic:
+  mathlib3_hash: 16672f9c9dd00c9cf18615f9698d82820baaa663
+  mathlib4_pr: 493
+  ported: true
+data.option.defs:
+  mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
+  mathlib4_pr: 504
+  ported: true
+data.option.n_ary:
+  mathlib4_pr: 656
+data.ordmap.ordnode:
+data.ordmap.ordset:
+data.part:
+data.pequiv:
+data.pfun:
+data.pfunctor.multivariate.M:
+data.pfunctor.multivariate.W:
+data.pfunctor.multivariate.basic:
+data.pfunctor.univariate.M:
+data.pfunctor.univariate.basic:
+data.pfunctor.univariate.default:
+data.pi.algebra:
+  mathlib4_pr: 564
+data.pi.interval:
+data.pi.lex:
+data.pnat.basic:
+data.pnat.defs:
+  mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
+  mathlib4_pr: 604
+  ported: true
+data.pnat.factors:
+data.pnat.find:
+data.pnat.interval:
+data.pnat.prime:
+data.pnat.xgcd:
+data.polynomial.algebra_map:
+data.polynomial.basic:
+data.polynomial.cancel_leads:
+data.polynomial.cardinal:
+data.polynomial.coeff:
+data.polynomial.default:
+data.polynomial.degree.card_pow_degree:
+data.polynomial.degree.default:
+data.polynomial.degree.definitions:
+data.polynomial.degree.lemmas:
+data.polynomial.degree.trailing_degree:
+data.polynomial.denoms_clearable:
+data.polynomial.derivative:
+data.polynomial.div:
+data.polynomial.erase_lead:
+data.polynomial.eval:
+data.polynomial.expand:
+data.polynomial.field_division:
+data.polynomial.hasse_deriv:
+data.polynomial.identities:
+data.polynomial.induction:
+data.polynomial.inductions:
+data.polynomial.integral_normalization:
+data.polynomial.laurent:
+data.polynomial.lifts:
+data.polynomial.mirror:
+data.polynomial.module:
+data.polynomial.monic:
+data.polynomial.monomial:
+data.polynomial.reverse:
+data.polynomial.ring_division:
+data.polynomial.splits:
+data.polynomial.taylor:
+data.polynomial.unit_trinomial:
+data.prod.basic:
+  mathlib3_hash: 16672f9c9dd00c9cf18615f9698d82820baaa663
+  mathlib4_pr: 545
+  ported: true
+data.prod.lex:
+data.prod.pprod:
+  mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
+  mathlib4_pr: 496
+  ported: true
+data.prod.tprod:
+data.psigma.order:
+data.qpf.multivariate.basic:
+data.qpf.multivariate.constructions.cofix:
+data.qpf.multivariate.constructions.comp:
+data.qpf.multivariate.constructions.const:
+data.qpf.multivariate.constructions.fix:
+data.qpf.multivariate.constructions.prj:
+data.qpf.multivariate.constructions.quot:
+data.qpf.multivariate.constructions.sigma:
+data.qpf.multivariate.default:
+data.qpf.univariate.basic:
+data.quot:
+  mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
+  mathlib4_pr: 559
+  ported: true
+data.rat.basic:
+data.rat.cast:
+data.rat.default:
+data.rat.defs:
+data.rat.denumerable:
+data.rat.encodable:
+data.rat.floor:
+data.rat.init:
+  mathlib3_hash: cead93130da7100f8a9fe22ee210f7636a91168f
+  mathlib4_pr: 575
+  ported: true
+data.rat.lemmas:
+data.rat.meta_defs:
+data.rat.nnrat:
+data.rat.order:
+data.rat.sqrt:
+data.rbmap.basic:
+data.rbmap.default:
+data.rbtree.basic:
+data.rbtree.default:
+data.rbtree.default_lt:
+data.rbtree.find:
+data.rbtree.init:
+data.rbtree.insert:
+data.rbtree.main:
+data.rbtree.min_max:
+data.real.basic:
+data.real.cardinality:
+data.real.cau_seq:
+data.real.cau_seq_completion:
+data.real.conjugate_exponents:
+data.real.enat_ennreal:
+data.real.ennreal:
+data.real.ereal:
+data.real.golden_ratio:
+data.real.hyperreal:
+data.real.irrational:
+data.real.nnreal:
+data.real.pi.bounds:
+data.real.pi.leibniz:
+data.real.pi.wallis:
+data.real.pointwise:
+data.real.sign:
+data.real.sqrt:
+data.rel:
+data.semiquot:
+data.seq.computation:
+data.seq.parallel:
+data.seq.seq:
+data.seq.wseq:
+data.set.Union_lift:
+data.set.accumulate:
+data.set.basic:
+data.set.constructions:
+data.set.countable:
+data.set.default:
+data.set.enumerate:
+data.set.equitable:
+data.set.finite:
+data.set.function:
+data.set.functor:
+data.set.intervals.basic:
+data.set.intervals.default:
+data.set.intervals.disjoint:
+data.set.intervals.group:
+data.set.intervals.image_preimage:
+data.set.intervals.infinite:
+data.set.intervals.instances:
+data.set.intervals.monotone:
+data.set.intervals.ord_connected:
+data.set.intervals.ord_connected_component:
+data.set.intervals.order_iso:
+data.set.intervals.pi:
+data.set.intervals.proj_Icc:
+data.set.intervals.surj_on:
+data.set.intervals.unordered_interval:
+data.set.intervals.with_bot_top:
+data.set.lattice:
+data.set.mul_antidiagonal:
+data.set.opposite:
+data.set.pairwise:
+data.set.pointwise:
+data.set.pointwise.basic:
+data.set.pointwise.big_operators:
+data.set.pointwise.interval:
+data.set.pointwise.support:
+data.set.prod:
+data.set.semiring:
+data.set.sigma:
+data.set_like.basic:
+data.set_like.fintype:
+data.setoid.basic:
+data.setoid.partition:
+data.sigma.basic:
+  mathlib3_hash: 9a146627e88b70ff111ac1ad50c7648f71d2a181
+  mathlib4_pr: 479
+  ported: true
+data.sigma.default:
+data.sigma.interval:
+data.sigma.lex:
+  mathlib4_pr: 646
+data.sigma.order:
+data.sign:
+data.stream.defs:
+  mathlib4_pr: 665
+data.stream.init:
+data.string.basic:
+data.string.defs:
+data.subtype:
+  mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
+  mathlib4_pr: 546
+  ported: true
+data.sum.basic:
+  mathlib3_hash: 3fbddc20fee0234add04708c7de3a0df7c2a2b6e
+  mathlib4_pr: 497
+  ported: true
+data.sum.interval:
+data.sum.order:
+data.sym.basic:
+data.sym.card:
+data.sym.sym2:
+data.tree:
+data.two_pointing:
+data.typevec:
+data.ulift:
+data.vector.basic:
+data.vector.mem:
+data.vector.zip:
+data.vector3:
+data.zmod.algebra:
+data.zmod.basic:
+data.zmod.coprime:
+data.zmod.defs:
+data.zmod.parity:
+data.zmod.quotient:
+deprecated.group:
+deprecated.ring:
+deprecated.subfield:
+deprecated.subgroup:
+deprecated.submonoid:
+deprecated.subring:
+dynamics.circle.rotation_number.translation_number:
+dynamics.ergodic.conservative:
+dynamics.ergodic.ergodic:
+dynamics.ergodic.measure_preserving:
+dynamics.fixed_points.basic:
+dynamics.fixed_points.topology:
+dynamics.flow:
+dynamics.minimal:
+dynamics.omega_limit:
+dynamics.periodic_pts:
+field_theory.abel_ruffini:
+field_theory.adjoin:
+field_theory.cardinality:
+field_theory.chevalley_warning:
+field_theory.finite.basic:
+field_theory.finite.galois_field:
+field_theory.finite.polynomial:
+field_theory.finite.trace:
+field_theory.finiteness:
+field_theory.fixed:
+field_theory.galois:
+field_theory.intermediate_field:
+field_theory.is_alg_closed.algebraic_closure:
+field_theory.is_alg_closed.basic:
+field_theory.is_alg_closed.classification:
+field_theory.krull_topology:
+field_theory.laurent:
+field_theory.minpoly:
+field_theory.mv_polynomial:
+field_theory.normal:
+field_theory.perfect_closure:
+field_theory.polynomial_galois_group:
+field_theory.primitive_element:
+field_theory.ratfunc:
+field_theory.separable:
+field_theory.separable_degree:
+field_theory.splitting_field:
+field_theory.subfield:
+field_theory.tower:
+geometry.euclidean.angle.oriented.affine:
+geometry.euclidean.angle.oriented.basic:
+geometry.euclidean.angle.sphere:
+geometry.euclidean.angle.unoriented.affine:
+geometry.euclidean.angle.unoriented.basic:
+geometry.euclidean.angle.unoriented.right_angle:
+geometry.euclidean.basic:
+geometry.euclidean.circumcenter:
+geometry.euclidean.default:
+geometry.euclidean.inversion:
+geometry.euclidean.monge_point:
+geometry.euclidean.oriented_angle:
+geometry.euclidean.sphere:
+geometry.euclidean.triangle:
+geometry.manifold.algebra.left_invariant_derivation:
+geometry.manifold.algebra.lie_group:
+geometry.manifold.algebra.monoid:
+geometry.manifold.algebra.smooth_functions:
+geometry.manifold.algebra.structures:
+geometry.manifold.bump_function:
+geometry.manifold.charted_space:
+geometry.manifold.complex:
+geometry.manifold.conformal_groupoid:
+geometry.manifold.cont_mdiff:
+geometry.manifold.cont_mdiff_map:
+geometry.manifold.cont_mdiff_mfderiv:
+geometry.manifold.derivation_bundle:
+geometry.manifold.diffeomorph:
+geometry.manifold.instances.real:
+geometry.manifold.instances.sphere:
+geometry.manifold.instances.units_of_normed_algebra:
+geometry.manifold.local_invariant_properties:
+geometry.manifold.metrizable:
+geometry.manifold.mfderiv:
+geometry.manifold.partition_of_unity:
+geometry.manifold.smooth_manifold_with_corners:
+geometry.manifold.tangent_bundle:
+geometry.manifold.whitney_embedding:
+group_theory.abelianization:
+group_theory.archimedean:
+group_theory.commensurable:
+group_theory.commutator:
+group_theory.commuting_probability:
+group_theory.complement:
+group_theory.congruence:
+group_theory.coset:
+group_theory.divisible:
+group_theory.double_coset:
+group_theory.eckmann_hilton:
+  mathlib4_pr: 626
+group_theory.exponent:
+group_theory.finite_abelian:
+group_theory.finiteness:
+group_theory.free_abelian_group:
+group_theory.free_abelian_group_finsupp:
+group_theory.free_group:
+group_theory.free_product:
+group_theory.group_action.basic:
+group_theory.group_action.big_operators:
+group_theory.group_action.conj_act:
+group_theory.group_action.default:
+group_theory.group_action.defs:
+group_theory.group_action.embedding:
+group_theory.group_action.fixing_subgroup:
+group_theory.group_action.group:
+group_theory.group_action.opposite:
+group_theory.group_action.option:
+group_theory.group_action.pi:
+group_theory.group_action.prod:
+group_theory.group_action.quotient:
+group_theory.group_action.sigma:
+group_theory.group_action.sub_mul_action:
+group_theory.group_action.sub_mul_action.pointwise:
+group_theory.group_action.sum:
+group_theory.group_action.units:
+group_theory.index:
+group_theory.is_free_group:
+group_theory.monoid_localization:
+group_theory.nielsen_schreier:
+group_theory.nilpotent:
+group_theory.noncomm_pi_coprod:
+group_theory.order_of_element:
+group_theory.p_group:
+group_theory.perm.basic:
+group_theory.perm.cycle.basic:
+group_theory.perm.cycle.concrete:
+group_theory.perm.cycle.type:
+group_theory.perm.fin:
+group_theory.perm.list:
+group_theory.perm.option:
+group_theory.perm.sign:
+group_theory.perm.subgroup:
+group_theory.perm.support:
+group_theory.perm.via_embedding:
+group_theory.presented_group:
+group_theory.quotient_group:
+group_theory.schreier:
+group_theory.schur_zassenhaus:
+group_theory.semidirect_product:
+group_theory.solvable:
+group_theory.specific_groups.alternating:
+group_theory.specific_groups.cyclic:
+group_theory.specific_groups.dihedral:
+group_theory.specific_groups.quaternion:
+group_theory.subgroup.basic:
+group_theory.subgroup.pointwise:
+group_theory.submonoid.basic:
+group_theory.submonoid.center:
+group_theory.submonoid.centralizer:
+group_theory.submonoid.default:
+group_theory.submonoid.inverses:
+group_theory.submonoid.membership:
+group_theory.submonoid.operations:
+group_theory.submonoid.pointwise:
+group_theory.subsemigroup.basic:
+group_theory.subsemigroup.center:
+group_theory.subsemigroup.centralizer:
+group_theory.subsemigroup.membership:
+group_theory.subsemigroup.operations:
+group_theory.sylow:
+group_theory.torsion:
+group_theory.transfer:
+information_theory.hamming:
+lean_core.data.buffer:
+lean_core.data.buffer.parser:
+lean_core.data.dlist:
+lean_core.data.vector:
+linear_algebra.adic_completion:
+linear_algebra.affine_space.affine_equiv:
+linear_algebra.affine_space.affine_map:
+linear_algebra.affine_space.affine_subspace:
+linear_algebra.affine_space.basic:
+linear_algebra.affine_space.basis:
+linear_algebra.affine_space.combination:
+linear_algebra.affine_space.finite_dimensional:
+linear_algebra.affine_space.independent:
+linear_algebra.affine_space.midpoint:
+linear_algebra.affine_space.ordered:
+linear_algebra.affine_space.pointwise:
+linear_algebra.affine_space.restrict:
+linear_algebra.affine_space.slope:
+linear_algebra.alternating:
+linear_algebra.annihilating_polynomial:
+linear_algebra.basic:
+linear_algebra.basis:
+linear_algebra.bilinear_form:
+linear_algebra.bilinear_map:
+linear_algebra.charpoly.basic:
+linear_algebra.charpoly.to_matrix:
+linear_algebra.clifford_algebra.basic:
+linear_algebra.clifford_algebra.conjugation:
+linear_algebra.clifford_algebra.contraction:
+linear_algebra.clifford_algebra.default:
+linear_algebra.clifford_algebra.equivs:
+linear_algebra.clifford_algebra.even:
+linear_algebra.clifford_algebra.even_equiv:
+linear_algebra.clifford_algebra.fold:
+linear_algebra.clifford_algebra.grading:
+linear_algebra.clifford_algebra.star:
+linear_algebra.coevaluation:
+linear_algebra.contraction:
+linear_algebra.cross_product:
+linear_algebra.default:
+linear_algebra.determinant:
+linear_algebra.dfinsupp:
+linear_algebra.dimension:
+linear_algebra.direct_sum.finsupp:
+linear_algebra.direct_sum.tensor_product:
+linear_algebra.dual:
+linear_algebra.eigenspace:
+linear_algebra.exterior_algebra.basic:
+linear_algebra.exterior_algebra.grading:
+linear_algebra.exterior_algebra.of_alternating:
+linear_algebra.finite_dimensional:
+linear_algebra.finrank:
+linear_algebra.finsupp:
+linear_algebra.finsupp_vector_space:
+linear_algebra.free_algebra:
+linear_algebra.free_module.basic:
+linear_algebra.free_module.finite.basic:
+linear_algebra.free_module.finite.matrix:
+linear_algebra.free_module.finite.rank:
+linear_algebra.free_module.ideal_quotient:
+linear_algebra.free_module.pid:
+linear_algebra.free_module.rank:
+linear_algebra.free_module.strong_rank_condition:
+linear_algebra.general_linear_group:
+linear_algebra.invariant_basis_number:
+linear_algebra.isomorphisms:
+linear_algebra.lagrange:
+linear_algebra.linear_independent:
+linear_algebra.linear_pmap:
+linear_algebra.matrix.absolute_value:
+linear_algebra.matrix.adjugate:
+linear_algebra.matrix.basis:
+linear_algebra.matrix.bilinear_form:
+linear_algebra.matrix.block:
+linear_algebra.matrix.charpoly.basic:
+linear_algebra.matrix.charpoly.coeff:
+linear_algebra.matrix.charpoly.finite_field:
+linear_algebra.matrix.charpoly.linear_map:
+linear_algebra.matrix.charpoly.minpoly:
+linear_algebra.matrix.circulant:
+linear_algebra.matrix.default:
+linear_algebra.matrix.determinant:
+linear_algebra.matrix.diagonal:
+linear_algebra.matrix.dot_product:
+linear_algebra.matrix.dual:
+linear_algebra.matrix.finite_dimensional:
+linear_algebra.matrix.hermitian:
+linear_algebra.matrix.invariant_basis_number:
+linear_algebra.matrix.is_diag:
+linear_algebra.matrix.ldl:
+linear_algebra.matrix.mv_polynomial:
+linear_algebra.matrix.nondegenerate:
+linear_algebra.matrix.nonsingular_inverse:
+linear_algebra.matrix.orthogonal:
+linear_algebra.matrix.polynomial:
+linear_algebra.matrix.pos_def:
+linear_algebra.matrix.reindex:
+linear_algebra.matrix.schur_complement:
+linear_algebra.matrix.sesquilinear_form:
+linear_algebra.matrix.spectrum:
+linear_algebra.matrix.symmetric:
+linear_algebra.matrix.to_lin:
+linear_algebra.matrix.to_linear_equiv:
+linear_algebra.matrix.trace:
+linear_algebra.matrix.transvection:
+linear_algebra.matrix.zpow:
+linear_algebra.multilinear.basic:
+linear_algebra.multilinear.basis:
+linear_algebra.multilinear.finite_dimensional:
+linear_algebra.multilinear.tensor_product:
+linear_algebra.orientation:
+linear_algebra.pi:
+linear_algebra.pi_tensor_product:
+linear_algebra.prod:
+linear_algebra.projection:
+linear_algebra.projective_space.basic:
+linear_algebra.projective_space.independence:
+linear_algebra.projective_space.subspace:
+linear_algebra.quadratic_form.basic:
+linear_algebra.quadratic_form.complex:
+linear_algebra.quadratic_form.isometry:
+linear_algebra.quadratic_form.prod:
+linear_algebra.quadratic_form.real:
+linear_algebra.quotient:
+linear_algebra.quotient_pi:
+linear_algebra.ray:
+linear_algebra.sesquilinear_form:
+linear_algebra.smodeq:
+linear_algebra.span:
+linear_algebra.special_linear_group:
+linear_algebra.std_basis:
+linear_algebra.symplectic_group:
+linear_algebra.tensor_algebra.basic:
+linear_algebra.tensor_algebra.grading:
+linear_algebra.tensor_power:
+linear_algebra.tensor_product:
+linear_algebra.tensor_product_basis:
+linear_algebra.trace:
+linear_algebra.unitary_group:
+linear_algebra.vandermonde:
+logic.basic:
+  mathlib3_hash: eed79d6e62369f3c24f6ff5caf170d19c918cee4
+  mathlib4_pr: 484
+  ported: true
+logic.denumerable:
+logic.embedding:
+logic.embedding.basic:
+logic.embedding.set:
+logic.encodable.basic:
+logic.encodable.lattice:
+logic.equiv.basic:
+  mathlib4_pr: 631
+logic.equiv.defs:
+  mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
+  mathlib4_pr: 550
+  ported: true
+logic.equiv.embedding:
+logic.equiv.fin:
+logic.equiv.fintype:
+logic.equiv.functor:
+logic.equiv.list:
+logic.equiv.local_equiv:
+logic.equiv.nat:
+logic.equiv.option:
+logic.equiv.set:
+logic.equiv.transfer_instance:
+logic.function.basic:
+  mathlib3_hash: bcf8d82b01a7bbb05939239f1686650da0f5ee13
+  mathlib4_pr: 511
+  ported: true
+logic.function.conjugate:
+  mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
+  mathlib4_pr: 533
+  ported: true
+logic.function.iterate:
+  mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
+  mathlib4_pr: 585
+  ported: true
+logic.hydra:
+logic.is_empty:
+  mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
+  mathlib4_pr: 486
+  ported: true
+logic.lemmas:
+  mathlib3_hash: bf3b52dac99ef3ef05166c9a15a9e5717297ea4b
+  mathlib4_pr: 537
+  ported: true
+logic.nonempty:
+  mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
+  mathlib4_pr: 487
+  ported: true
+logic.nontrivial:
+  mathlib3_hash: 4b78839792dd797d1be87cb2fd8c1206a878224b
+  mathlib4_pr: 547
+  ported: true
+logic.pairwise:
+  mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
+  mathlib4_pr: 622
+  ported: true
+logic.relation:
+  mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
+  mathlib4_pr: 565
+  ported: true
+logic.relator:
+  mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
+  mathlib4_pr: 385
+  ported: true
+logic.small:
+logic.small.basic:
+logic.small.list:
+logic.unique:
+  mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
+  mathlib4_pr: 512
+  ported: true
+measure_theory.card_measurable_space:
+measure_theory.category.Meas:
+measure_theory.constructions.borel_space:
+measure_theory.constructions.pi:
+measure_theory.constructions.polish:
+measure_theory.constructions.prod:
+measure_theory.covering.besicovitch:
+measure_theory.covering.besicovitch_vector_space:
+measure_theory.covering.density_theorem:
+measure_theory.covering.differentiation:
+measure_theory.covering.one_dim:
+measure_theory.covering.vitali:
+measure_theory.covering.vitali_family:
+measure_theory.decomposition.jordan:
+measure_theory.decomposition.lebesgue:
+measure_theory.decomposition.radon_nikodym:
+measure_theory.decomposition.signed_hahn:
+measure_theory.decomposition.unsigned_hahn:
+measure_theory.function.ae_eq_fun:
+measure_theory.function.ae_eq_of_integral:
+measure_theory.function.ae_measurable_order:
+measure_theory.function.ae_measurable_sequence:
+measure_theory.function.conditional_expectation.basic:
+measure_theory.function.conditional_expectation.indicator:
+measure_theory.function.conditional_expectation.real:
+measure_theory.function.continuous_map_dense:
+measure_theory.function.convergence_in_measure:
+measure_theory.function.egorov:
+measure_theory.function.ess_sup:
+measure_theory.function.floor:
+measure_theory.function.jacobian:
+measure_theory.function.l1_space:
+measure_theory.function.l2_space:
+measure_theory.function.locally_integrable:
+measure_theory.function.lp_order:
+measure_theory.function.lp_space:
+measure_theory.function.simple_func_dense:
+measure_theory.function.simple_func_dense_lp:
+measure_theory.function.special_functions:
+measure_theory.function.special_functions.arctan:
+measure_theory.function.special_functions.basic:
+measure_theory.function.special_functions.inner:
+measure_theory.function.strongly_measurable:
+measure_theory.function.strongly_measurable.basic:
+measure_theory.function.strongly_measurable.inner:
+measure_theory.function.strongly_measurable.lp:
+measure_theory.function.strongly_measurable_lp:
+measure_theory.function.uniform_integrable:
+measure_theory.group.action:
+measure_theory.group.arithmetic:
+measure_theory.group.fundamental_domain:
+measure_theory.group.integration:
+measure_theory.group.measurable_equiv:
+measure_theory.group.measure:
+measure_theory.group.pointwise:
+measure_theory.group.prod:
+measure_theory.integral.average:
+measure_theory.integral.bochner:
+measure_theory.integral.circle_integral:
+measure_theory.integral.circle_transform:
+measure_theory.integral.divergence_theorem:
+measure_theory.integral.exp_decay:
+measure_theory.integral.integrable_on:
+measure_theory.integral.integral_eq_improper:
+measure_theory.integral.interval_average:
+measure_theory.integral.interval_integral:
+measure_theory.integral.layercake:
+measure_theory.integral.lebesgue:
+measure_theory.integral.mean_inequalities:
+measure_theory.integral.periodic:
+measure_theory.integral.riesz_markov_kakutani:
+measure_theory.integral.set_integral:
+measure_theory.integral.set_to_l1:
+measure_theory.integral.torus_integral:
+measure_theory.integral.vitali_caratheodory:
+measure_theory.lattice:
+measure_theory.measurable_space:
+measure_theory.measurable_space_def:
+measure_theory.measure.ae_disjoint:
+measure_theory.measure.ae_measurable:
+measure_theory.measure.complex:
+measure_theory.measure.complex_lebesgue:
+measure_theory.measure.content:
+measure_theory.measure.doubling:
+measure_theory.measure.finite_measure:
+measure_theory.measure.finite_measure_weak_convergence:
+measure_theory.measure.giry_monad:
+measure_theory.measure.haar:
+measure_theory.measure.haar_lebesgue:
+measure_theory.measure.haar_quotient:
+measure_theory.measure.hausdorff:
+measure_theory.measure.lebesgue:
+measure_theory.measure.measure_space:
+measure_theory.measure.measure_space_def:
+measure_theory.measure.mutually_singular:
+measure_theory.measure.null_measurable:
+measure_theory.measure.open_pos:
+measure_theory.measure.outer_measure:
+measure_theory.measure.portmanteau:
+measure_theory.measure.probability_measure:
+measure_theory.measure.regular:
+measure_theory.measure.stieltjes:
+measure_theory.measure.sub:
+measure_theory.measure.vector_measure:
+measure_theory.measure.with_density_vector_measure:
+measure_theory.pi_system:
+measure_theory.tactic:
+model_theory.basic:
+model_theory.bundled:
+model_theory.definability:
+model_theory.direct_limit:
+model_theory.elementary_maps:
+model_theory.encoding:
+model_theory.finitely_generated:
+model_theory.fraisse:
+model_theory.graph:
+model_theory.language_map:
+model_theory.order:
+model_theory.quotients:
+model_theory.satisfiability:
+model_theory.semantics:
+model_theory.skolem:
+model_theory.substructures:
+model_theory.syntax:
+model_theory.types:
+model_theory.ultraproducts:
+number_theory.ADE_inequality:
+number_theory.arithmetic_function:
+number_theory.basic:
+number_theory.bernoulli:
+number_theory.bernoulli_polynomials:
+number_theory.bertrand:
+number_theory.class_number.admissible_abs:
+number_theory.class_number.admissible_absolute_value:
+number_theory.class_number.admissible_card_pow_degree:
+number_theory.class_number.finite:
+number_theory.class_number.function_field:
+number_theory.cyclotomic.basic:
+number_theory.cyclotomic.discriminant:
+number_theory.cyclotomic.gal:
+number_theory.cyclotomic.primitive_roots:
+number_theory.cyclotomic.rat:
+number_theory.dioph:
+number_theory.divisors:
+number_theory.fermat4:
+number_theory.frobenius_number:
+number_theory.function_field:
+number_theory.kummer_dedekind:
+number_theory.l_series:
+number_theory.legendre_symbol.add_character:
+number_theory.legendre_symbol.gauss_eisenstein_lemmas:
+number_theory.legendre_symbol.gauss_sum:
+number_theory.legendre_symbol.jacobi_symbol:
+number_theory.legendre_symbol.mul_character:
+number_theory.legendre_symbol.norm_num:
+number_theory.legendre_symbol.quadratic_char:
+number_theory.legendre_symbol.quadratic_reciprocity:
+number_theory.legendre_symbol.zmod_char:
+number_theory.liouville.basic:
+number_theory.liouville.liouville_constant:
+number_theory.liouville.liouville_with:
+number_theory.liouville.measure:
+number_theory.liouville.residual:
+number_theory.lucas_lehmer:
+number_theory.lucas_primality:
+number_theory.modular:
+number_theory.modular_forms.congruence_subgroups:
+number_theory.modular_forms.slash_actions:
+number_theory.multiplicity:
+number_theory.number_field.basic:
+number_theory.number_field.class_number:
+number_theory.number_field.embeddings:
+number_theory.padics.default:
+number_theory.padics.hensel:
+number_theory.padics.padic_integers:
+number_theory.padics.padic_norm:
+number_theory.padics.padic_numbers:
+number_theory.padics.padic_val:
+number_theory.padics.ring_homs:
+number_theory.pell:
+number_theory.prime_counting:
+number_theory.primes_congruent_one:
+number_theory.primorial:
+number_theory.pythagorean_triples:
+number_theory.ramification_inertia:
+number_theory.sum_four_squares:
+number_theory.sum_two_squares:
+number_theory.von_mangoldt:
+number_theory.wilson:
+number_theory.zsqrtd.basic:
+number_theory.zsqrtd.gaussian_int:
+number_theory.zsqrtd.to_real:
+order.antichain:
+order.antisymmetrization:
+order.atoms:
+order.basic:
+  mathlib3_hash: 77b0b36c9b50a698f396e9e10b0c524c76e7040c
+  mathlib4_pr: 556
+  ported: true
+order.boolean_algebra:
+order.bounded:
+order.bounded_order:
+order.bounds:
+order.bounds.basic:
+order.bounds.order_iso:
+order.category.BoolAlg:
+order.category.BoundedDistribLattice:
+order.category.BoundedLattice:
+order.category.BoundedOrder:
+order.category.CompleteLattice:
+order.category.DistribLattice:
+order.category.FinBoolAlg:
+order.category.FinPartialOrder:
+order.category.Frame:
+order.category.HeytAlg:
+order.category.Lattice:
+order.category.LinearOrder:
+order.category.NonemptyFinLinOrd:
+order.category.PartialOrder:
+order.category.Preorder:
+order.category.Semilattice:
+order.category.omega_complete_partial_order:
+order.chain:
+order.circular:
+order.closure:
+order.compactly_generated:
+order.compare:
+  mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
+  mathlib4_pr: 569
+  ported: true
+order.complete_boolean_algebra:
+order.complete_lattice:
+order.complete_lattice_intervals:
+order.concept:
+order.conditionally_complete_lattice:
+order.copy:
+order.countable_dense_linear_order:
+order.cover:
+order.default:
+order.directed:
+order.disjointed:
+order.extension:
+order.extension.linear:
+order.extension.well:
+order.filter.archimedean:
+order.filter.at_top_bot:
+order.filter.bases:
+order.filter.basic:
+order.filter.cofinite:
+order.filter.countable_Inter:
+order.filter.curry:
+order.filter.default:
+order.filter.ennreal:
+order.filter.extr:
+order.filter.filter_product:
+order.filter.germ:
+order.filter.indicator_function:
+order.filter.interval:
+order.filter.lift:
+order.filter.modeq:
+order.filter.n_ary:
+order.filter.partial:
+order.filter.pi:
+order.filter.pointwise:
+order.filter.prod:
+order.filter.small_sets:
+order.filter.ultrafilter:
+order.filter.zero_and_bounded_at_filter:
+order.fixed_points:
+order.galois_connection:
+order.game_add:
+  mathlib3_hash: fd47bdf09e90f553519c712378e651975fe8c829
+  mathlib4_pr: 645
+  ported: true
+order.grade:
+order.heyting.basic:
+order.heyting.boundary:
+order.heyting.hom:
+order.heyting.regular:
+order.hom.basic:
+order.hom.bounded:
+order.hom.complete_lattice:
+order.hom.lattice:
+order.hom.order:
+order.hom.set:
+order.ideal:
+order.initial_seg:
+order.interval:
+order.iterate:
+order.jordan_holder:
+order.lattice:
+  mathlib4_pr: 642
+order.lattice_intervals:
+order.liminf_limsup:
+order.locally_finite:
+order.max:
+  mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
+  mathlib4_pr: 567
+  ported: true
+order.min_max:
+order.minimal:
+order.modular_lattice:
+order.monotone:
+  mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
+  mathlib4_pr: 591
+  ported: true
+order.monovary:
+order.omega_complete_partial_order:
+order.ord_continuous:
+order.order_iso_nat:
+order.partial_sups:
+order.partition.equipartition:
+order.partition.finpartition:
+order.pfilter:
+order.prime_ideal:
+order.rel_classes:
+  mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
+  mathlib4_pr: 560
+  ported: true
+order.rel_iso:
+order.rel_iso.basic:
+order.rel_iso.group:
+order.rel_iso.set:
+order.semiconj_Sup:
+order.succ_pred.basic:
+order.succ_pred.interval_succ:
+order.succ_pred.limit:
+order.succ_pred.linear_locally_finite:
+order.succ_pred.relation:
+order.sup_indep:
+order.symm_diff:
+order.synonym:
+  mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
+  mathlib4_pr: 562
+  ported: true
+order.upper_lower:
+order.well_founded:
+order.well_founded_set:
+order.zorn:
+order.zorn_atoms:
+probability.borel_cantelli:
+probability.cond_count:
+probability.conditional_expectation:
+probability.conditional_probability:
+probability.density:
+probability.ident_distrib:
+probability.independence:
+probability.integration:
+probability.martingale.basic:
+probability.martingale.borel_cantelli:
+probability.martingale.centering:
+probability.martingale.convergence:
+probability.martingale.optional_stopping:
+probability.martingale.upcrossing:
+probability.moments:
+probability.notation:
+probability.probability_mass_function.basic:
+probability.probability_mass_function.constructions:
+probability.probability_mass_function.monad:
+probability.probability_mass_function.uniform:
+probability.process.adapted:
+probability.process.filtration:
+probability.process.hitting_time:
+probability.process.stopping:
+probability.strong_law:
+probability.variance:
+representation_theory.Action:
+representation_theory.Rep:
+representation_theory.basic:
+representation_theory.character:
+representation_theory.fdRep:
+representation_theory.group_cohomology_resolution:
+representation_theory.invariants:
+representation_theory.maschke:
+ring_theory.adjoin.basic:
+ring_theory.adjoin.default:
+ring_theory.adjoin.fg:
+ring_theory.adjoin.field:
+ring_theory.adjoin.power_basis:
+ring_theory.adjoin.tower:
+ring_theory.adjoin_root:
+ring_theory.algebra_tower:
+ring_theory.algebraic:
+ring_theory.algebraic_independent:
+ring_theory.artinian:
+ring_theory.bezout:
+ring_theory.chain_of_divisors:
+ring_theory.class_group:
+ring_theory.coprime.basic:
+ring_theory.coprime.ideal:
+ring_theory.coprime.lemmas:
+ring_theory.dedekind_domain.S_integer:
+ring_theory.dedekind_domain.adic_valuation:
+ring_theory.dedekind_domain.basic:
+ring_theory.dedekind_domain.dvr:
+ring_theory.dedekind_domain.ideal:
+ring_theory.dedekind_domain.integral_closure:
+ring_theory.dedekind_domain.selmer_group:
+ring_theory.derivation:
+ring_theory.discrete_valuation_ring:
+ring_theory.discriminant:
+ring_theory.eisenstein_criterion:
+ring_theory.etale:
+ring_theory.euclidean_domain:
+ring_theory.filtration:
+ring_theory.finite_presentation:
+ring_theory.finite_type:
+ring_theory.finiteness:
+ring_theory.fintype:
+ring_theory.flat:
+ring_theory.fractional_ideal:
+ring_theory.free_comm_ring:
+ring_theory.free_ring:
+ring_theory.graded_algebra.basic:
+ring_theory.graded_algebra.homogeneous_ideal:
+ring_theory.graded_algebra.homogeneous_localization:
+ring_theory.graded_algebra.radical:
+ring_theory.hahn_series:
+ring_theory.henselian:
+ring_theory.ideal.basic:
+ring_theory.ideal.cotangent:
+ring_theory.ideal.idempotent_fg:
+ring_theory.ideal.local_ring:
+ring_theory.ideal.minimal_prime:
+ring_theory.ideal.norm:
+ring_theory.ideal.operations:
+ring_theory.ideal.over:
+ring_theory.ideal.prod:
+ring_theory.ideal.quotient:
+ring_theory.int.basic:
+ring_theory.integral_closure:
+ring_theory.integral_domain:
+ring_theory.integrally_closed:
+ring_theory.is_tensor_product:
+ring_theory.jacobson:
+ring_theory.jacobson_ideal:
+ring_theory.laurent_series:
+ring_theory.local_properties:
+ring_theory.localization.as_subring:
+ring_theory.localization.at_prime:
+ring_theory.localization.away:
+ring_theory.localization.basic:
+ring_theory.localization.cardinality:
+ring_theory.localization.fraction_ring:
+ring_theory.localization.ideal:
+ring_theory.localization.integer:
+ring_theory.localization.integral:
+ring_theory.localization.inv_submonoid:
+ring_theory.localization.localization_localization:
+ring_theory.localization.module:
+ring_theory.localization.num_denom:
+ring_theory.localization.submodule:
+ring_theory.matrix_algebra:
+ring_theory.multiplicity:
+ring_theory.mv_polynomial.basic:
+ring_theory.mv_polynomial.homogeneous:
+ring_theory.mv_polynomial.symmetric:
+ring_theory.mv_polynomial.tower:
+ring_theory.nakayama:
+ring_theory.nilpotent:
+ring_theory.noetherian:
+ring_theory.non_unital_subsemiring.basic:
+ring_theory.non_zero_divisors:
+ring_theory.norm:
+ring_theory.nullstellensatz:
+ring_theory.ore_localization.basic:
+ring_theory.ore_localization.ore_set:
+ring_theory.perfection:
+ring_theory.polynomial.basic:
+ring_theory.polynomial.bernstein:
+ring_theory.polynomial.chebyshev:
+ring_theory.polynomial.content:
+ring_theory.polynomial.cyclotomic.basic:
+ring_theory.polynomial.cyclotomic.eval:
+ring_theory.polynomial.default:
+ring_theory.polynomial.dickson:
+ring_theory.polynomial.eisenstein:
+ring_theory.polynomial.gauss_lemma:
+ring_theory.polynomial.opposites:
+ring_theory.polynomial.pochhammer:
+ring_theory.polynomial.rational_root:
+ring_theory.polynomial.scale_roots:
+ring_theory.polynomial.selmer:
+ring_theory.polynomial.tower:
+ring_theory.polynomial.vieta:
+ring_theory.polynomial_algebra:
+ring_theory.power_basis:
+ring_theory.power_series.basic:
+ring_theory.power_series.well_known:
+ring_theory.prime:
+ring_theory.principal_ideal_domain:
+ring_theory.rees_algebra:
+ring_theory.ring_hom.finite:
+ring_theory.ring_hom.finite_type:
+ring_theory.ring_hom.integral:
+ring_theory.ring_hom.surjective:
+ring_theory.ring_hom_properties:
+ring_theory.ring_invo:
+ring_theory.roots_of_unity:
+ring_theory.simple_module:
+ring_theory.subring.basic:
+ring_theory.subring.pointwise:
+ring_theory.subsemiring.basic:
+ring_theory.subsemiring.pointwise:
+ring_theory.tensor_product:
+ring_theory.trace:
+ring_theory.unique_factorization_domain:
+ring_theory.valuation.basic:
+ring_theory.valuation.extend_to_localization:
+ring_theory.valuation.integers:
+ring_theory.valuation.integral:
+ring_theory.valuation.tfae:
+ring_theory.valuation.valuation_ring:
+ring_theory.valuation.valuation_subring:
+ring_theory.witt_vector.basic:
+ring_theory.witt_vector.compare:
+ring_theory.witt_vector.defs:
+ring_theory.witt_vector.discrete_valuation_ring:
+ring_theory.witt_vector.domain:
+ring_theory.witt_vector.frobenius:
+ring_theory.witt_vector.frobenius_fraction_field:
+ring_theory.witt_vector.identities:
+ring_theory.witt_vector.init_tail:
+ring_theory.witt_vector.is_poly:
+ring_theory.witt_vector.isocrystal:
+ring_theory.witt_vector.mul_coeff:
+ring_theory.witt_vector.mul_p:
+ring_theory.witt_vector.structure_polynomial:
+ring_theory.witt_vector.teichmuller:
+ring_theory.witt_vector.truncated:
+ring_theory.witt_vector.verschiebung:
+ring_theory.witt_vector.witt_polynomial:
+set_theory.cardinal.basic:
+set_theory.cardinal.cofinality:
+set_theory.cardinal.continuum:
+set_theory.cardinal.divisibility:
+set_theory.cardinal.finite:
+set_theory.cardinal.ordinal:
+set_theory.cardinal.schroeder_bernstein:
+set_theory.game.basic:
+set_theory.game.birthday:
+set_theory.game.domineering:
+set_theory.game.impartial:
+set_theory.game.nim:
+set_theory.game.ordinal:
+set_theory.game.pgame:
+set_theory.game.short:
+set_theory.game.state:
+set_theory.lists:
+set_theory.ordinal.arithmetic:
+set_theory.ordinal.basic:
+set_theory.ordinal.cantor_normal_form:
+set_theory.ordinal.fixed_point:
+set_theory.ordinal.natural_ops:
+set_theory.ordinal.notation:
+set_theory.ordinal.principal:
+set_theory.ordinal.topology:
+set_theory.surreal.basic:
+set_theory.surreal.dyadic:
+set_theory.zfc.basic:
+set_theory.zfc.ordinal:
+testing.slim_check.functions:
+testing.slim_check.gen:
+testing.slim_check.sampleable:
+testing.slim_check.testable:
+topology.G_delta:
+topology.alexandroff:
+topology.algebra.affine:
+topology.algebra.algebra:
+topology.algebra.const_mul_action:
+topology.algebra.constructions:
+topology.algebra.continuous_affine_map:
+topology.algebra.continuous_monoid_hom:
+topology.algebra.field:
+topology.algebra.filter_basis:
+topology.algebra.group:
+topology.algebra.group_completion:
+topology.algebra.group_with_zero:
+topology.algebra.infinite_sum:
+topology.algebra.localization:
+topology.algebra.module.basic:
+topology.algebra.module.character_space:
+topology.algebra.module.determinant:
+topology.algebra.module.finite_dimension:
+topology.algebra.module.linear_pmap:
+topology.algebra.module.locally_convex:
+topology.algebra.module.multilinear:
+topology.algebra.module.strong_topology:
+topology.algebra.module.weak_dual:
+topology.algebra.monoid:
+topology.algebra.mul_action:
+topology.algebra.nonarchimedean.adic_topology:
+topology.algebra.nonarchimedean.bases:
+topology.algebra.nonarchimedean.basic:
+topology.algebra.open_subgroup:
+topology.algebra.order.archimedean:
+topology.algebra.order.basic:
+topology.algebra.order.compact:
+topology.algebra.order.extend_from:
+topology.algebra.order.extr_closure:
+topology.algebra.order.field:
+topology.algebra.order.filter:
+topology.algebra.order.floor:
+topology.algebra.order.intermediate_value:
+topology.algebra.order.left_right:
+topology.algebra.order.left_right_lim:
+topology.algebra.order.liminf_limsup:
+topology.algebra.order.monotone_continuity:
+topology.algebra.order.monotone_convergence:
+topology.algebra.order.proj_Icc:
+topology.algebra.order.t5:
+topology.algebra.polynomial:
+topology.algebra.ring:
+topology.algebra.semigroup:
+topology.algebra.star:
+topology.algebra.star_subalgebra:
+topology.algebra.uniform_convergence:
+topology.algebra.uniform_field:
+topology.algebra.uniform_filter_basis:
+topology.algebra.uniform_group:
+topology.algebra.uniform_mul_action:
+topology.algebra.uniform_ring:
+topology.algebra.valuation:
+topology.algebra.valued_field:
+topology.algebra.with_zero_topology:
+topology.bases:
+topology.basic:
+topology.bornology.basic:
+topology.bornology.constructions:
+topology.bornology.hom:
+topology.category.Born:
+topology.category.CompHaus.default:
+topology.category.CompHaus.projective:
+topology.category.Compactum:
+topology.category.Locale:
+topology.category.Profinite.as_limit:
+topology.category.Profinite.cofiltered_limit:
+topology.category.Profinite.default:
+topology.category.Profinite.projective:
+topology.category.Top.adjunctions:
+topology.category.Top.basic:
+topology.category.Top.default:
+topology.category.Top.epi_mono:
+topology.category.Top.limits:
+topology.category.Top.open_nhds:
+topology.category.Top.opens:
+topology.category.TopCommRing:
+topology.category.UniformSpace:
+topology.compact_open:
+topology.connected:
+topology.constructions:
+topology.continuous_function.algebra:
+topology.continuous_function.basic:
+topology.continuous_function.bounded:
+topology.continuous_function.cocompact_map:
+topology.continuous_function.compact:
+topology.continuous_function.ideals:
+topology.continuous_function.locally_constant:
+topology.continuous_function.ordered:
+topology.continuous_function.polynomial:
+topology.continuous_function.stone_weierstrass:
+topology.continuous_function.t0_sierpinski:
+topology.continuous_function.units:
+topology.continuous_function.weierstrass:
+topology.continuous_function.zero_at_infty:
+topology.continuous_on:
+topology.covering:
+topology.dense_embedding:
+topology.discrete_quotient:
+topology.extend_from:
+topology.fiber_bundle:
+topology.fiber_bundle.basic:
+topology.fiber_bundle.constructions:
+topology.fiber_bundle.is_homeomorphic_trivial_bundle:
+topology.fiber_bundle.trivialization:
+topology.filter:
+topology.gluing:
+topology.hom.open:
+topology.homeomorph:
+topology.homotopy.basic:
+topology.homotopy.contractible:
+topology.homotopy.equiv:
+topology.homotopy.homotopy_group:
+topology.homotopy.path:
+topology.homotopy.product:
+topology.inseparable:
+topology.instances.add_circle:
+topology.instances.discrete:
+topology.instances.ennreal:
+topology.instances.ereal:
+topology.instances.int:
+topology.instances.irrational:
+topology.instances.matrix:
+topology.instances.nat:
+topology.instances.nnreal:
+topology.instances.rat:
+topology.instances.rat_lemmas:
+topology.instances.real:
+topology.instances.real_vector_space:
+topology.instances.sign:
+topology.is_locally_homeomorph:
+topology.list:
+topology.local_at_target:
+topology.local_extr:
+topology.local_homeomorph:
+topology.locally_constant.algebra:
+topology.locally_constant.basic:
+topology.locally_finite:
+topology.maps:
+topology.metric_space.algebra:
+topology.metric_space.antilipschitz:
+topology.metric_space.baire:
+topology.metric_space.basic:
+topology.metric_space.cau_seq_filter:
+topology.metric_space.closeds:
+topology.metric_space.completion:
+topology.metric_space.contracting:
+topology.metric_space.emetric_paracompact:
+topology.metric_space.emetric_space:
+topology.metric_space.gluing:
+topology.metric_space.gromov_hausdorff:
+topology.metric_space.gromov_hausdorff_realized:
+topology.metric_space.hausdorff_dimension:
+topology.metric_space.hausdorff_distance:
+topology.metric_space.holder:
+topology.metric_space.infsep:
+topology.metric_space.isometry:
+topology.metric_space.kuratowski:
+topology.metric_space.lipschitz:
+topology.metric_space.metric_separated:
+topology.metric_space.metrizable:
+topology.metric_space.metrizable_uniformity:
+topology.metric_space.partition_of_unity:
+topology.metric_space.pi_nat:
+topology.metric_space.polish:
+topology.metric_space.shrinking_lemma:
+topology.metric_space.thickened_indicator:
+topology.nhds_set:
+topology.noetherian_space:
+topology.omega_complete_partial_order:
+topology.order:
+topology.order.hom.basic:
+topology.order.hom.esakia:
+topology.order.lattice:
+topology.order.priestley:
+topology.paracompact:
+topology.partition_of_unity:
+topology.path_connected:
+topology.quasi_separated:
+topology.semicontinuous:
+topology.separation:
+topology.sequences:
+topology.sets.closeds:
+topology.sets.compacts:
+topology.sets.opens:
+topology.sets.order:
+topology.sheaves.abelian:
+topology.sheaves.forget:
+topology.sheaves.functors:
+topology.sheaves.limits:
+topology.sheaves.local_predicate:
+topology.sheaves.locally_surjective:
+topology.sheaves.operations:
+topology.sheaves.presheaf:
+topology.sheaves.presheaf_of_functions:
+topology.sheaves.punit:
+topology.sheaves.sheaf:
+topology.sheaves.sheaf_condition.equalizer_products:
+topology.sheaves.sheaf_condition.opens_le_cover:
+topology.sheaves.sheaf_condition.pairwise_intersections:
+topology.sheaves.sheaf_condition.sites:
+topology.sheaves.sheaf_condition.unique_gluing:
+topology.sheaves.sheaf_of_functions:
+topology.sheaves.sheafify:
+topology.sheaves.skyscraper:
+topology.sheaves.stalks:
+topology.shrinking_lemma:
+topology.sober:
+topology.spectral.hom:
+topology.stone_cech:
+topology.subset_properties:
+topology.support:
+topology.tactic:
+topology.tietze_extension:
+topology.uniform_space.absolute_value:
+topology.uniform_space.abstract_completion:
+topology.uniform_space.basic:
+topology.uniform_space.cauchy:
+topology.uniform_space.compact:
+topology.uniform_space.compact_convergence:
+topology.uniform_space.compare_reals:
+topology.uniform_space.complete_separated:
+topology.uniform_space.completion:
+topology.uniform_space.equiv:
+topology.uniform_space.matrix:
+topology.uniform_space.pi:
+topology.uniform_space.separation:
+topology.uniform_space.uniform_convergence:
+topology.uniform_space.uniform_convergence_topology:
+topology.uniform_space.uniform_embedding:
+topology.unit_interval:
+topology.urysohns_bounded:
+topology.urysohns_lemma:
+topology.vector_bundle.basic:
+topology.vector_bundle.constructions:
+topology.vector_bundle.hom:
+topology.vector_bundle.prod:
+topology.vector_bundle.pullback:
 ```
