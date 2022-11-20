@@ -174,7 +174,7 @@ algebra.group.defs: Yes mathlib4#457 e36abd0e2fd9bf352cd0ffacc04ef7abedec5578
 algebra.group.ext: 'No'
 algebra.group.inj_surj: 'No'
 algebra.group.opposite: 'No'
-algebra.group.order_synonym: No WIP mathlib4#651
+algebra.group.order_synonym: Yes mathlib4#651 c3019c79074b0619edb4b27553a91b2e82242395
 algebra.group.pi: 'No'
 algebra.group.prod: 'No'
 algebra.group.semiconj: 'No'
