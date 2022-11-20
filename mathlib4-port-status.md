@@ -371,7 +371,7 @@ algebra.order.sub.with_top: 'No'
 algebra.order.to_interval_mod: 'No'
 algebra.order.upper_lower: 'No'
 algebra.order.with_zero: 'No'
-algebra.order.zero_le_one: 'No'
+algebra.order.zero_le_one: 'No WIP Moritz Doll'
 algebra.parity: 'No'
 algebra.pempty_instances: Yes mathlib4#615 c3019c79074b0619edb4b27553a91b2e82242395
 algebra.periodic: 'No'
