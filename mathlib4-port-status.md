@@ -1190,7 +1190,7 @@ control.traversable.derive: 'No'
 control.traversable.equiv: 'No'
 control.traversable.instances: 'No'
 control.traversable.lemmas: 'No'
-control.ulift: No PRed as mathlib4#638  fd47bdf09e90f553519c712378e651975fe8c829
+control.ulift: Yes mathlib4#638 fd47bdf09e90f553519c712378e651975fe8c829
 control.uliftable: 'No'
 data.W.basic: 'No'
 data.W.cardinal: 'No'
