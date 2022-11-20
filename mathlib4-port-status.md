@@ -202,7 +202,7 @@ algebra.group_with_zero.semiconj: 'No'
 algebra.group_with_zero.units: 'No'
 algebra.group_with_zero.units.basic: 'No'
 algebra.group_with_zero.units.lemmas: 'No'
-algebra.hierarchy_design: No PRd as mathlib4#656
+algebra.hierarchy_design: Yes mathlib4#656 d8ac338019a0b33162d0e09cd823cae696a718f8
 algebra.hom.aut: 'No'
 algebra.hom.centroid: 'No'
 algebra.hom.commute: 'No'
@@ -1672,7 +1672,7 @@ data.sigma.interval: 'No'
 data.sigma.lex: No PRed as mathlib4#646 fd47bdf09e90f553519c712378e651975fe8c829
 data.sigma.order: 'No'
 data.sign: 'No'
-data.stream.defs: 'No'
+data.stream.defs: 'No PRed as mathlib4#665 39af7d3bf61a98e928812dbc3e16f4ea8b795ca3'
 data.stream.init: 'No'
 data.string.basic: 'No'
 data.string.defs: 'No'
