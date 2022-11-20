@@ -324,7 +324,7 @@ algebra.order.group.prod: 'No'
 algebra.order.group.type_tags: 'No'
 algebra.order.group.units: 'No'
 algebra.order.group.with_top: 'No'
-algebra.order.hom.basic: No PRed as mathlib4#627
+algebra.order.hom.basic: Yes mathlib4#627 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 algebra.order.hom.monoid: 'No'
 algebra.order.hom.ring: 'No'
 algebra.order.invertible: 'No'
