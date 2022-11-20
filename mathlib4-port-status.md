@@ -1501,7 +1501,7 @@ data.num.basic: Yes mathlib4#607 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.num.bitwise: 'No'
 data.num.lemmas: 'No'
 data.num.prime: 'No'
-data.opposite: WIP by joelriou fd47bdf09e90f553519c712378e651975fe8c829
+data.opposite: Yes mathlib4#650 fd47bdf09e90f553519c712378e651975fe8c829
 data.option.basic: Yes mathlib4#493 16672f9c9dd00c9cf18615f9698d82820baaa663
 data.option.defs: Yes mathlib4#504 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.option.n_ary: No PRd as mathlib4#656
