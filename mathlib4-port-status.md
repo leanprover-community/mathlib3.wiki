@@ -114,7 +114,7 @@ algebra.char_p.quotient: 'No'
 algebra.char_p.subring: 'No'
 algebra.char_p.two: 'No'
 algebra.char_zero: 'No'
-algebra.char_zero.defs: 'No'
+algebra.char_zero.defs: 'No WIP Moritz Doll'
 algebra.char_zero.quotient: 'No'
 algebra.continued_fractions.basic: 'No'
 algebra.continued_fractions.computation.approximation_corollaries: 'No'
@@ -296,7 +296,7 @@ algebra.monoid_algebra.no_zero_divisors: 'No'
 algebra.monoid_algebra.support: 'No'
 algebra.monoid_algebra.to_direct_sum: 'No'
 algebra.ne_zero: Yes mathlib4#557 ad7038e538b2112a0c88b985b925e64b3b022947
-algebra.opposites: No WIP Moritz Doll
+algebra.opposites: No PRd as #644 fd47bdf09e90f553519c712378e651975fe8c829
 algebra.order.absolute_value: 'No'
 algebra.order.algebra: 'No'
 algebra.order.archimedean: 'No'
