@@ -1685,7 +1685,7 @@ data.sym.card: 'No'
 data.sym.sym2: 'No'
 data.tree: 'No'
 data.two_pointing: "No WIP Ya\xEBl"
-data.typevec: 'No'
+data.typevec: 'No: WIP j-loreaux'
 data.ulift: 'No'
 data.vector.basic: 'No'
 data.vector.mem: 'No'
