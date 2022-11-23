@@ -1322,7 +1322,7 @@ data.fun_like.fintype: 'No'
 data.hash_map: 'No'
 data.holor: 'No'
 data.int.absolute_value: 'No'
-data.int.basic: Yes mathlib4#584 825b341b92033af3558e850a26648ce24e8534de
+data.int.basic: Yes mathlib4#584 f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
 data.int.bitwise: 'No'
 data.int.cast: 'No'
 data.int.cast.basic: 'Yes mathlib4#670 39af7d3bf61a98e928812dbc3e16f4ea8b795ca3'
