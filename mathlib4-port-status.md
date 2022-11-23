@@ -2028,7 +2028,7 @@ logic.function.conjugate: Yes mathlib4#533 c4658a649d216f57e99621708b09dcb3dcccb
 logic.function.iterate: Yes mathlib4#585 c4658a649d216f57e99621708b09dcb3dcccbd23
 logic.hydra: 'No'
 logic.is_empty: Yes mathlib4#486 c4658a649d216f57e99621708b09dcb3dcccbd23
-logic.lemmas: Yes mathlib4#537 bf3b52dac99ef3ef05166c9a15a9e5717297ea4b
+logic.lemmas: Yes mathlib4#537 f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
 logic.nonempty: Yes mathlib4#487 c4658a649d216f57e99621708b09dcb3dcccbd23
 logic.nontrivial: Yes mathlib4#547 4b78839792dd797d1be87cb2fd8c1206a878224b
 logic.pairwise: Yes mathlib4#622 c4658a649d216f57e99621708b09dcb3dcccbd23
@@ -2317,7 +2317,7 @@ order.hom.set: 'No'
 order.ideal: 'No'
 order.initial_seg: 'No'
 order.interval: 'No'
-order.iterate: 'Yes mathlib4#648 fd47bdf09e90f553519c712378e651975fe8c829'
+order.iterate: 'Yes mathlib4#648 f340f229b1f461aa1c8ee11e0a172d0a3b301a4a'
 order.jordan_holder: 'No'
 order.lattice: No WIP mathlib4#642
 order.lattice_intervals: 'No'
