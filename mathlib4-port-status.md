@@ -2236,7 +2236,7 @@ order.atoms: 'No'
 order.basic: Yes mathlib4#556 77b0b36c9b50a698f396e9e10b0c524c76e7040c
 order.boolean_algebra: 'No'
 order.bounded: 'No'
-order.bounded_order: 'No'
+order.bounded_order: 'No WIP'
 order.bounds: 'No'
 order.bounds.basic: 'No'
 order.bounds.order_iso: 'No'
