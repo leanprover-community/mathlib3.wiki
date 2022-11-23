@@ -2023,7 +2023,7 @@ logic.equiv.nat: 'No'
 logic.equiv.option: 'No mathlib4#674 39af7d3bf61a98e928812dbc3e16f4ea8b795ca3'
 logic.equiv.set: 'No'
 logic.equiv.transfer_instance: 'No'
-logic.function.basic: Yes mathlib4#511 bcf8d82b01a7bbb05939239f1686650da0f5ee13
+logic.function.basic: Yes mathlib4#511 eb620d2d94ab3c45bcae98b681984b4c309f2e28
 logic.function.conjugate: Yes mathlib4#533 c4658a649d216f57e99621708b09dcb3dcccbd23
 logic.function.iterate: Yes mathlib4#585 c4658a649d216f57e99621708b09dcb3dcccbd23
 logic.hydra: 'No'
