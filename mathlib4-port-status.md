@@ -361,7 +361,7 @@ algebra.order.ring.char_zero: 'No'
 algebra.order.ring.cone: 'No'
 algebra.order.ring.defs: 'No'
 algebra.order.ring.inj_surj: 'No'
-algebra.order.ring.lemmas: No WIP mathlib4#482 c4658a649d216f57e99621708b09dcb3dcccbd23
+algebra.order.ring.lemmas: Yes mathlib4#482 c4658a649d216f57e99621708b09dcb3dcccbd23
 algebra.order.ring.with_top: 'No'
 algebra.order.smul: 'No'
 algebra.order.sub.basic: 'No'
