@@ -202,7 +202,7 @@ algebra.group_with_zero.semiconj: 'No'
 algebra.group_with_zero.units: 'No'
 algebra.group_with_zero.units.basic: 'No'
 algebra.group_with_zero.units.lemmas: 'No'
-algebra.hierarchy_design: Yes mathlib4#656 d8ac338019a0b33162d0e09cd823cae696a718f8
+algebra.hierarchy_design: Yes mathlib4#657 d8ac338019a0b33162d0e09cd823cae696a718f8
 algebra.hom.aut: 'No'
 algebra.hom.centroid: 'No'
 algebra.hom.commute: 'No'
