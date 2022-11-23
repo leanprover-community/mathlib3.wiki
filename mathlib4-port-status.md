@@ -1666,7 +1666,7 @@ data.set_like.basic: 'No'
 data.set_like.fintype: 'No'
 data.setoid.basic: 'No'
 data.setoid.partition: 'No'
-data.sigma.basic: Yes mathlib4#479 9a146627e88b70ff111ac1ad50c7648f71d2a181
+data.sigma.basic: Yes mathlib4#479 f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
 data.sigma.default: 'No'
 data.sigma.interval: 'No'
 data.sigma.lex: Yes mathlib4#646 fd47bdf09e90f553519c712378e651975fe8c829
