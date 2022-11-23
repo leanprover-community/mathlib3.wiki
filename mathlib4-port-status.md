@@ -2007,7 +2007,7 @@ linear_algebra.vandermonde: 'No'
 logic.basic: Yes mathlib4#484 f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
 logic.denumerable: 'No'
 logic.embedding: 'No'
-logic.embedding.basic: 'No'
+logic.embedding.basic: 'No kbuzzard e50b8c261b0a000b806ec0e1356b41945eda61f7'
 logic.embedding.set: 'No'
 logic.encodable.basic: 'No'
 logic.encodable.lattice: 'No'
