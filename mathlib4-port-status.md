@@ -1504,7 +1504,7 @@ data.num.prime: 'No'
 data.opposite: Yes mathlib4#650 99e8971dc62f1f7ecf693d75e75fbbabd55849de
 data.option.basic: Yes mathlib4#493 16672f9c9dd00c9cf18615f9698d82820baaa663
 data.option.defs: Yes mathlib4#504 c4658a649d216f57e99621708b09dcb3dcccbd23
-data.option.n_ary: No PRd as mathlib4#656
+data.option.n_ary: Yes mathlib4#656 39af7d3bf61a98e928812dbc3e16f4ea8b795ca3
 data.ordmap.ordnode: 'No'
 data.ordmap.ordset: 'No'
 data.part: 'No'
