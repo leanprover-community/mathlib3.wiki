@@ -1790,7 +1790,7 @@ group_theory.congruence: 'No'
 group_theory.coset: 'No'
 group_theory.divisible: 'No'
 group_theory.double_coset: 'No'
-group_theory.eckmann_hilton: No PRed as mathlib4#626
+group_theory.eckmann_hilton: Yes mathlib4#626 71dbd401af609bb5065d060b8f221d2a31e2b8d7
 group_theory.exponent: 'No'
 group_theory.finite_abelian: 'No'
 group_theory.finiteness: 'No'
