@@ -2030,7 +2030,7 @@ logic.hydra: 'No'
 logic.is_empty: Yes mathlib4#486 c4658a649d216f57e99621708b09dcb3dcccbd23
 logic.lemmas: Yes mathlib4#537 f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
 logic.nonempty: Yes mathlib4#487 c4658a649d216f57e99621708b09dcb3dcccbd23
-logic.nontrivial: Yes mathlib4#547 4b78839792dd797d1be87cb2fd8c1206a878224b
+logic.nontrivial: Yes mathlib4#547 f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
 logic.pairwise: Yes mathlib4#622 c4658a649d216f57e99621708b09dcb3dcccbd23
 logic.relation: Yes mathlib4#565 c4658a649d216f57e99621708b09dcb3dcccbd23
 logic.relator: Yes mathlib4#385 c4658a649d216f57e99621708b09dcb3dcccbd23
