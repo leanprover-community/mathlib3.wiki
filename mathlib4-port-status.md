@@ -2011,7 +2011,7 @@ logic.embedding.basic: 'No'
 logic.embedding.set: 'No'
 logic.encodable.basic: 'No'
 logic.encodable.lattice: 'No'
-logic.equiv.basic: 'No: PRd as mathlib4#631'
+logic.equiv.basic: 'Yes mathlib4#631 c3019c79074b0619edb4b27553a91b2e82242395'
 logic.equiv.defs: Yes mathlib4#550 c4658a649d216f57e99621708b09dcb3dcccbd23
 logic.equiv.embedding: 'No'
 logic.equiv.fin: 'No'
