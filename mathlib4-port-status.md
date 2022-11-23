@@ -297,7 +297,7 @@ algebra.monoid_algebra.support: 'No'
 algebra.monoid_algebra.to_direct_sum: 'No'
 algebra.ne_zero: Yes mathlib4#557 ad7038e538b2112a0c88b985b925e64b3b022947
 algebra.opposites: No PRd as mathlib4#644 fd47bdf09e90f553519c712378e651975fe8c829
-algebra.order.absolute_value: 'No'
+algebra.order.absolute_value: 'No: WIP by kbuzzard f69e8f317a18ab43f12cdcacaa1a3765eb512065'
 algebra.order.algebra: 'No'
 algebra.order.archimedean: 'No'
 algebra.order.complete_field: 'No'
