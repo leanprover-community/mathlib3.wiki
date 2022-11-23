@@ -1226,7 +1226,7 @@ data.dfinsupp.multiset: 'No'
 data.dfinsupp.ne_locus: 'No'
 data.dfinsupp.order: 'No'
 data.dfinsupp.well_founded: 'No'
-data.dlist.basic: No mathlib4##616 8c53048add6ffacdda0b36c4917bfe37e209b0ba
+data.dlist.basic: Yes mathlib4##616 8c53048add6ffacdda0b36c4917bfe37e209b0ba
 data.dlist.instances: 'No'
 data.enat.basic: 'No'
 data.erased: 'No'
