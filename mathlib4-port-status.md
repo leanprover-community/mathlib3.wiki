@@ -1317,7 +1317,7 @@ data.fintype.vector: 'No'
 data.fp.basic: 'No'
 data.fun_like.basic: Yes mathlib4#541 f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
 data.fun_like.embedding: Yes mathlib4#541 c4658a649d216f57e99621708b09dcb3dcccbd23
-data.fun_like.equiv: Yes mathlib4#541 4b78839792dd797d1be87cb2fd8c1206a878224b
+data.fun_like.equiv: Yes mathlib4#541 f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
 data.fun_like.fintype: 'No'
 data.hash_map: 'No'
 data.holor: 'No'
