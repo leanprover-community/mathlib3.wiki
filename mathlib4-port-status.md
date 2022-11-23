@@ -2317,7 +2317,7 @@ order.hom.set: 'No'
 order.ideal: 'No'
 order.initial_seg: 'No'
 order.interval: 'No'
-order.iterate: 'No: PRd as #648 fd47bdf09e90f553519c712378e651975fe8c829'
+order.iterate: 'Yes mathlib4#648 fd47bdf09e90f553519c712378e651975fe8c829'
 order.jordan_holder: 'No'
 order.lattice: No WIP mathlib4#642
 order.lattice_intervals: 'No'
