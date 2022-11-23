@@ -2004,7 +2004,7 @@ linear_algebra.tensor_product_basis: 'No'
 linear_algebra.trace: 'No'
 linear_algebra.unitary_group: 'No'
 linear_algebra.vandermonde: 'No'
-logic.basic: Yes mathlib4#484 eed79d6e62369f3c24f6ff5caf170d19c918cee4
+logic.basic: Yes mathlib4#484 f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
 logic.denumerable: 'No'
 logic.embedding: 'No'
 logic.embedding.basic: 'No'
