@@ -172,7 +172,7 @@ algebra.group.conj: 'No'
 algebra.group.default: 'No'
 algebra.group.defs: Yes mathlib4#457 5fd3186f1ec30a75d5f65732e3ce5e623382556f
 algebra.group.ext: 'No'
-algebra.group.inj_surj: 'No: PRed mathlib4#707 f69e8f317a18ab43f12cdcacaa1a3765eb512065'
+algebra.group.inj_surj: 'Yes mathlib4#707 f69e8f317a18ab43f12cdcacaa1a3765eb512065'
 algebra.group.opposite: 'No'
 algebra.group.order_synonym: Yes mathlib4#651 c3019c79074b0619edb4b27553a91b2e82242395
 algebra.group.pi: 'No'
