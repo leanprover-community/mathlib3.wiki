@@ -296,7 +296,7 @@ algebra.monoid_algebra.no_zero_divisors: 'No'
 algebra.monoid_algebra.support: 'No'
 algebra.monoid_algebra.to_direct_sum: 'No'
 algebra.ne_zero: Yes mathlib4#557 f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
-algebra.opposites: No PRd as mathlib4#644 fd47bdf09e90f553519c712378e651975fe8c829
+algebra.opposites: Yes mathlib4#644 fd47bdf09e90f553519c712378e651975fe8c829
 algebra.order.absolute_value: 'No: incorrectly marked as ready: needs algebra.hom.group'
 algebra.order.algebra: 'No'
 algebra.order.archimedean: 'No'
