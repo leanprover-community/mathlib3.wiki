@@ -170,7 +170,7 @@ algebra.group.commutator: Yes mathlib4#582 c4658a649d216f57e99621708b09dcb3dcccb
 algebra.group.commute: 'No'
 algebra.group.conj: 'No'
 algebra.group.default: 'No'
-algebra.group.defs: Yes mathlib4#457 e36abd0e2fd9bf352cd0ffacc04ef7abedec5578
+algebra.group.defs: Yes mathlib4#457 5fd3186f1ec30a75d5f65732e3ce5e623382556f
 algebra.group.ext: 'No'
 algebra.group.inj_surj: 'No: PRed mathlib4#707 f69e8f317a18ab43f12cdcacaa1a3765eb512065'
 algebra.group.opposite: 'No'
