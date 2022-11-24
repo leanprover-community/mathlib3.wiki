@@ -1686,7 +1686,7 @@ data.sym.sym2: 'No'
 data.tree: 'No'
 data.two_pointing: "No WIP Ya\xEBl"
 data.typevec: 'No: WIP j-loreaux'
-data.ulift: 'No'
+data.ulift: 'No: PRd mathlib4#703 by Yury Kudryashov'
 data.vector.basic: 'No'
 data.vector.mem: 'No'
 data.vector.zip: 'No'
