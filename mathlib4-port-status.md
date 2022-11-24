@@ -1560,7 +1560,7 @@ data.polynomial.ring_division: 'No'
 data.polynomial.splits: 'No'
 data.polynomial.taylor: 'No'
 data.polynomial.unit_trinomial: 'No'
-data.prod.basic: Yes mathlib4#545 16672f9c9dd00c9cf18615f9698d82820baaa663
+data.prod.basic: Yes mathlib4#545 eb620d2d94ab3c45bcae98b681984b4c309f2e28
 data.prod.lex: 'No'
 data.prod.pprod: Yes mathlib4#496 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.prod.tprod: 'No'
