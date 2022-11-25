@@ -202,7 +202,7 @@ algebra.group_with_zero.semiconj: 'No'
 algebra.group_with_zero.units: 'No'
 algebra.group_with_zero.units.basic: 'No'
 algebra.group_with_zero.units.lemmas: 'No'
-algebra.hierarchy_design: Yes mathlib4#657 d8ac338019a0b33162d0e09cd823cae696a718f8
+algebra.hierarchy_design: Yes mathlib4#657 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
 algebra.hom.aut: 'No'
 algebra.hom.centroid: 'No'
 algebra.hom.commute: 'No'
@@ -1353,7 +1353,7 @@ data.int.sqrt: 'No'
 data.int.succ_pred: 'No'
 data.int.units: 'No'
 data.json: 'No'
-data.lazy_list: 'Yes: mathlib4#686 c3019c79074b0619edb4b27553a91b2e82242395'
+data.lazy_list: 'Yes: mathlib4#686 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3'
 data.lazy_list.basic: 'No'
 data.list.alist: 'No'
 data.list.basic: 'No'
@@ -1686,7 +1686,7 @@ data.sym.sym2: 'No'
 data.tree: 'No'
 data.two_pointing: "No WIP Ya\xEBl"
 data.typevec: 'No: WIP j-loreaux'
-data.ulift: Yes mathlib4#703 e50b8c261b0a000b806ec0e1356b41945eda61f7
+data.ulift: Yes mathlib4#703 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
 data.vector.basic: 'No'
 data.vector.mem: 'No'
 data.vector.zip: 'No'
