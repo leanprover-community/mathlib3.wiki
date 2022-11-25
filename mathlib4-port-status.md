@@ -170,7 +170,7 @@ algebra.group.commutator: Yes mathlib4#582 c4658a649d216f57e99621708b09dcb3dcccb
 algebra.group.commute: 'No'
 algebra.group.conj: 'No'
 algebra.group.default: 'No'
-algebra.group.defs: Yes mathlib4#457 5fd3186f1ec30a75d5f65732e3ce5e623382556f
+algebra.group.defs: Yes mathlib4#457 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
 algebra.group.ext: 'No'
 algebra.group.inj_surj: 'Yes mathlib4#707 f69e8f317a18ab43f12cdcacaa1a3765eb512065'
 algebra.group.opposite: 'No'
@@ -1669,7 +1669,7 @@ data.setoid.partition: 'No'
 data.sigma.basic: Yes mathlib4#479 f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
 data.sigma.default: 'No'
 data.sigma.interval: 'No'
-data.sigma.lex: Yes mathlib4#646 fd47bdf09e90f553519c712378e651975fe8c829
+data.sigma.lex: Yes mathlib4#646 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
 data.sigma.order: 'No'
 data.sign: 'No'
 data.stream.defs: 'No PRed as mathlib4#665 39af7d3bf61a98e928812dbc3e16f4ea8b795ca3'
@@ -1790,7 +1790,7 @@ group_theory.congruence: 'No'
 group_theory.coset: 'No'
 group_theory.divisible: 'No'
 group_theory.double_coset: 'No'
-group_theory.eckmann_hilton: Yes mathlib4#626 71dbd401af609bb5065d060b8f221d2a31e2b8d7
+group_theory.eckmann_hilton: Yes mathlib4#626 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
 group_theory.exponent: 'No'
 group_theory.finite_abelian: 'No'
 group_theory.finiteness: 'No'
