@@ -176,7 +176,7 @@ algebra.group.opposite: 'No'
 algebra.group.order_synonym: Yes mathlib4#651 c3019c79074b0619edb4b27553a91b2e82242395
 algebra.group.pi: 'No'
 algebra.group.prod: 'No'
-algebra.group.semiconj: 'No PR mathlib4#717 e50b8c261b0a000b806ec0e1356b41945eda61f7'
+algebra.group.semiconj: 'Yes mathlib4#717 e50b8c261b0a000b806ec0e1356b41945eda61f7'
 algebra.group.to_additive: 'No'
 algebra.group.type_tags: 'No'
 algebra.group.ulift: 'No'
