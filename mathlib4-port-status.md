@@ -199,7 +199,7 @@ algebra.group_with_zero.inj_surj: 'Yes mathlib4#722 6b3325cdf0b4b23496391a451324
 algebra.group_with_zero.power: 'No'
 algebra.group_with_zero.semiconj: 'No'
 algebra.group_with_zero.units: 'No'
-algebra.group_with_zero.units.basic: 'No'
+algebra.group_with_zero.units.basic: 'No: WIP j-loreaux'
 algebra.group_with_zero.units.lemmas: 'No'
 algebra.hierarchy_design: Yes mathlib4#657 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
 algebra.hom.aut: 'No'
