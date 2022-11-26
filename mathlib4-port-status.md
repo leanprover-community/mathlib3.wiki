@@ -1176,7 +1176,7 @@ control.equiv_functor: 'Yes: mathlib4#649 fd47bdf09e90f553519c712378e651975fe8c8
 control.equiv_functor.instances: 'No'
 control.fix: 'No'
 control.fold: 'No'
-control.functor: 'No: PRed as mathlib4#612 against mathlib3 8c53048add6ffacdda0b36c4917bfe37e209b0ba'
+control.functor: 'No: PRed as mathlib4#612 against mathlib3 71ca477041bcd6d7c745fe555dc49735c12944b7'
 control.functor.multivariate: 'No'
 control.lawful_fix: 'No'
 control.monad.basic: 'No'
