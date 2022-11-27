@@ -401,7 +401,7 @@ algebra.ring.order_synonym: 'Yes mathlib4#671 39af7d3bf61a98e928812dbc3e16f4ea8b
 algebra.ring.pi: 'No'
 algebra.ring.prod: 'No'
 algebra.ring.regular: 'No'
-algebra.ring.semiconj: 'No: PRed mathlib4#751 76171581280d5b5d1e2d1f4f37e5420357bdc636'
+algebra.ring.semiconj: 'Yes mathlib4#751 76171581280d5b5d1e2d1f4f37e5420357bdc636'
 algebra.ring.ulift: 'No'
 algebra.ring.units: 'Yes mathlib4#746 71ca477041bcd6d7c745fe555dc49735c12944b7'
 algebra.ring_quot: 'No'
