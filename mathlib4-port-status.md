@@ -166,7 +166,7 @@ algebra.geom_sum: 'No'
 algebra.graded_monoid: 'No'
 algebra.group.basic: Yes mathlib4#457 e36abd0e2fd9bf352cd0ffacc04ef7abedec5578
 algebra.group.commutator: Yes mathlib4#582 c4658a649d216f57e99621708b09dcb3dcccbd23
-algebra.group.commute: 'No'
+algebra.group.commute: 'No: WIP j-loreaux'
 algebra.group.conj: 'No'
 algebra.group.default: 'No'
 algebra.group.defs: Yes mathlib4#457 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
