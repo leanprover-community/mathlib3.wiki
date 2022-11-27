@@ -166,7 +166,7 @@ algebra.geom_sum: 'No'
 algebra.graded_monoid: 'No'
 algebra.group.basic: Yes mathlib4#457 e36abd0e2fd9bf352cd0ffacc04ef7abedec5578
 algebra.group.commutator: Yes mathlib4#582 c4658a649d216f57e99621708b09dcb3dcccbd23
-algebra.group.commute: 'No: WIP j-loreaux'
+algebra.group.commute: 'No: PRed mathlib4#750 76171581280d5b5d1e2d1f4f37e5420357bdc636'
 algebra.group.conj: 'No'
 algebra.group.default: 'No'
 algebra.group.defs: Yes mathlib4#457 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
@@ -402,7 +402,7 @@ algebra.ring.order_synonym: 'Yes mathlib4#671 39af7d3bf61a98e928812dbc3e16f4ea8b
 algebra.ring.pi: 'No'
 algebra.ring.prod: 'No'
 algebra.ring.regular: 'No'
-algebra.ring.semiconj: 'No'
+algebra.ring.semiconj: 'No: WIP j-loreaux'
 algebra.ring.ulift: 'No'
 algebra.ring.units: 'Yes mathlib4#746 71ca477041bcd6d7c745fe555dc49735c12944b7'
 algebra.ring_quot: 'No'
