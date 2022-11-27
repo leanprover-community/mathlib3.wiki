@@ -1674,7 +1674,7 @@ data.sigma.order: 'No'
 data.sign: 'No'
 data.stream.defs: 'No PRed as mathlib4#665 39af7d3bf61a98e928812dbc3e16f4ea8b795ca3'
 data.stream.init: 'No'
-data.string.basic: 'No: WIP j-loreaux'
+data.string.basic: 'No'
 data.string.defs: 'No'
 data.subtype: Yes mathlib4#546 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.sum.basic: Yes mathlib4#497 3fbddc20fee0234add04708c7de3a0df7c2a2b6e
