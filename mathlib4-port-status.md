@@ -2006,7 +2006,7 @@ linear_algebra.vandermonde: 'No'
 logic.basic: Yes mathlib4#484 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 logic.denumerable: 'No'
 logic.embedding: 'No'
-logic.embedding.basic: 'No PRed as mathlib4#700 e50b8c261b0a000b806ec0e1356b41945eda61f7'
+logic.embedding.basic: 'Yes mathlib4#700 e50b8c261b0a000b806ec0e1356b41945eda61f7'
 logic.embedding.set: 'No'
 logic.encodable.basic: 'No'
 logic.encodable.lattice: 'No'
