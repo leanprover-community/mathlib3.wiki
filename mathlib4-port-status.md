@@ -2019,7 +2019,7 @@ logic.equiv.functor: 'No'
 logic.equiv.list: 'No'
 logic.equiv.local_equiv: 'No'
 logic.equiv.nat: 'No'
-logic.equiv.option: 'No mathlib4#674 39af7d3bf61a98e928812dbc3e16f4ea8b795ca3'
+logic.equiv.option: 'Yes mathlib4#674 39af7d3bf61a98e928812dbc3e16f4ea8b795ca3'
 logic.equiv.set: 'No'
 logic.equiv.transfer_instance: 'No'
 logic.function.basic: Yes mathlib4#511 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
