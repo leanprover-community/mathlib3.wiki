@@ -204,7 +204,7 @@ algebra.hierarchy_design: Yes mathlib4#657 41cf0cc2f528dd40a8f2db167ea4fb37b8fde
 algebra.hom.aut: 'No'
 algebra.hom.centroid: 'No'
 algebra.hom.commute: 'No'
-algebra.hom.embedding: 'No: mathlib4#764 76171581280d5b5d1e2d1f4f37e5420357bdc636'
+algebra.hom.embedding: 'Yes mathlib4#764 76171581280d5b5d1e2d1f4f37e5420357bdc636'
 algebra.hom.equiv: 'No'
 algebra.hom.equiv.basic: 'No: WIP @winstonyin 76171581280d5b5d1e2d1f4f37e5420357bdc636'
 algebra.hom.equiv.type_tags: 'No'
