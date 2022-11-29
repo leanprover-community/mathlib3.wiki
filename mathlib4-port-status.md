@@ -337,7 +337,7 @@ algebra.order.monoid.canonical.defs: 'No WIP 1fc36cc9c8264e6e81253f88be7fb2cb6c9
 algebra.order.monoid.defs: 'Yes mathlib4#771 76171581280d5b5d1e2d1f4f37e5420357bdc636'
 algebra.order.monoid.lemmas: 'Yes mathlib4#608 99e8971dc62f1f7ecf693d75e75fbbabd55849de'
 algebra.order.monoid.min_max: 'Yes mathlib4#763 76171581280d5b5d1e2d1f4f37e5420357bdc636'
-algebra.order.monoid.order_dual: 'No WIP by zeramorphic 1fc36cc9c8264e6e81253f88be7fb2cb6c92d76a'
+algebra.order.monoid.order_dual: 'Yes mathlib4#786 1fc36cc9c8264e6e81253f88be7fb2cb6c92d76a'
 algebra.order.monoid.prod: 'No'
 algebra.order.monoid.to_mul_bot: 'No'
 algebra.order.monoid.type_tags: 'No'
