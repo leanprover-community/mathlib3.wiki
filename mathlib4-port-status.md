@@ -1182,7 +1182,7 @@ control.monad.basic: 'No: WIP mathlib4#752 76171581280d5b5d1e2d1f4f37e5420357bdc
 control.monad.cont: 'No'
 control.monad.writer: 'No'
 control.random: 'No'
-control.traversable.basic: 'No'
+control.traversable.basic: 'No: claimed by @kbuzzard'
 control.traversable.default: 'No'
 control.traversable.derive: 'No'
 control.traversable.equiv: 'No'
