@@ -2342,7 +2342,7 @@ order.pfilter: 'No'
 order.prime_ideal: 'No'
 order.rel_classes: Yes mathlib4#560 c4658a649d216f57e99621708b09dcb3dcccbd23
 order.rel_iso: 'No'
-order.rel_iso.basic: 'No: WIP j-loreaux'
+order.rel_iso.basic: 'No: PRed mathlib4#772'
 order.rel_iso.group: 'No'
 order.rel_iso.set: 'No'
 order.semiconj_Sup: 'No'
