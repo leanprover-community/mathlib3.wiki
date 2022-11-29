@@ -1673,7 +1673,7 @@ data.sigma.order: 'No'
 data.sign: 'No'
 data.stream.defs: 'No PRed as mathlib4#665 39af7d3bf61a98e928812dbc3e16f4ea8b795ca3'
 data.stream.init: 'No'
-data.string.basic: 'No'
+data.string.basic: 'No WIP by riccardobrasca 1fc36cc9c8264e6e81253f88be7fb2cb6c92d76a'
 data.string.defs: 'No'
 data.subtype: Yes mathlib4#546 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.sum.basic: Yes mathlib4#497 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
