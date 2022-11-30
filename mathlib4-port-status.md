@@ -2340,7 +2340,7 @@ order.partition.equipartition: 'No'
 order.partition.finpartition: 'No'
 order.pfilter: 'No'
 order.prime_ideal: 'No'
-order.prop_instances: 'No mathlib4#792 4e42a9d0a79d151ee359c270e498b1a00cc6fa4e'
+order.prop_instances: 'Yes mathlib4#792 4e42a9d0a79d151ee359c270e498b1a00cc6fa4e'
 order.rel_classes: Yes mathlib4#560 c4658a649d216f57e99621708b09dcb3dcccbd23
 order.rel_iso: 'No'
 order.rel_iso.basic: 'No: PRed mathlib4#772'
