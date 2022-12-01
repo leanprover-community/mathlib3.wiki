@@ -363,7 +363,7 @@ algebra.order.ring.lemmas: Yes mathlib4#482 c4658a649d216f57e99621708b09dcb3dccc
 algebra.order.ring.with_top: 'No'
 algebra.order.smul: 'No'
 algebra.order.sub.basic: 'No'
-algebra.order.sub.canonical: 'No'
+algebra.order.sub.canonical: 'No mathlib4#812 62a5626868683c104774de8d85b9855234ac807c'
 algebra.order.sub.defs: 'Yes mathlib4#732 71ca477041bcd6d7c745fe555dc49735c12944b7'
 algebra.order.sub.with_top: 'No'
 algebra.order.to_interval_mod: 'No'
