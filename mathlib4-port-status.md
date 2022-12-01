@@ -1563,7 +1563,7 @@ data.prod.basic: Yes mathlib4#545 eb620d2d94ab3c45bcae98b681984b4c309f2e28
 data.prod.lex: 'Yes mathlib4#783 1fc36cc9c8264e6e81253f88be7fb2cb6c92d76a'
 data.prod.pprod: Yes mathlib4#496 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.prod.tprod: 'No'
-data.psigma.order: 'No: WIP by @javra 62a5626868683c104774de8d85b9855234ac807c'
+data.psigma.order: 'No: mathlib4#815 62a5626868683c104774de8d85b9855234ac807c'
 data.qpf.multivariate.basic: 'No'
 data.qpf.multivariate.constructions.cofix: 'No'
 data.qpf.multivariate.constructions.comp: 'No'
