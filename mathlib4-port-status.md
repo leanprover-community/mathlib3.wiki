@@ -1689,7 +1689,7 @@ data.ulift: Yes mathlib4#703 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
 data.vector.basic: 'No'
 data.vector.mem: 'No'
 data.vector.zip: 'No'
-data.vector3: No WIP Thomas
+data.vector3: 'No WIP Thomas mathlib4#633 fd47bdf09e90f553519c712378e651975fe8c829'
 data.zmod.algebra: 'No'
 data.zmod.basic: 'No'
 data.zmod.coprime: 'No'
