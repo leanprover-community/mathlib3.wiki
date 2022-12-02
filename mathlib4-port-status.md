@@ -166,7 +166,7 @@ algebra.geom_sum: 'No'
 algebra.graded_monoid: 'No'
 algebra.group.basic: Yes mathlib4#457 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 algebra.group.commutator: Yes mathlib4#582 c4658a649d216f57e99621708b09dcb3dcccbd23
-algebra.group.commute: 'Yes mathlib4#750 76171581280d5b5d1e2d1f4f37e5420357bdc636'
+algebra.group.commute: 'Yes mathlib4#750 70d50ecfd4900dd6d328da39ab7ebd516abe4025'
 algebra.group.conj: 'No'
 algebra.group.default: 'No'
 algebra.group.defs: Yes mathlib4#457 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
