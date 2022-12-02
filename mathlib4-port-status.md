@@ -1175,7 +1175,7 @@ control.equiv_functor: 'Yes mathlib4#649 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777
 control.equiv_functor.instances: 'No'
 control.fix: 'No'
 control.fold: 'No'
-control.functor: 'Yes mathlib4#612 a148d797a1094ab554ad4183a4ad6f130358ef64'
+control.functor: 'Yes mathlib4#612 70d50ecfd4900dd6d328da39ab7ebd516abe4025'
 control.functor.multivariate: 'No'
 control.lawful_fix: 'No'
 control.monad.basic: 'Yes mathlib4#752 70d50ecfd4900dd6d328da39ab7ebd516abe4025'
