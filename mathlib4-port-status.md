@@ -840,7 +840,7 @@ category_theory.functor.basic: 'Yes: mathlib4#749 8350c34a64b9bc3fc64335df8006bf
 category_theory.functor.category: 'Yes: mathlib4#749 8350c34a64b9bc3fc64335df8006bffcadc7baa6'
 category_theory.functor.const: 'No'
 category_theory.functor.currying: 'No'
-category_theory.functor.default: 'No'
+category_theory.functor.default: 'No: WIP @javra'
 category_theory.functor.epi_mono: 'No'
 category_theory.functor.flat: 'No'
 category_theory.functor.fully_faithful: 'No'
