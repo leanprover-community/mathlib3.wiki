@@ -197,7 +197,7 @@ algebra.group_with_zero.defs: 'Yes mathlib4#563 2aa04f651209dc8f37b9937a8c4c20c7
 algebra.group_with_zero.divisibility: 'No'
 algebra.group_with_zero.inj_surj: 'Yes mathlib4#722 a148d797a1094ab554ad4183a4ad6f130358ef64'
 algebra.group_with_zero.power: 'No'
-algebra.group_with_zero.semiconj: 'Yes mathlib4#757 76171581280d5b5d1e2d1f4f37e5420357bdc636'
+algebra.group_with_zero.semiconj: 'Yes mathlib4#757 70d50ecfd4900dd6d328da39ab7ebd516abe4025'
 algebra.group_with_zero.units.basic: 'Yes mathlib4#735 71ca477041bcd6d7c745fe555dc49735c12944b7'
 algebra.group_with_zero.units.lemmas: 'No'
 algebra.hierarchy_design: Yes mathlib4#657 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
