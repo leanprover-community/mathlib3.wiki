@@ -322,7 +322,7 @@ algebra.order.group.prod: 'No'
 algebra.order.group.type_tags: 'No'
 algebra.order.group.units: 'No'
 algebra.order.group.with_top: 'No'
-algebra.order.hom.basic: Yes mathlib4#627 99e8971dc62f1f7ecf693d75e75fbbabd55849de
+algebra.order.hom.basic: Yes mathlib4#627 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 algebra.order.hom.monoid: 'No'
 algebra.order.hom.ring: 'No'
 algebra.order.invertible: 'No'
