@@ -2233,7 +2233,7 @@ order.antichain: 'No'
 order.antisymmetrization: 'No'
 order.atoms: 'No'
 order.basic: Yes mathlib4#556 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-order.boolean_algebra: 'No please adopt mathlib4#794 39af7d3bf61a98e928812dbc3e16f4ea8b795ca3'
+order.boolean_algebra: 'Yes mathlib4#794 39af7d3bf61a98e928812dbc3e16f4ea8b795ca3'
 order.bounded: 'No'
 order.bounded_order: 'Yes mathlib4#697 70d50ecfd4900dd6d328da39ab7ebd516abe4025'
 order.bounds: 'No'
