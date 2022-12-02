@@ -1671,7 +1671,7 @@ data.sigma.interval: 'No'
 data.sigma.lex: Yes mathlib4#646 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
 data.sigma.order: 'No: WIP j-loreaux'
 data.sign: 'No'
-data.stream.defs: 'No PRed as mathlib4#665 39af7d3bf61a98e928812dbc3e16f4ea8b795ca3'
+data.stream.defs: 'Yes mathlib4#665 39af7d3bf61a98e928812dbc3e16f4ea8b795ca3'
 data.stream.init: 'No'
 data.string.basic: 'No : WIP @javra'
 data.string.defs: 'No'
