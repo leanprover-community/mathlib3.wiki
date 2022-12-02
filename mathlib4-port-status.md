@@ -1323,7 +1323,7 @@ data.int.absolute_value: 'No'
 data.int.basic: Yes mathlib4#584 a148d797a1094ab554ad4183a4ad6f130358ef64
 data.int.bitwise: 'No'
 data.int.cast: 'No'
-data.int.cast.basic: 'Yes mathlib4#670 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d'
+data.int.cast.basic: 'Yes mathlib4#670 70d50ecfd4900dd6d328da39ab7ebd516abe4025'
 data.int.cast.defs: 'Yes mathlib4#641 99e8971dc62f1f7ecf693d75e75fbbabd55849de'
 data.int.cast.field: 'No'
 data.int.cast.lemmas: 'No'
