@@ -387,7 +387,7 @@ algebra.regular.basic: 'Yes mathlib4#758 5cd3c25312f210fec96ba1edb2aebfb2ccf2010
 algebra.regular.pow: 'No'
 algebra.regular.smul: 'No'
 algebra.ring.aut: 'No'
-algebra.ring.basic: 'No'
+algebra.ring.basic: 'No mathlib4#830 70d50ecfd4900dd6d328da39ab7ebd516abe4025'
 algebra.ring.boolean_ring: 'No'
 algebra.ring.commute: 'Yes mathlib4#759 70d50ecfd4900dd6d328da39ab7ebd516abe4025'
 algebra.ring.comp_typeclasses: 'No'
