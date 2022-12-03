@@ -2353,7 +2353,7 @@ order.succ_pred.limit: 'No'
 order.succ_pred.linear_locally_finite: 'No'
 order.succ_pred.relation: 'No'
 order.sup_indep: 'No'
-order.symm_diff: 'No'
+order.symm_diff: 'No mathlib4#842 6eb334bd8f3433d5b08ba156b8ec3e6af47e1904'
 order.synonym: Yes mathlib4#562 c4658a649d216f57e99621708b09dcb3dcccbd23
 order.upper_lower: 'No'
 order.well_founded: 'No'
