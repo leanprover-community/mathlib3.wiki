@@ -182,7 +182,9 @@ algebra.group.type_tags: 'No mathlib4#832 6eb334bd8f3433d5b08ba156b8ec3e6af47e19
 algebra.group.ulift: 'No'
 algebra.group.unique_prods: 'No'
 algebra.group.units: 'Yes mathlib4#549 0f601d095cdfe465edc51882323d19e6b333c419'
-algebra.group.with_one: 'No claimed by @kbuzzard'
+algebra.group.with_one.basic : 'No'
+algebra.group.with_one.defs : 'Yes mathlib4#841 e574b1a4e891376b0ef974b926da39e05da12a06'
+algebra.group.with_one.units : 'No'
 algebra.group_power.basic: 'No'
 algebra.group_power.default: 'No'
 algebra.group_power.identities: Yes mathlib4#531 c4658a649d216f57e99621708b09dcb3dcccbd23
