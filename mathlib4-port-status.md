@@ -1679,7 +1679,7 @@ data.string.defs: 'No: WIP @javra'
 data.subtype: Yes mathlib4#546 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.sum.basic: Yes mathlib4#497 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 data.sum.interval: 'No'
-data.sum.order: 'No PRed as mathlib4 #880'
+data.sum.order: 'No PRed as mathlib4#880'
 data.sym.basic: 'No'
 data.sym.card: 'No'
 data.sym.sym2: 'No'
