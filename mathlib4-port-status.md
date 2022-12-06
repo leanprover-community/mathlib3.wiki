@@ -183,7 +183,7 @@ algebra.group.units: 'Yes mathlib4#549 0f601d095cdfe465edc51882323d19e6b333c419'
 algebra.group.with_one.basic : 'No'
 algebra.group.with_one.defs : 'Yes mathlib4#841 e574b1a4e891376b0ef974b926da39e05da12a06'
 algebra.group.with_one.units : 'No'
-algebra.group_power.basic: 'No: @WIP javra'
+algebra.group_power.basic: 'No: mathlib4#874 9b2660e1b25419042c8da10bf411aa3c67f14383'
 algebra.group_power.default: 'No'
 algebra.group_power.identities: Yes mathlib4#531 c4658a649d216f57e99621708b09dcb3dcccbd23
 algebra.group_power.lemmas: 'No'
