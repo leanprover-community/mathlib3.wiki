@@ -143,7 +143,7 @@ algebra.divisibility.units: 'Yes mathlib4#848 e574b1a4e891376b0ef974b926da39e05d
 algebra.dual_number: 'No'
 algebra.euclidean_domain: 'No'
 algebra.euclidean_domain.basic: 'No'
-algebra.euclidean_domain.defs: 'No'
+algebra.euclidean_domain.defs: 'No mathlib4#871 f1a2caaf51ef593799107fe9a8d5e411599f3996'
 algebra.euclidean_domain.instances: 'No'
 algebra.field.basic: 'No'
 algebra.field.defs: 'Yes mathlib4#668 70d50ecfd4900dd6d328da39ab7ebd516abe4025'
