@@ -194,7 +194,7 @@ algebra.group_with_zero.basic: 'Yes mathlib4#669 a148d797a1094ab554ad4183a4ad6f1
 algebra.group_with_zero.commute: 'Yes mathlib4#762 70d50ecfd4900dd6d328da39ab7ebd516abe4025'
 algebra.group_with_zero.default: 'No do not port default files'
 algebra.group_with_zero.defs: 'Yes mathlib4#563 2aa04f651209dc8f37b9937a8c4c20c79571ac52'
-algebra.group_with_zero.divisibility: 'No'
+algebra.group_with_zero.divisibility: 'No mathlib4#870 f1a2caaf51ef593799107fe9a8d5e411599f3996'
 algebra.group_with_zero.inj_surj: 'Yes mathlib4#722 a148d797a1094ab554ad4183a4ad6f130358ef64'
 algebra.group_with_zero.power: 'No'
 algebra.group_with_zero.semiconj: 'Yes mathlib4#757 70d50ecfd4900dd6d328da39ab7ebd516abe4025'
