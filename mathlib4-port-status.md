@@ -392,7 +392,7 @@ algebra.ring.commute: 'Yes mathlib4#759 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 algebra.ring.comp_typeclasses: 'No'
 algebra.ring.default: 'No do not port default files'
 algebra.ring.defs: 'Yes mathlib4#655 49605783d05b057a61866fd5f555bc61c5456bf1'
-algebra.ring.divisibility: 'No mathlib4#864 f1a2caaf51ef593799107fe9a8d5e411599f3996'
+algebra.ring.divisibility: 'Yes mathlib4#864 f1a2caaf51ef593799107fe9a8d5e411599f3996'
 algebra.ring.equiv: 'No'
 algebra.ring.fin: 'No'
 algebra.ring.idempotents: 'No'
