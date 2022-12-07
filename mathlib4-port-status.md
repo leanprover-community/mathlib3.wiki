@@ -1813,7 +1813,7 @@ group_theory.group_action.option: 'Yes mathlib4#884 f1a2caaf51ef593799107fe9a8d5
 group_theory.group_action.pi: 'No'
 group_theory.group_action.prod: 'No'
 group_theory.group_action.quotient: 'No'
-group_theory.group_action.sigma: 'No mathlib4#885'
+group_theory.group_action.sigma: 'Yes mathlib4#885 f1a2caaf51ef593799107fe9a8d5e411599f3996'
 group_theory.group_action.sub_mul_action: 'No'
 group_theory.group_action.sub_mul_action.pointwise: 'No'
 group_theory.group_action.sum: 'Yes mathlib4#882 f1a2caaf51ef593799107fe9a8d5e411599f3996'
