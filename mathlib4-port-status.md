@@ -321,7 +321,7 @@ algebra.order.group.min_max: 'No'
 algebra.order.group.order_iso: 'No mathlib4#895 a95b16cbade0f938fc24abd05412bde1e84bab9b'
 algebra.order.group.prod: 'No'
 algebra.order.group.type_tags: 'No'
-algebra.order.group.units: 'No mathlib4#898 a95b16cbade0f938fc24abd05412bde1e84bab9b'
+algebra.order.group.units: 'Yes mathlib4#898 a95b16cbade0f938fc24abd05412bde1e84bab9b'
 algebra.order.group.with_top: 'No'
 algebra.order.hom.basic: Yes mathlib4#627 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 algebra.order.hom.monoid: 'No'
