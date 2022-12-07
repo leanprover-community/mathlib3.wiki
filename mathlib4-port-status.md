@@ -2233,7 +2233,7 @@ number_theory.zsqrtd.basic: 'No'
 number_theory.zsqrtd.gaussian_int: 'No'
 number_theory.zsqrtd.to_real: 'No'
 order.antichain: 'No'
-order.antisymmetrization: 'No PRed as mathlib4#876'
+order.antisymmetrization: 'Yes mathlib4#876 f1a2caaf51ef593799107fe9a8d5e411599f3996'
 order.atoms: 'No'
 order.basic: Yes mathlib4#556 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 order.boolean_algebra: 'Yes mathlib4#794 39af7d3bf61a98e928812dbc3e16f4ea8b795ca3'
