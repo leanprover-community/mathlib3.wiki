@@ -208,7 +208,7 @@ algebra.hom.embedding: 'Yes mathlib4#764 70d50ecfd4900dd6d328da39ab7ebd516abe402
 algebra.hom.equiv: 'No'
 algebra.hom.equiv.basic: 'Yes mathlib4#835 76171581280d5b5d1e2d1f4f37e5420357bdc636'
 algebra.hom.equiv.type_tags: 'No'
-algebra.hom.equiv.units.basic: 'No'
+algebra.hom.equiv.units.basic: 'No mathlib4#895 a95b16cbade0f938fc24abd05412bde1e84bab9b'
 algebra.hom.equiv.units.group_with_zero: 'No'
 algebra.hom.freiman: 'No'
 algebra.hom.group: 'Yes mathlib4#659 8c53048add6ffacdda0b36c4917bfe37e209b0ba'
