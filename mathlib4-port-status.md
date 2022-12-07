@@ -360,7 +360,7 @@ algebra.order.ring.abs: 'No'
 algebra.order.ring.canonical: 'No'
 algebra.order.ring.char_zero: 'No'
 algebra.order.ring.cone: 'No'
-algebra.order.ring.defs: 'No mathlib4#897 a95b16cbade0f938fc24abd05412bde1e84bab9b'
+algebra.order.ring.defs: 'No'
 algebra.order.ring.inj_surj: 'No'
 algebra.order.ring.lemmas: Yes mathlib4#482 c4658a649d216f57e99621708b09dcb3dcccbd23
 algebra.order.ring.with_top: 'No'
