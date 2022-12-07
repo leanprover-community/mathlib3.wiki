@@ -338,7 +338,7 @@ algebra.order.monoid.canonical.defs: 'Yes mathlib4#778 70d50ecfd4900dd6d328da39a
 algebra.order.monoid.defs: 'Yes mathlib4#771 70d50ecfd4900dd6d328da39ab7ebd516abe4025'
 algebra.order.monoid.lemmas: 'Yes mathlib4#608 99e8971dc62f1f7ecf693d75e75fbbabd55849de'
 algebra.order.monoid.min_max: 'Yes mathlib4#763 70d50ecfd4900dd6d328da39ab7ebd516abe4025'
-algebra.order.monoid.nat_cast: 'Yes mathlib4#893 07fee0ca54c320250c98bacf31ca5f288b2bcbe2'
+algebra.order.monoid.nat_cast: 'No mathlib4#893 07fee0ca54c320250c98bacf31ca5f288b2bcbe2'
 algebra.order.monoid.order_dual: 'Yes mathlib4#786 70d50ecfd4900dd6d328da39ab7ebd516abe4025'
 algebra.order.monoid.prod: 'No'
 algebra.order.monoid.to_mul_bot: 'No'
