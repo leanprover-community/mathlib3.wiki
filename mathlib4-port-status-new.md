@@ -391,6 +391,8 @@ algebra.order.monoid.to_mul_bot:
 algebra.order.monoid.type_tags:
 algebra.order.monoid.units:
 algebra.order.monoid.with_top:
+  mathlib3_has: 655994e298904d7e5bbd1e18c95defd7b543eb94
+  mathlib4_pr: 902
 algebra.order.monoid.with_zero:
 algebra.order.nonneg:
 algebra.order.nonneg.field:
