@@ -199,7 +199,7 @@ algebra.group_with_zero.inj_surj: 'Yes mathlib4#722 a148d797a1094ab554ad4183a4ad
 algebra.group_with_zero.power: 'No'
 algebra.group_with_zero.semiconj: 'Yes mathlib4#757 70d50ecfd4900dd6d328da39ab7ebd516abe4025'
 algebra.group_with_zero.units.basic: 'Yes mathlib4#735 70d50ecfd4900dd6d328da39ab7ebd516abe4025'
-algebra.group_with_zero.units.lemmas: 'No'
+algebra.group_with_zero.units.lemmas: 'No WIP'
 algebra.hierarchy_design: Yes mathlib4#657 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
 algebra.hom.aut: 'No'
 algebra.hom.centroid: 'No'
