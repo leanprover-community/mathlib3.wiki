@@ -361,7 +361,7 @@ algebra.order.ring.canonical: 'Yes mathlib4#905 655994e298904d7e5bbd1e18c95defd7
 algebra.order.ring.char_zero: 'Yes mathlib4#905 655994e298904d7e5bbd1e18c95defd7b543eb94'
 algebra.order.ring.cone: 'No'
 algebra.order.ring.defs: 'Yes mathlib4#905 655994e298904d7e5bbd1e18c95defd7b543eb94'
-algebra.order.ring.inj_surj: 'No'
+algebra.order.ring.inj_surj: 'No mathlib4 #917'
 algebra.order.ring.lemmas: Yes mathlib4#482 c4658a649d216f57e99621708b09dcb3dcccbd23
 algebra.order.ring.with_top: 'No'
 algebra.order.smul: 'No'
