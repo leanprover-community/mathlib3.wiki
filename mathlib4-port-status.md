@@ -180,7 +180,7 @@ algebra.group.type_tags: 'Yes mathlib4#832 6eb334bd8f3433d5b08ba156b8ec3e6af47e1
 algebra.group.ulift: 'Yes mathlib4#906 655994e298904d7e5bbd1e18c95defd7b543eb94'
 algebra.group.unique_prods: 'No'
 algebra.group.units: 'Yes mathlib4#549 0f601d095cdfe465edc51882323d19e6b333c419'
-algebra.group.with_one.basic : 'No mathlib4#922 4dc134b97a3de65ef2ed881f3513d56260971562'
+algebra.group.with_one.basic : 'Yes mathlib4#922 4dc134b97a3de65ef2ed881f3513d56260971562'
 algebra.group.with_one.defs : 'Yes mathlib4#841 e574b1a4e891376b0ef974b926da39e05da12a06'
 algebra.group.with_one.units : 'No'
 algebra.group_power.basic: 'Yes mathlib4#874 9b2660e1b25419042c8da10bf411aa3c67f14383'
