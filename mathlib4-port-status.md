@@ -327,7 +327,7 @@ algebra.order.hom.basic: Yes mathlib4#627 70d50ecfd4900dd6d328da39ab7ebd516abe40
 algebra.order.hom.monoid: 'No'
 algebra.order.hom.ring: 'No'
 algebra.order.invertible: 'No'
-algebra.order.lattice_group: 'No'
+algebra.order.lattice_group: 'No mathlib4#934 10b4e499f43088dd3bb7b5796184ad5216648ab1'
 algebra.order.module: 'No'
 algebra.order.monoid.basic: 'Yes mathlib4#872 9b2660e1b25419042c8da10bf411aa3c67f14383'
 algebra.order.monoid.cancel: 'No'
