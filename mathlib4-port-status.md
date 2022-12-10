@@ -324,7 +324,7 @@ algebra.order.group.type_tags: 'Yes mathlib4#921 4dc134b97a3de65ef2ed881f3513d56
 algebra.order.group.units: 'Yes mathlib4#898 a95b16cbade0f938fc24abd05412bde1e84bab9b'
 algebra.order.group.with_top: 'No'
 algebra.order.hom.basic: Yes mathlib4#627 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-algebra.order.hom.monoid: 'No'
+algebra.order.hom.monoid: 'No mathlib4#944 3342d1b2178381196f818146ff79bc0e7ccd9e2d'
 algebra.order.hom.ring: 'No'
 algebra.order.invertible: 'No'
 algebra.order.lattice_group: 'No mathlib4#934 10b4e499f43088dd3bb7b5796184ad5216648ab1'
