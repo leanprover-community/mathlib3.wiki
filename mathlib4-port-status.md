@@ -182,7 +182,7 @@ algebra.group.unique_prods: 'No'
 algebra.group.units: 'Yes mathlib4#549 0f601d095cdfe465edc51882323d19e6b333c419'
 algebra.group.with_one.basic : 'Yes mathlib4#922 4dc134b97a3de65ef2ed881f3513d56260971562'
 algebra.group.with_one.defs : 'Yes mathlib4#841 e574b1a4e891376b0ef974b926da39e05da12a06'
-algebra.group.with_one.units : 'No'
+algebra.group.with_one.units : 'No mathlib4#955 4e87c8477c6c38b753f050bc9664b94ee859896c'
 algebra.group_power.basic: 'Yes mathlib4#874 9b2660e1b25419042c8da10bf411aa3c67f14383'
 algebra.group_power.default: 'No'
 algebra.group_power.identities: Yes mathlib4#531 c4658a649d216f57e99621708b09dcb3dcccbd23
