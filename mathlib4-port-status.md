@@ -371,7 +371,7 @@ algebra.order.sub.defs: 'Yes mathlib4#732 70d50ecfd4900dd6d328da39ab7ebd516abe40
 algebra.order.sub.with_top: 'No mathlib4#932 10b4e499f43088dd3bb7b5796184ad5216648ab1'
 algebra.order.to_interval_mod: 'No'
 algebra.order.upper_lower: 'No'
-algebra.order.with_zero: 'No mathlib4#903 655994e298904d7e5bbd1e18c95defd7b543eb94'
+algebra.order.with_zero: 'Yes mathlib4#903 655994e298904d7e5bbd1e18c95defd7b543eb94'
 algebra.order.zero_le_one: 'Yes mathlib4#893 07fee0ca54c320250c98bacf31ca5f288b2bcbe2'
 algebra.parity: 'No'
 algebra.pempty_instances: Yes mathlib4#615 c3019c79074b0619edb4b27553a91b2e82242395
