@@ -314,7 +314,7 @@ algebra.order.group.abs: 'Yes mathlib4#896 a95b16cbade0f938fc24abd05412bde1e84ba
 algebra.order.group.basic: 'No'
 algebra.order.group.bounds: 'No'
 algebra.order.group.defs: 'Yes mathlib4#869 f1a2caaf51ef593799107fe9a8d5e411599f3996'
-algebra.order.group.densely_ordered: 'No'
+algebra.order.group.densely_ordered: 'Yes mathlib4#956 4e87c8477c6c38b753f050bc9664b94ee859896c'
 algebra.order.group.inj_surj: 'Yes mathlib4#916 655994e298904d7e5bbd1e18c95defd7b543eb94'
 algebra.order.group.instances: 'Yes mathlib4#890 a95b16cbade0f938fc24abd05412bde1e84bab9b'
 algebra.order.group.min_max: 'No mathlib4#933 10b4e499f43088dd3bb7b5796184ad5216648ab1'
