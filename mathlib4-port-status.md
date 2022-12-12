@@ -2007,7 +2007,7 @@ linear_algebra.tensor_product_basis: 'No'
 linear_algebra.trace: 'No'
 linear_algebra.unitary_group: 'No'
 linear_algebra.vandermonde: 'No'
-logic.basic: Yes mathlib4#484 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
+logic.basic: Yes mathlib4#484 573c745b2edb348902bf14e5b4166e50c68db8f6
 logic.denumerable: 'No'
 logic.embedding: 'No'
 logic.embedding.basic: 'Yes mathlib4#700 70d50ecfd4900dd6d328da39ab7ebd516abe4025'
