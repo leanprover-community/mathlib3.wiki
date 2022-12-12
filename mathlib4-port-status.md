@@ -1203,7 +1203,7 @@ data.bitvec.basic: 'No'
 data.bitvec.core: 'No'
 data.bool.all_any: 'No'
 data.bool.basic: Yes mathlib4#534 c4658a649d216f57e99621708b09dcb3dcccbd23
-data.bool.set: 'No'
+data.bool.set: 'No mathlib4#960 cf9386b56953fb40904843af98b7a80757bbe7f9'
 data.bracket: Yes mathlib4#480 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.buffer.basic: 'No'
 data.buffer.parser.basic: 'No'
