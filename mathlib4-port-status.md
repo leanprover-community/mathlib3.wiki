@@ -173,7 +173,7 @@ algebra.group.inj_surj: 'Yes mathlib4#707 d6aae1bcbd04b8de2022b9b83a5b5b10e10c77
 algebra.group.opposite: 'Yes mathlib4#912 655994e298904d7e5bbd1e18c95defd7b543eb94'
 algebra.group.order_synonym: Yes mathlib4#651 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 algebra.group.pi: 'No'
-algebra.group.prod: 'No'
+algebra.group.prod: 'No WIP @javra'
 algebra.group.semiconj: 'Yes mathlib4#717 a148d797a1094ab554ad4183a4ad6f130358ef64'
 algebra.group.to_additive: 'No'
 algebra.group.type_tags: 'Yes mathlib4#832 6eb334bd8f3433d5b08ba156b8ec3e6af47e1904'
