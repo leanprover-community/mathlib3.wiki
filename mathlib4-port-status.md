@@ -170,7 +170,7 @@ algebra.group.default: 'No'
 algebra.group.defs: Yes mathlib4#457 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
 algebra.group.ext: 'Yes mathlib4#850 e574b1a4e891376b0ef974b926da39e05da12a06'
 algebra.group.inj_surj: 'Yes mathlib4#707 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d'
-algebra.group.opposite: 'No mathlib4#912 655994e298904d7e5bbd1e18c95defd7b543eb94'
+algebra.group.opposite: 'Yes mathlib4#912 655994e298904d7e5bbd1e18c95defd7b543eb94'
 algebra.group.order_synonym: Yes mathlib4#651 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 algebra.group.pi: 'No'
 algebra.group.prod: 'No'
