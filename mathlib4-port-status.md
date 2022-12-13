@@ -188,7 +188,7 @@ algebra.group_power.default: 'No'
 algebra.group_power.identities: Yes mathlib4#531 c4658a649d216f57e99621708b09dcb3dcccbd23
 algebra.group_power.lemmas: 'No'
 algebra.group_power.order: 'No'
-algebra.group_power.ring: 'No PRed mathlib#979 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e'
+algebra.group_power.ring: 'No PRed mathlib4#979 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e'
 algebra.group_ring_action.basic: 'No'
 algebra.group_with_zero.basic: 'Yes mathlib4#669 a148d797a1094ab554ad4183a4ad6f130358ef64'
 algebra.group_with_zero.commute: 'Yes mathlib4#762 70d50ecfd4900dd6d328da39ab7ebd516abe4025'
@@ -295,7 +295,7 @@ algebra.monoid_algebra.support: 'No'
 algebra.monoid_algebra.to_direct_sum: 'No'
 algebra.ne_zero: Yes mathlib4#557 f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
 algebra.opposites: Yes mathlib4#644 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
-algebra.order.absolute_value: 'No mathlib4##974 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e'
+algebra.order.absolute_value: 'No mathlib4#974 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e'
 algebra.order.algebra: 'No'
 algebra.order.archimedean: 'No'
 algebra.order.complete_field: 'No'
