@@ -2335,7 +2335,7 @@ order.max: Yes mathlib4#567 c4658a649d216f57e99621708b09dcb3dcccbd23
 order.min_max: 'Yes mathlib4#728 70d50ecfd4900dd6d328da39ab7ebd516abe4025'
 order.minimal: 'No'
 order.modular_lattice: 'No'
-order.monotone: Yes mathlib4#591 c4658a649d216f57e99621708b09dcb3dcccbd23
+order.monotone.basic: Yes mathlib4#591 ac5a7cec422c3909db52e13dde2e729657d19b0e
 order.monovary: 'No'
 order.omega_complete_partial_order: 'No'
 order.ord_continuous: 'No'
