@@ -340,7 +340,7 @@ algebra.order.monoid.lemmas: 'Yes mathlib4#608 99e8971dc62f1f7ecf693d75e75fbbabd
 algebra.order.monoid.min_max: 'Yes mathlib4#763 70d50ecfd4900dd6d328da39ab7ebd516abe4025'
 algebra.order.monoid.nat_cast: 'Yes mathlib4#893 07fee0ca54c320250c98bacf31ca5f288b2bcbe2'
 algebra.order.monoid.order_dual: 'Yes mathlib4#786 70d50ecfd4900dd6d328da39ab7ebd516abe4025'
-algebra.order.monoid.prod: 'No'
+algebra.order.monoid.prod: 'No WIP joelriou fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e'
 algebra.order.monoid.to_mul_bot: 'No'
 algebra.order.monoid.type_tags: 'Yes mathlib4#873 f1a2caaf51ef593799107fe9a8d5e411599f3996'
 algebra.order.monoid.units: 'Yes mathlib4#873 f1a2caaf51ef593799107fe9a8d5e411599f3996'
