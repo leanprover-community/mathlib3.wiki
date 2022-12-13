@@ -2012,7 +2012,7 @@ logic.basic: Yes mathlib4#484 1c521b4fb909320eca16b2bb6f8b5b0490b1cb5e
 logic.denumerable: 'No'
 logic.embedding: 'No'
 logic.embedding.basic: 'Yes mathlib4#700 70d50ecfd4900dd6d328da39ab7ebd516abe4025'
-logic.embedding.set: 'No'
+logic.embedding.set: 'No WIP Patrick mathlib4# #986 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e'
 logic.encodable.basic: 'No'
 logic.encodable.lattice: 'No'
 logic.equiv.basic: 'Yes mathlib4#631 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d'
