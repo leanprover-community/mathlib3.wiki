@@ -2265,7 +2265,7 @@ order.category.Preorder: 'No'
 order.category.Semilattice: 'No'
 order.category.omega_complete_partial_order: 'No'
 order.chain: 'No'
-order.circular: 'No'
+order.circular: 'No: WIP by Thomas Murrills fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e'
 order.closure: 'No'
 order.compactly_generated: 'No'
 order.compare: Yes mathlib4#569 c4658a649d216f57e99621708b09dcb3dcccbd23
