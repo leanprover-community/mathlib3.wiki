@@ -2363,7 +2363,7 @@ order.sup_indep: 'No'
 order.symm_diff: 'Yes mathlib4#842 6eb334bd8f3433d5b08ba156b8ec3e6af47e1904'
 order.synonym: Yes mathlib4#562 c4658a649d216f57e99621708b09dcb3dcccbd23
 order.upper_lower: 'No'
-order.well_founded: 'No mathlib4#970 1c521b4fb909320eca16b2bb6f8b5b0490b1cb5e'
+order.well_founded: 'Yes mathlib4#970 1c521b4fb909320eca16b2bb6f8b5b0490b1cb5e'
 order.well_founded_set: 'No'
 order.zorn: 'No'
 order.zorn_atoms: 'No'
