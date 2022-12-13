@@ -1688,7 +1688,7 @@ data.sym.basic: 'No'
 data.sym.card: 'No'
 data.sym.sym2: 'No'
 data.tree: 'No'
-data.two_pointing: 'No'
+data.two_pointing: 'No WIP joelriou fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e'
 data.typevec: 'No: WIP j-loreaux mathlib4#891 39af7d3bf61a98e928812dbc3e16f4ea8b795ca3'
 data.ulift: Yes mathlib4#703 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
 data.vector.basic: 'No'
