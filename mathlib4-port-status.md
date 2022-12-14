@@ -1510,7 +1510,7 @@ data.option.defs: Yes mathlib4#504 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.option.n_ary: Yes mathlib4#656 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 data.ordmap.ordnode: 'No'
 data.ordmap.ordset: 'No'
-data.part: 'No WIP @mcdoll'
+data.part: 'No mathlib4#1007 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865'
 data.pequiv: 'No mathlib4#1008 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865'
 data.pfun: 'No'
 data.pfunctor.multivariate.M: 'No'
