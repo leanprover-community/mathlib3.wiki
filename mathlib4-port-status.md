@@ -1498,7 +1498,7 @@ data.nat.squarefree: 'No'
 data.nat.succ_pred: 'No'
 data.nat.totient: 'No'
 data.nat.units: 'Yes mathlib4#805 70d50ecfd4900dd6d328da39ab7ebd516abe4025'
-data.nat.upto: 'No'
+data.nat.upto: 'No mathlib4#1020 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865'
 data.nat.with_bot: 'No -- depends on tauto'
 data.num.basic: Yes mathlib4#607 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.num.bitwise: 'No'
