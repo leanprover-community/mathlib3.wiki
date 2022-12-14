@@ -2352,7 +2352,7 @@ order.rel_classes: Yes mathlib4#560 c4658a649d216f57e99621708b09dcb3dcccbd23
 order.rel_iso: 'No WIP @mcdoll'
 order.rel_iso.basic: 'Yes mathlib4#772 76171581280d5b5d1e2d1f4f37e5420357bdc636'
 order.rel_iso.group: 'Yes mathlib4#813 62a5626868683c104774de8d85b9855234ac807c'
-order.rel_iso.set: 'No mathlib4#1005 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865'
+order.rel_iso.set: 'Yes mathlib4#1005 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865'
 order.semiconj_Sup: 'No'
 order.succ_pred.basic: 'No'
 order.succ_pred.interval_succ: 'No'
