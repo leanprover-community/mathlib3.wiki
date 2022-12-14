@@ -1333,7 +1333,7 @@ data.int.cast.field: 'Yes mathlib4#1016 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 data.int.cast.lemmas: 'Yes mathlib4#995 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e'
 data.int.cast.prod: 'Yes mathlib4#1015 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865'
 data.int.cast_field: 'No'
-data.int.char_zero: 'No'
+data.int.char_zero: 'No mathlib4#1029 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865'
 data.int.conditionally_complete_order: 'No'
 data.int.div: 'Yes mathlib4#1011 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865'
 data.int.dvd.basic: 'Yes mathlib4#996 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e'
