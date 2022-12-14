@@ -341,7 +341,7 @@ algebra.order.monoid.min_max: 'Yes mathlib4#763 70d50ecfd4900dd6d328da39ab7ebd51
 algebra.order.monoid.nat_cast: 'Yes mathlib4#893 07fee0ca54c320250c98bacf31ca5f288b2bcbe2'
 algebra.order.monoid.order_dual: 'Yes mathlib4#786 70d50ecfd4900dd6d328da39ab7ebd516abe4025'
 algebra.order.monoid.prod: 'Yes mathlib4#987 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e'
-algebra.order.monoid.to_mul_bot: 'No'
+algebra.order.monoid.to_mul_bot: 'No mathlib4#1024 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865'
 algebra.order.monoid.type_tags: 'Yes mathlib4#873 f1a2caaf51ef593799107fe9a8d5e411599f3996'
 algebra.order.monoid.units: 'Yes mathlib4#873 f1a2caaf51ef593799107fe9a8d5e411599f3996'
 algebra.order.monoid.with_top: 'Yes mathlib4#902 655994e298904d7e5bbd1e18c95defd7b543eb94'
