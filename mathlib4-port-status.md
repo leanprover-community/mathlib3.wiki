@@ -1812,7 +1812,7 @@ group_theory.group_action.defs: 'Yes mathlib4#854 dad7ecf9a1feae63e6e49f07619b70
 group_theory.group_action.embedding: 'No'
 group_theory.group_action.fixing_subgroup: 'No'
 group_theory.group_action.group: 'No'
-group_theory.group_action.opposite: 'No'
+group_theory.group_action.opposite: 'No: WIP by Antoine Labelle fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e'
 group_theory.group_action.option: 'Yes mathlib4#884 f1a2caaf51ef593799107fe9a8d5e411599f3996'
 group_theory.group_action.pi: 'No'
 group_theory.group_action.prod: 'WIP @adamtopaz Waiting on mathlib3 PR #17930'
