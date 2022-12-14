@@ -1582,7 +1582,7 @@ data.quot: Yes mathlib4#559 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 data.rat.basic: 'No'
 data.rat.cast: 'No'
 data.rat.default: 'No'
-data.rat.defs: 'No'
+data.rat.defs: 'No mathilb4#998 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e'
 data.rat.denumerable: 'No'
 data.rat.encodable: 'No'
 data.rat.floor: 'No'
