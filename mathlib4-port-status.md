@@ -1511,7 +1511,7 @@ data.option.n_ary: Yes mathlib4#656 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 data.ordmap.ordnode: 'No'
 data.ordmap.ordset: 'No'
 data.part: 'No'
-data.pequiv: 'No'
+data.pequiv: 'No mathlib4#1008 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865'
 data.pfun: 'No'
 data.pfunctor.multivariate.M: 'No'
 data.pfunctor.multivariate.W: 'No'
