@@ -1191,7 +1191,7 @@ control.traversable.default: 'No'
 control.traversable.derive: 'No'
 control.traversable.equiv: 'No'
 control.traversable.instances: 'No'
-control.traversable.lemmas: 'No mathlib4#948 3342d1b2178381196f818146ff79bc0e7ccd9e2d'
+control.traversable.lemmas: 'Yes mathlib4#948 3342d1b2178381196f818146ff79bc0e7ccd9e2d'
 control.ulift: Yes mathlib4#638 99e8971dc62f1f7ecf693d75e75fbbabd55849de
 control.uliftable: 'No'
 data.W.basic: 'No'
