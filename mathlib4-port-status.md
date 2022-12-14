@@ -2019,7 +2019,7 @@ logic.encodable.basic: 'No'
 logic.encodable.lattice: 'No'
 logic.equiv.basic: 'Yes mathlib4#631 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d'
 logic.equiv.defs: Yes mathlib4#550 c4658a649d216f57e99621708b09dcb3dcccbd23
-logic.equiv.embedding: 'No mathlib4#1021 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865'
+logic.equiv.embedding: 'Yes mathlib4#1021 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865'
 logic.equiv.fin: 'No'
 logic.equiv.fintype: 'No'
 logic.equiv.functor: 'No'
