@@ -1633,7 +1633,7 @@ data.set.bool_indicator: 'Yes mathlib4#988 fc2ed6f838ce7c9b7c7171e58d78eaf7b438f
 data.set.constructions: 'No'
 data.set.countable: 'No'
 data.set.default: 'No'
-data.set.enumerate: 'No'
+data.set.enumerate: 'No WIP @bottine'
 data.set.equitable: 'No'
 data.set.finite: 'No'
 data.set.function: 'Yes mathlib4#1035 198161d833f2c01498c39c266b0b3dbe2c7a8c07'
