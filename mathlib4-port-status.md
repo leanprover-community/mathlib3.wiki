@@ -295,7 +295,7 @@ algebra.monoid_algebra.support: 'No'
 algebra.monoid_algebra.to_direct_sum: 'No'
 algebra.ne_zero: Yes mathlib4#557 f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
 algebra.opposites: Yes mathlib4#644 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
-algebra.order.absolute_value: 'No mathlib4#974 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e'
+algebra.order.absolute_value: 'Yes mathlib4#974 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e'
 algebra.order.algebra: 'No'
 algebra.order.archimedean: 'No'
 algebra.order.complete_field: 'No'
