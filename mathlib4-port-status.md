@@ -1646,6 +1646,7 @@ data.set.intervals.group: 'No mathlib4#1038 aba57d4d3dae35460225919dcd82fe913551
 data.set.intervals.image_preimage: 'No'
 data.set.intervals.infinite: 'No'
 data.set.intervals.instances: 'No'
+data.set.intervals.monoid: 'No WIP @mcdoll'
 data.set.intervals.monotone: 'No'
 data.set.intervals.ord_connected: 'No'
 data.set.intervals.ord_connected_component: 'No'
