@@ -147,7 +147,7 @@ algebra.euclidean_domain.defs: 'Yes mathlib4#871 f1a2caaf51ef593799107fe9a8d5e41
 algebra.euclidean_domain.instances: 'No mathlib4#959 cf9386b56953fb40904843af98b7a80757bbe7f9'
 algebra.field.basic: 'Yes mathlib4#975 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e'
 algebra.field.defs: 'Yes mathlib4#668 70d50ecfd4900dd6d328da39ab7ebd516abe4025'
-algebra.field.opposite: 'No'
+algebra.field.opposite: 'No mathlib4#1049 aba57d4d3dae35460225919dcd82fe91355162f9'
 algebra.field.power: 'No'
 algebra.free: 'No'
 algebra.free_algebra: 'No'
