@@ -326,7 +326,7 @@ algebra.order.group.with_top: 'Yes mathlib4#946 f178c0e25af359f6cbc72a96a243efd3
 algebra.order.hom.basic: Yes mathlib4#627 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 algebra.order.hom.monoid: 'Yes mathlib4#944 3342d1b2178381196f818146ff79bc0e7ccd9e2d'
 algebra.order.hom.ring: 'No'
-algebra.order.invertible: 'No mathlib4#1006 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865'
+algebra.order.invertible: 'Yes mathlib4#1006 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865'
 algebra.order.lattice_group: 'No mathlib4#934 10b4e499f43088dd3bb7b5796184ad5216648ab1'
 algebra.order.module: 'No'
 algebra.order.monoid.basic: 'Yes mathlib4#872 9b2660e1b25419042c8da10bf411aa3c67f14383'
