@@ -187,7 +187,7 @@ algebra.group_power.basic: 'Yes mathlib4#874 9b2660e1b25419042c8da10bf411aa3c67f
 algebra.group_power.default: 'No'
 algebra.group_power.identities: Yes mathlib4#531 c4658a649d216f57e99621708b09dcb3dcccbd23
 algebra.group_power.lemmas: 'No'
-algebra.group_power.order: 'No WIP Siddhartha Gadgil'
+algebra.group_power.order: 'No mathlib4#1043 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e'
 algebra.group_power.ring: 'Yes mathlib4#979 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e'
 algebra.group_ring_action.basic: 'No'
 algebra.group_with_zero.basic: 'Yes mathlib4#669 a148d797a1094ab554ad4183a4ad6f130358ef64'
