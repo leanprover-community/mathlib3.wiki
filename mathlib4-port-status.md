@@ -2242,10 +2242,10 @@ order.antisymmetrization: 'Yes mathlib4#876 f1a2caaf51ef593799107fe9a8d5e411599f
 order.atoms: 'No'
 order.basic: Yes mathlib4#556 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 order.boolean_algebra: 'Yes mathlib4#794 39af7d3bf61a98e928812dbc3e16f4ea8b795ca3'
-order.bounded: 'No'
+order.bounded: 'No WIP @mcdoll'
 order.bounded_order: 'Yes mathlib4#697 70d50ecfd4900dd6d328da39ab7ebd516abe4025'
 order.bounds: 'No'
-order.bounds.basic: 'No WIP @mcdoll'
+order.bounds.basic: 'No mathlib4#1040 aba57d4d3dae35460225919dcd82fe91355162f9'
 order.bounds.order_iso: 'No'
 order.with_bot: 'Yes mathlib4#776 70d50ecfd4900dd6d328da39ab7ebd516abe4025'
 order.category.BoolAlg: 'No'
