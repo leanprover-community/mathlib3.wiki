@@ -2028,7 +2028,7 @@ logic.equiv.list: 'No'
 logic.equiv.local_equiv: 'No mathlib4#1052 aba57d4d3dae35460225919dcd82fe91355162f9'
 logic.equiv.nat: 'No'
 logic.equiv.option: 'Yes mathlib4#674 70d50ecfd4900dd6d328da39ab7ebd516abe4025'
-logic.equiv.set: 'No mathlib4#1044 aba57d4d3dae35460225919dcd82fe91355162f9'
+logic.equiv.set: 'Yes mathlib4#1044 aba57d4d3dae35460225919dcd82fe91355162f9'
 logic.equiv.transfer_instance: 'No'
 logic.function.basic: Yes mathlib4#511 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 logic.function.conjugate: Yes mathlib4#533 c4658a649d216f57e99621708b09dcb3dcccbd23
