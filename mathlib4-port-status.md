@@ -1232,7 +1232,7 @@ data.dlist.basic: Yes mathlib4#616 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 data.dlist.instances: 'No'
 data.enat.basic: 'No'
 data.erased: 'No mathlib4#937 10b4e499f43088dd3bb7b5796184ad5216648ab1'
-data.fin.basic: 'No'
+data.fin.basic: 'No WIP j-loreaux'
 data.fin.fin2: Yes mathlib4#478 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.fin.interval: 'No'
 data.fin.succ_pred: 'No'
