@@ -1681,7 +1681,7 @@ data.sigma.order: 'Yes mathlib4#887 1fc36cc9c8264e6e81253f88be7fb2cb6c92d76a'
 data.sign: 'No'
 data.stream.defs: 'Yes mathlib4#665 39af7d3bf61a98e928812dbc3e16f4ea8b795ca3'
 data.stream.init: 'No mathlib4#849 e574b1a4e891376b0ef974b926da39e05da12a06'
-data.string.basic: 'No: WIP @javra, needs major changes'
+data.string.basic: 'No: mathlib4#1054 8a275d92e9f9f3069871cbdf0ddd54b88c17e144'
 data.string.defs: 'No: WIP @javra'
 data.subtype: Yes mathlib4#546 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.sum.basic: Yes mathlib4#497 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
