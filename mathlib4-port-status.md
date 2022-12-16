@@ -2245,7 +2245,7 @@ order.boolean_algebra: 'Yes mathlib4#794 39af7d3bf61a98e928812dbc3e16f4ea8b795ca
 order.bounded: 'No mathlib4#1042 aba57d4d3dae35460225919dcd82fe91355162f9'
 order.bounded_order: 'Yes mathlib4#697 70d50ecfd4900dd6d328da39ab7ebd516abe4025'
 order.bounds.basic: 'Yes mathlib4#1040 aba57d4d3dae35460225919dcd82fe91355162f9'
-order.bounds.order_iso: 'No mathlib4#1063 a59dad53320b73ef180174aae867addd707ef00e'
+order.bounds.order_iso: 'Yes mathlib4#1063 a59dad53320b73ef180174aae867addd707ef00e'
 order.with_bot: 'Yes mathlib4#776 70d50ecfd4900dd6d328da39ab7ebd516abe4025'
 order.category.BoolAlg: 'No'
 order.category.BoundedDistribLattice: 'No'
