@@ -2041,8 +2041,8 @@ logic.nontrivial: Yes mathlib4#547 f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
 logic.pairwise: Yes mathlib4#622 c4658a649d216f57e99621708b09dcb3dcccbd23
 logic.relation: Yes mathlib4#565 c4658a649d216f57e99621708b09dcb3dcccbd23
 logic.relator: Yes mathlib4#385 c4658a649d216f57e99621708b09dcb3dcccbd23
-logic.small: 'No mathlib4#1079 d012cd09a9b256d870751284dd6a29882b0be105'
-logic.small.basic: 'No'
+logic.small: 'No'
+logic.small.basic: 'No mathlib4#1079 d012cd09a9b256d870751284dd6a29882b0be105'
 logic.small.list: 'No'
 logic.unique: Yes mathlib4#512 c4658a649d216f57e99621708b09dcb3dcccbd23
 measure_theory.card_measurable_space: 'No'
