@@ -2330,7 +2330,7 @@ order.interval: 'No'
 order.iterate: 'Yes mathlib4#648 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d'
 order.jordan_holder: 'No'
 order.lattice: Yes mathlib4#642 a148d797a1094ab554ad4183a4ad6f130358ef64
-order.lattice_intervals: 'No mathlib4#1070 d012cd09a9b256d870751284dd6a29882b0be105'
+order.lattice_intervals: 'Yes mathlib4#1070 d012cd09a9b256d870751284dd6a29882b0be105'
 order.liminf_limsup: 'No'
 order.locally_finite: 'No'
 order.max: Yes mathlib4#567 c4658a649d216f57e99621708b09dcb3dcccbd23
