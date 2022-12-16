@@ -1468,7 +1468,7 @@ data.nat.count: 'No'
 data.nat.digits: 'No'
 data.nat.dist: 'No mathlib4#1023 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865'
 data.nat.enat: 'No'
-data.nat.factorial.basic: 'No' WIP @0art0
+data.nat.factorial.basic: 'No WIP @0art0'
 data.nat.factorial.big_operators: 'No'
 data.nat.factorial.cast: 'No'
 data.nat.factorization.basic: 'No'
