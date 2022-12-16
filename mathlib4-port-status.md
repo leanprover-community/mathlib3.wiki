@@ -1650,7 +1650,7 @@ data.set.intervals.monoid: 'Yes mathlib4#1039 aba57d4d3dae35460225919dcd82fe9135
 data.set.intervals.monotone: 'No'
 data.set.intervals.ord_connected: 'No'
 data.set.intervals.ord_connected_component: 'No'
-data.set.intervals.order_iso: 'No mathlib4#1067 d012cd09a9b256d870751284dd6a29882b0be105'
+data.set.intervals.order_iso: 'Yes mathlib4#1067 d012cd09a9b256d870751284dd6a29882b0be105'
 data.set.intervals.pi: 'No'
 data.set.intervals.proj_Icc: 'Yes mathlib4#1051 aba57d4d3dae35460225919dcd82fe91355162f9'
 data.set.intervals.surj_on: 'Yes mathlib4#1064 a59dad53320b73ef180174aae867addd707ef00e'
