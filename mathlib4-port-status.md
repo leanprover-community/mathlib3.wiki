@@ -213,7 +213,7 @@ algebra.hom.equiv.units.group_with_zero: 'Yes mathlib4#901 655994e298904d7e5bbd1
 algebra.hom.freiman: 'No'
 algebra.hom.group: 'Yes mathlib4#659 8c53048add6ffacdda0b36c4917bfe37e209b0ba'
 algebra.hom.group_action: 'No'
-algebra.hom.group_instances: 'No mathlib4#941 3342d1b2178381196f818146ff79bc0e7ccd9e2d'
+algebra.hom.group_instances: 'Yes mathlib4#941 3342d1b2178381196f818146ff79bc0e7ccd9e2d'
 algebra.hom.iterate: 'No'
 algebra.hom.non_unital_alg: 'No'
 algebra.hom.ring: 'Yes mathlib4#958 cf9386b56953fb40904843af98b7a80757bbe7f9'
