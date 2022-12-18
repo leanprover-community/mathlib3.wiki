@@ -373,7 +373,7 @@ algebra.order.to_interval_mod: 'No'
 algebra.order.upper_lower: 'No'
 algebra.order.with_zero: 'Yes mathlib4#903 655994e298904d7e5bbd1e18c95defd7b543eb94'
 algebra.order.zero_le_one: 'Yes mathlib4#893 07fee0ca54c320250c98bacf31ca5f288b2bcbe2'
-algebra.parity: 'No'
+algebra.parity: 'No mathlib4#1092 dcf2250875895376a142faeeac5eabff32c48655'
 algebra.pempty_instances: Yes mathlib4#615 c3019c79074b0619edb4b27553a91b2e82242395
 algebra.periodic: 'No'
 algebra.polynomial.big_operators: 'No'
