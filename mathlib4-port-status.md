@@ -2269,7 +2269,7 @@ order.circular: 'No: waiting on tauto; WIP @thorimur fc2ed6f838ce7c9b7c7171e58d7
 order.closure: 'No'
 order.compactly_generated: 'No'
 order.compare: Yes mathlib4#569 c4658a649d216f57e99621708b09dcb3dcccbd23
-order.complete_boolean_algebra: 'No'
+order.complete_boolean_algebra: 'No WIP @ADedecker'
 order.complete_lattice: 'Yes mathlib4#1053 aba57d4d3dae35460225919dcd82fe91355162f9'
 order.complete_lattice_intervals: 'No'
 order.concept: 'No'
