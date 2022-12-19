@@ -57,7 +57,7 @@ algebra.algebra.subalgebra.tower: 'No'
 algebra.algebra.tower: 'No'
 algebra.algebra.unitization: 'No'
 algebra.algebraic_card: 'No'
-algebra.associated: 'No'
+algebra.associated: No mathlib4#1098 dcf2250875895376a142faeeac5eabff32c48655
 algebra.big_operators.associated: 'No'
 algebra.big_operators.basic: 'No'
 algebra.big_operators.default: 'No'
@@ -175,7 +175,7 @@ algebra.divisibility.units: Yes mathlib4#848 e574b1a4e891376b0ef974b926da39e05da
 algebra.dual_number: 'No'
 algebra.euclidean_domain.basic: Yes mathlib4#919 655994e298904d7e5bbd1e18c95defd7b543eb94
 algebra.euclidean_domain.defs: Yes mathlib4#871 f1a2caaf51ef593799107fe9a8d5e411599f3996
-algebra.euclidean_domain.instances: 'No'
+algebra.euclidean_domain.instances: No mathlib4#959 cf9386b56953fb40904843af98b7a80757bbe7f9
 algebra.field.basic: Yes mathlib4#975 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 algebra.field.defs: Yes mathlib4#668 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 algebra.field.opposite: Yes mathlib4#1049 aba57d4d3dae35460225919dcd82fe91355162f9
@@ -332,7 +332,7 @@ algebra.order.algebra: 'No'
 algebra.order.archimedean: 'No'
 algebra.order.complete_field: 'No'
 algebra.order.euclidean_absolute_value: 'No'
-algebra.order.field.basic: 'No'
+algebra.order.field.basic: No mathlib4#1065 a59dad53320b73ef180174aae867addd707ef00e
 algebra.order.field.canonical.basic: Yes mathlib4#1018 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 algebra.order.field.canonical.defs: Yes mathlib4#985 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 algebra.order.field.defs: Yes mathlib4#905 655994e298904d7e5bbd1e18c95defd7b543eb94
@@ -399,7 +399,7 @@ algebra.order.to_interval_mod: 'No'
 algebra.order.upper_lower: 'No'
 algebra.order.with_zero: Yes mathlib4#903 655994e298904d7e5bbd1e18c95defd7b543eb94
 algebra.order.zero_le_one: Yes mathlib4#893 07fee0ca54c320250c98bacf31ca5f288b2bcbe2
-algebra.parity: 'No'
+algebra.parity: No mathlib4#1098 dcf2250875895376a142faeeac5eabff32c48655
 algebra.pempty_instances: Yes mathlib4#615 c3019c79074b0619edb4b27553a91b2e82242395
 algebra.periodic: 'No'
 algebra.polynomial.big_operators: 'No'
@@ -422,7 +422,8 @@ algebra.ring.comp_typeclasses: 'No'
 algebra.ring.default: No do not port default files
 algebra.ring.defs: Yes mathlib4#655 314d3a578607dbd2eb2481ab15fceeb62b36cbdb
 algebra.ring.divisibility: Yes mathlib4#864 f1a2caaf51ef593799107fe9a8d5e411599f3996
-algebra.ring.equiv: No WIP @ADedecker
+algebra.ring.equiv: No mathlib4#1077 a59dad53320b73ef180174aae867addd707ef00e WIP
+  @ADedecker
 algebra.ring.fin: 'No'
 algebra.ring.idempotents: Yes mathlib4#918 655994e298904d7e5bbd1e18c95defd7b543eb94
 algebra.ring.inj_surj: Yes mathlib4#734 a148d797a1094ab554ad4183a4ad6f130358ef64
@@ -879,7 +880,7 @@ category_theory.functor.currying: 'No'
 category_theory.functor.default: Yes mathlib4#822 afad8e438d03f9d89da2914aa06cb4964ba87a18
 category_theory.functor.epi_mono: 'No'
 category_theory.functor.flat: 'No'
-category_theory.functor.fully_faithful: 'No'
+category_theory.functor.fully_faithful: No mathlib4#846 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 category_theory.functor.functorial: Yes mathlib4#822 afad8e438d03f9d89da2914aa06cb4964ba87a18
 category_theory.functor.hom: 'No'
 category_theory.functor.inv_isos: 'No'
@@ -1207,7 +1208,7 @@ computability.tm_to_partrec: 'No'
 computability.turing_machine: 'No'
 control.applicative: Yes mathlib4#798 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 control.basic: Yes mathlib4#588 08aeb33b5b693fb1392a7568ae2c0b253516535e
-control.bifunctor: 'No'
+control.bifunctor: No mathlib4#809 62a5626868683c104774de8d85b9855234ac807c
 control.bitraversable.basic: 'No'
 control.bitraversable.instances: 'No'
 control.bitraversable.lemmas: 'No'
@@ -1376,7 +1377,8 @@ data.int.conditionally_complete_order: 'No'
 data.int.div: Yes mathlib4#1011 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 data.int.dvd.basic: Yes mathlib4#996 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 data.int.dvd.pow: Yes mathlib4#1087 b3f25363ae62cb169e72cd6b8b1ac97bacf21ca7
-data.int.gcd: No not really ready before Algebra.GroupPower.Lemmas lands
+data.int.gcd: No mathlib4#981 d4f69d96f3532729da8ebb763f4bc26fcf640f06 not really
+  ready before Algebra.GroupPower.Lemmas lands
 data.int.interval: 'No'
 data.int.least_greatest: Yes mathlib4#1003 3342d1b2178381196f818146ff79bc0e7ccd9e2d
 data.int.lemmas: 'No'
@@ -1484,7 +1486,7 @@ data.mv_polynomial.rename: 'No'
 data.mv_polynomial.supported: 'No'
 data.mv_polynomial.variables: 'No'
 data.nat.basic: Yes _ 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-data.nat.bits: 'No'
+data.nat.bits: No mathlib4#1095 d012cd09a9b256d870751284dd6a29882b0be105
 data.nat.bitwise: 'No'
 data.nat.cast.basic: Yes mathlib4#830 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 data.nat.cast.defs: Yes mathlib4#641 a148d797a1094ab554ad4183a4ad6f130358ef64
@@ -1494,7 +1496,8 @@ data.nat.cast.with_top: Yes mathlib4#1019 ee0c179cd3c8a45aa5bffbf1b41d8dbede4528
 data.nat.choose.basic: Yes mathlib4#1073 d012cd09a9b256d870751284dd6a29882b0be105
 data.nat.choose.bounds: 'No'
 data.nat.choose.cast: 'No'
-data.nat.choose.central: No depends on the decide! tactic
+data.nat.choose.central: No mathlib4#1091 706d88f2b8fdfeb0b22796433d7a6c1a010af9f2
+  depends on the decide! tactic
 data.nat.choose.default: 'No'
 data.nat.choose.dvd: 'No'
 data.nat.choose.factorization: 'No'
@@ -1516,7 +1519,7 @@ data.nat.gcd.basic: Yes mathlib4#965 cf9386b56953fb40904843af98b7a80757bbe7f9
 data.nat.gcd.big_operators: 'No'
 data.nat.interval: 'No'
 data.nat.lattice: 'No'
-data.nat.log: 'No'
+data.nat.log: No mathlib4#1089 11bb0c9152e5d14278fb0ac5e0be6d50e2c8fa05
 data.nat.modeq: 'No'
 data.nat.multiplicity: 'No'
 data.nat.nth: 'No'
@@ -1562,7 +1565,7 @@ data.pfunctor.univariate.basic: 'No'
 data.pfunctor.univariate.default: 'No'
 data.pi.algebra: Yes mathlib4#564 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 data.pi.interval: 'No'
-data.pi.lex: 'No'
+data.pi.lex: No mathlib4#1104 d4f69d96f3532729da8ebb763f4bc26fcf640f06
 data.pnat.basic: 'No'
 data.pnat.defs: Yes mathlib4#604 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.pnat.factors: 'No'
@@ -1686,7 +1689,7 @@ data.set.intervals.default: 'No'
 data.set.intervals.disjoint: 'No'
 data.set.intervals.group: Yes mathlib4#1038 aba57d4d3dae35460225919dcd82fe91355162f9
 data.set.intervals.infinite: 'No'
-data.set.intervals.instances: 'No'
+data.set.intervals.instances: No mathlib4#1068 d012cd09a9b256d870751284dd6a29882b0be105
 data.set.intervals.iso_Ioo: 'No'
 data.set.intervals.monoid: Yes mathlib4#1039 aba57d4d3dae35460225919dcd82fe91355162f9
 data.set.intervals.monotone: 'No'
@@ -1696,7 +1699,7 @@ data.set.intervals.order_iso: Yes mathlib4#1067 d012cd09a9b256d870751284dd6a2988
 data.set.intervals.pi: 'No'
 data.set.intervals.proj_Icc: Yes mathlib4#1051 aba57d4d3dae35460225919dcd82fe91355162f9
 data.set.intervals.surj_on: Yes mathlib4#1064 a59dad53320b73ef180174aae867addd707ef00e
-data.set.intervals.unordered_interval: 'No'
+data.set.intervals.unordered_interval: No mathlib4#1062 a59dad53320b73ef180174aae867addd707ef00e
 data.set.intervals.with_bot_top: Yes mathlib4#1072 d012cd09a9b256d870751284dd6a29882b0be105
 data.set.lattice: 'No'
 data.set.mul_antidiagonal: 'No'
@@ -1725,7 +1728,7 @@ data.sigma.order: Yes mathlib4#887 1fc36cc9c8264e6e81253f88be7fb2cb6c92d76a
 data.sign: 'No'
 data.stream.defs: Yes mathlib4#665 39af7d3bf61a98e928812dbc3e16f4ea8b795ca3
 data.stream.init: 'No'
-data.string.basic: 'No'
+data.string.basic: No mathlib4#1054 8a275d92e9f9f3069871cbdf0ddd54b88c17e144
 data.string.defs: 'No'
 data.subtype: Yes mathlib4#29 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.sum.basic: Yes mathlib4#497 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
@@ -1857,7 +1860,7 @@ group_theory.group_action.defs: Yes mathlib4#854 dad7ecf9a1feae63e6e49f07619b708
 group_theory.group_action.embedding: 'No'
 group_theory.group_action.fixing_subgroup: 'No'
 group_theory.group_action.group: 'No'
-group_theory.group_action.opposite: 'No'
+group_theory.group_action.opposite: No mathlib4#1001 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 group_theory.group_action.option: Yes mathlib4#884 f1a2caaf51ef593799107fe9a8d5e411599f3996
 group_theory.group_action.pi: 'No'
 group_theory.group_action.prod: Yes mathlib4#1056 aba57d4d3dae35460225919dcd82fe91355162f9
@@ -1875,7 +1878,7 @@ group_theory.nilpotent: 'No'
 group_theory.noncomm_pi_coprod: 'No'
 group_theory.order_of_element: 'No'
 group_theory.p_group: 'No'
-group_theory.perm.basic: 'No'
+group_theory.perm.basic: No mathlib4#1105 d4f69d96f3532729da8ebb763f4bc26fcf640f06
 group_theory.perm.cycle.basic: 'No'
 group_theory.perm.cycle.concrete: 'No'
 group_theory.perm.cycle.type: 'No'
@@ -2314,7 +2317,8 @@ order.circular: No waiting on tauto; WIP @thorimur
 order.closure: 'No'
 order.compactly_generated: 'No'
 order.compare: Yes mathlib4#569 c4658a649d216f57e99621708b09dcb3dcccbd23
-order.complete_boolean_algebra: No WIP @ADedecker
+order.complete_boolean_algebra: No mathlib4#1107 c5c7e2760814660967bc27f0de95d190a22297f3
+  WIP @ADedecker
 order.complete_lattice: Yes mathlib4#1053 aba57d4d3dae35460225919dcd82fe91355162f9
 order.complete_lattice_intervals: 'No'
 order.concept: 'No'
@@ -2355,7 +2359,7 @@ order.filter.small_sets: 'No'
 order.filter.ultrafilter: 'No'
 order.filter.zero_and_bounded_at_filter: 'No'
 order.fixed_points: 'No'
-order.galois_connection: 'No'
+order.galois_connection: No mathlib4#1099 c5c7e2760814660967bc27f0de95d190a22297f3
 order.game_add: Yes mathlib4#645 99e8971dc62f1f7ecf693d75e75fbbabd55849de
 order.grade: 'No'
 order.heyting.basic: Yes mathlib4#793 4e42a9d0a79d151ee359c270e498b1a00cc6fa4e
@@ -2385,7 +2389,7 @@ order.monotone.basic: Yes mathlib4#947 ac5a7cec422c3909db52e13dde2e729657d19b0e
 order.monotone.extension: 'No'
 order.monotone.monovary: 'No'
 order.monotone.odd: 'No'
-order.monotone.union: 'No'
+order.monotone.union: No mathlib4#1083 d012cd09a9b256d870751284dd6a29882b0be105
 order.omega_complete_partial_order: 'No'
 order.ord_continuous: 'No'
 order.order_iso_nat: 'No'
