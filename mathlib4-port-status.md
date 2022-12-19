@@ -2318,7 +2318,6 @@ order.closure: 'No'
 order.compactly_generated: 'No'
 order.compare: Yes mathlib4#569 c4658a649d216f57e99621708b09dcb3dcccbd23
 order.complete_boolean_algebra: No mathlib4#1107 c5c7e2760814660967bc27f0de95d190a22297f3
-  WIP @ADedecker
 order.complete_lattice: Yes mathlib4#1053 aba57d4d3dae35460225919dcd82fe91355162f9
 order.complete_lattice_intervals: 'No'
 order.concept: 'No'
