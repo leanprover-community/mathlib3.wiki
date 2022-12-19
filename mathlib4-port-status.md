@@ -1623,7 +1623,7 @@ data.qpf.multivariate.constructions.sigma: 'No'
 data.qpf.multivariate.default: 'No'
 data.qpf.univariate.basic: 'No'
 data.quot: Yes mathlib4#559 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
-data.rat.basic: 'No'
+data.rat.basic: No mathlib4#998 a59dad53320b73ef180174aae867addd707ef00e
 data.rat.big_operators: 'No'
 data.rat.cast: 'No'
 data.rat.default: 'No'
