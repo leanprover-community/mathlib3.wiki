@@ -379,7 +379,7 @@ algebra.order.nonneg.field: 'No'
 algebra.order.nonneg.ring: 'No'
 algebra.order.pi: 'No'
 algebra.order.pointwise: 'No'
-algebra.order.positive.field: 'No'
+algebra.order.positive.field: No mathlib4#1129 bbeb185db4ccee8ed07dc48449414ebfa39cb821
 algebra.order.positive.ring: Yes mathlib4#911 655994e298904d7e5bbd1e18c95defd7b543eb94
 algebra.order.rearrangement: 'No'
 algebra.order.ring.abs: Yes mathlib4#929 10b4e499f43088dd3bb7b5796184ad5216648ab1
@@ -1131,7 +1131,7 @@ category_theory.triangulated.pretriangulated: 'No'
 category_theory.triangulated.rotate: 'No'
 category_theory.triangulated.triangulated: 'No'
 category_theory.types: 'No'
-category_theory.whiskering: No mathlib4#1071 d012cd09a9b256d870751284dd6a29882b0be105
+category_theory.whiskering: Yes mathlib4#1071 d012cd09a9b256d870751284dd6a29882b0be105
 category_theory.with_terminal: 'No'
 category_theory.yoneda: 'No'
 combinatorics.additive.behrend: 'No'
@@ -1635,7 +1635,7 @@ data.rat.init: Yes mathlib4#695 f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
 data.rat.lemmas: 'No'
 data.rat.meta_defs: 'No'
 data.rat.nnrat: 'No'
-data.rat.order: 'No'
+data.rat.order: Yes mathlib4#733 a59dad53320b73ef180174aae867addd707ef00e
 data.rat.sqrt: 'No'
 data.rbmap.basic: No WIP @digama
 data.rbmap.default: No WIP @digama
