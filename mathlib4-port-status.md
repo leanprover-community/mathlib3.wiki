@@ -873,7 +873,7 @@ category_theory.essentially_small: 'No'
 category_theory.extensive: 'No'
 category_theory.filtered: 'No'
 category_theory.fin_category: 'No'
-category_theory.full_subcategory: 'No'
+category_theory.full_subcategory: No mathlib4#1126 550b58538991c8977703fdeb7c9d51a5aa27df11
 category_theory.functor.basic: Yes mathlib4#749 8350c34a64b9bc3fc64335df8006bffcadc7baa6
 category_theory.functor.category: Yes mathlib4#749 8350c34a64b9bc3fc64335df8006bffcadc7baa6
 category_theory.functor.const: 'No'
@@ -1271,7 +1271,7 @@ data.dlist.basic: Yes mathlib4#616 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 data.dlist.instances: 'No'
 data.enat.basic: 'No'
 data.enat.lattice: 'No'
-data.erased: No mathlib4#937 10b4e499f43088dd3bb7b5796184ad5216648ab1
+data.erased: Yes mathlib4#937 10b4e499f43088dd3bb7b5796184ad5216648ab1
 data.fin.basic: No mathlib4#1084
 data.fin.fin2: Yes mathlib4#478 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.fin.interval: 'No'
