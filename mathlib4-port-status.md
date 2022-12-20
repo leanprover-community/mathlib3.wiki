@@ -437,7 +437,7 @@ algebra.ring.semiconj: Yes mathlib4#751 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 algebra.ring.ulift: 'No'
 algebra.ring.units: Yes mathlib4#746 a148d797a1094ab554ad4183a4ad6f130358ef64
 algebra.ring_quot: 'No'
-algebra.smul_with_zero: 'No'
+algebra.smul_with_zero: No mathlib4#1130 550b58538991c8977703fdeb7c9d51a5aa27df11
 algebra.squarefree: 'No'
 algebra.star.basic: 'No'
 algebra.star.big_operators: 'No'
