@@ -1649,7 +1649,7 @@ data.rbtree.main: No WIP @digama
 data.rbtree.min_max: No WIP @digama
 data.real.basic: 'No'
 data.real.cardinality: 'No'
-data.real.cau_seq: 'No'
+data.real.cau_seq: No mathlib4#1124 550b58538991c8977703fdeb7c9d51a5aa27df11
 data.real.cau_seq_completion: 'No'
 data.real.conjugate_exponents: 'No'
 data.real.enat_ennreal: 'No'
@@ -1860,7 +1860,7 @@ group_theory.group_action.defs: Yes mathlib4#854 dad7ecf9a1feae63e6e49f07619b708
 group_theory.group_action.embedding: 'No'
 group_theory.group_action.fixing_subgroup: 'No'
 group_theory.group_action.group: 'No'
-group_theory.group_action.opposite: No mathlib4#1123 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
+group_theory.group_action.opposite: 'No'
 group_theory.group_action.option: Yes mathlib4#884 f1a2caaf51ef593799107fe9a8d5e411599f3996
 group_theory.group_action.pi: Yes mathlib4#1115 bbeb185db4ccee8ed07dc48449414ebfa39cb821
 group_theory.group_action.prod: Yes mathlib4#1056 aba57d4d3dae35460225919dcd82fe91355162f9
