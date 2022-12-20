@@ -357,7 +357,7 @@ algebra.order.hom.monoid: Yes mathlib4#944 3342d1b2178381196f818146ff79bc0e7ccd9
 algebra.order.hom.ring: 'No'
 algebra.order.interval: 'No'
 algebra.order.invertible: Yes mathlib4#1006 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
-algebra.order.lattice_group: 'No'
+algebra.order.lattice_group: No mathlib4#934 10b4e499f43088dd3bb7b5796184ad5216648ab1
 algebra.order.module: 'No'
 algebra.order.monoid.basic: Yes mathlib4#872 9b2660e1b25419042c8da10bf411aa3c67f14383
 algebra.order.monoid.cancel.basic: Yes mathlib4#883 f1a2caaf51ef593799107fe9a8d5e411599f3996
@@ -880,7 +880,7 @@ category_theory.functor.currying: 'No'
 category_theory.functor.default: Yes mathlib4#822 afad8e438d03f9d89da2914aa06cb4964ba87a18
 category_theory.functor.epi_mono: 'No'
 category_theory.functor.flat: 'No'
-category_theory.functor.fully_faithful: No mathlib4#846 70d50ecfd4900dd6d328da39ab7ebd516abe4025
+category_theory.functor.fully_faithful: No mathlib4#1071 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 category_theory.functor.functorial: Yes mathlib4#822 afad8e438d03f9d89da2914aa06cb4964ba87a18
 category_theory.functor.hom: 'No'
 category_theory.functor.inv_isos: 'No'
@@ -1130,7 +1130,7 @@ category_theory.triangulated.pretriangulated: 'No'
 category_theory.triangulated.rotate: 'No'
 category_theory.triangulated.triangulated: 'No'
 category_theory.types: 'No'
-category_theory.whiskering: 'No'
+category_theory.whiskering: No mathlib4#1071 d012cd09a9b256d870751284dd6a29882b0be105
 category_theory.with_terminal: 'No'
 category_theory.yoneda: 'No'
 combinatorics.additive.behrend: 'No'
@@ -1270,7 +1270,7 @@ data.dlist.basic: Yes mathlib4#616 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 data.dlist.instances: 'No'
 data.enat.basic: 'No'
 data.enat.lattice: 'No'
-data.erased: 'No'
+data.erased: No mathlib4#937 10b4e499f43088dd3bb7b5796184ad5216648ab1
 data.fin.basic: No mathlib4#1084
 data.fin.fin2: Yes mathlib4#478 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.fin.interval: 'No'
@@ -1717,7 +1717,7 @@ data.set.semiring: 'No'
 data.set.sigma: Yes mathlib4#982 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 data.set_like.basic: Yes mathlib4#993 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 data.set_like.fintype: 'No'
-data.setoid.basic: 'No'
+data.setoid.basic: No mathlib4#1117 bbeb185db4ccee8ed07dc48449414ebfa39cb821
 data.setoid.partition: 'No'
 data.sigma.basic: Yes mathlib4#479 a148d797a1094ab554ad4183a4ad6f130358ef64
 data.sigma.default: No do not port default files
@@ -1726,7 +1726,7 @@ data.sigma.lex: Yes mathlib4#646 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
 data.sigma.order: Yes mathlib4#887 1fc36cc9c8264e6e81253f88be7fb2cb6c92d76a
 data.sign: 'No'
 data.stream.defs: Yes mathlib4#665 39af7d3bf61a98e928812dbc3e16f4ea8b795ca3
-data.stream.init: 'No'
+data.stream.init: No mathlib4#849 e574b1a4e891376b0ef974b926da39e05da12a06
 data.string.basic: No mathlib4#1054 8a275d92e9f9f3069871cbdf0ddd54b88c17e144
 data.string.defs: 'No'
 data.subtype: Yes mathlib4#29 c4658a649d216f57e99621708b09dcb3dcccbd23
@@ -1738,7 +1738,7 @@ data.sym.card: 'No'
 data.sym.sym2: 'No'
 data.tree: 'No'
 data.two_pointing: Yes mathlib4#984 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
-data.typevec: 'No'
+data.typevec: No mathlib4#891 39af7d3bf61a98e928812dbc3e16f4ea8b795ca3
 data.ulift: Yes mathlib4#703 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
 data.vector.basic: 'No'
 data.vector.mem: 'No'
@@ -2365,7 +2365,7 @@ order.heyting.boundary: Yes mathlib4#844 70d50ecfd4900dd6d328da39ab7ebd516abe402
 order.heyting.hom: 'No'
 order.heyting.regular: 'No'
 order.hom.basic: Yes mathlib4#804 62a5626868683c104774de8d85b9855234ac807c
-order.hom.bounded: 'No'
+order.hom.bounded: No mathlib4#888 f1a2caaf51ef593799107fe9a8d5e411599f3996
 order.hom.complete_lattice: 'No'
 order.hom.lattice: 'No'
 order.hom.order: 'No'
@@ -2387,7 +2387,7 @@ order.monotone.basic: Yes mathlib4#947 ac5a7cec422c3909db52e13dde2e729657d19b0e
 order.monotone.extension: 'No'
 order.monotone.monovary: 'No'
 order.monotone.odd: 'No'
-order.monotone.union: No mathlib4#1083 d012cd09a9b256d870751284dd6a29882b0be105
+order.monotone.union: Yes mathlib4#1083 d012cd09a9b256d870751284dd6a29882b0be105
 order.omega_complete_partial_order: 'No'
 order.ord_continuous: 'No'
 order.order_iso_nat: 'No'
