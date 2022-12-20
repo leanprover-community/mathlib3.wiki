@@ -57,7 +57,7 @@ algebra.algebra.subalgebra.tower: 'No'
 algebra.algebra.tower: 'No'
 algebra.algebra.unitization: 'No'
 algebra.algebraic_card: 'No'
-algebra.associated: No mathlib4#1098 dcf2250875895376a142faeeac5eabff32c48655
+algebra.associated: Yes mathlib4#1098 dcf2250875895376a142faeeac5eabff32c48655
 algebra.big_operators.associated: 'No'
 algebra.big_operators.basic: 'No'
 algebra.big_operators.default: 'No'
@@ -1698,7 +1698,7 @@ data.set.intervals.order_iso: Yes mathlib4#1067 d012cd09a9b256d870751284dd6a2988
 data.set.intervals.pi: 'No'
 data.set.intervals.proj_Icc: Yes mathlib4#1051 aba57d4d3dae35460225919dcd82fe91355162f9
 data.set.intervals.surj_on: Yes mathlib4#1064 a59dad53320b73ef180174aae867addd707ef00e
-data.set.intervals.unordered_interval: No mathlib4#1062 a59dad53320b73ef180174aae867addd707ef00e
+data.set.intervals.unordered_interval: Yes mathlib4#1062 a59dad53320b73ef180174aae867addd707ef00e
 data.set.intervals.with_bot_top: Yes mathlib4#1072 d012cd09a9b256d870751284dd6a29882b0be105
 data.set.lattice: 'No'
 data.set.mul_antidiagonal: 'No'
