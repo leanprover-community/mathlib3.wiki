@@ -880,7 +880,7 @@ category_theory.functor.currying: 'No'
 category_theory.functor.default: Yes mathlib4#822 afad8e438d03f9d89da2914aa06cb4964ba87a18
 category_theory.functor.epi_mono: 'No'
 category_theory.functor.flat: 'No'
-category_theory.functor.fully_faithful: No mathlib4#1071 70d50ecfd4900dd6d328da39ab7ebd516abe4025
+category_theory.functor.fully_faithful: Yes mathlib4#846 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 category_theory.functor.functorial: Yes mathlib4#822 afad8e438d03f9d89da2914aa06cb4964ba87a18
 category_theory.functor.hom: 'No'
 category_theory.functor.inv_isos: 'No'
