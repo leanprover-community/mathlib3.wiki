@@ -1565,7 +1565,7 @@ data.pfunctor.univariate.basic: 'No'
 data.pfunctor.univariate.default: 'No'
 data.pi.algebra: Yes mathlib4#564 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 data.pi.interval: 'No'
-data.pi.lex: No mathlib4#1104 d4f69d96f3532729da8ebb763f4bc26fcf640f06
+data.pi.lex: Yes mathlib4#1104 d4f69d96f3532729da8ebb763f4bc26fcf640f06
 data.pnat.basic: 'No'
 data.pnat.defs: Yes mathlib4#604 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.pnat.factors: 'No'
@@ -1762,7 +1762,7 @@ dynamics.ergodic.add_circle: 'No'
 dynamics.ergodic.conservative: 'No'
 dynamics.ergodic.ergodic: 'No'
 dynamics.ergodic.measure_preserving: 'No'
-dynamics.fixed_points.basic: 'No'
+dynamics.fixed_points.basic: Yes mathlib4#1120 550b58538991c8977703fdeb7c9d51a5aa27df11
 dynamics.fixed_points.topology: 'No'
 dynamics.flow: 'No'
 dynamics.minimal: 'No'
@@ -1860,7 +1860,7 @@ group_theory.group_action.defs: Yes mathlib4#854 dad7ecf9a1feae63e6e49f07619b708
 group_theory.group_action.embedding: 'No'
 group_theory.group_action.fixing_subgroup: 'No'
 group_theory.group_action.group: 'No'
-group_theory.group_action.opposite: No mathlib4#1001 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
+group_theory.group_action.opposite: 'No'
 group_theory.group_action.option: Yes mathlib4#884 f1a2caaf51ef593799107fe9a8d5e411599f3996
 group_theory.group_action.pi: Yes mathlib4#1115 bbeb185db4ccee8ed07dc48449414ebfa39cb821
 group_theory.group_action.prod: Yes mathlib4#1056 aba57d4d3dae35460225919dcd82fe91355162f9
