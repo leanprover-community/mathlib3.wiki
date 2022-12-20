@@ -2289,7 +2289,7 @@ order.antichain: 'No'
 order.antisymmetrization: Yes mathlib4#876 f1a2caaf51ef593799107fe9a8d5e411599f3996
 order.atoms: 'No'
 order.atoms.finite: 'No'
-order.basic: Yes mathlib4#348 70d50ecfd4900dd6d328da39ab7ebd516abe4025
+order.basic: Yes mathlib4#348 d4f69d96f3532729da8ebb763f4bc26fcf640f06
 order.boolean_algebra: Yes mathlib4#794 39af7d3bf61a98e928812dbc3e16f4ea8b795ca3
 order.bounded: Yes mathlib4#1042 aba57d4d3dae35460225919dcd82fe91355162f9
 order.bounded_order: Yes mathlib4#697 70d50ecfd4900dd6d328da39ab7ebd516abe4025
