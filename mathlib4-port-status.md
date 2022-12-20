@@ -214,7 +214,7 @@ algebra.group.with_one.basic: Yes mathlib4#922 4dc134b97a3de65ef2ed881f3513d5626
 algebra.group.with_one.defs: Yes mathlib4#841 e574b1a4e891376b0ef974b926da39e05da12a06
 algebra.group.with_one.units: Yes mathlib4#955 4e87c8477c6c38b753f050bc9664b94ee859896c
 algebra.group_power.basic: Yes mathlib4#457 9b2660e1b25419042c8da10bf411aa3c67f14383
-algebra.group_power.default: 'No'
+algebra.group_power.default: No do not port default files
 algebra.group_power.identities: Yes mathlib4#531 c4658a649d216f57e99621708b09dcb3dcccbd23
 algebra.group_power.lemmas: Yes mathlib4#507 aba57d4d3dae35460225919dcd82fe91355162f9
 algebra.group_power.order: Yes mathlib4#1043 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
@@ -1271,7 +1271,7 @@ data.dlist.instances: 'No'
 data.enat.basic: 'No'
 data.enat.lattice: 'No'
 data.erased: 'No'
-data.fin.basic: 'No'
+data.fin.basic: No mathlib4#1084
 data.fin.fin2: Yes mathlib4#478 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.fin.interval: 'No'
 data.fin.succ_pred: 'No'
@@ -1377,8 +1377,7 @@ data.int.conditionally_complete_order: 'No'
 data.int.div: Yes mathlib4#1011 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 data.int.dvd.basic: Yes mathlib4#996 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 data.int.dvd.pow: Yes mathlib4#1087 b3f25363ae62cb169e72cd6b8b1ac97bacf21ca7
-data.int.gcd: No mathlib4#981 d4f69d96f3532729da8ebb763f4bc26fcf640f06 not really
-  ready before Algebra.GroupPower.Lemmas lands
+data.int.gcd: No mathlib4#981 d4f69d96f3532729da8ebb763f4bc26fcf640f06
 data.int.interval: 'No'
 data.int.least_greatest: Yes mathlib4#1003 3342d1b2178381196f818146ff79bc0e7ccd9e2d
 data.int.lemmas: 'No'
@@ -1623,11 +1622,11 @@ data.qpf.multivariate.constructions.sigma: 'No'
 data.qpf.multivariate.default: 'No'
 data.qpf.univariate.basic: 'No'
 data.quot: Yes mathlib4#559 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
-data.rat.basic: No mathlib4#1116 a59dad53320b73ef180174aae867addd707ef00e
+data.rat.basic: No mathlib4#1116 a59dad53320b73ef180174aae867addd707ef00e mathlib4#998
 data.rat.big_operators: 'No'
 data.rat.cast: 'No'
 data.rat.default: 'No'
-data.rat.defs: 'No'
+data.rat.defs: No mathlib4#998
 data.rat.denumerable: 'No'
 data.rat.encodable: 'No'
 data.rat.floor: 'No'
@@ -2071,7 +2070,7 @@ logic.equiv.fin: 'No'
 logic.equiv.fintype: 'No'
 logic.equiv.functor: 'No'
 logic.equiv.list: 'No'
-logic.equiv.local_equiv: 'No'
+logic.equiv.local_equiv: No mathlib4#1052
 logic.equiv.nat: 'No'
 logic.equiv.option: Yes mathlib4#674 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 logic.equiv.set: Yes mathlib4#1044 aba57d4d3dae35460225919dcd82fe91355162f9
@@ -2327,7 +2326,7 @@ order.conditionally_complete_lattice.group: 'No'
 order.copy: 'No'
 order.countable_dense_linear_order: 'No'
 order.cover: 'No'
-order.default: 'No'
+order.default: No do not port default files
 order.directed: Yes mathlib4#963 cf9386b56953fb40904843af98b7a80757bbe7f9
 order.disjoint: Yes mathlib4#773 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 order.disjointed: 'No'
