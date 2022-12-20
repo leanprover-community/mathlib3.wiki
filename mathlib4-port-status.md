@@ -1259,7 +1259,7 @@ data.complex.is_R_or_C: 'No'
 data.complex.module: 'No'
 data.countable.basic: 'No'
 data.countable.defs: Yes mathlib4#736 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-data.countable.small: 'No'
+data.countable.small: No mathlib4#1128 bbeb185db4ccee8ed07dc48449414ebfa39cb821
 data.dfinsupp.basic: 'No'
 data.dfinsupp.interval: 'No'
 data.dfinsupp.lex: 'No'
