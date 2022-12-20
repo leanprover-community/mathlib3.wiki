@@ -1623,7 +1623,7 @@ data.qpf.multivariate.constructions.sigma: 'No'
 data.qpf.multivariate.default: 'No'
 data.qpf.univariate.basic: 'No'
 data.quot: Yes mathlib4#559 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
-data.rat.basic: No mathlib4#998 a59dad53320b73ef180174aae867addd707ef00e
+data.rat.basic: No mathlib4#1116 a59dad53320b73ef180174aae867addd707ef00e
 data.rat.big_operators: 'No'
 data.rat.cast: 'No'
 data.rat.default: 'No'
@@ -1862,7 +1862,7 @@ group_theory.group_action.fixing_subgroup: 'No'
 group_theory.group_action.group: 'No'
 group_theory.group_action.opposite: No mathlib4#1001 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 group_theory.group_action.option: Yes mathlib4#884 f1a2caaf51ef593799107fe9a8d5e411599f3996
-group_theory.group_action.pi: 'No'
+group_theory.group_action.pi: No mathlib4#1115 bbeb185db4ccee8ed07dc48449414ebfa39cb821
 group_theory.group_action.prod: Yes mathlib4#1056 aba57d4d3dae35460225919dcd82fe91355162f9
 group_theory.group_action.quotient: 'No'
 group_theory.group_action.sigma: Yes mathlib4#885 f1a2caaf51ef593799107fe9a8d5e411599f3996
@@ -2358,7 +2358,7 @@ order.filter.small_sets: 'No'
 order.filter.ultrafilter: 'No'
 order.filter.zero_and_bounded_at_filter: 'No'
 order.fixed_points: 'No'
-order.galois_connection: No mathlib4#1099 c5c7e2760814660967bc27f0de95d190a22297f3
+order.galois_connection: Yes mathlib4#1099 c5c7e2760814660967bc27f0de95d190a22297f3
 order.game_add: Yes mathlib4#645 99e8971dc62f1f7ecf693d75e75fbbabd55849de
 order.grade: 'No'
 order.heyting.basic: Yes mathlib4#793 4e42a9d0a79d151ee359c270e498b1a00cc6fa4e
