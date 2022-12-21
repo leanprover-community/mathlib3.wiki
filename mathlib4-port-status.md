@@ -1494,7 +1494,7 @@ data.nat.cast.field: 'No'
 data.nat.cast.prod: Yes mathlib4#1010 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 data.nat.cast.with_top: Yes mathlib4#1019 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 data.nat.choose.basic: Yes mathlib4#1073 d012cd09a9b256d870751284dd6a29882b0be105
-data.nat.choose.bounds: No mathlib4#1139 550b58538991c8977703fdeb7c9d51a5aa27df11
+data.nat.choose.bounds: Yes mathlib4#1139 550b58538991c8977703fdeb7c9d51a5aa27df11
 data.nat.choose.cast: 'No'
 data.nat.choose.central: No mathlib4#1091 706d88f2b8fdfeb0b22796433d7a6c1a010af9f2
   depends on the decide! tactic
@@ -2370,7 +2370,7 @@ order.hom.basic: Yes mathlib4#804 62a5626868683c104774de8d85b9855234ac807c
 order.hom.bounded: No mathlib4#888 f1a2caaf51ef593799107fe9a8d5e411599f3996
 order.hom.complete_lattice: 'No'
 order.hom.lattice: 'No'
-order.hom.order: 'No'
+order.hom.order: No mathlib4#1152 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 order.hom.set: Yes mathlib4#1059 198161d833f2c01498c39c266b0b3dbe2c7a8c07
 order.ideal: 'No'
 order.initial_seg: Yes mathlib4#1012 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
