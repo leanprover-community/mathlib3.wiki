@@ -1860,7 +1860,7 @@ group_theory.group_action.default: 'No'
 group_theory.group_action.defs: Yes mathlib4#854 dad7ecf9a1feae63e6e49f07619b7087403fb8d4
 group_theory.group_action.embedding: 'No'
 group_theory.group_action.fixing_subgroup: 'No'
-group_theory.group_action.group: 'No'
+group_theory.group_action.group: No mathlib4#1146 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 group_theory.group_action.opposite: Yes mathlib4#1001 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 group_theory.group_action.option: Yes mathlib4#884 f1a2caaf51ef593799107fe9a8d5e411599f3996
 group_theory.group_action.pi: Yes mathlib4#1115 bbeb185db4ccee8ed07dc48449414ebfa39cb821
