@@ -1665,7 +1665,7 @@ data.real.pi.wallis: 'No'
 data.real.pointwise: 'No'
 data.real.sign: 'No'
 data.real.sqrt: 'No'
-data.rel: 'No'
+data.rel: No mathlib4#1134 706d88f2b8fdfeb0b22796433d7a6c1a010af9f2
 data.semiquot: 'No'
 data.seq.computation: 'No'
 data.seq.parallel: 'No'
