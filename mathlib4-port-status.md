@@ -1632,7 +1632,7 @@ data.rat.denumerable: 'No'
 data.rat.encodable: 'No'
 data.rat.floor: 'No'
 data.rat.init: Yes mathlib4#695 f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
-data.rat.lemmas: 'No'
+data.rat.lemmas: No mathlib4#1138 550b58538991c8977703fdeb7c9d51a5aa27df11
 data.rat.meta_defs: 'No'
 data.rat.nnrat: 'No'
 data.rat.order: Yes mathlib4#733 a59dad53320b73ef180174aae867addd707ef00e
