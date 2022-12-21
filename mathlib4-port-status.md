@@ -379,7 +379,7 @@ algebra.order.nonneg.field: 'No'
 algebra.order.nonneg.ring: 'No'
 algebra.order.pi: 'No'
 algebra.order.pointwise: 'No'
-algebra.order.positive.field: No mathlib4#1129 bbeb185db4ccee8ed07dc48449414ebfa39cb821
+algebra.order.positive.field: Yes mathlib4#1129 bbeb185db4ccee8ed07dc48449414ebfa39cb821
 algebra.order.positive.ring: Yes mathlib4#911 655994e298904d7e5bbd1e18c95defd7b543eb94
 algebra.order.rearrangement: 'No'
 algebra.order.ring.abs: Yes mathlib4#929 10b4e499f43088dd3bb7b5796184ad5216648ab1
@@ -437,7 +437,7 @@ algebra.ring.semiconj: Yes mathlib4#751 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 algebra.ring.ulift: 'No'
 algebra.ring.units: Yes mathlib4#746 a148d797a1094ab554ad4183a4ad6f130358ef64
 algebra.ring_quot: 'No'
-algebra.smul_with_zero: No mathlib4#1130 550b58538991c8977703fdeb7c9d51a5aa27df11
+algebra.smul_with_zero: Yes mathlib4#1130 550b58538991c8977703fdeb7c9d51a5aa27df11
 algebra.squarefree: 'No'
 algebra.star.basic: 'No'
 algebra.star.big_operators: 'No'
@@ -1535,8 +1535,8 @@ data.nat.prime_fin: 'No'
 data.nat.prime_norm_num: 'No'
 data.nat.psub: Yes mathlib4#806 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 data.nat.set: Yes mathlib4#961 cf9386b56953fb40904843af98b7a80757bbe7f9
-data.nat.size: No mathlib4#1140 550b58538991c8977703fdeb7c9d51a5aa27df11
-data.nat.sqrt: 'No'
+data.nat.size: No mathlib4#1142 550b58538991c8977703fdeb7c9d51a5aa27df11
+data.nat.sqrt: No mathlib4#1142 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 data.nat.sqrt_norm_num: 'No'
 data.nat.squarefree: 'No'
 data.nat.succ_pred: 'No'
