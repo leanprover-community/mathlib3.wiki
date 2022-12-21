@@ -1084,7 +1084,7 @@ category_theory.products.default: 'No'
 category_theory.punit: 'No'
 category_theory.quotient: 'No'
 category_theory.shift: 'No'
-category_theory.sigma.basic: 'No'
+category_theory.sigma.basic: No mathlib4#1147 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 category_theory.simple: 'No'
 category_theory.single_obj: 'No'
 category_theory.sites.adjunction: 'No'
@@ -1259,7 +1259,7 @@ data.complex.is_R_or_C: 'No'
 data.complex.module: 'No'
 data.countable.basic: 'No'
 data.countable.defs: Yes mathlib4#736 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-data.countable.small: No mathlib4#1128 bbeb185db4ccee8ed07dc48449414ebfa39cb821
+data.countable.small: Yes mathlib4#1128 bbeb185db4ccee8ed07dc48449414ebfa39cb821
 data.dfinsupp.basic: 'No'
 data.dfinsupp.interval: 'No'
 data.dfinsupp.lex: 'No'
