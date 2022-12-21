@@ -1566,7 +1566,7 @@ data.pfunctor.univariate.default: 'No'
 data.pi.algebra: Yes mathlib4#564 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 data.pi.interval: 'No'
 data.pi.lex: Yes mathlib4#1104 d4f69d96f3532729da8ebb763f4bc26fcf640f06
-data.pnat.basic: 'No'
+data.pnat.basic: No mathlib4#1144 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 data.pnat.defs: Yes mathlib4#604 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.pnat.factors: 'No'
 data.pnat.find: 'No'
