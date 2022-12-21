@@ -1494,7 +1494,7 @@ data.nat.cast.field: 'No'
 data.nat.cast.prod: Yes mathlib4#1010 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 data.nat.cast.with_top: Yes mathlib4#1019 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 data.nat.choose.basic: Yes mathlib4#1073 d012cd09a9b256d870751284dd6a29882b0be105
-data.nat.choose.bounds: 'No'
+data.nat.choose.bounds: No mathlib4#1139 550b58538991c8977703fdeb7c9d51a5aa27df11
 data.nat.choose.cast: 'No'
 data.nat.choose.central: No mathlib4#1091 706d88f2b8fdfeb0b22796433d7a6c1a010af9f2
   depends on the decide! tactic
