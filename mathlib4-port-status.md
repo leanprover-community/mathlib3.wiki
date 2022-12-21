@@ -1507,7 +1507,7 @@ data.nat.choose.vandermonde: 'No'
 data.nat.count: 'No'
 data.nat.digits: 'No'
 data.nat.dist: Yes mathlib4#1023 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
-data.nat.even_odd_rec: 'No'
+data.nat.even_odd_rec: No mathlib4#1148 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 data.nat.factorial.basic: Yes mathlib4#1066 d012cd09a9b256d870751284dd6a29882b0be105
 data.nat.factorial.big_operators: 'No'
 data.nat.factorial.cast: 'No'
