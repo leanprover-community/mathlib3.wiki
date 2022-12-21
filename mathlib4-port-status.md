@@ -1530,13 +1530,13 @@ data.nat.parity: 'No'
 data.nat.part_enat: 'No'
 data.nat.periodic: 'No'
 data.nat.pow: Yes mathlib4#1050 aba57d4d3dae35460225919dcd82fe91355162f9
-data.nat.prime: 'No'
+data.nat.prime: No mathlib4#1156 0743cc5d9d86bcd1bba10f480e948a257d65056f
 data.nat.prime_fin: 'No'
 data.nat.prime_norm_num: 'No'
 data.nat.psub: Yes mathlib4#806 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 data.nat.set: Yes mathlib4#961 cf9386b56953fb40904843af98b7a80757bbe7f9
 data.nat.size: Yes mathlib4#1140 550b58538991c8977703fdeb7c9d51a5aa27df11
-data.nat.sqrt: No mathlib4#1142 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
+data.nat.sqrt: No mathlib4#1156 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 data.nat.sqrt_norm_num: 'No'
 data.nat.squarefree: 'No'
 data.nat.succ_pred: 'No'
