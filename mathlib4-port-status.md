@@ -1762,7 +1762,7 @@ dynamics.ergodic.add_circle: 'No'
 dynamics.ergodic.conservative: 'No'
 dynamics.ergodic.ergodic: 'No'
 dynamics.ergodic.measure_preserving: 'No'
-dynamics.fixed_points.basic: Yes mathlib4#1120 550b58538991c8977703fdeb7c9d51a5aa27df11
+dynamics.fixed_points.basic: Yes mathlib4#1131 550b58538991c8977703fdeb7c9d51a5aa27df11
 dynamics.fixed_points.topology: 'No'
 dynamics.flow: 'No'
 dynamics.minimal: 'No'
