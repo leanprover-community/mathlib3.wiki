@@ -185,7 +185,7 @@ algebra.free_algebra: 'No'
 algebra.free_monoid.basic: 'No'
 algebra.free_monoid.count: 'No'
 algebra.free_non_unital_non_assoc_algebra: 'No'
-algebra.gcd_monoid.basic: 'No'
+algebra.gcd_monoid.basic: No mathlib4#1135 550b58538991c8977703fdeb7c9d51a5aa27df11
 algebra.gcd_monoid.div: 'No'
 algebra.gcd_monoid.finset: 'No'
 algebra.gcd_monoid.integrally_closed: 'No'
