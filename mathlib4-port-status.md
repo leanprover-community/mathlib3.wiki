@@ -1227,7 +1227,7 @@ control.random: 'No'
 control.traversable.basic: Yes mathlib4#788 1fc36cc9c8264e6e81253f88be7fb2cb6c92d76a
 control.traversable.default: 'No'
 control.traversable.derive: 'No'
-control.traversable.equiv: No mathlib4#1136 706d88f2b8fdfeb0b22796433d7a6c1a010af9f2
+control.traversable.equiv: Yes mathlib4#1136 706d88f2b8fdfeb0b22796433d7a6c1a010af9f2
 control.traversable.instances: 'No'
 control.traversable.lemmas: Yes mathlib4#948 3342d1b2178381196f818146ff79bc0e7ccd9e2d
 control.ulift: Yes mathlib4#638 99e8971dc62f1f7ecf693d75e75fbbabd55849de
