@@ -1530,7 +1530,7 @@ data.nat.parity: 'No'
 data.nat.part_enat: 'No'
 data.nat.periodic: 'No'
 data.nat.pow: Yes mathlib4#1050 aba57d4d3dae35460225919dcd82fe91355162f9
-data.nat.prime: No mathlib4#1156 0743cc5d9d86bcd1bba10f480e948a257d65056f
+data.nat.prime: Yes mathlib4#1156 0743cc5d9d86bcd1bba10f480e948a257d65056f
 data.nat.prime_fin: 'No'
 data.nat.prime_norm_num: 'No'
 data.nat.psub: Yes mathlib4#806 70d50ecfd4900dd6d328da39ab7ebd516abe4025
