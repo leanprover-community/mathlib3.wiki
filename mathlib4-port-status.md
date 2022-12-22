@@ -1720,7 +1720,7 @@ data.set.semiring: 'No'
 data.set.sigma: Yes mathlib4#982 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 data.set_like.basic: Yes mathlib4#993 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 data.set_like.fintype: 'No'
-data.setoid.basic: No mathlib4#1117 bbeb185db4ccee8ed07dc48449414ebfa39cb821
+data.setoid.basic: Yes mathlib4#1117 bbeb185db4ccee8ed07dc48449414ebfa39cb821
 data.setoid.partition: 'No'
 data.sigma.basic: Yes mathlib4#479 a148d797a1094ab554ad4183a4ad6f130358ef64
 data.sigma.default: No do not port default files
