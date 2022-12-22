@@ -1491,7 +1491,7 @@ data.nat.bits: Yes mathlib4#1095 d012cd09a9b256d870751284dd6a29882b0be105
 data.nat.bitwise: 'No'
 data.nat.cast.basic: Yes mathlib4#830 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 data.nat.cast.defs: Yes mathlib4#641 a148d797a1094ab554ad4183a4ad6f130358ef64
-data.nat.cast.field: 'No'
+data.nat.cast.field: No mathlib4#1161 9116dd6709f303dcf781632e15fdef382b0fc579
 data.nat.cast.prod: Yes mathlib4#1010 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 data.nat.cast.with_top: Yes mathlib4#1019 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 data.nat.choose.basic: Yes mathlib4#1073 d012cd09a9b256d870751284dd6a29882b0be105
@@ -1891,7 +1891,7 @@ group_theory.perm.option: 'No'
 group_theory.perm.sign: 'No'
 group_theory.perm.subgroup: 'No'
 group_theory.perm.support: 'No'
-group_theory.perm.via_embedding: 'No'
+group_theory.perm.via_embedding: No mathlib4#1163 9116dd6709f303dcf781632e15fdef382b0fc579
 group_theory.presented_group: 'No'
 group_theory.quotient_group: 'No'
 group_theory.schreier: 'No'
@@ -2390,7 +2390,7 @@ order.modular_lattice: 'No'
 order.monotone.basic: Yes mathlib4#947 ac5a7cec422c3909db52e13dde2e729657d19b0e
 order.monotone.extension: 'No'
 order.monotone.monovary: 'No'
-order.monotone.odd: 'No'
+order.monotone.odd: No mathlib4#1162 9116dd6709f303dcf781632e15fdef382b0fc579
 order.monotone.union: Yes mathlib4#1083 d012cd09a9b256d870751284dd6a29882b0be105
 order.omega_complete_partial_order: 'No'
 order.ord_continuous: 'No'
