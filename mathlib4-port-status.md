@@ -297,7 +297,7 @@ algebra.lie.universal_enveloping: 'No'
 algebra.lie.weights: 'No'
 algebra.linear_recurrence: 'No'
 algebra.module.algebra: 'No'
-algebra.module.basic: 'No'
+algebra.module.basic: No mathlib4#1169 9116dd6709f303dcf781632e15fdef382b0fc579
 algebra.module.big_operators: 'No'
 algebra.module.bimodule: 'No'
 algebra.module.dedekind_domain: 'No'
@@ -1701,7 +1701,7 @@ data.set.intervals.proj_Icc: Yes mathlib4#1051 aba57d4d3dae35460225919dcd82fe913
 data.set.intervals.surj_on: Yes mathlib4#1064 a59dad53320b73ef180174aae867addd707ef00e
 data.set.intervals.unordered_interval: Yes mathlib4#1062 a59dad53320b73ef180174aae867addd707ef00e
 data.set.intervals.with_bot_top: Yes mathlib4#1072 d012cd09a9b256d870751284dd6a29882b0be105
-data.set.lattice: No mathlib4#1121 550b58538991c8977703fdeb7c9d51a5aa27df11
+data.set.lattice: Yes mathlib4#1121 550b58538991c8977703fdeb7c9d51a5aa27df11
 data.set.mul_antidiagonal: 'No'
 data.set.n_ary: Yes mathlib4#969 cf9386b56953fb40904843af98b7a80757bbe7f9
 data.set.opposite: Yes mathlib4#983 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
@@ -2391,7 +2391,7 @@ order.monotone.extension: 'No'
 order.monotone.monovary: 'No'
 order.monotone.odd: Yes mathlib4#1162 9116dd6709f303dcf781632e15fdef382b0fc579
 order.monotone.union: Yes mathlib4#1083 d012cd09a9b256d870751284dd6a29882b0be105
-order.omega_complete_partial_order: 'No'
+order.omega_complete_partial_order: No mathlib4#1168 9116dd6709f303dcf781632e15fdef382b0fc579
 order.ord_continuous: 'No'
 order.order_iso_nat: 'No'
 order.partial_sups: 'No'
