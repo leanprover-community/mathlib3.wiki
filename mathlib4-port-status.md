@@ -2359,7 +2359,7 @@ order.filter.prod: 'No'
 order.filter.small_sets: 'No'
 order.filter.ultrafilter: 'No'
 order.filter.zero_and_bounded_at_filter: 'No'
-order.fixed_points: 'No'
+order.fixed_points: No mathlib4#1174 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 order.galois_connection: Yes mathlib4#1099 c5c7e2760814660967bc27f0de95d190a22297f3
 order.game_add: Yes mathlib4#645 99e8971dc62f1f7ecf693d75e75fbbabd55849de
 order.grade: 'No'
