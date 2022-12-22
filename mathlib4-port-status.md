@@ -1367,7 +1367,7 @@ data.holor: 'No'
 data.int.absolute_value: 'No'
 data.int.associated: 'No'
 data.int.basic: Yes mathlib4#23 a148d797a1094ab554ad4183a4ad6f130358ef64
-data.int.bitwise: 'No'
+data.int.bitwise: No mathlib4#1159 0743cc5d9d86bcd1bba10f480e948a257d65056f
 data.int.cast.basic: Yes mathlib4#641 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 data.int.cast.defs: Yes mathlib4#507 99e8971dc62f1f7ecf693d75e75fbbabd55849de
 data.int.cast.field: Yes mathlib4#1016 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
