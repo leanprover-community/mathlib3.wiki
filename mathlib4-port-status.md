@@ -1525,7 +1525,7 @@ data.nat.multiplicity: 'No'
 data.nat.nth: 'No'
 data.nat.order.basic: Yes mathlib4#907 655994e298904d7e5bbd1e18c95defd7b543eb94
 data.nat.order.lemmas: Yes mathlib4#927 10b4e499f43088dd3bb7b5796184ad5216648ab1
-data.nat.pairing: 'No'
+data.nat.pairing: No mathlib4#1172 207cfac9fcd06138865b5d04f7091e46d9320432
 data.nat.parity: 'No'
 data.nat.part_enat: 'No'
 data.nat.periodic: 'No'
