@@ -1223,7 +1223,7 @@ control.functor.multivariate: 'No'
 control.lawful_fix: 'No'
 control.monad.basic: Yes mathlib4#752 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 control.monad.cont: 'No'
-control.monad.writer: 'No'
+control.monad.writer: No needs control_laws_tac?
 control.random: 'No'
 control.traversable.basic: Yes mathlib4#788 1fc36cc9c8264e6e81253f88be7fb2cb6c92d76a
 control.traversable.default: 'No'
@@ -1491,7 +1491,7 @@ data.nat.bits: Yes mathlib4#1095 d012cd09a9b256d870751284dd6a29882b0be105
 data.nat.bitwise: 'No'
 data.nat.cast.basic: Yes mathlib4#830 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 data.nat.cast.defs: Yes mathlib4#641 a148d797a1094ab554ad4183a4ad6f130358ef64
-data.nat.cast.field: No mathlib4#1161 9116dd6709f303dcf781632e15fdef382b0fc579
+data.nat.cast.field: Yes mathlib4#1161 9116dd6709f303dcf781632e15fdef382b0fc579
 data.nat.cast.prod: Yes mathlib4#1010 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 data.nat.cast.with_top: Yes mathlib4#1019 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 data.nat.choose.basic: Yes mathlib4#1073 d012cd09a9b256d870751284dd6a29882b0be105
