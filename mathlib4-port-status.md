@@ -429,7 +429,7 @@ algebra.ring.idempotents: Yes mathlib4#918 655994e298904d7e5bbd1e18c95defd7b543e
 algebra.ring.inj_surj: Yes mathlib4#734 a148d797a1094ab554ad4183a4ad6f130358ef64
 algebra.ring.opposite: Yes mathlib4#977 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 algebra.ring.order_synonym: Yes mathlib4#671 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
-algebra.ring.pi: No mathlib4#1151 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
+algebra.ring.pi: Yes mathlib4#1151 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 algebra.ring.prod: 'No'
 algebra.ring.regular: Yes mathlib4#795 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 algebra.ring.semiconj: Yes mathlib4#751 70d50ecfd4900dd6d328da39ab7ebd516abe4025
