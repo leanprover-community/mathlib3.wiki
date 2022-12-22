@@ -1650,7 +1650,7 @@ data.rbtree.main: No WIP @digama
 data.rbtree.min_max: No WIP @digama
 data.real.basic: 'No'
 data.real.cardinality: 'No'
-data.real.cau_seq: No mathlib4#1124 550b58538991c8977703fdeb7c9d51a5aa27df11
+data.real.cau_seq: No mathlib4#1124 9116dd6709f303dcf781632e15fdef382b0fc579
 data.real.cau_seq_completion: 'No'
 data.real.conjugate_exponents: 'No'
 data.real.enat_ennreal: 'No'
