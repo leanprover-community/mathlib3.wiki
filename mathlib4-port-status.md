@@ -1705,7 +1705,7 @@ data.set.lattice: Yes mathlib4#1121 550b58538991c8977703fdeb7c9d51a5aa27df11
 data.set.mul_antidiagonal: 'No'
 data.set.n_ary: Yes mathlib4#969 cf9386b56953fb40904843af98b7a80757bbe7f9
 data.set.opposite: Yes mathlib4#983 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
-data.set.pairwise: 'No'
+data.set.pairwise: No mathlib4#1175 207cfac9fcd06138865b5d04f7091e46d9320432
 data.set.pointwise.basic: 'No'
 data.set.pointwise.big_operators: 'No'
 data.set.pointwise.finite: 'No'
@@ -1728,7 +1728,7 @@ data.sigma.lex: Yes mathlib4#646 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
 data.sigma.order: Yes mathlib4#887 1fc36cc9c8264e6e81253f88be7fb2cb6c92d76a
 data.sign: 'No'
 data.stream.defs: Yes mathlib4#665 39af7d3bf61a98e928812dbc3e16f4ea8b795ca3
-data.stream.init: No mathlib4#849 207cfac9fcd06138865b5d04f7091e46d9320432
+data.stream.init: Yes mathlib4#849 207cfac9fcd06138865b5d04f7091e46d9320432
 data.string.basic: No mathlib4#1054 8a275d92e9f9f3069871cbdf0ddd54b88c17e144
 data.string.defs: 'No'
 data.subtype: Yes mathlib4#29 c4658a649d216f57e99621708b09dcb3dcccbd23
