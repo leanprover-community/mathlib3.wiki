@@ -197,7 +197,7 @@ algebra.group.commutator: Yes mathlib4#582 c4658a649d216f57e99621708b09dcb3dcccb
 algebra.group.commute: Yes mathlib4#457 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 algebra.group.conj: Yes mathlib4#1158 0743cc5d9d86bcd1bba10f480e948a257d65056f
 algebra.group.conj_finite: 'No'
-algebra.group.default: 'No'
+algebra.group.default: No do not port default files
 algebra.group.defs: Yes mathlib4#4 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
 algebra.group.ext: Yes mathlib4#850 e574b1a4e891376b0ef974b926da39e05da12a06
 algebra.group.inj_surj: Yes mathlib4#707 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
@@ -1556,7 +1556,7 @@ data.ordmap.ordnode: 'No'
 data.ordmap.ordset: 'No'
 data.part: Yes mathlib4#1007 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 data.pequiv: Yes mathlib4#1008 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
-data.pfun: 'No'
+data.pfun: No mathlib4#1179 207cfac9fcd06138865b5d04f7091e46d9320432
 data.pfunctor.multivariate.M: 'No'
 data.pfunctor.multivariate.W: 'No'
 data.pfunctor.multivariate.basic: 'No'
