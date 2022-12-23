@@ -2323,7 +2323,7 @@ order.complete_boolean_algebra: Yes mathlib4#1107 c5c7e2760814660967bc27f0de95d1
 order.complete_lattice: Yes mathlib4#1053 aba57d4d3dae35460225919dcd82fe91355162f9
 order.complete_lattice_intervals: 'No'
 order.concept: 'No'
-order.conditionally_complete_lattice.basic: 'No'
+order.conditionally_complete_lattice.basic: No mathlib4#1181 207cfac9fcd06138865b5d04f7091e46d9320432
 order.conditionally_complete_lattice.finset: 'No'
 order.conditionally_complete_lattice.group: 'No'
 order.copy: 'No'
