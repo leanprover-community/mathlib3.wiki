@@ -1707,7 +1707,7 @@ data.set.mul_antidiagonal: 'No'
 data.set.n_ary: Yes mathlib4#969 cf9386b56953fb40904843af98b7a80757bbe7f9
 data.set.opposite: Yes mathlib4#983 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 data.set.pairwise: No mathlib4#1175 207cfac9fcd06138865b5d04f7091e46d9320432
-data.set.pointwise.basic: 'No'
+data.set.pointwise.basic: No mathlib4#1188 207cfac9fcd06138865b5d04f7091e46d9320432
 data.set.pointwise.big_operators: 'No'
 data.set.pointwise.finite: 'No'
 data.set.pointwise.interval: 'No'
