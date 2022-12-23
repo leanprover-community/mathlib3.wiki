@@ -436,7 +436,7 @@ algebra.ring.semiconj: Yes mathlib4#751 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 algebra.ring.ulift: 'No'
 algebra.ring.units: Yes mathlib4#746 a148d797a1094ab554ad4183a4ad6f130358ef64
 algebra.ring_quot: 'No'
-algebra.smul_with_zero: Yes mathlib4#1130 550b58538991c8977703fdeb7c9d51a5aa27df11
+algebra.smul_with_zero: Yes mathlib4#1183 550b58538991c8977703fdeb7c9d51a5aa27df11
 algebra.squarefree: 'No'
 algebra.star.basic: 'No'
 algebra.star.big_operators: 'No'
@@ -1378,7 +1378,7 @@ data.int.conditionally_complete_order: 'No'
 data.int.div: Yes mathlib4#1011 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 data.int.dvd.basic: Yes mathlib4#996 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 data.int.dvd.pow: Yes mathlib4#1087 b3f25363ae62cb169e72cd6b8b1ac97bacf21ca7
-data.int.gcd: Yes mathlib4#981 d4f69d96f3532729da8ebb763f4bc26fcf640f06
+data.int.gcd: Yes mathlib4#1183 d4f69d96f3532729da8ebb763f4bc26fcf640f06
 data.int.interval: 'No'
 data.int.least_greatest: Yes mathlib4#1003 3342d1b2178381196f818146ff79bc0e7ccd9e2d
 data.int.lemmas: 'No'
@@ -1515,7 +1515,7 @@ data.nat.factorization.basic: 'No'
 data.nat.factorization.prime_pow: 'No'
 data.nat.factors: 'No'
 data.nat.fib: 'No'
-data.nat.gcd.basic: Yes mathlib4#965 cf9386b56953fb40904843af98b7a80757bbe7f9
+data.nat.gcd.basic: Yes mathlib4#1183 cf9386b56953fb40904843af98b7a80757bbe7f9
 data.nat.gcd.big_operators: 'No'
 data.nat.interval: 'No'
 data.nat.lattice: 'No'
