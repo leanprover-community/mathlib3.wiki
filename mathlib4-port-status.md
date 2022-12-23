@@ -1419,6 +1419,7 @@ data.list.lattice: 'No'
 data.list.lemmas: 'No'
 data.list.lex: Yes mathlib4#672 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 data.list.min_max: 'No'
+data.list.modeq: 'No'
 data.list.nat_antidiagonal: 'No'
 data.list.nodup: 'No'
 data.list.nodup_equiv_fin: 'No'
