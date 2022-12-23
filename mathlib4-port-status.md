@@ -1674,7 +1674,7 @@ data.seq.seq: 'No'
 data.seq.wseq: 'No'
 data.set.Union_lift: 'No'
 data.set.accumulate: 'No'
-data.set.basic: Yes mathlib4#892 1b36dabc50929b36caec16306358a5cc44ab441e
+data.set.basic: Yes mathlib4#892 3d95492390dc90e34184b13e865f50bc67f30fbb
 data.set.bool_indicator: Yes mathlib4#988 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 data.set.constructions: 'No'
 data.set.countable: 'No'
@@ -1682,9 +1682,9 @@ data.set.default: 'No'
 data.set.enumerate: Yes mathlib4#1041 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 data.set.equitable: 'No'
 data.set.finite: 'No'
-data.set.function: Yes mathlib4#1035 198161d833f2c01498c39c266b0b3dbe2c7a8c07
+data.set.function: Yes mathlib4#1035 3d95492390dc90e34184b13e865f50bc67f30fbb
 data.set.functor: No mathlib4#1178 207cfac9fcd06138865b5d04f7091e46d9320432
-data.set.image: Yes mathlib4#949 f178c0e25af359f6cbc72a96a243efd3b12423a3
+data.set.image: Yes mathlib4#949 3d95492390dc90e34184b13e865f50bc67f30fbb
 data.set.intervals.basic: Yes mathlib4#1033 198161d833f2c01498c39c266b0b3dbe2c7a8c07
 data.set.intervals.default: 'No'
 data.set.intervals.disjoint: 'No'
@@ -1702,7 +1702,7 @@ data.set.intervals.proj_Icc: Yes mathlib4#1051 aba57d4d3dae35460225919dcd82fe913
 data.set.intervals.surj_on: Yes mathlib4#1064 a59dad53320b73ef180174aae867addd707ef00e
 data.set.intervals.unordered_interval: Yes mathlib4#1062 a59dad53320b73ef180174aae867addd707ef00e
 data.set.intervals.with_bot_top: Yes mathlib4#1072 d012cd09a9b256d870751284dd6a29882b0be105
-data.set.lattice: Yes mathlib4#1121 550b58538991c8977703fdeb7c9d51a5aa27df11
+data.set.lattice: Yes mathlib4#1121 3d95492390dc90e34184b13e865f50bc67f30fbb
 data.set.mul_antidiagonal: 'No'
 data.set.n_ary: Yes mathlib4#969 cf9386b56953fb40904843af98b7a80757bbe7f9
 data.set.opposite: Yes mathlib4#983 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
@@ -2360,7 +2360,7 @@ order.filter.prod: 'No'
 order.filter.small_sets: 'No'
 order.filter.ultrafilter: 'No'
 order.filter.zero_and_bounded_at_filter: 'No'
-order.fixed_points: No mathlib4#1174 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
+order.fixed_points: Yes mathlib4#1174 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 order.galois_connection: Yes mathlib4#1099 c5c7e2760814660967bc27f0de95d190a22297f3
 order.game_add: Yes mathlib4#645 99e8971dc62f1f7ecf693d75e75fbbabd55849de
 order.grade: 'No'
