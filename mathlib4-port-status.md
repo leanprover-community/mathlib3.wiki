@@ -57,7 +57,7 @@ algebra.algebra.subalgebra.tower: 'No'
 algebra.algebra.tower: 'No'
 algebra.algebra.unitization: 'No'
 algebra.algebraic_card: 'No'
-algebra.associated: Yes mathlib4#1098 dcf2250875895376a142faeeac5eabff32c48655
+algebra.associated: Yes mathlib4#1098 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
 algebra.big_operators.associated: 'No'
 algebra.big_operators.basic: 'No'
 algebra.big_operators.default: 'No'
@@ -222,10 +222,10 @@ algebra.group_power.ring: Yes mathlib4#979 fc2ed6f838ce7c9b7c7171e58d78eaf7b438f
 algebra.group_ring_action.basic: 'No'
 algebra.group_ring_action.invariant: 'No'
 algebra.group_ring_action.subobjects: 'No'
-algebra.group_with_zero.basic: Yes mathlib4#669 a148d797a1094ab554ad4183a4ad6f130358ef64
+algebra.group_with_zero.basic: Yes mathlib4#669 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
 algebra.group_with_zero.commute: Yes mathlib4#762 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 algebra.group_with_zero.default: No do not port default files
-algebra.group_with_zero.defs: Yes mathlib4#4 2aa04f651209dc8f37b9937a8c4c20c79571ac52
+algebra.group_with_zero.defs: Yes mathlib4#4 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
 algebra.group_with_zero.divisibility: Yes mathlib4#870 f1a2caaf51ef593799107fe9a8d5e411599f3996
 algebra.group_with_zero.inj_surj: Yes mathlib4#722 a148d797a1094ab554ad4183a4ad6f130358ef64
 algebra.group_with_zero.power: 'No'
@@ -431,7 +431,7 @@ algebra.ring.opposite: Yes mathlib4#977 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 algebra.ring.order_synonym: Yes mathlib4#671 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 algebra.ring.pi: Yes mathlib4#1151 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 algebra.ring.prod: 'No'
-algebra.ring.regular: Yes mathlib4#795 70d50ecfd4900dd6d328da39ab7ebd516abe4025
+algebra.ring.regular: Yes mathlib4#795 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
 algebra.ring.semiconj: Yes mathlib4#751 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 algebra.ring.ulift: 'No'
 algebra.ring.units: Yes mathlib4#746 a148d797a1094ab554ad4183a4ad6f130358ef64
@@ -1485,7 +1485,7 @@ data.mv_polynomial.pderiv: 'No'
 data.mv_polynomial.rename: 'No'
 data.mv_polynomial.supported: 'No'
 data.mv_polynomial.variables: 'No'
-data.nat.basic: Yes _ 70d50ecfd4900dd6d328da39ab7ebd516abe4025
+data.nat.basic: Yes _ 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
 data.nat.bits: Yes mathlib4#1095 d012cd09a9b256d870751284dd6a29882b0be105
 data.nat.bitwise: 'No'
 data.nat.cast.basic: Yes mathlib4#830 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
@@ -1493,7 +1493,7 @@ data.nat.cast.defs: Yes mathlib4#641 a148d797a1094ab554ad4183a4ad6f130358ef64
 data.nat.cast.field: Yes mathlib4#1161 9116dd6709f303dcf781632e15fdef382b0fc579
 data.nat.cast.prod: Yes mathlib4#1010 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 data.nat.cast.with_top: Yes mathlib4#1019 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
-data.nat.choose.basic: Yes mathlib4#1073 d012cd09a9b256d870751284dd6a29882b0be105
+data.nat.choose.basic: Yes mathlib4#1073 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
 data.nat.choose.bounds: Yes mathlib4#1139 550b58538991c8977703fdeb7c9d51a5aa27df11
 data.nat.choose.cast: 'No'
 data.nat.choose.central: No mathlib4#1091 706d88f2b8fdfeb0b22796433d7a6c1a010af9f2
