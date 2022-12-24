@@ -1397,7 +1397,7 @@ data.json: 'No'
 data.lazy_list: Yes mathlib4#686 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
 data.lazy_list.basic: 'No'
 data.list.alist: 'No'
-data.list.basic: No mathlib4#966
+data.list.basic: No mathlib4#966 only needs linter fixes!
 data.list.big_operators.basic: 'No'
 data.list.big_operators.lemmas: 'No'
 data.list.chain: 'No'
@@ -2288,7 +2288,7 @@ number_theory.wilson: 'No'
 number_theory.zsqrtd.basic: 'No'
 number_theory.zsqrtd.gaussian_int: 'No'
 number_theory.zsqrtd.to_real: 'No'
-order.antichain: No mathlib4#1206 207cfac9fcd06138865b5d04f7091e46d9320432
+order.antichain: Yes mathlib4#1206 207cfac9fcd06138865b5d04f7091e46d9320432
 order.antisymmetrization: Yes mathlib4#876 f1a2caaf51ef593799107fe9a8d5e411599f3996
 order.atoms: 'No'
 order.atoms.finite: 'No'
