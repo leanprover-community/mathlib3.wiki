@@ -1215,7 +1215,7 @@ control.bitraversable.instances: 'No'
 control.bitraversable.lemmas: 'No'
 control.equiv_functor: Yes mathlib4#649 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 control.equiv_functor.instances: 'No'
-control.fix: No mathlib4#1194 207cfac9fcd06138865b5d04f7091e46d9320432
+control.fix: Yes mathlib4#1194 207cfac9fcd06138865b5d04f7091e46d9320432
 control.fold: 'No'
 control.functor: Yes mathlib4#612 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 control.functor.multivariate: 'No'
@@ -1746,7 +1746,7 @@ data.ulift: Yes mathlib4#703 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
 data.vector.basic: 'No'
 data.vector.mem: 'No'
 data.vector.zip: 'No'
-data.vector3: 'No'
+data.vector3: No mathlib4#1203 207cfac9fcd06138865b5d04f7091e46d9320432
 data.zmod.algebra: 'No'
 data.zmod.basic: 'No'
 data.zmod.coprime: 'No'
