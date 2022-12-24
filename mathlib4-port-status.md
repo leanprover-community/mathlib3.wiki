@@ -1215,7 +1215,7 @@ control.bitraversable.instances: 'No'
 control.bitraversable.lemmas: 'No'
 control.equiv_functor: Yes mathlib4#649 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 control.equiv_functor.instances: 'No'
-control.fix: 'No'
+control.fix: No mathlib4#1194 207cfac9fcd06138865b5d04f7091e46d9320432
 control.fold: 'No'
 control.functor: Yes mathlib4#612 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 control.functor.multivariate: 'No'
@@ -1365,7 +1365,7 @@ data.fun_like.fintype: 'No'
 data.hash_map: 'No'
 data.holor: 'No'
 data.int.absolute_value: 'No'
-data.int.associated: 'No'
+data.int.associated: No mathlib4#1195 207cfac9fcd06138865b5d04f7091e46d9320432
 data.int.basic: Yes mathlib4#23 a148d797a1094ab554ad4183a4ad6f130358ef64
 data.int.bitwise: No mathlib4#1159 0743cc5d9d86bcd1bba10f480e948a257d65056f
 data.int.cast.basic: Yes mathlib4#641 70d50ecfd4900dd6d328da39ab7ebd516abe4025
@@ -1521,7 +1521,7 @@ data.nat.gcd.big_operators: 'No'
 data.nat.interval: 'No'
 data.nat.lattice: 'No'
 data.nat.log: Yes mathlib4#1089 11bb0c9152e5d14278fb0ac5e0be6d50e2c8fa05
-data.nat.modeq: 'No'
+data.nat.modeq: No note 23 Dec don't start this until mathport has run again
 data.nat.multiplicity: 'No'
 data.nat.nth: 'No'
 data.nat.order.basic: Yes mathlib4#907 655994e298904d7e5bbd1e18c95defd7b543eb94
@@ -1633,7 +1633,7 @@ data.rat.denumerable: 'No'
 data.rat.encodable: 'No'
 data.rat.floor: 'No'
 data.rat.init: Yes mathlib4#695 f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
-data.rat.lemmas: No mathlib4#1138 550b58538991c8977703fdeb7c9d51a5aa27df11
+data.rat.lemmas: Yes mathlib4#1138 550b58538991c8977703fdeb7c9d51a5aa27df11
 data.rat.meta_defs: 'No'
 data.rat.nnrat: 'No'
 data.rat.order: Yes mathlib4#733 a59dad53320b73ef180174aae867addd707ef00e
@@ -1672,7 +1672,7 @@ data.seq.computation: 'No'
 data.seq.parallel: 'No'
 data.seq.seq: 'No'
 data.seq.wseq: 'No'
-data.set.Union_lift: 'No'
+data.set.Union_lift: No mathlib4#1193 207cfac9fcd06138865b5d04f7091e46d9320432
 data.set.accumulate: 'No'
 data.set.basic: Yes mathlib4#892 3d95492390dc90e34184b13e865f50bc67f30fbb
 data.set.bool_indicator: Yes mathlib4#988 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
