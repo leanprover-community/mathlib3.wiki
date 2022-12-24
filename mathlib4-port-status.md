@@ -2288,7 +2288,7 @@ number_theory.wilson: 'No'
 number_theory.zsqrtd.basic: 'No'
 number_theory.zsqrtd.gaussian_int: 'No'
 number_theory.zsqrtd.to_real: 'No'
-order.antichain: 'No'
+order.antichain: No mathlib4#1206 207cfac9fcd06138865b5d04f7091e46d9320432
 order.antisymmetrization: Yes mathlib4#876 f1a2caaf51ef593799107fe9a8d5e411599f3996
 order.atoms: 'No'
 order.atoms.finite: 'No'
