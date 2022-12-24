@@ -1694,7 +1694,7 @@ data.set.intervals.instances: No mathlib4#1068 d012cd09a9b256d870751284dd6a29882
 data.set.intervals.iso_Ioo: 'No'
 data.set.intervals.monoid: Yes mathlib4#1039 aba57d4d3dae35460225919dcd82fe91355162f9
 data.set.intervals.monotone: 'No'
-data.set.intervals.ord_connected: No mathlib4#1186 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
+data.set.intervals.ord_connected: Yes mathlib4#1186 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 data.set.intervals.ord_connected_component: 'No'
 data.set.intervals.order_iso: Yes mathlib4#1067 d012cd09a9b256d870751284dd6a29882b0be105
 data.set.intervals.pi: 'No'
