@@ -144,7 +144,7 @@ algebra.char_p.subring: 'No'
 algebra.char_p.two: 'No'
 algebra.char_zero.defs: Yes mathlib4#661 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 algebra.char_zero.infinite: 'No'
-algebra.char_zero.lemmas: No mathlib4#1164 9116dd6709f303dcf781632e15fdef382b0fc579
+algebra.char_zero.lemmas: Yes mathlib4#1164 9116dd6709f303dcf781632e15fdef382b0fc579
 algebra.char_zero.quotient: 'No'
 algebra.continued_fractions.basic: 'No'
 algebra.continued_fractions.computation.approximation_corollaries: 'No'
@@ -1706,7 +1706,7 @@ data.set.lattice: Yes mathlib4#1121 3d95492390dc90e34184b13e865f50bc67f30fbb
 data.set.mul_antidiagonal: 'No'
 data.set.n_ary: Yes mathlib4#969 cf9386b56953fb40904843af98b7a80757bbe7f9
 data.set.opposite: Yes mathlib4#983 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
-data.set.pairwise: No mathlib4#1175 207cfac9fcd06138865b5d04f7091e46d9320432
+data.set.pairwise: Yes mathlib4#1175 207cfac9fcd06138865b5d04f7091e46d9320432
 data.set.pointwise.basic: No mathlib4#1188 207cfac9fcd06138865b5d04f7091e46d9320432
 data.set.pointwise.big_operators: 'No'
 data.set.pointwise.finite: 'No'
