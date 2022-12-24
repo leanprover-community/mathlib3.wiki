@@ -2315,7 +2315,7 @@ order.category.PartialOrder: 'No'
 order.category.Preorder: 'No'
 order.category.Semilattice: 'No'
 order.category.omega_complete_partial_order: 'No'
-order.chain: 'No'
+order.chain: No mathlib4#1205 207cfac9fcd06138865b5d04f7091e46d9320432
 order.circular: No waiting on tauto; WIP @thorimur
 order.closure: 'No'
 order.compactly_generated: 'No'
