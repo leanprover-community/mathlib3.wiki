@@ -1672,7 +1672,7 @@ data.seq.computation: 'No'
 data.seq.parallel: 'No'
 data.seq.seq: 'No'
 data.seq.wseq: 'No'
-data.set.Union_lift: No mathlib4#1193 207cfac9fcd06138865b5d04f7091e46d9320432
+data.set.Union_lift: Yes mathlib4#1193 207cfac9fcd06138865b5d04f7091e46d9320432
 data.set.accumulate: 'No'
 data.set.basic: Yes mathlib4#892 3d95492390dc90e34184b13e865f50bc67f30fbb
 data.set.bool_indicator: Yes mathlib4#988 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
@@ -1683,7 +1683,7 @@ data.set.enumerate: Yes mathlib4#1041 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 data.set.equitable: 'No'
 data.set.finite: 'No'
 data.set.function: Yes mathlib4#1035 3d95492390dc90e34184b13e865f50bc67f30fbb
-data.set.functor: No mathlib4#1178 207cfac9fcd06138865b5d04f7091e46d9320432
+data.set.functor: Yes mathlib4#1178 207cfac9fcd06138865b5d04f7091e46d9320432
 data.set.image: Yes mathlib4#949 3d95492390dc90e34184b13e865f50bc67f30fbb
 data.set.intervals.basic: Yes mathlib4#1033 198161d833f2c01498c39c266b0b3dbe2c7a8c07
 data.set.intervals.default: 'No'
