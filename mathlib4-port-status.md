@@ -1668,7 +1668,7 @@ data.real.sign: 'No'
 data.real.sqrt: 'No'
 data.rel: Yes mathlib4#1134 706d88f2b8fdfeb0b22796433d7a6c1a010af9f2
 data.semiquot: 'No'
-data.seq.computation: 'No'
+data.seq.computation: No mathlib4#1216 207cfac9fcd06138865b5d04f7091e46d9320432
 data.seq.parallel: 'No'
 data.seq.seq: 'No'
 data.seq.wseq: 'No'
