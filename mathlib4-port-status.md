@@ -2644,7 +2644,7 @@ set_theory.ordinal.principal: 'No'
 set_theory.ordinal.topology: 'No'
 set_theory.surreal.basic: 'No'
 set_theory.surreal.dyadic: 'No'
-set_theory.zfc.basic: 'No'
+set_theory.zfc.basic: No mathlib4#1215 207cfac9fcd06138865b5d04f7091e46d9320432
 set_theory.zfc.ordinal: 'No'
 testing.slim_check.functions: 'No'
 testing.slim_check.gen: 'No'
