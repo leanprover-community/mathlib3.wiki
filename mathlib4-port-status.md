@@ -219,7 +219,7 @@ algebra.group_power.identities: Yes mathlib4#531 c4658a649d216f57e99621708b09dcb
 algebra.group_power.lemmas: Yes mathlib4#507 aba57d4d3dae35460225919dcd82fe91355162f9
 algebra.group_power.order: Yes mathlib4#1043 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 algebra.group_power.ring: Yes mathlib4#979 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
-algebra.group_ring_action.basic: No mathlib4#1225 207cfac9fcd06138865b5d04f7091e46d9320432
+algebra.group_ring_action.basic: No mathlib4#1228 207cfac9fcd06138865b5d04f7091e46d9320432
 algebra.group_ring_action.invariant: 'No'
 algebra.group_ring_action.subobjects: 'No'
 algebra.group_with_zero.basic: Yes mathlib4#669 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
@@ -415,7 +415,7 @@ algebra.regular.basic: Yes mathlib4#758 5cd3c25312f210fec96ba1edb2aebfb2ccf2010f
 algebra.regular.pow: 'No'
 algebra.regular.smul: Yes mathlib4#1154 550b58538991c8977703fdeb7c9d51a5aa27df11
 algebra.ring.add_aut: 'No'
-algebra.ring.aut: 'No'
+algebra.ring.aut: No mathlib4#1228 207cfac9fcd06138865b5d04f7091e46d9320432
 algebra.ring.basic: Yes mathlib4#4 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 algebra.ring.boolean_ring: 'No'
 algebra.ring.commute: Yes mathlib4#759 70d50ecfd4900dd6d328da39ab7ebd516abe4025
@@ -2075,7 +2075,7 @@ logic.equiv.fintype: 'No'
 logic.equiv.functor: 'No'
 logic.equiv.list: 'No'
 logic.equiv.local_equiv: No mathlib4#1052
-logic.equiv.nat: 'No'
+logic.equiv.nat: No mathlib4#1227 207cfac9fcd06138865b5d04f7091e46d9320432
 logic.equiv.option: Yes mathlib4#674 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 logic.equiv.set: Yes mathlib4#1044 aba57d4d3dae35460225919dcd82fe91355162f9
 logic.equiv.transfer_instance: 'No'
