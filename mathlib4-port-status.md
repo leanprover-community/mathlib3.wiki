@@ -219,7 +219,7 @@ algebra.group_power.identities: Yes mathlib4#531 c4658a649d216f57e99621708b09dcb
 algebra.group_power.lemmas: Yes mathlib4#507 aba57d4d3dae35460225919dcd82fe91355162f9
 algebra.group_power.order: Yes mathlib4#1043 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 algebra.group_power.ring: Yes mathlib4#979 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
-algebra.group_ring_action.basic: 'No'
+algebra.group_ring_action.basic: No mathlib4#1225 207cfac9fcd06138865b5d04f7091e46d9320432
 algebra.group_ring_action.invariant: 'No'
 algebra.group_ring_action.subobjects: 'No'
 algebra.group_with_zero.basic: Yes mathlib4#669 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
@@ -419,7 +419,7 @@ algebra.ring.aut: 'No'
 algebra.ring.basic: Yes mathlib4#4 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 algebra.ring.boolean_ring: 'No'
 algebra.ring.commute: Yes mathlib4#759 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-algebra.ring.comp_typeclasses: 'No'
+algebra.ring.comp_typeclasses: No mathlib4#1226 207cfac9fcd06138865b5d04f7091e46d9320432
 algebra.ring.default: No do not port default files
 algebra.ring.defs: Yes mathlib4#655 314d3a578607dbd2eb2481ab15fceeb62b36cbdb
 algebra.ring.divisibility: Yes mathlib4#864 f1a2caaf51ef593799107fe9a8d5e411599f3996
