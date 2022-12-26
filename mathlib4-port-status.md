@@ -1526,7 +1526,7 @@ data.nat.multiplicity: 'No'
 data.nat.nth: 'No'
 data.nat.order.basic: Yes mathlib4#907 655994e298904d7e5bbd1e18c95defd7b543eb94
 data.nat.order.lemmas: Yes mathlib4#927 10b4e499f43088dd3bb7b5796184ad5216648ab1
-data.nat.pairing: No mathlib4#1172 207cfac9fcd06138865b5d04f7091e46d9320432
+data.nat.pairing: Yes mathlib4#1172 207cfac9fcd06138865b5d04f7091e46d9320432
 data.nat.parity: 'No'
 data.nat.part_enat: 'No'
 data.nat.periodic: 'No'
@@ -1697,7 +1697,7 @@ data.set.intervals.monotone: 'No'
 data.set.intervals.ord_connected: Yes mathlib4#1186 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 data.set.intervals.ord_connected_component: 'No'
 data.set.intervals.order_iso: Yes mathlib4#1067 d012cd09a9b256d870751284dd6a29882b0be105
-data.set.intervals.pi: 'No'
+data.set.intervals.pi: No mathlib4#1223 207cfac9fcd06138865b5d04f7091e46d9320432
 data.set.intervals.proj_Icc: Yes mathlib4#1051 aba57d4d3dae35460225919dcd82fe91355162f9
 data.set.intervals.surj_on: Yes mathlib4#1064 a59dad53320b73ef180174aae867addd707ef00e
 data.set.intervals.unordered_interval: Yes mathlib4#1062 a59dad53320b73ef180174aae867addd707ef00e
@@ -1912,7 +1912,7 @@ group_theory.submonoid.inverses: 'No'
 group_theory.submonoid.membership: 'No'
 group_theory.submonoid.operations: 'No'
 group_theory.submonoid.pointwise: 'No'
-group_theory.subsemigroup.basic: No mathlib4#1180 207cfac9fcd06138865b5d04f7091e46d9320432
+group_theory.subsemigroup.basic: Yes mathlib4#1180 207cfac9fcd06138865b5d04f7091e46d9320432
 group_theory.subsemigroup.center: 'No'
 group_theory.subsemigroup.centralizer: 'No'
 group_theory.subsemigroup.membership: 'No'
