@@ -219,7 +219,7 @@ algebra.group_power.identities: Yes mathlib4#531 c4658a649d216f57e99621708b09dcb
 algebra.group_power.lemmas: Yes mathlib4#507 aba57d4d3dae35460225919dcd82fe91355162f9
 algebra.group_power.order: Yes mathlib4#1043 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 algebra.group_power.ring: Yes mathlib4#979 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
-algebra.group_ring_action.basic: No mathlib4#1228 207cfac9fcd06138865b5d04f7091e46d9320432
+algebra.group_ring_action.basic: Yes _ 207cfac9fcd06138865b5d04f7091e46d9320432
 algebra.group_ring_action.invariant: 'No'
 algebra.group_ring_action.subobjects: 'No'
 algebra.group_with_zero.basic: Yes mathlib4#669 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
@@ -2330,7 +2330,7 @@ order.conditionally_complete_lattice.finset: 'No'
 order.conditionally_complete_lattice.group: 'No'
 order.copy: Yes mathlib4#1202 207cfac9fcd06138865b5d04f7091e46d9320432
 order.countable_dense_linear_order: 'No'
-order.cover: No mathlib4#1200 207cfac9fcd06138865b5d04f7091e46d9320432
+order.cover: Yes mathlib4#1200 207cfac9fcd06138865b5d04f7091e46d9320432
 order.default: No do not port default files
 order.directed: Yes mathlib4#963 cf9386b56953fb40904843af98b7a80757bbe7f9
 order.disjoint: Yes mathlib4#773 70d50ecfd4900dd6d328da39ab7ebd516abe4025
