@@ -1500,7 +1500,7 @@ data.nat.choose.cast: 'No'
 data.nat.choose.central: No mathlib4#1091 706d88f2b8fdfeb0b22796433d7a6c1a010af9f2
   depends on the decide! tactic
 data.nat.choose.default: 'No'
-data.nat.choose.dvd: No mathlib4#1221 207cfac9fcd06138865b5d04f7091e46d9320432
+data.nat.choose.dvd: Yes mathlib4#1221 207cfac9fcd06138865b5d04f7091e46d9320432
 data.nat.choose.factorization: 'No'
 data.nat.choose.multinomial: 'No'
 data.nat.choose.sum: 'No'
