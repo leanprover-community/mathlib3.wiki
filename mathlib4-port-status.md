@@ -1570,7 +1570,7 @@ data.pi.lex: Yes mathlib4#1104 d4f69d96f3532729da8ebb763f4bc26fcf640f06
 data.pnat.basic: Yes mathlib4#1144 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 data.pnat.defs: Yes mathlib4#604 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.pnat.factors: 'No'
-data.pnat.find: 'No'
+data.pnat.find: No mathlib4#1220 207cfac9fcd06138865b5d04f7091e46d9320432
 data.pnat.interval: 'No'
 data.pnat.prime: 'No'
 data.pnat.xgcd: 'No'
