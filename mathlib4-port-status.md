@@ -1365,7 +1365,7 @@ data.fun_like.fintype: 'No'
 data.hash_map: 'No'
 data.holor: 'No'
 data.int.absolute_value: 'No'
-data.int.associated: No mathlib4#1195 207cfac9fcd06138865b5d04f7091e46d9320432
+data.int.associated: Yes mathlib4#1195 207cfac9fcd06138865b5d04f7091e46d9320432
 data.int.basic: Yes mathlib4#23 a148d797a1094ab554ad4183a4ad6f130358ef64
 data.int.bitwise: No mathlib4#1159 0743cc5d9d86bcd1bba10f480e948a257d65056f
 data.int.cast.basic: Yes mathlib4#641 70d50ecfd4900dd6d328da39ab7ebd516abe4025
@@ -2327,7 +2327,7 @@ order.concept: 'No'
 order.conditionally_complete_lattice.basic: Yes _ 207cfac9fcd06138865b5d04f7091e46d9320432
 order.conditionally_complete_lattice.finset: 'No'
 order.conditionally_complete_lattice.group: 'No'
-order.copy: No mathlib4#1202 207cfac9fcd06138865b5d04f7091e46d9320432
+order.copy: Yes mathlib4#1202 207cfac9fcd06138865b5d04f7091e46d9320432
 order.countable_dense_linear_order: 'No'
 order.cover: No mathlib4#1200 207cfac9fcd06138865b5d04f7091e46d9320432
 order.default: No do not port default files
