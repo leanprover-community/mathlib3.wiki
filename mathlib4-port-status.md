@@ -1673,7 +1673,7 @@ data.seq.parallel: 'No'
 data.seq.seq: 'No'
 data.seq.wseq: 'No'
 data.set.Union_lift: Yes mathlib4#1193 207cfac9fcd06138865b5d04f7091e46d9320432
-data.set.accumulate: No mathlib4#1210 207cfac9fcd06138865b5d04f7091e46d9320432
+data.set.accumulate: Yes mathlib4#1210 207cfac9fcd06138865b5d04f7091e46d9320432
 data.set.basic: Yes mathlib4#892 3d95492390dc90e34184b13e865f50bc67f30fbb
 data.set.bool_indicator: Yes mathlib4#988 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 data.set.constructions: 'No'
