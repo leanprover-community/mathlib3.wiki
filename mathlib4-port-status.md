@@ -587,6 +587,7 @@ analysis.complex.circle: 'No'
 analysis.complex.conformal: 'No'
 analysis.complex.isometry: 'No'
 analysis.complex.liouville: 'No'
+analysis.complex.locally_uniform_limit: 'No'
 analysis.complex.open_mapping: 'No'
 analysis.complex.phragmen_lindelof: 'No'
 analysis.complex.polynomial: 'No'
@@ -1697,7 +1698,7 @@ data.set.intervals.monotone: 'No'
 data.set.intervals.ord_connected: Yes mathlib4#1186 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 data.set.intervals.ord_connected_component: 'No'
 data.set.intervals.order_iso: Yes mathlib4#1067 d012cd09a9b256d870751284dd6a29882b0be105
-data.set.intervals.pi: No mathlib4#1223 207cfac9fcd06138865b5d04f7091e46d9320432
+data.set.intervals.pi: Yes mathlib4#1223 207cfac9fcd06138865b5d04f7091e46d9320432
 data.set.intervals.proj_Icc: Yes mathlib4#1051 aba57d4d3dae35460225919dcd82fe91355162f9
 data.set.intervals.surj_on: Yes mathlib4#1064 a59dad53320b73ef180174aae867addd707ef00e
 data.set.intervals.unordered_interval: Yes mathlib4#1062 a59dad53320b73ef180174aae867addd707ef00e
