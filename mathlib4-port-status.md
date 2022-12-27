@@ -430,7 +430,7 @@ algebra.ring.inj_surj: Yes mathlib4#734 a148d797a1094ab554ad4183a4ad6f130358ef64
 algebra.ring.opposite: Yes mathlib4#977 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 algebra.ring.order_synonym: Yes mathlib4#671 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 algebra.ring.pi: Yes mathlib4#1151 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
-algebra.ring.prod: No mathlib4#1229 207cfac9fcd06138865b5d04f7091e46d9320432
+algebra.ring.prod: Yes mathlib4#1229 207cfac9fcd06138865b5d04f7091e46d9320432
 algebra.ring.regular: Yes mathlib4#795 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
 algebra.ring.semiconj: Yes mathlib4#751 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 algebra.ring.ulift: 'No'
@@ -2387,7 +2387,7 @@ order.locally_finite: 'No'
 order.max: Yes mathlib4#567 c4658a649d216f57e99621708b09dcb3dcccbd23
 order.min_max: Yes mathlib4#728 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 order.minimal: 'No'
-order.modular_lattice: 'No'
+order.modular_lattice: No mathlib4#1234 207cfac9fcd06138865b5d04f7091e46d9320432
 order.monotone.basic: Yes mathlib4#947 ac5a7cec422c3909db52e13dde2e729657d19b0e
 order.monotone.extension: 'No'
 order.monotone.monovary: 'No'
