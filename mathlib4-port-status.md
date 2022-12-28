@@ -1905,7 +1905,7 @@ group_theory.specific_groups.dihedral: 'No'
 group_theory.specific_groups.quaternion: 'No'
 group_theory.subgroup.basic: 'No'
 group_theory.subgroup.pointwise: 'No'
-group_theory.submonoid.basic: No mathlib4#1224 207cfac9fcd06138865b5d04f7091e46d9320432
+group_theory.submonoid.basic: Yes mathlib4#1224 207cfac9fcd06138865b5d04f7091e46d9320432
 group_theory.submonoid.center: 'No'
 group_theory.submonoid.centralizer: 'No'
 group_theory.submonoid.default: 'No'
