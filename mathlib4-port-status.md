@@ -433,7 +433,7 @@ algebra.ring.pi: Yes mathlib4#1151 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 algebra.ring.prod: Yes mathlib4#1229 207cfac9fcd06138865b5d04f7091e46d9320432
 algebra.ring.regular: Yes mathlib4#795 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
 algebra.ring.semiconj: Yes mathlib4#751 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-algebra.ring.ulift: No mathlib4#1240 207cfac9fcd06138865b5d04f7091e46d9320432
+algebra.ring.ulift: Yes mathlib4#1240 207cfac9fcd06138865b5d04f7091e46d9320432
 algebra.ring.units: Yes mathlib4#746 a148d797a1094ab554ad4183a4ad6f130358ef64
 algebra.ring_quot: 'No'
 algebra.smul_with_zero: Yes mathlib4#1183 550b58538991c8977703fdeb7c9d51a5aa27df11
