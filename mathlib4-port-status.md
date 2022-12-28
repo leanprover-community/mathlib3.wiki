@@ -175,7 +175,7 @@ algebra.divisibility.units: Yes mathlib4#848 e574b1a4e891376b0ef974b926da39e05da
 algebra.dual_number: 'No'
 algebra.euclidean_domain.basic: Yes mathlib4#919 655994e298904d7e5bbd1e18c95defd7b543eb94
 algebra.euclidean_domain.defs: Yes mathlib4#871 f1a2caaf51ef593799107fe9a8d5e411599f3996
-algebra.euclidean_domain.instances: 'No'
+algebra.euclidean_domain.instances: Yes mathlib4#959 cf9386b56953fb40904843af98b7a80757bbe7f9
 algebra.field.basic: Yes mathlib4#975 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 algebra.field.defs: Yes mathlib4#668 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 algebra.field.opposite: Yes mathlib4#1049 aba57d4d3dae35460225919dcd82fe91355162f9
