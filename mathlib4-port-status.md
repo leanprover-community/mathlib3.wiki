@@ -2388,7 +2388,7 @@ order.locally_finite: 'No'
 order.max: Yes mathlib4#567 c4658a649d216f57e99621708b09dcb3dcccbd23
 order.min_max: Yes mathlib4#728 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 order.minimal: 'No'
-order.modular_lattice: No mathlib4#1234 207cfac9fcd06138865b5d04f7091e46d9320432
+order.modular_lattice: Yes mathlib4#1234 207cfac9fcd06138865b5d04f7091e46d9320432
 order.monotone.basic: Yes mathlib4#947 ac5a7cec422c3909db52e13dde2e729657d19b0e
 order.monotone.extension: 'No'
 order.monotone.monovary: 'No'
