@@ -415,7 +415,7 @@ algebra.regular.basic: Yes mathlib4#758 5cd3c25312f210fec96ba1edb2aebfb2ccf2010f
 algebra.regular.pow: No mathlib4#1248 46a64b5b4268c594af770c44d9e502afc6a515cb
 algebra.regular.smul: Yes mathlib4#1154 550b58538991c8977703fdeb7c9d51a5aa27df11
 algebra.ring.add_aut: 'No'
-algebra.ring.aut: No mathlib4#1228 207cfac9fcd06138865b5d04f7091e46d9320432
+algebra.ring.aut: Yes mathlib4#1228 207cfac9fcd06138865b5d04f7091e46d9320432
 algebra.ring.basic: Yes mathlib4#4 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 algebra.ring.boolean_ring: 'No'
 algebra.ring.commute: Yes mathlib4#759 70d50ecfd4900dd6d328da39ab7ebd516abe4025
@@ -873,7 +873,7 @@ category_theory.essentially_small: 'No'
 category_theory.extensive: 'No'
 category_theory.filtered: 'No'
 category_theory.fin_category: 'No'
-category_theory.full_subcategory: No mathlib4#1132 550b58538991c8977703fdeb7c9d51a5aa27df11
+category_theory.full_subcategory: Yes mathlib4#1126 550b58538991c8977703fdeb7c9d51a5aa27df11
 category_theory.functor.basic: Yes mathlib4#749 8350c34a64b9bc3fc64335df8006bffcadc7baa6
 category_theory.functor.category: Yes mathlib4#749 8350c34a64b9bc3fc64335df8006bffcadc7baa6
 category_theory.functor.const: 'No'
@@ -2077,7 +2077,7 @@ logic.equiv.fintype: 'No'
 logic.equiv.functor: 'No'
 logic.equiv.list: 'No'
 logic.equiv.local_equiv: No mathlib4#1052
-logic.equiv.nat: No mathlib4#1227 207cfac9fcd06138865b5d04f7091e46d9320432
+logic.equiv.nat: Yes mathlib4#1227 207cfac9fcd06138865b5d04f7091e46d9320432
 logic.equiv.option: Yes mathlib4#674 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 logic.equiv.set: Yes mathlib4#1044 aba57d4d3dae35460225919dcd82fe91355162f9
 logic.equiv.transfer_instance: 'No'
@@ -2328,7 +2328,7 @@ order.complete_lattice_intervals: No mathlib4#1242 207cfac9fcd06138865b5d04f7091
 order.concept: 'No'
 order.conditionally_complete_lattice.basic: Yes _ 207cfac9fcd06138865b5d04f7091e46d9320432
 order.conditionally_complete_lattice.finset: 'No'
-order.conditionally_complete_lattice.group: No mathlib4#1253 46a64b5b4268c594af770c44d9e502afc6a515cb
+order.conditionally_complete_lattice.group: Yes mathlib4#1253 46a64b5b4268c594af770c44d9e502afc6a515cb
 order.copy: Yes mathlib4#1202 207cfac9fcd06138865b5d04f7091e46d9320432
 order.countable_dense_linear_order: 'No'
 order.cover: Yes mathlib4#1200 207cfac9fcd06138865b5d04f7091e46d9320432
