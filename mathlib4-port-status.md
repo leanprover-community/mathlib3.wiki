@@ -228,7 +228,7 @@ algebra.group_with_zero.default: No do not port default files
 algebra.group_with_zero.defs: Yes mathlib4#4 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
 algebra.group_with_zero.divisibility: Yes mathlib4#870 f1a2caaf51ef593799107fe9a8d5e411599f3996
 algebra.group_with_zero.inj_surj: Yes mathlib4#722 a148d797a1094ab554ad4183a4ad6f130358ef64
-algebra.group_with_zero.power: No mathlib4#1251 46a64b5b4268c594af770c44d9e502afc6a515cb
+algebra.group_with_zero.power: No mathlib4#1256 46a64b5b4268c594af770c44d9e502afc6a515cb
 algebra.group_with_zero.semiconj: Yes mathlib4#757 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 algebra.group_with_zero.units.basic: Yes mathlib4#735 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 algebra.group_with_zero.units.lemmas: Yes mathlib4#920 4dc134b97a3de65ef2ed881f3513d56260971562
@@ -338,7 +338,7 @@ algebra.order.field.canonical.defs: Yes mathlib4#985 fc2ed6f838ce7c9b7c7171e58d7
 algebra.order.field.defs: Yes mathlib4#905 655994e298904d7e5bbd1e18c95defd7b543eb94
 algebra.order.field.inj_surj: Yes mathlib4#1017 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 algebra.order.field.pi: 'No'
-algebra.order.field.power: 'No'
+algebra.order.field.power: No mathlib4#1256 422e70f7ce183d2900c586a8cda8381e788a0c62
 algebra.order.floor: 'No'
 algebra.order.group.abs: Yes mathlib4#896 a95b16cbade0f938fc24abd05412bde1e84bab9b
 algebra.order.group.bounds: Yes mathlib4#1069 d012cd09a9b256d870751284dd6a29882b0be105
@@ -1368,7 +1368,7 @@ data.holor: 'No'
 data.int.absolute_value: 'No'
 data.int.associated: Yes mathlib4#1195 207cfac9fcd06138865b5d04f7091e46d9320432
 data.int.basic: Yes mathlib4#23 a148d797a1094ab554ad4183a4ad6f130358ef64
-data.int.bitwise: No mathlib4#1251 0743cc5d9d86bcd1bba10f480e948a257d65056f
+data.int.bitwise: No mathlib4#1256 0743cc5d9d86bcd1bba10f480e948a257d65056f
 data.int.cast.basic: Yes mathlib4#641 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 data.int.cast.defs: Yes mathlib4#507 99e8971dc62f1f7ecf693d75e75fbbabd55849de
 data.int.cast.field: Yes mathlib4#1016 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
