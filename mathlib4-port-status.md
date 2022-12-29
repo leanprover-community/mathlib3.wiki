@@ -412,7 +412,7 @@ algebra.quaternion: 'No'
 algebra.quaternion_basis: 'No'
 algebra.quotient: Yes mathlib4#643 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 algebra.regular.basic: Yes mathlib4#758 5cd3c25312f210fec96ba1edb2aebfb2ccf2010f
-algebra.regular.pow: No mathlib4#1248 46a64b5b4268c594af770c44d9e502afc6a515cb
+algebra.regular.pow: Yes mathlib4#1248 46a64b5b4268c594af770c44d9e502afc6a515cb
 algebra.regular.smul: Yes mathlib4#1154 550b58538991c8977703fdeb7c9d51a5aa27df11
 algebra.ring.add_aut: 'No'
 algebra.ring.aut: Yes mathlib4#1228 207cfac9fcd06138865b5d04f7091e46d9320432
