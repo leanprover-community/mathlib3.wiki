@@ -228,7 +228,7 @@ algebra.group_with_zero.default: No do not port default files
 algebra.group_with_zero.defs: Yes mathlib4#4 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
 algebra.group_with_zero.divisibility: Yes mathlib4#870 f1a2caaf51ef593799107fe9a8d5e411599f3996
 algebra.group_with_zero.inj_surj: Yes mathlib4#722 a148d797a1094ab554ad4183a4ad6f130358ef64
-algebra.group_with_zero.power: No mathlib4#1256 46a64b5b4268c594af770c44d9e502afc6a515cb
+algebra.group_with_zero.power: No mathlib4#1261 46a64b5b4268c594af770c44d9e502afc6a515cb
 algebra.group_with_zero.semiconj: Yes mathlib4#757 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 algebra.group_with_zero.units.basic: Yes mathlib4#735 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 algebra.group_with_zero.units.lemmas: Yes mathlib4#920 4dc134b97a3de65ef2ed881f3513d56260971562
@@ -376,7 +376,7 @@ algebra.order.monoid.with_top: Yes mathlib4#902 655994e298904d7e5bbd1e18c95defd7
 algebra.order.monoid.with_zero.basic: Yes mathlib4#851 dad7ecf9a1feae63e6e49f07619b7087403fb8d4
 algebra.order.monoid.with_zero.defs: Yes mathlib4#851 4dc134b97a3de65ef2ed881f3513d56260971562
 algebra.order.nonneg.field: 'No'
-algebra.order.nonneg.ring: 'No'
+algebra.order.nonneg.ring: No mathlib4#1260 422e70f7ce183d2900c586a8cda8381e788a0c62
 algebra.order.pi: No mathlib4#1259 422e70f7ce183d2900c586a8cda8381e788a0c62
 algebra.order.pointwise: 'No'
 algebra.order.positive.field: Yes mathlib4#1129 bbeb185db4ccee8ed07dc48449414ebfa39cb821
@@ -1368,7 +1368,7 @@ data.holor: 'No'
 data.int.absolute_value: 'No'
 data.int.associated: Yes mathlib4#1195 207cfac9fcd06138865b5d04f7091e46d9320432
 data.int.basic: Yes mathlib4#23 a148d797a1094ab554ad4183a4ad6f130358ef64
-data.int.bitwise: No mathlib4#1256 0743cc5d9d86bcd1bba10f480e948a257d65056f
+data.int.bitwise: No mathlib4#1261 0743cc5d9d86bcd1bba10f480e948a257d65056f
 data.int.cast.basic: Yes mathlib4#641 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 data.int.cast.defs: Yes mathlib4#507 99e8971dc62f1f7ecf693d75e75fbbabd55849de
 data.int.cast.field: Yes mathlib4#1016 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
@@ -1628,7 +1628,7 @@ data.qpf.univariate.basic: 'No'
 data.quot: Yes mathlib4#559 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 data.rat.basic: Yes mathlib4#998 a59dad53320b73ef180174aae867addd707ef00e
 data.rat.big_operators: 'No'
-data.rat.cast: 'No'
+data.rat.cast: No mathlib4#1261 422e70f7ce183d2900c586a8cda8381e788a0c62
 data.rat.default: 'No'
 data.rat.defs: Yes mathlib4#733 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 data.rat.denumerable: 'No'
