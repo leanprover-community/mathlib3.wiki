@@ -2327,7 +2327,7 @@ order.complete_lattice_intervals: No mathlib4#1242 207cfac9fcd06138865b5d04f7091
 order.concept: 'No'
 order.conditionally_complete_lattice.basic: Yes _ 207cfac9fcd06138865b5d04f7091e46d9320432
 order.conditionally_complete_lattice.finset: 'No'
-order.conditionally_complete_lattice.group: 'No'
+order.conditionally_complete_lattice.group: No mathlib4#1253 46a64b5b4268c594af770c44d9e502afc6a515cb
 order.copy: Yes mathlib4#1202 207cfac9fcd06138865b5d04f7091e46d9320432
 order.countable_dense_linear_order: 'No'
 order.cover: Yes mathlib4#1200 207cfac9fcd06138865b5d04f7091e46d9320432
