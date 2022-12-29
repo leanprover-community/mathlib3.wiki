@@ -2553,7 +2553,7 @@ ring_theory.non_zero_divisors: 'No'
 ring_theory.norm: 'No'
 ring_theory.nullstellensatz: 'No'
 ring_theory.ore_localization.basic: 'No'
-ring_theory.ore_localization.ore_set: 'No'
+ring_theory.ore_localization.ore_set: No mathlib4#1266 422e70f7ce183d2900c586a8cda8381e788a0c62
 ring_theory.perfection: 'No'
 ring_theory.polynomial.basic: 'No'
 ring_theory.polynomial.bernstein: 'No'
