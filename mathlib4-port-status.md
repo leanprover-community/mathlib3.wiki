@@ -2316,7 +2316,7 @@ order.category.PartialOrder: 'No'
 order.category.Preorder: 'No'
 order.category.Semilattice: 'No'
 order.category.omega_complete_partial_order: 'No'
-order.chain: No mathlib4#1205 207cfac9fcd06138865b5d04f7091e46d9320432
+order.chain: Yes mathlib4#1205 207cfac9fcd06138865b5d04f7091e46d9320432
 order.circular: No waiting on tauto; WIP @thorimur
 order.closure: 'No'
 order.compactly_generated: 'No'
@@ -2419,7 +2419,7 @@ order.upper_lower: 'No'
 order.well_founded: Yes mathlib4#970 1c521b4fb909320eca16b2bb6f8b5b0490b1cb5e
 order.well_founded_set: 'No'
 order.with_bot: Yes mathlib4#777 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-order.zorn: 'No'
+order.zorn: No mathlib4#1254 46a64b5b4268c594af770c44d9e502afc6a515cb
 order.zorn_atoms: 'No'
 probability.borel_cantelli: 'No'
 probability.cond_count: 'No'
