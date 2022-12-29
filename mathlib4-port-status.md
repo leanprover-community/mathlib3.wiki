@@ -1639,7 +1639,7 @@ data.rat.lemmas: Yes mathlib4#1138 550b58538991c8977703fdeb7c9d51a5aa27df11
 data.rat.meta_defs: 'No'
 data.rat.nnrat: 'No'
 data.rat.order: Yes mathlib4#733 a59dad53320b73ef180174aae867addd707ef00e
-data.rat.sqrt: No mathlib4#1252 46a64b5b4268c594af770c44d9e502afc6a515cb
+data.rat.sqrt: Yes mathlib4#1252 46a64b5b4268c594af770c44d9e502afc6a515cb
 data.rbmap.basic: No WIP @digama
 data.rbmap.default: No WIP @digama
 data.rbtree.basic: No WIP @digama
