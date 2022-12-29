@@ -1646,7 +1646,7 @@ data.rbtree.basic: No WIP @digama
 data.rbtree.default: No WIP @digama
 data.rbtree.default_lt: No WIP @digama
 data.rbtree.find: No WIP @digama
-data.rbtree.init: No mathlib4#1246 46a64b5b4268c594af770c44d9e502afc6a515cb WIP @digama
+data.rbtree.init: No WIP @digama
 data.rbtree.insert: No WIP @digama
 data.rbtree.main: No WIP @digama
 data.rbtree.min_max: No WIP @digama
