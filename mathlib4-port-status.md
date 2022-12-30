@@ -1368,7 +1368,7 @@ data.holor: 'No'
 data.int.absolute_value: 'No'
 data.int.associated: Yes mathlib4#1195 207cfac9fcd06138865b5d04f7091e46d9320432
 data.int.basic: Yes mathlib4#23 a148d797a1094ab554ad4183a4ad6f130358ef64
-data.int.bitwise: No mathlib4#1261 0743cc5d9d86bcd1bba10f480e948a257d65056f
+data.int.bitwise: No mathlib4#1271 0743cc5d9d86bcd1bba10f480e948a257d65056f
 data.int.cast.basic: Yes mathlib4#641 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 data.int.cast.defs: Yes mathlib4#507 99e8971dc62f1f7ecf693d75e75fbbabd55849de
 data.int.cast.field: Yes mathlib4#1016 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
@@ -1382,7 +1382,7 @@ data.int.dvd.pow: Yes mathlib4#1087 b3f25363ae62cb169e72cd6b8b1ac97bacf21ca7
 data.int.gcd: Yes mathlib4#1183 d4f69d96f3532729da8ebb763f4bc26fcf640f06
 data.int.interval: 'No'
 data.int.least_greatest: Yes mathlib4#1003 3342d1b2178381196f818146ff79bc0e7ccd9e2d
-data.int.lemmas: 'No'
+data.int.lemmas: No mathlib4#1271 09597669f02422ed388036273d8848119699c22f
 data.int.log: 'No'
 data.int.modeq: 'No'
 data.int.nat_prime: Yes mathlib4#1264 422e70f7ce183d2900c586a8cda8381e788a0c62
@@ -1522,7 +1522,7 @@ data.nat.gcd.big_operators: 'No'
 data.nat.interval: 'No'
 data.nat.lattice: 'No'
 data.nat.log: Yes mathlib4#1089 11bb0c9152e5d14278fb0ac5e0be6d50e2c8fa05
-data.nat.modeq: No note 23 Dec don't start this until mathport has run again
+data.nat.modeq: 'No'
 data.nat.multiplicity: 'No'
 data.nat.nth: 'No'
 data.nat.order.basic: Yes mathlib4#907 655994e298904d7e5bbd1e18c95defd7b543eb94
