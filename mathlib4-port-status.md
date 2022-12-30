@@ -2292,7 +2292,7 @@ number_theory.zsqrtd.gaussian_int: 'No'
 number_theory.zsqrtd.to_real: 'No'
 order.antichain: Yes mathlib4#1206 207cfac9fcd06138865b5d04f7091e46d9320432
 order.antisymmetrization: Yes mathlib4#876 f1a2caaf51ef593799107fe9a8d5e411599f3996
-order.atoms: No mathlib4#1257 422e70f7ce183d2900c586a8cda8381e788a0c62
+order.atoms: Yes mathlib4#1257 422e70f7ce183d2900c586a8cda8381e788a0c62
 order.atoms.finite: 'No'
 order.basic: Yes mathlib4#348 d4f69d96f3532729da8ebb763f4bc26fcf640f06
 order.boolean_algebra: Yes mathlib4#794 39af7d3bf61a98e928812dbc3e16f4ea8b795ca3
