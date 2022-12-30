@@ -331,7 +331,7 @@ algebra.order.absolute_value: Yes mathlib4#974 fc2ed6f838ce7c9b7c7171e58d78eaf7b
 algebra.order.algebra: 'No'
 algebra.order.archimedean: 'No'
 algebra.order.complete_field: 'No'
-algebra.order.euclidean_absolute_value: 'No'
+algebra.order.euclidean_absolute_value: No mathlib4#1267 422e70f7ce183d2900c586a8cda8381e788a0c62
 algebra.order.field.basic: Yes mathlib4#1065 a59dad53320b73ef180174aae867addd707ef00e
 algebra.order.field.canonical.basic: Yes mathlib4#1018 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 algebra.order.field.canonical.defs: Yes mathlib4#985 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
@@ -1385,7 +1385,7 @@ data.int.least_greatest: Yes mathlib4#1003 3342d1b2178381196f818146ff79bc0e7ccd9
 data.int.lemmas: 'No'
 data.int.log: 'No'
 data.int.modeq: 'No'
-data.int.nat_prime: No mathlib4#1264 422e70f7ce183d2900c586a8cda8381e788a0c62
+data.int.nat_prime: Yes mathlib4#1264 422e70f7ce183d2900c586a8cda8381e788a0c62
 data.int.order.basic: Yes mathlib4#584 10b4e499f43088dd3bb7b5796184ad5216648ab1
 data.int.order.lemmas: Yes mathlib4#1002 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 data.int.order.units: Yes mathlib4#1082 d012cd09a9b256d870751284dd6a29882b0be105
