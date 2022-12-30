@@ -331,7 +331,7 @@ algebra.order.absolute_value: Yes mathlib4#974 fc2ed6f838ce7c9b7c7171e58d78eaf7b
 algebra.order.algebra: 'No'
 algebra.order.archimedean: 'No'
 algebra.order.complete_field: 'No'
-algebra.order.euclidean_absolute_value: No mathlib4#1267 422e70f7ce183d2900c586a8cda8381e788a0c62
+algebra.order.euclidean_absolute_value: Yes mathlib4#1267 422e70f7ce183d2900c586a8cda8381e788a0c62
 algebra.order.field.basic: Yes mathlib4#1065 a59dad53320b73ef180174aae867addd707ef00e
 algebra.order.field.canonical.basic: Yes mathlib4#1018 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 algebra.order.field.canonical.defs: Yes mathlib4#985 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
@@ -377,7 +377,7 @@ algebra.order.monoid.with_zero.basic: Yes mathlib4#851 dad7ecf9a1feae63e6e49f076
 algebra.order.monoid.with_zero.defs: Yes mathlib4#851 4dc134b97a3de65ef2ed881f3513d56260971562
 algebra.order.nonneg.field: 'No'
 algebra.order.nonneg.ring: No mathlib4#1260 422e70f7ce183d2900c586a8cda8381e788a0c62
-algebra.order.pi: No mathlib4#1259 422e70f7ce183d2900c586a8cda8381e788a0c62
+algebra.order.pi: Yes mathlib4#1259 422e70f7ce183d2900c586a8cda8381e788a0c62
 algebra.order.pointwise: 'No'
 algebra.order.positive.field: Yes mathlib4#1129 bbeb185db4ccee8ed07dc48449414ebfa39cb821
 algebra.order.positive.ring: Yes mathlib4#911 655994e298904d7e5bbd1e18c95defd7b543eb94
@@ -2553,7 +2553,7 @@ ring_theory.non_zero_divisors: 'No'
 ring_theory.norm: 'No'
 ring_theory.nullstellensatz: 'No'
 ring_theory.ore_localization.basic: 'No'
-ring_theory.ore_localization.ore_set: No mathlib4#1266 422e70f7ce183d2900c586a8cda8381e788a0c62
+ring_theory.ore_localization.ore_set: Yes mathlib4#1266 422e70f7ce183d2900c586a8cda8381e788a0c62
 ring_theory.perfection: 'No'
 ring_theory.polynomial.basic: 'No'
 ring_theory.polynomial.bernstein: 'No'
