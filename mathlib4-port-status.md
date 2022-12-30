@@ -2378,7 +2378,7 @@ order.hom.order: Yes mathlib4#1152 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 order.hom.set: Yes mathlib4#1059 198161d833f2c01498c39c266b0b3dbe2c7a8c07
 order.ideal: 'No'
 order.initial_seg: Yes mathlib4#1012 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
-order.interval: 'No'
+order.interval: No mathlib4#1272 09597669f02422ed388036273d8848119699c22f
 order.iterate: Yes mathlib4#648 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 order.jordan_holder: 'No'
 order.lattice: Yes mathlib4#642 a148d797a1094ab554ad4183a4ad6f130358ef64
