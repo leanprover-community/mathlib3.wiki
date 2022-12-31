@@ -1862,7 +1862,7 @@ group_theory.group_action.big_operators: 'No'
 group_theory.group_action.conj_act: 'No'
 group_theory.group_action.default: 'No'
 group_theory.group_action.defs: Yes mathlib4#854 dad7ecf9a1feae63e6e49f07619b7087403fb8d4
-group_theory.group_action.embedding: 'No'
+group_theory.group_action.embedding: No mathlib4#1277 a437a2499163d85d670479f69f625f461cc5fef9
 group_theory.group_action.fixing_subgroup: 'No'
 group_theory.group_action.group: Yes mathlib4#1146 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 group_theory.group_action.opposite: Yes mathlib4#1001 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
