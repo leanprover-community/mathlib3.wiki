@@ -1918,7 +1918,7 @@ group_theory.subsemigroup.basic: Yes mathlib4#1180 207cfac9fcd06138865b5d04f7091
 group_theory.subsemigroup.center: 'No'
 group_theory.subsemigroup.centralizer: 'No'
 group_theory.subsemigroup.membership: 'No'
-group_theory.subsemigroup.operations: No mathlib4#1235 207cfac9fcd06138865b5d04f7091e46d9320432
+group_theory.subsemigroup.operations: Yes mathlib4#1235 207cfac9fcd06138865b5d04f7091e46d9320432
 group_theory.sylow: 'No'
 group_theory.torsion: 'No'
 group_theory.transfer: 'No'
