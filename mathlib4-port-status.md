@@ -297,7 +297,7 @@ algebra.lie.universal_enveloping: 'No'
 algebra.lie.weights: 'No'
 algebra.linear_recurrence: 'No'
 algebra.module.algebra: 'No'
-algebra.module.basic: No mathlib4#1169 9116dd6709f303dcf781632e15fdef382b0fc579
+algebra.module.basic: Yes mathlib4#1169 9116dd6709f303dcf781632e15fdef382b0fc579
 algebra.module.big_operators: 'No'
 algebra.module.bimodule: 'No'
 algebra.module.dedekind_domain: 'No'
@@ -1710,7 +1710,7 @@ data.set.n_ary: Yes mathlib4#969 cf9386b56953fb40904843af98b7a80757bbe7f9
 data.set.opposite: Yes mathlib4#983 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 data.set.pairwise: Yes mathlib4#1175 207cfac9fcd06138865b5d04f7091e46d9320432
 data.set.pointwise.basic: No mathlib4#1188 207cfac9fcd06138865b5d04f7091e46d9320432
-  mathlib4#1188 waiting for scoped instance attributes
+  waiting for scoped instance attributes
 data.set.pointwise.big_operators: 'No'
 data.set.pointwise.finite: 'No'
 data.set.pointwise.interval: 'No'
@@ -1916,7 +1916,7 @@ group_theory.submonoid.membership: 'No'
 group_theory.submonoid.operations: No mathlib4#1281 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 group_theory.submonoid.pointwise: 'No'
 group_theory.subsemigroup.basic: Yes mathlib4#1180 207cfac9fcd06138865b5d04f7091e46d9320432
-group_theory.subsemigroup.center: No mathlib4#1278 a437a2499163d85d670479f69f625f461cc5fef9
+group_theory.subsemigroup.center: Yes mathlib4#1278 a437a2499163d85d670479f69f625f461cc5fef9
 group_theory.subsemigroup.centralizer: 'No'
 group_theory.subsemigroup.membership: 'No'
 group_theory.subsemigroup.operations: Yes mathlib4#1235 207cfac9fcd06138865b5d04f7091e46d9320432
@@ -2397,6 +2397,7 @@ order.monotone.monovary: 'No'
 order.monotone.odd: Yes mathlib4#1162 9116dd6709f303dcf781632e15fdef382b0fc579
 order.monotone.union: Yes mathlib4#1083 d012cd09a9b256d870751284dd6a29882b0be105
 order.omega_complete_partial_order: No mathlib4#1168 9116dd6709f303dcf781632e15fdef382b0fc579
+  blocked by lean4 issue 1937 (re simp)
 order.ord_continuous: Yes mathlib4#1241 207cfac9fcd06138865b5d04f7091e46d9320432
 order.order_iso_nat: 'No'
 order.partial_sups: 'No'
