@@ -1522,7 +1522,7 @@ data.nat.gcd.big_operators: 'No'
 data.nat.interval: 'No'
 data.nat.lattice: 'No'
 data.nat.log: Yes mathlib4#1089 11bb0c9152e5d14278fb0ac5e0be6d50e2c8fa05
-data.nat.modeq: 'No'
+data.nat.modeq: No mathlib4#1274 09597669f02422ed388036273d8848119699c22f
 data.nat.multiplicity: 'No'
 data.nat.nth: 'No'
 data.nat.order.basic: Yes mathlib4#907 655994e298904d7e5bbd1e18c95defd7b543eb94
