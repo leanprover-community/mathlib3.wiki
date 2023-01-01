@@ -1366,7 +1366,7 @@ data.fun_like.equiv: Yes mathlib4#541 f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
 data.fun_like.fintype: 'No'
 data.hash_map: 'No'
 data.holor: 'No'
-data.int.absolute_value: 'No'
+data.int.absolute_value: No mathlib4#1289 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
 data.int.associated: Yes mathlib4#1195 207cfac9fcd06138865b5d04f7091e46d9320432
 data.int.basic: Yes mathlib4#23 a148d797a1094ab554ad4183a4ad6f130358ef64
 data.int.bitwise: No mathlib4#1271 0743cc5d9d86bcd1bba10f480e948a257d65056f
