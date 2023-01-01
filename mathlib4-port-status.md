@@ -2372,7 +2372,7 @@ order.grade: 'No'
 order.heyting.basic: Yes mathlib4#793 4e42a9d0a79d151ee359c270e498b1a00cc6fa4e
 order.heyting.boundary: Yes mathlib4#844 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 order.heyting.hom: 'No'
-order.heyting.regular: No mathlib4#1269 09597669f02422ed388036273d8848119699c22f
+order.heyting.regular: Yes mathlib4#1269 09597669f02422ed388036273d8848119699c22f
 order.hom.basic: Yes mathlib4#804 62a5626868683c104774de8d85b9855234ac807c
 order.hom.bounded: No mathlib4#888 f1a2caaf51ef593799107fe9a8d5e411599f3996
 order.hom.complete_lattice: 'No'
