@@ -414,7 +414,7 @@ algebra.quotient: Yes mathlib4#643 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 algebra.regular.basic: Yes mathlib4#758 5cd3c25312f210fec96ba1edb2aebfb2ccf2010f
 algebra.regular.pow: Yes mathlib4#1248 46a64b5b4268c594af770c44d9e502afc6a515cb
 algebra.regular.smul: Yes mathlib4#1154 550b58538991c8977703fdeb7c9d51a5aa27df11
-algebra.ring.add_aut: No mathlib4#1284 a437a2499163d85d670479f69f625f461cc5fef9
+algebra.ring.add_aut: Yes mathlib4#1284 a437a2499163d85d670479f69f625f461cc5fef9
 algebra.ring.aut: Yes mathlib4#1228 207cfac9fcd06138865b5d04f7091e46d9320432
 algebra.ring.basic: Yes mathlib4#4 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 algebra.ring.boolean_ring: 'No'
@@ -1250,7 +1250,7 @@ data.bracket: Yes mathlib4#480 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.buffer.basic: 'No'
 data.buffer.parser.basic: 'No'
 data.buffer.parser.numeral: 'No'
-data.bundle: 'No'
+data.bundle: No mathlib4#1288 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
 data.char: Yes _ c4658a649d216f57e99621708b09dcb3dcccbd23
 data.complex.basic: 'No'
 data.complex.cardinality: 'No'
