@@ -2412,7 +2412,7 @@ order.rel_iso.basic: Yes mathlib4#772 76171581280d5b5d1e2d1f4f37e5420357bdc636
 order.rel_iso.group: Yes mathlib4#813 62a5626868683c104774de8d85b9855234ac807c
 order.rel_iso.set: Yes mathlib4#1005 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 order.semiconj_Sup: Yes mathlib4#1265 422e70f7ce183d2900c586a8cda8381e788a0c62
-order.succ_pred.basic: No mathlib4#1233 207cfac9fcd06138865b5d04f7091e46d9320432
+order.succ_pred.basic: Yes mathlib4#1233 207cfac9fcd06138865b5d04f7091e46d9320432
 order.succ_pred.interval_succ: 'No'
 order.succ_pred.limit: 'No'
 order.succ_pred.linear_locally_finite: 'No'
