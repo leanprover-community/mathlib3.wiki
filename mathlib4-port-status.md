@@ -311,7 +311,7 @@ algebra.module.opposites: 'No'
 algebra.module.pi: 'No'
 algebra.module.pid: 'No'
 algebra.module.pointwise_pi: 'No'
-algebra.module.prod: 'No'
+algebra.module.prod: No mathlib4#1282 a437a2499163d85d670479f69f625f461cc5fef9
 algebra.module.projective: 'No'
 algebra.module.submodule.basic: 'No'
 algebra.module.submodule.bilinear: 'No'
