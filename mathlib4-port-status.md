@@ -868,7 +868,7 @@ category_theory.enriched.basic: 'No'
 category_theory.epi_mono: 'No'
 category_theory.eq_to_hom: 'No'
 category_theory.equivalence: 'No'
-category_theory.essential_image: No mathlib4#1132 550b58538991c8977703fdeb7c9d51a5aa27df11
+category_theory.essential_image: Yes mathlib4#1132 550b58538991c8977703fdeb7c9d51a5aa27df11
 category_theory.essentially_small: 'No'
 category_theory.extensive: 'No'
 category_theory.filtered: 'No'
