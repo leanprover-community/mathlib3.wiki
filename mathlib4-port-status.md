@@ -1384,7 +1384,7 @@ data.int.interval: 'No'
 data.int.least_greatest: Yes mathlib4#1003 3342d1b2178381196f818146ff79bc0e7ccd9e2d
 data.int.lemmas: No mathlib4#1271 09597669f02422ed388036273d8848119699c22f
 data.int.log: 'No'
-data.int.modeq: 'No'
+data.int.modeq: No mathlib4#1285 ffc3730d545623aedf5d5bd46a3153cbf41f6c2c
 data.int.nat_prime: Yes mathlib4#1264 422e70f7ce183d2900c586a8cda8381e788a0c62
 data.int.order.basic: Yes mathlib4#584 10b4e499f43088dd3bb7b5796184ad5216648ab1
 data.int.order.lemmas: Yes mathlib4#1002 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
