@@ -2629,7 +2629,7 @@ set_theory.cardinal.continuum: 'No'
 set_theory.cardinal.divisibility: 'No'
 set_theory.cardinal.finite: 'No'
 set_theory.cardinal.ordinal: 'No'
-set_theory.cardinal.schroeder_bernstein: 'No'
+set_theory.cardinal.schroeder_bernstein: No mathlib4#1296 1e05171a5e8cf18d98d9cf7b207540acb044acae
 set_theory.game.basic: 'No'
 set_theory.game.birthday: 'No'
 set_theory.game.domineering: 'No'
