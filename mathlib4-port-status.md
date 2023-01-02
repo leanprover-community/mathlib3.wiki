@@ -1546,7 +1546,7 @@ data.nat.succ_pred: 'No'
 data.nat.totient: 'No'
 data.nat.units: Yes mathlib4#805 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 data.nat.upto: Yes mathlib4#1020 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
-data.nat.with_bot: No mathlib4#1255 46a64b5b4268c594af770c44d9e502afc6a515cb
+data.nat.with_bot: Yes mathlib4#1255 46a64b5b4268c594af770c44d9e502afc6a515cb
 data.num.basic: Yes mathlib4#607 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.num.bitwise: 'No'
 data.num.lemmas: 'No'
