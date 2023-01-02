@@ -1383,7 +1383,7 @@ data.int.dvd.pow: Yes mathlib4#1087 b3f25363ae62cb169e72cd6b8b1ac97bacf21ca7
 data.int.gcd: Yes mathlib4#1183 d4f69d96f3532729da8ebb763f4bc26fcf640f06
 data.int.interval: 'No'
 data.int.least_greatest: Yes mathlib4#1003 3342d1b2178381196f818146ff79bc0e7ccd9e2d
-data.int.lemmas: No mathlib4#1271 09597669f02422ed388036273d8848119699c22f
+data.int.lemmas: Yes mathlib4#1271 09597669f02422ed388036273d8848119699c22f
 data.int.log: 'No'
 data.int.modeq: Yes mathlib4#1285 ffc3730d545623aedf5d5bd46a3153cbf41f6c2c
 data.int.nat_prime: Yes mathlib4#1264 422e70f7ce183d2900c586a8cda8381e788a0c62
