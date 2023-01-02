@@ -179,7 +179,7 @@ algebra.euclidean_domain.instances: Yes mathlib4#959 cf9386b56953fb40904843af98b
 algebra.field.basic: Yes mathlib4#975 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 algebra.field.defs: Yes mathlib4#668 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 algebra.field.opposite: Yes mathlib4#1049 aba57d4d3dae35460225919dcd82fe91355162f9
-algebra.field.power: No mathlib4#1305 1e05171a5e8cf18d98d9cf7b207540acb044acae
+algebra.field.power: Yes mathlib4#1305 1e05171a5e8cf18d98d9cf7b207540acb044acae
 algebra.free: 'No'
 algebra.free_algebra: 'No'
 algebra.free_monoid.basic: 'No'
@@ -2412,7 +2412,7 @@ order.rel_iso.group: Yes mathlib4#813 62a5626868683c104774de8d85b9855234ac807c
 order.rel_iso.set: Yes mathlib4#1005 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 order.semiconj_Sup: Yes mathlib4#1265 422e70f7ce183d2900c586a8cda8381e788a0c62
 order.succ_pred.basic: Yes mathlib4#1233 207cfac9fcd06138865b5d04f7091e46d9320432
-order.succ_pred.interval_succ: No mathlib4#1301 1e05171a5e8cf18d98d9cf7b207540acb044acae
+order.succ_pred.interval_succ: Yes mathlib4#1301 1e05171a5e8cf18d98d9cf7b207540acb044acae
 order.succ_pred.limit: No mathlib4#1300 1e05171a5e8cf18d98d9cf7b207540acb044acae
 order.succ_pred.linear_locally_finite: 'No'
 order.succ_pred.relation: Yes mathlib4#1295 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
@@ -2628,7 +2628,7 @@ set_theory.cardinal.continuum: 'No'
 set_theory.cardinal.divisibility: 'No'
 set_theory.cardinal.finite: 'No'
 set_theory.cardinal.ordinal: 'No'
-set_theory.cardinal.schroeder_bernstein: No mathlib4#1296 1e05171a5e8cf18d98d9cf7b207540acb044acae
+set_theory.cardinal.schroeder_bernstein: Yes mathlib4#1296 1e05171a5e8cf18d98d9cf7b207540acb044acae
 set_theory.game.basic: 'No'
 set_theory.game.birthday: 'No'
 set_theory.game.domineering: 'No'
