@@ -1161,7 +1161,7 @@ combinatorics.quiver.connected_component: Yes mathlib4#836 70d50ecfd4900dd6d328d
 combinatorics.quiver.path: Yes mathlib4#811 62a5626868683c104774de8d85b9855234ac807c
 combinatorics.quiver.push: Yes mathlib4#868 9b2660e1b25419042c8da10bf411aa3c67f14383
 combinatorics.quiver.subquiver: Yes mathlib4#828 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-combinatorics.quiver.symmetric: 'No'
+combinatorics.quiver.symmetric: Yes mathlib4#971 706d88f2b8fdfeb0b22796433d7a6c1a010af9f2
 combinatorics.set_family.compression.down: 'No'
 combinatorics.set_family.compression.uv: 'No'
 combinatorics.set_family.harris_kleitman: 'No'
