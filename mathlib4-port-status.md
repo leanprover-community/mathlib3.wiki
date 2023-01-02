@@ -339,7 +339,7 @@ algebra.order.field.defs: Yes mathlib4#905 655994e298904d7e5bbd1e18c95defd7b543e
 algebra.order.field.inj_surj: Yes mathlib4#1017 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 algebra.order.field.pi: 'No'
 algebra.order.field.power: No mathlib4#1256 422e70f7ce183d2900c586a8cda8381e788a0c62
-algebra.order.floor: 'No'
+algebra.order.floor: No mathlib4#1304 1e05171a5e8cf18d98d9cf7b207540acb044acae
 algebra.order.group.abs: Yes mathlib4#896 a95b16cbade0f938fc24abd05412bde1e84bab9b
 algebra.order.group.bounds: Yes mathlib4#1069 d012cd09a9b256d870751284dd6a29882b0be105
 algebra.order.group.defs: Yes mathlib4#869 f1a2caaf51ef593799107fe9a8d5e411599f3996
@@ -1669,7 +1669,7 @@ data.real.pointwise: 'No'
 data.real.sign: 'No'
 data.real.sqrt: 'No'
 data.rel: Yes mathlib4#1134 706d88f2b8fdfeb0b22796433d7a6c1a010af9f2
-data.semiquot: No mathlib4#1275 09597669f02422ed388036273d8848119699c22f
+data.semiquot: Yes mathlib4#1275 09597669f02422ed388036273d8848119699c22f
 data.seq.computation: No mathlib4#1216 207cfac9fcd06138865b5d04f7091e46d9320432
 data.seq.parallel: 'No'
 data.seq.seq: 'No'
