@@ -228,7 +228,7 @@ algebra.group_with_zero.default: No do not port default files
 algebra.group_with_zero.defs: Yes mathlib4#4 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
 algebra.group_with_zero.divisibility: Yes mathlib4#870 f1a2caaf51ef593799107fe9a8d5e411599f3996
 algebra.group_with_zero.inj_surj: Yes mathlib4#722 a148d797a1094ab554ad4183a4ad6f130358ef64
-algebra.group_with_zero.power: No mathlib4#1261 46a64b5b4268c594af770c44d9e502afc6a515cb
+algebra.group_with_zero.power: Yes mathlib4#1251 46a64b5b4268c594af770c44d9e502afc6a515cb
 algebra.group_with_zero.semiconj: Yes mathlib4#757 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 algebra.group_with_zero.units.basic: Yes mathlib4#735 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 algebra.group_with_zero.units.lemmas: Yes mathlib4#920 4dc134b97a3de65ef2ed881f3513d56260971562
@@ -1546,8 +1546,7 @@ data.nat.succ_pred: 'No'
 data.nat.totient: 'No'
 data.nat.units: Yes mathlib4#805 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 data.nat.upto: Yes mathlib4#1020 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
-data.nat.with_bot: No mathlib4#1255 46a64b5b4268c594af770c44d9e502afc6a515cb depends
-  on tauto
+data.nat.with_bot: No mathlib4#1255 46a64b5b4268c594af770c44d9e502afc6a515cb
 data.num.basic: Yes mathlib4#607 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.num.bitwise: 'No'
 data.num.lemmas: 'No'
