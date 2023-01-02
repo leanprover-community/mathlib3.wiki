@@ -2322,7 +2322,7 @@ order.category.Semilattice: 'No'
 order.category.omega_complete_partial_order: 'No'
 order.chain: Yes mathlib4#1205 207cfac9fcd06138865b5d04f7091e46d9320432
 order.circular: No waiting on tauto; WIP @thorimur
-order.closure: No mathlib4#1263 422e70f7ce183d2900c586a8cda8381e788a0c62
+order.closure: Yes mathlib4#1263 422e70f7ce183d2900c586a8cda8381e788a0c62
 order.compactly_generated: 'No'
 order.compare: Yes mathlib4#569 c4658a649d216f57e99621708b09dcb3dcccbd23
 order.complete_boolean_algebra: Yes mathlib4#1107 c5c7e2760814660967bc27f0de95d190a22297f3
