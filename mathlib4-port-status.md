@@ -1369,7 +1369,7 @@ data.holor: 'No'
 data.int.absolute_value: Yes mathlib4#1289 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
 data.int.associated: Yes mathlib4#1195 207cfac9fcd06138865b5d04f7091e46d9320432
 data.int.basic: Yes mathlib4#23 a148d797a1094ab554ad4183a4ad6f130358ef64
-data.int.bitwise: No mathlib4#1271 0743cc5d9d86bcd1bba10f480e948a257d65056f
+data.int.bitwise: Yes mathlib4#1159 0743cc5d9d86bcd1bba10f480e948a257d65056f
 data.int.cast.basic: Yes mathlib4#641 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 data.int.cast.defs: Yes mathlib4#507 99e8971dc62f1f7ecf693d75e75fbbabd55849de
 data.int.cast.field: Yes mathlib4#1016 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
@@ -2416,7 +2416,7 @@ order.succ_pred.basic: Yes mathlib4#1233 207cfac9fcd06138865b5d04f7091e46d932043
 order.succ_pred.interval_succ: 'No'
 order.succ_pred.limit: 'No'
 order.succ_pred.linear_locally_finite: 'No'
-order.succ_pred.relation: 'No'
+order.succ_pred.relation: No mathlib4#1295 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
 order.sup_indep: 'No'
 order.symm_diff: Yes mathlib4#842 6eb334bd8f3433d5b08ba156b8ec3e6af47e1904
 order.synonym: Yes mathlib4#562 c4658a649d216f57e99621708b09dcb3dcccbd23
