@@ -338,7 +338,7 @@ algebra.order.field.canonical.defs: Yes mathlib4#985 fc2ed6f838ce7c9b7c7171e58d7
 algebra.order.field.defs: Yes mathlib4#905 655994e298904d7e5bbd1e18c95defd7b543eb94
 algebra.order.field.inj_surj: Yes mathlib4#1017 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 algebra.order.field.pi: 'No'
-algebra.order.field.power: No mathlib4#1256 422e70f7ce183d2900c586a8cda8381e788a0c62
+algebra.order.field.power: Yes mathlib4#1256 422e70f7ce183d2900c586a8cda8381e788a0c62
 algebra.order.floor: No mathlib4#1304 1e05171a5e8cf18d98d9cf7b207540acb044acae
 algebra.order.group.abs: Yes mathlib4#896 a95b16cbade0f938fc24abd05412bde1e84bab9b
 algebra.order.group.bounds: Yes mathlib4#1069 d012cd09a9b256d870751284dd6a29882b0be105
@@ -1917,7 +1917,7 @@ group_theory.submonoid.operations: No mathlib4#1281 ba2245edf0c8bb155f1569fd9b94
 group_theory.submonoid.pointwise: 'No'
 group_theory.subsemigroup.basic: Yes mathlib4#1180 207cfac9fcd06138865b5d04f7091e46d9320432
 group_theory.subsemigroup.center: Yes mathlib4#1278 a437a2499163d85d670479f69f625f461cc5fef9
-group_theory.subsemigroup.centralizer: No mathlib4#1286 ffc3730d545623aedf5d5bd46a3153cbf41f6c2c
+group_theory.subsemigroup.centralizer: Yes mathlib4#1286 ffc3730d545623aedf5d5bd46a3153cbf41f6c2c
 group_theory.subsemigroup.membership: 'No'
 group_theory.subsemigroup.operations: Yes mathlib4#1235 207cfac9fcd06138865b5d04f7091e46d9320432
 group_theory.sylow: 'No'
@@ -2415,7 +2415,7 @@ order.succ_pred.basic: Yes mathlib4#1233 207cfac9fcd06138865b5d04f7091e46d932043
 order.succ_pred.interval_succ: No mathlib4#1301 1e05171a5e8cf18d98d9cf7b207540acb044acae
 order.succ_pred.limit: No mathlib4#1300 1e05171a5e8cf18d98d9cf7b207540acb044acae
 order.succ_pred.linear_locally_finite: 'No'
-order.succ_pred.relation: No mathlib4#1295 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
+order.succ_pred.relation: Yes mathlib4#1295 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
 order.sup_indep: 'No'
 order.symm_diff: Yes mathlib4#842 6eb334bd8f3433d5b08ba156b8ec3e6af47e1904
 order.synonym: Yes mathlib4#562 c4658a649d216f57e99621708b09dcb3dcccbd23
