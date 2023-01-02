@@ -1376,7 +1376,7 @@ data.int.cast.field: Yes mathlib4#1016 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 data.int.cast.lemmas: Yes mathlib4#995 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 data.int.cast.prod: Yes mathlib4#1015 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 data.int.char_zero: Yes mathlib4#1029 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
-data.int.conditionally_complete_order: No mathlib4#1299 1e05171a5e8cf18d98d9cf7b207540acb044acae
+data.int.conditionally_complete_order: Yes mathlib4#1299 1e05171a5e8cf18d98d9cf7b207540acb044acae
 data.int.div: Yes mathlib4#1011 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 data.int.dvd.basic: Yes mathlib4#996 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 data.int.dvd.pow: Yes mathlib4#1087 b3f25363ae62cb169e72cd6b8b1ac97bacf21ca7
