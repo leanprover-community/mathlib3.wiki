@@ -406,7 +406,7 @@ algebra.pempty_instances: Yes mathlib4#615 c3019c79074b0619edb4b27553a91b2e82242
 algebra.periodic: 'No'
 algebra.polynomial.big_operators: 'No'
 algebra.polynomial.group_ring_action: 'No'
-algebra.punit_instances: 'No'
+algebra.punit_instances: No mathlib4#1319 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
 algebra.quadratic_discriminant: 'No'
 algebra.quandle: 'No'
 algebra.quaternion: 'No'
