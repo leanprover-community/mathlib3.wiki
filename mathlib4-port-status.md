@@ -1004,6 +1004,7 @@ category_theory.linear.yoneda: 'No'
 category_theory.localization.construction: 'No'
 category_theory.localization.opposite: 'No'
 category_theory.localization.predicate: 'No'
+category_theory.mittag_leffler: 'No'
 category_theory.monad.adjunction: 'No'
 category_theory.monad.algebra: 'No'
 category_theory.monad.basic: 'No'
@@ -2338,7 +2339,7 @@ order.default: No do not port default files
 order.directed: Yes mathlib4#963 cf9386b56953fb40904843af98b7a80757bbe7f9
 order.disjoint: Yes mathlib4#773 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 order.disjointed: 'No'
-order.extension.linear: 'No'
+order.extension.linear: No mathlib4#1309 9830a300340708eaa85d477c3fb96dd25f9468a5
 order.extension.well: 'No'
 order.filter.archimedean: 'No'
 order.filter.at_top_bot: 'No'
