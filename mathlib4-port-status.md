@@ -1847,7 +1847,7 @@ group_theory.commensurable: 'No'
 group_theory.commutator: 'No'
 group_theory.commuting_probability: 'No'
 group_theory.complement: 'No'
-group_theory.congruence: 'No'
+group_theory.congruence: No mathlib4#1316 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
 group_theory.coset: 'No'
 group_theory.divisible: 'No'
 group_theory.double_coset: 'No'
@@ -1909,7 +1909,7 @@ group_theory.specific_groups.quaternion: 'No'
 group_theory.subgroup.basic: 'No'
 group_theory.subgroup.pointwise: 'No'
 group_theory.submonoid.basic: Yes mathlib4#1224 207cfac9fcd06138865b5d04f7091e46d9320432
-group_theory.submonoid.center: 'No'
+group_theory.submonoid.center: No mathlib4#1315 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
 group_theory.submonoid.centralizer: 'No'
 group_theory.submonoid.default: 'No'
 group_theory.submonoid.inverses: 'No'
@@ -2414,7 +2414,7 @@ order.rel_iso.set: Yes mathlib4#1005 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 order.semiconj_Sup: Yes mathlib4#1265 422e70f7ce183d2900c586a8cda8381e788a0c62
 order.succ_pred.basic: Yes mathlib4#1233 207cfac9fcd06138865b5d04f7091e46d9320432
 order.succ_pred.interval_succ: Yes mathlib4#1301 1e05171a5e8cf18d98d9cf7b207540acb044acae
-order.succ_pred.limit: No mathlib4#1300 1e05171a5e8cf18d98d9cf7b207540acb044acae
+order.succ_pred.limit: Yes mathlib4#1300 1e05171a5e8cf18d98d9cf7b207540acb044acae
 order.succ_pred.linear_locally_finite: 'No'
 order.succ_pred.relation: Yes mathlib4#1295 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
 order.sup_indep: 'No'
