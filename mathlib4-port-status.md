@@ -308,7 +308,8 @@ algebra.module.injective: 'No'
 algebra.module.linear_map: 'No'
 algebra.module.localized_module: 'No'
 algebra.module.opposites: 'No'
-algebra.module.pi: No mathlib4#1283 a437a2499163d85d670479f69f625f461cc5fef9
+algebra.module.pi: No mathlib4#1283 a437a2499163d85d670479f69f625f461cc5fef9 wait
+  for 3 Jan lean commit 70a6c06eef060d8e14869e2848749287e5364742
 algebra.module.pid: 'No'
 algebra.module.pointwise_pi: 'No'
 algebra.module.prod: Yes mathlib4#1282 a437a2499163d85d670479f69f625f461cc5fef9
