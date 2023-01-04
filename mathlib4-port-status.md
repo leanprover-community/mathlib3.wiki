@@ -360,6 +360,7 @@ algebra.order.hom.ring: 'No'
 algebra.order.interval: 'No'
 algebra.order.invertible: Yes mathlib4#1006 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 algebra.order.lattice_group: No mathlib4#934 10b4e499f43088dd3bb7b5796184ad5216648ab1
+  Blocked by mathlib4#1149 Issue with to_additive
 algebra.order.module: 'No'
 algebra.order.monoid.basic: Yes mathlib4#872 9b2660e1b25419042c8da10bf411aa3c67f14383
 algebra.order.monoid.cancel.basic: Yes mathlib4#883 f1a2caaf51ef593799107fe9a8d5e411599f3996
