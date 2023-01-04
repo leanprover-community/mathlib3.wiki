@@ -1914,7 +1914,7 @@ group_theory.subgroup.basic: 'No'
 group_theory.subgroup.pointwise: 'No'
 group_theory.submonoid.basic: Yes mathlib4#1224 207cfac9fcd06138865b5d04f7091e46d9320432
 group_theory.submonoid.center: Yes mathlib4#1315 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
-group_theory.submonoid.centralizer: 'No'
+group_theory.submonoid.centralizer: No mathlib4#1324 44b58b42794e5abe2bf86397c38e26b587e07e59
 group_theory.submonoid.default: 'No'
 group_theory.submonoid.inverses: 'No'
 group_theory.submonoid.membership: 'No'
