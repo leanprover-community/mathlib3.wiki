@@ -1695,7 +1695,7 @@ data.set.intervals.disjoint: Yes mathlib4#1198 207cfac9fcd06138865b5d04f7091e46d
 data.set.intervals.group: Yes mathlib4#1038 aba57d4d3dae35460225919dcd82fe91355162f9
 data.set.intervals.infinite: 'No'
 data.set.intervals.instances: No mathlib4#1068 d012cd09a9b256d870751284dd6a29882b0be105
-data.set.intervals.iso_Ioo: 'No'
+data.set.intervals.iso_Ioo: No Waiting on tactic field_simp
 data.set.intervals.monoid: Yes mathlib4#1039 aba57d4d3dae35460225919dcd82fe91355162f9
 data.set.intervals.monotone: Yes mathlib4#1294 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
 data.set.intervals.ord_connected: Yes mathlib4#1186 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
@@ -1792,7 +1792,10 @@ field_theory.is_alg_closed.basic: 'No'
 field_theory.is_alg_closed.classification: 'No'
 field_theory.krull_topology: 'No'
 field_theory.laurent: 'No'
-field_theory.minpoly: 'No'
+field_theory.minpoly.basic: 'No'
+field_theory.minpoly.default: 'No'
+field_theory.minpoly.field: 'No'
+field_theory.minpoly.gcd_monoid: 'No'
 field_theory.mv_polynomial: 'No'
 field_theory.normal: 'No'
 field_theory.perfect_closure: 'No'
@@ -1910,7 +1913,7 @@ group_theory.specific_groups.quaternion: 'No'
 group_theory.subgroup.basic: 'No'
 group_theory.subgroup.pointwise: 'No'
 group_theory.submonoid.basic: Yes mathlib4#1224 207cfac9fcd06138865b5d04f7091e46d9320432
-group_theory.submonoid.center: No mathlib4#1315 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
+group_theory.submonoid.center: Yes mathlib4#1315 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
 group_theory.submonoid.centralizer: 'No'
 group_theory.submonoid.default: 'No'
 group_theory.submonoid.inverses: 'No'
@@ -2395,7 +2398,7 @@ order.minimal: 'No'
 order.modular_lattice: Yes mathlib4#1234 207cfac9fcd06138865b5d04f7091e46d9320432
 order.monotone.basic: Yes mathlib4#947 ac5a7cec422c3909db52e13dde2e729657d19b0e
 order.monotone.extension: Yes mathlib4#1262 422e70f7ce183d2900c586a8cda8381e788a0c62
-order.monotone.monovary: 'No'
+order.monotone.monovary: Yes mathlib4#1085 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
 order.monotone.odd: Yes mathlib4#1162 9116dd6709f303dcf781632e15fdef382b0fc579
 order.monotone.union: Yes mathlib4#1083 d012cd09a9b256d870751284dd6a29882b0be105
 order.omega_complete_partial_order: No mathlib4#1168 9116dd6709f303dcf781632e15fdef382b0fc579
