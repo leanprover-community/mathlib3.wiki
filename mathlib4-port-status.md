@@ -1633,7 +1633,7 @@ data.qpf.univariate.basic: 'No'
 data.quot: Yes mathlib4#559 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 data.rat.basic: Yes mathlib4#998 a59dad53320b73ef180174aae867addd707ef00e
 data.rat.big_operators: 'No'
-data.rat.cast: No mathlib4#1261 422e70f7ce183d2900c586a8cda8381e788a0c62
+data.rat.cast: Yes mathlib4#1261 422e70f7ce183d2900c586a8cda8381e788a0c62
 data.rat.default: 'No'
 data.rat.defs: Yes mathlib4#733 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 data.rat.denumerable: 'No'
@@ -1641,7 +1641,7 @@ data.rat.encodable: 'No'
 data.rat.floor: 'No'
 data.rat.init: Yes mathlib4#695 f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
 data.rat.lemmas: Yes mathlib4#1138 550b58538991c8977703fdeb7c9d51a5aa27df11
-data.rat.meta_defs: 'No'
+data.rat.meta_defs: No mathlib4#1328 44b58b42794e5abe2bf86397c38e26b587e07e59
 data.rat.nnrat: 'No'
 data.rat.order: Yes mathlib4#733 a59dad53320b73ef180174aae867addd707ef00e
 data.rat.sqrt: Yes mathlib4#1252 46a64b5b4268c594af770c44d9e502afc6a515cb
