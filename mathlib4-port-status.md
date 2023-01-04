@@ -309,8 +309,7 @@ algebra.module.injective: 'No'
 algebra.module.linear_map: 'No'
 algebra.module.localized_module: 'No'
 algebra.module.opposites: 'No'
-algebra.module.pi: No mathlib4#1283 a437a2499163d85d670479f69f625f461cc5fef9 wait
-  for 3 Jan lean commit 70a6c06eef060d8e14869e2848749287e5364742
+algebra.module.pi: No mathlib4#1283 a437a2499163d85d670479f69f625f461cc5fef9
 algebra.module.pid: 'No'
 algebra.module.pointwise_pi: 'No'
 algebra.module.prod: Yes mathlib4#1282 a437a2499163d85d670479f69f625f461cc5fef9
@@ -1255,7 +1254,7 @@ data.bracket: Yes mathlib4#480 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.buffer.basic: 'No'
 data.buffer.parser.basic: 'No'
 data.buffer.parser.numeral: 'No'
-data.bundle: No mathlib4#1288 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
+data.bundle: Yes mathlib4#1288 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
 data.char: Yes _ c4658a649d216f57e99621708b09dcb3dcccbd23
 data.complex.basic: 'No'
 data.complex.cardinality: 'No'
