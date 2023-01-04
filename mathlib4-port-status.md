@@ -1579,7 +1579,7 @@ data.pnat.defs: Yes mathlib4#604 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.pnat.factors: 'No'
 data.pnat.find: Yes mathlib4#1220 207cfac9fcd06138865b5d04f7091e46d9320432
 data.pnat.interval: 'No'
-data.pnat.prime: No mathlib4#1270 09597669f02422ed388036273d8848119699c22f
+data.pnat.prime: Yes mathlib4#1270 09597669f02422ed388036273d8848119699c22f
 data.pnat.xgcd: 'No'
 data.polynomial.algebra_map: 'No'
 data.polynomial.basic: 'No'
