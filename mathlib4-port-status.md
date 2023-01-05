@@ -1433,7 +1433,7 @@ data.list.nodup: 'No'
 data.list.nodup_equiv_fin: 'No'
 data.list.of_fn: 'No'
 data.list.pairwise: 'No'
-data.list.palindrome: No mathlib4#1356 5a3e819569b0f12cbec59d740a2613018e7b8eec
+data.list.palindrome: Yes mathlib4#1356 5a3e819569b0f12cbec59d740a2613018e7b8eec
 data.list.perm: 'No'
 data.list.permutation: 'No'
 data.list.prime: 'No'
@@ -1445,7 +1445,7 @@ data.list.sections: 'No'
 data.list.sigma: 'No'
 data.list.sort: 'No'
 data.list.sublists: 'No'
-data.list.tfae: No mathlib4#1354 5a3e819569b0f12cbec59d740a2613018e7b8eec
+data.list.tfae: Yes mathlib4#1354 5a3e819569b0f12cbec59d740a2613018e7b8eec
 data.list.zip: 'No'
 data.matrix.basic: 'No'
 data.matrix.basis: 'No'
@@ -2336,7 +2336,7 @@ order.compare: Yes mathlib4#569 c4658a649d216f57e99621708b09dcb3dcccbd23
 order.complete_boolean_algebra: Yes mathlib4#1107 c5c7e2760814660967bc27f0de95d190a22297f3
 order.complete_lattice: Yes mathlib4#1053 aba57d4d3dae35460225919dcd82fe91355162f9
 order.complete_lattice_intervals: Yes mathlib4#1242 207cfac9fcd06138865b5d04f7091e46d9320432
-order.concept: No mathlib4#1355 1e05171a5e8cf18d98d9cf7b207540acb044acae
+order.concept: Yes mathlib4#1355 1e05171a5e8cf18d98d9cf7b207540acb044acae
 order.conditionally_complete_lattice.basic: Yes _ 207cfac9fcd06138865b5d04f7091e46d9320432
 order.conditionally_complete_lattice.finset: 'No'
 order.conditionally_complete_lattice.group: Yes mathlib4#1253 46a64b5b4268c594af770c44d9e502afc6a515cb
