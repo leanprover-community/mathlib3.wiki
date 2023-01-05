@@ -1247,7 +1247,7 @@ data.analysis.topology: 'No'
 data.array.lemmas: 'No'
 data.bitvec.basic: 'No'
 data.bitvec.core: 'No'
-data.bool.all_any: 'No'
+data.bool.all_any: No mathlib4#1357 5a3e819569b0f12cbec59d740a2613018e7b8eec
 data.bool.basic: Yes mathlib4#534 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.bool.count: 'No'
 data.bool.set: Yes mathlib4#960 cf9386b56953fb40904843af98b7a80757bbe7f9
