@@ -457,7 +457,7 @@ algebra.star.unitary: 'No'
 algebra.support: 'No'
 algebra.symmetrized: 'No'
 algebra.triv_sq_zero_ext: 'No'
-algebra.tropical.basic: No mathlib4#1165 9116dd6709f303dcf781632e15fdef382b0fc579
+algebra.tropical.basic: Yes mathlib4#1165 9116dd6709f303dcf781632e15fdef382b0fc579
 algebra.tropical.big_operators: 'No'
 algebra.tropical.lattice: 'No'
 algebraic_geometry.AffineScheme: 'No'
