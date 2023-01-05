@@ -1546,7 +1546,7 @@ data.nat.psub: Yes mathlib4#806 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 data.nat.set: Yes mathlib4#961 cf9386b56953fb40904843af98b7a80757bbe7f9
 data.nat.size: Yes mathlib4#1140 550b58538991c8977703fdeb7c9d51a5aa27df11
 data.nat.sqrt: Yes mathlib4#1142 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
-data.nat.sqrt_norm_num: 'No'
+data.nat.sqrt_norm_num: No meta code, do not port directly, instead rewrite the tactic
 data.nat.squarefree: 'No'
 data.nat.succ_pred: 'No'
 data.nat.totient: 'No'
@@ -2336,7 +2336,7 @@ order.compare: Yes mathlib4#569 c4658a649d216f57e99621708b09dcb3dcccbd23
 order.complete_boolean_algebra: Yes mathlib4#1107 c5c7e2760814660967bc27f0de95d190a22297f3
 order.complete_lattice: Yes mathlib4#1053 aba57d4d3dae35460225919dcd82fe91355162f9
 order.complete_lattice_intervals: Yes mathlib4#1242 207cfac9fcd06138865b5d04f7091e46d9320432
-order.concept: No mathlib4#1307 1e05171a5e8cf18d98d9cf7b207540acb044acae
+order.concept: No mathlib4#1355 1e05171a5e8cf18d98d9cf7b207540acb044acae
 order.conditionally_complete_lattice.basic: Yes _ 207cfac9fcd06138865b5d04f7091e46d9320432
 order.conditionally_complete_lattice.finset: 'No'
 order.conditionally_complete_lattice.group: Yes mathlib4#1253 46a64b5b4268c594af770c44d9e502afc6a515cb
