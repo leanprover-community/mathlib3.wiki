@@ -1404,7 +1404,8 @@ data.json: 'No'
 data.lazy_list: Yes mathlib4#686 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
 data.lazy_list.basic: 'No'
 data.list.alist: 'No'
-data.list.basic: No mathlib4#966 only needs linter fixes!
+data.list.basic: Yes _ cf9386b56953fb40904843af98b7a80757bbe7f9 mathlib4#966 only
+  needs linter fixes!
 data.list.big_operators.basic: 'No'
 data.list.big_operators.lemmas: 'No'
 data.list.chain: 'No'
