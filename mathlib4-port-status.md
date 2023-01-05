@@ -1420,7 +1420,7 @@ data.list.fin_range: 'No'
 data.list.forall2: 'No'
 data.list.func: Yes mathlib4#1048 aba57d4d3dae35460225919dcd82fe91355162f9
 data.list.indexes: 'No'
-data.list.infix: No mathlib4#1350 6d0adfa76594f304b4650d098273d4366edeb61b
+data.list.infix: Yes mathlib4#1350 6d0adfa76594f304b4650d098273d4366edeb61b
 data.list.intervals: 'No'
 data.list.join: 'No'
 data.list.lattice: 'No'
