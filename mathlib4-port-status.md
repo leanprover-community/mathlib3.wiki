@@ -1445,7 +1445,7 @@ data.list.sections: 'No'
 data.list.sigma: 'No'
 data.list.sort: 'No'
 data.list.sublists: 'No'
-data.list.tfae: 'No'
+data.list.tfae: No mathlib4#1354 5a3e819569b0f12cbec59d740a2613018e7b8eec
 data.list.zip: 'No'
 data.matrix.basic: 'No'
 data.matrix.basis: 'No'
