@@ -459,7 +459,7 @@ algebra.symmetrized: 'No'
 algebra.triv_sq_zero_ext: 'No'
 algebra.tropical.basic: Yes mathlib4#1165 9116dd6709f303dcf781632e15fdef382b0fc579
 algebra.tropical.big_operators: 'No'
-algebra.tropical.lattice: No mathlib4#1349 6d0adfa76594f304b4650d098273d4366edeb61b
+algebra.tropical.lattice: Yes mathlib4#1349 6d0adfa76594f304b4650d098273d4366edeb61b
 algebraic_geometry.AffineScheme: 'No'
 algebraic_geometry.Gamma_Spec_adjunction: 'No'
 algebraic_geometry.Scheme: 'No'
@@ -1546,7 +1546,7 @@ data.nat.psub: Yes mathlib4#806 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 data.nat.set: Yes mathlib4#961 cf9386b56953fb40904843af98b7a80757bbe7f9
 data.nat.size: Yes mathlib4#1140 550b58538991c8977703fdeb7c9d51a5aa27df11
 data.nat.sqrt: Yes mathlib4#1142 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
-data.nat.sqrt_norm_num: No mathlib4#1344 6d0adfa76594f304b4650d098273d4366edeb61b
+data.nat.sqrt_norm_num: 'No'
 data.nat.squarefree: 'No'
 data.nat.succ_pred: 'No'
 data.nat.totient: 'No'
@@ -1642,7 +1642,7 @@ data.rat.encodable: 'No'
 data.rat.floor: 'No'
 data.rat.init: Yes mathlib4#695 f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
 data.rat.lemmas: Yes mathlib4#1138 550b58538991c8977703fdeb7c9d51a5aa27df11
-data.rat.meta_defs: No mathlib4#1328 44b58b42794e5abe2bf86397c38e26b587e07e59
+data.rat.meta_defs: 'No'
 data.rat.nnrat: 'No'
 data.rat.order: Yes mathlib4#733 a59dad53320b73ef180174aae867addd707ef00e
 data.rat.sqrt: Yes mathlib4#1252 46a64b5b4268c594af770c44d9e502afc6a515cb
