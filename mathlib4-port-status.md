@@ -1433,7 +1433,7 @@ data.list.nodup: 'No'
 data.list.nodup_equiv_fin: 'No'
 data.list.of_fn: 'No'
 data.list.pairwise: 'No'
-data.list.palindrome: 'No'
+data.list.palindrome: No mathlib4#1356 5a3e819569b0f12cbec59d740a2613018e7b8eec
 data.list.perm: 'No'
 data.list.permutation: 'No'
 data.list.prime: 'No'
