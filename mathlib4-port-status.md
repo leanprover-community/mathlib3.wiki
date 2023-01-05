@@ -1424,7 +1424,7 @@ data.list.infix: No mathlib4#1350 6d0adfa76594f304b4650d098273d4366edeb61b
 data.list.intervals: 'No'
 data.list.join: 'No'
 data.list.lattice: 'No'
-data.list.lemmas: No mathlib4#1351 6d0adfa76594f304b4650d098273d4366edeb61b
+data.list.lemmas: Yes mathlib4#1351 6d0adfa76594f304b4650d098273d4366edeb61b
 data.list.lex: Yes mathlib4#672 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 data.list.min_max: No mathlib4#1352 6d0adfa76594f304b4650d098273d4366edeb61b
 data.list.modeq: 'No'
