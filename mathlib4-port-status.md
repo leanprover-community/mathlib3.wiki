@@ -459,7 +459,7 @@ algebra.symmetrized: 'No'
 algebra.triv_sq_zero_ext: 'No'
 algebra.tropical.basic: Yes mathlib4#1165 9116dd6709f303dcf781632e15fdef382b0fc579
 algebra.tropical.big_operators: 'No'
-algebra.tropical.lattice: 'No'
+algebra.tropical.lattice: No mathlib4#1349 6d0adfa76594f304b4650d098273d4366edeb61b
 algebraic_geometry.AffineScheme: 'No'
 algebraic_geometry.Gamma_Spec_adjunction: 'No'
 algebraic_geometry.Scheme: 'No'
