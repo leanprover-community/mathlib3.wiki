@@ -409,6 +409,7 @@ algebra.periodic: 'No'
 algebra.polynomial.big_operators: 'No'
 algebra.polynomial.group_ring_action: 'No'
 algebra.punit_instances: No mathlib4#1319 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
+  Blocked by two to_additive PRs
 algebra.quadratic_discriminant: 'No'
 algebra.quandle: 'No'
 algebra.quaternion: 'No'
