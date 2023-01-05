@@ -1545,7 +1545,7 @@ data.nat.psub: Yes mathlib4#806 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 data.nat.set: Yes mathlib4#961 cf9386b56953fb40904843af98b7a80757bbe7f9
 data.nat.size: Yes mathlib4#1140 550b58538991c8977703fdeb7c9d51a5aa27df11
 data.nat.sqrt: Yes mathlib4#1142 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
-data.nat.sqrt_norm_num: 'No'
+data.nat.sqrt_norm_num: No mathlib4#1344 6d0adfa76594f304b4650d098273d4366edeb61b
 data.nat.squarefree: 'No'
 data.nat.succ_pred: 'No'
 data.nat.totient: 'No'
