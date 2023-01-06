@@ -1417,7 +1417,7 @@ data.list.defs: Yes mathlib4#112 1fc36cc9c8264e6e81253f88be7fb2cb6c92d76a
 data.list.destutter: 'No'
 data.list.duplicate: 'No'
 data.list.fin_range: 'No'
-data.list.forall2: No mathlib4#1359 5a3e819569b0f12cbec59d740a2613018e7b8eec
+data.list.forall2: Yes mathlib4#1359 5a3e819569b0f12cbec59d740a2613018e7b8eec
 data.list.func: Yes mathlib4#1048 aba57d4d3dae35460225919dcd82fe91355162f9
 data.list.indexes: 'No'
 data.list.infix: Yes mathlib4#1350 6d0adfa76594f304b4650d098273d4366edeb61b
@@ -1516,7 +1516,7 @@ data.nat.choose.vandermonde: 'No'
 data.nat.count: 'No'
 data.nat.digits: 'No'
 data.nat.dist: Yes mathlib4#1023 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
-data.nat.even_odd_rec: Yes mathlib4#1148 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
+data.nat.even_odd_rec: Yes mathlib4#1148 18a5306c091183ac90884daa9373fa3b178e8607
 data.nat.factorial.basic: Yes mathlib4#1066 d012cd09a9b256d870751284dd6a29882b0be105
 data.nat.factorial.big_operators: 'No'
 data.nat.factorial.cast: 'No'
@@ -1544,7 +1544,7 @@ data.nat.prime_fin: 'No'
 data.nat.prime_norm_num: 'No'
 data.nat.psub: Yes mathlib4#806 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 data.nat.set: Yes mathlib4#961 cf9386b56953fb40904843af98b7a80757bbe7f9
-data.nat.size: Yes mathlib4#1140 550b58538991c8977703fdeb7c9d51a5aa27df11
+data.nat.size: Yes mathlib4#1140 18a5306c091183ac90884daa9373fa3b178e8607
 data.nat.sqrt: Yes mathlib4#1142 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 data.nat.sqrt_norm_num: No meta code, do not port directly, instead rewrite the tactic
 data.nat.squarefree: 'No'
@@ -1636,7 +1636,7 @@ data.rat.basic: Yes mathlib4#998 a59dad53320b73ef180174aae867addd707ef00e
 data.rat.big_operators: 'No'
 data.rat.cast: Yes mathlib4#1261 422e70f7ce183d2900c586a8cda8381e788a0c62
 data.rat.default: 'No'
-data.rat.defs: Yes mathlib4#733 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
+data.rat.defs: Yes mathlib4#733 18a5306c091183ac90884daa9373fa3b178e8607
 data.rat.denumerable: 'No'
 data.rat.encodable: 'No'
 data.rat.floor: 'No'
@@ -1696,7 +1696,7 @@ data.set.image: Yes mathlib4#949 3d95492390dc90e34184b13e865f50bc67f30fbb
 data.set.intervals.basic: Yes mathlib4#1033 198161d833f2c01498c39c266b0b3dbe2c7a8c07
 data.set.intervals.default: No do not port default files
 data.set.intervals.disjoint: Yes mathlib4#1198 207cfac9fcd06138865b5d04f7091e46d9320432
-data.set.intervals.group: Yes mathlib4#1038 aba57d4d3dae35460225919dcd82fe91355162f9
+data.set.intervals.group: Yes mathlib4#1038 18a5306c091183ac90884daa9373fa3b178e8607
 data.set.intervals.infinite: 'No'
 data.set.intervals.instances: No mathlib4#1068 d012cd09a9b256d870751284dd6a29882b0be105
 data.set.intervals.iso_Ioo: No Waiting on tactic field_simp
@@ -1712,7 +1712,7 @@ data.set.intervals.unordered_interval: Yes mathlib4#1062 a59dad53320b73ef180174a
 data.set.intervals.with_bot_top: Yes mathlib4#1072 d012cd09a9b256d870751284dd6a29882b0be105
 data.set.lattice: Yes mathlib4#1121 3d95492390dc90e34184b13e865f50bc67f30fbb
 data.set.mul_antidiagonal: 'No'
-data.set.n_ary: Yes mathlib4#969 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
+data.set.n_ary: Yes mathlib4#969 4a1bf94891f08983bb49f7ac53b85ecf8c90250a
 data.set.opposite: Yes mathlib4#983 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 data.set.pairwise: Yes mathlib4#1175 207cfac9fcd06138865b5d04f7091e46d9320432
 data.set.pointwise.basic: No mathlib4#1188 207cfac9fcd06138865b5d04f7091e46d9320432
@@ -1762,8 +1762,8 @@ data.zmod.coprime: 'No'
 data.zmod.defs: 'No'
 data.zmod.parity: 'No'
 data.zmod.quotient: 'No'
-deprecated.group: No mathlib4#1368 5a3e819569b0f12cbec59d740a2613018e7b8eec
-deprecated.ring: No mathlib4#1368 5a3e819569b0f12cbec59d740a2613018e7b8eec
+deprecated.group: Yes mathlib4#1368 5a3e819569b0f12cbec59d740a2613018e7b8eec
+deprecated.ring: Yes mathlib4#1368 5a3e819569b0f12cbec59d740a2613018e7b8eec
 deprecated.subfield: 'No'
 deprecated.subgroup: 'No'
 deprecated.submonoid: 'No'
