@@ -1439,7 +1439,7 @@ data.list.permutation: 'No'
 data.list.prime: 'No'
 data.list.prod_sigma: 'No'
 data.list.range: 'No'
-data.list.rdrop: 'No'
+data.list.rdrop: No mathlib4#1382 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
 data.list.rotate: 'No'
 data.list.sections: No mathlib4#1381 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
 data.list.sigma: 'No'
