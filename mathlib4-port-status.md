@@ -1247,7 +1247,7 @@ data.analysis.topology: 'No'
 data.array.lemmas: 'No'
 data.bitvec.basic: 'No'
 data.bitvec.core: 'No'
-data.bool.all_any: No mathlib4#1357 5a3e819569b0f12cbec59d740a2613018e7b8eec
+data.bool.all_any: Yes mathlib4#1357 5a3e819569b0f12cbec59d740a2613018e7b8eec
 data.bool.basic: Yes mathlib4#534 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.bool.count: 'No'
 data.bool.set: Yes mathlib4#960 cf9386b56953fb40904843af98b7a80757bbe7f9
@@ -1441,7 +1441,7 @@ data.list.prod_sigma: 'No'
 data.list.range: 'No'
 data.list.rdrop: 'No'
 data.list.rotate: 'No'
-data.list.sections: 'No'
+data.list.sections: No mathlib4#1381 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
 data.list.sigma: 'No'
 data.list.sort: 'No'
 data.list.sublists: 'No'
