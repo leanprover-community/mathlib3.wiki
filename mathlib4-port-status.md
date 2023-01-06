@@ -1406,7 +1406,7 @@ data.lazy_list.basic: 'No'
 data.list.alist: 'No'
 data.list.basic: Yes _ cf9386b56953fb40904843af98b7a80757bbe7f9 mathlib4#966 only
   needs linter fixes!
-data.list.big_operators.basic: 'No'
+data.list.big_operators.basic: No mathlib4#1380 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
 data.list.big_operators.lemmas: 'No'
 data.list.chain: 'No'
 data.list.count: 'No'
