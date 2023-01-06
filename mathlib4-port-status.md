@@ -2648,7 +2648,7 @@ set_theory.game.ordinal: 'No'
 set_theory.game.pgame: 'No'
 set_theory.game.short: 'No'
 set_theory.game.state: 'No'
-set_theory.lists: 'No'
+set_theory.lists: No mathlib4#1363 5a3e819569b0f12cbec59d740a2613018e7b8eec
 set_theory.ordinal.arithmetic: 'No'
 set_theory.ordinal.basic: 'No'
 set_theory.ordinal.cantor_normal_form: 'No'
