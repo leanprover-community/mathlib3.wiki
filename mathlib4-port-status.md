@@ -1762,8 +1762,8 @@ data.zmod.coprime: 'No'
 data.zmod.defs: 'No'
 data.zmod.parity: 'No'
 data.zmod.quotient: 'No'
-deprecated.group: 'No'
-deprecated.ring: 'No'
+deprecated.group: No mathlib4#1368 5a3e819569b0f12cbec59d740a2613018e7b8eec
+deprecated.ring: No mathlib4#1368 5a3e819569b0f12cbec59d740a2613018e7b8eec
 deprecated.subfield: 'No'
 deprecated.subgroup: 'No'
 deprecated.submonoid: 'No'
