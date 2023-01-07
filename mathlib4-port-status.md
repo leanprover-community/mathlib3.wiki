@@ -1231,7 +1231,7 @@ control.lawful_fix: 'No'
 control.monad.basic: Yes mathlib4#752 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 control.monad.cont: 'No'
 control.monad.writer: No needs control_laws_tac?
-control.random: 'No'
+control.random: No ad hoc port exists
 control.traversable.basic: Yes mathlib4#788 1fc36cc9c8264e6e81253f88be7fb2cb6c92d76a
 control.traversable.default: 'No'
 control.traversable.derive: 'No'
@@ -1298,7 +1298,7 @@ data.finite.default: 'No'
 data.finite.defs: Yes mathlib4#698 a148d797a1094ab554ad4183a4ad6f130358ef64
 data.finite.set: 'No'
 data.finmap: 'No'
-data.finset.basic: 'No'
+data.finset.basic: No ad hoc port exists
 data.finset.card: 'No'
 data.finset.default: 'No'
 data.finset.fin: 'No'
@@ -1345,7 +1345,7 @@ data.finsupp.pointwise: 'No'
 data.finsupp.pwo: 'No'
 data.finsupp.to_dfinsupp: 'No'
 data.finsupp.well_founded: 'No'
-data.fintype.basic: 'No'
+data.fintype.basic: No ad hoc port exists
 data.fintype.big_operators: 'No'
 data.fintype.card: 'No'
 data.fintype.card_embedding: 'No'
@@ -1409,7 +1409,7 @@ data.list.basic: Yes _ cf9386b56953fb40904843af98b7a80757bbe7f9
 data.list.big_operators.basic: No mathlib4#1395 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
   Blocked by mathlib4#1149 Issue with to_additive
 data.list.big_operators.lemmas: 'No'
-data.list.chain: 'No'
+data.list.chain: No ad hoc port exists
 data.list.count: 'No'
 data.list.cycle: 'No'
 data.list.dedup: 'No'
@@ -1430,16 +1430,16 @@ data.list.lex: Yes mathlib4#672 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 data.list.min_max: Yes mathlib4#1352 6d0adfa76594f304b4650d098273d4366edeb61b
 data.list.modeq: 'No'
 data.list.nat_antidiagonal: 'No'
-data.list.nodup: 'No'
+data.list.nodup: No ad hoc port exists
 data.list.nodup_equiv_fin: 'No'
 data.list.of_fn: 'No'
-data.list.pairwise: 'No'
+data.list.pairwise: No ad hoc port exists
 data.list.palindrome: Yes mathlib4#1356 5a3e819569b0f12cbec59d740a2613018e7b8eec
-data.list.perm: 'No'
+data.list.perm: No ad hoc port exists
 data.list.permutation: 'No'
 data.list.prime: 'No'
 data.list.prod_sigma: 'No'
-data.list.range: 'No'
+data.list.range: No ad hoc port exists
 data.list.rdrop: No mathlib4#1382 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
 data.list.rotate: 'No'
 data.list.sections: Yes mathlib4#1381 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
@@ -1460,7 +1460,7 @@ data.matrix.pequiv: 'No'
 data.matrix.rank: 'No'
 data.mllist: No probably not needed
 data.multiset.antidiagonal: 'No'
-data.multiset.basic: 'No'
+data.multiset.basic: No ad hoc port exists
 data.multiset.bind: 'No'
 data.multiset.dedup: 'No'
 data.multiset.default: 'No'
@@ -1472,7 +1472,7 @@ data.multiset.interval: 'No'
 data.multiset.lattice: 'No'
 data.multiset.locally_finite: 'No'
 data.multiset.nat_antidiagonal: 'No'
-data.multiset.nodup: 'No'
+data.multiset.nodup: No ad hoc port exists
 data.multiset.pi: 'No'
 data.multiset.powerset: 'No'
 data.multiset.range: 'No'
@@ -1741,7 +1741,7 @@ data.sign: 'No'
 data.stream.defs: Yes mathlib4#665 39af7d3bf61a98e928812dbc3e16f4ea8b795ca3
 data.stream.init: Yes mathlib4#849 207cfac9fcd06138865b5d04f7091e46d9320432
 data.string.basic: No mathlib4#1054 8a275d92e9f9f3069871cbdf0ddd54b88c17e144
-data.string.defs: 'No'
+data.string.defs: No ad hoc port exists
 data.subtype: Yes mathlib4#29 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.sum.basic: Yes mathlib4#497 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 data.sum.interval: 'No'
