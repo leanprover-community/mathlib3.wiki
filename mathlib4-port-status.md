@@ -304,7 +304,7 @@ algebra.module.bimodule: 'No'
 algebra.module.dedekind_domain: 'No'
 algebra.module.default: 'No'
 algebra.module.equiv: 'No'
-algebra.module.hom: 'No'
+algebra.module.hom: No mathlib4#1417 134625f523e737f650a6ea7f0c82a6177e45e622
 algebra.module.injective: 'No'
 algebra.module.linear_map: 'No'
 algebra.module.localized_module: 'No'
