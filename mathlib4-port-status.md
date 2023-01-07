@@ -1405,7 +1405,7 @@ data.lazy_list: Yes mathlib4#686 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
 data.lazy_list.basic: 'No'
 data.list.alist: 'No'
 data.list.basic: Yes _ cf9386b56953fb40904843af98b7a80757bbe7f9
-data.list.big_operators.basic: No mathlib4#1410 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
+data.list.big_operators.basic: No mathlib4#1416 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
   Blocked by mathlib4#1149 Issue with to_additive
 data.list.big_operators.lemmas: 'No'
 data.list.chain: No ad hoc port exists
@@ -1446,7 +1446,7 @@ data.list.sigma: 'No'
 data.list.sort: 'No'
 data.list.sublists: 'No'
 data.list.tfae: Yes mathlib4#1354 5a3e819569b0f12cbec59d740a2613018e7b8eec
-data.list.zip: 'No'
+data.list.zip: No mathlib4#1416 134625f523e737f650a6ea7f0c82a6177e45e622
 data.matrix.basic: 'No'
 data.matrix.basis: 'No'
 data.matrix.block: 'No'
