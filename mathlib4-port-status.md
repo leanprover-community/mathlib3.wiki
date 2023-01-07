@@ -340,8 +340,7 @@ algebra.order.field.defs: Yes mathlib4#905 655994e298904d7e5bbd1e18c95defd7b543e
 algebra.order.field.inj_surj: Yes mathlib4#1017 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 algebra.order.field.pi: 'No'
 algebra.order.field.power: Yes mathlib4#1256 422e70f7ce183d2900c586a8cda8381e788a0c62
-algebra.order.floor: No mathlib4#1304 1e05171a5e8cf18d98d9cf7b207540acb044acae only
-  needs linter fixes!
+algebra.order.floor: No mathlib4#1304 1e05171a5e8cf18d98d9cf7b207540acb044acae
 algebra.order.group.abs: Yes mathlib4#896 a95b16cbade0f938fc24abd05412bde1e84bab9b
 algebra.order.group.bounds: Yes mathlib4#1069 d012cd09a9b256d870751284dd6a29882b0be105
 algebra.order.group.defs: Yes mathlib4#869 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
@@ -2408,7 +2407,6 @@ order.monotone.monovary: Yes mathlib4#1085 6cb77a8eaff0ddd100e87b1591c6d3ad31951
 order.monotone.odd: Yes mathlib4#1162 9116dd6709f303dcf781632e15fdef382b0fc579
 order.monotone.union: Yes mathlib4#1083 d012cd09a9b256d870751284dd6a29882b0be105
 order.omega_complete_partial_order: No mathlib4#1168 9116dd6709f303dcf781632e15fdef382b0fc579
-  hopefully fixed by bump to nightly-2023-01-06
 order.ord_continuous: Yes mathlib4#1241 207cfac9fcd06138865b5d04f7091e46d9320432
 order.order_iso_nat: 'No'
 order.partial_sups: 'No'
