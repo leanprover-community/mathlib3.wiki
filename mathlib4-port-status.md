@@ -340,7 +340,7 @@ algebra.order.field.defs: Yes mathlib4#905 655994e298904d7e5bbd1e18c95defd7b543e
 algebra.order.field.inj_surj: Yes mathlib4#1017 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 algebra.order.field.pi: 'No'
 algebra.order.field.power: Yes mathlib4#1256 422e70f7ce183d2900c586a8cda8381e788a0c62
-algebra.order.floor: No mathlib4#1304 1e05171a5e8cf18d98d9cf7b207540acb044acae
+algebra.order.floor: No mathlib4#1418 1e05171a5e8cf18d98d9cf7b207540acb044acae
 algebra.order.group.abs: Yes mathlib4#896 a95b16cbade0f938fc24abd05412bde1e84bab9b
 algebra.order.group.bounds: Yes mathlib4#1069 d012cd09a9b256d870751284dd6a29882b0be105
 algebra.order.group.defs: Yes mathlib4#869 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
@@ -1639,7 +1639,7 @@ data.rat.default: 'No'
 data.rat.defs: Yes mathlib4#733 18a5306c091183ac90884daa9373fa3b178e8607
 data.rat.denumerable: 'No'
 data.rat.encodable: 'No'
-data.rat.floor: 'No'
+data.rat.floor: No mathlib4#1418 134625f523e737f650a6ea7f0c82a6177e45e622
 data.rat.init: Yes mathlib4#695 f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
 data.rat.lemmas: Yes mathlib4#1138 550b58538991c8977703fdeb7c9d51a5aa27df11
 data.rat.meta_defs: 'No'
