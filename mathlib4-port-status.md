@@ -1717,7 +1717,7 @@ data.set.n_ary: Yes mathlib4#969 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
 data.set.opposite: Yes mathlib4#983 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 data.set.pairwise: Yes mathlib4#1175 207cfac9fcd06138865b5d04f7091e46d9320432
 data.set.pointwise.basic: No mathlib4#1188 207cfac9fcd06138865b5d04f7091e46d9320432
-  waiting for scoped instance attributes
+  waiting for lean 4 PR 2008
 data.set.pointwise.big_operators: 'No'
 data.set.pointwise.finite: 'No'
 data.set.pointwise.interval: 'No'
@@ -2408,7 +2408,7 @@ order.monotone.monovary: Yes mathlib4#1085 6cb77a8eaff0ddd100e87b1591c6d3ad31951
 order.monotone.odd: Yes mathlib4#1162 9116dd6709f303dcf781632e15fdef382b0fc579
 order.monotone.union: Yes mathlib4#1083 d012cd09a9b256d870751284dd6a29882b0be105
 order.omega_complete_partial_order: No mathlib4#1168 9116dd6709f303dcf781632e15fdef382b0fc579
-  blocked by lean4 issue 1937 (re simp)
+  hopefully fixed by bump to nightly-2023-01-06
 order.ord_continuous: Yes mathlib4#1241 207cfac9fcd06138865b5d04f7091e46d9320432
 order.order_iso_nat: 'No'
 order.partial_sups: 'No'
