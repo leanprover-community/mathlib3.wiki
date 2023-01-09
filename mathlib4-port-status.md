@@ -1497,7 +1497,7 @@ data.mv_polynomial.supported: 'No'
 data.mv_polynomial.variables: 'No'
 data.nat.basic: Yes _ 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
 data.nat.bits: Yes mathlib4#1095 d012cd09a9b256d870751284dd6a29882b0be105
-data.nat.bitwise: No mathlib4#1404 6afc9b06856ad973f6a2619e3e8a0a8d537a58f2
+data.nat.bitwise: Yes mathlib4#1404 6afc9b06856ad973f6a2619e3e8a0a8d537a58f2
 data.nat.cast.basic: Yes mathlib4#830 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 data.nat.cast.defs: Yes mathlib4#641 a148d797a1094ab554ad4183a4ad6f130358ef64
 data.nat.cast.field: Yes mathlib4#1161 9116dd6709f303dcf781632e15fdef382b0fc579
