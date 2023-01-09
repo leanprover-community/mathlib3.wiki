@@ -448,7 +448,7 @@ algebra.star.big_operators: 'No'
 algebra.star.chsh: 'No'
 algebra.star.free: 'No'
 algebra.star.module: 'No'
-algebra.star.pi: 'No'
+algebra.star.pi: No mathlib4#1432 247a102b14f3cebfee126293341af5f6bed00237
 algebra.star.pointwise: 'No'
 algebra.star.prod: 'No'
 algebra.star.self_adjoint: 'No'
