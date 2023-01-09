@@ -450,7 +450,7 @@ algebra.star.free: 'No'
 algebra.star.module: 'No'
 algebra.star.pi: Yes mathlib4#1432 247a102b14f3cebfee126293341af5f6bed00237
 algebra.star.pointwise: 'No'
-algebra.star.prod: No mathlib4#1434 247a102b14f3cebfee126293341af5f6bed00237
+algebra.star.prod: Yes mathlib4#1434 247a102b14f3cebfee126293341af5f6bed00237
 algebra.star.self_adjoint: 'No'
 algebra.star.star_alg_hom: 'No'
 algebra.star.subalgebra: 'No'
