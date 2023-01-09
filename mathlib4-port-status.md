@@ -216,7 +216,7 @@ algebra.group.with_one.units: Yes mathlib4#955 4e87c8477c6c38b753f050bc9664b94ee
 algebra.group_power.basic: Yes mathlib4#457 9b2660e1b25419042c8da10bf411aa3c67f14383
 algebra.group_power.default: No do not port default files
 algebra.group_power.identities: Yes mathlib4#531 c4658a649d216f57e99621708b09dcb3dcccbd23
-algebra.group_power.lemmas: Yes mathlib4#507 aba57d4d3dae35460225919dcd82fe91355162f9
+algebra.group_power.lemmas: Yes mathlib4#507 02c4026cbe3cd2122eb8ff196c80f24441037002
 algebra.group_power.order: Yes mathlib4#1043 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 algebra.group_power.ring: Yes mathlib4#979 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 algebra.group_ring_action.basic: Yes _ 207cfac9fcd06138865b5d04f7091e46d9320432
