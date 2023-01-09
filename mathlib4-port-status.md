@@ -443,7 +443,7 @@ algebra.ring.units: Yes mathlib4#746 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
 algebra.ring_quot: 'No'
 algebra.smul_with_zero: Yes mathlib4#1183 550b58538991c8977703fdeb7c9d51a5aa27df11
 algebra.squarefree: 'No'
-algebra.star.basic: No mathlib4#1331 44b58b42794e5abe2bf86397c38e26b587e07e59
+algebra.star.basic: Yes mathlib4#1331 44b58b42794e5abe2bf86397c38e26b587e07e59
 algebra.star.big_operators: 'No'
 algebra.star.chsh: 'No'
 algebra.star.free: 'No'
