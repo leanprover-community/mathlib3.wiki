@@ -454,7 +454,7 @@ algebra.star.prod: Yes mathlib4#1434 247a102b14f3cebfee126293341af5f6bed00237
 algebra.star.self_adjoint: 'No'
 algebra.star.star_alg_hom: 'No'
 algebra.star.subalgebra: 'No'
-algebra.star.unitary: No mathlib4#1436 247a102b14f3cebfee126293341af5f6bed00237
+algebra.star.unitary: Yes mathlib4#1436 247a102b14f3cebfee126293341af5f6bed00237
 algebra.support: 'No'
 algebra.symmetrized: 'No'
 algebra.triv_sq_zero_ext: 'No'
