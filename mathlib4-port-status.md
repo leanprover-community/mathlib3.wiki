@@ -360,7 +360,6 @@ algebra.order.hom.ring: 'No'
 algebra.order.interval: 'No'
 algebra.order.invertible: Yes mathlib4#1006 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 algebra.order.lattice_group: No mathlib4#934 10b4e499f43088dd3bb7b5796184ad5216648ab1
-  Blocked by mathlib4#1149 Issue with to_additive
 algebra.order.module: 'No'
 algebra.order.monoid.basic: Yes mathlib4#872 9b2660e1b25419042c8da10bf411aa3c67f14383
 algebra.order.monoid.cancel.basic: Yes mathlib4#883 f1a2caaf51ef593799107fe9a8d5e411599f3996
@@ -394,7 +393,6 @@ algebra.order.ring.defs: Yes mathlib4#905 655994e298904d7e5bbd1e18c95defd7b543eb
 algebra.order.ring.inj_surj: Yes mathlib4#917 655994e298904d7e5bbd1e18c95defd7b543eb94
 algebra.order.ring.lemmas: Yes mathlib4#482 c4658a649d216f57e99621708b09dcb3dcccbd23
 algebra.order.ring.with_top: Yes mathlib4#976 550b58538991c8977703fdeb7c9d51a5aa27df11
-  depends on porting the lift tactic.
 algebra.order.smul: 'No'
 algebra.order.sub.basic: Yes mathlib4#936 10b4e499f43088dd3bb7b5796184ad5216648ab1
 algebra.order.sub.canonical: Yes mathlib4#814 62a5626868683c104774de8d85b9855234ac807c
@@ -410,7 +408,6 @@ algebra.periodic: 'No'
 algebra.polynomial.big_operators: 'No'
 algebra.polynomial.group_ring_action: 'No'
 algebra.punit_instances: No mathlib4#1319 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
-  Blocked by two to_additive PRs
 algebra.quadratic_discriminant: 'No'
 algebra.quandle: 'No'
 algebra.quaternion: 'No'
@@ -1280,7 +1277,8 @@ data.dlist.instances: 'No'
 data.enat.basic: 'No'
 data.enat.lattice: 'No'
 data.erased: Yes mathlib4#937 10b4e499f43088dd3bb7b5796184ad5216648ab1
-data.fin.basic: No mathlib4#1084 4 linter errors left
+data.fin.basic: No mathlib4#1084 ; waiting for backport of algebraic instances on
+  `fin n` to mathlib3
 data.fin.fin2: Yes mathlib4#478 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.fin.interval: 'No'
 data.fin.succ_pred: 'No'
@@ -1407,7 +1405,6 @@ data.lazy_list.basic: 'No'
 data.list.alist: 'No'
 data.list.basic: Yes _ cf9386b56953fb40904843af98b7a80757bbe7f9
 data.list.big_operators.basic: No mathlib4#1416 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
-  Blocked by mathlib4#1149 Issue with to_additive
 data.list.big_operators.lemmas: No mathlib4#1423 940d371319c6658e526349d2c3e1daeeabfae0fd
 data.list.chain: No ad hoc port exists
 data.list.count: No mathlib4#1410 6afc9b06856ad973f6a2619e3e8a0a8d537a58f2
@@ -1717,7 +1714,6 @@ data.set.n_ary: Yes mathlib4#969 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
 data.set.opposite: Yes mathlib4#983 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 data.set.pairwise: Yes mathlib4#1175 207cfac9fcd06138865b5d04f7091e46d9320432
 data.set.pointwise.basic: No mathlib4#1188 207cfac9fcd06138865b5d04f7091e46d9320432
-  waiting for lean 4 PR 2008
 data.set.pointwise.big_operators: 'No'
 data.set.pointwise.finite: 'No'
 data.set.pointwise.interval: 'No'
