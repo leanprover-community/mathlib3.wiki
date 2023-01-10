@@ -330,7 +330,7 @@ algebra.ne_zero: Yes mathlib4#557 f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
 algebra.opposites: Yes mathlib4#644 7a89b1aed52bcacbcc4a8ad515e72c5c07268940
 algebra.order.absolute_value: Yes mathlib4#974 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 algebra.order.algebra: 'No'
-algebra.order.archimedean: 'No'
+algebra.order.archimedean: No mathlib4#1462 e001509c11c4d0f549d91d89da95b4a0b43c714f
 algebra.order.complete_field: 'No'
 algebra.order.euclidean_absolute_value: Yes mathlib4#1267 422e70f7ce183d2900c586a8cda8381e788a0c62
 algebra.order.field.basic: Yes mathlib4#1065 a59dad53320b73ef180174aae867addd707ef00e
@@ -1409,7 +1409,7 @@ data.list.chain: Yes mathlib4#433 dd71334db81d0bd444af1ee339a29298bef40734 ad ho
   port exists
 data.list.count: Yes mathlib4#1410 6afc9b06856ad973f6a2619e3e8a0a8d537a58f2
 data.list.cycle: 'No'
-data.list.dedup: 'No'
+data.list.dedup: No mathlib4#1460 7b78d1776212a91ecc94cf601f83bdcc46b04213
 data.list.default: 'No'
 data.list.defs: Yes mathlib4#112 1fc36cc9c8264e6e81253f88be7fb2cb6c92d76a
 data.list.destutter: 'No'
