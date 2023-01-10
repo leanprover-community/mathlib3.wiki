@@ -182,7 +182,7 @@ algebra.field.opposite: Yes mathlib4#1049 aba57d4d3dae35460225919dcd82fe91355162
 algebra.field.power: Yes mathlib4#1305 1e05171a5e8cf18d98d9cf7b207540acb044acae
 algebra.free: No mathlib4#1353 6d0adfa76594f304b4650d098273d4366edeb61b
 algebra.free_algebra: 'No'
-algebra.free_monoid.basic: No mathlib4#1443 dd71334db81d0bd444af1ee339a29298bef40734
+algebra.free_monoid.basic: Yes mathlib4#1443 dd71334db81d0bd444af1ee339a29298bef40734
 algebra.free_monoid.count: 'No'
 algebra.free_non_unital_non_assoc_algebra: 'No'
 algebra.gcd_monoid.basic: Yes mathlib4#1135 550b58538991c8977703fdeb7c9d51a5aa27df11
@@ -1202,7 +1202,7 @@ computability.ackermann: 'No'
 computability.encoding: 'No'
 computability.epsilon_NFA: 'No'
 computability.halting: 'No'
-computability.language: 'No'
+computability.language: No mathlib4#1453 dd71334db81d0bd444af1ee339a29298bef40734
 computability.partrec: 'No'
 computability.partrec_code: 'No'
 computability.primrec: 'No'
@@ -1560,7 +1560,7 @@ data.opposite: Yes mathlib4#650 99e8971dc62f1f7ecf693d75e75fbbabd55849de
 data.option.basic: Yes mathlib4#137 f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
 data.option.defs: Yes mathlib4#137 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.option.n_ary: Yes mathlib4#656 2258b40dacd2942571c8ce136215350c702dc78f
-data.ordmap.ordnode: 'No'
+data.ordmap.ordnode: No mathlib4#1455 dd71334db81d0bd444af1ee339a29298bef40734
 data.ordmap.ordset: 'No'
 data.part: Yes mathlib4#1007 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 data.pequiv: Yes mathlib4#1008 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
