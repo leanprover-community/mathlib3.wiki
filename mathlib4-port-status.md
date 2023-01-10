@@ -74,7 +74,7 @@ algebra.big_operators.order: 'No'
 algebra.big_operators.pi: 'No'
 algebra.big_operators.ring: 'No'
 algebra.big_operators.ring_equiv: 'No'
-algebra.bounds: No mathlib4#1452 dd71334db81d0bd444af1ee339a29298bef40734
+algebra.bounds: Yes mathlib4#1452 dd71334db81d0bd444af1ee339a29298bef40734
 algebra.category.Algebra.basic: 'No'
 algebra.category.Algebra.limits: 'No'
 algebra.category.BoolRing: 'No'
@@ -1405,8 +1405,7 @@ data.list.alist: 'No'
 data.list.basic: Yes _ cf9386b56953fb40904843af98b7a80757bbe7f9
 data.list.big_operators.basic: Yes mathlib4#1380 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
 data.list.big_operators.lemmas: Yes mathlib4#1423 940d371319c6658e526349d2c3e1daeeabfae0fd
-data.list.chain: Yes mathlib4#433 dd71334db81d0bd444af1ee339a29298bef40734 ad hoc
-  port exists
+data.list.chain: Yes mathlib4#433 dd71334db81d0bd444af1ee339a29298bef40734
 data.list.count: Yes mathlib4#1410 6afc9b06856ad973f6a2619e3e8a0a8d537a58f2
 data.list.cycle: 'No'
 data.list.dedup: Yes mathlib4#1460 7b78d1776212a91ecc94cf601f83bdcc46b04213
@@ -1427,8 +1426,7 @@ data.list.lex: Yes mathlib4#672 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 data.list.min_max: Yes mathlib4#1352 6d0adfa76594f304b4650d098273d4366edeb61b
 data.list.modeq: 'No'
 data.list.nat_antidiagonal: 'No'
-data.list.nodup: Yes mathlib4#433 dd71334db81d0bd444af1ee339a29298bef40734 mathlib4#1456,
-  replacing existing ad hoc port
+data.list.nodup: Yes mathlib4#433 dd71334db81d0bd444af1ee339a29298bef40734
 data.list.nodup_equiv_fin: 'No'
 data.list.of_fn: 'No'
 data.list.pairwise: Yes mathlib4#429 dd71334db81d0bd444af1ee339a29298bef40734 ad hoc
@@ -1438,7 +1436,7 @@ data.list.perm: No WIP @JamesGallicchio
 data.list.permutation: Yes mathlib4#1445 dd71334db81d0bd444af1ee339a29298bef40734
 data.list.prime: 'No'
 data.list.prod_sigma: Yes mathlib4#1444 dd71334db81d0bd444af1ee339a29298bef40734
-data.list.range: No ad hoc port exists
+data.list.range: No mathlib4#1463 ; ad hoc port exists
 data.list.rdrop: Yes mathlib4#1382 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
 data.list.rotate: 'No'
 data.list.sections: Yes mathlib4#1381 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
