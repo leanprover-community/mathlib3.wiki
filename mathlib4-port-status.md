@@ -1430,7 +1430,8 @@ data.list.nat_antidiagonal: 'No'
 data.list.nodup: No ad hoc port exists
 data.list.nodup_equiv_fin: 'No'
 data.list.of_fn: 'No'
-data.list.pairwise: No ad hoc port exists
+data.list.pairwise: Yes mathlib4#429 dd71334db81d0bd444af1ee339a29298bef40734 ad hoc
+  port exists
 data.list.palindrome: Yes mathlib4#1356 5a3e819569b0f12cbec59d740a2613018e7b8eec
 data.list.perm: No WIP @JamesGallicchio
 data.list.permutation: Yes mathlib4#1445 dd71334db81d0bd444af1ee339a29298bef40734
