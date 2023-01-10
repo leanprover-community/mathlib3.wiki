@@ -1404,7 +1404,7 @@ data.lazy_list: Yes mathlib4#686 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
 data.lazy_list.basic: 'No'
 data.list.alist: 'No'
 data.list.basic: Yes _ cf9386b56953fb40904843af98b7a80757bbe7f9
-data.list.big_operators.basic: No mathlib4#1416 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
+data.list.big_operators.basic: Yes mathlib4#1380 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
 data.list.big_operators.lemmas: No mathlib4#1423 940d371319c6658e526349d2c3e1daeeabfae0fd
 data.list.chain: No ad hoc port exists
 data.list.count: No mathlib4#1410 6afc9b06856ad973f6a2619e3e8a0a8d537a58f2
