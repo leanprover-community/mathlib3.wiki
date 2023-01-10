@@ -1427,7 +1427,8 @@ data.list.lex: Yes mathlib4#672 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 data.list.min_max: Yes mathlib4#1352 6d0adfa76594f304b4650d098273d4366edeb61b
 data.list.modeq: 'No'
 data.list.nat_antidiagonal: 'No'
-data.list.nodup: No ad hoc port exists
+data.list.nodup: Yes mathlib4#433 dd71334db81d0bd444af1ee339a29298bef40734 mathlib4#1456,
+  replacing existing ad hoc port
 data.list.nodup_equiv_fin: 'No'
 data.list.of_fn: 'No'
 data.list.pairwise: Yes mathlib4#429 dd71334db81d0bd444af1ee339a29298bef40734 ad hoc
