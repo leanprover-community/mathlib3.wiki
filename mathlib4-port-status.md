@@ -1407,7 +1407,7 @@ data.list.basic: Yes _ cf9386b56953fb40904843af98b7a80757bbe7f9
 data.list.big_operators.basic: Yes mathlib4#1380 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
 data.list.big_operators.lemmas: No mathlib4#1423 940d371319c6658e526349d2c3e1daeeabfae0fd
 data.list.chain: No ad hoc port exists
-data.list.count: No mathlib4#1410 6afc9b06856ad973f6a2619e3e8a0a8d537a58f2
+data.list.count: Yes mathlib4#1410 6afc9b06856ad973f6a2619e3e8a0a8d537a58f2
 data.list.cycle: 'No'
 data.list.dedup: 'No'
 data.list.default: 'No'
@@ -1420,7 +1420,7 @@ data.list.func: Yes mathlib4#1048 aba57d4d3dae35460225919dcd82fe91355162f9
 data.list.indexes: 'No'
 data.list.infix: Yes mathlib4#1350 6d0adfa76594f304b4650d098273d4366edeb61b
 data.list.intervals: 'No'
-data.list.join: No mathlib4#1445 18a5306c091183ac90884daa9373fa3b178e8607
+data.list.join: Yes mathlib4#1395 18a5306c091183ac90884daa9373fa3b178e8607
 data.list.lattice: 'No'
 data.list.lemmas: Yes mathlib4#1351 6d0adfa76594f304b4650d098273d4366edeb61b
 data.list.lex: Yes mathlib4#672 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
