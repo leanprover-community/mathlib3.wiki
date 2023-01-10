@@ -1413,7 +1413,7 @@ data.list.dedup: No mathlib4#1460 7b78d1776212a91ecc94cf601f83bdcc46b04213
 data.list.default: 'No'
 data.list.defs: Yes mathlib4#112 1fc36cc9c8264e6e81253f88be7fb2cb6c92d76a
 data.list.destutter: 'No'
-data.list.duplicate: 'No'
+data.list.duplicate: No mathlib4#1465 7b78d1776212a91ecc94cf601f83bdcc46b04213
 data.list.fin_range: 'No'
 data.list.forall2: Yes mathlib4#1359 5a3e819569b0f12cbec59d740a2613018e7b8eec
 data.list.func: Yes mathlib4#1048 aba57d4d3dae35460225919dcd82fe91355162f9
@@ -1619,7 +1619,7 @@ data.polynomial.unit_trinomial: 'No'
 data.prod.basic: Yes mathlib4#545 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
 data.prod.lex: Yes mathlib4#783 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 data.prod.pprod: Yes mathlib4#496 c4658a649d216f57e99621708b09dcb3dcccbd23
-data.prod.tprod: 'No'
+data.prod.tprod: No mathlib4#1464 7b78d1776212a91ecc94cf601f83bdcc46b04213
 data.psigma.order: Yes mathlib4#815 62a5626868683c104774de8d85b9855234ac807c
 data.qpf.multivariate.basic: 'No'
 data.qpf.multivariate.constructions.cofix: 'No'
@@ -1635,7 +1635,7 @@ data.quot: Yes mathlib4#559 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 data.rat.basic: Yes mathlib4#998 a59dad53320b73ef180174aae867addd707ef00e
 data.rat.big_operators: 'No'
 data.rat.cast: Yes mathlib4#1261 422e70f7ce183d2900c586a8cda8381e788a0c62
-data.rat.default: 'No'
+data.rat.default: No do not port default files
 data.rat.defs: Yes mathlib4#733 18a5306c091183ac90884daa9373fa3b178e8607
 data.rat.denumerable: 'No'
 data.rat.encodable: 'No'
