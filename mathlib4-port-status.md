@@ -330,7 +330,7 @@ algebra.ne_zero: Yes mathlib4#557 f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
 algebra.opposites: Yes mathlib4#644 7a89b1aed52bcacbcc4a8ad515e72c5c07268940
 algebra.order.absolute_value: Yes mathlib4#974 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 algebra.order.algebra: 'No'
-algebra.order.archimedean: No mathlib4#1462 e001509c11c4d0f549d91d89da95b4a0b43c714f
+algebra.order.archimedean: Yes mathlib4#1462 e001509c11c4d0f549d91d89da95b4a0b43c714f
 algebra.order.complete_field: 'No'
 algebra.order.euclidean_absolute_value: Yes mathlib4#1267 422e70f7ce183d2900c586a8cda8381e788a0c62
 algebra.order.field.basic: Yes mathlib4#1065 a59dad53320b73ef180174aae867addd707ef00e
@@ -1657,7 +1657,7 @@ data.rbtree.min_max: No WIP @digama
 data.real.basic: 'No'
 data.real.cardinality: 'No'
 data.real.cau_seq: Yes mathlib4#1124 9116dd6709f303dcf781632e15fdef382b0fc579
-data.real.cau_seq_completion: 'No'
+data.real.cau_seq_completion: No mathlib4#1469 40acfb6aa7516ffe6f91136691df012a64683390
 data.real.conjugate_exponents: 'No'
 data.real.enat_ennreal: 'No'
 data.real.ennreal: 'No'
