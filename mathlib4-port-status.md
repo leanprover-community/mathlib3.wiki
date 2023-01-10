@@ -74,7 +74,7 @@ algebra.big_operators.order: 'No'
 algebra.big_operators.pi: 'No'
 algebra.big_operators.ring: 'No'
 algebra.big_operators.ring_equiv: 'No'
-algebra.bounds: 'No'
+algebra.bounds: No mathlib4#1452 dd71334db81d0bd444af1ee339a29298bef40734
 algebra.category.Algebra.basic: 'No'
 algebra.category.Algebra.limits: 'No'
 algebra.category.BoolRing: 'No'
@@ -1438,7 +1438,7 @@ data.list.permutation: Yes mathlib4#1445 dd71334db81d0bd444af1ee339a29298bef4073
 data.list.prime: 'No'
 data.list.prod_sigma: Yes mathlib4#1444 dd71334db81d0bd444af1ee339a29298bef40734
 data.list.range: No ad hoc port exists
-data.list.rdrop: No mathlib4#1382 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
+data.list.rdrop: Yes mathlib4#1382 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
 data.list.rotate: 'No'
 data.list.sections: Yes mathlib4#1381 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
 data.list.sigma: 'No'
@@ -1714,7 +1714,7 @@ data.set.mul_antidiagonal: 'No'
 data.set.n_ary: Yes mathlib4#969 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
 data.set.opposite: Yes mathlib4#983 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 data.set.pairwise: Yes mathlib4#1175 207cfac9fcd06138865b5d04f7091e46d9320432
-data.set.pointwise.basic: No mathlib4#1188 207cfac9fcd06138865b5d04f7091e46d9320432
+data.set.pointwise.basic: No mathlib4#1452 207cfac9fcd06138865b5d04f7091e46d9320432
 data.set.pointwise.big_operators: 'No'
 data.set.pointwise.finite: 'No'
 data.set.pointwise.interval: 'No'
