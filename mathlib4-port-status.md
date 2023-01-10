@@ -1409,7 +1409,7 @@ data.list.chain: Yes mathlib4#433 dd71334db81d0bd444af1ee339a29298bef40734 ad ho
   port exists
 data.list.count: Yes mathlib4#1410 6afc9b06856ad973f6a2619e3e8a0a8d537a58f2
 data.list.cycle: 'No'
-data.list.dedup: No mathlib4#1460 7b78d1776212a91ecc94cf601f83bdcc46b04213
+data.list.dedup: Yes mathlib4#1460 7b78d1776212a91ecc94cf601f83bdcc46b04213
 data.list.default: 'No'
 data.list.defs: Yes mathlib4#112 1fc36cc9c8264e6e81253f88be7fb2cb6c92d76a
 data.list.destutter: No mathlib4#1466 7b78d1776212a91ecc94cf601f83bdcc46b04213
@@ -1659,7 +1659,7 @@ data.rbtree.min_max: No WIP @digama
 data.real.basic: 'No'
 data.real.cardinality: 'No'
 data.real.cau_seq: Yes mathlib4#1124 9116dd6709f303dcf781632e15fdef382b0fc579
-data.real.cau_seq_completion: No mathlib4#1440 40acfb6aa7516ffe6f91136691df012a64683390
+data.real.cau_seq_completion: Yes mathlib4#1440 40acfb6aa7516ffe6f91136691df012a64683390
 data.real.conjugate_exponents: 'No'
 data.real.enat_ennreal: 'No'
 data.real.ennreal: 'No'
@@ -1715,7 +1715,7 @@ data.set.mul_antidiagonal: 'No'
 data.set.n_ary: Yes mathlib4#969 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
 data.set.opposite: Yes mathlib4#983 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 data.set.pairwise: Yes mathlib4#1175 207cfac9fcd06138865b5d04f7091e46d9320432
-data.set.pointwise.basic: No mathlib4#1452 207cfac9fcd06138865b5d04f7091e46d9320432
+data.set.pointwise.basic: Yes mathlib4#1188 207cfac9fcd06138865b5d04f7091e46d9320432
 data.set.pointwise.big_operators: 'No'
 data.set.pointwise.finite: 'No'
 data.set.pointwise.interval: 'No'
