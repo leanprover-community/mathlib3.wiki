@@ -1421,7 +1421,7 @@ data.list.indexes: 'No'
 data.list.infix: Yes mathlib4#1350 6d0adfa76594f304b4650d098273d4366edeb61b
 data.list.intervals: 'No'
 data.list.join: Yes mathlib4#1395 18a5306c091183ac90884daa9373fa3b178e8607
-data.list.lattice: No mathlib4#1449 dd71334db81d0bd444af1ee339a29298bef40734
+data.list.lattice: Yes mathlib4#1449 dd71334db81d0bd444af1ee339a29298bef40734
 data.list.lemmas: Yes mathlib4#1351 6d0adfa76594f304b4650d098273d4366edeb61b
 data.list.lex: Yes mathlib4#672 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 data.list.min_max: Yes mathlib4#1352 6d0adfa76594f304b4650d098273d4366edeb61b
