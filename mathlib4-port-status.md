@@ -1412,7 +1412,7 @@ data.list.cycle: 'No'
 data.list.dedup: No mathlib4#1460 7b78d1776212a91ecc94cf601f83bdcc46b04213
 data.list.default: 'No'
 data.list.defs: Yes mathlib4#112 1fc36cc9c8264e6e81253f88be7fb2cb6c92d76a
-data.list.destutter: 'No'
+data.list.destutter: No mathlib4#1466 7b78d1776212a91ecc94cf601f83bdcc46b04213
 data.list.duplicate: No mathlib4#1465 7b78d1776212a91ecc94cf601f83bdcc46b04213
 data.list.fin_range: 'No'
 data.list.forall2: Yes mathlib4#1359 5a3e819569b0f12cbec59d740a2613018e7b8eec
