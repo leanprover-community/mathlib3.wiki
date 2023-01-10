@@ -1362,7 +1362,7 @@ data.fintype.sort: 'No'
 data.fintype.sum: 'No'
 data.fintype.units: 'No'
 data.fintype.vector: 'No'
-data.fp.basic: 'No'
+data.fp.basic: No mathlib4#1467 7b78d1776212a91ecc94cf601f83bdcc46b04213
 data.fun_like.basic: Yes mathlib4#541 a148d797a1094ab554ad4183a4ad6f130358ef64
 data.fun_like.embedding: Yes mathlib4#541 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.fun_like.equiv: Yes mathlib4#541 f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
@@ -1413,7 +1413,7 @@ data.list.dedup: No mathlib4#1460 7b78d1776212a91ecc94cf601f83bdcc46b04213
 data.list.default: 'No'
 data.list.defs: Yes mathlib4#112 1fc36cc9c8264e6e81253f88be7fb2cb6c92d76a
 data.list.destutter: No mathlib4#1466 7b78d1776212a91ecc94cf601f83bdcc46b04213
-data.list.duplicate: No mathlib4#1465 7b78d1776212a91ecc94cf601f83bdcc46b04213
+data.list.duplicate: Yes mathlib4#1465 7b78d1776212a91ecc94cf601f83bdcc46b04213
 data.list.fin_range: 'No'
 data.list.forall2: Yes mathlib4#1359 5a3e819569b0f12cbec59d740a2613018e7b8eec
 data.list.func: Yes mathlib4#1048 aba57d4d3dae35460225919dcd82fe91355162f9
