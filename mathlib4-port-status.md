@@ -182,7 +182,7 @@ algebra.field.opposite: Yes mathlib4#1049 aba57d4d3dae35460225919dcd82fe91355162
 algebra.field.power: Yes mathlib4#1305 1e05171a5e8cf18d98d9cf7b207540acb044acae
 algebra.free: No mathlib4#1353 6d0adfa76594f304b4650d098273d4366edeb61b
 algebra.free_algebra: 'No'
-algebra.free_monoid.basic: 'No'
+algebra.free_monoid.basic: No mathlib4#1443 dd71334db81d0bd444af1ee339a29298bef40734
 algebra.free_monoid.count: 'No'
 algebra.free_non_unital_non_assoc_algebra: 'No'
 algebra.gcd_monoid.basic: Yes mathlib4#1135 550b58538991c8977703fdeb7c9d51a5aa27df11
@@ -1420,7 +1420,7 @@ data.list.func: Yes mathlib4#1048 aba57d4d3dae35460225919dcd82fe91355162f9
 data.list.indexes: 'No'
 data.list.infix: Yes mathlib4#1350 6d0adfa76594f304b4650d098273d4366edeb61b
 data.list.intervals: 'No'
-data.list.join: No mathlib4#1395 18a5306c091183ac90884daa9373fa3b178e8607
+data.list.join: No mathlib4#1445 18a5306c091183ac90884daa9373fa3b178e8607
 data.list.lattice: 'No'
 data.list.lemmas: Yes mathlib4#1351 6d0adfa76594f304b4650d098273d4366edeb61b
 data.list.lex: Yes mathlib4#672 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
@@ -1433,9 +1433,9 @@ data.list.of_fn: 'No'
 data.list.pairwise: No ad hoc port exists
 data.list.palindrome: Yes mathlib4#1356 5a3e819569b0f12cbec59d740a2613018e7b8eec
 data.list.perm: No WIP @JamesGallicchio
-data.list.permutation: 'No'
+data.list.permutation: No mathlib4#1445 dd71334db81d0bd444af1ee339a29298bef40734
 data.list.prime: 'No'
-data.list.prod_sigma: 'No'
+data.list.prod_sigma: No mathlib4#1444 dd71334db81d0bd444af1ee339a29298bef40734
 data.list.range: No ad hoc port exists
 data.list.rdrop: No mathlib4#1382 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
 data.list.rotate: 'No'
