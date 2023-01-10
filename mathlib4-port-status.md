@@ -1405,7 +1405,8 @@ data.list.alist: 'No'
 data.list.basic: Yes _ cf9386b56953fb40904843af98b7a80757bbe7f9
 data.list.big_operators.basic: Yes mathlib4#1380 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
 data.list.big_operators.lemmas: Yes mathlib4#1423 940d371319c6658e526349d2c3e1daeeabfae0fd
-data.list.chain: No ad hoc port exists
+data.list.chain: Yes mathlib4#433 dd71334db81d0bd444af1ee339a29298bef40734 ad hoc
+  port exists
 data.list.count: Yes mathlib4#1410 6afc9b06856ad973f6a2619e3e8a0a8d537a58f2
 data.list.cycle: 'No'
 data.list.dedup: 'No'
