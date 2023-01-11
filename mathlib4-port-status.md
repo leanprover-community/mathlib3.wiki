@@ -1933,7 +1933,7 @@ group_theory.torsion: 'No'
 group_theory.transfer: 'No'
 information_theory.hamming: 'No'
 lean_core.data.buffer.parser: 'No'
-lean_core.data.dlist: 'No'
+lean_core.data.dlist: No Waiting on tactic abstract
 lean_core.data.vector: Yes mathlib4#834 e574b1a4e891376b0ef974b926da39e05da12a06
 linear_algebra.adic_completion: 'No'
 linear_algebra.affine_space.affine_equiv: 'No'
