@@ -234,8 +234,7 @@ algebra.group_with_zero.units.basic: Yes mathlib4#735 70d50ecfd4900dd6d328da39ab
 algebra.group_with_zero.units.lemmas: Yes mathlib4#920 4dc134b97a3de65ef2ed881f3513d56260971562
 algebra.hierarchy_design: Yes mathlib4#657 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
 algebra.hom.aut: Yes mathlib4#1111 d4f69d96f3532729da8ebb763f4bc26fcf640f06
-algebra.hom.centroid: No mathlib4#1325 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff WIP
-  @maxwell-thum
+algebra.hom.centroid: No mathlib4#1325 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
 algebra.hom.commute: Yes mathlib4#831 6eb334bd8f3433d5b08ba156b8ec3e6af47e1904
 algebra.hom.embedding: Yes mathlib4#764 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 algebra.hom.equiv.basic: Yes mathlib4#835 67f362670ed961bcb80239dc40ca18bcd4289c77
@@ -1425,7 +1424,7 @@ data.list.lemmas: Yes mathlib4#1351 6d0adfa76594f304b4650d098273d4366edeb61b
 data.list.lex: Yes mathlib4#672 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 data.list.min_max: Yes mathlib4#1352 6d0adfa76594f304b4650d098273d4366edeb61b
 data.list.modeq: 'No'
-data.list.nat_antidiagonal: 'No'
+data.list.nat_antidiagonal: No mathlib4#1474 7b78d1776212a91ecc94cf601f83bdcc46b04213
 data.list.nodup: Yes mathlib4#433 dd71334db81d0bd444af1ee339a29298bef40734
 data.list.nodup_equiv_fin: 'No'
 data.list.of_fn: 'No'
@@ -1721,6 +1720,7 @@ data.set.pointwise.interval: 'No'
 data.set.pointwise.iterate: 'No'
 data.set.pointwise.list_of_fn: 'No'
 data.set.pointwise.smul: No mathlib4#1473 7b78d1776212a91ecc94cf601f83bdcc46b04213
+  WIP @maxwell-thum
 data.set.pointwise.support: 'No'
 data.set.prod: Yes mathlib4#1004 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
 data.set.semiring: 'No'
