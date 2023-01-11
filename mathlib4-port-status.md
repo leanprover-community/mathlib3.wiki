@@ -1439,7 +1439,7 @@ data.list.prod_sigma: Yes mathlib4#1444 dd71334db81d0bd444af1ee339a29298bef40734
 data.list.range: Yes mathlib4#433 7b78d1776212a91ecc94cf601f83bdcc46b04213 mathlib4#1463
   ; ad hoc port exists
 data.list.rdrop: Yes mathlib4#1382 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
-data.list.rotate: 'No'
+data.list.rotate: No mathlib4#1490 ccad6d5093bd2f5c6ca621fc74674cce51355af6
 data.list.sections: Yes mathlib4#1381 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
 data.list.sigma: 'No'
 data.list.sort: 'No'
