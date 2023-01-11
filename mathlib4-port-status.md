@@ -1443,7 +1443,7 @@ data.list.rotate: No mathlib4#1490 ccad6d5093bd2f5c6ca621fc74674cce51355af6
 data.list.sections: Yes mathlib4#1381 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
 data.list.sigma: No mathlib4#1493 ccad6d5093bd2f5c6ca621fc74674cce51355af6
 data.list.sort: 'No'
-data.list.sublists: 'No'
+data.list.sublists: No mathlib4#1494 ccad6d5093bd2f5c6ca621fc74674cce51355af6
 data.list.tfae: Yes mathlib4#1354 5a3e819569b0f12cbec59d740a2613018e7b8eec
 data.list.zip: Yes mathlib4#1416 134625f523e737f650a6ea7f0c82a6177e45e622
 data.matrix.basic: 'No'
@@ -1458,7 +1458,7 @@ data.matrix.pequiv: 'No'
 data.matrix.rank: 'No'
 data.mllist: No probably not needed
 data.multiset.antidiagonal: 'No'
-data.multiset.basic: No ad hoc port exists
+data.multiset.basic: No mathlib4#1491 ; ad hoc port exists
 data.multiset.bind: 'No'
 data.multiset.dedup: 'No'
 data.multiset.default: 'No'
