@@ -1393,7 +1393,7 @@ data.int.order.basic: Yes mathlib4#584 10b4e499f43088dd3bb7b5796184ad5216648ab1
 data.int.order.lemmas: Yes mathlib4#1002 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 data.int.order.units: Yes mathlib4#1082 d012cd09a9b256d870751284dd6a29882b0be105
 data.int.parity: 'No'
-data.int.range: No mathlib4#1477 7b78d1776212a91ecc94cf601f83bdcc46b04213
+data.int.range: Yes mathlib4#1477 7b78d1776212a91ecc94cf601f83bdcc46b04213
 data.int.sqrt: Yes mathlib4#1167 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 data.int.succ_pred: 'No'
 data.int.units: Yes mathlib4#807 70d50ecfd4900dd6d328da39ab7ebd516abe4025
@@ -1407,7 +1407,7 @@ data.list.big_operators.lemmas: Yes mathlib4#1423 940d371319c6658e526349d2c3e1da
 data.list.chain: Yes mathlib4#433 dd71334db81d0bd444af1ee339a29298bef40734
 data.list.count: Yes mathlib4#1410 6afc9b06856ad973f6a2619e3e8a0a8d537a58f2
 data.list.cycle: 'No'
-data.list.dedup: Yes mathlib4#1460 7b78d1776212a91ecc94cf601f83bdcc46b04213
+data.list.dedup: Yes mathlib4#1460 6133ae2da6ae6693248bb5451de703f1ef154cc8
 data.list.default: 'No'
 data.list.defs: Yes mathlib4#112 1fc36cc9c8264e6e81253f88be7fb2cb6c92d76a
 data.list.destutter: Yes mathlib4#1466 7b78d1776212a91ecc94cf601f83bdcc46b04213
