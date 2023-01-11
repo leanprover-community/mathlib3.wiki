@@ -183,7 +183,7 @@ algebra.field.power: Yes mathlib4#1305 1e05171a5e8cf18d98d9cf7b207540acb044acae
 algebra.free: No mathlib4#1353 6d0adfa76594f304b4650d098273d4366edeb61b
 algebra.free_algebra: 'No'
 algebra.free_monoid.basic: Yes mathlib4#1443 dd71334db81d0bd444af1ee339a29298bef40734
-algebra.free_monoid.count: 'No'
+algebra.free_monoid.count: No mathlib4#1483 a2d2e18906e2b62627646b5d5be856e6a642062f
 algebra.free_non_unital_non_assoc_algebra: 'No'
 algebra.gcd_monoid.basic: Yes mathlib4#1135 550b58538991c8977703fdeb7c9d51a5aa27df11
 algebra.gcd_monoid.div: 'No'
