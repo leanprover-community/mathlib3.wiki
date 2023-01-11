@@ -1720,7 +1720,7 @@ data.set.pointwise.finite: 'No'
 data.set.pointwise.interval: 'No'
 data.set.pointwise.iterate: 'No'
 data.set.pointwise.list_of_fn: 'No'
-data.set.pointwise.smul: 'No'
+data.set.pointwise.smul: No mathlib4#1473 7b78d1776212a91ecc94cf601f83bdcc46b04213
 data.set.pointwise.support: 'No'
 data.set.prod: Yes mathlib4#1004 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
 data.set.semiring: 'No'
