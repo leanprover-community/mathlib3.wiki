@@ -1424,7 +1424,7 @@ data.list.lemmas: Yes mathlib4#1351 6d0adfa76594f304b4650d098273d4366edeb61b
 data.list.lex: Yes mathlib4#672 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 data.list.min_max: Yes mathlib4#1352 6d0adfa76594f304b4650d098273d4366edeb61b
 data.list.modeq: 'No'
-data.list.nat_antidiagonal: No mathlib4#1474 7b78d1776212a91ecc94cf601f83bdcc46b04213
+data.list.nat_antidiagonal: Yes mathlib4#1474 7b78d1776212a91ecc94cf601f83bdcc46b04213
 data.list.nodup: Yes mathlib4#433 dd71334db81d0bd444af1ee339a29298bef40734
 data.list.nodup_equiv_fin: 'No'
 data.list.of_fn: 'No'
