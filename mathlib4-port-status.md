@@ -1410,7 +1410,7 @@ data.list.cycle: 'No'
 data.list.dedup: Yes mathlib4#1460 7b78d1776212a91ecc94cf601f83bdcc46b04213
 data.list.default: 'No'
 data.list.defs: Yes mathlib4#112 1fc36cc9c8264e6e81253f88be7fb2cb6c92d76a
-data.list.destutter: No mathlib4#1466 7b78d1776212a91ecc94cf601f83bdcc46b04213
+data.list.destutter: Yes mathlib4#1466 7b78d1776212a91ecc94cf601f83bdcc46b04213
 data.list.duplicate: Yes mathlib4#1465 7b78d1776212a91ecc94cf601f83bdcc46b04213
 data.list.fin_range: 'No'
 data.list.forall2: Yes mathlib4#1359 5a3e819569b0f12cbec59d740a2613018e7b8eec
@@ -1431,7 +1431,7 @@ data.list.of_fn: 'No'
 data.list.pairwise: Yes mathlib4#429 dd71334db81d0bd444af1ee339a29298bef40734 ad hoc
   port exists
 data.list.palindrome: Yes mathlib4#1356 5a3e819569b0f12cbec59d740a2613018e7b8eec
-data.list.perm: No WIP @JamesGallicchio
+data.list.perm: No mathlib4#1478 ; WIP @JamesGallicchio
 data.list.permutation: Yes mathlib4#1445 dd71334db81d0bd444af1ee339a29298bef40734
 data.list.prime: 'No'
 data.list.prod_sigma: Yes mathlib4#1444 dd71334db81d0bd444af1ee339a29298bef40734
