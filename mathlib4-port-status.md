@@ -1720,7 +1720,7 @@ data.set.pointwise.interval: No mathlib4#1481 a2d2e18906e2b62627646b5d5be856e6a6
 data.set.pointwise.iterate: 'No'
 data.set.pointwise.list_of_fn: 'No'
 data.set.pointwise.smul: No mathlib4#1473 7b78d1776212a91ecc94cf601f83bdcc46b04213
-  WIP @maxwell-thum
+  Only minor fixes to to_additive required
 data.set.pointwise.support: 'No'
 data.set.prod: Yes mathlib4#1004 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
 data.set.semiring: 'No'
@@ -2328,7 +2328,8 @@ order.category.Preorder: 'No'
 order.category.Semilattice: 'No'
 order.category.omega_complete_partial_order: 'No'
 order.chain: Yes mathlib4#1205 207cfac9fcd06138865b5d04f7091e46d9320432
-order.circular: No waiting on tauto; WIP @thorimur
+order.circular: No mathlib4#1489 a2d2e18906e2b62627646b5d5be856e6a642062f waiting
+  on tauto; WIP @thorimur
 order.closure: Yes mathlib4#1263 f252872231e87a5db80d9938fc05530e70f23a94
 order.compactly_generated: 'No'
 order.compare: Yes mathlib4#569 c4658a649d216f57e99621708b09dcb3dcccbd23
