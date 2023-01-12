@@ -1275,8 +1275,8 @@ data.dlist.instances: 'No'
 data.enat.basic: 'No'
 data.enat.lattice: 'No'
 data.erased: Yes mathlib4#937 10b4e499f43088dd3bb7b5796184ad5216648ab1
-data.fin.basic: No mathlib4#1084 ; waiting for backport of algebraic instances on
-  `fin n` to mathlib3 (https://github.com/leanprover-community/mathlib/pull/18107)
+data.fin.basic: Yes mathlib4#84 7c523cb78f4153682c2929e3006c863bfef463d0 mathlib4#1084
+  ; waiting for backport of algebraic instances on `fin n` to mathlib3 (https://github.com/leanprover-community/mathlib/pull/18107)
 data.fin.fin2: Yes mathlib4#478 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.fin.interval: 'No'
 data.fin.succ_pred: 'No'
