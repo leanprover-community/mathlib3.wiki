@@ -357,7 +357,7 @@ algebra.order.hom.monoid: Yes mathlib4#944 3342d1b2178381196f818146ff79bc0e7ccd9
 algebra.order.hom.ring: No mathlib4#1482 a2d2e18906e2b62627646b5d5be856e6a642062f
 algebra.order.interval: 'No'
 algebra.order.invertible: Yes mathlib4#1006 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
-algebra.order.lattice_group: No mathlib4#934 10b4e499f43088dd3bb7b5796184ad5216648ab1
+algebra.order.lattice_group: Yes mathlib4#934 10b4e499f43088dd3bb7b5796184ad5216648ab1
 algebra.order.module: 'No'
 algebra.order.monoid.basic: Yes mathlib4#872 9b2660e1b25419042c8da10bf411aa3c67f14383
 algebra.order.monoid.cancel.basic: Yes mathlib4#883 f1a2caaf51ef593799107fe9a8d5e411599f3996
@@ -1945,6 +1945,7 @@ linear_algebra.affine_space.basis: 'No'
 linear_algebra.affine_space.combination: 'No'
 linear_algebra.affine_space.finite_dimensional: 'No'
 linear_algebra.affine_space.independent: 'No'
+linear_algebra.affine_space.matrix: 'No'
 linear_algebra.affine_space.midpoint: 'No'
 linear_algebra.affine_space.ordered: 'No'
 linear_algebra.affine_space.pointwise: 'No'
