@@ -1434,7 +1434,7 @@ data.list.palindrome: Yes mathlib4#1356 5a3e819569b0f12cbec59d740a2613018e7b8eec
 data.list.perm: Yes mathlib4#56 7b78d1776212a91ecc94cf601f83bdcc46b04213 mathlib4#1478
   ; WIP @JamesGallicchio
 data.list.permutation: Yes mathlib4#1445 dd71334db81d0bd444af1ee339a29298bef40734
-data.list.prime: No mathlib4#1492 ccad6d5093bd2f5c6ca621fc74674cce51355af6
+data.list.prime: Yes mathlib4#1492 ccad6d5093bd2f5c6ca621fc74674cce51355af6
 data.list.prod_sigma: Yes mathlib4#1444 dd71334db81d0bd444af1ee339a29298bef40734
 data.list.range: Yes mathlib4#433 7b78d1776212a91ecc94cf601f83bdcc46b04213 mathlib4#1463
   ; ad hoc port exists
