@@ -1280,7 +1280,7 @@ data.fin.basic: Yes mathlib4#84 7c523cb78f4153682c2929e3006c863bfef463d0 mathlib
 data.fin.fin2: Yes mathlib4#478 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.fin.interval: 'No'
 data.fin.succ_pred: No mathlib4#1511 7c523cb78f4153682c2929e3006c863bfef463d0
-data.fin.tuple.basic: 'No'
+data.fin.tuple.basic: No mathlib4#1515 7c523cb78f4153682c2929e3006c863bfef463d0
 data.fin.tuple.bubble_sort_induction: 'No'
 data.fin.tuple.default: 'No'
 data.fin.tuple.monotone: 'No'
@@ -2647,7 +2647,8 @@ set_theory.game.domineering: 'No'
 set_theory.game.impartial: 'No'
 set_theory.game.nim: 'No'
 set_theory.game.ordinal: 'No'
-set_theory.game.pgame: No mathlib4#1512 7c523cb78f4153682c2929e3006c863bfef463d0
+set_theory.game.pgame: No mathlib4#1512 7c523cb78f4153682c2929e3006c863bfef463d0 Contains
+  a local tactic `pgame_wf_tac`
 set_theory.game.short: 'No'
 set_theory.game.state: 'No'
 set_theory.lists: No mathlib4#1363 5a3e819569b0f12cbec59d740a2613018e7b8eec
