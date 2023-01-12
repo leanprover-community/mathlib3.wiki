@@ -2330,7 +2330,7 @@ order.category.Preorder: 'No'
 order.category.Semilattice: 'No'
 order.category.omega_complete_partial_order: 'No'
 order.chain: Yes mathlib4#1205 207cfac9fcd06138865b5d04f7091e46d9320432
-order.circular: No mathlib4#1489 a2d2e18906e2b62627646b5d5be856e6a642062f waiting
+order.circular: Yes mathlib4#1489 a2d2e18906e2b62627646b5d5be856e6a642062f waiting
   on tauto; WIP @thorimur
 order.closure: Yes mathlib4#1263 f252872231e87a5db80d9938fc05530e70f23a94
 order.compactly_generated: 'No'
