@@ -1280,7 +1280,7 @@ data.fin.basic: Yes mathlib4#84 7c523cb78f4153682c2929e3006c863bfef463d0 mathlib
 data.fin.fin2: Yes mathlib4#478 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.fin.interval: 'No'
 data.fin.succ_pred: No mathlib4#1511 7c523cb78f4153682c2929e3006c863bfef463d0
-data.fin.tuple.basic: No mathlib4#1515 7c523cb78f4153682c2929e3006c863bfef463d0
+data.fin.tuple.basic: No mathlib4#1516 7c523cb78f4153682c2929e3006c863bfef463d0
 data.fin.tuple.bubble_sort_induction: 'No'
 data.fin.tuple.default: 'No'
 data.fin.tuple.monotone: 'No'
@@ -1689,7 +1689,7 @@ data.set.default: 'No'
 data.set.enumerate: Yes mathlib4#1041 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 data.set.equitable: 'No'
 data.set.finite: 'No'
-data.set.function: Yes mathlib4#1035 cd9a9326dc14ad6e438e62267c31c66dd680d94e
+data.set.function: Yes mathlib4#1035 b86832321b586c6ac23ef8cdef6a7a27e42b13bd
 data.set.functor: Yes mathlib4#1178 207cfac9fcd06138865b5d04f7091e46d9320432
 data.set.image: Yes mathlib4#949 3d95492390dc90e34184b13e865f50bc67f30fbb
 data.set.intervals.basic: Yes mathlib4#1033 198161d833f2c01498c39c266b0b3dbe2c7a8c07
@@ -1893,7 +1893,7 @@ group_theory.nilpotent: 'No'
 group_theory.noncomm_pi_coprod: 'No'
 group_theory.order_of_element: 'No'
 group_theory.p_group: 'No'
-group_theory.perm.basic: Yes mathlib4#1105 792a2a264169d64986541c6f8f7e3bbb6acb6295
+group_theory.perm.basic: Yes mathlib4#1105 b86832321b586c6ac23ef8cdef6a7a27e42b13bd
 group_theory.perm.cycle.basic: 'No'
 group_theory.perm.cycle.concrete: 'No'
 group_theory.perm.cycle.type: 'No'
