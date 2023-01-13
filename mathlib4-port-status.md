@@ -1459,7 +1459,7 @@ data.matrix.notation: 'No'
 data.matrix.pequiv: 'No'
 data.matrix.rank: 'No'
 data.mllist: No probably not needed
-data.multiset.antidiagonal: 'No'
+data.multiset.antidiagonal: No mathlib4#1562 9003f28797c0664a49e4179487267c494477d853
 data.multiset.basic: Yes mathlib4#429 ccad6d5093bd2f5c6ca621fc74674cce51355af6 mathlib4#1491
   ; ad hoc port exists
 data.multiset.bind: Yes mathlib4#1537 9003f28797c0664a49e4179487267c494477d853
@@ -1472,7 +1472,7 @@ data.multiset.functor: 'No'
 data.multiset.interval: 'No'
 data.multiset.lattice: No mathlib4#1556 9003f28797c0664a49e4179487267c494477d853
 data.multiset.locally_finite: 'No'
-data.multiset.nat_antidiagonal: No mathlib4#1561 9003f28797c0664a49e4179487267c494477d853
+data.multiset.nat_antidiagonal: Yes mathlib4#1561 9003f28797c0664a49e4179487267c494477d853
 data.multiset.nodup: Yes mathlib4#429 9003f28797c0664a49e4179487267c494477d853 ad
   hoc port exists
 data.multiset.pi: Yes mathlib4#1551 9003f28797c0664a49e4179487267c494477d853
