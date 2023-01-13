@@ -65,7 +65,7 @@ algebra.big_operators.fin: 'No'
 algebra.big_operators.finprod: 'No'
 algebra.big_operators.finsupp: 'No'
 algebra.big_operators.intervals: 'No'
-algebra.big_operators.multiset.basic: No mathlib4#1526 9003f28797c0664a49e4179487267c494477d853
+algebra.big_operators.multiset.basic: Yes mathlib4#1526 9003f28797c0664a49e4179487267c494477d853
 algebra.big_operators.multiset.lemmas: 'No'
 algebra.big_operators.nat_antidiagonal: 'No'
 algebra.big_operators.norm_num: 'No'
