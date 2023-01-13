@@ -1397,7 +1397,7 @@ data.int.order.units: Yes mathlib4#1082 d012cd09a9b256d870751284dd6a29882b0be105
 data.int.parity: 'No'
 data.int.range: Yes mathlib4#1477 7b78d1776212a91ecc94cf601f83bdcc46b04213
 data.int.sqrt: Yes mathlib4#1167 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
-data.int.succ_pred: 'No'
+data.int.succ_pred: No mathlib4#1543 9003f28797c0664a49e4179487267c494477d853
 data.int.units: Yes mathlib4#807 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 data.json: 'No'
 data.lazy_list: Yes mathlib4#686 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
