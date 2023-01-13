@@ -1440,7 +1440,7 @@ data.list.prod_sigma: Yes mathlib4#1444 dd71334db81d0bd444af1ee339a29298bef40734
 data.list.range: Yes mathlib4#433 7b78d1776212a91ecc94cf601f83bdcc46b04213 mathlib4#1463
   ; ad hoc port exists
 data.list.rdrop: Yes mathlib4#1382 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
-data.list.rotate: No mathlib4#1490 ccad6d5093bd2f5c6ca621fc74674cce51355af6
+data.list.rotate: Yes mathlib4#1490 ccad6d5093bd2f5c6ca621fc74674cce51355af6
 data.list.sections: Yes mathlib4#1381 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
 data.list.sigma: Yes mathlib4#1493 ccad6d5093bd2f5c6ca621fc74674cce51355af6
 data.list.sort: 'No'
@@ -1466,7 +1466,7 @@ data.multiset.dedup: Yes mathlib4#1541 9003f28797c0664a49e4179487267c494477d853
 data.multiset.default: 'No'
 data.multiset.finset_ops: No mathlib4#1547 9003f28797c0664a49e4179487267c494477d853
 data.multiset.fintype: 'No'
-data.multiset.fold: No mathlib4#1548 9003f28797c0664a49e4179487267c494477d853
+data.multiset.fold: Yes mathlib4#1548 9003f28797c0664a49e4179487267c494477d853
 data.multiset.functor: 'No'
 data.multiset.interval: 'No'
 data.multiset.lattice: 'No'
