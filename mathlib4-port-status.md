@@ -65,7 +65,7 @@ algebra.big_operators.fin: 'No'
 algebra.big_operators.finprod: 'No'
 algebra.big_operators.finsupp: 'No'
 algebra.big_operators.intervals: 'No'
-algebra.big_operators.multiset.basic: 'No'
+algebra.big_operators.multiset.basic: No mathlib4#1526 9003f28797c0664a49e4179487267c494477d853
 algebra.big_operators.multiset.lemmas: 'No'
 algebra.big_operators.nat_antidiagonal: 'No'
 algebra.big_operators.norm_num: 'No'
@@ -1279,7 +1279,7 @@ data.fin.basic: Yes mathlib4#84 7c523cb78f4153682c2929e3006c863bfef463d0 mathlib
   ; waiting for backport of algebraic instances on `fin n` to mathlib3 (https://github.com/leanprover-community/mathlib/pull/18107)
 data.fin.fin2: Yes mathlib4#478 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.fin.interval: 'No'
-data.fin.succ_pred: No mathlib4#1511 7c523cb78f4153682c2929e3006c863bfef463d0
+data.fin.succ_pred: Yes mathlib4#1511 7c523cb78f4153682c2929e3006c863bfef463d0
 data.fin.tuple.basic: No mathlib4#1516 7c523cb78f4153682c2929e3006c863bfef463d0 if
   possible please wait for mathlib#10346
 data.fin.tuple.bubble_sort_induction: 'No'
@@ -1458,7 +1458,8 @@ data.matrix.pequiv: 'No'
 data.matrix.rank: 'No'
 data.mllist: No probably not needed
 data.multiset.antidiagonal: 'No'
-data.multiset.basic: No mathlib4#1491 ; ad hoc port exists
+data.multiset.basic: Yes mathlib4#429 ccad6d5093bd2f5c6ca621fc74674cce51355af6 mathlib4#1491
+  ; ad hoc port exists
 data.multiset.bind: 'No'
 data.multiset.dedup: 'No'
 data.multiset.default: 'No'
