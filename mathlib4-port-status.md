@@ -1477,7 +1477,7 @@ data.multiset.nodup: Yes mathlib4#429 9003f28797c0664a49e4179487267c494477d853 a
 data.multiset.pi: Yes mathlib4#1551 9003f28797c0664a49e4179487267c494477d853
 data.multiset.powerset: Yes mathlib4#1544 9003f28797c0664a49e4179487267c494477d853
 data.multiset.range: Yes mathlib4#1528 9003f28797c0664a49e4179487267c494477d853
-data.multiset.sections: 'No'
+data.multiset.sections: No mathlib4#1554 9003f28797c0664a49e4179487267c494477d853
 data.multiset.sort: 'No'
 data.multiset.sum: Yes mathlib4#1546 9003f28797c0664a49e4179487267c494477d853
 data.mv_polynomial.basic: 'No'
