@@ -1441,7 +1441,7 @@ data.list.range: Yes mathlib4#433 7b78d1776212a91ecc94cf601f83bdcc46b04213 mathl
 data.list.rdrop: Yes mathlib4#1382 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
 data.list.rotate: No mathlib4#1490 ccad6d5093bd2f5c6ca621fc74674cce51355af6
 data.list.sections: Yes mathlib4#1381 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
-data.list.sigma: No mathlib4#1493 ccad6d5093bd2f5c6ca621fc74674cce51355af6
+data.list.sigma: Yes mathlib4#1493 ccad6d5093bd2f5c6ca621fc74674cce51355af6
 data.list.sort: 'No'
 data.list.sublists: No mathlib4#1494 ccad6d5093bd2f5c6ca621fc74674cce51355af6
 data.list.tfae: Yes mathlib4#1354 5a3e819569b0f12cbec59d740a2613018e7b8eec
@@ -1658,7 +1658,7 @@ data.rbtree.min_max: No WIP @digama
 data.real.basic: No mathlib4#1514 7c523cb78f4153682c2929e3006c863bfef463d0
 data.real.cardinality: 'No'
 data.real.cau_seq: Yes mathlib4#1124 9116dd6709f303dcf781632e15fdef382b0fc579
-data.real.cau_seq_completion: No mathlib4#1514 40acfb6aa7516ffe6f91136691df012a64683390
+data.real.cau_seq_completion: Yes mathlib4#1440 40acfb6aa7516ffe6f91136691df012a64683390
 data.real.conjugate_exponents: 'No'
 data.real.enat_ennreal: 'No'
 data.real.ennreal: 'No'
@@ -1720,7 +1720,7 @@ data.set.pointwise.finite: 'No'
 data.set.pointwise.interval: No mathlib4#1481 a2d2e18906e2b62627646b5d5be856e6a642062f
 data.set.pointwise.iterate: 'No'
 data.set.pointwise.list_of_fn: 'No'
-data.set.pointwise.smul: No mathlib4#1473 7b78d1776212a91ecc94cf601f83bdcc46b04213
+data.set.pointwise.smul: Yes mathlib4#1473 7b78d1776212a91ecc94cf601f83bdcc46b04213
   Only minor fixes to to_additive required
 data.set.pointwise.support: 'No'
 data.set.prod: Yes mathlib4#1004 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
