@@ -311,7 +311,7 @@ algebra.module.localized_module: 'No'
 algebra.module.opposites: 'No'
 algebra.module.pi: Yes mathlib4#1283 a437a2499163d85d670479f69f625f461cc5fef9
 algebra.module.pid: 'No'
-algebra.module.pointwise_pi: No mathlib4#1557 9003f28797c0664a49e4179487267c494477d853
+algebra.module.pointwise_pi: Yes mathlib4#1557 9003f28797c0664a49e4179487267c494477d853
 algebra.module.prod: Yes mathlib4#1282 a437a2499163d85d670479f69f625f461cc5fef9
 algebra.module.projective: 'No'
 algebra.module.submodule.basic: 'No'
@@ -1887,7 +1887,7 @@ group_theory.group_action.sigma: Yes mathlib4#885 f1a2caaf51ef593799107fe9a8d5e4
 group_theory.group_action.sub_mul_action: 'No'
 group_theory.group_action.sub_mul_action.pointwise: 'No'
 group_theory.group_action.sum: Yes mathlib4#882 f1a2caaf51ef593799107fe9a8d5e411599f3996
-group_theory.group_action.support: 'No'
+group_theory.group_action.support: No mathlib4#1560 9003f28797c0664a49e4179487267c494477d853
 group_theory.group_action.units: Yes mathlib4#878 f1a2caaf51ef593799107fe9a8d5e411599f3996
 group_theory.index: 'No'
 group_theory.is_free_group: 'No'
