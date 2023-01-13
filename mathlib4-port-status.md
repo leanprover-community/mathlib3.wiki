@@ -1475,7 +1475,7 @@ data.multiset.nat_antidiagonal: 'No'
 data.multiset.nodup: Yes mathlib4#429 9003f28797c0664a49e4179487267c494477d853 ad
   hoc port exists
 data.multiset.pi: 'No'
-data.multiset.powerset: 'No'
+data.multiset.powerset: No mathlib4#1544 9003f28797c0664a49e4179487267c494477d853
 data.multiset.range: Yes mathlib4#1528 9003f28797c0664a49e4179487267c494477d853
 data.multiset.sections: 'No'
 data.multiset.sort: 'No'
