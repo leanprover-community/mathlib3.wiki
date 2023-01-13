@@ -1464,9 +1464,9 @@ data.multiset.basic: Yes mathlib4#429 ccad6d5093bd2f5c6ca621fc74674cce51355af6 m
 data.multiset.bind: Yes mathlib4#1537 9003f28797c0664a49e4179487267c494477d853
 data.multiset.dedup: Yes mathlib4#1541 9003f28797c0664a49e4179487267c494477d853
 data.multiset.default: 'No'
-data.multiset.finset_ops: 'No'
+data.multiset.finset_ops: No mathlib4#1547 9003f28797c0664a49e4179487267c494477d853
 data.multiset.fintype: 'No'
-data.multiset.fold: 'No'
+data.multiset.fold: No mathlib4#1548 9003f28797c0664a49e4179487267c494477d853
 data.multiset.functor: 'No'
 data.multiset.interval: 'No'
 data.multiset.lattice: 'No'
@@ -1475,11 +1475,11 @@ data.multiset.nat_antidiagonal: 'No'
 data.multiset.nodup: Yes mathlib4#429 9003f28797c0664a49e4179487267c494477d853 ad
   hoc port exists
 data.multiset.pi: 'No'
-data.multiset.powerset: No mathlib4#1544 9003f28797c0664a49e4179487267c494477d853
+data.multiset.powerset: Yes mathlib4#1544 9003f28797c0664a49e4179487267c494477d853
 data.multiset.range: Yes mathlib4#1528 9003f28797c0664a49e4179487267c494477d853
 data.multiset.sections: 'No'
 data.multiset.sort: 'No'
-data.multiset.sum: 'No'
+data.multiset.sum: No mathlib4#1546 9003f28797c0664a49e4179487267c494477d853
 data.mv_polynomial.basic: 'No'
 data.mv_polynomial.cardinal: 'No'
 data.mv_polynomial.comap: 'No'
