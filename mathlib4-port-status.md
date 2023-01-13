@@ -311,7 +311,7 @@ algebra.module.localized_module: 'No'
 algebra.module.opposites: 'No'
 algebra.module.pi: Yes mathlib4#1283 a437a2499163d85d670479f69f625f461cc5fef9
 algebra.module.pid: 'No'
-algebra.module.pointwise_pi: 'No'
+algebra.module.pointwise_pi: No mathlib4#1557 9003f28797c0664a49e4179487267c494477d853
 algebra.module.prod: Yes mathlib4#1282 a437a2499163d85d670479f69f625f461cc5fef9
 algebra.module.projective: 'No'
 algebra.module.submodule.basic: 'No'
@@ -1470,7 +1470,7 @@ data.multiset.fintype: 'No'
 data.multiset.fold: Yes mathlib4#1548 9003f28797c0664a49e4179487267c494477d853
 data.multiset.functor: 'No'
 data.multiset.interval: 'No'
-data.multiset.lattice: 'No'
+data.multiset.lattice: No mathlib4#1556 9003f28797c0664a49e4179487267c494477d853
 data.multiset.locally_finite: 'No'
 data.multiset.nat_antidiagonal: 'No'
 data.multiset.nodup: Yes mathlib4#429 9003f28797c0664a49e4179487267c494477d853 ad
