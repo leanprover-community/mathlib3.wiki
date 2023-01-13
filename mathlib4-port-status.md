@@ -41,7 +41,8 @@
 
 ```
 algebra.abs: Yes mathlib4#477 c4658a649d216f57e99621708b09dcb3dcccbd23
-algebra.add_torsor: No mathlib4#1542 9003f28797c0664a49e4179487267c494477d853
+algebra.add_torsor: No mathlib4#1542 9003f28797c0664a49e4179487267c494477d853 blocked
+  by dangerous instances
 algebra.algebra.basic: 'No'
 algebra.algebra.bilinear: 'No'
 algebra.algebra.equiv: 'No'
@@ -1461,7 +1462,7 @@ data.multiset.antidiagonal: 'No'
 data.multiset.basic: Yes mathlib4#429 ccad6d5093bd2f5c6ca621fc74674cce51355af6 mathlib4#1491
   ; ad hoc port exists
 data.multiset.bind: Yes mathlib4#1537 9003f28797c0664a49e4179487267c494477d853
-data.multiset.dedup: No mathlib4#1541 9003f28797c0664a49e4179487267c494477d853
+data.multiset.dedup: Yes mathlib4#1541 9003f28797c0664a49e4179487267c494477d853
 data.multiset.default: 'No'
 data.multiset.finset_ops: 'No'
 data.multiset.fintype: 'No'
@@ -1726,7 +1727,7 @@ data.set.pointwise.smul: Yes mathlib4#1473 7b78d1776212a91ecc94cf601f83bdcc46b04
   Only minor fixes to to_additive required
 data.set.pointwise.support: 'No'
 data.set.prod: Yes mathlib4#1004 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
-data.set.semiring: No mathlib4#1535 9003f28797c0664a49e4179487267c494477d853
+data.set.semiring: Yes mathlib4#1535 9003f28797c0664a49e4179487267c494477d853
 data.set.sigma: Yes mathlib4#982 2258b40dacd2942571c8ce136215350c702dc78f
 data.set_like.basic: Yes mathlib4#993 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 data.set_like.fintype: 'No'
