@@ -41,7 +41,7 @@
 
 ```
 algebra.abs: Yes mathlib4#477 c4658a649d216f57e99621708b09dcb3dcccbd23
-algebra.add_torsor: 'No'
+algebra.add_torsor: No mathlib4#1542 9003f28797c0664a49e4179487267c494477d853
 algebra.algebra.basic: 'No'
 algebra.algebra.bilinear: 'No'
 algebra.algebra.equiv: 'No'
@@ -1471,7 +1471,8 @@ data.multiset.interval: 'No'
 data.multiset.lattice: 'No'
 data.multiset.locally_finite: 'No'
 data.multiset.nat_antidiagonal: 'No'
-data.multiset.nodup: No ad hoc port exists
+data.multiset.nodup: Yes mathlib4#429 9003f28797c0664a49e4179487267c494477d853 ad
+  hoc port exists
 data.multiset.pi: 'No'
 data.multiset.powerset: 'No'
 data.multiset.range: Yes mathlib4#1528 9003f28797c0664a49e4179487267c494477d853
