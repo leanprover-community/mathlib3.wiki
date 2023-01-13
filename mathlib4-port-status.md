@@ -66,7 +66,7 @@ algebra.big_operators.finprod: 'No'
 algebra.big_operators.finsupp: 'No'
 algebra.big_operators.intervals: 'No'
 algebra.big_operators.multiset.basic: Yes mathlib4#1526 9003f28797c0664a49e4179487267c494477d853
-algebra.big_operators.multiset.lemmas: 'No'
+algebra.big_operators.multiset.lemmas: Yes mathlib4#1536 9003f28797c0664a49e4179487267c494477d853
 algebra.big_operators.nat_antidiagonal: 'No'
 algebra.big_operators.norm_num: 'No'
 algebra.big_operators.option: 'No'
@@ -1401,7 +1401,7 @@ data.int.units: Yes mathlib4#807 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 data.json: 'No'
 data.lazy_list: Yes mathlib4#686 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
 data.lazy_list.basic: 'No'
-data.list.alist: No mathlib4#1530 9003f28797c0664a49e4179487267c494477d853
+data.list.alist: Yes mathlib4#1530 9003f28797c0664a49e4179487267c494477d853
 data.list.basic: Yes _ cf9386b56953fb40904843af98b7a80757bbe7f9
 data.list.big_operators.basic: Yes mathlib4#1380 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
 data.list.big_operators.lemmas: Yes mathlib4#1423 940d371319c6658e526349d2c3e1daeeabfae0fd
@@ -1460,7 +1460,7 @@ data.mllist: No probably not needed
 data.multiset.antidiagonal: 'No'
 data.multiset.basic: Yes mathlib4#429 ccad6d5093bd2f5c6ca621fc74674cce51355af6 mathlib4#1491
   ; ad hoc port exists
-data.multiset.bind: 'No'
+data.multiset.bind: No mathlib4#1537 9003f28797c0664a49e4179487267c494477d853
 data.multiset.dedup: 'No'
 data.multiset.default: 'No'
 data.multiset.finset_ops: 'No'
@@ -1581,7 +1581,7 @@ data.pnat.factors: 'No'
 data.pnat.find: Yes mathlib4#1220 207cfac9fcd06138865b5d04f7091e46d9320432
 data.pnat.interval: 'No'
 data.pnat.prime: Yes mathlib4#1270 09597669f02422ed388036273d8848119699c22f
-data.pnat.xgcd: No mathlib4#1408 6afc9b06856ad973f6a2619e3e8a0a8d537a58f2
+data.pnat.xgcd: Yes mathlib4#1408 6afc9b06856ad973f6a2619e3e8a0a8d537a58f2
 data.polynomial.algebra_map: 'No'
 data.polynomial.basic: 'No'
 data.polynomial.cancel_leads: 'No'
