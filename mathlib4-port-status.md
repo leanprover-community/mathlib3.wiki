@@ -379,7 +379,7 @@ algebra.order.nonneg.field: 'No'
 algebra.order.nonneg.ring: No mathlib4#1260 422e70f7ce183d2900c586a8cda8381e788a0c62
   Blocked by difficult to diagnose timeout
 algebra.order.pi: Yes mathlib4#1259 422e70f7ce183d2900c586a8cda8381e788a0c62
-algebra.order.pointwise: 'No'
+algebra.order.pointwise: No mathlib4#1533 9003f28797c0664a49e4179487267c494477d853
 algebra.order.positive.field: Yes mathlib4#1129 bbeb185db4ccee8ed07dc48449414ebfa39cb821
 algebra.order.positive.ring: Yes mathlib4#911 655994e298904d7e5bbd1e18c95defd7b543eb94
 algebra.order.rearrangement: 'No'
@@ -1474,7 +1474,7 @@ data.multiset.nat_antidiagonal: 'No'
 data.multiset.nodup: No ad hoc port exists
 data.multiset.pi: 'No'
 data.multiset.powerset: 'No'
-data.multiset.range: No mathlib4#1528 9003f28797c0664a49e4179487267c494477d853
+data.multiset.range: 'No'
 data.multiset.sections: 'No'
 data.multiset.sort: 'No'
 data.multiset.sum: 'No'
