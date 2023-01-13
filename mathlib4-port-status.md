@@ -1272,7 +1272,7 @@ data.dfinsupp.order: 'No'
 data.dfinsupp.well_founded: 'No'
 data.dlist.basic: Yes mathlib4#616 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 data.dlist.instances: 'No'
-data.enat.basic: 'No'
+data.enat.basic: No mathlib4#1531 9003f28797c0664a49e4179487267c494477d853
 data.enat.lattice: 'No'
 data.erased: Yes mathlib4#937 10b4e499f43088dd3bb7b5796184ad5216648ab1
 data.fin.basic: Yes mathlib4#84 7c523cb78f4153682c2929e3006c863bfef463d0 mathlib4#1084
@@ -1401,7 +1401,7 @@ data.int.units: Yes mathlib4#807 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 data.json: 'No'
 data.lazy_list: Yes mathlib4#686 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
 data.lazy_list.basic: 'No'
-data.list.alist: 'No'
+data.list.alist: No mathlib4#1530 9003f28797c0664a49e4179487267c494477d853
 data.list.basic: Yes _ cf9386b56953fb40904843af98b7a80757bbe7f9
 data.list.big_operators.basic: Yes mathlib4#1380 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
 data.list.big_operators.lemmas: Yes mathlib4#1423 940d371319c6658e526349d2c3e1daeeabfae0fd
@@ -1443,7 +1443,7 @@ data.list.rotate: No mathlib4#1490 ccad6d5093bd2f5c6ca621fc74674cce51355af6
 data.list.sections: Yes mathlib4#1381 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
 data.list.sigma: Yes mathlib4#1493 ccad6d5093bd2f5c6ca621fc74674cce51355af6
 data.list.sort: 'No'
-data.list.sublists: No mathlib4#1494 ccad6d5093bd2f5c6ca621fc74674cce51355af6
+data.list.sublists: Yes mathlib4#1494 ccad6d5093bd2f5c6ca621fc74674cce51355af6
 data.list.tfae: Yes mathlib4#1354 5a3e819569b0f12cbec59d740a2613018e7b8eec
 data.list.zip: Yes mathlib4#1416 134625f523e737f650a6ea7f0c82a6177e45e622
 data.matrix.basic: 'No'
@@ -1474,7 +1474,7 @@ data.multiset.nat_antidiagonal: 'No'
 data.multiset.nodup: No ad hoc port exists
 data.multiset.pi: 'No'
 data.multiset.powerset: 'No'
-data.multiset.range: 'No'
+data.multiset.range: No mathlib4#1528 9003f28797c0664a49e4179487267c494477d853
 data.multiset.sections: 'No'
 data.multiset.sort: 'No'
 data.multiset.sum: 'No'
