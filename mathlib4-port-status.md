@@ -380,7 +380,7 @@ algebra.order.nonneg.field: 'No'
 algebra.order.nonneg.ring: No mathlib4#1260 422e70f7ce183d2900c586a8cda8381e788a0c62
   Blocked by difficult to diagnose timeout
 algebra.order.pi: Yes mathlib4#1259 422e70f7ce183d2900c586a8cda8381e788a0c62
-algebra.order.pointwise: No mathlib4#1533 9003f28797c0664a49e4179487267c494477d853
+algebra.order.pointwise: Yes mathlib4#1533 9003f28797c0664a49e4179487267c494477d853
 algebra.order.positive.field: Yes mathlib4#1129 bbeb185db4ccee8ed07dc48449414ebfa39cb821
 algebra.order.positive.ring: Yes mathlib4#911 655994e298904d7e5bbd1e18c95defd7b543eb94
 algebra.order.rearrangement: 'No'
@@ -392,7 +392,7 @@ algebra.order.ring.defs: Yes mathlib4#905 655994e298904d7e5bbd1e18c95defd7b543eb
 algebra.order.ring.inj_surj: Yes mathlib4#917 655994e298904d7e5bbd1e18c95defd7b543eb94
 algebra.order.ring.lemmas: Yes mathlib4#482 c4658a649d216f57e99621708b09dcb3dcccbd23
 algebra.order.ring.with_top: Yes mathlib4#976 550b58538991c8977703fdeb7c9d51a5aa27df11
-algebra.order.smul: 'No'
+algebra.order.smul: No mathlib4#1553 9003f28797c0664a49e4179487267c494477d853
 algebra.order.sub.basic: Yes mathlib4#936 10b4e499f43088dd3bb7b5796184ad5216648ab1
 algebra.order.sub.canonical: Yes mathlib4#814 62a5626868683c104774de8d85b9855234ac807c
 algebra.order.sub.defs: Yes mathlib4#732 70d50ecfd4900dd6d328da39ab7ebd516abe4025
