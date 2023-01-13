@@ -1472,7 +1472,7 @@ data.multiset.functor: 'No'
 data.multiset.interval: 'No'
 data.multiset.lattice: No mathlib4#1556 9003f28797c0664a49e4179487267c494477d853
 data.multiset.locally_finite: 'No'
-data.multiset.nat_antidiagonal: 'No'
+data.multiset.nat_antidiagonal: No mathlib4#1561 9003f28797c0664a49e4179487267c494477d853
 data.multiset.nodup: Yes mathlib4#429 9003f28797c0664a49e4179487267c494477d853 ad
   hoc port exists
 data.multiset.pi: Yes mathlib4#1551 9003f28797c0664a49e4179487267c494477d853
