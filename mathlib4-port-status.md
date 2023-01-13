@@ -1280,7 +1280,8 @@ data.fin.basic: Yes mathlib4#84 7c523cb78f4153682c2929e3006c863bfef463d0 mathlib
 data.fin.fin2: Yes mathlib4#478 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.fin.interval: 'No'
 data.fin.succ_pred: No mathlib4#1511 7c523cb78f4153682c2929e3006c863bfef463d0
-data.fin.tuple.basic: No mathlib4#1516 7c523cb78f4153682c2929e3006c863bfef463d0
+data.fin.tuple.basic: No mathlib4#1516 7c523cb78f4153682c2929e3006c863bfef463d0 if
+  possible please wait for mathlib#10346
 data.fin.tuple.bubble_sort_induction: 'No'
 data.fin.tuple.default: 'No'
 data.fin.tuple.monotone: 'No'
@@ -1423,7 +1424,6 @@ data.list.lattice: Yes mathlib4#1449 dd71334db81d0bd444af1ee339a29298bef40734
 data.list.lemmas: Yes mathlib4#1351 6d0adfa76594f304b4650d098273d4366edeb61b
 data.list.lex: Yes mathlib4#672 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 data.list.min_max: Yes mathlib4#1352 6d0adfa76594f304b4650d098273d4366edeb61b
-data.list.modeq: 'No'
 data.list.nat_antidiagonal: Yes mathlib4#1474 7b78d1776212a91ecc94cf601f83bdcc46b04213
 data.list.nodup: Yes mathlib4#433 dd71334db81d0bd444af1ee339a29298bef40734
 data.list.nodup_equiv_fin: 'No'
