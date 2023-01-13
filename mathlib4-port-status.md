@@ -1464,7 +1464,7 @@ data.multiset.basic: Yes mathlib4#429 ccad6d5093bd2f5c6ca621fc74674cce51355af6 m
 data.multiset.bind: Yes mathlib4#1537 9003f28797c0664a49e4179487267c494477d853
 data.multiset.dedup: Yes mathlib4#1541 9003f28797c0664a49e4179487267c494477d853
 data.multiset.default: 'No'
-data.multiset.finset_ops: No mathlib4#1547 9003f28797c0664a49e4179487267c494477d853
+data.multiset.finset_ops: Yes mathlib4#1547 9003f28797c0664a49e4179487267c494477d853
 data.multiset.fintype: 'No'
 data.multiset.fold: Yes mathlib4#1548 9003f28797c0664a49e4179487267c494477d853
 data.multiset.functor: 'No'
