@@ -2657,7 +2657,7 @@ set_theory.game.pgame: No mathlib4#1512 7c523cb78f4153682c2929e3006c863bfef463d0
   a local tactic `pgame_wf_tac`
 set_theory.game.short: 'No'
 set_theory.game.state: 'No'
-set_theory.lists: 'No'
+set_theory.lists: No mathlib4#1575 9003f28797c0664a49e4179487267c494477d853
 set_theory.ordinal.arithmetic: 'No'
 set_theory.ordinal.basic: 'No'
 set_theory.ordinal.cantor_normal_form: 'No'
