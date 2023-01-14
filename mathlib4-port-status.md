@@ -1213,8 +1213,7 @@ computability.tm_to_partrec: 'No'
 computability.turing_machine: 'No'
 control.applicative: Yes mathlib4#798 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 control.basic: Yes mathlib4#588 08aeb33b5b693fb1392a7568ae2c0b253516535e
-control.bifunctor: No mathlib4#809 62a5626868683c104774de8d85b9855234ac807c  blocked
-  on @[higher_order] attr
+control.bifunctor: No  blocked on @[higher_order] attr
 control.bitraversable.basic: 'No'
 control.bitraversable.instances: 'No'
 control.bitraversable.lemmas: 'No'
