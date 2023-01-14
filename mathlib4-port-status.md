@@ -1703,7 +1703,6 @@ data.set.intervals.group: Yes mathlib4#1038 18a5306c091183ac90884daa9373fa3b178e
 data.set.intervals.infinite: 'No'
 data.set.intervals.instances: No mathlib4#1068 d012cd09a9b256d870751284dd6a29882b0be105
 data.set.intervals.iso_Ioo: No mathlib4#1321 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
-  Waiting on tactic field_simp
 data.set.intervals.monoid: Yes mathlib4#1039 aba57d4d3dae35460225919dcd82fe91355162f9
 data.set.intervals.monotone: Yes mathlib4#1294 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
 data.set.intervals.ord_connected: Yes mathlib4#1186 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
