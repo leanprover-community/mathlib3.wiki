@@ -1479,7 +1479,7 @@ data.multiset.nodup: Yes mathlib4#429 9003f28797c0664a49e4179487267c494477d853 a
 data.multiset.pi: Yes mathlib4#1551 9003f28797c0664a49e4179487267c494477d853
 data.multiset.powerset: Yes mathlib4#1544 9003f28797c0664a49e4179487267c494477d853
 data.multiset.range: Yes mathlib4#1528 9003f28797c0664a49e4179487267c494477d853
-data.multiset.sections: No mathlib4#1554 9003f28797c0664a49e4179487267c494477d853
+data.multiset.sections: Yes mathlib4#1554 9003f28797c0664a49e4179487267c494477d853
 data.multiset.sort: 'No'
 data.multiset.sum: Yes mathlib4#1546 9003f28797c0664a49e4179487267c494477d853
 data.mv_polynomial.basic: 'No'
@@ -1642,7 +1642,7 @@ data.rat.cast: Yes mathlib4#1261 422e70f7ce183d2900c586a8cda8381e788a0c62
 data.rat.default: No do not port default files
 data.rat.defs: Yes mathlib4#733 18a5306c091183ac90884daa9373fa3b178e8607
 data.rat.denumerable: 'No'
-data.rat.encodable: 'No'
+data.rat.encodable: No mathlib4#1569 9003f28797c0664a49e4179487267c494477d853
 data.rat.floor: Yes mathlib4#1418 134625f523e737f650a6ea7f0c82a6177e45e622
 data.rat.init: Yes mathlib4#695 f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
 data.rat.lemmas: Yes mathlib4#1138 550b58538991c8977703fdeb7c9d51a5aa27df11
