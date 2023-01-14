@@ -190,7 +190,7 @@ algebra.gcd_monoid.basic: Yes mathlib4#1135 550b58538991c8977703fdeb7c9d51a5aa27
 algebra.gcd_monoid.div: 'No'
 algebra.gcd_monoid.finset: 'No'
 algebra.gcd_monoid.integrally_closed: 'No'
-algebra.gcd_monoid.multiset: 'No'
+algebra.gcd_monoid.multiset: No mathlib4#1565 9003f28797c0664a49e4179487267c494477d853
 algebra.geom_sum: 'No'
 algebra.graded_monoid: 'No'
 algebra.group.basic: Yes mathlib4#4 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
@@ -1471,7 +1471,7 @@ data.multiset.fintype: 'No'
 data.multiset.fold: Yes mathlib4#1548 9003f28797c0664a49e4179487267c494477d853
 data.multiset.functor: 'No'
 data.multiset.interval: 'No'
-data.multiset.lattice: No mathlib4#1556 9003f28797c0664a49e4179487267c494477d853
+data.multiset.lattice: Yes mathlib4#1556 9003f28797c0664a49e4179487267c494477d853
 data.multiset.locally_finite: 'No'
 data.multiset.nat_antidiagonal: Yes mathlib4#1561 9003f28797c0664a49e4179487267c494477d853
 data.multiset.nodup: Yes mathlib4#429 9003f28797c0664a49e4179487267c494477d853 ad
@@ -1723,7 +1723,7 @@ data.set.pointwise.basic: Yes mathlib4#1188 207cfac9fcd06138865b5d04f7091e46d932
 data.set.pointwise.big_operators: 'No'
 data.set.pointwise.finite: 'No'
 data.set.pointwise.interval: No mathlib4#1481 a2d2e18906e2b62627646b5d5be856e6a642062f
-data.set.pointwise.iterate: No mathlib4#1563 9003f28797c0664a49e4179487267c494477d853
+data.set.pointwise.iterate: Yes mathlib4#1563 9003f28797c0664a49e4179487267c494477d853
 data.set.pointwise.list_of_fn: 'No'
 data.set.pointwise.smul: Yes mathlib4#1473 7b78d1776212a91ecc94cf601f83bdcc46b04213
   Only minor fixes to to_additive required
@@ -2083,7 +2083,7 @@ logic.basic: Yes _ 1c521b4fb909320eca16b2bb6f8b5b0490b1cb5e
 logic.denumerable: 'No'
 logic.embedding.basic: Yes mathlib4#700 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 logic.embedding.set: Yes mathlib4#986 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
-logic.encodable.basic: No mathlib4#1517 7c523cb78f4153682c2929e3006c863bfef463d0
+logic.encodable.basic: Yes mathlib4#1517 7c523cb78f4153682c2929e3006c863bfef463d0
 logic.encodable.lattice: 'No'
 logic.equiv.basic: Yes mathlib4#631 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 logic.equiv.defs: Yes mathlib4#550 c4658a649d216f57e99621708b09dcb3dcccbd23
