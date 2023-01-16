@@ -1304,7 +1304,7 @@ data.finset.fin: 'No'
 data.finset.finsupp: 'No'
 data.finset.fold: 'No'
 data.finset.functor: 'No'
-data.finset.image: No mathlib4#1586 9003f28797c0664a49e4179487267c494477d853
+data.finset.image: Yes mathlib4#1586 9003f28797c0664a49e4179487267c494477d853
 data.finset.interval: 'No'
 data.finset.lattice: 'No'
 data.finset.locally_finite: 'No'
@@ -1688,7 +1688,7 @@ data.set.Union_lift: Yes mathlib4#1193 207cfac9fcd06138865b5d04f7091e46d9320432
 data.set.accumulate: Yes mathlib4#1210 207cfac9fcd06138865b5d04f7091e46d9320432
 data.set.basic: Yes mathlib4#892 b86832321b586c6ac23ef8cdef6a7a27e42b13bd
 data.set.bool_indicator: Yes mathlib4#988 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
-data.set.constructions: No mathlib4#1585 9003f28797c0664a49e4179487267c494477d853
+data.set.constructions: Yes mathlib4#1585 9003f28797c0664a49e4179487267c494477d853
 data.set.countable: 'No'
 data.set.default: 'No'
 data.set.enumerate: Yes mathlib4#1041 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
