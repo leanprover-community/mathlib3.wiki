@@ -190,7 +190,7 @@ algebra.gcd_monoid.basic: Yes mathlib4#1135 550b58538991c8977703fdeb7c9d51a5aa27
 algebra.gcd_monoid.div: 'No'
 algebra.gcd_monoid.finset: 'No'
 algebra.gcd_monoid.integrally_closed: 'No'
-algebra.gcd_monoid.multiset: No mathlib4#1565 9003f28797c0664a49e4179487267c494477d853
+algebra.gcd_monoid.multiset: Yes mathlib4#1565 9003f28797c0664a49e4179487267c494477d853
 algebra.geom_sum: 'No'
 algebra.graded_monoid: 'No'
 algebra.group.basic: Yes mathlib4#4 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
