@@ -1345,7 +1345,8 @@ data.finsupp.pointwise: 'No'
 data.finsupp.pwo: 'No'
 data.finsupp.to_dfinsupp: 'No'
 data.finsupp.well_founded: 'No'
-data.fintype.basic: No ad hoc port exists
+data.fintype.basic: Yes mathlib4#429 9003f28797c0664a49e4179487267c494477d853 ad hoc
+  port exists
 data.fintype.big_operators: 'No'
 data.fintype.card: 'No'
 data.fintype.card_embedding: 'No'
