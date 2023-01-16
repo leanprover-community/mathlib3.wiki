@@ -1304,7 +1304,7 @@ data.finset.fin: 'No'
 data.finset.finsupp: 'No'
 data.finset.fold: 'No'
 data.finset.functor: 'No'
-data.finset.image: 'No'
+data.finset.image: No mathlib4#1586 9003f28797c0664a49e4179487267c494477d853
 data.finset.interval: 'No'
 data.finset.lattice: 'No'
 data.finset.locally_finite: 'No'
