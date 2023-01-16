@@ -1296,7 +1296,8 @@ data.finite.default: 'No'
 data.finite.defs: Yes mathlib4#698 a148d797a1094ab554ad4183a4ad6f130358ef64
 data.finite.set: 'No'
 data.finmap: 'No'
-data.finset.basic: No mathlib4#1555 ; ad hoc port exists
+data.finset.basic: Yes mathlib4#429 9003f28797c0664a49e4179487267c494477d853 mathlib4#1555
+  ; ad hoc port exists
 data.finset.card: 'No'
 data.finset.default: 'No'
 data.finset.fin: 'No'
