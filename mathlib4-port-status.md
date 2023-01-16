@@ -397,7 +397,7 @@ algebra.order.sub.basic: Yes mathlib4#936 10b4e499f43088dd3bb7b5796184ad5216648a
 algebra.order.sub.canonical: Yes mathlib4#814 62a5626868683c104774de8d85b9855234ac807c
 algebra.order.sub.defs: Yes mathlib4#732 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 algebra.order.sub.with_top: Yes mathlib4#932 10b4e499f43088dd3bb7b5796184ad5216648ab1
-algebra.order.to_interval_mod: 'No'
+algebra.order.to_interval_mod: No Would be nice to finish mathlib3#17743 first
 algebra.order.upper_lower: 'No'
 algebra.order.with_zero: Yes mathlib4#903 655994e298904d7e5bbd1e18c95defd7b543eb94
 algebra.order.zero_le_one: Yes mathlib4#893 07fee0ca54c320250c98bacf31ca5f288b2bcbe2
@@ -1431,7 +1431,7 @@ data.list.min_max: Yes mathlib4#1352 6d0adfa76594f304b4650d098273d4366edeb61b
 data.list.nat_antidiagonal: Yes mathlib4#1474 7b78d1776212a91ecc94cf601f83bdcc46b04213
 data.list.nodup: Yes mathlib4#433 dd71334db81d0bd444af1ee339a29298bef40734
 data.list.nodup_equiv_fin: 'No'
-data.list.of_fn: 'No'
+data.list.of_fn: No Would be nice to finish mathlib3#18192 first
 data.list.pairwise: Yes mathlib4#429 dd71334db81d0bd444af1ee339a29298bef40734 ad hoc
   port exists
 data.list.palindrome: Yes mathlib4#1356 5a3e819569b0f12cbec59d740a2613018e7b8eec
