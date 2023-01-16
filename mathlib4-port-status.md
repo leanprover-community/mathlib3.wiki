@@ -1306,7 +1306,7 @@ data.finset.fold: Yes mathlib4#1588 9003f28797c0664a49e4179487267c494477d853
 data.finset.functor: 'No'
 data.finset.image: Yes mathlib4#1586 9003f28797c0664a49e4179487267c494477d853
 data.finset.interval: 'No'
-data.finset.lattice: 'No'
+data.finset.lattice: No mathlib4#1606 9003f28797c0664a49e4179487267c494477d853
 data.finset.locally_finite: 'No'
 data.finset.mul_antidiagonal: 'No'
 data.finset.n_ary: 'No'
@@ -1454,7 +1454,7 @@ data.matrix.basic: 'No'
 data.matrix.basis: 'No'
 data.matrix.block: 'No'
 data.matrix.char_p: 'No'
-data.matrix.dmatrix: 'No'
+data.matrix.dmatrix: No mathlib4#1605 9003f28797c0664a49e4179487267c494477d853
 data.matrix.hadamard: 'No'
 data.matrix.kronecker: 'No'
 data.matrix.notation: 'No'
