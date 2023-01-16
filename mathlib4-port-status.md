@@ -1289,7 +1289,7 @@ data.fin.tuple.monotone: 'No'
 data.fin.tuple.nat_antidiagonal: 'No'
 data.fin.tuple.sort: 'No'
 data.fin.vec_notation: 'No'
-data.fin_enum: 'No'
+data.fin_enum: No mathlib4#1607 9003f28797c0664a49e4179487267c494477d853
 data.finite.basic: 'No'
 data.finite.card: 'No'
 data.finite.default: 'No'
