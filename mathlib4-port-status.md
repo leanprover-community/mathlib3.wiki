@@ -1313,7 +1313,7 @@ data.finset.n_ary: 'No'
 data.finset.nat_antidiagonal: 'No'
 data.finset.noncomm_prod: 'No'
 data.finset.option: 'No'
-data.finset.order: 'No'
+data.finset.order: No mathlib4#1584 9003f28797c0664a49e4179487267c494477d853
 data.finset.pairwise: 'No'
 data.finset.pi: 'No'
 data.finset.pi_induction: 'No'
