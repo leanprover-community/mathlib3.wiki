@@ -1166,7 +1166,7 @@ combinatorics.quiver.push: Yes mathlib4#868 2258b40dacd2942571c8ce136215350c702d
 combinatorics.quiver.subquiver: Yes mathlib4#828 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 combinatorics.quiver.symmetric: Yes mathlib4#971 706d88f2b8fdfeb0b22796433d7a6c1a010af9f2
 combinatorics.set_family.compression.down: 'No'
-combinatorics.set_family.compression.uv: 'No'
+combinatorics.set_family.compression.uv: No mathlib4#1600 9003f28797c0664a49e4179487267c494477d853
 combinatorics.set_family.harris_kleitman: 'No'
 combinatorics.set_family.intersecting: 'No'
 combinatorics.set_family.kleitman: 'No'
@@ -1300,7 +1300,7 @@ data.finset.basic: Yes mathlib4#429 9003f28797c0664a49e4179487267c494477d853 mat
   ; ad hoc port exists
 data.finset.card: Yes mathlib4#1589 9003f28797c0664a49e4179487267c494477d853
 data.finset.default: 'No'
-data.finset.fin: No mathlib4#1597 9003f28797c0664a49e4179487267c494477d853
+data.finset.fin: Yes mathlib4#1597 9003f28797c0664a49e4179487267c494477d853
 data.finset.finsupp: 'No'
 data.finset.fold: Yes mathlib4#1588 9003f28797c0664a49e4179487267c494477d853
 data.finset.functor: 'No'
@@ -1315,7 +1315,7 @@ data.finset.noncomm_prod: 'No'
 data.finset.option: Yes mathlib4#1596 9003f28797c0664a49e4179487267c494477d853
 data.finset.order: Yes mathlib4#1584 9003f28797c0664a49e4179487267c494477d853
 data.finset.pairwise: 'No'
-data.finset.pi: No mathlib4#1590 9003f28797c0664a49e4179487267c494477d853
+data.finset.pi: Yes mathlib4#1590 9003f28797c0664a49e4179487267c494477d853
 data.finset.pi_induction: 'No'
 data.finset.pimage: 'No'
 data.finset.pointwise: 'No'
@@ -1325,7 +1325,7 @@ data.finset.prod: No mathlib4#1599 9003f28797c0664a49e4179487267c494477d853
 data.finset.sigma: 'No'
 data.finset.slice: 'No'
 data.finset.sort: 'No'
-data.finset.sum: 'No'
+data.finset.sum: No mathlib4#1601 9003f28797c0664a49e4179487267c494477d853
 data.finset.sups: 'No'
 data.finset.sym: 'No'
 data.finsupp.antidiagonal: 'No'
