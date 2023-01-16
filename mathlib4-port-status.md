@@ -244,7 +244,7 @@ algebra.hom.equiv.units.basic: Yes mathlib4#895 a95b16cbade0f938fc24abd05412bde1
 algebra.hom.equiv.units.group_with_zero: Yes mathlib4#901 655994e298904d7e5bbd1e18c95defd7b543eb94
 algebra.hom.freiman: No mathlib4#1538 9003f28797c0664a49e4179487267c494477d853
 algebra.hom.group: Yes mathlib4#659 8c53048add6ffacdda0b36c4917bfe37e209b0ba
-algebra.hom.group_action: No mathlib4#1424 e7bab9a85e92cf46c02cb4725a7be2f04691e3a7
+algebra.hom.group_action: Yes mathlib4#1424 e7bab9a85e92cf46c02cb4725a7be2f04691e3a7
 algebra.hom.group_instances: Yes mathlib4#941 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
 algebra.hom.iterate: Yes mathlib4#1133 792a2a264169d64986541c6f8f7e3bbb6acb6295
 algebra.hom.non_unital_alg: 'No'
