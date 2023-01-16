@@ -1300,7 +1300,7 @@ data.finset.basic: Yes mathlib4#429 9003f28797c0664a49e4179487267c494477d853 mat
   ; ad hoc port exists
 data.finset.card: Yes mathlib4#1589 9003f28797c0664a49e4179487267c494477d853
 data.finset.default: 'No'
-data.finset.fin: 'No'
+data.finset.fin: No mathlib4#1597 9003f28797c0664a49e4179487267c494477d853
 data.finset.finsupp: 'No'
 data.finset.fold: Yes mathlib4#1588 9003f28797c0664a49e4179487267c494477d853
 data.finset.functor: 'No'
@@ -1310,7 +1310,7 @@ data.finset.lattice: 'No'
 data.finset.locally_finite: 'No'
 data.finset.mul_antidiagonal: 'No'
 data.finset.n_ary: 'No'
-data.finset.nat_antidiagonal: 'No'
+data.finset.nat_antidiagonal: No mathlib4#1598 9003f28797c0664a49e4179487267c494477d853
 data.finset.noncomm_prod: 'No'
 data.finset.option: Yes mathlib4#1596 9003f28797c0664a49e4179487267c494477d853
 data.finset.order: Yes mathlib4#1584 9003f28797c0664a49e4179487267c494477d853
@@ -1321,7 +1321,7 @@ data.finset.pimage: 'No'
 data.finset.pointwise: 'No'
 data.finset.powerset: 'No'
 data.finset.preimage: 'No'
-data.finset.prod: 'No'
+data.finset.prod: No mathlib4#1599 9003f28797c0664a49e4179487267c494477d853
 data.finset.sigma: 'No'
 data.finset.slice: 'No'
 data.finset.sort: 'No'
