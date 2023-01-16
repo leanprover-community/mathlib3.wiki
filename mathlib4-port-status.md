@@ -1298,7 +1298,7 @@ data.finite.set: 'No'
 data.finmap: No mathlib4#1591 9003f28797c0664a49e4179487267c494477d853
 data.finset.basic: Yes mathlib4#429 9003f28797c0664a49e4179487267c494477d853 mathlib4#1555
   ; ad hoc port exists
-data.finset.card: No mathlib4#1589 9003f28797c0664a49e4179487267c494477d853
+data.finset.card: Yes mathlib4#1589 9003f28797c0664a49e4179487267c494477d853
 data.finset.default: 'No'
 data.finset.fin: 'No'
 data.finset.finsupp: 'No'
@@ -2385,7 +2385,7 @@ order.filter.zero_and_bounded_at_filter: 'No'
 order.fixed_points: Yes mathlib4#1174 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 order.galois_connection: Yes mathlib4#1099 c5c7e2760814660967bc27f0de95d190a22297f3
 order.game_add: Yes mathlib4#645 99e8971dc62f1f7ecf693d75e75fbbabd55849de
-order.grade: 'No'
+order.grade: No mathlib4#1594 9003f28797c0664a49e4179487267c494477d853
 order.heyting.basic: Yes mathlib4#793 4e42a9d0a79d151ee359c270e498b1a00cc6fa4e
 order.heyting.boundary: Yes mathlib4#844 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 order.heyting.hom: 'No'
