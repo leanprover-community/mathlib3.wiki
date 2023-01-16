@@ -306,7 +306,7 @@ algebra.module.default: 'No'
 algebra.module.equiv: 'No'
 algebra.module.hom: Yes mathlib4#1417 134625f523e737f650a6ea7f0c82a6177e45e622
 algebra.module.injective: 'No'
-algebra.module.linear_map: 'No'
+algebra.module.linear_map: No mathlib4#1587 9003f28797c0664a49e4179487267c494477d853
 algebra.module.localized_module: 'No'
 algebra.module.opposites: 'No'
 algebra.module.pi: Yes mathlib4#1283 a437a2499163d85d670479f69f625f461cc5fef9
@@ -1298,11 +1298,11 @@ data.finite.set: 'No'
 data.finmap: 'No'
 data.finset.basic: Yes mathlib4#429 9003f28797c0664a49e4179487267c494477d853 mathlib4#1555
   ; ad hoc port exists
-data.finset.card: 'No'
+data.finset.card: No mathlib4#1589 9003f28797c0664a49e4179487267c494477d853
 data.finset.default: 'No'
 data.finset.fin: 'No'
 data.finset.finsupp: 'No'
-data.finset.fold: 'No'
+data.finset.fold: No mathlib4#1588 9003f28797c0664a49e4179487267c494477d853
 data.finset.functor: 'No'
 data.finset.image: Yes mathlib4#1586 9003f28797c0664a49e4179487267c494477d853
 data.finset.interval: 'No'
