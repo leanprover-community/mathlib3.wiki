@@ -1321,7 +1321,7 @@ data.finset.pimage: 'No'
 data.finset.pointwise: 'No'
 data.finset.powerset: 'No'
 data.finset.preimage: 'No'
-data.finset.prod: No mathlib4#1599 9003f28797c0664a49e4179487267c494477d853
+data.finset.prod: Yes mathlib4#1599 9003f28797c0664a49e4179487267c494477d853
 data.finset.sigma: 'No'
 data.finset.slice: 'No'
 data.finset.sort: 'No'
@@ -1357,7 +1357,7 @@ data.fintype.option: 'No'
 data.fintype.order: 'No'
 data.fintype.parity: 'No'
 data.fintype.perm: 'No'
-data.fintype.pi: 'No'
+data.fintype.pi: No mathlib4#1602 9003f28797c0664a49e4179487267c494477d853
 data.fintype.powerset: 'No'
 data.fintype.prod: 'No'
 data.fintype.sigma: 'No'
