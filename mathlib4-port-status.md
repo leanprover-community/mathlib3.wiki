@@ -1295,14 +1295,14 @@ data.finite.card: 'No'
 data.finite.default: 'No'
 data.finite.defs: Yes mathlib4#698 a148d797a1094ab554ad4183a4ad6f130358ef64
 data.finite.set: 'No'
-data.finmap: 'No'
+data.finmap: No mathlib4#1591 9003f28797c0664a49e4179487267c494477d853
 data.finset.basic: Yes mathlib4#429 9003f28797c0664a49e4179487267c494477d853 mathlib4#1555
   ; ad hoc port exists
 data.finset.card: No mathlib4#1589 9003f28797c0664a49e4179487267c494477d853
 data.finset.default: 'No'
 data.finset.fin: 'No'
 data.finset.finsupp: 'No'
-data.finset.fold: No mathlib4#1588 9003f28797c0664a49e4179487267c494477d853
+data.finset.fold: Yes mathlib4#1588 9003f28797c0664a49e4179487267c494477d853
 data.finset.functor: 'No'
 data.finset.image: Yes mathlib4#1586 9003f28797c0664a49e4179487267c494477d853
 data.finset.interval: 'No'
@@ -1315,7 +1315,7 @@ data.finset.noncomm_prod: 'No'
 data.finset.option: 'No'
 data.finset.order: Yes mathlib4#1584 9003f28797c0664a49e4179487267c494477d853
 data.finset.pairwise: 'No'
-data.finset.pi: 'No'
+data.finset.pi: No mathlib4#1590 9003f28797c0664a49e4179487267c494477d853
 data.finset.pi_induction: 'No'
 data.finset.pimage: 'No'
 data.finset.pointwise: 'No'
