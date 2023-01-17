@@ -1908,7 +1908,7 @@ group_theory.perm.list: 'No'
 group_theory.perm.option: 'No'
 group_theory.perm.sign: 'No'
 group_theory.perm.subgroup: 'No'
-group_theory.perm.support: No mathlib4#1614 9003f28797c0664a49e4179487267c494477d853
+group_theory.perm.support: Yes mathlib4#1614 9003f28797c0664a49e4179487267c494477d853
 group_theory.perm.via_embedding: Yes mathlib4#1163 9116dd6709f303dcf781632e15fdef382b0fc579
 group_theory.presented_group: 'No'
 group_theory.quotient_group: 'No'
