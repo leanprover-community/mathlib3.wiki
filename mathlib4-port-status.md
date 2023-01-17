@@ -188,7 +188,7 @@ algebra.free_monoid.count: Yes mathlib4#1483 a2d2e18906e2b62627646b5d5be856e6a64
 algebra.free_non_unital_non_assoc_algebra: 'No'
 algebra.gcd_monoid.basic: Yes mathlib4#1135 550b58538991c8977703fdeb7c9d51a5aa27df11
 algebra.gcd_monoid.div: 'No'
-algebra.gcd_monoid.finset: No mathlib4#1612 9003f28797c0664a49e4179487267c494477d853
+algebra.gcd_monoid.finset: Yes mathlib4#1612 9003f28797c0664a49e4179487267c494477d853
 algebra.gcd_monoid.integrally_closed: 'No'
 algebra.gcd_monoid.multiset: Yes mathlib4#1565 9003f28797c0664a49e4179487267c494477d853
 algebra.geom_sum: 'No'
@@ -1309,7 +1309,7 @@ data.finset.interval: 'No'
 data.finset.lattice: No mathlib4#1606 9003f28797c0664a49e4179487267c494477d853
 data.finset.locally_finite: 'No'
 data.finset.mul_antidiagonal: 'No'
-data.finset.n_ary: No mathlib4#1610 9003f28797c0664a49e4179487267c494477d853
+data.finset.n_ary: Yes mathlib4#1610 9003f28797c0664a49e4179487267c494477d853
 data.finset.nat_antidiagonal: No mathlib4#1598 9003f28797c0664a49e4179487267c494477d853
 data.finset.noncomm_prod: 'No'
 data.finset.option: Yes mathlib4#1596 9003f28797c0664a49e4179487267c494477d853
