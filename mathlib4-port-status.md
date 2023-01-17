@@ -1314,7 +1314,7 @@ data.finset.nat_antidiagonal: Yes mathlib4#1598 9003f28797c0664a49e4179487267c49
 data.finset.noncomm_prod: 'No'
 data.finset.option: Yes mathlib4#1596 9003f28797c0664a49e4179487267c494477d853
 data.finset.order: Yes mathlib4#1584 9003f28797c0664a49e4179487267c494477d853
-data.finset.pairwise: 'No'
+data.finset.pairwise: No mathlib4#1624 9003f28797c0664a49e4179487267c494477d853
 data.finset.pi: Yes mathlib4#1590 9003f28797c0664a49e4179487267c494477d853
 data.finset.pi_induction: 'No'
 data.finset.pimage: 'No'
@@ -2685,6 +2685,7 @@ topology.algebra.const_mul_action: 'No'
 topology.algebra.constructions: 'No'
 topology.algebra.continuous_affine_map: 'No'
 topology.algebra.continuous_monoid_hom: 'No'
+topology.algebra.equicontinuity: 'No'
 topology.algebra.field: 'No'
 topology.algebra.filter_basis: 'No'
 topology.algebra.group.basic: 'No'
