@@ -1661,7 +1661,7 @@ data.rbtree.init: No WIP @digama
 data.rbtree.insert: No WIP @digama
 data.rbtree.main: No WIP @digama
 data.rbtree.min_max: No WIP @digama
-data.real.basic: No mathlib4#1514 7c523cb78f4153682c2929e3006c863bfef463d0
+data.real.basic: Yes mathlib4#1514 7c523cb78f4153682c2929e3006c863bfef463d0
 data.real.cardinality: 'No'
 data.real.cau_seq: Yes mathlib4#1124 9116dd6709f303dcf781632e15fdef382b0fc579
 data.real.cau_seq_completion: Yes mathlib4#1440 40acfb6aa7516ffe6f91136691df012a64683390
@@ -2387,7 +2387,7 @@ order.filter.zero_and_bounded_at_filter: 'No'
 order.fixed_points: Yes mathlib4#1174 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 order.galois_connection: Yes mathlib4#1099 c5c7e2760814660967bc27f0de95d190a22297f3
 order.game_add: Yes mathlib4#645 99e8971dc62f1f7ecf693d75e75fbbabd55849de
-order.grade: No mathlib4#1594 9003f28797c0664a49e4179487267c494477d853
+order.grade: Yes mathlib4#1594 9003f28797c0664a49e4179487267c494477d853
 order.heyting.basic: Yes mathlib4#793 4e42a9d0a79d151ee359c270e498b1a00cc6fa4e
 order.heyting.boundary: Yes mathlib4#844 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 order.heyting.hom: 'No'
