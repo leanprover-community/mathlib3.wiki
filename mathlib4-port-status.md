@@ -1309,7 +1309,7 @@ data.finset.interval: 'No'
 data.finset.lattice: No mathlib4#1606 9003f28797c0664a49e4179487267c494477d853
 data.finset.locally_finite: 'No'
 data.finset.mul_antidiagonal: 'No'
-data.finset.n_ary: 'No'
+data.finset.n_ary: No mathlib4#1610 9003f28797c0664a49e4179487267c494477d853
 data.finset.nat_antidiagonal: No mathlib4#1598 9003f28797c0664a49e4179487267c494477d853
 data.finset.noncomm_prod: 'No'
 data.finset.option: Yes mathlib4#1596 9003f28797c0664a49e4179487267c494477d853
