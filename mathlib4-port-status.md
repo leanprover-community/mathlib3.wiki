@@ -188,7 +188,7 @@ algebra.free_monoid.count: Yes mathlib4#1483 a2d2e18906e2b62627646b5d5be856e6a64
 algebra.free_non_unital_non_assoc_algebra: 'No'
 algebra.gcd_monoid.basic: Yes mathlib4#1135 550b58538991c8977703fdeb7c9d51a5aa27df11
 algebra.gcd_monoid.div: 'No'
-algebra.gcd_monoid.finset: 'No'
+algebra.gcd_monoid.finset: No mathlib4#1612 9003f28797c0664a49e4179487267c494477d853
 algebra.gcd_monoid.integrally_closed: 'No'
 algebra.gcd_monoid.multiset: Yes mathlib4#1565 9003f28797c0664a49e4179487267c494477d853
 algebra.geom_sum: 'No'
@@ -1218,7 +1218,7 @@ control.bitraversable.basic: 'No'
 control.bitraversable.instances: 'No'
 control.bitraversable.lemmas: 'No'
 control.equiv_functor: Yes mathlib4#649 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
-control.equiv_functor.instances: 'No'
+control.equiv_functor.instances: No mathlib4#1613 9003f28797c0664a49e4179487267c494477d853
 control.fix: Yes mathlib4#1194 207cfac9fcd06138865b5d04f7091e46d9320432
 control.fold: 'No'
 control.functor: Yes mathlib4#612 70d50ecfd4900dd6d328da39ab7ebd516abe4025
@@ -2258,6 +2258,7 @@ number_theory.dioph: 'No'
 number_theory.diophantine_approximation: 'No'
 number_theory.divisors: 'No'
 number_theory.fermat4: 'No'
+number_theory.fermat_psp: 'No'
 number_theory.frobenius_number: 'No'
 number_theory.function_field: 'No'
 number_theory.kummer_dedekind: 'No'
