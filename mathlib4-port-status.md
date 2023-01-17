@@ -1218,7 +1218,7 @@ control.bitraversable.basic: 'No'
 control.bitraversable.instances: 'No'
 control.bitraversable.lemmas: 'No'
 control.equiv_functor: Yes mathlib4#649 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
-control.equiv_functor.instances: No mathlib4#1613 9003f28797c0664a49e4179487267c494477d853
+control.equiv_functor.instances: Yes mathlib4#1613 9003f28797c0664a49e4179487267c494477d853
 control.fix: Yes mathlib4#1194 207cfac9fcd06138865b5d04f7091e46d9320432
 control.fold: 'No'
 control.functor: Yes mathlib4#612 70d50ecfd4900dd6d328da39ab7ebd516abe4025
