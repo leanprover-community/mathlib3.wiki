@@ -1314,12 +1314,12 @@ data.finset.nat_antidiagonal: Yes mathlib4#1598 9003f28797c0664a49e4179487267c49
 data.finset.noncomm_prod: 'No'
 data.finset.option: Yes mathlib4#1596 9003f28797c0664a49e4179487267c494477d853
 data.finset.order: Yes mathlib4#1584 9003f28797c0664a49e4179487267c494477d853
-data.finset.pairwise: No mathlib4#1624 9003f28797c0664a49e4179487267c494477d853
+data.finset.pairwise: Yes mathlib4#1624 9003f28797c0664a49e4179487267c494477d853
 data.finset.pi: Yes mathlib4#1590 9003f28797c0664a49e4179487267c494477d853
 data.finset.pi_induction: 'No'
 data.finset.pimage: 'No'
 data.finset.pointwise: 'No'
-data.finset.powerset: No mathlib4#1622 9003f28797c0664a49e4179487267c494477d853
+data.finset.powerset: Yes mathlib4#1622 9003f28797c0664a49e4179487267c494477d853
 data.finset.preimage: 'No'
 data.finset.prod: Yes mathlib4#1599 9003f28797c0664a49e4179487267c494477d853
 data.finset.sigma: Yes mathlib4#1620 9003f28797c0664a49e4179487267c494477d853
@@ -1860,7 +1860,7 @@ group_theory.commensurable: 'No'
 group_theory.commutator: 'No'
 group_theory.commuting_probability: 'No'
 group_theory.complement: 'No'
-group_theory.congruence: No mathlib4#1316 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
+group_theory.congruence: Yes mathlib4#1316 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
 group_theory.coset: 'No'
 group_theory.divisible: 'No'
 group_theory.double_coset: 'No'
