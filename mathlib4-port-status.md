@@ -2494,7 +2494,7 @@ ring_theory.artinian: 'No'
 ring_theory.bezout: 'No'
 ring_theory.chain_of_divisors: 'No'
 ring_theory.class_group: 'No'
-ring_theory.congruence: No mathlib4#1629 9003f28797c0664a49e4179487267c494477d853
+ring_theory.congruence: Yes mathlib4#1629 9003f28797c0664a49e4179487267c494477d853
 ring_theory.coprime.basic: Yes mathlib4#899 a95b16cbade0f938fc24abd05412bde1e84bab9b
 ring_theory.coprime.ideal: 'No'
 ring_theory.coprime.lemmas: 'No'
