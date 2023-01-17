@@ -1306,7 +1306,7 @@ data.finset.fold: Yes mathlib4#1588 9003f28797c0664a49e4179487267c494477d853
 data.finset.functor: 'No'
 data.finset.image: Yes mathlib4#1586 9003f28797c0664a49e4179487267c494477d853
 data.finset.interval: 'No'
-data.finset.lattice: No mathlib4#1606 9003f28797c0664a49e4179487267c494477d853
+data.finset.lattice: Yes mathlib4#1606 9003f28797c0664a49e4179487267c494477d853
 data.finset.locally_finite: 'No'
 data.finset.mul_antidiagonal: 'No'
 data.finset.n_ary: Yes mathlib4#1610 9003f28797c0664a49e4179487267c494477d853
@@ -1677,7 +1677,7 @@ data.real.pi.bounds: 'No'
 data.real.pi.leibniz: 'No'
 data.real.pi.wallis: 'No'
 data.real.pointwise: 'No'
-data.real.sign: No mathlib4#1618 9003f28797c0664a49e4179487267c494477d853
+data.real.sign: Yes mathlib4#1618 9003f28797c0664a49e4179487267c494477d853
 data.real.sqrt: 'No'
 data.rel: Yes mathlib4#1134 706d88f2b8fdfeb0b22796433d7a6c1a010af9f2
 data.semiquot: Yes mathlib4#1275 09597669f02422ed388036273d8848119699c22f
