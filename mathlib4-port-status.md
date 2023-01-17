@@ -60,7 +60,7 @@ algebra.algebra.unitization: 'No'
 algebra.algebraic_card: 'No'
 algebra.associated: Yes mathlib4#1098 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
 algebra.big_operators.associated: 'No'
-algebra.big_operators.basic: 'No'
+algebra.big_operators.basic: No mathlib4#1628 9003f28797c0664a49e4179487267c494477d853
 algebra.big_operators.default: 'No'
 algebra.big_operators.fin: 'No'
 algebra.big_operators.finprod: 'No'
@@ -1352,7 +1352,7 @@ data.fintype.card: 'No'
 data.fintype.card_embedding: 'No'
 data.fintype.fin: 'No'
 data.fintype.lattice: 'No'
-data.fintype.list: 'No'
+data.fintype.list: No mathlib4#1626 9003f28797c0664a49e4179487267c494477d853
 data.fintype.option: 'No'
 data.fintype.order: 'No'
 data.fintype.parity: 'No'
@@ -1360,7 +1360,7 @@ data.fintype.perm: 'No'
 data.fintype.pi: Yes mathlib4#1602 9003f28797c0664a49e4179487267c494477d853
 data.fintype.powerset: 'No'
 data.fintype.prod: 'No'
-data.fintype.sigma: No mathlib4#1625 9003f28797c0664a49e4179487267c494477d853
+data.fintype.sigma: Yes mathlib4#1625 9003f28797c0664a49e4179487267c494477d853
 data.fintype.small: 'No'
 data.fintype.sort: 'No'
 data.fintype.sum: 'No'
@@ -2436,7 +2436,7 @@ order.succ_pred.interval_succ: Yes mathlib4#1301 1e05171a5e8cf18d98d9cf7b207540a
 order.succ_pred.limit: Yes mathlib4#1300 1e05171a5e8cf18d98d9cf7b207540acb044acae
 order.succ_pred.linear_locally_finite: 'No'
 order.succ_pred.relation: Yes mathlib4#1295 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
-order.sup_indep: 'No'
+order.sup_indep: No mathlib4#1627 9003f28797c0664a49e4179487267c494477d853
 order.symm_diff: Yes mathlib4#842 6eb334bd8f3433d5b08ba156b8ec3e6af47e1904
 order.synonym: Yes mathlib4#562 c4658a649d216f57e99621708b09dcb3dcccbd23
 order.upper_lower: 'No'
