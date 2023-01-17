@@ -1360,7 +1360,7 @@ data.fintype.perm: 'No'
 data.fintype.pi: Yes mathlib4#1602 9003f28797c0664a49e4179487267c494477d853
 data.fintype.powerset: 'No'
 data.fintype.prod: 'No'
-data.fintype.sigma: 'No'
+data.fintype.sigma: No mathlib4#1625 9003f28797c0664a49e4179487267c494477d853
 data.fintype.small: 'No'
 data.fintype.sort: 'No'
 data.fintype.sum: 'No'
