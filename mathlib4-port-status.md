@@ -1728,7 +1728,7 @@ data.set.pointwise.big_operators: 'No'
 data.set.pointwise.finite: 'No'
 data.set.pointwise.interval: No mathlib4#1481 a2d2e18906e2b62627646b5d5be856e6a642062f
 data.set.pointwise.iterate: Yes mathlib4#1563 9003f28797c0664a49e4179487267c494477d853
-data.set.pointwise.list_of_fn: 'No'
+data.set.pointwise.list_of_fn: No mathlib4#1634 9003f28797c0664a49e4179487267c494477d853
 data.set.pointwise.smul: Yes mathlib4#1473 7b78d1776212a91ecc94cf601f83bdcc46b04213
   Only minor fixes to to_additive required
 data.set.pointwise.support: 'No'
@@ -1760,7 +1760,7 @@ data.tree: 'No'
 data.two_pointing: Yes mathlib4#984 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 data.typevec: 'No'
 data.ulift: Yes mathlib4#703 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
-data.vector.basic: 'No'
+data.vector.basic: No mathlib4#1633 9003f28797c0664a49e4179487267c494477d853
 data.vector.mem: 'No'
 data.vector.zip: 'No'
 data.vector3: No mathlib4#1204 207cfac9fcd06138865b5d04f7091e46d9320432
