@@ -1431,8 +1431,8 @@ data.list.min_max: Yes mathlib4#1352 6d0adfa76594f304b4650d098273d4366edeb61b
 data.list.nat_antidiagonal: Yes mathlib4#1474 7b78d1776212a91ecc94cf601f83bdcc46b04213
 data.list.nodup: Yes mathlib4#433 dd71334db81d0bd444af1ee339a29298bef40734
 data.list.nodup_equiv_fin: 'No'
-data.list.of_fn: No mathlib4#1630 9003f28797c0664a49e4179487267c494477d853 Would be
-  nice to finish mathlib3#18192 first
+data.list.of_fn: Yes mathlib4#1630 9003f28797c0664a49e4179487267c494477d853 Would
+  be nice to finish mathlib3#18192 first
 data.list.pairwise: Yes mathlib4#429 dd71334db81d0bd444af1ee339a29298bef40734 ad hoc
   port exists
 data.list.palindrome: Yes mathlib4#1356 5a3e819569b0f12cbec59d740a2613018e7b8eec
@@ -1905,7 +1905,7 @@ group_theory.perm.cycle.basic: 'No'
 group_theory.perm.cycle.concrete: 'No'
 group_theory.perm.cycle.type: 'No'
 group_theory.perm.fin: 'No'
-group_theory.perm.list: 'No'
+group_theory.perm.list: No mathlib4#1631 9003f28797c0664a49e4179487267c494477d853
 group_theory.perm.option: 'No'
 group_theory.perm.sign: 'No'
 group_theory.perm.subgroup: 'No'
@@ -2437,7 +2437,7 @@ order.succ_pred.interval_succ: Yes mathlib4#1301 1e05171a5e8cf18d98d9cf7b207540a
 order.succ_pred.limit: Yes mathlib4#1300 1e05171a5e8cf18d98d9cf7b207540acb044acae
 order.succ_pred.linear_locally_finite: 'No'
 order.succ_pred.relation: Yes mathlib4#1295 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
-order.sup_indep: No mathlib4#1627 9003f28797c0664a49e4179487267c494477d853
+order.sup_indep: Yes mathlib4#1627 9003f28797c0664a49e4179487267c494477d853
 order.symm_diff: Yes mathlib4#842 6eb334bd8f3433d5b08ba156b8ec3e6af47e1904
 order.synonym: Yes mathlib4#562 c4658a649d216f57e99621708b09dcb3dcccbd23
 order.upper_lower: 'No'
