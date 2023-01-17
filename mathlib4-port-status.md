@@ -1289,7 +1289,7 @@ data.fin.tuple.monotone: 'No'
 data.fin.tuple.nat_antidiagonal: 'No'
 data.fin.tuple.sort: 'No'
 data.fin.vec_notation: 'No'
-data.fin_enum: No mathlib4#1607 9003f28797c0664a49e4179487267c494477d853
+data.fin_enum: Yes mathlib4#1607 9003f28797c0664a49e4179487267c494477d853
 data.finite.basic: 'No'
 data.finite.card: 'No'
 data.finite.default: 'No'
@@ -1756,7 +1756,7 @@ data.sym.card: 'No'
 data.sym.sym2: 'No'
 data.tree: 'No'
 data.two_pointing: Yes mathlib4#984 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
-data.typevec: No mathlib4#891 39af7d3bf61a98e928812dbc3e16f4ea8b795ca3
+data.typevec: 'No'
 data.ulift: Yes mathlib4#703 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
 data.vector.basic: 'No'
 data.vector.mem: 'No'
