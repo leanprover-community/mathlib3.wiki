@@ -1677,7 +1677,7 @@ data.real.pi.bounds: 'No'
 data.real.pi.leibniz: 'No'
 data.real.pi.wallis: 'No'
 data.real.pointwise: 'No'
-data.real.sign: 'No'
+data.real.sign: No mathlib4#1618 9003f28797c0664a49e4179487267c494477d853
 data.real.sqrt: 'No'
 data.rel: Yes mathlib4#1134 706d88f2b8fdfeb0b22796433d7a6c1a010af9f2
 data.semiquot: Yes mathlib4#1275 09597669f02422ed388036273d8848119699c22f
@@ -2393,7 +2393,7 @@ order.heyting.boundary: Yes mathlib4#844 70d50ecfd4900dd6d328da39ab7ebd516abe402
 order.heyting.hom: 'No'
 order.heyting.regular: Yes mathlib4#1269 09597669f02422ed388036273d8848119699c22f
 order.hom.basic: Yes mathlib4#804 62a5626868683c104774de8d85b9855234ac807c
-order.hom.bounded: No mathlib4#888 f1a2caaf51ef593799107fe9a8d5e411599f3996 Blocked
+order.hom.bounded: Yes mathlib4#888 f1a2caaf51ef593799107fe9a8d5e411599f3996 Blocked
   by type class issue. Impossible to satisfy the linter
 order.hom.complete_lattice: 'No'
 order.hom.lattice: 'No'
