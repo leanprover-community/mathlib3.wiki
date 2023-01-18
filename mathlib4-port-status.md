@@ -703,6 +703,7 @@ analysis.normed_space.complemented: 'No'
 analysis.normed_space.completion: 'No'
 analysis.normed_space.conformal_linear_map: 'No'
 analysis.normed_space.continuous_affine_map: 'No'
+analysis.normed_space.continuous_linear_map: 'No'
 analysis.normed_space.dual: 'No'
 analysis.normed_space.enorm: 'No'
 analysis.normed_space.exponential: 'No'
@@ -1453,7 +1454,7 @@ data.list.sort: Yes mathlib4#1632 9003f28797c0664a49e4179487267c494477d853
 data.list.sublists: Yes mathlib4#1494 ccad6d5093bd2f5c6ca621fc74674cce51355af6
 data.list.tfae: Yes mathlib4#1354 5a3e819569b0f12cbec59d740a2613018e7b8eec
 data.list.zip: Yes mathlib4#1416 134625f523e737f650a6ea7f0c82a6177e45e622
-data.matrix.basic: 'No'
+data.matrix.basic: No Likely to be annoying without leanprover/lean4#2042
 data.matrix.basis: 'No'
 data.matrix.block: 'No'
 data.matrix.char_p: 'No'
@@ -1484,7 +1485,7 @@ data.multiset.pi: Yes mathlib4#1551 9003f28797c0664a49e4179487267c494477d853
 data.multiset.powerset: Yes mathlib4#1544 9003f28797c0664a49e4179487267c494477d853
 data.multiset.range: Yes mathlib4#1528 9003f28797c0664a49e4179487267c494477d853
 data.multiset.sections: Yes mathlib4#1554 9003f28797c0664a49e4179487267c494477d853
-data.multiset.sort: No mathlib4#1639 008205aa645b3f194c1da47025c5f110c8406eab
+data.multiset.sort: Yes mathlib4#1639 008205aa645b3f194c1da47025c5f110c8406eab
 data.multiset.sum: Yes mathlib4#1546 9003f28797c0664a49e4179487267c494477d853
 data.mv_polynomial.basic: 'No'
 data.mv_polynomial.cardinal: 'No'
@@ -2702,6 +2703,7 @@ topology.algebra.module.basic: 'No'
 topology.algebra.module.character_space: 'No'
 topology.algebra.module.determinant: 'No'
 topology.algebra.module.finite_dimension: 'No'
+topology.algebra.module.infinite_sum: 'No'
 topology.algebra.module.linear_pmap: 'No'
 topology.algebra.module.locally_convex: 'No'
 topology.algebra.module.multilinear: 'No'
