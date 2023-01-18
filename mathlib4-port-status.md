@@ -1535,7 +1535,7 @@ data.nat.factorization.prime_pow: 'No'
 data.nat.factors: 'No'
 data.nat.fib: No mathlib4#1644 008205aa645b3f194c1da47025c5f110c8406eab
 data.nat.gcd.basic: Yes mathlib4#1183 cf9386b56953fb40904843af98b7a80757bbe7f9
-data.nat.gcd.big_operators: 'No'
+data.nat.gcd.big_operators: No mathlib4#1649 008205aa645b3f194c1da47025c5f110c8406eab
 data.nat.interval: 'No'
 data.nat.lattice: 'No'
 data.nat.log: Yes mathlib4#1089 3e00d81bdcbf77c8188bbd18f5524ddc3ed8cac6
@@ -1727,7 +1727,7 @@ data.set.n_ary: Yes mathlib4#969 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
 data.set.opposite: Yes mathlib4#983 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 data.set.pairwise: Yes mathlib4#1175 207cfac9fcd06138865b5d04f7091e46d9320432
 data.set.pointwise.basic: Yes mathlib4#1188 207cfac9fcd06138865b5d04f7091e46d9320432
-data.set.pointwise.big_operators: 'No'
+data.set.pointwise.big_operators: No mathlib4#1651 008205aa645b3f194c1da47025c5f110c8406eab
 data.set.pointwise.finite: 'No'
 data.set.pointwise.interval: No mathlib4#1481 a2d2e18906e2b62627646b5d5be856e6a642062f
 data.set.pointwise.iterate: Yes mathlib4#1563 9003f28797c0664a49e4179487267c494477d853
