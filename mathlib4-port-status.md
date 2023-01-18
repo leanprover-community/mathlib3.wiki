@@ -1879,7 +1879,7 @@ group_theory.free_abelian_group_finsupp: 'No'
 group_theory.free_group: 'No'
 group_theory.free_product: 'No'
 group_theory.group_action.basic: 'No'
-group_theory.group_action.big_operators: No mathlib4#1655 008205aa645b3f194c1da47025c5f110c8406eab
+group_theory.group_action.big_operators: Yes mathlib4#1655 008205aa645b3f194c1da47025c5f110c8406eab
 group_theory.group_action.conj_act: 'No'
 group_theory.group_action.default: 'No'
 group_theory.group_action.defs: Yes mathlib4#854 dad7ecf9a1feae63e6e49f07619b7087403fb8d4
