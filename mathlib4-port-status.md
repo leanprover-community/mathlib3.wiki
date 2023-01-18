@@ -1535,7 +1535,7 @@ data.nat.factorization.prime_pow: 'No'
 data.nat.factors: 'No'
 data.nat.fib: No mathlib4#1644 008205aa645b3f194c1da47025c5f110c8406eab
 data.nat.gcd.basic: Yes mathlib4#1183 cf9386b56953fb40904843af98b7a80757bbe7f9
-data.nat.gcd.big_operators: No mathlib4#1649 008205aa645b3f194c1da47025c5f110c8406eab
+data.nat.gcd.big_operators: Yes mathlib4#1649 008205aa645b3f194c1da47025c5f110c8406eab
 data.nat.interval: 'No'
 data.nat.lattice: 'No'
 data.nat.log: Yes mathlib4#1089 3e00d81bdcbf77c8188bbd18f5524ddc3ed8cac6
@@ -1879,7 +1879,7 @@ group_theory.free_abelian_group_finsupp: 'No'
 group_theory.free_group: 'No'
 group_theory.free_product: 'No'
 group_theory.group_action.basic: 'No'
-group_theory.group_action.big_operators: 'No'
+group_theory.group_action.big_operators: No mathlib4#1655 008205aa645b3f194c1da47025c5f110c8406eab
 group_theory.group_action.conj_act: 'No'
 group_theory.group_action.default: 'No'
 group_theory.group_action.defs: Yes mathlib4#854 dad7ecf9a1feae63e6e49f07619b7087403fb8d4
@@ -2605,7 +2605,7 @@ ring_theory.polynomial_algebra: 'No'
 ring_theory.power_basis: 'No'
 ring_theory.power_series.basic: 'No'
 ring_theory.power_series.well_known: 'No'
-ring_theory.prime: No mathlib4#1646 008205aa645b3f194c1da47025c5f110c8406eab
+ring_theory.prime: Yes mathlib4#1646 008205aa645b3f194c1da47025c5f110c8406eab
 ring_theory.principal_ideal_domain: 'No'
 ring_theory.rees_algebra: 'No'
 ring_theory.ring_hom.finite: 'No'
