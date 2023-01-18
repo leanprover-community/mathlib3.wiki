@@ -1432,7 +1432,7 @@ data.list.lex: Yes mathlib4#672 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 data.list.min_max: Yes mathlib4#1352 6d0adfa76594f304b4650d098273d4366edeb61b
 data.list.nat_antidiagonal: Yes mathlib4#1474 7b78d1776212a91ecc94cf601f83bdcc46b04213
 data.list.nodup: Yes mathlib4#433 dd71334db81d0bd444af1ee339a29298bef40734
-data.list.nodup_equiv_fin: 'No'
+data.list.nodup_equiv_fin: No mathlib4#1640 008205aa645b3f194c1da47025c5f110c8406eab
 data.list.of_fn: Yes mathlib4#1630 9003f28797c0664a49e4179487267c494477d853 Would
   be nice to finish mathlib3#18192 first
 data.list.pairwise: Yes mathlib4#429 dd71334db81d0bd444af1ee339a29298bef40734 ad hoc
@@ -1484,7 +1484,7 @@ data.multiset.pi: Yes mathlib4#1551 9003f28797c0664a49e4179487267c494477d853
 data.multiset.powerset: Yes mathlib4#1544 9003f28797c0664a49e4179487267c494477d853
 data.multiset.range: Yes mathlib4#1528 9003f28797c0664a49e4179487267c494477d853
 data.multiset.sections: Yes mathlib4#1554 9003f28797c0664a49e4179487267c494477d853
-data.multiset.sort: 'No'
+data.multiset.sort: No mathlib4#1639 008205aa645b3f194c1da47025c5f110c8406eab
 data.multiset.sum: Yes mathlib4#1546 9003f28797c0664a49e4179487267c494477d853
 data.mv_polynomial.basic: 'No'
 data.mv_polynomial.cardinal: 'No'
