@@ -60,7 +60,7 @@ algebra.algebra.unitization: 'No'
 algebra.algebraic_card: 'No'
 algebra.associated: Yes mathlib4#1098 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
 algebra.big_operators.associated: 'No'
-algebra.big_operators.basic: No mathlib4#1628 9003f28797c0664a49e4179487267c494477d853
+algebra.big_operators.basic: Yes mathlib4#1628 9003f28797c0664a49e4179487267c494477d853
 algebra.big_operators.default: 'No'
 algebra.big_operators.fin: 'No'
 algebra.big_operators.finprod: 'No'
@@ -1414,7 +1414,7 @@ data.list.big_operators.basic: Yes mathlib4#1380 26f081a2fb920140ed5bc5cc5344e84
 data.list.big_operators.lemmas: Yes mathlib4#1423 940d371319c6658e526349d2c3e1daeeabfae0fd
 data.list.chain: Yes mathlib4#433 dd71334db81d0bd444af1ee339a29298bef40734
 data.list.count: Yes mathlib4#1410 6afc9b06856ad973f6a2619e3e8a0a8d537a58f2
-data.list.cycle: 'No'
+data.list.cycle: No mathlib4#1642 008205aa645b3f194c1da47025c5f110c8406eab
 data.list.dedup: Yes mathlib4#1460 6133ae2da6ae6693248bb5451de703f1ef154cc8
 data.list.default: 'No'
 data.list.defs: Yes mathlib4#112 1fc36cc9c8264e6e81253f88be7fb2cb6c92d76a
