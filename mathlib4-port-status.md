@@ -73,7 +73,7 @@ algebra.big_operators.norm_num: 'No'
 algebra.big_operators.option: 'No'
 algebra.big_operators.order: 'No'
 algebra.big_operators.pi: 'No'
-algebra.big_operators.ring: 'No'
+algebra.big_operators.ring: No mathlib4#1645 008205aa645b3f194c1da47025c5f110c8406eab
 algebra.big_operators.ring_equiv: 'No'
 algebra.bounds: Yes mathlib4#1452 dd71334db81d0bd444af1ee339a29298bef40734
 algebra.category.Algebra.basic: 'No'
@@ -1533,7 +1533,7 @@ data.nat.factorial.cast: 'No'
 data.nat.factorization.basic: 'No'
 data.nat.factorization.prime_pow: 'No'
 data.nat.factors: 'No'
-data.nat.fib: 'No'
+data.nat.fib: No mathlib4#1644 008205aa645b3f194c1da47025c5f110c8406eab
 data.nat.gcd.basic: Yes mathlib4#1183 cf9386b56953fb40904843af98b7a80757bbe7f9
 data.nat.gcd.big_operators: 'No'
 data.nat.interval: 'No'
@@ -2605,7 +2605,7 @@ ring_theory.polynomial_algebra: 'No'
 ring_theory.power_basis: 'No'
 ring_theory.power_series.basic: 'No'
 ring_theory.power_series.well_known: 'No'
-ring_theory.prime: 'No'
+ring_theory.prime: No mathlib4#1646 008205aa645b3f194c1da47025c5f110c8406eab
 ring_theory.principal_ideal_domain: 'No'
 ring_theory.rees_algebra: 'No'
 ring_theory.ring_hom.finite: 'No'
