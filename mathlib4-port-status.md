@@ -1362,13 +1362,13 @@ data.fintype.list: Yes mathlib4#1626 9003f28797c0664a49e4179487267c494477d853
 data.fintype.option: Yes mathlib4#1677 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.order: 'No'
 data.fintype.parity: Yes mathlib4#1680 509de852e1de55e1efa8eacfa11df0823f26f226
-data.fintype.perm: 'No'
+data.fintype.perm: No mathlib4#1691 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.pi: Yes mathlib4#1602 9003f28797c0664a49e4179487267c494477d853
 data.fintype.powerset: Yes mathlib4#1678 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.prod: Yes mathlib4#1676 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.sigma: Yes mathlib4#1625 9003f28797c0664a49e4179487267c494477d853
 data.fintype.small: 'No'
-data.fintype.sort: 'No'
+data.fintype.sort: No mathlib4#1690 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.sum: No mathlib4#1679 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.units: 'No'
 data.fintype.vector: 'No'
