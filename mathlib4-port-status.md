@@ -1329,7 +1329,7 @@ data.finset.preimage: 'No'
 data.finset.prod: Yes mathlib4#1599 9003f28797c0664a49e4179487267c494477d853
 data.finset.sigma: Yes mathlib4#1620 9003f28797c0664a49e4179487267c494477d853
 data.finset.slice: 'No'
-data.finset.sort: 'No'
+data.finset.sort: No mathlib4#1675 509de852e1de55e1efa8eacfa11df0823f26f226
 data.finset.sum: Yes mathlib4#1601 9003f28797c0664a49e4179487267c494477d853
 data.finset.sups: No mathlib4#1663 008205aa645b3f194c1da47025c5f110c8406eab
 data.finset.sym: 'No'
@@ -1356,7 +1356,7 @@ data.fintype.big_operators: 'No'
 data.fintype.card: Yes mathlib4#1668 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.card_embedding: 'No'
 data.fintype.fin: 'No'
-data.fintype.lattice: No mathlib4#1674 509de852e1de55e1efa8eacfa11df0823f26f226
+data.fintype.lattice: No mathlib4#1675 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.list: Yes mathlib4#1626 9003f28797c0664a49e4179487267c494477d853
 data.fintype.option: 'No'
 data.fintype.order: 'No'
