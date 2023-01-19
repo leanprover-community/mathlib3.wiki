@@ -73,7 +73,7 @@ algebra.big_operators.norm_num: 'No'
 algebra.big_operators.option: Yes mathlib4#1653 008205aa645b3f194c1da47025c5f110c8406eab
 algebra.big_operators.order: 'No'
 algebra.big_operators.pi: 'No'
-algebra.big_operators.ring: No mathlib4#1645 008205aa645b3f194c1da47025c5f110c8406eab
+algebra.big_operators.ring: Yes mathlib4#1645 008205aa645b3f194c1da47025c5f110c8406eab
 algebra.big_operators.ring_equiv: Yes mathlib4#1647 008205aa645b3f194c1da47025c5f110c8406eab
 algebra.bounds: Yes mathlib4#1452 dd71334db81d0bd444af1ee339a29298bef40734
 algebra.category.Algebra.basic: 'No'
@@ -1353,7 +1353,7 @@ data.finsupp.well_founded: 'No'
 data.fintype.basic: Yes mathlib4#429 9003f28797c0664a49e4179487267c494477d853 ad hoc
   port exists
 data.fintype.big_operators: 'No'
-data.fintype.card: No mathlib4#1668 509de852e1de55e1efa8eacfa11df0823f26f226
+data.fintype.card: Yes mathlib4#1668 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.card_embedding: 'No'
 data.fintype.fin: 'No'
 data.fintype.lattice: 'No'
@@ -1757,7 +1757,7 @@ data.subtype: Yes mathlib4#29 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.sum.basic: Yes mathlib4#497 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 data.sum.interval: 'No'
 data.sum.order: Yes mathlib4#880 f1a2caaf51ef593799107fe9a8d5e411599f3996
-data.sym.basic: 'No'
+data.sym.basic: No mathlib4#1672 509de852e1de55e1efa8eacfa11df0823f26f226
 data.sym.card: 'No'
 data.sym.sym2: 'No'
 data.tree: 'No'
