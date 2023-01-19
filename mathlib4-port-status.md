@@ -1330,7 +1330,7 @@ data.finset.sigma: Yes mathlib4#1620 9003f28797c0664a49e4179487267c494477d853
 data.finset.slice: 'No'
 data.finset.sort: 'No'
 data.finset.sum: Yes mathlib4#1601 9003f28797c0664a49e4179487267c494477d853
-data.finset.sups: 'No'
+data.finset.sups: No mathlib4#1663 008205aa645b3f194c1da47025c5f110c8406eab
 data.finset.sym: 'No'
 data.finsupp.antidiagonal: 'No'
 data.finsupp.basic: 'No'
@@ -1532,7 +1532,7 @@ data.nat.factorial.big_operators: 'No'
 data.nat.factorial.cast: 'No'
 data.nat.factorization.basic: 'No'
 data.nat.factorization.prime_pow: 'No'
-data.nat.factors: 'No'
+data.nat.factors: No mathlib4#1664 008205aa645b3f194c1da47025c5f110c8406eab
 data.nat.fib: No mathlib4#1644 008205aa645b3f194c1da47025c5f110c8406eab
 data.nat.gcd.basic: Yes mathlib4#1183 cf9386b56953fb40904843af98b7a80757bbe7f9
 data.nat.gcd.big_operators: Yes mathlib4#1649 008205aa645b3f194c1da47025c5f110c8406eab
