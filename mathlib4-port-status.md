@@ -1358,13 +1358,13 @@ data.fintype.card_embedding: 'No'
 data.fintype.fin: 'No'
 data.fintype.lattice: Yes mathlib4#1674 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.list: Yes mathlib4#1626 9003f28797c0664a49e4179487267c494477d853
-data.fintype.option: No mathlib4#1677 509de852e1de55e1efa8eacfa11df0823f26f226
+data.fintype.option: Yes mathlib4#1677 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.order: 'No'
 data.fintype.parity: Yes mathlib4#1680 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.perm: 'No'
 data.fintype.pi: Yes mathlib4#1602 9003f28797c0664a49e4179487267c494477d853
 data.fintype.powerset: Yes mathlib4#1678 509de852e1de55e1efa8eacfa11df0823f26f226
-data.fintype.prod: No mathlib4#1676 509de852e1de55e1efa8eacfa11df0823f26f226
+data.fintype.prod: Yes mathlib4#1676 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.sigma: Yes mathlib4#1625 9003f28797c0664a49e4179487267c494477d853
 data.fintype.small: 'No'
 data.fintype.sort: 'No'
@@ -1534,7 +1534,7 @@ data.nat.factorial.cast: 'No'
 data.nat.factorization.basic: 'No'
 data.nat.factorization.prime_pow: 'No'
 data.nat.factors: No mathlib4#1664 008205aa645b3f194c1da47025c5f110c8406eab
-data.nat.fib: No mathlib4#1644 008205aa645b3f194c1da47025c5f110c8406eab
+data.nat.fib: Yes mathlib4#1644 008205aa645b3f194c1da47025c5f110c8406eab
 data.nat.gcd.basic: Yes mathlib4#1183 cf9386b56953fb40904843af98b7a80757bbe7f9
 data.nat.gcd.big_operators: Yes mathlib4#1649 008205aa645b3f194c1da47025c5f110c8406eab
 data.nat.interval: 'No'
