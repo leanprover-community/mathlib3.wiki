@@ -68,7 +68,7 @@ algebra.big_operators.finsupp: 'No'
 algebra.big_operators.intervals: 'No'
 algebra.big_operators.multiset.basic: Yes mathlib4#1526 9003f28797c0664a49e4179487267c494477d853
 algebra.big_operators.multiset.lemmas: Yes mathlib4#1536 9003f28797c0664a49e4179487267c494477d853
-algebra.big_operators.nat_antidiagonal: No mathlib4#1656 008205aa645b3f194c1da47025c5f110c8406eab
+algebra.big_operators.nat_antidiagonal: Yes mathlib4#1656 008205aa645b3f194c1da47025c5f110c8406eab
 algebra.big_operators.norm_num: 'No'
 algebra.big_operators.option: Yes mathlib4#1653 008205aa645b3f194c1da47025c5f110c8406eab
 algebra.big_operators.order: 'No'
