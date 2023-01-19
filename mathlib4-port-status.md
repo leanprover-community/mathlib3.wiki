@@ -72,7 +72,7 @@ algebra.big_operators.nat_antidiagonal: Yes mathlib4#1656 008205aa645b3f194c1da4
 algebra.big_operators.norm_num: 'No'
 algebra.big_operators.option: Yes mathlib4#1653 008205aa645b3f194c1da47025c5f110c8406eab
 algebra.big_operators.order: No mathlib4#1673 509de852e1de55e1efa8eacfa11df0823f26f226
-algebra.big_operators.pi: 'No'
+algebra.big_operators.pi: No mathlib4#1687 509de852e1de55e1efa8eacfa11df0823f26f226
 algebra.big_operators.ring: Yes mathlib4#1645 008205aa645b3f194c1da47025c5f110c8406eab
 algebra.big_operators.ring_equiv: Yes mathlib4#1647 008205aa645b3f194c1da47025c5f110c8406eab
 algebra.bounds: Yes mathlib4#1452 dd71334db81d0bd444af1ee339a29298bef40734
@@ -1167,7 +1167,7 @@ combinatorics.quiver.cast: Yes mathlib4#990 fc2ed6f838ce7c9b7c7171e58d78eaf7b438
 combinatorics.quiver.connected_component: Yes mathlib4#836 18a5306c091183ac90884daa9373fa3b178e8607
 combinatorics.quiver.path: Yes mathlib4#811 18a5306c091183ac90884daa9373fa3b178e8607
 combinatorics.quiver.push: Yes mathlib4#868 2258b40dacd2942571c8ce136215350c702dc78f
-combinatorics.quiver.single_obj: 'No'
+combinatorics.quiver.single_obj: No mathlib4#1686 509de852e1de55e1efa8eacfa11df0823f26f226
 combinatorics.quiver.subquiver: Yes mathlib4#828 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 combinatorics.quiver.symmetric: Yes mathlib4#971 706d88f2b8fdfeb0b22796433d7a6c1a010af9f2
 combinatorics.set_family.compression.down: Yes mathlib4#1604 9003f28797c0664a49e4179487267c494477d853
@@ -1299,7 +1299,7 @@ data.finite.basic: 'No'
 data.finite.card: 'No'
 data.finite.default: 'No'
 data.finite.defs: Yes mathlib4#698 a148d797a1094ab554ad4183a4ad6f130358ef64
-data.finite.set: 'No'
+data.finite.set: No mathlib4#1685 509de852e1de55e1efa8eacfa11df0823f26f226
 data.finmap: No mathlib4#1591 9003f28797c0664a49e4179487267c494477d853
 data.finset.basic: Yes mathlib4#429 9003f28797c0664a49e4179487267c494477d853 mathlib4#1555
   ; ad hoc port exists
