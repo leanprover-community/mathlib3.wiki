@@ -1360,7 +1360,7 @@ data.fintype.lattice: Yes mathlib4#1674 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.list: Yes mathlib4#1626 9003f28797c0664a49e4179487267c494477d853
 data.fintype.option: No mathlib4#1677 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.order: 'No'
-data.fintype.parity: No mathlib4#1680 509de852e1de55e1efa8eacfa11df0823f26f226
+data.fintype.parity: Yes mathlib4#1680 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.perm: 'No'
 data.fintype.pi: Yes mathlib4#1602 9003f28797c0664a49e4179487267c494477d853
 data.fintype.powerset: Yes mathlib4#1678 509de852e1de55e1efa8eacfa11df0823f26f226
