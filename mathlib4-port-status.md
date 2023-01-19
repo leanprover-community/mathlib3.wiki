@@ -1316,7 +1316,7 @@ data.finset.locally_finite: 'No'
 data.finset.mul_antidiagonal: 'No'
 data.finset.n_ary: Yes mathlib4#1610 9003f28797c0664a49e4179487267c494477d853
 data.finset.nat_antidiagonal: Yes mathlib4#1598 9003f28797c0664a49e4179487267c494477d853
-data.finset.noncomm_prod: No mathlib4#1681 509de852e1de55e1efa8eacfa11df0823f26f226
+data.finset.noncomm_prod: Yes mathlib4#1681 509de852e1de55e1efa8eacfa11df0823f26f226
 data.finset.option: Yes mathlib4#1596 9003f28797c0664a49e4179487267c494477d853
 data.finset.order: Yes mathlib4#1584 9003f28797c0664a49e4179487267c494477d853
 data.finset.pairwise: Yes mathlib4#1624 9003f28797c0664a49e4179487267c494477d853
