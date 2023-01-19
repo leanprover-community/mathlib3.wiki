@@ -1288,7 +1288,7 @@ data.fin.succ_pred: Yes mathlib4#1511 7c523cb78f4153682c2929e3006c863bfef463d0
 data.fin.tuple.basic: Yes mathlib4#1516 7c523cb78f4153682c2929e3006c863bfef463d0 if
   possible please wait for mathlib#10346
 data.fin.tuple.bubble_sort_induction: 'No'
-data.fin.tuple.default: 'No'
+data.fin.tuple.default: No do not port default files
 data.fin.tuple.monotone: 'No'
 data.fin.tuple.nat_antidiagonal: 'No'
 data.fin.tuple.sort: 'No'
