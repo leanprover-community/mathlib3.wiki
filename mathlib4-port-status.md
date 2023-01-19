@@ -1777,7 +1777,7 @@ deprecated.group: Yes mathlib4#1368 5a3e819569b0f12cbec59d740a2613018e7b8eec
 deprecated.ring: Yes mathlib4#1368 5a3e819569b0f12cbec59d740a2613018e7b8eec
 deprecated.subfield: 'No'
 deprecated.subgroup: 'No'
-deprecated.submonoid: 'No'
+deprecated.submonoid: No mathlib4#1666 509de852e1de55e1efa8eacfa11df0823f26f226
 deprecated.subring: 'No'
 dynamics.circle.rotation_number.translation_number: 'No'
 dynamics.ergodic.add_circle: 'No'
