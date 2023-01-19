@@ -1358,13 +1358,13 @@ data.fintype.card_embedding: 'No'
 data.fintype.fin: 'No'
 data.fintype.lattice: No mathlib4#1675 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.list: Yes mathlib4#1626 9003f28797c0664a49e4179487267c494477d853
-data.fintype.option: 'No'
+data.fintype.option: No mathlib4#1677 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.order: 'No'
 data.fintype.parity: 'No'
 data.fintype.perm: 'No'
 data.fintype.pi: Yes mathlib4#1602 9003f28797c0664a49e4179487267c494477d853
 data.fintype.powerset: 'No'
-data.fintype.prod: 'No'
+data.fintype.prod: No mathlib4#1676 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.sigma: Yes mathlib4#1625 9003f28797c0664a49e4179487267c494477d853
 data.fintype.small: 'No'
 data.fintype.sort: 'No'
