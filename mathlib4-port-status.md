@@ -1286,7 +1286,7 @@ data.fin.basic: Yes mathlib4#84 7c523cb78f4153682c2929e3006c863bfef463d0 mathlib
 data.fin.fin2: Yes mathlib4#478 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.fin.interval: 'No'
 data.fin.succ_pred: Yes mathlib4#1511 7c523cb78f4153682c2929e3006c863bfef463d0
-data.fin.tuple.basic: Yes mathlib4#1516 7c523cb78f4153682c2929e3006c863bfef463d0 if
+data.fin.tuple.basic: Yes mathlib4#1516 008205aa645b3f194c1da47025c5f110c8406eab if
   possible please wait for mathlib#10346
 data.fin.tuple.bubble_sort_induction: 'No'
 data.fin.tuple.default: No do not port default files
@@ -1764,7 +1764,7 @@ data.tree: 'No'
 data.two_pointing: Yes mathlib4#984 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 data.typevec: 'No'
 data.ulift: Yes mathlib4#703 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
-data.vector.basic: No mathlib4#1633 9003f28797c0664a49e4179487267c494477d853
+data.vector.basic: Yes mathlib4#1633 9003f28797c0664a49e4179487267c494477d853
 data.vector.mem: 'No'
 data.vector.zip: 'No'
 data.vector3: No mathlib4#1204 207cfac9fcd06138865b5d04f7091e46d9320432
