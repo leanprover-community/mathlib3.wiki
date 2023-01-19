@@ -1771,7 +1771,7 @@ data.vector3: No mathlib4#1204 207cfac9fcd06138865b5d04f7091e46d9320432
 data.zmod.algebra: 'No'
 data.zmod.basic: 'No'
 data.zmod.coprime: 'No'
-data.zmod.defs: 'No'
+data.zmod.defs: No mathlib4#1684 509de852e1de55e1efa8eacfa11df0823f26f226
 data.zmod.parity: 'No'
 data.zmod.quotient: 'No'
 deprecated.group: Yes mathlib4#1368 5a3e819569b0f12cbec59d740a2613018e7b8eec
