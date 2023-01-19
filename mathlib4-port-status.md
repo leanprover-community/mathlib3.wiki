@@ -1644,7 +1644,7 @@ data.qpf.multivariate.default: 'No'
 data.qpf.univariate.basic: 'No'
 data.quot: Yes mathlib4#559 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 data.rat.basic: Yes mathlib4#998 a59dad53320b73ef180174aae867addd707ef00e
-data.rat.big_operators: 'No'
+data.rat.big_operators: No mathlib4#1660 008205aa645b3f194c1da47025c5f110c8406eab
 data.rat.cast: Yes mathlib4#1261 422e70f7ce183d2900c586a8cda8381e788a0c62
 data.rat.default: No do not port default files
 data.rat.defs: Yes mathlib4#733 18a5306c091183ac90884daa9373fa3b178e8607
