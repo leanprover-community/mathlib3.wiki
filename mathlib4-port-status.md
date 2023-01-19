@@ -299,7 +299,7 @@ algebra.lie.weights: 'No'
 algebra.linear_recurrence: 'No'
 algebra.module.algebra: 'No'
 algebra.module.basic: Yes mathlib4#1169 9116dd6709f303dcf781632e15fdef382b0fc579
-algebra.module.big_operators: 'No'
+algebra.module.big_operators: No mathlib4#1665 509de852e1de55e1efa8eacfa11df0823f26f226
 algebra.module.bimodule: 'No'
 algebra.module.dedekind_domain: 'No'
 algebra.module.default: 'No'
@@ -1236,7 +1236,7 @@ control.traversable.basic: Yes mathlib4#788 1fc36cc9c8264e6e81253f88be7fb2cb6c92
 control.traversable.default: 'No'
 control.traversable.derive: 'No'
 control.traversable.equiv: Yes mathlib4#1136 706d88f2b8fdfeb0b22796433d7a6c1a010af9f2
-control.traversable.instances: No mathlib4#1393 18a5306c091183ac90884daa9373fa3b178e8607
+control.traversable.instances: Yes mathlib4#1393 18a5306c091183ac90884daa9373fa3b178e8607
 control.traversable.lemmas: Yes mathlib4#948 3342d1b2178381196f818146ff79bc0e7ccd9e2d
 control.ulift: Yes mathlib4#638 99e8971dc62f1f7ecf693d75e75fbbabd55849de
 control.uliftable: 'No'
@@ -1644,7 +1644,7 @@ data.qpf.multivariate.default: 'No'
 data.qpf.univariate.basic: 'No'
 data.quot: Yes mathlib4#559 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 data.rat.basic: Yes mathlib4#998 a59dad53320b73ef180174aae867addd707ef00e
-data.rat.big_operators: No mathlib4#1660 008205aa645b3f194c1da47025c5f110c8406eab
+data.rat.big_operators: Yes mathlib4#1660 008205aa645b3f194c1da47025c5f110c8406eab
 data.rat.cast: Yes mathlib4#1261 422e70f7ce183d2900c586a8cda8381e788a0c62
 data.rat.default: No do not port default files
 data.rat.defs: Yes mathlib4#733 18a5306c091183ac90884daa9373fa3b178e8607
