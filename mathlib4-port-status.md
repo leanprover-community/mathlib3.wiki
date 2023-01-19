@@ -144,7 +144,7 @@ algebra.char_p.quotient: 'No'
 algebra.char_p.subring: 'No'
 algebra.char_p.two: 'No'
 algebra.char_zero.defs: Yes mathlib4#661 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
-algebra.char_zero.infinite: 'No'
+algebra.char_zero.infinite: No mathlib4#1694 509de852e1de55e1efa8eacfa11df0823f26f226
 algebra.char_zero.lemmas: Yes mathlib4#1164 9116dd6709f303dcf781632e15fdef382b0fc579
 algebra.char_zero.quotient: 'No'
 algebra.continued_fractions.basic: 'No'
@@ -338,7 +338,7 @@ algebra.order.field.canonical.basic: Yes mathlib4#1018 ee0c179cd3c8a45aa5bffbf1b
 algebra.order.field.canonical.defs: Yes mathlib4#985 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 algebra.order.field.defs: Yes mathlib4#905 655994e298904d7e5bbd1e18c95defd7b543eb94
 algebra.order.field.inj_surj: Yes mathlib4#1017 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
-algebra.order.field.pi: 'No'
+algebra.order.field.pi: No mathlib4#1695 509de852e1de55e1efa8eacfa11df0823f26f226
 algebra.order.field.power: Yes mathlib4#1256 422e70f7ce183d2900c586a8cda8381e788a0c62
 algebra.order.floor: Yes mathlib4#1304 1e05171a5e8cf18d98d9cf7b207540acb044acae
 algebra.order.group.abs: Yes mathlib4#896 a95b16cbade0f938fc24abd05412bde1e84bab9b
@@ -1370,7 +1370,7 @@ data.fintype.sigma: Yes mathlib4#1625 9003f28797c0664a49e4179487267c494477d853
 data.fintype.small: 'No'
 data.fintype.sort: No mathlib4#1690 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.sum: Yes mathlib4#1679 509de852e1de55e1efa8eacfa11df0823f26f226
-data.fintype.units: 'No'
+data.fintype.units: No mathlib4#1696 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.vector: 'No'
 data.fp.basic: No mathlib4#1467 7b78d1776212a91ecc94cf601f83bdcc46b04213
 data.fun_like.basic: Yes mathlib4#541 a148d797a1094ab554ad4183a4ad6f130358ef64
@@ -1766,7 +1766,7 @@ data.two_pointing: Yes mathlib4#984 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 data.typevec: 'No'
 data.ulift: Yes mathlib4#703 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
 data.vector.basic: Yes mathlib4#1633 9003f28797c0664a49e4179487267c494477d853
-data.vector.mem: 'No'
+data.vector.mem: No mathlib4#1697 509de852e1de55e1efa8eacfa11df0823f26f226
 data.vector.zip: 'No'
 data.vector3: No mathlib4#1204 207cfac9fcd06138865b5d04f7091e46d9320432
 data.zmod.algebra: 'No'
