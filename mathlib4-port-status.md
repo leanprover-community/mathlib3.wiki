@@ -1246,7 +1246,7 @@ data.W.cardinal: 'No'
 data.W.constructions: 'No'
 data.analysis.filter: 'No'
 data.analysis.topology: 'No'
-data.array.lemmas: 'No'
+data.array.lemmas: No Wait for mathlib3#18226 to adjust imports; might not be needed
 data.bitvec.basic: 'No'
 data.bitvec.core: 'No'
 data.bool.all_any: Yes mathlib4#1357 5a3e819569b0f12cbec59d740a2613018e7b8eec
