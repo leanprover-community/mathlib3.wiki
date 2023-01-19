@@ -299,7 +299,7 @@ algebra.lie.weights: 'No'
 algebra.linear_recurrence: 'No'
 algebra.module.algebra: 'No'
 algebra.module.basic: Yes mathlib4#1169 9116dd6709f303dcf781632e15fdef382b0fc579
-algebra.module.big_operators: No mathlib4#1665 509de852e1de55e1efa8eacfa11df0823f26f226
+algebra.module.big_operators: Yes mathlib4#1665 509de852e1de55e1efa8eacfa11df0823f26f226
 algebra.module.bimodule: 'No'
 algebra.module.dedekind_domain: 'No'
 algebra.module.default: 'No'
@@ -1356,19 +1356,19 @@ data.fintype.big_operators: 'No'
 data.fintype.card: Yes mathlib4#1668 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.card_embedding: 'No'
 data.fintype.fin: 'No'
-data.fintype.lattice: No mathlib4#1675 509de852e1de55e1efa8eacfa11df0823f26f226
+data.fintype.lattice: Yes mathlib4#1674 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.list: Yes mathlib4#1626 9003f28797c0664a49e4179487267c494477d853
 data.fintype.option: No mathlib4#1677 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.order: 'No'
-data.fintype.parity: 'No'
+data.fintype.parity: No mathlib4#1680 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.perm: 'No'
 data.fintype.pi: Yes mathlib4#1602 9003f28797c0664a49e4179487267c494477d853
-data.fintype.powerset: 'No'
+data.fintype.powerset: No mathlib4#1678 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.prod: No mathlib4#1676 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.sigma: Yes mathlib4#1625 9003f28797c0664a49e4179487267c494477d853
 data.fintype.small: 'No'
 data.fintype.sort: 'No'
-data.fintype.sum: 'No'
+data.fintype.sum: No mathlib4#1679 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.units: 'No'
 data.fintype.vector: 'No'
 data.fp.basic: No mathlib4#1467 7b78d1776212a91ecc94cf601f83bdcc46b04213
