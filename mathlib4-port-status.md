@@ -1369,7 +1369,7 @@ data.fintype.prod: Yes mathlib4#1676 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.sigma: Yes mathlib4#1625 9003f28797c0664a49e4179487267c494477d853
 data.fintype.small: 'No'
 data.fintype.sort: No mathlib4#1690 509de852e1de55e1efa8eacfa11df0823f26f226
-data.fintype.sum: No mathlib4#1679 509de852e1de55e1efa8eacfa11df0823f26f226
+data.fintype.sum: Yes mathlib4#1679 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.units: 'No'
 data.fintype.vector: 'No'
 data.fp.basic: No mathlib4#1467 7b78d1776212a91ecc94cf601f83bdcc46b04213
@@ -2508,7 +2508,7 @@ ring_theory.class_group: 'No'
 ring_theory.congruence: Yes mathlib4#1629 9003f28797c0664a49e4179487267c494477d853
 ring_theory.coprime.basic: Yes mathlib4#899 a95b16cbade0f938fc24abd05412bde1e84bab9b
 ring_theory.coprime.ideal: 'No'
-ring_theory.coprime.lemmas: 'No'
+ring_theory.coprime.lemmas: No mathlib4#1692 509de852e1de55e1efa8eacfa11df0823f26f226
 ring_theory.dedekind_domain.S_integer: 'No'
 ring_theory.dedekind_domain.adic_valuation: 'No'
 ring_theory.dedekind_domain.basic: 'No'
