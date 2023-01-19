@@ -1161,7 +1161,7 @@ combinatorics.hindman: 'No'
 combinatorics.partition: 'No'
 combinatorics.pigeonhole: 'No'
 combinatorics.quiver.arborescence: Yes mathlib4#997 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
-combinatorics.quiver.basic: Yes mathlib4#749 18a5306c091183ac90884daa9373fa3b178e8607
+combinatorics.quiver.basic: Yes mathlib4#749 56adee5b5eef9e734d82272918300fca4f3e7cef
 combinatorics.quiver.cast: Yes mathlib4#990 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 combinatorics.quiver.connected_component: Yes mathlib4#836 18a5306c091183ac90884daa9373fa3b178e8607
 combinatorics.quiver.path: Yes mathlib4#811 18a5306c091183ac90884daa9373fa3b178e8607
