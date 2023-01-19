@@ -679,6 +679,7 @@ analysis.normed.group.add_torsor: 'No'
 analysis.normed.group.ball_sphere: 'No'
 analysis.normed.group.basic: 'No'
 analysis.normed.group.completion: 'No'
+analysis.normed.group.controlled_closure: 'No'
 analysis.normed.group.hom: 'No'
 analysis.normed.group.hom_completion: 'No'
 analysis.normed.group.infinite_sum: 'No'
@@ -1292,7 +1293,7 @@ data.fin.tuple.default: No do not port default files
 data.fin.tuple.monotone: 'No'
 data.fin.tuple.nat_antidiagonal: 'No'
 data.fin.tuple.sort: 'No'
-data.fin.vec_notation: 'No'
+data.fin.vec_notation: No Waiting for forward port of mathlib#10346
 data.fin_enum: Yes mathlib4#1607 9003f28797c0664a49e4179487267c494477d853
 data.finite.basic: 'No'
 data.finite.card: 'No'
