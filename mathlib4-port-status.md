@@ -71,7 +71,7 @@ algebra.big_operators.multiset.lemmas: Yes mathlib4#1536 9003f28797c0664a49e4179
 algebra.big_operators.nat_antidiagonal: Yes mathlib4#1656 008205aa645b3f194c1da47025c5f110c8406eab
 algebra.big_operators.norm_num: 'No'
 algebra.big_operators.option: Yes mathlib4#1653 008205aa645b3f194c1da47025c5f110c8406eab
-algebra.big_operators.order: 'No'
+algebra.big_operators.order: No mathlib4#1673 509de852e1de55e1efa8eacfa11df0823f26f226
 algebra.big_operators.pi: 'No'
 algebra.big_operators.ring: Yes mathlib4#1645 008205aa645b3f194c1da47025c5f110c8406eab
 algebra.big_operators.ring_equiv: Yes mathlib4#1647 008205aa645b3f194c1da47025c5f110c8406eab
@@ -1356,7 +1356,7 @@ data.fintype.big_operators: 'No'
 data.fintype.card: Yes mathlib4#1668 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.card_embedding: 'No'
 data.fintype.fin: 'No'
-data.fintype.lattice: 'No'
+data.fintype.lattice: No mathlib4#1674 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.list: Yes mathlib4#1626 9003f28797c0664a49e4179487267c494477d853
 data.fintype.option: 'No'
 data.fintype.order: 'No'
