@@ -1727,7 +1727,7 @@ data.set.n_ary: Yes mathlib4#969 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
 data.set.opposite: Yes mathlib4#983 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 data.set.pairwise: Yes mathlib4#1175 207cfac9fcd06138865b5d04f7091e46d9320432
 data.set.pointwise.basic: Yes mathlib4#1188 207cfac9fcd06138865b5d04f7091e46d9320432
-data.set.pointwise.big_operators: No mathlib4#1651 008205aa645b3f194c1da47025c5f110c8406eab
+data.set.pointwise.big_operators: Yes mathlib4#1651 008205aa645b3f194c1da47025c5f110c8406eab
 data.set.pointwise.finite: 'No'
 data.set.pointwise.interval: No mathlib4#1481 a2d2e18906e2b62627646b5d5be856e6a642062f
 data.set.pointwise.iterate: Yes mathlib4#1563 9003f28797c0664a49e4179487267c494477d853
