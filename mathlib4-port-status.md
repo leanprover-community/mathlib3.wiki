@@ -1248,7 +1248,7 @@ data.analysis.filter: 'No'
 data.analysis.topology: 'No'
 data.array.lemmas: No Wait for mathlib3#18226 to adjust imports; might not be needed
 data.bitvec.basic: 'No'
-data.bitvec.core: 'No'
+data.bitvec.core: No mathlib4#1731 1126441d6bccf98c81214a0780c73d499f6721fe
 data.bool.all_any: Yes mathlib4#1357 5a3e819569b0f12cbec59d740a2613018e7b8eec
 data.bool.basic: Yes mathlib4#534 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.bool.count: 'No'
@@ -1765,7 +1765,7 @@ data.two_pointing: Yes mathlib4#984 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 data.typevec: 'No'
 data.ulift: Yes mathlib4#703 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
 data.vector.basic: Yes mathlib4#1633 9003f28797c0664a49e4179487267c494477d853
-data.vector.mem: No mathlib4#1697 509de852e1de55e1efa8eacfa11df0823f26f226
+data.vector.mem: Yes mathlib4#1697 509de852e1de55e1efa8eacfa11df0823f26f226
 data.vector.zip: No mathlib4#1705 1126441d6bccf98c81214a0780c73d499f6721fe
 data.vector3: No mathlib4#1204 207cfac9fcd06138865b5d04f7091e46d9320432
 data.zmod.algebra: 'No'
