@@ -1631,7 +1631,7 @@ data.polynomial.unit_trinomial: 'No'
 data.prod.basic: Yes mathlib4#545 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
 data.prod.lex: Yes mathlib4#783 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 data.prod.pprod: Yes mathlib4#496 c4658a649d216f57e99621708b09dcb3dcccbd23
-data.prod.tprod: No mathlib4#1464 7b78d1776212a91ecc94cf601f83bdcc46b04213
+data.prod.tprod: Yes mathlib4#1464 7b78d1776212a91ecc94cf601f83bdcc46b04213
 data.psigma.order: Yes mathlib4#815 62a5626868683c104774de8d85b9855234ac807c
 data.qpf.multivariate.basic: 'No'
 data.qpf.multivariate.constructions.cofix: 'No'
@@ -2100,7 +2100,7 @@ logic.embedding.basic: Yes mathlib4#700 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 logic.embedding.set: Yes mathlib4#986 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 logic.encodable.basic: Yes mathlib4#1517 7c523cb78f4153682c2929e3006c863bfef463d0
 logic.encodable.lattice: Yes mathlib4#1571 9003f28797c0664a49e4179487267c494477d853
-logic.equiv.array: 'No'
+logic.equiv.array: No mathlib4#1733 1126441d6bccf98c81214a0780c73d499f6721fe
 logic.equiv.basic: Yes mathlib4#631 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 logic.equiv.defs: Yes mathlib4#550 c4658a649d216f57e99621708b09dcb3dcccbd23
 logic.equiv.embedding: Yes mathlib4#1021 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
