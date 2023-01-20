@@ -1533,7 +1533,7 @@ data.nat.factorial.big_operators: 'No'
 data.nat.factorial.cast: 'No'
 data.nat.factorization.basic: 'No'
 data.nat.factorization.prime_pow: 'No'
-data.nat.factors: No mathlib4#1664 008205aa645b3f194c1da47025c5f110c8406eab
+data.nat.factors: Yes mathlib4#1664 008205aa645b3f194c1da47025c5f110c8406eab
 data.nat.fib: Yes mathlib4#1644 008205aa645b3f194c1da47025c5f110c8406eab
 data.nat.gcd.basic: Yes mathlib4#1183 cf9386b56953fb40904843af98b7a80757bbe7f9
 data.nat.gcd.big_operators: Yes mathlib4#1649 008205aa645b3f194c1da47025c5f110c8406eab
@@ -1771,7 +1771,7 @@ data.vector3: No mathlib4#1204 207cfac9fcd06138865b5d04f7091e46d9320432
 data.zmod.algebra: 'No'
 data.zmod.basic: 'No'
 data.zmod.coprime: 'No'
-data.zmod.defs: 'No'
+data.zmod.defs: No mathlib4#1713 1126441d6bccf98c81214a0780c73d499f6721fe
 data.zmod.parity: 'No'
 data.zmod.quotient: 'No'
 deprecated.group: Yes mathlib4#1368 5a3e819569b0f12cbec59d740a2613018e7b8eec
@@ -2107,7 +2107,7 @@ logic.equiv.embedding: Yes mathlib4#1021 ee0c179cd3c8a45aa5bffbf1b41d8dbede45286
 logic.equiv.fin: 'No'
 logic.equiv.fintype: 'No'
 logic.equiv.functor: 'No'
-logic.equiv.list: No mathlib4#1709 1126441d6bccf98c81214a0780c73d499f6721fe
+logic.equiv.list: Yes mathlib4#1709 1126441d6bccf98c81214a0780c73d499f6721fe
 logic.equiv.local_equiv: Yes mathlib4#331 aba57d4d3dae35460225919dcd82fe91355162f9
 logic.equiv.nat: Yes mathlib4#1227 207cfac9fcd06138865b5d04f7091e46d9320432
 logic.equiv.option: Yes mathlib4#674 70d50ecfd4900dd6d328da39ab7ebd516abe4025
@@ -2531,7 +2531,7 @@ ring_theory.filtration: 'No'
 ring_theory.finite_presentation: 'No'
 ring_theory.finite_type: 'No'
 ring_theory.finiteness: 'No'
-ring_theory.fintype: 'No'
+ring_theory.fintype: No mathlib4#1712 1126441d6bccf98c81214a0780c73d499f6721fe
 ring_theory.flat: 'No'
 ring_theory.fractional_ideal: 'No'
 ring_theory.free_comm_ring: 'No'
