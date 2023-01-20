@@ -1740,7 +1740,7 @@ data.set.prod: Yes mathlib4#1004 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
 data.set.semiring: Yes mathlib4#1535 9003f28797c0664a49e4179487267c494477d853
 data.set.sigma: Yes mathlib4#982 2258b40dacd2942571c8ce136215350c702dc78f
 data.set_like.basic: Yes mathlib4#993 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
-data.set_like.fintype: 'No'
+data.set_like.fintype: No mathlib4#1727 1126441d6bccf98c81214a0780c73d499f6721fe
 data.setoid.basic: Yes mathlib4#1117 bbeb185db4ccee8ed07dc48449414ebfa39cb821
 data.setoid.partition: 'No'
 data.sigma.basic: Yes mathlib4#479 a148d797a1094ab554ad4183a4ad6f130358ef64
