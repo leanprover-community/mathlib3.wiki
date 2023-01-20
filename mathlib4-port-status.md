@@ -71,7 +71,7 @@ algebra.big_operators.multiset.lemmas: Yes mathlib4#1536 9003f28797c0664a49e4179
 algebra.big_operators.nat_antidiagonal: Yes mathlib4#1656 008205aa645b3f194c1da47025c5f110c8406eab
 algebra.big_operators.norm_num: 'No'
 algebra.big_operators.option: Yes mathlib4#1653 008205aa645b3f194c1da47025c5f110c8406eab
-algebra.big_operators.order: No mathlib4#1673 509de852e1de55e1efa8eacfa11df0823f26f226
+algebra.big_operators.order: Yes mathlib4#1673 509de852e1de55e1efa8eacfa11df0823f26f226
 algebra.big_operators.pi: No mathlib4#1687 509de852e1de55e1efa8eacfa11df0823f26f226
 algebra.big_operators.ring: Yes mathlib4#1645 008205aa645b3f194c1da47025c5f110c8406eab
 algebra.big_operators.ring_equiv: Yes mathlib4#1647 008205aa645b3f194c1da47025c5f110c8406eab
@@ -144,7 +144,7 @@ algebra.char_p.quotient: 'No'
 algebra.char_p.subring: 'No'
 algebra.char_p.two: 'No'
 algebra.char_zero.defs: Yes mathlib4#661 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
-algebra.char_zero.infinite: No mathlib4#1694 509de852e1de55e1efa8eacfa11df0823f26f226
+algebra.char_zero.infinite: Yes mathlib4#1694 509de852e1de55e1efa8eacfa11df0823f26f226
 algebra.char_zero.lemmas: Yes mathlib4#1164 9116dd6709f303dcf781632e15fdef382b0fc579
 algebra.char_zero.quotient: 'No'
 algebra.continued_fractions.basic: 'No'
@@ -1367,7 +1367,7 @@ data.fintype.powerset: Yes mathlib4#1678 509de852e1de55e1efa8eacfa11df0823f26f22
 data.fintype.prod: Yes mathlib4#1676 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.sigma: Yes mathlib4#1625 9003f28797c0664a49e4179487267c494477d853
 data.fintype.small: Yes mathlib4#1703 1126441d6bccf98c81214a0780c73d499f6721fe
-data.fintype.sort: No mathlib4#1690 509de852e1de55e1efa8eacfa11df0823f26f226
+data.fintype.sort: Yes mathlib4#1690 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.sum: Yes mathlib4#1679 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.units: Yes mathlib4#1696 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.vector: 'No'
