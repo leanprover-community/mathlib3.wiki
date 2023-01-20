@@ -1155,7 +1155,7 @@ combinatorics.derangements.basic: 'No'
 combinatorics.derangements.exponential: 'No'
 combinatorics.derangements.finite: 'No'
 combinatorics.double_counting: 'No'
-combinatorics.hales_jewett: 'No'
+combinatorics.hales_jewett: No mathlib4#1704 1126441d6bccf98c81214a0780c73d499f6721fe
 combinatorics.hall.basic: 'No'
 combinatorics.hall.finite: 'No'
 combinatorics.hindman: 'No'
@@ -1367,7 +1367,7 @@ data.fintype.pi: Yes mathlib4#1602 9003f28797c0664a49e4179487267c494477d853
 data.fintype.powerset: Yes mathlib4#1678 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.prod: Yes mathlib4#1676 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.sigma: Yes mathlib4#1625 9003f28797c0664a49e4179487267c494477d853
-data.fintype.small: 'No'
+data.fintype.small: No mathlib4#1703 1126441d6bccf98c81214a0780c73d499f6721fe
 data.fintype.sort: No mathlib4#1690 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.sum: Yes mathlib4#1679 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.units: Yes mathlib4#1696 509de852e1de55e1efa8eacfa11df0823f26f226
@@ -1772,7 +1772,7 @@ data.vector3: No mathlib4#1204 207cfac9fcd06138865b5d04f7091e46d9320432
 data.zmod.algebra: 'No'
 data.zmod.basic: 'No'
 data.zmod.coprime: 'No'
-data.zmod.defs: No mathlib4#1684 509de852e1de55e1efa8eacfa11df0823f26f226
+data.zmod.defs: 'No'
 data.zmod.parity: 'No'
 data.zmod.quotient: 'No'
 deprecated.group: Yes mathlib4#1368 5a3e819569b0f12cbec59d740a2613018e7b8eec
