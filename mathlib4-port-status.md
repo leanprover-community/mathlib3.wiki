@@ -2107,7 +2107,7 @@ logic.equiv.embedding: Yes mathlib4#1021 ee0c179cd3c8a45aa5bffbf1b41d8dbede45286
 logic.equiv.fin: 'No'
 logic.equiv.fintype: 'No'
 logic.equiv.functor: 'No'
-logic.equiv.list: 'No'
+logic.equiv.list: No mathlib4#1709 1126441d6bccf98c81214a0780c73d499f6721fe
 logic.equiv.local_equiv: Yes mathlib4#331 aba57d4d3dae35460225919dcd82fe91355162f9
 logic.equiv.nat: Yes mathlib4#1227 207cfac9fcd06138865b5d04f7091e46d9320432
 logic.equiv.option: Yes mathlib4#674 70d50ecfd4900dd6d328da39ab7ebd516abe4025
