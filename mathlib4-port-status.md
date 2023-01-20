@@ -1294,7 +1294,7 @@ data.fin.tuple.nat_antidiagonal: 'No'
 data.fin.tuple.sort: 'No'
 data.fin.vec_notation: 'No'
 data.fin_enum: Yes mathlib4#1607 9003f28797c0664a49e4179487267c494477d853
-data.finite.basic: No mathlib4#1722 1126441d6bccf98c81214a0780c73d499f6721fe
+data.finite.basic: Yes mathlib4#1722 1126441d6bccf98c81214a0780c73d499f6721fe
 data.finite.card: 'No'
 data.finite.default: 'No'
 data.finite.defs: Yes mathlib4#698 a148d797a1094ab554ad4183a4ad6f130358ef64
@@ -1701,7 +1701,7 @@ data.set.countable: 'No'
 data.set.default: 'No'
 data.set.enumerate: Yes mathlib4#1041 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 data.set.equitable: 'No'
-data.set.finite: 'No'
+data.set.finite: No mathlib4#1734 1126441d6bccf98c81214a0780c73d499f6721fe
 data.set.function: Yes mathlib4#1035 b86832321b586c6ac23ef8cdef6a7a27e42b13bd
 data.set.functor: Yes mathlib4#1178 207cfac9fcd06138865b5d04f7091e46d9320432
 data.set.image: Yes mathlib4#949 3d95492390dc90e34184b13e865f50bc67f30fbb
@@ -2587,7 +2587,7 @@ ring_theory.nakayama: 'No'
 ring_theory.nilpotent: 'No'
 ring_theory.noetherian: 'No'
 ring_theory.non_unital_subsemiring.basic: 'No'
-ring_theory.non_zero_divisors: No mathlib4#1717 1126441d6bccf98c81214a0780c73d499f6721fe
+ring_theory.non_zero_divisors: Yes mathlib4#1717 1126441d6bccf98c81214a0780c73d499f6721fe
 ring_theory.norm: 'No'
 ring_theory.nullstellensatz: 'No'
 ring_theory.ore_localization.basic: 'No'
