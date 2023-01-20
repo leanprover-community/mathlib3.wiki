@@ -1366,7 +1366,7 @@ data.fintype.pi: Yes mathlib4#1602 9003f28797c0664a49e4179487267c494477d853
 data.fintype.powerset: Yes mathlib4#1678 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.prod: Yes mathlib4#1676 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.sigma: Yes mathlib4#1625 9003f28797c0664a49e4179487267c494477d853
-data.fintype.small: No mathlib4#1703 1126441d6bccf98c81214a0780c73d499f6721fe
+data.fintype.small: Yes mathlib4#1703 1126441d6bccf98c81214a0780c73d499f6721fe
 data.fintype.sort: No mathlib4#1690 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.sum: Yes mathlib4#1679 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.units: Yes mathlib4#1696 509de852e1de55e1efa8eacfa11df0823f26f226
@@ -1732,7 +1732,7 @@ data.set.pointwise.big_operators: Yes mathlib4#1651 008205aa645b3f194c1da47025c5
 data.set.pointwise.finite: 'No'
 data.set.pointwise.interval: No mathlib4#1481 a2d2e18906e2b62627646b5d5be856e6a642062f
 data.set.pointwise.iterate: Yes mathlib4#1563 9003f28797c0664a49e4179487267c494477d853
-data.set.pointwise.list_of_fn: No mathlib4#1634 9003f28797c0664a49e4179487267c494477d853
+data.set.pointwise.list_of_fn: Yes mathlib4#1634 9003f28797c0664a49e4179487267c494477d853
 data.set.pointwise.smul: Yes mathlib4#1473 7b78d1776212a91ecc94cf601f83bdcc46b04213
   Only minor fixes to to_additive required
 data.set.pointwise.support: 'No'
@@ -2095,7 +2095,7 @@ linear_algebra.trace: 'No'
 linear_algebra.unitary_group: 'No'
 linear_algebra.vandermonde: 'No'
 logic.basic: Yes _ 1c521b4fb909320eca16b2bb6f8b5b0490b1cb5e
-logic.denumerable: No mathlib4#1682 509de852e1de55e1efa8eacfa11df0823f26f226
+logic.denumerable: Yes mathlib4#1682 509de852e1de55e1efa8eacfa11df0823f26f226
 logic.embedding.basic: Yes mathlib4#700 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 logic.embedding.set: Yes mathlib4#986 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 logic.encodable.basic: Yes mathlib4#1517 7c523cb78f4153682c2929e3006c863bfef463d0
@@ -2125,7 +2125,7 @@ logic.pairwise: Yes mathlib4#622 c4658a649d216f57e99621708b09dcb3dcccbd23
 logic.relation: Yes mathlib4#565 c4658a649d216f57e99621708b09dcb3dcccbd23
 logic.relator: Yes mathlib4#385 c4658a649d216f57e99621708b09dcb3dcccbd23
 logic.small.basic: Yes mathlib4#1079 d012cd09a9b256d870751284dd6a29882b0be105
-logic.small.list: No mathlib4#1701 509de852e1de55e1efa8eacfa11df0823f26f226
+logic.small.list: Yes mathlib4#1701 509de852e1de55e1efa8eacfa11df0823f26f226
 logic.unique: Yes mathlib4#512 c4658a649d216f57e99621708b09dcb3dcccbd23
 measure_theory.card_measurable_space: 'No'
 measure_theory.category.Meas: 'No'
