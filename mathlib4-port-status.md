@@ -306,7 +306,7 @@ algebra.module.default: 'No'
 algebra.module.equiv: 'No'
 algebra.module.hom: Yes mathlib4#1417 134625f523e737f650a6ea7f0c82a6177e45e622
 algebra.module.injective: 'No'
-algebra.module.linear_map: No mathlib4#1587 9003f28797c0664a49e4179487267c494477d853
+algebra.module.linear_map: Yes mathlib4#1587 9003f28797c0664a49e4179487267c494477d853
 algebra.module.localized_module: 'No'
 algebra.module.opposites: 'No'
 algebra.module.pi: Yes mathlib4#1283 a437a2499163d85d670479f69f625f461cc5fef9
