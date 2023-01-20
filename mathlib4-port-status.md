@@ -1294,7 +1294,7 @@ data.fin.tuple.nat_antidiagonal: 'No'
 data.fin.tuple.sort: 'No'
 data.fin.vec_notation: 'No'
 data.fin_enum: Yes mathlib4#1607 9003f28797c0664a49e4179487267c494477d853
-data.finite.basic: 'No'
+data.finite.basic: No mathlib4#1722 1126441d6bccf98c81214a0780c73d499f6721fe
 data.finite.card: 'No'
 data.finite.default: 'No'
 data.finite.defs: Yes mathlib4#698 a148d797a1094ab554ad4183a4ad6f130358ef64
