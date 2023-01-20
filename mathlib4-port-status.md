@@ -1767,7 +1767,7 @@ data.typevec: 'No'
 data.ulift: Yes mathlib4#703 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
 data.vector.basic: Yes mathlib4#1633 9003f28797c0664a49e4179487267c494477d853
 data.vector.mem: No mathlib4#1697 509de852e1de55e1efa8eacfa11df0823f26f226
-data.vector.zip: 'No'
+data.vector.zip: No mathlib4#1705 1126441d6bccf98c81214a0780c73d499f6721fe
 data.vector3: No mathlib4#1204 207cfac9fcd06138865b5d04f7091e46d9320432
 data.zmod.algebra: 'No'
 data.zmod.basic: 'No'
