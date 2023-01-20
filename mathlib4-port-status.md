@@ -72,7 +72,7 @@ algebra.big_operators.nat_antidiagonal: Yes mathlib4#1656 008205aa645b3f194c1da4
 algebra.big_operators.norm_num: 'No'
 algebra.big_operators.option: Yes mathlib4#1653 008205aa645b3f194c1da47025c5f110c8406eab
 algebra.big_operators.order: Yes mathlib4#1673 509de852e1de55e1efa8eacfa11df0823f26f226
-algebra.big_operators.pi: No mathlib4#1687 509de852e1de55e1efa8eacfa11df0823f26f226
+algebra.big_operators.pi: Yes mathlib4#1687 509de852e1de55e1efa8eacfa11df0823f26f226
 algebra.big_operators.ring: Yes mathlib4#1645 008205aa645b3f194c1da47025c5f110c8406eab
 algebra.big_operators.ring_equiv: Yes mathlib4#1647 008205aa645b3f194c1da47025c5f110c8406eab
 algebra.bounds: Yes mathlib4#1452 dd71334db81d0bd444af1ee339a29298bef40734
@@ -1154,7 +1154,7 @@ combinatorics.configuration: 'No'
 combinatorics.derangements.basic: 'No'
 combinatorics.derangements.exponential: 'No'
 combinatorics.derangements.finite: 'No'
-combinatorics.double_counting: 'No'
+combinatorics.double_counting: No mathlib4#1715 1126441d6bccf98c81214a0780c73d499f6721fe
 combinatorics.hales_jewett: No mathlib4#1704 1126441d6bccf98c81214a0780c73d499f6721fe
 combinatorics.hall.basic: 'No'
 combinatorics.hall.finite: 'No'
@@ -2531,7 +2531,7 @@ ring_theory.filtration: 'No'
 ring_theory.finite_presentation: 'No'
 ring_theory.finite_type: 'No'
 ring_theory.finiteness: 'No'
-ring_theory.fintype: No mathlib4#1712 1126441d6bccf98c81214a0780c73d499f6721fe
+ring_theory.fintype: Yes mathlib4#1712 1126441d6bccf98c81214a0780c73d499f6721fe
 ring_theory.flat: 'No'
 ring_theory.fractional_ideal: 'No'
 ring_theory.free_comm_ring: 'No'
