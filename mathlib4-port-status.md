@@ -303,7 +303,7 @@ algebra.module.big_operators: Yes mathlib4#1665 509de852e1de55e1efa8eacfa11df082
 algebra.module.bimodule: 'No'
 algebra.module.dedekind_domain: 'No'
 algebra.module.default: 'No'
-algebra.module.equiv: 'No'
+algebra.module.equiv: No mathlib4#1732 1126441d6bccf98c81214a0780c73d499f6721fe
 algebra.module.hom: Yes mathlib4#1417 134625f523e737f650a6ea7f0c82a6177e45e622
 algebra.module.injective: 'No'
 algebra.module.linear_map: Yes mathlib4#1587 9003f28797c0664a49e4179487267c494477d853
@@ -1529,7 +1529,7 @@ data.nat.digits: 'No'
 data.nat.dist: Yes mathlib4#1023 318fa77a2ba140a221a5b6cabae466ba855c2ffc
 data.nat.even_odd_rec: Yes mathlib4#1148 18a5306c091183ac90884daa9373fa3b178e8607
 data.nat.factorial.basic: Yes mathlib4#1066 d012cd09a9b256d870751284dd6a29882b0be105
-data.nat.factorial.big_operators: No mathlib4#1721 1126441d6bccf98c81214a0780c73d499f6721fe
+data.nat.factorial.big_operators: Yes mathlib4#1721 1126441d6bccf98c81214a0780c73d499f6721fe
 data.nat.factorial.cast: 'No'
 data.nat.factorization.basic: 'No'
 data.nat.factorization.prime_pow: 'No'
@@ -2274,7 +2274,7 @@ number_theory.diophantine_approximation: 'No'
 number_theory.divisors: 'No'
 number_theory.fermat4: 'No'
 number_theory.fermat_psp: 'No'
-number_theory.frobenius_number: No mathlib4#1719 1126441d6bccf98c81214a0780c73d499f6721fe
+number_theory.frobenius_number: Yes mathlib4#1719 1126441d6bccf98c81214a0780c73d499f6721fe
 number_theory.function_field: 'No'
 number_theory.kummer_dedekind: 'No'
 number_theory.l_series: 'No'
