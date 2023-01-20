@@ -2513,7 +2513,7 @@ ring_theory.class_group: 'No'
 ring_theory.congruence: Yes mathlib4#1629 9003f28797c0664a49e4179487267c494477d853
 ring_theory.coprime.basic: Yes mathlib4#899 a95b16cbade0f938fc24abd05412bde1e84bab9b
 ring_theory.coprime.ideal: 'No'
-ring_theory.coprime.lemmas: No mathlib4#1692 509de852e1de55e1efa8eacfa11df0823f26f226
+ring_theory.coprime.lemmas: Yes mathlib4#1692 509de852e1de55e1efa8eacfa11df0823f26f226
 ring_theory.dedekind_domain.S_integer: 'No'
 ring_theory.dedekind_domain.adic_valuation: 'No'
 ring_theory.dedekind_domain.basic: 'No'
