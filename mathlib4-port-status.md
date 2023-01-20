@@ -1930,8 +1930,13 @@ group_theory.specific_groups.alternating: 'No'
 group_theory.specific_groups.cyclic: 'No'
 group_theory.specific_groups.dihedral: 'No'
 group_theory.specific_groups.quaternion: 'No'
+group_theory.subgroup.actions: 'No'
 group_theory.subgroup.basic: 'No'
+group_theory.subgroup.mul_opposite: 'No'
 group_theory.subgroup.pointwise: 'No'
+group_theory.subgroup.saturated: 'No'
+group_theory.subgroup.simple: 'No'
+group_theory.subgroup.zpowers: 'No'
 group_theory.submonoid.basic: Yes mathlib4#1224 207cfac9fcd06138865b5d04f7091e46d9320432
 group_theory.submonoid.center: Yes mathlib4#1315 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
 group_theory.submonoid.centralizer: Yes mathlib4#1324 44b58b42794e5abe2bf86397c38e26b587e07e59
