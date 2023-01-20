@@ -1234,7 +1234,7 @@ control.monad.cont: 'No'
 control.monad.writer: No needs control_laws_tac?
 control.random: No ad hoc port exists
 control.traversable.basic: Yes mathlib4#788 1fc36cc9c8264e6e81253f88be7fb2cb6c92d76a
-control.traversable.default: 'No'
+control.traversable.default: No do not port default files
 control.traversable.derive: 'No'
 control.traversable.equiv: Yes mathlib4#1136 706d88f2b8fdfeb0b22796433d7a6c1a010af9f2
 control.traversable.instances: Yes mathlib4#1393 18a5306c091183ac90884daa9373fa3b178e8607
