@@ -197,7 +197,7 @@ algebra.group.basic: Yes mathlib4#4 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 algebra.group.commutator: Yes mathlib4#582 c4658a649d216f57e99621708b09dcb3dcccbd23
 algebra.group.commute: Yes mathlib4#457 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 algebra.group.conj: Yes mathlib4#1158 0743cc5d9d86bcd1bba10f480e948a257d65056f
-algebra.group.conj_finite: No mathlib4#1737 1126441d6bccf98c81214a0780c73d499f6721fe
+algebra.group.conj_finite: Yes mathlib4#1737 1126441d6bccf98c81214a0780c73d499f6721fe
 algebra.group.default: No do not port default files
 algebra.group.defs: Yes mathlib4#4 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
 algebra.group.ext: Yes mathlib4#850 e574b1a4e891376b0ef974b926da39e05da12a06
