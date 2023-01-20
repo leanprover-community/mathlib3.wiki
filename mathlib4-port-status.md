@@ -1409,7 +1409,7 @@ data.int.succ_pred: Yes mathlib4#1543 9003f28797c0664a49e4179487267c494477d853
 data.int.units: Yes mathlib4#807 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 data.json: 'No'
 data.lazy_list: Yes mathlib4#686 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
-data.lazy_list.basic: 'No'
+data.lazy_list.basic: No mathlib4#1708 509de852e1de55e1efa8eacfa11df0823f26f226
 data.list.alist: Yes mathlib4#1530 9003f28797c0664a49e4179487267c494477d853
 data.list.basic: Yes _ cf9386b56953fb40904843af98b7a80757bbe7f9
 data.list.big_operators.basic: Yes mathlib4#1380 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
