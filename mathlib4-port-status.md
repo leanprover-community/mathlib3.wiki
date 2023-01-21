@@ -1228,7 +1228,7 @@ control.fix: Yes mathlib4#1194 207cfac9fcd06138865b5d04f7091e46d9320432
 control.fold: 'No'
 control.functor: Yes mathlib4#612 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 control.functor.multivariate: No mathlib4#1638 008205aa645b3f194c1da47025c5f110c8406eab
-control.lawful_fix: 'No'
+control.lawful_fix: No mathlib4#1739 1126441d6bccf98c81214a0780c73d499f6721fe
 control.monad.basic: Yes mathlib4#752 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 control.monad.cont: 'No'
 control.monad.writer: No needs control_laws_tac?
@@ -1939,7 +1939,7 @@ group_theory.subgroup.zpowers: 'No'
 group_theory.submonoid.basic: Yes mathlib4#1224 207cfac9fcd06138865b5d04f7091e46d9320432
 group_theory.submonoid.center: Yes mathlib4#1315 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
 group_theory.submonoid.centralizer: Yes mathlib4#1324 44b58b42794e5abe2bf86397c38e26b587e07e59
-group_theory.submonoid.default: 'No'
+group_theory.submonoid.default: No do not port default files
 group_theory.submonoid.inverses: 'No'
 group_theory.submonoid.membership: Yes mathlib4#1699 509de852e1de55e1efa8eacfa11df0823f26f226
 group_theory.submonoid.operations: Yes mathlib4#1281 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
