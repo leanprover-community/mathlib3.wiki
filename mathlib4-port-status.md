@@ -267,7 +267,7 @@ algebra.homology.quasi_iso: 'No'
 algebra.homology.short_exact.abelian: 'No'
 algebra.homology.short_exact.preadditive: 'No'
 algebra.homology.single: 'No'
-algebra.indicator_function: 'No'
+algebra.indicator_function: No mathlib4#1752 2445c98ae4b87eabebdde552593519b9b6dc350c
 algebra.invertible: Yes mathlib4#930 10b4e499f43088dd3bb7b5796184ad5216648ab1
 algebra.is_prime_pow: 'No'
 algebra.jordan.basic: 'No'
