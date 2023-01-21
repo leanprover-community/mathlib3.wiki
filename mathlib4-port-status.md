@@ -1144,7 +1144,7 @@ category_theory.whiskering: Yes mathlib4#1071 d012cd09a9b256d870751284dd6a29882b
 category_theory.with_terminal: 'No'
 category_theory.yoneda: 'No'
 combinatorics.additive.behrend: 'No'
-combinatorics.additive.energy: No mathlib4#1702 509de852e1de55e1efa8eacfa11df0823f26f226
+combinatorics.additive.energy: Yes mathlib4#1702 509de852e1de55e1efa8eacfa11df0823f26f226
 combinatorics.additive.pluennecke_ruzsa: 'No'
 combinatorics.additive.ruzsa_covering: 'No'
 combinatorics.additive.salem_spencer: 'No'
