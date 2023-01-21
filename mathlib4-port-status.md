@@ -1539,7 +1539,7 @@ data.nat.fib: Yes mathlib4#1644 008205aa645b3f194c1da47025c5f110c8406eab
 data.nat.gcd.basic: Yes mathlib4#1183 cf9386b56953fb40904843af98b7a80757bbe7f9
 data.nat.gcd.big_operators: Yes mathlib4#1649 008205aa645b3f194c1da47025c5f110c8406eab
 data.nat.interval: 'No'
-data.nat.lattice: No mathlib4#1751 2445c98ae4b87eabebdde552593519b9b6dc350c
+data.nat.lattice: Yes mathlib4#1751 2445c98ae4b87eabebdde552593519b9b6dc350c
 data.nat.log: Yes mathlib4#1089 3e00d81bdcbf77c8188bbd18f5524ddc3ed8cac6
 data.nat.modeq: Yes mathlib4#1274 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
 data.nat.multiplicity: 'No'
