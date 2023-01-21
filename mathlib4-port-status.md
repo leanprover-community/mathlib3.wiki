@@ -1242,7 +1242,7 @@ control.traversable.instances: Yes mathlib4#1393 18a5306c091183ac90884daa9373fa3
 control.traversable.lemmas: Yes mathlib4#948 3342d1b2178381196f818146ff79bc0e7ccd9e2d
 control.ulift: Yes mathlib4#638 99e8971dc62f1f7ecf693d75e75fbbabd55849de
 control.uliftable: 'No'
-data.W.basic: No mathlib4#1743 2445c98ae4b87eabebdde552593519b9b6dc350c
+data.W.basic: Yes mathlib4#1743 2445c98ae4b87eabebdde552593519b9b6dc350c
 data.W.cardinal: 'No'
 data.W.constructions: 'No'
 data.analysis.filter: 'No'
@@ -1702,7 +1702,7 @@ data.set.countable: 'No'
 data.set.default: 'No'
 data.set.enumerate: Yes mathlib4#1041 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 data.set.equitable: 'No'
-data.set.finite: No mathlib4#1734 1126441d6bccf98c81214a0780c73d499f6721fe
+data.set.finite: Yes mathlib4#1734 1126441d6bccf98c81214a0780c73d499f6721fe
 data.set.function: Yes mathlib4#1035 b86832321b586c6ac23ef8cdef6a7a27e42b13bd
 data.set.functor: Yes mathlib4#1178 207cfac9fcd06138865b5d04f7091e46d9320432
 data.set.image: Yes mathlib4#949 3d95492390dc90e34184b13e865f50bc67f30fbb
@@ -1749,7 +1749,7 @@ data.sigma.default: No do not port default files
 data.sigma.interval: 'No'
 data.sigma.lex: Yes mathlib4#646 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
 data.sigma.order: Yes mathlib4#887 1fc36cc9c8264e6e81253f88be7fb2cb6c92d76a
-data.sign: 'No'
+data.sign: No mathlib4#1744 2445c98ae4b87eabebdde552593519b9b6dc350c
 data.stream.defs: Yes mathlib4#665 39af7d3bf61a98e928812dbc3e16f4ea8b795ca3
 data.stream.init: Yes mathlib4#849 207cfac9fcd06138865b5d04f7091e46d9320432
 data.string.basic: No mathlib4#1054 8a275d92e9f9f3069871cbdf0ddd54b88c17e144
