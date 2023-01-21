@@ -1293,7 +1293,7 @@ data.fin.tuple.default: No do not port default files
 data.fin.tuple.monotone: 'No'
 data.fin.tuple.nat_antidiagonal: 'No'
 data.fin.tuple.sort: 'No'
-data.fin.vec_notation: 'No'
+data.fin.vec_notation: No mathlib4#1741 2445c98ae4b87eabebdde552593519b9b6dc350c
 data.fin_enum: Yes mathlib4#1607 9003f28797c0664a49e4179487267c494477d853
 data.finite.basic: Yes mathlib4#1722 1126441d6bccf98c81214a0780c73d499f6721fe
 data.finite.card: 'No'
