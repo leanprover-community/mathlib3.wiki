@@ -1353,7 +1353,7 @@ data.finsupp.well_founded: 'No'
 data.fintype.array: 'No'
 data.fintype.basic: Yes mathlib4#429 9003f28797c0664a49e4179487267c494477d853 ad hoc
   port exists
-data.fintype.big_operators: No mathlib4#1742 2445c98ae4b87eabebdde552593519b9b6dc350c
+data.fintype.big_operators: Yes mathlib4#1742 2445c98ae4b87eabebdde552593519b9b6dc350c
 data.fintype.card: Yes mathlib4#1668 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.card_embedding: 'No'
 data.fintype.fin: 'No'
