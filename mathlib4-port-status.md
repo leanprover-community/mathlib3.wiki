@@ -1242,7 +1242,7 @@ control.traversable.instances: Yes mathlib4#1393 18a5306c091183ac90884daa9373fa3
 control.traversable.lemmas: Yes mathlib4#948 3342d1b2178381196f818146ff79bc0e7ccd9e2d
 control.ulift: Yes mathlib4#638 99e8971dc62f1f7ecf693d75e75fbbabd55849de
 control.uliftable: 'No'
-data.W.basic: 'No'
+data.W.basic: No mathlib4#1743 2445c98ae4b87eabebdde552593519b9b6dc350c
 data.W.cardinal: 'No'
 data.W.constructions: 'No'
 data.analysis.filter: 'No'
