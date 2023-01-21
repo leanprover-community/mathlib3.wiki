@@ -445,13 +445,13 @@ algebra.star.chsh: 'No'
 algebra.star.free: 'No'
 algebra.star.module: 'No'
 algebra.star.pi: Yes mathlib4#1432 247a102b14f3cebfee126293341af5f6bed00237
-algebra.star.pointwise: 'No'
+algebra.star.pointwise: No mathlib4#1749 2445c98ae4b87eabebdde552593519b9b6dc350c
 algebra.star.prod: Yes mathlib4#1434 247a102b14f3cebfee126293341af5f6bed00237
 algebra.star.self_adjoint: 'No'
 algebra.star.star_alg_hom: 'No'
 algebra.star.subalgebra: 'No'
 algebra.star.unitary: Yes mathlib4#1436 247a102b14f3cebfee126293341af5f6bed00237
-algebra.support: 'No'
+algebra.support: No mathlib4#1747 2445c98ae4b87eabebdde552593519b9b6dc350c
 algebra.symmetrized: 'No'
 algebra.triv_sq_zero_ext: 'No'
 algebra.tropical.basic: Yes mathlib4#1165 9116dd6709f303dcf781632e15fdef382b0fc579
@@ -1325,7 +1325,7 @@ data.finset.pi_induction: 'No'
 data.finset.pimage: 'No'
 data.finset.pointwise: 'No'
 data.finset.powerset: Yes mathlib4#1622 9003f28797c0664a49e4179487267c494477d853
-data.finset.preimage: No mathlib4#1746 2445c98ae4b87eabebdde552593519b9b6dc350c
+data.finset.preimage: Yes mathlib4#1746 2445c98ae4b87eabebdde552593519b9b6dc350c
 data.finset.prod: Yes mathlib4#1599 9003f28797c0664a49e4179487267c494477d853
 data.finset.sigma: Yes mathlib4#1620 9003f28797c0664a49e4179487267c494477d853
 data.finset.slice: 'No'
@@ -2368,7 +2368,7 @@ order.complete_lattice: Yes mathlib4#1053 aba57d4d3dae35460225919dcd82fe91355162
 order.complete_lattice_intervals: Yes mathlib4#1242 207cfac9fcd06138865b5d04f7091e46d9320432
 order.concept: Yes mathlib4#1355 1e05171a5e8cf18d98d9cf7b207540acb044acae
 order.conditionally_complete_lattice.basic: Yes _ 207cfac9fcd06138865b5d04f7091e46d9320432
-order.conditionally_complete_lattice.finset: 'No'
+order.conditionally_complete_lattice.finset: No mathlib4#1748 2445c98ae4b87eabebdde552593519b9b6dc350c
 order.conditionally_complete_lattice.group: Yes mathlib4#1253 46a64b5b4268c594af770c44d9e502afc6a515cb
 order.copy: Yes mathlib4#1202 207cfac9fcd06138865b5d04f7091e46d9320432
 order.countable_dense_linear_order: 'No'
@@ -2382,7 +2382,7 @@ order.extension.well: 'No'
 order.filter.archimedean: 'No'
 order.filter.at_top_bot: 'No'
 order.filter.bases: 'No'
-order.filter.basic: 'No'
+order.filter.basic: No mathlib4#1750 1126441d6bccf98c81214a0780c73d499f6721fe
 order.filter.cofinite: 'No'
 order.filter.countable_Inter: 'No'
 order.filter.curry: 'No'
