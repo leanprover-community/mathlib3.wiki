@@ -451,7 +451,7 @@ algebra.star.self_adjoint: 'No'
 algebra.star.star_alg_hom: 'No'
 algebra.star.subalgebra: 'No'
 algebra.star.unitary: Yes mathlib4#1436 247a102b14f3cebfee126293341af5f6bed00237
-algebra.support: No mathlib4#1747 2445c98ae4b87eabebdde552593519b9b6dc350c
+algebra.support: Yes mathlib4#1747 2445c98ae4b87eabebdde552593519b9b6dc350c
 algebra.symmetrized: 'No'
 algebra.triv_sq_zero_ext: 'No'
 algebra.tropical.basic: Yes mathlib4#1165 9116dd6709f303dcf781632e15fdef382b0fc579
@@ -2368,7 +2368,7 @@ order.complete_lattice: Yes mathlib4#1053 aba57d4d3dae35460225919dcd82fe91355162
 order.complete_lattice_intervals: Yes mathlib4#1242 207cfac9fcd06138865b5d04f7091e46d9320432
 order.concept: Yes mathlib4#1355 1e05171a5e8cf18d98d9cf7b207540acb044acae
 order.conditionally_complete_lattice.basic: Yes _ 207cfac9fcd06138865b5d04f7091e46d9320432
-order.conditionally_complete_lattice.finset: No mathlib4#1748 2445c98ae4b87eabebdde552593519b9b6dc350c
+order.conditionally_complete_lattice.finset: Yes mathlib4#1748 2445c98ae4b87eabebdde552593519b9b6dc350c
 order.conditionally_complete_lattice.group: Yes mathlib4#1253 46a64b5b4268c594af770c44d9e502afc6a515cb
 order.copy: Yes mathlib4#1202 207cfac9fcd06138865b5d04f7091e46d9320432
 order.countable_dense_linear_order: 'No'
