@@ -1252,7 +1252,7 @@ data.bitvec.basic: 'No'
 data.bitvec.core: No mathlib4#1731 1126441d6bccf98c81214a0780c73d499f6721fe
 data.bool.all_any: Yes mathlib4#1357 5a3e819569b0f12cbec59d740a2613018e7b8eec
 data.bool.basic: Yes mathlib4#534 c4658a649d216f57e99621708b09dcb3dcccbd23
-data.bool.count: 'No'
+data.bool.count: No mathlib4#1761 2445c98ae4b87eabebdde552593519b9b6dc350c
 data.bool.set: Yes mathlib4#960 cf9386b56953fb40904843af98b7a80757bbe7f9
 data.bracket: Yes mathlib4#480 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.buffer.basic: 'No'
