@@ -1161,7 +1161,7 @@ combinatorics.hall.basic: 'No'
 combinatorics.hall.finite: 'No'
 combinatorics.hindman: 'No'
 combinatorics.partition: 'No'
-combinatorics.pigeonhole: 'No'
+combinatorics.pigeonhole: No mathlib4#1758 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 combinatorics.quiver.arborescence: Yes mathlib4#997 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 combinatorics.quiver.basic: Yes mathlib4#749 56adee5b5eef9e734d82272918300fca4f3e7cef
 combinatorics.quiver.cast: Yes mathlib4#990 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
@@ -2333,7 +2333,7 @@ number_theory.zsqrtd.to_real: 'No'
 order.antichain: Yes mathlib4#1206 207cfac9fcd06138865b5d04f7091e46d9320432
 order.antisymmetrization: Yes mathlib4#876 f1a2caaf51ef593799107fe9a8d5e411599f3996
 order.atoms: Yes mathlib4#1257 422e70f7ce183d2900c586a8cda8381e788a0c62
-order.atoms.finite: 'No'
+order.atoms.finite: No mathlib4#1756 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 order.basic: Yes mathlib4#348 d4f69d96f3532729da8ebb763f4bc26fcf640f06
 order.boolean_algebra: Yes mathlib4#794 bc7d81beddb3d6c66f71449c5bc76c38cb77cf9e
 order.bounded: Yes mathlib4#1042 aba57d4d3dae35460225919dcd82fe91355162f9
@@ -2439,7 +2439,7 @@ order.monotone.union: Yes mathlib4#1083 d012cd09a9b256d870751284dd6a29882b0be105
 order.omega_complete_partial_order: Yes mathlib4#1168 9116dd6709f303dcf781632e15fdef382b0fc579
 order.ord_continuous: Yes mathlib4#1241 207cfac9fcd06138865b5d04f7091e46d9320432
 order.order_iso_nat: No mathlib4#1753 2445c98ae4b87eabebdde552593519b9b6dc350c
-order.partial_sups: 'No'
+order.partial_sups: No mathlib4#1757 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 order.partition.equipartition: 'No'
 order.partition.finpartition: 'No'
 order.pfilter: 'No'
