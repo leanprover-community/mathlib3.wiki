@@ -1717,13 +1717,13 @@ data.set.intervals.instances: No mathlib4#1068 d012cd09a9b256d870751284dd6a29882
 data.set.intervals.iso_Ioo: Yes mathlib4#1321 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
 data.set.intervals.monoid: Yes mathlib4#1039 aba57d4d3dae35460225919dcd82fe91355162f9
 data.set.intervals.monotone: Yes mathlib4#1294 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
-data.set.intervals.ord_connected: Yes mathlib4#1186 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
-data.set.intervals.ord_connected_component: Yes mathlib4#1303 1e05171a5e8cf18d98d9cf7b207540acb044acae
+data.set.intervals.ord_connected: Yes mathlib4#1186 9003f28797c0664a49e4179487267c494477d853
+data.set.intervals.ord_connected_component: Yes mathlib4#1303 9003f28797c0664a49e4179487267c494477d853
 data.set.intervals.order_iso: Yes mathlib4#1067 d012cd09a9b256d870751284dd6a29882b0be105
 data.set.intervals.pi: Yes mathlib4#1223 207cfac9fcd06138865b5d04f7091e46d9320432
 data.set.intervals.proj_Icc: Yes mathlib4#1051 aba57d4d3dae35460225919dcd82fe91355162f9
 data.set.intervals.surj_on: Yes mathlib4#1064 a59dad53320b73ef180174aae867addd707ef00e
-data.set.intervals.unordered_interval: Yes mathlib4#1062 a59dad53320b73ef180174aae867addd707ef00e
+data.set.intervals.unordered_interval: Yes mathlib4#1062 9003f28797c0664a49e4179487267c494477d853
 data.set.intervals.with_bot_top: Yes mathlib4#1072 d012cd09a9b256d870751284dd6a29882b0be105
 data.set.lattice: Yes mathlib4#1121 b86832321b586c6ac23ef8cdef6a7a27e42b13bd
 data.set.mul_antidiagonal: 'No'
