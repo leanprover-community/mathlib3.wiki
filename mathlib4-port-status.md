@@ -63,7 +63,7 @@ algebra.big_operators.associated: 'No'
 algebra.big_operators.basic: Yes mathlib4#1628 9003f28797c0664a49e4179487267c494477d853
 algebra.big_operators.default: 'No'
 algebra.big_operators.fin: 'No'
-algebra.big_operators.finprod: 'No'
+algebra.big_operators.finprod: No mathlib4#1766 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 algebra.big_operators.finsupp: 'No'
 algebra.big_operators.intervals: 'No'
 algebra.big_operators.multiset.basic: Yes mathlib4#1526 9003f28797c0664a49e4179487267c494477d853
