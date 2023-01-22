@@ -2426,7 +2426,7 @@ order.jordan_holder: 'No'
 order.lattice: Yes mathlib4#642 d6aad9528ddcac270ed35c6f7b5f1d8af25341d6
 order.lattice_intervals: Yes mathlib4#1070 d012cd09a9b256d870751284dd6a29882b0be105
 order.liminf_limsup: 'No'
-order.locally_finite: 'No'
+order.locally_finite: No mathlib4#1754 2445c98ae4b87eabebdde552593519b9b6dc350c
 order.max: Yes mathlib4#567 c4658a649d216f57e99621708b09dcb3dcccbd23
 order.min_max: Yes mathlib4#728 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 order.minimal: 'No'
