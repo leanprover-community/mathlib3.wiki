@@ -1552,7 +1552,7 @@ data.nat.part_enat: 'No'
 data.nat.periodic: 'No'
 data.nat.pow: Yes mathlib4#1050 3e00d81bdcbf77c8188bbd18f5524ddc3ed8cac6
 data.nat.prime: Yes mathlib4#1156 c3291da49cfa65f0d43b094750541c0731edc932
-data.nat.prime_fin: No mathlib4#1759 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
+data.nat.prime_fin: Yes mathlib4#1759 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 data.nat.prime_norm_num: No meta code, do not port directly, instead rewrite the tactic
 data.nat.psub: Yes mathlib4#806 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 data.nat.set: Yes mathlib4#961 cf9386b56953fb40904843af98b7a80757bbe7f9
@@ -2333,7 +2333,7 @@ number_theory.zsqrtd.to_real: 'No'
 order.antichain: Yes mathlib4#1206 207cfac9fcd06138865b5d04f7091e46d9320432
 order.antisymmetrization: Yes mathlib4#876 f1a2caaf51ef593799107fe9a8d5e411599f3996
 order.atoms: Yes mathlib4#1257 422e70f7ce183d2900c586a8cda8381e788a0c62
-order.atoms.finite: No mathlib4#1756 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
+order.atoms.finite: Yes mathlib4#1756 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 order.basic: Yes mathlib4#348 d4f69d96f3532729da8ebb763f4bc26fcf640f06
 order.boolean_algebra: Yes mathlib4#794 bc7d81beddb3d6c66f71449c5bc76c38cb77cf9e
 order.bounded: Yes mathlib4#1042 aba57d4d3dae35460225919dcd82fe91355162f9
