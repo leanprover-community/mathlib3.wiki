@@ -1333,6 +1333,7 @@ data.finset.sort: Yes mathlib4#1675 509de852e1de55e1efa8eacfa11df0823f26f226
 data.finset.sum: Yes mathlib4#1601 9003f28797c0664a49e4179487267c494477d853
 data.finset.sups: No mathlib4#1663 008205aa645b3f194c1da47025c5f110c8406eab
 data.finset.sym: 'No'
+data.finsupp.alist: 'No'
 data.finsupp.antidiagonal: 'No'
 data.finsupp.basic: 'No'
 data.finsupp.big_operators: 'No'
@@ -2441,7 +2442,7 @@ order.ord_continuous: Yes mathlib4#1241 207cfac9fcd06138865b5d04f7091e46d9320432
 order.order_iso_nat: No mathlib4#1753 2445c98ae4b87eabebdde552593519b9b6dc350c
 order.partial_sups: No mathlib4#1757 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 order.partition.equipartition: 'No'
-order.partition.finpartition: 'No'
+order.partition.finpartition: No mathlib4#1765 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 order.pfilter: 'No'
 order.prime_ideal: 'No'
 order.prop_instances: Yes mathlib4#792 70d50ecfd4900dd6d328da39ab7ebd516abe4025
