@@ -1335,7 +1335,7 @@ data.finset.sups: No mathlib4#1663 008205aa645b3f194c1da47025c5f110c8406eab
 data.finset.sym: 'No'
 data.finsupp.alist: 'No'
 data.finsupp.antidiagonal: 'No'
-data.finsupp.basic: 'No'
+data.finsupp.basic: No Please wait for mathlib3#17012
 data.finsupp.big_operators: 'No'
 data.finsupp.default: 'No'
 data.finsupp.defs: No Please wait for mathlib3#18241
