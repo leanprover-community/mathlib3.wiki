@@ -455,7 +455,7 @@ algebra.support: Yes mathlib4#1747 2445c98ae4b87eabebdde552593519b9b6dc350c
 algebra.symmetrized: 'No'
 algebra.triv_sq_zero_ext: 'No'
 algebra.tropical.basic: Yes mathlib4#1165 9116dd6709f303dcf781632e15fdef382b0fc579
-algebra.tropical.big_operators: 'No'
+algebra.tropical.big_operators: No mathlib4#1760 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 algebra.tropical.lattice: Yes mathlib4#1349 6d0adfa76594f304b4650d098273d4366edeb61b
 algebraic_geometry.AffineScheme: 'No'
 algebraic_geometry.Gamma_Spec_adjunction: 'No'
