@@ -1692,7 +1692,7 @@ data.real.sign: Yes mathlib4#1618 9003f28797c0664a49e4179487267c494477d853
 data.real.sqrt: 'No'
 data.rel: Yes mathlib4#1134 706d88f2b8fdfeb0b22796433d7a6c1a010af9f2
 data.semiquot: Yes mathlib4#1275 09597669f02422ed388036273d8848119699c22f
-data.seq.computation: No mathlib4#1216 1f0096e6caa61e9c849ec2adbd227e960e9dff58
+data.seq.computation: Yes mathlib4#1216 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 data.seq.parallel: 'No'
 data.seq.seq: 'No'
 data.seq.wseq: 'No'
@@ -1934,7 +1934,7 @@ group_theory.specific_groups.cyclic: 'No'
 group_theory.specific_groups.dihedral: 'No'
 group_theory.specific_groups.quaternion: 'No'
 group_theory.subgroup.actions: 'No'
-group_theory.subgroup.basic: 'No'
+group_theory.subgroup.basic: No mathlib4#1797 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 group_theory.subgroup.finite: 'No'
 group_theory.subgroup.mul_opposite: 'No'
 group_theory.subgroup.pointwise: 'No'
@@ -2391,7 +2391,7 @@ order.filter.countable_Inter: 'No'
 order.filter.curry: Yes mathlib4#1773 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 order.filter.default: 'No'
 order.filter.ennreal: 'No'
-order.filter.extr: No mathlib4#1785 1f0096e6caa61e9c849ec2adbd227e960e9dff58
+order.filter.extr: Yes mathlib4#1785 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 order.filter.filter_product: 'No'
 order.filter.germ: 'No'
 order.filter.indicator_function: 'No'
