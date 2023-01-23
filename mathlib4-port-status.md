@@ -2387,7 +2387,7 @@ order.filter.bases: 'No'
 order.filter.basic: Yes mathlib4#1750 1126441d6bccf98c81214a0780c73d499f6721fe
 order.filter.cofinite: 'No'
 order.filter.countable_Inter: 'No'
-order.filter.curry: No mathlib4#1773 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
+order.filter.curry: Yes mathlib4#1773 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 order.filter.default: 'No'
 order.filter.ennreal: 'No'
 order.filter.extr: 'No'
