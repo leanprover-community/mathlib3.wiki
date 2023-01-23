@@ -2384,10 +2384,10 @@ order.extension.well: 'No'
 order.filter.archimedean: 'No'
 order.filter.at_top_bot: 'No'
 order.filter.bases: 'No'
-order.filter.basic: No mathlib4#1772 1126441d6bccf98c81214a0780c73d499f6721fe
+order.filter.basic: No mathlib4#1773 1126441d6bccf98c81214a0780c73d499f6721fe
 order.filter.cofinite: 'No'
 order.filter.countable_Inter: 'No'
-order.filter.curry: 'No'
+order.filter.curry: No mathlib4#1773 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 order.filter.default: 'No'
 order.filter.ennreal: 'No'
 order.filter.extr: 'No'
@@ -2401,7 +2401,7 @@ order.filter.n_ary: 'No'
 order.filter.partial: 'No'
 order.filter.pi: 'No'
 order.filter.pointwise: 'No'
-order.filter.prod: No mathlib4#1772 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
+order.filter.prod: No mathlib4#1773 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 order.filter.small_sets: 'No'
 order.filter.ultrafilter: 'No'
 order.filter.zero_and_bounded_at_filter: 'No'
