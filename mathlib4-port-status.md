@@ -445,7 +445,7 @@ algebra.star.chsh: 'No'
 algebra.star.free: 'No'
 algebra.star.module: 'No'
 algebra.star.pi: Yes mathlib4#1432 247a102b14f3cebfee126293341af5f6bed00237
-algebra.star.pointwise: No mathlib4#1749 2445c98ae4b87eabebdde552593519b9b6dc350c
+algebra.star.pointwise: Yes mathlib4#1749 2445c98ae4b87eabebdde552593519b9b6dc350c
 algebra.star.prod: Yes mathlib4#1434 247a102b14f3cebfee126293341af5f6bed00237
 algebra.star.self_adjoint: 'No'
 algebra.star.star_alg_hom: 'No'
@@ -1158,7 +1158,7 @@ combinatorics.derangements.finite: 'No'
 combinatorics.double_counting: Yes mathlib4#1715 1126441d6bccf98c81214a0780c73d499f6721fe
 combinatorics.hales_jewett: No mathlib4#1704 1126441d6bccf98c81214a0780c73d499f6721fe
 combinatorics.hall.basic: 'No'
-combinatorics.hall.finite: No mathlib4#1763 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
+combinatorics.hall.finite: Yes mathlib4#1763 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 combinatorics.hindman: 'No'
 combinatorics.partition: 'No'
 combinatorics.pigeonhole: No mathlib4#1758 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
@@ -1293,7 +1293,7 @@ data.fin.tuple.default: No do not port default files
 data.fin.tuple.monotone: 'No'
 data.fin.tuple.nat_antidiagonal: 'No'
 data.fin.tuple.sort: 'No'
-data.fin.vec_notation: No mathlib4#1741 2445c98ae4b87eabebdde552593519b9b6dc350c
+data.fin.vec_notation: No mathlib4#1745 2445c98ae4b87eabebdde552593519b9b6dc350c
 data.fin_enum: Yes mathlib4#1607 9003f28797c0664a49e4179487267c494477d853
 data.finite.basic: Yes mathlib4#1722 1126441d6bccf98c81214a0780c73d499f6721fe
 data.finite.card: 'No'
@@ -1765,11 +1765,11 @@ data.sym.card: 'No'
 data.sym.sym2: 'No'
 data.tree: 'No'
 data.two_pointing: Yes mathlib4#984 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
-data.typevec: 'No'
+data.typevec: No mathlib4#1216 39af7d3bf61a98e928812dbc3e16f4ea8b795ca3
 data.ulift: Yes mathlib4#703 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
 data.vector.basic: Yes mathlib4#1633 9003f28797c0664a49e4179487267c494477d853
 data.vector.mem: Yes mathlib4#1697 509de852e1de55e1efa8eacfa11df0823f26f226
-data.vector.zip: No mathlib4#1705 1126441d6bccf98c81214a0780c73d499f6721fe
+data.vector.zip: Yes mathlib4#1705 1126441d6bccf98c81214a0780c73d499f6721fe
 data.vector3: No mathlib4#1204 207cfac9fcd06138865b5d04f7091e46d9320432
 data.zmod.algebra: 'No'
 data.zmod.basic: 'No'
@@ -2384,7 +2384,7 @@ order.extension.well: 'No'
 order.filter.archimedean: 'No'
 order.filter.at_top_bot: 'No'
 order.filter.bases: 'No'
-order.filter.basic: No mathlib4#1773 1126441d6bccf98c81214a0780c73d499f6721fe
+order.filter.basic: Yes mathlib4#1750 1126441d6bccf98c81214a0780c73d499f6721fe
 order.filter.cofinite: 'No'
 order.filter.countable_Inter: 'No'
 order.filter.curry: No mathlib4#1773 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
