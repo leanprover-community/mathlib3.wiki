@@ -1691,7 +1691,7 @@ data.real.sign: Yes mathlib4#1618 9003f28797c0664a49e4179487267c494477d853
 data.real.sqrt: 'No'
 data.rel: Yes mathlib4#1134 706d88f2b8fdfeb0b22796433d7a6c1a010af9f2
 data.semiquot: Yes mathlib4#1275 09597669f02422ed388036273d8848119699c22f
-data.seq.computation: No mathlib4#1216 207cfac9fcd06138865b5d04f7091e46d9320432
+data.seq.computation: No mathlib4#1216 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 data.seq.parallel: 'No'
 data.seq.seq: 'No'
 data.seq.wseq: 'No'
@@ -1765,7 +1765,7 @@ data.sym.card: 'No'
 data.sym.sym2: 'No'
 data.tree: 'No'
 data.two_pointing: Yes mathlib4#984 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
-data.typevec: No mathlib4#1216 39af7d3bf61a98e928812dbc3e16f4ea8b795ca3
+data.typevec: 'No'
 data.ulift: Yes mathlib4#703 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
 data.vector.basic: Yes mathlib4#1633 9003f28797c0664a49e4179487267c494477d853
 data.vector.mem: Yes mathlib4#1697 509de852e1de55e1efa8eacfa11df0823f26f226
