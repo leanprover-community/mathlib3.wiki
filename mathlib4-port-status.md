@@ -1905,7 +1905,7 @@ group_theory.group_action.support: Yes mathlib4#1560 9003f28797c0664a49e41794872
 group_theory.group_action.units: Yes mathlib4#878 f1a2caaf51ef593799107fe9a8d5e411599f3996
 group_theory.index: 'No'
 group_theory.is_free_group: 'No'
-group_theory.monoid_localization: 'No'
+group_theory.monoid_localization: No mathlib4#1777 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 group_theory.nielsen_schreier: 'No'
 group_theory.nilpotent: 'No'
 group_theory.noncomm_pi_coprod: 'No'
