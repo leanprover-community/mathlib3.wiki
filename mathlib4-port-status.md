@@ -1398,7 +1398,7 @@ data.int.gcd: Yes mathlib4#1183 d4f69d96f3532729da8ebb763f4bc26fcf640f06
 data.int.interval: 'No'
 data.int.least_greatest: Yes mathlib4#1003 3342d1b2178381196f818146ff79bc0e7ccd9e2d
 data.int.lemmas: Yes mathlib4#1271 09597669f02422ed388036273d8848119699c22f
-data.int.log: 'No'
+data.int.log: No mathlib4#1793 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 data.int.modeq: Yes mathlib4#1285 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
 data.int.nat_prime: Yes mathlib4#1264 422e70f7ce183d2900c586a8cda8381e788a0c62
 data.int.order.basic: Yes mathlib4#584 b86832321b586c6ac23ef8cdef6a7a27e42b13bd
@@ -2383,7 +2383,7 @@ order.disjointed: 'No'
 order.extension.linear: Yes mathlib4#1309 9830a300340708eaa85d477c3fb96dd25f9468a5
 order.extension.well: 'No'
 order.filter.archimedean: 'No'
-order.filter.at_top_bot: 'No'
+order.filter.at_top_bot: No mathlib4#1795 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 order.filter.bases: No mathlib4#1791 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 order.filter.basic: Yes mathlib4#1750 1126441d6bccf98c81214a0780c73d499f6721fe
 order.filter.cofinite: 'No'
