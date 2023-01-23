@@ -209,7 +209,7 @@ algebra.group.prod: Yes mathlib4#968 cf9386b56953fb40904843af98b7a80757bbe7f9
 algebra.group.semiconj: Yes mathlib4#457 a148d797a1094ab554ad4183a4ad6f130358ef64
 algebra.group.type_tags: Yes mathlib4#832 6eb334bd8f3433d5b08ba156b8ec3e6af47e1904
 algebra.group.ulift: Yes mathlib4#906 655994e298904d7e5bbd1e18c95defd7b543eb94
-algebra.group.unique_prods: No mathlib4#1764 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
+algebra.group.unique_prods: Yes mathlib4#1764 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 algebra.group.units: Yes mathlib4#457 0f601d095cdfe465edc51882323d19e6b333c419
 algebra.group.with_one.basic: Yes mathlib4#922 4dc134b97a3de65ef2ed881f3513d56260971562
 algebra.group.with_one.defs: Yes mathlib4#841 e574b1a4e891376b0ef974b926da39e05da12a06
@@ -1161,7 +1161,7 @@ combinatorics.hall.basic: 'No'
 combinatorics.hall.finite: Yes mathlib4#1763 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 combinatorics.hindman: 'No'
 combinatorics.partition: 'No'
-combinatorics.pigeonhole: No mathlib4#1758 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
+combinatorics.pigeonhole: Yes mathlib4#1758 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 combinatorics.quiver.arborescence: Yes mathlib4#997 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 combinatorics.quiver.basic: Yes mathlib4#749 56adee5b5eef9e734d82272918300fca4f3e7cef
 combinatorics.quiver.cast: Yes mathlib4#990 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
@@ -1338,7 +1338,7 @@ data.finsupp.antidiagonal: 'No'
 data.finsupp.basic: No Please wait for mathlib3#17012
 data.finsupp.big_operators: 'No'
 data.finsupp.default: 'No'
-data.finsupp.defs: 'No'
+data.finsupp.defs: No Please wait for mathlib3#18260
 data.finsupp.fin: 'No'
 data.finsupp.fintype: 'No'
 data.finsupp.indicator: 'No'
@@ -2401,7 +2401,7 @@ order.filter.n_ary: 'No'
 order.filter.partial: 'No'
 order.filter.pi: 'No'
 order.filter.pointwise: 'No'
-order.filter.prod: No mathlib4#1773 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
+order.filter.prod: Yes mathlib4#1772 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 order.filter.small_sets: 'No'
 order.filter.ultrafilter: 'No'
 order.filter.zero_and_bounded_at_filter: 'No'
