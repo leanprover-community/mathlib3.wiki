@@ -1267,7 +1267,7 @@ data.complex.exponential: 'No'
 data.complex.exponential_bounds: 'No'
 data.complex.is_R_or_C: 'No'
 data.complex.module: 'No'
-data.countable.basic: No mathlib4#1788 1f0096e6caa61e9c849ec2adbd227e960e9dff58
+data.countable.basic: No mathlib4#1791 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 data.countable.defs: Yes mathlib4#736 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 data.countable.small: Yes mathlib4#1128 bbeb185db4ccee8ed07dc48449414ebfa39cb821
 data.dfinsupp.basic: 'No'
@@ -1478,7 +1478,8 @@ data.multiset.default: 'No'
 data.multiset.finset_ops: Yes mathlib4#1547 9003f28797c0664a49e4179487267c494477d853
 data.multiset.fintype: 'No'
 data.multiset.fold: Yes mathlib4#1548 9003f28797c0664a49e4179487267c494477d853
-data.multiset.functor: No mathlib4#1790 1f0096e6caa61e9c849ec2adbd227e960e9dff58
+data.multiset.functor: No mathlib4#1790 1f0096e6caa61e9c849ec2adbd227e960e9dff58 mathlib4#1790
+  ; WIP; `control_laws_tac` would be useful for this
 data.multiset.interval: 'No'
 data.multiset.lattice: Yes mathlib4#1556 9003f28797c0664a49e4179487267c494477d853
 data.multiset.locally_finite: 'No'
@@ -1700,7 +1701,7 @@ data.set.accumulate: Yes mathlib4#1210 207cfac9fcd06138865b5d04f7091e46d9320432
 data.set.basic: Yes mathlib4#892 b86832321b586c6ac23ef8cdef6a7a27e42b13bd
 data.set.bool_indicator: Yes mathlib4#988 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 data.set.constructions: Yes mathlib4#1585 9003f28797c0664a49e4179487267c494477d853
-data.set.countable: No mathlib4#1788 1f0096e6caa61e9c849ec2adbd227e960e9dff58
+data.set.countable: No mathlib4#1791 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 data.set.default: 'No'
 data.set.enumerate: Yes mathlib4#1041 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 data.set.equitable: 'No'
@@ -1712,7 +1713,7 @@ data.set.intervals.basic: Yes mathlib4#1033 198161d833f2c01498c39c266b0b3dbe2c7a
 data.set.intervals.default: No do not port default files
 data.set.intervals.disjoint: Yes mathlib4#1198 207cfac9fcd06138865b5d04f7091e46d9320432
 data.set.intervals.group: Yes mathlib4#1038 18a5306c091183ac90884daa9373fa3b178e8607
-data.set.intervals.infinite: 'No'
+data.set.intervals.infinite: No mathlib4#1792 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 data.set.intervals.instances: No mathlib4#1068 d012cd09a9b256d870751284dd6a29882b0be105
 data.set.intervals.iso_Ioo: Yes mathlib4#1321 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
 data.set.intervals.monoid: Yes mathlib4#1039 aba57d4d3dae35460225919dcd82fe91355162f9
@@ -1774,7 +1775,7 @@ data.vector3: No mathlib4#1204 207cfac9fcd06138865b5d04f7091e46d9320432
 data.zmod.algebra: 'No'
 data.zmod.basic: 'No'
 data.zmod.coprime: 'No'
-data.zmod.defs: No mathlib4#1713 1126441d6bccf98c81214a0780c73d499f6721fe
+data.zmod.defs: Yes mathlib4#1713 1126441d6bccf98c81214a0780c73d499f6721fe
 data.zmod.parity: 'No'
 data.zmod.quotient: 'No'
 deprecated.group: Yes mathlib4#1368 5a3e819569b0f12cbec59d740a2613018e7b8eec
@@ -2110,7 +2111,7 @@ logic.equiv.array: No mathlib4#1733 1126441d6bccf98c81214a0780c73d499f6721fe cur
 logic.equiv.basic: Yes mathlib4#631 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 logic.equiv.defs: Yes mathlib4#550 c4658a649d216f57e99621708b09dcb3dcccbd23
 logic.equiv.embedding: Yes mathlib4#1021 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
-logic.equiv.fin: No mathlib4#1788 2445c98ae4b87eabebdde552593519b9b6dc350c
+logic.equiv.fin: No mathlib4#1791 2445c98ae4b87eabebdde552593519b9b6dc350c
 logic.equiv.fintype: 'No'
 logic.equiv.functor: 'No'
 logic.equiv.list: Yes mathlib4#1709 1126441d6bccf98c81214a0780c73d499f6721fe
@@ -2383,7 +2384,7 @@ order.extension.linear: Yes mathlib4#1309 9830a300340708eaa85d477c3fb96dd25f9468
 order.extension.well: 'No'
 order.filter.archimedean: 'No'
 order.filter.at_top_bot: 'No'
-order.filter.bases: 'No'
+order.filter.bases: No mathlib4#1791 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 order.filter.basic: Yes mathlib4#1750 1126441d6bccf98c81214a0780c73d499f6721fe
 order.filter.cofinite: 'No'
 order.filter.countable_Inter: 'No'
