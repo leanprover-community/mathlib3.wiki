@@ -1338,7 +1338,8 @@ data.finsupp.antidiagonal: 'No'
 data.finsupp.basic: No Please wait for mathlib3#17012
 data.finsupp.big_operators: 'No'
 data.finsupp.default: 'No'
-data.finsupp.defs: No Please wait for mathlib3#18260
+data.finsupp.defs: No mathlib4#1807 8631e2d5ea77f6c13054d9151d82b83069680cb1 Please
+  wait for mathlib3#18260
 data.finsupp.fin: 'No'
 data.finsupp.fintype: 'No'
 data.finsupp.indicator: 'No'
@@ -1703,7 +1704,7 @@ data.set.accumulate: Yes mathlib4#1210 207cfac9fcd06138865b5d04f7091e46d9320432
 data.set.basic: Yes mathlib4#892 b86832321b586c6ac23ef8cdef6a7a27e42b13bd
 data.set.bool_indicator: Yes mathlib4#988 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 data.set.constructions: Yes mathlib4#1585 9003f28797c0664a49e4179487267c494477d853
-data.set.countable: No mathlib4#1804 1f0096e6caa61e9c849ec2adbd227e960e9dff58
+data.set.countable: Yes mathlib4#1788 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 data.set.default: 'No'
 data.set.enumerate: Yes mathlib4#1041 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 data.set.equitable: 'No'
@@ -1715,7 +1716,7 @@ data.set.intervals.basic: Yes mathlib4#1033 198161d833f2c01498c39c266b0b3dbe2c7a
 data.set.intervals.default: No do not port default files
 data.set.intervals.disjoint: Yes mathlib4#1198 207cfac9fcd06138865b5d04f7091e46d9320432
 data.set.intervals.group: Yes mathlib4#1038 18a5306c091183ac90884daa9373fa3b178e8607
-data.set.intervals.infinite: No mathlib4#1792 1f0096e6caa61e9c849ec2adbd227e960e9dff58
+data.set.intervals.infinite: Yes mathlib4#1792 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 data.set.intervals.instances: No mathlib4#1068 d012cd09a9b256d870751284dd6a29882b0be105
 data.set.intervals.iso_Ioo: Yes mathlib4#1321 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
 data.set.intervals.monoid: Yes mathlib4#1039 aba57d4d3dae35460225919dcd82fe91355162f9
