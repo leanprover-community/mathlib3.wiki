@@ -2444,7 +2444,7 @@ order.monotone.odd: Yes mathlib4#1162 9116dd6709f303dcf781632e15fdef382b0fc579
 order.monotone.union: Yes mathlib4#1083 d012cd09a9b256d870751284dd6a29882b0be105
 order.omega_complete_partial_order: Yes mathlib4#1168 9116dd6709f303dcf781632e15fdef382b0fc579
 order.ord_continuous: Yes mathlib4#1241 207cfac9fcd06138865b5d04f7091e46d9320432
-order.order_iso_nat: No mathlib4#1753 2445c98ae4b87eabebdde552593519b9b6dc350c
+order.order_iso_nat: Yes mathlib4#1753 2445c98ae4b87eabebdde552593519b9b6dc350c
 order.partial_sups: No mathlib4#1757 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 order.partition.equipartition: 'No'
 order.partition.finpartition: No mathlib4#1765 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
