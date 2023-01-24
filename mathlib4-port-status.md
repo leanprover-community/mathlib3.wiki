@@ -2401,7 +2401,7 @@ order.filter.lift: 'No'
 order.filter.modeq: 'No'
 order.filter.n_ary: No mathlib4#1786 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 order.filter.partial: 'No'
-order.filter.pi: 'No'
+order.filter.pi: No mathlib4#1802 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 order.filter.pointwise: 'No'
 order.filter.prod: Yes mathlib4#1772 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 order.filter.small_sets: 'No'
