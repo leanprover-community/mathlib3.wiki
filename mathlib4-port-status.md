@@ -1292,7 +1292,7 @@ data.fin.tuple.bubble_sort_induction: 'No'
 data.fin.tuple.default: No do not port default files
 data.fin.tuple.monotone: 'No'
 data.fin.tuple.nat_antidiagonal: 'No'
-data.fin.tuple.sort: No mathlib4#1811 8631e2d5ea77f6c13054d9151d82b83069680cb1
+data.fin.tuple.sort: Yes mathlib4#1811 8631e2d5ea77f6c13054d9151d82b83069680cb1
 data.fin.vec_notation: Yes mathlib4#1741 2445c98ae4b87eabebdde552593519b9b6dc350c
 data.fin_enum: Yes mathlib4#1607 9003f28797c0664a49e4179487267c494477d853
 data.finite.basic: Yes mathlib4#1722 1126441d6bccf98c81214a0780c73d499f6721fe
@@ -2389,7 +2389,7 @@ order.filter.archimedean: 'No'
 order.filter.at_top_bot: Yes mathlib4#1795 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 order.filter.bases: Yes mathlib4#1791 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 order.filter.basic: Yes mathlib4#1750 1126441d6bccf98c81214a0780c73d499f6721fe
-order.filter.cofinite: No mathlib4#1813 8631e2d5ea77f6c13054d9151d82b83069680cb1
+order.filter.cofinite: Yes mathlib4#1813 8631e2d5ea77f6c13054d9151d82b83069680cb1
 order.filter.countable_Inter: Yes mathlib4#1803 8631e2d5ea77f6c13054d9151d82b83069680cb1
 order.filter.curry: Yes mathlib4#1773 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 order.filter.default: 'No'
@@ -2406,8 +2406,8 @@ order.filter.partial: 'No'
 order.filter.pi: Yes mathlib4#1802 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 order.filter.pointwise: 'No'
 order.filter.prod: Yes mathlib4#1772 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
-order.filter.small_sets: No mathlib4#1810 8631e2d5ea77f6c13054d9151d82b83069680cb1
-order.filter.ultrafilter: 'No'
+order.filter.small_sets: Yes mathlib4#1810 8631e2d5ea77f6c13054d9151d82b83069680cb1
+order.filter.ultrafilter: No mathlib4#1814 8631e2d5ea77f6c13054d9151d82b83069680cb1
 order.filter.zero_and_bounded_at_filter: 'No'
 order.fixed_points: Yes mathlib4#1174 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 order.galois_connection: Yes mathlib4#1099 c5c7e2760814660967bc27f0de95d190a22297f3
