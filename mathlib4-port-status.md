@@ -1229,7 +1229,7 @@ control.equiv_functor.instances: Yes mathlib4#1613 9003f28797c0664a49e4179487267
 control.fix: Yes mathlib4#1194 207cfac9fcd06138865b5d04f7091e46d9320432
 control.fold: 'No'
 control.functor: Yes mathlib4#612 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-control.functor.multivariate: No mathlib4#1638 008205aa645b3f194c1da47025c5f110c8406eab
+control.functor.multivariate: Yes mathlib4#1638 008205aa645b3f194c1da47025c5f110c8406eab
 control.lawful_fix: No mathlib4#1739 1126441d6bccf98c81214a0780c73d499f6721fe
 control.monad.basic: Yes mathlib4#752 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 control.monad.cont: 'No'
@@ -1587,7 +1587,7 @@ data.pfunctor.multivariate.M: 'No'
 data.pfunctor.multivariate.W: 'No'
 data.pfunctor.multivariate.basic: 'No'
 data.pfunctor.univariate.M: 'No'
-data.pfunctor.univariate.basic: 'No'
+data.pfunctor.univariate.basic: No mathlib4#1823 8631e2d5ea77f6c13054d9151d82b83069680cb1
 data.pfunctor.univariate.default: 'No'
 data.pi.algebra: Yes mathlib4#564 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 data.pi.interval: 'No'
@@ -2767,7 +2767,7 @@ topology.algebra.valued_field: 'No'
 topology.algebra.with_zero_topology: 'No'
 topology.bases: 'No'
 topology.basic: 'No'
-topology.bornology.basic: 'No'
+topology.bornology.basic: No mathlib4#1822 8631e2d5ea77f6c13054d9151d82b83069680cb1
 topology.bornology.constructions: 'No'
 topology.bornology.hom: 'No'
 topology.category.Born: 'No'
