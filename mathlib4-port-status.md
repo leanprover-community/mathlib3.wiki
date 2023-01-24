@@ -1697,7 +1697,7 @@ data.rel: Yes mathlib4#1134 706d88f2b8fdfeb0b22796433d7a6c1a010af9f2
 data.semiquot: Yes mathlib4#1275 09597669f02422ed388036273d8848119699c22f
 data.seq.computation: Yes mathlib4#1216 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 data.seq.parallel: 'No'
-data.seq.seq: 'No'
+data.seq.seq: No mathlib4#1808 8631e2d5ea77f6c13054d9151d82b83069680cb1
 data.seq.wseq: 'No'
 data.set.Union_lift: Yes mathlib4#1193 207cfac9fcd06138865b5d04f7091e46d9320432
 data.set.accumulate: Yes mathlib4#1210 207cfac9fcd06138865b5d04f7091e46d9320432
@@ -2391,7 +2391,7 @@ order.filter.at_top_bot: No mathlib4#1795 1f0096e6caa61e9c849ec2adbd227e960e9dff
 order.filter.bases: No mathlib4#1804 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 order.filter.basic: Yes mathlib4#1750 1126441d6bccf98c81214a0780c73d499f6721fe
 order.filter.cofinite: 'No'
-order.filter.countable_Inter: No mathlib4#1803 8631e2d5ea77f6c13054d9151d82b83069680cb1
+order.filter.countable_Inter: Yes mathlib4#1803 8631e2d5ea77f6c13054d9151d82b83069680cb1
 order.filter.curry: Yes mathlib4#1773 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 order.filter.default: 'No'
 order.filter.ennreal: 'No'
