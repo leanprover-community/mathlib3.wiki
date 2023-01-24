@@ -1292,7 +1292,7 @@ data.fin.tuple.bubble_sort_induction: 'No'
 data.fin.tuple.default: No do not port default files
 data.fin.tuple.monotone: 'No'
 data.fin.tuple.nat_antidiagonal: 'No'
-data.fin.tuple.sort: 'No'
+data.fin.tuple.sort: No mathlib4#1811 8631e2d5ea77f6c13054d9151d82b83069680cb1
 data.fin.vec_notation: Yes mathlib4#1741 2445c98ae4b87eabebdde552593519b9b6dc350c
 data.fin_enum: Yes mathlib4#1607 9003f28797c0664a49e4179487267c494477d853
 data.finite.basic: Yes mathlib4#1722 1126441d6bccf98c81214a0780c73d499f6721fe
@@ -1429,7 +1429,7 @@ data.list.duplicate: Yes mathlib4#1465 7b78d1776212a91ecc94cf601f83bdcc46b04213
 data.list.fin_range: Yes mathlib4#1635 9003f28797c0664a49e4179487267c494477d853
 data.list.forall2: Yes mathlib4#1359 5a3e819569b0f12cbec59d740a2613018e7b8eec
 data.list.func: Yes mathlib4#1048 aba57d4d3dae35460225919dcd82fe91355162f9
-data.list.indexes: 'No'
+data.list.indexes: No mathlib4#1812 8631e2d5ea77f6c13054d9151d82b83069680cb1
 data.list.infix: Yes mathlib4#1350 6d0adfa76594f304b4650d098273d4366edeb61b
 data.list.intervals: No mathlib4#1479 7b78d1776212a91ecc94cf601f83bdcc46b04213
 data.list.join: Yes mathlib4#1395 18a5306c091183ac90884daa9373fa3b178e8607
@@ -1706,7 +1706,7 @@ data.set.constructions: Yes mathlib4#1585 9003f28797c0664a49e4179487267c494477d8
 data.set.countable: Yes mathlib4#1788 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 data.set.default: 'No'
 data.set.enumerate: Yes mathlib4#1041 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
-data.set.equitable: No mathlib4#1809 8631e2d5ea77f6c13054d9151d82b83069680cb1
+data.set.equitable: Yes mathlib4#1809 8631e2d5ea77f6c13054d9151d82b83069680cb1
 data.set.finite: Yes mathlib4#1734 1126441d6bccf98c81214a0780c73d499f6721fe
 data.set.function: Yes mathlib4#1035 b86832321b586c6ac23ef8cdef6a7a27e42b13bd
 data.set.functor: Yes mathlib4#1178 207cfac9fcd06138865b5d04f7091e46d9320432
@@ -2389,7 +2389,7 @@ order.filter.archimedean: 'No'
 order.filter.at_top_bot: No mathlib4#1810 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 order.filter.bases: Yes mathlib4#1791 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 order.filter.basic: Yes mathlib4#1750 1126441d6bccf98c81214a0780c73d499f6721fe
-order.filter.cofinite: 'No'
+order.filter.cofinite: No mathlib4#1813 8631e2d5ea77f6c13054d9151d82b83069680cb1
 order.filter.countable_Inter: Yes mathlib4#1803 8631e2d5ea77f6c13054d9151d82b83069680cb1
 order.filter.curry: Yes mathlib4#1773 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 order.filter.default: 'No'
