@@ -425,7 +425,7 @@ algebra.ring.default: No do not port default files
 algebra.ring.defs: Yes mathlib4#655 314d3a578607dbd2eb2481ab15fceeb62b36cbdb
 algebra.ring.divisibility: Yes mathlib4#864 f1a2caaf51ef593799107fe9a8d5e411599f3996
 algebra.ring.equiv: Yes mathlib4#1077 a59dad53320b73ef180174aae867addd707ef00e
-algebra.ring.fin: No mathlib4#1800 1f0096e6caa61e9c849ec2adbd227e960e9dff58
+algebra.ring.fin: Yes mathlib4#1800 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 algebra.ring.idempotents: Yes mathlib4#918 655994e298904d7e5bbd1e18c95defd7b543eb94
 algebra.ring.inj_surj: Yes mathlib4#734 a148d797a1094ab554ad4183a4ad6f130358ef64
 algebra.ring.opposite: Yes mathlib4#977 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
