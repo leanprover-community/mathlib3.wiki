@@ -408,7 +408,7 @@ algebra.polynomial.big_operators: 'No'
 algebra.polynomial.group_ring_action: 'No'
 algebra.punit_instances: Yes mathlib4#1319 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
 algebra.quadratic_discriminant: 'No'
-algebra.quandle: 'No'
+algebra.quandle: No mathlib4#1817 8631e2d5ea77f6c13054d9151d82b83069680cb1
 algebra.quaternion: 'No'
 algebra.quaternion_basis: 'No'
 algebra.quotient: Yes mathlib4#643 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
