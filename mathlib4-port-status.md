@@ -1338,8 +1338,7 @@ data.finsupp.antidiagonal: 'No'
 data.finsupp.basic: No Please wait for mathlib3#17012
 data.finsupp.big_operators: 'No'
 data.finsupp.default: 'No'
-data.finsupp.defs: No mathlib4#1807 8631e2d5ea77f6c13054d9151d82b83069680cb1 Please
-  wait for mathlib3#18260
+data.finsupp.defs: No mathlib4#1807 8631e2d5ea77f6c13054d9151d82b83069680cb1
 data.finsupp.fin: 'No'
 data.finsupp.fintype: 'No'
 data.finsupp.indicator: 'No'
@@ -1414,7 +1413,7 @@ data.is_R_or_C.basic: 'No'
 data.is_R_or_C.lemmas: 'No'
 data.json: 'No'
 data.lazy_list: Yes mathlib4#686 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
-data.lazy_list.basic: No mathlib4#1776 1f0096e6caa61e9c849ec2adbd227e960e9dff58
+data.lazy_list.basic: Yes mathlib4#1776 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 data.list.alist: Yes mathlib4#1530 9003f28797c0664a49e4179487267c494477d853
 data.list.basic: Yes _ cf9386b56953fb40904843af98b7a80757bbe7f9
 data.list.big_operators.basic: Yes mathlib4#1380 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
@@ -1707,7 +1706,7 @@ data.set.constructions: Yes mathlib4#1585 9003f28797c0664a49e4179487267c494477d8
 data.set.countable: Yes mathlib4#1788 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 data.set.default: 'No'
 data.set.enumerate: Yes mathlib4#1041 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
-data.set.equitable: 'No'
+data.set.equitable: No mathlib4#1809 8631e2d5ea77f6c13054d9151d82b83069680cb1
 data.set.finite: Yes mathlib4#1734 1126441d6bccf98c81214a0780c73d499f6721fe
 data.set.function: Yes mathlib4#1035 b86832321b586c6ac23ef8cdef6a7a27e42b13bd
 data.set.functor: Yes mathlib4#1178 207cfac9fcd06138865b5d04f7091e46d9320432
@@ -2387,7 +2386,7 @@ order.disjointed: 'No'
 order.extension.linear: Yes mathlib4#1309 9830a300340708eaa85d477c3fb96dd25f9468a5
 order.extension.well: 'No'
 order.filter.archimedean: 'No'
-order.filter.at_top_bot: No mathlib4#1795 1f0096e6caa61e9c849ec2adbd227e960e9dff58
+order.filter.at_top_bot: No mathlib4#1810 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 order.filter.bases: Yes mathlib4#1791 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 order.filter.basic: Yes mathlib4#1750 1126441d6bccf98c81214a0780c73d499f6721fe
 order.filter.cofinite: 'No'
@@ -2400,14 +2399,14 @@ order.filter.filter_product: 'No'
 order.filter.germ: No mathlib4#1799 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 order.filter.indicator_function: 'No'
 order.filter.interval: 'No'
-order.filter.lift: No mathlib4#1804 8631e2d5ea77f6c13054d9151d82b83069680cb1
+order.filter.lift: No mathlib4#1810 8631e2d5ea77f6c13054d9151d82b83069680cb1
 order.filter.modeq: 'No'
 order.filter.n_ary: Yes mathlib4#1786 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 order.filter.partial: 'No'
 order.filter.pi: No mathlib4#1802 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 order.filter.pointwise: 'No'
 order.filter.prod: Yes mathlib4#1772 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
-order.filter.small_sets: 'No'
+order.filter.small_sets: No mathlib4#1810 8631e2d5ea77f6c13054d9151d82b83069680cb1
 order.filter.ultrafilter: 'No'
 order.filter.zero_and_bounded_at_filter: 'No'
 order.fixed_points: Yes mathlib4#1174 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
