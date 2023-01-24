@@ -1552,7 +1552,7 @@ data.nat.nth: 'No'
 data.nat.order.basic: Yes mathlib4#907 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
 data.nat.order.lemmas: Yes mathlib4#927 2258b40dacd2942571c8ce136215350c702dc78f
 data.nat.pairing: Yes mathlib4#1172 207cfac9fcd06138865b5d04f7091e46d9320432
-data.nat.parity: No mathlib4#1661 9003f28797c0664a49e4179487267c494477d853
+data.nat.parity: No mathlib4#1661 8631e2d5ea77f6c13054d9151d82b83069680cb1
 data.nat.part_enat: 'No'
 data.nat.periodic: 'No'
 data.nat.pow: Yes mathlib4#1050 3e00d81bdcbf77c8188bbd18f5524ddc3ed8cac6
