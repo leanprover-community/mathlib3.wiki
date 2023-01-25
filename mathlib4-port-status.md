@@ -1270,7 +1270,7 @@ data.complex.module: 'No'
 data.countable.basic: Yes mathlib4#1787 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 data.countable.defs: Yes mathlib4#736 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 data.countable.small: Yes mathlib4#1128 bbeb185db4ccee8ed07dc48449414ebfa39cb821
-data.dfinsupp.basic: 'No'
+data.dfinsupp.basic: No mathlib4#1829 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
 data.dfinsupp.interval: 'No'
 data.dfinsupp.lex: 'No'
 data.dfinsupp.multiset: 'No'
