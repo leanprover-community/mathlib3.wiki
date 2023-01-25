@@ -2766,7 +2766,7 @@ topology.algebra.valuation: 'No'
 topology.algebra.valued_field: 'No'
 topology.algebra.with_zero_topology: 'No'
 topology.bases: 'No'
-topology.basic: 'No'
+topology.basic: No mathlib4#1826 8631e2d5ea77f6c13054d9151d82b83069680cb1
 topology.bornology.basic: No mathlib4#1822 8631e2d5ea77f6c13054d9151d82b83069680cb1
 topology.bornology.constructions: 'No'
 topology.bornology.hom: 'No'
