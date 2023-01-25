@@ -1478,7 +1478,7 @@ data.multiset.bind: Yes mathlib4#1537 9003f28797c0664a49e4179487267c494477d853
 data.multiset.dedup: Yes mathlib4#1541 9003f28797c0664a49e4179487267c494477d853
 data.multiset.default: 'No'
 data.multiset.finset_ops: Yes mathlib4#1547 9003f28797c0664a49e4179487267c494477d853
-data.multiset.fintype: 'No'
+data.multiset.fintype: No mathlib4#1828 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
 data.multiset.fold: Yes mathlib4#1548 9003f28797c0664a49e4179487267c494477d853
 data.multiset.functor: No mathlib4#1790 1f0096e6caa61e9c849ec2adbd227e960e9dff58 mathlib4#1790
   ; WIP; `control_laws_tac` would be useful for this
