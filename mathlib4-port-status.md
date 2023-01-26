@@ -1398,7 +1398,7 @@ data.int.div: Yes mathlib4#1011 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 data.int.dvd.basic: Yes mathlib4#996 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 data.int.dvd.pow: Yes mathlib4#1087 b3f25363ae62cb169e72cd6b8b1ac97bacf21ca7
 data.int.gcd: Yes mathlib4#1183 d4f69d96f3532729da8ebb763f4bc26fcf640f06
-data.int.interval: 'No'
+data.int.interval: No mathlib4#1869 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 data.int.least_greatest: Yes mathlib4#1003 3342d1b2178381196f818146ff79bc0e7ccd9e2d
 data.int.lemmas: Yes mathlib4#1271 09597669f02422ed388036273d8848119699c22f
 data.int.log: Yes mathlib4#1793 1f0096e6caa61e9c849ec2adbd227e960e9dff58
@@ -1699,7 +1699,8 @@ data.rel: Yes mathlib4#1134 706d88f2b8fdfeb0b22796433d7a6c1a010af9f2
 data.semiquot: Yes mathlib4#1275 09597669f02422ed388036273d8848119699c22f
 data.seq.computation: Yes mathlib4#1216 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 data.seq.parallel: 'No'
-data.seq.seq: No mathlib4#1808 8631e2d5ea77f6c13054d9151d82b83069680cb1
+data.seq.seq: No mathlib4#1808 8631e2d5ea77f6c13054d9151d82b83069680cb1 merge mathlib#18284
+  first
 data.seq.wseq: 'No'
 data.set.Union_lift: Yes mathlib4#1193 207cfac9fcd06138865b5d04f7091e46d9320432
 data.set.accumulate: Yes mathlib4#1210 207cfac9fcd06138865b5d04f7091e46d9320432
@@ -2770,7 +2771,7 @@ topology.algebra.with_zero_topology: 'No'
 topology.bases: 'No'
 topology.basic: Yes mathlib4#1826 8631e2d5ea77f6c13054d9151d82b83069680cb1
 topology.bornology.basic: Yes mathlib4#1822 8631e2d5ea77f6c13054d9151d82b83069680cb1
-topology.bornology.constructions: No mathlib4#1855 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
+topology.bornology.constructions: Yes mathlib4#1854 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
 topology.bornology.hom: No mathlib4#1855 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
 topology.category.Born: 'No'
 topology.category.CompHaus.basic: 'No'
