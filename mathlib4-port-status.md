@@ -449,7 +449,7 @@ algebra.star.module: 'No'
 algebra.star.pi: Yes mathlib4#1432 247a102b14f3cebfee126293341af5f6bed00237
 algebra.star.pointwise: Yes mathlib4#1749 2445c98ae4b87eabebdde552593519b9b6dc350c
 algebra.star.prod: Yes mathlib4#1434 247a102b14f3cebfee126293341af5f6bed00237
-algebra.star.self_adjoint: 'No'
+algebra.star.self_adjoint: No mathlib4#1860 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 algebra.star.star_alg_hom: 'No'
 algebra.star.subalgebra: 'No'
 algebra.star.unitary: Yes mathlib4#1436 247a102b14f3cebfee126293341af5f6bed00237
@@ -1324,7 +1324,7 @@ data.finset.option: Yes mathlib4#1596 9003f28797c0664a49e4179487267c494477d853
 data.finset.order: Yes mathlib4#1584 9003f28797c0664a49e4179487267c494477d853
 data.finset.pairwise: Yes mathlib4#1624 9003f28797c0664a49e4179487267c494477d853
 data.finset.pi: Yes mathlib4#1590 9003f28797c0664a49e4179487267c494477d853
-data.finset.pi_induction: 'No'
+data.finset.pi_induction: No mathlib4#1859 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 data.finset.pimage: 'No'
 data.finset.pointwise: 'No'
 data.finset.powerset: Yes mathlib4#1622 9003f28797c0664a49e4179487267c494477d853
@@ -1873,7 +1873,7 @@ geometry.manifold.smooth_manifold_with_corners: 'No'
 geometry.manifold.tangent_bundle: 'No'
 geometry.manifold.whitney_embedding: 'No'
 group_theory.abelianization: 'No'
-group_theory.archimedean: No mathlib4#1856 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
+group_theory.archimedean: Yes mathlib4#1856 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 group_theory.commensurable: 'No'
 group_theory.commutator: 'No'
 group_theory.commuting_probability: 'No'
@@ -2640,7 +2640,7 @@ ring_theory.roots_of_unity: 'No'
 ring_theory.simple_module: 'No'
 ring_theory.subring.basic: 'No'
 ring_theory.subring.pointwise: 'No'
-ring_theory.subsemiring.basic: 'No'
+ring_theory.subsemiring.basic: No mathlib4#1862 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 ring_theory.subsemiring.pointwise: 'No'
 ring_theory.tensor_product: 'No'
 ring_theory.trace: 'No'
