@@ -1873,7 +1873,7 @@ geometry.manifold.smooth_manifold_with_corners: 'No'
 geometry.manifold.tangent_bundle: 'No'
 geometry.manifold.whitney_embedding: 'No'
 group_theory.abelianization: 'No'
-group_theory.archimedean: 'No'
+group_theory.archimedean: No mathlib4#1856 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 group_theory.commensurable: 'No'
 group_theory.commutator: 'No'
 group_theory.commuting_probability: 'No'
@@ -1941,10 +1941,10 @@ group_theory.specific_groups.quaternion: 'No'
 group_theory.subgroup.actions: Yes mathlib4#1850 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 group_theory.subgroup.basic: Yes mathlib4#1797 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 group_theory.subgroup.finite: 'No'
-group_theory.subgroup.mul_opposite: 'No'
+group_theory.subgroup.mul_opposite: No mathlib4#1857 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 group_theory.subgroup.pointwise: 'No'
 group_theory.subgroup.saturated: 'No'
-group_theory.subgroup.simple: 'No'
+group_theory.subgroup.simple: No mathlib4#1858 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 group_theory.subgroup.zpowers: Yes mathlib4#1852 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 group_theory.submonoid.basic: Yes mathlib4#1224 207cfac9fcd06138865b5d04f7091e46d9320432
 group_theory.submonoid.center: Yes mathlib4#1315 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
@@ -2769,9 +2769,9 @@ topology.algebra.valued_field: 'No'
 topology.algebra.with_zero_topology: 'No'
 topology.bases: 'No'
 topology.basic: Yes mathlib4#1826 8631e2d5ea77f6c13054d9151d82b83069680cb1
-topology.bornology.basic: No mathlib4#1822 8631e2d5ea77f6c13054d9151d82b83069680cb1
-topology.bornology.constructions: 'No'
-topology.bornology.hom: 'No'
+topology.bornology.basic: No mathlib4#1855 8631e2d5ea77f6c13054d9151d82b83069680cb1
+topology.bornology.constructions: No mathlib4#1855 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
+topology.bornology.hom: No mathlib4#1855 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
 topology.category.Born: 'No'
 topology.category.CompHaus.basic: 'No'
 topology.category.CompHaus.projective: 'No'
