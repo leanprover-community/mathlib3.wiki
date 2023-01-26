@@ -1893,7 +1893,7 @@ group_theory.free_group: No mathlib4#1867 f93c11933efbc3c2f0299e47b8ff83e9b539cb
 group_theory.free_product: 'No'
 group_theory.group_action.basic: Yes mathlib4#1845 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 group_theory.group_action.big_operators: Yes mathlib4#1655 008205aa645b3f194c1da47025c5f110c8406eab
-group_theory.group_action.conj_act: 'No'
+group_theory.group_action.conj_act: No mathlib4#1871 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 group_theory.group_action.default: 'No'
 group_theory.group_action.defs: Yes mathlib4#854 dad7ecf9a1feae63e6e49f07619b7087403fb8d4
 group_theory.group_action.embedding: Yes mathlib4#1277 a437a2499163d85d670479f69f625f461cc5fef9
