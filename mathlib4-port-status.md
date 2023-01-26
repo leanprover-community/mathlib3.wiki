@@ -2769,7 +2769,7 @@ topology.algebra.valued_field: 'No'
 topology.algebra.with_zero_topology: 'No'
 topology.bases: 'No'
 topology.basic: Yes mathlib4#1826 8631e2d5ea77f6c13054d9151d82b83069680cb1
-topology.bornology.basic: No mathlib4#1855 8631e2d5ea77f6c13054d9151d82b83069680cb1
+topology.bornology.basic: Yes mathlib4#1822 8631e2d5ea77f6c13054d9151d82b83069680cb1
 topology.bornology.constructions: No mathlib4#1855 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
 topology.bornology.hom: No mathlib4#1855 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
 topology.category.Born: 'No'
