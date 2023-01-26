@@ -222,7 +222,7 @@ algebra.group_power.order: Yes mathlib4#1043 fc2ed6f838ce7c9b7c7171e58d78eaf7b43
 algebra.group_power.ring: Yes mathlib4#979 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 algebra.group_ring_action.basic: Yes _ 207cfac9fcd06138865b5d04f7091e46d9320432
 algebra.group_ring_action.invariant: 'No'
-algebra.group_ring_action.subobjects: No mathlib4#1849 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
+algebra.group_ring_action.subobjects: Yes mathlib4#1849 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 algebra.group_with_zero.basic: Yes mathlib4#669 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
 algebra.group_with_zero.commute: Yes mathlib4#762 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 algebra.group_with_zero.default: No do not port default files
@@ -1282,7 +1282,7 @@ data.dfinsupp.order: 'No'
 data.dfinsupp.well_founded: 'No'
 data.dlist.basic: Yes mathlib4#616 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 data.dlist.instances: 'No'
-data.enat.basic: No mathlib4#1531 9003f28797c0664a49e4179487267c494477d853
+data.enat.basic: Yes mathlib4#1531 9003f28797c0664a49e4179487267c494477d853
 data.enat.lattice: 'No'
 data.erased: Yes mathlib4#937 10b4e499f43088dd3bb7b5796184ad5216648ab1
 data.fin.basic: Yes mathlib4#84 7c523cb78f4153682c2929e3006c863bfef463d0 mathlib4#1084
@@ -1938,14 +1938,14 @@ group_theory.specific_groups.alternating: 'No'
 group_theory.specific_groups.cyclic: 'No'
 group_theory.specific_groups.dihedral: 'No'
 group_theory.specific_groups.quaternion: 'No'
-group_theory.subgroup.actions: No mathlib4#1850 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
+group_theory.subgroup.actions: Yes mathlib4#1850 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 group_theory.subgroup.basic: Yes mathlib4#1797 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 group_theory.subgroup.finite: 'No'
 group_theory.subgroup.mul_opposite: 'No'
 group_theory.subgroup.pointwise: 'No'
 group_theory.subgroup.saturated: 'No'
 group_theory.subgroup.simple: 'No'
-group_theory.subgroup.zpowers: No mathlib4#1852 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
+group_theory.subgroup.zpowers: Yes mathlib4#1852 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 group_theory.submonoid.basic: Yes mathlib4#1224 207cfac9fcd06138865b5d04f7091e46d9320432
 group_theory.submonoid.center: Yes mathlib4#1315 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
 group_theory.submonoid.centralizer: Yes mathlib4#1324 44b58b42794e5abe2bf86397c38e26b587e07e59
