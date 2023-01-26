@@ -1360,7 +1360,7 @@ data.fintype.basic: Yes mathlib4#429 9003f28797c0664a49e4179487267c494477d853 ad
 data.fintype.big_operators: Yes mathlib4#1742 2445c98ae4b87eabebdde552593519b9b6dc350c
 data.fintype.card: Yes mathlib4#1668 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.card_embedding: 'No'
-data.fintype.fin: 'No'
+data.fintype.fin: No mathlib4#1847 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 data.fintype.lattice: Yes mathlib4#1674 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.list: Yes mathlib4#1626 9003f28797c0664a49e4179487267c494477d853
 data.fintype.option: Yes mathlib4#1677 509de852e1de55e1efa8eacfa11df0823f26f226
