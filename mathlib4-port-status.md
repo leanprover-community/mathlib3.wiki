@@ -62,7 +62,7 @@ algebra.associated: Yes mathlib4#1098 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
 algebra.big_operators.associated: 'No'
 algebra.big_operators.basic: Yes mathlib4#1628 9003f28797c0664a49e4179487267c494477d853
 algebra.big_operators.default: 'No'
-algebra.big_operators.fin: 'No'
+algebra.big_operators.fin: No mathlib4#1848 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 algebra.big_operators.finprod: Yes mathlib4#1766 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 algebra.big_operators.finsupp: 'No'
 algebra.big_operators.intervals: 'No'
@@ -1288,7 +1288,7 @@ data.erased: Yes mathlib4#937 10b4e499f43088dd3bb7b5796184ad5216648ab1
 data.fin.basic: Yes mathlib4#84 7c523cb78f4153682c2929e3006c863bfef463d0 mathlib4#1084
   ; waiting for backport of algebraic instances on `fin n` to mathlib3 (https://github.com/leanprover-community/mathlib/pull/18107)
 data.fin.fin2: Yes mathlib4#478 c4658a649d216f57e99621708b09dcb3dcccbd23
-data.fin.interval: No mathlib4#1846 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
+data.fin.interval: Yes mathlib4#1846 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 data.fin.succ_pred: Yes mathlib4#1511 7c523cb78f4153682c2929e3006c863bfef463d0
 data.fin.tuple.basic: Yes mathlib4#1516 008205aa645b3f194c1da47025c5f110c8406eab
 data.fin.tuple.bubble_sort_induction: 'No'
@@ -1360,7 +1360,7 @@ data.fintype.basic: Yes mathlib4#429 9003f28797c0664a49e4179487267c494477d853 ad
 data.fintype.big_operators: Yes mathlib4#1742 2445c98ae4b87eabebdde552593519b9b6dc350c
 data.fintype.card: Yes mathlib4#1668 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.card_embedding: 'No'
-data.fintype.fin: No mathlib4#1847 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
+data.fintype.fin: No mathlib4#1848 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 data.fintype.lattice: Yes mathlib4#1674 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.list: Yes mathlib4#1626 9003f28797c0664a49e4179487267c494477d853
 data.fintype.option: Yes mathlib4#1677 509de852e1de55e1efa8eacfa11df0823f26f226
