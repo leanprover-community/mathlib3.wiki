@@ -1324,7 +1324,7 @@ data.finset.option: Yes mathlib4#1596 9003f28797c0664a49e4179487267c494477d853
 data.finset.order: Yes mathlib4#1584 9003f28797c0664a49e4179487267c494477d853
 data.finset.pairwise: Yes mathlib4#1624 9003f28797c0664a49e4179487267c494477d853
 data.finset.pi: Yes mathlib4#1590 9003f28797c0664a49e4179487267c494477d853
-data.finset.pi_induction: No mathlib4#1859 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
+data.finset.pi_induction: Yes mathlib4#1859 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 data.finset.pimage: 'No'
 data.finset.pointwise: 'No'
 data.finset.powerset: Yes mathlib4#1622 9003f28797c0664a49e4179487267c494477d853
