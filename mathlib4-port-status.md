@@ -1888,7 +1888,7 @@ group_theory.finite_abelian: 'No'
 group_theory.finiteness: 'No'
 group_theory.free_abelian_group: 'No'
 group_theory.free_abelian_group_finsupp: 'No'
-group_theory.free_group: 'No'
+group_theory.free_group: No mathlib4#1867 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 group_theory.free_product: 'No'
 group_theory.group_action.basic: Yes mathlib4#1845 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 group_theory.group_action.big_operators: Yes mathlib4#1655 008205aa645b3f194c1da47025c5f110c8406eab
@@ -1896,7 +1896,7 @@ group_theory.group_action.conj_act: 'No'
 group_theory.group_action.default: 'No'
 group_theory.group_action.defs: Yes mathlib4#854 dad7ecf9a1feae63e6e49f07619b7087403fb8d4
 group_theory.group_action.embedding: Yes mathlib4#1277 a437a2499163d85d670479f69f625f461cc5fef9
-group_theory.group_action.fixing_subgroup: 'No'
+group_theory.group_action.fixing_subgroup: No mathlib4#1868 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 group_theory.group_action.group: Yes mathlib4#1146 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 group_theory.group_action.opposite: Yes mathlib4#1001 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 group_theory.group_action.option: Yes mathlib4#884 f1a2caaf51ef593799107fe9a8d5e411599f3996
