@@ -1898,7 +1898,7 @@ group_theory.group_action.conj_act: Yes mathlib4#1871 f93c11933efbc3c2f0299e47b8
 group_theory.group_action.default: No do not port default files
 group_theory.group_action.defs: Yes mathlib4#854 dad7ecf9a1feae63e6e49f07619b7087403fb8d4
 group_theory.group_action.embedding: Yes mathlib4#1277 a437a2499163d85d670479f69f625f461cc5fef9
-group_theory.group_action.fixing_subgroup: No mathlib4#1888 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
+group_theory.group_action.fixing_subgroup: Yes mathlib4#1868 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 group_theory.group_action.group: Yes mathlib4#1146 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 group_theory.group_action.opposite: Yes mathlib4#1001 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 group_theory.group_action.option: Yes mathlib4#884 f1a2caaf51ef593799107fe9a8d5e411599f3996
@@ -1906,7 +1906,7 @@ group_theory.group_action.pi: Yes mathlib4#1115 bbeb185db4ccee8ed07dc48449414ebf
 group_theory.group_action.prod: Yes mathlib4#1056 aba57d4d3dae35460225919dcd82fe91355162f9
 group_theory.group_action.quotient: 'No'
 group_theory.group_action.sigma: Yes mathlib4#885 f1a2caaf51ef593799107fe9a8d5e411599f3996
-group_theory.group_action.sub_mul_action: No mathlib4#1888 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
+group_theory.group_action.sub_mul_action: Yes mathlib4#1872 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 group_theory.group_action.sub_mul_action.pointwise: 'No'
 group_theory.group_action.sum: Yes mathlib4#882 f1a2caaf51ef593799107fe9a8d5e411599f3996
 group_theory.group_action.support: Yes mathlib4#1560 9003f28797c0664a49e4179487267c494477d853
