@@ -1933,7 +1933,7 @@ group_theory.presented_group: 'No'
 group_theory.quotient_group: 'No'
 group_theory.schreier: 'No'
 group_theory.schur_zassenhaus: 'No'
-group_theory.semidirect_product: 'No'
+group_theory.semidirect_product: No mathlib4#1878 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 group_theory.solvable: 'No'
 group_theory.specific_groups.alternating: 'No'
 group_theory.specific_groups.cyclic: 'No'
