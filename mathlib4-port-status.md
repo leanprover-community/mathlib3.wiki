@@ -2849,7 +2849,7 @@ topology.local_extr: 'No'
 topology.local_homeomorph: 'No'
 topology.locally_constant.algebra: 'No'
 topology.locally_constant.basic: 'No'
-topology.locally_finite: 'No'
+topology.locally_finite: No mathlib4#1877 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 topology.maps: No mathlib4#1873 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 topology.metric_space.algebra: 'No'
 topology.metric_space.antilipschitz: 'No'
@@ -2883,7 +2883,7 @@ topology.metric_space.thickened_indicator: 'No'
 topology.nhds_set: No mathlib4#1875 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 topology.noetherian_space: 'No'
 topology.omega_complete_partial_order: 'No'
-topology.order: No mathlib4#1843 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
+topology.order: No mathlib4#1873 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
 topology.order.basic: 'No'
 topology.order.hom.basic: 'No'
 topology.order.hom.esakia: 'No'
