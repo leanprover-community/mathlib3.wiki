@@ -1345,7 +1345,7 @@ data.finsupp.basic: No Please wait for mathlib3#17012
 data.finsupp.big_operators: 'No'
 data.finsupp.default: 'No'
 data.finsupp.defs: Yes mathlib4#1807 8631e2d5ea77f6c13054d9151d82b83069680cb1
-data.finsupp.fin: 'No'
+data.finsupp.fin: No mathlib4#1895 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.finsupp.fintype: 'No'
 data.finsupp.indicator: 'No'
 data.finsupp.interval: 'No'
