@@ -1890,7 +1890,7 @@ group_theory.finite_abelian: 'No'
 group_theory.finiteness: 'No'
 group_theory.free_abelian_group: 'No'
 group_theory.free_abelian_group_finsupp: 'No'
-group_theory.free_group: No mathlib4#1867 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
+group_theory.free_group: Yes mathlib4#1867 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 group_theory.free_product: 'No'
 group_theory.group_action.basic: Yes mathlib4#1845 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 group_theory.group_action.big_operators: Yes mathlib4#1655 008205aa645b3f194c1da47025c5f110c8406eab
@@ -1924,7 +1924,7 @@ group_theory.perm.cycle.basic: 'No'
 group_theory.perm.cycle.concrete: 'No'
 group_theory.perm.cycle.type: 'No'
 group_theory.perm.fin: 'No'
-group_theory.perm.list: No mathlib4#1631 9003f28797c0664a49e4179487267c494477d853
+group_theory.perm.list: Yes mathlib4#1631 9003f28797c0664a49e4179487267c494477d853
 group_theory.perm.option: 'No'
 group_theory.perm.sign: 'No'
 group_theory.perm.subgroup: 'No'
