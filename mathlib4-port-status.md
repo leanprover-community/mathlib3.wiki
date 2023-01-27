@@ -1284,7 +1284,7 @@ data.dfinsupp.well_founded: 'No'
 data.dlist.basic: Yes mathlib4#616 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 data.dlist.instances: 'No'
 data.enat.basic: Yes mathlib4#1531 9003f28797c0664a49e4179487267c494477d853
-data.enat.lattice: 'No'
+data.enat.lattice: No mathlib4#1890 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.erased: Yes mathlib4#937 10b4e499f43088dd3bb7b5796184ad5216648ab1
 data.fin.basic: Yes mathlib4#84 7c523cb78f4153682c2929e3006c863bfef463d0 mathlib4#1084
   ; waiting for backport of algebraic instances on `fin n` to mathlib3 (https://github.com/leanprover-community/mathlib/pull/18107)
@@ -1912,7 +1912,7 @@ group_theory.group_action.sum: Yes mathlib4#882 f1a2caaf51ef593799107fe9a8d5e411
 group_theory.group_action.support: Yes mathlib4#1560 9003f28797c0664a49e4179487267c494477d853
 group_theory.group_action.units: Yes mathlib4#878 f1a2caaf51ef593799107fe9a8d5e411599f3996
 group_theory.index: 'No'
-group_theory.is_free_group: No mathlib4#1889 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+group_theory.is_free_group: Yes mathlib4#1889 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 group_theory.monoid_localization: No mathlib4#1777 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 group_theory.nielsen_schreier: 'No'
 group_theory.nilpotent: 'No'
