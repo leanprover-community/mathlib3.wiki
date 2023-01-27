@@ -1342,7 +1342,7 @@ data.finsupp.antidiagonal: 'No'
 data.finsupp.basic: No Please wait for mathlib3#17012
 data.finsupp.big_operators: 'No'
 data.finsupp.default: 'No'
-data.finsupp.defs: No mathlib4#1807 8631e2d5ea77f6c13054d9151d82b83069680cb1
+data.finsupp.defs: Yes mathlib4#1807 8631e2d5ea77f6c13054d9151d82b83069680cb1
 data.finsupp.fin: 'No'
 data.finsupp.fintype: 'No'
 data.finsupp.indicator: 'No'
@@ -1424,7 +1424,7 @@ data.list.big_operators.basic: Yes mathlib4#1380 26f081a2fb920140ed5bc5cc5344e84
 data.list.big_operators.lemmas: Yes mathlib4#1423 940d371319c6658e526349d2c3e1daeeabfae0fd
 data.list.chain: Yes mathlib4#433 dd71334db81d0bd444af1ee339a29298bef40734
 data.list.count: Yes mathlib4#1410 6afc9b06856ad973f6a2619e3e8a0a8d537a58f2
-data.list.cycle: No mathlib4#1642 008205aa645b3f194c1da47025c5f110c8406eab
+data.list.cycle: Yes mathlib4#1642 008205aa645b3f194c1da47025c5f110c8406eab
 data.list.dedup: Yes mathlib4#1460 6133ae2da6ae6693248bb5451de703f1ef154cc8
 data.list.default: 'No'
 data.list.defs: Yes mathlib4#112 1fc36cc9c8264e6e81253f88be7fb2cb6c92d76a
@@ -1788,7 +1788,7 @@ data.zmod.quotient: 'No'
 deprecated.group: Yes mathlib4#1368 5a3e819569b0f12cbec59d740a2613018e7b8eec
 deprecated.ring: Yes mathlib4#1368 5a3e819569b0f12cbec59d740a2613018e7b8eec
 deprecated.subfield: 'No'
-deprecated.subgroup: No mathlib4#1876 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
+deprecated.subgroup: Yes mathlib4#1876 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 deprecated.submonoid: Yes mathlib4#1666 509de852e1de55e1efa8eacfa11df0823f26f226
 deprecated.subring: 'No'
 dynamics.circle.rotation_number.translation_number: 'No'
@@ -1945,7 +1945,7 @@ group_theory.subgroup.basic: Yes mathlib4#1797 1f0096e6caa61e9c849ec2adbd227e960
 group_theory.subgroup.finite: No mathlib4#1864 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 group_theory.subgroup.mul_opposite: Yes mathlib4#1857 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 group_theory.subgroup.pointwise: 'No'
-group_theory.subgroup.saturated: 'No'
+group_theory.subgroup.saturated: No mathlib4#1884 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 group_theory.subgroup.simple: Yes mathlib4#1858 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 group_theory.subgroup.zpowers: Yes mathlib4#1852 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 group_theory.submonoid.basic: Yes mathlib4#1224 207cfac9fcd06138865b5d04f7091e46d9320432
