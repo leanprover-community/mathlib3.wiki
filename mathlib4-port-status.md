@@ -1801,7 +1801,7 @@ dynamics.fixed_points.topology: 'No'
 dynamics.flow: 'No'
 dynamics.minimal: 'No'
 dynamics.omega_limit: 'No'
-dynamics.periodic_pts: 'No'
+dynamics.periodic_pts: No mathlib4#1887 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 field_theory.abel_ruffini: 'No'
 field_theory.adjoin: 'No'
 field_theory.cardinality: 'No'
@@ -2850,7 +2850,7 @@ topology.local_extr: 'No'
 topology.local_homeomorph: 'No'
 topology.locally_constant.algebra: 'No'
 topology.locally_constant.basic: 'No'
-topology.locally_finite: No mathlib4#1877 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+topology.locally_finite: Yes mathlib4#1877 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 topology.maps: No mathlib4#1873 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 topology.metric_space.algebra: 'No'
 topology.metric_space.antilipschitz: 'No'
