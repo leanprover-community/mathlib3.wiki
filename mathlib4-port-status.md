@@ -309,7 +309,7 @@ algebra.module.hom: Yes mathlib4#1417 134625f523e737f650a6ea7f0c82a6177e45e622
 algebra.module.injective: 'No'
 algebra.module.linear_map: Yes mathlib4#1587 9003f28797c0664a49e4179487267c494477d853
 algebra.module.localized_module: 'No'
-algebra.module.opposites: No mathlib4#1879 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+algebra.module.opposites: Yes mathlib4#1879 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.module.pi: Yes mathlib4#1283 a437a2499163d85d670479f69f625f461cc5fef9
 algebra.module.pid: 'No'
 algebra.module.pointwise_pi: Yes mathlib4#1557 9003f28797c0664a49e4179487267c494477d853
@@ -1769,7 +1769,7 @@ data.sum.interval: 'No'
 data.sum.order: Yes mathlib4#880 f1a2caaf51ef593799107fe9a8d5e411599f3996
 data.sym.basic: Yes mathlib4#1672 509de852e1de55e1efa8eacfa11df0823f26f226
 data.sym.card: 'No'
-data.sym.sym2: No mathlib4#1805 8631e2d5ea77f6c13054d9151d82b83069680cb1
+data.sym.sym2: Yes mathlib4#1805 8631e2d5ea77f6c13054d9151d82b83069680cb1
 data.tree: 'No'
 data.two_pointing: Yes mathlib4#984 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 data.typevec: Yes mathlib4#891 39af7d3bf61a98e928812dbc3e16f4ea8b795ca3
@@ -2880,7 +2880,7 @@ topology.metric_space.pi_nat: 'No'
 topology.metric_space.polish: 'No'
 topology.metric_space.shrinking_lemma: 'No'
 topology.metric_space.thickened_indicator: 'No'
-topology.nhds_set: No mathlib4#1875 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+topology.nhds_set: Yes mathlib4#1875 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 topology.noetherian_space: 'No'
 topology.omega_complete_partial_order: 'No'
 topology.order: No mathlib4#1873 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
