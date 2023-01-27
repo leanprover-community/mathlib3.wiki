@@ -304,7 +304,7 @@ algebra.module.basic: Yes mathlib4#1169 966e0cf0685c9cedf8a3283ac69eef4d5f2eaca2
 algebra.module.big_operators: Yes mathlib4#1665 509de852e1de55e1efa8eacfa11df0823f26f226
 algebra.module.bimodule: 'No'
 algebra.module.dedekind_domain: 'No'
-algebra.module.default: 'No'
+algebra.module.default: No do not port default files
 algebra.module.equiv: Yes mathlib4#1732 1126441d6bccf98c81214a0780c73d499f6721fe
 algebra.module.graded_module: 'No'
 algebra.module.hom: Yes mathlib4#1417 134625f523e737f650a6ea7f0c82a6177e45e622
@@ -1909,7 +1909,7 @@ group_theory.group_action.prod: Yes mathlib4#1056 aba57d4d3dae35460225919dcd82fe
 group_theory.group_action.quotient: 'No'
 group_theory.group_action.sigma: Yes mathlib4#885 f1a2caaf51ef593799107fe9a8d5e411599f3996
 group_theory.group_action.sub_mul_action: Yes mathlib4#1872 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
-group_theory.group_action.sub_mul_action.pointwise: 'No'
+group_theory.group_action.sub_mul_action.pointwise: No mathlib4#1893 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 group_theory.group_action.sum: Yes mathlib4#882 f1a2caaf51ef593799107fe9a8d5e411599f3996
 group_theory.group_action.support: Yes mathlib4#1560 9003f28797c0664a49e4179487267c494477d853
 group_theory.group_action.units: Yes mathlib4#878 f1a2caaf51ef593799107fe9a8d5e411599f3996
