@@ -1905,7 +1905,7 @@ group_theory.group_action.pi: Yes mathlib4#1115 bbeb185db4ccee8ed07dc48449414ebf
 group_theory.group_action.prod: Yes mathlib4#1056 aba57d4d3dae35460225919dcd82fe91355162f9
 group_theory.group_action.quotient: 'No'
 group_theory.group_action.sigma: Yes mathlib4#885 f1a2caaf51ef593799107fe9a8d5e411599f3996
-group_theory.group_action.sub_mul_action: 'No'
+group_theory.group_action.sub_mul_action: No mathlib4#1872 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 group_theory.group_action.sub_mul_action.pointwise: 'No'
 group_theory.group_action.sum: Yes mathlib4#882 f1a2caaf51ef593799107fe9a8d5e411599f3996
 group_theory.group_action.support: Yes mathlib4#1560 9003f28797c0664a49e4179487267c494477d853
