@@ -309,7 +309,7 @@ algebra.module.hom: Yes mathlib4#1417 134625f523e737f650a6ea7f0c82a6177e45e622
 algebra.module.injective: 'No'
 algebra.module.linear_map: Yes mathlib4#1587 9003f28797c0664a49e4179487267c494477d853
 algebra.module.localized_module: 'No'
-algebra.module.opposites: 'No'
+algebra.module.opposites: No mathlib4#1879 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.module.pi: Yes mathlib4#1283 a437a2499163d85d670479f69f625f461cc5fef9
 algebra.module.pid: 'No'
 algebra.module.pointwise_pi: Yes mathlib4#1557 9003f28797c0664a49e4179487267c494477d853
@@ -320,7 +320,7 @@ algebra.module.submodule.bilinear: 'No'
 algebra.module.submodule.lattice: 'No'
 algebra.module.submodule.pointwise: 'No'
 algebra.module.torsion: 'No'
-algebra.module.ulift: 'No'
+algebra.module.ulift: No mathlib4#1880 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.monoid_algebra.basic: 'No'
 algebra.monoid_algebra.degree: 'No'
 algebra.monoid_algebra.grading: 'No'
@@ -1893,7 +1893,7 @@ group_theory.free_group: No mathlib4#1867 f93c11933efbc3c2f0299e47b8ff83e9b539cb
 group_theory.free_product: 'No'
 group_theory.group_action.basic: Yes mathlib4#1845 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 group_theory.group_action.big_operators: Yes mathlib4#1655 008205aa645b3f194c1da47025c5f110c8406eab
-group_theory.group_action.conj_act: No mathlib4#1871 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
+group_theory.group_action.conj_act: Yes mathlib4#1871 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 group_theory.group_action.default: 'No'
 group_theory.group_action.defs: Yes mathlib4#854 dad7ecf9a1feae63e6e49f07619b7087403fb8d4
 group_theory.group_action.embedding: Yes mathlib4#1277 a437a2499163d85d670479f69f625f461cc5fef9
