@@ -1602,7 +1602,7 @@ data.pnat.basic: Yes mathlib4#1144 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 data.pnat.defs: Yes mathlib4#604 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.pnat.factors: No mathlib4#1830 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
 data.pnat.find: Yes mathlib4#1220 207cfac9fcd06138865b5d04f7091e46d9320432
-data.pnat.interval: 'No'
+data.pnat.interval: No mathlib4#1894 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.pnat.prime: Yes mathlib4#1270 09597669f02422ed388036273d8848119699c22f
 data.pnat.xgcd: Yes mathlib4#1408 6afc9b06856ad973f6a2619e3e8a0a8d537a58f2
 data.polynomial.algebra_map: 'No'
