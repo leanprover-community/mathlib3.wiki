@@ -1880,7 +1880,7 @@ group_theory.commutator: 'No'
 group_theory.commuting_probability: 'No'
 group_theory.complement: 'No'
 group_theory.congruence: Yes mathlib4#1316 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
-group_theory.coset: 'No'
+group_theory.coset: No mathlib4#1874 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 group_theory.divisible: 'No'
 group_theory.double_coset: 'No'
 group_theory.eckmann_hilton: Yes mathlib4#626 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
@@ -2850,7 +2850,7 @@ topology.local_homeomorph: 'No'
 topology.locally_constant.algebra: 'No'
 topology.locally_constant.basic: 'No'
 topology.locally_finite: 'No'
-topology.maps: 'No'
+topology.maps: No mathlib4#1873 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 topology.metric_space.algebra: 'No'
 topology.metric_space.antilipschitz: 'No'
 topology.metric_space.baire: 'No'
@@ -2880,7 +2880,7 @@ topology.metric_space.pi_nat: 'No'
 topology.metric_space.polish: 'No'
 topology.metric_space.shrinking_lemma: 'No'
 topology.metric_space.thickened_indicator: 'No'
-topology.nhds_set: 'No'
+topology.nhds_set: No mathlib4#1875 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 topology.noetherian_space: 'No'
 topology.omega_complete_partial_order: 'No'
 topology.order: No mathlib4#1843 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
