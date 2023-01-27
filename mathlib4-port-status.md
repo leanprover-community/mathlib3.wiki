@@ -304,7 +304,7 @@ algebra.module.big_operators: Yes mathlib4#1665 509de852e1de55e1efa8eacfa11df082
 algebra.module.bimodule: 'No'
 algebra.module.dedekind_domain: 'No'
 algebra.module.default: 'No'
-algebra.module.equiv: No mathlib4#1732 1126441d6bccf98c81214a0780c73d499f6721fe
+algebra.module.equiv: Yes mathlib4#1732 1126441d6bccf98c81214a0780c73d499f6721fe
 algebra.module.hom: Yes mathlib4#1417 134625f523e737f650a6ea7f0c82a6177e45e622
 algebra.module.injective: 'No'
 algebra.module.linear_map: Yes mathlib4#1587 9003f28797c0664a49e4179487267c494477d853
@@ -1398,7 +1398,7 @@ data.int.div: Yes mathlib4#1011 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 data.int.dvd.basic: Yes mathlib4#996 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 data.int.dvd.pow: Yes mathlib4#1087 b3f25363ae62cb169e72cd6b8b1ac97bacf21ca7
 data.int.gcd: Yes mathlib4#1183 d4f69d96f3532729da8ebb763f4bc26fcf640f06
-data.int.interval: No mathlib4#1869 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
+data.int.interval: Yes mathlib4#1869 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 data.int.least_greatest: Yes mathlib4#1003 3342d1b2178381196f818146ff79bc0e7ccd9e2d
 data.int.lemmas: Yes mathlib4#1271 09597669f02422ed388036273d8848119699c22f
 data.int.log: Yes mathlib4#1793 1f0096e6caa61e9c849ec2adbd227e960e9dff58
@@ -2636,7 +2636,7 @@ ring_theory.ring_hom.finite_type: 'No'
 ring_theory.ring_hom.integral: 'No'
 ring_theory.ring_hom.surjective: 'No'
 ring_theory.ring_hom_properties: 'No'
-ring_theory.ring_invo: No mathlib4#1276 09597669f02422ed388036273d8848119699c22f
+ring_theory.ring_invo: Yes mathlib4#1276 09597669f02422ed388036273d8848119699c22f
 ring_theory.roots_of_unity: 'No'
 ring_theory.simple_module: 'No'
 ring_theory.subring.basic: 'No'
@@ -2772,7 +2772,7 @@ topology.bases: 'No'
 topology.basic: Yes mathlib4#1826 8631e2d5ea77f6c13054d9151d82b83069680cb1
 topology.bornology.basic: Yes mathlib4#1822 8631e2d5ea77f6c13054d9151d82b83069680cb1
 topology.bornology.constructions: Yes mathlib4#1854 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
-topology.bornology.hom: No mathlib4#1855 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
+topology.bornology.hom: Yes mathlib4#1855 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
 topology.category.Born: 'No'
 topology.category.CompHaus.basic: 'No'
 topology.category.CompHaus.projective: 'No'
