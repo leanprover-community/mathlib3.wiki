@@ -779,6 +779,7 @@ analysis.special_functions.trigonometric.chebyshev: 'No'
 analysis.special_functions.trigonometric.complex: 'No'
 analysis.special_functions.trigonometric.complex_deriv: 'No'
 analysis.special_functions.trigonometric.deriv: 'No'
+analysis.special_functions.trigonometric.euler_sine_prod: 'No'
 analysis.special_functions.trigonometric.inverse: 'No'
 analysis.special_functions.trigonometric.inverse_deriv: 'No'
 analysis.specific_limits.basic: 'No'
@@ -1300,7 +1301,7 @@ data.fin.vec_notation: Yes mathlib4#1741 2445c98ae4b87eabebdde552593519b9b6dc350
 data.fin_enum: Yes mathlib4#1607 9003f28797c0664a49e4179487267c494477d853
 data.finite.basic: Yes mathlib4#1722 1126441d6bccf98c81214a0780c73d499f6721fe
 data.finite.card: 'No'
-data.finite.default: 'No'
+data.finite.default: No do not port default files
 data.finite.defs: Yes mathlib4#698 a148d797a1094ab554ad4183a4ad6f130358ef64
 data.finite.set: Yes mathlib4#1685 509de852e1de55e1efa8eacfa11df0823f26f226
 data.finmap: No mathlib4#1591 9003f28797c0664a49e4179487267c494477d853
