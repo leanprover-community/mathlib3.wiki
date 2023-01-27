@@ -193,6 +193,7 @@ algebra.gcd_monoid.integrally_closed: 'No'
 algebra.gcd_monoid.multiset: Yes mathlib4#1565 9003f28797c0664a49e4179487267c494477d853
 algebra.geom_sum: 'No'
 algebra.graded_monoid: Yes mathlib4#1689 008205aa645b3f194c1da47025c5f110c8406eab
+algebra.graded_mul_action: 'No'
 algebra.group.basic: Yes mathlib4#4 966e0cf0685c9cedf8a3283ac69eef4d5f2eaca2
 algebra.group.commutator: Yes mathlib4#582 c4658a649d216f57e99621708b09dcb3dcccbd23
 algebra.group.commute: Yes mathlib4#457 70d50ecfd4900dd6d328da39ab7ebd516abe4025
@@ -305,6 +306,7 @@ algebra.module.bimodule: 'No'
 algebra.module.dedekind_domain: 'No'
 algebra.module.default: 'No'
 algebra.module.equiv: Yes mathlib4#1732 1126441d6bccf98c81214a0780c73d499f6721fe
+algebra.module.graded_module: 'No'
 algebra.module.hom: Yes mathlib4#1417 134625f523e737f650a6ea7f0c82a6177e45e622
 algebra.module.injective: 'No'
 algebra.module.linear_map: Yes mathlib4#1587 9003f28797c0664a49e4179487267c494477d853
@@ -1557,7 +1559,7 @@ data.nat.order.basic: Yes mathlib4#907 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
 data.nat.order.lemmas: Yes mathlib4#927 2258b40dacd2942571c8ce136215350c702dc78f
 data.nat.pairing: Yes mathlib4#1172 207cfac9fcd06138865b5d04f7091e46d9320432
 data.nat.parity: Yes mathlib4#1661 8631e2d5ea77f6c13054d9151d82b83069680cb1
-data.nat.part_enat: 'No'
+data.nat.part_enat: No mathlib4#1892 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.nat.periodic: 'No'
 data.nat.pow: Yes mathlib4#1050 3e00d81bdcbf77c8188bbd18f5524ddc3ed8cac6
 data.nat.prime: Yes mathlib4#1156 8631e2d5ea77f6c13054d9151d82b83069680cb1
@@ -2417,6 +2419,7 @@ order.fixed_points: Yes mathlib4#1174 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 order.galois_connection: Yes mathlib4#1099 c5c7e2760814660967bc27f0de95d190a22297f3
 order.game_add: Yes mathlib4#645 99e8971dc62f1f7ecf693d75e75fbbabd55849de
 order.grade: Yes mathlib4#1594 9003f28797c0664a49e4179487267c494477d853
+order.height: 'No'
 order.heyting.basic: Yes mathlib4#793 4e42a9d0a79d151ee359c270e498b1a00cc6fa4e
 order.heyting.boundary: Yes mathlib4#844 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 order.heyting.hom: 'No'
@@ -2589,6 +2592,7 @@ ring_theory.localization.integral: 'No'
 ring_theory.localization.inv_submonoid: 'No'
 ring_theory.localization.localization_localization: 'No'
 ring_theory.localization.module: 'No'
+ring_theory.localization.norm: 'No'
 ring_theory.localization.num_denom: 'No'
 ring_theory.localization.submodule: 'No'
 ring_theory.matrix_algebra: 'No'
