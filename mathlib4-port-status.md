@@ -1185,7 +1185,7 @@ combinatorics.set_family.lym: 'No'
 combinatorics.set_family.shadow: 'No'
 combinatorics.simple_graph.acyclic: 'No'
 combinatorics.simple_graph.adj_matrix: 'No'
-combinatorics.simple_graph.basic: 'No'
+combinatorics.simple_graph.basic: No mathlib4#1883 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 combinatorics.simple_graph.clique: 'No'
 combinatorics.simple_graph.coloring: 'No'
 combinatorics.simple_graph.connectivity: 'No'
@@ -1546,7 +1546,7 @@ data.nat.factors: Yes mathlib4#1664 008205aa645b3f194c1da47025c5f110c8406eab
 data.nat.fib: Yes mathlib4#1644 008205aa645b3f194c1da47025c5f110c8406eab
 data.nat.gcd.basic: Yes mathlib4#1183 cf9386b56953fb40904843af98b7a80757bbe7f9
 data.nat.gcd.big_operators: Yes mathlib4#1649 008205aa645b3f194c1da47025c5f110c8406eab
-data.nat.hyperoperation: 'No'
+data.nat.hyperoperation: No mathlib4#1882 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.nat.interval: Yes mathlib4#1838 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
 data.nat.lattice: Yes mathlib4#1751 2445c98ae4b87eabebdde552593519b9b6dc350c
 data.nat.log: Yes mathlib4#1089 3e00d81bdcbf77c8188bbd18f5524ddc3ed8cac6
@@ -1895,7 +1895,7 @@ group_theory.free_product: 'No'
 group_theory.group_action.basic: Yes mathlib4#1845 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 group_theory.group_action.big_operators: Yes mathlib4#1655 008205aa645b3f194c1da47025c5f110c8406eab
 group_theory.group_action.conj_act: Yes mathlib4#1871 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
-group_theory.group_action.default: 'No'
+group_theory.group_action.default: No do not port default files
 group_theory.group_action.defs: Yes mathlib4#854 dad7ecf9a1feae63e6e49f07619b7087403fb8d4
 group_theory.group_action.embedding: Yes mathlib4#1277 a437a2499163d85d670479f69f625f461cc5fef9
 group_theory.group_action.fixing_subgroup: No mathlib4#1868 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
