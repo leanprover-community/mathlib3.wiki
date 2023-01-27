@@ -315,7 +315,7 @@ algebra.module.pid: 'No'
 algebra.module.pointwise_pi: Yes mathlib4#1557 9003f28797c0664a49e4179487267c494477d853
 algebra.module.prod: Yes mathlib4#1282 a437a2499163d85d670479f69f625f461cc5fef9
 algebra.module.projective: 'No'
-algebra.module.submodule.basic: No mathlib4#1888 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+algebra.module.submodule.basic: Yes mathlib4#1888 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.module.submodule.bilinear: 'No'
 algebra.module.submodule.lattice: 'No'
 algebra.module.submodule.pointwise: 'No'
@@ -1284,7 +1284,7 @@ data.dfinsupp.well_founded: 'No'
 data.dlist.basic: Yes mathlib4#616 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 data.dlist.instances: 'No'
 data.enat.basic: Yes mathlib4#1531 9003f28797c0664a49e4179487267c494477d853
-data.enat.lattice: No mathlib4#1890 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+data.enat.lattice: Yes mathlib4#1890 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.erased: Yes mathlib4#937 10b4e499f43088dd3bb7b5796184ad5216648ab1
 data.fin.basic: Yes mathlib4#84 7c523cb78f4153682c2929e3006c863bfef463d0 mathlib4#1084
   ; waiting for backport of algebraic instances on `fin n` to mathlib3 (https://github.com/leanprover-community/mathlib/pull/18107)
