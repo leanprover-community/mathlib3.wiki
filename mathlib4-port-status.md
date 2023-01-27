@@ -192,7 +192,7 @@ algebra.gcd_monoid.finset: Yes mathlib4#1612 9003f28797c0664a49e4179487267c49447
 algebra.gcd_monoid.integrally_closed: 'No'
 algebra.gcd_monoid.multiset: Yes mathlib4#1565 9003f28797c0664a49e4179487267c494477d853
 algebra.geom_sum: 'No'
-algebra.graded_monoid: No mathlib4#1689 008205aa645b3f194c1da47025c5f110c8406eab
+algebra.graded_monoid: Yes mathlib4#1689 008205aa645b3f194c1da47025c5f110c8406eab
 algebra.group.basic: Yes mathlib4#4 966e0cf0685c9cedf8a3283ac69eef4d5f2eaca2
 algebra.group.commutator: Yes mathlib4#582 c4658a649d216f57e99621708b09dcb3dcccbd23
 algebra.group.commute: Yes mathlib4#457 70d50ecfd4900dd6d328da39ab7ebd516abe4025
@@ -1274,7 +1274,7 @@ data.complex.module: 'No'
 data.countable.basic: Yes mathlib4#1787 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 data.countable.defs: Yes mathlib4#736 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 data.countable.small: Yes mathlib4#1128 bbeb185db4ccee8ed07dc48449414ebfa39cb821
-data.dfinsupp.basic: No mathlib4#1829 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
+data.dfinsupp.basic: Yes mathlib4#1829 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
 data.dfinsupp.interval: 'No'
 data.dfinsupp.lex: 'No'
 data.dfinsupp.multiset: 'No'
