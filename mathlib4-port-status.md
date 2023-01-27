@@ -1945,7 +1945,7 @@ group_theory.subgroup.basic: Yes mathlib4#1797 1f0096e6caa61e9c849ec2adbd227e960
 group_theory.subgroup.finite: No mathlib4#1864 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 group_theory.subgroup.mul_opposite: Yes mathlib4#1857 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 group_theory.subgroup.pointwise: 'No'
-group_theory.subgroup.saturated: No mathlib4#1884 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+group_theory.subgroup.saturated: Yes mathlib4#1884 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 group_theory.subgroup.simple: Yes mathlib4#1858 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 group_theory.subgroup.zpowers: Yes mathlib4#1852 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 group_theory.submonoid.basic: Yes mathlib4#1224 207cfac9fcd06138865b5d04f7091e46d9320432
