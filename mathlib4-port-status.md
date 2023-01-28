@@ -319,7 +319,7 @@ algebra.module.prod: Yes mathlib4#1282 a437a2499163d85d670479f69f625f461cc5fef9
 algebra.module.projective: 'No'
 algebra.module.submodule.basic: Yes mathlib4#1888 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.module.submodule.bilinear: 'No'
-algebra.module.submodule.lattice: 'No'
+algebra.module.submodule.lattice: No mathlib4#1898 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.module.submodule.pointwise: 'No'
 algebra.module.torsion: 'No'
 algebra.module.ulift: No mathlib4#1880 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
