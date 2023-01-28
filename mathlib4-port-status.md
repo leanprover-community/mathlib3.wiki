@@ -2798,7 +2798,7 @@ topology.category.TopCommRing: 'No'
 topology.category.UniformSpace: 'No'
 topology.compact_open: 'No'
 topology.connected: 'No'
-topology.constructions: 'No'
+topology.constructions: No mathlib4#1908 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 topology.continuous_function.algebra: 'No'
 topology.continuous_function.basic: 'No'
 topology.continuous_function.bounded: 'No'
@@ -2813,7 +2813,7 @@ topology.continuous_function.t0_sierpinski: 'No'
 topology.continuous_function.units: 'No'
 topology.continuous_function.weierstrass: 'No'
 topology.continuous_function.zero_at_infty: 'No'
-topology.continuous_on: 'No'
+topology.continuous_on: No mathlib4#1908 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 topology.covering: 'No'
 topology.dense_embedding: 'No'
 topology.discrete_quotient: 'No'
@@ -2832,7 +2832,7 @@ topology.homotopy.equiv: 'No'
 topology.homotopy.homotopy_group: 'No'
 topology.homotopy.path: 'No'
 topology.homotopy.product: 'No'
-topology.inseparable: 'No'
+topology.inseparable: No mathlib4#1908 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 topology.instances.add_circle: 'No'
 topology.instances.discrete: 'No'
 topology.instances.ennreal: 'No'
@@ -2850,12 +2850,12 @@ topology.instances.sign: 'No'
 topology.is_locally_homeomorph: 'No'
 topology.list: 'No'
 topology.local_at_target: 'No'
-topology.local_extr: 'No'
+topology.local_extr: No mathlib4#1909 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 topology.local_homeomorph: 'No'
 topology.locally_constant.algebra: 'No'
 topology.locally_constant.basic: 'No'
 topology.locally_finite: Yes mathlib4#1877 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-topology.maps: No mathlib4#1873 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+topology.maps: No mathlib4#1908 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 topology.metric_space.algebra: 'No'
 topology.metric_space.antilipschitz: 'No'
 topology.metric_space.baire: 'No'
@@ -2888,7 +2888,7 @@ topology.metric_space.thickened_indicator: 'No'
 topology.nhds_set: Yes mathlib4#1875 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 topology.noetherian_space: 'No'
 topology.omega_complete_partial_order: 'No'
-topology.order: No mathlib4#1873 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
+topology.order: No mathlib4#1908 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
 topology.order.basic: 'No'
 topology.order.hom.basic: 'No'
 topology.order.hom.esakia: 'No'
