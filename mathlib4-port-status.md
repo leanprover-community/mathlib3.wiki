@@ -1347,7 +1347,7 @@ data.finsupp.default: 'No'
 data.finsupp.defs: Yes mathlib4#1807 8631e2d5ea77f6c13054d9151d82b83069680cb1
 data.finsupp.fin: Yes mathlib4#1895 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.finsupp.fintype: 'No'
-data.finsupp.indicator: 'No'
+data.finsupp.indicator: No mathlib4#1916 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.finsupp.interval: 'No'
 data.finsupp.lex: 'No'
 data.finsupp.multiset: 'No'
@@ -1748,7 +1748,7 @@ data.set.pointwise.iterate: Yes mathlib4#1563 9003f28797c0664a49e4179487267c4944
 data.set.pointwise.list_of_fn: Yes mathlib4#1634 9003f28797c0664a49e4179487267c494477d853
 data.set.pointwise.smul: Yes mathlib4#1473 7b78d1776212a91ecc94cf601f83bdcc46b04213
   Only minor fixes to to_additive required
-data.set.pointwise.support: 'No'
+data.set.pointwise.support: No mathlib4#1915 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.set.prod: Yes mathlib4#1004 27f315c5591c84687852f816d8ef31fe103d03de
 data.set.semiring: Yes mathlib4#1535 9003f28797c0664a49e4179487267c494477d853
 data.set.sigma: Yes mathlib4#982 2258b40dacd2942571c8ce136215350c702dc78f
@@ -2442,7 +2442,7 @@ order.liminf_limsup: 'No'
 order.locally_finite: Yes mathlib4#1754 2445c98ae4b87eabebdde552593519b9b6dc350c
 order.max: Yes mathlib4#567 c4658a649d216f57e99621708b09dcb3dcccbd23
 order.min_max: Yes mathlib4#728 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-order.minimal: 'No'
+order.minimal: No mathlib4#1914 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 order.modular_lattice: Yes mathlib4#1234 207cfac9fcd06138865b5d04f7091e46d9320432
 order.monotone.basic: Yes mathlib4#947 ac5a7cec422c3909db52e13dde2e729657d19b0e
 order.monotone.extension: Yes mathlib4#1262 422e70f7ce183d2900c586a8cda8381e788a0c62
