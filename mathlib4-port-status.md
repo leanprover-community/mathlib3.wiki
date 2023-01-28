@@ -322,7 +322,7 @@ algebra.module.submodule.bilinear: 'No'
 algebra.module.submodule.lattice: No mathlib4#1898 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.module.submodule.pointwise: 'No'
 algebra.module.torsion: 'No'
-algebra.module.ulift: No mathlib4#1880 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+algebra.module.ulift: Yes mathlib4#1880 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.monoid_algebra.basic: 'No'
 algebra.monoid_algebra.degree: 'No'
 algebra.monoid_algebra.grading: 'No'
@@ -2287,7 +2287,7 @@ number_theory.cyclotomic.primitive_roots: 'No'
 number_theory.cyclotomic.rat: 'No'
 number_theory.dioph: 'No'
 number_theory.diophantine_approximation: 'No'
-number_theory.divisors: 'No'
+number_theory.divisors: No mathlib4#1912 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 number_theory.fermat4: 'No'
 number_theory.fermat_psp: 'No'
 number_theory.frobenius_number: Yes mathlib4#1719 1126441d6bccf98c81214a0780c73d499f6721fe
