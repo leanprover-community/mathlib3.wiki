@@ -1353,7 +1353,7 @@ data.finsupp.lex: 'No'
 data.finsupp.multiset: 'No'
 data.finsupp.ne_locus: 'No'
 data.finsupp.order: Yes mathlib4#1891 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-data.finsupp.pointwise: 'No'
+data.finsupp.pointwise: No mathlib4#1917 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.finsupp.pwo: 'No'
 data.finsupp.to_dfinsupp: 'No'
 data.finsupp.well_founded: 'No'
