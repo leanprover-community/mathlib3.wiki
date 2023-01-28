@@ -65,7 +65,7 @@ algebra.big_operators.default: 'No'
 algebra.big_operators.fin: No mathlib4#1848 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 algebra.big_operators.finprod: Yes mathlib4#1766 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 algebra.big_operators.finsupp: No mathlib4#1900 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-algebra.big_operators.intervals: No mathlib4#1901 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+algebra.big_operators.intervals: Yes mathlib4#1901 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.big_operators.multiset.basic: Yes mathlib4#1526 9003f28797c0664a49e4179487267c494477d853
 algebra.big_operators.multiset.lemmas: Yes mathlib4#1536 9003f28797c0664a49e4179487267c494477d853
 algebra.big_operators.nat_antidiagonal: Yes mathlib4#1656 008205aa645b3f194c1da47025c5f110c8406eab
@@ -319,7 +319,7 @@ algebra.module.prod: Yes mathlib4#1282 a437a2499163d85d670479f69f625f461cc5fef9
 algebra.module.projective: 'No'
 algebra.module.submodule.basic: Yes mathlib4#1888 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.module.submodule.bilinear: 'No'
-algebra.module.submodule.lattice: No mathlib4#1898 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+algebra.module.submodule.lattice: Yes mathlib4#1898 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.module.submodule.pointwise: 'No'
 algebra.module.torsion: 'No'
 algebra.module.ulift: Yes mathlib4#1880 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
@@ -2798,7 +2798,7 @@ topology.category.TopCommRing: 'No'
 topology.category.UniformSpace: 'No'
 topology.compact_open: 'No'
 topology.connected: 'No'
-topology.constructions: No mathlib4#1909 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+topology.constructions: No mathlib4#1910 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 topology.continuous_function.algebra: 'No'
 topology.continuous_function.basic: 'No'
 topology.continuous_function.bounded: 'No'
@@ -2813,7 +2813,7 @@ topology.continuous_function.t0_sierpinski: 'No'
 topology.continuous_function.units: 'No'
 topology.continuous_function.weierstrass: 'No'
 topology.continuous_function.zero_at_infty: 'No'
-topology.continuous_on: No mathlib4#1909 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+topology.continuous_on: No mathlib4#1910 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 topology.covering: 'No'
 topology.dense_embedding: 'No'
 topology.discrete_quotient: 'No'
@@ -2855,7 +2855,7 @@ topology.local_homeomorph: 'No'
 topology.locally_constant.algebra: 'No'
 topology.locally_constant.basic: 'No'
 topology.locally_finite: Yes mathlib4#1877 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-topology.maps: No mathlib4#1909 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+topology.maps: No mathlib4#1910 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 topology.metric_space.algebra: 'No'
 topology.metric_space.antilipschitz: 'No'
 topology.metric_space.baire: 'No'
@@ -2888,7 +2888,7 @@ topology.metric_space.thickened_indicator: 'No'
 topology.nhds_set: Yes mathlib4#1875 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 topology.noetherian_space: 'No'
 topology.omega_complete_partial_order: 'No'
-topology.order: No mathlib4#1909 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
+topology.order: No mathlib4#1910 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
 topology.order.basic: 'No'
 topology.order.hom.basic: 'No'
 topology.order.hom.esakia: 'No'
