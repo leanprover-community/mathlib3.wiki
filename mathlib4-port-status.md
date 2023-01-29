@@ -1577,7 +1577,7 @@ data.nat.units: Yes mathlib4#805 2258b40dacd2942571c8ce136215350c702dc78f
 data.nat.upto: Yes mathlib4#1020 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 data.nat.with_bot: Yes mathlib4#1255 966e0cf0685c9cedf8a3283ac69eef4d5f2eaca2
 data.num.basic: Yes mathlib4#607 c4658a649d216f57e99621708b09dcb3dcccbd23
-data.num.bitwise: 'No'
+data.num.bitwise: No mathlib4#1919 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.num.lemmas: 'No'
 data.num.prime: 'No'
 data.opposite: Yes mathlib4#650 99e8971dc62f1f7ecf693d75e75fbbabd55849de
