@@ -2388,7 +2388,7 @@ order.cover: Yes mathlib4#1200 207cfac9fcd06138865b5d04f7091e46d9320432
 order.default: No do not port default files
 order.directed: Yes mathlib4#963 18a5306c091183ac90884daa9373fa3b178e8607
 order.disjoint: Yes mathlib4#773 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-order.disjointed: 'No'
+order.disjointed: No mathlib4#1920 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 order.extension.linear: Yes mathlib4#1309 9830a300340708eaa85d477c3fb96dd25f9468a5
 order.extension.well: 'No'
 order.filter.archimedean: Yes mathlib4#1818 8631e2d5ea77f6c13054d9151d82b83069680cb1
