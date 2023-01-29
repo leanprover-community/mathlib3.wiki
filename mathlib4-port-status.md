@@ -2752,7 +2752,7 @@ topology.algebra.order.field: 'No'
 topology.algebra.order.filter: 'No'
 topology.algebra.order.floor: 'No'
 topology.algebra.order.intermediate_value: 'No'
-topology.algebra.order.left_right: 'No'
+topology.algebra.order.left_right: No mathlib4#1931 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 topology.algebra.order.left_right_lim: 'No'
 topology.algebra.order.liminf_limsup: 'No'
 topology.algebra.order.monotone_continuity: 'No'
