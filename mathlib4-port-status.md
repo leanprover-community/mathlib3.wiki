@@ -271,7 +271,7 @@ algebra.homology.short_exact.preadditive: 'No'
 algebra.homology.single: 'No'
 algebra.indicator_function: Yes mathlib4#1752 2445c98ae4b87eabebdde552593519b9b6dc350c
 algebra.invertible: Yes mathlib4#930 10b4e499f43088dd3bb7b5796184ad5216648ab1
-algebra.is_prime_pow: 'No'
+algebra.is_prime_pow: No mathlib4#1925 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.jordan.basic: 'No'
 algebra.lie.abelian: 'No'
 algebra.lie.base_change: 'No'
