@@ -1334,7 +1334,7 @@ data.finset.powerset: Yes mathlib4#1622 9003f28797c0664a49e4179487267c494477d853
 data.finset.preimage: Yes mathlib4#1746 2445c98ae4b87eabebdde552593519b9b6dc350c
 data.finset.prod: Yes mathlib4#1599 9003f28797c0664a49e4179487267c494477d853
 data.finset.sigma: Yes mathlib4#1620 9003f28797c0664a49e4179487267c494477d853
-data.finset.slice: 'No'
+data.finset.slice: No mathlib4#1928 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.finset.sort: Yes mathlib4#1675 509de852e1de55e1efa8eacfa11df0823f26f226
 data.finset.sum: Yes mathlib4#1601 9003f28797c0664a49e4179487267c494477d853
 data.finset.sups: No mathlib4#1663 008205aa645b3f194c1da47025c5f110c8406eab
