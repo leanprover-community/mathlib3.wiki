@@ -1347,13 +1347,13 @@ data.finsupp.default: 'No'
 data.finsupp.defs: Yes mathlib4#1807 8631e2d5ea77f6c13054d9151d82b83069680cb1
 data.finsupp.fin: Yes mathlib4#1895 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.finsupp.fintype: 'No'
-data.finsupp.indicator: No mathlib4#1916 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+data.finsupp.indicator: Yes mathlib4#1916 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.finsupp.interval: 'No'
 data.finsupp.lex: 'No'
 data.finsupp.multiset: 'No'
 data.finsupp.ne_locus: 'No'
 data.finsupp.order: Yes mathlib4#1891 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-data.finsupp.pointwise: No mathlib4#1917 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+data.finsupp.pointwise: Yes mathlib4#1917 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.finsupp.pwo: 'No'
 data.finsupp.to_dfinsupp: 'No'
 data.finsupp.well_founded: 'No'
@@ -1748,7 +1748,7 @@ data.set.pointwise.iterate: Yes mathlib4#1563 9003f28797c0664a49e4179487267c4944
 data.set.pointwise.list_of_fn: Yes mathlib4#1634 9003f28797c0664a49e4179487267c494477d853
 data.set.pointwise.smul: Yes mathlib4#1473 7b78d1776212a91ecc94cf601f83bdcc46b04213
   Only minor fixes to to_additive required
-data.set.pointwise.support: No mathlib4#1915 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+data.set.pointwise.support: Yes mathlib4#1915 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.set.prod: Yes mathlib4#1004 27f315c5591c84687852f816d8ef31fe103d03de
 data.set.semiring: Yes mathlib4#1535 9003f28797c0664a49e4179487267c494477d853
 data.set.sigma: Yes mathlib4#982 2258b40dacd2942571c8ce136215350c702dc78f
@@ -2287,7 +2287,7 @@ number_theory.cyclotomic.primitive_roots: 'No'
 number_theory.cyclotomic.rat: 'No'
 number_theory.dioph: 'No'
 number_theory.diophantine_approximation: 'No'
-number_theory.divisors: No mathlib4#1912 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+number_theory.divisors: Yes mathlib4#1912 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 number_theory.fermat4: 'No'
 number_theory.fermat_psp: 'No'
 number_theory.frobenius_number: Yes mathlib4#1719 1126441d6bccf98c81214a0780c73d499f6721fe
