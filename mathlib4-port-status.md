@@ -165,7 +165,7 @@ algebra.cubic_discriminant: 'No'
 algebra.default: 'No'
 algebra.direct_limit: 'No'
 algebra.direct_sum.algebra: 'No'
-algebra.direct_sum.basic: 'No'
+algebra.direct_sum.basic: No mathlib4#1923 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.direct_sum.decomposition: 'No'
 algebra.direct_sum.finsupp: 'No'
 algebra.direct_sum.internal: 'No'
