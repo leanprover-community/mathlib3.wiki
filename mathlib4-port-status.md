@@ -64,7 +64,7 @@ algebra.big_operators.basic: Yes mathlib4#1628 9003f28797c0664a49e4179487267c494
 algebra.big_operators.default: 'No'
 algebra.big_operators.fin: No mathlib4#1848 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 algebra.big_operators.finprod: Yes mathlib4#1766 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
-algebra.big_operators.finsupp: No mathlib4#1900 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+algebra.big_operators.finsupp: Yes mathlib4#1900 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.big_operators.intervals: Yes mathlib4#1901 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.big_operators.multiset.basic: Yes mathlib4#1526 9003f28797c0664a49e4179487267c494477d853
 algebra.big_operators.multiset.lemmas: Yes mathlib4#1536 9003f28797c0664a49e4179487267c494477d853
@@ -1909,7 +1909,7 @@ group_theory.group_action.prod: Yes mathlib4#1056 aba57d4d3dae35460225919dcd82fe
 group_theory.group_action.quotient: 'No'
 group_theory.group_action.sigma: Yes mathlib4#885 f1a2caaf51ef593799107fe9a8d5e411599f3996
 group_theory.group_action.sub_mul_action: Yes mathlib4#1872 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
-group_theory.group_action.sub_mul_action.pointwise: No mathlib4#1893 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+group_theory.group_action.sub_mul_action.pointwise: Yes mathlib4#1893 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 group_theory.group_action.sum: Yes mathlib4#882 f1a2caaf51ef593799107fe9a8d5e411599f3996
 group_theory.group_action.support: Yes mathlib4#1560 9003f28797c0664a49e4179487267c494477d853
 group_theory.group_action.units: Yes mathlib4#878 f1a2caaf51ef593799107fe9a8d5e411599f3996
