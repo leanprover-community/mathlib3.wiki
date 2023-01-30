@@ -165,7 +165,7 @@ algebra.cubic_discriminant: 'No'
 algebra.default: 'No'
 algebra.direct_limit: 'No'
 algebra.direct_sum.algebra: 'No'
-algebra.direct_sum.basic: No mathlib4#1923 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+algebra.direct_sum.basic: Yes mathlib4#1923 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.direct_sum.decomposition: 'No'
 algebra.direct_sum.finsupp: 'No'
 algebra.direct_sum.internal: 'No'
@@ -1281,7 +1281,7 @@ data.dfinsupp.interval: 'No'
 data.dfinsupp.lex: 'No'
 data.dfinsupp.multiset: 'No'
 data.dfinsupp.ne_locus: Yes mathlib4#1937 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-data.dfinsupp.order: 'No'
+data.dfinsupp.order: No mathlib4#1942 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.dfinsupp.well_founded: 'No'
 data.dlist.basic: Yes mathlib4#616 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 data.dlist.instances: No mathlib4#1932 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
