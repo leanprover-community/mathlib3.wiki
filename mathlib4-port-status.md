@@ -1341,7 +1341,8 @@ data.finset.sups: No mathlib4#1663 008205aa645b3f194c1da47025c5f110c8406eab
 data.finset.sym: 'No'
 data.finsupp.alist: 'No'
 data.finsupp.antidiagonal: 'No'
-data.finsupp.basic: No Please wait for mathlib3#17012
+data.finsupp.basic: No mathlib4#1949 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c Please
+  wait for mathlib3#17012
 data.finsupp.big_operators: 'No'
 data.finsupp.default: 'No'
 data.finsupp.defs: Yes mathlib4#1807 8631e2d5ea77f6c13054d9151d82b83069680cb1
@@ -1944,7 +1945,7 @@ group_theory.specific_groups.dihedral: 'No'
 group_theory.specific_groups.quaternion: 'No'
 group_theory.subgroup.actions: Yes mathlib4#1850 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 group_theory.subgroup.basic: Yes mathlib4#1797 1f0096e6caa61e9c849ec2adbd227e960e9dff58
-group_theory.subgroup.finite: No mathlib4#1864 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
+group_theory.subgroup.finite: 'No'
 group_theory.subgroup.mul_opposite: Yes mathlib4#1857 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 group_theory.subgroup.pointwise: 'No'
 group_theory.subgroup.saturated: Yes mathlib4#1884 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
