@@ -1184,7 +1184,7 @@ combinatorics.set_family.harris_kleitman: 'No'
 combinatorics.set_family.intersecting: 'No'
 combinatorics.set_family.kleitman: 'No'
 combinatorics.set_family.lym: 'No'
-combinatorics.set_family.shadow: No mathlib4#1938 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+combinatorics.set_family.shadow: Yes mathlib4#1938 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 combinatorics.simple_graph.acyclic: 'No'
 combinatorics.simple_graph.adj_matrix: 'No'
 combinatorics.simple_graph.basic: No mathlib4#1883 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
