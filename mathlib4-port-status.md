@@ -2646,7 +2646,7 @@ ring_theory.roots_of_unity: 'No'
 ring_theory.simple_module: 'No'
 ring_theory.subring.basic: 'No'
 ring_theory.subring.pointwise: 'No'
-ring_theory.subsemiring.basic: No mathlib4#1862 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
+ring_theory.subsemiring.basic: Yes mathlib4#1862 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 ring_theory.subsemiring.pointwise: 'No'
 ring_theory.tensor_product: 'No'
 ring_theory.trace: 'No'
