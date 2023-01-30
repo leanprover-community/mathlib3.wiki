@@ -271,7 +271,7 @@ algebra.homology.short_exact.preadditive: 'No'
 algebra.homology.single: 'No'
 algebra.indicator_function: Yes mathlib4#1752 2445c98ae4b87eabebdde552593519b9b6dc350c
 algebra.invertible: Yes mathlib4#930 10b4e499f43088dd3bb7b5796184ad5216648ab1
-algebra.is_prime_pow: No mathlib4#1925 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+algebra.is_prime_pow: Yes mathlib4#1925 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.jordan.basic: 'No'
 algebra.lie.abelian: 'No'
 algebra.lie.base_change: 'No'
@@ -2406,7 +2406,7 @@ order.filter.germ: No mathlib4#1799 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 order.filter.indicator_function: Yes mathlib4#1821 8631e2d5ea77f6c13054d9151d82b83069680cb1
 order.filter.interval: Yes mathlib4#1820 8631e2d5ea77f6c13054d9151d82b83069680cb1
 order.filter.lift: Yes mathlib4#1804 8631e2d5ea77f6c13054d9151d82b83069680cb1
-order.filter.modeq: No mathlib4#1929 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+order.filter.modeq: Yes mathlib4#1929 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 order.filter.n_ary: Yes mathlib4#1786 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 order.filter.partial: 'No'
 order.filter.pi: Yes mathlib4#1802 1f0096e6caa61e9c849ec2adbd227e960e9dff58
