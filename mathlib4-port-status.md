@@ -1383,7 +1383,7 @@ data.fp.basic: No mathlib4#1467 7b78d1776212a91ecc94cf601f83bdcc46b04213
 data.fun_like.basic: Yes mathlib4#541 a148d797a1094ab554ad4183a4ad6f130358ef64
 data.fun_like.embedding: Yes mathlib4#541 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.fun_like.equiv: Yes mathlib4#541 f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
-data.fun_like.fintype: No mathlib4#1933 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+data.fun_like.fintype: Yes mathlib4#1933 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.hash_map: 'No'
 data.holor: No mathlib4#1669 509de852e1de55e1efa8eacfa11df0823f26f226
 data.int.absolute_value: Yes mathlib4#1289 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
@@ -2442,7 +2442,7 @@ order.liminf_limsup: 'No'
 order.locally_finite: Yes mathlib4#1754 2445c98ae4b87eabebdde552593519b9b6dc350c
 order.max: Yes mathlib4#567 c4658a649d216f57e99621708b09dcb3dcccbd23
 order.min_max: Yes mathlib4#728 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-order.minimal: No mathlib4#1914 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+order.minimal: No mathlib4#1934 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 order.modular_lattice: Yes mathlib4#1234 207cfac9fcd06138865b5d04f7091e46d9320432
 order.monotone.basic: Yes mathlib4#947 ac5a7cec422c3909db52e13dde2e729657d19b0e
 order.monotone.extension: Yes mathlib4#1262 422e70f7ce183d2900c586a8cda8381e788a0c62
@@ -2773,7 +2773,7 @@ topology.algebra.uniform_ring: 'No'
 topology.algebra.valuation: 'No'
 topology.algebra.valued_field: 'No'
 topology.algebra.with_zero_topology: 'No'
-topology.bases: No mathlib4#1913 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+topology.bases: No mathlib4#1934 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 topology.basic: Yes mathlib4#1826 8631e2d5ea77f6c13054d9151d82b83069680cb1
 topology.bornology.basic: Yes mathlib4#1822 8631e2d5ea77f6c13054d9151d82b83069680cb1
 topology.bornology.constructions: Yes mathlib4#1854 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
@@ -2798,7 +2798,7 @@ topology.category.TopCommRing: 'No'
 topology.category.UniformSpace: 'No'
 topology.compact_open: 'No'
 topology.connected: No mathlib4#1934 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-topology.constructions: No mathlib4#1931 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+topology.constructions: No mathlib4#1934 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 topology.continuous_function.algebra: 'No'
 topology.continuous_function.basic: 'No'
 topology.continuous_function.bounded: 'No'
@@ -2813,7 +2813,7 @@ topology.continuous_function.t0_sierpinski: 'No'
 topology.continuous_function.units: 'No'
 topology.continuous_function.weierstrass: 'No'
 topology.continuous_function.zero_at_infty: 'No'
-topology.continuous_on: No mathlib4#1931 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+topology.continuous_on: No mathlib4#1934 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 topology.covering: 'No'
 topology.dense_embedding: 'No'
 topology.discrete_quotient: 'No'
@@ -2855,7 +2855,7 @@ topology.local_homeomorph: 'No'
 topology.locally_constant.algebra: 'No'
 topology.locally_constant.basic: 'No'
 topology.locally_finite: Yes mathlib4#1877 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-topology.maps: No mathlib4#1931 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+topology.maps: No mathlib4#1934 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 topology.metric_space.algebra: 'No'
 topology.metric_space.antilipschitz: 'No'
 topology.metric_space.baire: 'No'
@@ -2888,7 +2888,7 @@ topology.metric_space.thickened_indicator: 'No'
 topology.nhds_set: Yes mathlib4#1875 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 topology.noetherian_space: 'No'
 topology.omega_complete_partial_order: 'No'
-topology.order: No mathlib4#1931 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
+topology.order: No mathlib4#1934 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
 topology.order.basic: 'No'
 topology.order.hom.basic: 'No'
 topology.order.hom.esakia: 'No'
@@ -2932,7 +2932,7 @@ topology.shrinking_lemma: 'No'
 topology.sober: 'No'
 topology.spectral.hom: 'No'
 topology.stone_cech: 'No'
-topology.subset_properties: No mathlib4#1913 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+topology.subset_properties: No mathlib4#1934 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 topology.support: 'No'
 topology.tactic: 'No'
 topology.tietze_extension: 'No'
