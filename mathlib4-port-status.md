@@ -1351,7 +1351,7 @@ data.finsupp.indicator: Yes mathlib4#1916 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef4
 data.finsupp.interval: 'No'
 data.finsupp.lex: 'No'
 data.finsupp.multiset: 'No'
-data.finsupp.ne_locus: 'No'
+data.finsupp.ne_locus: No mathlib4#1935 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.finsupp.order: Yes mathlib4#1891 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.finsupp.pointwise: Yes mathlib4#1917 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.finsupp.pwo: 'No'
