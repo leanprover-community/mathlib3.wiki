@@ -1280,7 +1280,7 @@ data.dfinsupp.basic: Yes mathlib4#1829 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
 data.dfinsupp.interval: 'No'
 data.dfinsupp.lex: 'No'
 data.dfinsupp.multiset: 'No'
-data.dfinsupp.ne_locus: 'No'
+data.dfinsupp.ne_locus: No mathlib4#1937 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.dfinsupp.order: 'No'
 data.dfinsupp.well_founded: 'No'
 data.dlist.basic: Yes mathlib4#616 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
