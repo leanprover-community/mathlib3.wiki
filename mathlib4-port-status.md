@@ -59,7 +59,7 @@ algebra.algebra.tower: 'No'
 algebra.algebra.unitization: 'No'
 algebra.algebraic_card: 'No'
 algebra.associated: Yes mathlib4#1098 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
-algebra.big_operators.associated: 'No'
+algebra.big_operators.associated: No mathlib4#1943 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.big_operators.basic: Yes mathlib4#1628 9003f28797c0664a49e4179487267c494477d853
 algebra.big_operators.default: 'No'
 algebra.big_operators.fin: No mathlib4#1848 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
