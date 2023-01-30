@@ -381,7 +381,8 @@ algebra.order.monoid.with_top: Yes mathlib4#902 2258b40dacd2942571c8ce136215350c
 algebra.order.monoid.with_zero.basic: Yes mathlib4#851 dad7ecf9a1feae63e6e49f07619b7087403fb8d4
 algebra.order.monoid.with_zero.defs: Yes mathlib4#851 4dc134b97a3de65ef2ed881f3513d56260971562
 algebra.order.nonneg.field: 'No'
-algebra.order.nonneg.ring: No Blocked by difficult to diagnose timeout
+algebra.order.nonneg.ring: No mathlib4#1260 422e70f7ce183d2900c586a8cda8381e788a0c62
+  Blocked by difficult to diagnose timeout
 algebra.order.pi: Yes mathlib4#1259 422e70f7ce183d2900c586a8cda8381e788a0c62
 algebra.order.pointwise: Yes mathlib4#1533 9003f28797c0664a49e4179487267c494477d853
 algebra.order.positive.field: Yes mathlib4#1129 bbeb185db4ccee8ed07dc48449414ebfa39cb821
@@ -2275,7 +2276,7 @@ number_theory.bernoulli: 'No'
 number_theory.bernoulli_polynomials: 'No'
 number_theory.bertrand: 'No'
 number_theory.class_number.admissible_abs: 'No'
-number_theory.class_number.admissible_absolute_value: No mathlib4#1941 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+number_theory.class_number.admissible_absolute_value: 'No'
 number_theory.class_number.admissible_card_pow_degree: 'No'
 number_theory.class_number.finite: 'No'
 number_theory.class_number.function_field: 'No'
