@@ -59,7 +59,7 @@ algebra.algebra.tower: 'No'
 algebra.algebra.unitization: 'No'
 algebra.algebraic_card: 'No'
 algebra.associated: Yes mathlib4#1098 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
-algebra.big_operators.associated: No mathlib4#1943 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+algebra.big_operators.associated: Yes mathlib4#1943 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.big_operators.basic: Yes mathlib4#1628 9003f28797c0664a49e4179487267c494477d853
 algebra.big_operators.default: 'No'
 algebra.big_operators.fin: No mathlib4#1848 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
@@ -2472,7 +2472,8 @@ order.succ_pred.relation: Yes mathlib4#1295 9aba7801eeecebb61f58a5763c2b6dd1b47d
 order.sup_indep: Yes mathlib4#1627 9003f28797c0664a49e4179487267c494477d853
 order.symm_diff: Yes mathlib4#842 6eb334bd8f3433d5b08ba156b8ec3e6af47e1904
 order.synonym: Yes mathlib4#562 c4658a649d216f57e99621708b09dcb3dcccbd23
-order.upper_lower: 'No'
+order.upper_lower.basic: 'No'
+order.upper_lower.hom: 'No'
 order.well_founded: Yes mathlib4#970 1c521b4fb909320eca16b2bb6f8b5b0490b1cb5e
 order.well_founded_set: 'No'
 order.with_bot: Yes mathlib4#777 70d50ecfd4900dd6d328da39ab7ebd516abe4025
