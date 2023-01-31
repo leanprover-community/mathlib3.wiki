@@ -1314,7 +1314,7 @@ data.finset.default: 'No'
 data.finset.fin: Yes mathlib4#1597 9003f28797c0664a49e4179487267c494477d853
 data.finset.finsupp: 'No'
 data.finset.fold: Yes mathlib4#1588 9003f28797c0664a49e4179487267c494477d853
-data.finset.functor: 'No'
+data.finset.functor: No mathlib4#1974 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 data.finset.image: Yes mathlib4#1586 9003f28797c0664a49e4179487267c494477d853
 data.finset.interval: 'No'
 data.finset.lattice: Yes mathlib4#1606 9003f28797c0664a49e4179487267c494477d853
@@ -2755,7 +2755,7 @@ topology.algebra.order.field: 'No'
 topology.algebra.order.filter: 'No'
 topology.algebra.order.floor: 'No'
 topology.algebra.order.intermediate_value: 'No'
-topology.algebra.order.left_right: No mathlib4#1931 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+topology.algebra.order.left_right: Yes mathlib4#1931 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.algebra.order.left_right_lim: 'No'
 topology.algebra.order.liminf_limsup: 'No'
 topology.algebra.order.monotone_continuity: 'No'
@@ -2835,7 +2835,7 @@ topology.homotopy.equiv: 'No'
 topology.homotopy.homotopy_group: 'No'
 topology.homotopy.path: 'No'
 topology.homotopy.product: 'No'
-topology.inseparable: No mathlib4#1940 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+topology.inseparable: Yes mathlib4#1908 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.instances.add_circle: 'No'
 topology.instances.discrete: 'No'
 topology.instances.ennreal: 'No'
@@ -2853,7 +2853,7 @@ topology.instances.sign: 'No'
 topology.is_locally_homeomorph: 'No'
 topology.list: 'No'
 topology.local_at_target: 'No'
-topology.local_extr: No mathlib4#1909 bcfa726826abd57587355b4b5b7e78ad6527b7e4
+topology.local_extr: Yes mathlib4#1909 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.local_homeomorph: 'No'
 topology.locally_constant.algebra: 'No'
 topology.locally_constant.basic: 'No'
