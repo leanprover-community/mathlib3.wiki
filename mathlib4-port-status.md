@@ -1769,7 +1769,7 @@ data.string.basic: No mathlib4#1054 8a275d92e9f9f3069871cbdf0ddd54b88c17e144
 data.string.defs: No ad hoc port exists
 data.subtype: Yes mathlib4#29 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.sum.basic: Yes mathlib4#497 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
-data.sum.interval: 'No'
+data.sum.interval: No mathlib4#1962 861a26926586cd46ff80264d121cdb6fa0e35cc1
 data.sum.order: Yes mathlib4#880 f1a2caaf51ef593799107fe9a8d5e411599f3996
 data.sym.basic: Yes mathlib4#1672 509de852e1de55e1efa8eacfa11df0823f26f226
 data.sym.card: 'No'
