@@ -2799,7 +2799,7 @@ topology.category.TopCommRing: 'No'
 topology.category.UniformSpace: 'No'
 topology.compact_open: 'No'
 topology.connected: No mathlib4#1940 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-topology.constructions: No mathlib4#1940 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+topology.constructions: No mathlib4#1940 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.continuous_function.algebra: 'No'
 topology.continuous_function.basic: 'No'
 topology.continuous_function.bounded: 'No'
