@@ -1284,7 +1284,7 @@ data.dfinsupp.ne_locus: Yes mathlib4#1937 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef4
 data.dfinsupp.order: No mathlib4#1942 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.dfinsupp.well_founded: 'No'
 data.dlist.basic: Yes mathlib4#616 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
-data.dlist.instances: No mathlib4#1932 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+data.dlist.instances: Yes mathlib4#1932 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.enat.basic: Yes mathlib4#1531 9003f28797c0664a49e4179487267c494477d853
 data.enat.lattice: Yes mathlib4#1890 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.erased: Yes mathlib4#937 10b4e499f43088dd3bb7b5796184ad5216648ab1
@@ -1884,7 +1884,7 @@ group_theory.commutator: 'No'
 group_theory.commuting_probability: 'No'
 group_theory.complement: 'No'
 group_theory.congruence: Yes mathlib4#1316 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
-group_theory.coset: No mathlib4#1963 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+group_theory.coset: Yes mathlib4#1874 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 group_theory.divisible: 'No'
 group_theory.double_coset: 'No'
 group_theory.eckmann_hilton: Yes mathlib4#626 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
@@ -2889,7 +2889,7 @@ topology.metric_space.thickened_indicator: 'No'
 topology.nhds_set: Yes mathlib4#1875 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 topology.noetherian_space: 'No'
 topology.omega_complete_partial_order: 'No'
-topology.order: No mathlib4#1940 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
+topology.order: Yes mathlib4#1843 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.order.basic: 'No'
 topology.order.hom.basic: 'No'
 topology.order.hom.esakia: 'No'
