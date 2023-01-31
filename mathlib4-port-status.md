@@ -407,7 +407,7 @@ algebra.order.with_zero: Yes mathlib4#903 655994e298904d7e5bbd1e18c95defd7b543eb
 algebra.order.zero_le_one: Yes mathlib4#893 07fee0ca54c320250c98bacf31ca5f288b2bcbe2
 algebra.parity: Yes mathlib4#1092 8631e2d5ea77f6c13054d9151d82b83069680cb1
 algebra.pempty_instances: Yes mathlib4#615 c3019c79074b0619edb4b27553a91b2e82242395
-algebra.periodic: 'No'
+algebra.periodic: No mathlib4#1963 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.polynomial.big_operators: 'No'
 algebra.polynomial.group_ring_action: 'No'
 algebra.punit_instances: Yes mathlib4#1319 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
@@ -1884,7 +1884,7 @@ group_theory.commutator: 'No'
 group_theory.commuting_probability: 'No'
 group_theory.complement: 'No'
 group_theory.congruence: Yes mathlib4#1316 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
-group_theory.coset: No mathlib4#1874 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+group_theory.coset: No mathlib4#1963 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 group_theory.divisible: 'No'
 group_theory.double_coset: 'No'
 group_theory.eckmann_hilton: Yes mathlib4#626 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
