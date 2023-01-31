@@ -2816,7 +2816,7 @@ topology.continuous_function.t0_sierpinski: 'No'
 topology.continuous_function.units: 'No'
 topology.continuous_function.weierstrass: 'No'
 topology.continuous_function.zero_at_infty: 'No'
-topology.continuous_on: No mathlib4#1940 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+topology.continuous_on: Yes mathlib4#1907 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.covering: 'No'
 topology.dense_embedding: 'No'
 topology.discrete_quotient: 'No'
@@ -2853,7 +2853,7 @@ topology.instances.sign: 'No'
 topology.is_locally_homeomorph: 'No'
 topology.list: 'No'
 topology.local_at_target: 'No'
-topology.local_extr: No mathlib4#1909 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+topology.local_extr: No mathlib4#1909 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.local_homeomorph: 'No'
 topology.locally_constant.algebra: 'No'
 topology.locally_constant.basic: 'No'
