@@ -2609,7 +2609,7 @@ ring_theory.non_unital_subsemiring.basic: No mathlib4#1774 1f0096e6caa61e9c849ec
 ring_theory.non_zero_divisors: Yes mathlib4#1717 1126441d6bccf98c81214a0780c73d499f6721fe
 ring_theory.norm: 'No'
 ring_theory.nullstellensatz: 'No'
-ring_theory.ore_localization.basic: 'No'
+ring_theory.ore_localization.basic: No mathlib4#1964 861a26926586cd46ff80264d121cdb6fa0e35cc1
 ring_theory.ore_localization.ore_set: Yes mathlib4#1266 422e70f7ce183d2900c586a8cda8381e788a0c62
 ring_theory.perfection: 'No'
 ring_theory.polynomial.basic: 'No'
