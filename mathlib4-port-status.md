@@ -2856,7 +2856,7 @@ topology.local_homeomorph: 'No'
 topology.locally_constant.algebra: 'No'
 topology.locally_constant.basic: 'No'
 topology.locally_finite: Yes mathlib4#1877 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-topology.maps: No mathlib4#1940 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+topology.maps: Yes mathlib4#1873 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.metric_space.algebra: 'No'
 topology.metric_space.antilipschitz: 'No'
 topology.metric_space.baire: 'No'
