@@ -1183,7 +1183,7 @@ combinatorics.set_family.compression.uv: No mathlib4#1600 9003f28797c0664a49e417
 combinatorics.set_family.harris_kleitman: 'No'
 combinatorics.set_family.intersecting: 'No'
 combinatorics.set_family.kleitman: 'No'
-combinatorics.set_family.lym: 'No'
+combinatorics.set_family.lym: No mathlib4#1969 861a26926586cd46ff80264d121cdb6fa0e35cc1
 combinatorics.set_family.shadow: Yes mathlib4#1938 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 combinatorics.simple_graph.acyclic: 'No'
 combinatorics.simple_graph.adj_matrix: 'No'
