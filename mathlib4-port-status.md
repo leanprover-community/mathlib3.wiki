@@ -1251,7 +1251,7 @@ control.ulift: Yes mathlib4#638 99e8971dc62f1f7ecf693d75e75fbbabd55849de
 control.uliftable: 'No'
 data.W.basic: Yes mathlib4#1743 2445c98ae4b87eabebdde552593519b9b6dc350c
 data.W.cardinal: 'No'
-data.W.constructions: No mathlib4#1961 861a26926586cd46ff80264d121cdb6fa0e35cc1
+data.W.constructions: Yes mathlib4#1961 861a26926586cd46ff80264d121cdb6fa0e35cc1
 data.analysis.filter: No mathlib4#1918 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.analysis.topology: 'No'
 data.array.lemmas: 'No'
