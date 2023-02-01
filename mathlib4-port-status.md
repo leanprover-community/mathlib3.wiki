@@ -2375,7 +2375,7 @@ order.chain: Yes mathlib4#1205 207cfac9fcd06138865b5d04f7091e46d9320432
 order.circular: Yes mathlib4#1489 a2d2e18906e2b62627646b5d5be856e6a642062f waiting
   on tauto; WIP @thorimur
 order.closure: Yes mathlib4#1263 f252872231e87a5db80d9938fc05530e70f23a94
-order.compactly_generated: No mathlib4#1976 861a26926586cd46ff80264d121cdb6fa0e35cc1
+order.compactly_generated: Yes mathlib4#1976 861a26926586cd46ff80264d121cdb6fa0e35cc1
   needs TFAE tactic
 order.compare: Yes mathlib4#569 c4658a649d216f57e99621708b09dcb3dcccbd23
 order.complete_boolean_algebra: Yes mathlib4#1107 c5c7e2760814660967bc27f0de95d190a22297f3
