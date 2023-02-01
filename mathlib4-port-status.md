@@ -1958,7 +1958,7 @@ group_theory.submonoid.default: No do not port default files
 group_theory.submonoid.inverses: 'No'
 group_theory.submonoid.membership: Yes mathlib4#1699 509de852e1de55e1efa8eacfa11df0823f26f226
 group_theory.submonoid.operations: Yes mathlib4#1281 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
-group_theory.submonoid.pointwise: 'No'
+group_theory.submonoid.pointwise: No mathlib4#1977 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 group_theory.subsemigroup.basic: Yes mathlib4#1180 207cfac9fcd06138865b5d04f7091e46d9320432
 group_theory.subsemigroup.center: Yes mathlib4#1278 a437a2499163d85d670479f69f625f461cc5fef9
 group_theory.subsemigroup.centralizer: Yes mathlib4#1286 ffc3730d545623aedf5d5bd46a3153cbf41f6c2c
@@ -2375,7 +2375,8 @@ order.chain: Yes mathlib4#1205 207cfac9fcd06138865b5d04f7091e46d9320432
 order.circular: Yes mathlib4#1489 a2d2e18906e2b62627646b5d5be856e6a642062f waiting
   on tauto; WIP @thorimur
 order.closure: Yes mathlib4#1263 f252872231e87a5db80d9938fc05530e70f23a94
-order.compactly_generated: 'No'
+order.compactly_generated: No mathlib4#1976 861a26926586cd46ff80264d121cdb6fa0e35cc1
+  needs TFAE tactic
 order.compare: Yes mathlib4#569 c4658a649d216f57e99621708b09dcb3dcccbd23
 order.complete_boolean_algebra: Yes mathlib4#1107 c5c7e2760814660967bc27f0de95d190a22297f3
 order.complete_lattice: Yes mathlib4#1053 aba57d4d3dae35460225919dcd82fe91355162f9
@@ -2476,7 +2477,7 @@ order.synonym: Yes mathlib4#562 c4658a649d216f57e99621708b09dcb3dcccbd23
 order.upper_lower.basic: 'No'
 order.upper_lower.hom: 'No'
 order.well_founded: Yes mathlib4#970 1c521b4fb909320eca16b2bb6f8b5b0490b1cb5e
-order.well_founded_set: No mathlib4#1975 bcfa726826abd57587355b4b5b7e78ad6527b7e4
+order.well_founded_set: No mathlib4#1977 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 order.with_bot: Yes mathlib4#777 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 order.zorn: Yes mathlib4#1254 46a64b5b4268c594af770c44d9e502afc6a515cb
 order.zorn_atoms: Yes mathlib4#1293 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
@@ -2776,7 +2777,7 @@ topology.algebra.uniform_ring: 'No'
 topology.algebra.valuation: 'No'
 topology.algebra.valued_field: 'No'
 topology.algebra.with_zero_topology: 'No'
-topology.bases: No mathlib4#1940 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+topology.bases: Yes mathlib4#1910 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.basic: Yes mathlib4#1826 8631e2d5ea77f6c13054d9151d82b83069680cb1
 topology.bornology.basic: Yes mathlib4#1822 8631e2d5ea77f6c13054d9151d82b83069680cb1
 topology.bornology.constructions: Yes mathlib4#1854 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
