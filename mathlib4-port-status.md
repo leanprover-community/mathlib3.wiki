@@ -2938,7 +2938,7 @@ topology.shrinking_lemma: 'No'
 topology.sober: 'No'
 topology.spectral.hom: 'No'
 topology.stone_cech: 'No'
-topology.subset_properties: No mathlib4#1940 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+topology.subset_properties: Yes mathlib4#1913 59694bd07f0a39c5beccba34bd9f413a160782bf
 topology.support: 'No'
 topology.tactic: 'No'
 topology.tietze_extension: 'No'
