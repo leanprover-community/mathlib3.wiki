@@ -1343,7 +1343,7 @@ data.finsupp.alist: 'No'
 data.finsupp.antidiagonal: 'No'
 data.finsupp.basic: Yes mathlib4#1949 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c Please
   wait for mathlib3#17012
-data.finsupp.big_operators: 'No'
+data.finsupp.big_operators: No mathlib4#1982 59694bd07f0a39c5beccba34bd9f413a160782bf
 data.finsupp.default: 'No'
 data.finsupp.defs: Yes mathlib4#1807 8631e2d5ea77f6c13054d9151d82b83069680cb1
 data.finsupp.fin: Yes mathlib4#1895 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
@@ -1491,7 +1491,7 @@ data.multiset.functor: Yes mathlib4#1790 1f0096e6caa61e9c849ec2adbd227e960e9dff5
   mathlib4#1790 ; WIP; `control_laws_tac` would be useful for this
 data.multiset.interval: 'No'
 data.multiset.lattice: Yes mathlib4#1556 9003f28797c0664a49e4179487267c494477d853
-data.multiset.locally_finite: 'No'
+data.multiset.locally_finite: No mathlib4#1980 59694bd07f0a39c5beccba34bd9f413a160782bf
 data.multiset.nat_antidiagonal: Yes mathlib4#1561 9003f28797c0664a49e4179487267c494477d853
 data.multiset.nodup: Yes mathlib4#429 9003f28797c0664a49e4179487267c494477d853 ad
   hoc port exists
@@ -1947,7 +1947,7 @@ group_theory.subgroup.actions: Yes mathlib4#1850 f93c11933efbc3c2f0299e47b8ff83e
 group_theory.subgroup.basic: Yes mathlib4#1797 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 group_theory.subgroup.finite: Yes mathlib4#1864 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 group_theory.subgroup.mul_opposite: Yes mathlib4#1857 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
-group_theory.subgroup.pointwise: 'No'
+group_theory.subgroup.pointwise: No mathlib4#1981 59694bd07f0a39c5beccba34bd9f413a160782bf
 group_theory.subgroup.saturated: Yes mathlib4#1884 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 group_theory.subgroup.simple: Yes mathlib4#1858 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 group_theory.subgroup.zpowers: Yes mathlib4#1852 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
@@ -1958,7 +1958,7 @@ group_theory.submonoid.default: No do not port default files
 group_theory.submonoid.inverses: 'No'
 group_theory.submonoid.membership: Yes mathlib4#1699 509de852e1de55e1efa8eacfa11df0823f26f226
 group_theory.submonoid.operations: Yes mathlib4#1281 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
-group_theory.submonoid.pointwise: No mathlib4#1977 bcfa726826abd57587355b4b5b7e78ad6527b7e4
+group_theory.submonoid.pointwise: Yes mathlib4#1977 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 group_theory.subsemigroup.basic: Yes mathlib4#1180 207cfac9fcd06138865b5d04f7091e46d9320432
 group_theory.subsemigroup.center: Yes mathlib4#1278 a437a2499163d85d670479f69f625f461cc5fef9
 group_theory.subsemigroup.centralizer: Yes mathlib4#1286 ffc3730d545623aedf5d5bd46a3153cbf41f6c2c
@@ -2474,7 +2474,7 @@ order.succ_pred.relation: Yes mathlib4#1295 9aba7801eeecebb61f58a5763c2b6dd1b47d
 order.sup_indep: Yes mathlib4#1627 9003f28797c0664a49e4179487267c494477d853
 order.symm_diff: Yes mathlib4#842 6eb334bd8f3433d5b08ba156b8ec3e6af47e1904
 order.synonym: Yes mathlib4#562 c4658a649d216f57e99621708b09dcb3dcccbd23
-order.upper_lower.basic: No mathlib4#1978 59694bd07f0a39c5beccba34bd9f413a160782bf
+order.upper_lower.basic: Yes mathlib4#1978 59694bd07f0a39c5beccba34bd9f413a160782bf
 order.upper_lower.hom: 'No'
 order.well_founded: Yes mathlib4#970 1c521b4fb909320eca16b2bb6f8b5b0490b1cb5e
 order.well_founded_set: Yes mathlib4#1975 bcfa726826abd57587355b4b5b7e78ad6527b7e4
@@ -2651,7 +2651,7 @@ ring_theory.simple_module: 'No'
 ring_theory.subring.basic: No mathlib4#1945 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 ring_theory.subring.pointwise: 'No'
 ring_theory.subsemiring.basic: Yes mathlib4#1862 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
-ring_theory.subsemiring.pointwise: 'No'
+ring_theory.subsemiring.pointwise: No mathlib4#1983 59694bd07f0a39c5beccba34bd9f413a160782bf
 ring_theory.tensor_product: 'No'
 ring_theory.trace: 'No'
 ring_theory.unique_factorization_domain: 'No'
