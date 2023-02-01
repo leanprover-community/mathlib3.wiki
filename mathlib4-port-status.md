@@ -1312,9 +1312,9 @@ data.finset.basic: Yes mathlib4#429 9003f28797c0664a49e4179487267c494477d853 mat
 data.finset.card: Yes mathlib4#1589 9003f28797c0664a49e4179487267c494477d853
 data.finset.default: 'No'
 data.finset.fin: Yes mathlib4#1597 9003f28797c0664a49e4179487267c494477d853
-data.finset.finsupp: 'No'
+data.finset.finsupp: No mathlib4#1990 59694bd07f0a39c5beccba34bd9f413a160782bf
 data.finset.fold: Yes mathlib4#1588 9003f28797c0664a49e4179487267c494477d853
-data.finset.functor: No mathlib4#1974 bcfa726826abd57587355b4b5b7e78ad6527b7e4
+data.finset.functor: Yes mathlib4#1974 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 data.finset.image: Yes mathlib4#1586 9003f28797c0664a49e4179487267c494477d853
 data.finset.interval: 'No'
 data.finset.lattice: Yes mathlib4#1606 9003f28797c0664a49e4179487267c494477d853
@@ -1351,11 +1351,11 @@ data.finsupp.fintype: Yes mathlib4#1936 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.finsupp.indicator: Yes mathlib4#1916 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.finsupp.interval: 'No'
 data.finsupp.lex: 'No'
-data.finsupp.multiset: 'No'
+data.finsupp.multiset: No mathlib4#1988 59694bd07f0a39c5beccba34bd9f413a160782bf
 data.finsupp.ne_locus: Yes mathlib4#1935 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.finsupp.order: Yes mathlib4#1891 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.finsupp.pointwise: Yes mathlib4#1917 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-data.finsupp.pwo: 'No'
+data.finsupp.pwo: No mathlib4#1989 59694bd07f0a39c5beccba34bd9f413a160782bf
 data.finsupp.to_dfinsupp: 'No'
 data.finsupp.well_founded: 'No'
 data.fintype.array: 'No'
@@ -2542,6 +2542,7 @@ ring_theory.dedekind_domain.dvr: 'No'
 ring_theory.dedekind_domain.factorization: 'No'
 ring_theory.dedekind_domain.ideal: 'No'
 ring_theory.dedekind_domain.integral_closure: 'No'
+ring_theory.dedekind_domain.pid: 'No'
 ring_theory.dedekind_domain.selmer_group: 'No'
 ring_theory.derivation: 'No'
 ring_theory.discrete_valuation_ring: 'No'
