@@ -1988,7 +1988,7 @@ linear_algebra.affine_space.restrict: 'No'
 linear_algebra.affine_space.slope: 'No'
 linear_algebra.alternating: 'No'
 linear_algebra.annihilating_polynomial: 'No'
-linear_algebra.basic: 'No'
+linear_algebra.basic: No mathlib4#1979 59694bd07f0a39c5beccba34bd9f413a160782bf
 linear_algebra.basis: 'No'
 linear_algebra.bilinear_form: 'No'
 linear_algebra.bilinear_map: 'No'
