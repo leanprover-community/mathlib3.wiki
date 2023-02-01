@@ -2651,7 +2651,7 @@ ring_theory.simple_module: 'No'
 ring_theory.subring.basic: No mathlib4#1945 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 ring_theory.subring.pointwise: 'No'
 ring_theory.subsemiring.basic: Yes mathlib4#1862 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
-ring_theory.subsemiring.pointwise: No mathlib4#1983 59694bd07f0a39c5beccba34bd9f413a160782bf
+ring_theory.subsemiring.pointwise: Yes mathlib4#1983 59694bd07f0a39c5beccba34bd9f413a160782bf
 ring_theory.tensor_product: 'No'
 ring_theory.trace: 'No'
 ring_theory.unique_factorization_domain: 'No'
