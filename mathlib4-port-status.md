@@ -1356,7 +1356,7 @@ data.finsupp.ne_locus: Yes mathlib4#1935 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47
 data.finsupp.order: Yes mathlib4#1891 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.finsupp.pointwise: Yes mathlib4#1917 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.finsupp.pwo: Yes mathlib4#1989 59694bd07f0a39c5beccba34bd9f413a160782bf
-data.finsupp.to_dfinsupp: 'No'
+data.finsupp.to_dfinsupp: No mathlib4#1995 59694bd07f0a39c5beccba34bd9f413a160782bf
 data.finsupp.well_founded: 'No'
 data.fintype.array: 'No'
 data.fintype.basic: Yes mathlib4#429 9003f28797c0664a49e4179487267c494477d853 ad hoc
@@ -1935,7 +1935,7 @@ group_theory.perm.subgroup: 'No'
 group_theory.perm.support: Yes mathlib4#1614 9003f28797c0664a49e4179487267c494477d853
 group_theory.perm.via_embedding: Yes mathlib4#1163 9116dd6709f303dcf781632e15fdef382b0fc579
 group_theory.presented_group: 'No'
-group_theory.quotient_group: 'No'
+group_theory.quotient_group: No mathlib4#1996 59694bd07f0a39c5beccba34bd9f413a160782bf
 group_theory.schreier: 'No'
 group_theory.schur_zassenhaus: 'No'
 group_theory.semidirect_product: Yes mathlib4#1878 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
