@@ -2474,7 +2474,7 @@ order.succ_pred.relation: Yes mathlib4#1295 9aba7801eeecebb61f58a5763c2b6dd1b47d
 order.sup_indep: Yes mathlib4#1627 9003f28797c0664a49e4179487267c494477d853
 order.symm_diff: Yes mathlib4#842 6eb334bd8f3433d5b08ba156b8ec3e6af47e1904
 order.synonym: Yes mathlib4#562 c4658a649d216f57e99621708b09dcb3dcccbd23
-order.upper_lower.basic: 'No'
+order.upper_lower.basic: No mathlib4#1978 59694bd07f0a39c5beccba34bd9f413a160782bf
 order.upper_lower.hom: 'No'
 order.well_founded: Yes mathlib4#970 1c521b4fb909320eca16b2bb6f8b5b0490b1cb5e
 order.well_founded_set: Yes mathlib4#1975 bcfa726826abd57587355b4b5b7e78ad6527b7e4
