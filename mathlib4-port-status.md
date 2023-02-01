@@ -2946,7 +2946,7 @@ topology.tactic: 'No'
 topology.tietze_extension: 'No'
 topology.uniform_space.absolute_value: 'No'
 topology.uniform_space.abstract_completion: 'No'
-topology.uniform_space.basic: 'No'
+topology.uniform_space.basic: No mathlib4#1993 59694bd07f0a39c5beccba34bd9f413a160782bf
 topology.uniform_space.cauchy: 'No'
 topology.uniform_space.compact: 'No'
 topology.uniform_space.compact_convergence: 'No'
