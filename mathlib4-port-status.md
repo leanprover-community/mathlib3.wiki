@@ -1312,7 +1312,7 @@ data.finset.basic: Yes mathlib4#429 9003f28797c0664a49e4179487267c494477d853 mat
 data.finset.card: Yes mathlib4#1589 9003f28797c0664a49e4179487267c494477d853
 data.finset.default: 'No'
 data.finset.fin: Yes mathlib4#1597 9003f28797c0664a49e4179487267c494477d853
-data.finset.finsupp: No mathlib4#1990 59694bd07f0a39c5beccba34bd9f413a160782bf
+data.finset.finsupp: Yes mathlib4#1990 59694bd07f0a39c5beccba34bd9f413a160782bf
 data.finset.fold: Yes mathlib4#1588 9003f28797c0664a49e4179487267c494477d853
 data.finset.functor: Yes mathlib4#1974 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 data.finset.image: Yes mathlib4#1586 9003f28797c0664a49e4179487267c494477d853
@@ -1339,7 +1339,7 @@ data.finset.sort: Yes mathlib4#1675 509de852e1de55e1efa8eacfa11df0823f26f226
 data.finset.sum: Yes mathlib4#1601 9003f28797c0664a49e4179487267c494477d853
 data.finset.sups: No mathlib4#1663 008205aa645b3f194c1da47025c5f110c8406eab
 data.finset.sym: 'No'
-data.finsupp.alist: 'No'
+data.finsupp.alist: No mathlib4#1991 59694bd07f0a39c5beccba34bd9f413a160782bf
 data.finsupp.antidiagonal: 'No'
 data.finsupp.basic: Yes mathlib4#1949 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c Please
   wait for mathlib3#17012
@@ -1355,7 +1355,7 @@ data.finsupp.multiset: No mathlib4#1988 59694bd07f0a39c5beccba34bd9f413a160782bf
 data.finsupp.ne_locus: Yes mathlib4#1935 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.finsupp.order: Yes mathlib4#1891 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.finsupp.pointwise: Yes mathlib4#1917 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-data.finsupp.pwo: No mathlib4#1989 59694bd07f0a39c5beccba34bd9f413a160782bf
+data.finsupp.pwo: Yes mathlib4#1989 59694bd07f0a39c5beccba34bd9f413a160782bf
 data.finsupp.to_dfinsupp: 'No'
 data.finsupp.well_founded: 'No'
 data.fintype.array: 'No'
