@@ -1491,7 +1491,7 @@ data.multiset.functor: Yes mathlib4#1790 1f0096e6caa61e9c849ec2adbd227e960e9dff5
   mathlib4#1790 ; WIP; `control_laws_tac` would be useful for this
 data.multiset.interval: 'No'
 data.multiset.lattice: Yes mathlib4#1556 9003f28797c0664a49e4179487267c494477d853
-data.multiset.locally_finite: No mathlib4#1980 59694bd07f0a39c5beccba34bd9f413a160782bf
+data.multiset.locally_finite: Yes mathlib4#1980 59694bd07f0a39c5beccba34bd9f413a160782bf
 data.multiset.nat_antidiagonal: Yes mathlib4#1561 9003f28797c0664a49e4179487267c494477d853
 data.multiset.nodup: Yes mathlib4#429 9003f28797c0664a49e4179487267c494477d853 ad
   hoc port exists
@@ -2838,6 +2838,7 @@ topology.homotopy.path: 'No'
 topology.homotopy.product: 'No'
 topology.inseparable: Yes mathlib4#1908 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.instances.add_circle: 'No'
+topology.instances.complex: 'No'
 topology.instances.discrete: 'No'
 topology.instances.ennreal: 'No'
 topology.instances.ereal: 'No'
