@@ -1591,7 +1591,7 @@ data.ordmap.ordnode: No mathlib4#1455 dd71334db81d0bd444af1ee339a29298bef40734
 data.ordmap.ordset: 'No'
 data.part: Yes mathlib4#1007 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 data.pequiv: Yes mathlib4#1008 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
-data.pfun: No mathlib4#1179 207cfac9fcd06138865b5d04f7091e46d9320432
+data.pfun: Yes mathlib4#1179 207cfac9fcd06138865b5d04f7091e46d9320432
 data.pfunctor.multivariate.M: 'No'
 data.pfunctor.multivariate.W: 'No'
 data.pfunctor.multivariate.basic: No mathlib4#1835 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
