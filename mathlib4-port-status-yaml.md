@@ -2649,8 +2649,8 @@ category_theory.shift:
   ported: false
 category_theory.sigma.basic:
   mathlib3_hash: ba2245edf0c8bb155f1569fd9b9492a9b384cde6
-  mathlib4_pr: 1147
-  ported: false
+  mathlib4_pr: mathlib4#1147
+  ported: true
 category_theory.simple:
   ported: false
 category_theory.single_obj:
@@ -5461,6 +5461,8 @@ linear_algebra.free_module.rank:
   ported: false
 linear_algebra.free_module.strong_rank_condition:
   ported: false
+linear_algebra.general_linear_group:
+  ported: false
 linear_algebra.invariant_basis_number:
   ported: false
 linear_algebra.isomorphisms:
@@ -7088,8 +7090,8 @@ set_theory.game.state:
   ported: false
 set_theory.lists:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: 1575
-  ported: false
+  mathlib4_pr: mathlib4#1575
+  ported: true
 set_theory.ordinal.arithmetic:
   ported: false
 set_theory.ordinal.basic:

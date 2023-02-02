@@ -1101,7 +1101,7 @@ category_theory.products.default: 'No'
 category_theory.punit: 'No'
 category_theory.quotient: 'No'
 category_theory.shift: 'No'
-category_theory.sigma.basic: No mathlib4#1147 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
+category_theory.sigma.basic: Yes mathlib4#1147 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 category_theory.simple: 'No'
 category_theory.single_obj: 'No'
 category_theory.sites.adjunction: 'No'
@@ -2034,6 +2034,7 @@ linear_algebra.free_module.ideal_quotient: 'No'
 linear_algebra.free_module.pid: 'No'
 linear_algebra.free_module.rank: 'No'
 linear_algebra.free_module.strong_rank_condition: 'No'
+linear_algebra.general_linear_group: 'No'
 linear_algebra.invariant_basis_number: 'No'
 linear_algebra.isomorphisms: 'No'
 linear_algebra.lagrange: 'No'
@@ -2701,7 +2702,7 @@ set_theory.game.pgame: No mathlib4#1512 7c523cb78f4153682c2929e3006c863bfef463d0
   a local tactic `pgame_wf_tac`
 set_theory.game.short: 'No'
 set_theory.game.state: 'No'
-set_theory.lists: No mathlib4#1575 9003f28797c0664a49e4179487267c494477d853
+set_theory.lists: Yes mathlib4#1575 9003f28797c0664a49e4179487267c494477d853
 set_theory.ordinal.arithmetic: 'No'
 set_theory.ordinal.basic: 'No'
 set_theory.ordinal.cantor_normal_form: 'No'
