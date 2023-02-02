@@ -2831,7 +2831,7 @@ topology.fiber_bundle.trivialization: 'No'
 topology.filter: 'No'
 topology.gluing: 'No'
 topology.hom.open: 'No'
-topology.homeomorph: 'No'
+topology.homeomorph: No mathlib4#2004 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 topology.homotopy.basic: 'No'
 topology.homotopy.contractible: 'No'
 topology.homotopy.equiv: 'No'
@@ -2910,7 +2910,7 @@ topology.path_connected: 'No'
 topology.perfect: 'No'
 topology.quasi_separated: 'No'
 topology.semicontinuous: 'No'
-topology.separation: No mathlib4#2003 59694bd07f0a39c5beccba34bd9f413a160782bf
+topology.separation: Yes mathlib4#1940 59694bd07f0a39c5beccba34bd9f413a160782bf
 topology.sequences: 'No'
 topology.sets.closeds: 'No'
 topology.sets.compacts: 'No'
@@ -2941,7 +2941,7 @@ topology.sober: 'No'
 topology.spectral.hom: 'No'
 topology.stone_cech: 'No'
 topology.subset_properties: Yes mathlib4#1913 59694bd07f0a39c5beccba34bd9f413a160782bf
-topology.support: No mathlib4#2002 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
+topology.support: Yes mathlib4#2002 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 topology.tactic: 'No'
 topology.tietze_extension: 'No'
 topology.uniform_space.absolute_value: 'No'
