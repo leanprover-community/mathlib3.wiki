@@ -455,6 +455,7 @@ algebra.group.conj_finite:
 algebra.group.default:
   comment:
     message: do not port default files
+    should_port: false
   ported: false
 algebra.group.defs:
   mathlib3_hash: 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
@@ -523,6 +524,7 @@ algebra.group_power.basic:
 algebra.group_power.default:
   comment:
     message: do not port default files
+    should_port: false
   ported: false
 algebra.group_power.identities:
   mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
@@ -561,6 +563,7 @@ algebra.group_with_zero.commute:
 algebra.group_with_zero.default:
   comment:
     message: do not port default files
+    should_port: false
   ported: false
 algebra.group_with_zero.defs:
   mathlib3_hash: 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
@@ -777,6 +780,7 @@ algebra.module.dedekind_domain:
 algebra.module.default:
   comment:
     message: do not port default files
+    should_port: false
   ported: false
 algebra.module.equiv:
   mathlib3_hash: 1126441d6bccf98c81214a0780c73d499f6721fe
@@ -1209,6 +1213,7 @@ algebra.ring.comp_typeclasses:
 algebra.ring.default:
   comment:
     message: do not port default files
+    should_port: false
   ported: false
 algebra.ring.defs:
   mathlib3_hash: 314d3a578607dbd2eb2481ab15fceeb62b36cbdb
@@ -4396,6 +4401,7 @@ data.rat.cast:
 data.rat.default:
   comment:
     message: do not port default files
+    should_port: false
   ported: false
 data.rat.defs:
   mathlib3_hash: 18a5306c091183ac90884daa9373fa3b178e8607
@@ -4594,6 +4600,7 @@ data.set.intervals.basic:
 data.set.intervals.default:
   comment:
     message: do not port default files
+    should_port: false
   ported: false
 data.set.intervals.disjoint:
   mathlib3_hash: 207cfac9fcd06138865b5d04f7091e46d9320432
@@ -4740,6 +4747,7 @@ data.sigma.basic:
 data.sigma.default:
   comment:
     message: do not port default files
+    should_port: false
   ported: false
 data.sigma.interval:
   ported: false
@@ -5092,6 +5100,7 @@ group_theory.group_action.conj_act:
 group_theory.group_action.default:
   comment:
     message: do not port default files
+    should_port: false
   ported: false
 group_theory.group_action.defs:
   mathlib3_hash: dad7ecf9a1feae63e6e49f07619b7087403fb8d4
@@ -5274,6 +5283,7 @@ group_theory.submonoid.centralizer:
 group_theory.submonoid.default:
   comment:
     message: do not port default files
+    should_port: false
   ported: false
 group_theory.submonoid.inverses:
   mathlib3_hash: 59694bd07f0a39c5beccba34bd9f413a160782bf
