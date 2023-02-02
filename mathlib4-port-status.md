@@ -334,6 +334,7 @@ algebra.opposites: Yes mathlib4#644 7a89b1aed52bcacbcc4a8ad515e72c5c07268940
 algebra.order.absolute_value: Yes mathlib4#974 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 algebra.order.algebra: 'No'
 algebra.order.archimedean: Yes mathlib4#1462 e001509c11c4d0f549d91d89da95b4a0b43c714f
+algebra.order.chebyshev: 'No'
 algebra.order.complete_field: 'No'
 algebra.order.euclidean_absolute_value: Yes mathlib4#1267 422e70f7ce183d2900c586a8cda8381e788a0c62
 algebra.order.field.basic: Yes mathlib4#1065 f835503164c75764d4165d9e630bf27694d73ec6
@@ -402,7 +403,7 @@ algebra.order.sub.canonical: Yes mathlib4#814 62a5626868683c104774de8d85b9855234
 algebra.order.sub.defs: Yes mathlib4#732 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 algebra.order.sub.with_top: Yes mathlib4#932 10b4e499f43088dd3bb7b5796184ad5216648ab1
 algebra.order.to_interval_mod: No Would be nice to finish mathlib3#17743 first
-algebra.order.upper_lower: 'No'
+algebra.order.upper_lower: No mathlib4#2008 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 algebra.order.with_zero: Yes mathlib4#903 655994e298904d7e5bbd1e18c95defd7b543eb94
 algebra.order.zero_le_one: Yes mathlib4#893 07fee0ca54c320250c98bacf31ca5f288b2bcbe2
 algebra.parity: Yes mathlib4#1092 8631e2d5ea77f6c13054d9151d82b83069680cb1
@@ -2435,7 +2436,7 @@ order.hom.complete_lattice: 'No'
 order.hom.lattice: No mathlib4#1636 9003f28797c0664a49e4179487267c494477d853
 order.hom.order: Yes mathlib4#1152 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 order.hom.set: Yes mathlib4#1059 198161d833f2c01498c39c266b0b3dbe2c7a8c07
-order.ideal: No mathlib4#1985 59694bd07f0a39c5beccba34bd9f413a160782bf
+order.ideal: Yes mathlib4#1985 59694bd07f0a39c5beccba34bd9f413a160782bf
 order.initial_seg: Yes mathlib4#1012 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 order.interval: No mathlib4#1272 09597669f02422ed388036273d8848119699c22f
 order.iterate: Yes mathlib4#648 2258b40dacd2942571c8ce136215350c702dc78f
