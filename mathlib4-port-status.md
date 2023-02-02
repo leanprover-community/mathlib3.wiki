@@ -2821,7 +2821,7 @@ topology.continuous_function.weierstrass: 'No'
 topology.continuous_function.zero_at_infty: 'No'
 topology.continuous_on: Yes mathlib4#1907 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.covering: 'No'
-topology.dense_embedding: 'No'
+topology.dense_embedding: No mathlib4#2003 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 topology.discrete_quotient: 'No'
 topology.extend_from: 'No'
 topology.fiber_bundle.basic: 'No'
@@ -2910,7 +2910,7 @@ topology.path_connected: 'No'
 topology.perfect: 'No'
 topology.quasi_separated: 'No'
 topology.semicontinuous: 'No'
-topology.separation: No mathlib4#2002 59694bd07f0a39c5beccba34bd9f413a160782bf
+topology.separation: No mathlib4#2003 59694bd07f0a39c5beccba34bd9f413a160782bf
 topology.sequences: 'No'
 topology.sets.closeds: 'No'
 topology.sets.compacts: 'No'
