@@ -1375,7 +1375,7 @@ data.fintype.perm: No mathlib4#1691 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.pi: Yes mathlib4#1602 9003f28797c0664a49e4179487267c494477d853
 data.fintype.powerset: Yes mathlib4#1678 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.prod: Yes mathlib4#1676 509de852e1de55e1efa8eacfa11df0823f26f226
-data.fintype.quotient: 'No'
+data.fintype.quotient: No there is a work in progress, dont port it now
 data.fintype.sigma: Yes mathlib4#1625 9003f28797c0664a49e4179487267c494477d853
 data.fintype.small: Yes mathlib4#1703 1126441d6bccf98c81214a0780c73d499f6721fe
 data.fintype.sort: Yes mathlib4#1690 509de852e1de55e1efa8eacfa11df0823f26f226
@@ -2722,8 +2722,8 @@ topology.G_delta: 'No'
 topology.alexandroff: 'No'
 topology.algebra.affine: 'No'
 topology.algebra.algebra: 'No'
-topology.algebra.const_mul_action: 'No'
-topology.algebra.constructions: No mathlib4#2011 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
+topology.algebra.const_mul_action: No mathlib4#2013 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
+topology.algebra.constructions: Yes mathlib4#2011 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 topology.algebra.continuous_affine_map: 'No'
 topology.algebra.continuous_monoid_hom: 'No'
 topology.algebra.equicontinuity: 'No'
@@ -2746,7 +2746,7 @@ topology.algebra.module.multilinear: 'No'
 topology.algebra.module.strong_topology: 'No'
 topology.algebra.module.weak_dual: 'No'
 topology.algebra.monoid: 'No'
-topology.algebra.mul_action: 'No'
+topology.algebra.mul_action: No mathlib4#2013 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 topology.algebra.nonarchimedean.adic_topology: 'No'
 topology.algebra.nonarchimedean.bases: 'No'
 topology.algebra.nonarchimedean.basic: 'No'
@@ -2832,7 +2832,7 @@ topology.fiber_bundle.trivialization: 'No'
 topology.filter: 'No'
 topology.gluing: 'No'
 topology.hom.open: 'No'
-topology.homeomorph: No mathlib4#2011 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
+topology.homeomorph: Yes mathlib4#2004 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 topology.homotopy.basic: 'No'
 topology.homotopy.contractible: 'No'
 topology.homotopy.equiv: 'No'
@@ -2958,7 +2958,7 @@ topology.uniform_space.equicontinuity: 'No'
 topology.uniform_space.equiv: 'No'
 topology.uniform_space.matrix: 'No'
 topology.uniform_space.pi: 'No'
-topology.uniform_space.separation: 'No'
+topology.uniform_space.separation: No mathlib4#2014 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 topology.uniform_space.uniform_convergence: 'No'
 topology.uniform_space.uniform_convergence_topology: 'No'
 topology.uniform_space.uniform_embedding: 'No'
