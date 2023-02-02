@@ -2803,7 +2803,7 @@ topology.category.Top.opens: 'No'
 topology.category.TopCommRing: 'No'
 topology.category.UniformSpace: 'No'
 topology.compact_open: 'No'
-topology.connected: No mathlib4#1940 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+topology.connected: No mathlib4#2002 59694bd07f0a39c5beccba34bd9f413a160782bf
 topology.constructions: Yes mathlib4#1906 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.continuous_function.algebra: 'No'
 topology.continuous_function.basic: 'No'
@@ -2910,7 +2910,7 @@ topology.path_connected: 'No'
 topology.perfect: 'No'
 topology.quasi_separated: 'No'
 topology.semicontinuous: 'No'
-topology.separation: No mathlib4#1940 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+topology.separation: No mathlib4#2002 59694bd07f0a39c5beccba34bd9f413a160782bf
 topology.sequences: 'No'
 topology.sets.closeds: 'No'
 topology.sets.compacts: 'No'
@@ -2941,7 +2941,7 @@ topology.sober: 'No'
 topology.spectral.hom: 'No'
 topology.stone_cech: 'No'
 topology.subset_properties: Yes mathlib4#1913 59694bd07f0a39c5beccba34bd9f413a160782bf
-topology.support: 'No'
+topology.support: No mathlib4#2002 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 topology.tactic: 'No'
 topology.tietze_extension: 'No'
 topology.uniform_space.absolute_value: 'No'
