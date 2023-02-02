@@ -1181,7 +1181,7 @@ combinatorics.quiver.symmetric: Yes mathlib4#971 706d88f2b8fdfeb0b22796433d7a6c1
 combinatorics.set_family.compression.down: Yes mathlib4#1604 9003f28797c0664a49e4179487267c494477d853
 combinatorics.set_family.compression.uv: No mathlib4#1600 9003f28797c0664a49e4179487267c494477d853
 combinatorics.set_family.harris_kleitman: 'No'
-combinatorics.set_family.intersecting: No mathlib4#2005 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
+combinatorics.set_family.intersecting: Yes mathlib4#2005 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 combinatorics.set_family.kleitman: 'No'
 combinatorics.set_family.lym: No mathlib4#1969 861a26926586cd46ff80264d121cdb6fa0e35cc1
 combinatorics.set_family.shadow: Yes mathlib4#1938 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
