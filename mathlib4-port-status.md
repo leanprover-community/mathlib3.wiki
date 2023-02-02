@@ -2723,7 +2723,7 @@ topology.alexandroff: 'No'
 topology.algebra.affine: 'No'
 topology.algebra.algebra: 'No'
 topology.algebra.const_mul_action: 'No'
-topology.algebra.constructions: 'No'
+topology.algebra.constructions: No mathlib4#2011 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 topology.algebra.continuous_affine_map: 'No'
 topology.algebra.continuous_monoid_hom: 'No'
 topology.algebra.equicontinuity: 'No'
@@ -2832,7 +2832,7 @@ topology.fiber_bundle.trivialization: 'No'
 topology.filter: 'No'
 topology.gluing: 'No'
 topology.hom.open: 'No'
-topology.homeomorph: No mathlib4#2004 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
+topology.homeomorph: No mathlib4#2011 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 topology.homotopy.basic: 'No'
 topology.homotopy.contractible: 'No'
 topology.homotopy.equiv: 'No'
