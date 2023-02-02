@@ -295,6 +295,8 @@ algebra.char_zero.lemmas:
   mathlib4_pr: mathlib4#1164
   ported: true
 algebra.char_zero.quotient:
+  mathlib3_hash: d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
+  mathlib4_pr: 2022
   ported: false
 algebra.continued_fractions.basic:
   ported: false
