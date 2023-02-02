@@ -193,7 +193,7 @@ algebra.gcd_monoid.integrally_closed: 'No'
 algebra.gcd_monoid.multiset: Yes mathlib4#1565 9003f28797c0664a49e4179487267c494477d853
 algebra.geom_sum: Yes mathlib4#1922 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.graded_monoid: Yes mathlib4#1689 008205aa645b3f194c1da47025c5f110c8406eab
-algebra.graded_mul_action: No mathlib4#1959 861a26926586cd46ff80264d121cdb6fa0e35cc1
+algebra.graded_mul_action: Yes mathlib4#1959 861a26926586cd46ff80264d121cdb6fa0e35cc1
 algebra.group.basic: Yes mathlib4#4 966e0cf0685c9cedf8a3283ac69eef4d5f2eaca2
 algebra.group.commutator: Yes mathlib4#582 c4658a649d216f57e99621708b09dcb3dcccbd23
 algebra.group.commute: Yes mathlib4#457 70d50ecfd4900dd6d328da39ab7ebd516abe4025
@@ -1184,7 +1184,7 @@ combinatorics.set_family.compression.uv: No mathlib4#1600 9003f28797c0664a49e417
 combinatorics.set_family.harris_kleitman: 'No'
 combinatorics.set_family.intersecting: Yes mathlib4#2005 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 combinatorics.set_family.kleitman: 'No'
-combinatorics.set_family.lym: No mathlib4#1969 861a26926586cd46ff80264d121cdb6fa0e35cc1
+combinatorics.set_family.lym: Yes mathlib4#1969 861a26926586cd46ff80264d121cdb6fa0e35cc1
 combinatorics.set_family.shadow: Yes mathlib4#1938 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 combinatorics.simple_graph.acyclic: 'No'
 combinatorics.simple_graph.adj_matrix: 'No'
@@ -1935,7 +1935,7 @@ group_theory.perm.sign: 'No'
 group_theory.perm.subgroup: 'No'
 group_theory.perm.support: Yes mathlib4#1614 9003f28797c0664a49e4179487267c494477d853
 group_theory.perm.via_embedding: Yes mathlib4#1163 9116dd6709f303dcf781632e15fdef382b0fc579
-group_theory.presented_group: 'No'
+group_theory.presented_group: No mathlib4#2010 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 group_theory.quotient_group: Yes mathlib4#1996 59694bd07f0a39c5beccba34bd9f413a160782bf
 group_theory.schreier: 'No'
 group_theory.schur_zassenhaus: 'No'
