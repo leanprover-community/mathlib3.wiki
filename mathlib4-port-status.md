@@ -1339,7 +1339,7 @@ data.finset.sort: Yes mathlib4#1675 509de852e1de55e1efa8eacfa11df0823f26f226
 data.finset.sum: Yes mathlib4#1601 9003f28797c0664a49e4179487267c494477d853
 data.finset.sups: No mathlib4#1663 008205aa645b3f194c1da47025c5f110c8406eab
 data.finset.sym: 'No'
-data.finsupp.alist: No mathlib4#1991 59694bd07f0a39c5beccba34bd9f413a160782bf
+data.finsupp.alist: Yes mathlib4#1991 59694bd07f0a39c5beccba34bd9f413a160782bf
 data.finsupp.antidiagonal: 'No'
 data.finsupp.basic: Yes mathlib4#1949 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c Please
   wait for mathlib3#17012
