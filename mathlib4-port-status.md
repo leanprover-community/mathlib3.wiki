@@ -2722,7 +2722,7 @@ topology.G_delta: 'No'
 topology.alexandroff: 'No'
 topology.algebra.affine: 'No'
 topology.algebra.algebra: 'No'
-topology.algebra.const_mul_action: No mathlib4#2013 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
+topology.algebra.const_mul_action: Yes mathlib4#2012 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 topology.algebra.constructions: Yes mathlib4#2011 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 topology.algebra.continuous_affine_map: 'No'
 topology.algebra.continuous_monoid_hom: 'No'

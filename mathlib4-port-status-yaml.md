@@ -7134,8 +7134,8 @@ topology.algebra.algebra:
   ported: false
 topology.algebra.const_mul_action:
   mathlib3_hash: d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
-  mathlib4_pr: 2013
-  ported: false
+  mathlib4_pr: mathlib4#2012
+  ported: true
 topology.algebra.constructions:
   mathlib3_hash: d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
   mathlib4_pr: mathlib4#2011
