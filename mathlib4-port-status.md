@@ -1935,7 +1935,7 @@ group_theory.perm.subgroup: 'No'
 group_theory.perm.support: Yes mathlib4#1614 9003f28797c0664a49e4179487267c494477d853
 group_theory.perm.via_embedding: Yes mathlib4#1163 9116dd6709f303dcf781632e15fdef382b0fc579
 group_theory.presented_group: 'No'
-group_theory.quotient_group: No mathlib4#1996 59694bd07f0a39c5beccba34bd9f413a160782bf
+group_theory.quotient_group: Yes mathlib4#1996 59694bd07f0a39c5beccba34bd9f413a160782bf
 group_theory.schreier: 'No'
 group_theory.schur_zassenhaus: 'No'
 group_theory.semidirect_product: Yes mathlib4#1878 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
@@ -2803,7 +2803,7 @@ topology.category.Top.opens: 'No'
 topology.category.TopCommRing: 'No'
 topology.category.UniformSpace: 'No'
 topology.compact_open: 'No'
-topology.connected: No mathlib4#2002 59694bd07f0a39c5beccba34bd9f413a160782bf
+topology.connected: Yes mathlib4#1934 59694bd07f0a39c5beccba34bd9f413a160782bf
 topology.constructions: Yes mathlib4#1906 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.continuous_function.algebra: 'No'
 topology.continuous_function.basic: 'No'
@@ -2946,7 +2946,7 @@ topology.tactic: 'No'
 topology.tietze_extension: 'No'
 topology.uniform_space.absolute_value: 'No'
 topology.uniform_space.abstract_completion: 'No'
-topology.uniform_space.basic: No mathlib4#1993 59694bd07f0a39c5beccba34bd9f413a160782bf
+topology.uniform_space.basic: Yes mathlib4#1993 59694bd07f0a39c5beccba34bd9f413a160782bf
 topology.uniform_space.cauchy: 'No'
 topology.uniform_space.compact: 'No'
 topology.uniform_space.compact_convergence: 'No'
