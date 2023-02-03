@@ -8450,6 +8450,8 @@ topology.tactic:
 topology.tietze_extension:
   ported: false
 topology.uniform_space.absolute_value:
+  mathlib3_hash: 2705404e701abc6b3127da906f40bae062a169c9
+  mathlib4_pr: 2044
   ported: false
 topology.uniform_space.abstract_completion:
   ported: false
