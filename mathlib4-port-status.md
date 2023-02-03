@@ -2389,7 +2389,7 @@ order.conditionally_complete_lattice.basic: Yes _ 207cfac9fcd06138865b5d04f7091e
 order.conditionally_complete_lattice.finset: Yes mathlib4#1748 2445c98ae4b87eabebdde552593519b9b6dc350c
 order.conditionally_complete_lattice.group: Yes mathlib4#1253 46a64b5b4268c594af770c44d9e502afc6a515cb
 order.copy: Yes mathlib4#1202 207cfac9fcd06138865b5d04f7091e46d9320432
-order.countable_dense_linear_order: 'No'
+order.countable_dense_linear_order: No mathlib4#2037 2705404e701abc6b3127da906f40bae062a169c9
 order.cover: Yes mathlib4#1200 207cfac9fcd06138865b5d04f7091e46d9320432
 order.default: No do not port default files
 order.directed: Yes mathlib4#963 18a5306c091183ac90884daa9373fa3b178e8607
@@ -2898,7 +2898,7 @@ topology.metric_space.shrinking_lemma: 'No'
 topology.metric_space.thickened_indicator: 'No'
 topology.nhds_set: Yes mathlib4#1875 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 topology.noetherian_space: 'No'
-topology.omega_complete_partial_order: No mathlib4#2034 2705404e701abc6b3127da906f40bae062a169c9
+topology.omega_complete_partial_order: Yes mathlib4#2034 2705404e701abc6b3127da906f40bae062a169c9
 topology.order: Yes mathlib4#1843 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.order.basic: 'No'
 topology.order.hom.basic: 'No'

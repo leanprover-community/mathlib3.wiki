@@ -6285,6 +6285,8 @@ order.copy:
   mathlib4_pr: mathlib4#1202
   ported: true
 order.countable_dense_linear_order:
+  mathlib3_hash: 2705404e701abc6b3127da906f40bae062a169c9
+  mathlib4_pr: 2037
   ported: false
 order.cover:
   mathlib3_hash: 207cfac9fcd06138865b5d04f7091e46d9320432
@@ -7532,8 +7534,8 @@ topology.noetherian_space:
   ported: false
 topology.omega_complete_partial_order:
   mathlib3_hash: 2705404e701abc6b3127da906f40bae062a169c9
-  mathlib4_pr: 2034
-  ported: false
+  mathlib4_pr: mathlib4#2034
+  ported: true
 topology.order:
   mathlib3_hash: bcfa726826abd57587355b4b5b7e78ad6527b7e4
   mathlib4_pr: mathlib4#1843
