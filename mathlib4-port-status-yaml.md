@@ -7177,8 +7177,9 @@ order.hom.complete_lattice:
   ported: false
 order.hom.lattice:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
+  mathlib4_file: Mathlib/Order/Hom/Lattice.lean
   mathlib4_pr: 1636
-  ported: false
+  ported: true
 order.hom.order:
   mathlib3_hash: ba2245edf0c8bb155f1569fd9b9492a9b384cde6
   mathlib4_file: Mathlib/Order/Hom/Order.lean
