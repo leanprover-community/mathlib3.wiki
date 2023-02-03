@@ -3002,6 +3002,8 @@ combinatorics.colex:
   mathlib4_pr: 1926
   ported: false
 combinatorics.composition:
+  mathlib3_hash: 2705404e701abc6b3127da906f40bae062a169c9
+  mathlib4_pr: 2043
   ported: false
 combinatorics.configuration:
   ported: false
