@@ -8485,6 +8485,8 @@ topology.uniform_space.equiv:
 topology.uniform_space.matrix:
   ported: false
 topology.uniform_space.pi:
+  mathlib3_hash: 2705404e701abc6b3127da906f40bae062a169c9
+  mathlib4_pr: 2048
   ported: false
 topology.uniform_space.separation:
   mathlib3_hash: d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
