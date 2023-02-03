@@ -2034,7 +2034,7 @@ linear_algebra.free_module.ideal_quotient: 'No'
 linear_algebra.free_module.pid: 'No'
 linear_algebra.free_module.rank: 'No'
 linear_algebra.free_module.strong_rank_condition: 'No'
-linear_algebra.general_linear_group: No mathlib4#2035 2705404e701abc6b3127da906f40bae062a169c9
+linear_algebra.general_linear_group: Yes mathlib4#2035 2705404e701abc6b3127da906f40bae062a169c9
 linear_algebra.invariant_basis_number: 'No'
 linear_algebra.isomorphisms: 'No'
 linear_algebra.lagrange: 'No'
@@ -2389,7 +2389,7 @@ order.conditionally_complete_lattice.basic: Yes _ 207cfac9fcd06138865b5d04f7091e
 order.conditionally_complete_lattice.finset: Yes mathlib4#1748 2445c98ae4b87eabebdde552593519b9b6dc350c
 order.conditionally_complete_lattice.group: Yes mathlib4#1253 46a64b5b4268c594af770c44d9e502afc6a515cb
 order.copy: Yes mathlib4#1202 207cfac9fcd06138865b5d04f7091e46d9320432
-order.countable_dense_linear_order: No mathlib4#2037 2705404e701abc6b3127da906f40bae062a169c9
+order.countable_dense_linear_order: Yes mathlib4#2037 2705404e701abc6b3127da906f40bae062a169c9
 order.cover: Yes mathlib4#1200 207cfac9fcd06138865b5d04f7091e46d9320432
 order.default: No do not port default files
 order.directed: Yes mathlib4#963 18a5306c091183ac90884daa9373fa3b178e8607

@@ -5467,8 +5467,8 @@ linear_algebra.free_module.strong_rank_condition:
   ported: false
 linear_algebra.general_linear_group:
   mathlib3_hash: 2705404e701abc6b3127da906f40bae062a169c9
-  mathlib4_pr: 2035
-  ported: false
+  mathlib4_pr: mathlib4#2035
+  ported: true
 linear_algebra.invariant_basis_number:
   ported: false
 linear_algebra.isomorphisms:
@@ -6286,8 +6286,8 @@ order.copy:
   ported: true
 order.countable_dense_linear_order:
   mathlib3_hash: 2705404e701abc6b3127da906f40bae062a169c9
-  mathlib4_pr: 2037
-  ported: false
+  mathlib4_pr: mathlib4#2037
+  ported: true
 order.cover:
   mathlib3_hash: 207cfac9fcd06138865b5d04f7091e46d9320432
   mathlib4_pr: mathlib4#1200
