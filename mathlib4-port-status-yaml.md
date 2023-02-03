@@ -7681,6 +7681,8 @@ topology.uniform_space.uniform_convergence:
 topology.uniform_space.uniform_convergence_topology:
   ported: false
 topology.uniform_space.uniform_embedding:
+  mathlib3_hash: 2705404e701abc6b3127da906f40bae062a169c9
+  mathlib4_pr: 2038
   ported: false
 topology.unit_interval:
   ported: false
