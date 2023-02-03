@@ -1352,7 +1352,7 @@ data.finsupp.fintype: Yes mathlib4#1936 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.finsupp.indicator: Yes mathlib4#1916 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.finsupp.interval: 'No'
 data.finsupp.lex: 'No'
-data.finsupp.multiset: No mathlib4#1988 59694bd07f0a39c5beccba34bd9f413a160782bf
+data.finsupp.multiset: Yes mathlib4#1988 59694bd07f0a39c5beccba34bd9f413a160782bf
 data.finsupp.ne_locus: Yes mathlib4#1935 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.finsupp.order: Yes mathlib4#1891 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.finsupp.pointwise: Yes mathlib4#1917 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
@@ -1756,7 +1756,7 @@ data.set.prod: Yes mathlib4#1004 27f315c5591c84687852f816d8ef31fe103d03de
 data.set.semiring: Yes mathlib4#1535 9003f28797c0664a49e4179487267c494477d853
 data.set.sigma: Yes mathlib4#982 2258b40dacd2942571c8ce136215350c702dc78f
 data.set_like.basic: Yes mathlib4#993 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
-data.set_like.fintype: No mathlib4#1727 1126441d6bccf98c81214a0780c73d499f6721fe
+data.set_like.fintype: Yes mathlib4#1727 1126441d6bccf98c81214a0780c73d499f6721fe
 data.setoid.basic: Yes mathlib4#1117 bbeb185db4ccee8ed07dc48449414ebfa39cb821
 data.setoid.partition: 'No'
 data.sigma.basic: Yes mathlib4#479 a148d797a1094ab554ad4183a4ad6f130358ef64

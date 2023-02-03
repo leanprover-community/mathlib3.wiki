@@ -3710,8 +3710,9 @@ data.finsupp.lex:
   ported: false
 data.finsupp.multiset:
   mathlib3_hash: 59694bd07f0a39c5beccba34bd9f413a160782bf
+  mathlib4_file: Mathlib/Data/Finsupp/Multiset.lean
   mathlib4_pr: 1988
-  ported: false
+  ported: true
 data.finsupp.ne_locus:
   mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
   mathlib4_file: Mathlib/Data/Finsupp/NeLocus.lean
@@ -5300,8 +5301,9 @@ data.set_like.basic:
   ported: true
 data.set_like.fintype:
   mathlib3_hash: 1126441d6bccf98c81214a0780c73d499f6721fe
+  mathlib4_file: Mathlib/Data/SetLike/Fintype.lean
   mathlib4_pr: 1727
-  ported: false
+  ported: true
 data.setoid.basic:
   mathlib3_hash: bbeb185db4ccee8ed07dc48449414ebfa39cb821
   mathlib4_file: Mathlib/Data/Setoid/Basic.lean
