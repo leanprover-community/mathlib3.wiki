@@ -3732,8 +3732,9 @@ data.finsupp.pwo:
   ported: true
 data.finsupp.to_dfinsupp:
   mathlib3_hash: 59694bd07f0a39c5beccba34bd9f413a160782bf
+  mathlib4_file: Mathlib/Data/Finsupp/ToDfinsupp.lean
   mathlib4_pr: 1995
-  ported: false
+  ported: true
 data.finsupp.well_founded:
   ported: false
 data.fintype.array:
