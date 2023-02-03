@@ -7652,8 +7652,8 @@ topology.uniform_space.basic:
   ported: true
 topology.uniform_space.cauchy:
   mathlib3_hash: d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
-  mathlib4_pr: 2007
-  ported: false
+  mathlib4_pr: mathlib4#2007
+  ported: true
 topology.uniform_space.compact:
   ported: false
 topology.uniform_space.compact_convergence:
