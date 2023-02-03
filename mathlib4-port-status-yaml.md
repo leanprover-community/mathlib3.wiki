@@ -2915,8 +2915,8 @@ combinatorics.young.semistandard_tableau:
   ported: false
 combinatorics.young.young_diagram:
   mathlib3_hash: 59694bd07f0a39c5beccba34bd9f413a160782bf
-  mathlib4_pr: 1994
-  ported: false
+  mathlib4_pr: mathlib4#1994
+  ported: true
 computability.DFA:
   ported: false
 computability.NFA:
@@ -3496,8 +3496,8 @@ data.fintype.vector:
   ported: true
 data.fp.basic:
   mathlib3_hash: 7b78d1776212a91ecc94cf601f83bdcc46b04213
-  mathlib4_pr: 1467
-  ported: false
+  mathlib4_pr: mathlib4#1467
+  ported: true
 data.fun_like.basic:
   mathlib3_hash: a148d797a1094ab554ad4183a4ad6f130358ef64
   mathlib4_pr: mathlib4#541
@@ -5466,6 +5466,8 @@ linear_algebra.free_module.rank:
 linear_algebra.free_module.strong_rank_condition:
   ported: false
 linear_algebra.general_linear_group:
+  mathlib3_hash: 2705404e701abc6b3127da906f40bae062a169c9
+  mathlib4_pr: 2035
   ported: false
 linear_algebra.invariant_basis_number:
   ported: false
@@ -7549,6 +7551,8 @@ topology.order.lower_topology:
 topology.order.priestley:
   ported: false
 topology.paracompact:
+  mathlib3_hash: 2705404e701abc6b3127da906f40bae062a169c9
+  mathlib4_pr: 2036
   ported: false
 topology.partial:
   ported: false
@@ -7668,8 +7672,8 @@ topology.uniform_space.pi:
   ported: false
 topology.uniform_space.separation:
   mathlib3_hash: d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
-  mathlib4_pr: 2014
-  ported: false
+  mathlib4_pr: mathlib4#2014
+  ported: true
 topology.uniform_space.uniform_convergence:
   ported: false
 topology.uniform_space.uniform_convergence_topology:

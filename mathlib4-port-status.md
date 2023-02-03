@@ -1209,7 +1209,7 @@ combinatorics.simple_graph.subgraph: 'No'
 combinatorics.simple_graph.trails: 'No'
 combinatorics.simple_graph.triangle.basic: 'No'
 combinatorics.young.semistandard_tableau: 'No'
-combinatorics.young.young_diagram: No mathlib4#1994 59694bd07f0a39c5beccba34bd9f413a160782bf
+combinatorics.young.young_diagram: Yes mathlib4#1994 59694bd07f0a39c5beccba34bd9f413a160782bf
 computability.DFA: 'No'
 computability.NFA: 'No'
 computability.ackermann: 'No'
@@ -1382,7 +1382,7 @@ data.fintype.sort: Yes mathlib4#1690 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.sum: Yes mathlib4#1679 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.units: Yes mathlib4#1696 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.vector: Yes mathlib4#1716 1126441d6bccf98c81214a0780c73d499f6721fe
-data.fp.basic: No mathlib4#1467 7b78d1776212a91ecc94cf601f83bdcc46b04213
+data.fp.basic: Yes mathlib4#1467 7b78d1776212a91ecc94cf601f83bdcc46b04213
 data.fun_like.basic: Yes mathlib4#541 a148d797a1094ab554ad4183a4ad6f130358ef64
 data.fun_like.embedding: Yes mathlib4#541 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.fun_like.equiv: Yes mathlib4#541 f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
@@ -2034,7 +2034,7 @@ linear_algebra.free_module.ideal_quotient: 'No'
 linear_algebra.free_module.pid: 'No'
 linear_algebra.free_module.rank: 'No'
 linear_algebra.free_module.strong_rank_condition: 'No'
-linear_algebra.general_linear_group: 'No'
+linear_algebra.general_linear_group: No mathlib4#2035 2705404e701abc6b3127da906f40bae062a169c9
 linear_algebra.invariant_basis_number: 'No'
 linear_algebra.isomorphisms: 'No'
 linear_algebra.lagrange: 'No'
@@ -2906,7 +2906,7 @@ topology.order.hom.esakia: 'No'
 topology.order.lattice: 'No'
 topology.order.lower_topology: 'No'
 topology.order.priestley: 'No'
-topology.paracompact: 'No'
+topology.paracompact: No mathlib4#2036 2705404e701abc6b3127da906f40bae062a169c9
 topology.partial: 'No'
 topology.partition_of_unity: 'No'
 topology.path_connected: 'No'
@@ -2960,7 +2960,7 @@ topology.uniform_space.equicontinuity: 'No'
 topology.uniform_space.equiv: 'No'
 topology.uniform_space.matrix: 'No'
 topology.uniform_space.pi: 'No'
-topology.uniform_space.separation: No mathlib4#2014 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
+topology.uniform_space.separation: Yes mathlib4#2014 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 topology.uniform_space.uniform_convergence: 'No'
 topology.uniform_space.uniform_convergence_topology: 'No'
 topology.uniform_space.uniform_embedding: 'No'
