@@ -42,7 +42,8 @@
 ```
 algebra.abs:
   mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
-  mathlib4_pr: mathlib4#477
+  mathlib4_file: Mathlib/Algebra/Abs.lean
+  mathlib4_pr: 477
   ported: true
 algebra.add_torsor:
   comment:
@@ -82,71 +83,87 @@ algebra.algebraic_card:
   ported: false
 algebra.associated:
   mathlib3_hash: 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
-  mathlib4_pr: mathlib4#1098
+  mathlib4_file: Mathlib/Algebra/Associated.lean
+  mathlib4_pr: 1098
   ported: true
 algebra.big_operators.associated:
   mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-  mathlib4_pr: mathlib4#1943
+  mathlib4_file: Mathlib/Algebra/BigOperators/Associated.lean
+  mathlib4_pr: 1943
   ported: true
 algebra.big_operators.basic:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1628
+  mathlib4_file: Mathlib/Algebra/BigOperators/Basic.lean
+  mathlib4_pr: 1628
   ported: true
 algebra.big_operators.default:
   ported: false
 algebra.big_operators.fin:
   mathlib3_hash: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
-  mathlib4_pr: mathlib4#1848
+  mathlib4_file: Mathlib/Algebra/BigOperators/Fin.lean
+  mathlib4_pr: 1848
   ported: true
 algebra.big_operators.finprod:
   mathlib3_hash: d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
-  mathlib4_pr: mathlib4#1766
+  mathlib4_file: Mathlib/Algebra/BigOperators/Finprod.lean
+  mathlib4_pr: 1766
   ported: true
 algebra.big_operators.finsupp:
   mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-  mathlib4_pr: mathlib4#1900
+  mathlib4_file: Mathlib/Algebra/BigOperators/Finsupp.lean
+  mathlib4_pr: 1900
   ported: true
 algebra.big_operators.intervals:
   mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-  mathlib4_pr: mathlib4#1901
+  mathlib4_file: Mathlib/Algebra/BigOperators/Intervals.lean
+  mathlib4_pr: 1901
   ported: true
 algebra.big_operators.multiset.basic:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1526
+  mathlib4_file: Mathlib/Algebra/BigOperators/Multiset/Basic.lean
+  mathlib4_pr: 1526
   ported: true
 algebra.big_operators.multiset.lemmas:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1536
+  mathlib4_file: Mathlib/Algebra/BigOperators/Multiset/Lemmas.lean
+  mathlib4_pr: 1536
   ported: true
 algebra.big_operators.nat_antidiagonal:
   mathlib3_hash: 008205aa645b3f194c1da47025c5f110c8406eab
-  mathlib4_pr: mathlib4#1656
+  mathlib4_file: Mathlib/Algebra/BigOperators/NatAntidiagonal.lean
+  mathlib4_pr: 1656
   ported: true
 algebra.big_operators.norm_num:
   ported: false
 algebra.big_operators.option:
   mathlib3_hash: 008205aa645b3f194c1da47025c5f110c8406eab
-  mathlib4_pr: mathlib4#1653
+  mathlib4_file: Mathlib/Algebra/BigOperators/Option.lean
+  mathlib4_pr: 1653
   ported: true
 algebra.big_operators.order:
   mathlib3_hash: 509de852e1de55e1efa8eacfa11df0823f26f226
-  mathlib4_pr: mathlib4#1673
+  mathlib4_file: Mathlib/Algebra/BigOperators/Order.lean
+  mathlib4_pr: 1673
   ported: true
 algebra.big_operators.pi:
   mathlib3_hash: 509de852e1de55e1efa8eacfa11df0823f26f226
-  mathlib4_pr: mathlib4#1687
+  mathlib4_file: Mathlib/Algebra/BigOperators/Pi.lean
+  mathlib4_pr: 1687
   ported: true
 algebra.big_operators.ring:
   mathlib3_hash: 008205aa645b3f194c1da47025c5f110c8406eab
-  mathlib4_pr: mathlib4#1645
+  mathlib4_file: Mathlib/Algebra/BigOperators/Ring.lean
+  mathlib4_pr: 1645
   ported: true
 algebra.big_operators.ring_equiv:
   mathlib3_hash: 008205aa645b3f194c1da47025c5f110c8406eab
-  mathlib4_pr: mathlib4#1647
+  mathlib4_file: Mathlib/Algebra/BigOperators/RingEquiv.lean
+  mathlib4_pr: 1647
   ported: true
 algebra.bounds:
   mathlib3_hash: dd71334db81d0bd444af1ee339a29298bef40734
-  mathlib4_pr: mathlib4#1452
+  mathlib4_file: Mathlib/Algebra/Bounds.lean
+  mathlib4_pr: 1452
   ported: true
 algebra.category.Algebra.basic:
   ported: false
@@ -284,15 +301,18 @@ algebra.char_p.two:
   ported: false
 algebra.char_zero.defs:
   mathlib3_hash: d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
-  mathlib4_pr: mathlib4#661
+  mathlib4_file: Mathlib/Algebra/CharZero/Defs.lean
+  mathlib4_pr: 661
   ported: true
 algebra.char_zero.infinite:
   mathlib3_hash: 509de852e1de55e1efa8eacfa11df0823f26f226
-  mathlib4_pr: mathlib4#1694
+  mathlib4_file: Mathlib/Algebra/CharZero/Infinite.lean
+  mathlib4_pr: 1694
   ported: true
 algebra.char_zero.lemmas:
   mathlib3_hash: 9116dd6709f303dcf781632e15fdef382b0fc579
-  mathlib4_pr: mathlib4#1164
+  mathlib4_file: Mathlib/Algebra/CharZero/Lemmas.lean
+  mathlib4_pr: 1164
   ported: true
 algebra.char_zero.quotient:
   mathlib3_hash: d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
@@ -326,7 +346,8 @@ algebra.continued_fractions.translations:
   ported: false
 algebra.covariant_and_contravariant:
   mathlib3_hash: 2258b40dacd2942571c8ce136215350c702dc78f
-  mathlib4_pr: mathlib4#467
+  mathlib4_file: Mathlib/Algebra/CovariantAndContravariant.lean
+  mathlib4_pr: 467
   ported: true
 algebra.cubic_discriminant:
   ported: false
@@ -338,7 +359,8 @@ algebra.direct_sum.algebra:
   ported: false
 algebra.direct_sum.basic:
   mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-  mathlib4_pr: mathlib4#1923
+  mathlib4_file: Mathlib/Algebra/DirectSum/Basic.lean
+  mathlib4_pr: 1923
   ported: true
 algebra.direct_sum.decomposition:
   ported: false
@@ -354,105 +376,128 @@ algebra.direct_sum.ring:
   ported: false
 algebra.divisibility.basic:
   mathlib3_hash: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-  mathlib4_pr: mathlib4#833
+  mathlib4_file: Mathlib/Algebra/Divisibility/Basic.lean
+  mathlib4_pr: 833
   ported: true
 algebra.divisibility.units:
   mathlib3_hash: e574b1a4e891376b0ef974b926da39e05da12a06
-  mathlib4_pr: mathlib4#848
+  mathlib4_file: Mathlib/Algebra/Divisibility/Units.lean
+  mathlib4_pr: 848
   ported: true
 algebra.dual_number:
   ported: false
 algebra.euclidean_domain.basic:
   mathlib3_hash: 655994e298904d7e5bbd1e18c95defd7b543eb94
-  mathlib4_pr: mathlib4#919
+  mathlib4_file: Mathlib/Algebra/EuclideanDomain/Basic.lean
+  mathlib4_pr: 919
   ported: true
 algebra.euclidean_domain.defs:
   mathlib3_hash: f1a2caaf51ef593799107fe9a8d5e411599f3996
-  mathlib4_pr: mathlib4#871
+  mathlib4_file: Mathlib/Algebra/EuclideanDomain/Defs.lean
+  mathlib4_pr: 871
   ported: true
 algebra.euclidean_domain.instances:
   mathlib3_hash: cf9386b56953fb40904843af98b7a80757bbe7f9
-  mathlib4_pr: mathlib4#959
+  mathlib4_file: Mathlib/Algebra/EuclideanDomain/Instances.lean
+  mathlib4_pr: 959
   ported: true
 algebra.field.basic:
   mathlib3_hash: fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
-  mathlib4_pr: mathlib4#975
+  mathlib4_file: Mathlib/Algebra/Field/Basic.lean
+  mathlib4_pr: 975
   ported: true
 algebra.field.defs:
   mathlib3_hash: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-  mathlib4_pr: mathlib4#668
+  mathlib4_file: Mathlib/Algebra/Field/Defs.lean
+  mathlib4_pr: 668
   ported: true
 algebra.field.opposite:
   mathlib3_hash: aba57d4d3dae35460225919dcd82fe91355162f9
-  mathlib4_pr: mathlib4#1049
+  mathlib4_file: Mathlib/Algebra/Field/Opposite.lean
+  mathlib4_pr: 1049
   ported: true
 algebra.field.power:
   mathlib3_hash: 1e05171a5e8cf18d98d9cf7b207540acb044acae
-  mathlib4_pr: mathlib4#1305
+  mathlib4_file: Mathlib/Algebra/Field/Power.lean
+  mathlib4_pr: 1305
   ported: true
 algebra.free:
   mathlib3_hash: 6d0adfa76594f304b4650d098273d4366edeb61b
-  mathlib4_pr: mathlib4#1353
+  mathlib4_file: Mathlib/Algebra/Free.lean
+  mathlib4_pr: 1353
   ported: true
 algebra.free_algebra:
   ported: false
 algebra.free_monoid.basic:
   mathlib3_hash: dd71334db81d0bd444af1ee339a29298bef40734
-  mathlib4_pr: mathlib4#1443
+  mathlib4_file: Mathlib/Algebra/FreeMonoid/Basic.lean
+  mathlib4_pr: 1443
   ported: true
 algebra.free_monoid.count:
   mathlib3_hash: a2d2e18906e2b62627646b5d5be856e6a642062f
-  mathlib4_pr: mathlib4#1483
+  mathlib4_file: Mathlib/Algebra/FreeMonoid/Count.lean
+  mathlib4_pr: 1483
   ported: true
 algebra.free_non_unital_non_assoc_algebra:
   ported: false
 algebra.gcd_monoid.basic:
   mathlib3_hash: 550b58538991c8977703fdeb7c9d51a5aa27df11
-  mathlib4_pr: mathlib4#1135
+  mathlib4_file: Mathlib/Algebra/GCDMonoid/Basic.lean
+  mathlib4_pr: 1135
   ported: true
 algebra.gcd_monoid.div:
   ported: false
 algebra.gcd_monoid.finset:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1612
+  mathlib4_file: Mathlib/Algebra/GCDMonoid/Finset.lean
+  mathlib4_pr: 1612
   ported: true
 algebra.gcd_monoid.integrally_closed:
   ported: false
 algebra.gcd_monoid.multiset:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1565
+  mathlib4_file: Mathlib/Algebra/GCDMonoid/Multiset.lean
+  mathlib4_pr: 1565
   ported: true
 algebra.geom_sum:
   mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-  mathlib4_pr: mathlib4#1922
+  mathlib4_file: Mathlib/Algebra/GeomSum.lean
+  mathlib4_pr: 1922
   ported: true
 algebra.graded_monoid:
   mathlib3_hash: 008205aa645b3f194c1da47025c5f110c8406eab
-  mathlib4_pr: mathlib4#1689
+  mathlib4_file: Mathlib/Algebra/GradedMonoid.lean
+  mathlib4_pr: 1689
   ported: true
 algebra.graded_mul_action:
   mathlib3_hash: 861a26926586cd46ff80264d121cdb6fa0e35cc1
-  mathlib4_pr: mathlib4#1959
+  mathlib4_file: Mathlib/Algebra/GradedMulAction.lean
+  mathlib4_pr: 1959
   ported: true
 algebra.group.basic:
   mathlib3_hash: 966e0cf0685c9cedf8a3283ac69eef4d5f2eaca2
-  mathlib4_pr: mathlib4#4
+  mathlib4_file: Mathlib/Algebra/Group/Basic.lean
+  mathlib4_pr: 4
   ported: true
 algebra.group.commutator:
   mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
-  mathlib4_pr: mathlib4#582
+  mathlib4_file: Mathlib/Algebra/Group/Commutator.lean
+  mathlib4_pr: 582
   ported: true
 algebra.group.commute:
   mathlib3_hash: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-  mathlib4_pr: mathlib4#457
+  mathlib4_file: Mathlib/Algebra/Group/Commute.lean
+  mathlib4_pr: 457
   ported: true
 algebra.group.conj:
   mathlib3_hash: 0743cc5d9d86bcd1bba10f480e948a257d65056f
-  mathlib4_pr: mathlib4#1158
+  mathlib4_file: Mathlib/Algebra/Group/Conj.lean
+  mathlib4_pr: 1158
   ported: true
 algebra.group.conj_finite:
   mathlib3_hash: 1126441d6bccf98c81214a0780c73d499f6721fe
-  mathlib4_pr: mathlib4#1737
+  mathlib4_file: Mathlib/Algebra/Group/ConjFinite.lean
+  mathlib4_pr: 1737
   ported: true
 algebra.group.default:
   comment:
@@ -461,67 +506,83 @@ algebra.group.default:
   ported: false
 algebra.group.defs:
   mathlib3_hash: 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
-  mathlib4_pr: mathlib4#4
+  mathlib4_file: Mathlib/Algebra/Group/Defs.lean
+  mathlib4_pr: 4
   ported: true
 algebra.group.ext:
   mathlib3_hash: e574b1a4e891376b0ef974b926da39e05da12a06
-  mathlib4_pr: mathlib4#850
+  mathlib4_file: Mathlib/Algebra/Group/Ext.lean
+  mathlib4_pr: 850
   ported: true
 algebra.group.inj_surj:
   mathlib3_hash: d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
-  mathlib4_pr: mathlib4#707
+  mathlib4_file: Mathlib/Algebra/Group/InjSurj.lean
+  mathlib4_pr: 707
   ported: true
 algebra.group.opposite:
   mathlib3_hash: 655994e298904d7e5bbd1e18c95defd7b543eb94
-  mathlib4_pr: mathlib4#912
+  mathlib4_file: Mathlib/Algebra/Group/Opposite.lean
+  mathlib4_pr: 912
   ported: true
 algebra.group.order_synonym:
   mathlib3_hash: d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
-  mathlib4_pr: mathlib4#651
+  mathlib4_file: Mathlib/Algebra/Group/OrderSynonym.lean
+  mathlib4_pr: 651
   ported: true
 algebra.group.pi:
   mathlib3_hash: b3f25363ae62cb169e72cd6b8b1ac97bacf21ca7
-  mathlib4_pr: mathlib4#1088
+  mathlib4_file: Mathlib/Algebra/Group/Pi.lean
+  mathlib4_pr: 1088
   ported: true
 algebra.group.prod:
   mathlib3_hash: cf9386b56953fb40904843af98b7a80757bbe7f9
-  mathlib4_pr: mathlib4#968
+  mathlib4_file: Mathlib/Algebra/Group/Prod.lean
+  mathlib4_pr: 968
   ported: true
 algebra.group.semiconj:
   mathlib3_hash: a148d797a1094ab554ad4183a4ad6f130358ef64
-  mathlib4_pr: mathlib4#457
+  mathlib4_file: Mathlib/Algebra/Group/Semiconj.lean
+  mathlib4_pr: 457
   ported: true
 algebra.group.type_tags:
   mathlib3_hash: 6eb334bd8f3433d5b08ba156b8ec3e6af47e1904
-  mathlib4_pr: mathlib4#832
+  mathlib4_file: Mathlib/Algebra/Group/TypeTags.lean
+  mathlib4_pr: 832
   ported: true
 algebra.group.ulift:
   mathlib3_hash: 655994e298904d7e5bbd1e18c95defd7b543eb94
-  mathlib4_pr: mathlib4#906
+  mathlib4_file: Mathlib/Algebra/Group/ULift.lean
+  mathlib4_pr: 906
   ported: true
 algebra.group.unique_prods:
   mathlib3_hash: d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
-  mathlib4_pr: mathlib4#1764
+  mathlib4_file: Mathlib/Algebra/Group/UniqueProds.lean
+  mathlib4_pr: 1764
   ported: true
 algebra.group.units:
   mathlib3_hash: 0f601d095cdfe465edc51882323d19e6b333c419
-  mathlib4_pr: mathlib4#457
+  mathlib4_file: Mathlib/Algebra/Group/Units.lean
+  mathlib4_pr: 457
   ported: true
 algebra.group.with_one.basic:
   mathlib3_hash: 4dc134b97a3de65ef2ed881f3513d56260971562
-  mathlib4_pr: mathlib4#922
+  mathlib4_file: Mathlib/Algebra/Group/WithOne/Basic.lean
+  mathlib4_pr: 922
   ported: true
 algebra.group.with_one.defs:
   mathlib3_hash: e574b1a4e891376b0ef974b926da39e05da12a06
-  mathlib4_pr: mathlib4#841
+  mathlib4_file: Mathlib/Algebra/Group/WithOne/Defs.lean
+  mathlib4_pr: 841
   ported: true
 algebra.group.with_one.units:
   mathlib3_hash: 4e87c8477c6c38b753f050bc9664b94ee859896c
-  mathlib4_pr: mathlib4#955
+  mathlib4_file: Mathlib/Algebra/Group/WithOne/Units.lean
+  mathlib4_pr: 955
   ported: true
 algebra.group_power.basic:
   mathlib3_hash: 9b2660e1b25419042c8da10bf411aa3c67f14383
-  mathlib4_pr: mathlib4#457
+  mathlib4_file: Mathlib/Algebra/GroupPower/Basic.lean
+  mathlib4_pr: 457
   ported: true
 algebra.group_power.default:
   comment:
@@ -530,37 +591,45 @@ algebra.group_power.default:
   ported: false
 algebra.group_power.identities:
   mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
-  mathlib4_pr: mathlib4#531
+  mathlib4_file: Mathlib/Algebra/GroupPower/Identities.lean
+  mathlib4_pr: 531
   ported: true
 algebra.group_power.lemmas:
   mathlib3_hash: 02c4026cbe3cd2122eb8ff196c80f24441037002
-  mathlib4_pr: mathlib4#507
+  mathlib4_file: Mathlib/Algebra/GroupPower/Lemmas.lean
+  mathlib4_pr: 507
   ported: true
 algebra.group_power.order:
   mathlib3_hash: fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
-  mathlib4_pr: mathlib4#1043
+  mathlib4_file: Mathlib/Algebra/GroupPower/Order.lean
+  mathlib4_pr: 1043
   ported: true
 algebra.group_power.ring:
   mathlib3_hash: fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
-  mathlib4_pr: mathlib4#979
+  mathlib4_file: Mathlib/Algebra/GroupPower/Ring.lean
+  mathlib4_pr: 979
   ported: true
 algebra.group_ring_action.basic:
   mathlib3_hash: 207cfac9fcd06138865b5d04f7091e46d9320432
-  mathlib4_pr: _
+  mathlib4_file: Mathlib/Algebra/GroupRingAction/Basic.lean
+  mathlib4_pr: null
   ported: true
 algebra.group_ring_action.invariant:
   ported: false
 algebra.group_ring_action.subobjects:
   mathlib3_hash: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
-  mathlib4_pr: mathlib4#1849
+  mathlib4_file: Mathlib/Algebra/GroupRingAction/Subobjects.lean
+  mathlib4_pr: 1849
   ported: true
 algebra.group_with_zero.basic:
   mathlib3_hash: 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
-  mathlib4_pr: mathlib4#669
+  mathlib4_file: Mathlib/Algebra/GroupWithZero/Basic.lean
+  mathlib4_pr: 669
   ported: true
 algebra.group_with_zero.commute:
   mathlib3_hash: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-  mathlib4_pr: mathlib4#762
+  mathlib4_file: Mathlib/Algebra/GroupWithZero/Commute.lean
+  mathlib4_pr: 762
   ported: true
 algebra.group_with_zero.default:
   comment:
@@ -569,97 +638,120 @@ algebra.group_with_zero.default:
   ported: false
 algebra.group_with_zero.defs:
   mathlib3_hash: 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
-  mathlib4_pr: mathlib4#4
+  mathlib4_file: Mathlib/Algebra/GroupWithZero/Defs.lean
+  mathlib4_pr: 4
   ported: true
 algebra.group_with_zero.divisibility:
   mathlib3_hash: f1a2caaf51ef593799107fe9a8d5e411599f3996
-  mathlib4_pr: mathlib4#870
+  mathlib4_file: Mathlib/Algebra/GroupWithZero/Divisibility.lean
+  mathlib4_pr: 870
   ported: true
 algebra.group_with_zero.inj_surj:
   mathlib3_hash: a148d797a1094ab554ad4183a4ad6f130358ef64
-  mathlib4_pr: mathlib4#722
+  mathlib4_file: Mathlib/Algebra/GroupWithZero/InjSurj.lean
+  mathlib4_pr: 722
   ported: true
 algebra.group_with_zero.power:
   mathlib3_hash: 46a64b5b4268c594af770c44d9e502afc6a515cb
-  mathlib4_pr: mathlib4#1251
+  mathlib4_file: Mathlib/Algebra/GroupWithZero/Power.lean
+  mathlib4_pr: 1251
   ported: true
 algebra.group_with_zero.semiconj:
   mathlib3_hash: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-  mathlib4_pr: mathlib4#757
+  mathlib4_file: Mathlib/Algebra/GroupWithZero/Semiconj.lean
+  mathlib4_pr: 757
   ported: true
 algebra.group_with_zero.units.basic:
   mathlib3_hash: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-  mathlib4_pr: mathlib4#735
+  mathlib4_file: Mathlib/Algebra/GroupWithZero/Units/Basic.lean
+  mathlib4_pr: 735
   ported: true
 algebra.group_with_zero.units.lemmas:
   mathlib3_hash: 4dc134b97a3de65ef2ed881f3513d56260971562
-  mathlib4_pr: mathlib4#920
+  mathlib4_file: Mathlib/Algebra/GroupWithZero/Units/Lemmas.lean
+  mathlib4_pr: 920
   ported: true
 algebra.hierarchy_design:
   mathlib3_hash: 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
-  mathlib4_pr: mathlib4#657
+  mathlib4_file: Mathlib/Algebra/HierarchyDesign.lean
+  mathlib4_pr: 657
   ported: true
 algebra.hom.aut:
   mathlib3_hash: d4f69d96f3532729da8ebb763f4bc26fcf640f06
-  mathlib4_pr: mathlib4#1111
+  mathlib4_file: Mathlib/Algebra/Hom/Aut.lean
+  mathlib4_pr: 1111
   ported: true
 algebra.hom.centroid:
   mathlib3_hash: 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
-  mathlib4_pr: mathlib4#1325
+  mathlib4_file: Mathlib/Algebra/Hom/Centroid.lean
+  mathlib4_pr: 1325
   ported: true
 algebra.hom.commute:
   mathlib3_hash: 6eb334bd8f3433d5b08ba156b8ec3e6af47e1904
-  mathlib4_pr: mathlib4#831
+  mathlib4_file: Mathlib/Algebra/Hom/Commute.lean
+  mathlib4_pr: 831
   ported: true
 algebra.hom.embedding:
   mathlib3_hash: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-  mathlib4_pr: mathlib4#764
+  mathlib4_file: Mathlib/Algebra/Hom/Embedding.lean
+  mathlib4_pr: 764
   ported: true
 algebra.hom.equiv.basic:
   mathlib3_hash: 67f362670ed961bcb80239dc40ca18bcd4289c77
-  mathlib4_pr: mathlib4#835
+  mathlib4_file: Mathlib/Algebra/Hom/Equiv/Basic.lean
+  mathlib4_pr: 835
   ported: true
 algebra.hom.equiv.type_tags:
   mathlib3_hash: 3342d1b2178381196f818146ff79bc0e7ccd9e2d
-  mathlib4_pr: mathlib4#943
+  mathlib4_file: Mathlib/Algebra/Hom/Equiv/TypeTags.lean
+  mathlib4_pr: 943
   ported: true
 algebra.hom.equiv.units.basic:
   mathlib3_hash: a95b16cbade0f938fc24abd05412bde1e84bab9b
-  mathlib4_pr: mathlib4#895
+  mathlib4_file: Mathlib/Algebra/Hom/Equiv/Units/Basic.lean
+  mathlib4_pr: 895
   ported: true
 algebra.hom.equiv.units.group_with_zero:
   mathlib3_hash: 655994e298904d7e5bbd1e18c95defd7b543eb94
-  mathlib4_pr: mathlib4#901
+  mathlib4_file: Mathlib/Algebra/Hom/Equiv/Units/GroupWithZero.lean
+  mathlib4_pr: 901
   ported: true
 algebra.hom.freiman:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1538
+  mathlib4_file: Mathlib/Algebra/Hom/Freiman.lean
+  mathlib4_pr: 1538
   ported: true
 algebra.hom.group:
   mathlib3_hash: 8c53048add6ffacdda0b36c4917bfe37e209b0ba
-  mathlib4_pr: mathlib4#659
+  mathlib4_file: Mathlib/Algebra/Hom/Group.lean
+  mathlib4_pr: 659
   ported: true
 algebra.hom.group_action:
   mathlib3_hash: e7bab9a85e92cf46c02cb4725a7be2f04691e3a7
-  mathlib4_pr: mathlib4#1424
+  mathlib4_file: Mathlib/Algebra/Hom/GroupAction.lean
+  mathlib4_pr: 1424
   ported: true
 algebra.hom.group_instances:
   mathlib3_hash: 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
-  mathlib4_pr: mathlib4#941
+  mathlib4_file: Mathlib/Algebra/Hom/GroupInstances.lean
+  mathlib4_pr: 941
   ported: true
 algebra.hom.iterate:
   mathlib3_hash: 792a2a264169d64986541c6f8f7e3bbb6acb6295
-  mathlib4_pr: mathlib4#1133
+  mathlib4_file: Mathlib/Algebra/Hom/Iterate.lean
+  mathlib4_pr: 1133
   ported: true
 algebra.hom.non_unital_alg:
   ported: false
 algebra.hom.ring:
   mathlib3_hash: cf9386b56953fb40904843af98b7a80757bbe7f9
-  mathlib4_pr: mathlib4#958
+  mathlib4_file: Mathlib/Algebra/Hom/Ring.lean
+  mathlib4_pr: 958
   ported: true
 algebra.hom.units:
   mathlib3_hash: 76171581280d5b5d1e2d1f4f37e5420357bdc636
-  mathlib4_pr: mathlib4#745
+  mathlib4_file: Mathlib/Algebra/Hom/Units.lean
+  mathlib4_pr: 745
   ported: true
 algebra.homology.Module:
   ported: false
@@ -669,7 +761,8 @@ algebra.homology.augment:
   ported: false
 algebra.homology.complex_shape:
   mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
-  mathlib4_pr: mathlib4#635
+  mathlib4_file: Mathlib/Algebra/Homology/ComplexShape.lean
+  mathlib4_pr: 635
   ported: true
 algebra.homology.differential_object:
   ported: false
@@ -701,15 +794,18 @@ algebra.homology.single:
   ported: false
 algebra.indicator_function:
   mathlib3_hash: 2445c98ae4b87eabebdde552593519b9b6dc350c
-  mathlib4_pr: mathlib4#1752
+  mathlib4_file: Mathlib/Algebra/IndicatorFunction.lean
+  mathlib4_pr: 1752
   ported: true
 algebra.invertible:
   mathlib3_hash: 10b4e499f43088dd3bb7b5796184ad5216648ab1
-  mathlib4_pr: mathlib4#930
+  mathlib4_file: Mathlib/Algebra/Invertible.lean
+  mathlib4_pr: 930
   ported: true
 algebra.is_prime_pow:
   mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-  mathlib4_pr: mathlib4#1925
+  mathlib4_file: Mathlib/Algebra/IsPrimePow.lean
+  mathlib4_pr: 1925
   ported: true
 algebra.jordan.basic:
   ported: false
@@ -769,11 +865,13 @@ algebra.module.algebra:
   ported: false
 algebra.module.basic:
   mathlib3_hash: 966e0cf0685c9cedf8a3283ac69eef4d5f2eaca2
-  mathlib4_pr: mathlib4#1169
+  mathlib4_file: Mathlib/Algebra/Module/Basic.lean
+  mathlib4_pr: 1169
   ported: true
 algebra.module.big_operators:
   mathlib3_hash: 509de852e1de55e1efa8eacfa11df0823f26f226
-  mathlib4_pr: mathlib4#1665
+  mathlib4_file: Mathlib/Algebra/Module/BigOperators.lean
+  mathlib4_pr: 1665
   ported: true
 algebra.module.bimodule:
   ported: false
@@ -786,51 +884,60 @@ algebra.module.default:
   ported: false
 algebra.module.equiv:
   mathlib3_hash: 1126441d6bccf98c81214a0780c73d499f6721fe
-  mathlib4_pr: mathlib4#1732
+  mathlib4_file: Mathlib/Algebra/Module/Equiv.lean
+  mathlib4_pr: 1732
   ported: true
 algebra.module.graded_module:
   ported: false
 algebra.module.hom:
   mathlib3_hash: 134625f523e737f650a6ea7f0c82a6177e45e622
-  mathlib4_pr: mathlib4#1417
+  mathlib4_file: Mathlib/Algebra/Module/Hom.lean
+  mathlib4_pr: 1417
   ported: true
 algebra.module.injective:
   ported: false
 algebra.module.linear_map:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1587
+  mathlib4_file: Mathlib/Algebra/Module/LinearMap.lean
+  mathlib4_pr: 1587
   ported: true
 algebra.module.localized_module:
   ported: false
 algebra.module.opposites:
   mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-  mathlib4_pr: mathlib4#1879
+  mathlib4_file: Mathlib/Algebra/Module/Opposites.lean
+  mathlib4_pr: 1879
   ported: true
 algebra.module.pi:
   mathlib3_hash: a437a2499163d85d670479f69f625f461cc5fef9
-  mathlib4_pr: mathlib4#1283
+  mathlib4_file: Mathlib/Algebra/Module/Pi.lean
+  mathlib4_pr: 1283
   ported: true
 algebra.module.pid:
   ported: false
 algebra.module.pointwise_pi:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1557
+  mathlib4_file: Mathlib/Algebra/Module/PointwisePi.lean
+  mathlib4_pr: 1557
   ported: true
 algebra.module.prod:
   mathlib3_hash: a437a2499163d85d670479f69f625f461cc5fef9
-  mathlib4_pr: mathlib4#1282
+  mathlib4_file: Mathlib/Algebra/Module/Prod.lean
+  mathlib4_pr: 1282
   ported: true
 algebra.module.projective:
   ported: false
 algebra.module.submodule.basic:
   mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-  mathlib4_pr: mathlib4#1888
+  mathlib4_file: Mathlib/Algebra/Module/Submodule/Basic.lean
+  mathlib4_pr: 1888
   ported: true
 algebra.module.submodule.bilinear:
   ported: false
 algebra.module.submodule.lattice:
   mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-  mathlib4_pr: mathlib4#1898
+  mathlib4_file: Mathlib/Algebra/Module/Submodule/Lattice.lean
+  mathlib4_pr: 1898
   ported: true
 algebra.module.submodule.pointwise:
   ported: false
@@ -838,7 +945,8 @@ algebra.module.torsion:
   ported: false
 algebra.module.ulift:
   mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-  mathlib4_pr: mathlib4#1880
+  mathlib4_file: Mathlib/Algebra/Module/ULift.lean
+  mathlib4_pr: 1880
   ported: true
 algebra.monoid_algebra.basic:
   ported: false
@@ -854,21 +962,25 @@ algebra.monoid_algebra.to_direct_sum:
   ported: false
 algebra.ne_zero:
   mathlib3_hash: f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
-  mathlib4_pr: mathlib4#557
+  mathlib4_file: Mathlib/Algebra/NeZero.lean
+  mathlib4_pr: 557
   ported: true
 algebra.opposites:
   mathlib3_hash: 7a89b1aed52bcacbcc4a8ad515e72c5c07268940
-  mathlib4_pr: mathlib4#644
+  mathlib4_file: Mathlib/Algebra/Opposites.lean
+  mathlib4_pr: 644
   ported: true
 algebra.order.absolute_value:
   mathlib3_hash: fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
-  mathlib4_pr: mathlib4#974
+  mathlib4_file: Mathlib/Algebra/Order/AbsoluteValue.lean
+  mathlib4_pr: 974
   ported: true
 algebra.order.algebra:
   ported: false
 algebra.order.archimedean:
   mathlib3_hash: e001509c11c4d0f549d91d89da95b4a0b43c714f
-  mathlib4_pr: mathlib4#1462
+  mathlib4_file: Mathlib/Algebra/Order/Archimedean.lean
+  mathlib4_pr: 1462
   ported: true
 algebra.order.chebyshev:
   ported: false
@@ -876,95 +988,118 @@ algebra.order.complete_field:
   ported: false
 algebra.order.euclidean_absolute_value:
   mathlib3_hash: 422e70f7ce183d2900c586a8cda8381e788a0c62
-  mathlib4_pr: mathlib4#1267
+  mathlib4_file: Mathlib/Algebra/Order/EuclideanAbsoluteValue.lean
+  mathlib4_pr: 1267
   ported: true
 algebra.order.field.basic:
   mathlib3_hash: f835503164c75764d4165d9e630bf27694d73ec6
-  mathlib4_pr: mathlib4#1065
+  mathlib4_file: Mathlib/Algebra/Order/Field/Basic.lean
+  mathlib4_pr: 1065
   ported: true
 algebra.order.field.canonical.basic:
   mathlib3_hash: ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
-  mathlib4_pr: mathlib4#1018
+  mathlib4_file: Mathlib/Algebra/Order/Field/Canonical/Basic.lean
+  mathlib4_pr: 1018
   ported: true
 algebra.order.field.canonical.defs:
   mathlib3_hash: fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
-  mathlib4_pr: mathlib4#985
+  mathlib4_file: Mathlib/Algebra/Order/Field/Canonical/Defs.lean
+  mathlib4_pr: 985
   ported: true
 algebra.order.field.defs:
   mathlib3_hash: 655994e298904d7e5bbd1e18c95defd7b543eb94
-  mathlib4_pr: mathlib4#905
+  mathlib4_file: Mathlib/Algebra/Order/Field/Defs.lean
+  mathlib4_pr: 905
   ported: true
 algebra.order.field.inj_surj:
   mathlib3_hash: ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
-  mathlib4_pr: mathlib4#1017
+  mathlib4_file: Mathlib/Algebra/Order/Field/InjSurj.lean
+  mathlib4_pr: 1017
   ported: true
 algebra.order.field.pi:
   mathlib3_hash: 509de852e1de55e1efa8eacfa11df0823f26f226
-  mathlib4_pr: mathlib4#1695
+  mathlib4_file: Mathlib/Algebra/Order/Field/Pi.lean
+  mathlib4_pr: 1695
   ported: true
 algebra.order.field.power:
   mathlib3_hash: 422e70f7ce183d2900c586a8cda8381e788a0c62
-  mathlib4_pr: mathlib4#1256
+  mathlib4_file: Mathlib/Algebra/Order/Field/Power.lean
+  mathlib4_pr: 1256
   ported: true
 algebra.order.floor:
   mathlib3_hash: 1e05171a5e8cf18d98d9cf7b207540acb044acae
-  mathlib4_pr: mathlib4#1304
+  mathlib4_file: Mathlib/Algebra/Order/Floor.lean
+  mathlib4_pr: 1304
   ported: true
 algebra.order.group.abs:
   mathlib3_hash: a95b16cbade0f938fc24abd05412bde1e84bab9b
-  mathlib4_pr: mathlib4#896
+  mathlib4_file: Mathlib/Algebra/Order/Group/Abs.lean
+  mathlib4_pr: 896
   ported: true
 algebra.order.group.bounds:
   mathlib3_hash: d012cd09a9b256d870751284dd6a29882b0be105
-  mathlib4_pr: mathlib4#1069
+  mathlib4_file: Mathlib/Algebra/Order/Group/Bounds.lean
+  mathlib4_pr: 1069
   ported: true
 algebra.order.group.defs:
   mathlib3_hash: 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
-  mathlib4_pr: mathlib4#869
+  mathlib4_file: Mathlib/Algebra/Order/Group/Defs.lean
+  mathlib4_pr: 869
   ported: true
 algebra.order.group.densely_ordered:
   mathlib3_hash: 4e87c8477c6c38b753f050bc9664b94ee859896c
-  mathlib4_pr: mathlib4#956
+  mathlib4_file: Mathlib/Algebra/Order/Group/DenselyOrdered.lean
+  mathlib4_pr: 956
   ported: true
 algebra.order.group.inj_surj:
   mathlib3_hash: 655994e298904d7e5bbd1e18c95defd7b543eb94
-  mathlib4_pr: mathlib4#916
+  mathlib4_file: Mathlib/Algebra/Order/Group/InjSurj.lean
+  mathlib4_pr: 916
   ported: true
 algebra.order.group.instances:
   mathlib3_hash: a95b16cbade0f938fc24abd05412bde1e84bab9b
-  mathlib4_pr: mathlib4#890
+  mathlib4_file: Mathlib/Algebra/Order/Group/Instances.lean
+  mathlib4_pr: 890
   ported: true
 algebra.order.group.min_max:
   mathlib3_hash: 10b4e499f43088dd3bb7b5796184ad5216648ab1
-  mathlib4_pr: mathlib4#933
+  mathlib4_file: Mathlib/Algebra/Order/Group/MinMax.lean
+  mathlib4_pr: 933
   ported: true
 algebra.order.group.order_iso:
   mathlib3_hash: a95b16cbade0f938fc24abd05412bde1e84bab9b
-  mathlib4_pr: mathlib4#895
+  mathlib4_file: Mathlib/Algebra/Order/Group/OrderIso.lean
+  mathlib4_pr: 895
   ported: true
 algebra.order.group.prod:
   mathlib3_hash: ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
-  mathlib4_pr: mathlib4#1026
+  mathlib4_file: Mathlib/Algebra/Order/Group/Prod.lean
+  mathlib4_pr: 1026
   ported: true
 algebra.order.group.type_tags:
   mathlib3_hash: 2258b40dacd2942571c8ce136215350c702dc78f
-  mathlib4_pr: mathlib4#921
+  mathlib4_file: Mathlib/Algebra/Order/Group/TypeTags.lean
+  mathlib4_pr: 921
   ported: true
 algebra.order.group.units:
   mathlib3_hash: a95b16cbade0f938fc24abd05412bde1e84bab9b
-  mathlib4_pr: mathlib4#898
+  mathlib4_file: Mathlib/Algebra/Order/Group/Units.lean
+  mathlib4_pr: 898
   ported: true
 algebra.order.group.with_top:
   mathlib3_hash: f178c0e25af359f6cbc72a96a243efd3b12423a3
-  mathlib4_pr: mathlib4#946
+  mathlib4_file: Mathlib/Algebra/Order/Group/WithTop.lean
+  mathlib4_pr: 946
   ported: true
 algebra.order.hom.basic:
   mathlib3_hash: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-  mathlib4_pr: mathlib4#627
+  mathlib4_file: Mathlib/Algebra/Order/Hom/Basic.lean
+  mathlib4_pr: 627
   ported: true
 algebra.order.hom.monoid:
   mathlib3_hash: 3342d1b2178381196f818146ff79bc0e7ccd9e2d
-  mathlib4_pr: mathlib4#944
+  mathlib4_file: Mathlib/Algebra/Order/Hom/Monoid.lean
+  mathlib4_pr: 944
   ported: true
 algebra.order.hom.ring:
   mathlib3_hash: a2d2e18906e2b62627646b5d5be856e6a642062f
@@ -974,13 +1109,15 @@ algebra.order.interval:
   ported: false
 algebra.order.invertible:
   mathlib3_hash: ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
-  mathlib4_pr: mathlib4#1006
+  mathlib4_file: Mathlib/Algebra/Order/Invertible.lean
+  mathlib4_pr: 1006
   ported: true
 algebra.order.kleene:
   ported: false
 algebra.order.lattice_group:
   mathlib3_hash: 10b4e499f43088dd3bb7b5796184ad5216648ab1
-  mathlib4_pr: mathlib4#934
+  mathlib4_file: Mathlib/Algebra/Order/LatticeGroup.lean
+  mathlib4_pr: 934
   ported: true
 algebra.order.module:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
@@ -988,67 +1125,83 @@ algebra.order.module:
   ported: false
 algebra.order.monoid.basic:
   mathlib3_hash: 9b2660e1b25419042c8da10bf411aa3c67f14383
-  mathlib4_pr: mathlib4#872
+  mathlib4_file: Mathlib/Algebra/Order/Monoid/Basic.lean
+  mathlib4_pr: 872
   ported: true
 algebra.order.monoid.cancel.basic:
   mathlib3_hash: f1a2caaf51ef593799107fe9a8d5e411599f3996
-  mathlib4_pr: mathlib4#883
+  mathlib4_file: Mathlib/Algebra/Order/Monoid/Cancel/Basic.lean
+  mathlib4_pr: 883
   ported: true
 algebra.order.monoid.cancel.defs:
   mathlib3_hash: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-  mathlib4_pr: mathlib4#774
+  mathlib4_file: Mathlib/Algebra/Order/Monoid/Cancel/Defs.lean
+  mathlib4_pr: 774
   ported: true
 algebra.order.monoid.canonical.defs:
   mathlib3_hash: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-  mathlib4_pr: mathlib4#778
+  mathlib4_file: Mathlib/Algebra/Order/Monoid/Canonical/Defs.lean
+  mathlib4_pr: 778
   ported: true
 algebra.order.monoid.defs:
   mathlib3_hash: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-  mathlib4_pr: mathlib4#771
+  mathlib4_file: Mathlib/Algebra/Order/Monoid/Defs.lean
+  mathlib4_pr: 771
   ported: true
 algebra.order.monoid.lemmas:
   mathlib3_hash: 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
-  mathlib4_pr: mathlib4#608
+  mathlib4_file: Mathlib/Algebra/Order/Monoid/Lemmas.lean
+  mathlib4_pr: 608
   ported: true
 algebra.order.monoid.min_max:
   mathlib3_hash: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-  mathlib4_pr: mathlib4#763
+  mathlib4_file: Mathlib/Algebra/Order/Monoid/MinMax.lean
+  mathlib4_pr: 763
   ported: true
 algebra.order.monoid.nat_cast:
   mathlib3_hash: 07fee0ca54c320250c98bacf31ca5f288b2bcbe2
-  mathlib4_pr: mathlib4#893
+  mathlib4_file: Mathlib/Algebra/Order/Monoid/NatCast.lean
+  mathlib4_pr: 893
   ported: true
 algebra.order.monoid.order_dual:
   mathlib3_hash: 2258b40dacd2942571c8ce136215350c702dc78f
-  mathlib4_pr: mathlib4#786
+  mathlib4_file: Mathlib/Algebra/Order/Monoid/OrderDual.lean
+  mathlib4_pr: 786
   ported: true
 algebra.order.monoid.prod:
   mathlib3_hash: 2258b40dacd2942571c8ce136215350c702dc78f
-  mathlib4_pr: mathlib4#987
+  mathlib4_file: Mathlib/Algebra/Order/Monoid/Prod.lean
+  mathlib4_pr: 987
   ported: true
 algebra.order.monoid.to_mul_bot:
   mathlib3_hash: ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
-  mathlib4_pr: mathlib4#1024
+  mathlib4_file: Mathlib/Algebra/Order/Monoid/ToMulBot.lean
+  mathlib4_pr: 1024
   ported: true
 algebra.order.monoid.type_tags:
   mathlib3_hash: 2258b40dacd2942571c8ce136215350c702dc78f
-  mathlib4_pr: mathlib4#873
+  mathlib4_file: Mathlib/Algebra/Order/Monoid/TypeTags.lean
+  mathlib4_pr: 873
   ported: true
 algebra.order.monoid.units:
   mathlib3_hash: f1a2caaf51ef593799107fe9a8d5e411599f3996
-  mathlib4_pr: mathlib4#873
+  mathlib4_file: Mathlib/Algebra/Order/Monoid/Units.lean
+  mathlib4_pr: 873
   ported: true
 algebra.order.monoid.with_top:
   mathlib3_hash: 2258b40dacd2942571c8ce136215350c702dc78f
-  mathlib4_pr: mathlib4#902
+  mathlib4_file: Mathlib/Algebra/Order/Monoid/WithTop.lean
+  mathlib4_pr: 902
   ported: true
 algebra.order.monoid.with_zero.basic:
   mathlib3_hash: dad7ecf9a1feae63e6e49f07619b7087403fb8d4
-  mathlib4_pr: mathlib4#851
+  mathlib4_file: Mathlib/Algebra/Order/Monoid/WithZero/Basic.lean
+  mathlib4_pr: 851
   ported: true
 algebra.order.monoid.with_zero.defs:
   mathlib3_hash: 4dc134b97a3de65ef2ed881f3513d56260971562
-  mathlib4_pr: mathlib4#851
+  mathlib4_file: Mathlib/Algebra/Order/Monoid/WithZero/Defs.lean
+  mathlib4_pr: 851
   ported: true
 algebra.order.nonneg.field:
   ported: false
@@ -1060,73 +1213,90 @@ algebra.order.nonneg.ring:
   ported: false
 algebra.order.pi:
   mathlib3_hash: 422e70f7ce183d2900c586a8cda8381e788a0c62
-  mathlib4_pr: mathlib4#1259
+  mathlib4_file: Mathlib/Algebra/Order/Pi.lean
+  mathlib4_pr: 1259
   ported: true
 algebra.order.pointwise:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1533
+  mathlib4_file: Mathlib/Algebra/Order/Pointwise.lean
+  mathlib4_pr: 1533
   ported: true
 algebra.order.positive.field:
   mathlib3_hash: bbeb185db4ccee8ed07dc48449414ebfa39cb821
-  mathlib4_pr: mathlib4#1129
+  mathlib4_file: Mathlib/Algebra/Order/Positive/Field.lean
+  mathlib4_pr: 1129
   ported: true
 algebra.order.positive.ring:
   mathlib3_hash: 655994e298904d7e5bbd1e18c95defd7b543eb94
-  mathlib4_pr: mathlib4#911
+  mathlib4_file: Mathlib/Algebra/Order/Positive/Ring.lean
+  mathlib4_pr: 911
   ported: true
 algebra.order.rearrangement:
   ported: false
 algebra.order.ring.abs:
   mathlib3_hash: 10b4e499f43088dd3bb7b5796184ad5216648ab1
-  mathlib4_pr: mathlib4#929
+  mathlib4_file: Mathlib/Algebra/Order/Ring/Abs.lean
+  mathlib4_pr: 929
   ported: true
 algebra.order.ring.canonical:
   mathlib3_hash: a1b3559280c8e09220759127b400d1b02d7ac071
-  mathlib4_pr: mathlib4#905
+  mathlib4_file: Mathlib/Algebra/Order/Ring/Canonical.lean
+  mathlib4_pr: 905
   ported: true
 algebra.order.ring.char_zero:
   mathlib3_hash: 655994e298904d7e5bbd1e18c95defd7b543eb94
-  mathlib4_pr: mathlib4#905
+  mathlib4_file: Mathlib/Algebra/Order/Ring/CharZero.lean
+  mathlib4_pr: 905
   ported: true
 algebra.order.ring.cone:
   mathlib3_hash: 10b4e499f43088dd3bb7b5796184ad5216648ab1
-  mathlib4_pr: mathlib4#935
+  mathlib4_file: Mathlib/Algebra/Order/Ring/Cone.lean
+  mathlib4_pr: 935
   ported: true
 algebra.order.ring.defs:
   mathlib3_hash: 655994e298904d7e5bbd1e18c95defd7b543eb94
-  mathlib4_pr: mathlib4#905
+  mathlib4_file: Mathlib/Algebra/Order/Ring/Defs.lean
+  mathlib4_pr: 905
   ported: true
 algebra.order.ring.inj_surj:
   mathlib3_hash: 655994e298904d7e5bbd1e18c95defd7b543eb94
-  mathlib4_pr: mathlib4#917
+  mathlib4_file: Mathlib/Algebra/Order/Ring/InjSurj.lean
+  mathlib4_pr: 917
   ported: true
 algebra.order.ring.lemmas:
   mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
-  mathlib4_pr: mathlib4#482
+  mathlib4_file: Mathlib/Algebra/Order/Ring/Lemmas.lean
+  mathlib4_pr: 482
   ported: true
 algebra.order.ring.with_top:
   mathlib3_hash: 550b58538991c8977703fdeb7c9d51a5aa27df11
-  mathlib4_pr: mathlib4#976
+  mathlib4_file: Mathlib/Algebra/Order/Ring/WithTop.lean
+  mathlib4_pr: 976
   ported: true
 algebra.order.smul:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1553
+  mathlib4_file: Mathlib/Algebra/Order/SMul.lean
+  mathlib4_pr: 1553
   ported: true
 algebra.order.sub.basic:
   mathlib3_hash: 10b4e499f43088dd3bb7b5796184ad5216648ab1
-  mathlib4_pr: mathlib4#936
+  mathlib4_file: Mathlib/Algebra/Order/Sub/Basic.lean
+  mathlib4_pr: 936
   ported: true
 algebra.order.sub.canonical:
   mathlib3_hash: 62a5626868683c104774de8d85b9855234ac807c
-  mathlib4_pr: mathlib4#814
+  mathlib4_file: Mathlib/Algebra/Order/Sub/Canonical.lean
+  mathlib4_pr: 814
   ported: true
 algebra.order.sub.defs:
   mathlib3_hash: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-  mathlib4_pr: mathlib4#732
+  mathlib4_file: Mathlib/Algebra/Order/Sub/Defs.lean
+  mathlib4_pr: 732
   ported: true
 algebra.order.sub.with_top:
   mathlib3_hash: 10b4e499f43088dd3bb7b5796184ad5216648ab1
-  mathlib4_pr: mathlib4#932
+  mathlib4_file: Mathlib/Algebra/Order/Sub/WithTop.lean
+  mathlib4_pr: 932
   ported: true
 algebra.order.to_interval_mod:
   comment:
@@ -1138,19 +1308,23 @@ algebra.order.upper_lower:
   ported: false
 algebra.order.with_zero:
   mathlib3_hash: 655994e298904d7e5bbd1e18c95defd7b543eb94
-  mathlib4_pr: mathlib4#903
+  mathlib4_file: Mathlib/Algebra/Order/WithZero.lean
+  mathlib4_pr: 903
   ported: true
 algebra.order.zero_le_one:
   mathlib3_hash: 07fee0ca54c320250c98bacf31ca5f288b2bcbe2
-  mathlib4_pr: mathlib4#893
+  mathlib4_file: Mathlib/Algebra/Order/ZeroLEOne.lean
+  mathlib4_pr: 893
   ported: true
 algebra.parity:
   mathlib3_hash: 8631e2d5ea77f6c13054d9151d82b83069680cb1
-  mathlib4_pr: mathlib4#1092
+  mathlib4_file: Mathlib/Algebra/Parity.lean
+  mathlib4_pr: 1092
   ported: true
 algebra.pempty_instances:
   mathlib3_hash: c3019c79074b0619edb4b27553a91b2e82242395
-  mathlib4_pr: mathlib4#615
+  mathlib4_file: Mathlib/Algebra/PEmptyInstances.lean
+  mathlib4_pr: 615
   ported: true
 algebra.periodic:
   mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
@@ -1162,13 +1336,15 @@ algebra.polynomial.group_ring_action:
   ported: false
 algebra.punit_instances:
   mathlib3_hash: 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
-  mathlib4_pr: mathlib4#1319
+  mathlib4_file: Mathlib/Algebra/PUnitInstances.lean
+  mathlib4_pr: 1319
   ported: true
 algebra.quadratic_discriminant:
   ported: false
 algebra.quandle:
   mathlib3_hash: 8631e2d5ea77f6c13054d9151d82b83069680cb1
-  mathlib4_pr: mathlib4#1817
+  mathlib4_file: Mathlib/Algebra/Quandle.lean
+  mathlib4_pr: 1817
   ported: true
 algebra.quaternion:
   ported: false
@@ -1176,41 +1352,50 @@ algebra.quaternion_basis:
   ported: false
 algebra.quotient:
   mathlib3_hash: d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
-  mathlib4_pr: mathlib4#643
+  mathlib4_file: Mathlib/Algebra/Quotient.lean
+  mathlib4_pr: 643
   ported: true
 algebra.regular.basic:
   mathlib3_hash: 5cd3c25312f210fec96ba1edb2aebfb2ccf2010f
-  mathlib4_pr: mathlib4#758
+  mathlib4_file: Mathlib/Algebra/Regular/Basic.lean
+  mathlib4_pr: 758
   ported: true
 algebra.regular.pow:
   mathlib3_hash: 46a64b5b4268c594af770c44d9e502afc6a515cb
-  mathlib4_pr: mathlib4#1248
+  mathlib4_file: Mathlib/Algebra/Regular/Pow.lean
+  mathlib4_pr: 1248
   ported: true
 algebra.regular.smul:
   mathlib3_hash: 550b58538991c8977703fdeb7c9d51a5aa27df11
-  mathlib4_pr: mathlib4#1154
+  mathlib4_file: Mathlib/Algebra/Regular/SMul.lean
+  mathlib4_pr: 1154
   ported: true
 algebra.ring.add_aut:
   mathlib3_hash: a437a2499163d85d670479f69f625f461cc5fef9
-  mathlib4_pr: mathlib4#1284
+  mathlib4_file: Mathlib/Algebra/Ring/AddAut.lean
+  mathlib4_pr: 1284
   ported: true
 algebra.ring.aut:
   mathlib3_hash: 207cfac9fcd06138865b5d04f7091e46d9320432
-  mathlib4_pr: mathlib4#1228
+  mathlib4_file: Mathlib/Algebra/Ring/Aut.lean
+  mathlib4_pr: 1228
   ported: true
 algebra.ring.basic:
   mathlib3_hash: 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
-  mathlib4_pr: mathlib4#4
+  mathlib4_file: Mathlib/Algebra/Ring/Basic.lean
+  mathlib4_pr: 4
   ported: true
 algebra.ring.boolean_ring:
   ported: false
 algebra.ring.commute:
   mathlib3_hash: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-  mathlib4_pr: mathlib4#759
+  mathlib4_file: Mathlib/Algebra/Ring/Commute.lean
+  mathlib4_pr: 759
   ported: true
 algebra.ring.comp_typeclasses:
   mathlib3_hash: 207cfac9fcd06138865b5d04f7091e46d9320432
-  mathlib4_pr: mathlib4#1226
+  mathlib4_file: Mathlib/Algebra/Ring/CompTypeclasses.lean
+  mathlib4_pr: 1226
   ported: true
 algebra.ring.default:
   comment:
@@ -1219,75 +1404,92 @@ algebra.ring.default:
   ported: false
 algebra.ring.defs:
   mathlib3_hash: 314d3a578607dbd2eb2481ab15fceeb62b36cbdb
-  mathlib4_pr: mathlib4#655
+  mathlib4_file: Mathlib/Algebra/Ring/Defs.lean
+  mathlib4_pr: 655
   ported: true
 algebra.ring.divisibility:
   mathlib3_hash: f1a2caaf51ef593799107fe9a8d5e411599f3996
-  mathlib4_pr: mathlib4#864
+  mathlib4_file: Mathlib/Algebra/Ring/Divisibility.lean
+  mathlib4_pr: 864
   ported: true
 algebra.ring.equiv:
   mathlib3_hash: a59dad53320b73ef180174aae867addd707ef00e
-  mathlib4_pr: mathlib4#1077
+  mathlib4_file: Mathlib/Algebra/Ring/Equiv.lean
+  mathlib4_pr: 1077
   ported: true
 algebra.ring.fin:
   mathlib3_hash: 1f0096e6caa61e9c849ec2adbd227e960e9dff58
-  mathlib4_pr: mathlib4#1800
+  mathlib4_file: Mathlib/Algebra/Ring/Fin.lean
+  mathlib4_pr: 1800
   ported: true
 algebra.ring.idempotents:
   mathlib3_hash: 655994e298904d7e5bbd1e18c95defd7b543eb94
-  mathlib4_pr: mathlib4#918
+  mathlib4_file: Mathlib/Algebra/Ring/Idempotents.lean
+  mathlib4_pr: 918
   ported: true
 algebra.ring.inj_surj:
   mathlib3_hash: a148d797a1094ab554ad4183a4ad6f130358ef64
-  mathlib4_pr: mathlib4#734
+  mathlib4_file: Mathlib/Algebra/Ring/InjSurj.lean
+  mathlib4_pr: 734
   ported: true
 algebra.ring.opposite:
   mathlib3_hash: fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
-  mathlib4_pr: mathlib4#977
+  mathlib4_file: Mathlib/Algebra/Ring/Opposite.lean
+  mathlib4_pr: 977
   ported: true
 algebra.ring.order_synonym:
   mathlib3_hash: d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
-  mathlib4_pr: mathlib4#671
+  mathlib4_file: Mathlib/Algebra/Ring/OrderSynonym.lean
+  mathlib4_pr: 671
   ported: true
 algebra.ring.pi:
   mathlib3_hash: ba2245edf0c8bb155f1569fd9b9492a9b384cde6
-  mathlib4_pr: mathlib4#1151
+  mathlib4_file: Mathlib/Algebra/Ring/Pi.lean
+  mathlib4_pr: 1151
   ported: true
 algebra.ring.prod:
   mathlib3_hash: 207cfac9fcd06138865b5d04f7091e46d9320432
-  mathlib4_pr: mathlib4#1229
+  mathlib4_file: Mathlib/Algebra/Ring/Prod.lean
+  mathlib4_pr: 1229
   ported: true
 algebra.ring.regular:
   mathlib3_hash: 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
-  mathlib4_pr: mathlib4#795
+  mathlib4_file: Mathlib/Algebra/Ring/Regular.lean
+  mathlib4_pr: 795
   ported: true
 algebra.ring.semiconj:
   mathlib3_hash: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-  mathlib4_pr: mathlib4#751
+  mathlib4_file: Mathlib/Algebra/Ring/Semiconj.lean
+  mathlib4_pr: 751
   ported: true
 algebra.ring.ulift:
   mathlib3_hash: 207cfac9fcd06138865b5d04f7091e46d9320432
-  mathlib4_pr: mathlib4#1240
+  mathlib4_file: Mathlib/Algebra/Ring/ULift.lean
+  mathlib4_pr: 1240
   ported: true
 algebra.ring.units:
   mathlib3_hash: 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
-  mathlib4_pr: mathlib4#746
+  mathlib4_file: Mathlib/Algebra/Ring/Units.lean
+  mathlib4_pr: 746
   ported: true
 algebra.ring_quot:
   ported: false
 algebra.smul_with_zero:
   mathlib3_hash: 966e0cf0685c9cedf8a3283ac69eef4d5f2eaca2
-  mathlib4_pr: mathlib4#1183
+  mathlib4_file: Mathlib/Algebra/SMulWithZero.lean
+  mathlib4_pr: 1183
   ported: true
 algebra.squarefree:
   ported: false
 algebra.star.basic:
   mathlib3_hash: 44b58b42794e5abe2bf86397c38e26b587e07e59
-  mathlib4_pr: mathlib4#1331
+  mathlib4_file: Mathlib/Algebra/Star/Basic.lean
+  mathlib4_pr: 1331
   ported: true
 algebra.star.big_operators:
   mathlib3_hash: 008205aa645b3f194c1da47025c5f110c8406eab
-  mathlib4_pr: mathlib4#1648
+  mathlib4_file: Mathlib/Algebra/Star/BigOperators.lean
+  mathlib4_pr: 1648
   ported: true
 algebra.star.chsh:
   ported: false
@@ -1297,15 +1499,18 @@ algebra.star.module:
   ported: false
 algebra.star.pi:
   mathlib3_hash: 247a102b14f3cebfee126293341af5f6bed00237
-  mathlib4_pr: mathlib4#1432
+  mathlib4_file: Mathlib/Algebra/Star/Pi.lean
+  mathlib4_pr: 1432
   ported: true
 algebra.star.pointwise:
   mathlib3_hash: 2445c98ae4b87eabebdde552593519b9b6dc350c
-  mathlib4_pr: mathlib4#1749
+  mathlib4_file: Mathlib/Algebra/Star/Pointwise.lean
+  mathlib4_pr: 1749
   ported: true
 algebra.star.prod:
   mathlib3_hash: 247a102b14f3cebfee126293341af5f6bed00237
-  mathlib4_pr: mathlib4#1434
+  mathlib4_file: Mathlib/Algebra/Star/Prod.lean
+  mathlib4_pr: 1434
   ported: true
 algebra.star.self_adjoint:
   mathlib3_hash: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
@@ -1317,11 +1522,13 @@ algebra.star.subalgebra:
   ported: false
 algebra.star.unitary:
   mathlib3_hash: 247a102b14f3cebfee126293341af5f6bed00237
-  mathlib4_pr: mathlib4#1436
+  mathlib4_file: Mathlib/Algebra/Star/Unitary.lean
+  mathlib4_pr: 1436
   ported: true
 algebra.support:
   mathlib3_hash: 2445c98ae4b87eabebdde552593519b9b6dc350c
-  mathlib4_pr: mathlib4#1747
+  mathlib4_file: Mathlib/Algebra/Support.lean
+  mathlib4_pr: 1747
   ported: true
 algebra.symmetrized:
   ported: false
@@ -1329,15 +1536,18 @@ algebra.triv_sq_zero_ext:
   ported: false
 algebra.tropical.basic:
   mathlib3_hash: 9116dd6709f303dcf781632e15fdef382b0fc579
-  mathlib4_pr: mathlib4#1165
+  mathlib4_file: Mathlib/Algebra/Tropical/Basic.lean
+  mathlib4_pr: 1165
   ported: true
 algebra.tropical.big_operators:
   mathlib3_hash: d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
-  mathlib4_pr: mathlib4#1760
+  mathlib4_file: Mathlib/Algebra/Tropical/BigOperators.lean
+  mathlib4_pr: 1760
   ported: true
 algebra.tropical.lattice:
   mathlib3_hash: 6d0adfa76594f304b4650d098273d4366edeb61b
-  mathlib4_pr: mathlib4#1349
+  mathlib4_file: Mathlib/Algebra/Tropical/Lattice.lean
+  mathlib4_pr: 1349
   ported: true
 algebraic_geometry.AffineScheme:
   ported: false
@@ -2105,7 +2315,8 @@ category_theory.category.Groupoid:
   ported: false
 category_theory.category.Kleisli:
   mathlib3_hash: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-  mathlib4_pr: mathlib4#843
+  mathlib4_file: Mathlib/CategoryTheory/Category/KleisliCat.lean
+  mathlib4_pr: 843
   ported: true
 category_theory.category.PartialFun:
   ported: false
@@ -2115,13 +2326,15 @@ category_theory.category.Quiv:
   ported: false
 category_theory.category.Rel:
   mathlib3_hash: afad8e438d03f9d89da2914aa06cb4964ba87a18
-  mathlib4_pr: mathlib4#822
+  mathlib4_file: Mathlib/CategoryTheory/Category/RelCat.lean
+  mathlib4_pr: 822
   ported: true
 category_theory.category.Twop:
   ported: false
 category_theory.category.basic:
   mathlib3_hash: 8350c34a64b9bc3fc64335df8006bffcadc7baa6
-  mathlib4_pr: mathlib4#749
+  mathlib4_file: Mathlib/CategoryTheory/Category/Basic.lean
+  mathlib4_pr: 749
   ported: true
 category_theory.category.galois_connection:
   ported: false
@@ -2153,7 +2366,8 @@ category_theory.concrete_category.basic:
   ported: false
 category_theory.concrete_category.bundled:
   mathlib3_hash: a148d797a1094ab554ad4183a4ad6f130358ef64
-  mathlib4_pr: mathlib4#514
+  mathlib4_file: Mathlib/CategoryTheory/ConcreteCategory/Bundled.lean
+  mathlib4_pr: 514
   ported: true
 category_theory.concrete_category.bundled_hom:
   ported: false
@@ -2197,7 +2411,8 @@ category_theory.equivalence:
   ported: false
 category_theory.essential_image:
   mathlib3_hash: 550b58538991c8977703fdeb7c9d51a5aa27df11
-  mathlib4_pr: mathlib4#1132
+  mathlib4_file: Mathlib/CategoryTheory/EssentialImage.lean
+  mathlib4_pr: 1132
   ported: true
 category_theory.essentially_small:
   ported: false
@@ -2209,15 +2424,18 @@ category_theory.fin_category:
   ported: false
 category_theory.full_subcategory:
   mathlib3_hash: 550b58538991c8977703fdeb7c9d51a5aa27df11
-  mathlib4_pr: mathlib4#1126
+  mathlib4_file: Mathlib/CategoryTheory/FullSubcategory.lean
+  mathlib4_pr: 1126
   ported: true
 category_theory.functor.basic:
   mathlib3_hash: 8350c34a64b9bc3fc64335df8006bffcadc7baa6
-  mathlib4_pr: mathlib4#749
+  mathlib4_file: Mathlib/CategoryTheory/Functor/Basic.lean
+  mathlib4_pr: 749
   ported: true
 category_theory.functor.category:
   mathlib3_hash: 8350c34a64b9bc3fc64335df8006bffcadc7baa6
-  mathlib4_pr: mathlib4#749
+  mathlib4_file: Mathlib/CategoryTheory/Functor/Category.lean
+  mathlib4_pr: 749
   ported: true
 category_theory.functor.const:
   ported: false
@@ -2225,7 +2443,8 @@ category_theory.functor.currying:
   ported: false
 category_theory.functor.default:
   mathlib3_hash: afad8e438d03f9d89da2914aa06cb4964ba87a18
-  mathlib4_pr: mathlib4#822
+  mathlib4_file: Mathlib/CategoryTheory/Functor/Default.lean
+  mathlib4_pr: 822
   ported: true
 category_theory.functor.epi_mono:
   ported: false
@@ -2233,11 +2452,13 @@ category_theory.functor.flat:
   ported: false
 category_theory.functor.fully_faithful:
   mathlib3_hash: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-  mathlib4_pr: mathlib4#846
+  mathlib4_file: Mathlib/CategoryTheory/Functor/FullyFaithful.lean
+  mathlib4_pr: 846
   ported: true
 category_theory.functor.functorial:
   mathlib3_hash: afad8e438d03f9d89da2914aa06cb4964ba87a18
-  mathlib4_pr: mathlib4#822
+  mathlib4_file: Mathlib/CategoryTheory/Functor/Functorial.lean
+  mathlib4_pr: 822
   ported: true
 category_theory.functor.hom:
   ported: false
@@ -2285,7 +2506,8 @@ category_theory.is_connected:
   ported: false
 category_theory.isomorphism:
   mathlib3_hash: 8350c34a64b9bc3fc64335df8006bffcadc7baa6
-  mathlib4_pr: mathlib4#749
+  mathlib4_file: Mathlib/CategoryTheory/Iso.lean
+  mathlib4_pr: 749
   ported: true
 category_theory.isomorphism_classes:
   ported: false
@@ -2579,11 +2801,13 @@ category_theory.morphism_property:
   ported: false
 category_theory.natural_isomorphism:
   mathlib3_hash: 6eb334bd8f3433d5b08ba156b8ec3e6af47e1904
-  mathlib4_pr: mathlib4#820
+  mathlib4_file: Mathlib/CategoryTheory/NatIso.lean
+  mathlib4_pr: 820
   ported: true
 category_theory.natural_transformation:
   mathlib3_hash: 8350c34a64b9bc3fc64335df8006bffcadc7baa6
-  mathlib4_pr: mathlib4#749
+  mathlib4_file: Mathlib/CategoryTheory/NatTrans.lean
+  mathlib4_pr: 749
   ported: true
 category_theory.noetherian:
   ported: false
@@ -2651,7 +2875,8 @@ category_theory.shift:
   ported: false
 category_theory.sigma.basic:
   mathlib3_hash: ba2245edf0c8bb155f1569fd9b9492a9b384cde6
-  mathlib4_pr: mathlib4#1147
+  mathlib4_file: Mathlib/CategoryTheory/Sigma/Basic.lean
+  mathlib4_pr: 1147
   ported: true
 category_theory.simple:
   ported: false
@@ -2735,7 +2960,8 @@ category_theory.sums.default:
   ported: false
 category_theory.thin:
   mathlib3_hash: afad8e438d03f9d89da2914aa06cb4964ba87a18
-  mathlib4_pr: mathlib4#822
+  mathlib4_file: Mathlib/CategoryTheory/Thin.lean
+  mathlib4_pr: 822
   ported: true
 category_theory.triangulated.basic:
   ported: false
@@ -2749,7 +2975,8 @@ category_theory.types:
   ported: false
 category_theory.whiskering:
   mathlib3_hash: d012cd09a9b256d870751284dd6a29882b0be105
-  mathlib4_pr: mathlib4#1071
+  mathlib4_file: Mathlib/CategoryTheory/Whiskering.lean
+  mathlib4_pr: 1071
   ported: true
 category_theory.with_terminal:
   ported: false
@@ -2759,7 +2986,8 @@ combinatorics.additive.behrend:
   ported: false
 combinatorics.additive.energy:
   mathlib3_hash: 509de852e1de55e1efa8eacfa11df0823f26f226
-  mathlib4_pr: mathlib4#1702
+  mathlib4_file: Mathlib/Combinatorics/Additive/Energy.lean
+  mathlib4_pr: 1702
   ported: true
 combinatorics.additive.pluennecke_ruzsa:
   ported: false
@@ -2785,7 +3013,8 @@ combinatorics.derangements.finite:
   ported: false
 combinatorics.double_counting:
   mathlib3_hash: 1126441d6bccf98c81214a0780c73d499f6721fe
-  mathlib4_pr: mathlib4#1715
+  mathlib4_file: Mathlib/Combinatorics/DoubleCounting.lean
+  mathlib4_pr: 1715
   ported: true
 combinatorics.hales_jewett:
   mathlib3_hash: 1126441d6bccf98c81214a0780c73d499f6721fe
@@ -2795,7 +3024,8 @@ combinatorics.hall.basic:
   ported: false
 combinatorics.hall.finite:
   mathlib3_hash: d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
-  mathlib4_pr: mathlib4#1763
+  mathlib4_file: Mathlib/Combinatorics/Hall/Finite.lean
+  mathlib4_pr: 1763
   ported: true
 combinatorics.hindman:
   ported: false
@@ -2803,67 +3033,82 @@ combinatorics.partition:
   ported: false
 combinatorics.pigeonhole:
   mathlib3_hash: d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
-  mathlib4_pr: mathlib4#1758
+  mathlib4_file: Mathlib/Combinatorics/Pigeonhole.lean
+  mathlib4_pr: 1758
   ported: true
 combinatorics.quiver.arborescence:
   mathlib3_hash: fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
-  mathlib4_pr: mathlib4#997
+  mathlib4_file: Mathlib/Combinatorics/Quiver/Arborescence.lean
+  mathlib4_pr: 997
   ported: true
 combinatorics.quiver.basic:
   mathlib3_hash: 56adee5b5eef9e734d82272918300fca4f3e7cef
-  mathlib4_pr: mathlib4#749
+  mathlib4_file: Mathlib/Combinatorics/Quiver/Basic.lean
+  mathlib4_pr: 749
   ported: true
 combinatorics.quiver.cast:
   mathlib3_hash: fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
-  mathlib4_pr: mathlib4#990
+  mathlib4_file: Mathlib/Combinatorics/Quiver/Cast.lean
+  mathlib4_pr: 990
   ported: true
 combinatorics.quiver.connected_component:
   mathlib3_hash: 18a5306c091183ac90884daa9373fa3b178e8607
-  mathlib4_pr: mathlib4#836
+  mathlib4_file: Mathlib/Combinatorics/Quiver/ConnectedComponent.lean
+  mathlib4_pr: 836
   ported: true
 combinatorics.quiver.path:
   mathlib3_hash: 18a5306c091183ac90884daa9373fa3b178e8607
-  mathlib4_pr: mathlib4#811
+  mathlib4_file: Mathlib/Combinatorics/Quiver/Path.lean
+  mathlib4_pr: 811
   ported: true
 combinatorics.quiver.push:
   mathlib3_hash: 2258b40dacd2942571c8ce136215350c702dc78f
-  mathlib4_pr: mathlib4#868
+  mathlib4_file: Mathlib/Combinatorics/Quiver/Push.lean
+  mathlib4_pr: 868
   ported: true
 combinatorics.quiver.single_obj:
   mathlib3_hash: 509de852e1de55e1efa8eacfa11df0823f26f226
-  mathlib4_pr: mathlib4#1686
+  mathlib4_file: Mathlib/Combinatorics/Quiver/SingleObj.lean
+  mathlib4_pr: 1686
   ported: true
 combinatorics.quiver.subquiver:
   mathlib3_hash: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-  mathlib4_pr: mathlib4#828
+  mathlib4_file: Mathlib/Combinatorics/Quiver/Subquiver.lean
+  mathlib4_pr: 828
   ported: true
 combinatorics.quiver.symmetric:
   mathlib3_hash: 706d88f2b8fdfeb0b22796433d7a6c1a010af9f2
-  mathlib4_pr: mathlib4#971
+  mathlib4_file: Mathlib/Combinatorics/Quiver/Symmetric.lean
+  mathlib4_pr: 971
   ported: true
 combinatorics.set_family.compression.down:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1604
+  mathlib4_file: Mathlib/Combinatorics/SetFamily/Compression/Down.lean
+  mathlib4_pr: 1604
   ported: true
 combinatorics.set_family.compression.uv:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1600
+  mathlib4_file: Mathlib/Combinatorics/SetFamily/Compression/UV.lean
+  mathlib4_pr: 1600
   ported: true
 combinatorics.set_family.harris_kleitman:
   ported: false
 combinatorics.set_family.intersecting:
   mathlib3_hash: d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
-  mathlib4_pr: mathlib4#2005
+  mathlib4_file: Mathlib/Combinatorics/SetFamily/Intersecting.lean
+  mathlib4_pr: 2005
   ported: true
 combinatorics.set_family.kleitman:
   ported: false
 combinatorics.set_family.lym:
   mathlib3_hash: 861a26926586cd46ff80264d121cdb6fa0e35cc1
-  mathlib4_pr: mathlib4#1969
+  mathlib4_file: Mathlib/Combinatorics/SetFamily/LYM.lean
+  mathlib4_pr: 1969
   ported: true
 combinatorics.set_family.shadow:
   mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-  mathlib4_pr: mathlib4#1938
+  mathlib4_file: Mathlib/Combinatorics/SetFamily/Shadow.lean
+  mathlib4_pr: 1938
   ported: true
 combinatorics.simple_graph.acyclic:
   ported: false
@@ -2915,7 +3160,8 @@ combinatorics.young.semistandard_tableau:
   ported: false
 combinatorics.young.young_diagram:
   mathlib3_hash: 59694bd07f0a39c5beccba34bd9f413a160782bf
-  mathlib4_pr: mathlib4#1994
+  mathlib4_file: Mathlib/Combinatorics/Young/YoungDiagram.lean
+  mathlib4_pr: 1994
   ported: true
 computability.DFA:
   ported: false
@@ -2951,11 +3197,13 @@ computability.turing_machine:
   ported: false
 control.applicative:
   mathlib3_hash: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-  mathlib4_pr: mathlib4#798
+  mathlib4_file: Mathlib/Control/Applicative.lean
+  mathlib4_pr: 798
   ported: true
 control.basic:
   mathlib3_hash: 08aeb33b5b693fb1392a7568ae2c0b253516535e
-  mathlib4_pr: mathlib4#588
+  mathlib4_file: Mathlib/Control/Basic.lean
+  mathlib4_pr: 588
   ported: true
 control.bifunctor:
   comment:
@@ -2969,25 +3217,30 @@ control.bitraversable.lemmas:
   ported: false
 control.equiv_functor:
   mathlib3_hash: d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
-  mathlib4_pr: mathlib4#649
+  mathlib4_file: Mathlib/Control/EquivFunctor.lean
+  mathlib4_pr: 649
   ported: true
 control.equiv_functor.instances:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1613
+  mathlib4_file: Mathlib/Control/EquivFunctor/Instances.lean
+  mathlib4_pr: 1613
   ported: true
 control.fix:
   mathlib3_hash: 207cfac9fcd06138865b5d04f7091e46d9320432
-  mathlib4_pr: mathlib4#1194
+  mathlib4_file: Mathlib/Control/Fix.lean
+  mathlib4_pr: 1194
   ported: true
 control.fold:
   ported: false
 control.functor:
   mathlib3_hash: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-  mathlib4_pr: mathlib4#612
+  mathlib4_file: Mathlib/Control/Functor.lean
+  mathlib4_pr: 612
   ported: true
 control.functor.multivariate:
   mathlib3_hash: 008205aa645b3f194c1da47025c5f110c8406eab
-  mathlib4_pr: mathlib4#1638
+  mathlib4_file: Mathlib/Control/Functor/Multivariate.lean
+  mathlib4_pr: 1638
   ported: true
 control.lawful_fix:
   mathlib3_hash: 1126441d6bccf98c81214a0780c73d499f6721fe
@@ -2995,7 +3248,8 @@ control.lawful_fix:
   ported: false
 control.monad.basic:
   mathlib3_hash: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-  mathlib4_pr: mathlib4#752
+  mathlib4_file: Mathlib/Control/Monad/Basic.lean
+  mathlib4_pr: 752
   ported: true
 control.monad.cont:
   ported: false
@@ -3009,7 +3263,8 @@ control.random:
   ported: false
 control.traversable.basic:
   mathlib3_hash: 1fc36cc9c8264e6e81253f88be7fb2cb6c92d76a
-  mathlib4_pr: mathlib4#788
+  mathlib4_file: Mathlib/Control/Traversable/Basic.lean
+  mathlib4_pr: 788
   ported: true
 control.traversable.default:
   comment:
@@ -3019,31 +3274,37 @@ control.traversable.derive:
   ported: false
 control.traversable.equiv:
   mathlib3_hash: 706d88f2b8fdfeb0b22796433d7a6c1a010af9f2
-  mathlib4_pr: mathlib4#1136
+  mathlib4_file: Mathlib/Control/Traversable/Equiv.lean
+  mathlib4_pr: 1136
   ported: true
 control.traversable.instances:
   mathlib3_hash: 18a5306c091183ac90884daa9373fa3b178e8607
-  mathlib4_pr: mathlib4#1393
+  mathlib4_file: Mathlib/Control/Traversable/Instances.lean
+  mathlib4_pr: 1393
   ported: true
 control.traversable.lemmas:
   mathlib3_hash: 3342d1b2178381196f818146ff79bc0e7ccd9e2d
-  mathlib4_pr: mathlib4#948
+  mathlib4_file: Mathlib/Control/Traversable/Lemmas.lean
+  mathlib4_pr: 948
   ported: true
 control.ulift:
   mathlib3_hash: 99e8971dc62f1f7ecf693d75e75fbbabd55849de
-  mathlib4_pr: mathlib4#638
+  mathlib4_file: Mathlib/Control/ULift.lean
+  mathlib4_pr: 638
   ported: true
 control.uliftable:
   ported: false
 data.W.basic:
   mathlib3_hash: 2445c98ae4b87eabebdde552593519b9b6dc350c
-  mathlib4_pr: mathlib4#1743
+  mathlib4_file: Mathlib/Data/W/Basic.lean
+  mathlib4_pr: 1743
   ported: true
 data.W.cardinal:
   ported: false
 data.W.constructions:
   mathlib3_hash: 861a26926586cd46ff80264d121cdb6fa0e35cc1
-  mathlib4_pr: mathlib4#1961
+  mathlib4_file: Mathlib/Data/W/Constructions.lean
+  mathlib4_pr: 1961
   ported: true
 data.analysis.filter:
   mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
@@ -3057,27 +3318,33 @@ data.bitvec.basic:
   ported: false
 data.bitvec.core:
   mathlib3_hash: 1126441d6bccf98c81214a0780c73d499f6721fe
-  mathlib4_pr: mathlib4#1731
+  mathlib4_file: Mathlib/Data/Bitvec/Core.lean
+  mathlib4_pr: 1731
   ported: true
 data.bool.all_any:
   mathlib3_hash: 5a3e819569b0f12cbec59d740a2613018e7b8eec
-  mathlib4_pr: mathlib4#1357
+  mathlib4_file: Mathlib/Data/Bool/AllAny.lean
+  mathlib4_pr: 1357
   ported: true
 data.bool.basic:
   mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
-  mathlib4_pr: mathlib4#534
+  mathlib4_file: Mathlib/Data/Bool/Basic.lean
+  mathlib4_pr: 534
   ported: true
 data.bool.count:
   mathlib3_hash: 2445c98ae4b87eabebdde552593519b9b6dc350c
-  mathlib4_pr: mathlib4#1761
+  mathlib4_file: Mathlib/Data/Bool/Count.lean
+  mathlib4_pr: 1761
   ported: true
 data.bool.set:
   mathlib3_hash: cf9386b56953fb40904843af98b7a80757bbe7f9
-  mathlib4_pr: mathlib4#960
+  mathlib4_file: Mathlib/Data/Bool/Set.lean
+  mathlib4_pr: 960
   ported: true
 data.bracket:
   mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
-  mathlib4_pr: mathlib4#480
+  mathlib4_file: Mathlib/Data/Bracket.lean
+  mathlib4_pr: 480
   ported: true
 data.buffer.basic:
   ported: false
@@ -3087,11 +3354,13 @@ data.buffer.parser.numeral:
   ported: false
 data.bundle:
   mathlib3_hash: 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
-  mathlib4_pr: mathlib4#1288
+  mathlib4_file: Mathlib/Data/Bundle.lean
+  mathlib4_pr: 1288
   ported: true
 data.char:
   mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
-  mathlib4_pr: _
+  mathlib4_file: Mathlib/Data/Char.lean
+  mathlib4_pr: null
   ported: true
 data.complex.basic:
   ported: false
@@ -3107,19 +3376,23 @@ data.complex.module:
   ported: false
 data.countable.basic:
   mathlib3_hash: 1f0096e6caa61e9c849ec2adbd227e960e9dff58
-  mathlib4_pr: mathlib4#1787
+  mathlib4_file: Mathlib/Data/Countable/Basic.lean
+  mathlib4_pr: 1787
   ported: true
 data.countable.defs:
   mathlib3_hash: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-  mathlib4_pr: mathlib4#736
+  mathlib4_file: Mathlib/Data/Countable/Defs.lean
+  mathlib4_pr: 736
   ported: true
 data.countable.small:
   mathlib3_hash: bbeb185db4ccee8ed07dc48449414ebfa39cb821
-  mathlib4_pr: mathlib4#1128
+  mathlib4_file: Mathlib/Data/Countable/Small.lean
+  mathlib4_pr: 1128
   ported: true
 data.dfinsupp.basic:
   mathlib3_hash: e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
-  mathlib4_pr: mathlib4#1829
+  mathlib4_file: Mathlib/Data/Dfinsupp/Basic.lean
+  mathlib4_pr: 1829
   ported: true
 data.dfinsupp.interval:
   ported: false
@@ -3129,7 +3402,8 @@ data.dfinsupp.multiset:
   ported: false
 data.dfinsupp.ne_locus:
   mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-  mathlib4_pr: mathlib4#1937
+  mathlib4_file: Mathlib/Data/Dfinsupp/NeLocus.lean
+  mathlib4_pr: 1937
   ported: true
 data.dfinsupp.order:
   mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
@@ -3139,46 +3413,56 @@ data.dfinsupp.well_founded:
   ported: false
 data.dlist.basic:
   mathlib3_hash: d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
-  mathlib4_pr: mathlib4#616
+  mathlib4_file: Mathlib/Data/DList/Basic.lean
+  mathlib4_pr: 616
   ported: true
 data.dlist.instances:
   mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-  mathlib4_pr: mathlib4#1932
+  mathlib4_file: Mathlib/Data/DList/Instances.lean
+  mathlib4_pr: 1932
   ported: true
 data.enat.basic:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1531
+  mathlib4_file: Mathlib/Data/ENat/Basic.lean
+  mathlib4_pr: 1531
   ported: true
 data.enat.lattice:
   mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-  mathlib4_pr: mathlib4#1890
+  mathlib4_file: Mathlib/Data/ENat/Lattice.lean
+  mathlib4_pr: 1890
   ported: true
 data.erased:
   mathlib3_hash: 10b4e499f43088dd3bb7b5796184ad5216648ab1
-  mathlib4_pr: mathlib4#937
+  mathlib4_file: Mathlib/Data/Erased.lean
+  mathlib4_pr: 937
   ported: true
 data.fin.basic:
   comment:
     message: mathlib4#1084 ; waiting for backport of algebraic instances on `fin n`
       to mathlib3 (https://github.com/leanprover-community/mathlib/pull/18107)
   mathlib3_hash: 7c523cb78f4153682c2929e3006c863bfef463d0
-  mathlib4_pr: mathlib4#84
+  mathlib4_file: Mathlib/Data/Fin/Basic.lean
+  mathlib4_pr: 84
   ported: true
 data.fin.fin2:
   mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
-  mathlib4_pr: mathlib4#478
+  mathlib4_file: Mathlib/Data/Fin/Fin2.lean
+  mathlib4_pr: 478
   ported: true
 data.fin.interval:
   mathlib3_hash: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
-  mathlib4_pr: mathlib4#1846
+  mathlib4_file: Mathlib/Data/Fin/Interval.lean
+  mathlib4_pr: 1846
   ported: true
 data.fin.succ_pred:
   mathlib3_hash: 7c523cb78f4153682c2929e3006c863bfef463d0
-  mathlib4_pr: mathlib4#1511
+  mathlib4_file: Mathlib/Data/Fin/SuccPred.lean
+  mathlib4_pr: 1511
   ported: true
 data.fin.tuple.basic:
   mathlib3_hash: 008205aa645b3f194c1da47025c5f110c8406eab
-  mathlib4_pr: mathlib4#1516
+  mathlib4_file: Mathlib/Data/Fin/Tuple/Basic.lean
+  mathlib4_pr: 1516
   ported: true
 data.fin.tuple.bubble_sort_induction:
   ported: false
@@ -3188,25 +3472,30 @@ data.fin.tuple.default:
   ported: false
 data.fin.tuple.monotone:
   mathlib3_hash: e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
-  mathlib4_pr: mathlib4#1827
+  mathlib4_file: Mathlib/Data/Fin/Tuple/Monotone.lean
+  mathlib4_pr: 1827
   ported: true
 data.fin.tuple.nat_antidiagonal:
   ported: false
 data.fin.tuple.sort:
   mathlib3_hash: 8631e2d5ea77f6c13054d9151d82b83069680cb1
-  mathlib4_pr: mathlib4#1811
+  mathlib4_file: Mathlib/Data/Fin/Tuple/Sort.lean
+  mathlib4_pr: 1811
   ported: true
 data.fin.vec_notation:
   mathlib3_hash: 2445c98ae4b87eabebdde552593519b9b6dc350c
-  mathlib4_pr: mathlib4#1741
+  mathlib4_file: Mathlib/Data/Fin/VecNotation.lean
+  mathlib4_pr: 1741
   ported: true
 data.fin_enum:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1607
+  mathlib4_file: Mathlib/Data/FinEnum.lean
+  mathlib4_pr: 1607
   ported: true
 data.finite.basic:
   mathlib3_hash: 1126441d6bccf98c81214a0780c73d499f6721fe
-  mathlib4_pr: mathlib4#1722
+  mathlib4_file: Mathlib/Data/Finite/Basic.lean
+  mathlib4_pr: 1722
   ported: true
 data.finite.card:
   ported: false
@@ -3216,91 +3505,111 @@ data.finite.default:
   ported: false
 data.finite.defs:
   mathlib3_hash: a148d797a1094ab554ad4183a4ad6f130358ef64
-  mathlib4_pr: mathlib4#698
+  mathlib4_file: Mathlib/Data/Finite/Defs.lean
+  mathlib4_pr: 698
   ported: true
 data.finite.set:
   mathlib3_hash: 509de852e1de55e1efa8eacfa11df0823f26f226
-  mathlib4_pr: mathlib4#1685
+  mathlib4_file: Mathlib/Data/Finite/Set.lean
+  mathlib4_pr: 1685
   ported: true
 data.finmap:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1591
+  mathlib4_file: Mathlib/Data/Finmap.lean
+  mathlib4_pr: 1591
   ported: true
 data.finset.basic:
   comment:
     message: mathlib4#1555 ; ad hoc port exists
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#429
+  mathlib4_file: Mathlib/Data/Finset/Basic.lean
+  mathlib4_pr: 429
   ported: true
 data.finset.card:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1589
+  mathlib4_file: Mathlib/Data/Finset/Card.lean
+  mathlib4_pr: 1589
   ported: true
 data.finset.default:
   ported: false
 data.finset.fin:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1597
+  mathlib4_file: Mathlib/Data/Finset/Fin.lean
+  mathlib4_pr: 1597
   ported: true
 data.finset.finsupp:
   mathlib3_hash: 59694bd07f0a39c5beccba34bd9f413a160782bf
-  mathlib4_pr: mathlib4#1990
+  mathlib4_file: Mathlib/Data/Finset/Finsupp.lean
+  mathlib4_pr: 1990
   ported: true
 data.finset.fold:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1588
+  mathlib4_file: Mathlib/Data/Finset/Fold.lean
+  mathlib4_pr: 1588
   ported: true
 data.finset.functor:
   mathlib3_hash: bcfa726826abd57587355b4b5b7e78ad6527b7e4
-  mathlib4_pr: mathlib4#1974
+  mathlib4_file: Mathlib/Data/Finset/Functor.lean
+  mathlib4_pr: 1974
   ported: true
 data.finset.image:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1586
+  mathlib4_file: Mathlib/Data/Finset/Image.lean
+  mathlib4_pr: 1586
   ported: true
 data.finset.interval:
   ported: false
 data.finset.lattice:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1606
+  mathlib4_file: Mathlib/Data/Finset/Lattice.lean
+  mathlib4_pr: 1606
   ported: true
 data.finset.locally_finite:
   mathlib3_hash: e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
-  mathlib4_pr: mathlib4#1837
+  mathlib4_file: Mathlib/Data/Finset/LocallyFinite.lean
+  mathlib4_pr: 1837
   ported: true
 data.finset.mul_antidiagonal:
   ported: false
 data.finset.n_ary:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1610
+  mathlib4_file: Mathlib/Data/Finset/NAry.lean
+  mathlib4_pr: 1610
   ported: true
 data.finset.nat_antidiagonal:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1598
+  mathlib4_file: Mathlib/Data/Finset/NatAntidiagonal.lean
+  mathlib4_pr: 1598
   ported: true
 data.finset.noncomm_prod:
   mathlib3_hash: 509de852e1de55e1efa8eacfa11df0823f26f226
-  mathlib4_pr: mathlib4#1681
+  mathlib4_file: Mathlib/Data/Finset/NoncommProd.lean
+  mathlib4_pr: 1681
   ported: true
 data.finset.option:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1596
+  mathlib4_file: Mathlib/Data/Finset/Option.lean
+  mathlib4_pr: 1596
   ported: true
 data.finset.order:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1584
+  mathlib4_file: Mathlib/Data/Finset/Order.lean
+  mathlib4_pr: 1584
   ported: true
 data.finset.pairwise:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1624
+  mathlib4_file: Mathlib/Data/Finset/Pairwise.lean
+  mathlib4_pr: 1624
   ported: true
 data.finset.pi:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1590
+  mathlib4_file: Mathlib/Data/Finset/Pi.lean
+  mathlib4_pr: 1590
   ported: true
 data.finset.pi_induction:
   mathlib3_hash: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
-  mathlib4_pr: mathlib4#1859
+  mathlib4_file: Mathlib/Data/Finset/PiInduction.lean
+  mathlib4_pr: 1859
   ported: true
 data.finset.pimage:
   mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
@@ -3308,35 +3617,43 @@ data.finset.pimage:
   ported: false
 data.finset.pointwise:
   mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-  mathlib4_pr: mathlib4#1911
+  mathlib4_file: Mathlib/Data/Finset/Pointwise.lean
+  mathlib4_pr: 1911
   ported: true
 data.finset.powerset:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1622
+  mathlib4_file: Mathlib/Data/Finset/Powerset.lean
+  mathlib4_pr: 1622
   ported: true
 data.finset.preimage:
   mathlib3_hash: 2445c98ae4b87eabebdde552593519b9b6dc350c
-  mathlib4_pr: mathlib4#1746
+  mathlib4_file: Mathlib/Data/Finset/Preimage.lean
+  mathlib4_pr: 1746
   ported: true
 data.finset.prod:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1599
+  mathlib4_file: Mathlib/Data/Finset/Prod.lean
+  mathlib4_pr: 1599
   ported: true
 data.finset.sigma:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1620
+  mathlib4_file: Mathlib/Data/Finset/Sigma.lean
+  mathlib4_pr: 1620
   ported: true
 data.finset.slice:
   mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-  mathlib4_pr: mathlib4#1928
+  mathlib4_file: Mathlib/Data/Finset/Slice.lean
+  mathlib4_pr: 1928
   ported: true
 data.finset.sort:
   mathlib3_hash: 509de852e1de55e1efa8eacfa11df0823f26f226
-  mathlib4_pr: mathlib4#1675
+  mathlib4_file: Mathlib/Data/Finset/Sort.lean
+  mathlib4_pr: 1675
   ported: true
 data.finset.sum:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1601
+  mathlib4_file: Mathlib/Data/Finset/Sum.lean
+  mathlib4_pr: 1601
   ported: true
 data.finset.sups:
   mathlib3_hash: 008205aa645b3f194c1da47025c5f110c8406eab
@@ -3346,7 +3663,8 @@ data.finset.sym:
   ported: false
 data.finsupp.alist:
   mathlib3_hash: 59694bd07f0a39c5beccba34bd9f413a160782bf
-  mathlib4_pr: mathlib4#1991
+  mathlib4_file: Mathlib/Data/Finsupp/AList.lean
+  mathlib4_pr: 1991
   ported: true
 data.finsupp.antidiagonal:
   ported: false
@@ -3354,29 +3672,35 @@ data.finsupp.basic:
   comment:
     message: Please wait for mathlib3#17012
   mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-  mathlib4_pr: mathlib4#1949
+  mathlib4_file: Mathlib/Data/Finsupp/Basic.lean
+  mathlib4_pr: 1949
   ported: true
 data.finsupp.big_operators:
   mathlib3_hash: 59694bd07f0a39c5beccba34bd9f413a160782bf
-  mathlib4_pr: mathlib4#1982
+  mathlib4_file: Mathlib/Data/Finsupp/BigOperators.lean
+  mathlib4_pr: 1982
   ported: true
 data.finsupp.default:
   ported: false
 data.finsupp.defs:
   mathlib3_hash: 8631e2d5ea77f6c13054d9151d82b83069680cb1
-  mathlib4_pr: mathlib4#1807
+  mathlib4_file: Mathlib/Data/Finsupp/Defs.lean
+  mathlib4_pr: 1807
   ported: true
 data.finsupp.fin:
   mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-  mathlib4_pr: mathlib4#1895
+  mathlib4_file: Mathlib/Data/Finsupp/Fin.lean
+  mathlib4_pr: 1895
   ported: true
 data.finsupp.fintype:
   mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-  mathlib4_pr: mathlib4#1936
+  mathlib4_file: Mathlib/Data/Finsupp/Fintype.lean
+  mathlib4_pr: 1936
   ported: true
 data.finsupp.indicator:
   mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-  mathlib4_pr: mathlib4#1916
+  mathlib4_file: Mathlib/Data/Finsupp/Indicator.lean
+  mathlib4_pr: 1916
   ported: true
 data.finsupp.interval:
   ported: false
@@ -3388,19 +3712,23 @@ data.finsupp.multiset:
   ported: false
 data.finsupp.ne_locus:
   mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-  mathlib4_pr: mathlib4#1935
+  mathlib4_file: Mathlib/Data/Finsupp/NeLocus.lean
+  mathlib4_pr: 1935
   ported: true
 data.finsupp.order:
   mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-  mathlib4_pr: mathlib4#1891
+  mathlib4_file: Mathlib/Data/Finsupp/Order.lean
+  mathlib4_pr: 1891
   ported: true
 data.finsupp.pointwise:
   mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-  mathlib4_pr: mathlib4#1917
+  mathlib4_file: Mathlib/Data/Finsupp/Pointwise.lean
+  mathlib4_pr: 1917
   ported: true
 data.finsupp.pwo:
   mathlib3_hash: 59694bd07f0a39c5beccba34bd9f413a160782bf
-  mathlib4_pr: mathlib4#1989
+  mathlib4_file: Mathlib/Data/Finsupp/Pwo.lean
+  mathlib4_pr: 1989
   ported: true
 data.finsupp.to_dfinsupp:
   mathlib3_hash: 59694bd07f0a39c5beccba34bd9f413a160782bf
@@ -3414,41 +3742,50 @@ data.fintype.basic:
   comment:
     message: ad hoc port exists
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#429
+  mathlib4_file: Mathlib/Data/Fintype/Basic.lean
+  mathlib4_pr: 429
   ported: true
 data.fintype.big_operators:
   mathlib3_hash: 2445c98ae4b87eabebdde552593519b9b6dc350c
-  mathlib4_pr: mathlib4#1742
+  mathlib4_file: Mathlib/Data/Fintype/BigOperators.lean
+  mathlib4_pr: 1742
   ported: true
 data.fintype.card:
   mathlib3_hash: 509de852e1de55e1efa8eacfa11df0823f26f226
-  mathlib4_pr: mathlib4#1668
+  mathlib4_file: Mathlib/Data/Fintype/Card.lean
+  mathlib4_pr: 1668
   ported: true
 data.fintype.card_embedding:
   ported: false
 data.fintype.fin:
   mathlib3_hash: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
-  mathlib4_pr: mathlib4#1847
+  mathlib4_file: Mathlib/Data/Fintype/Fin.lean
+  mathlib4_pr: 1847
   ported: true
 data.fintype.lattice:
   mathlib3_hash: 509de852e1de55e1efa8eacfa11df0823f26f226
-  mathlib4_pr: mathlib4#1674
+  mathlib4_file: Mathlib/Data/Fintype/Lattice.lean
+  mathlib4_pr: 1674
   ported: true
 data.fintype.list:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1626
+  mathlib4_file: Mathlib/Data/Fintype/List.lean
+  mathlib4_pr: 1626
   ported: true
 data.fintype.option:
   mathlib3_hash: 509de852e1de55e1efa8eacfa11df0823f26f226
-  mathlib4_pr: mathlib4#1677
+  mathlib4_file: Mathlib/Data/Fintype/Option.lean
+  mathlib4_pr: 1677
   ported: true
 data.fintype.order:
   mathlib3_hash: 1126441d6bccf98c81214a0780c73d499f6721fe
-  mathlib4_pr: mathlib4#1718
+  mathlib4_file: Mathlib/Data/Fintype/Order.lean
+  mathlib4_pr: 1718
   ported: true
 data.fintype.parity:
   mathlib3_hash: 509de852e1de55e1efa8eacfa11df0823f26f226
-  mathlib4_pr: mathlib4#1680
+  mathlib4_file: Mathlib/Data/Fintype/Parity.lean
+  mathlib4_pr: 1680
   ported: true
 data.fintype.perm:
   mathlib3_hash: 509de852e1de55e1efa8eacfa11df0823f26f226
@@ -3456,15 +3793,18 @@ data.fintype.perm:
   ported: false
 data.fintype.pi:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1602
+  mathlib4_file: Mathlib/Data/Fintype/Pi.lean
+  mathlib4_pr: 1602
   ported: true
 data.fintype.powerset:
   mathlib3_hash: 509de852e1de55e1efa8eacfa11df0823f26f226
-  mathlib4_pr: mathlib4#1678
+  mathlib4_file: Mathlib/Data/Fintype/Powerset.lean
+  mathlib4_pr: 1678
   ported: true
 data.fintype.prod:
   mathlib3_hash: 509de852e1de55e1efa8eacfa11df0823f26f226
-  mathlib4_pr: mathlib4#1676
+  mathlib4_file: Mathlib/Data/Fintype/Prod.lean
+  mathlib4_pr: 1676
   ported: true
 data.fintype.quotient:
   comment:
@@ -3472,47 +3812,58 @@ data.fintype.quotient:
   ported: false
 data.fintype.sigma:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1625
+  mathlib4_file: Mathlib/Data/Fintype/Sigma.lean
+  mathlib4_pr: 1625
   ported: true
 data.fintype.small:
   mathlib3_hash: 1126441d6bccf98c81214a0780c73d499f6721fe
-  mathlib4_pr: mathlib4#1703
+  mathlib4_file: Mathlib/Data/Fintype/Small.lean
+  mathlib4_pr: 1703
   ported: true
 data.fintype.sort:
   mathlib3_hash: 509de852e1de55e1efa8eacfa11df0823f26f226
-  mathlib4_pr: mathlib4#1690
+  mathlib4_file: Mathlib/Data/Fintype/Sort.lean
+  mathlib4_pr: 1690
   ported: true
 data.fintype.sum:
   mathlib3_hash: 509de852e1de55e1efa8eacfa11df0823f26f226
-  mathlib4_pr: mathlib4#1679
+  mathlib4_file: Mathlib/Data/Fintype/Sum.lean
+  mathlib4_pr: 1679
   ported: true
 data.fintype.units:
   mathlib3_hash: 509de852e1de55e1efa8eacfa11df0823f26f226
-  mathlib4_pr: mathlib4#1696
+  mathlib4_file: Mathlib/Data/Fintype/Units.lean
+  mathlib4_pr: 1696
   ported: true
 data.fintype.vector:
   mathlib3_hash: 1126441d6bccf98c81214a0780c73d499f6721fe
-  mathlib4_pr: mathlib4#1716
+  mathlib4_file: Mathlib/Data/Fintype/Vector.lean
+  mathlib4_pr: 1716
   ported: true
 data.fp.basic:
   mathlib3_hash: 7b78d1776212a91ecc94cf601f83bdcc46b04213
-  mathlib4_pr: mathlib4#1467
+  mathlib4_file: Mathlib/Data/FP/Basic.lean
+  mathlib4_pr: 1467
   ported: true
 data.fun_like.basic:
   mathlib3_hash: a148d797a1094ab554ad4183a4ad6f130358ef64
-  mathlib4_pr: mathlib4#541
+  mathlib4_file: Mathlib/Data/FunLike/Basic.lean
+  mathlib4_pr: 541
   ported: true
 data.fun_like.embedding:
   mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
-  mathlib4_pr: mathlib4#541
+  mathlib4_file: Mathlib/Data/FunLike/Embedding.lean
+  mathlib4_pr: 541
   ported: true
 data.fun_like.equiv:
   mathlib3_hash: f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
-  mathlib4_pr: mathlib4#541
+  mathlib4_file: Mathlib/Data/FunLike/Equiv.lean
+  mathlib4_pr: 541
   ported: true
 data.fun_like.fintype:
   mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-  mathlib4_pr: mathlib4#1933
+  mathlib4_file: Mathlib/Data/FunLike/Fintype.lean
+  mathlib4_pr: 1933
   ported: true
 data.hash_map:
   ported: false
@@ -3522,119 +3873,148 @@ data.holor:
   ported: false
 data.int.absolute_value:
   mathlib3_hash: 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
-  mathlib4_pr: mathlib4#1289
+  mathlib4_file: Mathlib/Data/Int/AbsoluteValue.lean
+  mathlib4_pr: 1289
   ported: true
 data.int.associated:
   mathlib3_hash: 207cfac9fcd06138865b5d04f7091e46d9320432
-  mathlib4_pr: mathlib4#1195
+  mathlib4_file: Mathlib/Data/Int/Associated.lean
+  mathlib4_pr: 1195
   ported: true
 data.int.basic:
   mathlib3_hash: 2258b40dacd2942571c8ce136215350c702dc78f
-  mathlib4_pr: mathlib4#23
+  mathlib4_file: Mathlib/Data/Int/Basic.lean
+  mathlib4_pr: 23
   ported: true
 data.int.bitwise:
   mathlib3_hash: 0743cc5d9d86bcd1bba10f480e948a257d65056f
-  mathlib4_pr: mathlib4#1159
+  mathlib4_file: Mathlib/Data/Int/Bitwise.lean
+  mathlib4_pr: 1159
   ported: true
 data.int.cast.basic:
   mathlib3_hash: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-  mathlib4_pr: mathlib4#641
+  mathlib4_file: Mathlib/Data/Int/Cast/Basic.lean
+  mathlib4_pr: 641
   ported: true
 data.int.cast.defs:
   mathlib3_hash: 99e8971dc62f1f7ecf693d75e75fbbabd55849de
-  mathlib4_pr: mathlib4#507
+  mathlib4_file: Mathlib/Data/Int/Cast/Defs.lean
+  mathlib4_pr: 507
   ported: true
 data.int.cast.field:
   mathlib3_hash: ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
-  mathlib4_pr: mathlib4#1016
+  mathlib4_file: Mathlib/Data/Int/Cast/Field.lean
+  mathlib4_pr: 1016
   ported: true
 data.int.cast.lemmas:
   mathlib3_hash: fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
-  mathlib4_pr: mathlib4#995
+  mathlib4_file: Mathlib/Data/Int/Cast/Lemmas.lean
+  mathlib4_pr: 995
   ported: true
 data.int.cast.prod:
   mathlib3_hash: ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
-  mathlib4_pr: mathlib4#1015
+  mathlib4_file: Mathlib/Data/Int/Cast/Prod.lean
+  mathlib4_pr: 1015
   ported: true
 data.int.char_zero:
   mathlib3_hash: ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
-  mathlib4_pr: mathlib4#1029
+  mathlib4_file: Mathlib/Data/Int/CharZero.lean
+  mathlib4_pr: 1029
   ported: true
 data.int.conditionally_complete_order:
   mathlib3_hash: 1e05171a5e8cf18d98d9cf7b207540acb044acae
-  mathlib4_pr: mathlib4#1299
+  mathlib4_file: Mathlib/Data/Int/ConditionallyCompleteOrder.lean
+  mathlib4_pr: 1299
   ported: true
 data.int.div:
   mathlib3_hash: ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
-  mathlib4_pr: mathlib4#1011
+  mathlib4_file: Mathlib/Data/Int/Div.lean
+  mathlib4_pr: 1011
   ported: true
 data.int.dvd.basic:
   mathlib3_hash: fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
-  mathlib4_pr: mathlib4#996
+  mathlib4_file: Mathlib/Data/Int/Dvd/Basic.lean
+  mathlib4_pr: 996
   ported: true
 data.int.dvd.pow:
   mathlib3_hash: b3f25363ae62cb169e72cd6b8b1ac97bacf21ca7
-  mathlib4_pr: mathlib4#1087
+  mathlib4_file: Mathlib/Data/Int/Dvd/Pow.lean
+  mathlib4_pr: 1087
   ported: true
 data.int.gcd:
   mathlib3_hash: d4f69d96f3532729da8ebb763f4bc26fcf640f06
-  mathlib4_pr: mathlib4#1183
+  mathlib4_file: Mathlib/Data/Int/GCD.lean
+  mathlib4_pr: 1183
   ported: true
 data.int.interval:
   mathlib3_hash: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
-  mathlib4_pr: mathlib4#1869
+  mathlib4_file: Mathlib/Data/Int/Interval.lean
+  mathlib4_pr: 1869
   ported: true
 data.int.least_greatest:
   mathlib3_hash: 3342d1b2178381196f818146ff79bc0e7ccd9e2d
-  mathlib4_pr: mathlib4#1003
+  mathlib4_file: Mathlib/Data/Int/LeastGreatest.lean
+  mathlib4_pr: 1003
   ported: true
 data.int.lemmas:
   mathlib3_hash: 09597669f02422ed388036273d8848119699c22f
-  mathlib4_pr: mathlib4#1271
+  mathlib4_file: Mathlib/Data/Int/Lemmas.lean
+  mathlib4_pr: 1271
   ported: true
 data.int.log:
   mathlib3_hash: 1f0096e6caa61e9c849ec2adbd227e960e9dff58
-  mathlib4_pr: mathlib4#1793
+  mathlib4_file: Mathlib/Data/Int/Log.lean
+  mathlib4_pr: 1793
   ported: true
 data.int.modeq:
   mathlib3_hash: 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
-  mathlib4_pr: mathlib4#1285
+  mathlib4_file: Mathlib/Data/Int/ModEq.lean
+  mathlib4_pr: 1285
   ported: true
 data.int.nat_prime:
   mathlib3_hash: 422e70f7ce183d2900c586a8cda8381e788a0c62
-  mathlib4_pr: mathlib4#1264
+  mathlib4_file: Mathlib/Data/Int/NatPrime.lean
+  mathlib4_pr: 1264
   ported: true
 data.int.order.basic:
   mathlib3_hash: b86832321b586c6ac23ef8cdef6a7a27e42b13bd
-  mathlib4_pr: mathlib4#584
+  mathlib4_file: Mathlib/Data/Int/Order/Basic.lean
+  mathlib4_pr: 584
   ported: true
 data.int.order.lemmas:
   mathlib3_hash: fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
-  mathlib4_pr: mathlib4#1002
+  mathlib4_file: Mathlib/Data/Int/Order/Lemmas.lean
+  mathlib4_pr: 1002
   ported: true
 data.int.order.units:
   mathlib3_hash: d012cd09a9b256d870751284dd6a29882b0be105
-  mathlib4_pr: mathlib4#1082
+  mathlib4_file: Mathlib/Data/Int/Order/Units.lean
+  mathlib4_pr: 1082
   ported: true
 data.int.parity:
   mathlib3_hash: e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
-  mathlib4_pr: mathlib4#1836
+  mathlib4_file: Mathlib/Data/Int/Parity.lean
+  mathlib4_pr: 1836
   ported: true
 data.int.range:
   mathlib3_hash: 7b78d1776212a91ecc94cf601f83bdcc46b04213
-  mathlib4_pr: mathlib4#1477
+  mathlib4_file: Mathlib/Data/Int/Range.lean
+  mathlib4_pr: 1477
   ported: true
 data.int.sqrt:
   mathlib3_hash: ba2245edf0c8bb155f1569fd9b9492a9b384cde6
-  mathlib4_pr: mathlib4#1167
+  mathlib4_file: Mathlib/Data/Int/Sqrt.lean
+  mathlib4_pr: 1167
   ported: true
 data.int.succ_pred:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1543
+  mathlib4_file: Mathlib/Data/Int/SuccPred.lean
+  mathlib4_pr: 1543
   ported: true
 data.int.units:
   mathlib3_hash: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-  mathlib4_pr: mathlib4#807
+  mathlib4_file: Mathlib/Data/Int/Units.lean
+  mathlib4_pr: 807
   ported: true
 data.is_R_or_C.basic:
   ported: false
@@ -3644,69 +4024,85 @@ data.json:
   ported: false
 data.lazy_list:
   mathlib3_hash: 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
-  mathlib4_pr: mathlib4#686
+  mathlib4_file: Mathlib/Data/LazyList.lean
+  mathlib4_pr: 686
   ported: true
 data.lazy_list.basic:
   mathlib3_hash: 1f0096e6caa61e9c849ec2adbd227e960e9dff58
-  mathlib4_pr: mathlib4#1776
+  mathlib4_file: Mathlib/Data/LazyList/Basic.lean
+  mathlib4_pr: 1776
   ported: true
 data.list.alist:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1530
+  mathlib4_file: Mathlib/Data/List/AList.lean
+  mathlib4_pr: 1530
   ported: true
 data.list.basic:
   mathlib3_hash: cf9386b56953fb40904843af98b7a80757bbe7f9
-  mathlib4_pr: _
+  mathlib4_file: Mathlib/Data/List/Basic.lean
+  mathlib4_pr: null
   ported: true
 data.list.big_operators.basic:
   mathlib3_hash: 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
-  mathlib4_pr: mathlib4#1380
+  mathlib4_file: Mathlib/Data/List/BigOperators/Basic.lean
+  mathlib4_pr: 1380
   ported: true
 data.list.big_operators.lemmas:
   mathlib3_hash: 940d371319c6658e526349d2c3e1daeeabfae0fd
-  mathlib4_pr: mathlib4#1423
+  mathlib4_file: Mathlib/Data/List/BigOperators/Lemmas.lean
+  mathlib4_pr: 1423
   ported: true
 data.list.chain:
   mathlib3_hash: dd71334db81d0bd444af1ee339a29298bef40734
-  mathlib4_pr: mathlib4#433
+  mathlib4_file: Mathlib/Data/List/Chain.lean
+  mathlib4_pr: 433
   ported: true
 data.list.count:
   mathlib3_hash: 6afc9b06856ad973f6a2619e3e8a0a8d537a58f2
-  mathlib4_pr: mathlib4#1410
+  mathlib4_file: Mathlib/Data/List/Count.lean
+  mathlib4_pr: 1410
   ported: true
 data.list.cycle:
   mathlib3_hash: 008205aa645b3f194c1da47025c5f110c8406eab
-  mathlib4_pr: mathlib4#1642
+  mathlib4_file: Mathlib/Data/List/Cycle.lean
+  mathlib4_pr: 1642
   ported: true
 data.list.dedup:
   mathlib3_hash: 6133ae2da6ae6693248bb5451de703f1ef154cc8
-  mathlib4_pr: mathlib4#1460
+  mathlib4_file: Mathlib/Data/List/Dedup.lean
+  mathlib4_pr: 1460
   ported: true
 data.list.default:
   ported: false
 data.list.defs:
   mathlib3_hash: 1fc36cc9c8264e6e81253f88be7fb2cb6c92d76a
-  mathlib4_pr: mathlib4#112
+  mathlib4_file: Mathlib/Data/List/Defs.lean
+  mathlib4_pr: 112
   ported: true
 data.list.destutter:
   mathlib3_hash: 7b78d1776212a91ecc94cf601f83bdcc46b04213
-  mathlib4_pr: mathlib4#1466
+  mathlib4_file: Mathlib/Data/List/Destutter.lean
+  mathlib4_pr: 1466
   ported: true
 data.list.duplicate:
   mathlib3_hash: 7b78d1776212a91ecc94cf601f83bdcc46b04213
-  mathlib4_pr: mathlib4#1465
+  mathlib4_file: Mathlib/Data/List/Duplicate.lean
+  mathlib4_pr: 1465
   ported: true
 data.list.fin_range:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1635
+  mathlib4_file: Mathlib/Data/List/FinRange.lean
+  mathlib4_pr: 1635
   ported: true
 data.list.forall2:
   mathlib3_hash: 5a3e819569b0f12cbec59d740a2613018e7b8eec
-  mathlib4_pr: mathlib4#1359
+  mathlib4_file: Mathlib/Data/List/Forall2.lean
+  mathlib4_pr: 1359
   ported: true
 data.list.func:
   mathlib3_hash: aba57d4d3dae35460225919dcd82fe91355162f9
-  mathlib4_pr: mathlib4#1048
+  mathlib4_file: Mathlib/Data/List/Func.lean
+  mathlib4_pr: 1048
   ported: true
 data.list.indexes:
   mathlib3_hash: 8631e2d5ea77f6c13054d9151d82b83069680cb1
@@ -3714,7 +4110,8 @@ data.list.indexes:
   ported: false
 data.list.infix:
   mathlib3_hash: 6d0adfa76594f304b4650d098273d4366edeb61b
-  mathlib4_pr: mathlib4#1350
+  mathlib4_file: Mathlib/Data/List/Infix.lean
+  mathlib4_pr: 1350
   ported: true
 data.list.intervals:
   mathlib3_hash: 7b78d1776212a91ecc94cf601f83bdcc46b04213
@@ -3722,107 +4119,131 @@ data.list.intervals:
   ported: false
 data.list.join:
   mathlib3_hash: 18a5306c091183ac90884daa9373fa3b178e8607
-  mathlib4_pr: mathlib4#1395
+  mathlib4_file: Mathlib/Data/List/Join.lean
+  mathlib4_pr: 1395
   ported: true
 data.list.lattice:
   mathlib3_hash: dd71334db81d0bd444af1ee339a29298bef40734
-  mathlib4_pr: mathlib4#1449
+  mathlib4_file: Mathlib/Data/List/Lattice.lean
+  mathlib4_pr: 1449
   ported: true
 data.list.lemmas:
   mathlib3_hash: 6d0adfa76594f304b4650d098273d4366edeb61b
-  mathlib4_pr: mathlib4#1351
+  mathlib4_file: Mathlib/Data/List/Lemmas.lean
+  mathlib4_pr: 1351
   ported: true
 data.list.lex:
   mathlib3_hash: d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
-  mathlib4_pr: mathlib4#672
+  mathlib4_file: Mathlib/Data/List/Lex.lean
+  mathlib4_pr: 672
   ported: true
 data.list.min_max:
   mathlib3_hash: 6d0adfa76594f304b4650d098273d4366edeb61b
-  mathlib4_pr: mathlib4#1352
+  mathlib4_file: Mathlib/Data/List/MinMax.lean
+  mathlib4_pr: 1352
   ported: true
 data.list.nat_antidiagonal:
   mathlib3_hash: 7b78d1776212a91ecc94cf601f83bdcc46b04213
-  mathlib4_pr: mathlib4#1474
+  mathlib4_file: Mathlib/Data/List/NatAntidiagonal.lean
+  mathlib4_pr: 1474
   ported: true
 data.list.nodup:
   mathlib3_hash: dd71334db81d0bd444af1ee339a29298bef40734
-  mathlib4_pr: mathlib4#433
+  mathlib4_file: Mathlib/Data/List/Nodup.lean
+  mathlib4_pr: 433
   ported: true
 data.list.nodup_equiv_fin:
   mathlib3_hash: 008205aa645b3f194c1da47025c5f110c8406eab
-  mathlib4_pr: mathlib4#1640
+  mathlib4_file: Mathlib/Data/List/NodupEquivFin.lean
+  mathlib4_pr: 1640
   ported: true
 data.list.of_fn:
   comment:
     message: Would be nice to finish mathlib3#18192 first
   mathlib3_hash: fd838fdf07a83ca89fb66d30bebf6f0e02908c3f
-  mathlib4_pr: mathlib4#1630
+  mathlib4_file: Mathlib/Data/List/OfFn.lean
+  mathlib4_pr: 1630
   ported: true
 data.list.pairwise:
   comment:
     message: ad hoc port exists
   mathlib3_hash: dd71334db81d0bd444af1ee339a29298bef40734
-  mathlib4_pr: mathlib4#429
+  mathlib4_file: Mathlib/Data/List/Pairwise.lean
+  mathlib4_pr: 429
   ported: true
 data.list.palindrome:
   mathlib3_hash: 5a3e819569b0f12cbec59d740a2613018e7b8eec
-  mathlib4_pr: mathlib4#1356
+  mathlib4_file: Mathlib/Data/List/Palindrome.lean
+  mathlib4_pr: 1356
   ported: true
 data.list.perm:
   comment:
     message: mathlib4#1478 ; WIP @JamesGallicchio
   mathlib3_hash: 7b78d1776212a91ecc94cf601f83bdcc46b04213
-  mathlib4_pr: mathlib4#56
+  mathlib4_file: Mathlib/Data/List/Perm.lean
+  mathlib4_pr: 56
   ported: true
 data.list.permutation:
   mathlib3_hash: dd71334db81d0bd444af1ee339a29298bef40734
-  mathlib4_pr: mathlib4#1445
+  mathlib4_file: Mathlib/Data/List/Permutation.lean
+  mathlib4_pr: 1445
   ported: true
 data.list.prime:
   mathlib3_hash: ccad6d5093bd2f5c6ca621fc74674cce51355af6
-  mathlib4_pr: mathlib4#1492
+  mathlib4_file: Mathlib/Data/List/Prime.lean
+  mathlib4_pr: 1492
   ported: true
 data.list.prod_sigma:
   mathlib3_hash: dd71334db81d0bd444af1ee339a29298bef40734
-  mathlib4_pr: mathlib4#1444
+  mathlib4_file: Mathlib/Data/List/ProdSigma.lean
+  mathlib4_pr: 1444
   ported: true
 data.list.range:
   comment:
     message: mathlib4#1463 ; ad hoc port exists
   mathlib3_hash: 7b78d1776212a91ecc94cf601f83bdcc46b04213
-  mathlib4_pr: mathlib4#433
+  mathlib4_file: Mathlib/Data/List/Range.lean
+  mathlib4_pr: 433
   ported: true
 data.list.rdrop:
   mathlib3_hash: 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
-  mathlib4_pr: mathlib4#1382
+  mathlib4_file: Mathlib/Data/List/Rdrop.lean
+  mathlib4_pr: 1382
   ported: true
 data.list.rotate:
   mathlib3_hash: ccad6d5093bd2f5c6ca621fc74674cce51355af6
-  mathlib4_pr: mathlib4#1490
+  mathlib4_file: Mathlib/Data/List/Rotate.lean
+  mathlib4_pr: 1490
   ported: true
 data.list.sections:
   mathlib3_hash: 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
-  mathlib4_pr: mathlib4#1381
+  mathlib4_file: Mathlib/Data/List/Sections.lean
+  mathlib4_pr: 1381
   ported: true
 data.list.sigma:
   mathlib3_hash: ccad6d5093bd2f5c6ca621fc74674cce51355af6
-  mathlib4_pr: mathlib4#1493
+  mathlib4_file: Mathlib/Data/List/Sigma.lean
+  mathlib4_pr: 1493
   ported: true
 data.list.sort:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1632
+  mathlib4_file: Mathlib/Data/List/Sort.lean
+  mathlib4_pr: 1632
   ported: true
 data.list.sublists:
   mathlib3_hash: ccad6d5093bd2f5c6ca621fc74674cce51355af6
-  mathlib4_pr: mathlib4#1494
+  mathlib4_file: Mathlib/Data/List/Sublists.lean
+  mathlib4_pr: 1494
   ported: true
 data.list.tfae:
   mathlib3_hash: 5a3e819569b0f12cbec59d740a2613018e7b8eec
-  mathlib4_pr: mathlib4#1354
+  mathlib4_file: Mathlib/Data/List/TFAE.lean
+  mathlib4_pr: 1354
   ported: true
 data.list.zip:
   mathlib3_hash: 134625f523e737f650a6ea7f0c82a6177e45e622
-  mathlib4_pr: mathlib4#1416
+  mathlib4_file: Mathlib/Data/List/Zip.lean
+  mathlib4_pr: 1416
   ported: true
 data.matrix.basic:
   comment:
@@ -3836,7 +4257,8 @@ data.matrix.char_p:
   ported: false
 data.matrix.dmatrix:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1605
+  mathlib4_file: Mathlib/Data/Matrix/DMatrix.lean
+  mathlib4_pr: 1605
   ported: true
 data.matrix.hadamard:
   ported: false
@@ -3854,27 +4276,32 @@ data.mllist:
   ported: false
 data.multiset.antidiagonal:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1562
+  mathlib4_file: Mathlib/Data/Multiset/Antidiagonal.lean
+  mathlib4_pr: 1562
   ported: true
 data.multiset.basic:
   comment:
     message: mathlib4#1491 ; ad hoc port exists
   mathlib3_hash: ccad6d5093bd2f5c6ca621fc74674cce51355af6
-  mathlib4_pr: mathlib4#429
+  mathlib4_file: Mathlib/Data/Multiset/Basic.lean
+  mathlib4_pr: 429
   ported: true
 data.multiset.bind:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1537
+  mathlib4_file: Mathlib/Data/Multiset/Bind.lean
+  mathlib4_pr: 1537
   ported: true
 data.multiset.dedup:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1541
+  mathlib4_file: Mathlib/Data/Multiset/Dedup.lean
+  mathlib4_pr: 1541
   ported: true
 data.multiset.default:
   ported: false
 data.multiset.finset_ops:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1547
+  mathlib4_file: Mathlib/Data/Multiset/FinsetOps.lean
+  mathlib4_pr: 1547
   ported: true
 data.multiset.fintype:
   mathlib3_hash: e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
@@ -3882,57 +4309,69 @@ data.multiset.fintype:
   ported: false
 data.multiset.fold:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1548
+  mathlib4_file: Mathlib/Data/Multiset/Fold.lean
+  mathlib4_pr: 1548
   ported: true
 data.multiset.functor:
   comment:
     message: mathlib4#1790 ; WIP; `control_laws_tac` would be useful for this
   mathlib3_hash: 1f0096e6caa61e9c849ec2adbd227e960e9dff58
-  mathlib4_pr: mathlib4#1790
+  mathlib4_file: Mathlib/Data/Multiset/Functor.lean
+  mathlib4_pr: 1790
   ported: true
 data.multiset.interval:
   ported: false
 data.multiset.lattice:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1556
+  mathlib4_file: Mathlib/Data/Multiset/Lattice.lean
+  mathlib4_pr: 1556
   ported: true
 data.multiset.locally_finite:
   mathlib3_hash: 59694bd07f0a39c5beccba34bd9f413a160782bf
-  mathlib4_pr: mathlib4#1980
+  mathlib4_file: Mathlib/Data/Multiset/LocallyFinite.lean
+  mathlib4_pr: 1980
   ported: true
 data.multiset.nat_antidiagonal:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1561
+  mathlib4_file: Mathlib/Data/Multiset/NatAntidiagonal.lean
+  mathlib4_pr: 1561
   ported: true
 data.multiset.nodup:
   comment:
     message: ad hoc port exists
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#429
+  mathlib4_file: Mathlib/Data/Multiset/Nodup.lean
+  mathlib4_pr: 429
   ported: true
 data.multiset.pi:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1551
+  mathlib4_file: Mathlib/Data/Multiset/Pi.lean
+  mathlib4_pr: 1551
   ported: true
 data.multiset.powerset:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1544
+  mathlib4_file: Mathlib/Data/Multiset/Powerset.lean
+  mathlib4_pr: 1544
   ported: true
 data.multiset.range:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1528
+  mathlib4_file: Mathlib/Data/Multiset/Range.lean
+  mathlib4_pr: 1528
   ported: true
 data.multiset.sections:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1554
+  mathlib4_file: Mathlib/Data/Multiset/Sections.lean
+  mathlib4_pr: 1554
   ported: true
 data.multiset.sort:
   mathlib3_hash: 008205aa645b3f194c1da47025c5f110c8406eab
-  mathlib4_pr: mathlib4#1639
+  mathlib4_file: Mathlib/Data/Multiset/Sort.lean
+  mathlib4_pr: 1639
   ported: true
 data.multiset.sum:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1546
+  mathlib4_file: Mathlib/Data/Multiset/Sum.lean
+  mathlib4_pr: 1546
   ported: true
 data.mv_polynomial.basic:
   ported: false
@@ -3968,43 +4407,53 @@ data.mv_polynomial.variables:
   ported: false
 data.nat.basic:
   mathlib3_hash: 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
-  mathlib4_pr: _
+  mathlib4_file: Mathlib/Data/Nat/Basic.lean
+  mathlib4_pr: null
   ported: true
 data.nat.bits:
   mathlib3_hash: d012cd09a9b256d870751284dd6a29882b0be105
-  mathlib4_pr: mathlib4#1095
+  mathlib4_file: Mathlib/Data/Nat/Bits.lean
+  mathlib4_pr: 1095
   ported: true
 data.nat.bitwise:
   mathlib3_hash: 6afc9b06856ad973f6a2619e3e8a0a8d537a58f2
-  mathlib4_pr: mathlib4#1404
+  mathlib4_file: Mathlib/Data/Nat/Bitwise.lean
+  mathlib4_pr: 1404
   ported: true
 data.nat.cast.basic:
   mathlib3_hash: fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
-  mathlib4_pr: mathlib4#830
+  mathlib4_file: Mathlib/Data/Nat/Cast/Basic.lean
+  mathlib4_pr: 830
   ported: true
 data.nat.cast.defs:
   mathlib3_hash: a148d797a1094ab554ad4183a4ad6f130358ef64
-  mathlib4_pr: mathlib4#641
+  mathlib4_file: Mathlib/Data/Nat/Cast/Defs.lean
+  mathlib4_pr: 641
   ported: true
 data.nat.cast.field:
   mathlib3_hash: 9116dd6709f303dcf781632e15fdef382b0fc579
-  mathlib4_pr: mathlib4#1161
+  mathlib4_file: Mathlib/Data/Nat/Cast/Field.lean
+  mathlib4_pr: 1161
   ported: true
 data.nat.cast.prod:
   mathlib3_hash: ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
-  mathlib4_pr: mathlib4#1010
+  mathlib4_file: Mathlib/Data/Nat/Cast/Prod.lean
+  mathlib4_pr: 1010
   ported: true
 data.nat.cast.with_top:
   mathlib3_hash: ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
-  mathlib4_pr: mathlib4#1019
+  mathlib4_file: Mathlib/Data/Nat/Cast/WithTop.lean
+  mathlib4_pr: 1019
   ported: true
 data.nat.choose.basic:
   mathlib3_hash: 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
-  mathlib4_pr: mathlib4#1073
+  mathlib4_file: Mathlib/Data/Nat/Choose/Basic.lean
+  mathlib4_pr: 1073
   ported: true
 data.nat.choose.bounds:
   mathlib3_hash: 550b58538991c8977703fdeb7c9d51a5aa27df11
-  mathlib4_pr: mathlib4#1139
+  mathlib4_file: Mathlib/Data/Nat/Choose/Bounds.lean
+  mathlib4_pr: 1139
   ported: true
 data.nat.choose.cast:
   ported: false
@@ -4018,7 +4467,8 @@ data.nat.choose.default:
   ported: false
 data.nat.choose.dvd:
   mathlib3_hash: 207cfac9fcd06138865b5d04f7091e46d9320432
-  mathlib4_pr: mathlib4#1221
+  mathlib4_file: Mathlib/Data/Nat/Choose/Dvd.lean
+  mathlib4_pr: 1221
   ported: true
 data.nat.choose.factorization:
   ported: false
@@ -4034,19 +4484,23 @@ data.nat.digits:
   ported: false
 data.nat.dist:
   mathlib3_hash: 318fa77a2ba140a221a5b6cabae466ba855c2ffc
-  mathlib4_pr: mathlib4#1023
+  mathlib4_file: Mathlib/Data/Nat/Dist.lean
+  mathlib4_pr: 1023
   ported: true
 data.nat.even_odd_rec:
   mathlib3_hash: 18a5306c091183ac90884daa9373fa3b178e8607
-  mathlib4_pr: mathlib4#1148
+  mathlib4_file: Mathlib/Data/Nat/EvenOddRec.lean
+  mathlib4_pr: 1148
   ported: true
 data.nat.factorial.basic:
   mathlib3_hash: d012cd09a9b256d870751284dd6a29882b0be105
-  mathlib4_pr: mathlib4#1066
+  mathlib4_file: Mathlib/Data/Nat/Factorial/Basic.lean
+  mathlib4_pr: 1066
   ported: true
 data.nat.factorial.big_operators:
   mathlib3_hash: 1126441d6bccf98c81214a0780c73d499f6721fe
-  mathlib4_pr: mathlib4#1721
+  mathlib4_file: Mathlib/Data/Nat/Factorial/BigOperators.lean
+  mathlib4_pr: 1721
   ported: true
 data.nat.factorial.cast:
   ported: false
@@ -4056,39 +4510,48 @@ data.nat.factorization.prime_pow:
   ported: false
 data.nat.factors:
   mathlib3_hash: 008205aa645b3f194c1da47025c5f110c8406eab
-  mathlib4_pr: mathlib4#1664
+  mathlib4_file: Mathlib/Data/Nat/Factors.lean
+  mathlib4_pr: 1664
   ported: true
 data.nat.fib:
   mathlib3_hash: 008205aa645b3f194c1da47025c5f110c8406eab
-  mathlib4_pr: mathlib4#1644
+  mathlib4_file: Mathlib/Data/Nat/Fib.lean
+  mathlib4_pr: 1644
   ported: true
 data.nat.gcd.basic:
   mathlib3_hash: cf9386b56953fb40904843af98b7a80757bbe7f9
-  mathlib4_pr: mathlib4#1183
+  mathlib4_file: Mathlib/Data/Nat/GCD/Basic.lean
+  mathlib4_pr: 1183
   ported: true
 data.nat.gcd.big_operators:
   mathlib3_hash: 008205aa645b3f194c1da47025c5f110c8406eab
-  mathlib4_pr: mathlib4#1649
+  mathlib4_file: Mathlib/Data/Nat/GCD/BigOperators.lean
+  mathlib4_pr: 1649
   ported: true
 data.nat.hyperoperation:
   mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-  mathlib4_pr: mathlib4#1882
+  mathlib4_file: Mathlib/Data/Nat/Hyperoperation.lean
+  mathlib4_pr: 1882
   ported: true
 data.nat.interval:
   mathlib3_hash: e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
-  mathlib4_pr: mathlib4#1838
+  mathlib4_file: Mathlib/Data/Nat/Interval.lean
+  mathlib4_pr: 1838
   ported: true
 data.nat.lattice:
   mathlib3_hash: 2445c98ae4b87eabebdde552593519b9b6dc350c
-  mathlib4_pr: mathlib4#1751
+  mathlib4_file: Mathlib/Data/Nat/Lattice.lean
+  mathlib4_pr: 1751
   ported: true
 data.nat.log:
   mathlib3_hash: 3e00d81bdcbf77c8188bbd18f5524ddc3ed8cac6
-  mathlib4_pr: mathlib4#1089
+  mathlib4_file: Mathlib/Data/Nat/Log.lean
+  mathlib4_pr: 1089
   ported: true
 data.nat.modeq:
   mathlib3_hash: 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
-  mathlib4_pr: mathlib4#1274
+  mathlib4_file: Mathlib/Data/Nat/ModEq.lean
+  mathlib4_pr: 1274
   ported: true
 data.nat.multiplicity:
   ported: false
@@ -4096,19 +4559,23 @@ data.nat.nth:
   ported: false
 data.nat.order.basic:
   mathlib3_hash: 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
-  mathlib4_pr: mathlib4#907
+  mathlib4_file: Mathlib/Data/Nat/Order/Basic.lean
+  mathlib4_pr: 907
   ported: true
 data.nat.order.lemmas:
   mathlib3_hash: 2258b40dacd2942571c8ce136215350c702dc78f
-  mathlib4_pr: mathlib4#927
+  mathlib4_file: Mathlib/Data/Nat/Order/Lemmas.lean
+  mathlib4_pr: 927
   ported: true
 data.nat.pairing:
   mathlib3_hash: 207cfac9fcd06138865b5d04f7091e46d9320432
-  mathlib4_pr: mathlib4#1172
+  mathlib4_file: Mathlib/Data/Nat/Pairing.lean
+  mathlib4_pr: 1172
   ported: true
 data.nat.parity:
   mathlib3_hash: 8631e2d5ea77f6c13054d9151d82b83069680cb1
-  mathlib4_pr: mathlib4#1661
+  mathlib4_file: Mathlib/Data/Nat/Parity.lean
+  mathlib4_pr: 1661
   ported: true
 data.nat.part_enat:
   mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
@@ -4118,15 +4585,18 @@ data.nat.periodic:
   ported: false
 data.nat.pow:
   mathlib3_hash: 3e00d81bdcbf77c8188bbd18f5524ddc3ed8cac6
-  mathlib4_pr: mathlib4#1050
+  mathlib4_file: Mathlib/Data/Nat/Pow.lean
+  mathlib4_pr: 1050
   ported: true
 data.nat.prime:
   mathlib3_hash: 8631e2d5ea77f6c13054d9151d82b83069680cb1
-  mathlib4_pr: mathlib4#1156
+  mathlib4_file: Mathlib/Data/Nat/Prime.lean
+  mathlib4_pr: 1156
   ported: true
 data.nat.prime_fin:
   mathlib3_hash: d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
-  mathlib4_pr: mathlib4#1759
+  mathlib4_file: Mathlib/Data/Nat/PrimeFin.lean
+  mathlib4_pr: 1759
   ported: true
 data.nat.prime_norm_num:
   comment:
@@ -4134,19 +4604,23 @@ data.nat.prime_norm_num:
   ported: false
 data.nat.psub:
   mathlib3_hash: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-  mathlib4_pr: mathlib4#806
+  mathlib4_file: Mathlib/Data/Nat/PSub.lean
+  mathlib4_pr: 806
   ported: true
 data.nat.set:
   mathlib3_hash: cf9386b56953fb40904843af98b7a80757bbe7f9
-  mathlib4_pr: mathlib4#961
+  mathlib4_file: Mathlib/Data/Nat/Set.lean
+  mathlib4_pr: 961
   ported: true
 data.nat.size:
   mathlib3_hash: 18a5306c091183ac90884daa9373fa3b178e8607
-  mathlib4_pr: mathlib4#1140
+  mathlib4_file: Mathlib/Data/Nat/Size.lean
+  mathlib4_pr: 1140
   ported: true
 data.nat.sqrt:
   mathlib3_hash: ba2245edf0c8bb155f1569fd9b9492a9b384cde6
-  mathlib4_pr: mathlib4#1142
+  mathlib4_file: Mathlib/Data/Nat/Sqrt.lean
+  mathlib4_pr: 1142
   ported: true
 data.nat.sqrt_norm_num:
   comment:
@@ -4156,29 +4630,35 @@ data.nat.squarefree:
   ported: false
 data.nat.succ_pred:
   mathlib3_hash: a2d2e18906e2b62627646b5d5be856e6a642062f
-  mathlib4_pr: mathlib4#1480
+  mathlib4_file: Mathlib/Data/Nat/SuccPred.lean
+  mathlib4_pr: 1480
   ported: true
 data.nat.totient:
   ported: false
 data.nat.units:
   mathlib3_hash: 2258b40dacd2942571c8ce136215350c702dc78f
-  mathlib4_pr: mathlib4#805
+  mathlib4_file: Mathlib/Data/Nat/Units.lean
+  mathlib4_pr: 805
   ported: true
 data.nat.upto:
   mathlib3_hash: ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
-  mathlib4_pr: mathlib4#1020
+  mathlib4_file: Mathlib/Data/Nat/Upto.lean
+  mathlib4_pr: 1020
   ported: true
 data.nat.with_bot:
   mathlib3_hash: 966e0cf0685c9cedf8a3283ac69eef4d5f2eaca2
-  mathlib4_pr: mathlib4#1255
+  mathlib4_file: Mathlib/Data/Nat/WithBot.lean
+  mathlib4_pr: 1255
   ported: true
 data.num.basic:
   mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
-  mathlib4_pr: mathlib4#607
+  mathlib4_file: Mathlib/Data/Num/Basic.lean
+  mathlib4_pr: 607
   ported: true
 data.num.bitwise:
   mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-  mathlib4_pr: mathlib4#1919
+  mathlib4_file: Mathlib/Data/Num/Bitwise.lean
+  mathlib4_pr: 1919
   ported: true
 data.num.lemmas:
   ported: false
@@ -4186,19 +4666,23 @@ data.num.prime:
   ported: false
 data.opposite:
   mathlib3_hash: 99e8971dc62f1f7ecf693d75e75fbbabd55849de
-  mathlib4_pr: mathlib4#650
+  mathlib4_file: Mathlib/Data/Opposite.lean
+  mathlib4_pr: 650
   ported: true
 data.option.basic:
   mathlib3_hash: f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
-  mathlib4_pr: mathlib4#137
+  mathlib4_file: Mathlib/Data/Option/Basic.lean
+  mathlib4_pr: 137
   ported: true
 data.option.defs:
   mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
-  mathlib4_pr: mathlib4#137
+  mathlib4_file: Mathlib/Data/Option/Defs.lean
+  mathlib4_pr: 137
   ported: true
 data.option.n_ary:
   mathlib3_hash: 2258b40dacd2942571c8ce136215350c702dc78f
-  mathlib4_pr: mathlib4#656
+  mathlib4_file: Mathlib/Data/Option/NAry.lean
+  mathlib4_pr: 656
   ported: true
 data.ordmap.ordnode:
   mathlib3_hash: dd71334db81d0bd444af1ee339a29298bef40734
@@ -4208,15 +4692,18 @@ data.ordmap.ordset:
   ported: false
 data.part:
   mathlib3_hash: ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
-  mathlib4_pr: mathlib4#1007
+  mathlib4_file: Mathlib/Data/Part.lean
+  mathlib4_pr: 1007
   ported: true
 data.pequiv:
   mathlib3_hash: ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
-  mathlib4_pr: mathlib4#1008
+  mathlib4_file: Mathlib/Data/PEquiv.lean
+  mathlib4_pr: 1008
   ported: true
 data.pfun:
   mathlib3_hash: 207cfac9fcd06138865b5d04f7091e46d9320432
-  mathlib4_pr: mathlib4#1179
+  mathlib4_file: Mathlib/Data/PFun.lean
+  mathlib4_pr: 1179
   ported: true
 data.pfunctor.multivariate.M:
   ported: false
@@ -4232,27 +4719,32 @@ data.pfunctor.univariate.M:
   ported: false
 data.pfunctor.univariate.basic:
   mathlib3_hash: 8631e2d5ea77f6c13054d9151d82b83069680cb1
-  mathlib4_pr: mathlib4#1823
+  mathlib4_file: Mathlib/Data/PFunctor/Univariate/Basic.lean
+  mathlib4_pr: 1823
   ported: true
 data.pfunctor.univariate.default:
   ported: false
 data.pi.algebra:
   mathlib3_hash: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-  mathlib4_pr: mathlib4#564
+  mathlib4_file: Mathlib/Data/Pi/Algebra.lean
+  mathlib4_pr: 564
   ported: true
 data.pi.interval:
   ported: false
 data.pi.lex:
   mathlib3_hash: d4f69d96f3532729da8ebb763f4bc26fcf640f06
-  mathlib4_pr: mathlib4#1104
+  mathlib4_file: Mathlib/Data/Pi/Lex.lean
+  mathlib4_pr: 1104
   ported: true
 data.pnat.basic:
   mathlib3_hash: ba2245edf0c8bb155f1569fd9b9492a9b384cde6
-  mathlib4_pr: mathlib4#1144
+  mathlib4_file: Mathlib/Data/PNat/Basic.lean
+  mathlib4_pr: 1144
   ported: true
 data.pnat.defs:
   mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
-  mathlib4_pr: mathlib4#604
+  mathlib4_file: Mathlib/Data/PNat/Defs.lean
+  mathlib4_pr: 604
   ported: true
 data.pnat.factors:
   mathlib3_hash: e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
@@ -4260,19 +4752,23 @@ data.pnat.factors:
   ported: false
 data.pnat.find:
   mathlib3_hash: 207cfac9fcd06138865b5d04f7091e46d9320432
-  mathlib4_pr: mathlib4#1220
+  mathlib4_file: Mathlib/Data/PNat/Find.lean
+  mathlib4_pr: 1220
   ported: true
 data.pnat.interval:
   mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-  mathlib4_pr: mathlib4#1894
+  mathlib4_file: Mathlib/Data/PNat/Interval.lean
+  mathlib4_pr: 1894
   ported: true
 data.pnat.prime:
   mathlib3_hash: 09597669f02422ed388036273d8848119699c22f
-  mathlib4_pr: mathlib4#1270
+  mathlib4_file: Mathlib/Data/PNat/Prime.lean
+  mathlib4_pr: 1270
   ported: true
 data.pnat.xgcd:
   mathlib3_hash: 6afc9b06856ad973f6a2619e3e8a0a8d537a58f2
-  mathlib4_pr: mathlib4#1408
+  mathlib4_file: Mathlib/Data/PNat/Xgcd.lean
+  mathlib4_pr: 1408
   ported: true
 data.polynomial.algebra_map:
   ported: false
@@ -4346,23 +4842,28 @@ data.polynomial.unit_trinomial:
   ported: false
 data.prod.basic:
   mathlib3_hash: 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
-  mathlib4_pr: mathlib4#545
+  mathlib4_file: Mathlib/Data/Prod/Basic.lean
+  mathlib4_pr: 545
   ported: true
 data.prod.lex:
   mathlib3_hash: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-  mathlib4_pr: mathlib4#783
+  mathlib4_file: Mathlib/Data/Prod/Lex.lean
+  mathlib4_pr: 783
   ported: true
 data.prod.pprod:
   mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
-  mathlib4_pr: mathlib4#496
+  mathlib4_file: Mathlib/Data/Prod/PProd.lean
+  mathlib4_pr: 496
   ported: true
 data.prod.tprod:
   mathlib3_hash: 7b78d1776212a91ecc94cf601f83bdcc46b04213
-  mathlib4_pr: mathlib4#1464
+  mathlib4_file: Mathlib/Data/Prod/TProd.lean
+  mathlib4_pr: 1464
   ported: true
 data.psigma.order:
   mathlib3_hash: 62a5626868683c104774de8d85b9855234ac807c
-  mathlib4_pr: mathlib4#815
+  mathlib4_file: Mathlib/Data/PSigma/Order.lean
+  mathlib4_pr: 815
   ported: true
 data.qpf.multivariate.basic:
   ported: false
@@ -4386,19 +4887,23 @@ data.qpf.univariate.basic:
   ported: false
 data.quot:
   mathlib3_hash: d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
-  mathlib4_pr: mathlib4#559
+  mathlib4_file: Mathlib/Data/Quot.lean
+  mathlib4_pr: 559
   ported: true
 data.rat.basic:
   mathlib3_hash: a59dad53320b73ef180174aae867addd707ef00e
-  mathlib4_pr: mathlib4#998
+  mathlib4_file: Mathlib/Data/Rat/Basic.lean
+  mathlib4_pr: 998
   ported: true
 data.rat.big_operators:
   mathlib3_hash: 008205aa645b3f194c1da47025c5f110c8406eab
-  mathlib4_pr: mathlib4#1660
+  mathlib4_file: Mathlib/Data/Rat/BigOperators.lean
+  mathlib4_pr: 1660
   ported: true
 data.rat.cast:
   mathlib3_hash: 422e70f7ce183d2900c586a8cda8381e788a0c62
-  mathlib4_pr: mathlib4#1261
+  mathlib4_file: Mathlib/Data/Rat/Cast.lean
+  mathlib4_pr: 1261
   ported: true
 data.rat.default:
   comment:
@@ -4407,25 +4912,30 @@ data.rat.default:
   ported: false
 data.rat.defs:
   mathlib3_hash: 18a5306c091183ac90884daa9373fa3b178e8607
-  mathlib4_pr: mathlib4#733
+  mathlib4_file: Mathlib/Data/Rat/Defs.lean
+  mathlib4_pr: 733
   ported: true
 data.rat.denumerable:
   ported: false
 data.rat.encodable:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1569
+  mathlib4_file: Mathlib/Data/Rat/Encodable.lean
+  mathlib4_pr: 1569
   ported: true
 data.rat.floor:
   mathlib3_hash: 134625f523e737f650a6ea7f0c82a6177e45e622
-  mathlib4_pr: mathlib4#1418
+  mathlib4_file: Mathlib/Data/Rat/Floor.lean
+  mathlib4_pr: 1418
   ported: true
 data.rat.init:
   mathlib3_hash: f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
-  mathlib4_pr: mathlib4#695
+  mathlib4_file: Mathlib/Data/Rat/Init.lean
+  mathlib4_pr: 695
   ported: true
 data.rat.lemmas:
   mathlib3_hash: 550b58538991c8977703fdeb7c9d51a5aa27df11
-  mathlib4_pr: mathlib4#1138
+  mathlib4_file: Mathlib/Data/Rat/Lemmas.lean
+  mathlib4_pr: 1138
   ported: true
 data.rat.meta_defs:
   ported: false
@@ -4433,11 +4943,13 @@ data.rat.nnrat:
   ported: false
 data.rat.order:
   mathlib3_hash: a59dad53320b73ef180174aae867addd707ef00e
-  mathlib4_pr: mathlib4#733
+  mathlib4_file: Mathlib/Data/Rat/Order.lean
+  mathlib4_pr: 733
   ported: true
 data.rat.sqrt:
   mathlib3_hash: 46a64b5b4268c594af770c44d9e502afc6a515cb
-  mathlib4_pr: mathlib4#1252
+  mathlib4_file: Mathlib/Data/Rat/Sqrt.lean
+  mathlib4_pr: 1252
   ported: true
 data.rbmap.basic:
   comment:
@@ -4481,17 +4993,20 @@ data.rbtree.min_max:
   ported: false
 data.real.basic:
   mathlib3_hash: 7c523cb78f4153682c2929e3006c863bfef463d0
-  mathlib4_pr: mathlib4#1514
+  mathlib4_file: Mathlib/Data/Real/Basic.lean
+  mathlib4_pr: 1514
   ported: true
 data.real.cardinality:
   ported: false
 data.real.cau_seq:
   mathlib3_hash: 9116dd6709f303dcf781632e15fdef382b0fc579
-  mathlib4_pr: mathlib4#1124
+  mathlib4_file: Mathlib/Data/Real/CauSeq.lean
+  mathlib4_pr: 1124
   ported: true
 data.real.cau_seq_completion:
   mathlib3_hash: 40acfb6aa7516ffe6f91136691df012a64683390
-  mathlib4_pr: mathlib4#1440
+  mathlib4_file: Mathlib/Data/Real/CauSeqCompletion.lean
+  mathlib4_pr: 1440
   ported: true
 data.real.conjugate_exponents:
   ported: false
@@ -4519,21 +5034,25 @@ data.real.pointwise:
   ported: false
 data.real.sign:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1618
+  mathlib4_file: Mathlib/Data/Real/Sign.lean
+  mathlib4_pr: 1618
   ported: true
 data.real.sqrt:
   ported: false
 data.rel:
   mathlib3_hash: 706d88f2b8fdfeb0b22796433d7a6c1a010af9f2
-  mathlib4_pr: mathlib4#1134
+  mathlib4_file: Mathlib/Data/Rel.lean
+  mathlib4_pr: 1134
   ported: true
 data.semiquot:
   mathlib3_hash: 09597669f02422ed388036273d8848119699c22f
-  mathlib4_pr: mathlib4#1275
+  mathlib4_file: Mathlib/Data/Semiquot.lean
+  mathlib4_pr: 1275
   ported: true
 data.seq.computation:
   mathlib3_hash: 1f0096e6caa61e9c849ec2adbd227e960e9dff58
-  mathlib4_pr: mathlib4#1216
+  mathlib4_file: Mathlib/Data/Seq/Computation.lean
+  mathlib4_pr: 1216
   ported: true
 data.seq.parallel:
   ported: false
@@ -4547,57 +5066,70 @@ data.seq.wseq:
   ported: false
 data.set.Union_lift:
   mathlib3_hash: 207cfac9fcd06138865b5d04f7091e46d9320432
-  mathlib4_pr: mathlib4#1193
+  mathlib4_file: Mathlib/Data/Set/UnionLift.lean
+  mathlib4_pr: 1193
   ported: true
 data.set.accumulate:
   mathlib3_hash: 207cfac9fcd06138865b5d04f7091e46d9320432
-  mathlib4_pr: mathlib4#1210
+  mathlib4_file: Mathlib/Data/Set/Accumulate.lean
+  mathlib4_pr: 1210
   ported: true
 data.set.basic:
   mathlib3_hash: b86832321b586c6ac23ef8cdef6a7a27e42b13bd
-  mathlib4_pr: mathlib4#892
+  mathlib4_file: Mathlib/Data/Set/Basic.lean
+  mathlib4_pr: 892
   ported: true
 data.set.bool_indicator:
   mathlib3_hash: fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
-  mathlib4_pr: mathlib4#988
+  mathlib4_file: Mathlib/Data/Set/BoolIndicator.lean
+  mathlib4_pr: 988
   ported: true
 data.set.constructions:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1585
+  mathlib4_file: Mathlib/Data/Set/Constructions.lean
+  mathlib4_pr: 1585
   ported: true
 data.set.countable:
   mathlib3_hash: 1f0096e6caa61e9c849ec2adbd227e960e9dff58
-  mathlib4_pr: mathlib4#1788
+  mathlib4_file: Mathlib/Data/Set/Countable.lean
+  mathlib4_pr: 1788
   ported: true
 data.set.default:
   ported: false
 data.set.enumerate:
   mathlib3_hash: ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
-  mathlib4_pr: mathlib4#1041
+  mathlib4_file: Mathlib/Data/Set/Enumerate.lean
+  mathlib4_pr: 1041
   ported: true
 data.set.equitable:
   mathlib3_hash: 8631e2d5ea77f6c13054d9151d82b83069680cb1
-  mathlib4_pr: mathlib4#1809
+  mathlib4_file: Mathlib/Data/Set/Equitable.lean
+  mathlib4_pr: 1809
   ported: true
 data.set.finite:
   mathlib3_hash: 1126441d6bccf98c81214a0780c73d499f6721fe
-  mathlib4_pr: mathlib4#1734
+  mathlib4_file: Mathlib/Data/Set/Finite.lean
+  mathlib4_pr: 1734
   ported: true
 data.set.function:
   mathlib3_hash: 996b0ff959da753a555053a480f36e5f264d4207
-  mathlib4_pr: mathlib4#1035
+  mathlib4_file: Mathlib/Data/Set/Function.lean
+  mathlib4_pr: 1035
   ported: true
 data.set.functor:
   mathlib3_hash: 207cfac9fcd06138865b5d04f7091e46d9320432
-  mathlib4_pr: mathlib4#1178
+  mathlib4_file: Mathlib/Data/Set/Functor.lean
+  mathlib4_pr: 1178
   ported: true
 data.set.image:
   mathlib3_hash: 3d95492390dc90e34184b13e865f50bc67f30fbb
-  mathlib4_pr: mathlib4#949
+  mathlib4_file: Mathlib/Data/Set/Image.lean
+  mathlib4_pr: 949
   ported: true
 data.set.intervals.basic:
   mathlib3_hash: 198161d833f2c01498c39c266b0b3dbe2c7a8c07
-  mathlib4_pr: mathlib4#1033
+  mathlib4_file: Mathlib/Data/Set/Intervals/Basic.lean
+  mathlib4_pr: 1033
   ported: true
 data.set.intervals.default:
   comment:
@@ -4606,131 +5138,162 @@ data.set.intervals.default:
   ported: false
 data.set.intervals.disjoint:
   mathlib3_hash: 207cfac9fcd06138865b5d04f7091e46d9320432
-  mathlib4_pr: mathlib4#1198
+  mathlib4_file: Mathlib/Data/Set/Intervals/Disjoint.lean
+  mathlib4_pr: 1198
   ported: true
 data.set.intervals.group:
   mathlib3_hash: 18a5306c091183ac90884daa9373fa3b178e8607
-  mathlib4_pr: mathlib4#1038
+  mathlib4_file: Mathlib/Data/Set/Intervals/Group.lean
+  mathlib4_pr: 1038
   ported: true
 data.set.intervals.infinite:
   mathlib3_hash: 1f0096e6caa61e9c849ec2adbd227e960e9dff58
-  mathlib4_pr: mathlib4#1792
+  mathlib4_file: Mathlib/Data/Set/Intervals/Infinite.lean
+  mathlib4_pr: 1792
   ported: true
 data.set.intervals.instances:
   mathlib3_hash: d012cd09a9b256d870751284dd6a29882b0be105
-  mathlib4_pr: mathlib4#1068
+  mathlib4_file: Mathlib/Data/Set/Intervals/Instances.lean
+  mathlib4_pr: 1068
   ported: true
 data.set.intervals.iso_Ioo:
   mathlib3_hash: 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
-  mathlib4_pr: mathlib4#1321
+  mathlib4_file: Mathlib/Data/Set/Intervals/IsoIoo.lean
+  mathlib4_pr: 1321
   ported: true
 data.set.intervals.monoid:
   mathlib3_hash: aba57d4d3dae35460225919dcd82fe91355162f9
-  mathlib4_pr: mathlib4#1039
+  mathlib4_file: Mathlib/Data/Set/Intervals/Monoid.lean
+  mathlib4_pr: 1039
   ported: true
 data.set.intervals.monotone:
   mathlib3_hash: 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
-  mathlib4_pr: mathlib4#1294
+  mathlib4_file: Mathlib/Data/Set/Intervals/Monotone.lean
+  mathlib4_pr: 1294
   ported: true
 data.set.intervals.ord_connected:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1186
+  mathlib4_file: Mathlib/Data/Set/Intervals/OrdConnected.lean
+  mathlib4_pr: 1186
   ported: true
 data.set.intervals.ord_connected_component:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1303
+  mathlib4_file: Mathlib/Data/Set/Intervals/OrdConnectedComponent.lean
+  mathlib4_pr: 1303
   ported: true
 data.set.intervals.order_iso:
   mathlib3_hash: d012cd09a9b256d870751284dd6a29882b0be105
-  mathlib4_pr: mathlib4#1067
+  mathlib4_file: Mathlib/Data/Set/Intervals/OrderIso.lean
+  mathlib4_pr: 1067
   ported: true
 data.set.intervals.pi:
   mathlib3_hash: 207cfac9fcd06138865b5d04f7091e46d9320432
-  mathlib4_pr: mathlib4#1223
+  mathlib4_file: Mathlib/Data/Set/Intervals/Pi.lean
+  mathlib4_pr: 1223
   ported: true
 data.set.intervals.proj_Icc:
   mathlib3_hash: aba57d4d3dae35460225919dcd82fe91355162f9
-  mathlib4_pr: mathlib4#1051
+  mathlib4_file: Mathlib/Data/Set/Intervals/ProjIcc.lean
+  mathlib4_pr: 1051
   ported: true
 data.set.intervals.surj_on:
   mathlib3_hash: a59dad53320b73ef180174aae867addd707ef00e
-  mathlib4_pr: mathlib4#1064
+  mathlib4_file: Mathlib/Data/Set/Intervals/SurjOn.lean
+  mathlib4_pr: 1064
   ported: true
 data.set.intervals.unordered_interval:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1062
+  mathlib4_file: Mathlib/Data/Set/Intervals/UnorderedInterval.lean
+  mathlib4_pr: 1062
   ported: true
 data.set.intervals.with_bot_top:
   mathlib3_hash: d012cd09a9b256d870751284dd6a29882b0be105
-  mathlib4_pr: mathlib4#1072
+  mathlib4_file: Mathlib/Data/Set/Intervals/WithBotTop.lean
+  mathlib4_pr: 1072
   ported: true
 data.set.lattice:
   mathlib3_hash: b86832321b586c6ac23ef8cdef6a7a27e42b13bd
-  mathlib4_pr: mathlib4#1121
+  mathlib4_file: Mathlib/Data/Set/Lattice.lean
+  mathlib4_pr: 1121
   ported: true
 data.set.mul_antidiagonal:
   ported: false
 data.set.n_ary:
   mathlib3_hash: 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
-  mathlib4_pr: mathlib4#969
+  mathlib4_file: Mathlib/Data/Set/NAry.lean
+  mathlib4_pr: 969
   ported: true
 data.set.opposite:
   mathlib3_hash: fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
-  mathlib4_pr: mathlib4#983
+  mathlib4_file: Mathlib/Data/Set/Opposite.lean
+  mathlib4_pr: 983
   ported: true
 data.set.pairwise:
   mathlib3_hash: 207cfac9fcd06138865b5d04f7091e46d9320432
-  mathlib4_pr: mathlib4#1175
+  mathlib4_file: Mathlib/Data/Set/Pairwise.lean
+  mathlib4_pr: 1175
   ported: true
 data.set.pointwise.basic:
   mathlib3_hash: 207cfac9fcd06138865b5d04f7091e46d9320432
-  mathlib4_pr: mathlib4#1188
+  mathlib4_file: Mathlib/Data/Set/Pointwise/Basic.lean
+  mathlib4_pr: 1188
   ported: true
 data.set.pointwise.big_operators:
   mathlib3_hash: 008205aa645b3f194c1da47025c5f110c8406eab
-  mathlib4_pr: mathlib4#1651
+  mathlib4_file: Mathlib/Data/Set/Pointwise/BigOperators.lean
+  mathlib4_pr: 1651
   ported: true
 data.set.pointwise.finite:
   mathlib3_hash: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
-  mathlib4_pr: mathlib4#1844
+  mathlib4_file: Mathlib/Data/Set/Pointwise/Finite.lean
+  mathlib4_pr: 1844
   ported: true
 data.set.pointwise.interval:
   mathlib3_hash: 59694bd07f0a39c5beccba34bd9f413a160782bf
-  mathlib4_pr: mathlib4#1481
+  mathlib4_file: Mathlib/Data/Set/Pointwise/Interval.lean
+  mathlib4_pr: 1481
   ported: true
 data.set.pointwise.iterate:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1563
+  mathlib4_file: Mathlib/Data/Set/Pointwise/Iterate.lean
+  mathlib4_pr: 1563
   ported: true
 data.set.pointwise.list_of_fn:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1634
+  mathlib4_file: Mathlib/Data/Set/Pointwise/ListOfFn.lean
+  mathlib4_pr: 1634
   ported: true
 data.set.pointwise.smul:
   comment:
     message: Only minor fixes to to_additive required
   mathlib3_hash: 7b78d1776212a91ecc94cf601f83bdcc46b04213
-  mathlib4_pr: mathlib4#1473
+  mathlib4_file: Mathlib/Data/Set/Pointwise/SMul.lean
+  mathlib4_pr: 1473
   ported: true
 data.set.pointwise.support:
   mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-  mathlib4_pr: mathlib4#1915
+  mathlib4_file: Mathlib/Data/Set/Pointwise/Support.lean
+  mathlib4_pr: 1915
   ported: true
 data.set.prod:
   mathlib3_hash: 27f315c5591c84687852f816d8ef31fe103d03de
-  mathlib4_pr: mathlib4#1004
+  mathlib4_file: Mathlib/Data/Set/Prod.lean
+  mathlib4_pr: 1004
   ported: true
 data.set.semiring:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1535
+  mathlib4_file: Mathlib/Data/Set/Semiring.lean
+  mathlib4_pr: 1535
   ported: true
 data.set.sigma:
   mathlib3_hash: 2258b40dacd2942571c8ce136215350c702dc78f
-  mathlib4_pr: mathlib4#982
+  mathlib4_file: Mathlib/Data/Set/Sigma.lean
+  mathlib4_pr: 982
   ported: true
 data.set_like.basic:
   mathlib3_hash: fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
-  mathlib4_pr: mathlib4#993
+  mathlib4_file: Mathlib/Data/SetLike/Basic.lean
+  mathlib4_pr: 993
   ported: true
 data.set_like.fintype:
   mathlib3_hash: 1126441d6bccf98c81214a0780c73d499f6721fe
@@ -4738,13 +5301,15 @@ data.set_like.fintype:
   ported: false
 data.setoid.basic:
   mathlib3_hash: bbeb185db4ccee8ed07dc48449414ebfa39cb821
-  mathlib4_pr: mathlib4#1117
+  mathlib4_file: Mathlib/Data/Setoid/Basic.lean
+  mathlib4_pr: 1117
   ported: true
 data.setoid.partition:
   ported: false
 data.sigma.basic:
   mathlib3_hash: a148d797a1094ab554ad4183a4ad6f130358ef64
-  mathlib4_pr: mathlib4#479
+  mathlib4_file: Mathlib/Data/Sigma/Basic.lean
+  mathlib4_pr: 479
   ported: true
 data.sigma.default:
   comment:
@@ -4755,23 +5320,28 @@ data.sigma.interval:
   ported: false
 data.sigma.lex:
   mathlib3_hash: 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
-  mathlib4_pr: mathlib4#646
+  mathlib4_file: Mathlib/Data/Sigma/Lex.lean
+  mathlib4_pr: 646
   ported: true
 data.sigma.order:
   mathlib3_hash: 1fc36cc9c8264e6e81253f88be7fb2cb6c92d76a
-  mathlib4_pr: mathlib4#887
+  mathlib4_file: Mathlib/Data/Sigma/Order.lean
+  mathlib4_pr: 887
   ported: true
 data.sign:
   mathlib3_hash: 2445c98ae4b87eabebdde552593519b9b6dc350c
-  mathlib4_pr: mathlib4#1744
+  mathlib4_file: Mathlib/Data/Sign.lean
+  mathlib4_pr: 1744
   ported: true
 data.stream.defs:
   mathlib3_hash: 39af7d3bf61a98e928812dbc3e16f4ea8b795ca3
-  mathlib4_pr: mathlib4#665
+  mathlib4_file: Mathlib/Data/Stream/Defs.lean
+  mathlib4_pr: 665
   ported: true
 data.stream.init:
   mathlib3_hash: 207cfac9fcd06138865b5d04f7091e46d9320432
-  mathlib4_pr: mathlib4#849
+  mathlib4_file: Mathlib/Data/Stream/Init.lean
+  mathlib4_pr: 849
   ported: true
 data.string.basic:
   mathlib3_hash: 8a275d92e9f9f3069871cbdf0ddd54b88c17e144
@@ -4783,55 +5353,67 @@ data.string.defs:
   ported: false
 data.subtype:
   mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
-  mathlib4_pr: mathlib4#29
+  mathlib4_file: Mathlib/Data/Subtype.lean
+  mathlib4_pr: 29
   ported: true
 data.sum.basic:
   mathlib3_hash: d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
-  mathlib4_pr: mathlib4#497
+  mathlib4_file: Mathlib/Data/Sum/Basic.lean
+  mathlib4_pr: 497
   ported: true
 data.sum.interval:
   mathlib3_hash: 861a26926586cd46ff80264d121cdb6fa0e35cc1
-  mathlib4_pr: mathlib4#1962
+  mathlib4_file: Mathlib/Data/Sum/Interval.lean
+  mathlib4_pr: 1962
   ported: true
 data.sum.order:
   mathlib3_hash: f1a2caaf51ef593799107fe9a8d5e411599f3996
-  mathlib4_pr: mathlib4#880
+  mathlib4_file: Mathlib/Data/Sum/Order.lean
+  mathlib4_pr: 880
   ported: true
 data.sym.basic:
   mathlib3_hash: 509de852e1de55e1efa8eacfa11df0823f26f226
-  mathlib4_pr: mathlib4#1672
+  mathlib4_file: Mathlib/Data/Sym/Basic.lean
+  mathlib4_pr: 1672
   ported: true
 data.sym.card:
   ported: false
 data.sym.sym2:
   mathlib3_hash: 8631e2d5ea77f6c13054d9151d82b83069680cb1
-  mathlib4_pr: mathlib4#1805
+  mathlib4_file: Mathlib/Data/Sym/Sym2.lean
+  mathlib4_pr: 1805
   ported: true
 data.tree:
   ported: false
 data.two_pointing:
   mathlib3_hash: fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
-  mathlib4_pr: mathlib4#984
+  mathlib4_file: Mathlib/Data/TwoPointing.lean
+  mathlib4_pr: 984
   ported: true
 data.typevec:
   mathlib3_hash: 39af7d3bf61a98e928812dbc3e16f4ea8b795ca3
-  mathlib4_pr: mathlib4#891
+  mathlib4_file: Mathlib/Data/TypeVec.lean
+  mathlib4_pr: 891
   ported: true
 data.ulift:
   mathlib3_hash: 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
-  mathlib4_pr: mathlib4#703
+  mathlib4_file: Mathlib/Data/ULift.lean
+  mathlib4_pr: 703
   ported: true
 data.vector.basic:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1633
+  mathlib4_file: Mathlib/Data/Vector/Basic.lean
+  mathlib4_pr: 1633
   ported: true
 data.vector.mem:
   mathlib3_hash: 509de852e1de55e1efa8eacfa11df0823f26f226
-  mathlib4_pr: mathlib4#1697
+  mathlib4_file: Mathlib/Data/Vector/Mem.lean
+  mathlib4_pr: 1697
   ported: true
 data.vector.zip:
   mathlib3_hash: 1126441d6bccf98c81214a0780c73d499f6721fe
-  mathlib4_pr: mathlib4#1705
+  mathlib4_file: Mathlib/Data/Vector/Zip.lean
+  mathlib4_pr: 1705
   ported: true
 data.vector3:
   mathlib3_hash: 207cfac9fcd06138865b5d04f7091e46d9320432
@@ -4845,7 +5427,8 @@ data.zmod.coprime:
   ported: false
 data.zmod.defs:
   mathlib3_hash: 1126441d6bccf98c81214a0780c73d499f6721fe
-  mathlib4_pr: mathlib4#1713
+  mathlib4_file: Mathlib/Data/ZMod/Defs.lean
+  mathlib4_pr: 1713
   ported: true
 data.zmod.parity:
   ported: false
@@ -4853,21 +5436,25 @@ data.zmod.quotient:
   ported: false
 deprecated.group:
   mathlib3_hash: 5a3e819569b0f12cbec59d740a2613018e7b8eec
-  mathlib4_pr: mathlib4#1368
+  mathlib4_file: Mathlib/Deprecated/Group.lean
+  mathlib4_pr: 1368
   ported: true
 deprecated.ring:
   mathlib3_hash: 5a3e819569b0f12cbec59d740a2613018e7b8eec
-  mathlib4_pr: mathlib4#1368
+  mathlib4_file: Mathlib/Deprecated/Ring.lean
+  mathlib4_pr: 1368
   ported: true
 deprecated.subfield:
   ported: false
 deprecated.subgroup:
   mathlib3_hash: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
-  mathlib4_pr: mathlib4#1876
+  mathlib4_file: Mathlib/Deprecated/Subgroup.lean
+  mathlib4_pr: 1876
   ported: true
 deprecated.submonoid:
   mathlib3_hash: 509de852e1de55e1efa8eacfa11df0823f26f226
-  mathlib4_pr: mathlib4#1666
+  mathlib4_file: Mathlib/Deprecated/Submonoid.lean
+  mathlib4_pr: 1666
   ported: true
 deprecated.subring:
   ported: false
@@ -4883,11 +5470,13 @@ dynamics.ergodic.measure_preserving:
   ported: false
 dynamics.fixed_points.basic:
   mathlib3_hash: 792a2a264169d64986541c6f8f7e3bbb6acb6295
-  mathlib4_pr: mathlib4#1131
+  mathlib4_file: Mathlib/Dynamics/FixedPoints/Basic.lean
+  mathlib4_pr: 1131
   ported: true
 dynamics.fixed_points.topology:
   mathlib3_hash: d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
-  mathlib4_pr: mathlib4#2023
+  mathlib4_file: Mathlib/Dynamics/FixedPoints/Topology.lean
+  mathlib4_pr: 2023
   ported: true
 dynamics.flow:
   ported: false
@@ -4897,7 +5486,8 @@ dynamics.omega_limit:
   ported: false
 dynamics.periodic_pts:
   mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-  mathlib4_pr: mathlib4#1887
+  mathlib4_file: Mathlib/Dynamics/PeriodicPts.lean
+  mathlib4_pr: 1887
   ported: true
 field_theory.abel_ruffini:
   ported: false
@@ -5047,7 +5637,8 @@ group_theory.abelianization:
   ported: false
 group_theory.archimedean:
   mathlib3_hash: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
-  mathlib4_pr: mathlib4#1856
+  mathlib4_file: Mathlib/GroupTheory/Archimedean.lean
+  mathlib4_pr: 1856
   ported: true
 group_theory.commensurable:
   ported: false
@@ -5059,11 +5650,13 @@ group_theory.complement:
   ported: false
 group_theory.congruence:
   mathlib3_hash: 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
-  mathlib4_pr: mathlib4#1316
+  mathlib4_file: Mathlib/GroupTheory/Congruence.lean
+  mathlib4_pr: 1316
   ported: true
 group_theory.coset:
   mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-  mathlib4_pr: mathlib4#1874
+  mathlib4_file: Mathlib/GroupTheory/Coset.lean
+  mathlib4_pr: 1874
   ported: true
 group_theory.divisible:
   ported: false
@@ -5071,7 +5664,8 @@ group_theory.double_coset:
   ported: false
 group_theory.eckmann_hilton:
   mathlib3_hash: 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
-  mathlib4_pr: mathlib4#626
+  mathlib4_file: Mathlib/GroupTheory/EckmannHilton.lean
+  mathlib4_pr: 626
   ported: true
 group_theory.exponent:
   ported: false
@@ -5085,21 +5679,25 @@ group_theory.free_abelian_group_finsupp:
   ported: false
 group_theory.free_group:
   mathlib3_hash: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
-  mathlib4_pr: mathlib4#1867
+  mathlib4_file: Mathlib/GroupTheory/FreeGroup.lean
+  mathlib4_pr: 1867
   ported: true
 group_theory.free_product:
   ported: false
 group_theory.group_action.basic:
   mathlib3_hash: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
-  mathlib4_pr: mathlib4#1845
+  mathlib4_file: Mathlib/GroupTheory/GroupAction/Basic.lean
+  mathlib4_pr: 1845
   ported: true
 group_theory.group_action.big_operators:
   mathlib3_hash: 008205aa645b3f194c1da47025c5f110c8406eab
-  mathlib4_pr: mathlib4#1655
+  mathlib4_file: Mathlib/GroupTheory/GroupAction/BigOperators.lean
+  mathlib4_pr: 1655
   ported: true
 group_theory.group_action.conj_act:
   mathlib3_hash: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
-  mathlib4_pr: mathlib4#1871
+  mathlib4_file: Mathlib/GroupTheory/GroupAction/ConjAct.lean
+  mathlib4_pr: 1871
   ported: true
 group_theory.group_action.default:
   comment:
@@ -5108,71 +5706,87 @@ group_theory.group_action.default:
   ported: false
 group_theory.group_action.defs:
   mathlib3_hash: dad7ecf9a1feae63e6e49f07619b7087403fb8d4
-  mathlib4_pr: mathlib4#854
+  mathlib4_file: Mathlib/GroupTheory/GroupAction/Defs.lean
+  mathlib4_pr: 854
   ported: true
 group_theory.group_action.embedding:
   mathlib3_hash: a437a2499163d85d670479f69f625f461cc5fef9
-  mathlib4_pr: mathlib4#1277
+  mathlib4_file: Mathlib/GroupTheory/GroupAction/Embedding.lean
+  mathlib4_pr: 1277
   ported: true
 group_theory.group_action.fixing_subgroup:
   mathlib3_hash: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
-  mathlib4_pr: mathlib4#1868
+  mathlib4_file: Mathlib/GroupTheory/GroupAction/FixingSubgroup.lean
+  mathlib4_pr: 1868
   ported: true
 group_theory.group_action.group:
   mathlib3_hash: ba2245edf0c8bb155f1569fd9b9492a9b384cde6
-  mathlib4_pr: mathlib4#1146
+  mathlib4_file: Mathlib/GroupTheory/GroupAction/Group.lean
+  mathlib4_pr: 1146
   ported: true
 group_theory.group_action.opposite:
   mathlib3_hash: fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
-  mathlib4_pr: mathlib4#1001
+  mathlib4_file: Mathlib/GroupTheory/GroupAction/Opposite.lean
+  mathlib4_pr: 1001
   ported: true
 group_theory.group_action.option:
   mathlib3_hash: f1a2caaf51ef593799107fe9a8d5e411599f3996
-  mathlib4_pr: mathlib4#884
+  mathlib4_file: Mathlib/GroupTheory/GroupAction/Option.lean
+  mathlib4_pr: 884
   ported: true
 group_theory.group_action.pi:
   mathlib3_hash: bbeb185db4ccee8ed07dc48449414ebfa39cb821
-  mathlib4_pr: mathlib4#1115
+  mathlib4_file: Mathlib/GroupTheory/GroupAction/Pi.lean
+  mathlib4_pr: 1115
   ported: true
 group_theory.group_action.prod:
   mathlib3_hash: aba57d4d3dae35460225919dcd82fe91355162f9
-  mathlib4_pr: mathlib4#1056
+  mathlib4_file: Mathlib/GroupTheory/GroupAction/Prod.lean
+  mathlib4_pr: 1056
   ported: true
 group_theory.group_action.quotient:
   ported: false
 group_theory.group_action.sigma:
   mathlib3_hash: f1a2caaf51ef593799107fe9a8d5e411599f3996
-  mathlib4_pr: mathlib4#885
+  mathlib4_file: Mathlib/GroupTheory/GroupAction/Sigma.lean
+  mathlib4_pr: 885
   ported: true
 group_theory.group_action.sub_mul_action:
   mathlib3_hash: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
-  mathlib4_pr: mathlib4#1872
+  mathlib4_file: Mathlib/GroupTheory/GroupAction/SubMulAction.lean
+  mathlib4_pr: 1872
   ported: true
 group_theory.group_action.sub_mul_action.pointwise:
   mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-  mathlib4_pr: mathlib4#1893
+  mathlib4_file: Mathlib/GroupTheory/GroupAction/SubMulAction/Pointwise.lean
+  mathlib4_pr: 1893
   ported: true
 group_theory.group_action.sum:
   mathlib3_hash: f1a2caaf51ef593799107fe9a8d5e411599f3996
-  mathlib4_pr: mathlib4#882
+  mathlib4_file: Mathlib/GroupTheory/GroupAction/Sum.lean
+  mathlib4_pr: 882
   ported: true
 group_theory.group_action.support:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1560
+  mathlib4_file: Mathlib/GroupTheory/GroupAction/Support.lean
+  mathlib4_pr: 1560
   ported: true
 group_theory.group_action.units:
   mathlib3_hash: f1a2caaf51ef593799107fe9a8d5e411599f3996
-  mathlib4_pr: mathlib4#878
+  mathlib4_file: Mathlib/GroupTheory/GroupAction/Units.lean
+  mathlib4_pr: 878
   ported: true
 group_theory.index:
   ported: false
 group_theory.is_free_group:
   mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-  mathlib4_pr: mathlib4#1889
+  mathlib4_file: Mathlib/GroupTheory/IsFreeGroup.lean
+  mathlib4_pr: 1889
   ported: true
 group_theory.monoid_localization:
   mathlib3_hash: 1f0096e6caa61e9c849ec2adbd227e960e9dff58
-  mathlib4_pr: mathlib4#1777
+  mathlib4_file: Mathlib/GroupTheory/MonoidLocalization.lean
+  mathlib4_pr: 1777
   ported: true
 group_theory.nielsen_schreier:
   ported: false
@@ -5186,7 +5800,8 @@ group_theory.p_group:
   ported: false
 group_theory.perm.basic:
   mathlib3_hash: b86832321b586c6ac23ef8cdef6a7a27e42b13bd
-  mathlib4_pr: mathlib4#1105
+  mathlib4_file: Mathlib/GroupTheory/Perm/Basic.lean
+  mathlib4_pr: 1105
   ported: true
 group_theory.perm.cycle.basic:
   ported: false
@@ -5198,7 +5813,8 @@ group_theory.perm.fin:
   ported: false
 group_theory.perm.list:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1631
+  mathlib4_file: Mathlib/GroupTheory/Perm/List.lean
+  mathlib4_pr: 1631
   ported: true
 group_theory.perm.option:
   ported: false
@@ -5208,19 +5824,23 @@ group_theory.perm.subgroup:
   ported: false
 group_theory.perm.support:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1614
+  mathlib4_file: Mathlib/GroupTheory/Perm/Support.lean
+  mathlib4_pr: 1614
   ported: true
 group_theory.perm.via_embedding:
   mathlib3_hash: 9116dd6709f303dcf781632e15fdef382b0fc579
-  mathlib4_pr: mathlib4#1163
+  mathlib4_file: Mathlib/GroupTheory/Perm/ViaEmbedding.lean
+  mathlib4_pr: 1163
   ported: true
 group_theory.presented_group:
   mathlib3_hash: d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
-  mathlib4_pr: mathlib4#2010
+  mathlib4_file: Mathlib/GroupTheory/PresentedGroup.lean
+  mathlib4_pr: 2010
   ported: true
 group_theory.quotient_group:
   mathlib3_hash: 59694bd07f0a39c5beccba34bd9f413a160782bf
-  mathlib4_pr: mathlib4#1996
+  mathlib4_file: Mathlib/GroupTheory/QuotientGroup.lean
+  mathlib4_pr: 1996
   ported: true
 group_theory.schreier:
   ported: false
@@ -5228,7 +5848,8 @@ group_theory.schur_zassenhaus:
   ported: false
 group_theory.semidirect_product:
   mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-  mathlib4_pr: mathlib4#1878
+  mathlib4_file: Mathlib/GroupTheory/SemidirectProduct.lean
+  mathlib4_pr: 1878
   ported: true
 group_theory.solvable:
   ported: false
@@ -5242,47 +5863,58 @@ group_theory.specific_groups.quaternion:
   ported: false
 group_theory.subgroup.actions:
   mathlib3_hash: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
-  mathlib4_pr: mathlib4#1850
+  mathlib4_file: Mathlib/GroupTheory/Subgroup/Actions.lean
+  mathlib4_pr: 1850
   ported: true
 group_theory.subgroup.basic:
   mathlib3_hash: 1f0096e6caa61e9c849ec2adbd227e960e9dff58
-  mathlib4_pr: mathlib4#1797
+  mathlib4_file: Mathlib/GroupTheory/Subgroup/Basic.lean
+  mathlib4_pr: 1797
   ported: true
 group_theory.subgroup.finite:
   mathlib3_hash: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
-  mathlib4_pr: mathlib4#1864
+  mathlib4_file: Mathlib/GroupTheory/Subgroup/Finite.lean
+  mathlib4_pr: 1864
   ported: true
 group_theory.subgroup.mul_opposite:
   mathlib3_hash: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
-  mathlib4_pr: mathlib4#1857
+  mathlib4_file: Mathlib/GroupTheory/Subgroup/MulOpposite.lean
+  mathlib4_pr: 1857
   ported: true
 group_theory.subgroup.pointwise:
   mathlib3_hash: 59694bd07f0a39c5beccba34bd9f413a160782bf
-  mathlib4_pr: mathlib4#1981
+  mathlib4_file: Mathlib/GroupTheory/Subgroup/Pointwise.lean
+  mathlib4_pr: 1981
   ported: true
 group_theory.subgroup.saturated:
   mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-  mathlib4_pr: mathlib4#1884
+  mathlib4_file: Mathlib/GroupTheory/Subgroup/Saturated.lean
+  mathlib4_pr: 1884
   ported: true
 group_theory.subgroup.simple:
   mathlib3_hash: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
-  mathlib4_pr: mathlib4#1858
+  mathlib4_file: Mathlib/GroupTheory/Subgroup/Simple.lean
+  mathlib4_pr: 1858
   ported: true
 group_theory.subgroup.zpowers:
   mathlib3_hash: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
-  mathlib4_pr: mathlib4#1852
+  mathlib4_file: Mathlib/GroupTheory/Subgroup/Zpowers.lean
+  mathlib4_pr: 1852
   ported: true
 group_theory.submonoid.basic:
   mathlib3_hash: 207cfac9fcd06138865b5d04f7091e46d9320432
-  mathlib4_pr: mathlib4#1224
+  mathlib4_file: Mathlib/GroupTheory/Submonoid/Basic.lean
+  mathlib4_pr: 1224
   ported: true
 group_theory.submonoid.center:
   mathlib3_hash: 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
-  mathlib4_pr: mathlib4#1315
+  mathlib4_file: Mathlib/GroupTheory/Submonoid/Center.lean
+  mathlib4_pr: 1315
   ported: true
 group_theory.submonoid.centralizer:
   mathlib3_hash: 44b58b42794e5abe2bf86397c38e26b587e07e59
-  mathlib4_pr: mathlib4#1324
+  mathlib4_file: Mathlib/GroupTheory/Submonoid/Centralizer.lean
+  mathlib4_pr: 1324
   ported: true
 group_theory.submonoid.default:
   comment:
@@ -5291,39 +5923,48 @@ group_theory.submonoid.default:
   ported: false
 group_theory.submonoid.inverses:
   mathlib3_hash: 59694bd07f0a39c5beccba34bd9f413a160782bf
-  mathlib4_pr: mathlib4#1987
+  mathlib4_file: Mathlib/GroupTheory/Submonoid/Inverses.lean
+  mathlib4_pr: 1987
   ported: true
 group_theory.submonoid.membership:
   mathlib3_hash: 509de852e1de55e1efa8eacfa11df0823f26f226
-  mathlib4_pr: mathlib4#1699
+  mathlib4_file: Mathlib/GroupTheory/Submonoid/Membership.lean
+  mathlib4_pr: 1699
   ported: true
 group_theory.submonoid.operations:
   mathlib3_hash: ba2245edf0c8bb155f1569fd9b9492a9b384cde6
-  mathlib4_pr: mathlib4#1281
+  mathlib4_file: Mathlib/GroupTheory/Submonoid/Operations.lean
+  mathlib4_pr: 1281
   ported: true
 group_theory.submonoid.pointwise:
   mathlib3_hash: bcfa726826abd57587355b4b5b7e78ad6527b7e4
-  mathlib4_pr: mathlib4#1977
+  mathlib4_file: Mathlib/GroupTheory/Submonoid/Pointwise.lean
+  mathlib4_pr: 1977
   ported: true
 group_theory.subsemigroup.basic:
   mathlib3_hash: 207cfac9fcd06138865b5d04f7091e46d9320432
-  mathlib4_pr: mathlib4#1180
+  mathlib4_file: Mathlib/GroupTheory/Subsemigroup/Basic.lean
+  mathlib4_pr: 1180
   ported: true
 group_theory.subsemigroup.center:
   mathlib3_hash: a437a2499163d85d670479f69f625f461cc5fef9
-  mathlib4_pr: mathlib4#1278
+  mathlib4_file: Mathlib/GroupTheory/Subsemigroup/Center.lean
+  mathlib4_pr: 1278
   ported: true
 group_theory.subsemigroup.centralizer:
   mathlib3_hash: ffc3730d545623aedf5d5bd46a3153cbf41f6c2c
-  mathlib4_pr: mathlib4#1286
+  mathlib4_file: Mathlib/GroupTheory/Subsemigroup/Centralizer.lean
+  mathlib4_pr: 1286
   ported: true
 group_theory.subsemigroup.membership:
   mathlib3_hash: 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
-  mathlib4_pr: mathlib4#1318
+  mathlib4_file: Mathlib/GroupTheory/Subsemigroup/Membership.lean
+  mathlib4_pr: 1318
   ported: true
 group_theory.subsemigroup.operations:
   mathlib3_hash: 207cfac9fcd06138865b5d04f7091e46d9320432
-  mathlib4_pr: mathlib4#1235
+  mathlib4_file: Mathlib/GroupTheory/Subsemigroup/Operations.lean
+  mathlib4_pr: 1235
   ported: true
 group_theory.sylow:
   ported: false
@@ -5467,7 +6108,8 @@ linear_algebra.free_module.strong_rank_condition:
   ported: false
 linear_algebra.general_linear_group:
   mathlib3_hash: 2705404e701abc6b3127da906f40bae062a169c9
-  mathlib4_pr: mathlib4#2035
+  mathlib4_file: Mathlib/LinearAlgebra/GeneralLinearGroup.lean
+  mathlib4_pr: 2035
   ported: true
 linear_algebra.invariant_basis_number:
   ported: false
@@ -5625,27 +6267,33 @@ linear_algebra.vandermonde:
   ported: false
 logic.basic:
   mathlib3_hash: 1c521b4fb909320eca16b2bb6f8b5b0490b1cb5e
-  mathlib4_pr: _
+  mathlib4_file: Mathlib/Logic/Basic.lean
+  mathlib4_pr: null
   ported: true
 logic.denumerable:
   mathlib3_hash: 509de852e1de55e1efa8eacfa11df0823f26f226
-  mathlib4_pr: mathlib4#1682
+  mathlib4_file: Mathlib/Logic/Denumerable.lean
+  mathlib4_pr: 1682
   ported: true
 logic.embedding.basic:
   mathlib3_hash: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-  mathlib4_pr: mathlib4#700
+  mathlib4_file: Mathlib/Logic/Embedding/Basic.lean
+  mathlib4_pr: 700
   ported: true
 logic.embedding.set:
   mathlib3_hash: fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
-  mathlib4_pr: mathlib4#986
+  mathlib4_file: Mathlib/Logic/Embedding/Set.lean
+  mathlib4_pr: 986
   ported: true
 logic.encodable.basic:
   mathlib3_hash: 7c523cb78f4153682c2929e3006c863bfef463d0
-  mathlib4_pr: mathlib4#1517
+  mathlib4_file: Mathlib/Logic/Encodable/Basic.lean
+  mathlib4_pr: 1517
   ported: true
 logic.encodable.lattice:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1571
+  mathlib4_file: Mathlib/Logic/Encodable/Lattice.lean
+  mathlib4_pr: 1571
   ported: true
 logic.equiv.array:
   comment:
@@ -5656,19 +6304,23 @@ logic.equiv.array:
   ported: false
 logic.equiv.basic:
   mathlib3_hash: d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
-  mathlib4_pr: mathlib4#631
+  mathlib4_file: Mathlib/Logic/Equiv/Basic.lean
+  mathlib4_pr: 631
   ported: true
 logic.equiv.defs:
   mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
-  mathlib4_pr: mathlib4#550
+  mathlib4_file: Mathlib/Logic/Equiv/Defs.lean
+  mathlib4_pr: 550
   ported: true
 logic.equiv.embedding:
   mathlib3_hash: ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
-  mathlib4_pr: mathlib4#1021
+  mathlib4_file: Mathlib/Logic/Equiv/Embedding.lean
+  mathlib4_pr: 1021
   ported: true
 logic.equiv.fin:
   mathlib3_hash: 2445c98ae4b87eabebdde552593519b9b6dc350c
-  mathlib4_pr: mathlib4#1745
+  mathlib4_file: Mathlib/Logic/Equiv/Fin.lean
+  mathlib4_pr: 1745
   ported: true
 logic.equiv.fintype:
   ported: false
@@ -5676,79 +6328,97 @@ logic.equiv.functor:
   ported: false
 logic.equiv.list:
   mathlib3_hash: 1126441d6bccf98c81214a0780c73d499f6721fe
-  mathlib4_pr: mathlib4#1709
+  mathlib4_file: Mathlib/Logic/Equiv/List.lean
+  mathlib4_pr: 1709
   ported: true
 logic.equiv.local_equiv:
   mathlib3_hash: aba57d4d3dae35460225919dcd82fe91355162f9
-  mathlib4_pr: mathlib4#331
+  mathlib4_file: Mathlib/Logic/Equiv/LocalEquiv.lean
+  mathlib4_pr: 331
   ported: true
 logic.equiv.nat:
   mathlib3_hash: 207cfac9fcd06138865b5d04f7091e46d9320432
-  mathlib4_pr: mathlib4#1227
+  mathlib4_file: Mathlib/Logic/Equiv/Nat.lean
+  mathlib4_pr: 1227
   ported: true
 logic.equiv.option:
   mathlib3_hash: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-  mathlib4_pr: mathlib4#674
+  mathlib4_file: Mathlib/Logic/Equiv/Option.lean
+  mathlib4_pr: 674
   ported: true
 logic.equiv.set:
   mathlib3_hash: aba57d4d3dae35460225919dcd82fe91355162f9
-  mathlib4_pr: mathlib4#1044
+  mathlib4_file: Mathlib/Logic/Equiv/Set.lean
+  mathlib4_pr: 1044
   ported: true
 logic.equiv.transfer_instance:
   ported: false
 logic.function.basic:
   mathlib3_hash: d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
-  mathlib4_pr: mathlib4#13
+  mathlib4_file: Mathlib/Logic/Function/Basic.lean
+  mathlib4_pr: 13
   ported: true
 logic.function.conjugate:
   mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
-  mathlib4_pr: mathlib4#533
+  mathlib4_file: Mathlib/Logic/Function/Conjugate.lean
+  mathlib4_pr: 533
   ported: true
 logic.function.iterate:
   mathlib3_hash: 792a2a264169d64986541c6f8f7e3bbb6acb6295
-  mathlib4_pr: mathlib4#585
+  mathlib4_file: Mathlib/Logic/Function/Iterate.lean
+  mathlib4_pr: 585
   ported: true
 logic.hydra:
   ported: false
 logic.is_empty:
   mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
-  mathlib4_pr: mathlib4#486
+  mathlib4_file: Mathlib/Logic/IsEmpty.lean
+  mathlib4_pr: 486
   ported: true
 logic.lemmas:
   mathlib3_hash: 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
-  mathlib4_pr: mathlib4#537
+  mathlib4_file: Mathlib/Logic/Lemmas.lean
+  mathlib4_pr: 537
   ported: true
 logic.nonempty:
   mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
-  mathlib4_pr: mathlib4#160
+  mathlib4_file: Mathlib/Logic/Nonempty.lean
+  mathlib4_pr: 160
   ported: true
 logic.nontrivial:
   mathlib3_hash: f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
-  mathlib4_pr: mathlib4#520
+  mathlib4_file: Mathlib/Logic/Nontrivial.lean
+  mathlib4_pr: 520
   ported: true
 logic.pairwise:
   mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
-  mathlib4_pr: mathlib4#622
+  mathlib4_file: Mathlib/Logic/Pairwise.lean
+  mathlib4_pr: 622
   ported: true
 logic.relation:
   mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
-  mathlib4_pr: mathlib4#565
+  mathlib4_file: Mathlib/Logic/Relation.lean
+  mathlib4_pr: 565
   ported: true
 logic.relator:
   mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
-  mathlib4_pr: mathlib4#385
+  mathlib4_file: Mathlib/Logic/Relator.lean
+  mathlib4_pr: 385
   ported: true
 logic.small.basic:
   mathlib3_hash: d012cd09a9b256d870751284dd6a29882b0be105
-  mathlib4_pr: mathlib4#1079
+  mathlib4_file: Mathlib/Logic/Small/Basic.lean
+  mathlib4_pr: 1079
   ported: true
 logic.small.list:
   mathlib3_hash: 509de852e1de55e1efa8eacfa11df0823f26f226
-  mathlib4_pr: mathlib4#1701
+  mathlib4_file: Mathlib/Logic/Small/List.lean
+  mathlib4_pr: 1701
   ported: true
 logic.unique:
   mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
-  mathlib4_pr: mathlib4#512
+  mathlib4_file: Mathlib/Logic/Unique.lean
+  mathlib4_pr: 512
   ported: true
 measure_theory.card_measurable_space:
   ported: false
@@ -6042,7 +6712,8 @@ number_theory.diophantine_approximation:
   ported: false
 number_theory.divisors:
   mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-  mathlib4_pr: mathlib4#1912
+  mathlib4_file: Mathlib/NumberTheory/Divisors.lean
+  mathlib4_pr: 1912
   ported: true
 number_theory.fermat4:
   ported: false
@@ -6050,7 +6721,8 @@ number_theory.fermat_psp:
   ported: false
 number_theory.frobenius_number:
   mathlib3_hash: 1126441d6bccf98c81214a0780c73d499f6721fe
-  mathlib4_pr: mathlib4#1719
+  mathlib4_file: Mathlib/NumberTheory/FrobeniusNumber.lean
+  mathlib4_pr: 1719
   ported: true
 number_theory.function_field:
   ported: false
@@ -6156,43 +6828,53 @@ number_theory.zsqrtd.to_real:
   ported: false
 order.antichain:
   mathlib3_hash: 207cfac9fcd06138865b5d04f7091e46d9320432
-  mathlib4_pr: mathlib4#1206
+  mathlib4_file: Mathlib/Order/Antichain.lean
+  mathlib4_pr: 1206
   ported: true
 order.antisymmetrization:
   mathlib3_hash: f1a2caaf51ef593799107fe9a8d5e411599f3996
-  mathlib4_pr: mathlib4#876
+  mathlib4_file: Mathlib/Order/Antisymmetrization.lean
+  mathlib4_pr: 876
   ported: true
 order.atoms:
   mathlib3_hash: 422e70f7ce183d2900c586a8cda8381e788a0c62
-  mathlib4_pr: mathlib4#1257
+  mathlib4_file: Mathlib/Order/Atoms.lean
+  mathlib4_pr: 1257
   ported: true
 order.atoms.finite:
   mathlib3_hash: d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
-  mathlib4_pr: mathlib4#1756
+  mathlib4_file: Mathlib/Order/Atoms/Finite.lean
+  mathlib4_pr: 1756
   ported: true
 order.basic:
   mathlib3_hash: d4f69d96f3532729da8ebb763f4bc26fcf640f06
-  mathlib4_pr: mathlib4#348
+  mathlib4_file: Mathlib/Order/Basic.lean
+  mathlib4_pr: 348
   ported: true
 order.boolean_algebra:
   mathlib3_hash: bc7d81beddb3d6c66f71449c5bc76c38cb77cf9e
-  mathlib4_pr: mathlib4#794
+  mathlib4_file: Mathlib/Order/BooleanAlgebra.lean
+  mathlib4_pr: 794
   ported: true
 order.bounded:
   mathlib3_hash: aba57d4d3dae35460225919dcd82fe91355162f9
-  mathlib4_pr: mathlib4#1042
+  mathlib4_file: Mathlib/Order/Bounded.lean
+  mathlib4_pr: 1042
   ported: true
 order.bounded_order:
   mathlib3_hash: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-  mathlib4_pr: mathlib4#697
+  mathlib4_file: Mathlib/Order/BoundedOrder.lean
+  mathlib4_pr: 697
   ported: true
 order.bounds.basic:
   mathlib3_hash: aba57d4d3dae35460225919dcd82fe91355162f9
-  mathlib4_pr: mathlib4#1040
+  mathlib4_file: Mathlib/Order/Bounds/Basic.lean
+  mathlib4_pr: 1040
   ported: true
 order.bounds.order_iso:
   mathlib3_hash: a59dad53320b73ef180174aae867addd707ef00e
-  mathlib4_pr: mathlib4#1063
+  mathlib4_file: Mathlib/Order/Bounds/OrderIso.lean
+  mathlib4_pr: 1063
   ported: true
 order.category.BoolAlg:
   ported: false
@@ -6230,67 +6912,82 @@ order.category.omega_complete_partial_order:
   ported: false
 order.chain:
   mathlib3_hash: 207cfac9fcd06138865b5d04f7091e46d9320432
-  mathlib4_pr: mathlib4#1205
+  mathlib4_file: Mathlib/Order/Chain.lean
+  mathlib4_pr: 1205
   ported: true
 order.circular:
   comment:
     message: waiting on tauto; WIP @thorimur
   mathlib3_hash: a2d2e18906e2b62627646b5d5be856e6a642062f
-  mathlib4_pr: mathlib4#1489
+  mathlib4_file: Mathlib/Order/Circular.lean
+  mathlib4_pr: 1489
   ported: true
 order.closure:
   mathlib3_hash: f252872231e87a5db80d9938fc05530e70f23a94
-  mathlib4_pr: mathlib4#1263
+  mathlib4_file: Mathlib/Order/Closure.lean
+  mathlib4_pr: 1263
   ported: true
 order.compactly_generated:
   comment:
     message: needs TFAE tactic
   mathlib3_hash: 861a26926586cd46ff80264d121cdb6fa0e35cc1
-  mathlib4_pr: mathlib4#1976
+  mathlib4_file: Mathlib/Order/CompactlyGenerated.lean
+  mathlib4_pr: 1976
   ported: true
 order.compare:
   mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
-  mathlib4_pr: mathlib4#569
+  mathlib4_file: Mathlib/Order/Compare.lean
+  mathlib4_pr: 569
   ported: true
 order.complete_boolean_algebra:
   mathlib3_hash: c5c7e2760814660967bc27f0de95d190a22297f3
-  mathlib4_pr: mathlib4#1107
+  mathlib4_file: Mathlib/Order/CompleteBooleanAlgebra.lean
+  mathlib4_pr: 1107
   ported: true
 order.complete_lattice:
   mathlib3_hash: aba57d4d3dae35460225919dcd82fe91355162f9
-  mathlib4_pr: mathlib4#1053
+  mathlib4_file: Mathlib/Order/CompleteLattice.lean
+  mathlib4_pr: 1053
   ported: true
 order.complete_lattice_intervals:
   mathlib3_hash: 207cfac9fcd06138865b5d04f7091e46d9320432
-  mathlib4_pr: mathlib4#1242
+  mathlib4_file: Mathlib/Order/CompleteLatticeIntervals.lean
+  mathlib4_pr: 1242
   ported: true
 order.concept:
   mathlib3_hash: 1e05171a5e8cf18d98d9cf7b207540acb044acae
-  mathlib4_pr: mathlib4#1355
+  mathlib4_file: Mathlib/Order/Concept.lean
+  mathlib4_pr: 1355
   ported: true
 order.conditionally_complete_lattice.basic:
   mathlib3_hash: 207cfac9fcd06138865b5d04f7091e46d9320432
-  mathlib4_pr: _
+  mathlib4_file: Mathlib/Order/ConditionallyCompleteLattice/Basic.lean
+  mathlib4_pr: null
   ported: true
 order.conditionally_complete_lattice.finset:
   mathlib3_hash: 2445c98ae4b87eabebdde552593519b9b6dc350c
-  mathlib4_pr: mathlib4#1748
+  mathlib4_file: Mathlib/Order/ConditionallyCompleteLattice/Finset.lean
+  mathlib4_pr: 1748
   ported: true
 order.conditionally_complete_lattice.group:
   mathlib3_hash: 46a64b5b4268c594af770c44d9e502afc6a515cb
-  mathlib4_pr: mathlib4#1253
+  mathlib4_file: Mathlib/Order/ConditionallyCompleteLattice/Group.lean
+  mathlib4_pr: 1253
   ported: true
 order.copy:
   mathlib3_hash: 207cfac9fcd06138865b5d04f7091e46d9320432
-  mathlib4_pr: mathlib4#1202
+  mathlib4_file: Mathlib/Order/Copy.lean
+  mathlib4_pr: 1202
   ported: true
 order.countable_dense_linear_order:
   mathlib3_hash: 2705404e701abc6b3127da906f40bae062a169c9
-  mathlib4_pr: mathlib4#2037
+  mathlib4_file: Mathlib/Order/CountableDenseLinearOrder.lean
+  mathlib4_pr: 2037
   ported: true
 order.cover:
   mathlib3_hash: 207cfac9fcd06138865b5d04f7091e46d9320432
-  mathlib4_pr: mathlib4#1200
+  mathlib4_file: Mathlib/Order/Cover.lean
+  mathlib4_pr: 1200
   ported: true
 order.default:
   comment:
@@ -6298,49 +6995,60 @@ order.default:
   ported: false
 order.directed:
   mathlib3_hash: 18a5306c091183ac90884daa9373fa3b178e8607
-  mathlib4_pr: mathlib4#963
+  mathlib4_file: Mathlib/Order/Directed.lean
+  mathlib4_pr: 963
   ported: true
 order.disjoint:
   mathlib3_hash: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-  mathlib4_pr: mathlib4#773
+  mathlib4_file: Mathlib/Order/Disjoint.lean
+  mathlib4_pr: 773
   ported: true
 order.disjointed:
   mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-  mathlib4_pr: mathlib4#1920
+  mathlib4_file: Mathlib/Order/Disjointed.lean
+  mathlib4_pr: 1920
   ported: true
 order.extension.linear:
   mathlib3_hash: 9830a300340708eaa85d477c3fb96dd25f9468a5
-  mathlib4_pr: mathlib4#1309
+  mathlib4_file: Mathlib/Order/Extension/Linear.lean
+  mathlib4_pr: 1309
   ported: true
 order.extension.well:
   ported: false
 order.filter.archimedean:
   mathlib3_hash: 8631e2d5ea77f6c13054d9151d82b83069680cb1
-  mathlib4_pr: mathlib4#1818
+  mathlib4_file: Mathlib/Order/Filter/Archimedean.lean
+  mathlib4_pr: 1818
   ported: true
 order.filter.at_top_bot:
   mathlib3_hash: 1f0096e6caa61e9c849ec2adbd227e960e9dff58
-  mathlib4_pr: mathlib4#1795
+  mathlib4_file: Mathlib/Order/Filter/AtTopBot.lean
+  mathlib4_pr: 1795
   ported: true
 order.filter.bases:
   mathlib3_hash: 996b0ff959da753a555053a480f36e5f264d4207
-  mathlib4_pr: mathlib4#1791
+  mathlib4_file: Mathlib/Order/Filter/Bases.lean
+  mathlib4_pr: 1791
   ported: true
 order.filter.basic:
   mathlib3_hash: 996b0ff959da753a555053a480f36e5f264d4207
-  mathlib4_pr: mathlib4#1750
+  mathlib4_file: Mathlib/Order/Filter/Basic.lean
+  mathlib4_pr: 1750
   ported: true
 order.filter.cofinite:
   mathlib3_hash: 8631e2d5ea77f6c13054d9151d82b83069680cb1
-  mathlib4_pr: mathlib4#1813
+  mathlib4_file: Mathlib/Order/Filter/Cofinite.lean
+  mathlib4_pr: 1813
   ported: true
 order.filter.countable_Inter:
   mathlib3_hash: 8631e2d5ea77f6c13054d9151d82b83069680cb1
-  mathlib4_pr: mathlib4#1803
+  mathlib4_file: Mathlib/Order/Filter/CountableInter.lean
+  mathlib4_pr: 1803
   ported: true
 order.filter.curry:
   mathlib3_hash: d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
-  mathlib4_pr: mathlib4#1773
+  mathlib4_file: Mathlib/Order/Filter/Curry.lean
+  mathlib4_pr: 1773
   ported: true
 order.filter.default:
   ported: false
@@ -6348,7 +7056,8 @@ order.filter.ennreal:
   ported: false
 order.filter.extr:
   mathlib3_hash: 1f0096e6caa61e9c849ec2adbd227e960e9dff58
-  mathlib4_pr: mathlib4#1785
+  mathlib4_file: Mathlib/Order/Filter/Extr.lean
+  mathlib4_pr: 1785
   ported: true
 order.filter.filter_product:
   ported: false
@@ -6358,89 +7067,108 @@ order.filter.germ:
   ported: false
 order.filter.indicator_function:
   mathlib3_hash: 8631e2d5ea77f6c13054d9151d82b83069680cb1
-  mathlib4_pr: mathlib4#1821
+  mathlib4_file: Mathlib/Order/Filter/IndicatorFunction.lean
+  mathlib4_pr: 1821
   ported: true
 order.filter.interval:
   mathlib3_hash: 8631e2d5ea77f6c13054d9151d82b83069680cb1
-  mathlib4_pr: mathlib4#1820
+  mathlib4_file: Mathlib/Order/Filter/Interval.lean
+  mathlib4_pr: 1820
   ported: true
 order.filter.lift:
   mathlib3_hash: 8631e2d5ea77f6c13054d9151d82b83069680cb1
-  mathlib4_pr: mathlib4#1804
+  mathlib4_file: Mathlib/Order/Filter/Lift.lean
+  mathlib4_pr: 1804
   ported: true
 order.filter.modeq:
   mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-  mathlib4_pr: mathlib4#1929
+  mathlib4_file: Mathlib/Order/Filter/ModEq.lean
+  mathlib4_pr: 1929
   ported: true
 order.filter.n_ary:
   mathlib3_hash: 1f0096e6caa61e9c849ec2adbd227e960e9dff58
-  mathlib4_pr: mathlib4#1786
+  mathlib4_file: Mathlib/Order/Filter/NAry.lean
+  mathlib4_pr: 1786
   ported: true
 order.filter.partial:
   ported: false
 order.filter.pi:
   mathlib3_hash: 1f0096e6caa61e9c849ec2adbd227e960e9dff58
-  mathlib4_pr: mathlib4#1802
+  mathlib4_file: Mathlib/Order/Filter/Pi.lean
+  mathlib4_pr: 1802
   ported: true
 order.filter.pointwise:
   mathlib3_hash: e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
-  mathlib4_pr: mathlib4#1839
+  mathlib4_file: Mathlib/Order/Filter/Pointwise.lean
+  mathlib4_pr: 1839
   ported: true
 order.filter.prod:
   mathlib3_hash: d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
-  mathlib4_pr: mathlib4#1772
+  mathlib4_file: Mathlib/Order/Filter/Prod.lean
+  mathlib4_pr: 1772
   ported: true
 order.filter.small_sets:
   mathlib3_hash: 8631e2d5ea77f6c13054d9151d82b83069680cb1
-  mathlib4_pr: mathlib4#1810
+  mathlib4_file: Mathlib/Order/Filter/SmallSets.lean
+  mathlib4_pr: 1810
   ported: true
 order.filter.ultrafilter:
   mathlib3_hash: 8631e2d5ea77f6c13054d9151d82b83069680cb1
-  mathlib4_pr: mathlib4#1814
+  mathlib4_file: Mathlib/Order/Filter/Ultrafilter.lean
+  mathlib4_pr: 1814
   ported: true
 order.filter.zero_and_bounded_at_filter:
   ported: false
 order.fixed_points:
   mathlib3_hash: ba2245edf0c8bb155f1569fd9b9492a9b384cde6
-  mathlib4_pr: mathlib4#1174
+  mathlib4_file: Mathlib/Order/FixedPoints.lean
+  mathlib4_pr: 1174
   ported: true
 order.galois_connection:
   mathlib3_hash: c5c7e2760814660967bc27f0de95d190a22297f3
-  mathlib4_pr: mathlib4#1099
+  mathlib4_file: Mathlib/Order/GaloisConnection.lean
+  mathlib4_pr: 1099
   ported: true
 order.game_add:
   mathlib3_hash: 99e8971dc62f1f7ecf693d75e75fbbabd55849de
-  mathlib4_pr: mathlib4#645
+  mathlib4_file: Mathlib/Order/GameAdd.lean
+  mathlib4_pr: 645
   ported: true
 order.grade:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1594
+  mathlib4_file: Mathlib/Order/Grade.lean
+  mathlib4_pr: 1594
   ported: true
 order.height:
   ported: false
 order.heyting.basic:
   mathlib3_hash: 4e42a9d0a79d151ee359c270e498b1a00cc6fa4e
-  mathlib4_pr: mathlib4#793
+  mathlib4_file: Mathlib/Order/Heyting/Basic.lean
+  mathlib4_pr: 793
   ported: true
 order.heyting.boundary:
   mathlib3_hash: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-  mathlib4_pr: mathlib4#844
+  mathlib4_file: Mathlib/Order/Heyting/Boundary.lean
+  mathlib4_pr: 844
   ported: true
 order.heyting.hom:
   ported: false
 order.heyting.regular:
   mathlib3_hash: 09597669f02422ed388036273d8848119699c22f
-  mathlib4_pr: mathlib4#1269
+  mathlib4_file: Mathlib/Order/Heyting/Regular.lean
+  mathlib4_pr: 1269
   ported: true
 order.hom.basic:
   mathlib3_hash: 62a5626868683c104774de8d85b9855234ac807c
-  mathlib4_pr: mathlib4#804
+  mathlib4_file: Mathlib/Order/Hom/Basic.lean
+  mathlib4_pr: 804
   ported: true
 order.hom.bounded:
   comment:
     message: Blocked by type class issue. Impossible to satisfy the linter
   mathlib3_hash: f1a2caaf51ef593799107fe9a8d5e411599f3996
-  mathlib4_pr: mathlib4#888
+  mathlib4_file: Mathlib/Order/Hom/Bounded.lean
+  mathlib4_pr: 888
   ported: true
 order.hom.complete_lattice:
   ported: false
@@ -6450,19 +7178,23 @@ order.hom.lattice:
   ported: false
 order.hom.order:
   mathlib3_hash: ba2245edf0c8bb155f1569fd9b9492a9b384cde6
-  mathlib4_pr: mathlib4#1152
+  mathlib4_file: Mathlib/Order/Hom/Order.lean
+  mathlib4_pr: 1152
   ported: true
 order.hom.set:
   mathlib3_hash: 198161d833f2c01498c39c266b0b3dbe2c7a8c07
-  mathlib4_pr: mathlib4#1059
+  mathlib4_file: Mathlib/Order/Hom/Set.lean
+  mathlib4_pr: 1059
   ported: true
 order.ideal:
   mathlib3_hash: 59694bd07f0a39c5beccba34bd9f413a160782bf
-  mathlib4_pr: mathlib4#1985
+  mathlib4_file: Mathlib/Order/Ideal.lean
+  mathlib4_pr: 1985
   ported: true
 order.initial_seg:
   mathlib3_hash: ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
-  mathlib4_pr: mathlib4#1012
+  mathlib4_file: Mathlib/Order/InitialSeg.lean
+  mathlib4_pr: 1012
   ported: true
 order.interval:
   mathlib3_hash: 09597669f02422ed388036273d8848119699c22f
@@ -6470,75 +7202,92 @@ order.interval:
   ported: false
 order.iterate:
   mathlib3_hash: 2258b40dacd2942571c8ce136215350c702dc78f
-  mathlib4_pr: mathlib4#648
+  mathlib4_file: Mathlib/Order/Iterate.lean
+  mathlib4_pr: 648
   ported: true
 order.jordan_holder:
   ported: false
 order.lattice:
   mathlib3_hash: d6aad9528ddcac270ed35c6f7b5f1d8af25341d6
-  mathlib4_pr: mathlib4#642
+  mathlib4_file: Mathlib/Order/Lattice.lean
+  mathlib4_pr: 642
   ported: true
 order.lattice_intervals:
   mathlib3_hash: d012cd09a9b256d870751284dd6a29882b0be105
-  mathlib4_pr: mathlib4#1070
+  mathlib4_file: Mathlib/Order/LatticeIntervals.lean
+  mathlib4_pr: 1070
   ported: true
 order.liminf_limsup:
   ported: false
 order.locally_finite:
   mathlib3_hash: 2445c98ae4b87eabebdde552593519b9b6dc350c
-  mathlib4_pr: mathlib4#1754
+  mathlib4_file: Mathlib/Order/LocallyFinite.lean
+  mathlib4_pr: 1754
   ported: true
 order.max:
   mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
-  mathlib4_pr: mathlib4#567
+  mathlib4_file: Mathlib/Order/Max.lean
+  mathlib4_pr: 567
   ported: true
 order.min_max:
   mathlib3_hash: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-  mathlib4_pr: mathlib4#728
+  mathlib4_file: Mathlib/Order/MinMax.lean
+  mathlib4_pr: 728
   ported: true
 order.minimal:
   mathlib3_hash: 59694bd07f0a39c5beccba34bd9f413a160782bf
-  mathlib4_pr: mathlib4#1914
+  mathlib4_file: Mathlib/Order/Minimal.lean
+  mathlib4_pr: 1914
   ported: true
 order.modular_lattice:
   mathlib3_hash: 207cfac9fcd06138865b5d04f7091e46d9320432
-  mathlib4_pr: mathlib4#1234
+  mathlib4_file: Mathlib/Order/ModularLattice.lean
+  mathlib4_pr: 1234
   ported: true
 order.monotone.basic:
   mathlib3_hash: ac5a7cec422c3909db52e13dde2e729657d19b0e
-  mathlib4_pr: mathlib4#947
+  mathlib4_file: Mathlib/Order/Monotone/Basic.lean
+  mathlib4_pr: 947
   ported: true
 order.monotone.extension:
   mathlib3_hash: 422e70f7ce183d2900c586a8cda8381e788a0c62
-  mathlib4_pr: mathlib4#1262
+  mathlib4_file: Mathlib/Order/Monotone/Extension.lean
+  mathlib4_pr: 1262
   ported: true
 order.monotone.monovary:
   mathlib3_hash: 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
-  mathlib4_pr: mathlib4#1085
+  mathlib4_file: Mathlib/Order/Monotone/Monovary.lean
+  mathlib4_pr: 1085
   ported: true
 order.monotone.odd:
   mathlib3_hash: 9116dd6709f303dcf781632e15fdef382b0fc579
-  mathlib4_pr: mathlib4#1162
+  mathlib4_file: Mathlib/Order/Monotone/Odd.lean
+  mathlib4_pr: 1162
   ported: true
 order.monotone.union:
   mathlib3_hash: d012cd09a9b256d870751284dd6a29882b0be105
-  mathlib4_pr: mathlib4#1083
+  mathlib4_file: Mathlib/Order/Monotone/Union.lean
+  mathlib4_pr: 1083
   ported: true
 order.omega_complete_partial_order:
   mathlib3_hash: 9116dd6709f303dcf781632e15fdef382b0fc579
-  mathlib4_pr: mathlib4#1168
+  mathlib4_file: Mathlib/Order/OmegaCompletePartialOrder.lean
+  mathlib4_pr: 1168
   ported: true
 order.ord_continuous:
   mathlib3_hash: 207cfac9fcd06138865b5d04f7091e46d9320432
-  mathlib4_pr: mathlib4#1241
+  mathlib4_file: Mathlib/Order/OrdContinuous.lean
+  mathlib4_pr: 1241
   ported: true
 order.order_iso_nat:
   mathlib3_hash: 2445c98ae4b87eabebdde552593519b9b6dc350c
-  mathlib4_pr: mathlib4#1753
+  mathlib4_file: Mathlib/Order/OrderIsoNat.lean
+  mathlib4_pr: 1753
   ported: true
 order.partial_sups:
   mathlib3_hash: d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
-  mathlib4_pr: mathlib4#1757
+  mathlib4_file: Mathlib/Order/PartialSups.lean
+  mathlib4_pr: 1757
   ported: true
 order.partition.equipartition:
   ported: false
@@ -6552,85 +7301,105 @@ order.prime_ideal:
   ported: false
 order.prop_instances:
   mathlib3_hash: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-  mathlib4_pr: mathlib4#792
+  mathlib4_file: Mathlib/Order/PropInstances.lean
+  mathlib4_pr: 792
   ported: true
 order.rel_classes:
   mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
-  mathlib4_pr: mathlib4#560
+  mathlib4_file: Mathlib/Order/RelClasses.lean
+  mathlib4_pr: 560
   ported: true
 order.rel_iso.basic:
   mathlib3_hash: 76171581280d5b5d1e2d1f4f37e5420357bdc636
-  mathlib4_pr: mathlib4#772
+  mathlib4_file: Mathlib/Order/RelIso/Basic.lean
+  mathlib4_pr: 772
   ported: true
 order.rel_iso.group:
   mathlib3_hash: 62a5626868683c104774de8d85b9855234ac807c
-  mathlib4_pr: mathlib4#813
+  mathlib4_file: Mathlib/Order/RelIso/Group.lean
+  mathlib4_pr: 813
   ported: true
 order.rel_iso.set:
   mathlib3_hash: ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
-  mathlib4_pr: mathlib4#1005
+  mathlib4_file: Mathlib/Order/RelIso/Set.lean
+  mathlib4_pr: 1005
   ported: true
 order.semiconj_Sup:
   mathlib3_hash: 422e70f7ce183d2900c586a8cda8381e788a0c62
-  mathlib4_pr: mathlib4#1265
+  mathlib4_file: Mathlib/Order/SemiconjSup.lean
+  mathlib4_pr: 1265
   ported: true
 order.succ_pred.basic:
   mathlib3_hash: 207cfac9fcd06138865b5d04f7091e46d9320432
-  mathlib4_pr: mathlib4#1233
+  mathlib4_file: Mathlib/Order/SuccPred/Basic.lean
+  mathlib4_pr: 1233
   ported: true
 order.succ_pred.interval_succ:
   mathlib3_hash: 1e05171a5e8cf18d98d9cf7b207540acb044acae
-  mathlib4_pr: mathlib4#1301
+  mathlib4_file: Mathlib/Order/SuccPred/IntervalSucc.lean
+  mathlib4_pr: 1301
   ported: true
 order.succ_pred.limit:
   mathlib3_hash: 1e05171a5e8cf18d98d9cf7b207540acb044acae
-  mathlib4_pr: mathlib4#1300
+  mathlib4_file: Mathlib/Order/SuccPred/Limit.lean
+  mathlib4_pr: 1300
   ported: true
 order.succ_pred.linear_locally_finite:
   mathlib3_hash: 2705404e701abc6b3127da906f40bae062a169c9
-  mathlib4_pr: mathlib4#2033
+  mathlib4_file: Mathlib/Order/SuccPred/LinearLocallyFinite.lean
+  mathlib4_pr: 2033
   ported: true
 order.succ_pred.relation:
   mathlib3_hash: 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
-  mathlib4_pr: mathlib4#1295
+  mathlib4_file: Mathlib/Order/SuccPred/Relation.lean
+  mathlib4_pr: 1295
   ported: true
 order.sup_indep:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1627
+  mathlib4_file: Mathlib/Order/SupIndep.lean
+  mathlib4_pr: 1627
   ported: true
 order.symm_diff:
   mathlib3_hash: 6eb334bd8f3433d5b08ba156b8ec3e6af47e1904
-  mathlib4_pr: mathlib4#842
+  mathlib4_file: Mathlib/Order/SymmDiff.lean
+  mathlib4_pr: 842
   ported: true
 order.synonym:
   mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
-  mathlib4_pr: mathlib4#562
+  mathlib4_file: Mathlib/Order/Synonym.lean
+  mathlib4_pr: 562
   ported: true
 order.upper_lower.basic:
   mathlib3_hash: 59694bd07f0a39c5beccba34bd9f413a160782bf
-  mathlib4_pr: mathlib4#1978
+  mathlib4_file: Mathlib/Order/UpperLower/Basic.lean
+  mathlib4_pr: 1978
   ported: true
 order.upper_lower.hom:
   ported: false
 order.well_founded:
   mathlib3_hash: 1c521b4fb909320eca16b2bb6f8b5b0490b1cb5e
-  mathlib4_pr: mathlib4#970
+  mathlib4_file: Mathlib/Order/WellFounded.lean
+  mathlib4_pr: 970
   ported: true
 order.well_founded_set:
   mathlib3_hash: bcfa726826abd57587355b4b5b7e78ad6527b7e4
-  mathlib4_pr: mathlib4#1975
+  mathlib4_file: Mathlib/Order/WellFoundedSet.lean
+  mathlib4_pr: 1975
   ported: true
 order.with_bot:
   mathlib3_hash: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-  mathlib4_pr: mathlib4#777
+  mathlib4_file: Mathlib/Order/WithBot.lean
+  mathlib4_pr: 777
   ported: true
 order.zorn:
   mathlib3_hash: 46a64b5b4268c594af770c44d9e502afc6a515cb
-  mathlib4_pr: mathlib4#1254
+  mathlib4_file: Mathlib/Order/Zorn.lean
+  mathlib4_pr: 1254
   ported: true
 order.zorn_atoms:
   mathlib3_hash: 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
-  mathlib4_pr: mathlib4#1293
+  mathlib4_file: Mathlib/Order/ZornAtoms.lean
+  mathlib4_pr: 1293
   ported: true
 probability.borel_cantelli:
   ported: false
@@ -6732,17 +7501,20 @@ ring_theory.class_group:
   ported: false
 ring_theory.congruence:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1629
+  mathlib4_file: Mathlib/RingTheory/Congruence.lean
+  mathlib4_pr: 1629
   ported: true
 ring_theory.coprime.basic:
   mathlib3_hash: a95b16cbade0f938fc24abd05412bde1e84bab9b
-  mathlib4_pr: mathlib4#899
+  mathlib4_file: Mathlib/RingTheory/Coprime/Basic.lean
+  mathlib4_pr: 899
   ported: true
 ring_theory.coprime.ideal:
   ported: false
 ring_theory.coprime.lemmas:
   mathlib3_hash: 509de852e1de55e1efa8eacfa11df0823f26f226
-  mathlib4_pr: mathlib4#1692
+  mathlib4_file: Mathlib/RingTheory/Coprime/Lemmas.lean
+  mathlib4_pr: 1692
   ported: true
 ring_theory.dedekind_domain.S_integer:
   ported: false
@@ -6784,7 +7556,8 @@ ring_theory.finiteness:
   ported: false
 ring_theory.fintype:
   mathlib3_hash: 1126441d6bccf98c81214a0780c73d499f6721fe
-  mathlib4_pr: mathlib4#1712
+  mathlib4_file: Mathlib/RingTheory/Fintype.lean
+  mathlib4_pr: 1712
   ported: true
 ring_theory.flat:
   ported: false
@@ -6902,7 +7675,8 @@ ring_theory.non_unital_subsemiring.basic:
   ported: false
 ring_theory.non_zero_divisors:
   mathlib3_hash: 1126441d6bccf98c81214a0780c73d499f6721fe
-  mathlib4_pr: mathlib4#1717
+  mathlib4_file: Mathlib/RingTheory/NonZeroDivisors.lean
+  mathlib4_pr: 1717
   ported: true
 ring_theory.norm:
   ported: false
@@ -6914,7 +7688,8 @@ ring_theory.ore_localization.basic:
   ported: false
 ring_theory.ore_localization.ore_set:
   mathlib3_hash: 422e70f7ce183d2900c586a8cda8381e788a0c62
-  mathlib4_pr: mathlib4#1266
+  mathlib4_file: Mathlib/RingTheory/OreLocalization/OreSet.lean
+  mathlib4_pr: 1266
   ported: true
 ring_theory.perfection:
   ported: false
@@ -6964,7 +7739,8 @@ ring_theory.power_series.well_known:
   ported: false
 ring_theory.prime:
   mathlib3_hash: 008205aa645b3f194c1da47025c5f110c8406eab
-  mathlib4_pr: mathlib4#1646
+  mathlib4_file: Mathlib/RingTheory/Prime.lean
+  mathlib4_pr: 1646
   ported: true
 ring_theory.principal_ideal_domain:
   ported: false
@@ -6982,7 +7758,8 @@ ring_theory.ring_hom_properties:
   ported: false
 ring_theory.ring_invo:
   mathlib3_hash: 09597669f02422ed388036273d8848119699c22f
-  mathlib4_pr: mathlib4#1276
+  mathlib4_file: Mathlib/RingTheory/RingInvo.lean
+  mathlib4_pr: 1276
   ported: true
 ring_theory.roots_of_unity:
   ported: false
@@ -6996,11 +7773,13 @@ ring_theory.subring.pointwise:
   ported: false
 ring_theory.subsemiring.basic:
   mathlib3_hash: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
-  mathlib4_pr: mathlib4#1862
+  mathlib4_file: Mathlib/RingTheory/Subsemiring/Basic.lean
+  mathlib4_pr: 1862
   ported: true
 ring_theory.subsemiring.pointwise:
   mathlib3_hash: 59694bd07f0a39c5beccba34bd9f413a160782bf
-  mathlib4_pr: mathlib4#1983
+  mathlib4_file: Mathlib/RingTheory/Subsemiring/Pointwise.lean
+  mathlib4_pr: 1983
   ported: true
 ring_theory.tensor_product:
   ported: false
@@ -7074,7 +7853,8 @@ set_theory.cardinal.ordinal:
   ported: false
 set_theory.cardinal.schroeder_bernstein:
   mathlib3_hash: 1e05171a5e8cf18d98d9cf7b207540acb044acae
-  mathlib4_pr: mathlib4#1296
+  mathlib4_file: Mathlib/SetTheory/Cardinal/SchroederBernstein.lean
+  mathlib4_pr: 1296
   ported: true
 set_theory.game.basic:
   ported: false
@@ -7100,7 +7880,8 @@ set_theory.game.state:
   ported: false
 set_theory.lists:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: mathlib4#1575
+  mathlib4_file: Mathlib/SetTheory/Lists.lean
+  mathlib4_pr: 1575
   ported: true
 set_theory.ordinal.arithmetic:
   ported: false
@@ -7146,11 +7927,13 @@ topology.algebra.algebra:
   ported: false
 topology.algebra.const_mul_action:
   mathlib3_hash: d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
-  mathlib4_pr: mathlib4#2012
+  mathlib4_file: Mathlib/Topology/Algebra/ConstMulAction.lean
+  mathlib4_pr: 2012
   ported: true
 topology.algebra.constructions:
   mathlib3_hash: d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
-  mathlib4_pr: mathlib4#2011
+  mathlib4_file: Mathlib/Topology/Algebra/Constructions.lean
+  mathlib4_pr: 2011
   ported: true
 topology.algebra.continuous_affine_map:
   ported: false
@@ -7228,7 +8011,8 @@ topology.algebra.order.intermediate_value:
   ported: false
 topology.algebra.order.left_right:
   mathlib3_hash: bcfa726826abd57587355b4b5b7e78ad6527b7e4
-  mathlib4_pr: mathlib4#1931
+  mathlib4_file: Mathlib/Topology/Algebra/Order/LeftRight.lean
+  mathlib4_pr: 1931
   ported: true
 topology.algebra.order.left_right_lim:
   ported: false
@@ -7272,23 +8056,28 @@ topology.algebra.with_zero_topology:
   ported: false
 topology.bases:
   mathlib3_hash: bcfa726826abd57587355b4b5b7e78ad6527b7e4
-  mathlib4_pr: mathlib4#1910
+  mathlib4_file: Mathlib/Topology/Bases.lean
+  mathlib4_pr: 1910
   ported: true
 topology.basic:
   mathlib3_hash: 8631e2d5ea77f6c13054d9151d82b83069680cb1
-  mathlib4_pr: mathlib4#1826
+  mathlib4_file: Mathlib/Topology/Basic.lean
+  mathlib4_pr: 1826
   ported: true
 topology.bornology.basic:
   mathlib3_hash: 8631e2d5ea77f6c13054d9151d82b83069680cb1
-  mathlib4_pr: mathlib4#1822
+  mathlib4_file: Mathlib/Topology/Bornology/Basic.lean
+  mathlib4_pr: 1822
   ported: true
 topology.bornology.constructions:
   mathlib3_hash: e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
-  mathlib4_pr: mathlib4#1854
+  mathlib4_file: Mathlib/Topology/Bornology/Constructions.lean
+  mathlib4_pr: 1854
   ported: true
 topology.bornology.hom:
   mathlib3_hash: e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
-  mathlib4_pr: mathlib4#1855
+  mathlib4_file: Mathlib/Topology/Bornology/Hom.lean
+  mathlib4_pr: 1855
   ported: true
 topology.category.Born:
   ported: false
@@ -7330,11 +8119,13 @@ topology.compact_open:
   ported: false
 topology.connected:
   mathlib3_hash: 59694bd07f0a39c5beccba34bd9f413a160782bf
-  mathlib4_pr: mathlib4#1934
+  mathlib4_file: Mathlib/Topology/Connected.lean
+  mathlib4_pr: 1934
   ported: true
 topology.constructions:
   mathlib3_hash: bcfa726826abd57587355b4b5b7e78ad6527b7e4
-  mathlib4_pr: mathlib4#1906
+  mathlib4_file: Mathlib/Topology/Constructions.lean
+  mathlib4_pr: 1906
   ported: true
 topology.continuous_function.algebra:
   ported: false
@@ -7366,13 +8157,15 @@ topology.continuous_function.zero_at_infty:
   ported: false
 topology.continuous_on:
   mathlib3_hash: bcfa726826abd57587355b4b5b7e78ad6527b7e4
-  mathlib4_pr: mathlib4#1907
+  mathlib4_file: Mathlib/Topology/ContinuousOn.lean
+  mathlib4_pr: 1907
   ported: true
 topology.covering:
   ported: false
 topology.dense_embedding:
   mathlib3_hash: d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
-  mathlib4_pr: mathlib4#2003
+  mathlib4_file: Mathlib/Topology/DenseEmbedding.lean
+  mathlib4_pr: 2003
   ported: true
 topology.discrete_quotient:
   ported: false
@@ -7394,7 +8187,8 @@ topology.hom.open:
   ported: false
 topology.homeomorph:
   mathlib3_hash: d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
-  mathlib4_pr: mathlib4#2004
+  mathlib4_file: Mathlib/Topology/Homeomorph.lean
+  mathlib4_pr: 2004
   ported: true
 topology.homotopy.basic:
   ported: false
@@ -7410,7 +8204,8 @@ topology.homotopy.product:
   ported: false
 topology.inseparable:
   mathlib3_hash: bcfa726826abd57587355b4b5b7e78ad6527b7e4
-  mathlib4_pr: mathlib4#1908
+  mathlib4_file: Mathlib/Topology/Inseparable.lean
+  mathlib4_pr: 1908
   ported: true
 topology.instances.add_circle:
   ported: false
@@ -7450,7 +8245,8 @@ topology.local_at_target:
   ported: false
 topology.local_extr:
   mathlib3_hash: bcfa726826abd57587355b4b5b7e78ad6527b7e4
-  mathlib4_pr: mathlib4#1909
+  mathlib4_file: Mathlib/Topology/LocalExtr.lean
+  mathlib4_pr: 1909
   ported: true
 topology.local_homeomorph:
   ported: false
@@ -7460,11 +8256,13 @@ topology.locally_constant.basic:
   ported: false
 topology.locally_finite:
   mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-  mathlib4_pr: mathlib4#1877
+  mathlib4_file: Mathlib/Topology/LocallyFinite.lean
+  mathlib4_pr: 1877
   ported: true
 topology.maps:
   mathlib3_hash: bcfa726826abd57587355b4b5b7e78ad6527b7e4
-  mathlib4_pr: mathlib4#1873
+  mathlib4_file: Mathlib/Topology/Maps.lean
+  mathlib4_pr: 1873
   ported: true
 topology.metric_space.algebra:
   ported: false
@@ -7528,17 +8326,20 @@ topology.metric_space.thickened_indicator:
   ported: false
 topology.nhds_set:
   mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-  mathlib4_pr: mathlib4#1875
+  mathlib4_file: Mathlib/Topology/NhdsSet.lean
+  mathlib4_pr: 1875
   ported: true
 topology.noetherian_space:
   ported: false
 topology.omega_complete_partial_order:
   mathlib3_hash: 2705404e701abc6b3127da906f40bae062a169c9
-  mathlib4_pr: mathlib4#2034
+  mathlib4_file: Mathlib/Topology/OmegaCompletePartialOrder.lean
+  mathlib4_pr: 2034
   ported: true
 topology.order:
   mathlib3_hash: bcfa726826abd57587355b4b5b7e78ad6527b7e4
-  mathlib4_pr: mathlib4#1843
+  mathlib4_file: Mathlib/Topology/Order.lean
+  mathlib4_pr: 1843
   ported: true
 topology.order.basic:
   ported: false
@@ -7570,7 +8371,8 @@ topology.semicontinuous:
   ported: false
 topology.separation:
   mathlib3_hash: 59694bd07f0a39c5beccba34bd9f413a160782bf
-  mathlib4_pr: mathlib4#1940
+  mathlib4_file: Mathlib/Topology/Separation.lean
+  mathlib4_pr: 1940
   ported: true
 topology.sequences:
   ported: false
@@ -7632,11 +8434,13 @@ topology.stone_cech:
   ported: false
 topology.subset_properties:
   mathlib3_hash: 59694bd07f0a39c5beccba34bd9f413a160782bf
-  mathlib4_pr: mathlib4#1913
+  mathlib4_file: Mathlib/Topology/SubsetProperties.lean
+  mathlib4_pr: 1913
   ported: true
 topology.support:
   mathlib3_hash: d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
-  mathlib4_pr: mathlib4#2002
+  mathlib4_file: Mathlib/Topology/Support.lean
+  mathlib4_pr: 2002
   ported: true
 topology.tactic:
   ported: false
@@ -7648,11 +8452,13 @@ topology.uniform_space.abstract_completion:
   ported: false
 topology.uniform_space.basic:
   mathlib3_hash: 59694bd07f0a39c5beccba34bd9f413a160782bf
-  mathlib4_pr: mathlib4#1993
+  mathlib4_file: Mathlib/Topology/UniformSpace/Basic.lean
+  mathlib4_pr: 1993
   ported: true
 topology.uniform_space.cauchy:
   mathlib3_hash: d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
-  mathlib4_pr: mathlib4#2007
+  mathlib4_file: Mathlib/Topology/UniformSpace/Cauchy.lean
+  mathlib4_pr: 2007
   ported: true
 topology.uniform_space.compact:
   ported: false
@@ -7674,7 +8480,8 @@ topology.uniform_space.pi:
   ported: false
 topology.uniform_space.separation:
   mathlib3_hash: d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
-  mathlib4_pr: mathlib4#2014
+  mathlib4_file: Mathlib/Topology/UniformSpace/Separation.lean
+  mathlib4_pr: 2014
   ported: true
 topology.uniform_space.uniform_convergence:
   ported: false
