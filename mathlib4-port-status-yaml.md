@@ -6584,8 +6584,8 @@ order.succ_pred.limit:
   ported: true
 order.succ_pred.linear_locally_finite:
   mathlib3_hash: 2705404e701abc6b3127da906f40bae062a169c9
-  mathlib4_pr: 2033
-  ported: false
+  mathlib4_pr: mathlib4#2033
+  ported: true
 order.succ_pred.relation:
   mathlib3_hash: 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
   mathlib4_pr: mathlib4#1295
@@ -7529,6 +7529,8 @@ topology.nhds_set:
 topology.noetherian_space:
   ported: false
 topology.omega_complete_partial_order:
+  mathlib3_hash: 2705404e701abc6b3127da906f40bae062a169c9
+  mathlib4_pr: 2034
   ported: false
 topology.order:
   mathlib3_hash: bcfa726826abd57587355b4b5b7e78ad6527b7e4
