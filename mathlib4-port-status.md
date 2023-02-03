@@ -1180,7 +1180,7 @@ combinatorics.quiver.single_obj: Yes mathlib4#1686 509de852e1de55e1efa8eacfa11df
 combinatorics.quiver.subquiver: Yes mathlib4#828 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 combinatorics.quiver.symmetric: Yes mathlib4#971 706d88f2b8fdfeb0b22796433d7a6c1a010af9f2
 combinatorics.set_family.compression.down: Yes mathlib4#1604 9003f28797c0664a49e4179487267c494477d853
-combinatorics.set_family.compression.uv: No mathlib4#1600 9003f28797c0664a49e4179487267c494477d853
+combinatorics.set_family.compression.uv: Yes mathlib4#1600 9003f28797c0664a49e4179487267c494477d853
 combinatorics.set_family.harris_kleitman: 'No'
 combinatorics.set_family.intersecting: Yes mathlib4#2005 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 combinatorics.set_family.kleitman: 'No'
@@ -1307,7 +1307,7 @@ data.finite.card: 'No'
 data.finite.default: No do not port default files
 data.finite.defs: Yes mathlib4#698 a148d797a1094ab554ad4183a4ad6f130358ef64
 data.finite.set: Yes mathlib4#1685 509de852e1de55e1efa8eacfa11df0823f26f226
-data.finmap: No mathlib4#1591 9003f28797c0664a49e4179487267c494477d853
+data.finmap: Yes mathlib4#1591 9003f28797c0664a49e4179487267c494477d853
 data.finset.basic: Yes mathlib4#429 9003f28797c0664a49e4179487267c494477d853 mathlib4#1555
   ; ad hoc port exists
 data.finset.card: Yes mathlib4#1589 9003f28797c0664a49e4179487267c494477d853

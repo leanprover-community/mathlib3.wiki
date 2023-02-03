@@ -2847,8 +2847,8 @@ combinatorics.set_family.compression.down:
   ported: true
 combinatorics.set_family.compression.uv:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: 1600
-  ported: false
+  mathlib4_pr: mathlib4#1600
+  ported: true
 combinatorics.set_family.harris_kleitman:
   ported: false
 combinatorics.set_family.intersecting:
@@ -3224,8 +3224,8 @@ data.finite.set:
   ported: true
 data.finmap:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
-  mathlib4_pr: 1591
-  ported: false
+  mathlib4_pr: mathlib4#1591
+  ported: true
 data.finset.basic:
   comment:
     message: mathlib4#1555 ; ad hoc port exists
