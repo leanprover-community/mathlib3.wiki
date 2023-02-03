@@ -2472,7 +2472,7 @@ order.semiconj_Sup: Yes mathlib4#1265 422e70f7ce183d2900c586a8cda8381e788a0c62
 order.succ_pred.basic: Yes mathlib4#1233 207cfac9fcd06138865b5d04f7091e46d9320432
 order.succ_pred.interval_succ: Yes mathlib4#1301 1e05171a5e8cf18d98d9cf7b207540acb044acae
 order.succ_pred.limit: Yes mathlib4#1300 1e05171a5e8cf18d98d9cf7b207540acb044acae
-order.succ_pred.linear_locally_finite: 'No'
+order.succ_pred.linear_locally_finite: No mathlib4#2033 2705404e701abc6b3127da906f40bae062a169c9
 order.succ_pred.relation: Yes mathlib4#1295 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
 order.sup_indep: Yes mathlib4#1627 9003f28797c0664a49e4179487267c494477d853
 order.symm_diff: Yes mathlib4#842 6eb334bd8f3433d5b08ba156b8ec3e6af47e1904
@@ -2759,6 +2759,7 @@ topology.algebra.order.extr_closure: 'No'
 topology.algebra.order.field: 'No'
 topology.algebra.order.filter: 'No'
 topology.algebra.order.floor: 'No'
+topology.algebra.order.group: 'No'
 topology.algebra.order.intermediate_value: 'No'
 topology.algebra.order.left_right: Yes mathlib4#1931 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.algebra.order.left_right_lim: 'No'

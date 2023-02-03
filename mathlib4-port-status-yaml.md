@@ -6583,6 +6583,8 @@ order.succ_pred.limit:
   mathlib4_pr: mathlib4#1300
   ported: true
 order.succ_pred.linear_locally_finite:
+  mathlib3_hash: 2705404e701abc6b3127da906f40bae062a169c9
+  mathlib4_pr: 2033
   ported: false
 order.succ_pred.relation:
   mathlib3_hash: 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
@@ -7215,6 +7217,8 @@ topology.algebra.order.field:
 topology.algebra.order.filter:
   ported: false
 topology.algebra.order.floor:
+  ported: false
+topology.algebra.order.group:
   ported: false
 topology.algebra.order.intermediate_value:
   ported: false
