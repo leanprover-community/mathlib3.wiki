@@ -1802,7 +1802,7 @@ dynamics.ergodic.conservative: 'No'
 dynamics.ergodic.ergodic: 'No'
 dynamics.ergodic.measure_preserving: 'No'
 dynamics.fixed_points.basic: Yes mathlib4#1131 792a2a264169d64986541c6f8f7e3bbb6acb6295
-dynamics.fixed_points.topology: No mathlib4#2023 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
+dynamics.fixed_points.topology: Yes mathlib4#2023 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 dynamics.flow: 'No'
 dynamics.minimal: 'No'
 dynamics.omega_limit: 'No'

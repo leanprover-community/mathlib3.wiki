@@ -4887,8 +4887,8 @@ dynamics.fixed_points.basic:
   ported: true
 dynamics.fixed_points.topology:
   mathlib3_hash: d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
-  mathlib4_pr: 2023
-  ported: false
+  mathlib4_pr: mathlib4#2023
+  ported: true
 dynamics.flow:
   ported: false
 dynamics.minimal:
