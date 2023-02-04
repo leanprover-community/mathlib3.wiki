@@ -1347,6 +1347,8 @@ algebra.quandle:
   mathlib4_pr: 1817
   ported: true
 algebra.quaternion:
+  comment:
+    message: please wait for mathlib3#18382, mathlib3#18347
   ported: false
 algebra.quaternion_basis:
   ported: false
@@ -1533,6 +1535,8 @@ algebra.support:
 algebra.symmetrized:
   ported: false
 algebra.triv_sq_zero_ext:
+  comment:
+    message: please wait for mathlib3#18384
   ported: false
 algebra.tropical.basic:
   mathlib3_hash: 9116dd6709f303dcf781632e15fdef382b0fc579
