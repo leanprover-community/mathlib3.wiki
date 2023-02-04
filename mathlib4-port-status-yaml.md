@@ -7311,8 +7311,9 @@ order.partition.equipartition:
   ported: false
 order.partition.finpartition:
   mathlib3_hash: d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
+  mathlib4_file: Mathlib/Order/Partition/Finpartition.lean
   mathlib4_pr: 1765
-  ported: false
+  ported: true
 order.pfilter:
   ported: false
 order.prime_ideal:
@@ -8191,8 +8192,9 @@ topology.discrete_quotient:
   ported: false
 topology.extend_from:
   mathlib3_hash: b363547b3113d350d053abdf2884e9850a56b205
+  mathlib4_file: Mathlib/Topology/ExtendFrom.lean
   mathlib4_pr: 2055
-  ported: false
+  ported: true
 topology.fiber_bundle.basic:
   ported: false
 topology.fiber_bundle.constructions:
