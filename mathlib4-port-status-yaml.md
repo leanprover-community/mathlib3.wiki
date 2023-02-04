@@ -8499,6 +8499,8 @@ topology.uniform_space.separation:
   mathlib4_pr: 2014
   ported: true
 topology.uniform_space.uniform_convergence:
+  mathlib3_hash: 2705404e701abc6b3127da906f40bae062a169c9
+  mathlib4_pr: 2051
   ported: false
 topology.uniform_space.uniform_convergence_topology:
   ported: false
