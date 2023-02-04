@@ -2954,7 +2954,7 @@ topology.uniform_space.cauchy: Yes mathlib4#2007 d90e4e186f1d18e375dcd4e5b5f6364
 topology.uniform_space.compact: 'No'
 topology.uniform_space.compact_convergence: 'No'
 topology.uniform_space.compare_reals: 'No'
-topology.uniform_space.complete_separated: 'No'
+topology.uniform_space.complete_separated: No mathlib4#2063 b363547b3113d350d053abdf2884e9850a56b205
 topology.uniform_space.completion: 'No'
 topology.uniform_space.equicontinuity: 'No'
 topology.uniform_space.equiv: 'No'

@@ -8506,6 +8506,8 @@ topology.uniform_space.compact_convergence:
 topology.uniform_space.compare_reals:
   ported: false
 topology.uniform_space.complete_separated:
+  mathlib3_hash: b363547b3113d350d053abdf2884e9850a56b205
+  mathlib4_pr: 2063
   ported: false
 topology.uniform_space.completion:
   ported: false
