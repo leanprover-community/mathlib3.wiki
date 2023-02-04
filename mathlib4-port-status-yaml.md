@@ -7180,6 +7180,8 @@ order.hom.bounded:
   mathlib4_pr: 888
   ported: true
 order.hom.complete_lattice:
+  mathlib3_hash: bcfa726826abd57587355b4b5b7e78ad6527b7e4
+  mathlib4_pr: 2054
   ported: false
 order.hom.lattice:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
