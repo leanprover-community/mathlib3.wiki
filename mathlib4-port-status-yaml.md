@@ -8512,8 +8512,9 @@ topology.uniform_space.uniform_convergence_topology:
   ported: false
 topology.uniform_space.uniform_embedding:
   mathlib3_hash: 2705404e701abc6b3127da906f40bae062a169c9
+  mathlib4_file: Mathlib/Topology/UniformSpace/UniformEmbedding.lean
   mathlib4_pr: 2038
-  ported: false
+  ported: true
 topology.unit_interval:
   ported: false
 topology.urysohns_bounded:
