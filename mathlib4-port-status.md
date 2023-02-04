@@ -2826,7 +2826,7 @@ topology.continuous_on: Yes mathlib4#1907 bcfa726826abd57587355b4b5b7e78ad6527b7
 topology.covering: 'No'
 topology.dense_embedding: Yes mathlib4#2003 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 topology.discrete_quotient: 'No'
-topology.extend_from: 'No'
+topology.extend_from: No mathlib4#2055 b363547b3113d350d053abdf2884e9850a56b205
 topology.fiber_bundle.basic: 'No'
 topology.fiber_bundle.constructions: 'No'
 topology.fiber_bundle.is_homeomorphic_trivial_bundle: 'No'
@@ -2947,7 +2947,7 @@ topology.subset_properties: Yes mathlib4#1913 59694bd07f0a39c5beccba34bd9f413a16
 topology.support: Yes mathlib4#2002 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 topology.tactic: 'No'
 topology.tietze_extension: 'No'
-topology.uniform_space.absolute_value: 'No'
+topology.uniform_space.absolute_value: Yes mathlib4#2044 2705404e701abc6b3127da906f40bae062a169c9
 topology.uniform_space.abstract_completion: 'No'
 topology.uniform_space.basic: Yes mathlib4#1993 59694bd07f0a39c5beccba34bd9f413a160782bf
 topology.uniform_space.cauchy: Yes mathlib4#2007 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46

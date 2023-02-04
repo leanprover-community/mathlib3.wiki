@@ -8185,6 +8185,8 @@ topology.dense_embedding:
 topology.discrete_quotient:
   ported: false
 topology.extend_from:
+  mathlib3_hash: b363547b3113d350d053abdf2884e9850a56b205
+  mathlib4_pr: 2055
   ported: false
 topology.fiber_bundle.basic:
   ported: false
@@ -8464,7 +8466,10 @@ topology.tactic:
 topology.tietze_extension:
   ported: false
 topology.uniform_space.absolute_value:
-  ported: false
+  mathlib3_hash: 2705404e701abc6b3127da906f40bae062a169c9
+  mathlib4_file: Mathlib/Topology/UniformSpace/AbsoluteValue.lean
+  mathlib4_pr: 2044
+  ported: true
 topology.uniform_space.abstract_completion:
   ported: false
 topology.uniform_space.basic:
