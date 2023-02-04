@@ -6032,7 +6032,7 @@ linear_algebra.alternating:
 linear_algebra.annihilating_polynomial:
   ported: false
 linear_algebra.basic:
-  mathlib3_hash: 59694bd07f0a39c5beccba34bd9f413a160782bf
+  mathlib3_hash: b363547b3113d350d053abdf2884e9850a56b205
   mathlib4_pr: 1979
   ported: false
 linear_algebra.basis:
