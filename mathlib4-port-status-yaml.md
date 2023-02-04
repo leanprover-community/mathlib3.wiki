@@ -8140,6 +8140,8 @@ topology.constructions:
 topology.continuous_function.algebra:
   ported: false
 topology.continuous_function.basic:
+  mathlib3_hash: b363547b3113d350d053abdf2884e9850a56b205
+  mathlib4_pr: 2053
   ported: false
 topology.continuous_function.bounded:
   ported: false

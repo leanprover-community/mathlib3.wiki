@@ -2809,7 +2809,7 @@ topology.compact_open: 'No'
 topology.connected: Yes mathlib4#1934 59694bd07f0a39c5beccba34bd9f413a160782bf
 topology.constructions: Yes mathlib4#1906 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.continuous_function.algebra: 'No'
-topology.continuous_function.basic: 'No'
+topology.continuous_function.basic: No mathlib4#2053 b363547b3113d350d053abdf2884e9850a56b205
 topology.continuous_function.bounded: 'No'
 topology.continuous_function.cocompact_map: 'No'
 topology.continuous_function.compact: 'No'
