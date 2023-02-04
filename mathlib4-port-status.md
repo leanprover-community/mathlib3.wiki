@@ -2719,7 +2719,7 @@ testing.slim_check.functions: 'No'
 testing.slim_check.gen: 'No'
 testing.slim_check.sampleable: 'No'
 testing.slim_check.testable: 'No'
-topology.G_delta: 'No'
+topology.G_delta: No mathlib4#2064 b363547b3113d350d053abdf2884e9850a56b205
 topology.alexandroff: 'No'
 topology.algebra.affine: 'No'
 topology.algebra.algebra: 'No'

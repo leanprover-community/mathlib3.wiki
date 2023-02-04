@@ -7947,6 +7947,8 @@ testing.slim_check.sampleable:
 testing.slim_check.testable:
   ported: false
 topology.G_delta:
+  mathlib3_hash: b363547b3113d350d053abdf2884e9850a56b205
+  mathlib4_pr: 2064
   ported: false
 topology.alexandroff:
   ported: false
