@@ -3276,6 +3276,7 @@ control.traversable.basic:
 control.traversable.default:
   comment:
     message: do not port default files
+    should_port: false
   ported: false
 control.traversable.derive:
   ported: false
@@ -3476,6 +3477,7 @@ data.fin.tuple.bubble_sort_induction:
 data.fin.tuple.default:
   comment:
     message: do not port default files
+    should_port: false
   ported: false
 data.fin.tuple.monotone:
   mathlib3_hash: e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
@@ -3509,6 +3511,7 @@ data.finite.card:
 data.finite.default:
   comment:
     message: do not port default files
+    should_port: false
   ported: false
 data.finite.defs:
   mathlib3_hash: a148d797a1094ab554ad4183a4ad6f130358ef64
@@ -7003,6 +7006,7 @@ order.cover:
 order.default:
   comment:
     message: do not port default files
+    should_port: false
   ported: false
 order.directed:
   mathlib3_hash: 18a5306c091183ac90884daa9373fa3b178e8607
