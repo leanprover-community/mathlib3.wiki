@@ -3882,8 +3882,9 @@ data.hash_map:
   ported: false
 data.holor:
   mathlib3_hash: 509de852e1de55e1efa8eacfa11df0823f26f226
+  mathlib4_file: Mathlib/Data/Holor.lean
   mathlib4_pr: 1669
-  ported: false
+  ported: true
 data.int.absolute_value:
   mathlib3_hash: 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
   mathlib4_file: Mathlib/Data/Int/AbsoluteValue.lean

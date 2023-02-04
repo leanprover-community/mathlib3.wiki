@@ -1388,7 +1388,7 @@ data.fun_like.embedding: Yes mathlib4#541 c4658a649d216f57e99621708b09dcb3dcccbd
 data.fun_like.equiv: Yes mathlib4#541 f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
 data.fun_like.fintype: Yes mathlib4#1933 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.hash_map: 'No'
-data.holor: No mathlib4#1669 509de852e1de55e1efa8eacfa11df0823f26f226
+data.holor: Yes mathlib4#1669 509de852e1de55e1efa8eacfa11df0823f26f226
 data.int.absolute_value: Yes mathlib4#1289 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
 data.int.associated: Yes mathlib4#1195 207cfac9fcd06138865b5d04f7091e46d9320432
 data.int.basic: Yes mathlib4#23 2258b40dacd2942571c8ce136215350c702dc78f
