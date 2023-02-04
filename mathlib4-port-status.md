@@ -2900,7 +2900,7 @@ topology.nhds_set: Yes mathlib4#1875 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 topology.noetherian_space: 'No'
 topology.omega_complete_partial_order: Yes mathlib4#2034 2705404e701abc6b3127da906f40bae062a169c9
 topology.order: Yes mathlib4#1843 bcfa726826abd57587355b4b5b7e78ad6527b7e4
-topology.order.basic: 'No'
+topology.order.basic: No mathlib4#2052 b363547b3113d350d053abdf2884e9850a56b205
 topology.order.hom.basic: 'No'
 topology.order.hom.esakia: 'No'
 topology.order.lattice: 'No'
