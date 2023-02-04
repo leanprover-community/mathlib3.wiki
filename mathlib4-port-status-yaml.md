@@ -7107,6 +7107,8 @@ order.filter.n_ary:
   mathlib4_pr: 1786
   ported: true
 order.filter.partial:
+  mathlib3_hash: b363547b3113d350d053abdf2884e9850a56b205
+  mathlib4_pr: 2059
   ported: false
 order.filter.pi:
   mathlib3_hash: 1f0096e6caa61e9c849ec2adbd227e960e9dff58
