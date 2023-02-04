@@ -3003,8 +3003,9 @@ combinatorics.catalan:
   ported: false
 combinatorics.colex:
   mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+  mathlib4_file: Mathlib/Combinatorics/Colex.lean
   mathlib4_pr: 1926
-  ported: false
+  ported: true
 combinatorics.composition:
   mathlib3_hash: 2705404e701abc6b3127da906f40bae062a169c9
   mathlib4_pr: 2043

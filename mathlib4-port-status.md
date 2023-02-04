@@ -1157,7 +1157,7 @@ combinatorics.additive.pluennecke_ruzsa: 'No'
 combinatorics.additive.ruzsa_covering: 'No'
 combinatorics.additive.salem_spencer: 'No'
 combinatorics.catalan: 'No'
-combinatorics.colex: No mathlib4#1926 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+combinatorics.colex: Yes mathlib4#1926 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 combinatorics.composition: No mathlib4#2043 2705404e701abc6b3127da906f40bae062a169c9
 combinatorics.configuration: 'No'
 combinatorics.derangements.basic: 'No'
