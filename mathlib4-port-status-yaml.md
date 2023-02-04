@@ -97,6 +97,9 @@ algebra.big_operators.basic:
   mathlib4_pr: 1628
   ported: true
 algebra.big_operators.default:
+  comment:
+    message: do not port default files
+    should_port: false
   ported: false
 algebra.big_operators.fin:
   mathlib3_hash: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
@@ -3099,6 +3102,8 @@ combinatorics.set_family.compression.uv:
   mathlib4_pr: 1600
   ported: true
 combinatorics.set_family.harris_kleitman:
+  mathlib3_hash: b363547b3113d350d053abdf2884e9850a56b205
+  mathlib4_pr: 2060
   ported: false
 combinatorics.set_family.intersecting:
   mathlib3_hash: d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
