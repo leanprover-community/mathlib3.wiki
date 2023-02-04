@@ -7309,6 +7309,8 @@ order.partial_sups:
   mathlib4_pr: 1757
   ported: true
 order.partition.equipartition:
+  mathlib3_hash: b363547b3113d350d053abdf2884e9850a56b205
+  mathlib4_pr: 2058
   ported: false
 order.partition.finpartition:
   mathlib3_hash: d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
