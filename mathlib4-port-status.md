@@ -1329,7 +1329,7 @@ data.finset.order: Yes mathlib4#1584 9003f28797c0664a49e4179487267c494477d853
 data.finset.pairwise: Yes mathlib4#1624 9003f28797c0664a49e4179487267c494477d853
 data.finset.pi: Yes mathlib4#1590 9003f28797c0664a49e4179487267c494477d853
 data.finset.pi_induction: Yes mathlib4#1859 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
-data.finset.pimage: No mathlib4#1965 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+data.finset.pimage: Yes mathlib4#1965 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.finset.pointwise: Yes mathlib4#1911 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.finset.powerset: Yes mathlib4#1622 9003f28797c0664a49e4179487267c494477d853
 data.finset.preimage: Yes mathlib4#1746 2445c98ae4b87eabebdde552593519b9b6dc350c
@@ -2947,7 +2947,7 @@ topology.subset_properties: Yes mathlib4#1913 59694bd07f0a39c5beccba34bd9f413a16
 topology.support: Yes mathlib4#2002 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 topology.tactic: 'No'
 topology.tietze_extension: 'No'
-topology.uniform_space.absolute_value: No mathlib4#2044 2705404e701abc6b3127da906f40bae062a169c9
+topology.uniform_space.absolute_value: 'No'
 topology.uniform_space.abstract_completion: 'No'
 topology.uniform_space.basic: Yes mathlib4#1993 59694bd07f0a39c5beccba34bd9f413a160782bf
 topology.uniform_space.cauchy: Yes mathlib4#2007 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
