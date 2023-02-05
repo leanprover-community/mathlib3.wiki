@@ -2906,7 +2906,7 @@ topology.order.hom.esakia: 'No'
 topology.order.lattice: 'No'
 topology.order.lower_topology: 'No'
 topology.order.priestley: 'No'
-topology.paracompact: No mathlib4#2036 2705404e701abc6b3127da906f40bae062a169c9
+topology.paracompact: 'No'
 topology.partial: 'No'
 topology.partition_of_unity: 'No'
 topology.path_connected: 'No'

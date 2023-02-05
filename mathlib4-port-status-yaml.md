@@ -8392,8 +8392,6 @@ topology.order.lower_topology:
 topology.order.priestley:
   ported: false
 topology.paracompact:
-  mathlib3_hash: 2705404e701abc6b3127da906f40bae062a169c9
-  mathlib4_pr: 2036
   ported: false
 topology.partial:
   ported: false
