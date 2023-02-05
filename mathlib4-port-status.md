@@ -2910,7 +2910,7 @@ topology.paracompact: Yes mathlib4#2036 2705404e701abc6b3127da906f40bae062a169c9
 topology.partial: 'No'
 topology.partition_of_unity: 'No'
 topology.path_connected: 'No'
-topology.perfect: 'No'
+topology.perfect: No mathlib4#2069 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.quasi_separated: 'No'
 topology.semicontinuous: 'No'
 topology.separation: Yes mathlib4#1940 59694bd07f0a39c5beccba34bd9f413a160782bf

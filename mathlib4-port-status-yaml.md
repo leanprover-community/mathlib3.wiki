@@ -8410,6 +8410,8 @@ topology.partition_of_unity:
 topology.path_connected:
   ported: false
 topology.perfect:
+  mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+  mathlib4_pr: 2069
   ported: false
 topology.quasi_separated:
   ported: false
