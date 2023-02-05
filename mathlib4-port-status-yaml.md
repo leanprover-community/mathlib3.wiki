@@ -7189,6 +7189,8 @@ order.heyting.boundary:
   mathlib4_pr: 844
   ported: true
 order.heyting.hom:
+  mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+  mathlib4_pr: 2077
   ported: false
 order.heyting.regular:
   mathlib3_hash: 09597669f02422ed388036273d8848119699c22f
@@ -7209,7 +7211,7 @@ order.hom.bounded:
   ported: true
 order.hom.complete_lattice:
   mathlib3_hash: bcfa726826abd57587355b4b5b7e78ad6527b7e4
-  mathlib4_pr: 2054
+  mathlib4_pr: 2078
   ported: false
 order.hom.lattice:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
@@ -7258,6 +7260,8 @@ order.lattice_intervals:
   mathlib4_pr: 1070
   ported: true
 order.liminf_limsup:
+  mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+  mathlib4_pr: 2078
   ported: false
 order.locally_finite:
   mathlib3_hash: 2445c98ae4b87eabebdde552593519b9b6dc350c
