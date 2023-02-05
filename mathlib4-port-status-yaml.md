@@ -3162,6 +3162,8 @@ combinatorics.simple_graph.regularity.bound:
 combinatorics.simple_graph.regularity.energy:
   ported: false
 combinatorics.simple_graph.regularity.equitabilise:
+  mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+  mathlib4_pr: 2087
   ported: false
 combinatorics.simple_graph.regularity.uniform:
   ported: false
@@ -4606,7 +4608,7 @@ data.nat.parity:
   ported: true
 data.nat.part_enat:
   mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-  mathlib4_pr: 1892
+  mathlib4_pr: 2084
   ported: false
 data.nat.periodic:
   ported: false
@@ -5856,6 +5858,8 @@ group_theory.perm.option:
 group_theory.perm.sign:
   ported: false
 group_theory.perm.subgroup:
+  mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+  mathlib4_pr: 2086
   ported: false
 group_theory.perm.support:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853

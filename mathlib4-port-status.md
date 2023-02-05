@@ -1202,7 +1202,7 @@ combinatorics.simple_graph.partition: 'No'
 combinatorics.simple_graph.prod: 'No'
 combinatorics.simple_graph.regularity.bound: 'No'
 combinatorics.simple_graph.regularity.energy: 'No'
-combinatorics.simple_graph.regularity.equitabilise: 'No'
+combinatorics.simple_graph.regularity.equitabilise: No mathlib4#2087 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 combinatorics.simple_graph.regularity.uniform: 'No'
 combinatorics.simple_graph.strongly_regular: 'No'
 combinatorics.simple_graph.subgraph: 'No'
@@ -1562,7 +1562,7 @@ data.nat.order.basic: Yes mathlib4#907 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
 data.nat.order.lemmas: Yes mathlib4#927 2258b40dacd2942571c8ce136215350c702dc78f
 data.nat.pairing: Yes mathlib4#1172 207cfac9fcd06138865b5d04f7091e46d9320432
 data.nat.parity: Yes mathlib4#1661 8631e2d5ea77f6c13054d9151d82b83069680cb1
-data.nat.part_enat: No mathlib4#1892 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+data.nat.part_enat: No mathlib4#2084 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.nat.periodic: 'No'
 data.nat.pow: Yes mathlib4#1050 3e00d81bdcbf77c8188bbd18f5524ddc3ed8cac6
 data.nat.prime: Yes mathlib4#1156 8631e2d5ea77f6c13054d9151d82b83069680cb1
@@ -1932,7 +1932,7 @@ group_theory.perm.fin: 'No'
 group_theory.perm.list: Yes mathlib4#1631 9003f28797c0664a49e4179487267c494477d853
 group_theory.perm.option: 'No'
 group_theory.perm.sign: 'No'
-group_theory.perm.subgroup: 'No'
+group_theory.perm.subgroup: No mathlib4#2086 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 group_theory.perm.support: Yes mathlib4#1614 9003f28797c0664a49e4179487267c494477d853
 group_theory.perm.via_embedding: Yes mathlib4#1163 9116dd6709f303dcf781632e15fdef382b0fc579
 group_theory.presented_group: Yes mathlib4#2010 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
