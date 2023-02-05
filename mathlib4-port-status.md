@@ -1804,7 +1804,7 @@ dynamics.ergodic.measure_preserving: 'No'
 dynamics.fixed_points.basic: Yes mathlib4#1131 792a2a264169d64986541c6f8f7e3bbb6acb6295
 dynamics.fixed_points.topology: Yes mathlib4#2023 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 dynamics.flow: 'No'
-dynamics.minimal: 'No'
+dynamics.minimal: No mathlib4#2075 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 dynamics.omega_limit: 'No'
 dynamics.periodic_pts: Yes mathlib4#1887 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 field_theory.abel_ruffini: 'No'

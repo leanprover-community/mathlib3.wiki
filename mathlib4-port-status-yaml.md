@@ -5510,6 +5510,8 @@ dynamics.fixed_points.topology:
 dynamics.flow:
   ported: false
 dynamics.minimal:
+  mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+  mathlib4_pr: 2075
   ported: false
 dynamics.omega_limit:
   ported: false
