@@ -1371,7 +1371,7 @@ data.fintype.list: Yes mathlib4#1626 9003f28797c0664a49e4179487267c494477d853
 data.fintype.option: Yes mathlib4#1677 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.order: Yes mathlib4#1718 1126441d6bccf98c81214a0780c73d499f6721fe
 data.fintype.parity: Yes mathlib4#1680 509de852e1de55e1efa8eacfa11df0823f26f226
-data.fintype.perm: No mathlib4#1691 509de852e1de55e1efa8eacfa11df0823f26f226
+data.fintype.perm: Yes mathlib4#1691 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.pi: Yes mathlib4#1602 9003f28797c0664a49e4179487267c494477d853
 data.fintype.powerset: Yes mathlib4#1678 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.prod: Yes mathlib4#1676 509de852e1de55e1efa8eacfa11df0823f26f226
@@ -2770,7 +2770,7 @@ topology.algebra.order.proj_Icc: 'No'
 topology.algebra.order.t5: 'No'
 topology.algebra.polynomial: 'No'
 topology.algebra.ring: 'No'
-topology.algebra.semigroup: 'No'
+topology.algebra.semigroup: No mathlib4#2080 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.star: 'No'
 topology.algebra.star_subalgebra: 'No'
 topology.algebra.uniform_convergence: 'No'
@@ -2907,7 +2907,7 @@ topology.order.lattice: 'No'
 topology.order.lower_topology: 'No'
 topology.order.priestley: No mathlib4#2070 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.paracompact: Yes mathlib4#2036 2705404e701abc6b3127da906f40bae062a169c9
-topology.partial: 'No'
+topology.partial: No mathlib4#2081 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.partition_of_unity: 'No'
 topology.path_connected: 'No'
 topology.perfect: No mathlib4#2069 4c19a16e4b705bf135cf9a80ac18fcc99c438514

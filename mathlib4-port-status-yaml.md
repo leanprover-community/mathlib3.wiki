@@ -3814,8 +3814,9 @@ data.fintype.parity:
   ported: true
 data.fintype.perm:
   mathlib3_hash: 509de852e1de55e1efa8eacfa11df0823f26f226
+  mathlib4_file: Mathlib/Data/Fintype/Perm.lean
   mathlib4_pr: 1691
-  ported: false
+  ported: true
 data.fintype.pi:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
   mathlib4_file: Mathlib/Data/Fintype/Pi.lean
@@ -8081,6 +8082,8 @@ topology.algebra.polynomial:
 topology.algebra.ring:
   ported: false
 topology.algebra.semigroup:
+  mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+  mathlib4_pr: 2080
   ported: false
 topology.algebra.star:
   ported: false
@@ -8418,6 +8421,8 @@ topology.paracompact:
   mathlib4_pr: 2036
   ported: true
 topology.partial:
+  mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+  mathlib4_pr: 2081
   ported: false
 topology.partition_of_unity:
   ported: false
