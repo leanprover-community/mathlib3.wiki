@@ -2905,7 +2905,7 @@ topology.order.hom.basic: 'No'
 topology.order.hom.esakia: 'No'
 topology.order.lattice: 'No'
 topology.order.lower_topology: 'No'
-topology.order.priestley: 'No'
+topology.order.priestley: No mathlib4#2070 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.paracompact: Yes mathlib4#2036 2705404e701abc6b3127da906f40bae062a169c9
 topology.partial: 'No'
 topology.partition_of_unity: 'No'
