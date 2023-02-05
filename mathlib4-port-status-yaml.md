@@ -1330,7 +1330,7 @@ algebra.pempty_instances:
   mathlib4_pr: 615
   ported: true
 algebra.periodic:
-  mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+  mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
   mathlib4_pr: 1963
   ported: false
 algebra.polynomial.big_operators:
