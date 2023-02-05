@@ -2753,14 +2753,14 @@ topology.algebra.nonarchimedean.bases: 'No'
 topology.algebra.nonarchimedean.basic: 'No'
 topology.algebra.open_subgroup: 'No'
 topology.algebra.order.archimedean: No mathlib4#2083 4c19a16e4b705bf135cf9a80ac18fcc99c438514
-topology.algebra.order.compact: 'No'
+topology.algebra.order.compact: No mathlib4#2089 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.order.extend_from: 'No'
 topology.algebra.order.extr_closure: 'No'
 topology.algebra.order.field: 'No'
 topology.algebra.order.filter: 'No'
 topology.algebra.order.floor: 'No'
 topology.algebra.order.group: 'No'
-topology.algebra.order.intermediate_value: No mathlib4#2085 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+topology.algebra.order.intermediate_value: No mathlib4#2089 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.order.left_right: Yes mathlib4#1931 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.algebra.order.left_right_lim: 'No'
 topology.algebra.order.liminf_limsup: 'No'
