@@ -3114,6 +3114,8 @@ combinatorics.set_family.intersecting:
   mathlib4_pr: 2005
   ported: true
 combinatorics.set_family.kleitman:
+  mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+  mathlib4_pr: 2071
   ported: false
 combinatorics.set_family.lym:
   mathlib3_hash: 861a26926586cd46ff80264d121cdb6fa0e35cc1
