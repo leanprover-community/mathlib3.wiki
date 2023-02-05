@@ -2939,7 +2939,7 @@ topology.sheaves.sheaf_of_functions: 'No'
 topology.sheaves.sheafify: 'No'
 topology.sheaves.skyscraper: 'No'
 topology.sheaves.stalks: 'No'
-topology.shrinking_lemma: 'No'
+topology.shrinking_lemma: No mathlib4#2068 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.sober: 'No'
 topology.spectral.hom: 'No'
 topology.stone_cech: 'No'

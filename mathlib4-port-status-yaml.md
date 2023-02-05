@@ -8471,6 +8471,8 @@ topology.sheaves.skyscraper:
 topology.sheaves.stalks:
   ported: false
 topology.shrinking_lemma:
+  mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+  mathlib4_pr: 2068
   ported: false
 topology.sober:
   ported: false
