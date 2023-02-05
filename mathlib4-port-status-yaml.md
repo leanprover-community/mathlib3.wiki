@@ -8401,8 +8401,9 @@ topology.order:
   ported: true
 topology.order.basic:
   mathlib3_hash: b363547b3113d350d053abdf2884e9850a56b205
+  mathlib4_file: Mathlib/Topology/Order/Basic.lean
   mathlib4_pr: 2052
-  ported: false
+  ported: true
 topology.order.hom.basic:
   ported: false
 topology.order.hom.esakia:
@@ -8493,8 +8494,9 @@ topology.sheaves.stalks:
   ported: false
 topology.shrinking_lemma:
   mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+  mathlib4_file: Mathlib/Topology/ShrinkingLemma.lean
   mathlib4_pr: 2068
-  ported: false
+  ported: true
 topology.sober:
   ported: false
 topology.spectral.hom:
