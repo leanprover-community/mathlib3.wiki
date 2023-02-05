@@ -8563,6 +8563,8 @@ topology.uniform_space.completion:
 topology.uniform_space.equicontinuity:
   ported: false
 topology.uniform_space.equiv:
+  mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+  mathlib4_pr: 2092
   ported: false
 topology.uniform_space.matrix:
   ported: false
