@@ -2999,6 +2999,8 @@ combinatorics.additive.energy:
 combinatorics.additive.pluennecke_ruzsa:
   ported: false
 combinatorics.additive.ruzsa_covering:
+  mathlib3_hash: b363547b3113d350d053abdf2884e9850a56b205
+  mathlib4_pr: 2065
   ported: false
 combinatorics.additive.salem_spencer:
   ported: false
@@ -3103,8 +3105,9 @@ combinatorics.set_family.compression.uv:
   ported: true
 combinatorics.set_family.harris_kleitman:
   mathlib3_hash: b363547b3113d350d053abdf2884e9850a56b205
+  mathlib4_file: Mathlib/Combinatorics/SetFamily/HarrisKleitman.lean
   mathlib4_pr: 2060
-  ported: false
+  ported: true
 combinatorics.set_family.intersecting:
   mathlib3_hash: d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
   mathlib4_file: Mathlib/Combinatorics/SetFamily/Intersecting.lean
@@ -8392,7 +8395,10 @@ topology.order.lower_topology:
 topology.order.priestley:
   ported: false
 topology.paracompact:
-  ported: false
+  mathlib3_hash: 2705404e701abc6b3127da906f40bae062a169c9
+  mathlib4_file: Mathlib/Topology/Paracompact.lean
+  mathlib4_pr: 2036
+  ported: true
 topology.partial:
   ported: false
 topology.partition_of_unity:
@@ -8507,8 +8513,9 @@ topology.uniform_space.compare_reals:
   ported: false
 topology.uniform_space.complete_separated:
   mathlib3_hash: b363547b3113d350d053abdf2884e9850a56b205
+  mathlib4_file: Mathlib/Topology/UniformSpace/CompleteSeparated.lean
   mathlib4_pr: 2063
-  ported: false
+  ported: true
 topology.uniform_space.completion:
   ported: false
 topology.uniform_space.equicontinuity:

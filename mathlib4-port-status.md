@@ -1154,7 +1154,7 @@ category_theory.yoneda: 'No'
 combinatorics.additive.behrend: 'No'
 combinatorics.additive.energy: Yes mathlib4#1702 509de852e1de55e1efa8eacfa11df0823f26f226
 combinatorics.additive.pluennecke_ruzsa: 'No'
-combinatorics.additive.ruzsa_covering: 'No'
+combinatorics.additive.ruzsa_covering: No mathlib4#2065 b363547b3113d350d053abdf2884e9850a56b205
 combinatorics.additive.salem_spencer: 'No'
 combinatorics.catalan: 'No'
 combinatorics.colex: Yes mathlib4#1926 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
@@ -1181,7 +1181,7 @@ combinatorics.quiver.subquiver: Yes mathlib4#828 70d50ecfd4900dd6d328da39ab7ebd5
 combinatorics.quiver.symmetric: Yes mathlib4#971 706d88f2b8fdfeb0b22796433d7a6c1a010af9f2
 combinatorics.set_family.compression.down: Yes mathlib4#1604 9003f28797c0664a49e4179487267c494477d853
 combinatorics.set_family.compression.uv: Yes mathlib4#1600 9003f28797c0664a49e4179487267c494477d853
-combinatorics.set_family.harris_kleitman: No mathlib4#2060 b363547b3113d350d053abdf2884e9850a56b205
+combinatorics.set_family.harris_kleitman: Yes mathlib4#2060 b363547b3113d350d053abdf2884e9850a56b205
 combinatorics.set_family.intersecting: Yes mathlib4#2005 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 combinatorics.set_family.kleitman: 'No'
 combinatorics.set_family.lym: Yes mathlib4#1969 861a26926586cd46ff80264d121cdb6fa0e35cc1
@@ -2906,7 +2906,7 @@ topology.order.hom.esakia: 'No'
 topology.order.lattice: 'No'
 topology.order.lower_topology: 'No'
 topology.order.priestley: 'No'
-topology.paracompact: 'No'
+topology.paracompact: Yes mathlib4#2036 2705404e701abc6b3127da906f40bae062a169c9
 topology.partial: 'No'
 topology.partition_of_unity: 'No'
 topology.path_connected: 'No'
@@ -2954,7 +2954,7 @@ topology.uniform_space.cauchy: Yes mathlib4#2007 d90e4e186f1d18e375dcd4e5b5f6364
 topology.uniform_space.compact: 'No'
 topology.uniform_space.compact_convergence: 'No'
 topology.uniform_space.compare_reals: 'No'
-topology.uniform_space.complete_separated: No mathlib4#2063 b363547b3113d350d053abdf2884e9850a56b205
+topology.uniform_space.complete_separated: Yes mathlib4#2063 b363547b3113d350d053abdf2884e9850a56b205
 topology.uniform_space.completion: 'No'
 topology.uniform_space.equicontinuity: 'No'
 topology.uniform_space.equiv: 'No'
