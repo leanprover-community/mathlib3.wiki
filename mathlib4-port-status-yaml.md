@@ -5512,8 +5512,9 @@ dynamics.flow:
   ported: false
 dynamics.minimal:
   mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+  mathlib4_file: Mathlib/Dynamics/Minimal.lean
   mathlib4_pr: 2075
-  ported: false
+  ported: true
 dynamics.omega_limit:
   ported: false
 dynamics.periodic_pts:
@@ -7889,6 +7890,8 @@ ring_theory.witt_vector.verschiebung:
 ring_theory.witt_vector.witt_polynomial:
   ported: false
 set_theory.cardinal.basic:
+  mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+  mathlib4_pr: 2084
   ported: false
 set_theory.cardinal.cofinality:
   ported: false
@@ -8043,6 +8046,8 @@ topology.algebra.nonarchimedean.basic:
 topology.algebra.open_subgroup:
   ported: false
 topology.algebra.order.archimedean:
+  mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+  mathlib4_pr: 2083
   ported: false
 topology.algebra.order.compact:
   ported: false
