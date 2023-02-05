@@ -1888,7 +1888,7 @@ group_theory.complement: 'No'
 group_theory.congruence: Yes mathlib4#1316 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
 group_theory.coset: Yes mathlib4#1874 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 group_theory.divisible: 'No'
-group_theory.double_coset: 'No'
+group_theory.double_coset: No mathlib4#2076 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 group_theory.eckmann_hilton: Yes mathlib4#626 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
 group_theory.exponent: 'No'
 group_theory.finite_abelian: 'No'
@@ -2459,7 +2459,7 @@ order.omega_complete_partial_order: Yes mathlib4#1168 9116dd6709f303dcf781632e15
 order.ord_continuous: Yes mathlib4#1241 207cfac9fcd06138865b5d04f7091e46d9320432
 order.order_iso_nat: Yes mathlib4#1753 2445c98ae4b87eabebdde552593519b9b6dc350c
 order.partial_sups: Yes mathlib4#1757 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
-order.partition.equipartition: No mathlib4#2058 b363547b3113d350d053abdf2884e9850a56b205
+order.partition.equipartition: Yes mathlib4#2058 b363547b3113d350d053abdf2884e9850a56b205
 order.partition.finpartition: Yes mathlib4#1765 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 order.pfilter: 'No'
 order.prime_ideal: 'No'

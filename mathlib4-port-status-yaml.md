@@ -5692,6 +5692,8 @@ group_theory.coset:
 group_theory.divisible:
   ported: false
 group_theory.double_coset:
+  mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+  mathlib4_pr: 2076
   ported: false
 group_theory.eckmann_hilton:
   mathlib3_hash: 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
@@ -7329,8 +7331,9 @@ order.partial_sups:
   ported: true
 order.partition.equipartition:
   mathlib3_hash: b363547b3113d350d053abdf2884e9850a56b205
+  mathlib4_file: Mathlib/Order/Partition/Equipartition.lean
   mathlib4_pr: 2058
-  ported: false
+  ported: true
 order.partition.finpartition:
   mathlib3_hash: d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
   mathlib4_file: Mathlib/Order/Partition/Finpartition.lean
