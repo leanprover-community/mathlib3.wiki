@@ -8064,6 +8064,8 @@ topology.algebra.order.floor:
 topology.algebra.order.group:
   ported: false
 topology.algebra.order.intermediate_value:
+  mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+  mathlib4_pr: 2085
   ported: false
 topology.algebra.order.left_right:
   mathlib3_hash: bcfa726826abd57587355b4b5b7e78ad6527b7e4
