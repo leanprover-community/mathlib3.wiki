@@ -1521,8 +1521,9 @@ algebra.star.prod:
   ported: true
 algebra.star.self_adjoint:
   mathlib3_hash: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
+  mathlib4_file: Mathlib/Algebra/Star/SelfAdjoint.lean
   mathlib4_pr: 1860
-  ported: false
+  ported: true
 algebra.star.star_alg_hom:
   ported: false
 algebra.star.subalgebra:
@@ -4340,8 +4341,9 @@ data.multiset.finset_ops:
   ported: true
 data.multiset.fintype:
   mathlib3_hash: e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
+  mathlib4_file: Mathlib/Data/Multiset/Fintype.lean
   mathlib4_pr: 1828
-  ported: false
+  ported: true
 data.multiset.fold:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
   mathlib4_file: Mathlib/Data/Multiset/Fold.lean
