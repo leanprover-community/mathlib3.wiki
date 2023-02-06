@@ -2767,7 +2767,7 @@ topology.algebra.order.liminf_limsup: 'No'
 topology.algebra.order.monotone_continuity: No mathlib4#2098 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.order.monotone_convergence: No mathlib4#2097 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.order.proj_Icc: 'No'
-topology.algebra.order.t5: 'No'
+topology.algebra.order.t5: No mathlib4#2102 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.polynomial: 'No'
 topology.algebra.ring: 'No'
 topology.algebra.semigroup: No mathlib4#2080 4c19a16e4b705bf135cf9a80ac18fcc99c438514
