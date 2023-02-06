@@ -901,7 +901,7 @@ algebra.module.hom:
 algebra.module.injective:
   ported: false
 algebra.module.linear_map:
-  mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
+  mathlib3_hash: cc8e88c7c8c7bc80f91f84d11adb584bf9bd658f
   mathlib4_file: Mathlib/Algebra/Module/LinearMap.lean
   mathlib4_pr: 1587
   ported: true
@@ -3497,8 +3497,9 @@ data.fin.tuple.basic:
   ported: true
 data.fin.tuple.bubble_sort_induction:
   mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+  mathlib4_file: Mathlib/Data/Fin/Tuple/BubbleSortInduction.lean
   mathlib4_pr: 2107
-  ported: false
+  ported: true
 data.fin.tuple.default:
   comment:
     message: do not port default files
@@ -8124,8 +8125,9 @@ topology.algebra.order.proj_Icc:
   ported: false
 topology.algebra.order.t5:
   mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+  mathlib4_file: Mathlib/Topology/Algebra/Order/T5.lean
   mathlib4_pr: 2102
-  ported: false
+  ported: true
 topology.algebra.polynomial:
   ported: false
 topology.algebra.ring:

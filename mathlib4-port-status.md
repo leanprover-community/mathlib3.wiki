@@ -309,7 +309,7 @@ algebra.module.equiv: Yes mathlib4#1732 1126441d6bccf98c81214a0780c73d499f6721fe
 algebra.module.graded_module: 'No'
 algebra.module.hom: Yes mathlib4#1417 134625f523e737f650a6ea7f0c82a6177e45e622
 algebra.module.injective: 'No'
-algebra.module.linear_map: Yes mathlib4#1587 9003f28797c0664a49e4179487267c494477d853
+algebra.module.linear_map: Yes mathlib4#1587 cc8e88c7c8c7bc80f91f84d11adb584bf9bd658f
 algebra.module.localized_module: 'No'
 algebra.module.opposites: Yes mathlib4#1879 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.module.pi: Yes mathlib4#1283 a437a2499163d85d670479f69f625f461cc5fef9
@@ -1295,7 +1295,7 @@ data.fin.fin2: Yes mathlib4#478 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.fin.interval: Yes mathlib4#1846 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 data.fin.succ_pred: Yes mathlib4#1511 7c523cb78f4153682c2929e3006c863bfef463d0
 data.fin.tuple.basic: Yes mathlib4#1516 008205aa645b3f194c1da47025c5f110c8406eab
-data.fin.tuple.bubble_sort_induction: No mathlib4#2107 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+data.fin.tuple.bubble_sort_induction: Yes mathlib4#2107 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 data.fin.tuple.default: No do not port default files
 data.fin.tuple.monotone: Yes mathlib4#1827 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
 data.fin.tuple.nat_antidiagonal: 'No'
@@ -2767,7 +2767,7 @@ topology.algebra.order.liminf_limsup: 'No'
 topology.algebra.order.monotone_continuity: Yes mathlib4#2098 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.order.monotone_convergence: Yes mathlib4#2097 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.order.proj_Icc: 'No'
-topology.algebra.order.t5: No mathlib4#2102 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+topology.algebra.order.t5: Yes mathlib4#2102 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.polynomial: 'No'
 topology.algebra.ring: 'No'
 topology.algebra.semigroup: No mathlib4#2080 4c19a16e4b705bf135cf9a80ac18fcc99c438514
