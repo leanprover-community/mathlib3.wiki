@@ -1393,6 +1393,8 @@ algebra.ring.basic:
   mathlib4_pr: 4
   ported: true
 algebra.ring.boolean_ring:
+  mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+  mathlib4_pr: 2104
   ported: false
 algebra.ring.commute:
   mathlib3_hash: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
@@ -7231,8 +7233,9 @@ order.hom.bounded:
   ported: true
 order.hom.complete_lattice:
   mathlib3_hash: bcfa726826abd57587355b4b5b7e78ad6527b7e4
-  mathlib4_pr: 2078
-  ported: false
+  mathlib4_file: Mathlib/Order/Hom/CompleteLattice.lean
+  mathlib4_pr: 2054
+  ported: true
 order.hom.lattice:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
   mathlib4_file: Mathlib/Order/Hom/Lattice.lean
