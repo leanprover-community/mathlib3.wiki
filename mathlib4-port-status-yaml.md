@@ -8108,8 +8108,6 @@ topology.algebra.order.monotone_continuity:
   mathlib4_pr: 2098
   ported: true
 topology.algebra.order.monotone_convergence:
-  mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
-  mathlib4_pr: 2097
   ported: false
 topology.algebra.order.proj_Icc:
   ported: false
@@ -8460,8 +8458,6 @@ topology.order.lattice:
 topology.order.lower_topology:
   ported: false
 topology.order.priestley:
-  mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
-  mathlib4_pr: 2070
   ported: false
 topology.paracompact:
   mathlib3_hash: 2705404e701abc6b3127da906f40bae062a169c9

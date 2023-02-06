@@ -2765,7 +2765,7 @@ topology.algebra.order.left_right: Yes mathlib4#1931 bcfa726826abd57587355b4b5b7
 topology.algebra.order.left_right_lim: 'No'
 topology.algebra.order.liminf_limsup: 'No'
 topology.algebra.order.monotone_continuity: Yes mathlib4#2098 4c19a16e4b705bf135cf9a80ac18fcc99c438514
-topology.algebra.order.monotone_convergence: No mathlib4#2097 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+topology.algebra.order.monotone_convergence: 'No'
 topology.algebra.order.proj_Icc: 'No'
 topology.algebra.order.t5: No mathlib4#2102 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.polynomial: 'No'
@@ -2905,7 +2905,7 @@ topology.order.hom.basic: 'No'
 topology.order.hom.esakia: 'No'
 topology.order.lattice: 'No'
 topology.order.lower_topology: 'No'
-topology.order.priestley: No mathlib4#2070 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+topology.order.priestley: 'No'
 topology.paracompact: Yes mathlib4#2036 2705404e701abc6b3127da906f40bae062a169c9
 topology.partial: No mathlib4#2081 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.partition_of_unity: 'No'
