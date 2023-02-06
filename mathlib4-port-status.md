@@ -2755,7 +2755,7 @@ topology.algebra.open_subgroup: 'No'
 topology.algebra.order.archimedean: Yes mathlib4#2083 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.order.compact: No mathlib4#2089 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.order.extend_from: 'No'
-topology.algebra.order.extr_closure: 'No'
+topology.algebra.order.extr_closure: No mathlib4#2096 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.order.field: 'No'
 topology.algebra.order.filter: 'No'
 topology.algebra.order.floor: 'No'
@@ -2765,7 +2765,7 @@ topology.algebra.order.left_right: Yes mathlib4#1931 bcfa726826abd57587355b4b5b7
 topology.algebra.order.left_right_lim: 'No'
 topology.algebra.order.liminf_limsup: 'No'
 topology.algebra.order.monotone_continuity: 'No'
-topology.algebra.order.monotone_convergence: 'No'
+topology.algebra.order.monotone_convergence: No mathlib4#2097 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.order.proj_Icc: 'No'
 topology.algebra.order.t5: 'No'
 topology.algebra.polynomial: 'No'
@@ -2809,7 +2809,7 @@ topology.compact_open: 'No'
 topology.connected: Yes mathlib4#1934 59694bd07f0a39c5beccba34bd9f413a160782bf
 topology.constructions: Yes mathlib4#1906 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.continuous_function.algebra: 'No'
-topology.continuous_function.basic: No mathlib4#2094 b363547b3113d350d053abdf2884e9850a56b205
+topology.continuous_function.basic: Yes mathlib4#2053 b363547b3113d350d053abdf2884e9850a56b205
 topology.continuous_function.bounded: 'No'
 topology.continuous_function.cocompact_map: 'No'
 topology.continuous_function.compact: 'No'
