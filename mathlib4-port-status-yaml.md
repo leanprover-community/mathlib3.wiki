@@ -4614,8 +4614,9 @@ data.nat.parity:
   ported: true
 data.nat.part_enat:
   mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-  mathlib4_pr: 2084
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/PartENat.lean
+  mathlib4_pr: 1892
+  ported: true
 data.nat.periodic:
   ported: false
 data.nat.pow:
@@ -8087,8 +8088,9 @@ topology.algebra.order.group:
   ported: false
 topology.algebra.order.intermediate_value:
   mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
-  mathlib4_pr: 2089
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/Order/IntermediateValue.lean
+  mathlib4_pr: 2085
+  ported: true
 topology.algebra.order.left_right:
   mathlib3_hash: bcfa726826abd57587355b4b5b7e78ad6527b7e4
   mathlib4_file: Mathlib/Topology/Algebra/Order/LeftRight.lean
