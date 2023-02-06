@@ -5365,6 +5365,8 @@ data.sigma.default:
     should_port: false
   ported: false
 data.sigma.interval:
+  mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+  mathlib4_pr: 2114
   ported: false
 data.sigma.lex:
   mathlib3_hash: 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
@@ -6038,10 +6040,7 @@ lean_core.data.dlist:
     message: Waiting on tactic abstract
   ported: false
 lean_core.data.vector:
-  mathlib3_hash: null
-  mathlib4_file: Mathlib/Data/Vector.lean
-  mathlib4_pr: 834
-  ported: true
+  ported: false
 linear_algebra.adic_completion:
   ported: false
 linear_algebra.affine_space.affine_equiv:
@@ -8125,6 +8124,8 @@ topology.algebra.order.monotone_convergence:
   mathlib4_pr: 2097
   ported: true
 topology.algebra.order.proj_Icc:
+  mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+  mathlib4_pr: 2115
   ported: false
 topology.algebra.order.t5:
   mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
