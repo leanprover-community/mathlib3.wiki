@@ -8101,6 +8101,8 @@ topology.algebra.semigroup:
   mathlib4_pr: 2080
   ported: false
 topology.algebra.star:
+  mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+  mathlib4_pr: 2094
   ported: false
 topology.algebra.star_subalgebra:
   ported: false
@@ -8199,7 +8201,7 @@ topology.continuous_function.algebra:
   ported: false
 topology.continuous_function.basic:
   mathlib3_hash: b363547b3113d350d053abdf2884e9850a56b205
-  mathlib4_pr: 2053
+  mathlib4_pr: 2094
   ported: false
 topology.continuous_function.bounded:
   ported: false
