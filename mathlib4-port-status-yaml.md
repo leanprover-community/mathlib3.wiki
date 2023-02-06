@@ -5366,8 +5366,9 @@ data.sigma.default:
   ported: false
 data.sigma.interval:
   mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+  mathlib4_file: Mathlib/Data/Sigma/Interval.lean
   mathlib4_pr: 2114
-  ported: false
+  ported: true
 data.sigma.lex:
   mathlib3_hash: 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
   mathlib4_file: Mathlib/Data/Sigma/Lex.lean
@@ -6638,8 +6639,9 @@ measure_theory.measurable_space:
   ported: false
 measure_theory.measurable_space_def:
   mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+  mathlib4_file: Mathlib/MeasureTheory/MeasurableSpaceDef.lean
   mathlib4_pr: 2108
-  ported: false
+  ported: true
 measure_theory.measure.ae_disjoint:
   ported: false
 measure_theory.measure.ae_measurable:
@@ -8128,8 +8130,9 @@ topology.algebra.order.monotone_convergence:
   ported: true
 topology.algebra.order.proj_Icc:
   mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+  mathlib4_file: Mathlib/Topology/Algebra/Order/ProjIcc.lean
   mathlib4_pr: 2115
-  ported: false
+  ported: true
 topology.algebra.order.t5:
   mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
   mathlib4_file: Mathlib/Topology/Algebra/Order/T5.lean
@@ -8300,6 +8303,8 @@ topology.fiber_bundle.is_homeomorphic_trivial_bundle:
 topology.fiber_bundle.trivialization:
   ported: false
 topology.filter:
+  mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+  mathlib4_pr: 2117
   ported: false
 topology.gluing:
   ported: false

@@ -1761,7 +1761,7 @@ data.setoid.basic: Yes mathlib4#1117 bbeb185db4ccee8ed07dc48449414ebfa39cb821
 data.setoid.partition: Yes mathlib4#2066 b363547b3113d350d053abdf2884e9850a56b205
 data.sigma.basic: Yes mathlib4#479 a148d797a1094ab554ad4183a4ad6f130358ef64
 data.sigma.default: No do not port default files
-data.sigma.interval: No mathlib4#2114 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+data.sigma.interval: Yes mathlib4#2114 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 data.sigma.lex: Yes mathlib4#646 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
 data.sigma.order: Yes mathlib4#887 1fc36cc9c8264e6e81253f88be7fb2cb6c92d76a
 data.sign: Yes mathlib4#1744 2445c98ae4b87eabebdde552593519b9b6dc350c
@@ -2224,7 +2224,7 @@ measure_theory.integral.torus_integral: 'No'
 measure_theory.integral.vitali_caratheodory: 'No'
 measure_theory.lattice: 'No'
 measure_theory.measurable_space: 'No'
-measure_theory.measurable_space_def: No mathlib4#2108 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+measure_theory.measurable_space_def: Yes mathlib4#2108 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 measure_theory.measure.ae_disjoint: 'No'
 measure_theory.measure.ae_measurable: 'No'
 measure_theory.measure.complex: 'No'
@@ -2766,7 +2766,7 @@ topology.algebra.order.left_right_lim: 'No'
 topology.algebra.order.liminf_limsup: 'No'
 topology.algebra.order.monotone_continuity: Yes mathlib4#2098 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.order.monotone_convergence: Yes mathlib4#2097 4c19a16e4b705bf135cf9a80ac18fcc99c438514
-topology.algebra.order.proj_Icc: No mathlib4#2115 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+topology.algebra.order.proj_Icc: Yes mathlib4#2115 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.order.t5: Yes mathlib4#2102 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.polynomial: 'No'
 topology.algebra.ring: 'No'
@@ -2831,7 +2831,7 @@ topology.fiber_bundle.basic: 'No'
 topology.fiber_bundle.constructions: 'No'
 topology.fiber_bundle.is_homeomorphic_trivial_bundle: 'No'
 topology.fiber_bundle.trivialization: 'No'
-topology.filter: 'No'
+topology.filter: No mathlib4#2117 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.gluing: 'No'
 topology.hom.open: 'No'
 topology.homeomorph: Yes mathlib4#2004 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
