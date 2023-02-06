@@ -1972,7 +1972,7 @@ group_theory.transfer: 'No'
 information_theory.hamming: 'No'
 lean_core.data.buffer.parser: 'No'
 lean_core.data.dlist: No Waiting on tactic abstract
-lean_core.data.vector: 'No'
+lean_core.data.vector: Yes mathlib4#834 _
 linear_algebra.adic_completion: 'No'
 linear_algebra.affine_space.affine_equiv: 'No'
 linear_algebra.affine_space.affine_map: 'No'

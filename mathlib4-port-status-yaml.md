@@ -6040,7 +6040,10 @@ lean_core.data.dlist:
     message: Waiting on tactic abstract
   ported: false
 lean_core.data.vector:
-  ported: false
+  mathlib3_hash: null
+  mathlib4_file: Mathlib/Data/Vector.lean
+  mathlib4_pr: 834
+  ported: true
 linear_algebra.adic_completion:
   ported: false
 linear_algebra.affine_space.affine_equiv:
