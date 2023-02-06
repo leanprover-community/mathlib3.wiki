@@ -5337,8 +5337,9 @@ data.setoid.basic:
   ported: true
 data.setoid.partition:
   mathlib3_hash: b363547b3113d350d053abdf2884e9850a56b205
+  mathlib4_file: Mathlib/Data/Setoid/Partition.lean
   mathlib4_pr: 2066
-  ported: false
+  ported: true
 data.sigma.basic:
   mathlib3_hash: a148d797a1094ab554ad4183a4ad6f130358ef64
   mathlib4_file: Mathlib/Data/Sigma/Basic.lean
