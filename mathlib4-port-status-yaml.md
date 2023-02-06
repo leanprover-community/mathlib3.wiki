@@ -8100,8 +8100,9 @@ topology.algebra.order.liminf_limsup:
   ported: false
 topology.algebra.order.monotone_continuity:
   mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+  mathlib4_file: Mathlib/Topology/Algebra/Order/MonotoneContinuity.lean
   mathlib4_pr: 2098
-  ported: false
+  ported: true
 topology.algebra.order.monotone_convergence:
   mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
   mathlib4_pr: 2097
