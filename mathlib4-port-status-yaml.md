@@ -319,8 +319,9 @@ algebra.char_zero.lemmas:
   ported: true
 algebra.char_zero.quotient:
   mathlib3_hash: d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
+  mathlib4_file: Mathlib/Algebra/CharZero/Quotient.lean
   mathlib4_pr: 2022
-  ported: false
+  ported: true
 algebra.continued_fractions.basic:
   ported: false
 algebra.continued_fractions.computation.approximation_corollaries:
