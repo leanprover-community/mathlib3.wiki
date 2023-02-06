@@ -1332,8 +1332,9 @@ algebra.pempty_instances:
   ported: true
 algebra.periodic:
   mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+  mathlib4_file: Mathlib/Algebra/Periodic.lean
   mathlib4_pr: 1963
-  ported: false
+  ported: true
 algebra.polynomial.big_operators:
   ported: false
 algebra.polynomial.group_ring_action:
@@ -8053,8 +8054,9 @@ topology.algebra.open_subgroup:
   ported: false
 topology.algebra.order.archimedean:
   mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+  mathlib4_file: Mathlib/Topology/Algebra/Order/Archimedean.lean
   mathlib4_pr: 2083
-  ported: false
+  ported: true
 topology.algebra.order.compact:
   mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
   mathlib4_pr: 2089
