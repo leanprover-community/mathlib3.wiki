@@ -3496,6 +3496,8 @@ data.fin.tuple.basic:
   mathlib4_pr: 1516
   ported: true
 data.fin.tuple.bubble_sort_induction:
+  mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+  mathlib4_pr: 2107
   ported: false
 data.fin.tuple.default:
   comment:
@@ -6629,6 +6631,8 @@ measure_theory.lattice:
 measure_theory.measurable_space:
   ported: false
 measure_theory.measurable_space_def:
+  mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+  mathlib4_pr: 2108
   ported: false
 measure_theory.measure.ae_disjoint:
   ported: false

@@ -1295,7 +1295,7 @@ data.fin.fin2: Yes mathlib4#478 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.fin.interval: Yes mathlib4#1846 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 data.fin.succ_pred: Yes mathlib4#1511 7c523cb78f4153682c2929e3006c863bfef463d0
 data.fin.tuple.basic: Yes mathlib4#1516 008205aa645b3f194c1da47025c5f110c8406eab
-data.fin.tuple.bubble_sort_induction: 'No'
+data.fin.tuple.bubble_sort_induction: No mathlib4#2107 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 data.fin.tuple.default: No do not port default files
 data.fin.tuple.monotone: Yes mathlib4#1827 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
 data.fin.tuple.nat_antidiagonal: 'No'
@@ -2224,7 +2224,7 @@ measure_theory.integral.torus_integral: 'No'
 measure_theory.integral.vitali_caratheodory: 'No'
 measure_theory.lattice: 'No'
 measure_theory.measurable_space: 'No'
-measure_theory.measurable_space_def: 'No'
+measure_theory.measurable_space_def: No mathlib4#2108 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 measure_theory.measure.ae_disjoint: 'No'
 measure_theory.measure.ae_measurable: 'No'
 measure_theory.measure.complex: 'No'
