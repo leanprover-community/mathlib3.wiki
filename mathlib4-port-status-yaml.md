@@ -4517,6 +4517,8 @@ data.nat.choose.factorization:
 data.nat.choose.multinomial:
   ported: false
 data.nat.choose.sum:
+  mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+  mathlib4_pr: 2121
   ported: false
 data.nat.choose.vandermonde:
   ported: false

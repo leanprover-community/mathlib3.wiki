@@ -1536,7 +1536,7 @@ data.nat.choose.default: 'No'
 data.nat.choose.dvd: Yes mathlib4#1221 207cfac9fcd06138865b5d04f7091e46d9320432
 data.nat.choose.factorization: 'No'
 data.nat.choose.multinomial: 'No'
-data.nat.choose.sum: 'No'
+data.nat.choose.sum: No mathlib4#2121 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 data.nat.choose.vandermonde: 'No'
 data.nat.count: 'No'
 data.nat.digits: 'No'
