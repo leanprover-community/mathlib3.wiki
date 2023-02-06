@@ -8078,8 +8078,9 @@ topology.algebra.order.archimedean:
   ported: true
 topology.algebra.order.compact:
   mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+  mathlib4_file: Mathlib/Topology/Algebra/Order/Compact.lean
   mathlib4_pr: 2089
-  ported: false
+  ported: true
 topology.algebra.order.extend_from:
   ported: false
 topology.algebra.order.extr_closure:
