@@ -2917,7 +2917,7 @@ topology.separation: Yes mathlib4#1940 59694bd07f0a39c5beccba34bd9f413a160782bf
 topology.sequences: 'No'
 topology.sets.closeds: 'No'
 topology.sets.compacts: 'No'
-topology.sets.opens: 'No'
+topology.sets.opens: No mathlib4#2118 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.sets.order: 'No'
 topology.sheaves.abelian: 'No'
 topology.sheaves.forget: 'No'
