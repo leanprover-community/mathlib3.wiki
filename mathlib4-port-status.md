@@ -1183,7 +1183,7 @@ combinatorics.set_family.compression.down: Yes mathlib4#1604 9003f28797c0664a49e
 combinatorics.set_family.compression.uv: Yes mathlib4#1600 9003f28797c0664a49e4179487267c494477d853
 combinatorics.set_family.harris_kleitman: Yes mathlib4#2060 b363547b3113d350d053abdf2884e9850a56b205
 combinatorics.set_family.intersecting: Yes mathlib4#2005 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
-combinatorics.set_family.kleitman: No mathlib4#2071 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+combinatorics.set_family.kleitman: Yes mathlib4#2071 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 combinatorics.set_family.lym: Yes mathlib4#1969 861a26926586cd46ff80264d121cdb6fa0e35cc1
 combinatorics.set_family.shadow: Yes mathlib4#1938 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 combinatorics.simple_graph.acyclic: 'No'
@@ -1603,7 +1603,7 @@ data.pi.interval: 'No'
 data.pi.lex: Yes mathlib4#1104 d4f69d96f3532729da8ebb763f4bc26fcf640f06
 data.pnat.basic: Yes mathlib4#1144 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 data.pnat.defs: Yes mathlib4#604 c4658a649d216f57e99621708b09dcb3dcccbd23
-data.pnat.factors: No mathlib4#1830 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
+data.pnat.factors: Yes mathlib4#1830 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
 data.pnat.find: Yes mathlib4#1220 207cfac9fcd06138865b5d04f7091e46d9320432
 data.pnat.interval: Yes mathlib4#1894 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.pnat.prime: Yes mathlib4#1270 09597669f02422ed388036273d8848119699c22f
@@ -1888,7 +1888,7 @@ group_theory.complement: 'No'
 group_theory.congruence: Yes mathlib4#1316 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
 group_theory.coset: Yes mathlib4#1874 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 group_theory.divisible: 'No'
-group_theory.double_coset: No mathlib4#2076 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+group_theory.double_coset: Yes mathlib4#2076 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 group_theory.eckmann_hilton: Yes mathlib4#626 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
 group_theory.exponent: 'No'
 group_theory.finite_abelian: 'No'
@@ -1932,7 +1932,7 @@ group_theory.perm.fin: 'No'
 group_theory.perm.list: Yes mathlib4#1631 9003f28797c0664a49e4179487267c494477d853
 group_theory.perm.option: 'No'
 group_theory.perm.sign: 'No'
-group_theory.perm.subgroup: No mathlib4#2086 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+group_theory.perm.subgroup: Yes mathlib4#2086 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 group_theory.perm.support: Yes mathlib4#1614 9003f28797c0664a49e4179487267c494477d853
 group_theory.perm.via_embedding: Yes mathlib4#1163 9116dd6709f303dcf781632e15fdef382b0fc579
 group_theory.presented_group: Yes mathlib4#2010 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
@@ -2428,7 +2428,7 @@ order.grade: Yes mathlib4#1594 9003f28797c0664a49e4179487267c494477d853
 order.height: 'No'
 order.heyting.basic: Yes mathlib4#793 4e42a9d0a79d151ee359c270e498b1a00cc6fa4e
 order.heyting.boundary: Yes mathlib4#844 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-order.heyting.hom: No mathlib4#2077 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+order.heyting.hom: Yes mathlib4#2077 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 order.heyting.regular: Yes mathlib4#1269 09597669f02422ed388036273d8848119699c22f
 order.hom.basic: Yes mathlib4#804 62a5626868683c104774de8d85b9855234ac807c
 order.hom.bounded: Yes mathlib4#888 f1a2caaf51ef593799107fe9a8d5e411599f3996 Blocked
@@ -2719,7 +2719,7 @@ testing.slim_check.functions: 'No'
 testing.slim_check.gen: 'No'
 testing.slim_check.sampleable: 'No'
 testing.slim_check.testable: 'No'
-topology.G_delta: No mathlib4#2064 b363547b3113d350d053abdf2884e9850a56b205
+topology.G_delta: Yes mathlib4#2064 b363547b3113d350d053abdf2884e9850a56b205
 topology.alexandroff: 'No'
 topology.algebra.affine: 'No'
 topology.algebra.algebra: 'No'
@@ -2755,7 +2755,7 @@ topology.algebra.open_subgroup: 'No'
 topology.algebra.order.archimedean: Yes mathlib4#2083 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.order.compact: No mathlib4#2089 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.order.extend_from: 'No'
-topology.algebra.order.extr_closure: No mathlib4#2096 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+topology.algebra.order.extr_closure: Yes mathlib4#2096 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.order.field: 'No'
 topology.algebra.order.filter: 'No'
 topology.algebra.order.floor: 'No'
@@ -2856,7 +2856,7 @@ topology.instances.rat: 'No'
 topology.instances.rat_lemmas: 'No'
 topology.instances.real: 'No'
 topology.instances.real_vector_space: 'No'
-topology.instances.sign: No mathlib4#2100 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+topology.instances.sign: Yes mathlib4#2100 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.is_locally_homeomorph: 'No'
 topology.list: 'No'
 topology.local_at_target: 'No'
@@ -2910,7 +2910,7 @@ topology.paracompact: Yes mathlib4#2036 2705404e701abc6b3127da906f40bae062a169c9
 topology.partial: No mathlib4#2081 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.partition_of_unity: 'No'
 topology.path_connected: 'No'
-topology.perfect: No mathlib4#2069 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+topology.perfect: Yes mathlib4#2069 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.quasi_separated: 'No'
 topology.semicontinuous: 'No'
 topology.separation: Yes mathlib4#1940 59694bd07f0a39c5beccba34bd9f413a160782bf

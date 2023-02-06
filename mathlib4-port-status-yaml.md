@@ -3118,8 +3118,9 @@ combinatorics.set_family.intersecting:
   ported: true
 combinatorics.set_family.kleitman:
   mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+  mathlib4_file: Mathlib/Combinatorics/SetFamily/Kleitman.lean
   mathlib4_pr: 2071
-  ported: false
+  ported: true
 combinatorics.set_family.lym:
   mathlib3_hash: 861a26926586cd46ff80264d121cdb6fa0e35cc1
   mathlib4_file: Mathlib/Combinatorics/SetFamily/LYM.lean
@@ -4782,8 +4783,9 @@ data.pnat.defs:
   ported: true
 data.pnat.factors:
   mathlib3_hash: e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
+  mathlib4_file: Mathlib/Data/PNat/Factors.lean
   mathlib4_pr: 1830
-  ported: false
+  ported: true
 data.pnat.find:
   mathlib3_hash: 207cfac9fcd06138865b5d04f7091e46d9320432
   mathlib4_file: Mathlib/Data/PNat/Find.lean
@@ -5703,8 +5705,9 @@ group_theory.divisible:
   ported: false
 group_theory.double_coset:
   mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+  mathlib4_file: Mathlib/GroupTheory/DoubleCoset.lean
   mathlib4_pr: 2076
-  ported: false
+  ported: true
 group_theory.eckmann_hilton:
   mathlib3_hash: 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
   mathlib4_file: Mathlib/GroupTheory/EckmannHilton.lean
@@ -5865,8 +5868,9 @@ group_theory.perm.sign:
   ported: false
 group_theory.perm.subgroup:
   mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+  mathlib4_file: Mathlib/GroupTheory/Perm/Subgroup.lean
   mathlib4_pr: 2086
-  ported: false
+  ported: true
 group_theory.perm.support:
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
   mathlib4_file: Mathlib/GroupTheory/Perm/Support.lean
@@ -7202,8 +7206,9 @@ order.heyting.boundary:
   ported: true
 order.heyting.hom:
   mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+  mathlib4_file: Mathlib/Order/Heyting/Hom.lean
   mathlib4_pr: 2077
-  ported: false
+  ported: true
 order.heyting.regular:
   mathlib3_hash: 09597669f02422ed388036273d8848119699c22f
   mathlib4_file: Mathlib/Order/Heyting/Regular.lean
@@ -7981,8 +7986,9 @@ testing.slim_check.testable:
   ported: false
 topology.G_delta:
   mathlib3_hash: b363547b3113d350d053abdf2884e9850a56b205
+  mathlib4_file: Mathlib/Topology/GDelta.lean
   mathlib4_pr: 2064
-  ported: false
+  ported: true
 topology.alexandroff:
   ported: false
 topology.algebra.affine:
@@ -8068,8 +8074,9 @@ topology.algebra.order.extend_from:
   ported: false
 topology.algebra.order.extr_closure:
   mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+  mathlib4_file: Mathlib/Topology/Algebra/Order/ExtrClosure.lean
   mathlib4_pr: 2096
-  ported: false
+  ported: true
 topology.algebra.order.field:
   ported: false
 topology.algebra.order.filter:
@@ -8327,8 +8334,9 @@ topology.instances.real_vector_space:
   ported: false
 topology.instances.sign:
   mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+  mathlib4_file: Mathlib/Topology/Instances/Sign.lean
   mathlib4_pr: 2100
-  ported: false
+  ported: true
 topology.is_locally_homeomorph:
   ported: false
 topology.list:
@@ -8465,8 +8473,9 @@ topology.path_connected:
   ported: false
 topology.perfect:
   mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+  mathlib4_file: Mathlib/Topology/Perfect.lean
   mathlib4_pr: 2069
-  ported: false
+  ported: true
 topology.quasi_separated:
   ported: false
 topology.semicontinuous:
