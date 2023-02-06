@@ -8089,6 +8089,8 @@ topology.algebra.order.left_right_lim:
 topology.algebra.order.liminf_limsup:
   ported: false
 topology.algebra.order.monotone_continuity:
+  mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+  mathlib4_pr: 2098
   ported: false
 topology.algebra.order.monotone_convergence:
   mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
@@ -8108,8 +8110,9 @@ topology.algebra.semigroup:
   ported: false
 topology.algebra.star:
   mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+  mathlib4_file: Mathlib/Topology/Algebra/Star.lean
   mathlib4_pr: 2094
-  ported: false
+  ported: true
 topology.algebra.star_subalgebra:
   ported: false
 topology.algebra.uniform_convergence:
