@@ -1154,7 +1154,7 @@ category_theory.yoneda: 'No'
 combinatorics.additive.behrend: 'No'
 combinatorics.additive.energy: Yes mathlib4#1702 509de852e1de55e1efa8eacfa11df0823f26f226
 combinatorics.additive.pluennecke_ruzsa: 'No'
-combinatorics.additive.ruzsa_covering: No mathlib4#2065 b363547b3113d350d053abdf2884e9850a56b205
+combinatorics.additive.ruzsa_covering: Yes mathlib4#2065 b363547b3113d350d053abdf2884e9850a56b205
 combinatorics.additive.salem_spencer: 'No'
 combinatorics.catalan: 'No'
 combinatorics.colex: Yes mathlib4#1926 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
@@ -1208,7 +1208,7 @@ combinatorics.simple_graph.strongly_regular: 'No'
 combinatorics.simple_graph.subgraph: 'No'
 combinatorics.simple_graph.trails: 'No'
 combinatorics.simple_graph.triangle.basic: 'No'
-combinatorics.young.semistandard_tableau: No mathlib4#2067 b363547b3113d350d053abdf2884e9850a56b205
+combinatorics.young.semistandard_tableau: Yes mathlib4#2067 b363547b3113d350d053abdf2884e9850a56b205
 combinatorics.young.young_diagram: Yes mathlib4#1994 59694bd07f0a39c5beccba34bd9f413a160782bf
 computability.DFA: 'No'
 computability.NFA: 'No'
@@ -1282,7 +1282,7 @@ data.dfinsupp.interval: 'No'
 data.dfinsupp.lex: 'No'
 data.dfinsupp.multiset: 'No'
 data.dfinsupp.ne_locus: Yes mathlib4#1937 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-data.dfinsupp.order: No mathlib4#1942 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+data.dfinsupp.order: Yes mathlib4#1942 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.dfinsupp.well_founded: 'No'
 data.dlist.basic: Yes mathlib4#616 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 data.dlist.instances: Yes mathlib4#1932 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c

@@ -3002,8 +3002,9 @@ combinatorics.additive.pluennecke_ruzsa:
   ported: false
 combinatorics.additive.ruzsa_covering:
   mathlib3_hash: b363547b3113d350d053abdf2884e9850a56b205
+  mathlib4_file: Mathlib/Combinatorics/Additive/RuzsaCovering.lean
   mathlib4_pr: 2065
-  ported: false
+  ported: true
 combinatorics.additive.salem_spencer:
   ported: false
 combinatorics.catalan:
@@ -3179,8 +3180,9 @@ combinatorics.simple_graph.triangle.basic:
   ported: false
 combinatorics.young.semistandard_tableau:
   mathlib3_hash: b363547b3113d350d053abdf2884e9850a56b205
+  mathlib4_file: Mathlib/Combinatorics/Young/SemistandardTableau.lean
   mathlib4_pr: 2067
-  ported: false
+  ported: true
 combinatorics.young.young_diagram:
   mathlib3_hash: 59694bd07f0a39c5beccba34bd9f413a160782bf
   mathlib4_file: Mathlib/Combinatorics/Young/YoungDiagram.lean
@@ -3431,8 +3433,9 @@ data.dfinsupp.ne_locus:
   ported: true
 data.dfinsupp.order:
   mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+  mathlib4_file: Mathlib/Data/Dfinsupp/Order.lean
   mathlib4_pr: 1942
-  ported: false
+  ported: true
 data.dfinsupp.well_founded:
   ported: false
 data.dlist.basic:
