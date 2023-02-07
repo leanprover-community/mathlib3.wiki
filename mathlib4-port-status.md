@@ -884,7 +884,7 @@ category_theory.endomorphism: 'No'
 category_theory.enriched.basic: 'No'
 category_theory.epi_mono: 'No'
 category_theory.eq_to_hom: 'No'
-category_theory.equivalence: No mathlib4#1287 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
+category_theory.equivalence: No mathlib4#2109 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
   depends on obviously and slice tactic
 category_theory.essential_image: Yes mathlib4#1132 550b58538991c8977703fdeb7c9d51a5aa27df11
 category_theory.essentially_small: 'No'
@@ -1741,7 +1741,7 @@ data.set.intervals.surj_on: Yes mathlib4#1064 a59dad53320b73ef180174aae867addd70
 data.set.intervals.unordered_interval: Yes mathlib4#1062 9003f28797c0664a49e4179487267c494477d853
 data.set.intervals.with_bot_top: Yes mathlib4#1072 d012cd09a9b256d870751284dd6a29882b0be105
 data.set.lattice: Yes mathlib4#1121 b86832321b586c6ac23ef8cdef6a7a27e42b13bd
-data.set.mul_antidiagonal: 'No'
+data.set.mul_antidiagonal: No mathlib4#2152 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 data.set.n_ary: Yes mathlib4#969 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
 data.set.opposite: Yes mathlib4#983 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 data.set.pairwise: Yes mathlib4#1175 207cfac9fcd06138865b5d04f7091e46d9320432

@@ -2884,7 +2884,7 @@ category_theory.equivalence:
   comment:
     message: depends on obviously and slice tactic
   mathlib4_file: Mathlib/CategoryTheory/Equivalence.lean
-  mathlib4_pr: 1287
+  mathlib4_pr: 2109
   ported: false
   source:
     commit: 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
@@ -6492,7 +6492,12 @@ data.set.lattice:
     commit: b86832321b586c6ac23ef8cdef6a7a27e42b13bd
     repo: leanprover-community/mathlib
 data.set.mul_antidiagonal:
+  mathlib4_file: Mathlib/Data/Set/MulAntidiagonal.lean
+  mathlib4_pr: 2152
   ported: false
+  source:
+    commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+    repo: leanprover-community/mathlib
 data.set.n_ary:
   mathlib4_file: Mathlib/Data/Set/NAry.lean
   mathlib4_pr: 969
