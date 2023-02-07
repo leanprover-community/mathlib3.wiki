@@ -402,7 +402,8 @@ algebra.order.sub.basic: Yes mathlib4#936 10b4e499f43088dd3bb7b5796184ad5216648a
 algebra.order.sub.canonical: Yes mathlib4#814 62a5626868683c104774de8d85b9855234ac807c
 algebra.order.sub.defs: Yes mathlib4#732 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 algebra.order.sub.with_top: Yes mathlib4#932 10b4e499f43088dd3bb7b5796184ad5216648ab1
-algebra.order.to_interval_mod: No Would be nice to finish mathlib3#17743 first
+algebra.order.to_interval_mod: No mathlib4#2148 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+  Would be nice to finish mathlib3#17743 first
 algebra.order.upper_lower: No mathlib4#2008 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 algebra.order.with_zero: Yes mathlib4#903 655994e298904d7e5bbd1e18c95defd7b543eb94
 algebra.order.zero_le_one: Yes mathlib4#893 07fee0ca54c320250c98bacf31ca5f288b2bcbe2
@@ -1888,7 +1889,7 @@ group_theory.commuting_probability: 'No'
 group_theory.complement: 'No'
 group_theory.congruence: Yes mathlib4#1316 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
 group_theory.coset: Yes mathlib4#1874 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-group_theory.divisible: 'No'
+group_theory.divisible: No mathlib4#2149 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 group_theory.double_coset: Yes mathlib4#2076 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 group_theory.eckmann_hilton: Yes mathlib4#626 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
 group_theory.exponent: 'No'

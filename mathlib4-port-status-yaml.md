@@ -1662,7 +1662,12 @@ algebra.order.sub.with_top:
 algebra.order.to_interval_mod:
   comment:
     message: Would be nice to finish mathlib3#17743 first
+  mathlib4_file: Mathlib/Algebra/Order/ToIntervalMod.lean
+  mathlib4_pr: 2148
   ported: false
+  source:
+    commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+    repo: leanprover-community/mathlib
 algebra.order.upper_lower:
   mathlib4_file: Mathlib/Algebra/Order/UpperLower.lean
   mathlib4_pr: 2008
@@ -7043,7 +7048,12 @@ group_theory.coset:
     commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
     repo: leanprover-community/mathlib
 group_theory.divisible:
+  mathlib4_file: Mathlib/GroupTheory/Divisible.lean
+  mathlib4_pr: 2149
   ported: false
+  source:
+    commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+    repo: leanprover-community/mathlib
 group_theory.double_coset:
   mathlib4_file: Mathlib/GroupTheory/DoubleCoset.lean
   mathlib4_pr: 2076
