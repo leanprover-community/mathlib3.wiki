@@ -424,6 +424,7 @@ algebra.direct_sum.internal:
 algebra.direct_sum.module:
   ported: false
 algebra.direct_sum.ring:
+  mathlib4_file: Mathlib/Algebra/DirectSum/Ring.lean
   mathlib4_pr: 1968
   ported: false
   source:
@@ -1383,6 +1384,7 @@ algebra.order.hom.monoid:
     commit: 3342d1b2178381196f818146ff79bc0e7ccd9e2d
     repo: leanprover-community/mathlib
 algebra.order.hom.ring:
+  mathlib4_file: Mathlib/Algebra/Order/Hom/Ring.lean
   mathlib4_pr: 1482
   ported: false
   source:
@@ -1407,6 +1409,7 @@ algebra.order.lattice_group:
     commit: 10b4e499f43088dd3bb7b5796184ad5216648ab1
     repo: leanprover-community/mathlib
 algebra.order.module:
+  mathlib4_file: Mathlib/Algebra/Order/Module.lean
   mathlib4_pr: 1573
   ported: false
   source:
@@ -1529,6 +1532,7 @@ algebra.order.nonneg.field:
 algebra.order.nonneg.ring:
   comment:
     message: Blocked by difficult to diagnose timeout
+  mathlib4_file: Mathlib/Algebra/Order/Nonneg/Ring.lean
   mathlib4_pr: 1260
   ported: false
   source:
@@ -1660,6 +1664,7 @@ algebra.order.to_interval_mod:
     message: Would be nice to finish mathlib3#17743 first
   ported: false
 algebra.order.upper_lower:
+  mathlib4_file: Mathlib/Algebra/Order/UpperLower.lean
   mathlib4_pr: 2008
   ported: false
   source:
@@ -1776,6 +1781,7 @@ algebra.ring.basic:
     commit: 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
     repo: leanprover-community/mathlib
 algebra.ring.boolean_ring:
+  mathlib4_file: Mathlib/Algebra/Ring/BooleanRing.lean
   mathlib4_pr: 2104
   ported: false
   source:
@@ -2872,6 +2878,7 @@ category_theory.eq_to_hom:
 category_theory.equivalence:
   comment:
     message: depends on obviously and slice tactic
+  mathlib4_file: Mathlib/CategoryTheory/Equivalence.lean
   mathlib4_pr: 1287
   ported: false
   source:
@@ -3506,6 +3513,7 @@ combinatorics.colex:
     commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
     repo: leanprover-community/mathlib
 combinatorics.composition:
+  mathlib4_file: Mathlib/Combinatorics/Composition.lean
   mathlib4_pr: 2043
   ported: false
   source:
@@ -3527,6 +3535,7 @@ combinatorics.double_counting:
     commit: 1126441d6bccf98c81214a0780c73d499f6721fe
     repo: leanprover-community/mathlib
 combinatorics.hales_jewett:
+  mathlib4_file: Mathlib/Combinatorics/HalesJewett.lean
   mathlib4_pr: 1704
   ported: false
   source:
@@ -3669,6 +3678,7 @@ combinatorics.simple_graph.acyclic:
 combinatorics.simple_graph.adj_matrix:
   ported: false
 combinatorics.simple_graph.basic:
+  mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Basic.lean
   mathlib4_pr: 1883
   ported: false
   source:
@@ -3701,6 +3711,7 @@ combinatorics.simple_graph.regularity.bound:
 combinatorics.simple_graph.regularity.energy:
   ported: false
 combinatorics.simple_graph.regularity.equitabilise:
+  mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Regularity/Equitabilise.lean
   mathlib4_pr: 2087
   ported: false
   source:
@@ -3743,6 +3754,7 @@ computability.epsilon_NFA:
 computability.halting:
   ported: false
 computability.language:
+  mathlib4_file: Mathlib/Computability/Language.lean
   mathlib4_pr: 1453
   ported: false
   source:
@@ -3763,6 +3775,7 @@ computability.tm_computable:
 computability.tm_to_partrec:
   ported: false
 computability.turing_machine:
+  mathlib4_file: Mathlib/Computability/TuringMachine.lean
   mathlib4_pr: 2125
   ported: false
   source:
@@ -3830,6 +3843,7 @@ control.functor.multivariate:
     commit: 008205aa645b3f194c1da47025c5f110c8406eab
     repo: leanprover-community/mathlib
 control.lawful_fix:
+  mathlib4_file: Mathlib/Control/LawfulFix.lean
   mathlib4_pr: 1739
   ported: false
   source:
@@ -3913,6 +3927,7 @@ data.W.constructions:
     commit: 861a26926586cd46ff80264d121cdb6fa0e35cc1
     repo: leanprover-community/mathlib
 data.analysis.filter:
+  mathlib4_file: Mathlib/Data/Analysis/Filter.lean
   mathlib4_pr: 1918
   ported: false
   source:
@@ -4389,6 +4404,7 @@ data.finset.sum:
     commit: 9003f28797c0664a49e4179487267c494477d853
     repo: leanprover-community/mathlib
 data.finset.sups:
+  mathlib4_file: Mathlib/Data/Finset/Sups.lean
   mathlib4_pr: 1663
   ported: false
   source:
@@ -4404,6 +4420,7 @@ data.finsupp.alist:
     commit: 59694bd07f0a39c5beccba34bd9f413a160782bf
     repo: leanprover-community/mathlib
 data.finsupp.antidiagonal:
+  mathlib4_file: Mathlib/Data/Finsupp/Antidiagonal.lean
   mathlib4_pr: 2142
   ported: false
   source:
@@ -5014,6 +5031,7 @@ data.list.func:
     commit: aba57d4d3dae35460225919dcd82fe91355162f9
     repo: leanprover-community/mathlib
 data.list.indexes:
+  mathlib4_file: Mathlib/Data/List/Indexes.lean
   mathlib4_pr: 1812
   ported: false
   source:
@@ -5027,6 +5045,7 @@ data.list.infix:
     commit: 6d0adfa76594f304b4650d098273d4366edeb61b
     repo: leanprover-community/mathlib
 data.list.intervals:
+  mathlib4_file: Mathlib/Data/List/Intervals.lean
   mathlib4_pr: 1479
   ported: false
   source:
@@ -5482,6 +5501,7 @@ data.nat.choose.cast:
 data.nat.choose.central:
   comment:
     message: depends on the decide! tactic
+  mathlib4_file: Mathlib/Data/Nat/Choose/Central.lean
   mathlib4_pr: 2140
   ported: false
   source:
@@ -5787,6 +5807,7 @@ data.option.n_ary:
     commit: 2258b40dacd2942571c8ce136215350c702dc78f
     repo: leanprover-community/mathlib
 data.ordmap.ordnode:
+  mathlib4_file: Mathlib/Data/Ordmap/Ordnode.lean
   mathlib4_pr: 1455
   ported: false
   source:
@@ -5820,12 +5841,14 @@ data.pfunctor.multivariate.M:
 data.pfunctor.multivariate.W:
   ported: false
 data.pfunctor.multivariate.basic:
+  mathlib4_file: Mathlib/Data/PFunctor/Multivariate/Basic.lean
   mathlib4_pr: 1835
   ported: false
   source:
     commit: e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
     repo: leanprover-community/mathlib
 data.pfunctor.univariate.M:
+  mathlib4_file: Mathlib/Data/PFunctor/Univariate/M.lean
   mathlib4_pr: 1834
   ported: false
   source:
@@ -6240,6 +6263,7 @@ data.seq.parallel:
 data.seq.seq:
   comment:
     message: merge mathlib#18284 first
+  mathlib4_file: Mathlib/Data/Seq/Seq.lean
   mathlib4_pr: 1808
   ported: false
   source:
@@ -6642,6 +6666,7 @@ data.stream.init:
     commit: 207cfac9fcd06138865b5d04f7091e46d9320432
     repo: leanprover-community/mathlib
 data.string.basic:
+  mathlib4_file: Mathlib/Data/String/Basic.lean
   mathlib4_pr: 1054
   ported: false
   source:
@@ -6740,6 +6765,7 @@ data.vector.zip:
     commit: 1126441d6bccf98c81214a0780c73d499f6721fe
     repo: leanprover-community/mathlib
 data.vector3:
+  mathlib4_file: Mathlib/Data/Vector3.lean
   mathlib4_pr: 1204
   ported: false
   source:
@@ -6992,6 +7018,7 @@ group_theory.archimedean:
 group_theory.commensurable:
   ported: false
 group_theory.commutator:
+  mathlib4_file: Mathlib/GroupTheory/Commutator.lean
   mathlib4_pr: 2143
   ported: false
   source:
@@ -7485,6 +7512,7 @@ linear_algebra.alternating:
 linear_algebra.annihilating_polynomial:
   ported: false
 linear_algebra.basic:
+  mathlib4_file: Mathlib/LinearAlgebra/Basic.lean
   mathlib4_pr: 1979
   ported: false
   source:
@@ -7783,6 +7811,7 @@ logic.equiv.array:
   comment:
     message: currently contains `d_array`s which I believe are not in Lean 4; maybe
       see `data.array.lemmas` above?
+  mathlib4_file: Mathlib/Logic/Equiv/Array.lean
   mathlib4_pr: 1733
   ported: false
   source:
@@ -8681,6 +8710,7 @@ order.filter.extr:
 order.filter.filter_product:
   ported: false
 order.filter.germ:
+  mathlib4_file: Mathlib/Order/Filter/Germ.lean
   mathlib4_pr: 1799
   ported: false
   source:
@@ -8882,6 +8912,7 @@ order.initial_seg:
     commit: ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
     repo: leanprover-community/mathlib
 order.interval:
+  mathlib4_file: Mathlib/Order/Interval.lean
   mathlib4_pr: 1272
   ported: false
   source:
@@ -8911,6 +8942,7 @@ order.lattice_intervals:
     commit: d012cd09a9b256d870751284dd6a29882b0be105
     repo: leanprover-community/mathlib
 order.liminf_limsup:
+  mathlib4_file: Mathlib/Order/LiminfLimsup.lean
   mathlib4_pr: 2078
   ported: false
   source:
@@ -9451,6 +9483,7 @@ ring_theory.nilpotent:
 ring_theory.noetherian:
   ported: false
 ring_theory.non_unital_subsemiring.basic:
+  mathlib4_file: Mathlib/RingTheory/NonUnitalSubsemiring/Basic.lean
   mathlib4_pr: 1774
   ported: false
   source:
@@ -9468,6 +9501,7 @@ ring_theory.norm:
 ring_theory.nullstellensatz:
   ported: false
 ring_theory.ore_localization.basic:
+  mathlib4_file: Mathlib/RingTheory/OreLocalization/Basic.lean
   mathlib4_pr: 1964
   ported: false
   source:
@@ -9559,6 +9593,7 @@ ring_theory.roots_of_unity:
 ring_theory.simple_module:
   ported: false
 ring_theory.subring.basic:
+  mathlib4_file: Mathlib/RingTheory/Subring/Basic.lean
   mathlib4_pr: 1945
   ported: false
   source:
@@ -9639,6 +9674,7 @@ ring_theory.witt_vector.verschiebung:
 ring_theory.witt_vector.witt_polynomial:
   ported: false
 set_theory.cardinal.basic:
+  mathlib4_file: Mathlib/SetTheory/Cardinal/Basic.lean
   mathlib4_pr: 2084
   ported: false
   source:
@@ -9676,6 +9712,7 @@ set_theory.game.ordinal:
 set_theory.game.pgame:
   comment:
     message: Contains a local tactic `pgame_wf_tac`
+  mathlib4_file: Mathlib/SetTheory/Game/Pgame.lean
   mathlib4_pr: 1512
   ported: false
   source:
@@ -9713,6 +9750,7 @@ set_theory.surreal.basic:
 set_theory.surreal.dyadic:
   ported: false
 set_theory.zfc.basic:
+  mathlib4_file: Mathlib/SetTheory/ZFC/Basic.lean
   mathlib4_pr: 1215
   ported: false
   source:
@@ -9800,6 +9838,7 @@ topology.algebra.module.weak_dual:
 topology.algebra.monoid:
   ported: false
 topology.algebra.mul_action:
+  mathlib4_file: Mathlib/Topology/Algebra/MulAction.lean
   mathlib4_pr: 2013
   ported: false
   source:
@@ -9864,6 +9903,7 @@ topology.algebra.order.left_right:
     commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
     repo: leanprover-community/mathlib
 topology.algebra.order.left_right_lim:
+  mathlib4_file: Mathlib/Topology/Algebra/Order/LeftRightLim.lean
   mathlib4_pr: 2131
   ported: false
   source:
@@ -9904,6 +9944,7 @@ topology.algebra.polynomial:
 topology.algebra.ring:
   ported: false
 topology.algebra.semigroup:
+  mathlib4_file: Mathlib/Topology/Algebra/Semigroup.lean
   mathlib4_pr: 2080
   ported: false
   source:
@@ -10008,6 +10049,7 @@ topology.category.TopCommRing:
 topology.category.UniformSpace:
   ported: false
 topology.compact_open:
+  mathlib4_file: Mathlib/Topology/CompactOpen.lean
   mathlib4_pr: 2123
   ported: false
   source:
@@ -10099,6 +10141,7 @@ topology.fiber_bundle.is_homeomorphic_trivial_bundle:
 topology.fiber_bundle.trivialization:
   ported: false
 topology.filter:
+  mathlib4_file: Mathlib/Topology/Filter.lean
   mathlib4_pr: 2117
   ported: false
   source:
@@ -10187,6 +10230,7 @@ topology.local_homeomorph:
 topology.locally_constant.algebra:
   ported: false
 topology.locally_constant.basic:
+  mathlib4_file: Mathlib/Topology/LocallyConstant/Basic.lean
   mathlib4_pr: 2141
   ported: false
   source:
@@ -10297,6 +10341,7 @@ topology.order.basic:
     commit: b363547b3113d350d053abdf2884e9850a56b205
     repo: leanprover-community/mathlib
 topology.order.hom.basic:
+  mathlib4_file: Mathlib/Topology/Order/Hom/Basic.lean
   mathlib4_pr: 2138
   ported: false
   source:
@@ -10328,6 +10373,7 @@ topology.paracompact:
     commit: 2705404e701abc6b3127da906f40bae062a169c9
     repo: leanprover-community/mathlib
 topology.partial:
+  mathlib4_file: Mathlib/Topology/Partial.lean
   mathlib4_pr: 2081
   ported: false
   source:
@@ -10362,6 +10408,7 @@ topology.sets.closeds:
 topology.sets.compacts:
   ported: false
 topology.sets.opens:
+  mathlib4_file: Mathlib/Topology/Sets/Opens.lean
   mathlib4_pr: 2118
   ported: false
   source:
@@ -10424,6 +10471,7 @@ topology.sober:
     commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
     repo: leanprover-community/mathlib
 topology.spectral.hom:
+  mathlib4_file: Mathlib/Topology/Spectral/Hom.lean
   mathlib4_pr: 2127
   ported: false
   source:
@@ -10490,6 +10538,7 @@ topology.uniform_space.completion:
 topology.uniform_space.equicontinuity:
   ported: false
 topology.uniform_space.equiv:
+  mathlib4_file: Mathlib/Topology/UniformSpace/Equiv.lean
   mathlib4_pr: 2092
   ported: false
   source:
