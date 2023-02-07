@@ -6877,6 +6877,8 @@ number_theory.prime_counting:
 number_theory.primes_congruent_one:
   ported: false
 number_theory.primorial:
+  mathlib3_hash: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+  mathlib4_pr: 2137
   ported: false
 number_theory.pythagorean_triples:
   ported: false
@@ -8594,8 +8596,9 @@ topology.shrinking_lemma:
   ported: true
 topology.sober:
   mathlib3_hash: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+  mathlib4_file: Mathlib/Topology/Sober.lean
   mathlib4_pr: 2134
-  ported: false
+  ported: true
 topology.spectral.hom:
   mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
   mathlib4_pr: 2127
