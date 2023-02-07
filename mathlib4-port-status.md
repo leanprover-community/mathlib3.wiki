@@ -1883,7 +1883,7 @@ geometry.manifold.whitney_embedding: 'No'
 group_theory.abelianization: 'No'
 group_theory.archimedean: Yes mathlib4#1856 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 group_theory.commensurable: 'No'
-group_theory.commutator: 'No'
+group_theory.commutator: No mathlib4#2143 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 group_theory.commuting_probability: 'No'
 group_theory.complement: 'No'
 group_theory.congruence: Yes mathlib4#1316 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
@@ -2336,7 +2336,7 @@ number_theory.padics.ring_homs: 'No'
 number_theory.pell: 'No'
 number_theory.prime_counting: 'No'
 number_theory.primes_congruent_one: 'No'
-number_theory.primorial: No mathlib4#2137 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+number_theory.primorial: Yes mathlib4#2137 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 number_theory.pythagorean_triples: 'No'
 number_theory.ramification_inertia: 'No'
 number_theory.sum_four_squares: 'No'

@@ -5708,6 +5708,8 @@ group_theory.archimedean:
 group_theory.commensurable:
   ported: false
 group_theory.commutator:
+  mathlib3_hash: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+  mathlib4_pr: 2143
   ported: false
 group_theory.commuting_probability:
   ported: false
@@ -6881,8 +6883,9 @@ number_theory.primes_congruent_one:
   ported: false
 number_theory.primorial:
   mathlib3_hash: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+  mathlib4_file: Mathlib/NumberTheory/Primorial.lean
   mathlib4_pr: 2137
-  ported: false
+  ported: true
 number_theory.pythagorean_triples:
   ported: false
 number_theory.ramification_inertia:
