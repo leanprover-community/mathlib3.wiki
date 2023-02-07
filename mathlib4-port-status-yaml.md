@@ -2299,8 +2299,9 @@ category_theory.bicategory.basic:
   comment:
     message: depends on slice tactic
   mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+  mathlib4_file: Mathlib/CategoryTheory/Bicategory/Basic.lean
   mathlib4_pr: 2126
-  ported: false
+  ported: true
 category_theory.bicategory.coherence:
   ported: false
 category_theory.bicategory.coherence_tactic:
@@ -8097,8 +8098,9 @@ topology.algebra.order.compact:
   ported: true
 topology.algebra.order.extend_from:
   mathlib3_hash: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+  mathlib4_file: Mathlib/Topology/Algebra/Order/ExtendFrom.lean
   mathlib4_pr: 2128
-  ported: false
+  ported: true
 topology.algebra.order.extr_closure:
   mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
   mathlib4_file: Mathlib/Topology/Algebra/Order/ExtrClosure.lean
@@ -8267,8 +8269,9 @@ topology.continuous_function.bounded:
   ported: false
 topology.continuous_function.cocompact_map:
   mathlib3_hash: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+  mathlib4_file: Mathlib/Topology/ContinuousFunction/CocompactMap.lean
   mathlib4_pr: 2130
-  ported: false
+  ported: true
 topology.continuous_function.compact:
   ported: false
 topology.continuous_function.ideals:
@@ -8494,8 +8497,9 @@ topology.order.hom.esakia:
   ported: false
 topology.order.lattice:
   mathlib3_hash: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+  mathlib4_file: Mathlib/Topology/Order/Lattice.lean
   mathlib4_pr: 2129
-  ported: false
+  ported: true
 topology.order.lower_topology:
   ported: false
 topology.order.priestley:
