@@ -4131,7 +4131,7 @@ data.list.destutter:
   mathlib4_pr: 1466
   ported: true
 data.list.duplicate:
-  mathlib3_hash: 7b78d1776212a91ecc94cf601f83bdcc46b04213
+  mathlib3_hash: f694c7dead66f5d4c80f446c796a5aad14707f0e
   mathlib4_file: Mathlib/Data/List/Duplicate.lean
   mathlib4_pr: 1465
   ported: true
@@ -4194,7 +4194,7 @@ data.list.nat_antidiagonal:
   mathlib4_pr: 1474
   ported: true
 data.list.nodup:
-  mathlib3_hash: dd71334db81d0bd444af1ee339a29298bef40734
+  mathlib3_hash: f694c7dead66f5d4c80f446c796a5aad14707f0e
   mathlib4_file: Mathlib/Data/List/Nodup.lean
   mathlib4_pr: 433
   ported: true
@@ -4213,7 +4213,7 @@ data.list.of_fn:
 data.list.pairwise:
   comment:
     message: ad hoc port exists
-  mathlib3_hash: dd71334db81d0bd444af1ee339a29298bef40734
+  mathlib3_hash: f694c7dead66f5d4c80f446c796a5aad14707f0e
   mathlib4_file: Mathlib/Data/List/Pairwise.lean
   mathlib4_pr: 429
   ported: true
@@ -4272,7 +4272,7 @@ data.list.sigma:
   mathlib4_pr: 1493
   ported: true
 data.list.sort:
-  mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
+  mathlib3_hash: f694c7dead66f5d4c80f446c796a5aad14707f0e
   mathlib4_file: Mathlib/Data/List/Sort.lean
   mathlib4_pr: 1632
   ported: true
@@ -4333,7 +4333,7 @@ data.multiset.basic:
   mathlib4_pr: 429
   ported: true
 data.multiset.bind:
-  mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
+  mathlib3_hash: f694c7dead66f5d4c80f446c796a5aad14707f0e
   mathlib4_file: Mathlib/Data/Multiset/Bind.lean
   mathlib4_pr: 1537
   ported: true
@@ -4386,7 +4386,7 @@ data.multiset.nat_antidiagonal:
 data.multiset.nodup:
   comment:
     message: ad hoc port exists
-  mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
+  mathlib3_hash: f694c7dead66f5d4c80f446c796a5aad14707f0e
   mathlib4_file: Mathlib/Data/Multiset/Nodup.lean
   mathlib4_pr: 429
   ported: true
@@ -5311,7 +5311,7 @@ data.set.pointwise.iterate:
   mathlib4_pr: 1563
   ported: true
 data.set.pointwise.list_of_fn:
-  mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
+  mathlib3_hash: f694c7dead66f5d4c80f446c796a5aad14707f0e
   mathlib4_file: Mathlib/Data/Set/Pointwise/ListOfFn.lean
   mathlib4_pr: 1634
   ported: true

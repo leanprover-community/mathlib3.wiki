@@ -1435,7 +1435,7 @@ data.list.dedup: Yes mathlib4#1460 f694c7dead66f5d4c80f446c796a5aad14707f0e
 data.list.default: 'No'
 data.list.defs: Yes mathlib4#112 1fc36cc9c8264e6e81253f88be7fb2cb6c92d76a
 data.list.destutter: Yes mathlib4#1466 7b78d1776212a91ecc94cf601f83bdcc46b04213
-data.list.duplicate: Yes mathlib4#1465 7b78d1776212a91ecc94cf601f83bdcc46b04213
+data.list.duplicate: Yes mathlib4#1465 f694c7dead66f5d4c80f446c796a5aad14707f0e
 data.list.fin_range: Yes mathlib4#1635 9003f28797c0664a49e4179487267c494477d853
 data.list.forall2: Yes mathlib4#1359 5a3e819569b0f12cbec59d740a2613018e7b8eec
 data.list.func: Yes mathlib4#1048 aba57d4d3dae35460225919dcd82fe91355162f9
@@ -1448,11 +1448,11 @@ data.list.lemmas: Yes mathlib4#1351 6d0adfa76594f304b4650d098273d4366edeb61b
 data.list.lex: Yes mathlib4#672 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 data.list.min_max: Yes mathlib4#1352 6d0adfa76594f304b4650d098273d4366edeb61b
 data.list.nat_antidiagonal: Yes mathlib4#1474 7b78d1776212a91ecc94cf601f83bdcc46b04213
-data.list.nodup: Yes mathlib4#433 dd71334db81d0bd444af1ee339a29298bef40734
+data.list.nodup: Yes mathlib4#433 f694c7dead66f5d4c80f446c796a5aad14707f0e
 data.list.nodup_equiv_fin: Yes mathlib4#1640 008205aa645b3f194c1da47025c5f110c8406eab
 data.list.of_fn: Yes mathlib4#1630 fd838fdf07a83ca89fb66d30bebf6f0e02908c3f Would
   be nice to finish mathlib3#18192 first
-data.list.pairwise: Yes mathlib4#429 dd71334db81d0bd444af1ee339a29298bef40734 ad hoc
+data.list.pairwise: Yes mathlib4#429 f694c7dead66f5d4c80f446c796a5aad14707f0e ad hoc
   port exists
 data.list.palindrome: Yes mathlib4#1356 5a3e819569b0f12cbec59d740a2613018e7b8eec
 data.list.perm: Yes mathlib4#56 7b78d1776212a91ecc94cf601f83bdcc46b04213 mathlib4#1478
@@ -1466,7 +1466,7 @@ data.list.rdrop: Yes mathlib4#1382 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
 data.list.rotate: Yes mathlib4#1490 ccad6d5093bd2f5c6ca621fc74674cce51355af6
 data.list.sections: Yes mathlib4#1381 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
 data.list.sigma: Yes mathlib4#1493 ccad6d5093bd2f5c6ca621fc74674cce51355af6
-data.list.sort: Yes mathlib4#1632 9003f28797c0664a49e4179487267c494477d853
+data.list.sort: Yes mathlib4#1632 f694c7dead66f5d4c80f446c796a5aad14707f0e
 data.list.sublists: Yes mathlib4#1494 ccad6d5093bd2f5c6ca621fc74674cce51355af6
 data.list.tfae: Yes mathlib4#1354 5a3e819569b0f12cbec59d740a2613018e7b8eec
 data.list.zip: Yes mathlib4#1416 134625f523e737f650a6ea7f0c82a6177e45e622
@@ -1484,7 +1484,7 @@ data.mllist: No probably not needed
 data.multiset.antidiagonal: Yes mathlib4#1562 9003f28797c0664a49e4179487267c494477d853
 data.multiset.basic: Yes mathlib4#429 ccad6d5093bd2f5c6ca621fc74674cce51355af6 mathlib4#1491
   ; ad hoc port exists
-data.multiset.bind: Yes mathlib4#1537 9003f28797c0664a49e4179487267c494477d853
+data.multiset.bind: Yes mathlib4#1537 f694c7dead66f5d4c80f446c796a5aad14707f0e
 data.multiset.dedup: Yes mathlib4#1541 9003f28797c0664a49e4179487267c494477d853
 data.multiset.default: 'No'
 data.multiset.finset_ops: Yes mathlib4#1547 9003f28797c0664a49e4179487267c494477d853
@@ -1496,7 +1496,7 @@ data.multiset.interval: 'No'
 data.multiset.lattice: Yes mathlib4#1556 9003f28797c0664a49e4179487267c494477d853
 data.multiset.locally_finite: Yes mathlib4#1980 59694bd07f0a39c5beccba34bd9f413a160782bf
 data.multiset.nat_antidiagonal: Yes mathlib4#1561 9003f28797c0664a49e4179487267c494477d853
-data.multiset.nodup: Yes mathlib4#429 9003f28797c0664a49e4179487267c494477d853 ad
+data.multiset.nodup: Yes mathlib4#429 f694c7dead66f5d4c80f446c796a5aad14707f0e ad
   hoc port exists
 data.multiset.pi: Yes mathlib4#1551 9003f28797c0664a49e4179487267c494477d853
 data.multiset.powerset: Yes mathlib4#1544 9003f28797c0664a49e4179487267c494477d853
@@ -1749,7 +1749,7 @@ data.set.pointwise.big_operators: Yes mathlib4#1651 008205aa645b3f194c1da47025c5
 data.set.pointwise.finite: Yes mathlib4#1844 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 data.set.pointwise.interval: Yes mathlib4#1481 59694bd07f0a39c5beccba34bd9f413a160782bf
 data.set.pointwise.iterate: Yes mathlib4#1563 9003f28797c0664a49e4179487267c494477d853
-data.set.pointwise.list_of_fn: Yes mathlib4#1634 9003f28797c0664a49e4179487267c494477d853
+data.set.pointwise.list_of_fn: Yes mathlib4#1634 f694c7dead66f5d4c80f446c796a5aad14707f0e
 data.set.pointwise.smul: Yes mathlib4#1473 7b78d1776212a91ecc94cf601f83bdcc46b04213
   Only minor fixes to to_additive required
 data.set.pointwise.support: Yes mathlib4#1915 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
