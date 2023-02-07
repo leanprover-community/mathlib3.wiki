@@ -333,7 +333,7 @@ algebra.ne_zero: Yes mathlib4#557 f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
 algebra.opposites: Yes mathlib4#644 7a89b1aed52bcacbcc4a8ad515e72c5c07268940
 algebra.order.absolute_value: Yes mathlib4#974 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 algebra.order.algebra: 'No'
-algebra.order.archimedean: Yes mathlib4#1462 e001509c11c4d0f549d91d89da95b4a0b43c714f
+algebra.order.archimedean: Yes mathlib4#1462 6f413f3f7330b94c92a5a27488fdc74e6d483a78
 algebra.order.chebyshev: 'No'
 algebra.order.complete_field: 'No'
 algebra.order.euclidean_absolute_value: Yes mathlib4#1267 422e70f7ce183d2900c586a8cda8381e788a0c62
@@ -1532,7 +1532,7 @@ data.nat.cast.with_top: Yes mathlib4#1019 ee0c179cd3c8a45aa5bffbf1b41d8dbede4528
 data.nat.choose.basic: Yes mathlib4#1073 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
 data.nat.choose.bounds: Yes mathlib4#1139 550b58538991c8977703fdeb7c9d51a5aa27df11
 data.nat.choose.cast: 'No'
-data.nat.choose.central: No mathlib4#2140 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+data.nat.choose.central: Yes mathlib4#2140 0a0ec35061ed9960bf0e7ffb0335f44447b58977
   depends on the decide! tactic
 data.nat.choose.default: 'No'
 data.nat.choose.dvd: Yes mathlib4#1221 207cfac9fcd06138865b5d04f7091e46d9320432

@@ -1216,7 +1216,7 @@ algebra.order.archimedean:
   mathlib4_pr: 1462
   ported: true
   source:
-    commit: e001509c11c4d0f549d91d89da95b4a0b43c714f
+    commit: 6f413f3f7330b94c92a5a27488fdc74e6d483a78
     repo: leanprover-community/mathlib
 algebra.order.chebyshev:
   ported: false
@@ -5513,7 +5513,7 @@ data.nat.choose.central:
     message: depends on the decide! tactic
   mathlib4_file: Mathlib/Data/Nat/Choose/Central.lean
   mathlib4_pr: 2140
-  ported: false
+  ported: true
   source:
     commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
     repo: leanprover-community/mathlib
