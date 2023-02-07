@@ -128,7 +128,7 @@ algebra.big_operators.multiset.basic:
   mathlib4_pr: 1526
   ported: true
 algebra.big_operators.multiset.lemmas:
-  mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
+  mathlib3_hash: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
   mathlib4_file: Mathlib/Algebra/BigOperators/Multiset/Lemmas.lean
   mathlib4_pr: 1536
   ported: true
@@ -309,7 +309,7 @@ algebra.char_zero.defs:
   mathlib4_pr: 661
   ported: true
 algebra.char_zero.infinite:
-  mathlib3_hash: 509de852e1de55e1efa8eacfa11df0823f26f226
+  mathlib3_hash: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
   mathlib4_file: Mathlib/Algebra/CharZero/Infinite.lean
   mathlib4_pr: 1694
   ported: true
@@ -402,7 +402,7 @@ algebra.euclidean_domain.defs:
   mathlib4_pr: 871
   ported: true
 algebra.euclidean_domain.instances:
-  mathlib3_hash: cf9386b56953fb40904843af98b7a80757bbe7f9
+  mathlib3_hash: e1bccd6e40ae78370f01659715d3c948716e3b7e
   mathlib4_file: Mathlib/Algebra/EuclideanDomain/Instances.lean
   mathlib4_pr: 959
   ported: true
@@ -1032,7 +1032,7 @@ algebra.order.field.power:
   mathlib4_pr: 1256
   ported: true
 algebra.order.floor:
-  mathlib3_hash: 1e05171a5e8cf18d98d9cf7b207540acb044acae
+  mathlib3_hash: afdb43429311b885a7988ea15d0bac2aac80f69c
   mathlib4_file: Mathlib/Algebra/Order/Floor.lean
   mathlib4_pr: 1304
   ported: true
@@ -3368,12 +3368,12 @@ data.bool.basic:
   mathlib4_pr: 534
   ported: true
 data.bool.count:
-  mathlib3_hash: 2445c98ae4b87eabebdde552593519b9b6dc350c
+  mathlib3_hash: 8631e2d5ea77f6c13054d9151d82b83069680cb1
   mathlib4_file: Mathlib/Data/Bool/Count.lean
   mathlib4_pr: 1761
   ported: true
 data.bool.set:
-  mathlib3_hash: cf9386b56953fb40904843af98b7a80757bbe7f9
+  mathlib3_hash: ed60ee25ed00d7a62a0d1e5808092e1324cee451
   mathlib4_file: Mathlib/Data/Bool/Set.lean
   mathlib4_pr: 960
   ported: true
@@ -3798,7 +3798,7 @@ data.fintype.big_operators:
   mathlib4_pr: 1742
   ported: true
 data.fintype.card:
-  mathlib3_hash: 509de852e1de55e1efa8eacfa11df0823f26f226
+  mathlib3_hash: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
   mathlib4_file: Mathlib/Data/Fintype/Card.lean
   mathlib4_pr: 1668
   ported: true
@@ -3931,7 +3931,7 @@ data.int.associated:
   mathlib4_pr: 1195
   ported: true
 data.int.basic:
-  mathlib3_hash: 2258b40dacd2942571c8ce136215350c702dc78f
+  mathlib3_hash: e1bccd6e40ae78370f01659715d3c948716e3b7e
   mathlib4_file: Mathlib/Data/Int/Basic.lean
   mathlib4_pr: 23
   ported: true
@@ -3981,7 +3981,7 @@ data.int.div:
   mathlib4_pr: 1011
   ported: true
 data.int.dvd.basic:
-  mathlib3_hash: fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
+  mathlib3_hash: e1bccd6e40ae78370f01659715d3c948716e3b7e
   mathlib4_file: Mathlib/Data/Int/Dvd/Basic.lean
   mathlib4_pr: 996
   ported: true
@@ -4404,7 +4404,7 @@ data.multiset.powerset:
   mathlib4_pr: 1544
   ported: true
 data.multiset.range:
-  mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
+  mathlib3_hash: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
   mathlib4_file: Mathlib/Data/Multiset/Range.lean
   mathlib4_pr: 1528
   ported: true
@@ -4572,7 +4572,7 @@ data.nat.fib:
   mathlib4_pr: 1644
   ported: true
 data.nat.gcd.basic:
-  mathlib3_hash: cf9386b56953fb40904843af98b7a80757bbe7f9
+  mathlib3_hash: a47cda9662ff3925c6df271090b5808adbca5b46
   mathlib4_file: Mathlib/Data/Nat/GCD/Basic.lean
   mathlib4_pr: 1183
   ported: true
@@ -4978,7 +4978,7 @@ data.rat.encodable:
   mathlib4_pr: 1569
   ported: true
 data.rat.floor:
-  mathlib3_hash: 134625f523e737f650a6ea7f0c82a6177e45e622
+  mathlib3_hash: e1bccd6e40ae78370f01659715d3c948716e3b7e
   mathlib4_file: Mathlib/Data/Rat/Floor.lean
   mathlib4_pr: 1418
   ported: true
@@ -5152,7 +5152,7 @@ data.set.countable:
 data.set.default:
   ported: false
 data.set.enumerate:
-  mathlib3_hash: ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
+  mathlib3_hash: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
   mathlib4_file: Mathlib/Data/Set/Enumerate.lean
   mathlib4_pr: 1041
   ported: true
@@ -5232,7 +5232,7 @@ data.set.intervals.ord_connected:
   mathlib4_pr: 1186
   ported: true
 data.set.intervals.ord_connected_component:
-  mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
+  mathlib3_hash: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
   mathlib4_file: Mathlib/Data/Set/Intervals/OrdConnectedComponent.lean
   mathlib4_pr: 1303
   ported: true
@@ -5299,7 +5299,7 @@ data.set.pointwise.big_operators:
   mathlib4_pr: 1651
   ported: true
 data.set.pointwise.finite:
-  mathlib3_hash: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
+  mathlib3_hash: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
   mathlib4_file: Mathlib/Data/Set/Pointwise/Finite.lean
   mathlib4_pr: 1844
   ported: true
@@ -5531,7 +5531,7 @@ dynamics.ergodic.ergodic:
 dynamics.ergodic.measure_preserving:
   ported: false
 dynamics.fixed_points.basic:
-  mathlib3_hash: 792a2a264169d64986541c6f8f7e3bbb6acb6295
+  mathlib3_hash: b86832321b586c6ac23ef8cdef6a7a27e42b13bd
   mathlib4_file: Mathlib/Dynamics/FixedPoints/Basic.lean
   mathlib4_pr: 1131
   ported: true
@@ -6015,7 +6015,7 @@ group_theory.submonoid.pointwise:
   mathlib4_pr: 1977
   ported: true
 group_theory.subsemigroup.basic:
-  mathlib3_hash: 207cfac9fcd06138865b5d04f7091e46d9320432
+  mathlib3_hash: feb99064803fd3108e37c18b0f77d0a8344677a3
   mathlib4_file: Mathlib/GroupTheory/Subsemigroup/Basic.lean
   mathlib4_pr: 1180
   ported: true
@@ -7320,7 +7320,7 @@ order.locally_finite:
   mathlib4_pr: 1754
   ported: true
 order.max:
-  mathlib3_hash: c4658a649d216f57e99621708b09dcb3dcccbd23
+  mathlib3_hash: 6623e6af705e97002a9054c1c05a980180276fc1
   mathlib4_file: Mathlib/Order/Max.lean
   mathlib4_pr: 567
   ported: true
@@ -7365,7 +7365,7 @@ order.monotone.union:
   mathlib4_pr: 1083
   ported: true
 order.omega_complete_partial_order:
-  mathlib3_hash: 9116dd6709f303dcf781632e15fdef382b0fc579
+  mathlib3_hash: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
   mathlib4_file: Mathlib/Order/OmegaCompletePartialOrder.lean
   mathlib4_pr: 1168
   ported: true
@@ -7399,7 +7399,7 @@ order.pfilter:
 order.prime_ideal:
   ported: false
 order.prop_instances:
-  mathlib3_hash: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
+  mathlib3_hash: 6623e6af705e97002a9054c1c05a980180276fc1
   mathlib4_file: Mathlib/Order/PropInstances.lean
   mathlib4_pr: 792
   ported: true
@@ -8258,7 +8258,7 @@ topology.compact_open:
   mathlib4_pr: 2123
   ported: false
 topology.connected:
-  mathlib3_hash: 59694bd07f0a39c5beccba34bd9f413a160782bf
+  mathlib3_hash: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
   mathlib4_file: Mathlib/Topology/Connected.lean
   mathlib4_pr: 1934
   ported: true
@@ -8411,7 +8411,7 @@ topology.locally_constant.basic:
   mathlib4_pr: 2141
   ported: false
 topology.locally_finite:
-  mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+  mathlib3_hash: f2ce6086713c78a7f880485f7917ea547a215982
   mathlib4_file: Mathlib/Topology/LocallyFinite.lean
   mathlib4_pr: 1877
   ported: true
@@ -8481,7 +8481,7 @@ topology.metric_space.shrinking_lemma:
 topology.metric_space.thickened_indicator:
   ported: false
 topology.nhds_set:
-  mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+  mathlib3_hash: f2ce6086713c78a7f880485f7917ea547a215982
   mathlib4_file: Mathlib/Topology/NhdsSet.lean
   mathlib4_pr: 1875
   ported: true
