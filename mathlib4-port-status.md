@@ -2480,7 +2480,7 @@ order.sup_indep: Yes mathlib4#1627 9003f28797c0664a49e4179487267c494477d853
 order.symm_diff: Yes mathlib4#842 6eb334bd8f3433d5b08ba156b8ec3e6af47e1904
 order.synonym: Yes mathlib4#562 c4658a649d216f57e99621708b09dcb3dcccbd23
 order.upper_lower.basic: Yes mathlib4#1978 59694bd07f0a39c5beccba34bd9f413a160782bf
-order.upper_lower.hom: 'No'
+order.upper_lower.hom: No mathlib4#2154 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 order.well_founded: Yes mathlib4#970 1c521b4fb909320eca16b2bb6f8b5b0490b1cb5e
 order.well_founded_set: Yes mathlib4#1975 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 order.with_bot: Yes mathlib4#777 70d50ecfd4900dd6d328da39ab7ebd516abe4025
@@ -2865,7 +2865,7 @@ topology.local_at_target: 'No'
 topology.local_extr: Yes mathlib4#1909 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.local_homeomorph: 'No'
 topology.locally_constant.algebra: 'No'
-topology.locally_constant.basic: No mathlib4#2141 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+topology.locally_constant.basic: Yes mathlib4#2141 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 topology.locally_finite: Yes mathlib4#1877 f2ce6086713c78a7f880485f7917ea547a215982
 topology.maps: Yes mathlib4#1873 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.metric_space.algebra: 'No'

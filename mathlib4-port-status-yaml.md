@@ -9190,7 +9190,12 @@ order.upper_lower.basic:
     commit: 59694bd07f0a39c5beccba34bd9f413a160782bf
     repo: leanprover-community/mathlib
 order.upper_lower.hom:
+  mathlib4_file: Mathlib/Order/UpperLower/Hom.lean
+  mathlib4_pr: 2154
   ported: false
+  source:
+    commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+    repo: leanprover-community/mathlib
 order.well_founded:
   mathlib4_file: Mathlib/Order/WellFounded.lean
   mathlib4_pr: 970
@@ -10252,7 +10257,7 @@ topology.locally_constant.algebra:
 topology.locally_constant.basic:
   mathlib4_file: Mathlib/Topology/LocallyConstant/Basic.lean
   mathlib4_pr: 2141
-  ported: false
+  ported: true
   source:
     commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
     repo: leanprover-community/mathlib
