@@ -2298,6 +2298,8 @@ category_theory.bicategory.End:
 category_theory.bicategory.basic:
   comment:
     message: depends on slice tactic
+  mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+  mathlib4_pr: 2126
   ported: false
 category_theory.bicategory.coherence:
   ported: false
@@ -3223,6 +3225,8 @@ computability.tm_computable:
 computability.tm_to_partrec:
   ported: false
 computability.turing_machine:
+  mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+  mathlib4_pr: 2125
   ported: false
 control.applicative:
   mathlib3_hash: 70d50ecfd4900dd6d328da39ab7ebd516abe4025

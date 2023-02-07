@@ -829,7 +829,8 @@ category_theory.adjunction.whiskering: 'No'
 category_theory.arrow: 'No'
 category_theory.balanced: 'No'
 category_theory.bicategory.End: 'No'
-category_theory.bicategory.basic: No depends on slice tactic
+category_theory.bicategory.basic: No mathlib4#2126 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+  depends on slice tactic
 category_theory.bicategory.coherence: 'No'
 category_theory.bicategory.coherence_tactic: 'No'
 category_theory.bicategory.free: 'No'
@@ -1224,7 +1225,7 @@ computability.reduce: 'No'
 computability.regular_expressions: 'No'
 computability.tm_computable: 'No'
 computability.tm_to_partrec: 'No'
-computability.turing_machine: 'No'
+computability.turing_machine: No mathlib4#2125 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 control.applicative: Yes mathlib4#798 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 control.basic: Yes mathlib4#588 08aeb33b5b693fb1392a7568ae2c0b253516535e
 control.bifunctor: No  blocked on @[higher_order] attr
