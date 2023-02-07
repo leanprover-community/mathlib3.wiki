@@ -4523,8 +4523,9 @@ data.nat.choose.multinomial:
   ported: false
 data.nat.choose.sum:
   mathlib3_hash: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+  mathlib4_file: Mathlib/Data/Nat/Choose/Sum.lean
   mathlib4_pr: 2121
-  ported: false
+  ported: true
 data.nat.choose.vandermonde:
   ported: false
 data.nat.count:
