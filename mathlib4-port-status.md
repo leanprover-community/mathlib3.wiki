@@ -60,13 +60,13 @@ algebra.algebra.unitization: 'No'
 algebra.algebraic_card: 'No'
 algebra.associated: Yes mathlib4#1098 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
 algebra.big_operators.associated: Yes mathlib4#1943 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-algebra.big_operators.basic: Yes mathlib4#1628 9003f28797c0664a49e4179487267c494477d853
+algebra.big_operators.basic: Yes mathlib4#1628 47adfab39a11a072db552f47594bf8ed2cf8a722
 algebra.big_operators.default: No do not port default files
 algebra.big_operators.fin: Yes mathlib4#1848 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 algebra.big_operators.finprod: Yes mathlib4#1766 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 algebra.big_operators.finsupp: Yes mathlib4#1900 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.big_operators.intervals: Yes mathlib4#1901 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-algebra.big_operators.multiset.basic: Yes mathlib4#1526 9003f28797c0664a49e4179487267c494477d853
+algebra.big_operators.multiset.basic: Yes mathlib4#1526 47adfab39a11a072db552f47594bf8ed2cf8a722
 algebra.big_operators.multiset.lemmas: Yes mathlib4#1536 9003f28797c0664a49e4179487267c494477d853
 algebra.big_operators.nat_antidiagonal: Yes mathlib4#1656 008205aa645b3f194c1da47025c5f110c8406eab
 algebra.big_operators.norm_num: 'No'
@@ -190,7 +190,7 @@ algebra.gcd_monoid.basic: Yes mathlib4#1135 550b58538991c8977703fdeb7c9d51a5aa27
 algebra.gcd_monoid.div: 'No'
 algebra.gcd_monoid.finset: Yes mathlib4#1612 9003f28797c0664a49e4179487267c494477d853
 algebra.gcd_monoid.integrally_closed: 'No'
-algebra.gcd_monoid.multiset: Yes mathlib4#1565 9003f28797c0664a49e4179487267c494477d853
+algebra.gcd_monoid.multiset: Yes mathlib4#1565 f694c7dead66f5d4c80f446c796a5aad14707f0e
 algebra.geom_sum: Yes mathlib4#1922 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.graded_monoid: Yes mathlib4#1689 008205aa645b3f194c1da47025c5f110c8406eab
 algebra.graded_mul_action: Yes mathlib4#1959 861a26926586cd46ff80264d121cdb6fa0e35cc1
@@ -243,7 +243,7 @@ algebra.hom.equiv.basic: Yes mathlib4#835 67f362670ed961bcb80239dc40ca18bcd4289c
 algebra.hom.equiv.type_tags: Yes mathlib4#943 3342d1b2178381196f818146ff79bc0e7ccd9e2d
 algebra.hom.equiv.units.basic: Yes mathlib4#895 a95b16cbade0f938fc24abd05412bde1e84bab9b
 algebra.hom.equiv.units.group_with_zero: Yes mathlib4#901 655994e298904d7e5bbd1e18c95defd7b543eb94
-algebra.hom.freiman: Yes mathlib4#1538 9003f28797c0664a49e4179487267c494477d853
+algebra.hom.freiman: Yes mathlib4#1538 f694c7dead66f5d4c80f446c796a5aad14707f0e
 algebra.hom.group: Yes mathlib4#659 8c53048add6ffacdda0b36c4917bfe37e209b0ba
 algebra.hom.group_action: Yes mathlib4#1424 e7bab9a85e92cf46c02cb4725a7be2f04691e3a7
 algebra.hom.group_instances: Yes mathlib4#941 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
@@ -1426,12 +1426,12 @@ data.lazy_list: Yes mathlib4#686 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
 data.lazy_list.basic: Yes mathlib4#1776 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 data.list.alist: Yes mathlib4#1530 9003f28797c0664a49e4179487267c494477d853
 data.list.basic: Yes _ cf9386b56953fb40904843af98b7a80757bbe7f9
-data.list.big_operators.basic: Yes mathlib4#1380 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
+data.list.big_operators.basic: Yes mathlib4#1380 47adfab39a11a072db552f47594bf8ed2cf8a722
 data.list.big_operators.lemmas: Yes mathlib4#1423 940d371319c6658e526349d2c3e1daeeabfae0fd
 data.list.chain: Yes mathlib4#433 dd71334db81d0bd444af1ee339a29298bef40734
 data.list.count: Yes mathlib4#1410 6afc9b06856ad973f6a2619e3e8a0a8d537a58f2
 data.list.cycle: Yes mathlib4#1642 008205aa645b3f194c1da47025c5f110c8406eab
-data.list.dedup: Yes mathlib4#1460 6133ae2da6ae6693248bb5451de703f1ef154cc8
+data.list.dedup: Yes mathlib4#1460 f694c7dead66f5d4c80f446c796a5aad14707f0e
 data.list.default: 'No'
 data.list.defs: Yes mathlib4#112 1fc36cc9c8264e6e81253f88be7fb2cb6c92d76a
 data.list.destutter: Yes mathlib4#1466 7b78d1776212a91ecc94cf601f83bdcc46b04213
@@ -2763,7 +2763,7 @@ topology.algebra.order.floor: 'No'
 topology.algebra.order.group: 'No'
 topology.algebra.order.intermediate_value: Yes mathlib4#2085 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.order.left_right: Yes mathlib4#1931 bcfa726826abd57587355b4b5b7e78ad6527b7e4
-topology.algebra.order.left_right_lim: 'No'
+topology.algebra.order.left_right_lim: No mathlib4#2131 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 topology.algebra.order.liminf_limsup: 'No'
 topology.algebra.order.monotone_continuity: Yes mathlib4#2098 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.order.monotone_convergence: Yes mathlib4#2097 4c19a16e4b705bf135cf9a80ac18fcc99c438514
