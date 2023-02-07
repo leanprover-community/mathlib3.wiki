@@ -10478,7 +10478,12 @@ topology.spectral.hom:
     commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
     repo: leanprover-community/mathlib
 topology.stone_cech:
+  mathlib4_file: Mathlib/Topology/StoneCech.lean
+  mathlib4_pr: 2147
   ported: false
+  source:
+    commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+    repo: leanprover-community/mathlib
 topology.subset_properties:
   mathlib4_file: Mathlib/Topology/SubsetProperties.lean
   mathlib4_pr: 1913
