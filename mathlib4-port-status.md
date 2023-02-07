@@ -41,7 +41,7 @@
 
 ```
 algebra.abs: Yes mathlib4#477 c4658a649d216f57e99621708b09dcb3dcccbd23
-algebra.add_torsor: No mathlib4#1542 9003f28797c0664a49e4179487267c494477d853 blocked
+algebra.add_torsor: Yes mathlib4#1542 9003f28797c0664a49e4179487267c494477d853 blocked
   by dangerous instances
 algebra.algebra.basic: 'No'
 algebra.algebra.bilinear: 'No'
@@ -1342,7 +1342,7 @@ data.finset.sum: Yes mathlib4#1601 9003f28797c0664a49e4179487267c494477d853
 data.finset.sups: No mathlib4#1663 008205aa645b3f194c1da47025c5f110c8406eab
 data.finset.sym: 'No'
 data.finsupp.alist: Yes mathlib4#1991 59694bd07f0a39c5beccba34bd9f413a160782bf
-data.finsupp.antidiagonal: 'No'
+data.finsupp.antidiagonal: No mathlib4#2142 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 data.finsupp.basic: Yes mathlib4#1949 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c Please
   wait for mathlib3#17012
 data.finsupp.big_operators: Yes mathlib4#1982 59694bd07f0a39c5beccba34bd9f413a160782bf
@@ -2864,7 +2864,7 @@ topology.local_at_target: 'No'
 topology.local_extr: Yes mathlib4#1909 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.local_homeomorph: 'No'
 topology.locally_constant.algebra: 'No'
-topology.locally_constant.basic: 'No'
+topology.locally_constant.basic: No mathlib4#2141 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 topology.locally_finite: Yes mathlib4#1877 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 topology.maps: Yes mathlib4#1873 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.metric_space.algebra: 'No'

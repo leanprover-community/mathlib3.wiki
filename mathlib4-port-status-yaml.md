@@ -49,8 +49,9 @@ algebra.add_torsor:
   comment:
     message: blocked by dangerous instances
   mathlib3_hash: 9003f28797c0664a49e4179487267c494477d853
+  mathlib4_file: Mathlib/Algebra/AddTorsor.lean
   mathlib4_pr: 1542
-  ported: false
+  ported: true
 algebra.algebra.basic:
   ported: false
 algebra.algebra.bilinear:
@@ -3709,6 +3710,8 @@ data.finsupp.alist:
   mathlib4_pr: 1991
   ported: true
 data.finsupp.antidiagonal:
+  mathlib3_hash: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+  mathlib4_pr: 2142
   ported: false
 data.finsupp.basic:
   comment:
@@ -8401,6 +8404,8 @@ topology.local_homeomorph:
 topology.locally_constant.algebra:
   ported: false
 topology.locally_constant.basic:
+  mathlib3_hash: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+  mathlib4_pr: 2141
   ported: false
 topology.locally_finite:
   mathlib3_hash: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
