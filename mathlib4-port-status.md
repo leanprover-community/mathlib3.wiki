@@ -2755,7 +2755,7 @@ topology.algebra.nonarchimedean.basic: 'No'
 topology.algebra.open_subgroup: 'No'
 topology.algebra.order.archimedean: Yes mathlib4#2083 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.order.compact: Yes mathlib4#2089 4c19a16e4b705bf135cf9a80ac18fcc99c438514
-topology.algebra.order.extend_from: 'No'
+topology.algebra.order.extend_from: No mathlib4#2128 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 topology.algebra.order.extr_closure: Yes mathlib4#2096 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.order.field: 'No'
 topology.algebra.order.filter: 'No'
@@ -2904,7 +2904,7 @@ topology.order: Yes mathlib4#1843 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.order.basic: Yes mathlib4#2052 b363547b3113d350d053abdf2884e9850a56b205
 topology.order.hom.basic: 'No'
 topology.order.hom.esakia: 'No'
-topology.order.lattice: 'No'
+topology.order.lattice: No mathlib4#2129 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 topology.order.lower_topology: 'No'
 topology.order.priestley: Yes mathlib4#2070 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.paracompact: Yes mathlib4#2036 2705404e701abc6b3127da906f40bae062a169c9
