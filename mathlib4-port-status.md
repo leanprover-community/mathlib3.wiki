@@ -2942,7 +2942,7 @@ topology.sheaves.skyscraper: 'No'
 topology.sheaves.stalks: 'No'
 topology.shrinking_lemma: Yes mathlib4#2068 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.sober: 'No'
-topology.spectral.hom: 'No'
+topology.spectral.hom: No mathlib4#2127 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.stone_cech: 'No'
 topology.subset_properties: Yes mathlib4#1913 59694bd07f0a39c5beccba34bd9f413a160782bf
 topology.support: Yes mathlib4#2002 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
