@@ -2276,7 +2276,7 @@ model_theory.substructures: 'No'
 model_theory.syntax: 'No'
 model_theory.types: 'No'
 model_theory.ultraproducts: 'No'
-number_theory.ADE_inequality: 'No'
+number_theory.ADE_inequality: No mathlib4#2155 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 number_theory.arithmetic_function: 'No'
 number_theory.basic: 'No'
 number_theory.bernoulli: 'No'

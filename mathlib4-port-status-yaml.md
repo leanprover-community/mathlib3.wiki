@@ -8259,7 +8259,12 @@ model_theory.types:
 model_theory.ultraproducts:
   ported: false
 number_theory.ADE_inequality:
+  mathlib4_file: Mathlib/NumberTheory/ADEInequality.lean
+  mathlib4_pr: 2155
   ported: false
+  source:
+    commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+    repo: leanprover-community/mathlib
 number_theory.arithmetic_function:
   ported: false
 number_theory.basic:
