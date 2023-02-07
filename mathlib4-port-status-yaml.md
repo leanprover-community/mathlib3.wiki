@@ -4422,7 +4422,7 @@ data.finsupp.alist:
 data.finsupp.antidiagonal:
   mathlib4_file: Mathlib/Data/Finsupp/Antidiagonal.lean
   mathlib4_pr: 2142
-  ported: false
+  ported: true
   source:
     commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
     repo: leanprover-community/mathlib
@@ -8944,7 +8944,7 @@ order.lattice_intervals:
 order.liminf_limsup:
   mathlib4_file: Mathlib/Order/LiminfLimsup.lean
   mathlib4_pr: 2078
-  ported: false
+  ported: true
   source:
     commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
     repo: leanprover-community/mathlib
