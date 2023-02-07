@@ -2812,7 +2812,7 @@ topology.constructions: Yes mathlib4#1906 bcfa726826abd57587355b4b5b7e78ad6527b7
 topology.continuous_function.algebra: 'No'
 topology.continuous_function.basic: Yes mathlib4#2053 b363547b3113d350d053abdf2884e9850a56b205
 topology.continuous_function.bounded: 'No'
-topology.continuous_function.cocompact_map: 'No'
+topology.continuous_function.cocompact_map: No mathlib4#2130 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 topology.continuous_function.compact: 'No'
 topology.continuous_function.ideals: 'No'
 topology.continuous_function.locally_constant: 'No'
