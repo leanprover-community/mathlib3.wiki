@@ -2805,7 +2805,7 @@ topology.category.Top.open_nhds: 'No'
 topology.category.Top.opens: 'No'
 topology.category.TopCommRing: 'No'
 topology.category.UniformSpace: 'No'
-topology.compact_open: 'No'
+topology.compact_open: No mathlib4#2123 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.connected: Yes mathlib4#1934 59694bd07f0a39c5beccba34bd9f413a160782bf
 topology.constructions: Yes mathlib4#1906 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.continuous_function.algebra: 'No'
