@@ -2827,7 +2827,7 @@ topology.continuous_function.zero_at_infty: 'No'
 topology.continuous_on: Yes mathlib4#1907 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.covering: 'No'
 topology.dense_embedding: Yes mathlib4#2003 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
-topology.discrete_quotient: 'No'
+topology.discrete_quotient: No mathlib4#2157 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 topology.extend_from: Yes mathlib4#2055 b363547b3113d350d053abdf2884e9850a56b205
 topology.fiber_bundle.basic: 'No'
 topology.fiber_bundle.constructions: 'No'

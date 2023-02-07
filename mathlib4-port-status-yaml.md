@@ -10154,7 +10154,12 @@ topology.dense_embedding:
     commit: d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
     repo: leanprover-community/mathlib
 topology.discrete_quotient:
+  mathlib4_file: Mathlib/Topology/DiscreteQuotient.lean
+  mathlib4_pr: 2157
   ported: false
+  source:
+    commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+    repo: leanprover-community/mathlib
 topology.extend_from:
   mathlib4_file: Mathlib/Topology/ExtendFrom.lean
   mathlib4_pr: 2055
