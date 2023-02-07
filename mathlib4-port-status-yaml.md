@@ -4478,7 +4478,12 @@ data.finsupp.indicator:
     commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
     repo: leanprover-community/mathlib
 data.finsupp.interval:
+  mathlib4_file: Mathlib/Data/Finsupp/Interval.lean
+  mathlib4_pr: 2151
   ported: false
+  source:
+    commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+    repo: leanprover-community/mathlib
 data.finsupp.lex:
   ported: false
 data.finsupp.multiset:
