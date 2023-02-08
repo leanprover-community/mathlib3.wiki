@@ -884,7 +884,7 @@ category_theory.endomorphism: 'No'
 category_theory.enriched.basic: 'No'
 category_theory.epi_mono: 'No'
 category_theory.eq_to_hom: 'No'
-category_theory.equivalence: No mathlib4#2109 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
+category_theory.equivalence: No mathlib4#1287 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
   depends on obviously and slice tactic
 category_theory.essential_image: Yes mathlib4#1132 550b58538991c8977703fdeb7c9d51a5aa27df11
 category_theory.essentially_small: 'No'

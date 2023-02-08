@@ -2889,7 +2889,7 @@ category_theory.equivalence:
   comment:
     message: depends on obviously and slice tactic
   mathlib4_file: Mathlib/CategoryTheory/Equivalence.lean
-  mathlib4_pr: 2109
+  mathlib4_pr: 1287
   ported: false
   source:
     commit: 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
