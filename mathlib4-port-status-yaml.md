@@ -4651,7 +4651,8 @@ data.fintype.prod:
     repo: leanprover-community/mathlib
 data.fintype.quotient:
   comment:
-    message: there is a work in progress, dont port it now
+    message: please wait for [this Zulip thread](https://leanprover.zulipchat.com/#narrow/stream/217875-Is-there-code-for-X.3F/topic/quotient.2Elift_on_family/near/286096782)
+      to resolve
   ported: false
 data.fintype.sigma:
   mathlib4_file: Mathlib/Data/Fintype/Sigma.lean
