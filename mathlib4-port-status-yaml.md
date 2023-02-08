@@ -9946,7 +9946,12 @@ topology.algebra.order.extr_closure:
 topology.algebra.order.field:
   ported: false
 topology.algebra.order.filter:
+  mathlib4_file: Mathlib/Topology/Algebra/Order/Filter.lean
+  mathlib4_pr: 2167
   ported: false
+  source:
+    commit: 98e83c3d541c77cdb7da20d79611a780ff8e7d90
+    repo: leanprover-community/mathlib
 topology.algebra.order.floor:
   ported: false
 topology.algebra.order.group:
