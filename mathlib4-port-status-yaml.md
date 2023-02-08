@@ -10584,7 +10584,7 @@ topology.uniform_space.equicontinuity:
   ported: false
 topology.uniform_space.equiv:
   mathlib4_file: Mathlib/Topology/UniformSpace/Equiv.lean
-  mathlib4_pr: 2092
+  mathlib4_pr: 2159
   ported: false
   source:
     commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
@@ -10613,7 +10613,12 @@ topology.uniform_space.uniform_convergence:
     commit: 2705404e701abc6b3127da906f40bae062a169c9
     repo: leanprover-community/mathlib
 topology.uniform_space.uniform_convergence_topology:
+  mathlib4_file: Mathlib/Topology/UniformSpace/UniformConvergenceTopology.lean
+  mathlib4_pr: 2159
   ported: false
+  source:
+    commit: 98e83c3d541c77cdb7da20d79611a780ff8e7d90
+    repo: leanprover-community/mathlib
 topology.uniform_space.uniform_embedding:
   mathlib4_file: Mathlib/Topology/UniformSpace/UniformEmbedding.lean
   mathlib4_pr: 2038
