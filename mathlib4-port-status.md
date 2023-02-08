@@ -2480,7 +2480,7 @@ order.sup_indep: Yes mathlib4#1627 9003f28797c0664a49e4179487267c494477d853
 order.symm_diff: Yes mathlib4#842 6eb334bd8f3433d5b08ba156b8ec3e6af47e1904
 order.synonym: Yes mathlib4#562 c4658a649d216f57e99621708b09dcb3dcccbd23
 order.upper_lower.basic: Yes mathlib4#1978 59694bd07f0a39c5beccba34bd9f413a160782bf
-order.upper_lower.hom: No mathlib4#2154 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+order.upper_lower.hom: Yes mathlib4#2154 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 order.well_founded: Yes mathlib4#970 1c521b4fb909320eca16b2bb6f8b5b0490b1cb5e
 order.well_founded_set: Yes mathlib4#1975 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 order.with_bot: Yes mathlib4#777 70d50ecfd4900dd6d328da39ab7ebd516abe4025
@@ -2903,10 +2903,10 @@ topology.noetherian_space: 'No'
 topology.omega_complete_partial_order: Yes mathlib4#2034 2705404e701abc6b3127da906f40bae062a169c9
 topology.order: Yes mathlib4#1843 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.order.basic: Yes mathlib4#2052 b363547b3113d350d053abdf2884e9850a56b205
-topology.order.hom.basic: No mathlib4#2138 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+topology.order.hom.basic: Yes mathlib4#2138 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 topology.order.hom.esakia: 'No'
 topology.order.lattice: Yes mathlib4#2129 0a0ec35061ed9960bf0e7ffb0335f44447b58977
-topology.order.lower_topology: 'No'
+topology.order.lower_topology: No mathlib4#2163 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 topology.order.priestley: Yes mathlib4#2070 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.paracompact: Yes mathlib4#2036 2705404e701abc6b3127da906f40bae062a169c9
 topology.partial: No mathlib4#2081 4c19a16e4b705bf135cf9a80ac18fcc99c438514

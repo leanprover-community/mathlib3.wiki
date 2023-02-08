@@ -9212,7 +9212,7 @@ order.upper_lower.basic:
 order.upper_lower.hom:
   mathlib4_file: Mathlib/Order/UpperLower/Hom.lean
   mathlib4_pr: 2154
-  ported: false
+  ported: true
   source:
     commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
     repo: leanprover-community/mathlib
@@ -10398,7 +10398,7 @@ topology.order.basic:
 topology.order.hom.basic:
   mathlib4_file: Mathlib/Topology/Order/Hom/Basic.lean
   mathlib4_pr: 2138
-  ported: false
+  ported: true
   source:
     commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
     repo: leanprover-community/mathlib
@@ -10412,7 +10412,12 @@ topology.order.lattice:
     commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
     repo: leanprover-community/mathlib
 topology.order.lower_topology:
+  mathlib4_file: Mathlib/Topology/Order/LowerTopology.lean
+  mathlib4_pr: 2163
   ported: false
+  source:
+    commit: 98e83c3d541c77cdb7da20d79611a780ff8e7d90
+    repo: leanprover-community/mathlib
 topology.order.priestley:
   mathlib4_file: Mathlib/Topology/Order/Priestley.lean
   mathlib4_pr: 2070
