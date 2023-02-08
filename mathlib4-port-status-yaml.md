@@ -3706,6 +3706,10 @@ combinatorics.simple_graph.degree_sum:
   ported: false
 combinatorics.simple_graph.density:
   ported: false
+combinatorics.simple_graph.ends.defs:
+  ported: false
+combinatorics.simple_graph.ends.properties:
+  ported: false
 combinatorics.simple_graph.hasse:
   ported: false
 combinatorics.simple_graph.inc_matrix:
@@ -4173,7 +4177,12 @@ data.fin.tuple.monotone:
     commit: e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
     repo: leanprover-community/mathlib
 data.fin.tuple.nat_antidiagonal:
+  mathlib4_file: Mathlib/Data/Fin/Tuple/NatAntidiagonal.lean
+  mathlib4_pr: 2170
   ported: false
+  source:
+    commit: 98e83c3d541c77cdb7da20d79611a780ff8e7d90
+    repo: leanprover-community/mathlib
 data.fin.tuple.sort:
   mathlib4_file: Mathlib/Data/Fin/Tuple/Sort.lean
   mathlib4_pr: 1811
