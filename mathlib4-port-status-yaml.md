@@ -4433,7 +4433,12 @@ data.finset.sups:
     commit: 008205aa645b3f194c1da47025c5f110c8406eab
     repo: leanprover-community/mathlib
 data.finset.sym:
+  mathlib4_file: Mathlib/Data/Finset/Sym.lean
+  mathlib4_pr: 2168
   ported: false
+  source:
+    commit: 98e83c3d541c77cdb7da20d79611a780ff8e7d90
+    repo: leanprover-community/mathlib
 data.finsupp.alist:
   mathlib4_file: Mathlib/Data/Finsupp/AList.lean
   mathlib4_pr: 1991
