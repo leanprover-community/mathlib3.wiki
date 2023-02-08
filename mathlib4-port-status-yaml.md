@@ -4288,7 +4288,12 @@ data.finset.locally_finite:
     commit: e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
     repo: leanprover-community/mathlib
 data.finset.mul_antidiagonal:
+  mathlib4_file: Mathlib/Data/Finset/MulAntidiagonal.lean
+  mathlib4_pr: 2158
   ported: false
+  source:
+    commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+    repo: leanprover-community/mathlib
 data.finset.n_ary:
   mathlib4_file: Mathlib/Data/Finset/NAry.lean
   mathlib4_pr: 1610
