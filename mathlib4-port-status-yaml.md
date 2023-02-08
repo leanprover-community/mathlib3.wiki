@@ -10183,7 +10183,7 @@ topology.fiber_bundle.trivialization:
 topology.filter:
   mathlib4_file: Mathlib/Topology/Filter.lean
   mathlib4_pr: 2117
-  ported: false
+  ported: true
   source:
     commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
     repo: leanprover-community/mathlib
