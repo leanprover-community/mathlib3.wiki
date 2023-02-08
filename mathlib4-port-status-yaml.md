@@ -10247,7 +10247,12 @@ topology.filter:
 topology.gluing:
   ported: false
 topology.hom.open:
+  mathlib4_file: Mathlib/Topology/Hom/Open.lean
+  mathlib4_pr: 2172
   ported: false
+  source:
+    commit: 98e83c3d541c77cdb7da20d79611a780ff8e7d90
+    repo: leanprover-community/mathlib
 topology.homeomorph:
   mathlib4_file: Mathlib/Topology/Homeomorph.lean
   mathlib4_pr: 2004
