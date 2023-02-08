@@ -3718,7 +3718,7 @@ combinatorics.simple_graph.regularity.energy:
 combinatorics.simple_graph.regularity.equitabilise:
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Regularity/Equitabilise.lean
   mathlib4_pr: 2087
-  ported: false
+  ported: true
   source:
     commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
     repo: leanprover-community/mathlib
@@ -4047,7 +4047,12 @@ data.dfinsupp.basic:
     commit: e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
     repo: leanprover-community/mathlib
 data.dfinsupp.interval:
+  mathlib4_file: Mathlib/Data/Dfinsupp/Interval.lean
+  mathlib4_pr: 2162
   ported: false
+  source:
+    commit: 98e83c3d541c77cdb7da20d79611a780ff8e7d90
+    repo: leanprover-community/mathlib
 data.dfinsupp.lex:
   ported: false
 data.dfinsupp.multiset:
@@ -4485,7 +4490,7 @@ data.finsupp.indicator:
 data.finsupp.interval:
   mathlib4_file: Mathlib/Data/Finsupp/Interval.lean
   mathlib4_pr: 2151
-  ported: false
+  ported: true
   source:
     commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
     repo: leanprover-community/mathlib
@@ -6499,7 +6504,7 @@ data.set.lattice:
 data.set.mul_antidiagonal:
   mathlib4_file: Mathlib/Data/Set/MulAntidiagonal.lean
   mathlib4_pr: 2152
-  ported: false
+  ported: true
   source:
     commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
     repo: leanprover-community/mathlib
@@ -9543,7 +9548,7 @@ ring_theory.nullstellensatz:
 ring_theory.ore_localization.basic:
   mathlib4_file: Mathlib/RingTheory/OreLocalization/Basic.lean
   mathlib4_pr: 1964
-  ported: false
+  ported: true
   source:
     commit: 861a26926586cd46ff80264d121cdb6fa0e35cc1
     repo: leanprover-community/mathlib

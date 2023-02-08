@@ -1204,7 +1204,7 @@ combinatorics.simple_graph.partition: 'No'
 combinatorics.simple_graph.prod: 'No'
 combinatorics.simple_graph.regularity.bound: 'No'
 combinatorics.simple_graph.regularity.energy: 'No'
-combinatorics.simple_graph.regularity.equitabilise: No mathlib4#2087 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+combinatorics.simple_graph.regularity.equitabilise: Yes mathlib4#2087 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 combinatorics.simple_graph.regularity.uniform: 'No'
 combinatorics.simple_graph.strongly_regular: 'No'
 combinatorics.simple_graph.subgraph: 'No'
@@ -1280,7 +1280,7 @@ data.countable.basic: Yes mathlib4#1787 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 data.countable.defs: Yes mathlib4#736 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 data.countable.small: Yes mathlib4#1128 bbeb185db4ccee8ed07dc48449414ebfa39cb821
 data.dfinsupp.basic: Yes mathlib4#1829 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
-data.dfinsupp.interval: 'No'
+data.dfinsupp.interval: No mathlib4#2162 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 data.dfinsupp.lex: 'No'
 data.dfinsupp.multiset: 'No'
 data.dfinsupp.ne_locus: Yes mathlib4#1937 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
@@ -1352,7 +1352,7 @@ data.finsupp.defs: Yes mathlib4#1807 8631e2d5ea77f6c13054d9151d82b83069680cb1
 data.finsupp.fin: Yes mathlib4#1895 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.finsupp.fintype: Yes mathlib4#1936 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.finsupp.indicator: Yes mathlib4#1916 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-data.finsupp.interval: No mathlib4#2151 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+data.finsupp.interval: Yes mathlib4#2151 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 data.finsupp.lex: 'No'
 data.finsupp.multiset: Yes mathlib4#1988 59694bd07f0a39c5beccba34bd9f413a160782bf
 data.finsupp.ne_locus: Yes mathlib4#1935 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
@@ -1741,7 +1741,7 @@ data.set.intervals.surj_on: Yes mathlib4#1064 a59dad53320b73ef180174aae867addd70
 data.set.intervals.unordered_interval: Yes mathlib4#1062 9003f28797c0664a49e4179487267c494477d853
 data.set.intervals.with_bot_top: Yes mathlib4#1072 d012cd09a9b256d870751284dd6a29882b0be105
 data.set.lattice: Yes mathlib4#1121 b86832321b586c6ac23ef8cdef6a7a27e42b13bd
-data.set.mul_antidiagonal: No mathlib4#2152 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+data.set.mul_antidiagonal: Yes mathlib4#2152 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 data.set.n_ary: Yes mathlib4#969 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
 data.set.opposite: Yes mathlib4#983 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 data.set.pairwise: Yes mathlib4#1175 207cfac9fcd06138865b5d04f7091e46d9320432
@@ -2618,7 +2618,7 @@ ring_theory.non_unital_subsemiring.basic: No mathlib4#1774 1f0096e6caa61e9c849ec
 ring_theory.non_zero_divisors: Yes mathlib4#1717 1126441d6bccf98c81214a0780c73d499f6721fe
 ring_theory.norm: 'No'
 ring_theory.nullstellensatz: 'No'
-ring_theory.ore_localization.basic: No mathlib4#1964 861a26926586cd46ff80264d121cdb6fa0e35cc1
+ring_theory.ore_localization.basic: Yes mathlib4#1964 861a26926586cd46ff80264d121cdb6fa0e35cc1
 ring_theory.ore_localization.ore_set: Yes mathlib4#1266 422e70f7ce183d2900c586a8cda8381e788a0c62
 ring_theory.perfection: 'No'
 ring_theory.polynomial.basic: 'No'
