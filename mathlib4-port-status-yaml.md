@@ -1400,7 +1400,12 @@ algebra.order.invertible:
     commit: ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
     repo: leanprover-community/mathlib
 algebra.order.kleene:
+  mathlib4_file: Mathlib/Algebra/Order/Kleene.lean
+  mathlib4_pr: 2164
   ported: false
+  source:
+    commit: 98e83c3d541c77cdb7da20d79611a780ff8e7d90
+    repo: leanprover-community/mathlib
 algebra.order.lattice_group:
   mathlib4_file: Mathlib/Algebra/Order/LatticeGroup.lean
   mathlib4_pr: 934
@@ -9957,7 +9962,7 @@ topology.algebra.order.left_right_lim:
 topology.algebra.order.liminf_limsup:
   mathlib4_file: Mathlib/Topology/Algebra/Order/LiminfLimsup.lean
   mathlib4_pr: 2161
-  ported: false
+  ported: true
   source:
     commit: 98e83c3d541c77cdb7da20d79611a780ff8e7d90
     repo: leanprover-community/mathlib
