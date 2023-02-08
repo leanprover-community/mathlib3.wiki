@@ -1319,7 +1319,7 @@ data.finset.finsupp: Yes mathlib4#1990 59694bd07f0a39c5beccba34bd9f413a160782bf
 data.finset.fold: Yes mathlib4#1588 9003f28797c0664a49e4179487267c494477d853
 data.finset.functor: Yes mathlib4#1974 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 data.finset.image: Yes mathlib4#1586 9003f28797c0664a49e4179487267c494477d853
-data.finset.interval: 'No'
+data.finset.interval: No mathlib4#2169 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 data.finset.lattice: Yes mathlib4#1606 9003f28797c0664a49e4179487267c494477d853
 data.finset.locally_finite: Yes mathlib4#1837 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
 data.finset.mul_antidiagonal: No mathlib4#2158 0a0ec35061ed9960bf0e7ffb0335f44447b58977
