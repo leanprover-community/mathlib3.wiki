@@ -3514,6 +3514,8 @@ combinatorics.additive.ruzsa_covering:
 combinatorics.additive.salem_spencer:
   ported: false
 combinatorics.catalan:
+  comment:
+    message: please wait for mathlib3#16583
   ported: false
 combinatorics.colex:
   mathlib4_file: Mathlib/Combinatorics/Colex.lean
