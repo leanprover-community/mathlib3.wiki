@@ -558,6 +558,7 @@ analysis.box_integral.partition.subbox_induction: 'No'
 analysis.box_integral.partition.tagged: 'No'
 analysis.calculus.affine_map: 'No'
 analysis.calculus.bump_function_findim: 'No'
+analysis.calculus.bump_function_inner: 'No'
 analysis.calculus.conformal.inner_product: 'No'
 analysis.calculus.conformal.normed_space: 'No'
 analysis.calculus.cont_diff: 'No'
@@ -582,7 +583,6 @@ analysis.calculus.monotone: 'No'
 analysis.calculus.parametric_integral: 'No'
 analysis.calculus.parametric_interval_integral: 'No'
 analysis.calculus.series: 'No'
-analysis.calculus.specific_functions: 'No'
 analysis.calculus.tangent_cone: 'No'
 analysis.calculus.taylor: 'No'
 analysis.calculus.uniform_limits_deriv: 'No'
@@ -1280,7 +1280,7 @@ data.countable.basic: Yes mathlib4#1787 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 data.countable.defs: Yes mathlib4#736 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 data.countable.small: Yes mathlib4#1128 bbeb185db4ccee8ed07dc48449414ebfa39cb821
 data.dfinsupp.basic: Yes mathlib4#1829 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
-data.dfinsupp.interval: No mathlib4#2162 98e83c3d541c77cdb7da20d79611a780ff8e7d90
+data.dfinsupp.interval: Yes mathlib4#2162 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 data.dfinsupp.lex: 'No'
 data.dfinsupp.multiset: 'No'
 data.dfinsupp.ne_locus: Yes mathlib4#1937 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
@@ -1979,7 +1979,7 @@ linear_algebra.adic_completion: 'No'
 linear_algebra.affine_space.affine_equiv: 'No'
 linear_algebra.affine_space.affine_map: 'No'
 linear_algebra.affine_space.affine_subspace: 'No'
-linear_algebra.affine_space.basic: No mathlib4#2165 98e83c3d541c77cdb7da20d79611a780ff8e7d90
+linear_algebra.affine_space.basic: Yes mathlib4#2165 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 linear_algebra.affine_space.basis: 'No'
 linear_algebra.affine_space.combination: 'No'
 linear_algebra.affine_space.finite_dimensional: 'No'

@@ -2208,6 +2208,8 @@ analysis.calculus.affine_map:
   ported: false
 analysis.calculus.bump_function_findim:
   ported: false
+analysis.calculus.bump_function_inner:
+  ported: false
 analysis.calculus.conformal.inner_product:
   ported: false
 analysis.calculus.conformal.normed_space:
@@ -2255,8 +2257,6 @@ analysis.calculus.parametric_integral:
 analysis.calculus.parametric_interval_integral:
   ported: false
 analysis.calculus.series:
-  ported: false
-analysis.calculus.specific_functions:
   ported: false
 analysis.calculus.tangent_cone:
   ported: false
@@ -4054,7 +4054,7 @@ data.dfinsupp.basic:
 data.dfinsupp.interval:
   mathlib4_file: Mathlib/Data/Dfinsupp/Interval.lean
   mathlib4_pr: 2162
-  ported: false
+  ported: true
   source:
     commit: 98e83c3d541c77cdb7da20d79611a780ff8e7d90
     repo: leanprover-community/mathlib
@@ -7528,7 +7528,7 @@ linear_algebra.affine_space.affine_subspace:
 linear_algebra.affine_space.basic:
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/Basic.lean
   mathlib4_pr: 2165
-  ported: false
+  ported: true
   source:
     commit: 98e83c3d541c77cdb7da20d79611a780ff8e7d90
     repo: leanprover-community/mathlib
