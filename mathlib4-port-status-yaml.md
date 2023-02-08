@@ -7521,7 +7521,12 @@ linear_algebra.affine_space.affine_map:
 linear_algebra.affine_space.affine_subspace:
   ported: false
 linear_algebra.affine_space.basic:
+  mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/Basic.lean
+  mathlib4_pr: 2165
   ported: false
+  source:
+    commit: 98e83c3d541c77cdb7da20d79611a780ff8e7d90
+    repo: leanprover-community/mathlib
 linear_algebra.affine_space.basis:
   ported: false
 linear_algebra.affine_space.combination:

@@ -1979,7 +1979,7 @@ linear_algebra.adic_completion: 'No'
 linear_algebra.affine_space.affine_equiv: 'No'
 linear_algebra.affine_space.affine_map: 'No'
 linear_algebra.affine_space.affine_subspace: 'No'
-linear_algebra.affine_space.basic: 'No'
+linear_algebra.affine_space.basic: No mathlib4#2165 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 linear_algebra.affine_space.basis: 'No'
 linear_algebra.affine_space.combination: 'No'
 linear_algebra.affine_space.finite_dimensional: 'No'
