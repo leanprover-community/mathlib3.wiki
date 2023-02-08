@@ -4571,7 +4571,12 @@ data.fintype.card:
     commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
     repo: leanprover-community/mathlib
 data.fintype.card_embedding:
+  mathlib4_file: Mathlib/Data/Fintype/CardEmbedding.lean
+  mathlib4_pr: 2166
   ported: false
+  source:
+    commit: 98e83c3d541c77cdb7da20d79611a780ff8e7d90
+    repo: leanprover-community/mathlib
 data.fintype.fin:
   mathlib4_file: Mathlib/Data/Fintype/Fin.lean
   mathlib4_pr: 1847
@@ -7075,7 +7080,7 @@ group_theory.coset:
 group_theory.divisible:
   mathlib4_file: Mathlib/GroupTheory/Divisible.lean
   mathlib4_pr: 2149
-  ported: false
+  ported: true
   source:
     commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
     repo: leanprover-community/mathlib
