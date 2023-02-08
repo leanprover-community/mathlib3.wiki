@@ -8222,7 +8222,12 @@ measure_theory.measure.vector_measure:
 measure_theory.measure.with_density_vector_measure:
   ported: false
 measure_theory.pi_system:
+  mathlib4_file: Mathlib/MeasureTheory/PiSystem.lean
+  mathlib4_pr: 2160
   ported: false
+  source:
+    commit: 98e83c3d541c77cdb7da20d79611a780ff8e7d90
+    repo: leanprover-community/mathlib
 measure_theory.tactic:
   ported: false
 model_theory.basic:
@@ -9945,7 +9950,12 @@ topology.algebra.order.left_right_lim:
     commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
     repo: leanprover-community/mathlib
 topology.algebra.order.liminf_limsup:
+  mathlib4_file: Mathlib/Topology/Algebra/Order/LiminfLimsup.lean
+  mathlib4_pr: 2161
   ported: false
+  source:
+    commit: 98e83c3d541c77cdb7da20d79611a780ff8e7d90
+    repo: leanprover-community/mathlib
 topology.algebra.order.monotone_continuity:
   mathlib4_file: Mathlib/Topology/Algebra/Order/MonotoneContinuity.lean
   mathlib4_pr: 2098
