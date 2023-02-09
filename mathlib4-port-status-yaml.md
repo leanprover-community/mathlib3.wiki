@@ -8199,7 +8199,12 @@ measure_theory.integral.vitali_caratheodory:
 measure_theory.lattice:
   ported: false
 measure_theory.measurable_space:
+  mathlib4_file: Mathlib/MeasureTheory/MeasurableSpace.lean
+  mathlib4_pr: 2174
   ported: false
+  source:
+    commit: d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
+    repo: leanprover-community/mathlib
 measure_theory.measurable_space_def:
   mathlib4_file: Mathlib/MeasureTheory/MeasurableSpaceDef.lean
   mathlib4_pr: 2108
