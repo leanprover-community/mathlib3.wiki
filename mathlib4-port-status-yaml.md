@@ -107,11 +107,6 @@ algebra.big_operators.basic:
   source:
     commit: 47adfab39a11a072db552f47594bf8ed2cf8a722
     repo: leanprover-community/mathlib
-algebra.big_operators.default:
-  comment:
-    message: do not port default files
-    should_port: false
-  ported: false
 algebra.big_operators.fin:
   mathlib4_file: Mathlib/Algebra/BigOperators/Fin.lean
   mathlib4_pr: 1848
@@ -223,8 +218,6 @@ algebra.category.Group.biproducts:
   ported: false
 algebra.category.Group.colimits:
   ported: false
-algebra.category.Group.default:
-  ported: false
 algebra.category.Group.epi_mono:
   ported: false
 algebra.category.Group.equivalence_Group_AddGroup:
@@ -287,8 +280,6 @@ algebra.category.Mon.basic:
   ported: false
 algebra.category.Mon.colimits:
   ported: false
-algebra.category.Mon.default:
-  ported: false
 algebra.category.Mon.filtered_colimits:
   ported: false
 algebra.category.Mon.limits:
@@ -300,8 +291,6 @@ algebra.category.Ring.basic:
 algebra.category.Ring.colimits:
   ported: false
 algebra.category.Ring.constructions:
-  ported: false
-algebra.category.Ring.default:
   ported: false
 algebra.category.Ring.filtered_colimits:
   ported: false
@@ -320,8 +309,6 @@ algebra.char_p.algebra:
 algebra.char_p.basic:
   ported: false
 algebra.char_p.char_and_card:
-  ported: false
-algebra.char_p.default:
   ported: false
 algebra.char_p.exp_char:
   ported: false
@@ -377,8 +364,6 @@ algebra.continued_fractions.computation.basic:
   ported: false
 algebra.continued_fractions.computation.correctness_terminating:
   ported: false
-algebra.continued_fractions.computation.default:
-  ported: false
 algebra.continued_fractions.computation.terminates_iff_rat:
   ported: false
 algebra.continued_fractions.computation.translations:
@@ -386,8 +371,6 @@ algebra.continued_fractions.computation.translations:
 algebra.continued_fractions.continuants_recurrence:
   ported: false
 algebra.continued_fractions.convergents_equiv:
-  ported: false
-algebra.continued_fractions.default:
   ported: false
 algebra.continued_fractions.terminated_stable:
   ported: false
@@ -401,8 +384,6 @@ algebra.covariant_and_contravariant:
     commit: 2258b40dacd2942571c8ce136215350c702dc78f
     repo: leanprover-community/mathlib
 algebra.cubic_discriminant:
-  ported: false
-algebra.default:
   ported: false
 algebra.direct_limit:
   ported: false
@@ -601,11 +582,6 @@ algebra.group.conj_finite:
   source:
     commit: 1126441d6bccf98c81214a0780c73d499f6721fe
     repo: leanprover-community/mathlib
-algebra.group.default:
-  comment:
-    message: do not port default files
-    should_port: false
-  ported: false
 algebra.group.defs:
   mathlib4_file: Mathlib/Algebra/Group/Defs.lean
   mathlib4_pr: 4
@@ -718,11 +694,6 @@ algebra.group_power.basic:
   source:
     commit: 9b2660e1b25419042c8da10bf411aa3c67f14383
     repo: leanprover-community/mathlib
-algebra.group_power.default:
-  comment:
-    message: do not port default files
-    should_port: false
-  ported: false
 algebra.group_power.identities:
   mathlib4_file: Mathlib/Algebra/GroupPower/Identities.lean
   mathlib4_pr: 531
@@ -781,11 +752,6 @@ algebra.group_with_zero.commute:
   source:
     commit: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
     repo: leanprover-community/mathlib
-algebra.group_with_zero.default:
-  comment:
-    message: do not port default files
-    should_port: false
-  ported: false
 algebra.group_with_zero.defs:
   mathlib4_file: Mathlib/Algebra/GroupWithZero/Defs.lean
   mathlib4_pr: 4
@@ -1084,11 +1050,6 @@ algebra.module.big_operators:
 algebra.module.bimodule:
   ported: false
 algebra.module.dedekind_domain:
-  ported: false
-algebra.module.default:
-  comment:
-    message: do not port default files
-    should_port: false
   ported: false
 algebra.module.equiv:
   mathlib4_file: Mathlib/Algebra/Module/Equiv.lean
@@ -1811,11 +1772,6 @@ algebra.ring.comp_typeclasses:
   source:
     commit: 207cfac9fcd06138865b5d04f7091e46d9320432
     repo: leanprover-community/mathlib
-algebra.ring.default:
-  comment:
-    message: do not port default files
-    should_port: false
-  ported: false
 algebra.ring.defs:
   mathlib4_file: Mathlib/Algebra/Ring/Defs.lean
   mathlib4_pr: 655
@@ -2726,8 +2682,6 @@ category_theory.adjunction.basic:
   ported: false
 category_theory.adjunction.comma:
   ported: false
-category_theory.adjunction.default:
-  ported: false
 category_theory.adjunction.evaluation:
   ported: false
 category_theory.adjunction.fully_faithful:
@@ -2853,8 +2807,6 @@ category_theory.concrete_category.bundled:
     repo: leanprover-community/mathlib
 category_theory.concrete_category.bundled_hom:
   ported: false
-category_theory.concrete_category.default:
-  ported: false
 category_theory.concrete_category.elementwise:
   ported: false
 category_theory.concrete_category.reflects_isomorphisms:
@@ -2934,13 +2886,6 @@ category_theory.functor.const:
   ported: false
 category_theory.functor.currying:
   ported: false
-category_theory.functor.default:
-  mathlib4_file: Mathlib/CategoryTheory/Functor/Default.lean
-  mathlib4_pr: 822
-  ported: true
-  source:
-    commit: afad8e438d03f9d89da2914aa06cb4964ba87a18
-    repo: leanprover-community/mathlib
 category_theory.functor.epi_mono:
   ported: false
 category_theory.functor.flat:
@@ -3128,8 +3073,6 @@ category_theory.limits.shapes.comm_sq:
   ported: false
 category_theory.limits.shapes.concrete_category:
   ported: false
-category_theory.limits.shapes.default:
-  ported: false
 category_theory.limits.shapes.diagonal:
   ported: false
 category_theory.limits.shapes.disjoint_coproduct:
@@ -3213,8 +3156,6 @@ category_theory.monad.algebra:
 category_theory.monad.basic:
   ported: false
 category_theory.monad.coequalizer:
-  ported: false
-category_theory.monad.default:
   ported: false
 category_theory.monad.equiv_mon:
   ported: false
@@ -3370,8 +3311,6 @@ category_theory.products.basic:
   ported: false
 category_theory.products.bifunctor:
   ported: false
-category_theory.products.default:
-  ported: false
 category_theory.punit:
   ported: false
 category_theory.quotient:
@@ -3443,8 +3382,6 @@ category_theory.subobject.basic:
   ported: false
 category_theory.subobject.comma:
   ported: false
-category_theory.subobject.default:
-  ported: false
 category_theory.subobject.factor_thru:
   ported: false
 category_theory.subobject.lattice:
@@ -3462,8 +3399,6 @@ category_theory.subterminal:
 category_theory.sums.associator:
   ported: false
 category_theory.sums.basic:
-  ported: false
-category_theory.sums.default:
   ported: false
 category_theory.thin:
   mathlib4_file: Mathlib/CategoryTheory/Thin.lean
@@ -3889,11 +3824,6 @@ control.traversable.basic:
   source:
     commit: 1fc36cc9c8264e6e81253f88be7fb2cb6c92d76a
     repo: leanprover-community/mathlib
-control.traversable.default:
-  comment:
-    message: do not port default files
-    should_port: false
-  ported: false
 control.traversable.derive:
   ported: false
 control.traversable.equiv:
@@ -4164,11 +4094,6 @@ data.fin.tuple.bubble_sort_induction:
   source:
     commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
     repo: leanprover-community/mathlib
-data.fin.tuple.default:
-  comment:
-    message: do not port default files
-    should_port: false
-  ported: false
 data.fin.tuple.monotone:
   mathlib4_file: Mathlib/Data/Fin/Tuple/Monotone.lean
   mathlib4_pr: 1827
@@ -4213,11 +4138,6 @@ data.finite.basic:
     repo: leanprover-community/mathlib
 data.finite.card:
   ported: false
-data.finite.default:
-  comment:
-    message: do not port default files
-    should_port: false
-  ported: false
 data.finite.defs:
   mathlib4_file: Mathlib/Data/Finite/Defs.lean
   mathlib4_pr: 698
@@ -4255,8 +4175,6 @@ data.finset.card:
   source:
     commit: 9003f28797c0664a49e4179487267c494477d853
     repo: leanprover-community/mathlib
-data.finset.default:
-  ported: false
 data.finset.fin:
   mathlib4_file: Mathlib/Data/Finset/Fin.lean
   mathlib4_pr: 1597
@@ -4483,8 +4401,6 @@ data.finsupp.big_operators:
   source:
     commit: 59694bd07f0a39c5beccba34bd9f413a160782bf
     repo: leanprover-community/mathlib
-data.finsupp.default:
-  ported: false
 data.finsupp.defs:
   mathlib4_file: Mathlib/Data/Finsupp/Defs.lean
   mathlib4_pr: 1807
@@ -5038,8 +4954,6 @@ data.list.dedup:
   source:
     commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
     repo: leanprover-community/mathlib
-data.list.default:
-  ported: false
 data.list.defs:
   mathlib4_file: Mathlib/Data/List/Defs.lean
   mathlib4_pr: 112
@@ -5340,8 +5254,6 @@ data.multiset.dedup:
   source:
     commit: 9003f28797c0664a49e4179487267c494477d853
     repo: leanprover-community/mathlib
-data.multiset.default:
-  ported: false
 data.multiset.finset_ops:
   mathlib4_file: Mathlib/Data/Multiset/FinsetOps.lean
   mathlib4_pr: 1547
@@ -5456,8 +5368,6 @@ data.mv_polynomial.comm_ring:
   ported: false
 data.mv_polynomial.counit:
   ported: false
-data.mv_polynomial.default:
-  ported: false
 data.mv_polynomial.derivation:
   ported: false
 data.mv_polynomial.equiv:
@@ -5559,8 +5469,6 @@ data.nat.choose.central:
   source:
     commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
     repo: leanprover-community/mathlib
-data.nat.choose.default:
-  ported: false
 data.nat.choose.dvd:
   mathlib4_file: Mathlib/Data/Nat/Choose/Dvd.lean
   mathlib4_pr: 1221
@@ -5913,8 +5821,6 @@ data.pfunctor.univariate.basic:
   source:
     commit: 8631e2d5ea77f6c13054d9151d82b83069680cb1
     repo: leanprover-community/mathlib
-data.pfunctor.univariate.default:
-  ported: false
 data.pi.algebra:
   mathlib4_file: Mathlib/Data/Pi/Algebra.lean
   mathlib4_pr: 564
@@ -5923,7 +5829,12 @@ data.pi.algebra:
     commit: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
     repo: leanprover-community/mathlib
 data.pi.interval:
+  mathlib4_file: Mathlib/Data/Pi/Interval.lean
+  mathlib4_pr: 2177
   ported: false
+  source:
+    commit: d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
+    repo: leanprover-community/mathlib
 data.pi.lex:
   mathlib4_file: Mathlib/Data/Pi/Lex.lean
   mathlib4_pr: 1104
@@ -5990,11 +5901,7 @@ data.polynomial.cardinal:
   ported: false
 data.polynomial.coeff:
   ported: false
-data.polynomial.default:
-  ported: false
 data.polynomial.degree.card_pow_degree:
-  ported: false
-data.polynomial.degree.default:
   ported: false
 data.polynomial.degree.definitions:
   ported: false
@@ -6101,8 +6008,6 @@ data.qpf.multivariate.constructions.quot:
   ported: false
 data.qpf.multivariate.constructions.sigma:
   ported: false
-data.qpf.multivariate.default:
-  ported: false
 data.qpf.univariate.basic:
   ported: false
 data.quot:
@@ -6133,11 +6038,6 @@ data.rat.cast:
   source:
     commit: 422e70f7ce183d2900c586a8cda8381e788a0c62
     repo: leanprover-community/mathlib
-data.rat.default:
-  comment:
-    message: do not port default files
-    should_port: false
-  ported: false
 data.rat.defs:
   mathlib4_file: Mathlib/Data/Rat/Defs.lean
   mathlib4_pr: 733
@@ -6202,10 +6102,6 @@ data.rbmap.default:
     message: WIP @digama0
   ported: false
 data.rbtree.basic:
-  comment:
-    message: WIP @digama0
-  ported: false
-data.rbtree.default:
   comment:
     message: WIP @digama0
   ported: false
@@ -6365,8 +6261,6 @@ data.set.countable:
   source:
     commit: 1f0096e6caa61e9c849ec2adbd227e960e9dff58
     repo: leanprover-community/mathlib
-data.set.default:
-  ported: false
 data.set.enumerate:
   mathlib4_file: Mathlib/Data/Set/Enumerate.lean
   mathlib4_pr: 1041
@@ -6416,11 +6310,6 @@ data.set.intervals.basic:
   source:
     commit: 198161d833f2c01498c39c266b0b3dbe2c7a8c07
     repo: leanprover-community/mathlib
-data.set.intervals.default:
-  comment:
-    message: do not port default files
-    should_port: false
-  ported: false
 data.set.intervals.disjoint:
   mathlib4_file: Mathlib/Data/Set/Intervals/Disjoint.lean
   mathlib4_pr: 1198
@@ -6675,11 +6564,6 @@ data.sigma.basic:
   source:
     commit: a148d797a1094ab554ad4183a4ad6f130358ef64
     repo: leanprover-community/mathlib
-data.sigma.default:
-  comment:
-    message: do not port default files
-    should_port: false
-  ported: false
 data.sigma.interval:
   mathlib4_file: Mathlib/Data/Sigma/Interval.lean
   mathlib4_pr: 2114
@@ -6955,8 +6839,6 @@ field_theory.laurent:
   ported: false
 field_theory.minpoly.basic:
   ported: false
-field_theory.minpoly.default:
-  ported: false
 field_theory.minpoly.field:
   ported: false
 field_theory.minpoly.is_integrally_closed:
@@ -7004,8 +6886,6 @@ geometry.euclidean.angle.unoriented.right_angle:
 geometry.euclidean.basic:
   ported: false
 geometry.euclidean.circumcenter:
-  ported: false
-geometry.euclidean.default:
   ported: false
 geometry.euclidean.inversion:
   ported: false
@@ -7160,11 +7040,6 @@ group_theory.group_action.conj_act:
   source:
     commit: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
     repo: leanprover-community/mathlib
-group_theory.group_action.default:
-  comment:
-    message: do not port default files
-    should_port: false
-  ported: false
 group_theory.group_action.defs:
   mathlib4_file: Mathlib/GroupTheory/GroupAction/Defs.lean
   mathlib4_pr: 854
@@ -7450,11 +7325,6 @@ group_theory.submonoid.centralizer:
   source:
     commit: 44b58b42794e5abe2bf86397c38e26b587e07e59
     repo: leanprover-community/mathlib
-group_theory.submonoid.default:
-  comment:
-    message: do not port default files
-    should_port: false
-  ported: false
 group_theory.submonoid.inverses:
   mathlib4_file: Mathlib/GroupTheory/Submonoid/Inverses.lean
   mathlib4_pr: 1987
@@ -7601,8 +7471,6 @@ linear_algebra.clifford_algebra.conjugation:
   ported: false
 linear_algebra.clifford_algebra.contraction:
   ported: false
-linear_algebra.clifford_algebra.default:
-  ported: false
 linear_algebra.clifford_algebra.equivs:
   ported: false
 linear_algebra.clifford_algebra.even:
@@ -7620,8 +7488,6 @@ linear_algebra.coevaluation:
 linear_algebra.contraction:
   ported: false
 linear_algebra.cross_product:
-  ported: false
-linear_algebra.default:
   ported: false
 linear_algebra.determinant:
   ported: false
@@ -7709,8 +7575,6 @@ linear_algebra.matrix.charpoly.linear_map:
 linear_algebra.matrix.charpoly.minpoly:
   ported: false
 linear_algebra.matrix.circulant:
-  ported: false
-linear_algebra.matrix.default:
   ported: false
 linear_algebra.matrix.determinant:
   ported: false
@@ -8432,8 +8296,6 @@ number_theory.number_field.embeddings:
   ported: false
 number_theory.number_field.norm:
   ported: false
-number_theory.padics.default:
-  ported: false
 number_theory.padics.hensel:
   ported: false
 number_theory.padics.padic_integers:
@@ -8694,11 +8556,6 @@ order.cover:
   source:
     commit: 207cfac9fcd06138865b5d04f7091e46d9320432
     repo: leanprover-community/mathlib
-order.default:
-  comment:
-    message: do not port default files
-    should_port: false
-  ported: false
 order.directed:
   mathlib4_file: Mathlib/Order/Directed.lean
   mathlib4_pr: 963
@@ -8778,8 +8635,6 @@ order.filter.curry:
   source:
     commit: d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
     repo: leanprover-community/mathlib
-order.filter.default:
-  ported: false
 order.filter.ennreal:
   ported: false
 order.filter.extr:
@@ -9365,8 +9220,6 @@ representation_theory.maschke:
   ported: false
 ring_theory.adjoin.basic:
   ported: false
-ring_theory.adjoin.default:
-  ported: false
 ring_theory.adjoin.fg:
   ported: false
 ring_theory.adjoin.field:
@@ -9614,8 +9467,6 @@ ring_theory.polynomial.content:
 ring_theory.polynomial.cyclotomic.basic:
   ported: false
 ring_theory.polynomial.cyclotomic.eval:
-  ported: false
-ring_theory.polynomial.default:
   ported: false
 ring_theory.polynomial.dickson:
   ported: false
@@ -10130,8 +9981,6 @@ topology.category.Profinite.projective:
 topology.category.Top.adjunctions:
   ported: false
 topology.category.Top.basic:
-  ported: false
-topology.category.Top.default:
   ported: false
 topology.category.Top.epi_mono:
   ported: false
