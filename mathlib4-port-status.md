@@ -2687,7 +2687,7 @@ topology.algebra.group.basic: 'No'
 topology.algebra.group.compact: 'No'
 topology.algebra.group_completion: 'No'
 topology.algebra.group_with_zero: 'No'
-topology.algebra.infinite_sum: 'No'
+topology.algebra.infinite_sum: No Please wait for mathlib3#18405
 topology.algebra.localization: 'No'
 topology.algebra.module.basic: 'No'
 topology.algebra.module.character_space: 'No'

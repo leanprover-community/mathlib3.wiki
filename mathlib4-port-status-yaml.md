@@ -9753,6 +9753,8 @@ topology.algebra.group_completion:
 topology.algebra.group_with_zero:
   ported: false
 topology.algebra.infinite_sum:
+  comment:
+    message: Please wait for mathlib3#18405
   ported: false
 topology.algebra.localization:
   ported: false
