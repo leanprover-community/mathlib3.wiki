@@ -1572,7 +1572,7 @@ data.pfunctor.multivariate.basic: No mathlib4#1835 e3d9ab8faa9dea8f78155c6c27d62
 data.pfunctor.univariate.M: No mathlib4#1834 8631e2d5ea77f6c13054d9151d82b83069680cb1
 data.pfunctor.univariate.basic: Yes mathlib4#1823 8631e2d5ea77f6c13054d9151d82b83069680cb1
 data.pi.algebra: Yes mathlib4#564 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-data.pi.interval: No mathlib4#2177 d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
+data.pi.interval: Yes mathlib4#2177 d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
 data.pi.lex: Yes mathlib4#1104 d4f69d96f3532729da8ebb763f4bc26fcf640f06
 data.pnat.basic: Yes mathlib4#1144 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 data.pnat.defs: Yes mathlib4#604 c4658a649d216f57e99621708b09dcb3dcccbd23

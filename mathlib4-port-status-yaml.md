@@ -5834,7 +5834,7 @@ data.pi.algebra:
 data.pi.interval:
   mathlib4_file: Mathlib/Data/Pi/Interval.lean
   mathlib4_pr: 2177
-  ported: false
+  ported: true
   source:
     commit: d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
     repo: leanprover-community/mathlib
