@@ -2620,6 +2620,8 @@ analysis.special_functions.trigonometric.inverse:
   ported: false
 analysis.special_functions.trigonometric.inverse_deriv:
   ported: false
+analysis.special_functions.trigonometric.series:
+  ported: false
 analysis.specific_limits.basic:
   ported: false
 analysis.specific_limits.floor_pow:
@@ -2707,8 +2709,6 @@ category_theory.balanced:
 category_theory.bicategory.End:
   ported: false
 category_theory.bicategory.basic:
-  comment:
-    message: depends on slice tactic
   mathlib4_file: Mathlib/CategoryTheory/Bicategory/Basic.lean
   mathlib4_pr: 2126
   ported: true
@@ -2838,14 +2838,7 @@ category_theory.epi_mono:
 category_theory.eq_to_hom:
   ported: false
 category_theory.equivalence:
-  comment:
-    message: depends on obviously and slice tactic
-  mathlib4_file: Mathlib/CategoryTheory/Equivalence.lean
-  mathlib4_pr: 1287
   ported: false
-  source:
-    commit: 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
-    repo: leanprover-community/mathlib
 category_theory.essential_image:
   mathlib4_file: Mathlib/CategoryTheory/EssentialImage.lean
   mathlib4_pr: 1132

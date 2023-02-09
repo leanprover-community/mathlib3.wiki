@@ -773,6 +773,7 @@ analysis.special_functions.trigonometric.deriv: 'No'
 analysis.special_functions.trigonometric.euler_sine_prod: 'No'
 analysis.special_functions.trigonometric.inverse: 'No'
 analysis.special_functions.trigonometric.inverse_deriv: 'No'
+analysis.special_functions.trigonometric.series: 'No'
 analysis.specific_limits.basic: 'No'
 analysis.specific_limits.floor_pow: 'No'
 analysis.specific_limits.normed: 'No'
@@ -817,7 +818,6 @@ category_theory.arrow: 'No'
 category_theory.balanced: 'No'
 category_theory.bicategory.End: 'No'
 category_theory.bicategory.basic: Yes mathlib4#2126 4c19a16e4b705bf135cf9a80ac18fcc99c438514
-  depends on slice tactic
 category_theory.bicategory.coherence: 'No'
 category_theory.bicategory.coherence_tactic: 'No'
 category_theory.bicategory.free: 'No'
@@ -869,8 +869,7 @@ category_theory.endomorphism: 'No'
 category_theory.enriched.basic: 'No'
 category_theory.epi_mono: 'No'
 category_theory.eq_to_hom: 'No'
-category_theory.equivalence: No mathlib4#1287 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
-  depends on obviously and slice tactic
+category_theory.equivalence: 'No'
 category_theory.essential_image: Yes mathlib4#1132 550b58538991c8977703fdeb7c9d51a5aa27df11
 category_theory.essentially_small: 'No'
 category_theory.extensive: 'No'
