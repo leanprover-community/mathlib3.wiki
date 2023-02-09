@@ -10220,7 +10220,7 @@ topology.discrete_quotient:
   mathlib4_pr: 2157
   ported: false
   source:
-    commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+    commit: d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
     repo: leanprover-community/mathlib
 topology.extend_from:
   mathlib4_file: Mathlib/Topology/ExtendFrom.lean
