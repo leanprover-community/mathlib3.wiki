@@ -869,7 +869,7 @@ category_theory.endomorphism: 'No'
 category_theory.enriched.basic: 'No'
 category_theory.epi_mono: 'No'
 category_theory.eq_to_hom: 'No'
-category_theory.equivalence: 'No'
+category_theory.equivalence: No mathlib4#1287 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
 category_theory.essential_image: Yes mathlib4#1132 550b58538991c8977703fdeb7c9d51a5aa27df11
 category_theory.essentially_small: 'No'
 category_theory.extensive: 'No'
@@ -1237,7 +1237,7 @@ data.W.constructions: Yes mathlib4#1961 861a26926586cd46ff80264d121cdb6fa0e35cc1
 data.analysis.filter: No mathlib4#1918 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.analysis.topology: 'No'
 data.array.lemmas: 'No'
-data.bitvec.basic: 'No'
+data.bitvec.basic: No mathlib4#2179 d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
 data.bitvec.core: Yes mathlib4#1731 1126441d6bccf98c81214a0780c73d499f6721fe
 data.bool.all_any: Yes mathlib4#1357 5a3e819569b0f12cbec59d740a2613018e7b8eec
 data.bool.basic: Yes mathlib4#534 c4658a649d216f57e99621708b09dcb3dcccbd23
