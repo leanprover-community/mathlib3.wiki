@@ -2988,6 +2988,9 @@ category_theory.limits.constructions.limits_of_products_and_equalizers:
 category_theory.limits.constructions.over.connected:
   ported: false
 category_theory.limits.constructions.over.default:
+  comment:
+    message: do not port default files
+    should_port: false
   ported: false
 category_theory.limits.constructions.over.products:
   ported: false
@@ -6107,7 +6110,8 @@ data.rbmap.basic:
   ported: false
 data.rbmap.default:
   comment:
-    message: WIP @digama0
+    message: WIP @digama0 do not port default files
+    should_port: false
   ported: false
 data.rbtree.basic:
   comment:

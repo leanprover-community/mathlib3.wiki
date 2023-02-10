@@ -924,7 +924,7 @@ category_theory.limits.constructions.filtered: 'No'
 category_theory.limits.constructions.finite_products_of_binary_products: 'No'
 category_theory.limits.constructions.limits_of_products_and_equalizers: 'No'
 category_theory.limits.constructions.over.connected: 'No'
-category_theory.limits.constructions.over.default: 'No'
+category_theory.limits.constructions.over.default: No do not port default files
 category_theory.limits.constructions.over.products: 'No'
 category_theory.limits.constructions.pullbacks: 'No'
 category_theory.limits.constructions.weakly_initial: 'No'
@@ -1643,7 +1643,7 @@ data.rat.nnrat: 'No'
 data.rat.order: Yes mathlib4#733 a59dad53320b73ef180174aae867addd707ef00e
 data.rat.sqrt: Yes mathlib4#1252 46a64b5b4268c594af770c44d9e502afc6a515cb
 data.rbmap.basic: No WIP @digama0
-data.rbmap.default: No WIP @digama0
+data.rbmap.default: No WIP @digama0 do not port default files
 data.rbtree.basic: No WIP @digama0
 data.rbtree.default_lt: No WIP @digama0
 data.rbtree.find: No WIP @digama0
