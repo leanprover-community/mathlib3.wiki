@@ -1637,7 +1637,7 @@ algebra.order.to_interval_mod:
 algebra.order.upper_lower:
   mathlib4_file: Mathlib/Algebra/Order/UpperLower.lean
   mathlib4_pr: 2008
-  ported: false
+  ported: true
   source:
     commit: d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
     repo: leanprover-community/mathlib
@@ -3885,7 +3885,12 @@ data.analysis.filter:
 data.analysis.topology:
   ported: false
 data.array.lemmas:
+  mathlib4_file: Mathlib/Data/Array/Lemmas.lean
+  mathlib4_pr: 2194
   ported: false
+  source:
+    commit: dde670c9a3f503647fd5bfdf1037bad526d3397a
+    repo: leanprover-community/mathlib
 data.bitvec.basic:
   mathlib4_file: Mathlib/Data/Bitvec/Basic.lean
   mathlib4_pr: 2179

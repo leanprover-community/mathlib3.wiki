@@ -392,7 +392,7 @@ algebra.order.sub.defs: Yes mathlib4#732 70d50ecfd4900dd6d328da39ab7ebd516abe402
 algebra.order.sub.with_top: Yes mathlib4#932 10b4e499f43088dd3bb7b5796184ad5216648ab1
 algebra.order.to_interval_mod: No mathlib4#2148 0a0ec35061ed9960bf0e7ffb0335f44447b58977
   Would be nice to finish mathlib3#17743 first
-algebra.order.upper_lower: No mathlib4#2008 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
+algebra.order.upper_lower: Yes mathlib4#2008 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 algebra.order.with_zero: Yes mathlib4#903 655994e298904d7e5bbd1e18c95defd7b543eb94
 algebra.order.zero_le_one: Yes mathlib4#893 07fee0ca54c320250c98bacf31ca5f288b2bcbe2
 algebra.parity: Yes mathlib4#1092 8631e2d5ea77f6c13054d9151d82b83069680cb1
@@ -1237,7 +1237,7 @@ data.W.cardinal: 'No'
 data.W.constructions: Yes mathlib4#1961 861a26926586cd46ff80264d121cdb6fa0e35cc1
 data.analysis.filter: No mathlib4#1918 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.analysis.topology: 'No'
-data.array.lemmas: 'No'
+data.array.lemmas: No mathlib4#2194 dde670c9a3f503647fd5bfdf1037bad526d3397a
 data.bitvec.basic: No mathlib4#2179 d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
 data.bitvec.core: Yes mathlib4#1731 1126441d6bccf98c81214a0780c73d499f6721fe
 data.bool.all_any: Yes mathlib4#1357 5a3e819569b0f12cbec59d740a2613018e7b8eec
