@@ -8769,7 +8769,12 @@ order.grade:
     commit: 9003f28797c0664a49e4179487267c494477d853
     repo: leanprover-community/mathlib
 order.height:
+  mathlib4_file: Mathlib/Order/Height.lean
+  mathlib4_pr: 2186
   ported: false
+  source:
+    commit: dde670c9a3f503647fd5bfdf1037bad526d3397a
+    repo: leanprover-community/mathlib
 order.heyting.basic:
   mathlib4_file: Mathlib/Order/Heyting/Basic.lean
   mathlib4_pr: 793

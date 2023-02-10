@@ -2380,7 +2380,7 @@ order.fixed_points: Yes mathlib4#1174 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 order.galois_connection: Yes mathlib4#1099 c5c7e2760814660967bc27f0de95d190a22297f3
 order.game_add: Yes mathlib4#645 99e8971dc62f1f7ecf693d75e75fbbabd55849de
 order.grade: Yes mathlib4#1594 9003f28797c0664a49e4179487267c494477d853
-order.height: 'No'
+order.height: No mathlib4#2186 dde670c9a3f503647fd5bfdf1037bad526d3397a
 order.heyting.basic: Yes mathlib4#793 4e42a9d0a79d151ee359c270e498b1a00cc6fa4e
 order.heyting.boundary: Yes mathlib4#844 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 order.heyting.hom: Yes mathlib4#2077 4c19a16e4b705bf135cf9a80ac18fcc99c438514
