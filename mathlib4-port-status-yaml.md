@@ -4065,7 +4065,7 @@ data.fin.basic:
   mathlib4_pr: 84
   ported: true
   source:
-    commit: 7c523cb78f4153682c2929e3006c863bfef463d0
+    commit: 008af8bb14b3ebef7e04ec3b0d63b947dee4d26a
     repo: leanprover-community/mathlib
 data.fin.fin2:
   mathlib4_file: Mathlib/Data/Fin/Fin2.lean
