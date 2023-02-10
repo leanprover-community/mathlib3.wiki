@@ -9628,7 +9628,12 @@ set_theory.cardinal.continuum:
 set_theory.cardinal.divisibility:
   ported: false
 set_theory.cardinal.finite:
+  mathlib4_file: Mathlib/SetTheory/Cardinal/Finite.lean
+  mathlib4_pr: 2182
   ported: false
+  source:
+    commit: dde670c9a3f503647fd5bfdf1037bad526d3397a
+    repo: leanprover-community/mathlib
 set_theory.cardinal.ordinal:
   ported: false
 set_theory.cardinal.schroeder_bernstein:
