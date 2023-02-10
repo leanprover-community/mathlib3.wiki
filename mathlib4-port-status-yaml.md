@@ -7013,7 +7013,12 @@ group_theory.exponent:
 group_theory.finite_abelian:
   ported: false
 group_theory.finiteness:
+  mathlib4_file: Mathlib/GroupTheory/Finiteness.lean
+  mathlib4_pr: 2187
   ported: false
+  source:
+    commit: dde670c9a3f503647fd5bfdf1037bad526d3397a
+    repo: leanprover-community/mathlib
 group_theory.free_abelian_group:
   ported: false
 group_theory.free_abelian_group_finsupp:
