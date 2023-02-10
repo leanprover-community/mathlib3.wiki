@@ -4140,7 +4140,12 @@ data.finite.basic:
     commit: 1126441d6bccf98c81214a0780c73d499f6721fe
     repo: leanprover-community/mathlib
 data.finite.card:
+  mathlib4_file: Mathlib/Data/Finite/Card.lean
+  mathlib4_pr: 2183
   ported: false
+  source:
+    commit: dde670c9a3f503647fd5bfdf1037bad526d3397a
+    repo: leanprover-community/mathlib
 data.finite.defs:
   mathlib4_file: Mathlib/Data/Finite/Defs.lean
   mathlib4_pr: 698
