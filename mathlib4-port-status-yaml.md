@@ -2482,6 +2482,8 @@ analysis.normed_space.continuous_linear_map:
   ported: false
 analysis.normed_space.dual:
   ported: false
+analysis.normed_space.dual_number:
+  ported: false
 analysis.normed_space.enorm:
   ported: false
 analysis.normed_space.exponential:
@@ -2537,6 +2539,8 @@ analysis.normed_space.star.matrix:
 analysis.normed_space.star.mul:
   ported: false
 analysis.normed_space.star.spectrum:
+  ported: false
+analysis.normed_space.triv_sq_zero_ext:
   ported: false
 analysis.normed_space.units:
   ported: false
@@ -6201,7 +6205,12 @@ data.real.pi.leibniz:
 data.real.pi.wallis:
   ported: false
 data.real.pointwise:
+  mathlib4_file: Mathlib/Data/Real/Pointwise.lean
+  mathlib4_pr: 2196
   ported: false
+  source:
+    commit: dde670c9a3f503647fd5bfdf1037bad526d3397a
+    repo: leanprover-community/mathlib
 data.real.sign:
   mathlib4_file: Mathlib/Data/Real/Sign.lean
   mathlib4_pr: 1618
@@ -10221,6 +10230,8 @@ topology.instances.sign:
   source:
     commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
     repo: leanprover-community/mathlib
+topology.instances.triv_sq_zero_ext:
+  ported: false
 topology.is_locally_homeomorph:
   ported: false
 topology.list:
