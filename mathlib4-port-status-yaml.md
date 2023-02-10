@@ -1982,6 +1982,8 @@ algebraic_geometry.Scheme:
   ported: false
 algebraic_geometry.Spec:
   ported: false
+algebraic_geometry.elliptic_curve.point:
+  ported: false
 algebraic_geometry.elliptic_curve.weierstrass:
   ported: false
 algebraic_geometry.function_field:
