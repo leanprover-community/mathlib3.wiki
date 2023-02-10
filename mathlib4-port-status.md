@@ -871,7 +871,7 @@ category_theory.endomorphism: 'No'
 category_theory.enriched.basic: 'No'
 category_theory.epi_mono: 'No'
 category_theory.eq_to_hom: 'No'
-category_theory.equivalence: No mathlib4#1287 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
+category_theory.equivalence: No mathlib4#2195 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
 category_theory.essential_image: Yes mathlib4#1132 550b58538991c8977703fdeb7c9d51a5aa27df11
 category_theory.essentially_small: 'No'
 category_theory.extensive: 'No'
@@ -1055,7 +1055,7 @@ category_theory.morphism_property: 'No'
 category_theory.natural_isomorphism: Yes mathlib4#820 6eb334bd8f3433d5b08ba156b8ec3e6af47e1904
 category_theory.natural_transformation: Yes mathlib4#749 8350c34a64b9bc3fc64335df8006bffcadc7baa6
 category_theory.noetherian: 'No'
-category_theory.opposites: 'No'
+category_theory.opposites: No mathlib4#2195 dde670c9a3f503647fd5bfdf1037bad526d3397a
 category_theory.over: 'No'
 category_theory.path_category: 'No'
 category_theory.pempty: 'No'
