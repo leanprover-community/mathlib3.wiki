@@ -2785,7 +2785,7 @@ topology.fiber_bundle.is_homeomorphic_trivial_bundle: 'No'
 topology.fiber_bundle.trivialization: 'No'
 topology.filter: Yes mathlib4#2117 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.gluing: 'No'
-topology.hom.open: No mathlib4#2172 98e83c3d541c77cdb7da20d79611a780ff8e7d90
+topology.hom.open: Yes mathlib4#2172 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 topology.homeomorph: Yes mathlib4#2004 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 topology.homotopy.basic: 'No'
 topology.homotopy.contractible: 'No'

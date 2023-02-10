@@ -10118,7 +10118,7 @@ topology.gluing:
 topology.hom.open:
   mathlib4_file: Mathlib/Topology/Hom/Open.lean
   mathlib4_pr: 2172
-  ported: false
+  ported: true
   source:
     commit: 98e83c3d541c77cdb7da20d79611a780ff8e7d90
     repo: leanprover-community/mathlib
