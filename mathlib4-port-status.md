@@ -635,6 +635,7 @@ analysis.convex.topology: 'No'
 analysis.convex.uniform: 'No'
 analysis.convolution: 'No'
 analysis.fourier.add_circle: 'No'
+analysis.fourier.riemann_lebesgue_lemma: 'No'
 analysis.hofer: 'No'
 analysis.inner_product_space.adjoint: 'No'
 analysis.inner_product_space.basic: 'No'
@@ -2239,7 +2240,7 @@ number_theory.bernoulli: 'No'
 number_theory.bernoulli_polynomials: 'No'
 number_theory.bertrand: 'No'
 number_theory.class_number.admissible_abs: 'No'
-number_theory.class_number.admissible_absolute_value: 'No'
+number_theory.class_number.admissible_absolute_value: Yes mathlib4#1941 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 number_theory.class_number.admissible_card_pow_degree: 'No'
 number_theory.class_number.finite: 'No'
 number_theory.class_number.function_field: 'No'
@@ -2781,7 +2782,7 @@ topology.discrete_quotient: No mathlib4#2157 d101e93197bb5f6ea89bd7ba386b7f7dff1
 topology.extend_from: Yes mathlib4#2055 b363547b3113d350d053abdf2884e9850a56b205
 topology.fiber_bundle.basic: 'No'
 topology.fiber_bundle.constructions: 'No'
-topology.fiber_bundle.is_homeomorphic_trivial_bundle: 'No'
+topology.fiber_bundle.is_homeomorphic_trivial_bundle: Yes mathlib4#2132 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 topology.fiber_bundle.trivialization: 'No'
 topology.filter: Yes mathlib4#2117 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.gluing: 'No'

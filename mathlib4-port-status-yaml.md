@@ -2344,6 +2344,8 @@ analysis.convolution:
   ported: false
 analysis.fourier.add_circle:
   ported: false
+analysis.fourier.riemann_lebesgue_lemma:
+  ported: false
 analysis.hofer:
   ported: false
 analysis.inner_product_space.adjoint:
@@ -8216,7 +8218,12 @@ number_theory.bertrand:
 number_theory.class_number.admissible_abs:
   ported: false
 number_theory.class_number.admissible_absolute_value:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/ClassNumber/AdmissibleAbsoluteValue.lean
+  mathlib4_pr: 1941
+  ported: true
+  source:
+    commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+    repo: leanprover-community/mathlib
 number_theory.class_number.admissible_card_pow_degree:
   ported: false
 number_theory.class_number.finite:
@@ -10117,7 +10124,12 @@ topology.fiber_bundle.basic:
 topology.fiber_bundle.constructions:
   ported: false
 topology.fiber_bundle.is_homeomorphic_trivial_bundle:
-  ported: false
+  mathlib4_file: Mathlib/Topology/FiberBundle/IsHomeomorphicTrivialBundle.lean
+  mathlib4_pr: 2132
+  ported: true
+  source:
+    commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+    repo: leanprover-community/mathlib
 topology.fiber_bundle.trivialization:
   ported: false
 topology.filter:
