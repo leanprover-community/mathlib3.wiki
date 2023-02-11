@@ -43,7 +43,7 @@
 algebra.abs: Yes mathlib4#477 c4658a649d216f57e99621708b09dcb3dcccbd23
 algebra.add_torsor: Yes mathlib4#1542 9003f28797c0664a49e4179487267c494477d853 blocked
   by dangerous instances
-algebra.algebra.basic: 'No'
+algebra.algebra.basic: No please wait for mathlib3#18422
 algebra.algebra.bilinear: 'No'
 algebra.algebra.equiv: 'No'
 algebra.algebra.hom: 'No'
@@ -2610,7 +2610,7 @@ ring_theory.ring_invo: Yes mathlib4#1276 09597669f02422ed388036273d8848119699c22
 ring_theory.roots_of_unity: 'No'
 ring_theory.simple_module: 'No'
 ring_theory.subring.basic: Yes mathlib4#1945 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-ring_theory.subring.pointwise: 'No'
+ring_theory.subring.pointwise: No mathlib4#2212 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 ring_theory.subsemiring.basic: Yes mathlib4#1862 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 ring_theory.subsemiring.pointwise: Yes mathlib4#1983 59694bd07f0a39c5beccba34bd9f413a160782bf
 ring_theory.tensor_product: 'No'

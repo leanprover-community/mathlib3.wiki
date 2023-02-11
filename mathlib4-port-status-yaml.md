@@ -57,6 +57,8 @@ algebra.add_torsor:
     commit: 9003f28797c0664a49e4179487267c494477d853
     repo: leanprover-community/mathlib
 algebra.algebra.basic:
+  comment:
+    message: please wait for mathlib3#18422
   ported: false
 algebra.algebra.bilinear:
   ported: false
@@ -9633,7 +9635,12 @@ ring_theory.subring.basic:
     commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
     repo: leanprover-community/mathlib
 ring_theory.subring.pointwise:
+  mathlib4_file: Mathlib/RingTheory/Subring/Pointwise.lean
+  mathlib4_pr: 2212
   ported: false
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 ring_theory.subsemiring.basic:
   mathlib4_file: Mathlib/RingTheory/Subsemiring/Basic.lean
   mathlib4_pr: 1862
