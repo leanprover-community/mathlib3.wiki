@@ -882,7 +882,7 @@ category_theory.fin_category: 'No'
 category_theory.full_subcategory: Yes mathlib4#1126 550b58538991c8977703fdeb7c9d51a5aa27df11
 category_theory.functor.basic: Yes mathlib4#749 8350c34a64b9bc3fc64335df8006bffcadc7baa6
 category_theory.functor.category: Yes mathlib4#749 8350c34a64b9bc3fc64335df8006bffcadc7baa6
-category_theory.functor.const: 'No'
+category_theory.functor.const: No mathlib4#2208 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.functor.currying: 'No'
 category_theory.functor.epi_mono: 'No'
 category_theory.functor.flat: 'No'
@@ -1516,7 +1516,7 @@ data.nat.choose.factorization: 'No'
 data.nat.choose.multinomial: 'No'
 data.nat.choose.sum: Yes mathlib4#2121 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 data.nat.choose.vandermonde: 'No'
-data.nat.count: 'No'
+data.nat.count: No mathlib4#2209 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 data.nat.digits: 'No'
 data.nat.dist: Yes mathlib4#1023 318fa77a2ba140a221a5b6cabae466ba855c2ffc
 data.nat.even_odd_rec: Yes mathlib4#1148 18a5306c091183ac90884daa9373fa3b178e8607
@@ -2763,7 +2763,7 @@ topology.category.TopCommRing: 'No'
 topology.category.UniformSpace: 'No'
 topology.compact_open: Yes mathlib4#2123 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.connected: Yes mathlib4#1934 d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
-topology.constructions: Yes mathlib4#1906 bcfa726826abd57587355b4b5b7e78ad6527b7e4
+topology.constructions: Yes mathlib4#1906 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.continuous_function.algebra: 'No'
 topology.continuous_function.basic: Yes mathlib4#2053 b363547b3113d350d053abdf2884e9850a56b205
 topology.continuous_function.bounded: 'No'

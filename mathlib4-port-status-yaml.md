@@ -2909,7 +2909,12 @@ category_theory.functor.category:
     commit: 8350c34a64b9bc3fc64335df8006bffcadc7baa6
     repo: leanprover-community/mathlib
 category_theory.functor.const:
+  mathlib4_file: Mathlib/CategoryTheory/Functor/Const.lean
+  mathlib4_pr: 2208
   ported: false
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 category_theory.functor.currying:
   ported: false
 category_theory.functor.epi_mono:
@@ -5544,7 +5549,12 @@ data.nat.choose.sum:
 data.nat.choose.vandermonde:
   ported: false
 data.nat.count:
+  mathlib4_file: Mathlib/Data/Nat/Count.lean
+  mathlib4_pr: 2209
   ported: false
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 data.nat.digits:
   ported: false
 data.nat.dist:
@@ -10100,7 +10110,7 @@ topology.constructions:
   mathlib4_pr: 1906
   ported: true
   source:
-    commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
 topology.continuous_function.algebra:
   ported: false
