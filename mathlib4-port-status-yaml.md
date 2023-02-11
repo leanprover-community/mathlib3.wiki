@@ -3347,7 +3347,12 @@ category_theory.preadditive.yoneda:
 category_theory.products.associator:
   ported: false
 category_theory.products.basic:
+  mathlib4_file: Mathlib/CategoryTheory/Products/Basic.lean
+  mathlib4_pr: 2211
   ported: false
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 category_theory.products.bifunctor:
   ported: false
 category_theory.punit:
@@ -4191,7 +4196,12 @@ data.finite.basic:
     commit: 1126441d6bccf98c81214a0780c73d499f6721fe
     repo: leanprover-community/mathlib
 data.finite.card:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finite/Card.lean
+  mathlib4_pr: 2183
+  ported: true
+  source:
+    commit: dde670c9a3f503647fd5bfdf1037bad526d3397a
+    repo: leanprover-community/mathlib
 data.finite.defs:
   mathlib4_file: Mathlib/Data/Finite/Defs.lean
   mathlib4_pr: 698
@@ -7077,7 +7087,7 @@ group_theory.finite_abelian:
 group_theory.finiteness:
   mathlib4_file: Mathlib/GroupTheory/Finiteness.lean
   mathlib4_pr: 2187
-  ported: false
+  ported: true
   source:
     commit: dde670c9a3f503647fd5bfdf1037bad526d3397a
     repo: leanprover-community/mathlib
@@ -9618,7 +9628,7 @@ ring_theory.simple_module:
 ring_theory.subring.basic:
   mathlib4_file: Mathlib/RingTheory/Subring/Basic.lean
   mathlib4_pr: 1945
-  ported: false
+  ported: true
   source:
     commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
     repo: leanprover-community/mathlib

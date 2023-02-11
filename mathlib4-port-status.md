@@ -1082,7 +1082,7 @@ category_theory.preadditive.schur: 'No'
 category_theory.preadditive.single_obj: 'No'
 category_theory.preadditive.yoneda: 'No'
 category_theory.products.associator: 'No'
-category_theory.products.basic: 'No'
+category_theory.products.basic: No mathlib4#2211 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.products.bifunctor: 'No'
 category_theory.punit: 'No'
 category_theory.quotient: 'No'
@@ -1287,7 +1287,7 @@ data.fin.tuple.sort: Yes mathlib4#1811 8631e2d5ea77f6c13054d9151d82b83069680cb1
 data.fin.vec_notation: Yes mathlib4#1741 2445c98ae4b87eabebdde552593519b9b6dc350c
 data.fin_enum: Yes mathlib4#1607 9003f28797c0664a49e4179487267c494477d853
 data.finite.basic: Yes mathlib4#1722 1126441d6bccf98c81214a0780c73d499f6721fe
-data.finite.card: 'No'
+data.finite.card: Yes mathlib4#2183 dde670c9a3f503647fd5bfdf1037bad526d3397a
 data.finite.defs: Yes mathlib4#698 a148d797a1094ab554ad4183a4ad6f130358ef64
 data.finite.set: Yes mathlib4#1685 509de852e1de55e1efa8eacfa11df0823f26f226
 data.finmap: Yes mathlib4#1591 9003f28797c0664a49e4179487267c494477d853
@@ -1859,7 +1859,7 @@ group_theory.double_coset: Yes mathlib4#2076 4c19a16e4b705bf135cf9a80ac18fcc99c4
 group_theory.eckmann_hilton: Yes mathlib4#626 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
 group_theory.exponent: 'No'
 group_theory.finite_abelian: 'No'
-group_theory.finiteness: No mathlib4#2187 dde670c9a3f503647fd5bfdf1037bad526d3397a
+group_theory.finiteness: Yes mathlib4#2187 dde670c9a3f503647fd5bfdf1037bad526d3397a
 group_theory.free_abelian_group: 'No'
 group_theory.free_abelian_group_finsupp: 'No'
 group_theory.free_group: Yes mathlib4#1867 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
@@ -2609,7 +2609,7 @@ ring_theory.ring_hom_properties: 'No'
 ring_theory.ring_invo: Yes mathlib4#1276 09597669f02422ed388036273d8848119699c22f
 ring_theory.roots_of_unity: 'No'
 ring_theory.simple_module: 'No'
-ring_theory.subring.basic: No mathlib4#1945 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+ring_theory.subring.basic: Yes mathlib4#1945 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 ring_theory.subring.pointwise: 'No'
 ring_theory.subsemiring.basic: Yes mathlib4#1862 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 ring_theory.subsemiring.pointwise: Yes mathlib4#1983 59694bd07f0a39c5beccba34bd9f413a160782bf
