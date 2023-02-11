@@ -3277,7 +3277,12 @@ category_theory.natural_transformation:
 category_theory.noetherian:
   ported: false
 category_theory.opposites:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Opposites.lean
+  mathlib4_pr: 2195
+  ported: true
+  source:
+    commit: dde670c9a3f503647fd5bfdf1037bad526d3397a
+    repo: leanprover-community/mathlib
 category_theory.over:
   ported: false
 category_theory.path_category:
