@@ -1637,7 +1637,7 @@ data.rat.basic: Yes mathlib4#998 a59dad53320b73ef180174aae867addd707ef00e
 data.rat.big_operators: Yes mathlib4#1660 008205aa645b3f194c1da47025c5f110c8406eab
 data.rat.cast: Yes mathlib4#1261 422e70f7ce183d2900c586a8cda8381e788a0c62
 data.rat.defs: Yes mathlib4#733 18a5306c091183ac90884daa9373fa3b178e8607
-data.rat.denumerable: 'No'
+data.rat.denumerable: No mathlib4#2197 dde670c9a3f503647fd5bfdf1037bad526d3397a
 data.rat.encodable: Yes mathlib4#1569 9003f28797c0664a49e4179487267c494477d853
 data.rat.floor: Yes mathlib4#1418 e1bccd6e40ae78370f01659715d3c948716e3b7e
 data.rat.init: Yes mathlib4#695 f340f229b1f461aa1c8ee11e0a172d0a3b301a4a

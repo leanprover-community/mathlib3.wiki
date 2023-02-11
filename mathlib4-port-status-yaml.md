@@ -6075,7 +6075,12 @@ data.rat.defs:
     commit: 18a5306c091183ac90884daa9373fa3b178e8607
     repo: leanprover-community/mathlib
 data.rat.denumerable:
+  mathlib4_file: Mathlib/Data/Rat/Denumerable.lean
+  mathlib4_pr: 2197
   ported: false
+  source:
+    commit: dde670c9a3f503647fd5bfdf1037bad526d3397a
+    repo: leanprover-community/mathlib
 data.rat.encodable:
   mathlib4_file: Mathlib/Data/Rat/Encodable.lean
   mathlib4_pr: 1569
