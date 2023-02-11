@@ -2689,7 +2689,12 @@ category_theory.adhesive:
 category_theory.adjunction.adjoint_functor_theorems:
   ported: false
 category_theory.adjunction.basic:
+  mathlib4_file: Mathlib/CategoryTheory/Adjunction/Basic.lean
+  mathlib4_pr: 2198
   ported: false
+  source:
+    commit: d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
+    repo: leanprover-community/mathlib
 category_theory.adjunction.comma:
   ported: false
 category_theory.adjunction.evaluation:
@@ -2847,7 +2852,7 @@ category_theory.eq_to_hom:
   ported: false
 category_theory.equivalence:
   mathlib4_file: Mathlib/CategoryTheory/Equivalence.lean
-  mathlib4_pr: 2195
+  mathlib4_pr: 2198
   ported: false
   source:
     commit: 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef

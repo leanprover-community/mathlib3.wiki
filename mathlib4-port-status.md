@@ -807,7 +807,7 @@ category_theory.action: 'No'
 category_theory.additive.basic: 'No'
 category_theory.adhesive: 'No'
 category_theory.adjunction.adjoint_functor_theorems: 'No'
-category_theory.adjunction.basic: 'No'
+category_theory.adjunction.basic: No mathlib4#2198 d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
 category_theory.adjunction.comma: 'No'
 category_theory.adjunction.evaluation: 'No'
 category_theory.adjunction.fully_faithful: 'No'
@@ -873,7 +873,7 @@ category_theory.endomorphism: 'No'
 category_theory.enriched.basic: 'No'
 category_theory.epi_mono: 'No'
 category_theory.eq_to_hom: 'No'
-category_theory.equivalence: No mathlib4#2195 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
+category_theory.equivalence: No mathlib4#2198 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
 category_theory.essential_image: Yes mathlib4#1132 550b58538991c8977703fdeb7c9d51a5aa27df11
 category_theory.essentially_small: 'No'
 category_theory.extensive: 'No'
