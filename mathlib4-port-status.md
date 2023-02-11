@@ -872,7 +872,7 @@ category_theory.endofunctor.algebra: 'No'
 category_theory.endomorphism: 'No'
 category_theory.enriched.basic: 'No'
 category_theory.epi_mono: 'No'
-category_theory.eq_to_hom: No mathlib4#2207 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+category_theory.eq_to_hom: Yes mathlib4#2207 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.equivalence: Yes mathlib4#1287 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
 category_theory.essential_image: Yes mathlib4#1132 550b58538991c8977703fdeb7c9d51a5aa27df11
 category_theory.essentially_small: 'No'
@@ -882,7 +882,7 @@ category_theory.fin_category: 'No'
 category_theory.full_subcategory: Yes mathlib4#1126 550b58538991c8977703fdeb7c9d51a5aa27df11
 category_theory.functor.basic: Yes mathlib4#749 8350c34a64b9bc3fc64335df8006bffcadc7baa6
 category_theory.functor.category: Yes mathlib4#749 8350c34a64b9bc3fc64335df8006bffcadc7baa6
-category_theory.functor.const: No mathlib4#2208 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+category_theory.functor.const: Yes mathlib4#2208 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.functor.currying: 'No'
 category_theory.functor.epi_mono: 'No'
 category_theory.functor.flat: 'No'

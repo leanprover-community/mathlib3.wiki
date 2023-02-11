@@ -2861,7 +2861,7 @@ category_theory.epi_mono:
 category_theory.eq_to_hom:
   mathlib4_file: Mathlib/CategoryTheory/EqToHom.lean
   mathlib4_pr: 2207
-  ported: false
+  ported: true
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
@@ -2911,7 +2911,7 @@ category_theory.functor.category:
 category_theory.functor.const:
   mathlib4_file: Mathlib/CategoryTheory/Functor/Const.lean
   mathlib4_pr: 2208
-  ported: false
+  ported: true
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
