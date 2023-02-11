@@ -7184,7 +7184,12 @@ group_theory.group_action.prod:
     commit: aba57d4d3dae35460225919dcd82fe91355162f9
     repo: leanprover-community/mathlib
 group_theory.group_action.quotient:
+  mathlib4_file: Mathlib/GroupTheory/GroupAction/Quotient.lean
+  mathlib4_pr: 2213
   ported: false
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 group_theory.group_action.sigma:
   mathlib4_file: Mathlib/GroupTheory/GroupAction/Sigma.lean
   mathlib4_pr: 885
