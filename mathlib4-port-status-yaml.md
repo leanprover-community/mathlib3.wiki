@@ -1498,7 +1498,7 @@ algebra.order.monoid.with_zero.defs:
 algebra.order.nonneg.field:
   mathlib4_file: Mathlib/Algebra/Order/Nonneg/Field.lean
   mathlib4_pr: 2200
-  ported: false
+  ported: true
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
@@ -9787,7 +9787,12 @@ set_theory.lists:
 set_theory.ordinal.arithmetic:
   ported: false
 set_theory.ordinal.basic:
+  mathlib4_file: Mathlib/SetTheory/Ordinal/Basic.lean
+  mathlib4_pr: 2217
   ported: false
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 set_theory.ordinal.cantor_normal_form:
   ported: false
 set_theory.ordinal.fixed_point:
