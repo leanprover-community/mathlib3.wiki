@@ -10415,7 +10415,12 @@ topology.nhds_set:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 topology.noetherian_space:
+  mathlib4_file: Mathlib/Topology/NoetherianSpace.lean
+  mathlib4_pr: 2219
   ported: false
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 topology.omega_complete_partial_order:
   mathlib4_file: Mathlib/Topology/OmegaCompletePartialOrder.lean
   mathlib4_pr: 2034
