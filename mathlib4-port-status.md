@@ -830,7 +830,7 @@ category_theory.bicategory.functor_bicategory: 'No'
 category_theory.bicategory.locally_discrete: 'No'
 category_theory.bicategory.natural_transformation: 'No'
 category_theory.bicategory.single_obj: 'No'
-category_theory.bicategory.strict: No mathlib4#2218 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+category_theory.bicategory.strict: Yes mathlib4#2218 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.category.Bipointed: 'No'
 category_theory.category.Cat: 'No'
 category_theory.category.Cat.limit: 'No'
