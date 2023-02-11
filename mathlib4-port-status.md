@@ -2642,7 +2642,7 @@ ring_theory.witt_vector.teichmuller: 'No'
 ring_theory.witt_vector.truncated: 'No'
 ring_theory.witt_vector.verschiebung: 'No'
 ring_theory.witt_vector.witt_polynomial: 'No'
-set_theory.cardinal.basic: No mathlib4#2084 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+set_theory.cardinal.basic: 'No'
 set_theory.cardinal.cofinality: 'No'
 set_theory.cardinal.continuum: 'No'
 set_theory.cardinal.divisibility: 'No'

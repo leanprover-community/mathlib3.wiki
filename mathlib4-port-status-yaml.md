@@ -9682,12 +9682,7 @@ ring_theory.witt_vector.verschiebung:
 ring_theory.witt_vector.witt_polynomial:
   ported: false
 set_theory.cardinal.basic:
-  mathlib4_file: Mathlib/SetTheory/Cardinal/Basic.lean
-  mathlib4_pr: 2084
   ported: false
-  source:
-    commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
-    repo: leanprover-community/mathlib
 set_theory.cardinal.cofinality:
   ported: false
 set_theory.cardinal.continuum:
