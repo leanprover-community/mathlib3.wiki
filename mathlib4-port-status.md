@@ -1846,7 +1846,7 @@ geometry.manifold.partition_of_unity: 'No'
 geometry.manifold.smooth_manifold_with_corners: 'No'
 geometry.manifold.tangent_bundle: 'No'
 geometry.manifold.whitney_embedding: 'No'
-group_theory.abelianization: No mathlib4#2215 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+group_theory.abelianization: Yes mathlib4#2215 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 group_theory.archimedean: Yes mathlib4#1856 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 group_theory.commensurable: 'No'
 group_theory.commutator: Yes mathlib4#2143 0a0ec35061ed9960bf0e7ffb0335f44447b58977
@@ -2872,7 +2872,7 @@ topology.quasi_separated: 'No'
 topology.semicontinuous: 'No'
 topology.separation: Yes mathlib4#1940 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 topology.sequences: 'No'
-topology.sets.closeds: No mathlib4#2216 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+topology.sets.closeds: Yes mathlib4#2216 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.sets.compacts: 'No'
 topology.sets.opens: Yes mathlib4#2118 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.sets.order: 'No'
