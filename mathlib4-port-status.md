@@ -1287,7 +1287,7 @@ data.fin.tuple.sort: Yes mathlib4#1811 8631e2d5ea77f6c13054d9151d82b83069680cb1
 data.fin.vec_notation: Yes mathlib4#1741 2445c98ae4b87eabebdde552593519b9b6dc350c
 data.fin_enum: Yes mathlib4#1607 9003f28797c0664a49e4179487267c494477d853
 data.finite.basic: Yes mathlib4#1722 1126441d6bccf98c81214a0780c73d499f6721fe
-data.finite.card: No mathlib4#2183 dde670c9a3f503647fd5bfdf1037bad526d3397a
+data.finite.card: 'No'
 data.finite.defs: Yes mathlib4#698 a148d797a1094ab554ad4183a4ad6f130358ef64
 data.finite.set: Yes mathlib4#1685 509de852e1de55e1efa8eacfa11df0823f26f226
 data.finmap: Yes mathlib4#1591 9003f28797c0664a49e4179487267c494477d853
@@ -1849,7 +1849,7 @@ geometry.manifold.whitney_embedding: 'No'
 group_theory.abelianization: 'No'
 group_theory.archimedean: Yes mathlib4#1856 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 group_theory.commensurable: 'No'
-group_theory.commutator: No mathlib4#2143 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+group_theory.commutator: Yes mathlib4#2143 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 group_theory.commuting_probability: 'No'
 group_theory.complement: 'No'
 group_theory.congruence: Yes mathlib4#1316 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
@@ -2646,7 +2646,7 @@ set_theory.cardinal.basic: Yes mathlib4#2084 4c19a16e4b705bf135cf9a80ac18fcc99c4
 set_theory.cardinal.cofinality: 'No'
 set_theory.cardinal.continuum: 'No'
 set_theory.cardinal.divisibility: 'No'
-set_theory.cardinal.finite: No mathlib4#2182 dde670c9a3f503647fd5bfdf1037bad526d3397a
+set_theory.cardinal.finite: Yes mathlib4#2182 dde670c9a3f503647fd5bfdf1037bad526d3397a
 set_theory.cardinal.ordinal: 'No'
 set_theory.cardinal.schroeder_bernstein: Yes mathlib4#1296 1e05171a5e8cf18d98d9cf7b207540acb044acae
 set_theory.game.basic: 'No'

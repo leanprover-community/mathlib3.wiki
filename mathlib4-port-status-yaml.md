@@ -4191,12 +4191,7 @@ data.finite.basic:
     commit: 1126441d6bccf98c81214a0780c73d499f6721fe
     repo: leanprover-community/mathlib
 data.finite.card:
-  mathlib4_file: Mathlib/Data/Finite/Card.lean
-  mathlib4_pr: 2183
   ported: false
-  source:
-    commit: dde670c9a3f503647fd5bfdf1037bad526d3397a
-    repo: leanprover-community/mathlib
 data.finite.defs:
   mathlib4_file: Mathlib/Data/Finite/Defs.lean
   mathlib4_pr: 698
@@ -7032,7 +7027,7 @@ group_theory.commensurable:
 group_theory.commutator:
   mathlib4_file: Mathlib/GroupTheory/Commutator.lean
   mathlib4_pr: 2143
-  ported: false
+  ported: true
   source:
     commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
     repo: leanprover-community/mathlib
@@ -9717,7 +9712,7 @@ set_theory.cardinal.divisibility:
 set_theory.cardinal.finite:
   mathlib4_file: Mathlib/SetTheory/Cardinal/Finite.lean
   mathlib4_pr: 2182
-  ported: false
+  ported: true
   source:
     commit: dde670c9a3f503647fd5bfdf1037bad526d3397a
     repo: leanprover-community/mathlib
