@@ -1504,8 +1504,8 @@ algebra.order.nonneg.ring:
   comment:
     message: Blocked by difficult to diagnose timeout
   mathlib4_file: Mathlib/Algebra/Order/Nonneg/Ring.lean
-  mathlib4_pr: 2200
-  ported: false
+  mathlib4_pr: 1260
+  ported: true
   source:
     commit: 422e70f7ce183d2900c586a8cda8381e788a0c62
     repo: leanprover-community/mathlib
@@ -2857,8 +2857,8 @@ category_theory.eq_to_hom:
   ported: false
 category_theory.equivalence:
   mathlib4_file: Mathlib/CategoryTheory/Equivalence.lean
-  mathlib4_pr: 2198
-  ported: false
+  mathlib4_pr: 1287
+  ported: true
   source:
     commit: 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
     repo: leanprover-community/mathlib
@@ -3899,7 +3899,7 @@ data.W.constructions:
 data.analysis.filter:
   mathlib4_file: Mathlib/Data/Analysis/Filter.lean
   mathlib4_pr: 1918
-  ported: false
+  ported: true
   source:
     commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
     repo: leanprover-community/mathlib
@@ -8195,7 +8195,7 @@ measure_theory.measure.with_density_vector_measure:
 measure_theory.pi_system:
   mathlib4_file: Mathlib/MeasureTheory/PiSystem.lean
   mathlib4_pr: 2160
-  ported: false
+  ported: true
   source:
     commit: 98e83c3d541c77cdb7da20d79611a780ff8e7d90
     repo: leanprover-community/mathlib
@@ -9971,7 +9971,7 @@ topology.algebra.ring:
 topology.algebra.semigroup:
   mathlib4_file: Mathlib/Topology/Algebra/Semigroup.lean
   mathlib4_pr: 2080
-  ported: false
+  ported: true
   source:
     commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
     repo: leanprover-community/mathlib
@@ -10074,7 +10074,7 @@ topology.category.UniformSpace:
 topology.compact_open:
   mathlib4_file: Mathlib/Topology/CompactOpen.lean
   mathlib4_pr: 2123
-  ported: false
+  ported: true
   source:
     commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
     repo: leanprover-community/mathlib
@@ -10257,7 +10257,12 @@ topology.is_locally_homeomorph:
 topology.list:
   ported: false
 topology.local_at_target:
+  mathlib4_file: Mathlib/Topology/LocalAtTarget.lean
+  mathlib4_pr: 2205
   ported: false
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 topology.local_extr:
   mathlib4_file: Mathlib/Topology/LocalExtr.lean
   mathlib4_pr: 1909
@@ -10399,7 +10404,7 @@ topology.order.lattice:
 topology.order.lower_topology:
   mathlib4_file: Mathlib/Topology/Order/LowerTopology.lean
   mathlib4_pr: 2163
-  ported: false
+  ported: true
   source:
     commit: 98e83c3d541c77cdb7da20d79611a780ff8e7d90
     repo: leanprover-community/mathlib
