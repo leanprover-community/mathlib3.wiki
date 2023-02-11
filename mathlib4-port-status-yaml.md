@@ -8125,7 +8125,7 @@ measure_theory.lattice:
 measure_theory.measurable_space:
   mathlib4_file: Mathlib/MeasureTheory/MeasurableSpace.lean
   mathlib4_pr: 2174
-  ported: false
+  ported: true
   source:
     commit: d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
     repo: leanprover-community/mathlib

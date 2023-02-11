@@ -2185,7 +2185,7 @@ measure_theory.integral.set_to_l1: 'No'
 measure_theory.integral.torus_integral: 'No'
 measure_theory.integral.vitali_caratheodory: 'No'
 measure_theory.lattice: 'No'
-measure_theory.measurable_space: No mathlib4#2174 d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
+measure_theory.measurable_space: Yes mathlib4#2174 d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
 measure_theory.measurable_space_def: Yes mathlib4#2108 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 measure_theory.measure.ae_disjoint: 'No'
 measure_theory.measure.ae_measurable: 'No'
