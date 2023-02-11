@@ -830,7 +830,7 @@ category_theory.bicategory.functor_bicategory: 'No'
 category_theory.bicategory.locally_discrete: 'No'
 category_theory.bicategory.natural_transformation: 'No'
 category_theory.bicategory.single_obj: 'No'
-category_theory.bicategory.strict: 'No'
+category_theory.bicategory.strict: No mathlib4#2218 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.category.Bipointed: 'No'
 category_theory.category.Cat: 'No'
 category_theory.category.Cat.limit: 'No'
@@ -1875,7 +1875,7 @@ group_theory.group_action.opposite: Yes mathlib4#1001 fc2ed6f838ce7c9b7c7171e58d
 group_theory.group_action.option: Yes mathlib4#884 f1a2caaf51ef593799107fe9a8d5e411599f3996
 group_theory.group_action.pi: Yes mathlib4#1115 bbeb185db4ccee8ed07dc48449414ebfa39cb821
 group_theory.group_action.prod: Yes mathlib4#1056 aba57d4d3dae35460225919dcd82fe91355162f9
-group_theory.group_action.quotient: No mathlib4#2213 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+group_theory.group_action.quotient: Yes mathlib4#2213 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 group_theory.group_action.sigma: Yes mathlib4#885 f1a2caaf51ef593799107fe9a8d5e411599f3996
 group_theory.group_action.sub_mul_action: Yes mathlib4#1872 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 group_theory.group_action.sub_mul_action.pointwise: Yes mathlib4#1893 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c

@@ -2752,7 +2752,12 @@ category_theory.bicategory.natural_transformation:
 category_theory.bicategory.single_obj:
   ported: false
 category_theory.bicategory.strict:
+  mathlib4_file: Mathlib/CategoryTheory/Bicategory/Strict.lean
+  mathlib4_pr: 2218
   ported: false
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 category_theory.category.Bipointed:
   ported: false
 category_theory.category.Cat:
@@ -7191,7 +7196,7 @@ group_theory.group_action.prod:
 group_theory.group_action.quotient:
   mathlib4_file: Mathlib/GroupTheory/GroupAction/Quotient.lean
   mathlib4_pr: 2213
-  ported: false
+  ported: true
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
