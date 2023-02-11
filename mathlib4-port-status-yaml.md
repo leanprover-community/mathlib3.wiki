@@ -2859,7 +2859,12 @@ category_theory.enriched.basic:
 category_theory.epi_mono:
   ported: false
 category_theory.eq_to_hom:
+  mathlib4_file: Mathlib/CategoryTheory/EqToHom.lean
+  mathlib4_pr: 2207
   ported: false
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 category_theory.equivalence:
   mathlib4_file: Mathlib/CategoryTheory/Equivalence.lean
   mathlib4_pr: 1287
