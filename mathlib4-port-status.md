@@ -1264,7 +1264,7 @@ data.countable.defs: Yes mathlib4#736 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 data.countable.small: Yes mathlib4#1128 bbeb185db4ccee8ed07dc48449414ebfa39cb821
 data.dfinsupp.basic: Yes mathlib4#1829 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
 data.dfinsupp.interval: Yes mathlib4#2162 98e83c3d541c77cdb7da20d79611a780ff8e7d90
-data.dfinsupp.lex: 'No'
+data.dfinsupp.lex: No mathlib4#2199 dde670c9a3f503647fd5bfdf1037bad526d3397a
 data.dfinsupp.multiset: 'No'
 data.dfinsupp.ne_locus: Yes mathlib4#1937 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.dfinsupp.order: Yes mathlib4#1942 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c

@@ -4024,7 +4024,12 @@ data.dfinsupp.interval:
     commit: 98e83c3d541c77cdb7da20d79611a780ff8e7d90
     repo: leanprover-community/mathlib
 data.dfinsupp.lex:
+  mathlib4_file: Mathlib/Data/Dfinsupp/Lex.lean
+  mathlib4_pr: 2199
   ported: false
+  source:
+    commit: dde670c9a3f503647fd5bfdf1037bad526d3397a
+    repo: leanprover-community/mathlib
 data.dfinsupp.multiset:
   ported: false
 data.dfinsupp.ne_locus:
