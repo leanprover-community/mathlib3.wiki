@@ -3277,12 +3277,7 @@ category_theory.natural_transformation:
 category_theory.noetherian:
   ported: false
 category_theory.opposites:
-  mathlib4_file: Mathlib/CategoryTheory/Opposites.lean
-  mathlib4_pr: 2195
   ported: false
-  source:
-    commit: dde670c9a3f503647fd5bfdf1037bad526d3397a
-    repo: leanprover-community/mathlib
 category_theory.over:
   ported: false
 category_theory.path_category:
@@ -9682,7 +9677,12 @@ ring_theory.witt_vector.verschiebung:
 ring_theory.witt_vector.witt_polynomial:
   ported: false
 set_theory.cardinal.basic:
-  ported: false
+  mathlib4_file: Mathlib/SetTheory/Cardinal/Basic.lean
+  mathlib4_pr: 2084
+  ported: true
+  source:
+    commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+    repo: leanprover-community/mathlib
 set_theory.cardinal.cofinality:
   ported: false
 set_theory.cardinal.continuum:

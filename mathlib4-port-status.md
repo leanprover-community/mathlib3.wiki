@@ -1057,7 +1057,7 @@ category_theory.morphism_property: 'No'
 category_theory.natural_isomorphism: Yes mathlib4#820 6eb334bd8f3433d5b08ba156b8ec3e6af47e1904
 category_theory.natural_transformation: Yes mathlib4#749 8350c34a64b9bc3fc64335df8006bffcadc7baa6
 category_theory.noetherian: 'No'
-category_theory.opposites: No mathlib4#2195 dde670c9a3f503647fd5bfdf1037bad526d3397a
+category_theory.opposites: 'No'
 category_theory.over: 'No'
 category_theory.path_category: 'No'
 category_theory.pempty: 'No'
@@ -2642,7 +2642,7 @@ ring_theory.witt_vector.teichmuller: 'No'
 ring_theory.witt_vector.truncated: 'No'
 ring_theory.witt_vector.verschiebung: 'No'
 ring_theory.witt_vector.witt_polynomial: 'No'
-set_theory.cardinal.basic: 'No'
+set_theory.cardinal.basic: Yes mathlib4#2084 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 set_theory.cardinal.cofinality: 'No'
 set_theory.cardinal.continuum: 'No'
 set_theory.cardinal.divisibility: 'No'
