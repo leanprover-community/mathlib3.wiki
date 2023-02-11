@@ -10496,7 +10496,12 @@ topology.separation:
 topology.sequences:
   ported: false
 topology.sets.closeds:
+  mathlib4_file: Mathlib/Topology/Sets/Closeds.lean
+  mathlib4_pr: 2216
   ported: false
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 topology.sets.compacts:
   ported: false
 topology.sets.opens:

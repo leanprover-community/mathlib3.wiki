@@ -2872,7 +2872,7 @@ topology.quasi_separated: 'No'
 topology.semicontinuous: 'No'
 topology.separation: Yes mathlib4#1940 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 topology.sequences: 'No'
-topology.sets.closeds: 'No'
+topology.sets.closeds: No mathlib4#2216 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.sets.compacts: 'No'
 topology.sets.opens: Yes mathlib4#2118 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.sets.order: 'No'
