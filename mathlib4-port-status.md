@@ -1282,7 +1282,7 @@ data.fin.succ_pred: Yes mathlib4#1511 7c523cb78f4153682c2929e3006c863bfef463d0
 data.fin.tuple.basic: Yes mathlib4#1516 008205aa645b3f194c1da47025c5f110c8406eab
 data.fin.tuple.bubble_sort_induction: Yes mathlib4#2107 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 data.fin.tuple.monotone: Yes mathlib4#1827 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
-data.fin.tuple.nat_antidiagonal: No mathlib4#2170 98e83c3d541c77cdb7da20d79611a780ff8e7d90
+data.fin.tuple.nat_antidiagonal: Yes mathlib4#2170 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 data.fin.tuple.sort: Yes mathlib4#1811 8631e2d5ea77f6c13054d9151d82b83069680cb1
 data.fin.vec_notation: Yes mathlib4#1741 2445c98ae4b87eabebdde552593519b9b6dc350c
 data.fin_enum: Yes mathlib4#1607 9003f28797c0664a49e4179487267c494477d853
@@ -1302,7 +1302,7 @@ data.finset.image: Yes mathlib4#1586 9003f28797c0664a49e4179487267c494477d853
 data.finset.interval: No mathlib4#2169 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 data.finset.lattice: Yes mathlib4#1606 9003f28797c0664a49e4179487267c494477d853
 data.finset.locally_finite: Yes mathlib4#1837 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
-data.finset.mul_antidiagonal: No mathlib4#2158 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+data.finset.mul_antidiagonal: Yes mathlib4#2158 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 data.finset.n_ary: Yes mathlib4#1610 9003f28797c0664a49e4179487267c494477d853
 data.finset.nat_antidiagonal: Yes mathlib4#1598 9003f28797c0664a49e4179487267c494477d853
 data.finset.noncomm_prod: Yes mathlib4#1681 509de852e1de55e1efa8eacfa11df0823f26f226
@@ -1419,7 +1419,7 @@ data.list.duplicate: Yes mathlib4#1465 f694c7dead66f5d4c80f446c796a5aad14707f0e
 data.list.fin_range: Yes mathlib4#1635 9003f28797c0664a49e4179487267c494477d853
 data.list.forall2: Yes mathlib4#1359 5a3e819569b0f12cbec59d740a2613018e7b8eec
 data.list.func: Yes mathlib4#1048 aba57d4d3dae35460225919dcd82fe91355162f9
-data.list.indexes: No mathlib4#1812 8631e2d5ea77f6c13054d9151d82b83069680cb1
+data.list.indexes: Yes mathlib4#1812 8631e2d5ea77f6c13054d9151d82b83069680cb1
 data.list.infix: Yes mathlib4#1350 6d0adfa76594f304b4650d098273d4366edeb61b
 data.list.intervals: No mathlib4#1479 7b78d1776212a91ecc94cf601f83bdcc46b04213
 data.list.join: Yes mathlib4#1395 18a5306c091183ac90884daa9373fa3b178e8607
@@ -1670,7 +1670,7 @@ data.real.nnreal: 'No'
 data.real.pi.bounds: 'No'
 data.real.pi.leibniz: 'No'
 data.real.pi.wallis: 'No'
-data.real.pointwise: No mathlib4#2196 dde670c9a3f503647fd5bfdf1037bad526d3397a
+data.real.pointwise: Yes mathlib4#2196 dde670c9a3f503647fd5bfdf1037bad526d3397a
 data.real.sign: Yes mathlib4#1618 9003f28797c0664a49e4179487267c494477d853
 data.real.sqrt: 'No'
 data.rel: Yes mathlib4#1134 706d88f2b8fdfeb0b22796433d7a6c1a010af9f2
@@ -2864,7 +2864,7 @@ topology.order.lattice: Yes mathlib4#2129 0a0ec35061ed9960bf0e7ffb0335f44447b589
 topology.order.lower_topology: No mathlib4#2163 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 topology.order.priestley: Yes mathlib4#2070 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.paracompact: Yes mathlib4#2036 2705404e701abc6b3127da906f40bae062a169c9
-topology.partial: No mathlib4#2081 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+topology.partial: Yes mathlib4#2081 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.partition_of_unity: 'No'
 topology.path_connected: 'No'
 topology.perfect: Yes mathlib4#2069 4c19a16e4b705bf135cf9a80ac18fcc99c438514
@@ -2898,7 +2898,7 @@ topology.sheaves.skyscraper: 'No'
 topology.sheaves.stalks: 'No'
 topology.shrinking_lemma: Yes mathlib4#2068 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.sober: Yes mathlib4#2134 0a0ec35061ed9960bf0e7ffb0335f44447b58977
-topology.spectral.hom: No mathlib4#2127 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+topology.spectral.hom: Yes mathlib4#2127 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.stone_cech: Yes mathlib4#2147 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 topology.subset_properties: Yes mathlib4#1913 59694bd07f0a39c5beccba34bd9f413a160782bf
 topology.support: Yes mathlib4#2002 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
@@ -2914,7 +2914,7 @@ topology.uniform_space.compare_reals: 'No'
 topology.uniform_space.complete_separated: Yes mathlib4#2063 b363547b3113d350d053abdf2884e9850a56b205
 topology.uniform_space.completion: 'No'
 topology.uniform_space.equicontinuity: 'No'
-topology.uniform_space.equiv: No mathlib4#2159 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+topology.uniform_space.equiv: Yes mathlib4#2092 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.uniform_space.matrix: 'No'
 topology.uniform_space.pi: Yes mathlib4#2048 2705404e701abc6b3127da906f40bae062a169c9
 topology.uniform_space.separation: Yes mathlib4#2014 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46

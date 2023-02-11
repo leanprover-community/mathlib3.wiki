@@ -4143,7 +4143,7 @@ data.fin.tuple.monotone:
 data.fin.tuple.nat_antidiagonal:
   mathlib4_file: Mathlib/Data/Fin/Tuple/NatAntidiagonal.lean
   mathlib4_pr: 2170
-  ported: false
+  ported: true
   source:
     commit: 98e83c3d541c77cdb7da20d79611a780ff8e7d90
     repo: leanprover-community/mathlib
@@ -4278,7 +4278,7 @@ data.finset.locally_finite:
 data.finset.mul_antidiagonal:
   mathlib4_file: Mathlib/Data/Finset/MulAntidiagonal.lean
   mathlib4_pr: 2158
-  ported: false
+  ported: true
   source:
     commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
     repo: leanprover-community/mathlib
@@ -5043,7 +5043,7 @@ data.list.func:
 data.list.indexes:
   mathlib4_file: Mathlib/Data/List/Indexes.lean
   mathlib4_pr: 1812
-  ported: false
+  ported: true
   source:
     commit: 8631e2d5ea77f6c13054d9151d82b83069680cb1
     repo: leanprover-community/mathlib
@@ -6227,7 +6227,7 @@ data.real.pi.wallis:
 data.real.pointwise:
   mathlib4_file: Mathlib/Data/Real/Pointwise.lean
   mathlib4_pr: 2196
-  ported: false
+  ported: true
   source:
     commit: dde670c9a3f503647fd5bfdf1037bad526d3397a
     repo: leanprover-community/mathlib
@@ -10420,7 +10420,7 @@ topology.paracompact:
 topology.partial:
   mathlib4_file: Mathlib/Topology/Partial.lean
   mathlib4_pr: 2081
-  ported: false
+  ported: true
   source:
     commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
     repo: leanprover-community/mathlib
@@ -10518,7 +10518,7 @@ topology.sober:
 topology.spectral.hom:
   mathlib4_file: Mathlib/Topology/Spectral/Hom.lean
   mathlib4_pr: 2127
-  ported: false
+  ported: true
   source:
     commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
     repo: leanprover-community/mathlib
@@ -10589,8 +10589,8 @@ topology.uniform_space.equicontinuity:
   ported: false
 topology.uniform_space.equiv:
   mathlib4_file: Mathlib/Topology/UniformSpace/Equiv.lean
-  mathlib4_pr: 2159
-  ported: false
+  mathlib4_pr: 2092
+  ported: true
   source:
     commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
     repo: leanprover-community/mathlib
