@@ -643,7 +643,7 @@ algebra.group.type_tags:
   mathlib4_pr: 832
   ported: true
   source:
-    commit: 6eb334bd8f3433d5b08ba156b8ec3e6af47e1904
+    commit: 2e0975f6a25dd3fbfb9e41556a77f075f6269748
     repo: leanprover-community/mathlib
 algebra.group.ulift:
   mathlib4_file: Mathlib/Algebra/Group/ULift.lean
@@ -8441,7 +8441,7 @@ order.basic:
   mathlib4_pr: 348
   ported: true
   source:
-    commit: d4f69d96f3532729da8ebb763f4bc26fcf640f06
+    commit: 1f0096e6caa61e9c849ec2adbd227e960e9dff58
     repo: leanprover-community/mathlib
 order.boolean_algebra:
   mathlib4_file: Mathlib/Order/BooleanAlgebra.lean
@@ -8677,7 +8677,7 @@ order.filter.basic:
   mathlib4_pr: 1750
   ported: true
   source:
-    commit: 996b0ff959da753a555053a480f36e5f264d4207
+    commit: 24e75f1ee89ff37e99581084704f3f6a950db2ea
     repo: leanprover-community/mathlib
 order.filter.cofinite:
   mathlib4_file: Mathlib/Order/Filter/Cofinite.lean
@@ -10014,7 +10014,7 @@ topology.basic:
   mathlib4_pr: 1826
   ported: true
   source:
-    commit: 8631e2d5ea77f6c13054d9151d82b83069680cb1
+    commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
     repo: leanprover-community/mathlib
 topology.bornology.basic:
   mathlib4_file: Mathlib/Topology/Bornology/Basic.lean
@@ -10444,7 +10444,7 @@ topology.separation:
   mathlib4_pr: 1940
   ported: true
   source:
-    commit: 59694bd07f0a39c5beccba34bd9f413a160782bf
+    commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
     repo: leanprover-community/mathlib
 topology.sequences:
   ported: false
