@@ -6119,7 +6119,7 @@ data.rat.defs:
 data.rat.denumerable:
   mathlib4_file: Mathlib/Data/Rat/Denumerable.lean
   mathlib4_pr: 2197
-  ported: false
+  ported: true
   source:
     commit: dde670c9a3f503647fd5bfdf1037bad526d3397a
     repo: leanprover-community/mathlib
@@ -7026,7 +7026,12 @@ geometry.manifold.tangent_bundle:
 geometry.manifold.whitney_embedding:
   ported: false
 group_theory.abelianization:
+  mathlib4_file: Mathlib/GroupTheory/Abelianization.lean
+  mathlib4_pr: 2215
   ported: false
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 group_theory.archimedean:
   mathlib4_file: Mathlib/GroupTheory/Archimedean.lean
   mathlib4_pr: 1856
