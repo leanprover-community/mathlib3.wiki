@@ -10083,7 +10083,7 @@ topology.connected:
   mathlib4_pr: 1934
   ported: true
   source:
-    commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
+    commit: d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
     repo: leanprover-community/mathlib
 topology.constructions:
   mathlib4_file: Mathlib/Topology/Constructions.lean
@@ -10149,7 +10149,7 @@ topology.dense_embedding:
 topology.discrete_quotient:
   mathlib4_file: Mathlib/Topology/DiscreteQuotient.lean
   mathlib4_pr: 2157
-  ported: false
+  ported: true
   source:
     commit: d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
     repo: leanprover-community/mathlib
@@ -10455,7 +10455,7 @@ topology.sets.compacts:
 topology.sets.opens:
   mathlib4_file: Mathlib/Topology/Sets/Opens.lean
   mathlib4_pr: 2118
-  ported: false
+  ported: true
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
