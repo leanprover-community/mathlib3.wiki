@@ -5711,7 +5711,12 @@ data.nat.part_enat:
     commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
     repo: leanprover-community/mathlib
 data.nat.periodic:
+  mathlib4_file: Mathlib/Data/Nat/Periodic.lean
+  mathlib4_pr: 2235
   ported: false
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 data.nat.pow:
   mathlib4_file: Mathlib/Data/Nat/Pow.lean
   mathlib4_pr: 1050
