@@ -10487,7 +10487,7 @@ topology.nhds_set:
 topology.noetherian_space:
   mathlib4_file: Mathlib/Topology/NoetherianSpace.lean
   mathlib4_pr: 2219
-  ported: false
+  ported: true
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
