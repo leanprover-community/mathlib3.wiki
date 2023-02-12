@@ -10252,7 +10252,7 @@ topology.continuous_function.stone_weierstrass:
 topology.continuous_function.t0_sierpinski:
   mathlib4_file: Mathlib/Topology/ContinuousFunction/T0Sierpinski.lean
   mathlib4_pr: 2240
-  ported: false
+  ported: true
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
