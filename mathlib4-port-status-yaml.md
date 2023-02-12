@@ -10373,7 +10373,12 @@ topology.local_extr:
     commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
     repo: leanprover-community/mathlib
 topology.local_homeomorph:
+  mathlib4_file: Mathlib/Topology/LocalHomeomorph.lean
+  mathlib4_pr: 2231
   ported: false
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 topology.locally_constant.algebra:
   ported: false
 topology.locally_constant.basic:
