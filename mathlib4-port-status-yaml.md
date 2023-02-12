@@ -4073,7 +4073,7 @@ data.dfinsupp.interval:
 data.dfinsupp.lex:
   mathlib4_file: Mathlib/Data/Dfinsupp/Lex.lean
   mathlib4_pr: 2199
-  ported: false
+  ported: true
   source:
     commit: dde670c9a3f503647fd5bfdf1037bad526d3397a
     repo: leanprover-community/mathlib
