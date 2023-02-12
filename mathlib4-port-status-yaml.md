@@ -5878,7 +5878,7 @@ data.pfunctor.multivariate.W:
   ported: false
 data.pfunctor.multivariate.basic:
   mathlib4_file: Mathlib/Data/PFunctor/Multivariate/Basic.lean
-  mathlib4_pr: 2223
+  mathlib4_pr: 2224
   ported: false
   source:
     commit: e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
@@ -6070,7 +6070,7 @@ data.psigma.order:
     repo: leanprover-community/mathlib
 data.qpf.multivariate.basic:
   mathlib4_file: Mathlib/Data/QPF/Multivariate/Basic.lean
-  mathlib4_pr: 2223
+  mathlib4_pr: 2224
   ported: false
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
@@ -6080,7 +6080,12 @@ data.qpf.multivariate.constructions.cofix:
 data.qpf.multivariate.constructions.comp:
   ported: false
 data.qpf.multivariate.constructions.const:
+  mathlib4_file: Mathlib/Data/QPF/Multivariate/Constructions/Const.lean
+  mathlib4_pr: 2224
   ported: false
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 data.qpf.multivariate.constructions.fix:
   ported: false
 data.qpf.multivariate.constructions.prj:
