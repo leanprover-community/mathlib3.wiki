@@ -6069,7 +6069,12 @@ data.psigma.order:
     commit: 62a5626868683c104774de8d85b9855234ac807c
     repo: leanprover-community/mathlib
 data.qpf.multivariate.basic:
+  mathlib4_file: Mathlib/Data/QPF/Multivariate/Basic.lean
+  mathlib4_pr: 2223
   ported: false
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 data.qpf.multivariate.constructions.cofix:
   ported: false
 data.qpf.multivariate.constructions.comp:
@@ -7243,7 +7248,12 @@ group_theory.group_action.units:
     commit: f1a2caaf51ef593799107fe9a8d5e411599f3996
     repo: leanprover-community/mathlib
 group_theory.index:
+  mathlib4_file: Mathlib/GroupTheory/Index.lean
+  mathlib4_pr: 2222
   ported: false
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 group_theory.is_free_group:
   mathlib4_file: Mathlib/GroupTheory/IsFreeGroup.lean
   mathlib4_pr: 1889
@@ -7341,7 +7351,12 @@ group_theory.semidirect_product:
     commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
     repo: leanprover-community/mathlib
 group_theory.solvable:
+  mathlib4_file: Mathlib/GroupTheory/Solvable.lean
+  mathlib4_pr: 2221
   ported: false
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 group_theory.specific_groups.alternating:
   ported: false
 group_theory.specific_groups.cyclic:
