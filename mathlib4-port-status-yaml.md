@@ -2945,7 +2945,12 @@ category_theory.functor.functorial:
 category_theory.functor.hom:
   ported: false
 category_theory.functor.inv_isos:
+  mathlib4_file: Mathlib/CategoryTheory/Functor/InvIsos.lean
+  mathlib4_pr: 2237
   ported: false
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 category_theory.functor.left_derived:
   ported: false
 category_theory.functor.reflects_isomorphisms:
