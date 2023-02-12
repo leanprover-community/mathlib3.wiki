@@ -3312,7 +3312,12 @@ category_theory.path_category:
 category_theory.pempty:
   ported: false
 category_theory.pi.basic:
+  mathlib4_file: Mathlib/CategoryTheory/Pi/Basic.lean
+  mathlib4_pr: 2230
   ported: false
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 category_theory.preadditive.Mat:
   ported: false
 category_theory.preadditive.additive_functor:
