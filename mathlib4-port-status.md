@@ -2875,7 +2875,7 @@ topology.sequences: 'No'
 topology.sets.closeds: Yes mathlib4#2216 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.sets.compacts: 'No'
 topology.sets.opens: Yes mathlib4#2118 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
-topology.sets.order: 'No'
+topology.sets.order: No mathlib4#2232 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.sheaves.abelian: 'No'
 topology.sheaves.forget: 'No'
 topology.sheaves.functors: 'No'
