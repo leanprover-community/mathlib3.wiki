@@ -2774,7 +2774,7 @@ topology.continuous_function.locally_constant: 'No'
 topology.continuous_function.ordered: 'No'
 topology.continuous_function.polynomial: 'No'
 topology.continuous_function.stone_weierstrass: 'No'
-topology.continuous_function.t0_sierpinski: 'No'
+topology.continuous_function.t0_sierpinski: No mathlib4#2240 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.continuous_function.units: 'No'
 topology.continuous_function.weierstrass: 'No'
 topology.continuous_function.zero_at_infty: 'No'
