@@ -1572,7 +1572,7 @@ data.pequiv: Yes mathlib4#1008 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 data.pfun: Yes mathlib4#1179 207cfac9fcd06138865b5d04f7091e46d9320432
 data.pfunctor.multivariate.M: 'No'
 data.pfunctor.multivariate.W: 'No'
-data.pfunctor.multivariate.basic: No mathlib4#2225 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
+data.pfunctor.multivariate.basic: No mathlib4#2228 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
 data.pfunctor.univariate.M: No mathlib4#1834 8631e2d5ea77f6c13054d9151d82b83069680cb1
 data.pfunctor.univariate.basic: Yes mathlib4#1823 8631e2d5ea77f6c13054d9151d82b83069680cb1
 data.pi.algebra: Yes mathlib4#564 70d50ecfd4900dd6d328da39ab7ebd516abe4025
@@ -1623,13 +1623,13 @@ data.prod.lex: Yes mathlib4#783 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 data.prod.pprod: Yes mathlib4#496 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.prod.tprod: Yes mathlib4#1464 7b78d1776212a91ecc94cf601f83bdcc46b04213
 data.psigma.order: Yes mathlib4#815 62a5626868683c104774de8d85b9855234ac807c
-data.qpf.multivariate.basic: No mathlib4#2225 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+data.qpf.multivariate.basic: No mathlib4#2228 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 data.qpf.multivariate.constructions.cofix: 'No'
-data.qpf.multivariate.constructions.comp: 'No'
+data.qpf.multivariate.constructions.comp: No mathlib4#2228 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 data.qpf.multivariate.constructions.const: No mathlib4#2224 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 data.qpf.multivariate.constructions.fix: 'No'
-data.qpf.multivariate.constructions.prj: 'No'
-data.qpf.multivariate.constructions.quot: 'No'
+data.qpf.multivariate.constructions.prj: No mathlib4#2226 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+data.qpf.multivariate.constructions.quot: No mathlib4#2227 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 data.qpf.multivariate.constructions.sigma: No mathlib4#2225 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 data.qpf.univariate.basic: 'No'
 data.quot: Yes mathlib4#559 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
@@ -2677,7 +2677,7 @@ testing.slim_check.gen: 'No'
 testing.slim_check.sampleable: 'No'
 testing.slim_check.testable: 'No'
 topology.G_delta: Yes mathlib4#2064 b363547b3113d350d053abdf2884e9850a56b205
-topology.alexandroff: 'No'
+topology.alexandroff: No mathlib4#2229 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.algebra.affine: 'No'
 topology.algebra.algebra: 'No'
 topology.algebra.const_mul_action: Yes mathlib4#2012 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
