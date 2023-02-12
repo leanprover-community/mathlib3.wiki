@@ -5880,7 +5880,12 @@ data.pfun:
 data.pfunctor.multivariate.M:
   ported: false
 data.pfunctor.multivariate.W:
+  mathlib4_file: Mathlib/Data/PFunctor/Multivariate/W.lean
+  mathlib4_pr: 2233
   ported: false
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 data.pfunctor.multivariate.basic:
   mathlib4_file: Mathlib/Data/PFunctor/Multivariate/Basic.lean
   mathlib4_pr: 1835
@@ -6284,7 +6289,12 @@ data.real.hyperreal:
 data.real.irrational:
   ported: false
 data.real.nnreal:
+  mathlib4_file: Mathlib/Data/Real/NNReal.lean
+  mathlib4_pr: 2234
   ported: false
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 data.real.pi.bounds:
   ported: false
 data.real.pi.leibniz:

@@ -1571,7 +1571,7 @@ data.part: Yes mathlib4#1007 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 data.pequiv: Yes mathlib4#1008 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 data.pfun: Yes mathlib4#1179 207cfac9fcd06138865b5d04f7091e46d9320432
 data.pfunctor.multivariate.M: 'No'
-data.pfunctor.multivariate.W: 'No'
+data.pfunctor.multivariate.W: No mathlib4#2233 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 data.pfunctor.multivariate.basic: No mathlib4#1835 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
 data.pfunctor.univariate.M: No mathlib4#1834 8631e2d5ea77f6c13054d9151d82b83069680cb1
 data.pfunctor.univariate.basic: Yes mathlib4#1823 8631e2d5ea77f6c13054d9151d82b83069680cb1
@@ -1666,7 +1666,7 @@ data.real.ereal: 'No'
 data.real.golden_ratio: 'No'
 data.real.hyperreal: 'No'
 data.real.irrational: 'No'
-data.real.nnreal: 'No'
+data.real.nnreal: No mathlib4#2234 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 data.real.pi.bounds: 'No'
 data.real.pi.leibniz: 'No'
 data.real.pi.wallis: 'No'
