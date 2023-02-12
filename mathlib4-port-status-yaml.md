@@ -10702,7 +10702,12 @@ topology.uniform_space.absolute_value:
     commit: 2705404e701abc6b3127da906f40bae062a169c9
     repo: leanprover-community/mathlib
 topology.uniform_space.abstract_completion:
+  mathlib4_file: Mathlib/Topology/UniformSpace/AbstractCompletion.lean
+  mathlib4_pr: 2238
   ported: false
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 topology.uniform_space.basic:
   mathlib4_file: Mathlib/Topology/UniformSpace/Basic.lean
   mathlib4_pr: 1993
