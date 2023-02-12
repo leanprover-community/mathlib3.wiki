@@ -5878,7 +5878,7 @@ data.pfunctor.multivariate.W:
   ported: false
 data.pfunctor.multivariate.basic:
   mathlib4_file: Mathlib/Data/PFunctor/Multivariate/Basic.lean
-  mathlib4_pr: 1835
+  mathlib4_pr: 2223
   ported: false
   source:
     commit: e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
