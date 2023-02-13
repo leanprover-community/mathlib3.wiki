@@ -10637,7 +10637,7 @@ topology.sets.opens:
 topology.sets.order:
   mathlib4_file: Mathlib/Topology/Sets/Order.lean
   mathlib4_pr: 2232
-  ported: false
+  ported: true
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
