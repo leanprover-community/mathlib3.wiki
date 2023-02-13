@@ -890,7 +890,7 @@ category_theory.functor.flat: 'No'
 category_theory.functor.fully_faithful: Yes mathlib4#846 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 category_theory.functor.functorial: Yes mathlib4#822 afad8e438d03f9d89da2914aa06cb4964ba87a18
 category_theory.functor.hom: 'No'
-category_theory.functor.inv_isos: No mathlib4#2237 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+category_theory.functor.inv_isos: 'No'
 category_theory.functor.left_derived: 'No'
 category_theory.functor.reflects_isomorphisms: 'No'
 category_theory.generator: 'No'
@@ -2662,7 +2662,7 @@ set_theory.game.short: 'No'
 set_theory.game.state: 'No'
 set_theory.lists: Yes mathlib4#1575 9003f28797c0664a49e4179487267c494477d853
 set_theory.ordinal.arithmetic: 'No'
-set_theory.ordinal.basic: No mathlib4#2217 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+set_theory.ordinal.basic: Yes mathlib4#2217 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 set_theory.ordinal.cantor_normal_form: 'No'
 set_theory.ordinal.fixed_point: 'No'
 set_theory.ordinal.natural_ops: 'No'
