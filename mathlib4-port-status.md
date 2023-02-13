@@ -854,7 +854,7 @@ category_theory.closed.monoidal: 'No'
 category_theory.closed.types: 'No'
 category_theory.closed.zero: 'No'
 category_theory.comm_sq: 'No'
-category_theory.comma: 'No'
+category_theory.comma: No mathlib4#2260 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.concrete_category.basic: 'No'
 category_theory.concrete_category.bundled: Yes mathlib4#514 a148d797a1094ab554ad4183a4ad6f130358ef64
 category_theory.concrete_category.bundled_hom: 'No'
