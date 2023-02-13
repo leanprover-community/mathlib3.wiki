@@ -7618,7 +7618,7 @@ linear_algebra.annihilating_polynomial:
 linear_algebra.basic:
   mathlib4_file: Mathlib/LinearAlgebra/Basic.lean
   mathlib4_pr: 1979
-  ported: false
+  ported: true
   source:
     commit: b363547b3113d350d053abdf2884e9850a56b205
     repo: leanprover-community/mathlib

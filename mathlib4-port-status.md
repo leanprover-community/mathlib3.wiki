@@ -1955,7 +1955,7 @@ linear_algebra.affine_space.restrict: 'No'
 linear_algebra.affine_space.slope: 'No'
 linear_algebra.alternating: 'No'
 linear_algebra.annihilating_polynomial: 'No'
-linear_algebra.basic: No mathlib4#1979 b363547b3113d350d053abdf2884e9850a56b205
+linear_algebra.basic: Yes mathlib4#1979 b363547b3113d350d053abdf2884e9850a56b205
 linear_algebra.basis: 'No'
 linear_algebra.bilinear_form: 'No'
 linear_algebra.bilinear_map: 'No'
