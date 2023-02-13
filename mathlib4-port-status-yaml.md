@@ -3546,7 +3546,7 @@ combinatorics.colex:
 combinatorics.composition:
   mathlib4_file: Mathlib/Combinatorics/Composition.lean
   mathlib4_pr: 2043
-  ported: false
+  ported: true
   source:
     commit: 2705404e701abc6b3127da906f40bae062a169c9
     repo: leanprover-community/mathlib
@@ -10616,7 +10616,12 @@ topology.perfect:
     commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
     repo: leanprover-community/mathlib
 topology.quasi_separated:
-  ported: false
+  mathlib4_file: Mathlib/Topology/QuasiSeparated.lean
+  mathlib4_pr: 2261
+  ported: true
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 topology.semicontinuous:
   ported: false
 topology.separation:

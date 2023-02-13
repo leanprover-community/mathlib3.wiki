@@ -1142,7 +1142,7 @@ combinatorics.additive.ruzsa_covering: Yes mathlib4#2065 b363547b3113d350d053abd
 combinatorics.additive.salem_spencer: 'No'
 combinatorics.catalan: No please wait for mathlib3#16583
 combinatorics.colex: Yes mathlib4#1926 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-combinatorics.composition: No mathlib4#2043 2705404e701abc6b3127da906f40bae062a169c9
+combinatorics.composition: Yes mathlib4#2043 2705404e701abc6b3127da906f40bae062a169c9
 combinatorics.configuration: 'No'
 combinatorics.derangements.basic: 'No'
 combinatorics.derangements.exponential: 'No'
@@ -2868,7 +2868,7 @@ topology.partial: Yes mathlib4#2081 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.partition_of_unity: 'No'
 topology.path_connected: 'No'
 topology.perfect: Yes mathlib4#2069 4c19a16e4b705bf135cf9a80ac18fcc99c438514
-topology.quasi_separated: 'No'
+topology.quasi_separated: Yes mathlib4#2261 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.semicontinuous: 'No'
 topology.separation: Yes mathlib4#1940 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 topology.sequences: 'No'
