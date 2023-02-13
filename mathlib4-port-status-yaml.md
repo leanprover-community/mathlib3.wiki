@@ -7855,7 +7855,12 @@ linear_algebra.sesquilinear_form:
 linear_algebra.smodeq:
   ported: false
 linear_algebra.span:
+  mathlib4_file: Mathlib/LinearAlgebra/Span.lean
+  mathlib4_pr: 2248
   ported: false
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 linear_algebra.std_basis:
   ported: false
 linear_algebra.symplectic_group:

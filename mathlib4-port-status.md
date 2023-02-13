@@ -2063,7 +2063,7 @@ linear_algebra.quotient_pi: 'No'
 linear_algebra.ray: 'No'
 linear_algebra.sesquilinear_form: 'No'
 linear_algebra.smodeq: 'No'
-linear_algebra.span: 'No'
+linear_algebra.span: No mathlib4#2248 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 linear_algebra.std_basis: 'No'
 linear_algebra.symplectic_group: 'No'
 linear_algebra.tensor_algebra.basic: 'No'
