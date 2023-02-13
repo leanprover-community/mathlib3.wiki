@@ -890,7 +890,7 @@ category_theory.functor.flat: 'No'
 category_theory.functor.fully_faithful: Yes mathlib4#846 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 category_theory.functor.functorial: Yes mathlib4#822 afad8e438d03f9d89da2914aa06cb4964ba87a18
 category_theory.functor.hom: 'No'
-category_theory.functor.inv_isos: 'No'
+category_theory.functor.inv_isos: Yes mathlib4#2237 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.functor.left_derived: 'No'
 category_theory.functor.reflects_isomorphisms: 'No'
 category_theory.generator: 'No'
@@ -1126,7 +1126,7 @@ category_theory.subobject.types: 'No'
 category_theory.subobject.well_powered: 'No'
 category_theory.subterminal: 'No'
 category_theory.sums.associator: 'No'
-category_theory.sums.basic: 'No'
+category_theory.sums.basic: No mathlib4#2246 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.thin: Yes mathlib4#822 afad8e438d03f9d89da2914aa06cb4964ba87a18
 category_theory.triangulated.basic: 'No'
 category_theory.triangulated.pretriangulated: 'No'
