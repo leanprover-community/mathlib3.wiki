@@ -5597,7 +5597,7 @@ data.nat.dist:
   mathlib4_pr: 1023
   ported: true
   source:
-    commit: 318fa77a2ba140a221a5b6cabae466ba855c2ffc
+    commit: d50b12ae8e2bd910d08a94823976adae9825718b
     repo: leanprover-community/mathlib
 data.nat.even_odd_rec:
   mathlib4_file: Mathlib/Data/Nat/EvenOddRec.lean

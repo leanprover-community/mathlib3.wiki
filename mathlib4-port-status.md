@@ -1518,7 +1518,7 @@ data.nat.choose.sum: Yes mathlib4#2121 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 data.nat.choose.vandermonde: 'No'
 data.nat.count: No mathlib4#2209 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 data.nat.digits: 'No'
-data.nat.dist: Yes mathlib4#1023 318fa77a2ba140a221a5b6cabae466ba855c2ffc
+data.nat.dist: Yes mathlib4#1023 d50b12ae8e2bd910d08a94823976adae9825718b
 data.nat.even_odd_rec: Yes mathlib4#1148 18a5306c091183ac90884daa9373fa3b178e8607
 data.nat.factorial.basic: Yes mathlib4#1066 d012cd09a9b256d870751284dd6a29882b0be105
 data.nat.factorial.big_operators: Yes mathlib4#1721 1126441d6bccf98c81214a0780c73d499f6721fe
