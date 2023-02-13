@@ -1152,7 +1152,7 @@ combinatorics.hales_jewett: No mathlib4#1704 1126441d6bccf98c81214a0780c73d499f6
 combinatorics.hall.basic: 'No'
 combinatorics.hall.finite: Yes mathlib4#1763 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 combinatorics.hindman: 'No'
-combinatorics.partition: 'No'
+combinatorics.partition: No mathlib4#2264 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 combinatorics.pigeonhole: Yes mathlib4#1758 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 combinatorics.quiver.arborescence: Yes mathlib4#997 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 combinatorics.quiver.basic: Yes mathlib4#749 56adee5b5eef9e734d82272918300fca4f3e7cef
