@@ -43,7 +43,8 @@
 algebra.abs: Yes mathlib4#477 c4658a649d216f57e99621708b09dcb3dcccbd23
 algebra.add_torsor: Yes mathlib4#1542 9003f28797c0664a49e4179487267c494477d853 blocked
   by dangerous instances
-algebra.algebra.basic: No please wait for mathlib3#18422
+algebra.algebra.basic: No mathlib4#2244 dc6c365e751e34d100e80fe6e314c3c3e0fd2988 please
+  wait for mathlib3#18422
 algebra.algebra.bilinear: 'No'
 algebra.algebra.equiv: 'No'
 algebra.algebra.hom: 'No'
@@ -2703,8 +2704,8 @@ topology.algebra.module.locally_convex: 'No'
 topology.algebra.module.multilinear: 'No'
 topology.algebra.module.strong_topology: 'No'
 topology.algebra.module.weak_dual: 'No'
-topology.algebra.monoid: 'No'
-topology.algebra.mul_action: No mathlib4#2013 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
+topology.algebra.monoid: No mathlib4#2245 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+topology.algebra.mul_action: Yes mathlib4#2013 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 topology.algebra.nonarchimedean.adic_topology: 'No'
 topology.algebra.nonarchimedean.bases: 'No'
 topology.algebra.nonarchimedean.basic: 'No'

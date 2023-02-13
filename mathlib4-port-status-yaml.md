@@ -59,7 +59,12 @@ algebra.add_torsor:
 algebra.algebra.basic:
   comment:
     message: please wait for mathlib3#18422
+  mathlib4_file: Mathlib/Algebra/Algebra/Basic.lean
+  mathlib4_pr: 2244
   ported: false
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 algebra.algebra.bilinear:
   ported: false
 algebra.algebra.equiv:
@@ -9973,11 +9978,16 @@ topology.algebra.module.strong_topology:
 topology.algebra.module.weak_dual:
   ported: false
 topology.algebra.monoid:
+  mathlib4_file: Mathlib/Topology/Algebra/Monoid.lean
+  mathlib4_pr: 2245
   ported: false
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 topology.algebra.mul_action:
   mathlib4_file: Mathlib/Topology/Algebra/MulAction.lean
   mathlib4_pr: 2013
-  ported: false
+  ported: true
   source:
     commit: d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
     repo: leanprover-community/mathlib
