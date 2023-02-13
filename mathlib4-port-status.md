@@ -2719,7 +2719,7 @@ topology.algebra.order.floor: 'No'
 topology.algebra.order.group: 'No'
 topology.algebra.order.intermediate_value: Yes mathlib4#2085 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.order.left_right: Yes mathlib4#1931 bcfa726826abd57587355b4b5b7e78ad6527b7e4
-topology.algebra.order.left_right_lim: No mathlib4#2131 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+topology.algebra.order.left_right_lim: Yes mathlib4#2131 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 topology.algebra.order.liminf_limsup: Yes mathlib4#2161 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 topology.algebra.order.monotone_continuity: Yes mathlib4#2098 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.order.monotone_convergence: Yes mathlib4#2097 4c19a16e4b705bf135cf9a80ac18fcc99c438514

@@ -10090,7 +10090,7 @@ topology.algebra.order.left_right:
 topology.algebra.order.left_right_lim:
   mathlib4_file: Mathlib/Topology/Algebra/Order/LeftRightLim.lean
   mathlib4_pr: 2131
-  ported: false
+  ported: true
   source:
     commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
     repo: leanprover-community/mathlib
