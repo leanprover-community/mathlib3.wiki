@@ -1368,7 +1368,7 @@ algebra.order.invertible:
 algebra.order.kleene:
   mathlib4_file: Mathlib/Algebra/Order/Kleene.lean
   mathlib4_pr: 2164
-  ported: false
+  ported: true
   source:
     commit: 98e83c3d541c77cdb7da20d79611a780ff8e7d90
     repo: leanprover-community/mathlib
