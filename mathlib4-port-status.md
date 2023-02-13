@@ -2868,7 +2868,7 @@ topology.partial: Yes mathlib4#2081 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.partition_of_unity: 'No'
 topology.path_connected: 'No'
 topology.perfect: Yes mathlib4#2069 4c19a16e4b705bf135cf9a80ac18fcc99c438514
-topology.quasi_separated: No mathlib4#2261 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+topology.quasi_separated: 'No'
 topology.semicontinuous: 'No'
 topology.separation: Yes mathlib4#1940 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 topology.sequences: 'No'
