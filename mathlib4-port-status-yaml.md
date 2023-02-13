@@ -57,8 +57,6 @@ algebra.add_torsor:
     commit: 9003f28797c0664a49e4179487267c494477d853
     repo: leanprover-community/mathlib
 algebra.algebra.basic:
-  comment:
-    message: please wait for mathlib3#18422
   mathlib4_file: Mathlib/Algebra/Algebra/Basic.lean
   mathlib4_pr: 2244
   ported: false
@@ -7169,7 +7167,12 @@ group_theory.finiteness:
     commit: dde670c9a3f503647fd5bfdf1037bad526d3397a
     repo: leanprover-community/mathlib
 group_theory.free_abelian_group:
+  mathlib4_file: Mathlib/GroupTheory/FreeAbelianGroup.lean
+  mathlib4_pr: 2247
   ported: false
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 group_theory.free_abelian_group_finsupp:
   ported: false
 group_theory.free_group:
