@@ -264,7 +264,7 @@ algebra.is_prime_pow: Yes mathlib4#1925 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.jordan.basic: 'No'
 algebra.lie.abelian: 'No'
 algebra.lie.base_change: 'No'
-algebra.lie.basic: 'No'
+algebra.lie.basic: No mathlib4#2262 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 algebra.lie.cartan_matrix: 'No'
 algebra.lie.cartan_subalgebra: 'No'
 algebra.lie.character: 'No'

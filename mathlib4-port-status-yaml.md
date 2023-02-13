@@ -989,7 +989,12 @@ algebra.lie.abelian:
 algebra.lie.base_change:
   ported: false
 algebra.lie.basic:
+  mathlib4_file: Mathlib/Algebra/Lie/Basic.lean
+  mathlib4_pr: 2262
   ported: false
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 algebra.lie.cartan_matrix:
   ported: false
 algebra.lie.cartan_subalgebra:
