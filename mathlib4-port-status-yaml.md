@@ -10734,6 +10734,9 @@ topology.support:
     commit: d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
     repo: leanprover-community/mathlib
 topology.tactic:
+  comment:
+    message: Contains the `continuity` tactic, which is now in `Tactic.Continuity`
+    should_port: false
   ported: false
 topology.tietze_extension:
   ported: false
