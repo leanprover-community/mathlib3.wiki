@@ -2677,7 +2677,7 @@ testing.slim_check.gen: 'No'
 testing.slim_check.sampleable: 'No'
 testing.slim_check.testable: 'No'
 topology.G_delta: Yes mathlib4#2064 b363547b3113d350d053abdf2884e9850a56b205
-topology.alexandroff: No mathlib4#2229 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+topology.alexandroff: Yes mathlib4#2229 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.algebra.affine: 'No'
 topology.algebra.algebra: 'No'
 topology.algebra.const_mul_action: Yes mathlib4#2012 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
