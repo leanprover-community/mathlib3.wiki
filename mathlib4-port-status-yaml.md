@@ -8096,7 +8096,12 @@ logic.function.iterate:
     commit: 792a2a264169d64986541c6f8f7e3bbb6acb6295
     repo: leanprover-community/mathlib
 logic.hydra:
+  mathlib4_file: Mathlib/Logic/Hydra.lean
+  mathlib4_pr: 2290
   ported: false
+  source:
+    commit: 48085f140e684306f9e7da907cd5932056d1aded
+    repo: leanprover-community/mathlib
 logic.is_empty:
   mathlib4_file: Mathlib/Logic/IsEmpty.lean
   mathlib4_pr: 486

@@ -2099,7 +2099,7 @@ logic.equiv.transfer_instance: 'No'
 logic.function.basic: Yes mathlib4#13 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 logic.function.conjugate: Yes mathlib4#533 c4658a649d216f57e99621708b09dcb3dcccbd23
 logic.function.iterate: Yes mathlib4#585 792a2a264169d64986541c6f8f7e3bbb6acb6295
-logic.hydra: 'No'
+logic.hydra: No mathlib4#2290 48085f140e684306f9e7da907cd5932056d1aded
 logic.is_empty: Yes mathlib4#486 c4658a649d216f57e99621708b09dcb3dcccbd23
 logic.lemmas: Yes mathlib4#537 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
 logic.nonempty: Yes mathlib4#160 c4658a649d216f57e99621708b09dcb3dcccbd23
