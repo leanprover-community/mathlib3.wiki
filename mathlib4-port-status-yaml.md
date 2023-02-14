@@ -10050,7 +10050,12 @@ topology.algebra.group.compact:
 topology.algebra.group_completion:
   ported: false
 topology.algebra.group_with_zero:
+  mathlib4_file: Mathlib/Topology/Algebra/GroupWithZero.lean
+  mathlib4_pr: 2288
   ported: false
+  source:
+    commit: 48085f140e684306f9e7da907cd5932056d1aded
+    repo: leanprover-community/mathlib
 topology.algebra.infinite_sum:
   comment:
     message: Please wait for mathlib3#18405

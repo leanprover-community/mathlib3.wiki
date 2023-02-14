@@ -2691,7 +2691,7 @@ topology.algebra.filter_basis: 'No'
 topology.algebra.group.basic: No mathlib4#2267 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.algebra.group.compact: 'No'
 topology.algebra.group_completion: 'No'
-topology.algebra.group_with_zero: 'No'
+topology.algebra.group_with_zero: No mathlib4#2288 48085f140e684306f9e7da907cd5932056d1aded
 topology.algebra.infinite_sum: No Please wait for mathlib3#18405
 topology.algebra.localization: 'No'
 topology.algebra.module.basic: 'No'
