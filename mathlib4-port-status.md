@@ -1332,7 +1332,7 @@ data.finsupp.fin: Yes mathlib4#1895 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.finsupp.fintype: Yes mathlib4#1936 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.finsupp.indicator: Yes mathlib4#1916 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.finsupp.interval: Yes mathlib4#2151 0a0ec35061ed9960bf0e7ffb0335f44447b58977
-data.finsupp.lex: No mathlib4#2272 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+data.finsupp.lex: Yes mathlib4#2272 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 data.finsupp.multiset: Yes mathlib4#1988 59694bd07f0a39c5beccba34bd9f413a160782bf
 data.finsupp.ne_locus: Yes mathlib4#1935 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.finsupp.order: Yes mathlib4#1891 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
