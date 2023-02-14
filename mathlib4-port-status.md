@@ -2059,7 +2059,7 @@ linear_algebra.quadratic_form.complex: 'No'
 linear_algebra.quadratic_form.isometry: 'No'
 linear_algebra.quadratic_form.prod: 'No'
 linear_algebra.quadratic_form.real: 'No'
-linear_algebra.quotient: 'No'
+linear_algebra.quotient: No mathlib4#2286 48085f140e684306f9e7da907cd5932056d1aded
 linear_algebra.quotient_pi: 'No'
 linear_algebra.ray: 'No'
 linear_algebra.sesquilinear_form: 'No'
