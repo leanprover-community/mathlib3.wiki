@@ -3594,7 +3594,12 @@ combinatorics.hall.finite:
     commit: d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
     repo: leanprover-community/mathlib
 combinatorics.hindman:
+  mathlib4_file: Mathlib/Combinatorics/Hindman.lean
+  mathlib4_pr: 2280
   ported: false
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 combinatorics.partition:
   mathlib4_file: Mathlib/Combinatorics/Partition.lean
   mathlib4_pr: 2264
