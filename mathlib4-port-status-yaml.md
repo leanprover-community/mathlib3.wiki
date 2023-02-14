@@ -10646,7 +10646,12 @@ topology.sets.closeds:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
 topology.sets.compacts:
+  mathlib4_file: Mathlib/Topology/Sets/Compacts.lean
+  mathlib4_pr: 2265
   ported: false
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 topology.sets.opens:
   mathlib4_file: Mathlib/Topology/Sets/Opens.lean
   mathlib4_pr: 2118
