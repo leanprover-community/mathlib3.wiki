@@ -2703,7 +2703,7 @@ topology.algebra.module.locally_convex: 'No'
 topology.algebra.module.multilinear: 'No'
 topology.algebra.module.strong_topology: 'No'
 topology.algebra.module.weak_dual: 'No'
-topology.algebra.monoid: No mathlib4#2245 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+topology.algebra.monoid: Yes mathlib4#2245 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.algebra.mul_action: Yes mathlib4#2013 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 topology.algebra.nonarchimedean.adic_topology: 'No'
 topology.algebra.nonarchimedean.bases: 'No'

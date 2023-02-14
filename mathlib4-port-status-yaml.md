@@ -10038,7 +10038,7 @@ topology.algebra.module.weak_dual:
 topology.algebra.monoid:
   mathlib4_file: Mathlib/Topology/Algebra/Monoid.lean
   mathlib4_pr: 2245
-  ported: false
+  ported: true
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
