@@ -3383,8 +3383,8 @@ category_theory.products.associator:
   ported: false
 category_theory.products.basic:
   mathlib4_file: Mathlib/CategoryTheory/Products/Basic.lean
-  mathlib4_pr: 2239
-  ported: false
+  mathlib4_pr: 2211
+  ported: true
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
