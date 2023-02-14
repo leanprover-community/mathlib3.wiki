@@ -3591,7 +3591,7 @@ combinatorics.hindman:
 combinatorics.partition:
   mathlib4_file: Mathlib/Combinatorics/Partition.lean
   mathlib4_pr: 2264
-  ported: false
+  ported: true
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
@@ -8392,7 +8392,7 @@ model_theory.ultraproducts:
 number_theory.ADE_inequality:
   mathlib4_file: Mathlib/NumberTheory/ADEInequality.lean
   mathlib4_pr: 2155
-  ported: false
+  ported: true
   source:
     commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
     repo: leanprover-community/mathlib
