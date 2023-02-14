@@ -1083,7 +1083,7 @@ category_theory.preadditive.single_obj: 'No'
 category_theory.preadditive.yoneda: 'No'
 category_theory.products.associator: 'No'
 category_theory.products.basic: Yes mathlib4#2211 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
-category_theory.products.bifunctor: No mathlib4#2239 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+category_theory.products.bifunctor: Yes mathlib4#2239 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.punit: 'No'
 category_theory.quotient: 'No'
 category_theory.shift: 'No'
@@ -1516,7 +1516,7 @@ data.nat.choose.factorization: 'No'
 data.nat.choose.multinomial: 'No'
 data.nat.choose.sum: Yes mathlib4#2121 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 data.nat.choose.vandermonde: 'No'
-data.nat.count: No mathlib4#2209 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+data.nat.count: Yes mathlib4#2209 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 data.nat.digits: 'No'
 data.nat.dist: Yes mathlib4#1023 d50b12ae8e2bd910d08a94823976adae9825718b
 data.nat.even_odd_rec: Yes mathlib4#1148 18a5306c091183ac90884daa9373fa3b178e8607

@@ -3391,7 +3391,7 @@ category_theory.products.basic:
 category_theory.products.bifunctor:
   mathlib4_file: Mathlib/CategoryTheory/Products/Bifunctor.lean
   mathlib4_pr: 2239
-  ported: false
+  ported: true
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
@@ -5606,7 +5606,7 @@ data.nat.choose.vandermonde:
 data.nat.count:
   mathlib4_file: Mathlib/Data/Nat/Count.lean
   mathlib4_pr: 2209
-  ported: false
+  ported: true
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
