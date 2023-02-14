@@ -1548,7 +1548,12 @@ algebra.order.positive.ring:
     commit: 655994e298904d7e5bbd1e18c95defd7b543eb94
     repo: leanprover-community/mathlib
 algebra.order.rearrangement:
+  mathlib4_file: Mathlib/Algebra/Order/Rearrangement.lean
+  mathlib4_pr: 2268
   ported: false
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 algebra.order.ring.abs:
   mathlib4_file: Mathlib/Algebra/Order/Ring/Abs.lean
   mathlib4_pr: 929
