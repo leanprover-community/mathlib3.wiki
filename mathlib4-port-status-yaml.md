@@ -9898,7 +9898,12 @@ set_theory.lists:
     commit: 9003f28797c0664a49e4179487267c494477d853
     repo: leanprover-community/mathlib
 set_theory.ordinal.arithmetic:
+  mathlib4_file: Mathlib/SetTheory/Ordinal/Arithmetic.lean
+  mathlib4_pr: 2271
   ported: false
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 set_theory.ordinal.basic:
   mathlib4_file: Mathlib/SetTheory/Ordinal/Basic.lean
   mathlib4_pr: 2217
