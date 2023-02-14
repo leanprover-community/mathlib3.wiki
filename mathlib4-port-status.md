@@ -2687,7 +2687,7 @@ topology.algebra.continuous_monoid_hom: 'No'
 topology.algebra.equicontinuity: 'No'
 topology.algebra.field: 'No'
 topology.algebra.filter_basis: 'No'
-topology.algebra.group.basic: 'No'
+topology.algebra.group.basic: No mathlib4#2267 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.algebra.group.compact: 'No'
 topology.algebra.group_completion: 'No'
 topology.algebra.group_with_zero: 'No'

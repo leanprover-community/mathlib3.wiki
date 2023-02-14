@@ -9977,7 +9977,12 @@ topology.algebra.field:
 topology.algebra.filter_basis:
   ported: false
 topology.algebra.group.basic:
+  mathlib4_file: Mathlib/Topology/Algebra/Group/Basic.lean
+  mathlib4_pr: 2267
   ported: false
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 topology.algebra.group.compact:
   ported: false
 topology.algebra.group_completion:
