@@ -1137,7 +1137,12 @@ algebra.module.submodule.lattice:
     commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
     repo: leanprover-community/mathlib
 algebra.module.submodule.pointwise:
+  mathlib4_file: Mathlib/Algebra/Module/Submodule/Pointwise.lean
+  mathlib4_pr: 2285
   ported: false
+  source:
+    commit: 48085f140e684306f9e7da907cd5932056d1aded
+    repo: leanprover-community/mathlib
 algebra.module.torsion:
   ported: false
 algebra.module.ulift:
