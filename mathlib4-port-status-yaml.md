@@ -10492,7 +10492,12 @@ topology.instances.triv_sq_zero_ext:
 topology.is_locally_homeomorph:
   ported: false
 topology.list:
+  mathlib4_file: Mathlib/Topology/List.lean
+  mathlib4_pr: 2287
   ported: false
+  source:
+    commit: 48085f140e684306f9e7da907cd5932056d1aded
+    repo: leanprover-community/mathlib
 topology.local_at_target:
   mathlib4_file: Mathlib/Topology/LocalAtTarget.lean
   mathlib4_pr: 2205
