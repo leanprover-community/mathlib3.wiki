@@ -1081,7 +1081,7 @@ category_theory.preadditive.projective_resolution: 'No'
 category_theory.preadditive.schur: 'No'
 category_theory.preadditive.single_obj: 'No'
 category_theory.preadditive.yoneda: 'No'
-category_theory.products.associator: 'No'
+category_theory.products.associator: No mathlib4#2274 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.products.basic: Yes mathlib4#2211 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.products.bifunctor: Yes mathlib4#2239 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.punit: 'No'

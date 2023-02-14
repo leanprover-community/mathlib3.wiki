@@ -3380,7 +3380,12 @@ category_theory.preadditive.single_obj:
 category_theory.preadditive.yoneda:
   ported: false
 category_theory.products.associator:
+  mathlib4_file: Mathlib/CategoryTheory/Products/Associator.lean
+  mathlib4_pr: 2274
   ported: false
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 category_theory.products.basic:
   mathlib4_file: Mathlib/CategoryTheory/Products/Basic.lean
   mathlib4_pr: 2211
