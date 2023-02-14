@@ -10807,7 +10807,12 @@ topology.uniform_space.complete_separated:
     commit: b363547b3113d350d053abdf2884e9850a56b205
     repo: leanprover-community/mathlib
 topology.uniform_space.completion:
+  mathlib4_file: Mathlib/Topology/UniformSpace/Completion.lean
+  mathlib4_pr: 2269
   ported: false
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 topology.uniform_space.equicontinuity:
   ported: false
 topology.uniform_space.equiv:

@@ -2912,7 +2912,7 @@ topology.uniform_space.compact: 'No'
 topology.uniform_space.compact_convergence: 'No'
 topology.uniform_space.compare_reals: 'No'
 topology.uniform_space.complete_separated: Yes mathlib4#2063 b363547b3113d350d053abdf2884e9850a56b205
-topology.uniform_space.completion: 'No'
+topology.uniform_space.completion: No mathlib4#2269 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.uniform_space.equicontinuity: 'No'
 topology.uniform_space.equiv: Yes mathlib4#2092 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.uniform_space.matrix: 'No'
