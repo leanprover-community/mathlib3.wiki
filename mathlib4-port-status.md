@@ -1888,7 +1888,7 @@ group_theory.monoid_localization: Yes mathlib4#1777 1f0096e6caa61e9c849ec2adbd22
 group_theory.nielsen_schreier: 'No'
 group_theory.nilpotent: 'No'
 group_theory.noncomm_pi_coprod: 'No'
-group_theory.order_of_element: 'No'
+group_theory.order_of_element: No mathlib4#2279 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 group_theory.p_group: 'No'
 group_theory.perm.basic: Yes mathlib4#1105 b86832321b586c6ac23ef8cdef6a7a27e42b13bd
 group_theory.perm.cycle.basic: 'No'
