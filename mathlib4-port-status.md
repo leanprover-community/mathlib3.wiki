@@ -1985,7 +1985,7 @@ linear_algebra.exterior_algebra.grading: 'No'
 linear_algebra.exterior_algebra.of_alternating: 'No'
 linear_algebra.finite_dimensional: 'No'
 linear_algebra.finrank: 'No'
-linear_algebra.finsupp: 'No'
+linear_algebra.finsupp: No mathlib4#2277 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 linear_algebra.finsupp_vector_space: 'No'
 linear_algebra.free_algebra: 'No'
 linear_algebra.free_module.basic: 'No'

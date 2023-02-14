@@ -7724,7 +7724,12 @@ linear_algebra.finite_dimensional:
 linear_algebra.finrank:
   ported: false
 linear_algebra.finsupp:
+  mathlib4_file: Mathlib/LinearAlgebra/Finsupp.lean
+  mathlib4_pr: 2277
   ported: false
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 linear_algebra.finsupp_vector_space:
   ported: false
 linear_algebra.free_algebra:
