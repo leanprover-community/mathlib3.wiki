@@ -2984,7 +2984,12 @@ category_theory.graded_object:
 category_theory.grothendieck:
   ported: false
 category_theory.groupoid:
+  mathlib4_file: Mathlib/CategoryTheory/Groupoid.lean
+  mathlib4_pr: 2282
   ported: false
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 category_theory.groupoid.basic:
   ported: false
 category_theory.groupoid.free_groupoid:
@@ -3338,7 +3343,7 @@ category_theory.pempty:
   ported: false
 category_theory.pi.basic:
   mathlib4_file: Mathlib/CategoryTheory/Pi/Basic.lean
-  mathlib4_pr: 2230
+  mathlib4_pr: 2282
   ported: false
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
@@ -9582,7 +9587,12 @@ ring_theory.henselian:
 ring_theory.ideal.associated_prime:
   ported: false
 ring_theory.ideal.basic:
+  mathlib4_file: Mathlib/RingTheory/Ideal/Basic.lean
+  mathlib4_pr: 2283
   ported: false
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 ring_theory.ideal.cotangent:
   ported: false
 ring_theory.ideal.idempotent_fg:

@@ -897,7 +897,7 @@ category_theory.generator: 'No'
 category_theory.glue_data: 'No'
 category_theory.graded_object: 'No'
 category_theory.grothendieck: 'No'
-category_theory.groupoid: 'No'
+category_theory.groupoid: No mathlib4#2282 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.groupoid.basic: 'No'
 category_theory.groupoid.free_groupoid: 'No'
 category_theory.groupoid.subgroupoid: 'No'
@@ -1062,7 +1062,7 @@ category_theory.opposites: Yes mathlib4#2195 dde670c9a3f503647fd5bfdf1037bad526d
 category_theory.over: 'No'
 category_theory.path_category: 'No'
 category_theory.pempty: 'No'
-category_theory.pi.basic: No mathlib4#2230 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+category_theory.pi.basic: No mathlib4#2282 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.preadditive.Mat: 'No'
 category_theory.preadditive.additive_functor: 'No'
 category_theory.preadditive.basic: 'No'
@@ -2527,7 +2527,7 @@ ring_theory.graded_algebra.radical: 'No'
 ring_theory.hahn_series: 'No'
 ring_theory.henselian: 'No'
 ring_theory.ideal.associated_prime: 'No'
-ring_theory.ideal.basic: 'No'
+ring_theory.ideal.basic: No mathlib4#2283 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 ring_theory.ideal.cotangent: 'No'
 ring_theory.ideal.idempotent_fg: 'No'
 ring_theory.ideal.local_ring: 'No'
