@@ -7333,7 +7333,7 @@ group_theory.group_action.units:
 group_theory.index:
   mathlib4_file: Mathlib/GroupTheory/Index.lean
   mathlib4_pr: 2222
-  ported: false
+  ported: true
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
