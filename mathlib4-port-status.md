@@ -884,7 +884,7 @@ category_theory.full_subcategory: Yes mathlib4#1126 550b58538991c8977703fdeb7c9d
 category_theory.functor.basic: Yes mathlib4#749 8350c34a64b9bc3fc64335df8006bffcadc7baa6
 category_theory.functor.category: Yes mathlib4#749 8350c34a64b9bc3fc64335df8006bffcadc7baa6
 category_theory.functor.const: Yes mathlib4#2208 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
-category_theory.functor.currying: No mathlib4#2299 369525b73f229ccd76a6ec0e0e0bf2be57599768
+category_theory.functor.currying: Yes mathlib4#2298 369525b73f229ccd76a6ec0e0e0bf2be57599768
 category_theory.functor.epi_mono: 'No'
 category_theory.functor.flat: 'No'
 category_theory.functor.fully_faithful: Yes mathlib4#846 70d50ecfd4900dd6d328da39ab7ebd516abe4025
@@ -897,7 +897,7 @@ category_theory.generator: 'No'
 category_theory.glue_data: 'No'
 category_theory.graded_object: 'No'
 category_theory.grothendieck: 'No'
-category_theory.groupoid: No mathlib4#2299 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+category_theory.groupoid: Yes mathlib4#2282 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.groupoid.basic: 'No'
 category_theory.groupoid.free_groupoid: 'No'
 category_theory.groupoid.subgroupoid: 'No'
