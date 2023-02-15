@@ -5663,7 +5663,12 @@ data.nat.count:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
 data.nat.digits:
+  mathlib4_file: Mathlib/Data/Nat/Digits.lean
+  mathlib4_pr: 2300
   ported: false
+  source:
+    commit: 369525b73f229ccd76a6ec0e0e0bf2be57599768
+    repo: leanprover-community/mathlib
 data.nat.dist:
   mathlib4_file: Mathlib/Data/Nat/Dist.lean
   mathlib4_pr: 1023
