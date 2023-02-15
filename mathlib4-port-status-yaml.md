@@ -10015,6 +10015,8 @@ set_theory.ordinal.basic:
     repo: leanprover-community/mathlib
 set_theory.ordinal.cantor_normal_form:
   ported: false
+set_theory.ordinal.exponential:
+  ported: false
 set_theory.ordinal.fixed_point:
   ported: false
 set_theory.ordinal.natural_ops:
