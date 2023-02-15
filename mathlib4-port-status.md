@@ -864,7 +864,7 @@ category_theory.concrete_category.reflects_isomorphisms: 'No'
 category_theory.concrete_category.unbundled_hom: 'No'
 category_theory.conj: 'No'
 category_theory.connected_components: 'No'
-category_theory.core: 'No'
+category_theory.core: No mathlib4#2305 369525b73f229ccd76a6ec0e0e0bf2be57599768
 category_theory.differential_object: 'No'
 category_theory.discrete_category: 'No'
 category_theory.elements: 'No'
