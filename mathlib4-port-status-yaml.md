@@ -2889,7 +2889,12 @@ category_theory.endomorphism:
 category_theory.enriched.basic:
   ported: false
 category_theory.epi_mono:
+  mathlib4_file: Mathlib/CategoryTheory/EpiMono.lean
+  mathlib4_pr: 2292
   ported: false
+  source:
+    commit: 48085f140e684306f9e7da907cd5932056d1aded
+    repo: leanprover-community/mathlib
 category_theory.eq_to_hom:
   mathlib4_file: Mathlib/CategoryTheory/EqToHom.lean
   mathlib4_pr: 2207
@@ -2990,7 +2995,7 @@ category_theory.grothendieck:
   ported: false
 category_theory.groupoid:
   mathlib4_file: Mathlib/CategoryTheory/Groupoid.lean
-  mathlib4_pr: 2282
+  mathlib4_pr: 2292
   ported: false
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
@@ -3348,7 +3353,7 @@ category_theory.pempty:
   ported: false
 category_theory.pi.basic:
   mathlib4_file: Mathlib/CategoryTheory/Pi/Basic.lean
-  mathlib4_pr: 2282
+  mathlib4_pr: 2292
   ported: false
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988

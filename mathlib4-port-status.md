@@ -872,7 +872,7 @@ category_theory.elementwise: 'No'
 category_theory.endofunctor.algebra: 'No'
 category_theory.endomorphism: 'No'
 category_theory.enriched.basic: 'No'
-category_theory.epi_mono: 'No'
+category_theory.epi_mono: No mathlib4#2292 48085f140e684306f9e7da907cd5932056d1aded
 category_theory.eq_to_hom: Yes mathlib4#2207 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.equivalence: Yes mathlib4#1287 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
 category_theory.essential_image: Yes mathlib4#1132 550b58538991c8977703fdeb7c9d51a5aa27df11
@@ -897,7 +897,7 @@ category_theory.generator: 'No'
 category_theory.glue_data: 'No'
 category_theory.graded_object: 'No'
 category_theory.grothendieck: 'No'
-category_theory.groupoid: No mathlib4#2282 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+category_theory.groupoid: No mathlib4#2292 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.groupoid.basic: 'No'
 category_theory.groupoid.free_groupoid: 'No'
 category_theory.groupoid.subgroupoid: 'No'
@@ -1062,7 +1062,7 @@ category_theory.opposites: Yes mathlib4#2195 dde670c9a3f503647fd5bfdf1037bad526d
 category_theory.over: 'No'
 category_theory.path_category: 'No'
 category_theory.pempty: 'No'
-category_theory.pi.basic: No mathlib4#2282 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+category_theory.pi.basic: No mathlib4#2292 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.preadditive.Mat: 'No'
 category_theory.preadditive.additive_functor: 'No'
 category_theory.preadditive.basic: 'No'
