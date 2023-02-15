@@ -826,7 +826,7 @@ category_theory.bicategory.basic: Yes mathlib4#2126 4c19a16e4b705bf135cf9a80ac18
 category_theory.bicategory.coherence: 'No'
 category_theory.bicategory.coherence_tactic: 'No'
 category_theory.bicategory.free: 'No'
-category_theory.bicategory.functor: 'No'
+category_theory.bicategory.functor: No mathlib4#2301 369525b73f229ccd76a6ec0e0e0bf2be57599768
 category_theory.bicategory.functor_bicategory: 'No'
 category_theory.bicategory.locally_discrete: 'No'
 category_theory.bicategory.natural_transformation: 'No'

@@ -2762,7 +2762,12 @@ category_theory.bicategory.coherence_tactic:
 category_theory.bicategory.free:
   ported: false
 category_theory.bicategory.functor:
+  mathlib4_file: Mathlib/CategoryTheory/Bicategory/Functor.lean
+  mathlib4_pr: 2301
   ported: false
+  source:
+    commit: 369525b73f229ccd76a6ec0e0e0bf2be57599768
+    repo: leanprover-community/mathlib
 category_theory.bicategory.functor_bicategory:
   ported: false
 category_theory.bicategory.locally_discrete:
