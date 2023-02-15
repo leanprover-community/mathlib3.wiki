@@ -1849,7 +1849,7 @@ geometry.manifold.tangent_bundle: 'No'
 geometry.manifold.whitney_embedding: 'No'
 group_theory.abelianization: Yes mathlib4#2215 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 group_theory.archimedean: Yes mathlib4#1856 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
-group_theory.commensurable: 'No'
+group_theory.commensurable: No mathlib4#2293 48085f140e684306f9e7da907cd5932056d1aded
 group_theory.commutator: Yes mathlib4#2143 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 group_theory.commuting_probability: No mathlib4#2284 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 group_theory.complement: 'No'

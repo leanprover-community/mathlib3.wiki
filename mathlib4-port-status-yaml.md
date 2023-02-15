@@ -7160,7 +7160,12 @@ group_theory.archimedean:
     commit: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
     repo: leanprover-community/mathlib
 group_theory.commensurable:
+  mathlib4_file: Mathlib/GroupTheory/Commensurable.lean
+  mathlib4_pr: 2293
   ported: false
+  source:
+    commit: 48085f140e684306f9e7da907cd5932056d1aded
+    repo: leanprover-community/mathlib
 group_theory.commutator:
   mathlib4_file: Mathlib/GroupTheory/Commutator.lean
   mathlib4_pr: 2143
