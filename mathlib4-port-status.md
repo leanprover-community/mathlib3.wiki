@@ -1208,7 +1208,7 @@ computability.partrec: 'No'
 computability.partrec_code: 'No'
 computability.primrec: 'No'
 computability.reduce: 'No'
-computability.regular_expressions: 'No'
+computability.regular_expressions: No mathlib4#2306 369525b73f229ccd76a6ec0e0e0bf2be57599768
 computability.tm_computable: 'No'
 computability.tm_to_partrec: 'No'
 computability.turing_machine: Yes mathlib4#2125 4c19a16e4b705bf135cf9a80ac18fcc99c438514

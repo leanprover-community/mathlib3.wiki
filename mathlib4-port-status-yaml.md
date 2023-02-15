@@ -3871,7 +3871,12 @@ computability.primrec:
 computability.reduce:
   ported: false
 computability.regular_expressions:
+  mathlib4_file: Mathlib/Computability/RegularExpressions.lean
+  mathlib4_pr: 2306
   ported: false
+  source:
+    commit: 369525b73f229ccd76a6ec0e0e0bf2be57599768
+    repo: leanprover-community/mathlib
 computability.tm_computable:
   ported: false
 computability.tm_to_partrec:
