@@ -3859,7 +3859,7 @@ computability.tm_to_partrec:
 computability.turing_machine:
   mathlib4_file: Mathlib/Computability/TuringMachine.lean
   mathlib4_pr: 2125
-  ported: false
+  ported: true
   source:
     commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
     repo: leanprover-community/mathlib
@@ -5754,7 +5754,12 @@ data.nat.modeq:
 data.nat.multiplicity:
   ported: false
 data.nat.nth:
+  mathlib4_file: Mathlib/Data/Nat/Nth.lean
+  mathlib4_pr: 2297
   ported: false
+  source:
+    commit: 369525b73f229ccd76a6ec0e0e0bf2be57599768
+    repo: leanprover-community/mathlib
 data.nat.order.basic:
   mathlib4_file: Mathlib/Data/Nat/Order/Basic.lean
   mathlib4_pr: 907

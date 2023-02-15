@@ -1211,7 +1211,7 @@ computability.reduce: 'No'
 computability.regular_expressions: 'No'
 computability.tm_computable: 'No'
 computability.tm_to_partrec: 'No'
-computability.turing_machine: No mathlib4#2125 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+computability.turing_machine: Yes mathlib4#2125 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 control.applicative: Yes mathlib4#798 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 control.basic: Yes mathlib4#588 08aeb33b5b693fb1392a7568ae2c0b253516535e
 control.bifunctor: No  blocked on @[higher_order] attr
@@ -1536,7 +1536,7 @@ data.nat.lattice: Yes mathlib4#1751 2445c98ae4b87eabebdde552593519b9b6dc350c
 data.nat.log: Yes mathlib4#1089 3e00d81bdcbf77c8188bbd18f5524ddc3ed8cac6
 data.nat.modeq: Yes mathlib4#1274 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
 data.nat.multiplicity: 'No'
-data.nat.nth: 'No'
+data.nat.nth: No mathlib4#2297 369525b73f229ccd76a6ec0e0e0bf2be57599768
 data.nat.order.basic: Yes mathlib4#907 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
 data.nat.order.lemmas: Yes mathlib4#927 2258b40dacd2942571c8ce136215350c702dc78f
 data.nat.pairing: Yes mathlib4#1172 207cfac9fcd06138865b5d04f7091e46d9320432
