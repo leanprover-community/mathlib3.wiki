@@ -1132,7 +1132,7 @@ category_theory.triangulated.basic: 'No'
 category_theory.triangulated.pretriangulated: 'No'
 category_theory.triangulated.rotate: 'No'
 category_theory.triangulated.triangulated: 'No'
-category_theory.types: No mathlib4#2299 48085f140e684306f9e7da907cd5932056d1aded
+category_theory.types: Yes mathlib4#2294 48085f140e684306f9e7da907cd5932056d1aded
 category_theory.whiskering: Yes mathlib4#1071 d012cd09a9b256d870751284dd6a29882b0be105
 category_theory.with_terminal: 'No'
 category_theory.yoneda: No mathlib4#2299 369525b73f229ccd76a6ec0e0e0bf2be57599768
