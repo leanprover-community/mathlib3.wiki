@@ -8961,7 +8961,7 @@ order.filter.filter_product:
 order.filter.germ:
   mathlib4_file: Mathlib/Order/Filter/Germ.lean
   mathlib4_pr: 1799
-  ported: false
+  ported: true
   source:
     commit: 1f0096e6caa61e9c849ec2adbd227e960e9dff58
     repo: leanprover-community/mathlib
