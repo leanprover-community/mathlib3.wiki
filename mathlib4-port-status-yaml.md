@@ -2953,7 +2953,12 @@ category_theory.functor.const:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
 category_theory.functor.currying:
+  mathlib4_file: Mathlib/CategoryTheory/Functor/Currying.lean
+  mathlib4_pr: 2298
   ported: false
+  source:
+    commit: 369525b73f229ccd76a6ec0e0e0bf2be57599768
+    repo: leanprover-community/mathlib
 category_theory.functor.epi_mono:
   ported: false
 category_theory.functor.flat:
