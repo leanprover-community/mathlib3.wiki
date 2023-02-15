@@ -2890,7 +2890,7 @@ category_theory.enriched.basic:
   ported: false
 category_theory.epi_mono:
   mathlib4_file: Mathlib/CategoryTheory/EpiMono.lean
-  mathlib4_pr: 2295
+  mathlib4_pr: 2299
   ported: false
   source:
     commit: 48085f140e684306f9e7da907cd5932056d1aded
@@ -2954,7 +2954,7 @@ category_theory.functor.const:
     repo: leanprover-community/mathlib
 category_theory.functor.currying:
   mathlib4_file: Mathlib/CategoryTheory/Functor/Currying.lean
-  mathlib4_pr: 2298
+  mathlib4_pr: 2299
   ported: false
   source:
     commit: 369525b73f229ccd76a6ec0e0e0bf2be57599768
@@ -2979,7 +2979,7 @@ category_theory.functor.functorial:
     repo: leanprover-community/mathlib
 category_theory.functor.hom:
   mathlib4_file: Mathlib/CategoryTheory/Functor/Hom.lean
-  mathlib4_pr: 2295
+  mathlib4_pr: 2299
   ported: false
   source:
     commit: 369525b73f229ccd76a6ec0e0e0bf2be57599768
@@ -3005,7 +3005,7 @@ category_theory.grothendieck:
   ported: false
 category_theory.groupoid:
   mathlib4_file: Mathlib/CategoryTheory/Groupoid.lean
-  mathlib4_pr: 2295
+  mathlib4_pr: 2299
   ported: false
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
@@ -3538,7 +3538,7 @@ category_theory.triangulated.triangulated:
   ported: false
 category_theory.types:
   mathlib4_file: Mathlib/CategoryTheory/Types.lean
-  mathlib4_pr: 2295
+  mathlib4_pr: 2299
   ported: false
   source:
     commit: 48085f140e684306f9e7da907cd5932056d1aded
@@ -3553,7 +3553,12 @@ category_theory.whiskering:
 category_theory.with_terminal:
   ported: false
 category_theory.yoneda:
+  mathlib4_file: Mathlib/CategoryTheory/Yoneda.lean
+  mathlib4_pr: 2299
   ported: false
+  source:
+    commit: 369525b73f229ccd76a6ec0e0e0bf2be57599768
+    repo: leanprover-community/mathlib
 combinatorics.additive.behrend:
   ported: false
 combinatorics.additive.energy:
