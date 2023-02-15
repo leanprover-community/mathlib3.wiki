@@ -2890,7 +2890,7 @@ category_theory.enriched.basic:
   ported: false
 category_theory.epi_mono:
   mathlib4_file: Mathlib/CategoryTheory/EpiMono.lean
-  mathlib4_pr: 2294
+  mathlib4_pr: 2295
   ported: false
   source:
     commit: 48085f140e684306f9e7da907cd5932056d1aded
@@ -2973,7 +2973,12 @@ category_theory.functor.functorial:
     commit: afad8e438d03f9d89da2914aa06cb4964ba87a18
     repo: leanprover-community/mathlib
 category_theory.functor.hom:
+  mathlib4_file: Mathlib/CategoryTheory/Functor/Hom.lean
+  mathlib4_pr: 2295
   ported: false
+  source:
+    commit: 369525b73f229ccd76a6ec0e0e0bf2be57599768
+    repo: leanprover-community/mathlib
 category_theory.functor.inv_isos:
   mathlib4_file: Mathlib/CategoryTheory/Functor/InvIsos.lean
   mathlib4_pr: 2237
@@ -2995,7 +3000,7 @@ category_theory.grothendieck:
   ported: false
 category_theory.groupoid:
   mathlib4_file: Mathlib/CategoryTheory/Groupoid.lean
-  mathlib4_pr: 2294
+  mathlib4_pr: 2295
   ported: false
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
@@ -3353,7 +3358,7 @@ category_theory.pempty:
   ported: false
 category_theory.pi.basic:
   mathlib4_file: Mathlib/CategoryTheory/Pi/Basic.lean
-  mathlib4_pr: 2294
+  mathlib4_pr: 2295
   ported: false
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
@@ -3528,7 +3533,7 @@ category_theory.triangulated.triangulated:
   ported: false
 category_theory.types:
   mathlib4_file: Mathlib/CategoryTheory/Types.lean
-  mathlib4_pr: 2294
+  mathlib4_pr: 2295
   ported: false
   source:
     commit: 48085f140e684306f9e7da907cd5932056d1aded
@@ -8419,7 +8424,12 @@ measure_theory.pi_system:
 measure_theory.tactic:
   ported: false
 model_theory.basic:
+  mathlib4_file: Mathlib/ModelTheory/Basic.lean
+  mathlib4_pr: 2296
   ported: false
+  source:
+    commit: 369525b73f229ccd76a6ec0e0e0bf2be57599768
+    repo: leanprover-community/mathlib
 model_theory.bundled:
   ported: false
 model_theory.definability:
