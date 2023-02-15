@@ -3358,8 +3358,8 @@ category_theory.pempty:
   ported: false
 category_theory.pi.basic:
   mathlib4_file: Mathlib/CategoryTheory/Pi/Basic.lean
-  mathlib4_pr: 2295
-  ported: false
+  mathlib4_pr: 2230
+  ported: true
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
@@ -7177,7 +7177,7 @@ group_theory.archimedean:
 group_theory.commensurable:
   mathlib4_file: Mathlib/GroupTheory/Commensurable.lean
   mathlib4_pr: 2293
-  ported: false
+  ported: true
   source:
     commit: 48085f140e684306f9e7da907cd5932056d1aded
     repo: leanprover-community/mathlib
