@@ -2822,7 +2822,7 @@ category_theory.category.pairwise:
 category_theory.category.preorder:
   mathlib4_file: Mathlib/CategoryTheory/Category/Preorder.lean
   mathlib4_pr: 2206
-  ported: false
+  ported: true
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
