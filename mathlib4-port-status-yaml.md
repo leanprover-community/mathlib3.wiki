@@ -2895,8 +2895,8 @@ category_theory.enriched.basic:
   ported: false
 category_theory.epi_mono:
   mathlib4_file: Mathlib/CategoryTheory/EpiMono.lean
-  mathlib4_pr: 2299
-  ported: false
+  mathlib4_pr: 2292
+  ported: true
   source:
     commit: 48085f140e684306f9e7da907cd5932056d1aded
     repo: leanprover-community/mathlib
@@ -3853,7 +3853,7 @@ computability.halting:
 computability.language:
   mathlib4_file: Mathlib/Computability/Language.lean
   mathlib4_pr: 1453
-  ported: false
+  ported: true
   source:
     commit: a239cd3e7ac2c7cde36c913808f9d40c411344f6
     repo: leanprover-community/mathlib

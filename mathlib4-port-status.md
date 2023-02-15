@@ -872,7 +872,7 @@ category_theory.elementwise: 'No'
 category_theory.endofunctor.algebra: 'No'
 category_theory.endomorphism: 'No'
 category_theory.enriched.basic: 'No'
-category_theory.epi_mono: No mathlib4#2299 48085f140e684306f9e7da907cd5932056d1aded
+category_theory.epi_mono: Yes mathlib4#2292 48085f140e684306f9e7da907cd5932056d1aded
 category_theory.eq_to_hom: Yes mathlib4#2207 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.equivalence: Yes mathlib4#1287 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
 category_theory.essential_image: Yes mathlib4#1132 550b58538991c8977703fdeb7c9d51a5aa27df11
@@ -1203,7 +1203,7 @@ computability.ackermann: 'No'
 computability.encoding: 'No'
 computability.epsilon_NFA: 'No'
 computability.halting: 'No'
-computability.language: No mathlib4#1453 a239cd3e7ac2c7cde36c913808f9d40c411344f6
+computability.language: Yes mathlib4#1453 a239cd3e7ac2c7cde36c913808f9d40c411344f6
 computability.partrec: 'No'
 computability.partrec_code: 'No'
 computability.primrec: 'No'
