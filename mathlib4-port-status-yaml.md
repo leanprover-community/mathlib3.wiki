@@ -10113,9 +10113,15 @@ topology.algebra.group_with_zero:
   source:
     commit: 48085f140e684306f9e7da907cd5932056d1aded
     repo: leanprover-community/mathlib
-topology.algebra.infinite_sum:
-  comment:
-    message: Please wait for mathlib3#18405
+topology.algebra.infinite_sum.basic:
+  ported: false
+topology.algebra.infinite_sum.module:
+  ported: false
+topology.algebra.infinite_sum.order:
+  ported: false
+topology.algebra.infinite_sum.real:
+  ported: false
+topology.algebra.infinite_sum.ring:
   ported: false
 topology.algebra.localization:
   ported: false
@@ -10126,8 +10132,6 @@ topology.algebra.module.character_space:
 topology.algebra.module.determinant:
   ported: false
 topology.algebra.module.finite_dimension:
-  ported: false
-topology.algebra.module.infinite_sum:
   ported: false
 topology.algebra.module.linear_pmap:
   ported: false

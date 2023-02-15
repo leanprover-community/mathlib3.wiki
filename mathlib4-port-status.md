@@ -2693,13 +2693,16 @@ topology.algebra.group.basic: No mathlib4#2267 dc6c365e751e34d100e80fe6e314c3c3e
 topology.algebra.group.compact: 'No'
 topology.algebra.group_completion: 'No'
 topology.algebra.group_with_zero: Yes mathlib4#2288 48085f140e684306f9e7da907cd5932056d1aded
-topology.algebra.infinite_sum: No Please wait for mathlib3#18405
+topology.algebra.infinite_sum.basic: 'No'
+topology.algebra.infinite_sum.module: 'No'
+topology.algebra.infinite_sum.order: 'No'
+topology.algebra.infinite_sum.real: 'No'
+topology.algebra.infinite_sum.ring: 'No'
 topology.algebra.localization: 'No'
 topology.algebra.module.basic: 'No'
 topology.algebra.module.character_space: 'No'
 topology.algebra.module.determinant: 'No'
 topology.algebra.module.finite_dimension: 'No'
-topology.algebra.module.infinite_sum: 'No'
 topology.algebra.module.linear_pmap: 'No'
 topology.algebra.module.locally_convex: 'No'
 topology.algebra.module.multilinear: 'No'
