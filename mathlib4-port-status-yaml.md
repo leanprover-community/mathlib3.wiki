@@ -2984,8 +2984,8 @@ category_theory.functor.functorial:
     repo: leanprover-community/mathlib
 category_theory.functor.hom:
   mathlib4_file: Mathlib/CategoryTheory/Functor/Hom.lean
-  mathlib4_pr: 2299
-  ported: false
+  mathlib4_pr: 2295
+  ported: true
   source:
     commit: 369525b73f229ccd76a6ec0e0e0bf2be57599768
     repo: leanprover-community/mathlib

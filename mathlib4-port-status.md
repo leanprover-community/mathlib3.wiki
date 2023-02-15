@@ -889,7 +889,7 @@ category_theory.functor.epi_mono: 'No'
 category_theory.functor.flat: 'No'
 category_theory.functor.fully_faithful: Yes mathlib4#846 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 category_theory.functor.functorial: Yes mathlib4#822 afad8e438d03f9d89da2914aa06cb4964ba87a18
-category_theory.functor.hom: No mathlib4#2299 369525b73f229ccd76a6ec0e0e0bf2be57599768
+category_theory.functor.hom: Yes mathlib4#2295 369525b73f229ccd76a6ec0e0e0bf2be57599768
 category_theory.functor.inv_isos: Yes mathlib4#2237 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.functor.left_derived: 'No'
 category_theory.functor.reflects_isomorphisms: 'No'
