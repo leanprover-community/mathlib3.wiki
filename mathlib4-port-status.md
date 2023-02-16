@@ -870,7 +870,7 @@ category_theory.discrete_category: 'No'
 category_theory.elements: 'No'
 category_theory.elementwise: 'No'
 category_theory.endofunctor.algebra: 'No'
-category_theory.endomorphism: 'No'
+category_theory.endomorphism: No mathlib4#2310 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.enriched.basic: 'No'
 category_theory.epi_mono: Yes mathlib4#2292 48085f140e684306f9e7da907cd5932056d1aded
 category_theory.eq_to_hom: Yes mathlib4#2207 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
