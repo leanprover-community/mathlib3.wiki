@@ -2864,7 +2864,7 @@ category_theory.closed.zero:
   ported: false
 category_theory.comm_sq:
   mathlib4_file: Mathlib/CategoryTheory/CommSq.lean
-  mathlib4_pr: 2322
+  mathlib4_pr: 2325
   ported: false
   source:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
@@ -3088,7 +3088,12 @@ category_theory.isomorphism_classes:
 category_theory.lifting_properties.adjunction:
   ported: false
 category_theory.lifting_properties.basic:
+  mathlib4_file: Mathlib/CategoryTheory/LiftingProperties/Basic.lean
+  mathlib4_pr: 2325
   ported: false
+  source:
+    commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
+    repo: leanprover-community/mathlib
 category_theory.limits.bicones:
   ported: false
 category_theory.limits.colimit_limit:
