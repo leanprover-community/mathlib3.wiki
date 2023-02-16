@@ -2863,7 +2863,12 @@ category_theory.closed.types:
 category_theory.closed.zero:
   ported: false
 category_theory.comm_sq:
+  mathlib4_file: Mathlib/CategoryTheory/CommSq.lean
+  mathlib4_pr: 2322
   ported: false
+  source:
+    commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
+    repo: leanprover-community/mathlib
 category_theory.comma:
   mathlib4_file: Mathlib/CategoryTheory/Comma.lean
   mathlib4_pr: 2260
