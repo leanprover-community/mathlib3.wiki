@@ -2889,7 +2889,12 @@ category_theory.concrete_category.reflects_isomorphisms:
 category_theory.concrete_category.unbundled_hom:
   ported: false
 category_theory.conj:
+  mathlib4_file: Mathlib/CategoryTheory/Conj.lean
+  mathlib4_pr: 2316
   ported: false
+  source:
+    commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
+    repo: leanprover-community/mathlib
 category_theory.connected_components:
   ported: false
 category_theory.core:
@@ -3864,7 +3869,12 @@ combinatorics.young.young_diagram:
     commit: 59694bd07f0a39c5beccba34bd9f413a160782bf
     repo: leanprover-community/mathlib
 computability.DFA:
+  mathlib4_file: Mathlib/Computability/DFA.lean
+  mathlib4_pr: 2317
   ported: false
+  source:
+    commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
+    repo: leanprover-community/mathlib
 computability.NFA:
   ported: false
 computability.ackermann:

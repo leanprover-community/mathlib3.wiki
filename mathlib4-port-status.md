@@ -862,7 +862,7 @@ category_theory.concrete_category.bundled_hom: 'No'
 category_theory.concrete_category.elementwise: 'No'
 category_theory.concrete_category.reflects_isomorphisms: 'No'
 category_theory.concrete_category.unbundled_hom: 'No'
-category_theory.conj: 'No'
+category_theory.conj: No mathlib4#2316 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.connected_components: 'No'
 category_theory.core: No mathlib4#2305 369525b73f229ccd76a6ec0e0e0bf2be57599768
 category_theory.differential_object: 'No'
@@ -1197,7 +1197,7 @@ combinatorics.simple_graph.trails: 'No'
 combinatorics.simple_graph.triangle.basic: 'No'
 combinatorics.young.semistandard_tableau: Yes mathlib4#2067 b363547b3113d350d053abdf2884e9850a56b205
 combinatorics.young.young_diagram: Yes mathlib4#1994 59694bd07f0a39c5beccba34bd9f413a160782bf
-computability.DFA: 'No'
+computability.DFA: No mathlib4#2317 32253a1a1071173b33dc7d6a218cf722c6feb514
 computability.NFA: 'No'
 computability.ackermann: 'No'
 computability.encoding: 'No'
