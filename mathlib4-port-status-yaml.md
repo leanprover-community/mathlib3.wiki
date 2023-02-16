@@ -2745,7 +2745,12 @@ category_theory.adjunction.whiskering:
 category_theory.arrow:
   ported: false
 category_theory.balanced:
+  mathlib4_file: Mathlib/CategoryTheory/Balanced.lean
+  mathlib4_pr: 2313
   ported: false
+  source:
+    commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
+    repo: leanprover-community/mathlib
 category_theory.bicategory.End:
   ported: false
 category_theory.bicategory.basic:

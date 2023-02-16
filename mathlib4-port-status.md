@@ -820,7 +820,7 @@ category_theory.adjunction.over: 'No'
 category_theory.adjunction.reflective: 'No'
 category_theory.adjunction.whiskering: 'No'
 category_theory.arrow: 'No'
-category_theory.balanced: 'No'
+category_theory.balanced: No mathlib4#2313 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.bicategory.End: 'No'
 category_theory.bicategory.basic: Yes mathlib4#2126 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 category_theory.bicategory.coherence: 'No'
