@@ -2752,7 +2752,7 @@ category_theory.arrow:
 category_theory.balanced:
   mathlib4_file: Mathlib/CategoryTheory/Balanced.lean
   mathlib4_pr: 2313
-  ported: false
+  ported: true
   source:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
     repo: leanprover-community/mathlib
@@ -3871,7 +3871,7 @@ combinatorics.young.young_diagram:
 computability.DFA:
   mathlib4_file: Mathlib/Computability/DFA.lean
   mathlib4_pr: 2317
-  ported: false
+  ported: true
   source:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
     repo: leanprover-community/mathlib

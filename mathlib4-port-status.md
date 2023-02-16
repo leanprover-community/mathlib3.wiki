@@ -820,7 +820,7 @@ category_theory.adjunction.over: 'No'
 category_theory.adjunction.reflective: 'No'
 category_theory.adjunction.whiskering: 'No'
 category_theory.arrow: No mathlib4#2315 32253a1a1071173b33dc7d6a218cf722c6feb514
-category_theory.balanced: No mathlib4#2313 32253a1a1071173b33dc7d6a218cf722c6feb514
+category_theory.balanced: Yes mathlib4#2313 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.bicategory.End: 'No'
 category_theory.bicategory.basic: Yes mathlib4#2126 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 category_theory.bicategory.coherence: 'No'
@@ -1197,7 +1197,7 @@ combinatorics.simple_graph.trails: 'No'
 combinatorics.simple_graph.triangle.basic: 'No'
 combinatorics.young.semistandard_tableau: Yes mathlib4#2067 b363547b3113d350d053abdf2884e9850a56b205
 combinatorics.young.young_diagram: Yes mathlib4#1994 59694bd07f0a39c5beccba34bd9f413a160782bf
-computability.DFA: No mathlib4#2317 32253a1a1071173b33dc7d6a218cf722c6feb514
+computability.DFA: Yes mathlib4#2317 32253a1a1071173b33dc7d6a218cf722c6feb514
 computability.NFA: 'No'
 computability.ackermann: 'No'
 computability.encoding: 'No'
