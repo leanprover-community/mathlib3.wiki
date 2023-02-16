@@ -2902,7 +2902,7 @@ category_theory.endofunctor.algebra:
 category_theory.endomorphism:
   mathlib4_file: Mathlib/CategoryTheory/Endomorphism.lean
   mathlib4_pr: 2310
-  ported: false
+  ported: true
   source:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
     repo: leanprover-community/mathlib
