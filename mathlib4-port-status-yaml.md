@@ -10047,7 +10047,7 @@ set_theory.lists:
 set_theory.ordinal.arithmetic:
   mathlib4_file: Mathlib/SetTheory/Ordinal/Arithmetic.lean
   mathlib4_pr: 2271
-  ported: false
+  ported: true
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
