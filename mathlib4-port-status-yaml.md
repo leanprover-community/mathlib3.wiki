@@ -10570,7 +10570,7 @@ topology.is_locally_homeomorph:
 topology.list:
   mathlib4_file: Mathlib/Topology/List.lean
   mathlib4_pr: 2287
-  ported: false
+  ported: true
   source:
     commit: 48085f140e684306f9e7da907cd5932056d1aded
     repo: leanprover-community/mathlib
