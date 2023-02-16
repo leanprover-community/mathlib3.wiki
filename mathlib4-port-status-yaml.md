@@ -3308,7 +3308,12 @@ category_theory.monoidal.Mon_:
 category_theory.monoidal.braided:
   ported: false
 category_theory.monoidal.category:
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Category.lean
+  mathlib4_pr: 2318
   ported: false
+  source:
+    commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
+    repo: leanprover-community/mathlib
 category_theory.monoidal.center:
   ported: false
 category_theory.monoidal.coherence:

@@ -1025,7 +1025,7 @@ category_theory.monoidal.End: 'No'
 category_theory.monoidal.Mod: 'No'
 category_theory.monoidal.Mon_: 'No'
 category_theory.monoidal.braided: 'No'
-category_theory.monoidal.category: 'No'
+category_theory.monoidal.category: No mathlib4#2318 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.monoidal.center: 'No'
 category_theory.monoidal.coherence: 'No'
 category_theory.monoidal.coherence_lemmas: 'No'
