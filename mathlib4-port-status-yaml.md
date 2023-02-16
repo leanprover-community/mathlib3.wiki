@@ -10061,6 +10061,8 @@ set_theory.ordinal.basic:
 set_theory.ordinal.cantor_normal_form:
   ported: false
 set_theory.ordinal.exponential:
+  comment:
+    message: Just split `set_theory.ordinal.arithmetic`.
   ported: false
 set_theory.ordinal.fixed_point:
   ported: false
