@@ -2832,7 +2832,12 @@ category_theory.category.preorder:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
 category_theory.category.ulift:
+  mathlib4_file: Mathlib/CategoryTheory/Category/ULift.lean
+  mathlib4_pr: 2312
   ported: false
+  source:
+    commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
+    repo: leanprover-community/mathlib
 category_theory.closed.cartesian:
   ported: false
 category_theory.closed.functor:
