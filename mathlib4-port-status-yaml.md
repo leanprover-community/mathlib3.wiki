@@ -3061,7 +3061,12 @@ category_theory.groupoid:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
 category_theory.groupoid.basic:
+  mathlib4_file: Mathlib/CategoryTheory/Groupoid/Basic.lean
+  mathlib4_pr: 2335
   ported: false
+  source:
+    commit: 740acc0e6f9adf4423f92a485d0456fc271482da
+    repo: leanprover-community/mathlib
 category_theory.groupoid.free_groupoid:
   ported: false
 category_theory.groupoid.subgroupoid:
