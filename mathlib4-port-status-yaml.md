@@ -606,7 +606,7 @@ algebra.group.inj_surj:
   mathlib4_pr: 707
   ported: true
   source:
-    commit: d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
+    commit: d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
     repo: leanprover-community/mathlib
 algebra.group.opposite:
   mathlib4_file: Mathlib/Algebra/Group/Opposite.lean
