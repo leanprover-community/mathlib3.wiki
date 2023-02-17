@@ -10324,6 +10324,8 @@ topology.algebra.order.t5:
   source:
     commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
     repo: leanprover-community/mathlib
+topology.algebra.order.upper_lower:
+  ported: false
 topology.algebra.polynomial:
   ported: false
 topology.algebra.ring:

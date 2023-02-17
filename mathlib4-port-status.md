@@ -2730,6 +2730,7 @@ topology.algebra.order.monotone_continuity: Yes mathlib4#2098 4c19a16e4b705bf135
 topology.algebra.order.monotone_convergence: Yes mathlib4#2097 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.order.proj_Icc: Yes mathlib4#2115 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.order.t5: Yes mathlib4#2102 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+topology.algebra.order.upper_lower: 'No'
 topology.algebra.polynomial: 'No'
 topology.algebra.ring: 'No'
 topology.algebra.semigroup: Yes mathlib4#2080 4c19a16e4b705bf135cf9a80ac18fcc99c438514
