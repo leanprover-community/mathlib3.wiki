@@ -1221,7 +1221,7 @@ control.bitraversable.lemmas: 'No'
 control.equiv_functor: Yes mathlib4#649 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 control.equiv_functor.instances: Yes mathlib4#1613 9003f28797c0664a49e4179487267c494477d853
 control.fix: Yes mathlib4#1194 207cfac9fcd06138865b5d04f7091e46d9320432
-control.fold: 'No'
+control.fold: No mathlib4#2341 740acc0e6f9adf4423f92a485d0456fc271482da
 control.functor: Yes mathlib4#612 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 control.functor.multivariate: Yes mathlib4#1638 008205aa645b3f194c1da47025c5f110c8406eab
 control.lawful_fix: No mathlib4#1739 1126441d6bccf98c81214a0780c73d499f6721fe
@@ -2670,7 +2670,7 @@ set_theory.ordinal.fixed_point: 'No'
 set_theory.ordinal.natural_ops: 'No'
 set_theory.ordinal.notation: 'No'
 set_theory.ordinal.principal: 'No'
-set_theory.ordinal.topology: 'No'
+set_theory.ordinal.topology: No mathlib4#2342 740acc0e6f9adf4423f92a485d0456fc271482da
 set_theory.surreal.basic: 'No'
 set_theory.surreal.dyadic: 'No'
 set_theory.zfc.basic: No mathlib4#1215 207cfac9fcd06138865b5d04f7091e46d9320432

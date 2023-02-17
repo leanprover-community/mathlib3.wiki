@@ -4019,7 +4019,12 @@ control.fix:
     commit: 207cfac9fcd06138865b5d04f7091e46d9320432
     repo: leanprover-community/mathlib
 control.fold:
+  mathlib4_file: Mathlib/Control/Fold.lean
+  mathlib4_pr: 2341
   ported: false
+  source:
+    commit: 740acc0e6f9adf4423f92a485d0456fc271482da
+    repo: leanprover-community/mathlib
 control.functor:
   mathlib4_file: Mathlib/Control/Functor.lean
   mathlib4_pr: 612
@@ -10138,7 +10143,12 @@ set_theory.ordinal.notation:
 set_theory.ordinal.principal:
   ported: false
 set_theory.ordinal.topology:
+  mathlib4_file: Mathlib/SetTheory/Ordinal/Topology.lean
+  mathlib4_pr: 2342
   ported: false
+  source:
+    commit: 740acc0e6f9adf4423f92a485d0456fc271482da
+    repo: leanprover-community/mathlib
 set_theory.surreal.basic:
   ported: false
 set_theory.surreal.dyadic:
