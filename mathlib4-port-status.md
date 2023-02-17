@@ -866,7 +866,7 @@ category_theory.conj: No mathlib4#2316 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.connected_components: 'No'
 category_theory.core: No mathlib4#2305 369525b73f229ccd76a6ec0e0e0bf2be57599768
 category_theory.differential_object: 'No'
-category_theory.discrete_category: 'No'
+category_theory.discrete_category: No mathlib4#2326 369525b73f229ccd76a6ec0e0e0bf2be57599768
 category_theory.elements: 'No'
 category_theory.elementwise: 'No'
 category_theory.endofunctor.algebra: 'No'
