@@ -1210,7 +1210,7 @@ algebra.order.field.basic:
   mathlib4_pr: 1065
   ported: true
   source:
-    commit: f835503164c75764d4165d9e630bf27694d73ec6
+    commit: 5a82b0671532663333e205f422124a98bdfe673f
     repo: leanprover-community/mathlib
 algebra.order.field.canonical.basic:
   mathlib4_file: Mathlib/Algebra/Order/Field/Canonical/Basic.lean
