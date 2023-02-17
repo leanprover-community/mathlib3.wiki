@@ -7489,7 +7489,7 @@ group_theory.group_action.sub_mul_action.pointwise:
   mathlib4_pr: 1893
   ported: true
   source:
-    commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+    commit: 2bbc7e3884ba234309d2a43b19144105a753292e
     repo: leanprover-community/mathlib
 group_theory.group_action.sum:
   mathlib4_file: Mathlib/GroupTheory/GroupAction/Sum.lean
@@ -7738,7 +7738,7 @@ group_theory.submonoid.pointwise:
   mathlib4_pr: 1977
   ported: true
   source:
-    commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
+    commit: 2bbc7e3884ba234309d2a43b19144105a753292e
     repo: leanprover-community/mathlib
 group_theory.subsemigroup.basic:
   mathlib4_file: Mathlib/GroupTheory/Subsemigroup/Basic.lean
