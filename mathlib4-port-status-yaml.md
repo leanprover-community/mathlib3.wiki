@@ -8977,7 +8977,12 @@ order.extension.linear:
     commit: 9830a300340708eaa85d477c3fb96dd25f9468a5
     repo: leanprover-community/mathlib
 order.extension.well:
+  mathlib4_file: Mathlib/Order/Extension/Well.lean
+  mathlib4_pr: 2333
   ported: false
+  source:
+    commit: 740acc0e6f9adf4423f92a485d0456fc271482da
+    repo: leanprover-community/mathlib
 order.filter.archimedean:
   mathlib4_file: Mathlib/Order/Filter/Archimedean.lean
   mathlib4_pr: 1818
