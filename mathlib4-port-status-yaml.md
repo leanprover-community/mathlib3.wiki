@@ -3921,12 +3921,7 @@ computability.DFA:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
     repo: leanprover-community/mathlib
 computability.NFA:
-  mathlib4_file: Mathlib/Computability/NFA.lean
-  mathlib4_pr: 2334
   ported: false
-  source:
-    commit: 740acc0e6f9adf4423f92a485d0456fc271482da
-    repo: leanprover-community/mathlib
 computability.ackermann:
   ported: false
 computability.encoding:
