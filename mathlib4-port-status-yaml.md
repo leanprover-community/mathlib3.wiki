@@ -2717,7 +2717,7 @@ category_theory.adjunction.adjoint_functor_theorems:
   ported: false
 category_theory.adjunction.basic:
   mathlib4_file: Mathlib/CategoryTheory/Adjunction/Basic.lean
-  mathlib4_pr: 2198
+  mathlib4_pr: 2329
   ported: false
   source:
     commit: d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
@@ -2864,7 +2864,7 @@ category_theory.closed.zero:
   ported: false
 category_theory.comm_sq:
   mathlib4_file: Mathlib/CategoryTheory/CommSq.lean
-  mathlib4_pr: 2327
+  mathlib4_pr: 2329
   ported: false
   source:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
@@ -3091,10 +3091,15 @@ category_theory.isomorphism:
 category_theory.isomorphism_classes:
   ported: false
 category_theory.lifting_properties.adjunction:
+  mathlib4_file: Mathlib/CategoryTheory/LiftingProperties/Adjunction.lean
+  mathlib4_pr: 2329
   ported: false
+  source:
+    commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
+    repo: leanprover-community/mathlib
 category_theory.lifting_properties.basic:
   mathlib4_file: Mathlib/CategoryTheory/LiftingProperties/Basic.lean
-  mathlib4_pr: 2327
+  mathlib4_pr: 2329
   ported: false
   source:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
