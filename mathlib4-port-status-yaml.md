@@ -3510,7 +3510,12 @@ category_theory.products.bifunctor:
 category_theory.punit:
   ported: false
 category_theory.quotient:
+  mathlib4_file: Mathlib/CategoryTheory/Quotient.lean
+  mathlib4_pr: 2339
   ported: false
+  source:
+    commit: 740acc0e6f9adf4423f92a485d0456fc271482da
+    repo: leanprover-community/mathlib
 category_theory.shift:
   ported: false
 category_theory.sigma.basic:
