@@ -10093,7 +10093,12 @@ set_theory.ordinal.cantor_normal_form:
 set_theory.ordinal.exponential:
   comment:
     message: Just split `set_theory.ordinal.arithmetic`.
+  mathlib4_file: Mathlib/SetTheory/Ordinal/Exponential.lean
+  mathlib4_pr: 2330
   ported: false
+  source:
+    commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
+    repo: leanprover-community/mathlib
 set_theory.ordinal.fixed_point:
   ported: false
 set_theory.ordinal.natural_ops:
