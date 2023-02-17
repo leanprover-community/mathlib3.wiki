@@ -9430,7 +9430,12 @@ order.partition.finpartition:
     commit: d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
     repo: leanprover-community/mathlib
 order.pfilter:
+  mathlib4_file: Mathlib/Order/PFilter.lean
+  mathlib4_pr: 2351
   ported: false
+  source:
+    commit: 740acc0e6f9adf4423f92a485d0456fc271482da
+    repo: leanprover-community/mathlib
 order.prime_ideal:
   ported: false
 order.prop_instances:

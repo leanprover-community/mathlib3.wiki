@@ -2421,7 +2421,7 @@ order.order_iso_nat: Yes mathlib4#1753 2445c98ae4b87eabebdde552593519b9b6dc350c
 order.partial_sups: Yes mathlib4#1757 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 order.partition.equipartition: Yes mathlib4#2058 b363547b3113d350d053abdf2884e9850a56b205
 order.partition.finpartition: Yes mathlib4#1765 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
-order.pfilter: 'No'
+order.pfilter: No mathlib4#2351 740acc0e6f9adf4423f92a485d0456fc271482da
 order.prime_ideal: 'No'
 order.prop_instances: Yes mathlib4#792 6623e6af705e97002a9054c1c05a980180276fc1
 order.rel_classes: Yes mathlib4#560 c4658a649d216f57e99621708b09dcb3dcccbd23
