@@ -1198,7 +1198,7 @@ combinatorics.simple_graph.triangle.basic: 'No'
 combinatorics.young.semistandard_tableau: Yes mathlib4#2067 b363547b3113d350d053abdf2884e9850a56b205
 combinatorics.young.young_diagram: Yes mathlib4#1994 59694bd07f0a39c5beccba34bd9f413a160782bf
 computability.DFA: Yes mathlib4#2317 32253a1a1071173b33dc7d6a218cf722c6feb514
-computability.NFA: No mathlib4#2338 32253a1a1071173b33dc7d6a218cf722c6feb514
+computability.NFA: Yes mathlib4#2338 32253a1a1071173b33dc7d6a218cf722c6feb514
 computability.ackermann: 'No'
 computability.encoding: 'No'
 computability.epsilon_NFA: 'No'
