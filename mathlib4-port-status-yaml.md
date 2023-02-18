@@ -7107,7 +7107,12 @@ deprecated.submonoid:
     commit: 509de852e1de55e1efa8eacfa11df0823f26f226
     repo: leanprover-community/mathlib
 deprecated.subring:
+  mathlib4_file: Mathlib/Deprecated/Subring.lean
+  mathlib4_pr: 2355
   ported: false
+  source:
+    commit: 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
+    repo: leanprover-community/mathlib
 dynamics.circle.rotation_number.translation_number:
   ported: false
 dynamics.ergodic.add_circle:
