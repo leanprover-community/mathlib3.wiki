@@ -61,7 +61,7 @@ algebra.algebra.basic:
   mathlib4_pr: 2244
   ported: false
   source:
-    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    commit: 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
     repo: leanprover-community/mathlib
 algebra.algebra.bilinear:
   ported: false
