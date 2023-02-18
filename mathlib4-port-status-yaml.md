@@ -7326,7 +7326,7 @@ group_theory.commutator:
 group_theory.commuting_probability:
   mathlib4_file: Mathlib/GroupTheory/CommutingProbability.lean
   mathlib4_pr: 2284
-  ported: false
+  ported: true
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
