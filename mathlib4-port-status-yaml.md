@@ -6108,7 +6108,12 @@ data.pfun:
     commit: 207cfac9fcd06138865b5d04f7091e46d9320432
     repo: leanprover-community/mathlib
 data.pfunctor.multivariate.M:
+  mathlib4_file: Mathlib/Data/PFunctor/Multivariate/M.lean
+  mathlib4_pr: 2362
   ported: false
+  source:
+    commit: 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
+    repo: leanprover-community/mathlib
 data.pfunctor.multivariate.W:
   mathlib4_file: Mathlib/Data/PFunctor/Multivariate/W.lean
   mathlib4_pr: 2233
