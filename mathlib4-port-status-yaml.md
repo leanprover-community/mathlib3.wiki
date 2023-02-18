@@ -8382,7 +8382,12 @@ measure_theory.function.ae_eq_of_integral:
 measure_theory.function.ae_measurable_order:
   ported: false
 measure_theory.function.ae_measurable_sequence:
+  mathlib4_file: Mathlib/MeasureTheory/Function/AEMeasurableSequence.lean
+  mathlib4_pr: 2358
   ported: false
+  source:
+    commit: 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
+    repo: leanprover-community/mathlib
 measure_theory.function.conditional_expectation.basic:
   ported: false
 measure_theory.function.conditional_expectation.indicator:
