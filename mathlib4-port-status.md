@@ -2667,7 +2667,7 @@ set_theory.ordinal.cantor_normal_form: 'No'
 set_theory.ordinal.exponential: No mathlib4#2330 32253a1a1071173b33dc7d6a218cf722c6feb514
   Just split `set_theory.ordinal.arithmetic`.
 set_theory.ordinal.fixed_point: 'No'
-set_theory.ordinal.natural_ops: 'No'
+set_theory.ordinal.natural_ops: No mathlib4#2353 740acc0e6f9adf4423f92a485d0456fc271482da
 set_theory.ordinal.notation: 'No'
 set_theory.ordinal.principal: 'No'
 set_theory.ordinal.topology: No mathlib4#2342 740acc0e6f9adf4423f92a485d0456fc271482da
