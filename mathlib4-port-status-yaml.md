@@ -6116,7 +6116,7 @@ data.pfunctor.multivariate.basic:
 data.pfunctor.univariate.M:
   mathlib4_file: Mathlib/Data/PFunctor/Univariate/M.lean
   mathlib4_pr: 1834
-  ported: false
+  ported: true
   source:
     commit: 8631e2d5ea77f6c13054d9151d82b83069680cb1
     repo: leanprover-community/mathlib
