@@ -2903,7 +2903,12 @@ category_theory.conj:
 category_theory.connected_components:
   ported: false
 category_theory.core:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Core.lean
+  mathlib4_pr: 2305
+  ported: true
+  source:
+    commit: 369525b73f229ccd76a6ec0e0e0bf2be57599768
+    repo: leanprover-community/mathlib
 category_theory.differential_object:
   ported: false
 category_theory.discrete_category:
