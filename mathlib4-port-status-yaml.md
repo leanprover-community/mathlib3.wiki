@@ -8079,7 +8079,7 @@ linear_algebra.quadratic_form.real:
 linear_algebra.quotient:
   mathlib4_file: Mathlib/LinearAlgebra/Quotient.lean
   mathlib4_pr: 2286
-  ported: false
+  ported: true
   source:
     commit: 48085f140e684306f9e7da907cd5932056d1aded
     repo: leanprover-community/mathlib
