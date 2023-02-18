@@ -4647,7 +4647,7 @@ data.finset.sups:
     repo: leanprover-community/mathlib
 data.finset.sym:
   mathlib4_file: Mathlib/Data/Finset/Sym.lean
-  mathlib4_pr: 2168
+  mathlib4_pr: 2361
   ported: false
   source:
     commit: 98e83c3d541c77cdb7da20d79611a780ff8e7d90
@@ -5765,7 +5765,12 @@ data.nat.choose.dvd:
 data.nat.choose.factorization:
   ported: false
 data.nat.choose.multinomial:
+  mathlib4_file: Mathlib/Data/Nat/Choose/Multinomial.lean
+  mathlib4_pr: 2361
   ported: false
+  source:
+    commit: 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
+    repo: leanprover-community/mathlib
 data.nat.choose.sum:
   mathlib4_file: Mathlib/Data/Nat/Choose/Sum.lean
   mathlib4_pr: 2121
