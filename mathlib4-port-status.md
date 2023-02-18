@@ -2357,7 +2357,7 @@ order.directed: Yes mathlib4#963 18a5306c091183ac90884daa9373fa3b178e8607
 order.disjoint: Yes mathlib4#773 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 order.disjointed: Yes mathlib4#1920 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 order.extension.linear: Yes mathlib4#1309 9830a300340708eaa85d477c3fb96dd25f9468a5
-order.extension.well: No mathlib4#2333 740acc0e6f9adf4423f92a485d0456fc271482da
+order.extension.well: Yes mathlib4#2333 740acc0e6f9adf4423f92a485d0456fc271482da
 order.filter.archimedean: Yes mathlib4#1818 8631e2d5ea77f6c13054d9151d82b83069680cb1
 order.filter.at_top_bot: Yes mathlib4#1795 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 order.filter.bases: Yes mathlib4#1791 996b0ff959da753a555053a480f36e5f264d4207

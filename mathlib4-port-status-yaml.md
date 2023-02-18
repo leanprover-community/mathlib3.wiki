@@ -9014,7 +9014,7 @@ order.extension.linear:
 order.extension.well:
   mathlib4_file: Mathlib/Order/Extension/Well.lean
   mathlib4_pr: 2333
-  ported: false
+  ported: true
   source:
     commit: 740acc0e6f9adf4423f92a485d0456fc271482da
     repo: leanprover-community/mathlib
