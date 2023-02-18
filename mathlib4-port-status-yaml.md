@@ -3355,7 +3355,7 @@ category_theory.monoidal.braided:
 category_theory.monoidal.category:
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Category.lean
   mathlib4_pr: 2318
-  ported: false
+  ported: true
   source:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
     repo: leanprover-community/mathlib
@@ -6109,7 +6109,7 @@ data.pfunctor.multivariate.W:
 data.pfunctor.multivariate.basic:
   mathlib4_file: Mathlib/Data/PFunctor/Multivariate/Basic.lean
   mathlib4_pr: 1835
-  ported: false
+  ported: true
   source:
     commit: e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
     repo: leanprover-community/mathlib
@@ -10740,7 +10740,7 @@ topology.local_extr:
 topology.local_homeomorph:
   mathlib4_file: Mathlib/Topology/LocalHomeomorph.lean
   mathlib4_pr: 2231
-  ported: false
+  ported: true
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
