@@ -9451,8 +9451,8 @@ order.partition.finpartition:
     repo: leanprover-community/mathlib
 order.pfilter:
   mathlib4_file: Mathlib/Order/PFilter.lean
-  mathlib4_pr: 2352
-  ported: false
+  mathlib4_pr: 2351
+  ported: true
   source:
     commit: 740acc0e6f9adf4423f92a485d0456fc271482da
     repo: leanprover-community/mathlib
