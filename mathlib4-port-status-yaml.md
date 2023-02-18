@@ -2896,7 +2896,7 @@ category_theory.concrete_category.unbundled_hom:
 category_theory.conj:
   mathlib4_file: Mathlib/CategoryTheory/Conj.lean
   mathlib4_pr: 2316
-  ported: false
+  ported: true
   source:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
     repo: leanprover-community/mathlib
@@ -11101,7 +11101,7 @@ topology.uniform_space.complete_separated:
 topology.uniform_space.completion:
   mathlib4_file: Mathlib/Topology/UniformSpace/Completion.lean
   mathlib4_pr: 2269
-  ported: false
+  ported: true
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
