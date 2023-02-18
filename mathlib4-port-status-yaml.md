@@ -7109,7 +7109,7 @@ deprecated.submonoid:
 deprecated.subring:
   mathlib4_file: Mathlib/Deprecated/Subring.lean
   mathlib4_pr: 2355
-  ported: false
+  ported: true
   source:
     commit: 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
     repo: leanprover-community/mathlib
@@ -10185,7 +10185,7 @@ set_theory.ordinal.principal:
 set_theory.ordinal.topology:
   mathlib4_file: Mathlib/SetTheory/Ordinal/Topology.lean
   mathlib4_pr: 2342
-  ported: false
+  ported: true
   source:
     commit: 740acc0e6f9adf4423f92a485d0456fc271482da
     repo: leanprover-community/mathlib

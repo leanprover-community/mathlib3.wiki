@@ -1765,7 +1765,7 @@ deprecated.ring: Yes mathlib4#1368 5a3e819569b0f12cbec59d740a2613018e7b8eec
 deprecated.subfield: 'No'
 deprecated.subgroup: Yes mathlib4#1876 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 deprecated.submonoid: Yes mathlib4#1666 509de852e1de55e1efa8eacfa11df0823f26f226
-deprecated.subring: No mathlib4#2355 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
+deprecated.subring: Yes mathlib4#2355 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 dynamics.circle.rotation_number.translation_number: 'No'
 dynamics.ergodic.add_circle: 'No'
 dynamics.ergodic.conservative: 'No'
@@ -2670,7 +2670,7 @@ set_theory.ordinal.fixed_point: 'No'
 set_theory.ordinal.natural_ops: No mathlib4#2353 740acc0e6f9adf4423f92a485d0456fc271482da
 set_theory.ordinal.notation: 'No'
 set_theory.ordinal.principal: 'No'
-set_theory.ordinal.topology: No mathlib4#2342 740acc0e6f9adf4423f92a485d0456fc271482da
+set_theory.ordinal.topology: Yes mathlib4#2342 740acc0e6f9adf4423f92a485d0456fc271482da
 set_theory.surreal.basic: 'No'
 set_theory.surreal.dyadic: 'No'
 set_theory.zfc.basic: No mathlib4#1215 207cfac9fcd06138865b5d04f7091e46d9320432
