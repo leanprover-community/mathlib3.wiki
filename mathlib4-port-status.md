@@ -866,7 +866,7 @@ category_theory.conj: Yes mathlib4#2316 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.connected_components: 'No'
 category_theory.core: Yes mathlib4#2305 369525b73f229ccd76a6ec0e0e0bf2be57599768
 category_theory.differential_object: 'No'
-category_theory.discrete_category: No mathlib4#2354 369525b73f229ccd76a6ec0e0e0bf2be57599768
+category_theory.discrete_category: No mathlib4#2363 369525b73f229ccd76a6ec0e0e0bf2be57599768
 category_theory.elements: 'No'
 category_theory.elementwise: 'No'
 category_theory.endofunctor.algebra: 'No'
@@ -1061,7 +1061,7 @@ category_theory.noetherian: 'No'
 category_theory.opposites: Yes mathlib4#2195 dde670c9a3f503647fd5bfdf1037bad526d3397a
 category_theory.over: 'No'
 category_theory.path_category: 'No'
-category_theory.pempty: 'No'
+category_theory.pempty: No mathlib4#2363 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 category_theory.pi.basic: Yes mathlib4#2230 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.preadditive.Mat: 'No'
 category_theory.preadditive.additive_functor: 'No'

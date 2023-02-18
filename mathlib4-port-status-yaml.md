@@ -2913,7 +2913,7 @@ category_theory.differential_object:
   ported: false
 category_theory.discrete_category:
   mathlib4_file: Mathlib/CategoryTheory/DiscreteCategory.lean
-  mathlib4_pr: 2354
+  mathlib4_pr: 2363
   ported: false
   source:
     commit: 369525b73f229ccd76a6ec0e0e0bf2be57599768
@@ -3445,7 +3445,12 @@ category_theory.over:
 category_theory.path_category:
   ported: false
 category_theory.pempty:
+  mathlib4_file: Mathlib/CategoryTheory/Pempty.lean
+  mathlib4_pr: 2363
   ported: false
+  source:
+    commit: 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
+    repo: leanprover-community/mathlib
 category_theory.pi.basic:
   mathlib4_file: Mathlib/CategoryTheory/Pi/Basic.lean
   mathlib4_pr: 2230
