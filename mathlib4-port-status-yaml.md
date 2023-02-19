@@ -8684,7 +8684,12 @@ number_theory.bernoulli_polynomials:
 number_theory.bertrand:
   ported: false
 number_theory.class_number.admissible_abs:
+  mathlib4_file: Mathlib/NumberTheory/ClassNumber/AdmissibleAbs.lean
+  mathlib4_pr: 2372
   ported: false
+  source:
+    commit: e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
+    repo: leanprover-community/mathlib
 number_theory.class_number.admissible_absolute_value:
   mathlib4_file: Mathlib/NumberTheory/ClassNumber/AdmissibleAbsoluteValue.lean
   mathlib4_pr: 1941

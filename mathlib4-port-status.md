@@ -2243,7 +2243,7 @@ number_theory.basic: 'No'
 number_theory.bernoulli: 'No'
 number_theory.bernoulli_polynomials: 'No'
 number_theory.bertrand: 'No'
-number_theory.class_number.admissible_abs: 'No'
+number_theory.class_number.admissible_abs: No mathlib4#2372 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
 number_theory.class_number.admissible_absolute_value: Yes mathlib4#1941 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 number_theory.class_number.admissible_card_pow_degree: 'No'
 number_theory.class_number.finite: 'No'
