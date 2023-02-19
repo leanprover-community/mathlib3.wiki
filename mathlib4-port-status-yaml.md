@@ -9159,7 +9159,7 @@ order.filter.extr:
 order.filter.filter_product:
   mathlib4_file: Mathlib/Order/Filter/FilterProduct.lean
   mathlib4_pr: 2366
-  ported: false
+  ported: true
   source:
     commit: 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
     repo: leanprover-community/mathlib
