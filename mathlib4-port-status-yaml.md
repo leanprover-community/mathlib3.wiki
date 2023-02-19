@@ -2717,7 +2717,7 @@ category_theory.adjunction.adjoint_functor_theorems:
   ported: false
 category_theory.adjunction.basic:
   mathlib4_file: Mathlib/CategoryTheory/Adjunction/Basic.lean
-  mathlib4_pr: 2354
+  mathlib4_pr: 2368
   ported: false
   source:
     commit: d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
@@ -2843,7 +2843,7 @@ category_theory.category.preorder:
     repo: leanprover-community/mathlib
 category_theory.category.ulift:
   mathlib4_file: Mathlib/CategoryTheory/Category/ULift.lean
-  mathlib4_pr: 2312
+  mathlib4_pr: 2368
   ported: false
   source:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
@@ -2864,7 +2864,7 @@ category_theory.closed.zero:
   ported: false
 category_theory.comm_sq:
   mathlib4_file: Mathlib/CategoryTheory/CommSq.lean
-  mathlib4_pr: 2354
+  mathlib4_pr: 2368
   ported: false
   source:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
@@ -2913,7 +2913,7 @@ category_theory.differential_object:
   ported: false
 category_theory.discrete_category:
   mathlib4_file: Mathlib/CategoryTheory/DiscreteCategory.lean
-  mathlib4_pr: 2367
+  mathlib4_pr: 2368
   ported: false
   source:
     commit: 369525b73f229ccd76a6ec0e0e0bf2be57599768
@@ -3006,7 +3006,7 @@ category_theory.functor.currying:
     repo: leanprover-community/mathlib
 category_theory.functor.epi_mono:
   mathlib4_file: Mathlib/CategoryTheory/Functor/EpiMono.lean
-  mathlib4_pr: 2354
+  mathlib4_pr: 2368
   ported: false
   source:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
@@ -3102,14 +3102,14 @@ category_theory.isomorphism_classes:
   ported: false
 category_theory.lifting_properties.adjunction:
   mathlib4_file: Mathlib/CategoryTheory/LiftingProperties/Adjunction.lean
-  mathlib4_pr: 2354
+  mathlib4_pr: 2368
   ported: false
   source:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
     repo: leanprover-community/mathlib
 category_theory.lifting_properties.basic:
   mathlib4_file: Mathlib/CategoryTheory/LiftingProperties/Basic.lean
-  mathlib4_pr: 2354
+  mathlib4_pr: 2368
   ported: false
   source:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
@@ -3126,7 +3126,7 @@ category_theory.limits.cone_category:
   ported: false
 category_theory.limits.cones:
   mathlib4_file: Mathlib/CategoryTheory/Limits/Cones.lean
-  mathlib4_pr: 2354
+  mathlib4_pr: 2368
   ported: false
   source:
     commit: 740acc0e6f9adf4423f92a485d0456fc271482da
@@ -3179,10 +3179,15 @@ category_theory.limits.full_subcategory:
 category_theory.limits.functor_category:
   ported: false
 category_theory.limits.has_limits:
+  mathlib4_file: Mathlib/CategoryTheory/Limits/HasLimits.lean
+  mathlib4_pr: 2368
   ported: false
+  source:
+    commit: 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
+    repo: leanprover-community/mathlib
 category_theory.limits.is_limit:
   mathlib4_file: Mathlib/CategoryTheory/Limits/IsLimit.lean
-  mathlib4_pr: 2354
+  mathlib4_pr: 2368
   ported: false
   source:
     commit: 740acc0e6f9adf4423f92a485d0456fc271482da
@@ -3279,7 +3284,7 @@ category_theory.limits.shapes.strict_initial:
   ported: false
 category_theory.limits.shapes.strong_epi:
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/StrongEpi.lean
-  mathlib4_pr: 2354
+  mathlib4_pr: 2368
   ported: false
   source:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
@@ -3654,7 +3659,7 @@ category_theory.with_terminal:
   ported: false
 category_theory.yoneda:
   mathlib4_file: Mathlib/CategoryTheory/Yoneda.lean
-  mathlib4_pr: 2354
+  mathlib4_pr: 2368
   ported: false
   source:
     commit: 369525b73f229ccd76a6ec0e0e0bf2be57599768
