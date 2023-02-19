@@ -2806,7 +2806,12 @@ category_theory.bicategory.strict:
 category_theory.category.Bipointed:
   ported: false
 category_theory.category.Cat:
+  mathlib4_file: Mathlib/CategoryTheory/Category/Cat.lean
+  mathlib4_pr: 2375
   ported: false
+  source:
+    commit: e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
+    repo: leanprover-community/mathlib
 category_theory.category.Cat.limit:
   ported: false
 category_theory.category.Groupoid:
@@ -2923,7 +2928,7 @@ category_theory.differential_object:
   ported: false
 category_theory.discrete_category:
   mathlib4_file: Mathlib/CategoryTheory/DiscreteCategory.lean
-  mathlib4_pr: 2368
+  mathlib4_pr: 2375
   ported: false
   source:
     commit: 369525b73f229ccd76a6ec0e0e0bf2be57599768
