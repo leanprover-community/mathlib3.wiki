@@ -5596,7 +5596,12 @@ data.multiset.functor:
     commit: 1f0096e6caa61e9c849ec2adbd227e960e9dff58
     repo: leanprover-community/mathlib
 data.multiset.interval:
+  mathlib4_file: Mathlib/Data/Multiset/Interval.lean
+  mathlib4_pr: 2373
   ported: false
+  source:
+    commit: e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
+    repo: leanprover-community/mathlib
 data.multiset.lattice:
   mathlib4_file: Mathlib/Data/Multiset/Lattice.lean
   mathlib4_pr: 1556
