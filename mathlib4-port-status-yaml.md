@@ -4275,7 +4275,7 @@ data.dfinsupp.lex:
 data.dfinsupp.multiset:
   mathlib4_file: Mathlib/Data/Dfinsupp/Multiset.lean
   mathlib4_pr: 2345
-  ported: false
+  ported: true
   source:
     commit: 740acc0e6f9adf4423f92a485d0456fc271482da
     repo: leanprover-community/mathlib
