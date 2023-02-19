@@ -9122,7 +9122,12 @@ order.filter.extr:
     commit: 1f0096e6caa61e9c849ec2adbd227e960e9dff58
     repo: leanprover-community/mathlib
 order.filter.filter_product:
+  mathlib4_file: Mathlib/Order/Filter/FilterProduct.lean
+  mathlib4_pr: 2366
   ported: false
+  source:
+    commit: 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
+    repo: leanprover-community/mathlib
 order.filter.germ:
   mathlib4_file: Mathlib/Order/Filter/Germ.lean
   mathlib4_pr: 1799

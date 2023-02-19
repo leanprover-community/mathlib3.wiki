@@ -2367,7 +2367,7 @@ order.filter.countable_Inter: Yes mathlib4#1803 8631e2d5ea77f6c13054d9151d82b830
 order.filter.curry: Yes mathlib4#1773 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 order.filter.ennreal: 'No'
 order.filter.extr: Yes mathlib4#1785 1f0096e6caa61e9c849ec2adbd227e960e9dff58
-order.filter.filter_product: 'No'
+order.filter.filter_product: No mathlib4#2366 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 order.filter.germ: Yes mathlib4#1799 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 order.filter.indicator_function: Yes mathlib4#1821 8631e2d5ea77f6c13054d9151d82b83069680cb1
 order.filter.interval: Yes mathlib4#1820 8631e2d5ea77f6c13054d9151d82b83069680cb1
