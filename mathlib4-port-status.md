@@ -43,7 +43,7 @@
 algebra.abs: Yes mathlib4#477 c4658a649d216f57e99621708b09dcb3dcccbd23
 algebra.add_torsor: Yes mathlib4#1542 9003f28797c0664a49e4179487267c494477d853 blocked
   by dangerous instances
-algebra.algebra.basic: No mathlib4#2244 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
+algebra.algebra.basic: Yes mathlib4#2244 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 algebra.algebra.bilinear: 'No'
 algebra.algebra.equiv: 'No'
 algebra.algebra.hom: 'No'
