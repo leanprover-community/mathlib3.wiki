@@ -1695,7 +1695,7 @@ data.set.functor: Yes mathlib4#1178 207cfac9fcd06138865b5d04f7091e46d9320432
 data.set.image: Yes mathlib4#949 3d95492390dc90e34184b13e865f50bc67f30fbb
 data.set.intervals.basic: Yes mathlib4#1033 198161d833f2c01498c39c266b0b3dbe2c7a8c07
 data.set.intervals.disjoint: Yes mathlib4#1198 207cfac9fcd06138865b5d04f7091e46d9320432
-data.set.intervals.group: Yes mathlib4#1038 18a5306c091183ac90884daa9373fa3b178e8607
+data.set.intervals.group: Yes mathlib4#1038 740acc0e6f9adf4423f92a485d0456fc271482da
 data.set.intervals.infinite: Yes mathlib4#1792 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 data.set.intervals.instances: Yes mathlib4#1068 d012cd09a9b256d870751284dd6a29882b0be105
 data.set.intervals.iso_Ioo: Yes mathlib4#1321 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff

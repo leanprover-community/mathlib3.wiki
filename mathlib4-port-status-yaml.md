@@ -6724,7 +6724,7 @@ data.set.intervals.group:
   mathlib4_pr: 1038
   ported: true
   source:
-    commit: 18a5306c091183ac90884daa9373fa3b178e8607
+    commit: 740acc0e6f9adf4423f92a485d0456fc271482da
     repo: leanprover-community/mathlib
 data.set.intervals.infinite:
   mathlib4_file: Mathlib/Data/Set/Intervals/Infinite.lean
