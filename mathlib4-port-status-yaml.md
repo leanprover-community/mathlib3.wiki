@@ -5608,7 +5608,7 @@ data.multiset.functor:
 data.multiset.interval:
   mathlib4_file: Mathlib/Data/Multiset/Interval.lean
   mathlib4_pr: 2373
-  ported: false
+  ported: true
   source:
     commit: e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
     repo: leanprover-community/mathlib
