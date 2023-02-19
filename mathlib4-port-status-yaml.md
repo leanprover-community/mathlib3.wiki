@@ -7974,7 +7974,12 @@ linear_algebra.general_linear_group:
 linear_algebra.invariant_basis_number:
   ported: false
 linear_algebra.isomorphisms:
+  mathlib4_file: Mathlib/LinearAlgebra/Isomorphisms.lean
+  mathlib4_pr: 2364
   ported: false
+  source:
+    commit: 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
+    repo: leanprover-community/mathlib
 linear_algebra.lagrange:
   ported: false
 linear_algebra.linear_independent:
