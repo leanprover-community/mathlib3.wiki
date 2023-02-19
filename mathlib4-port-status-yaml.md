@@ -8149,7 +8149,12 @@ linear_algebra.quotient:
     commit: 48085f140e684306f9e7da907cd5932056d1aded
     repo: leanprover-community/mathlib
 linear_algebra.quotient_pi:
+  mathlib4_file: Mathlib/LinearAlgebra/QuotientPi.lean
+  mathlib4_pr: 2378
   ported: false
+  source:
+    commit: e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
+    repo: leanprover-community/mathlib
 linear_algebra.ray:
   ported: false
 linear_algebra.sesquilinear_form:
