@@ -68,7 +68,12 @@ algebra.algebra.bilinear:
 algebra.algebra.equiv:
   ported: false
 algebra.algebra.hom:
+  mathlib4_file: Mathlib/Algebra/Algebra/Hom.lean
+  mathlib4_pr: 2371
   ported: false
+  source:
+    commit: e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
+    repo: leanprover-community/mathlib
 algebra.algebra.operations:
   ported: false
 algebra.algebra.pi:
@@ -1042,7 +1047,12 @@ algebra.lie.weights:
 algebra.linear_recurrence:
   ported: false
 algebra.module.algebra:
+  mathlib4_file: Mathlib/Algebra/Module/Algebra.lean
+  mathlib4_pr: 2370
   ported: false
+  source:
+    commit: e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
+    repo: leanprover-community/mathlib
 algebra.module.basic:
   mathlib4_file: Mathlib/Algebra/Module/Basic.lean
   mathlib4_pr: 1169
