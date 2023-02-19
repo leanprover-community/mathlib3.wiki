@@ -1049,7 +1049,7 @@ algebra.linear_recurrence:
 algebra.module.algebra:
   mathlib4_file: Mathlib/Algebra/Module/Algebra.lean
   mathlib4_pr: 2370
-  ported: false
+  ported: true
   source:
     commit: e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
     repo: leanprover-community/mathlib

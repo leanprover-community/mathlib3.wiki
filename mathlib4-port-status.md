@@ -288,7 +288,7 @@ algebra.lie.tensor_product: 'No'
 algebra.lie.universal_enveloping: 'No'
 algebra.lie.weights: 'No'
 algebra.linear_recurrence: 'No'
-algebra.module.algebra: No mathlib4#2370 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
+algebra.module.algebra: Yes mathlib4#2370 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
 algebra.module.basic: Yes mathlib4#1169 966e0cf0685c9cedf8a3283ac69eef4d5f2eaca2
 algebra.module.big_operators: Yes mathlib4#1665 509de852e1de55e1efa8eacfa11df0823f26f226
 algebra.module.bimodule: 'No'
