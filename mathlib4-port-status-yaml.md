@@ -7280,7 +7280,12 @@ geometry.manifold.algebra.structures:
 geometry.manifold.bump_function:
   ported: false
 geometry.manifold.charted_space:
+  mathlib4_file: Mathlib/Geometry/Manifold/ChartedSpace.lean
+  mathlib4_pr: 2365
   ported: false
+  source:
+    commit: 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
+    repo: leanprover-community/mathlib
 geometry.manifold.complex:
   ported: false
 geometry.manifold.conformal_groupoid:
