@@ -6579,7 +6579,12 @@ data.real.conjugate_exponents:
 data.real.enat_ennreal:
   ported: false
 data.real.ennreal:
+  mathlib4_file: Mathlib/Data/Real/ENNReal.lean
+  mathlib4_pr: 2388
   ported: false
+  source:
+    commit: 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
+    repo: leanprover-community/mathlib
 data.real.ereal:
   ported: false
 data.real.golden_ratio:
@@ -6590,7 +6595,7 @@ data.real.irrational:
   ported: false
 data.real.nnreal:
   mathlib4_file: Mathlib/Data/Real/NNReal.lean
-  mathlib4_pr: 2234
+  mathlib4_pr: 2388
   ported: false
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988

@@ -1662,12 +1662,12 @@ data.real.cau_seq: Yes mathlib4#1124 9116dd6709f303dcf781632e15fdef382b0fc579
 data.real.cau_seq_completion: Yes mathlib4#1440 40acfb6aa7516ffe6f91136691df012a64683390
 data.real.conjugate_exponents: 'No'
 data.real.enat_ennreal: 'No'
-data.real.ennreal: 'No'
+data.real.ennreal: No mathlib4#2388 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 data.real.ereal: 'No'
 data.real.golden_ratio: 'No'
 data.real.hyperreal: 'No'
 data.real.irrational: 'No'
-data.real.nnreal: No mathlib4#2234 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+data.real.nnreal: No mathlib4#2388 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 data.real.pi.bounds: 'No'
 data.real.pi.leibniz: 'No'
 data.real.pi.wallis: 'No'
