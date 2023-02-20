@@ -1572,7 +1572,7 @@ data.part: Yes mathlib4#1007 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 data.pequiv: Yes mathlib4#1008 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 data.pfun: Yes mathlib4#1179 207cfac9fcd06138865b5d04f7091e46d9320432
 data.pfunctor.multivariate.M: Yes mathlib4#2362 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
-data.pfunctor.multivariate.W: No mathlib4#2233 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+data.pfunctor.multivariate.W: Yes mathlib4#2233 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 data.pfunctor.multivariate.basic: Yes mathlib4#1835 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
 data.pfunctor.univariate.M: Yes mathlib4#1834 8631e2d5ea77f6c13054d9151d82b83069680cb1
 data.pfunctor.univariate.basic: Yes mathlib4#1823 8631e2d5ea77f6c13054d9151d82b83069680cb1
