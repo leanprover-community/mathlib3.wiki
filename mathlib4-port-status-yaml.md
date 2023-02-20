@@ -2483,7 +2483,12 @@ analysis.normed.group.pointwise:
 analysis.normed.group.quotient:
   ported: false
 analysis.normed.group.seminorm:
+  mathlib4_file: Mathlib/Analysis/Normed/Group/Seminorm.lean
+  mathlib4_pr: 2400
   ported: false
+  source:
+    commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
+    repo: leanprover-community/mathlib
 analysis.normed.order.basic:
   ported: false
 analysis.normed.order.lattice:
