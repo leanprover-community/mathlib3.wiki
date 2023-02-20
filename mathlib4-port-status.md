@@ -1571,7 +1571,7 @@ data.ordmap.ordset: 'No'
 data.part: Yes mathlib4#1007 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 data.pequiv: Yes mathlib4#1008 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 data.pfun: Yes mathlib4#1179 207cfac9fcd06138865b5d04f7091e46d9320432
-data.pfunctor.multivariate.M: No mathlib4#2362 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
+data.pfunctor.multivariate.M: Yes mathlib4#2362 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 data.pfunctor.multivariate.W: No mathlib4#2233 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 data.pfunctor.multivariate.basic: Yes mathlib4#1835 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
 data.pfunctor.univariate.M: Yes mathlib4#1834 8631e2d5ea77f6c13054d9151d82b83069680cb1
@@ -2661,10 +2661,10 @@ set_theory.game.pgame: No mathlib4#1512 7c523cb78f4153682c2929e3006c863bfef463d0
 set_theory.game.short: 'No'
 set_theory.game.state: 'No'
 set_theory.lists: Yes mathlib4#1575 9003f28797c0664a49e4179487267c494477d853
-set_theory.ordinal.arithmetic: Yes mathlib4#2271 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+set_theory.ordinal.arithmetic: Yes mathlib4#2271 f1e061e3caef3022f0daa99d670ecf2c30e0b5c6
 set_theory.ordinal.basic: Yes mathlib4#2217 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 set_theory.ordinal.cantor_normal_form: 'No'
-set_theory.ordinal.exponential: No mathlib4#2330 32253a1a1071173b33dc7d6a218cf722c6feb514
+set_theory.ordinal.exponential: Yes mathlib4#2330 32253a1a1071173b33dc7d6a218cf722c6feb514
   Just split `set_theory.ordinal.arithmetic`.
 set_theory.ordinal.fixed_point: 'No'
 set_theory.ordinal.natural_ops: Yes mathlib4#2353 740acc0e6f9adf4423f92a485d0456fc271482da

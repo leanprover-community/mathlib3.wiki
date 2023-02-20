@@ -6175,7 +6175,7 @@ data.pfun:
 data.pfunctor.multivariate.M:
   mathlib4_file: Mathlib/Data/PFunctor/Multivariate/M.lean
   mathlib4_pr: 2362
-  ported: false
+  ported: true
   source:
     commit: 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
     repo: leanprover-community/mathlib
@@ -10261,7 +10261,7 @@ set_theory.ordinal.arithmetic:
   mathlib4_pr: 2271
   ported: true
   source:
-    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    commit: f1e061e3caef3022f0daa99d670ecf2c30e0b5c6
     repo: leanprover-community/mathlib
 set_theory.ordinal.basic:
   mathlib4_file: Mathlib/SetTheory/Ordinal/Basic.lean
@@ -10277,7 +10277,7 @@ set_theory.ordinal.exponential:
     message: Just split `set_theory.ordinal.arithmetic`.
   mathlib4_file: Mathlib/SetTheory/Ordinal/Exponential.lean
   mathlib4_pr: 2330
-  ported: false
+  ported: true
   source:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
     repo: leanprover-community/mathlib
