@@ -8706,7 +8706,7 @@ number_theory.bertrand:
 number_theory.class_number.admissible_abs:
   mathlib4_file: Mathlib/NumberTheory/ClassNumber/AdmissibleAbs.lean
   mathlib4_pr: 2372
-  ported: false
+  ported: true
   source:
     commit: e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
     repo: leanprover-community/mathlib
