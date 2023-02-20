@@ -1662,7 +1662,7 @@ data.real.cau_seq: Yes mathlib4#1124 9116dd6709f303dcf781632e15fdef382b0fc579
 data.real.cau_seq_completion: Yes mathlib4#1440 40acfb6aa7516ffe6f91136691df012a64683390
 data.real.conjugate_exponents: 'No'
 data.real.enat_ennreal: 'No'
-data.real.ennreal: No mathlib4#2388 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
+data.real.ennreal: No mathlib4#2407 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 data.real.ereal: 'No'
 data.real.golden_ratio: 'No'
 data.real.hyperreal: 'No'
@@ -2839,7 +2839,7 @@ topology.metric_space.closeds: 'No'
 topology.metric_space.completion: 'No'
 topology.metric_space.contracting: 'No'
 topology.metric_space.emetric_paracompact: 'No'
-topology.metric_space.emetric_space: 'No'
+topology.metric_space.emetric_space: No mathlib4#2407 28aa996fc6fb4317f0083c4e6daf79878d81be33
 topology.metric_space.equicontinuity: 'No'
 topology.metric_space.gluing: 'No'
 topology.metric_space.gromov_hausdorff: 'No'

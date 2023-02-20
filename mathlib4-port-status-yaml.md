@@ -6600,7 +6600,7 @@ data.real.enat_ennreal:
   ported: false
 data.real.ennreal:
   mathlib4_file: Mathlib/Data/Real/ENNReal.lean
-  mathlib4_pr: 2388
+  mathlib4_pr: 2407
   ported: false
   source:
     commit: 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
@@ -10923,7 +10923,12 @@ topology.metric_space.contracting:
 topology.metric_space.emetric_paracompact:
   ported: false
 topology.metric_space.emetric_space:
+  mathlib4_file: Mathlib/Topology/MetricSpace/EmetricSpace.lean
+  mathlib4_pr: 2407
   ported: false
+  source:
+    commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
+    repo: leanprover-community/mathlib
 topology.metric_space.equicontinuity:
   ported: false
 topology.metric_space.gluing:
