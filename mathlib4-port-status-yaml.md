@@ -7039,7 +7039,12 @@ data.stream.init:
     commit: 207cfac9fcd06138865b5d04f7091e46d9320432
     repo: leanprover-community/mathlib
 data.string.basic:
+  mathlib4_file: Mathlib/Data/String/Basic.lean
+  mathlib4_pr: 2387
   ported: false
+  source:
+    commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
+    repo: leanprover-community/mathlib
 data.string.defs:
   comment:
     message: ad hoc port exists
