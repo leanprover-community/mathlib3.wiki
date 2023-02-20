@@ -3997,7 +3997,12 @@ computability.ackermann:
 computability.encoding:
   ported: false
 computability.epsilon_NFA:
+  mathlib4_file: Mathlib/Computability/EpsilonNFA.lean
+  mathlib4_pr: 2386
   ported: false
+  source:
+    commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
+    repo: leanprover-community/mathlib
 computability.halting:
   ported: false
 computability.language:

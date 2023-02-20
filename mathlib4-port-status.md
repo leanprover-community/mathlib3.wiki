@@ -1201,7 +1201,7 @@ computability.DFA: Yes mathlib4#2317 32253a1a1071173b33dc7d6a218cf722c6feb514
 computability.NFA: Yes mathlib4#2338 32253a1a1071173b33dc7d6a218cf722c6feb514
 computability.ackermann: 'No'
 computability.encoding: 'No'
-computability.epsilon_NFA: 'No'
+computability.epsilon_NFA: No mathlib4#2386 28aa996fc6fb4317f0083c4e6daf79878d81be33
 computability.halting: 'No'
 computability.language: Yes mathlib4#1453 a239cd3e7ac2c7cde36c913808f9d40c411344f6
 computability.partrec: 'No'
