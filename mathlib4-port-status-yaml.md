@@ -3699,8 +3699,8 @@ category_theory.with_terminal:
   ported: false
 category_theory.yoneda:
   mathlib4_file: Mathlib/CategoryTheory/Yoneda.lean
-  mathlib4_pr: 2381
-  ported: false
+  mathlib4_pr: 2299
+  ported: true
   source:
     commit: 369525b73f229ccd76a6ec0e0e0bf2be57599768
     repo: leanprover-community/mathlib
