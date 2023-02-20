@@ -6499,7 +6499,12 @@ data.rat.lemmas:
 data.rat.meta_defs:
   ported: false
 data.rat.nnrat:
+  mathlib4_file: Mathlib/Data/Rat/NNRat.lean
+  mathlib4_pr: 2392
   ported: false
+  source:
+    commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
+    repo: leanprover-community/mathlib
 data.rat.order:
   mathlib4_file: Mathlib/Data/Rat/Order.lean
   mathlib4_pr: 733
