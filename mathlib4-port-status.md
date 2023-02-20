@@ -1624,7 +1624,7 @@ data.prod.lex: Yes mathlib4#783 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 data.prod.pprod: Yes mathlib4#496 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.prod.tprod: Yes mathlib4#1464 7b78d1776212a91ecc94cf601f83bdcc46b04213
 data.psigma.order: Yes mathlib4#815 62a5626868683c104774de8d85b9855234ac807c
-data.qpf.multivariate.basic: No mathlib4#2223 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+data.qpf.multivariate.basic: Yes mathlib4#2223 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 data.qpf.multivariate.constructions.cofix: 'No'
 data.qpf.multivariate.constructions.comp: No mathlib4#2228 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 data.qpf.multivariate.constructions.const: No mathlib4#2224 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
