@@ -1962,7 +1962,7 @@ linear_algebra.bilinear_form: 'No'
 linear_algebra.bilinear_map: 'No'
 linear_algebra.charpoly.basic: 'No'
 linear_algebra.charpoly.to_matrix: 'No'
-linear_algebra.clifford_algebra.basic: No mathlib4#2356 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
+linear_algebra.clifford_algebra.basic: 'No'
 linear_algebra.clifford_algebra.conjugation: 'No'
 linear_algebra.clifford_algebra.contraction: 'No'
 linear_algebra.clifford_algebra.equivs: 'No'
