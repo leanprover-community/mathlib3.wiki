@@ -833,7 +833,7 @@ category_theory.bicategory.natural_transformation: 'No'
 category_theory.bicategory.single_obj: 'No'
 category_theory.bicategory.strict: Yes mathlib4#2218 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.category.Bipointed: 'No'
-category_theory.category.Cat: No mathlib4#2375 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
+category_theory.category.Cat: No mathlib4#2394 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
 category_theory.category.Cat.limit: 'No'
 category_theory.category.Groupoid: 'No'
 category_theory.category.Kleisli: Yes mathlib4#843 70d50ecfd4900dd6d328da39ab7ebd516abe4025
@@ -866,7 +866,7 @@ category_theory.conj: Yes mathlib4#2316 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.connected_components: 'No'
 category_theory.core: Yes mathlib4#2305 369525b73f229ccd76a6ec0e0e0bf2be57599768
 category_theory.differential_object: 'No'
-category_theory.discrete_category: No mathlib4#2381 369525b73f229ccd76a6ec0e0e0bf2be57599768
+category_theory.discrete_category: No mathlib4#2394 369525b73f229ccd76a6ec0e0e0bf2be57599768
 category_theory.elements: 'No'
 category_theory.elementwise: 'No'
 category_theory.endofunctor.algebra: 'No'
@@ -912,7 +912,7 @@ category_theory.idempotents.karoubi_karoubi: 'No'
 category_theory.idempotents.simplicial_object: 'No'
 category_theory.is_connected: 'No'
 category_theory.isomorphism: Yes mathlib4#749 8350c34a64b9bc3fc64335df8006bffcadc7baa6
-category_theory.isomorphism_classes: 'No'
+category_theory.isomorphism_classes: No mathlib4#2394 28aa996fc6fb4317f0083c4e6daf79878d81be33
 category_theory.lifting_properties.adjunction: No mathlib4#2381 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.lifting_properties.basic: No mathlib4#2381 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.limits.bicones: 'No'

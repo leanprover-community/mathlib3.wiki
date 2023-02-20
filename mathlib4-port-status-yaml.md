@@ -2812,7 +2812,7 @@ category_theory.category.Bipointed:
   ported: false
 category_theory.category.Cat:
   mathlib4_file: Mathlib/CategoryTheory/Category/Cat.lean
-  mathlib4_pr: 2375
+  mathlib4_pr: 2394
   ported: false
   source:
     commit: e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
@@ -2933,7 +2933,7 @@ category_theory.differential_object:
   ported: false
 category_theory.discrete_category:
   mathlib4_file: Mathlib/CategoryTheory/DiscreteCategory.lean
-  mathlib4_pr: 2381
+  mathlib4_pr: 2394
   ported: false
   source:
     commit: 369525b73f229ccd76a6ec0e0e0bf2be57599768
@@ -3119,7 +3119,12 @@ category_theory.isomorphism:
     commit: 8350c34a64b9bc3fc64335df8006bffcadc7baa6
     repo: leanprover-community/mathlib
 category_theory.isomorphism_classes:
+  mathlib4_file: Mathlib/CategoryTheory/IsomorphismClasses.lean
+  mathlib4_pr: 2394
   ported: false
+  source:
+    commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
+    repo: leanprover-community/mathlib
 category_theory.lifting_properties.adjunction:
   mathlib4_file: Mathlib/CategoryTheory/LiftingProperties/Adjunction.lean
   mathlib4_pr: 2381
