@@ -7311,7 +7311,12 @@ field_theory.separable_degree:
 field_theory.splitting_field:
   ported: false
 field_theory.subfield:
+  mathlib4_file: Mathlib/FieldTheory/Subfield.lean
+  mathlib4_pr: 2395
   ported: false
+  source:
+    commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
+    repo: leanprover-community/mathlib
 field_theory.tower:
   ported: false
 geometry.euclidean.angle.oriented.affine:
