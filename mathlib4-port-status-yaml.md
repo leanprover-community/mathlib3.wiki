@@ -6595,8 +6595,8 @@ data.real.irrational:
   ported: false
 data.real.nnreal:
   mathlib4_file: Mathlib/Data/Real/NNReal.lean
-  mathlib4_pr: 2388
-  ported: false
+  mathlib4_pr: 2234
+  ported: true
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
@@ -7045,7 +7045,7 @@ data.stream.init:
     repo: leanprover-community/mathlib
 data.string.basic:
   comment:
-    message: see
+    message: 'see #1054'
   ported: false
 data.string.defs:
   comment:

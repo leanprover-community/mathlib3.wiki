@@ -1667,7 +1667,7 @@ data.real.ereal: 'No'
 data.real.golden_ratio: 'No'
 data.real.hyperreal: 'No'
 data.real.irrational: 'No'
-data.real.nnreal: No mathlib4#2388 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+data.real.nnreal: Yes mathlib4#2234 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 data.real.pi.bounds: 'No'
 data.real.pi.leibniz: 'No'
 data.real.pi.wallis: 'No'
@@ -1737,7 +1737,7 @@ data.sigma.order: Yes mathlib4#887 1fc36cc9c8264e6e81253f88be7fb2cb6c92d76a
 data.sign: Yes mathlib4#1744 2445c98ae4b87eabebdde552593519b9b6dc350c
 data.stream.defs: Yes mathlib4#665 39af7d3bf61a98e928812dbc3e16f4ea8b795ca3
 data.stream.init: Yes mathlib4#849 207cfac9fcd06138865b5d04f7091e46d9320432
-data.string.basic: No see
+data.string.basic: 'No see #1054'
 data.string.defs: No ad hoc port exists
 data.subtype: Yes mathlib4#29 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.sum.basic: Yes mathlib4#497 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
