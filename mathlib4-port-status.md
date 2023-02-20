@@ -2821,7 +2821,7 @@ topology.instances.real: 'No'
 topology.instances.real_vector_space: 'No'
 topology.instances.sign: Yes mathlib4#2100 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.instances.triv_sq_zero_ext: 'No'
-topology.is_locally_homeomorph: 'No'
+topology.is_locally_homeomorph: Yes mathlib4#2382 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
 topology.list: Yes mathlib4#2287 48085f140e684306f9e7da907cd5932056d1aded
 topology.local_at_target: No mathlib4#2205 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.local_extr: Yes mathlib4#1909 bcfa726826abd57587355b4b5b7e78ad6527b7e4
