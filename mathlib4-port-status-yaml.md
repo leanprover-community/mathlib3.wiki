@@ -7050,7 +7050,7 @@ data.stream.init:
     repo: leanprover-community/mathlib
 data.string.basic:
   comment:
-    message: 'see #1054'
+    message: see mathlib4#1054
   ported: false
 data.string.defs:
   comment:
