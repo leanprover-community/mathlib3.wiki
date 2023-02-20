@@ -69,7 +69,7 @@ algebra.algebra.equiv:
   ported: false
 algebra.algebra.hom:
   mathlib4_file: Mathlib/Algebra/Algebra/Hom.lean
-  mathlib4_pr: 2371
+  mathlib4_pr: 2383
   ported: false
   source:
     commit: e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
@@ -79,7 +79,12 @@ algebra.algebra.operations:
 algebra.algebra.pi:
   ported: false
 algebra.algebra.prod:
+  mathlib4_file: Mathlib/Algebra/Algebra/Prod.lean
+  mathlib4_pr: 2383
   ported: false
+  source:
+    commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
+    repo: leanprover-community/mathlib
 algebra.algebra.restrict_scalars:
   ported: false
 algebra.algebra.spectrum:

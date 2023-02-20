@@ -46,10 +46,10 @@ algebra.add_torsor: Yes mathlib4#1542 9003f28797c0664a49e4179487267c494477d853 b
 algebra.algebra.basic: Yes mathlib4#2244 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 algebra.algebra.bilinear: 'No'
 algebra.algebra.equiv: 'No'
-algebra.algebra.hom: No mathlib4#2371 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
+algebra.algebra.hom: No mathlib4#2383 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
 algebra.algebra.operations: 'No'
 algebra.algebra.pi: 'No'
-algebra.algebra.prod: 'No'
+algebra.algebra.prod: No mathlib4#2383 28aa996fc6fb4317f0083c4e6daf79878d81be33
 algebra.algebra.restrict_scalars: 'No'
 algebra.algebra.spectrum: 'No'
 algebra.algebra.subalgebra.basic: 'No'
