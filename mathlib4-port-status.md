@@ -2691,7 +2691,7 @@ topology.algebra.equicontinuity: 'No'
 topology.algebra.field: 'No'
 topology.algebra.filter_basis: 'No'
 topology.algebra.group.basic: Yes mathlib4#2267 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
-topology.algebra.group.compact: 'No'
+topology.algebra.group.compact: No mathlib4#2420 f2ce6086713c78a7f880485f7917ea547a215982
 topology.algebra.group_completion: 'No'
 topology.algebra.group_with_zero: Yes mathlib4#2288 48085f140e684306f9e7da907cd5932056d1aded
 topology.algebra.infinite_sum.basic: 'No'

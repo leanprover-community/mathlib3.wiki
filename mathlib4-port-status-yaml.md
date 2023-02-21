@@ -10442,7 +10442,12 @@ topology.algebra.group.basic:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
 topology.algebra.group.compact:
+  mathlib4_file: Mathlib/Topology/Algebra/Group/Compact.lean
+  mathlib4_pr: 2420
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.algebra.group_completion:
   ported: false
 topology.algebra.group_with_zero:
