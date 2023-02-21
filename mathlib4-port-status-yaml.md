@@ -8204,7 +8204,12 @@ linear_algebra.pi:
 linear_algebra.pi_tensor_product:
   ported: false
 linear_algebra.prod:
+  mathlib4_file: Mathlib/LinearAlgebra/Prod.lean
+  mathlib4_pr: 2415
   ported: false
+  source:
+    commit: bd9851ca476957ea4549eb19b40e7b5ade9428cc
+    repo: leanprover-community/mathlib
 linear_algebra.projection:
   ported: false
 linear_algebra.projective_space.basic:
