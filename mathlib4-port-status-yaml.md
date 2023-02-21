@@ -3593,7 +3593,7 @@ category_theory.products.bifunctor:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
 category_theory.punit:
-  mathlib4_file: Mathlib/CategoryTheory/Punit.lean
+  mathlib4_file: Mathlib/CategoryTheory/PUnit.lean
   mathlib4_pr: 2367
   ported: false
   source:
