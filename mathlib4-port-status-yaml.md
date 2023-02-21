@@ -3593,12 +3593,7 @@ category_theory.products.bifunctor:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
 category_theory.punit:
-  mathlib4_file: Mathlib/CategoryTheory/PUnit.lean
-  mathlib4_pr: 2367
   ported: false
-  source:
-    commit: 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
-    repo: leanprover-community/mathlib
 category_theory.quotient:
   mathlib4_file: Mathlib/CategoryTheory/Quotient.lean
   mathlib4_pr: 2339
