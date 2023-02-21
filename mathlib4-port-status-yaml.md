@@ -2757,7 +2757,12 @@ category_theory.adjunction.comma:
 category_theory.adjunction.evaluation:
   ported: false
 category_theory.adjunction.fully_faithful:
+  mathlib4_file: Mathlib/CategoryTheory/Adjunction/FullyFaithful.lean
+  mathlib4_pr: 2418
   ported: false
+  source:
+    commit: 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
+    repo: leanprover-community/mathlib
 category_theory.adjunction.lifting:
   ported: false
 category_theory.adjunction.limits:

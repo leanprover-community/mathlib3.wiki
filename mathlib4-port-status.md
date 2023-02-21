@@ -811,7 +811,7 @@ category_theory.adjunction.adjoint_functor_theorems: 'No'
 category_theory.adjunction.basic: Yes mathlib4#2198 d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
 category_theory.adjunction.comma: 'No'
 category_theory.adjunction.evaluation: 'No'
-category_theory.adjunction.fully_faithful: 'No'
+category_theory.adjunction.fully_faithful: No mathlib4#2418 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
 category_theory.adjunction.lifting: 'No'
 category_theory.adjunction.limits: 'No'
 category_theory.adjunction.mates: 'No'
