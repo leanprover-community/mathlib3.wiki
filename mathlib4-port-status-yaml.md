@@ -8016,6 +8016,8 @@ linear_algebra.basic:
     repo: leanprover-community/mathlib
 linear_algebra.basis:
   ported: false
+linear_algebra.basis.bilinear:
+  ported: false
 linear_algebra.bilinear_form:
   ported: false
 linear_algebra.bilinear_map:
