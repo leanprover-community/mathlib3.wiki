@@ -879,7 +879,7 @@ category_theory.essential_image: Yes mathlib4#1132 550b58538991c8977703fdeb7c9d5
 category_theory.essentially_small: 'No'
 category_theory.extensive: 'No'
 category_theory.filtered: 'No'
-category_theory.fin_category: 'No'
+category_theory.fin_category: No mathlib4#2423 c3019c79074b0619edb4b27553a91b2e82242395
 category_theory.full_subcategory: Yes mathlib4#1126 550b58538991c8977703fdeb7c9d51a5aa27df11
 category_theory.functor.basic: Yes mathlib4#749 8350c34a64b9bc3fc64335df8006bffcadc7baa6
 category_theory.functor.category: Yes mathlib4#749 8350c34a64b9bc3fc64335df8006bffcadc7baa6
