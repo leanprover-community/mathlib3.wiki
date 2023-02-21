@@ -2049,7 +2049,7 @@ linear_algebra.multilinear.tensor_product: 'No'
 linear_algebra.orientation: 'No'
 linear_algebra.pi: Yes mathlib4#2250 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 linear_algebra.pi_tensor_product: 'No'
-linear_algebra.prod: 'No'
+linear_algebra.prod: Yes mathlib4#2415 bd9851ca476957ea4549eb19b40e7b5ade9428cc
 linear_algebra.projection: 'No'
 linear_algebra.projective_space.basic: 'No'
 linear_algebra.projective_space.independence: 'No'
