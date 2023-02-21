@@ -7208,7 +7208,12 @@ deprecated.ring:
     commit: 5a3e819569b0f12cbec59d740a2613018e7b8eec
     repo: leanprover-community/mathlib
 deprecated.subfield:
+  mathlib4_file: Mathlib/Deprecated/Subfield.lean
+  mathlib4_pr: 2410
   ported: false
+  source:
+    commit: bd9851ca476957ea4549eb19b40e7b5ade9428cc
+    repo: leanprover-community/mathlib
 deprecated.subgroup:
   mathlib4_file: Mathlib/Deprecated/Subgroup.lean
   mathlib4_pr: 1876

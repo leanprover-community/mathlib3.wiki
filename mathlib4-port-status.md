@@ -1762,7 +1762,7 @@ data.zmod.parity: 'No'
 data.zmod.quotient: 'No'
 deprecated.group: Yes mathlib4#1368 5a3e819569b0f12cbec59d740a2613018e7b8eec
 deprecated.ring: Yes mathlib4#1368 5a3e819569b0f12cbec59d740a2613018e7b8eec
-deprecated.subfield: 'No'
+deprecated.subfield: No mathlib4#2410 bd9851ca476957ea4549eb19b40e7b5ade9428cc
 deprecated.subgroup: Yes mathlib4#1876 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 deprecated.submonoid: Yes mathlib4#1666 509de852e1de55e1efa8eacfa11df0823f26f226
 deprecated.subring: Yes mathlib4#2355 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
