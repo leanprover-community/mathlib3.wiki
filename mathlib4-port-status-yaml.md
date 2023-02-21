@@ -2909,8 +2909,8 @@ category_theory.closed.zero:
   ported: false
 category_theory.comm_sq:
   mathlib4_file: Mathlib/CategoryTheory/CommSq.lean
-  mathlib4_pr: 2381
-  ported: false
+  mathlib4_pr: 2322
+  ported: true
   source:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
     repo: leanprover-community/mathlib
@@ -6453,7 +6453,7 @@ data.qpf.multivariate.constructions.prj:
 data.qpf.multivariate.constructions.quot:
   mathlib4_file: Mathlib/Data/QPF/Multivariate/Constructions/Quot.lean
   mathlib4_pr: 2227
-  ported: false
+  ported: true
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib

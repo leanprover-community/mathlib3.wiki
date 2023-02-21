@@ -854,7 +854,7 @@ category_theory.closed.ideal: 'No'
 category_theory.closed.monoidal: 'No'
 category_theory.closed.types: 'No'
 category_theory.closed.zero: 'No'
-category_theory.comm_sq: No mathlib4#2381 32253a1a1071173b33dc7d6a218cf722c6feb514
+category_theory.comm_sq: Yes mathlib4#2322 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.comma: Yes mathlib4#2260 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.concrete_category.basic: 'No'
 category_theory.concrete_category.bundled: Yes mathlib4#514 a148d797a1094ab554ad4183a4ad6f130358ef64
@@ -1630,7 +1630,7 @@ data.qpf.multivariate.constructions.comp: Yes mathlib4#2228 dc6c365e751e34d100e8
 data.qpf.multivariate.constructions.const: Yes mathlib4#2224 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 data.qpf.multivariate.constructions.fix: No mathlib4#2409 28aa996fc6fb4317f0083c4e6daf79878d81be33
 data.qpf.multivariate.constructions.prj: Yes mathlib4#2226 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
-data.qpf.multivariate.constructions.quot: No mathlib4#2227 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+data.qpf.multivariate.constructions.quot: Yes mathlib4#2227 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 data.qpf.multivariate.constructions.sigma: No mathlib4#2225 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 data.qpf.univariate.basic: 'No'
 data.quot: Yes mathlib4#559 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
