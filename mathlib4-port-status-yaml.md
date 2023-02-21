@@ -9972,7 +9972,12 @@ ring_theory.ideal.over:
 ring_theory.ideal.prod:
   ported: false
 ring_theory.ideal.quotient:
+  mathlib4_file: Mathlib/RingTheory/Ideal/Quotient.lean
+  mathlib4_pr: 2412
   ported: false
+  source:
+    commit: bd9851ca476957ea4549eb19b40e7b5ade9428cc
+    repo: leanprover-community/mathlib
 ring_theory.int.basic:
   ported: false
 ring_theory.integral_closure:
