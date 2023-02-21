@@ -6422,7 +6422,12 @@ data.qpf.multivariate.constructions.const:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
 data.qpf.multivariate.constructions.fix:
+  mathlib4_file: Mathlib/Data/QPF/Multivariate/Constructions/Fix.lean
+  mathlib4_pr: 2409
   ported: false
+  source:
+    commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
+    repo: leanprover-community/mathlib
 data.qpf.multivariate.constructions.prj:
   mathlib4_file: Mathlib/Data/QPF/Multivariate/Constructions/Prj.lean
   mathlib4_pr: 2226
