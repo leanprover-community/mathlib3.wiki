@@ -6640,7 +6640,7 @@ data.real.enat_ennreal:
   ported: false
 data.real.ennreal:
   mathlib4_file: Mathlib/Data/Real/ENNReal.lean
-  mathlib4_pr: 2407
+  mathlib4_pr: 2425
   ported: false
   source:
     commit: 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
@@ -10459,7 +10459,7 @@ topology.algebra.group.basic:
 topology.algebra.group.compact:
   mathlib4_file: Mathlib/Topology/Algebra/Group/Compact.lean
   mathlib4_pr: 2420
-  ported: false
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
@@ -10981,7 +10981,12 @@ topology.metric_space.antilipschitz:
 topology.metric_space.baire:
   ported: false
 topology.metric_space.basic:
+  mathlib4_file: Mathlib/Topology/MetricSpace/Basic.lean
+  mathlib4_pr: 2425
   ported: false
+  source:
+    commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
+    repo: leanprover-community/mathlib
 topology.metric_space.cau_seq_filter:
   ported: false
 topology.metric_space.closeds:
@@ -10994,7 +10999,7 @@ topology.metric_space.emetric_paracompact:
   ported: false
 topology.metric_space.emetric_space:
   mathlib4_file: Mathlib/Topology/MetricSpace/EMetricSpace.lean
-  mathlib4_pr: 2407
+  mathlib4_pr: 2425
   ported: false
   source:
     commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33

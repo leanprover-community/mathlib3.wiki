@@ -1662,7 +1662,7 @@ data.real.cau_seq: Yes mathlib4#1124 9116dd6709f303dcf781632e15fdef382b0fc579
 data.real.cau_seq_completion: Yes mathlib4#1440 40acfb6aa7516ffe6f91136691df012a64683390
 data.real.conjugate_exponents: No mathlib4#2411 bd9851ca476957ea4549eb19b40e7b5ade9428cc
 data.real.enat_ennreal: 'No'
-data.real.ennreal: No mathlib4#2407 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
+data.real.ennreal: No mathlib4#2425 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 data.real.ereal: 'No'
 data.real.golden_ratio: 'No'
 data.real.hyperreal: 'No'
@@ -2691,7 +2691,7 @@ topology.algebra.equicontinuity: 'No'
 topology.algebra.field: 'No'
 topology.algebra.filter_basis: 'No'
 topology.algebra.group.basic: Yes mathlib4#2267 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
-topology.algebra.group.compact: No mathlib4#2420 f2ce6086713c78a7f880485f7917ea547a215982
+topology.algebra.group.compact: Yes mathlib4#2420 f2ce6086713c78a7f880485f7917ea547a215982
 topology.algebra.group_completion: 'No'
 topology.algebra.group_with_zero: Yes mathlib4#2288 48085f140e684306f9e7da907cd5932056d1aded
 topology.algebra.infinite_sum.basic: 'No'
@@ -2833,13 +2833,13 @@ topology.maps: Yes mathlib4#1873 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.metric_space.algebra: 'No'
 topology.metric_space.antilipschitz: 'No'
 topology.metric_space.baire: 'No'
-topology.metric_space.basic: 'No'
+topology.metric_space.basic: No mathlib4#2425 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 topology.metric_space.cau_seq_filter: 'No'
 topology.metric_space.closeds: 'No'
 topology.metric_space.completion: 'No'
 topology.metric_space.contracting: 'No'
 topology.metric_space.emetric_paracompact: 'No'
-topology.metric_space.emetric_space: No mathlib4#2407 28aa996fc6fb4317f0083c4e6daf79878d81be33
+topology.metric_space.emetric_space: No mathlib4#2425 28aa996fc6fb4317f0083c4e6daf79878d81be33
 topology.metric_space.equicontinuity: 'No'
 topology.metric_space.gluing: 'No'
 topology.metric_space.gromov_hausdorff: 'No'
