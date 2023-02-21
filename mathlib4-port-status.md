@@ -1660,7 +1660,7 @@ data.real.basic: Yes mathlib4#1514 7c523cb78f4153682c2929e3006c863bfef463d0
 data.real.cardinality: 'No'
 data.real.cau_seq: Yes mathlib4#1124 9116dd6709f303dcf781632e15fdef382b0fc579
 data.real.cau_seq_completion: Yes mathlib4#1440 40acfb6aa7516ffe6f91136691df012a64683390
-data.real.conjugate_exponents: 'No'
+data.real.conjugate_exponents: No mathlib4#2411 bd9851ca476957ea4549eb19b40e7b5ade9428cc
 data.real.enat_ennreal: 'No'
 data.real.ennreal: No mathlib4#2407 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 data.real.ereal: 'No'

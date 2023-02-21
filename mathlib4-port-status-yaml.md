@@ -6605,7 +6605,12 @@ data.real.cau_seq_completion:
     commit: 40acfb6aa7516ffe6f91136691df012a64683390
     repo: leanprover-community/mathlib
 data.real.conjugate_exponents:
+  mathlib4_file: Mathlib/Data/Real/ConjugateExponents.lean
+  mathlib4_pr: 2411
   ported: false
+  source:
+    commit: bd9851ca476957ea4549eb19b40e7b5ade9428cc
+    repo: leanprover-community/mathlib
 data.real.enat_ennreal:
   ported: false
 data.real.ennreal:
