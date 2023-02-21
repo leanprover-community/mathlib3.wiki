@@ -8112,7 +8112,12 @@ linear_algebra.lagrange:
 linear_algebra.linear_independent:
   ported: false
 linear_algebra.linear_pmap:
+  mathlib4_file: Mathlib/LinearAlgebra/LinearPmap.lean
+  mathlib4_pr: 2422
   ported: false
+  source:
+    commit: 8709a597a377df3433d863887978b3d01a07c587
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.absolute_value:
   ported: false
 linear_algebra.matrix.adjugate:

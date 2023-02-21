@@ -2003,7 +2003,7 @@ linear_algebra.invariant_basis_number: 'No'
 linear_algebra.isomorphisms: No mathlib4#2364 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 linear_algebra.lagrange: 'No'
 linear_algebra.linear_independent: 'No'
-linear_algebra.linear_pmap: 'No'
+linear_algebra.linear_pmap: No mathlib4#2422 8709a597a377df3433d863887978b3d01a07c587
 linear_algebra.matrix.absolute_value: 'No'
 linear_algebra.matrix.adjugate: 'No'
 linear_algebra.matrix.basis: 'No'
