@@ -920,7 +920,12 @@ algebra.hom.iterate:
     commit: 792a2a264169d64986541c6f8f7e3bbb6acb6295
     repo: leanprover-community/mathlib
 algebra.hom.non_unital_alg:
+  mathlib4_file: Mathlib/Algebra/Hom/NonUnitalAlg.lean
+  mathlib4_pr: 2414
   ported: false
+  source:
+    commit: bd9851ca476957ea4549eb19b40e7b5ade9428cc
+    repo: leanprover-community/mathlib
 algebra.hom.ring:
   mathlib4_file: Mathlib/Algebra/Hom/Ring.lean
   mathlib4_pr: 958

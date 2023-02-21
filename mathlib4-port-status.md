@@ -237,7 +237,7 @@ algebra.hom.group: Yes mathlib4#659 8c53048add6ffacdda0b36c4917bfe37e209b0ba
 algebra.hom.group_action: Yes mathlib4#1424 e7bab9a85e92cf46c02cb4725a7be2f04691e3a7
 algebra.hom.group_instances: Yes mathlib4#941 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
 algebra.hom.iterate: Yes mathlib4#1133 792a2a264169d64986541c6f8f7e3bbb6acb6295
-algebra.hom.non_unital_alg: 'No'
+algebra.hom.non_unital_alg: No mathlib4#2414 bd9851ca476957ea4549eb19b40e7b5ade9428cc
 algebra.hom.ring: Yes mathlib4#958 cf9386b56953fb40904843af98b7a80757bbe7f9
 algebra.hom.units: Yes mathlib4#745 76171581280d5b5d1e2d1f4f37e5420357bdc636
 algebra.homology.Module: 'No'
