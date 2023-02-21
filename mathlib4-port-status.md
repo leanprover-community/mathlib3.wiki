@@ -46,7 +46,7 @@ algebra.add_torsor: Yes mathlib4#1542 9003f28797c0664a49e4179487267c494477d853 b
 algebra.algebra.basic: Yes mathlib4#2244 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 algebra.algebra.bilinear: 'No'
 algebra.algebra.equiv: 'No'
-algebra.algebra.hom: No mathlib4#2383 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
+algebra.algebra.hom: Yes mathlib4#2371 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
 algebra.algebra.operations: 'No'
 algebra.algebra.pi: 'No'
 algebra.algebra.prod: No mathlib4#2383 28aa996fc6fb4317f0083c4e6daf79878d81be33
@@ -1762,7 +1762,7 @@ data.zmod.parity: 'No'
 data.zmod.quotient: 'No'
 deprecated.group: Yes mathlib4#1368 5a3e819569b0f12cbec59d740a2613018e7b8eec
 deprecated.ring: Yes mathlib4#1368 5a3e819569b0f12cbec59d740a2613018e7b8eec
-deprecated.subfield: No mathlib4#2410 bd9851ca476957ea4549eb19b40e7b5ade9428cc
+deprecated.subfield: Yes mathlib4#2410 bd9851ca476957ea4549eb19b40e7b5ade9428cc
 deprecated.subgroup: Yes mathlib4#1876 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 deprecated.submonoid: Yes mathlib4#1666 509de852e1de55e1efa8eacfa11df0823f26f226
 deprecated.subring: Yes mathlib4#2355 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
@@ -1986,7 +1986,7 @@ linear_algebra.exterior_algebra.grading: 'No'
 linear_algebra.exterior_algebra.of_alternating: 'No'
 linear_algebra.finite_dimensional: 'No'
 linear_algebra.finrank: 'No'
-linear_algebra.finsupp: No mathlib4#2277 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+linear_algebra.finsupp: Yes mathlib4#2277 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 linear_algebra.finsupp_vector_space: 'No'
 linear_algebra.free_algebra: 'No'
 linear_algebra.free_module.basic: 'No'

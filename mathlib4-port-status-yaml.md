@@ -69,8 +69,8 @@ algebra.algebra.equiv:
   ported: false
 algebra.algebra.hom:
   mathlib4_file: Mathlib/Algebra/Algebra/Hom.lean
-  mathlib4_pr: 2383
-  ported: false
+  mathlib4_pr: 2371
+  ported: true
   source:
     commit: e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
     repo: leanprover-community/mathlib
@@ -7215,7 +7215,7 @@ deprecated.ring:
 deprecated.subfield:
   mathlib4_file: Mathlib/Deprecated/Subfield.lean
   mathlib4_pr: 2410
-  ported: false
+  ported: true
   source:
     commit: bd9851ca476957ea4549eb19b40e7b5ade9428cc
     repo: leanprover-community/mathlib
@@ -8050,7 +8050,7 @@ linear_algebra.finrank:
 linear_algebra.finsupp:
   mathlib4_file: Mathlib/LinearAlgebra/Finsupp.lean
   mathlib4_pr: 2277
-  ported: false
+  ported: true
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
