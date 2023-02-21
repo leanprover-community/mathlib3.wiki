@@ -66,7 +66,12 @@ algebra.algebra.basic:
 algebra.algebra.bilinear:
   ported: false
 algebra.algebra.equiv:
+  mathlib4_file: Mathlib/Algebra/Algebra/Equiv.lean
+  mathlib4_pr: 2413
   ported: false
+  source:
+    commit: bd9851ca476957ea4549eb19b40e7b5ade9428cc
+    repo: leanprover-community/mathlib
 algebra.algebra.hom:
   mathlib4_file: Mathlib/Algebra/Algebra/Hom.lean
   mathlib4_pr: 2371
