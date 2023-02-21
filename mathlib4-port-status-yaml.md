@@ -2737,8 +2737,8 @@ category_theory.adjunction.adjoint_functor_theorems:
   ported: false
 category_theory.adjunction.basic:
   mathlib4_file: Mathlib/CategoryTheory/Adjunction/Basic.lean
-  mathlib4_pr: 2381
-  ported: false
+  mathlib4_pr: 2198
+  ported: true
   source:
     commit: d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
     repo: leanprover-community/mathlib

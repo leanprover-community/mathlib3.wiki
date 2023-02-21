@@ -808,7 +808,7 @@ category_theory.action: 'No'
 category_theory.additive.basic: 'No'
 category_theory.adhesive: 'No'
 category_theory.adjunction.adjoint_functor_theorems: 'No'
-category_theory.adjunction.basic: No mathlib4#2381 d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
+category_theory.adjunction.basic: Yes mathlib4#2198 d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
 category_theory.adjunction.comma: 'No'
 category_theory.adjunction.evaluation: 'No'
 category_theory.adjunction.fully_faithful: 'No'
