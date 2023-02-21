@@ -2770,7 +2770,12 @@ category_theory.adjunction.limits:
 category_theory.adjunction.mates:
   ported: false
 category_theory.adjunction.opposites:
+  mathlib4_file: Mathlib/CategoryTheory/Adjunction/Opposites.lean
+  mathlib4_pr: 2424
   ported: false
+  source:
+    commit: f3ee4628e2dc737653af924c41fa681abc2a4f4a
+    repo: leanprover-community/mathlib
 category_theory.adjunction.over:
   ported: false
 category_theory.adjunction.reflective:

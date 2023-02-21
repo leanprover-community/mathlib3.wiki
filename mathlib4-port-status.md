@@ -815,7 +815,7 @@ category_theory.adjunction.fully_faithful: No mathlib4#2418 9e7c80f638149bfb3504
 category_theory.adjunction.lifting: 'No'
 category_theory.adjunction.limits: 'No'
 category_theory.adjunction.mates: 'No'
-category_theory.adjunction.opposites: 'No'
+category_theory.adjunction.opposites: No mathlib4#2424 f3ee4628e2dc737653af924c41fa681abc2a4f4a
 category_theory.adjunction.over: 'No'
 category_theory.adjunction.reflective: 'No'
 category_theory.adjunction.whiskering: No mathlib4#2408 28aa996fc6fb4317f0083c4e6daf79878d81be33
