@@ -10344,7 +10344,7 @@ set_theory.ordinal.exponential:
 set_theory.ordinal.fixed_point:
   mathlib4_file: Mathlib/SetTheory/Ordinal/FixedPoint.lean
   mathlib4_pr: 2416
-  ported: false
+  ported: true
   source:
     commit: bd9851ca476957ea4549eb19b40e7b5ade9428cc
     repo: leanprover-community/mathlib
