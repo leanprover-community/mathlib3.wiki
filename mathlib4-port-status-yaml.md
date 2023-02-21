@@ -10923,7 +10923,7 @@ topology.metric_space.contracting:
 topology.metric_space.emetric_paracompact:
   ported: false
 topology.metric_space.emetric_space:
-  mathlib4_file: Mathlib/Topology/MetricSpace/EmetricSpace.lean
+  mathlib4_file: Mathlib/Topology/MetricSpace/EMetricSpace.lean
   mathlib4_pr: 2407
   ported: false
   source:
