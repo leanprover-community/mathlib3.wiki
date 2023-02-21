@@ -10342,7 +10342,12 @@ set_theory.ordinal.exponential:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
     repo: leanprover-community/mathlib
 set_theory.ordinal.fixed_point:
+  mathlib4_file: Mathlib/SetTheory/Ordinal/FixedPoint.lean
+  mathlib4_pr: 2416
   ported: false
+  source:
+    commit: bd9851ca476957ea4549eb19b40e7b5ade9428cc
+    repo: leanprover-community/mathlib
 set_theory.ordinal.natural_ops:
   mathlib4_file: Mathlib/SetTheory/Ordinal/NaturalOps.lean
   mathlib4_pr: 2353
