@@ -1061,7 +1061,7 @@ category_theory.noetherian: 'No'
 category_theory.opposites: Yes mathlib4#2195 dde670c9a3f503647fd5bfdf1037bad526d3397a
 category_theory.over: 'No'
 category_theory.path_category: 'No'
-category_theory.pempty: No mathlib4#2363 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
+category_theory.pempty: Yes mathlib4#2363 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 category_theory.pi.basic: Yes mathlib4#2230 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.preadditive.Mat: 'No'
 category_theory.preadditive.additive_functor: 'No'

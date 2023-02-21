@@ -3522,7 +3522,7 @@ category_theory.path_category:
 category_theory.pempty:
   mathlib4_file: Mathlib/CategoryTheory/PEmpty.lean
   mathlib4_pr: 2363
-  ported: false
+  ported: true
   source:
     commit: 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
     repo: leanprover-community/mathlib
