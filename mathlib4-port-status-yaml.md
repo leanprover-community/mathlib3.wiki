@@ -2761,7 +2761,12 @@ category_theory.adjunction.over:
 category_theory.adjunction.reflective:
   ported: false
 category_theory.adjunction.whiskering:
+  mathlib4_file: Mathlib/CategoryTheory/Adjunction/Whiskering.lean
+  mathlib4_pr: 2408
   ported: false
+  source:
+    commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
+    repo: leanprover-community/mathlib
 category_theory.arrow:
   mathlib4_file: Mathlib/CategoryTheory/Arrow.lean
   mathlib4_pr: 2315

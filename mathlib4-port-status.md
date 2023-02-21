@@ -818,7 +818,7 @@ category_theory.adjunction.mates: 'No'
 category_theory.adjunction.opposites: 'No'
 category_theory.adjunction.over: 'No'
 category_theory.adjunction.reflective: 'No'
-category_theory.adjunction.whiskering: 'No'
+category_theory.adjunction.whiskering: No mathlib4#2408 28aa996fc6fb4317f0083c4e6daf79878d81be33
 category_theory.arrow: Yes mathlib4#2315 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.balanced: Yes mathlib4#2313 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.bicategory.End: 'No'
