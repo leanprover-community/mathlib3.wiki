@@ -3677,7 +3677,7 @@ category_theory.sums.associator:
 category_theory.sums.basic:
   mathlib4_file: Mathlib/CategoryTheory/Sums/Basic.lean
   mathlib4_pr: 2246
-  ported: false
+  ported: true
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
@@ -3775,7 +3775,7 @@ combinatorics.double_counting:
 combinatorics.hales_jewett:
   mathlib4_file: Mathlib/Combinatorics/HalesJewett.lean
   mathlib4_pr: 1704
-  ported: false
+  ported: true
   source:
     commit: 1126441d6bccf98c81214a0780c73d499f6721fe
     repo: leanprover-community/mathlib

@@ -1126,7 +1126,7 @@ category_theory.subobject.types: 'No'
 category_theory.subobject.well_powered: 'No'
 category_theory.subterminal: 'No'
 category_theory.sums.associator: 'No'
-category_theory.sums.basic: No mathlib4#2246 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+category_theory.sums.basic: Yes mathlib4#2246 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.thin: Yes mathlib4#822 afad8e438d03f9d89da2914aa06cb4964ba87a18
 category_theory.triangulated.basic: 'No'
 category_theory.triangulated.pretriangulated: 'No'
@@ -1149,7 +1149,7 @@ combinatorics.derangements.basic: 'No'
 combinatorics.derangements.exponential: 'No'
 combinatorics.derangements.finite: 'No'
 combinatorics.double_counting: Yes mathlib4#1715 1126441d6bccf98c81214a0780c73d499f6721fe
-combinatorics.hales_jewett: No mathlib4#1704 1126441d6bccf98c81214a0780c73d499f6721fe
+combinatorics.hales_jewett: Yes mathlib4#1704 1126441d6bccf98c81214a0780c73d499f6721fe
 combinatorics.hall.basic: 'No'
 combinatorics.hall.finite: Yes mathlib4#1763 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 combinatorics.hindman: No mathlib4#2280 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
