@@ -2943,8 +2943,8 @@ category_theory.differential_object:
   ported: false
 category_theory.discrete_category:
   mathlib4_file: Mathlib/CategoryTheory/DiscreteCategory.lean
-  mathlib4_pr: 2394
-  ported: false
+  mathlib4_pr: 2326
+  ported: true
   source:
     commit: 369525b73f229ccd76a6ec0e0e0bf2be57599768
     repo: leanprover-community/mathlib
@@ -4213,7 +4213,7 @@ data.analysis.filter:
 data.analysis.topology:
   mathlib4_file: Mathlib/Data/Analysis/Topology.lean
   mathlib4_pr: 2399
-  ported: false
+  ported: true
   source:
     commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
     repo: leanprover-community/mathlib
@@ -6526,7 +6526,7 @@ data.rat.meta_defs:
 data.rat.nnrat:
   mathlib4_file: Mathlib/Data/Rat/NNRat.lean
   mathlib4_pr: 2392
-  ported: false
+  ported: true
   source:
     commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
     repo: leanprover-community/mathlib

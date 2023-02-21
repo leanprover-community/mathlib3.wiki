@@ -866,7 +866,7 @@ category_theory.conj: Yes mathlib4#2316 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.connected_components: 'No'
 category_theory.core: Yes mathlib4#2305 369525b73f229ccd76a6ec0e0e0bf2be57599768
 category_theory.differential_object: 'No'
-category_theory.discrete_category: No mathlib4#2394 369525b73f229ccd76a6ec0e0e0bf2be57599768
+category_theory.discrete_category: Yes mathlib4#2326 369525b73f229ccd76a6ec0e0e0bf2be57599768
 category_theory.elements: 'No'
 category_theory.elementwise: 'No'
 category_theory.endofunctor.algebra: 'No'
@@ -1240,7 +1240,7 @@ data.W.basic: Yes mathlib4#1743 2445c98ae4b87eabebdde552593519b9b6dc350c
 data.W.cardinal: 'No'
 data.W.constructions: Yes mathlib4#1961 861a26926586cd46ff80264d121cdb6fa0e35cc1
 data.analysis.filter: Yes mathlib4#1918 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-data.analysis.topology: No mathlib4#2399 28aa996fc6fb4317f0083c4e6daf79878d81be33
+data.analysis.topology: Yes mathlib4#2399 28aa996fc6fb4317f0083c4e6daf79878d81be33
 data.array.lemmas: No mathlib4#2194 dde670c9a3f503647fd5bfdf1037bad526d3397a
 data.bitvec.basic: No mathlib4#2179 d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
 data.bitvec.core: Yes mathlib4#1731 1126441d6bccf98c81214a0780c73d499f6721fe
@@ -1644,7 +1644,7 @@ data.rat.floor: Yes mathlib4#1418 e1bccd6e40ae78370f01659715d3c948716e3b7e
 data.rat.init: Yes mathlib4#695 f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
 data.rat.lemmas: Yes mathlib4#1138 550b58538991c8977703fdeb7c9d51a5aa27df11
 data.rat.meta_defs: 'No'
-data.rat.nnrat: No mathlib4#2392 28aa996fc6fb4317f0083c4e6daf79878d81be33
+data.rat.nnrat: Yes mathlib4#2392 28aa996fc6fb4317f0083c4e6daf79878d81be33
 data.rat.order: Yes mathlib4#733 a59dad53320b73ef180174aae867addd707ef00e
 data.rat.sqrt: Yes mathlib4#1252 46a64b5b4268c594af770c44d9e502afc6a515cb
 data.rbmap.basic: No WIP @digama0
