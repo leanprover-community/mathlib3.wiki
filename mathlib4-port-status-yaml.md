@@ -86,7 +86,7 @@ algebra.algebra.pi:
 algebra.algebra.prod:
   mathlib4_file: Mathlib/Algebra/Algebra/Prod.lean
   mathlib4_pr: 2383
-  ported: false
+  ported: true
   source:
     commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
     repo: leanprover-community/mathlib
