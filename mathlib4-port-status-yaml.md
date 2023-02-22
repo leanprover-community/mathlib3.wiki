@@ -10855,7 +10855,12 @@ topology.continuous_function.ideals:
 topology.continuous_function.locally_constant:
   ported: false
 topology.continuous_function.ordered:
+  mathlib4_file: Mathlib/Topology/ContinuousFunction/Ordered.lean
+  mathlib4_pr: 2448
   ported: false
+  source:
+    commit: 84dc0bd6619acaea625086d6f53cb35cdd554219
+    repo: leanprover-community/mathlib
 topology.continuous_function.polynomial:
   ported: false
 topology.continuous_function.stone_weierstrass:

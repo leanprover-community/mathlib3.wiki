@@ -2780,7 +2780,7 @@ topology.continuous_function.cocompact_map: Yes mathlib4#2130 0a0ec35061ed9960bf
 topology.continuous_function.compact: 'No'
 topology.continuous_function.ideals: 'No'
 topology.continuous_function.locally_constant: 'No'
-topology.continuous_function.ordered: 'No'
+topology.continuous_function.ordered: No mathlib4#2448 84dc0bd6619acaea625086d6f53cb35cdd554219
 topology.continuous_function.polynomial: 'No'
 topology.continuous_function.stone_weierstrass: 'No'
 topology.continuous_function.t0_sierpinski: Yes mathlib4#2240 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
