@@ -8025,13 +8025,23 @@ linear_algebra.basic:
     commit: b363547b3113d350d053abdf2884e9850a56b205
     repo: leanprover-community/mathlib
 linear_algebra.basis:
+  mathlib4_file: Mathlib/LinearAlgebra/Basis.lean
+  mathlib4_pr: 2435
   ported: false
+  source:
+    commit: 2f4cdce0c2f2f3b8cd58f05d556d03b468e1eb2e
+    repo: leanprover-community/mathlib
 linear_algebra.basis.bilinear:
   ported: false
 linear_algebra.bilinear_form:
   ported: false
 linear_algebra.bilinear_map:
+  mathlib4_file: Mathlib/LinearAlgebra/BilinearMap.lean
+  mathlib4_pr: 2434
   ported: false
+  source:
+    commit: 075b3f7d19b9da85a0b54b3e33055a74fc388dec
+    repo: leanprover-community/mathlib
 linear_algebra.charpoly.basic:
   ported: false
 linear_algebra.charpoly.to_matrix:
@@ -8132,7 +8142,12 @@ linear_algebra.isomorphisms:
 linear_algebra.lagrange:
   ported: false
 linear_algebra.linear_independent:
+  mathlib4_file: Mathlib/LinearAlgebra/LinearIndependent.lean
+  mathlib4_pr: 2436
   ported: false
+  source:
+    commit: 6d584f1709bedbed9175bd9350df46599bdd7213
+    repo: leanprover-community/mathlib
 linear_algebra.linear_pmap:
   mathlib4_file: Mathlib/LinearAlgebra/LinearPmap.lean
   mathlib4_pr: 2422

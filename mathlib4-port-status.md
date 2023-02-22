@@ -1957,10 +1957,10 @@ linear_algebra.affine_space.slope: 'No'
 linear_algebra.alternating: 'No'
 linear_algebra.annihilating_polynomial: 'No'
 linear_algebra.basic: Yes mathlib4#1979 b363547b3113d350d053abdf2884e9850a56b205
-linear_algebra.basis: 'No'
+linear_algebra.basis: No mathlib4#2435 2f4cdce0c2f2f3b8cd58f05d556d03b468e1eb2e
 linear_algebra.basis.bilinear: 'No'
 linear_algebra.bilinear_form: 'No'
-linear_algebra.bilinear_map: 'No'
+linear_algebra.bilinear_map: No mathlib4#2434 075b3f7d19b9da85a0b54b3e33055a74fc388dec
 linear_algebra.charpoly.basic: 'No'
 linear_algebra.charpoly.to_matrix: 'No'
 linear_algebra.clifford_algebra.basic: 'No'
@@ -2003,7 +2003,7 @@ linear_algebra.general_linear_group: Yes mathlib4#2035 2705404e701abc6b3127da906
 linear_algebra.invariant_basis_number: 'No'
 linear_algebra.isomorphisms: No mathlib4#2364 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 linear_algebra.lagrange: 'No'
-linear_algebra.linear_independent: 'No'
+linear_algebra.linear_independent: No mathlib4#2436 6d584f1709bedbed9175bd9350df46599bdd7213
 linear_algebra.linear_pmap: No mathlib4#2422 8709a597a377df3433d863887978b3d01a07c587
 linear_algebra.matrix.absolute_value: 'No'
 linear_algebra.matrix.adjugate: 'No'
