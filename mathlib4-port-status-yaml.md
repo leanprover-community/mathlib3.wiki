@@ -6666,6 +6666,8 @@ data.real.ennreal:
     commit: 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
     repo: leanprover-community/mathlib
 data.real.ereal:
+  comment:
+    message: please wait for mathlib#18481
   ported: false
 data.real.golden_ratio:
   ported: false
@@ -8270,7 +8272,7 @@ linear_algebra.prod:
 linear_algebra.projection:
   mathlib4_file: Mathlib/LinearAlgebra/Projection.lean
   mathlib4_pr: 2431
-  ported: false
+  ported: true
   source:
     commit: 6d584f1709bedbed9175bd9350df46599bdd7213
     repo: leanprover-community/mathlib

@@ -1664,7 +1664,7 @@ data.real.cau_seq_completion: Yes mathlib4#1440 40acfb6aa7516ffe6f91136691df012a
 data.real.conjugate_exponents: No mathlib4#2411 bd9851ca476957ea4549eb19b40e7b5ade9428cc
 data.real.enat_ennreal: 'No'
 data.real.ennreal: No mathlib4#2425 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
-data.real.ereal: 'No'
+data.real.ereal: No please wait for mathlib#18481
 data.real.golden_ratio: 'No'
 data.real.hyperreal: 'No'
 data.real.irrational: 'No'
@@ -2052,7 +2052,7 @@ linear_algebra.orientation: 'No'
 linear_algebra.pi: Yes mathlib4#2250 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 linear_algebra.pi_tensor_product: 'No'
 linear_algebra.prod: Yes mathlib4#2415 bd9851ca476957ea4549eb19b40e7b5ade9428cc
-linear_algebra.projection: No mathlib4#2431 6d584f1709bedbed9175bd9350df46599bdd7213
+linear_algebra.projection: Yes mathlib4#2431 6d584f1709bedbed9175bd9350df46599bdd7213
 linear_algebra.projective_space.basic: 'No'
 linear_algebra.projective_space.independence: 'No'
 linear_algebra.projective_space.subspace: 'No'
