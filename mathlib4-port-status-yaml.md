@@ -8233,7 +8233,12 @@ linear_algebra.prod:
     commit: bd9851ca476957ea4549eb19b40e7b5ade9428cc
     repo: leanprover-community/mathlib
 linear_algebra.projection:
+  mathlib4_file: Mathlib/LinearAlgebra/Projection.lean
+  mathlib4_pr: 2431
   ported: false
+  source:
+    commit: 6d584f1709bedbed9175bd9350df46599bdd7213
+    repo: leanprover-community/mathlib
 linear_algebra.projective_space.basic:
   ported: false
 linear_algebra.projective_space.independence:
