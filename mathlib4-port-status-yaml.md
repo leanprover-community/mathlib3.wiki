@@ -2783,7 +2783,7 @@ category_theory.adjunction.reflective:
 category_theory.adjunction.whiskering:
   mathlib4_file: Mathlib/CategoryTheory/Adjunction/Whiskering.lean
   mathlib4_pr: 2408
-  ported: false
+  ported: true
   source:
     commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
     repo: leanprover-community/mathlib
