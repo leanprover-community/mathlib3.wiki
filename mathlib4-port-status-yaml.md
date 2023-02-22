@@ -3759,7 +3759,12 @@ combinatorics.additive.energy:
     commit: 509de852e1de55e1efa8eacfa11df0823f26f226
     repo: leanprover-community/mathlib
 combinatorics.additive.pluennecke_ruzsa:
+  mathlib4_file: Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean
+  mathlib4_pr: 2433
   ported: false
+  source:
+    commit: 4aab2abced69a9e579b1e6dc2856ed3db48e2cbd
+    repo: leanprover-community/mathlib
 combinatorics.additive.ruzsa_covering:
   mathlib4_file: Mathlib/Combinatorics/Additive/RuzsaCovering.lean
   mathlib4_pr: 2065
