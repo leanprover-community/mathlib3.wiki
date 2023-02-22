@@ -607,7 +607,7 @@ algebra.group.defs:
   mathlib4_pr: 4
   ported: true
   source:
-    commit: 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
+    commit: 2e0975f6a25dd3fbfb9e41556a77f075f6269748
     repo: leanprover-community/mathlib
 algebra.group.ext:
   mathlib4_file: Mathlib/Algebra/Group/Ext.lean
@@ -698,7 +698,7 @@ algebra.group.with_one.defs:
   mathlib4_pr: 841
   ported: true
   source:
-    commit: e574b1a4e891376b0ef974b926da39e05da12a06
+    commit: 995b47e555f1b6297c7cf16855f1023e355219fb
     repo: leanprover-community/mathlib
 algebra.group.with_one.units:
   mathlib4_file: Mathlib/Algebra/Group/WithOne/Units.lean
@@ -1150,7 +1150,7 @@ algebra.module.submodule.basic:
   mathlib4_pr: 1888
   ported: true
   source:
-    commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+    commit: feb99064803fd3108e37c18b0f77d0a8344677a3
     repo: leanprover-community/mathlib
 algebra.module.submodule.bilinear:
   ported: false
@@ -1517,7 +1517,7 @@ algebra.order.monoid.with_top:
   mathlib4_pr: 902
   ported: true
   source:
-    commit: 2258b40dacd2942571c8ce136215350c702dc78f
+    commit: e7e2ba8aa216a5833b5ed85a93317263711a36b5
     repo: leanprover-community/mathlib
 algebra.order.monoid.with_zero.basic:
   mathlib4_file: Mathlib/Algebra/Order/Monoid/WithZero/Basic.lean
@@ -1638,7 +1638,7 @@ algebra.order.ring.with_top:
   mathlib4_pr: 976
   ported: true
   source:
-    commit: 550b58538991c8977703fdeb7c9d51a5aa27df11
+    commit: e7e2ba8aa216a5833b5ed85a93317263711a36b5
     repo: leanprover-community/mathlib
 algebra.order.smul:
   mathlib4_file: Mathlib/Algebra/Order/SMul.lean
@@ -4649,7 +4649,7 @@ data.finset.n_ary:
   mathlib4_pr: 1610
   ported: true
   source:
-    commit: 9003f28797c0664a49e4179487267c494477d853
+    commit: 995b47e555f1b6297c7cf16855f1023e355219fb
     repo: leanprover-community/mathlib
 data.finset.nat_antidiagonal:
   mathlib4_file: Mathlib/Data/Finset/NatAntidiagonal.lean
@@ -6205,7 +6205,7 @@ data.option.n_ary:
   mathlib4_pr: 656
   ported: true
   source:
-    commit: 2258b40dacd2942571c8ce136215350c702dc78f
+    commit: 995b47e555f1b6297c7cf16855f1023e355219fb
     repo: leanprover-community/mathlib
 data.ordmap.ordnode:
   mathlib4_file: Mathlib/Data/Ordmap/Ordnode.lean
@@ -6953,7 +6953,7 @@ data.set.n_ary:
   mathlib4_pr: 969
   ported: true
   source:
-    commit: 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
+    commit: 995b47e555f1b6297c7cf16855f1023e355219fb
     repo: leanprover-community/mathlib
 data.set.opposite:
   mathlib4_file: Mathlib/Data/Set/Opposite.lean
@@ -7053,7 +7053,7 @@ data.set_like.basic:
   mathlib4_pr: 993
   ported: true
   source:
-    commit: fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
+    commit: feb99064803fd3108e37c18b0f77d0a8344677a3
     repo: leanprover-community/mathlib
 data.set_like.fintype:
   mathlib4_file: Mathlib/Data/SetLike/Fintype.lean
@@ -7145,7 +7145,7 @@ data.sum.basic:
   mathlib4_pr: 497
   ported: true
   source:
-    commit: d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
+    commit: f4ecb599422baaf39055d8278c7d9ef3b5b72b88
     repo: leanprover-community/mathlib
 data.sum.interval:
   mathlib4_file: Mathlib/Data/Sum/Interval.lean
@@ -7676,7 +7676,7 @@ group_theory.group_action.sub_mul_action:
   mathlib4_pr: 1872
   ported: true
   source:
-    commit: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
+    commit: feb99064803fd3108e37c18b0f77d0a8344677a3
     repo: leanprover-community/mathlib
 group_theory.group_action.sub_mul_action.pointwise:
   mathlib4_file: Mathlib/GroupTheory/GroupAction/SubMulAction/Pointwise.lean
@@ -7890,7 +7890,7 @@ group_theory.submonoid.basic:
   mathlib4_pr: 1224
   ported: true
   source:
-    commit: 207cfac9fcd06138865b5d04f7091e46d9320432
+    commit: feb99064803fd3108e37c18b0f77d0a8344677a3
     repo: leanprover-community/mathlib
 group_theory.submonoid.center:
   mathlib4_file: Mathlib/GroupTheory/Submonoid/Center.lean
@@ -8344,7 +8344,7 @@ logic.basic:
   mathlib4_pr: null
   ported: true
   source:
-    commit: 1c521b4fb909320eca16b2bb6f8b5b0490b1cb5e
+    commit: feb99064803fd3108e37c18b0f77d0a8344677a3
     repo: leanprover-community/mathlib
 logic.denumerable:
   mathlib4_file: Mathlib/Logic/Denumerable.lean
@@ -9529,7 +9529,7 @@ order.initial_seg:
   mathlib4_pr: 1012
   ported: true
   source:
-    commit: ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
+    commit: 7c3269ca3fa4c0c19e4d127cd7151edbdbf99ed4
     repo: leanprover-community/mathlib
 order.interval:
   mathlib4_file: Mathlib/Order/Interval.lean
@@ -9706,7 +9706,7 @@ order.rel_classes:
   mathlib4_pr: 560
   ported: true
   source:
-    commit: c4658a649d216f57e99621708b09dcb3dcccbd23
+    commit: bc7d81beddb3d6c66f71449c5bc76c38cb77cf9e
     repo: leanprover-community/mathlib
 order.rel_iso.basic:
   mathlib4_file: Mathlib/Order/RelIso/Basic.lean
@@ -9825,7 +9825,7 @@ order.with_bot:
   mathlib4_pr: 777
   ported: true
   source:
-    commit: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
+    commit: 995b47e555f1b6297c7cf16855f1023e355219fb
     repo: leanprover-community/mathlib
 order.zorn:
   mathlib4_file: Mathlib/Order/Zorn.lean
@@ -10252,7 +10252,7 @@ ring_theory.subsemiring.basic:
   mathlib4_pr: 1862
   ported: true
   source:
-    commit: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
+    commit: feb99064803fd3108e37c18b0f77d0a8344677a3
     repo: leanprover-community/mathlib
 ring_theory.subsemiring.pointwise:
   mathlib4_file: Mathlib/RingTheory/Subsemiring/Pointwise.lean
