@@ -3723,7 +3723,12 @@ category_theory.subobject.well_powered:
 category_theory.subterminal:
   ported: false
 category_theory.sums.associator:
+  mathlib4_file: Mathlib/CategoryTheory/Sums/Associator.lean
+  mathlib4_pr: 2447
   ported: false
+  source:
+    commit: 590f43db91071eb3134fef935ec9d7cd2a3bd4ce
+    repo: leanprover-community/mathlib
 category_theory.sums.basic:
   mathlib4_file: Mathlib/CategoryTheory/Sums/Basic.lean
   mathlib4_pr: 2246
