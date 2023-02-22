@@ -3076,7 +3076,7 @@ category_theory.functor.currying:
     repo: leanprover-community/mathlib
 category_theory.functor.epi_mono:
   mathlib4_file: Mathlib/CategoryTheory/Functor/EpiMono.lean
-  mathlib4_pr: 2381
+  mathlib4_pr: 2453
   ported: false
   source:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
@@ -3206,7 +3206,7 @@ category_theory.limits.cone_category:
   ported: false
 category_theory.limits.cones:
   mathlib4_file: Mathlib/CategoryTheory/Limits/Cones.lean
-  mathlib4_pr: 2381
+  mathlib4_pr: 2453
   ported: false
   source:
     commit: 740acc0e6f9adf4423f92a485d0456fc271482da
@@ -3265,14 +3265,14 @@ category_theory.limits.functor_category:
     repo: leanprover-community/mathlib
 category_theory.limits.has_limits:
   mathlib4_file: Mathlib/CategoryTheory/Limits/HasLimits.lean
-  mathlib4_pr: 2381
+  mathlib4_pr: 2453
   ported: false
   source:
     commit: 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
     repo: leanprover-community/mathlib
 category_theory.limits.is_limit:
   mathlib4_file: Mathlib/CategoryTheory/Limits/IsLimit.lean
-  mathlib4_pr: 2381
+  mathlib4_pr: 2453
   ported: false
   source:
     commit: 740acc0e6f9adf4423f92a485d0456fc271482da
@@ -3391,7 +3391,12 @@ category_theory.limits.shapes.types:
 category_theory.limits.shapes.wide_equalizers:
   ported: false
 category_theory.limits.shapes.wide_pullbacks:
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/WidePullbacks.lean
+  mathlib4_pr: 2453
   ported: false
+  source:
+    commit: f187f1074fa1857c94589cc653c786cadc4c35ff
+    repo: leanprover-community/mathlib
 category_theory.limits.shapes.zero_morphisms:
   ported: false
 category_theory.limits.shapes.zero_objects:
