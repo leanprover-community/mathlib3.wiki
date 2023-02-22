@@ -1032,7 +1032,7 @@ category_theory.monoidal.coherence_lemmas: 'No'
 category_theory.monoidal.discrete: 'No'
 category_theory.monoidal.free.basic: 'No'
 category_theory.monoidal.free.coherence: 'No'
-category_theory.monoidal.functor: 'No'
+category_theory.monoidal.functor: No mathlib4#2445 3d7987cda72abc473c7cdbbb075170e9ac620042
 category_theory.monoidal.functor_category: 'No'
 category_theory.monoidal.functorial: 'No'
 category_theory.monoidal.internal.Module: 'No'
