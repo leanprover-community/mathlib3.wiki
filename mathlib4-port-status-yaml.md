@@ -3359,8 +3359,8 @@ category_theory.limits.shapes.strict_initial:
   ported: false
 category_theory.limits.shapes.strong_epi:
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/StrongEpi.lean
-  mathlib4_pr: 2381
-  ported: false
+  mathlib4_pr: 2327
+  ported: true
   source:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
     repo: leanprover-community/mathlib

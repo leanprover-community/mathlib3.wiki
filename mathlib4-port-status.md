@@ -990,7 +990,7 @@ category_theory.limits.shapes.reflexive: 'No'
 category_theory.limits.shapes.regular_mono: 'No'
 category_theory.limits.shapes.split_coequalizer: 'No'
 category_theory.limits.shapes.strict_initial: 'No'
-category_theory.limits.shapes.strong_epi: No mathlib4#2381 32253a1a1071173b33dc7d6a218cf722c6feb514
+category_theory.limits.shapes.strong_epi: Yes mathlib4#2327 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.limits.shapes.terminal: 'No'
 category_theory.limits.shapes.types: 'No'
 category_theory.limits.shapes.wide_equalizers: 'No'
