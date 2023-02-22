@@ -3030,7 +3030,7 @@ category_theory.filtered:
 category_theory.fin_category:
   mathlib4_file: Mathlib/CategoryTheory/FinCategory.lean
   mathlib4_pr: 2423
-  ported: false
+  ported: true
   source:
     commit: c3019c79074b0619edb4b27553a91b2e82242395
     repo: leanprover-community/mathlib
