@@ -3177,8 +3177,8 @@ category_theory.isomorphism_classes:
     repo: leanprover-community/mathlib
 category_theory.lifting_properties.adjunction:
   mathlib4_file: Mathlib/CategoryTheory/LiftingProperties/Adjunction.lean
-  mathlib4_pr: 2381
-  ported: false
+  mathlib4_pr: 2329
+  ported: true
   source:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
     repo: leanprover-community/mathlib
