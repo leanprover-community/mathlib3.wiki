@@ -1950,7 +1950,12 @@ algebra.star.chsh:
 algebra.star.free:
   ported: false
 algebra.star.module:
+  mathlib4_file: Mathlib/Algebra/Star/Module.lean
+  mathlib4_pr: 2441
   ported: false
+  source:
+    commit: 09d7fe375d1f63d17cf6b2aa4b413ab3e6ec49df
+    repo: leanprover-community/mathlib
 algebra.star.pi:
   mathlib4_file: Mathlib/Algebra/Star/Pi.lean
   mathlib4_pr: 1432
