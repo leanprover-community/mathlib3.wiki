@@ -7761,7 +7761,7 @@ group_theory.noncomm_pi_coprod:
 group_theory.order_of_element:
   mathlib4_file: Mathlib/GroupTheory/OrderOfElement.lean
   mathlib4_pr: 2279
-  ported: false
+  ported: true
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
