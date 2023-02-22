@@ -2881,7 +2881,12 @@ category_theory.category.basic:
     commit: 8350c34a64b9bc3fc64335df8006bffcadc7baa6
     repo: leanprover-community/mathlib
 category_theory.category.galois_connection:
+  mathlib4_file: Mathlib/CategoryTheory/Category/GaloisConnection.lean
+  mathlib4_pr: 2440
   ported: false
+  source:
+    commit: d82b87871d9a274884dff5263fa4f5d93bcce1d6
+    repo: leanprover-community/mathlib
 category_theory.category.pairwise:
   ported: false
 category_theory.category.preorder:
