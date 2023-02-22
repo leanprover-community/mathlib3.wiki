@@ -4110,7 +4110,12 @@ control.basic:
 control.bifunctor:
   comment:
     message: ' blocked on @[higher_order] attr'
+  mathlib4_file: Mathlib/Control/Bifunctor.lean
+  mathlib4_pr: 2439
   ported: false
+  source:
+    commit: dc1525fb3ef6eb4348fb1749c302d8abc303d34a
+    repo: leanprover-community/mathlib
 control.bitraversable.basic:
   ported: false
 control.bitraversable.instances:
