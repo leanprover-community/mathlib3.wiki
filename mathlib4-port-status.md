@@ -833,7 +833,7 @@ category_theory.bicategory.natural_transformation: 'No'
 category_theory.bicategory.single_obj: 'No'
 category_theory.bicategory.strict: Yes mathlib4#2218 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.category.Bipointed: 'No'
-category_theory.category.Cat: No mathlib4#2394 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
+category_theory.category.Cat: Yes mathlib4#2375 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
 category_theory.category.Cat.limit: 'No'
 category_theory.category.Groupoid: 'No'
 category_theory.category.Kleisli: Yes mathlib4#843 70d50ecfd4900dd6d328da39ab7ebd516abe4025
@@ -912,9 +912,9 @@ category_theory.idempotents.karoubi_karoubi: 'No'
 category_theory.idempotents.simplicial_object: 'No'
 category_theory.is_connected: 'No'
 category_theory.isomorphism: Yes mathlib4#749 8350c34a64b9bc3fc64335df8006bffcadc7baa6
-category_theory.isomorphism_classes: No mathlib4#2394 28aa996fc6fb4317f0083c4e6daf79878d81be33
+category_theory.isomorphism_classes: No mathlib4#2432 28aa996fc6fb4317f0083c4e6daf79878d81be33
 category_theory.lifting_properties.adjunction: No mathlib4#2381 32253a1a1071173b33dc7d6a218cf722c6feb514
-category_theory.lifting_properties.basic: No mathlib4#2381 32253a1a1071173b33dc7d6a218cf722c6feb514
+category_theory.lifting_properties.basic: Yes mathlib4#2325 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.limits.bicones: 'No'
 category_theory.limits.colimit_limit: 'No'
 category_theory.limits.comma: 'No'
@@ -1114,7 +1114,7 @@ category_theory.sites.subsheaf: 'No'
 category_theory.sites.surjective: 'No'
 category_theory.sites.types: 'No'
 category_theory.sites.whiskering: 'No'
-category_theory.skeletal: 'No'
+category_theory.skeletal: No mathlib4#2432 28aa996fc6fb4317f0083c4e6daf79878d81be33
 category_theory.structured_arrow: 'No'
 category_theory.subobject.basic: 'No'
 category_theory.subobject.comma: 'No'
@@ -1631,7 +1631,7 @@ data.qpf.multivariate.constructions.const: Yes mathlib4#2224 dc6c365e751e34d100e
 data.qpf.multivariate.constructions.fix: No mathlib4#2409 28aa996fc6fb4317f0083c4e6daf79878d81be33
 data.qpf.multivariate.constructions.prj: Yes mathlib4#2226 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 data.qpf.multivariate.constructions.quot: Yes mathlib4#2227 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
-data.qpf.multivariate.constructions.sigma: No mathlib4#2225 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+data.qpf.multivariate.constructions.sigma: Yes mathlib4#2225 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 data.qpf.univariate.basic: 'No'
 data.quot: Yes mathlib4#559 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 data.rat.basic: Yes mathlib4#998 a59dad53320b73ef180174aae867addd707ef00e

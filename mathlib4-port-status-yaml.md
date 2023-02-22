@@ -2842,8 +2842,8 @@ category_theory.category.Bipointed:
   ported: false
 category_theory.category.Cat:
   mathlib4_file: Mathlib/CategoryTheory/Category/Cat.lean
-  mathlib4_pr: 2394
-  ported: false
+  mathlib4_pr: 2375
+  ported: true
   source:
     commit: e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
     repo: leanprover-community/mathlib
@@ -3155,7 +3155,7 @@ category_theory.isomorphism:
     repo: leanprover-community/mathlib
 category_theory.isomorphism_classes:
   mathlib4_file: Mathlib/CategoryTheory/IsomorphismClasses.lean
-  mathlib4_pr: 2394
+  mathlib4_pr: 2432
   ported: false
   source:
     commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
@@ -3169,8 +3169,8 @@ category_theory.lifting_properties.adjunction:
     repo: leanprover-community/mathlib
 category_theory.lifting_properties.basic:
   mathlib4_file: Mathlib/CategoryTheory/LiftingProperties/Basic.lean
-  mathlib4_pr: 2381
-  ported: false
+  mathlib4_pr: 2325
+  ported: true
   source:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
     repo: leanprover-community/mathlib
@@ -3676,7 +3676,12 @@ category_theory.sites.types:
 category_theory.sites.whiskering:
   ported: false
 category_theory.skeletal:
+  mathlib4_file: Mathlib/CategoryTheory/Skeletal.lean
+  mathlib4_pr: 2432
   ported: false
+  source:
+    commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
+    repo: leanprover-community/mathlib
 category_theory.structured_arrow:
   ported: false
 category_theory.subobject.basic:
@@ -6470,7 +6475,7 @@ data.qpf.multivariate.constructions.quot:
 data.qpf.multivariate.constructions.sigma:
   mathlib4_file: Mathlib/Data/QPF/Multivariate/Constructions/Sigma.lean
   mathlib4_pr: 2225
-  ported: false
+  ported: true
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
