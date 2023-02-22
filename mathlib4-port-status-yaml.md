@@ -7757,7 +7757,12 @@ group_theory.nielsen_schreier:
 group_theory.nilpotent:
   ported: false
 group_theory.noncomm_pi_coprod:
+  mathlib4_file: Mathlib/GroupTheory/NoncommPiCoprod.lean
+  mathlib4_pr: 2449
   ported: false
+  source:
+    commit: 6f9f36364eae3f42368b04858fd66d6d9ae730d8
+    repo: leanprover-community/mathlib
 group_theory.order_of_element:
   mathlib4_file: Mathlib/GroupTheory/OrderOfElement.lean
   mathlib4_pr: 2279
