@@ -3022,7 +3022,12 @@ category_theory.essential_image:
     commit: 550b58538991c8977703fdeb7c9d51a5aa27df11
     repo: leanprover-community/mathlib
 category_theory.essentially_small:
+  mathlib4_file: Mathlib/CategoryTheory/EssentiallySmall.lean
+  mathlib4_pr: 2452
   ported: false
+  source:
+    commit: f7707875544ef1f81b32cb68c79e0e24e45a0e76
+    repo: leanprover-community/mathlib
 category_theory.extensive:
   ported: false
 category_theory.filtered:

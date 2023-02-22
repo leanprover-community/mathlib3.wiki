@@ -876,7 +876,7 @@ category_theory.epi_mono: Yes mathlib4#2292 48085f140e684306f9e7da907cd5932056d1
 category_theory.eq_to_hom: Yes mathlib4#2207 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.equivalence: Yes mathlib4#1287 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
 category_theory.essential_image: Yes mathlib4#1132 550b58538991c8977703fdeb7c9d51a5aa27df11
-category_theory.essentially_small: 'No'
+category_theory.essentially_small: No mathlib4#2452 f7707875544ef1f81b32cb68c79e0e24e45a0e76
 category_theory.extensive: 'No'
 category_theory.filtered: 'No'
 category_theory.fin_category: Yes mathlib4#2423 c3019c79074b0619edb4b27553a91b2e82242395
