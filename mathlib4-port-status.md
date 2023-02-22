@@ -811,7 +811,7 @@ category_theory.adjunction.adjoint_functor_theorems: 'No'
 category_theory.adjunction.basic: Yes mathlib4#2198 d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
 category_theory.adjunction.comma: 'No'
 category_theory.adjunction.evaluation: 'No'
-category_theory.adjunction.fully_faithful: 'No'
+category_theory.adjunction.fully_faithful: Yes mathlib4#2418 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
 category_theory.adjunction.lifting: 'No'
 category_theory.adjunction.limits: 'No'
 category_theory.adjunction.mates: 'No'
@@ -1807,7 +1807,7 @@ field_theory.ratfunc: 'No'
 field_theory.separable: 'No'
 field_theory.separable_degree: 'No'
 field_theory.splitting_field: 'No'
-field_theory.subfield: 'No'
+field_theory.subfield: Yes mathlib4#2395 28aa996fc6fb4317f0083c4e6daf79878d81be33
 field_theory.tower: 'No'
 geometry.euclidean.angle.oriented.affine: 'No'
 geometry.euclidean.angle.oriented.basic: 'No'
@@ -2671,7 +2671,7 @@ set_theory.ordinal.exponential: Yes mathlib4#2330 32253a1a1071173b33dc7d6a218cf7
 set_theory.ordinal.fixed_point: Yes mathlib4#2416 bd9851ca476957ea4549eb19b40e7b5ade9428cc
 set_theory.ordinal.natural_ops: Yes mathlib4#2353 740acc0e6f9adf4423f92a485d0456fc271482da
 set_theory.ordinal.notation: 'No'
-set_theory.ordinal.principal: 'No'
+set_theory.ordinal.principal: Yes mathlib4#2442 9b2660e1b25419042c8da10bf411aa3c67f14383
 set_theory.ordinal.topology: Yes mathlib4#2342 740acc0e6f9adf4423f92a485d0456fc271482da
 set_theory.surreal.basic: 'No'
 set_theory.surreal.dyadic: 'No'
@@ -2780,7 +2780,7 @@ topology.continuous_function.cocompact_map: Yes mathlib4#2130 0a0ec35061ed9960bf
 topology.continuous_function.compact: 'No'
 topology.continuous_function.ideals: 'No'
 topology.continuous_function.locally_constant: 'No'
-topology.continuous_function.ordered: 'No'
+topology.continuous_function.ordered: Yes mathlib4#2448 84dc0bd6619acaea625086d6f53cb35cdd554219
 topology.continuous_function.polynomial: 'No'
 topology.continuous_function.stone_weierstrass: 'No'
 topology.continuous_function.t0_sierpinski: Yes mathlib4#2240 dc6c365e751e34d100e80fe6e314c3c3e0fd2988

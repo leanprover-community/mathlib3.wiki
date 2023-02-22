@@ -2762,7 +2762,12 @@ category_theory.adjunction.comma:
 category_theory.adjunction.evaluation:
   ported: false
 category_theory.adjunction.fully_faithful:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Adjunction/FullyFaithful.lean
+  mathlib4_pr: 2418
+  ported: true
+  source:
+    commit: 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
+    repo: leanprover-community/mathlib
 category_theory.adjunction.lifting:
   ported: false
 category_theory.adjunction.limits:
@@ -7408,7 +7413,12 @@ field_theory.separable_degree:
 field_theory.splitting_field:
   ported: false
 field_theory.subfield:
-  ported: false
+  mathlib4_file: Mathlib/FieldTheory/Subfield.lean
+  mathlib4_pr: 2395
+  ported: true
+  source:
+    commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
+    repo: leanprover-community/mathlib
 field_theory.tower:
   ported: false
 geometry.euclidean.angle.oriented.affine:
@@ -10447,7 +10457,12 @@ set_theory.ordinal.natural_ops:
 set_theory.ordinal.notation:
   ported: false
 set_theory.ordinal.principal:
-  ported: false
+  mathlib4_file: Mathlib/SetTheory/Ordinal/Principal.lean
+  mathlib4_pr: 2442
+  ported: true
+  source:
+    commit: 9b2660e1b25419042c8da10bf411aa3c67f14383
+    repo: leanprover-community/mathlib
 set_theory.ordinal.topology:
   mathlib4_file: Mathlib/SetTheory/Ordinal/Topology.lean
   mathlib4_pr: 2342
@@ -10850,7 +10865,12 @@ topology.continuous_function.ideals:
 topology.continuous_function.locally_constant:
   ported: false
 topology.continuous_function.ordered:
-  ported: false
+  mathlib4_file: Mathlib/Topology/ContinuousFunction/Ordered.lean
+  mathlib4_pr: 2448
+  ported: true
+  source:
+    commit: 84dc0bd6619acaea625086d6f53cb35cdd554219
+    repo: leanprover-community/mathlib
 topology.continuous_function.polynomial:
   ported: false
 topology.continuous_function.stone_weierstrass:
