@@ -821,7 +821,7 @@ category_theory.adjunction.reflective: 'No'
 category_theory.adjunction.whiskering: Yes mathlib4#2408 28aa996fc6fb4317f0083c4e6daf79878d81be33
 category_theory.arrow: Yes mathlib4#2315 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.balanced: Yes mathlib4#2313 32253a1a1071173b33dc7d6a218cf722c6feb514
-category_theory.bicategory.End: 'No'
+category_theory.bicategory.End: No mathlib4#2454 6abb6de90754c5613a3aab6261eea9e5c72d539d
 category_theory.bicategory.basic: Yes mathlib4#2126 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 category_theory.bicategory.coherence: 'No'
 category_theory.bicategory.coherence_tactic: 'No'

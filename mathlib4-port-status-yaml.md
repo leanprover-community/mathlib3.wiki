@@ -2807,7 +2807,12 @@ category_theory.balanced:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
     repo: leanprover-community/mathlib
 category_theory.bicategory.End:
+  mathlib4_file: Mathlib/CategoryTheory/Bicategory/End.lean
+  mathlib4_pr: 2454
   ported: false
+  source:
+    commit: 6abb6de90754c5613a3aab6261eea9e5c72d539d
+    repo: leanprover-community/mathlib
 category_theory.bicategory.basic:
   mathlib4_file: Mathlib/CategoryTheory/Bicategory/Basic.lean
   mathlib4_pr: 2126
