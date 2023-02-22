@@ -3761,7 +3761,7 @@ combinatorics.additive.energy:
 combinatorics.additive.pluennecke_ruzsa:
   mathlib4_file: Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean
   mathlib4_pr: 2433
-  ported: false
+  ported: true
   source:
     commit: 4aab2abced69a9e579b1e6dc2856ed3db48e2cbd
     repo: leanprover-community/mathlib

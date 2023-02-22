@@ -1138,7 +1138,7 @@ category_theory.with_terminal: 'No'
 category_theory.yoneda: Yes mathlib4#2299 369525b73f229ccd76a6ec0e0e0bf2be57599768
 combinatorics.additive.behrend: 'No'
 combinatorics.additive.energy: Yes mathlib4#1702 509de852e1de55e1efa8eacfa11df0823f26f226
-combinatorics.additive.pluennecke_ruzsa: No mathlib4#2433 4aab2abced69a9e579b1e6dc2856ed3db48e2cbd
+combinatorics.additive.pluennecke_ruzsa: Yes mathlib4#2433 4aab2abced69a9e579b1e6dc2856ed3db48e2cbd
 combinatorics.additive.ruzsa_covering: Yes mathlib4#2065 b363547b3113d350d053abdf2884e9850a56b205
 combinatorics.additive.salem_spencer: 'No'
 combinatorics.catalan: No please wait for mathlib3#16583
