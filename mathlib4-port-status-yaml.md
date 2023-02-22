@@ -3155,8 +3155,8 @@ category_theory.isomorphism:
     repo: leanprover-community/mathlib
 category_theory.isomorphism_classes:
   mathlib4_file: Mathlib/CategoryTheory/IsomorphismClasses.lean
-  mathlib4_pr: 2432
-  ported: false
+  mathlib4_pr: 2394
+  ported: true
   source:
     commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
     repo: leanprover-community/mathlib

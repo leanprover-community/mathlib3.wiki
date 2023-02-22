@@ -912,7 +912,7 @@ category_theory.idempotents.karoubi_karoubi: 'No'
 category_theory.idempotents.simplicial_object: 'No'
 category_theory.is_connected: 'No'
 category_theory.isomorphism: Yes mathlib4#749 8350c34a64b9bc3fc64335df8006bffcadc7baa6
-category_theory.isomorphism_classes: No mathlib4#2432 28aa996fc6fb4317f0083c4e6daf79878d81be33
+category_theory.isomorphism_classes: Yes mathlib4#2394 28aa996fc6fb4317f0083c4e6daf79878d81be33
 category_theory.lifting_properties.adjunction: No mathlib4#2381 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.lifting_properties.basic: Yes mathlib4#2325 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.limits.bicones: 'No'
