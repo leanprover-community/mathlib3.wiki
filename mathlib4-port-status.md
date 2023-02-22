@@ -910,7 +910,7 @@ category_theory.idempotents.homological_complex: 'No'
 category_theory.idempotents.karoubi: 'No'
 category_theory.idempotents.karoubi_karoubi: 'No'
 category_theory.idempotents.simplicial_object: 'No'
-category_theory.is_connected: 'No'
+category_theory.is_connected: No mathlib4#2443 024a4231815538ac739f52d08dd20a55da0d6b23
 category_theory.isomorphism: Yes mathlib4#749 8350c34a64b9bc3fc64335df8006bffcadc7baa6
 category_theory.isomorphism_classes: Yes mathlib4#2394 28aa996fc6fb4317f0083c4e6daf79878d81be33
 category_theory.lifting_properties.adjunction: No mathlib4#2381 32253a1a1071173b33dc7d6a218cf722c6feb514

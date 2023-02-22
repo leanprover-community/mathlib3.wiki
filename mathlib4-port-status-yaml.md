@@ -3155,7 +3155,12 @@ category_theory.idempotents.karoubi_karoubi:
 category_theory.idempotents.simplicial_object:
   ported: false
 category_theory.is_connected:
+  mathlib4_file: Mathlib/CategoryTheory/IsConnected.lean
+  mathlib4_pr: 2443
   ported: false
+  source:
+    commit: 024a4231815538ac739f52d08dd20a55da0d6b23
+    repo: leanprover-community/mathlib
 category_theory.isomorphism:
   mathlib4_file: Mathlib/CategoryTheory/Iso.lean
   mathlib4_pr: 749
