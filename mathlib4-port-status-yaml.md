@@ -10566,7 +10566,12 @@ topology.algebra.order.filter:
 topology.algebra.order.floor:
   ported: false
 topology.algebra.order.group:
+  mathlib4_file: Mathlib/Topology/Algebra/Order/Group.lean
+  mathlib4_pr: 2426
   ported: false
+  source:
+    commit: 84dc0bd6619acaea625086d6f53cb35cdd554219
+    repo: leanprover-community/mathlib
 topology.algebra.order.intermediate_value:
   mathlib4_file: Mathlib/Topology/Algebra/Order/IntermediateValue.lean
   mathlib4_pr: 2085
