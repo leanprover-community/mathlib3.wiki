@@ -1114,7 +1114,7 @@ category_theory.sites.subsheaf: 'No'
 category_theory.sites.surjective: 'No'
 category_theory.sites.types: 'No'
 category_theory.sites.whiskering: 'No'
-category_theory.skeletal: No mathlib4#2432 28aa996fc6fb4317f0083c4e6daf79878d81be33
+category_theory.skeletal: Yes mathlib4#2432 28aa996fc6fb4317f0083c4e6daf79878d81be33
 category_theory.structured_arrow: 'No'
 category_theory.subobject.basic: 'No'
 category_theory.subobject.comma: 'No'

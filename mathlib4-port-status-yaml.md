@@ -3698,7 +3698,7 @@ category_theory.sites.whiskering:
 category_theory.skeletal:
   mathlib4_file: Mathlib/CategoryTheory/Skeletal.lean
   mathlib4_pr: 2432
-  ported: false
+  ported: true
   source:
     commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
     repo: leanprover-community/mathlib
