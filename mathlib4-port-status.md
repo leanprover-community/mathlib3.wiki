@@ -1214,8 +1214,8 @@ computability.tm_to_partrec: 'No'
 computability.turing_machine: Yes mathlib4#2125 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 control.applicative: Yes mathlib4#798 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 control.basic: Yes mathlib4#588 08aeb33b5b693fb1392a7568ae2c0b253516535e
-control.bifunctor: No mathlib4#2439 dc1525fb3ef6eb4348fb1749c302d8abc303d34a  blocked
-  on @[higher_order] attr
+control.bifunctor: 'No mathlib4#2439 dc1525fb3ef6eb4348fb1749c302d8abc303d34a  blocked
+  on @[higher_order] attr: mathlib4#2438'
 control.bitraversable.basic: 'No'
 control.bitraversable.instances: 'No'
 control.bitraversable.lemmas: 'No'
@@ -2667,7 +2667,6 @@ set_theory.ordinal.arithmetic: Yes mathlib4#2271 f1e061e3caef3022f0daa99d670ecf2
 set_theory.ordinal.basic: Yes mathlib4#2217 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 set_theory.ordinal.cantor_normal_form: 'No'
 set_theory.ordinal.exponential: Yes mathlib4#2330 32253a1a1071173b33dc7d6a218cf722c6feb514
-  Just split `set_theory.ordinal.arithmetic`.
 set_theory.ordinal.fixed_point: Yes mathlib4#2416 bd9851ca476957ea4549eb19b40e7b5ade9428cc
 set_theory.ordinal.natural_ops: Yes mathlib4#2353 740acc0e6f9adf4423f92a485d0456fc271482da
 set_theory.ordinal.notation: 'No'

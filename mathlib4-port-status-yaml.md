@@ -4159,7 +4159,7 @@ control.basic:
     repo: leanprover-community/mathlib
 control.bifunctor:
   comment:
-    message: ' blocked on @[higher_order] attr'
+    message: ' blocked on @[higher_order] attr: mathlib4#2438'
   mathlib4_file: Mathlib/Control/Bifunctor.lean
   mathlib4_pr: 2439
   ported: false
@@ -10467,8 +10467,6 @@ set_theory.ordinal.basic:
 set_theory.ordinal.cantor_normal_form:
   ported: false
 set_theory.ordinal.exponential:
-  comment:
-    message: Just split `set_theory.ordinal.arithmetic`.
   mathlib4_file: Mathlib/SetTheory/Ordinal/Exponential.lean
   mathlib4_pr: 2330
   ported: true
