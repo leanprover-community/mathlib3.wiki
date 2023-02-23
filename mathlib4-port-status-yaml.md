@@ -2814,7 +2814,7 @@ category_theory.balanced:
 category_theory.bicategory.End:
   mathlib4_file: Mathlib/CategoryTheory/Bicategory/End.lean
   mathlib4_pr: 2454
-  ported: false
+  ported: true
   source:
     commit: 6abb6de90754c5613a3aab6261eea9e5c72d539d
     repo: leanprover-community/mathlib
@@ -3034,7 +3034,7 @@ category_theory.essential_image:
 category_theory.essentially_small:
   mathlib4_file: Mathlib/CategoryTheory/EssentiallySmall.lean
   mathlib4_pr: 2452
-  ported: false
+  ported: true
   source:
     commit: f7707875544ef1f81b32cb68c79e0e24e45a0e76
     repo: leanprover-community/mathlib
@@ -6519,7 +6519,7 @@ data.qpf.multivariate.constructions.const:
 data.qpf.multivariate.constructions.fix:
   mathlib4_file: Mathlib/Data/QPF/Multivariate/Constructions/Fix.lean
   mathlib4_pr: 2409
-  ported: false
+  ported: true
   source:
     commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
     repo: leanprover-community/mathlib

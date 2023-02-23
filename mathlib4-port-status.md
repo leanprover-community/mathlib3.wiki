@@ -821,7 +821,7 @@ category_theory.adjunction.reflective: 'No'
 category_theory.adjunction.whiskering: Yes mathlib4#2408 28aa996fc6fb4317f0083c4e6daf79878d81be33
 category_theory.arrow: Yes mathlib4#2315 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.balanced: Yes mathlib4#2313 32253a1a1071173b33dc7d6a218cf722c6feb514
-category_theory.bicategory.End: No mathlib4#2454 6abb6de90754c5613a3aab6261eea9e5c72d539d
+category_theory.bicategory.End: Yes mathlib4#2454 6abb6de90754c5613a3aab6261eea9e5c72d539d
 category_theory.bicategory.basic: Yes mathlib4#2126 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 category_theory.bicategory.coherence: 'No'
 category_theory.bicategory.coherence_tactic: 'No'
@@ -876,7 +876,7 @@ category_theory.epi_mono: Yes mathlib4#2292 48085f140e684306f9e7da907cd5932056d1
 category_theory.eq_to_hom: Yes mathlib4#2207 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.equivalence: Yes mathlib4#1287 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
 category_theory.essential_image: Yes mathlib4#1132 550b58538991c8977703fdeb7c9d51a5aa27df11
-category_theory.essentially_small: No mathlib4#2452 f7707875544ef1f81b32cb68c79e0e24e45a0e76
+category_theory.essentially_small: Yes mathlib4#2452 f7707875544ef1f81b32cb68c79e0e24e45a0e76
 category_theory.extensive: 'No'
 category_theory.filtered: 'No'
 category_theory.fin_category: Yes mathlib4#2423 c3019c79074b0619edb4b27553a91b2e82242395
@@ -1629,7 +1629,7 @@ data.qpf.multivariate.basic: Yes mathlib4#2223 dc6c365e751e34d100e80fe6e314c3c3e
 data.qpf.multivariate.constructions.cofix: No mathlib4#2444 f694c7dead66f5d4c80f446c796a5aad14707f0e
 data.qpf.multivariate.constructions.comp: Yes mathlib4#2228 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 data.qpf.multivariate.constructions.const: Yes mathlib4#2224 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
-data.qpf.multivariate.constructions.fix: No mathlib4#2409 28aa996fc6fb4317f0083c4e6daf79878d81be33
+data.qpf.multivariate.constructions.fix: Yes mathlib4#2409 28aa996fc6fb4317f0083c4e6daf79878d81be33
 data.qpf.multivariate.constructions.prj: Yes mathlib4#2226 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 data.qpf.multivariate.constructions.quot: Yes mathlib4#2227 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 data.qpf.multivariate.constructions.sigma: Yes mathlib4#2225 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
