@@ -4285,7 +4285,12 @@ data.W.basic:
     commit: 2445c98ae4b87eabebdde552593519b9b6dc350c
     repo: leanprover-community/mathlib
 data.W.cardinal:
+  mathlib4_file: Mathlib/Data/W/Cardinal.lean
+  mathlib4_pr: 2465
   ported: false
+  source:
+    commit: 6eeb941cf39066417a09b1bbc6e74761cadfcb1a
+    repo: leanprover-community/mathlib
 data.W.constructions:
   mathlib4_file: Mathlib/Data/W/Constructions.lean
   mathlib4_pr: 1961
