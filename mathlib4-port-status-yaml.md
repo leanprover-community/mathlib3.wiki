@@ -3525,7 +3525,12 @@ category_theory.monoidal.limits:
 category_theory.monoidal.linear:
   ported: false
 category_theory.monoidal.natural_transformation:
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/NaturalTransformation.lean
+  mathlib4_pr: 2466
   ported: false
+  source:
+    commit: d047eb4671130d5998b185e49a0443a0d2e9b191
+    repo: leanprover-community/mathlib
 category_theory.monoidal.of_chosen_finite_products:
   ported: false
 category_theory.monoidal.of_has_finite_products:
