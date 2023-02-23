@@ -3086,8 +3086,8 @@ category_theory.functor.currying:
     repo: leanprover-community/mathlib
 category_theory.functor.epi_mono:
   mathlib4_file: Mathlib/CategoryTheory/Functor/EpiMono.lean
-  mathlib4_pr: 2459
-  ported: false
+  mathlib4_pr: 2331
+  ported: true
   source:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
     repo: leanprover-community/mathlib
@@ -8221,7 +8221,7 @@ linear_algebra.lagrange:
 linear_algebra.linear_independent:
   mathlib4_file: Mathlib/LinearAlgebra/LinearIndependent.lean
   mathlib4_pr: 2436
-  ported: false
+  ported: true
   source:
     commit: 6d584f1709bedbed9175bd9350df46599bdd7213
     repo: leanprover-community/mathlib

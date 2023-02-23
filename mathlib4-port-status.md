@@ -885,7 +885,7 @@ category_theory.functor.basic: Yes mathlib4#749 8350c34a64b9bc3fc64335df8006bffc
 category_theory.functor.category: Yes mathlib4#749 8350c34a64b9bc3fc64335df8006bffcadc7baa6
 category_theory.functor.const: Yes mathlib4#2208 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.functor.currying: Yes mathlib4#2298 369525b73f229ccd76a6ec0e0e0bf2be57599768
-category_theory.functor.epi_mono: No mathlib4#2459 32253a1a1071173b33dc7d6a218cf722c6feb514
+category_theory.functor.epi_mono: Yes mathlib4#2331 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.functor.flat: 'No'
 category_theory.functor.fully_faithful: Yes mathlib4#846 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 category_theory.functor.functorial: Yes mathlib4#822 afad8e438d03f9d89da2914aa06cb4964ba87a18
@@ -2004,7 +2004,7 @@ linear_algebra.general_linear_group: Yes mathlib4#2035 2705404e701abc6b3127da906
 linear_algebra.invariant_basis_number: 'No'
 linear_algebra.isomorphisms: No mathlib4#2364 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 linear_algebra.lagrange: 'No'
-linear_algebra.linear_independent: No mathlib4#2436 6d584f1709bedbed9175bd9350df46599bdd7213
+linear_algebra.linear_independent: Yes mathlib4#2436 6d584f1709bedbed9175bd9350df46599bdd7213
 linear_algebra.linear_pmap: No mathlib4#2422 8709a597a377df3433d863887978b3d01a07c587
 linear_algebra.matrix.absolute_value: 'No'
 linear_algebra.matrix.adjugate: 'No'
