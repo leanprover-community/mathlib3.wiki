@@ -7364,7 +7364,7 @@ dynamics.fixed_points.topology:
 dynamics.flow:
   mathlib4_file: Mathlib/Dynamics/Flow.lean
   mathlib4_pr: 2451
-  ported: false
+  ported: true
   source:
     commit: 717c073262cd9d59b1a1dcda7e8ab570c5b63370
     repo: leanprover-community/mathlib
