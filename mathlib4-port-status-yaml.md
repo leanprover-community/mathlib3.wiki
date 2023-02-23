@@ -10410,7 +10410,12 @@ set_theory.cardinal.finite:
     commit: dde670c9a3f503647fd5bfdf1037bad526d3397a
     repo: leanprover-community/mathlib
 set_theory.cardinal.ordinal:
+  mathlib4_file: Mathlib/SetTheory/Cardinal/Ordinal.lean
+  mathlib4_pr: 2463
   ported: false
+  source:
+    commit: 40494fe75ecbd6d2ec61711baa630cf0a7b7d064
+    repo: leanprover-community/mathlib
 set_theory.cardinal.schroeder_bernstein:
   mathlib4_file: Mathlib/SetTheory/Cardinal/SchroederBernstein.lean
   mathlib4_pr: 1296
