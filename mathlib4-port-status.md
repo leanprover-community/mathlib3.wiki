@@ -1899,7 +1899,7 @@ group_theory.perm.cycle.type: 'No'
 group_theory.perm.fin: 'No'
 group_theory.perm.list: Yes mathlib4#1631 9003f28797c0664a49e4179487267c494477d853
 group_theory.perm.option: 'No'
-group_theory.perm.sign: 'No'
+group_theory.perm.sign: No mathlib4#2458 f694c7dead66f5d4c80f446c796a5aad14707f0e
 group_theory.perm.subgroup: Yes mathlib4#2086 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 group_theory.perm.support: Yes mathlib4#1614 9003f28797c0664a49e4179487267c494477d853
 group_theory.perm.via_embedding: Yes mathlib4#1163 9116dd6709f303dcf781632e15fdef382b0fc579

@@ -7822,7 +7822,12 @@ group_theory.perm.list:
 group_theory.perm.option:
   ported: false
 group_theory.perm.sign:
+  mathlib4_file: Mathlib/GroupTheory/Perm/Sign.lean
+  mathlib4_pr: 2458
   ported: false
+  source:
+    commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
+    repo: leanprover-community/mathlib
 group_theory.perm.subgroup:
   mathlib4_file: Mathlib/GroupTheory/Perm/Subgroup.lean
   mathlib4_pr: 2086
