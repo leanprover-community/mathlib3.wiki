@@ -2063,7 +2063,7 @@ linear_algebra.quadratic_form.prod: 'No'
 linear_algebra.quadratic_form.real: 'No'
 linear_algebra.quotient: Yes mathlib4#2286 48085f140e684306f9e7da907cd5932056d1aded
 linear_algebra.quotient_pi: No mathlib4#2378 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
-linear_algebra.ray: 'No'
+linear_algebra.ray: No mathlib4#2468 0f6670b8af2dff699de1c0b4b49039b31bc13c46
 linear_algebra.sesquilinear_form: 'No'
 linear_algebra.smodeq: 'No'
 linear_algebra.span: Yes mathlib4#2248 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
