@@ -892,7 +892,7 @@ category_theory.functor.functorial: Yes mathlib4#822 afad8e438d03f9d89da2914aa06
 category_theory.functor.hom: Yes mathlib4#2295 369525b73f229ccd76a6ec0e0e0bf2be57599768
 category_theory.functor.inv_isos: Yes mathlib4#2237 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.functor.left_derived: 'No'
-category_theory.functor.reflects_isomorphisms: 'No'
+category_theory.functor.reflects_isomorphisms: Yes mathlib4#2332 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.generator: 'No'
 category_theory.glue_data: 'No'
 category_theory.graded_object: 'No'

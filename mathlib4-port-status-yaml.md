@@ -3124,7 +3124,12 @@ category_theory.functor.inv_isos:
 category_theory.functor.left_derived:
   ported: false
 category_theory.functor.reflects_isomorphisms:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Functor/ReflectsIso.lean
+  mathlib4_pr: 2332
+  ported: true
+  source:
+    commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
+    repo: leanprover-community/mathlib
 category_theory.generator:
   ported: false
 category_theory.glue_data:
