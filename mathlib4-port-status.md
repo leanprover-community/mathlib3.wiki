@@ -1173,7 +1173,7 @@ combinatorics.set_family.lym: Yes mathlib4#1969 861a26926586cd46ff80264d121cdb6f
 combinatorics.set_family.shadow: Yes mathlib4#1938 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 combinatorics.simple_graph.acyclic: 'No'
 combinatorics.simple_graph.adj_matrix: 'No'
-combinatorics.simple_graph.basic: No mathlib4#1883 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+combinatorics.simple_graph.basic: No mathlib4#1883 db53863fb135228820ee0b08e8dce9349a3d911b
 combinatorics.simple_graph.clique: 'No'
 combinatorics.simple_graph.coloring: 'No'
 combinatorics.simple_graph.connectivity: 'No'

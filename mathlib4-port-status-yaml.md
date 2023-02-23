@@ -4020,7 +4020,7 @@ combinatorics.simple_graph.basic:
   mathlib4_pr: 1883
   ported: false
   source:
-    commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+    commit: db53863fb135228820ee0b08e8dce9349a3d911b
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.clique:
   ported: false
