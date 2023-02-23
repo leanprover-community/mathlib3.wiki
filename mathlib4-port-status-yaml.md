@@ -10518,7 +10518,12 @@ set_theory.ordinal.natural_ops:
     commit: 740acc0e6f9adf4423f92a485d0456fc271482da
     repo: leanprover-community/mathlib
 set_theory.ordinal.notation:
+  mathlib4_file: Mathlib/SetTheory/Ordinal/Notation.lean
+  mathlib4_pr: 2470
   ported: false
+  source:
+    commit: 9b2660e1b25419042c8da10bf411aa3c67f14383
+    repo: leanprover-community/mathlib
 set_theory.ordinal.principal:
   mathlib4_file: Mathlib/SetTheory/Ordinal/Principal.lean
   mathlib4_pr: 2442
