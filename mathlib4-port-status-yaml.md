@@ -3499,7 +3499,7 @@ category_theory.monoidal.free.coherence:
 category_theory.monoidal.functor:
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Functor.lean
   mathlib4_pr: 2445
-  ported: false
+  ported: true
   source:
     commit: 3d7987cda72abc473c7cdbbb075170e9ac620042
     repo: leanprover-community/mathlib
