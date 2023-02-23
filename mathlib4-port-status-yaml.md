@@ -10495,7 +10495,12 @@ set_theory.ordinal.basic:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
 set_theory.ordinal.cantor_normal_form:
+  mathlib4_file: Mathlib/SetTheory/Ordinal/CantorNormalForm.lean
+  mathlib4_pr: 2471
   ported: false
+  source:
+    commit: f1e061e3caef3022f0daa99d670ecf2c30e0b5c6
+    repo: leanprover-community/mathlib
 set_theory.ordinal.exponential:
   mathlib4_file: Mathlib/SetTheory/Ordinal/Exponential.lean
   mathlib4_pr: 2330
