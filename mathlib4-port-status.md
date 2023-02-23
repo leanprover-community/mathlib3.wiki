@@ -1889,7 +1889,7 @@ group_theory.is_free_group: Yes mathlib4#1889 f7fc89d5d5ff1db2d1242c7bb0e9062ce4
 group_theory.monoid_localization: Yes mathlib4#1777 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 group_theory.nielsen_schreier: 'No'
 group_theory.nilpotent: 'No'
-group_theory.noncomm_pi_coprod: No mathlib4#2449 6f9f36364eae3f42368b04858fd66d6d9ae730d8
+group_theory.noncomm_pi_coprod: Yes mathlib4#2449 6f9f36364eae3f42368b04858fd66d6d9ae730d8
 group_theory.order_of_element: Yes mathlib4#2279 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 group_theory.p_group: 'No'
 group_theory.perm.basic: Yes mathlib4#1105 b86832321b586c6ac23ef8cdef6a7a27e42b13bd

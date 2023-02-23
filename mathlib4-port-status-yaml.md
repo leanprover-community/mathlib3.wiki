@@ -7784,7 +7784,7 @@ group_theory.nilpotent:
 group_theory.noncomm_pi_coprod:
   mathlib4_file: Mathlib/GroupTheory/NoncommPiCoprod.lean
   mathlib4_pr: 2449
-  ported: false
+  ported: true
   source:
     commit: 6f9f36364eae3f42368b04858fd66d6d9ae730d8
     repo: leanprover-community/mathlib
