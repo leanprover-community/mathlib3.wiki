@@ -8226,7 +8226,7 @@ linear_algebra.linear_independent:
     commit: 6d584f1709bedbed9175bd9350df46599bdd7213
     repo: leanprover-community/mathlib
 linear_algebra.linear_pmap:
-  mathlib4_file: Mathlib/LinearAlgebra/LinearPmap.lean
+  mathlib4_file: Mathlib/LinearAlgebra/LinearPMap.lean
   mathlib4_pr: 2422
   ported: false
   source:
@@ -10412,7 +10412,7 @@ set_theory.cardinal.finite:
 set_theory.cardinal.ordinal:
   mathlib4_file: Mathlib/SetTheory/Cardinal/Ordinal.lean
   mathlib4_pr: 2463
-  ported: false
+  ported: true
   source:
     commit: 40494fe75ecbd6d2ec61711baa630cf0a7b7d064
     repo: leanprover-community/mathlib

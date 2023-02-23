@@ -2650,7 +2650,7 @@ set_theory.cardinal.cofinality: 'No'
 set_theory.cardinal.continuum: 'No'
 set_theory.cardinal.divisibility: 'No'
 set_theory.cardinal.finite: Yes mathlib4#2182 dde670c9a3f503647fd5bfdf1037bad526d3397a
-set_theory.cardinal.ordinal: No mathlib4#2463 40494fe75ecbd6d2ec61711baa630cf0a7b7d064
+set_theory.cardinal.ordinal: Yes mathlib4#2463 40494fe75ecbd6d2ec61711baa630cf0a7b7d064
 set_theory.cardinal.schroeder_bernstein: Yes mathlib4#1296 1e05171a5e8cf18d98d9cf7b207540acb044acae
 set_theory.game.basic: 'No'
 set_theory.game.birthday: 'No'
