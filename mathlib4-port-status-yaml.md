@@ -2793,7 +2793,7 @@ category_theory.adjunction.over:
 category_theory.adjunction.reflective:
   mathlib4_file: Mathlib/CategoryTheory/Adjunction/Reflective.lean
   mathlib4_pr: 2467
-  ported: false
+  ported: true
   source:
     commit: 239d882c4fb58361ee8b3b39fb2091320edef10a
     repo: leanprover-community/mathlib
