@@ -2777,7 +2777,7 @@ category_theory.adjunction.limits:
 category_theory.adjunction.mates:
   mathlib4_file: Mathlib/CategoryTheory/Adjunction/Mates.lean
   mathlib4_pr: 2455
-  ported: false
+  ported: true
   source:
     commit: cea27692b3fdeb328a2ddba6aabf181754543184
     repo: leanprover-community/mathlib
@@ -10433,7 +10433,7 @@ set_theory.cardinal.cofinality:
 set_theory.cardinal.continuum:
   mathlib4_file: Mathlib/SetTheory/Cardinal/Continuum.lean
   mathlib4_pr: 2474
-  ported: false
+  ported: true
   source:
     commit: 3d7987cda72abc473c7cdbbb075170e9ac620042
     repo: leanprover-community/mathlib
@@ -10514,7 +10514,7 @@ set_theory.ordinal.basic:
 set_theory.ordinal.cantor_normal_form:
   mathlib4_file: Mathlib/SetTheory/Ordinal/CantorNormalForm.lean
   mathlib4_pr: 2471
-  ported: false
+  ported: true
   source:
     commit: f1e061e3caef3022f0daa99d670ecf2c30e0b5c6
     repo: leanprover-community/mathlib

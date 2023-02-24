@@ -815,7 +815,7 @@ category_theory.adjunction.evaluation: 'No'
 category_theory.adjunction.fully_faithful: Yes mathlib4#2418 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
 category_theory.adjunction.lifting: 'No'
 category_theory.adjunction.limits: 'No'
-category_theory.adjunction.mates: No mathlib4#2455 cea27692b3fdeb328a2ddba6aabf181754543184
+category_theory.adjunction.mates: Yes mathlib4#2455 cea27692b3fdeb328a2ddba6aabf181754543184
 category_theory.adjunction.opposites: No mathlib4#2424 f3ee4628e2dc737653af924c41fa681abc2a4f4a
 category_theory.adjunction.over: 'No'
 category_theory.adjunction.reflective: No mathlib4#2467 239d882c4fb58361ee8b3b39fb2091320edef10a
@@ -2648,7 +2648,7 @@ ring_theory.witt_vector.verschiebung: 'No'
 ring_theory.witt_vector.witt_polynomial: 'No'
 set_theory.cardinal.basic: Yes mathlib4#2084 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 set_theory.cardinal.cofinality: 'No'
-set_theory.cardinal.continuum: No mathlib4#2474 3d7987cda72abc473c7cdbbb075170e9ac620042
+set_theory.cardinal.continuum: Yes mathlib4#2474 3d7987cda72abc473c7cdbbb075170e9ac620042
 set_theory.cardinal.divisibility: No mathlib4#2473 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 set_theory.cardinal.finite: Yes mathlib4#2182 dde670c9a3f503647fd5bfdf1037bad526d3397a
 set_theory.cardinal.ordinal: Yes mathlib4#2463 40494fe75ecbd6d2ec61711baa630cf0a7b7d064
@@ -2666,7 +2666,7 @@ set_theory.game.state: 'No'
 set_theory.lists: Yes mathlib4#1575 9003f28797c0664a49e4179487267c494477d853
 set_theory.ordinal.arithmetic: Yes mathlib4#2271 f1e061e3caef3022f0daa99d670ecf2c30e0b5c6
 set_theory.ordinal.basic: Yes mathlib4#2217 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
-set_theory.ordinal.cantor_normal_form: No mathlib4#2471 f1e061e3caef3022f0daa99d670ecf2c30e0b5c6
+set_theory.ordinal.cantor_normal_form: Yes mathlib4#2471 f1e061e3caef3022f0daa99d670ecf2c30e0b5c6
 set_theory.ordinal.exponential: Yes mathlib4#2330 32253a1a1071173b33dc7d6a218cf722c6feb514
 set_theory.ordinal.fixed_point: Yes mathlib4#2416 bd9851ca476957ea4549eb19b40e7b5ade9428cc
 set_theory.ordinal.natural_ops: Yes mathlib4#2353 740acc0e6f9adf4423f92a485d0456fc271482da
