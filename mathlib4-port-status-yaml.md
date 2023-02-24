@@ -10834,7 +10834,12 @@ topology.algebra.uniform_field:
 topology.algebra.uniform_filter_basis:
   ported: false
 topology.algebra.uniform_group:
+  mathlib4_file: Mathlib/Topology/Algebra/UniformGroup.lean
+  mathlib4_pr: 2480
   ported: false
+  source:
+    commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
+    repo: leanprover-community/mathlib
 topology.algebra.uniform_mul_action:
   ported: false
 topology.algebra.uniform_ring:
@@ -11488,7 +11493,7 @@ topology.uniform_space.cauchy:
     repo: leanprover-community/mathlib
 topology.uniform_space.compact:
   mathlib4_file: Mathlib/Topology/UniformSpace/Compact.lean
-  mathlib4_pr: 2472
+  mathlib4_pr: 2480
   ported: false
   source:
     commit: 735b22f8f9ff9792cf4212d7cb051c4c994bc685
