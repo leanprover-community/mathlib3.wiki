@@ -11469,7 +11469,7 @@ topology.tactic:
     should_port: false
   mathlib4_file: Mathlib/Topology/Tactic.lean
   mathlib4_pr: 2481
-  ported: false
+  ported: true
   source:
     commit: 79abf670d5f946912964c232736e97a761f29ebb
     repo: leanprover-community/mathlib

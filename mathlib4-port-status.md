@@ -2912,7 +2912,7 @@ topology.spectral.hom: Yes mathlib4#2127 4c19a16e4b705bf135cf9a80ac18fcc99c43851
 topology.stone_cech: Yes mathlib4#2147 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 topology.subset_properties: Yes mathlib4#1913 59694bd07f0a39c5beccba34bd9f413a160782bf
 topology.support: Yes mathlib4#2002 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
-topology.tactic: No mathlib4#2481 79abf670d5f946912964c232736e97a761f29ebb Contains
+topology.tactic: Yes mathlib4#2481 79abf670d5f946912964c232736e97a761f29ebb Contains
   the `continuity` tactic, which is now in `Tactic.Continuity`
 topology.tietze_extension: 'No'
 topology.uniform_space.absolute_value: Yes mathlib4#2044 2705404e701abc6b3127da906f40bae062a169c9
