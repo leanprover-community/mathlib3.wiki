@@ -10428,7 +10428,12 @@ set_theory.cardinal.cofinality:
 set_theory.cardinal.continuum:
   ported: false
 set_theory.cardinal.divisibility:
+  mathlib4_file: Mathlib/SetTheory/Cardinal/Divisibility.lean
+  mathlib4_pr: 2473
   ported: false
+  source:
+    commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
+    repo: leanprover-community/mathlib
 set_theory.cardinal.finite:
   mathlib4_file: Mathlib/SetTheory/Cardinal/Finite.lean
   mathlib4_pr: 2182
