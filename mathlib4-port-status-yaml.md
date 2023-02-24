@@ -11513,8 +11513,8 @@ topology.uniform_space.completion:
     repo: leanprover-community/mathlib
 topology.uniform_space.equicontinuity:
   mathlib4_file: Mathlib/Topology/UniformSpace/Equicontinuity.lean
-  mathlib4_pr: 2472
-  ported: false
+  mathlib4_pr: 2457
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
