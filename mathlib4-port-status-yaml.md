@@ -8250,7 +8250,7 @@ linear_algebra.linear_independent:
 linear_algebra.linear_pmap:
   mathlib4_file: Mathlib/LinearAlgebra/LinearPMap.lean
   mathlib4_pr: 2422
-  ported: false
+  ported: true
   source:
     commit: 8709a597a377df3433d863887978b3d01a07c587
     repo: leanprover-community/mathlib
