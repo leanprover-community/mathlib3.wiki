@@ -2917,7 +2917,7 @@ topology.uniform_space.absolute_value: Yes mathlib4#2044 2705404e701abc6b3127da9
 topology.uniform_space.abstract_completion: Yes mathlib4#2238 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.uniform_space.basic: Yes mathlib4#1993 59694bd07f0a39c5beccba34bd9f413a160782bf
 topology.uniform_space.cauchy: Yes mathlib4#2007 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
-topology.uniform_space.compact: 'No'
+topology.uniform_space.compact: No mathlib4#2472 735b22f8f9ff9792cf4212d7cb051c4c994bc685
 topology.uniform_space.compact_convergence: Yes mathlib4#2281 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.uniform_space.compare_reals: 'No'
 topology.uniform_space.complete_separated: Yes mathlib4#2063 b363547b3113d350d053abdf2884e9850a56b205

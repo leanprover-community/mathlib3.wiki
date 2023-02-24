@@ -11467,7 +11467,12 @@ topology.uniform_space.cauchy:
     commit: d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
     repo: leanprover-community/mathlib
 topology.uniform_space.compact:
+  mathlib4_file: Mathlib/Topology/UniformSpace/Compact.lean
+  mathlib4_pr: 2472
   ported: false
+  source:
+    commit: 735b22f8f9ff9792cf4212d7cb051c4c994bc685
+    repo: leanprover-community/mathlib
 topology.uniform_space.compact_convergence:
   mathlib4_file: Mathlib/Topology/UniformSpace/CompactConvergence.lean
   mathlib4_pr: 2281
