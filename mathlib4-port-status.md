@@ -2648,7 +2648,7 @@ ring_theory.witt_vector.verschiebung: 'No'
 ring_theory.witt_vector.witt_polynomial: 'No'
 set_theory.cardinal.basic: Yes mathlib4#2084 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 set_theory.cardinal.cofinality: 'No'
-set_theory.cardinal.continuum: 'No'
+set_theory.cardinal.continuum: No mathlib4#2474 3d7987cda72abc473c7cdbbb075170e9ac620042
 set_theory.cardinal.divisibility: No mathlib4#2473 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 set_theory.cardinal.finite: Yes mathlib4#2182 dde670c9a3f503647fd5bfdf1037bad526d3397a
 set_theory.cardinal.ordinal: Yes mathlib4#2463 40494fe75ecbd6d2ec61711baa630cf0a7b7d064
