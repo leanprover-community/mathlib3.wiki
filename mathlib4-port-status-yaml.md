@@ -2600,6 +2600,8 @@ analysis.normed_space.star.matrix:
   ported: false
 analysis.normed_space.star.mul:
   ported: false
+analysis.normed_space.star.multiplier:
+  ported: false
 analysis.normed_space.star.spectrum:
   ported: false
 analysis.normed_space.triv_sq_zero_ext:
