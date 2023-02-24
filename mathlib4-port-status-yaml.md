@@ -10429,7 +10429,12 @@ set_theory.cardinal.basic:
     commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
     repo: leanprover-community/mathlib
 set_theory.cardinal.cofinality:
+  mathlib4_file: Mathlib/SetTheory/Cardinal/Cofinality.lean
+  mathlib4_pr: 2479
   ported: false
+  source:
+    commit: bb168510ef455e9280a152e7f31673cabd3d7496
+    repo: leanprover-community/mathlib
 set_theory.cardinal.continuum:
   mathlib4_file: Mathlib/SetTheory/Cardinal/Continuum.lean
   mathlib4_pr: 2474
