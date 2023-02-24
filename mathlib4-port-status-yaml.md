@@ -4033,12 +4033,7 @@ combinatorics.simple_graph.acyclic:
 combinatorics.simple_graph.adj_matrix:
   ported: false
 combinatorics.simple_graph.basic:
-  mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Basic.lean
-  mathlib4_pr: 1883
   ported: false
-  source:
-    commit: db53863fb135228820ee0b08e8dce9349a3d911b
-    repo: leanprover-community/mathlib
 combinatorics.simple_graph.clique:
   ported: false
 combinatorics.simple_graph.coloring:
