@@ -1239,7 +1239,7 @@ control.traversable.lemmas: Yes mathlib4#948 3342d1b2178381196f818146ff79bc0e7cc
 control.ulift: Yes mathlib4#638 99e8971dc62f1f7ecf693d75e75fbbabd55849de
 control.uliftable: 'No'
 data.W.basic: Yes mathlib4#1743 2445c98ae4b87eabebdde552593519b9b6dc350c
-data.W.cardinal: No mathlib4#2465 6eeb941cf39066417a09b1bbc6e74761cadfcb1a
+data.W.cardinal: Yes mathlib4#2465 6eeb941cf39066417a09b1bbc6e74761cadfcb1a
 data.W.constructions: Yes mathlib4#1961 861a26926586cd46ff80264d121cdb6fa0e35cc1
 data.analysis.filter: Yes mathlib4#1918 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.analysis.topology: Yes mathlib4#2399 28aa996fc6fb4317f0083c4e6daf79878d81be33

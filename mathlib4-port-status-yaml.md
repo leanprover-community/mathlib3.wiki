@@ -4309,7 +4309,7 @@ data.W.basic:
 data.W.cardinal:
   mathlib4_file: Mathlib/Data/W/Cardinal.lean
   mathlib4_pr: 2465
-  ported: false
+  ported: true
   source:
     commit: 6eeb941cf39066417a09b1bbc6e74761cadfcb1a
     repo: leanprover-community/mathlib
