@@ -1669,7 +1669,7 @@ data.real.ereal: No please wait for mathlib#18481
 data.real.golden_ratio: 'No'
 data.real.hyperreal: 'No'
 data.real.irrational: 'No'
-data.real.nnreal: Yes mathlib4#2234 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+data.real.nnreal: Yes mathlib4#2234 b2ff9a3d7a15fd5b0f060b135421d6a89a999c2f
 data.real.pi.bounds: 'No'
 data.real.pi.leibniz: 'No'
 data.real.pi.wallis: 'No'

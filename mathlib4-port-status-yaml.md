@@ -6762,7 +6762,7 @@ data.real.nnreal:
   mathlib4_pr: 2234
   ported: true
   source:
-    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    commit: b2ff9a3d7a15fd5b0f060b135421d6a89a999c2f
     repo: leanprover-community/mathlib
 data.real.pi.bounds:
   ported: false
