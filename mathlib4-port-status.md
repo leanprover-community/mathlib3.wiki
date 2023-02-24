@@ -2928,7 +2928,7 @@ topology.uniform_space.matrix: 'No'
 topology.uniform_space.pi: Yes mathlib4#2048 2705404e701abc6b3127da906f40bae062a169c9
 topology.uniform_space.separation: Yes mathlib4#2014 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 topology.uniform_space.uniform_convergence: Yes mathlib4#2051 2705404e701abc6b3127da906f40bae062a169c9
-topology.uniform_space.uniform_convergence_topology: No mathlib4#2457 98e83c3d541c77cdb7da20d79611a780ff8e7d90
+topology.uniform_space.uniform_convergence_topology: Yes mathlib4#2159 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 topology.uniform_space.uniform_embedding: Yes mathlib4#2038 2705404e701abc6b3127da906f40bae062a169c9
 topology.unit_interval: 'No'
 topology.urysohns_bounded: 'No'

@@ -11540,8 +11540,8 @@ topology.uniform_space.uniform_convergence:
     repo: leanprover-community/mathlib
 topology.uniform_space.uniform_convergence_topology:
   mathlib4_file: Mathlib/Topology/UniformSpace/UniformConvergenceTopology.lean
-  mathlib4_pr: 2457
-  ported: false
+  mathlib4_pr: 2159
+  ported: true
   source:
     commit: 98e83c3d541c77cdb7da20d79611a780ff8e7d90
     repo: leanprover-community/mathlib
