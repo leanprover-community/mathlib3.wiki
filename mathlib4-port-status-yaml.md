@@ -3233,8 +3233,8 @@ category_theory.limits.cone_category:
   ported: false
 category_theory.limits.cones:
   mathlib4_file: Mathlib/CategoryTheory/Limits/Cones.lean
-  mathlib4_pr: 2459
-  ported: false
+  mathlib4_pr: 2337
+  ported: true
   source:
     commit: 740acc0e6f9adf4423f92a485d0456fc271482da
     repo: leanprover-community/mathlib

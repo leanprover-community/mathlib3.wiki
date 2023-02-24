@@ -921,7 +921,7 @@ category_theory.limits.colimit_limit: 'No'
 category_theory.limits.comma: 'No'
 category_theory.limits.concrete_category: 'No'
 category_theory.limits.cone_category: 'No'
-category_theory.limits.cones: No mathlib4#2459 740acc0e6f9adf4423f92a485d0456fc271482da
+category_theory.limits.cones: Yes mathlib4#2337 740acc0e6f9adf4423f92a485d0456fc271482da
 category_theory.limits.connected: 'No'
 category_theory.limits.constructions.binary_products: 'No'
 category_theory.limits.constructions.epi_mono: 'No'
