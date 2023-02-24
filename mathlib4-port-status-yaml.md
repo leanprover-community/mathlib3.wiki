@@ -6834,7 +6834,7 @@ data.set.basic:
   mathlib4_pr: 892
   ported: true
   source:
-    commit: b86832321b586c6ac23ef8cdef6a7a27e42b13bd
+    commit: b875cbb7f2aa2b4c685aaa2f99705689c95322ad
     repo: leanprover-community/mathlib
 data.set.bool_indicator:
   mathlib4_file: Mathlib/Data/Set/BoolIndicator.lean
