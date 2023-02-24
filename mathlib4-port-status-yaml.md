@@ -7564,6 +7564,8 @@ geometry.manifold.smooth_manifold_with_corners:
   ported: false
 geometry.manifold.tangent_bundle:
   ported: false
+geometry.manifold.vector_bundle:
+  ported: false
 geometry.manifold.whitney_embedding:
   ported: false
 group_theory.abelianization:
