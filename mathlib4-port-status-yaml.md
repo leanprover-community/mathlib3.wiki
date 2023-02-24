@@ -10077,6 +10077,8 @@ ring_theory.dedekind_domain.dvr:
   ported: false
 ring_theory.dedekind_domain.factorization:
   ported: false
+ring_theory.dedekind_domain.finite_adele_ring:
+  ported: false
 ring_theory.dedekind_domain.ideal:
   ported: false
 ring_theory.dedekind_domain.integral_closure:
