@@ -2837,10 +2837,15 @@ category_theory.bicategory.coherence:
 category_theory.bicategory.coherence_tactic:
   ported: false
 category_theory.bicategory.free:
+  mathlib4_file: Mathlib/CategoryTheory/Bicategory/Free.lean
+  mathlib4_pr: 2482
   ported: false
+  source:
+    commit: 3d7987cda72abc473c7cdbbb075170e9ac620042
+    repo: leanprover-community/mathlib
 category_theory.bicategory.functor:
   mathlib4_file: Mathlib/CategoryTheory/Bicategory/Functor.lean
-  mathlib4_pr: 2301
+  mathlib4_pr: 2482
   ported: false
   source:
     commit: 369525b73f229ccd76a6ec0e0e0bf2be57599768
