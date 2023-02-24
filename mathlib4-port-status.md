@@ -1192,7 +1192,7 @@ combinatorics.simple_graph.regularity.bound: 'No'
 combinatorics.simple_graph.regularity.energy: 'No'
 combinatorics.simple_graph.regularity.equitabilise: Yes mathlib4#2087 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 combinatorics.simple_graph.regularity.uniform: 'No'
-combinatorics.simple_graph.strongly_regular: 'No'
+combinatorics.simple_graph.strongly_regular: No mathlib4#2476 2b35fc7bea4640cb75e477e83f32fbd538920822
 combinatorics.simple_graph.subgraph: 'No'
 combinatorics.simple_graph.trails: 'No'
 combinatorics.simple_graph.triangle.basic: 'No'

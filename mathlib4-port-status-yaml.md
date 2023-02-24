@@ -4074,7 +4074,12 @@ combinatorics.simple_graph.regularity.equitabilise:
 combinatorics.simple_graph.regularity.uniform:
   ported: false
 combinatorics.simple_graph.strongly_regular:
+  mathlib4_file: Mathlib/Combinatorics/SimpleGraph/StronglyRegular.lean
+  mathlib4_pr: 2476
   ported: false
+  source:
+    commit: 2b35fc7bea4640cb75e477e83f32fbd538920822
+    repo: leanprover-community/mathlib
 combinatorics.simple_graph.subgraph:
   ported: false
 combinatorics.simple_graph.trails:
