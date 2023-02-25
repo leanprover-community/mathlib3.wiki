@@ -1665,7 +1665,7 @@ data.real.cau_seq: Yes mathlib4#1124 9116dd6709f303dcf781632e15fdef382b0fc579
 data.real.cau_seq_completion: Yes mathlib4#1440 40acfb6aa7516ffe6f91136691df012a64683390
 data.real.conjugate_exponents: No mathlib4#2411 bd9851ca476957ea4549eb19b40e7b5ade9428cc
 data.real.enat_ennreal: 'No'
-data.real.ennreal: No mathlib4#2425 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
+data.real.ennreal: No mathlib4#2425 afdb4fa3b32d41106a4a09b371ce549ad7958abd
 data.real.ereal: No please wait for mathlib#18481
 data.real.golden_ratio: 'No'
 data.real.hyperreal: 'No'
@@ -2300,6 +2300,7 @@ number_theory.padics.padic_numbers: 'No'
 number_theory.padics.padic_val: 'No'
 number_theory.padics.ring_homs: 'No'
 number_theory.pell: 'No'
+number_theory.pell_general: 'No'
 number_theory.prime_counting: 'No'
 number_theory.primes_congruent_one: 'No'
 number_theory.primorial: Yes mathlib4#2137 0a0ec35061ed9960bf0e7ffb0335f44447b58977

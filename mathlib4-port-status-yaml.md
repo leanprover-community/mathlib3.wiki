@@ -6782,7 +6782,7 @@ data.real.ennreal:
   mathlib4_pr: 2425
   ported: false
   source:
-    commit: 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
+    commit: afdb4fa3b32d41106a4a09b371ce549ad7958abd
     repo: leanprover-community/mathlib
 data.real.ereal:
   comment:
@@ -9128,6 +9128,8 @@ number_theory.padics.padic_val:
 number_theory.padics.ring_homs:
   ported: false
 number_theory.pell:
+  ported: false
+number_theory.pell_general:
   ported: false
 number_theory.prime_counting:
   ported: false
