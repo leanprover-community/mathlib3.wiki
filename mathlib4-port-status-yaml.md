@@ -190,7 +190,7 @@ algebra.big_operators.order:
   mathlib4_pr: 1673
   ported: true
   source:
-    commit: 509de852e1de55e1efa8eacfa11df0823f26f226
+    commit: afdb4fa3b32d41106a4a09b371ce549ad7958abd
     repo: leanprover-community/mathlib
 algebra.big_operators.pi:
   mathlib4_file: Mathlib/Algebra/BigOperators/Pi.lean
@@ -1517,7 +1517,7 @@ algebra.order.monoid.with_top:
   mathlib4_pr: 902
   ported: true
   source:
-    commit: e7e2ba8aa216a5833b5ed85a93317263711a36b5
+    commit: afdb4fa3b32d41106a4a09b371ce549ad7958abd
     repo: leanprover-community/mathlib
 algebra.order.monoid.with_zero.basic:
   mathlib4_file: Mathlib/Algebra/Order/Monoid/WithZero/Basic.lean
@@ -1638,7 +1638,7 @@ algebra.order.ring.with_top:
   mathlib4_pr: 976
   ported: true
   source:
-    commit: e7e2ba8aa216a5833b5ed85a93317263711a36b5
+    commit: afdb4fa3b32d41106a4a09b371ce549ad7958abd
     repo: leanprover-community/mathlib
 algebra.order.smul:
   mathlib4_file: Mathlib/Algebra/Order/SMul.lean
@@ -1673,7 +1673,7 @@ algebra.order.sub.with_top:
   mathlib4_pr: 932
   ported: true
   source:
-    commit: 10b4e499f43088dd3bb7b5796184ad5216648ab1
+    commit: afdb4fa3b32d41106a4a09b371ce549ad7958abd
     repo: leanprover-community/mathlib
 algebra.order.to_interval_mod:
   comment:
@@ -5420,7 +5420,7 @@ data.list.big_operators.basic:
   mathlib4_pr: 1380
   ported: true
   source:
-    commit: 47adfab39a11a072db552f47594bf8ed2cf8a722
+    commit: 6c5f73fd6f6cc83122788a80a27cdd54663609f4
     repo: leanprover-community/mathlib
 data.list.big_operators.lemmas:
   mathlib4_file: Mathlib/Data/List/BigOperators/Lemmas.lean
@@ -9954,7 +9954,7 @@ order.with_bot:
   mathlib4_pr: 777
   ported: true
   source:
-    commit: 995b47e555f1b6297c7cf16855f1023e355219fb
+    commit: afdb4fa3b32d41106a4a09b371ce549ad7958abd
     repo: leanprover-community/mathlib
 order.zorn:
   mathlib4_file: Mathlib/Order/Zorn.lean
