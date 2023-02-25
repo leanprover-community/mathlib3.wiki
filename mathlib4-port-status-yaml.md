@@ -4106,11 +4106,21 @@ combinatorics.simple_graph.strongly_regular:
     commit: 2b35fc7bea4640cb75e477e83f32fbd538920822
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.subgraph:
+  mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Subgraph.lean
+  mathlib4_pr: 2495
   ported: false
+  source:
+    commit: d6e84a0d3db8910c99b3aa0c56be88fa8bab6f80
+    repo: leanprover-community/mathlib
 combinatorics.simple_graph.trails:
   ported: false
 combinatorics.simple_graph.triangle.basic:
+  mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Triangle/Basic.lean
+  mathlib4_pr: 2494
   ported: false
+  source:
+    commit: cd7f0626a0b04be1dda223a26123313514a55fb4
+    repo: leanprover-community/mathlib
 combinatorics.young.semistandard_tableau:
   mathlib4_file: Mathlib/Combinatorics/Young/SemistandardTableau.lean
   mathlib4_pr: 2067
