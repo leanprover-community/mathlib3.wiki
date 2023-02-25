@@ -7418,7 +7418,12 @@ dynamics.minimal:
     commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
     repo: leanprover-community/mathlib
 dynamics.omega_limit:
+  mathlib4_file: Mathlib/Dynamics/OmegaLimit.lean
+  mathlib4_pr: 2490
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 dynamics.periodic_pts:
   mathlib4_file: Mathlib/Dynamics/PeriodicPts.lean
   mathlib4_pr: 1887
