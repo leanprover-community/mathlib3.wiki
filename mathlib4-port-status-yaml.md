@@ -2403,6 +2403,8 @@ analysis.fourier.add_circle:
   ported: false
 analysis.fourier.fourier_transform:
   ported: false
+analysis.fourier.poisson_summation:
+  ported: false
 analysis.fourier.riemann_lebesgue_lemma:
   ported: false
 analysis.hofer:
