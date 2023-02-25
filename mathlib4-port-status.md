@@ -1179,7 +1179,7 @@ combinatorics.simple_graph.clique: No mathlib4#2489 cd7f0626a0b04be1dda223a26123
 combinatorics.simple_graph.coloring: 'No'
 combinatorics.simple_graph.connectivity: 'No'
 combinatorics.simple_graph.degree_sum: 'No'
-combinatorics.simple_graph.density: 'No'
+combinatorics.simple_graph.density: No mathlib4#2492 a4ec43f53b0bd44c697bcc3f5a62edd56f269ef1
 combinatorics.simple_graph.ends.defs: 'No'
 combinatorics.simple_graph.ends.properties: 'No'
 combinatorics.simple_graph.hasse: 'No'

@@ -4058,7 +4058,12 @@ combinatorics.simple_graph.connectivity:
 combinatorics.simple_graph.degree_sum:
   ported: false
 combinatorics.simple_graph.density:
+  mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Density.lean
+  mathlib4_pr: 2492
   ported: false
+  source:
+    commit: a4ec43f53b0bd44c697bcc3f5a62edd56f269ef1
+    repo: leanprover-community/mathlib
 combinatorics.simple_graph.ends.defs:
   ported: false
 combinatorics.simple_graph.ends.properties:
