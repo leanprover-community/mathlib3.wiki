@@ -10705,7 +10705,12 @@ topology.algebra.group_with_zero:
     commit: 48085f140e684306f9e7da907cd5932056d1aded
     repo: leanprover-community/mathlib
 topology.algebra.infinite_sum.basic:
+  mathlib4_file: Mathlib/Topology/Algebra/InfiniteSum/Basic.lean
+  mathlib4_pr: 2500
   ported: false
+  source:
+    commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
+    repo: leanprover-community/mathlib
 topology.algebra.infinite_sum.module:
   ported: false
 topology.algebra.infinite_sum.order:
@@ -10893,7 +10898,7 @@ topology.algebra.uniform_filter_basis:
   ported: false
 topology.algebra.uniform_group:
   mathlib4_file: Mathlib/Topology/Algebra/UniformGroup.lean
-  mathlib4_pr: 2499
+  mathlib4_pr: 2500
   ported: false
   source:
     commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4

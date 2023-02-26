@@ -2700,7 +2700,7 @@ topology.algebra.group.basic: Yes mathlib4#2267 dc6c365e751e34d100e80fe6e314c3c3
 topology.algebra.group.compact: Yes mathlib4#2420 f2ce6086713c78a7f880485f7917ea547a215982
 topology.algebra.group_completion: 'No'
 topology.algebra.group_with_zero: Yes mathlib4#2288 48085f140e684306f9e7da907cd5932056d1aded
-topology.algebra.infinite_sum.basic: 'No'
+topology.algebra.infinite_sum.basic: No mathlib4#2500 32253a1a1071173b33dc7d6a218cf722c6feb514
 topology.algebra.infinite_sum.module: 'No'
 topology.algebra.infinite_sum.order: 'No'
 topology.algebra.infinite_sum.real: 'No'
@@ -2746,7 +2746,7 @@ topology.algebra.star_subalgebra: 'No'
 topology.algebra.uniform_convergence: 'No'
 topology.algebra.uniform_field: 'No'
 topology.algebra.uniform_filter_basis: 'No'
-topology.algebra.uniform_group: No mathlib4#2499 bcfa726826abd57587355b4b5b7e78ad6527b7e4
+topology.algebra.uniform_group: No mathlib4#2500 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.algebra.uniform_mul_action: No mathlib4#2499 70fd9563a21e7b963887c9360bd29b2393e6225a
 topology.algebra.uniform_ring: 'No'
 topology.algebra.valuation: 'No'
