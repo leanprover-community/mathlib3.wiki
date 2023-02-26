@@ -10893,13 +10893,18 @@ topology.algebra.uniform_filter_basis:
   ported: false
 topology.algebra.uniform_group:
   mathlib4_file: Mathlib/Topology/Algebra/UniformGroup.lean
-  mathlib4_pr: 2480
+  mathlib4_pr: 2499
   ported: false
   source:
     commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
     repo: leanprover-community/mathlib
 topology.algebra.uniform_mul_action:
+  mathlib4_file: Mathlib/Topology/Algebra/UniformMulAction.lean
+  mathlib4_pr: 2499
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 topology.algebra.uniform_ring:
   ported: false
 topology.algebra.valuation:

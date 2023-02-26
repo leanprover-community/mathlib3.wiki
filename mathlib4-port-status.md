@@ -2746,8 +2746,8 @@ topology.algebra.star_subalgebra: 'No'
 topology.algebra.uniform_convergence: 'No'
 topology.algebra.uniform_field: 'No'
 topology.algebra.uniform_filter_basis: 'No'
-topology.algebra.uniform_group: No mathlib4#2480 bcfa726826abd57587355b4b5b7e78ad6527b7e4
-topology.algebra.uniform_mul_action: 'No'
+topology.algebra.uniform_group: No mathlib4#2499 bcfa726826abd57587355b4b5b7e78ad6527b7e4
+topology.algebra.uniform_mul_action: No mathlib4#2499 70fd9563a21e7b963887c9360bd29b2393e6225a
 topology.algebra.uniform_ring: 'No'
 topology.algebra.valuation: 'No'
 topology.algebra.valued_field: 'No'
