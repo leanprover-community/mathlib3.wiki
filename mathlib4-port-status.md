@@ -2301,7 +2301,7 @@ number_theory.padics.padic_numbers: 'No'
 number_theory.padics.padic_val: 'No'
 number_theory.padics.ring_homs: 'No'
 number_theory.pell: 'No'
-number_theory.pell_general: 'No'
+number_theory.pell_matiyasevic: 'No'
 number_theory.prime_counting: 'No'
 number_theory.primes_congruent_one: 'No'
 number_theory.primorial: Yes mathlib4#2137 0a0ec35061ed9960bf0e7ffb0335f44447b58977

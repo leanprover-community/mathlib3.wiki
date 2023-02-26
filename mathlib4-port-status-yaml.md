@@ -9139,7 +9139,7 @@ number_theory.padics.ring_homs:
   ported: false
 number_theory.pell:
   ported: false
-number_theory.pell_general:
+number_theory.pell_matiyasevic:
   ported: false
 number_theory.prime_counting:
   ported: false
