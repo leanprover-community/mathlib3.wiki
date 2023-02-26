@@ -5740,6 +5740,8 @@ data.matrix.dmatrix:
   source:
     commit: 9003f28797c0664a49e4179487267c494477d853
     repo: leanprover-community/mathlib
+data.matrix.dual_number:
+  ported: false
 data.matrix.hadamard:
   ported: false
 data.matrix.kronecker:

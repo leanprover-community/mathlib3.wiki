@@ -1459,6 +1459,7 @@ data.matrix.basis: 'No'
 data.matrix.block: 'No'
 data.matrix.char_p: 'No'
 data.matrix.dmatrix: Yes mathlib4#1605 9003f28797c0664a49e4179487267c494477d853
+data.matrix.dual_number: 'No'
 data.matrix.hadamard: 'No'
 data.matrix.kronecker: 'No'
 data.matrix.notation: 'No'
