@@ -1036,7 +1036,7 @@ category_theory.monoidal.free.basic: 'No'
 category_theory.monoidal.free.coherence: 'No'
 category_theory.monoidal.functor: Yes mathlib4#2445 3d7987cda72abc473c7cdbbb075170e9ac620042
 category_theory.monoidal.functor_category: 'No'
-category_theory.monoidal.functorial: 'No'
+category_theory.monoidal.functorial: No mathlib4#2504 73dd4b5411ec8fafb18a9d77c9c826907730af80
 category_theory.monoidal.internal.Module: 'No'
 category_theory.monoidal.internal.functor_category: 'No'
 category_theory.monoidal.internal.limits: 'No'

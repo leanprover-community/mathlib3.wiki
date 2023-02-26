@@ -3530,7 +3530,12 @@ category_theory.monoidal.functor:
 category_theory.monoidal.functor_category:
   ported: false
 category_theory.monoidal.functorial:
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Functorial.lean
+  mathlib4_pr: 2504
   ported: false
+  source:
+    commit: 73dd4b5411ec8fafb18a9d77c9c826907730af80
+    repo: leanprover-community/mathlib
 category_theory.monoidal.internal.Module:
   ported: false
 category_theory.monoidal.internal.functor_category:
