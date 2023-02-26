@@ -3299,14 +3299,14 @@ category_theory.limits.functor_category:
     repo: leanprover-community/mathlib
 category_theory.limits.has_limits:
   mathlib4_file: Mathlib/CategoryTheory/Limits/HasLimits.lean
-  mathlib4_pr: 2496
+  mathlib4_pr: 2507
   ported: false
   source:
     commit: 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
     repo: leanprover-community/mathlib
 category_theory.limits.is_limit:
   mathlib4_file: Mathlib/CategoryTheory/Limits/IsLimit.lean
-  mathlib4_pr: 2496
+  mathlib4_pr: 2507
   ported: false
   source:
     commit: 740acc0e6f9adf4423f92a485d0456fc271482da
@@ -3366,7 +3366,12 @@ category_theory.limits.preserves.shapes.zero:
 category_theory.limits.presheaf:
   ported: false
 category_theory.limits.shapes.binary_products:
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/BinaryProducts.lean
+  mathlib4_pr: 2507
   ported: false
+  source:
+    commit: fec1d95fc61c750c1ddbb5b1f7f48b8e811a80d7
+    repo: leanprover-community/mathlib
 category_theory.limits.shapes.biproducts:
   ported: false
 category_theory.limits.shapes.comm_sq:
@@ -3420,7 +3425,7 @@ category_theory.limits.shapes.strong_epi:
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.terminal:
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Terminal.lean
-  mathlib4_pr: 2496
+  mathlib4_pr: 2507
   ported: false
   source:
     commit: 239d882c4fb58361ee8b3b39fb2091320edef10a
@@ -3606,7 +3611,7 @@ category_theory.opposites:
     repo: leanprover-community/mathlib
 category_theory.over:
   mathlib4_file: Mathlib/CategoryTheory/Over.lean
-  mathlib4_pr: 2496
+  mathlib4_pr: 2507
   ported: false
   source:
     commit: 8a318021995877a44630c898d0b2bc376fceef3b
@@ -3768,7 +3773,7 @@ category_theory.skeletal:
     repo: leanprover-community/mathlib
 category_theory.structured_arrow:
   mathlib4_file: Mathlib/CategoryTheory/StructuredArrow.lean
-  mathlib4_pr: 2496
+  mathlib4_pr: 2507
   ported: false
   source:
     commit: fef8efdf78f223294c34a41875923ab1272322d4
