@@ -6779,7 +6779,7 @@ data.real.enat_ennreal:
   ported: false
 data.real.ennreal:
   mathlib4_file: Mathlib/Data/Real/ENNReal.lean
-  mathlib4_pr: 2425
+  mathlib4_pr: 2501
   ported: false
   source:
     commit: afdb4fa3b32d41106a4a09b371ce549ad7958abd
@@ -6787,7 +6787,12 @@ data.real.ennreal:
 data.real.ereal:
   comment:
     message: please wait for mathlib#18481
+  mathlib4_file: Mathlib/Data/Real/EReal.lean
+  mathlib4_pr: 2501
   ported: false
+  source:
+    commit: afdb4fa3b32d41106a4a09b371ce549ad7958abd
+    repo: leanprover-community/mathlib
 data.real.golden_ratio:
   ported: false
 data.real.hyperreal:
