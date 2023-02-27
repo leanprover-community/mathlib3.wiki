@@ -6808,7 +6808,7 @@ data.real.conjugate_exponents:
     commit: bd9851ca476957ea4549eb19b40e7b5ade9428cc
     repo: leanprover-community/mathlib
 data.real.enat_ennreal:
-  mathlib4_file: Mathlib/Data/Real/EnatENNReal.lean
+  mathlib4_file: Mathlib/Data/Real/ENatENNReal.lean
   mathlib4_pr: 2529
   ported: false
   source:
