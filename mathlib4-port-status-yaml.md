@@ -7935,7 +7935,7 @@ group_theory.perm.list:
 group_theory.perm.option:
   mathlib4_file: Mathlib/GroupTheory/Perm/Option.lean
   mathlib4_pr: 2523
-  ported: false
+  ported: true
   source:
     commit: c3019c79074b0619edb4b27553a91b2e82242395
     repo: leanprover-community/mathlib
