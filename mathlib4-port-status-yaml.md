@@ -5445,7 +5445,7 @@ data.list.basic:
   mathlib4_pr: null
   ported: true
   source:
-    commit: cf9386b56953fb40904843af98b7a80757bbe7f9
+    commit: 1447cae870f372074e480de1acbeb51de0077698
     repo: leanprover-community/mathlib
 data.list.big_operators.basic:
   mathlib4_file: Mathlib/Data/List/BigOperators/Basic.lean
@@ -5543,7 +5543,7 @@ data.list.infix:
   mathlib4_pr: 1350
   ported: true
   source:
-    commit: 6d0adfa76594f304b4650d098273d4366edeb61b
+    commit: 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
     repo: leanprover-community/mathlib
 data.list.intervals:
   mathlib4_file: Mathlib/Data/List/Intervals.lean
@@ -5615,7 +5615,7 @@ data.list.of_fn:
   mathlib4_pr: 1630
   ported: true
   source:
-    commit: fd838fdf07a83ca89fb66d30bebf6f0e02908c3f
+    commit: bf27744463e9620ca4e4ebe951fe83530ae6949b
     repo: leanprover-community/mathlib
 data.list.pairwise:
   comment:
@@ -6016,7 +6016,7 @@ data.nat.choose.dvd:
   mathlib4_pr: 1221
   ported: true
   source:
-    commit: 207cfac9fcd06138865b5d04f7091e46d9320432
+    commit: 966e0cf0685c9cedf8a3283ac69eef4d5f2eaca2
     repo: leanprover-community/mathlib
 data.nat.choose.factorization:
   ported: false
@@ -6347,7 +6347,7 @@ data.part:
   mathlib4_pr: 1007
   ported: true
   source:
-    commit: ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
+    commit: 80c43012d26f63026d362c3aba28f3c3bafb07e6
     repo: leanprover-community/mathlib
 data.pequiv:
   mathlib4_file: Mathlib/Data/PEquiv.lean
@@ -6935,7 +6935,7 @@ data.set.finite:
   mathlib4_pr: 1734
   ported: true
   source:
-    commit: 1126441d6bccf98c81214a0780c73d499f6721fe
+    commit: 1f0096e6caa61e9c849ec2adbd227e960e9dff58
     repo: leanprover-community/mathlib
 data.set.function:
   mathlib4_file: Mathlib/Data/Set/Function.lean
@@ -7782,7 +7782,7 @@ group_theory.group_action.opposite:
   mathlib4_pr: 1001
   ported: true
   source:
-    commit: fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
+    commit: 4330aae21f538b862f8aead371cfb6ee556398f1
     repo: leanprover-community/mathlib
 group_theory.group_action.option:
   mathlib4_file: Mathlib/GroupTheory/GroupAction/Option.lean
@@ -9242,7 +9242,7 @@ order.bounds.basic:
   mathlib4_pr: 1040
   ported: true
   source:
-    commit: aba57d4d3dae35460225919dcd82fe91355162f9
+    commit: 3310acfa9787aa171db6d4cba3945f6f275fe9f2
     repo: leanprover-community/mathlib
 order.bounds.order_iso:
   mathlib4_file: Mathlib/Order/Bounds/OrderIso.lean
@@ -10570,7 +10570,7 @@ set_theory.lists:
   mathlib4_pr: 1575
   ported: true
   source:
-    commit: 9003f28797c0664a49e4179487267c494477d853
+    commit: 497d1e06409995dd8ec95301fa8d8f3480187f4c
     repo: leanprover-community/mathlib
 set_theory.ordinal.arithmetic:
   mathlib4_file: Mathlib/SetTheory/Ordinal/Arithmetic.lean

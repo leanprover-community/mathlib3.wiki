@@ -1410,7 +1410,7 @@ data.json: 'No'
 data.lazy_list: Yes mathlib4#686 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
 data.lazy_list.basic: Yes mathlib4#1776 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 data.list.alist: Yes mathlib4#1530 9003f28797c0664a49e4179487267c494477d853
-data.list.basic: Yes _ cf9386b56953fb40904843af98b7a80757bbe7f9
+data.list.basic: Yes _ 1447cae870f372074e480de1acbeb51de0077698
 data.list.big_operators.basic: Yes mathlib4#1380 6c5f73fd6f6cc83122788a80a27cdd54663609f4
 data.list.big_operators.lemmas: Yes mathlib4#1423 940d371319c6658e526349d2c3e1daeeabfae0fd
 data.list.chain: Yes mathlib4#433 dd71334db81d0bd444af1ee339a29298bef40734
@@ -1424,7 +1424,7 @@ data.list.fin_range: Yes mathlib4#1635 9003f28797c0664a49e4179487267c494477d853
 data.list.forall2: Yes mathlib4#1359 5a3e819569b0f12cbec59d740a2613018e7b8eec
 data.list.func: Yes mathlib4#1048 aba57d4d3dae35460225919dcd82fe91355162f9
 data.list.indexes: Yes mathlib4#1812 8631e2d5ea77f6c13054d9151d82b83069680cb1
-data.list.infix: Yes mathlib4#1350 6d0adfa76594f304b4650d098273d4366edeb61b
+data.list.infix: Yes mathlib4#1350 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
 data.list.intervals: No mathlib4#1479 7b78d1776212a91ecc94cf601f83bdcc46b04213
 data.list.join: Yes mathlib4#1395 18a5306c091183ac90884daa9373fa3b178e8607
 data.list.lattice: Yes mathlib4#1449 dd71334db81d0bd444af1ee339a29298bef40734
@@ -1434,7 +1434,7 @@ data.list.min_max: Yes mathlib4#1352 6d0adfa76594f304b4650d098273d4366edeb61b
 data.list.nat_antidiagonal: Yes mathlib4#1474 7b78d1776212a91ecc94cf601f83bdcc46b04213
 data.list.nodup: Yes mathlib4#433 f694c7dead66f5d4c80f446c796a5aad14707f0e
 data.list.nodup_equiv_fin: Yes mathlib4#1640 008205aa645b3f194c1da47025c5f110c8406eab
-data.list.of_fn: Yes mathlib4#1630 fd838fdf07a83ca89fb66d30bebf6f0e02908c3f Would
+data.list.of_fn: Yes mathlib4#1630 bf27744463e9620ca4e4ebe951fe83530ae6949b Would
   be nice to finish mathlib3#18192 first
 data.list.pairwise: Yes mathlib4#429 f694c7dead66f5d4c80f446c796a5aad14707f0e ad hoc
   port exists
@@ -1516,7 +1516,7 @@ data.nat.choose.bounds: Yes mathlib4#1139 550b58538991c8977703fdeb7c9d51a5aa27df
 data.nat.choose.cast: 'No'
 data.nat.choose.central: Yes mathlib4#2140 0a0ec35061ed9960bf0e7ffb0335f44447b58977
   depends on the decide! tactic
-data.nat.choose.dvd: Yes mathlib4#1221 207cfac9fcd06138865b5d04f7091e46d9320432
+data.nat.choose.dvd: Yes mathlib4#1221 966e0cf0685c9cedf8a3283ac69eef4d5f2eaca2
 data.nat.choose.factorization: 'No'
 data.nat.choose.multinomial: No mathlib4#2361 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 data.nat.choose.sum: Yes mathlib4#2121 4c19a16e4b705bf135cf9a80ac18fcc99c438514
@@ -1572,7 +1572,7 @@ data.option.defs: Yes mathlib4#137 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.option.n_ary: Yes mathlib4#656 995b47e555f1b6297c7cf16855f1023e355219fb
 data.ordmap.ordnode: No mathlib4#1455 dd71334db81d0bd444af1ee339a29298bef40734
 data.ordmap.ordset: 'No'
-data.part: Yes mathlib4#1007 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
+data.part: Yes mathlib4#1007 80c43012d26f63026d362c3aba28f3c3bafb07e6
 data.pequiv: Yes mathlib4#1008 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 data.pfun: Yes mathlib4#1179 207cfac9fcd06138865b5d04f7091e46d9320432
 data.pfunctor.multivariate.M: Yes mathlib4#2362 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
@@ -1694,7 +1694,7 @@ data.set.constructions: Yes mathlib4#1585 9003f28797c0664a49e4179487267c494477d8
 data.set.countable: Yes mathlib4#1788 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 data.set.enumerate: Yes mathlib4#1041 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 data.set.equitable: Yes mathlib4#1809 8631e2d5ea77f6c13054d9151d82b83069680cb1
-data.set.finite: Yes mathlib4#1734 1126441d6bccf98c81214a0780c73d499f6721fe
+data.set.finite: Yes mathlib4#1734 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 data.set.function: Yes mathlib4#1035 996b0ff959da753a555053a480f36e5f264d4207
 data.set.functor: Yes mathlib4#1178 207cfac9fcd06138865b5d04f7091e46d9320432
 data.set.image: Yes mathlib4#949 3d95492390dc90e34184b13e865f50bc67f30fbb
@@ -1878,7 +1878,7 @@ group_theory.group_action.defs: Yes mathlib4#854 dad7ecf9a1feae63e6e49f07619b708
 group_theory.group_action.embedding: Yes mathlib4#1277 a437a2499163d85d670479f69f625f461cc5fef9
 group_theory.group_action.fixing_subgroup: Yes mathlib4#1868 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 group_theory.group_action.group: Yes mathlib4#1146 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
-group_theory.group_action.opposite: Yes mathlib4#1001 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
+group_theory.group_action.opposite: Yes mathlib4#1001 4330aae21f538b862f8aead371cfb6ee556398f1
 group_theory.group_action.option: Yes mathlib4#884 f1a2caaf51ef593799107fe9a8d5e411599f3996
 group_theory.group_action.pi: Yes mathlib4#1115 bbeb185db4ccee8ed07dc48449414ebfa39cb821
 group_theory.group_action.prod: Yes mathlib4#1056 aba57d4d3dae35460225919dcd82fe91355162f9
@@ -2325,7 +2325,7 @@ order.basic: Yes mathlib4#348 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 order.boolean_algebra: Yes mathlib4#794 bc7d81beddb3d6c66f71449c5bc76c38cb77cf9e
 order.bounded: Yes mathlib4#1042 aba57d4d3dae35460225919dcd82fe91355162f9
 order.bounded_order: Yes mathlib4#697 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-order.bounds.basic: Yes mathlib4#1040 aba57d4d3dae35460225919dcd82fe91355162f9
+order.bounds.basic: Yes mathlib4#1040 3310acfa9787aa171db6d4cba3945f6f275fe9f2
 order.bounds.order_iso: Yes mathlib4#1063 a59dad53320b73ef180174aae867addd707ef00e
 order.category.BoolAlg: 'No'
 order.category.BoundedDistribLattice: 'No'
@@ -2669,7 +2669,7 @@ set_theory.game.pgame: No mathlib4#1512 7c523cb78f4153682c2929e3006c863bfef463d0
   a local tactic `pgame_wf_tac`
 set_theory.game.short: 'No'
 set_theory.game.state: 'No'
-set_theory.lists: Yes mathlib4#1575 9003f28797c0664a49e4179487267c494477d853
+set_theory.lists: Yes mathlib4#1575 497d1e06409995dd8ec95301fa8d8f3480187f4c
 set_theory.ordinal.arithmetic: Yes mathlib4#2271 f1e061e3caef3022f0daa99d670ecf2c30e0b5c6
 set_theory.ordinal.basic: Yes mathlib4#2217 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 set_theory.ordinal.cantor_normal_form: Yes mathlib4#2471 f1e061e3caef3022f0daa99d670ecf2c30e0b5c6
