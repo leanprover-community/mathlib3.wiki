@@ -6908,7 +6908,7 @@ data.set.basic:
   mathlib4_pr: 892
   ported: true
   source:
-    commit: b875cbb7f2aa2b4c685aaa2f99705689c95322ad
+    commit: 75608affb24b4f48699fbcd38f227827f7793771
     repo: leanprover-community/mathlib
 data.set.bool_indicator:
   mathlib4_file: Mathlib/Data/Set/BoolIndicator.lean
@@ -6971,7 +6971,7 @@ data.set.image:
   mathlib4_pr: 949
   ported: true
   source:
-    commit: 2f4cdce0c2f2f3b8cd58f05d556d03b468e1eb2e
+    commit: 4550138052d0a416b700c27056d492e2ef53214e
     repo: leanprover-community/mathlib
 data.set.intervals.basic:
   mathlib4_file: Mathlib/Data/Set/Intervals/Basic.lean

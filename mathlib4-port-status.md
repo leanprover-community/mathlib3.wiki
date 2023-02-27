@@ -1688,7 +1688,7 @@ data.seq.seq: No mathlib4#1808 8631e2d5ea77f6c13054d9151d82b83069680cb1 merge ma
 data.seq.wseq: 'No'
 data.set.Union_lift: Yes mathlib4#1193 207cfac9fcd06138865b5d04f7091e46d9320432
 data.set.accumulate: Yes mathlib4#1210 207cfac9fcd06138865b5d04f7091e46d9320432
-data.set.basic: Yes mathlib4#892 b875cbb7f2aa2b4c685aaa2f99705689c95322ad
+data.set.basic: Yes mathlib4#892 75608affb24b4f48699fbcd38f227827f7793771
 data.set.bool_indicator: Yes mathlib4#988 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 data.set.constructions: Yes mathlib4#1585 9003f28797c0664a49e4179487267c494477d853
 data.set.countable: Yes mathlib4#1788 1f0096e6caa61e9c849ec2adbd227e960e9dff58
@@ -1697,7 +1697,7 @@ data.set.equitable: Yes mathlib4#1809 8631e2d5ea77f6c13054d9151d82b83069680cb1
 data.set.finite: Yes mathlib4#1734 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 data.set.function: Yes mathlib4#1035 996b0ff959da753a555053a480f36e5f264d4207
 data.set.functor: Yes mathlib4#1178 207cfac9fcd06138865b5d04f7091e46d9320432
-data.set.image: Yes mathlib4#949 2f4cdce0c2f2f3b8cd58f05d556d03b468e1eb2e
+data.set.image: Yes mathlib4#949 4550138052d0a416b700c27056d492e2ef53214e
 data.set.intervals.basic: Yes mathlib4#1033 198161d833f2c01498c39c266b0b3dbe2c7a8c07
 data.set.intervals.disjoint: Yes mathlib4#1198 207cfac9fcd06138865b5d04f7091e46d9320432
 data.set.intervals.group: Yes mathlib4#1038 740acc0e6f9adf4423f92a485d0456fc271482da
