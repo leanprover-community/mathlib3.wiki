@@ -3899,7 +3899,12 @@ combinatorics.composition:
 combinatorics.configuration:
   ported: false
 combinatorics.derangements.basic:
+  mathlib4_file: Mathlib/Combinatorics/Derangements/Basic.lean
+  mathlib4_pr: 2530
   ported: false
+  source:
+    commit: 9407b03373c8cd201df99d6bc5514fc2db44054f
+    repo: leanprover-community/mathlib
 combinatorics.derangements.exponential:
   ported: false
 combinatorics.derangements.finite:
