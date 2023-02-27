@@ -1180,7 +1180,7 @@ combinatorics.simple_graph.clique: No mathlib4#2489 cd7f0626a0b04be1dda223a26123
 combinatorics.simple_graph.coloring: 'No'
 combinatorics.simple_graph.connectivity: No mathlib4#2514 13cd3e89b30352d5b1b7349f5537ea18ba878e40
 combinatorics.simple_graph.degree_sum: 'No'
-combinatorics.simple_graph.density: No mathlib4#2492 a4ec43f53b0bd44c697bcc3f5a62edd56f269ef1
+combinatorics.simple_graph.density: Yes mathlib4#2492 a4ec43f53b0bd44c697bcc3f5a62edd56f269ef1
 combinatorics.simple_graph.ends.defs: 'No'
 combinatorics.simple_graph.ends.properties: 'No'
 combinatorics.simple_graph.hasse: 'No'
@@ -1780,7 +1780,7 @@ dynamics.fixed_points.basic: Yes mathlib4#1131 b86832321b586c6ac23ef8cdef6a7a27e
 dynamics.fixed_points.topology: Yes mathlib4#2023 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 dynamics.flow: Yes mathlib4#2451 717c073262cd9d59b1a1dcda7e8ab570c5b63370
 dynamics.minimal: Yes mathlib4#2075 4c19a16e4b705bf135cf9a80ac18fcc99c438514
-dynamics.omega_limit: No mathlib4#2490 f2ce6086713c78a7f880485f7917ea547a215982
+dynamics.omega_limit: Yes mathlib4#2490 f2ce6086713c78a7f880485f7917ea547a215982
 dynamics.periodic_pts: Yes mathlib4#1887 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 field_theory.abel_ruffini: 'No'
 field_theory.adjoin: 'No'

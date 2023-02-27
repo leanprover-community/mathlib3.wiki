@@ -4087,7 +4087,7 @@ combinatorics.simple_graph.degree_sum:
 combinatorics.simple_graph.density:
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Density.lean
   mathlib4_pr: 2492
-  ported: false
+  ported: true
   source:
     commit: a4ec43f53b0bd44c697bcc3f5a62edd56f269ef1
     repo: leanprover-community/mathlib
@@ -7469,7 +7469,7 @@ dynamics.minimal:
 dynamics.omega_limit:
   mathlib4_file: Mathlib/Dynamics/OmegaLimit.lean
   mathlib4_pr: 2490
-  ported: false
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
