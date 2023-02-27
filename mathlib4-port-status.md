@@ -264,7 +264,7 @@ algebra.is_prime_pow: Yes mathlib4#1925 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.jordan.basic: 'No'
 algebra.lie.abelian: 'No'
 algebra.lie.base_change: 'No'
-algebra.lie.basic: No mathlib4#2262 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+algebra.lie.basic: Yes mathlib4#2262 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 algebra.lie.cartan_matrix: 'No'
 algebra.lie.cartan_subalgebra: 'No'
 algebra.lie.character: 'No'
@@ -828,7 +828,7 @@ category_theory.bicategory.basic: Yes mathlib4#2126 4c19a16e4b705bf135cf9a80ac18
 category_theory.bicategory.coherence: 'No'
 category_theory.bicategory.coherence_tactic: 'No'
 category_theory.bicategory.free: No mathlib4#2482 3d7987cda72abc473c7cdbbb075170e9ac620042
-category_theory.bicategory.functor: No mathlib4#2482 369525b73f229ccd76a6ec0e0e0bf2be57599768
+category_theory.bicategory.functor: Yes mathlib4#2301 369525b73f229ccd76a6ec0e0e0bf2be57599768
 category_theory.bicategory.functor_bicategory: 'No'
 category_theory.bicategory.locally_discrete: 'No'
 category_theory.bicategory.natural_transformation: 'No'
@@ -1193,7 +1193,7 @@ combinatorics.simple_graph.regularity.bound: 'No'
 combinatorics.simple_graph.regularity.energy: 'No'
 combinatorics.simple_graph.regularity.equitabilise: Yes mathlib4#2087 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 combinatorics.simple_graph.regularity.uniform: 'No'
-combinatorics.simple_graph.strongly_regular: No mathlib4#2476 2b35fc7bea4640cb75e477e83f32fbd538920822
+combinatorics.simple_graph.strongly_regular: Yes mathlib4#2476 2b35fc7bea4640cb75e477e83f32fbd538920822
 combinatorics.simple_graph.subgraph: Yes mathlib4#2495 d6e84a0d3db8910c99b3aa0c56be88fa8bab6f80
 combinatorics.simple_graph.trails: 'No'
 combinatorics.simple_graph.triangle.basic: No mathlib4#2494 cd7f0626a0b04be1dda223a26123313514a55fb4
@@ -1904,7 +1904,7 @@ group_theory.perm.cycle.type: 'No'
 group_theory.perm.fin: 'No'
 group_theory.perm.list: Yes mathlib4#1631 9003f28797c0664a49e4179487267c494477d853
 group_theory.perm.option: 'No'
-group_theory.perm.sign: No mathlib4#2458 f694c7dead66f5d4c80f446c796a5aad14707f0e
+group_theory.perm.sign: Yes mathlib4#2458 f694c7dead66f5d4c80f446c796a5aad14707f0e
 group_theory.perm.subgroup: Yes mathlib4#2086 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 group_theory.perm.support: Yes mathlib4#1614 9003f28797c0664a49e4179487267c494477d853
 group_theory.perm.via_embedding: Yes mathlib4#1163 9116dd6709f303dcf781632e15fdef382b0fc579
@@ -2069,7 +2069,7 @@ linear_algebra.quadratic_form.prod: 'No'
 linear_algebra.quadratic_form.real: 'No'
 linear_algebra.quotient: Yes mathlib4#2286 48085f140e684306f9e7da907cd5932056d1aded
 linear_algebra.quotient_pi: No mathlib4#2378 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
-linear_algebra.ray: No mathlib4#2468 0f6670b8af2dff699de1c0b4b49039b31bc13c46
+linear_algebra.ray: Yes mathlib4#2468 0f6670b8af2dff699de1c0b4b49039b31bc13c46
 linear_algebra.sesquilinear_form: 'No'
 linear_algebra.smodeq: 'No'
 linear_algebra.span: Yes mathlib4#2248 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
@@ -2730,7 +2730,7 @@ topology.algebra.order.extend_from: Yes mathlib4#2128 0a0ec35061ed9960bf0e7ffb03
 topology.algebra.order.extr_closure: Yes mathlib4#2096 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.order.field: 'No'
 topology.algebra.order.filter: Yes mathlib4#2167 98e83c3d541c77cdb7da20d79611a780ff8e7d90
-topology.algebra.order.floor: No mathlib4#2485 84dc0bd6619acaea625086d6f53cb35cdd554219
+topology.algebra.order.floor: Yes mathlib4#2485 84dc0bd6619acaea625086d6f53cb35cdd554219
 topology.algebra.order.group: Yes mathlib4#2426 84dc0bd6619acaea625086d6f53cb35cdd554219
 topology.algebra.order.intermediate_value: Yes mathlib4#2085 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.order.left_right: Yes mathlib4#1931 bcfa726826abd57587355b4b5b7e78ad6527b7e4
@@ -2749,7 +2749,7 @@ topology.algebra.star_subalgebra: 'No'
 topology.algebra.uniform_convergence: 'No'
 topology.algebra.uniform_field: 'No'
 topology.algebra.uniform_filter_basis: 'No'
-topology.algebra.uniform_group: No mathlib4#2500 bcfa726826abd57587355b4b5b7e78ad6527b7e4
+topology.algebra.uniform_group: Yes mathlib4#2480 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.algebra.uniform_mul_action: No mathlib4#2499 70fd9563a21e7b963887c9360bd29b2393e6225a
 topology.algebra.uniform_ring: 'No'
 topology.algebra.valuation: 'No'

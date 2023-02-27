@@ -1011,7 +1011,7 @@ algebra.lie.base_change:
 algebra.lie.basic:
   mathlib4_file: Mathlib/Algebra/Lie/Basic.lean
   mathlib4_pr: 2262
-  ported: false
+  ported: true
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
@@ -2847,8 +2847,8 @@ category_theory.bicategory.free:
     repo: leanprover-community/mathlib
 category_theory.bicategory.functor:
   mathlib4_file: Mathlib/CategoryTheory/Bicategory/Functor.lean
-  mathlib4_pr: 2482
-  ported: false
+  mathlib4_pr: 2301
+  ported: true
   source:
     commit: 369525b73f229ccd76a6ec0e0e0bf2be57599768
     repo: leanprover-community/mathlib
@@ -4123,7 +4123,7 @@ combinatorics.simple_graph.regularity.uniform:
 combinatorics.simple_graph.strongly_regular:
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/StronglyRegular.lean
   mathlib4_pr: 2476
-  ported: false
+  ported: true
   source:
     commit: 2b35fc7bea4640cb75e477e83f32fbd538920822
     repo: leanprover-community/mathlib
@@ -7927,7 +7927,7 @@ group_theory.perm.option:
 group_theory.perm.sign:
   mathlib4_file: Mathlib/GroupTheory/Perm/Sign.lean
   mathlib4_pr: 2458
-  ported: false
+  ported: true
   source:
     commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
     repo: leanprover-community/mathlib
@@ -8479,7 +8479,7 @@ linear_algebra.quotient_pi:
 linear_algebra.ray:
   mathlib4_file: Mathlib/LinearAlgebra/Ray.lean
   mathlib4_pr: 2468
-  ported: false
+  ported: true
   source:
     commit: 0f6670b8af2dff699de1c0b4b49039b31bc13c46
     repo: leanprover-community/mathlib
@@ -10835,7 +10835,7 @@ topology.algebra.order.filter:
 topology.algebra.order.floor:
   mathlib4_file: Mathlib/Topology/Algebra/Order/Floor.lean
   mathlib4_pr: 2485
-  ported: false
+  ported: true
   source:
     commit: 84dc0bd6619acaea625086d6f53cb35cdd554219
     repo: leanprover-community/mathlib
@@ -10937,8 +10937,8 @@ topology.algebra.uniform_filter_basis:
   ported: false
 topology.algebra.uniform_group:
   mathlib4_file: Mathlib/Topology/Algebra/UniformGroup.lean
-  mathlib4_pr: 2500
-  ported: false
+  mathlib4_pr: 2480
+  ported: true
   source:
     commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
     repo: leanprover-community/mathlib
