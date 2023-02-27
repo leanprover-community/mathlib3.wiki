@@ -1387,7 +1387,7 @@ algebra.order.hom.monoid:
 algebra.order.hom.ring:
   mathlib4_file: Mathlib/Algebra/Order/Hom/Ring.lean
   mathlib4_pr: 1482
-  ported: false
+  ported: true
   source:
     commit: a2d2e18906e2b62627646b5d5be856e6a642062f
     repo: leanprover-community/mathlib
@@ -4069,7 +4069,7 @@ combinatorics.simple_graph.basic:
 combinatorics.simple_graph.clique:
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Clique.lean
   mathlib4_pr: 2489
-  ported: false
+  ported: true
   source:
     commit: cd7f0626a0b04be1dda223a26123313514a55fb4
     repo: leanprover-community/mathlib
@@ -6961,7 +6961,7 @@ data.set.image:
   mathlib4_pr: 949
   ported: true
   source:
-    commit: 3d95492390dc90e34184b13e865f50bc67f30fbb
+    commit: 2f4cdce0c2f2f3b8cd58f05d556d03b468e1eb2e
     repo: leanprover-community/mathlib
 data.set.intervals.basic:
   mathlib4_file: Mathlib/Data/Set/Intervals/Basic.lean

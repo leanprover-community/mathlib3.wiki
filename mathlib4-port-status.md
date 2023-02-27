@@ -347,7 +347,7 @@ algebra.order.group.units: Yes mathlib4#898 a95b16cbade0f938fc24abd05412bde1e84b
 algebra.order.group.with_top: Yes mathlib4#946 f178c0e25af359f6cbc72a96a243efd3b12423a3
 algebra.order.hom.basic: Yes mathlib4#627 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 algebra.order.hom.monoid: Yes mathlib4#944 3342d1b2178381196f818146ff79bc0e7ccd9e2d
-algebra.order.hom.ring: No mathlib4#1482 a2d2e18906e2b62627646b5d5be856e6a642062f
+algebra.order.hom.ring: Yes mathlib4#1482 a2d2e18906e2b62627646b5d5be856e6a642062f
 algebra.order.interval: 'No'
 algebra.order.invertible: Yes mathlib4#1006 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 algebra.order.kleene: Yes mathlib4#2164 98e83c3d541c77cdb7da20d79611a780ff8e7d90
@@ -1176,7 +1176,7 @@ combinatorics.set_family.shadow: Yes mathlib4#1938 f7fc89d5d5ff1db2d1242c7bb0e90
 combinatorics.simple_graph.acyclic: 'No'
 combinatorics.simple_graph.adj_matrix: 'No'
 combinatorics.simple_graph.basic: Yes mathlib4#1883 db53863fb135228820ee0b08e8dce9349a3d911b
-combinatorics.simple_graph.clique: No mathlib4#2489 cd7f0626a0b04be1dda223a26123313514a55fb4
+combinatorics.simple_graph.clique: Yes mathlib4#2489 cd7f0626a0b04be1dda223a26123313514a55fb4
 combinatorics.simple_graph.coloring: 'No'
 combinatorics.simple_graph.connectivity: No mathlib4#2514 13cd3e89b30352d5b1b7349f5537ea18ba878e40
 combinatorics.simple_graph.degree_sum: 'No'
@@ -1697,7 +1697,7 @@ data.set.equitable: Yes mathlib4#1809 8631e2d5ea77f6c13054d9151d82b83069680cb1
 data.set.finite: Yes mathlib4#1734 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 data.set.function: Yes mathlib4#1035 996b0ff959da753a555053a480f36e5f264d4207
 data.set.functor: Yes mathlib4#1178 207cfac9fcd06138865b5d04f7091e46d9320432
-data.set.image: Yes mathlib4#949 3d95492390dc90e34184b13e865f50bc67f30fbb
+data.set.image: Yes mathlib4#949 2f4cdce0c2f2f3b8cd58f05d556d03b468e1eb2e
 data.set.intervals.basic: Yes mathlib4#1033 198161d833f2c01498c39c266b0b3dbe2c7a8c07
 data.set.intervals.disjoint: Yes mathlib4#1198 207cfac9fcd06138865b5d04f7091e46d9320432
 data.set.intervals.group: Yes mathlib4#1038 740acc0e6f9adf4423f92a485d0456fc271482da
