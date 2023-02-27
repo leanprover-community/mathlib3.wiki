@@ -3537,7 +3537,7 @@ category_theory.monoidal.functor_category:
 category_theory.monoidal.functorial:
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Functorial.lean
   mathlib4_pr: 2504
-  ported: false
+  ported: true
   source:
     commit: 73dd4b5411ec8fafb18a9d77c9c826907730af80
     repo: leanprover-community/mathlib
@@ -4076,7 +4076,12 @@ combinatorics.simple_graph.clique:
 combinatorics.simple_graph.coloring:
   ported: false
 combinatorics.simple_graph.connectivity:
+  mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Connectivity.lean
+  mathlib4_pr: 2514
   ported: false
+  source:
+    commit: 13cd3e89b30352d5b1b7349f5537ea18ba878e40
+    repo: leanprover-community/mathlib
 combinatorics.simple_graph.degree_sum:
   ported: false
 combinatorics.simple_graph.density:
@@ -4125,7 +4130,7 @@ combinatorics.simple_graph.strongly_regular:
 combinatorics.simple_graph.subgraph:
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Subgraph.lean
   mathlib4_pr: 2495
-  ported: false
+  ported: true
   source:
     commit: d6e84a0d3db8910c99b3aa0c56be88fa8bab6f80
     repo: leanprover-community/mathlib

@@ -1036,7 +1036,7 @@ category_theory.monoidal.free.basic: 'No'
 category_theory.monoidal.free.coherence: 'No'
 category_theory.monoidal.functor: Yes mathlib4#2445 3d7987cda72abc473c7cdbbb075170e9ac620042
 category_theory.monoidal.functor_category: 'No'
-category_theory.monoidal.functorial: No mathlib4#2504 73dd4b5411ec8fafb18a9d77c9c826907730af80
+category_theory.monoidal.functorial: Yes mathlib4#2504 73dd4b5411ec8fafb18a9d77c9c826907730af80
 category_theory.monoidal.internal.Module: 'No'
 category_theory.monoidal.internal.functor_category: 'No'
 category_theory.monoidal.internal.limits: 'No'
@@ -1178,7 +1178,7 @@ combinatorics.simple_graph.adj_matrix: 'No'
 combinatorics.simple_graph.basic: Yes mathlib4#1883 db53863fb135228820ee0b08e8dce9349a3d911b
 combinatorics.simple_graph.clique: No mathlib4#2489 cd7f0626a0b04be1dda223a26123313514a55fb4
 combinatorics.simple_graph.coloring: 'No'
-combinatorics.simple_graph.connectivity: 'No'
+combinatorics.simple_graph.connectivity: No mathlib4#2514 13cd3e89b30352d5b1b7349f5537ea18ba878e40
 combinatorics.simple_graph.degree_sum: 'No'
 combinatorics.simple_graph.density: No mathlib4#2492 a4ec43f53b0bd44c697bcc3f5a62edd56f269ef1
 combinatorics.simple_graph.ends.defs: 'No'
@@ -1194,7 +1194,7 @@ combinatorics.simple_graph.regularity.energy: 'No'
 combinatorics.simple_graph.regularity.equitabilise: Yes mathlib4#2087 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 combinatorics.simple_graph.regularity.uniform: 'No'
 combinatorics.simple_graph.strongly_regular: No mathlib4#2476 2b35fc7bea4640cb75e477e83f32fbd538920822
-combinatorics.simple_graph.subgraph: No mathlib4#2495 d6e84a0d3db8910c99b3aa0c56be88fa8bab6f80
+combinatorics.simple_graph.subgraph: Yes mathlib4#2495 d6e84a0d3db8910c99b3aa0c56be88fa8bab6f80
 combinatorics.simple_graph.trails: 'No'
 combinatorics.simple_graph.triangle.basic: No mathlib4#2494 cd7f0626a0b04be1dda223a26123313514a55fb4
 combinatorics.young.semistandard_tableau: Yes mathlib4#2067 b363547b3113d350d053abdf2884e9850a56b205
