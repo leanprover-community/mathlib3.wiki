@@ -6809,7 +6809,7 @@ data.real.ennreal:
   mathlib4_pr: 2388
   ported: true
   source:
-    commit: afdb4fa3b32d41106a4a09b371ce549ad7958abd
+    commit: 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
     repo: leanprover-community/mathlib
 data.real.ereal:
   comment:
@@ -8612,7 +8612,7 @@ logic.equiv.fin:
 logic.equiv.fintype:
   mathlib4_file: Mathlib/Logic/Equiv/Fintype.lean
   mathlib4_pr: 2524
-  ported: false
+  ported: true
   source:
     commit: 9407b03373c8cd201df99d6bc5514fc2db44054f
     repo: leanprover-community/mathlib

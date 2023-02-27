@@ -1666,7 +1666,7 @@ data.real.cau_seq: Yes mathlib4#1124 9116dd6709f303dcf781632e15fdef382b0fc579
 data.real.cau_seq_completion: Yes mathlib4#1440 40acfb6aa7516ffe6f91136691df012a64683390
 data.real.conjugate_exponents: No mathlib4#2411 bd9851ca476957ea4549eb19b40e7b5ade9428cc
 data.real.enat_ennreal: 'No'
-data.real.ennreal: Yes mathlib4#2388 afdb4fa3b32d41106a4a09b371ce549ad7958abd
+data.real.ennreal: Yes mathlib4#2388 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
 data.real.ereal: No mathlib4#2501 afdb4fa3b32d41106a4a09b371ce549ad7958abd please
   wait for mathlib#18481
 data.real.golden_ratio: 'No'
@@ -2096,7 +2096,7 @@ logic.equiv.basic: Yes mathlib4#631 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 logic.equiv.defs: Yes mathlib4#550 c4658a649d216f57e99621708b09dcb3dcccbd23
 logic.equiv.embedding: Yes mathlib4#1021 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 logic.equiv.fin: Yes mathlib4#1745 2445c98ae4b87eabebdde552593519b9b6dc350c
-logic.equiv.fintype: No mathlib4#2524 9407b03373c8cd201df99d6bc5514fc2db44054f
+logic.equiv.fintype: Yes mathlib4#2524 9407b03373c8cd201df99d6bc5514fc2db44054f
 logic.equiv.functor: 'No'
 logic.equiv.list: Yes mathlib4#1709 1126441d6bccf98c81214a0780c73d499f6721fe
 logic.equiv.local_equiv: Yes mathlib4#331 aba57d4d3dae35460225919dcd82fe91355162f9
