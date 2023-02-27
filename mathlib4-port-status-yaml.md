@@ -684,7 +684,7 @@ algebra.group.units:
   mathlib4_pr: 457
   ported: true
   source:
-    commit: 0f601d095cdfe465edc51882323d19e6b333c419
+    commit: 369525b73f229ccd76a6ec0e0e0bf2be57599768
     repo: leanprover-community/mathlib
 algebra.group.with_one.basic:
   mathlib4_file: Mathlib/Algebra/Group/WithOne/Basic.lean

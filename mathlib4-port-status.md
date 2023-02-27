@@ -202,7 +202,7 @@ algebra.group.semiconj: Yes mathlib4#457 a148d797a1094ab554ad4183a4ad6f130358ef6
 algebra.group.type_tags: Yes mathlib4#832 2e0975f6a25dd3fbfb9e41556a77f075f6269748
 algebra.group.ulift: Yes mathlib4#906 655994e298904d7e5bbd1e18c95defd7b543eb94
 algebra.group.unique_prods: Yes mathlib4#1764 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
-algebra.group.units: Yes mathlib4#457 0f601d095cdfe465edc51882323d19e6b333c419
+algebra.group.units: Yes mathlib4#457 369525b73f229ccd76a6ec0e0e0bf2be57599768
 algebra.group.with_one.basic: Yes mathlib4#922 4dc134b97a3de65ef2ed881f3513d56260971562
 algebra.group.with_one.defs: Yes mathlib4#841 995b47e555f1b6297c7cf16855f1023e355219fb
 algebra.group.with_one.units: Yes mathlib4#955 4e87c8477c6c38b753f050bc9664b94ee859896c
