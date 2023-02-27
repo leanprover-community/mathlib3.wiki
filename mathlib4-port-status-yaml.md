@@ -8605,7 +8605,12 @@ logic.equiv.fin:
     commit: 2445c98ae4b87eabebdde552593519b9b6dc350c
     repo: leanprover-community/mathlib
 logic.equiv.fintype:
+  mathlib4_file: Mathlib/Logic/Equiv/Fintype.lean
+  mathlib4_pr: 2524
   ported: false
+  source:
+    commit: 9407b03373c8cd201df99d6bc5514fc2db44054f
+    repo: leanprover-community/mathlib
 logic.equiv.functor:
   ported: false
 logic.equiv.list:
