@@ -7918,7 +7918,12 @@ group_theory.perm.basic:
     commit: b86832321b586c6ac23ef8cdef6a7a27e42b13bd
     repo: leanprover-community/mathlib
 group_theory.perm.cycle.basic:
+  mathlib4_file: Mathlib/GroupTheory/Perm/Cycle/Basic.lean
+  mathlib4_pr: 2528
   ported: false
+  source:
+    commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
+    repo: leanprover-community/mathlib
 group_theory.perm.cycle.concrete:
   ported: false
 group_theory.perm.cycle.type:
