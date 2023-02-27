@@ -8732,7 +8732,12 @@ logic.unique:
     commit: c4658a649d216f57e99621708b09dcb3dcccbd23
     repo: leanprover-community/mathlib
 measure_theory.card_measurable_space:
+  mathlib4_file: Mathlib/MeasureTheory/CardMeasurableSpace.lean
+  mathlib4_pr: 2516
   ported: false
+  source:
+    commit: f2b108e8e97ba393f22bf794989984ddcc1da89b
+    repo: leanprover-community/mathlib
 measure_theory.category.Meas:
   ported: false
 measure_theory.constructions.borel_space:
