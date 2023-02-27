@@ -1177,7 +1177,7 @@ combinatorics.simple_graph.acyclic: 'No'
 combinatorics.simple_graph.adj_matrix: 'No'
 combinatorics.simple_graph.basic: Yes mathlib4#1883 db53863fb135228820ee0b08e8dce9349a3d911b
 combinatorics.simple_graph.clique: Yes mathlib4#2489 cd7f0626a0b04be1dda223a26123313514a55fb4
-combinatorics.simple_graph.coloring: 'No'
+combinatorics.simple_graph.coloring: No mathlib4#2526 70fd9563a21e7b963887c9360bd29b2393e6225a
 combinatorics.simple_graph.connectivity: No mathlib4#2514 13cd3e89b30352d5b1b7349f5537ea18ba878e40
 combinatorics.simple_graph.degree_sum: 'No'
 combinatorics.simple_graph.density: Yes mathlib4#2492 a4ec43f53b0bd44c697bcc3f5a62edd56f269ef1

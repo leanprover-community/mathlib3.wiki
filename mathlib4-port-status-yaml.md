@@ -4079,7 +4079,12 @@ combinatorics.simple_graph.clique:
     commit: cd7f0626a0b04be1dda223a26123313514a55fb4
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.coloring:
+  mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Coloring.lean
+  mathlib4_pr: 2526
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 combinatorics.simple_graph.connectivity:
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Connectivity.lean
   mathlib4_pr: 2514
