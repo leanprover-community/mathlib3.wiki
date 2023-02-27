@@ -3057,7 +3057,7 @@ category_theory.extensive:
 category_theory.filtered:
   mathlib4_file: Mathlib/CategoryTheory/Filtered.lean
   mathlib4_pr: 2493
-  ported: false
+  ported: true
   source:
     commit: 14e80e85cbca5872a329fbfd3d1f3fd64e306934
     repo: leanprover-community/mathlib
