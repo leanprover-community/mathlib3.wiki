@@ -9481,7 +9481,7 @@ order.filter.curry:
 order.filter.ennreal:
   mathlib4_file: Mathlib/Order/Filter/ENNReal.lean
   mathlib4_pr: 2512
-  ported: false
+  ported: true
   source:
     commit: 11c2b8c18d1a8e44fe9ba8ba6b931d51b4734150
     repo: leanprover-community/mathlib
