@@ -6791,8 +6791,8 @@ data.real.enat_ennreal:
   ported: false
 data.real.ennreal:
   mathlib4_file: Mathlib/Data/Real/ENNReal.lean
-  mathlib4_pr: 2501
-  ported: false
+  mathlib4_pr: 2388
+  ported: true
   source:
     commit: afdb4fa3b32d41106a4a09b371ce549ad7958abd
     repo: leanprover-community/mathlib
