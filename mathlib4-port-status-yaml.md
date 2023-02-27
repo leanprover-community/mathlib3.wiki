@@ -8210,6 +8210,8 @@ linear_algebra.basis.bilinear:
   ported: false
 linear_algebra.bilinear_form:
   ported: false
+linear_algebra.bilinear_form.tensor_product:
+  ported: false
 linear_algebra.bilinear_map:
   mathlib4_file: Mathlib/LinearAlgebra/BilinearMap.lean
   mathlib4_pr: 2434
