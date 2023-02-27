@@ -1375,7 +1375,7 @@ algebra.order.hom.basic:
   mathlib4_pr: 627
   ported: true
   source:
-    commit: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
+    commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
     repo: leanprover-community/mathlib
 algebra.order.hom.monoid:
   mathlib4_file: Mathlib/Algebra/Order/Hom/Monoid.lean
