@@ -3306,8 +3306,8 @@ category_theory.limits.has_limits:
     repo: leanprover-community/mathlib
 category_theory.limits.is_limit:
   mathlib4_file: Mathlib/CategoryTheory/Limits/IsLimit.lean
-  mathlib4_pr: 2507
-  ported: false
+  mathlib4_pr: 2354
+  ported: true
   source:
     commit: 740acc0e6f9adf4423f92a485d0456fc271482da
     repo: leanprover-community/mathlib
