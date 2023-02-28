@@ -8247,7 +8247,7 @@ linear_algebra.bilinear_map:
   mathlib4_pr: 2434
   ported: false
   source:
-    commit: 075b3f7d19b9da85a0b54b3e33055a74fc388dec
+    commit: 87c54600fe3cdc7d32ff5b50873ac724d86aef8d
     repo: leanprover-community/mathlib
 linear_algebra.charpoly.basic:
   ported: false

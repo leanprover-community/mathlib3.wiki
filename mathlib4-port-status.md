@@ -1967,7 +1967,7 @@ linear_algebra.basis: No mathlib4#2435 2f4cdce0c2f2f3b8cd58f05d556d03b468e1eb2e
 linear_algebra.basis.bilinear: 'No'
 linear_algebra.bilinear_form: 'No'
 linear_algebra.bilinear_form.tensor_product: 'No'
-linear_algebra.bilinear_map: No mathlib4#2434 075b3f7d19b9da85a0b54b3e33055a74fc388dec
+linear_algebra.bilinear_map: No mathlib4#2434 87c54600fe3cdc7d32ff5b50873ac724d86aef8d
 linear_algebra.charpoly.basic: 'No'
 linear_algebra.charpoly.to_matrix: 'No'
 linear_algebra.clifford_algebra.basic: 'No'
