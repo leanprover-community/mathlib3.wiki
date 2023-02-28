@@ -2370,7 +2370,7 @@ order.extension.well: Yes mathlib4#2333 740acc0e6f9adf4423f92a485d0456fc271482da
 order.filter.archimedean: Yes mathlib4#1818 8631e2d5ea77f6c13054d9151d82b83069680cb1
 order.filter.at_top_bot: Yes mathlib4#1795 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 order.filter.bases: Yes mathlib4#1791 996b0ff959da753a555053a480f36e5f264d4207
-order.filter.basic: Yes mathlib4#1750 24e75f1ee89ff37e99581084704f3f6a950db2ea
+order.filter.basic: Yes mathlib4#1750 e1a7bdeb4fd826b7e71d130d34988f0a2d26a177
 order.filter.cofinite: Yes mathlib4#1813 8631e2d5ea77f6c13054d9151d82b83069680cb1
 order.filter.countable_Inter: Yes mathlib4#1803 8631e2d5ea77f6c13054d9151d82b83069680cb1
 order.filter.curry: Yes mathlib4#1773 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
@@ -2921,9 +2921,9 @@ topology.support: Yes mathlib4#2002 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 topology.tactic: Yes mathlib4#2481 79abf670d5f946912964c232736e97a761f29ebb Contains
   the `continuity` tactic, which is now in `Tactic.Continuity`
 topology.tietze_extension: 'No'
-topology.uniform_space.absolute_value: Yes mathlib4#2044 2705404e701abc6b3127da906f40bae062a169c9
+topology.uniform_space.absolute_value: Yes mathlib4#2044 e1a7bdeb4fd826b7e71d130d34988f0a2d26a177
 topology.uniform_space.abstract_completion: Yes mathlib4#2238 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
-topology.uniform_space.basic: Yes mathlib4#1993 59694bd07f0a39c5beccba34bd9f413a160782bf
+topology.uniform_space.basic: Yes mathlib4#1993 e1a7bdeb4fd826b7e71d130d34988f0a2d26a177
 topology.uniform_space.cauchy: Yes mathlib4#2007 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 topology.uniform_space.compact: Yes mathlib4#2472 735b22f8f9ff9792cf4212d7cb051c4c994bc685
 topology.uniform_space.compact_convergence: Yes mathlib4#2281 dc6c365e751e34d100e80fe6e314c3c3e0fd2988

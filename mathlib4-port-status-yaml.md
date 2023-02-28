@@ -9507,7 +9507,7 @@ order.filter.basic:
   mathlib4_pr: 1750
   ported: true
   source:
-    commit: 24e75f1ee89ff37e99581084704f3f6a950db2ea
+    commit: e1a7bdeb4fd826b7e71d130d34988f0a2d26a177
     repo: leanprover-community/mathlib
 order.filter.cofinite:
   mathlib4_file: Mathlib/Order/Filter/Cofinite.lean
@@ -11620,7 +11620,7 @@ topology.uniform_space.absolute_value:
   mathlib4_pr: 2044
   ported: true
   source:
-    commit: 2705404e701abc6b3127da906f40bae062a169c9
+    commit: e1a7bdeb4fd826b7e71d130d34988f0a2d26a177
     repo: leanprover-community/mathlib
 topology.uniform_space.abstract_completion:
   mathlib4_file: Mathlib/Topology/UniformSpace/AbstractCompletion.lean
@@ -11634,7 +11634,7 @@ topology.uniform_space.basic:
   mathlib4_pr: 1993
   ported: true
   source:
-    commit: 59694bd07f0a39c5beccba34bd9f413a160782bf
+    commit: e1a7bdeb4fd826b7e71d130d34988f0a2d26a177
     repo: leanprover-community/mathlib
 topology.uniform_space.cauchy:
   mathlib4_file: Mathlib/Topology/UniformSpace/Cauchy.lean
