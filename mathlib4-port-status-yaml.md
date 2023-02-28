@@ -4091,7 +4091,7 @@ combinatorics.simple_graph.clique:
 combinatorics.simple_graph.coloring:
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Coloring.lean
   mathlib4_pr: 2526
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
@@ -6831,7 +6831,7 @@ data.real.ereal:
     message: please wait for mathlib#18481
   mathlib4_file: Mathlib/Data/Real/EReal.lean
   mathlib4_pr: 2501
-  ported: false
+  ported: true
   source:
     commit: afdb4fa3b32d41106a4a09b371ce549ad7958abd
     repo: leanprover-community/mathlib

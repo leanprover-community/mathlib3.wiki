@@ -1177,7 +1177,7 @@ combinatorics.simple_graph.acyclic: 'No'
 combinatorics.simple_graph.adj_matrix: 'No'
 combinatorics.simple_graph.basic: Yes mathlib4#1883 db53863fb135228820ee0b08e8dce9349a3d911b
 combinatorics.simple_graph.clique: Yes mathlib4#2489 cd7f0626a0b04be1dda223a26123313514a55fb4
-combinatorics.simple_graph.coloring: No mathlib4#2526 70fd9563a21e7b963887c9360bd29b2393e6225a
+combinatorics.simple_graph.coloring: Yes mathlib4#2526 70fd9563a21e7b963887c9360bd29b2393e6225a
 combinatorics.simple_graph.connectivity: No mathlib4#2514 13cd3e89b30352d5b1b7349f5537ea18ba878e40
 combinatorics.simple_graph.degree_sum: 'No'
 combinatorics.simple_graph.density: Yes mathlib4#2492 a4ec43f53b0bd44c697bcc3f5a62edd56f269ef1
@@ -1667,7 +1667,7 @@ data.real.cau_seq_completion: Yes mathlib4#1440 40acfb6aa7516ffe6f91136691df012a
 data.real.conjugate_exponents: No mathlib4#2411 bd9851ca476957ea4549eb19b40e7b5ade9428cc
 data.real.enat_ennreal: No mathlib4#2529 53b216bcc1146df1c4a0a86877890ea9f1f01589
 data.real.ennreal: Yes mathlib4#2388 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
-data.real.ereal: No mathlib4#2501 afdb4fa3b32d41106a4a09b371ce549ad7958abd please
+data.real.ereal: Yes mathlib4#2501 afdb4fa3b32d41106a4a09b371ce549ad7958abd please
   wait for mathlib#18481
 data.real.golden_ratio: 'No'
 data.real.hyperreal: 'No'
