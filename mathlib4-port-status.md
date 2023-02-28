@@ -1128,7 +1128,7 @@ category_theory.subobject.mono_over: 'No'
 category_theory.subobject.types: 'No'
 category_theory.subobject.well_powered: 'No'
 category_theory.subterminal: 'No'
-category_theory.sums.associator: No mathlib4#2447 590f43db91071eb3134fef935ec9d7cd2a3bd4ce
+category_theory.sums.associator: Yes mathlib4#2447 590f43db91071eb3134fef935ec9d7cd2a3bd4ce
 category_theory.sums.basic: Yes mathlib4#2246 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.thin: Yes mathlib4#822 afad8e438d03f9d89da2914aa06cb4964ba87a18
 category_theory.triangulated.basic: 'No'

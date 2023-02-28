@@ -4047,14 +4047,9 @@ category_theory.subobject.well_powered:
 category_theory.subterminal:
   ported: false
 category_theory.sums.associator:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Sums/Associator.lean
   mathlib4_pr: 2447
-  ported: false
+  ported: true
   source:
     commit: 590f43db91071eb3134fef935ec9d7cd2a3bd4ce
     repo: leanprover-community/mathlib
