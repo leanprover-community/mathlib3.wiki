@@ -3439,6 +3439,11 @@ category_theory.limits.essentially_small:
 category_theory.limits.exact_functor:
   ported: false
 category_theory.limits.filtered:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Filtered.lean
   mathlib4_pr: 2541
   ported: false
@@ -3468,6 +3473,11 @@ category_theory.limits.functor_category:
     commit: e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
     repo: leanprover-community/mathlib
 category_theory.limits.has_limits:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/HasLimits.lean
   mathlib4_pr: 2541
   ported: false
