@@ -1467,7 +1467,7 @@ data.matrix.pequiv: 'No'
 data.matrix.rank: 'No'
 data.mllist: No probably not needed
 data.multiset.antidiagonal: Yes mathlib4#1562 9003f28797c0664a49e4179487267c494477d853
-data.multiset.basic: Yes mathlib4#429 7c523cb78f4153682c2929e3006c863bfef463d0 mathlib4#1491
+data.multiset.basic: Yes mathlib4#429 f3187269ad18e82a809428a42d6282ce81e4ebcc mathlib4#1491
   ; ad hoc port exists
 data.multiset.bind: Yes mathlib4#1537 f694c7dead66f5d4c80f446c796a5aad14707f0e
 data.multiset.dedup: Yes mathlib4#1541 9003f28797c0664a49e4179487267c494477d853
@@ -2078,7 +2078,7 @@ linear_algebra.symplectic_group: 'No'
 linear_algebra.tensor_algebra.basic: 'No'
 linear_algebra.tensor_algebra.grading: 'No'
 linear_algebra.tensor_power: 'No'
-linear_algebra.tensor_product: 'No'
+linear_algebra.tensor_product: No mathlib4#2539 b0c712376e4ef44c53c3b872157ef44dfe9f9599
 linear_algebra.tensor_product_basis: 'No'
 linear_algebra.trace: 'No'
 linear_algebra.unitary_group: 'No'
