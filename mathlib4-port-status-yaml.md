@@ -879,8 +879,8 @@ algebra.group_with_zero.units.lemmas:
   mathlib4_pr: 920
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2191
@@ -1010,8 +1010,8 @@ algebra.hom.units:
   mathlib4_pr: 745
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2191
