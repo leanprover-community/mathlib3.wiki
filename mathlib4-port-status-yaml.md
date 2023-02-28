@@ -982,14 +982,9 @@ algebra.hom.iterate:
     commit: 792a2a264169d64986541c6f8f7e3bbb6acb6295
     repo: leanprover-community/mathlib
 algebra.hom.non_unital_alg:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Hom/NonUnitalAlg.lean
   mathlib4_pr: 2414
-  ported: false
+  ported: true
   source:
     commit: bd9851ca476957ea4549eb19b40e7b5ade9428cc
     repo: leanprover-community/mathlib
@@ -1858,16 +1853,9 @@ algebra.quadratic_discriminant:
 algebra.quandle:
   mathlib4_file: Mathlib/Algebra/Quandle.lean
   mathlib4_pr: 1817
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2393
   ported: true
   source:
-    commit: 8631e2d5ea77f6c13054d9151d82b83069680cb1
+    commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
     repo: leanprover-community/mathlib
 algebra.quaternion:
   comment:
@@ -4397,6 +4385,8 @@ combinatorics.simple_graph.density:
 combinatorics.simple_graph.ends.defs:
   ported: false
 combinatorics.simple_graph.ends.properties:
+  ported: false
+combinatorics.simple_graph.finsubgraph:
   ported: false
 combinatorics.simple_graph.hasse:
   ported: false
@@ -9115,8 +9105,8 @@ linear_algebra.tensor_power:
   ported: false
 linear_algebra.tensor_product:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/TensorProduct.lean
@@ -9136,16 +9126,9 @@ linear_algebra.vandermonde:
 logic.basic:
   mathlib4_file: Mathlib/Logic/Basic.lean
   mathlib4_pr: null
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2515
   ported: true
   source:
-    commit: feb99064803fd3108e37c18b0f77d0a8344677a3
+    commit: 13cd3e89b30352d5b1b7349f5537ea18ba878e40
     repo: leanprover-community/mathlib
 logic.denumerable:
   mathlib4_file: Mathlib/Logic/Denumerable.lean

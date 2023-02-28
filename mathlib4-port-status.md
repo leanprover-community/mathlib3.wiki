@@ -238,7 +238,7 @@ algebra.hom.group: Yes mathlib4#659 8c53048add6ffacdda0b36c4917bfe37e209b0ba
 algebra.hom.group_action: Yes mathlib4#1424 e7bab9a85e92cf46c02cb4725a7be2f04691e3a7
 algebra.hom.group_instances: Yes mathlib4#941 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
 algebra.hom.iterate: Yes mathlib4#1133 792a2a264169d64986541c6f8f7e3bbb6acb6295
-algebra.hom.non_unital_alg: No mathlib4#2414 bd9851ca476957ea4549eb19b40e7b5ade9428cc
+algebra.hom.non_unital_alg: Yes mathlib4#2414 bd9851ca476957ea4549eb19b40e7b5ade9428cc
 algebra.hom.ring: Yes mathlib4#958 cf9386b56953fb40904843af98b7a80757bbe7f9
 algebra.hom.units: Yes mathlib4#745 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 algebra.homology.Module: 'No'
@@ -403,7 +403,7 @@ algebra.polynomial.big_operators: 'No'
 algebra.polynomial.group_ring_action: 'No'
 algebra.punit_instances: Yes mathlib4#1319 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
 algebra.quadratic_discriminant: 'No'
-algebra.quandle: Yes mathlib4#1817 8631e2d5ea77f6c13054d9151d82b83069680cb1
+algebra.quandle: Yes mathlib4#1817 28aa996fc6fb4317f0083c4e6daf79878d81be33
 algebra.quaternion: No please wait for mathlib3#18382, mathlib3#18347
 algebra.quaternion_basis: 'No'
 algebra.quotient: Yes mathlib4#643 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
@@ -1184,6 +1184,7 @@ combinatorics.simple_graph.degree_sum: 'No'
 combinatorics.simple_graph.density: Yes mathlib4#2492 a4ec43f53b0bd44c697bcc3f5a62edd56f269ef1
 combinatorics.simple_graph.ends.defs: 'No'
 combinatorics.simple_graph.ends.properties: 'No'
+combinatorics.simple_graph.finsubgraph: 'No'
 combinatorics.simple_graph.hasse: 'No'
 combinatorics.simple_graph.inc_matrix: 'No'
 combinatorics.simple_graph.matching: 'No'
@@ -2084,7 +2085,7 @@ linear_algebra.tensor_product_basis: 'No'
 linear_algebra.trace: 'No'
 linear_algebra.unitary_group: 'No'
 linear_algebra.vandermonde: 'No'
-logic.basic: Yes _ feb99064803fd3108e37c18b0f77d0a8344677a3
+logic.basic: Yes _ 13cd3e89b30352d5b1b7349f5537ea18ba878e40
 logic.denumerable: Yes mathlib4#1682 509de852e1de55e1efa8eacfa11df0823f26f226
 logic.embedding.basic: Yes mathlib4#700 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 logic.embedding.set: Yes mathlib4#986 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
