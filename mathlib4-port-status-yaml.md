@@ -4134,7 +4134,12 @@ combinatorics.simple_graph.matching:
 combinatorics.simple_graph.metric:
   ported: false
 combinatorics.simple_graph.partition:
+  mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Partition.lean
+  mathlib4_pr: 2536
   ported: false
+  source:
+    commit: 2303b3e299f1c75b07bceaaac130ce23044d1386
+    repo: leanprover-community/mathlib
 combinatorics.simple_graph.prod:
   ported: false
 combinatorics.simple_graph.regularity.bound:
