@@ -3440,10 +3440,10 @@ category_theory.limits.exact_functor:
   ported: false
 category_theory.limits.filtered:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Filtered.lean
   mathlib4_pr: 2541
   ported: false
