@@ -947,7 +947,7 @@ category_theory.limits.final: 'No'
 category_theory.limits.fubini: 'No'
 category_theory.limits.full_subcategory: 'No'
 category_theory.limits.functor_category: No mathlib4#2381 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
-category_theory.limits.has_limits: No mathlib4#2541 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
+category_theory.limits.has_limits: Yes mathlib4#2368 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 category_theory.limits.is_limit: Yes mathlib4#2354 740acc0e6f9adf4423f92a485d0456fc271482da
 category_theory.limits.kan_extension: 'No'
 category_theory.limits.lattice: 'No'

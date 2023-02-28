@@ -3473,14 +3473,9 @@ category_theory.limits.functor_category:
     commit: e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
     repo: leanprover-community/mathlib
 category_theory.limits.has_limits:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/HasLimits.lean
-  mathlib4_pr: 2541
-  ported: false
+  mathlib4_pr: 2368
+  ported: true
   source:
     commit: 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
     repo: leanprover-community/mathlib
