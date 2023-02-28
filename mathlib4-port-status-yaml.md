@@ -8250,7 +8250,7 @@ linear_algebra.bilinear_form.tensor_product:
 linear_algebra.bilinear_map:
   mathlib4_file: Mathlib/LinearAlgebra/BilinearMap.lean
   mathlib4_pr: 2434
-  ported: false
+  ported: true
   source:
     commit: 87c54600fe3cdc7d32ff5b50873ac724d86aef8d
     repo: leanprover-community/mathlib
