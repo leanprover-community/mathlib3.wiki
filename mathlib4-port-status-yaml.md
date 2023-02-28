@@ -66,14 +66,9 @@ algebra.algebra.basic:
 algebra.algebra.bilinear:
   ported: false
 algebra.algebra.equiv:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Algebra/Equiv.lean
   mathlib4_pr: 2413
-  ported: false
+  ported: true
   source:
     commit: bd9851ca476957ea4549eb19b40e7b5ade9428cc
     repo: leanprover-community/mathlib
