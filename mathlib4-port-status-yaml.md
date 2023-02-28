@@ -67,10 +67,10 @@ algebra.algebra.bilinear:
   ported: false
 algebra.algebra.equiv:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Algebra/Equiv.lean
   mathlib4_pr: 2413
   ported: false
@@ -4157,8 +4157,6 @@ combinatorics.derangements.basic:
   labels:
   - color: cc317c
     name: help wanted
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Combinatorics/Derangements/Basic.lean
