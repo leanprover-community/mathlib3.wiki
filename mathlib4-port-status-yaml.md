@@ -2920,8 +2920,6 @@ category_theory.adjunction.opposites:
     name: WIP
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Adjunction/Opposites.lean
   mathlib4_pr: 2424
   ported: false
@@ -3788,8 +3786,6 @@ category_theory.monoidal.natural_transformation:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/NaturalTransformation.lean
   mathlib4_pr: 2466
   ported: false
@@ -5750,6 +5746,8 @@ data.int.order.basic:
   mathlib4_pr: 584
   mathlib4_sync_prs:
   - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
     - color: ffee44
       name: awaiting-review
     - color: D4C5F9
@@ -6384,6 +6382,8 @@ data.nat.basic:
   mathlib4_pr: null
   mathlib4_sync_prs:
   - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
     - color: ffee44
       name: awaiting-review
     - color: D4C5F9
@@ -9197,6 +9197,8 @@ logic.equiv.fin:
   mathlib4_pr: 1745
   mathlib4_sync_prs:
   - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
     - color: ffee44
       name: awaiting-review
     - color: D4C5F9
