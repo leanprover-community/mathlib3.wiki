@@ -1155,7 +1155,7 @@ algebra.module.submodule.basic:
 algebra.module.submodule.bilinear:
   mathlib4_file: Mathlib/Algebra/Module/Submodule/Bilinear.lean
   mathlib4_pr: 2531
-  ported: false
+  ported: true
   source:
     commit: 6010cf523816335f7bae7f8584cb2edaace73940
     repo: leanprover-community/mathlib
