@@ -320,7 +320,7 @@ algebra.monoid_algebra.to_direct_sum: 'No'
 algebra.ne_zero: Yes mathlib4#557 f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
 algebra.opposites: Yes mathlib4#644 7a89b1aed52bcacbcc4a8ad515e72c5c07268940
 algebra.order.absolute_value: Yes mathlib4#974 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
-algebra.order.algebra: 'No'
+algebra.order.algebra: No mathlib4#2535 f5a600f8102c8bfdbd22781968a20a539304c1b4
 algebra.order.archimedean: Yes mathlib4#1462 6f413f3f7330b94c92a5a27488fdc74e6d483a78
 algebra.order.chebyshev: 'No'
 algebra.order.complete_field: 'No'

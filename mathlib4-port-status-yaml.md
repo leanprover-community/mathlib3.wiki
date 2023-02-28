@@ -1216,7 +1216,12 @@ algebra.order.absolute_value:
     commit: fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
     repo: leanprover-community/mathlib
 algebra.order.algebra:
+  mathlib4_file: Mathlib/Algebra/Order/Algebra.lean
+  mathlib4_pr: 2535
   ported: false
+  source:
+    commit: f5a600f8102c8bfdbd22781968a20a539304c1b4
+    repo: leanprover-community/mathlib
 algebra.order.archimedean:
   mathlib4_file: Mathlib/Algebra/Order/Archimedean.lean
   mathlib4_pr: 1462
