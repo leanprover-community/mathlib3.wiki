@@ -7268,14 +7268,9 @@ data.real.conjugate_exponents:
     commit: bd9851ca476957ea4549eb19b40e7b5ade9428cc
     repo: leanprover-community/mathlib
 data.real.enat_ennreal:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Real/ENatENNReal.lean
   mathlib4_pr: 2529
-  ported: false
+  ported: true
   source:
     commit: 53b216bcc1146df1c4a0a86877890ea9f1f01589
     repo: leanprover-community/mathlib
