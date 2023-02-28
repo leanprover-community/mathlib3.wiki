@@ -1187,7 +1187,7 @@ combinatorics.simple_graph.hasse: 'No'
 combinatorics.simple_graph.inc_matrix: 'No'
 combinatorics.simple_graph.matching: 'No'
 combinatorics.simple_graph.metric: 'No'
-combinatorics.simple_graph.partition: No mathlib4#2536 2303b3e299f1c75b07bceaaac130ce23044d1386
+combinatorics.simple_graph.partition: Yes mathlib4#2536 2303b3e299f1c75b07bceaaac130ce23044d1386
 combinatorics.simple_graph.prod: 'No'
 combinatorics.simple_graph.regularity.bound: 'No'
 combinatorics.simple_graph.regularity.energy: 'No'
