@@ -8762,7 +8762,12 @@ linear_algebra.basic:
     commit: b363547b3113d350d053abdf2884e9850a56b205
     repo: leanprover-community/mathlib
 linear_algebra.basis:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Basis.lean
+  mathlib4_pr: 2435
+  ported: true
+  source:
+    commit: 2f4cdce0c2f2f3b8cd58f05d556d03b468e1eb2e
+    repo: leanprover-community/mathlib
 linear_algebra.basis.bilinear:
   ported: false
 linear_algebra.bilinear_form:
