@@ -4356,8 +4356,6 @@ combinatorics.simple_graph.connectivity:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Connectivity.lean
   mathlib4_pr: 2514
   ported: false
@@ -8764,17 +8762,7 @@ linear_algebra.basic:
     commit: b363547b3113d350d053abdf2884e9850a56b205
     repo: leanprover-community/mathlib
 linear_algebra.basis:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/LinearAlgebra/Basis.lean
-  mathlib4_pr: 2435
   ported: false
-  source:
-    commit: 2f4cdce0c2f2f3b8cd58f05d556d03b468e1eb2e
-    repo: leanprover-community/mathlib
 linear_algebra.basis.bilinear:
   ported: false
 linear_algebra.bilinear_form:
