@@ -6389,6 +6389,12 @@ data.nat.basic:
     - color: D4C5F9
       name: mathlib3-pair
     num: 2106
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2542
   ported: true
   source:
     commit: 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
