@@ -1467,7 +1467,7 @@ data.matrix.pequiv: 'No'
 data.matrix.rank: 'No'
 data.mllist: No probably not needed
 data.multiset.antidiagonal: Yes mathlib4#1562 9003f28797c0664a49e4179487267c494477d853
-data.multiset.basic: Yes mathlib4#429 ccad6d5093bd2f5c6ca621fc74674cce51355af6 mathlib4#1491
+data.multiset.basic: Yes mathlib4#429 7c523cb78f4153682c2929e3006c863bfef463d0 mathlib4#1491
   ; ad hoc port exists
 data.multiset.bind: Yes mathlib4#1537 f694c7dead66f5d4c80f446c796a5aad14707f0e
 data.multiset.dedup: Yes mathlib4#1541 9003f28797c0664a49e4179487267c494477d853

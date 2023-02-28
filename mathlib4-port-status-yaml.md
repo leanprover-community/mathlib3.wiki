@@ -5815,7 +5815,7 @@ data.multiset.basic:
   mathlib4_pr: 429
   ported: true
   source:
-    commit: ccad6d5093bd2f5c6ca621fc74674cce51355af6
+    commit: 7c523cb78f4153682c2929e3006c863bfef463d0
     repo: leanprover-community/mathlib
 data.multiset.bind:
   mathlib4_file: Mathlib/Data/Multiset/Bind.lean
