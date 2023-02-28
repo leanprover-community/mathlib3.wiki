@@ -190,7 +190,7 @@ algebra.big_operators.order:
   mathlib4_pr: 1673
   ported: true
   source:
-    commit: afdb4fa3b32d41106a4a09b371ce549ad7958abd
+    commit: 824f9ae93a4f5174d2ea948e2d75843dd83447bb
     repo: leanprover-community/mathlib
 algebra.big_operators.pi:
   mathlib4_file: Mathlib/Algebra/BigOperators/Pi.lean
@@ -1606,7 +1606,7 @@ algebra.order.ring.canonical:
   mathlib4_pr: 905
   ported: true
   source:
-    commit: a1b3559280c8e09220759127b400d1b02d7ac071
+    commit: 824f9ae93a4f5174d2ea948e2d75843dd83447bb
     repo: leanprover-community/mathlib
 algebra.order.ring.char_zero:
   mathlib4_file: Mathlib/Algebra/Order/Ring/CharZero.lean
@@ -4169,7 +4169,7 @@ combinatorics.simple_graph.trails:
 combinatorics.simple_graph.triangle.basic:
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Triangle/Basic.lean
   mathlib4_pr: 2494
-  ported: false
+  ported: true
   source:
     commit: cd7f0626a0b04be1dda223a26123313514a55fb4
     repo: leanprover-community/mathlib
@@ -6818,7 +6818,7 @@ data.real.cau_seq_completion:
 data.real.conjugate_exponents:
   mathlib4_file: Mathlib/Data/Real/ConjugateExponents.lean
   mathlib4_pr: 2411
-  ported: false
+  ported: true
   source:
     commit: bd9851ca476957ea4549eb19b40e7b5ade9428cc
     repo: leanprover-community/mathlib

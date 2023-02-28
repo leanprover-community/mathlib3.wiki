@@ -70,7 +70,7 @@ algebra.big_operators.multiset.lemmas: Yes mathlib4#1536 0a0ec35061ed9960bf0e7ff
 algebra.big_operators.nat_antidiagonal: Yes mathlib4#1656 008205aa645b3f194c1da47025c5f110c8406eab
 algebra.big_operators.norm_num: 'No'
 algebra.big_operators.option: Yes mathlib4#1653 008205aa645b3f194c1da47025c5f110c8406eab
-algebra.big_operators.order: Yes mathlib4#1673 afdb4fa3b32d41106a4a09b371ce549ad7958abd
+algebra.big_operators.order: Yes mathlib4#1673 824f9ae93a4f5174d2ea948e2d75843dd83447bb
 algebra.big_operators.pi: Yes mathlib4#1687 509de852e1de55e1efa8eacfa11df0823f26f226
 algebra.big_operators.ring: Yes mathlib4#1645 008205aa645b3f194c1da47025c5f110c8406eab
 algebra.big_operators.ring_equiv: Yes mathlib4#1647 008205aa645b3f194c1da47025c5f110c8406eab
@@ -378,7 +378,7 @@ algebra.order.positive.field: Yes mathlib4#1129 bbeb185db4ccee8ed07dc48449414ebf
 algebra.order.positive.ring: Yes mathlib4#911 655994e298904d7e5bbd1e18c95defd7b543eb94
 algebra.order.rearrangement: No mathlib4#2268 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 algebra.order.ring.abs: Yes mathlib4#929 10b4e499f43088dd3bb7b5796184ad5216648ab1
-algebra.order.ring.canonical: Yes mathlib4#905 a1b3559280c8e09220759127b400d1b02d7ac071
+algebra.order.ring.canonical: Yes mathlib4#905 824f9ae93a4f5174d2ea948e2d75843dd83447bb
 algebra.order.ring.char_zero: Yes mathlib4#905 655994e298904d7e5bbd1e18c95defd7b543eb94
 algebra.order.ring.cone: Yes mathlib4#935 10b4e499f43088dd3bb7b5796184ad5216648ab1
 algebra.order.ring.defs: Yes mathlib4#905 655994e298904d7e5bbd1e18c95defd7b543eb94
@@ -1196,7 +1196,7 @@ combinatorics.simple_graph.regularity.uniform: 'No'
 combinatorics.simple_graph.strongly_regular: Yes mathlib4#2476 2b35fc7bea4640cb75e477e83f32fbd538920822
 combinatorics.simple_graph.subgraph: Yes mathlib4#2495 d6e84a0d3db8910c99b3aa0c56be88fa8bab6f80
 combinatorics.simple_graph.trails: 'No'
-combinatorics.simple_graph.triangle.basic: No mathlib4#2494 cd7f0626a0b04be1dda223a26123313514a55fb4
+combinatorics.simple_graph.triangle.basic: Yes mathlib4#2494 cd7f0626a0b04be1dda223a26123313514a55fb4
 combinatorics.young.semistandard_tableau: Yes mathlib4#2067 b363547b3113d350d053abdf2884e9850a56b205
 combinatorics.young.young_diagram: Yes mathlib4#1994 59694bd07f0a39c5beccba34bd9f413a160782bf
 computability.DFA: Yes mathlib4#2317 32253a1a1071173b33dc7d6a218cf722c6feb514
@@ -1664,7 +1664,7 @@ data.real.basic: Yes mathlib4#1514 7c523cb78f4153682c2929e3006c863bfef463d0
 data.real.cardinality: 'No'
 data.real.cau_seq: Yes mathlib4#1124 9116dd6709f303dcf781632e15fdef382b0fc579
 data.real.cau_seq_completion: Yes mathlib4#1440 40acfb6aa7516ffe6f91136691df012a64683390
-data.real.conjugate_exponents: No mathlib4#2411 bd9851ca476957ea4549eb19b40e7b5ade9428cc
+data.real.conjugate_exponents: Yes mathlib4#2411 bd9851ca476957ea4549eb19b40e7b5ade9428cc
 data.real.enat_ennreal: No mathlib4#2529 53b216bcc1146df1c4a0a86877890ea9f1f01589
 data.real.ennreal: Yes mathlib4#2388 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
 data.real.ereal: Yes mathlib4#2501 afdb4fa3b32d41106a4a09b371ce549ad7958abd please
