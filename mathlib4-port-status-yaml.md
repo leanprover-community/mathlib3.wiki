@@ -4479,10 +4479,12 @@ computability.partrec_code:
   ported: false
 computability.primrec:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Computability/Primrec.lean
   mathlib4_pr: 2360
   ported: false
