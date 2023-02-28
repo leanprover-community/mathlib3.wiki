@@ -11085,7 +11085,7 @@ topology.constructions:
   mathlib4_pr: 1906
   ported: true
   source:
-    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    commit: 0c1f285a9f6e608ae2bdffa3f993eafb01eba829
     repo: leanprover-community/mathlib
 topology.continuous_function.algebra:
   ported: false
@@ -11701,7 +11701,7 @@ topology.uniform_space.separation:
   mathlib4_pr: 2014
   ported: true
   source:
-    commit: d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
+    commit: 0c1f285a9f6e608ae2bdffa3f993eafb01eba829
     repo: leanprover-community/mathlib
 topology.uniform_space.uniform_convergence:
   mathlib4_file: Mathlib/Topology/UniformSpace/UniformConvergence.lean

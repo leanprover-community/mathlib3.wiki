@@ -2779,7 +2779,7 @@ topology.category.TopCommRing: 'No'
 topology.category.UniformSpace: 'No'
 topology.compact_open: Yes mathlib4#2123 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.connected: Yes mathlib4#1934 d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
-topology.constructions: Yes mathlib4#1906 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+topology.constructions: Yes mathlib4#1906 0c1f285a9f6e608ae2bdffa3f993eafb01eba829
 topology.continuous_function.algebra: 'No'
 topology.continuous_function.basic: Yes mathlib4#2053 b363547b3113d350d053abdf2884e9850a56b205
 topology.continuous_function.bounded: 'No'
@@ -2934,7 +2934,7 @@ topology.uniform_space.equicontinuity: Yes mathlib4#2457 f2ce6086713c78a7f880485
 topology.uniform_space.equiv: Yes mathlib4#2092 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.uniform_space.matrix: 'No'
 topology.uniform_space.pi: Yes mathlib4#2048 2705404e701abc6b3127da906f40bae062a169c9
-topology.uniform_space.separation: Yes mathlib4#2014 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
+topology.uniform_space.separation: Yes mathlib4#2014 0c1f285a9f6e608ae2bdffa3f993eafb01eba829
 topology.uniform_space.uniform_convergence: Yes mathlib4#2051 2705404e701abc6b3127da906f40bae062a169c9
 topology.uniform_space.uniform_convergence_topology: Yes mathlib4#2159 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 topology.uniform_space.uniform_embedding: Yes mathlib4#2038 2705404e701abc6b3127da906f40bae062a169c9
