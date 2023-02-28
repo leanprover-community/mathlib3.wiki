@@ -7309,8 +7309,6 @@ data.real.enat_ennreal:
     name: mathlib-port
   - color: 06e039
     name: ready-to-merge
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Data/Real/ENatENNReal.lean
   mathlib4_pr: 2529
   ported: false
