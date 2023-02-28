@@ -2916,8 +2916,6 @@ category_theory.adjunction.opposites:
   labels:
   - color: cc317c
     name: help wanted
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Adjunction/Opposites.lean
@@ -4484,8 +4482,6 @@ computability.primrec:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Computability/Primrec.lean
   mathlib4_pr: 2360
   ported: false
