@@ -166,6 +166,7 @@ algebra.direct_sum.ring: No mathlib4#1968 861a26926586cd46ff80264d121cdb6fa0e35c
 algebra.divisibility.basic: Yes mathlib4#833 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 algebra.divisibility.units: Yes mathlib4#848 e574b1a4e891376b0ef974b926da39e05da12a06
 algebra.dual_number: 'No'
+algebra.dual_quaternion: 'No'
 algebra.euclidean_domain.basic: Yes mathlib4#919 655994e298904d7e5bbd1e18c95defd7b543eb94
 algebra.euclidean_domain.defs: Yes mathlib4#871 f1a2caaf51ef593799107fe9a8d5e411599f3996
 algebra.euclidean_domain.instances: Yes mathlib4#959 e1bccd6e40ae78370f01659715d3c948716e3b7e
@@ -222,7 +223,7 @@ algebra.group_with_zero.inj_surj: Yes mathlib4#722 a148d797a1094ab554ad4183a4ad6
 algebra.group_with_zero.power: Yes mathlib4#1251 46a64b5b4268c594af770c44d9e502afc6a515cb
 algebra.group_with_zero.semiconj: Yes mathlib4#757 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 algebra.group_with_zero.units.basic: Yes mathlib4#735 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-algebra.group_with_zero.units.lemmas: Yes mathlib4#920 4dc134b97a3de65ef2ed881f3513d56260971562
+algebra.group_with_zero.units.lemmas: Yes mathlib4#920 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 algebra.hierarchy_design: Yes mathlib4#657 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
 algebra.hom.aut: Yes mathlib4#1111 d4f69d96f3532729da8ebb763f4bc26fcf640f06
 algebra.hom.centroid: Yes mathlib4#1325 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
@@ -239,7 +240,7 @@ algebra.hom.group_instances: Yes mathlib4#941 2ed7e4aec72395b6a7c3ac4ac7873a7a43
 algebra.hom.iterate: Yes mathlib4#1133 792a2a264169d64986541c6f8f7e3bbb6acb6295
 algebra.hom.non_unital_alg: No mathlib4#2414 bd9851ca476957ea4549eb19b40e7b5ade9428cc
 algebra.hom.ring: Yes mathlib4#958 cf9386b56953fb40904843af98b7a80757bbe7f9
-algebra.hom.units: Yes mathlib4#745 76171581280d5b5d1e2d1f4f37e5420357bdc636
+algebra.hom.units: Yes mathlib4#745 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 algebra.homology.Module: 'No'
 algebra.homology.additive: 'No'
 algebra.homology.augment: 'No'

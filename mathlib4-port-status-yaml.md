@@ -482,6 +482,8 @@ algebra.divisibility.units:
     repo: leanprover-community/mathlib
 algebra.dual_number:
   ported: false
+algebra.dual_quaternion:
+  ported: false
 algebra.euclidean_domain.basic:
   mathlib4_file: Mathlib/Algebra/EuclideanDomain/Basic.lean
   mathlib4_pr: 919
@@ -877,16 +879,9 @@ algebra.group_with_zero.units.basic:
 algebra.group_with_zero.units.lemmas:
   mathlib4_file: Mathlib/Algebra/GroupWithZero/Units/Lemmas.lean
   mathlib4_pr: 920
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2191
   ported: true
   source:
-    commit: 4dc134b97a3de65ef2ed881f3513d56260971562
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
 algebra.hierarchy_design:
   mathlib4_file: Mathlib/Algebra/HierarchyDesign.lean
@@ -1008,16 +1003,9 @@ algebra.hom.ring:
 algebra.hom.units:
   mathlib4_file: Mathlib/Algebra/Hom/Units.lean
   mathlib4_pr: 745
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2191
   ported: true
   source:
-    commit: 76171581280d5b5d1e2d1f4f37e5420357bdc636
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
 algebra.homology.Module:
   ported: false
