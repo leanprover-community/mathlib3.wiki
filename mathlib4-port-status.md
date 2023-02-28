@@ -731,6 +731,7 @@ analysis.normed_space.ray: 'No'
 analysis.normed_space.riesz_lemma: 'No'
 analysis.normed_space.spectrum: 'No'
 analysis.normed_space.star.basic: 'No'
+analysis.normed_space.star.continuous_functional_calculus: 'No'
 analysis.normed_space.star.exponential: 'No'
 analysis.normed_space.star.gelfand_duality: 'No'
 analysis.normed_space.star.matrix: 'No'
@@ -940,13 +941,13 @@ category_theory.limits.constructions.zero_objects: 'No'
 category_theory.limits.creates: 'No'
 category_theory.limits.essentially_small: 'No'
 category_theory.limits.exact_functor: 'No'
-category_theory.limits.filtered: 'No'
+category_theory.limits.filtered: No mathlib4#2541 e4ee4e30418efcb8cf304ba76ad653aeec04ba6e
 category_theory.limits.filtered_colimit_commutes_finite_limit: 'No'
 category_theory.limits.final: 'No'
 category_theory.limits.fubini: 'No'
 category_theory.limits.full_subcategory: 'No'
 category_theory.limits.functor_category: No mathlib4#2381 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
-category_theory.limits.has_limits: No mathlib4#2522 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
+category_theory.limits.has_limits: No mathlib4#2541 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 category_theory.limits.is_limit: Yes mathlib4#2354 740acc0e6f9adf4423f92a485d0456fc271482da
 category_theory.limits.kan_extension: 'No'
 category_theory.limits.lattice: 'No'

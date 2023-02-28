@@ -2721,6 +2721,8 @@ analysis.normed_space.spectrum:
   ported: false
 analysis.normed_space.star.basic:
   ported: false
+analysis.normed_space.star.continuous_functional_calculus:
+  ported: false
 analysis.normed_space.star.exponential:
   ported: false
 analysis.normed_space.star.gelfand_duality:
@@ -3437,7 +3439,12 @@ category_theory.limits.essentially_small:
 category_theory.limits.exact_functor:
   ported: false
 category_theory.limits.filtered:
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Filtered.lean
+  mathlib4_pr: 2541
   ported: false
+  source:
+    commit: e4ee4e30418efcb8cf304ba76ad653aeec04ba6e
+    repo: leanprover-community/mathlib
 category_theory.limits.filtered_colimit_commutes_finite_limit:
   ported: false
 category_theory.limits.final:
@@ -3461,15 +3468,8 @@ category_theory.limits.functor_category:
     commit: e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
     repo: leanprover-community/mathlib
 category_theory.limits.has_limits:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/HasLimits.lean
-  mathlib4_pr: 2522
+  mathlib4_pr: 2541
   ported: false
   source:
     commit: 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
