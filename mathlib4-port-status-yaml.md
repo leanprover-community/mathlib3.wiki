@@ -1153,7 +1153,12 @@ algebra.module.submodule.basic:
     commit: feb99064803fd3108e37c18b0f77d0a8344677a3
     repo: leanprover-community/mathlib
 algebra.module.submodule.bilinear:
+  mathlib4_file: Mathlib/Algebra/Module/Submodule/Bilinear.lean
+  mathlib4_pr: 2531
   ported: false
+  source:
+    commit: 6010cf523816335f7bae7f8584cb2edaace73940
+    repo: leanprover-community/mathlib
 algebra.module.submodule.lattice:
   mathlib4_file: Mathlib/Algebra/Module/Submodule/Lattice.lean
   mathlib4_pr: 1898

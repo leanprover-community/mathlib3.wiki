@@ -306,7 +306,7 @@ algebra.module.pointwise_pi: Yes mathlib4#1557 9003f28797c0664a49e4179487267c494
 algebra.module.prod: Yes mathlib4#1282 a437a2499163d85d670479f69f625f461cc5fef9
 algebra.module.projective: 'No'
 algebra.module.submodule.basic: Yes mathlib4#1888 feb99064803fd3108e37c18b0f77d0a8344677a3
-algebra.module.submodule.bilinear: 'No'
+algebra.module.submodule.bilinear: No mathlib4#2531 6010cf523816335f7bae7f8584cb2edaace73940
 algebra.module.submodule.lattice: Yes mathlib4#1898 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.module.submodule.pointwise: Yes mathlib4#2285 48085f140e684306f9e7da907cd5932056d1aded
 algebra.module.torsion: 'No'
