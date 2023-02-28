@@ -1872,8 +1872,8 @@ algebra.quandle:
   mathlib4_pr: 1817
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2393
@@ -8370,6 +8370,15 @@ group_theory.group_action.pi:
 group_theory.group_action.prod:
   mathlib4_file: Mathlib/GroupTheory/GroupAction/Prod.lean
   mathlib4_pr: 1056
+  mathlib4_sync_prs:
+  - labels:
+    - color: f9d0c4
+      name: awaiting-author
+    - color: bfd4f2
+      name: delegated
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2344
   ported: true
   source:
     commit: aba57d4d3dae35460225919dcd82fe91355162f9
@@ -8787,8 +8796,8 @@ linear_algebra.basic:
     repo: leanprover-community/mathlib
 linear_algebra.basis:
   labels:
-  - color: cc317c
-    name: help wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Basis.lean
@@ -9141,8 +9150,8 @@ logic.basic:
   mathlib4_pr: null
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2515
