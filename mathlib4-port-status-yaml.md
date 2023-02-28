@@ -2922,7 +2922,12 @@ category_theory.category.galois_connection:
     commit: d82b87871d9a274884dff5263fa4f5d93bcce1d6
     repo: leanprover-community/mathlib
 category_theory.category.pairwise:
+  mathlib4_file: Mathlib/CategoryTheory/Category/Pairwise.lean
+  mathlib4_pr: 2534
   ported: false
+  source:
+    commit: d82b87871d9a274884dff5263fa4f5d93bcce1d6
+    repo: leanprover-community/mathlib
 category_theory.category.preorder:
   mathlib4_file: Mathlib/CategoryTheory/Category/Preorder.lean
   mathlib4_pr: 2206
