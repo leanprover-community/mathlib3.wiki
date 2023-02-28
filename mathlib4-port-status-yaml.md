@@ -988,10 +988,10 @@ algebra.hom.iterate:
     repo: leanprover-community/mathlib
 algebra.hom.non_unital_alg:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Hom/NonUnitalAlg.lean
   mathlib4_pr: 2414
   ported: false
