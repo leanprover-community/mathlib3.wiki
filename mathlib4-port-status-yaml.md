@@ -4400,7 +4400,17 @@ combinatorics.simple_graph.regularity.equitabilise:
     commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.regularity.uniform:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean
+  mathlib4_pr: 2547
   ported: false
+  source:
+    commit: 32b08ef840dd25ca2e47e035c5da03ce16d2dc3c
+    repo: leanprover-community/mathlib
 combinatorics.simple_graph.strongly_regular:
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/StronglyRegular.lean
   mathlib4_pr: 2476

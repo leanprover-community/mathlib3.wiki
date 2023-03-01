@@ -1195,7 +1195,7 @@ combinatorics.simple_graph.prod: 'No'
 combinatorics.simple_graph.regularity.bound: 'No'
 combinatorics.simple_graph.regularity.energy: 'No'
 combinatorics.simple_graph.regularity.equitabilise: Yes mathlib4#2087 4c19a16e4b705bf135cf9a80ac18fcc99c438514
-combinatorics.simple_graph.regularity.uniform: 'No'
+combinatorics.simple_graph.regularity.uniform: No mathlib4#2547 32b08ef840dd25ca2e47e035c5da03ce16d2dc3c
 combinatorics.simple_graph.strongly_regular: Yes mathlib4#2476 2b35fc7bea4640cb75e477e83f32fbd538920822
 combinatorics.simple_graph.subgraph: Yes mathlib4#2495 d6e84a0d3db8910c99b3aa0c56be88fa8bab6f80
 combinatorics.simple_graph.trails: 'No'
