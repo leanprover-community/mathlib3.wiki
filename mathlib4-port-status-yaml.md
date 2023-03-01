@@ -83,8 +83,8 @@ algebra.algebra.operations:
   ported: false
 algebra.algebra.pi:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Algebra/Pi.lean
@@ -112,10 +112,10 @@ algebra.algebra.subalgebra.tower:
   ported: false
 algebra.algebra.tower:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/Algebra/Tower.lean
   mathlib4_pr: 2548
   ported: false
@@ -3457,14 +3457,9 @@ category_theory.limits.essentially_small:
 category_theory.limits.exact_functor:
   ported: false
 category_theory.limits.filtered:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Filtered.lean
   mathlib4_pr: 2541
-  ported: false
+  ported: true
   source:
     commit: e4ee4e30418efcb8cf304ba76ad653aeec04ba6e
     repo: leanprover-community/mathlib
@@ -3517,16 +3512,9 @@ category_theory.limits.over:
 category_theory.limits.pi:
   ported: false
 category_theory.limits.preserves.basic:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Basic.lean
-  mathlib4_pr: 2381
-  ported: false
+  mathlib4_pr: 2377
+  ported: true
   source:
     commit: e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
     repo: leanprover-community/mathlib
@@ -4365,14 +4353,9 @@ combinatorics.simple_graph.coloring:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.connectivity:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Connectivity.lean
   mathlib4_pr: 2514
-  ported: false
+  ported: true
   source:
     commit: 13cd3e89b30352d5b1b7349f5537ea18ba878e40
     repo: leanprover-community/mathlib
@@ -8846,7 +8829,17 @@ linear_algebra.cross_product:
 linear_algebra.determinant:
   ported: false
 linear_algebra.dfinsupp:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/Dfinsupp.lean
+  mathlib4_pr: 2550
   ported: false
+  source:
+    commit: a148d797a1094ab554ad4183a4ad6f130358ef64
+    repo: leanprover-community/mathlib
 linear_algebra.dimension:
   ported: false
 linear_algebra.direct_sum.finsupp:
@@ -9122,14 +9115,9 @@ linear_algebra.tensor_algebra.grading:
 linear_algebra.tensor_power:
   ported: false
 linear_algebra.tensor_product:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/TensorProduct.lean
   mathlib4_pr: 2539
-  ported: false
+  ported: true
   source:
     commit: b0c712376e4ef44c53c3b872157ef44dfe9f9599
     repo: leanprover-community/mathlib

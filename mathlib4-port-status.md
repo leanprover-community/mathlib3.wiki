@@ -942,7 +942,7 @@ category_theory.limits.constructions.zero_objects: 'No'
 category_theory.limits.creates: 'No'
 category_theory.limits.essentially_small: 'No'
 category_theory.limits.exact_functor: 'No'
-category_theory.limits.filtered: No mathlib4#2541 e4ee4e30418efcb8cf304ba76ad653aeec04ba6e
+category_theory.limits.filtered: Yes mathlib4#2541 e4ee4e30418efcb8cf304ba76ad653aeec04ba6e
 category_theory.limits.filtered_colimit_commutes_finite_limit: 'No'
 category_theory.limits.final: 'No'
 category_theory.limits.fubini: 'No'
@@ -956,7 +956,7 @@ category_theory.limits.mono_coprod: 'No'
 category_theory.limits.opposites: 'No'
 category_theory.limits.over: 'No'
 category_theory.limits.pi: 'No'
-category_theory.limits.preserves.basic: No mathlib4#2381 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
+category_theory.limits.preserves.basic: Yes mathlib4#2377 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
 category_theory.limits.preserves.filtered: 'No'
 category_theory.limits.preserves.finite: 'No'
 category_theory.limits.preserves.functor_category: 'No'
@@ -1180,7 +1180,7 @@ combinatorics.simple_graph.adj_matrix: 'No'
 combinatorics.simple_graph.basic: Yes mathlib4#1883 db53863fb135228820ee0b08e8dce9349a3d911b
 combinatorics.simple_graph.clique: Yes mathlib4#2489 cd7f0626a0b04be1dda223a26123313514a55fb4
 combinatorics.simple_graph.coloring: Yes mathlib4#2526 70fd9563a21e7b963887c9360bd29b2393e6225a
-combinatorics.simple_graph.connectivity: No mathlib4#2514 13cd3e89b30352d5b1b7349f5537ea18ba878e40
+combinatorics.simple_graph.connectivity: Yes mathlib4#2514 13cd3e89b30352d5b1b7349f5537ea18ba878e40
 combinatorics.simple_graph.degree_sum: 'No'
 combinatorics.simple_graph.density: Yes mathlib4#2492 a4ec43f53b0bd44c697bcc3f5a62edd56f269ef1
 combinatorics.simple_graph.ends.defs: 'No'
@@ -1986,7 +1986,7 @@ linear_algebra.coevaluation: 'No'
 linear_algebra.contraction: 'No'
 linear_algebra.cross_product: 'No'
 linear_algebra.determinant: 'No'
-linear_algebra.dfinsupp: 'No'
+linear_algebra.dfinsupp: No mathlib4#2550 a148d797a1094ab554ad4183a4ad6f130358ef64
 linear_algebra.dimension: 'No'
 linear_algebra.direct_sum.finsupp: 'No'
 linear_algebra.direct_sum.tensor_product: 'No'
@@ -2081,7 +2081,7 @@ linear_algebra.symplectic_group: 'No'
 linear_algebra.tensor_algebra.basic: 'No'
 linear_algebra.tensor_algebra.grading: 'No'
 linear_algebra.tensor_power: 'No'
-linear_algebra.tensor_product: No mathlib4#2539 b0c712376e4ef44c53c3b872157ef44dfe9f9599
+linear_algebra.tensor_product: Yes mathlib4#2539 b0c712376e4ef44c53c3b872157ef44dfe9f9599
 linear_algebra.tensor_product_basis: 'No'
 linear_algebra.trace: 'No'
 linear_algebra.unitary_group: 'No'
