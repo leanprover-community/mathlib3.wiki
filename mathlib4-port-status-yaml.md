@@ -4351,7 +4351,17 @@ combinatorics.set_family.shadow:
     commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.acyclic:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Acyclic.lean
+  mathlib4_pr: 2559
   ported: false
+  source:
+    commit: b07688016d62f81d14508ff339ea3415558d6353
+    repo: leanprover-community/mathlib
 combinatorics.simple_graph.adj_matrix:
   ported: false
 combinatorics.simple_graph.basic:
