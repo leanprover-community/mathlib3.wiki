@@ -11348,6 +11348,11 @@ set_theory.ordinal.cantor_normal_form:
 set_theory.ordinal.exponential:
   mathlib4_file: Mathlib/SetTheory/Ordinal/Exponential.lean
   mathlib4_pr: 2330
+  mathlib4_sync_prs:
+  - labels:
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2551
   ported: true
   source:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
