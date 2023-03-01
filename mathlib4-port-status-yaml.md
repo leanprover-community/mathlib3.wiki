@@ -11349,6 +11349,8 @@ set_theory.ordinal.exponential:
   mathlib4_pr: 2330
   mathlib4_sync_prs:
   - labels:
+    - color: f9c109
+      name: needs-mathlib-SHA
     - color: D4C5F9
       name: mathlib3-pair
     num: 2551
