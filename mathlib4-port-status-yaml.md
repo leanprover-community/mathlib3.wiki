@@ -69,6 +69,8 @@ algebra.algebra.bilinear:
     name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Algebra/Bilinear.lean
   mathlib4_pr: 2552
   ported: false
@@ -4351,14 +4353,9 @@ combinatorics.set_family.shadow:
     commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.acyclic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Acyclic.lean
   mathlib4_pr: 2559
-  ported: false
+  ported: true
   source:
     commit: b07688016d62f81d14508ff339ea3415558d6353
     repo: leanprover-community/mathlib
@@ -6571,6 +6568,8 @@ data.nat.digits:
     name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Nat/Digits.lean
   mathlib4_pr: 2300
   ported: false
