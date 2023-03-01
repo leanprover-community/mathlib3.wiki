@@ -55,7 +55,7 @@ algebra.algebra.spectrum: 'No'
 algebra.algebra.subalgebra.basic: 'No'
 algebra.algebra.subalgebra.pointwise: 'No'
 algebra.algebra.subalgebra.tower: 'No'
-algebra.algebra.tower: No mathlib4#2548 71150516f28d9826c7341f8815b31f7d8770c212
+algebra.algebra.tower: 'No'
 algebra.algebra.unitization: 'No'
 algebra.algebraic_card: 'No'
 algebra.associated: Yes mathlib4#1098 2f3994e1b117b1e1da49bcfb67334f33460c3ce4

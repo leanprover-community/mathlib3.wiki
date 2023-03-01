@@ -106,17 +106,7 @@ algebra.algebra.subalgebra.pointwise:
 algebra.algebra.subalgebra.tower:
   ported: false
 algebra.algebra.tower:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Algebra/Algebra/Tower.lean
-  mathlib4_pr: 2548
   ported: false
-  source:
-    commit: 71150516f28d9826c7341f8815b31f7d8770c212
-    repo: leanprover-community/mathlib
 algebra.algebra.unitization:
   ported: false
 algebra.algebraic_card:
