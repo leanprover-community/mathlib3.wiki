@@ -112,10 +112,10 @@ algebra.algebra.subalgebra.tower:
   ported: false
 algebra.algebra.tower:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Algebra/Tower.lean
   mathlib4_pr: 2548
   ported: false
