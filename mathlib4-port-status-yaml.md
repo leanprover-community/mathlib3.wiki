@@ -64,16 +64,9 @@ algebra.algebra.basic:
     commit: 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
     repo: leanprover-community/mathlib
 algebra.algebra.bilinear:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Algebra/Bilinear.lean
   mathlib4_pr: 2552
-  ported: false
+  ported: true
   source:
     commit: 657df4339ae6ceada048c8a2980fb10e393143ec
     repo: leanprover-community/mathlib
@@ -256,8 +249,6 @@ algebra.big_operators.ring:
   mathlib4_pr: 1645
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
@@ -3550,16 +3541,9 @@ category_theory.limits.preserves.finite:
 category_theory.limits.preserves.functor_category:
   ported: false
 category_theory.limits.preserves.limits:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Limits.lean
-  mathlib4_pr: 2381
-  ported: false
+  mathlib4_pr: 2379
+  ported: true
   source:
     commit: e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
     repo: leanprover-community/mathlib
@@ -3681,16 +3665,9 @@ category_theory.limits.shapes.types:
 category_theory.limits.shapes.wide_equalizers:
   ported: false
 category_theory.limits.shapes.wide_pullbacks:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/WidePullbacks.lean
-  mathlib4_pr: 2522
-  ported: false
+  mathlib4_pr: 2453
+  ported: true
   source:
     commit: f187f1074fa1857c94589cc653c786cadc4c35ff
     repo: leanprover-community/mathlib
@@ -4433,14 +4410,9 @@ combinatorics.simple_graph.regularity.equitabilise:
     commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.regularity.uniform:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean
   mathlib4_pr: 2547
-  ported: false
+  ported: true
   source:
     commit: 32b08ef840dd25ca2e47e035c5da03ce16d2dc3c
     repo: leanprover-community/mathlib
@@ -5204,8 +5176,6 @@ data.finset.pi:
   mathlib4_pr: 1590
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
@@ -6349,8 +6319,6 @@ data.multiset.pi:
   mathlib4_pr: 1551
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
@@ -6563,16 +6531,9 @@ data.nat.count:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
 data.nat.digits:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Nat/Digits.lean
   mathlib4_pr: 2300
-  ported: false
+  ported: true
   source:
     commit: 369525b73f229ccd76a6ec0e0e0bf2be57599768
     repo: leanprover-community/mathlib

@@ -44,7 +44,7 @@ algebra.abs: Yes mathlib4#477 c4658a649d216f57e99621708b09dcb3dcccbd23
 algebra.add_torsor: Yes mathlib4#1542 9003f28797c0664a49e4179487267c494477d853 blocked
   by dangerous instances
 algebra.algebra.basic: Yes mathlib4#2244 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
-algebra.algebra.bilinear: No mathlib4#2552 657df4339ae6ceada048c8a2980fb10e393143ec
+algebra.algebra.bilinear: Yes mathlib4#2552 657df4339ae6ceada048c8a2980fb10e393143ec
 algebra.algebra.equiv: Yes mathlib4#2413 bd9851ca476957ea4549eb19b40e7b5ade9428cc
 algebra.algebra.hom: Yes mathlib4#2371 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
 algebra.algebra.operations: 'No'
@@ -960,7 +960,7 @@ category_theory.limits.preserves.basic: Yes mathlib4#2377 e97cf15cd1aec9bd5c193b
 category_theory.limits.preserves.filtered: 'No'
 category_theory.limits.preserves.finite: 'No'
 category_theory.limits.preserves.functor_category: 'No'
-category_theory.limits.preserves.limits: No mathlib4#2381 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
+category_theory.limits.preserves.limits: Yes mathlib4#2379 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
 category_theory.limits.preserves.opposites: 'No'
 category_theory.limits.preserves.shapes.binary_products: 'No'
 category_theory.limits.preserves.shapes.biproducts: 'No'
@@ -999,7 +999,7 @@ category_theory.limits.shapes.strong_epi: Yes mathlib4#2327 32253a1a1071173b33dc
 category_theory.limits.shapes.terminal: No mathlib4#2522 239d882c4fb58361ee8b3b39fb2091320edef10a
 category_theory.limits.shapes.types: 'No'
 category_theory.limits.shapes.wide_equalizers: 'No'
-category_theory.limits.shapes.wide_pullbacks: No mathlib4#2522 f187f1074fa1857c94589cc653c786cadc4c35ff
+category_theory.limits.shapes.wide_pullbacks: Yes mathlib4#2453 f187f1074fa1857c94589cc653c786cadc4c35ff
 category_theory.limits.shapes.zero_morphisms: 'No'
 category_theory.limits.shapes.zero_objects: 'No'
 category_theory.limits.small_complete: 'No'
@@ -1195,7 +1195,7 @@ combinatorics.simple_graph.prod: 'No'
 combinatorics.simple_graph.regularity.bound: 'No'
 combinatorics.simple_graph.regularity.energy: 'No'
 combinatorics.simple_graph.regularity.equitabilise: Yes mathlib4#2087 4c19a16e4b705bf135cf9a80ac18fcc99c438514
-combinatorics.simple_graph.regularity.uniform: No mathlib4#2547 32b08ef840dd25ca2e47e035c5da03ce16d2dc3c
+combinatorics.simple_graph.regularity.uniform: Yes mathlib4#2547 32b08ef840dd25ca2e47e035c5da03ce16d2dc3c
 combinatorics.simple_graph.strongly_regular: Yes mathlib4#2476 2b35fc7bea4640cb75e477e83f32fbd538920822
 combinatorics.simple_graph.subgraph: Yes mathlib4#2495 d6e84a0d3db8910c99b3aa0c56be88fa8bab6f80
 combinatorics.simple_graph.trails: 'No'
@@ -1525,7 +1525,7 @@ data.nat.choose.multinomial: No mathlib4#2361 2738d2ca56cbc63be80c3bd48e9ed90ad9
 data.nat.choose.sum: Yes mathlib4#2121 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 data.nat.choose.vandermonde: 'No'
 data.nat.count: Yes mathlib4#2209 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
-data.nat.digits: No mathlib4#2300 369525b73f229ccd76a6ec0e0e0bf2be57599768
+data.nat.digits: Yes mathlib4#2300 369525b73f229ccd76a6ec0e0e0bf2be57599768
 data.nat.dist: Yes mathlib4#1023 d50b12ae8e2bd910d08a94823976adae9825718b
 data.nat.even_odd_rec: Yes mathlib4#1148 18a5306c091183ac90884daa9373fa3b178e8607
 data.nat.factorial.basic: Yes mathlib4#1066 d012cd09a9b256d870751284dd6a29882b0be105
