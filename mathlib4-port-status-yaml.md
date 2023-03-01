@@ -82,7 +82,17 @@ algebra.algebra.hom:
 algebra.algebra.operations:
   ported: false
 algebra.algebra.pi:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Algebra/Pi.lean
+  mathlib4_pr: 2549
   ported: false
+  source:
+    commit: b16045e4bf61c6fd619a1a68854ab3d605dcd017
+    repo: leanprover-community/mathlib
 algebra.algebra.prod:
   mathlib4_file: Mathlib/Algebra/Algebra/Prod.lean
   mathlib4_pr: 2383
@@ -101,7 +111,17 @@ algebra.algebra.subalgebra.pointwise:
 algebra.algebra.subalgebra.tower:
   ported: false
 algebra.algebra.tower:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Algebra/Algebra/Tower.lean
+  mathlib4_pr: 2548
   ported: false
+  source:
+    commit: 71150516f28d9826c7341f8815b31f7d8770c212
+    repo: leanprover-community/mathlib
 algebra.algebra.unitization:
   ported: false
 algebra.algebraic_card:
@@ -10942,8 +10962,6 @@ ring_theory.ideal.prod:
   ported: false
 ring_theory.ideal.quotient:
   labels:
-  - color: ee0701
-    name: bug
   - color: ffee44
     name: awaiting-review
   - color: 006B75

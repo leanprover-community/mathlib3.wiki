@@ -48,14 +48,14 @@ algebra.algebra.bilinear: 'No'
 algebra.algebra.equiv: Yes mathlib4#2413 bd9851ca476957ea4549eb19b40e7b5ade9428cc
 algebra.algebra.hom: Yes mathlib4#2371 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
 algebra.algebra.operations: 'No'
-algebra.algebra.pi: 'No'
+algebra.algebra.pi: No mathlib4#2549 b16045e4bf61c6fd619a1a68854ab3d605dcd017
 algebra.algebra.prod: Yes mathlib4#2383 28aa996fc6fb4317f0083c4e6daf79878d81be33
 algebra.algebra.restrict_scalars: 'No'
 algebra.algebra.spectrum: 'No'
 algebra.algebra.subalgebra.basic: 'No'
 algebra.algebra.subalgebra.pointwise: 'No'
 algebra.algebra.subalgebra.tower: 'No'
-algebra.algebra.tower: 'No'
+algebra.algebra.tower: No mathlib4#2548 71150516f28d9826c7341f8815b31f7d8770c212
 algebra.algebra.unitization: 'No'
 algebra.algebraic_card: 'No'
 algebra.associated: Yes mathlib4#1098 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
