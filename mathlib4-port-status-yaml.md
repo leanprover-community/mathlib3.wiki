@@ -3102,8 +3102,8 @@ category_theory.category.galois_connection:
     repo: leanprover-community/mathlib
 category_theory.category.pairwise:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Category/Pairwise.lean
@@ -11708,6 +11708,8 @@ topology.algebra.order.upper_lower:
   labels:
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Topology/Algebra/Order/UpperLower.lean
   mathlib4_pr: 2503
   ported: false
