@@ -3438,10 +3438,10 @@ category_theory.limits.exact_functor:
   ported: false
 category_theory.limits.filtered:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Filtered.lean
   mathlib4_pr: 2541
   ported: false
@@ -4346,10 +4346,10 @@ combinatorics.simple_graph.coloring:
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.connectivity:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Connectivity.lean
   mathlib4_pr: 2514
   ported: false
