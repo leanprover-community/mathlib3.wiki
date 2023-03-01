@@ -65,8 +65,8 @@ algebra.algebra.basic:
     repo: leanprover-community/mathlib
 algebra.algebra.bilinear:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Algebra/Bilinear.lean
@@ -4437,8 +4437,8 @@ combinatorics.simple_graph.regularity.equitabilise:
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.regularity.uniform:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean
