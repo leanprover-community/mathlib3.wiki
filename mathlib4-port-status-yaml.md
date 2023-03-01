@@ -10276,6 +10276,15 @@ order.filter.pi:
 order.filter.pointwise:
   mathlib4_file: Mathlib/Order/Filter/Pointwise.lean
   mathlib4_pr: 1839
+  mathlib4_sync_prs:
+  - labels:
+    - color: f9d0c4
+      name: awaiting-author
+    - color: bfd4f2
+      name: delegated
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2344
   ported: true
   source:
     commit: e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
