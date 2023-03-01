@@ -4352,10 +4352,10 @@ combinatorics.set_family.shadow:
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.acyclic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Acyclic.lean
   mathlib4_pr: 2559
   ported: false
@@ -6567,8 +6567,8 @@ data.nat.count:
     repo: leanprover-community/mathlib
 data.nat.digits:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Nat/Digits.lean
