@@ -101,7 +101,17 @@ algebra.algebra.prod:
     commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
     repo: leanprover-community/mathlib
 algebra.algebra.restrict_scalars:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Algebra/RestrictScalars.lean
+  mathlib4_pr: 2563
   ported: false
+  source:
+    commit: 5ed2c7289af01c01014aa18f5e77623e776ca7c9
+    repo: leanprover-community/mathlib
 algebra.algebra.spectrum:
   ported: false
 algebra.algebra.subalgebra.basic:
@@ -3619,7 +3629,17 @@ category_theory.limits.shapes.normal_mono.basic:
 category_theory.limits.shapes.normal_mono.equalizers:
   ported: false
 category_theory.limits.shapes.products:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Products.lean
+  mathlib4_pr: 2564
   ported: false
+  source:
+    commit: e11bafa5284544728bd3b189942e930e0d4701de
+    repo: leanprover-community/mathlib
 category_theory.limits.shapes.pullbacks:
   labels:
   - color: 1d76db

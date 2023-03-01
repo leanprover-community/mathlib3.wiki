@@ -50,7 +50,7 @@ algebra.algebra.hom: Yes mathlib4#2371 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
 algebra.algebra.operations: 'No'
 algebra.algebra.pi: Yes mathlib4#2549 b16045e4bf61c6fd619a1a68854ab3d605dcd017
 algebra.algebra.prod: Yes mathlib4#2383 28aa996fc6fb4317f0083c4e6daf79878d81be33
-algebra.algebra.restrict_scalars: 'No'
+algebra.algebra.restrict_scalars: No mathlib4#2563 5ed2c7289af01c01014aa18f5e77623e776ca7c9
 algebra.algebra.spectrum: 'No'
 algebra.algebra.subalgebra.basic: 'No'
 algebra.algebra.subalgebra.pointwise: 'No'
@@ -989,7 +989,7 @@ category_theory.limits.shapes.kernels: 'No'
 category_theory.limits.shapes.multiequalizer: 'No'
 category_theory.limits.shapes.normal_mono.basic: 'No'
 category_theory.limits.shapes.normal_mono.equalizers: 'No'
-category_theory.limits.shapes.products: 'No'
+category_theory.limits.shapes.products: No mathlib4#2564 e11bafa5284544728bd3b189942e930e0d4701de
 category_theory.limits.shapes.pullbacks: No mathlib4#2522 7316286ff2942aa14e540add9058c6b0aa1c8070
 category_theory.limits.shapes.reflexive: 'No'
 category_theory.limits.shapes.regular_mono: 'No'
