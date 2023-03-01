@@ -1967,7 +1967,7 @@ linear_algebra.alternating: 'No'
 linear_algebra.annihilating_polynomial: 'No'
 linear_algebra.basic: Yes mathlib4#1979 b363547b3113d350d053abdf2884e9850a56b205
 linear_algebra.basis: Yes mathlib4#2435 2f4cdce0c2f2f3b8cd58f05d556d03b468e1eb2e
-linear_algebra.basis.bilinear: 'No'
+linear_algebra.basis.bilinear: No mathlib4#2546 87c54600fe3cdc7d32ff5b50873ac724d86aef8d
 linear_algebra.bilinear_form: 'No'
 linear_algebra.bilinear_form.tensor_product: 'No'
 linear_algebra.bilinear_map: Yes mathlib4#2434 87c54600fe3cdc7d32ff5b50873ac724d86aef8d
