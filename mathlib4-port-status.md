@@ -48,7 +48,7 @@ algebra.algebra.bilinear: 'No'
 algebra.algebra.equiv: Yes mathlib4#2413 bd9851ca476957ea4549eb19b40e7b5ade9428cc
 algebra.algebra.hom: Yes mathlib4#2371 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
 algebra.algebra.operations: 'No'
-algebra.algebra.pi: No mathlib4#2549 b16045e4bf61c6fd619a1a68854ab3d605dcd017
+algebra.algebra.pi: Yes mathlib4#2549 b16045e4bf61c6fd619a1a68854ab3d605dcd017
 algebra.algebra.prod: Yes mathlib4#2383 28aa996fc6fb4317f0083c4e6daf79878d81be33
 algebra.algebra.restrict_scalars: 'No'
 algebra.algebra.spectrum: 'No'

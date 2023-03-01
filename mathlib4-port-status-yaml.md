@@ -82,14 +82,9 @@ algebra.algebra.hom:
 algebra.algebra.operations:
   ported: false
 algebra.algebra.pi:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Algebra/Pi.lean
   mathlib4_pr: 2549
-  ported: false
+  ported: true
   source:
     commit: b16045e4bf61c6fd619a1a68854ab3d605dcd017
     repo: leanprover-community/mathlib
