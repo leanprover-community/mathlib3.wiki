@@ -8828,8 +8828,8 @@ linear_algebra.determinant:
   ported: false
 linear_algebra.dfinsupp:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Dfinsupp.lean
@@ -9006,10 +9006,8 @@ linear_algebra.matrix.zpow:
   ported: false
 linear_algebra.multilinear.basic:
   labels:
-  - color: ee0701
-    name: bug
-  - color: ffee44
-    name: awaiting-review
+  - color: cc317c
+    name: help wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Multilinear/Basic.lean
