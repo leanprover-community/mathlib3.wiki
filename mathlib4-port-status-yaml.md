@@ -106,7 +106,12 @@ algebra.algebra.subalgebra.pointwise:
 algebra.algebra.subalgebra.tower:
   ported: false
 algebra.algebra.tower:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Algebra/Tower.lean
+  mathlib4_pr: 2548
+  ported: true
+  source:
+    commit: 71150516f28d9826c7341f8815b31f7d8770c212
+    repo: leanprover-community/mathlib
 algebra.algebra.unitization:
   ported: false
 algebra.algebraic_card:
@@ -10280,6 +10285,13 @@ order.galois_connection:
 order.game_add:
   mathlib4_file: Mathlib/Order/GameAdd.lean
   mathlib4_pr: 645
+  mathlib4_sync_prs:
+  - labels:
+    - color: e899cd
+      name: WIP
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2532
   ported: true
   source:
     commit: 99e8971dc62f1f7ecf693d75e75fbbabd55849de
@@ -10577,6 +10589,12 @@ order.rel_iso.basic:
   mathlib4_file: Mathlib/Order/RelIso/Basic.lean
   mathlib4_pr: 772
   mathlib4_sync_prs:
+  - labels:
+    - color: e899cd
+      name: WIP
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2532
   - labels:
     - color: e899cd
       name: WIP
