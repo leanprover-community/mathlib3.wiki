@@ -247,13 +247,6 @@ algebra.big_operators.pi:
 algebra.big_operators.ring:
   mathlib4_file: Mathlib/Algebra/BigOperators/Ring.lean
   mathlib4_pr: 1645
-  mathlib4_sync_prs:
-  - labels:
-    - color: D4C5F9
-      name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
-    num: 2220
   ported: true
   source:
     commit: 008205aa645b3f194c1da47025c5f110c8406eab
