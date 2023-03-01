@@ -978,7 +978,7 @@ category_theory.limits.shapes.comm_sq: 'No'
 category_theory.limits.shapes.concrete_category: 'No'
 category_theory.limits.shapes.diagonal: 'No'
 category_theory.limits.shapes.disjoint_coproduct: 'No'
-category_theory.limits.shapes.equalizers: 'No'
+category_theory.limits.shapes.equalizers: No mathlib4#2562 4698e35ca56a0d4fa53aa5639c3364e0a77f4eba
 category_theory.limits.shapes.equivalence: 'No'
 category_theory.limits.shapes.finite_limits: 'No'
 category_theory.limits.shapes.finite_products: 'No'
@@ -1989,7 +1989,7 @@ linear_algebra.determinant: 'No'
 linear_algebra.dfinsupp: No mathlib4#2550 a148d797a1094ab554ad4183a4ad6f130358ef64
 linear_algebra.dimension: 'No'
 linear_algebra.direct_sum.finsupp: 'No'
-linear_algebra.direct_sum.tensor_product: 'No'
+linear_algebra.direct_sum.tensor_product: No please wait for mathlib3#18514
 linear_algebra.dual: 'No'
 linear_algebra.eigenspace: 'No'
 linear_algebra.exterior_algebra.basic: 'No'
