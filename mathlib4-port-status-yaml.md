@@ -65,8 +65,8 @@ algebra.algebra.basic:
     repo: leanprover-community/mathlib
 algebra.algebra.bilinear:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Algebra/Bilinear.lean
@@ -245,6 +245,17 @@ algebra.big_operators.pi:
 algebra.big_operators.ring:
   mathlib4_file: Mathlib/Algebra/BigOperators/Ring.lean
   mathlib4_pr: 1645
+  mathlib4_sync_prs:
+  - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
+    - color: f9c109
+      name: needs-mathlib-SHA
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 2220
   ported: true
   source:
     commit: 008205aa645b3f194c1da47025c5f110c8406eab
@@ -5174,6 +5185,8 @@ data.finset.pi:
   mathlib4_pr: 1590
   mathlib4_sync_prs:
   - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
     - color: f9c109
       name: needs-mathlib-SHA
     - color: D4C5F9
@@ -6319,6 +6332,8 @@ data.multiset.pi:
   mathlib4_pr: 1551
   mathlib4_sync_prs:
   - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
     - color: f9c109
       name: needs-mathlib-SHA
     - color: D4C5F9
