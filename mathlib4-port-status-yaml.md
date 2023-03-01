@@ -11706,8 +11706,6 @@ topology.algebra.order.t5:
     repo: leanprover-community/mathlib
 topology.algebra.order.upper_lower:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/Algebra/Order/UpperLower.lean
