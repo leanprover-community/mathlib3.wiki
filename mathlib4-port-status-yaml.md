@@ -1429,6 +1429,13 @@ algebra.order.group.inj_surj:
 algebra.order.group.instances:
   mathlib4_file: Mathlib/Algebra/Order/Group/Instances.lean
   mathlib4_pr: 890
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2555
   ported: true
   source:
     commit: a95b16cbade0f938fc24abd05412bde1e84bab9b
@@ -10038,6 +10045,13 @@ order.complete_boolean_algebra:
 order.complete_lattice:
   mathlib4_file: Mathlib/Order/CompleteLattice.lean
   mathlib4_pr: 1053
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2556
   ported: true
   source:
     commit: aba57d4d3dae35460225919dcd82fe91355162f9
@@ -10308,6 +10322,8 @@ order.game_add:
   mathlib4_pr: 645
   mathlib4_sync_prs:
   - labels:
+    - color: f9c109
+      name: needs-mathlib-SHA
     - color: D4C5F9
       name: mathlib3-pair
     num: 2532
@@ -10609,6 +10625,8 @@ order.rel_iso.basic:
   mathlib4_pr: 772
   mathlib4_sync_prs:
   - labels:
+    - color: f9c109
+      name: needs-mathlib-SHA
     - color: D4C5F9
       name: mathlib3-pair
     num: 2532
