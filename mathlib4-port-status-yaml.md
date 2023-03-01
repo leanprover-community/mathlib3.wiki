@@ -3095,6 +3095,8 @@ category_theory.closed.types:
   ported: false
 category_theory.closed.zero:
   ported: false
+category_theory.cofiltered_system:
+  ported: false
 category_theory.comm_sq:
   mathlib4_file: Mathlib/CategoryTheory/CommSq.lean
   mathlib4_pr: 2322
@@ -3696,8 +3698,6 @@ category_theory.localization.construction:
 category_theory.localization.opposite:
   ported: false
 category_theory.localization.predicate:
-  ported: false
-category_theory.mittag_leffler:
   ported: false
 category_theory.monad.adjunction:
   ported: false
