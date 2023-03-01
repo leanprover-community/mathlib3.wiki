@@ -64,7 +64,17 @@ algebra.algebra.basic:
     commit: 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
     repo: leanprover-community/mathlib
 algebra.algebra.bilinear:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Algebra/Bilinear.lean
+  mathlib4_pr: 2552
   ported: false
+  source:
+    commit: 657df4339ae6ceada048c8a2980fb10e393143ec
+    repo: leanprover-community/mathlib
 algebra.algebra.equiv:
   mathlib4_file: Mathlib/Algebra/Algebra/Equiv.lean
   mathlib4_pr: 2413

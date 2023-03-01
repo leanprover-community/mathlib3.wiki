@@ -44,7 +44,7 @@ algebra.abs: Yes mathlib4#477 c4658a649d216f57e99621708b09dcb3dcccbd23
 algebra.add_torsor: Yes mathlib4#1542 9003f28797c0664a49e4179487267c494477d853 blocked
   by dangerous instances
 algebra.algebra.basic: Yes mathlib4#2244 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
-algebra.algebra.bilinear: 'No'
+algebra.algebra.bilinear: No mathlib4#2552 657df4339ae6ceada048c8a2980fb10e393143ec
 algebra.algebra.equiv: Yes mathlib4#2413 bd9851ca476957ea4549eb19b40e7b5ade9428cc
 algebra.algebra.hom: Yes mathlib4#2371 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
 algebra.algebra.operations: 'No'
