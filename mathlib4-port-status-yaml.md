@@ -8323,15 +8323,6 @@ group_theory.group_action.conj_act:
 group_theory.group_action.defs:
   mathlib4_file: Mathlib/GroupTheory/GroupAction/Defs.lean
   mathlib4_pr: 854
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2344
   ported: true
   source:
     commit: dad7ecf9a1feae63e6e49f07619b7087403fb8d4
@@ -8360,15 +8351,6 @@ group_theory.group_action.group:
 group_theory.group_action.opposite:
   mathlib4_file: Mathlib/GroupTheory/GroupAction/Opposite.lean
   mathlib4_pr: 1001
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2344
   ported: true
   source:
     commit: 4330aae21f538b862f8aead371cfb6ee556398f1
@@ -8390,15 +8372,6 @@ group_theory.group_action.pi:
 group_theory.group_action.prod:
   mathlib4_file: Mathlib/GroupTheory/GroupAction/Prod.lean
   mathlib4_pr: 1056
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2344
   ported: true
   source:
     commit: aba57d4d3dae35460225919dcd82fe91355162f9
@@ -10299,15 +10272,6 @@ order.filter.pi:
 order.filter.pointwise:
   mathlib4_file: Mathlib/Order/Filter/Pointwise.lean
   mathlib4_pr: 1839
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2344
   ported: true
   source:
     commit: e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
