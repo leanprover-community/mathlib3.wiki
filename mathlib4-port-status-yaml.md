@@ -5172,6 +5172,15 @@ data.finset.pairwise:
 data.finset.pi:
   mathlib4_file: Mathlib/Data/Finset/Pi.lean
   mathlib4_pr: 1590
+  mathlib4_sync_prs:
+  - labels:
+    - color: f9c109
+      name: needs-mathlib-SHA
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 2220
   ported: true
   source:
     commit: 9003f28797c0664a49e4179487267c494477d853
