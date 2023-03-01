@@ -224,13 +224,6 @@ algebra.big_operators.option:
 algebra.big_operators.order:
   mathlib4_file: Mathlib/Algebra/BigOperators/Order.lean
   mathlib4_pr: 1673
-  mathlib4_sync_prs:
-  - labels:
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2120
   ported: true
   source:
     commit: 824f9ae93a4f5174d2ea948e2d75843dd83447bb
@@ -5896,13 +5889,6 @@ data.list.basic:
 data.list.big_operators.basic:
   mathlib4_file: Mathlib/Data/List/BigOperators/Basic.lean
   mathlib4_pr: 1380
-  mathlib4_sync_prs:
-  - labels:
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2120
   ported: true
   source:
     commit: 6c5f73fd6f6cc83122788a80a27cdd54663609f4
