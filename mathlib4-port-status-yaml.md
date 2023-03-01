@@ -8326,10 +8326,10 @@ group_theory.group_action.defs:
   mathlib4_pr: 854
   mathlib4_sync_prs:
   - labels:
-    - color: f9d0c4
-      name: awaiting-author
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2344
@@ -8363,10 +8363,10 @@ group_theory.group_action.opposite:
   mathlib4_pr: 1001
   mathlib4_sync_prs:
   - labels:
-    - color: f9d0c4
-      name: awaiting-author
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2344
@@ -8393,10 +8393,10 @@ group_theory.group_action.prod:
   mathlib4_pr: 1056
   mathlib4_sync_prs:
   - labels:
-    - color: f9d0c4
-      name: awaiting-author
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2344
@@ -10302,10 +10302,10 @@ order.filter.pointwise:
   mathlib4_pr: 1839
   mathlib4_sync_prs:
   - labels:
-    - color: f9d0c4
-      name: awaiting-author
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2344
