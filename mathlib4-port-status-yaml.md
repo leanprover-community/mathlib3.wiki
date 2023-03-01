@@ -8778,16 +8778,9 @@ linear_algebra.basis:
     commit: 2f4cdce0c2f2f3b8cd58f05d556d03b468e1eb2e
     repo: leanprover-community/mathlib
 linear_algebra.basis.bilinear:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  - color: acff3f
-    name: easy
   mathlib4_file: Mathlib/LinearAlgebra/Basis/Bilinear.lean
   mathlib4_pr: 2546
-  ported: false
+  ported: true
   source:
     commit: 87c54600fe3cdc7d32ff5b50873ac724d86aef8d
     repo: leanprover-community/mathlib
