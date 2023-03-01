@@ -249,8 +249,6 @@ algebra.big_operators.ring:
   - labels:
     - color: 1d76db
       name: blocked-by-other-PR
-    - color: f9c109
-      name: needs-mathlib-SHA
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
@@ -5187,8 +5185,6 @@ data.finset.pi:
   - labels:
     - color: 1d76db
       name: blocked-by-other-PR
-    - color: f9c109
-      name: needs-mathlib-SHA
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
@@ -5439,6 +5435,13 @@ data.fintype.basic:
     message: ad hoc port exists
   mathlib4_file: Mathlib/Data/Fintype/Basic.lean
   mathlib4_pr: 429
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2554
   ported: true
   source:
     commit: 9003f28797c0664a49e4179487267c494477d853
@@ -6334,8 +6337,6 @@ data.multiset.pi:
   - labels:
     - color: 1d76db
       name: blocked-by-other-PR
-    - color: f9c109
-      name: needs-mathlib-SHA
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
