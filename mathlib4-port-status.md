@@ -1198,7 +1198,7 @@ combinatorics.simple_graph.regularity.equitabilise: Yes mathlib4#2087 4c19a16e4b
 combinatorics.simple_graph.regularity.uniform: Yes mathlib4#2547 32b08ef840dd25ca2e47e035c5da03ce16d2dc3c
 combinatorics.simple_graph.strongly_regular: Yes mathlib4#2476 2b35fc7bea4640cb75e477e83f32fbd538920822
 combinatorics.simple_graph.subgraph: Yes mathlib4#2495 d6e84a0d3db8910c99b3aa0c56be88fa8bab6f80
-combinatorics.simple_graph.trails: 'No'
+combinatorics.simple_graph.trails: No mathlib4#2574 edaaaa4a5774e6623e0ddd919b2f2db49c65add4
 combinatorics.simple_graph.triangle.basic: Yes mathlib4#2494 cd7f0626a0b04be1dda223a26123313514a55fb4
 combinatorics.young.semistandard_tableau: Yes mathlib4#2067 b363547b3113d350d053abdf2884e9850a56b205
 combinatorics.young.young_diagram: Yes mathlib4#1994 59694bd07f0a39c5beccba34bd9f413a160782bf

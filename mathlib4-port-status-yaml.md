@@ -4492,7 +4492,17 @@ combinatorics.simple_graph.subgraph:
     commit: d6e84a0d3db8910c99b3aa0c56be88fa8bab6f80
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.trails:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Trails.lean
+  mathlib4_pr: 2574
   ported: false
+  source:
+    commit: edaaaa4a5774e6623e0ddd919b2f2db49c65add4
+    repo: leanprover-community/mathlib
 combinatorics.simple_graph.triangle.basic:
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Triangle/Basic.lean
   mathlib4_pr: 2494
@@ -11738,6 +11748,8 @@ topology.algebra.order.t5:
     repo: leanprover-community/mathlib
 topology.algebra.order.upper_lower:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/Algebra/Order/UpperLower.lean
