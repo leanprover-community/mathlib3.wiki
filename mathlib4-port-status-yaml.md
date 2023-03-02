@@ -3501,16 +3501,9 @@ category_theory.limits.fubini:
 category_theory.limits.full_subcategory:
   ported: false
 category_theory.limits.functor_category:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/FunctorCategory.lean
-  mathlib4_pr: 2381
-  ported: false
+  mathlib4_pr: 2380
+  ported: true
   source:
     commit: e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
     repo: leanprover-community/mathlib
@@ -3589,7 +3582,17 @@ category_theory.limits.preserves.shapes.pullbacks:
     commit: f11e306adb9f2a393539d2bb4293bf1b42caa7ac
     repo: leanprover-community/mathlib
 category_theory.limits.preserves.shapes.terminal:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/Terminal.lean
+  mathlib4_pr: 2579
   ported: false
+  source:
+    commit: bbe25d4d92565a5fd773e52e041a90387eee3c93
+    repo: leanprover-community/mathlib
 category_theory.limits.preserves.shapes.zero:
   ported: false
 category_theory.limits.presheaf:
@@ -3652,10 +3655,10 @@ category_theory.limits.shapes.normal_mono.equalizers:
   ported: false
 category_theory.limits.shapes.products:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Products.lean
   mathlib4_pr: 2564
   ported: false
@@ -3723,6 +3726,8 @@ category_theory.limits.yoneda:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   - color: f99094
