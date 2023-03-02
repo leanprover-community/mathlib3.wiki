@@ -4454,14 +4454,9 @@ combinatorics.simple_graph.prod:
 combinatorics.simple_graph.regularity.bound:
   ported: false
 combinatorics.simple_graph.regularity.energy:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Regularity/Energy.lean
   mathlib4_pr: 2575
-  ported: false
+  ported: true
   source:
     commit: f7707875544ef1f81b32cb68c79e0e24e45a0e76
     repo: leanprover-community/mathlib
