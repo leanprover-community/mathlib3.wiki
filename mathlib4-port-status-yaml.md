@@ -11740,8 +11740,6 @@ topology.algebra.order.upper_lower:
   labels:
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Topology/Algebra/Order/UpperLower.lean
   mathlib4_pr: 2503
   ported: false
