@@ -4629,10 +4629,10 @@ control.bifunctor:
   comment:
     message: ' blocked on @[higher_order] attr: mathlib4#2438'
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Control/Bifunctor.lean
@@ -9297,10 +9297,10 @@ logic.equiv.fintype:
     repo: leanprover-community/mathlib
 logic.equiv.functor:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Logic/Equiv/Functor.lean
@@ -10522,10 +10522,10 @@ order.iterate:
     repo: leanprover-community/mathlib
 order.jordan_holder:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Order/JordanHolder.lean
