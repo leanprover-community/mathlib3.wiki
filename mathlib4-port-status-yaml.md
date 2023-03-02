@@ -11030,6 +11030,8 @@ ring_theory.ideal.quotient:
   source:
     commit: bd9851ca476957ea4549eb19b40e7b5ade9428cc
     repo: leanprover-community/mathlib
+ring_theory.ideal.quotient_operations:
+  ported: false
 ring_theory.int.basic:
   ported: false
 ring_theory.integral_closure:

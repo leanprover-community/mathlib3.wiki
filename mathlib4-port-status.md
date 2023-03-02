@@ -2550,6 +2550,7 @@ ring_theory.ideal.operations: 'No'
 ring_theory.ideal.over: 'No'
 ring_theory.ideal.prod: 'No'
 ring_theory.ideal.quotient: No mathlib4#2412 bd9851ca476957ea4549eb19b40e7b5ade9428cc
+ring_theory.ideal.quotient_operations: 'No'
 ring_theory.int.basic: 'No'
 ring_theory.integral_closure: 'No'
 ring_theory.integral_domain: 'No'
