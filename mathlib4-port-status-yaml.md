@@ -11755,6 +11755,8 @@ topology.algebra.uniform_group:
     repo: leanprover-community/mathlib
 topology.algebra.uniform_mul_action:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/Algebra/UniformMulAction.lean
