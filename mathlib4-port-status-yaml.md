@@ -4420,7 +4420,17 @@ combinatorics.simple_graph.partition:
     commit: 2303b3e299f1c75b07bceaaac130ce23044d1386
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.prod:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Prod.lean
+  mathlib4_pr: 2565
   ported: false
+  source:
+    commit: 2985fa3c31a27274aed06c433510bc14b73d6488
+    repo: leanprover-community/mathlib
 combinatorics.simple_graph.regularity.bound:
   ported: false
 combinatorics.simple_graph.regularity.energy:
