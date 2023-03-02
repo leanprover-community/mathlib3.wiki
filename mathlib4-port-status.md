@@ -969,7 +969,7 @@ category_theory.limits.preserves.shapes.images: 'No'
 category_theory.limits.preserves.shapes.kernels: 'No'
 category_theory.limits.preserves.shapes.products: 'No'
 category_theory.limits.preserves.shapes.pullbacks: No mathlib4#2573 f11e306adb9f2a393539d2bb4293bf1b42caa7ac
-category_theory.limits.preserves.shapes.terminal: No mathlib4#2579 bbe25d4d92565a5fd773e52e041a90387eee3c93
+category_theory.limits.preserves.shapes.terminal: Yes mathlib4#2579 bbe25d4d92565a5fd773e52e041a90387eee3c93
 category_theory.limits.preserves.shapes.zero: 'No'
 category_theory.limits.presheaf: 'No'
 category_theory.limits.shapes.binary_products: No mathlib4#2573 fec1d95fc61c750c1ddbb5b1f7f48b8e811a80d7
@@ -1119,7 +1119,7 @@ category_theory.sites.surjective: 'No'
 category_theory.sites.types: 'No'
 category_theory.sites.whiskering: 'No'
 category_theory.skeletal: Yes mathlib4#2432 28aa996fc6fb4317f0083c4e6daf79878d81be33
-category_theory.structured_arrow: No mathlib4#2573 fef8efdf78f223294c34a41875923ab1272322d4
+category_theory.structured_arrow: Yes mathlib4#2486 fef8efdf78f223294c34a41875923ab1272322d4
 category_theory.subobject.basic: 'No'
 category_theory.subobject.comma: 'No'
 category_theory.subobject.factor_thru: 'No'

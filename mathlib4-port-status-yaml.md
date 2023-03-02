@@ -3580,14 +3580,9 @@ category_theory.limits.preserves.shapes.pullbacks:
     commit: f11e306adb9f2a393539d2bb4293bf1b42caa7ac
     repo: leanprover-community/mathlib
 category_theory.limits.preserves.shapes.terminal:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/Terminal.lean
   mathlib4_pr: 2579
-  ported: false
+  ported: true
   source:
     commit: bbe25d4d92565a5fd773e52e041a90387eee3c93
     repo: leanprover-community/mathlib
@@ -4058,16 +4053,9 @@ category_theory.skeletal:
     commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
     repo: leanprover-community/mathlib
 category_theory.structured_arrow:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/StructuredArrow.lean
-  mathlib4_pr: 2573
-  ported: false
+  mathlib4_pr: 2486
+  ported: true
   source:
     commit: fef8efdf78f223294c34a41875923ab1272322d4
     repo: leanprover-community/mathlib
