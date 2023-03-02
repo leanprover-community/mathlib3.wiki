@@ -1064,7 +1064,7 @@ category_theory.natural_transformation: Yes mathlib4#749 8350c34a64b9bc3fc64335d
 category_theory.noetherian: 'No'
 category_theory.opposites: Yes mathlib4#2195 dde670c9a3f503647fd5bfdf1037bad526d3397a
 category_theory.over: No mathlib4#2573 8a318021995877a44630c898d0b2bc376fceef3b
-category_theory.path_category: 'No'
+category_theory.path_category: No mathlib4#2580 c6dd521ebdce53bb372c527569dd7c25de53a08b
 category_theory.pempty: Yes mathlib4#2363 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 category_theory.pi.basic: Yes mathlib4#2230 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.preadditive.Mat: 'No'

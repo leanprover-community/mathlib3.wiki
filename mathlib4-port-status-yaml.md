@@ -86,6 +86,8 @@ algebra.algebra.hom:
     repo: leanprover-community/mathlib
 algebra.algebra.operations:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Algebra/Operations.lean
@@ -3724,8 +3726,6 @@ category_theory.limits.unit:
   ported: false
 category_theory.limits.yoneda:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -3907,7 +3907,19 @@ category_theory.over:
     commit: 8a318021995877a44630c898d0b2bc376fceef3b
     repo: leanprover-community/mathlib
 category_theory.path_category:
+  labels:
+  - color: cc317c
+    name: help wanted
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/PathCategory.lean
+  mathlib4_pr: 2580
   ported: false
+  source:
+    commit: c6dd521ebdce53bb372c527569dd7c25de53a08b
+    repo: leanprover-community/mathlib
 category_theory.pempty:
   mathlib4_file: Mathlib/CategoryTheory/PEmpty.lean
   mathlib4_pr: 2363
