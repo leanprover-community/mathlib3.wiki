@@ -4430,10 +4430,10 @@ combinatorics.simple_graph.matching:
   ported: false
 combinatorics.simple_graph.metric:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Metric.lean
   mathlib4_pr: 2572
   ported: false
