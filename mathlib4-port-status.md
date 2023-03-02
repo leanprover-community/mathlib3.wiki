@@ -1901,7 +1901,7 @@ group_theory.noncomm_pi_coprod: Yes mathlib4#2449 6f9f36364eae3f42368b04858fd66d
 group_theory.order_of_element: Yes mathlib4#2279 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 group_theory.p_group: 'No'
 group_theory.perm.basic: Yes mathlib4#1105 b86832321b586c6ac23ef8cdef6a7a27e42b13bd
-group_theory.perm.cycle.basic: No mathlib4#2528 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
+group_theory.perm.cycle.basic: 'No'
 group_theory.perm.cycle.concrete: 'No'
 group_theory.perm.cycle.type: 'No'
 group_theory.perm.fin: 'No'
