@@ -7728,10 +7728,10 @@ data.set.semiring:
   mathlib4_pr: 1535
   mathlib4_sync_prs:
   - labels:
-    - color: f9d0c4
-      name: awaiting-author
     - color: f9c109
       name: needs-mathlib-SHA
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2518
