@@ -4482,14 +4482,9 @@ combinatorics.simple_graph.subgraph:
     commit: d6e84a0d3db8910c99b3aa0c56be88fa8bab6f80
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.trails:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Trails.lean
   mathlib4_pr: 2574
-  ported: false
+  ported: true
   source:
     commit: edaaaa4a5774e6623e0ddd919b2f2db49c65add4
     repo: leanprover-community/mathlib
