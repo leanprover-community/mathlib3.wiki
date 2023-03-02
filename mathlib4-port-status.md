@@ -1145,7 +1145,8 @@ combinatorics.additive.energy: Yes mathlib4#1702 509de852e1de55e1efa8eacfa11df08
 combinatorics.additive.pluennecke_ruzsa: Yes mathlib4#2433 4aab2abced69a9e579b1e6dc2856ed3db48e2cbd
 combinatorics.additive.ruzsa_covering: Yes mathlib4#2065 b363547b3113d350d053abdf2884e9850a56b205
 combinatorics.additive.salem_spencer: 'No'
-combinatorics.catalan: No please wait for mathlib3#16583
+combinatorics.catalan: No mathlib4#2588 26b40791e4a5772a4e53d0e28e4df092119dc7da please
+  wait for mathlib3#16583
 combinatorics.colex: Yes mathlib4#1926 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 combinatorics.composition: Yes mathlib4#2043 2705404e701abc6b3127da906f40bae062a169c9
 combinatorics.configuration: 'No'

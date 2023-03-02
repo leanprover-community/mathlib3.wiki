@@ -4152,7 +4152,17 @@ combinatorics.additive.salem_spencer:
 combinatorics.catalan:
   comment:
     message: please wait for mathlib3#16583
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Combinatorics/Catalan.lean
+  mathlib4_pr: 2588
   ported: false
+  source:
+    commit: 26b40791e4a5772a4e53d0e28e4df092119dc7da
+    repo: leanprover-community/mathlib
 combinatorics.colex:
   mathlib4_file: Mathlib/Combinatorics/Colex.lean
   mathlib4_pr: 1926
