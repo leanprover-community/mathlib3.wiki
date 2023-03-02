@@ -3453,7 +3453,15 @@ category_theory.limits.connected:
 category_theory.limits.constructions.binary_products:
   ported: false
 category_theory.limits.constructions.epi_mono:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/EpiMono.lean
+  mathlib4_pr: 2573
   ported: false
+  source:
+    commit: f7baecbb54bd0f24f228576f97b1752fc3c9b318
+    repo: leanprover-community/mathlib
 category_theory.limits.constructions.equalizers:
   ported: false
 category_theory.limits.constructions.filtered:
@@ -3574,12 +3582,10 @@ category_theory.limits.preserves.shapes.products:
   ported: false
 category_theory.limits.preserves.shapes.pullbacks:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/Pullbacks.lean
-  mathlib4_pr: 2571
+  mathlib4_pr: 2573
   ported: false
   source:
     commit: f11e306adb9f2a393539d2bb4293bf1b42caa7ac
@@ -3592,12 +3598,10 @@ category_theory.limits.presheaf:
   ported: false
 category_theory.limits.shapes.binary_products:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/BinaryProducts.lean
-  mathlib4_pr: 2571
+  mathlib4_pr: 2573
   ported: false
   source:
     commit: fec1d95fc61c750c1ddbb5b1f7f48b8e811a80d7
@@ -3658,12 +3662,10 @@ category_theory.limits.shapes.products:
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.pullbacks:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Pullbacks.lean
-  mathlib4_pr: 2571
+  mathlib4_pr: 2573
   ported: false
   source:
     commit: 7316286ff2942aa14e540add9058c6b0aa1c8070
@@ -3685,12 +3687,10 @@ category_theory.limits.shapes.strong_epi:
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.terminal:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Terminal.lean
-  mathlib4_pr: 2571
+  mathlib4_pr: 2573
   ported: false
   source:
     commit: 239d882c4fb58361ee8b3b39fb2091320edef10a
@@ -3886,12 +3886,10 @@ category_theory.opposites:
     repo: leanprover-community/mathlib
 category_theory.over:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Over.lean
-  mathlib4_pr: 2571
+  mathlib4_pr: 2573
   ported: false
   source:
     commit: 8a318021995877a44630c898d0b2bc376fceef3b
@@ -4058,12 +4056,10 @@ category_theory.skeletal:
     repo: leanprover-community/mathlib
 category_theory.structured_arrow:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/StructuredArrow.lean
-  mathlib4_pr: 2571
+  mathlib4_pr: 2573
   ported: false
   source:
     commit: fef8efdf78f223294c34a41875923ab1272322d4
