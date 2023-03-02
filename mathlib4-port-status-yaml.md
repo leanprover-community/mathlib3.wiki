@@ -3620,8 +3620,8 @@ category_theory.limits.shapes.disjoint_coproduct:
   ported: false
 category_theory.limits.shapes.equalizers:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Equalizers.lean
@@ -4606,6 +4606,8 @@ control.bifunctor:
   comment:
     message: ' blocked on @[higher_order] attr: mathlib4#2438'
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Control/Bifunctor.lean
@@ -9274,6 +9276,8 @@ logic.equiv.fintype:
     repo: leanprover-community/mathlib
 logic.equiv.functor:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Logic/Equiv/Functor.lean
@@ -10487,6 +10491,8 @@ order.iterate:
     repo: leanprover-community/mathlib
 order.jordan_holder:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Order/JordanHolder.lean
