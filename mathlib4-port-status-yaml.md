@@ -4429,6 +4429,8 @@ combinatorics.simple_graph.hasse:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Hasse.lean
@@ -4459,6 +4461,8 @@ combinatorics.simple_graph.prod:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Prod.lean
