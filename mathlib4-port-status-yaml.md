@@ -112,8 +112,8 @@ algebra.algebra.prod:
     repo: leanprover-community/mathlib
 algebra.algebra.restrict_scalars:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Algebra/RestrictScalars.lean
@@ -3581,10 +3581,10 @@ category_theory.limits.preserves.shapes.pullbacks:
     repo: leanprover-community/mathlib
 category_theory.limits.preserves.shapes.terminal:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/Terminal.lean
   mathlib4_pr: 2579
   ported: false
@@ -3717,10 +3717,10 @@ category_theory.limits.unit:
   ported: false
 category_theory.limits.yoneda:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Yoneda.lean
   mathlib4_pr: 2381
   ported: false
