@@ -321,7 +321,7 @@ algebra.monoid_algebra.to_direct_sum: 'No'
 algebra.ne_zero: Yes mathlib4#557 f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
 algebra.opposites: Yes mathlib4#644 7a89b1aed52bcacbcc4a8ad515e72c5c07268940
 algebra.order.absolute_value: Yes mathlib4#974 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
-algebra.order.algebra: No mathlib4#2535 f5a600f8102c8bfdbd22781968a20a539304c1b4
+algebra.order.algebra: 'No'
 algebra.order.archimedean: Yes mathlib4#1462 6f413f3f7330b94c92a5a27488fdc74e6d483a78
 algebra.order.chebyshev: 'No'
 algebra.order.complete_field: 'No'
@@ -1230,7 +1230,7 @@ control.fix: Yes mathlib4#1194 207cfac9fcd06138865b5d04f7091e46d9320432
 control.fold: No mathlib4#2341 740acc0e6f9adf4423f92a485d0456fc271482da
 control.functor: Yes mathlib4#612 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 control.functor.multivariate: Yes mathlib4#1638 008205aa645b3f194c1da47025c5f110c8406eab
-control.lawful_fix: No mathlib4#1739 1126441d6bccf98c81214a0780c73d499f6721fe
+control.lawful_fix: 'No'
 control.monad.basic: Yes mathlib4#752 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 control.monad.cont: 'No'
 control.monad.writer: No needs control_laws_tac?
@@ -2755,7 +2755,7 @@ topology.algebra.uniform_convergence: 'No'
 topology.algebra.uniform_field: 'No'
 topology.algebra.uniform_filter_basis: 'No'
 topology.algebra.uniform_group: Yes mathlib4#2480 bcfa726826abd57587355b4b5b7e78ad6527b7e4
-topology.algebra.uniform_mul_action: No mathlib4#2499 70fd9563a21e7b963887c9360bd29b2393e6225a
+topology.algebra.uniform_mul_action: 'No'
 topology.algebra.uniform_ring: 'No'
 topology.algebra.valuation: 'No'
 topology.algebra.valued_field: 'No'

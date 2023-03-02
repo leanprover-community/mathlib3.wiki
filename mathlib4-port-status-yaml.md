@@ -1324,17 +1324,7 @@ algebra.order.absolute_value:
     commit: fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
     repo: leanprover-community/mathlib
 algebra.order.algebra:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Algebra/Order/Algebra.lean
-  mathlib4_pr: 2535
   ported: false
-  source:
-    commit: f5a600f8102c8bfdbd22781968a20a539304c1b4
-    repo: leanprover-community/mathlib
 algebra.order.archimedean:
   mathlib4_file: Mathlib/Algebra/Order/Archimedean.lean
   mathlib4_pr: 1462
@@ -4679,17 +4669,7 @@ control.functor.multivariate:
     commit: 008205aa645b3f194c1da47025c5f110c8406eab
     repo: leanprover-community/mathlib
 control.lawful_fix:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Control/LawfulFix.lean
-  mathlib4_pr: 1739
   ported: false
-  source:
-    commit: 1126441d6bccf98c81214a0780c73d499f6721fe
-    repo: leanprover-community/mathlib
 control.monad.basic:
   mathlib4_file: Mathlib/Control/Monad/Basic.lean
   mathlib4_pr: 752
@@ -11782,17 +11762,7 @@ topology.algebra.uniform_group:
     commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
     repo: leanprover-community/mathlib
 topology.algebra.uniform_mul_action:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Topology/Algebra/UniformMulAction.lean
-  mathlib4_pr: 2499
   ported: false
-  source:
-    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
-    repo: leanprover-community/mathlib
 topology.algebra.uniform_ring:
   ported: false
 topology.algebra.valuation:
