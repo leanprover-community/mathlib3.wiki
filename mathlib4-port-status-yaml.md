@@ -4421,8 +4421,8 @@ combinatorics.simple_graph.partition:
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.prod:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Prod.lean
@@ -11524,10 +11524,10 @@ topology.algebra.group_with_zero:
     repo: leanprover-community/mathlib
 topology.algebra.infinite_sum.basic:
   labels:
-  - color: cc317c
-    name: help wanted
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/Algebra/InfiniteSum/Basic.lean
   mathlib4_pr: 2500
   ported: false
