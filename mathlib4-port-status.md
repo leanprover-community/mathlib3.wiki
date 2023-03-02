@@ -848,7 +848,7 @@ category_theory.category.Rel: Yes mathlib4#822 afad8e438d03f9d89da2914aa06cb4964
 category_theory.category.Twop: 'No'
 category_theory.category.basic: Yes mathlib4#749 8350c34a64b9bc3fc64335df8006bffcadc7baa6
 category_theory.category.galois_connection: Yes mathlib4#2440 d82b87871d9a274884dff5263fa4f5d93bcce1d6
-category_theory.category.pairwise: No mathlib4#2534 d82b87871d9a274884dff5263fa4f5d93bcce1d6
+category_theory.category.pairwise: Yes mathlib4#2534 d82b87871d9a274884dff5263fa4f5d93bcce1d6
 category_theory.category.preorder: Yes mathlib4#2206 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.category.ulift: Yes mathlib4#2312 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.closed.cartesian: 'No'

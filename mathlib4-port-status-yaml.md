@@ -3103,14 +3103,9 @@ category_theory.category.galois_connection:
     commit: d82b87871d9a274884dff5263fa4f5d93bcce1d6
     repo: leanprover-community/mathlib
 category_theory.category.pairwise:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Category/Pairwise.lean
   mathlib4_pr: 2534
-  ported: false
+  ported: true
   source:
     commit: d82b87871d9a274884dff5263fa4f5d93bcce1d6
     repo: leanprover-community/mathlib
@@ -3990,10 +3985,10 @@ category_theory.punit:
     repo: leanprover-community/mathlib
 category_theory.quotient:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Quotient.lean
   mathlib4_pr: 2339
   ported: false
@@ -4430,10 +4425,10 @@ combinatorics.simple_graph.matching:
   ported: false
 combinatorics.simple_graph.metric:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Metric.lean
   mathlib4_pr: 2572
   ported: false
@@ -4463,6 +4458,8 @@ combinatorics.simple_graph.regularity.bound:
   ported: false
 combinatorics.simple_graph.regularity.energy:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Regularity/Energy.lean
@@ -4501,10 +4498,10 @@ combinatorics.simple_graph.subgraph:
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.trails:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Trails.lean
   mathlib4_pr: 2574
   ported: false
@@ -11758,10 +11755,10 @@ topology.algebra.order.t5:
     repo: leanprover-community/mathlib
 topology.algebra.order.upper_lower:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Algebra/Order/UpperLower.lean
   mathlib4_pr: 2503
   ported: false
