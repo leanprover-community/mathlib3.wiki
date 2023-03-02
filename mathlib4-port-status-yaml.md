@@ -4426,7 +4426,15 @@ combinatorics.simple_graph.ends.properties:
 combinatorics.simple_graph.finsubgraph:
   ported: false
 combinatorics.simple_graph.hasse:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Hasse.lean
+  mathlib4_pr: 2582
   ported: false
+  source:
+    commit: 8a38a697305292b37a61650e2c3bd3502d98c805
+    repo: leanprover-community/mathlib
 combinatorics.simple_graph.inc_matrix:
   ported: false
 combinatorics.simple_graph.matching:
@@ -4447,14 +4455,10 @@ combinatorics.simple_graph.partition:
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.prod:
   labels:
-  - color: cc317c
-    name: help wanted
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Prod.lean
-  mathlib4_pr: 2565
+  mathlib4_pr: 2582
   ported: false
   source:
     commit: 2985fa3c31a27274aed06c433510bc14b73d6488
