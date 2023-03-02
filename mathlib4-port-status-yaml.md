@@ -10478,8 +10478,6 @@ order.initial_seg:
       name: needs-mathlib-SHA
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 2581
   - labels:
     - color: e899cd
@@ -11387,8 +11385,6 @@ set_theory.cardinal.ordinal:
       name: needs-mathlib-SHA
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 2581
   ported: true
   source:
@@ -11451,8 +11447,6 @@ set_theory.ordinal.arithmetic:
       name: needs-mathlib-SHA
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 2581
   ported: true
   source:
@@ -11469,8 +11463,6 @@ set_theory.ordinal.basic:
       name: needs-mathlib-SHA
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 2581
   ported: true
   source:
