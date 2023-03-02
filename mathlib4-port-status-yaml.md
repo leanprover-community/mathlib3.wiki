@@ -10484,12 +10484,6 @@ order.initial_seg:
   mathlib4_pr: 1012
   mathlib4_sync_prs:
   - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2581
-  - labels:
     - color: e899cd
       name: WIP
     - color: D4C5F9
@@ -11387,13 +11381,6 @@ set_theory.cardinal.finite:
 set_theory.cardinal.ordinal:
   mathlib4_file: Mathlib/SetTheory/Cardinal/Ordinal.lean
   mathlib4_pr: 2463
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2581
   ported: true
   source:
     commit: 40494fe75ecbd6d2ec61711baa630cf0a7b7d064
@@ -11447,13 +11434,6 @@ set_theory.lists:
 set_theory.ordinal.arithmetic:
   mathlib4_file: Mathlib/SetTheory/Ordinal/Arithmetic.lean
   mathlib4_pr: 2271
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2581
   ported: true
   source:
     commit: f1e061e3caef3022f0daa99d670ecf2c30e0b5c6
@@ -11461,13 +11441,6 @@ set_theory.ordinal.arithmetic:
 set_theory.ordinal.basic:
   mathlib4_file: Mathlib/SetTheory/Ordinal/Basic.lean
   mathlib4_pr: 2217
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2581
   ported: true
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
