@@ -111,14 +111,9 @@ algebra.algebra.prod:
     commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
     repo: leanprover-community/mathlib
 algebra.algebra.restrict_scalars:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Algebra/RestrictScalars.lean
   mathlib4_pr: 2563
-  ported: false
+  ported: true
   source:
     commit: c310cfdc40da4d99a10a58c33a95360ef9e6e0bf
     repo: leanprover-community/mathlib
@@ -7881,7 +7876,17 @@ data.sym.sym2:
     commit: 8631e2d5ea77f6c13054d9151d82b83069680cb1
     repo: leanprover-community/mathlib
 data.tree:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Tree.lean
+  mathlib4_pr: 2587
   ported: false
+  source:
+    commit: ed989ff568099019c6533a4d94b27d852a5710d8
+    repo: leanprover-community/mathlib
 data.two_pointing:
   mathlib4_file: Mathlib/Data/TwoPointing.lean
   mathlib4_pr: 984
