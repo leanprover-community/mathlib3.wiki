@@ -4407,7 +4407,17 @@ combinatorics.simple_graph.inc_matrix:
 combinatorics.simple_graph.matching:
   ported: false
 combinatorics.simple_graph.metric:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Metric.lean
+  mathlib4_pr: 2572
   ported: false
+  source:
+    commit: 352ecfe114946c903338006dd3287cb5a9955ff2
+    repo: leanprover-community/mathlib
 combinatorics.simple_graph.partition:
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Partition.lean
   mathlib4_pr: 2536
