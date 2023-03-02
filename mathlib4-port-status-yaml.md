@@ -3585,10 +3585,10 @@ category_theory.limits.preserves.shapes.pullbacks:
     repo: leanprover-community/mathlib
 category_theory.limits.preserves.shapes.terminal:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/Terminal.lean
   mathlib4_pr: 2579
   ported: false
@@ -3657,10 +3657,10 @@ category_theory.limits.shapes.normal_mono.equalizers:
   ported: false
 category_theory.limits.shapes.products:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Products.lean
   mathlib4_pr: 2564
   ported: false
