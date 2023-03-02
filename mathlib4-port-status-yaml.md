@@ -120,7 +120,7 @@ algebra.algebra.restrict_scalars:
   mathlib4_pr: 2563
   ported: false
   source:
-    commit: 5ed2c7289af01c01014aa18f5e77623e776ca7c9
+    commit: c310cfdc40da4d99a10a58c33a95360ef9e6e0bf
     repo: leanprover-community/mathlib
 algebra.algebra.spectrum:
   ported: false
@@ -8883,16 +8883,9 @@ linear_algebra.cross_product:
 linear_algebra.determinant:
   ported: false
 linear_algebra.dfinsupp:
-  labels:
-  - color: f9d0c4
-    name: awaiting-author
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Dfinsupp.lean
   mathlib4_pr: 2550
-  ported: false
+  ported: true
   source:
     commit: a148d797a1094ab554ad4183a4ad6f130358ef64
     repo: leanprover-community/mathlib

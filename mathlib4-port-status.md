@@ -50,7 +50,7 @@ algebra.algebra.hom: Yes mathlib4#2371 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
 algebra.algebra.operations: No mathlib4#2568 2bbc7e3884ba234309d2a43b19144105a753292e
 algebra.algebra.pi: Yes mathlib4#2549 b16045e4bf61c6fd619a1a68854ab3d605dcd017
 algebra.algebra.prod: Yes mathlib4#2383 28aa996fc6fb4317f0083c4e6daf79878d81be33
-algebra.algebra.restrict_scalars: No mathlib4#2563 5ed2c7289af01c01014aa18f5e77623e776ca7c9
+algebra.algebra.restrict_scalars: No mathlib4#2563 c310cfdc40da4d99a10a58c33a95360ef9e6e0bf
 algebra.algebra.spectrum: 'No'
 algebra.algebra.subalgebra.basic: 'No'
 algebra.algebra.subalgebra.pointwise: 'No'
@@ -1986,7 +1986,7 @@ linear_algebra.coevaluation: 'No'
 linear_algebra.contraction: 'No'
 linear_algebra.cross_product: 'No'
 linear_algebra.determinant: 'No'
-linear_algebra.dfinsupp: No mathlib4#2550 a148d797a1094ab554ad4183a4ad6f130358ef64
+linear_algebra.dfinsupp: Yes mathlib4#2550 a148d797a1094ab554ad4183a4ad6f130358ef64
 linear_algebra.dimension: 'No'
 linear_algebra.direct_sum.finsupp: 'No'
 linear_algebra.direct_sum.tensor_product: No please wait for mathlib3#18514
