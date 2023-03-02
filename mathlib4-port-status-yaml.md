@@ -3453,6 +3453,8 @@ category_theory.limits.constructions.epi_mono:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/EpiMono.lean
   mathlib4_pr: 2573
   ported: false
@@ -3583,6 +3585,8 @@ category_theory.limits.preserves.shapes.pullbacks:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/Pullbacks.lean
   mathlib4_pr: 2573
   ported: false
@@ -3601,6 +3605,8 @@ category_theory.limits.shapes.binary_products:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/BinaryProducts.lean
   mathlib4_pr: 2573
   ported: false
@@ -3667,6 +3673,8 @@ category_theory.limits.shapes.pullbacks:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Pullbacks.lean
   mathlib4_pr: 2573
   ported: false
@@ -3890,6 +3898,8 @@ category_theory.over:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Over.lean
   mathlib4_pr: 2573
   ported: false
@@ -4057,6 +4067,8 @@ category_theory.structured_arrow:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/StructuredArrow.lean
   mathlib4_pr: 2573
   ported: false
@@ -4443,10 +4455,10 @@ combinatorics.simple_graph.regularity.bound:
   ported: false
 combinatorics.simple_graph.regularity.energy:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Regularity/Energy.lean
   mathlib4_pr: 2575
   ported: false
@@ -4671,10 +4683,10 @@ control.functor.multivariate:
     repo: leanprover-community/mathlib
 control.lawful_fix:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Control/LawfulFix.lean
   mathlib4_pr: 1739
   ported: false
