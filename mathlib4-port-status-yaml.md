@@ -3574,6 +3574,8 @@ category_theory.limits.preserves.shapes.products:
   ported: false
 category_theory.limits.preserves.shapes.pullbacks:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/Pullbacks.lean
@@ -3590,6 +3592,8 @@ category_theory.limits.presheaf:
   ported: false
 category_theory.limits.shapes.binary_products:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/BinaryProducts.lean
@@ -3654,6 +3658,8 @@ category_theory.limits.shapes.products:
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.pullbacks:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Pullbacks.lean
@@ -3679,6 +3685,8 @@ category_theory.limits.shapes.strong_epi:
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.terminal:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Terminal.lean
@@ -3878,6 +3886,8 @@ category_theory.opposites:
     repo: leanprover-community/mathlib
 category_theory.over:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Over.lean
@@ -4048,6 +4058,8 @@ category_theory.skeletal:
     repo: leanprover-community/mathlib
 category_theory.structured_arrow:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/StructuredArrow.lean
@@ -4654,10 +4666,10 @@ control.functor.multivariate:
     repo: leanprover-community/mathlib
 control.lawful_fix:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Control/LawfulFix.lean
   mathlib4_pr: 1739
   ported: false
