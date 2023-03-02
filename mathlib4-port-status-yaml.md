@@ -9256,6 +9256,8 @@ logic.equiv.basic:
   mathlib4_pr: 631
   mathlib4_sync_prs:
   - labels:
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2584
@@ -12386,6 +12388,8 @@ topology.separation:
   mathlib4_pr: 1940
   mathlib4_sync_prs:
   - labels:
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2584
@@ -12536,6 +12540,8 @@ topology.uniform_space.basic:
   mathlib4_pr: 1993
   mathlib4_sync_prs:
   - labels:
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2584
@@ -12636,6 +12642,8 @@ topology.uniform_space.uniform_embedding:
   mathlib4_pr: 2038
   mathlib4_sync_prs:
   - labels:
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2584
