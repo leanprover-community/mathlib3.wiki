@@ -11720,7 +11720,9 @@ topology.algebra.order.upper_lower:
     repo: leanprover-community/mathlib
 topology.algebra.polynomial:
   ported: false
-topology.algebra.ring:
+topology.algebra.ring.basic:
+  ported: false
+topology.algebra.ring.ideal:
   ported: false
 topology.algebra.semigroup:
   mathlib4_file: Mathlib/Topology/Algebra/Semigroup.lean
