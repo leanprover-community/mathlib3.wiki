@@ -9254,6 +9254,11 @@ logic.equiv.array:
 logic.equiv.basic:
   mathlib4_file: Mathlib/Logic/Equiv/Basic.lean
   mathlib4_pr: 631
+  mathlib4_sync_prs:
+  - labels:
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2584
   ported: true
   source:
     commit: d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
@@ -12379,6 +12384,11 @@ topology.semicontinuous:
 topology.separation:
   mathlib4_file: Mathlib/Topology/Separation.lean
   mathlib4_pr: 1940
+  mathlib4_sync_prs:
+  - labels:
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2584
   ported: true
   source:
     commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
@@ -12524,6 +12534,11 @@ topology.uniform_space.abstract_completion:
 topology.uniform_space.basic:
   mathlib4_file: Mathlib/Topology/UniformSpace/Basic.lean
   mathlib4_pr: 1993
+  mathlib4_sync_prs:
+  - labels:
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2584
   ported: true
   source:
     commit: e1a7bdeb4fd826b7e71d130d34988f0a2d26a177
@@ -12619,6 +12634,11 @@ topology.uniform_space.uniform_convergence_topology:
 topology.uniform_space.uniform_embedding:
   mathlib4_file: Mathlib/Topology/UniformSpace/UniformEmbedding.lean
   mathlib4_pr: 2038
+  mathlib4_sync_prs:
+  - labels:
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2584
   ported: true
   source:
     commit: 2705404e701abc6b3127da906f40bae062a169c9
