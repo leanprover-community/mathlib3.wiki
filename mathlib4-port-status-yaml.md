@@ -3454,6 +3454,8 @@ category_theory.limits.constructions.binary_products:
   ported: false
 category_theory.limits.constructions.epi_mono:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/EpiMono.lean
@@ -3582,6 +3584,8 @@ category_theory.limits.preserves.shapes.products:
   ported: false
 category_theory.limits.preserves.shapes.pullbacks:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/Pullbacks.lean
@@ -3598,6 +3602,8 @@ category_theory.limits.presheaf:
   ported: false
 category_theory.limits.shapes.binary_products:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/BinaryProducts.lean
@@ -3662,6 +3668,8 @@ category_theory.limits.shapes.products:
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.pullbacks:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Pullbacks.lean
@@ -3687,6 +3695,8 @@ category_theory.limits.shapes.strong_epi:
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.terminal:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Terminal.lean
@@ -3886,6 +3896,8 @@ category_theory.opposites:
     repo: leanprover-community/mathlib
 category_theory.over:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Over.lean
@@ -4056,6 +4068,8 @@ category_theory.skeletal:
     repo: leanprover-community/mathlib
 category_theory.structured_arrow:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/StructuredArrow.lean
