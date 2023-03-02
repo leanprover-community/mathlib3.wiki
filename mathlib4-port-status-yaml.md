@@ -4606,14 +4606,10 @@ control.bifunctor:
   comment:
     message: ' blocked on @[higher_order] attr: mathlib4#2438'
   labels:
-  - color: e899cd
-    name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Control/Bifunctor.lean
-  mathlib4_pr: 2577
+  mathlib4_pr: 2578
   ported: false
   source:
     commit: dc1525fb3ef6eb4348fb1749c302d8abc303d34a
@@ -9278,14 +9274,10 @@ logic.equiv.fintype:
     repo: leanprover-community/mathlib
 logic.equiv.functor:
   labels:
-  - color: e899cd
-    name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Logic/Equiv/Functor.lean
-  mathlib4_pr: 2577
+  mathlib4_pr: 2578
   ported: false
   source:
     commit: 9407b03373c8cd201df99d6bc5514fc2db44054f
@@ -10494,7 +10486,15 @@ order.iterate:
     commit: 2258b40dacd2942571c8ce136215350c702dc78f
     repo: leanprover-community/mathlib
 order.jordan_holder:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Order/JordanHolder.lean
+  mathlib4_pr: 2578
   ported: false
+  source:
+    commit: 91288e351d51b3f0748f0a38faa7613fb0ae2ada
+    repo: leanprover-community/mathlib
 order.lattice:
   mathlib4_file: Mathlib/Order/Lattice.lean
   mathlib4_pr: 642

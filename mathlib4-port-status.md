@@ -1219,7 +1219,7 @@ computability.tm_to_partrec: 'No'
 computability.turing_machine: Yes mathlib4#2125 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 control.applicative: Yes mathlib4#798 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 control.basic: Yes mathlib4#588 08aeb33b5b693fb1392a7568ae2c0b253516535e
-control.bifunctor: 'No mathlib4#2577 dc1525fb3ef6eb4348fb1749c302d8abc303d34a  blocked
+control.bifunctor: 'No mathlib4#2578 dc1525fb3ef6eb4348fb1749c302d8abc303d34a  blocked
   on @[higher_order] attr: mathlib4#2438'
 control.bitraversable.basic: 'No'
 control.bitraversable.instances: 'No'
@@ -2100,7 +2100,7 @@ logic.equiv.defs: Yes mathlib4#550 c4658a649d216f57e99621708b09dcb3dcccbd23
 logic.equiv.embedding: Yes mathlib4#1021 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 logic.equiv.fin: Yes mathlib4#1745 2445c98ae4b87eabebdde552593519b9b6dc350c
 logic.equiv.fintype: Yes mathlib4#2524 9407b03373c8cd201df99d6bc5514fc2db44054f
-logic.equiv.functor: No mathlib4#2577 9407b03373c8cd201df99d6bc5514fc2db44054f
+logic.equiv.functor: No mathlib4#2578 9407b03373c8cd201df99d6bc5514fc2db44054f
 logic.equiv.list: Yes mathlib4#1709 1126441d6bccf98c81214a0780c73d499f6721fe
 logic.equiv.local_equiv: Yes mathlib4#331 aba57d4d3dae35460225919dcd82fe91355162f9
 logic.equiv.nat: Yes mathlib4#1227 207cfac9fcd06138865b5d04f7091e46d9320432
@@ -2413,7 +2413,7 @@ order.ideal: Yes mathlib4#1985 59694bd07f0a39c5beccba34bd9f413a160782bf
 order.initial_seg: Yes mathlib4#1012 7c3269ca3fa4c0c19e4d127cd7151edbdbf99ed4
 order.interval: No mathlib4#1272 09597669f02422ed388036273d8848119699c22f
 order.iterate: Yes mathlib4#648 2258b40dacd2942571c8ce136215350c702dc78f
-order.jordan_holder: 'No'
+order.jordan_holder: No mathlib4#2578 91288e351d51b3f0748f0a38faa7613fb0ae2ada
 order.lattice: Yes mathlib4#642 d6aad9528ddcac270ed35c6f7b5f1d8af25341d6
 order.lattice_intervals: Yes mathlib4#1070 d012cd09a9b256d870751284dd6a29882b0be105
 order.liminf_limsup: Yes mathlib4#2078 4c19a16e4b705bf135cf9a80ac18fcc99c438514
