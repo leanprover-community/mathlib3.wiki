@@ -3716,14 +3716,9 @@ category_theory.limits.types:
 category_theory.limits.unit:
   ported: false
 category_theory.limits.yoneda:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Yoneda.lean
   mathlib4_pr: 2381
-  ported: false
+  ported: true
   source:
     commit: e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
     repo: leanprover-community/mathlib
