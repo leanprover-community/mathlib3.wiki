@@ -5209,10 +5209,10 @@ data.finset.pi:
   mathlib4_pr: 1590
   mathlib4_sync_prs:
   - labels:
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 2220
   ported: true
   source:
@@ -6352,10 +6352,10 @@ data.multiset.pi:
   mathlib4_pr: 1551
   mathlib4_sync_prs:
   - labels:
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 2220
   ported: true
   source:
