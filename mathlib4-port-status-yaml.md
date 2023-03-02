@@ -3585,8 +3585,6 @@ category_theory.limits.preserves.shapes.terminal:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/Terminal.lean
   mathlib4_pr: 2579
   ported: false
@@ -3654,8 +3652,6 @@ category_theory.limits.shapes.products:
     name: mathlib-port
   - color: 06e039
     name: ready-to-merge
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Products.lean
   mathlib4_pr: 2564
   ported: false
