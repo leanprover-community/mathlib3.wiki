@@ -3620,14 +3620,9 @@ category_theory.limits.shapes.diagonal:
 category_theory.limits.shapes.disjoint_coproduct:
   ported: false
 category_theory.limits.shapes.equalizers:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Equalizers.lean
   mathlib4_pr: 2562
-  ported: false
+  ported: true
   source:
     commit: 4698e35ca56a0d4fa53aa5639c3364e0a77f4eba
     repo: leanprover-community/mathlib

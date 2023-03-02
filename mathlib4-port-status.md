@@ -978,7 +978,7 @@ category_theory.limits.shapes.comm_sq: 'No'
 category_theory.limits.shapes.concrete_category: 'No'
 category_theory.limits.shapes.diagonal: 'No'
 category_theory.limits.shapes.disjoint_coproduct: 'No'
-category_theory.limits.shapes.equalizers: No mathlib4#2562 4698e35ca56a0d4fa53aa5639c3364e0a77f4eba
+category_theory.limits.shapes.equalizers: Yes mathlib4#2562 4698e35ca56a0d4fa53aa5639c3364e0a77f4eba
 category_theory.limits.shapes.equivalence: 'No'
 category_theory.limits.shapes.finite_limits: 'No'
 category_theory.limits.shapes.finite_products: 'No'
