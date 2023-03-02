@@ -197,8 +197,6 @@ algebra.big_operators.finsupp:
   - labels:
     - color: ffee44
       name: awaiting-review
-    - color: f9c109
-      name: needs-mathlib-SHA
     - color: D4C5F9
       name: mathlib3-pair
     num: 2258
@@ -3585,10 +3583,10 @@ category_theory.limits.preserves.shapes.pullbacks:
     repo: leanprover-community/mathlib
 category_theory.limits.preserves.shapes.terminal:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/Terminal.lean
   mathlib4_pr: 2579
   ported: false
@@ -4621,6 +4619,8 @@ control.bifunctor:
   comment:
     message: ' blocked on @[higher_order] attr: mathlib4#2438'
   labels:
+  - color: e899cd
+    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
@@ -5390,8 +5390,6 @@ data.finsupp.defs:
   - labels:
     - color: ffee44
       name: awaiting-review
-    - color: f9c109
-      name: needs-mathlib-SHA
     - color: D4C5F9
       name: mathlib3-pair
     num: 2258
@@ -5420,8 +5418,6 @@ data.finsupp.indicator:
   - labels:
     - color: ffee44
       name: awaiting-review
-    - color: f9c109
-      name: needs-mathlib-SHA
     - color: D4C5F9
       name: mathlib3-pair
     num: 2258
@@ -9295,6 +9291,8 @@ logic.equiv.fintype:
     repo: leanprover-community/mathlib
 logic.equiv.functor:
   labels:
+  - color: e899cd
+    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
@@ -10480,6 +10478,14 @@ order.initial_seg:
   mathlib4_pr: 1012
   mathlib4_sync_prs:
   - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 2581
+  - labels:
     - color: e899cd
       name: WIP
     - color: D4C5F9
@@ -10510,6 +10516,8 @@ order.iterate:
     repo: leanprover-community/mathlib
 order.jordan_holder:
   labels:
+  - color: e899cd
+    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
@@ -11375,6 +11383,15 @@ set_theory.cardinal.finite:
 set_theory.cardinal.ordinal:
   mathlib4_file: Mathlib/SetTheory/Cardinal/Ordinal.lean
   mathlib4_pr: 2463
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 2581
   ported: true
   source:
     commit: 40494fe75ecbd6d2ec61711baa630cf0a7b7d064
@@ -11428,6 +11445,15 @@ set_theory.lists:
 set_theory.ordinal.arithmetic:
   mathlib4_file: Mathlib/SetTheory/Ordinal/Arithmetic.lean
   mathlib4_pr: 2271
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 2581
   ported: true
   source:
     commit: f1e061e3caef3022f0daa99d670ecf2c30e0b5c6
@@ -11435,6 +11461,15 @@ set_theory.ordinal.arithmetic:
 set_theory.ordinal.basic:
   mathlib4_file: Mathlib/SetTheory/Ordinal/Basic.lean
   mathlib4_pr: 2217
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 2581
   ported: true
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
