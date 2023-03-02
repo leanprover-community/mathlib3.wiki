@@ -7726,18 +7726,9 @@ data.set.prod:
 data.set.semiring:
   mathlib4_file: Mathlib/Data/Set/Semiring.lean
   mathlib4_pr: 1535
-  mathlib4_sync_prs:
-  - labels:
-    - color: f9c109
-      name: needs-mathlib-SHA
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2518
   ported: true
   source:
-    commit: 9003f28797c0664a49e4179487267c494477d853
+    commit: 27b54c47c3137250a521aa64e9f1db90be5f6a26
     repo: leanprover-community/mathlib
 data.set.sigma:
   mathlib4_file: Mathlib/Data/Set/Sigma.lean

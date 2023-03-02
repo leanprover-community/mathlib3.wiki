@@ -1732,7 +1732,7 @@ data.set.pointwise.smul: Yes mathlib4#1473 7b78d1776212a91ecc94cf601f83bdcc46b04
   Only minor fixes to to_additive required
 data.set.pointwise.support: Yes mathlib4#1915 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.set.prod: Yes mathlib4#1004 27f315c5591c84687852f816d8ef31fe103d03de
-data.set.semiring: Yes mathlib4#1535 9003f28797c0664a49e4179487267c494477d853
+data.set.semiring: Yes mathlib4#1535 27b54c47c3137250a521aa64e9f1db90be5f6a26
 data.set.sigma: Yes mathlib4#982 2258b40dacd2942571c8ce136215350c702dc78f
 data.set_like.basic: Yes mathlib4#993 feb99064803fd3108e37c18b0f77d0a8344677a3
 data.set_like.fintype: Yes mathlib4#1727 1126441d6bccf98c81214a0780c73d499f6721fe
