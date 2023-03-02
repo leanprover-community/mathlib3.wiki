@@ -10920,7 +10920,17 @@ ring_theory.adjoin.tower:
 ring_theory.adjoin_root:
   ported: false
 ring_theory.algebra_tower:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/AlgebraTower.lean
+  mathlib4_pr: 2586
   ported: false
+  source:
+    commit: 94825b2b0b982306be14d891c4f063a1eca4f370
+    repo: leanprover-community/mathlib
 ring_theory.algebraic:
   ported: false
 ring_theory.algebraic_independent:

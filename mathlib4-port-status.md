@@ -2497,7 +2497,7 @@ ring_theory.adjoin.field: 'No'
 ring_theory.adjoin.power_basis: 'No'
 ring_theory.adjoin.tower: 'No'
 ring_theory.adjoin_root: 'No'
-ring_theory.algebra_tower: 'No'
+ring_theory.algebra_tower: No mathlib4#2586 94825b2b0b982306be14d891c4f063a1eca4f370
 ring_theory.algebraic: 'No'
 ring_theory.algebraic_independent: 'No'
 ring_theory.artinian: 'No'
