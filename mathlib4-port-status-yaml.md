@@ -10491,7 +10491,7 @@ order.initial_seg:
     num: 1559
   ported: true
   source:
-    commit: 7c3269ca3fa4c0c19e4d127cd7151edbdbf99ed4
+    commit: 8da9e30545433fdd8fe55a0d3da208e5d9263f03
     repo: leanprover-community/mathlib
 order.interval:
   labels:
@@ -11383,7 +11383,7 @@ set_theory.cardinal.ordinal:
   mathlib4_pr: 2463
   ported: true
   source:
-    commit: 40494fe75ecbd6d2ec61711baa630cf0a7b7d064
+    commit: 8da9e30545433fdd8fe55a0d3da208e5d9263f03
     repo: leanprover-community/mathlib
 set_theory.cardinal.schroeder_bernstein:
   mathlib4_file: Mathlib/SetTheory/Cardinal/SchroederBernstein.lean
@@ -11436,14 +11436,14 @@ set_theory.ordinal.arithmetic:
   mathlib4_pr: 2271
   ported: true
   source:
-    commit: f1e061e3caef3022f0daa99d670ecf2c30e0b5c6
+    commit: 8da9e30545433fdd8fe55a0d3da208e5d9263f03
     repo: leanprover-community/mathlib
 set_theory.ordinal.basic:
   mathlib4_file: Mathlib/SetTheory/Ordinal/Basic.lean
   mathlib4_pr: 2217
   ported: true
   source:
-    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    commit: 8da9e30545433fdd8fe55a0d3da208e5d9263f03
     repo: leanprover-community/mathlib
 set_theory.ordinal.cantor_normal_form:
   mathlib4_file: Mathlib/SetTheory/Ordinal/CantorNormalForm.lean
