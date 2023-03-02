@@ -10484,10 +10484,8 @@ order.initial_seg:
   mathlib4_pr: 1012
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f9c109
-      name: needs-mathlib-SHA
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2581
@@ -11391,10 +11389,8 @@ set_theory.cardinal.ordinal:
   mathlib4_pr: 2463
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f9c109
-      name: needs-mathlib-SHA
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2581
@@ -11453,10 +11449,8 @@ set_theory.ordinal.arithmetic:
   mathlib4_pr: 2271
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f9c109
-      name: needs-mathlib-SHA
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2581
@@ -11469,10 +11463,8 @@ set_theory.ordinal.basic:
   mathlib4_pr: 2217
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f9c109
-      name: needs-mathlib-SHA
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2581
