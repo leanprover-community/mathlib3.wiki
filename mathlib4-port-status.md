@@ -1950,7 +1950,7 @@ lean_core.data.dlist: No Waiting on tactic abstract
 lean_core.data.vector: Yes mathlib4#834 _
 linear_algebra.adic_completion: 'No'
 linear_algebra.affine_space.affine_equiv: 'No'
-linear_algebra.affine_space.affine_map: 'No'
+linear_algebra.affine_space.affine_map: No mathlib4#2570 9003f28797c0664a49e4179487267c494477d853
 linear_algebra.affine_space.affine_subspace: 'No'
 linear_algebra.affine_space.basic: Yes mathlib4#2165 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 linear_algebra.affine_space.basis: 'No'

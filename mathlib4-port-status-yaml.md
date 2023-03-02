@@ -8748,7 +8748,17 @@ linear_algebra.adic_completion:
 linear_algebra.affine_space.affine_equiv:
   ported: false
 linear_algebra.affine_space.affine_map:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/AffineMap.lean
+  mathlib4_pr: 2570
   ported: false
+  source:
+    commit: 9003f28797c0664a49e4179487267c494477d853
+    repo: leanprover-community/mathlib
 linear_algebra.affine_space.affine_subspace:
   ported: false
 linear_algebra.affine_space.basic:
