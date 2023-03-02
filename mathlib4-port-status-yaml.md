@@ -85,7 +85,15 @@ algebra.algebra.hom:
     commit: e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
     repo: leanprover-community/mathlib
 algebra.algebra.operations:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Algebra/Operations.lean
+  mathlib4_pr: 2568
   ported: false
+  source:
+    commit: 2bbc7e3884ba234309d2a43b19144105a753292e
+    repo: leanprover-community/mathlib
 algebra.algebra.pi:
   mathlib4_file: Mathlib/Algebra/Algebra/Pi.lean
   mathlib4_pr: 2549
