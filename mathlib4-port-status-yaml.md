@@ -3624,8 +3624,8 @@ category_theory.limits.shapes.disjoint_coproduct:
   ported: false
 category_theory.limits.shapes.equalizers:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Equalizers.lean
