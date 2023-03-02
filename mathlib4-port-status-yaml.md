@@ -1325,8 +1325,8 @@ algebra.order.absolute_value:
     repo: leanprover-community/mathlib
 algebra.order.algebra:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Order/Algebra.lean
@@ -3689,14 +3689,9 @@ category_theory.limits.shapes.strong_epi:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.terminal:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Terminal.lean
-  mathlib4_pr: 2573
-  ported: false
+  mathlib4_pr: 2459
+  ported: true
   source:
     commit: 239d882c4fb58361ee8b3b39fb2091320edef10a
     repo: leanprover-community/mathlib
@@ -3984,14 +3979,9 @@ category_theory.punit:
     commit: 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
     repo: leanprover-community/mathlib
 category_theory.quotient:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Quotient.lean
   mathlib4_pr: 2339
-  ported: false
+  ported: true
   source:
     commit: 740acc0e6f9adf4423f92a485d0456fc271482da
     repo: leanprover-community/mathlib
@@ -4424,14 +4414,9 @@ combinatorics.simple_graph.inc_matrix:
 combinatorics.simple_graph.matching:
   ported: false
 combinatorics.simple_graph.metric:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Metric.lean
   mathlib4_pr: 2572
-  ported: false
+  ported: true
   source:
     commit: 352ecfe114946c903338006dd3287cb5a9955ff2
     repo: leanprover-community/mathlib
@@ -4691,10 +4676,10 @@ control.functor.multivariate:
     repo: leanprover-community/mathlib
 control.lawful_fix:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Control/LawfulFix.lean
   mathlib4_pr: 1739
   ported: false
@@ -8511,7 +8496,19 @@ group_theory.perm.basic:
     commit: b86832321b586c6ac23ef8cdef6a7a27e42b13bd
     repo: leanprover-community/mathlib
 group_theory.perm.cycle.basic:
+  labels:
+  - color: cc317c
+    name: help wanted
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/GroupTheory/Perm/Cycle/Basic.lean
+  mathlib4_pr: 2528
   ported: false
+  source:
+    commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
+    repo: leanprover-community/mathlib
 group_theory.perm.cycle.concrete:
   ported: false
 group_theory.perm.cycle.type:
@@ -11566,14 +11563,9 @@ topology.algebra.group_with_zero:
     commit: 48085f140e684306f9e7da907cd5932056d1aded
     repo: leanprover-community/mathlib
 topology.algebra.infinite_sum.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Algebra/InfiniteSum/Basic.lean
   mathlib4_pr: 2500
-  ported: false
+  ported: true
   source:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
     repo: leanprover-community/mathlib
@@ -11742,14 +11734,9 @@ topology.algebra.order.t5:
     commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
     repo: leanprover-community/mathlib
 topology.algebra.order.upper_lower:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Algebra/Order/UpperLower.lean
   mathlib4_pr: 2503
-  ported: false
+  ported: true
   source:
     commit: 4330aae21f538b862f8aead371cfb6ee556398f1
     repo: leanprover-community/mathlib

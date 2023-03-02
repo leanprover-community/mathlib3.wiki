@@ -996,7 +996,7 @@ category_theory.limits.shapes.regular_mono: 'No'
 category_theory.limits.shapes.split_coequalizer: 'No'
 category_theory.limits.shapes.strict_initial: 'No'
 category_theory.limits.shapes.strong_epi: Yes mathlib4#2327 32253a1a1071173b33dc7d6a218cf722c6feb514
-category_theory.limits.shapes.terminal: No mathlib4#2573 239d882c4fb58361ee8b3b39fb2091320edef10a
+category_theory.limits.shapes.terminal: Yes mathlib4#2459 239d882c4fb58361ee8b3b39fb2091320edef10a
 category_theory.limits.shapes.types: 'No'
 category_theory.limits.shapes.wide_equalizers: 'No'
 category_theory.limits.shapes.wide_pullbacks: Yes mathlib4#2453 f187f1074fa1857c94589cc653c786cadc4c35ff
@@ -1090,7 +1090,7 @@ category_theory.products.associator: Yes mathlib4#2274 dc6c365e751e34d100e80fe6e
 category_theory.products.basic: Yes mathlib4#2211 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.products.bifunctor: Yes mathlib4#2239 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.punit: Yes mathlib4#2367 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
-category_theory.quotient: No mathlib4#2339 740acc0e6f9adf4423f92a485d0456fc271482da
+category_theory.quotient: Yes mathlib4#2339 740acc0e6f9adf4423f92a485d0456fc271482da
 category_theory.shift: 'No'
 category_theory.sigma.basic: Yes mathlib4#1147 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 category_theory.simple: 'No'
@@ -1189,7 +1189,7 @@ combinatorics.simple_graph.finsubgraph: 'No'
 combinatorics.simple_graph.hasse: 'No'
 combinatorics.simple_graph.inc_matrix: 'No'
 combinatorics.simple_graph.matching: 'No'
-combinatorics.simple_graph.metric: No mathlib4#2572 352ecfe114946c903338006dd3287cb5a9955ff2
+combinatorics.simple_graph.metric: Yes mathlib4#2572 352ecfe114946c903338006dd3287cb5a9955ff2
 combinatorics.simple_graph.partition: Yes mathlib4#2536 2303b3e299f1c75b07bceaaac130ce23044d1386
 combinatorics.simple_graph.prod: No mathlib4#2565 2985fa3c31a27274aed06c433510bc14b73d6488
 combinatorics.simple_graph.regularity.bound: 'No'
@@ -1901,7 +1901,7 @@ group_theory.noncomm_pi_coprod: Yes mathlib4#2449 6f9f36364eae3f42368b04858fd66d
 group_theory.order_of_element: Yes mathlib4#2279 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 group_theory.p_group: 'No'
 group_theory.perm.basic: Yes mathlib4#1105 b86832321b586c6ac23ef8cdef6a7a27e42b13bd
-group_theory.perm.cycle.basic: 'No'
+group_theory.perm.cycle.basic: No mathlib4#2528 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 group_theory.perm.cycle.concrete: 'No'
 group_theory.perm.cycle.type: 'No'
 group_theory.perm.fin: 'No'
@@ -2706,7 +2706,7 @@ topology.algebra.group.basic: Yes mathlib4#2267 dc6c365e751e34d100e80fe6e314c3c3
 topology.algebra.group.compact: Yes mathlib4#2420 f2ce6086713c78a7f880485f7917ea547a215982
 topology.algebra.group_completion: 'No'
 topology.algebra.group_with_zero: Yes mathlib4#2288 48085f140e684306f9e7da907cd5932056d1aded
-topology.algebra.infinite_sum.basic: No mathlib4#2500 32253a1a1071173b33dc7d6a218cf722c6feb514
+topology.algebra.infinite_sum.basic: Yes mathlib4#2500 32253a1a1071173b33dc7d6a218cf722c6feb514
 topology.algebra.infinite_sum.module: 'No'
 topology.algebra.infinite_sum.order: 'No'
 topology.algebra.infinite_sum.real: 'No'
@@ -2743,7 +2743,7 @@ topology.algebra.order.monotone_continuity: Yes mathlib4#2098 4c19a16e4b705bf135
 topology.algebra.order.monotone_convergence: Yes mathlib4#2097 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.order.proj_Icc: Yes mathlib4#2115 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.order.t5: Yes mathlib4#2102 4c19a16e4b705bf135cf9a80ac18fcc99c438514
-topology.algebra.order.upper_lower: No mathlib4#2503 4330aae21f538b862f8aead371cfb6ee556398f1
+topology.algebra.order.upper_lower: Yes mathlib4#2503 4330aae21f538b862f8aead371cfb6ee556398f1
 topology.algebra.polynomial: 'No'
 topology.algebra.ring.basic: 'No'
 topology.algebra.ring.ideal: 'No'
