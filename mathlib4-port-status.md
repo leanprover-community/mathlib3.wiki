@@ -2095,7 +2095,7 @@ logic.encodable.lattice: Yes mathlib4#1571 9003f28797c0664a49e4179487267c494477d
 logic.equiv.array: No mathlib4#1733 1126441d6bccf98c81214a0780c73d499f6721fe currently
   contains `d_array`s which I believe are not in Lean 4; maybe see `data.array.lemmas`
   above?
-logic.equiv.basic: Yes mathlib4#631 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
+logic.equiv.basic: Yes mathlib4#631 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
 logic.equiv.defs: Yes mathlib4#550 c4658a649d216f57e99621708b09dcb3dcccbd23
 logic.equiv.embedding: Yes mathlib4#1021 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 logic.equiv.fin: Yes mathlib4#1745 2445c98ae4b87eabebdde552593519b9b6dc350c
@@ -2891,7 +2891,7 @@ topology.path_connected: 'No'
 topology.perfect: Yes mathlib4#2069 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.quasi_separated: Yes mathlib4#2261 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.semicontinuous: 'No'
-topology.separation: Yes mathlib4#1940 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
+topology.separation: Yes mathlib4#1940 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
 topology.sequences: 'No'
 topology.sets.closeds: Yes mathlib4#2216 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.sets.compacts: Yes mathlib4#2265 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
@@ -2928,7 +2928,7 @@ topology.tactic: Yes mathlib4#2481 79abf670d5f946912964c232736e97a761f29ebb Cont
 topology.tietze_extension: 'No'
 topology.uniform_space.absolute_value: Yes mathlib4#2044 e1a7bdeb4fd826b7e71d130d34988f0a2d26a177
 topology.uniform_space.abstract_completion: Yes mathlib4#2238 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
-topology.uniform_space.basic: Yes mathlib4#1993 e1a7bdeb4fd826b7e71d130d34988f0a2d26a177
+topology.uniform_space.basic: Yes mathlib4#1993 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
 topology.uniform_space.cauchy: Yes mathlib4#2007 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 topology.uniform_space.compact: Yes mathlib4#2472 735b22f8f9ff9792cf4212d7cb051c4c994bc685
 topology.uniform_space.compact_convergence: Yes mathlib4#2281 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
@@ -2942,7 +2942,7 @@ topology.uniform_space.pi: Yes mathlib4#2048 2705404e701abc6b3127da906f40bae062a
 topology.uniform_space.separation: Yes mathlib4#2014 0c1f285a9f6e608ae2bdffa3f993eafb01eba829
 topology.uniform_space.uniform_convergence: Yes mathlib4#2051 2705404e701abc6b3127da906f40bae062a169c9
 topology.uniform_space.uniform_convergence_topology: Yes mathlib4#2159 98e83c3d541c77cdb7da20d79611a780ff8e7d90
-topology.uniform_space.uniform_embedding: Yes mathlib4#2038 2705404e701abc6b3127da906f40bae062a169c9
+topology.uniform_space.uniform_embedding: Yes mathlib4#2038 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
 topology.unit_interval: 'No'
 topology.urysohns_bounded: 'No'
 topology.urysohns_lemma: 'No'
