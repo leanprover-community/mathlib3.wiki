@@ -10480,6 +10480,8 @@ order.initial_seg:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f9c109
+      name: needs-mathlib-SHA
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
@@ -11387,6 +11389,8 @@ set_theory.cardinal.ordinal:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f9c109
+      name: needs-mathlib-SHA
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
@@ -11449,6 +11453,8 @@ set_theory.ordinal.arithmetic:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f9c109
+      name: needs-mathlib-SHA
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
@@ -11465,6 +11471,8 @@ set_theory.ordinal.basic:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f9c109
+      name: needs-mathlib-SHA
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
