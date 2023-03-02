@@ -3730,8 +3730,6 @@ category_theory.limits.yoneda:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Yoneda.lean
   mathlib4_pr: 2381
   ported: false
