@@ -12241,13 +12241,15 @@ topology.metric_space.baire:
   ported: false
 topology.metric_space.basic:
   labels:
-  - color: f99094
-    name: merge-conflict
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Topology/MetricSpace/Basic.lean
   mathlib4_pr: 2425
   ported: false
   source:
-    commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
+    commit: 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
     repo: leanprover-community/mathlib
 topology.metric_space.cau_seq_filter:
   ported: false
