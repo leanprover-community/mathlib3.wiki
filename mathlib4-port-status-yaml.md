@@ -2169,8 +2169,8 @@ algebra.star.self_adjoint:
     repo: leanprover-community/mathlib
 algebra.star.star_alg_hom:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Star/StarAlgHom.lean
