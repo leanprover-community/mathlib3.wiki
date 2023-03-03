@@ -312,7 +312,7 @@ algebra.module.submodule.lattice: Yes mathlib4#1898 f7fc89d5d5ff1db2d1242c7bb0e9
 algebra.module.submodule.pointwise: Yes mathlib4#2285 48085f140e684306f9e7da907cd5932056d1aded
 algebra.module.torsion: 'No'
 algebra.module.ulift: Yes mathlib4#1880 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-algebra.monoid_algebra.basic: 'No'
+algebra.monoid_algebra.basic: No mathlib4#2589 6623e6af705e97002a9054c1c05a980180276fc1
 algebra.monoid_algebra.degree: 'No'
 algebra.monoid_algebra.grading: 'No'
 algebra.monoid_algebra.no_zero_divisors: 'No'

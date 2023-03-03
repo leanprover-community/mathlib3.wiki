@@ -1273,7 +1273,17 @@ algebra.module.ulift:
     commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
     repo: leanprover-community/mathlib
 algebra.monoid_algebra.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/MonoidAlgebra/Basic.lean
+  mathlib4_pr: 2589
   ported: false
+  source:
+    commit: 6623e6af705e97002a9054c1c05a980180276fc1
+    repo: leanprover-community/mathlib
 algebra.monoid_algebra.degree:
   ported: false
 algebra.monoid_algebra.grading:
