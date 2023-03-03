@@ -2825,7 +2825,7 @@ topology.instances.complex: 'No'
 topology.instances.discrete: 'No'
 topology.instances.ennreal: 'No'
 topology.instances.ereal: 'No'
-topology.instances.int: 'No'
+topology.instances.int: No mathlib4#2612 70fd9563a21e7b963887c9360bd29b2393e6225a
 topology.instances.irrational: 'No'
 topology.instances.matrix: 'No'
 topology.instances.nat: 'No'
