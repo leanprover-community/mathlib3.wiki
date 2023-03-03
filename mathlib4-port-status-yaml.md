@@ -12211,16 +12211,9 @@ topology.local_homeomorph:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
 topology.locally_constant.algebra:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/LocallyConstant/Algebra.lean
   mathlib4_pr: 2592
-  ported: false
+  ported: true
   source:
     commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
     repo: leanprover-community/mathlib
@@ -12268,8 +12261,8 @@ topology.metric_space.contracting:
   ported: false
 topology.metric_space.emetric_paracompact:
   labels:
-  - color: cc317c
-    name: help wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/MetricSpace/EMetricParacompact.lean

@@ -2841,7 +2841,7 @@ topology.list: Yes mathlib4#2287 48085f140e684306f9e7da907cd5932056d1aded
 topology.local_at_target: No mathlib4#2205 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.local_extr: Yes mathlib4#1909 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.local_homeomorph: Yes mathlib4#2231 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
-topology.locally_constant.algebra: No mathlib4#2592 bcfa726826abd57587355b4b5b7e78ad6527b7e4
+topology.locally_constant.algebra: Yes mathlib4#2592 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.locally_constant.basic: Yes mathlib4#2141 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 topology.locally_finite: Yes mathlib4#1877 f2ce6086713c78a7f880485f7917ea547a215982
 topology.maps: Yes mathlib4#1873 bcfa726826abd57587355b4b5b7e78ad6527b7e4
