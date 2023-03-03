@@ -2934,7 +2934,17 @@ category_theory.adjunction.basic:
     commit: d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
     repo: leanprover-community/mathlib
 category_theory.adjunction.comma:
+  labels:
+  - color: cc317c
+    name: help wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Adjunction/Comma.lean
+  mathlib4_pr: 2591
   ported: false
+  source:
+    commit: 8a318021995877a44630c898d0b2bc376fceef3b
+    repo: leanprover-community/mathlib
 category_theory.adjunction.evaluation:
   ported: false
 category_theory.adjunction.fully_faithful:
