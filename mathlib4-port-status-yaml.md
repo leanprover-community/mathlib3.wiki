@@ -12431,8 +12431,10 @@ topology.separation:
     repo: leanprover-community/mathlib
 topology.sequences:
   labels:
-  - color: f99094
-    name: merge-conflict
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Topology/Sequences.lean
   mathlib4_pr: 2604
   ported: false
