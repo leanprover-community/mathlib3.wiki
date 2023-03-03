@@ -12334,8 +12334,8 @@ topology.metric_space.lipschitz:
   ported: false
 topology.metric_space.metric_separated:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/MetricSpace/MetricSeparated.lean
