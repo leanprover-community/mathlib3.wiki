@@ -2854,7 +2854,7 @@ topology.metric_space.closeds: 'No'
 topology.metric_space.completion: 'No'
 topology.metric_space.contracting: 'No'
 topology.metric_space.emetric_paracompact: 'No'
-topology.metric_space.emetric_space: No mathlib4#2425 28aa996fc6fb4317f0083c4e6daf79878d81be33
+topology.metric_space.emetric_space: No mathlib4#2425 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
 topology.metric_space.equicontinuity: 'No'
 topology.metric_space.gluing: 'No'
 topology.metric_space.gromov_hausdorff: 'No'

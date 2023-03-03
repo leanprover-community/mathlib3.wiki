@@ -12168,9 +12168,6 @@ topology.metric_space.antilipschitz:
 topology.metric_space.baire:
   ported: false
 topology.metric_space.basic:
-  labels:
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Topology/MetricSpace/Basic.lean
   mathlib4_pr: 2425
   ported: false
@@ -12188,14 +12185,11 @@ topology.metric_space.contracting:
 topology.metric_space.emetric_paracompact:
   ported: false
 topology.metric_space.emetric_space:
-  labels:
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Topology/MetricSpace/EMetricSpace.lean
   mathlib4_pr: 2425
   ported: false
   source:
-    commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
+    commit: 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
     repo: leanprover-community/mathlib
 topology.metric_space.equicontinuity:
   ported: false
