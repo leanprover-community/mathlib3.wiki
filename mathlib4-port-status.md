@@ -1001,7 +1001,7 @@ category_theory.limits.shapes.types: 'No'
 category_theory.limits.shapes.wide_equalizers: 'No'
 category_theory.limits.shapes.wide_pullbacks: Yes mathlib4#2453 f187f1074fa1857c94589cc653c786cadc4c35ff
 category_theory.limits.shapes.zero_morphisms: 'No'
-category_theory.limits.shapes.zero_objects: 'No'
+category_theory.limits.shapes.zero_objects: No mathlib4#2594 74333bd53d25b6809203a2bfae80eea5fc1fc076
 category_theory.limits.small_complete: 'No'
 category_theory.limits.types: 'No'
 category_theory.limits.unit: 'No'

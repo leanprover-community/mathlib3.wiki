@@ -3716,7 +3716,17 @@ category_theory.limits.shapes.wide_pullbacks:
 category_theory.limits.shapes.zero_morphisms:
   ported: false
 category_theory.limits.shapes.zero_objects:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/ZeroObjects.lean
+  mathlib4_pr: 2594
   ported: false
+  source:
+    commit: 74333bd53d25b6809203a2bfae80eea5fc1fc076
+    repo: leanprover-community/mathlib
 category_theory.limits.small_complete:
   ported: false
 category_theory.limits.types:
