@@ -1136,7 +1136,17 @@ algebra.lie.matrix:
 algebra.lie.nilpotent:
   ported: false
 algebra.lie.non_unital_non_assoc_algebra:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Lie/NonUnitalNonAssocAlgebra.lean
+  mathlib4_pr: 2602
   ported: false
+  source:
+    commit: 841ac1a3d9162bf51c6327812ecb6e5e71883ac4
+    repo: leanprover-community/mathlib
 algebra.lie.normalizer:
   ported: false
 algebra.lie.of_associative:
@@ -1286,6 +1296,8 @@ algebra.monoid_algebra.basic:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/MonoidAlgebra/Basic.lean
@@ -3543,7 +3555,19 @@ category_theory.limits.is_limit:
     commit: 740acc0e6f9adf4423f92a485d0456fc271482da
     repo: leanprover-community/mathlib
 category_theory.limits.kan_extension:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Limits/KanExtension.lean
+  mathlib4_pr: 2601
   ported: false
+  source:
+    commit: c9c9fa15fec7ca18e9ec97306fb8764bfe988a7e
+    repo: leanprover-community/mathlib
 category_theory.limits.lattice:
   ported: false
 category_theory.limits.mono_coprod:

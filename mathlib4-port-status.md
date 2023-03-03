@@ -276,7 +276,7 @@ algebra.lie.free: 'No'
 algebra.lie.ideal_operations: 'No'
 algebra.lie.matrix: 'No'
 algebra.lie.nilpotent: 'No'
-algebra.lie.non_unital_non_assoc_algebra: 'No'
+algebra.lie.non_unital_non_assoc_algebra: No mathlib4#2602 841ac1a3d9162bf51c6327812ecb6e5e71883ac4
 algebra.lie.normalizer: 'No'
 algebra.lie.of_associative: 'No'
 algebra.lie.quotient: 'No'
@@ -950,7 +950,7 @@ category_theory.limits.full_subcategory: 'No'
 category_theory.limits.functor_category: Yes mathlib4#2380 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
 category_theory.limits.has_limits: Yes mathlib4#2368 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 category_theory.limits.is_limit: Yes mathlib4#2354 740acc0e6f9adf4423f92a485d0456fc271482da
-category_theory.limits.kan_extension: 'No'
+category_theory.limits.kan_extension: No mathlib4#2601 c9c9fa15fec7ca18e9ec97306fb8764bfe988a7e
 category_theory.limits.lattice: 'No'
 category_theory.limits.mono_coprod: 'No'
 category_theory.limits.opposites: 'No'
