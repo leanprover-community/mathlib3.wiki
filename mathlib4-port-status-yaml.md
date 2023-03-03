@@ -3745,6 +3745,8 @@ category_theory.limits.types:
   ported: false
 category_theory.limits.unit:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Unit.lean
