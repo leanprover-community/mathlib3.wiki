@@ -1063,8 +1063,8 @@ category_theory.natural_isomorphism: Yes mathlib4#820 6eb334bd8f3433d5b08ba156b8
 category_theory.natural_transformation: Yes mathlib4#749 8350c34a64b9bc3fc64335df8006bffcadc7baa6
 category_theory.noetherian: 'No'
 category_theory.opposites: Yes mathlib4#2195 dde670c9a3f503647fd5bfdf1037bad526d3397a
-category_theory.over: No mathlib4#2573 8a318021995877a44630c898d0b2bc376fceef3b
-category_theory.path_category: No mathlib4#2580 c6dd521ebdce53bb372c527569dd7c25de53a08b
+category_theory.over: Yes mathlib4#2496 8a318021995877a44630c898d0b2bc376fceef3b
+category_theory.path_category: Yes mathlib4#2580 c6dd521ebdce53bb372c527569dd7c25de53a08b
 category_theory.pempty: Yes mathlib4#2363 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 category_theory.pi.basic: Yes mathlib4#2230 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.preadditive.Mat: 'No'
@@ -2854,7 +2854,7 @@ topology.metric_space.closeds: 'No'
 topology.metric_space.completion: 'No'
 topology.metric_space.contracting: 'No'
 topology.metric_space.emetric_paracompact: 'No'
-topology.metric_space.emetric_space: No mathlib4#2425 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
+topology.metric_space.emetric_space: Yes mathlib4#2407 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
 topology.metric_space.equicontinuity: 'No'
 topology.metric_space.gluing: 'No'
 topology.metric_space.gromov_hausdorff: 'No'

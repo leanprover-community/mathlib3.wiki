@@ -3885,28 +3885,16 @@ category_theory.opposites:
     commit: dde670c9a3f503647fd5bfdf1037bad526d3397a
     repo: leanprover-community/mathlib
 category_theory.over:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Over.lean
-  mathlib4_pr: 2573
-  ported: false
+  mathlib4_pr: 2496
+  ported: true
   source:
     commit: 8a318021995877a44630c898d0b2bc376fceef3b
     repo: leanprover-community/mathlib
 category_theory.path_category:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/PathCategory.lean
   mathlib4_pr: 2580
-  ported: false
+  ported: true
   source:
     commit: c6dd521ebdce53bb372c527569dd7c25de53a08b
     repo: leanprover-community/mathlib
@@ -12150,8 +12138,8 @@ topology.local_homeomorph:
     repo: leanprover-community/mathlib
 topology.locally_constant.algebra:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/LocallyConstant/Algebra.lean
@@ -12206,8 +12194,8 @@ topology.metric_space.emetric_paracompact:
   ported: false
 topology.metric_space.emetric_space:
   mathlib4_file: Mathlib/Topology/MetricSpace/EMetricSpace.lean
-  mathlib4_pr: 2425
-  ported: false
+  mathlib4_pr: 2407
+  ported: true
   source:
     commit: 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
     repo: leanprover-community/mathlib
