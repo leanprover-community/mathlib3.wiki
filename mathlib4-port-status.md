@@ -2862,7 +2862,7 @@ topology.metric_space.gromov_hausdorff_realized: 'No'
 topology.metric_space.hausdorff_dimension: 'No'
 topology.metric_space.hausdorff_distance: 'No'
 topology.metric_space.holder: 'No'
-topology.metric_space.infsep: 'No'
+topology.metric_space.infsep: No mathlib4#2613 5316314b553dcf8c6716541851517c1a9715e22b
 topology.metric_space.isometric_smul: 'No'
 topology.metric_space.isometry: 'No'
 topology.metric_space.kuratowski: 'No'

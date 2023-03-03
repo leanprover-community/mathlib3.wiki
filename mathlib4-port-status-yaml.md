@@ -12155,6 +12155,8 @@ topology.instances.ereal:
   ported: false
 topology.instances.int:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/Instances/Int.lean
@@ -12311,7 +12313,17 @@ topology.metric_space.hausdorff_distance:
 topology.metric_space.holder:
   ported: false
 topology.metric_space.infsep:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/MetricSpace/Infsep.lean
+  mathlib4_pr: 2613
   ported: false
+  source:
+    commit: 5316314b553dcf8c6716541851517c1a9715e22b
+    repo: leanprover-community/mathlib
 topology.metric_space.isometric_smul:
   ported: false
 topology.metric_space.isometry:
