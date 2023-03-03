@@ -2867,7 +2867,7 @@ topology.metric_space.isometric_smul: 'No'
 topology.metric_space.isometry: 'No'
 topology.metric_space.kuratowski: 'No'
 topology.metric_space.lipschitz: 'No'
-topology.metric_space.metric_separated: 'No'
+topology.metric_space.metric_separated: No mathlib4#2608 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
 topology.metric_space.metrizable: 'No'
 topology.metric_space.metrizable_uniformity: 'No'
 topology.metric_space.partition_of_unity: 'No'

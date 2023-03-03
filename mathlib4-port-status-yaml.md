@@ -12303,7 +12303,15 @@ topology.metric_space.kuratowski:
 topology.metric_space.lipschitz:
   ported: false
 topology.metric_space.metric_separated:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/MetricSpace/MetricSeparated.lean
+  mathlib4_pr: 2608
   ported: false
+  source:
+    commit: 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
+    repo: leanprover-community/mathlib
 topology.metric_space.metrizable:
   ported: false
 topology.metric_space.metrizable_uniformity:
