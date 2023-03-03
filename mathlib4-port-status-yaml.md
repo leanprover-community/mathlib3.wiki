@@ -7888,8 +7888,8 @@ data.sym.sym2:
     repo: leanprover-community/mathlib
 data.tree:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Tree.lean
