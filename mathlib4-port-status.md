@@ -906,7 +906,7 @@ category_theory.groupoid: Yes mathlib4#2282 dc6c365e751e34d100e80fe6e314c3c3e0fd
 category_theory.groupoid.basic: Yes mathlib4#2335 740acc0e6f9adf4423f92a485d0456fc271482da
 category_theory.groupoid.free_groupoid: 'No'
 category_theory.groupoid.subgroupoid: 'No'
-category_theory.groupoid.vertex_group: 'No'
+category_theory.groupoid.vertex_group: No mathlib4#2609 47b51515e69f59bca5cf34ef456e6000fe205a69
 category_theory.idempotents.basic: 'No'
 category_theory.idempotents.biproducts: 'No'
 category_theory.idempotents.functor_categories: 'No'

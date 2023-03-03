@@ -3407,7 +3407,17 @@ category_theory.groupoid.free_groupoid:
 category_theory.groupoid.subgroupoid:
   ported: false
 category_theory.groupoid.vertex_group:
+  labels:
+  - color: cc317c
+    name: help wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Groupoid/VertexGroup.lean
+  mathlib4_pr: 2609
   ported: false
+  source:
+    commit: 47b51515e69f59bca5cf34ef456e6000fe205a69
+    repo: leanprover-community/mathlib
 category_theory.idempotents.basic:
   ported: false
 category_theory.idempotents.biproducts:
