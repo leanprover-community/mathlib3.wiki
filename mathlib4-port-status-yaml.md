@@ -12420,6 +12420,9 @@ topology.separation:
     commit: 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
     repo: leanprover-community/mathlib
 topology.sequences:
+  labels:
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Topology/Sequences.lean
   mathlib4_pr: 2604
   ported: false
