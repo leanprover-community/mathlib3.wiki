@@ -3744,7 +3744,17 @@ category_theory.limits.small_complete:
 category_theory.limits.types:
   ported: false
 category_theory.limits.unit:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Unit.lean
+  mathlib4_pr: 2597
   ported: false
+  source:
+    commit: c85d2ff93210de84373ab4c9c6dba2b78494961e
+    repo: leanprover-community/mathlib
 category_theory.limits.yoneda:
   mathlib4_file: Mathlib/CategoryTheory/Limits/Yoneda.lean
   mathlib4_pr: 2381

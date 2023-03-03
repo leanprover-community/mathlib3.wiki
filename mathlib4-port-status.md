@@ -1004,7 +1004,7 @@ category_theory.limits.shapes.zero_morphisms: 'No'
 category_theory.limits.shapes.zero_objects: No mathlib4#2594 74333bd53d25b6809203a2bfae80eea5fc1fc076
 category_theory.limits.small_complete: 'No'
 category_theory.limits.types: 'No'
-category_theory.limits.unit: 'No'
+category_theory.limits.unit: No mathlib4#2597 c85d2ff93210de84373ab4c9c6dba2b78494961e
 category_theory.limits.yoneda: Yes mathlib4#2381 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
 category_theory.linear.basic: 'No'
 category_theory.linear.functor_category: 'No'
