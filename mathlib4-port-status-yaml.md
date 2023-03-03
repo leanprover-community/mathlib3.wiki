@@ -12186,6 +12186,9 @@ topology.metric_space.antilipschitz:
 topology.metric_space.baire:
   ported: false
 topology.metric_space.basic:
+  labels:
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Topology/MetricSpace/Basic.lean
   mathlib4_pr: 2425
   ported: false
