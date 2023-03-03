@@ -2848,7 +2848,7 @@ topology.maps: Yes mathlib4#1873 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.metric_space.algebra: 'No'
 topology.metric_space.antilipschitz: 'No'
 topology.metric_space.baire: 'No'
-topology.metric_space.basic: No mathlib4#2425 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
+topology.metric_space.basic: No mathlib4#2604 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
 topology.metric_space.cau_seq_filter: 'No'
 topology.metric_space.closeds: 'No'
 topology.metric_space.completion: 'No'
@@ -2893,7 +2893,7 @@ topology.perfect: Yes mathlib4#2069 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.quasi_separated: Yes mathlib4#2261 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.semicontinuous: 'No'
 topology.separation: Yes mathlib4#1940 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
-topology.sequences: 'No'
+topology.sequences: No mathlib4#2604 f2ce6086713c78a7f880485f7917ea547a215982
 topology.sets.closeds: Yes mathlib4#2216 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.sets.compacts: Yes mathlib4#2265 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.sets.opens: Yes mathlib4#2118 dc6c365e751e34d100e80fe6e314c3c3e0fd2988

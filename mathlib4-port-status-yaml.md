@@ -12240,13 +12240,8 @@ topology.metric_space.antilipschitz:
 topology.metric_space.baire:
   ported: false
 topology.metric_space.basic:
-  labels:
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Topology/MetricSpace/Basic.lean
-  mathlib4_pr: 2425
+  mathlib4_pr: 2604
   ported: false
   source:
     commit: 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
@@ -12425,7 +12420,12 @@ topology.separation:
     commit: 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
     repo: leanprover-community/mathlib
 topology.sequences:
+  mathlib4_file: Mathlib/Topology/Sequences.lean
+  mathlib4_pr: 2604
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.sets.closeds:
   mathlib4_file: Mathlib/Topology/Sets/Closeds.lean
   mathlib4_pr: 2216
