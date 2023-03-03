@@ -161,7 +161,7 @@ algebra.direct_sum.basic: Yes mathlib4#1923 f7fc89d5d5ff1db2d1242c7bb0e9062ce47e
 algebra.direct_sum.decomposition: 'No'
 algebra.direct_sum.finsupp: 'No'
 algebra.direct_sum.internal: 'No'
-algebra.direct_sum.module: 'No'
+algebra.direct_sum.module: No mathlib4#2596 6623e6af705e97002a9054c1c05a980180276fc1
 algebra.direct_sum.ring: No mathlib4#1968 861a26926586cd46ff80264d121cdb6fa0e35cc1
 algebra.divisibility.basic: Yes mathlib4#833 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 algebra.divisibility.units: Yes mathlib4#848 e574b1a4e891376b0ef974b926da39e05da12a06

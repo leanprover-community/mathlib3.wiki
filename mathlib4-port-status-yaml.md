@@ -477,7 +477,17 @@ algebra.direct_sum.finsupp:
 algebra.direct_sum.internal:
   ported: false
 algebra.direct_sum.module:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/DirectSum/Module.lean
+  mathlib4_pr: 2596
   ported: false
+  source:
+    commit: 6623e6af705e97002a9054c1c05a980180276fc1
+    repo: leanprover-community/mathlib
 algebra.direct_sum.ring:
   labels:
   - color: e899cd
