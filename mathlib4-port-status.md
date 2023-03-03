@@ -1923,10 +1923,10 @@ group_theory.specific_groups.cyclic: 'No'
 group_theory.specific_groups.dihedral: 'No'
 group_theory.specific_groups.quaternion: 'No'
 group_theory.subgroup.actions: Yes mathlib4#1850 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
-group_theory.subgroup.basic: Yes mathlib4#1797 1f0096e6caa61e9c849ec2adbd227e960e9dff58
+group_theory.subgroup.basic: Yes mathlib4#1797 c10e724be91096453ee3db13862b9fb9a992fef2
 group_theory.subgroup.finite: Yes mathlib4#1864 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 group_theory.subgroup.mul_opposite: Yes mathlib4#1857 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
-group_theory.subgroup.pointwise: Yes mathlib4#1981 59694bd07f0a39c5beccba34bd9f413a160782bf
+group_theory.subgroup.pointwise: Yes mathlib4#1981 c10e724be91096453ee3db13862b9fb9a992fef2
 group_theory.subgroup.saturated: Yes mathlib4#1884 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 group_theory.subgroup.simple: Yes mathlib4#1858 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 group_theory.subgroup.zpowers: Yes mathlib4#1852 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
@@ -2698,16 +2698,16 @@ topology.alexandroff: Yes mathlib4#2229 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.algebra.affine: 'No'
 topology.algebra.algebra: 'No'
 topology.algebra.const_mul_action: Yes mathlib4#2012 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
-topology.algebra.constructions: Yes mathlib4#2011 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
+topology.algebra.constructions: Yes mathlib4#2011 c10e724be91096453ee3db13862b9fb9a992fef2
 topology.algebra.continuous_affine_map: 'No'
 topology.algebra.continuous_monoid_hom: 'No'
 topology.algebra.equicontinuity: 'No'
 topology.algebra.field: 'No'
 topology.algebra.filter_basis: 'No'
-topology.algebra.group.basic: Yes mathlib4#2267 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+topology.algebra.group.basic: Yes mathlib4#2267 c10e724be91096453ee3db13862b9fb9a992fef2
 topology.algebra.group.compact: Yes mathlib4#2420 f2ce6086713c78a7f880485f7917ea547a215982
 topology.algebra.group_completion: 'No'
-topology.algebra.group_with_zero: Yes mathlib4#2288 48085f140e684306f9e7da907cd5932056d1aded
+topology.algebra.group_with_zero: Yes mathlib4#2288 c10e724be91096453ee3db13862b9fb9a992fef2
 topology.algebra.infinite_sum.basic: Yes mathlib4#2500 32253a1a1071173b33dc7d6a218cf722c6feb514
 topology.algebra.infinite_sum.module: 'No'
 topology.algebra.infinite_sum.order: 'No'

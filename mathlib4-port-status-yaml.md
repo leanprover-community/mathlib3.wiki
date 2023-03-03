@@ -8617,7 +8617,7 @@ group_theory.subgroup.basic:
   mathlib4_pr: 1797
   ported: true
   source:
-    commit: 1f0096e6caa61e9c849ec2adbd227e960e9dff58
+    commit: c10e724be91096453ee3db13862b9fb9a992fef2
     repo: leanprover-community/mathlib
 group_theory.subgroup.finite:
   mathlib4_file: Mathlib/GroupTheory/Subgroup/Finite.lean
@@ -8638,7 +8638,7 @@ group_theory.subgroup.pointwise:
   mathlib4_pr: 1981
   ported: true
   source:
-    commit: 59694bd07f0a39c5beccba34bd9f413a160782bf
+    commit: c10e724be91096453ee3db13862b9fb9a992fef2
     repo: leanprover-community/mathlib
 group_theory.subgroup.saturated:
   mathlib4_file: Mathlib/GroupTheory/Subgroup/Saturated.lean
@@ -11559,7 +11559,7 @@ topology.algebra.constructions:
   mathlib4_pr: 2011
   ported: true
   source:
-    commit: d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
+    commit: c10e724be91096453ee3db13862b9fb9a992fef2
     repo: leanprover-community/mathlib
 topology.algebra.continuous_affine_map:
   ported: false
@@ -11576,7 +11576,7 @@ topology.algebra.group.basic:
   mathlib4_pr: 2267
   ported: true
   source:
-    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    commit: c10e724be91096453ee3db13862b9fb9a992fef2
     repo: leanprover-community/mathlib
 topology.algebra.group.compact:
   mathlib4_file: Mathlib/Topology/Algebra/Group/Compact.lean
@@ -11592,7 +11592,7 @@ topology.algebra.group_with_zero:
   mathlib4_pr: 2288
   ported: true
   source:
-    commit: 48085f140e684306f9e7da907cd5932056d1aded
+    commit: c10e724be91096453ee3db13862b9fb9a992fef2
     repo: leanprover-community/mathlib
 topology.algebra.infinite_sum.basic:
   mathlib4_file: Mathlib/Topology/Algebra/InfiniteSum/Basic.lean
