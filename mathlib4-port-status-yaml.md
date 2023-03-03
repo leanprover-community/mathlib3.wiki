@@ -12241,8 +12241,8 @@ topology.metric_space.baire:
   ported: false
 topology.metric_space.basic:
   mathlib4_file: Mathlib/Topology/MetricSpace/Basic.lean
-  mathlib4_pr: 2604
-  ported: false
+  mathlib4_pr: 2425
+  ported: true
   source:
     commit: 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
     repo: leanprover-community/mathlib

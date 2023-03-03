@@ -2848,7 +2848,7 @@ topology.maps: Yes mathlib4#1873 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.metric_space.algebra: 'No'
 topology.metric_space.antilipschitz: 'No'
 topology.metric_space.baire: 'No'
-topology.metric_space.basic: No mathlib4#2604 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
+topology.metric_space.basic: Yes mathlib4#2425 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
 topology.metric_space.cau_seq_filter: 'No'
 topology.metric_space.closeds: 'No'
 topology.metric_space.completion: 'No'
