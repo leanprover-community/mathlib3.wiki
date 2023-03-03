@@ -2168,7 +2168,17 @@ algebra.star.self_adjoint:
     commit: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
     repo: leanprover-community/mathlib
 algebra.star.star_alg_hom:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Star/StarAlgHom.lean
+  mathlib4_pr: 2603
   ported: false
+  source:
+    commit: 35882ddc66524b6980532a123a4ad4166db34c81
+    repo: leanprover-community/mathlib
 algebra.star.subalgebra:
   ported: false
 algebra.star.unitary:
