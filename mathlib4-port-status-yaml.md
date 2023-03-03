@@ -478,6 +478,8 @@ algebra.direct_sum.internal:
   ported: false
 algebra.direct_sum.module:
   labels:
+  - color: cc317c
+    name: help wanted
   - color: e899cd
     name: WIP
   - color: 006B75
