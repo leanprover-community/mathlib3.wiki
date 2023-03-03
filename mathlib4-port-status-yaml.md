@@ -12226,7 +12226,17 @@ topology.metric_space.completion:
 topology.metric_space.contracting:
   ported: false
 topology.metric_space.emetric_paracompact:
+  labels:
+  - color: cc317c
+    name: help wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/MetricSpace/EMetricParacompact.lean
+  mathlib4_pr: 2599
   ported: false
+  source:
+    commit: 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
+    repo: leanprover-community/mathlib
 topology.metric_space.emetric_space:
   mathlib4_file: Mathlib/Topology/MetricSpace/EMetricSpace.lean
   mathlib4_pr: 2407
