@@ -86,8 +86,8 @@ algebra.algebra.hom:
     repo: leanprover-community/mathlib
 algebra.algebra.operations:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Algebra/Operations.lean
