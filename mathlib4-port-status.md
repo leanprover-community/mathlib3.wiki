@@ -2702,7 +2702,7 @@ topology.algebra.constructions: Yes mathlib4#2011 c10e724be91096453ee3db13862b9f
 topology.algebra.continuous_affine_map: 'No'
 topology.algebra.continuous_monoid_hom: 'No'
 topology.algebra.equicontinuity: 'No'
-topology.algebra.field: No mathlib4#2617 c10e724be91096453ee3db13862b9fb9a992fef2
+topology.algebra.field: No mathlib4#2626 c10e724be91096453ee3db13862b9fb9a992fef2
 topology.algebra.filter_basis: 'No'
 topology.algebra.group.basic: Yes mathlib4#2267 c10e724be91096453ee3db13862b9fb9a992fef2
 topology.algebra.group.compact: Yes mathlib4#2420 f2ce6086713c78a7f880485f7917ea547a215982
@@ -2733,7 +2733,7 @@ topology.algebra.order.archimedean: Yes mathlib4#2083 4c19a16e4b705bf135cf9a80ac
 topology.algebra.order.compact: Yes mathlib4#2089 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.order.extend_from: Yes mathlib4#2128 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 topology.algebra.order.extr_closure: Yes mathlib4#2096 4c19a16e4b705bf135cf9a80ac18fcc99c438514
-topology.algebra.order.field: 'No'
+topology.algebra.order.field: No mathlib4#2626 9a59dcb7a2d06bf55da57b9030169219980660cd
 topology.algebra.order.filter: Yes mathlib4#2167 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 topology.algebra.order.floor: Yes mathlib4#2485 84dc0bd6619acaea625086d6f53cb35cdd554219
 topology.algebra.order.group: Yes mathlib4#2426 84dc0bd6619acaea625086d6f53cb35cdd554219
@@ -2747,7 +2747,7 @@ topology.algebra.order.proj_Icc: Yes mathlib4#2115 4c19a16e4b705bf135cf9a80ac18f
 topology.algebra.order.t5: Yes mathlib4#2102 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.order.upper_lower: Yes mathlib4#2503 4330aae21f538b862f8aead371cfb6ee556398f1
 topology.algebra.polynomial: 'No'
-topology.algebra.ring.basic: No mathlib4#2617 9a59dcb7a2d06bf55da57b9030169219980660cd
+topology.algebra.ring.basic: No mathlib4#2626 9a59dcb7a2d06bf55da57b9030169219980660cd
 topology.algebra.ring.ideal: 'No'
 topology.algebra.semigroup: Yes mathlib4#2080 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.star: Yes mathlib4#2094 4c19a16e4b705bf135cf9a80ac18fcc99c438514

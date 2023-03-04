@@ -11723,11 +11723,8 @@ topology.algebra.continuous_monoid_hom:
 topology.algebra.equicontinuity:
   ported: false
 topology.algebra.field:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   mathlib4_file: Mathlib/Topology/Algebra/Field.lean
-  mathlib4_pr: 2617
+  mathlib4_pr: 2626
   ported: false
   source:
     commit: c10e724be91096453ee3db13862b9fb9a992fef2
@@ -11850,7 +11847,12 @@ topology.algebra.order.extr_closure:
     commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
     repo: leanprover-community/mathlib
 topology.algebra.order.field:
+  mathlib4_file: Mathlib/Topology/Algebra/Order/Field.lean
+  mathlib4_pr: 2626
   ported: false
+  source:
+    commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
+    repo: leanprover-community/mathlib
 topology.algebra.order.filter:
   mathlib4_file: Mathlib/Topology/Algebra/Order/Filter.lean
   mathlib4_pr: 2167
@@ -11938,11 +11940,8 @@ topology.algebra.order.upper_lower:
 topology.algebra.polynomial:
   ported: false
 topology.algebra.ring.basic:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   mathlib4_file: Mathlib/Topology/Algebra/Ring/Basic.lean
-  mathlib4_pr: 2617
+  mathlib4_pr: 2626
   ported: false
   source:
     commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
@@ -12253,8 +12252,10 @@ topology.instances.matrix:
   ported: false
 topology.instances.nat:
   labels:
-  - color: f99094
-    name: merge-conflict
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Topology/Instances/Nat.lean
   mathlib4_pr: 2616
   ported: false
