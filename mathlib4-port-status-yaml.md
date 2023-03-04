@@ -3663,6 +3663,8 @@ category_theory.limits.shapes.binary_products:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/BinaryProducts.lean
   mathlib4_pr: 2615
   ported: false
@@ -3700,6 +3702,8 @@ category_theory.limits.shapes.images:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Images.lean
   mathlib4_pr: 2615
   ported: false
@@ -3734,6 +3738,8 @@ category_theory.limits.shapes.pullbacks:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Pullbacks.lean
   mathlib4_pr: 2615
   ported: false
@@ -11658,7 +11664,12 @@ topology.algebra.continuous_monoid_hom:
 topology.algebra.equicontinuity:
   ported: false
 topology.algebra.field:
+  mathlib4_file: Mathlib/Topology/Algebra/Field.lean
+  mathlib4_pr: 2617
   ported: false
+  source:
+    commit: c10e724be91096453ee3db13862b9fb9a992fef2
+    repo: leanprover-community/mathlib
 topology.algebra.filter_basis:
   ported: false
 topology.algebra.group.basic:
@@ -11865,13 +11876,8 @@ topology.algebra.order.upper_lower:
 topology.algebra.polynomial:
   ported: false
 topology.algebra.ring.basic:
-  labels:
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Topology/Algebra/Ring/Basic.lean
-  mathlib4_pr: 2614
+  mathlib4_pr: 2617
   ported: false
   source:
     commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
@@ -12170,13 +12176,8 @@ topology.instances.ennreal:
 topology.instances.ereal:
   ported: false
 topology.instances.int:
-  labels:
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Topology/Instances/Int.lean
-  mathlib4_pr: 2612
+  mathlib4_pr: 2616
   ported: false
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
@@ -12186,7 +12187,12 @@ topology.instances.irrational:
 topology.instances.matrix:
   ported: false
 topology.instances.nat:
+  mathlib4_file: Mathlib/Topology/Instances/Nat.lean
+  mathlib4_pr: 2616
   ported: false
+  source:
+    commit: 620af85adf5cd4282f962eb060e6e562e3e0c0ba
+    repo: leanprover-community/mathlib
 topology.instances.nnreal:
   ported: false
 topology.instances.rat:
