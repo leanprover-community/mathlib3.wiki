@@ -1136,14 +1136,9 @@ algebra.lie.matrix:
 algebra.lie.nilpotent:
   ported: false
 algebra.lie.non_unital_non_assoc_algebra:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Lie/NonUnitalNonAssocAlgebra.lean
   mathlib4_pr: 2602
-  ported: false
+  ported: true
   source:
     commit: 841ac1a3d9162bf51c6327812ecb6e5e71883ac4
     repo: leanprover-community/mathlib
@@ -2168,14 +2163,9 @@ algebra.star.self_adjoint:
     commit: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
     repo: leanprover-community/mathlib
 algebra.star.star_alg_hom:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Star/StarAlgHom.lean
   mathlib4_pr: 2603
-  ported: false
+  ported: true
   source:
     commit: 35882ddc66524b6980532a123a4ad4166db34c81
     repo: leanprover-community/mathlib
@@ -3828,14 +3818,9 @@ category_theory.limits.small_complete:
 category_theory.limits.types:
   ported: false
 category_theory.limits.unit:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Unit.lean
   mathlib4_pr: 2597
-  ported: false
+  ported: true
   source:
     commit: c85d2ff93210de84373ab4c9c6dba2b78494961e
     repo: leanprover-community/mathlib
@@ -7148,7 +7133,17 @@ data.polynomial.basic:
 data.polynomial.cancel_leads:
   ported: false
 data.polynomial.cardinal:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Polynomial/Cardinal.lean
+  mathlib4_pr: 2627
   ported: false
+  source:
+    commit: 62c0a4ef1441edb463095ea02a06e87f3dfe135c
+    repo: leanprover-community/mathlib
 data.polynomial.coeff:
   labels:
   - color: 1d76db
@@ -11941,8 +11936,8 @@ topology.algebra.polynomial:
   ported: false
 topology.algebra.ring.basic:
   mathlib4_file: Mathlib/Topology/Algebra/Ring/Basic.lean
-  mathlib4_pr: 2626
-  ported: false
+  mathlib4_pr: 2614
+  ported: true
   source:
     commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
     repo: leanprover-community/mathlib
@@ -12371,14 +12366,9 @@ topology.metric_space.completion:
 topology.metric_space.contracting:
   ported: false
 topology.metric_space.emetric_paracompact:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/MetricSpace/EMetricParacompact.lean
   mathlib4_pr: 2599
-  ported: false
+  ported: true
   source:
     commit: 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
     repo: leanprover-community/mathlib
@@ -12404,14 +12394,9 @@ topology.metric_space.hausdorff_distance:
 topology.metric_space.holder:
   ported: false
 topology.metric_space.infsep:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/MetricSpace/Infsep.lean
   mathlib4_pr: 2613
-  ported: false
+  ported: true
   source:
     commit: 5316314b553dcf8c6716541851517c1a9715e22b
     repo: leanprover-community/mathlib

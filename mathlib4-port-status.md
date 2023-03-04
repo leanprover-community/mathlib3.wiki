@@ -276,7 +276,7 @@ algebra.lie.free: 'No'
 algebra.lie.ideal_operations: 'No'
 algebra.lie.matrix: 'No'
 algebra.lie.nilpotent: 'No'
-algebra.lie.non_unital_non_assoc_algebra: No mathlib4#2602 841ac1a3d9162bf51c6327812ecb6e5e71883ac4
+algebra.lie.non_unital_non_assoc_algebra: Yes mathlib4#2602 841ac1a3d9162bf51c6327812ecb6e5e71883ac4
 algebra.lie.normalizer: 'No'
 algebra.lie.of_associative: 'No'
 algebra.lie.quotient: 'No'
@@ -442,7 +442,7 @@ algebra.star.pi: Yes mathlib4#1432 247a102b14f3cebfee126293341af5f6bed00237
 algebra.star.pointwise: Yes mathlib4#1749 2445c98ae4b87eabebdde552593519b9b6dc350c
 algebra.star.prod: Yes mathlib4#1434 247a102b14f3cebfee126293341af5f6bed00237
 algebra.star.self_adjoint: Yes mathlib4#1860 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
-algebra.star.star_alg_hom: No mathlib4#2603 35882ddc66524b6980532a123a4ad4166db34c81
+algebra.star.star_alg_hom: Yes mathlib4#2603 35882ddc66524b6980532a123a4ad4166db34c81
 algebra.star.subalgebra: 'No'
 algebra.star.unitary: Yes mathlib4#1436 247a102b14f3cebfee126293341af5f6bed00237
 algebra.support: Yes mathlib4#1747 2445c98ae4b87eabebdde552593519b9b6dc350c
@@ -1004,7 +1004,7 @@ category_theory.limits.shapes.zero_morphisms: No mathlib4#2622 f7707875544ef1f81
 category_theory.limits.shapes.zero_objects: No mathlib4#2622 74333bd53d25b6809203a2bfae80eea5fc1fc076
 category_theory.limits.small_complete: 'No'
 category_theory.limits.types: 'No'
-category_theory.limits.unit: No mathlib4#2597 c85d2ff93210de84373ab4c9c6dba2b78494961e
+category_theory.limits.unit: Yes mathlib4#2597 c85d2ff93210de84373ab4c9c6dba2b78494961e
 category_theory.limits.yoneda: Yes mathlib4#2381 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
 category_theory.linear.basic: 'No'
 category_theory.linear.functor_category: 'No'
@@ -1597,7 +1597,7 @@ data.pnat.xgcd: Yes mathlib4#1408 6afc9b06856ad973f6a2619e3e8a0a8d537a58f2
 data.polynomial.algebra_map: 'No'
 data.polynomial.basic: No mathlib4#2624 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 data.polynomial.cancel_leads: 'No'
-data.polynomial.cardinal: 'No'
+data.polynomial.cardinal: No mathlib4#2627 62c0a4ef1441edb463095ea02a06e87f3dfe135c
 data.polynomial.coeff: No mathlib4#2624 fa256f00ce018e7b40e1dc756e403c86680bf448
 data.polynomial.degree.card_pow_degree: 'No'
 data.polynomial.degree.definitions: 'No'
@@ -2747,7 +2747,7 @@ topology.algebra.order.proj_Icc: Yes mathlib4#2115 4c19a16e4b705bf135cf9a80ac18f
 topology.algebra.order.t5: Yes mathlib4#2102 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.order.upper_lower: Yes mathlib4#2503 4330aae21f538b862f8aead371cfb6ee556398f1
 topology.algebra.polynomial: 'No'
-topology.algebra.ring.basic: No mathlib4#2626 9a59dcb7a2d06bf55da57b9030169219980660cd
+topology.algebra.ring.basic: Yes mathlib4#2614 9a59dcb7a2d06bf55da57b9030169219980660cd
 topology.algebra.ring.ideal: 'No'
 topology.algebra.semigroup: Yes mathlib4#2080 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.star: Yes mathlib4#2094 4c19a16e4b705bf135cf9a80ac18fcc99c438514
@@ -2853,7 +2853,7 @@ topology.metric_space.cau_seq_filter: 'No'
 topology.metric_space.closeds: 'No'
 topology.metric_space.completion: 'No'
 topology.metric_space.contracting: 'No'
-topology.metric_space.emetric_paracompact: No mathlib4#2599 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
+topology.metric_space.emetric_paracompact: Yes mathlib4#2599 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
 topology.metric_space.emetric_space: Yes mathlib4#2407 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
 topology.metric_space.equicontinuity: 'No'
 topology.metric_space.gluing: 'No'
@@ -2862,7 +2862,7 @@ topology.metric_space.gromov_hausdorff_realized: 'No'
 topology.metric_space.hausdorff_dimension: 'No'
 topology.metric_space.hausdorff_distance: 'No'
 topology.metric_space.holder: 'No'
-topology.metric_space.infsep: No mathlib4#2613 5316314b553dcf8c6716541851517c1a9715e22b
+topology.metric_space.infsep: Yes mathlib4#2613 5316314b553dcf8c6716541851517c1a9715e22b
 topology.metric_space.isometric_smul: 'No'
 topology.metric_space.isometry: 'No'
 topology.metric_space.kuratowski: 'No'
