@@ -1137,10 +1137,10 @@ algebra.lie.nilpotent:
   ported: false
 algebra.lie.non_unital_non_assoc_algebra:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Lie/NonUnitalNonAssocAlgebra.lean
   mathlib4_pr: 2602
   ported: false
@@ -2169,10 +2169,10 @@ algebra.star.self_adjoint:
     repo: leanprover-community/mathlib
 algebra.star.star_alg_hom:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Star/StarAlgHom.lean
   mathlib4_pr: 2603
   ported: false
@@ -4532,8 +4532,6 @@ combinatorics.simple_graph.finsubgraph:
   ported: false
 combinatorics.simple_graph.hasse:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -4563,16 +4561,9 @@ combinatorics.simple_graph.partition:
     commit: 2303b3e299f1c75b07bceaaac130ce23044d1386
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.prod:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Prod.lean
-  mathlib4_pr: 2582
-  ported: false
+  mathlib4_pr: 2565
+  ported: true
   source:
     commit: 2985fa3c31a27274aed06c433510bc14b73d6488
     repo: leanprover-community/mathlib
@@ -12261,6 +12252,9 @@ topology.instances.irrational:
 topology.instances.matrix:
   ported: false
 topology.instances.nat:
+  labels:
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Topology/Instances/Nat.lean
   mathlib4_pr: 2616
   ported: false
@@ -12377,10 +12371,10 @@ topology.metric_space.contracting:
   ported: false
 topology.metric_space.emetric_paracompact:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/MetricSpace/EMetricParacompact.lean
   mathlib4_pr: 2599
   ported: false
@@ -12410,10 +12404,10 @@ topology.metric_space.holder:
   ported: false
 topology.metric_space.infsep:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/MetricSpace/Infsep.lean
   mathlib4_pr: 2613
   ported: false
