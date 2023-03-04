@@ -2702,7 +2702,7 @@ topology.algebra.constructions: Yes mathlib4#2011 c10e724be91096453ee3db13862b9f
 topology.algebra.continuous_affine_map: 'No'
 topology.algebra.continuous_monoid_hom: 'No'
 topology.algebra.equicontinuity: 'No'
-topology.algebra.field: No mathlib4#2634 c10e724be91096453ee3db13862b9fb9a992fef2
+topology.algebra.field: Yes mathlib4#2617 c10e724be91096453ee3db13862b9fb9a992fef2
 topology.algebra.filter_basis: 'No'
 topology.algebra.group.basic: Yes mathlib4#2267 c10e724be91096453ee3db13862b9fb9a992fef2
 topology.algebra.group.compact: Yes mathlib4#2420 f2ce6086713c78a7f880485f7917ea547a215982
@@ -2733,7 +2733,7 @@ topology.algebra.order.archimedean: Yes mathlib4#2083 4c19a16e4b705bf135cf9a80ac
 topology.algebra.order.compact: Yes mathlib4#2089 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.order.extend_from: Yes mathlib4#2128 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 topology.algebra.order.extr_closure: Yes mathlib4#2096 4c19a16e4b705bf135cf9a80ac18fcc99c438514
-topology.algebra.order.field: No mathlib4#2634 9a59dcb7a2d06bf55da57b9030169219980660cd
+topology.algebra.order.field: No mathlib4#2635 9a59dcb7a2d06bf55da57b9030169219980660cd
 topology.algebra.order.filter: Yes mathlib4#2167 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 topology.algebra.order.floor: Yes mathlib4#2485 84dc0bd6619acaea625086d6f53cb35cdd554219
 topology.algebra.order.group: Yes mathlib4#2426 84dc0bd6619acaea625086d6f53cb35cdd554219
@@ -2828,7 +2828,7 @@ topology.instances.ereal: 'No'
 topology.instances.int: Yes mathlib4#2612 70fd9563a21e7b963887c9360bd29b2393e6225a
 topology.instances.irrational: 'No'
 topology.instances.matrix: 'No'
-topology.instances.nat: No mathlib4#2616 620af85adf5cd4282f962eb060e6e562e3e0c0ba
+topology.instances.nat: Yes mathlib4#2616 620af85adf5cd4282f962eb060e6e562e3e0c0ba
 topology.instances.nnreal: 'No'
 topology.instances.rat: 'No'
 topology.instances.rat_lemmas: 'No'
@@ -2846,7 +2846,7 @@ topology.locally_constant.basic: Yes mathlib4#2141 0a0ec35061ed9960bf0e7ffb0335f
 topology.locally_finite: Yes mathlib4#1877 f2ce6086713c78a7f880485f7917ea547a215982
 topology.maps: Yes mathlib4#1873 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.metric_space.algebra: 'No'
-topology.metric_space.antilipschitz: 'No'
+topology.metric_space.antilipschitz: No mathlib4#2635 97f079b7e89566de3a1143f887713667328c38ba
 topology.metric_space.baire: 'No'
 topology.metric_space.basic: Yes mathlib4#2425 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
 topology.metric_space.cau_seq_filter: 'No'
@@ -2866,7 +2866,7 @@ topology.metric_space.infsep: Yes mathlib4#2613 5316314b553dcf8c6716541851517c1a
 topology.metric_space.isometric_smul: 'No'
 topology.metric_space.isometry: 'No'
 topology.metric_space.kuratowski: 'No'
-topology.metric_space.lipschitz: No mathlib4#2634 f2ce6086713c78a7f880485f7917ea547a215982
+topology.metric_space.lipschitz: No mathlib4#2635 f2ce6086713c78a7f880485f7917ea547a215982
 topology.metric_space.metric_separated: Yes mathlib4#2608 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
 topology.metric_space.metrizable: 'No'
 topology.metric_space.metrizable_uniformity: 'No'

@@ -11762,8 +11762,8 @@ topology.algebra.equicontinuity:
   ported: false
 topology.algebra.field:
   mathlib4_file: Mathlib/Topology/Algebra/Field.lean
-  mathlib4_pr: 2634
-  ported: false
+  mathlib4_pr: 2617
+  ported: true
   source:
     commit: c10e724be91096453ee3db13862b9fb9a992fef2
     repo: leanprover-community/mathlib
@@ -11886,7 +11886,7 @@ topology.algebra.order.extr_closure:
     repo: leanprover-community/mathlib
 topology.algebra.order.field:
   mathlib4_file: Mathlib/Topology/Algebra/Order/Field.lean
-  mathlib4_pr: 2634
+  mathlib4_pr: 2635
   ported: false
   source:
     commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
@@ -12289,14 +12289,9 @@ topology.instances.irrational:
 topology.instances.matrix:
   ported: false
 topology.instances.nat:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Instances/Nat.lean
   mathlib4_pr: 2616
-  ported: false
+  ported: true
   source:
     commit: 620af85adf5cd4282f962eb060e6e562e3e0c0ba
     repo: leanprover-community/mathlib
@@ -12400,7 +12395,12 @@ topology.maps:
 topology.metric_space.algebra:
   ported: false
 topology.metric_space.antilipschitz:
+  mathlib4_file: Mathlib/Topology/MetricSpace/Antilipschitz.lean
+  mathlib4_pr: 2635
   ported: false
+  source:
+    commit: 97f079b7e89566de3a1143f887713667328c38ba
+    repo: leanprover-community/mathlib
 topology.metric_space.baire:
   ported: false
 topology.metric_space.basic:
@@ -12461,7 +12461,7 @@ topology.metric_space.kuratowski:
   ported: false
 topology.metric_space.lipschitz:
   mathlib4_file: Mathlib/Topology/MetricSpace/Lipschitz.lean
-  mathlib4_pr: 2634
+  mathlib4_pr: 2635
   ported: false
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
