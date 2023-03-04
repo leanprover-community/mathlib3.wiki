@@ -1291,14 +1291,14 @@ algebra.module.ulift:
     repo: leanprover-community/mathlib
 algebra.monoid_algebra.basic:
   labels:
+  - color: e899cd
+    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/MonoidAlgebra/Basic.lean
-  mathlib4_pr: 2624
+  mathlib4_pr: 2631
   ported: false
   source:
     commit: 6623e6af705e97002a9054c1c05a980180276fc1
@@ -7144,14 +7144,14 @@ data.polynomial.algebra_map:
   ported: false
 data.polynomial.basic:
   labels:
+  - color: e899cd
+    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Polynomial/Basic.lean
-  mathlib4_pr: 2624
+  mathlib4_pr: 2631
   ported: false
   source:
     commit: 1f0096e6caa61e9c849ec2adbd227e960e9dff58
@@ -7172,14 +7172,14 @@ data.polynomial.cardinal:
     repo: leanprover-community/mathlib
 data.polynomial.coeff:
   labels:
+  - color: e899cd
+    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Polynomial/Coeff.lean
-  mathlib4_pr: 2624
+  mathlib4_pr: 2631
   ported: false
   source:
     commit: fa256f00ce018e7b40e1dc756e403c86680bf448
@@ -7187,7 +7187,19 @@ data.polynomial.coeff:
 data.polynomial.degree.card_pow_degree:
   ported: false
 data.polynomial.degree.definitions:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Polynomial/Degree/Definitions.lean
+  mathlib4_pr: 2631
   ported: false
+  source:
+    commit: 808ea4ebfabeb599f21ec4ae87d6dc969597887f
+    repo: leanprover-community/mathlib
 data.polynomial.degree.lemmas:
   ported: false
 data.polynomial.degree.trailing_degree:
@@ -7238,14 +7250,14 @@ data.polynomial.monic:
   ported: false
 data.polynomial.monomial:
   labels:
+  - color: e899cd
+    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Polynomial/Monomial.lean
-  mathlib4_pr: 2623
+  mathlib4_pr: 2631
   ported: false
   source:
     commit: 220f71ba506c8958c9b41bd82226b3d06b0991e8

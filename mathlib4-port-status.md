@@ -312,7 +312,7 @@ algebra.module.submodule.lattice: Yes mathlib4#1898 f7fc89d5d5ff1db2d1242c7bb0e9
 algebra.module.submodule.pointwise: Yes mathlib4#2285 48085f140e684306f9e7da907cd5932056d1aded
 algebra.module.torsion: 'No'
 algebra.module.ulift: Yes mathlib4#1880 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-algebra.monoid_algebra.basic: No mathlib4#2624 6623e6af705e97002a9054c1c05a980180276fc1
+algebra.monoid_algebra.basic: No mathlib4#2631 6623e6af705e97002a9054c1c05a980180276fc1
 algebra.monoid_algebra.degree: 'No'
 algebra.monoid_algebra.grading: 'No'
 algebra.monoid_algebra.no_zero_divisors: 'No'
@@ -1595,12 +1595,12 @@ data.pnat.interval: Yes mathlib4#1894 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.pnat.prime: Yes mathlib4#1270 09597669f02422ed388036273d8848119699c22f
 data.pnat.xgcd: Yes mathlib4#1408 6afc9b06856ad973f6a2619e3e8a0a8d537a58f2
 data.polynomial.algebra_map: 'No'
-data.polynomial.basic: No mathlib4#2624 1f0096e6caa61e9c849ec2adbd227e960e9dff58
+data.polynomial.basic: No mathlib4#2631 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 data.polynomial.cancel_leads: 'No'
 data.polynomial.cardinal: No mathlib4#2627 62c0a4ef1441edb463095ea02a06e87f3dfe135c
-data.polynomial.coeff: No mathlib4#2624 fa256f00ce018e7b40e1dc756e403c86680bf448
+data.polynomial.coeff: No mathlib4#2631 fa256f00ce018e7b40e1dc756e403c86680bf448
 data.polynomial.degree.card_pow_degree: 'No'
-data.polynomial.degree.definitions: 'No'
+data.polynomial.degree.definitions: No mathlib4#2631 808ea4ebfabeb599f21ec4ae87d6dc969597887f
 data.polynomial.degree.lemmas: 'No'
 data.polynomial.degree.trailing_degree: 'No'
 data.polynomial.denoms_clearable: 'No'
@@ -1620,7 +1620,7 @@ data.polynomial.lifts: 'No'
 data.polynomial.mirror: 'No'
 data.polynomial.module: 'No'
 data.polynomial.monic: 'No'
-data.polynomial.monomial: No mathlib4#2623 220f71ba506c8958c9b41bd82226b3d06b0991e8
+data.polynomial.monomial: No mathlib4#2631 220f71ba506c8958c9b41bd82226b3d06b0991e8
 data.polynomial.partial_fractions: 'No'
 data.polynomial.reverse: 'No'
 data.polynomial.ring_division: 'No'
