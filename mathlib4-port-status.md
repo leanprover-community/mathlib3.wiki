@@ -534,7 +534,7 @@ analysis.asymptotics.superpolynomial_decay: 'No'
 analysis.asymptotics.theta: 'No'
 analysis.bounded_variation: 'No'
 analysis.box_integral.basic: 'No'
-analysis.box_integral.box.basic: 'No'
+analysis.box_integral.box.basic: No mathlib4#2625 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.box_integral.box.subbox_induction: 'No'
 analysis.box_integral.divergence_theorem: 'No'
 analysis.box_integral.integrability: 'No'
