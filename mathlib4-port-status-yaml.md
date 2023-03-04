@@ -11819,7 +11819,17 @@ topology.algebra.infinite_sum.order:
 topology.algebra.infinite_sum.real:
   ported: false
 topology.algebra.infinite_sum.ring:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Topology/Algebra/InfiniteSum/Ring.lean
+  mathlib4_pr: 2640
   ported: false
+  source:
+    commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
+    repo: leanprover-community/mathlib
 topology.algebra.localization:
   ported: false
 topology.algebra.module.basic:

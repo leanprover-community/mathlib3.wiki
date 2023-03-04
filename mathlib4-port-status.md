@@ -2712,7 +2712,7 @@ topology.algebra.infinite_sum.basic: Yes mathlib4#2500 32253a1a1071173b33dc7d6a2
 topology.algebra.infinite_sum.module: 'No'
 topology.algebra.infinite_sum.order: 'No'
 topology.algebra.infinite_sum.real: 'No'
-topology.algebra.infinite_sum.ring: 'No'
+topology.algebra.infinite_sum.ring: No mathlib4#2640 9a59dcb7a2d06bf55da57b9030169219980660cd
 topology.algebra.localization: 'No'
 topology.algebra.module.basic: 'No'
 topology.algebra.module.character_space: 'No'
