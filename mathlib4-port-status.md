@@ -972,7 +972,7 @@ category_theory.limits.preserves.shapes.pullbacks: No mathlib4#2619 f11e306adb9f
 category_theory.limits.preserves.shapes.terminal: Yes mathlib4#2579 bbe25d4d92565a5fd773e52e041a90387eee3c93
 category_theory.limits.preserves.shapes.zero: No mathlib4#2636 bbe25d4d92565a5fd773e52e041a90387eee3c93
 category_theory.limits.presheaf: 'No'
-category_theory.limits.shapes.binary_products: No mathlib4#2636 fec1d95fc61c750c1ddbb5b1f7f48b8e811a80d7
+category_theory.limits.shapes.binary_products: Yes mathlib4#2507 fec1d95fc61c750c1ddbb5b1f7f48b8e811a80d7
 category_theory.limits.shapes.biproducts: 'No'
 category_theory.limits.shapes.comm_sq: 'No'
 category_theory.limits.shapes.concrete_category: 'No'
