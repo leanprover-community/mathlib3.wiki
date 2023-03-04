@@ -4535,8 +4535,6 @@ combinatorics.simple_graph.hasse:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Hasse.lean
   mathlib4_pr: 2582
   ported: false
@@ -12440,8 +12438,6 @@ topology.metric_space.metric_separated:
     name: delegated
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Topology/MetricSpace/MetricSeparated.lean
   mathlib4_pr: 2608
   ported: false
