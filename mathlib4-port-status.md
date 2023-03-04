@@ -972,7 +972,7 @@ category_theory.limits.preserves.shapes.pullbacks: No mathlib4#2573 f11e306adb9f
 category_theory.limits.preserves.shapes.terminal: Yes mathlib4#2579 bbe25d4d92565a5fd773e52e041a90387eee3c93
 category_theory.limits.preserves.shapes.zero: 'No'
 category_theory.limits.presheaf: 'No'
-category_theory.limits.shapes.binary_products: No mathlib4#2573 fec1d95fc61c750c1ddbb5b1f7f48b8e811a80d7
+category_theory.limits.shapes.binary_products: No mathlib4#2615 fec1d95fc61c750c1ddbb5b1f7f48b8e811a80d7
 category_theory.limits.shapes.biproducts: 'No'
 category_theory.limits.shapes.comm_sq: 'No'
 category_theory.limits.shapes.concrete_category: 'No'
@@ -983,14 +983,14 @@ category_theory.limits.shapes.equivalence: 'No'
 category_theory.limits.shapes.finite_limits: 'No'
 category_theory.limits.shapes.finite_products: 'No'
 category_theory.limits.shapes.functor_category: 'No'
-category_theory.limits.shapes.images: 'No'
+category_theory.limits.shapes.images: No mathlib4#2615 563aed347eb59dc4181cb732cda0d124d736eaa3
 category_theory.limits.shapes.kernel_pair: 'No'
 category_theory.limits.shapes.kernels: 'No'
 category_theory.limits.shapes.multiequalizer: 'No'
 category_theory.limits.shapes.normal_mono.basic: 'No'
 category_theory.limits.shapes.normal_mono.equalizers: 'No'
 category_theory.limits.shapes.products: No mathlib4#2564 e11bafa5284544728bd3b189942e930e0d4701de
-category_theory.limits.shapes.pullbacks: No mathlib4#2573 7316286ff2942aa14e540add9058c6b0aa1c8070
+category_theory.limits.shapes.pullbacks: No mathlib4#2615 7316286ff2942aa14e540add9058c6b0aa1c8070
 category_theory.limits.shapes.reflexive: 'No'
 category_theory.limits.shapes.regular_mono: 'No'
 category_theory.limits.shapes.split_coequalizer: 'No'
@@ -2747,7 +2747,7 @@ topology.algebra.order.proj_Icc: Yes mathlib4#2115 4c19a16e4b705bf135cf9a80ac18f
 topology.algebra.order.t5: Yes mathlib4#2102 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.order.upper_lower: Yes mathlib4#2503 4330aae21f538b862f8aead371cfb6ee556398f1
 topology.algebra.polynomial: 'No'
-topology.algebra.ring.basic: 'No'
+topology.algebra.ring.basic: No mathlib4#2614 9a59dcb7a2d06bf55da57b9030169219980660cd
 topology.algebra.ring.ideal: 'No'
 topology.algebra.semigroup: Yes mathlib4#2080 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.star: Yes mathlib4#2094 4c19a16e4b705bf135cf9a80ac18fcc99c438514

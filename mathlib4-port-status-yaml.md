@@ -3659,14 +3659,10 @@ category_theory.limits.presheaf:
   ported: false
 category_theory.limits.shapes.binary_products:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/BinaryProducts.lean
-  mathlib4_pr: 2573
+  mathlib4_pr: 2615
   ported: false
   source:
     commit: fec1d95fc61c750c1ddbb5b1f7f48b8e811a80d7
@@ -3697,7 +3693,15 @@ category_theory.limits.shapes.finite_products:
 category_theory.limits.shapes.functor_category:
   ported: false
 category_theory.limits.shapes.images:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Images.lean
+  mathlib4_pr: 2615
   ported: false
+  source:
+    commit: 563aed347eb59dc4181cb732cda0d124d736eaa3
+    repo: leanprover-community/mathlib
 category_theory.limits.shapes.kernel_pair:
   ported: false
 category_theory.limits.shapes.kernels:
@@ -3722,14 +3726,10 @@ category_theory.limits.shapes.products:
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.pullbacks:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Pullbacks.lean
-  mathlib4_pr: 2573
+  mathlib4_pr: 2615
   ported: false
   source:
     commit: 7316286ff2942aa14e540add9058c6b0aa1c8070
@@ -11859,7 +11859,12 @@ topology.algebra.order.upper_lower:
 topology.algebra.polynomial:
   ported: false
 topology.algebra.ring.basic:
+  mathlib4_file: Mathlib/Topology/Algebra/Ring/Basic.lean
+  mathlib4_pr: 2614
   ported: false
+  source:
+    commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
+    repo: leanprover-community/mathlib
 topology.algebra.ring.ideal:
   ported: false
 topology.algebra.semigroup:
