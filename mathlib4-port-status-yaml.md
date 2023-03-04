@@ -92,7 +92,7 @@ algebra.algebra.operations:
   mathlib4_pr: 2568
   ported: false
   source:
-    commit: 2bbc7e3884ba234309d2a43b19144105a753292e
+    commit: 27b54c47c3137250a521aa64e9f1db90be5f6a26
     repo: leanprover-community/mathlib
 algebra.algebra.pi:
   mathlib4_file: Mathlib/Algebra/Algebra/Pi.lean
@@ -12453,6 +12453,8 @@ topology.metric_space.shrinking_lemma:
   labels:
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Topology/MetricSpace/ShrinkingLemma.lean
   mathlib4_pr: 2629
   ported: false
