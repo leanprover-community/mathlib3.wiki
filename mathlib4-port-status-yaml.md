@@ -1301,7 +1301,7 @@ algebra.monoid_algebra.basic:
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/MonoidAlgebra/Basic.lean
-  mathlib4_pr: 2620
+  mathlib4_pr: 2623
   ported: false
   source:
     commit: 6623e6af705e97002a9054c1c05a980180276fc1
@@ -7139,7 +7139,7 @@ data.polynomial.basic:
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Polynomial/Basic.lean
-  mathlib4_pr: 2620
+  mathlib4_pr: 2623
   ported: false
   source:
     commit: 1f0096e6caa61e9c849ec2adbd227e960e9dff58
@@ -7193,7 +7193,19 @@ data.polynomial.module:
 data.polynomial.monic:
   ported: false
 data.polynomial.monomial:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Polynomial/Monomial.lean
+  mathlib4_pr: 2623
   ported: false
+  source:
+    commit: 220f71ba506c8958c9b41bd82226b3d06b0991e8
+    repo: leanprover-community/mathlib
 data.polynomial.partial_fractions:
   ported: false
 data.polynomial.reverse:
