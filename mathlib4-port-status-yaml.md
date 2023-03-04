@@ -9327,8 +9327,8 @@ linear_algebra.ray:
     repo: leanprover-community/mathlib
 linear_algebra.sesquilinear_form:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/SesquilinearForm.lean
@@ -11766,13 +11766,8 @@ topology.algebra.continuous_monoid_hom:
 topology.algebra.equicontinuity:
   ported: false
 topology.algebra.field:
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Topology/Algebra/Field.lean
-  mathlib4_pr: 2633
+  mathlib4_pr: 2634
   ported: false
   source:
     commit: c10e724be91096453ee3db13862b9fb9a992fef2
@@ -11895,13 +11890,8 @@ topology.algebra.order.extr_closure:
     commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
     repo: leanprover-community/mathlib
 topology.algebra.order.field:
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Topology/Algebra/Order/Field.lean
-  mathlib4_pr: 2633
+  mathlib4_pr: 2634
   ported: false
   source:
     commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
@@ -12475,7 +12465,12 @@ topology.metric_space.isometry:
 topology.metric_space.kuratowski:
   ported: false
 topology.metric_space.lipschitz:
+  mathlib4_file: Mathlib/Topology/MetricSpace/Lipschitz.lean
+  mathlib4_pr: 2634
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.metric_space.metric_separated:
   mathlib4_file: Mathlib/Topology/MetricSpace/MetricSeparated.lean
   mathlib4_pr: 2608
