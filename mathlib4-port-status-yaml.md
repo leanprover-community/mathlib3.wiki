@@ -8721,6 +8721,8 @@ group_theory.solvable:
     name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/GroupTheory/Solvable.lean
   mathlib4_pr: 2221
   ported: false
