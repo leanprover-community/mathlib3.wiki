@@ -7201,7 +7201,17 @@ data.polynomial.hasse_deriv:
 data.polynomial.identities:
   ported: false
 data.polynomial.induction:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Polynomial/Induction.lean
+  mathlib4_pr: 2628
   ported: false
+  source:
+    commit: 63417e01fbc711beaf25fa73b6edb395c0cfddd0
+    repo: leanprover-community/mathlib
 data.polynomial.inductions:
   ported: false
 data.polynomial.integral_normalization:

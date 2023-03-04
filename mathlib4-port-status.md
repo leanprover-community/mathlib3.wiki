@@ -1612,7 +1612,7 @@ data.polynomial.expand: 'No'
 data.polynomial.field_division: 'No'
 data.polynomial.hasse_deriv: 'No'
 data.polynomial.identities: 'No'
-data.polynomial.induction: 'No'
+data.polynomial.induction: No mathlib4#2628 63417e01fbc711beaf25fa73b6edb395c0cfddd0
 data.polynomial.inductions: 'No'
 data.polynomial.integral_normalization: 'No'
 data.polynomial.laurent: 'No'
