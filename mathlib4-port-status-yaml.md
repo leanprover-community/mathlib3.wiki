@@ -11820,10 +11820,10 @@ topology.algebra.infinite_sum.real:
   ported: false
 topology.algebra.infinite_sum.ring:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/Algebra/InfiniteSum/Ring.lean
   mathlib4_pr: 2640
   ported: false
