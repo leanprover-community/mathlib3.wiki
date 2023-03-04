@@ -3662,6 +3662,8 @@ category_theory.limits.preserves.shapes.zero:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/Zero.lean
   mathlib4_pr: 2636
   ported: false
@@ -3708,6 +3710,8 @@ category_theory.limits.shapes.images:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Images.lean
   mathlib4_pr: 2636
   ported: false
@@ -3722,6 +3726,8 @@ category_theory.limits.shapes.kernels:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Kernels.lean
   mathlib4_pr: 2636
   ported: false
@@ -3740,6 +3746,8 @@ category_theory.limits.shapes.products:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Products.lean
   mathlib4_pr: 2636
   ported: false
@@ -3752,6 +3760,8 @@ category_theory.limits.shapes.pullbacks:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Pullbacks.lean
   mathlib4_pr: 2636
   ported: false
@@ -3797,6 +3807,8 @@ category_theory.limits.shapes.zero_morphisms:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/ZeroMorphisms.lean
   mathlib4_pr: 2636
   ported: false
@@ -3809,6 +3821,8 @@ category_theory.limits.shapes.zero_objects:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/ZeroObjects.lean
   mathlib4_pr: 2636
   ported: false
@@ -8759,12 +8773,10 @@ group_theory.semidirect_product:
     repo: leanprover-community/mathlib
 group_theory.solvable:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/GroupTheory/Solvable.lean
   mathlib4_pr: 2221
   ported: false
