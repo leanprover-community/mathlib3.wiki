@@ -1301,7 +1301,7 @@ algebra.monoid_algebra.basic:
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/MonoidAlgebra/Basic.lean
-  mathlib4_pr: 2623
+  mathlib4_pr: 2624
   ported: false
   source:
     commit: 6623e6af705e97002a9054c1c05a980180276fc1
@@ -7139,7 +7139,7 @@ data.polynomial.basic:
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Polynomial/Basic.lean
-  mathlib4_pr: 2623
+  mathlib4_pr: 2624
   ported: false
   source:
     commit: 1f0096e6caa61e9c849ec2adbd227e960e9dff58
@@ -7149,7 +7149,19 @@ data.polynomial.cancel_leads:
 data.polynomial.cardinal:
   ported: false
 data.polynomial.coeff:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Polynomial/Coeff.lean
+  mathlib4_pr: 2624
   ported: false
+  source:
+    commit: fa256f00ce018e7b40e1dc756e403c86680bf448
+    repo: leanprover-community/mathlib
 data.polynomial.degree.card_pow_degree:
   ported: false
 data.polynomial.degree.definitions:
