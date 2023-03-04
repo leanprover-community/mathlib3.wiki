@@ -86,6 +86,8 @@ algebra.algebra.hom:
     repo: leanprover-community/mathlib
 algebra.algebra.operations:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Algebra/Operations.lean
@@ -4235,7 +4237,17 @@ category_theory.whiskering:
     commit: d012cd09a9b256d870751284dd6a29882b0be105
     repo: leanprover-community/mathlib
 category_theory.with_terminal:
+  labels:
+  - color: cc317c
+    name: help wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/WithTerminal.lean
+  mathlib4_pr: 2630
   ported: false
+  source:
+    commit: 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
+    repo: leanprover-community/mathlib
 category_theory.yoneda:
   mathlib4_file: Mathlib/CategoryTheory/Yoneda.lean
   mathlib4_pr: 2299
@@ -12451,6 +12463,8 @@ topology.metric_space.polish:
   ported: false
 topology.metric_space.shrinking_lemma:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   - color: f99094
