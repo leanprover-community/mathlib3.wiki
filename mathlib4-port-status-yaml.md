@@ -12433,14 +12433,9 @@ topology.metric_space.kuratowski:
 topology.metric_space.lipschitz:
   ported: false
 topology.metric_space.metric_separated:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Topology/MetricSpace/MetricSeparated.lean
   mathlib4_pr: 2608
-  ported: false
+  ported: true
   source:
     commit: 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
     repo: leanprover-community/mathlib
@@ -12455,7 +12450,15 @@ topology.metric_space.pi_nat:
 topology.metric_space.polish:
   ported: false
 topology.metric_space.shrinking_lemma:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/MetricSpace/ShrinkingLemma.lean
+  mathlib4_pr: 2629
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.metric_space.thickened_indicator:
   ported: false
 topology.nhds_set:

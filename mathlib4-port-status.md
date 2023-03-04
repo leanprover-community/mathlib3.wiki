@@ -2867,13 +2867,13 @@ topology.metric_space.isometric_smul: 'No'
 topology.metric_space.isometry: 'No'
 topology.metric_space.kuratowski: 'No'
 topology.metric_space.lipschitz: 'No'
-topology.metric_space.metric_separated: No mathlib4#2608 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
+topology.metric_space.metric_separated: Yes mathlib4#2608 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
 topology.metric_space.metrizable: 'No'
 topology.metric_space.metrizable_uniformity: 'No'
 topology.metric_space.partition_of_unity: 'No'
 topology.metric_space.pi_nat: 'No'
 topology.metric_space.polish: 'No'
-topology.metric_space.shrinking_lemma: 'No'
+topology.metric_space.shrinking_lemma: No mathlib4#2629 f2ce6086713c78a7f880485f7917ea547a215982
 topology.metric_space.thickened_indicator: 'No'
 topology.nhds_set: Yes mathlib4#1875 f2ce6086713c78a7f880485f7917ea547a215982
 topology.noetherian_space: Yes mathlib4#2219 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
