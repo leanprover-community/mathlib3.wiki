@@ -12250,12 +12250,9 @@ topology.instances.ennreal:
 topology.instances.ereal:
   ported: false
 topology.instances.int:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   mathlib4_file: Mathlib/Topology/Instances/Int.lean
-  mathlib4_pr: 2616
-  ported: false
+  mathlib4_pr: 2612
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
