@@ -2706,7 +2706,7 @@ topology.algebra.field: Yes mathlib4#2617 c10e724be91096453ee3db13862b9fb9a992fe
 topology.algebra.filter_basis: 'No'
 topology.algebra.group.basic: Yes mathlib4#2267 c10e724be91096453ee3db13862b9fb9a992fef2
 topology.algebra.group.compact: Yes mathlib4#2420 f2ce6086713c78a7f880485f7917ea547a215982
-topology.algebra.group_completion: 'No'
+topology.algebra.group_completion: No mathlib4#2637 a148d797a1094ab554ad4183a4ad6f130358ef64
 topology.algebra.group_with_zero: Yes mathlib4#2288 c10e724be91096453ee3db13862b9fb9a992fef2
 topology.algebra.infinite_sum.basic: Yes mathlib4#2500 32253a1a1071173b33dc7d6a218cf722c6feb514
 topology.algebra.infinite_sum.module: 'No'

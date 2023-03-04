@@ -11775,7 +11775,17 @@ topology.algebra.group.compact:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 topology.algebra.group_completion:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Algebra/GroupCompletion.lean
+  mathlib4_pr: 2637
   ported: false
+  source:
+    commit: a148d797a1094ab554ad4183a4ad6f130358ef64
+    repo: leanprover-community/mathlib
 topology.algebra.group_with_zero:
   mathlib4_file: Mathlib/Topology/Algebra/GroupWithZero.lean
   mathlib4_pr: 2288
