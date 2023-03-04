@@ -12448,7 +12448,17 @@ topology.metric_space.emetric_space:
     commit: 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
     repo: leanprover-community/mathlib
 topology.metric_space.equicontinuity:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/MetricSpace/Equicontinuity.lean
+  mathlib4_pr: 2638
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.metric_space.gluing:
   ported: false
 topology.metric_space.gromov_hausdorff:
