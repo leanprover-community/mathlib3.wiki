@@ -2377,6 +2377,8 @@ analysis.box_integral.basic:
   ported: false
 analysis.box_integral.box.basic:
   labels:
+  - color: cc317c
+    name: help wanted
   - color: e899cd
     name: WIP
   - color: 006B75
