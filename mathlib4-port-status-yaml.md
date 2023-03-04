@@ -11664,6 +11664,9 @@ topology.algebra.continuous_monoid_hom:
 topology.algebra.equicontinuity:
   ported: false
 topology.algebra.field:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   mathlib4_file: Mathlib/Topology/Algebra/Field.lean
   mathlib4_pr: 2617
   ported: false
@@ -11876,6 +11879,9 @@ topology.algebra.order.upper_lower:
 topology.algebra.polynomial:
   ported: false
 topology.algebra.ring.basic:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   mathlib4_file: Mathlib/Topology/Algebra/Ring/Basic.lean
   mathlib4_pr: 2617
   ported: false
@@ -12176,6 +12182,9 @@ topology.instances.ennreal:
 topology.instances.ereal:
   ported: false
 topology.instances.int:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   mathlib4_file: Mathlib/Topology/Instances/Int.lean
   mathlib4_pr: 2616
   ported: false
@@ -12187,6 +12196,9 @@ topology.instances.irrational:
 topology.instances.matrix:
   ported: false
 topology.instances.nat:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   mathlib4_file: Mathlib/Topology/Instances/Nat.lean
   mathlib4_pr: 2616
   ported: false
