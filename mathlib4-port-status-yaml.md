@@ -12467,8 +12467,6 @@ topology.metric_space.shrinking_lemma:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Topology/MetricSpace/ShrinkingLemma.lean
   mathlib4_pr: 2629
   ported: false
