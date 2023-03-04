@@ -3192,7 +3192,17 @@ category_theory.comma:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
 category_theory.concrete_category.basic:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/ConcreteCategory/Basic.lean
+  mathlib4_pr: 2619
   ported: false
+  source:
+    commit: 05b820ec79b3c98a7dbf1cb32e181584166da2ca
+    repo: leanprover-community/mathlib
 category_theory.concrete_category.bundled:
   mathlib4_file: Mathlib/CategoryTheory/ConcreteCategory/Bundled.lean
   mathlib4_pr: 514
@@ -3501,10 +3511,8 @@ category_theory.limits.constructions.epi_mono:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/EpiMono.lean
-  mathlib4_pr: 2573
+  mathlib4_pr: 2619
   ported: false
   source:
     commit: f7baecbb54bd0f24f228576f97b1752fc3c9b318
@@ -3638,10 +3646,8 @@ category_theory.limits.preserves.shapes.pullbacks:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/Pullbacks.lean
-  mathlib4_pr: 2573
+  mathlib4_pr: 2619
   ported: false
   source:
     commit: f11e306adb9f2a393539d2bb4293bf1b42caa7ac
@@ -3663,10 +3669,8 @@ category_theory.limits.shapes.binary_products:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/BinaryProducts.lean
-  mathlib4_pr: 2615
+  mathlib4_pr: 2619
   ported: false
   source:
     commit: fec1d95fc61c750c1ddbb5b1f7f48b8e811a80d7
@@ -3738,10 +3742,8 @@ category_theory.limits.shapes.pullbacks:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Pullbacks.lean
-  mathlib4_pr: 2615
+  mathlib4_pr: 2619
   ported: false
   source:
     commit: 7316286ff2942aa14e540add9058c6b0aa1c8070
