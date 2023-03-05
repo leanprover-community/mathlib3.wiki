@@ -11827,7 +11827,12 @@ topology.algebra.infinite_sum.basic:
 topology.algebra.infinite_sum.module:
   ported: false
 topology.algebra.infinite_sum.order:
+  mathlib4_file: Mathlib/Topology/Algebra/InfiniteSum/Order.lean
+  mathlib4_pr: 2644
   ported: false
+  source:
+    commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
+    repo: leanprover-community/mathlib
 topology.algebra.infinite_sum.real:
   ported: false
 topology.algebra.infinite_sum.ring:
@@ -11921,7 +11926,7 @@ topology.algebra.order.extr_closure:
     repo: leanprover-community/mathlib
 topology.algebra.order.field:
   mathlib4_file: Mathlib/Topology/Algebra/Order/Field.lean
-  mathlib4_pr: 2635
+  mathlib4_pr: 2644
   ported: false
   source:
     commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
@@ -12333,17 +12338,17 @@ topology.instances.nat:
 topology.instances.nnreal:
   ported: false
 topology.instances.rat:
+  mathlib4_file: Mathlib/Topology/Instances/Rat.lean
+  mathlib4_pr: 2643
   ported: false
+  source:
+    commit: 560891c425c743b1a25d4f8447cce6dd60947c1a
+    repo: leanprover-community/mathlib
 topology.instances.rat_lemmas:
   ported: false
 topology.instances.real:
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Topology/Instances/Real.lean
-  mathlib4_pr: 2633
+  mathlib4_pr: 2643
   ported: false
   source:
     commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
