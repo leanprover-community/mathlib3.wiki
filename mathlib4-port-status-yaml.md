@@ -8083,6 +8083,13 @@ data.subtype:
 data.sum.basic:
   mathlib4_file: Mathlib/Data/Sum/Basic.lean
   mathlib4_pr: 497
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2652
   ported: true
   source:
     commit: f4ecb599422baaf39055d8278c7d9ef3b5b72b88
