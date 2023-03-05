@@ -5056,6 +5056,13 @@ data.countable.small:
 data.dfinsupp.basic:
   mathlib4_file: Mathlib/Data/Dfinsupp/Basic.lean
   mathlib4_pr: 1829
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2653
   ported: true
   source:
     commit: e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
@@ -5541,6 +5548,12 @@ data.finsupp.defs:
     - color: D4C5F9
       name: mathlib3-pair
     num: 2258
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2653
   ported: true
   source:
     commit: 8631e2d5ea77f6c13054d9151d82b83069680cb1
@@ -7115,6 +7128,13 @@ data.pi.interval:
 data.pi.lex:
   mathlib4_file: Mathlib/Data/Pi/Lex.lean
   mathlib4_pr: 1104
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2653
   ported: true
   source:
     commit: d4f69d96f3532729da8ebb763f4bc26fcf640f06
