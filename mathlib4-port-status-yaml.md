@@ -9564,18 +9564,9 @@ linear_algebra.vandermonde:
 logic.basic:
   mathlib4_file: Mathlib/Logic/Basic.lean
   mathlib4_pr: null
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: acff3f
-      name: easy
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2649
   ported: true
   source:
-    commit: 13cd3e89b30352d5b1b7349f5537ea18ba878e40
+    commit: d2d8742b0c21426362a9dacebc6005db895ca963
     repo: leanprover-community/mathlib
 logic.denumerable:
   mathlib4_file: Mathlib/Logic/Denumerable.lean
@@ -9634,18 +9625,9 @@ logic.equiv.array:
 logic.equiv.basic:
   mathlib4_file: Mathlib/Logic/Equiv/Basic.lean
   mathlib4_pr: 631
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: acff3f
-      name: easy
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2649
   ported: true
   source:
-    commit: 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
+    commit: d2d8742b0c21426362a9dacebc6005db895ca963
     repo: leanprover-community/mathlib
 logic.equiv.defs:
   mathlib4_file: Mathlib/Logic/Equiv/Defs.lean
@@ -9778,18 +9760,9 @@ logic.lemmas:
 logic.nonempty:
   mathlib4_file: Mathlib/Logic/Nonempty.lean
   mathlib4_pr: 160
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: acff3f
-      name: easy
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2649
   ported: true
   source:
-    commit: c4658a649d216f57e99621708b09dcb3dcccbd23
+    commit: d2d8742b0c21426362a9dacebc6005db895ca963
     repo: leanprover-community/mathlib
 logic.nontrivial:
   mathlib4_file: Mathlib/Logic/Nontrivial.lean

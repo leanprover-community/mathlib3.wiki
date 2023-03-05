@@ -2087,7 +2087,7 @@ linear_algebra.tensor_product_basis: 'No'
 linear_algebra.trace: 'No'
 linear_algebra.unitary_group: 'No'
 linear_algebra.vandermonde: 'No'
-logic.basic: Yes _ 13cd3e89b30352d5b1b7349f5537ea18ba878e40
+logic.basic: Yes _ d2d8742b0c21426362a9dacebc6005db895ca963
 logic.denumerable: Yes mathlib4#1682 509de852e1de55e1efa8eacfa11df0823f26f226
 logic.embedding.basic: Yes mathlib4#700 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 logic.embedding.set: Yes mathlib4#986 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
@@ -2096,7 +2096,7 @@ logic.encodable.lattice: Yes mathlib4#1571 9003f28797c0664a49e4179487267c494477d
 logic.equiv.array: No mathlib4#1733 1126441d6bccf98c81214a0780c73d499f6721fe currently
   contains `d_array`s which I believe are not in Lean 4; maybe see `data.array.lemmas`
   above?
-logic.equiv.basic: Yes mathlib4#631 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
+logic.equiv.basic: Yes mathlib4#631 d2d8742b0c21426362a9dacebc6005db895ca963
 logic.equiv.defs: Yes mathlib4#550 c4658a649d216f57e99621708b09dcb3dcccbd23
 logic.equiv.embedding: Yes mathlib4#1021 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 logic.equiv.fin: Yes mathlib4#1745 2445c98ae4b87eabebdde552593519b9b6dc350c
@@ -2114,7 +2114,7 @@ logic.function.iterate: Yes mathlib4#585 792a2a264169d64986541c6f8f7e3bbb6acb629
 logic.hydra: No mathlib4#2290 48085f140e684306f9e7da907cd5932056d1aded
 logic.is_empty: Yes mathlib4#486 c4658a649d216f57e99621708b09dcb3dcccbd23
 logic.lemmas: Yes mathlib4#537 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
-logic.nonempty: Yes mathlib4#160 c4658a649d216f57e99621708b09dcb3dcccbd23
+logic.nonempty: Yes mathlib4#160 d2d8742b0c21426362a9dacebc6005db895ca963
 logic.nontrivial: Yes mathlib4#520 f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
 logic.pairwise: Yes mathlib4#622 c4658a649d216f57e99621708b09dcb3dcccbd23
 logic.relation: Yes mathlib4#565 c4658a649d216f57e99621708b09dcb3dcccbd23
