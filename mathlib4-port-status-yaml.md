@@ -3628,7 +3628,17 @@ category_theory.limits.preserves.basic:
 category_theory.limits.preserves.filtered:
   ported: false
 category_theory.limits.preserves.finite:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Finite.lean
+  mathlib4_pr: 2648
   ported: false
+  source:
+    commit: 024a4231815538ac739f52d08dd20a55da0d6b23
+    repo: leanprover-community/mathlib
 category_theory.limits.preserves.functor_category:
   ported: false
 category_theory.limits.preserves.limits:
