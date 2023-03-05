@@ -9537,8 +9537,8 @@ logic.basic:
   mathlib4_pr: null
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: acff3f
       name: easy
     - color: D4C5F9
@@ -9607,8 +9607,8 @@ logic.equiv.basic:
   mathlib4_pr: 631
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: acff3f
       name: easy
     - color: D4C5F9
@@ -9751,8 +9751,8 @@ logic.nonempty:
   mathlib4_pr: 160
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: acff3f
       name: easy
     - color: D4C5F9
