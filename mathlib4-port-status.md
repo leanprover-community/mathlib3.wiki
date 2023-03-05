@@ -936,7 +936,7 @@ category_theory.limits.constructions.limits_of_products_and_equalizers: 'No'
 category_theory.limits.constructions.over.connected: 'No'
 category_theory.limits.constructions.over.default: No do not port default files
 category_theory.limits.constructions.over.products: 'No'
-category_theory.limits.constructions.pullbacks: 'No'
+category_theory.limits.constructions.pullbacks: No mathlib4#2658 cd7a8a184d7c5635e30083eabc4baf5589c30b7a
 category_theory.limits.constructions.weakly_initial: 'No'
 category_theory.limits.constructions.zero_objects: 'No'
 category_theory.limits.creates: No mathlib4#2646 fe5e4ce6c72d96d77ad40ac832a6e7f8040990bc
@@ -990,7 +990,7 @@ category_theory.limits.shapes.multiequalizer: 'No'
 category_theory.limits.shapes.normal_mono.basic: 'No'
 category_theory.limits.shapes.normal_mono.equalizers: 'No'
 category_theory.limits.shapes.products: No mathlib4#2656 e11bafa5284544728bd3b189942e930e0d4701de
-category_theory.limits.shapes.pullbacks: No mathlib4#2647 7316286ff2942aa14e540add9058c6b0aa1c8070
+category_theory.limits.shapes.pullbacks: No mathlib4#2658 7316286ff2942aa14e540add9058c6b0aa1c8070
 category_theory.limits.shapes.reflexive: 'No'
 category_theory.limits.shapes.regular_mono: 'No'
 category_theory.limits.shapes.split_coequalizer: No mathlib4#2655 024a4231815538ac739f52d08dd20a55da0d6b23

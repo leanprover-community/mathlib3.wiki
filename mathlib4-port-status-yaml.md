@@ -3537,7 +3537,12 @@ category_theory.limits.constructions.over.default:
 category_theory.limits.constructions.over.products:
   ported: false
 category_theory.limits.constructions.pullbacks:
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/Pullbacks.lean
+  mathlib4_pr: 2658
   ported: false
+  source:
+    commit: cd7a8a184d7c5635e30083eabc4baf5589c30b7a
+    repo: leanprover-community/mathlib
 category_theory.limits.constructions.weakly_initial:
   ported: false
 category_theory.limits.constructions.zero_objects:
@@ -3808,13 +3813,8 @@ category_theory.limits.shapes.products:
     commit: e11bafa5284544728bd3b189942e930e0d4701de
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.pullbacks:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Pullbacks.lean
-  mathlib4_pr: 2647
+  mathlib4_pr: 2658
   ported: false
   source:
     commit: 7316286ff2942aa14e540add9058c6b0aa1c8070
@@ -5301,6 +5301,13 @@ data.finset.basic:
     message: mathlib4#1555 ; ad hoc port exists
   mathlib4_file: Mathlib/Data/Finset/Basic.lean
   mathlib4_pr: 429
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2657
   ported: true
   source:
     commit: 9003f28797c0664a49e4179487267c494477d853
