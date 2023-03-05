@@ -6034,8 +6034,6 @@ data.int.order.basic:
   mathlib4_pr: 584
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: ffee44
       name: awaiting-review
     - color: D4C5F9
@@ -6670,8 +6668,6 @@ data.nat.basic:
   mathlib4_pr: null
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: ffee44
       name: awaiting-review
     - color: D4C5F9
@@ -9605,8 +9601,6 @@ logic.equiv.fin:
   mathlib4_pr: 1745
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: ffee44
       name: awaiting-review
     - color: D4C5F9
