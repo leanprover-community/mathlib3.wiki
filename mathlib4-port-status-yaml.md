@@ -3672,6 +3672,8 @@ category_theory.limits.preserves.shapes.kernels:
   ported: false
 category_theory.limits.preserves.shapes.products:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/Products.lean
@@ -3795,6 +3797,8 @@ category_theory.limits.shapes.normal_mono.equalizers:
   ported: false
 category_theory.limits.shapes.products:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Products.lean
