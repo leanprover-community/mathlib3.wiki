@@ -6059,6 +6059,8 @@ data.list.basic:
   mathlib4_pr: null
   mathlib4_sync_prs:
   - labels:
+    - color: f9d0c4
+      name: awaiting-author
     - color: D4C5F9
       name: mathlib3-pair
     num: 2469
@@ -8792,8 +8794,8 @@ group_theory.semidirect_product:
     repo: leanprover-community/mathlib
 group_theory.solvable:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/GroupTheory/Solvable.lean
