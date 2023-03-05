@@ -3537,6 +3537,9 @@ category_theory.limits.constructions.over.default:
 category_theory.limits.constructions.over.products:
   ported: false
 category_theory.limits.constructions.pullbacks:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/Pullbacks.lean
   mathlib4_pr: 2658
   ported: false
@@ -3813,6 +3816,9 @@ category_theory.limits.shapes.products:
     commit: e11bafa5284544728bd3b189942e930e0d4701de
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.pullbacks:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Pullbacks.lean
   mathlib4_pr: 2658
   ported: false
@@ -6659,8 +6665,8 @@ data.nat.basic:
       name: mathlib3-pair
     num: 2106
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2542
