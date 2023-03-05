@@ -1469,16 +1469,9 @@ algebra.order.group.inj_surj:
 algebra.order.group.instances:
   mathlib4_file: Mathlib/Algebra/Order/Group/Instances.lean
   mathlib4_pr: 890
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2555
   ported: true
   source:
-    commit: a95b16cbade0f938fc24abd05412bde1e84bab9b
+    commit: 55bbb8076236154a4f53939a62ad1e4fddbc14c8
     repo: leanprover-community/mathlib
 algebra.order.group.min_max:
   mathlib4_file: Mathlib/Algebra/Order/Group/MinMax.lean
@@ -6018,8 +6011,8 @@ data.int.units:
   mathlib4_pr: 807
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: f9d0c4
+      name: awaiting-author
     - color: acff3f
       name: easy
     - color: D4C5F9
