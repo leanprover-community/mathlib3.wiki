@@ -5948,6 +5948,15 @@ data.int.cast.field:
 data.int.cast.lemmas:
   mathlib4_file: Mathlib/Data/Int/Cast/Lemmas.lean
   mathlib4_pr: 995
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: acff3f
+      name: easy
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2663
   ported: true
   source:
     commit: fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
