@@ -9498,6 +9498,15 @@ logic.equiv.array:
 logic.equiv.basic:
   mathlib4_file: Mathlib/Logic/Equiv/Basic.lean
   mathlib4_pr: 631
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: acff3f
+      name: easy
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2649
   ported: true
   source:
     commit: 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
