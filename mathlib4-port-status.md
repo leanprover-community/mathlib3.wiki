@@ -2733,7 +2733,7 @@ topology.algebra.order.archimedean: Yes mathlib4#2083 4c19a16e4b705bf135cf9a80ac
 topology.algebra.order.compact: Yes mathlib4#2089 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.order.extend_from: Yes mathlib4#2128 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 topology.algebra.order.extr_closure: Yes mathlib4#2096 4c19a16e4b705bf135cf9a80ac18fcc99c438514
-topology.algebra.order.field: No mathlib4#2651 9a59dcb7a2d06bf55da57b9030169219980660cd
+topology.algebra.order.field: No mathlib4#2660 9a59dcb7a2d06bf55da57b9030169219980660cd
 topology.algebra.order.filter: Yes mathlib4#2167 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 topology.algebra.order.floor: Yes mathlib4#2485 84dc0bd6619acaea625086d6f53cb35cdd554219
 topology.algebra.order.group: Yes mathlib4#2426 84dc0bd6619acaea625086d6f53cb35cdd554219
@@ -2845,7 +2845,7 @@ topology.locally_constant.algebra: Yes mathlib4#2592 bcfa726826abd57587355b4b5b7
 topology.locally_constant.basic: Yes mathlib4#2141 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 topology.locally_finite: Yes mathlib4#1877 f2ce6086713c78a7f880485f7917ea547a215982
 topology.maps: Yes mathlib4#1873 bcfa726826abd57587355b4b5b7e78ad6527b7e4
-topology.metric_space.algebra: 'No'
+topology.metric_space.algebra: No mathlib4#2660 14d34b71b6d896b6e5f1ba2ec9124b9cd1f90fca
 topology.metric_space.antilipschitz: No mathlib4#2651 97f079b7e89566de3a1143f887713667328c38ba
 topology.metric_space.baire: 'No'
 topology.metric_space.basic: Yes mathlib4#2425 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
@@ -2866,7 +2866,7 @@ topology.metric_space.infsep: Yes mathlib4#2613 5316314b553dcf8c6716541851517c1a
 topology.metric_space.isometric_smul: 'No'
 topology.metric_space.isometry: No mathlib4#2651 832a8ba8f10f11fea99367c469ff802e69a5b8ec
 topology.metric_space.kuratowski: 'No'
-topology.metric_space.lipschitz: No mathlib4#2651 f2ce6086713c78a7f880485f7917ea547a215982
+topology.metric_space.lipschitz: No mathlib4#2660 f2ce6086713c78a7f880485f7917ea547a215982
 topology.metric_space.metric_separated: Yes mathlib4#2608 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
 topology.metric_space.metrizable: 'No'
 topology.metric_space.metrizable_uniformity: 'No'

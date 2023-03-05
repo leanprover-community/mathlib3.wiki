@@ -12056,7 +12056,7 @@ topology.algebra.order.extr_closure:
     repo: leanprover-community/mathlib
 topology.algebra.order.field:
   mathlib4_file: Mathlib/Topology/Algebra/Order/Field.lean
-  mathlib4_pr: 2651
+  mathlib4_pr: 2660
   ported: false
   source:
     commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
@@ -12563,7 +12563,12 @@ topology.maps:
     commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
     repo: leanprover-community/mathlib
 topology.metric_space.algebra:
+  mathlib4_file: Mathlib/Topology/MetricSpace/Algebra.lean
+  mathlib4_pr: 2660
   ported: false
+  source:
+    commit: 14d34b71b6d896b6e5f1ba2ec9124b9cd1f90fca
+    repo: leanprover-community/mathlib
 topology.metric_space.antilipschitz:
   mathlib4_file: Mathlib/Topology/MetricSpace/Antilipschitz.lean
   mathlib4_pr: 2651
@@ -12648,7 +12653,7 @@ topology.metric_space.kuratowski:
   ported: false
 topology.metric_space.lipschitz:
   mathlib4_file: Mathlib/Topology/MetricSpace/Lipschitz.lean
-  mathlib4_pr: 2651
+  mathlib4_pr: 2660
   ported: false
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
