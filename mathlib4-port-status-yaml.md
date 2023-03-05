@@ -822,6 +822,23 @@ algebra.group_power.identities:
 algebra.group_power.lemmas:
   mathlib4_file: Mathlib/Algebra/GroupPower/Lemmas.lean
   mathlib4_pr: 507
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: acff3f
+      name: easy
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2664
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: acff3f
+      name: easy
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2665
   ported: true
   source:
     commit: 02c4026cbe3cd2122eb8ff196c80f24441037002
@@ -6113,8 +6130,8 @@ data.int.units:
   mathlib4_pr: 807
   mathlib4_sync_prs:
   - labels:
-    - color: f9d0c4
-      name: awaiting-author
+    - color: ffee44
+      name: awaiting-review
     - color: acff3f
       name: easy
     - color: D4C5F9
@@ -8927,6 +8944,8 @@ group_theory.solvable:
     name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/GroupTheory/Solvable.lean
   mathlib4_pr: 2221
   ported: false
