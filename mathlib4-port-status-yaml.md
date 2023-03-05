@@ -831,14 +831,6 @@ algebra.group_power.lemmas:
     - color: D4C5F9
       name: mathlib3-pair
     num: 2664
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: acff3f
-      name: easy
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2665
   ported: true
   source:
     commit: 02c4026cbe3cd2122eb8ff196c80f24441037002
@@ -6973,6 +6965,13 @@ data.nat.parity:
 data.nat.part_enat:
   mathlib4_file: Mathlib/Data/Nat/PartENat.lean
   mathlib4_pr: 1892
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2670
   ported: true
   source:
     commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
@@ -12672,16 +12671,9 @@ topology.metric_space.emetric_space:
     commit: 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
     repo: leanprover-community/mathlib
 topology.metric_space.equicontinuity:
-  labels:
-  - color: f9d0c4
-    name: awaiting-author
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Topology/MetricSpace/Equicontinuity.lean
   mathlib4_pr: 2638
-  ported: false
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
