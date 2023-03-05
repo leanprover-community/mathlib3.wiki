@@ -3671,7 +3671,15 @@ category_theory.limits.preserves.shapes.images:
 category_theory.limits.preserves.shapes.kernels:
   ported: false
 category_theory.limits.preserves.shapes.products:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/Products.lean
+  mathlib4_pr: 2656
   ported: false
+  source:
+    commit: 024a4231815538ac739f52d08dd20a55da0d6b23
+    repo: leanprover-community/mathlib
 category_theory.limits.preserves.shapes.pullbacks:
   labels:
   - color: 1d76db
@@ -3787,14 +3795,10 @@ category_theory.limits.shapes.normal_mono.equalizers:
   ported: false
 category_theory.limits.shapes.products:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Products.lean
-  mathlib4_pr: 2636
+  mathlib4_pr: 2656
   ported: false
   source:
     commit: e11bafa5284544728bd3b189942e930e0d4701de
