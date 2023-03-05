@@ -2710,8 +2710,8 @@ topology.algebra.group_completion: No mathlib4#2637 a148d797a1094ab554ad4183a4ad
 topology.algebra.group_with_zero: Yes mathlib4#2288 c10e724be91096453ee3db13862b9fb9a992fef2
 topology.algebra.infinite_sum.basic: Yes mathlib4#2500 32253a1a1071173b33dc7d6a218cf722c6feb514
 topology.algebra.infinite_sum.module: 'No'
-topology.algebra.infinite_sum.order: No mathlib4#2644 32253a1a1071173b33dc7d6a218cf722c6feb514
-topology.algebra.infinite_sum.real: 'No'
+topology.algebra.infinite_sum.order: No mathlib4#2673 32253a1a1071173b33dc7d6a218cf722c6feb514
+topology.algebra.infinite_sum.real: No mathlib4#2673 9a59dcb7a2d06bf55da57b9030169219980660cd
 topology.algebra.infinite_sum.ring: Yes mathlib4#2640 9a59dcb7a2d06bf55da57b9030169219980660cd
 topology.algebra.localization: 'No'
 topology.algebra.module.basic: 'No'
@@ -2733,7 +2733,7 @@ topology.algebra.order.archimedean: Yes mathlib4#2083 4c19a16e4b705bf135cf9a80ac
 topology.algebra.order.compact: Yes mathlib4#2089 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.order.extend_from: Yes mathlib4#2128 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 topology.algebra.order.extr_closure: Yes mathlib4#2096 4c19a16e4b705bf135cf9a80ac18fcc99c438514
-topology.algebra.order.field: No mathlib4#2660 9a59dcb7a2d06bf55da57b9030169219980660cd
+topology.algebra.order.field: No mathlib4#2673 9a59dcb7a2d06bf55da57b9030169219980660cd
 topology.algebra.order.filter: Yes mathlib4#2167 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 topology.algebra.order.floor: Yes mathlib4#2485 84dc0bd6619acaea625086d6f53cb35cdd554219
 topology.algebra.order.group: Yes mathlib4#2426 84dc0bd6619acaea625086d6f53cb35cdd554219
@@ -2829,10 +2829,10 @@ topology.instances.int: Yes mathlib4#2612 70fd9563a21e7b963887c9360bd29b2393e622
 topology.instances.irrational: 'No'
 topology.instances.matrix: 'No'
 topology.instances.nat: Yes mathlib4#2616 620af85adf5cd4282f962eb060e6e562e3e0c0ba
-topology.instances.nnreal: 'No'
+topology.instances.nnreal: No mathlib4#2672 32253a1a1071173b33dc7d6a218cf722c6feb514
 topology.instances.rat: No mathlib4#2643 560891c425c743b1a25d4f8447cce6dd60947c1a
 topology.instances.rat_lemmas: 'No'
-topology.instances.real: No mathlib4#2643 9a59dcb7a2d06bf55da57b9030169219980660cd
+topology.instances.real: No mathlib4#2673 9a59dcb7a2d06bf55da57b9030169219980660cd
 topology.instances.real_vector_space: 'No'
 topology.instances.sign: Yes mathlib4#2100 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.instances.triv_sq_zero_ext: 'No'

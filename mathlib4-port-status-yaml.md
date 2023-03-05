@@ -1210,6 +1210,15 @@ algebra.module.dedekind_domain:
 algebra.module.equiv:
   mathlib4_file: Mathlib/Algebra/Module/Equiv.lean
   mathlib4_pr: 1732
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: acff3f
+      name: easy
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2667
   ported: true
   source:
     commit: 1126441d6bccf98c81214a0780c73d499f6721fe
@@ -6183,6 +6192,15 @@ data.list.big_operators.basic:
 data.list.big_operators.lemmas:
   mathlib4_file: Mathlib/Data/List/BigOperators/Lemmas.lean
   mathlib4_pr: 1423
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: acff3f
+      name: easy
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2665
   ported: true
   source:
     commit: 940d371319c6658e526349d2c3e1daeeabfae0fd
@@ -9047,6 +9065,13 @@ group_theory.submonoid.membership:
 group_theory.submonoid.operations:
   mathlib4_file: Mathlib/GroupTheory/Submonoid/Operations.lean
   mathlib4_pr: 1281
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2666
   ported: true
   source:
     commit: ba2245edf0c8bb155f1569fd9b9492a9b384cde6
@@ -12019,13 +12044,18 @@ topology.algebra.infinite_sum.module:
   ported: false
 topology.algebra.infinite_sum.order:
   mathlib4_file: Mathlib/Topology/Algebra/InfiniteSum/Order.lean
-  mathlib4_pr: 2644
+  mathlib4_pr: 2673
   ported: false
   source:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
     repo: leanprover-community/mathlib
 topology.algebra.infinite_sum.real:
+  mathlib4_file: Mathlib/Topology/Algebra/InfiniteSum/Real.lean
+  mathlib4_pr: 2673
   ported: false
+  source:
+    commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
+    repo: leanprover-community/mathlib
 topology.algebra.infinite_sum.ring:
   mathlib4_file: Mathlib/Topology/Algebra/InfiniteSum/Ring.lean
   mathlib4_pr: 2640
@@ -12112,7 +12142,7 @@ topology.algebra.order.extr_closure:
     repo: leanprover-community/mathlib
 topology.algebra.order.field:
   mathlib4_file: Mathlib/Topology/Algebra/Order/Field.lean
-  mathlib4_pr: 2660
+  mathlib4_pr: 2673
   ported: false
   source:
     commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
@@ -12529,7 +12559,12 @@ topology.instances.nat:
     commit: 620af85adf5cd4282f962eb060e6e562e3e0c0ba
     repo: leanprover-community/mathlib
 topology.instances.nnreal:
+  mathlib4_file: Mathlib/Topology/Instances/NNReal.lean
+  mathlib4_pr: 2672
   ported: false
+  source:
+    commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
+    repo: leanprover-community/mathlib
 topology.instances.rat:
   mathlib4_file: Mathlib/Topology/Instances/Rat.lean
   mathlib4_pr: 2643
@@ -12541,7 +12576,7 @@ topology.instances.rat_lemmas:
   ported: false
 topology.instances.real:
   mathlib4_file: Mathlib/Topology/Instances/Real.lean
-  mathlib4_pr: 2643
+  mathlib4_pr: 2673
   ported: false
   source:
     commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
