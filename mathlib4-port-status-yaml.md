@@ -5820,6 +5820,13 @@ data.fintype.sort:
 data.fintype.sum:
   mathlib4_file: Mathlib/Data/Fintype/Sum.lean
   mathlib4_pr: 1679
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2653
   ported: true
   source:
     commit: 509de852e1de55e1efa8eacfa11df0823f26f226
