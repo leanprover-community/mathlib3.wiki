@@ -9414,6 +9414,15 @@ linear_algebra.vandermonde:
 logic.basic:
   mathlib4_file: Mathlib/Logic/Basic.lean
   mathlib4_pr: null
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: acff3f
+      name: easy
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2649
   ported: true
   source:
     commit: 13cd3e89b30352d5b1b7349f5537ea18ba878e40
@@ -9612,6 +9621,15 @@ logic.lemmas:
 logic.nonempty:
   mathlib4_file: Mathlib/Logic/Nonempty.lean
   mathlib4_pr: 160
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: acff3f
+      name: easy
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2649
   ported: true
   source:
     commit: c4658a649d216f57e99621708b09dcb3dcccbd23
