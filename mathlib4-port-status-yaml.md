@@ -12474,8 +12474,10 @@ topology.metric_space.emetric_space:
     repo: leanprover-community/mathlib
 topology.metric_space.equicontinuity:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/MetricSpace/Equicontinuity.lean
