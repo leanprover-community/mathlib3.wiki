@@ -6677,15 +6677,9 @@ data.nat.basic:
     - color: D4C5F9
       name: mathlib3-pair
     num: 2106
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2542
   ported: true
   source:
-    commit: 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
+    commit: 2609ad04e2b77aceb2200e273daf11cc65856fda
     repo: leanprover-community/mathlib
 data.nat.bits:
   mathlib4_file: Mathlib/Data/Nat/Bits.lean
