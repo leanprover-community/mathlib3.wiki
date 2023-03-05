@@ -962,7 +962,7 @@ category_theory.limits.preserves.finite: No mathlib4#2648 024a4231815538ac739f52
 category_theory.limits.preserves.functor_category: 'No'
 category_theory.limits.preserves.limits: Yes mathlib4#2379 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
 category_theory.limits.preserves.opposites: 'No'
-category_theory.limits.preserves.shapes.binary_products: 'No'
+category_theory.limits.preserves.shapes.binary_products: No mathlib4#2654 024a4231815538ac739f52d08dd20a55da0d6b23
 category_theory.limits.preserves.shapes.biproducts: 'No'
 category_theory.limits.preserves.shapes.equalizers: 'No'
 category_theory.limits.preserves.shapes.images: 'No'

@@ -3651,7 +3651,17 @@ category_theory.limits.preserves.limits:
 category_theory.limits.preserves.opposites:
   ported: false
 category_theory.limits.preserves.shapes.binary_products:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/BinaryProducts.lean
+  mathlib4_pr: 2654
   ported: false
+  source:
+    commit: 024a4231815538ac739f52d08dd20a55da0d6b23
+    repo: leanprover-community/mathlib
 category_theory.limits.preserves.shapes.biproducts:
   ported: false
 category_theory.limits.preserves.shapes.equalizers:
