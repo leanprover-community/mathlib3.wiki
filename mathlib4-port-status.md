@@ -1299,7 +1299,7 @@ data.finite.card: Yes mathlib4#2183 dde670c9a3f503647fd5bfdf1037bad526d3397a
 data.finite.defs: Yes mathlib4#698 a148d797a1094ab554ad4183a4ad6f130358ef64
 data.finite.set: Yes mathlib4#1685 509de852e1de55e1efa8eacfa11df0823f26f226
 data.finmap: Yes mathlib4#1591 9003f28797c0664a49e4179487267c494477d853
-data.finset.basic: Yes mathlib4#429 9003f28797c0664a49e4179487267c494477d853 mathlib4#1555
+data.finset.basic: Yes mathlib4#429 68cc421841f2ebb8ad2b5a35a853895feb4b850a mathlib4#1555
   ; ad hoc port exists
 data.finset.card: Yes mathlib4#1589 9003f28797c0664a49e4179487267c494477d853
 data.finset.fin: Yes mathlib4#1597 9003f28797c0664a49e4179487267c494477d853

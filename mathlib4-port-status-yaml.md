@@ -5326,12 +5326,6 @@ data.finset.basic:
   mathlib4_pr: 429
   mathlib4_sync_prs:
   - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2657
-  - labels:
     - color: ffee44
       name: awaiting-review
     - color: D4C5F9
@@ -5339,7 +5333,7 @@ data.finset.basic:
     num: 1726
   ported: true
   source:
-    commit: 9003f28797c0664a49e4179487267c494477d853
+    commit: 68cc421841f2ebb8ad2b5a35a853895feb4b850a
     repo: leanprover-community/mathlib
 data.finset.card:
   mathlib4_file: Mathlib/Data/Finset/Card.lean
