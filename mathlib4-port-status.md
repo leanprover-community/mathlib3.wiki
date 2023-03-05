@@ -1349,7 +1349,7 @@ data.finsupp.pwo: Yes mathlib4#1989 59694bd07f0a39c5beccba34bd9f413a160782bf
 data.finsupp.to_dfinsupp: Yes mathlib4#1995 59694bd07f0a39c5beccba34bd9f413a160782bf
 data.finsupp.well_founded: 'No'
 data.fintype.array: 'No'
-data.fintype.basic: Yes mathlib4#429 9003f28797c0664a49e4179487267c494477d853 ad hoc
+data.fintype.basic: Yes mathlib4#429 d78597269638367c3863d40d45108f52207e03cf ad hoc
   port exists
 data.fintype.big_operators: Yes mathlib4#1742 2445c98ae4b87eabebdde552593519b9b6dc350c
 data.fintype.card: Yes mathlib4#1668 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
@@ -2357,7 +2357,7 @@ order.compactly_generated: Yes mathlib4#1976 861a26926586cd46ff80264d121cdb6fa0e
   needs TFAE tactic
 order.compare: Yes mathlib4#569 c4658a649d216f57e99621708b09dcb3dcccbd23
 order.complete_boolean_algebra: Yes mathlib4#1107 c5c7e2760814660967bc27f0de95d190a22297f3
-order.complete_lattice: Yes mathlib4#1053 aba57d4d3dae35460225919dcd82fe91355162f9
+order.complete_lattice: Yes mathlib4#1053 5709b0d8725255e76f47debca6400c07b5c2d8e6
 order.complete_lattice_intervals: Yes mathlib4#1242 207cfac9fcd06138865b5d04f7091e46d9320432
 order.concept: Yes mathlib4#1355 1e05171a5e8cf18d98d9cf7b207540acb044acae
 order.conditionally_complete_lattice.basic: Yes _ 207cfac9fcd06138865b5d04f7091e46d9320432
@@ -2712,7 +2712,7 @@ topology.algebra.infinite_sum.basic: Yes mathlib4#2500 32253a1a1071173b33dc7d6a2
 topology.algebra.infinite_sum.module: 'No'
 topology.algebra.infinite_sum.order: No mathlib4#2644 32253a1a1071173b33dc7d6a218cf722c6feb514
 topology.algebra.infinite_sum.real: 'No'
-topology.algebra.infinite_sum.ring: No mathlib4#2640 9a59dcb7a2d06bf55da57b9030169219980660cd
+topology.algebra.infinite_sum.ring: Yes mathlib4#2640 9a59dcb7a2d06bf55da57b9030169219980660cd
 topology.algebra.localization: 'No'
 topology.algebra.module.basic: 'No'
 topology.algebra.module.character_space: 'No'
@@ -2873,7 +2873,7 @@ topology.metric_space.metrizable_uniformity: 'No'
 topology.metric_space.partition_of_unity: 'No'
 topology.metric_space.pi_nat: 'No'
 topology.metric_space.polish: 'No'
-topology.metric_space.shrinking_lemma: No mathlib4#2629 f2ce6086713c78a7f880485f7917ea547a215982
+topology.metric_space.shrinking_lemma: Yes mathlib4#2629 f2ce6086713c78a7f880485f7917ea547a215982
 topology.metric_space.thickened_indicator: 'No'
 topology.nhds_set: Yes mathlib4#1875 f2ce6086713c78a7f880485f7917ea547a215982
 topology.noetherian_space: Yes mathlib4#2219 dc6c365e751e34d100e80fe6e314c3c3e0fd2988

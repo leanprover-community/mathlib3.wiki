@@ -5608,16 +5608,9 @@ data.fintype.basic:
     message: ad hoc port exists
   mathlib4_file: Mathlib/Data/Fintype/Basic.lean
   mathlib4_pr: 429
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2554
   ported: true
   source:
-    commit: 9003f28797c0664a49e4179487267c494477d853
+    commit: d78597269638367c3863d40d45108f52207e03cf
     repo: leanprover-community/mathlib
 data.fintype.big_operators:
   mathlib4_file: Mathlib/Data/Fintype/BigOperators.lean
@@ -10300,16 +10293,9 @@ order.complete_boolean_algebra:
 order.complete_lattice:
   mathlib4_file: Mathlib/Order/CompleteLattice.lean
   mathlib4_pr: 1053
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2556
   ported: true
   source:
-    commit: aba57d4d3dae35460225919dcd82fe91355162f9
+    commit: 5709b0d8725255e76f47debca6400c07b5c2d8e6
     repo: leanprover-community/mathlib
 order.complete_lattice_intervals:
   mathlib4_file: Mathlib/Order/CompleteLatticeIntervals.lean
@@ -11845,14 +11831,9 @@ topology.algebra.infinite_sum.order:
 topology.algebra.infinite_sum.real:
   ported: false
 topology.algebra.infinite_sum.ring:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Algebra/InfiniteSum/Ring.lean
   mathlib4_pr: 2640
-  ported: false
+  ported: true
   source:
     commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
     repo: leanprover-community/mathlib
@@ -12545,14 +12526,9 @@ topology.metric_space.pi_nat:
 topology.metric_space.polish:
   ported: false
 topology.metric_space.shrinking_lemma:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/MetricSpace/ShrinkingLemma.lean
   mathlib4_pr: 2629
-  ported: false
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
