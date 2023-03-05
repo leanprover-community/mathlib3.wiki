@@ -3637,8 +3637,8 @@ category_theory.limits.preserves.filtered:
   ported: false
 category_theory.limits.preserves.finite:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Finite.lean
@@ -5309,11 +5309,17 @@ data.finset.basic:
   mathlib4_pr: 429
   mathlib4_sync_prs:
   - labels:
+    - color: bfd4f2
+      name: delegated
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2657
+  - labels:
     - color: ffee44
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    num: 2657
+    num: 1726
   ported: true
   source:
     commit: 9003f28797c0664a49e4179487267c494477d853
@@ -6488,6 +6494,13 @@ data.multiset.basic:
     message: mathlib4#1491 ; ad hoc port exists
   mathlib4_file: Mathlib/Data/Multiset/Basic.lean
   mathlib4_pr: 429
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 1726
   ported: true
   source:
     commit: f3187269ad18e82a809428a42d6282ce81e4ebcc
