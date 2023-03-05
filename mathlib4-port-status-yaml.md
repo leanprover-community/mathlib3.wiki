@@ -3544,8 +3544,6 @@ category_theory.limits.constructions.zero_objects:
   ported: false
 category_theory.limits.creates:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Creates.lean
