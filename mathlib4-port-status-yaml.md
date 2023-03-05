@@ -11959,9 +11959,6 @@ topology.algebra.infinite_sum.basic:
 topology.algebra.infinite_sum.module:
   ported: false
 topology.algebra.infinite_sum.order:
-  labels:
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Topology/Algebra/InfiniteSum/Order.lean
   mathlib4_pr: 2644
   ported: false
