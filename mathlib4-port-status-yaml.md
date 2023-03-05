@@ -7755,7 +7755,12 @@ data.real.sign:
     commit: 9003f28797c0664a49e4179487267c494477d853
     repo: leanprover-community/mathlib
 data.real.sqrt:
+  mathlib4_file: Mathlib/Data/Real/Sqrt.lean
+  mathlib4_pr: 2674
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 data.rel:
   mathlib4_file: Mathlib/Data/Rel.lean
   mathlib4_pr: 1134
@@ -12044,7 +12049,7 @@ topology.algebra.infinite_sum.module:
   ported: false
 topology.algebra.infinite_sum.order:
   mathlib4_file: Mathlib/Topology/Algebra/InfiniteSum/Order.lean
-  mathlib4_pr: 2673
+  mathlib4_pr: 2674
   ported: false
   source:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
@@ -12142,7 +12147,7 @@ topology.algebra.order.extr_closure:
     repo: leanprover-community/mathlib
 topology.algebra.order.field:
   mathlib4_file: Mathlib/Topology/Algebra/Order/Field.lean
-  mathlib4_pr: 2673
+  mathlib4_pr: 2674
   ported: false
   source:
     commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
@@ -12560,7 +12565,7 @@ topology.instances.nat:
     repo: leanprover-community/mathlib
 topology.instances.nnreal:
   mathlib4_file: Mathlib/Topology/Instances/NNReal.lean
-  mathlib4_pr: 2672
+  mathlib4_pr: 2674
   ported: false
   source:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
@@ -12576,7 +12581,7 @@ topology.instances.rat_lemmas:
   ported: false
 topology.instances.real:
   mathlib4_file: Mathlib/Topology/Instances/Real.lean
-  mathlib4_pr: 2673
+  mathlib4_pr: 2674
   ported: false
   source:
     commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
