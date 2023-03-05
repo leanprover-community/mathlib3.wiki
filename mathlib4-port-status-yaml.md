@@ -1303,7 +1303,7 @@ algebra.monoid_algebra.basic:
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/MonoidAlgebra/Basic.lean
-  mathlib4_pr: 2631
+  mathlib4_pr: 2645
   ported: false
   source:
     commit: 6623e6af705e97002a9054c1c05a980180276fc1
@@ -7163,7 +7163,7 @@ data.polynomial.basic:
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Polynomial/Basic.lean
-  mathlib4_pr: 2631
+  mathlib4_pr: 2645
   ported: false
   source:
     commit: 1f0096e6caa61e9c849ec2adbd227e960e9dff58
@@ -7191,7 +7191,7 @@ data.polynomial.coeff:
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Polynomial/Coeff.lean
-  mathlib4_pr: 2631
+  mathlib4_pr: 2645
   ported: false
   source:
     commit: fa256f00ce018e7b40e1dc756e403c86680bf448
@@ -7207,7 +7207,7 @@ data.polynomial.degree.definitions:
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Polynomial/Degree/Definitions.lean
-  mathlib4_pr: 2631
+  mathlib4_pr: 2645
   ported: false
   source:
     commit: 808ea4ebfabeb599f21ec4ae87d6dc969597887f
@@ -7225,7 +7225,19 @@ data.polynomial.div:
 data.polynomial.erase_lead:
   ported: false
 data.polynomial.eval:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Polynomial/Eval.lean
+  mathlib4_pr: 2645
   ported: false
+  source:
+    commit: e064a7bf82ad94c3c17b5128bbd860d1ec34874e
+    repo: leanprover-community/mathlib
 data.polynomial.expand:
   ported: false
 data.polynomial.field_division:
@@ -7238,10 +7250,12 @@ data.polynomial.induction:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Polynomial/Induction.lean
-  mathlib4_pr: 2628
+  mathlib4_pr: 2645
   ported: false
   source:
     commit: 63417e01fbc711beaf25fa73b6edb395c0cfddd0
@@ -7269,7 +7283,7 @@ data.polynomial.monomial:
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Polynomial/Monomial.lean
-  mathlib4_pr: 2631
+  mathlib4_pr: 2645
   ported: false
   source:
     commit: 220f71ba506c8958c9b41bd82226b3d06b0991e8
@@ -11837,10 +11851,10 @@ topology.algebra.infinite_sum.real:
   ported: false
 topology.algebra.infinite_sum.ring:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Algebra/InfiniteSum/Ring.lean
   mathlib4_pr: 2640
   ported: false
@@ -12537,10 +12551,10 @@ topology.metric_space.polish:
   ported: false
 topology.metric_space.shrinking_lemma:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/MetricSpace/ShrinkingLemma.lean
   mathlib4_pr: 2629
   ported: false
