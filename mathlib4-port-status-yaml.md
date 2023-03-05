@@ -3816,7 +3816,17 @@ category_theory.limits.shapes.reflexive:
 category_theory.limits.shapes.regular_mono:
   ported: false
 category_theory.limits.shapes.split_coequalizer:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/SplitCoequalizer.lean
+  mathlib4_pr: 2655
   ported: false
+  source:
+    commit: 024a4231815538ac739f52d08dd20a55da0d6b23
+    repo: leanprover-community/mathlib
 category_theory.limits.shapes.strict_initial:
   ported: false
 category_theory.limits.shapes.strong_epi:
