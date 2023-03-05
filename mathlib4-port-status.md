@@ -980,7 +980,7 @@ category_theory.limits.shapes.diagonal: 'No'
 category_theory.limits.shapes.disjoint_coproduct: 'No'
 category_theory.limits.shapes.equalizers: Yes mathlib4#2562 4698e35ca56a0d4fa53aa5639c3364e0a77f4eba
 category_theory.limits.shapes.equivalence: 'No'
-category_theory.limits.shapes.finite_limits: 'No'
+category_theory.limits.shapes.finite_limits: No mathlib4#2647 c3019c79074b0619edb4b27553a91b2e82242395
 category_theory.limits.shapes.finite_products: 'No'
 category_theory.limits.shapes.functor_category: 'No'
 category_theory.limits.shapes.images: No mathlib4#2636 563aed347eb59dc4181cb732cda0d124d736eaa3
@@ -990,7 +990,7 @@ category_theory.limits.shapes.multiequalizer: 'No'
 category_theory.limits.shapes.normal_mono.basic: 'No'
 category_theory.limits.shapes.normal_mono.equalizers: 'No'
 category_theory.limits.shapes.products: No mathlib4#2636 e11bafa5284544728bd3b189942e930e0d4701de
-category_theory.limits.shapes.pullbacks: No mathlib4#2636 7316286ff2942aa14e540add9058c6b0aa1c8070
+category_theory.limits.shapes.pullbacks: No mathlib4#2647 7316286ff2942aa14e540add9058c6b0aa1c8070
 category_theory.limits.shapes.reflexive: 'No'
 category_theory.limits.shapes.regular_mono: 'No'
 category_theory.limits.shapes.split_coequalizer: 'No'
