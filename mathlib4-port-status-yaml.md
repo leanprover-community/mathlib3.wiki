@@ -1296,10 +1296,10 @@ algebra.module.ulift:
     repo: leanprover-community/mathlib
 algebra.monoid_algebra.basic:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/MonoidAlgebra/Basic.lean
@@ -7156,10 +7156,10 @@ data.polynomial.algebra_map:
   ported: false
 data.polynomial.basic:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Polynomial/Basic.lean
@@ -7184,10 +7184,10 @@ data.polynomial.cardinal:
     repo: leanprover-community/mathlib
 data.polynomial.coeff:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Polynomial/Coeff.lean
@@ -7200,10 +7200,10 @@ data.polynomial.degree.card_pow_degree:
   ported: false
 data.polynomial.degree.definitions:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Polynomial/Degree/Definitions.lean
@@ -7262,10 +7262,10 @@ data.polynomial.monic:
   ported: false
 data.polynomial.monomial:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Polynomial/Monomial.lean
