@@ -12342,8 +12342,6 @@ topology.instances.real:
     name: WIP
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Topology/Instances/Real.lean
   mathlib4_pr: 2633
   ported: false
