@@ -8215,6 +8215,13 @@ data.ulift:
 data.vector.basic:
   mathlib4_file: Mathlib/Data/Vector/Basic.lean
   mathlib4_pr: 1633
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2659
   ported: true
   source:
     commit: 9003f28797c0664a49e4179487267c494477d853
