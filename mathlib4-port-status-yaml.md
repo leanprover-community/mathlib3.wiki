@@ -5383,6 +5383,13 @@ data.finset.interval:
 data.finset.lattice:
   mathlib4_file: Mathlib/Data/Finset/Lattice.lean
   mathlib4_pr: 1606
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2662
   ported: true
   source:
     commit: 9003f28797c0664a49e4179487267c494477d853
@@ -11106,6 +11113,13 @@ order.succ_pred.relation:
 order.sup_indep:
   mathlib4_file: Mathlib/Order/SupIndep.lean
   mathlib4_pr: 1627
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2662
   ported: true
   source:
     commit: 9003f28797c0664a49e4179487267c494477d853
