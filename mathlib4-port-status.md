@@ -178,7 +178,7 @@ algebra.free: Yes mathlib4#1353 6d0adfa76594f304b4650d098273d4366edeb61b
 algebra.free_algebra: 'No'
 algebra.free_monoid.basic: Yes mathlib4#1443 dd71334db81d0bd444af1ee339a29298bef40734
 algebra.free_monoid.count: Yes mathlib4#1483 a2d2e18906e2b62627646b5d5be856e6a642062f
-algebra.free_non_unital_non_assoc_algebra: 'No'
+algebra.free_non_unital_non_assoc_algebra: No mathlib4#2642 2f1a4aff21c9aadf7cfb96911734754d6c228029
 algebra.gcd_monoid.basic: Yes mathlib4#1135 550b58538991c8977703fdeb7c9d51a5aa27df11
 algebra.gcd_monoid.div: 'No'
 algebra.gcd_monoid.finset: Yes mathlib4#1612 9003f28797c0664a49e4179487267c494477d853

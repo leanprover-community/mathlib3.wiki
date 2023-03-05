@@ -599,7 +599,17 @@ algebra.free_monoid.count:
     commit: a2d2e18906e2b62627646b5d5be856e6a642062f
     repo: leanprover-community/mathlib
 algebra.free_non_unital_non_assoc_algebra:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/FreeNonUnitalNonAssocAlgebra.lean
+  mathlib4_pr: 2642
   ported: false
+  source:
+    commit: 2f1a4aff21c9aadf7cfb96911734754d6c228029
+    repo: leanprover-community/mathlib
 algebra.gcd_monoid.basic:
   mathlib4_file: Mathlib/Algebra/GCDMonoid/Basic.lean
   mathlib4_pr: 1135
