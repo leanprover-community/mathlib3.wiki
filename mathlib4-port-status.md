@@ -2733,7 +2733,7 @@ topology.algebra.order.archimedean: Yes mathlib4#2083 4c19a16e4b705bf135cf9a80ac
 topology.algebra.order.compact: Yes mathlib4#2089 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.order.extend_from: Yes mathlib4#2128 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 topology.algebra.order.extr_closure: Yes mathlib4#2096 4c19a16e4b705bf135cf9a80ac18fcc99c438514
-topology.algebra.order.field: No mathlib4#2675 9a59dcb7a2d06bf55da57b9030169219980660cd
+topology.algebra.order.field: Yes mathlib4#2626 9a59dcb7a2d06bf55da57b9030169219980660cd
 topology.algebra.order.filter: Yes mathlib4#2167 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 topology.algebra.order.floor: Yes mathlib4#2485 84dc0bd6619acaea625086d6f53cb35cdd554219
 topology.algebra.order.group: Yes mathlib4#2426 84dc0bd6619acaea625086d6f53cb35cdd554219
@@ -2812,7 +2812,7 @@ topology.fiber_bundle.trivialization: 'No'
 topology.filter: Yes mathlib4#2117 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.gluing: 'No'
 topology.hom.open: Yes mathlib4#2172 98e83c3d541c77cdb7da20d79611a780ff8e7d90
-topology.homeomorph: Yes mathlib4#2004 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
+topology.homeomorph: Yes mathlib4#2004 3b267e70a936eebb21ab546f49a8df34dd300b25
 topology.homotopy.basic: 'No'
 topology.homotopy.contractible: 'No'
 topology.homotopy.equiv: 'No'
