@@ -7446,13 +7446,6 @@ data.polynomial.unit_trinomial:
 data.prod.basic:
   mathlib4_file: Mathlib/Data/Prod/Basic.lean
   mathlib4_pr: 545
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2650
   ported: true
   source:
     commit: 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
@@ -8215,13 +8208,6 @@ data.subtype:
 data.sum.basic:
   mathlib4_file: Mathlib/Data/Sum/Basic.lean
   mathlib4_pr: 497
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2652
   ported: true
   source:
     commit: f4ecb599422baaf39055d8278c7d9ef3b5b72b88
@@ -12033,6 +12019,9 @@ topology.algebra.infinite_sum.order:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
     repo: leanprover-community/mathlib
 topology.algebra.infinite_sum.real:
+  labels:
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Topology/Algebra/InfiniteSum/Real.lean
   mathlib4_pr: 2673
   ported: false
@@ -12658,6 +12647,9 @@ topology.metric_space.algebra:
     commit: 14d34b71b6d896b6e5f1ba2ec9124b9cd1f90fca
     repo: leanprover-community/mathlib
 topology.metric_space.antilipschitz:
+  labels:
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Topology/MetricSpace/Antilipschitz.lean
   mathlib4_pr: 2675
   ported: false
@@ -12722,6 +12714,9 @@ topology.metric_space.infsep:
     commit: 5316314b553dcf8c6716541851517c1a9715e22b
     repo: leanprover-community/mathlib
 topology.metric_space.isometric_smul:
+  labels:
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Topology/MetricSpace/IsometricSMul.lean
   mathlib4_pr: 2675
   ported: false
@@ -12729,6 +12724,9 @@ topology.metric_space.isometric_smul:
     commit: 832a8ba8f10f11fea99367c469ff802e69a5b8ec
     repo: leanprover-community/mathlib
 topology.metric_space.isometry:
+  labels:
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Topology/MetricSpace/Isometry.lean
   mathlib4_pr: 2675
   ported: false
