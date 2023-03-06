@@ -824,18 +824,9 @@ algebra.group_power.identities:
 algebra.group_power.lemmas:
   mathlib4_file: Mathlib/Algebra/GroupPower/Lemmas.lean
   mathlib4_pr: 507
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: acff3f
-      name: easy
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2664
   ported: true
   source:
-    commit: 02c4026cbe3cd2122eb8ff196c80f24441037002
+    commit: e1bccd6e40ae78370f01659715d3c948716e3b7e
     repo: leanprover-community/mathlib
 algebra.group_power.order:
   mathlib4_file: Mathlib/Algebra/GroupPower/Order.lean
@@ -5395,16 +5386,9 @@ data.finset.interval:
 data.finset.lattice:
   mathlib4_file: Mathlib/Data/Finset/Lattice.lean
   mathlib4_pr: 1606
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2662
   ported: true
   source:
-    commit: 9003f28797c0664a49e4179487267c494477d853
+    commit: 1c857a1f6798cb054be942199463c2cf904cb937
     repo: leanprover-community/mathlib
 data.finset.locally_finite:
   mathlib4_file: Mathlib/Data/Finset/LocallyFinite.lean
@@ -5951,18 +5935,9 @@ data.int.cast.field:
 data.int.cast.lemmas:
   mathlib4_file: Mathlib/Data/Int/Cast/Lemmas.lean
   mathlib4_pr: 995
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: acff3f
-      name: easy
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2663
   ported: true
   source:
-    commit: fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
+    commit: 7a89b1aed52bcacbcc4a8ad515e72c5c07268940
     repo: leanprover-community/mathlib
 data.int.cast.prod:
   mathlib4_file: Mathlib/Data/Int/Cast/Prod.lean
@@ -11108,16 +11083,9 @@ order.succ_pred.relation:
 order.sup_indep:
   mathlib4_file: Mathlib/Order/SupIndep.lean
   mathlib4_pr: 1627
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2662
   ported: true
   source:
-    commit: 9003f28797c0664a49e4179487267c494477d853
+    commit: 1c857a1f6798cb054be942199463c2cf904cb937
     repo: leanprover-community/mathlib
 order.symm_diff:
   mathlib4_file: Mathlib/Order/SymmDiff.lean

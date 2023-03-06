@@ -209,7 +209,7 @@ algebra.group.with_one.defs: Yes mathlib4#841 995b47e555f1b6297c7cf16855f1023e35
 algebra.group.with_one.units: Yes mathlib4#955 4e87c8477c6c38b753f050bc9664b94ee859896c
 algebra.group_power.basic: Yes mathlib4#457 9b2660e1b25419042c8da10bf411aa3c67f14383
 algebra.group_power.identities: Yes mathlib4#531 c4658a649d216f57e99621708b09dcb3dcccbd23
-algebra.group_power.lemmas: Yes mathlib4#507 02c4026cbe3cd2122eb8ff196c80f24441037002
+algebra.group_power.lemmas: Yes mathlib4#507 e1bccd6e40ae78370f01659715d3c948716e3b7e
 algebra.group_power.order: Yes mathlib4#1043 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 algebra.group_power.ring: Yes mathlib4#979 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 algebra.group_ring_action.basic: Yes _ 207cfac9fcd06138865b5d04f7091e46d9320432
@@ -1308,7 +1308,7 @@ data.finset.fold: Yes mathlib4#1588 9003f28797c0664a49e4179487267c494477d853
 data.finset.functor: Yes mathlib4#1974 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 data.finset.image: Yes mathlib4#1586 9003f28797c0664a49e4179487267c494477d853
 data.finset.interval: No mathlib4#2169 98e83c3d541c77cdb7da20d79611a780ff8e7d90
-data.finset.lattice: Yes mathlib4#1606 9003f28797c0664a49e4179487267c494477d853
+data.finset.lattice: Yes mathlib4#1606 1c857a1f6798cb054be942199463c2cf904cb937
 data.finset.locally_finite: Yes mathlib4#1837 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
 data.finset.mul_antidiagonal: Yes mathlib4#2158 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 data.finset.n_ary: Yes mathlib4#1610 995b47e555f1b6297c7cf16855f1023e355219fb
@@ -1386,7 +1386,7 @@ data.int.bitwise: Yes mathlib4#1159 0743cc5d9d86bcd1bba10f480e948a257d65056f
 data.int.cast.basic: Yes mathlib4#641 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 data.int.cast.defs: Yes mathlib4#507 99e8971dc62f1f7ecf693d75e75fbbabd55849de
 data.int.cast.field: Yes mathlib4#1016 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
-data.int.cast.lemmas: Yes mathlib4#995 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
+data.int.cast.lemmas: Yes mathlib4#995 7a89b1aed52bcacbcc4a8ad515e72c5c07268940
 data.int.cast.prod: Yes mathlib4#1015 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 data.int.char_zero: Yes mathlib4#1029 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 data.int.conditionally_complete_order: Yes mathlib4#1299 1e05171a5e8cf18d98d9cf7b207540acb044acae
@@ -2447,7 +2447,7 @@ order.succ_pred.interval_succ: Yes mathlib4#1301 1e05171a5e8cf18d98d9cf7b207540a
 order.succ_pred.limit: Yes mathlib4#1300 1e05171a5e8cf18d98d9cf7b207540acb044acae
 order.succ_pred.linear_locally_finite: Yes mathlib4#2033 2705404e701abc6b3127da906f40bae062a169c9
 order.succ_pred.relation: Yes mathlib4#1295 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
-order.sup_indep: Yes mathlib4#1627 9003f28797c0664a49e4179487267c494477d853
+order.sup_indep: Yes mathlib4#1627 1c857a1f6798cb054be942199463c2cf904cb937
 order.symm_diff: Yes mathlib4#842 6eb334bd8f3433d5b08ba156b8ec3e6af47e1904
 order.synonym: Yes mathlib4#562 c4658a649d216f57e99621708b09dcb3dcccbd23
 order.upper_lower.basic: Yes mathlib4#1978 59694bd07f0a39c5beccba34bd9f413a160782bf
