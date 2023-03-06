@@ -2710,7 +2710,7 @@ topology.algebra.group_completion: No mathlib4#2637 a148d797a1094ab554ad4183a4ad
 topology.algebra.group_with_zero: Yes mathlib4#2288 c10e724be91096453ee3db13862b9fb9a992fef2
 topology.algebra.infinite_sum.basic: Yes mathlib4#2500 32253a1a1071173b33dc7d6a218cf722c6feb514
 topology.algebra.infinite_sum.module: 'No'
-topology.algebra.infinite_sum.order: No mathlib4#2674 32253a1a1071173b33dc7d6a218cf722c6feb514
+topology.algebra.infinite_sum.order: Yes mathlib4#2644 32253a1a1071173b33dc7d6a218cf722c6feb514
 topology.algebra.infinite_sum.real: No mathlib4#2673 9a59dcb7a2d06bf55da57b9030169219980660cd
 topology.algebra.infinite_sum.ring: Yes mathlib4#2640 9a59dcb7a2d06bf55da57b9030169219980660cd
 topology.algebra.localization: 'No'
@@ -2866,7 +2866,7 @@ topology.metric_space.infsep: Yes mathlib4#2613 5316314b553dcf8c6716541851517c1a
 topology.metric_space.isometric_smul: No mathlib4#2675 832a8ba8f10f11fea99367c469ff802e69a5b8ec
 topology.metric_space.isometry: No mathlib4#2675 832a8ba8f10f11fea99367c469ff802e69a5b8ec
 topology.metric_space.kuratowski: 'No'
-topology.metric_space.lipschitz: No mathlib4#2675 f2ce6086713c78a7f880485f7917ea547a215982
+topology.metric_space.lipschitz: Yes mathlib4#2634 f2ce6086713c78a7f880485f7917ea547a215982
 topology.metric_space.metric_separated: Yes mathlib4#2608 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
 topology.metric_space.metrizable: 'No'
 topology.metric_space.metrizable_uniformity: 'No'

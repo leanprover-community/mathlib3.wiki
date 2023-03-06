@@ -12027,8 +12027,8 @@ topology.algebra.infinite_sum.module:
   ported: false
 topology.algebra.infinite_sum.order:
   mathlib4_file: Mathlib/Topology/Algebra/InfiniteSum/Order.lean
-  mathlib4_pr: 2674
-  ported: false
+  mathlib4_pr: 2644
+  ported: true
   source:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
     repo: leanprover-community/mathlib
@@ -12739,8 +12739,8 @@ topology.metric_space.kuratowski:
   ported: false
 topology.metric_space.lipschitz:
   mathlib4_file: Mathlib/Topology/MetricSpace/Lipschitz.lean
-  mathlib4_pr: 2675
-  ported: false
+  mathlib4_pr: 2634
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
