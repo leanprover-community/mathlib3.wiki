@@ -2944,7 +2944,7 @@ topology.uniform_space.separation: Yes mathlib4#2014 0c1f285a9f6e608ae2bdffa3f99
 topology.uniform_space.uniform_convergence: Yes mathlib4#2051 2705404e701abc6b3127da906f40bae062a169c9
 topology.uniform_space.uniform_convergence_topology: Yes mathlib4#2159 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 topology.uniform_space.uniform_embedding: Yes mathlib4#2038 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
-topology.unit_interval: 'No'
+topology.unit_interval: No mathlib4#2684 f2ce6086713c78a7f880485f7917ea547a215982
 topology.urysohns_bounded: 'No'
 topology.urysohns_lemma: 'No'
 topology.vector_bundle.basic: 'No'
