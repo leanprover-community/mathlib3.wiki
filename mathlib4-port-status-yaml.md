@@ -5112,8 +5112,8 @@ data.dfinsupp.basic:
   mathlib4_pr: 1829
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2653
@@ -5610,8 +5610,8 @@ data.finsupp.defs:
       name: mathlib3-pair
     num: 2258
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2653
@@ -5836,8 +5836,8 @@ data.fintype.sum:
   mathlib4_pr: 1679
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2653
@@ -7220,8 +7220,8 @@ data.pi.lex:
   mathlib4_pr: 1104
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2653
@@ -10989,8 +10989,8 @@ order.order_iso_nat:
   mathlib4_pr: 1753
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2653
@@ -11630,18 +11630,9 @@ ring_theory.simple_module:
 ring_theory.subring.basic:
   mathlib4_file: Mathlib/RingTheory/Subring/Basic.lean
   mathlib4_pr: 1945
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: acff3f
-      name: easy
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2668
   ported: true
   source:
-    commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+    commit: feb99064803fd3108e37c18b0f77d0a8344677a3
     repo: leanprover-community/mathlib
 ring_theory.subring.pointwise:
   labels:

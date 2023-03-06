@@ -2625,7 +2625,7 @@ ring_theory.ring_hom_properties: 'No'
 ring_theory.ring_invo: Yes mathlib4#1276 09597669f02422ed388036273d8848119699c22f
 ring_theory.roots_of_unity: 'No'
 ring_theory.simple_module: 'No'
-ring_theory.subring.basic: Yes mathlib4#1945 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+ring_theory.subring.basic: Yes mathlib4#1945 feb99064803fd3108e37c18b0f77d0a8344677a3
 ring_theory.subring.pointwise: No mathlib4#2212 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 ring_theory.subsemiring.basic: Yes mathlib4#1862 feb99064803fd3108e37c18b0f77d0a8344677a3
 ring_theory.subsemiring.pointwise: Yes mathlib4#1983 59694bd07f0a39c5beccba34bd9f413a160782bf
