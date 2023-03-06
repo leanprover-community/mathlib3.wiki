@@ -3669,14 +3669,9 @@ category_theory.limits.preserves.basic:
 category_theory.limits.preserves.filtered:
   ported: false
 category_theory.limits.preserves.finite:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Finite.lean
   mathlib4_pr: 2648
-  ported: false
+  ported: true
   source:
     commit: 024a4231815538ac739f52d08dd20a55da0d6b23
     repo: leanprover-community/mathlib
