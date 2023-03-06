@@ -6151,7 +6151,7 @@ data.list.big_operators.lemmas:
   mathlib4_pr: 1423
   ported: true
   source:
-    commit: 940d371319c6658e526349d2c3e1daeeabfae0fd
+    commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
     repo: leanprover-community/mathlib
 data.list.chain:
   mathlib4_file: Mathlib/Data/List/Chain.lean
@@ -9009,7 +9009,7 @@ group_theory.submonoid.operations:
   mathlib4_pr: 1281
   ported: true
   source:
-    commit: ba2245edf0c8bb155f1569fd9b9492a9b384cde6
+    commit: cf8e77c636317b059a8ce20807a29cf3772a0640
     repo: leanprover-community/mathlib
 group_theory.submonoid.pointwise:
   mathlib4_file: Mathlib/GroupTheory/Submonoid/Pointwise.lean

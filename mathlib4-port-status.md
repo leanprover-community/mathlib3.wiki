@@ -1416,7 +1416,7 @@ data.lazy_list.basic: Yes mathlib4#1776 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 data.list.alist: Yes mathlib4#1530 9003f28797c0664a49e4179487267c494477d853
 data.list.basic: Yes _ 1447cae870f372074e480de1acbeb51de0077698
 data.list.big_operators.basic: Yes mathlib4#1380 6c5f73fd6f6cc83122788a80a27cdd54663609f4
-data.list.big_operators.lemmas: Yes mathlib4#1423 940d371319c6658e526349d2c3e1daeeabfae0fd
+data.list.big_operators.lemmas: Yes mathlib4#1423 f694c7dead66f5d4c80f446c796a5aad14707f0e
 data.list.chain: Yes mathlib4#433 dd71334db81d0bd444af1ee339a29298bef40734
 data.list.count: Yes mathlib4#1410 6afc9b06856ad973f6a2619e3e8a0a8d537a58f2
 data.list.cycle: Yes mathlib4#1642 008205aa645b3f194c1da47025c5f110c8406eab
@@ -1935,7 +1935,7 @@ group_theory.submonoid.center: Yes mathlib4#1315 6cb77a8eaff0ddd100e87b1591c6d3a
 group_theory.submonoid.centralizer: Yes mathlib4#1324 44b58b42794e5abe2bf86397c38e26b587e07e59
 group_theory.submonoid.inverses: Yes mathlib4#1987 59694bd07f0a39c5beccba34bd9f413a160782bf
 group_theory.submonoid.membership: Yes mathlib4#1699 509de852e1de55e1efa8eacfa11df0823f26f226
-group_theory.submonoid.operations: Yes mathlib4#1281 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
+group_theory.submonoid.operations: Yes mathlib4#1281 cf8e77c636317b059a8ce20807a29cf3772a0640
 group_theory.submonoid.pointwise: Yes mathlib4#1977 2bbc7e3884ba234309d2a43b19144105a753292e
 group_theory.subsemigroup.basic: Yes mathlib4#1180 feb99064803fd3108e37c18b0f77d0a8344677a3
 group_theory.subsemigroup.center: Yes mathlib4#1278 a437a2499163d85d670479f69f625f461cc5fef9
