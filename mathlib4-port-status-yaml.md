@@ -1212,8 +1212,8 @@ algebra.module.equiv:
   mathlib4_pr: 1732
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: acff3f
       name: easy
     - color: D4C5F9
@@ -11632,8 +11632,8 @@ ring_theory.subring.basic:
   mathlib4_pr: 1945
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: acff3f
       name: easy
     - color: D4C5F9
