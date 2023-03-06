@@ -12124,7 +12124,7 @@ topology.algebra.order.extr_closure:
     repo: leanprover-community/mathlib
 topology.algebra.order.field:
   mathlib4_file: Mathlib/Topology/Algebra/Order/Field.lean
-  mathlib4_pr: 2674
+  mathlib4_pr: 2675
   ported: false
   source:
     commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
@@ -12651,7 +12651,7 @@ topology.metric_space.algebra:
     repo: leanprover-community/mathlib
 topology.metric_space.antilipschitz:
   mathlib4_file: Mathlib/Topology/MetricSpace/Antilipschitz.lean
-  mathlib4_pr: 2651
+  mathlib4_pr: 2675
   ported: false
   source:
     commit: 97f079b7e89566de3a1143f887713667328c38ba
@@ -12714,10 +12714,15 @@ topology.metric_space.infsep:
     commit: 5316314b553dcf8c6716541851517c1a9715e22b
     repo: leanprover-community/mathlib
 topology.metric_space.isometric_smul:
+  mathlib4_file: Mathlib/Topology/MetricSpace/IsometricSMul.lean
+  mathlib4_pr: 2675
   ported: false
+  source:
+    commit: 832a8ba8f10f11fea99367c469ff802e69a5b8ec
+    repo: leanprover-community/mathlib
 topology.metric_space.isometry:
   mathlib4_file: Mathlib/Topology/MetricSpace/Isometry.lean
-  mathlib4_pr: 2651
+  mathlib4_pr: 2675
   ported: false
   source:
     commit: 832a8ba8f10f11fea99367c469ff802e69a5b8ec
@@ -12726,7 +12731,7 @@ topology.metric_space.kuratowski:
   ported: false
 topology.metric_space.lipschitz:
   mathlib4_file: Mathlib/Topology/MetricSpace/Lipschitz.lean
-  mathlib4_pr: 2660
+  mathlib4_pr: 2675
   ported: false
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
