@@ -7760,6 +7760,9 @@ data.real.sign:
     commit: 9003f28797c0664a49e4179487267c494477d853
     repo: leanprover-community/mathlib
 data.real.sqrt:
+  labels:
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Data/Real/Sqrt.lean
   mathlib4_pr: 2674
   ported: false
@@ -12538,6 +12541,9 @@ topology.instances.nat:
     commit: 620af85adf5cd4282f962eb060e6e562e3e0c0ba
     repo: leanprover-community/mathlib
 topology.instances.nnreal:
+  labels:
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Topology/Instances/NNReal.lean
   mathlib4_pr: 2674
   ported: false
