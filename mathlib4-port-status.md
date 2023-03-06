@@ -294,7 +294,7 @@ algebra.module.basic: Yes mathlib4#1169 966e0cf0685c9cedf8a3283ac69eef4d5f2eaca2
 algebra.module.big_operators: Yes mathlib4#1665 509de852e1de55e1efa8eacfa11df0823f26f226
 algebra.module.bimodule: 'No'
 algebra.module.dedekind_domain: 'No'
-algebra.module.equiv: Yes mathlib4#1732 1126441d6bccf98c81214a0780c73d499f6721fe
+algebra.module.equiv: Yes mathlib4#1732 ea94d7cd54ad9ca6b7710032868abb7c6a104c9c
 algebra.module.graded_module: 'No'
 algebra.module.hom: Yes mathlib4#1417 134625f523e737f650a6ea7f0c82a6177e45e622
 algebra.module.injective: 'No'

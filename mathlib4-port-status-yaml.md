@@ -1203,18 +1203,9 @@ algebra.module.dedekind_domain:
 algebra.module.equiv:
   mathlib4_file: Mathlib/Algebra/Module/Equiv.lean
   mathlib4_pr: 1732
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: acff3f
-      name: easy
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2667
   ported: true
   source:
-    commit: 1126441d6bccf98c81214a0780c73d499f6721fe
+    commit: ea94d7cd54ad9ca6b7710032868abb7c6a104c9c
     repo: leanprover-community/mathlib
 algebra.module.graded_module:
   ported: false
