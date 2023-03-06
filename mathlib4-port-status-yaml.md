@@ -8959,14 +8959,9 @@ group_theory.semidirect_product:
     commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
     repo: leanprover-community/mathlib
 group_theory.solvable:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/GroupTheory/Solvable.lean
   mathlib4_pr: 2221
-  ported: false
+  ported: true
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
