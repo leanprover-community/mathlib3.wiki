@@ -13083,6 +13083,8 @@ topology.uniform_space.uniform_embedding:
     repo: leanprover-community/mathlib
 topology.unit_interval:
   labels:
+  - color: cc317c
+    name: help wanted
   - color: e899cd
     name: WIP
   - color: 006B75
