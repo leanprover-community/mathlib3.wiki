@@ -7439,6 +7439,13 @@ data.polynomial.unit_trinomial:
 data.prod.basic:
   mathlib4_file: Mathlib/Data/Prod/Basic.lean
   mathlib4_pr: 545
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2346
   ported: true
   source:
     commit: 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
@@ -8201,6 +8208,13 @@ data.subtype:
 data.sum.basic:
   mathlib4_file: Mathlib/Data/Sum/Basic.lean
   mathlib4_pr: 497
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2346
   ported: true
   source:
     commit: f4ecb599422baaf39055d8278c7d9ef3b5b72b88
