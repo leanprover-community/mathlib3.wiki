@@ -12559,8 +12559,8 @@ topology.instances.rat_lemmas:
   ported: false
 topology.instances.real:
   mathlib4_file: Mathlib/Topology/Instances/Real.lean
-  mathlib4_pr: 2674
-  ported: false
+  mathlib4_pr: 2633
+  ported: true
   source:
     commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
     repo: leanprover-community/mathlib
