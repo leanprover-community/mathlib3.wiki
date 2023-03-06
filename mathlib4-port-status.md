@@ -1270,7 +1270,7 @@ data.complex.module: 'No'
 data.countable.basic: Yes mathlib4#1787 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 data.countable.defs: Yes mathlib4#736 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 data.countable.small: Yes mathlib4#1128 bbeb185db4ccee8ed07dc48449414ebfa39cb821
-data.dfinsupp.basic: Yes mathlib4#1829 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
+data.dfinsupp.basic: Yes mathlib4#1829 6623e6af705e97002a9054c1c05a980180276fc1
 data.dfinsupp.interval: Yes mathlib4#2162 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 data.dfinsupp.lex: Yes mathlib4#2199 dde670c9a3f503647fd5bfdf1037bad526d3397a
 data.dfinsupp.multiset: Yes mathlib4#2345 740acc0e6f9adf4423f92a485d0456fc271482da
@@ -1335,7 +1335,7 @@ data.finsupp.antidiagonal: Yes mathlib4#2142 0a0ec35061ed9960bf0e7ffb0335f44447b
 data.finsupp.basic: Yes mathlib4#1949 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c Please
   wait for mathlib3#17012
 data.finsupp.big_operators: Yes mathlib4#1982 59694bd07f0a39c5beccba34bd9f413a160782bf
-data.finsupp.defs: Yes mathlib4#1807 8631e2d5ea77f6c13054d9151d82b83069680cb1
+data.finsupp.defs: Yes mathlib4#1807 6623e6af705e97002a9054c1c05a980180276fc1
 data.finsupp.fin: Yes mathlib4#1895 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.finsupp.fintype: Yes mathlib4#1936 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.finsupp.indicator: Yes mathlib4#1916 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
@@ -1369,7 +1369,7 @@ data.fintype.quotient: No please wait for [this Zulip thread](https://leanprover
 data.fintype.sigma: Yes mathlib4#1625 9003f28797c0664a49e4179487267c494477d853
 data.fintype.small: Yes mathlib4#1703 1126441d6bccf98c81214a0780c73d499f6721fe
 data.fintype.sort: Yes mathlib4#1690 509de852e1de55e1efa8eacfa11df0823f26f226
-data.fintype.sum: Yes mathlib4#1679 509de852e1de55e1efa8eacfa11df0823f26f226
+data.fintype.sum: Yes mathlib4#1679 6623e6af705e97002a9054c1c05a980180276fc1
 data.fintype.units: Yes mathlib4#1696 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.vector: Yes mathlib4#1716 1126441d6bccf98c81214a0780c73d499f6721fe
 data.fp.basic: Yes mathlib4#1467 7b78d1776212a91ecc94cf601f83bdcc46b04213
@@ -1407,7 +1407,7 @@ data.int.parity: Yes mathlib4#1836 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
 data.int.range: Yes mathlib4#1477 7b78d1776212a91ecc94cf601f83bdcc46b04213
 data.int.sqrt: Yes mathlib4#1167 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 data.int.succ_pred: Yes mathlib4#1543 9003f28797c0664a49e4179487267c494477d853
-data.int.units: Yes mathlib4#807 70d50ecfd4900dd6d328da39ab7ebd516abe4025
+data.int.units: Yes mathlib4#807 641b6a82006416ec431b2987b354af9311fed4f2
 data.is_R_or_C.basic: 'No'
 data.is_R_or_C.lemmas: 'No'
 data.json: 'No'
@@ -1586,7 +1586,7 @@ data.pfunctor.univariate.M: Yes mathlib4#1834 8631e2d5ea77f6c13054d9151d82b83069
 data.pfunctor.univariate.basic: Yes mathlib4#1823 8631e2d5ea77f6c13054d9151d82b83069680cb1
 data.pi.algebra: Yes mathlib4#564 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 data.pi.interval: Yes mathlib4#2177 d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
-data.pi.lex: Yes mathlib4#1104 d4f69d96f3532729da8ebb763f4bc26fcf640f06
+data.pi.lex: Yes mathlib4#1104 6623e6af705e97002a9054c1c05a980180276fc1
 data.pnat.basic: Yes mathlib4#1144 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 data.pnat.defs: Yes mathlib4#604 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.pnat.factors: Yes mathlib4#1830 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
@@ -2430,7 +2430,7 @@ order.monotone.odd: Yes mathlib4#1162 9116dd6709f303dcf781632e15fdef382b0fc579
 order.monotone.union: Yes mathlib4#1083 d012cd09a9b256d870751284dd6a29882b0be105
 order.omega_complete_partial_order: Yes mathlib4#1168 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 order.ord_continuous: Yes mathlib4#1241 207cfac9fcd06138865b5d04f7091e46d9320432
-order.order_iso_nat: Yes mathlib4#1753 2445c98ae4b87eabebdde552593519b9b6dc350c
+order.order_iso_nat: Yes mathlib4#1753 6623e6af705e97002a9054c1c05a980180276fc1
 order.partial_sups: Yes mathlib4#1757 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 order.partition.equipartition: Yes mathlib4#2058 b363547b3113d350d053abdf2884e9850a56b205
 order.partition.finpartition: Yes mathlib4#1765 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
