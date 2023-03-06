@@ -3581,14 +3581,9 @@ category_theory.limits.constructions.weakly_initial:
 category_theory.limits.constructions.zero_objects:
   ported: false
 category_theory.limits.creates:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Creates.lean
   mathlib4_pr: 2646
-  ported: false
+  ported: true
   source:
     commit: fe5e4ce6c72d96d77ad40ac832a6e7f8040990bc
     repo: leanprover-community/mathlib
@@ -3689,14 +3684,9 @@ category_theory.limits.preserves.limits:
 category_theory.limits.preserves.opposites:
   ported: false
 category_theory.limits.preserves.shapes.binary_products:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/BinaryProducts.lean
   mathlib4_pr: 2654
-  ported: false
+  ported: true
   source:
     commit: 024a4231815538ac739f52d08dd20a55da0d6b23
     repo: leanprover-community/mathlib
@@ -3856,14 +3846,9 @@ category_theory.limits.shapes.reflexive:
 category_theory.limits.shapes.regular_mono:
   ported: false
 category_theory.limits.shapes.split_coequalizer:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/SplitCoequalizer.lean
   mathlib4_pr: 2655
-  ported: false
+  ported: true
   source:
     commit: 024a4231815538ac739f52d08dd20a55da0d6b23
     repo: leanprover-community/mathlib

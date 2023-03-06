@@ -939,7 +939,7 @@ category_theory.limits.constructions.over.products: 'No'
 category_theory.limits.constructions.pullbacks: No mathlib4#2658 cd7a8a184d7c5635e30083eabc4baf5589c30b7a
 category_theory.limits.constructions.weakly_initial: 'No'
 category_theory.limits.constructions.zero_objects: 'No'
-category_theory.limits.creates: No mathlib4#2646 fe5e4ce6c72d96d77ad40ac832a6e7f8040990bc
+category_theory.limits.creates: Yes mathlib4#2646 fe5e4ce6c72d96d77ad40ac832a6e7f8040990bc
 category_theory.limits.essentially_small: 'No'
 category_theory.limits.exact_functor: 'No'
 category_theory.limits.filtered: Yes mathlib4#2541 e4ee4e30418efcb8cf304ba76ad653aeec04ba6e
@@ -962,7 +962,7 @@ category_theory.limits.preserves.finite: No mathlib4#2648 024a4231815538ac739f52
 category_theory.limits.preserves.functor_category: 'No'
 category_theory.limits.preserves.limits: Yes mathlib4#2379 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
 category_theory.limits.preserves.opposites: 'No'
-category_theory.limits.preserves.shapes.binary_products: No mathlib4#2654 024a4231815538ac739f52d08dd20a55da0d6b23
+category_theory.limits.preserves.shapes.binary_products: Yes mathlib4#2654 024a4231815538ac739f52d08dd20a55da0d6b23
 category_theory.limits.preserves.shapes.biproducts: 'No'
 category_theory.limits.preserves.shapes.equalizers: 'No'
 category_theory.limits.preserves.shapes.images: 'No'
@@ -993,7 +993,7 @@ category_theory.limits.shapes.products: No mathlib4#2676 e11bafa5284544728bd3b18
 category_theory.limits.shapes.pullbacks: No mathlib4#2676 7316286ff2942aa14e540add9058c6b0aa1c8070
 category_theory.limits.shapes.reflexive: 'No'
 category_theory.limits.shapes.regular_mono: 'No'
-category_theory.limits.shapes.split_coequalizer: No mathlib4#2655 024a4231815538ac739f52d08dd20a55da0d6b23
+category_theory.limits.shapes.split_coequalizer: Yes mathlib4#2655 024a4231815538ac739f52d08dd20a55da0d6b23
 category_theory.limits.shapes.strict_initial: 'No'
 category_theory.limits.shapes.strong_epi: Yes mathlib4#2327 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.limits.shapes.terminal: Yes mathlib4#2459 239d882c4fb58361ee8b3b39fb2091320edef10a
