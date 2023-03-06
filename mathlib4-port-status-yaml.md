@@ -12543,6 +12543,8 @@ topology.instances.rat:
     name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   - color: E96E5B
     name: awaiting-CI
   mathlib4_file: Mathlib/Topology/Instances/Rat.lean
