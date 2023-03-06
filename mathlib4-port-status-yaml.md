@@ -12549,6 +12549,13 @@ topology.instances.nnreal:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
     repo: leanprover-community/mathlib
 topology.instances.rat:
+  labels:
+  - color: bfd4f2
+    name: delegated
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/Instances/Rat.lean
   mathlib4_pr: 2643
   ported: false
