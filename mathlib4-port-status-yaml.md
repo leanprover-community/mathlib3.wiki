@@ -11990,10 +11990,10 @@ topology.algebra.group.compact:
     repo: leanprover-community/mathlib
 topology.algebra.group_completion:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Algebra/GroupCompletion.lean
   mathlib4_pr: 2637
   ported: false
