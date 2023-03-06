@@ -11979,8 +11979,10 @@ topology.algebra.infinite_sum.order:
     repo: leanprover-community/mathlib
 topology.algebra.infinite_sum.real:
   labels:
-  - color: f99094
-    name: merge-conflict
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Topology/Algebra/InfiniteSum/Real.lean
   mathlib4_pr: 2673
   ported: false
@@ -12595,6 +12597,11 @@ topology.maps:
     commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
     repo: leanprover-community/mathlib
 topology.metric_space.algebra:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Topology/MetricSpace/Algebra.lean
   mathlib4_pr: 2660
   ported: false
