@@ -3582,10 +3582,10 @@ category_theory.limits.constructions.zero_objects:
   ported: false
 category_theory.limits.creates:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Creates.lean
   mathlib4_pr: 2646
   ported: false
@@ -3690,10 +3690,10 @@ category_theory.limits.preserves.opposites:
   ported: false
 category_theory.limits.preserves.shapes.binary_products:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/BinaryProducts.lean
   mathlib4_pr: 2654
   ported: false
@@ -4631,14 +4631,9 @@ combinatorics.simple_graph.ends.properties:
 combinatorics.simple_graph.finsubgraph:
   ported: false
 combinatorics.simple_graph.hasse:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Hasse.lean
   mathlib4_pr: 2582
-  ported: false
+  ported: true
   source:
     commit: 8a38a697305292b37a61650e2c3bd3502d98c805
     repo: leanprover-community/mathlib

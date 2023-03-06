@@ -1187,7 +1187,7 @@ combinatorics.simple_graph.density: Yes mathlib4#2492 a4ec43f53b0bd44c697bcc3f5a
 combinatorics.simple_graph.ends.defs: 'No'
 combinatorics.simple_graph.ends.properties: 'No'
 combinatorics.simple_graph.finsubgraph: 'No'
-combinatorics.simple_graph.hasse: No mathlib4#2582 8a38a697305292b37a61650e2c3bd3502d98c805
+combinatorics.simple_graph.hasse: Yes mathlib4#2582 8a38a697305292b37a61650e2c3bd3502d98c805
 combinatorics.simple_graph.inc_matrix: 'No'
 combinatorics.simple_graph.matching: 'No'
 combinatorics.simple_graph.metric: Yes mathlib4#2572 352ecfe114946c903338006dd3287cb5a9955ff2
