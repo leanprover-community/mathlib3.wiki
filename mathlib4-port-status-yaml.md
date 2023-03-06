@@ -5337,13 +5337,6 @@ data.finset.basic:
     message: mathlib4#1555 ; ad hoc port exists
   mathlib4_file: Mathlib/Data/Finset/Basic.lean
   mathlib4_pr: 429
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 1726
   ported: true
   source:
     commit: 68cc421841f2ebb8ad2b5a35a853895feb4b850a
@@ -12538,18 +12531,9 @@ topology.instances.nnreal:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
     repo: leanprover-community/mathlib
 topology.instances.rat:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/Instances/Rat.lean
   mathlib4_pr: 2643
-  ported: false
+  ported: true
   source:
     commit: 560891c425c743b1a25d4f8447cce6dd60947c1a
     repo: leanprover-community/mathlib
