@@ -3227,6 +3227,8 @@ category_theory.concrete_category.basic:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/ConcreteCategory/Basic.lean
   mathlib4_pr: 2619
   ported: false
@@ -3541,6 +3543,8 @@ category_theory.limits.constructions.epi_mono:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/EpiMono.lean
   mathlib4_pr: 2619
   ported: false
@@ -3570,6 +3574,8 @@ category_theory.limits.constructions.pullbacks:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/Pullbacks.lean
   mathlib4_pr: 2658
   ported: false
@@ -3704,6 +3710,8 @@ category_theory.limits.preserves.shapes.products:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/Products.lean
   mathlib4_pr: 2656
   ported: false
@@ -3716,6 +3724,8 @@ category_theory.limits.preserves.shapes.pullbacks:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/Pullbacks.lean
   mathlib4_pr: 2619
   ported: false
@@ -3775,6 +3785,8 @@ category_theory.limits.shapes.finite_limits:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/FiniteLimits.lean
   mathlib4_pr: 2647
   ported: false
