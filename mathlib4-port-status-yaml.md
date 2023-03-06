@@ -824,8 +824,8 @@ algebra.group_power.lemmas:
   mathlib4_pr: 507
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: acff3f
       name: easy
     - color: D4C5F9
@@ -5392,8 +5392,8 @@ data.finset.lattice:
   mathlib4_pr: 1606
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2662
@@ -5957,8 +5957,8 @@ data.int.cast.lemmas:
   mathlib4_pr: 995
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: acff3f
       name: easy
     - color: D4C5F9
@@ -6189,8 +6189,8 @@ data.list.big_operators.lemmas:
   mathlib4_pr: 1423
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: acff3f
       name: easy
     - color: D4C5F9
@@ -6980,8 +6980,8 @@ data.nat.part_enat:
   mathlib4_pr: 1892
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2670
@@ -9063,8 +9063,8 @@ group_theory.submonoid.operations:
   mathlib4_pr: 1281
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2666
@@ -11137,8 +11137,8 @@ order.sup_indep:
   mathlib4_pr: 1627
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2662
@@ -12469,8 +12469,8 @@ topology.homeomorph:
   mathlib4_pr: 2004
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2669
