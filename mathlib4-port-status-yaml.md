@@ -3016,7 +3016,17 @@ category_theory.adjunction.fully_faithful:
 category_theory.adjunction.lifting:
   ported: false
 category_theory.adjunction.limits:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Adjunction/Limits.lean
+  mathlib4_pr: 2683
   ported: false
+  source:
+    commit: 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
+    repo: leanprover-community/mathlib
 category_theory.adjunction.mates:
   mathlib4_file: Mathlib/CategoryTheory/Adjunction/Mates.lean
   mathlib4_pr: 2455
