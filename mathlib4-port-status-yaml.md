@@ -2141,14 +2141,9 @@ algebra.star.chsh:
 algebra.star.free:
   ported: false
 algebra.star.module:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Star/Module.lean
   mathlib4_pr: 2441
-  ported: false
+  ported: true
   source:
     commit: 09d7fe375d1f63d17cf6b2aa4b413ab3e6ec49df
     repo: leanprover-community/mathlib
