@@ -6922,16 +6922,9 @@ data.nat.parity:
 data.nat.part_enat:
   mathlib4_file: Mathlib/Data/Nat/PartENat.lean
   mathlib4_pr: 1892
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2670
   ported: true
   source:
-    commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+    commit: 114ff8a4a7935cb7531062200bff375e7b1d6d85
     repo: leanprover-community/mathlib
 data.nat.periodic:
   mathlib4_file: Mathlib/Data/Nat/Periodic.lean
