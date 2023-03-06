@@ -6149,15 +6149,6 @@ data.list.big_operators.basic:
 data.list.big_operators.lemmas:
   mathlib4_file: Mathlib/Data/List/BigOperators/Lemmas.lean
   mathlib4_pr: 1423
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: acff3f
-      name: easy
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2665
   ported: true
   source:
     commit: 940d371319c6658e526349d2c3e1daeeabfae0fd
@@ -9016,13 +9007,6 @@ group_theory.submonoid.membership:
 group_theory.submonoid.operations:
   mathlib4_file: Mathlib/GroupTheory/Submonoid/Operations.lean
   mathlib4_pr: 1281
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2666
   ported: true
   source:
     commit: ba2245edf0c8bb155f1569fd9b9492a9b384cde6
