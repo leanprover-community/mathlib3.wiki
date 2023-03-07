@@ -11942,14 +11942,9 @@ topology.algebra.infinite_sum.order:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
     repo: leanprover-community/mathlib
 topology.algebra.infinite_sum.real:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Algebra/InfiniteSum/Real.lean
   mathlib4_pr: 2673
-  ported: false
+  ported: true
   source:
     commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
     repo: leanprover-community/mathlib
@@ -12456,12 +12451,9 @@ topology.instances.nat:
     commit: 620af85adf5cd4282f962eb060e6e562e3e0c0ba
     repo: leanprover-community/mathlib
 topology.instances.nnreal:
-  labels:
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Topology/Instances/NNReal.lean
-  mathlib4_pr: 2674
-  ported: false
+  mathlib4_pr: 2672
+  ported: true
   source:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
     repo: leanprover-community/mathlib

@@ -2711,7 +2711,7 @@ topology.algebra.group_with_zero: Yes mathlib4#2288 c10e724be91096453ee3db13862b
 topology.algebra.infinite_sum.basic: Yes mathlib4#2500 32253a1a1071173b33dc7d6a218cf722c6feb514
 topology.algebra.infinite_sum.module: 'No'
 topology.algebra.infinite_sum.order: Yes mathlib4#2644 32253a1a1071173b33dc7d6a218cf722c6feb514
-topology.algebra.infinite_sum.real: No mathlib4#2673 9a59dcb7a2d06bf55da57b9030169219980660cd
+topology.algebra.infinite_sum.real: Yes mathlib4#2673 9a59dcb7a2d06bf55da57b9030169219980660cd
 topology.algebra.infinite_sum.ring: Yes mathlib4#2640 9a59dcb7a2d06bf55da57b9030169219980660cd
 topology.algebra.localization: 'No'
 topology.algebra.module.basic: 'No'
@@ -2829,7 +2829,7 @@ topology.instances.int: Yes mathlib4#2612 70fd9563a21e7b963887c9360bd29b2393e622
 topology.instances.irrational: 'No'
 topology.instances.matrix: 'No'
 topology.instances.nat: Yes mathlib4#2616 620af85adf5cd4282f962eb060e6e562e3e0c0ba
-topology.instances.nnreal: No mathlib4#2674 32253a1a1071173b33dc7d6a218cf722c6feb514
+topology.instances.nnreal: Yes mathlib4#2672 32253a1a1071173b33dc7d6a218cf722c6feb514
 topology.instances.rat: Yes mathlib4#2643 560891c425c743b1a25d4f8447cce6dd60947c1a
 topology.instances.rat_lemmas: 'No'
 topology.instances.real: Yes mathlib4#2633 9a59dcb7a2d06bf55da57b9030169219980660cd
