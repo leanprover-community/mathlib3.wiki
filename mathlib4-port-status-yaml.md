@@ -3774,7 +3774,17 @@ category_theory.limits.shapes.equalizers:
     commit: 4698e35ca56a0d4fa53aa5639c3364e0a77f4eba
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.equivalence:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Equivalence.lean
+  mathlib4_pr: 2694
   ported: false
+  source:
+    commit: ea74dc9f981009c33b9971f3389509a88c95cf07
+    repo: leanprover-community/mathlib
 category_theory.limits.shapes.finite_limits:
   labels:
   - color: 1d76db
