@@ -2982,6 +2982,8 @@ category_theory.adjunction.comma:
     name: help wanted
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Adjunction/Comma.lean
   mathlib4_pr: 2591
   ported: false
@@ -2989,14 +2991,9 @@ category_theory.adjunction.comma:
     commit: 8a318021995877a44630c898d0b2bc376fceef3b
     repo: leanprover-community/mathlib
 category_theory.adjunction.evaluation:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Adjunction/Evaluation.lean
   mathlib4_pr: 2698
-  ported: false
+  ported: true
   source:
     commit: 937c692d73f5130c7fecd3fd32e81419f4e04eb7
     repo: leanprover-community/mathlib
@@ -3218,14 +3215,9 @@ category_theory.comma:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
 category_theory.concrete_category.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/ConcreteCategory/Basic.lean
   mathlib4_pr: 2619
-  ported: false
+  ported: true
   source:
     commit: 05b820ec79b3c98a7dbf1cb32e181584166da2ca
     repo: leanprover-community/mathlib
@@ -3530,14 +3522,9 @@ category_theory.limits.cones:
 category_theory.limits.connected:
   ported: false
 category_theory.limits.constructions.binary_products:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/BinaryProducts.lean
   mathlib4_pr: 2699
-  ported: false
+  ported: true
   source:
     commit: 3424a5932a77dcec2c177ce7d805acace6149299
     repo: leanprover-community/mathlib
@@ -3586,14 +3573,9 @@ category_theory.limits.creates:
 category_theory.limits.essentially_small:
   ported: false
 category_theory.limits.exact_functor:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/ExactFunctor.lean
   mathlib4_pr: 2697
-  ported: false
+  ported: true
   source:
     commit: 9fc53308a90fac244ac715308e1f9c969e6843a4
     repo: leanprover-community/mathlib
@@ -3791,6 +3773,8 @@ category_theory.limits.shapes.finite_limits:
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.finite_products:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   - color: f99094

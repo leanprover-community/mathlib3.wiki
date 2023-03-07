@@ -814,7 +814,7 @@ category_theory.adhesive: 'No'
 category_theory.adjunction.adjoint_functor_theorems: 'No'
 category_theory.adjunction.basic: Yes mathlib4#2198 d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
 category_theory.adjunction.comma: No mathlib4#2591 8a318021995877a44630c898d0b2bc376fceef3b
-category_theory.adjunction.evaluation: No mathlib4#2698 937c692d73f5130c7fecd3fd32e81419f4e04eb7
+category_theory.adjunction.evaluation: Yes mathlib4#2698 937c692d73f5130c7fecd3fd32e81419f4e04eb7
 category_theory.adjunction.fully_faithful: Yes mathlib4#2418 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
 category_theory.adjunction.lifting: 'No'
 category_theory.adjunction.limits: Yes mathlib4#2683 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
@@ -861,7 +861,7 @@ category_theory.closed.zero: 'No'
 category_theory.cofiltered_system: 'No'
 category_theory.comm_sq: Yes mathlib4#2322 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.comma: Yes mathlib4#2260 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
-category_theory.concrete_category.basic: No mathlib4#2619 05b820ec79b3c98a7dbf1cb32e181584166da2ca
+category_theory.concrete_category.basic: Yes mathlib4#2619 05b820ec79b3c98a7dbf1cb32e181584166da2ca
 category_theory.concrete_category.bundled: Yes mathlib4#514 a148d797a1094ab554ad4183a4ad6f130358ef64
 category_theory.concrete_category.bundled_hom: 'No'
 category_theory.concrete_category.elementwise: 'No'
@@ -927,7 +927,7 @@ category_theory.limits.concrete_category: 'No'
 category_theory.limits.cone_category: 'No'
 category_theory.limits.cones: Yes mathlib4#2337 740acc0e6f9adf4423f92a485d0456fc271482da
 category_theory.limits.connected: 'No'
-category_theory.limits.constructions.binary_products: No mathlib4#2699 3424a5932a77dcec2c177ce7d805acace6149299
+category_theory.limits.constructions.binary_products: Yes mathlib4#2699 3424a5932a77dcec2c177ce7d805acace6149299
 category_theory.limits.constructions.epi_mono: Yes mathlib4#2573 f7baecbb54bd0f24f228576f97b1752fc3c9b318
 category_theory.limits.constructions.equalizers: 'No'
 category_theory.limits.constructions.filtered: 'No'
@@ -941,7 +941,7 @@ category_theory.limits.constructions.weakly_initial: 'No'
 category_theory.limits.constructions.zero_objects: 'No'
 category_theory.limits.creates: Yes mathlib4#2646 fe5e4ce6c72d96d77ad40ac832a6e7f8040990bc
 category_theory.limits.essentially_small: 'No'
-category_theory.limits.exact_functor: No mathlib4#2697 9fc53308a90fac244ac715308e1f9c969e6843a4
+category_theory.limits.exact_functor: Yes mathlib4#2697 9fc53308a90fac244ac715308e1f9c969e6843a4
 category_theory.limits.filtered: Yes mathlib4#2541 e4ee4e30418efcb8cf304ba76ad653aeec04ba6e
 category_theory.limits.filtered_colimit_commutes_finite_limit: 'No'
 category_theory.limits.final: 'No'
