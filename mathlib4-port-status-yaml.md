@@ -12967,7 +12967,17 @@ topology.uniform_space.compact_convergence:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
 topology.uniform_space.compare_reals:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/UniformSpace/CompareReals.lean
+  mathlib4_pr: 2702
   ported: false
+  source:
+    commit: e1a7bdeb4fd826b7e71d130d34988f0a2d26a177
+    repo: leanprover-community/mathlib
 topology.uniform_space.complete_separated:
   mathlib4_file: Mathlib/Topology/UniformSpace/CompleteSeparated.lean
   mathlib4_pr: 2063
