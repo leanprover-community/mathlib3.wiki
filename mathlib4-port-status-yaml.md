@@ -3714,8 +3714,6 @@ category_theory.limits.preserves.shapes.products:
     name: mathlib-port
   - color: 06e039
     name: ready-to-merge
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/Products.lean
   mathlib4_pr: 2656
   ported: false
@@ -3885,14 +3883,9 @@ category_theory.limits.shapes.split_coequalizer:
     commit: 024a4231815538ac739f52d08dd20a55da0d6b23
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.strict_initial:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/StrictInitial.lean
   mathlib4_pr: 2695
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
