@@ -3575,7 +3575,17 @@ category_theory.limits.creates:
 category_theory.limits.essentially_small:
   ported: false
 category_theory.limits.exact_functor:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Limits/ExactFunctor.lean
+  mathlib4_pr: 2697
   ported: false
+  source:
+    commit: 9fc53308a90fac244ac715308e1f9c969e6843a4
+    repo: leanprover-community/mathlib
 category_theory.limits.filtered:
   mathlib4_file: Mathlib/CategoryTheory/Limits/Filtered.lean
   mathlib4_pr: 2541
@@ -3701,16 +3711,9 @@ category_theory.limits.preserves.shapes.products:
     commit: 024a4231815538ac739f52d08dd20a55da0d6b23
     repo: leanprover-community/mathlib
 category_theory.limits.preserves.shapes.pullbacks:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/Pullbacks.lean
-  mathlib4_pr: 2619
-  ported: false
+  mathlib4_pr: 2571
+  ported: true
   source:
     commit: f11e306adb9f2a393539d2bb4293bf1b42caa7ac
     repo: leanprover-community/mathlib
