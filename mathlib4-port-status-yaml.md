@@ -9109,10 +9109,10 @@ linear_algebra.affine_space.affine_equiv:
     repo: leanprover-community/mathlib
 linear_algebra.affine_space.affine_map:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/AffineMap.lean
@@ -11889,10 +11889,10 @@ topology.alexandroff:
     repo: leanprover-community/mathlib
 topology.algebra.affine:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/Algebra/Affine.lean
