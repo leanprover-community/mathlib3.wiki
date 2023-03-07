@@ -3560,8 +3560,6 @@ category_theory.limits.constructions.pullbacks:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/Pullbacks.lean
   mathlib4_pr: 2658
   ported: false
@@ -3777,8 +3775,8 @@ category_theory.limits.shapes.equalizers:
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.equivalence:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Equivalence.lean
@@ -3882,8 +3880,6 @@ category_theory.limits.shapes.regular_mono:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/RegularMono.lean
   mathlib4_pr: 2686
   ported: false
