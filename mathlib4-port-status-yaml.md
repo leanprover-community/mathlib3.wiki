@@ -3531,10 +3531,10 @@ category_theory.limits.connected:
   ported: false
 category_theory.limits.constructions.binary_products:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/BinaryProducts.lean
   mathlib4_pr: 2699
   ported: false
