@@ -3532,18 +3532,21 @@ category_theory.limits.cones:
 category_theory.limits.connected:
   ported: false
 category_theory.limits.constructions.binary_products:
-  ported: false
-category_theory.limits.constructions.epi_mono:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
-  mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/EpiMono.lean
-  mathlib4_pr: 2619
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/BinaryProducts.lean
+  mathlib4_pr: 2699
   ported: false
+  source:
+    commit: 3424a5932a77dcec2c177ce7d805acace6149299
+    repo: leanprover-community/mathlib
+category_theory.limits.constructions.epi_mono:
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/EpiMono.lean
+  mathlib4_pr: 2573
+  ported: true
   source:
     commit: f7baecbb54bd0f24f228576f97b1752fc3c9b318
     repo: leanprover-community/mathlib
@@ -3586,8 +3589,8 @@ category_theory.limits.essentially_small:
   ported: false
 category_theory.limits.exact_functor:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/ExactFunctor.lean
@@ -3709,14 +3712,9 @@ category_theory.limits.preserves.shapes.images:
 category_theory.limits.preserves.shapes.kernels:
   ported: false
 category_theory.limits.preserves.shapes.products:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/Products.lean
   mathlib4_pr: 2656
-  ported: false
+  ported: true
   source:
     commit: 024a4231815538ac739f52d08dd20a55da0d6b23
     repo: leanprover-community/mathlib
@@ -4048,10 +4046,10 @@ category_theory.monoidal.linear:
   ported: false
 category_theory.monoidal.natural_transformation:
   labels:
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/NaturalTransformation.lean
   mathlib4_pr: 2466
   ported: false

@@ -927,8 +927,8 @@ category_theory.limits.concrete_category: 'No'
 category_theory.limits.cone_category: 'No'
 category_theory.limits.cones: Yes mathlib4#2337 740acc0e6f9adf4423f92a485d0456fc271482da
 category_theory.limits.connected: 'No'
-category_theory.limits.constructions.binary_products: 'No'
-category_theory.limits.constructions.epi_mono: No mathlib4#2619 f7baecbb54bd0f24f228576f97b1752fc3c9b318
+category_theory.limits.constructions.binary_products: No mathlib4#2699 3424a5932a77dcec2c177ce7d805acace6149299
+category_theory.limits.constructions.epi_mono: Yes mathlib4#2573 f7baecbb54bd0f24f228576f97b1752fc3c9b318
 category_theory.limits.constructions.equalizers: 'No'
 category_theory.limits.constructions.filtered: 'No'
 category_theory.limits.constructions.finite_products_of_binary_products: 'No'
@@ -967,7 +967,7 @@ category_theory.limits.preserves.shapes.biproducts: 'No'
 category_theory.limits.preserves.shapes.equalizers: Yes mathlib4#2687 4698e35ca56a0d4fa53aa5639c3364e0a77f4eba
 category_theory.limits.preserves.shapes.images: 'No'
 category_theory.limits.preserves.shapes.kernels: 'No'
-category_theory.limits.preserves.shapes.products: No mathlib4#2656 024a4231815538ac739f52d08dd20a55da0d6b23
+category_theory.limits.preserves.shapes.products: Yes mathlib4#2656 024a4231815538ac739f52d08dd20a55da0d6b23
 category_theory.limits.preserves.shapes.pullbacks: Yes mathlib4#2571 f11e306adb9f2a393539d2bb4293bf1b42caa7ac
 category_theory.limits.preserves.shapes.terminal: Yes mathlib4#2579 bbe25d4d92565a5fd773e52e041a90387eee3c93
 category_theory.limits.preserves.shapes.zero: No mathlib4#2676 bbe25d4d92565a5fd773e52e041a90387eee3c93
