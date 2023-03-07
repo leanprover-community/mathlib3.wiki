@@ -3695,8 +3695,6 @@ category_theory.limits.preserves.shapes.kernels:
   ported: false
 category_theory.limits.preserves.shapes.products:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   - color: f99094
@@ -3938,16 +3936,9 @@ category_theory.limits.shapes.zero_morphisms:
     commit: f7707875544ef1f81b32cb68c79e0e24e45a0e76
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.zero_objects:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/ZeroObjects.lean
-  mathlib4_pr: 2676
-  ported: false
+  mathlib4_pr: 2594
+  ported: true
   source:
     commit: 74333bd53d25b6809203a2bfae80eea5fc1fc076
     repo: leanprover-community/mathlib
@@ -4272,14 +4263,9 @@ category_theory.sites.sheaf_of_types:
 category_theory.sites.sheafification:
   ported: false
 category_theory.sites.sieves:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Sites/Sieves.lean
   mathlib4_pr: 2691
-  ported: false
+  ported: true
   source:
     commit: 239d882c4fb58361ee8b3b39fb2091320edef10a
     repo: leanprover-community/mathlib

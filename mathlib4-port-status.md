@@ -1001,7 +1001,7 @@ category_theory.limits.shapes.types: 'No'
 category_theory.limits.shapes.wide_equalizers: 'No'
 category_theory.limits.shapes.wide_pullbacks: Yes mathlib4#2453 f187f1074fa1857c94589cc653c786cadc4c35ff
 category_theory.limits.shapes.zero_morphisms: No mathlib4#2676 f7707875544ef1f81b32cb68c79e0e24e45a0e76
-category_theory.limits.shapes.zero_objects: No mathlib4#2676 74333bd53d25b6809203a2bfae80eea5fc1fc076
+category_theory.limits.shapes.zero_objects: Yes mathlib4#2594 74333bd53d25b6809203a2bfae80eea5fc1fc076
 category_theory.limits.small_complete: 'No'
 category_theory.limits.types: 'No'
 category_theory.limits.unit: Yes mathlib4#2597 c85d2ff93210de84373ab4c9c6dba2b78494961e
@@ -1112,7 +1112,7 @@ category_theory.sites.pretopology: 'No'
 category_theory.sites.sheaf: 'No'
 category_theory.sites.sheaf_of_types: 'No'
 category_theory.sites.sheafification: 'No'
-category_theory.sites.sieves: No mathlib4#2691 239d882c4fb58361ee8b3b39fb2091320edef10a
+category_theory.sites.sieves: Yes mathlib4#2691 239d882c4fb58361ee8b3b39fb2091320edef10a
 category_theory.sites.spaces: 'No'
 category_theory.sites.subsheaf: 'No'
 category_theory.sites.surjective: 'No'
