@@ -9067,6 +9067,8 @@ linear_algebra.affine_space.affine_equiv:
     name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/AffineEquiv.lean
   mathlib4_pr: 2692
   ported: false
