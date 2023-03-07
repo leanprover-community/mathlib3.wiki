@@ -3779,20 +3779,24 @@ category_theory.limits.shapes.equivalence:
   ported: false
 category_theory.limits.shapes.finite_limits:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/FiniteLimits.lean
-  mathlib4_pr: 2647
+  mathlib4_pr: 2688
   ported: false
   source:
     commit: c3019c79074b0619edb4b27553a91b2e82242395
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.finite_products:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/FiniteProducts.lean
+  mathlib4_pr: 2688
   ported: false
+  source:
+    commit: ac3ae212f394f508df43e37aa093722fa9b65d31
+    repo: leanprover-community/mathlib
 category_theory.limits.shapes.functor_category:
   ported: false
 category_theory.limits.shapes.images:
@@ -3833,28 +3837,20 @@ category_theory.limits.shapes.normal_mono.equalizers:
   ported: false
 category_theory.limits.shapes.products:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Products.lean
-  mathlib4_pr: 2676
+  mathlib4_pr: 2688
   ported: false
   source:
     commit: e11bafa5284544728bd3b189942e930e0d4701de
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.pullbacks:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Pullbacks.lean
-  mathlib4_pr: 2686
+  mathlib4_pr: 2688
   ported: false
   source:
     commit: 7316286ff2942aa14e540add9058c6b0aa1c8070
