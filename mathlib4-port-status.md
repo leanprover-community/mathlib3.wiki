@@ -980,7 +980,7 @@ category_theory.limits.shapes.diagonal: 'No'
 category_theory.limits.shapes.disjoint_coproduct: Yes mathlib4#2689 c9c9fa15fec7ca18e9ec97306fb8764bfe988a7e
 category_theory.limits.shapes.equalizers: Yes mathlib4#2562 4698e35ca56a0d4fa53aa5639c3364e0a77f4eba
 category_theory.limits.shapes.equivalence: Yes mathlib4#2694 ea74dc9f981009c33b9971f3389509a88c95cf07
-category_theory.limits.shapes.finite_limits: No mathlib4#2688 c3019c79074b0619edb4b27553a91b2e82242395
+category_theory.limits.shapes.finite_limits: Yes mathlib4#2647 c3019c79074b0619edb4b27553a91b2e82242395
 category_theory.limits.shapes.finite_products: No mathlib4#2688 ac3ae212f394f508df43e37aa093722fa9b65d31
 category_theory.limits.shapes.functor_category: 'No'
 category_theory.limits.shapes.images: No mathlib4#2676 563aed347eb59dc4181cb732cda0d124d736eaa3
@@ -1759,7 +1759,7 @@ data.tree: No mathlib4#2587 ed989ff568099019c6533a4d94b27d852a5710d8
 data.two_pointing: Yes mathlib4#984 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 data.typevec: Yes mathlib4#891 39af7d3bf61a98e928812dbc3e16f4ea8b795ca3
 data.ulift: Yes mathlib4#703 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
-data.vector.basic: Yes mathlib4#1633 9003f28797c0664a49e4179487267c494477d853
+data.vector.basic: Yes mathlib4#1633 f694c7dead66f5d4c80f446c796a5aad14707f0e
 data.vector.mem: Yes mathlib4#1697 509de852e1de55e1efa8eacfa11df0823f26f226
 data.vector.zip: Yes mathlib4#1705 1126441d6bccf98c81214a0780c73d499f6721fe
 data.vector3: No mathlib4#1204 207cfac9fcd06138865b5d04f7091e46d9320432
@@ -2847,7 +2847,7 @@ topology.locally_constant.basic: Yes mathlib4#2141 0a0ec35061ed9960bf0e7ffb0335f
 topology.locally_finite: Yes mathlib4#1877 f2ce6086713c78a7f880485f7917ea547a215982
 topology.maps: Yes mathlib4#1873 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.metric_space.algebra: Yes mathlib4#2660 14d34b71b6d896b6e5f1ba2ec9124b9cd1f90fca
-topology.metric_space.antilipschitz: No mathlib4#2675 97f079b7e89566de3a1143f887713667328c38ba
+topology.metric_space.antilipschitz: Yes mathlib4#2635 97f079b7e89566de3a1143f887713667328c38ba
 topology.metric_space.baire: 'No'
 topology.metric_space.basic: Yes mathlib4#2425 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
 topology.metric_space.cau_seq_filter: 'No'

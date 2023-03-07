@@ -3219,10 +3219,10 @@ category_theory.comma:
     repo: leanprover-community/mathlib
 category_theory.concrete_category.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/ConcreteCategory/Basic.lean
   mathlib4_pr: 2619
   ported: false
@@ -3783,23 +3783,14 @@ category_theory.limits.shapes.equivalence:
     commit: ea74dc9f981009c33b9971f3389509a88c95cf07
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.finite_limits:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/FiniteLimits.lean
-  mathlib4_pr: 2688
-  ported: false
+  mathlib4_pr: 2647
+  ported: true
   source:
     commit: c3019c79074b0619edb4b27553a91b2e82242395
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.finite_products:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   - color: f99094
@@ -8236,16 +8227,9 @@ data.ulift:
 data.vector.basic:
   mathlib4_file: Mathlib/Data/Vector/Basic.lean
   mathlib4_pr: 1633
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2659
   ported: true
   source:
-    commit: 9003f28797c0664a49e4179487267c494477d853
+    commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
     repo: leanprover-community/mathlib
 data.vector.mem:
   mathlib4_file: Mathlib/Data/Vector/Mem.lean
@@ -12583,12 +12567,9 @@ topology.metric_space.algebra:
     commit: 14d34b71b6d896b6e5f1ba2ec9124b9cd1f90fca
     repo: leanprover-community/mathlib
 topology.metric_space.antilipschitz:
-  labels:
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Topology/MetricSpace/Antilipschitz.lean
-  mathlib4_pr: 2675
-  ported: false
+  mathlib4_pr: 2635
+  ported: true
   source:
     commit: 97f079b7e89566de3a1143f887713667328c38ba
     repo: leanprover-community/mathlib
