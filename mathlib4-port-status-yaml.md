@@ -12183,7 +12183,12 @@ topology.algebra.valuation:
 topology.algebra.valued_field:
   ported: false
 topology.algebra.with_zero_topology:
+  mathlib4_file: Mathlib/Topology/Algebra/WithZeroTopology.lean
+  mathlib4_pr: 2703
   ported: false
+  source:
+    commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
+    repo: leanprover-community/mathlib
 topology.bases:
   mathlib4_file: Mathlib/Topology/Bases.lean
   mathlib4_pr: 1910

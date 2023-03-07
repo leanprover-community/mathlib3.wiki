@@ -2763,7 +2763,7 @@ topology.algebra.uniform_mul_action: Yes mathlib4#2499 70fd9563a21e7b963887c9360
 topology.algebra.uniform_ring: 'No'
 topology.algebra.valuation: 'No'
 topology.algebra.valued_field: 'No'
-topology.algebra.with_zero_topology: 'No'
+topology.algebra.with_zero_topology: No mathlib4#2703 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 topology.bases: Yes mathlib4#1910 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.basic: Yes mathlib4#1826 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.bornology.basic: Yes mathlib4#1822 8631e2d5ea77f6c13054d9151d82b83069680cb1
