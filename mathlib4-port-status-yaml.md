@@ -3596,10 +3596,10 @@ category_theory.limits.fubini:
   ported: false
 category_theory.limits.full_subcategory:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/FullSubcategory.lean
   mathlib4_pr: 2690
   ported: false
@@ -6159,8 +6159,8 @@ data.list.basic:
   mathlib4_pr: null
   mathlib4_sync_prs:
   - labels:
-    - color: f9d0c4
-      name: awaiting-author
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 2469
@@ -9102,8 +9102,8 @@ linear_algebra.affine_space.affine_equiv:
   ported: false
 linear_algebra.affine_space.affine_map:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/AffineMap.lean
