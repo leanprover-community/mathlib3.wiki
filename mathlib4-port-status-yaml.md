@@ -3773,10 +3773,10 @@ category_theory.limits.shapes.equalizers:
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.equivalence:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Equivalence.lean
   mathlib4_pr: 2694
   ported: false
@@ -3867,10 +3867,10 @@ category_theory.limits.shapes.reflexive:
   ported: false
 category_theory.limits.shapes.regular_mono:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/RegularMono.lean
   mathlib4_pr: 2686
   ported: false
@@ -3886,8 +3886,8 @@ category_theory.limits.shapes.split_coequalizer:
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.strict_initial:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/StrictInitial.lean
