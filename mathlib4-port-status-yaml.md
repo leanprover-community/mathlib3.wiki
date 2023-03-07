@@ -3595,14 +3595,9 @@ category_theory.limits.final:
 category_theory.limits.fubini:
   ported: false
 category_theory.limits.full_subcategory:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/FullSubcategory.lean
   mathlib4_pr: 2690
-  ported: false
+  ported: true
   source:
     commit: fe5e4ce6c72d96d77ad40ac832a6e7f8040990bc
     repo: leanprover-community/mathlib
@@ -9099,15 +9094,25 @@ lean_core.data.vector:
 linear_algebra.adic_completion:
   ported: false
 linear_algebra.affine_space.affine_equiv:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/AffineEquiv.lean
+  mathlib4_pr: 2692
   ported: false
+  source:
+    commit: 2705404e701abc6b3127da906f40bae062a169c9
+    repo: leanprover-community/mathlib
 linear_algebra.affine_space.affine_map:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/AffineMap.lean
-  mathlib4_pr: 2570
+  mathlib4_pr: 2692
   ported: false
   source:
     commit: 9003f28797c0664a49e4179487267c494477d853

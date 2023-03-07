@@ -946,7 +946,7 @@ category_theory.limits.filtered: Yes mathlib4#2541 e4ee4e30418efcb8cf304ba76ad65
 category_theory.limits.filtered_colimit_commutes_finite_limit: 'No'
 category_theory.limits.final: 'No'
 category_theory.limits.fubini: 'No'
-category_theory.limits.full_subcategory: No mathlib4#2690 fe5e4ce6c72d96d77ad40ac832a6e7f8040990bc
+category_theory.limits.full_subcategory: Yes mathlib4#2690 fe5e4ce6c72d96d77ad40ac832a6e7f8040990bc
 category_theory.limits.functor_category: Yes mathlib4#2380 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
 category_theory.limits.has_limits: Yes mathlib4#2368 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 category_theory.limits.is_limit: Yes mathlib4#2354 740acc0e6f9adf4423f92a485d0456fc271482da
@@ -1950,8 +1950,8 @@ lean_core.data.buffer.parser: 'No'
 lean_core.data.dlist: No Waiting on tactic abstract
 lean_core.data.vector: Yes mathlib4#834 _
 linear_algebra.adic_completion: 'No'
-linear_algebra.affine_space.affine_equiv: 'No'
-linear_algebra.affine_space.affine_map: No mathlib4#2570 9003f28797c0664a49e4179487267c494477d853
+linear_algebra.affine_space.affine_equiv: No mathlib4#2692 2705404e701abc6b3127da906f40bae062a169c9
+linear_algebra.affine_space.affine_map: No mathlib4#2692 9003f28797c0664a49e4179487267c494477d853
 linear_algebra.affine_space.affine_subspace: 'No'
 linear_algebra.affine_space.basic: Yes mathlib4#2165 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 linear_algebra.affine_space.basis: 'No'
