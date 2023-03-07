@@ -3000,17 +3000,7 @@ category_theory.adjunction.fully_faithful:
 category_theory.adjunction.lifting:
   ported: false
 category_theory.adjunction.limits:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/CategoryTheory/Adjunction/Limits.lean
-  mathlib4_pr: 2683
   ported: false
-  source:
-    commit: 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
-    repo: leanprover-community/mathlib
 category_theory.adjunction.mates:
   mathlib4_file: Mathlib/CategoryTheory/Adjunction/Mates.lean
   mathlib4_pr: 2455
@@ -3685,17 +3675,7 @@ category_theory.limits.preserves.shapes.binary_products:
 category_theory.limits.preserves.shapes.biproducts:
   ported: false
 category_theory.limits.preserves.shapes.equalizers:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/Equalizers.lean
-  mathlib4_pr: 2687
   ported: false
-  source:
-    commit: 4698e35ca56a0d4fa53aa5639c3364e0a77f4eba
-    repo: leanprover-community/mathlib
 category_theory.limits.preserves.shapes.images:
   ported: false
 category_theory.limits.preserves.shapes.kernels:
