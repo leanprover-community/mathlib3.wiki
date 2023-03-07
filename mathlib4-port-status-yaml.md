@@ -3852,16 +3852,9 @@ category_theory.limits.shapes.normal_mono.basic:
 category_theory.limits.shapes.normal_mono.equalizers:
   ported: false
 category_theory.limits.shapes.products:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Products.lean
-  mathlib4_pr: 2688
-  ported: false
+  mathlib4_pr: 2564
+  ported: true
   source:
     commit: e11bafa5284544728bd3b189942e930e0d4701de
     repo: leanprover-community/mathlib

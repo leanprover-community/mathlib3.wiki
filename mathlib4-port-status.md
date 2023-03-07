@@ -989,7 +989,7 @@ category_theory.limits.shapes.kernels: No mathlib4#2676 956af7c76589f444f2e13139
 category_theory.limits.shapes.multiequalizer: 'No'
 category_theory.limits.shapes.normal_mono.basic: 'No'
 category_theory.limits.shapes.normal_mono.equalizers: 'No'
-category_theory.limits.shapes.products: No mathlib4#2688 e11bafa5284544728bd3b189942e930e0d4701de
+category_theory.limits.shapes.products: Yes mathlib4#2564 e11bafa5284544728bd3b189942e930e0d4701de
 category_theory.limits.shapes.pullbacks: Yes mathlib4#2522 7316286ff2942aa14e540add9058c6b0aa1c8070
 category_theory.limits.shapes.reflexive: 'No'
 category_theory.limits.shapes.regular_mono: No mathlib4#2686 239d882c4fb58361ee8b3b39fb2091320edef10a
