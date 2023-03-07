@@ -3555,14 +3555,9 @@ category_theory.limits.constructions.over.default:
 category_theory.limits.constructions.over.products:
   ported: false
 category_theory.limits.constructions.pullbacks:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/Pullbacks.lean
   mathlib4_pr: 2658
-  ported: false
+  ported: true
   source:
     commit: cd7a8a184d7c5635e30083eabc4baf5589c30b7a
     repo: leanprover-community/mathlib
