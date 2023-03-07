@@ -3556,10 +3556,10 @@ category_theory.limits.constructions.over.products:
   ported: false
 category_theory.limits.constructions.pullbacks:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/Pullbacks.lean
   mathlib4_pr: 2658
   ported: false
