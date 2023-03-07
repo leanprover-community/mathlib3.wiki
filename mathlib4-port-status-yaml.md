@@ -3837,14 +3837,10 @@ category_theory.limits.shapes.products:
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.pullbacks:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Pullbacks.lean
-  mathlib4_pr: 2676
+  mathlib4_pr: 2686
   ported: false
   source:
     commit: 7316286ff2942aa14e540add9058c6b0aa1c8070
@@ -3852,7 +3848,15 @@ category_theory.limits.shapes.pullbacks:
 category_theory.limits.shapes.reflexive:
   ported: false
 category_theory.limits.shapes.regular_mono:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/RegularMono.lean
+  mathlib4_pr: 2686
   ported: false
+  source:
+    commit: 239d882c4fb58361ee8b3b39fb2091320edef10a
+    repo: leanprover-community/mathlib
 category_theory.limits.shapes.split_coequalizer:
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/SplitCoequalizer.lean
   mathlib4_pr: 2655
