@@ -3596,6 +3596,8 @@ category_theory.limits.fubini:
   ported: false
 category_theory.limits.full_subcategory:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/FullSubcategory.lean
@@ -9125,6 +9127,8 @@ linear_algebra.affine_space.independent:
 linear_algebra.affine_space.matrix:
   ported: false
 linear_algebra.affine_space.midpoint:
+  ported: false
+linear_algebra.affine_space.midpoint_zero:
   ported: false
 linear_algebra.affine_space.ordered:
   ported: false
