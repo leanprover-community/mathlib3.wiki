@@ -3000,7 +3000,12 @@ category_theory.adjunction.fully_faithful:
 category_theory.adjunction.lifting:
   ported: false
 category_theory.adjunction.limits:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Adjunction/Limits.lean
+  mathlib4_pr: 2683
+  ported: true
+  source:
+    commit: 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
+    repo: leanprover-community/mathlib
 category_theory.adjunction.mates:
   mathlib4_file: Mathlib/CategoryTheory/Adjunction/Mates.lean
   mathlib4_pr: 2455
@@ -3551,8 +3556,6 @@ category_theory.limits.constructions.over.products:
   ported: false
 category_theory.limits.constructions.pullbacks:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   - color: f99094
@@ -3675,7 +3678,12 @@ category_theory.limits.preserves.shapes.binary_products:
 category_theory.limits.preserves.shapes.biproducts:
   ported: false
 category_theory.limits.preserves.shapes.equalizers:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/Equalizers.lean
+  mathlib4_pr: 2687
+  ported: true
+  source:
+    commit: 4698e35ca56a0d4fa53aa5639c3364e0a77f4eba
+    repo: leanprover-community/mathlib
 category_theory.limits.preserves.shapes.images:
   ported: false
 category_theory.limits.preserves.shapes.kernels:
@@ -3832,14 +3840,9 @@ category_theory.limits.shapes.products:
     commit: e11bafa5284544728bd3b189942e930e0d4701de
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.pullbacks:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Pullbacks.lean
-  mathlib4_pr: 2688
-  ported: false
+  mathlib4_pr: 2522
+  ported: true
   source:
     commit: 7316286ff2942aa14e540add9058c6b0aa1c8070
     repo: leanprover-community/mathlib
@@ -3847,8 +3850,6 @@ category_theory.limits.shapes.reflexive:
   ported: false
 category_theory.limits.shapes.regular_mono:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   - color: f99094
