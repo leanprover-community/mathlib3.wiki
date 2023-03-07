@@ -814,7 +814,7 @@ category_theory.adhesive: 'No'
 category_theory.adjunction.adjoint_functor_theorems: 'No'
 category_theory.adjunction.basic: Yes mathlib4#2198 d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
 category_theory.adjunction.comma: No mathlib4#2591 8a318021995877a44630c898d0b2bc376fceef3b
-category_theory.adjunction.evaluation: 'No'
+category_theory.adjunction.evaluation: No mathlib4#2698 937c692d73f5130c7fecd3fd32e81419f4e04eb7
 category_theory.adjunction.fully_faithful: Yes mathlib4#2418 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
 category_theory.adjunction.lifting: 'No'
 category_theory.adjunction.limits: Yes mathlib4#2683 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a

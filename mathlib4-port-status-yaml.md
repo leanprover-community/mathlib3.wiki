@@ -2989,7 +2989,17 @@ category_theory.adjunction.comma:
     commit: 8a318021995877a44630c898d0b2bc376fceef3b
     repo: leanprover-community/mathlib
 category_theory.adjunction.evaluation:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Adjunction/Evaluation.lean
+  mathlib4_pr: 2698
   ported: false
+  source:
+    commit: 937c692d73f5130c7fecd3fd32e81419f4e04eb7
+    repo: leanprover-community/mathlib
 category_theory.adjunction.fully_faithful:
   mathlib4_file: Mathlib/CategoryTheory/Adjunction/FullyFaithful.lean
   mathlib4_pr: 2418
@@ -3700,10 +3710,12 @@ category_theory.limits.preserves.shapes.kernels:
   ported: false
 category_theory.limits.preserves.shapes.products:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/Products.lean
   mathlib4_pr: 2656
   ported: false
@@ -3874,10 +3886,10 @@ category_theory.limits.shapes.split_coequalizer:
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.strict_initial:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/StrictInitial.lean
   mathlib4_pr: 2695
   ported: false
