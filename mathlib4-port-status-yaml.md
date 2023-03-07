@@ -3690,10 +3690,10 @@ category_theory.limits.preserves.shapes.kernels:
   ported: false
 category_theory.limits.preserves.shapes.products:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/Products.lean
   mathlib4_pr: 2656
   ported: false
