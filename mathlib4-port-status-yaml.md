@@ -9097,6 +9097,8 @@ linear_algebra.affine_space.affine_equiv:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/AffineEquiv.lean
@@ -9112,7 +9114,7 @@ linear_algebra.affine_space.affine_map:
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/AffineMap.lean
-  mathlib4_pr: 2692
+  mathlib4_pr: 2693
   ported: false
   source:
     commit: 9003f28797c0664a49e4179487267c494477d853
@@ -11884,7 +11886,17 @@ topology.alexandroff:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
 topology.algebra.affine:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Algebra/Affine.lean
+  mathlib4_pr: 2693
   ported: false
+  source:
+    commit: 717c073262cd9d59b1a1dcda7e8ab570c5b63370
+    repo: leanprover-community/mathlib
 topology.algebra.algebra:
   ported: false
 topology.algebra.const_mul_action:

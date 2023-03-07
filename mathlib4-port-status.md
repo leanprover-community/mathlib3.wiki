@@ -1951,7 +1951,7 @@ lean_core.data.dlist: No Waiting on tactic abstract
 lean_core.data.vector: Yes mathlib4#834 _
 linear_algebra.adic_completion: 'No'
 linear_algebra.affine_space.affine_equiv: No mathlib4#2692 2705404e701abc6b3127da906f40bae062a169c9
-linear_algebra.affine_space.affine_map: No mathlib4#2692 9003f28797c0664a49e4179487267c494477d853
+linear_algebra.affine_space.affine_map: No mathlib4#2693 9003f28797c0664a49e4179487267c494477d853
 linear_algebra.affine_space.affine_subspace: 'No'
 linear_algebra.affine_space.basic: Yes mathlib4#2165 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 linear_algebra.affine_space.basis: 'No'
@@ -2696,7 +2696,7 @@ testing.slim_check.sampleable: 'No'
 testing.slim_check.testable: 'No'
 topology.G_delta: Yes mathlib4#2064 b363547b3113d350d053abdf2884e9850a56b205
 topology.alexandroff: Yes mathlib4#2229 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
-topology.algebra.affine: 'No'
+topology.algebra.affine: No mathlib4#2693 717c073262cd9d59b1a1dcda7e8ab570c5b63370
 topology.algebra.algebra: 'No'
 topology.algebra.const_mul_action: Yes mathlib4#2012 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 topology.algebra.constructions: Yes mathlib4#2011 c10e724be91096453ee3db13862b9fb9a992fef2
