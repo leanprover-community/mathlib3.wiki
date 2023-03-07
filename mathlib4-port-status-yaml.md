@@ -11349,7 +11349,17 @@ ring_theory.ideal.minimal_prime:
 ring_theory.ideal.norm:
   ported: false
 ring_theory.ideal.operations:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Ideal/Operations.lean
+  mathlib4_pr: 2701
   ported: false
+  source:
+    commit: e7f0ddbf65bd7181a85edb74b64bdc35ba4bdc74
+    repo: leanprover-community/mathlib
 ring_theory.ideal.over:
   ported: false
 ring_theory.ideal.prod:
