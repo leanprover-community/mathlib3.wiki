@@ -3765,17 +3765,7 @@ category_theory.limits.shapes.concrete_category:
 category_theory.limits.shapes.diagonal:
   ported: false
 category_theory.limits.shapes.disjoint_coproduct:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/DisjointCoproduct.lean
-  mathlib4_pr: 2689
   ported: false
-  source:
-    commit: c9c9fa15fec7ca18e9ec97306fb8764bfe988a7e
-    repo: leanprover-community/mathlib
 category_theory.limits.shapes.equalizers:
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Equalizers.lean
   mathlib4_pr: 2562
@@ -4269,7 +4259,17 @@ category_theory.sites.sheaf_of_types:
 category_theory.sites.sheafification:
   ported: false
 category_theory.sites.sieves:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Sites/Sieves.lean
+  mathlib4_pr: 2691
   ported: false
+  source:
+    commit: 239d882c4fb58361ee8b3b39fb2091320edef10a
+    repo: leanprover-community/mathlib
 category_theory.sites.spaces:
   ported: false
 category_theory.sites.subsheaf:

@@ -977,7 +977,7 @@ category_theory.limits.shapes.biproducts: 'No'
 category_theory.limits.shapes.comm_sq: 'No'
 category_theory.limits.shapes.concrete_category: 'No'
 category_theory.limits.shapes.diagonal: 'No'
-category_theory.limits.shapes.disjoint_coproduct: No mathlib4#2689 c9c9fa15fec7ca18e9ec97306fb8764bfe988a7e
+category_theory.limits.shapes.disjoint_coproduct: 'No'
 category_theory.limits.shapes.equalizers: Yes mathlib4#2562 4698e35ca56a0d4fa53aa5639c3364e0a77f4eba
 category_theory.limits.shapes.equivalence: 'No'
 category_theory.limits.shapes.finite_limits: No mathlib4#2688 c3019c79074b0619edb4b27553a91b2e82242395
@@ -1112,7 +1112,7 @@ category_theory.sites.pretopology: 'No'
 category_theory.sites.sheaf: 'No'
 category_theory.sites.sheaf_of_types: 'No'
 category_theory.sites.sheafification: 'No'
-category_theory.sites.sieves: 'No'
+category_theory.sites.sieves: No mathlib4#2691 239d882c4fb58361ee8b3b39fb2091320edef10a
 category_theory.sites.spaces: 'No'
 category_theory.sites.subsheaf: 'No'
 category_theory.sites.surjective: 'No'
