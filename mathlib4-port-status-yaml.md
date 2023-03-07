@@ -3001,10 +3001,10 @@ category_theory.adjunction.lifting:
   ported: false
 category_theory.adjunction.limits:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Adjunction/Limits.lean
   mathlib4_pr: 2683
   ported: false
@@ -3686,10 +3686,10 @@ category_theory.limits.preserves.shapes.biproducts:
   ported: false
 category_theory.limits.preserves.shapes.equalizers:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/Equalizers.lean
   mathlib4_pr: 2687
   ported: false
@@ -12559,14 +12559,9 @@ topology.maps:
     commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
     repo: leanprover-community/mathlib
 topology.metric_space.algebra:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/MetricSpace/Algebra.lean
   mathlib4_pr: 2660
-  ported: false
+  ported: true
   source:
     commit: 14d34b71b6d896b6e5f1ba2ec9124b9cd1f90fca
     repo: leanprover-community/mathlib

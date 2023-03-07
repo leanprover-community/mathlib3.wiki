@@ -2845,7 +2845,7 @@ topology.locally_constant.algebra: Yes mathlib4#2592 bcfa726826abd57587355b4b5b7
 topology.locally_constant.basic: Yes mathlib4#2141 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 topology.locally_finite: Yes mathlib4#1877 f2ce6086713c78a7f880485f7917ea547a215982
 topology.maps: Yes mathlib4#1873 bcfa726826abd57587355b4b5b7e78ad6527b7e4
-topology.metric_space.algebra: No mathlib4#2660 14d34b71b6d896b6e5f1ba2ec9124b9cd1f90fca
+topology.metric_space.algebra: Yes mathlib4#2660 14d34b71b6d896b6e5f1ba2ec9124b9cd1f90fca
 topology.metric_space.antilipschitz: No mathlib4#2675 97f079b7e89566de3a1143f887713667328c38ba
 topology.metric_space.baire: 'No'
 topology.metric_space.basic: Yes mathlib4#2425 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
