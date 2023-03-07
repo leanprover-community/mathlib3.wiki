@@ -3787,8 +3787,6 @@ category_theory.limits.shapes.finite_products:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/FiniteProducts.lean
   mathlib4_pr: 2688
   ported: false
@@ -8510,7 +8508,11 @@ geometry.manifold.smooth_manifold_with_corners:
   ported: false
 geometry.manifold.tangent_bundle:
   ported: false
-geometry.manifold.vector_bundle:
+geometry.manifold.vector_bundle.basic:
+  ported: false
+geometry.manifold.vector_bundle.fiberwise_linear:
+  ported: false
+geometry.manifold.vector_bundle.pullback:
   ported: false
 geometry.manifold.whitney_embedding:
   ported: false

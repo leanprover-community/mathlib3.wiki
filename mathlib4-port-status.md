@@ -1855,7 +1855,9 @@ geometry.manifold.mfderiv: 'No'
 geometry.manifold.partition_of_unity: 'No'
 geometry.manifold.smooth_manifold_with_corners: 'No'
 geometry.manifold.tangent_bundle: 'No'
-geometry.manifold.vector_bundle: 'No'
+geometry.manifold.vector_bundle.basic: 'No'
+geometry.manifold.vector_bundle.fiberwise_linear: 'No'
+geometry.manifold.vector_bundle.pullback: 'No'
 geometry.manifold.whitney_embedding: 'No'
 group_theory.abelianization: Yes mathlib4#2215 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 group_theory.archimedean: Yes mathlib4#1856 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
