@@ -3765,7 +3765,12 @@ category_theory.limits.shapes.concrete_category:
 category_theory.limits.shapes.diagonal:
   ported: false
 category_theory.limits.shapes.disjoint_coproduct:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/DisjointCoproduct.lean
+  mathlib4_pr: 2689
+  ported: true
+  source:
+    commit: c9c9fa15fec7ca18e9ec97306fb8764bfe988a7e
+    repo: leanprover-community/mathlib
 category_theory.limits.shapes.equalizers:
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Equalizers.lean
   mathlib4_pr: 2562
