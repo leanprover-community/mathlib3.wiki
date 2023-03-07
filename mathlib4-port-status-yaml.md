@@ -3556,6 +3556,8 @@ category_theory.limits.constructions.over.products:
   ported: false
 category_theory.limits.constructions.pullbacks:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   - color: f99094
@@ -6300,6 +6302,13 @@ data.list.lattice:
 data.list.lemmas:
   mathlib4_file: Mathlib/Data/List/Lemmas.lean
   mathlib4_pr: 1351
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 1870
   ported: true
   source:
     commit: 6d0adfa76594f304b4650d098273d4366edeb61b
