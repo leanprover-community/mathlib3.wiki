@@ -3219,8 +3219,6 @@ category_theory.comma:
     repo: leanprover-community/mathlib
 category_theory.concrete_category.basic:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   - color: f99094
