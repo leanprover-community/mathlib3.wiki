@@ -11352,6 +11352,8 @@ ring_theory.ideal.norm:
   ported: false
 ring_theory.ideal.operations:
   labels:
+  - color: cc317c
+    name: help wanted
   - color: e899cd
     name: WIP
   - color: 006B75
@@ -12970,8 +12972,8 @@ topology.uniform_space.compact_convergence:
     repo: leanprover-community/mathlib
 topology.uniform_space.compare_reals:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/UniformSpace/CompareReals.lean
