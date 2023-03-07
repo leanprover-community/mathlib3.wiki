@@ -2990,8 +2990,8 @@ category_theory.adjunction.comma:
     repo: leanprover-community/mathlib
 category_theory.adjunction.evaluation:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Adjunction/Evaluation.lean
@@ -3587,10 +3587,10 @@ category_theory.limits.essentially_small:
   ported: false
 category_theory.limits.exact_functor:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/ExactFunctor.lean
   mathlib4_pr: 2697
   ported: false
