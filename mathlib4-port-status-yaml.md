@@ -3837,8 +3837,12 @@ category_theory.limits.shapes.products:
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.pullbacks:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Pullbacks.lean
   mathlib4_pr: 2686
   ported: false
@@ -3849,8 +3853,12 @@ category_theory.limits.shapes.reflexive:
   ported: false
 category_theory.limits.shapes.regular_mono:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/RegularMono.lean
   mathlib4_pr: 2686
   ported: false
