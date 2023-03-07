@@ -3878,6 +3878,8 @@ category_theory.limits.shapes.reflexive:
   ported: false
 category_theory.limits.shapes.regular_mono:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   - color: f99094
@@ -3896,7 +3898,17 @@ category_theory.limits.shapes.split_coequalizer:
     commit: 024a4231815538ac739f52d08dd20a55da0d6b23
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.strict_initial:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/StrictInitial.lean
+  mathlib4_pr: 2695
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.limits.shapes.strong_epi:
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/StrongEpi.lean
   mathlib4_pr: 2327
