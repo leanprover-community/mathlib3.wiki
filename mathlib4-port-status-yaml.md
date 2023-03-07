@@ -3764,8 +3764,8 @@ category_theory.limits.shapes.diagonal:
   ported: false
 category_theory.limits.shapes.disjoint_coproduct:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/DisjointCoproduct.lean
