@@ -3595,7 +3595,15 @@ category_theory.limits.final:
 category_theory.limits.fubini:
   ported: false
 category_theory.limits.full_subcategory:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Limits/FullSubcategory.lean
+  mathlib4_pr: 2690
   ported: false
+  source:
+    commit: fe5e4ce6c72d96d77ad40ac832a6e7f8040990bc
+    repo: leanprover-community/mathlib
 category_theory.limits.functor_category:
   mathlib4_file: Mathlib/CategoryTheory/Limits/FunctorCategory.lean
   mathlib4_pr: 2380
@@ -3756,6 +3764,8 @@ category_theory.limits.shapes.diagonal:
   ported: false
 category_theory.limits.shapes.disjoint_coproduct:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/DisjointCoproduct.lean
