@@ -3777,6 +3777,8 @@ category_theory.limits.shapes.finite_products:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/FiniteProducts.lean
   mathlib4_pr: 2688
   ported: false
