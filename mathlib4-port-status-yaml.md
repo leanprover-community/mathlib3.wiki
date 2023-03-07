@@ -3219,10 +3219,10 @@ category_theory.comma:
     repo: leanprover-community/mathlib
 category_theory.concrete_category.basic:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/ConcreteCategory/Basic.lean
   mathlib4_pr: 2619
   ported: false
