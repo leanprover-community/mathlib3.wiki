@@ -11367,6 +11367,8 @@ ring_theory.ideal.prod:
   ported: false
 ring_theory.ideal.quotient:
   labels:
+  - color: ee0701
+    name: bug
   - color: ffee44
     name: awaiting-review
   - color: 006B75
