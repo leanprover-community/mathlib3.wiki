@@ -1297,16 +1297,9 @@ algebra.module.ulift:
     commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
     repo: leanprover-community/mathlib
 algebra.monoid_algebra.basic:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Algebra/MonoidAlgebra/Basic.lean
-  mathlib4_pr: 2645
-  ported: false
+  mathlib4_pr: 2589
+  ported: true
   source:
     commit: 6623e6af705e97002a9054c1c05a980180276fc1
     repo: leanprover-community/mathlib
@@ -3534,14 +3527,9 @@ category_theory.limits.constructions.epi_mono:
     commit: f7baecbb54bd0f24f228576f97b1752fc3c9b318
     repo: leanprover-community/mathlib
 category_theory.limits.constructions.equalizers:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/Equalizers.lean
   mathlib4_pr: 2700
-  ported: false
+  ported: true
   source:
     commit: 3424a5932a77dcec2c177ce7d805acace6149299
     repo: leanprover-community/mathlib
@@ -3630,10 +3618,10 @@ category_theory.limits.is_limit:
     repo: leanprover-community/mathlib
 category_theory.limits.kan_extension:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/KanExtension.lean
   mathlib4_pr: 2601
   ported: false
@@ -3786,14 +3774,9 @@ category_theory.limits.shapes.finite_limits:
     commit: c3019c79074b0619edb4b27553a91b2e82242395
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.finite_products:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/FiniteProducts.lean
-  mathlib4_pr: 2710
-  ported: false
+  mathlib4_pr: 2688
+  ported: true
   source:
     commit: ac3ae212f394f508df43e37aa093722fa9b65d31
     repo: leanprover-community/mathlib
@@ -11857,10 +11840,10 @@ topology.alexandroff:
     repo: leanprover-community/mathlib
 topology.algebra.affine:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Algebra/Affine.lean
   mathlib4_pr: 2693
   ported: false
@@ -12644,8 +12627,8 @@ topology.metric_space.isometric_smul:
     repo: leanprover-community/mathlib
 topology.metric_space.isometry:
   mathlib4_file: Mathlib/Topology/MetricSpace/Isometry.lean
-  mathlib4_pr: 2711
-  ported: false
+  mathlib4_pr: 2651
+  ported: true
   source:
     commit: 832a8ba8f10f11fea99367c469ff802e69a5b8ec
     repo: leanprover-community/mathlib
@@ -13046,14 +13029,9 @@ topology.uniform_space.uniform_embedding:
     commit: 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
     repo: leanprover-community/mathlib
 topology.unit_interval:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/UnitInterval.lean
   mathlib4_pr: 2684
-  ported: false
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib

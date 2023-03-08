@@ -312,7 +312,7 @@ algebra.module.submodule.lattice: Yes mathlib4#1898 f7fc89d5d5ff1db2d1242c7bb0e9
 algebra.module.submodule.pointwise: Yes mathlib4#2285 48085f140e684306f9e7da907cd5932056d1aded
 algebra.module.torsion: 'No'
 algebra.module.ulift: Yes mathlib4#1880 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-algebra.monoid_algebra.basic: No mathlib4#2645 6623e6af705e97002a9054c1c05a980180276fc1
+algebra.monoid_algebra.basic: Yes mathlib4#2589 6623e6af705e97002a9054c1c05a980180276fc1
 algebra.monoid_algebra.degree: 'No'
 algebra.monoid_algebra.grading: 'No'
 algebra.monoid_algebra.no_zero_divisors: 'No'
@@ -929,7 +929,7 @@ category_theory.limits.cones: Yes mathlib4#2337 740acc0e6f9adf4423f92a485d0456fc
 category_theory.limits.connected: 'No'
 category_theory.limits.constructions.binary_products: Yes mathlib4#2699 3424a5932a77dcec2c177ce7d805acace6149299
 category_theory.limits.constructions.epi_mono: Yes mathlib4#2573 f7baecbb54bd0f24f228576f97b1752fc3c9b318
-category_theory.limits.constructions.equalizers: No mathlib4#2700 3424a5932a77dcec2c177ce7d805acace6149299
+category_theory.limits.constructions.equalizers: Yes mathlib4#2700 3424a5932a77dcec2c177ce7d805acace6149299
 category_theory.limits.constructions.filtered: 'No'
 category_theory.limits.constructions.finite_products_of_binary_products: 'No'
 category_theory.limits.constructions.limits_of_products_and_equalizers: 'No'
@@ -981,7 +981,7 @@ category_theory.limits.shapes.disjoint_coproduct: Yes mathlib4#2689 c9c9fa15fec7
 category_theory.limits.shapes.equalizers: Yes mathlib4#2562 4698e35ca56a0d4fa53aa5639c3364e0a77f4eba
 category_theory.limits.shapes.equivalence: Yes mathlib4#2694 ea74dc9f981009c33b9971f3389509a88c95cf07
 category_theory.limits.shapes.finite_limits: Yes mathlib4#2647 c3019c79074b0619edb4b27553a91b2e82242395
-category_theory.limits.shapes.finite_products: No mathlib4#2710 ac3ae212f394f508df43e37aa093722fa9b65d31
+category_theory.limits.shapes.finite_products: Yes mathlib4#2688 ac3ae212f394f508df43e37aa093722fa9b65d31
 category_theory.limits.shapes.functor_category: 'No'
 category_theory.limits.shapes.images: Yes mathlib4#2615 563aed347eb59dc4181cb732cda0d124d736eaa3
 category_theory.limits.shapes.kernel_pair: 'No'
@@ -2867,7 +2867,7 @@ topology.metric_space.hausdorff_distance: 'No'
 topology.metric_space.holder: 'No'
 topology.metric_space.infsep: Yes mathlib4#2613 5316314b553dcf8c6716541851517c1a9715e22b
 topology.metric_space.isometric_smul: No mathlib4#2675 832a8ba8f10f11fea99367c469ff802e69a5b8ec
-topology.metric_space.isometry: No mathlib4#2711 832a8ba8f10f11fea99367c469ff802e69a5b8ec
+topology.metric_space.isometry: Yes mathlib4#2651 832a8ba8f10f11fea99367c469ff802e69a5b8ec
 topology.metric_space.kuratowski: 'No'
 topology.metric_space.lipschitz: Yes mathlib4#2634 f2ce6086713c78a7f880485f7917ea547a215982
 topology.metric_space.metric_separated: Yes mathlib4#2608 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
@@ -2947,7 +2947,7 @@ topology.uniform_space.separation: Yes mathlib4#2014 0c1f285a9f6e608ae2bdffa3f99
 topology.uniform_space.uniform_convergence: Yes mathlib4#2051 2705404e701abc6b3127da906f40bae062a169c9
 topology.uniform_space.uniform_convergence_topology: Yes mathlib4#2159 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 topology.uniform_space.uniform_embedding: Yes mathlib4#2038 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
-topology.unit_interval: No mathlib4#2684 f2ce6086713c78a7f880485f7917ea547a215982
+topology.unit_interval: Yes mathlib4#2684 f2ce6086713c78a7f880485f7917ea547a215982
 topology.urysohns_bounded: 'No'
 topology.urysohns_lemma: 'No'
 topology.vector_bundle.basic: 'No'
