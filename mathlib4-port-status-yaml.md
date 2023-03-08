@@ -3774,7 +3774,15 @@ category_theory.limits.shapes.finite_products:
     commit: ac3ae212f394f508df43e37aa093722fa9b65d31
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.functor_category:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/FunctorCategory.lean
+  mathlib4_pr: 2716
   ported: false
+  source:
+    commit: 024a4231815538ac739f52d08dd20a55da0d6b23
+    repo: leanprover-community/mathlib
 category_theory.limits.shapes.images:
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Images.lean
   mathlib4_pr: 2615
@@ -3856,7 +3864,17 @@ category_theory.limits.shapes.terminal:
 category_theory.limits.shapes.types:
   ported: false
 category_theory.limits.shapes.wide_equalizers:
+  labels:
+  - color: cc317c
+    name: help wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/WideEqualizers.lean
+  mathlib4_pr: 2713
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.limits.shapes.wide_pullbacks:
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/WidePullbacks.lean
   mathlib4_pr: 2453
@@ -4306,6 +4324,8 @@ category_theory.with_terminal:
     name: help wanted
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/WithTerminal.lean
   mathlib4_pr: 2630
   ported: false
@@ -7203,6 +7223,8 @@ data.polynomial.basic:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Data/Polynomial/Basic.lean
   mathlib4_pr: 2645
   ported: false
@@ -7231,6 +7253,8 @@ data.polynomial.coeff:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Data/Polynomial/Coeff.lean
   mathlib4_pr: 2645
   ported: false
@@ -7247,6 +7271,8 @@ data.polynomial.degree.definitions:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Data/Polynomial/Degree/Definitions.lean
   mathlib4_pr: 2645
   ported: false
@@ -7273,6 +7299,8 @@ data.polynomial.eval:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Data/Polynomial/Eval.lean
   mathlib4_pr: 2645
   ported: false
@@ -7295,6 +7323,8 @@ data.polynomial.induction:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Data/Polynomial/Induction.lean
   mathlib4_pr: 2645
   ported: false
@@ -7323,6 +7353,8 @@ data.polynomial.monomial:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Data/Polynomial/Monomial.lean
   mathlib4_pr: 2645
   ported: false
