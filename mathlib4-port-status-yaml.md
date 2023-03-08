@@ -2146,6 +2146,13 @@ algebra.star.prod:
 algebra.star.self_adjoint:
   mathlib4_file: Mathlib/Algebra/Star/SelfAdjoint.lean
   mathlib4_pr: 1860
+  mathlib4_sync_prs:
+  - labels:
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 2719
   ported: true
   source:
     commit: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
