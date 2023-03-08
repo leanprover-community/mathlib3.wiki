@@ -5072,7 +5072,12 @@ data.char:
     commit: c4658a649d216f57e99621708b09dcb3dcccbd23
     repo: leanprover-community/mathlib
 data.complex.basic:
+  mathlib4_file: Mathlib/Data/Complex/Basic.lean
+  mathlib4_pr: 2718
   ported: false
+  source:
+    commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
+    repo: leanprover-community/mathlib
 data.complex.cardinality:
   ported: false
 data.complex.determinant:
