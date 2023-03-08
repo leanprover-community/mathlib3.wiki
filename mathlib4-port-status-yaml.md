@@ -2930,10 +2930,10 @@ category_theory.abelian.homology:
   ported: false
 category_theory.abelian.images:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Images.lean
   mathlib4_pr: 2676
   ported: false
@@ -7260,10 +7260,10 @@ data.polynomial.degree.lemmas:
     repo: leanprover-community/mathlib
 data.polynomial.degree.trailing_degree:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Polynomial/Degree/TrailingDegree.lean
   mathlib4_pr: 2722
   ported: false
