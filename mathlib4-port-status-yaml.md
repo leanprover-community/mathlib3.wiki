@@ -3705,6 +3705,8 @@ category_theory.limits.preserves.shapes.zero:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/Zero.lean
   mathlib4_pr: 2710
   ported: false
@@ -3726,6 +3728,8 @@ category_theory.limits.shapes.biproducts:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Biproducts.lean
   mathlib4_pr: 2710
   ported: false
@@ -3795,6 +3799,8 @@ category_theory.limits.shapes.kernels:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Kernels.lean
   mathlib4_pr: 2710
   ported: false
