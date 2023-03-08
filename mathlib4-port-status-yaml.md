@@ -604,6 +604,8 @@ algebra.free_non_unital_non_assoc_algebra:
   labels:
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/FreeNonUnitalNonAssocAlgebra.lean
   mathlib4_pr: 2642
   ported: false
@@ -7214,7 +7216,13 @@ data.polynomial.basic:
     commit: 1f0096e6caa61e9c849ec2adbd227e960e9dff58
     repo: leanprover-community/mathlib
 data.polynomial.cancel_leads:
+  comment:
+    message: Relies on `compute_degree_le` tactic which is not yet implemented
   labels:
+  - color: cc317c
+    name: help wanted
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Polynomial/CancelLeads.lean
