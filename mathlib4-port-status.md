@@ -316,7 +316,7 @@ algebra.monoid_algebra.basic: Yes mathlib4#2589 6623e6af705e97002a9054c1c05a9801
 algebra.monoid_algebra.degree: 'No'
 algebra.monoid_algebra.grading: 'No'
 algebra.monoid_algebra.no_zero_divisors: 'No'
-algebra.monoid_algebra.support: No mathlib4#2720 16749fc4661828cba18cd0f4e3c5eb66a8e80598
+algebra.monoid_algebra.support: Yes mathlib4#2720 16749fc4661828cba18cd0f4e3c5eb66a8e80598
 algebra.monoid_algebra.to_direct_sum: 'No'
 algebra.ne_zero: Yes mathlib4#557 f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
 algebra.opposites: Yes mathlib4#644 7a89b1aed52bcacbcc4a8ad515e72c5c07268940
@@ -1607,7 +1607,7 @@ data.polynomial.degree.trailing_degree: No mathlib4#2722 302eab4f46abb63de520828
 data.polynomial.denoms_clearable: 'No'
 data.polynomial.derivative: 'No'
 data.polynomial.div: 'No'
-data.polynomial.erase_lead: No mathlib4#2721 fa256f00ce018e7b40e1dc756e403c86680bf448
+data.polynomial.erase_lead: Yes mathlib4#2721 fa256f00ce018e7b40e1dc756e403c86680bf448
 data.polynomial.eval: Yes mathlib4#2645 e064a7bf82ad94c3c17b5128bbd860d1ec34874e
 data.polynomial.expand: 'No'
 data.polynomial.field_division: 'No'
@@ -2418,7 +2418,7 @@ order.ideal: Yes mathlib4#1985 59694bd07f0a39c5beccba34bd9f413a160782bf
 order.initial_seg: Yes mathlib4#1012 8da9e30545433fdd8fe55a0d3da208e5d9263f03
 order.interval: No mathlib4#1272 09597669f02422ed388036273d8848119699c22f
 order.iterate: Yes mathlib4#648 2258b40dacd2942571c8ce136215350c702dc78f
-order.jordan_holder: No mathlib4#2578 91288e351d51b3f0748f0a38faa7613fb0ae2ada
+order.jordan_holder: Yes mathlib4#2578 91288e351d51b3f0748f0a38faa7613fb0ae2ada
 order.lattice: Yes mathlib4#642 d6aad9528ddcac270ed35c6f7b5f1d8af25341d6
 order.lattice_intervals: Yes mathlib4#1070 d012cd09a9b256d870751284dd6a29882b0be105
 order.liminf_limsup: Yes mathlib4#2078 4c19a16e4b705bf135cf9a80ac18fcc99c438514

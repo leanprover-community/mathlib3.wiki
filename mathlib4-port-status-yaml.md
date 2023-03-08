@@ -1308,18 +1308,9 @@ algebra.monoid_algebra.grading:
 algebra.monoid_algebra.no_zero_divisors:
   ported: false
 algebra.monoid_algebra.support:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/MonoidAlgebra/Support.lean
   mathlib4_pr: 2720
-  ported: false
+  ported: true
   source:
     commit: 16749fc4661828cba18cd0f4e3c5eb66a8e80598
     repo: leanprover-community/mathlib
@@ -7287,18 +7278,9 @@ data.polynomial.derivative:
 data.polynomial.div:
   ported: false
 data.polynomial.erase_lead:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Data/Polynomial/EraseLead.lean
   mathlib4_pr: 2721
-  ported: false
+  ported: true
   source:
     commit: fa256f00ce018e7b40e1dc756e403c86680bf448
     repo: leanprover-community/mathlib
@@ -10782,18 +10764,9 @@ order.iterate:
     commit: 2258b40dacd2942571c8ce136215350c702dc78f
     repo: leanprover-community/mathlib
 order.jordan_holder:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Order/JordanHolder.lean
   mathlib4_pr: 2578
-  ported: false
+  ported: true
   source:
     commit: 91288e351d51b3f0748f0a38faa7613fb0ae2ada
     repo: leanprover-community/mathlib
