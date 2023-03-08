@@ -2930,10 +2930,10 @@ category_theory.abelian.homology:
   ported: false
 category_theory.abelian.images:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Images.lean
   mathlib4_pr: 2676
   ported: false
@@ -3727,10 +3727,10 @@ category_theory.limits.shapes.binary_products:
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.biproducts:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Biproducts.lean
   mathlib4_pr: 2710
   ported: false
@@ -7248,8 +7248,8 @@ data.polynomial.degree.definitions:
     repo: leanprover-community/mathlib
 data.polynomial.degree.lemmas:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Polynomial/Degree/Lemmas.lean
