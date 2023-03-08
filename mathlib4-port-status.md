@@ -950,7 +950,7 @@ category_theory.limits.full_subcategory: Yes mathlib4#2690 fe5e4ce6c72d96d77ad40
 category_theory.limits.functor_category: Yes mathlib4#2380 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
 category_theory.limits.has_limits: Yes mathlib4#2368 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 category_theory.limits.is_limit: Yes mathlib4#2354 740acc0e6f9adf4423f92a485d0456fc271482da
-category_theory.limits.kan_extension: No mathlib4#2601 c9c9fa15fec7ca18e9ec97306fb8764bfe988a7e
+category_theory.limits.kan_extension: Yes mathlib4#2601 c9c9fa15fec7ca18e9ec97306fb8764bfe988a7e
 category_theory.limits.lattice: 'No'
 category_theory.limits.mono_coprod: 'No'
 category_theory.limits.opposites: 'No'
@@ -1000,7 +1000,7 @@ category_theory.limits.shapes.terminal: Yes mathlib4#2459 239d882c4fb58361ee8b3b
 category_theory.limits.shapes.types: 'No'
 category_theory.limits.shapes.wide_equalizers: 'No'
 category_theory.limits.shapes.wide_pullbacks: Yes mathlib4#2453 f187f1074fa1857c94589cc653c786cadc4c35ff
-category_theory.limits.shapes.zero_morphisms: No mathlib4#2710 f7707875544ef1f81b32cb68c79e0e24e45a0e76
+category_theory.limits.shapes.zero_morphisms: Yes mathlib4#2621 f7707875544ef1f81b32cb68c79e0e24e45a0e76
 category_theory.limits.shapes.zero_objects: Yes mathlib4#2594 74333bd53d25b6809203a2bfae80eea5fc1fc076
 category_theory.limits.small_complete: 'No'
 category_theory.limits.types: No mathlib4#2712 4aa2a2e17940311e47007f087c9df229e7f12942
@@ -2698,7 +2698,7 @@ testing.slim_check.sampleable: 'No'
 testing.slim_check.testable: 'No'
 topology.G_delta: Yes mathlib4#2064 b363547b3113d350d053abdf2884e9850a56b205
 topology.alexandroff: Yes mathlib4#2229 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
-topology.algebra.affine: No mathlib4#2693 717c073262cd9d59b1a1dcda7e8ab570c5b63370
+topology.algebra.affine: Yes mathlib4#2693 717c073262cd9d59b1a1dcda7e8ab570c5b63370
 topology.algebra.algebra: 'No'
 topology.algebra.const_mul_action: Yes mathlib4#2012 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 topology.algebra.constructions: Yes mathlib4#2011 c10e724be91096453ee3db13862b9fb9a992fef2

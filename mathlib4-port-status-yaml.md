@@ -3615,14 +3615,9 @@ category_theory.limits.is_limit:
     commit: 740acc0e6f9adf4423f92a485d0456fc271482da
     repo: leanprover-community/mathlib
 category_theory.limits.kan_extension:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/KanExtension.lean
   mathlib4_pr: 2601
-  ported: false
+  ported: true
   source:
     commit: c9c9fa15fec7ca18e9ec97306fb8764bfe988a7e
     repo: leanprover-community/mathlib
@@ -3870,14 +3865,9 @@ category_theory.limits.shapes.wide_pullbacks:
     commit: f187f1074fa1857c94589cc653c786cadc4c35ff
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.zero_morphisms:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/ZeroMorphisms.lean
-  mathlib4_pr: 2710
-  ported: false
+  mathlib4_pr: 2621
+  ported: true
   source:
     commit: f7707875544ef1f81b32cb68c79e0e24e45a0e76
     repo: leanprover-community/mathlib
@@ -11847,14 +11837,9 @@ topology.alexandroff:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
 topology.algebra.affine:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Algebra/Affine.lean
   mathlib4_pr: 2693
-  ported: false
+  ported: true
   source:
     commit: 717c073262cd9d59b1a1dcda7e8ab570c5b63370
     repo: leanprover-community/mathlib
