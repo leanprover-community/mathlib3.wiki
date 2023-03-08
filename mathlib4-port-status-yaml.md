@@ -7216,18 +7216,9 @@ data.pnat.xgcd:
 data.polynomial.algebra_map:
   ported: false
 data.polynomial.basic:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Data/Polynomial/Basic.lean
-  mathlib4_pr: 2645
-  ported: false
+  mathlib4_pr: 2620
+  ported: true
   source:
     commit: 1f0096e6caa61e9c849ec2adbd227e960e9dff58
     repo: leanprover-community/mathlib
@@ -7235,8 +7226,6 @@ data.polynomial.cancel_leads:
   ported: false
 data.polynomial.cardinal:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Polynomial/Cardinal.lean

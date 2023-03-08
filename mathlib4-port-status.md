@@ -1595,7 +1595,7 @@ data.pnat.interval: Yes mathlib4#1894 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.pnat.prime: Yes mathlib4#1270 09597669f02422ed388036273d8848119699c22f
 data.pnat.xgcd: Yes mathlib4#1408 6afc9b06856ad973f6a2619e3e8a0a8d537a58f2
 data.polynomial.algebra_map: 'No'
-data.polynomial.basic: No mathlib4#2645 1f0096e6caa61e9c849ec2adbd227e960e9dff58
+data.polynomial.basic: Yes mathlib4#2620 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 data.polynomial.cancel_leads: 'No'
 data.polynomial.cardinal: No mathlib4#2627 62c0a4ef1441edb463095ea02a06e87f3dfe135c
 data.polynomial.coeff: No mathlib4#2645 fa256f00ce018e7b40e1dc756e403c86680bf448
