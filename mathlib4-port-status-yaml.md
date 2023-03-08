@@ -602,8 +602,6 @@ algebra.free_monoid.count:
     repo: leanprover-community/mathlib
 algebra.free_non_unital_non_assoc_algebra:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/FreeNonUnitalNonAssocAlgebra.lean
@@ -3893,7 +3891,17 @@ category_theory.limits.shapes.zero_objects:
 category_theory.limits.small_complete:
   ported: false
 category_theory.limits.types:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Types.lean
+  mathlib4_pr: 2712
   ported: false
+  source:
+    commit: 4aa2a2e17940311e47007f087c9df229e7f12942
+    repo: leanprover-community/mathlib
 category_theory.limits.unit:
   mathlib4_file: Mathlib/CategoryTheory/Limits/Unit.lean
   mathlib4_pr: 2597
