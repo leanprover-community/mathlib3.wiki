@@ -1002,7 +1002,7 @@ category_theory.limits.shapes.wide_equalizers: No mathlib4#2713 70fd9563a21e7b96
 category_theory.limits.shapes.wide_pullbacks: Yes mathlib4#2453 f187f1074fa1857c94589cc653c786cadc4c35ff
 category_theory.limits.shapes.zero_morphisms: Yes mathlib4#2621 f7707875544ef1f81b32cb68c79e0e24e45a0e76
 category_theory.limits.shapes.zero_objects: Yes mathlib4#2594 74333bd53d25b6809203a2bfae80eea5fc1fc076
-category_theory.limits.small_complete: 'No'
+category_theory.limits.small_complete: No mathlib4#2731 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.limits.types: No mathlib4#2712 4aa2a2e17940311e47007f087c9df229e7f12942
 category_theory.limits.unit: Yes mathlib4#2597 c85d2ff93210de84373ab4c9c6dba2b78494961e
 category_theory.limits.yoneda: Yes mathlib4#2381 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b

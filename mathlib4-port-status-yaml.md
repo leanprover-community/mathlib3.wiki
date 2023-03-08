@@ -3895,7 +3895,15 @@ category_theory.limits.shapes.zero_objects:
     commit: 74333bd53d25b6809203a2bfae80eea5fc1fc076
     repo: leanprover-community/mathlib
 category_theory.limits.small_complete:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Limits/SmallComplete.lean
+  mathlib4_pr: 2731
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.limits.types:
   labels:
   - color: e899cd
@@ -12948,8 +12956,8 @@ topology.uniform_space.compact_convergence:
     repo: leanprover-community/mathlib
 topology.uniform_space.compare_reals:
   labels:
-  - color: cc317c
-    name: help wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/UniformSpace/CompareReals.lean
