@@ -7291,6 +7291,8 @@ data.polynomial.erase_lead:
     name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   - color: E96E5B
     name: awaiting-CI
   mathlib4_file: Mathlib/Data/Polynomial/EraseLead.lean
@@ -10784,6 +10786,8 @@ order.jordan_holder:
     name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Order/JordanHolder.lean
   mathlib4_pr: 2578
   ported: false
@@ -12612,6 +12616,8 @@ topology.metric_space.infsep:
     repo: leanprover-community/mathlib
 topology.metric_space.isometric_smul:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/MetricSpace/IsometricSMul.lean
