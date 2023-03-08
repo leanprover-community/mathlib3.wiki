@@ -7258,7 +7258,17 @@ data.polynomial.degree.definitions:
     commit: 808ea4ebfabeb599f21ec4ae87d6dc969597887f
     repo: leanprover-community/mathlib
 data.polynomial.degree.lemmas:
+  labels:
+  - color: f9d0c4
+    name: awaiting-author
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Polynomial/Degree/Lemmas.lean
+  mathlib4_pr: 2723
   ported: false
+  source:
+    commit: 302eab4f46abb63de520828de78c04cb0f9b5836
+    repo: leanprover-community/mathlib
 data.polynomial.degree.trailing_degree:
   labels:
   - color: 006B75
