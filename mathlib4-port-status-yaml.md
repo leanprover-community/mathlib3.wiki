@@ -2930,8 +2930,6 @@ category_theory.abelian.homology:
   ported: false
 category_theory.abelian.images:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   - color: f99094
@@ -3729,8 +3727,6 @@ category_theory.limits.shapes.binary_products:
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.biproducts:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   - color: f99094
@@ -3799,16 +3795,9 @@ category_theory.limits.shapes.images:
 category_theory.limits.shapes.kernel_pair:
   ported: false
 category_theory.limits.shapes.kernels:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Kernels.lean
-  mathlib4_pr: 2710
-  ported: false
+  mathlib4_pr: 2636
+  ported: true
   source:
     commit: 956af7c76589f444f2e1313911bad16366ea476d
     repo: leanprover-community/mathlib
@@ -7285,8 +7274,10 @@ data.polynomial.denoms_clearable:
   ported: false
 data.polynomial.derivative:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Data/Polynomial/Derivative.lean
   mathlib4_pr: 2725
   ported: false

@@ -985,7 +985,7 @@ category_theory.limits.shapes.finite_products: Yes mathlib4#2688 ac3ae212f394f50
 category_theory.limits.shapes.functor_category: Yes mathlib4#2716 024a4231815538ac739f52d08dd20a55da0d6b23
 category_theory.limits.shapes.images: Yes mathlib4#2615 563aed347eb59dc4181cb732cda0d124d736eaa3
 category_theory.limits.shapes.kernel_pair: 'No'
-category_theory.limits.shapes.kernels: No mathlib4#2710 956af7c76589f444f2e1313911bad16366ea476d
+category_theory.limits.shapes.kernels: Yes mathlib4#2636 956af7c76589f444f2e1313911bad16366ea476d
 category_theory.limits.shapes.multiequalizer: 'No'
 category_theory.limits.shapes.normal_mono.basic: 'No'
 category_theory.limits.shapes.normal_mono.equalizers: 'No'
