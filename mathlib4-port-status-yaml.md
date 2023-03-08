@@ -7278,7 +7278,15 @@ data.polynomial.degree.definitions:
 data.polynomial.degree.lemmas:
   ported: false
 data.polynomial.degree.trailing_degree:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Polynomial/Degree/TrailingDegree.lean
+  mathlib4_pr: 2722
   ported: false
+  source:
+    commit: 302eab4f46abb63de520828de78c04cb0f9b5836
+    repo: leanprover-community/mathlib
 data.polynomial.denoms_clearable:
   ported: false
 data.polynomial.derivative:
@@ -10786,6 +10794,8 @@ order.jordan_holder:
     name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   - color: E96E5B
     name: awaiting-CI
   mathlib4_file: Mathlib/Order/JordanHolder.lean
@@ -12616,10 +12626,12 @@ topology.metric_space.infsep:
     repo: leanprover-community/mathlib
 topology.metric_space.isometric_smul:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/MetricSpace/IsometricSMul.lean
   mathlib4_pr: 2675
   ported: false
