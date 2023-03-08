@@ -3672,10 +3672,12 @@ category_theory.limits.preserves.shapes.binary_products:
     repo: leanprover-community/mathlib
 category_theory.limits.preserves.shapes.biproducts:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/Biproducts.lean
   mathlib4_pr: 2727
   ported: false
