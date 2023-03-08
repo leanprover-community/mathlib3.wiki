@@ -3777,6 +3777,8 @@ category_theory.limits.shapes.functor_category:
   labels:
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/FunctorCategory.lean
   mathlib4_pr: 2716
   ported: false
