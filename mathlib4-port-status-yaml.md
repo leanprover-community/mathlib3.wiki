@@ -604,8 +604,8 @@ algebra.free_non_unital_non_assoc_algebra:
   labels:
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/FreeNonUnitalNonAssocAlgebra.lean
   mathlib4_pr: 2642
   ported: false
@@ -3805,7 +3805,19 @@ category_theory.limits.shapes.kernels:
 category_theory.limits.shapes.multiequalizer:
   ported: false
 category_theory.limits.shapes.normal_mono.basic:
+  labels:
+  - color: bfd4f2
+    name: delegated
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/NormalMono/Basic.lean
+  mathlib4_pr: 2732
   ported: false
+  source:
+    commit: bbe25d4d92565a5fd773e52e041a90387eee3c93
+    repo: leanprover-community/mathlib
 category_theory.limits.shapes.normal_mono.equalizers:
   ported: false
 category_theory.limits.shapes.products:
@@ -4776,8 +4788,6 @@ computability.primrec:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Computability/Primrec.lean
   mathlib4_pr: 2360
   ported: false
@@ -7243,8 +7253,8 @@ data.polynomial.cardinal:
   labels:
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Polynomial/Cardinal.lean
   mathlib4_pr: 2627
   ported: false
@@ -7353,8 +7363,8 @@ data.polynomial.partial_fractions:
   ported: false
 data.polynomial.reverse:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Polynomial/Reverse.lean
@@ -9119,10 +9129,10 @@ linear_algebra.affine_space.restrict:
   ported: false
 linear_algebra.affine_space.slope:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/Slope.lean
   mathlib4_pr: 2728
   ported: false
@@ -12956,10 +12966,10 @@ topology.uniform_space.compact_convergence:
     repo: leanprover-community/mathlib
 topology.uniform_space.compare_reals:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/UniformSpace/CompareReals.lean
   mathlib4_pr: 2702
   ported: false
