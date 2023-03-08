@@ -1308,7 +1308,19 @@ algebra.monoid_algebra.grading:
 algebra.monoid_algebra.no_zero_divisors:
   ported: false
 algebra.monoid_algebra.support:
+  labels:
+  - color: bfd4f2
+    name: delegated
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Algebra/MonoidAlgebra/Support.lean
+  mathlib4_pr: 2720
   ported: false
+  source:
+    commit: 16749fc4661828cba18cd0f4e3c5eb66a8e80598
+    repo: leanprover-community/mathlib
 algebra.monoid_algebra.to_direct_sum:
   ported: false
 algebra.ne_zero:
@@ -3709,16 +3721,9 @@ category_theory.limits.preserves.shapes.terminal:
     commit: bbe25d4d92565a5fd773e52e041a90387eee3c93
     repo: leanprover-community/mathlib
 category_theory.limits.preserves.shapes.zero:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/Zero.lean
-  mathlib4_pr: 2710
-  ported: false
+  mathlib4_pr: 2622
+  ported: true
   source:
     commit: bbe25d4d92565a5fd773e52e041a90387eee3c93
     repo: leanprover-community/mathlib
@@ -9557,18 +9562,9 @@ logic.equiv.fintype:
     commit: 9407b03373c8cd201df99d6bc5514fc2db44054f
     repo: leanprover-community/mathlib
 logic.equiv.functor:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Logic/Equiv/Functor.lean
-  mathlib4_pr: 2578
-  ported: false
+  mathlib4_pr: 2577
+  ported: true
   source:
     commit: 9407b03373c8cd201df99d6bc5514fc2db44054f
     repo: leanprover-community/mathlib
@@ -10182,6 +10178,14 @@ order.antichain:
   mathlib4_pr: 1206
   mathlib4_sync_prs:
   - labels:
+    - color: bfd4f2
+      name: delegated
+    - color: f99094
+      name: merge-conflict
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 1184
+  - labels:
     - color: e899cd
       name: WIP
     - color: D4C5F9
@@ -10298,6 +10302,15 @@ order.category.omega_complete_partial_order:
 order.chain:
   mathlib4_file: Mathlib/Order/Chain.lean
   mathlib4_pr: 1205
+  mathlib4_sync_prs:
+  - labels:
+    - color: bfd4f2
+      name: delegated
+    - color: f99094
+      name: merge-conflict
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 1184
   ported: true
   source:
     commit: 207cfac9fcd06138865b5d04f7091e46d9320432
@@ -10751,8 +10764,6 @@ order.iterate:
     repo: leanprover-community/mathlib
 order.jordan_holder:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -10977,6 +10988,15 @@ order.succ_pred.basic:
 order.succ_pred.interval_succ:
   mathlib4_file: Mathlib/Order/SuccPred/IntervalSucc.lean
   mathlib4_pr: 1301
+  mathlib4_sync_prs:
+  - labels:
+    - color: bfd4f2
+      name: delegated
+    - color: f99094
+      name: merge-conflict
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 1184
   ported: true
   source:
     commit: 1e05171a5e8cf18d98d9cf7b207540acb044acae
@@ -11306,7 +11326,19 @@ ring_theory.ideal.over:
 ring_theory.ideal.prod:
   ported: false
 ring_theory.ideal.quotient:
+  labels:
+  - color: ee0701
+    name: bug
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Ideal/Quotient.lean
+  mathlib4_pr: 2412
   ported: false
+  source:
+    commit: bd9851ca476957ea4549eb19b40e7b5ade9428cc
+    repo: leanprover-community/mathlib
 ring_theory.ideal.quotient_operations:
   ported: false
 ring_theory.int.basic:

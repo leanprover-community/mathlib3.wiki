@@ -316,7 +316,7 @@ algebra.monoid_algebra.basic: Yes mathlib4#2589 6623e6af705e97002a9054c1c05a9801
 algebra.monoid_algebra.degree: 'No'
 algebra.monoid_algebra.grading: 'No'
 algebra.monoid_algebra.no_zero_divisors: 'No'
-algebra.monoid_algebra.support: 'No'
+algebra.monoid_algebra.support: No mathlib4#2720 16749fc4661828cba18cd0f4e3c5eb66a8e80598
 algebra.monoid_algebra.to_direct_sum: 'No'
 algebra.ne_zero: Yes mathlib4#557 f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
 algebra.opposites: Yes mathlib4#644 7a89b1aed52bcacbcc4a8ad515e72c5c07268940
@@ -970,7 +970,7 @@ category_theory.limits.preserves.shapes.kernels: 'No'
 category_theory.limits.preserves.shapes.products: Yes mathlib4#2656 024a4231815538ac739f52d08dd20a55da0d6b23
 category_theory.limits.preserves.shapes.pullbacks: Yes mathlib4#2571 f11e306adb9f2a393539d2bb4293bf1b42caa7ac
 category_theory.limits.preserves.shapes.terminal: Yes mathlib4#2579 bbe25d4d92565a5fd773e52e041a90387eee3c93
-category_theory.limits.preserves.shapes.zero: No mathlib4#2710 bbe25d4d92565a5fd773e52e041a90387eee3c93
+category_theory.limits.preserves.shapes.zero: Yes mathlib4#2622 bbe25d4d92565a5fd773e52e041a90387eee3c93
 category_theory.limits.presheaf: 'No'
 category_theory.limits.shapes.binary_products: Yes mathlib4#2507 fec1d95fc61c750c1ddbb5b1f7f48b8e811a80d7
 category_theory.limits.shapes.biproducts: No mathlib4#2710 ac3ae212f394f508df43e37aa093722fa9b65d31
@@ -2105,7 +2105,7 @@ logic.equiv.defs: Yes mathlib4#550 c4658a649d216f57e99621708b09dcb3dcccbd23
 logic.equiv.embedding: Yes mathlib4#1021 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 logic.equiv.fin: Yes mathlib4#1745 2445c98ae4b87eabebdde552593519b9b6dc350c
 logic.equiv.fintype: Yes mathlib4#2524 9407b03373c8cd201df99d6bc5514fc2db44054f
-logic.equiv.functor: No mathlib4#2578 9407b03373c8cd201df99d6bc5514fc2db44054f
+logic.equiv.functor: Yes mathlib4#2577 9407b03373c8cd201df99d6bc5514fc2db44054f
 logic.equiv.list: Yes mathlib4#1709 1126441d6bccf98c81214a0780c73d499f6721fe
 logic.equiv.local_equiv: Yes mathlib4#331 aba57d4d3dae35460225919dcd82fe91355162f9
 logic.equiv.nat: Yes mathlib4#1227 207cfac9fcd06138865b5d04f7091e46d9320432
@@ -2554,7 +2554,7 @@ ring_theory.ideal.norm: 'No'
 ring_theory.ideal.operations: No mathlib4#2701 e7f0ddbf65bd7181a85edb74b64bdc35ba4bdc74
 ring_theory.ideal.over: 'No'
 ring_theory.ideal.prod: 'No'
-ring_theory.ideal.quotient: 'No'
+ring_theory.ideal.quotient: No mathlib4#2412 bd9851ca476957ea4549eb19b40e7b5ade9428cc
 ring_theory.ideal.quotient_operations: 'No'
 ring_theory.int.basic: 'No'
 ring_theory.integral_closure: 'No'
