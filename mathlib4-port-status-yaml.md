@@ -4154,7 +4154,9 @@ category_theory.preadditive.schur:
   ported: false
 category_theory.preadditive.single_obj:
   ported: false
-category_theory.preadditive.yoneda:
+category_theory.preadditive.yoneda.basic:
+  ported: false
+category_theory.preadditive.yoneda.limits:
   ported: false
 category_theory.products.associator:
   mathlib4_file: Mathlib/CategoryTheory/Products/Associator.lean
@@ -4231,6 +4233,8 @@ category_theory.sites.limits:
 category_theory.sites.plus:
   ported: false
 category_theory.sites.pretopology:
+  ported: false
+category_theory.sites.pushforward:
   ported: false
 category_theory.sites.sheaf:
   ported: false
@@ -7273,7 +7277,12 @@ data.polynomial.div:
 data.polynomial.erase_lead:
   ported: false
 data.polynomial.eval:
-  ported: false
+  mathlib4_file: Mathlib/Data/Polynomial/Eval.lean
+  mathlib4_pr: 2645
+  ported: true
+  source:
+    commit: e064a7bf82ad94c3c17b5128bbd860d1ec34874e
+    repo: leanprover-community/mathlib
 data.polynomial.expand:
   ported: false
 data.polynomial.field_division:
@@ -12233,8 +12242,8 @@ topology.constructions:
   mathlib4_pr: 1906
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2176
@@ -12906,8 +12915,8 @@ topology.uniform_space.cauchy:
   mathlib4_pr: 2007
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2404
