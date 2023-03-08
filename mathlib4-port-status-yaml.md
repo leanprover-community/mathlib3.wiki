@@ -3810,8 +3810,6 @@ category_theory.limits.shapes.normal_mono.basic:
     name: delegated
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/NormalMono/Basic.lean
   mathlib4_pr: 2732
   ported: false
@@ -9128,14 +9126,9 @@ linear_algebra.affine_space.pointwise:
 linear_algebra.affine_space.restrict:
   ported: false
 linear_algebra.affine_space.slope:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/Slope.lean
   mathlib4_pr: 2728
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib

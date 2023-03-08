@@ -1968,7 +1968,7 @@ linear_algebra.affine_space.midpoint_zero: 'No'
 linear_algebra.affine_space.ordered: 'No'
 linear_algebra.affine_space.pointwise: 'No'
 linear_algebra.affine_space.restrict: 'No'
-linear_algebra.affine_space.slope: No mathlib4#2728 70fd9563a21e7b963887c9360bd29b2393e6225a
+linear_algebra.affine_space.slope: Yes mathlib4#2728 70fd9563a21e7b963887c9360bd29b2393e6225a
 linear_algebra.alternating: 'No'
 linear_algebra.annihilating_polynomial: 'No'
 linear_algebra.basic: Yes mathlib4#1979 b363547b3113d350d053abdf2884e9850a56b205
