@@ -1682,7 +1682,7 @@ data.real.pi.leibniz: 'No'
 data.real.pi.wallis: 'No'
 data.real.pointwise: Yes mathlib4#2196 dde670c9a3f503647fd5bfdf1037bad526d3397a
 data.real.sign: Yes mathlib4#1618 9003f28797c0664a49e4179487267c494477d853
-data.real.sqrt: No mathlib4#2674 f2ce6086713c78a7f880485f7917ea547a215982
+data.real.sqrt: Yes mathlib4#2674 f2ce6086713c78a7f880485f7917ea547a215982
 data.rel: Yes mathlib4#1134 706d88f2b8fdfeb0b22796433d7a6c1a010af9f2
 data.semiquot: Yes mathlib4#1275 09597669f02422ed388036273d8848119699c22f
 data.seq.computation: Yes mathlib4#1216 1f0096e6caa61e9c849ec2adbd227e960e9dff58
