@@ -7233,6 +7233,8 @@ data.polynomial.cancel_leads:
     name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Data/Polynomial/CancelLeads.lean
   mathlib4_pr: 2730
   ported: false
@@ -11502,8 +11504,6 @@ ring_theory.polynomial.opposites:
   ported: false
 ring_theory.polynomial.pochhammer:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Polynomial/Pochhammer.lean
