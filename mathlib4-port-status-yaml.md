@@ -7329,6 +7329,8 @@ data.polynomial.partial_fractions:
   ported: false
 data.polynomial.reverse:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Polynomial/Reverse.lean
