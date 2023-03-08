@@ -2702,8 +2702,6 @@ analysis.normed.group.seminorm:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Normed/Group/Seminorm.lean
   mathlib4_pr: 2400
   ported: false
@@ -7265,6 +7263,8 @@ data.polynomial.degree.trailing_degree:
   labels:
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Data/Polynomial/Degree/TrailingDegree.lean
   mathlib4_pr: 2722
   ported: false
@@ -12560,6 +12560,9 @@ topology.metric_space.equicontinuity:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 topology.metric_space.gluing:
+  labels:
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Topology/MetricSpace/Gluing.lean
   mathlib4_pr: 2711
   ported: false
