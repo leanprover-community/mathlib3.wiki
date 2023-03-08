@@ -12614,7 +12614,12 @@ topology.metric_space.equicontinuity:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 topology.metric_space.gluing:
+  mathlib4_file: Mathlib/Topology/MetricSpace/Gluing.lean
+  mathlib4_pr: 2711
   ported: false
+  source:
+    commit: e1a7bdeb4fd826b7e71d130d34988f0a2d26a177
+    repo: leanprover-community/mathlib
 topology.metric_space.gromov_hausdorff:
   ported: false
 topology.metric_space.gromov_hausdorff_realized:
@@ -12643,11 +12648,8 @@ topology.metric_space.isometric_smul:
     commit: 832a8ba8f10f11fea99367c469ff802e69a5b8ec
     repo: leanprover-community/mathlib
 topology.metric_space.isometry:
-  labels:
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Topology/MetricSpace/Isometry.lean
-  mathlib4_pr: 2675
+  mathlib4_pr: 2711
   ported: false
   source:
     commit: 832a8ba8f10f11fea99367c469ff802e69a5b8ec

@@ -2859,7 +2859,7 @@ topology.metric_space.contracting: 'No'
 topology.metric_space.emetric_paracompact: Yes mathlib4#2599 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
 topology.metric_space.emetric_space: Yes mathlib4#2407 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
 topology.metric_space.equicontinuity: Yes mathlib4#2638 f2ce6086713c78a7f880485f7917ea547a215982
-topology.metric_space.gluing: 'No'
+topology.metric_space.gluing: No mathlib4#2711 e1a7bdeb4fd826b7e71d130d34988f0a2d26a177
 topology.metric_space.gromov_hausdorff: 'No'
 topology.metric_space.gromov_hausdorff_realized: 'No'
 topology.metric_space.hausdorff_dimension: 'No'
@@ -2867,7 +2867,7 @@ topology.metric_space.hausdorff_distance: 'No'
 topology.metric_space.holder: 'No'
 topology.metric_space.infsep: Yes mathlib4#2613 5316314b553dcf8c6716541851517c1a9715e22b
 topology.metric_space.isometric_smul: No mathlib4#2675 832a8ba8f10f11fea99367c469ff802e69a5b8ec
-topology.metric_space.isometry: No mathlib4#2675 832a8ba8f10f11fea99367c469ff802e69a5b8ec
+topology.metric_space.isometry: No mathlib4#2711 832a8ba8f10f11fea99367c469ff802e69a5b8ec
 topology.metric_space.kuratowski: 'No'
 topology.metric_space.lipschitz: Yes mathlib4#2634 f2ce6086713c78a7f880485f7917ea547a215982
 topology.metric_space.metric_separated: Yes mathlib4#2608 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
