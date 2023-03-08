@@ -1607,7 +1607,7 @@ data.polynomial.degree.trailing_degree: 'No'
 data.polynomial.denoms_clearable: 'No'
 data.polynomial.derivative: 'No'
 data.polynomial.div: 'No'
-data.polynomial.erase_lead: 'No'
+data.polynomial.erase_lead: No mathlib4#2721 fa256f00ce018e7b40e1dc756e403c86680bf448
 data.polynomial.eval: Yes mathlib4#2645 e064a7bf82ad94c3c17b5128bbd860d1ec34874e
 data.polynomial.expand: 'No'
 data.polynomial.field_division: 'No'

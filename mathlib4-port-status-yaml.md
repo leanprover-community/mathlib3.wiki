@@ -1313,6 +1313,8 @@ algebra.monoid_algebra.support:
     name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   - color: E96E5B
     name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/MonoidAlgebra/Support.lean
@@ -7284,7 +7286,19 @@ data.polynomial.derivative:
 data.polynomial.div:
   ported: false
 data.polynomial.erase_lead:
+  labels:
+  - color: bfd4f2
+    name: delegated
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Data/Polynomial/EraseLead.lean
+  mathlib4_pr: 2721
   ported: false
+  source:
+    commit: fa256f00ce018e7b40e1dc756e403c86680bf448
+    repo: leanprover-community/mathlib
 data.polynomial.eval:
   mathlib4_file: Mathlib/Data/Polynomial/Eval.lean
   mathlib4_pr: 2645
@@ -10766,12 +10780,10 @@ order.iterate:
     repo: leanprover-community/mathlib
 order.jordan_holder:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Order/JordanHolder.lean
   mathlib4_pr: 2578
   ported: false
@@ -11335,6 +11347,8 @@ ring_theory.ideal.quotient:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/RingTheory/Ideal/Quotient.lean
   mathlib4_pr: 2412
   ported: false
