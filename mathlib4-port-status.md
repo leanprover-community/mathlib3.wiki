@@ -1599,7 +1599,7 @@ data.polynomial.cancel_leads: 'No'
 data.polynomial.cardinal: No mathlib4#2627 62c0a4ef1441edb463095ea02a06e87f3dfe135c
 data.polynomial.coeff: Yes mathlib4#2624 fa256f00ce018e7b40e1dc756e403c86680bf448
 data.polynomial.degree.card_pow_degree: 'No'
-data.polynomial.degree.definitions: No mathlib4#2645 808ea4ebfabeb599f21ec4ae87d6dc969597887f
+data.polynomial.degree.definitions: Yes mathlib4#2631 808ea4ebfabeb599f21ec4ae87d6dc969597887f
 data.polynomial.degree.lemmas: 'No'
 data.polynomial.degree.trailing_degree: 'No'
 data.polynomial.denoms_clearable: 'No'

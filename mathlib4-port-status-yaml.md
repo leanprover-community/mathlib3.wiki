@@ -7261,18 +7261,9 @@ data.polynomial.coeff:
 data.polynomial.degree.card_pow_degree:
   ported: false
 data.polynomial.degree.definitions:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Data/Polynomial/Degree/Definitions.lean
-  mathlib4_pr: 2645
-  ported: false
+  mathlib4_pr: 2631
+  ported: true
   source:
     commit: 808ea4ebfabeb599f21ec4ae87d6dc969597887f
     repo: leanprover-community/mathlib
@@ -7290,14 +7281,10 @@ data.polynomial.erase_lead:
   ported: false
 data.polynomial.eval:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Data/Polynomial/Eval.lean
   mathlib4_pr: 2645
   ported: false
