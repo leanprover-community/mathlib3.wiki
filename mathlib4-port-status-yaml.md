@@ -12383,7 +12383,12 @@ topology.fiber_bundle.is_homeomorphic_trivial_bundle:
     commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
     repo: leanprover-community/mathlib
 topology.fiber_bundle.trivialization:
+  mathlib4_file: Mathlib/Topology/FiberBundle/Trivialization.lean
+  mathlib4_pr: 2707
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.filter:
   mathlib4_file: Mathlib/Topology/Filter.lean
   mathlib4_pr: 2117

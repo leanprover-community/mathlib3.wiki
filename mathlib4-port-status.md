@@ -2811,7 +2811,7 @@ topology.extend_from: Yes mathlib4#2055 b363547b3113d350d053abdf2884e9850a56b205
 topology.fiber_bundle.basic: 'No'
 topology.fiber_bundle.constructions: 'No'
 topology.fiber_bundle.is_homeomorphic_trivial_bundle: Yes mathlib4#2132 0a0ec35061ed9960bf0e7ffb0335f44447b58977
-topology.fiber_bundle.trivialization: 'No'
+topology.fiber_bundle.trivialization: No mathlib4#2707 f2ce6086713c78a7f880485f7917ea547a215982
 topology.filter: Yes mathlib4#2117 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.gluing: 'No'
 topology.hom.open: Yes mathlib4#2172 98e83c3d541c77cdb7da20d79611a780ff8e7d90
