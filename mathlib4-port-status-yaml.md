@@ -3672,8 +3672,8 @@ category_theory.limits.preserves.shapes.binary_products:
     repo: leanprover-community/mathlib
 category_theory.limits.preserves.shapes.biproducts:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/Biproducts.lean
@@ -3731,14 +3731,9 @@ category_theory.limits.shapes.binary_products:
     commit: fec1d95fc61c750c1ddbb5b1f7f48b8e811a80d7
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.biproducts:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Biproducts.lean
-  mathlib4_pr: 2727
-  ported: false
+  mathlib4_pr: 2710
+  ported: true
   source:
     commit: ac3ae212f394f508df43e37aa093722fa9b65d31
     repo: leanprover-community/mathlib
@@ -3902,8 +3897,6 @@ category_theory.limits.small_complete:
   ported: false
 category_theory.limits.types:
   labels:
-  - color: cc317c
-    name: help wanted
   - color: e899cd
     name: WIP
   - color: 006B75
