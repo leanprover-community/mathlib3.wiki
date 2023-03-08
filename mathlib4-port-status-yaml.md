@@ -10182,14 +10182,6 @@ order.antichain:
   mathlib4_pr: 1206
   mathlib4_sync_prs:
   - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 1184
-  - labels:
     - color: e899cd
       name: WIP
     - color: D4C5F9
@@ -10306,15 +10298,6 @@ order.category.omega_complete_partial_order:
 order.chain:
   mathlib4_file: Mathlib/Order/Chain.lean
   mathlib4_pr: 1205
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 1184
   ported: true
   source:
     commit: 207cfac9fcd06138865b5d04f7091e46d9320432
@@ -10994,15 +10977,6 @@ order.succ_pred.basic:
 order.succ_pred.interval_succ:
   mathlib4_file: Mathlib/Order/SuccPred/IntervalSucc.lean
   mathlib4_pr: 1301
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 1184
   ported: true
   source:
     commit: 1e05171a5e8cf18d98d9cf7b207540acb044acae
@@ -11332,19 +11306,7 @@ ring_theory.ideal.over:
 ring_theory.ideal.prod:
   ported: false
 ring_theory.ideal.quotient:
-  labels:
-  - color: ee0701
-    name: bug
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/RingTheory/Ideal/Quotient.lean
-  mathlib4_pr: 2412
   ported: false
-  source:
-    commit: bd9851ca476957ea4549eb19b40e7b5ade9428cc
-    repo: leanprover-community/mathlib
 ring_theory.ideal.quotient_operations:
   ported: false
 ring_theory.int.basic:

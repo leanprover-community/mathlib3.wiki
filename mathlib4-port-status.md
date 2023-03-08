@@ -2554,7 +2554,7 @@ ring_theory.ideal.norm: 'No'
 ring_theory.ideal.operations: No mathlib4#2701 e7f0ddbf65bd7181a85edb74b64bdc35ba4bdc74
 ring_theory.ideal.over: 'No'
 ring_theory.ideal.prod: 'No'
-ring_theory.ideal.quotient: No mathlib4#2412 bd9851ca476957ea4549eb19b40e7b5ade9428cc
+ring_theory.ideal.quotient: 'No'
 ring_theory.ideal.quotient_operations: 'No'
 ring_theory.int.basic: 'No'
 ring_theory.integral_closure: 'No'
