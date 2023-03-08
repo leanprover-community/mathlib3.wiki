@@ -4824,8 +4824,6 @@ control.basic:
     commit: 08aeb33b5b693fb1392a7568ae2c0b253516535e
     repo: leanprover-community/mathlib
 control.bifunctor:
-  comment:
-    message: ' blocked on @[higher_order] attr: mathlib4#2438'
   labels:
   - color: 1d76db
     name: blocked-by-other-PR

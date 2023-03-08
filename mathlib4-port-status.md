@@ -1220,8 +1220,7 @@ computability.tm_to_partrec: 'No'
 computability.turing_machine: Yes mathlib4#2125 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 control.applicative: Yes mathlib4#798 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 control.basic: Yes mathlib4#588 08aeb33b5b693fb1392a7568ae2c0b253516535e
-control.bifunctor: 'No mathlib4#2578 dc1525fb3ef6eb4348fb1749c302d8abc303d34a  blocked
-  on @[higher_order] attr: mathlib4#2438'
+control.bifunctor: No mathlib4#2578 dc1525fb3ef6eb4348fb1749c302d8abc303d34a
 control.bitraversable.basic: 'No'
 control.bitraversable.instances: 'No'
 control.bitraversable.lemmas: 'No'
