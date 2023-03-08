@@ -4789,6 +4789,8 @@ computability.primrec:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Computability/Primrec.lean
   mathlib4_pr: 2360
   ported: false
