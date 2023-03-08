@@ -3903,6 +3903,8 @@ category_theory.limits.small_complete:
   ported: false
 category_theory.limits.types:
   labels:
+  - color: cc317c
+    name: help wanted
   - color: e899cd
     name: WIP
   - color: 006B75
