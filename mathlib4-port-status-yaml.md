@@ -7230,6 +7230,8 @@ data.polynomial.cardinal:
   labels:
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Data/Polynomial/Cardinal.lean
   mathlib4_pr: 2627
   ported: false
