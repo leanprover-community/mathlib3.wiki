@@ -797,7 +797,7 @@ category_theory.abelian.ext: 'No'
 category_theory.abelian.functor_category: 'No'
 category_theory.abelian.generator: 'No'
 category_theory.abelian.homology: 'No'
-category_theory.abelian.images: No mathlib4#2676 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
+category_theory.abelian.images: Yes mathlib4#2676 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
 category_theory.abelian.injective: 'No'
 category_theory.abelian.injective_resolution: 'No'
 category_theory.abelian.left_derived: 'No'
@@ -963,7 +963,7 @@ category_theory.limits.preserves.functor_category: 'No'
 category_theory.limits.preserves.limits: Yes mathlib4#2379 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
 category_theory.limits.preserves.opposites: 'No'
 category_theory.limits.preserves.shapes.binary_products: Yes mathlib4#2654 024a4231815538ac739f52d08dd20a55da0d6b23
-category_theory.limits.preserves.shapes.biproducts: 'No'
+category_theory.limits.preserves.shapes.biproducts: No mathlib4#2727 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.limits.preserves.shapes.equalizers: Yes mathlib4#2687 4698e35ca56a0d4fa53aa5639c3364e0a77f4eba
 category_theory.limits.preserves.shapes.images: 'No'
 category_theory.limits.preserves.shapes.kernels: 'No'
@@ -973,7 +973,7 @@ category_theory.limits.preserves.shapes.terminal: Yes mathlib4#2579 bbe25d4d9256
 category_theory.limits.preserves.shapes.zero: Yes mathlib4#2622 bbe25d4d92565a5fd773e52e041a90387eee3c93
 category_theory.limits.presheaf: 'No'
 category_theory.limits.shapes.binary_products: Yes mathlib4#2507 fec1d95fc61c750c1ddbb5b1f7f48b8e811a80d7
-category_theory.limits.shapes.biproducts: No mathlib4#2710 ac3ae212f394f508df43e37aa093722fa9b65d31
+category_theory.limits.shapes.biproducts: No mathlib4#2727 ac3ae212f394f508df43e37aa093722fa9b65d31
 category_theory.limits.shapes.comm_sq: 'No'
 category_theory.limits.shapes.concrete_category: 'No'
 category_theory.limits.shapes.diagonal: 'No'
@@ -1603,7 +1603,7 @@ data.polynomial.coeff: Yes mathlib4#2624 fa256f00ce018e7b40e1dc756e403c86680bf44
 data.polynomial.degree.card_pow_degree: 'No'
 data.polynomial.degree.definitions: Yes mathlib4#2631 808ea4ebfabeb599f21ec4ae87d6dc969597887f
 data.polynomial.degree.lemmas: No mathlib4#2723 302eab4f46abb63de520828de78c04cb0f9b5836
-data.polynomial.degree.trailing_degree: No mathlib4#2722 302eab4f46abb63de520828de78c04cb0f9b5836
+data.polynomial.degree.trailing_degree: Yes mathlib4#2722 302eab4f46abb63de520828de78c04cb0f9b5836
 data.polynomial.denoms_clearable: 'No'
 data.polynomial.derivative: No mathlib4#2725 bbeb185db4ccee8ed07dc48449414ebfa39cb821
 data.polynomial.div: 'No'

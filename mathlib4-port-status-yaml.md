@@ -2929,14 +2929,9 @@ category_theory.abelian.generator:
 category_theory.abelian.homology:
   ported: false
 category_theory.abelian.images:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Images.lean
   mathlib4_pr: 2676
-  ported: false
+  ported: true
   source:
     commit: 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
     repo: leanprover-community/mathlib
@@ -3676,7 +3671,17 @@ category_theory.limits.preserves.shapes.binary_products:
     commit: 024a4231815538ac739f52d08dd20a55da0d6b23
     repo: leanprover-community/mathlib
 category_theory.limits.preserves.shapes.biproducts:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/Biproducts.lean
+  mathlib4_pr: 2727
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.limits.preserves.shapes.equalizers:
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/Equalizers.lean
   mathlib4_pr: 2687
@@ -3727,12 +3732,12 @@ category_theory.limits.shapes.binary_products:
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.biproducts:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Biproducts.lean
-  mathlib4_pr: 2710
+  mathlib4_pr: 2727
   ported: false
   source:
     commit: ac3ae212f394f508df43e37aa093722fa9b65d31
@@ -7259,14 +7264,9 @@ data.polynomial.degree.lemmas:
     commit: 302eab4f46abb63de520828de78c04cb0f9b5836
     repo: leanprover-community/mathlib
 data.polynomial.degree.trailing_degree:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Polynomial/Degree/TrailingDegree.lean
   mathlib4_pr: 2722
-  ported: false
+  ported: true
   source:
     commit: 302eab4f46abb63de520828de78c04cb0f9b5836
     repo: leanprover-community/mathlib
@@ -7274,10 +7274,12 @@ data.polynomial.denoms_clearable:
   ported: false
 data.polynomial.derivative:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Data/Polynomial/Derivative.lean
   mathlib4_pr: 2725
   ported: false
