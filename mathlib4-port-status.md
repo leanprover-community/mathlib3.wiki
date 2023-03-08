@@ -1620,7 +1620,7 @@ data.polynomial.lifts: 'No'
 data.polynomial.mirror: 'No'
 data.polynomial.module: 'No'
 data.polynomial.monic: 'No'
-data.polynomial.monomial: No mathlib4#2645 220f71ba506c8958c9b41bd82226b3d06b0991e8
+data.polynomial.monomial: Yes mathlib4#2623 220f71ba506c8958c9b41bd82226b3d06b0991e8
 data.polynomial.partial_fractions: 'No'
 data.polynomial.reverse: 'No'
 data.polynomial.ring_division: 'No'

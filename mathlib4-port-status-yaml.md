@@ -7334,18 +7334,9 @@ data.polynomial.module:
 data.polynomial.monic:
   ported: false
 data.polynomial.monomial:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Data/Polynomial/Monomial.lean
-  mathlib4_pr: 2645
-  ported: false
+  mathlib4_pr: 2623
+  ported: true
   source:
     commit: 220f71ba506c8958c9b41bd82226b3d06b0991e8
     repo: leanprover-community/mathlib
@@ -12630,6 +12621,8 @@ topology.metric_space.infsep:
     repo: leanprover-community/mathlib
 topology.metric_space.isometric_smul:
   labels:
+  - color: 006B75
+    name: mathlib-port
   - color: f99094
     name: merge-conflict
   mathlib4_file: Mathlib/Topology/MetricSpace/IsometricSMul.lean
