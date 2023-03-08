@@ -7284,7 +7284,15 @@ data.polynomial.degree.trailing_degree:
 data.polynomial.denoms_clearable:
   ported: false
 data.polynomial.derivative:
+  labels:
+  - color: e899cd
+    name: WIP
+  mathlib4_file: Mathlib/Data/Polynomial/Derivative.lean
+  mathlib4_pr: 2725
   ported: false
+  source:
+    commit: bbeb185db4ccee8ed07dc48449414ebfa39cb821
+    repo: leanprover-community/mathlib
 data.polynomial.div:
   ported: false
 data.polynomial.erase_lead:
