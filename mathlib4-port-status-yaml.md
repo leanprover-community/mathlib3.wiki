@@ -7240,18 +7240,9 @@ data.polynomial.cardinal:
     commit: 62c0a4ef1441edb463095ea02a06e87f3dfe135c
     repo: leanprover-community/mathlib
 data.polynomial.coeff:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Data/Polynomial/Coeff.lean
-  mathlib4_pr: 2645
-  ported: false
+  mathlib4_pr: 2624
+  ported: true
   source:
     commit: fa256f00ce018e7b40e1dc756e403c86680bf448
     repo: leanprover-community/mathlib
