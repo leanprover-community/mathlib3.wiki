@@ -12623,8 +12623,6 @@ topology.metric_space.isometric_smul:
   labels:
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Topology/MetricSpace/IsometricSMul.lean
   mathlib4_pr: 2675
   ported: false
