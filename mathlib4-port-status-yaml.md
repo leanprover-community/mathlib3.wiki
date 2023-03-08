@@ -4824,16 +4824,9 @@ control.basic:
     commit: 08aeb33b5b693fb1392a7568ae2c0b253516535e
     repo: leanprover-community/mathlib
 control.bifunctor:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Control/Bifunctor.lean
-  mathlib4_pr: 2578
-  ported: false
+  mathlib4_pr: 2439
+  ported: true
   source:
     commit: dc1525fb3ef6eb4348fb1749c302d8abc303d34a
     repo: leanprover-community/mathlib
@@ -7281,10 +7274,10 @@ data.polynomial.erase_lead:
   ported: false
 data.polynomial.eval:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Polynomial/Eval.lean
   mathlib4_pr: 2645
   ported: false
@@ -9570,6 +9563,8 @@ logic.equiv.functor:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Logic/Equiv/Functor.lean
   mathlib4_pr: 2578
   ported: false
@@ -10780,6 +10775,8 @@ order.jordan_holder:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Order/JordanHolder.lean
   mathlib4_pr: 2578
   ported: false
