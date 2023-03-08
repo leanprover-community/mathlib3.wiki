@@ -2388,6 +2388,8 @@ analysis.box_integral.box.basic:
     name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/BoxIntegral/Box/Basic.lean
   mathlib4_pr: 2625
   ported: false
@@ -2702,6 +2704,8 @@ analysis.normed.group.seminorm:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Normed/Group/Seminorm.lean
   mathlib4_pr: 2400
   ported: false
@@ -7329,7 +7333,15 @@ data.polynomial.monomial:
 data.polynomial.partial_fractions:
   ported: false
 data.polynomial.reverse:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Polynomial/Reverse.lean
+  mathlib4_pr: 2729
   ported: false
+  source:
+    commit: 44de64f183393284a16016dfb2a48ac97382f2bd
+    repo: leanprover-community/mathlib
 data.polynomial.ring_division:
   ported: false
 data.polynomial.splits:
@@ -9086,6 +9098,8 @@ linear_algebra.affine_space.restrict:
   ported: false
 linear_algebra.affine_space.slope:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/Slope.lean
