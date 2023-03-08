@@ -1415,7 +1415,7 @@ data.json: 'No'
 data.lazy_list: Yes mathlib4#686 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
 data.lazy_list.basic: Yes mathlib4#1776 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 data.list.alist: Yes mathlib4#1530 9003f28797c0664a49e4179487267c494477d853
-data.list.basic: Yes _ 1447cae870f372074e480de1acbeb51de0077698
+data.list.basic: Yes _ 9da1b3534b65d9661eb8f42443598a92bbb49211
 data.list.big_operators.basic: Yes mathlib4#1380 6c5f73fd6f6cc83122788a80a27cdd54663609f4
 data.list.big_operators.lemmas: Yes mathlib4#1423 f694c7dead66f5d4c80f446c796a5aad14707f0e
 data.list.chain: Yes mathlib4#433 dd71334db81d0bd444af1ee339a29298bef40734
@@ -2934,7 +2934,7 @@ topology.tietze_extension: 'No'
 topology.uniform_space.absolute_value: Yes mathlib4#2044 e1a7bdeb4fd826b7e71d130d34988f0a2d26a177
 topology.uniform_space.abstract_completion: Yes mathlib4#2238 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.uniform_space.basic: Yes mathlib4#1993 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
-topology.uniform_space.cauchy: Yes mathlib4#2007 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
+topology.uniform_space.cauchy: Yes mathlib4#2007 22131150f88a2d125713ffa0f4693e3355b1eb49
 topology.uniform_space.compact: Yes mathlib4#2472 735b22f8f9ff9792cf4212d7cb051c4c994bc685
 topology.uniform_space.compact_convergence: Yes mathlib4#2281 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.uniform_space.compare_reals: No mathlib4#2702 e1a7bdeb4fd826b7e71d130d34988f0a2d26a177

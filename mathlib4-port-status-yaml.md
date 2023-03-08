@@ -6140,16 +6140,9 @@ data.list.alist:
 data.list.basic:
   mathlib4_file: Mathlib/Data/List/Basic.lean
   mathlib4_pr: null
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2469
   ported: true
   source:
-    commit: 1447cae870f372074e480de1acbeb51de0077698
+    commit: 9da1b3534b65d9661eb8f42443598a92bbb49211
     repo: leanprover-community/mathlib
 data.list.big_operators.basic:
   mathlib4_file: Mathlib/Data/List/BigOperators/Basic.lean
@@ -12262,13 +12255,6 @@ topology.connected:
 topology.constructions:
   mathlib4_file: Mathlib/Topology/Constructions.lean
   mathlib4_pr: 1906
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2176
   ported: true
   source:
     commit: 0c1f285a9f6e608ae2bdffa3f993eafb01eba829
@@ -12630,6 +12616,8 @@ topology.metric_space.isometric_smul:
     name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   - color: E96E5B
     name: awaiting-CI
   mathlib4_file: Mathlib/Topology/MetricSpace/IsometricSMul.lean
@@ -12939,16 +12927,9 @@ topology.uniform_space.basic:
 topology.uniform_space.cauchy:
   mathlib4_file: Mathlib/Topology/UniformSpace/Cauchy.lean
   mathlib4_pr: 2007
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2404
   ported: true
   source:
-    commit: d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
+    commit: 22131150f88a2d125713ffa0f4693e3355b1eb49
     repo: leanprover-community/mathlib
 topology.uniform_space.compact:
   mathlib4_file: Mathlib/Topology/UniformSpace/Compact.lean
