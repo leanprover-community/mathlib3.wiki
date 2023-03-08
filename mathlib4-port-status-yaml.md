@@ -3630,8 +3630,6 @@ category_theory.limits.is_limit:
     repo: leanprover-community/mathlib
 category_theory.limits.kan_extension:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
