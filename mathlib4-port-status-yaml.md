@@ -7271,10 +7271,10 @@ data.polynomial.degree.lemmas:
     repo: leanprover-community/mathlib
 data.polynomial.degree.trailing_degree:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Data/Polynomial/Degree/TrailingDegree.lean
   mathlib4_pr: 2722
   ported: false
