@@ -3720,14 +3720,10 @@ category_theory.limits.preserves.shapes.terminal:
     repo: leanprover-community/mathlib
 category_theory.limits.preserves.shapes.zero:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/Zero.lean
-  mathlib4_pr: 2676
+  mathlib4_pr: 2710
   ported: false
   source:
     commit: bbe25d4d92565a5fd773e52e041a90387eee3c93
@@ -3742,7 +3738,15 @@ category_theory.limits.shapes.binary_products:
     commit: fec1d95fc61c750c1ddbb5b1f7f48b8e811a80d7
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.biproducts:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Biproducts.lean
+  mathlib4_pr: 2710
   ported: false
+  source:
+    commit: ac3ae212f394f508df43e37aa093722fa9b65d31
+    repo: leanprover-community/mathlib
 category_theory.limits.shapes.comm_sq:
   ported: false
 category_theory.limits.shapes.concrete_category:
@@ -3779,12 +3783,10 @@ category_theory.limits.shapes.finite_limits:
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.finite_products:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/FiniteProducts.lean
-  mathlib4_pr: 2688
+  mathlib4_pr: 2710
   ported: false
   source:
     commit: ac3ae212f394f508df43e37aa093722fa9b65d31
@@ -3802,14 +3804,10 @@ category_theory.limits.shapes.kernel_pair:
   ported: false
 category_theory.limits.shapes.kernels:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Kernels.lean
-  mathlib4_pr: 2676
+  mathlib4_pr: 2710
   ported: false
   source:
     commit: 956af7c76589f444f2e1313911bad16366ea476d
@@ -3884,14 +3882,10 @@ category_theory.limits.shapes.wide_pullbacks:
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.zero_morphisms:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/ZeroMorphisms.lean
-  mathlib4_pr: 2676
+  mathlib4_pr: 2710
   ported: false
   source:
     commit: f7707875544ef1f81b32cb68c79e0e24e45a0e76
