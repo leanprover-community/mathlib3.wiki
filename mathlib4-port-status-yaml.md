@@ -3774,14 +3774,9 @@ category_theory.limits.shapes.finite_products:
     commit: ac3ae212f394f508df43e37aa093722fa9b65d31
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.functor_category:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/FunctorCategory.lean
   mathlib4_pr: 2716
-  ported: false
+  ported: true
   source:
     commit: 024a4231815538ac739f52d08dd20a55da0d6b23
     repo: leanprover-community/mathlib

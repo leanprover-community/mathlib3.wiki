@@ -982,7 +982,7 @@ category_theory.limits.shapes.equalizers: Yes mathlib4#2562 4698e35ca56a0d4fa53a
 category_theory.limits.shapes.equivalence: Yes mathlib4#2694 ea74dc9f981009c33b9971f3389509a88c95cf07
 category_theory.limits.shapes.finite_limits: Yes mathlib4#2647 c3019c79074b0619edb4b27553a91b2e82242395
 category_theory.limits.shapes.finite_products: Yes mathlib4#2688 ac3ae212f394f508df43e37aa093722fa9b65d31
-category_theory.limits.shapes.functor_category: No mathlib4#2716 024a4231815538ac739f52d08dd20a55da0d6b23
+category_theory.limits.shapes.functor_category: Yes mathlib4#2716 024a4231815538ac739f52d08dd20a55da0d6b23
 category_theory.limits.shapes.images: Yes mathlib4#2615 563aed347eb59dc4181cb732cda0d124d736eaa3
 category_theory.limits.shapes.kernel_pair: 'No'
 category_theory.limits.shapes.kernels: No mathlib4#2710 956af7c76589f444f2e1313911bad16366ea476d
