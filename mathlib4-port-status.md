@@ -178,7 +178,7 @@ algebra.free: Yes mathlib4#1353 6d0adfa76594f304b4650d098273d4366edeb61b
 algebra.free_algebra: 'No'
 algebra.free_monoid.basic: Yes mathlib4#1443 dd71334db81d0bd444af1ee339a29298bef40734
 algebra.free_monoid.count: Yes mathlib4#1483 a2d2e18906e2b62627646b5d5be856e6a642062f
-algebra.free_non_unital_non_assoc_algebra: No mathlib4#2642 2f1a4aff21c9aadf7cfb96911734754d6c228029
+algebra.free_non_unital_non_assoc_algebra: Yes mathlib4#2642 2f1a4aff21c9aadf7cfb96911734754d6c228029
 algebra.gcd_monoid.basic: Yes mathlib4#1135 550b58538991c8977703fdeb7c9d51a5aa27df11
 algebra.gcd_monoid.div: 'No'
 algebra.gcd_monoid.finset: Yes mathlib4#1612 9003f28797c0664a49e4179487267c494477d853
@@ -987,7 +987,7 @@ category_theory.limits.shapes.images: Yes mathlib4#2615 563aed347eb59dc4181cb732
 category_theory.limits.shapes.kernel_pair: 'No'
 category_theory.limits.shapes.kernels: Yes mathlib4#2636 956af7c76589f444f2e1313911bad16366ea476d
 category_theory.limits.shapes.multiequalizer: 'No'
-category_theory.limits.shapes.normal_mono.basic: No mathlib4#2732 bbe25d4d92565a5fd773e52e041a90387eee3c93
+category_theory.limits.shapes.normal_mono.basic: Yes mathlib4#2732 bbe25d4d92565a5fd773e52e041a90387eee3c93
 category_theory.limits.shapes.normal_mono.equalizers: 'No'
 category_theory.limits.shapes.products: Yes mathlib4#2564 e11bafa5284544728bd3b189942e930e0d4701de
 category_theory.limits.shapes.pullbacks: Yes mathlib4#2522 7316286ff2942aa14e540add9058c6b0aa1c8070
@@ -1599,7 +1599,7 @@ data.polynomial.algebra_map: 'No'
 data.polynomial.basic: Yes mathlib4#2620 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 data.polynomial.cancel_leads: No mathlib4#2730 70fd9563a21e7b963887c9360bd29b2393e6225a
   Relies on `compute_degree_le` tactic which is not yet implemented
-data.polynomial.cardinal: No mathlib4#2627 62c0a4ef1441edb463095ea02a06e87f3dfe135c
+data.polynomial.cardinal: Yes mathlib4#2627 62c0a4ef1441edb463095ea02a06e87f3dfe135c
 data.polynomial.coeff: Yes mathlib4#2624 fa256f00ce018e7b40e1dc756e403c86680bf448
 data.polynomial.degree.card_pow_degree: 'No'
 data.polynomial.degree.definitions: Yes mathlib4#2631 808ea4ebfabeb599f21ec4ae87d6dc969597887f
@@ -2609,7 +2609,7 @@ ring_theory.polynomial.eisenstein.basic: 'No'
 ring_theory.polynomial.eisenstein.is_integral: 'No'
 ring_theory.polynomial.gauss_lemma: 'No'
 ring_theory.polynomial.opposites: 'No'
-ring_theory.polynomial.pochhammer: 'No'
+ring_theory.polynomial.pochhammer: No mathlib4#2733 53b216bcc1146df1c4a0a86877890ea9f1f01589
 ring_theory.polynomial.rational_root: 'No'
 ring_theory.polynomial.scale_roots: 'No'
 ring_theory.polynomial.selmer: 'No'
@@ -2938,7 +2938,7 @@ topology.uniform_space.basic: Yes mathlib4#1993 195fcd60ff2bfe392543bceb0ec2adcd
 topology.uniform_space.cauchy: Yes mathlib4#2007 22131150f88a2d125713ffa0f4693e3355b1eb49
 topology.uniform_space.compact: Yes mathlib4#2472 735b22f8f9ff9792cf4212d7cb051c4c994bc685
 topology.uniform_space.compact_convergence: Yes mathlib4#2281 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
-topology.uniform_space.compare_reals: No mathlib4#2702 e1a7bdeb4fd826b7e71d130d34988f0a2d26a177
+topology.uniform_space.compare_reals: Yes mathlib4#2702 e1a7bdeb4fd826b7e71d130d34988f0a2d26a177
 topology.uniform_space.complete_separated: Yes mathlib4#2063 b363547b3113d350d053abdf2884e9850a56b205
 topology.uniform_space.completion: Yes mathlib4#2269 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.uniform_space.equicontinuity: Yes mathlib4#2457 f2ce6086713c78a7f880485f7917ea547a215982

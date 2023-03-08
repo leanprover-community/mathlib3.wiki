@@ -601,14 +601,9 @@ algebra.free_monoid.count:
     commit: a2d2e18906e2b62627646b5d5be856e6a642062f
     repo: leanprover-community/mathlib
 algebra.free_non_unital_non_assoc_algebra:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/FreeNonUnitalNonAssocAlgebra.lean
   mathlib4_pr: 2642
-  ported: false
+  ported: true
   source:
     commit: 2f1a4aff21c9aadf7cfb96911734754d6c228029
     repo: leanprover-community/mathlib
@@ -3805,14 +3800,9 @@ category_theory.limits.shapes.kernels:
 category_theory.limits.shapes.multiequalizer:
   ported: false
 category_theory.limits.shapes.normal_mono.basic:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/NormalMono/Basic.lean
   mathlib4_pr: 2732
-  ported: false
+  ported: true
   source:
     commit: bbe25d4d92565a5fd773e52e041a90387eee3c93
     repo: leanprover-community/mathlib
@@ -3906,6 +3896,8 @@ category_theory.limits.shapes.zero_objects:
     repo: leanprover-community/mathlib
 category_theory.limits.small_complete:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/SmallComplete.lean
@@ -7248,14 +7240,9 @@ data.polynomial.cancel_leads:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 data.polynomial.cardinal:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Polynomial/Cardinal.lean
   mathlib4_pr: 2627
-  ported: false
+  ported: true
   source:
     commit: 62c0a4ef1441edb463095ea02a06e87f3dfe135c
     repo: leanprover-community/mathlib
@@ -11514,7 +11501,17 @@ ring_theory.polynomial.gauss_lemma:
 ring_theory.polynomial.opposites:
   ported: false
 ring_theory.polynomial.pochhammer:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Polynomial/Pochhammer.lean
+  mathlib4_pr: 2733
   ported: false
+  source:
+    commit: 53b216bcc1146df1c4a0a86877890ea9f1f01589
+    repo: leanprover-community/mathlib
 ring_theory.polynomial.rational_root:
   ported: false
 ring_theory.polynomial.scale_roots:
@@ -12958,14 +12955,9 @@ topology.uniform_space.compact_convergence:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
 topology.uniform_space.compare_reals:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/UniformSpace/CompareReals.lean
   mathlib4_pr: 2702
-  ported: false
+  ported: true
   source:
     commit: e1a7bdeb4fd826b7e71d130d34988f0a2d26a177
     repo: leanprover-community/mathlib
