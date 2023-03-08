@@ -2867,7 +2867,7 @@ topology.metric_space.hausdorff_dimension: 'No'
 topology.metric_space.hausdorff_distance: 'No'
 topology.metric_space.holder: 'No'
 topology.metric_space.infsep: Yes mathlib4#2613 5316314b553dcf8c6716541851517c1a9715e22b
-topology.metric_space.isometric_smul: No mathlib4#2675 832a8ba8f10f11fea99367c469ff802e69a5b8ec
+topology.metric_space.isometric_smul: Yes mathlib4#2675 832a8ba8f10f11fea99367c469ff802e69a5b8ec
 topology.metric_space.isometry: Yes mathlib4#2651 832a8ba8f10f11fea99367c469ff802e69a5b8ec
 topology.metric_space.kuratowski: 'No'
 topology.metric_space.lipschitz: Yes mathlib4#2634 f2ce6086713c78a7f880485f7917ea547a215982

@@ -12584,18 +12584,9 @@ topology.metric_space.infsep:
     commit: 5316314b553dcf8c6716541851517c1a9715e22b
     repo: leanprover-community/mathlib
 topology.metric_space.isometric_smul:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/MetricSpace/IsometricSMul.lean
   mathlib4_pr: 2675
-  ported: false
+  ported: true
   source:
     commit: 832a8ba8f10f11fea99367c469ff802e69a5b8ec
     repo: leanprover-community/mathlib
