@@ -7310,18 +7310,9 @@ data.polynomial.hasse_deriv:
 data.polynomial.identities:
   ported: false
 data.polynomial.induction:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Data/Polynomial/Induction.lean
-  mathlib4_pr: 2645
-  ported: false
+  mathlib4_pr: 2628
+  ported: true
   source:
     commit: 63417e01fbc711beaf25fa73b6edb395c0cfddd0
     repo: leanprover-community/mathlib
