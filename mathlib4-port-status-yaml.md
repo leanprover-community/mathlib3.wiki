@@ -2148,6 +2148,8 @@ algebra.star.self_adjoint:
   mathlib4_pr: 1860
   mathlib4_sync_prs:
   - labels:
+    - color: f9d0c4
+      name: awaiting-author
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
