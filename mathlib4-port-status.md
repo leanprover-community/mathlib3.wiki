@@ -1602,7 +1602,7 @@ data.polynomial.cardinal: No mathlib4#2627 62c0a4ef1441edb463095ea02a06e87f3dfe1
 data.polynomial.coeff: Yes mathlib4#2624 fa256f00ce018e7b40e1dc756e403c86680bf448
 data.polynomial.degree.card_pow_degree: 'No'
 data.polynomial.degree.definitions: Yes mathlib4#2631 808ea4ebfabeb599f21ec4ae87d6dc969597887f
-data.polynomial.degree.lemmas: No mathlib4#2723 302eab4f46abb63de520828de78c04cb0f9b5836
+data.polynomial.degree.lemmas: Yes mathlib4#2723 302eab4f46abb63de520828de78c04cb0f9b5836
 data.polynomial.degree.trailing_degree: Yes mathlib4#2722 302eab4f46abb63de520828de78c04cb0f9b5836
 data.polynomial.denoms_clearable: 'No'
 data.polynomial.derivative: No mathlib4#2725 bbeb185db4ccee8ed07dc48449414ebfa39cb821
@@ -1967,7 +1967,7 @@ linear_algebra.affine_space.midpoint_zero: 'No'
 linear_algebra.affine_space.ordered: 'No'
 linear_algebra.affine_space.pointwise: 'No'
 linear_algebra.affine_space.restrict: 'No'
-linear_algebra.affine_space.slope: 'No'
+linear_algebra.affine_space.slope: No mathlib4#2728 70fd9563a21e7b963887c9360bd29b2393e6225a
 linear_algebra.alternating: 'No'
 linear_algebra.annihilating_polynomial: 'No'
 linear_algebra.basic: Yes mathlib4#1979 b363547b3113d350d053abdf2884e9850a56b205
