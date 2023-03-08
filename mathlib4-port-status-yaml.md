@@ -6127,8 +6127,8 @@ data.list.basic:
   mathlib4_pr: null
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2469
@@ -7273,17 +7273,7 @@ data.polynomial.div:
 data.polynomial.erase_lead:
   ported: false
 data.polynomial.eval:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Data/Polynomial/Eval.lean
-  mathlib4_pr: 2645
   ported: false
-  source:
-    commit: e064a7bf82ad94c3c17b5128bbd860d1ec34874e
-    repo: leanprover-community/mathlib
 data.polynomial.expand:
   ported: false
 data.polynomial.field_division:

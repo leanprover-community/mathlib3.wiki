@@ -1606,7 +1606,7 @@ data.polynomial.denoms_clearable: 'No'
 data.polynomial.derivative: 'No'
 data.polynomial.div: 'No'
 data.polynomial.erase_lead: 'No'
-data.polynomial.eval: No mathlib4#2645 e064a7bf82ad94c3c17b5128bbd860d1ec34874e
+data.polynomial.eval: 'No'
 data.polynomial.expand: 'No'
 data.polynomial.field_division: 'No'
 data.polynomial.hasse_deriv: 'No'
