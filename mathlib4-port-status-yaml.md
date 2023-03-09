@@ -11407,12 +11407,10 @@ ring_theory.localization.away:
   ported: false
 ring_theory.localization.basic:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/RingTheory/Localization/Basic.lean
   mathlib4_pr: 2741
   ported: false
