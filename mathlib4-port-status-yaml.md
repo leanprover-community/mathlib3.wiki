@@ -115,7 +115,15 @@ algebra.algebra.restrict_scalars:
 algebra.algebra.spectrum:
   ported: false
 algebra.algebra.subalgebra.basic:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Algebra/Subalgebra/Basic.lean
+  mathlib4_pr: 2743
   ported: false
+  source:
+    commit: c4658a649d216f57e99621708b09dcb3dcccbd23
+    repo: leanprover-community/mathlib
 algebra.algebra.subalgebra.pointwise:
   ported: false
 algebra.algebra.subalgebra.tower:
