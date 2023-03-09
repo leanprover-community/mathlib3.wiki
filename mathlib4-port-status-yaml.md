@@ -2681,10 +2681,10 @@ analysis.normed.group.ball_sphere:
   ported: false
 analysis.normed.group.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Normed/Group/Basic.lean
   mathlib4_pr: 2736
   ported: false
@@ -3918,14 +3918,9 @@ category_theory.limits.shapes.zero_objects:
     commit: 74333bd53d25b6809203a2bfae80eea5fc1fc076
     repo: leanprover-community/mathlib
 category_theory.limits.small_complete:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/SmallComplete.lean
   mathlib4_pr: 2731
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
