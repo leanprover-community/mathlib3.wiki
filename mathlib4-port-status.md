@@ -988,7 +988,7 @@ category_theory.limits.shapes.kernel_pair: 'No'
 category_theory.limits.shapes.kernels: Yes mathlib4#2636 956af7c76589f444f2e1313911bad16366ea476d
 category_theory.limits.shapes.multiequalizer: 'No'
 category_theory.limits.shapes.normal_mono.basic: Yes mathlib4#2732 bbe25d4d92565a5fd773e52e041a90387eee3c93
-category_theory.limits.shapes.normal_mono.equalizers: 'No'
+category_theory.limits.shapes.normal_mono.equalizers: No mathlib4#2737 3a061790136d13594ec10c7c90d202335ac5d854
 category_theory.limits.shapes.products: Yes mathlib4#2564 e11bafa5284544728bd3b189942e930e0d4701de
 category_theory.limits.shapes.pullbacks: Yes mathlib4#2522 7316286ff2942aa14e540add9058c6b0aa1c8070
 category_theory.limits.shapes.reflexive: 'No'

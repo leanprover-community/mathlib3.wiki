@@ -3810,7 +3810,17 @@ category_theory.limits.shapes.normal_mono.basic:
     commit: bbe25d4d92565a5fd773e52e041a90387eee3c93
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.normal_mono.equalizers:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/NormalMono/Equalizers.lean
+  mathlib4_pr: 2737
   ported: false
+  source:
+    commit: 3a061790136d13594ec10c7c90d202335ac5d854
+    repo: leanprover-community/mathlib
 category_theory.limits.shapes.products:
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Products.lean
   mathlib4_pr: 2564
