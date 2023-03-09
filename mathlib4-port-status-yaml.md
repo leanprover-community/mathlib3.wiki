@@ -4171,8 +4171,8 @@ category_theory.preadditive.endo_functor:
   ported: false
 category_theory.preadditive.functor_category:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/FunctorCategory.lean
@@ -7376,10 +7376,10 @@ data.polynomial.induction:
     repo: leanprover-community/mathlib
 data.polynomial.inductions:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   - color: E96E5B
     name: awaiting-CI
   mathlib4_file: Mathlib/Data/Polynomial/Inductions.lean
