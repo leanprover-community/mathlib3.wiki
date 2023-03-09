@@ -11433,7 +11433,15 @@ ring_theory.ideal.quotient:
     commit: bd9851ca476957ea4549eb19b40e7b5ade9428cc
     repo: leanprover-community/mathlib
 ring_theory.ideal.quotient_operations:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Ideal/QuotientOperations.lean
+  mathlib4_pr: 2757
   ported: false
+  source:
+    commit: e7f0ddbf65bd7181a85edb74b64bdc35ba4bdc74
+    repo: leanprover-community/mathlib
 ring_theory.int.basic:
   ported: false
 ring_theory.integral_closure:
@@ -12662,7 +12670,17 @@ topology.metric_space.cau_seq_filter:
 topology.metric_space.closeds:
   ported: false
 topology.metric_space.completion:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/MetricSpace/Completion.lean
+  mathlib4_pr: 2756
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.metric_space.contracting:
   ported: false
 topology.metric_space.emetric_paracompact:

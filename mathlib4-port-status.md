@@ -2557,7 +2557,7 @@ ring_theory.ideal.operations: Yes mathlib4#2701 e7f0ddbf65bd7181a85edb74b64bdc35
 ring_theory.ideal.over: 'No'
 ring_theory.ideal.prod: 'No'
 ring_theory.ideal.quotient: Yes mathlib4#2412 bd9851ca476957ea4549eb19b40e7b5ade9428cc
-ring_theory.ideal.quotient_operations: 'No'
+ring_theory.ideal.quotient_operations: No mathlib4#2757 e7f0ddbf65bd7181a85edb74b64bdc35ba4bdc74
 ring_theory.int.basic: 'No'
 ring_theory.integral_closure: 'No'
 ring_theory.integral_domain: 'No'
@@ -2857,7 +2857,7 @@ topology.metric_space.baire: 'No'
 topology.metric_space.basic: Yes mathlib4#2425 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
 topology.metric_space.cau_seq_filter: 'No'
 topology.metric_space.closeds: 'No'
-topology.metric_space.completion: 'No'
+topology.metric_space.completion: No mathlib4#2756 f2ce6086713c78a7f880485f7917ea547a215982
 topology.metric_space.contracting: 'No'
 topology.metric_space.emetric_paracompact: Yes mathlib4#2599 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
 topology.metric_space.emetric_space: Yes mathlib4#2407 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
