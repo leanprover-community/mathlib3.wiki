@@ -8595,6 +8595,8 @@ geometry.manifold.vector_bundle.fiberwise_linear:
   ported: false
 geometry.manifold.vector_bundle.pullback:
   ported: false
+geometry.manifold.vector_bundle.tangent:
+  ported: false
 geometry.manifold.whitney_embedding:
   ported: false
 group_theory.abelianization:
