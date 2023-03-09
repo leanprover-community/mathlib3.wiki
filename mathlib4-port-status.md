@@ -1616,13 +1616,13 @@ data.polynomial.field_division: 'No'
 data.polynomial.hasse_deriv: 'No'
 data.polynomial.identities: 'No'
 data.polynomial.induction: Yes mathlib4#2628 63417e01fbc711beaf25fa73b6edb395c0cfddd0
-data.polynomial.inductions: 'No'
+data.polynomial.inductions: No mathlib4#2747 70fd9563a21e7b963887c9360bd29b2393e6225a
 data.polynomial.integral_normalization: 'No'
 data.polynomial.laurent: 'No'
 data.polynomial.lifts: 'No'
 data.polynomial.mirror: 'No'
 data.polynomial.module: 'No'
-data.polynomial.monic: No mathlib4#2745 cbdf7b565832144d024caa5a550117c6df0204a5
+data.polynomial.monic: Yes mathlib4#2745 cbdf7b565832144d024caa5a550117c6df0204a5
 data.polynomial.monomial: Yes mathlib4#2623 220f71ba506c8958c9b41bd82226b3d06b0991e8
 data.polynomial.partial_fractions: 'No'
 data.polynomial.reverse: Yes mathlib4#2729 44de64f183393284a16016dfb2a48ac97382f2bd

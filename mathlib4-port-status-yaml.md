@@ -7375,7 +7375,17 @@ data.polynomial.induction:
     commit: 63417e01fbc711beaf25fa73b6edb395c0cfddd0
     repo: leanprover-community/mathlib
 data.polynomial.inductions:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Polynomial/Inductions.lean
+  mathlib4_pr: 2747
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 data.polynomial.integral_normalization:
   ported: false
 data.polynomial.laurent:
@@ -7387,14 +7397,9 @@ data.polynomial.mirror:
 data.polynomial.module:
   ported: false
 data.polynomial.monic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Polynomial/Monic.lean
   mathlib4_pr: 2745
-  ported: false
+  ported: true
   source:
     commit: cbdf7b565832144d024caa5a550117c6df0204a5
     repo: leanprover-community/mathlib
