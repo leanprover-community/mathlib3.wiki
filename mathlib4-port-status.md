@@ -1074,7 +1074,7 @@ category_theory.preadditive.basic: Yes mathlib4#2735 829895f162a1f29d0133f4b3538
 category_theory.preadditive.biproducts: 'No'
 category_theory.preadditive.eilenberg_moore: 'No'
 category_theory.preadditive.endo_functor: 'No'
-category_theory.preadditive.functor_category: 'No'
+category_theory.preadditive.functor_category: No mathlib4#2746 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.preadditive.generator: 'No'
 category_theory.preadditive.hom_orthogonal: 'No'
 category_theory.preadditive.injective: 'No'

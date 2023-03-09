@@ -4170,7 +4170,17 @@ category_theory.preadditive.eilenberg_moore:
 category_theory.preadditive.endo_functor:
   ported: false
 category_theory.preadditive.functor_category:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Preadditive/FunctorCategory.lean
+  mathlib4_pr: 2746
   ported: false
+  source:
+    commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
+    repo: leanprover-community/mathlib
 category_theory.preadditive.generator:
   ported: false
 category_theory.preadditive.hom_orthogonal:
