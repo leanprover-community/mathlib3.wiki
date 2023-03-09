@@ -678,7 +678,7 @@ analysis.normed.group.SemiNormedGroup.kernels: 'No'
 analysis.normed.group.add_circle: 'No'
 analysis.normed.group.add_torsor: 'No'
 analysis.normed.group.ball_sphere: 'No'
-analysis.normed.group.basic: 'No'
+analysis.normed.group.basic: No mathlib4#2736 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
 analysis.normed.group.completion: 'No'
 analysis.normed.group.controlled_closure: 'No'
 analysis.normed.group.hom: 'No'

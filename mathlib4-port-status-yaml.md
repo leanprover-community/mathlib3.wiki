@@ -2680,7 +2680,17 @@ analysis.normed.group.add_torsor:
 analysis.normed.group.ball_sphere:
   ported: false
 analysis.normed.group.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Normed/Group/Basic.lean
+  mathlib4_pr: 2736
   ported: false
+  source:
+    commit: 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
+    repo: leanprover-community/mathlib
 analysis.normed.group.completion:
   ported: false
 analysis.normed.group.controlled_closure:
