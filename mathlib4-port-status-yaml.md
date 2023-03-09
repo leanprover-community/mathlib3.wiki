@@ -2697,10 +2697,10 @@ analysis.normed.group.quotient:
   ported: false
 analysis.normed.group.seminorm:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Normed/Group/Seminorm.lean
   mathlib4_pr: 2400
   ported: false
