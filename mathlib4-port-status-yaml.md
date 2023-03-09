@@ -11347,10 +11347,8 @@ ring_theory.ideal.norm:
   ported: false
 ring_theory.ideal.operations:
   labels:
-  - color: cc317c
-    name: help wanted
-  - color: e899cd
-    name: WIP
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Ideal/Operations.lean
