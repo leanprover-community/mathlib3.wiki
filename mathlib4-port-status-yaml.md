@@ -4210,6 +4210,8 @@ category_theory.preadditive.biproducts:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/Biproducts.lean
   mathlib4_pr: 2760
   ported: false
