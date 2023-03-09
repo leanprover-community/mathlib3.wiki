@@ -11351,6 +11351,8 @@ ring_theory.ideal.operations:
     name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Ideal/Operations.lean
   mathlib4_pr: 2701
   ported: false
