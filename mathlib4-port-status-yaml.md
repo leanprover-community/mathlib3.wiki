@@ -3915,6 +3915,8 @@ category_theory.limits.types:
     name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Types.lean
   mathlib4_pr: 2712
   ported: false
