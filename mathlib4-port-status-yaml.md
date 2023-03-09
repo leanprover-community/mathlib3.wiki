@@ -7359,14 +7359,9 @@ data.polynomial.monomial:
 data.polynomial.partial_fractions:
   ported: false
 data.polynomial.reverse:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Data/Polynomial/Reverse.lean
   mathlib4_pr: 2729
-  ported: false
+  ported: true
   source:
     commit: 44de64f183393284a16016dfb2a48ac97382f2bd
     repo: leanprover-community/mathlib
