@@ -116,6 +116,8 @@ algebra.algebra.spectrum:
   ported: false
 algebra.algebra.subalgebra.basic:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Algebra/Subalgebra/Basic.lean
@@ -1898,17 +1900,7 @@ algebra.periodic:
     commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
     repo: leanprover-community/mathlib
 algebra.polynomial.big_operators:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Algebra/Polynomial/BigOperators.lean
-  mathlib4_pr: 2750
   ported: false
-  source:
-    commit: 47adfab39a11a072db552f47594bf8ed2cf8a722
-    repo: leanprover-community/mathlib
 algebra.polynomial.group_ring_action:
   ported: false
 algebra.punit_instances:
@@ -3701,17 +3693,7 @@ category_theory.limits.preserves.basic:
     commit: e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
     repo: leanprover-community/mathlib
 category_theory.limits.preserves.filtered:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Filtered.lean
-  mathlib4_pr: 2749
   ported: false
-  source:
-    commit: c43486ecf2a5a17479a32ce09e4818924145e90e
-    repo: leanprover-community/mathlib
 category_theory.limits.preserves.finite:
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Finite.lean
   mathlib4_pr: 2648
@@ -3999,17 +3981,7 @@ category_theory.limits.yoneda:
     commit: e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
     repo: leanprover-community/mathlib
 category_theory.linear.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/CategoryTheory/Linear/Basic.lean
-  mathlib4_pr: 2744
   ported: false
-  source:
-    commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
-    repo: leanprover-community/mathlib
 category_theory.linear.functor_category:
   ported: false
 category_theory.linear.linear_functor:
@@ -4208,17 +4180,7 @@ category_theory.preadditive.eilenberg_moore:
 category_theory.preadditive.endo_functor:
   ported: false
 category_theory.preadditive.functor_category:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/CategoryTheory/Preadditive/FunctorCategory.lean
-  mathlib4_pr: 2746
   ported: false
-  source:
-    commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
-    repo: leanprover-community/mathlib
 category_theory.preadditive.generator:
   ported: false
 category_theory.preadditive.hom_orthogonal:
@@ -7413,19 +7375,7 @@ data.polynomial.induction:
     commit: 63417e01fbc711beaf25fa73b6edb395c0cfddd0
     repo: leanprover-community/mathlib
 data.polynomial.inductions:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  - color: E96E5B
-    name: awaiting-CI
-  mathlib4_file: Mathlib/Data/Polynomial/Inductions.lean
-  mathlib4_pr: 2747
   ported: false
-  source:
-    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
-    repo: leanprover-community/mathlib
 data.polynomial.integral_normalization:
   ported: false
 data.polynomial.laurent:
@@ -11481,17 +11431,7 @@ ring_theory.localization.at_prime:
 ring_theory.localization.away:
   ported: false
 ring_theory.localization.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/RingTheory/Localization/Basic.lean
-  mathlib4_pr: 2741
   ported: false
-  source:
-    commit: b69c9a770ecf37eb21f7b8cf4fa00de3b62694ec
-    repo: leanprover-community/mathlib
 ring_theory.localization.cardinality:
   ported: false
 ring_theory.localization.fraction_ring:
