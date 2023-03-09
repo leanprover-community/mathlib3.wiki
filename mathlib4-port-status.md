@@ -681,7 +681,7 @@ analysis.normed.group.ball_sphere: 'No'
 analysis.normed.group.basic: Yes mathlib4#2736 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
 analysis.normed.group.completion: 'No'
 analysis.normed.group.controlled_closure: 'No'
-analysis.normed.group.hom: 'No'
+analysis.normed.group.hom: No mathlib4#2748 3c4225288b55380a90df078ebae0991080b12393
 analysis.normed.group.hom_completion: 'No'
 analysis.normed.group.infinite_sum: 'No'
 analysis.normed.group.pointwise: 'No'

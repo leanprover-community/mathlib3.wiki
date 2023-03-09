@@ -2699,7 +2699,17 @@ analysis.normed.group.completion:
 analysis.normed.group.controlled_closure:
   ported: false
 analysis.normed.group.hom:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Normed/Group/Hom.lean
+  mathlib4_pr: 2748
   ported: false
+  source:
+    commit: 3c4225288b55380a90df078ebae0991080b12393
+    repo: leanprover-community/mathlib
 analysis.normed.group.hom_completion:
   ported: false
 analysis.normed.group.infinite_sum:
