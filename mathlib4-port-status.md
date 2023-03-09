@@ -399,7 +399,7 @@ algebra.order.zero_le_one: Yes mathlib4#893 07fee0ca54c320250c98bacf31ca5f288b2b
 algebra.parity: Yes mathlib4#1092 8631e2d5ea77f6c13054d9151d82b83069680cb1
 algebra.pempty_instances: Yes mathlib4#615 c3019c79074b0619edb4b27553a91b2e82242395
 algebra.periodic: Yes mathlib4#1963 4c19a16e4b705bf135cf9a80ac18fcc99c438514
-algebra.polynomial.big_operators: 'No'
+algebra.polynomial.big_operators: Yes mathlib4#2750 47adfab39a11a072db552f47594bf8ed2cf8a722
 algebra.polynomial.group_ring_action: 'No'
 algebra.punit_instances: Yes mathlib4#1319 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
 algebra.quadratic_discriminant: 'No'
@@ -958,7 +958,7 @@ category_theory.limits.opposites: 'No'
 category_theory.limits.over: 'No'
 category_theory.limits.pi: 'No'
 category_theory.limits.preserves.basic: Yes mathlib4#2377 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
-category_theory.limits.preserves.filtered: 'No'
+category_theory.limits.preserves.filtered: Yes mathlib4#2749 c43486ecf2a5a17479a32ce09e4818924145e90e
 category_theory.limits.preserves.finite: Yes mathlib4#2648 024a4231815538ac739f52d08dd20a55da0d6b23
 category_theory.limits.preserves.functor_category: 'No'
 category_theory.limits.preserves.limits: Yes mathlib4#2379 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
@@ -1007,7 +1007,7 @@ category_theory.limits.small_complete: Yes mathlib4#2731 70fd9563a21e7b963887c93
 category_theory.limits.types: No mathlib4#2712 4aa2a2e17940311e47007f087c9df229e7f12942
 category_theory.limits.unit: Yes mathlib4#2597 c85d2ff93210de84373ab4c9c6dba2b78494961e
 category_theory.limits.yoneda: Yes mathlib4#2381 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
-category_theory.linear.basic: 'No'
+category_theory.linear.basic: Yes mathlib4#2744 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.linear.functor_category: 'No'
 category_theory.linear.linear_functor: 'No'
 category_theory.linear.yoneda: 'No'
@@ -1074,7 +1074,7 @@ category_theory.preadditive.basic: Yes mathlib4#2735 829895f162a1f29d0133f4b3538
 category_theory.preadditive.biproducts: 'No'
 category_theory.preadditive.eilenberg_moore: 'No'
 category_theory.preadditive.endo_functor: 'No'
-category_theory.preadditive.functor_category: 'No'
+category_theory.preadditive.functor_category: Yes mathlib4#2746 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.preadditive.generator: 'No'
 category_theory.preadditive.hom_orthogonal: 'No'
 category_theory.preadditive.injective: 'No'
@@ -1616,7 +1616,7 @@ data.polynomial.field_division: 'No'
 data.polynomial.hasse_deriv: 'No'
 data.polynomial.identities: 'No'
 data.polynomial.induction: Yes mathlib4#2628 63417e01fbc711beaf25fa73b6edb395c0cfddd0
-data.polynomial.inductions: 'No'
+data.polynomial.inductions: Yes mathlib4#2747 70fd9563a21e7b963887c9360bd29b2393e6225a
 data.polynomial.integral_normalization: 'No'
 data.polynomial.laurent: 'No'
 data.polynomial.lifts: 'No'
@@ -2571,7 +2571,7 @@ ring_theory.local_properties: 'No'
 ring_theory.localization.as_subring: 'No'
 ring_theory.localization.at_prime: 'No'
 ring_theory.localization.away: 'No'
-ring_theory.localization.basic: 'No'
+ring_theory.localization.basic: Yes mathlib4#2741 b69c9a770ecf37eb21f7b8cf4fa00de3b62694ec
 ring_theory.localization.cardinality: 'No'
 ring_theory.localization.fraction_ring: 'No'
 ring_theory.localization.ideal: 'No'
