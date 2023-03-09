@@ -2969,7 +2969,17 @@ category_theory.abelian.injective_resolution:
 category_theory.abelian.left_derived:
   ported: false
 category_theory.abelian.non_preadditive:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Abelian/NonPreadditive.lean
+  mathlib4_pr: 2752
   ported: false
+  source:
+    commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
+    repo: leanprover-community/mathlib
 category_theory.abelian.opposite:
   ported: false
 category_theory.abelian.projective:
@@ -3692,10 +3702,10 @@ category_theory.limits.preserves.basic:
     repo: leanprover-community/mathlib
 category_theory.limits.preserves.filtered:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Filtered.lean
   mathlib4_pr: 2749
   ported: false
