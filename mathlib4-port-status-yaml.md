@@ -3962,10 +3962,10 @@ category_theory.limits.yoneda:
     repo: leanprover-community/mathlib
 category_theory.linear.basic:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Linear/Basic.lean
   mathlib4_pr: 2744
   ported: false
@@ -7380,6 +7380,8 @@ data.polynomial.inductions:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Data/Polynomial/Inductions.lean
   mathlib4_pr: 2747
   ported: false
