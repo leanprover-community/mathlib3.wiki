@@ -2713,8 +2713,6 @@ analysis.normed.group.hom:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Normed/Group/Hom.lean
   mathlib4_pr: 2748
   ported: false
@@ -12479,8 +12477,6 @@ topology.fiber_bundle.trivialization:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/FiberBundle/Trivialization.lean
   mathlib4_pr: 2707
   ported: false
