@@ -3919,10 +3919,10 @@ category_theory.limits.shapes.zero_objects:
     repo: leanprover-community/mathlib
 category_theory.limits.small_complete:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/SmallComplete.lean
   mathlib4_pr: 2731
   ported: false
