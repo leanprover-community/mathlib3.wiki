@@ -1607,7 +1607,7 @@ data.polynomial.degree.definitions: Yes mathlib4#2631 808ea4ebfabeb599f21ec4ae87
 data.polynomial.degree.lemmas: Yes mathlib4#2723 302eab4f46abb63de520828de78c04cb0f9b5836
 data.polynomial.degree.trailing_degree: Yes mathlib4#2722 302eab4f46abb63de520828de78c04cb0f9b5836
 data.polynomial.denoms_clearable: 'No'
-data.polynomial.derivative: No mathlib4#2725 bbeb185db4ccee8ed07dc48449414ebfa39cb821
+data.polynomial.derivative: Yes mathlib4#2725 bbeb185db4ccee8ed07dc48449414ebfa39cb821
 data.polynomial.div: 'No'
 data.polynomial.erase_lead: Yes mathlib4#2721 fa256f00ce018e7b40e1dc756e403c86680bf448
 data.polynomial.eval: Yes mathlib4#2645 e064a7bf82ad94c3c17b5128bbd860d1ec34874e
