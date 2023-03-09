@@ -3694,8 +3694,8 @@ category_theory.limits.preserves.basic:
     repo: leanprover-community/mathlib
 category_theory.limits.preserves.filtered:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Filtered.lean
