@@ -686,7 +686,7 @@ analysis.normed.group.hom_completion: 'No'
 analysis.normed.group.infinite_sum: 'No'
 analysis.normed.group.pointwise: 'No'
 analysis.normed.group.quotient: 'No'
-analysis.normed.group.seminorm: No mathlib4#2400 28aa996fc6fb4317f0083c4e6daf79878d81be33
+analysis.normed.group.seminorm: Yes mathlib4#2400 28aa996fc6fb4317f0083c4e6daf79878d81be33
 analysis.normed.order.basic: 'No'
 analysis.normed.order.lattice: 'No'
 analysis.normed.ring.seminorm: 'No'
