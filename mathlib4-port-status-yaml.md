@@ -7294,6 +7294,8 @@ data.polynomial.derivative:
     name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   - color: E96E5B
     name: awaiting-CI
   mathlib4_file: Mathlib/Data/Polynomial/Derivative.lean
@@ -11353,10 +11355,10 @@ ring_theory.ideal.quotient:
   labels:
   - color: ee0701
     name: bug
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Ideal/Quotient.lean
   mathlib4_pr: 2412
   ported: false
