@@ -2701,8 +2701,6 @@ analysis.normed.group.seminorm:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Normed/Group/Seminorm.lean
   mathlib4_pr: 2400
   ported: false
@@ -12428,7 +12426,17 @@ topology.instances.complex:
 topology.instances.discrete:
   ported: false
 topology.instances.ennreal:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Instances/ENNReal.lean
+  mathlib4_pr: 2734
   ported: false
+  source:
+    commit: 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
+    repo: leanprover-community/mathlib
 topology.instances.ereal:
   ported: false
 topology.instances.int:
