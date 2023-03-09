@@ -678,7 +678,7 @@ analysis.normed.group.SemiNormedGroup.kernels: 'No'
 analysis.normed.group.add_circle: 'No'
 analysis.normed.group.add_torsor: 'No'
 analysis.normed.group.ball_sphere: 'No'
-analysis.normed.group.basic: No mathlib4#2736 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
+analysis.normed.group.basic: Yes mathlib4#2736 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
 analysis.normed.group.completion: 'No'
 analysis.normed.group.controlled_closure: 'No'
 analysis.normed.group.hom: 'No'
@@ -931,7 +931,7 @@ category_theory.limits.constructions.binary_products: Yes mathlib4#2699 3424a593
 category_theory.limits.constructions.epi_mono: Yes mathlib4#2573 f7baecbb54bd0f24f228576f97b1752fc3c9b318
 category_theory.limits.constructions.equalizers: Yes mathlib4#2700 3424a5932a77dcec2c177ce7d805acace6149299
 category_theory.limits.constructions.filtered: 'No'
-category_theory.limits.constructions.finite_products_of_binary_products: No mathlib4#2738
+category_theory.limits.constructions.finite_products_of_binary_products: Yes mathlib4#2738
   ac3ae212f394f508df43e37aa093722fa9b65d31
 category_theory.limits.constructions.limits_of_products_and_equalizers: 'No'
 category_theory.limits.constructions.over.connected: 'No'
@@ -989,7 +989,7 @@ category_theory.limits.shapes.kernel_pair: 'No'
 category_theory.limits.shapes.kernels: Yes mathlib4#2636 956af7c76589f444f2e1313911bad16366ea476d
 category_theory.limits.shapes.multiequalizer: 'No'
 category_theory.limits.shapes.normal_mono.basic: Yes mathlib4#2732 bbe25d4d92565a5fd773e52e041a90387eee3c93
-category_theory.limits.shapes.normal_mono.equalizers: No mathlib4#2737 3a061790136d13594ec10c7c90d202335ac5d854
+category_theory.limits.shapes.normal_mono.equalizers: Yes mathlib4#2737 3a061790136d13594ec10c7c90d202335ac5d854
 category_theory.limits.shapes.products: Yes mathlib4#2564 e11bafa5284544728bd3b189942e930e0d4701de
 category_theory.limits.shapes.pullbacks: Yes mathlib4#2522 7316286ff2942aa14e540add9058c6b0aa1c8070
 category_theory.limits.shapes.reflexive: 'No'
@@ -1070,7 +1070,7 @@ category_theory.pempty: Yes mathlib4#2363 2738d2ca56cbc63be80c3bd48e9ed90ad94e94
 category_theory.pi.basic: Yes mathlib4#2230 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.preadditive.Mat: 'No'
 category_theory.preadditive.additive_functor: 'No'
-category_theory.preadditive.basic: No mathlib4#2735 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
+category_theory.preadditive.basic: Yes mathlib4#2735 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.preadditive.biproducts: 'No'
 category_theory.preadditive.eilenberg_moore: 'No'
 category_theory.preadditive.endo_functor: 'No'
@@ -2610,7 +2610,7 @@ ring_theory.polynomial.eisenstein.basic: 'No'
 ring_theory.polynomial.eisenstein.is_integral: 'No'
 ring_theory.polynomial.gauss_lemma: 'No'
 ring_theory.polynomial.opposites: 'No'
-ring_theory.polynomial.pochhammer: No mathlib4#2733 53b216bcc1146df1c4a0a86877890ea9f1f01589
+ring_theory.polynomial.pochhammer: Yes mathlib4#2733 53b216bcc1146df1c4a0a86877890ea9f1f01589
 ring_theory.polynomial.rational_root: 'No'
 ring_theory.polynomial.scale_roots: 'No'
 ring_theory.polynomial.selmer: 'No'

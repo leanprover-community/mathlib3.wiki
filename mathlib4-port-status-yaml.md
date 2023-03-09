@@ -2680,14 +2680,9 @@ analysis.normed.group.add_torsor:
 analysis.normed.group.ball_sphere:
   ported: false
 analysis.normed.group.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Normed/Group/Basic.lean
   mathlib4_pr: 2736
-  ported: false
+  ported: true
   source:
     commit: 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
     repo: leanprover-community/mathlib
@@ -3543,14 +3538,9 @@ category_theory.limits.constructions.equalizers:
 category_theory.limits.constructions.filtered:
   ported: false
 category_theory.limits.constructions.finite_products_of_binary_products:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/FiniteProductsOfBinaryProducts.lean
   mathlib4_pr: 2738
-  ported: false
+  ported: true
   source:
     commit: ac3ae212f394f508df43e37aa093722fa9b65d31
     repo: leanprover-community/mathlib
@@ -3820,14 +3810,9 @@ category_theory.limits.shapes.normal_mono.basic:
     commit: bbe25d4d92565a5fd773e52e041a90387eee3c93
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.normal_mono.equalizers:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/NormalMono/Equalizers.lean
   mathlib4_pr: 2737
-  ported: false
+  ported: true
   source:
     commit: 3a061790136d13594ec10c7c90d202335ac5d854
     repo: leanprover-community/mathlib
@@ -4137,14 +4122,9 @@ category_theory.preadditive.Mat:
 category_theory.preadditive.additive_functor:
   ported: false
 category_theory.preadditive.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/Basic.lean
   mathlib4_pr: 2735
-  ported: false
+  ported: true
   source:
     commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
     repo: leanprover-community/mathlib
@@ -11531,14 +11511,9 @@ ring_theory.polynomial.gauss_lemma:
 ring_theory.polynomial.opposites:
   ported: false
 ring_theory.polynomial.pochhammer:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Polynomial/Pochhammer.lean
   mathlib4_pr: 2733
-  ported: false
+  ported: true
   source:
     commit: 53b216bcc1146df1c4a0a86877890ea9f1f01589
     repo: leanprover-community/mathlib
