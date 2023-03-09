@@ -863,7 +863,7 @@ category_theory.comm_sq: Yes mathlib4#2322 32253a1a1071173b33dc7d6a218cf722c6feb
 category_theory.comma: Yes mathlib4#2260 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.concrete_category.basic: Yes mathlib4#2619 05b820ec79b3c98a7dbf1cb32e181584166da2ca
 category_theory.concrete_category.bundled: Yes mathlib4#514 a148d797a1094ab554ad4183a4ad6f130358ef64
-category_theory.concrete_category.bundled_hom: 'No'
+category_theory.concrete_category.bundled_hom: No mathlib4#2740 77ca1ed347337ecbafa9d9f4a55e330e44e9f9f8
 category_theory.concrete_category.elementwise: 'No'
 category_theory.concrete_category.reflects_isomorphisms: 'No'
 category_theory.concrete_category.unbundled_hom: 'No'
