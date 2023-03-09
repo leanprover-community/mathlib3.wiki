@@ -3915,8 +3915,6 @@ category_theory.limits.types:
     name: WIP
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Types.lean
   mathlib4_pr: 2712
   ported: false
@@ -11341,16 +11339,9 @@ ring_theory.ideal.minimal_prime:
 ring_theory.ideal.norm:
   ported: false
 ring_theory.ideal.operations:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Ideal/Operations.lean
   mathlib4_pr: 2701
-  ported: false
+  ported: true
   source:
     commit: e7f0ddbf65bd7181a85edb74b64bdc35ba4bdc74
     repo: leanprover-community/mathlib
