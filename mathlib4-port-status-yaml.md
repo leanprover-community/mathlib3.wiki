@@ -1898,7 +1898,17 @@ algebra.periodic:
     commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
     repo: leanprover-community/mathlib
 algebra.polynomial.big_operators:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Polynomial/BigOperators.lean
+  mathlib4_pr: 2750
   ported: false
+  source:
+    commit: 47adfab39a11a072db552f47594bf8ed2cf8a722
+    repo: leanprover-community/mathlib
 algebra.polynomial.group_ring_action:
   ported: false
 algebra.punit_instances:
