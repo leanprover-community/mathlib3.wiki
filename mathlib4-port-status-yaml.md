@@ -7377,7 +7377,17 @@ data.polynomial.mirror:
 data.polynomial.module:
   ported: false
 data.polynomial.monic:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Polynomial/Monic.lean
+  mathlib4_pr: 2745
   ported: false
+  source:
+    commit: cbdf7b565832144d024caa5a550117c6df0204a5
+    repo: leanprover-community/mathlib
 data.polynomial.monomial:
   mathlib4_file: Mathlib/Data/Polynomial/Monomial.lean
   mathlib4_pr: 2623
