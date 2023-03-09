@@ -3911,8 +3911,8 @@ category_theory.limits.small_complete:
     repo: leanprover-community/mathlib
 category_theory.limits.types:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Types.lean
