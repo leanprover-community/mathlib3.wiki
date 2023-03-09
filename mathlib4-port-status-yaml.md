@@ -11352,16 +11352,9 @@ ring_theory.ideal.over:
 ring_theory.ideal.prod:
   ported: false
 ring_theory.ideal.quotient:
-  labels:
-  - color: ee0701
-    name: bug
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Ideal/Quotient.lean
   mathlib4_pr: 2412
-  ported: false
+  ported: true
   source:
     commit: bd9851ca476957ea4549eb19b40e7b5ade9428cc
     repo: leanprover-community/mathlib
