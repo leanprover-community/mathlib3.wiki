@@ -4205,7 +4205,17 @@ category_theory.preadditive.basic:
     commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
     repo: leanprover-community/mathlib
 category_theory.preadditive.biproducts:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Preadditive/Biproducts.lean
+  mathlib4_pr: 2760
   ported: false
+  source:
+    commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
+    repo: leanprover-community/mathlib
 category_theory.preadditive.eilenberg_moore:
   ported: false
 category_theory.preadditive.endo_functor:
@@ -11447,6 +11457,8 @@ ring_theory.ideal.quotient:
     repo: leanprover-community/mathlib
 ring_theory.ideal.quotient_operations:
   labels:
+  - color: cc317c
+    name: help wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Ideal/QuotientOperations.lean
