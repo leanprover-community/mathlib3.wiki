@@ -2707,8 +2707,8 @@ analysis.normed.group.controlled_closure:
   ported: false
 analysis.normed.group.hom:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Normed/Group/Hom.lean
@@ -2967,10 +2967,10 @@ category_theory.abelian.left_derived:
   ported: false
 category_theory.abelian.non_preadditive:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Abelian/NonPreadditive.lean
   mathlib4_pr: 2752
   ported: false
