@@ -3236,7 +3236,12 @@ category_theory.concrete_category.bundled_hom:
 category_theory.concrete_category.elementwise:
   ported: false
 category_theory.concrete_category.reflects_isomorphisms:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/ConcreteCategory/ReflectsIso.lean
+  mathlib4_pr: 2739
+  ported: true
+  source:
+    commit: 73dd4b5411ec8fafb18a9d77c9c826907730af80
+    repo: leanprover-community/mathlib
 category_theory.concrete_category.unbundled_hom:
   ported: false
 category_theory.conj:
