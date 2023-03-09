@@ -116,6 +116,8 @@ algebra.algebra.spectrum:
   ported: false
 algebra.algebra.subalgebra.basic:
   labels:
+  - color: cc317c
+    name: help wanted
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -12671,10 +12673,10 @@ topology.metric_space.closeds:
   ported: false
 topology.metric_space.completion:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/MetricSpace/Completion.lean
   mathlib4_pr: 2756
   ported: false
