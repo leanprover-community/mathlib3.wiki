@@ -2720,7 +2720,17 @@ analysis.normed.group.hom:
 analysis.normed.group.hom_completion:
   ported: false
 analysis.normed.group.infinite_sum:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Normed/Group/InfiniteSum.lean
+  mathlib4_pr: 2753
   ported: false
+  source:
+    commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
+    repo: leanprover-community/mathlib
 analysis.normed.group.pointwise:
   ported: false
 analysis.normed.group.quotient:
@@ -2966,14 +2976,9 @@ category_theory.abelian.injective_resolution:
 category_theory.abelian.left_derived:
   ported: false
 category_theory.abelian.non_preadditive:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Abelian/NonPreadditive.lean
   mathlib4_pr: 2752
-  ported: false
+  ported: true
   source:
     commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
     repo: leanprover-community/mathlib
@@ -12194,7 +12199,17 @@ topology.algebra.ring.basic:
     commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
     repo: leanprover-community/mathlib
 topology.algebra.ring.ideal:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Algebra/Ring/Ideal.lean
+  mathlib4_pr: 2754
   ported: false
+  source:
+    commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
+    repo: leanprover-community/mathlib
 topology.algebra.semigroup:
   mathlib4_file: Mathlib/Topology/Algebra/Semigroup.lean
   mathlib4_pr: 2080

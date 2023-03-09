@@ -683,7 +683,7 @@ analysis.normed.group.completion: 'No'
 analysis.normed.group.controlled_closure: 'No'
 analysis.normed.group.hom: No mathlib4#2748 3c4225288b55380a90df078ebae0991080b12393
 analysis.normed.group.hom_completion: 'No'
-analysis.normed.group.infinite_sum: 'No'
+analysis.normed.group.infinite_sum: No mathlib4#2753 9a59dcb7a2d06bf55da57b9030169219980660cd
 analysis.normed.group.pointwise: 'No'
 analysis.normed.group.quotient: 'No'
 analysis.normed.group.seminorm: Yes mathlib4#2400 28aa996fc6fb4317f0083c4e6daf79878d81be33
@@ -801,7 +801,7 @@ category_theory.abelian.images: Yes mathlib4#2676 9e7c80f638149bfb3504ba8ff48dfd
 category_theory.abelian.injective: 'No'
 category_theory.abelian.injective_resolution: 'No'
 category_theory.abelian.left_derived: 'No'
-category_theory.abelian.non_preadditive: No mathlib4#2752 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
+category_theory.abelian.non_preadditive: Yes mathlib4#2752 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.abelian.opposite: 'No'
 category_theory.abelian.projective: 'No'
 category_theory.abelian.pseudoelements: 'No'
@@ -2754,7 +2754,7 @@ topology.algebra.order.t5: Yes mathlib4#2102 4c19a16e4b705bf135cf9a80ac18fcc99c4
 topology.algebra.order.upper_lower: Yes mathlib4#2503 4330aae21f538b862f8aead371cfb6ee556398f1
 topology.algebra.polynomial: 'No'
 topology.algebra.ring.basic: Yes mathlib4#2614 9a59dcb7a2d06bf55da57b9030169219980660cd
-topology.algebra.ring.ideal: 'No'
+topology.algebra.ring.ideal: No mathlib4#2754 9a59dcb7a2d06bf55da57b9030169219980660cd
 topology.algebra.semigroup: Yes mathlib4#2080 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.star: Yes mathlib4#2094 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.star_subalgebra: 'No'
