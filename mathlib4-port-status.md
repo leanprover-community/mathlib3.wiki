@@ -1007,7 +1007,7 @@ category_theory.limits.small_complete: Yes mathlib4#2731 70fd9563a21e7b963887c93
 category_theory.limits.types: No mathlib4#2712 4aa2a2e17940311e47007f087c9df229e7f12942
 category_theory.limits.unit: Yes mathlib4#2597 c85d2ff93210de84373ab4c9c6dba2b78494961e
 category_theory.limits.yoneda: Yes mathlib4#2381 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
-category_theory.linear.basic: 'No'
+category_theory.linear.basic: No mathlib4#2744 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.linear.functor_category: 'No'
 category_theory.linear.linear_functor: 'No'
 category_theory.linear.yoneda: 'No'

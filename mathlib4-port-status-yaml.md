@@ -3961,7 +3961,17 @@ category_theory.limits.yoneda:
     commit: e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
     repo: leanprover-community/mathlib
 category_theory.linear.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Linear/Basic.lean
+  mathlib4_pr: 2744
   ported: false
+  source:
+    commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
+    repo: leanprover-community/mathlib
 category_theory.linear.functor_category:
   ported: false
 category_theory.linear.linear_functor:
