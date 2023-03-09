@@ -2722,14 +2722,9 @@ analysis.normed.group.hom:
 analysis.normed.group.hom_completion:
   ported: false
 analysis.normed.group.infinite_sum:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Normed/Group/InfiniteSum.lean
   mathlib4_pr: 2753
-  ported: false
+  ported: true
   source:
     commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
     repo: leanprover-community/mathlib
@@ -12209,14 +12204,9 @@ topology.algebra.ring.basic:
     commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
     repo: leanprover-community/mathlib
 topology.algebra.ring.ideal:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Algebra/Ring/Ideal.lean
   mathlib4_pr: 2754
-  ported: false
+  ported: true
   source:
     commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
     repo: leanprover-community/mathlib
@@ -12456,6 +12446,13 @@ topology.fiber_bundle.is_homeomorphic_trivial_bundle:
     commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
     repo: leanprover-community/mathlib
 topology.fiber_bundle.trivialization:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/FiberBundle/Trivialization.lean
   mathlib4_pr: 2707
   ported: false
