@@ -3683,7 +3683,17 @@ category_theory.limits.preserves.basic:
     commit: e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
     repo: leanprover-community/mathlib
 category_theory.limits.preserves.filtered:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Filtered.lean
+  mathlib4_pr: 2749
   ported: false
+  source:
+    commit: c43486ecf2a5a17479a32ce09e4818924145e90e
+    repo: leanprover-community/mathlib
 category_theory.limits.preserves.finite:
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Finite.lean
   mathlib4_pr: 2648
@@ -4181,10 +4191,10 @@ category_theory.preadditive.endo_functor:
   ported: false
 category_theory.preadditive.functor_category:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/FunctorCategory.lean
   mathlib4_pr: 2746
   ported: false
@@ -11454,10 +11464,10 @@ ring_theory.localization.away:
   ported: false
 ring_theory.localization.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Localization/Basic.lean
   mathlib4_pr: 2741
   ported: false
