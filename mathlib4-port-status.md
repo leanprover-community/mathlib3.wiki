@@ -2894,7 +2894,7 @@ topology.order.priestley: Yes mathlib4#2070 4c19a16e4b705bf135cf9a80ac18fcc99c43
 topology.paracompact: Yes mathlib4#2036 2705404e701abc6b3127da906f40bae062a169c9
 topology.partial: Yes mathlib4#2081 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.partition_of_unity: 'No'
-topology.path_connected: 'No'
+topology.path_connected: No mathlib4#2755 f2ce6086713c78a7f880485f7917ea547a215982
 topology.perfect: Yes mathlib4#2069 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.quasi_separated: Yes mathlib4#2261 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.semicontinuous: 'No'

@@ -12200,8 +12200,8 @@ topology.algebra.ring.basic:
     repo: leanprover-community/mathlib
 topology.algebra.ring.ideal:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/Algebra/Ring/Ideal.lean
@@ -12844,7 +12844,17 @@ topology.partial:
 topology.partition_of_unity:
   ported: false
 topology.path_connected:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/PathConnected.lean
+  mathlib4_pr: 2755
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.perfect:
   mathlib4_file: Mathlib/Topology/Perfect.lean
   mathlib4_pr: 2069
