@@ -11391,7 +11391,17 @@ ring_theory.localization.at_prime:
 ring_theory.localization.away:
   ported: false
 ring_theory.localization.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Localization/Basic.lean
+  mathlib4_pr: 2741
   ported: false
+  source:
+    commit: b69c9a770ecf37eb21f7b8cf4fa00de3b62694ec
+    repo: leanprover-community/mathlib
 ring_theory.localization.cardinality:
   ported: false
 ring_theory.localization.fraction_ring:

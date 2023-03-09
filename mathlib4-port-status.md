@@ -2571,7 +2571,7 @@ ring_theory.local_properties: 'No'
 ring_theory.localization.as_subring: 'No'
 ring_theory.localization.at_prime: 'No'
 ring_theory.localization.away: 'No'
-ring_theory.localization.basic: 'No'
+ring_theory.localization.basic: No mathlib4#2741 b69c9a770ecf37eb21f7b8cf4fa00de3b62694ec
 ring_theory.localization.cardinality: 'No'
 ring_theory.localization.fraction_ring: 'No'
 ring_theory.localization.ideal: 'No'
