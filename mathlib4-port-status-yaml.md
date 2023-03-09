@@ -2713,6 +2713,8 @@ analysis.normed.group.hom:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Normed/Group/Hom.lean
   mathlib4_pr: 2748
   ported: false
