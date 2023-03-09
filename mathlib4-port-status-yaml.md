@@ -4112,7 +4112,17 @@ category_theory.preadditive.Mat:
 category_theory.preadditive.additive_functor:
   ported: false
 category_theory.preadditive.basic:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Preadditive/Basic.lean
+  mathlib4_pr: 2735
   ported: false
+  source:
+    commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
+    repo: leanprover-community/mathlib
 category_theory.preadditive.biproducts:
   ported: false
 category_theory.preadditive.eilenberg_moore:

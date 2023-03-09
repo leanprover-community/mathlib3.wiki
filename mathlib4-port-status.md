@@ -1069,7 +1069,7 @@ category_theory.pempty: Yes mathlib4#2363 2738d2ca56cbc63be80c3bd48e9ed90ad94e94
 category_theory.pi.basic: Yes mathlib4#2230 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.preadditive.Mat: 'No'
 category_theory.preadditive.additive_functor: 'No'
-category_theory.preadditive.basic: 'No'
+category_theory.preadditive.basic: No mathlib4#2735 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.preadditive.biproducts: 'No'
 category_theory.preadditive.eilenberg_moore: 'No'
 category_theory.preadditive.endo_functor: 'No'
