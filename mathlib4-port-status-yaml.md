@@ -3544,10 +3544,10 @@ category_theory.limits.constructions.filtered:
   ported: false
 category_theory.limits.constructions.finite_products_of_binary_products:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/FiniteProductsOfBinaryProducts.lean
   mathlib4_pr: 2738
   ported: false
@@ -3821,10 +3821,10 @@ category_theory.limits.shapes.normal_mono.basic:
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.normal_mono.equalizers:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/NormalMono/Equalizers.lean
   mathlib4_pr: 2737
   ported: false
@@ -4143,10 +4143,10 @@ category_theory.preadditive.additive_functor:
   ported: false
 category_theory.preadditive.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/Basic.lean
   mathlib4_pr: 2735
   ported: false
@@ -11537,10 +11537,10 @@ ring_theory.polynomial.opposites:
   ported: false
 ring_theory.polynomial.pochhammer:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Polynomial/Pochhammer.lean
   mathlib4_pr: 2733
   ported: false
