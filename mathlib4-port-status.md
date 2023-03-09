@@ -1026,7 +1026,7 @@ category_theory.monad.products: 'No'
 category_theory.monad.types: 'No'
 category_theory.monoidal.Bimod: 'No'
 category_theory.monoidal.CommMon_: 'No'
-category_theory.monoidal.End: 'No'
+category_theory.monoidal.End: No mathlib4#2759 85075bccb68ab7fa49fb05db816233fb790e4fe9
 category_theory.monoidal.Mod: 'No'
 category_theory.monoidal.Mon_: 'No'
 category_theory.monoidal.braided: 'No'

@@ -4038,7 +4038,19 @@ category_theory.monoidal.Bimod:
 category_theory.monoidal.CommMon_:
   ported: false
 category_theory.monoidal.End:
+  labels:
+  - color: cc317c
+    name: help wanted
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/End.lean
+  mathlib4_pr: 2759
   ported: false
+  source:
+    commit: 85075bccb68ab7fa49fb05db816233fb790e4fe9
+    repo: leanprover-community/mathlib
 category_theory.monoidal.Mod:
   ported: false
 category_theory.monoidal.Mon_:
