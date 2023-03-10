@@ -2942,8 +2942,10 @@ analysis.specific_limits.normed:
   ported: false
 analysis.subadditive:
   labels:
-  - color: f99094
-    name: merge-conflict
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Subadditive.lean
   mathlib4_pr: 2772
   ported: false
@@ -9669,7 +9671,17 @@ linear_algebra.sesquilinear_form:
     commit: 87c54600fe3cdc7d32ff5b50873ac724d86aef8d
     repo: leanprover-community/mathlib
 linear_algebra.smodeq:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/Smodeq.lean
+  mathlib4_pr: 2788
   ported: false
+  source:
+    commit: 146d3d1fa59c091fedaad8a4afa09d6802886d24
+    repo: leanprover-community/mathlib
 linear_algebra.span:
   mathlib4_file: Mathlib/LinearAlgebra/Span.lean
   mathlib4_pr: 2248
