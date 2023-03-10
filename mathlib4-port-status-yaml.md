@@ -3608,12 +3608,10 @@ category_theory.limits.concrete_category:
   ported: false
 category_theory.limits.cone_category:
   labels:
-  - color: cc317c
-    name: help wanted
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/ConeCategory.lean
@@ -3949,12 +3947,10 @@ category_theory.limits.shapes.kernels:
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.multiequalizer:
   labels:
-  - color: cc317c
-    name: help wanted
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Multiequalizer.lean
