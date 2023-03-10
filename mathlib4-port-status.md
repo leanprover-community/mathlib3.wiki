@@ -933,7 +933,8 @@ category_theory.limits.constructions.equalizers: Yes mathlib4#2700 3424a5932a77d
 category_theory.limits.constructions.filtered: 'No'
 category_theory.limits.constructions.finite_products_of_binary_products: Yes mathlib4#2738
   ac3ae212f394f508df43e37aa093722fa9b65d31
-category_theory.limits.constructions.limits_of_products_and_equalizers: 'No'
+category_theory.limits.constructions.limits_of_products_and_equalizers: No mathlib4#2764
+  c3019c79074b0619edb4b27553a91b2e82242395
 category_theory.limits.constructions.over.connected: 'No'
 category_theory.limits.constructions.over.default: No do not port default files
 category_theory.limits.constructions.over.products: 'No'

@@ -3597,7 +3597,17 @@ category_theory.limits.constructions.finite_products_of_binary_products:
     commit: ac3ae212f394f508df43e37aa093722fa9b65d31
     repo: leanprover-community/mathlib
 category_theory.limits.constructions.limits_of_products_and_equalizers:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/LimitsOfProductsAndEqualizers.lean
+  mathlib4_pr: 2764
   ported: false
+  source:
+    commit: c3019c79074b0619edb4b27553a91b2e82242395
+    repo: leanprover-community/mathlib
 category_theory.limits.constructions.over.connected:
   ported: false
 category_theory.limits.constructions.over.default:
