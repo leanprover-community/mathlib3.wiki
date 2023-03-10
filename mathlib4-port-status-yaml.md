@@ -116,10 +116,10 @@ algebra.algebra.spectrum:
   ported: false
 algebra.algebra.subalgebra.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Algebra/Subalgebra/Basic.lean
   mathlib4_pr: 2743
   ported: false
