@@ -116,8 +116,6 @@ algebra.algebra.spectrum:
   ported: false
 algebra.algebra.subalgebra.basic:
   labels:
-  - color: cc317c
-    name: help wanted
   - color: ffee44
     name: awaiting-review
   - color: 006B75
