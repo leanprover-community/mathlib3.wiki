@@ -3010,10 +3010,12 @@ category_theory.adjunction.comma:
   labels:
   - color: cc317c
     name: help wanted
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Adjunction/Comma.lean
-  mathlib4_pr: 2591
+  mathlib4_pr: 2767
   ported: false
   source:
     commit: 8a318021995877a44630c898d0b2bc376fceef3b
@@ -3554,7 +3556,19 @@ category_theory.limits.comma:
 category_theory.limits.concrete_category:
   ported: false
 category_theory.limits.cone_category:
+  labels:
+  - color: cc317c
+    name: help wanted
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Limits/ConeCategory.lean
+  mathlib4_pr: 2767
   ported: false
+  source:
+    commit: 18302a460eb6a071cf0bfe11a4df025c8f8af244
+    repo: leanprover-community/mathlib
 category_theory.limits.cones:
   mathlib4_file: Mathlib/CategoryTheory/Limits/Cones.lean
   mathlib4_pr: 2337
