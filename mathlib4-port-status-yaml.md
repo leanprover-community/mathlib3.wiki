@@ -9676,8 +9676,8 @@ linear_algebra.sesquilinear_form:
     repo: leanprover-community/mathlib
 linear_algebra.smodeq:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Smodeq.lean
