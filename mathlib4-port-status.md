@@ -786,7 +786,7 @@ analysis.special_functions.trigonometric.series: 'No'
 analysis.specific_limits.basic: 'No'
 analysis.specific_limits.floor_pow: 'No'
 analysis.specific_limits.normed: 'No'
-analysis.subadditive: 'No'
+analysis.subadditive: No mathlib4#2772 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.sum_integral_comparisons: 'No'
 analysis.von_neumann_algebra.basic: 'No'
 category_theory.Fintype: 'No'
@@ -2259,7 +2259,7 @@ model_theory.types: 'No'
 model_theory.ultraproducts: 'No'
 number_theory.ADE_inequality: Yes mathlib4#2155 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 number_theory.arithmetic_function: 'No'
-number_theory.basic: 'No'
+number_theory.basic: No mathlib4#2773 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
 number_theory.bernoulli: 'No'
 number_theory.bernoulli_polynomials: 'No'
 number_theory.bertrand: 'No'

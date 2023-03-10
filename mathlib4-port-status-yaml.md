@@ -2953,7 +2953,12 @@ analysis.specific_limits.floor_pow:
 analysis.specific_limits.normed:
   ported: false
 analysis.subadditive:
+  mathlib4_file: Mathlib/Analysis/Subadditive.lean
+  mathlib4_pr: 2772
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.sum_integral_comparisons:
   ported: false
 analysis.von_neumann_algebra.basic:
@@ -10199,7 +10204,17 @@ number_theory.ADE_inequality:
 number_theory.arithmetic_function:
   ported: false
 number_theory.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/NumberTheory/Basic.lean
+  mathlib4_pr: 2773
   ported: false
+  source:
+    commit: 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
+    repo: leanprover-community/mathlib
 number_theory.bernoulli:
   ported: false
 number_theory.bernoulli_polynomials:
@@ -12540,10 +12555,10 @@ topology.fiber_bundle.is_homeomorphic_trivial_bundle:
     repo: leanprover-community/mathlib
 topology.fiber_bundle.trivialization:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/FiberBundle/Trivialization.lean
   mathlib4_pr: 2707
   ported: false
@@ -12600,10 +12615,10 @@ topology.instances.discrete:
   ported: false
 topology.instances.ennreal:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Instances/ENNReal.lean
   mathlib4_pr: 2734
   ported: false
