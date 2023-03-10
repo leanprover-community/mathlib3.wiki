@@ -5237,7 +5237,17 @@ data.complex.cardinality:
 data.complex.determinant:
   ported: false
 data.complex.exponential:
+  labels:
+  - color: cc317c
+    name: help wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Complex/Exponential.lean
+  mathlib4_pr: 2785
   ported: false
+  source:
+    commit: 372edc36e5d2caafdd135769e0136b5a59186834
+    repo: leanprover-community/mathlib
 data.complex.exponential_bounds:
   ported: false
 data.complex.module:
