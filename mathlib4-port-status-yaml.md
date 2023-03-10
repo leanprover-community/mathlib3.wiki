@@ -2946,6 +2946,9 @@ analysis.specific_limits.floor_pow:
 analysis.specific_limits.normed:
   ported: false
 analysis.subadditive:
+  labels:
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Subadditive.lean
   mathlib4_pr: 2772
   ported: false
@@ -2964,6 +2967,8 @@ category_theory.abelian.basic:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Basic.lean
   mathlib4_pr: 2769
   ported: false
@@ -3650,6 +3655,8 @@ category_theory.limits.constructions.limits_of_products_and_equalizers:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/LimitsOfProductsAndEqualizers.lean
   mathlib4_pr: 2769
   ported: false
