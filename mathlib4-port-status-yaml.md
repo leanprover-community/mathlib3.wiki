@@ -12614,14 +12614,9 @@ topology.instances.complex:
 topology.instances.discrete:
   ported: false
 topology.instances.ennreal:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Instances/ENNReal.lean
   mathlib4_pr: 2734
-  ported: false
+  ported: true
   source:
     commit: 90ac7a91781abbb5f0206888d68bd095f88c4229
     repo: leanprover-community/mathlib
