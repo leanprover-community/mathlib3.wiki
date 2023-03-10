@@ -3012,8 +3012,6 @@ category_theory.adjunction.comma:
     name: help wanted
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Adjunction/Comma.lean
   mathlib4_pr: 2591
   ported: false
