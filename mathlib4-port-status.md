@@ -1527,7 +1527,7 @@ data.nat.choose.dvd: Yes mathlib4#1221 966e0cf0685c9cedf8a3283ac69eef4d5f2eaca2
 data.nat.choose.factorization: 'No'
 data.nat.choose.multinomial: No mathlib4#2361 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 data.nat.choose.sum: Yes mathlib4#2121 4c19a16e4b705bf135cf9a80ac18fcc99c438514
-data.nat.choose.vandermonde: No mathlib4#2766 d6814c584384ddf2825ff038e868451a7c956f31
+data.nat.choose.vandermonde: 'No'
 data.nat.count: Yes mathlib4#2209 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 data.nat.digits: Yes mathlib4#2300 369525b73f229ccd76a6ec0e0e0bf2be57599768
 data.nat.dist: Yes mathlib4#1023 d50b12ae8e2bd910d08a94823976adae9825718b

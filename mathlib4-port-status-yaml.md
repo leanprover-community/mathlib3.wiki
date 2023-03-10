@@ -2722,10 +2722,10 @@ analysis.normed.group.controlled_closure:
   ported: false
 analysis.normed.group.hom:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Normed/Group/Hom.lean
   mathlib4_pr: 2748
   ported: false
@@ -4087,8 +4087,8 @@ category_theory.monoidal.CommMon_:
   ported: false
 category_theory.monoidal.End:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/End.lean
@@ -6921,19 +6921,7 @@ data.nat.choose.sum:
     commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
     repo: leanprover-community/mathlib
 data.nat.choose.vandermonde:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  - color: acff3f
-    name: easy
-  mathlib4_file: Mathlib/Data/Nat/Choose/Vandermonde.lean
-  mathlib4_pr: 2766
   ported: false
-  source:
-    commit: d6814c584384ddf2825ff038e868451a7c956f31
-    repo: leanprover-community/mathlib
 data.nat.count:
   mathlib4_file: Mathlib/Data/Nat/Count.lean
   mathlib4_pr: 2209
