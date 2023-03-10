@@ -2688,6 +2688,11 @@ analysis.normed.group.add_circle:
 analysis.normed.group.add_torsor:
   ported: false
 analysis.normed.group.ball_sphere:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Normed/Group/BallSphere.lean
   mathlib4_pr: 2771
   ported: false
@@ -3593,10 +3598,8 @@ category_theory.limits.concrete_category:
   ported: false
 category_theory.limits.cone_category:
   labels:
-  - color: cc317c
-    name: help wanted
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/ConeCategory.lean
