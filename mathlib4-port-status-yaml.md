@@ -3583,14 +3583,9 @@ category_theory.limits.bicones:
 category_theory.limits.colimit_limit:
   ported: false
 category_theory.limits.comma:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Comma.lean
   mathlib4_pr: 2776
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
