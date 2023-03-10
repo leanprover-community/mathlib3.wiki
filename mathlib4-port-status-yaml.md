@@ -2952,8 +2952,8 @@ analysis.specific_limits.normed:
   ported: false
 analysis.subadditive:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Subadditive.lean
