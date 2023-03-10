@@ -7201,6 +7201,13 @@ data.num.bitwise:
     commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
     repo: leanprover-community/mathlib
 data.num.lemmas:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Data/Num/Lemmas.lean
   mathlib4_pr: 2784
   ported: false
