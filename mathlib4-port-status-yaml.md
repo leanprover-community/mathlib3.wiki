@@ -2799,16 +2799,9 @@ analysis.normed_space.hahn_banach.extension:
 analysis.normed_space.hahn_banach.separation:
   ported: false
 analysis.normed_space.indicator_function:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  - color: acff3f
-    name: easy
   mathlib4_file: Mathlib/Analysis/NormedSpace/IndicatorFunction.lean
   mathlib4_pr: 2774
-  ported: false
+  ported: true
   source:
     commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
     repo: leanprover-community/mathlib
