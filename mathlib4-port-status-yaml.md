@@ -6921,7 +6921,12 @@ data.nat.choose.sum:
     commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
     repo: leanprover-community/mathlib
 data.nat.choose.vandermonde:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/Choose/Vandermonde.lean
+  mathlib4_pr: 2766
+  ported: true
+  source:
+    commit: d6814c584384ddf2825ff038e868451a7c956f31
+    repo: leanprover-community/mathlib
 data.nat.count:
   mathlib4_file: Mathlib/Data/Nat/Count.lean
   mathlib4_pr: 2209
