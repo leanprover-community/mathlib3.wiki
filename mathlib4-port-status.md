@@ -942,7 +942,7 @@ category_theory.limits.constructions.pullbacks: Yes mathlib4#2658 cd7a8a184d7c56
 category_theory.limits.constructions.weakly_initial: 'No'
 category_theory.limits.constructions.zero_objects: 'No'
 category_theory.limits.creates: Yes mathlib4#2646 fe5e4ce6c72d96d77ad40ac832a6e7f8040990bc
-category_theory.limits.essentially_small: 'No'
+category_theory.limits.essentially_small: No mathlib4#2778 952e7ee9eaf835f322f2d01ca6cf06ed0ab6d2c5
 category_theory.limits.exact_functor: Yes mathlib4#2697 9fc53308a90fac244ac715308e1f9c969e6843a4
 category_theory.limits.filtered: Yes mathlib4#2541 e4ee4e30418efcb8cf304ba76ad653aeec04ba6e
 category_theory.limits.filtered_colimit_commutes_finite_limit: 'No'

@@ -3691,7 +3691,17 @@ category_theory.limits.creates:
     commit: fe5e4ce6c72d96d77ad40ac832a6e7f8040990bc
     repo: leanprover-community/mathlib
 category_theory.limits.essentially_small:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Limits/EssentiallySmall.lean
+  mathlib4_pr: 2778
   ported: false
+  source:
+    commit: 952e7ee9eaf835f322f2d01ca6cf06ed0ab6d2c5
+    repo: leanprover-community/mathlib
 category_theory.limits.exact_functor:
   mathlib4_file: Mathlib/CategoryTheory/Limits/ExactFunctor.lean
   mathlib4_pr: 2697
