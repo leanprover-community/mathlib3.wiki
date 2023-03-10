@@ -3035,16 +3035,9 @@ category_theory.adjunction.basic:
     commit: d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
     repo: leanprover-community/mathlib
 category_theory.adjunction.comma:
-  labels:
-  - color: cc317c
-    name: help wanted
-  - color: e899cd
-    name: WIP
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Adjunction/Comma.lean
-  mathlib4_pr: 2767
-  ported: false
+  mathlib4_pr: 2591
+  ported: true
   source:
     commit: 8a318021995877a44630c898d0b2bc376fceef3b
     repo: leanprover-community/mathlib
@@ -4591,14 +4584,9 @@ combinatorics.hall.finite:
     commit: d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
     repo: leanprover-community/mathlib
 combinatorics.hindman:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Combinatorics/Hindman.lean
   mathlib4_pr: 2280
-  ported: false
+  ported: true
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
@@ -10196,6 +10184,8 @@ number_theory.arithmetic_function:
   ported: false
 number_theory.basic:
   labels:
+  - color: cc317c
+    name: help wanted
   - color: e899cd
     name: WIP
   - color: 006B75

@@ -813,7 +813,7 @@ category_theory.additive.basic: 'No'
 category_theory.adhesive: 'No'
 category_theory.adjunction.adjoint_functor_theorems: 'No'
 category_theory.adjunction.basic: Yes mathlib4#2198 d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
-category_theory.adjunction.comma: No mathlib4#2767 8a318021995877a44630c898d0b2bc376fceef3b
+category_theory.adjunction.comma: Yes mathlib4#2591 8a318021995877a44630c898d0b2bc376fceef3b
 category_theory.adjunction.evaluation: Yes mathlib4#2698 937c692d73f5130c7fecd3fd32e81419f4e04eb7
 category_theory.adjunction.fully_faithful: Yes mathlib4#2418 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
 category_theory.adjunction.lifting: 'No'
@@ -1161,7 +1161,7 @@ combinatorics.double_counting: Yes mathlib4#1715 1126441d6bccf98c81214a0780c73d4
 combinatorics.hales_jewett: Yes mathlib4#1704 1126441d6bccf98c81214a0780c73d499f6721fe
 combinatorics.hall.basic: 'No'
 combinatorics.hall.finite: Yes mathlib4#1763 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
-combinatorics.hindman: No mathlib4#2280 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+combinatorics.hindman: Yes mathlib4#2280 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 combinatorics.partition: Yes mathlib4#2264 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 combinatorics.pigeonhole: Yes mathlib4#1758 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 combinatorics.quiver.arborescence: Yes mathlib4#997 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
