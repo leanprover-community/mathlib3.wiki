@@ -2979,6 +2979,8 @@ category_theory.abelian.basic:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Basic.lean
   mathlib4_pr: 2769
   ported: false
@@ -3603,6 +3605,8 @@ category_theory.limits.concrete_category:
   ported: false
 category_theory.limits.cone_category:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -3658,6 +3662,8 @@ category_theory.limits.constructions.limits_of_products_and_equalizers:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/LimitsOfProductsAndEqualizers.lean
   mathlib4_pr: 2769
   ported: false
@@ -3940,6 +3946,8 @@ category_theory.limits.shapes.kernels:
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.multiequalizer:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -4092,8 +4100,8 @@ category_theory.linear.basic:
     repo: leanprover-community/mathlib
 category_theory.linear.functor_category:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Linear/FunctorCategory.lean
@@ -4416,6 +4424,8 @@ category_theory.sites.dense_subsite:
   ported: false
 category_theory.sites.grothendieck:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
