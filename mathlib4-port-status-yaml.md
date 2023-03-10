@@ -2721,14 +2721,9 @@ analysis.normed.group.completion:
 analysis.normed.group.controlled_closure:
   ported: false
 analysis.normed.group.hom:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Normed/Group/Hom.lean
   mathlib4_pr: 2748
-  ported: false
+  ported: true
   source:
     commit: 3c4225288b55380a90df078ebae0991080b12393
     repo: leanprover-community/mathlib
