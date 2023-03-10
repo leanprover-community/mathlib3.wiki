@@ -3584,10 +3584,10 @@ category_theory.limits.colimit_limit:
   ported: false
 category_theory.limits.comma:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Comma.lean
   mathlib4_pr: 2776
   ported: false
@@ -3598,12 +3598,14 @@ category_theory.limits.concrete_category:
   ported: false
 category_theory.limits.cone_category:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: cc317c
+    name: help wanted
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/ConeCategory.lean
-  mathlib4_pr: 2767
+  mathlib4_pr: 2786
   ported: false
   source:
     commit: 18302a460eb6a071cf0bfe11a4df025c8f8af244
@@ -3926,7 +3928,19 @@ category_theory.limits.shapes.kernels:
     commit: 956af7c76589f444f2e1313911bad16366ea476d
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.multiequalizer:
+  labels:
+  - color: cc317c
+    name: help wanted
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Multiequalizer.lean
+  mathlib4_pr: 2786
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.limits.shapes.normal_mono.basic:
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/NormalMono/Basic.lean
   mathlib4_pr: 2732
