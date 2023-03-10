@@ -953,7 +953,7 @@ category_theory.limits.functor_category: Yes mathlib4#2380 e97cf15cd1aec9bd5c193
 category_theory.limits.has_limits: Yes mathlib4#2368 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 category_theory.limits.is_limit: Yes mathlib4#2354 740acc0e6f9adf4423f92a485d0456fc271482da
 category_theory.limits.kan_extension: Yes mathlib4#2601 c9c9fa15fec7ca18e9ec97306fb8764bfe988a7e
-category_theory.limits.lattice: 'No'
+category_theory.limits.lattice: No mathlib4#2787 c3019c79074b0619edb4b27553a91b2e82242395
 category_theory.limits.mono_coprod: 'No'
 category_theory.limits.opposites: 'No'
 category_theory.limits.over: 'No'

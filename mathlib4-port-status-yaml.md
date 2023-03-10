@@ -3750,7 +3750,17 @@ category_theory.limits.kan_extension:
     commit: c9c9fa15fec7ca18e9ec97306fb8764bfe988a7e
     repo: leanprover-community/mathlib
 category_theory.limits.lattice:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Lattice.lean
+  mathlib4_pr: 2787
   ported: false
+  source:
+    commit: c3019c79074b0619edb4b27553a91b2e82242395
+    repo: leanprover-community/mathlib
 category_theory.limits.mono_coprod:
   ported: false
 category_theory.limits.opposites:
