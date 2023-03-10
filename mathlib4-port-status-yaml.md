@@ -2695,7 +2695,12 @@ analysis.normed.group.add_circle:
 analysis.normed.group.add_torsor:
   ported: false
 analysis.normed.group.ball_sphere:
+  mathlib4_file: Mathlib/Analysis/Normed/Group/BallSphere.lean
+  mathlib4_pr: 2771
   ported: false
+  source:
+    commit: 3339976e2bcae9f1c81e620836d1eb736e3c4700
+    repo: leanprover-community/mathlib
 analysis.normed.group.basic:
   mathlib4_file: Mathlib/Analysis/Normed/Group/Basic.lean
   mathlib4_pr: 2736
@@ -2704,7 +2709,17 @@ analysis.normed.group.basic:
     commit: 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
     repo: leanprover-community/mathlib
 analysis.normed.group.completion:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Normed/Group/Completion.lean
+  mathlib4_pr: 2770
   ported: false
+  source:
+    commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
+    repo: leanprover-community/mathlib
 analysis.normed.group.controlled_closure:
   ported: false
 analysis.normed.group.hom:
@@ -12775,9 +12790,6 @@ topology.metric_space.equicontinuity:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 topology.metric_space.gluing:
-  labels:
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Topology/MetricSpace/Gluing.lean
   mathlib4_pr: 2711
   ported: false
