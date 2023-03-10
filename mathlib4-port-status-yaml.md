@@ -2805,10 +2805,10 @@ analysis.normed_space.hahn_banach.separation:
   ported: false
 analysis.normed_space.indicator_function:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   - color: acff3f
     name: easy
   mathlib4_file: Mathlib/Analysis/NormedSpace/IndicatorFunction.lean
@@ -3576,7 +3576,17 @@ category_theory.lifting_properties.basic:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
     repo: leanprover-community/mathlib
 category_theory.limits.bicones:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Bicones.lean
+  mathlib4_pr: 2775
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.limits.colimit_limit:
   ported: false
 category_theory.limits.comma:
@@ -4087,10 +4097,10 @@ category_theory.monoidal.CommMon_:
   ported: false
 category_theory.monoidal.End:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/End.lean
   mathlib4_pr: 2759
   ported: false
@@ -4251,14 +4261,9 @@ category_theory.preadditive.basic:
     commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
     repo: leanprover-community/mathlib
 category_theory.preadditive.biproducts:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/Biproducts.lean
-  mathlib4_pr: 2769
-  ported: false
+  mathlib4_pr: 2760
+  ported: true
   source:
     commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
     repo: leanprover-community/mathlib

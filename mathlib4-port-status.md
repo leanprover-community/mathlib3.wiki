@@ -920,7 +920,7 @@ category_theory.isomorphism: Yes mathlib4#749 8350c34a64b9bc3fc64335df8006bffcad
 category_theory.isomorphism_classes: Yes mathlib4#2394 28aa996fc6fb4317f0083c4e6daf79878d81be33
 category_theory.lifting_properties.adjunction: Yes mathlib4#2329 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.lifting_properties.basic: Yes mathlib4#2325 32253a1a1071173b33dc7d6a218cf722c6feb514
-category_theory.limits.bicones: 'No'
+category_theory.limits.bicones: No mathlib4#2775 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.limits.colimit_limit: 'No'
 category_theory.limits.comma: 'No'
 category_theory.limits.concrete_category: 'No'
@@ -1072,7 +1072,7 @@ category_theory.pi.basic: Yes mathlib4#2230 dc6c365e751e34d100e80fe6e314c3c3e0fd
 category_theory.preadditive.Mat: 'No'
 category_theory.preadditive.additive_functor: 'No'
 category_theory.preadditive.basic: Yes mathlib4#2735 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
-category_theory.preadditive.biproducts: No mathlib4#2769 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
+category_theory.preadditive.biproducts: Yes mathlib4#2760 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.preadditive.eilenberg_moore: 'No'
 category_theory.preadditive.endo_functor: 'No'
 category_theory.preadditive.functor_category: Yes mathlib4#2746 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
