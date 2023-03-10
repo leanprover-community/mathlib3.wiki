@@ -2682,7 +2682,17 @@ analysis.mean_inequalities:
 analysis.mean_inequalities_pow:
   ported: false
 analysis.normed.field.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Normed/Field/Basic.lean
+  mathlib4_pr: 2792
   ported: false
+  source:
+    commit: f06058e64b7e8397234455038f3f8aec83aaba5a
+    repo: leanprover-community/mathlib
 analysis.normed.field.infinite_sum:
   ported: false
 analysis.normed.field.unit_ball:

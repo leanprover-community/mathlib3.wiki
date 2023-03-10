@@ -669,7 +669,7 @@ analysis.locally_convex.with_seminorms: 'No'
 analysis.matrix: 'No'
 analysis.mean_inequalities: 'No'
 analysis.mean_inequalities_pow: 'No'
-analysis.normed.field.basic: 'No'
+analysis.normed.field.basic: No mathlib4#2792 f06058e64b7e8397234455038f3f8aec83aaba5a
 analysis.normed.field.infinite_sum: 'No'
 analysis.normed.field.unit_ball: 'No'
 analysis.normed.group.SemiNormedGroup: 'No'
