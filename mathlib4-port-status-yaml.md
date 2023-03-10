@@ -124,7 +124,17 @@ algebra.algebra.subalgebra.basic:
 algebra.algebra.subalgebra.pointwise:
   ported: false
 algebra.algebra.subalgebra.tower:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Algebra/Subalgebra/Tower.lean
+  mathlib4_pr: 2790
   ported: false
+  source:
+    commit: a35ddf20601f85f78cd57e7f5b09ed528d71b7af
+    repo: leanprover-community/mathlib
 algebra.algebra.tower:
   mathlib4_file: Mathlib/Algebra/Algebra/Tower.lean
   mathlib4_pr: 2548
@@ -3571,8 +3581,6 @@ category_theory.limits.bicones:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Bicones.lean
   mathlib4_pr: 2775
   ported: false
@@ -3600,8 +3608,6 @@ category_theory.limits.cone_category:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/ConeCategory.lean
   mathlib4_pr: 2786
   ported: false
@@ -3945,8 +3951,6 @@ category_theory.limits.shapes.multiequalizer:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Multiequalizer.lean
   mathlib4_pr: 2786
   ported: false
@@ -12418,7 +12422,17 @@ topology.algebra.uniform_mul_action:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 topology.algebra.uniform_ring:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Algebra/UniformRing.lean
+  mathlib4_pr: 2789
   ported: false
+  source:
+    commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
+    repo: leanprover-community/mathlib
 topology.algebra.valuation:
   ported: false
 topology.algebra.valued_field:

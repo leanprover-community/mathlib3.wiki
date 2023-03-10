@@ -54,7 +54,7 @@ algebra.algebra.restrict_scalars: Yes mathlib4#2563 c310cfdc40da4d99a10a58c33a95
 algebra.algebra.spectrum: 'No'
 algebra.algebra.subalgebra.basic: Yes mathlib4#2743 c4658a649d216f57e99621708b09dcb3dcccbd23
 algebra.algebra.subalgebra.pointwise: 'No'
-algebra.algebra.subalgebra.tower: 'No'
+algebra.algebra.subalgebra.tower: No mathlib4#2790 a35ddf20601f85f78cd57e7f5b09ed528d71b7af
 algebra.algebra.tower: Yes mathlib4#2548 71150516f28d9826c7341f8815b31f7d8770c212
 algebra.algebra.unitization: 'No'
 algebra.algebraic_card: 'No'
@@ -2766,7 +2766,7 @@ topology.algebra.uniform_field: 'No'
 topology.algebra.uniform_filter_basis: 'No'
 topology.algebra.uniform_group: Yes mathlib4#2480 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.algebra.uniform_mul_action: Yes mathlib4#2499 70fd9563a21e7b963887c9360bd29b2393e6225a
-topology.algebra.uniform_ring: 'No'
+topology.algebra.uniform_ring: No mathlib4#2789 9a59dcb7a2d06bf55da57b9030169219980660cd
 topology.algebra.valuation: 'No'
 topology.algebra.valued_field: 'No'
 topology.algebra.with_zero_topology: No mathlib4#2703 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
