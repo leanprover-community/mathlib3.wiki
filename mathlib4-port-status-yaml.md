@@ -4566,8 +4566,8 @@ combinatorics.hall.finite:
     repo: leanprover-community/mathlib
 combinatorics.hindman:
   labels:
-  - color: cc317c
-    name: help wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Combinatorics/Hindman.lean
