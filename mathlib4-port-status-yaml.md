@@ -2961,16 +2961,9 @@ analysis.specific_limits.floor_pow:
 analysis.specific_limits.normed:
   ported: false
 analysis.subadditive:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Subadditive.lean
   mathlib4_pr: 2772
-  ported: false
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
@@ -4102,7 +4095,17 @@ category_theory.linear.basic:
     commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
     repo: leanprover-community/mathlib
 category_theory.linear.functor_category:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Linear/FunctorCategory.lean
+  mathlib4_pr: 2793
   ported: false
+  source:
+    commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
+    repo: leanprover-community/mathlib
 category_theory.linear.linear_functor:
   ported: false
 category_theory.linear.yoneda:

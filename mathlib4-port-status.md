@@ -786,7 +786,7 @@ analysis.special_functions.trigonometric.series: 'No'
 analysis.specific_limits.basic: 'No'
 analysis.specific_limits.floor_pow: 'No'
 analysis.specific_limits.normed: 'No'
-analysis.subadditive: No mathlib4#2772 f2ce6086713c78a7f880485f7917ea547a215982
+analysis.subadditive: Yes mathlib4#2772 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.sum_integral_comparisons: 'No'
 analysis.von_neumann_algebra.basic: 'No'
 category_theory.Fintype: 'No'
@@ -1009,7 +1009,7 @@ category_theory.limits.types: No mathlib4#2712 4aa2a2e17940311e47007f087c9df229e
 category_theory.limits.unit: Yes mathlib4#2597 c85d2ff93210de84373ab4c9c6dba2b78494961e
 category_theory.limits.yoneda: Yes mathlib4#2381 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
 category_theory.linear.basic: Yes mathlib4#2744 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
-category_theory.linear.functor_category: 'No'
+category_theory.linear.functor_category: No mathlib4#2793 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.linear.linear_functor: 'No'
 category_theory.linear.yoneda: 'No'
 category_theory.localization.construction: 'No'
