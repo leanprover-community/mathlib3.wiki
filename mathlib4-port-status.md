@@ -1264,7 +1264,7 @@ data.buffer.parser.basic: 'No'
 data.buffer.parser.numeral: 'No'
 data.bundle: Yes mathlib4#1288 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
 data.char: Yes _ c4658a649d216f57e99621708b09dcb3dcccbd23
-data.complex.basic: No mathlib4#2718 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
+data.complex.basic: Yes mathlib4#2718 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 data.complex.cardinality: 'No'
 data.complex.determinant: 'No'
 data.complex.exponential: 'No'
