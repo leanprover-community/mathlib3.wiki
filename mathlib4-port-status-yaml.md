@@ -11501,7 +11501,17 @@ ring_theory.localization.basic:
 ring_theory.localization.cardinality:
   ported: false
 ring_theory.localization.fraction_ring:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Localization/FractionRing.lean
+  mathlib4_pr: 2763
   ported: false
+  source:
+    commit: 831c494092374cfe9f50591ed0ac81a25efc5b86
+    repo: leanprover-community/mathlib
 ring_theory.localization.ideal:
   ported: false
 ring_theory.localization.integer:
