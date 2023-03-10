@@ -7201,7 +7201,12 @@ data.num.bitwise:
     commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
     repo: leanprover-community/mathlib
 data.num.lemmas:
+  mathlib4_file: Mathlib/Data/Num/Lemmas.lean
+  mathlib4_pr: 2784
   ported: false
+  source:
+    commit: 7ac96dea0572f31067e9e35bebbecef7fa3fa91a
+    repo: leanprover-community/mathlib
 data.num.prime:
   ported: false
 data.opposite:
