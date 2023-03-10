@@ -12423,6 +12423,8 @@ topology.algebra.uniform_mul_action:
     repo: leanprover-community/mathlib
 topology.algebra.uniform_ring:
   labels:
+  - color: cc317c
+    name: help wanted
   - color: e899cd
     name: WIP
   - color: 006B75
