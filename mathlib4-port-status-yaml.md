@@ -6919,8 +6919,8 @@ data.nat.choose.sum:
     repo: leanprover-community/mathlib
 data.nat.choose.vandermonde:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   - color: acff3f
