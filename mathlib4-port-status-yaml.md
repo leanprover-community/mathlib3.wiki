@@ -6904,6 +6904,8 @@ data.nat.choose.sum:
     repo: leanprover-community/mathlib
 data.nat.choose.vandermonde:
   labels:
+  - color: cc317c
+    name: help wanted
   - color: e899cd
     name: WIP
   - color: 006B75
