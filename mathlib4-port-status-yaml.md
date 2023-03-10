@@ -2688,14 +2688,9 @@ analysis.normed.group.add_circle:
 analysis.normed.group.add_torsor:
   ported: false
 analysis.normed.group.ball_sphere:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Normed/Group/BallSphere.lean
   mathlib4_pr: 2771
-  ported: false
+  ported: true
   source:
     commit: 3339976e2bcae9f1c81e620836d1eb736e3c4700
     repo: leanprover-community/mathlib
@@ -3574,6 +3569,8 @@ category_theory.limits.bicones:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Bicones.lean
   mathlib4_pr: 2775
   ported: false
@@ -3601,6 +3598,8 @@ category_theory.limits.cone_category:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/ConeCategory.lean
   mathlib4_pr: 2786
   ported: false
@@ -3944,6 +3943,8 @@ category_theory.limits.shapes.multiequalizer:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Multiequalizer.lean
   mathlib4_pr: 2786
   ported: false

@@ -677,7 +677,7 @@ analysis.normed.group.SemiNormedGroup.completion: 'No'
 analysis.normed.group.SemiNormedGroup.kernels: 'No'
 analysis.normed.group.add_circle: 'No'
 analysis.normed.group.add_torsor: 'No'
-analysis.normed.group.ball_sphere: No mathlib4#2771 3339976e2bcae9f1c81e620836d1eb736e3c4700
+analysis.normed.group.ball_sphere: Yes mathlib4#2771 3339976e2bcae9f1c81e620836d1eb736e3c4700
 analysis.normed.group.basic: Yes mathlib4#2736 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
 analysis.normed.group.completion: Yes mathlib4#2770 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 analysis.normed.group.controlled_closure: 'No'
