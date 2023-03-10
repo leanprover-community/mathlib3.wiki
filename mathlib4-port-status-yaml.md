@@ -3692,8 +3692,8 @@ category_theory.limits.creates:
     repo: leanprover-community/mathlib
 category_theory.limits.essentially_small:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/EssentiallySmall.lean
@@ -4262,7 +4262,17 @@ category_theory.pi.basic:
 category_theory.preadditive.Mat:
   ported: false
 category_theory.preadditive.additive_functor:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Preadditive/AdditiveFunctor.lean
+  mathlib4_pr: 2779
   ported: false
+  source:
+    commit: ee89acdf96a0b45afe3eea493bceb2a80a0f2efa
+    repo: leanprover-community/mathlib
 category_theory.preadditive.basic:
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/Basic.lean
   mathlib4_pr: 2735
