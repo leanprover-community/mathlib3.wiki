@@ -2946,7 +2946,17 @@ analysis.von_neumann_algebra.basic:
 category_theory.Fintype:
   ported: false
 category_theory.abelian.basic:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Abelian/Basic.lean
+  mathlib4_pr: 2769
   ported: false
+  source:
+    commit: 8c75ef3517d4106e89fe524e6281d0b0545f47fc
+    repo: leanprover-community/mathlib
 category_theory.abelian.diagram_lemmas.four:
   ported: false
 category_theory.abelian.exact:
@@ -3610,12 +3620,12 @@ category_theory.limits.constructions.finite_products_of_binary_products:
     repo: leanprover-community/mathlib
 category_theory.limits.constructions.limits_of_products_and_equalizers:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/LimitsOfProductsAndEqualizers.lean
-  mathlib4_pr: 2764
+  mathlib4_pr: 2769
   ported: false
   source:
     commit: c3019c79074b0619edb4b27553a91b2e82242395
@@ -4224,14 +4234,12 @@ category_theory.preadditive.basic:
     repo: leanprover-community/mathlib
 category_theory.preadditive.biproducts:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/Biproducts.lean
-  mathlib4_pr: 2760
+  mathlib4_pr: 2769
   ported: false
   source:
     commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3

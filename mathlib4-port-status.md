@@ -790,7 +790,7 @@ analysis.subadditive: 'No'
 analysis.sum_integral_comparisons: 'No'
 analysis.von_neumann_algebra.basic: 'No'
 category_theory.Fintype: 'No'
-category_theory.abelian.basic: 'No'
+category_theory.abelian.basic: No mathlib4#2769 8c75ef3517d4106e89fe524e6281d0b0545f47fc
 category_theory.abelian.diagram_lemmas.four: 'No'
 category_theory.abelian.exact: 'No'
 category_theory.abelian.ext: 'No'
@@ -933,7 +933,7 @@ category_theory.limits.constructions.equalizers: Yes mathlib4#2700 3424a5932a77d
 category_theory.limits.constructions.filtered: 'No'
 category_theory.limits.constructions.finite_products_of_binary_products: Yes mathlib4#2738
   ac3ae212f394f508df43e37aa093722fa9b65d31
-category_theory.limits.constructions.limits_of_products_and_equalizers: No mathlib4#2764
+category_theory.limits.constructions.limits_of_products_and_equalizers: No mathlib4#2769
   c3019c79074b0619edb4b27553a91b2e82242395
 category_theory.limits.constructions.over.connected: 'No'
 category_theory.limits.constructions.over.default: No do not port default files
@@ -1072,7 +1072,7 @@ category_theory.pi.basic: Yes mathlib4#2230 dc6c365e751e34d100e80fe6e314c3c3e0fd
 category_theory.preadditive.Mat: 'No'
 category_theory.preadditive.additive_functor: 'No'
 category_theory.preadditive.basic: Yes mathlib4#2735 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
-category_theory.preadditive.biproducts: No mathlib4#2760 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
+category_theory.preadditive.biproducts: No mathlib4#2769 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.preadditive.eilenberg_moore: 'No'
 category_theory.preadditive.endo_functor: 'No'
 category_theory.preadditive.functor_category: Yes mathlib4#2746 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
