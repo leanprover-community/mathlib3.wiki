@@ -3691,14 +3691,9 @@ category_theory.limits.creates:
     commit: fe5e4ce6c72d96d77ad40ac832a6e7f8040990bc
     repo: leanprover-community/mathlib
 category_theory.limits.essentially_small:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/EssentiallySmall.lean
   mathlib4_pr: 2778
-  ported: false
+  ported: true
   source:
     commit: 952e7ee9eaf835f322f2d01ca6cf06ed0ab6d2c5
     repo: leanprover-community/mathlib
