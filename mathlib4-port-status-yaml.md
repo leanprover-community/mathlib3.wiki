@@ -3584,8 +3584,8 @@ category_theory.limits.colimit_limit:
   ported: false
 category_theory.limits.comma:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Comma.lean
