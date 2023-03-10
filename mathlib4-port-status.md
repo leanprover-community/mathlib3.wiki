@@ -715,7 +715,7 @@ analysis.normed_space.extr: 'No'
 analysis.normed_space.finite_dimension: 'No'
 analysis.normed_space.hahn_banach.extension: 'No'
 analysis.normed_space.hahn_banach.separation: 'No'
-analysis.normed_space.indicator_function: 'No'
+analysis.normed_space.indicator_function: No mathlib4#2774 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 analysis.normed_space.int: 'No'
 analysis.normed_space.is_R_or_C: 'No'
 analysis.normed_space.linear_isometry: 'No'

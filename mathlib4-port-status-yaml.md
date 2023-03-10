@@ -2809,7 +2809,19 @@ analysis.normed_space.hahn_banach.extension:
 analysis.normed_space.hahn_banach.separation:
   ported: false
 analysis.normed_space.indicator_function:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: acff3f
+    name: easy
+  mathlib4_file: Mathlib/Analysis/NormedSpace/IndicatorFunction.lean
+  mathlib4_pr: 2774
   ported: false
+  source:
+    commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
+    repo: leanprover-community/mathlib
 analysis.normed_space.int:
   ported: false
 analysis.normed_space.is_R_or_C:
@@ -4080,8 +4092,8 @@ category_theory.monoidal.CommMon_:
   ported: false
 category_theory.monoidal.End:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/End.lean
@@ -9209,6 +9221,8 @@ linear_algebra.adic_completion:
   ported: false
 linear_algebra.affine_space.affine_equiv:
   labels:
+  - color: cc317c
+    name: help wanted
   - color: e899cd
     name: WIP
   - color: 006B75
