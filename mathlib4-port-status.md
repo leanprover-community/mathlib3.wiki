@@ -2831,7 +2831,7 @@ topology.inseparable: Yes mathlib4#1908 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.instances.add_circle: 'No'
 topology.instances.complex: 'No'
 topology.instances.discrete: 'No'
-topology.instances.ennreal: No mathlib4#2734 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
+topology.instances.ennreal: No mathlib4#2734 90ac7a91781abbb5f0206888d68bd095f88c4229
 topology.instances.ereal: 'No'
 topology.instances.int: Yes mathlib4#2612 70fd9563a21e7b963887c9360bd29b2393e6225a
 topology.instances.irrational: 'No'

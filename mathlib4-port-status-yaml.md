@@ -6904,12 +6904,12 @@ data.nat.choose.sum:
     repo: leanprover-community/mathlib
 data.nat.choose.vandermonde:
   labels:
-  - color: cc317c
-    name: help wanted
   - color: e899cd
     name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: acff3f
+    name: easy
   mathlib4_file: Mathlib/Data/Nat/Choose/Vandermonde.lean
   mathlib4_pr: 2766
   ported: false
@@ -12585,15 +12585,15 @@ topology.instances.discrete:
   ported: false
 topology.instances.ennreal:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/Instances/ENNReal.lean
   mathlib4_pr: 2734
   ported: false
   source:
-    commit: 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
+    commit: 90ac7a91781abbb5f0206888d68bd095f88c4229
     repo: leanprover-community/mathlib
 topology.instances.ereal:
   ported: false
