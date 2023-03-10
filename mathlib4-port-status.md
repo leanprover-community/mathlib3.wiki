@@ -922,7 +922,7 @@ category_theory.lifting_properties.adjunction: Yes mathlib4#2329 32253a1a1071173
 category_theory.lifting_properties.basic: Yes mathlib4#2325 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.limits.bicones: No mathlib4#2775 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.limits.colimit_limit: 'No'
-category_theory.limits.comma: 'No'
+category_theory.limits.comma: No mathlib4#2776 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.limits.concrete_category: 'No'
 category_theory.limits.cone_category: No mathlib4#2767 18302a460eb6a071cf0bfe11a4df025c8f8af244
 category_theory.limits.cones: Yes mathlib4#2337 740acc0e6f9adf4423f92a485d0456fc271482da
@@ -1027,7 +1027,7 @@ category_theory.monad.products: 'No'
 category_theory.monad.types: 'No'
 category_theory.monoidal.Bimod: 'No'
 category_theory.monoidal.CommMon_: 'No'
-category_theory.monoidal.End: No mathlib4#2759 85075bccb68ab7fa49fb05db816233fb790e4fe9
+category_theory.monoidal.End: Yes mathlib4#2759 85075bccb68ab7fa49fb05db816233fb790e4fe9
 category_theory.monoidal.Mod: 'No'
 category_theory.monoidal.Mon_: 'No'
 category_theory.monoidal.braided: 'No'

@@ -3585,7 +3585,17 @@ category_theory.limits.bicones:
 category_theory.limits.colimit_limit:
   ported: false
 category_theory.limits.comma:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Comma.lean
+  mathlib4_pr: 2776
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.limits.concrete_category:
   ported: false
 category_theory.limits.cone_category:
@@ -4091,14 +4101,9 @@ category_theory.monoidal.Bimod:
 category_theory.monoidal.CommMon_:
   ported: false
 category_theory.monoidal.End:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/End.lean
   mathlib4_pr: 2759
-  ported: false
+  ported: true
   source:
     commit: 85075bccb68ab7fa49fb05db816233fb790e4fe9
     repo: leanprover-community/mathlib
