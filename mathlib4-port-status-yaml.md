@@ -11325,6 +11325,8 @@ probability.integration:
   ported: false
 probability.kernel.basic:
   ported: false
+probability.kernel.composition:
+  ported: false
 probability.martingale.basic:
   ported: false
 probability.martingale.borel_cantelli:
