@@ -2726,7 +2726,7 @@ topology.algebra.infinite_sum.module: 'No'
 topology.algebra.infinite_sum.order: Yes mathlib4#2644 32253a1a1071173b33dc7d6a218cf722c6feb514
 topology.algebra.infinite_sum.real: Yes mathlib4#2673 9a59dcb7a2d06bf55da57b9030169219980660cd
 topology.algebra.infinite_sum.ring: Yes mathlib4#2640 9a59dcb7a2d06bf55da57b9030169219980660cd
-topology.algebra.localization: No mathlib4#2802 9a59dcb7a2d06bf55da57b9030169219980660cd
+topology.algebra.localization: Yes mathlib4#2802 9a59dcb7a2d06bf55da57b9030169219980660cd
 topology.algebra.module.basic: 'No'
 topology.algebra.module.character_space: 'No'
 topology.algebra.module.determinant: 'No'

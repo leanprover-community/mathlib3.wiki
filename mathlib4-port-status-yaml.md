@@ -3554,10 +3554,10 @@ category_theory.idempotents.simplicial_object:
   ported: false
 category_theory.is_connected:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/IsConnected.lean
   mathlib4_pr: 2443
   ported: false
@@ -4142,10 +4142,10 @@ category_theory.linear.basic:
     repo: leanprover-community/mathlib
 category_theory.linear.functor_category:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Linear/FunctorCategory.lean
   mathlib4_pr: 2793
   ported: false
@@ -5822,6 +5822,8 @@ data.finset.sups:
   labels:
   - color: cc317c
     name: help wanted
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   - color: f99094
@@ -12311,16 +12313,9 @@ topology.algebra.infinite_sum.ring:
     commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
     repo: leanprover-community/mathlib
 topology.algebra.localization:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  - color: acff3f
-    name: easy
   mathlib4_file: Mathlib/Topology/Algebra/Localization.lean
   mathlib4_pr: 2802
-  ported: false
+  ported: true
   source:
     commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
     repo: leanprover-community/mathlib
