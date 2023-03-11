@@ -9704,12 +9704,12 @@ linear_algebra.quotient:
     repo: leanprover-community/mathlib
 linear_algebra.quotient_pi:
   labels:
+  - color: cc317c
+    name: help wanted
   - color: e899cd
     name: WIP
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/LinearAlgebra/QuotientPi.lean
   mathlib4_pr: 2378
   ported: false
