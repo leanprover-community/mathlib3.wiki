@@ -4129,7 +4129,17 @@ category_theory.linear.functor_category:
     commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
     repo: leanprover-community/mathlib
 category_theory.linear.linear_functor:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Linear/LinearFunctor.lean
+  mathlib4_pr: 2814
   ported: false
+  source:
+    commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
+    repo: leanprover-community/mathlib
 category_theory.linear.yoneda:
   ported: false
 category_theory.localization.construction:

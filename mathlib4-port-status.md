@@ -1010,7 +1010,7 @@ category_theory.limits.unit: Yes mathlib4#2597 c85d2ff93210de84373ab4c9c6dba2b78
 category_theory.limits.yoneda: Yes mathlib4#2381 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
 category_theory.linear.basic: Yes mathlib4#2744 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.linear.functor_category: Yes mathlib4#2793 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
-category_theory.linear.linear_functor: 'No'
+category_theory.linear.linear_functor: No mathlib4#2814 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.linear.yoneda: 'No'
 category_theory.localization.construction: 'No'
 category_theory.localization.opposite: 'No'
