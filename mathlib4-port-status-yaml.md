@@ -3763,8 +3763,6 @@ category_theory.limits.mono_coprod:
     name: mathlib-port
   - color: 06e039
     name: ready-to-merge
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/MonoCoprod.lean
   mathlib4_pr: 2803
   ported: false
