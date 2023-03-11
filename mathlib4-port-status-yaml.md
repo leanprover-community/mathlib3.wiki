@@ -3032,6 +3032,8 @@ category_theory.additive.basic:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: acff3f
+    name: easy
   mathlib4_file: Mathlib/CategoryTheory/Additive/Basic.lean
   mathlib4_pr: 2797
   ported: false
@@ -3758,14 +3760,9 @@ category_theory.limits.lattice:
     commit: c3019c79074b0619edb4b27553a91b2e82242395
     repo: leanprover-community/mathlib
 category_theory.limits.mono_coprod:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/MonoCoprod.lean
   mathlib4_pr: 2803
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
