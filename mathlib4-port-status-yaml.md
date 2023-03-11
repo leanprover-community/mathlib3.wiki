@@ -4973,8 +4973,6 @@ computability.encoding:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Computability/Encoding.lean
   mathlib4_pr: 2800
   ported: false
@@ -5033,8 +5031,6 @@ computability.tm_computable:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Computability/TMComputable.lean
   mathlib4_pr: 2800
   ported: false
@@ -7314,8 +7310,6 @@ data.num.lemmas:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Data/Num/Lemmas.lean
   mathlib4_pr: 2800
   ported: false
