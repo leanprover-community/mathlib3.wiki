@@ -3035,10 +3035,10 @@ category_theory.action:
   ported: false
 category_theory.additive.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   - color: acff3f
     name: easy
   mathlib4_file: Mathlib/CategoryTheory/Additive/Basic.lean
@@ -12312,10 +12312,10 @@ topology.algebra.infinite_sum.ring:
     repo: leanprover-community/mathlib
 topology.algebra.localization:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   - color: acff3f
     name: easy
   mathlib4_file: Mathlib/Topology/Algebra/Localization.lean
