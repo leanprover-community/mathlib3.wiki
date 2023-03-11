@@ -2683,8 +2683,8 @@ analysis.mean_inequalities_pow:
   ported: false
 analysis.normed.field.basic:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Normed/Field/Basic.lean
