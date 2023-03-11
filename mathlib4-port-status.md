@@ -2537,7 +2537,7 @@ ring_theory.euclidean_domain: 'No'
 ring_theory.filtration: 'No'
 ring_theory.finite_presentation: 'No'
 ring_theory.finite_type: 'No'
-ring_theory.finiteness: 'No'
+ring_theory.finiteness: No mathlib4#2811 f5edf4694f7c478cbca7a2451bddbd221fc7f869
 ring_theory.fintype: Yes mathlib4#1712 1126441d6bccf98c81214a0780c73d499f6721fe
 ring_theory.flat: 'No'
 ring_theory.fractional_ideal: 'No'

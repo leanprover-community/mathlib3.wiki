@@ -10334,10 +10334,10 @@ number_theory.arithmetic_function:
   ported: false
 number_theory.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/Basic.lean
   mathlib4_pr: 2773
   ported: false
@@ -11591,7 +11591,17 @@ ring_theory.finite_presentation:
 ring_theory.finite_type:
   ported: false
 ring_theory.finiteness:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Finiteness.lean
+  mathlib4_pr: 2811
   ported: false
+  source:
+    commit: f5edf4694f7c478cbca7a2451bddbd221fc7f869
+    repo: leanprover-community/mathlib
 ring_theory.fintype:
   mathlib4_file: Mathlib/RingTheory/Fintype.lean
   mathlib4_pr: 1712
