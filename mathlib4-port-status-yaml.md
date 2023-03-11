@@ -4040,7 +4040,17 @@ category_theory.limits.shapes.terminal:
     commit: 239d882c4fb58361ee8b3b39fb2091320edef10a
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.types:
+  labels:
+  - color: cc317c
+    name: help wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Types.lean
+  mathlib4_pr: 2809
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.limits.shapes.wide_equalizers:
   labels:
   - color: cc317c

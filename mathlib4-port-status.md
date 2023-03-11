@@ -999,7 +999,7 @@ category_theory.limits.shapes.split_coequalizer: Yes mathlib4#2655 024a423181553
 category_theory.limits.shapes.strict_initial: Yes mathlib4#2695 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.limits.shapes.strong_epi: Yes mathlib4#2327 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.limits.shapes.terminal: Yes mathlib4#2459 239d882c4fb58361ee8b3b39fb2091320edef10a
-category_theory.limits.shapes.types: 'No'
+category_theory.limits.shapes.types: No mathlib4#2809 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.limits.shapes.wide_equalizers: No mathlib4#2713 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.limits.shapes.wide_pullbacks: Yes mathlib4#2453 f187f1074fa1857c94589cc653c786cadc4c35ff
 category_theory.limits.shapes.zero_morphisms: Yes mathlib4#2621 f7707875544ef1f81b32cb68c79e0e24e45a0e76
