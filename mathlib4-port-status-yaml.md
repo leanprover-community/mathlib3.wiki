@@ -10333,14 +10333,9 @@ number_theory.ADE_inequality:
 number_theory.arithmetic_function:
   ported: false
 number_theory.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/Basic.lean
   mathlib4_pr: 2773
-  ported: false
+  ported: true
   source:
     commit: 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
     repo: leanprover-community/mathlib
