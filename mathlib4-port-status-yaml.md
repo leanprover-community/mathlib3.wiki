@@ -3593,14 +3593,9 @@ category_theory.lifting_properties.basic:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
     repo: leanprover-community/mathlib
 category_theory.limits.bicones:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Bicones.lean
   mathlib4_pr: 2775
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
@@ -4108,14 +4103,9 @@ category_theory.limits.small_complete:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 category_theory.limits.types:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Types.lean
   mathlib4_pr: 2712
-  ported: false
+  ported: true
   source:
     commit: 4aa2a2e17940311e47007f087c9df229e7f12942
     repo: leanprover-community/mathlib
@@ -4338,14 +4328,9 @@ category_theory.pi.basic:
 category_theory.preadditive.Mat:
   ported: false
 category_theory.preadditive.additive_functor:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/AdditiveFunctor.lean
   mathlib4_pr: 2779
-  ported: false
+  ported: true
   source:
     commit: ee89acdf96a0b45afe3eea493bceb2a80a0f2efa
     repo: leanprover-community/mathlib
