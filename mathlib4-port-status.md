@@ -955,7 +955,7 @@ category_theory.limits.is_limit: Yes mathlib4#2354 740acc0e6f9adf4423f92a485d045
 category_theory.limits.kan_extension: Yes mathlib4#2601 c9c9fa15fec7ca18e9ec97306fb8764bfe988a7e
 category_theory.limits.lattice: No mathlib4#2787 c3019c79074b0619edb4b27553a91b2e82242395
 category_theory.limits.mono_coprod: No mathlib4#2803 70fd9563a21e7b963887c9360bd29b2393e6225a
-category_theory.limits.opposites: 'No'
+category_theory.limits.opposites: No mathlib4#2805 ac3ae212f394f508df43e37aa093722fa9b65d31
 category_theory.limits.over: 'No'
 category_theory.limits.pi: 'No'
 category_theory.limits.preserves.basic: Yes mathlib4#2377 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b

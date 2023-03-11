@@ -3785,8 +3785,8 @@ category_theory.limits.lattice:
     repo: leanprover-community/mathlib
 category_theory.limits.mono_coprod:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/MonoCoprod.lean
@@ -3796,7 +3796,17 @@ category_theory.limits.mono_coprod:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 category_theory.limits.opposites:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Opposites.lean
+  mathlib4_pr: 2805
   ported: false
+  source:
+    commit: ac3ae212f394f508df43e37aa093722fa9b65d31
+    repo: leanprover-community/mathlib
 category_theory.limits.over:
   ported: false
 category_theory.limits.pi:
