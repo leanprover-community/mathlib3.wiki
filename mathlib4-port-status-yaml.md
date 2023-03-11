@@ -1236,6 +1236,8 @@ algebra.module.linear_map:
     commit: cc8e88c7c8c7bc80f91f84d11adb584bf9bd658f
     repo: leanprover-community/mathlib
 algebra.module.localized_module:
+  comment:
+    message: please wait for mathlib3#17973
   ported: false
 algebra.module.opposites:
   mathlib4_file: Mathlib/Algebra/Module/Opposites.lean
