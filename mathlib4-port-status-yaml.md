@@ -12259,7 +12259,19 @@ topology.algebra.infinite_sum.ring:
     commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
     repo: leanprover-community/mathlib
 topology.algebra.localization:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: acff3f
+    name: easy
+  mathlib4_file: Mathlib/Topology/Algebra/Localization.lean
+  mathlib4_pr: 2802
   ported: false
+  source:
+    commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
+    repo: leanprover-community/mathlib
 topology.algebra.module.basic:
   ported: false
 topology.algebra.module.character_space:
