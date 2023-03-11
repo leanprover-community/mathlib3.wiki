@@ -3033,12 +3033,10 @@ category_theory.action:
   ported: false
 category_theory.additive.basic:
   labels:
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  - color: acff3f
-    name: easy
   mathlib4_file: Mathlib/CategoryTheory/Additive/Basic.lean
   mathlib4_pr: 2797
   ported: false
@@ -5088,14 +5086,9 @@ control.bifunctor:
     commit: dc1525fb3ef6eb4348fb1749c302d8abc303d34a
     repo: leanprover-community/mathlib
 control.bitraversable.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Control/Bitraversable/Basic.lean
   mathlib4_pr: 2804
-  ported: false
+  ported: true
   source:
     commit: 6f1d45dcccf674593073ee4e54da10ba35aedbc0
     repo: leanprover-community/mathlib
