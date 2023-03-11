@@ -3542,8 +3542,8 @@ category_theory.idempotents.simplicial_object:
   ported: false
 category_theory.is_connected:
   labels:
-  - color: cc317c
-    name: help wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/IsConnected.lean
