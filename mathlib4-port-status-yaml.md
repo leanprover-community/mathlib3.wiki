@@ -3863,8 +3863,8 @@ category_theory.limits.preserves.shapes.images:
   ported: false
 category_theory.limits.preserves.shapes.kernels:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/Kernels.lean
@@ -4205,7 +4205,17 @@ category_theory.monoidal.coherence_lemmas:
 category_theory.monoidal.discrete:
   ported: false
 category_theory.monoidal.free.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Free/Basic.lean
+  mathlib4_pr: 2808
   ported: false
+  source:
+    commit: 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
+    repo: leanprover-community/mathlib
 category_theory.monoidal.free.coherence:
   ported: false
 category_theory.monoidal.functor:
