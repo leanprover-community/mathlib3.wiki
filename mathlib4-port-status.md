@@ -809,7 +809,7 @@ category_theory.abelian.right_derived: 'No'
 category_theory.abelian.subobject: 'No'
 category_theory.abelian.transfer: 'No'
 category_theory.action: 'No'
-category_theory.additive.basic: 'No'
+category_theory.additive.basic: No mathlib4#2797 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.adhesive: 'No'
 category_theory.adjunction.adjoint_functor_theorems: 'No'
 category_theory.adjunction.basic: Yes mathlib4#2198 d101e93197bb5f6ea89bd7ba386b7f7dff1f3903

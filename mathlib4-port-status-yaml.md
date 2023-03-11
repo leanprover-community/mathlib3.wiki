@@ -3032,7 +3032,17 @@ category_theory.abelian.transfer:
 category_theory.action:
   ported: false
 category_theory.additive.basic:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Additive/Basic.lean
+  mathlib4_pr: 2797
   ported: false
+  source:
+    commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
+    repo: leanprover-community/mathlib
 category_theory.adhesive:
   ported: false
 category_theory.adjunction.adjoint_functor_theorems:
