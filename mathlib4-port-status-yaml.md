@@ -11848,6 +11848,8 @@ ring_theory.polynomial.pochhammer:
   source:
     commit: 53b216bcc1146df1c4a0a86877890ea9f1f01589
     repo: leanprover-community/mathlib
+ring_theory.polynomial.quotient:
+  ported: false
 ring_theory.polynomial.rational_root:
   ported: false
 ring_theory.polynomial.scale_roots:
@@ -11874,6 +11876,10 @@ ring_theory.prime:
     commit: 008205aa645b3f194c1da47025c5f110c8406eab
     repo: leanprover-community/mathlib
 ring_theory.principal_ideal_domain:
+  ported: false
+ring_theory.quotient_nilpotent:
+  ported: false
+ring_theory.quotient_noetherian:
   ported: false
 ring_theory.rees_algebra:
   ported: false
@@ -11946,6 +11952,8 @@ ring_theory.valuation.extend_to_localization:
 ring_theory.valuation.integers:
   ported: false
 ring_theory.valuation.integral:
+  ported: false
+ring_theory.valuation.quotient:
   ported: false
 ring_theory.valuation.ramification_group:
   ported: false
