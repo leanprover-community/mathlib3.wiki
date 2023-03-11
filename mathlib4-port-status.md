@@ -1534,7 +1534,7 @@ data.nat.dist: Yes mathlib4#1023 d50b12ae8e2bd910d08a94823976adae9825718b
 data.nat.even_odd_rec: Yes mathlib4#1148 18a5306c091183ac90884daa9373fa3b178e8607
 data.nat.factorial.basic: Yes mathlib4#1066 d012cd09a9b256d870751284dd6a29882b0be105
 data.nat.factorial.big_operators: Yes mathlib4#1721 1126441d6bccf98c81214a0780c73d499f6721fe
-data.nat.factorial.cast: 'No'
+data.nat.factorial.cast: No mathlib4#2801 d50b12ae8e2bd910d08a94823976adae9825718b
 data.nat.factorization.basic: 'No'
 data.nat.factorization.prime_pow: 'No'
 data.nat.factors: Yes mathlib4#1664 008205aa645b3f194c1da47025c5f110c8406eab

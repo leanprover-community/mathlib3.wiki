@@ -7073,7 +7073,17 @@ data.nat.factorial.big_operators:
     commit: 1126441d6bccf98c81214a0780c73d499f6721fe
     repo: leanprover-community/mathlib
 data.nat.factorial.cast:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Nat/Factorial/Cast.lean
+  mathlib4_pr: 2801
   ported: false
+  source:
+    commit: d50b12ae8e2bd910d08a94823976adae9825718b
+    repo: leanprover-community/mathlib
 data.nat.factorization.basic:
   ported: false
 data.nat.factorization.prime_pow:
