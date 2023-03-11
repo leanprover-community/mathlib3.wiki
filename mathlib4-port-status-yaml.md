@@ -3594,10 +3594,10 @@ category_theory.lifting_properties.basic:
     repo: leanprover-community/mathlib
 category_theory.limits.bicones:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Bicones.lean
   mathlib4_pr: 2775
   ported: false
@@ -3773,10 +3773,10 @@ category_theory.limits.kan_extension:
     repo: leanprover-community/mathlib
 category_theory.limits.lattice:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Lattice.lean
   mathlib4_pr: 2787
   ported: false
@@ -4109,10 +4109,10 @@ category_theory.limits.small_complete:
     repo: leanprover-community/mathlib
 category_theory.limits.types:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Types.lean
   mathlib4_pr: 2712
   ported: false
@@ -4339,10 +4339,10 @@ category_theory.preadditive.Mat:
   ported: false
 category_theory.preadditive.additive_functor:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/AdditiveFunctor.lean
   mathlib4_pr: 2779
   ported: false
