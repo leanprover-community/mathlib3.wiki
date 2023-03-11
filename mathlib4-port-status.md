@@ -915,7 +915,7 @@ category_theory.idempotents.homological_complex: 'No'
 category_theory.idempotents.karoubi: 'No'
 category_theory.idempotents.karoubi_karoubi: 'No'
 category_theory.idempotents.simplicial_object: 'No'
-category_theory.is_connected: No mathlib4#2443 024a4231815538ac739f52d08dd20a55da0d6b23
+category_theory.is_connected: Yes mathlib4#2443 024a4231815538ac739f52d08dd20a55da0d6b23
 category_theory.isomorphism: Yes mathlib4#749 8350c34a64b9bc3fc64335df8006bffcadc7baa6
 category_theory.isomorphism_classes: Yes mathlib4#2394 28aa996fc6fb4317f0083c4e6daf79878d81be33
 category_theory.lifting_properties.adjunction: Yes mathlib4#2329 32253a1a1071173b33dc7d6a218cf722c6feb514
@@ -924,7 +924,7 @@ category_theory.limits.bicones: Yes mathlib4#2775 70fd9563a21e7b963887c9360bd29b
 category_theory.limits.colimit_limit: 'No'
 category_theory.limits.comma: Yes mathlib4#2776 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.limits.concrete_category: 'No'
-category_theory.limits.cone_category: No mathlib4#2795 18302a460eb6a071cf0bfe11a4df025c8f8af244
+category_theory.limits.cone_category: Yes mathlib4#2767 18302a460eb6a071cf0bfe11a4df025c8f8af244
 category_theory.limits.cones: Yes mathlib4#2337 740acc0e6f9adf4423f92a485d0456fc271482da
 category_theory.limits.connected: 'No'
 category_theory.limits.constructions.binary_products: Yes mathlib4#2699 3424a5932a77dcec2c177ce7d805acace6149299
@@ -933,7 +933,7 @@ category_theory.limits.constructions.equalizers: Yes mathlib4#2700 3424a5932a77d
 category_theory.limits.constructions.filtered: 'No'
 category_theory.limits.constructions.finite_products_of_binary_products: Yes mathlib4#2738
   ac3ae212f394f508df43e37aa093722fa9b65d31
-category_theory.limits.constructions.limits_of_products_and_equalizers: No mathlib4#2769
+category_theory.limits.constructions.limits_of_products_and_equalizers: Yes mathlib4#2764
   c3019c79074b0619edb4b27553a91b2e82242395
 category_theory.limits.constructions.over.connected: 'No'
 category_theory.limits.constructions.over.default: No do not port default files
@@ -2869,7 +2869,7 @@ topology.metric_space.contracting: 'No'
 topology.metric_space.emetric_paracompact: Yes mathlib4#2599 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
 topology.metric_space.emetric_space: Yes mathlib4#2407 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
 topology.metric_space.equicontinuity: Yes mathlib4#2638 f2ce6086713c78a7f880485f7917ea547a215982
-topology.metric_space.gluing: No mathlib4#2711 e1a7bdeb4fd826b7e71d130d34988f0a2d26a177
+topology.metric_space.gluing: Yes mathlib4#2711 e1a7bdeb4fd826b7e71d130d34988f0a2d26a177
 topology.metric_space.gromov_hausdorff: 'No'
 topology.metric_space.gromov_hausdorff_realized: 'No'
 topology.metric_space.hausdorff_dimension: 'No'

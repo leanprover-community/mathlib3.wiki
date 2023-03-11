@@ -2975,12 +2975,10 @@ category_theory.Fintype:
   ported: false
 category_theory.abelian.basic:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Basic.lean
   mathlib4_pr: 2769
   ported: false
@@ -3553,14 +3551,9 @@ category_theory.idempotents.karoubi_karoubi:
 category_theory.idempotents.simplicial_object:
   ported: false
 category_theory.is_connected:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/IsConnected.lean
   mathlib4_pr: 2443
-  ported: false
+  ported: true
   source:
     commit: 024a4231815538ac739f52d08dd20a55da0d6b23
     repo: leanprover-community/mathlib
@@ -3611,16 +3604,9 @@ category_theory.limits.comma:
 category_theory.limits.concrete_category:
   ported: false
 category_theory.limits.cone_category:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/ConeCategory.lean
-  mathlib4_pr: 2795
-  ported: false
+  mathlib4_pr: 2767
+  ported: true
   source:
     commit: 18302a460eb6a071cf0bfe11a4df025c8f8af244
     repo: leanprover-community/mathlib
@@ -3664,16 +3650,9 @@ category_theory.limits.constructions.finite_products_of_binary_products:
     commit: ac3ae212f394f508df43e37aa093722fa9b65d31
     repo: leanprover-community/mathlib
 category_theory.limits.constructions.limits_of_products_and_equalizers:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/LimitsOfProductsAndEqualizers.lean
-  mathlib4_pr: 2769
-  ported: false
+  mathlib4_pr: 2764
+  ported: true
   source:
     commit: c3019c79074b0619edb4b27553a91b2e82242395
     repo: leanprover-community/mathlib
@@ -4206,8 +4185,8 @@ category_theory.monoidal.discrete:
   ported: false
 category_theory.monoidal.free.basic:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Free/Basic.lean
@@ -12990,14 +12969,9 @@ topology.metric_space.equicontinuity:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 topology.metric_space.gluing:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/MetricSpace/Gluing.lean
   mathlib4_pr: 2711
-  ported: false
+  ported: true
   source:
     commit: e1a7bdeb4fd826b7e71d130d34988f0a2d26a177
     repo: leanprover-community/mathlib
