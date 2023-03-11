@@ -12718,7 +12718,12 @@ topology.instances.ennreal:
     commit: 90ac7a91781abbb5f0206888d68bd095f88c4229
     repo: leanprover-community/mathlib
 topology.instances.ereal:
+  mathlib4_file: Mathlib/Topology/Instances/EReal.lean
+  mathlib4_pr: 2796
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.instances.int:
   mathlib4_file: Mathlib/Topology/Instances/Int.lean
   mathlib4_pr: 2612
