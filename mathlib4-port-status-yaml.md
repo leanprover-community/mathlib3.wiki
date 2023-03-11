@@ -4968,7 +4968,19 @@ computability.NFA:
 computability.ackermann:
   ported: false
 computability.encoding:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Computability/Encoding.lean
+  mathlib4_pr: 2799
   ported: false
+  source:
+    commit: b6395b3a5acd655b16385fa0cdbf1961d6c34b3e
+    repo: leanprover-community/mathlib
 computability.epsilon_NFA:
   mathlib4_file: Mathlib/Computability/EpsilonNFA.lean
   mathlib4_pr: 2386
@@ -7278,12 +7290,12 @@ data.num.lemmas:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Data/Num/Lemmas.lean
-  mathlib4_pr: 2784
+  mathlib4_pr: 2799
   ported: false
   source:
     commit: 7ac96dea0572f31067e9e35bebbecef7fa3fa91a
