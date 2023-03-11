@@ -124,14 +124,9 @@ algebra.algebra.subalgebra.basic:
 algebra.algebra.subalgebra.pointwise:
   ported: false
 algebra.algebra.subalgebra.tower:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Algebra/Subalgebra/Tower.lean
   mathlib4_pr: 2790
-  ported: false
+  ported: true
   source:
     commit: a35ddf20601f85f78cd57e7f5b09ed528d71b7af
     repo: leanprover-community/mathlib
@@ -7094,14 +7089,9 @@ data.nat.factorial.big_operators:
     commit: 1126441d6bccf98c81214a0780c73d499f6721fe
     repo: leanprover-community/mathlib
 data.nat.factorial.cast:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Nat/Factorial/Cast.lean
   mathlib4_pr: 2801
-  ported: false
+  ported: true
   source:
     commit: d50b12ae8e2bd910d08a94823976adae9825718b
     repo: leanprover-community/mathlib

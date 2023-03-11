@@ -54,7 +54,7 @@ algebra.algebra.restrict_scalars: Yes mathlib4#2563 c310cfdc40da4d99a10a58c33a95
 algebra.algebra.spectrum: 'No'
 algebra.algebra.subalgebra.basic: Yes mathlib4#2743 c4658a649d216f57e99621708b09dcb3dcccbd23
 algebra.algebra.subalgebra.pointwise: 'No'
-algebra.algebra.subalgebra.tower: No mathlib4#2790 a35ddf20601f85f78cd57e7f5b09ed528d71b7af
+algebra.algebra.subalgebra.tower: Yes mathlib4#2790 a35ddf20601f85f78cd57e7f5b09ed528d71b7af
 algebra.algebra.tower: Yes mathlib4#2548 71150516f28d9826c7341f8815b31f7d8770c212
 algebra.algebra.unitization: 'No'
 algebra.algebraic_card: 'No'
@@ -1534,7 +1534,7 @@ data.nat.dist: Yes mathlib4#1023 d50b12ae8e2bd910d08a94823976adae9825718b
 data.nat.even_odd_rec: Yes mathlib4#1148 18a5306c091183ac90884daa9373fa3b178e8607
 data.nat.factorial.basic: Yes mathlib4#1066 d012cd09a9b256d870751284dd6a29882b0be105
 data.nat.factorial.big_operators: Yes mathlib4#1721 1126441d6bccf98c81214a0780c73d499f6721fe
-data.nat.factorial.cast: No mathlib4#2801 d50b12ae8e2bd910d08a94823976adae9825718b
+data.nat.factorial.cast: Yes mathlib4#2801 d50b12ae8e2bd910d08a94823976adae9825718b
 data.nat.factorization.basic: 'No'
 data.nat.factorization.prime_pow: 'No'
 data.nat.factors: Yes mathlib4#1664 008205aa645b3f194c1da47025c5f110c8406eab
