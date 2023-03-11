@@ -1210,7 +1210,7 @@ combinatorics.young.young_diagram: Yes mathlib4#1994 59694bd07f0a39c5beccba34bd9
 computability.DFA: Yes mathlib4#2317 32253a1a1071173b33dc7d6a218cf722c6feb514
 computability.NFA: Yes mathlib4#2338 32253a1a1071173b33dc7d6a218cf722c6feb514
 computability.ackermann: 'No'
-computability.encoding: No mathlib4#2799 b6395b3a5acd655b16385fa0cdbf1961d6c34b3e
+computability.encoding: No mathlib4#2800 b6395b3a5acd655b16385fa0cdbf1961d6c34b3e
 computability.epsilon_NFA: Yes mathlib4#2386 28aa996fc6fb4317f0083c4e6daf79878d81be33
 computability.halting: 'No'
 computability.language: Yes mathlib4#1453 a239cd3e7ac2c7cde36c913808f9d40c411344f6
@@ -1219,7 +1219,7 @@ computability.partrec_code: 'No'
 computability.primrec: No mathlib4#2360 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 computability.reduce: 'No'
 computability.regular_expressions: No mathlib4#2306 369525b73f229ccd76a6ec0e0e0bf2be57599768
-computability.tm_computable: 'No'
+computability.tm_computable: No mathlib4#2800 6f9cb03e8a39ea345796a13c6639cb330e50869b
 computability.tm_to_partrec: 'No'
 computability.turing_machine: Yes mathlib4#2125 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 control.applicative: Yes mathlib4#798 70d50ecfd4900dd6d328da39ab7ebd516abe4025
@@ -1571,7 +1571,7 @@ data.nat.upto: Yes mathlib4#1020 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 data.nat.with_bot: Yes mathlib4#1255 966e0cf0685c9cedf8a3283ac69eef4d5f2eaca2
 data.num.basic: Yes mathlib4#607 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.num.bitwise: Yes mathlib4#1919 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-data.num.lemmas: No mathlib4#2799 7ac96dea0572f31067e9e35bebbecef7fa3fa91a
+data.num.lemmas: No mathlib4#2800 7ac96dea0572f31067e9e35bebbecef7fa3fa91a
 data.num.prime: 'No'
 data.opposite: Yes mathlib4#650 99e8971dc62f1f7ecf693d75e75fbbabd55849de
 data.option.basic: Yes mathlib4#137 f340f229b1f461aa1c8ee11e0a172d0a3b301a4a

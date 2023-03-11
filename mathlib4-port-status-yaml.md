@@ -4976,7 +4976,7 @@ computability.encoding:
   - color: E96E5B
     name: awaiting-CI
   mathlib4_file: Mathlib/Computability/Encoding.lean
-  mathlib4_pr: 2799
+  mathlib4_pr: 2800
   ported: false
   source:
     commit: b6395b3a5acd655b16385fa0cdbf1961d6c34b3e
@@ -5028,7 +5028,19 @@ computability.regular_expressions:
     commit: 369525b73f229ccd76a6ec0e0e0bf2be57599768
     repo: leanprover-community/mathlib
 computability.tm_computable:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Computability/TMComputable.lean
+  mathlib4_pr: 2800
   ported: false
+  source:
+    commit: 6f9cb03e8a39ea345796a13c6639cb330e50869b
+    repo: leanprover-community/mathlib
 computability.tm_to_partrec:
   ported: false
 computability.turing_machine:
@@ -7295,7 +7307,7 @@ data.num.lemmas:
   - color: E96E5B
     name: awaiting-CI
   mathlib4_file: Mathlib/Data/Num/Lemmas.lean
-  mathlib4_pr: 2799
+  mathlib4_pr: 2800
   ported: false
   source:
     commit: 7ac96dea0572f31067e9e35bebbecef7fa3fa91a
