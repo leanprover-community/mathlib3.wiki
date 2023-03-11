@@ -125,10 +125,10 @@ algebra.algebra.subalgebra.pointwise:
   ported: false
 algebra.algebra.subalgebra.tower:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Algebra/Subalgebra/Tower.lean
   mathlib4_pr: 2790
   ported: false
@@ -3785,10 +3785,10 @@ category_theory.limits.lattice:
     repo: leanprover-community/mathlib
 category_theory.limits.mono_coprod:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/MonoCoprod.lean
   mathlib4_pr: 2803
   ported: false
@@ -5103,10 +5103,10 @@ control.bifunctor:
     repo: leanprover-community/mathlib
 control.bitraversable.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Control/Bitraversable/Basic.lean
   mathlib4_pr: 2804
   ported: false
@@ -7116,10 +7116,10 @@ data.nat.factorial.big_operators:
     repo: leanprover-community/mathlib
 data.nat.factorial.cast:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Nat/Factorial/Cast.lean
   mathlib4_pr: 2801
   ported: false
@@ -10373,8 +10373,8 @@ number_theory.arithmetic_function:
   ported: false
 number_theory.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/NumberTheory/Basic.lean
@@ -12996,10 +12996,10 @@ topology.metric_space.equicontinuity:
     repo: leanprover-community/mathlib
 topology.metric_space.gluing:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/MetricSpace/Gluing.lean
   mathlib4_pr: 2711
   ported: false
