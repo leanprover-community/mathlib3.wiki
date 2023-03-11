@@ -2207,8 +2207,6 @@ algebra.support:
 algebra.symmetrized:
   ported: false
 algebra.triv_sq_zero_ext:
-  comment:
-    message: please wait for mathlib3#18384 and mathlib3#18386
   ported: false
 algebra.tropical.basic:
   mathlib4_file: Mathlib/Algebra/Tropical/Basic.lean
