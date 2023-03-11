@@ -3170,7 +3170,19 @@ category_theory.bicategory.functor:
 category_theory.bicategory.functor_bicategory:
   ported: false
 category_theory.bicategory.locally_discrete:
+  labels:
+  - color: cc317c
+    name: help wanted
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Bicategory/LocallyDiscrete.lean
+  mathlib4_pr: 2813
   ported: false
+  source:
+    commit: c9c9fa15fec7ca18e9ec97306fb8764bfe988a7e
+    repo: leanprover-community/mathlib
 category_theory.bicategory.natural_transformation:
   ported: false
 category_theory.bicategory.single_obj:

@@ -832,7 +832,7 @@ category_theory.bicategory.coherence_tactic: 'No'
 category_theory.bicategory.free: No mathlib4#2482 3d7987cda72abc473c7cdbbb075170e9ac620042
 category_theory.bicategory.functor: Yes mathlib4#2301 369525b73f229ccd76a6ec0e0e0bf2be57599768
 category_theory.bicategory.functor_bicategory: 'No'
-category_theory.bicategory.locally_discrete: 'No'
+category_theory.bicategory.locally_discrete: No mathlib4#2813 c9c9fa15fec7ca18e9ec97306fb8764bfe988a7e
 category_theory.bicategory.natural_transformation: 'No'
 category_theory.bicategory.single_obj: 'No'
 category_theory.bicategory.strict: Yes mathlib4#2218 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
