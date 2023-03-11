@@ -5082,7 +5082,17 @@ control.bifunctor:
     commit: dc1525fb3ef6eb4348fb1749c302d8abc303d34a
     repo: leanprover-community/mathlib
 control.bitraversable.basic:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Control/Bitraversable/Basic.lean
+  mathlib4_pr: 2804
   ported: false
+  source:
+    commit: 6f1d45dcccf674593073ee4e54da10ba35aedbc0
+    repo: leanprover-community/mathlib
 control.bitraversable.instances:
   ported: false
 control.bitraversable.lemmas:

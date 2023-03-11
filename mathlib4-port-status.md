@@ -1225,7 +1225,7 @@ computability.turing_machine: Yes mathlib4#2125 4c19a16e4b705bf135cf9a80ac18fcc9
 control.applicative: Yes mathlib4#798 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 control.basic: Yes mathlib4#588 08aeb33b5b693fb1392a7568ae2c0b253516535e
 control.bifunctor: Yes mathlib4#2439 dc1525fb3ef6eb4348fb1749c302d8abc303d34a
-control.bitraversable.basic: 'No'
+control.bitraversable.basic: No mathlib4#2804 6f1d45dcccf674593073ee4e54da10ba35aedbc0
 control.bitraversable.instances: 'No'
 control.bitraversable.lemmas: 'No'
 control.equiv_functor: Yes mathlib4#649 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
