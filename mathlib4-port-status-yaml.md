@@ -12897,6 +12897,11 @@ topology.metric_space.equicontinuity:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 topology.metric_space.gluing:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Topology/MetricSpace/Gluing.lean
   mathlib4_pr: 2711
   ported: false
