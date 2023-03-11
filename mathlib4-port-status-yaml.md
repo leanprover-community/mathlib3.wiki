@@ -3528,6 +3528,8 @@ category_theory.groupoid.vertex_group:
     name: help wanted
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Groupoid/VertexGroup.lean
   mathlib4_pr: 2609
   ported: false
@@ -3593,7 +3595,17 @@ category_theory.limits.bicones:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 category_theory.limits.colimit_limit:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Limits/ColimitLimit.lean
+  mathlib4_pr: 2810
   ported: false
+  source:
+    commit: 59382264386afdbaf1727e617f5fdda511992eb9
+    repo: leanprover-community/mathlib
 category_theory.limits.comma:
   mathlib4_file: Mathlib/CategoryTheory/Limits/Comma.lean
   mathlib4_pr: 2776
@@ -3746,14 +3758,9 @@ category_theory.limits.kan_extension:
     commit: c9c9fa15fec7ca18e9ec97306fb8764bfe988a7e
     repo: leanprover-community/mathlib
 category_theory.limits.lattice:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Lattice.lean
   mathlib4_pr: 2787
-  ported: false
+  ported: true
   source:
     commit: c3019c79074b0619edb4b27553a91b2e82242395
     repo: leanprover-community/mathlib
@@ -4120,14 +4127,9 @@ category_theory.linear.basic:
     commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
     repo: leanprover-community/mathlib
 category_theory.linear.functor_category:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Linear/FunctorCategory.lean
   mathlib4_pr: 2793
-  ported: false
+  ported: true
   source:
     commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
     repo: leanprover-community/mathlib

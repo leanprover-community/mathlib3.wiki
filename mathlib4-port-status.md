@@ -921,7 +921,7 @@ category_theory.isomorphism_classes: Yes mathlib4#2394 28aa996fc6fb4317f0083c4e6
 category_theory.lifting_properties.adjunction: Yes mathlib4#2329 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.lifting_properties.basic: Yes mathlib4#2325 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.limits.bicones: Yes mathlib4#2775 70fd9563a21e7b963887c9360bd29b2393e6225a
-category_theory.limits.colimit_limit: 'No'
+category_theory.limits.colimit_limit: No mathlib4#2810 59382264386afdbaf1727e617f5fdda511992eb9
 category_theory.limits.comma: Yes mathlib4#2776 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.limits.concrete_category: 'No'
 category_theory.limits.cone_category: Yes mathlib4#2767 18302a460eb6a071cf0bfe11a4df025c8f8af244
@@ -953,7 +953,7 @@ category_theory.limits.functor_category: Yes mathlib4#2380 e97cf15cd1aec9bd5c193
 category_theory.limits.has_limits: Yes mathlib4#2368 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 category_theory.limits.is_limit: Yes mathlib4#2354 740acc0e6f9adf4423f92a485d0456fc271482da
 category_theory.limits.kan_extension: Yes mathlib4#2601 c9c9fa15fec7ca18e9ec97306fb8764bfe988a7e
-category_theory.limits.lattice: No mathlib4#2787 c3019c79074b0619edb4b27553a91b2e82242395
+category_theory.limits.lattice: Yes mathlib4#2787 c3019c79074b0619edb4b27553a91b2e82242395
 category_theory.limits.mono_coprod: No mathlib4#2803 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.limits.opposites: No mathlib4#2805 ac3ae212f394f508df43e37aa093722fa9b65d31
 category_theory.limits.over: 'No'
@@ -1009,7 +1009,7 @@ category_theory.limits.types: Yes mathlib4#2712 4aa2a2e17940311e47007f087c9df229
 category_theory.limits.unit: Yes mathlib4#2597 c85d2ff93210de84373ab4c9c6dba2b78494961e
 category_theory.limits.yoneda: Yes mathlib4#2381 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
 category_theory.linear.basic: Yes mathlib4#2744 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
-category_theory.linear.functor_category: No mathlib4#2793 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
+category_theory.linear.functor_category: Yes mathlib4#2793 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.linear.linear_functor: 'No'
 category_theory.linear.yoneda: 'No'
 category_theory.localization.construction: 'No'
