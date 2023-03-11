@@ -5647,6 +5647,13 @@ data.finset.lattice:
 data.finset.locally_finite:
   mathlib4_file: Mathlib/Data/Finset/LocallyFinite.lean
   mathlib4_pr: 1837
+  mathlib4_sync_prs:
+  - labels:
+    - color: f9c109
+      name: needs-mathlib-SHA
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2812
   ported: true
   source:
     commit: e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
