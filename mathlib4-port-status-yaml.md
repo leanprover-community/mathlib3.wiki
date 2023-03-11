@@ -3867,7 +3867,17 @@ category_theory.limits.preserves.shapes.equalizers:
 category_theory.limits.preserves.shapes.images:
   ported: false
 category_theory.limits.preserves.shapes.kernels:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/Kernels.lean
+  mathlib4_pr: 2806
   ported: false
+  source:
+    commit: 956af7c76589f444f2e1313911bad16366ea476d
+    repo: leanprover-community/mathlib
 category_theory.limits.preserves.shapes.products:
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/Products.lean
   mathlib4_pr: 2656
