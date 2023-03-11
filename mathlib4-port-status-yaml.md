@@ -3037,6 +3037,8 @@ category_theory.additive.basic:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: acff3f
+    name: easy
   mathlib4_file: Mathlib/CategoryTheory/Additive/Basic.lean
   mathlib4_pr: 2797
   ported: false
