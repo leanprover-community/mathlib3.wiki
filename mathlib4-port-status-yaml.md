@@ -2733,7 +2733,12 @@ analysis.normed.group.hom:
     commit: 3c4225288b55380a90df078ebae0991080b12393
     repo: leanprover-community/mathlib
 analysis.normed.group.hom_completion:
+  mathlib4_file: Mathlib/Analysis/Normed/Group/HomCompletion.lean
+  mathlib4_pr: 2818
   ported: false
+  source:
+    commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
+    repo: leanprover-community/mathlib
 analysis.normed.group.infinite_sum:
   mathlib4_file: Mathlib/Analysis/Normed/Group/InfiniteSum.lean
   mathlib4_pr: 2753

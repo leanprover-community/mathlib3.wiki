@@ -682,7 +682,7 @@ analysis.normed.group.basic: Yes mathlib4#2736 195fcd60ff2bfe392543bceb0ec2adcdb
 analysis.normed.group.completion: Yes mathlib4#2770 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 analysis.normed.group.controlled_closure: 'No'
 analysis.normed.group.hom: Yes mathlib4#2748 3c4225288b55380a90df078ebae0991080b12393
-analysis.normed.group.hom_completion: 'No'
+analysis.normed.group.hom_completion: No mathlib4#2818 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 analysis.normed.group.infinite_sum: Yes mathlib4#2753 9a59dcb7a2d06bf55da57b9030169219980660cd
 analysis.normed.group.pointwise: 'No'
 analysis.normed.group.quotient: 'No'
