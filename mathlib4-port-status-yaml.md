@@ -3355,7 +3355,17 @@ category_theory.discrete_category:
     commit: 369525b73f229ccd76a6ec0e0e0bf2be57599768
     repo: leanprover-community/mathlib
 category_theory.elements:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Elements.lean
+  mathlib4_pr: 2815
   ported: false
+  source:
+    commit: 8a318021995877a44630c898d0b2bc376fceef3b
+    repo: leanprover-community/mathlib
 category_theory.elementwise:
   ported: false
 category_theory.endofunctor.algebra:
@@ -3601,8 +3611,8 @@ category_theory.limits.bicones:
     repo: leanprover-community/mathlib
 category_theory.limits.colimit_limit:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/ColimitLimit.lean
