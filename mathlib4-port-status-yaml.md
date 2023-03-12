@@ -3718,8 +3718,8 @@ category_theory.limits.constructions.weakly_initial:
   ported: false
 category_theory.limits.constructions.zero_objects:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/ZeroObjects.lean
@@ -7074,8 +7074,8 @@ data.nat.choose.bounds:
     repo: leanprover-community/mathlib
 data.nat.choose.cast:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Nat/Choose/Cast.lean
