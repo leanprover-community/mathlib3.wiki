@@ -3660,7 +3660,17 @@ category_theory.limits.cones:
     commit: 740acc0e6f9adf4423f92a485d0456fc271482da
     repo: leanprover-community/mathlib
 category_theory.limits.connected:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Connected.lean
+  mathlib4_pr: 2830
   ported: false
+  source:
+    commit: d6814c584384ddf2825ff038e868451a7c956f31
+    repo: leanprover-community/mathlib
 category_theory.limits.constructions.binary_products:
   mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/BinaryProducts.lean
   mathlib4_pr: 2699

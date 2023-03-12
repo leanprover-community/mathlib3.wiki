@@ -926,7 +926,7 @@ category_theory.limits.comma: Yes mathlib4#2776 70fd9563a21e7b963887c9360bd29b23
 category_theory.limits.concrete_category: 'No'
 category_theory.limits.cone_category: Yes mathlib4#2767 18302a460eb6a071cf0bfe11a4df025c8f8af244
 category_theory.limits.cones: Yes mathlib4#2337 740acc0e6f9adf4423f92a485d0456fc271482da
-category_theory.limits.connected: 'No'
+category_theory.limits.connected: No mathlib4#2830 d6814c584384ddf2825ff038e868451a7c956f31
 category_theory.limits.constructions.binary_products: Yes mathlib4#2699 3424a5932a77dcec2c177ce7d805acace6149299
 category_theory.limits.constructions.epi_mono: Yes mathlib4#2573 f7baecbb54bd0f24f228576f97b1752fc3c9b318
 category_theory.limits.constructions.equalizers: Yes mathlib4#2700 3424a5932a77dcec2c177ce7d805acace6149299
