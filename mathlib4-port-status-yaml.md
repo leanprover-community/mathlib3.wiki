@@ -3710,6 +3710,8 @@ category_theory.limits.constructions.limits_of_products_and_equalizers:
     repo: leanprover-community/mathlib
 category_theory.limits.constructions.over.connected:
   labels:
+  - color: cc317c
+    name: help wanted
   - color: e899cd
     name: WIP
   - color: 006B75
