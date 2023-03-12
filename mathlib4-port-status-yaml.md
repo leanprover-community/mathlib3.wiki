@@ -3661,8 +3661,8 @@ category_theory.limits.cones:
     repo: leanprover-community/mathlib
 category_theory.limits.connected:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Connected.lean
@@ -9838,11 +9838,11 @@ linear_algebra.sesquilinear_form:
     repo: leanprover-community/mathlib
 linear_algebra.smodeq:
   labels:
-  - color: cc317c
-    name: help wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  mathlib4_file: Mathlib/LinearAlgebra/Smodeq.lean
+  mathlib4_file: Mathlib/LinearAlgebra/SModEq.lean
   mathlib4_pr: 2788
   ported: false
   source:
