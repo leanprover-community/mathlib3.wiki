@@ -7762,8 +7762,8 @@ data.prod.basic:
   mathlib4_pr: 545
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2346
@@ -8531,8 +8531,8 @@ data.sum.basic:
   mathlib4_pr: 497
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2346
