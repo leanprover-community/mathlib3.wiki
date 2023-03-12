@@ -2593,7 +2593,7 @@ ring_theory.mv_polynomial.homogeneous: 'No'
 ring_theory.mv_polynomial.symmetric: 'No'
 ring_theory.mv_polynomial.tower: 'No'
 ring_theory.nakayama: 'No'
-ring_theory.nilpotent: 'No'
+ring_theory.nilpotent: No mathlib4#2829 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 ring_theory.noetherian: 'No'
 ring_theory.non_unital_subsemiring.basic: No mathlib4#1774 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 ring_theory.non_zero_divisors: Yes mathlib4#1717 1126441d6bccf98c81214a0780c73d499f6721fe

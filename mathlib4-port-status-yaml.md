@@ -11865,7 +11865,17 @@ ring_theory.mv_polynomial.tower:
 ring_theory.nakayama:
   ported: false
 ring_theory.nilpotent:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Nilpotent.lean
+  mathlib4_pr: 2829
   ported: false
+  source:
+    commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
+    repo: leanprover-community/mathlib
 ring_theory.noetherian:
   ported: false
 ring_theory.non_unital_subsemiring.basic:
