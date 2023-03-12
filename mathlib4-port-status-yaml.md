@@ -7760,16 +7760,9 @@ data.polynomial.unit_trinomial:
 data.prod.basic:
   mathlib4_file: Mathlib/Data/Prod/Basic.lean
   mathlib4_pr: 545
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2346
   ported: true
   source:
-    commit: 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
+    commit: bd9851ca476957ea4549eb19b40e7b5ade9428cc
     repo: leanprover-community/mathlib
 data.prod.lex:
   mathlib4_file: Mathlib/Data/Prod/Lex.lean
@@ -8529,16 +8522,9 @@ data.subtype:
 data.sum.basic:
   mathlib4_file: Mathlib/Data/Sum/Basic.lean
   mathlib4_pr: 497
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2346
   ported: true
   source:
-    commit: f4ecb599422baaf39055d8278c7d9ef3b5b72b88
+    commit: bd9851ca476957ea4549eb19b40e7b5ade9428cc
     repo: leanprover-community/mathlib
 data.sum.interval:
   mathlib4_file: Mathlib/Data/Sum/Interval.lean

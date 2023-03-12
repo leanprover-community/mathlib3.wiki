@@ -1631,7 +1631,7 @@ data.polynomial.ring_division: 'No'
 data.polynomial.splits: 'No'
 data.polynomial.taylor: 'No'
 data.polynomial.unit_trinomial: 'No'
-data.prod.basic: Yes mathlib4#545 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
+data.prod.basic: Yes mathlib4#545 bd9851ca476957ea4549eb19b40e7b5ade9428cc
 data.prod.lex: Yes mathlib4#783 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 data.prod.pprod: Yes mathlib4#496 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.prod.tprod: Yes mathlib4#1464 7b78d1776212a91ecc94cf601f83bdcc46b04213
@@ -1753,7 +1753,7 @@ data.stream.init: Yes mathlib4#849 207cfac9fcd06138865b5d04f7091e46d9320432
 data.string.basic: No see mathlib4#1054
 data.string.defs: No ad hoc port exists
 data.subtype: Yes mathlib4#29 c4658a649d216f57e99621708b09dcb3dcccbd23
-data.sum.basic: Yes mathlib4#497 f4ecb599422baaf39055d8278c7d9ef3b5b72b88
+data.sum.basic: Yes mathlib4#497 bd9851ca476957ea4549eb19b40e7b5ade9428cc
 data.sum.interval: Yes mathlib4#1962 861a26926586cd46ff80264d121cdb6fa0e35cc1
 data.sum.order: Yes mathlib4#880 f1a2caaf51ef593799107fe9a8d5e411599f3996
 data.sym.basic: Yes mathlib4#1672 509de852e1de55e1efa8eacfa11df0823f26f226
