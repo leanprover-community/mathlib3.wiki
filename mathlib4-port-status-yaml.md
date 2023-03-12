@@ -7078,14 +7078,9 @@ data.nat.choose.bounds:
     commit: 550b58538991c8977703fdeb7c9d51a5aa27df11
     repo: leanprover-community/mathlib
 data.nat.choose.cast:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Nat/Choose/Cast.lean
   mathlib4_pr: 2821
-  ported: false
+  ported: true
   source:
     commit: bb168510ef455e9280a152e7f31673cabd3d7496
     repo: leanprover-community/mathlib
