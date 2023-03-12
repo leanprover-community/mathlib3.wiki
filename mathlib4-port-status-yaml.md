@@ -2187,8 +2187,8 @@ algebra.star.star_alg_hom:
     repo: leanprover-community/mathlib
 algebra.star.subalgebra:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Star/Subalgebra.lean
