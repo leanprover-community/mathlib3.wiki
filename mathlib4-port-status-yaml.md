@@ -2743,14 +2743,9 @@ analysis.normed.group.hom:
     commit: 3c4225288b55380a90df078ebae0991080b12393
     repo: leanprover-community/mathlib
 analysis.normed.group.hom_completion:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Normed/Group/HomCompletion.lean
   mathlib4_pr: 2818
-  ported: false
+  ported: true
   source:
     commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
     repo: leanprover-community/mathlib
@@ -4724,7 +4719,17 @@ combinatorics.composition:
 combinatorics.configuration:
   ported: false
 combinatorics.derangements.basic:
+  labels:
+  - color: cc317c
+    name: help wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Combinatorics/Derangements/Basic.lean
+  mathlib4_pr: 2530
   ported: false
+  source:
+    commit: 9407b03373c8cd201df99d6bc5514fc2db44054f
+    repo: leanprover-community/mathlib
 combinatorics.derangements.exponential:
   ported: false
 combinatorics.derangements.finite:
@@ -11841,7 +11846,12 @@ ring_theory.mv_polynomial.tower:
 ring_theory.nakayama:
   ported: false
 ring_theory.nilpotent:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Nilpotent.lean
+  mathlib4_pr: 2829
+  ported: true
+  source:
+    commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
+    repo: leanprover-community/mathlib
 ring_theory.noetherian:
   ported: false
 ring_theory.non_unital_subsemiring.basic:

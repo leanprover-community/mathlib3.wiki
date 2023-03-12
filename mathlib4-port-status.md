@@ -682,7 +682,7 @@ analysis.normed.group.basic: Yes mathlib4#2736 195fcd60ff2bfe392543bceb0ec2adcdb
 analysis.normed.group.completion: Yes mathlib4#2770 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 analysis.normed.group.controlled_closure: 'No'
 analysis.normed.group.hom: Yes mathlib4#2748 3c4225288b55380a90df078ebae0991080b12393
-analysis.normed.group.hom_completion: No mathlib4#2818 17ef379e997badd73e5eabb4d38f11919ab3c4b3
+analysis.normed.group.hom_completion: Yes mathlib4#2818 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 analysis.normed.group.infinite_sum: Yes mathlib4#2753 9a59dcb7a2d06bf55da57b9030169219980660cd
 analysis.normed.group.pointwise: 'No'
 analysis.normed.group.quotient: 'No'
@@ -1154,7 +1154,7 @@ combinatorics.catalan: No mathlib4#2588 26b40791e4a5772a4e53d0e28e4df092119dc7da
 combinatorics.colex: Yes mathlib4#1926 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 combinatorics.composition: Yes mathlib4#2043 2705404e701abc6b3127da906f40bae062a169c9
 combinatorics.configuration: 'No'
-combinatorics.derangements.basic: 'No'
+combinatorics.derangements.basic: No mathlib4#2530 9407b03373c8cd201df99d6bc5514fc2db44054f
 combinatorics.derangements.exponential: 'No'
 combinatorics.derangements.finite: 'No'
 combinatorics.double_counting: Yes mathlib4#1715 1126441d6bccf98c81214a0780c73d499f6721fe
@@ -2593,7 +2593,7 @@ ring_theory.mv_polynomial.homogeneous: 'No'
 ring_theory.mv_polynomial.symmetric: 'No'
 ring_theory.mv_polynomial.tower: 'No'
 ring_theory.nakayama: 'No'
-ring_theory.nilpotent: 'No'
+ring_theory.nilpotent: Yes mathlib4#2829 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 ring_theory.noetherian: 'No'
 ring_theory.non_unital_subsemiring.basic: No mathlib4#1774 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 ring_theory.non_zero_divisors: Yes mathlib4#1717 1126441d6bccf98c81214a0780c73d499f6721fe
