@@ -443,7 +443,7 @@ algebra.star.pointwise: Yes mathlib4#1749 2445c98ae4b87eabebdde552593519b9b6dc35
 algebra.star.prod: Yes mathlib4#1434 247a102b14f3cebfee126293341af5f6bed00237
 algebra.star.self_adjoint: Yes mathlib4#1860 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 algebra.star.star_alg_hom: Yes mathlib4#2603 35882ddc66524b6980532a123a4ad4166db34c81
-algebra.star.subalgebra: No mathlib4#2819 160ef3e338a2a4f21a280e4c152d4016156e516d
+algebra.star.subalgebra: Yes mathlib4#2819 160ef3e338a2a4f21a280e4c152d4016156e516d
 algebra.star.unitary: Yes mathlib4#1436 247a102b14f3cebfee126293341af5f6bed00237
 algebra.support: Yes mathlib4#1747 2445c98ae4b87eabebdde552593519b9b6dc350c
 algebra.symmetrized: 'No'
@@ -1618,7 +1618,7 @@ data.polynomial.hasse_deriv: 'No'
 data.polynomial.identities: 'No'
 data.polynomial.induction: Yes mathlib4#2628 63417e01fbc711beaf25fa73b6edb395c0cfddd0
 data.polynomial.inductions: Yes mathlib4#2747 70fd9563a21e7b963887c9360bd29b2393e6225a
-data.polynomial.integral_normalization: 'No'
+data.polynomial.integral_normalization: No mathlib4#2833 6f401acf4faec3ab9ab13a42789c4f68064a61cd
 data.polynomial.laurent: 'No'
 data.polynomial.lifts: 'No'
 data.polynomial.mirror: 'No'
