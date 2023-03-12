@@ -3887,8 +3887,8 @@ category_theory.limits.preserves.shapes.equalizers:
     repo: leanprover-community/mathlib
 category_theory.limits.preserves.shapes.images:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/Images.lean
