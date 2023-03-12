@@ -2187,8 +2187,6 @@ algebra.star.star_alg_hom:
     repo: leanprover-community/mathlib
 algebra.star.subalgebra:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -7571,8 +7569,6 @@ data.pnat.xgcd:
     repo: leanprover-community/mathlib
 data.polynomial.algebra_map:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -11575,16 +11571,9 @@ representation_theory.invariants:
 representation_theory.maschke:
   ported: false
 ring_theory.adjoin.basic:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Adjoin/Basic.lean
-  mathlib4_pr: 2822
-  ported: false
+  mathlib4_pr: 2817
+  ported: true
   source:
     commit: a35ddf20601f85f78cd57e7f5b09ed528d71b7af
     repo: leanprover-community/mathlib
