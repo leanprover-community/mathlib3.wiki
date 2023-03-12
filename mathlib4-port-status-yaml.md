@@ -11529,8 +11529,8 @@ representation_theory.maschke:
   ported: false
 ring_theory.adjoin.basic:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Adjoin/Basic.lean
