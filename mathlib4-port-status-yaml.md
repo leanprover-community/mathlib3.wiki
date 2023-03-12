@@ -3717,7 +3717,17 @@ category_theory.limits.constructions.pullbacks:
 category_theory.limits.constructions.weakly_initial:
   ported: false
 category_theory.limits.constructions.zero_objects:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/ZeroObjects.lean
+  mathlib4_pr: 2823
   ported: false
+  source:
+    commit: 52a270e2ea4e342c2587c106f8be904524214a4b
+    repo: leanprover-community/mathlib
 category_theory.limits.creates:
   mathlib4_file: Mathlib/CategoryTheory/Limits/Creates.lean
   mathlib4_pr: 2646
