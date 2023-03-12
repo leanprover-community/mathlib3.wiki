@@ -3720,10 +3720,8 @@ category_theory.limits.constructions.limits_of_products_and_equalizers:
     repo: leanprover-community/mathlib
 category_theory.limits.constructions.over.connected:
   labels:
-  - color: cc317c
-    name: help wanted
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/Over/Connected.lean
