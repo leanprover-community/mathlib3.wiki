@@ -3694,8 +3694,8 @@ category_theory.limits.constructions.equalizers:
     repo: leanprover-community/mathlib
 category_theory.limits.constructions.filtered:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: cc317c
+    name: help wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/Filtered.lean
