@@ -7570,7 +7570,19 @@ data.pnat.xgcd:
     commit: 6afc9b06856ad973f6a2619e3e8a0a8d537a58f2
     repo: leanprover-community/mathlib
 data.polynomial.algebra_map:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Polynomial/AlgebraMap.lean
+  mathlib4_pr: 2822
   ported: false
+  source:
+    commit: e064a7bf82ad94c3c17b5128bbd860d1ec34874e
+    repo: leanprover-community/mathlib
 data.polynomial.basic:
   mathlib4_file: Mathlib/Data/Polynomial/Basic.lean
   mathlib4_pr: 2620
@@ -11571,7 +11583,7 @@ ring_theory.adjoin.basic:
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Adjoin/Basic.lean
-  mathlib4_pr: 2819
+  mathlib4_pr: 2822
   ported: false
   source:
     commit: a35ddf20601f85f78cd57e7f5b09ed528d71b7af
