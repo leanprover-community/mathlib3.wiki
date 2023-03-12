@@ -4697,10 +4697,10 @@ combinatorics.catalan:
   comment:
     message: please wait for mathlib3#16583
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Combinatorics/Catalan.lean
   mathlib4_pr: 2588
   ported: false
