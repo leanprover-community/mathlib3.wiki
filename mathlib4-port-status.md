@@ -963,7 +963,7 @@ category_theory.limits.preserves.filtered: Yes mathlib4#2749 c43486ecf2a5a17479a
 category_theory.limits.preserves.finite: Yes mathlib4#2648 024a4231815538ac739f52d08dd20a55da0d6b23
 category_theory.limits.preserves.functor_category: 'No'
 category_theory.limits.preserves.limits: Yes mathlib4#2379 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
-category_theory.limits.preserves.opposites: 'No'
+category_theory.limits.preserves.opposites: No mathlib4#2826 9ed4366659f4fcca0ee70310d26ac5518dcb6dd0
 category_theory.limits.preserves.shapes.binary_products: Yes mathlib4#2654 024a4231815538ac739f52d08dd20a55da0d6b23
 category_theory.limits.preserves.shapes.biproducts: Yes mathlib4#2727 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.limits.preserves.shapes.equalizers: Yes mathlib4#2687 4698e35ca56a0d4fa53aa5639c3364e0a77f4eba
@@ -1759,7 +1759,7 @@ data.sum.order: Yes mathlib4#880 f1a2caaf51ef593799107fe9a8d5e411599f3996
 data.sym.basic: Yes mathlib4#1672 509de852e1de55e1efa8eacfa11df0823f26f226
 data.sym.card: 'No'
 data.sym.sym2: Yes mathlib4#1805 8631e2d5ea77f6c13054d9151d82b83069680cb1
-data.tree: No mathlib4#2587 ed989ff568099019c6533a4d94b27d852a5710d8
+data.tree: Yes mathlib4#2587 ed989ff568099019c6533a4d94b27d852a5710d8
 data.two_pointing: Yes mathlib4#984 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 data.typevec: Yes mathlib4#891 39af7d3bf61a98e928812dbc3e16f4ea8b795ca3
 data.ulift: Yes mathlib4#703 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3

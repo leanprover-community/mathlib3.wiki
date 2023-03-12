@@ -3868,7 +3868,17 @@ category_theory.limits.preserves.limits:
     commit: e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
     repo: leanprover-community/mathlib
 category_theory.limits.preserves.opposites:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Opposites.lean
+  mathlib4_pr: 2826
   ported: false
+  source:
+    commit: 9ed4366659f4fcca0ee70310d26ac5518dcb6dd0
+    repo: leanprover-community/mathlib
 category_theory.limits.preserves.shapes.binary_products:
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/BinaryProducts.lean
   mathlib4_pr: 2654
@@ -8563,14 +8573,9 @@ data.sym.sym2:
     commit: 8631e2d5ea77f6c13054d9151d82b83069680cb1
     repo: leanprover-community/mathlib
 data.tree:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Tree.lean
   mathlib4_pr: 2587
-  ported: false
+  ported: true
   source:
     commit: ed989ff568099019c6533a4d94b27d852a5710d8
     repo: leanprover-community/mathlib
