@@ -7055,7 +7055,17 @@ data.nat.choose.bounds:
     commit: 550b58538991c8977703fdeb7c9d51a5aa27df11
     repo: leanprover-community/mathlib
 data.nat.choose.cast:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Nat/Choose/Cast.lean
+  mathlib4_pr: 2821
   ported: false
+  source:
+    commit: bb168510ef455e9280a152e7f31673cabd3d7496
+    repo: leanprover-community/mathlib
 data.nat.choose.central:
   comment:
     message: depends on the decide! tactic
