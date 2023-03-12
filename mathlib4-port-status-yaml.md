@@ -3212,7 +3212,15 @@ category_theory.category.Cat:
     commit: e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
     repo: leanprover-community/mathlib
 category_theory.category.Cat.limit:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Category/Cat/Limit.lean
+  mathlib4_pr: 2834
   ported: false
+  source:
+    commit: 1995c7bbdbb0adb1b6d5acdc654f6cf46ed96cfa
+    repo: leanprover-community/mathlib
 category_theory.category.Groupoid:
   ported: false
 category_theory.category.Kleisli:
