@@ -443,7 +443,7 @@ algebra.star.pointwise: Yes mathlib4#1749 2445c98ae4b87eabebdde552593519b9b6dc35
 algebra.star.prod: Yes mathlib4#1434 247a102b14f3cebfee126293341af5f6bed00237
 algebra.star.self_adjoint: Yes mathlib4#1860 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 algebra.star.star_alg_hom: Yes mathlib4#2603 35882ddc66524b6980532a123a4ad4166db34c81
-algebra.star.subalgebra: 'No'
+algebra.star.subalgebra: No mathlib4#2819 160ef3e338a2a4f21a280e4c152d4016156e516d
 algebra.star.unitary: Yes mathlib4#1436 247a102b14f3cebfee126293341af5f6bed00237
 algebra.support: Yes mathlib4#1747 2445c98ae4b87eabebdde552593519b9b6dc350c
 algebra.symmetrized: 'No'
@@ -2501,7 +2501,7 @@ representation_theory.fdRep: 'No'
 representation_theory.group_cohomology_resolution: 'No'
 representation_theory.invariants: 'No'
 representation_theory.maschke: 'No'
-ring_theory.adjoin.basic: No mathlib4#2817 a35ddf20601f85f78cd57e7f5b09ed528d71b7af
+ring_theory.adjoin.basic: No mathlib4#2819 a35ddf20601f85f78cd57e7f5b09ed528d71b7af
 ring_theory.adjoin.fg: 'No'
 ring_theory.adjoin.field: 'No'
 ring_theory.adjoin.power_basis: 'No'

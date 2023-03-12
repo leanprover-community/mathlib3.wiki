@@ -2186,7 +2186,19 @@ algebra.star.star_alg_hom:
     commit: 35882ddc66524b6980532a123a4ad4166db34c81
     repo: leanprover-community/mathlib
 algebra.star.subalgebra:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Star/Subalgebra.lean
+  mathlib4_pr: 2819
   ported: false
+  source:
+    commit: 160ef3e338a2a4f21a280e4c152d4016156e516d
+    repo: leanprover-community/mathlib
 algebra.star.unitary:
   mathlib4_file: Mathlib/Algebra/Star/Unitary.lean
   mathlib4_pr: 1436
@@ -11532,12 +11544,14 @@ representation_theory.maschke:
   ported: false
 ring_theory.adjoin.basic:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Adjoin/Basic.lean
-  mathlib4_pr: 2817
+  mathlib4_pr: 2819
   ported: false
   source:
     commit: a35ddf20601f85f78cd57e7f5b09ed528d71b7af
