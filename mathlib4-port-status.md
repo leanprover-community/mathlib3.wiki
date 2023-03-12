@@ -946,7 +946,7 @@ category_theory.limits.essentially_small: Yes mathlib4#2778 952e7ee9eaf835f322f2
 category_theory.limits.exact_functor: Yes mathlib4#2697 9fc53308a90fac244ac715308e1f9c969e6843a4
 category_theory.limits.filtered: Yes mathlib4#2541 e4ee4e30418efcb8cf304ba76ad653aeec04ba6e
 category_theory.limits.filtered_colimit_commutes_finite_limit: 'No'
-category_theory.limits.final: 'No'
+category_theory.limits.final: No mathlib4#2820 8a318021995877a44630c898d0b2bc376fceef3b
 category_theory.limits.fubini: 'No'
 category_theory.limits.full_subcategory: Yes mathlib4#2690 fe5e4ce6c72d96d77ad40ac832a6e7f8040990bc
 category_theory.limits.functor_category: Yes mathlib4#2380 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
