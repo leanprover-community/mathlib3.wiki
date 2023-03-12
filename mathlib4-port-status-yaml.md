@@ -4724,17 +4724,7 @@ combinatorics.composition:
 combinatorics.configuration:
   ported: false
 combinatorics.derangements.basic:
-  labels:
-  - color: cc317c
-    name: help wanted
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/Combinatorics/Derangements/Basic.lean
-  mathlib4_pr: 2530
   ported: false
-  source:
-    commit: 9407b03373c8cd201df99d6bc5514fc2db44054f
-    repo: leanprover-community/mathlib
 combinatorics.derangements.exponential:
   ported: false
 combinatorics.derangements.finite:
@@ -11851,17 +11841,7 @@ ring_theory.mv_polynomial.tower:
 ring_theory.nakayama:
   ported: false
 ring_theory.nilpotent:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/RingTheory/Nilpotent.lean
-  mathlib4_pr: 2829
   ported: false
-  source:
-    commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
-    repo: leanprover-community/mathlib
 ring_theory.noetherian:
   ported: false
 ring_theory.non_unital_subsemiring.basic:
