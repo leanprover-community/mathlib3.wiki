@@ -3750,8 +3750,6 @@ category_theory.limits.filtered_colimit_commutes_finite_limit:
   ported: false
 category_theory.limits.final:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Final.lean
