@@ -11528,7 +11528,17 @@ representation_theory.invariants:
 representation_theory.maschke:
   ported: false
 ring_theory.adjoin.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Adjoin/Basic.lean
+  mathlib4_pr: 2817
   ported: false
+  source:
+    commit: a35ddf20601f85f78cd57e7f5b09ed528d71b7af
+    repo: leanprover-community/mathlib
 ring_theory.adjoin.fg:
   ported: false
 ring_theory.adjoin.field:
