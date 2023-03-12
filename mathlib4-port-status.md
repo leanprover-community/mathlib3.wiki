@@ -2826,7 +2826,7 @@ topology.filter: Yes mathlib4#2117 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.gluing: 'No'
 topology.hom.open: Yes mathlib4#2172 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 topology.homeomorph: Yes mathlib4#2004 3b267e70a936eebb21ab546f49a8df34dd300b25
-topology.homotopy.basic: 'No'
+topology.homotopy.basic: No mathlib4#2825 11c53f174270aa43140c0b26dabce5fc4a253e80
 topology.homotopy.contractible: 'No'
 topology.homotopy.equiv: 'No'
 topology.homotopy.homotopy_group: 'No'

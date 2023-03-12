@@ -8564,10 +8564,10 @@ data.sym.sym2:
     repo: leanprover-community/mathlib
 data.tree:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Tree.lean
   mathlib4_pr: 2587
   ported: false
@@ -12856,7 +12856,17 @@ topology.homeomorph:
     commit: 3b267e70a936eebb21ab546f49a8df34dd300b25
     repo: leanprover-community/mathlib
 topology.homotopy.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Homotopy/Basic.lean
+  mathlib4_pr: 2825
   ported: false
+  source:
+    commit: 11c53f174270aa43140c0b26dabce5fc4a253e80
+    repo: leanprover-community/mathlib
 topology.homotopy.contractible:
   ported: false
 topology.homotopy.equiv:
