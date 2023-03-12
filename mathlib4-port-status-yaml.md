@@ -11807,6 +11807,8 @@ ring_theory.localization.fraction_ring:
     name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/RingTheory/Localization/FractionRing.lean
   mathlib4_pr: 2763
   ported: false
