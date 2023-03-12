@@ -3709,7 +3709,17 @@ category_theory.limits.constructions.limits_of_products_and_equalizers:
     commit: c3019c79074b0619edb4b27553a91b2e82242395
     repo: leanprover-community/mathlib
 category_theory.limits.constructions.over.connected:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/Over/Connected.lean
+  mathlib4_pr: 2831
   ported: false
+  source:
+    commit: d6814c584384ddf2825ff038e868451a7c956f31
+    repo: leanprover-community/mathlib
 category_theory.limits.constructions.over.default:
   comment:
     message: do not port default files
