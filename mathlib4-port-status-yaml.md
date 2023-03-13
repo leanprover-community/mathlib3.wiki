@@ -7743,8 +7743,6 @@ data.polynomial.inductions:
     repo: leanprover-community/mathlib
 data.polynomial.integral_normalization:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Polynomial/IntegralNormalization.lean
@@ -7757,8 +7755,6 @@ data.polynomial.laurent:
   ported: false
 data.polynomial.lifts:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Polynomial/Lifts.lean
@@ -11984,8 +11980,6 @@ ring_theory.polynomial.rational_root:
   ported: false
 ring_theory.polynomial.scale_roots:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Polynomial/ScaleRoots.lean
@@ -11998,8 +11992,6 @@ ring_theory.polynomial.selmer:
   ported: false
 ring_theory.polynomial.tower:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Polynomial/Tower.lean
