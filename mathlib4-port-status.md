@@ -968,7 +968,7 @@ category_theory.limits.preserves.shapes.binary_products: Yes mathlib4#2654 024a4
 category_theory.limits.preserves.shapes.biproducts: Yes mathlib4#2727 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.limits.preserves.shapes.equalizers: Yes mathlib4#2687 4698e35ca56a0d4fa53aa5639c3364e0a77f4eba
 category_theory.limits.preserves.shapes.images: Yes mathlib4#2824 fc78e3c190c72a109699385da6be2725e88df841
-category_theory.limits.preserves.shapes.kernels: No mathlib4#2806 956af7c76589f444f2e1313911bad16366ea476d
+category_theory.limits.preserves.shapes.kernels: Yes mathlib4#2806 956af7c76589f444f2e1313911bad16366ea476d
 category_theory.limits.preserves.shapes.products: Yes mathlib4#2656 024a4231815538ac739f52d08dd20a55da0d6b23
 category_theory.limits.preserves.shapes.pullbacks: Yes mathlib4#2571 f11e306adb9f2a393539d2bb4293bf1b42caa7ac
 category_theory.limits.preserves.shapes.terminal: Yes mathlib4#2579 bbe25d4d92565a5fd773e52e041a90387eee3c93
@@ -1149,8 +1149,8 @@ combinatorics.additive.energy: Yes mathlib4#1702 509de852e1de55e1efa8eacfa11df08
 combinatorics.additive.pluennecke_ruzsa: Yes mathlib4#2433 4aab2abced69a9e579b1e6dc2856ed3db48e2cbd
 combinatorics.additive.ruzsa_covering: Yes mathlib4#2065 b363547b3113d350d053abdf2884e9850a56b205
 combinatorics.additive.salem_spencer: 'No'
-combinatorics.catalan: No mathlib4#2588 26b40791e4a5772a4e53d0e28e4df092119dc7da please
-  wait for mathlib3#16583
+combinatorics.catalan: Yes mathlib4#2588 26b40791e4a5772a4e53d0e28e4df092119dc7da
+  please wait for mathlib3#16583
 combinatorics.colex: Yes mathlib4#1926 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 combinatorics.composition: Yes mathlib4#2043 2705404e701abc6b3127da906f40bae062a169c9
 combinatorics.configuration: 'No'
@@ -2083,7 +2083,7 @@ linear_algebra.quotient: Yes mathlib4#2286 48085f140e684306f9e7da907cd5932056d1a
 linear_algebra.quotient_pi: No mathlib4#2378 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
 linear_algebra.ray: Yes mathlib4#2468 0f6670b8af2dff699de1c0b4b49039b31bc13c46
 linear_algebra.sesquilinear_form: No mathlib4#2607 87c54600fe3cdc7d32ff5b50873ac724d86aef8d
-linear_algebra.smodeq: No mathlib4#2788 146d3d1fa59c091fedaad8a4afa09d6802886d24
+linear_algebra.smodeq: Yes mathlib4#2788 146d3d1fa59c091fedaad8a4afa09d6802886d24
 linear_algebra.span: Yes mathlib4#2248 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 linear_algebra.std_basis: 'No'
 linear_algebra.symplectic_group: 'No'
@@ -2618,7 +2618,7 @@ ring_theory.polynomial.quotient: 'No'
 ring_theory.polynomial.rational_root: 'No'
 ring_theory.polynomial.scale_roots: Yes mathlib4#2841 40ac1b258344e0c2b4568dc37bfad937ec35a727
 ring_theory.polynomial.selmer: 'No'
-ring_theory.polynomial.tower: No mathlib4#2840 bb168510ef455e9280a152e7f31673cabd3d7496
+ring_theory.polynomial.tower: Yes mathlib4#2840 bb168510ef455e9280a152e7f31673cabd3d7496
 ring_theory.polynomial.vieta: 'No'
 ring_theory.polynomial_algebra: 'No'
 ring_theory.power_basis: 'No'

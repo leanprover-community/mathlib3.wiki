@@ -3906,16 +3906,9 @@ category_theory.limits.preserves.shapes.images:
     commit: fc78e3c190c72a109699385da6be2725e88df841
     repo: leanprover-community/mathlib
 category_theory.limits.preserves.shapes.kernels:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/Kernels.lean
   mathlib4_pr: 2806
-  ported: false
+  ported: true
   source:
     commit: 956af7c76589f444f2e1313911bad16366ea476d
     repo: leanprover-community/mathlib
@@ -4686,14 +4679,9 @@ combinatorics.additive.salem_spencer:
 combinatorics.catalan:
   comment:
     message: please wait for mathlib3#16583
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Combinatorics/Catalan.lean
   mathlib4_pr: 2588
-  ported: false
+  ported: true
   source:
     commit: 26b40791e4a5772a4e53d0e28e4df092119dc7da
     repo: leanprover-community/mathlib
@@ -9832,14 +9820,9 @@ linear_algebra.sesquilinear_form:
     commit: 87c54600fe3cdc7d32ff5b50873ac724d86aef8d
     repo: leanprover-community/mathlib
 linear_algebra.smodeq:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/SModEq.lean
   mathlib4_pr: 2788
-  ported: false
+  ported: true
   source:
     commit: 146d3d1fa59c091fedaad8a4afa09d6802886d24
     repo: leanprover-community/mathlib
@@ -11945,16 +11928,9 @@ ring_theory.polynomial.scale_roots:
 ring_theory.polynomial.selmer:
   ported: false
 ring_theory.polynomial.tower:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Polynomial/Tower.lean
   mathlib4_pr: 2840
-  ported: false
+  ported: true
   source:
     commit: bb168510ef455e9280a152e7f31673cabd3d7496
     repo: leanprover-community/mathlib
