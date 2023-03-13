@@ -7742,7 +7742,19 @@ data.polynomial.ring_division:
 data.polynomial.splits:
   ported: false
 data.polynomial.taylor:
+  labels:
+  - color: cc317c
+    name: help wanted
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Polynomial/Taylor.lean
+  mathlib4_pr: 2850
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 data.polynomial.unit_trinomial:
   ported: false
 data.prod.basic:

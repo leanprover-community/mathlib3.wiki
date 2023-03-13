@@ -1629,7 +1629,7 @@ data.polynomial.partial_fractions: 'No'
 data.polynomial.reverse: Yes mathlib4#2729 44de64f183393284a16016dfb2a48ac97382f2bd
 data.polynomial.ring_division: 'No'
 data.polynomial.splits: 'No'
-data.polynomial.taylor: 'No'
+data.polynomial.taylor: No mathlib4#2850 70fd9563a21e7b963887c9360bd29b2393e6225a
 data.polynomial.unit_trinomial: 'No'
 data.prod.basic: Yes mathlib4#545 bd9851ca476957ea4549eb19b40e7b5ade9428cc
 data.prod.lex: Yes mathlib4#783 70d50ecfd4900dd6d328da39ab7ebd516abe4025
