@@ -7762,8 +7762,6 @@ data.polynomial.laurent:
   ported: false
 data.polynomial.lifts:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
