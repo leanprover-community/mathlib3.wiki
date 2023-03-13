@@ -4703,8 +4703,8 @@ combinatorics.configuration:
   ported: false
 combinatorics.derangements.basic:
   labels:
-  - color: cc317c
-    name: help wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Combinatorics/Derangements/Basic.lean
@@ -9813,6 +9813,8 @@ linear_algebra.sesquilinear_form:
     name: help wanted
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/LinearAlgebra/SesquilinearForm.lean
   mathlib4_pr: 2607
   ported: false
