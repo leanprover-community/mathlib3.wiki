@@ -4462,8 +4462,8 @@ category_theory.preadditive.injective_resolution:
   ported: false
 category_theory.preadditive.left_exact:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/LeftExact.lean
