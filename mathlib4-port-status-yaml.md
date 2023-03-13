@@ -391,12 +391,14 @@ algebra.char_p.algebra:
   ported: false
 algebra.char_p.basic:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/CharP/Basic.lean
-  mathlib4_pr: 2845
+  mathlib4_pr: 2855
   ported: false
   source:
     commit: 05a78c9451101108e638a0f213fb1bed82483545
@@ -406,7 +408,19 @@ algebra.char_p.char_and_card:
 algebra.char_p.exp_char:
   ported: false
 algebra.char_p.invertible:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/CharP/Invertible.lean
+  mathlib4_pr: 2855
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 algebra.char_p.local_ring:
   ported: false
 algebra.char_p.mixed_char_zero:
@@ -3058,8 +3072,8 @@ category_theory.action:
   ported: false
 category_theory.additive.basic:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Additive/Basic.lean

@@ -128,10 +128,10 @@ algebra.category.Semigroup.basic: 'No'
 algebra.category.fgModule.basic: 'No'
 algebra.category.fgModule.limits: 'No'
 algebra.char_p.algebra: 'No'
-algebra.char_p.basic: No mathlib4#2845 05a78c9451101108e638a0f213fb1bed82483545
+algebra.char_p.basic: No mathlib4#2855 05a78c9451101108e638a0f213fb1bed82483545
 algebra.char_p.char_and_card: 'No'
 algebra.char_p.exp_char: 'No'
-algebra.char_p.invertible: 'No'
+algebra.char_p.invertible: No mathlib4#2855 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.char_p.local_ring: 'No'
 algebra.char_p.mixed_char_zero: 'No'
 algebra.char_p.pi: 'No'
