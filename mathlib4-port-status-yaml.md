@@ -11990,7 +11990,17 @@ ring_theory.polynomial.scale_roots:
 ring_theory.polynomial.selmer:
   ported: false
 ring_theory.polynomial.tower:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Polynomial/Tower.lean
+  mathlib4_pr: 2840
   ported: false
+  source:
+    commit: bb168510ef455e9280a152e7f31673cabd3d7496
+    repo: leanprover-community/mathlib
 ring_theory.polynomial.vieta:
   ported: false
 ring_theory.polynomial_algebra:

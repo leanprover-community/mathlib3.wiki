@@ -2618,7 +2618,7 @@ ring_theory.polynomial.quotient: 'No'
 ring_theory.polynomial.rational_root: 'No'
 ring_theory.polynomial.scale_roots: 'No'
 ring_theory.polynomial.selmer: 'No'
-ring_theory.polynomial.tower: 'No'
+ring_theory.polynomial.tower: No mathlib4#2840 bb168510ef455e9280a152e7f31673cabd3d7496
 ring_theory.polynomial.vieta: 'No'
 ring_theory.polynomial_algebra: 'No'
 ring_theory.power_basis: 'No'
