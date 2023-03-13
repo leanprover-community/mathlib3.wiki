@@ -1597,7 +1597,7 @@ data.pnat.find: Yes mathlib4#1220 207cfac9fcd06138865b5d04f7091e46d9320432
 data.pnat.interval: Yes mathlib4#1894 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.pnat.prime: Yes mathlib4#1270 09597669f02422ed388036273d8848119699c22f
 data.pnat.xgcd: Yes mathlib4#1408 6afc9b06856ad973f6a2619e3e8a0a8d537a58f2
-data.polynomial.algebra_map: No mathlib4#2822 e064a7bf82ad94c3c17b5128bbd860d1ec34874e
+data.polynomial.algebra_map: Yes mathlib4#2822 e064a7bf82ad94c3c17b5128bbd860d1ec34874e
 data.polynomial.basic: Yes mathlib4#2620 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 data.polynomial.cancel_leads: No mathlib4#2730 70fd9563a21e7b963887c9360bd29b2393e6225a
   Relies on `compute_degree_le` tactic which is not yet implemented

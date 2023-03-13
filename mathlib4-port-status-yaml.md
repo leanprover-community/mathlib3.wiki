@@ -7626,14 +7626,9 @@ data.pnat.xgcd:
     commit: 6afc9b06856ad973f6a2619e3e8a0a8d537a58f2
     repo: leanprover-community/mathlib
 data.polynomial.algebra_map:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Polynomial/AlgebraMap.lean
   mathlib4_pr: 2822
-  ported: false
+  ported: true
   source:
     commit: e064a7bf82ad94c3c17b5128bbd860d1ec34874e
     repo: leanprover-community/mathlib
