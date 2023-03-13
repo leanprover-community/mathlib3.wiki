@@ -3676,10 +3676,10 @@ category_theory.limits.cones:
     repo: leanprover-community/mathlib
 category_theory.limits.connected:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Connected.lean
   mathlib4_pr: 2830
   ported: false
@@ -3758,10 +3758,10 @@ category_theory.limits.constructions.weakly_initial:
   ported: false
 category_theory.limits.constructions.zero_objects:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/ZeroObjects.lean
   mathlib4_pr: 2823
   ported: false
@@ -3800,10 +3800,10 @@ category_theory.limits.filtered_colimit_commutes_finite_limit:
   ported: false
 category_theory.limits.final:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Final.lean
   mathlib4_pr: 2820
   ported: false
@@ -3932,10 +3932,10 @@ category_theory.limits.preserves.shapes.equalizers:
     repo: leanprover-community/mathlib
 category_theory.limits.preserves.shapes.images:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/Images.lean
   mathlib4_pr: 2824
   ported: false
