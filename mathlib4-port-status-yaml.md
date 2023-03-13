@@ -3357,7 +3357,17 @@ category_theory.conj:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
     repo: leanprover-community/mathlib
 category_theory.connected_components:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/CategoryTheory/ConnectedComponents.lean
+  mathlib4_pr: 2843
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.core:
   mathlib4_file: Mathlib/CategoryTheory/Core.lean
   mathlib4_pr: 2305

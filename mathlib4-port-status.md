@@ -868,7 +868,7 @@ category_theory.concrete_category.elementwise: 'No'
 category_theory.concrete_category.reflects_isomorphisms: Yes mathlib4#2739 73dd4b5411ec8fafb18a9d77c9c826907730af80
 category_theory.concrete_category.unbundled_hom: 'No'
 category_theory.conj: Yes mathlib4#2316 32253a1a1071173b33dc7d6a218cf722c6feb514
-category_theory.connected_components: 'No'
+category_theory.connected_components: No mathlib4#2843 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.core: Yes mathlib4#2305 369525b73f229ccd76a6ec0e0e0bf2be57599768
 category_theory.differential_object: 'No'
 category_theory.discrete_category: Yes mathlib4#2326 369525b73f229ccd76a6ec0e0e0bf2be57599768
