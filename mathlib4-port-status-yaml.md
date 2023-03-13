@@ -2831,7 +2831,17 @@ analysis.normed_space.indicator_function:
     commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
     repo: leanprover-community/mathlib
 analysis.normed_space.int:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/NormedSpace/Int.lean
+  mathlib4_pr: 2848
   ported: false
+  source:
+    commit: 5cc2dfdd3e92f340411acea4427d701dc7ed26f8
+    repo: leanprover-community/mathlib
 analysis.normed_space.is_R_or_C:
   ported: false
 analysis.normed_space.linear_isometry:
@@ -5395,8 +5405,8 @@ data.complex.determinant:
   ported: false
 data.complex.exponential:
   labels:
-  - color: cc317c
-    name: help wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Complex/Exponential.lean
