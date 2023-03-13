@@ -1614,7 +1614,7 @@ data.polynomial.erase_lead: Yes mathlib4#2721 fa256f00ce018e7b40e1dc756e403c8668
 data.polynomial.eval: Yes mathlib4#2645 e064a7bf82ad94c3c17b5128bbd860d1ec34874e
 data.polynomial.expand: 'No'
 data.polynomial.field_division: 'No'
-data.polynomial.hasse_deriv: 'No'
+data.polynomial.hasse_deriv: No mathlib4#2842 a148d797a1094ab554ad4183a4ad6f130358ef64
 data.polynomial.identities: 'No'
 data.polynomial.induction: Yes mathlib4#2628 63417e01fbc711beaf25fa73b6edb395c0cfddd0
 data.polynomial.inductions: Yes mathlib4#2747 70fd9563a21e7b963887c9360bd29b2393e6225a

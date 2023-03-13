@@ -7724,7 +7724,17 @@ data.polynomial.expand:
 data.polynomial.field_division:
   ported: false
 data.polynomial.hasse_deriv:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Polynomial/HasseDeriv.lean
+  mathlib4_pr: 2842
   ported: false
+  source:
+    commit: a148d797a1094ab554ad4183a4ad6f130358ef64
+    repo: leanprover-community/mathlib
 data.polynomial.identities:
   ported: false
 data.polynomial.induction:
@@ -7745,6 +7755,8 @@ data.polynomial.integral_normalization:
   labels:
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Data/Polynomial/IntegralNormalization.lean
   mathlib4_pr: 2833
   ported: false
@@ -11984,6 +11996,8 @@ ring_theory.polynomial.scale_roots:
   labels:
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/Polynomial/ScaleRoots.lean
   mathlib4_pr: 2841
   ported: false
@@ -11996,6 +12010,8 @@ ring_theory.polynomial.tower:
   labels:
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/Polynomial/Tower.lean
   mathlib4_pr: 2840
   ported: false
