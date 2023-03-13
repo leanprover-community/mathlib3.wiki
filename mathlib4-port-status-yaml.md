@@ -2693,10 +2693,10 @@ analysis.mean_inequalities_pow:
   ported: false
 analysis.normed.field.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Normed/Field/Basic.lean
   mathlib4_pr: 2792
   ported: false
@@ -3932,10 +3932,10 @@ category_theory.limits.preserves.shapes.images:
     repo: leanprover-community/mathlib
 category_theory.limits.preserves.shapes.kernels:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/Kernels.lean
   mathlib4_pr: 2806
   ported: false
