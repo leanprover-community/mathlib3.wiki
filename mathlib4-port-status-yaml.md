@@ -3358,10 +3358,10 @@ category_theory.conj:
     repo: leanprover-community/mathlib
 category_theory.connected_components:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/ConnectedComponents.lean
   mathlib4_pr: 2843
   ported: false
@@ -7735,10 +7735,10 @@ data.polynomial.field_division:
   ported: false
 data.polynomial.hasse_deriv:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Polynomial/HasseDeriv.lean
   mathlib4_pr: 2842
   ported: false
@@ -9505,10 +9505,8 @@ linear_algebra.adic_completion:
   ported: false
 linear_algebra.affine_space.affine_equiv:
   labels:
-  - color: cc317c
-    name: help wanted
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/AffineEquiv.lean
