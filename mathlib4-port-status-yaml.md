@@ -11994,10 +11994,10 @@ ring_theory.polynomial.rational_root:
   ported: false
 ring_theory.polynomial.scale_roots:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/Polynomial/ScaleRoots.lean
   mathlib4_pr: 2841
   ported: false
