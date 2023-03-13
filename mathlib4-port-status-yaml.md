@@ -3183,14 +3183,9 @@ category_theory.bicategory.functor:
 category_theory.bicategory.functor_bicategory:
   ported: false
 category_theory.bicategory.locally_discrete:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Bicategory/LocallyDiscrete.lean
   mathlib4_pr: 2813
-  ported: false
+  ported: true
   source:
     commit: c9c9fa15fec7ca18e9ec97306fb8764bfe988a7e
     repo: leanprover-community/mathlib
@@ -3633,14 +3628,9 @@ category_theory.limits.bicones:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 category_theory.limits.colimit_limit:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/ColimitLimit.lean
   mathlib4_pr: 2810
-  ported: false
+  ported: true
   source:
     commit: 59382264386afdbaf1727e617f5fdda511992eb9
     repo: leanprover-community/mathlib
