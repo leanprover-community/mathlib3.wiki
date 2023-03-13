@@ -2715,7 +2715,17 @@ analysis.normed.field.basic:
 analysis.normed.field.infinite_sum:
   ported: false
 analysis.normed.field.unit_ball:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Normed/Field/UnitBall.lean
+  mathlib4_pr: 2857
   ported: false
+  source:
+    commit: 3339976e2bcae9f1c81e620836d1eb736e3c4700
+    repo: leanprover-community/mathlib
 analysis.normed.group.SemiNormedGroup:
   ported: false
 analysis.normed.group.SemiNormedGroup.completion:
@@ -13332,8 +13342,8 @@ topology.quasi_separated:
     repo: leanprover-community/mathlib
 topology.semicontinuous:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/Semicontinuous.lean
