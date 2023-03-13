@@ -13331,7 +13331,17 @@ topology.quasi_separated:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
 topology.semicontinuous:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Semicontinuous.lean
+  mathlib4_pr: 2856
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.separation:
   mathlib4_file: Mathlib/Topology/Separation.lean
   mathlib4_pr: 1940
