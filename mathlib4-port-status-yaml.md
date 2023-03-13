@@ -3917,6 +3917,8 @@ category_theory.limits.preserves.shapes.images:
     repo: leanprover-community/mathlib
 category_theory.limits.preserves.shapes.kernels:
   labels:
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   - color: 06e039
@@ -12054,7 +12056,17 @@ ring_theory.trace:
 ring_theory.unique_factorization_domain:
   ported: false
 ring_theory.valuation.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Valuation/Basic.lean
+  mathlib4_pr: 2846
   ported: false
+  source:
+    commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
+    repo: leanprover-community/mathlib
 ring_theory.valuation.extend_to_localization:
   ported: false
 ring_theory.valuation.integers:

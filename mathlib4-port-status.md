@@ -2644,7 +2644,7 @@ ring_theory.subsemiring.pointwise: Yes mathlib4#1983 59694bd07f0a39c5beccba34bd9
 ring_theory.tensor_product: 'No'
 ring_theory.trace: 'No'
 ring_theory.unique_factorization_domain: 'No'
-ring_theory.valuation.basic: 'No'
+ring_theory.valuation.basic: No mathlib4#2846 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 ring_theory.valuation.extend_to_localization: 'No'
 ring_theory.valuation.integers: 'No'
 ring_theory.valuation.integral: 'No'
