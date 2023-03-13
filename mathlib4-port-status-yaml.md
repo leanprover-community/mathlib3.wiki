@@ -9008,8 +9008,8 @@ group_theory.finiteness:
     repo: leanprover-community/mathlib
 group_theory.free_abelian_group:
   labels:
-  - color: cc317c
-    name: help wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/GroupTheory/FreeAbelianGroup.lean
