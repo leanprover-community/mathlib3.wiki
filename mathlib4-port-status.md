@@ -935,7 +935,7 @@ category_theory.limits.constructions.finite_products_of_binary_products: Yes mat
   ac3ae212f394f508df43e37aa093722fa9b65d31
 category_theory.limits.constructions.limits_of_products_and_equalizers: Yes mathlib4#2764
   c3019c79074b0619edb4b27553a91b2e82242395
-category_theory.limits.constructions.over.connected: No mathlib4#2831 d6814c584384ddf2825ff038e868451a7c956f31
+category_theory.limits.constructions.over.connected: Yes mathlib4#2831 d6814c584384ddf2825ff038e868451a7c956f31
 category_theory.limits.constructions.over.default: No do not port default files
 category_theory.limits.constructions.over.products: 'No'
 category_theory.limits.constructions.pullbacks: Yes mathlib4#2658 cd7a8a184d7c5635e30083eabc4baf5589c30b7a
@@ -963,7 +963,7 @@ category_theory.limits.preserves.filtered: Yes mathlib4#2749 c43486ecf2a5a17479a
 category_theory.limits.preserves.finite: Yes mathlib4#2648 024a4231815538ac739f52d08dd20a55da0d6b23
 category_theory.limits.preserves.functor_category: 'No'
 category_theory.limits.preserves.limits: Yes mathlib4#2379 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
-category_theory.limits.preserves.opposites: No mathlib4#2826 9ed4366659f4fcca0ee70310d26ac5518dcb6dd0
+category_theory.limits.preserves.opposites: Yes mathlib4#2826 9ed4366659f4fcca0ee70310d26ac5518dcb6dd0
 category_theory.limits.preserves.shapes.binary_products: Yes mathlib4#2654 024a4231815538ac739f52d08dd20a55da0d6b23
 category_theory.limits.preserves.shapes.biproducts: Yes mathlib4#2727 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.limits.preserves.shapes.equalizers: Yes mathlib4#2687 4698e35ca56a0d4fa53aa5639c3364e0a77f4eba
@@ -2826,7 +2826,7 @@ topology.filter: Yes mathlib4#2117 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.gluing: 'No'
 topology.hom.open: Yes mathlib4#2172 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 topology.homeomorph: Yes mathlib4#2004 3b267e70a936eebb21ab546f49a8df34dd300b25
-topology.homotopy.basic: No mathlib4#2825 11c53f174270aa43140c0b26dabce5fc4a253e80
+topology.homotopy.basic: Yes mathlib4#2825 11c53f174270aa43140c0b26dabce5fc4a253e80
 topology.homotopy.contractible: 'No'
 topology.homotopy.equiv: 'No'
 topology.homotopy.homotopy_group: 'No'

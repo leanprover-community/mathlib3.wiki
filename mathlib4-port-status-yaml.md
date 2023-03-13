@@ -3734,14 +3734,9 @@ category_theory.limits.constructions.limits_of_products_and_equalizers:
     commit: c3019c79074b0619edb4b27553a91b2e82242395
     repo: leanprover-community/mathlib
 category_theory.limits.constructions.over.connected:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/Over/Connected.lean
   mathlib4_pr: 2831
-  ported: false
+  ported: true
   source:
     commit: d6814c584384ddf2825ff038e868451a7c956f31
     repo: leanprover-community/mathlib
@@ -3908,14 +3903,9 @@ category_theory.limits.preserves.limits:
     commit: e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
     repo: leanprover-community/mathlib
 category_theory.limits.preserves.opposites:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Opposites.lean
   mathlib4_pr: 2826
-  ported: false
+  ported: true
   source:
     commit: 9ed4366659f4fcca0ee70310d26ac5518dcb6dd0
     repo: leanprover-community/mathlib
@@ -12006,6 +11996,8 @@ ring_theory.polynomial.selmer:
   ported: false
 ring_theory.polynomial.tower:
   labels:
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   - color: 06e039
@@ -12927,14 +12919,9 @@ topology.homeomorph:
     commit: 3b267e70a936eebb21ab546f49a8df34dd300b25
     repo: leanprover-community/mathlib
 topology.homotopy.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Homotopy/Basic.lean
   mathlib4_pr: 2825
-  ported: false
+  ported: true
   source:
     commit: 11c53f174270aa43140c0b26dabce5fc4a253e80
     repo: leanprover-community/mathlib
