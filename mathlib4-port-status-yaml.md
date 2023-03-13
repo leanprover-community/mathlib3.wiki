@@ -4710,10 +4710,10 @@ combinatorics.catalan:
   comment:
     message: please wait for mathlib3#16583
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Combinatorics/Catalan.lean
   mathlib4_pr: 2588
   ported: false
@@ -9861,10 +9861,10 @@ linear_algebra.sesquilinear_form:
     repo: leanprover-community/mathlib
 linear_algebra.smodeq:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/SModEq.lean
   mathlib4_pr: 2788
   ported: false
@@ -12935,10 +12935,10 @@ topology.instances.ennreal:
     repo: leanprover-community/mathlib
 topology.instances.ereal:
   labels:
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Instances/EReal.lean
   mathlib4_pr: 2796
   ported: false
