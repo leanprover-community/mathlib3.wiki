@@ -390,7 +390,17 @@ algebra.category.fgModule.limits:
 algebra.char_p.algebra:
   ported: false
 algebra.char_p.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/CharP/Basic.lean
+  mathlib4_pr: 2845
   ported: false
+  source:
+    commit: 05a78c9451101108e638a0f213fb1bed82483545
+    repo: leanprover-community/mathlib
 algebra.char_p.char_and_card:
   ported: false
 algebra.char_p.exp_char:
@@ -7777,10 +7787,10 @@ data.polynomial.laurent:
   ported: false
 data.polynomial.lifts:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Polynomial/Lifts.lean
   mathlib4_pr: 2835
   ported: false
@@ -12002,10 +12012,10 @@ ring_theory.polynomial.rational_root:
   ported: false
 ring_theory.polynomial.scale_roots:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Polynomial/ScaleRoots.lean
   mathlib4_pr: 2841
   ported: false
@@ -12016,10 +12026,10 @@ ring_theory.polynomial.selmer:
   ported: false
 ring_theory.polynomial.tower:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Polynomial/Tower.lean
   mathlib4_pr: 2840
   ported: false
