@@ -2832,10 +2832,10 @@ analysis.normed_space.indicator_function:
     repo: leanprover-community/mathlib
 analysis.normed_space.int:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/Int.lean
   mathlib4_pr: 2848
   ported: false
