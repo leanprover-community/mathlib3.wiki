@@ -3222,14 +3222,9 @@ category_theory.category.Cat:
     commit: e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
     repo: leanprover-community/mathlib
 category_theory.category.Cat.limit:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Category/Cat/Limit.lean
   mathlib4_pr: 2834
-  ported: false
+  ported: true
   source:
     commit: 1995c7bbdbb0adb1b6d5acdc654f6cf46ed96cfa
     repo: leanprover-community/mathlib
@@ -3367,14 +3362,9 @@ category_theory.conj:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
     repo: leanprover-community/mathlib
 category_theory.connected_components:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/ConnectedComponents.lean
   mathlib4_pr: 2843
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
@@ -12006,14 +11996,9 @@ ring_theory.polynomial.quotient:
 ring_theory.polynomial.rational_root:
   ported: false
 ring_theory.polynomial.scale_roots:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Polynomial/ScaleRoots.lean
   mathlib4_pr: 2841
-  ported: false
+  ported: true
   source:
     commit: 40ac1b258344e0c2b4568dc37bfad937ec35a727
     repo: leanprover-community/mathlib

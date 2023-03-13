@@ -838,7 +838,7 @@ category_theory.bicategory.single_obj: 'No'
 category_theory.bicategory.strict: Yes mathlib4#2218 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.category.Bipointed: 'No'
 category_theory.category.Cat: Yes mathlib4#2375 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
-category_theory.category.Cat.limit: No mathlib4#2834 1995c7bbdbb0adb1b6d5acdc654f6cf46ed96cfa
+category_theory.category.Cat.limit: Yes mathlib4#2834 1995c7bbdbb0adb1b6d5acdc654f6cf46ed96cfa
 category_theory.category.Groupoid: 'No'
 category_theory.category.Kleisli: Yes mathlib4#843 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 category_theory.category.PartialFun: 'No'
@@ -868,7 +868,7 @@ category_theory.concrete_category.elementwise: 'No'
 category_theory.concrete_category.reflects_isomorphisms: Yes mathlib4#2739 73dd4b5411ec8fafb18a9d77c9c826907730af80
 category_theory.concrete_category.unbundled_hom: 'No'
 category_theory.conj: Yes mathlib4#2316 32253a1a1071173b33dc7d6a218cf722c6feb514
-category_theory.connected_components: No mathlib4#2843 70fd9563a21e7b963887c9360bd29b2393e6225a
+category_theory.connected_components: Yes mathlib4#2843 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.core: Yes mathlib4#2305 369525b73f229ccd76a6ec0e0e0bf2be57599768
 category_theory.differential_object: 'No'
 category_theory.discrete_category: Yes mathlib4#2326 369525b73f229ccd76a6ec0e0e0bf2be57599768
@@ -2616,7 +2616,7 @@ ring_theory.polynomial.opposites: 'No'
 ring_theory.polynomial.pochhammer: Yes mathlib4#2733 53b216bcc1146df1c4a0a86877890ea9f1f01589
 ring_theory.polynomial.quotient: 'No'
 ring_theory.polynomial.rational_root: 'No'
-ring_theory.polynomial.scale_roots: No mathlib4#2841 40ac1b258344e0c2b4568dc37bfad937ec35a727
+ring_theory.polynomial.scale_roots: Yes mathlib4#2841 40ac1b258344e0c2b4568dc37bfad937ec35a727
 ring_theory.polynomial.selmer: 'No'
 ring_theory.polynomial.tower: No mathlib4#2840 bb168510ef455e9280a152e7f31673cabd3d7496
 ring_theory.polynomial.vieta: 'No'
