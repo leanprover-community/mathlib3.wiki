@@ -930,7 +930,7 @@ category_theory.limits.connected: Yes mathlib4#2830 d6814c584384ddf2825ff038e868
 category_theory.limits.constructions.binary_products: Yes mathlib4#2699 3424a5932a77dcec2c177ce7d805acace6149299
 category_theory.limits.constructions.epi_mono: Yes mathlib4#2573 f7baecbb54bd0f24f228576f97b1752fc3c9b318
 category_theory.limits.constructions.equalizers: Yes mathlib4#2700 3424a5932a77dcec2c177ce7d805acace6149299
-category_theory.limits.constructions.filtered: No mathlib4#2832 e4ee4e30418efcb8cf304ba76ad653aeec04ba6e
+category_theory.limits.constructions.filtered: Yes mathlib4#2832 e4ee4e30418efcb8cf304ba76ad653aeec04ba6e
 category_theory.limits.constructions.finite_products_of_binary_products: Yes mathlib4#2738
   ac3ae212f394f508df43e37aa093722fa9b65d31
 category_theory.limits.constructions.limits_of_products_and_equalizers: Yes mathlib4#2764

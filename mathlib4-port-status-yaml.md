@@ -3696,14 +3696,9 @@ category_theory.limits.constructions.equalizers:
     commit: 3424a5932a77dcec2c177ce7d805acace6149299
     repo: leanprover-community/mathlib
 category_theory.limits.constructions.filtered:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/Filtered.lean
   mathlib4_pr: 2832
-  ported: false
+  ported: true
   source:
     commit: e4ee4e30418efcb8cf304ba76ad653aeec04ba6e
     repo: leanprover-community/mathlib
