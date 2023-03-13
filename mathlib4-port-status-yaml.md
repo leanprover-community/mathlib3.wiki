@@ -3223,10 +3223,10 @@ category_theory.category.Cat:
     repo: leanprover-community/mathlib
 category_theory.category.Cat.limit:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Category/Cat/Limit.lean
   mathlib4_pr: 2834
   ported: false
@@ -3745,10 +3745,10 @@ category_theory.limits.constructions.limits_of_products_and_equalizers:
     repo: leanprover-community/mathlib
 category_theory.limits.constructions.over.connected:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/Over/Connected.lean
   mathlib4_pr: 2831
   ported: false
@@ -3919,10 +3919,10 @@ category_theory.limits.preserves.limits:
     repo: leanprover-community/mathlib
 category_theory.limits.preserves.opposites:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Opposites.lean
   mathlib4_pr: 2826
   ported: false
@@ -7744,14 +7744,9 @@ data.polynomial.expand:
 data.polynomial.field_division:
   ported: false
 data.polynomial.hasse_deriv:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Polynomial/HasseDeriv.lean
   mathlib4_pr: 2842
-  ported: false
+  ported: true
   source:
     commit: a148d797a1094ab554ad4183a4ad6f130358ef64
     repo: leanprover-community/mathlib
@@ -7773,10 +7768,10 @@ data.polynomial.inductions:
     repo: leanprover-community/mathlib
 data.polynomial.integral_normalization:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Polynomial/IntegralNormalization.lean
   mathlib4_pr: 2833
   ported: false
@@ -12948,10 +12943,10 @@ topology.homeomorph:
     repo: leanprover-community/mathlib
 topology.homotopy.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Homotopy/Basic.lean
   mathlib4_pr: 2825
   ported: false
