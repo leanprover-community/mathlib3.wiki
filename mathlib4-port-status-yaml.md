@@ -391,10 +391,10 @@ algebra.char_p.algebra:
   ported: false
 algebra.char_p.basic:
   labels:
-  - color: e899cd
-    name: WIP
   - color: ffee44
     name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Algebra/CharP/Basic.lean
   mathlib4_pr: 2845
   ported: false
