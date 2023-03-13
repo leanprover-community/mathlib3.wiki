@@ -404,7 +404,7 @@ algebra.polynomial.group_ring_action: 'No'
 algebra.punit_instances: Yes mathlib4#1319 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
 algebra.quadratic_discriminant: 'No'
 algebra.quandle: Yes mathlib4#1817 28aa996fc6fb4317f0083c4e6daf79878d81be33
-algebra.quaternion: No please wait for mathlib3#18382, mathlib3#18347
+algebra.quaternion: No please wait for mathlib3#18349
 algebra.quaternion_basis: 'No'
 algebra.quotient: Yes mathlib4#643 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 algebra.regular.basic: Yes mathlib4#758 5cd3c25312f210fec96ba1edb2aebfb2ccf2010f

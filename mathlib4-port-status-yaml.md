@@ -1938,7 +1938,7 @@ algebra.quandle:
     repo: leanprover-community/mathlib
 algebra.quaternion:
   comment:
-    message: please wait for mathlib3#18382, mathlib3#18347
+    message: please wait for mathlib3#18349
   ported: false
 algebra.quaternion_basis:
   ported: false
