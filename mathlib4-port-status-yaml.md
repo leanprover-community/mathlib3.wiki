@@ -2692,14 +2692,9 @@ analysis.mean_inequalities:
 analysis.mean_inequalities_pow:
   ported: false
 analysis.normed.field.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Normed/Field/Basic.lean
   mathlib4_pr: 2792
-  ported: false
+  ported: true
   source:
     commit: f06058e64b7e8397234455038f3f8aec83aaba5a
     repo: leanprover-community/mathlib
@@ -3673,14 +3668,9 @@ category_theory.limits.cones:
     commit: 740acc0e6f9adf4423f92a485d0456fc271482da
     repo: leanprover-community/mathlib
 category_theory.limits.connected:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Connected.lean
   mathlib4_pr: 2830
-  ported: false
+  ported: true
   source:
     commit: d6814c584384ddf2825ff038e868451a7c956f31
     repo: leanprover-community/mathlib
@@ -3919,14 +3909,9 @@ category_theory.limits.preserves.shapes.equalizers:
     commit: 4698e35ca56a0d4fa53aa5639c3364e0a77f4eba
     repo: leanprover-community/mathlib
 category_theory.limits.preserves.shapes.images:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/Images.lean
   mathlib4_pr: 2824
-  ported: false
+  ported: true
   source:
     commit: fc78e3c190c72a109699385da6be2725e88df841
     repo: leanprover-community/mathlib
@@ -7730,14 +7715,9 @@ data.polynomial.inductions:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 data.polynomial.integral_normalization:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Polynomial/IntegralNormalization.lean
   mathlib4_pr: 2833
-  ported: false
+  ported: true
   source:
     commit: 6f401acf4faec3ab9ab13a42789c4f68064a61cd
     repo: leanprover-community/mathlib

@@ -669,7 +669,7 @@ analysis.locally_convex.with_seminorms: 'No'
 analysis.matrix: 'No'
 analysis.mean_inequalities: 'No'
 analysis.mean_inequalities_pow: 'No'
-analysis.normed.field.basic: No mathlib4#2792 f06058e64b7e8397234455038f3f8aec83aaba5a
+analysis.normed.field.basic: Yes mathlib4#2792 f06058e64b7e8397234455038f3f8aec83aaba5a
 analysis.normed.field.infinite_sum: 'No'
 analysis.normed.field.unit_ball: 'No'
 analysis.normed.group.SemiNormedGroup: 'No'
@@ -926,7 +926,7 @@ category_theory.limits.comma: Yes mathlib4#2776 70fd9563a21e7b963887c9360bd29b23
 category_theory.limits.concrete_category: 'No'
 category_theory.limits.cone_category: Yes mathlib4#2767 18302a460eb6a071cf0bfe11a4df025c8f8af244
 category_theory.limits.cones: Yes mathlib4#2337 740acc0e6f9adf4423f92a485d0456fc271482da
-category_theory.limits.connected: No mathlib4#2830 d6814c584384ddf2825ff038e868451a7c956f31
+category_theory.limits.connected: Yes mathlib4#2830 d6814c584384ddf2825ff038e868451a7c956f31
 category_theory.limits.constructions.binary_products: Yes mathlib4#2699 3424a5932a77dcec2c177ce7d805acace6149299
 category_theory.limits.constructions.epi_mono: Yes mathlib4#2573 f7baecbb54bd0f24f228576f97b1752fc3c9b318
 category_theory.limits.constructions.equalizers: Yes mathlib4#2700 3424a5932a77dcec2c177ce7d805acace6149299
@@ -967,7 +967,7 @@ category_theory.limits.preserves.opposites: Yes mathlib4#2826 9ed4366659f4fcca0e
 category_theory.limits.preserves.shapes.binary_products: Yes mathlib4#2654 024a4231815538ac739f52d08dd20a55da0d6b23
 category_theory.limits.preserves.shapes.biproducts: Yes mathlib4#2727 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.limits.preserves.shapes.equalizers: Yes mathlib4#2687 4698e35ca56a0d4fa53aa5639c3364e0a77f4eba
-category_theory.limits.preserves.shapes.images: No mathlib4#2824 fc78e3c190c72a109699385da6be2725e88df841
+category_theory.limits.preserves.shapes.images: Yes mathlib4#2824 fc78e3c190c72a109699385da6be2725e88df841
 category_theory.limits.preserves.shapes.kernels: No mathlib4#2806 956af7c76589f444f2e1313911bad16366ea476d
 category_theory.limits.preserves.shapes.products: Yes mathlib4#2656 024a4231815538ac739f52d08dd20a55da0d6b23
 category_theory.limits.preserves.shapes.pullbacks: Yes mathlib4#2571 f11e306adb9f2a393539d2bb4293bf1b42caa7ac
@@ -1618,7 +1618,7 @@ data.polynomial.hasse_deriv: Yes mathlib4#2842 a148d797a1094ab554ad4183a4ad6f130
 data.polynomial.identities: 'No'
 data.polynomial.induction: Yes mathlib4#2628 63417e01fbc711beaf25fa73b6edb395c0cfddd0
 data.polynomial.inductions: Yes mathlib4#2747 70fd9563a21e7b963887c9360bd29b2393e6225a
-data.polynomial.integral_normalization: No mathlib4#2833 6f401acf4faec3ab9ab13a42789c4f68064a61cd
+data.polynomial.integral_normalization: Yes mathlib4#2833 6f401acf4faec3ab9ab13a42789c4f68064a61cd
 data.polynomial.laurent: 'No'
 data.polynomial.lifts: Yes mathlib4#2835 63417e01fbc711beaf25fa73b6edb395c0cfddd0
 data.polynomial.mirror: 'No'
