@@ -3755,14 +3755,9 @@ category_theory.limits.constructions.pullbacks:
 category_theory.limits.constructions.weakly_initial:
   ported: false
 category_theory.limits.constructions.zero_objects:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/ZeroObjects.lean
   mathlib4_pr: 2823
-  ported: false
+  ported: true
   source:
     commit: 52a270e2ea4e342c2587c106f8be904524214a4b
     repo: leanprover-community/mathlib
@@ -3797,14 +3792,9 @@ category_theory.limits.filtered:
 category_theory.limits.filtered_colimit_commutes_finite_limit:
   ported: false
 category_theory.limits.final:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Final.lean
   mathlib4_pr: 2820
-  ported: false
+  ported: true
   source:
     commit: 8a318021995877a44630c898d0b2bc376fceef3b
     repo: leanprover-community/mathlib
@@ -4227,14 +4217,9 @@ category_theory.linear.functor_category:
     commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
     repo: leanprover-community/mathlib
 category_theory.linear.linear_functor:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Linear/LinearFunctor.lean
   mathlib4_pr: 2814
-  ported: false
+  ported: true
   source:
     commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
     repo: leanprover-community/mathlib
