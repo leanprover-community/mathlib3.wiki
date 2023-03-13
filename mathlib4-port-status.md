@@ -1620,7 +1620,7 @@ data.polynomial.induction: Yes mathlib4#2628 63417e01fbc711beaf25fa73b6edb395c0c
 data.polynomial.inductions: Yes mathlib4#2747 70fd9563a21e7b963887c9360bd29b2393e6225a
 data.polynomial.integral_normalization: No mathlib4#2833 6f401acf4faec3ab9ab13a42789c4f68064a61cd
 data.polynomial.laurent: 'No'
-data.polynomial.lifts: No mathlib4#2835 63417e01fbc711beaf25fa73b6edb395c0cfddd0
+data.polynomial.lifts: Yes mathlib4#2835 63417e01fbc711beaf25fa73b6edb395c0cfddd0
 data.polynomial.mirror: 'No'
 data.polynomial.module: 'No'
 data.polynomial.monic: Yes mathlib4#2745 cbdf7b565832144d024caa5a550117c6df0204a5

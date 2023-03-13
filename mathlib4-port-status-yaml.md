@@ -3048,12 +3048,10 @@ category_theory.action:
   ported: false
 category_theory.additive.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
-  - color: acff3f
-    name: easy
   mathlib4_file: Mathlib/CategoryTheory/Additive/Basic.lean
   mathlib4_pr: 2797
   ported: false
@@ -3191,10 +3189,10 @@ category_theory.bicategory.functor_bicategory:
   ported: false
 category_theory.bicategory.locally_discrete:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Bicategory/LocallyDiscrete.lean
   mathlib4_pr: 2813
   ported: false
@@ -3641,10 +3639,10 @@ category_theory.limits.bicones:
     repo: leanprover-community/mathlib
 category_theory.limits.colimit_limit:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/ColimitLimit.lean
   mathlib4_pr: 2810
   ported: false
@@ -4230,10 +4228,10 @@ category_theory.linear.functor_category:
     repo: leanprover-community/mathlib
 category_theory.linear.linear_functor:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Linear/LinearFunctor.lean
   mathlib4_pr: 2814
   ported: false
@@ -7761,14 +7759,9 @@ data.polynomial.integral_normalization:
 data.polynomial.laurent:
   ported: false
 data.polynomial.lifts:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Polynomial/Lifts.lean
   mathlib4_pr: 2835
-  ported: false
+  ported: true
   source:
     commit: 63417e01fbc711beaf25fa73b6edb395c0cfddd0
     repo: leanprover-community/mathlib
@@ -12957,10 +12950,10 @@ topology.instances.ennreal:
     repo: leanprover-community/mathlib
 topology.instances.ereal:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Instances/EReal.lean
   mathlib4_pr: 2796
   ported: false
