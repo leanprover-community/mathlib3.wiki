@@ -12912,8 +12912,8 @@ topology.homeomorph:
     repo: leanprover-community/mathlib
 topology.homotopy.basic:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/Homotopy/Basic.lean
