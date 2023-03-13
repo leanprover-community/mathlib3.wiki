@@ -11986,7 +11986,17 @@ ring_theory.polynomial.quotient:
 ring_theory.polynomial.rational_root:
   ported: false
 ring_theory.polynomial.scale_roots:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Polynomial/ScaleRoots.lean
+  mathlib4_pr: 2841
   ported: false
+  source:
+    commit: 40ac1b258344e0c2b4568dc37bfad937ec35a727
+    repo: leanprover-community/mathlib
 ring_theory.polynomial.selmer:
   ported: false
 ring_theory.polynomial.tower:

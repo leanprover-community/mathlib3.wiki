@@ -2616,7 +2616,7 @@ ring_theory.polynomial.opposites: 'No'
 ring_theory.polynomial.pochhammer: Yes mathlib4#2733 53b216bcc1146df1c4a0a86877890ea9f1f01589
 ring_theory.polynomial.quotient: 'No'
 ring_theory.polynomial.rational_root: 'No'
-ring_theory.polynomial.scale_roots: 'No'
+ring_theory.polynomial.scale_roots: No mathlib4#2841 40ac1b258344e0c2b4568dc37bfad937ec35a727
 ring_theory.polynomial.selmer: 'No'
 ring_theory.polynomial.tower: No mathlib4#2840 bb168510ef455e9280a152e7f31673cabd3d7496
 ring_theory.polynomial.vieta: 'No'
