@@ -13073,7 +13073,17 @@ topology.metric_space.basic:
     commit: 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
     repo: leanprover-community/mathlib
 topology.metric_space.cau_seq_filter:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/MetricSpace/CauSeqFilter.lean
+  mathlib4_pr: 2852
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.metric_space.closeds:
   ported: false
 topology.metric_space.completion:
