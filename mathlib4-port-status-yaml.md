@@ -3358,10 +3358,10 @@ category_theory.conj:
     repo: leanprover-community/mathlib
 category_theory.connected_components:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/CategoryTheory/ConnectedComponents.lean
   mathlib4_pr: 2843
   ported: false
