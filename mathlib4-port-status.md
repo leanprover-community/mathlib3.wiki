@@ -688,7 +688,7 @@ analysis.normed.group.pointwise: 'No'
 analysis.normed.group.quotient: 'No'
 analysis.normed.group.seminorm: Yes mathlib4#2400 28aa996fc6fb4317f0083c4e6daf79878d81be33
 analysis.normed.order.basic: 'No'
-analysis.normed.order.lattice: 'No'
+analysis.normed.order.lattice: No mathlib4#2851 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 analysis.normed.ring.seminorm: 'No'
 analysis.normed_space.M_structure: 'No'
 analysis.normed_space.add_torsor: 'No'
