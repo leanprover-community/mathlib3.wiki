@@ -2771,8 +2771,8 @@ analysis.normed.order.basic:
   ported: false
 analysis.normed.order.lattice:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Normed/Order/Lattice.lean
@@ -3849,7 +3849,17 @@ category_theory.limits.opposites:
 category_theory.limits.over:
   ported: false
 category_theory.limits.pi:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Pi.lean
+  mathlib4_pr: 2854
   ported: false
+  source:
+    commit: 744d59af0b28d0c42f631038627df9b85ae1d1ce
+    repo: leanprover-community/mathlib
 category_theory.limits.preserves.basic:
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Basic.lean
   mathlib4_pr: 2377
