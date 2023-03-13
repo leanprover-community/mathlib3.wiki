@@ -3697,10 +3697,10 @@ category_theory.limits.constructions.equalizers:
     repo: leanprover-community/mathlib
 category_theory.limits.constructions.filtered:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/Filtered.lean
   mathlib4_pr: 2832
   ported: false
