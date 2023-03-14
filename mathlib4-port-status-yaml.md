@@ -402,12 +402,10 @@ algebra.char_p.exp_char:
   ported: false
 algebra.char_p.invertible:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/CharP/Invertible.lean
   mathlib4_pr: 2855
   ported: false
