@@ -134,7 +134,7 @@ algebra.char_p.exp_char: 'No'
 algebra.char_p.invertible: Yes mathlib4#2855 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.char_p.local_ring: 'No'
 algebra.char_p.mixed_char_zero: 'No'
-algebra.char_p.pi: 'No'
+algebra.char_p.pi: No mathlib4#2874 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
 algebra.char_p.quotient: 'No'
 algebra.char_p.subring: 'No'
 algebra.char_p.two: No mathlib4#2873 7f1ba1a333d66eed531ecb4092493cd1b6715450
@@ -2578,7 +2578,7 @@ ring_theory.localization.basic: Yes mathlib4#2741 b69c9a770ecf37eb21f7b8cf4fa00d
 ring_theory.localization.cardinality: 'No'
 ring_theory.localization.fraction_ring: No mathlib4#2763 831c494092374cfe9f50591ed0ac81a25efc5b86
 ring_theory.localization.ideal: 'No'
-ring_theory.localization.integer: 'No'
+ring_theory.localization.integer: No mathlib4#2875 9556784a5b84697562e9c6acb40500d4a82e675a
 ring_theory.localization.integral: 'No'
 ring_theory.localization.inv_submonoid: 'No'
 ring_theory.localization.localization_localization: 'No'

@@ -412,7 +412,17 @@ algebra.char_p.local_ring:
 algebra.char_p.mixed_char_zero:
   ported: false
 algebra.char_p.pi:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/CharP/Pi.lean
+  mathlib4_pr: 2874
   ported: false
+  source:
+    commit: 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
+    repo: leanprover-community/mathlib
 algebra.char_p.quotient:
   ported: false
 algebra.char_p.subring:
@@ -11934,7 +11944,17 @@ ring_theory.localization.fraction_ring:
 ring_theory.localization.ideal:
   ported: false
 ring_theory.localization.integer:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Localization/Integer.lean
+  mathlib4_pr: 2875
   ported: false
+  source:
+    commit: 9556784a5b84697562e9c6acb40500d4a82e675a
+    repo: leanprover-community/mathlib
 ring_theory.localization.integral:
   ported: false
 ring_theory.localization.inv_submonoid:
