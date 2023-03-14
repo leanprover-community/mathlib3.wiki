@@ -4040,7 +4040,19 @@ category_theory.limits.shapes.comm_sq:
 category_theory.limits.shapes.concrete_category:
   ported: false
 category_theory.limits.shapes.diagonal:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Diagonal.lean
+  mathlib4_pr: 2881
   ported: false
+  source:
+    commit: f6bab67886fb92c3e2f539cc90a83815f69a189d
+    repo: leanprover-community/mathlib
 category_theory.limits.shapes.disjoint_coproduct:
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/DisjointCoproduct.lean
   mathlib4_pr: 2689
@@ -4092,12 +4104,14 @@ category_theory.limits.shapes.images:
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.kernel_pair:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: e899cd
+    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/KernelPair.lean
-  mathlib4_pr: 2871
+  mathlib4_pr: 2881
   ported: false
   source:
     commit: f6bab67886fb92c3e2f539cc90a83815f69a189d
