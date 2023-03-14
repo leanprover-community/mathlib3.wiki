@@ -418,7 +418,17 @@ algebra.char_p.quotient:
 algebra.char_p.subring:
   ported: false
 algebra.char_p.two:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/CharP/Two.lean
+  mathlib4_pr: 2873
   ported: false
+  source:
+    commit: 7f1ba1a333d66eed531ecb4092493cd1b6715450
+    repo: leanprover-community/mathlib
 algebra.char_zero.defs:
   mathlib4_file: Mathlib/Algebra/CharZero/Defs.lean
   mathlib4_pr: 661
