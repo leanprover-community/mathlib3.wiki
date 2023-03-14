@@ -8523,6 +8523,11 @@ data.set.pointwise.finite:
 data.set.pointwise.interval:
   mathlib4_file: Mathlib/Data/Set/Pointwise/Interval.lean
   mathlib4_pr: 1481
+  mathlib4_sync_prs:
+  - labels:
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2884
   ported: true
   source:
     commit: 59694bd07f0a39c5beccba34bd9f413a160782bf
