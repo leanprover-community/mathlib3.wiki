@@ -1877,7 +1877,7 @@ group_theory.eckmann_hilton: Yes mathlib4#626 41cf0cc2f528dd40a8f2db167ea4fb37b8
 group_theory.exponent: 'No'
 group_theory.finite_abelian: 'No'
 group_theory.finiteness: Yes mathlib4#2187 dde670c9a3f503647fd5bfdf1037bad526d3397a
-group_theory.free_abelian_group: No mathlib4#2247 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+group_theory.free_abelian_group: Yes mathlib4#2247 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 group_theory.free_abelian_group_finsupp: 'No'
 group_theory.free_group: Yes mathlib4#1867 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 group_theory.free_product: 'No'
