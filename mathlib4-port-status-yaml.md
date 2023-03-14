@@ -2719,10 +2719,10 @@ analysis.normed.field.basic:
     repo: leanprover-community/mathlib
 analysis.normed.field.infinite_sum:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Normed/Field/InfiniteSum.lean
   mathlib4_pr: 2860
   ported: false
@@ -3897,10 +3897,10 @@ category_theory.limits.over:
   ported: false
 category_theory.limits.pi:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Pi.lean
   mathlib4_pr: 2854
   ported: false
@@ -4495,10 +4495,10 @@ category_theory.preadditive.injective_resolution:
   ported: false
 category_theory.preadditive.left_exact:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/LeftExact.lean
   mathlib4_pr: 2853
   ported: false
