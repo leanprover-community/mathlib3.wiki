@@ -7009,7 +7009,17 @@ data.multiset.sum:
     commit: 9003f28797c0664a49e4179487267c494477d853
     repo: leanprover-community/mathlib
 data.mv_polynomial.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/MvPolynomial/Basic.lean
+  mathlib4_pr: 2861
   ported: false
+  source:
+    commit: 65902a4a1a39ff6fdfb657a35dde2579dbb4a155
+    repo: leanprover-community/mathlib
 data.mv_polynomial.cardinal:
   ported: false
 data.mv_polynomial.comap:
@@ -12959,8 +12969,8 @@ topology.instances.ennreal:
     repo: leanprover-community/mathlib
 topology.instances.ereal:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/Instances/EReal.lean
