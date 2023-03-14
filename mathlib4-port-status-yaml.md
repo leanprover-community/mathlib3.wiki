@@ -431,8 +431,6 @@ algebra.char_p.subring:
     name: mathlib-port
   - color: 06e039
     name: ready-to-merge
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Algebra/CharP/Subring.lean
   mathlib4_pr: 2876
   ported: false
@@ -11976,10 +11974,10 @@ ring_theory.localization.ideal:
   ported: false
 ring_theory.localization.integer:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Localization/Integer.lean
   mathlib4_pr: 2875
   ported: false
@@ -12178,10 +12176,8 @@ ring_theory.subring.basic:
     repo: leanprover-community/mathlib
 ring_theory.subring.pointwise:
   labels:
-  - color: cc317c
-    name: help wanted
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Subring/Pointwise.lean
