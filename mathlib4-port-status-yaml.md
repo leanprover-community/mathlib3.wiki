@@ -5207,7 +5207,17 @@ computability.partrec:
 computability.partrec_code:
   ported: false
 computability.primrec:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Computability/Primrec.lean
+  mathlib4_pr: 2360
   ported: false
+  source:
+    commit: 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
+    repo: leanprover-community/mathlib
 computability.reduce:
   ported: false
 computability.regular_expressions:
