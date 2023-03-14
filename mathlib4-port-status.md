@@ -2542,7 +2542,7 @@ ring_theory.fintype: Yes mathlib4#1712 1126441d6bccf98c81214a0780c73d499f6721fe
 ring_theory.flat: 'No'
 ring_theory.fractional_ideal: 'No'
 ring_theory.free_comm_ring: 'No'
-ring_theory.free_ring: 'No'
+ring_theory.free_ring: No mathlib4#2885 d6814c584384ddf2825ff038e868451a7c956f31
 ring_theory.graded_algebra.basic: 'No'
 ring_theory.graded_algebra.homogeneous_ideal: 'No'
 ring_theory.graded_algebra.homogeneous_localization: 'No'

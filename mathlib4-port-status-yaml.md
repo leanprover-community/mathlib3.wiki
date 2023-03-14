@@ -11849,7 +11849,17 @@ ring_theory.fractional_ideal:
 ring_theory.free_comm_ring:
   ported: false
 ring_theory.free_ring:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/FreeRing.lean
+  mathlib4_pr: 2885
   ported: false
+  source:
+    commit: d6814c584384ddf2825ff038e868451a7c956f31
+    repo: leanprover-community/mathlib
 ring_theory.graded_algebra.basic:
   ported: false
 ring_theory.graded_algebra.homogeneous_ideal:
