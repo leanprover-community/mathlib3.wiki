@@ -7091,14 +7091,14 @@ data.multiset.sum:
     repo: leanprover-community/mathlib
 data.mv_polynomial.basic:
   labels:
+  - color: e899cd
+    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/MvPolynomial/Basic.lean
-  mathlib4_pr: 2886
+  mathlib4_pr: 2887
   ported: false
   source:
     commit: 65902a4a1a39ff6fdfb657a35dde2579dbb4a155
@@ -7122,19 +7122,31 @@ data.mv_polynomial.funext:
 data.mv_polynomial.invertible:
   ported: false
 data.mv_polynomial.monad:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/MvPolynomial/Monad.lean
+  mathlib4_pr: 2887
   ported: false
+  source:
+    commit: 9532aeba3ad43fb4dfc0ed02eea0b7a13d890813
+    repo: leanprover-community/mathlib
 data.mv_polynomial.pderiv:
   ported: false
 data.mv_polynomial.rename:
   labels:
+  - color: e899cd
+    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/MvPolynomial/Rename.lean
-  mathlib4_pr: 2886
+  mathlib4_pr: 2887
   ported: false
   source:
     commit: eabc6192c84ccce3936a8577a987b80b95ba75f6
