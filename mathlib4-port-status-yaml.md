@@ -2794,14 +2794,9 @@ analysis.normed.group.seminorm:
 analysis.normed.order.basic:
   ported: false
 analysis.normed.order.lattice:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Normed/Order/Lattice.lean
   mathlib4_pr: 2851
-  ported: false
+  ported: true
   source:
     commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
     repo: leanprover-community/mathlib
