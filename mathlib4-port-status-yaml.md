@@ -12039,7 +12039,17 @@ ring_theory.polynomial.basic:
 ring_theory.polynomial.bernstein:
   ported: false
 ring_theory.polynomial.chebyshev:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Polynomial/Chebyshev.lean
+  mathlib4_pr: 2880
   ported: false
+  source:
+    commit: d774451114d6045faeb6751c396bea1eb9058946
+    repo: leanprover-community/mathlib
 ring_theory.polynomial.content:
   ported: false
 ring_theory.polynomial.cyclotomic.basic:
