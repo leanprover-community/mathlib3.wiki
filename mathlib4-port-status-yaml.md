@@ -12115,8 +12115,8 @@ ring_theory.polynomial.bernstein:
   ported: false
 ring_theory.polynomial.chebyshev:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Polynomial/Chebyshev.lean
