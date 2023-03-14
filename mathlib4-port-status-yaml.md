@@ -2718,14 +2718,9 @@ analysis.normed.field.basic:
     commit: f06058e64b7e8397234455038f3f8aec83aaba5a
     repo: leanprover-community/mathlib
 analysis.normed.field.infinite_sum:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Normed/Field/InfiniteSum.lean
   mathlib4_pr: 2860
-  ported: false
+  ported: true
   source:
     commit: 008205aa645b3f194c1da47025c5f110c8406eab
     repo: leanprover-community/mathlib
@@ -3271,10 +3266,10 @@ category_theory.category.PartialFun:
   ported: false
 category_theory.category.Pointed:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Category/Pointed.lean
   mathlib4_pr: 2864
   ported: false
@@ -9525,10 +9520,12 @@ linear_algebra.adic_completion:
   ported: false
 linear_algebra.affine_space.affine_equiv:
   labels:
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/AffineEquiv.lean
-  mathlib4_pr: 2692
+  mathlib4_pr: 2866
   ported: false
   source:
     commit: 2705404e701abc6b3127da906f40bae062a169c9
@@ -9560,7 +9557,17 @@ linear_algebra.affine_space.independent:
 linear_algebra.affine_space.matrix:
   ported: false
 linear_algebra.affine_space.midpoint:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/Midpoint.lean
+  mathlib4_pr: 2866
   ported: false
+  source:
+    commit: 2196ab363eb097c008d4497125e0dde23fb36db2
+    repo: leanprover-community/mathlib
 linear_algebra.affine_space.midpoint_zero:
   ported: false
 linear_algebra.affine_space.ordered:

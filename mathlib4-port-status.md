@@ -670,7 +670,7 @@ analysis.matrix: 'No'
 analysis.mean_inequalities: 'No'
 analysis.mean_inequalities_pow: 'No'
 analysis.normed.field.basic: Yes mathlib4#2792 f06058e64b7e8397234455038f3f8aec83aaba5a
-analysis.normed.field.infinite_sum: No mathlib4#2860 008205aa645b3f194c1da47025c5f110c8406eab
+analysis.normed.field.infinite_sum: Yes mathlib4#2860 008205aa645b3f194c1da47025c5f110c8406eab
 analysis.normed.field.unit_ball: Yes mathlib4#2857 3339976e2bcae9f1c81e620836d1eb736e3c4700
 analysis.normed.group.SemiNormedGroup: 'No'
 analysis.normed.group.SemiNormedGroup.completion: 'No'
@@ -1956,7 +1956,7 @@ lean_core.data.buffer.parser: 'No'
 lean_core.data.dlist: No Waiting on tactic abstract
 lean_core.data.vector: Yes mathlib4#834 _
 linear_algebra.adic_completion: 'No'
-linear_algebra.affine_space.affine_equiv: No mathlib4#2692 2705404e701abc6b3127da906f40bae062a169c9
+linear_algebra.affine_space.affine_equiv: No mathlib4#2866 2705404e701abc6b3127da906f40bae062a169c9
 linear_algebra.affine_space.affine_map: Yes mathlib4#2570 9003f28797c0664a49e4179487267c494477d853
 linear_algebra.affine_space.affine_subspace: 'No'
 linear_algebra.affine_space.basic: Yes mathlib4#2165 98e83c3d541c77cdb7da20d79611a780ff8e7d90
@@ -1965,7 +1965,7 @@ linear_algebra.affine_space.combination: 'No'
 linear_algebra.affine_space.finite_dimensional: 'No'
 linear_algebra.affine_space.independent: 'No'
 linear_algebra.affine_space.matrix: 'No'
-linear_algebra.affine_space.midpoint: 'No'
+linear_algebra.affine_space.midpoint: No mathlib4#2866 2196ab363eb097c008d4497125e0dde23fb36db2
 linear_algebra.affine_space.midpoint_zero: 'No'
 linear_algebra.affine_space.ordered: 'No'
 linear_algebra.affine_space.pointwise: 'No'
