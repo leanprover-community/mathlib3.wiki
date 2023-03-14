@@ -2715,14 +2715,9 @@ analysis.normed.field.basic:
 analysis.normed.field.infinite_sum:
   ported: false
 analysis.normed.field.unit_ball:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Normed/Field/UnitBall.lean
   mathlib4_pr: 2857
-  ported: false
+  ported: true
   source:
     commit: 3339976e2bcae9f1c81e620836d1eb736e3c4700
     repo: leanprover-community/mathlib
@@ -2795,8 +2790,8 @@ analysis.normed.order.basic:
   ported: false
 analysis.normed.order.lattice:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Normed/Order/Lattice.lean
