@@ -3281,6 +3281,8 @@ category_theory.category.Pointed:
     repo: leanprover-community/mathlib
 category_theory.category.Quiv:
   labels:
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   - color: 06e039
