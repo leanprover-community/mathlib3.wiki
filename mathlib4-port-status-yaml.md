@@ -4729,8 +4729,6 @@ combinatorics.additive.ruzsa_covering:
 combinatorics.additive.salem_spencer:
   ported: false
 combinatorics.catalan:
-  comment:
-    message: please wait for mathlib3#16583
   mathlib4_file: Mathlib/Combinatorics/Catalan.lean
   mathlib4_pr: 2588
   ported: true
