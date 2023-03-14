@@ -905,6 +905,11 @@ algebra.group_ring_action.subobjects:
 algebra.group_with_zero.basic:
   mathlib4_file: Mathlib/Algebra/GroupWithZero/Basic.lean
   mathlib4_pr: 669
+  mathlib4_sync_prs:
+  - labels:
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2884
   ported: true
   source:
     commit: 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
@@ -1471,6 +1476,11 @@ algebra.order.floor:
 algebra.order.group.abs:
   mathlib4_file: Mathlib/Algebra/Order/Group/Abs.lean
   mathlib4_pr: 896
+  mathlib4_sync_prs:
+  - labels:
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2884
   ported: true
   source:
     commit: a95b16cbade0f938fc24abd05412bde1e84bab9b
@@ -7071,12 +7081,14 @@ data.multiset.sum:
     repo: leanprover-community/mathlib
 data.mv_polynomial.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: e899cd
+    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/MvPolynomial/Basic.lean
-  mathlib4_pr: 2861
+  mathlib4_pr: 2886
   ported: false
   source:
     commit: 65902a4a1a39ff6fdfb657a35dde2579dbb4a155
@@ -7104,7 +7116,19 @@ data.mv_polynomial.monad:
 data.mv_polynomial.pderiv:
   ported: false
 data.mv_polynomial.rename:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/MvPolynomial/Rename.lean
+  mathlib4_pr: 2886
   ported: false
+  source:
+    commit: eabc6192c84ccce3936a8577a987b80b95ba75f6
+    repo: leanprover-community/mathlib
 data.mv_polynomial.supported:
   ported: false
 data.mv_polynomial.variables:
