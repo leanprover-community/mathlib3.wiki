@@ -3270,7 +3270,12 @@ category_theory.category.Pointed:
     commit: c8ab806ef73c20cab1d87b5157e43a82c205f28e
     repo: leanprover-community/mathlib
 category_theory.category.Quiv:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Category/QuivCat.lean
+  mathlib4_pr: 2865
+  ported: true
+  source:
+    commit: 350a381705199e9a070f84e98e803c3c25a97a4c
+    repo: leanprover-community/mathlib
 category_theory.category.Rel:
   mathlib4_file: Mathlib/CategoryTheory/Category/RelCat.lean
   mathlib4_pr: 822
@@ -8701,8 +8706,8 @@ data.zmod.algebra:
   ported: false
 data.zmod.basic:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/ZMod/Basic.lean
