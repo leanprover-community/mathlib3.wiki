@@ -3271,8 +3271,8 @@ category_theory.category.PartialFun:
   ported: false
 category_theory.category.Pointed:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Category/Pointed.lean
