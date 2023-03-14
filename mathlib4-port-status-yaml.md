@@ -401,14 +401,9 @@ algebra.char_p.char_and_card:
 algebra.char_p.exp_char:
   ported: false
 algebra.char_p.invertible:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/CharP/Invertible.lean
   mathlib4_pr: 2855
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
@@ -3268,14 +3263,9 @@ category_theory.category.Kleisli:
 category_theory.category.PartialFun:
   ported: false
 category_theory.category.Pointed:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Category/Pointed.lean
   mathlib4_pr: 2864
-  ported: false
+  ported: true
   source:
     commit: c8ab806ef73c20cab1d87b5157e43a82c205f28e
     repo: leanprover-community/mathlib
