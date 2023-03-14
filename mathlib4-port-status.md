@@ -670,7 +670,7 @@ analysis.matrix: 'No'
 analysis.mean_inequalities: 'No'
 analysis.mean_inequalities_pow: 'No'
 analysis.normed.field.basic: Yes mathlib4#2792 f06058e64b7e8397234455038f3f8aec83aaba5a
-analysis.normed.field.infinite_sum: 'No'
+analysis.normed.field.infinite_sum: No mathlib4#2860 008205aa645b3f194c1da47025c5f110c8406eab
 analysis.normed.field.unit_ball: Yes mathlib4#2857 3339976e2bcae9f1c81e620836d1eb736e3c4700
 analysis.normed.group.SemiNormedGroup: 'No'
 analysis.normed.group.SemiNormedGroup.completion: 'No'

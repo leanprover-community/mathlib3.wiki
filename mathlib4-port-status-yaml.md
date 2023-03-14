@@ -2713,7 +2713,12 @@ analysis.normed.field.basic:
     commit: f06058e64b7e8397234455038f3f8aec83aaba5a
     repo: leanprover-community/mathlib
 analysis.normed.field.infinite_sum:
+  mathlib4_file: Mathlib/Analysis/Normed/Field/InfiniteSum.lean
+  mathlib4_pr: 2860
   ported: false
+  source:
+    commit: 008205aa645b3f194c1da47025c5f110c8406eab
+    repo: leanprover-community/mathlib
 analysis.normed.field.unit_ball:
   mathlib4_file: Mathlib/Analysis/Normed/Field/UnitBall.lean
   mathlib4_pr: 2857
