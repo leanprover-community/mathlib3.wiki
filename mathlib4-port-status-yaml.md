@@ -2610,7 +2610,17 @@ analysis.convex.partition_of_unity:
 analysis.convex.quasiconvex:
   ported: false
 analysis.convex.segment:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Convex/Segment.lean
+  mathlib4_pr: 2869
   ported: false
+  source:
+    commit: c5773405394e073885e2a144c9ca14637e8eb963
+    repo: leanprover-community/mathlib
 analysis.convex.side:
   ported: false
 analysis.convex.simplicial_complex.basic:
@@ -4006,10 +4016,10 @@ category_theory.limits.shapes.biproducts:
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.comm_sq:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/CommSq.lean
   mathlib4_pr: 2867
   ported: false
@@ -9511,14 +9521,12 @@ linear_algebra.adic_completion:
   ported: false
 linear_algebra.affine_space.affine_equiv:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/AffineEquiv.lean
-  mathlib4_pr: 2866
+  mathlib4_pr: 2869
   ported: false
   source:
     commit: 2705404e701abc6b3127da906f40bae062a169c9
@@ -9551,14 +9559,12 @@ linear_algebra.affine_space.matrix:
   ported: false
 linear_algebra.affine_space.midpoint:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/Midpoint.lean
-  mathlib4_pr: 2866
+  mathlib4_pr: 2869
   ported: false
   source:
     commit: 2196ab363eb097c008d4497125e0dde23fb36db2

@@ -623,7 +623,7 @@ analysis.convex.measure: 'No'
 analysis.convex.normed: 'No'
 analysis.convex.partition_of_unity: 'No'
 analysis.convex.quasiconvex: 'No'
-analysis.convex.segment: 'No'
+analysis.convex.segment: No mathlib4#2869 c5773405394e073885e2a144c9ca14637e8eb963
 analysis.convex.side: 'No'
 analysis.convex.simplicial_complex.basic: 'No'
 analysis.convex.slope: 'No'
@@ -1956,7 +1956,7 @@ lean_core.data.buffer.parser: 'No'
 lean_core.data.dlist: No Waiting on tactic abstract
 lean_core.data.vector: Yes mathlib4#834 _
 linear_algebra.adic_completion: 'No'
-linear_algebra.affine_space.affine_equiv: No mathlib4#2866 2705404e701abc6b3127da906f40bae062a169c9
+linear_algebra.affine_space.affine_equiv: No mathlib4#2869 2705404e701abc6b3127da906f40bae062a169c9
 linear_algebra.affine_space.affine_map: Yes mathlib4#2570 9003f28797c0664a49e4179487267c494477d853
 linear_algebra.affine_space.affine_subspace: 'No'
 linear_algebra.affine_space.basic: Yes mathlib4#2165 98e83c3d541c77cdb7da20d79611a780ff8e7d90
@@ -1965,7 +1965,7 @@ linear_algebra.affine_space.combination: 'No'
 linear_algebra.affine_space.finite_dimensional: 'No'
 linear_algebra.affine_space.independent: 'No'
 linear_algebra.affine_space.matrix: 'No'
-linear_algebra.affine_space.midpoint: No mathlib4#2866 2196ab363eb097c008d4497125e0dde23fb36db2
+linear_algebra.affine_space.midpoint: No mathlib4#2869 2196ab363eb097c008d4497125e0dde23fb36db2
 linear_algebra.affine_space.midpoint_zero: 'No'
 linear_algebra.affine_space.ordered: 'No'
 linear_algebra.affine_space.pointwise: 'No'
