@@ -431,6 +431,8 @@ algebra.char_p.subring:
     name: mathlib-port
   - color: 06e039
     name: ready-to-merge
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Algebra/CharP/Subring.lean
   mathlib4_pr: 2876
   ported: false
@@ -7861,6 +7863,8 @@ data.polynomial.taylor:
     name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Data/Polynomial/Taylor.lean
   mathlib4_pr: 2850
   ported: false
