@@ -691,6 +691,11 @@ algebra.graded_mul_action:
 algebra.group.basic:
   mathlib4_file: Mathlib/Algebra/Group/Basic.lean
   mathlib4_pr: 4
+  mathlib4_sync_prs:
+  - labels:
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2884
   ported: true
   source:
     commit: 966e0cf0685c9cedf8a3283ac69eef4d5f2eaca2
