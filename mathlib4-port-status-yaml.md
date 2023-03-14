@@ -1934,10 +1934,10 @@ algebra.polynomial.big_operators:
     repo: leanprover-community/mathlib
 algebra.polynomial.group_ring_action:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Polynomial/GroupRingAction.lean
   mathlib4_pr: 2863
   ported: false
@@ -3275,7 +3275,17 @@ category_theory.category.Kleisli:
 category_theory.category.PartialFun:
   ported: false
 category_theory.category.Pointed:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Category/Pointed.lean
+  mathlib4_pr: 2864
   ported: false
+  source:
+    commit: c8ab806ef73c20cab1d87b5157e43a82c205f28e
+    repo: leanprover-community/mathlib
 category_theory.category.Quiv:
   ported: false
 category_theory.category.Rel:
