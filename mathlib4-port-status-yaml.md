@@ -12883,7 +12883,12 @@ topology.extend_from:
     commit: b363547b3113d350d053abdf2884e9850a56b205
     repo: leanprover-community/mathlib
 topology.fiber_bundle.basic:
+  mathlib4_file: Mathlib/Topology/FiberBundle/Basic.lean
+  mathlib4_pr: 2862
   ported: false
+  source:
+    commit: be2c24f56783935652cefffb4bfca7e4b25d167e
+    repo: leanprover-community/mathlib
 topology.fiber_bundle.constructions:
   ported: false
 topology.fiber_bundle.is_homeomorphic_trivial_bundle:
