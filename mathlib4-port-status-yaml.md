@@ -6352,6 +6352,11 @@ data.int.associated:
 data.int.basic:
   mathlib4_file: Mathlib/Data/Int/Basic.lean
   mathlib4_pr: 23
+  mathlib4_sync_prs:
+  - labels:
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2884
   ported: true
   source:
     commit: e1bccd6e40ae78370f01659715d3c948716e3b7e
