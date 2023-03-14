@@ -1937,6 +1937,11 @@ algebra.pempty_instances:
 algebra.periodic:
   mathlib4_file: Mathlib/Algebra/Periodic.lean
   mathlib4_pr: 1963
+  mathlib4_sync_prs:
+  - labels:
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2884
   ported: true
   source:
     commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
@@ -11879,8 +11884,8 @@ ring_theory.free_comm_ring:
   ported: false
 ring_theory.free_ring:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/FreeRing.lean
