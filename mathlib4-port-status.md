@@ -400,7 +400,7 @@ algebra.parity: Yes mathlib4#1092 8631e2d5ea77f6c13054d9151d82b83069680cb1
 algebra.pempty_instances: Yes mathlib4#615 c3019c79074b0619edb4b27553a91b2e82242395
 algebra.periodic: Yes mathlib4#1963 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 algebra.polynomial.big_operators: Yes mathlib4#2750 47adfab39a11a072db552f47594bf8ed2cf8a722
-algebra.polynomial.group_ring_action: 'No'
+algebra.polynomial.group_ring_action: No mathlib4#2863 afad8e438d03f9d89da2914aa06cb4964ba87a18
 algebra.punit_instances: Yes mathlib4#1319 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
 algebra.quadratic_discriminant: 'No'
 algebra.quandle: Yes mathlib4#1817 28aa996fc6fb4317f0083c4e6daf79878d81be33

@@ -1933,7 +1933,17 @@ algebra.polynomial.big_operators:
     commit: 47adfab39a11a072db552f47594bf8ed2cf8a722
     repo: leanprover-community/mathlib
 algebra.polynomial.group_ring_action:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Polynomial/GroupRingAction.lean
+  mathlib4_pr: 2863
   ported: false
+  source:
+    commit: afad8e438d03f9d89da2914aa06cb4964ba87a18
+    repo: leanprover-community/mathlib
 algebra.punit_instances:
   mathlib4_file: Mathlib/Algebra/PUnitInstances.lean
   mathlib4_pr: 1319
