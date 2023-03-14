@@ -3440,6 +3440,8 @@ category_theory.elements:
     commit: 8a318021995877a44630c898d0b2bc376fceef3b
     repo: leanprover-community/mathlib
 category_theory.elementwise:
+  comment:
+    message: blocked by missing elementwise tactic
   labels:
   - color: e899cd
     name: WIP
