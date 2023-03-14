@@ -413,10 +413,10 @@ algebra.char_p.mixed_char_zero:
   ported: false
 algebra.char_p.pi:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/CharP/Pi.lean
   mathlib4_pr: 2874
   ported: false
@@ -426,7 +426,17 @@ algebra.char_p.pi:
 algebra.char_p.quotient:
   ported: false
 algebra.char_p.subring:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
+  mathlib4_file: Mathlib/Algebra/CharP/Subring.lean
+  mathlib4_pr: 2876
   ported: false
+  source:
+    commit: 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
+    repo: leanprover-community/mathlib
 algebra.char_p.two:
   labels:
   - color: ffee44
@@ -5810,8 +5820,8 @@ data.finset.locally_finite:
   mathlib4_pr: 1837
   mathlib4_sync_prs:
   - labels:
-    - color: f9c109
-      name: needs-mathlib-SHA
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 2812
@@ -11872,7 +11882,17 @@ ring_theory.ideal.operations:
 ring_theory.ideal.over:
   ported: false
 ring_theory.ideal.prod:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Ideal/Prod.lean
+  mathlib4_pr: 2877
   ported: false
+  source:
+    commit: 052f6013363326d50cb99c6939814a4b8eb7b301
+    repo: leanprover-community/mathlib
 ring_theory.ideal.quotient:
   mathlib4_file: Mathlib/RingTheory/Ideal/Quotient.lean
   mathlib4_pr: 2412

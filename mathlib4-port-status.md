@@ -136,7 +136,7 @@ algebra.char_p.local_ring: 'No'
 algebra.char_p.mixed_char_zero: 'No'
 algebra.char_p.pi: No mathlib4#2874 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
 algebra.char_p.quotient: 'No'
-algebra.char_p.subring: 'No'
+algebra.char_p.subring: No mathlib4#2876 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
 algebra.char_p.two: No mathlib4#2873 7f1ba1a333d66eed531ecb4092493cd1b6715450
 algebra.char_zero.defs: Yes mathlib4#661 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 algebra.char_zero.infinite: Yes mathlib4#1694 0a0ec35061ed9960bf0e7ffb0335f44447b58977
@@ -2558,7 +2558,7 @@ ring_theory.ideal.minimal_prime: 'No'
 ring_theory.ideal.norm: 'No'
 ring_theory.ideal.operations: Yes mathlib4#2701 e7f0ddbf65bd7181a85edb74b64bdc35ba4bdc74
 ring_theory.ideal.over: 'No'
-ring_theory.ideal.prod: 'No'
+ring_theory.ideal.prod: No mathlib4#2877 052f6013363326d50cb99c6939814a4b8eb7b301
 ring_theory.ideal.quotient: Yes mathlib4#2412 bd9851ca476957ea4549eb19b40e7b5ade9428cc
 ring_theory.ideal.quotient_operations: No mathlib4#2757 e7f0ddbf65bd7181a85edb74b64bdc35ba4bdc74
 ring_theory.int.basic: 'No'
