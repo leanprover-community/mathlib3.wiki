@@ -7066,8 +7066,8 @@ data.multiset.sum:
     repo: leanprover-community/mathlib
 data.mv_polynomial.basic:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/MvPolynomial/Basic.lean
@@ -13426,6 +13426,8 @@ topology.partition_of_unity:
   ported: false
 topology.path_connected:
   labels:
+  - color: cc317c
+    name: help wanted
   - color: e899cd
     name: WIP
   - color: 006B75
