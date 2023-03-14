@@ -421,14 +421,9 @@ algebra.char_p.pi:
 algebra.char_p.quotient:
   ported: false
 algebra.char_p.subring:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/CharP/Subring.lean
   mathlib4_pr: 2876
-  ported: false
+  ported: true
   source:
     commit: 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
     repo: leanprover-community/mathlib
@@ -7845,14 +7840,9 @@ data.polynomial.ring_division:
 data.polynomial.splits:
   ported: false
 data.polynomial.taylor:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Data/Polynomial/Taylor.lean
   mathlib4_pr: 2850
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib

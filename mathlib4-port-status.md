@@ -136,7 +136,7 @@ algebra.char_p.local_ring: 'No'
 algebra.char_p.mixed_char_zero: 'No'
 algebra.char_p.pi: Yes mathlib4#2874 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
 algebra.char_p.quotient: 'No'
-algebra.char_p.subring: No mathlib4#2876 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
+algebra.char_p.subring: Yes mathlib4#2876 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
 algebra.char_p.two: Yes mathlib4#2873 7f1ba1a333d66eed531ecb4092493cd1b6715450
 algebra.char_zero.defs: Yes mathlib4#661 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 algebra.char_zero.infinite: Yes mathlib4#1694 0a0ec35061ed9960bf0e7ffb0335f44447b58977
@@ -1629,7 +1629,7 @@ data.polynomial.partial_fractions: 'No'
 data.polynomial.reverse: Yes mathlib4#2729 44de64f183393284a16016dfb2a48ac97382f2bd
 data.polynomial.ring_division: 'No'
 data.polynomial.splits: 'No'
-data.polynomial.taylor: No mathlib4#2850 70fd9563a21e7b963887c9360bd29b2393e6225a
+data.polynomial.taylor: Yes mathlib4#2850 70fd9563a21e7b963887c9360bd29b2393e6225a
 data.polynomial.unit_trinomial: 'No'
 data.prod.basic: Yes mathlib4#545 bd9851ca476957ea4549eb19b40e7b5ade9428cc
 data.prod.lex: Yes mathlib4#783 70d50ecfd4900dd6d328da39ab7ebd516abe4025
