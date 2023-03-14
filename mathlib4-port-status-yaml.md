@@ -7850,8 +7850,8 @@ data.polynomial.splits:
   ported: false
 data.polynomial.taylor:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Polynomial/Taylor.lean
@@ -11966,14 +11966,9 @@ ring_theory.localization.fraction_ring:
 ring_theory.localization.ideal:
   ported: false
 ring_theory.localization.integer:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Localization/Integer.lean
   mathlib4_pr: 2875
-  ported: false
+  ported: true
   source:
     commit: 9556784a5b84697562e9c6acb40500d4a82e675a
     repo: leanprover-community/mathlib
