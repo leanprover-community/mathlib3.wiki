@@ -390,16 +390,9 @@ algebra.category.fgModule.limits:
 algebra.char_p.algebra:
   ported: false
 algebra.char_p.basic:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Algebra/CharP/Basic.lean
-  mathlib4_pr: 2855
-  ported: false
+  mathlib4_pr: 2845
+  ported: true
   source:
     commit: 05a78c9451101108e638a0f213fb1bed82483545
     repo: leanprover-community/mathlib
@@ -3278,10 +3271,10 @@ category_theory.category.Pointed:
     repo: leanprover-community/mathlib
 category_theory.category.Quiv:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Category/Quiv.lean
   mathlib4_pr: 2865
   ported: false
@@ -3891,14 +3884,9 @@ category_theory.limits.opposites:
 category_theory.limits.over:
   ported: false
 category_theory.limits.pi:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Pi.lean
   mathlib4_pr: 2854
-  ported: false
+  ported: true
   source:
     commit: 744d59af0b28d0c42f631038627df9b85ae1d1ce
     repo: leanprover-community/mathlib
@@ -4499,14 +4487,9 @@ category_theory.preadditive.injective:
 category_theory.preadditive.injective_resolution:
   ported: false
 category_theory.preadditive.left_exact:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/LeftExact.lean
   mathlib4_pr: 2853
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
@@ -12024,7 +12007,17 @@ ring_theory.polynomial.eisenstein.is_integral:
 ring_theory.polynomial.gauss_lemma:
   ported: false
 ring_theory.polynomial.opposites:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Polynomial/Opposites.lean
+  mathlib4_pr: 2868
   ported: false
+  source:
+    commit: 63417e01fbc711beaf25fa73b6edb395c0cfddd0
+    repo: leanprover-community/mathlib
 ring_theory.polynomial.pochhammer:
   mathlib4_file: Mathlib/RingTheory/Polynomial/Pochhammer.lean
   mathlib4_pr: 2733

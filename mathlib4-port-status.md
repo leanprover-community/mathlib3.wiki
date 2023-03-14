@@ -128,7 +128,7 @@ algebra.category.Semigroup.basic: 'No'
 algebra.category.fgModule.basic: 'No'
 algebra.category.fgModule.limits: 'No'
 algebra.char_p.algebra: 'No'
-algebra.char_p.basic: No mathlib4#2855 05a78c9451101108e638a0f213fb1bed82483545
+algebra.char_p.basic: Yes mathlib4#2845 05a78c9451101108e638a0f213fb1bed82483545
 algebra.char_p.char_and_card: 'No'
 algebra.char_p.exp_char: 'No'
 algebra.char_p.invertible: No mathlib4#2855 70fd9563a21e7b963887c9360bd29b2393e6225a
@@ -957,7 +957,7 @@ category_theory.limits.lattice: Yes mathlib4#2787 c3019c79074b0619edb4b27553a91b
 category_theory.limits.mono_coprod: Yes mathlib4#2803 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.limits.opposites: Yes mathlib4#2805 ac3ae212f394f508df43e37aa093722fa9b65d31
 category_theory.limits.over: 'No'
-category_theory.limits.pi: No mathlib4#2854 744d59af0b28d0c42f631038627df9b85ae1d1ce
+category_theory.limits.pi: Yes mathlib4#2854 744d59af0b28d0c42f631038627df9b85ae1d1ce
 category_theory.limits.preserves.basic: Yes mathlib4#2377 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
 category_theory.limits.preserves.filtered: Yes mathlib4#2749 c43486ecf2a5a17479a32ce09e4818924145e90e
 category_theory.limits.preserves.finite: Yes mathlib4#2648 024a4231815538ac739f52d08dd20a55da0d6b23
@@ -1080,7 +1080,7 @@ category_theory.preadditive.generator: 'No'
 category_theory.preadditive.hom_orthogonal: 'No'
 category_theory.preadditive.injective: 'No'
 category_theory.preadditive.injective_resolution: 'No'
-category_theory.preadditive.left_exact: No mathlib4#2853 70fd9563a21e7b963887c9360bd29b2393e6225a
+category_theory.preadditive.left_exact: Yes mathlib4#2853 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.preadditive.of_biproducts: 'No'
 category_theory.preadditive.opposite: 'No'
 category_theory.preadditive.projective: 'No'
@@ -2611,7 +2611,7 @@ ring_theory.polynomial.dickson: 'No'
 ring_theory.polynomial.eisenstein.basic: 'No'
 ring_theory.polynomial.eisenstein.is_integral: 'No'
 ring_theory.polynomial.gauss_lemma: 'No'
-ring_theory.polynomial.opposites: 'No'
+ring_theory.polynomial.opposites: No mathlib4#2868 63417e01fbc711beaf25fa73b6edb395c0cfddd0
 ring_theory.polynomial.pochhammer: Yes mathlib4#2733 53b216bcc1146df1c4a0a86877890ea9f1f01589
 ring_theory.polynomial.quotient: 'No'
 ring_theory.polynomial.rational_root: 'No'
