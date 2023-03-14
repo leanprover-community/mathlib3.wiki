@@ -7091,10 +7091,10 @@ data.multiset.sum:
     repo: leanprover-community/mathlib
 data.mv_polynomial.basic:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/MvPolynomial/Basic.lean
@@ -7127,10 +7127,10 @@ data.mv_polynomial.pderiv:
   ported: false
 data.mv_polynomial.rename:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/MvPolynomial/Rename.lean
@@ -8159,6 +8159,11 @@ data.real.cau_seq_completion:
 data.real.conjugate_exponents:
   mathlib4_file: Mathlib/Data/Real/ConjugateExponents.lean
   mathlib4_pr: 2411
+  mathlib4_sync_prs:
+  - labels:
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2884
   ported: true
   source:
     commit: bd9851ca476957ea4549eb19b40e7b5ade9428cc
