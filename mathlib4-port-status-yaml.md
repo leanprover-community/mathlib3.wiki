@@ -3278,8 +3278,8 @@ category_theory.category.Pointed:
     repo: leanprover-community/mathlib
 category_theory.category.Quiv:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Category/Quiv.lean
@@ -4019,7 +4019,17 @@ category_theory.limits.shapes.biproducts:
     commit: ac3ae212f394f508df43e37aa093722fa9b65d31
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.comm_sq:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/CommSq.lean
+  mathlib4_pr: 2867
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.limits.shapes.concrete_category:
   ported: false
 category_theory.limits.shapes.diagonal:
@@ -9058,10 +9068,10 @@ group_theory.finiteness:
     repo: leanprover-community/mathlib
 group_theory.free_abelian_group:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/GroupTheory/FreeAbelianGroup.lean
   mathlib4_pr: 2247
   ported: false
@@ -9522,6 +9532,8 @@ linear_algebra.affine_space.affine_equiv:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/AffineEquiv.lean
@@ -9560,6 +9572,8 @@ linear_algebra.affine_space.midpoint:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/Midpoint.lean
