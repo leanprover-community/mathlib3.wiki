@@ -418,7 +418,7 @@ algebra.char_p.pi:
   - color: 06e039
     name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/CharP/Pi.lean
-  mathlib4_pr: 2874
+  mathlib4_pr: 2876
   ported: false
   source:
     commit: 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
