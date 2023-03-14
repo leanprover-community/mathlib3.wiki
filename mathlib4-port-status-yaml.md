@@ -693,6 +693,8 @@ algebra.group.basic:
   mathlib4_pr: 4
   mathlib4_sync_prs:
   - labels:
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 2884
@@ -907,6 +909,8 @@ algebra.group_with_zero.basic:
   mathlib4_pr: 669
   mathlib4_sync_prs:
   - labels:
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 2884
@@ -1478,6 +1482,8 @@ algebra.order.group.abs:
   mathlib4_pr: 896
   mathlib4_sync_prs:
   - labels:
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 2884
@@ -1939,6 +1945,8 @@ algebra.periodic:
   mathlib4_pr: 1963
   mathlib4_sync_prs:
   - labels:
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 2884
@@ -6359,6 +6367,8 @@ data.int.basic:
   mathlib4_pr: 23
   mathlib4_sync_prs:
   - labels:
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 2884
@@ -8173,6 +8183,8 @@ data.real.conjugate_exponents:
   mathlib4_pr: 2411
   mathlib4_sync_prs:
   - labels:
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 2884
@@ -8537,6 +8549,8 @@ data.set.pointwise.interval:
   mathlib4_pr: 1481
   mathlib4_sync_prs:
   - labels:
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 2884
