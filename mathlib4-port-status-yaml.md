@@ -412,14 +412,9 @@ algebra.char_p.local_ring:
 algebra.char_p.mixed_char_zero:
   ported: false
 algebra.char_p.pi:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/CharP/Pi.lean
-  mathlib4_pr: 2876
-  ported: false
+  mathlib4_pr: 2874
+  ported: true
   source:
     commit: 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
     repo: leanprover-community/mathlib
@@ -4102,8 +4097,8 @@ category_theory.limits.shapes.images:
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.kernel_pair:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/KernelPair.lean
@@ -7855,10 +7850,8 @@ data.polynomial.splits:
   ported: false
 data.polynomial.taylor:
   labels:
-  - color: cc317c
-    name: help wanted
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Polynomial/Taylor.lean
