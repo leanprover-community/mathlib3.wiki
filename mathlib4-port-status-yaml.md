@@ -3425,7 +3425,17 @@ category_theory.elements:
     commit: 8a318021995877a44630c898d0b2bc376fceef3b
     repo: leanprover-community/mathlib
 category_theory.elementwise:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Elementwise.lean
+  mathlib4_pr: 2872
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.endofunctor.algebra:
   ported: false
 category_theory.endomorphism:
@@ -4057,7 +4067,17 @@ category_theory.limits.shapes.images:
     commit: 563aed347eb59dc4181cb732cda0d124d736eaa3
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.kernel_pair:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/KernelPair.lean
+  mathlib4_pr: 2871
   ported: false
+  source:
+    commit: f6bab67886fb92c3e2f539cc90a83815f69a189d
+    repo: leanprover-community/mathlib
 category_theory.limits.shapes.kernels:
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Kernels.lean
   mathlib4_pr: 2636
