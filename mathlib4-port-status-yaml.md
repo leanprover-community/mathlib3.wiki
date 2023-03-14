@@ -3019,8 +3019,6 @@ category_theory.Fintype:
   ported: false
 category_theory.abelian.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Basic.lean
