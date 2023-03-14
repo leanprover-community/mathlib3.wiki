@@ -2862,7 +2862,7 @@ topology.metric_space.algebra: Yes mathlib4#2660 14d34b71b6d896b6e5f1ba2ec9124b9
 topology.metric_space.antilipschitz: Yes mathlib4#2635 97f079b7e89566de3a1143f887713667328c38ba
 topology.metric_space.baire: 'No'
 topology.metric_space.basic: Yes mathlib4#2425 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
-topology.metric_space.cau_seq_filter: No mathlib4#2852 f2ce6086713c78a7f880485f7917ea547a215982
+topology.metric_space.cau_seq_filter: Yes mathlib4#2852 f2ce6086713c78a7f880485f7917ea547a215982
 topology.metric_space.closeds: 'No'
 topology.metric_space.completion: Yes mathlib4#2756 f2ce6086713c78a7f880485f7917ea547a215982
 topology.metric_space.contracting: 'No'
