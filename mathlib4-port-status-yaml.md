@@ -2713,6 +2713,11 @@ analysis.normed.field.basic:
     commit: f06058e64b7e8397234455038f3f8aec83aaba5a
     repo: leanprover-community/mathlib
 analysis.normed.field.infinite_sum:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Normed/Field/InfiniteSum.lean
   mathlib4_pr: 2860
   ported: false
