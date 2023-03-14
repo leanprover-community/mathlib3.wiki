@@ -137,7 +137,7 @@ algebra.char_p.mixed_char_zero: 'No'
 algebra.char_p.pi: No mathlib4#2874 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
 algebra.char_p.quotient: 'No'
 algebra.char_p.subring: No mathlib4#2876 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
-algebra.char_p.two: No mathlib4#2873 7f1ba1a333d66eed531ecb4092493cd1b6715450
+algebra.char_p.two: Yes mathlib4#2873 7f1ba1a333d66eed531ecb4092493cd1b6715450
 algebra.char_zero.defs: Yes mathlib4#661 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 algebra.char_zero.infinite: Yes mathlib4#1694 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 algebra.char_zero.lemmas: Yes mathlib4#1164 9116dd6709f303dcf781632e15fdef382b0fc579

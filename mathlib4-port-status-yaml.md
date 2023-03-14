@@ -438,14 +438,9 @@ algebra.char_p.subring:
     commit: 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
     repo: leanprover-community/mathlib
 algebra.char_p.two:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/CharP/Two.lean
   mathlib4_pr: 2873
-  ported: false
+  ported: true
   source:
     commit: 7f1ba1a333d66eed531ecb4092493cd1b6715450
     repo: leanprover-community/mathlib
@@ -8903,6 +8898,8 @@ field_theory.normal:
   ported: false
 field_theory.perfect_closure:
   labels:
+  - color: cc317c
+    name: help wanted
   - color: e899cd
     name: WIP
   - color: 006B75
