@@ -8702,7 +8702,17 @@ data.vector3:
 data.zmod.algebra:
   ported: false
 data.zmod.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/ZMod/Basic.lean
+  mathlib4_pr: 2870
   ported: false
+  source:
+    commit: 297619ec79dedf23525458b6bf5bf35c736fd2b8
+    repo: leanprover-community/mathlib
 data.zmod.coprime:
   ported: false
 data.zmod.defs:

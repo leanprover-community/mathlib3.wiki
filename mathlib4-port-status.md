@@ -1767,7 +1767,7 @@ data.vector.mem: Yes mathlib4#1697 509de852e1de55e1efa8eacfa11df0823f26f226
 data.vector.zip: Yes mathlib4#1705 1126441d6bccf98c81214a0780c73d499f6721fe
 data.vector3: No mathlib4#1204 207cfac9fcd06138865b5d04f7091e46d9320432
 data.zmod.algebra: 'No'
-data.zmod.basic: 'No'
+data.zmod.basic: No mathlib4#2870 297619ec79dedf23525458b6bf5bf35c736fd2b8
 data.zmod.coprime: 'No'
 data.zmod.defs: Yes mathlib4#1713 1126441d6bccf98c81214a0780c73d499f6721fe
 data.zmod.parity: 'No'
