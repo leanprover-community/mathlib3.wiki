@@ -534,10 +534,8 @@ algebra.direct_sum.internal:
   ported: false
 algebra.direct_sum.module:
   labels:
-  - color: cc317c
-    name: help wanted
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/DirectSum/Module.lean
@@ -635,7 +633,17 @@ algebra.free:
     commit: 6d0adfa76594f304b4650d098273d4366edeb61b
     repo: leanprover-community/mathlib
 algebra.free_algebra:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/FreeAlgebra.lean
+  mathlib4_pr: 2905
   ported: false
+  source:
+    commit: 6623e6af705e97002a9054c1c05a980180276fc1
+    repo: leanprover-community/mathlib
 algebra.free_monoid.basic:
   mathlib4_file: Mathlib/Algebra/FreeMonoid/Basic.lean
   mathlib4_pr: 1443
