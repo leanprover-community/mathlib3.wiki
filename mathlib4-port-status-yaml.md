@@ -12131,7 +12131,12 @@ ring_theory.mv_polynomial.homogeneous:
 ring_theory.mv_polynomial.symmetric:
   ported: false
 ring_theory.mv_polynomial.tower:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/MvPolynomial/Tower.lean
+  mathlib4_pr: 2897
+  ported: true
+  source:
+    commit: bb168510ef455e9280a152e7f31673cabd3d7496
+    repo: leanprover-community/mathlib
 ring_theory.nakayama:
   ported: false
 ring_theory.nilpotent:
