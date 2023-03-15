@@ -113,7 +113,7 @@ algebra.category.Module.simple: 'No'
 algebra.category.Module.subobject: 'No'
 algebra.category.Module.tannaka: 'No'
 algebra.category.Mon.adjunctions: 'No'
-algebra.category.Mon.basic: No mathlib4#2902 4125b9adf2e268d1cf438092d690a78f7c664743
+algebra.category.Mon.basic: 'No'
 algebra.category.Mon.colimits: 'No'
 algebra.category.Mon.filtered_colimits: 'No'
 algebra.category.Mon.limits: 'No'
@@ -430,7 +430,7 @@ algebra.ring.regular: Yes mathlib4#795 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
 algebra.ring.semiconj: Yes mathlib4#751 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 algebra.ring.ulift: Yes mathlib4#1240 207cfac9fcd06138865b5d04f7091e46d9320432
 algebra.ring.units: Yes mathlib4#746 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
-algebra.ring_quot: 'No'
+algebra.ring_quot: No please wait for mathlib3#17892
 algebra.smul_with_zero: Yes mathlib4#1183 966e0cf0685c9cedf8a3283ac69eef4d5f2eaca2
 algebra.squarefree: 'No'
 algebra.star.basic: Yes mathlib4#1331 44b58b42794e5abe2bf86397c38e26b587e07e59
@@ -863,7 +863,7 @@ category_theory.comm_sq: Yes mathlib4#2322 32253a1a1071173b33dc7d6a218cf722c6feb
 category_theory.comma: Yes mathlib4#2260 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.concrete_category.basic: Yes mathlib4#2619 05b820ec79b3c98a7dbf1cb32e181584166da2ca
 category_theory.concrete_category.bundled: Yes mathlib4#514 a148d797a1094ab554ad4183a4ad6f130358ef64
-category_theory.concrete_category.bundled_hom: No mathlib4#2740 77ca1ed347337ecbafa9d9f4a55e330e44e9f9f8
+category_theory.concrete_category.bundled_hom: No mathlib4#2902 77ca1ed347337ecbafa9d9f4a55e330e44e9f9f8
 category_theory.concrete_category.elementwise: No mathlib4#2901 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.concrete_category.reflects_isomorphisms: Yes mathlib4#2739 73dd4b5411ec8fafb18a9d77c9c826907730af80
 category_theory.concrete_category.unbundled_hom: 'No'

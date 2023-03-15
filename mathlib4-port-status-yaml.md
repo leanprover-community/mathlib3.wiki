@@ -365,19 +365,7 @@ algebra.category.Module.tannaka:
 algebra.category.Mon.adjunctions:
   ported: false
 algebra.category.Mon.basic:
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/Algebra/Category/Mon/Basic.lean
-  mathlib4_pr: 2902
   ported: false
-  source:
-    commit: 4125b9adf2e268d1cf438092d690a78f7c664743
-    repo: leanprover-community/mathlib
 algebra.category.Mon.colimits:
   ported: false
 algebra.category.Mon.filtered_colimits:
@@ -2202,6 +2190,8 @@ algebra.ring.units:
     commit: 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
     repo: leanprover-community/mathlib
 algebra.ring_quot:
+  comment:
+    message: please wait for mathlib3#17892
   ported: false
 algebra.smul_with_zero:
   mathlib4_file: Mathlib/Algebra/SMulWithZero.lean
@@ -3449,12 +3439,14 @@ category_theory.concrete_category.bundled:
     repo: leanprover-community/mathlib
 category_theory.concrete_category.bundled_hom:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: e899cd
+    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/ConcreteCategory/BundledHom.lean
-  mathlib4_pr: 2740
+  mathlib4_pr: 2902
   ported: false
   source:
     commit: 77ca1ed347337ecbafa9d9f4a55e330e44e9f9f8
