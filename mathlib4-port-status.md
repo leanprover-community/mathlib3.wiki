@@ -1600,7 +1600,7 @@ data.pnat.prime: Yes mathlib4#1270 09597669f02422ed388036273d8848119699c22f
 data.pnat.xgcd: Yes mathlib4#1408 6afc9b06856ad973f6a2619e3e8a0a8d537a58f2
 data.polynomial.algebra_map: Yes mathlib4#2822 e064a7bf82ad94c3c17b5128bbd860d1ec34874e
 data.polynomial.basic: Yes mathlib4#2620 1f0096e6caa61e9c849ec2adbd227e960e9dff58
-data.polynomial.cancel_leads: No mathlib4#2730 70fd9563a21e7b963887c9360bd29b2393e6225a
+data.polynomial.cancel_leads: Yes mathlib4#2730 70fd9563a21e7b963887c9360bd29b2393e6225a
   Relies on `compute_degree_le` tactic which is not yet implemented
 data.polynomial.cardinal: Yes mathlib4#2627 62c0a4ef1441edb463095ea02a06e87f3dfe135c
 data.polynomial.coeff: Yes mathlib4#2624 fa256f00ce018e7b40e1dc756e403c86680bf448
