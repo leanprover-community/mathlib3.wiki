@@ -138,7 +138,17 @@ algebra.algebra.tower:
     commit: 71150516f28d9826c7341f8815b31f7d8770c212
     repo: leanprover-community/mathlib
 algebra.algebra.unitization:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Algebra/Unitization.lean
+  mathlib4_pr: 2892
   ported: false
+  source:
+    commit: 8f66240cab125b938b327d3850169d490cfbcdd8
+    repo: leanprover-community/mathlib
 algebra.algebraic_card:
   ported: false
 algebra.associated:

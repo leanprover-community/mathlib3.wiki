@@ -56,7 +56,7 @@ algebra.algebra.subalgebra.basic: Yes mathlib4#2743 c4658a649d216f57e99621708b09
 algebra.algebra.subalgebra.pointwise: 'No'
 algebra.algebra.subalgebra.tower: Yes mathlib4#2790 a35ddf20601f85f78cd57e7f5b09ed528d71b7af
 algebra.algebra.tower: Yes mathlib4#2548 71150516f28d9826c7341f8815b31f7d8770c212
-algebra.algebra.unitization: 'No'
+algebra.algebra.unitization: No mathlib4#2892 8f66240cab125b938b327d3850169d490cfbcdd8
 algebra.algebraic_card: 'No'
 algebra.associated: Yes mathlib4#1098 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
 algebra.big_operators.associated: Yes mathlib4#1943 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
