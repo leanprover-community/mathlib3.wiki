@@ -2840,6 +2840,8 @@ analysis.normed.order.lattice:
   source:
     commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
     repo: leanprover-community/mathlib
+analysis.normed.order.upper_lower:
+  ported: false
 analysis.normed.ring.seminorm:
   ported: false
 analysis.normed_space.M_structure:
@@ -12741,9 +12743,6 @@ topology.algebra.nonarchimedean.bases:
 topology.algebra.nonarchimedean.basic:
   ported: false
 topology.algebra.open_subgroup:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   mathlib4_file: Mathlib/Topology/Algebra/OpenSubgroup.lean
   mathlib4_pr: 2889
   ported: false
