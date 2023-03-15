@@ -368,6 +368,8 @@ algebra.category.Mon.basic:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Category/Mon/Basic.lean
@@ -7158,10 +7160,10 @@ data.mv_polynomial.comm_ring:
   ported: false
 data.mv_polynomial.counit:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/MvPolynomial/Counit.lean
   mathlib4_pr: 2900
   ported: false
@@ -12037,17 +12039,7 @@ ring_theory.ideal.operations:
 ring_theory.ideal.over:
   ported: false
 ring_theory.ideal.prod:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/RingTheory/Ideal/Prod.lean
-  mathlib4_pr: 2877
   ported: false
-  source:
-    commit: 052f6013363326d50cb99c6939814a4b8eb7b301
-    repo: leanprover-community/mathlib
 ring_theory.ideal.quotient:
   mathlib4_file: Mathlib/RingTheory/Ideal/Quotient.lean
   mathlib4_pr: 2412

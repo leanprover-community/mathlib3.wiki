@@ -2558,7 +2558,7 @@ ring_theory.ideal.minimal_prime: 'No'
 ring_theory.ideal.norm: 'No'
 ring_theory.ideal.operations: Yes mathlib4#2701 e7f0ddbf65bd7181a85edb74b64bdc35ba4bdc74
 ring_theory.ideal.over: 'No'
-ring_theory.ideal.prod: No mathlib4#2877 052f6013363326d50cb99c6939814a4b8eb7b301
+ring_theory.ideal.prod: 'No'
 ring_theory.ideal.quotient: Yes mathlib4#2412 bd9851ca476957ea4549eb19b40e7b5ade9428cc
 ring_theory.ideal.quotient_operations: No mathlib4#2757 e7f0ddbf65bd7181a85edb74b64bdc35ba4bdc74
 ring_theory.int.basic: 'No'
