@@ -4256,8 +4256,8 @@ category_theory.limits.shapes.terminal:
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.types:
   labels:
-  - color: cc317c
-    name: help wanted
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Types.lean
@@ -7164,6 +7164,8 @@ data.mv_polynomial.monad:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Data/MvPolynomial/Monad.lean
   mathlib4_pr: 2887
   ported: false
@@ -7180,6 +7182,8 @@ data.mv_polynomial.rename:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Data/MvPolynomial/Rename.lean
   mathlib4_pr: 2887
   ported: false
