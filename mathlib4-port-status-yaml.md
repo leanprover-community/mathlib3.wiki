@@ -12711,7 +12711,12 @@ topology.algebra.nonarchimedean.bases:
 topology.algebra.nonarchimedean.basic:
   ported: false
 topology.algebra.open_subgroup:
+  mathlib4_file: Mathlib/Topology/Algebra/OpenSubgroup.lean
+  mathlib4_pr: 2889
   ported: false
+  source:
+    commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
+    repo: leanprover-community/mathlib
 topology.algebra.order.archimedean:
   mathlib4_file: Mathlib/Topology/Algebra/Order/Archimedean.lean
   mathlib4_pr: 2083

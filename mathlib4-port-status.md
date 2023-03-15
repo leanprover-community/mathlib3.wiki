@@ -2741,7 +2741,7 @@ topology.algebra.mul_action: Yes mathlib4#2013 d90e4e186f1d18e375dcd4e5b5f6364b0
 topology.algebra.nonarchimedean.adic_topology: 'No'
 topology.algebra.nonarchimedean.bases: 'No'
 topology.algebra.nonarchimedean.basic: 'No'
-topology.algebra.open_subgroup: 'No'
+topology.algebra.open_subgroup: No mathlib4#2889 9a59dcb7a2d06bf55da57b9030169219980660cd
 topology.algebra.order.archimedean: Yes mathlib4#2083 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.order.compact: Yes mathlib4#2089 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.order.extend_from: Yes mathlib4#2128 0a0ec35061ed9960bf0e7ffb0335f44447b58977
