@@ -3432,7 +3432,17 @@ category_theory.concrete_category.bundled_hom:
     commit: 77ca1ed347337ecbafa9d9f4a55e330e44e9f9f8
     repo: leanprover-community/mathlib
 category_theory.concrete_category.elementwise:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/ConcreteCategory/Elementwise.lean
+  mathlib4_pr: 2901
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.concrete_category.reflects_isomorphisms:
   mathlib4_file: Mathlib/CategoryTheory/ConcreteCategory/ReflectsIso.lean
   mathlib4_pr: 2739
@@ -7138,8 +7148,6 @@ data.mv_polynomial.counit:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Data/MvPolynomial/Counit.lean
   mathlib4_pr: 2900
   ported: false
