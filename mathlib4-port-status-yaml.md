@@ -1364,14 +1364,9 @@ algebra.monoid_algebra.basic:
     commit: 6623e6af705e97002a9054c1c05a980180276fc1
     repo: leanprover-community/mathlib
 algebra.monoid_algebra.degree:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/MonoidAlgebra/Degree.lean
   mathlib4_pr: 2918
-  ported: false
+  ported: true
   source:
     commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
     repo: leanprover-community/mathlib
