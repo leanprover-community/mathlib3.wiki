@@ -9706,6 +9706,15 @@ linear_algebra.affine_space.affine_equiv:
 linear_algebra.affine_space.affine_map:
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/AffineMap.lean
   mathlib4_pr: 2570
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 2899
   ported: true
   source:
     commit: 9003f28797c0664a49e4179487267c494477d853
