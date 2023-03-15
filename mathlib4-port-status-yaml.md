@@ -12268,6 +12268,8 @@ ring_theory.polynomial.gauss_lemma:
   ported: false
 ring_theory.polynomial.opposites:
   labels:
+  - color: cc317c
+    name: help wanted
   - color: e899cd
     name: WIP
   - color: 006B75
