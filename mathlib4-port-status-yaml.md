@@ -2152,6 +2152,11 @@ algebra.ring.semiconj:
 algebra.ring.ulift:
   mathlib4_file: Mathlib/Algebra/Ring/ULift.lean
   mathlib4_pr: 1240
+  mathlib4_sync_prs:
+  - labels:
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2911
   ported: true
   source:
     commit: 207cfac9fcd06138865b5d04f7091e46d9320432
@@ -5572,14 +5577,9 @@ data.complex.cardinality:
 data.complex.determinant:
   ported: false
 data.complex.exponential:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Complex/Exponential.lean
   mathlib4_pr: 2785
-  ported: false
+  ported: true
   source:
     commit: 372edc36e5d2caafdd135769e0136b5a59186834
     repo: leanprover-community/mathlib
@@ -7883,8 +7883,8 @@ data.polynomial.hasse_deriv:
     repo: leanprover-community/mathlib
 data.polynomial.identities:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Polynomial/Identities.lean

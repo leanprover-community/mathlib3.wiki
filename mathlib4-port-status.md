@@ -1268,7 +1268,7 @@ data.char: Yes _ c4658a649d216f57e99621708b09dcb3dcccbd23
 data.complex.basic: Yes mathlib4#2718 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 data.complex.cardinality: 'No'
 data.complex.determinant: 'No'
-data.complex.exponential: No mathlib4#2785 372edc36e5d2caafdd135769e0136b5a59186834
+data.complex.exponential: Yes mathlib4#2785 372edc36e5d2caafdd135769e0136b5a59186834
 data.complex.exponential_bounds: 'No'
 data.complex.module: 'No'
 data.countable.basic: Yes mathlib4#1787 1f0096e6caa61e9c849ec2adbd227e960e9dff58
