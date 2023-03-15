@@ -9757,8 +9757,6 @@ linear_algebra.affine_space.affine_map:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 2899
   ported: true
   source:
