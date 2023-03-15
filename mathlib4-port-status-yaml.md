@@ -409,7 +409,19 @@ algebra.char_p.basic:
 algebra.char_p.char_and_card:
   ported: false
 algebra.char_p.exp_char:
+  labels:
+  - color: cc317c
+    name: help wanted
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/CharP/ExpChar.lean
+  mathlib4_pr: 2894
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 algebra.char_p.invertible:
   mathlib4_file: Mathlib/Algebra/CharP/Invertible.lean
   mathlib4_pr: 2855
@@ -12946,7 +12958,7 @@ topology.algebra.with_zero_topology:
   mathlib4_pr: 2703
   ported: false
   source:
-    commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
+    commit: 3e0c4d76b6ebe9dfafb67d16f7286d2731ed6064
     repo: leanprover-community/mathlib
 topology.bases:
   mathlib4_file: Mathlib/Topology/Bases.lean

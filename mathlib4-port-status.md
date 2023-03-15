@@ -130,7 +130,7 @@ algebra.category.fgModule.limits: 'No'
 algebra.char_p.algebra: 'No'
 algebra.char_p.basic: Yes mathlib4#2845 05a78c9451101108e638a0f213fb1bed82483545
 algebra.char_p.char_and_card: 'No'
-algebra.char_p.exp_char: 'No'
+algebra.char_p.exp_char: No mathlib4#2894 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.char_p.invertible: Yes mathlib4#2855 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.char_p.local_ring: 'No'
 algebra.char_p.mixed_char_zero: 'No'
@@ -2773,7 +2773,7 @@ topology.algebra.uniform_mul_action: Yes mathlib4#2499 70fd9563a21e7b963887c9360
 topology.algebra.uniform_ring: No mathlib4#2789 9a59dcb7a2d06bf55da57b9030169219980660cd
 topology.algebra.valuation: 'No'
 topology.algebra.valued_field: 'No'
-topology.algebra.with_zero_topology: No mathlib4#2703 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
+topology.algebra.with_zero_topology: No mathlib4#2703 3e0c4d76b6ebe9dfafb67d16f7286d2731ed6064
 topology.bases: Yes mathlib4#1910 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.basic: Yes mathlib4#1826 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.bornology.basic: Yes mathlib4#1822 8631e2d5ea77f6c13054d9151d82b83069680cb1
