@@ -3431,8 +3431,8 @@ category_theory.concrete_category.bundled:
     repo: leanprover-community/mathlib
 category_theory.concrete_category.bundled_hom:
   labels:
-  - color: cc317c
-    name: help wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/ConcreteCategory/BundledHom.lean
@@ -12038,10 +12038,10 @@ ring_theory.ideal.over:
   ported: false
 ring_theory.ideal.prod:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Ideal/Prod.lean
   mathlib4_pr: 2877
   ported: false
