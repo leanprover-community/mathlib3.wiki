@@ -1507,7 +1507,7 @@ data.mv_polynomial.funext: 'No'
 data.mv_polynomial.invertible: 'No'
 data.mv_polynomial.monad: No mathlib4#2887 9532aeba3ad43fb4dfc0ed02eea0b7a13d890813
 data.mv_polynomial.pderiv: 'No'
-data.mv_polynomial.rename: No mathlib4#2887 eabc6192c84ccce3936a8577a987b80b95ba75f6
+data.mv_polynomial.rename: Yes mathlib4#2886 eabc6192c84ccce3936a8577a987b80b95ba75f6
 data.mv_polynomial.supported: 'No'
 data.mv_polynomial.variables: 'No'
 data.nat.basic: Yes _ 2609ad04e2b77aceb2200e273daf11cc65856fda
@@ -2542,7 +2542,7 @@ ring_theory.fintype: Yes mathlib4#1712 1126441d6bccf98c81214a0780c73d499f6721fe
 ring_theory.flat: 'No'
 ring_theory.fractional_ideal: 'No'
 ring_theory.free_comm_ring: 'No'
-ring_theory.free_ring: No mathlib4#2885 d6814c584384ddf2825ff038e868451a7c956f31
+ring_theory.free_ring: Yes mathlib4#2885 d6814c584384ddf2825ff038e868451a7c956f31
 ring_theory.graded_algebra.basic: 'No'
 ring_theory.graded_algebra.homogeneous_ideal: 'No'
 ring_theory.graded_algebra.homogeneous_localization: 'No'

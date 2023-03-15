@@ -7163,18 +7163,9 @@ data.mv_polynomial.monad:
 data.mv_polynomial.pderiv:
   ported: false
 data.mv_polynomial.rename:
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Data/MvPolynomial/Rename.lean
-  mathlib4_pr: 2887
-  ported: false
+  mathlib4_pr: 2886
+  ported: true
   source:
     commit: eabc6192c84ccce3936a8577a987b80b95ba75f6
     repo: leanprover-community/mathlib
@@ -11958,14 +11949,9 @@ ring_theory.fractional_ideal:
 ring_theory.free_comm_ring:
   ported: false
 ring_theory.free_ring:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/FreeRing.lean
   mathlib4_pr: 2885
-  ported: false
+  ported: true
   source:
     commit: d6814c584384ddf2825ff038e868451a7c956f31
     repo: leanprover-community/mathlib
