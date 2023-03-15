@@ -139,10 +139,10 @@ algebra.algebra.tower:
     repo: leanprover-community/mathlib
 algebra.algebra.unitization:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Algebra/Unitization.lean
   mathlib4_pr: 2892
   ported: false
@@ -410,12 +410,10 @@ algebra.char_p.char_and_card:
   ported: false
 algebra.char_p.exp_char:
   labels:
-  - color: cc317c
-    name: help wanted
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/CharP/ExpChar.lean
   mathlib4_pr: 2894
   ported: false
@@ -12133,17 +12131,7 @@ ring_theory.mv_polynomial.homogeneous:
 ring_theory.mv_polynomial.symmetric:
   ported: false
 ring_theory.mv_polynomial.tower:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/RingTheory/MvPolynomial/Tower.lean
-  mathlib4_pr: 2897
   ported: false
-  source:
-    commit: bb168510ef455e9280a152e7f31673cabd3d7496
-    repo: leanprover-community/mathlib
 ring_theory.nakayama:
   ported: false
 ring_theory.nilpotent:
