@@ -365,7 +365,17 @@ algebra.category.Module.tannaka:
 algebra.category.Mon.adjunctions:
   ported: false
 algebra.category.Mon.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Category/Mon/Basic.lean
+  mathlib4_pr: 2902
   ported: false
+  source:
+    commit: 4125b9adf2e268d1cf438092d690a78f7c664743
+    repo: leanprover-community/mathlib
 algebra.category.Mon.colimits:
   ported: false
 algebra.category.Mon.filtered_colimits:
