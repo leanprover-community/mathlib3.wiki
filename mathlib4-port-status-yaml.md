@@ -1365,6 +1365,8 @@ algebra.monoid_algebra.basic:
     repo: leanprover-community/mathlib
 algebra.monoid_algebra.degree:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/MonoidAlgebra/Degree.lean
