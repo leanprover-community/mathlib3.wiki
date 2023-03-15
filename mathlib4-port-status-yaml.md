@@ -122,7 +122,17 @@ algebra.algebra.subalgebra.basic:
     commit: c4658a649d216f57e99621708b09dcb3dcccbd23
     repo: leanprover-community/mathlib
 algebra.algebra.subalgebra.pointwise:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Algebra/Subalgebra/Pointwise.lean
+  mathlib4_pr: 2913
   ported: false
+  source:
+    commit: b2c707cd190a58ea0565c86695a19e99ccecc215
+    repo: leanprover-community/mathlib
 algebra.algebra.subalgebra.tower:
   mathlib4_file: Mathlib/Algebra/Algebra/Subalgebra/Tower.lean
   mathlib4_pr: 2790
@@ -7872,7 +7882,17 @@ data.polynomial.hasse_deriv:
     commit: a148d797a1094ab554ad4183a4ad6f130358ef64
     repo: leanprover-community/mathlib
 data.polynomial.identities:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Polynomial/Identities.lean
+  mathlib4_pr: 2914
   ported: false
+  source:
+    commit: 4e1eeebe63ac6d44585297e89c6e7ee5cbda487a
+    repo: leanprover-community/mathlib
 data.polynomial.induction:
   mathlib4_file: Mathlib/Data/Polynomial/Induction.lean
   mathlib4_pr: 2628
