@@ -1952,7 +1952,7 @@ group_theory.subsemigroup.operations: Yes mathlib4#1235 207cfac9fcd06138865b5d04
 group_theory.sylow: 'No'
 group_theory.torsion: 'No'
 group_theory.transfer: 'No'
-information_theory.hamming: 'No'
+information_theory.hamming: No mathlib4#2891 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 lean_core.data.buffer.parser: 'No'
 lean_core.data.dlist: No Waiting on tactic abstract
 lean_core.data.vector: Yes mathlib4#834 _
