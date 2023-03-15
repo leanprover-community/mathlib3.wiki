@@ -5069,7 +5069,17 @@ combinatorics.simple_graph.connectivity:
     commit: 13cd3e89b30352d5b1b7349f5537ea18ba878e40
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.degree_sum:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Combinatorics/SimpleGraph/DegreeSum.lean
+  mathlib4_pr: 2895
   ported: false
+  source:
+    commit: 90659cbe25e59ec302e2fb92b00e9732160cc620
+    repo: leanprover-community/mathlib
 combinatorics.simple_graph.density:
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Density.lean
   mathlib4_pr: 2492

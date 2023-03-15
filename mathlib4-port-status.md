@@ -1186,7 +1186,7 @@ combinatorics.simple_graph.basic: Yes mathlib4#1883 db53863fb135228820ee0b08e8dc
 combinatorics.simple_graph.clique: Yes mathlib4#2489 cd7f0626a0b04be1dda223a26123313514a55fb4
 combinatorics.simple_graph.coloring: Yes mathlib4#2526 70fd9563a21e7b963887c9360bd29b2393e6225a
 combinatorics.simple_graph.connectivity: Yes mathlib4#2514 13cd3e89b30352d5b1b7349f5537ea18ba878e40
-combinatorics.simple_graph.degree_sum: 'No'
+combinatorics.simple_graph.degree_sum: No mathlib4#2895 90659cbe25e59ec302e2fb92b00e9732160cc620
 combinatorics.simple_graph.density: Yes mathlib4#2492 a4ec43f53b0bd44c697bcc3f5a62edd56f269ef1
 combinatorics.simple_graph.ends.defs: 'No'
 combinatorics.simple_graph.ends.properties: 'No'
