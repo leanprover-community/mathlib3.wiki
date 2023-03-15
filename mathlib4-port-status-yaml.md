@@ -122,14 +122,9 @@ algebra.algebra.subalgebra.basic:
     commit: c4658a649d216f57e99621708b09dcb3dcccbd23
     repo: leanprover-community/mathlib
 algebra.algebra.subalgebra.pointwise:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Algebra/Subalgebra/Pointwise.lean
   mathlib4_pr: 2913
-  ported: false
+  ported: true
   source:
     commit: b2c707cd190a58ea0565c86695a19e99ccecc215
     repo: leanprover-community/mathlib

@@ -53,7 +53,7 @@ algebra.algebra.prod: Yes mathlib4#2383 28aa996fc6fb4317f0083c4e6daf79878d81be33
 algebra.algebra.restrict_scalars: Yes mathlib4#2563 c310cfdc40da4d99a10a58c33a95360ef9e6e0bf
 algebra.algebra.spectrum: 'No'
 algebra.algebra.subalgebra.basic: Yes mathlib4#2743 c4658a649d216f57e99621708b09dcb3dcccbd23
-algebra.algebra.subalgebra.pointwise: No mathlib4#2913 b2c707cd190a58ea0565c86695a19e99ccecc215
+algebra.algebra.subalgebra.pointwise: Yes mathlib4#2913 b2c707cd190a58ea0565c86695a19e99ccecc215
 algebra.algebra.subalgebra.tower: Yes mathlib4#2790 a35ddf20601f85f78cd57e7f5b09ed528d71b7af
 algebra.algebra.tower: Yes mathlib4#2548 71150516f28d9826c7341f8815b31f7d8770c212
 algebra.algebra.unitization: Yes mathlib4#2892 8f66240cab125b938b327d3850169d490cfbcdd8
