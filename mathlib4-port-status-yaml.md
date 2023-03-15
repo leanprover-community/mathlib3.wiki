@@ -709,18 +709,9 @@ algebra.graded_mul_action:
 algebra.group.basic:
   mathlib4_file: Mathlib/Algebra/Group/Basic.lean
   mathlib4_pr: 4
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2884
   ported: true
   source:
-    commit: 966e0cf0685c9cedf8a3283ac69eef4d5f2eaca2
+    commit: 2196ab363eb097c008d4497125e0dde23fb36db2
     repo: leanprover-community/mathlib
 algebra.group.commutator:
   mathlib4_file: Mathlib/Algebra/Group/Commutator.lean
@@ -927,18 +918,9 @@ algebra.group_ring_action.subobjects:
 algebra.group_with_zero.basic:
   mathlib4_file: Mathlib/Algebra/GroupWithZero/Basic.lean
   mathlib4_pr: 669
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2884
   ported: true
   source:
-    commit: 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
+    commit: 2196ab363eb097c008d4497125e0dde23fb36db2
     repo: leanprover-community/mathlib
 algebra.group_with_zero.commute:
   mathlib4_file: Mathlib/Algebra/GroupWithZero/Commute.lean
@@ -1502,18 +1484,9 @@ algebra.order.floor:
 algebra.order.group.abs:
   mathlib4_file: Mathlib/Algebra/Order/Group/Abs.lean
   mathlib4_pr: 896
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2884
   ported: true
   source:
-    commit: a95b16cbade0f938fc24abd05412bde1e84bab9b
+    commit: 2196ab363eb097c008d4497125e0dde23fb36db2
     repo: leanprover-community/mathlib
 algebra.order.group.bounds:
   mathlib4_file: Mathlib/Algebra/Order/Group/Bounds.lean
@@ -1967,18 +1940,9 @@ algebra.pempty_instances:
 algebra.periodic:
   mathlib4_file: Mathlib/Algebra/Periodic.lean
   mathlib4_pr: 1963
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2884
   ported: true
   source:
-    commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+    commit: 2196ab363eb097c008d4497125e0dde23fb36db2
     repo: leanprover-community/mathlib
 algebra.polynomial.big_operators:
   mathlib4_file: Mathlib/Algebra/Polynomial/BigOperators.lean
@@ -6427,18 +6391,9 @@ data.int.associated:
 data.int.basic:
   mathlib4_file: Mathlib/Data/Int/Basic.lean
   mathlib4_pr: 23
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2884
   ported: true
   source:
-    commit: e1bccd6e40ae78370f01659715d3c948716e3b7e
+    commit: 2196ab363eb097c008d4497125e0dde23fb36db2
     repo: leanprover-community/mathlib
 data.int.bitwise:
   mathlib4_file: Mathlib/Data/Int/Bitwise.lean
@@ -8241,18 +8196,9 @@ data.real.cau_seq_completion:
 data.real.conjugate_exponents:
   mathlib4_file: Mathlib/Data/Real/ConjugateExponents.lean
   mathlib4_pr: 2411
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2884
   ported: true
   source:
-    commit: bd9851ca476957ea4549eb19b40e7b5ade9428cc
+    commit: 2196ab363eb097c008d4497125e0dde23fb36db2
     repo: leanprover-community/mathlib
 data.real.enat_ennreal:
   mathlib4_file: Mathlib/Data/Real/ENatENNReal.lean
@@ -8273,18 +8219,9 @@ data.real.ereal:
     message: please wait for mathlib#18481
   mathlib4_file: Mathlib/Data/Real/EReal.lean
   mathlib4_pr: 2501
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2884
   ported: true
   source:
-    commit: afdb4fa3b32d41106a4a09b371ce549ad7958abd
+    commit: 2196ab363eb097c008d4497125e0dde23fb36db2
     repo: leanprover-community/mathlib
 data.real.golden_ratio:
   ported: false
@@ -8618,18 +8555,9 @@ data.set.pointwise.finite:
 data.set.pointwise.interval:
   mathlib4_file: Mathlib/Data/Set/Pointwise/Interval.lean
   mathlib4_pr: 1481
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2884
   ported: true
   source:
-    commit: 59694bd07f0a39c5beccba34bd9f413a160782bf
+    commit: 2196ab363eb097c008d4497125e0dde23fb36db2
     repo: leanprover-community/mathlib
 data.set.pointwise.iterate:
   mathlib4_file: Mathlib/Data/Set/Pointwise/Iterate.lean
@@ -12365,14 +12293,9 @@ ring_theory.subring.basic:
     commit: feb99064803fd3108e37c18b0f77d0a8344677a3
     repo: leanprover-community/mathlib
 ring_theory.subring.pointwise:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Subring/Pointwise.lean
   mathlib4_pr: 2212
-  ported: false
+  ported: true
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
