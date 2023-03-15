@@ -4114,8 +4114,8 @@ category_theory.limits.shapes.concrete_category:
   ported: false
 category_theory.limits.shapes.diagonal:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Diagonal.lean
@@ -4175,8 +4175,8 @@ category_theory.limits.shapes.images:
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.kernel_pair:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/KernelPair.lean
@@ -4371,8 +4371,8 @@ category_theory.linear.yoneda:
   ported: false
 category_theory.localization.construction:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Localization/Construction.lean
@@ -4517,8 +4517,8 @@ category_theory.monoidal.types:
   ported: false
 category_theory.morphism_property:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/MorphismProperty.lean
