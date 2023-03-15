@@ -11992,8 +11992,8 @@ ring_theory.finite_type:
   ported: false
 ring_theory.finiteness:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Finiteness.lean
@@ -12351,10 +12351,10 @@ ring_theory.subring.basic:
     repo: leanprover-community/mathlib
 ring_theory.subring.pointwise:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Subring/Pointwise.lean
   mathlib4_pr: 2212
   ported: false
