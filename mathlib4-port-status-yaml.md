@@ -2860,7 +2860,17 @@ analysis.normed.order.upper_lower:
 analysis.normed.ring.seminorm:
   ported: false
 analysis.normed_space.M_structure:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/NormedSpace/MStructure.lean
+  mathlib4_pr: 2915
   ported: false
+  source:
+    commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
+    repo: leanprover-community/mathlib
 analysis.normed_space.add_torsor:
   ported: false
 analysis.normed_space.add_torsor_bases:

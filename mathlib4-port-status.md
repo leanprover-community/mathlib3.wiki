@@ -691,7 +691,7 @@ analysis.normed.order.basic: 'No'
 analysis.normed.order.lattice: Yes mathlib4#2851 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 analysis.normed.order.upper_lower: 'No'
 analysis.normed.ring.seminorm: 'No'
-analysis.normed_space.M_structure: 'No'
+analysis.normed_space.M_structure: No mathlib4#2915 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 analysis.normed_space.add_torsor: 'No'
 analysis.normed_space.add_torsor_bases: 'No'
 analysis.normed_space.affine_isometry: 'No'
