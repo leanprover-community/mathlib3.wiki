@@ -715,8 +715,8 @@ algebra.group.basic:
   mathlib4_pr: 4
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 2884
@@ -931,8 +931,8 @@ algebra.group_with_zero.basic:
   mathlib4_pr: 669
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 2884
@@ -1504,8 +1504,8 @@ algebra.order.group.abs:
   mathlib4_pr: 896
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 2884
@@ -1967,8 +1967,8 @@ algebra.periodic:
   mathlib4_pr: 1963
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 2884
@@ -6413,8 +6413,8 @@ data.int.basic:
   mathlib4_pr: 23
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 2884
@@ -8225,8 +8225,8 @@ data.real.conjugate_exponents:
   mathlib4_pr: 2411
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 2884
@@ -8253,6 +8253,13 @@ data.real.ereal:
     message: please wait for mathlib#18481
   mathlib4_file: Mathlib/Data/Real/EReal.lean
   mathlib4_pr: 2501
+  mathlib4_sync_prs:
+  - labels:
+    - color: bfd4f2
+      name: delegated
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2884
   ported: true
   source:
     commit: afdb4fa3b32d41106a4a09b371ce549ad7958abd
@@ -8591,8 +8598,8 @@ data.set.pointwise.interval:
   mathlib4_pr: 1481
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 2884
@@ -11920,7 +11927,17 @@ ring_theory.coprime.basic:
     commit: a95b16cbade0f938fc24abd05412bde1e84bab9b
     repo: leanprover-community/mathlib
 ring_theory.coprime.ideal:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Coprime/Ideal.lean
+  mathlib4_pr: 2903
   ported: false
+  source:
+    commit: 2bbc7e3884ba234309d2a43b19144105a753292e
+    repo: leanprover-community/mathlib
 ring_theory.coprime.lemmas:
   mathlib4_file: Mathlib/RingTheory/Coprime/Lemmas.lean
   mathlib4_pr: 1692
@@ -12039,7 +12056,12 @@ ring_theory.ideal.operations:
 ring_theory.ideal.over:
   ported: false
 ring_theory.ideal.prod:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Ideal/Prod.lean
+  mathlib4_pr: 2877
+  ported: true
+  source:
+    commit: 052f6013363326d50cb99c6939814a4b8eb7b301
+    repo: leanprover-community/mathlib
 ring_theory.ideal.quotient:
   mathlib4_file: Mathlib/RingTheory/Ideal/Quotient.lean
   mathlib4_pr: 2412

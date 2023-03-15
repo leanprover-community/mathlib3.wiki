@@ -2516,7 +2516,7 @@ ring_theory.chain_of_divisors: 'No'
 ring_theory.class_group: 'No'
 ring_theory.congruence: Yes mathlib4#1629 9003f28797c0664a49e4179487267c494477d853
 ring_theory.coprime.basic: Yes mathlib4#899 a95b16cbade0f938fc24abd05412bde1e84bab9b
-ring_theory.coprime.ideal: 'No'
+ring_theory.coprime.ideal: No mathlib4#2903 2bbc7e3884ba234309d2a43b19144105a753292e
 ring_theory.coprime.lemmas: Yes mathlib4#1692 509de852e1de55e1efa8eacfa11df0823f26f226
 ring_theory.dedekind_domain.S_integer: 'No'
 ring_theory.dedekind_domain.adic_valuation: 'No'
@@ -2558,7 +2558,7 @@ ring_theory.ideal.minimal_prime: 'No'
 ring_theory.ideal.norm: 'No'
 ring_theory.ideal.operations: Yes mathlib4#2701 e7f0ddbf65bd7181a85edb74b64bdc35ba4bdc74
 ring_theory.ideal.over: 'No'
-ring_theory.ideal.prod: 'No'
+ring_theory.ideal.prod: Yes mathlib4#2877 052f6013363326d50cb99c6939814a4b8eb7b301
 ring_theory.ideal.quotient: Yes mathlib4#2412 bd9851ca476957ea4549eb19b40e7b5ade9428cc
 ring_theory.ideal.quotient_operations: No mathlib4#2757 e7f0ddbf65bd7181a85edb74b64bdc35ba4bdc74
 ring_theory.int.basic: 'No'
