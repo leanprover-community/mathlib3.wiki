@@ -8835,7 +8835,19 @@ data.zmod.defs:
     commit: 1126441d6bccf98c81214a0780c73d499f6721fe
     repo: leanprover-community/mathlib
 data.zmod.parity:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  - color: acff3f
+    name: easy
+  mathlib4_file: Mathlib/Data/ZMod/Parity.lean
+  mathlib4_pr: 2893
   ported: false
+  source:
+    commit: 048240e809f04e2bde02482ab44bc230744cc6c9
+    repo: leanprover-community/mathlib
 data.zmod.quotient:
   ported: false
 deprecated.group:
