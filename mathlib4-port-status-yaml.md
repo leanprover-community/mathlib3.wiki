@@ -7132,16 +7132,9 @@ data.multiset.sum:
     commit: 9003f28797c0664a49e4179487267c494477d853
     repo: leanprover-community/mathlib
 data.mv_polynomial.basic:
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Data/MvPolynomial/Basic.lean
-  mathlib4_pr: 2887
-  ported: false
+  mathlib4_pr: 2861
+  ported: true
   source:
     commit: 65902a4a1a39ff6fdfb657a35dde2579dbb4a155
     repo: leanprover-community/mathlib
