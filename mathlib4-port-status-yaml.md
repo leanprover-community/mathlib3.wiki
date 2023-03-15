@@ -7159,14 +7159,9 @@ data.mv_polynomial.comap:
 data.mv_polynomial.comm_ring:
   ported: false
 data.mv_polynomial.counit:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/MvPolynomial/Counit.lean
   mathlib4_pr: 2900
-  ported: false
+  ported: true
   source:
     commit: abb3121f210743a930dea73cd766d988079bdf8b
     repo: leanprover-community/mathlib
