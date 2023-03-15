@@ -138,14 +138,9 @@ algebra.algebra.tower:
     commit: 71150516f28d9826c7341f8815b31f7d8770c212
     repo: leanprover-community/mathlib
 algebra.algebra.unitization:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Algebra/Unitization.lean
   mathlib4_pr: 2892
-  ported: false
+  ported: true
   source:
     commit: 8f66240cab125b938b327d3850169d490cfbcdd8
     repo: leanprover-community/mathlib
@@ -409,14 +404,9 @@ algebra.char_p.basic:
 algebra.char_p.char_and_card:
   ported: false
 algebra.char_p.exp_char:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/CharP/ExpChar.lean
   mathlib4_pr: 2894
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
@@ -11969,10 +11959,10 @@ ring_theory.free_comm_ring:
   ported: false
 ring_theory.free_ring:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/FreeRing.lean
   mathlib4_pr: 2885
   ported: false
