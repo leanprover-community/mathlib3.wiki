@@ -7824,10 +7824,10 @@ data.polynomial.cancel_leads:
   comment:
     message: Relies on `compute_degree_le` tactic which is not yet implemented
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Polynomial/CancelLeads.lean
   mathlib4_pr: 2730
   ported: false
