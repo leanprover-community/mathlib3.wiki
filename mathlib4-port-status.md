@@ -1499,7 +1499,7 @@ data.mv_polynomial.basic: Yes mathlib4#2861 65902a4a1a39ff6fdfb657a35dde2579dbb4
 data.mv_polynomial.cardinal: 'No'
 data.mv_polynomial.comap: 'No'
 data.mv_polynomial.comm_ring: 'No'
-data.mv_polynomial.counit: 'No'
+data.mv_polynomial.counit: No mathlib4#2900 abb3121f210743a930dea73cd766d988079bdf8b
 data.mv_polynomial.derivation: 'No'
 data.mv_polynomial.equiv: 'No'
 data.mv_polynomial.expand: 'No'
