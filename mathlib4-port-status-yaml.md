@@ -5813,6 +5813,8 @@ data.finmap:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f9c109
+      name: needs-mathlib-SHA
     - color: D4C5F9
       name: mathlib3-pair
     num: 2359
