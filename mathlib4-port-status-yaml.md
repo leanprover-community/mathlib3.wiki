@@ -12711,6 +12711,9 @@ topology.algebra.nonarchimedean.bases:
 topology.algebra.nonarchimedean.basic:
   ported: false
 topology.algebra.open_subgroup:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   mathlib4_file: Mathlib/Topology/Algebra/OpenSubgroup.lean
   mathlib4_pr: 2889
   ported: false
