@@ -6529,6 +6529,11 @@ data.int.cast.basic:
 data.int.cast.defs:
   mathlib4_file: Mathlib/Data/Int/Cast/Defs.lean
   mathlib4_pr: 507
+  mathlib4_sync_prs:
+  - labels:
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2940
   ported: true
   source:
     commit: 99e8971dc62f1f7ecf693d75e75fbbabd55849de
