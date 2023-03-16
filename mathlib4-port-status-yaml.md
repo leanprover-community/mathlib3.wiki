@@ -12239,10 +12239,10 @@ ring_theory.polynomial.gauss_lemma:
   ported: false
 ring_theory.polynomial.opposites:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Polynomial/Opposites.lean
   mathlib4_pr: 2868
   ported: false
