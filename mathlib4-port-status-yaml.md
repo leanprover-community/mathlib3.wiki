@@ -11990,8 +11990,8 @@ ring_theory.adjoin_root:
   ported: false
 ring_theory.algebra_tower:
   labels:
-  - color: cc317c
-    name: help wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/AlgebraTower.lean
