@@ -7890,7 +7890,12 @@ data.polynomial.hasse_deriv:
     commit: a148d797a1094ab554ad4183a4ad6f130358ef64
     repo: leanprover-community/mathlib
 data.polynomial.identities:
-  ported: false
+  mathlib4_file: Mathlib/Data/Polynomial/Identities.lean
+  mathlib4_pr: 2914
+  ported: true
+  source:
+    commit: 4e1eeebe63ac6d44585297e89c6e7ee5cbda487a
+    repo: leanprover-community/mathlib
 data.polynomial.induction:
   mathlib4_file: Mathlib/Data/Polynomial/Induction.lean
   mathlib4_pr: 2628
@@ -12222,7 +12227,12 @@ ring_theory.polynomial.eisenstein.is_integral:
 ring_theory.polynomial.gauss_lemma:
   ported: false
 ring_theory.polynomial.opposites:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Polynomial/Opposites.lean
+  mathlib4_pr: 2868
+  ported: true
+  source:
+    commit: 63417e01fbc711beaf25fa73b6edb395c0cfddd0
+    repo: leanprover-community/mathlib
 ring_theory.polynomial.pochhammer:
   mathlib4_file: Mathlib/RingTheory/Polynomial/Pochhammer.lean
   mathlib4_pr: 2733
