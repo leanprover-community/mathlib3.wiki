@@ -1772,6 +1772,8 @@ algebra.order.nonneg.field:
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
+algebra.order.nonneg.floor:
+  ported: false
 algebra.order.nonneg.ring:
   comment:
     message: Blocked by difficult to diagnose timeout
