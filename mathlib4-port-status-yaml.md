@@ -4123,12 +4123,12 @@ category_theory.limits.shapes.concrete_category:
   ported: false
 category_theory.limits.shapes.diagonal:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Diagonal.lean
-  mathlib4_pr: 2917
+  mathlib4_pr: 2930
   ported: false
   source:
     commit: f6bab67886fb92c3e2f539cc90a83815f69a189d
@@ -4184,12 +4184,12 @@ category_theory.limits.shapes.images:
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.kernel_pair:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/KernelPair.lean
-  mathlib4_pr: 2917
+  mathlib4_pr: 2930
   ported: false
   source:
     commit: f6bab67886fb92c3e2f539cc90a83815f69a189d
@@ -4378,12 +4378,12 @@ category_theory.linear.yoneda:
   ported: false
 category_theory.localization.construction:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Localization/Construction.lean
-  mathlib4_pr: 2917
+  mathlib4_pr: 2930
   ported: false
   source:
     commit: 1a5e56f2166e4e9d0964c71f4273b1d39227678d
@@ -4391,7 +4391,17 @@ category_theory.localization.construction:
 category_theory.localization.opposite:
   ported: false
 category_theory.localization.predicate:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Localization/Predicate.lean
+  mathlib4_pr: 2930
   ported: false
+  source:
+    commit: 8efef279998820353694feb6ff5631ed0d309ecc
+    repo: leanprover-community/mathlib
 category_theory.monad.adjunction:
   ported: false
 category_theory.monad.algebra:
@@ -4524,12 +4534,12 @@ category_theory.monoidal.types:
   ported: false
 category_theory.morphism_property:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/MorphismProperty.lean
-  mathlib4_pr: 2917
+  mathlib4_pr: 2930
   ported: false
   source:
     commit: 7f963633766aaa3ebc8253100a5229dd463040c7
