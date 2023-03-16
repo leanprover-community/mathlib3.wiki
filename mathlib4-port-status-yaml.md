@@ -3542,8 +3542,8 @@ category_theory.elementwise:
   comment:
     message: blocked by missing elementwise tactic
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Elementwise.lean
