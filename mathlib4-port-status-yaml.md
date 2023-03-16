@@ -2986,6 +2986,8 @@ analysis.normed_space.pi_Lp:
   ported: false
 analysis.normed_space.pointwise:
   ported: false
+analysis.normed_space.quaternion_exponential:
+  ported: false
 analysis.normed_space.ray:
   ported: false
 analysis.normed_space.riesz_lemma:
