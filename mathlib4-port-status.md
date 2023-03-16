@@ -1738,7 +1738,7 @@ data.set.pointwise.smul: Yes mathlib4#1473 7b78d1776212a91ecc94cf601f83bdcc46b04
   Only minor fixes to to_additive required
 data.set.pointwise.support: Yes mathlib4#1915 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.set.prod: Yes mathlib4#1004 27f315c5591c84687852f816d8ef31fe103d03de
-data.set.semiring: Yes mathlib4#1535 27b54c47c3137250a521aa64e9f1db90be5f6a26
+data.set.semiring: Yes mathlib4#1535 62e8311c791f02c47451bf14aa2501048e7c2f33
 data.set.sigma: Yes mathlib4#982 2258b40dacd2942571c8ce136215350c702dc78f
 data.set_like.basic: Yes mathlib4#993 feb99064803fd3108e37c18b0f77d0a8344677a3
 data.set_like.fintype: Yes mathlib4#1727 1126441d6bccf98c81214a0780c73d499f6721fe
@@ -2102,8 +2102,9 @@ logic.embedding.basic: Yes mathlib4#700 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 logic.embedding.set: Yes mathlib4#986 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 logic.encodable.basic: Yes mathlib4#1517 7c523cb78f4153682c2929e3006c863bfef463d0
 logic.encodable.lattice: Yes mathlib4#1571 9003f28797c0664a49e4179487267c494477d853
-logic.equiv.array: No currently contains `d_array`s which I believe are not in Lean
-  4; maybe see `data.array.lemmas` above?
+logic.equiv.array: No mathlib4#1733 1126441d6bccf98c81214a0780c73d499f6721fe currently
+  contains `d_array`s which I believe are not in Lean 4; maybe see `data.array.lemmas`
+  above?
 logic.equiv.basic: Yes mathlib4#631 d2d8742b0c21426362a9dacebc6005db895ca963
 logic.equiv.defs: Yes mathlib4#550 c4658a649d216f57e99621708b09dcb3dcccbd23
 logic.equiv.embedding: Yes mathlib4#1021 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865

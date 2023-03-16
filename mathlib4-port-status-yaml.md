@@ -8636,18 +8636,9 @@ data.set.prod:
 data.set.semiring:
   mathlib4_file: Mathlib/Data/Set/Semiring.lean
   mathlib4_pr: 1535
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: acff3f
-      name: easy
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2912
   ported: true
   source:
-    commit: 27b54c47c3137250a521aa64e9f1db90be5f6a26
+    commit: 62e8311c791f02c47451bf14aa2501048e7c2f33
     repo: leanprover-community/mathlib
 data.set.sigma:
   mathlib4_file: Mathlib/Data/Set/Sigma.lean
@@ -10207,7 +10198,23 @@ logic.equiv.array:
   comment:
     message: currently contains `d_array`s which I believe are not in Lean 4; maybe
       see `data.array.lemmas` above?
+  labels:
+  - color: cc317c
+    name: help wanted
+  - color: e899cd
+    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: c5c5c5
+    name: please-adopt
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Logic/Equiv/Array.lean
+  mathlib4_pr: 1733
   ported: false
+  source:
+    commit: 1126441d6bccf98c81214a0780c73d499f6721fe
+    repo: leanprover-community/mathlib
 logic.equiv.basic:
   mathlib4_file: Mathlib/Logic/Equiv/Basic.lean
   mathlib4_pr: 631
