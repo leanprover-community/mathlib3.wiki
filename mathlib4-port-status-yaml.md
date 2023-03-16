@@ -9702,15 +9702,13 @@ linear_algebra.affine_space.affine_equiv:
   labels:
   - color: e899cd
     name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/AffineEquiv.lean
-  mathlib4_pr: 2869
+  mathlib4_pr: 2923
   ported: false
   source:
-    commit: 2705404e701abc6b3127da906f40bae062a169c9
+    commit: bd1fc183335ea95a9519a1630bcf901fe9326d83
     repo: leanprover-community/mathlib
 linear_algebra.affine_space.affine_map:
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/AffineMap.lean
@@ -9727,7 +9725,17 @@ linear_algebra.affine_space.affine_map:
     commit: 9003f28797c0664a49e4179487267c494477d853
     repo: leanprover-community/mathlib
 linear_algebra.affine_space.affine_subspace:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/AffineSubspace.lean
+  mathlib4_pr: 2923
   ported: false
+  source:
+    commit: b875cbb7f2aa2b4c685aaa2f99705689c95322ad
+    repo: leanprover-community/mathlib
 linear_algebra.affine_space.basic:
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/Basic.lean
   mathlib4_pr: 2165
