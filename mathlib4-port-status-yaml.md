@@ -1377,7 +1377,15 @@ algebra.monoid_algebra.degree:
 algebra.monoid_algebra.grading:
   ported: false
 algebra.monoid_algebra.no_zero_divisors:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/MonoidAlgebra/NoZeroDivisors.lean
+  mathlib4_pr: 2938
   ported: false
+  source:
+    commit: 3e067975886cf5801e597925328c335609511b1a
+    repo: leanprover-community/mathlib
 algebra.monoid_algebra.support:
   mathlib4_file: Mathlib/Algebra/MonoidAlgebra/Support.lean
   mathlib4_pr: 2720
