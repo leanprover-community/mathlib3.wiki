@@ -4125,6 +4125,8 @@ category_theory.limits.shapes.diagonal:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Diagonal.lean
@@ -4186,6 +4188,8 @@ category_theory.limits.shapes.kernel_pair:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/KernelPair.lean
@@ -4380,6 +4384,8 @@ category_theory.localization.construction:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Localization/Construction.lean
@@ -4394,6 +4400,8 @@ category_theory.localization.predicate:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Localization/Predicate.lean
@@ -4536,6 +4544,8 @@ category_theory.morphism_property:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/MorphismProperty.lean
@@ -9138,7 +9148,13 @@ geometry.euclidean.inversion:
   ported: false
 geometry.euclidean.monge_point:
   ported: false
-geometry.euclidean.sphere:
+geometry.euclidean.sphere.basic:
+  ported: false
+geometry.euclidean.sphere.power:
+  ported: false
+geometry.euclidean.sphere.ptolemy:
+  ported: false
+geometry.euclidean.sphere.second_inter:
   ported: false
 geometry.euclidean.triangle:
   ported: false
