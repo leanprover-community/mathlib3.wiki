@@ -3536,6 +3536,8 @@ category_theory.elementwise:
     name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Elementwise.lean
   mathlib4_pr: 2872
   ported: false
