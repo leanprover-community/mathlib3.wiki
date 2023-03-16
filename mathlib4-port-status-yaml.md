@@ -1378,6 +1378,8 @@ algebra.monoid_algebra.grading:
   ported: false
 algebra.monoid_algebra.no_zero_divisors:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/MonoidAlgebra/NoZeroDivisors.lean
@@ -4677,7 +4679,17 @@ category_theory.preadditive.left_exact:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 category_theory.preadditive.of_biproducts:
+  labels:
+  - color: cc317c
+    name: help wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Preadditive/OfBiproducts.lean
+  mathlib4_pr: 2939
   ported: false
+  source:
+    commit: 061ea99a5610cfc72c286aa930d3c1f47f74f3d0
+    repo: leanprover-community/mathlib
 category_theory.preadditive.opposite:
   ported: false
 category_theory.preadditive.projective:

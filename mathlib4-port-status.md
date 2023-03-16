@@ -1085,7 +1085,7 @@ category_theory.preadditive.hom_orthogonal: 'No'
 category_theory.preadditive.injective: 'No'
 category_theory.preadditive.injective_resolution: 'No'
 category_theory.preadditive.left_exact: Yes mathlib4#2853 70fd9563a21e7b963887c9360bd29b2393e6225a
-category_theory.preadditive.of_biproducts: 'No'
+category_theory.preadditive.of_biproducts: No mathlib4#2939 061ea99a5610cfc72c286aa930d3c1f47f74f3d0
 category_theory.preadditive.opposite: 'No'
 category_theory.preadditive.projective: 'No'
 category_theory.preadditive.projective_resolution: 'No'
