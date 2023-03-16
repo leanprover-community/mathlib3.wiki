@@ -466,6 +466,15 @@ algebra.char_zero.infinite:
 algebra.char_zero.lemmas:
   mathlib4_file: Mathlib/Algebra/CharZero/Lemmas.lean
   mathlib4_pr: 1164
+  mathlib4_sync_prs:
+  - labels:
+    - color: f9c109
+      name: needs-mathlib-SHA
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 2928
   ported: true
   source:
     commit: 9116dd6709f303dcf781632e15fdef382b0fc579
@@ -6457,6 +6466,15 @@ data.int.cast.defs:
 data.int.cast.field:
   mathlib4_file: Mathlib/Data/Int/Cast/Field.lean
   mathlib4_pr: 1016
+  mathlib4_sync_prs:
+  - labels:
+    - color: f9c109
+      name: needs-mathlib-SHA
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 2928
   ported: true
   source:
     commit: ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
@@ -6478,6 +6496,15 @@ data.int.cast.prod:
 data.int.char_zero:
   mathlib4_file: Mathlib/Data/Int/CharZero.lean
   mathlib4_pr: 1029
+  mathlib4_sync_prs:
+  - labels:
+    - color: f9c109
+      name: needs-mathlib-SHA
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 2928
   ported: true
   source:
     commit: ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
@@ -7263,6 +7290,15 @@ data.nat.cast.defs:
 data.nat.cast.field:
   mathlib4_file: Mathlib/Data/Nat/Cast/Field.lean
   mathlib4_pr: 1161
+  mathlib4_sync_prs:
+  - labels:
+    - color: f9c109
+      name: needs-mathlib-SHA
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 2928
   ported: true
   source:
     commit: 9116dd6709f303dcf781632e15fdef382b0fc579
