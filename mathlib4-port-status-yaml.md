@@ -10500,8 +10500,8 @@ logic.unique:
     repo: leanprover-community/mathlib
 measure_theory.card_measurable_space:
   labels:
-  - color: cc317c
-    name: help wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/CardMeasurableSpace.lean
