@@ -2830,7 +2830,7 @@ topology.hom.open: Yes mathlib4#2172 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 topology.homeomorph: Yes mathlib4#2004 3b267e70a936eebb21ab546f49a8df34dd300b25
 topology.homotopy.basic: Yes mathlib4#2825 11c53f174270aa43140c0b26dabce5fc4a253e80
 topology.homotopy.contractible: 'No'
-topology.homotopy.equiv: No mathlib4#2919 3d7987cda72abc473c7cdbbb075170e9ac620042
+topology.homotopy.equiv: Yes mathlib4#2919 3d7987cda72abc473c7cdbbb075170e9ac620042
 topology.homotopy.homotopy_group: 'No'
 topology.homotopy.path: 'No'
 topology.homotopy.product: 'No'

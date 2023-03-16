@@ -13231,14 +13231,9 @@ topology.homotopy.basic:
 topology.homotopy.contractible:
   ported: false
 topology.homotopy.equiv:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Homotopy/Equiv.lean
   mathlib4_pr: 2919
-  ported: false
+  ported: true
   source:
     commit: 3d7987cda72abc473c7cdbbb075170e9ac620042
     repo: leanprover-community/mathlib
