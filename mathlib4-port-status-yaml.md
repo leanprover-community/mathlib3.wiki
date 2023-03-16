@@ -13232,7 +13232,12 @@ topology.homotopy.basic:
 topology.homotopy.contractible:
   ported: false
 topology.homotopy.equiv:
+  mathlib4_file: Mathlib/Topology/Homotopy/Equiv.lean
+  mathlib4_pr: 2919
   ported: false
+  source:
+    commit: 3d7987cda72abc473c7cdbbb075170e9ac620042
+    repo: leanprover-community/mathlib
 topology.homotopy.homotopy_group:
   ported: false
 topology.homotopy.path:
