@@ -10910,6 +10910,8 @@ number_theory.modular_forms.basic:
   ported: false
 number_theory.modular_forms.congruence_subgroups:
   ported: false
+number_theory.modular_forms.jacobi_theta:
+  ported: false
 number_theory.modular_forms.slash_actions:
   ported: false
 number_theory.modular_forms.slash_invariant_forms:
