@@ -1616,7 +1616,7 @@ data.polynomial.eval: Yes mathlib4#2645 e064a7bf82ad94c3c17b5128bbd860d1ec34874e
 data.polynomial.expand: 'No'
 data.polynomial.field_division: 'No'
 data.polynomial.hasse_deriv: Yes mathlib4#2842 a148d797a1094ab554ad4183a4ad6f130358ef64
-data.polynomial.identities: No mathlib4#2914 4e1eeebe63ac6d44585297e89c6e7ee5cbda487a
+data.polynomial.identities: 'No'
 data.polynomial.induction: Yes mathlib4#2628 63417e01fbc711beaf25fa73b6edb395c0cfddd0
 data.polynomial.inductions: Yes mathlib4#2747 70fd9563a21e7b963887c9360bd29b2393e6225a
 data.polynomial.integral_normalization: Yes mathlib4#2833 6f401acf4faec3ab9ab13a42789c4f68064a61cd
@@ -2613,7 +2613,7 @@ ring_theory.polynomial.dickson: 'No'
 ring_theory.polynomial.eisenstein.basic: 'No'
 ring_theory.polynomial.eisenstein.is_integral: 'No'
 ring_theory.polynomial.gauss_lemma: 'No'
-ring_theory.polynomial.opposites: No mathlib4#2868 63417e01fbc711beaf25fa73b6edb395c0cfddd0
+ring_theory.polynomial.opposites: 'No'
 ring_theory.polynomial.pochhammer: Yes mathlib4#2733 53b216bcc1146df1c4a0a86877890ea9f1f01589
 ring_theory.polynomial.quotient: 'No'
 ring_theory.polynomial.rational_root: 'No'
