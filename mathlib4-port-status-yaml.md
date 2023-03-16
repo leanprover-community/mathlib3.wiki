@@ -1740,6 +1740,13 @@ algebra.order.monoid.units:
 algebra.order.monoid.with_top:
   mathlib4_file: Mathlib/Algebra/Order/Monoid/WithTop.lean
   mathlib4_pr: 902
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2929
   ported: true
   source:
     commit: afdb4fa3b32d41106a4a09b371ce549ad7958abd
@@ -1868,6 +1875,13 @@ algebra.order.ring.lemmas:
 algebra.order.ring.with_top:
   mathlib4_file: Mathlib/Algebra/Order/Ring/WithTop.lean
   mathlib4_pr: 976
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2929
   ported: true
   source:
     commit: afdb4fa3b32d41106a4a09b371ce549ad7958abd
@@ -11722,6 +11736,13 @@ order.semiconj_Sup:
 order.succ_pred.basic:
   mathlib4_file: Mathlib/Order/SuccPred/Basic.lean
   mathlib4_pr: 1233
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2929
   ported: true
   source:
     commit: 207cfac9fcd06138865b5d04f7091e46d9320432
@@ -11815,6 +11836,13 @@ order.well_founded_set:
 order.with_bot:
   mathlib4_file: Mathlib/Order/WithBot.lean
   mathlib4_pr: 777
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2929
   ported: true
   source:
     commit: afdb4fa3b32d41106a4a09b371ce549ad7958abd
