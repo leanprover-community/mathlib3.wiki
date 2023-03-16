@@ -8638,8 +8638,8 @@ data.set.semiring:
   mathlib4_pr: 1535
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: acff3f
       name: easy
     - color: D4C5F9
