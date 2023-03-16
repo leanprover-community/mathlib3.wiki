@@ -11819,6 +11819,8 @@ probability.kernel.basic:
   ported: false
 probability.kernel.composition:
   ported: false
+probability.kernel.invariance:
+  ported: false
 probability.martingale.basic:
   ported: false
 probability.martingale.borel_cantelli:
