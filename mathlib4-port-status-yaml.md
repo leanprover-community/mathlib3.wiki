@@ -12551,10 +12551,10 @@ ring_theory.unique_factorization_domain:
   ported: false
 ring_theory.valuation.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Valuation/Basic.lean
   mathlib4_pr: 2846
   ported: false
@@ -13176,10 +13176,10 @@ topology.algebra.valued_field:
   ported: false
 topology.algebra.with_zero_topology:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Algebra/WithZeroTopology.lean
   mathlib4_pr: 2703
   ported: false
