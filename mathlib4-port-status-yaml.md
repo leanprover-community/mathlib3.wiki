@@ -10623,6 +10623,9 @@ measure_theory.function.ae_eq_of_integral:
 measure_theory.function.ae_measurable_order:
   ported: false
 measure_theory.function.ae_measurable_sequence:
+  labels:
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/MeasureTheory/Function/AEMeasurableSequence.lean
   mathlib4_pr: 2358
   ported: false
