@@ -5747,7 +5747,12 @@ data.dfinsupp.order:
     commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
     repo: leanprover-community/mathlib
 data.dfinsupp.well_founded:
+  mathlib4_file: Mathlib/Data/Dfinsupp/WellFounded.lean
+  mathlib4_pr: 2944
   ported: false
+  source:
+    commit: e9b8651eb1ad354f4de6be35a38ef31efcd2cfaa
+    repo: leanprover-community/mathlib
 data.dlist.basic:
   mathlib4_file: Mathlib/Data/DList/Basic.lean
   mathlib4_pr: 616
@@ -8940,8 +8945,6 @@ data.vector3:
     name: awaiting-author
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Data/Vector3.lean
   mathlib4_pr: 1204
   ported: false
