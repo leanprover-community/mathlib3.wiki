@@ -2348,7 +2348,17 @@ algebra.symmetrized:
 algebra.triv_sq_zero_ext:
   comment:
     message: please wait for mathlib3#18488
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/TrivSqZeroExt.lean
+  mathlib4_pr: 2951
   ported: false
+  source:
+    commit: ce7e9d53d4bbc38065db3b595cd5bd73c323bc1d
+    repo: leanprover-community/mathlib
 algebra.tropical.basic:
   mathlib4_file: Mathlib/Algebra/Tropical/Basic.lean
   mathlib4_pr: 1165
@@ -6977,15 +6987,6 @@ data.list.of_fn:
     message: Would be nice to finish mathlib3#18192 first
   mathlib4_file: Mathlib/Data/List/OfFn.lean
   mathlib4_pr: 1630
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 1762
   ported: true
   source:
     commit: bf27744463e9620ca4e4ebe951fe83530ae6949b
