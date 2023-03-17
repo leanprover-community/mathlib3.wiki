@@ -1268,6 +1268,15 @@ algebra.module.algebra:
 algebra.module.basic:
   mathlib4_file: Mathlib/Algebra/Module/Basic.lean
   mathlib4_pr: 1169
+  mathlib4_sync_prs:
+  - labels:
+    - color: f9d0c4
+      name: awaiting-author
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 2926
   ported: true
   source:
     commit: 966e0cf0685c9cedf8a3283ac69eef4d5f2eaca2
@@ -2022,6 +2031,15 @@ algebra.pempty_instances:
 algebra.periodic:
   mathlib4_file: Mathlib/Algebra/Periodic.lean
   mathlib4_pr: 1963
+  mathlib4_sync_prs:
+  - labels:
+    - color: f9d0c4
+      name: awaiting-author
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 2926
   ported: true
   source:
     commit: 2196ab363eb097c008d4497125e0dde23fb36db2
@@ -2260,6 +2278,15 @@ algebra.squarefree:
 algebra.star.basic:
   mathlib4_file: Mathlib/Algebra/Star/Basic.lean
   mathlib4_pr: 1331
+  mathlib4_sync_prs:
+  - labels:
+    - color: f9d0c4
+      name: awaiting-author
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 2926
   ported: true
   source:
     commit: 44b58b42794e5abe2bf86397c38e26b587e07e59
@@ -2278,6 +2305,15 @@ algebra.star.free:
 algebra.star.module:
   mathlib4_file: Mathlib/Algebra/Star/Module.lean
   mathlib4_pr: 2441
+  mathlib4_sync_prs:
+  - labels:
+    - color: f9d0c4
+      name: awaiting-author
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 2926
   ported: true
   source:
     commit: 09d7fe375d1f63d17cf6b2aa4b413ab3e6ec49df
@@ -2292,6 +2328,15 @@ algebra.star.pi:
 algebra.star.pointwise:
   mathlib4_file: Mathlib/Algebra/Star/Pointwise.lean
   mathlib4_pr: 1749
+  mathlib4_sync_prs:
+  - labels:
+    - color: f9d0c4
+      name: awaiting-author
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 2926
   ported: true
   source:
     commit: 2445c98ae4b87eabebdde552593519b9b6dc350c
@@ -9886,16 +9931,9 @@ linear_algebra.affine_space.affine_equiv:
 linear_algebra.affine_space.affine_map:
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/AffineMap.lean
   mathlib4_pr: 2570
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2899
   ported: true
   source:
-    commit: 9003f28797c0664a49e4179487267c494477d853
+    commit: bd1fc183335ea95a9519a1630bcf901fe9326d83
     repo: leanprover-community/mathlib
 linear_algebra.affine_space.affine_subspace:
   labels:
