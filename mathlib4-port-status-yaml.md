@@ -12912,7 +12912,7 @@ topology.algebra.open_subgroup:
   mathlib4_pr: 2889
   ported: false
   source:
-    commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
+    commit: 83f81aea33931a1edb94ce0f32b9a5d484de6978
     repo: leanprover-community/mathlib
 topology.algebra.order.archimedean:
   mathlib4_file: Mathlib/Topology/Algebra/Order/Archimedean.lean
