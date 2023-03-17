@@ -8308,6 +8308,13 @@ data.rat.meta_defs:
 data.rat.nnrat:
   mathlib4_file: Mathlib/Data/Rat/NNRat.lean
   mathlib4_pr: 2392
+  mathlib4_sync_prs:
+  - labels:
+    - color: bfd4f2
+      name: delegated
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2911
   ported: true
   source:
     commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
@@ -8425,6 +8432,13 @@ data.real.irrational:
 data.real.nnreal:
   mathlib4_file: Mathlib/Data/Real/NNReal.lean
   mathlib4_pr: 2234
+  mathlib4_sync_prs:
+  - labels:
+    - color: bfd4f2
+      name: delegated
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2911
   ported: true
   source:
     commit: b2ff9a3d7a15fd5b0f060b135421d6a89a999c2f
