@@ -4679,8 +4679,6 @@ category_theory.preadditive.left_exact:
     repo: leanprover-community/mathlib
 category_theory.preadditive.of_biproducts:
   labels:
-  - color: cc317c
-    name: help wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/OfBiproducts.lean
