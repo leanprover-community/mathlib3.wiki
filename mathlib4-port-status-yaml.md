@@ -3595,10 +3595,10 @@ category_theory.elementwise:
   comment:
     message: blocked by missing elementwise tactic
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Elementwise.lean
   mathlib4_pr: 2872
   ported: false
@@ -12174,6 +12174,8 @@ ring_theory.finiteness:
   labels:
   - color: 006B75
     name: mathlib-port
+  - color: 7C619C
+    name: eta-experiment
   mathlib4_file: Mathlib/RingTheory/Finiteness.lean
   mathlib4_pr: 2811
   ported: false
