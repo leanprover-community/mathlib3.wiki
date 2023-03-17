@@ -404,7 +404,7 @@ algebra.periodic: Yes mathlib4#1963 2196ab363eb097c008d4497125e0dde23fb36db2
 algebra.polynomial.big_operators: Yes mathlib4#2750 47adfab39a11a072db552f47594bf8ed2cf8a722
 algebra.polynomial.group_ring_action: Yes mathlib4#2863 afad8e438d03f9d89da2914aa06cb4964ba87a18
 algebra.punit_instances: Yes mathlib4#1319 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
-algebra.quadratic_discriminant: 'No'
+algebra.quadratic_discriminant: No mathlib4#2964 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 algebra.quandle: Yes mathlib4#1817 28aa996fc6fb4317f0083c4e6daf79878d81be33
 algebra.quaternion: No please wait for mathlib3#18349
 algebra.quaternion_basis: 'No'

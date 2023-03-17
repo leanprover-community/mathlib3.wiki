@@ -2017,7 +2017,12 @@ algebra.punit_instances:
     commit: 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
     repo: leanprover-community/mathlib
 algebra.quadratic_discriminant:
+  mathlib4_file: Mathlib/Algebra/QuadraticDiscriminant.lean
+  mathlib4_pr: 2964
   ported: false
+  source:
+    commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
+    repo: leanprover-community/mathlib
 algebra.quandle:
   mathlib4_file: Mathlib/Algebra/Quandle.lean
   mathlib4_pr: 1817
