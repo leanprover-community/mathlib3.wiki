@@ -174,6 +174,7 @@ algebra.field.basic: Yes mathlib4#975 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 algebra.field.defs: Yes mathlib4#668 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 algebra.field.opposite: Yes mathlib4#1049 aba57d4d3dae35460225919dcd82fe91355162f9
 algebra.field.power: Yes mathlib4#1305 1e05171a5e8cf18d98d9cf7b207540acb044acae
+algebra.field.ulift: 'No'
 algebra.free: Yes mathlib4#1353 6d0adfa76594f304b4650d098273d4366edeb61b
 algebra.free_algebra: No mathlib4#2905 6623e6af705e97002a9054c1c05a980180276fc1
 algebra.free_monoid.basic: Yes mathlib4#1443 dd71334db81d0bd444af1ee339a29298bef40734

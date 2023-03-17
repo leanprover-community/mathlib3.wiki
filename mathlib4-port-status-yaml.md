@@ -627,6 +627,8 @@ algebra.field.power:
   source:
     commit: 1e05171a5e8cf18d98d9cf7b207540acb044acae
     repo: leanprover-community/mathlib
+algebra.field.ulift:
+  ported: false
 algebra.free:
   mathlib4_file: Mathlib/Algebra/Free.lean
   mathlib4_pr: 1353
