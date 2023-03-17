@@ -2367,10 +2367,10 @@ algebra.symmetrized:
   ported: false
 algebra.triv_sq_zero_ext:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/TrivSqZeroExt.lean
   mathlib4_pr: 2951
   ported: false
@@ -12124,10 +12124,10 @@ ring_theory.coprime.basic:
     repo: leanprover-community/mathlib
 ring_theory.coprime.ideal:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Coprime/Ideal.lean
   mathlib4_pr: 2903
   ported: false
