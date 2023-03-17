@@ -175,18 +175,9 @@ algebra.big_operators.associated:
 algebra.big_operators.basic:
   mathlib4_file: Mathlib/Algebra/BigOperators/Basic.lean
   mathlib4_pr: 1628
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2025
   ported: true
   source:
-    commit: 47adfab39a11a072db552f47594bf8ed2cf8a722
+    commit: 6c5f73fd6f6cc83122788a80a27cdd54663609f4
     repo: leanprover-community/mathlib
 algebra.big_operators.fin:
   mathlib4_file: Mathlib/Algebra/BigOperators/Fin.lean
@@ -226,18 +217,9 @@ algebra.big_operators.intervals:
 algebra.big_operators.multiset.basic:
   mathlib4_file: Mathlib/Algebra/BigOperators/Multiset/Basic.lean
   mathlib4_pr: 1526
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2025
   ported: true
   source:
-    commit: 47adfab39a11a072db552f47594bf8ed2cf8a722
+    commit: 6c5f73fd6f6cc83122788a80a27cdd54663609f4
     repo: leanprover-community/mathlib
 algebra.big_operators.multiset.lemmas:
   mathlib4_file: Mathlib/Algebra/BigOperators/Multiset/Lemmas.lean
@@ -4367,10 +4349,10 @@ category_theory.limits.shapes.types:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Types.lean
   mathlib4_pr: 2809
   ported: false
@@ -9612,10 +9594,10 @@ group_theory.perm.basic:
     repo: leanprover-community/mathlib
 group_theory.perm.cycle.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/GroupTheory/Perm/Cycle/Basic.lean
   mathlib4_pr: 2528
   ported: false
@@ -12972,10 +12954,10 @@ topology.algebra.nonarchimedean.bases:
   ported: false
 topology.algebra.nonarchimedean.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Algebra/Nonarchimedean/Basic.lean
   mathlib4_pr: 2958
   ported: false

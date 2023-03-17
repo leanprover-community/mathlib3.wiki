@@ -60,12 +60,12 @@ algebra.algebra.unitization: Yes mathlib4#2892 8f66240cab125b938b327d3850169d490
 algebra.algebraic_card: 'No'
 algebra.associated: Yes mathlib4#1098 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
 algebra.big_operators.associated: Yes mathlib4#1943 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-algebra.big_operators.basic: Yes mathlib4#1628 47adfab39a11a072db552f47594bf8ed2cf8a722
+algebra.big_operators.basic: Yes mathlib4#1628 6c5f73fd6f6cc83122788a80a27cdd54663609f4
 algebra.big_operators.fin: Yes mathlib4#1848 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 algebra.big_operators.finprod: Yes mathlib4#1766 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 algebra.big_operators.finsupp: Yes mathlib4#1900 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.big_operators.intervals: Yes mathlib4#1901 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-algebra.big_operators.multiset.basic: Yes mathlib4#1526 47adfab39a11a072db552f47594bf8ed2cf8a722
+algebra.big_operators.multiset.basic: Yes mathlib4#1526 6c5f73fd6f6cc83122788a80a27cdd54663609f4
 algebra.big_operators.multiset.lemmas: Yes mathlib4#1536 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 algebra.big_operators.nat_antidiagonal: Yes mathlib4#1656 008205aa645b3f194c1da47025c5f110c8406eab
 algebra.big_operators.norm_num: 'No'
