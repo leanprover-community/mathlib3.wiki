@@ -4186,6 +4186,8 @@ category_theory.limits.shapes.diagonal:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Diagonal.lean
@@ -4247,6 +4249,8 @@ category_theory.limits.shapes.kernel_pair:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/KernelPair.lean
@@ -4441,6 +4445,8 @@ category_theory.localization.construction:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Localization/Construction.lean
@@ -4453,6 +4459,8 @@ category_theory.localization.opposite:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Localization/Opposite.lean
@@ -4465,6 +4473,8 @@ category_theory.localization.predicate:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Localization/Predicate.lean
@@ -4607,6 +4617,8 @@ category_theory.morphism_property:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/MorphismProperty.lean
@@ -4717,10 +4729,10 @@ category_theory.preadditive.left_exact:
     repo: leanprover-community/mathlib
 category_theory.preadditive.of_biproducts:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/OfBiproducts.lean
   mathlib4_pr: 2939
   ported: false
