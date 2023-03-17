@@ -316,7 +316,7 @@ algebra.module.ulift: Yes mathlib4#1880 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.monoid_algebra.basic: Yes mathlib4#2589 6623e6af705e97002a9054c1c05a980180276fc1
 algebra.monoid_algebra.degree: Yes mathlib4#2918 f694c7dead66f5d4c80f446c796a5aad14707f0e
 algebra.monoid_algebra.grading: 'No'
-algebra.monoid_algebra.no_zero_divisors: No mathlib4#2938 3e067975886cf5801e597925328c335609511b1a
+algebra.monoid_algebra.no_zero_divisors: Yes mathlib4#2938 3e067975886cf5801e597925328c335609511b1a
 algebra.monoid_algebra.support: Yes mathlib4#2720 16749fc4661828cba18cd0f4e3c5eb66a8e80598
 algebra.monoid_algebra.to_direct_sum: 'No'
 algebra.ne_zero: Yes mathlib4#557 f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
@@ -1086,7 +1086,7 @@ category_theory.preadditive.hom_orthogonal: 'No'
 category_theory.preadditive.injective: 'No'
 category_theory.preadditive.injective_resolution: 'No'
 category_theory.preadditive.left_exact: Yes mathlib4#2853 70fd9563a21e7b963887c9360bd29b2393e6225a
-category_theory.preadditive.of_biproducts: No mathlib4#2939 061ea99a5610cfc72c286aa930d3c1f47f74f3d0
+category_theory.preadditive.of_biproducts: Yes mathlib4#2939 061ea99a5610cfc72c286aa930d3c1f47f74f3d0
 category_theory.preadditive.opposite: 'No'
 category_theory.preadditive.projective: 'No'
 category_theory.preadditive.projective_resolution: 'No'
@@ -2750,7 +2750,7 @@ topology.algebra.mul_action: Yes mathlib4#2013 d90e4e186f1d18e375dcd4e5b5f6364b0
 topology.algebra.nonarchimedean.adic_topology: 'No'
 topology.algebra.nonarchimedean.bases: 'No'
 topology.algebra.nonarchimedean.basic: 'No'
-topology.algebra.open_subgroup: No mathlib4#2889 83f81aea33931a1edb94ce0f32b9a5d484de6978
+topology.algebra.open_subgroup: Yes mathlib4#2889 83f81aea33931a1edb94ce0f32b9a5d484de6978
 topology.algebra.order.archimedean: Yes mathlib4#2083 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.order.compact: Yes mathlib4#2089 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.order.extend_from: Yes mathlib4#2128 0a0ec35061ed9960bf0e7ffb0335f44447b58977
@@ -2901,7 +2901,7 @@ topology.nhds_set: Yes mathlib4#1875 f2ce6086713c78a7f880485f7917ea547a215982
 topology.noetherian_space: Yes mathlib4#2219 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.omega_complete_partial_order: Yes mathlib4#2034 2705404e701abc6b3127da906f40bae062a169c9
 topology.order: Yes mathlib4#1843 bcfa726826abd57587355b4b5b7e78ad6527b7e4
-topology.order.basic: Yes mathlib4#2052 b363547b3113d350d053abdf2884e9850a56b205
+topology.order.basic: Yes mathlib4#2052 c985ae9840e06836a71db38de372f20acb49b790
 topology.order.hom.basic: Yes mathlib4#2138 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 topology.order.hom.esakia: 'No'
 topology.order.lattice: Yes mathlib4#2129 0a0ec35061ed9960bf0e7ffb0335f44447b58977

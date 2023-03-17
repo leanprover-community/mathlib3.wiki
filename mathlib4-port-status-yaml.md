@@ -1400,14 +1400,9 @@ algebra.monoid_algebra.degree:
 algebra.monoid_algebra.grading:
   ported: false
 algebra.monoid_algebra.no_zero_divisors:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/MonoidAlgebra/NoZeroDivisors.lean
   mathlib4_pr: 2938
-  ported: false
+  ported: true
   source:
     commit: 3e067975886cf5801e597925328c335609511b1a
     repo: leanprover-community/mathlib
@@ -4720,14 +4715,9 @@ category_theory.preadditive.left_exact:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 category_theory.preadditive.of_biproducts:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/OfBiproducts.lean
   mathlib4_pr: 2939
-  ported: false
+  ported: true
   source:
     commit: 061ea99a5610cfc72c286aa930d3c1f47f74f3d0
     repo: leanprover-community/mathlib
@@ -12971,14 +12961,9 @@ topology.algebra.nonarchimedean.bases:
 topology.algebra.nonarchimedean.basic:
   ported: false
 topology.algebra.open_subgroup:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Algebra/OpenSubgroup.lean
   mathlib4_pr: 2889
-  ported: false
+  ported: true
   source:
     commit: 83f81aea33931a1edb94ce0f32b9a5d484de6978
     repo: leanprover-community/mathlib
@@ -13746,7 +13731,7 @@ topology.order.basic:
   mathlib4_pr: 2052
   ported: true
   source:
-    commit: b363547b3113d350d053abdf2884e9850a56b205
+    commit: c985ae9840e06836a71db38de372f20acb49b790
     repo: leanprover-community/mathlib
 topology.order.hom.basic:
   mathlib4_file: Mathlib/Topology/Order/Hom/Basic.lean
