@@ -533,6 +533,8 @@ algebra.direct_sum.ring:
     name: please-adopt
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Algebra/DirectSum/Ring.lean
   mathlib4_pr: 1968
   ported: false
