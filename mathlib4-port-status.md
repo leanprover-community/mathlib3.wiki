@@ -1509,7 +1509,7 @@ data.mv_polynomial.derivation: 'No'
 data.mv_polynomial.equiv: 'No'
 data.mv_polynomial.expand: 'No'
 data.mv_polynomial.funext: 'No'
-data.mv_polynomial.invertible: 'No'
+data.mv_polynomial.invertible: No mathlib4#2963 f6c030fea3c2809bb489bc8901f307bf6b4bf0c0
 data.mv_polynomial.monad: No mathlib4#2887 9532aeba3ad43fb4dfc0ed02eea0b7a13d890813
 data.mv_polynomial.pderiv: 'No'
 data.mv_polynomial.rename: Yes mathlib4#2886 eabc6192c84ccce3936a8577a987b80b95ba75f6
