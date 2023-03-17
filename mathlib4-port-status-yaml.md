@@ -840,6 +840,11 @@ algebra.group.type_tags:
 algebra.group.ulift:
   mathlib4_file: Mathlib/Algebra/Group/ULift.lean
   mathlib4_pr: 906
+  mathlib4_sync_prs:
+  - labels:
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2911
   ported: true
   source:
     commit: 655994e298904d7e5bbd1e18c95defd7b543eb94
@@ -1788,6 +1793,11 @@ algebra.order.monoid.with_zero.defs:
 algebra.order.nonneg.field:
   mathlib4_file: Mathlib/Algebra/Order/Nonneg/Field.lean
   mathlib4_pr: 2200
+  mathlib4_sync_prs:
+  - labels:
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2911
   ported: true
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
