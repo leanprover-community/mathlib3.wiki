@@ -2006,7 +2006,7 @@ linear_algebra.determinant: 'No'
 linear_algebra.dfinsupp: Yes mathlib4#2550 a148d797a1094ab554ad4183a4ad6f130358ef64
 linear_algebra.dimension: 'No'
 linear_algebra.direct_sum.finsupp: 'No'
-linear_algebra.direct_sum.tensor_product: No please wait for mathlib3#18514
+linear_algebra.direct_sum.tensor_product: 'No'
 linear_algebra.dual: 'No'
 linear_algebra.eigenspace: 'No'
 linear_algebra.exterior_algebra.basic: 'No'

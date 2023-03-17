@@ -10029,8 +10029,6 @@ linear_algebra.dimension:
 linear_algebra.direct_sum.finsupp:
   ported: false
 linear_algebra.direct_sum.tensor_product:
-  comment:
-    message: please wait for mathlib3#18514
   ported: false
 linear_algebra.dual:
   ported: false
