@@ -1270,8 +1270,8 @@ algebra.module.basic:
   mathlib4_pr: 1169
   mathlib4_sync_prs:
   - labels:
-    - color: f9d0c4
-      name: awaiting-author
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
@@ -2033,8 +2033,8 @@ algebra.periodic:
   mathlib4_pr: 1963
   mathlib4_sync_prs:
   - labels:
-    - color: f9d0c4
-      name: awaiting-author
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
@@ -2280,8 +2280,8 @@ algebra.star.basic:
   mathlib4_pr: 1331
   mathlib4_sync_prs:
   - labels:
-    - color: f9d0c4
-      name: awaiting-author
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
@@ -2307,8 +2307,8 @@ algebra.star.module:
   mathlib4_pr: 2441
   mathlib4_sync_prs:
   - labels:
-    - color: f9d0c4
-      name: awaiting-author
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
@@ -2330,8 +2330,8 @@ algebra.star.pointwise:
   mathlib4_pr: 1749
   mathlib4_sync_prs:
   - labels:
-    - color: f9d0c4
-      name: awaiting-author
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
@@ -2352,6 +2352,14 @@ algebra.star.self_adjoint:
   mathlib4_file: Mathlib/Algebra/Star/SelfAdjoint.lean
   mathlib4_pr: 1860
   mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 2926
   - labels:
     - color: f9d0c4
       name: awaiting-author
@@ -2395,8 +2403,6 @@ algebra.support:
 algebra.symmetrized:
   ported: false
 algebra.triv_sq_zero_ext:
-  comment:
-    message: please wait for mathlib3#18488
   labels:
   - color: ffee44
     name: awaiting-review
