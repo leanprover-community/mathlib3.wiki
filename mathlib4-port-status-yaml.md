@@ -12111,8 +12111,6 @@ ring_theory.finite_type:
   ported: false
 ring_theory.finiteness:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Finiteness.lean
