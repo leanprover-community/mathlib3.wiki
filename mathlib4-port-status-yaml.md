@@ -181,6 +181,8 @@ algebra.big_operators.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 2025
   ported: true
   source:
@@ -230,6 +232,8 @@ algebra.big_operators.multiset.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 2025
   ported: true
   source:
@@ -1397,10 +1401,10 @@ algebra.monoid_algebra.grading:
   ported: false
 algebra.monoid_algebra.no_zero_divisors:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/MonoidAlgebra/NoZeroDivisors.lean
   mathlib4_pr: 2938
   ported: false
@@ -12952,10 +12956,10 @@ topology.algebra.nonarchimedean.basic:
   ported: false
 topology.algebra.open_subgroup:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Algebra/OpenSubgroup.lean
   mathlib4_pr: 2889
   ported: false
