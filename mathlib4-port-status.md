@@ -2597,7 +2597,7 @@ ring_theory.localization.norm: 'No'
 ring_theory.localization.num_denom: 'No'
 ring_theory.localization.submodule: 'No'
 ring_theory.matrix_algebra: 'No'
-ring_theory.multiplicity: 'No'
+ring_theory.multiplicity: No mathlib4#2962 ceb887ddf3344dab425292e497fa2af91498437c
 ring_theory.mv_polynomial.basic: 'No'
 ring_theory.mv_polynomial.homogeneous: 'No'
 ring_theory.mv_polynomial.symmetric: 'No'

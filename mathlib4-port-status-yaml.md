@@ -6574,6 +6574,10 @@ data.int.cast.defs:
   mathlib4_pr: 507
   mathlib4_sync_prs:
   - labels:
+    - color: e899cd
+      name: WIP
+    - color: f9d0c4
+      name: awaiting-author
     - color: D4C5F9
       name: mathlib3-pair
     num: 2940
@@ -7371,8 +7375,8 @@ data.mv_polynomial.supported:
   ported: false
 data.mv_polynomial.variables:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/MvPolynomial/Variables.lean
@@ -12354,7 +12358,15 @@ ring_theory.localization.submodule:
 ring_theory.matrix_algebra:
   ported: false
 ring_theory.multiplicity:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Multiplicity.lean
+  mathlib4_pr: 2962
   ported: false
+  source:
+    commit: ceb887ddf3344dab425292e497fa2af91498437c
+    repo: leanprover-community/mathlib
 ring_theory.mv_polynomial.basic:
   ported: false
 ring_theory.mv_polynomial.homogeneous:
