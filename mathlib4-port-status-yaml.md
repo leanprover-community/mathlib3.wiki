@@ -12910,6 +12910,11 @@ topology.algebra.nonarchimedean.bases:
 topology.algebra.nonarchimedean.basic:
   ported: false
 topology.algebra.open_subgroup:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Topology/Algebra/OpenSubgroup.lean
   mathlib4_pr: 2889
   ported: false
