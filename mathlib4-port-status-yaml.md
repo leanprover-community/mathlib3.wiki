@@ -179,6 +179,8 @@ algebra.big_operators.basic:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2025
@@ -228,6 +230,8 @@ algebra.big_operators.multiset.basic:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2025
@@ -626,19 +630,7 @@ algebra.field.power:
     commit: 1e05171a5e8cf18d98d9cf7b207540acb044acae
     repo: leanprover-community/mathlib
 algebra.field.ulift:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 06e039
-    name: ready-to-merge
-  - color: D4C5F9
-    name: mathlib3-pair
-  mathlib4_file: Mathlib/Algebra/Field/ULift.lean
-  mathlib4_pr: 2911
   ported: false
-  source:
-    commit: 13e18cfa070ea337ea960176414f5ae3a1534aae
-    repo: leanprover-community/mathlib
 algebra.free:
   mathlib4_file: Mathlib/Algebra/Free.lean
   mathlib4_pr: 1353
@@ -842,15 +834,6 @@ algebra.group.type_tags:
 algebra.group.ulift:
   mathlib4_file: Mathlib/Algebra/Group/ULift.lean
   mathlib4_pr: 906
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2911
   ported: true
   source:
     commit: 655994e298904d7e5bbd1e18c95defd7b543eb94
@@ -1803,33 +1786,12 @@ algebra.order.monoid.with_zero.defs:
 algebra.order.nonneg.field:
   mathlib4_file: Mathlib/Algebra/Order/Nonneg/Field.lean
   mathlib4_pr: 2200
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2911
   ported: true
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
 algebra.order.nonneg.floor:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 06e039
-    name: ready-to-merge
-  - color: D4C5F9
-    name: mathlib3-pair
-  mathlib4_file: Mathlib/Algebra/Order/Nonneg/Floor.lean
-  mathlib4_pr: 2911
   ported: false
-  source:
-    commit: b3f4f007a962e3787aa0f3b5c7942a1317f7d88e
-    repo: leanprover-community/mathlib
 algebra.order.nonneg.ring:
   comment:
     message: Blocked by difficult to diagnose timeout
@@ -2242,15 +2204,6 @@ algebra.ring.semiconj:
 algebra.ring.ulift:
   mathlib4_file: Mathlib/Algebra/Ring/ULift.lean
   mathlib4_pr: 1240
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2911
   ported: true
   source:
     commit: 207cfac9fcd06138865b5d04f7091e46d9320432
@@ -7344,6 +7297,15 @@ data.multiset.sum:
 data.mv_polynomial.basic:
   mathlib4_file: Mathlib/Data/MvPolynomial/Basic.lean
   mathlib4_pr: 2861
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 2954
   ported: true
   source:
     commit: 65902a4a1a39ff6fdfb657a35dde2579dbb4a155
@@ -8355,15 +8317,6 @@ data.rat.meta_defs:
 data.rat.nnrat:
   mathlib4_file: Mathlib/Data/Rat/NNRat.lean
   mathlib4_pr: 2392
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2911
   ported: true
   source:
     commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
@@ -8481,15 +8434,6 @@ data.real.irrational:
 data.real.nnreal:
   mathlib4_file: Mathlib/Data/Real/NNReal.lean
   mathlib4_pr: 2234
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2911
   ported: true
   source:
     commit: b2ff9a3d7a15fd5b0f060b135421d6a89a999c2f
@@ -12159,8 +12103,8 @@ ring_theory.coprime.basic:
     repo: leanprover-community/mathlib
 ring_theory.coprime.ideal:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Coprime/Ideal.lean
@@ -12216,10 +12160,10 @@ ring_theory.finite_type:
   ported: false
 ring_theory.finiteness:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: 7C619C
-    name: eta-experiment
   mathlib4_file: Mathlib/RingTheory/Finiteness.lean
   mathlib4_pr: 2811
   ported: false
