@@ -7739,7 +7739,7 @@ data.num.lemmas:
   mathlib4_pr: 2800
   ported: false
   source:
-    commit: 7ac96dea0572f31067e9e35bebbecef7fa3fa91a
+    commit: 2196ab363eb097c008d4497125e0dde23fb36db2
     repo: leanprover-community/mathlib
 data.num.prime:
   ported: false
