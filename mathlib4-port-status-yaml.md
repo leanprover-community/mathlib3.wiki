@@ -8107,8 +8107,8 @@ data.polynomial.integral_normalization:
     repo: leanprover-community/mathlib
 data.polynomial.laurent:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Polynomial/Laurent.lean
