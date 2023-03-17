@@ -3539,8 +3539,6 @@ category_theory.concrete_category.bundled:
     repo: leanprover-community/mathlib
 category_theory.concrete_category.bundled_hom:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
@@ -12973,7 +12971,17 @@ topology.algebra.nonarchimedean.adic_topology:
 topology.algebra.nonarchimedean.bases:
   ported: false
 topology.algebra.nonarchimedean.basic:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Algebra/Nonarchimedean/Basic.lean
+  mathlib4_pr: 2958
   ported: false
+  source:
+    commit: 83f81aea33931a1edb94ce0f32b9a5d484de6978
+    repo: leanprover-community/mathlib
 topology.algebra.open_subgroup:
   mathlib4_file: Mathlib/Topology/Algebra/OpenSubgroup.lean
   mathlib4_pr: 2889

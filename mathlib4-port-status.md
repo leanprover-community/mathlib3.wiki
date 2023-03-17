@@ -2749,7 +2749,7 @@ topology.algebra.monoid: Yes mathlib4#2245 dc6c365e751e34d100e80fe6e314c3c3e0fd2
 topology.algebra.mul_action: Yes mathlib4#2013 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 topology.algebra.nonarchimedean.adic_topology: 'No'
 topology.algebra.nonarchimedean.bases: 'No'
-topology.algebra.nonarchimedean.basic: 'No'
+topology.algebra.nonarchimedean.basic: No mathlib4#2958 83f81aea33931a1edb94ce0f32b9a5d484de6978
 topology.algebra.open_subgroup: Yes mathlib4#2889 83f81aea33931a1edb94ce0f32b9a5d484de6978
 topology.algebra.order.archimedean: Yes mathlib4#2083 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.order.compact: Yes mathlib4#2089 4c19a16e4b705bf135cf9a80ac18fcc99c438514
