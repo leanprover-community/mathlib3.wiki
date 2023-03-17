@@ -538,10 +538,10 @@ algebra.direct_sum.internal:
   ported: false
 algebra.direct_sum.module:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/DirectSum/Module.lean
   mathlib4_pr: 2596
   ported: false
@@ -10592,10 +10592,10 @@ logic.unique:
     repo: leanprover-community/mathlib
 measure_theory.card_measurable_space:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/CardMeasurableSpace.lean
   mathlib4_pr: 2516
   ported: false
@@ -12086,10 +12086,10 @@ ring_theory.adjoin_root:
   ported: false
 ring_theory.algebra_tower:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/AlgebraTower.lean
   mathlib4_pr: 2586
   ported: false
