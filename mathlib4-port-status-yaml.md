@@ -7105,7 +7105,19 @@ data.list.zip:
 data.matrix.basic:
   comment:
     message: Likely to be annoying without leanprover/lean4#2042
+  labels:
+  - color: cc317c
+    name: help wanted
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Matrix/Basic.lean
+  mathlib4_pr: 2960
   ported: false
+  source:
+    commit: 21e3562c5e12d846c7def5eff8cdbc520d7d4936
+    repo: leanprover-community/mathlib
 data.matrix.basis:
   ported: false
 data.matrix.block:
@@ -7358,7 +7370,17 @@ data.mv_polynomial.rename:
 data.mv_polynomial.supported:
   ported: false
 data.mv_polynomial.variables:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/MvPolynomial/Variables.lean
+  mathlib4_pr: 2961
   ported: false
+  source:
+    commit: 5120cf49cb659e2499edd7e4d336a04efd598f2f
+    repo: leanprover-community/mathlib
 data.nat.basic:
   mathlib4_file: Mathlib/Data/Nat/Basic.lean
   mathlib4_pr: null

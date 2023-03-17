@@ -1465,7 +1465,8 @@ data.list.sort: Yes mathlib4#1632 f694c7dead66f5d4c80f446c796a5aad14707f0e
 data.list.sublists: Yes mathlib4#1494 ccad6d5093bd2f5c6ca621fc74674cce51355af6
 data.list.tfae: Yes mathlib4#1354 5a3e819569b0f12cbec59d740a2613018e7b8eec
 data.list.zip: Yes mathlib4#1416 134625f523e737f650a6ea7f0c82a6177e45e622
-data.matrix.basic: No Likely to be annoying without leanprover/lean4#2042
+data.matrix.basic: No mathlib4#2960 21e3562c5e12d846c7def5eff8cdbc520d7d4936 Likely
+  to be annoying without leanprover/lean4#2042
 data.matrix.basis: 'No'
 data.matrix.block: 'No'
 data.matrix.char_p: 'No'
@@ -1513,7 +1514,7 @@ data.mv_polynomial.monad: No mathlib4#2887 9532aeba3ad43fb4dfc0ed02eea0b7a13d890
 data.mv_polynomial.pderiv: 'No'
 data.mv_polynomial.rename: Yes mathlib4#2886 eabc6192c84ccce3936a8577a987b80b95ba75f6
 data.mv_polynomial.supported: 'No'
-data.mv_polynomial.variables: 'No'
+data.mv_polynomial.variables: No mathlib4#2961 5120cf49cb659e2499edd7e4d336a04efd598f2f
 data.nat.basic: Yes _ 2609ad04e2b77aceb2200e273daf11cc65856fda
 data.nat.bits: Yes mathlib4#1095 d012cd09a9b256d870751284dd6a29882b0be105
 data.nat.bitwise: Yes mathlib4#1404 6afc9b06856ad973f6a2619e3e8a0a8d537a58f2
