@@ -839,7 +839,7 @@ category_theory.bicategory.locally_discrete: Yes mathlib4#2813 c9c9fa15fec7ca18e
 category_theory.bicategory.natural_transformation: 'No'
 category_theory.bicategory.single_obj: 'No'
 category_theory.bicategory.strict: Yes mathlib4#2218 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
-category_theory.category.Bipointed: No mathlib4#2931 c8ab806ef73c20cab1d87b5157e43a82c205f28e
+category_theory.category.Bipointed: Yes mathlib4#2931 c8ab806ef73c20cab1d87b5157e43a82c205f28e
 category_theory.category.Cat: Yes mathlib4#2375 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
 category_theory.category.Cat.limit: Yes mathlib4#2834 1995c7bbdbb0adb1b6d5acdc654f6cf46ed96cfa
 category_theory.category.Groupoid: 'No'

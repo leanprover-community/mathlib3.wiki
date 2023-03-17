@@ -3339,14 +3339,9 @@ category_theory.bicategory.strict:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
 category_theory.category.Bipointed:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Category/Bipointed.lean
   mathlib4_pr: 2931
-  ported: false
+  ported: true
   source:
     commit: c8ab806ef73c20cab1d87b5157e43a82c205f28e
     repo: leanprover-community/mathlib
