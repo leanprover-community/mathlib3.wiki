@@ -983,7 +983,7 @@ category_theory.limits.shapes.binary_products: Yes mathlib4#2507 fec1d95fc61c750
 category_theory.limits.shapes.biproducts: Yes mathlib4#2710 ac3ae212f394f508df43e37aa093722fa9b65d31
 category_theory.limits.shapes.comm_sq: Yes mathlib4#2867 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.limits.shapes.concrete_category: 'No'
-category_theory.limits.shapes.diagonal: No mathlib4#2930 f6bab67886fb92c3e2f539cc90a83815f69a189d
+category_theory.limits.shapes.diagonal: No mathlib4#2949 f6bab67886fb92c3e2f539cc90a83815f69a189d
 category_theory.limits.shapes.disjoint_coproduct: Yes mathlib4#2689 c9c9fa15fec7ca18e9ec97306fb8764bfe988a7e
 category_theory.limits.shapes.equalizers: Yes mathlib4#2562 4698e35ca56a0d4fa53aa5639c3364e0a77f4eba
 category_theory.limits.shapes.equivalence: Yes mathlib4#2694 ea74dc9f981009c33b9971f3389509a88c95cf07
@@ -991,7 +991,7 @@ category_theory.limits.shapes.finite_limits: Yes mathlib4#2647 c3019c79074b0619e
 category_theory.limits.shapes.finite_products: Yes mathlib4#2688 ac3ae212f394f508df43e37aa093722fa9b65d31
 category_theory.limits.shapes.functor_category: Yes mathlib4#2716 024a4231815538ac739f52d08dd20a55da0d6b23
 category_theory.limits.shapes.images: Yes mathlib4#2615 563aed347eb59dc4181cb732cda0d124d736eaa3
-category_theory.limits.shapes.kernel_pair: No mathlib4#2930 f6bab67886fb92c3e2f539cc90a83815f69a189d
+category_theory.limits.shapes.kernel_pair: No mathlib4#2949 f6bab67886fb92c3e2f539cc90a83815f69a189d
 category_theory.limits.shapes.kernels: Yes mathlib4#2636 956af7c76589f444f2e1313911bad16366ea476d
 category_theory.limits.shapes.multiequalizer: No mathlib4#2795 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.limits.shapes.normal_mono.basic: Yes mathlib4#2732 bbe25d4d92565a5fd773e52e041a90387eee3c93
@@ -1017,9 +1017,9 @@ category_theory.linear.basic: Yes mathlib4#2744 829895f162a1f29d0133f4b3538f4cd1
 category_theory.linear.functor_category: Yes mathlib4#2793 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.linear.linear_functor: Yes mathlib4#2814 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.linear.yoneda: 'No'
-category_theory.localization.construction: No mathlib4#2930 1a5e56f2166e4e9d0964c71f4273b1d39227678d
-category_theory.localization.opposite: 'No'
-category_theory.localization.predicate: No mathlib4#2930 8efef279998820353694feb6ff5631ed0d309ecc
+category_theory.localization.construction: No mathlib4#2949 1a5e56f2166e4e9d0964c71f4273b1d39227678d
+category_theory.localization.opposite: No mathlib4#2949 8efef279998820353694feb6ff5631ed0d309ecc
+category_theory.localization.predicate: No mathlib4#2949 8efef279998820353694feb6ff5631ed0d309ecc
 category_theory.monad.adjunction: 'No'
 category_theory.monad.algebra: 'No'
 category_theory.monad.basic: 'No'
@@ -1065,7 +1065,7 @@ category_theory.monoidal.subcategory: 'No'
 category_theory.monoidal.tor: 'No'
 category_theory.monoidal.transport: 'No'
 category_theory.monoidal.types: 'No'
-category_theory.morphism_property: No mathlib4#2930 7f963633766aaa3ebc8253100a5229dd463040c7
+category_theory.morphism_property: No mathlib4#2949 7f963633766aaa3ebc8253100a5229dd463040c7
 category_theory.natural_isomorphism: Yes mathlib4#820 6eb334bd8f3433d5b08ba156b8ec3e6af47e1904
 category_theory.natural_transformation: Yes mathlib4#749 8350c34a64b9bc3fc64335df8006bffcadc7baa6
 category_theory.noetherian: 'No'

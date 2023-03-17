@@ -629,6 +629,8 @@ algebra.field.power:
     repo: leanprover-community/mathlib
 algebra.field.ulift:
   labels:
+  - color: bfd4f2
+    name: delegated
   - color: D4C5F9
     name: mathlib3-pair
   mathlib4_file: Mathlib/Algebra/Field/ULift.lean
@@ -842,6 +844,8 @@ algebra.group.ulift:
   mathlib4_pr: 906
   mathlib4_sync_prs:
   - labels:
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 2911
@@ -1795,6 +1799,8 @@ algebra.order.nonneg.field:
   mathlib4_pr: 2200
   mathlib4_sync_prs:
   - labels:
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 2911
@@ -1804,6 +1810,8 @@ algebra.order.nonneg.field:
     repo: leanprover-community/mathlib
 algebra.order.nonneg.floor:
   labels:
+  - color: bfd4f2
+    name: delegated
   - color: D4C5F9
     name: mathlib3-pair
   mathlib4_file: Mathlib/Algebra/Order/Nonneg/Floor.lean
@@ -2217,6 +2225,8 @@ algebra.ring.ulift:
   mathlib4_pr: 1240
   mathlib4_sync_prs:
   - labels:
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 2911
@@ -4176,12 +4186,10 @@ category_theory.limits.shapes.diagonal:
   labels:
   - color: e899cd
     name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Diagonal.lean
-  mathlib4_pr: 2930
+  mathlib4_pr: 2949
   ported: false
   source:
     commit: f6bab67886fb92c3e2f539cc90a83815f69a189d
@@ -4239,12 +4247,10 @@ category_theory.limits.shapes.kernel_pair:
   labels:
   - color: e899cd
     name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/KernelPair.lean
-  mathlib4_pr: 2930
+  mathlib4_pr: 2949
   ported: false
   source:
     commit: f6bab67886fb92c3e2f539cc90a83815f69a189d
@@ -4435,28 +4441,34 @@ category_theory.localization.construction:
   labels:
   - color: e899cd
     name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Localization/Construction.lean
-  mathlib4_pr: 2930
+  mathlib4_pr: 2949
   ported: false
   source:
     commit: 1a5e56f2166e4e9d0964c71f4273b1d39227678d
     repo: leanprover-community/mathlib
 category_theory.localization.opposite:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Localization/Opposite.lean
+  mathlib4_pr: 2949
   ported: false
+  source:
+    commit: 8efef279998820353694feb6ff5631ed0d309ecc
+    repo: leanprover-community/mathlib
 category_theory.localization.predicate:
   labels:
   - color: e899cd
     name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Localization/Predicate.lean
-  mathlib4_pr: 2930
+  mathlib4_pr: 2949
   ported: false
   source:
     commit: 8efef279998820353694feb6ff5631ed0d309ecc
@@ -4595,12 +4607,10 @@ category_theory.morphism_property:
   labels:
   - color: e899cd
     name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/MorphismProperty.lean
-  mathlib4_pr: 2930
+  mathlib4_pr: 2949
   ported: false
   source:
     commit: 7f963633766aaa3ebc8253100a5229dd463040c7
