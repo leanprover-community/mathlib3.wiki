@@ -878,7 +878,7 @@ category_theory.core: Yes mathlib4#2305 369525b73f229ccd76a6ec0e0e0bf2be57599768
 category_theory.differential_object: 'No'
 category_theory.discrete_category: Yes mathlib4#2326 369525b73f229ccd76a6ec0e0e0bf2be57599768
 category_theory.elements: No mathlib4#2815 8a318021995877a44630c898d0b2bc376fceef3b
-category_theory.elementwise: No mathlib4#2872 70fd9563a21e7b963887c9360bd29b2393e6225a
+category_theory.elementwise: Yes mathlib4#2872 70fd9563a21e7b963887c9360bd29b2393e6225a
   blocked by missing elementwise tactic
 category_theory.endofunctor.algebra: 'No'
 category_theory.endomorphism: Yes mathlib4#2310 32253a1a1071173b33dc7d6a218cf722c6feb514
@@ -2654,7 +2654,7 @@ ring_theory.subsemiring.pointwise: Yes mathlib4#1983 59694bd07f0a39c5beccba34bd9
 ring_theory.tensor_product: 'No'
 ring_theory.trace: 'No'
 ring_theory.unique_factorization_domain: 'No'
-ring_theory.valuation.basic: No mathlib4#2846 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
+ring_theory.valuation.basic: Yes mathlib4#2846 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 ring_theory.valuation.extend_to_localization: 'No'
 ring_theory.valuation.integers: 'No'
 ring_theory.valuation.integral: 'No'
@@ -2783,7 +2783,7 @@ topology.algebra.uniform_mul_action: Yes mathlib4#2499 70fd9563a21e7b963887c9360
 topology.algebra.uniform_ring: No mathlib4#2789 9a59dcb7a2d06bf55da57b9030169219980660cd
 topology.algebra.valuation: 'No'
 topology.algebra.valued_field: 'No'
-topology.algebra.with_zero_topology: No mathlib4#2703 3e0c4d76b6ebe9dfafb67d16f7286d2731ed6064
+topology.algebra.with_zero_topology: Yes mathlib4#2703 3e0c4d76b6ebe9dfafb67d16f7286d2731ed6064
 topology.bases: Yes mathlib4#1910 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.basic: Yes mathlib4#1826 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.bornology.basic: Yes mathlib4#1822 8631e2d5ea77f6c13054d9151d82b83069680cb1

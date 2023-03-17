@@ -3599,14 +3599,9 @@ category_theory.elements:
 category_theory.elementwise:
   comment:
     message: blocked by missing elementwise tactic
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Elementwise.lean
   mathlib4_pr: 2872
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
@@ -12553,14 +12548,9 @@ ring_theory.trace:
 ring_theory.unique_factorization_domain:
   ported: false
 ring_theory.valuation.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Valuation/Basic.lean
   mathlib4_pr: 2846
-  ported: false
+  ported: true
   source:
     commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
     repo: leanprover-community/mathlib
@@ -13173,14 +13163,9 @@ topology.algebra.valuation:
 topology.algebra.valued_field:
   ported: false
 topology.algebra.with_zero_topology:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Algebra/WithZeroTopology.lean
   mathlib4_pr: 2703
-  ported: false
+  ported: true
   source:
     commit: 3e0c4d76b6ebe9dfafb67d16f7286d2731ed6064
     repo: leanprover-community/mathlib
