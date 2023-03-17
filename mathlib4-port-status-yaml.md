@@ -177,12 +177,10 @@ algebra.big_operators.basic:
   mathlib4_pr: 1628
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 2025
   ported: true
   source:
@@ -228,12 +226,10 @@ algebra.big_operators.multiset.basic:
   mathlib4_pr: 1526
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 2025
   ported: true
   source:
@@ -635,6 +631,8 @@ algebra.field.ulift:
   labels:
   - color: bfd4f2
     name: delegated
+  - color: 06e039
+    name: ready-to-merge
   - color: D4C5F9
     name: mathlib3-pair
   mathlib4_file: Mathlib/Algebra/Field/ULift.lean
@@ -652,10 +650,10 @@ algebra.free:
     repo: leanprover-community/mathlib
 algebra.free_algebra:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/FreeAlgebra.lean
   mathlib4_pr: 2905
   ported: false
@@ -850,6 +848,8 @@ algebra.group.ulift:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2911
@@ -1800,6 +1800,8 @@ algebra.order.nonneg.field:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2911
@@ -1811,6 +1813,8 @@ algebra.order.nonneg.floor:
   labels:
   - color: bfd4f2
     name: delegated
+  - color: 06e039
+    name: ready-to-merge
   - color: D4C5F9
     name: mathlib3-pair
   mathlib4_file: Mathlib/Algebra/Order/Nonneg/Floor.lean
@@ -2226,6 +2230,8 @@ algebra.ring.ulift:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2911
@@ -8308,6 +8314,8 @@ data.rat.nnrat:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2911
@@ -8432,6 +8440,8 @@ data.real.nnreal:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2911
