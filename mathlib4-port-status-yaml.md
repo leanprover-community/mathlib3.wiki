@@ -4371,6 +4371,8 @@ category_theory.limits.shapes.types:
     name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Types.lean
   mathlib4_pr: 2809
   ported: false
