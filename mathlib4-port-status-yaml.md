@@ -9878,8 +9878,8 @@ linear_algebra.affine_space.affine_map:
   mathlib4_pr: 2570
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2899
