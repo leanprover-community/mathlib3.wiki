@@ -519,14 +519,9 @@ algebra.direct_sum.finsupp:
 algebra.direct_sum.internal:
   ported: false
 algebra.direct_sum.module:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/DirectSum/Module.lean
   mathlib4_pr: 2596
-  ported: false
+  ported: true
   source:
     commit: 6623e6af705e97002a9054c1c05a980180276fc1
     repo: leanprover-community/mathlib
@@ -2348,14 +2343,9 @@ algebra.support:
 algebra.symmetrized:
   ported: false
 algebra.triv_sq_zero_ext:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/TrivSqZeroExt.lean
   mathlib4_pr: 2951
-  ported: false
+  ported: true
   source:
     commit: ce7e9d53d4bbc38065db3b595cd5bd73c323bc1d
     repo: leanprover-community/mathlib
@@ -3520,14 +3510,9 @@ category_theory.concrete_category.bundled:
     commit: a148d797a1094ab554ad4183a4ad6f130358ef64
     repo: leanprover-community/mathlib
 category_theory.concrete_category.bundled_hom:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/ConcreteCategory/BundledHom.lean
-  mathlib4_pr: 2902
-  ported: false
+  mathlib4_pr: 2740
+  ported: true
   source:
     commit: 77ca1ed347337ecbafa9d9f4a55e330e44e9f9f8
     repo: leanprover-community/mathlib
@@ -6935,16 +6920,9 @@ data.list.lattice:
 data.list.lemmas:
   mathlib4_file: Mathlib/Data/List/Lemmas.lean
   mathlib4_pr: 1351
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 1870
   ported: true
   source:
-    commit: 6d0adfa76594f304b4650d098273d4366edeb61b
+    commit: 975c8c329887c50db6f3556a5f382292ee152ff9
     repo: leanprover-community/mathlib
 data.list.lex:
   mathlib4_file: Mathlib/Data/List/Lex.lean
@@ -9621,14 +9599,9 @@ group_theory.perm.basic:
     commit: b86832321b586c6ac23ef8cdef6a7a27e42b13bd
     repo: leanprover-community/mathlib
 group_theory.perm.cycle.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/GroupTheory/Perm/Cycle/Basic.lean
   mathlib4_pr: 2528
-  ported: false
+  ported: true
   source:
     commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
     repo: leanprover-community/mathlib
@@ -10599,14 +10572,9 @@ logic.unique:
     commit: c4658a649d216f57e99621708b09dcb3dcccbd23
     repo: leanprover-community/mathlib
 measure_theory.card_measurable_space:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/CardMeasurableSpace.lean
   mathlib4_pr: 2516
-  ported: false
+  ported: true
   source:
     commit: f2b108e8e97ba393f22bf794989984ddcc1da89b
     repo: leanprover-community/mathlib
@@ -12093,14 +12061,9 @@ ring_theory.adjoin.tower:
 ring_theory.adjoin_root:
   ported: false
 ring_theory.algebra_tower:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/AlgebraTower.lean
   mathlib4_pr: 2586
-  ported: false
+  ported: true
   source:
     commit: 94825b2b0b982306be14d891c4f063a1eca4f370
     repo: leanprover-community/mathlib
@@ -12131,14 +12094,9 @@ ring_theory.coprime.basic:
     commit: a95b16cbade0f938fc24abd05412bde1e84bab9b
     repo: leanprover-community/mathlib
 ring_theory.coprime.ideal:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Coprime/Ideal.lean
   mathlib4_pr: 2903
-  ported: false
+  ported: true
   source:
     commit: 2bbc7e3884ba234309d2a43b19144105a753292e
     repo: leanprover-community/mathlib
@@ -12989,14 +12947,9 @@ topology.algebra.nonarchimedean.adic_topology:
 topology.algebra.nonarchimedean.bases:
   ported: false
 topology.algebra.nonarchimedean.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Algebra/Nonarchimedean/Basic.lean
   mathlib4_pr: 2958
-  ported: false
+  ported: true
   source:
     commit: 83f81aea33931a1edb94ce0f32b9a5d484de6978
     repo: leanprover-community/mathlib

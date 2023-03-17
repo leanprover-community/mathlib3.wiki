@@ -161,7 +161,7 @@ algebra.direct_sum.basic: Yes mathlib4#1923 f7fc89d5d5ff1db2d1242c7bb0e9062ce47e
 algebra.direct_sum.decomposition: 'No'
 algebra.direct_sum.finsupp: 'No'
 algebra.direct_sum.internal: 'No'
-algebra.direct_sum.module: No mathlib4#2596 6623e6af705e97002a9054c1c05a980180276fc1
+algebra.direct_sum.module: Yes mathlib4#2596 6623e6af705e97002a9054c1c05a980180276fc1
 algebra.direct_sum.ring: No mathlib4#1968 861a26926586cd46ff80264d121cdb6fa0e35cc1
 algebra.divisibility.basic: Yes mathlib4#833 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 algebra.divisibility.units: Yes mathlib4#848 e574b1a4e891376b0ef974b926da39e05da12a06
@@ -449,7 +449,7 @@ algebra.star.subalgebra: Yes mathlib4#2819 160ef3e338a2a4f21a280e4c152d4016156e5
 algebra.star.unitary: Yes mathlib4#1436 247a102b14f3cebfee126293341af5f6bed00237
 algebra.support: Yes mathlib4#1747 2445c98ae4b87eabebdde552593519b9b6dc350c
 algebra.symmetrized: 'No'
-algebra.triv_sq_zero_ext: No mathlib4#2951 ce7e9d53d4bbc38065db3b595cd5bd73c323bc1d
+algebra.triv_sq_zero_ext: Yes mathlib4#2951 ce7e9d53d4bbc38065db3b595cd5bd73c323bc1d
 algebra.tropical.basic: Yes mathlib4#1165 9116dd6709f303dcf781632e15fdef382b0fc579
 algebra.tropical.big_operators: Yes mathlib4#1760 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 algebra.tropical.lattice: Yes mathlib4#1349 6d0adfa76594f304b4650d098273d4366edeb61b
@@ -867,7 +867,7 @@ category_theory.comm_sq: Yes mathlib4#2322 32253a1a1071173b33dc7d6a218cf722c6feb
 category_theory.comma: Yes mathlib4#2260 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.concrete_category.basic: Yes mathlib4#2619 05b820ec79b3c98a7dbf1cb32e181584166da2ca
 category_theory.concrete_category.bundled: Yes mathlib4#514 a148d797a1094ab554ad4183a4ad6f130358ef64
-category_theory.concrete_category.bundled_hom: No mathlib4#2902 77ca1ed347337ecbafa9d9f4a55e330e44e9f9f8
+category_theory.concrete_category.bundled_hom: Yes mathlib4#2740 77ca1ed347337ecbafa9d9f4a55e330e44e9f9f8
 category_theory.concrete_category.elementwise: No mathlib4#2901 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.concrete_category.reflects_isomorphisms: Yes mathlib4#2739 73dd4b5411ec8fafb18a9d77c9c826907730af80
 category_theory.concrete_category.unbundled_hom: 'No'
@@ -1439,7 +1439,7 @@ data.list.infix: Yes mathlib4#1350 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
 data.list.intervals: No mathlib4#1479 7b78d1776212a91ecc94cf601f83bdcc46b04213
 data.list.join: Yes mathlib4#1395 18a5306c091183ac90884daa9373fa3b178e8607
 data.list.lattice: Yes mathlib4#1449 dd71334db81d0bd444af1ee339a29298bef40734
-data.list.lemmas: Yes mathlib4#1351 6d0adfa76594f304b4650d098273d4366edeb61b
+data.list.lemmas: Yes mathlib4#1351 975c8c329887c50db6f3556a5f382292ee152ff9
 data.list.lex: Yes mathlib4#672 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 data.list.min_max: Yes mathlib4#1352 6d0adfa76594f304b4650d098273d4366edeb61b
 data.list.nat_antidiagonal: Yes mathlib4#1474 7b78d1776212a91ecc94cf601f83bdcc46b04213
@@ -1917,7 +1917,7 @@ group_theory.noncomm_pi_coprod: Yes mathlib4#2449 6f9f36364eae3f42368b04858fd66d
 group_theory.order_of_element: Yes mathlib4#2279 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 group_theory.p_group: 'No'
 group_theory.perm.basic: Yes mathlib4#1105 b86832321b586c6ac23ef8cdef6a7a27e42b13bd
-group_theory.perm.cycle.basic: No mathlib4#2528 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
+group_theory.perm.cycle.basic: Yes mathlib4#2528 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 group_theory.perm.cycle.concrete: 'No'
 group_theory.perm.cycle.type: 'No'
 group_theory.perm.fin: 'No'
@@ -2138,7 +2138,7 @@ logic.relator: Yes mathlib4#385 c4658a649d216f57e99621708b09dcb3dcccbd23
 logic.small.basic: Yes mathlib4#1079 d012cd09a9b256d870751284dd6a29882b0be105
 logic.small.list: Yes mathlib4#1701 509de852e1de55e1efa8eacfa11df0823f26f226
 logic.unique: Yes mathlib4#512 c4658a649d216f57e99621708b09dcb3dcccbd23
-measure_theory.card_measurable_space: No mathlib4#2516 f2b108e8e97ba393f22bf794989984ddcc1da89b
+measure_theory.card_measurable_space: Yes mathlib4#2516 f2b108e8e97ba393f22bf794989984ddcc1da89b
 measure_theory.category.Meas: 'No'
 measure_theory.constructions.borel_space: 'No'
 measure_theory.constructions.pi: 'No'
@@ -2517,7 +2517,7 @@ ring_theory.adjoin.field: 'No'
 ring_theory.adjoin.power_basis: 'No'
 ring_theory.adjoin.tower: 'No'
 ring_theory.adjoin_root: 'No'
-ring_theory.algebra_tower: No mathlib4#2586 94825b2b0b982306be14d891c4f063a1eca4f370
+ring_theory.algebra_tower: Yes mathlib4#2586 94825b2b0b982306be14d891c4f063a1eca4f370
 ring_theory.algebraic: 'No'
 ring_theory.algebraic_independent: 'No'
 ring_theory.artinian: 'No'
@@ -2526,7 +2526,7 @@ ring_theory.chain_of_divisors: 'No'
 ring_theory.class_group: 'No'
 ring_theory.congruence: Yes mathlib4#1629 9003f28797c0664a49e4179487267c494477d853
 ring_theory.coprime.basic: Yes mathlib4#899 a95b16cbade0f938fc24abd05412bde1e84bab9b
-ring_theory.coprime.ideal: No mathlib4#2903 2bbc7e3884ba234309d2a43b19144105a753292e
+ring_theory.coprime.ideal: Yes mathlib4#2903 2bbc7e3884ba234309d2a43b19144105a753292e
 ring_theory.coprime.lemmas: Yes mathlib4#1692 509de852e1de55e1efa8eacfa11df0823f26f226
 ring_theory.dedekind_domain.S_integer: 'No'
 ring_theory.dedekind_domain.adic_valuation: 'No'
@@ -2750,7 +2750,7 @@ topology.algebra.monoid: Yes mathlib4#2245 dc6c365e751e34d100e80fe6e314c3c3e0fd2
 topology.algebra.mul_action: Yes mathlib4#2013 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 topology.algebra.nonarchimedean.adic_topology: 'No'
 topology.algebra.nonarchimedean.bases: 'No'
-topology.algebra.nonarchimedean.basic: No mathlib4#2958 83f81aea33931a1edb94ce0f32b9a5d484de6978
+topology.algebra.nonarchimedean.basic: Yes mathlib4#2958 83f81aea33931a1edb94ce0f32b9a5d484de6978
 topology.algebra.open_subgroup: Yes mathlib4#2889 83f81aea33931a1edb94ce0f32b9a5d484de6978
 topology.algebra.order.archimedean: Yes mathlib4#2083 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.order.compact: Yes mathlib4#2089 4c19a16e4b705bf135cf9a80ac18fcc99c438514
