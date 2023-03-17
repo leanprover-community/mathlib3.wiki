@@ -630,7 +630,12 @@ algebra.field.power:
     commit: 1e05171a5e8cf18d98d9cf7b207540acb044acae
     repo: leanprover-community/mathlib
 algebra.field.ulift:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Field/ULift.lean
+  mathlib4_pr: 2911
+  ported: true
+  source:
+    commit: 13e18cfa070ea337ea960176414f5ae3a1534aae
+    repo: leanprover-community/mathlib
 algebra.free:
   mathlib4_file: Mathlib/Algebra/Free.lean
   mathlib4_pr: 1353
@@ -836,7 +841,7 @@ algebra.group.ulift:
   mathlib4_pr: 906
   ported: true
   source:
-    commit: 655994e298904d7e5bbd1e18c95defd7b543eb94
+    commit: 13e18cfa070ea337ea960176414f5ae3a1534aae
     repo: leanprover-community/mathlib
 algebra.group.unique_prods:
   mathlib4_file: Mathlib/Algebra/Group/UniqueProds.lean
@@ -1788,10 +1793,15 @@ algebra.order.nonneg.field:
   mathlib4_pr: 2200
   ported: true
   source:
-    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    commit: b3f4f007a962e3787aa0f3b5c7942a1317f7d88e
     repo: leanprover-community/mathlib
 algebra.order.nonneg.floor:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Nonneg/Floor.lean
+  mathlib4_pr: 2911
+  ported: true
+  source:
+    commit: b3f4f007a962e3787aa0f3b5c7942a1317f7d88e
+    repo: leanprover-community/mathlib
 algebra.order.nonneg.ring:
   comment:
     message: Blocked by difficult to diagnose timeout
@@ -2206,7 +2216,7 @@ algebra.ring.ulift:
   mathlib4_pr: 1240
   ported: true
   source:
-    commit: 207cfac9fcd06138865b5d04f7091e46d9320432
+    commit: 13e18cfa070ea337ea960176414f5ae3a1534aae
     repo: leanprover-community/mathlib
 algebra.ring.units:
   mathlib4_file: Mathlib/Algebra/Ring/Units.lean
@@ -6939,8 +6949,8 @@ data.list.lemmas:
   mathlib4_pr: 1351
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 1870
@@ -8245,6 +8255,15 @@ data.qpf.univariate.basic:
 data.quot:
   mathlib4_file: Mathlib/Data/Quot.lean
   mathlib4_pr: 559
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: acff3f
+      name: easy
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2955
   ported: true
   source:
     commit: d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
@@ -8319,7 +8338,7 @@ data.rat.nnrat:
   mathlib4_pr: 2392
   ported: true
   source:
-    commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
+    commit: b3f4f007a962e3787aa0f3b5c7942a1317f7d88e
     repo: leanprover-community/mathlib
 data.rat.order:
   mathlib4_file: Mathlib/Data/Rat/Order.lean
@@ -8436,7 +8455,7 @@ data.real.nnreal:
   mathlib4_pr: 2234
   ported: true
   source:
-    commit: b2ff9a3d7a15fd5b0f060b135421d6a89a999c2f
+    commit: b3f4f007a962e3787aa0f3b5c7942a1317f7d88e
     repo: leanprover-community/mathlib
 data.real.pi.bounds:
   ported: false
