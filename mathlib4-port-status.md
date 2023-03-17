@@ -1624,7 +1624,7 @@ data.polynomial.identities: Yes mathlib4#2914 4e1eeebe63ac6d44585297e89c6e7ee5cb
 data.polynomial.induction: Yes mathlib4#2628 63417e01fbc711beaf25fa73b6edb395c0cfddd0
 data.polynomial.inductions: Yes mathlib4#2747 70fd9563a21e7b963887c9360bd29b2393e6225a
 data.polynomial.integral_normalization: Yes mathlib4#2833 6f401acf4faec3ab9ab13a42789c4f68064a61cd
-data.polynomial.laurent: 'No'
+data.polynomial.laurent: No mathlib4#2953 831c494092374cfe9f50591ed0ac81a25efc5b86
 data.polynomial.lifts: Yes mathlib4#2835 63417e01fbc711beaf25fa73b6edb395c0cfddd0
 data.polynomial.mirror: 'No'
 data.polynomial.module: 'No'
