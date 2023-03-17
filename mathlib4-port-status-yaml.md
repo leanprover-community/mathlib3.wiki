@@ -468,12 +468,10 @@ algebra.char_zero.lemmas:
   mathlib4_pr: 1164
   mathlib4_sync_prs:
   - labels:
-    - color: f9c109
-      name: needs-mathlib-SHA
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 2928
   ported: true
   source:
@@ -3596,6 +3594,8 @@ category_theory.elements:
     name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Elements.lean
   mathlib4_pr: 2815
   ported: false
@@ -6588,12 +6588,10 @@ data.int.cast.field:
   mathlib4_pr: 1016
   mathlib4_sync_prs:
   - labels:
-    - color: f9c109
-      name: needs-mathlib-SHA
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 2928
   ported: true
   source:
@@ -6618,12 +6616,10 @@ data.int.char_zero:
   mathlib4_pr: 1029
   mathlib4_sync_prs:
   - labels:
-    - color: f9c109
-      name: needs-mathlib-SHA
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 2928
   ported: true
   source:
@@ -7403,12 +7399,10 @@ data.nat.cast.field:
   mathlib4_pr: 1161
   mathlib4_sync_prs:
   - labels:
-    - color: f9c109
-      name: needs-mathlib-SHA
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 2928
   ported: true
   source:
@@ -13162,6 +13156,8 @@ topology.algebra.uniform_ring:
     name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Topology/Algebra/UniformRing.lean
   mathlib4_pr: 2789
   ported: false
