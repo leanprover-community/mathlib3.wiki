@@ -3526,6 +3526,8 @@ category_theory.concrete_category.elementwise:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/ConcreteCategory/Elementwise.lean
   mathlib4_pr: 2901
   ported: false
