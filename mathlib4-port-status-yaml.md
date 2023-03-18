@@ -903,8 +903,8 @@ algebra.group_ring_action.basic:
     repo: leanprover-community/mathlib
 algebra.group_ring_action.invariant:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/GroupRingAction/Invariant.lean
@@ -12716,10 +12716,8 @@ set_theory.ordinal.exponential:
   mathlib4_pr: 2330
   mathlib4_sync_prs:
   - labels:
-    - color: f9d0c4
-      name: awaiting-author
-    - color: f9c109
-      name: needs-mathlib-SHA
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 2551
