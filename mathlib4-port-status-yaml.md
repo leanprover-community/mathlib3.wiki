@@ -7397,7 +7397,15 @@ data.mv_polynomial.rename:
     commit: eabc6192c84ccce3936a8577a987b80b95ba75f6
     repo: leanprover-community/mathlib
 data.mv_polynomial.supported:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/MvPolynomial/Supported.lean
+  mathlib4_pr: 2972
   ported: false
+  source:
+    commit: a26d17fcd679e43d380d0583b33c9eca5359d41e
+    repo: leanprover-community/mathlib
 data.mv_polynomial.variables:
   mathlib4_file: Mathlib/Data/MvPolynomial/Variables.lean
   mathlib4_pr: 2961
