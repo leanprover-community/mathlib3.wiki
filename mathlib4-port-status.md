@@ -1774,7 +1774,7 @@ data.vector.mem: Yes mathlib4#1697 509de852e1de55e1efa8eacfa11df0823f26f226
 data.vector.zip: Yes mathlib4#1705 1126441d6bccf98c81214a0780c73d499f6721fe
 data.vector3: No mathlib4#1204 207cfac9fcd06138865b5d04f7091e46d9320432
 data.zmod.algebra: 'No'
-data.zmod.basic: No mathlib4#2870 297619ec79dedf23525458b6bf5bf35c736fd2b8
+data.zmod.basic: Yes mathlib4#2870 297619ec79dedf23525458b6bf5bf35c736fd2b8
 data.zmod.coprime: 'No'
 data.zmod.defs: Yes mathlib4#1713 1126441d6bccf98c81214a0780c73d499f6721fe
 data.zmod.parity: No mathlib4#2893 048240e809f04e2bde02482ab44bc230744cc6c9
@@ -2548,7 +2548,7 @@ ring_theory.euclidean_domain: 'No'
 ring_theory.filtration: 'No'
 ring_theory.finite_presentation: 'No'
 ring_theory.finite_type: 'No'
-ring_theory.finiteness: No mathlib4#2976 f5edf4694f7c478cbca7a2451bddbd221fc7f869
+ring_theory.finiteness: Yes mathlib4#2811 f5edf4694f7c478cbca7a2451bddbd221fc7f869
 ring_theory.fintype: Yes mathlib4#1712 1126441d6bccf98c81214a0780c73d499f6721fe
 ring_theory.flat: 'No'
 ring_theory.fractional_ideal: 'No'
@@ -2703,7 +2703,7 @@ set_theory.lists: Yes mathlib4#1575 497d1e06409995dd8ec95301fa8d8f3480187f4c
 set_theory.ordinal.arithmetic: Yes mathlib4#2271 8da9e30545433fdd8fe55a0d3da208e5d9263f03
 set_theory.ordinal.basic: Yes mathlib4#2217 8da9e30545433fdd8fe55a0d3da208e5d9263f03
 set_theory.ordinal.cantor_normal_form: Yes mathlib4#2471 f1e061e3caef3022f0daa99d670ecf2c30e0b5c6
-set_theory.ordinal.exponential: Yes mathlib4#2330 32253a1a1071173b33dc7d6a218cf722c6feb514
+set_theory.ordinal.exponential: Yes mathlib4#2330 8ee653c07a9ddb27ae466d045a3f0c2151b076cf
 set_theory.ordinal.fixed_point: Yes mathlib4#2416 bd9851ca476957ea4549eb19b40e7b5ade9428cc
 set_theory.ordinal.natural_ops: Yes mathlib4#2353 740acc0e6f9adf4423f92a485d0456fc271482da
 set_theory.ordinal.notation: No mathlib4#2470 9b2660e1b25419042c8da10bf411aa3c67f14383

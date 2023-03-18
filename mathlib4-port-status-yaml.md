@@ -9024,14 +9024,9 @@ data.vector3:
 data.zmod.algebra:
   ported: false
 data.zmod.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/ZMod/Basic.lean
   mathlib4_pr: 2870
-  ported: false
+  ported: true
   source:
     commit: 297619ec79dedf23525458b6bf5bf35c736fd2b8
     repo: leanprover-community/mathlib
@@ -9046,8 +9041,8 @@ data.zmod.defs:
     repo: leanprover-community/mathlib
 data.zmod.parity:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   - color: acff3f
@@ -12156,8 +12151,8 @@ ring_theory.finite_type:
   ported: false
 ring_theory.finiteness:
   mathlib4_file: Mathlib/RingTheory/Finiteness.lean
-  mathlib4_pr: 2976
-  ported: false
+  mathlib4_pr: 2811
+  ported: true
   source:
     commit: f5edf4694f7c478cbca7a2451bddbd221fc7f869
     repo: leanprover-community/mathlib
@@ -12716,16 +12711,9 @@ set_theory.ordinal.cantor_normal_form:
 set_theory.ordinal.exponential:
   mathlib4_file: Mathlib/SetTheory/Ordinal/Exponential.lean
   mathlib4_pr: 2330
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2551
   ported: true
   source:
-    commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
+    commit: 8ee653c07a9ddb27ae466d045a3f0c2151b076cf
     repo: leanprover-community/mathlib
 set_theory.ordinal.fixed_point:
   mathlib4_file: Mathlib/SetTheory/Ordinal/FixedPoint.lean
