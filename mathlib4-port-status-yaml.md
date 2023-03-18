@@ -12210,7 +12210,17 @@ ring_theory.ideal.basic:
 ring_theory.ideal.cotangent:
   ported: false
 ring_theory.ideal.idempotent_fg:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Ideal/IdempotentFg.lean
+  mathlib4_pr: 2980
   ported: false
+  source:
+    commit: 25cf7631da8ddc2d5f957c388bf5e4b25a77d8dc
+    repo: leanprover-community/mathlib
 ring_theory.ideal.local_ring:
   ported: false
 ring_theory.ideal.minimal_prime:
@@ -12410,6 +12420,8 @@ ring_theory.polynomial.bernstein:
   ported: false
 ring_theory.polynomial.chebyshev:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Polynomial/Chebyshev.lean

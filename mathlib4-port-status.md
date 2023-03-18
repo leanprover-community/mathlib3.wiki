@@ -2563,7 +2563,7 @@ ring_theory.henselian: 'No'
 ring_theory.ideal.associated_prime: 'No'
 ring_theory.ideal.basic: Yes mathlib4#2283 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 ring_theory.ideal.cotangent: 'No'
-ring_theory.ideal.idempotent_fg: 'No'
+ring_theory.ideal.idempotent_fg: No mathlib4#2980 25cf7631da8ddc2d5f957c388bf5e4b25a77d8dc
 ring_theory.ideal.local_ring: 'No'
 ring_theory.ideal.minimal_prime: 'No'
 ring_theory.ideal.norm: 'No'
