@@ -10088,10 +10088,10 @@ linear_algebra.invariant_basis_number:
   ported: false
 linear_algebra.isomorphisms:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/LinearAlgebra/Isomorphisms.lean
   mathlib4_pr: 2364
   ported: false
