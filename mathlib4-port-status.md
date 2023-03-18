@@ -2745,6 +2745,7 @@ topology.algebra.module.finite_dimension: 'No'
 topology.algebra.module.linear_pmap: 'No'
 topology.algebra.module.locally_convex: 'No'
 topology.algebra.module.multilinear: 'No'
+topology.algebra.module.simple: 'No'
 topology.algebra.module.strong_topology: 'No'
 topology.algebra.module.weak_dual: 'No'
 topology.algebra.monoid: Yes mathlib4#2245 dc6c365e751e34d100e80fe6e314c3c3e0fd2988

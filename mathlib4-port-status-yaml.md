@@ -12928,6 +12928,8 @@ topology.algebra.module.locally_convex:
   ported: false
 topology.algebra.module.multilinear:
   ported: false
+topology.algebra.module.simple:
+  ported: false
 topology.algebra.module.strong_topology:
   ported: false
 topology.algebra.module.weak_dual:
