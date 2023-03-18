@@ -2017,6 +2017,9 @@ algebra.punit_instances:
     commit: 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
     repo: leanprover-community/mathlib
 algebra.quadratic_discriminant:
+  labels:
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Algebra/QuadraticDiscriminant.lean
   mathlib4_pr: 2964
   ported: false
