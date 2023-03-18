@@ -8043,7 +8043,17 @@ data.polynomial.derivative:
     commit: bbeb185db4ccee8ed07dc48449414ebfa39cb821
     repo: leanprover-community/mathlib
 data.polynomial.div:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Polynomial/Div.lean
+  mathlib4_pr: 2975
   ported: false
+  source:
+    commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
+    repo: leanprover-community/mathlib
 data.polynomial.erase_lead:
   mathlib4_file: Mathlib/Data/Polynomial/EraseLead.lean
   mathlib4_pr: 2721
@@ -13199,14 +13209,9 @@ topology.bornology.hom:
     commit: e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
     repo: leanprover-community/mathlib
 topology.category.Born:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Category/Born.lean
   mathlib4_pr: 2973
-  ported: false
+  ported: true
   source:
     commit: 2143571557740bf69d0631339deea0d0e479df54
     repo: leanprover-community/mathlib
