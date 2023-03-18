@@ -8034,7 +8034,17 @@ data.polynomial.degree.trailing_degree:
     commit: 302eab4f46abb63de520828de78c04cb0f9b5836
     repo: leanprover-community/mathlib
 data.polynomial.denoms_clearable:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Polynomial/DenomsClearable.lean
+  mathlib4_pr: 2978
   ported: false
+  source:
+    commit: 85d9f2189d9489f9983c0d01536575b0233bd305
+    repo: leanprover-community/mathlib
 data.polynomial.derivative:
   mathlib4_file: Mathlib/Data/Polynomial/Derivative.lean
   mathlib4_pr: 2725

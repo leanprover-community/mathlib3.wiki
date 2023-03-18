@@ -1612,7 +1612,7 @@ data.polynomial.degree.card_pow_degree: 'No'
 data.polynomial.degree.definitions: Yes mathlib4#2631 808ea4ebfabeb599f21ec4ae87d6dc969597887f
 data.polynomial.degree.lemmas: Yes mathlib4#2723 302eab4f46abb63de520828de78c04cb0f9b5836
 data.polynomial.degree.trailing_degree: Yes mathlib4#2722 302eab4f46abb63de520828de78c04cb0f9b5836
-data.polynomial.denoms_clearable: 'No'
+data.polynomial.denoms_clearable: No mathlib4#2978 85d9f2189d9489f9983c0d01536575b0233bd305
 data.polynomial.derivative: Yes mathlib4#2725 bbeb185db4ccee8ed07dc48449414ebfa39cb821
 data.polynomial.div: No mathlib4#2975 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 data.polynomial.erase_lead: Yes mathlib4#2721 fa256f00ce018e7b40e1dc756e403c86680bf448
