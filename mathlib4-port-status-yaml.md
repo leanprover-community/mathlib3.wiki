@@ -7361,7 +7361,12 @@ data.mv_polynomial.rename:
     commit: eabc6192c84ccce3936a8577a987b80b95ba75f6
     repo: leanprover-community/mathlib
 data.mv_polynomial.supported:
-  ported: false
+  mathlib4_file: Mathlib/Data/MvPolynomial/Supported.lean
+  mathlib4_pr: 2972
+  ported: true
+  source:
+    commit: a26d17fcd679e43d380d0583b33c9eca5359d41e
+    repo: leanprover-community/mathlib
 data.mv_polynomial.variables:
   mathlib4_file: Mathlib/Data/MvPolynomial/Variables.lean
   mathlib4_pr: 2961
@@ -13193,10 +13198,10 @@ topology.bornology.hom:
     repo: leanprover-community/mathlib
 topology.category.Born:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Category/Born.lean
   mathlib4_pr: 2973
   ported: false
