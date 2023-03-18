@@ -2657,7 +2657,7 @@ ring_theory.trace: 'No'
 ring_theory.unique_factorization_domain: 'No'
 ring_theory.valuation.basic: Yes mathlib4#2846 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 ring_theory.valuation.extend_to_localization: 'No'
-ring_theory.valuation.integers: 'No'
+ring_theory.valuation.integers: No mathlib4#2966 7b7da89322fe46a16bf03eeb345b0acfc73fe10e
 ring_theory.valuation.integral: 'No'
 ring_theory.valuation.quotient: 'No'
 ring_theory.valuation.ramification_group: 'No'

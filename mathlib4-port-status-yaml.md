@@ -6187,8 +6187,6 @@ data.finset.sups:
   labels:
   - color: cc317c
     name: help wanted
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   - color: f99094
@@ -12573,7 +12571,17 @@ ring_theory.valuation.basic:
 ring_theory.valuation.extend_to_localization:
   ported: false
 ring_theory.valuation.integers:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Valuation/Integers.lean
+  mathlib4_pr: 2966
   ported: false
+  source:
+    commit: 7b7da89322fe46a16bf03eeb345b0acfc73fe10e
+    repo: leanprover-community/mathlib
 ring_theory.valuation.integral:
   ported: false
 ring_theory.valuation.quotient:
