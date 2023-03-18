@@ -7338,10 +7338,10 @@ data.mv_polynomial.funext:
   ported: false
 data.mv_polynomial.invertible:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/MvPolynomial/Invertible.lean
   mathlib4_pr: 2963
   ported: false
@@ -7375,8 +7375,8 @@ data.mv_polynomial.supported:
   ported: false
 data.mv_polynomial.variables:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/MvPolynomial/Variables.lean
