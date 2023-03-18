@@ -1022,7 +1022,7 @@ category_theory.localization.opposite: No mathlib4#2949 8efef279998820353694feb6
 category_theory.localization.predicate: No mathlib4#2949 8efef279998820353694feb6ff5631ed0d309ecc
 category_theory.monad.adjunction: 'No'
 category_theory.monad.algebra: 'No'
-category_theory.monad.basic: 'No'
+category_theory.monad.basic: No mathlib4#2969 1995c7bbdbb0adb1b6d5acdc654f6cf46ed96cfa
 category_theory.monad.coequalizer: 'No'
 category_theory.monad.equiv_mon: 'No'
 category_theory.monad.kleisli: 'No'
@@ -2657,7 +2657,7 @@ ring_theory.trace: 'No'
 ring_theory.unique_factorization_domain: 'No'
 ring_theory.valuation.basic: Yes mathlib4#2846 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 ring_theory.valuation.extend_to_localization: 'No'
-ring_theory.valuation.integers: No mathlib4#2966 7b7da89322fe46a16bf03eeb345b0acfc73fe10e
+ring_theory.valuation.integers: Yes mathlib4#2966 7b7da89322fe46a16bf03eeb345b0acfc73fe10e
 ring_theory.valuation.integral: 'No'
 ring_theory.valuation.quotient: 'No'
 ring_theory.valuation.ramification_group: 'No'

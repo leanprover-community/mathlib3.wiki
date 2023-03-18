@@ -4485,7 +4485,19 @@ category_theory.monad.adjunction:
 category_theory.monad.algebra:
   ported: false
 category_theory.monad.basic:
+  labels:
+  - color: cc317c
+    name: help wanted
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Monad/Basic.lean
+  mathlib4_pr: 2969
   ported: false
+  source:
+    commit: 1995c7bbdbb0adb1b6d5acdc654f6cf46ed96cfa
+    repo: leanprover-community/mathlib
 category_theory.monad.coequalizer:
   ported: false
 category_theory.monad.equiv_mon:
@@ -7379,6 +7391,8 @@ data.mv_polynomial.variables:
     name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/MvPolynomial/Variables.lean
   mathlib4_pr: 2961
   ported: false
@@ -12344,10 +12358,10 @@ ring_theory.matrix_algebra:
   ported: false
 ring_theory.multiplicity:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Multiplicity.lean
   mathlib4_pr: 2962
   ported: false
@@ -12573,14 +12587,9 @@ ring_theory.valuation.basic:
 ring_theory.valuation.extend_to_localization:
   ported: false
 ring_theory.valuation.integers:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Valuation/Integers.lean
   mathlib4_pr: 2966
-  ported: false
+  ported: true
   source:
     commit: 7b7da89322fe46a16bf03eeb345b0acfc73fe10e
     repo: leanprover-community/mathlib
