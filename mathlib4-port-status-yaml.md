@@ -6053,8 +6053,8 @@ data.finset.locally_finite:
   mathlib4_pr: 1837
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2812
@@ -7386,16 +7386,9 @@ data.mv_polynomial.rename:
 data.mv_polynomial.supported:
   ported: false
 data.mv_polynomial.variables:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/MvPolynomial/Variables.lean
   mathlib4_pr: 2961
-  ported: false
+  ported: true
   source:
     commit: 5120cf49cb659e2499edd7e4d336a04efd598f2f
     repo: leanprover-community/mathlib
@@ -12357,14 +12350,9 @@ ring_theory.localization.submodule:
 ring_theory.matrix_algebra:
   ported: false
 ring_theory.multiplicity:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Multiplicity.lean
   mathlib4_pr: 2962
-  ported: false
+  ported: true
   source:
     commit: ceb887ddf3344dab425292e497fa2af91498437c
     repo: leanprover-community/mathlib

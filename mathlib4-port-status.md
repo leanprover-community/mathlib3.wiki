@@ -1514,7 +1514,7 @@ data.mv_polynomial.monad: No mathlib4#2887 9532aeba3ad43fb4dfc0ed02eea0b7a13d890
 data.mv_polynomial.pderiv: 'No'
 data.mv_polynomial.rename: Yes mathlib4#2886 eabc6192c84ccce3936a8577a987b80b95ba75f6
 data.mv_polynomial.supported: 'No'
-data.mv_polynomial.variables: No mathlib4#2961 5120cf49cb659e2499edd7e4d336a04efd598f2f
+data.mv_polynomial.variables: Yes mathlib4#2961 5120cf49cb659e2499edd7e4d336a04efd598f2f
 data.nat.basic: Yes _ 2609ad04e2b77aceb2200e273daf11cc65856fda
 data.nat.bits: Yes mathlib4#1095 d012cd09a9b256d870751284dd6a29882b0be105
 data.nat.bitwise: Yes mathlib4#1404 6afc9b06856ad973f6a2619e3e8a0a8d537a58f2
@@ -2598,7 +2598,7 @@ ring_theory.localization.norm: 'No'
 ring_theory.localization.num_denom: 'No'
 ring_theory.localization.submodule: 'No'
 ring_theory.matrix_algebra: 'No'
-ring_theory.multiplicity: No mathlib4#2962 ceb887ddf3344dab425292e497fa2af91498437c
+ring_theory.multiplicity: Yes mathlib4#2962 ceb887ddf3344dab425292e497fa2af91498437c
 ring_theory.mv_polynomial.basic: 'No'
 ring_theory.mv_polynomial.homogeneous: 'No'
 ring_theory.mv_polynomial.symmetric: 'No'
