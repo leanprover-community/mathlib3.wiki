@@ -6061,16 +6061,9 @@ data.finset.lattice:
 data.finset.locally_finite:
   mathlib4_file: Mathlib/Data/Finset/LocallyFinite.lean
   mathlib4_pr: 1837
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2812
   ported: true
   source:
-    commit: e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
+    commit: f24cc2891c0e328f0ee8c57387103aa462c44b5e
     repo: leanprover-community/mathlib
 data.finset.mul_antidiagonal:
   mathlib4_file: Mathlib/Data/Finset/MulAntidiagonal.lean

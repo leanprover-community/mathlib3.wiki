@@ -1316,7 +1316,7 @@ data.finset.functor: Yes mathlib4#1974 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 data.finset.image: Yes mathlib4#1586 9003f28797c0664a49e4179487267c494477d853
 data.finset.interval: No mathlib4#2169 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 data.finset.lattice: Yes mathlib4#1606 1c857a1f6798cb054be942199463c2cf904cb937
-data.finset.locally_finite: Yes mathlib4#1837 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
+data.finset.locally_finite: Yes mathlib4#1837 f24cc2891c0e328f0ee8c57387103aa462c44b5e
 data.finset.mul_antidiagonal: Yes mathlib4#2158 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 data.finset.n_ary: Yes mathlib4#1610 995b47e555f1b6297c7cf16855f1023e355219fb
 data.finset.nat_antidiagonal: Yes mathlib4#1598 9003f28797c0664a49e4179487267c494477d853
