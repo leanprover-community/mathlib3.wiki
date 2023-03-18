@@ -7337,17 +7337,7 @@ data.mv_polynomial.expand:
 data.mv_polynomial.funext:
   ported: false
 data.mv_polynomial.invertible:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Data/MvPolynomial/Invertible.lean
-  mathlib4_pr: 2963
   ported: false
-  source:
-    commit: f6c030fea3c2809bb489bc8901f307bf6b4bf0c0
-    repo: leanprover-community/mathlib
 data.mv_polynomial.monad:
   labels:
   - color: cc317c
