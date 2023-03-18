@@ -8843,6 +8843,8 @@ data.set.sigma:
   source:
     commit: 2258b40dacd2942571c8ce136215350c702dc78f
     repo: leanprover-community/mathlib
+data.set.sups:
+  ported: false
 data.set_like.basic:
   mathlib4_file: Mathlib/Data/SetLike/Basic.lean
   mathlib4_pr: 993
