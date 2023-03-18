@@ -7338,7 +7338,17 @@ data.mv_polynomial.comap:
     commit: aba31c938d3243cc671be7091b28a1e0814647ee
     repo: leanprover-community/mathlib
 data.mv_polynomial.comm_ring:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/MvPolynomial/CommRing.lean
+  mathlib4_pr: 2971
   ported: false
+  source:
+    commit: 972aa4234fa56ce119d19506045158a9d76881fd
+    repo: leanprover-community/mathlib
 data.mv_polynomial.counit:
   mathlib4_file: Mathlib/Data/MvPolynomial/Counit.lean
   mathlib4_pr: 2900
