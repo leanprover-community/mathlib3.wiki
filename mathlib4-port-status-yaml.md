@@ -907,6 +907,8 @@ algebra.group_ring_action.invariant:
     name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/GroupRingAction/Invariant.lean
   mathlib4_pr: 2970
   ported: false
@@ -5784,10 +5786,10 @@ data.dfinsupp.order:
     repo: leanprover-community/mathlib
 data.dfinsupp.well_founded:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Dfinsupp/WellFounded.lean
   mathlib4_pr: 2944
   ported: false
@@ -7303,10 +7305,10 @@ data.mv_polynomial.comap:
     repo: leanprover-community/mathlib
 data.mv_polynomial.comm_ring:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/MvPolynomial/CommRing.lean
   mathlib4_pr: 2971
   ported: false
