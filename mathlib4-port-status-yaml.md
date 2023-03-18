@@ -452,16 +452,9 @@ algebra.char_zero.infinite:
 algebra.char_zero.lemmas:
   mathlib4_file: Mathlib/Algebra/CharZero/Lemmas.lean
   mathlib4_pr: 1164
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2928
   ported: true
   source:
-    commit: 9116dd6709f303dcf781632e15fdef382b0fc579
+    commit: acee671f47b8e7972a1eb6f4eed74b4b3abce829
     repo: leanprover-community/mathlib
 algebra.char_zero.quotient:
   mathlib4_file: Mathlib/Algebra/CharZero/Quotient.lean
@@ -1752,16 +1745,9 @@ algebra.order.monoid.units:
 algebra.order.monoid.with_top:
   mathlib4_file: Mathlib/Algebra/Order/Monoid/WithTop.lean
   mathlib4_pr: 902
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2929
   ported: true
   source:
-    commit: afdb4fa3b32d41106a4a09b371ce549ad7958abd
+    commit: 0111834459f5d7400215223ea95ae38a1265a907
     repo: leanprover-community/mathlib
 algebra.order.monoid.with_zero.basic:
   mathlib4_file: Mathlib/Algebra/Order/Monoid/WithZero/Basic.lean
@@ -1894,16 +1880,9 @@ algebra.order.ring.lemmas:
 algebra.order.ring.with_top:
   mathlib4_file: Mathlib/Algebra/Order/Ring/WithTop.lean
   mathlib4_pr: 976
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2929
   ported: true
   source:
-    commit: afdb4fa3b32d41106a4a09b371ce549ad7958abd
+    commit: 0111834459f5d7400215223ea95ae38a1265a907
     repo: leanprover-community/mathlib
 algebra.order.smul:
   mathlib4_file: Mathlib/Algebra/Order/SMul.lean
@@ -6600,16 +6579,9 @@ data.int.cast.defs:
 data.int.cast.field:
   mathlib4_file: Mathlib/Data/Int/Cast/Field.lean
   mathlib4_pr: 1016
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2928
   ported: true
   source:
-    commit: ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
+    commit: acee671f47b8e7972a1eb6f4eed74b4b3abce829
     repo: leanprover-community/mathlib
 data.int.cast.lemmas:
   mathlib4_file: Mathlib/Data/Int/Cast/Lemmas.lean
@@ -6628,16 +6600,9 @@ data.int.cast.prod:
 data.int.char_zero:
   mathlib4_file: Mathlib/Data/Int/CharZero.lean
   mathlib4_pr: 1029
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2928
   ported: true
   source:
-    commit: ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
+    commit: acee671f47b8e7972a1eb6f4eed74b4b3abce829
     repo: leanprover-community/mathlib
 data.int.conditionally_complete_order:
   mathlib4_file: Mathlib/Data/Int/ConditionallyCompleteOrder.lean
@@ -7455,16 +7420,9 @@ data.nat.cast.defs:
 data.nat.cast.field:
   mathlib4_file: Mathlib/Data/Nat/Cast/Field.lean
   mathlib4_pr: 1161
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2928
   ported: true
   source:
-    commit: 9116dd6709f303dcf781632e15fdef382b0fc579
+    commit: acee671f47b8e7972a1eb6f4eed74b4b3abce829
     repo: leanprover-community/mathlib
 data.nat.cast.prod:
   mathlib4_file: Mathlib/Data/Nat/Cast/Prod.lean
@@ -11895,16 +11853,9 @@ order.semiconj_Sup:
 order.succ_pred.basic:
   mathlib4_file: Mathlib/Order/SuccPred/Basic.lean
   mathlib4_pr: 1233
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2929
   ported: true
   source:
-    commit: 207cfac9fcd06138865b5d04f7091e46d9320432
+    commit: 0111834459f5d7400215223ea95ae38a1265a907
     repo: leanprover-community/mathlib
 order.succ_pred.interval_succ:
   mathlib4_file: Mathlib/Order/SuccPred/IntervalSucc.lean
@@ -11995,16 +11946,9 @@ order.well_founded_set:
 order.with_bot:
   mathlib4_file: Mathlib/Order/WithBot.lean
   mathlib4_pr: 777
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2929
   ported: true
   source:
-    commit: afdb4fa3b32d41106a4a09b371ce549ad7958abd
+    commit: 0111834459f5d7400215223ea95ae38a1265a907
     repo: leanprover-community/mathlib
 order.zorn:
   mathlib4_file: Mathlib/Order/Zorn.lean
