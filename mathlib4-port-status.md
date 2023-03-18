@@ -2601,7 +2601,7 @@ ring_theory.matrix_algebra: 'No'
 ring_theory.multiplicity: Yes mathlib4#2962 ceb887ddf3344dab425292e497fa2af91498437c
 ring_theory.mv_polynomial.basic: 'No'
 ring_theory.mv_polynomial.homogeneous: 'No'
-ring_theory.mv_polynomial.symmetric: 'No'
+ring_theory.mv_polynomial.symmetric: No mathlib4#2981 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.mv_polynomial.tower: Yes mathlib4#2897 bb168510ef455e9280a152e7f31673cabd3d7496
 ring_theory.nakayama: 'No'
 ring_theory.nilpotent: Yes mathlib4#2829 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff

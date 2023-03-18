@@ -12344,7 +12344,15 @@ ring_theory.mv_polynomial.basic:
 ring_theory.mv_polynomial.homogeneous:
   ported: false
 ring_theory.mv_polynomial.symmetric:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/MvPolynomial/Symmetric.lean
+  mathlib4_pr: 2981
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 ring_theory.mv_polynomial.tower:
   mathlib4_file: Mathlib/RingTheory/MvPolynomial/Tower.lean
   mathlib4_pr: 2897
