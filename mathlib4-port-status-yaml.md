@@ -454,8 +454,8 @@ algebra.char_zero.lemmas:
   mathlib4_pr: 1164
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2928
@@ -1744,8 +1744,8 @@ algebra.order.monoid.with_top:
   mathlib4_pr: 902
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2929
@@ -1886,8 +1886,8 @@ algebra.order.ring.with_top:
   mathlib4_pr: 976
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2929
@@ -2018,10 +2018,10 @@ algebra.punit_instances:
     repo: leanprover-community/mathlib
 algebra.quadratic_discriminant:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/QuadraticDiscriminant.lean
   mathlib4_pr: 2964
   ported: false
@@ -6604,8 +6604,8 @@ data.int.cast.field:
   mathlib4_pr: 1016
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2928
@@ -6632,8 +6632,8 @@ data.int.char_zero:
   mathlib4_pr: 1029
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2928
@@ -7446,8 +7446,8 @@ data.nat.cast.field:
   mathlib4_pr: 1161
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2928
@@ -8281,8 +8281,8 @@ data.quot:
   mathlib4_pr: 559
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: acff3f
       name: easy
     - color: D4C5F9
@@ -11887,8 +11887,8 @@ order.succ_pred.basic:
   mathlib4_pr: 1233
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2929
@@ -11987,8 +11987,8 @@ order.with_bot:
   mathlib4_pr: 777
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2929
@@ -12439,10 +12439,10 @@ ring_theory.polynomial.bernstein:
   ported: false
 ring_theory.polynomial.chebyshev:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Polynomial/Chebyshev.lean
   mathlib4_pr: 2880
   ported: false
