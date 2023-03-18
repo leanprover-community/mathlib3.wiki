@@ -2548,7 +2548,7 @@ ring_theory.euclidean_domain: 'No'
 ring_theory.filtration: 'No'
 ring_theory.finite_presentation: 'No'
 ring_theory.finite_type: 'No'
-ring_theory.finiteness: No mathlib4#2811 f5edf4694f7c478cbca7a2451bddbd221fc7f869
+ring_theory.finiteness: No mathlib4#2976 f5edf4694f7c478cbca7a2451bddbd221fc7f869
 ring_theory.fintype: Yes mathlib4#1712 1126441d6bccf98c81214a0780c73d499f6721fe
 ring_theory.flat: 'No'
 ring_theory.fractional_ideal: 'No'
@@ -2605,7 +2605,7 @@ ring_theory.mv_polynomial.symmetric: 'No'
 ring_theory.mv_polynomial.tower: Yes mathlib4#2897 bb168510ef455e9280a152e7f31673cabd3d7496
 ring_theory.nakayama: 'No'
 ring_theory.nilpotent: Yes mathlib4#2829 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
-ring_theory.noetherian: 'No'
+ring_theory.noetherian: No mathlib4#2976 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 ring_theory.non_unital_subsemiring.basic: No mathlib4#1774 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 ring_theory.non_zero_divisors: Yes mathlib4#1717 1126441d6bccf98c81214a0780c73d499f6721fe
 ring_theory.norm: 'No'

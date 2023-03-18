@@ -12152,13 +12152,8 @@ ring_theory.finite_presentation:
 ring_theory.finite_type:
   ported: false
 ring_theory.finiteness:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Finiteness.lean
-  mathlib4_pr: 2811
+  mathlib4_pr: 2976
   ported: false
   source:
     commit: f5edf4694f7c478cbca7a2451bddbd221fc7f869
@@ -12351,7 +12346,12 @@ ring_theory.nilpotent:
     commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
     repo: leanprover-community/mathlib
 ring_theory.noetherian:
+  mathlib4_file: Mathlib/RingTheory/Noetherian.lean
+  mathlib4_pr: 2976
   ported: false
+  source:
+    commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
+    repo: leanprover-community/mathlib
 ring_theory.non_unital_subsemiring.basic:
   labels:
   - color: e899cd
