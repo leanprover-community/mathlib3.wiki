@@ -9032,10 +9032,10 @@ data.zmod.algebra:
   ported: false
 data.zmod.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/ZMod/Basic.lean
   mathlib4_pr: 2870
   ported: false
@@ -12153,10 +12153,10 @@ ring_theory.finite_type:
   ported: false
 ring_theory.finiteness:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Finiteness.lean
   mathlib4_pr: 2811
   ported: false
@@ -12715,8 +12715,8 @@ set_theory.ordinal.exponential:
   mathlib4_pr: 2330
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2551
