@@ -2924,10 +2924,8 @@ analysis.normed.ring.seminorm:
   ported: false
 analysis.normed_space.M_structure:
   labels:
-  - color: cc317c
-    name: help wanted
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/NormedSpace/MStructure.lean
