@@ -902,16 +902,9 @@ algebra.group_ring_action.basic:
     commit: 207cfac9fcd06138865b5d04f7091e46d9320432
     repo: leanprover-community/mathlib
 algebra.group_ring_action.invariant:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/GroupRingAction/Invariant.lean
   mathlib4_pr: 2970
-  ported: false
+  ported: true
   source:
     commit: e7bab9a85e92cf46c02cb4725a7be2f04691e3a7
     repo: leanprover-community/mathlib
@@ -5785,14 +5778,9 @@ data.dfinsupp.order:
     commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
     repo: leanprover-community/mathlib
 data.dfinsupp.well_founded:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Dfinsupp/WellFounded.lean
   mathlib4_pr: 2944
-  ported: false
+  ported: true
   source:
     commit: e9b8651eb1ad354f4de6be35a38ef31efcd2cfaa
     repo: leanprover-community/mathlib
@@ -7304,14 +7292,9 @@ data.mv_polynomial.comap:
     commit: aba31c938d3243cc671be7091b28a1e0814647ee
     repo: leanprover-community/mathlib
 data.mv_polynomial.comm_ring:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/MvPolynomial/CommRing.lean
   mathlib4_pr: 2971
-  ported: false
+  ported: true
   source:
     commit: 972aa4234fa56ce119d19506045158a9d76881fd
     repo: leanprover-community/mathlib

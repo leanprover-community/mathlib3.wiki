@@ -214,7 +214,7 @@ algebra.group_power.lemmas: Yes mathlib4#507 e1bccd6e40ae78370f01659715d3c948716
 algebra.group_power.order: Yes mathlib4#1043 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 algebra.group_power.ring: Yes mathlib4#979 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 algebra.group_ring_action.basic: Yes _ 207cfac9fcd06138865b5d04f7091e46d9320432
-algebra.group_ring_action.invariant: No mathlib4#2970 e7bab9a85e92cf46c02cb4725a7be2f04691e3a7
+algebra.group_ring_action.invariant: Yes mathlib4#2970 e7bab9a85e92cf46c02cb4725a7be2f04691e3a7
 algebra.group_ring_action.subobjects: Yes mathlib4#1849 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 algebra.group_with_zero.basic: Yes mathlib4#669 2196ab363eb097c008d4497125e0dde23fb36db2
 algebra.group_with_zero.commute: Yes mathlib4#762 70d50ecfd4900dd6d328da39ab7ebd516abe4025
@@ -1283,7 +1283,7 @@ data.dfinsupp.lex: Yes mathlib4#2199 dde670c9a3f503647fd5bfdf1037bad526d3397a
 data.dfinsupp.multiset: Yes mathlib4#2345 740acc0e6f9adf4423f92a485d0456fc271482da
 data.dfinsupp.ne_locus: Yes mathlib4#1937 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.dfinsupp.order: Yes mathlib4#1942 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-data.dfinsupp.well_founded: No mathlib4#2944 e9b8651eb1ad354f4de6be35a38ef31efcd2cfaa
+data.dfinsupp.well_founded: Yes mathlib4#2944 e9b8651eb1ad354f4de6be35a38ef31efcd2cfaa
 data.dlist.basic: Yes mathlib4#616 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 data.dlist.instances: Yes mathlib4#1932 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.enat.basic: Yes mathlib4#1531 9003f28797c0664a49e4179487267c494477d853
@@ -1503,7 +1503,7 @@ data.multiset.sum: Yes mathlib4#1546 9003f28797c0664a49e4179487267c494477d853
 data.mv_polynomial.basic: Yes mathlib4#2861 65902a4a1a39ff6fdfb657a35dde2579dbb4a155
 data.mv_polynomial.cardinal: 'No'
 data.mv_polynomial.comap: Yes mathlib4#2904 aba31c938d3243cc671be7091b28a1e0814647ee
-data.mv_polynomial.comm_ring: No mathlib4#2971 972aa4234fa56ce119d19506045158a9d76881fd
+data.mv_polynomial.comm_ring: Yes mathlib4#2971 972aa4234fa56ce119d19506045158a9d76881fd
 data.mv_polynomial.counit: Yes mathlib4#2900 abb3121f210743a930dea73cd766d988079bdf8b
 data.mv_polynomial.derivation: 'No'
 data.mv_polynomial.equiv: 'No'
