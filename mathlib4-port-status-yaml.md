@@ -9430,7 +9430,17 @@ group_theory.free_group:
     commit: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
     repo: leanprover-community/mathlib
 group_theory.free_product:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/GroupTheory/FreeProduct.lean
+  mathlib4_pr: 2979
   ported: false
+  source:
+    commit: 9114ddffa023340c9ec86965e00cdd6fe26fcdf6
+    repo: leanprover-community/mathlib
 group_theory.group_action.basic:
   mathlib4_file: Mathlib/GroupTheory/GroupAction/Basic.lean
   mathlib4_pr: 1845

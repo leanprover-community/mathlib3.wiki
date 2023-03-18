@@ -1890,7 +1890,7 @@ group_theory.finiteness: Yes mathlib4#2187 dde670c9a3f503647fd5bfdf1037bad526d33
 group_theory.free_abelian_group: Yes mathlib4#2247 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 group_theory.free_abelian_group_finsupp: 'No'
 group_theory.free_group: Yes mathlib4#1867 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
-group_theory.free_product: 'No'
+group_theory.free_product: No mathlib4#2979 9114ddffa023340c9ec86965e00cdd6fe26fcdf6
 group_theory.group_action.basic: Yes mathlib4#1845 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 group_theory.group_action.big_operators: Yes mathlib4#1655 008205aa645b3f194c1da47025c5f110c8406eab
 group_theory.group_action.conj_act: Yes mathlib4#1871 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
