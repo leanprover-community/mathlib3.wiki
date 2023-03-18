@@ -909,7 +909,15 @@ algebra.group_ring_action.basic:
     commit: 207cfac9fcd06138865b5d04f7091e46d9320432
     repo: leanprover-community/mathlib
 algebra.group_ring_action.invariant:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/GroupRingAction/Invariant.lean
+  mathlib4_pr: 2970
   ported: false
+  source:
+    commit: e7bab9a85e92cf46c02cb4725a7be2f04691e3a7
+    repo: leanprover-community/mathlib
 algebra.group_ring_action.subobjects:
   mathlib4_file: Mathlib/Algebra/GroupRingAction/Subobjects.lean
   mathlib4_pr: 1849

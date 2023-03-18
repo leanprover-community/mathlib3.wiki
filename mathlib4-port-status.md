@@ -214,7 +214,7 @@ algebra.group_power.lemmas: Yes mathlib4#507 e1bccd6e40ae78370f01659715d3c948716
 algebra.group_power.order: Yes mathlib4#1043 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 algebra.group_power.ring: Yes mathlib4#979 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 algebra.group_ring_action.basic: Yes _ 207cfac9fcd06138865b5d04f7091e46d9320432
-algebra.group_ring_action.invariant: 'No'
+algebra.group_ring_action.invariant: No mathlib4#2970 e7bab9a85e92cf46c02cb4725a7be2f04691e3a7
 algebra.group_ring_action.subobjects: Yes mathlib4#1849 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 algebra.group_with_zero.basic: Yes mathlib4#669 2196ab363eb097c008d4497125e0dde23fb36db2
 algebra.group_with_zero.commute: Yes mathlib4#762 70d50ecfd4900dd6d328da39ab7ebd516abe4025
