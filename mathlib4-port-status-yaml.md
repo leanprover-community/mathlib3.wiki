@@ -7337,7 +7337,12 @@ data.mv_polynomial.expand:
 data.mv_polynomial.funext:
   ported: false
 data.mv_polynomial.invertible:
-  ported: false
+  mathlib4_file: Mathlib/Data/MvPolynomial/Invertible.lean
+  mathlib4_pr: 2963
+  ported: true
+  source:
+    commit: f6c030fea3c2809bb489bc8901f307bf6b4bf0c0
+    repo: leanprover-community/mathlib
 data.mv_polynomial.monad:
   labels:
   - color: cc317c
@@ -12330,6 +12335,8 @@ ring_theory.matrix_algebra:
   ported: false
 ring_theory.multiplicity:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Multiplicity.lean
