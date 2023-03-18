@@ -12574,10 +12574,10 @@ ring_theory.valuation.extend_to_localization:
   ported: false
 ring_theory.valuation.integers:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Valuation/Integers.lean
   mathlib4_pr: 2966
   ported: false
