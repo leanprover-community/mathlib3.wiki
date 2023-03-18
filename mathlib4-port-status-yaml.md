@@ -2018,6 +2018,8 @@ algebra.punit_instances:
     repo: leanprover-community/mathlib
 algebra.quadratic_discriminant:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/QuadraticDiscriminant.lean
