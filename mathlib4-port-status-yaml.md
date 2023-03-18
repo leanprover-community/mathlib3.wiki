@@ -6769,6 +6769,10 @@ data.list.alist:
   mathlib4_pr: 1530
   mathlib4_sync_prs:
   - labels:
+    - color: f9d0c4
+      name: awaiting-author
+    - color: f9c109
+      name: needs-mathlib-SHA
     - color: D4C5F9
       name: mathlib3-pair
     num: 1724
@@ -7041,6 +7045,10 @@ data.list.sigma:
   mathlib4_pr: 1493
   mathlib4_sync_prs:
   - labels:
+    - color: f9d0c4
+      name: awaiting-author
+    - color: f9c109
+      name: needs-mathlib-SHA
     - color: D4C5F9
       name: mathlib3-pair
     num: 1724
@@ -11506,6 +11514,8 @@ order.game_add:
   mathlib4_pr: 645
   mathlib4_sync_prs:
   - labels:
+    - color: f9d0c4
+      name: awaiting-author
     - color: f9c109
       name: needs-mathlib-SHA
     - color: D4C5F9
@@ -11814,6 +11824,8 @@ order.rel_iso.basic:
   mathlib4_pr: 772
   mathlib4_sync_prs:
   - labels:
+    - color: f9d0c4
+      name: awaiting-author
     - color: f9c109
       name: needs-mathlib-SHA
     - color: D4C5F9
@@ -12704,6 +12716,8 @@ set_theory.ordinal.exponential:
   mathlib4_pr: 2330
   mathlib4_sync_prs:
   - labels:
+    - color: f9d0c4
+      name: awaiting-author
     - color: f9c109
       name: needs-mathlib-SHA
     - color: D4C5F9
