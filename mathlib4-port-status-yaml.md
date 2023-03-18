@@ -12344,6 +12344,9 @@ ring_theory.nilpotent:
     commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
     repo: leanprover-community/mathlib
 ring_theory.noetherian:
+  labels:
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/RingTheory/Noetherian.lean
   mathlib4_pr: 2976
   ported: false
