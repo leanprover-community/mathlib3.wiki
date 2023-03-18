@@ -2027,14 +2027,9 @@ algebra.punit_instances:
     commit: 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
     repo: leanprover-community/mathlib
 algebra.quadratic_discriminant:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/QuadraticDiscriminant.lean
   mathlib4_pr: 2964
-  ported: false
+  ported: true
   source:
     commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
     repo: leanprover-community/mathlib
@@ -7671,7 +7666,17 @@ data.nat.modeq:
     commit: 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
     repo: leanprover-community/mathlib
 data.nat.multiplicity:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Nat/Multiplicity.lean
+  mathlib4_pr: 2974
   ported: false
+  source:
+    commit: ceb887ddf3344dab425292e497fa2af91498437c
+    repo: leanprover-community/mathlib
 data.nat.nth:
   labels:
   - color: 006B75
@@ -8295,18 +8300,9 @@ data.qpf.univariate.basic:
 data.quot:
   mathlib4_file: Mathlib/Data/Quot.lean
   mathlib4_pr: 559
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: acff3f
-      name: easy
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2955
   ported: true
   source:
-    commit: d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
+    commit: 6ed6abbde29b8f630001a1b481603f657a3384f1
     repo: leanprover-community/mathlib
 data.rat.basic:
   mathlib4_file: Mathlib/Data/Rat/Basic.lean
