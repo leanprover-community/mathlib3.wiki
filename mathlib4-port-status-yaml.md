@@ -910,6 +910,8 @@ algebra.group_ring_action.basic:
     repo: leanprover-community/mathlib
 algebra.group_ring_action.invariant:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/GroupRingAction/Invariant.lean
