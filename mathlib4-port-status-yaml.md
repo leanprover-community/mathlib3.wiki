@@ -7276,8 +7276,6 @@ data.mv_polynomial.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 2954
   ported: true
   source:
@@ -12057,7 +12055,12 @@ representation_theory.group_cohomology_resolution:
 representation_theory.invariants:
   ported: false
 representation_theory.maschke:
+  mathlib4_file: Mathlib/RepresentationTheory/Maschke.lean
+  mathlib4_pr: 2986
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 ring_theory.adjoin.basic:
   mathlib4_file: Mathlib/RingTheory/Adjoin/Basic.lean
   mathlib4_pr: 2817
