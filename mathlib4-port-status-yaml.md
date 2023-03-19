@@ -6033,8 +6033,8 @@ data.finset.n_ary:
   mathlib4_pr: 1610
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2992
@@ -6675,13 +6675,6 @@ data.int.nat_prime:
 data.int.order.basic:
   mathlib4_file: Mathlib/Data/Int/Order/Basic.lean
   mathlib4_pr: 584
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2106
   ported: true
   source:
     commit: b86832321b586c6ac23ef8cdef6a7a27e42b13bd
@@ -7347,13 +7340,6 @@ data.mv_polynomial.variables:
 data.nat.basic:
   mathlib4_file: Mathlib/Data/Nat/Basic.lean
   mathlib4_pr: null
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2106
   ported: true
   source:
     commit: 2609ad04e2b77aceb2200e273daf11cc65856fda
@@ -8711,8 +8697,8 @@ data.set.n_ary:
   mathlib4_pr: 969
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2992
@@ -9612,13 +9598,6 @@ group_theory.perm.basic:
 group_theory.perm.cycle.basic:
   mathlib4_file: Mathlib/GroupTheory/Perm/Cycle/Basic.lean
   mathlib4_pr: 2528
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2106
   ported: true
   source:
     commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
@@ -10437,13 +10416,6 @@ logic.equiv.embedding:
 logic.equiv.fin:
   mathlib4_file: Mathlib/Logic/Equiv/Fin.lean
   mathlib4_pr: 1745
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2106
   ported: true
   source:
     commit: 2445c98ae4b87eabebdde552593519b9b6dc350c
