@@ -5199,6 +5199,8 @@ combinatorics.simple_graph.connectivity:
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.degree_sum:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/DegreeSum.lean
@@ -8815,7 +8817,17 @@ data.set.sigma:
     commit: 2258b40dacd2942571c8ce136215350c702dc78f
     repo: leanprover-community/mathlib
 data.set.sups:
+  labels:
+  - color: cc317c
+    name: help wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Set/Sups.lean
+  mathlib4_pr: 2991
   ported: false
+  source:
+    commit: 20715f4ac6819ef2453d9e5106ecd086a5dc2a5e
+    repo: leanprover-community/mathlib
 data.set_like.basic:
   mathlib4_file: Mathlib/Data/SetLike/Basic.lean
   mathlib4_pr: 993
