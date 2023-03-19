@@ -6315,6 +6315,11 @@ data.finsupp.to_dfinsupp:
     commit: 59694bd07f0a39c5beccba34bd9f413a160782bf
     repo: leanprover-community/mathlib
 data.finsupp.well_founded:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Data/Finsupp/WellFounded.lean
   mathlib4_pr: 2985
   ported: false
