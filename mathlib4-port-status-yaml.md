@@ -6038,6 +6038,13 @@ data.finset.mul_antidiagonal:
 data.finset.n_ary:
   mathlib4_file: Mathlib/Data/Finset/NAry.lean
   mathlib4_pr: 1610
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2992
   ported: true
   source:
     commit: 995b47e555f1b6297c7cf16855f1023e355219fb
@@ -8723,6 +8730,13 @@ data.set.mul_antidiagonal:
 data.set.n_ary:
   mathlib4_file: Mathlib/Data/Set/NAry.lean
   mathlib4_pr: 969
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2992
   ported: true
   source:
     commit: 995b47e555f1b6297c7cf16855f1023e355219fb
