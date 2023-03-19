@@ -7613,8 +7613,6 @@ data.nat.modeq:
     repo: leanprover-community/mathlib
 data.nat.multiplicity:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Nat/Multiplicity.lean
