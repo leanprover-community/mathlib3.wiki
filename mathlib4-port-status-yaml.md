@@ -622,6 +622,8 @@ algebra.free:
     repo: leanprover-community/mathlib
 algebra.free_algebra:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/FreeAlgebra.lean
@@ -8820,8 +8822,8 @@ data.set.sigma:
     repo: leanprover-community/mathlib
 data.set.sups:
   labels:
-  - color: cc317c
-    name: help wanted
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Set/Sups.lean
