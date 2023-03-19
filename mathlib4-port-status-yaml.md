@@ -13266,7 +13266,19 @@ topology.category.Profinite.projective:
 topology.category.Top.adjunctions:
   ported: false
 topology.category.Top.basic:
+  labels:
+  - color: cc317c
+    name: help wanted
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Category/Top/Basic.lean
+  mathlib4_pr: 2993
   ported: false
+  source:
+    commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
+    repo: leanprover-community/mathlib
 topology.category.Top.epi_mono:
   ported: false
 topology.category.Top.limits:

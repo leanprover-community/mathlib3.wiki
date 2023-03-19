@@ -2801,7 +2801,7 @@ topology.category.Profinite.basic: 'No'
 topology.category.Profinite.cofiltered_limit: 'No'
 topology.category.Profinite.projective: 'No'
 topology.category.Top.adjunctions: 'No'
-topology.category.Top.basic: 'No'
+topology.category.Top.basic: No mathlib4#2993 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.category.Top.epi_mono: 'No'
 topology.category.Top.limits: 'No'
 topology.category.Top.open_nhds: 'No'
