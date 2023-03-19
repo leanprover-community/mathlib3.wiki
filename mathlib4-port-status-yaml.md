@@ -9023,16 +9023,9 @@ data.vector3:
     commit: 207cfac9fcd06138865b5d04f7091e46d9320432
     repo: leanprover-community/mathlib
 data.zmod.algebra:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  - color: acff3f
-    name: easy
   mathlib4_file: Mathlib/Data/ZMod/Algebra.lean
   mathlib4_pr: 2990
-  ported: false
+  ported: true
   source:
     commit: 972aa4234fa56ce119d19506045158a9d76881fd
     repo: leanprover-community/mathlib
