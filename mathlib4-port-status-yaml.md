@@ -12936,7 +12936,7 @@ topology.algebra.module.basic:
   mathlib4_pr: 2983
   ported: false
   source:
-    commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
+    commit: f430769b562e0cedef59ee1ed968d67e0e0c86ba
     repo: leanprover-community/mathlib
 topology.algebra.module.character_space:
   ported: false
