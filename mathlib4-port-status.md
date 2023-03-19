@@ -1614,7 +1614,7 @@ data.polynomial.degree.lemmas: Yes mathlib4#2723 302eab4f46abb63de520828de78c04c
 data.polynomial.degree.trailing_degree: Yes mathlib4#2722 302eab4f46abb63de520828de78c04cb0f9b5836
 data.polynomial.denoms_clearable: No mathlib4#2978 85d9f2189d9489f9983c0d01536575b0233bd305
 data.polynomial.derivative: Yes mathlib4#2725 bbeb185db4ccee8ed07dc48449414ebfa39cb821
-data.polynomial.div: No mathlib4#2975 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
+data.polynomial.div: Yes mathlib4#2975 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 data.polynomial.erase_lead: Yes mathlib4#2721 fa256f00ce018e7b40e1dc756e403c86680bf448
 data.polynomial.eval: Yes mathlib4#2645 e064a7bf82ad94c3c17b5128bbd860d1ec34874e
 data.polynomial.expand: 'No'
@@ -2563,7 +2563,7 @@ ring_theory.henselian: 'No'
 ring_theory.ideal.associated_prime: 'No'
 ring_theory.ideal.basic: Yes mathlib4#2283 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 ring_theory.ideal.cotangent: 'No'
-ring_theory.ideal.idempotent_fg: No mathlib4#2980 25cf7631da8ddc2d5f957c388bf5e4b25a77d8dc
+ring_theory.ideal.idempotent_fg: Yes mathlib4#2980 25cf7631da8ddc2d5f957c388bf5e4b25a77d8dc
 ring_theory.ideal.local_ring: 'No'
 ring_theory.ideal.minimal_prime: 'No'
 ring_theory.ideal.norm: 'No'
@@ -2601,7 +2601,7 @@ ring_theory.matrix_algebra: 'No'
 ring_theory.multiplicity: Yes mathlib4#2962 ceb887ddf3344dab425292e497fa2af91498437c
 ring_theory.mv_polynomial.basic: 'No'
 ring_theory.mv_polynomial.homogeneous: 'No'
-ring_theory.mv_polynomial.symmetric: No mathlib4#2981 70fd9563a21e7b963887c9360bd29b2393e6225a
+ring_theory.mv_polynomial.symmetric: Yes mathlib4#2981 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.mv_polynomial.tower: Yes mathlib4#2897 bb168510ef455e9280a152e7f31673cabd3d7496
 ring_theory.nakayama: 'No'
 ring_theory.nilpotent: Yes mathlib4#2829 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff

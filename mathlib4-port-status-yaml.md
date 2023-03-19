@@ -8041,14 +8041,9 @@ data.polynomial.derivative:
     commit: bbeb185db4ccee8ed07dc48449414ebfa39cb821
     repo: leanprover-community/mathlib
 data.polynomial.div:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Polynomial/Div.lean
   mathlib4_pr: 2975
-  ported: false
+  ported: true
   source:
     commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
     repo: leanprover-community/mathlib
@@ -12225,14 +12220,9 @@ ring_theory.ideal.basic:
 ring_theory.ideal.cotangent:
   ported: false
 ring_theory.ideal.idempotent_fg:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Ideal/IdempotentFg.lean
   mathlib4_pr: 2980
-  ported: false
+  ported: true
   source:
     commit: 25cf7631da8ddc2d5f957c388bf5e4b25a77d8dc
     repo: leanprover-community/mathlib
@@ -12361,14 +12351,9 @@ ring_theory.mv_polynomial.basic:
 ring_theory.mv_polynomial.homogeneous:
   ported: false
 ring_theory.mv_polynomial.symmetric:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/MvPolynomial/Symmetric.lean
   mathlib4_pr: 2981
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
