@@ -6677,7 +6677,7 @@ data.int.order.basic:
   mathlib4_pr: 584
   ported: true
   source:
-    commit: b86832321b586c6ac23ef8cdef6a7a27e42b13bd
+    commit: bd835ef554f37ef9b804f0903089211f89cb370b
     repo: leanprover-community/mathlib
 data.int.order.lemmas:
   mathlib4_file: Mathlib/Data/Int/Order/Lemmas.lean
@@ -7342,7 +7342,7 @@ data.nat.basic:
   mathlib4_pr: null
   ported: true
   source:
-    commit: 2609ad04e2b77aceb2200e273daf11cc65856fda
+    commit: bd835ef554f37ef9b804f0903089211f89cb370b
     repo: leanprover-community/mathlib
 data.nat.bits:
   mathlib4_file: Mathlib/Data/Nat/Bits.lean
@@ -10418,7 +10418,7 @@ logic.equiv.fin:
   mathlib4_pr: 1745
   ported: true
   source:
-    commit: 2445c98ae4b87eabebdde552593519b9b6dc350c
+    commit: bd835ef554f37ef9b804f0903089211f89cb370b
     repo: leanprover-community/mathlib
 logic.equiv.fintype:
   mathlib4_file: Mathlib/Logic/Equiv/Fintype.lean

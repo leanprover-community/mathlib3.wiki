@@ -1407,7 +1407,7 @@ data.int.lemmas: Yes mathlib4#1271 09597669f02422ed388036273d8848119699c22f
 data.int.log: Yes mathlib4#1793 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 data.int.modeq: Yes mathlib4#1285 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
 data.int.nat_prime: Yes mathlib4#1264 422e70f7ce183d2900c586a8cda8381e788a0c62
-data.int.order.basic: Yes mathlib4#584 b86832321b586c6ac23ef8cdef6a7a27e42b13bd
+data.int.order.basic: Yes mathlib4#584 bd835ef554f37ef9b804f0903089211f89cb370b
 data.int.order.lemmas: Yes mathlib4#1002 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 data.int.order.units: Yes mathlib4#1082 d012cd09a9b256d870751284dd6a29882b0be105
 data.int.parity: Yes mathlib4#1836 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
@@ -1515,7 +1515,7 @@ data.mv_polynomial.pderiv: 'No'
 data.mv_polynomial.rename: Yes mathlib4#2886 eabc6192c84ccce3936a8577a987b80b95ba75f6
 data.mv_polynomial.supported: Yes mathlib4#2972 a26d17fcd679e43d380d0583b33c9eca5359d41e
 data.mv_polynomial.variables: Yes mathlib4#2961 5120cf49cb659e2499edd7e4d336a04efd598f2f
-data.nat.basic: Yes _ 2609ad04e2b77aceb2200e273daf11cc65856fda
+data.nat.basic: Yes _ bd835ef554f37ef9b804f0903089211f89cb370b
 data.nat.bits: Yes mathlib4#1095 d012cd09a9b256d870751284dd6a29882b0be105
 data.nat.bitwise: Yes mathlib4#1404 6afc9b06856ad973f6a2619e3e8a0a8d537a58f2
 data.nat.cast.basic: Yes mathlib4#830 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
@@ -2116,7 +2116,7 @@ logic.equiv.array: No mathlib4#1733 1126441d6bccf98c81214a0780c73d499f6721fe cur
 logic.equiv.basic: Yes mathlib4#631 d2d8742b0c21426362a9dacebc6005db895ca963
 logic.equiv.defs: Yes mathlib4#550 c4658a649d216f57e99621708b09dcb3dcccbd23
 logic.equiv.embedding: Yes mathlib4#1021 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
-logic.equiv.fin: Yes mathlib4#1745 2445c98ae4b87eabebdde552593519b9b6dc350c
+logic.equiv.fin: Yes mathlib4#1745 bd835ef554f37ef9b804f0903089211f89cb370b
 logic.equiv.fintype: Yes mathlib4#2524 9407b03373c8cd201df99d6bc5514fc2db44054f
 logic.equiv.functor: Yes mathlib4#2577 9407b03373c8cd201df99d6bc5514fc2db44054f
 logic.equiv.list: Yes mathlib4#1709 1126441d6bccf98c81214a0780c73d499f6721fe
