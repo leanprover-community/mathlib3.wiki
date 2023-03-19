@@ -549,14 +549,9 @@ algebra.divisibility.units:
     commit: e574b1a4e891376b0ef974b926da39e05da12a06
     repo: leanprover-community/mathlib
 algebra.dual_number:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/DualNumber.lean
   mathlib4_pr: 2987
-  ported: false
+  ported: true
   source:
     commit: b8d2eaa69d69ce8f03179a5cda774fc0cde984e4
     repo: leanprover-community/mathlib
