@@ -9624,6 +9624,13 @@ group_theory.perm.basic:
 group_theory.perm.cycle.basic:
   mathlib4_file: Mathlib/GroupTheory/Perm/Cycle/Basic.lean
   mathlib4_pr: 2528
+  mathlib4_sync_prs:
+  - labels:
+    - color: 06e039
+      name: ready-to-merge
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2106
   ported: true
   source:
     commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
