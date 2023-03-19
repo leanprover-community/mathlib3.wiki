@@ -550,10 +550,10 @@ algebra.divisibility.units:
     repo: leanprover-community/mathlib
 algebra.dual_number:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/DualNumber.lean
   mathlib4_pr: 2987
   ported: false
@@ -6323,14 +6323,9 @@ data.finsupp.to_dfinsupp:
     commit: 59694bd07f0a39c5beccba34bd9f413a160782bf
     repo: leanprover-community/mathlib
 data.finsupp.well_founded:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Finsupp/WellFounded.lean
   mathlib4_pr: 2985
-  ported: false
+  ported: true
   source:
     commit: 5fd3186f1ec30a75d5f65732e3ce5e623382556f
     repo: leanprover-community/mathlib
@@ -8047,10 +8042,10 @@ data.polynomial.derivative:
     repo: leanprover-community/mathlib
 data.polynomial.div:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Polynomial/Div.lean
   mathlib4_pr: 2975
   ported: false
