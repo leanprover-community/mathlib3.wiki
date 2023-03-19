@@ -637,6 +637,8 @@ algebra.free_monoid.basic:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: acff3f
+      name: easy
     - color: D4C5F9
       name: mathlib3-pair
     num: 2050
@@ -6561,6 +6563,8 @@ data.int.cast.defs:
       name: WIP
     - color: f9d0c4
       name: awaiting-author
+    - color: f9c109
+      name: needs-mathlib-SHA
     - color: D4C5F9
       name: mathlib3-pair
     num: 2940
