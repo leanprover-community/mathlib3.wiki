@@ -6317,7 +6317,12 @@ data.finsupp.to_dfinsupp:
     commit: 59694bd07f0a39c5beccba34bd9f413a160782bf
     repo: leanprover-community/mathlib
 data.finsupp.well_founded:
+  mathlib4_file: Mathlib/Data/Finsupp/WellFounded.lean
+  mathlib4_pr: 2985
   ported: false
+  source:
+    commit: 5fd3186f1ec30a75d5f65732e3ce5e623382556f
+    repo: leanprover-community/mathlib
 data.fintype.array:
   ported: false
 data.fintype.basic:
