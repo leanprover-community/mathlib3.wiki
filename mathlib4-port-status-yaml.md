@@ -198,8 +198,8 @@ algebra.big_operators.finsupp:
   mathlib4_pr: 1900
   mathlib4_sync_prs:
   - labels:
-    - color: f99094
-      name: merge-conflict
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 2258
@@ -6226,8 +6226,8 @@ data.finsupp.defs:
   mathlib4_pr: 1807
   mathlib4_sync_prs:
   - labels:
-    - color: f99094
-      name: merge-conflict
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 2258
@@ -6254,8 +6254,8 @@ data.finsupp.indicator:
   mathlib4_pr: 1916
   mathlib4_sync_prs:
   - labels:
-    - color: f99094
-      name: merge-conflict
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 2258
