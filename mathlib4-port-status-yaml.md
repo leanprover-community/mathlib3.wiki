@@ -635,8 +635,8 @@ algebra.free_monoid.basic:
   mathlib4_pr: 1443
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: acff3f
       name: easy
     - color: D4C5F9
@@ -5379,8 +5379,8 @@ computability.partrec_code:
   ported: false
 computability.primrec:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Computability/Primrec.lean
@@ -6680,8 +6680,8 @@ data.int.order.basic:
   mathlib4_pr: 584
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2106
@@ -7359,8 +7359,8 @@ data.nat.basic:
   mathlib4_pr: null
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2106
@@ -9039,19 +9039,7 @@ data.zmod.defs:
     commit: 1126441d6bccf98c81214a0780c73d499f6721fe
     repo: leanprover-community/mathlib
 data.zmod.parity:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  - color: acff3f
-    name: easy
-  mathlib4_file: Mathlib/Data/ZMod/Parity.lean
-  mathlib4_pr: 2893
   ported: false
-  source:
-    commit: 048240e809f04e2bde02482ab44bc230744cc6c9
-    repo: leanprover-community/mathlib
 data.zmod.quotient:
   ported: false
 deprecated.group:
@@ -10437,8 +10425,8 @@ logic.equiv.fin:
   mathlib4_pr: 1745
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2106

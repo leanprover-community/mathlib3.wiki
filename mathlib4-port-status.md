@@ -1777,7 +1777,7 @@ data.zmod.algebra: No mathlib4#2990 972aa4234fa56ce119d19506045158a9d76881fd
 data.zmod.basic: Yes mathlib4#2870 297619ec79dedf23525458b6bf5bf35c736fd2b8
 data.zmod.coprime: 'No'
 data.zmod.defs: Yes mathlib4#1713 1126441d6bccf98c81214a0780c73d499f6721fe
-data.zmod.parity: No mathlib4#2893 048240e809f04e2bde02482ab44bc230744cc6c9
+data.zmod.parity: 'No'
 data.zmod.quotient: 'No'
 deprecated.group: Yes mathlib4#1368 5a3e819569b0f12cbec59d740a2613018e7b8eec
 deprecated.ring: Yes mathlib4#1368 5a3e819569b0f12cbec59d740a2613018e7b8eec
