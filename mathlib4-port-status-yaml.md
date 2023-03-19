@@ -6324,10 +6324,10 @@ data.finsupp.to_dfinsupp:
     repo: leanprover-community/mathlib
 data.finsupp.well_founded:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Finsupp/WellFounded.lean
   mathlib4_pr: 2985
   ported: false
@@ -11007,7 +11007,12 @@ number_theory.liouville.measure:
 number_theory.liouville.residual:
   ported: false
 number_theory.lucas_lehmer:
+  mathlib4_file: Mathlib/NumberTheory/LucasLehmer.lean
+  mathlib4_pr: 2988
   ported: false
+  source:
+    commit: 10b4e499f43088dd3bb7b5796184ad5216648ab1
+    repo: leanprover-community/mathlib
 number_theory.lucas_primality:
   ported: false
 number_theory.modular:
@@ -12226,10 +12231,10 @@ ring_theory.ideal.cotangent:
   ported: false
 ring_theory.ideal.idempotent_fg:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Ideal/IdempotentFg.lean
   mathlib4_pr: 2980
   ported: false
@@ -12362,10 +12367,10 @@ ring_theory.mv_polynomial.homogeneous:
   ported: false
 ring_theory.mv_polynomial.symmetric:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/MvPolynomial/Symmetric.lean
   mathlib4_pr: 2981
   ported: false

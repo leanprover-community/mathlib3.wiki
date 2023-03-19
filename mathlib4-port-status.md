@@ -2305,7 +2305,7 @@ number_theory.liouville.liouville_constant: 'No'
 number_theory.liouville.liouville_with: 'No'
 number_theory.liouville.measure: 'No'
 number_theory.liouville.residual: 'No'
-number_theory.lucas_lehmer: 'No'
+number_theory.lucas_lehmer: No mathlib4#2988 10b4e499f43088dd3bb7b5796184ad5216648ab1
 number_theory.lucas_primality: 'No'
 number_theory.modular: 'No'
 number_theory.modular_forms.basic: 'No'
