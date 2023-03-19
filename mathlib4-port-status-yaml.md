@@ -6031,16 +6031,9 @@ data.finset.mul_antidiagonal:
 data.finset.n_ary:
   mathlib4_file: Mathlib/Data/Finset/NAry.lean
   mathlib4_pr: 1610
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2992
   ported: true
   source:
-    commit: 995b47e555f1b6297c7cf16855f1023e355219fb
+    commit: 20715f4ac6819ef2453d9e5106ecd086a5dc2a5e
     repo: leanprover-community/mathlib
 data.finset.nat_antidiagonal:
   mathlib4_file: Mathlib/Data/Finset/NatAntidiagonal.lean
@@ -8695,16 +8688,9 @@ data.set.mul_antidiagonal:
 data.set.n_ary:
   mathlib4_file: Mathlib/Data/Set/NAry.lean
   mathlib4_pr: 969
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2992
   ported: true
   source:
-    commit: 995b47e555f1b6297c7cf16855f1023e355219fb
+    commit: 20715f4ac6819ef2453d9e5106ecd086a5dc2a5e
     repo: leanprover-community/mathlib
 data.set.opposite:
   mathlib4_file: Mathlib/Data/Set/Opposite.lean
@@ -8801,10 +8787,8 @@ data.set.sigma:
     repo: leanprover-community/mathlib
 data.set.sups:
   labels:
-  - color: e899cd
-    name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Set/Sups.lean

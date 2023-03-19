@@ -1318,7 +1318,7 @@ data.finset.interval: No mathlib4#2169 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 data.finset.lattice: Yes mathlib4#1606 1c857a1f6798cb054be942199463c2cf904cb937
 data.finset.locally_finite: Yes mathlib4#1837 f24cc2891c0e328f0ee8c57387103aa462c44b5e
 data.finset.mul_antidiagonal: Yes mathlib4#2158 0a0ec35061ed9960bf0e7ffb0335f44447b58977
-data.finset.n_ary: Yes mathlib4#1610 995b47e555f1b6297c7cf16855f1023e355219fb
+data.finset.n_ary: Yes mathlib4#1610 20715f4ac6819ef2453d9e5106ecd086a5dc2a5e
 data.finset.nat_antidiagonal: Yes mathlib4#1598 9003f28797c0664a49e4179487267c494477d853
 data.finset.noncomm_prod: Yes mathlib4#1681 509de852e1de55e1efa8eacfa11df0823f26f226
 data.finset.option: Yes mathlib4#1596 9003f28797c0664a49e4179487267c494477d853
@@ -1729,7 +1729,7 @@ data.set.intervals.unordered_interval: Yes mathlib4#1062 9003f28797c0664a49e4179
 data.set.intervals.with_bot_top: Yes mathlib4#1072 d012cd09a9b256d870751284dd6a29882b0be105
 data.set.lattice: Yes mathlib4#1121 b86832321b586c6ac23ef8cdef6a7a27e42b13bd
 data.set.mul_antidiagonal: Yes mathlib4#2152 0a0ec35061ed9960bf0e7ffb0335f44447b58977
-data.set.n_ary: Yes mathlib4#969 995b47e555f1b6297c7cf16855f1023e355219fb
+data.set.n_ary: Yes mathlib4#969 20715f4ac6819ef2453d9e5106ecd086a5dc2a5e
 data.set.opposite: Yes mathlib4#983 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 data.set.pairwise: Yes mathlib4#1175 207cfac9fcd06138865b5d04f7091e46d9320432
 data.set.pointwise.basic: Yes mathlib4#1188 207cfac9fcd06138865b5d04f7091e46d9320432
