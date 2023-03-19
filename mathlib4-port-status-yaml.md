@@ -7610,14 +7610,9 @@ data.nat.modeq:
     commit: 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
     repo: leanprover-community/mathlib
 data.nat.multiplicity:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Nat/Multiplicity.lean
   mathlib4_pr: 2974
-  ported: false
+  ported: true
   source:
     commit: ceb887ddf3344dab425292e497fa2af91498437c
     repo: leanprover-community/mathlib
