@@ -6163,6 +6163,8 @@ data.finset.sups:
   labels:
   - color: cc317c
     name: help wanted
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   - color: f99094
@@ -9020,10 +9022,10 @@ data.vector3:
     repo: leanprover-community/mathlib
 data.zmod.algebra:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   - color: acff3f
     name: easy
   mathlib4_file: Mathlib/Data/ZMod/Algebra.lean
