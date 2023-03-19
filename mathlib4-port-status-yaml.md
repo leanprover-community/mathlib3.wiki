@@ -7273,16 +7273,9 @@ data.multiset.sum:
 data.mv_polynomial.basic:
   mathlib4_file: Mathlib/Data/MvPolynomial/Basic.lean
   mathlib4_pr: 2861
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2954
   ported: true
   source:
-    commit: 65902a4a1a39ff6fdfb657a35dde2579dbb4a155
+    commit: 2d5739b61641ee4e7e53eca5688a08f66f2e6a60
     repo: leanprover-community/mathlib
 data.mv_polynomial.cardinal:
   ported: false
