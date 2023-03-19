@@ -1324,7 +1324,7 @@ data.finset.noncomm_prod: Yes mathlib4#1681 509de852e1de55e1efa8eacfa11df0823f26
 data.finset.option: Yes mathlib4#1596 9003f28797c0664a49e4179487267c494477d853
 data.finset.order: Yes mathlib4#1584 9003f28797c0664a49e4179487267c494477d853
 data.finset.pairwise: Yes mathlib4#1624 9003f28797c0664a49e4179487267c494477d853
-data.finset.pi: Yes mathlib4#1590 9003f28797c0664a49e4179487267c494477d853
+data.finset.pi: Yes mathlib4#1590 4c586d291f189eecb9d00581aeb3dd998ac34442
 data.finset.pi_induction: Yes mathlib4#1859 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 data.finset.pimage: Yes mathlib4#1965 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.finset.pointwise: Yes mathlib4#1911 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
@@ -1494,7 +1494,7 @@ data.multiset.locally_finite: Yes mathlib4#1980 59694bd07f0a39c5beccba34bd9f413a
 data.multiset.nat_antidiagonal: Yes mathlib4#1561 9003f28797c0664a49e4179487267c494477d853
 data.multiset.nodup: Yes mathlib4#429 f694c7dead66f5d4c80f446c796a5aad14707f0e ad
   hoc port exists
-data.multiset.pi: Yes mathlib4#1551 9003f28797c0664a49e4179487267c494477d853
+data.multiset.pi: Yes mathlib4#1551 4c586d291f189eecb9d00581aeb3dd998ac34442
 data.multiset.powerset: Yes mathlib4#1544 9003f28797c0664a49e4179487267c494477d853
 data.multiset.range: Yes mathlib4#1528 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 data.multiset.sections: Yes mathlib4#1554 9003f28797c0664a49e4179487267c494477d853

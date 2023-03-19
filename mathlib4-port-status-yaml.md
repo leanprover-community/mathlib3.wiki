@@ -6078,16 +6078,9 @@ data.finset.pairwise:
 data.finset.pi:
   mathlib4_file: Mathlib/Data/Finset/Pi.lean
   mathlib4_pr: 1590
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2220
   ported: true
   source:
-    commit: 9003f28797c0664a49e4179487267c494477d853
+    commit: 4c586d291f189eecb9d00581aeb3dd998ac34442
     repo: leanprover-community/mathlib
 data.finset.pi_induction:
   mathlib4_file: Mathlib/Data/Finset/PiInduction.lean
@@ -7226,16 +7219,9 @@ data.multiset.nodup:
 data.multiset.pi:
   mathlib4_file: Mathlib/Data/Multiset/Pi.lean
   mathlib4_pr: 1551
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2220
   ported: true
   source:
-    commit: 9003f28797c0664a49e4179487267c494477d853
+    commit: 4c586d291f189eecb9d00581aeb3dd998ac34442
     repo: leanprover-community/mathlib
 data.multiset.powerset:
   mathlib4_file: Mathlib/Data/Multiset/Powerset.lean
