@@ -12927,7 +12927,17 @@ topology.algebra.localization:
     commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
     repo: leanprover-community/mathlib
 topology.algebra.module.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Algebra/Module/Basic.lean
+  mathlib4_pr: 2983
   ported: false
+  source:
+    commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
+    repo: leanprover-community/mathlib
 topology.algebra.module.character_space:
   ported: false
 topology.algebra.module.determinant:
