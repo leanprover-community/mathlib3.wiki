@@ -7275,8 +7275,8 @@ data.mv_polynomial.basic:
   mathlib4_pr: 2861
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2954
