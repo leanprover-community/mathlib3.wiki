@@ -635,18 +635,9 @@ algebra.free_algebra:
 algebra.free_monoid.basic:
   mathlib4_file: Mathlib/Algebra/FreeMonoid/Basic.lean
   mathlib4_pr: 1443
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: acff3f
-      name: easy
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2050
   ported: true
   source:
-    commit: dd71334db81d0bd444af1ee339a29298bef40734
+    commit: 657df4339ae6ceada048c8a2980fb10e393143ec
     repo: leanprover-community/mathlib
 algebra.free_monoid.count:
   mathlib4_file: Mathlib/Algebra/FreeMonoid/Count.lean
@@ -8838,6 +8829,8 @@ data.set.sups:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Set/Sups.lean
