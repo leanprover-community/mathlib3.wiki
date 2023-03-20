@@ -509,10 +509,10 @@ algebra.direct_sum.decomposition:
   ported: false
 algebra.direct_sum.finsupp:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/DirectSum/Finsupp.lean
   mathlib4_pr: 2995
   ported: false
