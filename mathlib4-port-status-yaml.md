@@ -506,7 +506,17 @@ algebra.direct_sum.basic:
     commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
     repo: leanprover-community/mathlib
 algebra.direct_sum.decomposition:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/DirectSum/Decomposition.lean
+  mathlib4_pr: 3001
   ported: false
+  source:
+    commit: 4e861f25ba5ceef42ba0712d8ffeb32f38ad6441
+    repo: leanprover-community/mathlib
 algebra.direct_sum.finsupp:
   mathlib4_file: Mathlib/Algebra/DirectSum/Finsupp.lean
   mathlib4_pr: 2995
