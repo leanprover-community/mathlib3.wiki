@@ -12965,8 +12965,8 @@ topology.algebra.monoid:
   mathlib4_pr: 2245
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 2369
@@ -13316,8 +13316,8 @@ topology.continuous_function.basic:
   mathlib4_pr: 2053
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 2369
