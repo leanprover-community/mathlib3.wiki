@@ -63,7 +63,7 @@ algebra.big_operators.associated: Yes mathlib4#1943 f7fc89d5d5ff1db2d1242c7bb0e9
 algebra.big_operators.basic: Yes mathlib4#1628 6c5f73fd6f6cc83122788a80a27cdd54663609f4
 algebra.big_operators.fin: Yes mathlib4#1848 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 algebra.big_operators.finprod: Yes mathlib4#1766 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
-algebra.big_operators.finsupp: Yes mathlib4#1900 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+algebra.big_operators.finsupp: Yes mathlib4#1900 842328d9df7e96fd90fc424e115679c15fb23a71
 algebra.big_operators.intervals: Yes mathlib4#1901 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.big_operators.multiset.basic: Yes mathlib4#1526 6c5f73fd6f6cc83122788a80a27cdd54663609f4
 algebra.big_operators.multiset.lemmas: Yes mathlib4#1536 0a0ec35061ed9960bf0e7ffb0335f44447b58977
@@ -1342,10 +1342,10 @@ data.finsupp.antidiagonal: Yes mathlib4#2142 0a0ec35061ed9960bf0e7ffb0335f44447b
 data.finsupp.basic: Yes mathlib4#1949 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c Please
   wait for mathlib3#17012
 data.finsupp.big_operators: Yes mathlib4#1982 59694bd07f0a39c5beccba34bd9f413a160782bf
-data.finsupp.defs: Yes mathlib4#1807 6623e6af705e97002a9054c1c05a980180276fc1
+data.finsupp.defs: Yes mathlib4#1807 842328d9df7e96fd90fc424e115679c15fb23a71
 data.finsupp.fin: Yes mathlib4#1895 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.finsupp.fintype: Yes mathlib4#1936 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-data.finsupp.indicator: Yes mathlib4#1916 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+data.finsupp.indicator: Yes mathlib4#1916 842328d9df7e96fd90fc424e115679c15fb23a71
 data.finsupp.interval: Yes mathlib4#2151 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 data.finsupp.lex: Yes mathlib4#2272 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 data.finsupp.multiset: Yes mathlib4#1988 59694bd07f0a39c5beccba34bd9f413a160782bf

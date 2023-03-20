@@ -196,18 +196,9 @@ algebra.big_operators.finprod:
 algebra.big_operators.finsupp:
   mathlib4_file: Mathlib/Algebra/BigOperators/Finsupp.lean
   mathlib4_pr: 1900
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2258
   ported: true
   source:
-    commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+    commit: 842328d9df7e96fd90fc424e115679c15fb23a71
     repo: leanprover-community/mathlib
 algebra.big_operators.intervals:
   mathlib4_file: Mathlib/Algebra/BigOperators/Intervals.lean
@@ -5952,6 +5943,12 @@ data.finmap:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3006
+  - labels:
+    - color: ffee44
+      name: awaiting-review
     - color: f9c109
       name: needs-mathlib-SHA
     - color: D4C5F9
@@ -6231,18 +6228,9 @@ data.finsupp.big_operators:
 data.finsupp.defs:
   mathlib4_file: Mathlib/Data/Finsupp/Defs.lean
   mathlib4_pr: 1807
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2258
   ported: true
   source:
-    commit: 6623e6af705e97002a9054c1c05a980180276fc1
+    commit: 842328d9df7e96fd90fc424e115679c15fb23a71
     repo: leanprover-community/mathlib
 data.finsupp.fin:
   mathlib4_file: Mathlib/Data/Finsupp/Fin.lean
@@ -6261,18 +6249,9 @@ data.finsupp.fintype:
 data.finsupp.indicator:
   mathlib4_file: Mathlib/Data/Finsupp/Indicator.lean
   mathlib4_pr: 1916
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2258
   ported: true
   source:
-    commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+    commit: 842328d9df7e96fd90fc424e115679c15fb23a71
     repo: leanprover-community/mathlib
 data.finsupp.interval:
   mathlib4_file: Mathlib/Data/Finsupp/Interval.lean
