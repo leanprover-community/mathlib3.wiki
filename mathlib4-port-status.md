@@ -859,7 +859,7 @@ category_theory.closed.cartesian: 'No'
 category_theory.closed.functor: 'No'
 category_theory.closed.functor_category: 'No'
 category_theory.closed.ideal: 'No'
-category_theory.closed.monoidal: 'No'
+category_theory.closed.monoidal: No mathlib4#3002 c0e00a871b9f6d3aca7c10fb3abdc8720a2c5313
 category_theory.closed.types: 'No'
 category_theory.closed.zero: 'No'
 category_theory.cofiltered_system: 'No'

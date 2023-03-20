@@ -3471,7 +3471,15 @@ category_theory.closed.functor_category:
 category_theory.closed.ideal:
   ported: false
 category_theory.closed.monoidal:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Closed/Monoidal.lean
+  mathlib4_pr: 3002
   ported: false
+  source:
+    commit: c0e00a871b9f6d3aca7c10fb3abdc8720a2c5313
+    repo: leanprover-community/mathlib
 category_theory.closed.types:
   ported: false
 category_theory.closed.zero:
