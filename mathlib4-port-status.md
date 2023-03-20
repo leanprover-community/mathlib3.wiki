@@ -2605,7 +2605,7 @@ ring_theory.mv_polynomial.symmetric: Yes mathlib4#2981 70fd9563a21e7b963887c9360
 ring_theory.mv_polynomial.tower: Yes mathlib4#2897 bb168510ef455e9280a152e7f31673cabd3d7496
 ring_theory.nakayama: 'No'
 ring_theory.nilpotent: Yes mathlib4#2829 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
-ring_theory.noetherian: No mathlib4#2976 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
+ring_theory.noetherian: Yes mathlib4#2976 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 ring_theory.non_unital_subsemiring.basic: No mathlib4#1774 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 ring_theory.non_zero_divisors: Yes mathlib4#1717 1126441d6bccf98c81214a0780c73d499f6721fe
 ring_theory.norm: 'No'
