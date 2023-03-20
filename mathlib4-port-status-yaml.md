@@ -7281,7 +7281,17 @@ data.mv_polynomial.counit:
 data.mv_polynomial.derivation:
   ported: false
 data.mv_polynomial.equiv:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/MvPolynomial/Equiv.lean
+  mathlib4_pr: 2997
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 data.mv_polynomial.expand:
   ported: false
 data.mv_polynomial.funext:
