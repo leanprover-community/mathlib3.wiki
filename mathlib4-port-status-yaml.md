@@ -200,6 +200,8 @@ algebra.big_operators.finsupp:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2258
@@ -1245,8 +1247,6 @@ algebra.module.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 2926
   ported: true
   source:
@@ -1978,8 +1978,6 @@ algebra.periodic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 2926
   ported: true
   source:
@@ -2223,8 +2221,6 @@ algebra.star.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 2926
   ported: true
   source:
@@ -2250,8 +2246,6 @@ algebra.star.module:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 2926
   ported: true
   source:
@@ -2273,8 +2267,6 @@ algebra.star.pointwise:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 2926
   ported: true
   source:
@@ -2296,8 +2288,6 @@ algebra.star.self_adjoint:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 2926
   - labels:
     - color: f9d0c4
@@ -6236,6 +6226,8 @@ data.finsupp.defs:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2258
@@ -6264,6 +6256,8 @@ data.finsupp.indicator:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2258
