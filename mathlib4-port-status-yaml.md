@@ -8878,7 +8878,7 @@ data.stream.init:
     repo: leanprover-community/mathlib
 data.string.basic:
   comment:
-    message: see mathlib4#1054
+    message: mathlib4#1054 ; WIP @chabulhwi
   ported: false
 data.string.defs:
   comment:
