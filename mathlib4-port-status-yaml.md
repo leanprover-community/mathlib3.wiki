@@ -5947,6 +5947,8 @@ data.finmap:
       name: mathlib3-pair
     num: 3006
   - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
     - color: ffee44
       name: awaiting-review
     - color: f9c109
