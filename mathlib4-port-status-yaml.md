@@ -508,14 +508,9 @@ algebra.direct_sum.basic:
 algebra.direct_sum.decomposition:
   ported: false
 algebra.direct_sum.finsupp:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/DirectSum/Finsupp.lean
   mathlib4_pr: 2995
-  ported: false
+  ported: true
   source:
     commit: aca0874a9ce95510752f4075f80f273172e9b177
     repo: leanprover-community/mathlib
@@ -7073,6 +7068,8 @@ data.matrix.basic:
   labels:
   - color: cc317c
     name: help wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Matrix/Basic.lean
