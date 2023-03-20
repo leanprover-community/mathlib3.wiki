@@ -626,14 +626,9 @@ algebra.free:
     commit: 6d0adfa76594f304b4650d098273d4366edeb61b
     repo: leanprover-community/mathlib
 algebra.free_algebra:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/FreeAlgebra.lean
   mathlib4_pr: 2905
-  ported: false
+  ported: true
   source:
     commit: 6623e6af705e97002a9054c1c05a980180276fc1
     repo: leanprover-community/mathlib
@@ -12351,8 +12346,8 @@ ring_theory.nilpotent:
     repo: leanprover-community/mathlib
 ring_theory.noetherian:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Noetherian.lean
