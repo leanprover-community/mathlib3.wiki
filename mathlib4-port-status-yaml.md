@@ -5848,6 +5848,15 @@ data.fin.fin2:
 data.fin.interval:
   mathlib4_file: Mathlib/Data/Fin/Interval.lean
   mathlib4_pr: 1846
+  mathlib4_sync_prs:
+  - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3005
   ported: true
   source:
     commit: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
@@ -6363,6 +6372,15 @@ data.fintype.card_embedding:
 data.fintype.fin:
   mathlib4_file: Mathlib/Data/Fintype/Fin.lean
   mathlib4_pr: 1847
+  mathlib4_sync_prs:
+  - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3005
   ported: true
   source:
     commit: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
