@@ -3472,6 +3472,8 @@ category_theory.closed.ideal:
   ported: false
 category_theory.closed.monoidal:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Closed/Monoidal.lean
@@ -12556,7 +12558,17 @@ ring_theory.tensor_product:
 ring_theory.trace:
   ported: false
 ring_theory.unique_factorization_domain:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/UniqueFactorizationDomain.lean
+  mathlib4_pr: 3003
   ported: false
+  source:
+    commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
+    repo: leanprover-community/mathlib
 ring_theory.valuation.basic:
   mathlib4_file: Mathlib/RingTheory/Valuation/Basic.lean
   mathlib4_pr: 2846
