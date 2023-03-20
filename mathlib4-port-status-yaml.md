@@ -9887,7 +9887,7 @@ linear_algebra.affine_space.affine_subspace:
   mathlib4_pr: 2923
   ported: false
   source:
-    commit: b875cbb7f2aa2b4c685aaa2f99705689c95322ad
+    commit: e96bdfbd1e8c98a09ff75f7ac6204d142debc840
     repo: leanprover-community/mathlib
 linear_algebra.affine_space.basic:
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/Basic.lean
