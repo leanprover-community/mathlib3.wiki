@@ -438,7 +438,7 @@ algebra.squarefree: 'No'
 algebra.star.basic: Yes mathlib4#1331 44b58b42794e5abe2bf86397c38e26b587e07e59
 algebra.star.big_operators: Yes mathlib4#1648 008205aa645b3f194c1da47025c5f110c8406eab
 algebra.star.chsh: 'No'
-algebra.star.free: 'No'
+algebra.star.free: No mathlib4#3007 07c3cf2d851866ff7198219ed3fedf42e901f25c
 algebra.star.module: Yes mathlib4#2441 09d7fe375d1f63d17cf6b2aa4b413ab3e6ec49df
 algebra.star.pi: Yes mathlib4#1432 247a102b14f3cebfee126293341af5f6bed00237
 algebra.star.pointwise: Yes mathlib4#1749 2445c98ae4b87eabebdde552593519b9b6dc350c

@@ -2227,7 +2227,17 @@ algebra.star.big_operators:
 algebra.star.chsh:
   ported: false
 algebra.star.free:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Star/Free.lean
+  mathlib4_pr: 3007
   ported: false
+  source:
+    commit: 07c3cf2d851866ff7198219ed3fedf42e901f25c
+    repo: leanprover-community/mathlib
 algebra.star.module:
   mathlib4_file: Mathlib/Algebra/Star/Module.lean
   mathlib4_pr: 2441
@@ -13108,8 +13118,8 @@ topology.algebra.order.upper_lower:
   mathlib4_pr: 2503
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2896
