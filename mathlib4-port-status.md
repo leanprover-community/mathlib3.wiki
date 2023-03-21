@@ -1460,7 +1460,7 @@ data.list.range: Yes mathlib4#433 7b78d1776212a91ecc94cf601f83bdcc46b04213 mathl
 data.list.rdrop: Yes mathlib4#1382 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
 data.list.rotate: Yes mathlib4#1490 ccad6d5093bd2f5c6ca621fc74674cce51355af6
 data.list.sections: Yes mathlib4#1381 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
-data.list.sigma: Yes mathlib4#1493 ccad6d5093bd2f5c6ca621fc74674cce51355af6
+data.list.sigma: Yes mathlib4#1493 f694c7dead66f5d4c80f446c796a5aad14707f0e
 data.list.sort: Yes mathlib4#1632 f694c7dead66f5d4c80f446c796a5aad14707f0e
 data.list.sublists: Yes mathlib4#1494 ccad6d5093bd2f5c6ca621fc74674cce51355af6
 data.list.tfae: Yes mathlib4#1354 5a3e819569b0f12cbec59d740a2613018e7b8eec

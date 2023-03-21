@@ -7126,17 +7126,9 @@ data.list.sigma:
     - color: D4C5F9
       name: mathlib3-pair
     num: 1724
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: acff3f
-      name: easy
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3013
   ported: true
   source:
-    commit: ccad6d5093bd2f5c6ca621fc74674cce51355af6
+    commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
     repo: leanprover-community/mathlib
 data.list.sort:
   mathlib4_file: Mathlib/Data/List/Sort.lean
@@ -12464,8 +12456,8 @@ ring_theory.localization.cardinality:
   ported: false
 ring_theory.localization.fraction_ring:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Localization/FractionRing.lean
