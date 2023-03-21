@@ -7127,8 +7127,8 @@ data.list.sigma:
       name: mathlib3-pair
     num: 1724
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: acff3f
       name: easy
     - color: D4C5F9
