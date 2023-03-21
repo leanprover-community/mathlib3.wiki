@@ -1819,7 +1819,7 @@ field_theory.minpoly.field: 'No'
 field_theory.minpoly.is_integrally_closed: 'No'
 field_theory.mv_polynomial: 'No'
 field_theory.normal: 'No'
-field_theory.perfect_closure: No mathlib4#2879 70fd9563a21e7b963887c9360bd29b2393e6225a
+field_theory.perfect_closure: Yes mathlib4#2879 70fd9563a21e7b963887c9360bd29b2393e6225a
 field_theory.polynomial_galois_group: 'No'
 field_theory.primitive_element: 'No'
 field_theory.ratfunc: 'No'
