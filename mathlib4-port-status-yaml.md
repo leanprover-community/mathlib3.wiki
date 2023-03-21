@@ -6769,8 +6769,8 @@ data.list.alist:
   mathlib4_pr: 1530
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 1724
@@ -7043,11 +7043,19 @@ data.list.sigma:
   mathlib4_pr: 1493
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 1724
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: acff3f
+      name: easy
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3013
   ported: true
   source:
     commit: ccad6d5093bd2f5c6ca621fc74674cce51355af6
