@@ -13108,8 +13108,8 @@ topology.algebra.order.upper_lower:
   mathlib4_pr: 2503
   mathlib4_sync_prs:
   - labels:
-    - color: f9c109
-      name: needs-mathlib-SHA
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 2896
