@@ -9145,7 +9145,17 @@ data.zmod.basic:
     commit: 297619ec79dedf23525458b6bf5bf35c736fd2b8
     repo: leanprover-community/mathlib
 data.zmod.coprime:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/ZMod/Coprime.lean
+  mathlib4_pr: 3019
   ported: false
+  source:
+    commit: 4b4975cf92a1ffe2ddfeff6ff91b0c46a9162bf5
+    repo: leanprover-community/mathlib
 data.zmod.defs:
   mathlib4_file: Mathlib/Data/ZMod/Defs.lean
   mathlib4_pr: 1713
