@@ -2632,6 +2632,8 @@ analysis.calculus.conformal.normed_space:
   ported: false
 analysis.calculus.cont_diff:
   ported: false
+analysis.calculus.cont_diff_def:
+  ported: false
 analysis.calculus.darboux:
   ported: false
 analysis.calculus.deriv:
