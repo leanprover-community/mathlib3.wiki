@@ -10176,6 +10176,8 @@ linear_algebra.isomorphisms:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/LinearAlgebra/Isomorphisms.lean
   mathlib4_pr: 2364
   ported: false
@@ -13275,6 +13277,8 @@ topology.algebra.uniform_mul_action:
     repo: leanprover-community/mathlib
 topology.algebra.uniform_ring:
   labels:
+  - color: e899cd
+    name: WIP
   - color: ffee44
     name: awaiting-review
   - color: 006B75
