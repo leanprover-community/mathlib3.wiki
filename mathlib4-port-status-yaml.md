@@ -1211,7 +1211,17 @@ algebra.lie.skew_adjoint:
 algebra.lie.solvable:
   ported: false
 algebra.lie.subalgebra:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Lie/Subalgebra.lean
+  mathlib4_pr: 3016
   ported: false
+  source:
+    commit: 6d584f1709bedbed9175bd9350df46599bdd7213
+    repo: leanprover-community/mathlib
 algebra.lie.submodule:
   ported: false
 algebra.lie.tensor_product:

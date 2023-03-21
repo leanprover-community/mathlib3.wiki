@@ -284,7 +284,7 @@ algebra.lie.quotient: 'No'
 algebra.lie.semisimple: 'No'
 algebra.lie.skew_adjoint: 'No'
 algebra.lie.solvable: 'No'
-algebra.lie.subalgebra: 'No'
+algebra.lie.subalgebra: No mathlib4#3016 6d584f1709bedbed9175bd9350df46599bdd7213
 algebra.lie.submodule: 'No'
 algebra.lie.tensor_product: 'No'
 algebra.lie.universal_enveloping: 'No'
