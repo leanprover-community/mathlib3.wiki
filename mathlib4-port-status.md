@@ -113,7 +113,7 @@ algebra.category.Module.simple: 'No'
 algebra.category.Module.subobject: 'No'
 algebra.category.Module.tannaka: 'No'
 algebra.category.Mon.adjunctions: 'No'
-algebra.category.Mon.basic: No mathlib4#2902 4125b9adf2e268d1cf438092d690a78f7c664743
+algebra.category.Mon.basic: Yes mathlib4#2902 4125b9adf2e268d1cf438092d690a78f7c664743
 algebra.category.Mon.colimits: 'No'
 algebra.category.Mon.filtered_colimits: 'No'
 algebra.category.Mon.limits: 'No'

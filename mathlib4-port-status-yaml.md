@@ -349,14 +349,9 @@ algebra.category.Module.tannaka:
 algebra.category.Mon.adjunctions:
   ported: false
 algebra.category.Mon.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/MonCat/Basic.lean
   mathlib4_pr: 2902
-  ported: false
+  ported: true
   source:
     commit: 4125b9adf2e268d1cf438092d690a78f7c664743
     repo: leanprover-community/mathlib
@@ -613,6 +608,17 @@ algebra.field.defs:
 algebra.field.opposite:
   mathlib4_file: Mathlib/Algebra/Field/Opposite.lean
   mathlib4_pr: 1049
+  mathlib4_sync_prs:
+  - labels:
+    - color: e899cd
+      name: WIP
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 2940
   ported: true
   source:
     commit: aba57d4d3dae35460225919dcd82fe91355162f9
@@ -780,6 +786,17 @@ algebra.group.inj_surj:
 algebra.group.opposite:
   mathlib4_file: Mathlib/Algebra/Group/Opposite.lean
   mathlib4_pr: 912
+  mathlib4_sync_prs:
+  - labels:
+    - color: e899cd
+      name: WIP
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 2940
   ported: true
   source:
     commit: 655994e298904d7e5bbd1e18c95defd7b543eb94
@@ -2157,6 +2174,17 @@ algebra.ring.inj_surj:
 algebra.ring.opposite:
   mathlib4_file: Mathlib/Algebra/Ring/Opposite.lean
   mathlib4_pr: 977
+  mathlib4_sync_prs:
+  - labels:
+    - color: e899cd
+      name: WIP
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 2940
   ported: true
   source:
     commit: fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
@@ -6592,12 +6620,12 @@ data.int.cast.defs:
   - labels:
     - color: e899cd
       name: WIP
-    - color: f9d0c4
-      name: awaiting-author
-    - color: f9c109
-      name: needs-mathlib-SHA
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 2940
   ported: true
   source:
@@ -6613,6 +6641,17 @@ data.int.cast.field:
 data.int.cast.lemmas:
   mathlib4_file: Mathlib/Data/Int/Cast/Lemmas.lean
   mathlib4_pr: 995
+  mathlib4_sync_prs:
+  - labels:
+    - color: e899cd
+      name: WIP
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 2940
   ported: true
   source:
     commit: 7a89b1aed52bcacbcc4a8ad515e72c5c07268940
@@ -7431,6 +7470,17 @@ data.nat.bitwise:
 data.nat.cast.basic:
   mathlib4_file: Mathlib/Data/Nat/Cast/Basic.lean
   mathlib4_pr: 830
+  mathlib4_sync_prs:
+  - labels:
+    - color: e899cd
+      name: WIP
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 2940
   ported: true
   source:
     commit: fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
@@ -8316,6 +8366,17 @@ data.rat.big_operators:
 data.rat.cast:
   mathlib4_file: Mathlib/Data/Rat/Cast.lean
   mathlib4_pr: 1261
+  mathlib4_sync_prs:
+  - labels:
+    - color: e899cd
+      name: WIP
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 2940
   ported: true
   source:
     commit: 422e70f7ce183d2900c586a8cda8381e788a0c62
@@ -12229,10 +12290,10 @@ ring_theory.fintype:
     repo: leanprover-community/mathlib
 ring_theory.flat:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Flat.lean
   mathlib4_pr: 3009
   ported: false
@@ -12323,10 +12384,10 @@ ring_theory.ideal.quotient_operations:
     repo: leanprover-community/mathlib
 ring_theory.int.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Int/Basic.lean
   mathlib4_pr: 3014
   ported: false
