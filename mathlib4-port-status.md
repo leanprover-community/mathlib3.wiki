@@ -1511,7 +1511,7 @@ data.mv_polynomial.equiv: No mathlib4#2997 70fd9563a21e7b963887c9360bd29b2393e62
 data.mv_polynomial.expand: 'No'
 data.mv_polynomial.funext: 'No'
 data.mv_polynomial.invertible: Yes mathlib4#2963 f6c030fea3c2809bb489bc8901f307bf6b4bf0c0
-data.mv_polynomial.monad: No mathlib4#2887 9532aeba3ad43fb4dfc0ed02eea0b7a13d890813
+data.mv_polynomial.monad: No mathlib4#2887 5120cf49cb659e2499edd7e4d336a04efd598f2f
 data.mv_polynomial.pderiv: 'No'
 data.mv_polynomial.rename: Yes mathlib4#2886 eabc6192c84ccce3936a8577a987b80b95ba75f6
 data.mv_polynomial.supported: Yes mathlib4#2972 a26d17fcd679e43d380d0583b33c9eca5359d41e

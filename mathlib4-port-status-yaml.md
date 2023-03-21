@@ -7422,13 +7422,11 @@ data.mv_polynomial.monad:
     name: WIP
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Data/MvPolynomial/Monad.lean
   mathlib4_pr: 2887
   ported: false
   source:
-    commit: 9532aeba3ad43fb4dfc0ed02eea0b7a13d890813
+    commit: 5120cf49cb659e2499edd7e4d336a04efd598f2f
     repo: leanprover-community/mathlib
 data.mv_polynomial.pderiv:
   ported: false
