@@ -434,7 +434,7 @@ algebra.ring.ulift: Yes mathlib4#1240 13e18cfa070ea337ea960176414f5ae3a1534aae
 algebra.ring.units: Yes mathlib4#746 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
 algebra.ring_quot: No please wait for mathlib3#17892
 algebra.smul_with_zero: Yes mathlib4#1183 966e0cf0685c9cedf8a3283ac69eef4d5f2eaca2
-algebra.squarefree: 'No'
+algebra.squarefree: No mathlib4#3018 79de90f7beca025f469dcda978ae655c4d985946
 algebra.star.basic: Yes mathlib4#1331 44b58b42794e5abe2bf86397c38e26b587e07e59
 algebra.star.big_operators: Yes mathlib4#1648 008205aa645b3f194c1da47025c5f110c8406eab
 algebra.star.chsh: 'No'
@@ -859,7 +859,7 @@ category_theory.closed.cartesian: 'No'
 category_theory.closed.functor: 'No'
 category_theory.closed.functor_category: 'No'
 category_theory.closed.ideal: 'No'
-category_theory.closed.monoidal: No mathlib4#3002 c0e00a871b9f6d3aca7c10fb3abdc8720a2c5313
+category_theory.closed.monoidal: Yes mathlib4#3002 c0e00a871b9f6d3aca7c10fb3abdc8720a2c5313
 category_theory.closed.types: 'No'
 category_theory.closed.zero: 'No'
 category_theory.cofiltered_system: 'No'
@@ -2551,7 +2551,7 @@ ring_theory.finite_presentation: 'No'
 ring_theory.finite_type: 'No'
 ring_theory.finiteness: Yes mathlib4#2811 f5edf4694f7c478cbca7a2451bddbd221fc7f869
 ring_theory.fintype: Yes mathlib4#1712 1126441d6bccf98c81214a0780c73d499f6721fe
-ring_theory.flat: No mathlib4#3009 62c0a4ef1441edb463095ea02a06e87f3dfe135c
+ring_theory.flat: Yes mathlib4#3009 62c0a4ef1441edb463095ea02a06e87f3dfe135c
 ring_theory.fractional_ideal: 'No'
 ring_theory.free_comm_ring: 'No'
 ring_theory.free_ring: Yes mathlib4#2885 d6814c584384ddf2825ff038e868451a7c956f31
@@ -2573,7 +2573,7 @@ ring_theory.ideal.over: 'No'
 ring_theory.ideal.prod: Yes mathlib4#2877 052f6013363326d50cb99c6939814a4b8eb7b301
 ring_theory.ideal.quotient: Yes mathlib4#2412 bd9851ca476957ea4549eb19b40e7b5ade9428cc
 ring_theory.ideal.quotient_operations: No mathlib4#2757 e7f0ddbf65bd7181a85edb74b64bdc35ba4bdc74
-ring_theory.int.basic: No mathlib4#3014 2196ab363eb097c008d4497125e0dde23fb36db2
+ring_theory.int.basic: Yes mathlib4#3014 2196ab363eb097c008d4497125e0dde23fb36db2
 ring_theory.integral_closure: 'No'
 ring_theory.integral_domain: 'No'
 ring_theory.integrally_closed: 'No'

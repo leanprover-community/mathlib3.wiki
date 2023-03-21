@@ -2250,7 +2250,17 @@ algebra.smul_with_zero:
     commit: 966e0cf0685c9cedf8a3283ac69eef4d5f2eaca2
     repo: leanprover-community/mathlib
 algebra.squarefree:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Squarefree.lean
+  mathlib4_pr: 3018
   ported: false
+  source:
+    commit: 79de90f7beca025f469dcda978ae655c4d985946
+    repo: leanprover-community/mathlib
 algebra.star.basic:
   mathlib4_file: Mathlib/Algebra/Star/Basic.lean
   mathlib4_pr: 1331
@@ -3510,14 +3520,9 @@ category_theory.closed.functor_category:
 category_theory.closed.ideal:
   ported: false
 category_theory.closed.monoidal:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Closed/Monoidal.lean
   mathlib4_pr: 3002
-  ported: false
+  ported: true
   source:
     commit: c0e00a871b9f6d3aca7c10fb3abdc8720a2c5313
     repo: leanprover-community/mathlib
@@ -12299,14 +12304,9 @@ ring_theory.fintype:
     commit: 1126441d6bccf98c81214a0780c73d499f6721fe
     repo: leanprover-community/mathlib
 ring_theory.flat:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Flat.lean
   mathlib4_pr: 3009
-  ported: false
+  ported: true
   source:
     commit: 62c0a4ef1441edb463095ea02a06e87f3dfe135c
     repo: leanprover-community/mathlib
@@ -12393,14 +12393,9 @@ ring_theory.ideal.quotient_operations:
     commit: e7f0ddbf65bd7181a85edb74b64bdc35ba4bdc74
     repo: leanprover-community/mathlib
 ring_theory.int.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Int/Basic.lean
   mathlib4_pr: 3014
-  ported: false
+  ported: true
   source:
     commit: 2196ab363eb097c008d4497125e0dde23fb36db2
     repo: leanprover-community/mathlib
