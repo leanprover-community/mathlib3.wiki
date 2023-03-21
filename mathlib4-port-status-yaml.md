@@ -12267,14 +12267,9 @@ ring_theory.eisenstein_criterion:
 ring_theory.etale:
   ported: false
 ring_theory.euclidean_domain:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/EuclideanDomain.lean
   mathlib4_pr: 3017
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
@@ -12381,6 +12376,8 @@ ring_theory.ideal.quotient_operations:
     name: help wanted
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/RingTheory/Ideal/QuotientOperations.lean
   mathlib4_pr: 2757
   ported: false

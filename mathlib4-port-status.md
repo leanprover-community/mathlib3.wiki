@@ -2545,7 +2545,7 @@ ring_theory.discrete_valuation_ring: 'No'
 ring_theory.discriminant: 'No'
 ring_theory.eisenstein_criterion: 'No'
 ring_theory.etale: 'No'
-ring_theory.euclidean_domain: No mathlib4#3017 70fd9563a21e7b963887c9360bd29b2393e6225a
+ring_theory.euclidean_domain: Yes mathlib4#3017 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.filtration: 'No'
 ring_theory.finite_presentation: 'No'
 ring_theory.finite_type: 'No'
