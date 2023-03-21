@@ -610,14 +610,12 @@ algebra.field.opposite:
   mathlib4_pr: 1049
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 2940
   ported: true
   source:
@@ -788,14 +786,12 @@ algebra.group.opposite:
   mathlib4_pr: 912
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 2940
   ported: true
   source:
@@ -2176,14 +2172,12 @@ algebra.ring.opposite:
   mathlib4_pr: 977
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 2940
   ported: true
   source:
@@ -6620,14 +6614,12 @@ data.int.cast.defs:
   mathlib4_pr: 507
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 2940
   ported: true
   source:
@@ -6645,14 +6637,12 @@ data.int.cast.lemmas:
   mathlib4_pr: 995
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 2940
   ported: true
   source:
@@ -7446,14 +7436,12 @@ data.nat.cast.basic:
   mathlib4_pr: 830
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 2940
   ported: true
   source:
@@ -8342,14 +8330,12 @@ data.rat.cast:
   mathlib4_pr: 1261
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 2940
   ported: true
   source:
@@ -10178,14 +10164,9 @@ linear_algebra.general_linear_group:
     commit: 2705404e701abc6b3127da906f40bae062a169c9
     repo: leanprover-community/mathlib
 linear_algebra.invariant_basis_number:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/InvariantBasisNumber.lean
   mathlib4_pr: 3025
-  ported: false
+  ported: true
   source:
     commit: 5fd3186f1ec30a75d5f65732e3ce5e623382556f
     repo: leanprover-community/mathlib
