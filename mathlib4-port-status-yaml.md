@@ -12511,8 +12511,8 @@ ring_theory.prime:
     repo: leanprover-community/mathlib
 ring_theory.principal_ideal_domain:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/PrincipalIdealDomain.lean
@@ -12581,14 +12581,9 @@ ring_theory.tensor_product:
 ring_theory.trace:
   ported: false
 ring_theory.unique_factorization_domain:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/UniqueFactorizationDomain.lean
-  mathlib4_pr: 3012
-  ported: false
+  mathlib4_pr: 3003
+  ported: true
   source:
     commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
     repo: leanprover-community/mathlib
