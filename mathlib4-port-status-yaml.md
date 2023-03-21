@@ -12572,8 +12572,8 @@ ring_theory.trace:
   ported: false
 ring_theory.unique_factorization_domain:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/UniqueFactorizationDomain.lean
