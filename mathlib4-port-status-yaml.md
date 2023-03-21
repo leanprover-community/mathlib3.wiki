@@ -13972,8 +13972,6 @@ topology.partition_of_unity:
   ported: false
 topology.path_connected:
   labels:
-  - color: cc317c
-    name: help wanted
   - color: e899cd
     name: WIP
   - color: 006B75
