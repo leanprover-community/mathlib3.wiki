@@ -6845,8 +6845,8 @@ data.list.alist:
   - labels:
     - color: bfd4f2
       name: delegated
-    - color: f99094
-      name: merge-conflict
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 1724
@@ -7121,8 +7121,8 @@ data.list.sigma:
   - labels:
     - color: bfd4f2
       name: delegated
-    - color: f99094
-      name: merge-conflict
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 1724
