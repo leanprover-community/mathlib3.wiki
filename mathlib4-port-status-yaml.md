@@ -12303,6 +12303,8 @@ ring_theory.ideal.quotient_operations:
     repo: leanprover-community/mathlib
 ring_theory.int.basic:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Int/Basic.lean
