@@ -2748,7 +2748,7 @@ topology.algebra.module.multilinear: 'No'
 topology.algebra.module.simple: 'No'
 topology.algebra.module.strong_topology: 'No'
 topology.algebra.module.weak_dual: 'No'
-topology.algebra.monoid: Yes mathlib4#2245 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+topology.algebra.monoid: Yes mathlib4#2245 6efec6bb9fcaed3cf1baaddb2eaadd8a2a06679c
 topology.algebra.mul_action: Yes mathlib4#2013 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 topology.algebra.nonarchimedean.adic_topology: 'No'
 topology.algebra.nonarchimedean.bases: 'No'
@@ -2812,7 +2812,7 @@ topology.compact_open: Yes mathlib4#2123 4c19a16e4b705bf135cf9a80ac18fcc99c43851
 topology.connected: Yes mathlib4#1934 d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
 topology.constructions: Yes mathlib4#1906 0c1f285a9f6e608ae2bdffa3f993eafb01eba829
 topology.continuous_function.algebra: 'No'
-topology.continuous_function.basic: Yes mathlib4#2053 b363547b3113d350d053abdf2884e9850a56b205
+topology.continuous_function.basic: Yes mathlib4#2053 6efec6bb9fcaed3cf1baaddb2eaadd8a2a06679c
 topology.continuous_function.bounded: 'No'
 topology.continuous_function.cocompact_map: Yes mathlib4#2130 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 topology.continuous_function.compact: 'No'

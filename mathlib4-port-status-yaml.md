@@ -12962,18 +12962,9 @@ topology.algebra.module.weak_dual:
 topology.algebra.monoid:
   mathlib4_file: Mathlib/Topology/Algebra/Monoid.lean
   mathlib4_pr: 2245
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2369
   ported: true
   source:
-    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    commit: 6efec6bb9fcaed3cf1baaddb2eaadd8a2a06679c
     repo: leanprover-community/mathlib
 topology.algebra.mul_action:
   mathlib4_file: Mathlib/Topology/Algebra/MulAction.lean
@@ -13315,18 +13306,9 @@ topology.continuous_function.algebra:
 topology.continuous_function.basic:
   mathlib4_file: Mathlib/Topology/ContinuousFunction/Basic.lean
   mathlib4_pr: 2053
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2369
   ported: true
   source:
-    commit: b363547b3113d350d053abdf2884e9850a56b205
+    commit: 6efec6bb9fcaed3cf1baaddb2eaadd8a2a06679c
     repo: leanprover-community/mathlib
 topology.continuous_function.bounded:
   ported: false
