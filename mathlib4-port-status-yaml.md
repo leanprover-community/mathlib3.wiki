@@ -12288,7 +12288,17 @@ ring_theory.ideal.quotient_operations:
     commit: e7f0ddbf65bd7181a85edb74b64bdc35ba4bdc74
     repo: leanprover-community/mathlib
 ring_theory.int.basic:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Int/Basic.lean
+  mathlib4_pr: 3014
   ported: false
+  source:
+    commit: 2196ab363eb097c008d4497125e0dde23fb36db2
+    repo: leanprover-community/mathlib
 ring_theory.integral_closure:
   ported: false
 ring_theory.integral_domain:
@@ -12519,12 +12529,12 @@ ring_theory.prime:
     repo: leanprover-community/mathlib
 ring_theory.principal_ideal_domain:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/PrincipalIdealDomain.lean
-  mathlib4_pr: 3012
+  mathlib4_pr: 3014
   ported: false
   source:
     commit: 6010cf523816335f7bae7f8584cb2edaace73940
