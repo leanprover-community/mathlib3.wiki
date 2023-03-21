@@ -2102,6 +2102,15 @@ algebra.ring.aut:
 algebra.ring.basic:
   mathlib4_file: Mathlib/Algebra/Ring/Basic.lean
   mathlib4_pr: 4
+  mathlib4_sync_prs:
+  - labels:
+    - color: bfd4f2
+      name: delegated
+    - color: 06e039
+      name: ready-to-merge
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2940
   ported: true
   source:
     commit: 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
@@ -2137,6 +2146,15 @@ algebra.ring.comp_typeclasses:
 algebra.ring.defs:
   mathlib4_file: Mathlib/Algebra/Ring/Defs.lean
   mathlib4_pr: 655
+  mathlib4_sync_prs:
+  - labels:
+    - color: bfd4f2
+      name: delegated
+    - color: 06e039
+      name: ready-to-merge
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2940
   ported: true
   source:
     commit: 314d3a578607dbd2eb2481ab15fceeb62b36cbdb
