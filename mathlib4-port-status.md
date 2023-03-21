@@ -2330,7 +2330,7 @@ number_theory.pell_matiyasevic: 'No'
 number_theory.prime_counting: 'No'
 number_theory.primes_congruent_one: 'No'
 number_theory.primorial: Yes mathlib4#2137 0a0ec35061ed9960bf0e7ffb0335f44447b58977
-number_theory.pythagorean_triples: 'No'
+number_theory.pythagorean_triples: No mathlib4#3022 70fd9563a21e7b963887c9360bd29b2393e6225a
 number_theory.ramification_inertia: 'No'
 number_theory.sum_four_squares: 'No'
 number_theory.sum_two_squares: 'No'

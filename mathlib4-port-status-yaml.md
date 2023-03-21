@@ -11190,7 +11190,17 @@ number_theory.primorial:
     commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
     repo: leanprover-community/mathlib
 number_theory.pythagorean_triples:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/NumberTheory/PythagoreanTriples.lean
+  mathlib4_pr: 3022
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 number_theory.ramification_inertia:
   ported: false
 number_theory.sum_four_squares:
