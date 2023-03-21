@@ -10393,12 +10393,10 @@ linear_algebra.ray:
     repo: leanprover-community/mathlib
 linear_algebra.sesquilinear_form:
   labels:
-  - color: cc317c
-    name: help wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/LinearAlgebra/SesquilinearForm.lean
   mathlib4_pr: 2607
   ported: false
