@@ -6017,12 +6017,6 @@ data.finmap:
   mathlib4_pr: 1591
   mathlib4_sync_prs:
   - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3006
-  - labels:
     - color: 1d76db
       name: blocked-by-other-PR
     - color: ffee44
@@ -6034,7 +6028,7 @@ data.finmap:
     num: 2359
   ported: true
   source:
-    commit: 9003f28797c0664a49e4179487267c494477d853
+    commit: c3fc15b26b3ff8958ec3e5711177a9ae3d5c45b7
     repo: leanprover-community/mathlib
 data.finset.basic:
   comment:
@@ -6842,18 +6836,9 @@ data.lazy_list.basic:
 data.list.alist:
   mathlib4_file: Mathlib/Data/List/AList.lean
   mathlib4_pr: 1530
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 1724
   ported: true
   source:
-    commit: 9003f28797c0664a49e4179487267c494477d853
+    commit: f808feb6c18afddb25e66a71d317643cf7fb5fbb
     repo: leanprover-community/mathlib
 data.list.basic:
   mathlib4_file: Mathlib/Data/List/Basic.lean
@@ -7118,18 +7103,9 @@ data.list.sections:
 data.list.sigma:
   mathlib4_file: Mathlib/Data/List/Sigma.lean
   mathlib4_pr: 1493
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 1724
   ported: true
   source:
-    commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
+    commit: f808feb6c18afddb25e66a71d317643cf7fb5fbb
     repo: leanprover-community/mathlib
 data.list.sort:
   mathlib4_file: Mathlib/Data/List/Sort.lean
@@ -11192,8 +11168,8 @@ number_theory.primorial:
     repo: leanprover-community/mathlib
 number_theory.pythagorean_triples:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/NumberTheory/PythagoreanTriples.lean

@@ -1305,7 +1305,7 @@ data.finite.basic: Yes mathlib4#1722 1126441d6bccf98c81214a0780c73d499f6721fe
 data.finite.card: Yes mathlib4#2183 dde670c9a3f503647fd5bfdf1037bad526d3397a
 data.finite.defs: Yes mathlib4#698 a148d797a1094ab554ad4183a4ad6f130358ef64
 data.finite.set: Yes mathlib4#1685 509de852e1de55e1efa8eacfa11df0823f26f226
-data.finmap: Yes mathlib4#1591 9003f28797c0664a49e4179487267c494477d853
+data.finmap: Yes mathlib4#1591 c3fc15b26b3ff8958ec3e5711177a9ae3d5c45b7
 data.finset.basic: Yes mathlib4#429 68cc421841f2ebb8ad2b5a35a853895feb4b850a mathlib4#1555
   ; ad hoc port exists
 data.finset.card: Yes mathlib4#1589 9003f28797c0664a49e4179487267c494477d853
@@ -1420,7 +1420,7 @@ data.is_R_or_C.lemmas: 'No'
 data.json: 'No'
 data.lazy_list: Yes mathlib4#686 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
 data.lazy_list.basic: Yes mathlib4#1776 1f0096e6caa61e9c849ec2adbd227e960e9dff58
-data.list.alist: Yes mathlib4#1530 9003f28797c0664a49e4179487267c494477d853
+data.list.alist: Yes mathlib4#1530 f808feb6c18afddb25e66a71d317643cf7fb5fbb
 data.list.basic: Yes _ 9da1b3534b65d9661eb8f42443598a92bbb49211
 data.list.big_operators.basic: Yes mathlib4#1380 6c5f73fd6f6cc83122788a80a27cdd54663609f4
 data.list.big_operators.lemmas: Yes mathlib4#1423 f694c7dead66f5d4c80f446c796a5aad14707f0e
@@ -1460,7 +1460,7 @@ data.list.range: Yes mathlib4#433 7b78d1776212a91ecc94cf601f83bdcc46b04213 mathl
 data.list.rdrop: Yes mathlib4#1382 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
 data.list.rotate: Yes mathlib4#1490 ccad6d5093bd2f5c6ca621fc74674cce51355af6
 data.list.sections: Yes mathlib4#1381 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
-data.list.sigma: Yes mathlib4#1493 f694c7dead66f5d4c80f446c796a5aad14707f0e
+data.list.sigma: Yes mathlib4#1493 f808feb6c18afddb25e66a71d317643cf7fb5fbb
 data.list.sort: Yes mathlib4#1632 f694c7dead66f5d4c80f446c796a5aad14707f0e
 data.list.sublists: Yes mathlib4#1494 ccad6d5093bd2f5c6ca621fc74674cce51355af6
 data.list.tfae: Yes mathlib4#1354 5a3e819569b0f12cbec59d740a2613018e7b8eec
