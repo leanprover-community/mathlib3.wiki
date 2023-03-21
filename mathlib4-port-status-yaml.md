@@ -1239,8 +1239,8 @@ algebra.lie.solvable:
   ported: false
 algebra.lie.subalgebra:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Lie/Subalgebra.lean
@@ -13972,8 +13972,8 @@ topology.partition_of_unity:
   ported: false
 topology.path_connected:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/PathConnected.lean
