@@ -1922,7 +1922,7 @@ group_theory.p_group: 'No'
 group_theory.perm.basic: Yes mathlib4#1105 b86832321b586c6ac23ef8cdef6a7a27e42b13bd
 group_theory.perm.cycle.basic: Yes mathlib4#2528 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 group_theory.perm.cycle.concrete: 'No'
-group_theory.perm.cycle.type: 'No'
+group_theory.perm.cycle.type: No mathlib4#3027 47adfab39a11a072db552f47594bf8ed2cf8a722
 group_theory.perm.fin: 'No'
 group_theory.perm.list: Yes mathlib4#1631 9003f28797c0664a49e4179487267c494477d853
 group_theory.perm.option: Yes mathlib4#2523 c3019c79074b0619edb4b27553a91b2e82242395

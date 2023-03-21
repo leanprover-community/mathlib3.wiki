@@ -1427,6 +1427,15 @@ algebra.ne_zero:
 algebra.opposites:
   mathlib4_file: Mathlib/Algebra/Opposites.lean
   mathlib4_pr: 644
+  mathlib4_sync_prs:
+  - labels:
+    - color: bfd4f2
+      name: delegated
+    - color: 06e039
+      name: ready-to-merge
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2940
   ported: true
   source:
     commit: 7a89b1aed52bcacbcc4a8ad515e72c5c07268940
@@ -9685,7 +9694,12 @@ group_theory.perm.cycle.basic:
 group_theory.perm.cycle.concrete:
   ported: false
 group_theory.perm.cycle.type:
+  mathlib4_file: Mathlib/GroupTheory/Perm/Cycle/Type.lean
+  mathlib4_pr: 3027
   ported: false
+  source:
+    commit: 47adfab39a11a072db552f47594bf8ed2cf8a722
+    repo: leanprover-community/mathlib
 group_theory.perm.fin:
   ported: false
 group_theory.perm.list:
