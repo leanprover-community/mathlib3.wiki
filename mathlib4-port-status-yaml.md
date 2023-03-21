@@ -349,7 +349,17 @@ algebra.category.Module.tannaka:
 algebra.category.Mon.adjunctions:
   ported: false
 algebra.category.Mon.basic:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
+  mathlib4_file: Mathlib/Algebra/Category/MonCat/Basic.lean
+  mathlib4_pr: 2902
   ported: false
+  source:
+    commit: 4125b9adf2e268d1cf438092d690a78f7c664743
+    repo: leanprover-community/mathlib
 algebra.category.Mon.colimits:
   ported: false
 algebra.category.Mon.filtered_colimits:
@@ -3473,10 +3483,10 @@ category_theory.closed.ideal:
   ported: false
 category_theory.closed.monoidal:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Closed/Monoidal.lean
   mathlib4_pr: 3002
   ported: false
@@ -7146,7 +7156,17 @@ data.matrix.rank:
 data.mllist:
   comment:
     message: probably not needed
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/ListM.lean
+  mathlib4_pr: 2945
   ported: false
+  source:
+    commit: 8f6fd1b69096c6a587f745d354306c0d46396915
+    repo: leanprover-community/mathlib
 data.multiset.antidiagonal:
   mathlib4_file: Mathlib/Data/Multiset/Antidiagonal.lean
   mathlib4_pr: 1562
@@ -9216,10 +9236,10 @@ field_theory.normal:
   ported: false
 field_theory.perfect_closure:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/FieldTheory/PerfectClosure.lean
   mathlib4_pr: 2879
   ported: false
@@ -13428,10 +13448,10 @@ topology.extend_from:
     repo: leanprover-community/mathlib
 topology.fiber_bundle.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/FiberBundle/Basic.lean
   mathlib4_pr: 2862
   ported: false

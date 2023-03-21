@@ -113,7 +113,7 @@ algebra.category.Module.simple: 'No'
 algebra.category.Module.subobject: 'No'
 algebra.category.Module.tannaka: 'No'
 algebra.category.Mon.adjunctions: 'No'
-algebra.category.Mon.basic: 'No'
+algebra.category.Mon.basic: No mathlib4#2902 4125b9adf2e268d1cf438092d690a78f7c664743
 algebra.category.Mon.colimits: 'No'
 algebra.category.Mon.filtered_colimits: 'No'
 algebra.category.Mon.limits: 'No'
@@ -1477,7 +1477,8 @@ data.matrix.kronecker: 'No'
 data.matrix.notation: 'No'
 data.matrix.pequiv: 'No'
 data.matrix.rank: 'No'
-data.mllist: No probably not needed
+data.mllist: No mathlib4#2945 8f6fd1b69096c6a587f745d354306c0d46396915 probably not
+  needed
 data.multiset.antidiagonal: Yes mathlib4#1562 9003f28797c0664a49e4179487267c494477d853
 data.multiset.basic: Yes mathlib4#429 f3187269ad18e82a809428a42d6282ce81e4ebcc mathlib4#1491
   ; ad hoc port exists
