@@ -4846,7 +4846,12 @@ category_theory.sigma.basic:
 category_theory.simple:
   ported: false
 category_theory.single_obj:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/SingleObj.lean
+  mathlib4_pr: 3021
+  ported: true
+  source:
+    commit: 56adee5b5eef9e734d82272918300fca4f3e7cef
+    repo: leanprover-community/mathlib
 category_theory.sites.adjunction:
   ported: false
 category_theory.sites.canonical:
@@ -4871,6 +4876,8 @@ category_theory.sites.grothendieck:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Sites/Grothendieck.lean
   mathlib4_pr: 2795
   ported: false
@@ -9107,7 +9114,12 @@ data.zmod.basic:
     commit: 297619ec79dedf23525458b6bf5bf35c736fd2b8
     repo: leanprover-community/mathlib
 data.zmod.coprime:
-  ported: false
+  mathlib4_file: Mathlib/Data/ZMod/Coprime.lean
+  mathlib4_pr: 3019
+  ported: true
+  source:
+    commit: 4b4975cf92a1ffe2ddfeff6ff91b0c46a9162bf5
+    repo: leanprover-community/mathlib
 data.zmod.defs:
   mathlib4_file: Mathlib/Data/ZMod/Defs.lean
   mathlib4_pr: 1713
@@ -13282,14 +13294,10 @@ topology.algebra.uniform_mul_action:
     repo: leanprover-community/mathlib
 topology.algebra.uniform_ring:
   labels:
-  - color: cc317c
-    name: help wanted
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Topology/Algebra/UniformRing.lean
   mathlib4_pr: 2789
   ported: false
