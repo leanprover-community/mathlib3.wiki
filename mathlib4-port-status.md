@@ -1102,7 +1102,7 @@ category_theory.quotient: Yes mathlib4#2339 740acc0e6f9adf4423f92a485d0456fc2714
 category_theory.shift: 'No'
 category_theory.sigma.basic: Yes mathlib4#1147 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 category_theory.simple: 'No'
-category_theory.single_obj: 'No'
+category_theory.single_obj: No mathlib4#3021 56adee5b5eef9e734d82272918300fca4f3e7cef
 category_theory.sites.adjunction: 'No'
 category_theory.sites.canonical: 'No'
 category_theory.sites.closed: 'No'

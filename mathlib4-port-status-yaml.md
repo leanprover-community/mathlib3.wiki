@@ -4837,7 +4837,17 @@ category_theory.sigma.basic:
 category_theory.simple:
   ported: false
 category_theory.single_obj:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/SingleObj.lean
+  mathlib4_pr: 3021
   ported: false
+  source:
+    commit: 56adee5b5eef9e734d82272918300fca4f3e7cef
+    repo: leanprover-community/mathlib
 category_theory.sites.adjunction:
   ported: false
 category_theory.sites.canonical:
