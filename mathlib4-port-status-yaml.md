@@ -6014,8 +6014,8 @@ data.finmap:
   mathlib4_pr: 1591
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3006
@@ -6843,10 +6843,10 @@ data.list.alist:
   mathlib4_pr: 1530
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: bfd4f2
       name: delegated
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 1724
@@ -7119,10 +7119,10 @@ data.list.sigma:
   mathlib4_pr: 1493
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: bfd4f2
       name: delegated
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 1724
