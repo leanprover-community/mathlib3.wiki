@@ -2029,7 +2029,7 @@ linear_algebra.free_module.pid: 'No'
 linear_algebra.free_module.rank: 'No'
 linear_algebra.free_module.strong_rank_condition: 'No'
 linear_algebra.general_linear_group: Yes mathlib4#2035 2705404e701abc6b3127da906f40bae062a169c9
-linear_algebra.invariant_basis_number: 'No'
+linear_algebra.invariant_basis_number: No mathlib4#3025 5fd3186f1ec30a75d5f65732e3ce5e623382556f
 linear_algebra.isomorphisms: No mathlib4#2364 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 linear_algebra.lagrange: 'No'
 linear_algebra.linear_independent: Yes mathlib4#2436 6d584f1709bedbed9175bd9350df46599bdd7213

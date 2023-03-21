@@ -5926,8 +5926,6 @@ data.fin.interval:
   mathlib4_pr: 1846
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: ffee44
       name: awaiting-review
     - color: D4C5F9
@@ -6440,8 +6438,6 @@ data.fintype.fin:
   mathlib4_pr: 1847
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: ffee44
       name: awaiting-review
     - color: D4C5F9
@@ -10226,7 +10222,17 @@ linear_algebra.general_linear_group:
     commit: 2705404e701abc6b3127da906f40bae062a169c9
     repo: leanprover-community/mathlib
 linear_algebra.invariant_basis_number:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/InvariantBasisNumber.lean
+  mathlib4_pr: 3025
   ported: false
+  source:
+    commit: 5fd3186f1ec30a75d5f65732e3ce5e623382556f
+    repo: leanprover-community/mathlib
 linear_algebra.isomorphisms:
   labels:
   - color: ffee44
