@@ -4846,17 +4846,7 @@ category_theory.sigma.basic:
 category_theory.simple:
   ported: false
 category_theory.single_obj:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/CategoryTheory/SingleObj.lean
-  mathlib4_pr: 3021
   ported: false
-  source:
-    commit: 56adee5b5eef9e734d82272918300fca4f3e7cef
-    repo: leanprover-community/mathlib
 category_theory.sites.adjunction:
   ported: false
 category_theory.sites.canonical:
@@ -9117,17 +9107,7 @@ data.zmod.basic:
     commit: 297619ec79dedf23525458b6bf5bf35c736fd2b8
     repo: leanprover-community/mathlib
 data.zmod.coprime:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Data/ZMod/Coprime.lean
-  mathlib4_pr: 3019
   ported: false
-  source:
-    commit: 4b4975cf92a1ffe2ddfeff6ff91b0c46a9162bf5
-    repo: leanprover-community/mathlib
 data.zmod.defs:
   mathlib4_file: Mathlib/Data/ZMod/Defs.lean
   mathlib4_pr: 1713
@@ -10187,10 +10167,10 @@ linear_algebra.general_linear_group:
     repo: leanprover-community/mathlib
 linear_algebra.invariant_basis_number:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/InvariantBasisNumber.lean
   mathlib4_pr: 3025
   ported: false
