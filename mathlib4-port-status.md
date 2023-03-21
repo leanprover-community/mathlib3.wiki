@@ -113,7 +113,7 @@ algebra.category.Module.simple: 'No'
 algebra.category.Module.subobject: 'No'
 algebra.category.Module.tannaka: 'No'
 algebra.category.Mon.adjunctions: 'No'
-algebra.category.Mon.basic: 'No'
+algebra.category.Mon.basic: No mathlib4#2902 4125b9adf2e268d1cf438092d690a78f7c664743
 algebra.category.Mon.colimits: 'No'
 algebra.category.Mon.filtered_colimits: 'No'
 algebra.category.Mon.limits: 'No'
@@ -1477,7 +1477,8 @@ data.matrix.kronecker: 'No'
 data.matrix.notation: 'No'
 data.matrix.pequiv: 'No'
 data.matrix.rank: 'No'
-data.mllist: No probably not needed
+data.mllist: No mathlib4#2945 8f6fd1b69096c6a587f745d354306c0d46396915 probably not
+  needed
 data.multiset.antidiagonal: Yes mathlib4#1562 9003f28797c0664a49e4179487267c494477d853
 data.multiset.basic: Yes mathlib4#429 f3187269ad18e82a809428a42d6282ce81e4ebcc mathlib4#1491
   ; ad hoc port exists
@@ -2636,7 +2637,7 @@ ring_theory.power_basis: 'No'
 ring_theory.power_series.basic: 'No'
 ring_theory.power_series.well_known: 'No'
 ring_theory.prime: Yes mathlib4#1646 008205aa645b3f194c1da47025c5f110c8406eab
-ring_theory.principal_ideal_domain: No mathlib4#3014 6010cf523816335f7bae7f8584cb2edaace73940
+ring_theory.principal_ideal_domain: Yes mathlib4#3012 6010cf523816335f7bae7f8584cb2edaace73940
 ring_theory.quotient_nilpotent: 'No'
 ring_theory.quotient_noetherian: 'No'
 ring_theory.rees_algebra: 'No'

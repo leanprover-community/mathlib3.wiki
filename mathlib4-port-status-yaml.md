@@ -349,7 +349,17 @@ algebra.category.Module.tannaka:
 algebra.category.Mon.adjunctions:
   ported: false
 algebra.category.Mon.basic:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Category/MonCat/Basic.lean
+  mathlib4_pr: 2902
   ported: false
+  source:
+    commit: 4125b9adf2e268d1cf438092d690a78f7c664743
+    repo: leanprover-community/mathlib
 algebra.category.Mon.colimits:
   ported: false
 algebra.category.Mon.filtered_colimits:
@@ -7146,7 +7156,17 @@ data.matrix.rank:
 data.mllist:
   comment:
     message: probably not needed
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/ListM.lean
+  mathlib4_pr: 2945
   ported: false
+  source:
+    commit: 8f6fd1b69096c6a587f745d354306c0d46396915
+    repo: leanprover-community/mathlib
 data.multiset.antidiagonal:
   mathlib4_file: Mathlib/Data/Multiset/Antidiagonal.lean
   mathlib4_pr: 1562
@@ -12542,14 +12562,9 @@ ring_theory.prime:
     commit: 008205aa645b3f194c1da47025c5f110c8406eab
     repo: leanprover-community/mathlib
 ring_theory.principal_ideal_domain:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/PrincipalIdealDomain.lean
-  mathlib4_pr: 3014
-  ported: false
+  mathlib4_pr: 3012
+  ported: true
   source:
     commit: 6010cf523816335f7bae7f8584cb2edaace73940
     repo: leanprover-community/mathlib
