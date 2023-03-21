@@ -2251,10 +2251,10 @@ algebra.smul_with_zero:
     repo: leanprover-community/mathlib
 algebra.squarefree:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Squarefree.lean
   mathlib4_pr: 3018
   ported: false
@@ -9123,10 +9123,10 @@ data.zmod.basic:
     repo: leanprover-community/mathlib
 data.zmod.coprime:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/ZMod/Coprime.lean
   mathlib4_pr: 3019
   ported: false
@@ -11137,8 +11137,8 @@ number_theory.padics.padic_numbers:
   ported: false
 number_theory.padics.padic_val:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/NumberTheory/Padics/PadicVal.lean
