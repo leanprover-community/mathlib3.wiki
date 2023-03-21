@@ -13116,16 +13116,9 @@ topology.algebra.order.t5:
 topology.algebra.order.upper_lower:
   mathlib4_file: Mathlib/Topology/Algebra/Order/UpperLower.lean
   mathlib4_pr: 2503
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2896
   ported: true
   source:
-    commit: 4330aae21f538b862f8aead371cfb6ee556398f1
+    commit: 992efbda6f85a5c9074375d3c7cb9764c64d8f72
     repo: leanprover-community/mathlib
 topology.algebra.polynomial:
   ported: false
