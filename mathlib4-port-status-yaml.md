@@ -10190,8 +10190,8 @@ linear_algebra.general_linear_group:
     repo: leanprover-community/mathlib
 linear_algebra.invariant_basis_number:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/InvariantBasisNumber.lean
