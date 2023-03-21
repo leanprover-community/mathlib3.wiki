@@ -12267,7 +12267,17 @@ ring_theory.eisenstein_criterion:
 ring_theory.etale:
   ported: false
 ring_theory.euclidean_domain:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/EuclideanDomain.lean
+  mathlib4_pr: 3017
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 ring_theory.filtration:
   ported: false
 ring_theory.finite_presentation:
