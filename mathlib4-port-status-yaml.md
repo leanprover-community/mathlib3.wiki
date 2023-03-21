@@ -12376,8 +12376,6 @@ ring_theory.ideal.quotient_operations:
     name: help wanted
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/RingTheory/Ideal/QuotientOperations.lean
   mathlib4_pr: 2757
   ported: false
