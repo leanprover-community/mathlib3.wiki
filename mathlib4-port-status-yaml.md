@@ -6769,6 +6769,8 @@ data.list.alist:
   mathlib4_pr: 1530
   mathlib4_sync_prs:
   - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
     - color: bfd4f2
       name: delegated
     - color: D4C5F9
@@ -7043,6 +7045,8 @@ data.list.sigma:
   mathlib4_pr: 1493
   mathlib4_sync_prs:
   - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
     - color: bfd4f2
       name: delegated
     - color: D4C5F9
