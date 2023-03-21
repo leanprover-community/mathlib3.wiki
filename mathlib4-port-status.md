@@ -434,7 +434,7 @@ algebra.ring.ulift: Yes mathlib4#1240 13e18cfa070ea337ea960176414f5ae3a1534aae
 algebra.ring.units: Yes mathlib4#746 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
 algebra.ring_quot: No please wait for mathlib3#17892
 algebra.smul_with_zero: Yes mathlib4#1183 966e0cf0685c9cedf8a3283ac69eef4d5f2eaca2
-algebra.squarefree: No mathlib4#3018 79de90f7beca025f469dcda978ae655c4d985946
+algebra.squarefree: Yes mathlib4#3018 79de90f7beca025f469dcda978ae655c4d985946
 algebra.star.basic: Yes mathlib4#1331 44b58b42794e5abe2bf86397c38e26b587e07e59
 algebra.star.big_operators: Yes mathlib4#1648 008205aa645b3f194c1da47025c5f110c8406eab
 algebra.star.chsh: 'No'

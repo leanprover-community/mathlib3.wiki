@@ -2250,14 +2250,9 @@ algebra.smul_with_zero:
     commit: 966e0cf0685c9cedf8a3283ac69eef4d5f2eaca2
     repo: leanprover-community/mathlib
 algebra.squarefree:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Squarefree.lean
   mathlib4_pr: 3018
-  ported: false
+  ported: true
   source:
     commit: 79de90f7beca025f469dcda978ae655c4d985946
     repo: leanprover-community/mathlib
@@ -4852,10 +4847,10 @@ category_theory.simple:
   ported: false
 category_theory.single_obj:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/SingleObj.lean
   mathlib4_pr: 3021
   ported: false
