@@ -4263,6 +4263,8 @@ category_theory.limits.shapes.diagonal:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Diagonal.lean
   mathlib4_pr: 2949
   ported: false
@@ -4324,6 +4326,8 @@ category_theory.limits.shapes.kernel_pair:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/KernelPair.lean
   mathlib4_pr: 2949
   ported: false
@@ -4516,6 +4520,8 @@ category_theory.localization.construction:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Localization/Construction.lean
   mathlib4_pr: 2949
   ported: false
@@ -4528,6 +4534,8 @@ category_theory.localization.opposite:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Localization/Opposite.lean
   mathlib4_pr: 2949
   ported: false
@@ -4540,6 +4548,8 @@ category_theory.localization.predicate:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Localization/Predicate.lean
   mathlib4_pr: 2949
   ported: false
@@ -4699,6 +4709,8 @@ category_theory.morphism_property:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/MorphismProperty.lean
   mathlib4_pr: 2949
   ported: false
