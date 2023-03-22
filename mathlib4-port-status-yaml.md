@@ -392,7 +392,17 @@ algebra.category.fgModule.basic:
 algebra.category.fgModule.limits:
   ported: false
 algebra.char_p.algebra:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/CharP/Algebra.lean
+  mathlib4_pr: 3037
   ported: false
+  source:
+    commit: 96782a2d6dcded92116d8ac9ae48efb41d46a27c
+    repo: leanprover-community/mathlib
 algebra.char_p.basic:
   mathlib4_file: Mathlib/Algebra/CharP/Basic.lean
   mathlib4_pr: 2845

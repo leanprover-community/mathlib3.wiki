@@ -127,7 +127,7 @@ algebra.category.Ring.limits: 'No'
 algebra.category.Semigroup.basic: 'No'
 algebra.category.fgModule.basic: 'No'
 algebra.category.fgModule.limits: 'No'
-algebra.char_p.algebra: 'No'
+algebra.char_p.algebra: No mathlib4#3037 96782a2d6dcded92116d8ac9ae48efb41d46a27c
 algebra.char_p.basic: Yes mathlib4#2845 05a78c9451101108e638a0f213fb1bed82483545
 algebra.char_p.char_and_card: 'No'
 algebra.char_p.exp_char: Yes mathlib4#2894 70fd9563a21e7b963887c9360bd29b2393e6225a
