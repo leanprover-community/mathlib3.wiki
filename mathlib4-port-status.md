@@ -1634,7 +1634,7 @@ data.polynomial.monic: Yes mathlib4#2745 cbdf7b565832144d024caa5a550117c6df0204a
 data.polynomial.monomial: Yes mathlib4#2623 220f71ba506c8958c9b41bd82226b3d06b0991e8
 data.polynomial.partial_fractions: 'No'
 data.polynomial.reverse: Yes mathlib4#2729 44de64f183393284a16016dfb2a48ac97382f2bd
-data.polynomial.ring_division: 'No'
+data.polynomial.ring_division: No mathlib4#3029 cbdf7b565832144d024caa5a550117c6df0204a5
 data.polynomial.splits: 'No'
 data.polynomial.taylor: Yes mathlib4#2850 70fd9563a21e7b963887c9360bd29b2393e6225a
 data.polynomial.unit_trinomial: 'No'
@@ -2589,7 +2589,7 @@ ring_theory.localization.at_prime: 'No'
 ring_theory.localization.away: 'No'
 ring_theory.localization.basic: Yes mathlib4#2741 b69c9a770ecf37eb21f7b8cf4fa00de3b62694ec
 ring_theory.localization.cardinality: 'No'
-ring_theory.localization.fraction_ring: No mathlib4#2763 831c494092374cfe9f50591ed0ac81a25efc5b86
+ring_theory.localization.fraction_ring: No mathlib4#3029 831c494092374cfe9f50591ed0ac81a25efc5b86
 ring_theory.localization.ideal: 'No'
 ring_theory.localization.integer: Yes mathlib4#2875 9556784a5b84697562e9c6acb40500d4a82e675a
 ring_theory.localization.integral: 'No'

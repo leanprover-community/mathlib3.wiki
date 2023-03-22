@@ -8219,7 +8219,19 @@ data.polynomial.reverse:
     commit: 44de64f183393284a16016dfb2a48ac97382f2bd
     repo: leanprover-community/mathlib
 data.polynomial.ring_division:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Polynomial/RingDivision.lean
+  mathlib4_pr: 3029
   ported: false
+  source:
+    commit: cbdf7b565832144d024caa5a550117c6df0204a5
+    repo: leanprover-community/mathlib
 data.polynomial.splits:
   ported: false
 data.polynomial.taylor:
@@ -10208,8 +10220,6 @@ linear_algebra.isomorphisms:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/LinearAlgebra/Isomorphisms.lean
   mathlib4_pr: 2364
   ported: false
@@ -12441,12 +12451,14 @@ ring_theory.localization.cardinality:
   ported: false
 ring_theory.localization.fraction_ring:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: e899cd
+    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Localization/FractionRing.lean
-  mathlib4_pr: 2763
+  mathlib4_pr: 3029
   ported: false
   source:
     commit: 831c494092374cfe9f50591ed0ac81a25efc5b86
