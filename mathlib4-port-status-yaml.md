@@ -1415,6 +1415,8 @@ algebra.monoid_algebra.degree:
     commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
     repo: leanprover-community/mathlib
 algebra.monoid_algebra.division:
+  comment:
+    message: please wait for mathlib3#18633 to be through mathport
   ported: false
 algebra.monoid_algebra.grading:
   ported: false
@@ -4613,8 +4615,6 @@ category_theory.monoidal.coherence_lemmas:
   ported: false
 category_theory.monoidal.discrete:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
@@ -4669,8 +4669,6 @@ category_theory.monoidal.linear:
   ported: false
 category_theory.monoidal.natural_transformation:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
