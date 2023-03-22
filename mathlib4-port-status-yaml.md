@@ -610,10 +610,10 @@ algebra.field.opposite:
   mathlib4_pr: 1049
   mathlib4_sync_prs:
   - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
     - color: bfd4f2
       name: delegated
-    - color: 06e039
-      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2940
@@ -786,10 +786,10 @@ algebra.group.opposite:
   mathlib4_pr: 912
   mathlib4_sync_prs:
   - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
     - color: bfd4f2
       name: delegated
-    - color: 06e039
-      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2940
@@ -1429,10 +1429,10 @@ algebra.opposites:
   mathlib4_pr: 644
   mathlib4_sync_prs:
   - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
     - color: bfd4f2
       name: delegated
-    - color: 06e039
-      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2940
@@ -2104,10 +2104,10 @@ algebra.ring.basic:
   mathlib4_pr: 4
   mathlib4_sync_prs:
   - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
     - color: bfd4f2
       name: delegated
-    - color: 06e039
-      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2940
@@ -2148,10 +2148,10 @@ algebra.ring.defs:
   mathlib4_pr: 655
   mathlib4_sync_prs:
   - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
     - color: bfd4f2
       name: delegated
-    - color: 06e039
-      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2940
@@ -2199,10 +2199,10 @@ algebra.ring.opposite:
   mathlib4_pr: 977
   mathlib4_sync_prs:
   - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
     - color: bfd4f2
       name: delegated
-    - color: 06e039
-      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2940
@@ -6659,10 +6659,10 @@ data.int.cast.defs:
   mathlib4_pr: 507
   mathlib4_sync_prs:
   - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
     - color: bfd4f2
       name: delegated
-    - color: 06e039
-      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2940
@@ -6682,10 +6682,10 @@ data.int.cast.lemmas:
   mathlib4_pr: 995
   mathlib4_sync_prs:
   - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
     - color: bfd4f2
       name: delegated
-    - color: 06e039
-      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2940
@@ -7481,10 +7481,10 @@ data.nat.cast.basic:
   mathlib4_pr: 830
   mathlib4_sync_prs:
   - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
     - color: bfd4f2
       name: delegated
-    - color: 06e039
-      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2940
@@ -8387,10 +8387,10 @@ data.rat.cast:
   mathlib4_pr: 1261
   mathlib4_sync_prs:
   - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
     - color: bfd4f2
       name: delegated
-    - color: 06e039
-      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2940
