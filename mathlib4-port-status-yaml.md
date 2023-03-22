@@ -13321,8 +13321,6 @@ topology.algebra.uniform_mul_action:
     repo: leanprover-community/mathlib
 topology.algebra.uniform_ring:
   labels:
-  - color: e899cd
-    name: WIP
   - color: ffee44
     name: awaiting-review
   - color: 006B75
