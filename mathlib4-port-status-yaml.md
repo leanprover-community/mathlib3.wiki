@@ -5593,8 +5593,6 @@ control.fix:
     repo: leanprover-community/mathlib
 control.fold:
   labels:
-  - color: cc317c
-    name: help wanted
   - color: ffee44
     name: awaiting-review
   - color: 006B75
