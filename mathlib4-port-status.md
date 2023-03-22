@@ -81,7 +81,7 @@ algebra.category.BoolRing: 'No'
 algebra.category.Group.Z_Module_equivalence: 'No'
 algebra.category.Group.abelian: 'No'
 algebra.category.Group.adjunctions: 'No'
-algebra.category.Group.basic: 'No'
+algebra.category.Group.basic: No mathlib4#3036 524793de15bc4c52ee32d254e7d7867c7176b3af
 algebra.category.Group.biproducts: 'No'
 algebra.category.Group.colimits: 'No'
 algebra.category.Group.epi_mono: 'No'

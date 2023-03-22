@@ -285,7 +285,17 @@ algebra.category.Group.abelian:
 algebra.category.Group.adjunctions:
   ported: false
 algebra.category.Group.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Category/GroupCat/Basic.lean
+  mathlib4_pr: 3036
   ported: false
+  source:
+    commit: 524793de15bc4c52ee32d254e7d7867c7176b3af
+    repo: leanprover-community/mathlib
 algebra.category.Group.biproducts:
   ported: false
 algebra.category.Group.colimits:
@@ -3920,8 +3930,6 @@ category_theory.limits.comma:
     repo: leanprover-community/mathlib
 category_theory.limits.concrete_category:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
@@ -4336,8 +4344,6 @@ category_theory.limits.shapes.kernels:
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.multiequalizer:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
