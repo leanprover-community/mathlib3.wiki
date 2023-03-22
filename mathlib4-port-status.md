@@ -2324,7 +2324,7 @@ number_theory.padics.hensel: 'No'
 number_theory.padics.padic_integers: 'No'
 number_theory.padics.padic_norm: 'No'
 number_theory.padics.padic_numbers: 'No'
-number_theory.padics.padic_val: No mathlib4#3020 60fa54e778c9e85d930efae172435f42fb0d71f7
+number_theory.padics.padic_val: Yes mathlib4#3020 60fa54e778c9e85d930efae172435f42fb0d71f7
 number_theory.padics.ring_homs: 'No'
 number_theory.pell: 'No'
 number_theory.pell_matiyasevic: 'No'

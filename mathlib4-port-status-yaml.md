@@ -11148,14 +11148,9 @@ number_theory.padics.padic_norm:
 number_theory.padics.padic_numbers:
   ported: false
 number_theory.padics.padic_val:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/Padics/PadicVal.lean
   mathlib4_pr: 3020
-  ported: false
+  ported: true
   source:
     commit: 60fa54e778c9e85d930efae172435f42fb0d71f7
     repo: leanprover-community/mathlib
