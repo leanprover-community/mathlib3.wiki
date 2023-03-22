@@ -4615,12 +4615,12 @@ category_theory.monoidal.coherence_lemmas:
   ported: false
 category_theory.monoidal.discrete:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Discrete.lean
-  mathlib4_pr: 3038
+  mathlib4_pr: 3039
   ported: false
   source:
     commit: 8a0e71287eb4c80e87f72e8c174835f360a6ddd9
@@ -4669,12 +4669,12 @@ category_theory.monoidal.linear:
   ported: false
 category_theory.monoidal.natural_transformation:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/NaturalTransformation.lean
-  mathlib4_pr: 3038
+  mathlib4_pr: 3039
   ported: false
   source:
     commit: d047eb4671130d5998b185e49a0443a0d2e9b191
