@@ -284,7 +284,7 @@ algebra.lie.quotient: 'No'
 algebra.lie.semisimple: 'No'
 algebra.lie.skew_adjoint: 'No'
 algebra.lie.solvable: 'No'
-algebra.lie.subalgebra: No mathlib4#3016 6d584f1709bedbed9175bd9350df46599bdd7213
+algebra.lie.subalgebra: Yes mathlib4#3016 6d584f1709bedbed9175bd9350df46599bdd7213
 algebra.lie.submodule: 'No'
 algebra.lie.tensor_product: 'No'
 algebra.lie.universal_enveloping: 'No'
@@ -1058,7 +1058,7 @@ category_theory.monoidal.natural_transformation: No mathlib4#2466 d047eb4671130d
 category_theory.monoidal.of_chosen_finite_products: 'No'
 category_theory.monoidal.of_has_finite_products: 'No'
 category_theory.monoidal.opposite: 'No'
-category_theory.monoidal.preadditive: No mathlib4#3033 986c4d5761f938b2e1c43c01f001b6d9d88c2055
+category_theory.monoidal.preadditive: Yes mathlib4#3033 986c4d5761f938b2e1c43c01f001b6d9d88c2055
 category_theory.monoidal.rigid.basic: 'No'
 category_theory.monoidal.rigid.functor_category: 'No'
 category_theory.monoidal.rigid.of_equivalence: 'No'
@@ -1093,7 +1093,7 @@ category_theory.preadditive.opposite: 'No'
 category_theory.preadditive.projective: 'No'
 category_theory.preadditive.projective_resolution: 'No'
 category_theory.preadditive.schur: 'No'
-category_theory.preadditive.single_obj: No mathlib4#3030 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
+category_theory.preadditive.single_obj: Yes mathlib4#3030 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.preadditive.yoneda.basic: 'No'
 category_theory.preadditive.yoneda.limits: 'No'
 category_theory.products.associator: Yes mathlib4#2274 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
@@ -2830,7 +2830,7 @@ topology.continuous_function.units: 'No'
 topology.continuous_function.weierstrass: 'No'
 topology.continuous_function.zero_at_infty: 'No'
 topology.continuous_on: Yes mathlib4#1907 bcfa726826abd57587355b4b5b7e78ad6527b7e4
-topology.covering: No mathlib4#3031 b8c810e2aac4a30bf8cda1e1c38d4f2e6065b2e7
+topology.covering: Yes mathlib4#3031 b8c810e2aac4a30bf8cda1e1c38d4f2e6065b2e7
 topology.dense_embedding: Yes mathlib4#2003 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 topology.discrete_quotient: Yes mathlib4#2157 d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
 topology.extend_from: Yes mathlib4#2055 b363547b3113d350d053abdf2884e9850a56b205

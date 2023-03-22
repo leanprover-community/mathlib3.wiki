@@ -1244,14 +1244,9 @@ algebra.lie.skew_adjoint:
 algebra.lie.solvable:
   ported: false
 algebra.lie.subalgebra:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Lie/Subalgebra.lean
   mathlib4_pr: 3016
-  ported: false
+  ported: true
   source:
     commit: 6d584f1709bedbed9175bd9350df46599bdd7213
     repo: leanprover-community/mathlib
@@ -4674,14 +4669,9 @@ category_theory.monoidal.of_has_finite_products:
 category_theory.monoidal.opposite:
   ported: false
 category_theory.monoidal.preadditive:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Preadditive.lean
   mathlib4_pr: 3033
-  ported: false
+  ported: true
   source:
     commit: 986c4d5761f938b2e1c43c01f001b6d9d88c2055
     repo: leanprover-community/mathlib
@@ -4829,14 +4819,9 @@ category_theory.preadditive.projective_resolution:
 category_theory.preadditive.schur:
   ported: false
 category_theory.preadditive.single_obj:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/SingleObj.lean
   mathlib4_pr: 3030
-  ported: false
+  ported: true
   source:
     commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
     repo: leanprover-community/mathlib
@@ -13523,14 +13508,9 @@ topology.continuous_on:
     commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
     repo: leanprover-community/mathlib
 topology.covering:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Covering.lean
   mathlib4_pr: 3031
-  ported: false
+  ported: true
   source:
     commit: b8c810e2aac4a30bf8cda1e1c38d4f2e6065b2e7
     repo: leanprover-community/mathlib
