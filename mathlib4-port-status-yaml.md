@@ -4656,6 +4656,8 @@ category_theory.monoidal.natural_transformation:
     name: awaiting-author
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/NaturalTransformation.lean
   mathlib4_pr: 2466
   ported: false
