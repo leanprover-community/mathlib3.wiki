@@ -10420,14 +10420,9 @@ linear_algebra.ray:
     commit: 0f6670b8af2dff699de1c0b4b49039b31bc13c46
     repo: leanprover-community/mathlib
 linear_algebra.sesquilinear_form:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/SesquilinearForm.lean
   mathlib4_pr: 2607
-  ported: false
+  ported: true
   source:
     commit: 87c54600fe3cdc7d32ff5b50873ac724d86aef8d
     repo: leanprover-community/mathlib
