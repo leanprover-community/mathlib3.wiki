@@ -1092,7 +1092,7 @@ category_theory.preadditive.opposite: 'No'
 category_theory.preadditive.projective: 'No'
 category_theory.preadditive.projective_resolution: 'No'
 category_theory.preadditive.schur: 'No'
-category_theory.preadditive.single_obj: 'No'
+category_theory.preadditive.single_obj: No mathlib4#3030 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.preadditive.yoneda.basic: 'No'
 category_theory.preadditive.yoneda.limits: 'No'
 category_theory.products.associator: Yes mathlib4#2274 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
@@ -2784,7 +2784,7 @@ topology.algebra.uniform_field: 'No'
 topology.algebra.uniform_filter_basis: 'No'
 topology.algebra.uniform_group: Yes mathlib4#2480 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.algebra.uniform_mul_action: Yes mathlib4#2499 70fd9563a21e7b963887c9360bd29b2393e6225a
-topology.algebra.uniform_ring: No mathlib4#2789 9a59dcb7a2d06bf55da57b9030169219980660cd
+topology.algebra.uniform_ring: Yes mathlib4#2789 9a59dcb7a2d06bf55da57b9030169219980660cd
 topology.algebra.valuation: 'No'
 topology.algebra.valued_field: 'No'
 topology.algebra.with_zero_topology: Yes mathlib4#2703 3e0c4d76b6ebe9dfafb67d16f7286d2731ed6064
