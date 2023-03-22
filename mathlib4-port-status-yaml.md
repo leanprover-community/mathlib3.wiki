@@ -8264,8 +8264,8 @@ data.polynomial.reverse:
     repo: leanprover-community/mathlib
 data.polynomial.ring_division:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Polynomial/RingDivision.lean
