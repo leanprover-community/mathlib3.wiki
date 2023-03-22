@@ -3587,8 +3587,6 @@ category_theory.concrete_category.bundled_hom:
     repo: leanprover-community/mathlib
 category_theory.concrete_category.elementwise:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
