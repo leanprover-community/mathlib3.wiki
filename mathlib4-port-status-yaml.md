@@ -13510,7 +13510,17 @@ topology.continuous_on:
     commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
     repo: leanprover-community/mathlib
 topology.covering:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Covering.lean
+  mathlib4_pr: 3031
   ported: false
+  source:
+    commit: b8c810e2aac4a30bf8cda1e1c38d4f2e6065b2e7
+    repo: leanprover-community/mathlib
 topology.dense_embedding:
   mathlib4_file: Mathlib/Topology/DenseEmbedding.lean
   mathlib4_pr: 2003
