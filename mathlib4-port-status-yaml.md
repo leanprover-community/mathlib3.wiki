@@ -3661,8 +3661,6 @@ category_theory.elements:
     name: WIP
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Elements.lean
   mathlib4_pr: 2815
   ported: false
@@ -4386,6 +4384,8 @@ category_theory.limits.shapes.pullbacks:
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.reflexive:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Reflexive.lean
