@@ -4675,10 +4675,10 @@ category_theory.monoidal.opposite:
   ported: false
 category_theory.monoidal.preadditive:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Preadditive.lean
   mathlib4_pr: 3033
   ported: false
@@ -4830,10 +4830,10 @@ category_theory.preadditive.schur:
   ported: false
 category_theory.preadditive.single_obj:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/SingleObj.lean
   mathlib4_pr: 3030
   ported: false
@@ -12482,16 +12482,9 @@ ring_theory.localization.basic:
 ring_theory.localization.cardinality:
   ported: false
 ring_theory.localization.fraction_ring:
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Localization/FractionRing.lean
-  mathlib4_pr: 3029
-  ported: false
+  mathlib4_pr: 2763
+  ported: true
   source:
     commit: 831c494092374cfe9f50591ed0ac81a25efc5b86
     repo: leanprover-community/mathlib
@@ -13533,10 +13526,10 @@ topology.continuous_on:
     repo: leanprover-community/mathlib
 topology.covering:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Covering.lean
   mathlib4_pr: 3031
   ported: false
