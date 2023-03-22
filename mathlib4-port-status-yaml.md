@@ -9738,6 +9738,11 @@ group_theory.perm.cycle.basic:
 group_theory.perm.cycle.concrete:
   ported: false
 group_theory.perm.cycle.type:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/GroupTheory/Perm/Cycle/Type.lean
   mathlib4_pr: 3027
   ported: false
