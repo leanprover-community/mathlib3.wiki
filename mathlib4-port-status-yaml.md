@@ -286,8 +286,8 @@ algebra.category.Group.adjunctions:
   ported: false
 algebra.category.Group.basic:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Category/GroupCat/Basic.lean
@@ -4612,7 +4612,17 @@ category_theory.monoidal.coherence:
 category_theory.monoidal.coherence_lemmas:
   ported: false
 category_theory.monoidal.discrete:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Discrete.lean
+  mathlib4_pr: 3038
   ported: false
+  source:
+    commit: 8a0e71287eb4c80e87f72e8c174835f360a6ddd9
+    repo: leanprover-community/mathlib
 category_theory.monoidal.free.basic:
   labels:
   - color: cc317c
@@ -4657,12 +4667,12 @@ category_theory.monoidal.linear:
   ported: false
 category_theory.monoidal.natural_transformation:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/NaturalTransformation.lean
-  mathlib4_pr: 2466
+  mathlib4_pr: 3038
   ported: false
   source:
     commit: d047eb4671130d5998b185e49a0443a0d2e9b191

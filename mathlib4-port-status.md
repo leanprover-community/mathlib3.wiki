@@ -1042,7 +1042,7 @@ category_theory.monoidal.category: Yes mathlib4#2318 32253a1a1071173b33dc7d6a218
 category_theory.monoidal.center: 'No'
 category_theory.monoidal.coherence: 'No'
 category_theory.monoidal.coherence_lemmas: 'No'
-category_theory.monoidal.discrete: 'No'
+category_theory.monoidal.discrete: No mathlib4#3038 8a0e71287eb4c80e87f72e8c174835f360a6ddd9
 category_theory.monoidal.free.basic: No mathlib4#2808 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
 category_theory.monoidal.free.coherence: 'No'
 category_theory.monoidal.functor: Yes mathlib4#2445 3d7987cda72abc473c7cdbbb075170e9ac620042
@@ -1054,7 +1054,7 @@ category_theory.monoidal.internal.limits: 'No'
 category_theory.monoidal.internal.types: 'No'
 category_theory.monoidal.limits: 'No'
 category_theory.monoidal.linear: 'No'
-category_theory.monoidal.natural_transformation: No mathlib4#2466 d047eb4671130d5998b185e49a0443a0d2e9b191
+category_theory.monoidal.natural_transformation: No mathlib4#3038 d047eb4671130d5998b185e49a0443a0d2e9b191
 category_theory.monoidal.of_chosen_finite_products: 'No'
 category_theory.monoidal.of_has_finite_products: 'No'
 category_theory.monoidal.opposite: 'No'
