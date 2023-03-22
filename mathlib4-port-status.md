@@ -1057,7 +1057,7 @@ category_theory.monoidal.natural_transformation: No mathlib4#2466 d047eb4671130d
 category_theory.monoidal.of_chosen_finite_products: 'No'
 category_theory.monoidal.of_has_finite_products: 'No'
 category_theory.monoidal.opposite: 'No'
-category_theory.monoidal.preadditive: 'No'
+category_theory.monoidal.preadditive: No mathlib4#3033 986c4d5761f938b2e1c43c01f001b6d9d88c2055
 category_theory.monoidal.rigid.basic: 'No'
 category_theory.monoidal.rigid.functor_category: 'No'
 category_theory.monoidal.rigid.of_equivalence: 'No'
@@ -2339,7 +2339,7 @@ number_theory.von_mangoldt: 'No'
 number_theory.well_approximable: 'No'
 number_theory.wilson: 'No'
 number_theory.zeta_values: 'No'
-number_theory.zsqrtd.basic: 'No'
+number_theory.zsqrtd.basic: No mathlib4#3034 7ec294687917cbc5c73620b4414ae9b5dd9ae1b4
 number_theory.zsqrtd.gaussian_int: 'No'
 number_theory.zsqrtd.to_real: 'No'
 order.antichain: Yes mathlib4#1206 207cfac9fcd06138865b5d04f7091e46d9320432

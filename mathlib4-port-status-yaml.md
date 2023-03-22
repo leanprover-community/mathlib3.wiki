@@ -4670,7 +4670,17 @@ category_theory.monoidal.of_has_finite_products:
 category_theory.monoidal.opposite:
   ported: false
 category_theory.monoidal.preadditive:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Preadditive.lean
+  mathlib4_pr: 3033
   ported: false
+  source:
+    commit: 986c4d5761f938b2e1c43c01f001b6d9d88c2055
+    repo: leanprover-community/mathlib
 category_theory.monoidal.rigid.basic:
   ported: false
 category_theory.monoidal.rigid.functor_category:
@@ -11211,7 +11221,17 @@ number_theory.wilson:
 number_theory.zeta_values:
   ported: false
 number_theory.zsqrtd.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/NumberTheory/Zsqrtd/Basic.lean
+  mathlib4_pr: 3034
   ported: false
+  source:
+    commit: 7ec294687917cbc5c73620b4414ae9b5dd9ae1b4
+    repo: leanprover-community/mathlib
 number_theory.zsqrtd.gaussian_int:
   ported: false
 number_theory.zsqrtd.to_real:
