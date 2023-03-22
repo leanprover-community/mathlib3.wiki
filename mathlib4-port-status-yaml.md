@@ -4647,12 +4647,10 @@ category_theory.monoidal.linear:
   ported: false
 category_theory.monoidal.natural_transformation:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/NaturalTransformation.lean
   mathlib4_pr: 2466
   ported: false
