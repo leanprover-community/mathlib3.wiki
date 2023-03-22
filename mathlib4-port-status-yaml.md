@@ -1399,6 +1399,8 @@ algebra.monoid_algebra.degree:
   source:
     commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
     repo: leanprover-community/mathlib
+algebra.monoid_algebra.division:
+  ported: false
 algebra.monoid_algebra.grading:
   ported: false
 algebra.monoid_algebra.no_zero_divisors:
@@ -7392,6 +7394,8 @@ data.mv_polynomial.counit:
     commit: abb3121f210743a930dea73cd766d988079bdf8b
     repo: leanprover-community/mathlib
 data.mv_polynomial.derivation:
+  ported: false
+data.mv_polynomial.division:
   ported: false
 data.mv_polynomial.equiv:
   labels:

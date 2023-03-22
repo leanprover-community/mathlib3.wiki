@@ -315,6 +315,7 @@ algebra.module.torsion: 'No'
 algebra.module.ulift: Yes mathlib4#1880 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.monoid_algebra.basic: Yes mathlib4#2589 6623e6af705e97002a9054c1c05a980180276fc1
 algebra.monoid_algebra.degree: Yes mathlib4#2918 f694c7dead66f5d4c80f446c796a5aad14707f0e
+algebra.monoid_algebra.division: 'No'
 algebra.monoid_algebra.grading: 'No'
 algebra.monoid_algebra.no_zero_divisors: Yes mathlib4#2938 3e067975886cf5801e597925328c335609511b1a
 algebra.monoid_algebra.support: Yes mathlib4#2720 16749fc4661828cba18cd0f4e3c5eb66a8e80598
@@ -1508,6 +1509,7 @@ data.mv_polynomial.comap: Yes mathlib4#2904 aba31c938d3243cc671be7091b28a1e08146
 data.mv_polynomial.comm_ring: Yes mathlib4#2971 972aa4234fa56ce119d19506045158a9d76881fd
 data.mv_polynomial.counit: Yes mathlib4#2900 abb3121f210743a930dea73cd766d988079bdf8b
 data.mv_polynomial.derivation: 'No'
+data.mv_polynomial.division: 'No'
 data.mv_polynomial.equiv: No mathlib4#2997 70fd9563a21e7b963887c9360bd29b2393e6225a
 data.mv_polynomial.expand: 'No'
 data.mv_polynomial.funext: 'No'
