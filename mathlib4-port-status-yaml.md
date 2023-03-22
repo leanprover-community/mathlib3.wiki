@@ -4321,16 +4321,9 @@ category_theory.limits.shapes.images:
     commit: 563aed347eb59dc4181cb732cda0d124d736eaa3
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.kernel_pair:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/KernelPair.lean
-  mathlib4_pr: 2949
-  ported: false
+  mathlib4_pr: 2871
+  ported: true
   source:
     commit: f6bab67886fb92c3e2f539cc90a83815f69a189d
     repo: leanprover-community/mathlib
@@ -8118,8 +8111,8 @@ data.polynomial.degree.trailing_degree:
     repo: leanprover-community/mathlib
 data.polynomial.denoms_clearable:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Polynomial/DenomsClearable.lean
@@ -10428,10 +10421,10 @@ linear_algebra.ray:
     repo: leanprover-community/mathlib
 linear_algebra.sesquilinear_form:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/SesquilinearForm.lean
   mathlib4_pr: 2607
   ported: false
