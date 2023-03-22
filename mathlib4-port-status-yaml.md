@@ -4385,7 +4385,15 @@ category_theory.limits.shapes.pullbacks:
     commit: 7316286ff2942aa14e540add9058c6b0aa1c8070
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.reflexive:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Reflexive.lean
+  mathlib4_pr: 3041
   ported: false
+  source:
+    commit: d6814c584384ddf2825ff038e868451a7c956f31
+    repo: leanprover-community/mathlib
 category_theory.limits.shapes.regular_mono:
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/RegularMono.lean
   mathlib4_pr: 2686
