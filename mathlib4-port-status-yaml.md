@@ -4415,8 +4415,6 @@ category_theory.limits.shapes.terminal:
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.types:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
