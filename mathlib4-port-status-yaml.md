@@ -11206,8 +11206,8 @@ number_theory.zeta_values:
   ported: false
 number_theory.zsqrtd.basic:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/NumberTheory/Zsqrtd/Basic.lean
