@@ -2832,7 +2832,7 @@ topology.covering: 'No'
 topology.dense_embedding: Yes mathlib4#2003 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 topology.discrete_quotient: Yes mathlib4#2157 d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
 topology.extend_from: Yes mathlib4#2055 b363547b3113d350d053abdf2884e9850a56b205
-topology.fiber_bundle.basic: No mathlib4#2862 be2c24f56783935652cefffb4bfca7e4b25d167e
+topology.fiber_bundle.basic: Yes mathlib4#2862 be2c24f56783935652cefffb4bfca7e4b25d167e
 topology.fiber_bundle.constructions: 'No'
 topology.fiber_bundle.is_homeomorphic_trivial_bundle: Yes mathlib4#2132 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 topology.fiber_bundle.trivialization: Yes mathlib4#2707 f2ce6086713c78a7f880485f7917ea547a215982
