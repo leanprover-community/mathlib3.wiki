@@ -392,14 +392,9 @@ algebra.category.fgModule.basic:
 algebra.category.fgModule.limits:
   ported: false
 algebra.char_p.algebra:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/CharP/Algebra.lean
   mathlib4_pr: 3037
-  ported: false
+  ported: true
   source:
     commit: 96782a2d6dcded92116d8ac9ae48efb41d46a27c
     repo: leanprover-community/mathlib
@@ -2831,14 +2826,12 @@ analysis.convex.quasiconvex:
   ported: false
 analysis.convex.segment:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Convex/Segment.lean
-  mathlib4_pr: 2869
+  mathlib4_pr: 3050
   ported: false
   source:
     commit: c5773405394e073885e2a144c9ca14637e8eb963
@@ -2852,7 +2845,17 @@ analysis.convex.slope:
 analysis.convex.specific_functions:
   ported: false
 analysis.convex.star:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Convex/Star.lean
+  mathlib4_pr: 3050
   ported: false
+  source:
+    commit: 9003f28797c0664a49e4179487267c494477d853
+    repo: leanprover-community/mathlib
 analysis.convex.stone_separation:
   ported: false
 analysis.convex.strict:
@@ -10078,17 +10081,15 @@ linear_algebra.adic_completion:
   ported: false
 linear_algebra.affine_space.affine_equiv:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/AffineEquiv.lean
-  mathlib4_pr: 2923
+  mathlib4_pr: 3050
   ported: false
   source:
-    commit: bd1fc183335ea95a9519a1630bcf901fe9326d83
+    commit: 2705404e701abc6b3127da906f40bae062a169c9
     repo: leanprover-community/mathlib
 linear_algebra.affine_space.affine_map:
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/AffineMap.lean
@@ -10130,14 +10131,12 @@ linear_algebra.affine_space.matrix:
   ported: false
 linear_algebra.affine_space.midpoint:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/Midpoint.lean
-  mathlib4_pr: 2869
+  mathlib4_pr: 3050
   ported: false
   source:
     commit: 2196ab363eb097c008d4497125e0dde23fb36db2
