@@ -2863,8 +2863,6 @@ analysis.convex.segment:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Convex/Segment.lean
   mathlib4_pr: 3050
   ported: false
@@ -2887,8 +2885,6 @@ analysis.convex.star:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Convex/Star.lean
   mathlib4_pr: 3050
   ported: false
@@ -10170,8 +10166,6 @@ linear_algebra.affine_space.midpoint:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/Midpoint.lean
   mathlib4_pr: 3050
   ported: false
