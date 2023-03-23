@@ -8261,7 +8261,17 @@ data.polynomial.eval:
 data.polynomial.expand:
   ported: false
 data.polynomial.field_division:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Polynomial/FieldDivision.lean
+  mathlib4_pr: 3057
   ported: false
+  source:
+    commit: bbeb185db4ccee8ed07dc48449414ebfa39cb821
+    repo: leanprover-community/mathlib
 data.polynomial.hasse_deriv:
   mathlib4_file: Mathlib/Data/Polynomial/HasseDeriv.lean
   mathlib4_pr: 2842
