@@ -5375,6 +5375,13 @@ combinatorics.simple_graph.adj_matrix:
 combinatorics.simple_graph.basic:
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Basic.lean
   mathlib4_pr: 1883
+  mathlib4_sync_prs:
+  - labels:
+    - color: f9d0c4
+      name: awaiting-author
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2502
   ported: true
   source:
     commit: db53863fb135228820ee0b08e8dce9349a3d911b
@@ -5485,6 +5492,13 @@ combinatorics.simple_graph.strongly_regular:
 combinatorics.simple_graph.subgraph:
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Subgraph.lean
   mathlib4_pr: 2495
+  mathlib4_sync_prs:
+  - labels:
+    - color: f9d0c4
+      name: awaiting-author
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2502
   ported: true
   source:
     commit: d6e84a0d3db8910c99b3aa0c56be88fa8bab6f80
@@ -11047,8 +11061,8 @@ measure_theory.tactic:
   ported: false
 model_theory.basic:
   labels:
-  - color: cc317c
-    name: help wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/ModelTheory/Basic.lean
