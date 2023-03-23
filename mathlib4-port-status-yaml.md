@@ -7663,7 +7663,17 @@ data.nat.factorial.cast:
     commit: d50b12ae8e2bd910d08a94823976adae9825718b
     repo: leanprover-community/mathlib
 data.nat.factorization.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Nat/Factorization/Basic.lean
+  mathlib4_pr: 3043
   ported: false
+  source:
+    commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
+    repo: leanprover-community/mathlib
 data.nat.factorization.prime_pow:
   ported: false
 data.nat.factors:
