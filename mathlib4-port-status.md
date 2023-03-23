@@ -2343,7 +2343,7 @@ number_theory.wilson: 'No'
 number_theory.zeta_values: 'No'
 number_theory.zsqrtd.basic: Yes mathlib4#3034 7ec294687917cbc5c73620b4414ae9b5dd9ae1b4
 number_theory.zsqrtd.gaussian_int: 'No'
-number_theory.zsqrtd.to_real: 'No'
+number_theory.zsqrtd.to_real: No mathlib4#3053 e59154361202a34b26176e0de9267ef8e2dcd446
 order.antichain: Yes mathlib4#1206 207cfac9fcd06138865b5d04f7091e46d9320432
 order.antisymmetrization: Yes mathlib4#876 f1a2caaf51ef593799107fe9a8d5e411599f3996
 order.atoms: Yes mathlib4#1257 422e70f7ce183d2900c586a8cda8381e788a0c62
