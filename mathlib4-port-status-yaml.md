@@ -12534,7 +12534,17 @@ ring_theory.localization.module:
 ring_theory.localization.norm:
   ported: false
 ring_theory.localization.num_denom:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Localization/NumDenom.lean
+  mathlib4_pr: 3044
   ported: false
+  source:
+    commit: 831c494092374cfe9f50591ed0ac81a25efc5b86
+    repo: leanprover-community/mathlib
 ring_theory.localization.submodule:
   ported: false
 ring_theory.matrix_algebra:
