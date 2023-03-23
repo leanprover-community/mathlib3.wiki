@@ -12359,7 +12359,17 @@ ring_theory.artinian:
 ring_theory.bezout:
   ported: false
 ring_theory.chain_of_divisors:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/ChainOfDivisors.lean
+  mathlib4_pr: 3056
   ported: false
+  source:
+    commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
+    repo: leanprover-community/mathlib
 ring_theory.class_group:
   ported: false
 ring_theory.congruence:
