@@ -3065,14 +3065,9 @@ analysis.normed.order.upper_lower:
 analysis.normed.ring.seminorm:
   ported: false
 analysis.normed_space.M_structure:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/MStructure.lean
   mathlib4_pr: 2915
-  ported: false
+  ported: true
   source:
     commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
     repo: leanprover-community/mathlib
@@ -3894,14 +3889,9 @@ category_theory.groupoid.free_groupoid:
 category_theory.groupoid.subgroupoid:
   ported: false
 category_theory.groupoid.vertex_group:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Groupoid/VertexGroup.lean
   mathlib4_pr: 2609
-  ported: false
+  ported: true
   source:
     commit: 47b51515e69f59bca5cf34ef456e6000fe205a69
     repo: leanprover-community/mathlib
@@ -4387,14 +4377,9 @@ category_theory.limits.shapes.kernels:
     commit: 956af7c76589f444f2e1313911bad16366ea476d
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.multiequalizer:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Multiequalizer.lean
-  mathlib4_pr: 3023
-  ported: false
+  mathlib4_pr: 2786
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
@@ -5198,14 +5183,9 @@ combinatorics.composition:
 combinatorics.configuration:
   ported: false
 combinatorics.derangements.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Combinatorics/Derangements/Basic.lean
   mathlib4_pr: 2530
-  ported: false
+  ported: true
   source:
     commit: 9407b03373c8cd201df99d6bc5514fc2db44054f
     repo: leanprover-community/mathlib
@@ -10116,16 +10096,9 @@ lean_core.data.vector:
 linear_algebra.adic_completion:
   ported: false
 linear_algebra.affine_space.affine_equiv:
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/AffineEquiv.lean
-  mathlib4_pr: 3051
-  ported: false
+  mathlib4_pr: 2692
+  ported: true
   source:
     commit: bd1fc183335ea95a9519a1630bcf901fe9326d83
     repo: leanprover-community/mathlib
@@ -11340,14 +11313,9 @@ number_theory.zsqrtd.basic:
 number_theory.zsqrtd.gaussian_int:
   ported: false
 number_theory.zsqrtd.to_real:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/Zsqrtd/ToReal.lean
   mathlib4_pr: 3053
-  ported: false
+  ported: true
   source:
     commit: e59154361202a34b26176e0de9267ef8e2dcd446
     repo: leanprover-community/mathlib
@@ -14120,14 +14088,9 @@ topology.partial:
 topology.partition_of_unity:
   ported: false
 topology.path_connected:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/PathConnected.lean
   mathlib4_pr: 2755
-  ported: false
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
