@@ -609,6 +609,13 @@ algebra.euclidean_domain.instances:
 algebra.field.basic:
   mathlib4_file: Mathlib/Algebra/Field/Basic.lean
   mathlib4_pr: 975
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3055
   ported: true
   source:
     commit: fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
@@ -748,6 +755,13 @@ algebra.group.commutator:
 algebra.group.commute:
   mathlib4_file: Mathlib/Algebra/Group/Commute.lean
   mathlib4_pr: 457
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3055
   ported: true
   source:
     commit: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
@@ -906,6 +920,13 @@ algebra.group_power.identities:
 algebra.group_power.lemmas:
   mathlib4_file: Mathlib/Algebra/GroupPower/Lemmas.lean
   mathlib4_pr: 507
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3055
   ported: true
   source:
     commit: e1bccd6e40ae78370f01659715d3c948716e3b7e
@@ -2330,8 +2351,6 @@ algebra.star.chsh:
   ported: false
 algebra.star.free:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
