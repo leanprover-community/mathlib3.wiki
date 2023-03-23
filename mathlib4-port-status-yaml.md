@@ -13408,6 +13408,8 @@ topology.algebra.uniform_convergence:
   ported: false
 topology.algebra.uniform_field:
   labels:
+  - color: cc317c
+    name: help wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/Algebra/UniformField.lean
