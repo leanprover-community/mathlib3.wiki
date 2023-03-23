@@ -4642,7 +4642,7 @@ category_theory.monoidal.discrete:
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Discrete.lean
-  mathlib4_pr: 3046
+  mathlib4_pr: 3047
   ported: false
   source:
     commit: 8a0e71287eb4c80e87f72e8c174835f360a6ddd9
@@ -4698,7 +4698,7 @@ category_theory.monoidal.natural_transformation:
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/NaturalTransformation.lean
-  mathlib4_pr: 3046
+  mathlib4_pr: 3047
   ported: false
   source:
     commit: d047eb4671130d5998b185e49a0443a0d2e9b191
@@ -4914,7 +4914,7 @@ category_theory.shift:
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Shift.lean
-  mathlib4_pr: 3046
+  mathlib4_pr: 3047
   ported: false
   source:
     commit: 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
@@ -5064,7 +5064,7 @@ category_theory.triangulated.basic:
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Triangulated/Basic.lean
-  mathlib4_pr: 3046
+  mathlib4_pr: 3047
   ported: false
   source:
     commit: f7707875544ef1f81b32cb68c79e0e24e45a0e76
