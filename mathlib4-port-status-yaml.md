@@ -10081,15 +10081,15 @@ linear_algebra.adic_completion:
   ported: false
 linear_algebra.affine_space.affine_equiv:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/AffineEquiv.lean
-  mathlib4_pr: 3050
+  mathlib4_pr: 3051
   ported: false
   source:
-    commit: 2705404e701abc6b3127da906f40bae062a169c9
+    commit: bd1fc183335ea95a9519a1630bcf901fe9326d83
     repo: leanprover-community/mathlib
 linear_algebra.affine_space.affine_map:
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/AffineMap.lean
@@ -10100,14 +10100,12 @@ linear_algebra.affine_space.affine_map:
     repo: leanprover-community/mathlib
 linear_algebra.affine_space.affine_subspace:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/AffineSubspace.lean
-  mathlib4_pr: 2923
+  mathlib4_pr: 3051
   ported: false
   source:
     commit: e96bdfbd1e8c98a09ff75f7ac6204d142debc840
@@ -10122,7 +10120,17 @@ linear_algebra.affine_space.basic:
 linear_algebra.affine_space.basis:
   ported: false
 linear_algebra.affine_space.combination:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/Combination.lean
+  mathlib4_pr: 3051
   ported: false
+  source:
+    commit: 87c54600fe3cdc7d32ff5b50873ac724d86aef8d
+    repo: leanprover-community/mathlib
 linear_algebra.affine_space.finite_dimensional:
   ported: false
 linear_algebra.affine_space.independent:

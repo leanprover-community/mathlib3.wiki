@@ -1970,12 +1970,12 @@ lean_core.data.buffer.parser: 'No'
 lean_core.data.dlist: No Waiting on tactic abstract
 lean_core.data.vector: Yes mathlib4#834 _
 linear_algebra.adic_completion: 'No'
-linear_algebra.affine_space.affine_equiv: No mathlib4#3050 2705404e701abc6b3127da906f40bae062a169c9
+linear_algebra.affine_space.affine_equiv: No mathlib4#3051 bd1fc183335ea95a9519a1630bcf901fe9326d83
 linear_algebra.affine_space.affine_map: Yes mathlib4#2570 bd1fc183335ea95a9519a1630bcf901fe9326d83
-linear_algebra.affine_space.affine_subspace: No mathlib4#2923 e96bdfbd1e8c98a09ff75f7ac6204d142debc840
+linear_algebra.affine_space.affine_subspace: No mathlib4#3051 e96bdfbd1e8c98a09ff75f7ac6204d142debc840
 linear_algebra.affine_space.basic: Yes mathlib4#2165 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 linear_algebra.affine_space.basis: 'No'
-linear_algebra.affine_space.combination: 'No'
+linear_algebra.affine_space.combination: No mathlib4#3051 87c54600fe3cdc7d32ff5b50873ac724d86aef8d
 linear_algebra.affine_space.finite_dimensional: 'No'
 linear_algebra.affine_space.independent: 'No'
 linear_algebra.affine_space.matrix: 'No'
