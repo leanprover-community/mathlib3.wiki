@@ -7664,6 +7664,8 @@ data.nat.factorial.cast:
     repo: leanprover-community/mathlib
 data.nat.factorization.basic:
   labels:
+  - color: cc317c
+    name: help wanted
   - color: e899cd
     name: WIP
   - color: 006B75
