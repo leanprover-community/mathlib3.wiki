@@ -611,10 +611,12 @@ algebra.field.basic:
   mathlib4_pr: 975
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 3055
   ported: true
   source:
@@ -757,10 +759,12 @@ algebra.group.commute:
   mathlib4_pr: 457
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 3055
   ported: true
   source:
@@ -922,10 +926,12 @@ algebra.group_power.lemmas:
   mathlib4_pr: 507
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 3055
   ported: true
   source:
