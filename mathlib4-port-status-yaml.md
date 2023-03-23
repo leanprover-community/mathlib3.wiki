@@ -6344,7 +6344,7 @@ data.finset.sups:
   mathlib4_pr: 1663
   ported: false
   source:
-    commit: 008205aa645b3f194c1da47025c5f110c8406eab
+    commit: 20715f4ac6819ef2453d9e5106ecd086a5dc2a5e
     repo: leanprover-community/mathlib
 data.finset.sym:
   labels:
