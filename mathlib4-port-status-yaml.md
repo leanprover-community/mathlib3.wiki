@@ -5383,10 +5383,10 @@ combinatorics.simple_graph.connectivity:
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.degree_sum:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/DegreeSum.lean
   mathlib4_pr: 2895
   ported: false
@@ -11273,14 +11273,9 @@ number_theory.primorial:
     commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
     repo: leanprover-community/mathlib
 number_theory.pythagorean_triples:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/PythagoreanTriples.lean
   mathlib4_pr: 3022
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
@@ -12577,14 +12572,9 @@ ring_theory.localization.module:
 ring_theory.localization.norm:
   ported: false
 ring_theory.localization.num_denom:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Localization/NumDen.lean
   mathlib4_pr: 3044
-  ported: false
+  ported: true
   source:
     commit: 831c494092374cfe9f50591ed0ac81a25efc5b86
     repo: leanprover-community/mathlib

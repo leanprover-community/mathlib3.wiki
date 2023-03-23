@@ -2333,7 +2333,7 @@ number_theory.pell_matiyasevic: 'No'
 number_theory.prime_counting: 'No'
 number_theory.primes_congruent_one: 'No'
 number_theory.primorial: Yes mathlib4#2137 0a0ec35061ed9960bf0e7ffb0335f44447b58977
-number_theory.pythagorean_triples: No mathlib4#3022 70fd9563a21e7b963887c9360bd29b2393e6225a
+number_theory.pythagorean_triples: Yes mathlib4#3022 70fd9563a21e7b963887c9360bd29b2393e6225a
 number_theory.ramification_inertia: 'No'
 number_theory.sum_four_squares: 'No'
 number_theory.sum_two_squares: 'No'
@@ -2599,7 +2599,7 @@ ring_theory.localization.inv_submonoid: 'No'
 ring_theory.localization.localization_localization: 'No'
 ring_theory.localization.module: 'No'
 ring_theory.localization.norm: 'No'
-ring_theory.localization.num_denom: No mathlib4#3044 831c494092374cfe9f50591ed0ac81a25efc5b86
+ring_theory.localization.num_denom: Yes mathlib4#3044 831c494092374cfe9f50591ed0ac81a25efc5b86
 ring_theory.localization.submodule: 'No'
 ring_theory.matrix_algebra: 'No'
 ring_theory.multiplicity: Yes mathlib4#2962 ceb887ddf3344dab425292e497fa2af91498437c
