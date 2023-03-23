@@ -2782,7 +2782,7 @@ topology.algebra.semigroup: Yes mathlib4#2080 4c19a16e4b705bf135cf9a80ac18fcc99c
 topology.algebra.star: Yes mathlib4#2094 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.star_subalgebra: 'No'
 topology.algebra.uniform_convergence: 'No'
-topology.algebra.uniform_field: 'No'
+topology.algebra.uniform_field: No mathlib4#3049 f2ce6086713c78a7f880485f7917ea547a215982
 topology.algebra.uniform_filter_basis: 'No'
 topology.algebra.uniform_group: Yes mathlib4#2480 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.algebra.uniform_mul_action: Yes mathlib4#2499 70fd9563a21e7b963887c9360bd29b2393e6225a
