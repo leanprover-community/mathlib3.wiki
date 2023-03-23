@@ -5046,7 +5046,17 @@ category_theory.thin:
     commit: afad8e438d03f9d89da2914aa06cb4964ba87a18
     repo: leanprover-community/mathlib
 category_theory.triangulated.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Triangulated/Basic.lean
+  mathlib4_pr: 3046
   ported: false
+  source:
+    commit: f7707875544ef1f81b32cb68c79e0e24e45a0e76
+    repo: leanprover-community/mathlib
 category_theory.triangulated.pretriangulated:
   ported: false
 category_theory.triangulated.rotate:
