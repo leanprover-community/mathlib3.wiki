@@ -286,10 +286,10 @@ algebra.category.Group.adjunctions:
   ported: false
 algebra.category.Group.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/GroupCat/Basic.lean
   mathlib4_pr: 3036
   ported: false
@@ -9604,10 +9604,10 @@ group_theory.free_group:
     repo: leanprover-community/mathlib
 group_theory.free_product:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/GroupTheory/FreeProduct.lean
   mathlib4_pr: 2979
   ported: false
