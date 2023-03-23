@@ -1042,7 +1042,7 @@ category_theory.monoidal.category: Yes mathlib4#2318 32253a1a1071173b33dc7d6a218
 category_theory.monoidal.center: 'No'
 category_theory.monoidal.coherence: 'No'
 category_theory.monoidal.coherence_lemmas: 'No'
-category_theory.monoidal.discrete: No mathlib4#3039 8a0e71287eb4c80e87f72e8c174835f360a6ddd9
+category_theory.monoidal.discrete: No mathlib4#3046 8a0e71287eb4c80e87f72e8c174835f360a6ddd9
 category_theory.monoidal.free.basic: No mathlib4#2808 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
 category_theory.monoidal.free.coherence: 'No'
 category_theory.monoidal.functor: Yes mathlib4#2445 3d7987cda72abc473c7cdbbb075170e9ac620042
@@ -1054,7 +1054,7 @@ category_theory.monoidal.internal.limits: 'No'
 category_theory.monoidal.internal.types: 'No'
 category_theory.monoidal.limits: 'No'
 category_theory.monoidal.linear: 'No'
-category_theory.monoidal.natural_transformation: No mathlib4#3039 d047eb4671130d5998b185e49a0443a0d2e9b191
+category_theory.monoidal.natural_transformation: No mathlib4#3046 d047eb4671130d5998b185e49a0443a0d2e9b191
 category_theory.monoidal.of_chosen_finite_products: 'No'
 category_theory.monoidal.of_has_finite_products: 'No'
 category_theory.monoidal.opposite: 'No'
@@ -1101,7 +1101,7 @@ category_theory.products.basic: Yes mathlib4#2211 dc6c365e751e34d100e80fe6e314c3
 category_theory.products.bifunctor: Yes mathlib4#2239 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.punit: Yes mathlib4#2367 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 category_theory.quotient: Yes mathlib4#2339 740acc0e6f9adf4423f92a485d0456fc271482da
-category_theory.shift: No mathlib4#3039 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
+category_theory.shift: No mathlib4#3046 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
 category_theory.sigma.basic: Yes mathlib4#1147 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 category_theory.simple: 'No'
 category_theory.single_obj: Yes mathlib4#3021 56adee5b5eef9e734d82272918300fca4f3e7cef
@@ -1145,7 +1145,7 @@ category_theory.sums.basic: Yes mathlib4#2246 dc6c365e751e34d100e80fe6e314c3c3e0
 category_theory.thin: Yes mathlib4#822 afad8e438d03f9d89da2914aa06cb4964ba87a18
 category_theory.triangulated.basic: No mathlib4#3046 f7707875544ef1f81b32cb68c79e0e24e45a0e76
 category_theory.triangulated.pretriangulated: 'No'
-category_theory.triangulated.rotate: 'No'
+category_theory.triangulated.rotate: No mathlib4#3047 19786714ebe478f40b503acb4705fb058ba47303
 category_theory.triangulated.triangulated: 'No'
 category_theory.types: Yes mathlib4#2294 48085f140e684306f9e7da907cd5932056d1aded
 category_theory.whiskering: Yes mathlib4#1071 d012cd09a9b256d870751284dd6a29882b0be105

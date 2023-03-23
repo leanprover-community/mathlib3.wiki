@@ -4631,12 +4631,12 @@ category_theory.monoidal.coherence_lemmas:
   ported: false
 category_theory.monoidal.discrete:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Discrete.lean
-  mathlib4_pr: 3039
+  mathlib4_pr: 3046
   ported: false
   source:
     commit: 8a0e71287eb4c80e87f72e8c174835f360a6ddd9
@@ -4685,12 +4685,12 @@ category_theory.monoidal.linear:
   ported: false
 category_theory.monoidal.natural_transformation:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/NaturalTransformation.lean
-  mathlib4_pr: 3039
+  mathlib4_pr: 3046
   ported: false
   source:
     commit: d047eb4671130d5998b185e49a0443a0d2e9b191
@@ -4899,12 +4899,12 @@ category_theory.quotient:
     repo: leanprover-community/mathlib
 category_theory.shift:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Shift.lean
-  mathlib4_pr: 3039
+  mathlib4_pr: 3046
   ported: false
   source:
     commit: 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
@@ -5060,7 +5060,17 @@ category_theory.triangulated.basic:
 category_theory.triangulated.pretriangulated:
   ported: false
 category_theory.triangulated.rotate:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Triangulated/Rotate.lean
+  mathlib4_pr: 3047
   ported: false
+  source:
+    commit: 19786714ebe478f40b503acb4705fb058ba47303
+    repo: leanprover-community/mathlib
 category_theory.triangulated.triangulated:
   ported: false
 category_theory.types:
