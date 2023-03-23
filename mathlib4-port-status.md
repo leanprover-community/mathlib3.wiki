@@ -2341,7 +2341,7 @@ number_theory.von_mangoldt: 'No'
 number_theory.well_approximable: 'No'
 number_theory.wilson: 'No'
 number_theory.zeta_values: 'No'
-number_theory.zsqrtd.basic: No mathlib4#3034 7ec294687917cbc5c73620b4414ae9b5dd9ae1b4
+number_theory.zsqrtd.basic: Yes mathlib4#3034 7ec294687917cbc5c73620b4414ae9b5dd9ae1b4
 number_theory.zsqrtd.gaussian_int: 'No'
 number_theory.zsqrtd.to_real: 'No'
 order.antichain: Yes mathlib4#1206 207cfac9fcd06138865b5d04f7091e46d9320432

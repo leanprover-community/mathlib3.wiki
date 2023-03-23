@@ -2826,6 +2826,8 @@ analysis.convex.quasiconvex:
   ported: false
 analysis.convex.segment:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -2846,6 +2848,8 @@ analysis.convex.specific_functions:
   ported: false
 analysis.convex.star:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -8309,10 +8313,10 @@ data.polynomial.reverse:
     repo: leanprover-community/mathlib
 data.polynomial.ring_division:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Polynomial/RingDivision.lean
   mathlib4_pr: 3029
   ported: false
@@ -10083,6 +10087,8 @@ linear_algebra.affine_space.affine_equiv:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/AffineEquiv.lean
@@ -10102,6 +10108,8 @@ linear_algebra.affine_space.affine_subspace:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/AffineSubspace.lean
@@ -10123,6 +10131,8 @@ linear_algebra.affine_space.combination:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/Combination.lean
@@ -10139,6 +10149,8 @@ linear_algebra.affine_space.matrix:
   ported: false
 linear_algebra.affine_space.midpoint:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -11292,14 +11304,9 @@ number_theory.wilson:
 number_theory.zeta_values:
   ported: false
 number_theory.zsqrtd.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/Zsqrtd/Basic.lean
   mathlib4_pr: 3034
-  ported: false
+  ported: true
   source:
     commit: 7ec294687917cbc5c73620b4414ae9b5dd9ae1b4
     repo: leanprover-community/mathlib
@@ -12576,10 +12583,10 @@ ring_theory.localization.norm:
   ported: false
 ring_theory.localization.num_denom:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Localization/NumDen.lean
   mathlib4_pr: 3044
   ported: false
