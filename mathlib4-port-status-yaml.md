@@ -1261,7 +1261,17 @@ algebra.lie.subalgebra:
     commit: 6d584f1709bedbed9175bd9350df46599bdd7213
     repo: leanprover-community/mathlib
 algebra.lie.submodule:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Lie/Submodule.lean
+  mathlib4_pr: 3045
   ported: false
+  source:
+    commit: 9822b65bfc4ac74537d77ae318d27df1df662471
+    repo: leanprover-community/mathlib
 algebra.lie.tensor_product:
   ported: false
 algebra.lie.universal_enveloping:
@@ -10271,8 +10281,8 @@ linear_algebra.invariant_basis_number:
     repo: leanprover-community/mathlib
 linear_algebra.isomorphisms:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Isomorphisms.lean

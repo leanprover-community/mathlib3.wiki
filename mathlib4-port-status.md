@@ -285,7 +285,7 @@ algebra.lie.semisimple: 'No'
 algebra.lie.skew_adjoint: 'No'
 algebra.lie.solvable: 'No'
 algebra.lie.subalgebra: Yes mathlib4#3016 6d584f1709bedbed9175bd9350df46599bdd7213
-algebra.lie.submodule: 'No'
+algebra.lie.submodule: No mathlib4#3045 9822b65bfc4ac74537d77ae318d27df1df662471
 algebra.lie.tensor_product: 'No'
 algebra.lie.universal_enveloping: 'No'
 algebra.lie.weights: 'No'
