@@ -1262,6 +1262,8 @@ algebra.lie.subalgebra:
     repo: leanprover-community/mathlib
 algebra.lie.submodule:
   labels:
+  - color: cc317c
+    name: help wanted
   - color: e899cd
     name: WIP
   - color: 006B75
