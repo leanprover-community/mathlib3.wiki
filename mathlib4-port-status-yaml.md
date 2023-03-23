@@ -1392,6 +1392,8 @@ algebra.module.submodule.pointwise:
     commit: 48085f140e684306f9e7da907cd5932056d1aded
     repo: leanprover-community/mathlib
 algebra.module.torsion:
+  comment:
+    message: please wait for mathlib3#14734
   ported: false
 algebra.module.ulift:
   mathlib4_file: Mathlib/Algebra/Module/ULift.lean

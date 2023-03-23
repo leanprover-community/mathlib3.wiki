@@ -311,7 +311,7 @@ algebra.module.submodule.basic: Yes mathlib4#1888 feb99064803fd3108e37c18b0f77d0
 algebra.module.submodule.bilinear: Yes mathlib4#2531 6010cf523816335f7bae7f8584cb2edaace73940
 algebra.module.submodule.lattice: Yes mathlib4#1898 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.module.submodule.pointwise: Yes mathlib4#2285 48085f140e684306f9e7da907cd5932056d1aded
-algebra.module.torsion: 'No'
+algebra.module.torsion: No please wait for mathlib3#14734
 algebra.module.ulift: Yes mathlib4#1880 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.monoid_algebra.basic: Yes mathlib4#2589 6623e6af705e97002a9054c1c05a980180276fc1
 algebra.monoid_algebra.degree: Yes mathlib4#2918 f694c7dead66f5d4c80f446c796a5aad14707f0e
