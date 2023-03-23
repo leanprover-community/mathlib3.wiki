@@ -613,6 +613,8 @@ algebra.field.basic:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
@@ -761,6 +763,8 @@ algebra.group.commute:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
@@ -928,6 +932,8 @@ algebra.group_power.lemmas:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
