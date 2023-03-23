@@ -1000,7 +1000,7 @@ category_theory.limits.shapes.normal_mono.basic: Yes mathlib4#2732 bbe25d4d92565
 category_theory.limits.shapes.normal_mono.equalizers: Yes mathlib4#2737 3a061790136d13594ec10c7c90d202335ac5d854
 category_theory.limits.shapes.products: Yes mathlib4#2564 e11bafa5284544728bd3b189942e930e0d4701de
 category_theory.limits.shapes.pullbacks: Yes mathlib4#2522 7316286ff2942aa14e540add9058c6b0aa1c8070
-category_theory.limits.shapes.reflexive: No mathlib4#3041 d6814c584384ddf2825ff038e868451a7c956f31
+category_theory.limits.shapes.reflexive: Yes mathlib4#3041 d6814c584384ddf2825ff038e868451a7c956f31
 category_theory.limits.shapes.regular_mono: Yes mathlib4#2686 239d882c4fb58361ee8b3b39fb2091320edef10a
 category_theory.limits.shapes.split_coequalizer: Yes mathlib4#2655 024a4231815538ac739f52d08dd20a55da0d6b23
 category_theory.limits.shapes.strict_initial: Yes mathlib4#2695 70fd9563a21e7b963887c9360bd29b2393e6225a

@@ -2831,10 +2831,10 @@ analysis.convex.quasiconvex:
   ported: false
 analysis.convex.segment:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Convex/Segment.lean
@@ -4395,14 +4395,9 @@ category_theory.limits.shapes.pullbacks:
     commit: 7316286ff2942aa14e540add9058c6b0aa1c8070
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.reflexive:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Reflexive.lean
   mathlib4_pr: 3041
-  ported: false
+  ported: true
   source:
     commit: d6814c584384ddf2825ff038e868451a7c956f31
     repo: leanprover-community/mathlib
@@ -10135,10 +10130,10 @@ linear_algebra.affine_space.matrix:
   ported: false
 linear_algebra.affine_space.midpoint:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/Midpoint.lean
@@ -11291,10 +11286,10 @@ number_theory.zeta_values:
   ported: false
 number_theory.zsqrtd.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/Zsqrtd/Basic.lean
   mathlib4_pr: 3034
   ported: false
