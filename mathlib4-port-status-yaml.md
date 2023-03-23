@@ -6338,8 +6338,6 @@ data.finset.sups:
   labels:
   - color: cc317c
     name: help wanted
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   - color: f99094
@@ -11301,10 +11299,10 @@ number_theory.zsqrtd.gaussian_int:
   ported: false
 number_theory.zsqrtd.to_real:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/Zsqrtd/ToReal.lean
   mathlib4_pr: 3053
   ported: false
