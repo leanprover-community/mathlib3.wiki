@@ -12535,8 +12535,8 @@ ring_theory.localization.norm:
   ported: false
 ring_theory.localization.num_denom:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Localization/NumDen.lean
