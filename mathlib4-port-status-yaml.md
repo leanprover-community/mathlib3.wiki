@@ -393,10 +393,10 @@ algebra.category.fgModule.limits:
   ported: false
 algebra.char_p.algebra:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/CharP/Algebra.lean
   mathlib4_pr: 3037
   ported: false
@@ -4396,10 +4396,10 @@ category_theory.limits.shapes.pullbacks:
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.reflexive:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Reflexive.lean
   mathlib4_pr: 3041
   ported: false
@@ -8190,16 +8190,9 @@ data.polynomial.degree.trailing_degree:
     commit: 302eab4f46abb63de520828de78c04cb0f9b5836
     repo: leanprover-community/mathlib
 data.polynomial.denoms_clearable:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Polynomial/DenomsClearable.lean
   mathlib4_pr: 2978
-  ported: false
+  ported: true
   source:
     commit: 85d9f2189d9489f9983c0d01536575b0233bd305
     repo: leanprover-community/mathlib
