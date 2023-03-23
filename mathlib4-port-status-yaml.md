@@ -8312,17 +8312,7 @@ data.polynomial.reverse:
     commit: 44de64f183393284a16016dfb2a48ac97382f2bd
     repo: leanprover-community/mathlib
 data.polynomial.ring_division:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Data/Polynomial/RingDivision.lean
-  mathlib4_pr: 3029
   ported: false
-  source:
-    commit: cbdf7b565832144d024caa5a550117c6df0204a5
-    repo: leanprover-community/mathlib
 data.polynomial.splits:
   ported: false
 data.polynomial.taylor:
@@ -11279,10 +11269,10 @@ number_theory.primorial:
     repo: leanprover-community/mathlib
 number_theory.pythagorean_triples:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/PythagoreanTriples.lean
   mathlib4_pr: 3022
   ported: false
