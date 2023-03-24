@@ -632,7 +632,7 @@ algebra.field.opposite:
   mathlib4_pr: 1049
   ported: true
   source:
-    commit: aba57d4d3dae35460225919dcd82fe91355162f9
+    commit: acebd8d49928f6ed8920e502a6c90674e75bd441
     repo: leanprover-community/mathlib
 algebra.field.power:
   mathlib4_file: Mathlib/Algebra/Field/Power.lean
@@ -799,7 +799,7 @@ algebra.group.opposite:
   mathlib4_pr: 912
   ported: true
   source:
-    commit: 655994e298904d7e5bbd1e18c95defd7b543eb94
+    commit: acebd8d49928f6ed8920e502a6c90674e75bd441
     repo: leanprover-community/mathlib
 algebra.group.order_synonym:
   mathlib4_file: Mathlib/Algebra/Group/OrderSynonym.lean
@@ -1416,8 +1416,8 @@ algebra.monoid_algebra.basic:
       name: mathlib3-pair
     num: 3080
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3059
@@ -2257,7 +2257,7 @@ algebra.ring.opposite:
   mathlib4_pr: 977
   ported: true
   source:
-    commit: fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
+    commit: acebd8d49928f6ed8920e502a6c90674e75bd441
     repo: leanprover-community/mathlib
 algebra.ring.order_synonym:
   mathlib4_file: Mathlib/Algebra/Ring/OrderSynonym.lean
@@ -6731,7 +6731,7 @@ data.int.cast.defs:
   mathlib4_pr: 507
   ported: true
   source:
-    commit: 99e8971dc62f1f7ecf693d75e75fbbabd55849de
+    commit: acebd8d49928f6ed8920e502a6c90674e75bd441
     repo: leanprover-community/mathlib
 data.int.cast.field:
   mathlib4_file: Mathlib/Data/Int/Cast/Field.lean
@@ -6745,7 +6745,7 @@ data.int.cast.lemmas:
   mathlib4_pr: 995
   ported: true
   source:
-    commit: 7a89b1aed52bcacbcc4a8ad515e72c5c07268940
+    commit: acebd8d49928f6ed8920e502a6c90674e75bd441
     repo: leanprover-community/mathlib
 data.int.cast.prod:
   mathlib4_file: Mathlib/Data/Int/Cast/Prod.lean
@@ -7550,7 +7550,7 @@ data.nat.cast.basic:
   mathlib4_pr: 830
   ported: true
   source:
-    commit: fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
+    commit: acebd8d49928f6ed8920e502a6c90674e75bd441
     repo: leanprover-community/mathlib
 data.nat.cast.defs:
   mathlib4_file: Mathlib/Data/Nat/Cast/Defs.lean
@@ -8450,7 +8450,7 @@ data.rat.cast:
   mathlib4_pr: 1261
   ported: true
   source:
-    commit: 422e70f7ce183d2900c586a8cda8381e788a0c62
+    commit: acebd8d49928f6ed8920e502a6c90674e75bd441
     repo: leanprover-community/mathlib
 data.rat.defs:
   mathlib4_file: Mathlib/Data/Rat/Defs.lean
