@@ -1412,22 +1412,16 @@ algebra.monoid_algebra.basic:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3080
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3059
   - labels:
     - color: cc317c
       name: help wanted
     - color: e899cd
       name: WIP
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: 006B75
       name: mathlib-port
     - color: D4C5F9
@@ -1435,7 +1429,7 @@ algebra.monoid_algebra.basic:
     num: 3068
   ported: true
   source:
-    commit: 6623e6af705e97002a9054c1c05a980180276fc1
+    commit: 57e09a1296bfb4330ddf6624f1028ba186117d82
     repo: leanprover-community/mathlib
 algebra.monoid_algebra.degree:
   mathlib4_file: Mathlib/Algebra/MonoidAlgebra/Degree.lean
@@ -1456,8 +1450,6 @@ algebra.monoid_algebra.division:
     name: help wanted
   - color: e899cd
     name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   - color: D4C5F9
@@ -4543,14 +4535,9 @@ category_theory.linear.linear_functor:
 category_theory.linear.yoneda:
   ported: false
 category_theory.localization.construction:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Localization/Construction.lean
-  mathlib4_pr: 2949
-  ported: false
+  mathlib4_pr: 2917
+  ported: true
   source:
     commit: 1a5e56f2166e4e9d0964c71f4273b1d39227678d
     repo: leanprover-community/mathlib
@@ -4560,6 +4547,8 @@ category_theory.localization.opposite:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Localization/Opposite.lean
   mathlib4_pr: 2949
   ported: false
@@ -4572,6 +4561,8 @@ category_theory.localization.predicate:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Localization/Predicate.lean
   mathlib4_pr: 2949
   ported: false
@@ -12708,8 +12699,6 @@ ring_theory.perfection:
   ported: false
 ring_theory.polynomial.basic:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Polynomial/Basic.lean
@@ -12728,14 +12717,9 @@ ring_theory.polynomial.chebyshev:
     commit: d774451114d6045faeb6751c396bea1eb9058946
     repo: leanprover-community/mathlib
 ring_theory.polynomial.content:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Polynomial/Content.lean
-  mathlib4_pr: 3067
-  ported: false
+  mathlib4_pr: 3066
+  ported: true
   source:
     commit: 7a030ab8eb5d99f05a891dccc49c5b5b90c947d3
     repo: leanprover-community/mathlib

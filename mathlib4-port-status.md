@@ -313,7 +313,7 @@ algebra.module.submodule.lattice: Yes mathlib4#1898 f7fc89d5d5ff1db2d1242c7bb0e9
 algebra.module.submodule.pointwise: Yes mathlib4#2285 48085f140e684306f9e7da907cd5932056d1aded
 algebra.module.torsion: No please wait for mathlib3#14734
 algebra.module.ulift: Yes mathlib4#1880 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-algebra.monoid_algebra.basic: Yes mathlib4#2589 6623e6af705e97002a9054c1c05a980180276fc1
+algebra.monoid_algebra.basic: Yes mathlib4#2589 57e09a1296bfb4330ddf6624f1028ba186117d82
 algebra.monoid_algebra.degree: Yes mathlib4#2918 f694c7dead66f5d4c80f446c796a5aad14707f0e
 algebra.monoid_algebra.division: 'No mathlib4#3068 57e09a1296bfb4330ddf6624f1028ba186117d82
   note this file''s dependent count computation is a severe overestimate, as the dependents
@@ -1025,7 +1025,7 @@ category_theory.linear.basic: Yes mathlib4#2744 829895f162a1f29d0133f4b3538f4cd1
 category_theory.linear.functor_category: Yes mathlib4#2793 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.linear.linear_functor: Yes mathlib4#2814 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.linear.yoneda: 'No'
-category_theory.localization.construction: No mathlib4#2949 1a5e56f2166e4e9d0964c71f4273b1d39227678d
+category_theory.localization.construction: Yes mathlib4#2917 1a5e56f2166e4e9d0964c71f4273b1d39227678d
 category_theory.localization.opposite: No mathlib4#2949 8efef279998820353694feb6ff5631ed0d309ecc
 category_theory.localization.predicate: No mathlib4#2949 8efef279998820353694feb6ff5631ed0d309ecc
 category_theory.monad.adjunction: 'No'
@@ -2627,7 +2627,7 @@ ring_theory.perfection: 'No'
 ring_theory.polynomial.basic: No mathlib4#3067 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 ring_theory.polynomial.bernstein: 'No'
 ring_theory.polynomial.chebyshev: Yes mathlib4#2880 d774451114d6045faeb6751c396bea1eb9058946
-ring_theory.polynomial.content: No mathlib4#3067 7a030ab8eb5d99f05a891dccc49c5b5b90c947d3
+ring_theory.polynomial.content: Yes mathlib4#3066 7a030ab8eb5d99f05a891dccc49c5b5b90c947d3
 ring_theory.polynomial.cyclotomic.basic: 'No'
 ring_theory.polynomial.cyclotomic.eval: 'No'
 ring_theory.polynomial.dickson: 'No'
