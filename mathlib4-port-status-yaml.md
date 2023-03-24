@@ -10097,10 +10097,10 @@ linear_algebra.affine_space.midpoint:
     repo: leanprover-community/mathlib
 linear_algebra.affine_space.midpoint_zero:
   labels:
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/MidpointZero.lean
   mathlib4_pr: 3084
   ported: false
@@ -10112,14 +10112,9 @@ linear_algebra.affine_space.ordered:
 linear_algebra.affine_space.pointwise:
   ported: false
 linear_algebra.affine_space.restrict:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/Restrict.lean
   mathlib4_pr: 3085
-  ported: false
+  ported: true
   source:
     commit: 09258fb7f75d741b7eda9fa18d5c869e2135d9f1
     repo: leanprover-community/mathlib

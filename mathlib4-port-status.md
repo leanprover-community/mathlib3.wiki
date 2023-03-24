@@ -1989,7 +1989,7 @@ linear_algebra.affine_space.midpoint: Yes mathlib4#2866 2196ab363eb097c008d44971
 linear_algebra.affine_space.midpoint_zero: No mathlib4#3084 78261225eb5cedc61c5c74ecb44e5b385d13b733
 linear_algebra.affine_space.ordered: 'No'
 linear_algebra.affine_space.pointwise: 'No'
-linear_algebra.affine_space.restrict: No mathlib4#3085 09258fb7f75d741b7eda9fa18d5c869e2135d9f1
+linear_algebra.affine_space.restrict: Yes mathlib4#3085 09258fb7f75d741b7eda9fa18d5c869e2135d9f1
 linear_algebra.affine_space.slope: Yes mathlib4#2728 70fd9563a21e7b963887c9360bd29b2393e6225a
 linear_algebra.alternating: 'No'
 linear_algebra.annihilating_polynomial: 'No'
