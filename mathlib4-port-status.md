@@ -1060,7 +1060,7 @@ category_theory.monoidal.internal.limits: 'No'
 category_theory.monoidal.internal.types: 'No'
 category_theory.monoidal.limits: 'No'
 category_theory.monoidal.linear: 'No'
-category_theory.monoidal.natural_transformation: No mathlib4#3072 d047eb4671130d5998b185e49a0443a0d2e9b191
+category_theory.monoidal.natural_transformation: Yes mathlib4#2466 d047eb4671130d5998b185e49a0443a0d2e9b191
 category_theory.monoidal.of_chosen_finite_products: 'No'
 category_theory.monoidal.of_has_finite_products: 'No'
 category_theory.monoidal.opposite: 'No'
@@ -1344,7 +1344,7 @@ data.finset.slice: Yes mathlib4#1928 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.finset.sort: Yes mathlib4#1675 509de852e1de55e1efa8eacfa11df0823f26f226
 data.finset.sum: Yes mathlib4#1601 9003f28797c0664a49e4179487267c494477d853
 data.finset.sups: No mathlib4#1663 20715f4ac6819ef2453d9e5106ecd086a5dc2a5e
-data.finset.sym: No mathlib4#2361 98e83c3d541c77cdb7da20d79611a780ff8e7d90
+data.finset.sym: Yes mathlib4#2168 02ba8949f486ebecf93fe7460f1ed0564b5e442c
 data.finsupp.alist: Yes mathlib4#1991 59694bd07f0a39c5beccba34bd9f413a160782bf
 data.finsupp.antidiagonal: Yes mathlib4#2142 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 data.finsupp.basic: Yes mathlib4#1949 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c Please
@@ -1971,7 +1971,7 @@ group_theory.subsemigroup.operations: Yes mathlib4#1235 207cfac9fcd06138865b5d04
 group_theory.sylow: 'No'
 group_theory.torsion: 'No'
 group_theory.transfer: 'No'
-information_theory.hamming: 'No'
+information_theory.hamming: Yes mathlib4#2891 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 lean_core.data.buffer.parser: 'No'
 lean_core.data.dlist: No Waiting on tactic abstract
 lean_core.data.vector: Yes mathlib4#834 _

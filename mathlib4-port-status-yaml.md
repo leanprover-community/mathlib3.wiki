@@ -4688,14 +4688,9 @@ category_theory.monoidal.limits:
 category_theory.monoidal.linear:
   ported: false
 category_theory.monoidal.natural_transformation:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/NaturalTransformation.lean
-  mathlib4_pr: 3072
-  ported: false
+  mathlib4_pr: 2466
+  ported: true
   source:
     commit: d047eb4671130d5998b185e49a0443a0d2e9b191
     repo: leanprover-community/mathlib
@@ -6355,20 +6350,11 @@ data.finset.sups:
     commit: 20715f4ac6819ef2453d9e5106ecd086a5dc2a5e
     repo: leanprover-community/mathlib
 data.finset.sym:
-  labels:
-  - color: cc317c
-    name: help wanted
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Data/Finset/Sym.lean
-  mathlib4_pr: 2361
-  ported: false
+  mathlib4_pr: 2168
+  ported: true
   source:
-    commit: 98e83c3d541c77cdb7da20d79611a780ff8e7d90
+    commit: 02ba8949f486ebecf93fe7460f1ed0564b5e442c
     repo: leanprover-community/mathlib
 data.finsupp.alist:
   mathlib4_file: Mathlib/Data/Finsupp/AList.lean
@@ -10042,7 +10028,12 @@ group_theory.torsion:
 group_theory.transfer:
   ported: false
 information_theory.hamming:
-  ported: false
+  mathlib4_file: Mathlib/InformationTheory/Hamming.lean
+  mathlib4_pr: 2891
+  ported: true
+  source:
+    commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
+    repo: leanprover-community/mathlib
 lean_core.data.buffer.parser:
   ported: false
 lean_core.data.dlist:
