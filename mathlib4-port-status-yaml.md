@@ -12463,7 +12463,17 @@ ring_theory.flat:
 ring_theory.fractional_ideal:
   ported: false
 ring_theory.free_comm_ring:
+  labels:
+  - color: cc317c
+    name: help wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/FreeCommRing.lean
+  mathlib4_pr: 3087
   ported: false
+  source:
+    commit: 62c0a4ef1441edb463095ea02a06e87f3dfe135c
+    repo: leanprover-community/mathlib
 ring_theory.free_ring:
   mathlib4_file: Mathlib/RingTheory/FreeRing.lean
   mathlib4_pr: 2885
