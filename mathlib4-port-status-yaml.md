@@ -1550,8 +1550,8 @@ algebra.order.field.basic:
   mathlib4_pr: 1065
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3078
@@ -1599,8 +1599,8 @@ algebra.order.field.power:
   mathlib4_pr: 1256
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3078
