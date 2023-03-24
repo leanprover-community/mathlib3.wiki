@@ -4533,8 +4533,6 @@ category_theory.localization.opposite:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Localization/Opposite.lean
   mathlib4_pr: 2949
   ported: false
@@ -4547,8 +4545,6 @@ category_theory.localization.predicate:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Localization/Predicate.lean
   mathlib4_pr: 2949
   ported: false
@@ -4616,8 +4612,6 @@ category_theory.monoidal.discrete:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Discrete.lean
   mathlib4_pr: 3072
   ported: false
@@ -4876,8 +4870,6 @@ category_theory.shift:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Shift.lean
   mathlib4_pr: 3072
   ported: false
@@ -5017,8 +5009,6 @@ category_theory.triangulated.basic:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Triangulated/Basic.lean
   mathlib4_pr: 3072
   ported: false
@@ -5031,8 +5021,6 @@ category_theory.triangulated.pretriangulated:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean
   mathlib4_pr: 3072
   ported: false
@@ -5045,8 +5033,6 @@ category_theory.triangulated.rotate:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Triangulated/Rotate.lean
   mathlib4_pr: 3072
   ported: false
@@ -5059,8 +5045,6 @@ category_theory.triangulated.triangulated:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Triangulated/Triangulated.lean
   mathlib4_pr: 3072
   ported: false
