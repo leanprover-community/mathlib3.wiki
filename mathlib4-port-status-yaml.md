@@ -630,15 +630,6 @@ algebra.field.defs:
 algebra.field.opposite:
   mathlib4_file: Mathlib/Algebra/Field/Opposite.lean
   mathlib4_pr: 1049
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2940
   ported: true
   source:
     commit: aba57d4d3dae35460225919dcd82fe91355162f9
@@ -806,15 +797,6 @@ algebra.group.inj_surj:
 algebra.group.opposite:
   mathlib4_file: Mathlib/Algebra/Group/Opposite.lean
   mathlib4_pr: 912
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2940
   ported: true
   source:
     commit: 655994e298904d7e5bbd1e18c95defd7b543eb94
@@ -2231,15 +2213,6 @@ algebra.ring.comp_typeclasses:
 algebra.ring.defs:
   mathlib4_file: Mathlib/Algebra/Ring/Defs.lean
   mathlib4_pr: 655
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2940
   ported: true
   source:
     commit: 314d3a578607dbd2eb2481ab15fceeb62b36cbdb
@@ -2282,15 +2255,6 @@ algebra.ring.inj_surj:
 algebra.ring.opposite:
   mathlib4_file: Mathlib/Algebra/Ring/Opposite.lean
   mathlib4_pr: 977
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2940
   ported: true
   source:
     commit: fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
@@ -6765,15 +6729,6 @@ data.int.cast.basic:
 data.int.cast.defs:
   mathlib4_file: Mathlib/Data/Int/Cast/Defs.lean
   mathlib4_pr: 507
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2940
   ported: true
   source:
     commit: 99e8971dc62f1f7ecf693d75e75fbbabd55849de
@@ -6788,15 +6743,6 @@ data.int.cast.field:
 data.int.cast.lemmas:
   mathlib4_file: Mathlib/Data/Int/Cast/Lemmas.lean
   mathlib4_pr: 995
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2940
   ported: true
   source:
     commit: 7a89b1aed52bcacbcc4a8ad515e72c5c07268940
@@ -7602,15 +7548,6 @@ data.nat.bitwise:
 data.nat.cast.basic:
   mathlib4_file: Mathlib/Data/Nat/Cast/Basic.lean
   mathlib4_pr: 830
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2940
   ported: true
   source:
     commit: fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
@@ -8511,15 +8448,6 @@ data.rat.big_operators:
 data.rat.cast:
   mathlib4_file: Mathlib/Data/Rat/Cast.lean
   mathlib4_pr: 1261
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2940
   ported: true
   source:
     commit: 422e70f7ce183d2900c586a8cda8381e788a0c62
