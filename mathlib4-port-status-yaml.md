@@ -6343,6 +6343,8 @@ data.finset.sups:
     name: help wanted
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Data/Finset/Sups.lean
   mathlib4_pr: 1663
   ported: false
@@ -7609,8 +7611,6 @@ data.nat.choose.multinomial:
   labels:
   - color: cc317c
     name: help wanted
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   - color: f99094
