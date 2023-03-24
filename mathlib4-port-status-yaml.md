@@ -1540,16 +1540,9 @@ algebra.order.euclidean_absolute_value:
 algebra.order.field.basic:
   mathlib4_file: Mathlib/Algebra/Order/Field/Basic.lean
   mathlib4_pr: 1065
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3078
   ported: true
   source:
-    commit: 5a82b0671532663333e205f422124a98bdfe673f
+    commit: acb3d204d4ee883eb686f45d486a2a6811a01329
     repo: leanprover-community/mathlib
 algebra.order.field.canonical.basic:
   mathlib4_file: Mathlib/Algebra/Order/Field/Canonical/Basic.lean
@@ -1589,16 +1582,9 @@ algebra.order.field.pi:
 algebra.order.field.power:
   mathlib4_file: Mathlib/Algebra/Order/Field/Power.lean
   mathlib4_pr: 1256
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3078
   ported: true
   source:
-    commit: 422e70f7ce183d2900c586a8cda8381e788a0c62
+    commit: acb3d204d4ee883eb686f45d486a2a6811a01329
     repo: leanprover-community/mathlib
 algebra.order.floor:
   mathlib4_file: Mathlib/Algebra/Order/Floor.lean

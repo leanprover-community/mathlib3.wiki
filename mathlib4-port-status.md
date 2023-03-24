@@ -334,13 +334,13 @@ algebra.order.archimedean: Yes mathlib4#1462 6f413f3f7330b94c92a5a27488fdc74e6d4
 algebra.order.chebyshev: 'No'
 algebra.order.complete_field: 'No'
 algebra.order.euclidean_absolute_value: Yes mathlib4#1267 422e70f7ce183d2900c586a8cda8381e788a0c62
-algebra.order.field.basic: Yes mathlib4#1065 5a82b0671532663333e205f422124a98bdfe673f
+algebra.order.field.basic: Yes mathlib4#1065 acb3d204d4ee883eb686f45d486a2a6811a01329
 algebra.order.field.canonical.basic: Yes mathlib4#1018 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 algebra.order.field.canonical.defs: Yes mathlib4#985 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 algebra.order.field.defs: Yes mathlib4#905 655994e298904d7e5bbd1e18c95defd7b543eb94
 algebra.order.field.inj_surj: Yes mathlib4#1017 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 algebra.order.field.pi: Yes mathlib4#1695 509de852e1de55e1efa8eacfa11df0823f26f226
-algebra.order.field.power: Yes mathlib4#1256 422e70f7ce183d2900c586a8cda8381e788a0c62
+algebra.order.field.power: Yes mathlib4#1256 acb3d204d4ee883eb686f45d486a2a6811a01329
 algebra.order.floor: Yes mathlib4#1304 afdb43429311b885a7988ea15d0bac2aac80f69c
 algebra.order.group.abs: Yes mathlib4#896 2196ab363eb097c008d4497125e0dde23fb36db2
 algebra.order.group.bounds: Yes mathlib4#1069 d012cd09a9b256d870751284dd6a29882b0be105
