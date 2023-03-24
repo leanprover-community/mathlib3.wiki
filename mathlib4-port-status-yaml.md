@@ -10042,17 +10042,7 @@ group_theory.torsion:
 group_theory.transfer:
   ported: false
 information_theory.hamming:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/InformationTheory/Hamming.lean
-  mathlib4_pr: 2891
   ported: false
-  source:
-    commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
-    repo: leanprover-community/mathlib
 lean_core.data.buffer.parser:
   ported: false
 lean_core.data.dlist:
