@@ -10115,10 +10115,10 @@ group_theory.transfer:
   ported: false
 information_theory.hamming:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/InformationTheory/Hamming.lean
   mathlib4_pr: 2891
   ported: false
@@ -10199,10 +10199,10 @@ linear_algebra.affine_space.midpoint:
     repo: leanprover-community/mathlib
 linear_algebra.affine_space.midpoint_zero:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/MidpointZero.lean
   mathlib4_pr: 3084
   ported: false
@@ -10215,10 +10215,10 @@ linear_algebra.affine_space.pointwise:
   ported: false
 linear_algebra.affine_space.restrict:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/Restrict.lean
   mathlib4_pr: 3085
   ported: false
