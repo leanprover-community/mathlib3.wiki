@@ -1631,7 +1631,7 @@ data.polynomial.field_division: Yes mathlib4#3057 bbeb185db4ccee8ed07dc48449414e
 data.polynomial.hasse_deriv: Yes mathlib4#2842 a148d797a1094ab554ad4183a4ad6f130358ef64
 data.polynomial.identities: Yes mathlib4#2914 4e1eeebe63ac6d44585297e89c6e7ee5cbda487a
 data.polynomial.induction: Yes mathlib4#2628 63417e01fbc711beaf25fa73b6edb395c0cfddd0
-data.polynomial.inductions: Yes mathlib4#2747 70fd9563a21e7b963887c9360bd29b2393e6225a
+data.polynomial.inductions: Yes mathlib4#2747 57e09a1296bfb4330ddf6624f1028ba186117d82
 data.polynomial.integral_normalization: Yes mathlib4#2833 6f401acf4faec3ab9ab13a42789c4f68064a61cd
 data.polynomial.laurent: No mathlib4#2953 831c494092374cfe9f50591ed0ac81a25efc5b86
 data.polynomial.lifts: Yes mathlib4#2835 63417e01fbc711beaf25fa73b6edb395c0cfddd0

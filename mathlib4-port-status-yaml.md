@@ -8248,18 +8248,9 @@ data.polynomial.induction:
 data.polynomial.inductions:
   mathlib4_file: Mathlib/Data/Polynomial/Inductions.lean
   mathlib4_pr: 2747
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: acff3f
-      name: easy
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3098
   ported: true
   source:
-    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    commit: 57e09a1296bfb4330ddf6624f1028ba186117d82
     repo: leanprover-community/mathlib
 data.polynomial.integral_normalization:
   mathlib4_file: Mathlib/Data/Polynomial/IntegralNormalization.lean
