@@ -1514,7 +1514,7 @@ data.mv_polynomial.comap: Yes mathlib4#2904 aba31c938d3243cc671be7091b28a1e08146
 data.mv_polynomial.comm_ring: Yes mathlib4#2971 972aa4234fa56ce119d19506045158a9d76881fd
 data.mv_polynomial.counit: Yes mathlib4#2900 abb3121f210743a930dea73cd766d988079bdf8b
 data.mv_polynomial.derivation: 'No'
-data.mv_polynomial.division: 'No'
+data.mv_polynomial.division: No mathlib4#3100 72c366d0475675f1309d3027d3d7d47ee4423951
 data.mv_polynomial.equiv: Yes mathlib4#2997 70fd9563a21e7b963887c9360bd29b2393e6225a
 data.mv_polynomial.expand: 'No'
 data.mv_polynomial.funext: 'No'

@@ -4441,8 +4441,6 @@ category_theory.limits.shapes.wide_equalizers:
     name: help wanted
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/WideEqualizers.lean
   mathlib4_pr: 2713
   ported: false
@@ -7441,7 +7439,17 @@ data.mv_polynomial.counit:
 data.mv_polynomial.derivation:
   ported: false
 data.mv_polynomial.division:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/MvPolynomial/Division.lean
+  mathlib4_pr: 3100
   ported: false
+  source:
+    commit: 72c366d0475675f1309d3027d3d7d47ee4423951
+    repo: leanprover-community/mathlib
 data.mv_polynomial.equiv:
   mathlib4_file: Mathlib/Data/MvPolynomial/Equiv.lean
   mathlib4_pr: 2997
@@ -11175,9 +11183,6 @@ number_theory.liouville.measure:
 number_theory.liouville.residual:
   ported: false
 number_theory.lucas_lehmer:
-  labels:
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/NumberTheory/LucasLehmer.lean
   mathlib4_pr: 2988
   ported: false
