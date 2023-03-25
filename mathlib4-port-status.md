@@ -990,7 +990,7 @@ category_theory.limits.presheaf: 'No'
 category_theory.limits.shapes.binary_products: Yes mathlib4#2507 fec1d95fc61c750c1ddbb5b1f7f48b8e811a80d7
 category_theory.limits.shapes.biproducts: Yes mathlib4#2710 ac3ae212f394f508df43e37aa093722fa9b65d31
 category_theory.limits.shapes.comm_sq: Yes mathlib4#2867 70fd9563a21e7b963887c9360bd29b2393e6225a
-category_theory.limits.shapes.concrete_category: 'No'
+category_theory.limits.shapes.concrete_category: No mathlib4#3091 3b7a783fc66c7e5c55b244ccb2c3d7d64bd8ec19
 category_theory.limits.shapes.diagonal: Yes mathlib4#2881 f6bab67886fb92c3e2f539cc90a83815f69a189d
 category_theory.limits.shapes.disjoint_coproduct: Yes mathlib4#2689 c9c9fa15fec7ca18e9ec97306fb8764bfe988a7e
 category_theory.limits.shapes.equalizers: Yes mathlib4#2562 4698e35ca56a0d4fa53aa5639c3364e0a77f4eba
@@ -1510,7 +1510,7 @@ data.multiset.sections: Yes mathlib4#1554 9003f28797c0664a49e4179487267c494477d8
 data.multiset.sort: Yes mathlib4#1639 008205aa645b3f194c1da47025c5f110c8406eab
 data.multiset.sum: Yes mathlib4#1546 9003f28797c0664a49e4179487267c494477d853
 data.mv_polynomial.basic: Yes mathlib4#2861 2d5739b61641ee4e7e53eca5688a08f66f2e6a60
-data.mv_polynomial.cardinal: 'No'
+data.mv_polynomial.cardinal: No mathlib4#3090 3cd7b577c6acf365f59a6376c5867533124eff6b
 data.mv_polynomial.comap: Yes mathlib4#2904 aba31c938d3243cc671be7091b28a1e0814647ee
 data.mv_polynomial.comm_ring: Yes mathlib4#2971 972aa4234fa56ce119d19506045158a9d76881fd
 data.mv_polynomial.counit: Yes mathlib4#2900 abb3121f210743a930dea73cd766d988079bdf8b
