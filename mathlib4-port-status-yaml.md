@@ -12689,6 +12689,8 @@ ring_theory.perfection:
   ported: false
 ring_theory.polynomial.basic:
   labels:
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Polynomial/Basic.lean
