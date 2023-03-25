@@ -10080,14 +10080,9 @@ linear_algebra.affine_space.midpoint:
     commit: 2196ab363eb097c008d4497125e0dde23fb36db2
     repo: leanprover-community/mathlib
 linear_algebra.affine_space.midpoint_zero:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/MidpointZero.lean
   mathlib4_pr: 3084
-  ported: false
+  ported: true
   source:
     commit: 78261225eb5cedc61c5c74ecb44e5b385d13b733
     repo: leanprover-community/mathlib

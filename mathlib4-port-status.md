@@ -1986,7 +1986,7 @@ linear_algebra.affine_space.finite_dimensional: 'No'
 linear_algebra.affine_space.independent: 'No'
 linear_algebra.affine_space.matrix: 'No'
 linear_algebra.affine_space.midpoint: Yes mathlib4#2866 2196ab363eb097c008d4497125e0dde23fb36db2
-linear_algebra.affine_space.midpoint_zero: No mathlib4#3084 78261225eb5cedc61c5c74ecb44e5b385d13b733
+linear_algebra.affine_space.midpoint_zero: Yes mathlib4#3084 78261225eb5cedc61c5c74ecb44e5b385d13b733
 linear_algebra.affine_space.ordered: 'No'
 linear_algebra.affine_space.pointwise: 'No'
 linear_algebra.affine_space.restrict: Yes mathlib4#3085 09258fb7f75d741b7eda9fa18d5c869e2135d9f1
