@@ -3075,6 +3075,8 @@ analysis.normed_space.banach:
 analysis.normed_space.banach_steinhaus:
   ported: false
 analysis.normed_space.basic:
+  comment:
+    message: please wait for mathlib3#18650
   ported: false
 analysis.normed_space.bounded_linear_maps:
   ported: false
