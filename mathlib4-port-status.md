@@ -1227,7 +1227,7 @@ computability.halting: 'No'
 computability.language: Yes mathlib4#1453 a239cd3e7ac2c7cde36c913808f9d40c411344f6
 computability.partrec: 'No'
 computability.partrec_code: 'No'
-computability.primrec: No mathlib4#2360 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
+computability.primrec: Yes mathlib4#2360 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 computability.reduce: 'No'
 computability.regular_expressions: No mathlib4#2306 369525b73f229ccd76a6ec0e0e0bf2be57599768
 computability.tm_computable: No mathlib4#2800 6f9cb03e8a39ea345796a13c6639cb330e50869b
