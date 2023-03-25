@@ -1445,14 +1445,9 @@ algebra.monoid_algebra.division:
       mathport, and for mathlib4#3059.
 
       '
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/MonoidAlgebra/Division.lean
   mathlib4_pr: 3068
-  ported: false
+  ported: true
   source:
     commit: 72c366d0475675f1309d3027d3d7d47ee4423951
     repo: leanprover-community/mathlib
