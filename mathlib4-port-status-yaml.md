@@ -1446,14 +1446,10 @@ algebra.monoid_algebra.division:
 
       '
   labels:
-  - color: cc317c
-    name: help wanted
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
-  - color: D4C5F9
-    name: mathlib3-pair
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/MonoidAlgebra/Division.lean
   mathlib4_pr: 3068
   ported: false
@@ -4280,8 +4276,6 @@ category_theory.limits.shapes.comm_sq:
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
-category_theory.limits.shapes.concrete_category:
-  ported: false
 category_theory.limits.shapes.diagonal:
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Diagonal.lean
   mathlib4_pr: 2881
