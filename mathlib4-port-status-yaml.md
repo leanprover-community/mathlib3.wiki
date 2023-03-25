@@ -6943,18 +6943,9 @@ data.list.chain:
 data.list.count:
   mathlib4_file: Mathlib/Data/List/Count.lean
   mathlib4_pr: 1410
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: acff3f
-      name: easy
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3075
   ported: true
   source:
-    commit: 6afc9b06856ad973f6a2619e3e8a0a8d537a58f2
+    commit: 47adfab39a11a072db552f47594bf8ed2cf8a722
     repo: leanprover-community/mathlib
 data.list.cycle:
   mathlib4_file: Mathlib/Data/List/Cycle.lean

@@ -1433,7 +1433,7 @@ data.list.basic: Yes _ 9da1b3534b65d9661eb8f42443598a92bbb49211
 data.list.big_operators.basic: Yes mathlib4#1380 6c5f73fd6f6cc83122788a80a27cdd54663609f4
 data.list.big_operators.lemmas: Yes mathlib4#1423 f694c7dead66f5d4c80f446c796a5aad14707f0e
 data.list.chain: Yes mathlib4#433 dd71334db81d0bd444af1ee339a29298bef40734
-data.list.count: Yes mathlib4#1410 6afc9b06856ad973f6a2619e3e8a0a8d537a58f2
+data.list.count: Yes mathlib4#1410 47adfab39a11a072db552f47594bf8ed2cf8a722
 data.list.cycle: Yes mathlib4#1642 008205aa645b3f194c1da47025c5f110c8406eab
 data.list.dedup: Yes mathlib4#1460 f694c7dead66f5d4c80f446c796a5aad14707f0e
 data.list.defs: Yes mathlib4#112 1fc36cc9c8264e6e81253f88be7fb2cb6c92d76a
