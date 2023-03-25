@@ -10085,8 +10085,6 @@ linear_algebra.affine_space.midpoint_zero:
     name: delegated
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/MidpointZero.lean
   mathlib4_pr: 3084
   ported: false
