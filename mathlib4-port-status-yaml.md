@@ -3843,8 +3843,8 @@ category_theory.generator:
   ported: false
 category_theory.glue_data:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/GlueData.lean
