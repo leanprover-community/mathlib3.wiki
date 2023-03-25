@@ -11415,6 +11415,8 @@ order.category.NonemptyFinLinOrd:
 order.category.PartialOrder:
   ported: false
 order.category.Preorder:
+  comment:
+    message: Wait for the rename in mathlib3#18657
   ported: false
 order.category.Semilattice:
   ported: false

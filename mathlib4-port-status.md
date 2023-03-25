@@ -2373,7 +2373,7 @@ order.category.Lattice: 'No'
 order.category.LinearOrder: 'No'
 order.category.NonemptyFinLinOrd: 'No'
 order.category.PartialOrder: 'No'
-order.category.Preorder: 'No'
+order.category.Preorder: No Wait for the rename in mathlib3#18657
 order.category.Semilattice: 'No'
 order.category.omega_complete_partial_order: 'No'
 order.chain: Yes mathlib4#1205 207cfac9fcd06138865b5d04f7091e46d9320432
