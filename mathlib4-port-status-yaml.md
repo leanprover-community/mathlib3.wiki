@@ -5520,6 +5520,8 @@ computability.encoding:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Computability/Encoding.lean
   mathlib4_pr: 2800
   ported: false
@@ -5561,6 +5563,8 @@ computability.regular_expressions:
     name: help wanted
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Computability/RegularExpressions.lean
   mathlib4_pr: 2306
   ported: false
@@ -5573,6 +5577,8 @@ computability.tm_computable:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Computability/TMComputable.lean
   mathlib4_pr: 2800
   ported: false
@@ -7919,6 +7925,8 @@ data.num.lemmas:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Data/Num/Lemmas.lean
   mathlib4_pr: 2800
   ported: false
