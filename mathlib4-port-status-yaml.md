@@ -312,7 +312,17 @@ algebra.category.Group.preadditive:
 algebra.category.Group.subobject:
   ported: false
 algebra.category.Group.zero:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Category/GroupCat/Zero.lean
+  mathlib4_pr: 3092
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 algebra.category.GroupWithZero:
   ported: false
 algebra.category.Module.abelian:
