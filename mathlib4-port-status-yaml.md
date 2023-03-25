@@ -8210,6 +8210,15 @@ data.polynomial.induction:
 data.polynomial.inductions:
   mathlib4_file: Mathlib/Data/Polynomial/Inductions.lean
   mathlib4_pr: 2747
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: acff3f
+      name: easy
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3098
   ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
