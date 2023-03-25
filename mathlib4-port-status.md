@@ -1987,7 +1987,7 @@ linear_algebra.affine_space.independent: 'No'
 linear_algebra.affine_space.matrix: 'No'
 linear_algebra.affine_space.midpoint: Yes mathlib4#2866 2196ab363eb097c008d4497125e0dde23fb36db2
 linear_algebra.affine_space.midpoint_zero: Yes mathlib4#3084 78261225eb5cedc61c5c74ecb44e5b385d13b733
-linear_algebra.affine_space.ordered: No mathlib4#3094 78261225eb5cedc61c5c74ecb44e5b385d13b733
+linear_algebra.affine_space.ordered: Yes mathlib4#3094 78261225eb5cedc61c5c74ecb44e5b385d13b733
 linear_algebra.affine_space.pointwise: 'No'
 linear_algebra.affine_space.restrict: Yes mathlib4#3085 09258fb7f75d741b7eda9fa18d5c869e2135d9f1
 linear_algebra.affine_space.slope: Yes mathlib4#2728 70fd9563a21e7b963887c9360bd29b2393e6225a
@@ -2331,7 +2331,7 @@ number_theory.number_field.norm: 'No'
 number_theory.padics.hensel: 'No'
 number_theory.padics.padic_integers: 'No'
 number_theory.padics.padic_norm: Yes mathlib4#3069 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
-number_theory.padics.padic_numbers: 'No'
+number_theory.padics.padic_numbers: No mathlib4#3095 b9b2114f7711fec1c1e055d507f082f8ceb2c3b7
 number_theory.padics.padic_val: Yes mathlib4#3020 60fa54e778c9e85d930efae172435f42fb0d71f7
 number_theory.padics.ring_homs: 'No'
 number_theory.pell: 'No'

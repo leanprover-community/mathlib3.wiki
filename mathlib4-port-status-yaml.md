@@ -10127,14 +10127,9 @@ linear_algebra.affine_space.midpoint_zero:
     commit: 78261225eb5cedc61c5c74ecb44e5b385d13b733
     repo: leanprover-community/mathlib
 linear_algebra.affine_space.ordered:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/Ordered.lean
   mathlib4_pr: 3094
-  ported: false
+  ported: true
   source:
     commit: 78261225eb5cedc61c5c74ecb44e5b385d13b733
     repo: leanprover-community/mathlib
@@ -11244,7 +11239,17 @@ number_theory.padics.padic_norm:
     commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
     repo: leanprover-community/mathlib
 number_theory.padics.padic_numbers:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/NumberTheory/Padics/PadicNumbers.lean
+  mathlib4_pr: 3095
   ported: false
+  source:
+    commit: b9b2114f7711fec1c1e055d507f082f8ceb2c3b7
+    repo: leanprover-community/mathlib
 number_theory.padics.padic_val:
   mathlib4_file: Mathlib/NumberTheory/Padics/PadicVal.lean
   mathlib4_pr: 3020
