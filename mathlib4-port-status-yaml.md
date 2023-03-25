@@ -3842,7 +3842,17 @@ category_theory.functor.reflects_isomorphisms:
 category_theory.generator:
   ported: false
 category_theory.glue_data:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/GlueData.lean
+  mathlib4_pr: 3099
   ported: false
+  source:
+    commit: 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
+    repo: leanprover-community/mathlib
 category_theory.graded_object:
   ported: false
 category_theory.grothendieck:
