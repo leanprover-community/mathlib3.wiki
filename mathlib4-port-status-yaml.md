@@ -1087,16 +1087,9 @@ algebra.hom.freiman:
 algebra.hom.group:
   mathlib4_file: Mathlib/Algebra/Hom/Group.lean
   mathlib4_pr: 659
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3074
   ported: true
   source:
-    commit: 8c53048add6ffacdda0b36c4917bfe37e209b0ba
+    commit: a148d797a1094ab554ad4183a4ad6f130358ef64
     repo: leanprover-community/mathlib
 algebra.hom.group_action:
   mathlib4_file: Mathlib/Algebra/Hom/GroupAction.lean
