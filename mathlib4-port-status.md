@@ -315,7 +315,7 @@ algebra.module.torsion: No please wait for mathlib3#14734
 algebra.module.ulift: Yes mathlib4#1880 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.monoid_algebra.basic: Yes mathlib4#2589 57e09a1296bfb4330ddf6624f1028ba186117d82
 algebra.monoid_algebra.degree: Yes mathlib4#2918 f694c7dead66f5d4c80f446c796a5aad14707f0e
-algebra.monoid_algebra.division: 'No mathlib4#3068 57e09a1296bfb4330ddf6624f1028ba186117d82
+algebra.monoid_algebra.division: 'No mathlib4#3068 72c366d0475675f1309d3027d3d7d47ee4423951
   note this file''s dependent count computation is a severe overestimate, as the dependents
   are already ported. Please wait for mathlib3#18633 to be through mathport, and for
   mathlib4#3059.
