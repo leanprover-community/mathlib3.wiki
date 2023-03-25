@@ -10127,7 +10127,17 @@ linear_algebra.affine_space.midpoint_zero:
     commit: 78261225eb5cedc61c5c74ecb44e5b385d13b733
     repo: leanprover-community/mathlib
 linear_algebra.affine_space.ordered:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/Ordered.lean
+  mathlib4_pr: 3094
   ported: false
+  source:
+    commit: 78261225eb5cedc61c5c74ecb44e5b385d13b733
+    repo: leanprover-community/mathlib
 linear_algebra.affine_space.pointwise:
   ported: false
 linear_algebra.affine_space.restrict:
