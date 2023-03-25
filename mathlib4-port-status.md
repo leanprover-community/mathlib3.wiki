@@ -1167,7 +1167,7 @@ combinatorics.composition: Yes mathlib4#2043 2705404e701abc6b3127da906f40bae062a
 combinatorics.configuration: 'No'
 combinatorics.derangements.basic: Yes mathlib4#2530 9407b03373c8cd201df99d6bc5514fc2db44054f
 combinatorics.derangements.exponential: 'No'
-combinatorics.derangements.finite: 'No'
+combinatorics.derangements.finite: No mathlib4#3102 c3019c79074b0619edb4b27553a91b2e82242395
 combinatorics.double_counting: Yes mathlib4#1715 1126441d6bccf98c81214a0780c73d499f6721fe
 combinatorics.hales_jewett: Yes mathlib4#1704 1126441d6bccf98c81214a0780c73d499f6721fe
 combinatorics.hall.basic: 'No'

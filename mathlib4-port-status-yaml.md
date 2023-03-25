@@ -5153,7 +5153,15 @@ combinatorics.derangements.basic:
 combinatorics.derangements.exponential:
   ported: false
 combinatorics.derangements.finite:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Combinatorics/Derangements/Finite.lean
+  mathlib4_pr: 3102
   ported: false
+  source:
+    commit: c3019c79074b0619edb4b27553a91b2e82242395
+    repo: leanprover-community/mathlib
 combinatorics.double_counting:
   mathlib4_file: Mathlib/Combinatorics/DoubleCounting.lean
   mathlib4_pr: 1715
@@ -5767,6 +5775,13 @@ data.analysis.filter:
 data.analysis.topology:
   mathlib4_file: Mathlib/Data/Analysis/Topology.lean
   mathlib4_pr: 2399
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3101
   ported: true
   source:
     commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
@@ -13514,6 +13529,12 @@ topology.basic:
   mathlib4_pr: 1826
   mathlib4_sync_prs:
   - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3101
+  - labels:
     - color: e899cd
       name: WIP
     - color: D4C5F9
@@ -13612,6 +13633,13 @@ topology.connected:
 topology.constructions:
   mathlib4_file: Mathlib/Topology/Constructions.lean
   mathlib4_pr: 1906
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3101
   ported: true
   source:
     commit: 0c1f285a9f6e608ae2bdffa3f993eafb01eba829
@@ -13621,6 +13649,13 @@ topology.continuous_function.algebra:
 topology.continuous_function.basic:
   mathlib4_file: Mathlib/Topology/ContinuousFunction/Basic.lean
   mathlib4_pr: 2053
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3101
   ported: true
   source:
     commit: 6efec6bb9fcaed3cf1baaddb2eaadd8a2a06679c
@@ -13667,6 +13702,13 @@ topology.continuous_function.zero_at_infty:
 topology.continuous_on:
   mathlib4_file: Mathlib/Topology/ContinuousOn.lean
   mathlib4_pr: 1907
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3101
   ported: true
   source:
     commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
@@ -13903,6 +13945,13 @@ topology.locally_constant.basic:
 topology.locally_finite:
   mathlib4_file: Mathlib/Topology/LocallyFinite.lean
   mathlib4_pr: 1877
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3101
   ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
@@ -14271,6 +14320,13 @@ topology.stone_cech:
 topology.subset_properties:
   mathlib4_file: Mathlib/Topology/SubsetProperties.lean
   mathlib4_pr: 1913
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3101
   ported: true
   source:
     commit: 59694bd07f0a39c5beccba34bd9f413a160782bf
