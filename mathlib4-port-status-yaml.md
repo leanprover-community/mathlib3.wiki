@@ -1089,8 +1089,8 @@ algebra.hom.group:
   mathlib4_pr: 659
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3074
@@ -3843,10 +3843,10 @@ category_theory.generator:
   ported: false
 category_theory.glue_data:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/CategoryTheory/GlueData.lean
   mathlib4_pr: 3099
   ported: false
@@ -8250,8 +8250,8 @@ data.polynomial.inductions:
   mathlib4_pr: 2747
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: acff3f
       name: easy
     - color: D4C5F9
