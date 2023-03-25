@@ -4279,17 +4279,7 @@ category_theory.limits.shapes.comm_sq:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.concrete_category:
-  labels:
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/ConcreteCategory.lean
-  mathlib4_pr: 3091
   ported: false
-  source:
-    commit: 3b7a783fc66c7e5c55b244ccb2c3d7d64bd8ec19
-    repo: leanprover-community/mathlib
 category_theory.limits.shapes.diagonal:
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Diagonal.lean
   mathlib4_pr: 2881
