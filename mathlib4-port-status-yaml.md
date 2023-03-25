@@ -4944,7 +4944,17 @@ category_theory.sites.limits:
 category_theory.sites.plus:
   ported: false
 category_theory.sites.pretopology:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Sites/Pretopology.lean
+  mathlib4_pr: 3093
   ported: false
+  source:
+    commit: 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
+    repo: leanprover-community/mathlib
 category_theory.sites.pushforward:
   ported: false
 category_theory.sites.sheaf:
