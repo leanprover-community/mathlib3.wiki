@@ -6945,8 +6945,8 @@ data.list.count:
   mathlib4_pr: 1410
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: acff3f
       name: easy
     - color: D4C5F9
@@ -10128,10 +10128,10 @@ linear_algebra.affine_space.midpoint_zero:
     repo: leanprover-community/mathlib
 linear_algebra.affine_space.ordered:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/Ordered.lean
   mathlib4_pr: 3094
   ported: false
