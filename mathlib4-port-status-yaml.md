@@ -3857,14 +3857,9 @@ category_theory.functor.reflects_isomorphisms:
 category_theory.generator:
   ported: false
 category_theory.glue_data:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/GlueData.lean
   mathlib4_pr: 3099
-  ported: false
+  ported: true
   source:
     commit: 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
     repo: leanprover-community/mathlib
@@ -4674,6 +4669,8 @@ category_theory.monoidal.limits:
   ported: false
 category_theory.monoidal.linear:
   labels:
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   - color: 06e039

@@ -912,7 +912,7 @@ category_theory.functor.inv_isos: Yes mathlib4#2237 dc6c365e751e34d100e80fe6e314
 category_theory.functor.left_derived: 'No'
 category_theory.functor.reflects_isomorphisms: Yes mathlib4#2332 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.generator: 'No'
-category_theory.glue_data: No mathlib4#3099 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
+category_theory.glue_data: Yes mathlib4#3099 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
 category_theory.graded_object: 'No'
 category_theory.grothendieck: 'No'
 category_theory.groupoid: Yes mathlib4#2282 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
