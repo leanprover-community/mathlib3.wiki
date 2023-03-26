@@ -368,6 +368,8 @@ algebra.category.Mon.basic:
   mathlib4_pr: 2902
   mathlib4_sync_prs:
   - labels:
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 3104
@@ -1416,15 +1418,6 @@ algebra.module.ulift:
 algebra.monoid_algebra.basic:
   mathlib4_file: Mathlib/Algebra/MonoidAlgebra/Basic.lean
   mathlib4_pr: 2589
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3080
   ported: true
   source:
     commit: 57e09a1296bfb4330ddf6624f1028ba186117d82
@@ -3584,6 +3577,8 @@ category_theory.closed.monoidal:
   mathlib4_pr: 3002
   mathlib4_sync_prs:
   - labels:
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 3104
@@ -7168,6 +7163,13 @@ data.list.rdrop:
 data.list.rotate:
   mathlib4_file: Mathlib/Data/List/Rotate.lean
   mathlib4_pr: 1490
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3040
   ported: true
   source:
     commit: ccad6d5093bd2f5c6ca621fc74674cce51355af6
@@ -10701,7 +10703,12 @@ logic.function.iterate:
     commit: 792a2a264169d64986541c6f8f7e3bbb6acb6295
     repo: leanprover-community/mathlib
 logic.hydra:
+  mathlib4_file: Mathlib/Logic/Hydra.lean
+  mathlib4_pr: 2290
   ported: false
+  source:
+    commit: 48085f140e684306f9e7da907cd5932056d1aded
+    repo: leanprover-community/mathlib
 logic.is_empty:
   mathlib4_file: Mathlib/Logic/IsEmpty.lean
   mathlib4_pr: 486
