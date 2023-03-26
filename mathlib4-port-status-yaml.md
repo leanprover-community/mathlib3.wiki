@@ -9172,7 +9172,12 @@ data.sym.basic:
     commit: 509de852e1de55e1efa8eacfa11df0823f26f226
     repo: leanprover-community/mathlib
 data.sym.card:
+  mathlib4_file: Mathlib/Data/Sym/Card.lean
+  mathlib4_pr: 3109
   ported: false
+  source:
+    commit: 0bd2ea37bcba5769e14866170f251c9bc64e35d7
+    repo: leanprover-community/mathlib
 data.sym.sym2:
   mathlib4_file: Mathlib/Data/Sym/Sym2.lean
   mathlib4_pr: 1805
