@@ -8968,13 +8968,10 @@ data.set.opposite:
   source:
     commit: fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
     repo: leanprover-community/mathlib
-data.set.pairwise:
-  mathlib4_file: Mathlib/Data/Set/Pairwise.lean
-  mathlib4_pr: 1175
-  ported: true
-  source:
-    commit: 207cfac9fcd06138865b5d04f7091e46d9320432
-    repo: leanprover-community/mathlib
+data.set.pairwise.basic:
+  ported: false
+data.set.pairwise.lattice:
+  ported: false
 data.set.pointwise.basic:
   mathlib4_file: Mathlib/Data/Set/Pointwise/Basic.lean
   mathlib4_pr: 1188
