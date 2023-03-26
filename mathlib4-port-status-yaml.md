@@ -1455,7 +1455,17 @@ algebra.monoid_algebra.division:
 algebra.monoid_algebra.grading:
   ported: false
 algebra.monoid_algebra.ideal:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/MonoidAlgebra/Ideal.lean
+  mathlib4_pr: 3106
   ported: false
+  source:
+    commit: 72c366d0475675f1309d3027d3d7d47ee4423951
+    repo: leanprover-community/mathlib
 algebra.monoid_algebra.no_zero_divisors:
   mathlib4_file: Mathlib/Algebra/MonoidAlgebra/NoZeroDivisors.lean
   mathlib4_pr: 2938
@@ -8328,7 +8338,19 @@ data.polynomial.ring_division:
     commit: cbdf7b565832144d024caa5a550117c6df0204a5
     repo: leanprover-community/mathlib
 data.polynomial.splits:
+  labels:
+  - color: cc317c
+    name: help wanted
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Polynomial/Splits.lean
+  mathlib4_pr: 3107
   ported: false
+  source:
+    commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
+    repo: leanprover-community/mathlib
 data.polynomial.taylor:
   mathlib4_file: Mathlib/Data/Polynomial/Taylor.lean
   mathlib4_pr: 2850

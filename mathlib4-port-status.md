@@ -322,7 +322,7 @@ algebra.monoid_algebra.division: 'Yes mathlib4#3068 72c366d0475675f1309d3027d3d7
 
   '
 algebra.monoid_algebra.grading: 'No'
-algebra.monoid_algebra.ideal: 'No'
+algebra.monoid_algebra.ideal: No mathlib4#3106 72c366d0475675f1309d3027d3d7d47ee4423951
 algebra.monoid_algebra.no_zero_divisors: Yes mathlib4#2938 3e067975886cf5801e597925328c335609511b1a
 algebra.monoid_algebra.support: Yes mathlib4#2720 16749fc4661828cba18cd0f4e3c5eb66a8e80598
 algebra.monoid_algebra.to_direct_sum: 'No'
@@ -1642,7 +1642,7 @@ data.polynomial.monomial: Yes mathlib4#2623 220f71ba506c8958c9b41bd82226b3d06b09
 data.polynomial.partial_fractions: 'No'
 data.polynomial.reverse: Yes mathlib4#2729 44de64f183393284a16016dfb2a48ac97382f2bd
 data.polynomial.ring_division: Yes mathlib4#3029 cbdf7b565832144d024caa5a550117c6df0204a5
-data.polynomial.splits: 'No'
+data.polynomial.splits: No mathlib4#3107 f694c7dead66f5d4c80f446c796a5aad14707f0e
 data.polynomial.taylor: Yes mathlib4#2850 70fd9563a21e7b963887c9360bd29b2393e6225a
 data.polynomial.unit_trinomial: 'No'
 data.prod.basic: Yes mathlib4#545 bd9851ca476957ea4549eb19b40e7b5ade9428cc
