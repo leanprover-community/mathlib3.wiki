@@ -313,10 +313,10 @@ algebra.category.Group.subobject:
   ported: false
 algebra.category.Group.zero:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/GroupCat/Zero.lean
   mathlib4_pr: 3092
   ported: false
@@ -4941,14 +4941,9 @@ category_theory.sites.limits:
 category_theory.sites.plus:
   ported: false
 category_theory.sites.pretopology:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Sites/Pretopology.lean
   mathlib4_pr: 3093
-  ported: false
+  ported: true
   source:
     commit: 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
     repo: leanprover-community/mathlib

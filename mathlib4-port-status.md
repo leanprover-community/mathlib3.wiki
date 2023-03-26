@@ -1123,7 +1123,7 @@ category_theory.sites.induced_topology: 'No'
 category_theory.sites.left_exact: 'No'
 category_theory.sites.limits: 'No'
 category_theory.sites.plus: 'No'
-category_theory.sites.pretopology: No mathlib4#3093 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
+category_theory.sites.pretopology: Yes mathlib4#3093 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
 category_theory.sites.pushforward: 'No'
 category_theory.sites.sheaf: 'No'
 category_theory.sites.sheaf_of_types: 'No'
