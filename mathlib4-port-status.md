@@ -1129,7 +1129,7 @@ category_theory.sites.sheaf: 'No'
 category_theory.sites.sheaf_of_types: 'No'
 category_theory.sites.sheafification: 'No'
 category_theory.sites.sieves: Yes mathlib4#2691 239d882c4fb58361ee8b3b39fb2091320edef10a
-category_theory.sites.spaces: 'No'
+category_theory.sites.spaces: No mathlib4#3111 b6fa3beb29f035598cf0434d919694c5e98091eb
 category_theory.sites.subsheaf: 'No'
 category_theory.sites.surjective: 'No'
 category_theory.sites.types: 'No'
