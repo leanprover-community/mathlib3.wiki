@@ -3690,6 +3690,8 @@ category_theory.discrete_category:
     repo: leanprover-community/mathlib
 category_theory.elements:
   labels:
+  - color: cc317c
+    name: help wanted
   - color: e899cd
     name: WIP
   - color: 006B75
@@ -7457,14 +7459,9 @@ data.mv_polynomial.basic:
     commit: 2d5739b61641ee4e7e53eca5688a08f66f2e6a60
     repo: leanprover-community/mathlib
 data.mv_polynomial.cardinal:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/MvPolynomial/Cardinal.lean
   mathlib4_pr: 3090
-  ported: false
+  ported: true
   source:
     commit: 3cd7b577c6acf365f59a6376c5867533124eff6b
     repo: leanprover-community/mathlib
