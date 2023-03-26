@@ -4671,7 +4671,15 @@ category_theory.monoidal.internal.types:
 category_theory.monoidal.limits:
   ported: false
 category_theory.monoidal.linear:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Linear.lean
+  mathlib4_pr: 3112
   ported: false
+  source:
+    commit: 986c4d5761f938b2e1c43c01f001b6d9d88c2055
+    repo: leanprover-community/mathlib
 category_theory.monoidal.natural_transformation:
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/NaturalTransformation.lean
   mathlib4_pr: 2466
@@ -4959,8 +4967,8 @@ category_theory.sites.sieves:
     repo: leanprover-community/mathlib
 category_theory.sites.spaces:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Sites/Spaces.lean

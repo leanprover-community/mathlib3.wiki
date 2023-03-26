@@ -1058,7 +1058,7 @@ category_theory.monoidal.internal.functor_category: 'No'
 category_theory.monoidal.internal.limits: 'No'
 category_theory.monoidal.internal.types: 'No'
 category_theory.monoidal.limits: 'No'
-category_theory.monoidal.linear: 'No'
+category_theory.monoidal.linear: No mathlib4#3112 986c4d5761f938b2e1c43c01f001b6d9d88c2055
 category_theory.monoidal.natural_transformation: Yes mathlib4#2466 d047eb4671130d5998b185e49a0443a0d2e9b191
 category_theory.monoidal.of_chosen_finite_products: 'No'
 category_theory.monoidal.of_has_finite_products: 'No'
