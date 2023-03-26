@@ -11320,12 +11320,12 @@ order.antichain:
   mathlib4_pr: 1206
   mathlib4_sync_prs:
   - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: f99094
-      name: merge-conflict
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 1184
   - labels:
     - color: e899cd
@@ -11448,12 +11448,12 @@ order.chain:
   mathlib4_pr: 1205
   mathlib4_sync_prs:
   - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: f99094
-      name: merge-conflict
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 1184
   ported: true
   source:
@@ -12134,12 +12134,12 @@ order.succ_pred.interval_succ:
   mathlib4_pr: 1301
   mathlib4_sync_prs:
   - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: f99094
-      name: merge-conflict
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 1184
   ported: true
   source:
