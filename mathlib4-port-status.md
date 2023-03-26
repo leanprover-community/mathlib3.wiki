@@ -92,7 +92,7 @@ algebra.category.Group.injective: 'No'
 algebra.category.Group.limits: 'No'
 algebra.category.Group.preadditive: 'No'
 algebra.category.Group.subobject: 'No'
-algebra.category.Group.zero: No mathlib4#3092 70fd9563a21e7b963887c9360bd29b2393e6225a
+algebra.category.Group.zero: Yes mathlib4#3092 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.GroupWithZero: 'No'
 algebra.category.Module.abelian: 'No'
 algebra.category.Module.adjunctions: 'No'
