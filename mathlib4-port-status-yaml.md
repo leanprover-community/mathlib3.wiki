@@ -12321,6 +12321,13 @@ representation_theory.group_cohomology_resolution:
 representation_theory.invariants:
   ported: false
 representation_theory.maschke:
+  labels:
+  - color: cc317c
+    name: help wanted
+  - color: 006B75
+    name: mathlib-port
+  - color: 7C619C
+    name: eta-experiment
   mathlib4_file: Mathlib/RepresentationTheory/Maschke.lean
   mathlib4_pr: 2986
   ported: false
