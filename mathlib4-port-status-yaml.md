@@ -4672,6 +4672,8 @@ category_theory.monoidal.limits:
   ported: false
 category_theory.monoidal.linear:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Linear.lean
