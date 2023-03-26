@@ -1300,8 +1300,8 @@ algebra.module.basic:
   mathlib4_pr: 1169
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2926
@@ -2058,8 +2058,8 @@ algebra.periodic:
   mathlib4_pr: 1963
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2926
@@ -2306,8 +2306,8 @@ algebra.star.basic:
   mathlib4_pr: 1331
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2926
@@ -2336,8 +2336,8 @@ algebra.star.module:
   mathlib4_pr: 2441
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2926
@@ -2364,8 +2364,8 @@ algebra.star.pointwise:
   mathlib4_pr: 1749
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2926
@@ -2392,8 +2392,8 @@ algebra.star.self_adjoint:
   mathlib4_pr: 1860
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2926
