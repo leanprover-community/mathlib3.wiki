@@ -366,6 +366,11 @@ algebra.category.Mon.adjunctions:
 algebra.category.Mon.basic:
   mathlib4_file: Mathlib/Algebra/Category/MonCat/Basic.lean
   mathlib4_pr: 2902
+  mathlib4_sync_prs:
+  - labels:
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3104
   ported: true
   source:
     commit: 4125b9adf2e268d1cf438092d690a78f7c664743
@@ -3577,6 +3582,11 @@ category_theory.closed.ideal:
 category_theory.closed.monoidal:
   mathlib4_file: Mathlib/CategoryTheory/Closed/Monoidal.lean
   mathlib4_pr: 3002
+  mathlib4_sync_prs:
+  - labels:
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3104
   ported: true
   source:
     commit: c0e00a871b9f6d3aca7c10fb3abdc8720a2c5313
@@ -10691,12 +10701,7 @@ logic.function.iterate:
     commit: 792a2a264169d64986541c6f8f7e3bbb6acb6295
     repo: leanprover-community/mathlib
 logic.hydra:
-  mathlib4_file: Mathlib/Logic/Hydra.lean
-  mathlib4_pr: 2290
   ported: false
-  source:
-    commit: 48085f140e684306f9e7da907cd5932056d1aded
-    repo: leanprover-community/mathlib
 logic.is_empty:
   mathlib4_file: Mathlib/Logic/IsEmpty.lean
   mathlib4_pr: 486
