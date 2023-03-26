@@ -12361,6 +12361,8 @@ representation_theory.maschke:
   labels:
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   - color: 7C619C
     name: eta-experiment
   mathlib4_file: Mathlib/RepresentationTheory/Maschke.lean
