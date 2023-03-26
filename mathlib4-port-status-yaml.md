@@ -4970,14 +4970,9 @@ category_theory.sites.sieves:
     commit: 239d882c4fb58361ee8b3b39fb2091320edef10a
     repo: leanprover-community/mathlib
 category_theory.sites.spaces:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Sites/Spaces.lean
   mathlib4_pr: 3111
-  ported: false
+  ported: true
   source:
     commit: b6fa3beb29f035598cf0434d919694c5e98091eb
     repo: leanprover-community/mathlib
