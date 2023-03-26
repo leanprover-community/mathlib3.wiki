@@ -3858,10 +3858,10 @@ category_theory.generator:
   ported: false
 category_theory.glue_data:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/GlueData.lean
   mathlib4_pr: 3099
   ported: false
@@ -4674,10 +4674,10 @@ category_theory.monoidal.limits:
   ported: false
 category_theory.monoidal.linear:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Linear.lean
   mathlib4_pr: 3112
   ported: false
