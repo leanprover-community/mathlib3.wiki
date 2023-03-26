@@ -396,7 +396,15 @@ algebra.category.Mon.limits:
 algebra.category.Ring.adjunctions:
   ported: false
 algebra.category.Ring.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  mathlib4_file: Mathlib/Algebra/Category/Ring/Basic.lean
+  mathlib4_pr: 3105
   ported: false
+  source:
+    commit: 34b2a989ad80bce3a5de749d935a4f23726e26e9
+    repo: leanprover-community/mathlib
 algebra.category.Ring.colimits:
   ported: false
 algebra.category.Ring.constructions:
