@@ -363,8 +363,8 @@ algebra.category.Mon.basic:
   mathlib4_pr: 2902
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3104
@@ -2350,8 +2350,8 @@ algebra.star.pi:
   mathlib4_pr: 1432
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3081
@@ -2378,8 +2378,8 @@ algebra.star.prod:
   mathlib4_pr: 1434
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3081
@@ -3592,8 +3592,8 @@ category_theory.closed.monoidal:
   mathlib4_pr: 3002
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3104
@@ -6141,10 +6141,8 @@ data.finmap:
   mathlib4_pr: 1591
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f9c109
-      name: needs-mathlib-SHA
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2359
@@ -6536,8 +6534,8 @@ data.fintype.fin:
   mathlib4_pr: 1847
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3005
@@ -7187,8 +7185,8 @@ data.list.rotate:
   mathlib4_pr: 1490
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3040
