@@ -4971,10 +4971,10 @@ category_theory.sites.sieves:
     repo: leanprover-community/mathlib
 category_theory.sites.spaces:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Sites/Spaces.lean
   mathlib4_pr: 3111
   ported: false
