@@ -291,7 +291,7 @@ algebra.lie.universal_enveloping: 'No'
 algebra.lie.weights: 'No'
 algebra.linear_recurrence: 'No'
 algebra.module.algebra: Yes mathlib4#2370 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
-algebra.module.basic: Yes mathlib4#1169 966e0cf0685c9cedf8a3283ac69eef4d5f2eaca2
+algebra.module.basic: Yes mathlib4#1169 30413fc89f202a090a54d78e540963ed3de0056e
 algebra.module.big_operators: Yes mathlib4#1665 509de852e1de55e1efa8eacfa11df0823f26f226
 algebra.module.bimodule: 'No'
 algebra.module.dedekind_domain: 'No'
@@ -407,7 +407,7 @@ algebra.order.with_zero: Yes mathlib4#903 655994e298904d7e5bbd1e18c95defd7b543eb
 algebra.order.zero_le_one: Yes mathlib4#893 07fee0ca54c320250c98bacf31ca5f288b2bcbe2
 algebra.parity: Yes mathlib4#1092 8631e2d5ea77f6c13054d9151d82b83069680cb1
 algebra.pempty_instances: Yes mathlib4#615 c3019c79074b0619edb4b27553a91b2e82242395
-algebra.periodic: Yes mathlib4#1963 2196ab363eb097c008d4497125e0dde23fb36db2
+algebra.periodic: Yes mathlib4#1963 30413fc89f202a090a54d78e540963ed3de0056e
 algebra.polynomial.big_operators: Yes mathlib4#2750 47adfab39a11a072db552f47594bf8ed2cf8a722
 algebra.polynomial.group_ring_action: Yes mathlib4#2863 afad8e438d03f9d89da2914aa06cb4964ba87a18
 algebra.punit_instances: Yes mathlib4#1319 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
@@ -442,13 +442,13 @@ algebra.ring.units: Yes mathlib4#746 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
 algebra.ring_quot: No please wait for mathlib3#17892
 algebra.smul_with_zero: Yes mathlib4#1183 966e0cf0685c9cedf8a3283ac69eef4d5f2eaca2
 algebra.squarefree: Yes mathlib4#3018 79de90f7beca025f469dcda978ae655c4d985946
-algebra.star.basic: Yes mathlib4#1331 44b58b42794e5abe2bf86397c38e26b587e07e59
+algebra.star.basic: Yes mathlib4#1331 30413fc89f202a090a54d78e540963ed3de0056e
 algebra.star.big_operators: Yes mathlib4#1648 008205aa645b3f194c1da47025c5f110c8406eab
 algebra.star.chsh: 'No'
 algebra.star.free: Yes mathlib4#3007 07c3cf2d851866ff7198219ed3fedf42e901f25c
-algebra.star.module: Yes mathlib4#2441 09d7fe375d1f63d17cf6b2aa4b413ab3e6ec49df
+algebra.star.module: Yes mathlib4#2441 30413fc89f202a090a54d78e540963ed3de0056e
 algebra.star.pi: Yes mathlib4#1432 247a102b14f3cebfee126293341af5f6bed00237
-algebra.star.pointwise: Yes mathlib4#1749 2445c98ae4b87eabebdde552593519b9b6dc350c
+algebra.star.pointwise: Yes mathlib4#1749 30413fc89f202a090a54d78e540963ed3de0056e
 algebra.star.prod: Yes mathlib4#1434 247a102b14f3cebfee126293341af5f6bed00237
 algebra.star.self_adjoint: Yes mathlib4#1860 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 algebra.star.star_alg_hom: Yes mathlib4#2603 35882ddc66524b6980532a123a4ad4166db34c81

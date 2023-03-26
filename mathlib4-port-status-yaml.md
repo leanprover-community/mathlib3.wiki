@@ -1298,16 +1298,9 @@ algebra.module.algebra:
 algebra.module.basic:
   mathlib4_file: Mathlib/Algebra/Module/Basic.lean
   mathlib4_pr: 1169
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2926
   ported: true
   source:
-    commit: 966e0cf0685c9cedf8a3283ac69eef4d5f2eaca2
+    commit: 30413fc89f202a090a54d78e540963ed3de0056e
     repo: leanprover-community/mathlib
 algebra.module.big_operators:
   mathlib4_file: Mathlib/Algebra/Module/BigOperators.lean
@@ -2056,16 +2049,9 @@ algebra.pempty_instances:
 algebra.periodic:
   mathlib4_file: Mathlib/Algebra/Periodic.lean
   mathlib4_pr: 1963
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2926
   ported: true
   source:
-    commit: 2196ab363eb097c008d4497125e0dde23fb36db2
+    commit: 30413fc89f202a090a54d78e540963ed3de0056e
     repo: leanprover-community/mathlib
 algebra.polynomial.big_operators:
   mathlib4_file: Mathlib/Algebra/Polynomial/BigOperators.lean
@@ -2304,16 +2290,9 @@ algebra.squarefree:
 algebra.star.basic:
   mathlib4_file: Mathlib/Algebra/Star/Basic.lean
   mathlib4_pr: 1331
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2926
   ported: true
   source:
-    commit: 44b58b42794e5abe2bf86397c38e26b587e07e59
+    commit: 30413fc89f202a090a54d78e540963ed3de0056e
     repo: leanprover-community/mathlib
 algebra.star.big_operators:
   mathlib4_file: Mathlib/Algebra/Star/BigOperators.lean
@@ -2334,16 +2313,9 @@ algebra.star.free:
 algebra.star.module:
   mathlib4_file: Mathlib/Algebra/Star/Module.lean
   mathlib4_pr: 2441
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2926
   ported: true
   source:
-    commit: 09d7fe375d1f63d17cf6b2aa4b413ab3e6ec49df
+    commit: 30413fc89f202a090a54d78e540963ed3de0056e
     repo: leanprover-community/mathlib
 algebra.star.pi:
   mathlib4_file: Mathlib/Algebra/Star/Pi.lean
@@ -2362,16 +2334,9 @@ algebra.star.pi:
 algebra.star.pointwise:
   mathlib4_file: Mathlib/Algebra/Star/Pointwise.lean
   mathlib4_pr: 1749
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2926
   ported: true
   source:
-    commit: 2445c98ae4b87eabebdde552593519b9b6dc350c
+    commit: 30413fc89f202a090a54d78e540963ed3de0056e
     repo: leanprover-community/mathlib
 algebra.star.prod:
   mathlib4_file: Mathlib/Algebra/Star/Prod.lean
@@ -2391,12 +2356,6 @@ algebra.star.self_adjoint:
   mathlib4_file: Mathlib/Algebra/Star/SelfAdjoint.lean
   mathlib4_pr: 1860
   mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2926
   - labels:
     - color: f9d0c4
       name: awaiting-author
@@ -8867,8 +8826,8 @@ data.set.intervals.ord_connected:
   mathlib4_pr: 1186
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3077
