@@ -12880,6 +12880,13 @@ ring_theory.ring_hom_properties:
 ring_theory.ring_invo:
   mathlib4_file: Mathlib/RingTheory/RingInvo.lean
   mathlib4_pr: 1276
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3140
   ported: true
   source:
     commit: 09597669f02422ed388036273d8848119699c22f
