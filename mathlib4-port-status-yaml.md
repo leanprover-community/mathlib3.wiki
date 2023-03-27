@@ -8822,16 +8822,9 @@ data.set.intervals.monotone:
 data.set.intervals.ord_connected:
   mathlib4_file: Mathlib/Data/Set/Intervals/OrdConnected.lean
   mathlib4_pr: 1186
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3077
   ported: true
   source:
-    commit: 9003f28797c0664a49e4179487267c494477d853
+    commit: b19481deb571022990f1baa9cbf9172e6757a479
     repo: leanprover-community/mathlib
 data.set.intervals.ord_connected_component:
   mathlib4_file: Mathlib/Data/Set/Intervals/OrdConnectedComponent.lean
