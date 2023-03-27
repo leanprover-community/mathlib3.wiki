@@ -7219,6 +7219,8 @@ data.mllist:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: E96E5B
     name: awaiting-CI
   mathlib4_file: Mathlib/Data/ListM.lean
