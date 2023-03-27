@@ -4522,7 +4522,19 @@ category_theory.localization.predicate:
 category_theory.monad.adjunction:
   ported: false
 category_theory.monad.algebra:
+  labels:
+  - color: cc317c
+    name: help wanted
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Monad/Algebra.lean
+  mathlib4_pr: 3115
   ported: false
+  source:
+    commit: 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
+    repo: leanprover-community/mathlib
 category_theory.monad.basic:
   mathlib4_file: Mathlib/CategoryTheory/Monad/Basic.lean
   mathlib4_pr: 2969
@@ -6198,6 +6210,13 @@ data.finset.mul_antidiagonal:
 data.finset.n_ary:
   mathlib4_file: Mathlib/Data/Finset/NAry.lean
   mathlib4_pr: 1610
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 1619
   ported: true
   source:
     commit: 20715f4ac6819ef2453d9e5106ecd086a5dc2a5e
@@ -6261,6 +6280,13 @@ data.finset.pimage:
 data.finset.pointwise:
   mathlib4_file: Mathlib/Data/Finset/Pointwise.lean
   mathlib4_pr: 1911
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 1619
   ported: true
   source:
     commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
@@ -8287,6 +8313,13 @@ data.polynomial.reverse:
 data.polynomial.ring_division:
   mathlib4_file: Mathlib/Data/Polynomial/RingDivision.lean
   mathlib4_pr: 3029
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 1619
   ported: true
   source:
     commit: cbdf7b565832144d024caa5a550117c6df0204a5
@@ -8740,6 +8773,13 @@ data.set.equitable:
 data.set.finite:
   mathlib4_file: Mathlib/Data/Set/Finite.lean
   mathlib4_pr: 1734
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 1619
   ported: true
   source:
     commit: 1f0096e6caa61e9c849ec2adbd227e960e9dff58
@@ -8901,6 +8941,13 @@ data.set.mul_antidiagonal:
 data.set.n_ary:
   mathlib4_file: Mathlib/Data/Set/NAry.lean
   mathlib4_pr: 969
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 1619
   ported: true
   source:
     commit: 20715f4ac6819ef2453d9e5106ecd086a5dc2a5e
@@ -8921,6 +8968,13 @@ data.set.pairwise.lattice:
 data.set.pointwise.basic:
   mathlib4_file: Mathlib/Data/Set/Pointwise/Basic.lean
   mathlib4_pr: 1188
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 1619
   ported: true
   source:
     commit: 207cfac9fcd06138865b5d04f7091e46d9320432
@@ -8935,6 +8989,13 @@ data.set.pointwise.big_operators:
 data.set.pointwise.finite:
   mathlib4_file: Mathlib/Data/Set/Pointwise/Finite.lean
   mathlib4_pr: 1844
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 1619
   ported: true
   source:
     commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
@@ -8965,6 +9026,13 @@ data.set.pointwise.smul:
     message: Only minor fixes to to_additive required
   mathlib4_file: Mathlib/Data/Set/Pointwise/SMul.lean
   mathlib4_pr: 1473
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 1619
   ported: true
   source:
     commit: 7b78d1776212a91ecc94cf601f83bdcc46b04213

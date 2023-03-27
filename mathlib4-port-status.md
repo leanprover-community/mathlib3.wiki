@@ -1028,7 +1028,7 @@ category_theory.localization.construction: Yes mathlib4#2917 1a5e56f2166e4e9d096
 category_theory.localization.opposite: No mathlib4#2949 8efef279998820353694feb6ff5631ed0d309ecc
 category_theory.localization.predicate: No mathlib4#2949 8efef279998820353694feb6ff5631ed0d309ecc
 category_theory.monad.adjunction: 'No'
-category_theory.monad.algebra: 'No'
+category_theory.monad.algebra: No mathlib4#3115 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
 category_theory.monad.basic: Yes mathlib4#2969 1995c7bbdbb0adb1b6d5acdc654f6cf46ed96cfa
 category_theory.monad.coequalizer: 'No'
 category_theory.monad.equiv_mon: 'No'
