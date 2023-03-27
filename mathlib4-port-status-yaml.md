@@ -2388,8 +2388,6 @@ algebra.star.self_adjoint:
       name: awaiting-author
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 2719
   ported: true
   source:
@@ -5308,8 +5306,8 @@ combinatorics.simple_graph.basic:
   mathlib4_pr: 1883
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2502
@@ -5430,8 +5428,8 @@ combinatorics.simple_graph.subgraph:
   mathlib4_pr: 2495
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 2502
@@ -12248,8 +12246,8 @@ order.upper_lower.basic:
   mathlib4_pr: 1978
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3138
@@ -12908,13 +12906,6 @@ ring_theory.ring_hom_properties:
 ring_theory.ring_invo:
   mathlib4_file: Mathlib/RingTheory/RingInvo.lean
   mathlib4_pr: 1276
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3140
   ported: true
   source:
     commit: 09597669f02422ed388036273d8848119699c22f
