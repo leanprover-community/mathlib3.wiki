@@ -8913,6 +8913,8 @@ data.set.opposite:
     commit: fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
     repo: leanprover-community/mathlib
 data.set.pairwise.basic:
+  comment:
+    message: depends on forward-port of mathlib3#17880
   ported: false
 data.set.pairwise.lattice:
   ported: false
