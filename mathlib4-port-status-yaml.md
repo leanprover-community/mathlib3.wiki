@@ -657,8 +657,8 @@ algebra.field.opposite:
   mathlib4_pr: 1049
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3141
@@ -831,8 +831,8 @@ algebra.group.opposite:
   mathlib4_pr: 912
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3141
@@ -2186,8 +2186,8 @@ algebra.ring.defs:
   mathlib4_pr: 655
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3141
@@ -2235,8 +2235,8 @@ algebra.ring.opposite:
   mathlib4_pr: 977
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3141
