@@ -363,7 +363,7 @@ algebra.category.Mon.basic:
   mathlib4_pr: 2902
   ported: true
   source:
-    commit: 4125b9adf2e268d1cf438092d690a78f7c664743
+    commit: 0caf3701139ef2e69c215717665361cda205a90b
     repo: leanprover-community/mathlib
 algebra.category.Mon.colimits:
   ported: false
@@ -919,7 +919,7 @@ algebra.group_power.order:
   mathlib4_pr: 1043
   ported: true
   source:
-    commit: fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
+    commit: dd4c2044a9dee231309637e7fd4e61aea1506e33
     repo: leanprover-community/mathlib
 algebra.group_power.ring:
   mathlib4_file: Mathlib/Algebra/GroupPower/Ring.lean
@@ -2308,7 +2308,7 @@ algebra.star.pi:
   mathlib4_pr: 1432
   ported: true
   source:
-    commit: 247a102b14f3cebfee126293341af5f6bed00237
+    commit: 9abfa6f0727d5adc99067e325e15d1a9de17fd8e
     repo: leanprover-community/mathlib
 algebra.star.pointwise:
   mathlib4_file: Mathlib/Algebra/Star/Pointwise.lean
@@ -2322,7 +2322,7 @@ algebra.star.prod:
   mathlib4_pr: 1434
   ported: true
   source:
-    commit: 247a102b14f3cebfee126293341af5f6bed00237
+    commit: 9abfa6f0727d5adc99067e325e15d1a9de17fd8e
     repo: leanprover-community/mathlib
 algebra.star.self_adjoint:
   mathlib4_file: Mathlib/Algebra/Star/SelfAdjoint.lean
@@ -3523,7 +3523,7 @@ category_theory.closed.monoidal:
   mathlib4_pr: 3002
   ported: true
   source:
-    commit: c0e00a871b9f6d3aca7c10fb3abdc8720a2c5313
+    commit: 0caf3701139ef2e69c215717665361cda205a90b
     repo: leanprover-community/mathlib
 category_theory.closed.types:
   ported: false
@@ -4487,19 +4487,7 @@ category_theory.localization.predicate:
 category_theory.monad.adjunction:
   ported: false
 category_theory.monad.algebra:
-  labels:
-  - color: cc317c
-    name: help wanted
-  - color: e899cd
-    name: WIP
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/CategoryTheory/Monad/Algebra.lean
-  mathlib4_pr: 3115
   ported: false
-  source:
-    commit: 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
-    repo: leanprover-community/mathlib
 category_theory.monad.basic:
   mathlib4_file: Mathlib/CategoryTheory/Monad/Basic.lean
   mathlib4_pr: 2969
@@ -6077,7 +6065,7 @@ data.finmap:
   mathlib4_pr: 1591
   ported: true
   source:
-    commit: c3fc15b26b3ff8958ec3e5711177a9ae3d5c45b7
+    commit: cea83e192eae2d368ab2b500a0975667da42c920
     repo: leanprover-community/mathlib
 data.finset.basic:
   comment:
@@ -6477,7 +6465,7 @@ data.fintype.fin:
   mathlib4_pr: 1847
   ported: true
   source:
-    commit: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
+    commit: 759575657f189ccb424b990164c8b1fa9f55cdfe
     repo: leanprover-community/mathlib
 data.fintype.lattice:
   mathlib4_file: Mathlib/Data/Fintype/Lattice.lean
@@ -7070,7 +7058,7 @@ data.list.perm:
   mathlib4_pr: 56
   ported: true
   source:
-    commit: 7b78d1776212a91ecc94cf601f83bdcc46b04213
+    commit: 47adfab39a11a072db552f47594bf8ed2cf8a722
     repo: leanprover-community/mathlib
 data.list.permutation:
   mathlib4_file: Mathlib/Data/List/Permutation.lean
@@ -7114,7 +7102,7 @@ data.list.rotate:
   mathlib4_pr: 1490
   ported: true
   source:
-    commit: ccad6d5093bd2f5c6ca621fc74674cce51355af6
+    commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
     repo: leanprover-community/mathlib
 data.list.sections:
   mathlib4_file: Mathlib/Data/List/Sections.lean
@@ -7227,16 +7215,9 @@ data.multiset.basic:
     message: mathlib4#1491 ; ad hoc port exists
   mathlib4_file: Mathlib/Data/Multiset/Basic.lean
   mathlib4_pr: 429
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 1726
   ported: true
   source:
-    commit: f3187269ad18e82a809428a42d6282ce81e4ebcc
+    commit: 47adfab39a11a072db552f47594bf8ed2cf8a722
     repo: leanprover-community/mathlib
 data.multiset.bind:
   mathlib4_file: Mathlib/Data/Multiset/Bind.lean
