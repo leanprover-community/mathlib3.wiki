@@ -6175,8 +6175,6 @@ data.finset.n_ary:
       name: delegated
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 1619
   ported: true
   source:
@@ -6256,8 +6254,6 @@ data.finset.pointwise:
       name: delegated
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 1619
   ported: true
   source:
@@ -8308,8 +8304,6 @@ data.polynomial.ring_division:
       name: delegated
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 1619
   ported: true
   source:
@@ -8765,8 +8759,6 @@ data.set.finite:
       name: delegated
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 1619
   ported: true
   source:
@@ -8937,8 +8929,6 @@ data.set.n_ary:
       name: delegated
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 1619
   ported: true
   source:
@@ -8978,8 +8968,6 @@ data.set.pointwise.basic:
       name: delegated
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 1619
   ported: true
   source:
@@ -9001,8 +8989,6 @@ data.set.pointwise.finite:
       name: delegated
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 1619
   ported: true
   source:
@@ -9040,8 +9026,6 @@ data.set.pointwise.smul:
       name: delegated
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 1619
   - labels:
     - color: 1d76db
