@@ -177,8 +177,6 @@ algebra.big_operators.basic:
   mathlib4_pr: 1628
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: ffee44
       name: awaiting-review
     - color: D4C5F9
@@ -6078,8 +6076,6 @@ data.finset.basic:
   mathlib4_pr: 429
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: ffee44
       name: awaiting-review
     - color: D4C5F9
@@ -6192,8 +6188,6 @@ data.finset.option:
   mathlib4_pr: 1596
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: ffee44
       name: awaiting-review
     - color: D4C5F9
@@ -7025,8 +7019,6 @@ data.list.nodup:
   mathlib4_pr: 433
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: ffee44
       name: awaiting-review
     - color: D4C5F9
@@ -7257,8 +7249,6 @@ data.multiset.finset_ops:
   mathlib4_pr: 1547
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: ffee44
       name: awaiting-review
     - color: D4C5F9
@@ -8330,8 +8320,6 @@ data.prod.tprod:
   mathlib4_pr: 1464
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: ffee44
       name: awaiting-review
     - color: D4C5F9
@@ -8776,8 +8764,6 @@ data.set.intervals.group:
   mathlib4_pr: 1038
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: ffee44
       name: awaiting-review
     - color: D4C5F9
@@ -8912,8 +8898,6 @@ data.set.pairwise.basic:
   ported: false
 data.set.pairwise.lattice:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: D4C5F9
@@ -8973,8 +8957,6 @@ data.set.pointwise.smul:
   mathlib4_pr: 1473
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: ffee44
       name: awaiting-review
     - color: D4C5F9
@@ -11363,8 +11345,6 @@ order.antichain:
       name: awaiting-CI
     num: 1184
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: ffee44
       name: awaiting-review
     - color: D4C5F9
@@ -11499,8 +11479,6 @@ order.chain:
       name: awaiting-CI
     num: 1184
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: ffee44
       name: awaiting-review
     - color: D4C5F9
@@ -12186,8 +12164,6 @@ order.succ_pred.interval_succ:
       name: awaiting-CI
     num: 1184
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: ffee44
       name: awaiting-review
     - color: D4C5F9
