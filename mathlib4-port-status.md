@@ -702,7 +702,7 @@ analysis.normed.order.basic: 'No'
 analysis.normed.order.lattice: Yes mathlib4#2851 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 analysis.normed.order.upper_lower: 'No'
 analysis.normed.ring.seminorm: 'No'
-analysis.normed_space.M_structure: Yes mathlib4#2915 17ef379e997badd73e5eabb4d38f11919ab3c4b3
+analysis.normed_space.M_structure: Yes mathlib4#2915 d11893b411025250c8e61ff2f12ccbd7ee35ab15
 analysis.normed_space.add_torsor: 'No'
 analysis.normed_space.add_torsor_bases: 'No'
 analysis.normed_space.affine_isometry: 'No'
@@ -1441,7 +1441,7 @@ data.list.destutter: Yes mathlib4#1466 7b78d1776212a91ecc94cf601f83bdcc46b04213
 data.list.duplicate: Yes mathlib4#1465 f694c7dead66f5d4c80f446c796a5aad14707f0e
 data.list.fin_range: Yes mathlib4#1635 9003f28797c0664a49e4179487267c494477d853
 data.list.forall2: Yes mathlib4#1359 5a3e819569b0f12cbec59d740a2613018e7b8eec
-data.list.func: Yes mathlib4#1048 aba57d4d3dae35460225919dcd82fe91355162f9
+data.list.func: Yes mathlib4#1048 d11893b411025250c8e61ff2f12ccbd7ee35ab15
 data.list.indexes: Yes mathlib4#1812 8631e2d5ea77f6c13054d9151d82b83069680cb1
 data.list.infix: Yes mathlib4#1350 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
 data.list.intervals: No mathlib4#1479 7b78d1776212a91ecc94cf601f83bdcc46b04213
@@ -1640,7 +1640,7 @@ data.polynomial.mirror: No mathlib4#3130 2196ab363eb097c008d4497125e0dde23fb36db
 data.polynomial.module: 'No'
 data.polynomial.monic: Yes mathlib4#2745 cbdf7b565832144d024caa5a550117c6df0204a5
 data.polynomial.monomial: Yes mathlib4#2623 220f71ba506c8958c9b41bd82226b3d06b0991e8
-data.polynomial.partial_fractions: 'No'
+data.polynomial.partial_fractions: No mathlib4#3133 6e70e0d419bf686784937d64ed4bfde866ff229e
 data.polynomial.reverse: Yes mathlib4#2729 44de64f183393284a16016dfb2a48ac97382f2bd
 data.polynomial.ring_division: Yes mathlib4#3029 cbdf7b565832144d024caa5a550117c6df0204a5
 data.polynomial.splits: Yes mathlib4#3107 f694c7dead66f5d4c80f446c796a5aad14707f0e
@@ -2131,7 +2131,7 @@ logic.equiv.embedding: Yes mathlib4#1021 ee0c179cd3c8a45aa5bffbf1b41d8dbede45286
 logic.equiv.fin: Yes mathlib4#1745 bd835ef554f37ef9b804f0903089211f89cb370b
 logic.equiv.fintype: Yes mathlib4#2524 9407b03373c8cd201df99d6bc5514fc2db44054f
 logic.equiv.functor: Yes mathlib4#2577 9407b03373c8cd201df99d6bc5514fc2db44054f
-logic.equiv.list: Yes mathlib4#1709 1126441d6bccf98c81214a0780c73d499f6721fe
+logic.equiv.list: Yes mathlib4#1709 d11893b411025250c8e61ff2f12ccbd7ee35ab15
 logic.equiv.local_equiv: Yes mathlib4#331 aba57d4d3dae35460225919dcd82fe91355162f9
 logic.equiv.nat: Yes mathlib4#1227 207cfac9fcd06138865b5d04f7091e46d9320432
 logic.equiv.option: Yes mathlib4#674 70d50ecfd4900dd6d328da39ab7ebd516abe4025

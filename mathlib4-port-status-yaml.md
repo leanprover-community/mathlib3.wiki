@@ -3003,16 +3003,9 @@ analysis.normed.ring.seminorm:
 analysis.normed_space.M_structure:
   mathlib4_file: Mathlib/Analysis/NormedSpace/MStructure.lean
   mathlib4_pr: 2915
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3128
   ported: true
   source:
-    commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
+    commit: d11893b411025250c8e61ff2f12ccbd7ee35ab15
     repo: leanprover-community/mathlib
 analysis.normed_space.add_torsor:
   ported: false
@@ -6961,16 +6954,9 @@ data.list.forall2:
 data.list.func:
   mathlib4_file: Mathlib/Data/List/Func.lean
   mathlib4_pr: 1048
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3128
   ported: true
   source:
-    commit: aba57d4d3dae35460225919dcd82fe91355162f9
+    commit: d11893b411025250c8e61ff2f12ccbd7ee35ab15
     repo: leanprover-community/mathlib
 data.list.indexes:
   mathlib4_file: Mathlib/Data/List/Indexes.lean
@@ -8275,7 +8261,17 @@ data.polynomial.monomial:
     commit: 220f71ba506c8958c9b41bd82226b3d06b0991e8
     repo: leanprover-community/mathlib
 data.polynomial.partial_fractions:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Polynomial/PartialFractions.lean
+  mathlib4_pr: 3133
   ported: false
+  source:
+    commit: 6e70e0d419bf686784937d64ed4bfde866ff229e
+    repo: leanprover-community/mathlib
 data.polynomial.reverse:
   mathlib4_file: Mathlib/Data/Polynomial/Reverse.lean
   mathlib4_pr: 2729
@@ -10727,16 +10723,9 @@ logic.equiv.functor:
 logic.equiv.list:
   mathlib4_file: Mathlib/Logic/Equiv/List.lean
   mathlib4_pr: 1709
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3128
   ported: true
   source:
-    commit: 1126441d6bccf98c81214a0780c73d499f6721fe
+    commit: d11893b411025250c8e61ff2f12ccbd7ee35ab15
     repo: leanprover-community/mathlib
 logic.equiv.local_equiv:
   mathlib4_file: Mathlib/Logic/Equiv/LocalEquiv.lean
