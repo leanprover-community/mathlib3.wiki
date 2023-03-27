@@ -6161,8 +6161,8 @@ data.finset.n_ary:
   mathlib4_pr: 1610
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
@@ -6242,8 +6242,8 @@ data.finset.pointwise:
   mathlib4_pr: 1911
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
@@ -8112,7 +8112,17 @@ data.polynomial.coeff:
     commit: fa256f00ce018e7b40e1dc756e403c86680bf448
     repo: leanprover-community/mathlib
 data.polynomial.degree.card_pow_degree:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Polynomial/Degree/CardPowDegree.lean
+  mathlib4_pr: 3134
   ported: false
+  source:
+    commit: 85d9f2189d9489f9983c0d01536575b0233bd305
+    repo: leanprover-community/mathlib
 data.polynomial.degree.definitions:
   mathlib4_file: Mathlib/Data/Polynomial/Degree/Definitions.lean
   mathlib4_pr: 2631
@@ -8284,8 +8294,8 @@ data.polynomial.ring_division:
   mathlib4_pr: 3029
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
@@ -8741,8 +8751,8 @@ data.set.finite:
   mathlib4_pr: 1734
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
@@ -8913,8 +8923,8 @@ data.set.n_ary:
   mathlib4_pr: 969
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
@@ -8954,8 +8964,8 @@ data.set.pointwise.basic:
   mathlib4_pr: 1188
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
@@ -8977,8 +8987,8 @@ data.set.pointwise.finite:
   mathlib4_pr: 1844
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
@@ -9016,8 +9026,8 @@ data.set.pointwise.smul:
   mathlib4_pr: 1473
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
