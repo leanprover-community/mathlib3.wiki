@@ -10135,8 +10135,6 @@ linear_algebra.affine_space.combination:
     name: WIP
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/Combination.lean
   mathlib4_pr: 3051
   ported: false
