@@ -662,6 +662,13 @@ algebra.field.defs:
 algebra.field.opposite:
   mathlib4_file: Mathlib/Algebra/Field/Opposite.lean
   mathlib4_pr: 1049
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3141
   ported: true
   source:
     commit: acebd8d49928f6ed8920e502a6c90674e75bd441
@@ -829,6 +836,13 @@ algebra.group.inj_surj:
 algebra.group.opposite:
   mathlib4_file: Mathlib/Algebra/Group/Opposite.lean
   mathlib4_pr: 912
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3141
   ported: true
   source:
     commit: acebd8d49928f6ed8920e502a6c90674e75bd441
@@ -2177,6 +2191,13 @@ algebra.ring.comp_typeclasses:
 algebra.ring.defs:
   mathlib4_file: Mathlib/Algebra/Ring/Defs.lean
   mathlib4_pr: 655
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3141
   ported: true
   source:
     commit: 314d3a578607dbd2eb2481ab15fceeb62b36cbdb
@@ -2219,6 +2240,13 @@ algebra.ring.inj_surj:
 algebra.ring.opposite:
   mathlib4_file: Mathlib/Algebra/Ring/Opposite.lean
   mathlib4_pr: 977
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3141
   ported: true
   source:
     commit: acebd8d49928f6ed8920e502a6c90674e75bd441
