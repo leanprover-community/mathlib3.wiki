@@ -4809,8 +4809,6 @@ category_theory.shift:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Shift/Basic.lean
   mathlib4_pr: 3072
   ported: false
@@ -4960,8 +4958,6 @@ category_theory.triangulated.basic:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Triangulated/Basic.lean
   mathlib4_pr: 3072
   ported: false
@@ -4974,8 +4970,6 @@ category_theory.triangulated.pretriangulated:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean
   mathlib4_pr: 3072
   ported: false
@@ -4988,8 +4982,6 @@ category_theory.triangulated.rotate:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Triangulated/Rotate.lean
   mathlib4_pr: 3072
   ported: false
@@ -5002,8 +4994,6 @@ category_theory.triangulated.triangulated:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Triangulated/Triangulated.lean
   mathlib4_pr: 3072
   ported: false
@@ -8247,7 +8237,17 @@ data.polynomial.lifts:
     commit: 63417e01fbc711beaf25fa73b6edb395c0cfddd0
     repo: leanprover-community/mathlib
 data.polynomial.mirror:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Polynomial/Mirror.lean
+  mathlib4_pr: 3130
   ported: false
+  source:
+    commit: 2196ab363eb097c008d4497125e0dde23fb36db2
+    repo: leanprover-community/mathlib
 data.polynomial.module:
   ported: false
 data.polynomial.monic:
