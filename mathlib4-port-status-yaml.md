@@ -361,13 +361,6 @@ algebra.category.Mon.adjunctions:
 algebra.category.Mon.basic:
   mathlib4_file: Mathlib/Algebra/Category/MonCat/Basic.lean
   mathlib4_pr: 2902
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3104
   ported: true
   source:
     commit: 4125b9adf2e268d1cf438092d690a78f7c664743
@@ -924,13 +917,6 @@ algebra.group_power.lemmas:
 algebra.group_power.order:
   mathlib4_file: Mathlib/Algebra/GroupPower/Order.lean
   mathlib4_pr: 1043
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2046
   ported: true
   source:
     commit: fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
@@ -2320,13 +2306,6 @@ algebra.star.module:
 algebra.star.pi:
   mathlib4_file: Mathlib/Algebra/Star/Pi.lean
   mathlib4_pr: 1432
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3081
   ported: true
   source:
     commit: 247a102b14f3cebfee126293341af5f6bed00237
@@ -2341,13 +2320,6 @@ algebra.star.pointwise:
 algebra.star.prod:
   mathlib4_file: Mathlib/Algebra/Star/Prod.lean
   mathlib4_pr: 1434
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3081
   ported: true
   source:
     commit: 247a102b14f3cebfee126293341af5f6bed00237
@@ -3549,13 +3521,6 @@ category_theory.closed.ideal:
 category_theory.closed.monoidal:
   mathlib4_file: Mathlib/CategoryTheory/Closed/Monoidal.lean
   mathlib4_pr: 3002
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3104
   ported: true
   source:
     commit: c0e00a871b9f6d3aca7c10fb3abdc8720a2c5313
@@ -6110,13 +6075,6 @@ data.finite.set:
 data.finmap:
   mathlib4_file: Mathlib/Data/Finmap.lean
   mathlib4_pr: 1591
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2359
   ported: true
   source:
     commit: c3fc15b26b3ff8958ec3e5711177a9ae3d5c45b7
@@ -6517,13 +6475,6 @@ data.fintype.card_embedding:
 data.fintype.fin:
   mathlib4_file: Mathlib/Data/Fintype/Fin.lean
   mathlib4_pr: 1847
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3005
   ported: true
   source:
     commit: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
@@ -7117,13 +7068,6 @@ data.list.perm:
     message: mathlib4#1478 ; WIP @JamesGallicchio
   mathlib4_file: Mathlib/Data/List/Perm.lean
   mathlib4_pr: 56
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3076
   ported: true
   source:
     commit: 7b78d1776212a91ecc94cf601f83bdcc46b04213
@@ -7168,13 +7112,6 @@ data.list.rdrop:
 data.list.rotate:
   mathlib4_file: Mathlib/Data/List/Rotate.lean
   mathlib4_pr: 1490
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3040
   ported: true
   source:
     commit: ccad6d5093bd2f5c6ca621fc74674cce51355af6
