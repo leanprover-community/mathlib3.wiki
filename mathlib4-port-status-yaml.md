@@ -175,6 +175,13 @@ algebra.big_operators.associated:
 algebra.big_operators.basic:
   mathlib4_file: Mathlib/Algebra/BigOperators/Basic.lean
   mathlib4_pr: 1628
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3117
   ported: true
   source:
     commit: 6c5f73fd6f6cc83122788a80a27cdd54663609f4
@@ -2905,8 +2912,6 @@ analysis.normed.group.add_torsor:
     name: WIP
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Normed/Group/AddTorsor.lean
   mathlib4_pr: 3063
   ported: false
@@ -6184,6 +6189,13 @@ data.finset.noncomm_prod:
 data.finset.option:
   mathlib4_file: Mathlib/Data/Finset/Option.lean
   mathlib4_pr: 1596
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3117
   ported: true
   source:
     commit: 9003f28797c0664a49e4179487267c494477d853
@@ -7015,6 +7027,13 @@ data.list.nat_antidiagonal:
 data.list.nodup:
   mathlib4_file: Mathlib/Data/List/Nodup.lean
   mathlib4_pr: 433
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3117
   ported: true
   source:
     commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
@@ -7236,6 +7255,13 @@ data.multiset.dedup:
 data.multiset.finset_ops:
   mathlib4_file: Mathlib/Data/Multiset/FinsetOps.lean
   mathlib4_pr: 1547
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3117
   ported: true
   source:
     commit: 9003f28797c0664a49e4179487267c494477d853
@@ -8289,6 +8315,13 @@ data.prod.pprod:
 data.prod.tprod:
   mathlib4_file: Mathlib/Data/Prod/TProd.lean
   mathlib4_pr: 1464
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3117
   ported: true
   source:
     commit: 7b78d1776212a91ecc94cf601f83bdcc46b04213
@@ -8740,6 +8773,13 @@ data.set.intervals.disjoint:
 data.set.intervals.group:
   mathlib4_file: Mathlib/Data/Set/Intervals/Group.lean
   mathlib4_pr: 1038
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3117
   ported: true
   source:
     commit: 740acc0e6f9adf4423f92a485d0456fc271482da
@@ -8882,7 +8922,17 @@ data.set.pairwise.basic:
     message: depends on forward-port of mathlib3#17880
   ported: false
 data.set.pairwise.lattice:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: D4C5F9
+    name: mathlib3-pair
+  mathlib4_file: Mathlib/Data/Set/Pairwise/Lattice.lean
+  mathlib4_pr: 3117
   ported: false
+  source:
+    commit: c227d107bbada5d0d9d20287e3282c0a7f1651a0
+    repo: leanprover-community/mathlib
 data.set.pointwise.basic:
   mathlib4_file: Mathlib/Data/Set/Pointwise/Basic.lean
   mathlib4_pr: 1188
@@ -8951,6 +9001,12 @@ data.set.pointwise.smul:
     - color: D4C5F9
       name: mathlib3-pair
     num: 1619
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3117
   ported: true
   source:
     commit: 7b78d1776212a91ecc94cf601f83bdcc46b04213
@@ -11316,6 +11372,12 @@ order.antichain:
       name: awaiting-CI
     num: 1184
   - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3117
+  - labels:
     - color: e899cd
       name: WIP
     - color: D4C5F9
@@ -11443,6 +11505,12 @@ order.chain:
     - color: E96E5B
       name: awaiting-CI
     num: 1184
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3117
   ported: true
   source:
     commit: 207cfac9fcd06138865b5d04f7091e46d9320432
@@ -12129,6 +12197,12 @@ order.succ_pred.interval_succ:
     - color: E96E5B
       name: awaiting-CI
     num: 1184
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3117
   ported: true
   source:
     commit: 1e05171a5e8cf18d98d9cf7b207540acb044acae

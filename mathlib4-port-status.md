@@ -1741,7 +1741,7 @@ data.set.mul_antidiagonal: Yes mathlib4#2152 0a0ec35061ed9960bf0e7ffb0335f44447b
 data.set.n_ary: Yes mathlib4#969 20715f4ac6819ef2453d9e5106ecd086a5dc2a5e
 data.set.opposite: Yes mathlib4#983 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 data.set.pairwise.basic: No depends on forward-port of mathlib3#17880
-data.set.pairwise.lattice: 'No'
+data.set.pairwise.lattice: No mathlib4#3117 c227d107bbada5d0d9d20287e3282c0a7f1651a0
 data.set.pointwise.basic: Yes mathlib4#1188 207cfac9fcd06138865b5d04f7091e46d9320432
 data.set.pointwise.big_operators: Yes mathlib4#1651 008205aa645b3f194c1da47025c5f110c8406eab
 data.set.pointwise.finite: Yes mathlib4#1844 0a0ec35061ed9960bf0e7ffb0335f44447b58977
