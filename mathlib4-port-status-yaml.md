@@ -5283,8 +5283,8 @@ combinatorics.simple_graph.basic:
   mathlib4_pr: 1883
   mathlib4_sync_prs:
   - labels:
-    - color: cc317c
-      name: help wanted
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 2502
@@ -5410,8 +5410,8 @@ combinatorics.simple_graph.subgraph:
   mathlib4_pr: 2495
   mathlib4_sync_prs:
   - labels:
-    - color: cc317c
-      name: help wanted
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 2502
