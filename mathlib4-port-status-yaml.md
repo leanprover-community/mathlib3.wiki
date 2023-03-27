@@ -175,16 +175,9 @@ algebra.big_operators.associated:
 algebra.big_operators.basic:
   mathlib4_file: Mathlib/Algebra/BigOperators/Basic.lean
   mathlib4_pr: 1628
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3117
   ported: true
   source:
-    commit: 6c5f73fd6f6cc83122788a80a27cdd54663609f4
+    commit: c227d107bbada5d0d9d20287e3282c0a7f1651a0
     repo: leanprover-community/mathlib
 algebra.big_operators.fin:
   mathlib4_file: Mathlib/Algebra/BigOperators/Fin.lean
@@ -6086,13 +6079,6 @@ data.finset.basic:
     message: mathlib4#1555 ; ad hoc port exists
   mathlib4_file: Mathlib/Data/Finset/Basic.lean
   mathlib4_pr: 429
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3117
   ported: true
   source:
     commit: 68cc421841f2ebb8ad2b5a35a853895feb4b850a
@@ -6198,16 +6184,9 @@ data.finset.noncomm_prod:
 data.finset.option:
   mathlib4_file: Mathlib/Data/Finset/Option.lean
   mathlib4_pr: 1596
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3117
   ported: true
   source:
-    commit: 9003f28797c0664a49e4179487267c494477d853
+    commit: c227d107bbada5d0d9d20287e3282c0a7f1651a0
     repo: leanprover-community/mathlib
 data.finset.order:
   mathlib4_file: Mathlib/Data/Finset/Order.lean
@@ -7029,16 +7008,9 @@ data.list.nat_antidiagonal:
 data.list.nodup:
   mathlib4_file: Mathlib/Data/List/Nodup.lean
   mathlib4_pr: 433
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3117
   ported: true
   source:
-    commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
+    commit: c227d107bbada5d0d9d20287e3282c0a7f1651a0
     repo: leanprover-community/mathlib
 data.list.nodup_equiv_fin:
   mathlib4_file: Mathlib/Data/List/NodupEquivFin.lean
@@ -7259,16 +7231,9 @@ data.multiset.dedup:
 data.multiset.finset_ops:
   mathlib4_file: Mathlib/Data/Multiset/FinsetOps.lean
   mathlib4_pr: 1547
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3117
   ported: true
   source:
-    commit: 9003f28797c0664a49e4179487267c494477d853
+    commit: c227d107bbada5d0d9d20287e3282c0a7f1651a0
     repo: leanprover-community/mathlib
 data.multiset.fintype:
   mathlib4_file: Mathlib/Data/Multiset/Fintype.lean
@@ -8330,16 +8295,9 @@ data.prod.pprod:
 data.prod.tprod:
   mathlib4_file: Mathlib/Data/Prod/TProd.lean
   mathlib4_pr: 1464
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3117
   ported: true
   source:
-    commit: 7b78d1776212a91ecc94cf601f83bdcc46b04213
+    commit: c227d107bbada5d0d9d20287e3282c0a7f1651a0
     repo: leanprover-community/mathlib
 data.psigma.order:
   mathlib4_file: Mathlib/Data/PSigma/Order.lean
@@ -8774,16 +8732,9 @@ data.set.intervals.disjoint:
 data.set.intervals.group:
   mathlib4_file: Mathlib/Data/Set/Intervals/Group.lean
   mathlib4_pr: 1038
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3117
   ported: true
   source:
-    commit: 740acc0e6f9adf4423f92a485d0456fc271482da
+    commit: c227d107bbada5d0d9d20287e3282c0a7f1651a0
     repo: leanprover-community/mathlib
 data.set.intervals.infinite:
   mathlib4_file: Mathlib/Data/Set/Intervals/Infinite.lean
@@ -8907,16 +8858,16 @@ data.set.opposite:
 data.set.pairwise.basic:
   comment:
     message: depends on forward-port of mathlib3#17880
-  ported: false
+  mathlib4_file: Mathlib/Data/Set/Pairwise/Basic.lean
+  mathlib4_pr: 3117
+  ported: true
+  source:
+    commit: c227d107bbada5d0d9d20287e3282c0a7f1651a0
+    repo: leanprover-community/mathlib
 data.set.pairwise.lattice:
-  labels:
-  - color: 06e039
-    name: ready-to-merge
-  - color: D4C5F9
-    name: mathlib3-pair
   mathlib4_file: Mathlib/Data/Set/Pairwise/Lattice.lean
   mathlib4_pr: 3117
-  ported: false
+  ported: true
   source:
     commit: c227d107bbada5d0d9d20287e3282c0a7f1651a0
     repo: leanprover-community/mathlib
@@ -8967,16 +8918,9 @@ data.set.pointwise.smul:
     message: Only minor fixes to to_additive required
   mathlib4_file: Mathlib/Data/Set/Pointwise/SMul.lean
   mathlib4_pr: 1473
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3117
   ported: true
   source:
-    commit: 517cc149e0b515d2893baa376226ed10feb319c7
+    commit: c227d107bbada5d0d9d20287e3282c0a7f1651a0
     repo: leanprover-community/mathlib
 data.set.pointwise.support:
   mathlib4_file: Mathlib/Data/Set/Pointwise/Support.lean
@@ -11349,12 +11293,6 @@ order.antichain:
   mathlib4_pr: 1206
   mathlib4_sync_prs:
   - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3117
-  - labels:
     - color: e899cd
       name: WIP
     - color: D4C5F9
@@ -11362,7 +11300,7 @@ order.antichain:
     num: 1559
   ported: true
   source:
-    commit: b19481deb571022990f1baa9cbf9172e6757a479
+    commit: c227d107bbada5d0d9d20287e3282c0a7f1651a0
     repo: leanprover-community/mathlib
 order.antisymmetrization:
   mathlib4_file: Mathlib/Order/Antisymmetrization.lean
@@ -11473,16 +11411,9 @@ order.category.omega_complete_partial_order:
 order.chain:
   mathlib4_file: Mathlib/Order/Chain.lean
   mathlib4_pr: 1205
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3117
   ported: true
   source:
-    commit: 207cfac9fcd06138865b5d04f7091e46d9320432
+    commit: c227d107bbada5d0d9d20287e3282c0a7f1651a0
     repo: leanprover-community/mathlib
 order.circular:
   comment:
@@ -12150,16 +12081,9 @@ order.succ_pred.basic:
 order.succ_pred.interval_succ:
   mathlib4_file: Mathlib/Order/SuccPred/IntervalSucc.lean
   mathlib4_pr: 1301
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3117
   ported: true
   source:
-    commit: 1e05171a5e8cf18d98d9cf7b207540acb044acae
+    commit: c227d107bbada5d0d9d20287e3282c0a7f1651a0
     repo: leanprover-community/mathlib
 order.succ_pred.limit:
   mathlib4_file: Mathlib/Order/SuccPred/Limit.lean
