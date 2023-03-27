@@ -12908,7 +12908,7 @@ ring_theory.ring_invo:
   mathlib4_pr: 1276
   ported: true
   source:
-    commit: 09597669f02422ed388036273d8848119699c22f
+    commit: ec2dfcae3677bcdc0d8e906831b1d251dfcbc0f1
     repo: leanprover-community/mathlib
 ring_theory.roots_of_unity:
   ported: false
