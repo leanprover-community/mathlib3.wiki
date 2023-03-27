@@ -7217,12 +7217,12 @@ data.mllist:
   comment:
     message: probably not needed
   labels:
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
+  - color: e899cd
+    name: WIP
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Data/ListM.lean
-  mathlib4_pr: 2945
+  mathlib4_pr: 3119
   ported: false
   source:
     commit: 8f6fd1b69096c6a587f745d354306c0d46396915
