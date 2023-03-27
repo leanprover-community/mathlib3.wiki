@@ -5304,13 +5304,6 @@ combinatorics.simple_graph.adj_matrix:
 combinatorics.simple_graph.basic:
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Basic.lean
   mathlib4_pr: 1883
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2502
   ported: true
   source:
     commit: db53863fb135228820ee0b08e8dce9349a3d911b
@@ -5426,13 +5419,6 @@ combinatorics.simple_graph.strongly_regular:
 combinatorics.simple_graph.subgraph:
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Subgraph.lean
   mathlib4_pr: 2495
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2502
   ported: true
   source:
     commit: d6e84a0d3db8910c99b3aa0c56be88fa8bab6f80
@@ -12244,13 +12230,6 @@ order.synonym:
 order.upper_lower.basic:
   mathlib4_file: Mathlib/Order/UpperLower/Basic.lean
   mathlib4_pr: 1978
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3138
   ported: true
   source:
     commit: 59694bd07f0a39c5beccba34bd9f413a160782bf
