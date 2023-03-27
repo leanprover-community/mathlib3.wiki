@@ -6169,18 +6169,9 @@ data.finset.mul_antidiagonal:
 data.finset.n_ary:
   mathlib4_file: Mathlib/Data/Finset/NAry.lean
   mathlib4_pr: 1610
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 1619
   ported: true
   source:
-    commit: 20715f4ac6819ef2453d9e5106ecd086a5dc2a5e
+    commit: 517cc149e0b515d2893baa376226ed10feb319c7
     repo: leanprover-community/mathlib
 data.finset.nat_antidiagonal:
   mathlib4_file: Mathlib/Data/Finset/NatAntidiagonal.lean
@@ -6250,18 +6241,9 @@ data.finset.pimage:
 data.finset.pointwise:
   mathlib4_file: Mathlib/Data/Finset/Pointwise.lean
   mathlib4_pr: 1911
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 1619
   ported: true
   source:
-    commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+    commit: 517cc149e0b515d2893baa376226ed10feb319c7
     repo: leanprover-community/mathlib
 data.finset.powerset:
   mathlib4_file: Mathlib/Data/Finset/Powerset.lean
@@ -8302,18 +8284,9 @@ data.polynomial.reverse:
 data.polynomial.ring_division:
   mathlib4_file: Mathlib/Data/Polynomial/RingDivision.lean
   mathlib4_pr: 3029
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 1619
   ported: true
   source:
-    commit: cbdf7b565832144d024caa5a550117c6df0204a5
+    commit: 517cc149e0b515d2893baa376226ed10feb319c7
     repo: leanprover-community/mathlib
 data.polynomial.splits:
   mathlib4_file: Mathlib/Data/Polynomial/Splits.lean
@@ -8759,18 +8732,9 @@ data.set.equitable:
 data.set.finite:
   mathlib4_file: Mathlib/Data/Set/Finite.lean
   mathlib4_pr: 1734
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 1619
   ported: true
   source:
-    commit: 1f0096e6caa61e9c849ec2adbd227e960e9dff58
+    commit: 517cc149e0b515d2893baa376226ed10feb319c7
     repo: leanprover-community/mathlib
 data.set.function:
   mathlib4_file: Mathlib/Data/Set/Function.lean
@@ -8931,18 +8895,9 @@ data.set.mul_antidiagonal:
 data.set.n_ary:
   mathlib4_file: Mathlib/Data/Set/NAry.lean
   mathlib4_pr: 969
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 1619
   ported: true
   source:
-    commit: 20715f4ac6819ef2453d9e5106ecd086a5dc2a5e
+    commit: 517cc149e0b515d2893baa376226ed10feb319c7
     repo: leanprover-community/mathlib
 data.set.opposite:
   mathlib4_file: Mathlib/Data/Set/Opposite.lean
@@ -8972,18 +8927,9 @@ data.set.pairwise.lattice:
 data.set.pointwise.basic:
   mathlib4_file: Mathlib/Data/Set/Pointwise/Basic.lean
   mathlib4_pr: 1188
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 1619
   ported: true
   source:
-    commit: 207cfac9fcd06138865b5d04f7091e46d9320432
+    commit: 517cc149e0b515d2893baa376226ed10feb319c7
     repo: leanprover-community/mathlib
 data.set.pointwise.big_operators:
   mathlib4_file: Mathlib/Data/Set/Pointwise/BigOperators.lean
@@ -8995,18 +8941,9 @@ data.set.pointwise.big_operators:
 data.set.pointwise.finite:
   mathlib4_file: Mathlib/Data/Set/Pointwise/Finite.lean
   mathlib4_pr: 1844
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 1619
   ported: true
   source:
-    commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+    commit: 517cc149e0b515d2893baa376226ed10feb319c7
     repo: leanprover-community/mathlib
 data.set.pointwise.interval:
   mathlib4_file: Mathlib/Data/Set/Pointwise/Interval.lean
@@ -9036,14 +8973,6 @@ data.set.pointwise.smul:
   mathlib4_pr: 1473
   mathlib4_sync_prs:
   - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 1619
-  - labels:
     - color: 1d76db
       name: blocked-by-other-PR
     - color: ffee44
@@ -9053,7 +8982,7 @@ data.set.pointwise.smul:
     num: 3117
   ported: true
   source:
-    commit: 7b78d1776212a91ecc94cf601f83bdcc46b04213
+    commit: 517cc149e0b515d2893baa376226ed10feb319c7
     repo: leanprover-community/mathlib
 data.set.pointwise.support:
   mathlib4_file: Mathlib/Data/Set/Pointwise/Support.lean
