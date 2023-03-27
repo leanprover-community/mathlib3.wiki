@@ -462,7 +462,17 @@ algebra.char_p.pi:
     commit: 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
     repo: leanprover-community/mathlib
 algebra.char_p.quotient:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/CharP/Quotient.lean
+  mathlib4_pr: 3131
   ported: false
+  source:
+    commit: 85e3c05a94b27c84dc6f234cf88326d5e0096ec3
+    repo: leanprover-community/mathlib
 algebra.char_p.subring:
   mathlib4_file: Mathlib/Algebra/CharP/Subring.lean
   mathlib4_pr: 2876
@@ -10199,7 +10209,17 @@ linear_algebra.affine_space.ordered:
     commit: 78261225eb5cedc61c5c74ecb44e5b385d13b733
     repo: leanprover-community/mathlib
 linear_algebra.affine_space.pointwise:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/Pointwise.lean
+  mathlib4_pr: 3132
   ported: false
+  source:
+    commit: e96bdfbd1e8c98a09ff75f7ac6204d142debc840
+    repo: leanprover-community/mathlib
 linear_algebra.affine_space.restrict:
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/Restrict.lean
   mathlib4_pr: 3085
