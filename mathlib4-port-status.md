@@ -1194,7 +1194,7 @@ combinatorics.set_family.lym: Yes mathlib4#1969 861a26926586cd46ff80264d121cdb6f
 combinatorics.set_family.shadow: Yes mathlib4#1938 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 combinatorics.simple_graph.acyclic: Yes mathlib4#2559 b07688016d62f81d14508ff339ea3415558d6353
 combinatorics.simple_graph.adj_matrix: 'No'
-combinatorics.simple_graph.basic: Yes mathlib4#1883 db53863fb135228820ee0b08e8dce9349a3d911b
+combinatorics.simple_graph.basic: Yes mathlib4#1883 c6ef6387ede9983aee397d442974e61f89dfd87b
 combinatorics.simple_graph.clique: Yes mathlib4#2489 cd7f0626a0b04be1dda223a26123313514a55fb4
 combinatorics.simple_graph.coloring: Yes mathlib4#2526 70fd9563a21e7b963887c9360bd29b2393e6225a
 combinatorics.simple_graph.connectivity: Yes mathlib4#2514 13cd3e89b30352d5b1b7349f5537ea18ba878e40
@@ -1214,7 +1214,7 @@ combinatorics.simple_graph.regularity.energy: Yes mathlib4#2575 f7707875544ef1f8
 combinatorics.simple_graph.regularity.equitabilise: Yes mathlib4#2087 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 combinatorics.simple_graph.regularity.uniform: Yes mathlib4#2547 32b08ef840dd25ca2e47e035c5da03ce16d2dc3c
 combinatorics.simple_graph.strongly_regular: Yes mathlib4#2476 2b35fc7bea4640cb75e477e83f32fbd538920822
-combinatorics.simple_graph.subgraph: Yes mathlib4#2495 d6e84a0d3db8910c99b3aa0c56be88fa8bab6f80
+combinatorics.simple_graph.subgraph: Yes mathlib4#2495 c6ef6387ede9983aee397d442974e61f89dfd87b
 combinatorics.simple_graph.trails: Yes mathlib4#2574 edaaaa4a5774e6623e0ddd919b2f2db49c65add4
 combinatorics.simple_graph.triangle.basic: Yes mathlib4#2494 cd7f0626a0b04be1dda223a26123313514a55fb4
 combinatorics.young.semistandard_tableau: Yes mathlib4#2067 b363547b3113d350d053abdf2884e9850a56b205
@@ -2480,7 +2480,7 @@ order.succ_pred.relation: Yes mathlib4#1295 9aba7801eeecebb61f58a5763c2b6dd1b47d
 order.sup_indep: Yes mathlib4#1627 1c857a1f6798cb054be942199463c2cf904cb937
 order.symm_diff: Yes mathlib4#842 6eb334bd8f3433d5b08ba156b8ec3e6af47e1904
 order.synonym: Yes mathlib4#562 c4658a649d216f57e99621708b09dcb3dcccbd23
-order.upper_lower.basic: Yes mathlib4#1978 59694bd07f0a39c5beccba34bd9f413a160782bf
+order.upper_lower.basic: Yes mathlib4#1978 e9ce88cd0d54891c714c604076084f763dd480ed
 order.upper_lower.hom: Yes mathlib4#2154 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 order.well_founded: Yes mathlib4#970 1c521b4fb909320eca16b2bb6f8b5b0490b1cb5e
 order.well_founded_set: Yes mathlib4#1975 bcfa726826abd57587355b4b5b7e78ad6527b7e4

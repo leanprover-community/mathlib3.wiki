@@ -3316,8 +3316,8 @@ category_theory.action:
   ported: false
 category_theory.additive.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: 1d76db
+    name: blocked-by-core-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Additive/Basic.lean
@@ -5306,7 +5306,7 @@ combinatorics.simple_graph.basic:
   mathlib4_pr: 1883
   ported: true
   source:
-    commit: db53863fb135228820ee0b08e8dce9349a3d911b
+    commit: c6ef6387ede9983aee397d442974e61f89dfd87b
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.clique:
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Clique.lean
@@ -5421,7 +5421,7 @@ combinatorics.simple_graph.subgraph:
   mathlib4_pr: 2495
   ported: true
   source:
-    commit: d6e84a0d3db8910c99b3aa0c56be88fa8bab6f80
+    commit: c6ef6387ede9983aee397d442974e61f89dfd87b
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.trails:
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Trails.lean
@@ -12232,7 +12232,7 @@ order.upper_lower.basic:
   mathlib4_pr: 1978
   ported: true
   source:
-    commit: 59694bd07f0a39c5beccba34bd9f413a160782bf
+    commit: e9ce88cd0d54891c714c604076084f763dd480ed
     repo: leanprover-community/mathlib
 order.upper_lower.hom:
   mathlib4_file: Mathlib/Order/UpperLower/Hom.lean
