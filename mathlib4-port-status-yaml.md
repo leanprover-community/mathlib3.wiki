@@ -12916,7 +12916,17 @@ ring_theory.polynomial.tower:
     commit: bb168510ef455e9280a152e7f31673cabd3d7496
     repo: leanprover-community/mathlib
 ring_theory.polynomial.vieta:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Polynomial/Vieta.lean
+  mathlib4_pr: 3137
   ported: false
+  source:
+    commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
+    repo: leanprover-community/mathlib
 ring_theory.polynomial_algebra:
   ported: false
 ring_theory.power_basis:
