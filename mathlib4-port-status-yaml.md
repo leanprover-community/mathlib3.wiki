@@ -177,8 +177,8 @@ algebra.big_operators.basic:
   mathlib4_pr: 1628
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3117
@@ -6088,8 +6088,8 @@ data.finset.basic:
   mathlib4_pr: 429
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3117
@@ -6200,8 +6200,8 @@ data.finset.option:
   mathlib4_pr: 1596
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3117
@@ -7031,8 +7031,8 @@ data.list.nodup:
   mathlib4_pr: 433
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3117
@@ -7261,8 +7261,8 @@ data.multiset.finset_ops:
   mathlib4_pr: 1547
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3117
@@ -8332,8 +8332,8 @@ data.prod.tprod:
   mathlib4_pr: 1464
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3117
@@ -8776,8 +8776,8 @@ data.set.intervals.group:
   mathlib4_pr: 1038
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3117
@@ -8910,8 +8910,8 @@ data.set.pairwise.basic:
   ported: false
 data.set.pairwise.lattice:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: 06e039
+    name: ready-to-merge
   - color: D4C5F9
     name: mathlib3-pair
   mathlib4_file: Mathlib/Data/Set/Pairwise/Lattice.lean
@@ -8969,8 +8969,8 @@ data.set.pointwise.smul:
   mathlib4_pr: 1473
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3117
@@ -11349,16 +11349,8 @@ order.antichain:
   mathlib4_pr: 1206
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: D4C5F9
-      name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
-    num: 1184
-  - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3117
@@ -11483,16 +11475,8 @@ order.chain:
   mathlib4_pr: 1205
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: D4C5F9
-      name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
-    num: 1184
-  - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3117
@@ -12168,16 +12152,8 @@ order.succ_pred.interval_succ:
   mathlib4_pr: 1301
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: D4C5F9
-      name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
-    num: 1184
-  - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3117
