@@ -13664,6 +13664,8 @@ topology.fiber_bundle.basic:
     repo: leanprover-community/mathlib
 topology.fiber_bundle.constructions:
   labels:
+  - color: cc317c
+    name: help wanted
   - color: e899cd
     name: WIP
   - color: 006B75
