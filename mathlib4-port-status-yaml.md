@@ -7865,7 +7865,17 @@ data.nat.succ_pred:
     commit: a2d2e18906e2b62627646b5d5be856e6a642062f
     repo: leanprover-community/mathlib
 data.nat.totient:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Nat/Totient.lean
+  mathlib4_pr: 3156
   ported: false
+  source:
+    commit: 5cc2dfdd3e92f340411acea4427d701dc7ed26f8
+    repo: leanprover-community/mathlib
 data.nat.units:
   mathlib4_file: Mathlib/Data/Nat/Units.lean
   mathlib4_pr: 805
