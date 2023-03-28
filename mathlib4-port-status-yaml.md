@@ -4671,7 +4671,17 @@ category_theory.monoidal.subcategory:
 category_theory.monoidal.tor:
   ported: false
 category_theory.monoidal.transport:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Transport.lean
+  mathlib4_pr: 3151
   ported: false
+  source:
+    commit: 31529827d0f68d1fbd429edc393a928f677f4aba
+    repo: leanprover-community/mathlib
 category_theory.monoidal.types:
   ported: false
 category_theory.morphism_property:

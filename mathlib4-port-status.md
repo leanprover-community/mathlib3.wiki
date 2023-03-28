@@ -1071,7 +1071,7 @@ category_theory.monoidal.rigid.of_equivalence: 'No'
 category_theory.monoidal.skeleton: 'No'
 category_theory.monoidal.subcategory: 'No'
 category_theory.monoidal.tor: 'No'
-category_theory.monoidal.transport: 'No'
+category_theory.monoidal.transport: No mathlib4#3151 31529827d0f68d1fbd429edc393a928f677f4aba
 category_theory.monoidal.types: 'No'
 category_theory.morphism_property: Yes mathlib4#2909 7f963633766aaa3ebc8253100a5229dd463040c7
 category_theory.natural_isomorphism: Yes mathlib4#820 6eb334bd8f3433d5b08ba156b8ec3e6af47e1904
