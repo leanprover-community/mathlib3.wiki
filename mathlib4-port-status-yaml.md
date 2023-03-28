@@ -2799,14 +2799,9 @@ analysis.convex.function:
 analysis.convex.gauge:
   ported: false
 analysis.convex.hull:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Convex/Hull.lean
   mathlib4_pr: 3147
-  ported: false
+  ported: true
   source:
     commit: a50170a88a47570ed186b809ca754110590f9476
     repo: leanprover-community/mathlib
@@ -2856,10 +2851,10 @@ analysis.convex.stone_separation:
   ported: false
 analysis.convex.strict:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Convex/Strict.lean
   mathlib4_pr: 3148
   ported: false
@@ -7653,10 +7648,10 @@ data.nat.factorial.cast:
     repo: leanprover-community/mathlib
 data.nat.factorization.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Nat/Factorization/Basic.lean
   mathlib4_pr: 3043
   ported: false
