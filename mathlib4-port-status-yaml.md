@@ -1713,6 +1713,13 @@ algebra.order.hom.monoid:
 algebra.order.hom.ring:
   mathlib4_file: Mathlib/Algebra/Order/Hom/Ring.lean
   mathlib4_pr: 1482
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3153
   ported: true
   source:
     commit: a2d2e18906e2b62627646b5d5be856e6a642062f
@@ -2778,15 +2785,25 @@ analysis.convex.extrema:
 analysis.convex.extreme:
   ported: false
 analysis.convex.function:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Convex/Function.lean
+  mathlib4_pr: 3152
   ported: false
+  source:
+    commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
+    repo: leanprover-community/mathlib
 analysis.convex.gauge:
   ported: false
 analysis.convex.hull:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Convex/Hull.lean
   mathlib4_pr: 3147
   ported: false
