@@ -154,7 +154,7 @@ algebra.continued_fractions.convergents_equiv: 'No'
 algebra.continued_fractions.terminated_stable: 'No'
 algebra.continued_fractions.translations: 'No'
 algebra.covariant_and_contravariant: Yes mathlib4#467 2258b40dacd2942571c8ce136215350c702dc78f
-algebra.cubic_discriminant: No mathlib4#3142 930133160e24036d5242039fe4972407cd4f1222
+algebra.cubic_discriminant: Yes mathlib4#3142 930133160e24036d5242039fe4972407cd4f1222
 algebra.direct_limit: 'No'
 algebra.direct_sum.algebra: 'No'
 algebra.direct_sum.basic: Yes mathlib4#1923 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
