@@ -3383,14 +3383,9 @@ category_theory.adjunction.mates:
     commit: cea27692b3fdeb328a2ddba6aabf181754543184
     repo: leanprover-community/mathlib
 category_theory.adjunction.opposites:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Adjunction/Opposites.lean
   mathlib4_pr: 2424
-  ported: false
+  ported: true
   source:
     commit: f3ee4628e2dc737653af924c41fa681abc2a4f4a
     repo: leanprover-community/mathlib
