@@ -4688,8 +4688,6 @@ category_theory.monoidal.tor:
   ported: false
 category_theory.monoidal.transport:
   labels:
-  - color: e899cd
-    name: WIP
   - color: ffee44
     name: awaiting-review
   - color: 006B75
