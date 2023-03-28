@@ -181,7 +181,7 @@ algebra.free_monoid.basic: Yes mathlib4#1443 657df4339ae6ceada048c8a2980fb10e393
 algebra.free_monoid.count: Yes mathlib4#1483 a2d2e18906e2b62627646b5d5be856e6a642062f
 algebra.free_non_unital_non_assoc_algebra: Yes mathlib4#2642 2f1a4aff21c9aadf7cfb96911734754d6c228029
 algebra.gcd_monoid.basic: Yes mathlib4#1135 550b58538991c8977703fdeb7c9d51a5aa27df11
-algebra.gcd_monoid.div: 'No'
+algebra.gcd_monoid.div: No mathlib4#3143 b537794f8409bc9598febb79cd510b1df5f4539d
 algebra.gcd_monoid.finset: Yes mathlib4#1612 9003f28797c0664a49e4179487267c494477d853
 algebra.gcd_monoid.integrally_closed: 'No'
 algebra.gcd_monoid.multiset: Yes mathlib4#1565 f694c7dead66f5d4c80f446c796a5aad14707f0e
@@ -2721,7 +2721,7 @@ set_theory.ordinal.cantor_normal_form: Yes mathlib4#2471 f1e061e3caef3022f0daa99
 set_theory.ordinal.exponential: Yes mathlib4#2330 b67044ba53af18680e1dd246861d9584e968495d
 set_theory.ordinal.fixed_point: Yes mathlib4#2416 bd9851ca476957ea4549eb19b40e7b5ade9428cc
 set_theory.ordinal.natural_ops: Yes mathlib4#2353 740acc0e6f9adf4423f92a485d0456fc271482da
-set_theory.ordinal.notation: No mathlib4#2470 9b2660e1b25419042c8da10bf411aa3c67f14383
+set_theory.ordinal.notation: No mathlib4#2470 b67044ba53af18680e1dd246861d9584e968495d
 set_theory.ordinal.principal: Yes mathlib4#2442 9b2660e1b25419042c8da10bf411aa3c67f14383
 set_theory.ordinal.topology: Yes mathlib4#2342 740acc0e6f9adf4423f92a485d0456fc271482da
 set_theory.surreal.basic: 'No'

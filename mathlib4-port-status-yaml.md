@@ -726,7 +726,17 @@ algebra.gcd_monoid.basic:
     commit: 550b58538991c8977703fdeb7c9d51a5aa27df11
     repo: leanprover-community/mathlib
 algebra.gcd_monoid.div:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/GCDMonoid/Div.lean
+  mathlib4_pr: 3143
   ported: false
+  source:
+    commit: b537794f8409bc9598febb79cd510b1df5f4539d
+    repo: leanprover-community/mathlib
 algebra.gcd_monoid.finset:
   mathlib4_file: Mathlib/Algebra/GCDMonoid/Finset.lean
   mathlib4_pr: 1612
@@ -13007,7 +13017,7 @@ set_theory.ordinal.notation:
   mathlib4_pr: 2470
   ported: false
   source:
-    commit: 9b2660e1b25419042c8da10bf411aa3c67f14383
+    commit: b67044ba53af18680e1dd246861d9584e968495d
     repo: leanprover-community/mathlib
 set_theory.ordinal.principal:
   mathlib4_file: Mathlib/SetTheory/Ordinal/Principal.lean
