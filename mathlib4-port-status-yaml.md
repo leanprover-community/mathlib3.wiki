@@ -309,10 +309,10 @@ algebra.category.Group.limits:
   ported: false
 algebra.category.Group.preadditive:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/GroupCat/Preadditive.lean
   mathlib4_pr: 3144
   ported: false
@@ -13089,6 +13089,13 @@ set_theory.ordinal.exponential:
 set_theory.ordinal.fixed_point:
   mathlib4_file: Mathlib/SetTheory/Ordinal/FixedPoint.lean
   mathlib4_pr: 2416
+  mathlib4_sync_prs:
+  - labels:
+    - color: 06e039
+      name: ready-to-merge
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3155
   ported: true
   source:
     commit: bd9851ca476957ea4549eb19b40e7b5ade9428cc
