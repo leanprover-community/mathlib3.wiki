@@ -4497,6 +4497,13 @@ category_theory.limits.yoneda:
 category_theory.linear.basic:
   mathlib4_file: Mathlib/CategoryTheory/Linear/Basic.lean
   mathlib4_pr: 2744
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3154
   ported: true
   source:
     commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
@@ -10278,6 +10285,13 @@ linear_algebra.finrank:
 linear_algebra.finsupp:
   mathlib4_file: Mathlib/LinearAlgebra/Finsupp.lean
   mathlib4_pr: 2277
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3154
   ported: true
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
