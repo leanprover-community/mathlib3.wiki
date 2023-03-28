@@ -2783,8 +2783,6 @@ analysis.convex.gauge:
   ported: false
 analysis.convex.hull:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -2841,6 +2839,8 @@ analysis.convex.stone_separation:
   ported: false
 analysis.convex.strict:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Convex/Strict.lean
@@ -5641,6 +5641,13 @@ control.functor.multivariate:
 control.lawful_fix:
   mathlib4_file: Mathlib/Control/LawfulFix.lean
   mathlib4_pr: 1739
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3149
   ported: true
   source:
     commit: 1126441d6bccf98c81214a0780c73d499f6721fe
