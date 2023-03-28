@@ -7648,6 +7648,13 @@ data.nat.factors:
 data.nat.fib:
   mathlib4_file: Mathlib/Data/Nat/Fib.lean
   mathlib4_pr: 1644
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3150
   ported: true
   source:
     commit: 008205aa645b3f194c1da47025c5f110c8406eab
