@@ -5658,16 +5658,9 @@ control.functor.multivariate:
 control.lawful_fix:
   mathlib4_file: Mathlib/Control/LawfulFix.lean
   mathlib4_pr: 1739
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3149
   ported: true
   source:
-    commit: 1126441d6bccf98c81214a0780c73d499f6721fe
+    commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
     repo: leanprover-community/mathlib
 control.monad.basic:
   mathlib4_file: Mathlib/Control/Monad/Basic.lean

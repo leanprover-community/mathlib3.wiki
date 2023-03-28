@@ -1246,7 +1246,7 @@ control.fix: Yes mathlib4#1194 207cfac9fcd06138865b5d04f7091e46d9320432
 control.fold: No mathlib4#2341 740acc0e6f9adf4423f92a485d0456fc271482da
 control.functor: Yes mathlib4#612 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 control.functor.multivariate: Yes mathlib4#1638 008205aa645b3f194c1da47025c5f110c8406eab
-control.lawful_fix: Yes mathlib4#1739 1126441d6bccf98c81214a0780c73d499f6721fe
+control.lawful_fix: Yes mathlib4#1739 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 control.monad.basic: Yes mathlib4#752 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 control.monad.cont: 'No'
 control.monad.writer: No needs control_laws_tac?
