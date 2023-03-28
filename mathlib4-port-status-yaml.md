@@ -2850,14 +2850,9 @@ analysis.convex.star:
 analysis.convex.stone_separation:
   ported: false
 analysis.convex.strict:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Convex/Strict.lean
   mathlib4_pr: 3148
-  ported: false
+  ported: true
   source:
     commit: 84dc0bd6619acaea625086d6f53cb35cdd554219
     repo: leanprover-community/mathlib
@@ -5665,8 +5660,8 @@ control.lawful_fix:
   mathlib4_pr: 1739
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3149
@@ -7647,14 +7642,9 @@ data.nat.factorial.cast:
     commit: d50b12ae8e2bd910d08a94823976adae9825718b
     repo: leanprover-community/mathlib
 data.nat.factorization.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Nat/Factorization/Basic.lean
   mathlib4_pr: 3043
-  ported: false
+  ported: true
   source:
     commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
     repo: leanprover-community/mathlib
