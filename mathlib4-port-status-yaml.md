@@ -13048,19 +13048,7 @@ set_theory.surreal.basic:
 set_theory.surreal.dyadic:
   ported: false
 set_theory.zfc.basic:
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
-  mathlib4_file: Mathlib/SetTheory/ZFC/Basic.lean
-  mathlib4_pr: 1215
   ported: false
-  source:
-    commit: 207cfac9fcd06138865b5d04f7091e46d9320432
-    repo: leanprover-community/mathlib
 set_theory.zfc.ordinal:
   ported: false
 testing.slim_check.functions:
