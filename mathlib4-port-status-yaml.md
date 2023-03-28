@@ -1715,8 +1715,8 @@ algebra.order.hom.ring:
   mathlib4_pr: 1482
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3153
@@ -6653,6 +6653,8 @@ data.int.basic:
   mathlib4_pr: 23
   mathlib4_sync_prs:
   - labels:
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3136
@@ -6791,6 +6793,8 @@ data.int.order.basic:
   mathlib4_pr: 584
   mathlib4_sync_prs:
   - labels:
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3136
@@ -6914,6 +6918,8 @@ data.list.cycle:
   mathlib4_pr: 1642
   mathlib4_sync_prs:
   - labels:
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3136
@@ -8161,6 +8167,8 @@ data.polynomial.degree.lemmas:
   mathlib4_pr: 2723
   mathlib4_sync_prs:
   - labels:
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3136
@@ -8208,6 +8216,8 @@ data.polynomial.eval:
   mathlib4_pr: 2645
   mathlib4_sync_prs:
   - labels:
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3136
