@@ -7666,7 +7666,19 @@ data.nat.factorization.basic:
     commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
     repo: leanprover-community/mathlib
 data.nat.factorization.prime_pow:
+  labels:
+  - color: cc317c
+    name: help wanted
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Nat/Factorization/PrimePow.lean
+  mathlib4_pr: 3157
   ported: false
+  source:
+    commit: 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
+    repo: leanprover-community/mathlib
 data.nat.factors:
   mathlib4_file: Mathlib/Data/Nat/Factors.lean
   mathlib4_pr: 1664

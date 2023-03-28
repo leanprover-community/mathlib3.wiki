@@ -1551,7 +1551,7 @@ data.nat.factorial.basic: Yes mathlib4#1066 d012cd09a9b256d870751284dd6a29882b0b
 data.nat.factorial.big_operators: Yes mathlib4#1721 1126441d6bccf98c81214a0780c73d499f6721fe
 data.nat.factorial.cast: Yes mathlib4#2801 d50b12ae8e2bd910d08a94823976adae9825718b
 data.nat.factorization.basic: Yes mathlib4#3043 f694c7dead66f5d4c80f446c796a5aad14707f0e
-data.nat.factorization.prime_pow: 'No'
+data.nat.factorization.prime_pow: No mathlib4#3157 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
 data.nat.factors: Yes mathlib4#1664 008205aa645b3f194c1da47025c5f110c8406eab
 data.nat.fib: Yes mathlib4#1644 008205aa645b3f194c1da47025c5f110c8406eab
 data.nat.gcd.basic: Yes mathlib4#1183 a47cda9662ff3925c6df271090b5808adbca5b46
