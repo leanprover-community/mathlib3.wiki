@@ -549,10 +549,10 @@ algebra.covariant_and_contravariant:
     repo: leanprover-community/mathlib
 algebra.cubic_discriminant:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/CubicDiscriminant.lean
   mathlib4_pr: 3142
   ported: false
@@ -739,10 +739,10 @@ algebra.gcd_monoid.basic:
     repo: leanprover-community/mathlib
 algebra.gcd_monoid.div:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/GCDMonoid/Div.lean
   mathlib4_pr: 3143
   ported: false
@@ -2762,12 +2762,10 @@ analysis.constant_speed:
   ported: false
 analysis.convex.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Convex/Basic.lean
-  mathlib4_pr: 3061
+  mathlib4_pr: 3147
   ported: false
   source:
     commit: 9003f28797c0664a49e4179487267c494477d853
@@ -2797,7 +2795,15 @@ analysis.convex.function:
 analysis.convex.gauge:
   ported: false
 analysis.convex.hull:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Convex/Hull.lean
+  mathlib4_pr: 3147
   ported: false
+  source:
+    commit: a50170a88a47570ed186b809ca754110590f9476
+    repo: leanprover-community/mathlib
 analysis.convex.independent:
   ported: false
 analysis.convex.integral:
@@ -7194,8 +7200,8 @@ data.mllist:
     name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: E96E5B
-    name: awaiting-CI
+  - color: ffee44
+    name: awaiting-review
   mathlib4_file: Mathlib/Data/ListM.lean
   mathlib4_pr: 3119
   ported: false
