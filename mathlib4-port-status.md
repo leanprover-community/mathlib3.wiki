@@ -181,7 +181,7 @@ algebra.free_monoid.basic: Yes mathlib4#1443 657df4339ae6ceada048c8a2980fb10e393
 algebra.free_monoid.count: Yes mathlib4#1483 a2d2e18906e2b62627646b5d5be856e6a642062f
 algebra.free_non_unital_non_assoc_algebra: Yes mathlib4#2642 2f1a4aff21c9aadf7cfb96911734754d6c228029
 algebra.gcd_monoid.basic: Yes mathlib4#1135 550b58538991c8977703fdeb7c9d51a5aa27df11
-algebra.gcd_monoid.div: No mathlib4#3143 b537794f8409bc9598febb79cd510b1df5f4539d
+algebra.gcd_monoid.div: Yes mathlib4#3143 b537794f8409bc9598febb79cd510b1df5f4539d
 algebra.gcd_monoid.finset: Yes mathlib4#1612 9003f28797c0664a49e4179487267c494477d853
 algebra.gcd_monoid.integrally_closed: 'No'
 algebra.gcd_monoid.multiset: Yes mathlib4#1565 f694c7dead66f5d4c80f446c796a5aad14707f0e
@@ -609,7 +609,7 @@ analysis.complex.upper_half_plane.functions_bounded_at_infty: 'No'
 analysis.complex.upper_half_plane.metric: 'No'
 analysis.complex.upper_half_plane.topology: 'No'
 analysis.constant_speed: 'No'
-analysis.convex.basic: No mathlib4#3147 9003f28797c0664a49e4179487267c494477d853
+analysis.convex.basic: No mathlib4#3148 9003f28797c0664a49e4179487267c494477d853
 analysis.convex.between: 'No'
 analysis.convex.body: 'No'
 analysis.convex.caratheodory: 'No'
@@ -640,7 +640,7 @@ analysis.convex.slope: 'No'
 analysis.convex.specific_functions: 'No'
 analysis.convex.star: Yes mathlib4#3050 9003f28797c0664a49e4179487267c494477d853
 analysis.convex.stone_separation: 'No'
-analysis.convex.strict: 'No'
+analysis.convex.strict: No mathlib4#3148 84dc0bd6619acaea625086d6f53cb35cdd554219
 analysis.convex.strict_convex_between: 'No'
 analysis.convex.strict_convex_space: 'No'
 analysis.convex.topology: 'No'

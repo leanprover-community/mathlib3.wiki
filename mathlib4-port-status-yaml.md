@@ -733,14 +733,9 @@ algebra.gcd_monoid.basic:
     commit: 550b58538991c8977703fdeb7c9d51a5aa27df11
     repo: leanprover-community/mathlib
 algebra.gcd_monoid.div:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/GCDMonoid/Div.lean
   mathlib4_pr: 3143
-  ported: false
+  ported: true
   source:
     commit: b537794f8409bc9598febb79cd510b1df5f4539d
     repo: leanprover-community/mathlib
@@ -2760,7 +2755,7 @@ analysis.convex.basic:
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Convex/Basic.lean
-  mathlib4_pr: 3147
+  mathlib4_pr: 3148
   ported: false
   source:
     commit: 9003f28797c0664a49e4179487267c494477d853
@@ -2791,6 +2786,10 @@ analysis.convex.gauge:
   ported: false
 analysis.convex.hull:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Convex/Hull.lean
@@ -2844,7 +2843,15 @@ analysis.convex.star:
 analysis.convex.stone_separation:
   ported: false
 analysis.convex.strict:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Convex/Strict.lean
+  mathlib4_pr: 3148
   ported: false
+  source:
+    commit: 84dc0bd6619acaea625086d6f53cb35cdd554219
+    repo: leanprover-community/mathlib
 analysis.convex.strict_convex_between:
   ported: false
 analysis.convex.strict_convex_space:
