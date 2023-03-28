@@ -2327,14 +2327,9 @@ algebra.star.big_operators:
     commit: 008205aa645b3f194c1da47025c5f110c8406eab
     repo: leanprover-community/mathlib
 algebra.star.chsh:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Star/CHSH.lean
   mathlib4_pr: 3135
-  ported: false
+  ported: true
   source:
     commit: 468b141b14016d54b479eb7a0fff1e360b7e3cf6
     repo: leanprover-community/mathlib
