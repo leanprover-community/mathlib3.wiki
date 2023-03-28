@@ -308,7 +308,17 @@ algebra.category.Group.injective:
 algebra.category.Group.limits:
   ported: false
 algebra.category.Group.preadditive:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Category/GroupCat/Preadditive.lean
+  mathlib4_pr: 3144
   ported: false
+  source:
+    commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
+    repo: leanprover-community/mathlib
 algebra.category.Group.subobject:
   ported: false
 algebra.category.Group.zero:
