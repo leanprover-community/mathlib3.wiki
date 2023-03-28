@@ -7667,10 +7667,8 @@ data.nat.factorization.basic:
     repo: leanprover-community/mathlib
 data.nat.factorization.prime_pow:
   labels:
-  - color: cc317c
-    name: help wanted
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Nat/Factorization/PrimePow.lean
