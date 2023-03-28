@@ -536,7 +536,17 @@ algebra.covariant_and_contravariant:
     commit: 2258b40dacd2942571c8ce136215350c702dc78f
     repo: leanprover-community/mathlib
 algebra.cubic_discriminant:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/CubicDiscriminant.lean
+  mathlib4_pr: 3142
   ported: false
+  source:
+    commit: 930133160e24036d5242039fe4972407cd4f1222
+    repo: leanprover-community/mathlib
 algebra.direct_limit:
   ported: false
 algebra.direct_sum.algebra:
