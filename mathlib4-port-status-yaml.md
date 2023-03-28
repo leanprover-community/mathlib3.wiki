@@ -3382,10 +3382,10 @@ category_theory.adjunction.mates:
     repo: leanprover-community/mathlib
 category_theory.adjunction.opposites:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Adjunction/Opposites.lean
   mathlib4_pr: 2424
   ported: false
@@ -4494,8 +4494,8 @@ category_theory.linear.basic:
   mathlib4_pr: 2744
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3154
@@ -10312,8 +10312,8 @@ linear_algebra.finsupp:
   mathlib4_pr: 2277
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3154
