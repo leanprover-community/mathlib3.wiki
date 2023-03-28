@@ -2751,12 +2751,9 @@ analysis.complex.upper_half_plane.topology:
 analysis.constant_speed:
   ported: false
 analysis.convex.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Convex/Basic.lean
-  mathlib4_pr: 3148
-  ported: false
+  mathlib4_pr: 3061
+  ported: true
   source:
     commit: 9003f28797c0664a49e4179487267c494477d853
     repo: leanprover-community/mathlib

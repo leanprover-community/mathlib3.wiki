@@ -609,7 +609,7 @@ analysis.complex.upper_half_plane.functions_bounded_at_infty: 'No'
 analysis.complex.upper_half_plane.metric: 'No'
 analysis.complex.upper_half_plane.topology: 'No'
 analysis.constant_speed: 'No'
-analysis.convex.basic: No mathlib4#3148 9003f28797c0664a49e4179487267c494477d853
+analysis.convex.basic: Yes mathlib4#3061 9003f28797c0664a49e4179487267c494477d853
 analysis.convex.between: 'No'
 analysis.convex.body: 'No'
 analysis.convex.caratheodory: 'No'
