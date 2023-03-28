@@ -13663,7 +13663,17 @@ topology.fiber_bundle.basic:
     commit: be2c24f56783935652cefffb4bfca7e4b25d167e
     repo: leanprover-community/mathlib
 topology.fiber_bundle.constructions:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/FiberBundle/Constructions.lean
+  mathlib4_pr: 3145
   ported: false
+  source:
+    commit: be2c24f56783935652cefffb4bfca7e4b25d167e
+    repo: leanprover-community/mathlib
 topology.fiber_bundle.is_homeomorphic_trivial_bundle:
   mathlib4_file: Mathlib/Topology/FiberBundle/IsHomeomorphicTrivialBundle.lean
   mathlib4_pr: 2132
