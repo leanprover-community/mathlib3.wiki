@@ -7575,7 +7575,17 @@ data.nat.choose.dvd:
     commit: 966e0cf0685c9cedf8a3283ac69eef4d5f2eaca2
     repo: leanprover-community/mathlib
 data.nat.choose.factorization:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Nat/Choose/Factorization.lean
+  mathlib4_pr: 3158
   ported: false
+  source:
+    commit: dc9db541168768af03fe228703e758e649afdbfc
+    repo: leanprover-community/mathlib
 data.nat.choose.multinomial:
   labels:
   - color: cc317c
