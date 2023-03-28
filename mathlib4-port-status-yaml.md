@@ -655,16 +655,9 @@ algebra.field.defs:
 algebra.field.opposite:
   mathlib4_file: Mathlib/Algebra/Field/Opposite.lean
   mathlib4_pr: 1049
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3141
   ported: true
   source:
-    commit: acebd8d49928f6ed8920e502a6c90674e75bd441
+    commit: 76de8ae01554c3b37d66544866659ff174e66e1f
     repo: leanprover-community/mathlib
 algebra.field.power:
   mathlib4_file: Mathlib/Algebra/Field/Power.lean
@@ -829,16 +822,9 @@ algebra.group.inj_surj:
 algebra.group.opposite:
   mathlib4_file: Mathlib/Algebra/Group/Opposite.lean
   mathlib4_pr: 912
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3141
   ported: true
   source:
-    commit: acebd8d49928f6ed8920e502a6c90674e75bd441
+    commit: 76de8ae01554c3b37d66544866659ff174e66e1f
     repo: leanprover-community/mathlib
 algebra.group.order_synonym:
   mathlib4_file: Mathlib/Algebra/Group/OrderSynonym.lean
@@ -2184,16 +2170,9 @@ algebra.ring.comp_typeclasses:
 algebra.ring.defs:
   mathlib4_file: Mathlib/Algebra/Ring/Defs.lean
   mathlib4_pr: 655
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3141
   ported: true
   source:
-    commit: 314d3a578607dbd2eb2481ab15fceeb62b36cbdb
+    commit: 76de8ae01554c3b37d66544866659ff174e66e1f
     repo: leanprover-community/mathlib
 algebra.ring.divisibility:
   mathlib4_file: Mathlib/Algebra/Ring/Divisibility.lean
@@ -2233,16 +2212,9 @@ algebra.ring.inj_surj:
 algebra.ring.opposite:
   mathlib4_file: Mathlib/Algebra/Ring/Opposite.lean
   mathlib4_pr: 977
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3141
   ported: true
   source:
-    commit: acebd8d49928f6ed8920e502a6c90674e75bd441
+    commit: 76de8ae01554c3b37d66544866659ff174e66e1f
     repo: leanprover-community/mathlib
 algebra.ring.order_synonym:
   mathlib4_file: Mathlib/Algebra/Ring/OrderSynonym.lean
@@ -11725,16 +11697,9 @@ order.galois_connection:
 order.game_add:
   mathlib4_file: Mathlib/Order/GameAdd.lean
   mathlib4_pr: 645
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2532
   ported: true
   source:
-    commit: 6f870fad180eb0f5d8f1e4f385216c25513cb2f8
+    commit: fee218fb033b2fd390c447f8be27754bc9093be9
     repo: leanprover-community/mathlib
 order.grade:
   mathlib4_file: Mathlib/Order/Grade.lean
@@ -12034,12 +11999,6 @@ order.rel_iso.basic:
   mathlib4_file: Mathlib/Order/RelIso/Basic.lean
   mathlib4_pr: 772
   mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2532
   - labels:
     - color: e899cd
       name: WIP

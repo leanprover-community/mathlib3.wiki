@@ -172,7 +172,7 @@ algebra.euclidean_domain.defs: Yes mathlib4#871 f1a2caaf51ef593799107fe9a8d5e411
 algebra.euclidean_domain.instances: Yes mathlib4#959 e1bccd6e40ae78370f01659715d3c948716e3b7e
 algebra.field.basic: Yes mathlib4#975 05101c3df9d9cfe9430edc205860c79b6d660102
 algebra.field.defs: Yes mathlib4#668 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-algebra.field.opposite: Yes mathlib4#1049 acebd8d49928f6ed8920e502a6c90674e75bd441
+algebra.field.opposite: Yes mathlib4#1049 76de8ae01554c3b37d66544866659ff174e66e1f
 algebra.field.power: Yes mathlib4#1305 1e05171a5e8cf18d98d9cf7b207540acb044acae
 algebra.field.ulift: Yes mathlib4#2911 13e18cfa070ea337ea960176414f5ae3a1534aae
 algebra.free: Yes mathlib4#1353 6d0adfa76594f304b4650d098273d4366edeb61b
@@ -196,7 +196,7 @@ algebra.group.conj_finite: Yes mathlib4#1737 1126441d6bccf98c81214a0780c73d499f6
 algebra.group.defs: Yes mathlib4#4 2e0975f6a25dd3fbfb9e41556a77f075f6269748
 algebra.group.ext: Yes mathlib4#850 e574b1a4e891376b0ef974b926da39e05da12a06
 algebra.group.inj_surj: Yes mathlib4#707 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
-algebra.group.opposite: Yes mathlib4#912 acebd8d49928f6ed8920e502a6c90674e75bd441
+algebra.group.opposite: Yes mathlib4#912 76de8ae01554c3b37d66544866659ff174e66e1f
 algebra.group.order_synonym: Yes mathlib4#651 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 algebra.group.pi: Yes mathlib4#1088 b3f25363ae62cb169e72cd6b8b1ac97bacf21ca7
 algebra.group.prod: Yes mathlib4#968 cf9386b56953fb40904843af98b7a80757bbe7f9
@@ -425,13 +425,13 @@ algebra.ring.basic: Yes mathlib4#4 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
 algebra.ring.boolean_ring: No mathlib4#2104 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 algebra.ring.commute: Yes mathlib4#759 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 algebra.ring.comp_typeclasses: Yes mathlib4#1226 207cfac9fcd06138865b5d04f7091e46d9320432
-algebra.ring.defs: Yes mathlib4#655 314d3a578607dbd2eb2481ab15fceeb62b36cbdb
+algebra.ring.defs: Yes mathlib4#655 76de8ae01554c3b37d66544866659ff174e66e1f
 algebra.ring.divisibility: Yes mathlib4#864 f1a2caaf51ef593799107fe9a8d5e411599f3996
 algebra.ring.equiv: Yes mathlib4#1077 a59dad53320b73ef180174aae867addd707ef00e
 algebra.ring.fin: Yes mathlib4#1800 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 algebra.ring.idempotents: Yes mathlib4#918 655994e298904d7e5bbd1e18c95defd7b543eb94
 algebra.ring.inj_surj: Yes mathlib4#734 a148d797a1094ab554ad4183a4ad6f130358ef64
-algebra.ring.opposite: Yes mathlib4#977 acebd8d49928f6ed8920e502a6c90674e75bd441
+algebra.ring.opposite: Yes mathlib4#977 76de8ae01554c3b37d66544866659ff174e66e1f
 algebra.ring.order_synonym: Yes mathlib4#671 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 algebra.ring.pi: Yes mathlib4#1151 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 algebra.ring.prod: Yes mathlib4#1229 207cfac9fcd06138865b5d04f7091e46d9320432
@@ -2427,7 +2427,7 @@ order.filter.ultrafilter: Yes mathlib4#1814 8631e2d5ea77f6c13054d9151d82b8306968
 order.filter.zero_and_bounded_at_filter: 'No'
 order.fixed_points: Yes mathlib4#1174 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 order.galois_connection: Yes mathlib4#1099 c5c7e2760814660967bc27f0de95d190a22297f3
-order.game_add: Yes mathlib4#645 6f870fad180eb0f5d8f1e4f385216c25513cb2f8
+order.game_add: Yes mathlib4#645 fee218fb033b2fd390c447f8be27754bc9093be9
 order.grade: Yes mathlib4#1594 9003f28797c0664a49e4179487267c494477d853
 order.height: No mathlib4#2186 dde670c9a3f503647fd5bfdf1037bad526d3397a
 order.heyting.basic: Yes mathlib4#793 4e42a9d0a79d151ee359c270e498b1a00cc6fa4e
