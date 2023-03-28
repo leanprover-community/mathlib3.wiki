@@ -4494,16 +4494,9 @@ category_theory.limits.yoneda:
 category_theory.linear.basic:
   mathlib4_file: Mathlib/CategoryTheory/Linear/Basic.lean
   mathlib4_pr: 2744
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3154
   ported: true
   source:
-    commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
+    commit: 3dec44d0b621a174c56e994da4aae15ba60110a2
     repo: leanprover-community/mathlib
 category_theory.linear.functor_category:
   mathlib4_file: Mathlib/CategoryTheory/Linear/FunctorCategory.lean
@@ -10312,16 +10305,9 @@ linear_algebra.finrank:
 linear_algebra.finsupp:
   mathlib4_file: Mathlib/LinearAlgebra/Finsupp.lean
   mathlib4_pr: 2277
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3154
   ported: true
   source:
-    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    commit: 3dec44d0b621a174c56e994da4aae15ba60110a2
     repo: leanprover-community/mathlib
 linear_algebra.finsupp_vector_space:
   ported: false

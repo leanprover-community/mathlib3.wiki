@@ -1022,7 +1022,7 @@ category_theory.limits.small_complete: Yes mathlib4#2731 70fd9563a21e7b963887c93
 category_theory.limits.types: Yes mathlib4#2712 4aa2a2e17940311e47007f087c9df229e7f12942
 category_theory.limits.unit: Yes mathlib4#2597 c85d2ff93210de84373ab4c9c6dba2b78494961e
 category_theory.limits.yoneda: Yes mathlib4#2381 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
-category_theory.linear.basic: Yes mathlib4#2744 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
+category_theory.linear.basic: Yes mathlib4#2744 3dec44d0b621a174c56e994da4aae15ba60110a2
 category_theory.linear.functor_category: Yes mathlib4#2793 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.linear.linear_functor: Yes mathlib4#2814 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.linear.yoneda: 'No'
@@ -2029,7 +2029,7 @@ linear_algebra.exterior_algebra.grading: 'No'
 linear_algebra.exterior_algebra.of_alternating: 'No'
 linear_algebra.finite_dimensional: 'No'
 linear_algebra.finrank: 'No'
-linear_algebra.finsupp: Yes mathlib4#2277 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+linear_algebra.finsupp: Yes mathlib4#2277 3dec44d0b621a174c56e994da4aae15ba60110a2
 linear_algebra.finsupp_vector_space: 'No'
 linear_algebra.free_algebra: 'No'
 linear_algebra.free_module.basic: 'No'
