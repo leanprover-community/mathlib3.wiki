@@ -2516,6 +2516,8 @@ algebraic_topology.alternating_face_map_complex:
   ported: false
 algebraic_topology.cech_nerve:
   ported: false
+algebraic_topology.dold_kan.compatibility:
+  ported: false
 algebraic_topology.dold_kan.decomposition:
   ported: false
 algebraic_topology.dold_kan.degeneracies:
