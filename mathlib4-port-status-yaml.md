@@ -12776,8 +12776,8 @@ ring_theory.polynomial.tower:
     repo: leanprover-community/mathlib
 ring_theory.polynomial.vieta:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: cc317c
+    name: help wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Polynomial/Vieta.lean
