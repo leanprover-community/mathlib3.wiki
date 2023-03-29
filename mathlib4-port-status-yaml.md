@@ -2343,6 +2343,13 @@ algebra.star.free:
 algebra.star.module:
   mathlib4_file: Mathlib/Algebra/Star/Module.lean
   mathlib4_pr: 2441
+  mathlib4_sync_prs:
+  - labels:
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3159
   ported: true
   source:
     commit: 30413fc89f202a090a54d78e540963ed3de0056e
