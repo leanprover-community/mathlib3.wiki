@@ -2767,14 +2767,9 @@ analysis.convex.exposed:
 analysis.convex.extrema:
   ported: false
 analysis.convex.extreme:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Convex/Extreme.lean
   mathlib4_pr: 3167
-  ported: false
+  ported: true
   source:
     commit: c5773405394e073885e2a144c9ca14637e8eb963
     repo: leanprover-community/mathlib
@@ -3526,8 +3521,8 @@ category_theory.category.Rel:
     repo: leanprover-community/mathlib
 category_theory.category.Twop:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Category/TwoP.lean
@@ -13400,10 +13395,8 @@ topology.algebra.order.upper_lower:
     repo: leanprover-community/mathlib
 topology.algebra.polynomial:
   labels:
-  - color: cc317c
-    name: help wanted
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/Algebra/Polynomial.lean
