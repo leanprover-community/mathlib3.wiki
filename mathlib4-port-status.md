@@ -1263,7 +1263,7 @@ data.W.basic: Yes mathlib4#1743 2445c98ae4b87eabebdde552593519b9b6dc350c
 data.W.cardinal: Yes mathlib4#2465 6eeb941cf39066417a09b1bbc6e74761cadfcb1a
 data.W.constructions: Yes mathlib4#1961 861a26926586cd46ff80264d121cdb6fa0e35cc1
 data.analysis.filter: Yes mathlib4#1918 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-data.analysis.topology: Yes mathlib4#2399 28aa996fc6fb4317f0083c4e6daf79878d81be33
+data.analysis.topology: Yes mathlib4#2399 55d771df074d0dd020139ee1cd4b95521422df9f
 data.array.lemmas: No mathlib4#2194 dde670c9a3f503647fd5bfdf1037bad526d3397a
 data.bitvec.basic: No mathlib4#2179 d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
 data.bitvec.core: Yes mathlib4#1731 1126441d6bccf98c81214a0780c73d499f6721fe
@@ -2827,9 +2827,9 @@ topology.category.TopCommRing: 'No'
 topology.category.UniformSpace: 'No'
 topology.compact_open: Yes mathlib4#2123 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.connected: Yes mathlib4#1934 d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
-topology.constructions: Yes mathlib4#1906 0c1f285a9f6e608ae2bdffa3f993eafb01eba829
+topology.constructions: Yes mathlib4#1906 55d771df074d0dd020139ee1cd4b95521422df9f
 topology.continuous_function.algebra: 'No'
-topology.continuous_function.basic: Yes mathlib4#2053 6efec6bb9fcaed3cf1baaddb2eaadd8a2a06679c
+topology.continuous_function.basic: Yes mathlib4#2053 55d771df074d0dd020139ee1cd4b95521422df9f
 topology.continuous_function.bounded: 'No'
 topology.continuous_function.cocompact_map: Yes mathlib4#2130 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 topology.continuous_function.compact: 'No'
@@ -2842,7 +2842,7 @@ topology.continuous_function.t0_sierpinski: Yes mathlib4#2240 dc6c365e751e34d100
 topology.continuous_function.units: 'No'
 topology.continuous_function.weierstrass: 'No'
 topology.continuous_function.zero_at_infty: 'No'
-topology.continuous_on: Yes mathlib4#1907 bcfa726826abd57587355b4b5b7e78ad6527b7e4
+topology.continuous_on: Yes mathlib4#1907 55d771df074d0dd020139ee1cd4b95521422df9f
 topology.covering: Yes mathlib4#3031 b8c810e2aac4a30bf8cda1e1c38d4f2e6065b2e7
 topology.dense_embedding: Yes mathlib4#2003 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 topology.discrete_quotient: Yes mathlib4#2157 d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
@@ -2885,7 +2885,7 @@ topology.local_extr: Yes mathlib4#1909 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.local_homeomorph: Yes mathlib4#2231 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.locally_constant.algebra: Yes mathlib4#2592 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.locally_constant.basic: Yes mathlib4#2141 0a0ec35061ed9960bf0e7ffb0335f44447b58977
-topology.locally_finite: Yes mathlib4#1877 f2ce6086713c78a7f880485f7917ea547a215982
+topology.locally_finite: Yes mathlib4#1877 55d771df074d0dd020139ee1cd4b95521422df9f
 topology.maps: Yes mathlib4#1873 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.metric_space.algebra: Yes mathlib4#2660 14d34b71b6d896b6e5f1ba2ec9124b9cd1f90fca
 topology.metric_space.antilipschitz: Yes mathlib4#2635 97f079b7e89566de3a1143f887713667328c38ba
@@ -2964,7 +2964,7 @@ topology.shrinking_lemma: Yes mathlib4#2068 4c19a16e4b705bf135cf9a80ac18fcc99c43
 topology.sober: Yes mathlib4#2134 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 topology.spectral.hom: Yes mathlib4#2127 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.stone_cech: Yes mathlib4#2147 0a0ec35061ed9960bf0e7ffb0335f44447b58977
-topology.subset_properties: Yes mathlib4#1913 59694bd07f0a39c5beccba34bd9f413a160782bf
+topology.subset_properties: Yes mathlib4#1913 55d771df074d0dd020139ee1cd4b95521422df9f
 topology.support: Yes mathlib4#2002 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 topology.tactic: Yes mathlib4#2481 79abf670d5f946912964c232736e97a761f29ebb Contains
   the `continuity` tactic, which is now in `Tactic.Continuity`

@@ -5735,16 +5735,9 @@ data.analysis.filter:
 data.analysis.topology:
   mathlib4_file: Mathlib/Data/Analysis/Topology.lean
   mathlib4_pr: 2399
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3101
   ported: true
   source:
-    commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
+    commit: 55d771df074d0dd020139ee1cd4b95521422df9f
     repo: leanprover-community/mathlib
 data.array.lemmas:
   labels:
@@ -8623,6 +8616,8 @@ data.seq.seq:
   comment:
     message: merge mathlib#18284 first
   labels:
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Seq/Seq.lean
@@ -13495,13 +13490,6 @@ topology.bases:
 topology.basic:
   mathlib4_file: Mathlib/Topology/Basic.lean
   mathlib4_pr: 1826
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3101
   ported: true
   source:
     commit: 88b8a77d63a702923d9bee05e9e454ebc22aa766
@@ -13595,32 +13583,18 @@ topology.connected:
 topology.constructions:
   mathlib4_file: Mathlib/Topology/Constructions.lean
   mathlib4_pr: 1906
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3101
   ported: true
   source:
-    commit: 0c1f285a9f6e608ae2bdffa3f993eafb01eba829
+    commit: 55d771df074d0dd020139ee1cd4b95521422df9f
     repo: leanprover-community/mathlib
 topology.continuous_function.algebra:
   ported: false
 topology.continuous_function.basic:
   mathlib4_file: Mathlib/Topology/ContinuousFunction/Basic.lean
   mathlib4_pr: 2053
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3101
   ported: true
   source:
-    commit: 6efec6bb9fcaed3cf1baaddb2eaadd8a2a06679c
+    commit: 55d771df074d0dd020139ee1cd4b95521422df9f
     repo: leanprover-community/mathlib
 topology.continuous_function.bounded:
   ported: false
@@ -13664,16 +13638,9 @@ topology.continuous_function.zero_at_infty:
 topology.continuous_on:
   mathlib4_file: Mathlib/Topology/ContinuousOn.lean
   mathlib4_pr: 1907
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3101
   ported: true
   source:
-    commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
+    commit: 55d771df074d0dd020139ee1cd4b95521422df9f
     repo: leanprover-community/mathlib
 topology.covering:
   mathlib4_file: Mathlib/Topology/Covering.lean
@@ -13919,16 +13886,9 @@ topology.locally_constant.basic:
 topology.locally_finite:
   mathlib4_file: Mathlib/Topology/LocallyFinite.lean
   mathlib4_pr: 1877
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3101
   ported: true
   source:
-    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    commit: 55d771df074d0dd020139ee1cd4b95521422df9f
     repo: leanprover-community/mathlib
 topology.maps:
   mathlib4_file: Mathlib/Topology/Maps.lean
@@ -14299,16 +14259,9 @@ topology.stone_cech:
 topology.subset_properties:
   mathlib4_file: Mathlib/Topology/SubsetProperties.lean
   mathlib4_pr: 1913
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3101
   ported: true
   source:
-    commit: 59694bd07f0a39c5beccba34bd9f413a160782bf
+    commit: 55d771df074d0dd020139ee1cd4b95521422df9f
     repo: leanprover-community/mathlib
 topology.support:
   mathlib4_file: Mathlib/Topology/Support.lean
