@@ -2804,8 +2804,6 @@ analysis.convex.function:
     name: WIP
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Convex/Function.lean
   mathlib4_pr: 3152
   ported: false
@@ -6672,6 +6670,8 @@ data.int.basic:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3136
@@ -6812,6 +6812,8 @@ data.int.order.basic:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3136
@@ -6937,6 +6939,8 @@ data.list.cycle:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3136
@@ -8186,6 +8190,8 @@ data.polynomial.degree.lemmas:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3136
@@ -8235,6 +8241,8 @@ data.polynomial.eval:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3136
@@ -12825,8 +12833,8 @@ ring_theory.polynomial.tower:
     repo: leanprover-community/mathlib
 ring_theory.polynomial.vieta:
   labels:
-  - color: cc317c
-    name: help wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Polynomial/Vieta.lean
