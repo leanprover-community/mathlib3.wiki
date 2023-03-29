@@ -356,7 +356,7 @@ algebra.order.group.units: Yes mathlib4#898 a95b16cbade0f938fc24abd05412bde1e84b
 algebra.order.group.with_top: Yes mathlib4#946 f178c0e25af359f6cbc72a96a243efd3b12423a3
 algebra.order.hom.basic: Yes mathlib4#627 28aa996fc6fb4317f0083c4e6daf79878d81be33
 algebra.order.hom.monoid: Yes mathlib4#944 3342d1b2178381196f818146ff79bc0e7ccd9e2d
-algebra.order.hom.ring: Yes mathlib4#1482 a2d2e18906e2b62627646b5d5be856e6a642062f
+algebra.order.hom.ring: Yes mathlib4#1482 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 algebra.order.interval: 'No'
 algebra.order.invertible: Yes mathlib4#1006 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 algebra.order.kleene: Yes mathlib4#2164 98e83c3d541c77cdb7da20d79611a780ff8e7d90
@@ -2319,7 +2319,7 @@ number_theory.liouville.liouville_with: 'No'
 number_theory.liouville.measure: 'No'
 number_theory.liouville.residual: 'No'
 number_theory.lucas_lehmer: No mathlib4#2988 10b4e499f43088dd3bb7b5796184ad5216648ab1
-number_theory.lucas_primality: 'No'
+number_theory.lucas_primality: No mathlib4#3166 70fd9563a21e7b963887c9360bd29b2393e6225a
 number_theory.modular: 'No'
 number_theory.modular_forms.basic: 'No'
 number_theory.modular_forms.congruence_subgroups: 'No'

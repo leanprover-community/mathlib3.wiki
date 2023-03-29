@@ -1703,16 +1703,9 @@ algebra.order.hom.monoid:
 algebra.order.hom.ring:
   mathlib4_file: Mathlib/Algebra/Order/Hom/Ring.lean
   mathlib4_pr: 1482
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3153
   ported: true
   source:
-    commit: a2d2e18906e2b62627646b5d5be856e6a642062f
+    commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
     repo: leanprover-community/mathlib
 algebra.order.interval:
   ported: false
@@ -11193,7 +11186,17 @@ number_theory.lucas_lehmer:
     commit: 10b4e499f43088dd3bb7b5796184ad5216648ab1
     repo: leanprover-community/mathlib
 number_theory.lucas_primality:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/NumberTheory/LucasPrimality.lean
+  mathlib4_pr: 3166
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 number_theory.modular:
   ported: false
 number_theory.modular_forms.basic:
