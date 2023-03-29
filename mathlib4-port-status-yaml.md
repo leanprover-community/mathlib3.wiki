@@ -12580,14 +12580,9 @@ ring_theory.localization.inv_submonoid:
 ring_theory.localization.localization_localization:
   ported: false
 ring_theory.localization.module:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Localization/Module.lean
   mathlib4_pr: 3129
-  ported: false
+  ported: true
   source:
     commit: 2e59a6de168f95d16b16d217b808a36290398c0a
     repo: leanprover-community/mathlib
@@ -13407,6 +13402,8 @@ topology.algebra.order.upper_lower:
     repo: leanprover-community/mathlib
 topology.algebra.polynomial:
   labels:
+  - color: cc317c
+    name: help wanted
   - color: e899cd
     name: WIP
   - color: 006B75
