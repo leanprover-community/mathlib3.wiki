@@ -2788,7 +2788,7 @@ topology.algebra.order.monotone_convergence: Yes mathlib4#2097 4c19a16e4b705bf13
 topology.algebra.order.proj_Icc: Yes mathlib4#2115 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.order.t5: Yes mathlib4#2102 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.order.upper_lower: Yes mathlib4#2503 992efbda6f85a5c9074375d3c7cb9764c64d8f72
-topology.algebra.polynomial: 'No'
+topology.algebra.polynomial: No mathlib4#3168 565eb991e264d0db702722b4bde52ee5173c9950
 topology.algebra.ring.basic: Yes mathlib4#2614 9a59dcb7a2d06bf55da57b9030169219980660cd
 topology.algebra.ring.ideal: Yes mathlib4#2754 9a59dcb7a2d06bf55da57b9030169219980660cd
 topology.algebra.semigroup: Yes mathlib4#2080 4c19a16e4b705bf135cf9a80ac18fcc99c438514
