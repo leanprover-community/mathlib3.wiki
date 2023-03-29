@@ -1641,7 +1641,7 @@ data.polynomial.mirror: Yes mathlib4#3130 2196ab363eb097c008d4497125e0dde23fb36d
 data.polynomial.module: 'No'
 data.polynomial.monic: Yes mathlib4#2745 cbdf7b565832144d024caa5a550117c6df0204a5
 data.polynomial.monomial: Yes mathlib4#2623 220f71ba506c8958c9b41bd82226b3d06b0991e8
-data.polynomial.partial_fractions: No mathlib4#3133 6e70e0d419bf686784937d64ed4bfde866ff229e
+data.polynomial.partial_fractions: Yes mathlib4#3133 6e70e0d419bf686784937d64ed4bfde866ff229e
 data.polynomial.reverse: Yes mathlib4#2729 44de64f183393284a16016dfb2a48ac97382f2bd
 data.polynomial.ring_division: Yes mathlib4#3029 517cc149e0b515d2893baa376226ed10feb319c7
 data.polynomial.splits: Yes mathlib4#3107 f694c7dead66f5d4c80f446c796a5aad14707f0e

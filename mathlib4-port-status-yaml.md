@@ -7654,8 +7654,8 @@ data.nat.fib:
   mathlib4_pr: 1644
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3150
@@ -8252,14 +8252,9 @@ data.polynomial.monomial:
     commit: 220f71ba506c8958c9b41bd82226b3d06b0991e8
     repo: leanprover-community/mathlib
 data.polynomial.partial_fractions:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Polynomial/PartialFractions.lean
   mathlib4_pr: 3133
-  ported: false
+  ported: true
   source:
     commit: 6e70e0d419bf686784937d64ed4bfde866ff229e
     repo: leanprover-community/mathlib
