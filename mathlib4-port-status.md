@@ -859,7 +859,7 @@ category_theory.category.PartialFun: 'No'
 category_theory.category.Pointed: Yes mathlib4#2864 c8ab806ef73c20cab1d87b5157e43a82c205f28e
 category_theory.category.Quiv: Yes mathlib4#2865 350a381705199e9a070f84e98e803c3c25a97a4c
 category_theory.category.Rel: Yes mathlib4#822 afad8e438d03f9d89da2914aa06cb4964ba87a18
-category_theory.category.Twop: 'No'
+category_theory.category.Twop: No mathlib4#3169 c8ab806ef73c20cab1d87b5157e43a82c205f28e
 category_theory.category.basic: Yes mathlib4#749 8350c34a64b9bc3fc64335df8006bffcadc7baa6
 category_theory.category.galois_connection: Yes mathlib4#2440 d82b87871d9a274884dff5263fa4f5d93bcce1d6
 category_theory.category.pairwise: Yes mathlib4#2534 d82b87871d9a274884dff5263fa4f5d93bcce1d6
@@ -1637,7 +1637,7 @@ data.polynomial.inductions: Yes mathlib4#2747 57e09a1296bfb4330ddf6624f1028ba186
 data.polynomial.integral_normalization: Yes mathlib4#2833 6f401acf4faec3ab9ab13a42789c4f68064a61cd
 data.polynomial.laurent: No mathlib4#2953 831c494092374cfe9f50591ed0ac81a25efc5b86
 data.polynomial.lifts: Yes mathlib4#2835 63417e01fbc711beaf25fa73b6edb395c0cfddd0
-data.polynomial.mirror: No mathlib4#3130 2196ab363eb097c008d4497125e0dde23fb36db2
+data.polynomial.mirror: Yes mathlib4#3130 2196ab363eb097c008d4497125e0dde23fb36db2
 data.polynomial.module: 'No'
 data.polynomial.monic: Yes mathlib4#2745 cbdf7b565832144d024caa5a550117c6df0204a5
 data.polynomial.monomial: Yes mathlib4#2623 220f71ba506c8958c9b41bd82226b3d06b0991e8

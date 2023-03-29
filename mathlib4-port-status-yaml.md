@@ -3525,7 +3525,17 @@ category_theory.category.Rel:
     commit: afad8e438d03f9d89da2914aa06cb4964ba87a18
     repo: leanprover-community/mathlib
 category_theory.category.Twop:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Category/Twop.lean
+  mathlib4_pr: 3169
   ported: false
+  source:
+    commit: c8ab806ef73c20cab1d87b5157e43a82c205f28e
+    repo: leanprover-community/mathlib
 category_theory.category.basic:
   mathlib4_file: Mathlib/CategoryTheory/Category/Basic.lean
   mathlib4_pr: 749
@@ -8219,14 +8229,9 @@ data.polynomial.lifts:
     commit: 63417e01fbc711beaf25fa73b6edb395c0cfddd0
     repo: leanprover-community/mathlib
 data.polynomial.mirror:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Polynomial/Mirror.lean
   mathlib4_pr: 3130
-  ported: false
+  ported: true
   source:
     commit: 2196ab363eb097c008d4497125e0dde23fb36db2
     repo: leanprover-community/mathlib
@@ -8248,10 +8253,10 @@ data.polynomial.monomial:
     repo: leanprover-community/mathlib
 data.polynomial.partial_fractions:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Polynomial/PartialFractions.lean
   mathlib4_pr: 3133
   ported: false
