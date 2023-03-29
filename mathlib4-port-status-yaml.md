@@ -154,13 +154,6 @@ algebra.algebraic_card:
 algebra.associated:
   mathlib4_file: Mathlib/Algebra/Associated.lean
   mathlib4_pr: 1098
-  mathlib4_sync_prs:
-  - labels:
-    - color: e899cd
-      name: WIP
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 1559
   ported: true
   source:
     commit: 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
@@ -5958,13 +5951,6 @@ data.fin.basic:
       to mathlib3 (https://github.com/leanprover-community/mathlib/pull/18107)
   mathlib4_file: Mathlib/Data/Fin/Basic.lean
   mathlib4_pr: 84
-  mathlib4_sync_prs:
-  - labels:
-    - color: e899cd
-      name: WIP
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 1559
   ported: true
   source:
     commit: 008af8bb14b3ebef7e04ec3b0d63b947dee4d26a
@@ -11306,13 +11292,6 @@ number_theory.zsqrtd.to_real:
 order.antichain:
   mathlib4_file: Mathlib/Order/Antichain.lean
   mathlib4_pr: 1206
-  mathlib4_sync_prs:
-  - labels:
-    - color: e899cd
-      name: WIP
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 1559
   ported: true
   source:
     commit: c227d107bbada5d0d9d20287e3282c0a7f1651a0
@@ -11320,13 +11299,6 @@ order.antichain:
 order.antisymmetrization:
   mathlib4_file: Mathlib/Order/Antisymmetrization.lean
   mathlib4_pr: 876
-  mathlib4_sync_prs:
-  - labels:
-    - color: e899cd
-      name: WIP
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 1559
   ported: true
   source:
     commit: f1a2caaf51ef593799107fe9a8d5e411599f3996
@@ -11856,13 +11828,6 @@ order.ideal:
 order.initial_seg:
   mathlib4_file: Mathlib/Order/InitialSeg.lean
   mathlib4_pr: 1012
-  mathlib4_sync_prs:
-  - labels:
-    - color: e899cd
-      name: WIP
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 1559
   ported: true
   source:
     commit: 8da9e30545433fdd8fe55a0d3da208e5d9263f03
@@ -12057,13 +12022,6 @@ order.rel_classes:
 order.rel_iso.basic:
   mathlib4_file: Mathlib/Order/RelIso/Basic.lean
   mathlib4_pr: 772
-  mathlib4_sync_prs:
-  - labels:
-    - color: e899cd
-      name: WIP
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 1559
   ported: true
   source:
     commit: 76171581280d5b5d1e2d1f4f37e5420357bdc636
@@ -13392,10 +13350,10 @@ topology.algebra.order.upper_lower:
     repo: leanprover-community/mathlib
 topology.algebra.polynomial:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Algebra/Polynomial.lean
   mathlib4_pr: 3168
   ported: false
