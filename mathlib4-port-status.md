@@ -135,7 +135,7 @@ algebra.char_p.invertible: Yes mathlib4#2855 70fd9563a21e7b963887c9360bd29b2393e
 algebra.char_p.local_ring: 'No'
 algebra.char_p.mixed_char_zero: 'No'
 algebra.char_p.pi: Yes mathlib4#2874 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
-algebra.char_p.quotient: No mathlib4#3131 85e3c05a94b27c84dc6f234cf88326d5e0096ec3
+algebra.char_p.quotient: Yes mathlib4#3131 85e3c05a94b27c84dc6f234cf88326d5e0096ec3
 algebra.char_p.subring: Yes mathlib4#2876 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
 algebra.char_p.two: Yes mathlib4#2873 7f1ba1a333d66eed531ecb4092493cd1b6715450
 algebra.char_zero.defs: Yes mathlib4#661 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
@@ -450,7 +450,7 @@ algebra.star.module: Yes mathlib4#2441 30413fc89f202a090a54d78e540963ed3de0056e
 algebra.star.pi: Yes mathlib4#1432 9abfa6f0727d5adc99067e325e15d1a9de17fd8e
 algebra.star.pointwise: Yes mathlib4#1749 30413fc89f202a090a54d78e540963ed3de0056e
 algebra.star.prod: Yes mathlib4#1434 9abfa6f0727d5adc99067e325e15d1a9de17fd8e
-algebra.star.self_adjoint: Yes mathlib4#1860 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
+algebra.star.self_adjoint: Yes mathlib4#1860 9abfa6f0727d5adc99067e325e15d1a9de17fd8e
 algebra.star.star_alg_hom: Yes mathlib4#2603 35882ddc66524b6980532a123a4ad4166db34c81
 algebra.star.subalgebra: Yes mathlib4#2819 160ef3e338a2a4f21a280e4c152d4016156e516d
 algebra.star.unitary: Yes mathlib4#1436 247a102b14f3cebfee126293341af5f6bed00237
@@ -1619,7 +1619,7 @@ data.polynomial.cancel_leads: Yes mathlib4#2730 70fd9563a21e7b963887c9360bd29b23
   Relies on `compute_degree_le` tactic which is not yet implemented
 data.polynomial.cardinal: Yes mathlib4#2627 62c0a4ef1441edb463095ea02a06e87f3dfe135c
 data.polynomial.coeff: Yes mathlib4#2624 fa256f00ce018e7b40e1dc756e403c86680bf448
-data.polynomial.degree.card_pow_degree: No mathlib4#3134 85d9f2189d9489f9983c0d01536575b0233bd305
+data.polynomial.degree.card_pow_degree: Yes mathlib4#3134 85d9f2189d9489f9983c0d01536575b0233bd305
 data.polynomial.degree.definitions: Yes mathlib4#2631 808ea4ebfabeb599f21ec4ae87d6dc969597887f
 data.polynomial.degree.lemmas: Yes mathlib4#2723 728baa2f54e6062c5879a3e397ac6bac323e506f
 data.polynomial.degree.trailing_degree: Yes mathlib4#2722 302eab4f46abb63de520828de78c04cb0f9b5836
@@ -2646,7 +2646,7 @@ ring_theory.polynomial.rational_root: 'No'
 ring_theory.polynomial.scale_roots: Yes mathlib4#2841 40ac1b258344e0c2b4568dc37bfad937ec35a727
 ring_theory.polynomial.selmer: 'No'
 ring_theory.polynomial.tower: Yes mathlib4#2840 bb168510ef455e9280a152e7f31673cabd3d7496
-ring_theory.polynomial.vieta: No mathlib4#3137 f694c7dead66f5d4c80f446c796a5aad14707f0e
+ring_theory.polynomial.vieta: Yes mathlib4#3137 f694c7dead66f5d4c80f446c796a5aad14707f0e
 ring_theory.polynomial_algebra: 'No'
 ring_theory.power_basis: 'No'
 ring_theory.power_series.basic: 'No'

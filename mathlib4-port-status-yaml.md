@@ -460,14 +460,9 @@ algebra.char_p.pi:
     commit: 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
     repo: leanprover-community/mathlib
 algebra.char_p.quotient:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/CharP/Quotient.lean
   mathlib4_pr: 3131
-  ported: false
+  ported: true
   source:
     commit: 85e3c05a94b27c84dc6f234cf88326d5e0096ec3
     repo: leanprover-community/mathlib
@@ -2037,8 +2032,6 @@ algebra.order.to_interval_mod:
   labels:
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Algebra/Order/ToIntervalMod.lean
   mathlib4_pr: 2148
   ported: false
@@ -2352,13 +2345,6 @@ algebra.star.free:
 algebra.star.module:
   mathlib4_file: Mathlib/Algebra/Star/Module.lean
   mathlib4_pr: 2441
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3159
   ported: true
   source:
     commit: 30413fc89f202a090a54d78e540963ed3de0056e
@@ -2394,15 +2380,9 @@ algebra.star.self_adjoint:
     - color: D4C5F9
       name: mathlib3-pair
     num: 2719
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3159
   ported: true
   source:
-    commit: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
+    commit: 9abfa6f0727d5adc99067e325e15d1a9de17fd8e
     repo: leanprover-community/mathlib
 algebra.star.star_alg_hom:
   mathlib4_file: Mathlib/Algebra/Star/StarAlgHom.lean
@@ -8118,14 +8098,9 @@ data.polynomial.coeff:
     commit: fa256f00ce018e7b40e1dc756e403c86680bf448
     repo: leanprover-community/mathlib
 data.polynomial.degree.card_pow_degree:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Polynomial/Degree/CardPowDegree.lean
   mathlib4_pr: 3134
-  ported: false
+  ported: true
   source:
     commit: 85d9f2189d9489f9983c0d01536575b0233bd305
     repo: leanprover-community/mathlib
@@ -12786,14 +12761,9 @@ ring_theory.polynomial.tower:
     commit: bb168510ef455e9280a152e7f31673cabd3d7496
     repo: leanprover-community/mathlib
 ring_theory.polynomial.vieta:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Polynomial/Vieta.lean
   mathlib4_pr: 3137
-  ported: false
+  ported: true
   source:
     commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
     repo: leanprover-community/mathlib
