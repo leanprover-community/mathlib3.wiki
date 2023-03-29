@@ -2319,7 +2319,7 @@ number_theory.liouville.liouville_with: 'No'
 number_theory.liouville.measure: 'No'
 number_theory.liouville.residual: 'No'
 number_theory.lucas_lehmer: No mathlib4#2988 10b4e499f43088dd3bb7b5796184ad5216648ab1
-number_theory.lucas_primality: No mathlib4#3166 70fd9563a21e7b963887c9360bd29b2393e6225a
+number_theory.lucas_primality: Yes mathlib4#3166 70fd9563a21e7b963887c9360bd29b2393e6225a
 number_theory.modular: 'No'
 number_theory.modular_forms.basic: 'No'
 number_theory.modular_forms.congruence_subgroups: 'No'
