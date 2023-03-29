@@ -1775,8 +1775,8 @@ algebra.order.monoid.canonical.defs:
   mathlib4_pr: 778
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3163
@@ -1803,8 +1803,8 @@ algebra.order.monoid.min_max:
   mathlib4_pr: 763
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3163
@@ -7856,10 +7856,10 @@ data.nat.succ_pred:
     repo: leanprover-community/mathlib
 data.nat.totient:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Nat/Totient.lean
   mathlib4_pr: 3156
   ported: false
@@ -11385,8 +11385,8 @@ order.basic:
   mathlib4_pr: 348
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3163
