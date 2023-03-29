@@ -2378,6 +2378,12 @@ algebra.star.self_adjoint:
     - color: D4C5F9
       name: mathlib3-pair
     num: 2719
+  - labels:
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3159
   ported: true
   source:
     commit: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
