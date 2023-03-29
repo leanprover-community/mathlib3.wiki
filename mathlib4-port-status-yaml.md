@@ -7655,8 +7655,8 @@ data.nat.fib:
   mathlib4_pr: 1644
   mathlib4_sync_prs:
   - labels:
-    - color: f9d0c4
-      name: awaiting-author
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 3150
