@@ -6663,7 +6663,7 @@ data.int.basic:
   mathlib4_pr: 23
   ported: true
   source:
-    commit: 2196ab363eb097c008d4497125e0dde23fb36db2
+    commit: 728baa2f54e6062c5879a3e397ac6bac323e506f
     repo: leanprover-community/mathlib
 data.int.bitwise:
   mathlib4_file: Mathlib/Data/Int/Bitwise.lean
@@ -6796,7 +6796,7 @@ data.int.order.basic:
   mathlib4_pr: 584
   ported: true
   source:
-    commit: bd835ef554f37ef9b804f0903089211f89cb370b
+    commit: 728baa2f54e6062c5879a3e397ac6bac323e506f
     repo: leanprover-community/mathlib
 data.int.order.lemmas:
   mathlib4_file: Mathlib/Data/Int/Order/Lemmas.lean
@@ -6914,7 +6914,7 @@ data.list.cycle:
   mathlib4_pr: 1642
   ported: true
   source:
-    commit: 008205aa645b3f194c1da47025c5f110c8406eab
+    commit: 728baa2f54e6062c5879a3e397ac6bac323e506f
     repo: leanprover-community/mathlib
 data.list.dedup:
   mathlib4_file: Mathlib/Data/List/Dedup.lean
@@ -8156,7 +8156,7 @@ data.polynomial.degree.lemmas:
   mathlib4_pr: 2723
   ported: true
   source:
-    commit: 302eab4f46abb63de520828de78c04cb0f9b5836
+    commit: 728baa2f54e6062c5879a3e397ac6bac323e506f
     repo: leanprover-community/mathlib
 data.polynomial.degree.trailing_degree:
   mathlib4_file: Mathlib/Data/Polynomial/Degree/TrailingDegree.lean
@@ -8198,7 +8198,7 @@ data.polynomial.eval:
   mathlib4_pr: 2645
   ported: true
   source:
-    commit: e064a7bf82ad94c3c17b5128bbd860d1ec34874e
+    commit: 728baa2f54e6062c5879a3e397ac6bac323e506f
     repo: leanprover-community/mathlib
 data.polynomial.expand:
   ported: false

@@ -1397,7 +1397,7 @@ data.hash_map: 'No'
 data.holor: Yes mathlib4#1669 509de852e1de55e1efa8eacfa11df0823f26f226
 data.int.absolute_value: Yes mathlib4#1289 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
 data.int.associated: Yes mathlib4#1195 207cfac9fcd06138865b5d04f7091e46d9320432
-data.int.basic: Yes mathlib4#23 2196ab363eb097c008d4497125e0dde23fb36db2
+data.int.basic: Yes mathlib4#23 728baa2f54e6062c5879a3e397ac6bac323e506f
 data.int.bitwise: Yes mathlib4#1159 0743cc5d9d86bcd1bba10f480e948a257d65056f
 data.int.cast.basic: Yes mathlib4#641 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 data.int.cast.defs: Yes mathlib4#507 acebd8d49928f6ed8920e502a6c90674e75bd441
@@ -1416,7 +1416,7 @@ data.int.lemmas: Yes mathlib4#1271 09597669f02422ed388036273d8848119699c22f
 data.int.log: Yes mathlib4#1793 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 data.int.modeq: Yes mathlib4#1285 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
 data.int.nat_prime: Yes mathlib4#1264 422e70f7ce183d2900c586a8cda8381e788a0c62
-data.int.order.basic: Yes mathlib4#584 bd835ef554f37ef9b804f0903089211f89cb370b
+data.int.order.basic: Yes mathlib4#584 728baa2f54e6062c5879a3e397ac6bac323e506f
 data.int.order.lemmas: Yes mathlib4#1002 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 data.int.order.units: Yes mathlib4#1082 d012cd09a9b256d870751284dd6a29882b0be105
 data.int.parity: Yes mathlib4#1836 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
@@ -1435,7 +1435,7 @@ data.list.big_operators.basic: Yes mathlib4#1380 6c5f73fd6f6cc83122788a80a27cdd5
 data.list.big_operators.lemmas: Yes mathlib4#1423 f694c7dead66f5d4c80f446c796a5aad14707f0e
 data.list.chain: Yes mathlib4#433 dd71334db81d0bd444af1ee339a29298bef40734
 data.list.count: Yes mathlib4#1410 47adfab39a11a072db552f47594bf8ed2cf8a722
-data.list.cycle: Yes mathlib4#1642 008205aa645b3f194c1da47025c5f110c8406eab
+data.list.cycle: Yes mathlib4#1642 728baa2f54e6062c5879a3e397ac6bac323e506f
 data.list.dedup: Yes mathlib4#1460 f694c7dead66f5d4c80f446c796a5aad14707f0e
 data.list.defs: Yes mathlib4#112 1fc36cc9c8264e6e81253f88be7fb2cb6c92d76a
 data.list.destutter: Yes mathlib4#1466 7b78d1776212a91ecc94cf601f83bdcc46b04213
@@ -1621,13 +1621,13 @@ data.polynomial.cardinal: Yes mathlib4#2627 62c0a4ef1441edb463095ea02a06e87f3dfe
 data.polynomial.coeff: Yes mathlib4#2624 fa256f00ce018e7b40e1dc756e403c86680bf448
 data.polynomial.degree.card_pow_degree: No mathlib4#3134 85d9f2189d9489f9983c0d01536575b0233bd305
 data.polynomial.degree.definitions: Yes mathlib4#2631 808ea4ebfabeb599f21ec4ae87d6dc969597887f
-data.polynomial.degree.lemmas: Yes mathlib4#2723 302eab4f46abb63de520828de78c04cb0f9b5836
+data.polynomial.degree.lemmas: Yes mathlib4#2723 728baa2f54e6062c5879a3e397ac6bac323e506f
 data.polynomial.degree.trailing_degree: Yes mathlib4#2722 302eab4f46abb63de520828de78c04cb0f9b5836
 data.polynomial.denoms_clearable: Yes mathlib4#2978 85d9f2189d9489f9983c0d01536575b0233bd305
 data.polynomial.derivative: Yes mathlib4#2725 bbeb185db4ccee8ed07dc48449414ebfa39cb821
 data.polynomial.div: Yes mathlib4#2975 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 data.polynomial.erase_lead: Yes mathlib4#2721 fa256f00ce018e7b40e1dc756e403c86680bf448
-data.polynomial.eval: Yes mathlib4#2645 e064a7bf82ad94c3c17b5128bbd860d1ec34874e
+data.polynomial.eval: Yes mathlib4#2645 728baa2f54e6062c5879a3e397ac6bac323e506f
 data.polynomial.expand: 'No'
 data.polynomial.field_division: Yes mathlib4#3057 bbeb185db4ccee8ed07dc48449414ebfa39cb821
 data.polynomial.hasse_deriv: Yes mathlib4#2842 a148d797a1094ab554ad4183a4ad6f130358ef64
