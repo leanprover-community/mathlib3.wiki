@@ -11505,6 +11505,13 @@ order.compare:
 order.complete_boolean_algebra:
   mathlib4_file: Mathlib/Order/CompleteBooleanAlgebra.lean
   mathlib4_pr: 1107
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3164
   ported: true
   source:
     commit: c5c7e2760814660967bc27f0de95d190a22297f3
@@ -11845,6 +11852,13 @@ order.hom.bounded:
 order.hom.complete_lattice:
   mathlib4_file: Mathlib/Order/Hom/CompleteLattice.lean
   mathlib4_pr: 2054
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3164
   ported: true
   source:
     commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
