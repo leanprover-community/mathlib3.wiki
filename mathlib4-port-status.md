@@ -365,10 +365,10 @@ algebra.order.module: Yes mathlib4#1573 9003f28797c0664a49e4179487267c494477d853
 algebra.order.monoid.basic: Yes mathlib4#872 9b2660e1b25419042c8da10bf411aa3c67f14383
 algebra.order.monoid.cancel.basic: Yes mathlib4#883 f1a2caaf51ef593799107fe9a8d5e411599f3996
 algebra.order.monoid.cancel.defs: Yes mathlib4#774 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-algebra.order.monoid.canonical.defs: Yes mathlib4#778 70d50ecfd4900dd6d328da39ab7ebd516abe4025
+algebra.order.monoid.canonical.defs: Yes mathlib4#778 de87d5053a9fe5cbde723172c0fb7e27e7436473
 algebra.order.monoid.defs: Yes mathlib4#771 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 algebra.order.monoid.lemmas: Yes mathlib4#608 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
-algebra.order.monoid.min_max: Yes mathlib4#763 70d50ecfd4900dd6d328da39ab7ebd516abe4025
+algebra.order.monoid.min_max: Yes mathlib4#763 de87d5053a9fe5cbde723172c0fb7e27e7436473
 algebra.order.monoid.nat_cast: Yes mathlib4#893 07fee0ca54c320250c98bacf31ca5f288b2bcbe2
 algebra.order.monoid.order_dual: Yes mathlib4#786 2258b40dacd2942571c8ce136215350c702dc78f
 algebra.order.monoid.prod: Yes mathlib4#987 2258b40dacd2942571c8ce136215350c702dc78f
@@ -2357,7 +2357,7 @@ order.antichain: Yes mathlib4#1206 c227d107bbada5d0d9d20287e3282c0a7f1651a0
 order.antisymmetrization: Yes mathlib4#876 f1a2caaf51ef593799107fe9a8d5e411599f3996
 order.atoms: Yes mathlib4#1257 422e70f7ce183d2900c586a8cda8381e788a0c62
 order.atoms.finite: Yes mathlib4#1756 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
-order.basic: Yes mathlib4#348 1f0096e6caa61e9c849ec2adbd227e960e9dff58
+order.basic: Yes mathlib4#348 de87d5053a9fe5cbde723172c0fb7e27e7436473
 order.boolean_algebra: Yes mathlib4#794 bc7d81beddb3d6c66f71449c5bc76c38cb77cf9e
 order.bounded: Yes mathlib4#1042 aba57d4d3dae35460225919dcd82fe91355162f9
 order.bounded_order: Yes mathlib4#697 70d50ecfd4900dd6d328da39ab7ebd516abe4025
