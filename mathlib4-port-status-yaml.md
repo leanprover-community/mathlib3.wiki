@@ -2767,7 +2767,17 @@ analysis.convex.exposed:
 analysis.convex.extrema:
   ported: false
 analysis.convex.extreme:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Convex/Extreme.lean
+  mathlib4_pr: 3167
   ported: false
+  source:
+    commit: c5773405394e073885e2a144c9ca14637e8eb963
+    repo: leanprover-community/mathlib
 analysis.convex.function:
   labels:
   - color: e899cd
