@@ -4683,8 +4683,8 @@ category_theory.monoidal.tor:
   ported: false
 category_theory.monoidal.transport:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Transport.lean
@@ -7588,10 +7588,10 @@ data.nat.choose.dvd:
     repo: leanprover-community/mathlib
 data.nat.choose.factorization:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Nat/Choose/Factorization.lean
   mathlib4_pr: 3158
   ported: false
@@ -7684,10 +7684,10 @@ data.nat.factorization.basic:
     repo: leanprover-community/mathlib
 data.nat.factorization.prime_pow:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Nat/Factorization/PrimePow.lean
   mathlib4_pr: 3157
   ported: false
