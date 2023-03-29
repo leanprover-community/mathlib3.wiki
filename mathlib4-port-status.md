@@ -1581,7 +1581,7 @@ data.nat.sqrt: Yes mathlib4#1142 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 data.nat.sqrt_norm_num: No meta code, do not port directly, instead rewrite the tactic
 data.nat.squarefree: 'No'
 data.nat.succ_pred: Yes mathlib4#1480 a2d2e18906e2b62627646b5d5be856e6a642062f
-data.nat.totient: No mathlib4#3156 5cc2dfdd3e92f340411acea4427d701dc7ed26f8
+data.nat.totient: Yes mathlib4#3156 5cc2dfdd3e92f340411acea4427d701dc7ed26f8
 data.nat.units: Yes mathlib4#805 2258b40dacd2942571c8ce136215350c702dc78f
 data.nat.upto: Yes mathlib4#1020 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 data.nat.with_bot: Yes mathlib4#1255 966e0cf0685c9cedf8a3283ac69eef4d5f2eaca2

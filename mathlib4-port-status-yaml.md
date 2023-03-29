@@ -461,10 +461,10 @@ algebra.char_p.pi:
     repo: leanprover-community/mathlib
 algebra.char_p.quotient:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/CharP/Quotient.lean
   mathlib4_pr: 3131
   ported: false
@@ -2354,8 +2354,8 @@ algebra.star.module:
   mathlib4_pr: 2441
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3159
@@ -2395,8 +2395,8 @@ algebra.star.self_adjoint:
       name: mathlib3-pair
     num: 2719
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3159
@@ -7855,14 +7855,9 @@ data.nat.succ_pred:
     commit: a2d2e18906e2b62627646b5d5be856e6a642062f
     repo: leanprover-community/mathlib
 data.nat.totient:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Nat/Totient.lean
   mathlib4_pr: 3156
-  ported: false
+  ported: true
   source:
     commit: 5cc2dfdd3e92f340411acea4427d701dc7ed26f8
     repo: leanprover-community/mathlib
@@ -8124,10 +8119,10 @@ data.polynomial.coeff:
     repo: leanprover-community/mathlib
 data.polynomial.degree.card_pow_degree:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Polynomial/Degree/CardPowDegree.lean
   mathlib4_pr: 3134
   ported: false
@@ -11507,8 +11502,8 @@ order.complete_boolean_algebra:
   mathlib4_pr: 1107
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: f9d0c4
+      name: awaiting-author
     - color: D4C5F9
       name: mathlib3-pair
     num: 3164
@@ -11854,8 +11849,8 @@ order.hom.complete_lattice:
   mathlib4_pr: 2054
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: f9d0c4
+      name: awaiting-author
     - color: D4C5F9
       name: mathlib3-pair
     num: 3164
@@ -12792,10 +12787,10 @@ ring_theory.polynomial.tower:
     repo: leanprover-community/mathlib
 ring_theory.polynomial.vieta:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Polynomial/Vieta.lean
   mathlib4_pr: 3137
   ported: false
