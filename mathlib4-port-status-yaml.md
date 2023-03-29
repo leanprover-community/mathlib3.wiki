@@ -13349,14 +13349,9 @@ topology.algebra.order.upper_lower:
     commit: 992efbda6f85a5c9074375d3c7cb9764c64d8f72
     repo: leanprover-community/mathlib
 topology.algebra.polynomial:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Algebra/Polynomial.lean
   mathlib4_pr: 3168
-  ported: false
+  ported: true
   source:
     commit: 565eb991e264d0db702722b4bde52ee5173c9950
     repo: leanprover-community/mathlib
