@@ -1773,6 +1773,13 @@ algebra.order.monoid.cancel.defs:
 algebra.order.monoid.canonical.defs:
   mathlib4_file: Mathlib/Algebra/Order/Monoid/Canonical/Defs.lean
   mathlib4_pr: 778
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3163
   ported: true
   source:
     commit: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
@@ -1794,6 +1801,13 @@ algebra.order.monoid.lemmas:
 algebra.order.monoid.min_max:
   mathlib4_file: Mathlib/Algebra/Order/Monoid/MinMax.lean
   mathlib4_pr: 763
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3163
   ported: true
   source:
     commit: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
@@ -11369,6 +11383,13 @@ order.atoms.finite:
 order.basic:
   mathlib4_file: Mathlib/Order/Basic.lean
   mathlib4_pr: 348
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3163
   ported: true
   source:
     commit: 1f0096e6caa61e9c849ec2adbd227e960e9dff58
