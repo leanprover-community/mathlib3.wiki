@@ -1108,7 +1108,7 @@ category_theory.products.basic: Yes mathlib4#2211 dc6c365e751e34d100e80fe6e314c3
 category_theory.products.bifunctor: Yes mathlib4#2239 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.punit: Yes mathlib4#2367 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 category_theory.quotient: Yes mathlib4#2339 740acc0e6f9adf4423f92a485d0456fc271482da
-category_theory.shift: No mathlib4#3072 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
+category_theory.shift.basic: 'No'
 category_theory.sigma.basic: Yes mathlib4#1147 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 category_theory.simple: 'No'
 category_theory.single_obj: Yes mathlib4#3021 56adee5b5eef9e734d82272918300fca4f3e7cef
@@ -1881,7 +1881,6 @@ geometry.manifold.metrizable: 'No'
 geometry.manifold.mfderiv: 'No'
 geometry.manifold.partition_of_unity: 'No'
 geometry.manifold.smooth_manifold_with_corners: 'No'
-geometry.manifold.tangent_bundle: 'No'
 geometry.manifold.vector_bundle.basic: 'No'
 geometry.manifold.vector_bundle.fiberwise_linear: 'No'
 geometry.manifold.vector_bundle.pullback: 'No'
@@ -2364,22 +2363,22 @@ order.bounded: Yes mathlib4#1042 aba57d4d3dae35460225919dcd82fe91355162f9
 order.bounded_order: Yes mathlib4#697 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 order.bounds.basic: Yes mathlib4#1040 3310acfa9787aa171db6d4cba3945f6f275fe9f2
 order.bounds.order_iso: Yes mathlib4#1063 a59dad53320b73ef180174aae867addd707ef00e
+order.category.BddDistLat: 'No'
+order.category.BddLat: 'No'
+order.category.BddOrd: 'No'
 order.category.BoolAlg: 'No'
-order.category.BoundedDistribLattice: 'No'
-order.category.BoundedLattice: 'No'
-order.category.BoundedOrder: 'No'
-order.category.CompleteLattice: 'No'
-order.category.DistribLattice: 'No'
+order.category.CompleteLat: 'No'
+order.category.DistLat: 'No'
 order.category.FinBoolAlg: 'No'
-order.category.FinPartialOrder: 'No'
-order.category.Frame: 'No'
+order.category.FinPartOrd: 'No'
+order.category.Frm: 'No'
 order.category.HeytAlg: 'No'
-order.category.Lattice: 'No'
-order.category.LinearOrder: 'No'
+order.category.Lat: 'No'
+order.category.LinOrd: 'No'
 order.category.NonemptyFinLinOrd: 'No'
-order.category.PartialOrder: 'No'
-order.category.Preorder: No Wait for the rename in mathlib3#18657
-order.category.Semilattice: 'No'
+order.category.PartOrd: 'No'
+order.category.Preord: 'No'
+order.category.Semilat: 'No'
 order.category.omega_complete_partial_order: 'No'
 order.chain: Yes mathlib4#1205 c227d107bbada5d0d9d20287e3282c0a7f1651a0
 order.circular: Yes mathlib4#1489 a2d2e18906e2b62627646b5d5be856e6a642062f waiting
@@ -2484,6 +2483,7 @@ order.symm_diff: Yes mathlib4#842 6eb334bd8f3433d5b08ba156b8ec3e6af47e1904
 order.synonym: Yes mathlib4#562 c4658a649d216f57e99621708b09dcb3dcccbd23
 order.upper_lower.basic: Yes mathlib4#1978 e9ce88cd0d54891c714c604076084f763dd480ed
 order.upper_lower.hom: Yes mathlib4#2154 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+order.upper_lower.locally_finite: 'No'
 order.well_founded: Yes mathlib4#970 1c521b4fb909320eca16b2bb6f8b5b0490b1cb5e
 order.well_founded_set: Yes mathlib4#1975 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 order.with_bot: Yes mathlib4#777 0111834459f5d7400215223ea95ae38a1265a907

@@ -4863,18 +4863,8 @@ category_theory.quotient:
   source:
     commit: 740acc0e6f9adf4423f92a485d0456fc271482da
     repo: leanprover-community/mathlib
-category_theory.shift:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/CategoryTheory/Shift/Basic.lean
-  mathlib4_pr: 3072
+category_theory.shift.basic:
   ported: false
-  source:
-    commit: 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
-    repo: leanprover-community/mathlib
 category_theory.sigma.basic:
   mathlib4_file: Mathlib/CategoryTheory/Sigma/Basic.lean
   mathlib4_pr: 1147
@@ -9507,8 +9497,6 @@ geometry.manifold.partition_of_unity:
   ported: false
 geometry.manifold.smooth_manifold_with_corners:
   ported: false
-geometry.manifold.tangent_bundle:
-  ported: false
 geometry.manifold.vector_bundle.basic:
   ported: false
 geometry.manifold.vector_bundle.fiberwise_linear:
@@ -11424,39 +11412,37 @@ order.bounds.order_iso:
   source:
     commit: a59dad53320b73ef180174aae867addd707ef00e
     repo: leanprover-community/mathlib
+order.category.BddDistLat:
+  ported: false
+order.category.BddLat:
+  ported: false
+order.category.BddOrd:
+  ported: false
 order.category.BoolAlg:
   ported: false
-order.category.BoundedDistribLattice:
+order.category.CompleteLat:
   ported: false
-order.category.BoundedLattice:
-  ported: false
-order.category.BoundedOrder:
-  ported: false
-order.category.CompleteLattice:
-  ported: false
-order.category.DistribLattice:
+order.category.DistLat:
   ported: false
 order.category.FinBoolAlg:
   ported: false
-order.category.FinPartialOrder:
+order.category.FinPartOrd:
   ported: false
-order.category.Frame:
+order.category.Frm:
   ported: false
 order.category.HeytAlg:
   ported: false
-order.category.Lattice:
+order.category.Lat:
   ported: false
-order.category.LinearOrder:
+order.category.LinOrd:
   ported: false
 order.category.NonemptyFinLinOrd:
   ported: false
-order.category.PartialOrder:
+order.category.PartOrd:
   ported: false
-order.category.Preorder:
-  comment:
-    message: Wait for the rename in mathlib3#18657
+order.category.Preord:
   ported: false
-order.category.Semilattice:
+order.category.Semilat:
   ported: false
 order.category.omega_complete_partial_order:
   ported: false
@@ -12180,6 +12166,8 @@ order.upper_lower.hom:
   source:
     commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
     repo: leanprover-community/mathlib
+order.upper_lower.locally_finite:
+  ported: false
 order.well_founded:
   mathlib4_file: Mathlib/Order/WellFounded.lean
   mathlib4_pr: 970
