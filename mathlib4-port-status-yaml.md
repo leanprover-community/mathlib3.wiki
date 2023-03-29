@@ -3530,7 +3530,7 @@ category_theory.category.Twop:
     name: awaiting-author
   - color: 006B75
     name: mathlib-port
-  mathlib4_file: Mathlib/CategoryTheory/Category/Twop.lean
+  mathlib4_file: Mathlib/CategoryTheory/Category/TwoP.lean
   mathlib4_pr: 3169
   ported: false
   source:
@@ -4677,14 +4677,9 @@ category_theory.monoidal.subcategory:
 category_theory.monoidal.tor:
   ported: false
 category_theory.monoidal.transport:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Transport.lean
   mathlib4_pr: 3151
-  ported: false
+  ported: true
   source:
     commit: 31529827d0f68d1fbd429edc393a928f677f4aba
     repo: leanprover-community/mathlib
@@ -13052,7 +13047,19 @@ set_theory.ordinal.natural_ops:
     commit: 740acc0e6f9adf4423f92a485d0456fc271482da
     repo: leanprover-community/mathlib
 set_theory.ordinal.notation:
+  labels:
+  - color: cc317c
+    name: help wanted
+  - color: c5c5c5
+    name: please-adopt
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/SetTheory/Ordinal/Notation.lean
+  mathlib4_pr: 2470
   ported: false
+  source:
+    commit: b67044ba53af18680e1dd246861d9584e968495d
+    repo: leanprover-community/mathlib
 set_theory.ordinal.principal:
   mathlib4_file: Mathlib/SetTheory/Ordinal/Principal.lean
   mathlib4_pr: 2442
