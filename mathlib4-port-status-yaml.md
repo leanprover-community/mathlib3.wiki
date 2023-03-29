@@ -308,14 +308,9 @@ algebra.category.Group.injective:
 algebra.category.Group.limits:
   ported: false
 algebra.category.Group.preadditive:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/GroupCat/Preadditive.lean
   mathlib4_pr: 3144
-  ported: false
+  ported: true
   source:
     commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
     repo: leanprover-community/mathlib
