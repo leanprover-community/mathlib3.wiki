@@ -2082,8 +2082,8 @@ algebra.quadratic_discriminant:
   mathlib4_pr: 2964
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3174
@@ -9114,6 +9114,13 @@ data.two_pointing:
 data.typevec:
   mathlib4_file: Mathlib/Data/TypeVec.lean
   mathlib4_pr: 891
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3177
   ported: true
   source:
     commit: 39af7d3bf61a98e928812dbc3e16f4ea8b795ca3
