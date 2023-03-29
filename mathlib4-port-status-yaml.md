@@ -3530,10 +3530,10 @@ category_theory.category.Rel:
     repo: leanprover-community/mathlib
 category_theory.category.Twop:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Category/TwoP.lean
   mathlib4_pr: 3169
   ported: false
