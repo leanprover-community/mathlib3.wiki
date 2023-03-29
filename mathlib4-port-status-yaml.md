@@ -10352,8 +10352,8 @@ linear_algebra.matrix.zpow:
   ported: false
 linear_algebra.multilinear.basic:
   labels:
-  - color: cc317c
-    name: help wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Multilinear/Basic.lean
@@ -11159,10 +11159,10 @@ number_theory.lucas_lehmer:
     repo: leanprover-community/mathlib
 number_theory.lucas_primality:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/LucasPrimality.lean
   mathlib4_pr: 3166
   ported: false
