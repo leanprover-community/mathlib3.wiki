@@ -2080,6 +2080,13 @@ algebra.punit_instances:
 algebra.quadratic_discriminant:
   mathlib4_file: Mathlib/Algebra/QuadraticDiscriminant.lean
   mathlib4_pr: 2964
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3174
   ported: true
   source:
     commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
@@ -13441,6 +13448,13 @@ topology.bases:
 topology.basic:
   mathlib4_file: Mathlib/Topology/Basic.lean
   mathlib4_pr: 1826
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3173
   ported: true
   source:
     commit: 88b8a77d63a702923d9bee05e9e454ebc22aa766
