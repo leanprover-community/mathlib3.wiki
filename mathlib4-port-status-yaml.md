@@ -2345,6 +2345,8 @@ algebra.star.module:
   mathlib4_pr: 2441
   mathlib4_sync_prs:
   - labels:
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
@@ -2386,6 +2388,8 @@ algebra.star.self_adjoint:
       name: mathlib3-pair
     num: 2719
   - labels:
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
