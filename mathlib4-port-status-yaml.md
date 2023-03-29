@@ -12642,6 +12642,8 @@ ring_theory.mv_polynomial.tower:
   source:
     commit: bb168510ef455e9280a152e7f31673cabd3d7496
     repo: leanprover-community/mathlib
+ring_theory.mv_polynomial.weighted_homogeneous:
+  ported: false
 ring_theory.nakayama:
   ported: false
 ring_theory.nilpotent:
