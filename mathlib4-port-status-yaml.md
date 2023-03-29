@@ -11483,8 +11483,10 @@ order.complete_boolean_algebra:
   mathlib4_pr: 1107
   mathlib4_sync_prs:
   - labels:
-    - color: f9d0c4
-      name: awaiting-author
+    - color: 1d76db
+      name: blocked-by-other-PR
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 3164
@@ -11830,8 +11832,10 @@ order.hom.complete_lattice:
   mathlib4_pr: 2054
   mathlib4_sync_prs:
   - labels:
-    - color: f9d0c4
-      name: awaiting-author
+    - color: 1d76db
+      name: blocked-by-other-PR
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 3164
@@ -13088,7 +13092,17 @@ set_theory.surreal.basic:
 set_theory.surreal.dyadic:
   ported: false
 set_theory.zfc.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/SetTheory/Zfc/Basic.lean
+  mathlib4_pr: 3165
   ported: false
+  source:
+    commit: ef5f2ce93dd79b7fb184018b6f48132a10c764e7
+    repo: leanprover-community/mathlib
 set_theory.zfc.ordinal:
   ported: false
 testing.slim_check.functions:
