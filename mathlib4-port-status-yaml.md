@@ -8220,10 +8220,10 @@ data.polynomial.lifts:
     repo: leanprover-community/mathlib
 data.polynomial.mirror:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Polynomial/Mirror.lean
   mathlib4_pr: 3130
   ported: false
@@ -12581,10 +12581,10 @@ ring_theory.localization.localization_localization:
   ported: false
 ring_theory.localization.module:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Localization/Module.lean
   mathlib4_pr: 3129
   ported: false
