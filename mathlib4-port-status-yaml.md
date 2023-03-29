@@ -3377,6 +3377,13 @@ category_theory.adjunction.mates:
 category_theory.adjunction.opposites:
   mathlib4_file: Mathlib/CategoryTheory/Adjunction/Opposites.lean
   mathlib4_pr: 2424
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3176
   ported: true
   source:
     commit: f3ee4628e2dc737653af924c41fa681abc2a4f4a
@@ -7142,7 +7149,8 @@ data.list.zip:
     repo: leanprover-community/mathlib
 data.matrix.basic:
   comment:
-    message: Likely to be annoying without leanprover/lean4#2042
+    message: Likely to be annoying without leanprover/lean4#2042. It would be best
+      to wait for mathlib3#18696.
   labels:
   - color: cc317c
     name: help wanted
