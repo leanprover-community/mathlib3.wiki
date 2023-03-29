@@ -5519,8 +5519,6 @@ computability.regular_expressions:
     name: help wanted
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Computability/RegularExpressions.lean
   mathlib4_pr: 2306
   ported: false
@@ -8601,17 +8599,7 @@ data.seq.parallel:
 data.seq.seq:
   comment:
     message: merge mathlib#18284 first
-  labels:
-  - color: f9d0c4
-    name: awaiting-author
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/Data/Seq/Seq.lean
-  mathlib4_pr: 1808
   ported: false
-  source:
-    commit: 8631e2d5ea77f6c13054d9151d82b83069680cb1
-    repo: leanprover-community/mathlib
 data.seq.wseq:
   ported: false
 data.set.Union_lift:
