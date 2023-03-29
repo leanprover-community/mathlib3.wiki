@@ -6661,15 +6661,6 @@ data.int.associated:
 data.int.basic:
   mathlib4_file: Mathlib/Data/Int/Basic.lean
   mathlib4_pr: 23
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3136
   ported: true
   source:
     commit: 2196ab363eb097c008d4497125e0dde23fb36db2
@@ -6803,15 +6794,6 @@ data.int.nat_prime:
 data.int.order.basic:
   mathlib4_file: Mathlib/Data/Int/Order/Basic.lean
   mathlib4_pr: 584
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3136
   ported: true
   source:
     commit: bd835ef554f37ef9b804f0903089211f89cb370b
@@ -6930,15 +6912,6 @@ data.list.count:
 data.list.cycle:
   mathlib4_file: Mathlib/Data/List/Cycle.lean
   mathlib4_pr: 1642
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3136
   ported: true
   source:
     commit: 008205aa645b3f194c1da47025c5f110c8406eab
@@ -8181,15 +8154,6 @@ data.polynomial.degree.definitions:
 data.polynomial.degree.lemmas:
   mathlib4_file: Mathlib/Data/Polynomial/Degree/Lemmas.lean
   mathlib4_pr: 2723
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3136
   ported: true
   source:
     commit: 302eab4f46abb63de520828de78c04cb0f9b5836
@@ -8232,15 +8196,6 @@ data.polynomial.erase_lead:
 data.polynomial.eval:
   mathlib4_file: Mathlib/Data/Polynomial/Eval.lean
   mathlib4_pr: 2645
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3136
   ported: true
   source:
     commit: e064a7bf82ad94c3c17b5128bbd860d1ec34874e
