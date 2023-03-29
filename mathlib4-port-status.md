@@ -1554,7 +1554,7 @@ data.nat.factorial.cast: Yes mathlib4#2801 d50b12ae8e2bd910d08a94823976adae98257
 data.nat.factorization.basic: Yes mathlib4#3043 f694c7dead66f5d4c80f446c796a5aad14707f0e
 data.nat.factorization.prime_pow: Yes mathlib4#3157 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
 data.nat.factors: Yes mathlib4#1664 008205aa645b3f194c1da47025c5f110c8406eab
-data.nat.fib: Yes mathlib4#1644 008205aa645b3f194c1da47025c5f110c8406eab
+data.nat.fib: Yes mathlib4#1644 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 data.nat.gcd.basic: Yes mathlib4#1183 a47cda9662ff3925c6df271090b5808adbca5b46
 data.nat.gcd.big_operators: Yes mathlib4#1649 008205aa645b3f194c1da47025c5f110c8406eab
 data.nat.hyperoperation: Yes mathlib4#1882 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
@@ -2250,7 +2250,7 @@ measure_theory.measure.measure_space_def: 'No'
 measure_theory.measure.mutually_singular: 'No'
 measure_theory.measure.null_measurable: 'No'
 measure_theory.measure.open_pos: 'No'
-measure_theory.measure.outer_measure: 'No'
+measure_theory.measure.outer_measure: No mathlib4#3170 32253a1a1071173b33dc7d6a218cf722c6feb514
 measure_theory.measure.portmanteau: 'No'
 measure_theory.measure.probability_measure: 'No'
 measure_theory.measure.regular: 'No'
@@ -2723,7 +2723,7 @@ set_theory.ordinal.cantor_normal_form: Yes mathlib4#2471 f1e061e3caef3022f0daa99
 set_theory.ordinal.exponential: Yes mathlib4#2330 b67044ba53af18680e1dd246861d9584e968495d
 set_theory.ordinal.fixed_point: Yes mathlib4#2416 0dd4319a17376eda5763cd0a7e0d35bbaaa50e83
 set_theory.ordinal.natural_ops: Yes mathlib4#2353 740acc0e6f9adf4423f92a485d0456fc271482da
-set_theory.ordinal.notation: No mathlib4#2470 b67044ba53af18680e1dd246861d9584e968495d
+set_theory.ordinal.notation: 'No'
 set_theory.ordinal.principal: Yes mathlib4#2442 9b2660e1b25419042c8da10bf411aa3c67f14383
 set_theory.ordinal.topology: Yes mathlib4#2342 740acc0e6f9adf4423f92a485d0456fc271482da
 set_theory.surreal.basic: 'No'

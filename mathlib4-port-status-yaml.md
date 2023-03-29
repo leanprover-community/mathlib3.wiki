@@ -2768,10 +2768,10 @@ analysis.convex.extrema:
   ported: false
 analysis.convex.extreme:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Convex/Extreme.lean
   mathlib4_pr: 3167
   ported: false
@@ -7652,16 +7652,9 @@ data.nat.factors:
 data.nat.fib:
   mathlib4_file: Mathlib/Data/Nat/Fib.lean
   mathlib4_pr: 1644
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3150
   ported: true
   source:
-    commit: 008205aa645b3f194c1da47025c5f110c8406eab
+    commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
     repo: leanprover-community/mathlib
 data.nat.gcd.basic:
   mathlib4_file: Mathlib/Data/Nat/GCD/Basic.lean
@@ -10977,7 +10970,17 @@ measure_theory.measure.null_measurable:
 measure_theory.measure.open_pos:
   ported: false
 measure_theory.measure.outer_measure:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/MeasureTheory/Measure/OuterMeasure.lean
+  mathlib4_pr: 3170
   ported: false
+  source:
+    commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
+    repo: leanprover-community/mathlib
 measure_theory.measure.portmanteau:
   ported: false
 measure_theory.measure.probability_measure:
@@ -13049,19 +13052,7 @@ set_theory.ordinal.natural_ops:
     commit: 740acc0e6f9adf4423f92a485d0456fc271482da
     repo: leanprover-community/mathlib
 set_theory.ordinal.notation:
-  labels:
-  - color: cc317c
-    name: help wanted
-  - color: c5c5c5
-    name: please-adopt
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/SetTheory/Ordinal/Notation.lean
-  mathlib4_pr: 2470
   ported: false
-  source:
-    commit: b67044ba53af18680e1dd246861d9584e968495d
-    repo: leanprover-community/mathlib
 set_theory.ordinal.principal:
   mathlib4_file: Mathlib/SetTheory/Ordinal/Principal.lean
   mathlib4_pr: 2442
