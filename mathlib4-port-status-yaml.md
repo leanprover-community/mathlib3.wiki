@@ -7560,14 +7560,9 @@ data.nat.choose.dvd:
     commit: 966e0cf0685c9cedf8a3283ac69eef4d5f2eaca2
     repo: leanprover-community/mathlib
 data.nat.choose.factorization:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Nat/Choose/Factorization.lean
   mathlib4_pr: 3158
-  ported: false
+  ported: true
   source:
     commit: dc9db541168768af03fe228703e758e649afdbfc
     repo: leanprover-community/mathlib
@@ -7656,14 +7651,9 @@ data.nat.factorization.basic:
     commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
     repo: leanprover-community/mathlib
 data.nat.factorization.prime_pow:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Nat/Factorization/PrimePow.lean
   mathlib4_pr: 3157
-  ported: false
+  ported: true
   source:
     commit: 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
     repo: leanprover-community/mathlib

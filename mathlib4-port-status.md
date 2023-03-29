@@ -1540,7 +1540,7 @@ data.nat.choose.cast: Yes mathlib4#2821 bb168510ef455e9280a152e7f31673cabd3d7496
 data.nat.choose.central: Yes mathlib4#2140 0a0ec35061ed9960bf0e7ffb0335f44447b58977
   depends on the decide! tactic
 data.nat.choose.dvd: Yes mathlib4#1221 966e0cf0685c9cedf8a3283ac69eef4d5f2eaca2
-data.nat.choose.factorization: No mathlib4#3158 dc9db541168768af03fe228703e758e649afdbfc
+data.nat.choose.factorization: Yes mathlib4#3158 dc9db541168768af03fe228703e758e649afdbfc
 data.nat.choose.multinomial: No mathlib4#2361 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 data.nat.choose.sum: Yes mathlib4#2121 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 data.nat.choose.vandermonde: Yes mathlib4#2766 d6814c584384ddf2825ff038e868451a7c956f31
@@ -1552,7 +1552,7 @@ data.nat.factorial.basic: Yes mathlib4#1066 d012cd09a9b256d870751284dd6a29882b0b
 data.nat.factorial.big_operators: Yes mathlib4#1721 1126441d6bccf98c81214a0780c73d499f6721fe
 data.nat.factorial.cast: Yes mathlib4#2801 d50b12ae8e2bd910d08a94823976adae9825718b
 data.nat.factorization.basic: Yes mathlib4#3043 f694c7dead66f5d4c80f446c796a5aad14707f0e
-data.nat.factorization.prime_pow: No mathlib4#3157 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
+data.nat.factorization.prime_pow: Yes mathlib4#3157 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
 data.nat.factors: Yes mathlib4#1664 008205aa645b3f194c1da47025c5f110c8406eab
 data.nat.fib: Yes mathlib4#1644 008205aa645b3f194c1da47025c5f110c8406eab
 data.nat.gcd.basic: Yes mathlib4#1183 a47cda9662ff3925c6df271090b5808adbca5b46
