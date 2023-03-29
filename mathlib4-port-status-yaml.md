@@ -2030,6 +2030,10 @@ algebra.order.to_interval_mod:
   comment:
     message: Would be nice to finish mathlib3#17743 first
   labels:
+  - color: cc317c
+    name: help wanted
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Order/ToIntervalMod.lean
@@ -2377,6 +2381,8 @@ algebra.star.self_adjoint:
   - labels:
     - color: f9d0c4
       name: awaiting-author
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 2719
