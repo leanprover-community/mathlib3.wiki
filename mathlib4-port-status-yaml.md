@@ -11057,8 +11057,10 @@ model_theory.graph:
   ported: false
 model_theory.language_map:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/ModelTheory/LanguageMap.lean
   mathlib4_pr: 3194
   ported: false
@@ -12699,14 +12701,9 @@ ring_theory.ore_localization.ore_set:
 ring_theory.perfection:
   ported: false
 ring_theory.polynomial.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Polynomial/Basic.lean
   mathlib4_pr: 3067
-  ported: false
+  ported: true
   source:
     commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
     repo: leanprover-community/mathlib
