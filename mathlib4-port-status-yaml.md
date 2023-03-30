@@ -12692,10 +12692,10 @@ ring_theory.perfection:
   ported: false
 ring_theory.polynomial.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Polynomial/Basic.lean
   mathlib4_pr: 3067
   ported: false
