@@ -4879,7 +4879,7 @@ category_theory.shift.basic:
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Shift/Basic.lean
-  mathlib4_pr: 3047
+  mathlib4_pr: 3072
   ported: false
   source:
     commit: 6876fa15e3158ff3e4a4e2af1fb6e1945c6e8803
@@ -5040,7 +5040,7 @@ category_theory.triangulated.basic:
   mathlib4_pr: 3072
   ported: false
   source:
-    commit: f7707875544ef1f81b32cb68c79e0e24e45a0e76
+    commit: 6876fa15e3158ff3e4a4e2af1fb6e1945c6e8803
     repo: leanprover-community/mathlib
 category_theory.triangulated.pretriangulated:
   labels:
@@ -5052,7 +5052,7 @@ category_theory.triangulated.pretriangulated:
   mathlib4_pr: 3072
   ported: false
   source:
-    commit: 19786714ebe478f40b503acb4705fb058ba47303
+    commit: 6876fa15e3158ff3e4a4e2af1fb6e1945c6e8803
     repo: leanprover-community/mathlib
 category_theory.triangulated.rotate:
   labels:
@@ -5064,7 +5064,7 @@ category_theory.triangulated.rotate:
   mathlib4_pr: 3072
   ported: false
   source:
-    commit: 19786714ebe478f40b503acb4705fb058ba47303
+    commit: 6876fa15e3158ff3e4a4e2af1fb6e1945c6e8803
     repo: leanprover-community/mathlib
 category_theory.triangulated.triangulated:
   labels:

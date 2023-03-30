@@ -1108,7 +1108,7 @@ category_theory.products.basic: Yes mathlib4#2211 dc6c365e751e34d100e80fe6e314c3
 category_theory.products.bifunctor: Yes mathlib4#2239 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.punit: Yes mathlib4#2367 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 category_theory.quotient: Yes mathlib4#2339 740acc0e6f9adf4423f92a485d0456fc271482da
-category_theory.shift.basic: No mathlib4#3047 6876fa15e3158ff3e4a4e2af1fb6e1945c6e8803
+category_theory.shift.basic: No mathlib4#3072 6876fa15e3158ff3e4a4e2af1fb6e1945c6e8803
 category_theory.sigma.basic: Yes mathlib4#1147 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 category_theory.simple: 'No'
 category_theory.single_obj: Yes mathlib4#3021 56adee5b5eef9e734d82272918300fca4f3e7cef
@@ -1150,9 +1150,9 @@ category_theory.subterminal: 'No'
 category_theory.sums.associator: Yes mathlib4#2447 590f43db91071eb3134fef935ec9d7cd2a3bd4ce
 category_theory.sums.basic: Yes mathlib4#2246 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.thin: Yes mathlib4#822 afad8e438d03f9d89da2914aa06cb4964ba87a18
-category_theory.triangulated.basic: No mathlib4#3072 f7707875544ef1f81b32cb68c79e0e24e45a0e76
-category_theory.triangulated.pretriangulated: No mathlib4#3072 19786714ebe478f40b503acb4705fb058ba47303
-category_theory.triangulated.rotate: No mathlib4#3072 19786714ebe478f40b503acb4705fb058ba47303
+category_theory.triangulated.basic: No mathlib4#3072 6876fa15e3158ff3e4a4e2af1fb6e1945c6e8803
+category_theory.triangulated.pretriangulated: No mathlib4#3072 6876fa15e3158ff3e4a4e2af1fb6e1945c6e8803
+category_theory.triangulated.rotate: No mathlib4#3072 6876fa15e3158ff3e4a4e2af1fb6e1945c6e8803
 category_theory.triangulated.triangulated: No mathlib4#3072 19786714ebe478f40b503acb4705fb058ba47303
 category_theory.types: Yes mathlib4#2294 48085f140e684306f9e7da907cd5932056d1aded
 category_theory.whiskering: Yes mathlib4#1071 d012cd09a9b256d870751284dd6a29882b0be105
