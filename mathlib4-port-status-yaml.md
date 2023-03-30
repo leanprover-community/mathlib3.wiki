@@ -11061,14 +11061,10 @@ model_theory.graph:
   ported: false
 model_theory.language_map:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
+  - color: e899cd
+    name: WIP
   mathlib4_file: Mathlib/ModelTheory/LanguageMap.lean
-  mathlib4_pr: 3195
+  mathlib4_pr: 3196
   ported: false
   source:
     commit: b3951c65c6e797ff162ae8b69eab0063bcfb3d73
@@ -11080,21 +11076,25 @@ model_theory.quotients:
 model_theory.satisfiability:
   ported: false
 model_theory.semantics:
+  labels:
+  - color: e899cd
+    name: WIP
+  mathlib4_file: Mathlib/ModelTheory/Semantics.lean
+  mathlib4_pr: 3196
   ported: false
+  source:
+    commit: d565b3df44619c1498326936be16f1a935df0728
+    repo: leanprover-community/mathlib
 model_theory.skolem:
   ported: false
 model_theory.substructures:
   ported: false
 model_theory.syntax:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
+  - color: e899cd
+    name: WIP
   mathlib4_file: Mathlib/ModelTheory/Syntax.lean
-  mathlib4_pr: 3195
+  mathlib4_pr: 3196
   ported: false
   source:
     commit: d565b3df44619c1498326936be16f1a935df0728
