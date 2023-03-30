@@ -10702,6 +10702,8 @@ logic.hydra:
   labels:
   - color: f9d0c4
     name: awaiting-author
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Logic/Hydra.lean
   mathlib4_pr: 2290
   ported: false
