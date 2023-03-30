@@ -11061,10 +11061,10 @@ model_theory.graph:
   ported: false
 model_theory.language_map:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/ModelTheory/LanguageMap.lean
@@ -11087,10 +11087,10 @@ model_theory.substructures:
   ported: false
 model_theory.syntax:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/ModelTheory/Syntax.lean
