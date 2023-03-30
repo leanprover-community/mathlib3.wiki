@@ -13020,6 +13020,13 @@ set_theory.ordinal.basic:
 set_theory.ordinal.cantor_normal_form:
   mathlib4_file: Mathlib/SetTheory/Ordinal/CantorNormalForm.lean
   mathlib4_pr: 2471
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3189
   ported: true
   source:
     commit: f1e061e3caef3022f0daa99d670ecf2c30e0b5c6
