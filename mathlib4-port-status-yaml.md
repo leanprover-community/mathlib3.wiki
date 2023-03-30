@@ -2498,8 +2498,6 @@ algebraic_topology.cech_nerve:
   ported: false
 algebraic_topology.dold_kan.compatibility:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/Compatibility.lean
