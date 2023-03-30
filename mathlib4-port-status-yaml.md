@@ -10368,6 +10368,8 @@ linear_algebra.matrix.zpow:
   ported: false
 linear_algebra.multilinear.basic:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -11456,8 +11458,6 @@ order.complete_boolean_algebra:
   mathlib4_pr: 1107
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: ffee44
       name: awaiting-review
     - color: D4C5F9
@@ -11808,8 +11808,6 @@ order.hom.complete_lattice:
   mathlib4_pr: 2054
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: ffee44
       name: awaiting-review
     - color: D4C5F9
@@ -12140,7 +12138,17 @@ order.upper_lower.hom:
     commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
     repo: leanprover-community/mathlib
 order.upper_lower.locally_finite:
+  labels:
+  - color: bfd4f2
+    name: delegated
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Order/UpperLower/LocallyFinite.lean
+  mathlib4_pr: 3182
   ported: false
+  source:
+    commit: 3e175454d8aa6a94734afcb2ae20a2f2b6660ea5
+    repo: leanprover-community/mathlib
 order.well_founded:
   mathlib4_file: Mathlib/Order/WellFounded.lean
   mathlib4_pr: 970

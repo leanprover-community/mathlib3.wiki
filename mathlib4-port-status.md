@@ -2482,7 +2482,7 @@ order.symm_diff: Yes mathlib4#842 6eb334bd8f3433d5b08ba156b8ec3e6af47e1904
 order.synonym: Yes mathlib4#562 c4658a649d216f57e99621708b09dcb3dcccbd23
 order.upper_lower.basic: Yes mathlib4#1978 e9ce88cd0d54891c714c604076084f763dd480ed
 order.upper_lower.hom: Yes mathlib4#2154 0a0ec35061ed9960bf0e7ffb0335f44447b58977
-order.upper_lower.locally_finite: 'No'
+order.upper_lower.locally_finite: No mathlib4#3182 3e175454d8aa6a94734afcb2ae20a2f2b6660ea5
 order.well_founded: Yes mathlib4#970 1c521b4fb909320eca16b2bb6f8b5b0490b1cb5e
 order.well_founded_set: Yes mathlib4#1975 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 order.with_bot: Yes mathlib4#777 0111834459f5d7400215223ea95ae38a1265a907
