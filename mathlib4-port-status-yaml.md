@@ -10410,8 +10410,6 @@ linear_algebra.matrix.zpow:
   ported: false
 linear_algebra.multilinear.basic:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
