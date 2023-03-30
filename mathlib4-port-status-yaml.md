@@ -3594,6 +3594,15 @@ category_theory.comm_sq:
 category_theory.comma:
   mathlib4_file: Mathlib/CategoryTheory/Comma.lean
   mathlib4_pr: 2260
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3183
   ported: true
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
@@ -4951,6 +4960,15 @@ category_theory.skeletal:
 category_theory.structured_arrow:
   mathlib4_file: Mathlib/CategoryTheory/StructuredArrow.lean
   mathlib4_pr: 2486
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3183
   ported: true
   source:
     commit: fef8efdf78f223294c34a41875923ab1272322d4
