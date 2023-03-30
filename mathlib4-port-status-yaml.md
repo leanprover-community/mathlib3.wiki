@@ -10233,8 +10233,6 @@ linear_algebra.direct_sum.finsupp:
   ported: false
 linear_algebra.direct_sum.tensor_product:
   labels:
-  - color: cc317c
-    name: help wanted
   - color: ffee44
     name: awaiting-review
   - color: 006B75
