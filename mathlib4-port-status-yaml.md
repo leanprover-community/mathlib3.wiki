@@ -421,6 +421,13 @@ algebra.char_p.algebra:
 algebra.char_p.basic:
   mathlib4_file: Mathlib/Algebra/CharP/Basic.lean
   mathlib4_pr: 2845
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3191
   ported: true
   source:
     commit: 05a78c9451101108e638a0f213fb1bed82483545
@@ -11847,6 +11854,15 @@ order.ideal:
 order.initial_seg:
   mathlib4_file: Mathlib/Order/InitialSeg.lean
   mathlib4_pr: 1012
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3190
   ported: true
   source:
     commit: 8da9e30545433fdd8fe55a0d3da208e5d9263f03
