@@ -9203,6 +9203,13 @@ data.zmod.algebra:
 data.zmod.basic:
   mathlib4_file: Mathlib/Data/ZMod/Basic.lean
   mathlib4_pr: 2870
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3191
   ported: true
   source:
     commit: 297619ec79dedf23525458b6bf5bf35c736fd2b8
@@ -13095,7 +13102,7 @@ set_theory.zfc.basic:
   mathlib4_pr: 3165
   ported: false
   source:
-    commit: ef5f2ce93dd79b7fb184018b6f48132a10c764e7
+    commit: 98bbc3526516bca903bff09ea10c4206bf079e6b
     repo: leanprover-community/mathlib
 set_theory.zfc.ordinal:
   ported: false

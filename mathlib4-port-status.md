@@ -2729,7 +2729,7 @@ set_theory.ordinal.principal: Yes mathlib4#2442 9b2660e1b25419042c8da10bf411aa3c
 set_theory.ordinal.topology: Yes mathlib4#2342 740acc0e6f9adf4423f92a485d0456fc271482da
 set_theory.surreal.basic: 'No'
 set_theory.surreal.dyadic: 'No'
-set_theory.zfc.basic: No mathlib4#3165 ef5f2ce93dd79b7fb184018b6f48132a10c764e7
+set_theory.zfc.basic: No mathlib4#3165 98bbc3526516bca903bff09ea10c4206bf079e6b
 set_theory.zfc.ordinal: 'No'
 testing.slim_check.functions: 'No'
 testing.slim_check.gen: 'No'
