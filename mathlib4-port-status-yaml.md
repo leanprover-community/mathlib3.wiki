@@ -7176,8 +7176,6 @@ data.matrix.basic:
     name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
-  - color: c5c5c5
-    name: please-adopt
   - color: 006B75
     name: mathlib-port
   - color: f99094
