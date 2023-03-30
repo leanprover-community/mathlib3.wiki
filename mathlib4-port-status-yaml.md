@@ -11458,8 +11458,8 @@ order.complete_boolean_algebra:
   mathlib4_pr: 1107
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3164
@@ -11808,8 +11808,8 @@ order.hom.complete_lattice:
   mathlib4_pr: 2054
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3164
