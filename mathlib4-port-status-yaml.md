@@ -2080,16 +2080,9 @@ algebra.punit_instances:
 algebra.quadratic_discriminant:
   mathlib4_file: Mathlib/Algebra/QuadraticDiscriminant.lean
   mathlib4_pr: 2964
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3174
   ported: true
   source:
-    commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
+    commit: e085d1df33274f4b32f611f483aae678ba0b42df
     repo: leanprover-community/mathlib
 algebra.quandle:
   mathlib4_file: Mathlib/Algebra/Quandle.lean
@@ -3529,14 +3522,9 @@ category_theory.category.Rel:
     commit: afad8e438d03f9d89da2914aa06cb4964ba87a18
     repo: leanprover-community/mathlib
 category_theory.category.Twop:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Category/TwoP.lean
   mathlib4_pr: 3169
-  ported: false
+  ported: true
   source:
     commit: c8ab806ef73c20cab1d87b5157e43a82c205f28e
     repo: leanprover-community/mathlib
@@ -13482,16 +13470,9 @@ topology.bases:
 topology.basic:
   mathlib4_file: Mathlib/Topology/Basic.lean
   mathlib4_pr: 1826
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3173
   ported: true
   source:
-    commit: 88b8a77d63a702923d9bee05e9e454ebc22aa766
+    commit: e8da5f215e815d9ed3455f0216ef52b53e05438a
     repo: leanprover-community/mathlib
 topology.bornology.basic:
   mathlib4_file: Mathlib/Topology/Bornology/Basic.lean

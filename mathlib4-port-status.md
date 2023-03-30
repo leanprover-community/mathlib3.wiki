@@ -411,7 +411,7 @@ algebra.periodic: Yes mathlib4#1963 30413fc89f202a090a54d78e540963ed3de0056e
 algebra.polynomial.big_operators: Yes mathlib4#2750 47adfab39a11a072db552f47594bf8ed2cf8a722
 algebra.polynomial.group_ring_action: Yes mathlib4#2863 afad8e438d03f9d89da2914aa06cb4964ba87a18
 algebra.punit_instances: Yes mathlib4#1319 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
-algebra.quadratic_discriminant: Yes mathlib4#2964 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
+algebra.quadratic_discriminant: Yes mathlib4#2964 e085d1df33274f4b32f611f483aae678ba0b42df
 algebra.quandle: Yes mathlib4#1817 28aa996fc6fb4317f0083c4e6daf79878d81be33
 algebra.quaternion: No please wait for mathlib3#18349
 algebra.quaternion_basis: 'No'
@@ -859,7 +859,7 @@ category_theory.category.PartialFun: 'No'
 category_theory.category.Pointed: Yes mathlib4#2864 c8ab806ef73c20cab1d87b5157e43a82c205f28e
 category_theory.category.Quiv: Yes mathlib4#2865 350a381705199e9a070f84e98e803c3c25a97a4c
 category_theory.category.Rel: Yes mathlib4#822 afad8e438d03f9d89da2914aa06cb4964ba87a18
-category_theory.category.Twop: No mathlib4#3169 c8ab806ef73c20cab1d87b5157e43a82c205f28e
+category_theory.category.Twop: Yes mathlib4#3169 c8ab806ef73c20cab1d87b5157e43a82c205f28e
 category_theory.category.basic: Yes mathlib4#749 8350c34a64b9bc3fc64335df8006bffcadc7baa6
 category_theory.category.galois_connection: Yes mathlib4#2440 d82b87871d9a274884dff5263fa4f5d93bcce1d6
 category_theory.category.pairwise: Yes mathlib4#2534 d82b87871d9a274884dff5263fa4f5d93bcce1d6
@@ -2803,7 +2803,7 @@ topology.algebra.valuation: 'No'
 topology.algebra.valued_field: 'No'
 topology.algebra.with_zero_topology: Yes mathlib4#2703 3e0c4d76b6ebe9dfafb67d16f7286d2731ed6064
 topology.bases: Yes mathlib4#1910 bcfa726826abd57587355b4b5b7e78ad6527b7e4
-topology.basic: Yes mathlib4#1826 88b8a77d63a702923d9bee05e9e454ebc22aa766
+topology.basic: Yes mathlib4#1826 e8da5f215e815d9ed3455f0216ef52b53e05438a
 topology.bornology.basic: Yes mathlib4#1822 8631e2d5ea77f6c13054d9151d82b83069680cb1
 topology.bornology.constructions: Yes mathlib4#1854 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
 topology.bornology.hom: Yes mathlib4#1855 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
