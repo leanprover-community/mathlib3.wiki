@@ -11059,12 +11059,12 @@ model_theory.graph:
   ported: false
 model_theory.language_map:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/ModelTheory/LanguageMap.lean
-  mathlib4_pr: 3194
+  mathlib4_pr: 3195
   ported: false
   source:
     commit: b3951c65c6e797ff162ae8b69eab0063bcfb3d73
@@ -11082,7 +11082,17 @@ model_theory.skolem:
 model_theory.substructures:
   ported: false
 model_theory.syntax:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/ModelTheory/Syntax.lean
+  mathlib4_pr: 3195
   ported: false
+  source:
+    commit: d565b3df44619c1498326936be16f1a935df0728
+    repo: leanprover-community/mathlib
 model_theory.types:
   ported: false
 model_theory.ultraproducts:

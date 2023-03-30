@@ -2270,14 +2270,14 @@ model_theory.encoding: 'No'
 model_theory.finitely_generated: 'No'
 model_theory.fraisse: 'No'
 model_theory.graph: 'No'
-model_theory.language_map: No mathlib4#3194 b3951c65c6e797ff162ae8b69eab0063bcfb3d73
+model_theory.language_map: No mathlib4#3195 b3951c65c6e797ff162ae8b69eab0063bcfb3d73
 model_theory.order: 'No'
 model_theory.quotients: 'No'
 model_theory.satisfiability: 'No'
 model_theory.semantics: 'No'
 model_theory.skolem: 'No'
 model_theory.substructures: 'No'
-model_theory.syntax: 'No'
+model_theory.syntax: No mathlib4#3195 d565b3df44619c1498326936be16f1a935df0728
 model_theory.types: 'No'
 model_theory.ultraproducts: 'No'
 number_theory.ADE_inequality: Yes mathlib4#2155 0a0ec35061ed9960bf0e7ffb0335f44447b58977
