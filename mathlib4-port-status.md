@@ -1165,7 +1165,7 @@ combinatorics.additive.ruzsa_covering: Yes mathlib4#2065 b363547b3113d350d053abd
 combinatorics.additive.salem_spencer: 'No'
 combinatorics.catalan: Yes mathlib4#2588 26b40791e4a5772a4e53d0e28e4df092119dc7da
 combinatorics.colex: Yes mathlib4#1926 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-combinatorics.composition: Yes mathlib4#2043 2705404e701abc6b3127da906f40bae062a169c9
+combinatorics.composition: Yes mathlib4#2043 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 combinatorics.configuration: 'No'
 combinatorics.derangements.basic: Yes mathlib4#2530 9407b03373c8cd201df99d6bc5514fc2db44054f
 combinatorics.derangements.exponential: 'No'

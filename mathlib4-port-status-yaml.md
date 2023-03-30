@@ -5145,16 +5145,9 @@ combinatorics.colex:
 combinatorics.composition:
   mathlib4_file: Mathlib/Combinatorics/Composition.lean
   mathlib4_pr: 2043
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3184
   ported: true
   source:
-    commit: 2705404e701abc6b3127da906f40bae062a169c9
+    commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
     repo: leanprover-community/mathlib
 combinatorics.configuration:
   ported: false
