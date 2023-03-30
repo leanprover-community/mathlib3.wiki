@@ -8868,6 +8868,8 @@ data.set.lattice:
   source:
     commit: b86832321b586c6ac23ef8cdef6a7a27e42b13bd
     repo: leanprover-community/mathlib
+data.set.list:
+  ported: false
 data.set.mul_antidiagonal:
   mathlib4_file: Mathlib/Data/Set/MulAntidiagonal.lean
   mathlib4_pr: 2152
@@ -11044,14 +11046,9 @@ measure_theory.pi_system:
 measure_theory.tactic:
   ported: false
 model_theory.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/ModelTheory/Basic.lean
   mathlib4_pr: 2296
-  ported: false
+  ported: true
   source:
     commit: 369525b73f229ccd76a6ec0e0e0bf2be57599768
     repo: leanprover-community/mathlib
@@ -11295,8 +11292,6 @@ number_theory.pell:
   ported: false
 number_theory.pell_matiyasevic:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -11501,16 +11496,9 @@ order.compare:
 order.complete_boolean_algebra:
   mathlib4_file: Mathlib/Order/CompleteBooleanAlgebra.lean
   mathlib4_pr: 1107
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3164
   ported: true
   source:
-    commit: c5c7e2760814660967bc27f0de95d190a22297f3
+    commit: 71b36b6f3bbe3b44e6538673819324d3ee9fcc96
     repo: leanprover-community/mathlib
 order.complete_lattice:
   mathlib4_file: Mathlib/Order/CompleteLattice.lean
@@ -11851,16 +11839,9 @@ order.hom.bounded:
 order.hom.complete_lattice:
   mathlib4_file: Mathlib/Order/Hom/CompleteLattice.lean
   mathlib4_pr: 2054
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3164
   ported: true
   source:
-    commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
+    commit: 71b36b6f3bbe3b44e6538673819324d3ee9fcc96
     repo: leanprover-community/mathlib
 order.hom.lattice:
   mathlib4_file: Mathlib/Order/Hom/Lattice.lean
@@ -12183,14 +12164,9 @@ order.upper_lower.hom:
     commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
     repo: leanprover-community/mathlib
 order.upper_lower.locally_finite:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Order/UpperLower/LocallyFinite.lean
   mathlib4_pr: 3182
-  ported: false
+  ported: true
   source:
     commit: 3e175454d8aa6a94734afcb2ae20a2f2b6660ea5
     repo: leanprover-community/mathlib

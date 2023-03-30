@@ -1739,6 +1739,7 @@ data.set.intervals.surj_on: Yes mathlib4#1064 a59dad53320b73ef180174aae867addd70
 data.set.intervals.unordered_interval: Yes mathlib4#1062 9003f28797c0664a49e4179487267c494477d853
 data.set.intervals.with_bot_top: Yes mathlib4#1072 d012cd09a9b256d870751284dd6a29882b0be105
 data.set.lattice: Yes mathlib4#1121 b86832321b586c6ac23ef8cdef6a7a27e42b13bd
+data.set.list: 'No'
 data.set.mul_antidiagonal: Yes mathlib4#2152 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 data.set.n_ary: Yes mathlib4#969 517cc149e0b515d2893baa376226ed10feb319c7
 data.set.opposite: Yes mathlib4#983 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
@@ -2260,7 +2261,7 @@ measure_theory.measure.vector_measure: 'No'
 measure_theory.measure.with_density_vector_measure: 'No'
 measure_theory.pi_system: Yes mathlib4#2160 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 measure_theory.tactic: 'No'
-model_theory.basic: No mathlib4#2296 369525b73f229ccd76a6ec0e0e0bf2be57599768
+model_theory.basic: Yes mathlib4#2296 369525b73f229ccd76a6ec0e0e0bf2be57599768
 model_theory.bundled: 'No'
 model_theory.definability: 'No'
 model_theory.direct_limit: 'No'
@@ -2387,7 +2388,7 @@ order.closure: Yes mathlib4#1263 f252872231e87a5db80d9938fc05530e70f23a94
 order.compactly_generated: Yes mathlib4#1976 861a26926586cd46ff80264d121cdb6fa0e35cc1
   needs TFAE tactic
 order.compare: Yes mathlib4#569 c4658a649d216f57e99621708b09dcb3dcccbd23
-order.complete_boolean_algebra: Yes mathlib4#1107 c5c7e2760814660967bc27f0de95d190a22297f3
+order.complete_boolean_algebra: Yes mathlib4#1107 71b36b6f3bbe3b44e6538673819324d3ee9fcc96
 order.complete_lattice: Yes mathlib4#1053 5709b0d8725255e76f47debca6400c07b5c2d8e6
 order.complete_lattice_intervals: Yes mathlib4#1242 207cfac9fcd06138865b5d04f7091e46d9320432
 order.concept: Yes mathlib4#1355 1e05171a5e8cf18d98d9cf7b207540acb044acae
@@ -2437,7 +2438,7 @@ order.heyting.regular: Yes mathlib4#1269 09597669f02422ed388036273d8848119699c22
 order.hom.basic: Yes mathlib4#804 62a5626868683c104774de8d85b9855234ac807c
 order.hom.bounded: Yes mathlib4#888 f1a2caaf51ef593799107fe9a8d5e411599f3996 Blocked
   by type class issue. Impossible to satisfy the linter
-order.hom.complete_lattice: Yes mathlib4#2054 bcfa726826abd57587355b4b5b7e78ad6527b7e4
+order.hom.complete_lattice: Yes mathlib4#2054 71b36b6f3bbe3b44e6538673819324d3ee9fcc96
 order.hom.lattice: Yes mathlib4#1636 9003f28797c0664a49e4179487267c494477d853
 order.hom.order: Yes mathlib4#1152 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 order.hom.set: Yes mathlib4#1059 198161d833f2c01498c39c266b0b3dbe2c7a8c07
@@ -2483,7 +2484,7 @@ order.symm_diff: Yes mathlib4#842 6eb334bd8f3433d5b08ba156b8ec3e6af47e1904
 order.synonym: Yes mathlib4#562 c4658a649d216f57e99621708b09dcb3dcccbd23
 order.upper_lower.basic: Yes mathlib4#1978 e9ce88cd0d54891c714c604076084f763dd480ed
 order.upper_lower.hom: Yes mathlib4#2154 0a0ec35061ed9960bf0e7ffb0335f44447b58977
-order.upper_lower.locally_finite: No mathlib4#3182 3e175454d8aa6a94734afcb2ae20a2f2b6660ea5
+order.upper_lower.locally_finite: Yes mathlib4#3182 3e175454d8aa6a94734afcb2ae20a2f2b6660ea5
 order.well_founded: Yes mathlib4#970 1c521b4fb909320eca16b2bb6f8b5b0490b1cb5e
 order.well_founded_set: Yes mathlib4#1975 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 order.with_bot: Yes mathlib4#777 0111834459f5d7400215223ea95ae38a1265a907
