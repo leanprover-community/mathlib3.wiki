@@ -2893,6 +2893,8 @@ analysis.inner_product_space.lax_milgram:
   ported: false
 analysis.inner_product_space.orientation:
   ported: false
+analysis.inner_product_space.orthogonal:
+  ported: false
 analysis.inner_product_space.pi_L2:
   ported: false
 analysis.inner_product_space.positive:
@@ -4833,7 +4835,11 @@ category_theory.preadditive.single_obj:
     repo: leanprover-community/mathlib
 category_theory.preadditive.yoneda.basic:
   ported: false
+category_theory.preadditive.yoneda.injective:
+  ported: false
 category_theory.preadditive.yoneda.limits:
+  ported: false
+category_theory.preadditive.yoneda.projective:
   ported: false
 category_theory.products.associator:
   mathlib4_file: Mathlib/CategoryTheory/Products/Associator.lean

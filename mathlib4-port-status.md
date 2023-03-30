@@ -662,6 +662,7 @@ analysis.inner_product_space.gram_schmidt_ortho: 'No'
 analysis.inner_product_space.l2_space: 'No'
 analysis.inner_product_space.lax_milgram: 'No'
 analysis.inner_product_space.orientation: 'No'
+analysis.inner_product_space.orthogonal: 'No'
 analysis.inner_product_space.pi_L2: 'No'
 analysis.inner_product_space.positive: 'No'
 analysis.inner_product_space.projection: 'No'
@@ -1102,7 +1103,9 @@ category_theory.preadditive.projective_resolution: 'No'
 category_theory.preadditive.schur: 'No'
 category_theory.preadditive.single_obj: Yes mathlib4#3030 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.preadditive.yoneda.basic: 'No'
+category_theory.preadditive.yoneda.injective: 'No'
 category_theory.preadditive.yoneda.limits: 'No'
+category_theory.preadditive.yoneda.projective: 'No'
 category_theory.products.associator: Yes mathlib4#2274 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.products.basic: Yes mathlib4#2211 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.products.bifunctor: Yes mathlib4#2239 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
