@@ -7192,16 +7192,9 @@ data.matrix.rank:
 data.mllist:
   comment:
     message: probably not needed
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
   mathlib4_file: Mathlib/Data/ListM.lean
-  mathlib4_pr: 3119
-  ported: false
+  mathlib4_pr: 2945
+  ported: true
   source:
     commit: 8f6fd1b69096c6a587f745d354306c0d46396915
     repo: leanprover-community/mathlib
