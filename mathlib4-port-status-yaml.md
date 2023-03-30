@@ -4874,10 +4874,12 @@ category_theory.quotient:
     repo: leanprover-community/mathlib
 category_theory.shift.basic:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Shift/Basic.lean
-  mathlib4_pr: 3039
+  mathlib4_pr: 3047
   ported: false
   source:
     commit: 6876fa15e3158ff3e4a4e2af1fb6e1945c6e8803
