@@ -3380,8 +3380,8 @@ category_theory.adjunction.opposites:
   mathlib4_pr: 2424
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3176
@@ -5147,8 +5147,8 @@ combinatorics.composition:
   mathlib4_pr: 2043
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3184
@@ -5975,8 +5975,8 @@ data.enat.basic:
   mathlib4_pr: 1531
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3178
@@ -9157,8 +9157,8 @@ data.typevec:
   mathlib4_pr: 891
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3177
@@ -10135,10 +10135,10 @@ linear_algebra.affine_space.ordered:
     repo: leanprover-community/mathlib
 linear_algebra.affine_space.pointwise:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/Pointwise.lean
   mathlib4_pr: 3132
   ported: false
