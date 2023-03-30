@@ -8642,7 +8642,17 @@ data.seq.parallel:
 data.seq.seq:
   comment:
     message: merge mathlib#18284 first
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Seq/Seq.lean
+  mathlib4_pr: 3187
   ported: false
+  source:
+    commit: a7e36e48519ab281320c4d192da6a7b348ce40ad
+    repo: leanprover-community/mathlib
 data.seq.wseq:
   ported: false
 data.set.Union_lift:
@@ -13762,7 +13772,12 @@ topology.homotopy.equiv:
 topology.homotopy.homotopy_group:
   ported: false
 topology.homotopy.path:
+  mathlib4_file: Mathlib/Topology/Homotopy/Path.lean
+  mathlib4_pr: 3186
   ported: false
+  source:
+    commit: bb9d1c5085e0b7ea619806a68c5021927cecb2a6
+    repo: leanprover-community/mathlib
 topology.homotopy.product:
   ported: false
 topology.inseparable:

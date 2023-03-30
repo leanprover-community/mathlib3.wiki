@@ -1707,7 +1707,8 @@ data.rel: Yes mathlib4#1134 706d88f2b8fdfeb0b22796433d7a6c1a010af9f2
 data.semiquot: Yes mathlib4#1275 09597669f02422ed388036273d8848119699c22f
 data.seq.computation: Yes mathlib4#1216 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 data.seq.parallel: 'No'
-data.seq.seq: No merge mathlib#18284 first
+data.seq.seq: No mathlib4#3187 a7e36e48519ab281320c4d192da6a7b348ce40ad merge mathlib#18284
+  first
 data.seq.wseq: 'No'
 data.set.Union_lift: Yes mathlib4#1193 207cfac9fcd06138865b5d04f7091e46d9320432
 data.set.accumulate: Yes mathlib4#1210 207cfac9fcd06138865b5d04f7091e46d9320432
@@ -2858,7 +2859,7 @@ topology.homotopy.basic: Yes mathlib4#2825 11c53f174270aa43140c0b26dabce5fc4a253
 topology.homotopy.contractible: 'No'
 topology.homotopy.equiv: Yes mathlib4#2919 3d7987cda72abc473c7cdbbb075170e9ac620042
 topology.homotopy.homotopy_group: 'No'
-topology.homotopy.path: 'No'
+topology.homotopy.path: No mathlib4#3186 bb9d1c5085e0b7ea619806a68c5021927cecb2a6
 topology.homotopy.product: 'No'
 topology.inseparable: Yes mathlib4#1908 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.instances.add_circle: 'No'
