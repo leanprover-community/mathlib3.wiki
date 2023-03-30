@@ -5615,8 +5615,8 @@ control.fix:
     repo: leanprover-community/mathlib
 control.fold:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Control/Fold.lean
@@ -11617,7 +11617,7 @@ order.filter.ennreal:
   mathlib4_pr: 2512
   ported: true
   source:
-    commit: 11c2b8c18d1a8e44fe9ba8ba6b931d51b4734150
+    commit: 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
     repo: leanprover-community/mathlib
 order.filter.extr:
   mathlib4_file: Mathlib/Order/Filter/Extr.lean
