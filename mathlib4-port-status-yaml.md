@@ -12613,7 +12613,19 @@ ring_theory.mv_polynomial.tower:
     commit: bb168510ef455e9280a152e7f31673cabd3d7496
     repo: leanprover-community/mathlib
 ring_theory.mv_polynomial.weighted_homogeneous:
+  labels:
+  - color: cc317c
+    name: help wanted
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/MvPolynomial/WeightedHomogeneous.lean
+  mathlib4_pr: 3192
   ported: false
+  source:
+    commit: bcbee715ab85a4f516c814effdf232618c0322af
+    repo: leanprover-community/mathlib
 ring_theory.nakayama:
   ported: false
 ring_theory.nilpotent:

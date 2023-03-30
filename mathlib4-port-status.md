@@ -2620,7 +2620,7 @@ ring_theory.mv_polynomial.homogeneous: 'No'
 ring_theory.mv_polynomial.ideal: 'No'
 ring_theory.mv_polynomial.symmetric: Yes mathlib4#2981 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.mv_polynomial.tower: Yes mathlib4#2897 bb168510ef455e9280a152e7f31673cabd3d7496
-ring_theory.mv_polynomial.weighted_homogeneous: 'No'
+ring_theory.mv_polynomial.weighted_homogeneous: No mathlib4#3192 bcbee715ab85a4f516c814effdf232618c0322af
 ring_theory.nakayama: 'No'
 ring_theory.nilpotent: Yes mathlib4#2829 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 ring_theory.noetherian: Yes mathlib4#2976 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
