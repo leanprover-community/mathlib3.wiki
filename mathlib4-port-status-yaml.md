@@ -3608,8 +3608,6 @@ category_theory.comma:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3183
   ported: true
   source:
@@ -4988,8 +4986,6 @@ category_theory.structured_arrow:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3183
   ported: true
   source:
