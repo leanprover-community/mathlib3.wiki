@@ -10229,6 +10229,8 @@ linear_algebra.direct_sum.tensor_product:
   labels:
   - color: cc317c
     name: help wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/DirectSum/TensorProduct.lean
