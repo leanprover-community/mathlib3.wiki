@@ -833,7 +833,7 @@ category_theory.adjunction.fully_faithful: Yes mathlib4#2418 9e7c80f638149bfb350
 category_theory.adjunction.lifting: 'No'
 category_theory.adjunction.limits: Yes mathlib4#2683 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
 category_theory.adjunction.mates: Yes mathlib4#2455 cea27692b3fdeb328a2ddba6aabf181754543184
-category_theory.adjunction.opposites: Yes mathlib4#2424 f3ee4628e2dc737653af924c41fa681abc2a4f4a
+category_theory.adjunction.opposites: Yes mathlib4#2424 0148d455199ed64bf8eb2f493a1e7eb9211ce170
 category_theory.adjunction.over: 'No'
 category_theory.adjunction.reflective: Yes mathlib4#2467 239d882c4fb58361ee8b3b39fb2091320edef10a
 category_theory.adjunction.whiskering: Yes mathlib4#2408 28aa996fc6fb4317f0083c4e6daf79878d81be33
@@ -1295,7 +1295,7 @@ data.dfinsupp.order: Yes mathlib4#1942 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.dfinsupp.well_founded: Yes mathlib4#2944 e9b8651eb1ad354f4de6be35a38ef31efcd2cfaa
 data.dlist.basic: Yes mathlib4#616 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 data.dlist.instances: Yes mathlib4#1932 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-data.enat.basic: Yes mathlib4#1531 9003f28797c0664a49e4179487267c494477d853
+data.enat.basic: Yes mathlib4#1531 ceb887ddf3344dab425292e497fa2af91498437c
 data.enat.lattice: Yes mathlib4#1890 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.erased: Yes mathlib4#937 10b4e499f43088dd3bb7b5796184ad5216648ab1
 data.fin.basic: Yes mathlib4#84 008af8bb14b3ebef7e04ec3b0d63b947dee4d26a mathlib4#1084
@@ -1782,7 +1782,7 @@ data.sym.card: No mathlib4#3109 0bd2ea37bcba5769e14866170f251c9bc64e35d7
 data.sym.sym2: Yes mathlib4#1805 8631e2d5ea77f6c13054d9151d82b83069680cb1
 data.tree: Yes mathlib4#2587 ed989ff568099019c6533a4d94b27d852a5710d8
 data.two_pointing: Yes mathlib4#984 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
-data.typevec: Yes mathlib4#891 39af7d3bf61a98e928812dbc3e16f4ea8b795ca3
+data.typevec: Yes mathlib4#891 4fcbc82dc2257986c03e113f87bc5ce021243a44
 data.ulift: Yes mathlib4#703 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
 data.vector.basic: Yes mathlib4#1633 f694c7dead66f5d4c80f446c796a5aad14707f0e
 data.vector.mem: Yes mathlib4#1697 509de852e1de55e1efa8eacfa11df0823f26f226
@@ -1992,7 +1992,7 @@ linear_algebra.affine_space.matrix: 'No'
 linear_algebra.affine_space.midpoint: Yes mathlib4#2866 2196ab363eb097c008d4497125e0dde23fb36db2
 linear_algebra.affine_space.midpoint_zero: Yes mathlib4#3084 78261225eb5cedc61c5c74ecb44e5b385d13b733
 linear_algebra.affine_space.ordered: Yes mathlib4#3094 78261225eb5cedc61c5c74ecb44e5b385d13b733
-linear_algebra.affine_space.pointwise: No mathlib4#3132 e96bdfbd1e8c98a09ff75f7ac6204d142debc840
+linear_algebra.affine_space.pointwise: Yes mathlib4#3132 e96bdfbd1e8c98a09ff75f7ac6204d142debc840
 linear_algebra.affine_space.restrict: Yes mathlib4#3085 09258fb7f75d741b7eda9fa18d5c869e2135d9f1
 linear_algebra.affine_space.slope: Yes mathlib4#2728 70fd9563a21e7b963887c9360bd29b2393e6225a
 linear_algebra.alternating: 'No'

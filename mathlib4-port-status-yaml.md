@@ -3378,16 +3378,9 @@ category_theory.adjunction.mates:
 category_theory.adjunction.opposites:
   mathlib4_file: Mathlib/CategoryTheory/Adjunction/Opposites.lean
   mathlib4_pr: 2424
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3176
   ported: true
   source:
-    commit: f3ee4628e2dc737653af924c41fa681abc2a4f4a
+    commit: 0148d455199ed64bf8eb2f493a1e7eb9211ce170
     repo: leanprover-community/mathlib
 category_theory.adjunction.over:
   ported: false
@@ -5976,16 +5969,9 @@ data.dlist.instances:
 data.enat.basic:
   mathlib4_file: Mathlib/Data/ENat/Basic.lean
   mathlib4_pr: 1531
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3178
   ported: true
   source:
-    commit: 9003f28797c0664a49e4179487267c494477d853
+    commit: ceb887ddf3344dab425292e497fa2af91498437c
     repo: leanprover-community/mathlib
 data.enat.lattice:
   mathlib4_file: Mathlib/Data/ENat/Lattice.lean
@@ -9158,16 +9144,9 @@ data.two_pointing:
 data.typevec:
   mathlib4_file: Mathlib/Data/TypeVec.lean
   mathlib4_pr: 891
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3177
   ported: true
   source:
-    commit: 39af7d3bf61a98e928812dbc3e16f4ea8b795ca3
+    commit: 4fcbc82dc2257986c03e113f87bc5ce021243a44
     repo: leanprover-community/mathlib
 data.ulift:
   mathlib4_file: Mathlib/Data/ULift.lean
@@ -10137,14 +10116,9 @@ linear_algebra.affine_space.ordered:
     commit: 78261225eb5cedc61c5c74ecb44e5b385d13b733
     repo: leanprover-community/mathlib
 linear_algebra.affine_space.pointwise:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/Pointwise.lean
   mathlib4_pr: 3132
-  ported: false
+  ported: true
   source:
     commit: e96bdfbd1e8c98a09ff75f7ac6204d142debc840
     repo: leanprover-community/mathlib
