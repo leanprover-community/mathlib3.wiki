@@ -2497,7 +2497,17 @@ algebraic_topology.alternating_face_map_complex:
 algebraic_topology.cech_nerve:
   ported: false
 algebraic_topology.dold_kan.compatibility:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/Compatibility.lean
+  mathlib4_pr: 3188
   ported: false
+  source:
+    commit: 160f568dcf772b2477791c844fc605f2f91f73d1
+    repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.decomposition:
   ported: false
 algebraic_topology.dold_kan.degeneracies:
