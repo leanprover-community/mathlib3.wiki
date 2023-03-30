@@ -2112,6 +2112,7 @@ linear_algebra.std_basis: 'No'
 linear_algebra.symplectic_group: 'No'
 linear_algebra.tensor_algebra.basic: 'No'
 linear_algebra.tensor_algebra.grading: 'No'
+linear_algebra.tensor_algebra.to_tensor_power: 'No'
 linear_algebra.tensor_power: 'No'
 linear_algebra.tensor_product: Yes mathlib4#2539 b0c712376e4ef44c53c3b872157ef44dfe9f9599
 linear_algebra.tensor_product_basis: 'No'

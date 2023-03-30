@@ -10518,6 +10518,8 @@ linear_algebra.tensor_algebra.basic:
   ported: false
 linear_algebra.tensor_algebra.grading:
   ported: false
+linear_algebra.tensor_algebra.to_tensor_power:
+  ported: false
 linear_algebra.tensor_power:
   ported: false
 linear_algebra.tensor_product:
@@ -11061,6 +11063,8 @@ model_theory.language_map:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/ModelTheory/LanguageMap.lean
@@ -11085,6 +11089,8 @@ model_theory.syntax:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/ModelTheory/Syntax.lean
