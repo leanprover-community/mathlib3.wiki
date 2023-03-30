@@ -5137,6 +5137,13 @@ combinatorics.colex:
 combinatorics.composition:
   mathlib4_file: Mathlib/Combinatorics/Composition.lean
   mathlib4_pr: 2043
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3184
   ported: true
   source:
     commit: 2705404e701abc6b3127da906f40bae062a169c9
@@ -13695,6 +13702,13 @@ topology.fiber_bundle.constructions:
 topology.fiber_bundle.is_homeomorphic_trivial_bundle:
   mathlib4_file: Mathlib/Topology/FiberBundle/IsHomeomorphicTrivialBundle.lean
   mathlib4_pr: 2132
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3185
   ported: true
   source:
     commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
