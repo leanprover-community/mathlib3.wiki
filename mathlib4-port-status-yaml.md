@@ -2365,14 +2365,6 @@ algebra.star.self_adjoint:
     - color: D4C5F9
       name: mathlib3-pair
     num: 3202
-  - labels:
-    - color: f9d0c4
-      name: awaiting-author
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2719
   ported: true
   source:
     commit: 9abfa6f0727d5adc99067e325e15d1a9de17fd8e
@@ -6170,6 +6162,8 @@ data.finset.image:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3200
@@ -6282,6 +6276,8 @@ data.finset.pointwise:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3200
@@ -8974,6 +8970,8 @@ data.set.pointwise.smul:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3200
