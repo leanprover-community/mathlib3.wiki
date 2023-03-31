@@ -2531,7 +2531,7 @@ representation_theory.group_cohomology_resolution: 'No'
 representation_theory.invariants: 'No'
 representation_theory.maschke: Yes mathlib4#2986 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.adjoin.basic: Yes mathlib4#2817 a35ddf20601f85f78cd57e7f5b09ed528d71b7af
-ring_theory.adjoin.fg: 'No'
+ring_theory.adjoin.fg: No mathlib4#3199 c4658a649d216f57e99621708b09dcb3dcccbd23
 ring_theory.adjoin.field: 'No'
 ring_theory.adjoin.power_basis: 'No'
 ring_theory.adjoin.tower: 'No'

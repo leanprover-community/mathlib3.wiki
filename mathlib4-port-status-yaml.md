@@ -12320,7 +12320,15 @@ ring_theory.adjoin.basic:
     commit: a35ddf20601f85f78cd57e7f5b09ed528d71b7af
     repo: leanprover-community/mathlib
 ring_theory.adjoin.fg:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Adjoin/Fg.lean
+  mathlib4_pr: 3199
   ported: false
+  source:
+    commit: c4658a649d216f57e99621708b09dcb3dcccbd23
+    repo: leanprover-community/mathlib
 ring_theory.adjoin.field:
   ported: false
 ring_theory.adjoin.power_basis:
