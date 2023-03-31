@@ -4279,8 +4279,8 @@ category_theory.limits.preserves.shapes.zero:
     repo: leanprover-community/mathlib
 category_theory.limits.presheaf:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Presheaf.lean
@@ -12386,7 +12386,17 @@ ring_theory.adjoin.field:
 ring_theory.adjoin.power_basis:
   ported: false
 ring_theory.adjoin.tower:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Adjoin/Tower.lean
+  mathlib4_pr: 3210
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 ring_theory.adjoin_root:
   ported: false
 ring_theory.algebra_tower:
