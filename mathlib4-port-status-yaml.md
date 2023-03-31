@@ -4585,7 +4585,17 @@ category_theory.monad.coequalizer:
 category_theory.monad.equiv_mon:
   ported: false
 category_theory.monad.kleisli:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Monad/Kleisli.lean
+  mathlib4_pr: 3209
   ported: false
+  source:
+    commit: 545f0fb9837ce297da8eae0fec799d70191e97d4
+    repo: leanprover-community/mathlib
 category_theory.monad.limits:
   ported: false
 category_theory.monad.monadicity:

@@ -1035,7 +1035,7 @@ category_theory.monad.algebra: 'No'
 category_theory.monad.basic: Yes mathlib4#2969 1995c7bbdbb0adb1b6d5acdc654f6cf46ed96cfa
 category_theory.monad.coequalizer: 'No'
 category_theory.monad.equiv_mon: 'No'
-category_theory.monad.kleisli: 'No'
+category_theory.monad.kleisli: No mathlib4#3209 545f0fb9837ce297da8eae0fec799d70191e97d4
 category_theory.monad.limits: 'No'
 category_theory.monad.monadicity: 'No'
 category_theory.monad.products: 'No'
