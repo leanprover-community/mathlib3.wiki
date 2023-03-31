@@ -3854,8 +3854,8 @@ category_theory.graded_object:
   ported: false
 category_theory.grothendieck:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Grothendieck.lean
@@ -7191,6 +7191,8 @@ data.matrix.basic:
     name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
+  - color: c5c5c5
+    name: please-adopt
   - color: 006B75
     name: mathlib-port
   - color: f99094
