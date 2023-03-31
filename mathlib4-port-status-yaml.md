@@ -2505,6 +2505,8 @@ algebraic_topology.cech_nerve:
   ported: false
 algebraic_topology.dold_kan.compatibility:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/Compatibility.lean
@@ -7571,8 +7573,6 @@ data.nat.choose.multinomial:
     name: help wanted
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Data/Nat/Choose/Multinomial.lean
   mathlib4_pr: 2361
   ported: false
