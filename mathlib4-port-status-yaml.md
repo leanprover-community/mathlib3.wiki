@@ -12321,6 +12321,8 @@ ring_theory.adjoin.basic:
     repo: leanprover-community/mathlib
 ring_theory.adjoin.fg:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Adjoin/Fg.lean
