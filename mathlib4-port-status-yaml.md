@@ -11409,6 +11409,13 @@ order.antichain:
 order.antisymmetrization:
   mathlib4_file: Mathlib/Order/Antisymmetrization.lean
   mathlib4_pr: 876
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3207
   ported: true
   source:
     commit: f1a2caaf51ef593799107fe9a8d5e411599f3996
@@ -12117,6 +12124,13 @@ order.rel_classes:
 order.rel_iso.basic:
   mathlib4_file: Mathlib/Order/RelIso/Basic.lean
   mathlib4_pr: 772
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3207
   ported: true
   source:
     commit: 76171581280d5b5d1e2d1f4f37e5420357bdc636
