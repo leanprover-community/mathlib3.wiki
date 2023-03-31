@@ -1155,7 +1155,7 @@ category_theory.sums.basic: Yes mathlib4#2246 dc6c365e751e34d100e80fe6e314c3c3e0
 category_theory.thin: Yes mathlib4#822 afad8e438d03f9d89da2914aa06cb4964ba87a18
 category_theory.triangulated.basic: No mathlib4#3072 6876fa15e3158ff3e4a4e2af1fb6e1945c6e8803
 category_theory.triangulated.pretriangulated: No mathlib4#3072 6876fa15e3158ff3e4a4e2af1fb6e1945c6e8803
-category_theory.triangulated.rotate: No mathlib4#3072 6876fa15e3158ff3e4a4e2af1fb6e1945c6e8803
+category_theory.triangulated.rotate: No mathlib4#3072 94d4e70e97c36c896cb70fb42821acfed040de60
 category_theory.triangulated.triangulated: No mathlib4#3072 19786714ebe478f40b503acb4705fb058ba47303
 category_theory.types: Yes mathlib4#2294 48085f140e684306f9e7da907cd5932056d1aded
 category_theory.whiskering: Yes mathlib4#1071 d012cd09a9b256d870751284dd6a29882b0be105

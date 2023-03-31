@@ -5071,7 +5071,7 @@ category_theory.triangulated.rotate:
   mathlib4_pr: 3072
   ported: false
   source:
-    commit: 6876fa15e3158ff3e4a4e2af1fb6e1945c6e8803
+    commit: 94d4e70e97c36c896cb70fb42821acfed040de60
     repo: leanprover-community/mathlib
 category_theory.triangulated.triangulated:
   labels:
