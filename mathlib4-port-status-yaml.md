@@ -2358,6 +2358,16 @@ algebra.star.self_adjoint:
   mathlib4_pr: 1860
   mathlib4_sync_prs:
   - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: acff3f
+      name: easy
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3202
+  - labels:
     - color: f9d0c4
       name: awaiting-author
     - color: f99094
@@ -6026,6 +6036,15 @@ data.fin.succ_pred:
 data.fin.tuple.basic:
   mathlib4_file: Mathlib/Data/Fin/Tuple/Basic.lean
   mathlib4_pr: 1516
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3201
   ported: true
   source:
     commit: 008205aa645b3f194c1da47025c5f110c8406eab
@@ -6156,10 +6175,12 @@ data.finset.image:
   mathlib4_pr: 1586
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 3200
   ported: true
   source:
@@ -6268,10 +6289,12 @@ data.finset.pointwise:
   mathlib4_pr: 1911
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 3200
   ported: true
   source:
@@ -8962,10 +8985,12 @@ data.set.pointwise.smul:
   mathlib4_pr: 1473
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 3200
   ported: true
   source:
@@ -10248,10 +10273,10 @@ linear_algebra.direct_sum.finsupp:
   ported: false
 linear_algebra.direct_sum.tensor_product:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/DirectSum/TensorProduct.lean
   mathlib4_pr: 2977
   ported: false
@@ -12340,10 +12365,10 @@ ring_theory.adjoin.basic:
     repo: leanprover-community/mathlib
 ring_theory.adjoin.fg:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Adjoin/Fg.lean
   mathlib4_pr: 3199
   ported: false
