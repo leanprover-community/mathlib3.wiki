@@ -8868,6 +8868,8 @@ data.set.lattice:
     repo: leanprover-community/mathlib
 data.set.list:
   labels:
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   - color: 06e039
