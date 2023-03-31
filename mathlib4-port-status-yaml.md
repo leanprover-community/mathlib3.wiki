@@ -6158,18 +6158,9 @@ data.finset.functor:
 data.finset.image:
   mathlib4_file: Mathlib/Data/Finset/Image.lean
   mathlib4_pr: 1586
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3200
   ported: true
   source:
-    commit: 9003f28797c0664a49e4179487267c494477d853
+    commit: b685f506164f8d17a6404048bc4d696739c5d976
     repo: leanprover-community/mathlib
 data.finset.interval:
   labels:
@@ -6272,18 +6263,9 @@ data.finset.pimage:
 data.finset.pointwise:
   mathlib4_file: Mathlib/Data/Finset/Pointwise.lean
   mathlib4_pr: 1911
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3200
   ported: true
   source:
-    commit: 517cc149e0b515d2893baa376226ed10feb319c7
+    commit: b685f506164f8d17a6404048bc4d696739c5d976
     repo: leanprover-community/mathlib
 data.finset.powerset:
   mathlib4_file: Mathlib/Data/Finset/Powerset.lean
@@ -8966,18 +8948,9 @@ data.set.pointwise.smul:
     message: Only minor fixes to to_additive required
   mathlib4_file: Mathlib/Data/Set/Pointwise/SMul.lean
   mathlib4_pr: 1473
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3200
   ported: true
   source:
-    commit: c227d107bbada5d0d9d20287e3282c0a7f1651a0
+    commit: b685f506164f8d17a6404048bc4d696739c5d976
     repo: leanprover-community/mathlib
 data.set.pointwise.support:
   mathlib4_file: Mathlib/Data/Set/Pointwise/Support.lean

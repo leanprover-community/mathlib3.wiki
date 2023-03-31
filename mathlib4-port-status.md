@@ -1325,7 +1325,7 @@ data.finset.fin: Yes mathlib4#1597 9003f28797c0664a49e4179487267c494477d853
 data.finset.finsupp: Yes mathlib4#1990 59694bd07f0a39c5beccba34bd9f413a160782bf
 data.finset.fold: Yes mathlib4#1588 9003f28797c0664a49e4179487267c494477d853
 data.finset.functor: Yes mathlib4#1974 bcfa726826abd57587355b4b5b7e78ad6527b7e4
-data.finset.image: Yes mathlib4#1586 9003f28797c0664a49e4179487267c494477d853
+data.finset.image: Yes mathlib4#1586 b685f506164f8d17a6404048bc4d696739c5d976
 data.finset.interval: No mathlib4#2169 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 data.finset.lattice: Yes mathlib4#1606 1c857a1f6798cb054be942199463c2cf904cb937
 data.finset.locally_finite: Yes mathlib4#1837 f24cc2891c0e328f0ee8c57387103aa462c44b5e
@@ -1339,7 +1339,7 @@ data.finset.pairwise: Yes mathlib4#1624 9003f28797c0664a49e4179487267c494477d853
 data.finset.pi: Yes mathlib4#1590 4c586d291f189eecb9d00581aeb3dd998ac34442
 data.finset.pi_induction: Yes mathlib4#1859 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 data.finset.pimage: Yes mathlib4#1965 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-data.finset.pointwise: Yes mathlib4#1911 517cc149e0b515d2893baa376226ed10feb319c7
+data.finset.pointwise: Yes mathlib4#1911 b685f506164f8d17a6404048bc4d696739c5d976
 data.finset.powerset: Yes mathlib4#1622 9003f28797c0664a49e4179487267c494477d853
 data.finset.preimage: Yes mathlib4#1746 2445c98ae4b87eabebdde552593519b9b6dc350c
 data.finset.prod: Yes mathlib4#1599 9003f28797c0664a49e4179487267c494477d853
@@ -1755,7 +1755,7 @@ data.set.pointwise.finite: Yes mathlib4#1844 517cc149e0b515d2893baa376226ed10feb
 data.set.pointwise.interval: Yes mathlib4#1481 2196ab363eb097c008d4497125e0dde23fb36db2
 data.set.pointwise.iterate: Yes mathlib4#1563 9003f28797c0664a49e4179487267c494477d853
 data.set.pointwise.list_of_fn: Yes mathlib4#1634 f694c7dead66f5d4c80f446c796a5aad14707f0e
-data.set.pointwise.smul: Yes mathlib4#1473 c227d107bbada5d0d9d20287e3282c0a7f1651a0
+data.set.pointwise.smul: Yes mathlib4#1473 b685f506164f8d17a6404048bc4d696739c5d976
   Only minor fixes to to_additive required
 data.set.pointwise.support: Yes mathlib4#1915 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.set.prod: Yes mathlib4#1004 27f315c5591c84687852f816d8ef31fe103d03de
