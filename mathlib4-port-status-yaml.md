@@ -384,7 +384,7 @@ algebra.category.Ring.adjunctions:
 algebra.category.Ring.basic:
   labels:
   - color: cc317c
-    name: help wanted
+    name: help-wanted
   - color: c5c5c5
     name: please-adopt
   - color: 006B75
@@ -558,7 +558,7 @@ algebra.direct_sum.basic:
 algebra.direct_sum.decomposition:
   labels:
   - color: cc317c
-    name: help wanted
+    name: help-wanted
   - color: e899cd
     name: WIP
   - color: 006B75
@@ -1277,7 +1277,7 @@ algebra.lie.subalgebra:
 algebra.lie.submodule:
   labels:
   - color: cc317c
-    name: help wanted
+    name: help-wanted
   - color: e899cd
     name: WIP
   - color: 006B75
@@ -1498,7 +1498,7 @@ algebra.order.absolute_value:
   mathlib4_sync_prs:
   - labels:
     - color: cc317c
-      name: help wanted
+      name: help-wanted
     - color: ffee44
       name: awaiting-review
     - color: f99094
@@ -1681,7 +1681,7 @@ algebra.order.hom.basic:
   mathlib4_sync_prs:
   - labels:
     - color: cc317c
-      name: help wanted
+      name: help-wanted
     - color: ffee44
       name: awaiting-review
     - color: f99094
@@ -1903,7 +1903,7 @@ algebra.order.positive.ring:
 algebra.order.rearrangement:
   labels:
   - color: cc317c
-    name: help wanted
+    name: help-wanted
   - color: e899cd
     name: WIP
   - color: 006B75
@@ -2010,7 +2010,7 @@ algebra.order.to_interval_mod:
     message: Would be nice to finish mathlib3#17743 first
   labels:
   - color: cc317c
-    name: help wanted
+    name: help-wanted
   - color: e899cd
     name: WIP
   - color: 006B75
@@ -2156,7 +2156,7 @@ algebra.ring.basic:
 algebra.ring.boolean_ring:
   labels:
   - color: cc317c
-    name: help wanted
+    name: help-wanted
   - color: c5c5c5
     name: please-adopt
   - color: 006B75
@@ -2608,7 +2608,7 @@ analysis.box_integral.basic:
 analysis.box_integral.box.basic:
   labels:
   - color: cc317c
-    name: help wanted
+    name: help-wanted
   - color: e899cd
     name: WIP
   - color: 006B75
@@ -3442,7 +3442,7 @@ category_theory.bicategory.coherence_tactic:
 category_theory.bicategory.free:
   labels:
   - color: cc317c
-    name: help wanted
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Bicategory/Free.lean
@@ -4455,7 +4455,7 @@ category_theory.limits.shapes.types:
 category_theory.limits.shapes.wide_equalizers:
   labels:
   - color: cc317c
-    name: help wanted
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/WideEqualizers.lean
@@ -4622,7 +4622,7 @@ category_theory.monoidal.discrete:
 category_theory.monoidal.free.basic:
   labels:
   - color: cc317c
-    name: help wanted
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Free/Basic.lean
@@ -5100,7 +5100,7 @@ category_theory.whiskering:
 category_theory.with_terminal:
   labels:
   - color: cc317c
-    name: help wanted
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/WithTerminal.lean
@@ -5569,7 +5569,7 @@ computability.reduce:
 computability.regular_expressions:
   labels:
   - color: cc317c
-    name: help wanted
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Computability/RegularExpressions.lean
@@ -5789,7 +5789,7 @@ data.analysis.topology:
 data.array.lemmas:
   labels:
   - color: cc317c
-    name: help wanted
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Array/Lemmas.lean
@@ -6327,7 +6327,7 @@ data.finset.sum:
 data.finset.sups:
   labels:
   - color: cc317c
-    name: help wanted
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Finset/Sups.lean
@@ -7186,7 +7186,7 @@ data.matrix.basic:
       to wait for mathlib3#18696.
   labels:
   - color: cc317c
-    name: help wanted
+    name: help-wanted
   - color: 1d76db
     name: blocked-by-other-PR
   - color: ffee44
@@ -7441,7 +7441,7 @@ data.mv_polynomial.invertible:
 data.mv_polynomial.monad:
   labels:
   - color: cc317c
-    name: help wanted
+    name: help-wanted
   - color: e899cd
     name: WIP
   - color: 006B75
@@ -7578,7 +7578,7 @@ data.nat.choose.factorization:
 data.nat.choose.multinomial:
   labels:
   - color: cc317c
-    name: help wanted
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Nat/Choose/Multinomial.lean
@@ -8227,7 +8227,7 @@ data.polynomial.integral_normalization:
 data.polynomial.laurent:
   labels:
   - color: cc317c
-    name: help wanted
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Polynomial/Laurent.lean
@@ -8348,7 +8348,7 @@ data.qpf.multivariate.basic:
 data.qpf.multivariate.constructions.cofix:
   labels:
   - color: cc317c
-    name: help wanted
+    name: help-wanted
   - color: e899cd
     name: WIP
   - color: 006B75
@@ -9467,7 +9467,7 @@ geometry.manifold.bump_function:
 geometry.manifold.charted_space:
   labels:
   - color: cc317c
-    name: help wanted
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Geometry/Manifold/ChartedSpace.lean
@@ -10313,7 +10313,7 @@ linear_algebra.invariant_basis_number:
 linear_algebra.isomorphisms:
   labels:
   - color: cc317c
-    name: help wanted
+    name: help-wanted
   - color: e899cd
     name: WIP
   - color: 006B75
@@ -10485,7 +10485,7 @@ linear_algebra.quotient:
 linear_algebra.quotient_pi:
   labels:
   - color: cc317c
-    name: help wanted
+    name: help-wanted
   - color: e899cd
     name: WIP
   - color: 006B75
@@ -10599,7 +10599,7 @@ logic.equiv.array:
       see `data.array.lemmas` above?
   labels:
   - color: cc317c
-    name: help wanted
+    name: help-wanted
   - color: e899cd
     name: WIP
   - color: 1d76db
@@ -10694,7 +10694,7 @@ logic.equiv.set:
 logic.equiv.transfer_instance:
   labels:
   - color: cc317c
-    name: help wanted
+    name: help-wanted
   - color: e899cd
     name: WIP
   - color: 006B75
@@ -11231,7 +11231,7 @@ number_theory.legendre_symbol.jacobi_symbol:
 number_theory.legendre_symbol.mul_character:
   labels:
   - color: cc317c
-    name: help wanted
+    name: help-wanted
   - color: e899cd
     name: WIP
   - color: 006B75
@@ -12486,7 +12486,7 @@ ring_theory.fractional_ideal:
 ring_theory.free_comm_ring:
   labels:
   - color: cc317c
-    name: help wanted
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/FreeCommRing.lean
@@ -12564,7 +12564,7 @@ ring_theory.ideal.quotient:
 ring_theory.ideal.quotient_operations:
   labels:
   - color: cc317c
-    name: help wanted
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Ideal/QuotientOperations.lean
@@ -13040,7 +13040,7 @@ set_theory.game.pgame:
     message: Contains a local tactic `pgame_wf_tac`
   labels:
   - color: cc317c
-    name: help wanted
+    name: help-wanted
   - color: e899cd
     name: WIP
   - color: 006B75
@@ -13114,7 +13114,7 @@ set_theory.ordinal.natural_ops:
 set_theory.ordinal.notation:
   labels:
   - color: cc317c
-    name: help wanted
+    name: help-wanted
   - color: c5c5c5
     name: please-adopt
   - color: 006B75
@@ -13505,7 +13505,7 @@ topology.algebra.uniform_convergence:
 topology.algebra.uniform_field:
   labels:
   - color: cc317c
-    name: help wanted
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/Algebra/UniformField.lean
@@ -13611,7 +13611,7 @@ topology.category.Top.adjunctions:
 topology.category.Top.basic:
   labels:
   - color: cc317c
-    name: help wanted
+    name: help-wanted
   - color: e899cd
     name: WIP
   - color: 006B75
@@ -13748,7 +13748,7 @@ topology.fiber_bundle.basic:
 topology.fiber_bundle.constructions:
   labels:
   - color: cc317c
-    name: help wanted
+    name: help-wanted
   - color: e899cd
     name: WIP
   - color: 006B75
