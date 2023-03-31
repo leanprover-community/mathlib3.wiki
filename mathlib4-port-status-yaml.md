@@ -6181,12 +6181,12 @@ data.finset.image:
     repo: leanprover-community/mathlib
 data.finset.interval:
   labels:
-  - color: cc317c
-    name: help wanted
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Data/Finset/Interval.lean
   mathlib4_pr: 2169
   ported: false
@@ -12689,14 +12689,9 @@ ring_theory.mv_polynomial.tower:
     commit: bb168510ef455e9280a152e7f31673cabd3d7496
     repo: leanprover-community/mathlib
 ring_theory.mv_polynomial.weighted_homogeneous:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/MvPolynomial/WeightedHomogeneous.lean
   mathlib4_pr: 3192
-  ported: false
+  ported: true
   source:
     commit: bcbee715ab85a4f516c814effdf232618c0322af
     repo: leanprover-community/mathlib
