@@ -6986,10 +6986,8 @@ data.list.infix:
     repo: leanprover-community/mathlib
 data.list.intervals:
   labels:
-  - color: cc317c
-    name: help wanted
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/List/Intervals.lean
@@ -8861,7 +8859,17 @@ data.set.lattice:
     commit: b86832321b586c6ac23ef8cdef6a7a27e42b13bd
     repo: leanprover-community/mathlib
 data.set.list:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Set/List.lean
+  mathlib4_pr: 3203
   ported: false
+  source:
+    commit: 2ec920d35348cb2d13ac0e1a2ad9df0fdf1a76b4
+    repo: leanprover-community/mathlib
 data.set.mul_antidiagonal:
   mathlib4_file: Mathlib/Data/Set/MulAntidiagonal.lean
   mathlib4_pr: 2152

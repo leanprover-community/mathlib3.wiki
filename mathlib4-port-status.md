@@ -1742,7 +1742,7 @@ data.set.intervals.surj_on: Yes mathlib4#1064 a59dad53320b73ef180174aae867addd70
 data.set.intervals.unordered_interval: Yes mathlib4#1062 9003f28797c0664a49e4179487267c494477d853
 data.set.intervals.with_bot_top: Yes mathlib4#1072 d012cd09a9b256d870751284dd6a29882b0be105
 data.set.lattice: Yes mathlib4#1121 b86832321b586c6ac23ef8cdef6a7a27e42b13bd
-data.set.list: 'No'
+data.set.list: No mathlib4#3203 2ec920d35348cb2d13ac0e1a2ad9df0fdf1a76b4
 data.set.mul_antidiagonal: Yes mathlib4#2152 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 data.set.n_ary: Yes mathlib4#969 517cc149e0b515d2893baa376226ed10feb319c7
 data.set.opposite: Yes mathlib4#983 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
