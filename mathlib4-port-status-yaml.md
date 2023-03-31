@@ -10242,7 +10242,17 @@ linear_algebra.dfinsupp:
 linear_algebra.dimension:
   ported: false
 linear_algebra.direct_sum.finsupp:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/DirectSum/Finsupp.lean
+  mathlib4_pr: 3205
   ported: false
+  source:
+    commit: 9b9d125b7be0930f564a68f1d73ace10cf46064d
+    repo: leanprover-community/mathlib
 linear_algebra.direct_sum.tensor_product:
   mathlib4_file: Mathlib/LinearAlgebra/DirectSum/TensorProduct.lean
   mathlib4_pr: 2977
