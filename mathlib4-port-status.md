@@ -703,7 +703,7 @@ analysis.normed.group.seminorm: Yes mathlib4#2400 28aa996fc6fb4317f0083c4e6daf79
 analysis.normed.order.basic: 'No'
 analysis.normed.order.lattice: Yes mathlib4#2851 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 analysis.normed.order.upper_lower: 'No'
-analysis.normed.ring.seminorm: 'No'
+analysis.normed.ring.seminorm: No mathlib4#3211 7ea604785a41a0681eac70c5a82372493dbefc68
 analysis.normed_space.M_structure: Yes mathlib4#2915 d11893b411025250c8e61ff2f12ccbd7ee35ab15
 analysis.normed_space.add_torsor: 'No'
 analysis.normed_space.add_torsor_bases: 'No'

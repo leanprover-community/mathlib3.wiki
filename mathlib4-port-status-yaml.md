@@ -3045,7 +3045,15 @@ analysis.normed.order.lattice:
 analysis.normed.order.upper_lower:
   ported: false
 analysis.normed.ring.seminorm:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  mathlib4_file: Mathlib/Analysis/Normed/Ring/Seminorm.lean
+  mathlib4_pr: 3211
   ported: false
+  source:
+    commit: 7ea604785a41a0681eac70c5a82372493dbefc68
+    repo: leanprover-community/mathlib
 analysis.normed_space.M_structure:
   mathlib4_file: Mathlib/Analysis/NormedSpace/MStructure.lean
   mathlib4_pr: 2915
