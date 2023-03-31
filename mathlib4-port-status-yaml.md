@@ -2364,8 +2364,6 @@ algebra.star.self_adjoint:
       name: easy
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3202
   - labels:
     - color: f9d0c4
