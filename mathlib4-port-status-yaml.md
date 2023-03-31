@@ -3691,14 +3691,9 @@ category_theory.discrete_category:
     commit: 369525b73f229ccd76a6ec0e0e0bf2be57599768
     repo: leanprover-community/mathlib
 category_theory.elements:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Elements.lean
   mathlib4_pr: 2815
-  ported: false
+  ported: true
   source:
     commit: 8a318021995877a44630c898d0b2bc376fceef3b
     repo: leanprover-community/mathlib
@@ -12357,14 +12352,9 @@ ring_theory.adjoin.basic:
     commit: a35ddf20601f85f78cd57e7f5b09ed528d71b7af
     repo: leanprover-community/mathlib
 ring_theory.adjoin.fg:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Adjoin/Fg.lean
   mathlib4_pr: 3199
-  ported: false
+  ported: true
   source:
     commit: c4658a649d216f57e99621708b09dcb3dcccbd23
     repo: leanprover-community/mathlib

@@ -887,7 +887,7 @@ category_theory.connected_components: Yes mathlib4#2843 70fd9563a21e7b963887c936
 category_theory.core: Yes mathlib4#2305 369525b73f229ccd76a6ec0e0e0bf2be57599768
 category_theory.differential_object: 'No'
 category_theory.discrete_category: Yes mathlib4#2326 369525b73f229ccd76a6ec0e0e0bf2be57599768
-category_theory.elements: No mathlib4#2815 8a318021995877a44630c898d0b2bc376fceef3b
+category_theory.elements: Yes mathlib4#2815 8a318021995877a44630c898d0b2bc376fceef3b
 category_theory.elementwise: Yes mathlib4#2872 70fd9563a21e7b963887c9360bd29b2393e6225a
   blocked by missing elementwise tactic
 category_theory.endofunctor.algebra: 'No'
@@ -2531,7 +2531,7 @@ representation_theory.group_cohomology_resolution: 'No'
 representation_theory.invariants: 'No'
 representation_theory.maschke: Yes mathlib4#2986 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.adjoin.basic: Yes mathlib4#2817 a35ddf20601f85f78cd57e7f5b09ed528d71b7af
-ring_theory.adjoin.fg: No mathlib4#3199 c4658a649d216f57e99621708b09dcb3dcccbd23
+ring_theory.adjoin.fg: Yes mathlib4#3199 c4658a649d216f57e99621708b09dcb3dcccbd23
 ring_theory.adjoin.field: 'No'
 ring_theory.adjoin.power_basis: 'No'
 ring_theory.adjoin.tower: 'No'
