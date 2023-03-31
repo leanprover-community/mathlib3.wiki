@@ -10094,8 +10094,6 @@ linear_algebra.affine_space.basis:
   ported: false
 linear_algebra.affine_space.combination:
   labels:
-  - color: cc317c
-    name: help wanted
   - color: e899cd
     name: WIP
   - color: 006B75
