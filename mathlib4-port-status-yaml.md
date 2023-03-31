@@ -3853,7 +3853,17 @@ category_theory.glue_data:
 category_theory.graded_object:
   ported: false
 category_theory.grothendieck:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Grothendieck.lean
+  mathlib4_pr: 3204
   ported: false
+  source:
+    commit: 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
+    repo: leanprover-community/mathlib
 category_theory.groupoid:
   mathlib4_file: Mathlib/CategoryTheory/Groupoid.lean
   mathlib4_pr: 2282
@@ -5501,6 +5511,8 @@ computability.NFA:
     repo: leanprover-community/mathlib
 computability.ackermann:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -6027,8 +6039,6 @@ data.fin.tuple.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3201
   ported: true
   source:
