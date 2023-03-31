@@ -10953,6 +10953,8 @@ measure_theory.group.arithmetic:
   ported: false
 measure_theory.group.fundamental_domain:
   ported: false
+measure_theory.group.geometry_of_numbers:
+  ported: false
 measure_theory.group.integration:
   ported: false
 measure_theory.group.measurable_equiv:
