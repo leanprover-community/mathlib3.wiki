@@ -12702,10 +12702,10 @@ ring_theory.mv_polynomial.tower:
     repo: leanprover-community/mathlib
 ring_theory.mv_polynomial.weighted_homogeneous:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/MvPolynomial/WeightedHomogeneous.lean
   mathlib4_pr: 3192
   ported: false
