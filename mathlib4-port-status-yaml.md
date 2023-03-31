@@ -423,8 +423,8 @@ algebra.char_p.basic:
   mathlib4_pr: 2845
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3191
@@ -3692,10 +3692,10 @@ category_theory.discrete_category:
     repo: leanprover-community/mathlib
 category_theory.elements:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Elements.lean
   mathlib4_pr: 2815
   ported: false
@@ -6355,8 +6355,6 @@ data.finset.sups:
     name: help wanted
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Data/Finset/Sups.lean
   mathlib4_pr: 1663
   ported: false
@@ -9251,8 +9249,8 @@ data.zmod.basic:
   mathlib4_pr: 2870
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3191
@@ -10272,14 +10270,9 @@ linear_algebra.dimension:
 linear_algebra.direct_sum.finsupp:
   ported: false
 linear_algebra.direct_sum.tensor_product:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/DirectSum/TensorProduct.lean
   mathlib4_pr: 2977
-  ported: false
+  ported: true
   source:
     commit: 9b9d125b7be0930f564a68f1d73ace10cf46064d
     repo: leanprover-community/mathlib
@@ -12709,10 +12702,8 @@ ring_theory.mv_polynomial.tower:
     repo: leanprover-community/mathlib
 ring_theory.mv_polynomial.weighted_homogeneous:
   labels:
-  - color: cc317c
-    name: help wanted
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/MvPolynomial/WeightedHomogeneous.lean
