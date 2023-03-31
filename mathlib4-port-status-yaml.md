@@ -9066,7 +9066,7 @@ data.stream.init:
     repo: leanprover-community/mathlib
 data.string.basic:
   comment:
-    message: mathlib4#1054 ; WIP @chabulhwi
+    message: mathlib4#1054
   labels:
   - color: ffee44
     name: awaiting-review
