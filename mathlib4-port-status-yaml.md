@@ -12612,7 +12612,7 @@ ring_theory.ideal.quotient_operations:
   mathlib4_pr: 2757
   ported: false
   source:
-    commit: e7f0ddbf65bd7181a85edb74b64bdc35ba4bdc74
+    commit: d3acee0d776b15ffb8318f327325ff343cc8bdcc
     repo: leanprover-community/mathlib
 ring_theory.int.basic:
   mathlib4_file: Mathlib/RingTheory/Int/Basic.lean
