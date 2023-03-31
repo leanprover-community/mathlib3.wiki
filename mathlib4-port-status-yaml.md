@@ -10692,7 +10692,19 @@ logic.equiv.set:
     commit: aba57d4d3dae35460225919dcd82fe91355162f9
     repo: leanprover-community/mathlib
 logic.equiv.transfer_instance:
+  labels:
+  - color: cc317c
+    name: help wanted
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Logic/Equiv/TransferInstance.lean
+  mathlib4_pr: 3206
   ported: false
+  source:
+    commit: ec1c7d810034d4202b0dd239112d1792be9f6fdc
+    repo: leanprover-community/mathlib
 logic.function.basic:
   mathlib4_file: Mathlib/Logic/Function/Basic.lean
   mathlib4_pr: 13
