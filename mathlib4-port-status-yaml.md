@@ -3682,10 +3682,8 @@ category_theory.discrete_category:
     repo: leanprover-community/mathlib
 category_theory.elements:
   labels:
-  - color: cc317c
-    name: help wanted
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Elements.lean
