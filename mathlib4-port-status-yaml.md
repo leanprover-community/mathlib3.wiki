@@ -13762,16 +13762,9 @@ topology.fiber_bundle.constructions:
 topology.fiber_bundle.is_homeomorphic_trivial_bundle:
   mathlib4_file: Mathlib/Topology/FiberBundle/IsHomeomorphicTrivialBundle.lean
   mathlib4_pr: 2132
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3185
   ported: true
   source:
-    commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+    commit: be2c24f56783935652cefffb4bfca7e4b25d167e
     repo: leanprover-community/mathlib
 topology.fiber_bundle.trivialization:
   mathlib4_file: Mathlib/Topology/FiberBundle/Trivialization.lean
