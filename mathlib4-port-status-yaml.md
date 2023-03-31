@@ -7023,7 +7023,7 @@ data.list.lemmas:
   mathlib4_pr: 1351
   ported: true
   source:
-    commit: 975c8c329887c50db6f3556a5f382292ee152ff9
+    commit: 2ec920d35348cb2d13ac0e1a2ad9df0fdf1a76b4
     repo: leanprover-community/mathlib
 data.list.lex:
   mathlib4_file: Mathlib/Data/List/Lex.lean
@@ -7251,7 +7251,7 @@ data.multiset.basic:
   mathlib4_pr: 429
   ported: true
   source:
-    commit: 47adfab39a11a072db552f47594bf8ed2cf8a722
+    commit: 2ec920d35348cb2d13ac0e1a2ad9df0fdf1a76b4
     repo: leanprover-community/mathlib
 data.multiset.bind:
   mathlib4_file: Mathlib/Data/Multiset/Bind.lean
@@ -8869,16 +8869,9 @@ data.set.lattice:
     commit: b86832321b586c6ac23ef8cdef6a7a27e42b13bd
     repo: leanprover-community/mathlib
 data.set.list:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Set/List.lean
   mathlib4_pr: 3203
-  ported: false
+  ported: true
   source:
     commit: 2ec920d35348cb2d13ac0e1a2ad9df0fdf1a76b4
     repo: leanprover-community/mathlib
@@ -9997,7 +9990,7 @@ group_theory.submonoid.membership:
   mathlib4_pr: 1699
   ported: true
   source:
-    commit: 509de852e1de55e1efa8eacfa11df0823f26f226
+    commit: 2ec920d35348cb2d13ac0e1a2ad9df0fdf1a76b4
     repo: leanprover-community/mathlib
 group_theory.submonoid.operations:
   mathlib4_file: Mathlib/GroupTheory/Submonoid/Operations.lean

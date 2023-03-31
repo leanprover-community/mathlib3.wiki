@@ -1451,7 +1451,7 @@ data.list.infix: Yes mathlib4#1350 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
 data.list.intervals: No mathlib4#1479 7b78d1776212a91ecc94cf601f83bdcc46b04213
 data.list.join: Yes mathlib4#1395 18a5306c091183ac90884daa9373fa3b178e8607
 data.list.lattice: Yes mathlib4#1449 dd71334db81d0bd444af1ee339a29298bef40734
-data.list.lemmas: Yes mathlib4#1351 975c8c329887c50db6f3556a5f382292ee152ff9
+data.list.lemmas: Yes mathlib4#1351 2ec920d35348cb2d13ac0e1a2ad9df0fdf1a76b4
 data.list.lex: Yes mathlib4#672 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 data.list.min_max: Yes mathlib4#1352 6d0adfa76594f304b4650d098273d4366edeb61b
 data.list.nat_antidiagonal: Yes mathlib4#1474 7b78d1776212a91ecc94cf601f83bdcc46b04213
@@ -1492,7 +1492,7 @@ data.matrix.rank: 'No'
 data.mllist: Yes mathlib4#2945 8f6fd1b69096c6a587f745d354306c0d46396915 probably not
   needed
 data.multiset.antidiagonal: Yes mathlib4#1562 9003f28797c0664a49e4179487267c494477d853
-data.multiset.basic: Yes mathlib4#429 47adfab39a11a072db552f47594bf8ed2cf8a722 mathlib4#1491
+data.multiset.basic: Yes mathlib4#429 2ec920d35348cb2d13ac0e1a2ad9df0fdf1a76b4 mathlib4#1491
   ; ad hoc port exists
 data.multiset.bind: Yes mathlib4#1537 f694c7dead66f5d4c80f446c796a5aad14707f0e
 data.multiset.dedup: Yes mathlib4#1541 9003f28797c0664a49e4179487267c494477d853
@@ -1742,7 +1742,7 @@ data.set.intervals.surj_on: Yes mathlib4#1064 a59dad53320b73ef180174aae867addd70
 data.set.intervals.unordered_interval: Yes mathlib4#1062 9003f28797c0664a49e4179487267c494477d853
 data.set.intervals.with_bot_top: Yes mathlib4#1072 d012cd09a9b256d870751284dd6a29882b0be105
 data.set.lattice: Yes mathlib4#1121 b86832321b586c6ac23ef8cdef6a7a27e42b13bd
-data.set.list: No mathlib4#3203 2ec920d35348cb2d13ac0e1a2ad9df0fdf1a76b4
+data.set.list: Yes mathlib4#3203 2ec920d35348cb2d13ac0e1a2ad9df0fdf1a76b4
 data.set.mul_antidiagonal: Yes mathlib4#2152 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 data.set.n_ary: Yes mathlib4#969 517cc149e0b515d2893baa376226ed10feb319c7
 data.set.opposite: Yes mathlib4#983 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
@@ -1966,7 +1966,7 @@ group_theory.submonoid.basic: Yes mathlib4#1224 feb99064803fd3108e37c18b0f77d0a8
 group_theory.submonoid.center: Yes mathlib4#1315 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
 group_theory.submonoid.centralizer: Yes mathlib4#1324 44b58b42794e5abe2bf86397c38e26b587e07e59
 group_theory.submonoid.inverses: Yes mathlib4#1987 59694bd07f0a39c5beccba34bd9f413a160782bf
-group_theory.submonoid.membership: Yes mathlib4#1699 509de852e1de55e1efa8eacfa11df0823f26f226
+group_theory.submonoid.membership: Yes mathlib4#1699 2ec920d35348cb2d13ac0e1a2ad9df0fdf1a76b4
 group_theory.submonoid.operations: Yes mathlib4#1281 cf8e77c636317b059a8ce20807a29cf3772a0640
 group_theory.submonoid.pointwise: Yes mathlib4#1977 2bbc7e3884ba234309d2a43b19144105a753292e
 group_theory.subsemigroup.basic: Yes mathlib4#1180 feb99064803fd3108e37c18b0f77d0a8344677a3
