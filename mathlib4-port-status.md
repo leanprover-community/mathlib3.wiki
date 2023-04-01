@@ -2023,7 +2023,7 @@ linear_algebra.cross_product: 'No'
 linear_algebra.determinant: 'No'
 linear_algebra.dfinsupp: Yes mathlib4#2550 a148d797a1094ab554ad4183a4ad6f130358ef64
 linear_algebra.dimension: 'No'
-linear_algebra.direct_sum.finsupp: 'No'
+linear_algebra.direct_sum.finsupp: Yes mathlib4#3205 9b9d125b7be0930f564a68f1d73ace10cf46064d
 linear_algebra.direct_sum.tensor_product: Yes mathlib4#2977 9b9d125b7be0930f564a68f1d73ace10cf46064d
 linear_algebra.dual: 'No'
 linear_algebra.eigenspace: 'No'
