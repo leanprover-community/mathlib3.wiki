@@ -8779,6 +8779,13 @@ data.set.equitable:
 data.set.finite:
   mathlib4_file: Mathlib/Data/Set/Finite.lean
   mathlib4_pr: 1734
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3214
   ported: true
   source:
     commit: 517cc149e0b515d2893baa376226ed10feb319c7
@@ -8984,6 +8991,13 @@ data.set.pointwise.big_operators:
 data.set.pointwise.finite:
   mathlib4_file: Mathlib/Data/Set/Pointwise/Finite.lean
   mathlib4_pr: 1844
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3214
   ported: true
   source:
     commit: 517cc149e0b515d2893baa376226ed10feb319c7
