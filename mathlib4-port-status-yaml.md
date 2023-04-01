@@ -2395,6 +2395,13 @@ algebra.star.unitary:
 algebra.support:
   mathlib4_file: Mathlib/Algebra/Support.lean
   mathlib4_pr: 1747
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3213
   ported: true
   source:
     commit: 2445c98ae4b87eabebdde552593519b9b6dc350c
@@ -6750,6 +6757,13 @@ data.int.cast.prod:
 data.int.char_zero:
   mathlib4_file: Mathlib/Data/Int/CharZero.lean
   mathlib4_pr: 1029
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3213
   ported: true
   source:
     commit: acee671f47b8e7972a1eb6f4eed74b4b3abce829
@@ -8600,6 +8614,13 @@ data.real.enat_ennreal:
 data.real.ennreal:
   mathlib4_file: Mathlib/Data/Real/ENNReal.lean
   mathlib4_pr: 2388
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3213
   ported: true
   source:
     commit: 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
@@ -8709,6 +8730,13 @@ data.set.accumulate:
 data.set.basic:
   mathlib4_file: Mathlib/Data/Set/Basic.lean
   mathlib4_pr: 892
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3213
   ported: true
   source:
     commit: 75608affb24b4f48699fbcd38f227827f7793771
@@ -10737,6 +10765,13 @@ logic.equiv.transfer_instance:
 logic.function.basic:
   mathlib4_file: Mathlib/Logic/Function/Basic.lean
   mathlib4_pr: 13
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3213
   ported: true
   source:
     commit: d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
@@ -11607,6 +11642,13 @@ order.concept:
 order.conditionally_complete_lattice.basic:
   mathlib4_file: Mathlib/Order/ConditionallyCompleteLattice/Basic.lean
   mathlib4_pr: null
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3213
   ported: true
   source:
     commit: 207cfac9fcd06138865b5d04f7091e46d9320432
