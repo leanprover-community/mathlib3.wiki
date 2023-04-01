@@ -431,18 +431,9 @@ algebra.char_p.algebra:
 algebra.char_p.basic:
   mathlib4_file: Mathlib/Algebra/CharP/Basic.lean
   mathlib4_pr: 2845
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3191
   ported: true
   source:
-    commit: 05a78c9451101108e638a0f213fb1bed82483545
+    commit: ceb887ddf3344dab425292e497fa2af91498437c
     repo: leanprover-community/mathlib
 algebra.char_p.char_and_card:
   ported: false
@@ -9273,15 +9264,6 @@ data.zmod.algebra:
 data.zmod.basic:
   mathlib4_file: Mathlib/Data/ZMod/Basic.lean
   mathlib4_pr: 2870
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3191
   ported: true
   source:
     commit: 297619ec79dedf23525458b6bf5bf35c736fd2b8
@@ -12841,15 +12823,6 @@ ring_theory.perfection:
 ring_theory.polynomial.basic:
   mathlib4_file: Mathlib/RingTheory/Polynomial/Basic.lean
   mathlib4_pr: 3067
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3191
   ported: true
   source:
     commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
