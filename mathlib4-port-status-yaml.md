@@ -288,8 +288,8 @@ algebra.category.Group.biproducts:
   ported: false
 algebra.category.Group.colimits:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Category/Group/Colimits.lean
