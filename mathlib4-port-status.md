@@ -83,7 +83,7 @@ algebra.category.Group.abelian: 'No'
 algebra.category.Group.adjunctions: 'No'
 algebra.category.Group.basic: Yes mathlib4#3036 524793de15bc4c52ee32d254e7d7867c7176b3af
 algebra.category.Group.biproducts: 'No'
-algebra.category.Group.colimits: 'No'
+algebra.category.Group.colimits: No mathlib4#3217 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Group.epi_mono: 'No'
 algebra.category.Group.equivalence_Group_AddGroup: 'No'
 algebra.category.Group.filtered_colimits: 'No'

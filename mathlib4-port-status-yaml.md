@@ -287,7 +287,17 @@ algebra.category.Group.basic:
 algebra.category.Group.biproducts:
   ported: false
 algebra.category.Group.colimits:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Category/Group/Colimits.lean
+  mathlib4_pr: 3217
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 algebra.category.Group.epi_mono:
   ported: false
 algebra.category.Group.equivalence_Group_AddGroup:
