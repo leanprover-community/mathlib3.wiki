@@ -7236,13 +7236,11 @@ data.matrix.basic:
     name: please-adopt
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Data/Matrix/Basic.lean
   mathlib4_pr: 2960
   ported: false
   source:
-    commit: 21e3562c5e12d846c7def5eff8cdbc520d7d4936
+    commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
     repo: leanprover-community/mathlib
 data.matrix.basis:
   ported: false

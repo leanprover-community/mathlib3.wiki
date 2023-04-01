@@ -1477,7 +1477,7 @@ data.list.sort: Yes mathlib4#1632 f694c7dead66f5d4c80f446c796a5aad14707f0e
 data.list.sublists: Yes mathlib4#1494 ccad6d5093bd2f5c6ca621fc74674cce51355af6
 data.list.tfae: Yes mathlib4#1354 5a3e819569b0f12cbec59d740a2613018e7b8eec
 data.list.zip: Yes mathlib4#1416 134625f523e737f650a6ea7f0c82a6177e45e622
-data.matrix.basic: No mathlib4#2960 21e3562c5e12d846c7def5eff8cdbc520d7d4936 Likely
+data.matrix.basic: No mathlib4#2960 3e068ece210655b7b9a9477c3aff38a492400aa1 Likely
   to be annoying without leanprover/lean4#2042. It would be best to wait for mathlib3#18696.
 data.matrix.basis: 'No'
 data.matrix.block: 'No'
