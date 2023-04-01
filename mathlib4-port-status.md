@@ -1721,7 +1721,7 @@ data.set.constructions: Yes mathlib4#1585 9003f28797c0664a49e4179487267c494477d8
 data.set.countable: Yes mathlib4#1788 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 data.set.enumerate: Yes mathlib4#1041 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 data.set.equitable: Yes mathlib4#1809 8631e2d5ea77f6c13054d9151d82b83069680cb1
-data.set.finite: Yes mathlib4#1734 517cc149e0b515d2893baa376226ed10feb319c7
+data.set.finite: Yes mathlib4#1734 c941bb9426d62e266612b6d99e6c9fc93e7a1d07
 data.set.function: Yes mathlib4#1035 996b0ff959da753a555053a480f36e5f264d4207
 data.set.functor: Yes mathlib4#1178 207cfac9fcd06138865b5d04f7091e46d9320432
 data.set.image: Yes mathlib4#949 4550138052d0a416b700c27056d492e2ef53214e
@@ -1751,7 +1751,7 @@ data.set.pairwise.basic: Yes mathlib4#3117 c227d107bbada5d0d9d20287e3282c0a7f165
 data.set.pairwise.lattice: Yes mathlib4#3117 c227d107bbada5d0d9d20287e3282c0a7f1651a0
 data.set.pointwise.basic: Yes mathlib4#1188 517cc149e0b515d2893baa376226ed10feb319c7
 data.set.pointwise.big_operators: Yes mathlib4#1651 008205aa645b3f194c1da47025c5f110c8406eab
-data.set.pointwise.finite: Yes mathlib4#1844 517cc149e0b515d2893baa376226ed10feb319c7
+data.set.pointwise.finite: Yes mathlib4#1844 c941bb9426d62e266612b6d99e6c9fc93e7a1d07
 data.set.pointwise.interval: Yes mathlib4#1481 2196ab363eb097c008d4497125e0dde23fb36db2
 data.set.pointwise.iterate: Yes mathlib4#1563 9003f28797c0664a49e4179487267c494477d853
 data.set.pointwise.list_of_fn: Yes mathlib4#1634 f694c7dead66f5d4c80f446c796a5aad14707f0e

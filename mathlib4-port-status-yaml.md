@@ -8779,16 +8779,9 @@ data.set.equitable:
 data.set.finite:
   mathlib4_file: Mathlib/Data/Set/Finite.lean
   mathlib4_pr: 1734
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3214
   ported: true
   source:
-    commit: 517cc149e0b515d2893baa376226ed10feb319c7
+    commit: c941bb9426d62e266612b6d99e6c9fc93e7a1d07
     repo: leanprover-community/mathlib
 data.set.function:
   mathlib4_file: Mathlib/Data/Set/Function.lean
@@ -8991,16 +8984,9 @@ data.set.pointwise.big_operators:
 data.set.pointwise.finite:
   mathlib4_file: Mathlib/Data/Set/Pointwise/Finite.lean
   mathlib4_pr: 1844
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3214
   ported: true
   source:
-    commit: 517cc149e0b515d2893baa376226ed10feb319c7
+    commit: c941bb9426d62e266612b6d99e6c9fc93e7a1d07
     repo: leanprover-community/mathlib
 data.set.pointwise.interval:
   mathlib4_file: Mathlib/Data/Set/Pointwise/Interval.lean
