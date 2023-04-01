@@ -454,7 +454,17 @@ algebra.char_p.invertible:
 algebra.char_p.local_ring:
   ported: false
 algebra.char_p.mixed_char_zero:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/CharP/MixedCharZero.lean
+  mathlib4_pr: 3222
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 algebra.char_p.pi:
   mathlib4_file: Mathlib/Algebra/CharP/Pi.lean
   mathlib4_pr: 2874
