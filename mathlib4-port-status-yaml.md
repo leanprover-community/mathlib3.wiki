@@ -10251,8 +10251,8 @@ linear_algebra.dimension:
   ported: false
 linear_algebra.direct_sum.finsupp:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/DirectSum/Finsupp.lean
