@@ -8781,8 +8781,8 @@ data.set.finite:
   mathlib4_pr: 1734
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3214
@@ -8993,8 +8993,8 @@ data.set.pointwise.finite:
   mathlib4_pr: 1844
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3214
