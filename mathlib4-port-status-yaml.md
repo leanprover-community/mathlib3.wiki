@@ -2397,8 +2397,8 @@ algebra.support:
   mathlib4_pr: 1747
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3213
@@ -6759,8 +6759,8 @@ data.int.char_zero:
   mathlib4_pr: 1029
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3213
@@ -8616,8 +8616,8 @@ data.real.ennreal:
   mathlib4_pr: 2388
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3213
@@ -8732,8 +8732,8 @@ data.set.basic:
   mathlib4_pr: 892
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3213
@@ -10781,8 +10781,8 @@ logic.function.basic:
   mathlib4_pr: 13
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3213
@@ -11658,8 +11658,8 @@ order.conditionally_complete_lattice.basic:
   mathlib4_pr: null
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3213
