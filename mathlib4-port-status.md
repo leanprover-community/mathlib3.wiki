@@ -1162,6 +1162,7 @@ category_theory.whiskering: Yes mathlib4#1071 d012cd09a9b256d870751284dd6a29882b
 category_theory.with_terminal: No mathlib4#2630 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
 category_theory.yoneda: Yes mathlib4#2299 369525b73f229ccd76a6ec0e0e0bf2be57599768
 combinatorics.additive.behrend: 'No'
+combinatorics.additive.e_transform: 'No'
 combinatorics.additive.energy: Yes mathlib4#1702 509de852e1de55e1efa8eacfa11df0823f26f226
 combinatorics.additive.pluennecke_ruzsa: Yes mathlib4#2433 4aab2abced69a9e579b1e6dc2856ed3db48e2cbd
 combinatorics.additive.ruzsa_covering: Yes mathlib4#2065 b363547b3113d350d053abdf2884e9850a56b205

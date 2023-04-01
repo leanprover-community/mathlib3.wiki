@@ -5153,6 +5153,8 @@ category_theory.yoneda:
     repo: leanprover-community/mathlib
 combinatorics.additive.behrend:
   ported: false
+combinatorics.additive.e_transform:
+  ported: false
 combinatorics.additive.energy:
   mathlib4_file: Mathlib/Combinatorics/Additive/Energy.lean
   mathlib4_pr: 1702
