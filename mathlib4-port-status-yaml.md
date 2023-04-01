@@ -12853,6 +12853,15 @@ ring_theory.perfection:
 ring_theory.polynomial.basic:
   mathlib4_file: Mathlib/RingTheory/Polynomial/Basic.lean
   mathlib4_pr: 3067
+  mathlib4_sync_prs:
+  - labels:
+    - color: bfd4f2
+      name: delegated
+    - color: 06e039
+      name: ready-to-merge
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3191
   ported: true
   source:
     commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
