@@ -7226,14 +7226,8 @@ data.matrix.basic:
     message: Likely to be annoying without leanprover/lean4#2042. It would be best
       to wait for mathlib3#18696.
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
-  - color: c5c5c5
-    name: please-adopt
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Matrix/Basic.lean
