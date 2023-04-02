@@ -6239,8 +6239,8 @@ data.finset.n_ary:
   mathlib4_pr: 1610
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3227
@@ -6309,8 +6309,8 @@ data.finset.pointwise:
   mathlib4_pr: 1911
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3227
@@ -8932,8 +8932,8 @@ data.set.n_ary:
   mathlib4_pr: 969
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3227
@@ -8969,8 +8969,8 @@ data.set.pointwise.basic:
   mathlib4_pr: 1188
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3227
@@ -9020,8 +9020,8 @@ data.set.pointwise.smul:
   mathlib4_pr: 1473
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3227
