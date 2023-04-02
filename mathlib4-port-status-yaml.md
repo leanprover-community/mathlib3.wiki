@@ -2376,15 +2376,6 @@ algebra.star.prod:
 algebra.star.self_adjoint:
   mathlib4_file: Mathlib/Algebra/Star/SelfAdjoint.lean
   mathlib4_pr: 1860
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: acff3f
-      name: easy
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3202
   ported: true
   source:
     commit: 9abfa6f0727d5adc99067e325e15d1a9de17fd8e
@@ -4609,8 +4600,8 @@ category_theory.monad.equiv_mon:
   ported: false
 category_theory.monad.kleisli:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Monad/Kleisli.lean
