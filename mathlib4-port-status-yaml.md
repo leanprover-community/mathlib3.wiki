@@ -4977,10 +4977,10 @@ category_theory.sites.sheaf:
   ported: false
 category_theory.sites.sheaf_of_types:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Sites/SheafOfTypes.lean
   mathlib4_pr: 3223
   ported: false
@@ -7263,8 +7263,8 @@ data.matrix.notation:
   ported: false
 data.matrix.pequiv:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Matrix/PEquiv.lean
