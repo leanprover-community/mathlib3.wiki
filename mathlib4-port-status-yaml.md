@@ -4595,8 +4595,8 @@ category_theory.monad.equiv_mon:
   ported: false
 category_theory.monad.kleisli:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Monad/Kleisli.lean
