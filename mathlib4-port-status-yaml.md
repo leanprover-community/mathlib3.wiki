@@ -6253,6 +6253,8 @@ data.finset.n_ary:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3227
@@ -6323,6 +6325,8 @@ data.finset.pointwise:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3227
@@ -8946,6 +8950,8 @@ data.set.n_ary:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3227
@@ -8983,6 +8989,8 @@ data.set.pointwise.basic:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3227
@@ -9034,6 +9042,8 @@ data.set.pointwise.smul:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3227
