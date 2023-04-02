@@ -1523,7 +1523,7 @@ data.mv_polynomial.derivation: 'No'
 data.mv_polynomial.division: Yes mathlib4#3100 72c366d0475675f1309d3027d3d7d47ee4423951
 data.mv_polynomial.equiv: Yes mathlib4#2997 70fd9563a21e7b963887c9360bd29b2393e6225a
 data.mv_polynomial.expand: 'No'
-data.mv_polynomial.funext: 'No'
+data.mv_polynomial.funext: No mathlib4#3225 da01792ca4894d4f3a98d06b6c50455e5ed25da3
 data.mv_polynomial.invertible: Yes mathlib4#2963 f6c030fea3c2809bb489bc8901f307bf6b4bf0c0
 data.mv_polynomial.monad: No mathlib4#2887 5120cf49cb659e2499edd7e4d336a04efd598f2f
 data.mv_polynomial.pderiv: 'No'

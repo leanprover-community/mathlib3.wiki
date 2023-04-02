@@ -7472,7 +7472,19 @@ data.mv_polynomial.equiv:
 data.mv_polynomial.expand:
   ported: false
 data.mv_polynomial.funext:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/MvPolynomial/Funext.lean
+  mathlib4_pr: 3225
   ported: false
+  source:
+    commit: da01792ca4894d4f3a98d06b6c50455e5ed25da3
+    repo: leanprover-community/mathlib
 data.mv_polynomial.invertible:
   mathlib4_file: Mathlib/Data/MvPolynomial/Invertible.lean
   mathlib4_pr: 2963
