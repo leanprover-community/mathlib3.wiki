@@ -8695,8 +8695,8 @@ data.seq.seq:
   comment:
     message: merge mathlib#18284 first
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Seq/Seq.lean
