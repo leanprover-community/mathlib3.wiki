@@ -1488,7 +1488,7 @@ data.matrix.dmatrix: Yes mathlib4#1605 9003f28797c0664a49e4179487267c494477d853
 data.matrix.dual_number: 'No'
 data.matrix.hadamard: 'No'
 data.matrix.kronecker: 'No'
-data.matrix.notation: 'No'
+data.matrix.notation: No Needs the ToLevel construction in mathlib4#3215
 data.matrix.pequiv: No mathlib4#3234 3e068ece210655b7b9a9477c3aff38a492400aa1
 data.matrix.rank: 'No'
 data.matrix.reflection: 'No'

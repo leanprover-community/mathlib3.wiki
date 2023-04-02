@@ -7258,6 +7258,8 @@ data.matrix.hadamard:
 data.matrix.kronecker:
   ported: false
 data.matrix.notation:
+  comment:
+    message: Needs the ToLevel construction in mathlib4#3215
   ported: false
 data.matrix.pequiv:
   labels:
