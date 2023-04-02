@@ -379,6 +379,8 @@ algebra.category.Mon.filtered_colimits:
   ported: false
 algebra.category.Mon.limits:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: e899cd
     name: WIP
   - color: 006B75
@@ -7464,10 +7466,8 @@ data.mv_polynomial.expand:
   ported: false
 data.mv_polynomial.funext:
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/MvPolynomial/Funext.lean
