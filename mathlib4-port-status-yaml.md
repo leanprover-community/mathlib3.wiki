@@ -4977,8 +4977,8 @@ category_theory.sites.sheaf:
   ported: false
 category_theory.sites.sheaf_of_types:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Sites/SheafOfTypes.lean
