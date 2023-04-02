@@ -10439,8 +10439,8 @@ linear_algebra.matrix.nonsingular_inverse:
   ported: false
 linear_algebra.matrix.orthogonal:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Orthogonal.lean
@@ -10928,8 +10928,8 @@ measure_theory.function.ae_measurable_order:
   ported: false
 measure_theory.function.ae_measurable_sequence:
   labels:
-  - color: f99094
-    name: merge-conflict
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Function/AEMeasurableSequence.lean
   mathlib4_pr: 2358
   ported: false
