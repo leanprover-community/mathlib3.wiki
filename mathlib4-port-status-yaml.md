@@ -6099,6 +6099,8 @@ data.fin.tuple.nat_antidiagonal:
   source:
     commit: 98e83c3d541c77cdb7da20d79611a780ff8e7d90
     repo: leanprover-community/mathlib
+data.fin.tuple.reflection:
+  ported: false
 data.fin.tuple.sort:
   mathlib4_file: Mathlib/Data/Fin/Tuple/Sort.lean
   mathlib4_pr: 1811
@@ -7268,6 +7270,8 @@ data.matrix.pequiv:
     commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
     repo: leanprover-community/mathlib
 data.matrix.rank:
+  ported: false
+data.matrix.reflection:
   ported: false
 data.mllist:
   comment:

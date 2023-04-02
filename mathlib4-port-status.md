@@ -1311,6 +1311,7 @@ data.fin.tuple.basic: Yes mathlib4#1516 d97a0c9f7a7efe6d76d652c5a6b7c9c634b70e0a
 data.fin.tuple.bubble_sort_induction: Yes mathlib4#2107 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 data.fin.tuple.monotone: Yes mathlib4#1827 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
 data.fin.tuple.nat_antidiagonal: Yes mathlib4#2170 98e83c3d541c77cdb7da20d79611a780ff8e7d90
+data.fin.tuple.reflection: 'No'
 data.fin.tuple.sort: Yes mathlib4#1811 8631e2d5ea77f6c13054d9151d82b83069680cb1
 data.fin.vec_notation: Yes mathlib4#1741 2445c98ae4b87eabebdde552593519b9b6dc350c
 data.fin_enum: Yes mathlib4#1607 9003f28797c0664a49e4179487267c494477d853
@@ -1490,6 +1491,7 @@ data.matrix.kronecker: 'No'
 data.matrix.notation: 'No'
 data.matrix.pequiv: No mathlib4#3234 3e068ece210655b7b9a9477c3aff38a492400aa1
 data.matrix.rank: 'No'
+data.matrix.reflection: 'No'
 data.mllist: Yes mathlib4#2945 8f6fd1b69096c6a587f745d354306c0d46396915 probably not
   needed
 data.multiset.antidiagonal: Yes mathlib4#1562 9003f28797c0664a49e4179487267c494477d853
