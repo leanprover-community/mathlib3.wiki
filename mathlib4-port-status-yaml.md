@@ -7219,12 +7219,12 @@ data.matrix.basic:
     message: Likely to be annoying without leanprover/lean4#2042. It would be best
       to wait for mathlib3#18696.
   labels:
-  - color: bfd4f2
-    name: delegated
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Matrix/Basic.lean
-  mathlib4_pr: 2960
+  mathlib4_pr: 3231
   ported: false
   source:
     commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
@@ -10435,7 +10435,17 @@ linear_algebra.matrix.to_lin:
 linear_algebra.matrix.to_linear_equiv:
   ported: false
 linear_algebra.matrix.trace:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/Trace.lean
+  mathlib4_pr: 3231
   ported: false
+  source:
+    commit: 32b08ef840dd25ca2e47e035c5da03ce16d2dc3c
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.transvection:
   ported: false
 linear_algebra.matrix.zpow:
