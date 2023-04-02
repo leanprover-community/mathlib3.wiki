@@ -11020,6 +11020,13 @@ measure_theory.lattice:
 measure_theory.measurable_space:
   mathlib4_file: Mathlib/MeasureTheory/MeasurableSpace.lean
   mathlib4_pr: 2174
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3226
   ported: true
   source:
     commit: d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
