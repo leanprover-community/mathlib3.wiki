@@ -2378,8 +2378,8 @@ algebra.star.self_adjoint:
   mathlib4_pr: 1860
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: acff3f
       name: easy
     - color: D4C5F9
@@ -3631,8 +3631,8 @@ category_theory.comma:
   mathlib4_pr: 2260
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3183
@@ -5042,8 +5042,8 @@ category_theory.structured_arrow:
   mathlib4_pr: 2486
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3183
@@ -6092,8 +6092,8 @@ data.fin.tuple.basic:
   mathlib4_pr: 1516
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3201
