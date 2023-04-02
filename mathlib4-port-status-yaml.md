@@ -10430,7 +10430,17 @@ linear_algebra.matrix.nondegenerate:
 linear_algebra.matrix.nonsingular_inverse:
   ported: false
 linear_algebra.matrix.orthogonal:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/Orthogonal.lean
+  mathlib4_pr: 3235
   ported: false
+  source:
+    commit: 790e98fbb5ec433d89d833320954607e79ae9071
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.polynomial:
   ported: false
 linear_algebra.matrix.pos_def:
