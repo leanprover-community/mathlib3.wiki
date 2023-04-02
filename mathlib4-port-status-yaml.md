@@ -5154,8 +5154,6 @@ combinatorics.additive.behrend:
   ported: false
 combinatorics.additive.e_transform:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -6249,18 +6247,9 @@ data.finset.mul_antidiagonal:
 data.finset.n_ary:
   mathlib4_file: Mathlib/Data/Finset/NAry.lean
   mathlib4_pr: 1610
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3227
   ported: true
   source:
-    commit: 517cc149e0b515d2893baa376226ed10feb319c7
+    commit: 5e526d18cea33550268dcbbddcb822d5cde40654
     repo: leanprover-community/mathlib
 data.finset.nat_antidiagonal:
   mathlib4_file: Mathlib/Data/Finset/NatAntidiagonal.lean
@@ -6321,18 +6310,9 @@ data.finset.pimage:
 data.finset.pointwise:
   mathlib4_file: Mathlib/Data/Finset/Pointwise.lean
   mathlib4_pr: 1911
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3227
   ported: true
   source:
-    commit: b685f506164f8d17a6404048bc4d696739c5d976
+    commit: 5e526d18cea33550268dcbbddcb822d5cde40654
     repo: leanprover-community/mathlib
 data.finset.powerset:
   mathlib4_file: Mathlib/Data/Finset/Powerset.lean
@@ -8946,18 +8926,9 @@ data.set.mul_antidiagonal:
 data.set.n_ary:
   mathlib4_file: Mathlib/Data/Set/NAry.lean
   mathlib4_pr: 969
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3227
   ported: true
   source:
-    commit: 517cc149e0b515d2893baa376226ed10feb319c7
+    commit: 5e526d18cea33550268dcbbddcb822d5cde40654
     repo: leanprover-community/mathlib
 data.set.opposite:
   mathlib4_file: Mathlib/Data/Set/Opposite.lean
@@ -8985,18 +8956,9 @@ data.set.pairwise.lattice:
 data.set.pointwise.basic:
   mathlib4_file: Mathlib/Data/Set/Pointwise/Basic.lean
   mathlib4_pr: 1188
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3227
   ported: true
   source:
-    commit: 517cc149e0b515d2893baa376226ed10feb319c7
+    commit: 5e526d18cea33550268dcbbddcb822d5cde40654
     repo: leanprover-community/mathlib
 data.set.pointwise.big_operators:
   mathlib4_file: Mathlib/Data/Set/Pointwise/BigOperators.lean
@@ -9038,18 +9000,9 @@ data.set.pointwise.smul:
     message: Only minor fixes to to_additive required
   mathlib4_file: Mathlib/Data/Set/Pointwise/SMul.lean
   mathlib4_pr: 1473
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3227
   ported: true
   source:
-    commit: b685f506164f8d17a6404048bc4d696739c5d976
+    commit: 5e526d18cea33550268dcbbddcb822d5cde40654
     repo: leanprover-community/mathlib
 data.set.pointwise.support:
   mathlib4_file: Mathlib/Data/Set/Pointwise/Support.lean
