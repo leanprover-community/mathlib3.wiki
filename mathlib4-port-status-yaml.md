@@ -11064,8 +11064,8 @@ measure_theory.measurable_space:
   mathlib4_pr: 2174
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3226
