@@ -1481,7 +1481,7 @@ data.list.zip: Yes mathlib4#1416 134625f523e737f650a6ea7f0c82a6177e45e622
 data.matrix.basic: Yes mathlib4#2960 3e068ece210655b7b9a9477c3aff38a492400aa1 Likely
   to be annoying without leanprover/lean4#2042. It would be best to wait for mathlib3#18696.
 data.matrix.basis: 'No'
-data.matrix.block: 'No'
+data.matrix.block: No mathlib4#3232 3e068ece210655b7b9a9477c3aff38a492400aa1
 data.matrix.char_p: 'No'
 data.matrix.dmatrix: Yes mathlib4#1605 9003f28797c0664a49e4179487267c494477d853
 data.matrix.dual_number: 'No'

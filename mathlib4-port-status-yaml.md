@@ -7227,7 +7227,19 @@ data.matrix.basic:
 data.matrix.basis:
   ported: false
 data.matrix.block:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Matrix/Block.lean
+  mathlib4_pr: 3232
   ported: false
+  source:
+    commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
+    repo: leanprover-community/mathlib
 data.matrix.char_p:
   ported: false
 data.matrix.dmatrix:
@@ -10433,8 +10445,6 @@ linear_algebra.matrix.to_linear_equiv:
   ported: false
 linear_algebra.matrix.trace:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
