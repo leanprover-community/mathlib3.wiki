@@ -5153,7 +5153,19 @@ category_theory.yoneda:
 combinatorics.additive.behrend:
   ported: false
 combinatorics.additive.e_transform:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Combinatorics/Additive/ETransform.lean
+  mathlib4_pr: 3229
   ported: false
+  source:
+    commit: 207c92594599a06e7c134f8d00a030a83e6c7259
+    repo: leanprover-community/mathlib
 combinatorics.additive.energy:
   mathlib4_file: Mathlib/Combinatorics/Additive/Energy.lean
   mathlib4_pr: 1702
@@ -11470,8 +11482,8 @@ order.antisymmetrization:
   mathlib4_pr: 876
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: f9d0c4
+      name: awaiting-author
     - color: D4C5F9
       name: mathlib3-pair
     num: 3207
@@ -12185,8 +12197,8 @@ order.rel_iso.basic:
   mathlib4_pr: 772
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: f9d0c4
+      name: awaiting-author
     - color: D4C5F9
       name: mathlib3-pair
     num: 3207
