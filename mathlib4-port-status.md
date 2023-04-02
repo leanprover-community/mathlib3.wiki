@@ -450,7 +450,7 @@ algebra.star.module: Yes mathlib4#2441 30413fc89f202a090a54d78e540963ed3de0056e
 algebra.star.pi: Yes mathlib4#1432 9abfa6f0727d5adc99067e325e15d1a9de17fd8e
 algebra.star.pointwise: Yes mathlib4#1749 30413fc89f202a090a54d78e540963ed3de0056e
 algebra.star.prod: Yes mathlib4#1434 9abfa6f0727d5adc99067e325e15d1a9de17fd8e
-algebra.star.self_adjoint: Yes mathlib4#1860 9abfa6f0727d5adc99067e325e15d1a9de17fd8e
+algebra.star.self_adjoint: Yes mathlib4#1860 a6ece35404f60597c651689c1b46ead86de5ac1b
 algebra.star.star_alg_hom: Yes mathlib4#2603 35882ddc66524b6980532a123a4ad4166db34c81
 algebra.star.subalgebra: Yes mathlib4#2819 160ef3e338a2a4f21a280e4c152d4016156e516d
 algebra.star.unitary: Yes mathlib4#1436 247a102b14f3cebfee126293341af5f6bed00237

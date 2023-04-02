@@ -2378,7 +2378,7 @@ algebra.star.self_adjoint:
   mathlib4_pr: 1860
   ported: true
   source:
-    commit: 9abfa6f0727d5adc99067e325e15d1a9de17fd8e
+    commit: a6ece35404f60597c651689c1b46ead86de5ac1b
     repo: leanprover-community/mathlib
 algebra.star.star_alg_hom:
   mathlib4_file: Mathlib/Algebra/Star/StarAlgHom.lean
