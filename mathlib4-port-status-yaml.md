@@ -7219,6 +7219,8 @@ data.matrix.basic:
     message: Likely to be annoying without leanprover/lean4#2042. It would be best
       to wait for mathlib3#18696.
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -10436,6 +10438,8 @@ linear_algebra.matrix.to_linear_equiv:
   ported: false
 linear_algebra.matrix.trace:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
