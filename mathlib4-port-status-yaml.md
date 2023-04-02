@@ -7261,9 +7261,11 @@ data.matrix.notation:
   ported: false
 data.matrix.pequiv:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  mathlib4_file: Mathlib/Data/Matrix/Pequiv.lean
+  mathlib4_file: Mathlib/Data/Matrix/PEquiv.lean
   mathlib4_pr: 3234
   ported: false
   source:
