@@ -10460,7 +10460,7 @@ linear_algebra.multilinear.basic:
   mathlib4_pr: 2450
   ported: false
   source:
-    commit: 44b58b42794e5abe2bf86397c38e26b587e07e59
+    commit: ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
     repo: leanprover-community/mathlib
 linear_algebra.multilinear.basis:
   ported: false
