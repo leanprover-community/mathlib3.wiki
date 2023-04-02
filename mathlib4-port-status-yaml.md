@@ -5153,7 +5153,7 @@ combinatorics.additive.e_transform:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  mathlib4_file: Mathlib/Combinatorics/Additive/ETransform.lean
+  mathlib4_file: Mathlib/Combinatorics/Additive/Etransform.lean
   mathlib4_pr: 3229
   ported: false
   source:
