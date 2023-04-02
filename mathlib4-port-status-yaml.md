@@ -4595,10 +4595,10 @@ category_theory.monad.equiv_mon:
   ported: false
 category_theory.monad.kleisli:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Monad/Kleisli.lean
   mathlib4_pr: 3209
   ported: false
@@ -7224,8 +7224,8 @@ data.matrix.basic:
     message: Likely to be annoying without leanprover/lean4#2042. It would be best
       to wait for mathlib3#18696.
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Matrix/Basic.lean
