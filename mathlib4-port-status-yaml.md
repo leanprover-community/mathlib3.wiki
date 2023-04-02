@@ -12438,10 +12438,10 @@ ring_theory.adjoin.power_basis:
   ported: false
 ring_theory.adjoin.tower:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Adjoin/Tower.lean
   mathlib4_pr: 3210
   ported: false
