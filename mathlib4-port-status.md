@@ -875,7 +875,7 @@ category_theory.closed.types: 'No'
 category_theory.closed.zero: 'No'
 category_theory.cofiltered_system: 'No'
 category_theory.comm_sq: Yes mathlib4#2322 32253a1a1071173b33dc7d6a218cf722c6feb514
-category_theory.comma: Yes mathlib4#2260 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+category_theory.comma: Yes mathlib4#2260 8a318021995877a44630c898d0b2bc376fceef3b
 category_theory.concrete_category.basic: Yes mathlib4#2619 05b820ec79b3c98a7dbf1cb32e181584166da2ca
 category_theory.concrete_category.bundled: Yes mathlib4#514 a148d797a1094ab554ad4183a4ad6f130358ef64
 category_theory.concrete_category.bundled_hom: Yes mathlib4#2740 77ca1ed347337ecbafa9d9f4a55e330e44e9f9f8
@@ -1140,7 +1140,7 @@ category_theory.sites.surjective: 'No'
 category_theory.sites.types: 'No'
 category_theory.sites.whiskering: 'No'
 category_theory.skeletal: Yes mathlib4#2432 28aa996fc6fb4317f0083c4e6daf79878d81be33
-category_theory.structured_arrow: Yes mathlib4#2486 fef8efdf78f223294c34a41875923ab1272322d4
+category_theory.structured_arrow: Yes mathlib4#2486 8a318021995877a44630c898d0b2bc376fceef3b
 category_theory.subobject.basic: 'No'
 category_theory.subobject.comma: 'No'
 category_theory.subobject.factor_thru: 'No'
@@ -1307,7 +1307,7 @@ data.fin.basic: Yes mathlib4#84 008af8bb14b3ebef7e04ec3b0d63b947dee4d26a mathlib
 data.fin.fin2: Yes mathlib4#478 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.fin.interval: Yes mathlib4#1846 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 data.fin.succ_pred: Yes mathlib4#1511 7c523cb78f4153682c2929e3006c863bfef463d0
-data.fin.tuple.basic: Yes mathlib4#1516 008205aa645b3f194c1da47025c5f110c8406eab
+data.fin.tuple.basic: Yes mathlib4#1516 d97a0c9f7a7efe6d76d652c5a6b7c9c634b70e0a
 data.fin.tuple.bubble_sort_induction: Yes mathlib4#2107 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 data.fin.tuple.monotone: Yes mathlib4#1827 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
 data.fin.tuple.nat_antidiagonal: Yes mathlib4#2170 98e83c3d541c77cdb7da20d79611a780ff8e7d90

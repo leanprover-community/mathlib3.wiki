@@ -3620,16 +3620,9 @@ category_theory.comm_sq:
 category_theory.comma:
   mathlib4_file: Mathlib/CategoryTheory/Comma.lean
   mathlib4_pr: 2260
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3183
   ported: true
   source:
-    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    commit: 8a318021995877a44630c898d0b2bc376fceef3b
     repo: leanprover-community/mathlib
 category_theory.concrete_category.basic:
   mathlib4_file: Mathlib/CategoryTheory/ConcreteCategory/Basic.lean
@@ -5031,16 +5024,9 @@ category_theory.skeletal:
 category_theory.structured_arrow:
   mathlib4_file: Mathlib/CategoryTheory/StructuredArrow.lean
   mathlib4_pr: 2486
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3183
   ported: true
   source:
-    commit: fef8efdf78f223294c34a41875923ab1272322d4
+    commit: 8a318021995877a44630c898d0b2bc376fceef3b
     repo: leanprover-community/mathlib
 category_theory.subobject.basic:
   ported: false
@@ -6081,16 +6067,9 @@ data.fin.succ_pred:
 data.fin.tuple.basic:
   mathlib4_file: Mathlib/Data/Fin/Tuple/Basic.lean
   mathlib4_pr: 1516
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3201
   ported: true
   source:
-    commit: 008205aa645b3f194c1da47025c5f110c8406eab
+    commit: d97a0c9f7a7efe6d76d652c5a6b7c9c634b70e0a
     repo: leanprover-community/mathlib
 data.fin.tuple.bubble_sort_induction:
   mathlib4_file: Mathlib/Data/Fin/Tuple/BubbleSortInduction.lean
