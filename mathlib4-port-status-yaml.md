@@ -1739,6 +1739,13 @@ algebra.order.kleene:
 algebra.order.lattice_group:
   mathlib4_file: Mathlib/Algebra/Order/LatticeGroup.lean
   mathlib4_pr: 934
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 2478
   ported: true
   source:
     commit: 10b4e499f43088dd3bb7b5796184ad5216648ab1
