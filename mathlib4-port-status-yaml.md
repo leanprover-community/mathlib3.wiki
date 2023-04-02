@@ -6258,6 +6258,13 @@ data.finset.mul_antidiagonal:
 data.finset.n_ary:
   mathlib4_file: Mathlib/Data/Finset/NAry.lean
   mathlib4_pr: 1610
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3227
   ported: true
   source:
     commit: 517cc149e0b515d2893baa376226ed10feb319c7
@@ -6321,6 +6328,13 @@ data.finset.pimage:
 data.finset.pointwise:
   mathlib4_file: Mathlib/Data/Finset/Pointwise.lean
   mathlib4_pr: 1911
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3227
   ported: true
   source:
     commit: b685f506164f8d17a6404048bc4d696739c5d976
@@ -8939,6 +8953,13 @@ data.set.mul_antidiagonal:
 data.set.n_ary:
   mathlib4_file: Mathlib/Data/Set/NAry.lean
   mathlib4_pr: 969
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3227
   ported: true
   source:
     commit: 517cc149e0b515d2893baa376226ed10feb319c7
@@ -8969,6 +8990,13 @@ data.set.pairwise.lattice:
 data.set.pointwise.basic:
   mathlib4_file: Mathlib/Data/Set/Pointwise/Basic.lean
   mathlib4_pr: 1188
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3227
   ported: true
   source:
     commit: 517cc149e0b515d2893baa376226ed10feb319c7
@@ -9013,6 +9041,13 @@ data.set.pointwise.smul:
     message: Only minor fixes to to_additive required
   mathlib4_file: Mathlib/Data/Set/Pointwise/SMul.lean
   mathlib4_pr: 1473
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3227
   ported: true
   source:
     commit: b685f506164f8d17a6404048bc4d696739c5d976
