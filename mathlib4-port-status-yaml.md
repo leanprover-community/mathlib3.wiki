@@ -5149,10 +5149,10 @@ combinatorics.additive.behrend:
   ported: false
 combinatorics.additive.e_transform:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Combinatorics/Additive/Etransform.lean
   mathlib4_pr: 3229
   ported: false
@@ -10471,10 +10471,10 @@ linear_algebra.matrix.to_linear_equiv:
   ported: false
 linear_algebra.matrix.trace:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Trace.lean
   mathlib4_pr: 3231
   ported: false
