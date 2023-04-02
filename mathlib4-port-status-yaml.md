@@ -7258,7 +7258,15 @@ data.matrix.kronecker:
 data.matrix.notation:
   ported: false
 data.matrix.pequiv:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Matrix/Pequiv.lean
+  mathlib4_pr: 3234
   ported: false
+  source:
+    commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
+    repo: leanprover-community/mathlib
 data.matrix.rank:
   ported: false
 data.mllist:

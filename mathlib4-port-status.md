@@ -1488,7 +1488,7 @@ data.matrix.dual_number: 'No'
 data.matrix.hadamard: 'No'
 data.matrix.kronecker: 'No'
 data.matrix.notation: 'No'
-data.matrix.pequiv: 'No'
+data.matrix.pequiv: No mathlib4#3234 3e068ece210655b7b9a9477c3aff38a492400aa1
 data.matrix.rank: 'No'
 data.mllist: Yes mathlib4#2945 8f6fd1b69096c6a587f745d354306c0d46396915 probably not
   needed
