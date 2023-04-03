@@ -7229,7 +7229,15 @@ data.matrix.block:
     commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
     repo: leanprover-community/mathlib
 data.matrix.char_p:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Matrix/CharP.lean
+  mathlib4_pr: 3250
   ported: false
+  source:
+    commit: 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
+    repo: leanprover-community/mathlib
 data.matrix.dmatrix:
   mathlib4_file: Mathlib/Data/Matrix/DMatrix.lean
   mathlib4_pr: 1605
