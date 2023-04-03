@@ -3853,8 +3853,8 @@ category_theory.graded_object:
   ported: false
 category_theory.grothendieck:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Grothendieck.lean
@@ -5055,8 +5055,6 @@ category_theory.triangulated.pretriangulated:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean
   mathlib4_pr: 3072
   ported: false
@@ -5069,8 +5067,6 @@ category_theory.triangulated.rotate:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Triangulated/Rotate.lean
   mathlib4_pr: 3072
   ported: false
@@ -5083,8 +5079,6 @@ category_theory.triangulated.triangulated:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Triangulated/Triangulated.lean
   mathlib4_pr: 3072
   ported: false
@@ -7261,6 +7255,8 @@ data.matrix.pequiv:
     name: awaiting-author
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Data/Matrix/PEquiv.lean
   mathlib4_pr: 3234
   ported: false
