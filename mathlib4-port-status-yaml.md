@@ -6078,7 +6078,15 @@ data.fin.tuple.nat_antidiagonal:
     commit: 98e83c3d541c77cdb7da20d79611a780ff8e7d90
     repo: leanprover-community/mathlib
 data.fin.tuple.reflection:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Fin/Tuple/Reflection.lean
+  mathlib4_pr: 3237
   ported: false
+  source:
+    commit: d95bef0d215ea58c0fd7bbc4b151bf3fe952c095
+    repo: leanprover-community/mathlib
 data.fin.tuple.sort:
   mathlib4_file: Mathlib/Data/Fin/Tuple/Sort.lean
   mathlib4_pr: 1811
