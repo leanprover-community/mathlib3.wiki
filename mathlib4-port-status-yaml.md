@@ -6192,14 +6192,9 @@ data.finset.image:
     commit: b685f506164f8d17a6404048bc4d696739c5d976
     repo: leanprover-community/mathlib
 data.finset.interval:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Finset/Interval.lean
   mathlib4_pr: 2169
-  ported: false
+  ported: true
   source:
     commit: 98e83c3d541c77cdb7da20d79611a780ff8e7d90
     repo: leanprover-community/mathlib
