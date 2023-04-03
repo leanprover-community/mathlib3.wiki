@@ -7241,10 +7241,10 @@ data.matrix.dmatrix:
     repo: leanprover-community/mathlib
 data.matrix.dual_number:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Matrix/DualNumber.lean
   mathlib4_pr: 3239
   ported: false
@@ -7253,10 +7253,10 @@ data.matrix.dual_number:
     repo: leanprover-community/mathlib
 data.matrix.hadamard:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Matrix/Hadamard.lean
   mathlib4_pr: 3238
   ported: false
