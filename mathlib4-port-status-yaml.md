@@ -7458,8 +7458,8 @@ data.mv_polynomial.expand:
   ported: false
 data.mv_polynomial.funext:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/MvPolynomial/Funext.lean
