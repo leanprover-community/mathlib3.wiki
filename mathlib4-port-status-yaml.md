@@ -11492,6 +11492,15 @@ order.atoms.finite:
 order.basic:
   mathlib4_file: Mathlib/Order/Basic.lean
   mathlib4_pr: 348
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3248
   ported: true
   source:
     commit: de87d5053a9fe5cbde723172c0fb7e27e7436473
@@ -11593,6 +11602,15 @@ order.compactly_generated:
     message: needs TFAE tactic
   mathlib4_file: Mathlib/Order/CompactlyGenerated.lean
   mathlib4_pr: 1976
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3248
   ported: true
   source:
     commit: 861a26926586cd46ff80264d121cdb6fa0e35cc1
@@ -12123,6 +12141,15 @@ order.ord_continuous:
 order.order_iso_nat:
   mathlib4_file: Mathlib/Order/OrderIsoNat.lean
   mathlib4_pr: 1753
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3248
   ported: true
   source:
     commit: 6623e6af705e97002a9054c1c05a980180276fc1
@@ -12298,6 +12325,15 @@ order.upper_lower.locally_finite:
 order.well_founded:
   mathlib4_file: Mathlib/Order/WellFounded.lean
   mathlib4_pr: 970
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3248
   ported: true
   source:
     commit: 1c521b4fb909320eca16b2bb6f8b5b0490b1cb5e
@@ -12789,6 +12825,15 @@ ring_theory.nilpotent:
 ring_theory.noetherian:
   mathlib4_file: Mathlib/RingTheory/Noetherian.lean
   mathlib4_pr: 2976
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3248
   ported: true
   source:
     commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
