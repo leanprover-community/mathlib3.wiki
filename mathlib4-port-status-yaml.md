@@ -2511,10 +2511,12 @@ algebraic_topology.cech_nerve:
   ported: false
 algebraic_topology.dold_kan.compatibility:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/Compatibility.lean
   mathlib4_pr: 3188
   ported: false
@@ -5587,8 +5589,8 @@ computability.reduce:
   ported: false
 computability.regular_expressions:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Computability/RegularExpressions.lean
@@ -7271,8 +7273,8 @@ data.matrix.notation:
   ported: false
 data.matrix.pequiv:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Matrix/PEquiv.lean
