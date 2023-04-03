@@ -3044,6 +3044,11 @@ analysis.normed.order.lattice:
 analysis.normed.order.upper_lower:
   ported: false
 analysis.normed.ring.seminorm:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Normed/Ring/Seminorm.lean
   mathlib4_pr: 3211
   ported: false
