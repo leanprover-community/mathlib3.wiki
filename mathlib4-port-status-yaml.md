@@ -7210,6 +7210,8 @@ data.matrix.basis:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Data/Matrix/Basis.lean
   mathlib4_pr: 3243
   ported: false
@@ -7254,8 +7256,8 @@ data.matrix.notation:
   ported: false
 data.matrix.pequiv:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   - color: f99094
@@ -13067,6 +13069,13 @@ ring_theory.witt_vector.witt_polynomial:
 set_theory.cardinal.basic:
   mathlib4_file: Mathlib/SetTheory/Cardinal/Basic.lean
   mathlib4_pr: 2084
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3247
   ported: true
   source:
     commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
