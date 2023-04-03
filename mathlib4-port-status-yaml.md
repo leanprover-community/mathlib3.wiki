@@ -12588,17 +12588,7 @@ ring_theory.filtration:
 ring_theory.finite_presentation:
   ported: false
 ring_theory.finite_type:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/RingTheory/FiniteType.lean
-  mathlib4_pr: 3241
   ported: false
-  source:
-    commit: bb168510ef455e9280a152e7f31673cabd3d7496
-    repo: leanprover-community/mathlib
 ring_theory.finiteness:
   mathlib4_file: Mathlib/RingTheory/Finiteness.lean
   mathlib4_pr: 2811

@@ -2570,7 +2570,7 @@ ring_theory.etale: 'No'
 ring_theory.euclidean_domain: Yes mathlib4#3017 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.filtration: 'No'
 ring_theory.finite_presentation: 'No'
-ring_theory.finite_type: No mathlib4#3241 bb168510ef455e9280a152e7f31673cabd3d7496
+ring_theory.finite_type: 'No'
 ring_theory.finiteness: Yes mathlib4#2811 f5edf4694f7c478cbca7a2451bddbd221fc7f869
 ring_theory.fintype: Yes mathlib4#1712 1126441d6bccf98c81214a0780c73d499f6721fe
 ring_theory.flat: Yes mathlib4#3009 62c0a4ef1441edb463095ea02a06e87f3dfe135c
