@@ -2148,7 +2148,7 @@ logic.equiv.transfer_instance: No mathlib4#3206 ec1c7d810034d4202b0dd239112d1792
 logic.function.basic: Yes mathlib4#13 29cb56a7b35f72758b05a30490e1f10bd62c35c1
 logic.function.conjugate: Yes mathlib4#533 c4658a649d216f57e99621708b09dcb3dcccbd23
 logic.function.iterate: Yes mathlib4#585 792a2a264169d64986541c6f8f7e3bbb6acb6295
-logic.hydra: No mathlib4#2290 48085f140e684306f9e7da907cd5932056d1aded
+logic.hydra: Yes mathlib4#2290 48085f140e684306f9e7da907cd5932056d1aded
 logic.is_empty: Yes mathlib4#486 c4658a649d216f57e99621708b09dcb3dcccbd23
 logic.lemmas: Yes mathlib4#537 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
 logic.nonempty: Yes mathlib4#160 d2d8742b0c21426362a9dacebc6005db895ca963

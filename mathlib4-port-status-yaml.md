@@ -7003,10 +7003,10 @@ data.list.infix:
     repo: leanprover-community/mathlib
 data.list.intervals:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/List/Intervals.lean
   mathlib4_pr: 1479
   ported: false
@@ -7207,8 +7207,6 @@ data.matrix.block:
     name: WIP
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Data/Matrix/Block.lean
   mathlib4_pr: 3232
   ported: false
@@ -10778,14 +10776,9 @@ logic.function.iterate:
     commit: 792a2a264169d64986541c6f8f7e3bbb6acb6295
     repo: leanprover-community/mathlib
 logic.hydra:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Logic/Hydra.lean
   mathlib4_pr: 2290
-  ported: false
+  ported: true
   source:
     commit: 48085f140e684306f9e7da907cd5932056d1aded
     repo: leanprover-community/mathlib
