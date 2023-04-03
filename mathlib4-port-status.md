@@ -1130,7 +1130,7 @@ category_theory.sites.limits: 'No'
 category_theory.sites.plus: 'No'
 category_theory.sites.pretopology: Yes mathlib4#3093 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
 category_theory.sites.pushforward: 'No'
-category_theory.sites.sheaf: 'No'
+category_theory.sites.sheaf: No mathlib4#3244 a67ec23dd8dc08195d77b6df2cd21f9c64989131
 category_theory.sites.sheaf_of_types: Yes mathlib4#3223 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.sites.sheafification: 'No'
 category_theory.sites.sieves: Yes mathlib4#2691 239d882c4fb58361ee8b3b39fb2091320edef10a
@@ -1482,7 +1482,7 @@ data.list.zip: Yes mathlib4#1416 134625f523e737f650a6ea7f0c82a6177e45e622
 data.matrix.basic: Yes mathlib4#2960 3e068ece210655b7b9a9477c3aff38a492400aa1 Likely
   to be annoying without leanprover/lean4#2042. It would be best to wait for mathlib3#18696.
 data.matrix.basis: No mathlib4#3243 320df450e9abeb5fc6417971e75acb6ae8bc3794
-data.matrix.block: No mathlib4#3232 3e068ece210655b7b9a9477c3aff38a492400aa1
+data.matrix.block: Yes mathlib4#3232 3e068ece210655b7b9a9477c3aff38a492400aa1
 data.matrix.char_p: 'No'
 data.matrix.dmatrix: Yes mathlib4#1605 9003f28797c0664a49e4179487267c494477d853
 data.matrix.dual_number: Yes mathlib4#3239 eb0cb4511aaef0da2462207b67358a0e1fe1e2ee
