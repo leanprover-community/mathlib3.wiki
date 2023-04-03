@@ -1741,16 +1741,9 @@ algebra.order.kleene:
 algebra.order.lattice_group:
   mathlib4_file: Mathlib/Algebra/Order/LatticeGroup.lean
   mathlib4_pr: 934
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2478
   ported: true
   source:
-    commit: 10b4e499f43088dd3bb7b5796184ad5216648ab1
+    commit: 474656fdf40ae1741dfffcdd7c685a0f198da61a
     repo: leanprover-community/mathlib
 algebra.order.module:
   mathlib4_file: Mathlib/Algebra/Order/Module.lean
@@ -4976,14 +4969,9 @@ category_theory.sites.pushforward:
 category_theory.sites.sheaf:
   ported: false
 category_theory.sites.sheaf_of_types:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Sites/SheafOfTypes.lean
   mathlib4_pr: 3223
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
@@ -5148,14 +5136,9 @@ category_theory.yoneda:
 combinatorics.additive.behrend:
   ported: false
 combinatorics.additive.e_transform:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Combinatorics/Additive/Etransform.lean
   mathlib4_pr: 3229
-  ported: false
+  ported: true
   source:
     commit: 207c92594599a06e7c134f8d00a030a83e6c7259
     repo: leanprover-community/mathlib
@@ -10470,14 +10453,9 @@ linear_algebra.matrix.to_lin:
 linear_algebra.matrix.to_linear_equiv:
   ported: false
 linear_algebra.matrix.trace:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Trace.lean
   mathlib4_pr: 3231
-  ported: false
+  ported: true
   source:
     commit: 32b08ef840dd25ca2e47e035c5da03ce16d2dc3c
     repo: leanprover-community/mathlib
@@ -10491,6 +10469,8 @@ linear_algebra.multilinear.basic:
     name: awaiting-author
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/LinearAlgebra/Multilinear/Basic.lean
   mathlib4_pr: 2450
   ported: false
@@ -11047,16 +11027,9 @@ measure_theory.lattice:
 measure_theory.measurable_space:
   mathlib4_file: Mathlib/MeasureTheory/MeasurableSpace.lean
   mathlib4_pr: 2174
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3226
   ported: true
   source:
-    commit: d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
+    commit: 88fcb83fe7996142dfcfe7368d31304a9adc874a
     repo: leanprover-community/mathlib
 measure_theory.measurable_space_def:
   mathlib4_file: Mathlib/MeasureTheory/MeasurableSpaceDef.lean

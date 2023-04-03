@@ -360,7 +360,7 @@ algebra.order.hom.ring: Yes mathlib4#1482 92ca63f0fb391a9ca5f22d2409a6080e786d99
 algebra.order.interval: 'No'
 algebra.order.invertible: Yes mathlib4#1006 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 algebra.order.kleene: Yes mathlib4#2164 98e83c3d541c77cdb7da20d79611a780ff8e7d90
-algebra.order.lattice_group: Yes mathlib4#934 10b4e499f43088dd3bb7b5796184ad5216648ab1
+algebra.order.lattice_group: Yes mathlib4#934 474656fdf40ae1741dfffcdd7c685a0f198da61a
 algebra.order.module: Yes mathlib4#1573 9003f28797c0664a49e4179487267c494477d853
 algebra.order.monoid.basic: Yes mathlib4#872 9b2660e1b25419042c8da10bf411aa3c67f14383
 algebra.order.monoid.cancel.basic: Yes mathlib4#883 f1a2caaf51ef593799107fe9a8d5e411599f3996
@@ -1131,7 +1131,7 @@ category_theory.sites.plus: 'No'
 category_theory.sites.pretopology: Yes mathlib4#3093 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
 category_theory.sites.pushforward: 'No'
 category_theory.sites.sheaf: 'No'
-category_theory.sites.sheaf_of_types: No mathlib4#3223 70fd9563a21e7b963887c9360bd29b2393e6225a
+category_theory.sites.sheaf_of_types: Yes mathlib4#3223 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.sites.sheafification: 'No'
 category_theory.sites.sieves: Yes mathlib4#2691 239d882c4fb58361ee8b3b39fb2091320edef10a
 category_theory.sites.spaces: Yes mathlib4#3111 b6fa3beb29f035598cf0434d919694c5e98091eb
@@ -1162,7 +1162,7 @@ category_theory.whiskering: Yes mathlib4#1071 d012cd09a9b256d870751284dd6a29882b
 category_theory.with_terminal: No mathlib4#2630 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
 category_theory.yoneda: Yes mathlib4#2299 369525b73f229ccd76a6ec0e0e0bf2be57599768
 combinatorics.additive.behrend: 'No'
-combinatorics.additive.e_transform: No mathlib4#3229 207c92594599a06e7c134f8d00a030a83e6c7259
+combinatorics.additive.e_transform: Yes mathlib4#3229 207c92594599a06e7c134f8d00a030a83e6c7259
 combinatorics.additive.energy: Yes mathlib4#1702 509de852e1de55e1efa8eacfa11df0823f26f226
 combinatorics.additive.pluennecke_ruzsa: Yes mathlib4#2433 4aab2abced69a9e579b1e6dc2856ed3db48e2cbd
 combinatorics.additive.ruzsa_covering: Yes mathlib4#2065 b363547b3113d350d053abdf2884e9850a56b205
@@ -2087,7 +2087,7 @@ linear_algebra.matrix.spectrum: 'No'
 linear_algebra.matrix.symmetric: 'No'
 linear_algebra.matrix.to_lin: 'No'
 linear_algebra.matrix.to_linear_equiv: 'No'
-linear_algebra.matrix.trace: No mathlib4#3231 32b08ef840dd25ca2e47e035c5da03ce16d2dc3c
+linear_algebra.matrix.trace: Yes mathlib4#3231 32b08ef840dd25ca2e47e035c5da03ce16d2dc3c
 linear_algebra.matrix.transvection: 'No'
 linear_algebra.matrix.zpow: 'No'
 linear_algebra.multilinear.basic: No mathlib4#2450 ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
@@ -2236,7 +2236,7 @@ measure_theory.integral.set_to_l1: 'No'
 measure_theory.integral.torus_integral: 'No'
 measure_theory.integral.vitali_caratheodory: 'No'
 measure_theory.lattice: 'No'
-measure_theory.measurable_space: Yes mathlib4#2174 d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
+measure_theory.measurable_space: Yes mathlib4#2174 88fcb83fe7996142dfcfe7368d31304a9adc874a
 measure_theory.measurable_space_def: Yes mathlib4#2108 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 measure_theory.measure.ae_disjoint: 'No'
 measure_theory.measure.ae_measurable: 'No'
