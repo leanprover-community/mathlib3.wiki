@@ -6183,10 +6183,10 @@ data.finset.image:
     repo: leanprover-community/mathlib
 data.finset.interval:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Finset/Interval.lean
   mathlib4_pr: 2169
   ported: false
@@ -7198,10 +7198,10 @@ data.matrix.basis:
   ported: false
 data.matrix.block:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Matrix/Block.lean
   mathlib4_pr: 3232
   ported: false
