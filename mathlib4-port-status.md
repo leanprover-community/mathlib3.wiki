@@ -498,7 +498,7 @@ algebraic_geometry.structure_sheaf: 'No'
 algebraic_topology.Moore_complex: 'No'
 algebraic_topology.alternating_face_map_complex: 'No'
 algebraic_topology.cech_nerve: 'No'
-algebraic_topology.dold_kan.compatibility: 'No'
+algebraic_topology.dold_kan.compatibility: Yes mathlib4#3188 160f568dcf772b2477791c844fc605f2f91f73d1
 algebraic_topology.dold_kan.decomposition: 'No'
 algebraic_topology.dold_kan.degeneracies: 'No'
 algebraic_topology.dold_kan.equivalence_additive: 'No'
