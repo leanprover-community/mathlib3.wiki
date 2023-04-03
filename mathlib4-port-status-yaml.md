@@ -7210,8 +7210,6 @@ data.matrix.basis:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Data/Matrix/Basis.lean
   mathlib4_pr: 3243
   ported: false
@@ -7260,8 +7258,6 @@ data.matrix.pequiv:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Data/Matrix/PEquiv.lean
   mathlib4_pr: 3234
   ported: false
