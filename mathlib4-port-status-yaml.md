@@ -2510,19 +2510,7 @@ algebraic_topology.alternating_face_map_complex:
 algebraic_topology.cech_nerve:
   ported: false
 algebraic_topology.dold_kan.compatibility:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/Compatibility.lean
-  mathlib4_pr: 3188
   ported: false
-  source:
-    commit: 160f568dcf772b2477791c844fc605f2f91f73d1
-    repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.decomposition:
   ported: false
 algebraic_topology.dold_kan.degeneracies:
@@ -5050,14 +5038,9 @@ category_theory.thin:
     commit: afad8e438d03f9d89da2914aa06cb4964ba87a18
     repo: leanprover-community/mathlib
 category_theory.triangulated.basic:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Triangulated/Basic.lean
-  mathlib4_pr: 3072
-  ported: false
+  mathlib4_pr: 3046
+  ported: true
   source:
     commit: 6876fa15e3158ff3e4a4e2af1fb6e1945c6e8803
     repo: leanprover-community/mathlib
