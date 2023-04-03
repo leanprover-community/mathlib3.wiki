@@ -12589,10 +12589,10 @@ ring_theory.finite_presentation:
   ported: false
 ring_theory.finite_type:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/FiniteType.lean
   mathlib4_pr: 3241
   ported: false
