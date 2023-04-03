@@ -1450,7 +1450,7 @@ data.list.forall2: Yes mathlib4#1359 5a3e819569b0f12cbec59d740a2613018e7b8eec
 data.list.func: Yes mathlib4#1048 d11893b411025250c8e61ff2f12ccbd7ee35ab15
 data.list.indexes: Yes mathlib4#1812 8631e2d5ea77f6c13054d9151d82b83069680cb1
 data.list.infix: Yes mathlib4#1350 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
-data.list.intervals: No mathlib4#1479 7b78d1776212a91ecc94cf601f83bdcc46b04213
+data.list.intervals: Yes mathlib4#1479 7b78d1776212a91ecc94cf601f83bdcc46b04213
 data.list.join: Yes mathlib4#1395 18a5306c091183ac90884daa9373fa3b178e8607
 data.list.lattice: Yes mathlib4#1449 dd71334db81d0bd444af1ee339a29298bef40734
 data.list.lemmas: Yes mathlib4#1351 2ec920d35348cb2d13ac0e1a2ad9df0fdf1a76b4

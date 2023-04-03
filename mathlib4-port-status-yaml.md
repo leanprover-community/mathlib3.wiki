@@ -7002,14 +7002,9 @@ data.list.infix:
     commit: 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
     repo: leanprover-community/mathlib
 data.list.intervals:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/List/Intervals.lean
   mathlib4_pr: 1479
-  ported: false
+  ported: true
   source:
     commit: 7b78d1776212a91ecc94cf601f83bdcc46b04213
     repo: leanprover-community/mathlib
@@ -7203,8 +7198,8 @@ data.matrix.basis:
   ported: false
 data.matrix.block:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Matrix/Block.lean
