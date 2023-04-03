@@ -7482,10 +7482,8 @@ data.mv_polynomial.invertible:
     repo: leanprover-community/mathlib
 data.mv_polynomial.monad:
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/MvPolynomial/Monad.lean
