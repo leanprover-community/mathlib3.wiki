@@ -8088,8 +8088,6 @@ data.pnat.basic:
   - labels:
     - color: ffee44
       name: awaiting-review
-    - color: acff3f
-      name: easy
     - color: D4C5F9
       name: mathlib3-pair
     num: 3245
@@ -12176,6 +12174,13 @@ order.prop_instances:
 order.rel_classes:
   mathlib4_file: Mathlib/Order/RelClasses.lean
   mathlib4_pr: 560
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3245
   ported: true
   source:
     commit: bc7d81beddb3d6c66f71449c5bc76c38cb77cf9e
