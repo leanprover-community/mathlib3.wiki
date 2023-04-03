@@ -3256,7 +3256,17 @@ analysis.special_functions.trigonometric.inverse_deriv:
 analysis.special_functions.trigonometric.series:
   ported: false
 analysis.specific_limits.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/SpecificLimits/Basic.lean
+  mathlib4_pr: 3242
   ported: false
+  source:
+    commit: 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
+    repo: leanprover-community/mathlib
 analysis.specific_limits.floor_pow:
   ported: false
 analysis.specific_limits.normed:

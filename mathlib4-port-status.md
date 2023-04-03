@@ -798,7 +798,7 @@ analysis.special_functions.trigonometric.euler_sine_prod: 'No'
 analysis.special_functions.trigonometric.inverse: 'No'
 analysis.special_functions.trigonometric.inverse_deriv: 'No'
 analysis.special_functions.trigonometric.series: 'No'
-analysis.specific_limits.basic: 'No'
+analysis.specific_limits.basic: No mathlib4#3242 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
 analysis.specific_limits.floor_pow: 'No'
 analysis.specific_limits.normed: 'No'
 analysis.subadditive: Yes mathlib4#2772 f2ce6086713c78a7f880485f7917ea547a215982
