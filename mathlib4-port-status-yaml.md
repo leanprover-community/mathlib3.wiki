@@ -7242,7 +7242,17 @@ data.matrix.dmatrix:
 data.matrix.dual_number:
   ported: false
 data.matrix.hadamard:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Matrix/Hadamard.lean
+  mathlib4_pr: 3238
   ported: false
+  source:
+    commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
+    repo: leanprover-community/mathlib
 data.matrix.kronecker:
   ported: false
 data.matrix.notation:
@@ -7251,8 +7261,8 @@ data.matrix.notation:
   ported: false
 data.matrix.pequiv:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Matrix/PEquiv.lean
