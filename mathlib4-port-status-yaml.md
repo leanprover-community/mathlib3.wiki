@@ -5596,14 +5596,9 @@ computability.primrec:
 computability.reduce:
   ported: false
 computability.regular_expressions:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Computability/RegularExpressions.lean
   mathlib4_pr: 2306
-  ported: false
+  ported: true
   source:
     commit: 369525b73f229ccd76a6ec0e0e0bf2be57599768
     repo: leanprover-community/mathlib
@@ -8089,6 +8084,15 @@ data.pi.lex:
 data.pnat.basic:
   mathlib4_file: Mathlib/Data/PNat/Basic.lean
   mathlib4_pr: 1144
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: acff3f
+      name: easy
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3245
   ported: true
   source:
     commit: ba2245edf0c8bb155f1569fd9b9492a9b384cde6
