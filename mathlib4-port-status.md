@@ -1485,7 +1485,7 @@ data.matrix.basis: 'No'
 data.matrix.block: No mathlib4#3232 3e068ece210655b7b9a9477c3aff38a492400aa1
 data.matrix.char_p: 'No'
 data.matrix.dmatrix: Yes mathlib4#1605 9003f28797c0664a49e4179487267c494477d853
-data.matrix.dual_number: No mathlib4#3239 eb0cb4511aaef0da2462207b67358a0e1fe1e2ee
+data.matrix.dual_number: Yes mathlib4#3239 eb0cb4511aaef0da2462207b67358a0e1fe1e2ee
 data.matrix.hadamard: Yes mathlib4#3238 3e068ece210655b7b9a9477c3aff38a492400aa1
 data.matrix.kronecker: 'No'
 data.matrix.notation: No Needs the ToLevel construction in mathlib4#3215

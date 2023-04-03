@@ -7225,14 +7225,9 @@ data.matrix.dmatrix:
     commit: 9003f28797c0664a49e4179487267c494477d853
     repo: leanprover-community/mathlib
 data.matrix.dual_number:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Matrix/DualNumber.lean
   mathlib4_pr: 3239
-  ported: false
+  ported: true
   source:
     commit: eb0cb4511aaef0da2462207b67358a0e1fe1e2ee
     repo: leanprover-community/mathlib
