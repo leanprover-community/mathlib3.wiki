@@ -6068,16 +6068,9 @@ data.fin.tuple.nat_antidiagonal:
     commit: 98e83c3d541c77cdb7da20d79611a780ff8e7d90
     repo: leanprover-community/mathlib
 data.fin.tuple.reflection:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Fin/Tuple/Reflection.lean
   mathlib4_pr: 3237
-  ported: false
+  ported: true
   source:
     commit: d95bef0d215ea58c0fd7bbc4b151bf3fe952c095
     repo: leanprover-community/mathlib
@@ -7210,12 +7203,12 @@ data.matrix.basis:
   ported: false
 data.matrix.block:
   labels:
-  - color: cc317c
-    name: help-wanted
   - color: e899cd
     name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Data/Matrix/Block.lean
   mathlib4_pr: 3232
   ported: false
