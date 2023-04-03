@@ -7241,6 +7241,8 @@ data.matrix.dmatrix:
     repo: leanprover-community/mathlib
 data.matrix.dual_number:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Matrix/DualNumber.lean
