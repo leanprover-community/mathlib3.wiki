@@ -441,7 +441,7 @@ algebra.ring.ulift: Yes mathlib4#1240 13e18cfa070ea337ea960176414f5ae3a1534aae
 algebra.ring.units: Yes mathlib4#746 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
 algebra.ring_quot: No please wait for mathlib3#17892
 algebra.smul_with_zero: Yes mathlib4#1183 966e0cf0685c9cedf8a3283ac69eef4d5f2eaca2
-algebra.squarefree: Yes mathlib4#3018 79de90f7beca025f469dcda978ae655c4d985946
+algebra.squarefree: Yes mathlib4#3018 00d163e35035c3577c1c79fa53b68de17781ffc1
 algebra.star.basic: Yes mathlib4#1331 30413fc89f202a090a54d78e540963ed3de0056e
 algebra.star.big_operators: Yes mathlib4#1648 008205aa645b3f194c1da47025c5f110c8406eab
 algebra.star.chsh: Yes mathlib4#3135 468b141b14016d54b479eb7a0fff1e360b7e3cf6
@@ -1402,7 +1402,7 @@ data.hash_map: 'No'
 data.holor: Yes mathlib4#1669 509de852e1de55e1efa8eacfa11df0823f26f226
 data.int.absolute_value: Yes mathlib4#1289 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
 data.int.associated: Yes mathlib4#1195 207cfac9fcd06138865b5d04f7091e46d9320432
-data.int.basic: Yes mathlib4#23 728baa2f54e6062c5879a3e397ac6bac323e506f
+data.int.basic: Yes mathlib4#23 00d163e35035c3577c1c79fa53b68de17781ffc1
 data.int.bitwise: Yes mathlib4#1159 0743cc5d9d86bcd1bba10f480e948a257d65056f
 data.int.cast.basic: Yes mathlib4#641 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 data.int.cast.defs: Yes mathlib4#507 acebd8d49928f6ed8920e502a6c90674e75bd441
@@ -1483,7 +1483,7 @@ data.matrix.basic: Yes mathlib4#2960 3e068ece210655b7b9a9477c3aff38a492400aa1 Li
   to be annoying without leanprover/lean4#2042. It would be best to wait for mathlib3#18696.
 data.matrix.basis: No mathlib4#3243 320df450e9abeb5fc6417971e75acb6ae8bc3794
 data.matrix.block: Yes mathlib4#3232 3e068ece210655b7b9a9477c3aff38a492400aa1
-data.matrix.char_p: No mathlib4#3250 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
+data.matrix.char_p: Yes mathlib4#3250 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
 data.matrix.dmatrix: Yes mathlib4#1605 9003f28797c0664a49e4179487267c494477d853
 data.matrix.dual_number: Yes mathlib4#3239 eb0cb4511aaef0da2462207b67358a0e1fe1e2ee
 data.matrix.hadamard: Yes mathlib4#3238 3e068ece210655b7b9a9477c3aff38a492400aa1
@@ -1524,7 +1524,7 @@ data.mv_polynomial.counit: Yes mathlib4#2900 abb3121f210743a930dea73cd766d988079
 data.mv_polynomial.derivation: 'No'
 data.mv_polynomial.division: Yes mathlib4#3100 72c366d0475675f1309d3027d3d7d47ee4423951
 data.mv_polynomial.equiv: Yes mathlib4#2997 70fd9563a21e7b963887c9360bd29b2393e6225a
-data.mv_polynomial.expand: No mathlib4#3261 5da451b4c96b4c2e122c0325a7fce17d62ee46c6
+data.mv_polynomial.expand: Yes mathlib4#3261 5da451b4c96b4c2e122c0325a7fce17d62ee46c6
 data.mv_polynomial.funext: No mathlib4#3225 da01792ca4894d4f3a98d06b6c50455e5ed25da3
 data.mv_polynomial.invertible: Yes mathlib4#2963 f6c030fea3c2809bb489bc8901f307bf6b4bf0c0
 data.mv_polynomial.monad: Yes mathlib4#2887 5120cf49cb659e2499edd7e4d336a04efd598f2f
@@ -2084,7 +2084,7 @@ linear_algebra.matrix.schur_complement: 'No'
 linear_algebra.matrix.sesquilinear_form: 'No'
 linear_algebra.matrix.special_linear_group: 'No'
 linear_algebra.matrix.spectrum: 'No'
-linear_algebra.matrix.symmetric: No mathlib4#3258 3e068ece210655b7b9a9477c3aff38a492400aa1
+linear_algebra.matrix.symmetric: Yes mathlib4#3258 3e068ece210655b7b9a9477c3aff38a492400aa1
 linear_algebra.matrix.to_lin: 'No'
 linear_algebra.matrix.to_linear_equiv: 'No'
 linear_algebra.matrix.trace: Yes mathlib4#3231 32b08ef840dd25ca2e47e035c5da03ce16d2dc3c
@@ -2664,7 +2664,7 @@ ring_theory.prime: Yes mathlib4#1646 008205aa645b3f194c1da47025c5f110c8406eab
 ring_theory.principal_ideal_domain: Yes mathlib4#3012 6010cf523816335f7bae7f8584cb2edaace73940
 ring_theory.quotient_nilpotent: 'No'
 ring_theory.quotient_noetherian: 'No'
-ring_theory.rees_algebra: No mathlib4#3252 70fd9563a21e7b963887c9360bd29b2393e6225a
+ring_theory.rees_algebra: Yes mathlib4#3252 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.ring_hom.finite: 'No'
 ring_theory.ring_hom.finite_type: 'No'
 ring_theory.ring_hom.integral: 'No'
@@ -2707,7 +2707,7 @@ ring_theory.witt_vector.teichmuller: 'No'
 ring_theory.witt_vector.truncated: 'No'
 ring_theory.witt_vector.verschiebung: 'No'
 ring_theory.witt_vector.witt_polynomial: 'No'
-ring_theory.zmod: No mathlib4#3257 00d163e35035c3577c1c79fa53b68de17781ffc1
+ring_theory.zmod: Yes mathlib4#3257 00d163e35035c3577c1c79fa53b68de17781ffc1
 set_theory.cardinal.basic: Yes mathlib4#2084 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 set_theory.cardinal.cofinality: Yes mathlib4#2479 bb168510ef455e9280a152e7f31673cabd3d7496
 set_theory.cardinal.continuum: Yes mathlib4#2474 3d7987cda72abc473c7cdbbb075170e9ac620042

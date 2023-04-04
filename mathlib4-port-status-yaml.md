@@ -2343,7 +2343,7 @@ algebra.squarefree:
     num: 3256
   ported: true
   source:
-    commit: 79de90f7beca025f469dcda978ae655c4d985946
+    commit: 00d163e35035c3577c1c79fa53b68de17781ffc1
     repo: leanprover-community/mathlib
 algebra.star.basic:
   mathlib4_file: Mathlib/Algebra/Star/Basic.lean
@@ -6740,7 +6740,7 @@ data.int.basic:
     num: 3256
   ported: true
   source:
-    commit: 728baa2f54e6062c5879a3e397ac6bac323e506f
+    commit: 00d163e35035c3577c1c79fa53b68de17781ffc1
     repo: leanprover-community/mathlib
 data.int.bitwise:
   mathlib4_file: Mathlib/Data/Int/Bitwise.lean
@@ -7269,10 +7269,10 @@ data.matrix.basic:
     repo: leanprover-community/mathlib
 data.matrix.basis:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Matrix/Basis.lean
   mathlib4_pr: 3243
   ported: false
@@ -7287,14 +7287,9 @@ data.matrix.block:
     commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
     repo: leanprover-community/mathlib
 data.matrix.char_p:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Matrix/CharP.lean
   mathlib4_pr: 3250
-  ported: false
+  ported: true
   source:
     commit: 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
     repo: leanprover-community/mathlib
@@ -7541,14 +7536,9 @@ data.mv_polynomial.equiv:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 data.mv_polynomial.expand:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/MvPolynomial/Expand.lean
   mathlib4_pr: 3261
-  ported: false
+  ported: true
   source:
     commit: 5da451b4c96b4c2e122c0325a7fce17d62ee46c6
     repo: leanprover-community/mathlib
@@ -10572,14 +10562,9 @@ linear_algebra.matrix.special_linear_group:
 linear_algebra.matrix.spectrum:
   ported: false
 linear_algebra.matrix.symmetric:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Symmetric.lean
   mathlib4_pr: 3258
-  ported: false
+  ported: true
   source:
     commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
     repo: leanprover-community/mathlib
@@ -13089,14 +13074,9 @@ ring_theory.quotient_nilpotent:
 ring_theory.quotient_noetherian:
   ported: false
 ring_theory.rees_algebra:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/ReesAlgebra.lean
   mathlib4_pr: 3252
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
@@ -13225,14 +13205,9 @@ ring_theory.witt_vector.verschiebung:
 ring_theory.witt_vector.witt_polynomial:
   ported: false
 ring_theory.zmod:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/ZMod.lean
   mathlib4_pr: 3257
-  ported: false
+  ported: true
   source:
     commit: 00d163e35035c3577c1c79fa53b68de17781ffc1
     repo: leanprover-community/mathlib
