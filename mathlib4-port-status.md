@@ -2024,7 +2024,10 @@ linear_algebra.contraction: 'No'
 linear_algebra.cross_product: 'No'
 linear_algebra.determinant: 'No'
 linear_algebra.dfinsupp: Yes mathlib4#2550 a148d797a1094ab554ad4183a4ad6f130358ef64
-linear_algebra.dimension: 'No'
+linear_algebra.dimension: 'No Please wait for the refactor in [this Zulip thread](https://leanprover.zulipchat.com/#narrow/stream/113488-general/topic/naming.3A.20finrank.20and.20rank.20lemmas/near/346790440)
+  to conclude.
+
+  '
 linear_algebra.direct_sum.finsupp: Yes mathlib4#3205 9b9d125b7be0930f564a68f1d73ace10cf46064d
 linear_algebra.direct_sum.tensor_product: Yes mathlib4#2977 9b9d125b7be0930f564a68f1d73ace10cf46064d
 linear_algebra.dual: 'No'

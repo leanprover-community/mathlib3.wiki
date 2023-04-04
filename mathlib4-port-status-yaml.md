@@ -10368,6 +10368,11 @@ linear_algebra.dfinsupp:
     commit: a148d797a1094ab554ad4183a4ad6f130358ef64
     repo: leanprover-community/mathlib
 linear_algebra.dimension:
+  comment:
+    message: 'Please wait for the refactor in [this Zulip thread](https://leanprover.zulipchat.com/#narrow/stream/113488-general/topic/naming.3A.20finrank.20and.20rank.20lemmas/near/346790440)
+      to conclude.
+
+      '
   ported: false
 linear_algebra.direct_sum.finsupp:
   mathlib4_file: Mathlib/LinearAlgebra/DirectSum/Finsupp.lean
