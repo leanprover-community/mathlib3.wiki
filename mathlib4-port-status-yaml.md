@@ -11653,7 +11653,12 @@ order.category.NonemptyFinLinOrd:
 order.category.PartOrd:
   ported: false
 order.category.Preord:
+  mathlib4_file: Mathlib/Order/Category/PreordCat.lean
+  mathlib4_pr: 3265
   ported: false
+  source:
+    commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
+    repo: leanprover-community/mathlib
 order.category.Semilat:
   ported: false
 order.category.omega_complete_partial_order:

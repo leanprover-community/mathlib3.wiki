@@ -2385,7 +2385,7 @@ order.category.Lat: 'No'
 order.category.LinOrd: 'No'
 order.category.NonemptyFinLinOrd: 'No'
 order.category.PartOrd: 'No'
-order.category.Preord: 'No'
+order.category.Preord: No mathlib4#3265 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.Semilat: 'No'
 order.category.omega_complete_partial_order: 'No'
 order.chain: Yes mathlib4#1205 c227d107bbada5d0d9d20287e3282c0a7f1651a0
