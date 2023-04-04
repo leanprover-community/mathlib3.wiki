@@ -13137,8 +13137,6 @@ ring_theory.witt_vector.witt_polynomial:
   ported: false
 ring_theory.zmod:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
