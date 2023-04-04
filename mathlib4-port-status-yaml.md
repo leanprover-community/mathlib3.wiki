@@ -11651,8 +11651,6 @@ order.category.HeytAlg:
   ported: false
 order.category.Lat:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Order/Category/LatCat.lean
@@ -11667,8 +11665,6 @@ order.category.NonemptyFinLinOrd:
   ported: false
 order.category.PartOrd:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Order/Category/PartOrdCat.lean
@@ -11679,8 +11675,6 @@ order.category.PartOrd:
     repo: leanprover-community/mathlib
 order.category.Preord:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Order/Category/PreordCat.lean
