@@ -9971,6 +9971,15 @@ group_theory.subgroup.actions:
 group_theory.subgroup.basic:
   mathlib4_file: Mathlib/GroupTheory/Subgroup/Basic.lean
   mathlib4_pr: 1797
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: acff3f
+      name: easy
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3254
   ported: true
   source:
     commit: c10e724be91096453ee3db13862b9fb9a992fef2
