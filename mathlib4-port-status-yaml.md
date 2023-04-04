@@ -11517,8 +11517,6 @@ order.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3248
   ported: true
   source:
@@ -11627,8 +11625,6 @@ order.compactly_generated:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3248
   ported: true
   source:
@@ -12168,8 +12164,6 @@ order.order_iso_nat:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3248
   ported: true
   source:
@@ -12352,8 +12346,6 @@ order.well_founded:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3248
   ported: true
   source:
@@ -12847,8 +12839,6 @@ ring_theory.noetherian:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3248
   ported: true
   source:
