@@ -7504,14 +7504,9 @@ data.mv_polynomial.invertible:
     commit: f6c030fea3c2809bb489bc8901f307bf6b4bf0c0
     repo: leanprover-community/mathlib
 data.mv_polynomial.monad:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/MvPolynomial/Monad.lean
   mathlib4_pr: 2887
-  ported: false
+  ported: true
   source:
     commit: 5120cf49cb659e2499edd7e4d336a04efd598f2f
     repo: leanprover-community/mathlib
@@ -12992,7 +12987,17 @@ ring_theory.quotient_nilpotent:
 ring_theory.quotient_noetherian:
   ported: false
 ring_theory.rees_algebra:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/ReesAlgebra.lean
+  mathlib4_pr: 3252
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 ring_theory.ring_hom.finite:
   ported: false
 ring_theory.ring_hom.finite_type:

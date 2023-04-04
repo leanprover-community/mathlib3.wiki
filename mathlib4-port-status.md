@@ -1527,7 +1527,7 @@ data.mv_polynomial.equiv: Yes mathlib4#2997 70fd9563a21e7b963887c9360bd29b2393e6
 data.mv_polynomial.expand: 'No'
 data.mv_polynomial.funext: No mathlib4#3225 da01792ca4894d4f3a98d06b6c50455e5ed25da3
 data.mv_polynomial.invertible: Yes mathlib4#2963 f6c030fea3c2809bb489bc8901f307bf6b4bf0c0
-data.mv_polynomial.monad: No mathlib4#2887 5120cf49cb659e2499edd7e4d336a04efd598f2f
+data.mv_polynomial.monad: Yes mathlib4#2887 5120cf49cb659e2499edd7e4d336a04efd598f2f
 data.mv_polynomial.pderiv: 'No'
 data.mv_polynomial.rename: Yes mathlib4#2886 eabc6192c84ccce3936a8577a987b80b95ba75f6
 data.mv_polynomial.supported: Yes mathlib4#2972 a26d17fcd679e43d380d0583b33c9eca5359d41e
@@ -2664,7 +2664,7 @@ ring_theory.prime: Yes mathlib4#1646 008205aa645b3f194c1da47025c5f110c8406eab
 ring_theory.principal_ideal_domain: Yes mathlib4#3012 6010cf523816335f7bae7f8584cb2edaace73940
 ring_theory.quotient_nilpotent: 'No'
 ring_theory.quotient_noetherian: 'No'
-ring_theory.rees_algebra: 'No'
+ring_theory.rees_algebra: No mathlib4#3252 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.ring_hom.finite: 'No'
 ring_theory.ring_hom.finite_type: 'No'
 ring_theory.ring_hom.integral: 'No'
