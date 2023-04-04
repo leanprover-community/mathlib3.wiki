@@ -13136,7 +13136,19 @@ ring_theory.witt_vector.verschiebung:
 ring_theory.witt_vector.witt_polynomial:
   ported: false
 ring_theory.zmod:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/ZMod.lean
+  mathlib4_pr: 3257
   ported: false
+  source:
+    commit: 00d163e35035c3577c1c79fa53b68de17781ffc1
+    repo: leanprover-community/mathlib
 set_theory.cardinal.basic:
   mathlib4_file: Mathlib/SetTheory/Cardinal/Basic.lean
   mathlib4_pr: 2084
