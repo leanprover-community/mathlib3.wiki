@@ -335,7 +335,17 @@ algebra.category.Module.adjunctions:
 algebra.category.Module.algebra:
   ported: false
 algebra.category.Module.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Category/Module/Basic.lean
+  mathlib4_pr: 3260
   ported: false
+  source:
+    commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
+    repo: leanprover-community/mathlib
 algebra.category.Module.biproducts:
   ported: false
 algebra.category.Module.change_of_rings:

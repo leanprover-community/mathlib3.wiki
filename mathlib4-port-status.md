@@ -97,7 +97,7 @@ algebra.category.GroupWithZero: 'No'
 algebra.category.Module.abelian: 'No'
 algebra.category.Module.adjunctions: 'No'
 algebra.category.Module.algebra: 'No'
-algebra.category.Module.basic: 'No'
+algebra.category.Module.basic: No mathlib4#3260 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 algebra.category.Module.biproducts: 'No'
 algebra.category.Module.change_of_rings: 'No'
 algebra.category.Module.colimits: 'No'
