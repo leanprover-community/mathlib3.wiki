@@ -2048,7 +2048,7 @@ linear_algebra.free_module.rank: 'No'
 linear_algebra.free_module.strong_rank_condition: 'No'
 linear_algebra.general_linear_group: Yes mathlib4#2035 2705404e701abc6b3127da906f40bae062a169c9
 linear_algebra.invariant_basis_number: Yes mathlib4#3025 5fd3186f1ec30a75d5f65732e3ce5e623382556f
-linear_algebra.isomorphisms: No mathlib4#2364 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
+linear_algebra.isomorphisms: Yes mathlib4#2364 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 linear_algebra.lagrange: 'No'
 linear_algebra.linear_independent: Yes mathlib4#2436 6d584f1709bedbed9175bd9350df46599bdd7213
 linear_algebra.linear_pmap: Yes mathlib4#2422 8709a597a377df3433d863887978b3d01a07c587
@@ -2113,7 +2113,7 @@ linear_algebra.ray: Yes mathlib4#2468 0f6670b8af2dff699de1c0b4b49039b31bc13c46
 linear_algebra.sesquilinear_form: Yes mathlib4#2607 87c54600fe3cdc7d32ff5b50873ac724d86aef8d
 linear_algebra.smodeq: Yes mathlib4#2788 146d3d1fa59c091fedaad8a4afa09d6802886d24
 linear_algebra.span: Yes mathlib4#2248 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
-linear_algebra.std_basis: 'No'
+linear_algebra.std_basis: No mathlib4#3264 f2edd790f6c6e1d660515f76768f63cb717434d7
 linear_algebra.symplectic_group: 'No'
 linear_algebra.tensor_algebra.basic: 'No'
 linear_algebra.tensor_algebra.grading: 'No'
