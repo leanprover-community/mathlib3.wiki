@@ -13515,14 +13515,9 @@ topology.algebra.localization:
     commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
     repo: leanprover-community/mathlib
 topology.algebra.module.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Algebra/Module/Basic.lean
   mathlib4_pr: 2983
-  ported: false
+  ported: true
   source:
     commit: f430769b562e0cedef59ee1ed968d67e0e0c86ba
     repo: leanprover-community/mathlib
