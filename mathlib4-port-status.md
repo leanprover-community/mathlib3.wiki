@@ -2384,7 +2384,7 @@ order.category.FinBoolAlg: 'No'
 order.category.FinPartOrd: 'No'
 order.category.Frm: 'No'
 order.category.HeytAlg: 'No'
-order.category.Lat: 'No'
+order.category.Lat: No mathlib4#3268 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.LinOrd: 'No'
 order.category.NonemptyFinLinOrd: 'No'
 order.category.PartOrd: No mathlib4#3266 e8ac6315bcfcbaf2d19a046719c3b553206dac75
