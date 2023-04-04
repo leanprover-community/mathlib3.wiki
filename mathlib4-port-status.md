@@ -41,8 +41,7 @@
 
 ```
 algebra.abs: Yes mathlib4#477 c4658a649d216f57e99621708b09dcb3dcccbd23
-algebra.add_torsor: Yes mathlib4#1542 9003f28797c0664a49e4179487267c494477d853 blocked
-  by dangerous instances
+algebra.add_torsor: Yes mathlib4#1542 9003f28797c0664a49e4179487267c494477d853
 algebra.algebra.basic: Yes mathlib4#2244 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 algebra.algebra.bilinear: Yes mathlib4#2552 657df4339ae6ceada048c8a2980fb10e393143ec
 algebra.algebra.equiv: Yes mathlib4#2413 bd9851ca476957ea4549eb19b40e7b5ade9428cc
@@ -300,7 +299,7 @@ algebra.module.graded_module: 'No'
 algebra.module.hom: Yes mathlib4#1417 134625f523e737f650a6ea7f0c82a6177e45e622
 algebra.module.injective: 'No'
 algebra.module.linear_map: Yes mathlib4#1587 cc8e88c7c8c7bc80f91f84d11adb584bf9bd658f
-algebra.module.localized_module: No please wait for mathlib3#17973
+algebra.module.localized_module: 'No'
 algebra.module.opposites: Yes mathlib4#1879 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.module.pi: Yes mathlib4#1283 a437a2499163d85d670479f69f625f461cc5fef9
 algebra.module.pid: 'No'
@@ -311,16 +310,11 @@ algebra.module.submodule.basic: Yes mathlib4#1888 feb99064803fd3108e37c18b0f77d0
 algebra.module.submodule.bilinear: Yes mathlib4#2531 6010cf523816335f7bae7f8584cb2edaace73940
 algebra.module.submodule.lattice: Yes mathlib4#1898 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.module.submodule.pointwise: Yes mathlib4#2285 48085f140e684306f9e7da907cd5932056d1aded
-algebra.module.torsion: No please wait for mathlib3#14734
+algebra.module.torsion: 'No'
 algebra.module.ulift: Yes mathlib4#1880 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.monoid_algebra.basic: Yes mathlib4#2589 57e09a1296bfb4330ddf6624f1028ba186117d82
 algebra.monoid_algebra.degree: Yes mathlib4#2918 f694c7dead66f5d4c80f446c796a5aad14707f0e
-algebra.monoid_algebra.division: 'Yes mathlib4#3068 72c366d0475675f1309d3027d3d7d47ee4423951
-  note this file''s dependent count computation is a severe overestimate, as the dependents
-  are already ported. Please wait for mathlib3#18633 to be through mathport, and for
-  mathlib4#3059.
-
-  '
+algebra.monoid_algebra.division: Yes mathlib4#3068 72c366d0475675f1309d3027d3d7d47ee4423951
 algebra.monoid_algebra.grading: 'No'
 algebra.monoid_algebra.ideal: No mathlib4#3106 72c366d0475675f1309d3027d3d7d47ee4423951
 algebra.monoid_algebra.no_zero_divisors: Yes mathlib4#2938 3e067975886cf5801e597925328c335609511b1a
@@ -381,7 +375,6 @@ algebra.order.monoid.with_zero.defs: Yes mathlib4#851 4dc134b97a3de65ef2ed881f35
 algebra.order.nonneg.field: Yes mathlib4#2200 b3f4f007a962e3787aa0f3b5c7942a1317f7d88e
 algebra.order.nonneg.floor: Yes mathlib4#2911 b3f4f007a962e3787aa0f3b5c7942a1317f7d88e
 algebra.order.nonneg.ring: Yes mathlib4#1260 422e70f7ce183d2900c586a8cda8381e788a0c62
-  Blocked by difficult to diagnose timeout
 algebra.order.pi: Yes mathlib4#1259 422e70f7ce183d2900c586a8cda8381e788a0c62
 algebra.order.pointwise: Yes mathlib4#1533 9003f28797c0664a49e4179487267c494477d853
 algebra.order.positive.field: Yes mathlib4#1129 bbeb185db4ccee8ed07dc48449414ebfa39cb821
@@ -401,7 +394,6 @@ algebra.order.sub.canonical: Yes mathlib4#814 62a5626868683c104774de8d85b9855234
 algebra.order.sub.defs: Yes mathlib4#732 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 algebra.order.sub.with_top: Yes mathlib4#932 afdb4fa3b32d41106a4a09b371ce549ad7958abd
 algebra.order.to_interval_mod: No mathlib4#2148 0a0ec35061ed9960bf0e7ffb0335f44447b58977
-  Would be nice to finish mathlib3#17743 first
 algebra.order.upper_lower: Yes mathlib4#2008 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 algebra.order.with_zero: Yes mathlib4#903 655994e298904d7e5bbd1e18c95defd7b543eb94
 algebra.order.zero_le_one: Yes mathlib4#893 07fee0ca54c320250c98bacf31ca5f288b2bcbe2
@@ -413,7 +405,7 @@ algebra.polynomial.group_ring_action: Yes mathlib4#2863 afad8e438d03f9d89da2914a
 algebra.punit_instances: Yes mathlib4#1319 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
 algebra.quadratic_discriminant: Yes mathlib4#2964 e085d1df33274f4b32f611f483aae678ba0b42df
 algebra.quandle: Yes mathlib4#1817 28aa996fc6fb4317f0083c4e6daf79878d81be33
-algebra.quaternion: No please wait for mathlib3#18349
+algebra.quaternion: 'No'
 algebra.quaternion_basis: 'No'
 algebra.quotient: Yes mathlib4#643 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 algebra.regular.basic: Yes mathlib4#758 5cd3c25312f210fec96ba1edb2aebfb2ccf2010f
@@ -439,7 +431,7 @@ algebra.ring.regular: Yes mathlib4#795 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
 algebra.ring.semiconj: Yes mathlib4#751 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 algebra.ring.ulift: Yes mathlib4#1240 13e18cfa070ea337ea960176414f5ae3a1534aae
 algebra.ring.units: Yes mathlib4#746 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
-algebra.ring_quot: No please wait for mathlib3#17892
+algebra.ring_quot: 'No'
 algebra.smul_with_zero: Yes mathlib4#1183 966e0cf0685c9cedf8a3283ac69eef4d5f2eaca2
 algebra.squarefree: Yes mathlib4#3018 79de90f7beca025f469dcda978ae655c4d985946
 algebra.star.basic: Yes mathlib4#1331 30413fc89f202a090a54d78e540963ed3de0056e
@@ -712,7 +704,7 @@ analysis.normed_space.algebra: 'No'
 analysis.normed_space.ball_action: 'No'
 analysis.normed_space.banach: 'No'
 analysis.normed_space.banach_steinhaus: 'No'
-analysis.normed_space.basic: No please wait for mathlib3#18650
+analysis.normed_space.basic: 'No'
 analysis.normed_space.bounded_linear_maps: 'No'
 analysis.normed_space.compact_operator: 'No'
 analysis.normed_space.complemented: 'No'
@@ -889,7 +881,6 @@ category_theory.differential_object: 'No'
 category_theory.discrete_category: Yes mathlib4#2326 369525b73f229ccd76a6ec0e0e0bf2be57599768
 category_theory.elements: Yes mathlib4#2815 8a318021995877a44630c898d0b2bc376fceef3b
 category_theory.elementwise: Yes mathlib4#2872 70fd9563a21e7b963887c9360bd29b2393e6225a
-  blocked by missing elementwise tactic
 category_theory.endofunctor.algebra: 'No'
 category_theory.endomorphism: Yes mathlib4#2310 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.enriched.basic: 'No'
@@ -952,7 +943,7 @@ category_theory.limits.constructions.finite_products_of_binary_products: Yes mat
 category_theory.limits.constructions.limits_of_products_and_equalizers: Yes mathlib4#2764
   c3019c79074b0619edb4b27553a91b2e82242395
 category_theory.limits.constructions.over.connected: Yes mathlib4#2831 d6814c584384ddf2825ff038e868451a7c956f31
-category_theory.limits.constructions.over.default: No do not port default files
+category_theory.limits.constructions.over.default: 'No'
 category_theory.limits.constructions.over.products: 'No'
 category_theory.limits.constructions.pullbacks: Yes mathlib4#2658 cd7a8a184d7c5635e30083eabc4baf5589c30b7a
 category_theory.limits.constructions.weakly_initial: 'No'
@@ -1254,8 +1245,8 @@ control.functor.multivariate: Yes mathlib4#1638 008205aa645b3f194c1da47025c5f110
 control.lawful_fix: Yes mathlib4#1739 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 control.monad.basic: Yes mathlib4#752 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 control.monad.cont: 'No'
-control.monad.writer: No needs control_laws_tac?
-control.random: No ad hoc port exists
+control.monad.writer: 'No'
+control.random: 'No'
 control.traversable.basic: Yes mathlib4#788 1fc36cc9c8264e6e81253f88be7fb2cb6c92d76a
 control.traversable.derive: No mathlib4#3118 70fd9563a21e7b963887c9360bd29b2393e6225a
 control.traversable.equiv: Yes mathlib4#1136 706d88f2b8fdfeb0b22796433d7a6c1a010af9f2
@@ -1302,8 +1293,7 @@ data.dlist.instances: Yes mathlib4#1932 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.enat.basic: Yes mathlib4#1531 ceb887ddf3344dab425292e497fa2af91498437c
 data.enat.lattice: Yes mathlib4#1890 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.erased: Yes mathlib4#937 10b4e499f43088dd3bb7b5796184ad5216648ab1
-data.fin.basic: Yes mathlib4#84 008af8bb14b3ebef7e04ec3b0d63b947dee4d26a mathlib4#1084
-  ; waiting for backport of algebraic instances on `fin n` to mathlib3 (https://github.com/leanprover-community/mathlib/pull/18107)
+data.fin.basic: Yes mathlib4#84 008af8bb14b3ebef7e04ec3b0d63b947dee4d26a
 data.fin.fin2: Yes mathlib4#478 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.fin.interval: Yes mathlib4#1846 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 data.fin.succ_pred: Yes mathlib4#1511 7c523cb78f4153682c2929e3006c863bfef463d0
@@ -1320,8 +1310,7 @@ data.finite.card: Yes mathlib4#2183 dde670c9a3f503647fd5bfdf1037bad526d3397a
 data.finite.defs: Yes mathlib4#698 a148d797a1094ab554ad4183a4ad6f130358ef64
 data.finite.set: Yes mathlib4#1685 509de852e1de55e1efa8eacfa11df0823f26f226
 data.finmap: Yes mathlib4#1591 cea83e192eae2d368ab2b500a0975667da42c920
-data.finset.basic: Yes mathlib4#429 68cc421841f2ebb8ad2b5a35a853895feb4b850a mathlib4#1555
-  ; ad hoc port exists
+data.finset.basic: Yes mathlib4#429 68cc421841f2ebb8ad2b5a35a853895feb4b850a
 data.finset.card: Yes mathlib4#1589 9003f28797c0664a49e4179487267c494477d853
 data.finset.fin: Yes mathlib4#1597 9003f28797c0664a49e4179487267c494477d853
 data.finset.finsupp: Yes mathlib4#1990 59694bd07f0a39c5beccba34bd9f413a160782bf
@@ -1353,8 +1342,7 @@ data.finset.sups: No mathlib4#1663 20715f4ac6819ef2453d9e5106ecd086a5dc2a5e
 data.finset.sym: Yes mathlib4#2168 02ba8949f486ebecf93fe7460f1ed0564b5e442c
 data.finsupp.alist: Yes mathlib4#1991 59694bd07f0a39c5beccba34bd9f413a160782bf
 data.finsupp.antidiagonal: Yes mathlib4#2142 0a0ec35061ed9960bf0e7ffb0335f44447b58977
-data.finsupp.basic: Yes mathlib4#1949 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c Please
-  wait for mathlib3#17012
+data.finsupp.basic: Yes mathlib4#1949 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.finsupp.big_operators: Yes mathlib4#1982 59694bd07f0a39c5beccba34bd9f413a160782bf
 data.finsupp.defs: Yes mathlib4#1807 842328d9df7e96fd90fc424e115679c15fb23a71
 data.finsupp.fin: Yes mathlib4#1895 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
@@ -1370,8 +1358,7 @@ data.finsupp.pwo: Yes mathlib4#1989 59694bd07f0a39c5beccba34bd9f413a160782bf
 data.finsupp.to_dfinsupp: Yes mathlib4#1995 59694bd07f0a39c5beccba34bd9f413a160782bf
 data.finsupp.well_founded: Yes mathlib4#2985 5fd3186f1ec30a75d5f65732e3ce5e623382556f
 data.fintype.array: 'No'
-data.fintype.basic: Yes mathlib4#429 d78597269638367c3863d40d45108f52207e03cf ad hoc
-  port exists
+data.fintype.basic: Yes mathlib4#429 d78597269638367c3863d40d45108f52207e03cf
 data.fintype.big_operators: Yes mathlib4#1742 2445c98ae4b87eabebdde552593519b9b6dc350c
 data.fintype.card: Yes mathlib4#1668 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 data.fintype.card_embedding: Yes mathlib4#2166 98e83c3d541c77cdb7da20d79611a780ff8e7d90
@@ -1385,8 +1372,7 @@ data.fintype.perm: Yes mathlib4#1691 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.pi: Yes mathlib4#1602 9003f28797c0664a49e4179487267c494477d853
 data.fintype.powerset: Yes mathlib4#1678 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.prod: Yes mathlib4#1676 509de852e1de55e1efa8eacfa11df0823f26f226
-data.fintype.quotient: No please wait for [this Zulip thread](https://leanprover.zulipchat.com/#narrow/stream/217875-Is-there-code-for-X.3F/topic/quotient.2Elift_on_family/near/286096782)
-  to resolve
+data.fintype.quotient: 'No'
 data.fintype.sigma: Yes mathlib4#1625 9003f28797c0664a49e4179487267c494477d853
 data.fintype.small: Yes mathlib4#1703 1126441d6bccf98c81214a0780c73d499f6721fe
 data.fintype.sort: Yes mathlib4#1690 509de852e1de55e1efa8eacfa11df0823f26f226
@@ -1459,18 +1445,14 @@ data.list.min_max: Yes mathlib4#1352 6d0adfa76594f304b4650d098273d4366edeb61b
 data.list.nat_antidiagonal: Yes mathlib4#1474 7b78d1776212a91ecc94cf601f83bdcc46b04213
 data.list.nodup: Yes mathlib4#433 c227d107bbada5d0d9d20287e3282c0a7f1651a0
 data.list.nodup_equiv_fin: Yes mathlib4#1640 008205aa645b3f194c1da47025c5f110c8406eab
-data.list.of_fn: Yes mathlib4#1630 bf27744463e9620ca4e4ebe951fe83530ae6949b Would
-  be nice to finish mathlib3#18192 first
-data.list.pairwise: Yes mathlib4#429 f694c7dead66f5d4c80f446c796a5aad14707f0e ad hoc
-  port exists
+data.list.of_fn: Yes mathlib4#1630 bf27744463e9620ca4e4ebe951fe83530ae6949b
+data.list.pairwise: Yes mathlib4#429 f694c7dead66f5d4c80f446c796a5aad14707f0e
 data.list.palindrome: Yes mathlib4#1356 5a3e819569b0f12cbec59d740a2613018e7b8eec
-data.list.perm: Yes mathlib4#56 47adfab39a11a072db552f47594bf8ed2cf8a722 mathlib4#1478
-  ; WIP @JamesGallicchio
+data.list.perm: Yes mathlib4#56 47adfab39a11a072db552f47594bf8ed2cf8a722
 data.list.permutation: Yes mathlib4#1445 dd71334db81d0bd444af1ee339a29298bef40734
 data.list.prime: Yes mathlib4#1492 ccad6d5093bd2f5c6ca621fc74674cce51355af6
 data.list.prod_sigma: Yes mathlib4#1444 dd71334db81d0bd444af1ee339a29298bef40734
-data.list.range: Yes mathlib4#433 7b78d1776212a91ecc94cf601f83bdcc46b04213 mathlib4#1463
-  ; ad hoc port exists
+data.list.range: Yes mathlib4#433 7b78d1776212a91ecc94cf601f83bdcc46b04213
 data.list.rdrop: Yes mathlib4#1382 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
 data.list.rotate: Yes mathlib4#1490 f694c7dead66f5d4c80f446c796a5aad14707f0e
 data.list.sections: Yes mathlib4#1381 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
@@ -1479,8 +1461,7 @@ data.list.sort: Yes mathlib4#1632 f694c7dead66f5d4c80f446c796a5aad14707f0e
 data.list.sublists: Yes mathlib4#1494 ccad6d5093bd2f5c6ca621fc74674cce51355af6
 data.list.tfae: Yes mathlib4#1354 5a3e819569b0f12cbec59d740a2613018e7b8eec
 data.list.zip: Yes mathlib4#1416 134625f523e737f650a6ea7f0c82a6177e45e622
-data.matrix.basic: Yes mathlib4#2960 3e068ece210655b7b9a9477c3aff38a492400aa1 Likely
-  to be annoying without leanprover/lean4#2042. It would be best to wait for mathlib3#18696.
+data.matrix.basic: Yes mathlib4#2960 3e068ece210655b7b9a9477c3aff38a492400aa1
 data.matrix.basis: No mathlib4#3243 320df450e9abeb5fc6417971e75acb6ae8bc3794
 data.matrix.block: Yes mathlib4#3232 3e068ece210655b7b9a9477c3aff38a492400aa1
 data.matrix.char_p: No mathlib4#3250 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
@@ -1488,28 +1469,24 @@ data.matrix.dmatrix: Yes mathlib4#1605 9003f28797c0664a49e4179487267c494477d853
 data.matrix.dual_number: Yes mathlib4#3239 eb0cb4511aaef0da2462207b67358a0e1fe1e2ee
 data.matrix.hadamard: Yes mathlib4#3238 3e068ece210655b7b9a9477c3aff38a492400aa1
 data.matrix.kronecker: 'No'
-data.matrix.notation: No Needs the ToLevel construction in mathlib4#3215
+data.matrix.notation: 'No'
 data.matrix.pequiv: No mathlib4#3234 3e068ece210655b7b9a9477c3aff38a492400aa1
 data.matrix.rank: 'No'
 data.matrix.reflection: 'No'
-data.mllist: Yes mathlib4#2945 8f6fd1b69096c6a587f745d354306c0d46396915 probably not
-  needed
+data.mllist: Yes mathlib4#2945 8f6fd1b69096c6a587f745d354306c0d46396915
 data.multiset.antidiagonal: Yes mathlib4#1562 9003f28797c0664a49e4179487267c494477d853
-data.multiset.basic: Yes mathlib4#429 2ec920d35348cb2d13ac0e1a2ad9df0fdf1a76b4 mathlib4#1491
-  ; ad hoc port exists
+data.multiset.basic: Yes mathlib4#429 2ec920d35348cb2d13ac0e1a2ad9df0fdf1a76b4
 data.multiset.bind: Yes mathlib4#1537 f694c7dead66f5d4c80f446c796a5aad14707f0e
 data.multiset.dedup: Yes mathlib4#1541 9003f28797c0664a49e4179487267c494477d853
 data.multiset.finset_ops: Yes mathlib4#1547 c227d107bbada5d0d9d20287e3282c0a7f1651a0
 data.multiset.fintype: Yes mathlib4#1828 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
 data.multiset.fold: Yes mathlib4#1548 9003f28797c0664a49e4179487267c494477d853
 data.multiset.functor: Yes mathlib4#1790 1f0096e6caa61e9c849ec2adbd227e960e9dff58
-  mathlib4#1790 ; WIP; `control_laws_tac` would be useful for this
 data.multiset.interval: Yes mathlib4#2373 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
 data.multiset.lattice: Yes mathlib4#1556 9003f28797c0664a49e4179487267c494477d853
 data.multiset.locally_finite: Yes mathlib4#1980 59694bd07f0a39c5beccba34bd9f413a160782bf
 data.multiset.nat_antidiagonal: Yes mathlib4#1561 9003f28797c0664a49e4179487267c494477d853
-data.multiset.nodup: Yes mathlib4#429 f694c7dead66f5d4c80f446c796a5aad14707f0e ad
-  hoc port exists
+data.multiset.nodup: Yes mathlib4#429 f694c7dead66f5d4c80f446c796a5aad14707f0e
 data.multiset.pi: Yes mathlib4#1551 4c586d291f189eecb9d00581aeb3dd998ac34442
 data.multiset.powerset: Yes mathlib4#1544 9003f28797c0664a49e4179487267c494477d853
 data.multiset.range: Yes mathlib4#1528 0a0ec35061ed9960bf0e7ffb0335f44447b58977
@@ -1544,7 +1521,6 @@ data.nat.choose.basic: Yes mathlib4#1073 2f3994e1b117b1e1da49bcfb67334f33460c3ce
 data.nat.choose.bounds: Yes mathlib4#1139 550b58538991c8977703fdeb7c9d51a5aa27df11
 data.nat.choose.cast: Yes mathlib4#2821 bb168510ef455e9280a152e7f31673cabd3d7496
 data.nat.choose.central: Yes mathlib4#2140 0a0ec35061ed9960bf0e7ffb0335f44447b58977
-  depends on the decide! tactic
 data.nat.choose.dvd: Yes mathlib4#1221 966e0cf0685c9cedf8a3283ac69eef4d5f2eaca2
 data.nat.choose.factorization: Yes mathlib4#3158 dc9db541168768af03fe228703e758e649afdbfc
 data.nat.choose.multinomial: No mathlib4#2361 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
@@ -1579,12 +1555,12 @@ data.nat.periodic: Yes mathlib4#2235 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 data.nat.pow: Yes mathlib4#1050 3e00d81bdcbf77c8188bbd18f5524ddc3ed8cac6
 data.nat.prime: Yes mathlib4#1156 8631e2d5ea77f6c13054d9151d82b83069680cb1
 data.nat.prime_fin: Yes mathlib4#1759 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
-data.nat.prime_norm_num: No meta code, do not port directly, instead rewrite the tactic
+data.nat.prime_norm_num: 'No'
 data.nat.psub: Yes mathlib4#806 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 data.nat.set: Yes mathlib4#961 cf9386b56953fb40904843af98b7a80757bbe7f9
 data.nat.size: Yes mathlib4#1140 18a5306c091183ac90884daa9373fa3b178e8607
 data.nat.sqrt: Yes mathlib4#1142 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
-data.nat.sqrt_norm_num: No meta code, do not port directly, instead rewrite the tactic
+data.nat.sqrt_norm_num: 'No'
 data.nat.squarefree: 'No'
 data.nat.succ_pred: Yes mathlib4#1480 a2d2e18906e2b62627646b5d5be856e6a642062f
 data.nat.totient: Yes mathlib4#3156 5cc2dfdd3e92f340411acea4427d701dc7ed26f8
@@ -1622,7 +1598,6 @@ data.pnat.xgcd: Yes mathlib4#1408 6afc9b06856ad973f6a2619e3e8a0a8d537a58f2
 data.polynomial.algebra_map: Yes mathlib4#2822 e064a7bf82ad94c3c17b5128bbd860d1ec34874e
 data.polynomial.basic: Yes mathlib4#2620 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 data.polynomial.cancel_leads: Yes mathlib4#2730 70fd9563a21e7b963887c9360bd29b2393e6225a
-  Relies on `compute_degree_le` tactic which is not yet implemented
 data.polynomial.cardinal: Yes mathlib4#2627 62c0a4ef1441edb463095ea02a06e87f3dfe135c
 data.polynomial.coeff: Yes mathlib4#2624 fa256f00ce018e7b40e1dc756e403c86680bf448
 data.polynomial.degree.card_pow_degree: Yes mathlib4#3134 85d9f2189d9489f9983c0d01536575b0233bd305
@@ -1681,15 +1656,15 @@ data.rat.meta_defs: 'No'
 data.rat.nnrat: Yes mathlib4#2392 b3f4f007a962e3787aa0f3b5c7942a1317f7d88e
 data.rat.order: Yes mathlib4#733 a59dad53320b73ef180174aae867addd707ef00e
 data.rat.sqrt: Yes mathlib4#1252 46a64b5b4268c594af770c44d9e502afc6a515cb
-data.rbmap.basic: No WIP @digama0
-data.rbmap.default: No WIP @digama0 do not port default files
-data.rbtree.basic: No WIP @digama0
-data.rbtree.default_lt: No WIP @digama0
-data.rbtree.find: No WIP @digama0
-data.rbtree.init: No WIP @digama0
-data.rbtree.insert: No WIP @digama0
-data.rbtree.main: No WIP @digama0
-data.rbtree.min_max: No WIP @digama0
+data.rbmap.basic: 'No'
+data.rbmap.default: 'No'
+data.rbtree.basic: 'No'
+data.rbtree.default_lt: 'No'
+data.rbtree.find: 'No'
+data.rbtree.init: 'No'
+data.rbtree.insert: 'No'
+data.rbtree.main: 'No'
+data.rbtree.min_max: 'No'
 data.real.basic: Yes mathlib4#1514 7c523cb78f4153682c2929e3006c863bfef463d0
 data.real.cardinality: 'No'
 data.real.cau_seq: Yes mathlib4#1124 9116dd6709f303dcf781632e15fdef382b0fc579
@@ -1697,8 +1672,7 @@ data.real.cau_seq_completion: Yes mathlib4#1440 cf4c49c445991489058260d75dae0ff2
 data.real.conjugate_exponents: Yes mathlib4#2411 2196ab363eb097c008d4497125e0dde23fb36db2
 data.real.enat_ennreal: Yes mathlib4#2529 53b216bcc1146df1c4a0a86877890ea9f1f01589
 data.real.ennreal: Yes mathlib4#2388 29cb56a7b35f72758b05a30490e1f10bd62c35c1
-data.real.ereal: Yes mathlib4#2501 2196ab363eb097c008d4497125e0dde23fb36db2 please
-  wait for mathlib#18481
+data.real.ereal: Yes mathlib4#2501 2196ab363eb097c008d4497125e0dde23fb36db2
 data.real.golden_ratio: 'No'
 data.real.hyperreal: 'No'
 data.real.irrational: 'No'
@@ -1713,8 +1687,7 @@ data.rel: Yes mathlib4#1134 706d88f2b8fdfeb0b22796433d7a6c1a010af9f2
 data.semiquot: Yes mathlib4#1275 09597669f02422ed388036273d8848119699c22f
 data.seq.computation: Yes mathlib4#1216 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 data.seq.parallel: 'No'
-data.seq.seq: No mathlib4#3187 a7e36e48519ab281320c4d192da6a7b348ce40ad merge mathlib#18284
-  first
+data.seq.seq: No mathlib4#3187 a7e36e48519ab281320c4d192da6a7b348ce40ad
 data.seq.wseq: 'No'
 data.set.Union_lift: Yes mathlib4#1193 207cfac9fcd06138865b5d04f7091e46d9320432
 data.set.accumulate: Yes mathlib4#1210 207cfac9fcd06138865b5d04f7091e46d9320432
@@ -1750,7 +1723,6 @@ data.set.mul_antidiagonal: Yes mathlib4#2152 0a0ec35061ed9960bf0e7ffb0335f44447b
 data.set.n_ary: Yes mathlib4#969 5e526d18cea33550268dcbbddcb822d5cde40654
 data.set.opposite: Yes mathlib4#983 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 data.set.pairwise.basic: Yes mathlib4#3117 c227d107bbada5d0d9d20287e3282c0a7f1651a0
-  depends on forward-port of mathlib3#17880
 data.set.pairwise.lattice: Yes mathlib4#3117 c227d107bbada5d0d9d20287e3282c0a7f1651a0
 data.set.pointwise.basic: Yes mathlib4#1188 5e526d18cea33550268dcbbddcb822d5cde40654
 data.set.pointwise.big_operators: Yes mathlib4#1651 008205aa645b3f194c1da47025c5f110c8406eab
@@ -1759,7 +1731,6 @@ data.set.pointwise.interval: Yes mathlib4#1481 2196ab363eb097c008d4497125e0dde23
 data.set.pointwise.iterate: Yes mathlib4#1563 9003f28797c0664a49e4179487267c494477d853
 data.set.pointwise.list_of_fn: Yes mathlib4#1634 f694c7dead66f5d4c80f446c796a5aad14707f0e
 data.set.pointwise.smul: Yes mathlib4#1473 5e526d18cea33550268dcbbddcb822d5cde40654
-  Only minor fixes to to_additive required
 data.set.pointwise.support: Yes mathlib4#1915 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.set.prod: Yes mathlib4#1004 27f315c5591c84687852f816d8ef31fe103d03de
 data.set.semiring: Yes mathlib4#1535 62e8311c791f02c47451bf14aa2501048e7c2f33
@@ -1776,8 +1747,8 @@ data.sigma.order: Yes mathlib4#887 1fc36cc9c8264e6e81253f88be7fb2cb6c92d76a
 data.sign: Yes mathlib4#1744 2445c98ae4b87eabebdde552593519b9b6dc350c
 data.stream.defs: Yes mathlib4#665 39af7d3bf61a98e928812dbc3e16f4ea8b795ca3
 data.stream.init: Yes mathlib4#849 207cfac9fcd06138865b5d04f7091e46d9320432
-data.string.basic: No mathlib4#1054 d13b3a4a392ea7273dfa4727dbd1892e26cfd518 mathlib4#1054
-data.string.defs: No ad hoc port exists
+data.string.basic: No mathlib4#1054 d13b3a4a392ea7273dfa4727dbd1892e26cfd518
+data.string.defs: 'No'
 data.subtype: Yes mathlib4#29 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.sum.basic: Yes mathlib4#497 bd9851ca476957ea4549eb19b40e7b5ade9428cc
 data.sum.interval: Yes mathlib4#1962 861a26926586cd46ff80264d121cdb6fa0e35cc1
@@ -1982,7 +1953,7 @@ group_theory.torsion: 'No'
 group_theory.transfer: 'No'
 information_theory.hamming: Yes mathlib4#2891 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 lean_core.data.buffer.parser: 'No'
-lean_core.data.dlist: No Waiting on tactic abstract
+lean_core.data.dlist: 'No'
 lean_core.data.vector: Yes mathlib4#834 _
 linear_algebra.adic_completion: 'No'
 linear_algebra.affine_space.affine_equiv: Yes mathlib4#2692 bd1fc183335ea95a9519a1630bcf901fe9326d83
@@ -2130,9 +2101,7 @@ logic.embedding.basic: Yes mathlib4#700 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 logic.embedding.set: Yes mathlib4#986 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 logic.encodable.basic: Yes mathlib4#1517 7c523cb78f4153682c2929e3006c863bfef463d0
 logic.encodable.lattice: Yes mathlib4#1571 9003f28797c0664a49e4179487267c494477d853
-logic.equiv.array: No mathlib4#1733 1126441d6bccf98c81214a0780c73d499f6721fe currently
-  contains `d_array`s which I believe are not in Lean 4; maybe see `data.array.lemmas`
-  above?
+logic.equiv.array: No mathlib4#1733 1126441d6bccf98c81214a0780c73d499f6721fe
 logic.equiv.basic: Yes mathlib4#631 d2d8742b0c21426362a9dacebc6005db895ca963
 logic.equiv.defs: Yes mathlib4#550 c4658a649d216f57e99621708b09dcb3dcccbd23
 logic.equiv.embedding: Yes mathlib4#1021 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
@@ -2389,11 +2358,9 @@ order.category.Preord: 'No'
 order.category.Semilat: 'No'
 order.category.omega_complete_partial_order: 'No'
 order.chain: Yes mathlib4#1205 c227d107bbada5d0d9d20287e3282c0a7f1651a0
-order.circular: Yes mathlib4#1489 a2d2e18906e2b62627646b5d5be856e6a642062f waiting
-  on tauto; WIP @thorimur
+order.circular: Yes mathlib4#1489 a2d2e18906e2b62627646b5d5be856e6a642062f
 order.closure: Yes mathlib4#1263 f252872231e87a5db80d9938fc05530e70f23a94
 order.compactly_generated: Yes mathlib4#1976 861a26926586cd46ff80264d121cdb6fa0e35cc1
-  needs TFAE tactic
 order.compare: Yes mathlib4#569 c4658a649d216f57e99621708b09dcb3dcccbd23
 order.complete_boolean_algebra: Yes mathlib4#1107 71b36b6f3bbe3b44e6538673819324d3ee9fcc96
 order.complete_lattice: Yes mathlib4#1053 5709b0d8725255e76f47debca6400c07b5c2d8e6
@@ -2443,8 +2410,7 @@ order.heyting.boundary: Yes mathlib4#844 70d50ecfd4900dd6d328da39ab7ebd516abe402
 order.heyting.hom: Yes mathlib4#2077 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 order.heyting.regular: Yes mathlib4#1269 09597669f02422ed388036273d8848119699c22f
 order.hom.basic: Yes mathlib4#804 62a5626868683c104774de8d85b9855234ac807c
-order.hom.bounded: Yes mathlib4#888 f1a2caaf51ef593799107fe9a8d5e411599f3996 Blocked
-  by type class issue. Impossible to satisfy the linter
+order.hom.bounded: Yes mathlib4#888 f1a2caaf51ef593799107fe9a8d5e411599f3996
 order.hom.complete_lattice: Yes mathlib4#2054 71b36b6f3bbe3b44e6538673819324d3ee9fcc96
 order.hom.lattice: Yes mathlib4#1636 9003f28797c0664a49e4179487267c494477d853
 order.hom.order: Yes mathlib4#1152 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
@@ -2721,8 +2687,7 @@ set_theory.game.domineering: 'No'
 set_theory.game.impartial: 'No'
 set_theory.game.nim: 'No'
 set_theory.game.ordinal: 'No'
-set_theory.game.pgame: No mathlib4#1512 7c523cb78f4153682c2929e3006c863bfef463d0 Contains
-  a local tactic `pgame_wf_tac`
+set_theory.game.pgame: No mathlib4#1512 7c523cb78f4153682c2929e3006c863bfef463d0
 set_theory.game.short: 'No'
 set_theory.game.state: 'No'
 set_theory.lists: Yes mathlib4#1575 497d1e06409995dd8ec95301fa8d8f3480187f4c
@@ -2975,8 +2940,7 @@ topology.spectral.hom: Yes mathlib4#2127 4c19a16e4b705bf135cf9a80ac18fcc99c43851
 topology.stone_cech: Yes mathlib4#2147 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 topology.subset_properties: Yes mathlib4#1913 55d771df074d0dd020139ee1cd4b95521422df9f
 topology.support: Yes mathlib4#2002 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
-topology.tactic: Yes mathlib4#2481 79abf670d5f946912964c232736e97a761f29ebb Contains
-  the `continuity` tactic, which is now in `Tactic.Continuity`
+topology.tactic: Yes mathlib4#2481 79abf670d5f946912964c232736e97a761f29ebb
 topology.tietze_extension: 'No'
 topology.uniform_space.absolute_value: Yes mathlib4#2044 e1a7bdeb4fd826b7e71d130d34988f0a2d26a177
 topology.uniform_space.abstract_completion: Yes mathlib4#2238 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
