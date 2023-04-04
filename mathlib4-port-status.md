@@ -2989,7 +2989,7 @@ topology.uniform_space.complete_separated: Yes mathlib4#2063 b363547b3113d350d05
 topology.uniform_space.completion: Yes mathlib4#2269 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.uniform_space.equicontinuity: Yes mathlib4#2457 f2ce6086713c78a7f880485f7917ea547a215982
 topology.uniform_space.equiv: Yes mathlib4#2092 4c19a16e4b705bf135cf9a80ac18fcc99c438514
-topology.uniform_space.matrix: 'No'
+topology.uniform_space.matrix: No mathlib4#3262 f2ce6086713c78a7f880485f7917ea547a215982
 topology.uniform_space.pi: Yes mathlib4#2048 2705404e701abc6b3127da906f40bae062a169c9
 topology.uniform_space.separation: Yes mathlib4#2014 0c1f285a9f6e608ae2bdffa3f993eafb01eba829
 topology.uniform_space.uniform_convergence: Yes mathlib4#2051 2705404e701abc6b3127da906f40bae062a169c9
