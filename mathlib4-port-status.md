@@ -2076,7 +2076,7 @@ linear_algebra.matrix.ldl: 'No'
 linear_algebra.matrix.mv_polynomial: 'No'
 linear_algebra.matrix.nondegenerate: 'No'
 linear_algebra.matrix.nonsingular_inverse: 'No'
-linear_algebra.matrix.orthogonal: No mathlib4#3235 790e98fbb5ec433d89d833320954607e79ae9071
+linear_algebra.matrix.orthogonal: Yes mathlib4#3235 790e98fbb5ec433d89d833320954607e79ae9071
 linear_algebra.matrix.polynomial: 'No'
 linear_algebra.matrix.pos_def: 'No'
 linear_algebra.matrix.reindex: 'No'

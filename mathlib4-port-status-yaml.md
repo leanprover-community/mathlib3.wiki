@@ -336,8 +336,8 @@ algebra.category.Module.algebra:
   ported: false
 algebra.category.Module.basic:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Basic.lean
@@ -10444,10 +10444,10 @@ linear_algebra.invariant_basis_number:
     repo: leanprover-community/mathlib
 linear_algebra.isomorphisms:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Isomorphisms.lean
   mathlib4_pr: 2364
   ported: false
@@ -10519,14 +10519,9 @@ linear_algebra.matrix.nondegenerate:
 linear_algebra.matrix.nonsingular_inverse:
   ported: false
 linear_algebra.matrix.orthogonal:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Orthogonal.lean
   mathlib4_pr: 3235
-  ported: false
+  ported: true
   source:
     commit: 790e98fbb5ec433d89d833320954607e79ae9071
     repo: leanprover-community/mathlib
