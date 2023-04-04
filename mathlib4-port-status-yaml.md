@@ -2334,13 +2334,6 @@ algebra.smul_with_zero:
 algebra.squarefree:
   mathlib4_file: Mathlib/Algebra/Squarefree.lean
   mathlib4_pr: 3018
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3256
   ported: true
   source:
     commit: 00d163e35035c3577c1c79fa53b68de17781ffc1
@@ -6731,13 +6724,6 @@ data.int.associated:
 data.int.basic:
   mathlib4_file: Mathlib/Data/Int/Basic.lean
   mathlib4_pr: 23
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3256
   ported: true
   source:
     commit: 00d163e35035c3577c1c79fa53b68de17781ffc1
@@ -7268,14 +7254,9 @@ data.matrix.basic:
     commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
     repo: leanprover-community/mathlib
 data.matrix.basis:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Matrix/Basis.lean
   mathlib4_pr: 3243
-  ported: false
+  ported: true
   source:
     commit: 320df450e9abeb5fc6417971e75acb6ae8bc3794
     repo: leanprover-community/mathlib
@@ -7548,6 +7529,8 @@ data.mv_polynomial.funext:
     name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Data/MvPolynomial/Funext.lean
   mathlib4_pr: 3225
   ported: false
@@ -10537,10 +10520,10 @@ linear_algebra.matrix.nonsingular_inverse:
   ported: false
 linear_algebra.matrix.orthogonal:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Orthogonal.lean
   mathlib4_pr: 3235
   ported: false
