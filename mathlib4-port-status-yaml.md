@@ -2308,6 +2308,13 @@ algebra.smul_with_zero:
 algebra.squarefree:
   mathlib4_file: Mathlib/Algebra/Squarefree.lean
   mathlib4_pr: 3018
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3256
   ported: true
   source:
     commit: 79de90f7beca025f469dcda978ae655c4d985946
@@ -6698,6 +6705,13 @@ data.int.associated:
 data.int.basic:
   mathlib4_file: Mathlib/Data/Int/Basic.lean
   mathlib4_pr: 23
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3256
   ported: true
   source:
     commit: 728baa2f54e6062c5879a3e397ac6bac323e506f
