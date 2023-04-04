@@ -7539,7 +7539,15 @@ data.mv_polynomial.equiv:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 data.mv_polynomial.expand:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/MvPolynomial/Expand.lean
+  mathlib4_pr: 3261
   ported: false
+  source:
+    commit: 5da451b4c96b4c2e122c0325a7fce17d62ee46c6
+    repo: leanprover-community/mathlib
 data.mv_polynomial.funext:
   labels:
   - color: e899cd
