@@ -10491,7 +10491,19 @@ linear_algebra.matrix.special_linear_group:
 linear_algebra.matrix.spectrum:
   ported: false
 linear_algebra.matrix.symmetric:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/Symmetric.lean
+  mathlib4_pr: 3258
   ported: false
+  source:
+    commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.to_lin:
   ported: false
 linear_algebra.matrix.to_linear_equiv:
@@ -10513,8 +10525,6 @@ linear_algebra.multilinear.basic:
     name: awaiting-author
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/LinearAlgebra/Multilinear/Basic.lean
   mathlib4_pr: 2450
   ported: false
