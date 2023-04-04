@@ -7540,6 +7540,8 @@ data.mv_polynomial.equiv:
     repo: leanprover-community/mathlib
 data.mv_polynomial.expand:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/MvPolynomial/Expand.lean
