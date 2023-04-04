@@ -12762,8 +12762,8 @@ ring_theory.ideal.quotient:
     repo: leanprover-community/mathlib
 ring_theory.ideal.quotient_operations:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Ideal/QuotientOperations.lean
