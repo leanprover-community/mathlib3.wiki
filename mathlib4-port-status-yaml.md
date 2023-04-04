@@ -13101,7 +13101,17 @@ ring_theory.ring_invo:
 ring_theory.roots_of_unity:
   ported: false
 ring_theory.simple_module:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/SimpleModule.lean
+  mathlib4_pr: 3267
   ported: false
+  source:
+    commit: cce7f68a7eaadadf74c82bbac20721cdc03a1cc1
+    repo: leanprover-community/mathlib
 ring_theory.subring.basic:
   mathlib4_file: Mathlib/RingTheory/Subring/Basic.lean
   mathlib4_pr: 1945
