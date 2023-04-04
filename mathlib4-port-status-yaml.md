@@ -11655,7 +11655,7 @@ order.category.Lat:
     name: WIP
   - color: 006B75
     name: mathlib-port
-  mathlib4_file: Mathlib/Order/Category/Lat.lean
+  mathlib4_file: Mathlib/Order/Category/LatCat.lean
   mathlib4_pr: 3268
   ported: false
   source:
@@ -11667,24 +11667,24 @@ order.category.NonemptyFinLinOrd:
   ported: false
 order.category.PartOrd:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Order/Category/PartOrdCat.lean
-  mathlib4_pr: 3266
+  mathlib4_pr: 3268
   ported: false
   source:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
     repo: leanprover-community/mathlib
 order.category.Preord:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Order/Category/PreordCat.lean
-  mathlib4_pr: 3266
+  mathlib4_pr: 3268
   ported: false
   source:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
