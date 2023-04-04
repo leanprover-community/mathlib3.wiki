@@ -14712,7 +14712,12 @@ topology.uniform_space.equiv:
     commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
     repo: leanprover-community/mathlib
 topology.uniform_space.matrix:
-  ported: false
+  mathlib4_file: Mathlib/Topology/UniformSpace/Matrix.lean
+  mathlib4_pr: 3262
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.uniform_space.pi:
   mathlib4_file: Mathlib/Topology/UniformSpace/Pi.lean
   mathlib4_pr: 2048
