@@ -340,7 +340,7 @@ algebra.category.Module.basic:
     name: WIP
   - color: 006B75
     name: mathlib-port
-  mathlib4_file: Mathlib/Algebra/Category/Module/Basic.lean
+  mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Basic.lean
   mathlib4_pr: 3260
   ported: false
   source:
