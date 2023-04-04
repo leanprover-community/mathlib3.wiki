@@ -433,6 +433,15 @@ algebra.char_p.algebra:
 algebra.char_p.basic:
   mathlib4_file: Mathlib/Algebra/CharP/Basic.lean
   mathlib4_pr: 2845
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3259
   ported: true
   source:
     commit: ceb887ddf3344dab425292e497fa2af91498437c
@@ -2204,6 +2213,15 @@ algebra.ring.defs:
 algebra.ring.divisibility:
   mathlib4_file: Mathlib/Algebra/Ring/Divisibility.lean
   mathlib4_pr: 864
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3259
   ported: true
   source:
     commit: f1a2caaf51ef593799107fe9a8d5e411599f3996
@@ -6794,6 +6812,15 @@ data.int.dvd.pow:
 data.int.gcd:
   mathlib4_file: Mathlib/Data/Int/GCD.lean
   mathlib4_pr: 1183
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3259
   ported: true
   source:
     commit: d4f69d96f3532729da8ebb763f4bc26fcf640f06
@@ -6829,6 +6856,15 @@ data.int.log:
 data.int.modeq:
   mathlib4_file: Mathlib/Data/Int/ModEq.lean
   mathlib4_pr: 1285
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3259
   ported: true
   source:
     commit: 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
@@ -7793,6 +7829,15 @@ data.nat.log:
 data.nat.modeq:
   mathlib4_file: Mathlib/Data/Nat/ModEq.lean
   mathlib4_pr: 1274
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3259
   ported: true
   source:
     commit: 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
@@ -7826,6 +7871,15 @@ data.nat.order.basic:
 data.nat.order.lemmas:
   mathlib4_file: Mathlib/Data/Nat/Order/Lemmas.lean
   mathlib4_pr: 927
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3259
   ported: true
   source:
     commit: 2258b40dacd2942571c8ce136215350c702dc78f
@@ -9295,6 +9349,15 @@ data.zmod.algebra:
 data.zmod.basic:
   mathlib4_file: Mathlib/Data/ZMod/Basic.lean
   mathlib4_pr: 2870
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3259
   ported: true
   source:
     commit: 297619ec79dedf23525458b6bf5bf35c736fd2b8
