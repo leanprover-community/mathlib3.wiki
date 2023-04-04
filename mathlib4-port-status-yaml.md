@@ -4996,8 +4996,6 @@ category_theory.sites.pushforward:
   ported: false
 category_theory.sites.sheaf:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Sites/Sheaf.lean
