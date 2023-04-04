@@ -48,6 +48,8 @@ algebra.abs:
     commit: c4658a649d216f57e99621708b09dcb3dcccbd23
     repo: leanprover-community/mathlib
 algebra.add_torsor:
+  comment:
+    message: blocked by dangerous instances
   mathlib4_file: Mathlib/Algebra/AddTorsor.lean
   mathlib4_pr: 1542
   ported: true
@@ -1360,6 +1362,8 @@ algebra.module.linear_map:
     commit: cc8e88c7c8c7bc80f91f84d11adb584bf9bd658f
     repo: leanprover-community/mathlib
 algebra.module.localized_module:
+  comment:
+    message: please wait for mathlib3#17973
   ported: false
 algebra.module.opposites:
   mathlib4_file: Mathlib/Algebra/Module/Opposites.lean
@@ -1422,6 +1426,8 @@ algebra.module.submodule.pointwise:
     commit: 48085f140e684306f9e7da907cd5932056d1aded
     repo: leanprover-community/mathlib
 algebra.module.torsion:
+  comment:
+    message: please wait for mathlib3#14734
   ported: false
 algebra.module.ulift:
   mathlib4_file: Mathlib/Algebra/Module/ULift.lean
@@ -1445,6 +1451,12 @@ algebra.monoid_algebra.degree:
     commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
     repo: leanprover-community/mathlib
 algebra.monoid_algebra.division:
+  comment:
+    message: 'note this file''s dependent count computation is a severe overestimate,
+      as the dependents are already ported. Please wait for mathlib3#18633 to be through
+      mathport, and for mathlib4#3059.
+
+      '
   mathlib4_file: Mathlib/Algebra/MonoidAlgebra/Division.lean
   mathlib4_pr: 3068
   ported: true
@@ -1867,6 +1879,8 @@ algebra.order.nonneg.floor:
     commit: b3f4f007a962e3787aa0f3b5c7942a1317f7d88e
     repo: leanprover-community/mathlib
 algebra.order.nonneg.ring:
+  comment:
+    message: Blocked by difficult to diagnose timeout
   mathlib4_file: Mathlib/Algebra/Order/Nonneg/Ring.lean
   mathlib4_pr: 1260
   ported: true
@@ -2007,6 +2021,8 @@ algebra.order.sub.with_top:
     commit: afdb4fa3b32d41106a4a09b371ce549ad7958abd
     repo: leanprover-community/mathlib
 algebra.order.to_interval_mod:
+  comment:
+    message: Would be nice to finish mathlib3#17743 first
   labels:
   - color: cc317c
     name: help-wanted
@@ -2098,6 +2114,8 @@ algebra.quandle:
     commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
     repo: leanprover-community/mathlib
 algebra.quaternion:
+  comment:
+    message: please wait for mathlib3#18349
   ported: false
 algebra.quaternion_basis:
   ported: false
@@ -2277,6 +2295,8 @@ algebra.ring.units:
     commit: 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
     repo: leanprover-community/mathlib
 algebra.ring_quot:
+  comment:
+    message: please wait for mathlib3#17892
   ported: false
 algebra.smul_with_zero:
   mathlib4_file: Mathlib/Algebra/SMulWithZero.lean
@@ -3057,6 +3077,8 @@ analysis.normed_space.banach:
 analysis.normed_space.banach_steinhaus:
   ported: false
 analysis.normed_space.basic:
+  comment:
+    message: please wait for mathlib3#18650
   ported: false
 analysis.normed_space.bounded_linear_maps:
   ported: false
@@ -3682,6 +3704,8 @@ category_theory.elements:
     commit: 8a318021995877a44630c898d0b2bc376fceef3b
     repo: leanprover-community/mathlib
 category_theory.elementwise:
+  comment:
+    message: blocked by missing elementwise tactic
   mathlib4_file: Mathlib/CategoryTheory/Elementwise.lean
   mathlib4_pr: 2872
   ported: true
@@ -4029,6 +4053,9 @@ category_theory.limits.constructions.over.connected:
     commit: d6814c584384ddf2825ff038e868451a7c956f31
     repo: leanprover-community/mathlib
 category_theory.limits.constructions.over.default:
+  comment:
+    message: do not port default files
+    should_port: false
   ported: false
 category_theory.limits.constructions.over.products:
   ported: false
@@ -5699,8 +5726,12 @@ control.monad.basic:
 control.monad.cont:
   ported: false
 control.monad.writer:
+  comment:
+    message: needs control_laws_tac?
   ported: false
 control.random:
+  comment:
+    message: ad hoc port exists
   ported: false
 control.traversable.basic:
   mathlib4_file: Mathlib/Control/Traversable/Basic.lean
@@ -5998,6 +6029,9 @@ data.erased:
     commit: 10b4e499f43088dd3bb7b5796184ad5216648ab1
     repo: leanprover-community/mathlib
 data.fin.basic:
+  comment:
+    message: mathlib4#1084 ; waiting for backport of algebraic instances on `fin n`
+      to mathlib3 (https://github.com/leanprover-community/mathlib/pull/18107)
   mathlib4_file: Mathlib/Data/Fin/Basic.lean
   mathlib4_pr: 84
   ported: true
@@ -6117,6 +6151,8 @@ data.finmap:
     commit: cea83e192eae2d368ab2b500a0975667da42c920
     repo: leanprover-community/mathlib
 data.finset.basic:
+  comment:
+    message: mathlib4#1555 ; ad hoc port exists
   mathlib4_file: Mathlib/Data/Finset/Basic.lean
   mathlib4_pr: 429
   ported: true
@@ -6346,6 +6382,8 @@ data.finsupp.antidiagonal:
     commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
     repo: leanprover-community/mathlib
 data.finsupp.basic:
+  comment:
+    message: Please wait for mathlib3#17012
   mathlib4_file: Mathlib/Data/Finsupp/Basic.lean
   mathlib4_pr: 1949
   ported: true
@@ -6453,6 +6491,8 @@ data.finsupp.well_founded:
 data.fintype.array:
   ported: false
 data.fintype.basic:
+  comment:
+    message: ad hoc port exists
   mathlib4_file: Mathlib/Data/Fintype/Basic.lean
   mathlib4_pr: 429
   ported: true
@@ -6551,6 +6591,9 @@ data.fintype.prod:
     commit: 509de852e1de55e1efa8eacfa11df0823f26f226
     repo: leanprover-community/mathlib
 data.fintype.quotient:
+  comment:
+    message: please wait for [this Zulip thread](https://leanprover.zulipchat.com/#narrow/stream/217875-Is-there-code-for-X.3F/topic/quotient.2Elift_on_family/near/286096782)
+      to resolve
   ported: false
 data.fintype.sigma:
   mathlib4_file: Mathlib/Data/Fintype/Sigma.lean
@@ -7037,6 +7080,8 @@ data.list.nodup_equiv_fin:
     commit: 008205aa645b3f194c1da47025c5f110c8406eab
     repo: leanprover-community/mathlib
 data.list.of_fn:
+  comment:
+    message: Would be nice to finish mathlib3#18192 first
   mathlib4_file: Mathlib/Data/List/OfFn.lean
   mathlib4_pr: 1630
   ported: true
@@ -7044,6 +7089,8 @@ data.list.of_fn:
     commit: bf27744463e9620ca4e4ebe951fe83530ae6949b
     repo: leanprover-community/mathlib
 data.list.pairwise:
+  comment:
+    message: ad hoc port exists
   mathlib4_file: Mathlib/Data/List/Pairwise.lean
   mathlib4_pr: 429
   ported: true
@@ -7058,6 +7105,8 @@ data.list.palindrome:
     commit: 5a3e819569b0f12cbec59d740a2613018e7b8eec
     repo: leanprover-community/mathlib
 data.list.perm:
+  comment:
+    message: mathlib4#1478 ; WIP @JamesGallicchio
   mathlib4_file: Mathlib/Data/List/Perm.lean
   mathlib4_pr: 56
   ported: true
@@ -7086,6 +7135,8 @@ data.list.prod_sigma:
     commit: dd71334db81d0bd444af1ee339a29298bef40734
     repo: leanprover-community/mathlib
 data.list.range:
+  comment:
+    message: mathlib4#1463 ; ad hoc port exists
   mathlib4_file: Mathlib/Data/List/Range.lean
   mathlib4_pr: 433
   ported: true
@@ -7149,6 +7200,9 @@ data.list.zip:
     commit: 134625f523e737f650a6ea7f0c82a6177e45e622
     repo: leanprover-community/mathlib
 data.matrix.basic:
+  comment:
+    message: Likely to be annoying without leanprover/lean4#2042. It would be best
+      to wait for mathlib3#18696.
   mathlib4_file: Mathlib/Data/Matrix/Basic.lean
   mathlib4_pr: 2960
   ported: true
@@ -7210,6 +7264,8 @@ data.matrix.hadamard:
 data.matrix.kronecker:
   ported: false
 data.matrix.notation:
+  comment:
+    message: Needs the ToLevel construction in mathlib4#3215
   ported: false
 data.matrix.pequiv:
   labels:
@@ -7228,6 +7284,8 @@ data.matrix.rank:
 data.matrix.reflection:
   ported: false
 data.mllist:
+  comment:
+    message: probably not needed
   mathlib4_file: Mathlib/Data/ListM.lean
   mathlib4_pr: 2945
   ported: true
@@ -7242,6 +7300,8 @@ data.multiset.antidiagonal:
     commit: 9003f28797c0664a49e4179487267c494477d853
     repo: leanprover-community/mathlib
 data.multiset.basic:
+  comment:
+    message: mathlib4#1491 ; ad hoc port exists
   mathlib4_file: Mathlib/Data/Multiset/Basic.lean
   mathlib4_pr: 429
   ported: true
@@ -7284,6 +7344,8 @@ data.multiset.fold:
     commit: 9003f28797c0664a49e4179487267c494477d853
     repo: leanprover-community/mathlib
 data.multiset.functor:
+  comment:
+    message: mathlib4#1790 ; WIP; `control_laws_tac` would be useful for this
   mathlib4_file: Mathlib/Data/Multiset/Functor.lean
   mathlib4_pr: 1790
   ported: true
@@ -7319,6 +7381,8 @@ data.multiset.nat_antidiagonal:
     commit: 9003f28797c0664a49e4179487267c494477d853
     repo: leanprover-community/mathlib
 data.multiset.nodup:
+  comment:
+    message: ad hoc port exists
   mathlib4_file: Mathlib/Data/Multiset/Nodup.lean
   mathlib4_pr: 429
   ported: true
@@ -7441,10 +7505,10 @@ data.mv_polynomial.invertible:
     repo: leanprover-community/mathlib
 data.mv_polynomial.monad:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/MvPolynomial/Monad.lean
   mathlib4_pr: 2887
   ported: false
@@ -7552,6 +7616,8 @@ data.nat.choose.cast:
     commit: bb168510ef455e9280a152e7f31673cabd3d7496
     repo: leanprover-community/mathlib
 data.nat.choose.central:
+  comment:
+    message: depends on the decide! tactic
   mathlib4_file: Mathlib/Data/Nat/Choose/Central.lean
   mathlib4_pr: 2140
   ported: true
@@ -7807,6 +7873,8 @@ data.nat.prime_fin:
     commit: d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
     repo: leanprover-community/mathlib
 data.nat.prime_norm_num:
+  comment:
+    message: meta code, do not port directly, instead rewrite the tactic
   ported: false
 data.nat.psub:
   mathlib4_file: Mathlib/Data/Nat/PSub.lean
@@ -7837,6 +7905,8 @@ data.nat.sqrt:
     commit: ba2245edf0c8bb155f1569fd9b9492a9b384cde6
     repo: leanprover-community/mathlib
 data.nat.sqrt_norm_num:
+  comment:
+    message: meta code, do not port directly, instead rewrite the tactic
   ported: false
 data.nat.squarefree:
   ported: false
@@ -8095,6 +8165,8 @@ data.polynomial.basic:
     commit: 1f0096e6caa61e9c849ec2adbd227e960e9dff58
     repo: leanprover-community/mathlib
 data.polynomial.cancel_leads:
+  comment:
+    message: Relies on `compute_degree_le` tactic which is not yet implemented
   mathlib4_file: Mathlib/Data/Polynomial/CancelLeads.lean
   mathlib4_pr: 2730
   ported: true
@@ -8495,22 +8567,41 @@ data.rat.sqrt:
     commit: 46a64b5b4268c594af770c44d9e502afc6a515cb
     repo: leanprover-community/mathlib
 data.rbmap.basic:
+  comment:
+    message: WIP @digama0
   ported: false
 data.rbmap.default:
+  comment:
+    message: WIP @digama0 do not port default files
+    should_port: false
   ported: false
 data.rbtree.basic:
+  comment:
+    message: WIP @digama0
   ported: false
 data.rbtree.default_lt:
+  comment:
+    message: WIP @digama0
   ported: false
 data.rbtree.find:
+  comment:
+    message: WIP @digama0
   ported: false
 data.rbtree.init:
+  comment:
+    message: WIP @digama0
   ported: false
 data.rbtree.insert:
+  comment:
+    message: WIP @digama0
   ported: false
 data.rbtree.main:
+  comment:
+    message: WIP @digama0
   ported: false
 data.rbtree.min_max:
+  comment:
+    message: WIP @digama0
   ported: false
 data.real.basic:
   mathlib4_file: Mathlib/Data/Real/Basic.lean
@@ -8557,6 +8648,8 @@ data.real.ennreal:
     commit: 29cb56a7b35f72758b05a30490e1f10bd62c35c1
     repo: leanprover-community/mathlib
 data.real.ereal:
+  comment:
+    message: please wait for mathlib#18481
   mathlib4_file: Mathlib/Data/Real/EReal.lean
   mathlib4_pr: 2501
   ported: true
@@ -8627,6 +8720,8 @@ data.seq.computation:
 data.seq.parallel:
   ported: false
 data.seq.seq:
+  comment:
+    message: merge mathlib#18284 first
   labels:
   - color: cc317c
     name: help-wanted
@@ -8872,6 +8967,8 @@ data.set.opposite:
     commit: fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
     repo: leanprover-community/mathlib
 data.set.pairwise.basic:
+  comment:
+    message: depends on forward-port of mathlib3#17880
   mathlib4_file: Mathlib/Data/Set/Pairwise/Basic.lean
   mathlib4_pr: 3117
   ported: true
@@ -8928,6 +9025,8 @@ data.set.pointwise.list_of_fn:
     commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
     repo: leanprover-community/mathlib
 data.set.pointwise.smul:
+  comment:
+    message: Only minor fixes to to_additive required
   mathlib4_file: Mathlib/Data/Set/Pointwise/SMul.lean
   mathlib4_pr: 1473
   ported: true
@@ -9047,6 +9146,8 @@ data.stream.init:
     commit: 207cfac9fcd06138865b5d04f7091e46d9320432
     repo: leanprover-community/mathlib
 data.string.basic:
+  comment:
+    message: mathlib4#1054
   labels:
   - color: ffee44
     name: awaiting-review
@@ -9061,6 +9162,8 @@ data.string.basic:
     commit: d13b3a4a392ea7273dfa4727dbd1892e26cfd518
     repo: leanprover-community/mathlib
 data.string.defs:
+  comment:
+    message: ad hoc port exists
   ported: false
 data.subtype:
   mathlib4_file: Mathlib/Data/Subtype.lean
@@ -10019,6 +10122,8 @@ information_theory.hamming:
 lean_core.data.buffer.parser:
   ported: false
 lean_core.data.dlist:
+  comment:
+    message: Waiting on tactic abstract
   ported: false
 lean_core.data.vector:
   mathlib4_file: Mathlib/Data/Vector.lean
@@ -10566,6 +10671,9 @@ logic.encodable.lattice:
     commit: 9003f28797c0664a49e4179487267c494477d853
     repo: leanprover-community/mathlib
 logic.equiv.array:
+  comment:
+    message: currently contains `d_array`s which I believe are not in Lean 4; maybe
+      see `data.array.lemmas` above?
   labels:
   - color: cc317c
     name: help-wanted
@@ -11489,6 +11597,8 @@ order.chain:
     commit: c227d107bbada5d0d9d20287e3282c0a7f1651a0
     repo: leanprover-community/mathlib
 order.circular:
+  comment:
+    message: waiting on tauto; WIP @thorimur
   mathlib4_file: Mathlib/Order/Circular.lean
   mathlib4_pr: 1489
   ported: true
@@ -11503,6 +11613,8 @@ order.closure:
     commit: f252872231e87a5db80d9938fc05530e70f23a94
     repo: leanprover-community/mathlib
 order.compactly_generated:
+  comment:
+    message: needs TFAE tactic
   mathlib4_file: Mathlib/Order/CompactlyGenerated.lean
   mathlib4_pr: 1976
   mathlib4_sync_prs:
@@ -11860,6 +11972,8 @@ order.hom.basic:
     commit: 62a5626868683c104774de8d85b9855234ac807c
     repo: leanprover-community/mathlib
 order.hom.bounded:
+  comment:
+    message: Blocked by type class issue. Impossible to satisfy the linter
   mathlib4_file: Mathlib/Order/Hom/Bounded.lean
   mathlib4_pr: 888
   ported: true
@@ -13081,6 +13195,8 @@ set_theory.game.nim:
 set_theory.game.ordinal:
   ported: false
 set_theory.game.pgame:
+  comment:
+    message: Contains a local tactic `pgame_wf_tac`
   labels:
   - color: cc317c
     name: help-wanted
@@ -14390,6 +14506,9 @@ topology.support:
     commit: d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
     repo: leanprover-community/mathlib
 topology.tactic:
+  comment:
+    message: Contains the `continuity` tactic, which is now in `Tactic.Continuity`
+    should_port: false
   mathlib4_file: Mathlib/Topology/Tactic.lean
   mathlib4_pr: 2481
   ported: true
