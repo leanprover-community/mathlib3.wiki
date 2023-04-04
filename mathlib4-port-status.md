@@ -2384,7 +2384,7 @@ order.category.HeytAlg: 'No'
 order.category.Lat: 'No'
 order.category.LinOrd: 'No'
 order.category.NonemptyFinLinOrd: 'No'
-order.category.PartOrd: 'No'
+order.category.PartOrd: No mathlib4#3266 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.Preord: No mathlib4#3265 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.Semilat: 'No'
 order.category.omega_complete_partial_order: 'No'
