@@ -11654,6 +11654,8 @@ order.category.PartOrd:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Order/Category/PartOrd.lean
@@ -11663,6 +11665,9 @@ order.category.PartOrd:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
     repo: leanprover-community/mathlib
 order.category.Preord:
+  labels:
+  - color: ffee44
+    name: awaiting-review
   mathlib4_file: Mathlib/Order/Category/PreordCat.lean
   mathlib4_pr: 3265
   ported: false
