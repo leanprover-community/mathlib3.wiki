@@ -2610,6 +2610,8 @@ algebraic_topology.simplex_category:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/AlgebraicTopology/SimplexCategory.lean
   mathlib4_pr: 3286
   ported: false
@@ -5440,10 +5442,10 @@ combinatorics.simple_graph.acyclic:
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.adj_matrix:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/AdjMatrix.lean
   mathlib4_pr: 3287
   ported: false
@@ -9244,8 +9246,8 @@ data.string.basic:
   comment:
     message: mathlib4#1054
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/String/Basic.lean
@@ -11731,6 +11733,8 @@ order.category.LinOrd:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Order/Category/LinOrdCat.lean
   mathlib4_pr: 3286
   ported: false
@@ -11745,6 +11749,8 @@ order.category.NonemptyFinLinOrd:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Order/Category/NonemptyFinLinOrdCat.lean
   mathlib4_pr: 3286
   ported: false
