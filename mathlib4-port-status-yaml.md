@@ -11676,6 +11676,8 @@ order.category.HeytAlg:
   ported: false
 order.category.Lat:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Order/Category/LatCat.lean
@@ -11686,6 +11688,8 @@ order.category.Lat:
     repo: leanprover-community/mathlib
 order.category.LinOrd:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Order/Category/LinOrdCat.lean
@@ -11698,6 +11702,8 @@ order.category.NonemptyFinLinOrd:
   ported: false
 order.category.PartOrd:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Order/Category/PartOrdCat.lean
