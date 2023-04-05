@@ -2570,7 +2570,7 @@ ring_theory.dedekind_domain.selmer_group: 'No'
 ring_theory.derivation: 'No'
 ring_theory.discrete_valuation_ring: 'No'
 ring_theory.discriminant: 'No'
-ring_theory.eisenstein_criterion: No mathlib4#3283 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
+ring_theory.eisenstein_criterion: Yes mathlib4#3283 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 ring_theory.etale: 'No'
 ring_theory.euclidean_domain: Yes mathlib4#3017 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.filtration: 'No'
