@@ -3894,8 +3894,6 @@ category_theory.graded_object:
   ported: false
 category_theory.grothendieck:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   - color: 06e039
