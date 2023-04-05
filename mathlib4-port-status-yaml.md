@@ -7285,6 +7285,8 @@ data.list.tfae:
   source:
     commit: 5a3e819569b0f12cbec59d740a2613018e7b8eec
     repo: leanprover-community/mathlib
+data.list.to_finsupp:
+  ported: false
 data.list.zip:
   mathlib4_file: Mathlib/Data/List/Zip.lean
   mathlib4_pr: 1416
