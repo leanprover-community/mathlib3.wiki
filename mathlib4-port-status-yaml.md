@@ -3982,8 +3982,8 @@ category_theory.groupoid.vertex_group:
     repo: leanprover-community/mathlib
 category_theory.idempotents.basic:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Idempotents/Basic.lean
@@ -4002,8 +4002,8 @@ category_theory.idempotents.homological_complex:
   ported: false
 category_theory.idempotents.karoubi:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Idempotents/Karoubi.lean
@@ -13134,7 +13134,17 @@ ring_theory.polynomial.pochhammer:
     commit: 53b216bcc1146df1c4a0a86877890ea9f1f01589
     repo: leanprover-community/mathlib
 ring_theory.polynomial.quotient:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Polynomial/Quotient.lean
+  mathlib4_pr: 3292
   ported: false
+  source:
+    commit: 5120cf49cb659e2499edd7e4d336a04efd598f2f
+    repo: leanprover-community/mathlib
 ring_theory.polynomial.rational_root:
   ported: false
 ring_theory.polynomial.scale_roots:
