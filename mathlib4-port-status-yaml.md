@@ -14207,7 +14207,15 @@ topology.instances.sign:
     commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
     repo: leanprover-community/mathlib
 topology.instances.triv_sq_zero_ext:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Instances/TrivSqZeroExt.lean
+  mathlib4_pr: 3275
   ported: false
+  source:
+    commit: b8d2eaa69d69ce8f03179a5cda774fc0cde984e4
+    repo: leanprover-community/mathlib
 topology.is_locally_homeomorph:
   mathlib4_file: Mathlib/Topology/IsLocallyHomeomorph.lean
   mathlib4_pr: 2382

@@ -2889,7 +2889,7 @@ topology.instances.rat_lemmas: 'No'
 topology.instances.real: Yes mathlib4#2633 9a59dcb7a2d06bf55da57b9030169219980660cd
 topology.instances.real_vector_space: No mathlib4#3270 70fd9563a21e7b963887c9360bd29b2393e6225a
 topology.instances.sign: Yes mathlib4#2100 4c19a16e4b705bf135cf9a80ac18fcc99c438514
-topology.instances.triv_sq_zero_ext: 'No'
+topology.instances.triv_sq_zero_ext: No mathlib4#3275 b8d2eaa69d69ce8f03179a5cda774fc0cde984e4
 topology.is_locally_homeomorph: Yes mathlib4#2382 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
 topology.list: Yes mathlib4#2287 48085f140e684306f9e7da907cd5932056d1aded
 topology.local_at_target: No mathlib4#2205 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
