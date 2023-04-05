@@ -5454,10 +5454,8 @@ combinatorics.simple_graph.hasse:
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.inc_matrix:
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/IncMatrix.lean
