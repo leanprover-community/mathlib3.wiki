@@ -5474,14 +5474,9 @@ combinatorics.simple_graph.hasse:
     commit: 8a38a697305292b37a61650e2c3bd3502d98c805
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.inc_matrix:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/IncMatrix.lean
   mathlib4_pr: 3274
-  ported: false
+  ported: true
   source:
     commit: bb168510ef455e9280a152e7f31673cabd3d7496
     repo: leanprover-community/mathlib
@@ -5594,12 +5589,10 @@ computability.NFA:
     repo: leanprover-community/mathlib
 computability.ackermann:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Computability/Ackermann.lean
   mathlib4_pr: 2922
   ported: false
@@ -12841,10 +12834,10 @@ ring_theory.ideal.quotient:
     repo: leanprover-community/mathlib
 ring_theory.ideal.quotient_operations:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Ideal/QuotientOperations.lean
   mathlib4_pr: 2757
   ported: false

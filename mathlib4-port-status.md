@@ -1210,7 +1210,7 @@ combinatorics.simple_graph.ends.defs: 'No'
 combinatorics.simple_graph.ends.properties: 'No'
 combinatorics.simple_graph.finsubgraph: 'No'
 combinatorics.simple_graph.hasse: Yes mathlib4#2582 8a38a697305292b37a61650e2c3bd3502d98c805
-combinatorics.simple_graph.inc_matrix: No mathlib4#3274 bb168510ef455e9280a152e7f31673cabd3d7496
+combinatorics.simple_graph.inc_matrix: Yes mathlib4#3274 bb168510ef455e9280a152e7f31673cabd3d7496
 combinatorics.simple_graph.matching: Yes mathlib4#3071 138448ae98f529ef34eeb61114191975ee2ca508
 combinatorics.simple_graph.metric: Yes mathlib4#2572 352ecfe114946c903338006dd3287cb5a9955ff2
 combinatorics.simple_graph.partition: Yes mathlib4#2536 2303b3e299f1c75b07bceaaac130ce23044d1386
