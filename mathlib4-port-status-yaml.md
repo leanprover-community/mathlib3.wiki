@@ -5441,14 +5441,9 @@ combinatorics.simple_graph.acyclic:
     commit: b07688016d62f81d14508ff339ea3415558d6353
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.adj_matrix:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/AdjMatrix.lean
   mathlib4_pr: 3287
-  ported: false
+  ported: true
   source:
     commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
     repo: leanprover-community/mathlib
