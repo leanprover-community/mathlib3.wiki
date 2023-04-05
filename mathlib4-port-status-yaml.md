@@ -806,6 +806,15 @@ algebra.graded_mul_action:
 algebra.group.basic:
   mathlib4_file: Mathlib/Algebra/Group/Basic.lean
   mathlib4_pr: 4
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3259
   ported: true
   source:
     commit: 2196ab363eb097c008d4497125e0dde23fb36db2
@@ -2608,8 +2617,6 @@ algebraic_topology.simplex_category:
     name: WIP
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/AlgebraicTopology/SimplexCategory.lean
   mathlib4_pr: 3286
   ported: false
