@@ -13465,6 +13465,8 @@ topology.algebra.affine:
     repo: leanprover-community/mathlib
 topology.algebra.algebra:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/Algebra/Algebra.lean
@@ -13538,7 +13540,17 @@ topology.algebra.infinite_sum.basic:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
     repo: leanprover-community/mathlib
 topology.algebra.infinite_sum.module:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Algebra/InfiniteSum/Module.lean
+  mathlib4_pr: 3272
   ported: false
+  source:
+    commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
+    repo: leanprover-community/mathlib
 topology.algebra.infinite_sum.order:
   mathlib4_file: Mathlib/Topology/Algebra/InfiniteSum/Order.lean
   mathlib4_pr: 2644

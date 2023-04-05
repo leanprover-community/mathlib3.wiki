@@ -2762,7 +2762,7 @@ topology.algebra.group.compact: Yes mathlib4#2420 f2ce6086713c78a7f880485f7917ea
 topology.algebra.group_completion: Yes mathlib4#2637 a148d797a1094ab554ad4183a4ad6f130358ef64
 topology.algebra.group_with_zero: Yes mathlib4#2288 c10e724be91096453ee3db13862b9fb9a992fef2
 topology.algebra.infinite_sum.basic: Yes mathlib4#2500 32253a1a1071173b33dc7d6a218cf722c6feb514
-topology.algebra.infinite_sum.module: 'No'
+topology.algebra.infinite_sum.module: No mathlib4#3272 32253a1a1071173b33dc7d6a218cf722c6feb514
 topology.algebra.infinite_sum.order: Yes mathlib4#2644 32253a1a1071173b33dc7d6a218cf722c6feb514
 topology.algebra.infinite_sum.real: Yes mathlib4#2673 9a59dcb7a2d06bf55da57b9030169219980660cd
 topology.algebra.infinite_sum.ring: Yes mathlib4#2640 9a59dcb7a2d06bf55da57b9030169219980660cd
