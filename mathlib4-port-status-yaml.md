@@ -12759,10 +12759,10 @@ ring_theory.discriminant:
   ported: false
 ring_theory.eisenstein_criterion:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/EisensteinCriterion.lean
   mathlib4_pr: 3283
   ported: false
@@ -13616,8 +13616,8 @@ topology.algebra.field:
     repo: leanprover-community/mathlib
 topology.algebra.filter_basis:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/Algebra/FilterBasis.lean
