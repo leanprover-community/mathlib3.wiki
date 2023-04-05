@@ -439,7 +439,7 @@ algebra.ring.regular: Yes mathlib4#795 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
 algebra.ring.semiconj: Yes mathlib4#751 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 algebra.ring.ulift: Yes mathlib4#1240 13e18cfa070ea337ea960176414f5ae3a1534aae
 algebra.ring.units: Yes mathlib4#746 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
-algebra.ring_quot: No please wait for mathlib3#17892
+algebra.ring_quot: 'No'
 algebra.smul_with_zero: Yes mathlib4#1183 966e0cf0685c9cedf8a3283ac69eef4d5f2eaca2
 algebra.squarefree: Yes mathlib4#3018 00d163e35035c3577c1c79fa53b68de17781ffc1
 algebra.star.basic: Yes mathlib4#1331 30413fc89f202a090a54d78e540963ed3de0056e
@@ -713,7 +713,6 @@ analysis.normed_space.ball_action: 'No'
 analysis.normed_space.banach: 'No'
 analysis.normed_space.banach_steinhaus: 'No'
 analysis.normed_space.basic: No mathlib4#3280 d3af0609f6db8691dffdc3e1fb7feb7da72698f2
-  please wait for mathlib3#18650
 analysis.normed_space.bounded_linear_maps: 'No'
 analysis.normed_space.compact_operator: 'No'
 analysis.normed_space.complemented: 'No'

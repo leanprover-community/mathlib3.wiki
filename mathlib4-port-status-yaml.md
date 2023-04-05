@@ -2342,8 +2342,6 @@ algebra.ring.units:
     commit: 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
     repo: leanprover-community/mathlib
 algebra.ring_quot:
-  comment:
-    message: please wait for mathlib3#17892
   ported: false
 algebra.smul_with_zero:
   mathlib4_file: Mathlib/Algebra/SMulWithZero.lean
@@ -3134,8 +3132,6 @@ analysis.normed_space.banach:
 analysis.normed_space.banach_steinhaus:
   ported: false
 analysis.normed_space.basic:
-  comment:
-    message: please wait for mathlib3#18650
   labels:
   - color: cc317c
     name: help-wanted
