@@ -1945,7 +1945,19 @@ algebra.order.positive.ring:
     commit: 655994e298904d7e5bbd1e18c95defd7b543eb94
     repo: leanprover-community/mathlib
 algebra.order.rearrangement:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Order/Rearrangement.lean
+  mathlib4_pr: 2268
   ported: false
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 algebra.order.ring.abs:
   mathlib4_file: Mathlib/Algebra/Order/Ring/Abs.lean
   mathlib4_pr: 929
@@ -11709,18 +11721,9 @@ order.category.Lat:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
     repo: leanprover-community/mathlib
 order.category.LinOrd:
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Order/Category/LinOrdCat.lean
-  mathlib4_pr: 3286
-  ported: false
+  mathlib4_pr: 3281
+  ported: true
   source:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
     repo: leanprover-community/mathlib
