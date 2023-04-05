@@ -11678,6 +11678,8 @@ order.category.Lat:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Order/Category/LatCat.lean
@@ -11690,6 +11692,8 @@ order.category.LinOrd:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Order/Category/LinOrdCat.lean
@@ -11702,6 +11706,8 @@ order.category.NonemptyFinLinOrd:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Order/Category/NonemptyFinLinOrdCat.lean
@@ -11714,6 +11720,8 @@ order.category.PartOrd:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Order/Category/PartOrdCat.lean
