@@ -5453,7 +5453,19 @@ combinatorics.simple_graph.hasse:
     commit: 8a38a697305292b37a61650e2c3bd3502d98c805
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.inc_matrix:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Combinatorics/SimpleGraph/IncMatrix.lean
+  mathlib4_pr: 3274
   ported: false
+  source:
+    commit: bb168510ef455e9280a152e7f31673cabd3d7496
+    repo: leanprover-community/mathlib
 combinatorics.simple_graph.matching:
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Matching.lean
   mathlib4_pr: 3071
