@@ -13426,8 +13426,6 @@ set_theory.zfc.basic:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/SetTheory/Zfc/Basic.lean
   mathlib4_pr: 3165
   ported: false
@@ -13466,7 +13464,15 @@ topology.algebra.affine:
     commit: 717c073262cd9d59b1a1dcda7e8ab570c5b63370
     repo: leanprover-community/mathlib
 topology.algebra.algebra:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Algebra/Algebra.lean
+  mathlib4_pr: 3271
   ported: false
+  source:
+    commit: 43afc5ad87891456c57b5a183e3e617d67c2b1db
+    repo: leanprover-community/mathlib
 topology.algebra.const_mul_action:
   mathlib4_file: Mathlib/Topology/Algebra/ConstMulAction.lean
   mathlib4_pr: 2012
@@ -14166,7 +14172,17 @@ topology.instances.real:
     commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
     repo: leanprover-community/mathlib
 topology.instances.real_vector_space:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Instances/RealVectorSpace.lean
+  mathlib4_pr: 3270
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 topology.instances.sign:
   mathlib4_file: Mathlib/Topology/Instances/Sign.lean
   mathlib4_pr: 2100

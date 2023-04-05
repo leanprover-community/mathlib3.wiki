@@ -2749,7 +2749,7 @@ testing.slim_check.testable: 'No'
 topology.G_delta: Yes mathlib4#2064 b363547b3113d350d053abdf2884e9850a56b205
 topology.alexandroff: Yes mathlib4#2229 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.algebra.affine: Yes mathlib4#2693 717c073262cd9d59b1a1dcda7e8ab570c5b63370
-topology.algebra.algebra: 'No'
+topology.algebra.algebra: No mathlib4#3271 43afc5ad87891456c57b5a183e3e617d67c2b1db
 topology.algebra.const_mul_action: Yes mathlib4#2012 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 topology.algebra.constructions: Yes mathlib4#2011 c10e724be91096453ee3db13862b9fb9a992fef2
 topology.algebra.continuous_affine_map: 'No'
@@ -2887,7 +2887,7 @@ topology.instances.nnreal: Yes mathlib4#2672 32253a1a1071173b33dc7d6a218cf722c6f
 topology.instances.rat: Yes mathlib4#2643 560891c425c743b1a25d4f8447cce6dd60947c1a
 topology.instances.rat_lemmas: 'No'
 topology.instances.real: Yes mathlib4#2633 9a59dcb7a2d06bf55da57b9030169219980660cd
-topology.instances.real_vector_space: 'No'
+topology.instances.real_vector_space: No mathlib4#3270 70fd9563a21e7b963887c9360bd29b2393e6225a
 topology.instances.sign: Yes mathlib4#2100 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.instances.triv_sq_zero_ext: 'No'
 topology.is_locally_homeomorph: Yes mathlib4#2382 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
