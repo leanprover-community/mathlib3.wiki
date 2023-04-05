@@ -733,7 +733,7 @@ analysis.normed_space.hahn_banach.separation: 'No'
 analysis.normed_space.indicator_function: Yes mathlib4#2774 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 analysis.normed_space.int: Yes mathlib4#2848 5cc2dfdd3e92f340411acea4427d701dc7ed26f8
 analysis.normed_space.is_R_or_C: 'No'
-analysis.normed_space.linear_isometry: 'No'
+analysis.normed_space.linear_isometry: No mathlib4#3289 4601791ea62fea875b488dafc4e6dede19e8363f
 analysis.normed_space.lp_equiv: 'No'
 analysis.normed_space.lp_space: 'No'
 analysis.normed_space.matrix_exponential: 'No'
@@ -1941,7 +1941,7 @@ group_theory.perm.basic: Yes mathlib4#1105 b86832321b586c6ac23ef8cdef6a7a27e42b1
 group_theory.perm.cycle.basic: Yes mathlib4#2528 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 group_theory.perm.cycle.concrete: 'No'
 group_theory.perm.cycle.type: Yes mathlib4#3027 47adfab39a11a072db552f47594bf8ed2cf8a722
-group_theory.perm.fin: 'No'
+group_theory.perm.fin: No mathlib4#3288 7e1c1263b6a25eb90bf16e80d8f47a657e403c4c
 group_theory.perm.list: Yes mathlib4#1631 9003f28797c0664a49e4179487267c494477d853
 group_theory.perm.option: Yes mathlib4#2523 c3019c79074b0619edb4b27553a91b2e82242395
 group_theory.perm.sign: Yes mathlib4#2458 f694c7dead66f5d4c80f446c796a5aad14707f0e

@@ -3193,7 +3193,17 @@ analysis.normed_space.int:
 analysis.normed_space.is_R_or_C:
   ported: false
 analysis.normed_space.linear_isometry:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/NormedSpace/LinearIsometry.lean
+  mathlib4_pr: 3289
   ported: false
+  source:
+    commit: 4601791ea62fea875b488dafc4e6dede19e8363f
+    repo: leanprover-community/mathlib
 analysis.normed_space.lp_equiv:
   ported: false
 analysis.normed_space.lp_space:
@@ -9970,7 +9980,17 @@ group_theory.perm.cycle.type:
     commit: 47adfab39a11a072db552f47594bf8ed2cf8a722
     repo: leanprover-community/mathlib
 group_theory.perm.fin:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/GroupTheory/Perm/Fin.lean
+  mathlib4_pr: 3288
   ported: false
+  source:
+    commit: 7e1c1263b6a25eb90bf16e80d8f47a657e403c4c
+    repo: leanprover-community/mathlib
 group_theory.perm.list:
   mathlib4_file: Mathlib/GroupTheory/Perm/List.lean
   mathlib4_pr: 1631
