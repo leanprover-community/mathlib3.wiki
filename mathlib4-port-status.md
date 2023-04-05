@@ -2389,7 +2389,7 @@ order.category.Lat: No mathlib4#3268 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.LinOrd: 'No'
 order.category.NonemptyFinLinOrd: 'No'
 order.category.PartOrd: No mathlib4#3268 e8ac6315bcfcbaf2d19a046719c3b553206dac75
-order.category.Preord: No mathlib4#3268 e8ac6315bcfcbaf2d19a046719c3b553206dac75
+order.category.Preord: Yes mathlib4#3265 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.Semilat: 'No'
 order.category.omega_complete_partial_order: 'No'
 order.chain: Yes mathlib4#1205 c227d107bbada5d0d9d20287e3282c0a7f1651a0
@@ -2598,7 +2598,7 @@ ring_theory.ideal.operations: Yes mathlib4#2701 e7f0ddbf65bd7181a85edb74b64bdc35
 ring_theory.ideal.over: 'No'
 ring_theory.ideal.prod: Yes mathlib4#2877 052f6013363326d50cb99c6939814a4b8eb7b301
 ring_theory.ideal.quotient: Yes mathlib4#2412 bd9851ca476957ea4549eb19b40e7b5ade9428cc
-ring_theory.ideal.quotient_operations: No mathlib4#2757 d3acee0d776b15ffb8318f327325ff343cc8bdcc
+ring_theory.ideal.quotient_operations: Yes mathlib4#2757 d3acee0d776b15ffb8318f327325ff343cc8bdcc
 ring_theory.int.basic: Yes mathlib4#3014 2196ab363eb097c008d4497125e0dde23fb36db2
 ring_theory.integral_closure: 'No'
 ring_theory.integral_domain: 'No'
@@ -2750,7 +2750,7 @@ testing.slim_check.testable: 'No'
 topology.G_delta: Yes mathlib4#2064 b363547b3113d350d053abdf2884e9850a56b205
 topology.alexandroff: Yes mathlib4#2229 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.algebra.affine: Yes mathlib4#2693 717c073262cd9d59b1a1dcda7e8ab570c5b63370
-topology.algebra.algebra: No mathlib4#3271 43afc5ad87891456c57b5a183e3e617d67c2b1db
+topology.algebra.algebra: Yes mathlib4#3271 43afc5ad87891456c57b5a183e3e617d67c2b1db
 topology.algebra.const_mul_action: Yes mathlib4#2012 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 topology.algebra.constructions: Yes mathlib4#2011 c10e724be91096453ee3db13862b9fb9a992fef2
 topology.algebra.continuous_affine_map: No mathlib4#3277 bd1fc183335ea95a9519a1630bcf901fe9326d83
@@ -2763,7 +2763,7 @@ topology.algebra.group.compact: Yes mathlib4#2420 f2ce6086713c78a7f880485f7917ea
 topology.algebra.group_completion: Yes mathlib4#2637 a148d797a1094ab554ad4183a4ad6f130358ef64
 topology.algebra.group_with_zero: Yes mathlib4#2288 c10e724be91096453ee3db13862b9fb9a992fef2
 topology.algebra.infinite_sum.basic: Yes mathlib4#2500 32253a1a1071173b33dc7d6a218cf722c6feb514
-topology.algebra.infinite_sum.module: No mathlib4#3272 32253a1a1071173b33dc7d6a218cf722c6feb514
+topology.algebra.infinite_sum.module: Yes mathlib4#3272 32253a1a1071173b33dc7d6a218cf722c6feb514
 topology.algebra.infinite_sum.order: Yes mathlib4#2644 32253a1a1071173b33dc7d6a218cf722c6feb514
 topology.algebra.infinite_sum.real: Yes mathlib4#2673 9a59dcb7a2d06bf55da57b9030169219980660cd
 topology.algebra.infinite_sum.ring: Yes mathlib4#2640 9a59dcb7a2d06bf55da57b9030169219980660cd
@@ -2888,7 +2888,7 @@ topology.instances.nnreal: Yes mathlib4#2672 32253a1a1071173b33dc7d6a218cf722c6f
 topology.instances.rat: Yes mathlib4#2643 560891c425c743b1a25d4f8447cce6dd60947c1a
 topology.instances.rat_lemmas: 'No'
 topology.instances.real: Yes mathlib4#2633 9a59dcb7a2d06bf55da57b9030169219980660cd
-topology.instances.real_vector_space: No mathlib4#3270 70fd9563a21e7b963887c9360bd29b2393e6225a
+topology.instances.real_vector_space: Yes mathlib4#3270 70fd9563a21e7b963887c9360bd29b2393e6225a
 topology.instances.sign: Yes mathlib4#2100 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.instances.triv_sq_zero_ext: Yes mathlib4#3275 b8d2eaa69d69ce8f03179a5cda774fc0cde984e4
 topology.is_locally_homeomorph: Yes mathlib4#2382 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b

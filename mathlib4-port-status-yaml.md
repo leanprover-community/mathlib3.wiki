@@ -9949,10 +9949,10 @@ group_theory.perm.cycle.concrete:
   ported: false
 group_theory.perm.cycle.type:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/GroupTheory/Perm/Cycle/Type.lean
   mathlib4_pr: 3027
   ported: false
@@ -11715,14 +11715,9 @@ order.category.PartOrd:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
     repo: leanprover-community/mathlib
 order.category.Preord:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Order/Category/PreordCat.lean
-  mathlib4_pr: 3268
-  ported: false
+  mathlib4_pr: 3265
+  ported: true
   source:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
     repo: leanprover-community/mathlib
@@ -12833,14 +12828,9 @@ ring_theory.ideal.quotient:
     commit: bd9851ca476957ea4549eb19b40e7b5ade9428cc
     repo: leanprover-community/mathlib
 ring_theory.ideal.quotient_operations:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Ideal/QuotientOperations.lean
   mathlib4_pr: 2757
-  ported: false
+  ported: true
   source:
     commit: d3acee0d776b15ffb8318f327325ff343cc8bdcc
     repo: leanprover-community/mathlib
@@ -13508,14 +13498,9 @@ topology.algebra.affine:
     commit: 717c073262cd9d59b1a1dcda7e8ab570c5b63370
     repo: leanprover-community/mathlib
 topology.algebra.algebra:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Algebra/Algebra.lean
   mathlib4_pr: 3271
-  ported: false
+  ported: true
   source:
     commit: 43afc5ad87891456c57b5a183e3e617d67c2b1db
     repo: leanprover-community/mathlib
@@ -13604,14 +13589,9 @@ topology.algebra.infinite_sum.basic:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
     repo: leanprover-community/mathlib
 topology.algebra.infinite_sum.module:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Algebra/InfiniteSum/Module.lean
   mathlib4_pr: 3272
-  ported: false
+  ported: true
   source:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
     repo: leanprover-community/mathlib
@@ -14248,14 +14228,9 @@ topology.instances.real:
     commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
     repo: leanprover-community/mathlib
 topology.instances.real_vector_space:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Instances/RealVectorSpace.lean
   mathlib4_pr: 3270
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
