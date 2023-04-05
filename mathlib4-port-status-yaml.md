@@ -5028,14 +5028,9 @@ category_theory.sites.pretopology:
 category_theory.sites.pushforward:
   ported: false
 category_theory.sites.sheaf:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Sites/Sheaf.lean
   mathlib4_pr: 3244
-  ported: false
+  ported: true
   source:
     commit: a67ec23dd8dc08195d77b6df2cd21f9c64989131
     repo: leanprover-community/mathlib
@@ -5435,10 +5430,8 @@ combinatorics.simple_graph.acyclic:
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.adj_matrix:
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/AdjMatrix.lean
