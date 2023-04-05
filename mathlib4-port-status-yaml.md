@@ -3338,8 +3338,12 @@ analysis.special_functions.trigonometric.series:
   ported: false
 analysis.specific_limits.basic:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: e899cd
     name: WIP
+  - color: c5c5c5
+    name: please-adopt
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/SpecificLimits/Basic.lean
