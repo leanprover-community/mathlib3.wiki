@@ -1227,7 +1227,7 @@ combinatorics.young.semistandard_tableau: Yes mathlib4#2067 b363547b3113d350d053
 combinatorics.young.young_diagram: Yes mathlib4#1994 59694bd07f0a39c5beccba34bd9f413a160782bf
 computability.DFA: Yes mathlib4#2317 32253a1a1071173b33dc7d6a218cf722c6feb514
 computability.NFA: Yes mathlib4#2338 32253a1a1071173b33dc7d6a218cf722c6feb514
-computability.ackermann: No mathlib4#2922 9b2660e1b25419042c8da10bf411aa3c67f14383
+computability.ackermann: 'No'
 computability.encoding: No mathlib4#2800 b6395b3a5acd655b16385fa0cdbf1961d6c34b3e
 computability.epsilon_NFA: Yes mathlib4#2386 28aa996fc6fb4317f0083c4e6daf79878d81be33
 computability.halting: 'No'

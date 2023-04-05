@@ -5588,17 +5588,7 @@ computability.NFA:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
     repo: leanprover-community/mathlib
 computability.ackermann:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Computability/Ackermann.lean
-  mathlib4_pr: 2922
   ported: false
-  source:
-    commit: 9b2660e1b25419042c8da10bf411aa3c67f14383
-    repo: leanprover-community/mathlib
 computability.encoding:
   labels:
   - color: 1d76db
