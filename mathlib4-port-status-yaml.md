@@ -9250,10 +9250,10 @@ data.string.basic:
   comment:
     message: mathlib4#1054
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/String/Basic.lean
   mathlib4_pr: 1054
   ported: false
