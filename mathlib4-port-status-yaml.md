@@ -3890,14 +3890,9 @@ category_theory.glue_data:
 category_theory.graded_object:
   ported: false
 category_theory.grothendieck:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Grothendieck.lean
   mathlib4_pr: 3204
-  ported: false
+  ported: true
   source:
     commit: 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
     repo: leanprover-community/mathlib
