@@ -3982,8 +3982,6 @@ category_theory.groupoid.vertex_group:
     repo: leanprover-community/mathlib
 category_theory.idempotents.basic:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Idempotents/Basic.lean
