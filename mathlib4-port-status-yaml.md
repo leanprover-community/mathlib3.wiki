@@ -3316,14 +3316,9 @@ analysis.von_neumann_algebra.basic:
 category_theory.Fintype:
   ported: false
 category_theory.abelian.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Basic.lean
   mathlib4_pr: 2769
-  ported: false
+  ported: true
   source:
     commit: 8c75ef3517d4106e89fe524e6281d0b0545f47fc
     repo: leanprover-community/mathlib

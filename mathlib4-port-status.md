@@ -805,7 +805,7 @@ analysis.subadditive: Yes mathlib4#2772 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.sum_integral_comparisons: 'No'
 analysis.von_neumann_algebra.basic: 'No'
 category_theory.Fintype: 'No'
-category_theory.abelian.basic: No mathlib4#2769 8c75ef3517d4106e89fe524e6281d0b0545f47fc
+category_theory.abelian.basic: Yes mathlib4#2769 8c75ef3517d4106e89fe524e6281d0b0545f47fc
 category_theory.abelian.diagram_lemmas.four: 'No'
 category_theory.abelian.exact: 'No'
 category_theory.abelian.ext: 'No'
