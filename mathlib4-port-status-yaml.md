@@ -5588,7 +5588,12 @@ computability.NFA:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
     repo: leanprover-community/mathlib
 computability.ackermann:
-  ported: false
+  mathlib4_file: Mathlib/Computability/Ackermann.lean
+  mathlib4_pr: 2922
+  ported: true
+  source:
+    commit: 9b2660e1b25419042c8da10bf411aa3c67f14383
+    repo: leanprover-community/mathlib
 computability.encoding:
   labels:
   - color: 1d76db
@@ -9207,12 +9212,10 @@ data.string.basic:
   comment:
     message: mathlib4#1054
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/String/Basic.lean
   mathlib4_pr: 1054
   ported: false
