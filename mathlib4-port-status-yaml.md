@@ -9941,14 +9941,9 @@ group_theory.perm.cycle.basic:
 group_theory.perm.cycle.concrete:
   ported: false
 group_theory.perm.cycle.type:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/GroupTheory/Perm/Cycle/Type.lean
   mathlib4_pr: 3027
-  ported: false
+  ported: true
   source:
     commit: 47adfab39a11a072db552f47594bf8ed2cf8a722
     repo: leanprover-community/mathlib
@@ -11681,28 +11676,32 @@ order.category.HeytAlg:
   ported: false
 order.category.Lat:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Order/Category/LatCat.lean
-  mathlib4_pr: 3268
+  mathlib4_pr: 3281
   ported: false
   source:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
     repo: leanprover-community/mathlib
 order.category.LinOrd:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Order/Category/LinOrdCat.lean
+  mathlib4_pr: 3281
   ported: false
+  source:
+    commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
+    repo: leanprover-community/mathlib
 order.category.NonemptyFinLinOrd:
   ported: false
 order.category.PartOrd:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Order/Category/PartOrdCat.lean
-  mathlib4_pr: 3268
+  mathlib4_pr: 3281
   ported: false
   source:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
