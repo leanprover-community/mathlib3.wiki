@@ -2752,7 +2752,7 @@ topology.algebra.affine: Yes mathlib4#2693 717c073262cd9d59b1a1dcda7e8ab570c5b63
 topology.algebra.algebra: No mathlib4#3271 43afc5ad87891456c57b5a183e3e617d67c2b1db
 topology.algebra.const_mul_action: Yes mathlib4#2012 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 topology.algebra.constructions: Yes mathlib4#2011 c10e724be91096453ee3db13862b9fb9a992fef2
-topology.algebra.continuous_affine_map: 'No'
+topology.algebra.continuous_affine_map: No mathlib4#3277 bd1fc183335ea95a9519a1630bcf901fe9326d83
 topology.algebra.continuous_monoid_hom: 'No'
 topology.algebra.equicontinuity: 'No'
 topology.algebra.field: Yes mathlib4#2617 c10e724be91096453ee3db13862b9fb9a992fef2

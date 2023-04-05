@@ -13492,7 +13492,17 @@ topology.algebra.constructions:
     commit: c10e724be91096453ee3db13862b9fb9a992fef2
     repo: leanprover-community/mathlib
 topology.algebra.continuous_affine_map:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Algebra/ContinuousAffineMap.lean
+  mathlib4_pr: 3277
   ported: false
+  source:
+    commit: bd1fc183335ea95a9519a1630bcf901fe9326d83
+    repo: leanprover-community/mathlib
 topology.algebra.continuous_monoid_hom:
   ported: false
 topology.algebra.equicontinuity:
