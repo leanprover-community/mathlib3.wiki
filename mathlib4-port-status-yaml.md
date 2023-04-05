@@ -9251,14 +9251,9 @@ data.stream.init:
 data.string.basic:
   comment:
     message: mathlib4#1054
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/String/Basic.lean
   mathlib4_pr: 1054
-  ported: false
+  ported: true
   source:
     commit: d13b3a4a392ea7273dfa4727dbd1892e26cfd518
     repo: leanprover-community/mathlib
