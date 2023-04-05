@@ -3981,7 +3981,17 @@ category_theory.groupoid.vertex_group:
     commit: 47b51515e69f59bca5cf34ef456e6000fe205a69
     repo: leanprover-community/mathlib
 category_theory.idempotents.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Idempotents/Basic.lean
+  mathlib4_pr: 3290
   ported: false
+  source:
+    commit: 3a061790136d13594ec10c7c90d202335ac5d854
+    repo: leanprover-community/mathlib
 category_theory.idempotents.biproducts:
   ported: false
 category_theory.idempotents.functor_categories:
