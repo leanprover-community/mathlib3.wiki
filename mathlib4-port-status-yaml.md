@@ -3319,6 +3319,8 @@ category_theory.abelian.basic:
   labels:
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Basic.lean
   mathlib4_pr: 2769
   ported: false
