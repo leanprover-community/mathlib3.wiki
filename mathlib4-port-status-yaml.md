@@ -458,10 +458,10 @@ algebra.char_p.basic:
     repo: leanprover-community/mathlib
 algebra.char_p.char_and_card:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/CharP/CharAndCard.lean
   mathlib4_pr: 3285
   ported: false
