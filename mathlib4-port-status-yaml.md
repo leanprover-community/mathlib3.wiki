@@ -5475,10 +5475,10 @@ combinatorics.simple_graph.hasse:
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.inc_matrix:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/IncMatrix.lean
   mathlib4_pr: 3274
   ported: false
@@ -13516,10 +13516,10 @@ topology.algebra.affine:
     repo: leanprover-community/mathlib
 topology.algebra.algebra:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Algebra/Algebra.lean
   mathlib4_pr: 3271
   ported: false
@@ -13612,10 +13612,10 @@ topology.algebra.infinite_sum.basic:
     repo: leanprover-community/mathlib
 topology.algebra.infinite_sum.module:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Algebra/InfiniteSum/Module.lean
   mathlib4_pr: 3272
   ported: false
@@ -14256,10 +14256,10 @@ topology.instances.real:
     repo: leanprover-community/mathlib
 topology.instances.real_vector_space:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Instances/RealVectorSpace.lean
   mathlib4_pr: 3270
   ported: false
@@ -14300,6 +14300,8 @@ topology.local_at_target:
     name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Topology/LocalAtTarget.lean
   mathlib4_pr: 2205
   ported: false
