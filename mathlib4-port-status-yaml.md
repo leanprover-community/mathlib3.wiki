@@ -2608,7 +2608,17 @@ algebraic_topology.fundamental_groupoid.simply_connected:
 algebraic_topology.nerve:
   ported: false
 algebraic_topology.simplex_category:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/AlgebraicTopology/SimplexCategory.lean
+  mathlib4_pr: 3286
   ported: false
+  source:
+    commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
+    repo: leanprover-community/mathlib
 algebraic_topology.simplicial_object:
   ported: false
 algebraic_topology.simplicial_set:
@@ -11688,12 +11698,10 @@ order.category.Lat:
   labels:
   - color: e899cd
     name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Order/Category/LatCat.lean
-  mathlib4_pr: 3282
+  mathlib4_pr: 3286
   ported: false
   source:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
@@ -11702,12 +11710,10 @@ order.category.LinOrd:
   labels:
   - color: e899cd
     name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Order/Category/LinOrdCat.lean
-  mathlib4_pr: 3282
+  mathlib4_pr: 3286
   ported: false
   source:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
@@ -11716,12 +11722,10 @@ order.category.NonemptyFinLinOrd:
   labels:
   - color: e899cd
     name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Order/Category/NonemptyFinLinOrdCat.lean
-  mathlib4_pr: 3282
+  mathlib4_pr: 3286
   ported: false
   source:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
@@ -11730,12 +11734,10 @@ order.category.PartOrd:
   labels:
   - color: e899cd
     name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Order/Category/PartOrdCat.lean
-  mathlib4_pr: 3282
+  mathlib4_pr: 3286
   ported: false
   source:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
