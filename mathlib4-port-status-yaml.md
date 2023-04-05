@@ -14206,6 +14206,8 @@ topology.instances.sign:
     repo: leanprover-community/mathlib
 topology.instances.triv_sq_zero_ext:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/Instances/TrivSqZeroExt.lean
