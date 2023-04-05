@@ -11676,38 +11676,48 @@ order.category.HeytAlg:
   ported: false
 order.category.Lat:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Order/Category/LatCat.lean
-  mathlib4_pr: 3281
+  mathlib4_pr: 3282
   ported: false
   source:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
     repo: leanprover-community/mathlib
 order.category.LinOrd:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Order/Category/LinOrdCat.lean
-  mathlib4_pr: 3281
+  mathlib4_pr: 3282
   ported: false
   source:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
     repo: leanprover-community/mathlib
 order.category.NonemptyFinLinOrd:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Order/Category/NonemptyFinLinOrdCat.lean
+  mathlib4_pr: 3282
   ported: false
+  source:
+    commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
+    repo: leanprover-community/mathlib
 order.category.PartOrd:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Order/Category/PartOrdCat.lean
-  mathlib4_pr: 3281
+  mathlib4_pr: 3282
   ported: false
   source:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
@@ -12703,7 +12713,17 @@ ring_theory.discrete_valuation_ring:
 ring_theory.discriminant:
   ported: false
 ring_theory.eisenstein_criterion:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/EisensteinCriterion.lean
+  mathlib4_pr: 3283
   ported: false
+  source:
+    commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
+    repo: leanprover-community/mathlib
 ring_theory.etale:
   ported: false
 ring_theory.euclidean_domain:
