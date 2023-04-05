@@ -457,7 +457,17 @@ algebra.char_p.basic:
     commit: ceb887ddf3344dab425292e497fa2af91498437c
     repo: leanprover-community/mathlib
 algebra.char_p.char_and_card:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/CharP/CharAndCard.lean
+  mathlib4_pr: 3285
   ported: false
+  source:
+    commit: 2fae5fd7f90711febdadf19c44dc60fae8834d1b
+    repo: leanprover-community/mathlib
 algebra.char_p.exp_char:
   mathlib4_file: Mathlib/Algebra/CharP/ExpChar.lean
   mathlib4_pr: 2894
