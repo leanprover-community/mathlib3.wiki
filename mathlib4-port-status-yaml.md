@@ -11732,18 +11732,9 @@ order.category.LinOrd:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
     repo: leanprover-community/mathlib
 order.category.NonemptyFinLinOrd:
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Order/Category/NonemptyFinLinOrdCat.lean
-  mathlib4_pr: 3286
-  ported: false
+  mathlib4_pr: 3282
+  ported: true
   source:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
     repo: leanprover-community/mathlib
