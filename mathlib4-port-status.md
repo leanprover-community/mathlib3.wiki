@@ -129,7 +129,7 @@ algebra.category.fgModule.basic: 'No'
 algebra.category.fgModule.limits: 'No'
 algebra.char_p.algebra: Yes mathlib4#3037 96782a2d6dcded92116d8ac9ae48efb41d46a27c
 algebra.char_p.basic: Yes mathlib4#2845 ceb887ddf3344dab425292e497fa2af91498437c
-algebra.char_p.char_and_card: No mathlib4#3285 2fae5fd7f90711febdadf19c44dc60fae8834d1b
+algebra.char_p.char_and_card: 'No'
 algebra.char_p.exp_char: Yes mathlib4#2894 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.char_p.invertible: Yes mathlib4#2855 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.char_p.local_ring: 'No'
