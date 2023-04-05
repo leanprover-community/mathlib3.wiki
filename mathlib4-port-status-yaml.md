@@ -2613,8 +2613,8 @@ algebraic_topology.nerve:
   ported: false
 algebraic_topology.simplex_category:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicTopology/SimplexCategory.lean
