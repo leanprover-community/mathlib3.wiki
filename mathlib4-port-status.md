@@ -929,7 +929,7 @@ category_theory.idempotents.functor_categories: 'No'
 category_theory.idempotents.functor_extension: 'No'
 category_theory.idempotents.homological_complex: 'No'
 category_theory.idempotents.karoubi: No mathlib4#3291 200eda15d8ff5669854ff6bcc10aaf37cb70498f
-category_theory.idempotents.karoubi_karoubi: 'No'
+category_theory.idempotents.karoubi_karoubi: No mathlib4#3298 31019c2504b17f85af7e0577585fad996935a317
 category_theory.idempotents.simplicial_object: 'No'
 category_theory.is_connected: Yes mathlib4#2443 024a4231815538ac739f52d08dd20a55da0d6b23
 category_theory.isomorphism: Yes mathlib4#749 8350c34a64b9bc3fc64335df8006bffcadc7baa6
@@ -2772,7 +2772,7 @@ topology.algebra.module.basic: Yes mathlib4#2983 f430769b562e0cedef59ee1ed968d67
 topology.algebra.module.character_space: 'No'
 topology.algebra.module.determinant: 'No'
 topology.algebra.module.finite_dimension: 'No'
-topology.algebra.module.linear_pmap: 'No'
+topology.algebra.module.linear_pmap: No mathlib4#3297 f2ce6086713c78a7f880485f7917ea547a215982
 topology.algebra.module.locally_convex: 'No'
 topology.algebra.module.multilinear: 'No'
 topology.algebra.module.simple: 'No'

@@ -3999,7 +3999,17 @@ category_theory.idempotents.karoubi:
     commit: 200eda15d8ff5669854ff6bcc10aaf37cb70498f
     repo: leanprover-community/mathlib
 category_theory.idempotents.karoubi_karoubi:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Idempotents/KaroubiKaroubi.lean
+  mathlib4_pr: 3298
   ported: false
+  source:
+    commit: 31019c2504b17f85af7e0577585fad996935a317
+    repo: leanprover-community/mathlib
 category_theory.idempotents.simplicial_object:
   ported: false
 category_theory.is_connected:
@@ -13717,7 +13727,15 @@ topology.algebra.module.determinant:
 topology.algebra.module.finite_dimension:
   ported: false
 topology.algebra.module.linear_pmap:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Algebra/Module/LinearPMap.lean
+  mathlib4_pr: 3297
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.algebra.module.locally_convex:
   ported: false
 topology.algebra.module.multilinear:
