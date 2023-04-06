@@ -1793,7 +1793,7 @@ data.ulift: Yes mathlib4#703 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
 data.vector.basic: Yes mathlib4#1633 f694c7dead66f5d4c80f446c796a5aad14707f0e
 data.vector.mem: Yes mathlib4#1697 509de852e1de55e1efa8eacfa11df0823f26f226
 data.vector.zip: Yes mathlib4#1705 1126441d6bccf98c81214a0780c73d499f6721fe
-data.vector3: No mathlib4#1204 207cfac9fcd06138865b5d04f7091e46d9320432
+data.vector3: No mathlib4#1204 3d7987cda72abc473c7cdbbb075170e9ac620042
 data.zmod.algebra: Yes mathlib4#2990 972aa4234fa56ce119d19506045158a9d76881fd
 data.zmod.basic: Yes mathlib4#2870 297619ec79dedf23525458b6bf5bf35c736fd2b8
 data.zmod.coprime: Yes mathlib4#3019 4b4975cf92a1ffe2ddfeff6ff91b0c46a9162bf5

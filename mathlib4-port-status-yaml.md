@@ -8977,10 +8977,10 @@ data.seq.seq:
   comment:
     message: merge mathlib#18284 first
   labels:
-  - color: cc317c
-    name: help-wanted
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Data/Seq/Seq.lean
   mathlib4_pr: 3187
   ported: false
@@ -9523,7 +9523,7 @@ data.vector3:
   mathlib4_pr: 1204
   ported: false
   source:
-    commit: 207cfac9fcd06138865b5d04f7091e46d9320432
+    commit: 3d7987cda72abc473c7cdbbb075170e9ac620042
     repo: leanprover-community/mathlib
 data.zmod.algebra:
   mathlib4_file: Mathlib/Data/ZMod/Algebra.lean
