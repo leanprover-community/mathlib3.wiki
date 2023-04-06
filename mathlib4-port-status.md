@@ -2039,9 +2039,9 @@ linear_algebra.exterior_algebra.of_alternating: 'No'
 linear_algebra.finite_dimensional: 'No'
 linear_algebra.finrank: 'No'
 linear_algebra.finsupp: Yes mathlib4#2277 3dec44d0b621a174c56e994da4aae15ba60110a2
-linear_algebra.finsupp_vector_space: No mathlib4#3295 59628387770d82eb6f6dd7b7107308aa2509ec95
+linear_algebra.finsupp_vector_space: No mathlib4#3317 59628387770d82eb6f6dd7b7107308aa2509ec95
 linear_algebra.free_algebra: 'No'
-linear_algebra.free_module.basic: 'No'
+linear_algebra.free_module.basic: No mathlib4#3317 4e7e7009099d4a88a750de710909b95487bf0124
 linear_algebra.free_module.determinant: 'No'
 linear_algebra.free_module.finite.basic: 'No'
 linear_algebra.free_module.finite.matrix: 'No'
@@ -2124,7 +2124,7 @@ linear_algebra.tensor_algebra.grading: 'No'
 linear_algebra.tensor_algebra.to_tensor_power: 'No'
 linear_algebra.tensor_power: 'No'
 linear_algebra.tensor_product: Yes mathlib4#2539 b0c712376e4ef44c53c3b872157ef44dfe9f9599
-linear_algebra.tensor_product_basis: No mathlib4#3295 4977fd9da637b6e0a805c1cf460c3a6b8df3f556
+linear_algebra.tensor_product_basis: No mathlib4#3317 4977fd9da637b6e0a805c1cf460c3a6b8df3f556
 linear_algebra.trace: 'No'
 linear_algebra.unitary_group: 'No'
 linear_algebra.vandermonde: 'No'

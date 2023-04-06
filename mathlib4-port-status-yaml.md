@@ -10571,16 +10571,14 @@ linear_algebra.finsupp:
     repo: leanprover-community/mathlib
 linear_algebra.finsupp_vector_space:
   labels:
+  - color: e899cd
+    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/LinearAlgebra/FinsuppVectorSpace.lean
-  mathlib4_pr: 3295
+  mathlib4_pr: 3317
   ported: false
   source:
     commit: 59628387770d82eb6f6dd7b7107308aa2509ec95
@@ -10588,7 +10586,19 @@ linear_algebra.finsupp_vector_space:
 linear_algebra.free_algebra:
   ported: false
 linear_algebra.free_module.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/FreeModule/Basic.lean
+  mathlib4_pr: 3317
   ported: false
+  source:
+    commit: 4e7e7009099d4a88a750de710909b95487bf0124
+    repo: leanprover-community/mathlib
 linear_algebra.free_module.determinant:
   ported: false
 linear_algebra.free_module.finite.basic:
@@ -10872,16 +10882,14 @@ linear_algebra.tensor_product:
     repo: leanprover-community/mathlib
 linear_algebra.tensor_product_basis:
   labels:
+  - color: e899cd
+    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/LinearAlgebra/TensorProductBasis.lean
-  mathlib4_pr: 3295
+  mathlib4_pr: 3317
   ported: false
   source:
     commit: 4977fd9da637b6e0a805c1cf460c3a6b8df3f556
@@ -13190,8 +13198,6 @@ ring_theory.non_unital_subsemiring.basic:
     name: WIP
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/RingTheory/NonUnitalSubsemiring/Basic.lean
   mathlib4_pr: 1774
   ported: false
