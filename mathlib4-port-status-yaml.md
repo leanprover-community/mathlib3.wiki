@@ -10497,6 +10497,8 @@ linear_algebra.finsupp:
     repo: leanprover-community/mathlib
 linear_algebra.finsupp_vector_space:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -10765,6 +10767,8 @@ linear_algebra.span:
     repo: leanprover-community/mathlib
 linear_algebra.std_basis:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -10794,6 +10798,8 @@ linear_algebra.tensor_product:
     repo: leanprover-community/mathlib
 linear_algebra.tensor_product_basis:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
