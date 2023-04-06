@@ -2742,7 +2742,7 @@ set_theory.ordinal.principal: Yes mathlib4#2442 9b2660e1b25419042c8da10bf411aa3c
 set_theory.ordinal.topology: Yes mathlib4#2342 740acc0e6f9adf4423f92a485d0456fc271482da
 set_theory.surreal.basic: 'No'
 set_theory.surreal.dyadic: 'No'
-set_theory.zfc.basic: No mathlib4#3165 98bbc3526516bca903bff09ea10c4206bf079e6b
+set_theory.zfc.basic: Yes mathlib4#3165 98bbc3526516bca903bff09ea10c4206bf079e6b
 set_theory.zfc.ordinal: 'No'
 testing.slim_check.functions: 'No'
 testing.slim_check.gen: 'No'
@@ -2759,11 +2759,11 @@ topology.algebra.continuous_monoid_hom: 'No'
 topology.algebra.equicontinuity: 'No'
 topology.algebra.field: Yes mathlib4#2617 c10e724be91096453ee3db13862b9fb9a992fef2
 topology.algebra.filter_basis: Yes mathlib4#3279 f2ce6086713c78a7f880485f7917ea547a215982
-topology.algebra.group.basic: Yes mathlib4#2267 c10e724be91096453ee3db13862b9fb9a992fef2
+topology.algebra.group.basic: Yes mathlib4#2267 3b1890e71632be9e3b2086ab512c3259a7e9a3ef
 topology.algebra.group.compact: Yes mathlib4#2420 f2ce6086713c78a7f880485f7917ea547a215982
 topology.algebra.group_completion: Yes mathlib4#2637 a148d797a1094ab554ad4183a4ad6f130358ef64
 topology.algebra.group_with_zero: Yes mathlib4#2288 c10e724be91096453ee3db13862b9fb9a992fef2
-topology.algebra.infinite_sum.basic: Yes mathlib4#2500 32253a1a1071173b33dc7d6a218cf722c6feb514
+topology.algebra.infinite_sum.basic: Yes mathlib4#2500 3b1890e71632be9e3b2086ab512c3259a7e9a3ef
 topology.algebra.infinite_sum.module: Yes mathlib4#3272 32253a1a1071173b33dc7d6a218cf722c6feb514
 topology.algebra.infinite_sum.order: Yes mathlib4#2644 32253a1a1071173b33dc7d6a218cf722c6feb514
 topology.algebra.infinite_sum.real: Yes mathlib4#2673 9a59dcb7a2d06bf55da57b9030169219980660cd

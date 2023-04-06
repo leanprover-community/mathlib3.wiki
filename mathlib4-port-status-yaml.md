@@ -13680,14 +13680,9 @@ set_theory.surreal.basic:
 set_theory.surreal.dyadic:
   ported: false
 set_theory.zfc.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/SetTheory/Zfc/Basic.lean
   mathlib4_pr: 3165
-  ported: false
+  ported: true
   source:
     commit: 98bbc3526516bca903bff09ea10c4206bf079e6b
     repo: leanprover-community/mathlib
@@ -13776,16 +13771,9 @@ topology.algebra.filter_basis:
 topology.algebra.group.basic:
   mathlib4_file: Mathlib/Topology/Algebra/Group/Basic.lean
   mathlib4_pr: 2267
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3304
   ported: true
   source:
-    commit: c10e724be91096453ee3db13862b9fb9a992fef2
+    commit: 3b1890e71632be9e3b2086ab512c3259a7e9a3ef
     repo: leanprover-community/mathlib
 topology.algebra.group.compact:
   mathlib4_file: Mathlib/Topology/Algebra/Group/Compact.lean
@@ -13811,16 +13799,9 @@ topology.algebra.group_with_zero:
 topology.algebra.infinite_sum.basic:
   mathlib4_file: Mathlib/Topology/Algebra/InfiniteSum/Basic.lean
   mathlib4_pr: 2500
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3304
   ported: true
   source:
-    commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
+    commit: 3b1890e71632be9e3b2086ab512c3259a7e9a3ef
     repo: leanprover-community/mathlib
 topology.algebra.infinite_sum.module:
   mathlib4_file: Mathlib/Topology/Algebra/InfiniteSum/Module.lean
