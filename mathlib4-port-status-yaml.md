@@ -7506,16 +7506,9 @@ data.multiset.basic:
     message: mathlib4#1491 ; ad hoc port exists
   mathlib4_file: Mathlib/Data/Multiset/Basic.lean
   mathlib4_pr: 429
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3306
   ported: true
   source:
-    commit: 2ec920d35348cb2d13ac0e1a2ad9df0fdf1a76b4
+    commit: 06a655b5fcfbda03502f9158bbf6c0f1400886f9
     repo: leanprover-community/mathlib
 data.multiset.bind:
   mathlib4_file: Mathlib/Data/Multiset/Bind.lean
