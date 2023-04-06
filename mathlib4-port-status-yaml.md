@@ -3987,7 +3987,17 @@ category_theory.idempotents.basic:
 category_theory.idempotents.biproducts:
   ported: false
 category_theory.idempotents.functor_categories:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Idempotents/FunctorCategories.lean
+  mathlib4_pr: 3301
   ported: false
+  source:
+    commit: 31019c2504b17f85af7e0577585fad996935a317
+    repo: leanprover-community/mathlib
 category_theory.idempotents.functor_extension:
   labels:
   - color: e899cd

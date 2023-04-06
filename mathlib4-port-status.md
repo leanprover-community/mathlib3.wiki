@@ -925,7 +925,7 @@ category_theory.groupoid.subgroupoid: 'No'
 category_theory.groupoid.vertex_group: Yes mathlib4#2609 47b51515e69f59bca5cf34ef456e6000fe205a69
 category_theory.idempotents.basic: No mathlib4#3300 3a061790136d13594ec10c7c90d202335ac5d854
 category_theory.idempotents.biproducts: 'No'
-category_theory.idempotents.functor_categories: 'No'
+category_theory.idempotents.functor_categories: No mathlib4#3301 31019c2504b17f85af7e0577585fad996935a317
 category_theory.idempotents.functor_extension: No mathlib4#3300 5f68029a863bdf76029fa0f7a519e6163c14152e
 category_theory.idempotents.homological_complex: 'No'
 category_theory.idempotents.karoubi: No mathlib4#3300 200eda15d8ff5669854ff6bcc10aaf37cb70498f
