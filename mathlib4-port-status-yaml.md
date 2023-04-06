@@ -3406,14 +3406,9 @@ analysis.special_functions.trigonometric.inverse_deriv:
 analysis.special_functions.trigonometric.series:
   ported: false
 analysis.specific_limits.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/SpecificLimits/Basic.lean
   mathlib4_pr: 3242
-  ported: false
+  ported: true
   source:
     commit: 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
     repo: leanprover-community/mathlib
