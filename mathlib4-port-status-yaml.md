@@ -445,8 +445,6 @@ algebra.char_p.basic:
   mathlib4_pr: 2845
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
     - color: bfd4f2
       name: delegated
     - color: D4C5F9
@@ -2300,8 +2298,6 @@ algebra.ring.divisibility:
   mathlib4_pr: 864
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
     - color: bfd4f2
       name: delegated
     - color: D4C5F9
@@ -6956,8 +6952,6 @@ data.int.gcd:
   mathlib4_pr: 1183
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
     - color: bfd4f2
       name: delegated
     - color: D4C5F9
@@ -7000,8 +6994,6 @@ data.int.modeq:
   mathlib4_pr: 1285
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
     - color: bfd4f2
       name: delegated
     - color: D4C5F9
@@ -7988,8 +7980,6 @@ data.nat.modeq:
   mathlib4_pr: 1274
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
     - color: bfd4f2
       name: delegated
     - color: D4C5F9
@@ -8039,8 +8029,6 @@ data.nat.order.lemmas:
   mathlib4_pr: 927
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
     - color: bfd4f2
       name: delegated
     - color: D4C5F9
@@ -9528,8 +9516,6 @@ data.zmod.basic:
   mathlib4_pr: 2870
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
     - color: bfd4f2
       name: delegated
     - color: D4C5F9
@@ -14690,7 +14676,12 @@ topology.metric_space.gromov_hausdorff_realized:
 topology.metric_space.hausdorff_dimension:
   ported: false
 topology.metric_space.hausdorff_distance:
+  mathlib4_file: Mathlib/Topology/MetricSpace/HausdorffDistance.lean
+  mathlib4_pr: 3313
   ported: false
+  source:
+    commit: 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
+    repo: leanprover-community/mathlib
 topology.metric_space.holder:
   ported: false
 topology.metric_space.infsep:
