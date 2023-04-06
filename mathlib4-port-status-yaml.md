@@ -4059,14 +4059,9 @@ category_theory.idempotents.karoubi:
     commit: 200eda15d8ff5669854ff6bcc10aaf37cb70498f
     repo: leanprover-community/mathlib
 category_theory.idempotents.karoubi_karoubi:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Idempotents/KaroubiKaroubi.lean
   mathlib4_pr: 3298
-  ported: false
+  ported: true
   source:
     commit: 31019c2504b17f85af7e0577585fad996935a317
     repo: leanprover-community/mathlib
@@ -10727,14 +10722,9 @@ linear_algebra.matrix.determinant:
 linear_algebra.matrix.diagonal:
   ported: false
 linear_algebra.matrix.dot_product:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/DotProduct.lean
   mathlib4_pr: 3311
-  ported: false
+  ported: true
   source:
     commit: 738c19f572805cff525a93aa4ffbdf232df05aa8
     repo: leanprover-community/mathlib
@@ -14142,14 +14132,9 @@ topology.algebra.uniform_field:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 topology.algebra.uniform_filter_basis:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Algebra/UniformFilterBasis.lean
   mathlib4_pr: 3310
-  ported: false
+  ported: true
   source:
     commit: 531db2ef0fdddf8b3c8dcdcd87138fe969e1a81a
     repo: leanprover-community/mathlib
