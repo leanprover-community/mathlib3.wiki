@@ -14125,6 +14125,8 @@ topology.algebra.uniform_field:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Topology/Algebra/UniformField.lean
   mathlib4_pr: 3049
   ported: false
