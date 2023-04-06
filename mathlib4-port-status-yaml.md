@@ -4056,6 +4056,8 @@ category_theory.idempotents.functor_categories:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Idempotents/FunctorCategories.lean
   mathlib4_pr: 3301
   ported: false
@@ -4068,6 +4070,8 @@ category_theory.idempotents.functor_extension:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Idempotents/FunctorExtension.lean
   mathlib4_pr: 3300
   ported: false
@@ -4082,6 +4086,8 @@ category_theory.idempotents.karoubi:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Idempotents/Karoubi.lean
   mathlib4_pr: 3301
   ported: false
@@ -4094,6 +4100,8 @@ category_theory.idempotents.karoubi_karoubi:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Idempotents/KaroubiKaroubi.lean
   mathlib4_pr: 3298
   ported: false
