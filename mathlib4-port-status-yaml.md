@@ -2616,7 +2616,17 @@ algebraic_topology.simplex_category:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
     repo: leanprover-community/mathlib
 algebraic_topology.simplicial_object:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/AlgebraicTopology/SimplicialObject.lean
+  mathlib4_pr: 3302
   ported: false
+  source:
+    commit: 5ed51dc37c6b891b79314ee11a50adc2b1df6fd6
+    repo: leanprover-community/mathlib
 algebraic_topology.simplicial_set:
   ported: false
 algebraic_topology.split_simplicial_object:
