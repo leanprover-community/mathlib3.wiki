@@ -3406,10 +3406,8 @@ analysis.special_functions.trigonometric.series:
   ported: false
 analysis.specific_limits.basic:
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/SpecificLimits/Basic.lean
@@ -13426,10 +13424,10 @@ ring_theory.roots_of_unity:
   ported: false
 ring_theory.simple_module:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/SimpleModule.lean
   mathlib4_pr: 3267
   ported: false
