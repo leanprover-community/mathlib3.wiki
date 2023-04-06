@@ -824,15 +824,6 @@ algebra.graded_mul_action:
 algebra.group.basic:
   mathlib4_file: Mathlib/Algebra/Group/Basic.lean
   mathlib4_pr: 4
-  mathlib4_sync_prs:
-  - labels:
-    - color: e899cd
-      name: WIP
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3259
   ported: true
   source:
     commit: 2196ab363eb097c008d4497125e0dde23fb36db2
@@ -10724,7 +10715,17 @@ linear_algebra.matrix.determinant:
 linear_algebra.matrix.diagonal:
   ported: false
 linear_algebra.matrix.dot_product:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/DotProduct.lean
+  mathlib4_pr: 3311
   ported: false
+  source:
+    commit: 738c19f572805cff525a93aa4ffbdf232df05aa8
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.dual:
   ported: false
 linear_algebra.matrix.finite_dimensional:
@@ -13919,14 +13920,9 @@ topology.algebra.module.locally_convex:
 topology.algebra.module.multilinear:
   ported: false
 topology.algebra.module.simple:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Algebra/Module/Simple.lean
   mathlib4_pr: 3307
-  ported: false
+  ported: true
   source:
     commit: f430769b562e0cedef59ee1ed968d67e0e0c86ba
     repo: leanprover-community/mathlib
