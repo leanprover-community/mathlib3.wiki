@@ -10497,14 +10497,12 @@ linear_algebra.finsupp:
     repo: leanprover-community/mathlib
 linear_algebra.finsupp_vector_space:
   labels:
-  - color: e899cd
-    name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/FinsuppVectorSpace.lean
-  mathlib4_pr: 3294
+  mathlib4_pr: 3295
   ported: false
   source:
     commit: 59628387770d82eb6f6dd7b7107308aa2509ec95
@@ -10767,14 +10765,12 @@ linear_algebra.span:
     repo: leanprover-community/mathlib
 linear_algebra.std_basis:
   labels:
-  - color: e899cd
-    name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/StdBasis.lean
-  mathlib4_pr: 3294
+  mathlib4_pr: 3295
   ported: false
   source:
     commit: f2edd790f6c6e1d660515f76768f63cb717434d7
@@ -10797,7 +10793,17 @@ linear_algebra.tensor_product:
     commit: b0c712376e4ef44c53c3b872157ef44dfe9f9599
     repo: leanprover-community/mathlib
 linear_algebra.tensor_product_basis:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/TensorProductBasis.lean
+  mathlib4_pr: 3295
   ported: false
+  source:
+    commit: 4977fd9da637b6e0a805c1cf460c3a6b8df3f556
+    repo: leanprover-community/mathlib
 linear_algebra.trace:
   ported: false
 linear_algebra.unitary_group:
