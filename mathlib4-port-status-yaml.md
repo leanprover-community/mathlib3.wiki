@@ -13734,6 +13734,8 @@ topology.algebra.module.finite_dimension:
   ported: false
 topology.algebra.module.linear_pmap:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/Algebra/Module/LinearPMap.lean
