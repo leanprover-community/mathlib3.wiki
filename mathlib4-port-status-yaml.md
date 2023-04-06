@@ -445,8 +445,8 @@ algebra.char_p.basic:
   mathlib4_pr: 2845
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3259
@@ -824,8 +824,8 @@ algebra.group.basic:
   mathlib4_pr: 4
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3259
@@ -2305,8 +2305,8 @@ algebra.ring.divisibility:
   mathlib4_pr: 864
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3259
@@ -3410,8 +3410,6 @@ analysis.specific_limits.basic:
     name: help-wanted
   - color: e899cd
     name: WIP
-  - color: c5c5c5
-    name: please-adopt
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/SpecificLimits/Basic.lean
@@ -4044,14 +4042,9 @@ category_theory.groupoid.vertex_group:
     commit: 47b51515e69f59bca5cf34ef456e6000fe205a69
     repo: leanprover-community/mathlib
 category_theory.idempotents.basic:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Idempotents/Basic.lean
-  mathlib4_pr: 3301
-  ported: false
+  mathlib4_pr: 3290
+  ported: true
   source:
     commit: 3a061790136d13594ec10c7c90d202335ac5d854
     repo: leanprover-community/mathlib
@@ -6990,8 +6983,8 @@ data.int.gcd:
   mathlib4_pr: 1183
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3259
@@ -7032,8 +7025,8 @@ data.int.modeq:
   mathlib4_pr: 1285
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3259
@@ -8018,8 +8011,8 @@ data.nat.modeq:
   mathlib4_pr: 1274
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3259
@@ -8067,8 +8060,8 @@ data.nat.order.lemmas:
   mathlib4_pr: 927
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3259
@@ -9544,8 +9537,8 @@ data.zmod.basic:
   mathlib4_pr: 2870
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3259
@@ -13395,14 +13388,9 @@ ring_theory.principal_ideal_domain:
     commit: 6010cf523816335f7bae7f8584cb2edaace73940
     repo: leanprover-community/mathlib
 ring_theory.quotient_nilpotent:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/QuotientNilpotent.lean
   mathlib4_pr: 3293
-  ported: false
+  ported: true
   source:
     commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
     repo: leanprover-community/mathlib

@@ -923,7 +923,7 @@ category_theory.groupoid.basic: Yes mathlib4#2335 740acc0e6f9adf4423f92a485d0456
 category_theory.groupoid.free_groupoid: 'No'
 category_theory.groupoid.subgroupoid: 'No'
 category_theory.groupoid.vertex_group: Yes mathlib4#2609 47b51515e69f59bca5cf34ef456e6000fe205a69
-category_theory.idempotents.basic: No mathlib4#3301 3a061790136d13594ec10c7c90d202335ac5d854
+category_theory.idempotents.basic: Yes mathlib4#3290 3a061790136d13594ec10c7c90d202335ac5d854
 category_theory.idempotents.biproducts: 'No'
 category_theory.idempotents.functor_categories: No mathlib4#3301 31019c2504b17f85af7e0577585fad996935a317
 category_theory.idempotents.functor_extension: No mathlib4#3300 5f68029a863bdf76029fa0f7a519e6163c14152e
@@ -2666,7 +2666,7 @@ ring_theory.power_series.basic: 'No'
 ring_theory.power_series.well_known: 'No'
 ring_theory.prime: Yes mathlib4#1646 008205aa645b3f194c1da47025c5f110c8406eab
 ring_theory.principal_ideal_domain: Yes mathlib4#3012 6010cf523816335f7bae7f8584cb2edaace73940
-ring_theory.quotient_nilpotent: No mathlib4#3293 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
+ring_theory.quotient_nilpotent: Yes mathlib4#3293 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 ring_theory.quotient_noetherian: 'No'
 ring_theory.rees_algebra: Yes mathlib4#3252 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.ring_hom.finite: 'No'
