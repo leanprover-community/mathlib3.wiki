@@ -4045,14 +4045,9 @@ category_theory.idempotents.basic:
 category_theory.idempotents.biproducts:
   ported: false
 category_theory.idempotents.functor_categories:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Idempotents/FunctorCategories.lean
   mathlib4_pr: 3301
-  ported: false
+  ported: true
   source:
     commit: 31019c2504b17f85af7e0577585fad996935a317
     repo: leanprover-community/mathlib
@@ -14142,7 +14137,17 @@ topology.algebra.uniform_field:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 topology.algebra.uniform_filter_basis:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Algebra/UniformFilterBasis.lean
+  mathlib4_pr: 3310
   ported: false
+  source:
+    commit: 531db2ef0fdddf8b3c8dcdcd87138fe969e1a81a
+    repo: leanprover-community/mathlib
 topology.algebra.uniform_group:
   mathlib4_file: Mathlib/Topology/Algebra/UniformGroup.lean
   mathlib4_pr: 2480

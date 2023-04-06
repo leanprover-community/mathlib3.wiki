@@ -925,7 +925,7 @@ category_theory.groupoid.subgroupoid: 'No'
 category_theory.groupoid.vertex_group: Yes mathlib4#2609 47b51515e69f59bca5cf34ef456e6000fe205a69
 category_theory.idempotents.basic: Yes mathlib4#3290 3a061790136d13594ec10c7c90d202335ac5d854
 category_theory.idempotents.biproducts: 'No'
-category_theory.idempotents.functor_categories: No mathlib4#3301 31019c2504b17f85af7e0577585fad996935a317
+category_theory.idempotents.functor_categories: Yes mathlib4#3301 31019c2504b17f85af7e0577585fad996935a317
 category_theory.idempotents.functor_extension: Yes mathlib4#3300 5f68029a863bdf76029fa0f7a519e6163c14152e
 category_theory.idempotents.homological_complex: 'No'
 category_theory.idempotents.karoubi: Yes mathlib4#3291 200eda15d8ff5669854ff6bcc10aaf37cb70498f
@@ -2810,7 +2810,7 @@ topology.algebra.star: Yes mathlib4#2094 4c19a16e4b705bf135cf9a80ac18fcc99c43851
 topology.algebra.star_subalgebra: 'No'
 topology.algebra.uniform_convergence: 'No'
 topology.algebra.uniform_field: No mathlib4#3049 f2ce6086713c78a7f880485f7917ea547a215982
-topology.algebra.uniform_filter_basis: 'No'
+topology.algebra.uniform_filter_basis: No mathlib4#3310 531db2ef0fdddf8b3c8dcdcd87138fe969e1a81a
 topology.algebra.uniform_group: Yes mathlib4#2480 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.algebra.uniform_mul_action: Yes mathlib4#2499 70fd9563a21e7b963887c9360bd29b2393e6225a
 topology.algebra.uniform_ring: Yes mathlib4#2789 9a59dcb7a2d06bf55da57b9030169219980660cd
