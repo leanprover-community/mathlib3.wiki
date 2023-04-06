@@ -11774,8 +11774,8 @@ order.antisymmetrization:
   mathlib4_pr: 876
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3207
@@ -12544,8 +12544,8 @@ order.rel_iso.basic:
   mathlib4_pr: 772
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3207
@@ -13665,10 +13665,10 @@ set_theory.surreal.dyadic:
   ported: false
 set_theory.zfc.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/SetTheory/Zfc/Basic.lean
   mathlib4_pr: 3165
   ported: false
@@ -13762,8 +13762,8 @@ topology.algebra.group.basic:
   mathlib4_pr: 2267
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3304
@@ -13797,8 +13797,8 @@ topology.algebra.infinite_sum.basic:
   mathlib4_pr: 2500
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3304
