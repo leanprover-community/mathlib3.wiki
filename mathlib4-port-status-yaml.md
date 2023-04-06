@@ -13184,7 +13184,17 @@ ring_theory.principal_ideal_domain:
     commit: 6010cf523816335f7bae7f8584cb2edaace73940
     repo: leanprover-community/mathlib
 ring_theory.quotient_nilpotent:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/QuotientNilpotent.lean
+  mathlib4_pr: 3293
   ported: false
+  source:
+    commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
+    repo: leanprover-community/mathlib
 ring_theory.quotient_noetherian:
   ported: false
 ring_theory.rees_algebra:
