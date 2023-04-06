@@ -2307,6 +2307,14 @@ algebra.ring.divisibility:
     - color: D4C5F9
       name: mathlib3-pair
     num: 3259
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3303
   ported: true
   source:
     commit: f1a2caaf51ef593799107fe9a8d5e411599f3996
