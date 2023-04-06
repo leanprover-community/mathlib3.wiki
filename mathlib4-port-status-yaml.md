@@ -2675,8 +2675,6 @@ algebraic_topology.simplex_category:
     repo: leanprover-community/mathlib
 algebraic_topology.simplicial_object:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicTopology/SimplicialObject.lean
