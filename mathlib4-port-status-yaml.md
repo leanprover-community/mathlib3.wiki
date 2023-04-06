@@ -3968,12 +3968,14 @@ category_theory.groupoid.vertex_group:
     repo: leanprover-community/mathlib
 category_theory.idempotents.basic:
   labels:
+  - color: e899cd
+    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Idempotents/Basic.lean
-  mathlib4_pr: 3291
+  mathlib4_pr: 3298
   ported: false
   source:
     commit: 3a061790136d13594ec10c7c90d202335ac5d854
@@ -3988,12 +3990,14 @@ category_theory.idempotents.homological_complex:
   ported: false
 category_theory.idempotents.karoubi:
   labels:
+  - color: e899cd
+    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Idempotents/Karoubi.lean
-  mathlib4_pr: 3291
+  mathlib4_pr: 3298
   ported: false
   source:
     commit: 200eda15d8ff5669854ff6bcc10aaf37cb70498f
@@ -4002,6 +4006,8 @@ category_theory.idempotents.karoubi_karoubi:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Idempotents/KaroubiKaroubi.lean
