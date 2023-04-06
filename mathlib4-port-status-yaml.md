@@ -13396,10 +13396,10 @@ ring_theory.principal_ideal_domain:
     repo: leanprover-community/mathlib
 ring_theory.quotient_nilpotent:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/QuotientNilpotent.lean
   mathlib4_pr: 3293
   ported: false
