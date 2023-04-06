@@ -2668,20 +2668,18 @@ algebraic_topology.nerve:
   ported: false
 algebraic_topology.simplex_category:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicTopology/SimplexCategory.lean
-  mathlib4_pr: 3286
+  mathlib4_pr: 3302
   ported: false
   source:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
     repo: leanprover-community/mathlib
 algebraic_topology.simplicial_object:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
@@ -13934,10 +13932,10 @@ topology.algebra.module.finite_dimension:
   ported: false
 topology.algebra.module.linear_pmap:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Algebra/Module/LinearPMap.lean
   mathlib4_pr: 3297
   ported: false

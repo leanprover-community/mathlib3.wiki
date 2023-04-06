@@ -523,7 +523,7 @@ algebraic_topology.fundamental_groupoid.product: 'No'
 algebraic_topology.fundamental_groupoid.punit: 'No'
 algebraic_topology.fundamental_groupoid.simply_connected: 'No'
 algebraic_topology.nerve: 'No'
-algebraic_topology.simplex_category: No mathlib4#3286 e8ac6315bcfcbaf2d19a046719c3b553206dac75
+algebraic_topology.simplex_category: No mathlib4#3302 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 algebraic_topology.simplicial_object: No mathlib4#3302 5ed51dc37c6b891b79314ee11a50adc2b1df6fd6
 algebraic_topology.simplicial_set: 'No'
 algebraic_topology.split_simplicial_object: 'No'
