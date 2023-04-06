@@ -636,8 +636,6 @@ algebra.divisibility.basic:
   - labels:
     - color: ffee44
       name: awaiting-review
-    - color: f99094
-      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
@@ -670,8 +668,6 @@ algebra.euclidean_domain.basic:
   - labels:
     - color: ffee44
       name: awaiting-review
-    - color: f99094
-      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
@@ -944,8 +940,6 @@ algebra.group.units:
   - labels:
     - color: ffee44
       name: awaiting-review
-    - color: f99094
-      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
@@ -1046,8 +1040,6 @@ algebra.group_with_zero.basic:
   - labels:
     - color: ffee44
       name: awaiting-review
-    - color: f99094
-      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
@@ -1078,8 +1070,6 @@ algebra.group_with_zero.divisibility:
   - labels:
     - color: ffee44
       name: awaiting-review
-    - color: f99094
-      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
@@ -1117,8 +1107,6 @@ algebra.group_with_zero.units.basic:
   - labels:
     - color: ffee44
       name: awaiting-review
-    - color: f99094
-      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
@@ -1866,8 +1854,6 @@ algebra.order.monoid.canonical.defs:
   - labels:
     - color: ffee44
       name: awaiting-review
-    - color: f99094
-      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
@@ -2307,8 +2293,6 @@ algebra.ring.divisibility:
   - labels:
     - color: ffee44
       name: awaiting-review
-    - color: f99094
-      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
@@ -6925,8 +6909,6 @@ data.int.dvd.basic:
   - labels:
     - color: ffee44
       name: awaiting-review
-    - color: f99094
-      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
@@ -6943,8 +6925,6 @@ data.int.dvd.pow:
   - labels:
     - color: ffee44
       name: awaiting-review
-    - color: f99094
-      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
@@ -7010,8 +6990,6 @@ data.int.order.basic:
   - labels:
     - color: ffee44
       name: awaiting-review
-    - color: f99094
-      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
@@ -7926,8 +7904,6 @@ data.nat.gcd.basic:
   - labels:
     - color: ffee44
       name: awaiting-review
-    - color: f99094
-      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
@@ -8005,8 +7981,6 @@ data.nat.order.basic:
   - labels:
     - color: ffee44
       name: awaiting-review
-    - color: f99094
-      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
@@ -8023,8 +7997,6 @@ data.nat.order.lemmas:
   - labels:
     - color: ffee44
       name: awaiting-review
-    - color: f99094
-      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
@@ -10082,8 +10054,6 @@ group_theory.perm.cycle.basic:
   - labels:
     - color: ffee44
       name: awaiting-review
-    - color: f99094
-      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
@@ -11566,8 +11536,6 @@ number_theory.divisors:
   - labels:
     - color: ffee44
       name: awaiting-review
-    - color: f99094
-      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
@@ -11746,8 +11714,6 @@ number_theory.pythagorean_triples:
   - labels:
     - color: ffee44
       name: awaiting-review
-    - color: f99094
-      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
@@ -11778,8 +11744,6 @@ number_theory.zsqrtd.basic:
   - labels:
     - color: ffee44
       name: awaiting-review
-    - color: f99094
-      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
@@ -13151,8 +13115,6 @@ ring_theory.multiplicity:
   - labels:
     - color: ffee44
       name: awaiting-review
-    - color: f99094
-      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
