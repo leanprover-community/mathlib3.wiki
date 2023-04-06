@@ -928,7 +928,7 @@ category_theory.idempotents.biproducts: 'No'
 category_theory.idempotents.functor_categories: No mathlib4#3301 31019c2504b17f85af7e0577585fad996935a317
 category_theory.idempotents.functor_extension: No mathlib4#3300 5f68029a863bdf76029fa0f7a519e6163c14152e
 category_theory.idempotents.homological_complex: 'No'
-category_theory.idempotents.karoubi: No mathlib4#3301 200eda15d8ff5669854ff6bcc10aaf37cb70498f
+category_theory.idempotents.karoubi: Yes mathlib4#3291 200eda15d8ff5669854ff6bcc10aaf37cb70498f
 category_theory.idempotents.karoubi_karoubi: No mathlib4#3298 31019c2504b17f85af7e0577585fad996935a317
 category_theory.idempotents.simplicial_object: 'No'
 category_theory.is_connected: Yes mathlib4#2443 024a4231815538ac739f52d08dd20a55da0d6b23
@@ -2677,7 +2677,7 @@ ring_theory.ring_hom.surjective: 'No'
 ring_theory.ring_hom_properties: 'No'
 ring_theory.ring_invo: Yes mathlib4#1276 ec2dfcae3677bcdc0d8e906831b1d251dfcbc0f1
 ring_theory.roots_of_unity: 'No'
-ring_theory.simple_module: No mathlib4#3267 cce7f68a7eaadadf74c82bbac20721cdc03a1cc1
+ring_theory.simple_module: Yes mathlib4#3267 cce7f68a7eaadadf74c82bbac20721cdc03a1cc1
 ring_theory.subring.basic: Yes mathlib4#1945 feb99064803fd3108e37c18b0f77d0a8344677a3
 ring_theory.subring.pointwise: Yes mathlib4#2212 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 ring_theory.subsemiring.basic: Yes mathlib4#1862 feb99064803fd3108e37c18b0f77d0a8344677a3
