@@ -923,12 +923,12 @@ category_theory.groupoid.basic: Yes mathlib4#2335 740acc0e6f9adf4423f92a485d0456
 category_theory.groupoid.free_groupoid: 'No'
 category_theory.groupoid.subgroupoid: 'No'
 category_theory.groupoid.vertex_group: Yes mathlib4#2609 47b51515e69f59bca5cf34ef456e6000fe205a69
-category_theory.idempotents.basic: No mathlib4#3298 3a061790136d13594ec10c7c90d202335ac5d854
+category_theory.idempotents.basic: No mathlib4#3300 3a061790136d13594ec10c7c90d202335ac5d854
 category_theory.idempotents.biproducts: 'No'
 category_theory.idempotents.functor_categories: 'No'
 category_theory.idempotents.functor_extension: No mathlib4#3300 5f68029a863bdf76029fa0f7a519e6163c14152e
 category_theory.idempotents.homological_complex: 'No'
-category_theory.idempotents.karoubi: No mathlib4#3298 200eda15d8ff5669854ff6bcc10aaf37cb70498f
+category_theory.idempotents.karoubi: No mathlib4#3300 200eda15d8ff5669854ff6bcc10aaf37cb70498f
 category_theory.idempotents.karoubi_karoubi: No mathlib4#3298 31019c2504b17f85af7e0577585fad996935a317
 category_theory.idempotents.simplicial_object: 'No'
 category_theory.is_connected: Yes mathlib4#2443 024a4231815538ac739f52d08dd20a55da0d6b23
