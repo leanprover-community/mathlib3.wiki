@@ -11714,6 +11714,8 @@ number_theory.multiplicity:
   ported: false
 number_theory.number_field.basic:
   ported: false
+number_theory.number_field.canonical_embedding:
+  ported: false
 number_theory.number_field.class_number:
   ported: false
 number_theory.number_field.embeddings:
