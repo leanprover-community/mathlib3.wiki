@@ -13196,7 +13196,7 @@ ring_theory.non_unital_subsemiring.basic:
   mathlib4_pr: 1774
   ported: false
   source:
-    commit: 1f0096e6caa61e9c849ec2adbd227e960e9dff58
+    commit: feb99064803fd3108e37c18b0f77d0a8344677a3
     repo: leanprover-community/mathlib
 ring_theory.non_zero_divisors:
   mathlib4_file: Mathlib/RingTheory/NonZeroDivisors.lean
