@@ -14615,7 +14615,17 @@ topology.metric_space.antilipschitz:
     commit: 97f079b7e89566de3a1143f887713667328c38ba
     repo: leanprover-community/mathlib
 topology.metric_space.baire:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/MetricSpace/Baire.lean
+  mathlib4_pr: 3315
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.metric_space.basic:
   mathlib4_file: Mathlib/Topology/MetricSpace/Basic.lean
   mathlib4_pr: 2425
