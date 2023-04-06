@@ -8843,7 +8843,17 @@ data.real.basic:
     commit: 7c523cb78f4153682c2929e3006c863bfef463d0
     repo: leanprover-community/mathlib
 data.real.cardinality:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Real/Cardinality.lean
+  mathlib4_pr: 3312
   ported: false
+  source:
+    commit: 7e7aaccf9b0182576cabdde36cf1b5ad3585b70d
+    repo: leanprover-community/mathlib
 data.real.cau_seq:
   mathlib4_file: Mathlib/Data/Real/CauSeq.lean
   mathlib4_pr: 1124
@@ -13384,7 +13394,12 @@ ring_theory.quotient_nilpotent:
     commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
     repo: leanprover-community/mathlib
 ring_theory.quotient_noetherian:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/QuotientNoetherian.lean
+  mathlib4_pr: 3308
+  ported: true
+  source:
+    commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
+    repo: leanprover-community/mathlib
 ring_theory.rees_algebra:
   mathlib4_file: Mathlib/RingTheory/ReesAlgebra.lean
   mathlib4_pr: 3252

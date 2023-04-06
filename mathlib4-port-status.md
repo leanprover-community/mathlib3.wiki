@@ -1692,7 +1692,7 @@ data.rbtree.insert: No WIP @digama0
 data.rbtree.main: No WIP @digama0
 data.rbtree.min_max: No WIP @digama0
 data.real.basic: Yes mathlib4#1514 7c523cb78f4153682c2929e3006c863bfef463d0
-data.real.cardinality: 'No'
+data.real.cardinality: No mathlib4#3312 7e7aaccf9b0182576cabdde36cf1b5ad3585b70d
 data.real.cau_seq: Yes mathlib4#1124 9116dd6709f303dcf781632e15fdef382b0fc579
 data.real.cau_seq_completion: Yes mathlib4#1440 cf4c49c445991489058260d75dae0ff2b1abca28
 data.real.conjugate_exponents: Yes mathlib4#2411 2196ab363eb097c008d4497125e0dde23fb36db2
@@ -2668,7 +2668,7 @@ ring_theory.power_series.well_known: 'No'
 ring_theory.prime: Yes mathlib4#1646 008205aa645b3f194c1da47025c5f110c8406eab
 ring_theory.principal_ideal_domain: Yes mathlib4#3012 6010cf523816335f7bae7f8584cb2edaace73940
 ring_theory.quotient_nilpotent: Yes mathlib4#3293 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
-ring_theory.quotient_noetherian: 'No'
+ring_theory.quotient_noetherian: Yes mathlib4#3308 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 ring_theory.rees_algebra: Yes mathlib4#3252 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.ring_hom.finite: 'No'
 ring_theory.ring_hom.finite_type: 'No'
