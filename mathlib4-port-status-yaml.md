@@ -445,6 +445,8 @@ algebra.char_p.basic:
   mathlib4_pr: 2845
   mathlib4_sync_prs:
   - labels:
+    - color: e899cd
+      name: WIP
     - color: bfd4f2
       name: delegated
     - color: D4C5F9
@@ -824,6 +826,8 @@ algebra.group.basic:
   mathlib4_pr: 4
   mathlib4_sync_prs:
   - labels:
+    - color: e899cd
+      name: WIP
     - color: bfd4f2
       name: delegated
     - color: D4C5F9
@@ -2305,6 +2309,8 @@ algebra.ring.divisibility:
   mathlib4_pr: 864
   mathlib4_sync_prs:
   - labels:
+    - color: e899cd
+      name: WIP
     - color: bfd4f2
       name: delegated
     - color: D4C5F9
@@ -6976,6 +6982,8 @@ data.int.gcd:
   mathlib4_pr: 1183
   mathlib4_sync_prs:
   - labels:
+    - color: e899cd
+      name: WIP
     - color: bfd4f2
       name: delegated
     - color: D4C5F9
@@ -7018,6 +7026,8 @@ data.int.modeq:
   mathlib4_pr: 1285
   mathlib4_sync_prs:
   - labels:
+    - color: e899cd
+      name: WIP
     - color: bfd4f2
       name: delegated
     - color: D4C5F9
@@ -8011,6 +8021,8 @@ data.nat.modeq:
   mathlib4_pr: 1274
   mathlib4_sync_prs:
   - labels:
+    - color: e899cd
+      name: WIP
     - color: bfd4f2
       name: delegated
     - color: D4C5F9
@@ -8060,6 +8072,8 @@ data.nat.order.lemmas:
   mathlib4_pr: 927
   mathlib4_sync_prs:
   - labels:
+    - color: e899cd
+      name: WIP
     - color: bfd4f2
       name: delegated
     - color: D4C5F9
@@ -8977,10 +8991,10 @@ data.seq.seq:
   comment:
     message: merge mathlib#18284 first
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Data/Seq/Seq.lean
   mathlib4_pr: 3187
   ported: false
@@ -9537,6 +9551,8 @@ data.zmod.basic:
   mathlib4_pr: 2870
   mathlib4_sync_prs:
   - labels:
+    - color: e899cd
+      name: WIP
     - color: bfd4f2
       name: delegated
     - color: D4C5F9
