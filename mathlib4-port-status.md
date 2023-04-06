@@ -2039,7 +2039,7 @@ linear_algebra.exterior_algebra.of_alternating: 'No'
 linear_algebra.finite_dimensional: 'No'
 linear_algebra.finrank: 'No'
 linear_algebra.finsupp: Yes mathlib4#2277 3dec44d0b621a174c56e994da4aae15ba60110a2
-linear_algebra.finsupp_vector_space: 'No'
+linear_algebra.finsupp_vector_space: No mathlib4#3294 59628387770d82eb6f6dd7b7107308aa2509ec95
 linear_algebra.free_algebra: 'No'
 linear_algebra.free_module.basic: 'No'
 linear_algebra.free_module.determinant: 'No'
@@ -2117,7 +2117,7 @@ linear_algebra.ray: Yes mathlib4#2468 0f6670b8af2dff699de1c0b4b49039b31bc13c46
 linear_algebra.sesquilinear_form: Yes mathlib4#2607 87c54600fe3cdc7d32ff5b50873ac724d86aef8d
 linear_algebra.smodeq: Yes mathlib4#2788 146d3d1fa59c091fedaad8a4afa09d6802886d24
 linear_algebra.span: Yes mathlib4#2248 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
-linear_algebra.std_basis: No mathlib4#3264 f2edd790f6c6e1d660515f76768f63cb717434d7
+linear_algebra.std_basis: No mathlib4#3294 f2edd790f6c6e1d660515f76768f63cb717434d7
 linear_algebra.symplectic_group: 'No'
 linear_algebra.tensor_algebra.basic: 'No'
 linear_algebra.tensor_algebra.grading: 'No'

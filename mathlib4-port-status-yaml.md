@@ -10496,7 +10496,19 @@ linear_algebra.finsupp:
     commit: 3dec44d0b621a174c56e994da4aae15ba60110a2
     repo: leanprover-community/mathlib
 linear_algebra.finsupp_vector_space:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/FinsuppVectorSpace.lean
+  mathlib4_pr: 3294
   ported: false
+  source:
+    commit: 59628387770d82eb6f6dd7b7107308aa2509ec95
+    repo: leanprover-community/mathlib
 linear_algebra.free_algebra:
   ported: false
 linear_algebra.free_module.basic:
@@ -10755,12 +10767,14 @@ linear_algebra.span:
     repo: leanprover-community/mathlib
 linear_algebra.std_basis:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: e899cd
+    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/StdBasis.lean
-  mathlib4_pr: 3264
+  mathlib4_pr: 3294
   ported: false
   source:
     commit: f2edd790f6c6e1d660515f76768f63cb717434d7
