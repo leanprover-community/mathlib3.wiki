@@ -926,7 +926,7 @@ category_theory.groupoid.vertex_group: Yes mathlib4#2609 47b51515e69f59bca5cf34e
 category_theory.idempotents.basic: Yes mathlib4#3290 3a061790136d13594ec10c7c90d202335ac5d854
 category_theory.idempotents.biproducts: 'No'
 category_theory.idempotents.functor_categories: No mathlib4#3301 31019c2504b17f85af7e0577585fad996935a317
-category_theory.idempotents.functor_extension: No mathlib4#3300 5f68029a863bdf76029fa0f7a519e6163c14152e
+category_theory.idempotents.functor_extension: Yes mathlib4#3300 5f68029a863bdf76029fa0f7a519e6163c14152e
 category_theory.idempotents.homological_complex: 'No'
 category_theory.idempotents.karoubi: Yes mathlib4#3291 200eda15d8ff5669854ff6bcc10aaf37cb70498f
 category_theory.idempotents.karoubi_karoubi: No mathlib4#3298 31019c2504b17f85af7e0577585fad996935a317
@@ -1032,7 +1032,7 @@ category_theory.localization.opposite: Yes mathlib4#2949 8efef279998820353694feb
 category_theory.localization.predicate: Yes mathlib4#2930 8efef279998820353694feb6ff5631ed0d309ecc
 category_theory.monad.adjunction: 'No'
 category_theory.monad.algebra: 'No'
-category_theory.monad.basic: Yes mathlib4#2969 1995c7bbdbb0adb1b6d5acdc654f6cf46ed96cfa
+category_theory.monad.basic: Yes mathlib4#2969 9c6816cab5872990d450d2c2e7832176167b1c07
 category_theory.monad.coequalizer: 'No'
 category_theory.monad.equiv_mon: 'No'
 category_theory.monad.kleisli: Yes mathlib4#3209 545f0fb9837ce297da8eae0fec799d70191e97d4
@@ -1269,7 +1269,7 @@ data.W.constructions: Yes mathlib4#1961 861a26926586cd46ff80264d121cdb6fa0e35cc1
 data.analysis.filter: Yes mathlib4#1918 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.analysis.topology: Yes mathlib4#2399 55d771df074d0dd020139ee1cd4b95521422df9f
 data.array.lemmas: No mathlib4#2194 dde670c9a3f503647fd5bfdf1037bad526d3397a
-data.bitvec.basic: No mathlib4#2179 d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
+data.bitvec.basic: No mathlib4#2179 008af8bb14b3ebef7e04ec3b0d63b947dee4d26a
 data.bitvec.core: Yes mathlib4#1731 1126441d6bccf98c81214a0780c73d499f6721fe
 data.bool.all_any: Yes mathlib4#1357 5a3e819569b0f12cbec59d740a2613018e7b8eec
 data.bool.basic: Yes mathlib4#534 c4658a649d216f57e99621708b09dcb3dcccbd23
@@ -2776,7 +2776,7 @@ topology.algebra.module.finite_dimension: 'No'
 topology.algebra.module.linear_pmap: Yes mathlib4#3297 f2ce6086713c78a7f880485f7917ea547a215982
 topology.algebra.module.locally_convex: 'No'
 topology.algebra.module.multilinear: 'No'
-topology.algebra.module.simple: 'No'
+topology.algebra.module.simple: No mathlib4#3307 f430769b562e0cedef59ee1ed968d67e0e0c86ba
 topology.algebra.module.strong_topology: 'No'
 topology.algebra.module.weak_dual: 'No'
 topology.algebra.monoid: Yes mathlib4#2245 6efec6bb9fcaed3cf1baaddb2eaadd8a2a06679c

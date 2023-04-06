@@ -4057,14 +4057,9 @@ category_theory.idempotents.functor_categories:
     commit: 31019c2504b17f85af7e0577585fad996935a317
     repo: leanprover-community/mathlib
 category_theory.idempotents.functor_extension:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Idempotents/FunctorExtension.lean
   mathlib4_pr: 3300
-  ported: false
+  ported: true
   source:
     commit: 5f68029a863bdf76029fa0f7a519e6163c14152e
     repo: leanprover-community/mathlib
@@ -4762,7 +4757,7 @@ category_theory.monad.basic:
   mathlib4_pr: 2969
   ported: true
   source:
-    commit: 1995c7bbdbb0adb1b6d5acdc654f6cf46ed96cfa
+    commit: 9c6816cab5872990d450d2c2e7832176167b1c07
     repo: leanprover-community/mathlib
 category_theory.monad.coequalizer:
   ported: false
@@ -6007,7 +6002,7 @@ data.bitvec.basic:
   mathlib4_pr: 2179
   ported: false
   source:
-    commit: d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
+    commit: 008af8bb14b3ebef7e04ec3b0d63b947dee4d26a
     repo: leanprover-community/mathlib
 data.bitvec.core:
   mathlib4_file: Mathlib/Data/Bitvec/Core.lean
@@ -13926,7 +13921,17 @@ topology.algebra.module.locally_convex:
 topology.algebra.module.multilinear:
   ported: false
 topology.algebra.module.simple:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Algebra/Module/Simple.lean
+  mathlib4_pr: 3307
   ported: false
+  source:
+    commit: f430769b562e0cedef59ee1ed968d67e0e0c86ba
+    repo: leanprover-community/mathlib
 topology.algebra.module.strong_topology:
   ported: false
 topology.algebra.module.weak_dual:
