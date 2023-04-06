@@ -7129,7 +7129,7 @@ data.list.defs:
   mathlib4_pr: 112
   ported: true
   source:
-    commit: 1fc36cc9c8264e6e81253f88be7fb2cb6c92d76a
+    commit: d2d8742b0c21426362a9dacebc6005db895ca963
     repo: leanprover-community/mathlib
 data.list.destutter:
   mathlib4_file: Mathlib/Data/List/Destutter.lean
