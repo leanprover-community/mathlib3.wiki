@@ -2667,14 +2667,9 @@ algebraic_topology.fundamental_groupoid.simply_connected:
 algebraic_topology.nerve:
   ported: false
 algebraic_topology.simplex_category:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicTopology/SimplexCategory.lean
-  mathlib4_pr: 3302
-  ported: false
+  mathlib4_pr: 3286
+  ported: true
   source:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
     repo: leanprover-community/mathlib
