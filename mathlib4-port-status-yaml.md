@@ -449,8 +449,6 @@ algebra.char_p.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3259
   ported: true
   source:
@@ -812,8 +810,6 @@ algebra.group.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3259
   ported: true
   source:
@@ -2250,8 +2246,6 @@ algebra.ring.divisibility:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3259
   ported: true
   source:
@@ -6875,8 +6869,6 @@ data.int.gcd:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3259
   ported: true
   source:
@@ -6919,8 +6911,6 @@ data.int.modeq:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3259
   ported: true
   source:
@@ -7889,8 +7879,6 @@ data.nat.modeq:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3259
   ported: true
   source:
@@ -7931,8 +7919,6 @@ data.nat.order.lemmas:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3259
   ported: true
   source:
@@ -9402,8 +9388,6 @@ data.zmod.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3259
   ported: true
   source:
