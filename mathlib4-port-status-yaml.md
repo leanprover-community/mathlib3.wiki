@@ -13838,6 +13838,13 @@ topology.algebra.filter_basis:
 topology.algebra.group.basic:
   mathlib4_file: Mathlib/Topology/Algebra/Group/Basic.lean
   mathlib4_pr: 2267
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3304
   ported: true
   source:
     commit: c10e724be91096453ee3db13862b9fb9a992fef2
@@ -13866,6 +13873,13 @@ topology.algebra.group_with_zero:
 topology.algebra.infinite_sum.basic:
   mathlib4_file: Mathlib/Topology/Algebra/InfiniteSum/Basic.lean
   mathlib4_pr: 2500
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3304
   ported: true
   source:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
