@@ -2675,10 +2675,10 @@ algebraic_topology.simplex_category:
     repo: leanprover-community/mathlib
 algebraic_topology.simplicial_object:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/AlgebraicTopology/SimplicialObject.lean
   mathlib4_pr: 3302
   ported: false
@@ -9508,10 +9508,10 @@ data.vector.zip:
     repo: leanprover-community/mathlib
 data.vector3:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Vector3.lean
   mathlib4_pr: 1204
   ported: false
