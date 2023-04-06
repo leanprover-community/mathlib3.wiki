@@ -2677,6 +2677,8 @@ algebraic_topology.simplicial_object:
   labels:
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/AlgebraicTopology/SimplicialObject.lean
   mathlib4_pr: 3302
   ported: false
