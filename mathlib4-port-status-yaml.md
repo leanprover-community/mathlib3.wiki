@@ -4051,8 +4051,6 @@ category_theory.idempotents.biproducts:
   ported: false
 category_theory.idempotents.functor_categories:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Idempotents/FunctorCategories.lean
