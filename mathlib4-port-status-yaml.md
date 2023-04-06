@@ -10625,6 +10625,8 @@ linear_algebra.finsupp_vector_space:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/LinearAlgebra/FinsuppVectorSpace.lean
   mathlib4_pr: 3295
   ported: false
@@ -10716,10 +10718,10 @@ linear_algebra.matrix.diagonal:
   ported: false
 linear_algebra.matrix.dot_product:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/DotProduct.lean
   mathlib4_pr: 3311
   ported: false
@@ -10929,6 +10931,8 @@ linear_algebra.tensor_product_basis:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/LinearAlgebra/TensorProductBasis.lean
   mathlib4_pr: 3295
   ported: false
@@ -13381,10 +13385,10 @@ ring_theory.quotient_nilpotent:
     repo: leanprover-community/mathlib
 ring_theory.quotient_noetherian:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/QuotientNoetherian.lean
   mathlib4_pr: 3308
   ported: false
@@ -14134,10 +14138,10 @@ topology.algebra.uniform_field:
     repo: leanprover-community/mathlib
 topology.algebra.uniform_filter_basis:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Algebra/UniformFilterBasis.lean
   mathlib4_pr: 3310
   ported: false
