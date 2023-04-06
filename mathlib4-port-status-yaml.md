@@ -12903,7 +12903,17 @@ ring_theory.euclidean_domain:
 ring_theory.filtration:
   ported: false
 ring_theory.finite_presentation:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/FinitePresentation.lean
+  mathlib4_pr: 3316
   ported: false
+  source:
+    commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
+    repo: leanprover-community/mathlib
 ring_theory.finite_type:
   mathlib4_file: Mathlib/RingTheory/FiniteType.lean
   mathlib4_pr: 3241
