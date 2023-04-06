@@ -13384,7 +13384,17 @@ ring_theory.quotient_nilpotent:
     commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
     repo: leanprover-community/mathlib
 ring_theory.quotient_noetherian:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/QuotientNoetherian.lean
+  mathlib4_pr: 3308
   ported: false
+  source:
+    commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
+    repo: leanprover-community/mathlib
 ring_theory.rees_algebra:
   mathlib4_file: Mathlib/RingTheory/ReesAlgebra.lean
   mathlib4_pr: 3252
@@ -13915,10 +13925,10 @@ topology.algebra.module.multilinear:
   ported: false
 topology.algebra.module.simple:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Algebra/Module/Simple.lean
   mathlib4_pr: 3307
   ported: false
