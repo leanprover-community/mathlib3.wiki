@@ -926,7 +926,7 @@ category_theory.groupoid.vertex_group: Yes mathlib4#2609 47b51515e69f59bca5cf34e
 category_theory.idempotents.basic: No mathlib4#3298 3a061790136d13594ec10c7c90d202335ac5d854
 category_theory.idempotents.biproducts: 'No'
 category_theory.idempotents.functor_categories: 'No'
-category_theory.idempotents.functor_extension: 'No'
+category_theory.idempotents.functor_extension: No mathlib4#3300 5f68029a863bdf76029fa0f7a519e6163c14152e
 category_theory.idempotents.homological_complex: 'No'
 category_theory.idempotents.karoubi: No mathlib4#3298 200eda15d8ff5669854ff6bcc10aaf37cb70498f
 category_theory.idempotents.karoubi_karoubi: No mathlib4#3298 31019c2504b17f85af7e0577585fad996935a317
@@ -2757,7 +2757,7 @@ topology.algebra.continuous_affine_map: No mathlib4#3277 bd1fc183335ea95a9519a16
 topology.algebra.continuous_monoid_hom: 'No'
 topology.algebra.equicontinuity: 'No'
 topology.algebra.field: Yes mathlib4#2617 c10e724be91096453ee3db13862b9fb9a992fef2
-topology.algebra.filter_basis: No mathlib4#3279 f2ce6086713c78a7f880485f7917ea547a215982
+topology.algebra.filter_basis: Yes mathlib4#3279 f2ce6086713c78a7f880485f7917ea547a215982
 topology.algebra.group.basic: Yes mathlib4#2267 c10e724be91096453ee3db13862b9fb9a992fef2
 topology.algebra.group.compact: Yes mathlib4#2420 f2ce6086713c78a7f880485f7917ea547a215982
 topology.algebra.group_completion: Yes mathlib4#2637 a148d797a1094ab554ad4183a4ad6f130358ef64

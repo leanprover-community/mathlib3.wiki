@@ -3968,8 +3968,6 @@ category_theory.groupoid.vertex_group:
     repo: leanprover-community/mathlib
 category_theory.idempotents.basic:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
@@ -3985,13 +3983,21 @@ category_theory.idempotents.biproducts:
 category_theory.idempotents.functor_categories:
   ported: false
 category_theory.idempotents.functor_extension:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Idempotents/FunctorExtension.lean
+  mathlib4_pr: 3300
   ported: false
+  source:
+    commit: 5f68029a863bdf76029fa0f7a519e6163c14152e
+    repo: leanprover-community/mathlib
 category_theory.idempotents.homological_complex:
   ported: false
 category_theory.idempotents.karoubi:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
@@ -4004,8 +4010,6 @@ category_theory.idempotents.karoubi:
     repo: leanprover-community/mathlib
 category_theory.idempotents.karoubi_karoubi:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
@@ -13638,14 +13642,9 @@ topology.algebra.field:
     commit: c10e724be91096453ee3db13862b9fb9a992fef2
     repo: leanprover-community/mathlib
 topology.algebra.filter_basis:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Topology/Algebra/FilterBasis.lean
   mathlib4_pr: 3279
-  ported: false
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
