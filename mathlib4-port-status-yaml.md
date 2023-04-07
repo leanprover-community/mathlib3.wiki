@@ -13437,10 +13437,10 @@ ring_theory.valuation.integral:
   ported: false
 ring_theory.valuation.quotient:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Valuation/Quotient.lean
   mathlib4_pr: 3322
   ported: false
@@ -14063,10 +14063,10 @@ topology.algebra.star:
     repo: leanprover-community/mathlib
 topology.algebra.star_subalgebra:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Algebra/StarSubalgebra.lean
   mathlib4_pr: 3319
   ported: false
