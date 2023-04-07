@@ -1490,7 +1490,7 @@ data.matrix.dual_number: Yes mathlib4#3239 eb0cb4511aaef0da2462207b67358a0e1fe1e
 data.matrix.hadamard: Yes mathlib4#3238 3e068ece210655b7b9a9477c3aff38a492400aa1
 data.matrix.kronecker: 'No'
 data.matrix.notation: No Needs the ToLevel construction in mathlib4#3215
-data.matrix.pequiv: No mathlib4#3234 3e068ece210655b7b9a9477c3aff38a492400aa1
+data.matrix.pequiv: Yes mathlib4#3234 3e068ece210655b7b9a9477c3aff38a492400aa1
 data.matrix.rank: 'No'
 data.matrix.reflection: 'No'
 data.mllist: Yes mathlib4#2945 8f6fd1b69096c6a587f745d354306c0d46396915 probably not
@@ -1548,7 +1548,7 @@ data.nat.choose.central: Yes mathlib4#2140 0a0ec35061ed9960bf0e7ffb0335f44447b58
   depends on the decide! tactic
 data.nat.choose.dvd: Yes mathlib4#1221 966e0cf0685c9cedf8a3283ac69eef4d5f2eaca2
 data.nat.choose.factorization: Yes mathlib4#3158 dc9db541168768af03fe228703e758e649afdbfc
-data.nat.choose.multinomial: No mathlib4#2361 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
+data.nat.choose.multinomial: Yes mathlib4#2361 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 data.nat.choose.sum: Yes mathlib4#2121 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 data.nat.choose.vandermonde: Yes mathlib4#2766 d6814c584384ddf2825ff038e868451a7c956f31
 data.nat.count: Yes mathlib4#2209 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
@@ -2041,7 +2041,7 @@ linear_algebra.finrank: 'No'
 linear_algebra.finsupp: Yes mathlib4#2277 3dec44d0b621a174c56e994da4aae15ba60110a2
 linear_algebra.finsupp_vector_space: Yes mathlib4#3294 59628387770d82eb6f6dd7b7107308aa2509ec95
 linear_algebra.free_algebra: 'No'
-linear_algebra.free_module.basic: No mathlib4#3317 4e7e7009099d4a88a750de710909b95487bf0124
+linear_algebra.free_module.basic: Yes mathlib4#3317 4e7e7009099d4a88a750de710909b95487bf0124
 linear_algebra.free_module.determinant: 'No'
 linear_algebra.free_module.finite.basic: 'No'
 linear_algebra.free_module.finite.matrix: 'No'
@@ -2916,7 +2916,7 @@ topology.metric_space.gluing: Yes mathlib4#2711 e1a7bdeb4fd826b7e71d130d34988f0a
 topology.metric_space.gromov_hausdorff: 'No'
 topology.metric_space.gromov_hausdorff_realized: 'No'
 topology.metric_space.hausdorff_dimension: 'No'
-topology.metric_space.hausdorff_distance: No mathlib4#3313 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
+topology.metric_space.hausdorff_distance: Yes mathlib4#3313 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
 topology.metric_space.holder: 'No'
 topology.metric_space.infsep: Yes mathlib4#2613 5316314b553dcf8c6716541851517c1a9715e22b
 topology.metric_space.isometric_smul: Yes mathlib4#2675 832a8ba8f10f11fea99367c469ff802e69a5b8ec

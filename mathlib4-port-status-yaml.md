@@ -7431,14 +7431,9 @@ data.matrix.notation:
     message: Needs the ToLevel construction in mathlib4#3215
   ported: false
 data.matrix.pequiv:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Matrix/PEquiv.lean
   mathlib4_pr: 3234
-  ported: false
+  ported: true
   source:
     commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
     repo: leanprover-community/mathlib
@@ -7802,14 +7797,9 @@ data.nat.choose.factorization:
     commit: dc9db541168768af03fe228703e758e649afdbfc
     repo: leanprover-community/mathlib
 data.nat.choose.multinomial:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Nat/Choose/Multinomial.lean
   mathlib4_pr: 2361
-  ported: false
+  ported: true
   source:
     commit: 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
     repo: leanprover-community/mathlib
@@ -10580,14 +10570,9 @@ linear_algebra.finsupp_vector_space:
 linear_algebra.free_algebra:
   ported: false
 linear_algebra.free_module.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/FreeModule/Basic.lean
   mathlib4_pr: 3317
-  ported: false
+  ported: true
   source:
     commit: 4e7e7009099d4a88a750de710909b95487bf0124
     repo: leanprover-community/mathlib
@@ -14663,14 +14648,9 @@ topology.metric_space.gromov_hausdorff_realized:
 topology.metric_space.hausdorff_dimension:
   ported: false
 topology.metric_space.hausdorff_distance:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/MetricSpace/HausdorffDistance.lean
   mathlib4_pr: 3313
-  ported: false
+  ported: true
   source:
     commit: 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
     repo: leanprover-community/mathlib
