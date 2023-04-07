@@ -10750,8 +10750,10 @@ linear_algebra.matrix.zpow:
   ported: false
 linear_algebra.multilinear.basic:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Multilinear/Basic.lean
