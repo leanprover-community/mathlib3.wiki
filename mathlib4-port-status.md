@@ -2097,7 +2097,7 @@ linear_algebra.matrix.zpow: 'No'
 linear_algebra.multilinear.basic: Yes mathlib4#2450 ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
 linear_algebra.multilinear.basis: 'No'
 linear_algebra.multilinear.finite_dimensional: 'No'
-linear_algebra.multilinear.tensor_product: 'No'
+linear_algebra.multilinear.tensor_product: No mathlib4#3328 ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
 linear_algebra.orientation: 'No'
 linear_algebra.pi: Yes mathlib4#2250 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 linear_algebra.pi_tensor_product: 'No'

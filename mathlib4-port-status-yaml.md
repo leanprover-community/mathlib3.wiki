@@ -10752,7 +10752,17 @@ linear_algebra.multilinear.basis:
 linear_algebra.multilinear.finite_dimensional:
   ported: false
 linear_algebra.multilinear.tensor_product:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/Multilinear/TensorProduct.lean
+  mathlib4_pr: 3328
   ported: false
+  source:
+    commit: ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
+    repo: leanprover-community/mathlib
 linear_algebra.orientation:
   ported: false
 linear_algebra.pi:
