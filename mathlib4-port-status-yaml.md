@@ -2980,7 +2980,19 @@ analysis.fourier.poisson_summation:
 analysis.fourier.riemann_lebesgue_lemma:
   ported: false
 analysis.hofer:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Hofer.lean
+  mathlib4_pr: 3321
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.inner_product_space.adjoint:
   ported: false
 analysis.inner_product_space.basic:
