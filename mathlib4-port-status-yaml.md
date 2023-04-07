@@ -9603,6 +9603,15 @@ dynamics.omega_limit:
 dynamics.periodic_pts:
   mathlib4_file: Mathlib/Dynamics/PeriodicPts.lean
   mathlib4_pr: 1887
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3303
   ported: true
   source:
     commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
