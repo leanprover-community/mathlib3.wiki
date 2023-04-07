@@ -2001,7 +2001,9 @@ linear_algebra.affine_space.ordered: Yes mathlib4#3094 78261225eb5cedc61c5c74ecb
 linear_algebra.affine_space.pointwise: Yes mathlib4#3132 e96bdfbd1e8c98a09ff75f7ac6204d142debc840
 linear_algebra.affine_space.restrict: Yes mathlib4#3085 09258fb7f75d741b7eda9fa18d5c869e2135d9f1
 linear_algebra.affine_space.slope: Yes mathlib4#2728 70fd9563a21e7b963887c9360bd29b2393e6225a
-linear_algebra.alternating: 'No'
+linear_algebra.alternating: 'No Consider backporting a fun_like instance first
+
+  '
 linear_algebra.annihilating_polynomial: 'No'
 linear_algebra.basic: Yes mathlib4#1979 b363547b3113d350d053abdf2884e9850a56b205
 linear_algebra.basis: Yes mathlib4#2435 2f4cdce0c2f2f3b8cd58f05d556d03b468e1eb2e

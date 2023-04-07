@@ -10442,6 +10442,10 @@ linear_algebra.affine_space.slope:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 linear_algebra.alternating:
+  comment:
+    message: 'Consider backporting a fun_like instance first
+
+      '
   ported: false
 linear_algebra.annihilating_polynomial:
   ported: false
