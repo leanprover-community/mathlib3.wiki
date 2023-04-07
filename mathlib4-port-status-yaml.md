@@ -12252,7 +12252,7 @@ order.height:
   mathlib4_pr: 2186
   ported: false
   source:
-    commit: dde670c9a3f503647fd5bfdf1037bad526d3397a
+    commit: bf27744463e9620ca4e4ebe951fe83530ae6949b
     repo: leanprover-community/mathlib
 order.heyting.basic:
   mathlib4_file: Mathlib/Order/Heyting/Basic.lean
