@@ -10738,14 +10738,9 @@ linear_algebra.multilinear.basic:
     commit: ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
     repo: leanprover-community/mathlib
 linear_algebra.multilinear.basis:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Multilinear/Basis.lean
   mathlib4_pr: 3330
-  ported: false
+  ported: true
   source:
     commit: ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
     repo: leanprover-community/mathlib
