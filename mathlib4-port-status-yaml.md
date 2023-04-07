@@ -7793,10 +7793,10 @@ data.nat.choose.factorization:
     repo: leanprover-community/mathlib
 data.nat.choose.multinomial:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Nat/Choose/Multinomial.lean
   mathlib4_pr: 2361
   ported: false
