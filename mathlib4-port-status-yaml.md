@@ -10571,10 +10571,10 @@ linear_algebra.finsupp:
     repo: leanprover-community/mathlib
 linear_algebra.finsupp_vector_space:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/FinsuppVectorSpace.lean
@@ -10587,10 +10587,10 @@ linear_algebra.free_algebra:
   ported: false
 linear_algebra.free_module.basic:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/FreeModule/Basic.lean
@@ -10882,10 +10882,10 @@ linear_algebra.tensor_product:
     repo: leanprover-community/mathlib
 linear_algebra.tensor_product_basis:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/TensorProductBasis.lean
