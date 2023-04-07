@@ -7422,10 +7422,10 @@ data.matrix.notation:
   ported: false
 data.matrix.pequiv:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Matrix/PEquiv.lean
   mathlib4_pr: 3234
   ported: false
@@ -10571,10 +10571,10 @@ linear_algebra.free_algebra:
   ported: false
 linear_algebra.free_module.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/FreeModule/Basic.lean
   mathlib4_pr: 3317
   ported: false
@@ -12817,6 +12817,8 @@ ring_theory.chain_of_divisors:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/RingTheory/ChainOfDivisors.lean
   mathlib4_pr: 3056
   ported: false
