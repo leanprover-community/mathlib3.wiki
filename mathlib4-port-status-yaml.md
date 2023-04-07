@@ -3428,7 +3428,17 @@ category_theory.abelian.exact:
 category_theory.abelian.ext:
   ported: false
 category_theory.abelian.functor_category:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Abelian/FunctorCategory.lean
+  mathlib4_pr: 3327
   ported: false
+  source:
+    commit: 8abfb3ba5e211d8376b855dab5d67f9eba9e0774
+    repo: leanprover-community/mathlib
 category_theory.abelian.generator:
   ported: false
 category_theory.abelian.homology:
