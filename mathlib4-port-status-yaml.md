@@ -9452,8 +9452,6 @@ data.vector3:
   labels:
   - color: 006B75
     name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Vector3.lean
   mathlib4_pr: 1204
   ported: false
@@ -10074,14 +10072,9 @@ group_theory.perm.cycle.type:
     commit: 47adfab39a11a072db552f47594bf8ed2cf8a722
     repo: leanprover-community/mathlib
 group_theory.perm.fin:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/GroupTheory/Perm/Fin.lean
   mathlib4_pr: 3288
-  ported: false
+  ported: true
   source:
     commit: 7e1c1263b6a25eb90bf16e80d8f47a657e403c4c
     repo: leanprover-community/mathlib
@@ -11780,6 +11773,8 @@ order.antisymmetrization:
       name: delegated
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 3207
   ported: true
   source:
@@ -12550,6 +12545,8 @@ order.rel_iso.basic:
       name: delegated
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 3207
   ported: true
   source:
