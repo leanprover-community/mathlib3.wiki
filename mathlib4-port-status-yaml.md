@@ -449,8 +449,6 @@ algebra.char_p.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3303
   ported: true
   source:
@@ -647,8 +645,6 @@ algebra.divisibility.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3303
   ported: true
   source:
@@ -679,8 +675,6 @@ algebra.euclidean_domain.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3303
   ported: true
   source:
@@ -951,8 +945,6 @@ algebra.group.units:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3303
   ported: true
   source:
@@ -1051,8 +1043,6 @@ algebra.group_with_zero.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3303
   ported: true
   source:
@@ -1081,8 +1071,6 @@ algebra.group_with_zero.divisibility:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3303
   ported: true
   source:
@@ -1118,8 +1106,6 @@ algebra.group_with_zero.units.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3303
   ported: true
   source:
@@ -1865,8 +1851,6 @@ algebra.order.monoid.canonical.defs:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3303
   ported: true
   source:
@@ -2304,8 +2288,6 @@ algebra.ring.divisibility:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3303
   ported: true
   source:
@@ -6932,8 +6914,6 @@ data.int.dvd.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3303
   ported: true
   source:
@@ -6948,8 +6928,6 @@ data.int.dvd.pow:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3303
   ported: true
   source:
@@ -7013,8 +6991,6 @@ data.int.order.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3303
   ported: true
   source:
@@ -7927,8 +7903,6 @@ data.nat.gcd.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3303
   ported: true
   source:
@@ -8004,8 +7978,6 @@ data.nat.order.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3303
   ported: true
   source:
@@ -8020,8 +7992,6 @@ data.nat.order.lemmas:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3303
   ported: true
   source:
@@ -9618,8 +9588,6 @@ dynamics.periodic_pts:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3303
   ported: true
   source:
@@ -10086,8 +10054,6 @@ group_theory.perm.cycle.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3303
   ported: true
   source:
@@ -11578,8 +11544,6 @@ number_theory.divisors:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3303
   ported: true
   source:
@@ -11756,8 +11720,6 @@ number_theory.pythagorean_triples:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3303
   ported: true
   source:
@@ -11786,8 +11748,6 @@ number_theory.zsqrtd.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3303
   ported: true
   source:
@@ -13167,8 +13127,6 @@ ring_theory.multiplicity:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3303
   ported: true
   source:
