@@ -2262,7 +2262,7 @@ measure_theory.measure.measure_space_def: No mathlib4#3325 146a2eed7ad5887ade571
 measure_theory.measure.mutually_singular: 'No'
 measure_theory.measure.null_measurable: 'No'
 measure_theory.measure.open_pos: 'No'
-measure_theory.measure.outer_measure: No mathlib4#3170 32253a1a1071173b33dc7d6a218cf722c6feb514
+measure_theory.measure.outer_measure: No mathlib4#3325 32253a1a1071173b33dc7d6a218cf722c6feb514
 measure_theory.measure.portmanteau: 'No'
 measure_theory.measure.probability_measure: 'No'
 measure_theory.measure.regular: 'No'
