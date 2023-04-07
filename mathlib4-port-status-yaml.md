@@ -3429,8 +3429,8 @@ category_theory.abelian.ext:
   ported: false
 category_theory.abelian.functor_category:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Abelian/FunctorCategory.lean
@@ -13147,7 +13147,17 @@ ring_theory.multiplicity:
     commit: ceb887ddf3344dab425292e497fa2af91498437c
     repo: leanprover-community/mathlib
 ring_theory.mv_polynomial.basic:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
+  mathlib4_file: Mathlib/RingTheory/MvPolynomial/Basic.lean
+  mathlib4_pr: 3329
   ported: false
+  source:
+    commit: 019ead10c09bb91f49b1b7005d442960b1e0485f
+    repo: leanprover-community/mathlib
 ring_theory.mv_polynomial.homogeneous:
   ported: false
 ring_theory.mv_polynomial.ideal:
