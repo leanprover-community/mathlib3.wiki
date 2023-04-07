@@ -422,7 +422,7 @@ algebra.regular.smul: Yes mathlib4#1154 550b58538991c8977703fdeb7c9d51a5aa27df11
 algebra.ring.add_aut: Yes mathlib4#1284 a437a2499163d85d670479f69f625f461cc5fef9
 algebra.ring.aut: Yes mathlib4#1228 207cfac9fcd06138865b5d04f7091e46d9320432
 algebra.ring.basic: Yes mathlib4#4 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
-algebra.ring.boolean_ring: No mathlib4#2104 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+algebra.ring.boolean_ring: No mathlib4#2104 e8638a0fcaf73e4500469f368ef9494e495099b3
 algebra.ring.commute: Yes mathlib4#759 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 algebra.ring.comp_typeclasses: Yes mathlib4#1226 207cfac9fcd06138865b5d04f7091e46d9320432
 algebra.ring.defs: Yes mathlib4#655 76de8ae01554c3b37d66544866659ff174e66e1f

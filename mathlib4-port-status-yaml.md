@@ -2256,7 +2256,7 @@ algebra.ring.boolean_ring:
   mathlib4_pr: 2104
   ported: false
   source:
-    commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+    commit: e8638a0fcaf73e4500469f368ef9494e495099b3
     repo: leanprover-community/mathlib
 algebra.ring.commute:
   mathlib4_file: Mathlib/Algebra/Ring/Commute.lean
