@@ -1268,7 +1268,7 @@ data.W.cardinal: Yes mathlib4#2465 6eeb941cf39066417a09b1bbc6e74761cadfcb1a
 data.W.constructions: Yes mathlib4#1961 861a26926586cd46ff80264d121cdb6fa0e35cc1
 data.analysis.filter: Yes mathlib4#1918 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.analysis.topology: Yes mathlib4#2399 55d771df074d0dd020139ee1cd4b95521422df9f
-data.array.lemmas: No mathlib4#2194 dde670c9a3f503647fd5bfdf1037bad526d3397a
+data.array.lemmas: No mathlib4#2194 78314d08d707a6338079f00094bbdb90bf11fc41
 data.bitvec.basic: No mathlib4#2179 008af8bb14b3ebef7e04ec3b0d63b947dee4d26a
 data.bitvec.core: Yes mathlib4#1731 1126441d6bccf98c81214a0780c73d499f6721fe
 data.bool.all_any: Yes mathlib4#1357 5a3e819569b0f12cbec59d740a2613018e7b8eec

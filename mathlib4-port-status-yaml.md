@@ -5965,7 +5965,7 @@ data.array.lemmas:
   mathlib4_pr: 2194
   ported: false
   source:
-    commit: dde670c9a3f503647fd5bfdf1037bad526d3397a
+    commit: 78314d08d707a6338079f00094bbdb90bf11fc41
     repo: leanprover-community/mathlib
 data.bitvec.basic:
   labels:
