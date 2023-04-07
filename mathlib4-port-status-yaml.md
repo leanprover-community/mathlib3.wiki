@@ -11362,9 +11362,29 @@ measure_theory.measure.hausdorff:
 measure_theory.measure.lebesgue:
   ported: false
 measure_theory.measure.measure_space:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/MeasureTheory/Measure/MeasureSpace.lean
+  mathlib4_pr: 3324
   ported: false
+  source:
+    commit: 88fcb83fe7996142dfcfe7368d31304a9adc874a
+    repo: leanprover-community/mathlib
 measure_theory.measure.measure_space_def:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/MeasureTheory/Measure/MeasureSpaceDef.lean
+  mathlib4_pr: 3325
   ported: false
+  source:
+    commit: 146a2eed7ad5887ade571e073d0805d2ac618043
+    repo: leanprover-community/mathlib
 measure_theory.measure.mutually_singular:
   ported: false
 measure_theory.measure.null_measurable:
@@ -13436,14 +13456,9 @@ ring_theory.valuation.integers:
 ring_theory.valuation.integral:
   ported: false
 ring_theory.valuation.quotient:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Valuation/Quotient.lean
   mathlib4_pr: 3322
-  ported: false
+  ported: true
   source:
     commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
     repo: leanprover-community/mathlib
