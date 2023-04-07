@@ -2039,7 +2039,7 @@ linear_algebra.exterior_algebra.of_alternating: 'No'
 linear_algebra.finite_dimensional: 'No'
 linear_algebra.finrank: 'No'
 linear_algebra.finsupp: Yes mathlib4#2277 3dec44d0b621a174c56e994da4aae15ba60110a2
-linear_algebra.finsupp_vector_space: No mathlib4#3317 59628387770d82eb6f6dd7b7107308aa2509ec95
+linear_algebra.finsupp_vector_space: Yes mathlib4#3294 59628387770d82eb6f6dd7b7107308aa2509ec95
 linear_algebra.free_algebra: 'No'
 linear_algebra.free_module.basic: No mathlib4#3317 4e7e7009099d4a88a750de710909b95487bf0124
 linear_algebra.free_module.determinant: 'No'

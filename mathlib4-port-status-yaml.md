@@ -10392,10 +10392,10 @@ linear_algebra.affine_space.basis:
   ported: false
 linear_algebra.affine_space.combination:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/Combination.lean
   mathlib4_pr: 3051
   ported: false
@@ -10566,16 +10566,9 @@ linear_algebra.finsupp:
     commit: 3dec44d0b621a174c56e994da4aae15ba60110a2
     repo: leanprover-community/mathlib
 linear_algebra.finsupp_vector_space:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/FinsuppVectorSpace.lean
-  mathlib4_pr: 3317
-  ported: false
+  mathlib4_pr: 3294
+  ported: true
   source:
     commit: 59628387770d82eb6f6dd7b7107308aa2509ec95
     repo: leanprover-community/mathlib
