@@ -634,7 +634,7 @@ algebra.direct_sum.ring:
   mathlib4_pr: 1968
   ported: false
   source:
-    commit: 861a26926586cd46ff80264d121cdb6fa0e35cc1
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 algebra.divisibility.basic:
   mathlib4_file: Mathlib/Algebra/Divisibility/Basic.lean
@@ -14077,14 +14077,9 @@ topology.algebra.star:
     commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
     repo: leanprover-community/mathlib
 topology.algebra.star_subalgebra:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Algebra/StarSubalgebra.lean
   mathlib4_pr: 3319
-  ported: false
+  ported: true
   source:
     commit: b7f5a77fa29ad9a3ccc484109b0d7534178e7ecd
     repo: leanprover-community/mathlib

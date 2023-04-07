@@ -162,7 +162,7 @@ algebra.direct_sum.decomposition: No mathlib4#3001 4e861f25ba5ceef42ba0712d8ffeb
 algebra.direct_sum.finsupp: Yes mathlib4#2995 aca0874a9ce95510752f4075f80f273172e9b177
 algebra.direct_sum.internal: 'No'
 algebra.direct_sum.module: Yes mathlib4#2596 6623e6af705e97002a9054c1c05a980180276fc1
-algebra.direct_sum.ring: No mathlib4#1968 861a26926586cd46ff80264d121cdb6fa0e35cc1
+algebra.direct_sum.ring: No mathlib4#1968 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.divisibility.basic: Yes mathlib4#833 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 algebra.divisibility.units: Yes mathlib4#848 e574b1a4e891376b0ef974b926da39e05da12a06
 algebra.dual_number: Yes mathlib4#2987 b8d2eaa69d69ce8f03179a5cda774fc0cde984e4
@@ -2807,7 +2807,7 @@ topology.algebra.ring.basic: Yes mathlib4#2614 9a59dcb7a2d06bf55da57b90301692199
 topology.algebra.ring.ideal: Yes mathlib4#2754 9a59dcb7a2d06bf55da57b9030169219980660cd
 topology.algebra.semigroup: Yes mathlib4#2080 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.star: Yes mathlib4#2094 4c19a16e4b705bf135cf9a80ac18fcc99c438514
-topology.algebra.star_subalgebra: No mathlib4#3319 b7f5a77fa29ad9a3ccc484109b0d7534178e7ecd
+topology.algebra.star_subalgebra: Yes mathlib4#3319 b7f5a77fa29ad9a3ccc484109b0d7534178e7ecd
 topology.algebra.uniform_convergence: 'No'
 topology.algebra.uniform_field: No mathlib4#3049 f2ce6086713c78a7f880485f7917ea547a215982
 topology.algebra.uniform_filter_basis: Yes mathlib4#3310 531db2ef0fdddf8b3c8dcdcd87138fe969e1a81a
