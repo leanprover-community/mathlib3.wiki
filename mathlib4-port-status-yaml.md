@@ -2972,10 +2972,10 @@ analysis.fourier.riemann_lebesgue_lemma:
   ported: false
 analysis.hofer:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Hofer.lean
   mathlib4_pr: 3321
   ported: false
