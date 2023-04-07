@@ -14638,6 +14638,11 @@ topology.metric_space.gromov_hausdorff_realized:
 topology.metric_space.hausdorff_dimension:
   ported: false
 topology.metric_space.hausdorff_distance:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Topology/MetricSpace/HausdorffDistance.lean
   mathlib4_pr: 3313
   ported: false
