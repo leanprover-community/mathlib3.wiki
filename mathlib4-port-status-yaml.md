@@ -9487,7 +9487,12 @@ data.zmod.parity:
     commit: 048240e809f04e2bde02482ab44bc230744cc6c9
     repo: leanprover-community/mathlib
 data.zmod.quotient:
+  mathlib4_file: Mathlib/Data/ZMod/Quotient.lean
+  mathlib4_pr: 3333
   ported: false
+  source:
+    commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
+    repo: leanprover-community/mathlib
 deprecated.group:
   mathlib4_file: Mathlib/Deprecated/Group.lean
   mathlib4_pr: 1368
@@ -11770,8 +11775,6 @@ order.antisymmetrization:
       name: delegated
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3207
   ported: true
   source:
@@ -12542,8 +12545,6 @@ order.rel_iso.basic:
       name: delegated
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3207
   ported: true
   source:
