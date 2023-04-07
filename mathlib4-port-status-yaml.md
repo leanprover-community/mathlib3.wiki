@@ -3123,6 +3123,11 @@ analysis.normed.group.infinite_sum:
     commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
     repo: leanprover-community/mathlib
 analysis.normed.group.pointwise:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Normed/Group/Pointwise.lean
   mathlib4_pr: 3331
   ported: false
