@@ -2097,7 +2097,7 @@ linear_algebra.matrix.zpow: 'No'
 linear_algebra.multilinear.basic: Yes mathlib4#2450 ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
 linear_algebra.multilinear.basis: 'No'
 linear_algebra.multilinear.finite_dimensional: 'No'
-linear_algebra.multilinear.tensor_product: No mathlib4#3328 ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
+linear_algebra.multilinear.tensor_product: Yes mathlib4#3328 ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
 linear_algebra.orientation: 'No'
 linear_algebra.pi: Yes mathlib4#2250 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 linear_algebra.pi_tensor_product: 'No'
@@ -2627,7 +2627,7 @@ ring_theory.localization.num_denom: Yes mathlib4#3044 831c494092374cfe9f50591ed0
 ring_theory.localization.submodule: 'No'
 ring_theory.matrix_algebra: 'No'
 ring_theory.multiplicity: Yes mathlib4#2962 ceb887ddf3344dab425292e497fa2af91498437c
-ring_theory.mv_polynomial.basic: No mathlib4#3329 019ead10c09bb91f49b1b7005d442960b1e0485f
+ring_theory.mv_polynomial.basic: Yes mathlib4#3329 019ead10c09bb91f49b1b7005d442960b1e0485f
 ring_theory.mv_polynomial.homogeneous: 'No'
 ring_theory.mv_polynomial.ideal: 'No'
 ring_theory.mv_polynomial.symmetric: Yes mathlib4#2981 70fd9563a21e7b963887c9360bd29b2393e6225a

@@ -10737,14 +10737,9 @@ linear_algebra.multilinear.basis:
 linear_algebra.multilinear.finite_dimensional:
   ported: false
 linear_algebra.multilinear.tensor_product:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Multilinear/TensorProduct.lean
   mathlib4_pr: 3328
-  ported: false
+  ported: true
   source:
     commit: ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
     repo: leanprover-community/mathlib
@@ -13132,14 +13127,9 @@ ring_theory.multiplicity:
     commit: ceb887ddf3344dab425292e497fa2af91498437c
     repo: leanprover-community/mathlib
 ring_theory.mv_polynomial.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/MvPolynomial/Basic.lean
   mathlib4_pr: 3329
-  ported: false
+  ported: true
   source:
     commit: 019ead10c09bb91f49b1b7005d442960b1e0485f
     repo: leanprover-community/mathlib
