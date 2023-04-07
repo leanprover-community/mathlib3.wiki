@@ -13458,7 +13458,17 @@ ring_theory.valuation.integers:
 ring_theory.valuation.integral:
   ported: false
 ring_theory.valuation.quotient:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Valuation/Quotient.lean
+  mathlib4_pr: 3322
   ported: false
+  source:
+    commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
+    repo: leanprover-community/mathlib
 ring_theory.valuation.ramification_group:
   ported: false
 ring_theory.valuation.tfae:

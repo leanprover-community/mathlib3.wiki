@@ -2689,7 +2689,7 @@ ring_theory.valuation.basic: Yes mathlib4#2846 2196ab363eb097c008d4497125e0dde23
 ring_theory.valuation.extend_to_localization: 'No'
 ring_theory.valuation.integers: Yes mathlib4#2966 7b7da89322fe46a16bf03eeb345b0acfc73fe10e
 ring_theory.valuation.integral: 'No'
-ring_theory.valuation.quotient: 'No'
+ring_theory.valuation.quotient: No mathlib4#3322 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 ring_theory.valuation.ramification_group: 'No'
 ring_theory.valuation.tfae: 'No'
 ring_theory.valuation.valuation_ring: 'No'
