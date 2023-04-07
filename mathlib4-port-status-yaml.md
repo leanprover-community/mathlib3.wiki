@@ -10571,8 +10571,6 @@ linear_algebra.free_algebra:
   ported: false
 linear_algebra.free_module.basic:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -10734,10 +10732,10 @@ linear_algebra.matrix.zpow:
   ported: false
 linear_algebra.multilinear.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Multilinear/Basic.lean
   mathlib4_pr: 2450
   ported: false
@@ -10865,16 +10863,9 @@ linear_algebra.tensor_product:
     commit: b0c712376e4ef44c53c3b872157ef44dfe9f9599
     repo: leanprover-community/mathlib
 linear_algebra.tensor_product_basis:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/TensorProductBasis.lean
-  mathlib4_pr: 3317
-  ported: false
+  mathlib4_pr: 3295
+  ported: true
   source:
     commit: 4977fd9da637b6e0a805c1cf460c3a6b8df3f556
     repo: leanprover-community/mathlib
@@ -14070,14 +14061,9 @@ topology.algebra.star_subalgebra:
 topology.algebra.uniform_convergence:
   ported: false
 topology.algebra.uniform_field:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Algebra/UniformField.lean
   mathlib4_pr: 3049
-  ported: false
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib

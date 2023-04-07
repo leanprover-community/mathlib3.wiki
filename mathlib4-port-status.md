@@ -2124,7 +2124,7 @@ linear_algebra.tensor_algebra.grading: 'No'
 linear_algebra.tensor_algebra.to_tensor_power: 'No'
 linear_algebra.tensor_power: 'No'
 linear_algebra.tensor_product: Yes mathlib4#2539 b0c712376e4ef44c53c3b872157ef44dfe9f9599
-linear_algebra.tensor_product_basis: No mathlib4#3317 4977fd9da637b6e0a805c1cf460c3a6b8df3f556
+linear_algebra.tensor_product_basis: Yes mathlib4#3295 4977fd9da637b6e0a805c1cf460c3a6b8df3f556
 linear_algebra.trace: 'No'
 linear_algebra.unitary_group: 'No'
 linear_algebra.vandermonde: 'No'
@@ -2809,7 +2809,7 @@ topology.algebra.semigroup: Yes mathlib4#2080 4c19a16e4b705bf135cf9a80ac18fcc99c
 topology.algebra.star: Yes mathlib4#2094 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.star_subalgebra: Yes mathlib4#3319 b7f5a77fa29ad9a3ccc484109b0d7534178e7ecd
 topology.algebra.uniform_convergence: 'No'
-topology.algebra.uniform_field: No mathlib4#3049 f2ce6086713c78a7f880485f7917ea547a215982
+topology.algebra.uniform_field: Yes mathlib4#3049 f2ce6086713c78a7f880485f7917ea547a215982
 topology.algebra.uniform_filter_basis: Yes mathlib4#3310 531db2ef0fdddf8b3c8dcdcd87138fe969e1a81a
 topology.algebra.uniform_group: Yes mathlib4#2480 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.algebra.uniform_mul_action: Yes mathlib4#2499 70fd9563a21e7b963887c9360bd29b2393e6225a
