@@ -14220,7 +14220,17 @@ topology.constructions:
     commit: 55d771df074d0dd020139ee1cd4b95521422df9f
     repo: leanprover-community/mathlib
 topology.continuous_function.algebra:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/ContinuousFunction/Algebra.lean
+  mathlib4_pr: 3332
   ported: false
+  source:
+    commit: 6efec6bb9fcaed3cf1baaddb2eaadd8a2a06679c
+    repo: leanprover-community/mathlib
 topology.continuous_function.basic:
   mathlib4_file: Mathlib/Topology/ContinuousFunction/Basic.lean
   mathlib4_pr: 2053
