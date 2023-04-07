@@ -10075,10 +10075,10 @@ group_theory.perm.cycle.type:
     repo: leanprover-community/mathlib
 group_theory.perm.fin:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/GroupTheory/Perm/Fin.lean
   mathlib4_pr: 3288
   ported: false
