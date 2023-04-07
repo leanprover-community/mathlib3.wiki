@@ -14508,17 +14508,15 @@ topology.list:
     repo: leanprover-community/mathlib
 topology.local_at_target:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Topology/LocalAtTarget.lean
   mathlib4_pr: 2205
   ported: false
   source:
-    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 topology.local_extr:
   mathlib4_file: Mathlib/Topology/LocalExtr.lean
