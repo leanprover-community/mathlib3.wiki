@@ -1465,6 +1465,9 @@ algebra.module.prod:
     commit: a437a2499163d85d670479f69f625f461cc5fef9
     repo: leanprover-community/mathlib
 algebra.module.projective:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   mathlib4_file: Mathlib/Algebra/Module/Projective.lean
   mathlib4_pr: 3335
   ported: false
