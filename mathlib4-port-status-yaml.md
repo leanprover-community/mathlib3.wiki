@@ -14622,8 +14622,8 @@ topology.metric_space.cau_seq_filter:
     repo: leanprover-community/mathlib
 topology.metric_space.closeds:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/MetricSpace/Closeds.lean
