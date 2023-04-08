@@ -4005,7 +4005,17 @@ category_theory.glue_data:
     commit: 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
     repo: leanprover-community/mathlib
 category_theory.graded_object:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/GradedObject.lean
+  mathlib4_pr: 3342
   ported: false
+  source:
+    commit: 6876fa15e3158ff3e4a4e2af1fb6e1945c6e8803
+    repo: leanprover-community/mathlib
 category_theory.grothendieck:
   mathlib4_file: Mathlib/CategoryTheory/Grothendieck.lean
   mathlib4_pr: 3204
