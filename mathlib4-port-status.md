@@ -809,7 +809,7 @@ category_theory.abelian.basic: Yes mathlib4#2769 8c75ef3517d4106e89fe524e6281d0b
 category_theory.abelian.diagram_lemmas.four: 'No'
 category_theory.abelian.exact: 'No'
 category_theory.abelian.ext: 'No'
-category_theory.abelian.functor_category: No mathlib4#3327 8abfb3ba5e211d8376b855dab5d67f9eba9e0774
+category_theory.abelian.functor_category: Yes mathlib4#3327 8abfb3ba5e211d8376b855dab5d67f9eba9e0774
 category_theory.abelian.generator: 'No'
 category_theory.abelian.homology: 'No'
 category_theory.abelian.images: Yes mathlib4#2676 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
