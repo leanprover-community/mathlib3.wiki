@@ -3688,6 +3688,13 @@ category_theory.category.Twop:
 category_theory.category.basic:
   mathlib4_file: Mathlib/CategoryTheory/Category/Basic.lean
   mathlib4_pr: 749
+  mathlib4_sync_prs:
+  - labels:
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3340
   ported: true
   source:
     commit: 8350c34a64b9bc3fc64335df8006bffcadc7baa6
@@ -3903,6 +3910,13 @@ category_theory.fin_category:
 category_theory.full_subcategory:
   mathlib4_file: Mathlib/CategoryTheory/FullSubcategory.lean
   mathlib4_pr: 1126
+  mathlib4_sync_prs:
+  - labels:
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3340
   ported: true
   source:
     commit: 550b58538991c8977703fdeb7c9d51a5aa27df11
@@ -4002,6 +4016,13 @@ category_theory.grothendieck:
 category_theory.groupoid:
   mathlib4_file: Mathlib/CategoryTheory/Groupoid.lean
   mathlib4_pr: 2282
+  mathlib4_sync_prs:
+  - labels:
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3340
   ported: true
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
@@ -5029,6 +5050,13 @@ category_theory.products.associator:
 category_theory.products.basic:
   mathlib4_file: Mathlib/CategoryTheory/Products/Basic.lean
   mathlib4_pr: 2211
+  mathlib4_sync_prs:
+  - labels:
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3340
   ported: true
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
