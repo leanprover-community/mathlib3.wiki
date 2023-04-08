@@ -1465,7 +1465,12 @@ algebra.module.prod:
     commit: a437a2499163d85d670479f69f625f461cc5fef9
     repo: leanprover-community/mathlib
 algebra.module.projective:
+  mathlib4_file: Mathlib/Algebra/Module/Projective.lean
+  mathlib4_pr: 3335
   ported: false
+  source:
+    commit: 405ea5cee7a7070ff8fb8dcb4cfb003532e34bce
+    repo: leanprover-community/mathlib
 algebra.module.submodule.basic:
   mathlib4_file: Mathlib/Algebra/Module/Submodule/Basic.lean
   mathlib4_pr: 1888
