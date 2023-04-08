@@ -13684,7 +13684,17 @@ set_theory.zfc.basic:
     commit: 98bbc3526516bca903bff09ea10c4206bf079e6b
     repo: leanprover-community/mathlib
 set_theory.zfc.ordinal:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/SetTheory/ZFC/Ordinal.lean
+  mathlib4_pr: 3334
   ported: false
+  source:
+    commit: 98bbc3526516bca903bff09ea10c4206bf079e6b
+    repo: leanprover-community/mathlib
 testing.slim_check.functions:
   ported: false
 testing.slim_check.gen:
