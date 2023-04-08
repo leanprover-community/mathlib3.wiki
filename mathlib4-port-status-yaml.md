@@ -5189,6 +5189,13 @@ category_theory.sites.sheaf:
 category_theory.sites.sheaf_of_types:
   mathlib4_file: Mathlib/CategoryTheory/Sites/SheafOfTypes.lean
   mathlib4_pr: 3223
+  mathlib4_sync_prs:
+  - labels:
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3340
   ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
