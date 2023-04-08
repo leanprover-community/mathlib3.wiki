@@ -10449,7 +10449,17 @@ linear_algebra.alternating:
     message: 'Consider backporting a fun_like instance first
 
       '
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/Alternating.lean
+  mathlib4_pr: 3337
   ported: false
+  source:
+    commit: ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
+    repo: leanprover-community/mathlib
 linear_algebra.annihilating_polynomial:
   ported: false
 linear_algebra.basic:
