@@ -14621,7 +14621,17 @@ topology.metric_space.cau_seq_filter:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 topology.metric_space.closeds:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/MetricSpace/Closeds.lean
+  mathlib4_pr: 3338
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.metric_space.completion:
   mathlib4_file: Mathlib/Topology/MetricSpace/Completion.lean
   mathlib4_pr: 2756
