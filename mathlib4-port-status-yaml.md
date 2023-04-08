@@ -14667,8 +14667,8 @@ topology.metric_space.completion:
     repo: leanprover-community/mathlib
 topology.metric_space.contracting:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/MetricSpace/Contracting.lean
