@@ -13883,6 +13883,8 @@ topology.algebra.module.linear_pmap:
 topology.algebra.module.locally_convex:
   ported: false
 topology.algebra.module.multilinear:
+  comment:
+    message: Please wait for mathlib3#18766
   ported: false
 topology.algebra.module.simple:
   mathlib4_file: Mathlib/Topology/Algebra/Module/Simple.lean

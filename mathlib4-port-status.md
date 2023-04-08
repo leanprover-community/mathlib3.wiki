@@ -2778,7 +2778,7 @@ topology.algebra.module.determinant: 'No'
 topology.algebra.module.finite_dimension: 'No'
 topology.algebra.module.linear_pmap: Yes mathlib4#3297 f2ce6086713c78a7f880485f7917ea547a215982
 topology.algebra.module.locally_convex: 'No'
-topology.algebra.module.multilinear: 'No'
+topology.algebra.module.multilinear: No Please wait for mathlib3#18766
 topology.algebra.module.simple: Yes mathlib4#3307 f430769b562e0cedef59ee1ed968d67e0e0c86ba
 topology.algebra.module.strong_topology: 'No'
 topology.algebra.module.weak_dual: 'No'
