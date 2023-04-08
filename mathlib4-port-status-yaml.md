@@ -10446,7 +10446,7 @@ linear_algebra.affine_space.slope:
     repo: leanprover-community/mathlib
 linear_algebra.alternating:
   comment:
-    message: 'Consider backporting a fun_like instance first
+    message: 'Consider backporting a fun_like instance first (mathlib3#18766)
 
       '
   labels:
