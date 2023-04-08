@@ -11672,9 +11672,6 @@ number_theory.liouville.measure:
 number_theory.liouville.residual:
   ported: false
 number_theory.lucas_lehmer:
-  labels:
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/NumberTheory/LucasLehmer.lean
   mathlib4_pr: 2988
   ported: false
