@@ -4179,6 +4179,13 @@ category_theory.limits.cone_category:
 category_theory.limits.cones:
   mathlib4_file: Mathlib/CategoryTheory/Limits/Cones.lean
   mathlib4_pr: 2337
+  mathlib4_sync_prs:
+  - labels:
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3340
   ported: true
   source:
     commit: 740acc0e6f9adf4423f92a485d0456fc271482da
