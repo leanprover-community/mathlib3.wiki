@@ -6528,14 +6528,9 @@ data.finset.sum:
     commit: 9003f28797c0664a49e4179487267c494477d853
     repo: leanprover-community/mathlib
 data.finset.sups:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Finset/Sups.lean
   mathlib4_pr: 1663
-  ported: false
+  ported: true
   source:
     commit: 20715f4ac6819ef2453d9e5106ecd086a5dc2a5e
     repo: leanprover-community/mathlib
@@ -10432,7 +10427,19 @@ linear_algebra.affine_space.combination:
 linear_algebra.affine_space.finite_dimensional:
   ported: false
 linear_algebra.affine_space.independent:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/Independent.lean
+  mathlib4_pr: 3341
   ported: false
+  source:
+    commit: 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
+    repo: leanprover-community/mathlib
 linear_algebra.affine_space.matrix:
   ported: false
 linear_algebra.affine_space.midpoint:

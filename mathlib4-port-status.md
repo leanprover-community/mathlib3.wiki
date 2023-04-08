@@ -1349,7 +1349,7 @@ data.finset.sigma: Yes mathlib4#1620 9003f28797c0664a49e4179487267c494477d853
 data.finset.slice: Yes mathlib4#1928 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.finset.sort: Yes mathlib4#1675 509de852e1de55e1efa8eacfa11df0823f26f226
 data.finset.sum: Yes mathlib4#1601 9003f28797c0664a49e4179487267c494477d853
-data.finset.sups: No mathlib4#1663 20715f4ac6819ef2453d9e5106ecd086a5dc2a5e
+data.finset.sups: Yes mathlib4#1663 20715f4ac6819ef2453d9e5106ecd086a5dc2a5e
 data.finset.sym: Yes mathlib4#2168 02ba8949f486ebecf93fe7460f1ed0564b5e442c
 data.finsupp.alist: Yes mathlib4#1991 59694bd07f0a39c5beccba34bd9f413a160782bf
 data.finsupp.antidiagonal: Yes mathlib4#2142 0a0ec35061ed9960bf0e7ffb0335f44447b58977
@@ -1993,7 +1993,7 @@ linear_algebra.affine_space.basic: Yes mathlib4#2165 98e83c3d541c77cdb7da20d7961
 linear_algebra.affine_space.basis: 'No'
 linear_algebra.affine_space.combination: Yes mathlib4#3051 87c54600fe3cdc7d32ff5b50873ac724d86aef8d
 linear_algebra.affine_space.finite_dimensional: 'No'
-linear_algebra.affine_space.independent: 'No'
+linear_algebra.affine_space.independent: No mathlib4#3341 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
 linear_algebra.affine_space.matrix: 'No'
 linear_algebra.affine_space.midpoint: Yes mathlib4#2866 2196ab363eb097c008d4497125e0dde23fb36db2
 linear_algebra.affine_space.midpoint_zero: Yes mathlib4#3084 78261225eb5cedc61c5c74ecb44e5b385d13b733
