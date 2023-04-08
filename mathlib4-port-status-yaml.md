@@ -4041,6 +4041,13 @@ category_theory.groupoid.subgroupoid:
 category_theory.groupoid.vertex_group:
   mathlib4_file: Mathlib/CategoryTheory/Groupoid/VertexGroup.lean
   mathlib4_pr: 2609
+  mathlib4_sync_prs:
+  - labels:
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3340
   ported: true
   source:
     commit: 47b51515e69f59bca5cf34ef456e6000fe205a69
@@ -6522,10 +6529,10 @@ data.finset.sum:
     repo: leanprover-community/mathlib
 data.finset.sups:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Finset/Sups.lean
   mathlib4_pr: 1663
   ported: false
