@@ -2934,8 +2934,8 @@ topology.metric_space.metric_separated: Yes mathlib4#2608 57ac39bd365c2f80589a70
 topology.metric_space.metrizable: 'No'
 topology.metric_space.metrizable_uniformity: 'No'
 topology.metric_space.partition_of_unity: 'No'
-topology.metric_space.pi_nat: No mathlib4#3344 e1a7bdeb4fd826b7e71d130d34988f0a2d26a177
-topology.metric_space.polish: 'No'
+topology.metric_space.pi_nat: No mathlib4#3357 e1a7bdeb4fd826b7e71d130d34988f0a2d26a177
+topology.metric_space.polish: No mathlib4#3357 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.metric_space.shrinking_lemma: Yes mathlib4#2629 f2ce6086713c78a7f880485f7917ea547a215982
 topology.metric_space.thickened_indicator: 'No'
 topology.nhds_set: Yes mathlib4#1875 f2ce6086713c78a7f880485f7917ea547a215982

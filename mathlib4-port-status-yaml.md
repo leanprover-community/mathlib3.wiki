@@ -14908,19 +14908,19 @@ topology.metric_space.metrizable_uniformity:
 topology.metric_space.partition_of_unity:
   ported: false
 topology.metric_space.pi_nat:
-  labels:
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Topology/MetricSpace/PiNat.lean
-  mathlib4_pr: 3344
+  mathlib4_pr: 3357
   ported: false
   source:
     commit: e1a7bdeb4fd826b7e71d130d34988f0a2d26a177
     repo: leanprover-community/mathlib
 topology.metric_space.polish:
+  mathlib4_file: Mathlib/Topology/MetricSpace/Polish.lean
+  mathlib4_pr: 3357
   ported: false
+  source:
+    commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
+    repo: leanprover-community/mathlib
 topology.metric_space.shrinking_lemma:
   mathlib4_file: Mathlib/Topology/MetricSpace/ShrinkingLemma.lean
   mathlib4_pr: 2629
