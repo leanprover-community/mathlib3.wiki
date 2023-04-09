@@ -13976,7 +13976,19 @@ topology.algebra.module.locally_convex:
 topology.algebra.module.multilinear:
   comment:
     message: Please wait for mathlib3#18766
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Algebra/Module/Multilinear.lean
+  mathlib4_pr: 3348
   ported: false
+  source:
+    commit: 284fdd2962e67d2932fa3a79ce19fcf92d38e228
+    repo: leanprover-community/mathlib
 topology.algebra.module.simple:
   mathlib4_file: Mathlib/Topology/Algebra/Module/Simple.lean
   mathlib4_pr: 3307
