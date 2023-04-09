@@ -7428,6 +7428,11 @@ data.list.tfae:
     commit: 5a3e819569b0f12cbec59d740a2613018e7b8eec
     repo: leanprover-community/mathlib
 data.list.to_finsupp:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Data/List/ToFinsupp.lean
   mathlib4_pr: 3350
   ported: false
