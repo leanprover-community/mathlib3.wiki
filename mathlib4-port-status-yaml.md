@@ -4012,8 +4012,6 @@ category_theory.glue_data:
     repo: leanprover-community/mathlib
 category_theory.graded_object:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/GradedObject.lean
