@@ -11432,8 +11432,6 @@ measure_theory.measurable_space_def:
     repo: leanprover-community/mathlib
 measure_theory.measure.ae_disjoint:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
@@ -11488,8 +11486,6 @@ measure_theory.measure.measure_space:
     repo: leanprover-community/mathlib
 measure_theory.measure.measure_space_def:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
@@ -11504,8 +11500,6 @@ measure_theory.measure.mutually_singular:
   ported: false
 measure_theory.measure.null_measurable:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
@@ -11520,8 +11514,6 @@ measure_theory.measure.open_pos:
   ported: false
 measure_theory.measure.outer_measure:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
