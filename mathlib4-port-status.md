@@ -1153,7 +1153,7 @@ category_theory.subterminal: 'No'
 category_theory.sums.associator: Yes mathlib4#2447 590f43db91071eb3134fef935ec9d7cd2a3bd4ce
 category_theory.sums.basic: Yes mathlib4#2246 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.thin: Yes mathlib4#822 afad8e438d03f9d89da2914aa06cb4964ba87a18
-category_theory.triangulated.basic: Yes mathlib4#3046 6876fa15e3158ff3e4a4e2af1fb6e1945c6e8803
+category_theory.triangulated.basic: Yes mathlib4#3046 94d4e70e97c36c896cb70fb42821acfed040de60
 category_theory.triangulated.pretriangulated: No mathlib4#3072 6876fa15e3158ff3e4a4e2af1fb6e1945c6e8803
 category_theory.triangulated.rotate: Yes mathlib4#3047 6876fa15e3158ff3e4a4e2af1fb6e1945c6e8803
 category_theory.triangulated.triangulated: No mathlib4#3072 19786714ebe478f40b503acb4705fb058ba47303

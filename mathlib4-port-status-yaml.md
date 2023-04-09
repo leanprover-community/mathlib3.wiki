@@ -5292,7 +5292,7 @@ category_theory.triangulated.basic:
   mathlib4_pr: 3046
   ported: true
   source:
-    commit: 6876fa15e3158ff3e4a4e2af1fb6e1945c6e8803
+    commit: 94d4e70e97c36c896cb70fb42821acfed040de60
     repo: leanprover-community/mathlib
 category_theory.triangulated.pretriangulated:
   labels:
@@ -11019,8 +11019,6 @@ logic.equiv.array:
     name: help-wanted
   - color: e899cd
     name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: c5c5c5
     name: please-adopt
   - color: 006B75
