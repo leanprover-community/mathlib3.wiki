@@ -2060,7 +2060,9 @@ linear_algebra.lagrange: 'No'
 linear_algebra.linear_independent: Yes mathlib4#2436 6d584f1709bedbed9175bd9350df46599bdd7213
 linear_algebra.linear_pmap: Yes mathlib4#2422 8709a597a377df3433d863887978b3d01a07c587
 linear_algebra.matrix.absolute_value: 'No'
-linear_algebra.matrix.adjugate: 'No'
+linear_algebra.matrix.adjugate: 'No Please wait for mathlib3#18738
+
+  '
 linear_algebra.matrix.basis: 'No'
 linear_algebra.matrix.bilinear_form: 'No'
 linear_algebra.matrix.block: 'No'

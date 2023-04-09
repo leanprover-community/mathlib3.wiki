@@ -10704,6 +10704,10 @@ linear_algebra.linear_pmap:
 linear_algebra.matrix.absolute_value:
   ported: false
 linear_algebra.matrix.adjugate:
+  comment:
+    message: 'Please wait for mathlib3#18738
+
+      '
   ported: false
 linear_algebra.matrix.basis:
   ported: false
