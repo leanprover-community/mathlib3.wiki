@@ -10525,15 +10525,17 @@ linear_algebra.alternating:
 
       '
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/LinearAlgebra/Alternating.lean
   mathlib4_pr: 3337
   ported: false
   source:
-    commit: ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
+    commit: 284fdd2962e67d2932fa3a79ce19fcf92d38e228
     repo: leanprover-community/mathlib
 linear_algebra.annihilating_polynomial:
   ported: false

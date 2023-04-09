@@ -2001,7 +2001,7 @@ linear_algebra.affine_space.ordered: Yes mathlib4#3094 78261225eb5cedc61c5c74ecb
 linear_algebra.affine_space.pointwise: Yes mathlib4#3132 e96bdfbd1e8c98a09ff75f7ac6204d142debc840
 linear_algebra.affine_space.restrict: Yes mathlib4#3085 09258fb7f75d741b7eda9fa18d5c869e2135d9f1
 linear_algebra.affine_space.slope: Yes mathlib4#2728 70fd9563a21e7b963887c9360bd29b2393e6225a
-linear_algebra.alternating: 'No mathlib4#3337 ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
+linear_algebra.alternating: 'No mathlib4#3337 284fdd2962e67d2932fa3a79ce19fcf92d38e228
   Consider backporting a fun_like instance first (mathlib3#18766)
 
   '
