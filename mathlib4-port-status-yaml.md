@@ -5292,8 +5292,8 @@ category_theory.triangulated.basic:
   mathlib4_pr: 3046
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: acff3f
       name: easy
     - color: D4C5F9
@@ -6047,17 +6047,7 @@ data.analysis.topology:
     commit: 55d771df074d0dd020139ee1cd4b95521422df9f
     repo: leanprover-community/mathlib
 data.array.lemmas:
-  labels:
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/Data/Array/Lemmas.lean
-  mathlib4_pr: 2194
   ported: false
-  source:
-    commit: 78314d08d707a6338079f00094bbdb90bf11fc41
-    repo: leanprover-community/mathlib
 data.bitvec.basic:
   labels:
   - color: ffee44
