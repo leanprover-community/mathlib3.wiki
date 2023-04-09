@@ -1268,7 +1268,7 @@ data.W.cardinal: Yes mathlib4#2465 6eeb941cf39066417a09b1bbc6e74761cadfcb1a
 data.W.constructions: Yes mathlib4#1961 861a26926586cd46ff80264d121cdb6fa0e35cc1
 data.analysis.filter: Yes mathlib4#1918 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.analysis.topology: Yes mathlib4#2399 55d771df074d0dd020139ee1cd4b95521422df9f
-data.array.lemmas: 'No'
+data.array.lemmas: No not needed
 data.bitvec.basic: No mathlib4#2179 008af8bb14b3ebef7e04ec3b0d63b947dee4d26a
 data.bitvec.core: Yes mathlib4#1731 1126441d6bccf98c81214a0780c73d499f6721fe
 data.bool.all_any: Yes mathlib4#1357 5a3e819569b0f12cbec59d740a2613018e7b8eec
@@ -1276,7 +1276,7 @@ data.bool.basic: Yes mathlib4#534 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.bool.count: Yes mathlib4#1761 8631e2d5ea77f6c13054d9151d82b83069680cb1
 data.bool.set: Yes mathlib4#960 ed60ee25ed00d7a62a0d1e5808092e1324cee451
 data.bracket: Yes mathlib4#480 c4658a649d216f57e99621708b09dcb3dcccbd23
-data.buffer.basic: 'No'
+data.buffer.basic: No not needed
 data.buffer.parser.basic: 'No'
 data.buffer.parser.numeral: 'No'
 data.bundle: Yes mathlib4#1288 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef

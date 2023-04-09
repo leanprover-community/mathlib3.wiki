@@ -5290,15 +5290,6 @@ category_theory.thin:
 category_theory.triangulated.basic:
   mathlib4_file: Mathlib/CategoryTheory/Triangulated/Basic.lean
   mathlib4_pr: 3046
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: acff3f
-      name: easy
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3346
   ported: true
   source:
     commit: 6876fa15e3158ff3e4a4e2af1fb6e1945c6e8803
@@ -6047,6 +6038,8 @@ data.analysis.topology:
     commit: 55d771df074d0dd020139ee1cd4b95521422df9f
     repo: leanprover-community/mathlib
 data.array.lemmas:
+  comment:
+    message: not needed
   ported: false
 data.bitvec.basic:
   labels:
@@ -6103,6 +6096,8 @@ data.bracket:
     commit: c4658a649d216f57e99621708b09dcb3dcccbd23
     repo: leanprover-community/mathlib
 data.buffer.basic:
+  comment:
+    message: not needed
   ported: false
 data.buffer.parser.basic:
   ported: false
