@@ -10259,18 +10259,9 @@ group_theory.subgroup.actions:
 group_theory.subgroup.basic:
   mathlib4_file: Mathlib/GroupTheory/Subgroup/Basic.lean
   mathlib4_pr: 1797
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: acff3f
-      name: easy
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3254
   ported: true
   source:
-    commit: c10e724be91096453ee3db13862b9fb9a992fef2
+    commit: 6b60020790e39e77bfd633ba3d5562ff82e52c79
     repo: leanprover-community/mathlib
 group_theory.subgroup.finite:
   mathlib4_file: Mathlib/GroupTheory/Subgroup/Finite.lean
