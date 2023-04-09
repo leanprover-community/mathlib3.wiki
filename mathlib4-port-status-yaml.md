@@ -2890,8 +2890,6 @@ analysis.convex.extreme:
     repo: leanprover-community/mathlib
 analysis.convex.function:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Convex/Function.lean
@@ -4012,6 +4010,8 @@ category_theory.glue_data:
     repo: leanprover-community/mathlib
 category_theory.graded_object:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/GradedObject.lean
