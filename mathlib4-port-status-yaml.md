@@ -13674,6 +13674,15 @@ set_theory.cardinal.cofinality:
 set_theory.cardinal.continuum:
   mathlib4_file: Mathlib/SetTheory/Cardinal/Continuum.lean
   mathlib4_pr: 2474
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3359
   ported: true
   source:
     commit: 3d7987cda72abc473c7cdbbb075170e9ac620042
