@@ -1465,9 +1465,6 @@ algebra.module.prod:
     commit: a437a2499163d85d670479f69f625f461cc5fef9
     repo: leanprover-community/mathlib
 algebra.module.projective:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   mathlib4_file: Mathlib/Algebra/Module/Projective.lean
   mathlib4_pr: 3335
   ported: false
@@ -5295,16 +5292,9 @@ category_theory.triangulated.basic:
     commit: 94d4e70e97c36c896cb70fb42821acfed040de60
     repo: leanprover-community/mathlib
 category_theory.triangulated.pretriangulated:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean
-  mathlib4_pr: 3072
-  ported: false
+  mathlib4_pr: 3070
+  ported: true
   source:
     commit: 6876fa15e3158ff3e4a4e2af1fb6e1945c6e8803
     repo: leanprover-community/mathlib
@@ -5317,8 +5307,6 @@ category_theory.triangulated.rotate:
     repo: leanprover-community/mathlib
 category_theory.triangulated.triangulated:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   - color: f99094
