@@ -5280,6 +5280,15 @@ category_theory.thin:
 category_theory.triangulated.basic:
   mathlib4_file: Mathlib/CategoryTheory/Triangulated/Basic.lean
   mathlib4_pr: 3046
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: acff3f
+      name: easy
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3346
   ported: true
   source:
     commit: 6876fa15e3158ff3e4a4e2af1fb6e1945c6e8803
