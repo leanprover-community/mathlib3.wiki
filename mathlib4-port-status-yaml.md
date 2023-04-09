@@ -13662,44 +13662,23 @@ ring_theory.zmod:
 set_theory.cardinal.basic:
   mathlib4_file: Mathlib/SetTheory/Cardinal/Basic.lean
   mathlib4_pr: 2084
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3343
   ported: true
   source:
-    commit: ea050b44c0f9aba9d16a948c7cc7d2e7c8493567
+    commit: 9dba31df156d9d65b9d78db449542ca73d147c68
     repo: leanprover-community/mathlib
 set_theory.cardinal.cofinality:
   mathlib4_file: Mathlib/SetTheory/Cardinal/Cofinality.lean
   mathlib4_pr: 2479
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3343
   ported: true
   source:
-    commit: bb168510ef455e9280a152e7f31673cabd3d7496
+    commit: 7c2ce0c2da15516b4e65d0c9e254bb6dc93abd1f
     repo: leanprover-community/mathlib
 set_theory.cardinal.continuum:
   mathlib4_file: Mathlib/SetTheory/Cardinal/Continuum.lean
   mathlib4_pr: 2474
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3343
   ported: true
   source:
-    commit: 3d7987cda72abc473c7cdbbb075170e9ac620042
+    commit: e08a42b2dd544cf11eba72e5fc7bf199d4349925
     repo: leanprover-community/mathlib
 set_theory.cardinal.divisibility:
   mathlib4_file: Mathlib/SetTheory/Cardinal/Divisibility.lean
@@ -13718,16 +13697,9 @@ set_theory.cardinal.finite:
 set_theory.cardinal.ordinal:
   mathlib4_file: Mathlib/SetTheory/Cardinal/Ordinal.lean
   mathlib4_pr: 2463
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3343
   ported: true
   source:
-    commit: 8da9e30545433fdd8fe55a0d3da208e5d9263f03
+    commit: 7c2ce0c2da15516b4e65d0c9e254bb6dc93abd1f
     repo: leanprover-community/mathlib
 set_theory.cardinal.schroeder_bernstein:
   mathlib4_file: Mathlib/SetTheory/Cardinal/SchroederBernstein.lean
@@ -13778,16 +13750,9 @@ set_theory.lists:
 set_theory.ordinal.arithmetic:
   mathlib4_file: Mathlib/SetTheory/Ordinal/Arithmetic.lean
   mathlib4_pr: 2271
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3343
   ported: true
   source:
-    commit: b67044ba53af18680e1dd246861d9584e968495d
+    commit: e08a42b2dd544cf11eba72e5fc7bf199d4349925
     repo: leanprover-community/mathlib
 set_theory.ordinal.basic:
   mathlib4_file: Mathlib/SetTheory/Ordinal/Basic.lean

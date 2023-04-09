@@ -2719,12 +2719,12 @@ ring_theory.witt_vector.truncated: 'No'
 ring_theory.witt_vector.verschiebung: 'No'
 ring_theory.witt_vector.witt_polynomial: No mathlib4#3355 c3019c79074b0619edb4b27553a91b2e82242395
 ring_theory.zmod: Yes mathlib4#3257 00d163e35035c3577c1c79fa53b68de17781ffc1
-set_theory.cardinal.basic: Yes mathlib4#2084 ea050b44c0f9aba9d16a948c7cc7d2e7c8493567
-set_theory.cardinal.cofinality: Yes mathlib4#2479 bb168510ef455e9280a152e7f31673cabd3d7496
-set_theory.cardinal.continuum: Yes mathlib4#2474 3d7987cda72abc473c7cdbbb075170e9ac620042
+set_theory.cardinal.basic: Yes mathlib4#2084 9dba31df156d9d65b9d78db449542ca73d147c68
+set_theory.cardinal.cofinality: Yes mathlib4#2479 7c2ce0c2da15516b4e65d0c9e254bb6dc93abd1f
+set_theory.cardinal.continuum: Yes mathlib4#2474 e08a42b2dd544cf11eba72e5fc7bf199d4349925
 set_theory.cardinal.divisibility: Yes mathlib4#2473 ea050b44c0f9aba9d16a948c7cc7d2e7c8493567
 set_theory.cardinal.finite: Yes mathlib4#2182 dde670c9a3f503647fd5bfdf1037bad526d3397a
-set_theory.cardinal.ordinal: Yes mathlib4#2463 8da9e30545433fdd8fe55a0d3da208e5d9263f03
+set_theory.cardinal.ordinal: Yes mathlib4#2463 7c2ce0c2da15516b4e65d0c9e254bb6dc93abd1f
 set_theory.cardinal.schroeder_bernstein: Yes mathlib4#1296 1e05171a5e8cf18d98d9cf7b207540acb044acae
 set_theory.game.basic: 'No'
 set_theory.game.birthday: 'No'
@@ -2737,7 +2737,7 @@ set_theory.game.pgame: No mathlib4#1512 7c523cb78f4153682c2929e3006c863bfef463d0
 set_theory.game.short: 'No'
 set_theory.game.state: 'No'
 set_theory.lists: Yes mathlib4#1575 497d1e06409995dd8ec95301fa8d8f3480187f4c
-set_theory.ordinal.arithmetic: Yes mathlib4#2271 b67044ba53af18680e1dd246861d9584e968495d
+set_theory.ordinal.arithmetic: Yes mathlib4#2271 e08a42b2dd544cf11eba72e5fc7bf199d4349925
 set_theory.ordinal.basic: Yes mathlib4#2217 8da9e30545433fdd8fe55a0d3da208e5d9263f03
 set_theory.ordinal.cantor_normal_form: Yes mathlib4#2471 f1e061e3caef3022f0daa99d670ecf2c30e0b5c6
 set_theory.ordinal.exponential: Yes mathlib4#2330 b67044ba53af18680e1dd246861d9584e968495d
