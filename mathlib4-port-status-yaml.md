@@ -5168,8 +5168,6 @@ category_theory.sites.limits:
   ported: false
 category_theory.sites.plus:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Sites/Plus.lean
@@ -13609,8 +13607,8 @@ set_theory.cardinal.basic:
   mathlib4_pr: 2084
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3247
@@ -13637,8 +13635,8 @@ set_theory.cardinal.divisibility:
   mathlib4_pr: 2473
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3247
