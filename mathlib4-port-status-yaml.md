@@ -3697,8 +3697,6 @@ category_theory.category.basic:
   - labels:
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3340
   ported: true
   source:
@@ -3912,8 +3910,6 @@ category_theory.fin_category:
   - labels:
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3340
   ported: true
   source:
@@ -3926,8 +3922,6 @@ category_theory.full_subcategory:
   - labels:
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3340
   ported: true
   source:
@@ -4042,8 +4036,6 @@ category_theory.groupoid:
   - labels:
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3340
   ported: true
   source:
@@ -4077,8 +4069,6 @@ category_theory.groupoid.vertex_group:
   - labels:
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3340
   ported: true
   source:
@@ -4202,8 +4192,6 @@ category_theory.limits.cones:
   - labels:
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3340
   ported: true
   source:
@@ -5100,8 +5088,6 @@ category_theory.products.basic:
   - labels:
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3340
   ported: true
   source:
@@ -5205,8 +5191,6 @@ category_theory.sites.sheaf_of_types:
   - labels:
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3340
   ported: true
   source:
@@ -10529,8 +10513,6 @@ linear_algebra.alternating:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/LinearAlgebra/Alternating.lean
   mathlib4_pr: 3337
   ported: false
