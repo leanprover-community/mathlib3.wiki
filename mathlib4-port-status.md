@@ -2245,7 +2245,7 @@ measure_theory.integral.vitali_caratheodory: 'No'
 measure_theory.lattice: 'No'
 measure_theory.measurable_space: Yes mathlib4#2174 88fcb83fe7996142dfcfe7368d31304a9adc874a
 measure_theory.measurable_space_def: Yes mathlib4#2108 4c19a16e4b705bf135cf9a80ac18fcc99c438514
-measure_theory.measure.ae_disjoint: 'No'
+measure_theory.measure.ae_disjoint: No mathlib4#3351 bc7d81beddb3d6c66f71449c5bc76c38cb77cf9e
 measure_theory.measure.ae_measurable: 'No'
 measure_theory.measure.complex: 'No'
 measure_theory.measure.complex_lebesgue: 'No'
@@ -2261,11 +2261,11 @@ measure_theory.measure.haar_quotient: 'No'
 measure_theory.measure.hausdorff: 'No'
 measure_theory.measure.lebesgue: 'No'
 measure_theory.measure.measure_space: No mathlib4#3324 88fcb83fe7996142dfcfe7368d31304a9adc874a
-measure_theory.measure.measure_space_def: No mathlib4#3325 146a2eed7ad5887ade571e073d0805d2ac618043
+measure_theory.measure.measure_space_def: No mathlib4#3351 146a2eed7ad5887ade571e073d0805d2ac618043
 measure_theory.measure.mutually_singular: 'No'
 measure_theory.measure.null_measurable: No mathlib4#3349 e4edb23029fff178210b9945dcb77d293f001e1c
 measure_theory.measure.open_pos: 'No'
-measure_theory.measure.outer_measure: No mathlib4#3325 32253a1a1071173b33dc7d6a218cf722c6feb514
+measure_theory.measure.outer_measure: No mathlib4#3351 32253a1a1071173b33dc7d6a218cf722c6feb514
 measure_theory.measure.portmanteau: 'No'
 measure_theory.measure.probability_measure: 'No'
 measure_theory.measure.regular: 'No'

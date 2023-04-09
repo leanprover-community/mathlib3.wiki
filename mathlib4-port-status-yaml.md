@@ -11417,7 +11417,17 @@ measure_theory.measurable_space_def:
     commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
     repo: leanprover-community/mathlib
 measure_theory.measure.ae_disjoint:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/MeasureTheory/Measure/AeDisjoint.lean
+  mathlib4_pr: 3351
   ported: false
+  source:
+    commit: bc7d81beddb3d6c66f71449c5bc76c38cb77cf9e
+    repo: leanprover-community/mathlib
 measure_theory.measure.ae_measurable:
   ported: false
 measure_theory.measure.complex:
@@ -11462,12 +11472,10 @@ measure_theory.measure.measure_space_def:
   labels:
   - color: e899cd
     name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Measure/MeasureSpaceDef.lean
-  mathlib4_pr: 3325
+  mathlib4_pr: 3351
   ported: false
   source:
     commit: 146a2eed7ad5887ade571e073d0805d2ac618043
@@ -11492,12 +11500,10 @@ measure_theory.measure.outer_measure:
   labels:
   - color: e899cd
     name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Measure/OuterMeasure.lean
-  mathlib4_pr: 3325
+  mathlib4_pr: 3351
   ported: false
   source:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
