@@ -10622,7 +10622,19 @@ linear_algebra.dimension:
       to conclude.
 
       '
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/Dimension.lean
+  mathlib4_pr: 3354
   ported: false
+  source:
+    commit: 3a2039ad20626aebbece10cddb18ef010f7d912d
+    repo: leanprover-community/mathlib
 linear_algebra.direct_sum.finsupp:
   mathlib4_file: Mathlib/LinearAlgebra/DirectSum/Finsupp.lean
   mathlib4_pr: 3205
