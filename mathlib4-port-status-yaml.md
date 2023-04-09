@@ -13764,6 +13764,8 @@ set_theory.zfc.basic:
   mathlib4_pr: 3165
   mathlib4_sync_prs:
   - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
     - color: ffee44
       name: awaiting-review
     - color: D4C5F9
