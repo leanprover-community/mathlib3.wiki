@@ -2717,7 +2717,7 @@ ring_theory.witt_vector.structure_polynomial: 'No'
 ring_theory.witt_vector.teichmuller: 'No'
 ring_theory.witt_vector.truncated: 'No'
 ring_theory.witt_vector.verschiebung: 'No'
-ring_theory.witt_vector.witt_polynomial: 'No'
+ring_theory.witt_vector.witt_polynomial: No mathlib4#3355 c3019c79074b0619edb4b27553a91b2e82242395
 ring_theory.zmod: Yes mathlib4#3257 00d163e35035c3577c1c79fa53b68de17781ffc1
 set_theory.cardinal.basic: Yes mathlib4#2084 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 set_theory.cardinal.cofinality: Yes mathlib4#2479 bb168510ef455e9280a152e7f31673cabd3d7496
