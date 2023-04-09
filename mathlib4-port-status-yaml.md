@@ -13666,8 +13666,6 @@ set_theory.cardinal.basic:
       name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3247
   ported: true
   source:
@@ -13696,8 +13694,6 @@ set_theory.cardinal.divisibility:
       name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3247
   ported: true
   source:
