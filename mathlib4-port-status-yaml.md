@@ -13660,16 +13660,9 @@ ring_theory.zmod:
 set_theory.cardinal.basic:
   mathlib4_file: Mathlib/SetTheory/Cardinal/Basic.lean
   mathlib4_pr: 2084
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3247
   ported: true
   source:
-    commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+    commit: ea050b44c0f9aba9d16a948c7cc7d2e7c8493567
     repo: leanprover-community/mathlib
 set_theory.cardinal.cofinality:
   mathlib4_file: Mathlib/SetTheory/Cardinal/Cofinality.lean
@@ -13688,16 +13681,9 @@ set_theory.cardinal.continuum:
 set_theory.cardinal.divisibility:
   mathlib4_file: Mathlib/SetTheory/Cardinal/Divisibility.lean
   mathlib4_pr: 2473
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3247
   ported: true
   source:
-    commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
+    commit: ea050b44c0f9aba9d16a948c7cc7d2e7c8493567
     repo: leanprover-community/mathlib
 set_theory.cardinal.finite:
   mathlib4_file: Mathlib/SetTheory/Cardinal/Finite.lean
