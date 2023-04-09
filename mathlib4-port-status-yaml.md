@@ -13762,6 +13762,13 @@ set_theory.surreal.dyadic:
 set_theory.zfc.basic:
   mathlib4_file: Mathlib/SetTheory/Zfc/Basic.lean
   mathlib4_pr: 3165
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3345
   ported: true
   source:
     commit: 98bbc3526516bca903bff09ea10c4206bf079e6b
