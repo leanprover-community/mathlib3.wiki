@@ -5156,7 +5156,17 @@ category_theory.sites.adjunction:
 category_theory.sites.canonical:
   ported: false
 category_theory.sites.closed:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Sites/Closed.lean
+  mathlib4_pr: 3356
   ported: false
+  source:
+    commit: 4cfc30e317caad46858393f1a7a33f609296cc30
+    repo: leanprover-community/mathlib
 category_theory.sites.compatible_plus:
   ported: false
 category_theory.sites.compatible_sheafification:
