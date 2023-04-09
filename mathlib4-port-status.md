@@ -1478,7 +1478,7 @@ data.list.sigma: Yes mathlib4#1493 f808feb6c18afddb25e66a71d317643cf7fb5fbb
 data.list.sort: Yes mathlib4#1632 f694c7dead66f5d4c80f446c796a5aad14707f0e
 data.list.sublists: Yes mathlib4#1494 ccad6d5093bd2f5c6ca621fc74674cce51355af6
 data.list.tfae: Yes mathlib4#1354 5a3e819569b0f12cbec59d740a2613018e7b8eec
-data.list.to_finsupp: 'No'
+data.list.to_finsupp: No mathlib4#3350 06a655b5fcfbda03502f9158bbf6c0f1400886f9
 data.list.zip: Yes mathlib4#1416 134625f523e737f650a6ea7f0c82a6177e45e622
 data.matrix.basic: Yes mathlib4#2960 3e068ece210655b7b9a9477c3aff38a492400aa1 Likely
   to be annoying without leanprover/lean4#2042. It would be best to wait for mathlib3#18696.
@@ -2263,7 +2263,7 @@ measure_theory.measure.lebesgue: 'No'
 measure_theory.measure.measure_space: No mathlib4#3324 88fcb83fe7996142dfcfe7368d31304a9adc874a
 measure_theory.measure.measure_space_def: No mathlib4#3325 146a2eed7ad5887ade571e073d0805d2ac618043
 measure_theory.measure.mutually_singular: 'No'
-measure_theory.measure.null_measurable: 'No'
+measure_theory.measure.null_measurable: No mathlib4#3349 e4edb23029fff178210b9945dcb77d293f001e1c
 measure_theory.measure.open_pos: 'No'
 measure_theory.measure.outer_measure: No mathlib4#3325 32253a1a1071173b33dc7d6a218cf722c6feb514
 measure_theory.measure.portmanteau: 'No'

@@ -4055,6 +4055,11 @@ category_theory.groupoid.basic:
     commit: 740acc0e6f9adf4423f92a485d0456fc271482da
     repo: leanprover-community/mathlib
 category_theory.groupoid.free_groupoid:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Groupoid/FreeGroupoid.lean
   mathlib4_pr: 3347
   ported: false
@@ -7435,7 +7440,12 @@ data.list.tfae:
     commit: 5a3e819569b0f12cbec59d740a2613018e7b8eec
     repo: leanprover-community/mathlib
 data.list.to_finsupp:
+  mathlib4_file: Mathlib/Data/List/ToFinsupp.lean
+  mathlib4_pr: 3350
   ported: false
+  source:
+    commit: 06a655b5fcfbda03502f9158bbf6c0f1400886f9
+    repo: leanprover-community/mathlib
 data.list.zip:
   mathlib4_file: Mathlib/Data/List/Zip.lean
   mathlib4_pr: 1416
@@ -11452,6 +11462,8 @@ measure_theory.measure.measure_space_def:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Measure/MeasureSpaceDef.lean
@@ -11463,13 +11475,25 @@ measure_theory.measure.measure_space_def:
 measure_theory.measure.mutually_singular:
   ported: false
 measure_theory.measure.null_measurable:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/MeasureTheory/Measure/NullMeasurable.lean
+  mathlib4_pr: 3349
   ported: false
+  source:
+    commit: e4edb23029fff178210b9945dcb77d293f001e1c
+    repo: leanprover-community/mathlib
 measure_theory.measure.open_pos:
   ported: false
 measure_theory.measure.outer_measure:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Measure/OuterMeasure.lean
