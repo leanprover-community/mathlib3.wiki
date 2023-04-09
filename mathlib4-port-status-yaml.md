@@ -14824,6 +14824,11 @@ topology.metric_space.metrizable_uniformity:
 topology.metric_space.partition_of_unity:
   ported: false
 topology.metric_space.pi_nat:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Topology/MetricSpace/PiNat.lean
   mathlib4_pr: 3344
   ported: false
