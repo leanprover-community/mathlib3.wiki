@@ -1465,6 +1465,11 @@ algebra.module.prod:
     commit: a437a2499163d85d670479f69f625f461cc5fef9
     repo: leanprover-community/mathlib
 algebra.module.projective:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Module/Projective.lean
   mathlib4_pr: 3335
   ported: false
