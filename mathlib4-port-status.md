@@ -1825,7 +1825,7 @@ field_theory.finite.basic: 'No'
 field_theory.finite.galois_field: 'No'
 field_theory.finite.polynomial: 'No'
 field_theory.finite.trace: 'No'
-field_theory.finiteness: No mathlib4#3373 039a089d2a4b93c761b234f3e5f5aeb752bac60f
+field_theory.finiteness: Yes mathlib4#3373 039a089d2a4b93c761b234f3e5f5aeb752bac60f
 field_theory.fixed: 'No'
 field_theory.galois: 'No'
 field_theory.intermediate_field: 'No'
@@ -2189,7 +2189,7 @@ measure_theory.decomposition.unsigned_hahn: 'No'
 measure_theory.function.ae_eq_fun: 'No'
 measure_theory.function.ae_eq_of_integral: 'No'
 measure_theory.function.ae_measurable_order: 'No'
-measure_theory.function.ae_measurable_sequence: 'No'
+measure_theory.function.ae_measurable_sequence: No mathlib4#2358 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 measure_theory.function.conditional_expectation.basic: 'No'
 measure_theory.function.conditional_expectation.indicator: 'No'
 measure_theory.function.conditional_expectation.real: 'No'

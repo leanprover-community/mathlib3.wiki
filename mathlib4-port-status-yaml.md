@@ -9619,12 +9619,9 @@ field_theory.finite.polynomial:
 field_theory.finite.trace:
   ported: false
 field_theory.finiteness:
-  labels:
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/FieldTheory/Finiteness.lean
   mathlib4_pr: 3373
-  ported: false
+  ported: true
   source:
     commit: 039a089d2a4b93c761b234f3e5f5aeb752bac60f
     repo: leanprover-community/mathlib
@@ -11228,7 +11225,15 @@ measure_theory.function.ae_eq_of_integral:
 measure_theory.function.ae_measurable_order:
   ported: false
 measure_theory.function.ae_measurable_sequence:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/MeasureTheory/Function/AEMeasurableSequence.lean
+  mathlib4_pr: 2358
   ported: false
+  source:
+    commit: 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
+    repo: leanprover-community/mathlib
 measure_theory.function.conditional_expectation.basic:
   ported: false
 measure_theory.function.conditional_expectation.indicator:
