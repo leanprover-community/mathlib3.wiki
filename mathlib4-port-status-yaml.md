@@ -3718,8 +3718,8 @@ category_theory.category.basic:
   mathlib4_pr: 749
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3340
@@ -3933,8 +3933,8 @@ category_theory.fin_category:
   mathlib4_pr: 2423
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3340
@@ -3947,8 +3947,8 @@ category_theory.full_subcategory:
   mathlib4_pr: 1126
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3340
@@ -4063,8 +4063,8 @@ category_theory.groupoid:
   mathlib4_pr: 2282
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3340
@@ -4098,8 +4098,8 @@ category_theory.groupoid.vertex_group:
   mathlib4_pr: 2609
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3340
@@ -4223,8 +4223,8 @@ category_theory.limits.cones:
   mathlib4_pr: 2337
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3340
@@ -5121,8 +5121,8 @@ category_theory.products.basic:
   mathlib4_pr: 2211
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3340
@@ -5246,8 +5246,8 @@ category_theory.sites.sheaf_of_types:
   mathlib4_pr: 3223
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3340
