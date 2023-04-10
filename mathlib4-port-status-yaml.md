@@ -2012,17 +2012,13 @@ algebra.order.positive.ring:
     repo: leanprover-community/mathlib
 algebra.order.rearrangement:
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Order/Rearrangement.lean
   mathlib4_pr: 2268
   ported: false
   source:
-    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    commit: b3f25363ae62cb169e72cd6b8b1ac97bacf21ca7
     repo: leanprover-community/mathlib
 algebra.order.ring.abs:
   mathlib4_file: Mathlib/Algebra/Order/Ring/Abs.lean
