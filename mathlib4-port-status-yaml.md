@@ -9723,6 +9723,8 @@ field_theory.finite.trace:
   ported: false
 field_theory.finiteness:
   labels:
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   - color: 06e039
