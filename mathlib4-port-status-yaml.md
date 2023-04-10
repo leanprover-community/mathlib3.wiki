@@ -10636,10 +10636,12 @@ linear_algebra.dimension:
 
       '
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/LinearAlgebra/Dimension.lean
   mathlib4_pr: 3354
   ported: false
@@ -11923,16 +11925,9 @@ order.antichain:
 order.antisymmetrization:
   mathlib4_file: Mathlib/Order/Antisymmetrization.lean
   mathlib4_pr: 876
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3207
   ported: true
   source:
-    commit: f1a2caaf51ef593799107fe9a8d5e411599f3996
+    commit: 3353f661228bd27f632c600cd1a58b874d847c90
     repo: leanprover-community/mathlib
 order.atoms:
   mathlib4_file: Mathlib/Order/Atoms.lean
@@ -12693,16 +12688,9 @@ order.rel_classes:
 order.rel_iso.basic:
   mathlib4_file: Mathlib/Order/RelIso/Basic.lean
   mathlib4_pr: 772
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3207
   ported: true
   source:
-    commit: 76171581280d5b5d1e2d1f4f37e5420357bdc636
+    commit: 3353f661228bd27f632c600cd1a58b874d847c90
     repo: leanprover-community/mathlib
 order.rel_iso.group:
   mathlib4_file: Mathlib/Order/RelIso/Group.lean
