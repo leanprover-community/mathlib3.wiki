@@ -9694,6 +9694,8 @@ field_theory.finiteness:
     name: mathlib-port
   - color: 06e039
     name: ready-to-merge
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/FieldTheory/Finiteness.lean
   mathlib4_pr: 3373
   ported: false
@@ -13617,6 +13619,8 @@ ring_theory.witt_vector.witt_polynomial:
     name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/RingTheory/WittVector/WittPolynomial.lean
   mathlib4_pr: 3355
   ported: false
