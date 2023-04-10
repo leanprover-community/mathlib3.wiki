@@ -2010,10 +2010,10 @@ algebra.order.positive.ring:
     repo: leanprover-community/mathlib
 algebra.order.rearrangement:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Order/Rearrangement.lean
   mathlib4_pr: 2268
   ported: false
@@ -9018,10 +9018,10 @@ data.seq.seq:
   comment:
     message: merge mathlib#18284 first
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Seq/Seq.lean
   mathlib4_pr: 3187
   ported: false
@@ -14733,10 +14733,10 @@ topology.list:
     repo: leanprover-community/mathlib
 topology.local_at_target:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/LocalAtTarget.lean
   mathlib4_pr: 2205
   ported: false
