@@ -3042,6 +3042,8 @@ analysis.locally_convex.polar:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/LocallyConvex/Polar.lean
@@ -6080,6 +6082,7 @@ data.analysis.topology:
 data.array.lemmas:
   comment:
     message: not needed
+    should_port: false
   ported: false
 data.bitvec.basic:
   labels:
@@ -6740,6 +6743,9 @@ data.finsupp.well_founded:
     commit: 5fd3186f1ec30a75d5f65732e3ce5e623382556f
     repo: leanprover-community/mathlib
 data.fintype.array:
+  comment:
+    message: not needed
+    should_port: false
   ported: false
 data.fintype.basic:
   comment:
@@ -11082,6 +11088,7 @@ logic.encodable.lattice:
 logic.equiv.array:
   comment:
     message: not needed
+    should_port: false
   ported: false
 logic.equiv.basic:
   mathlib4_file: Mathlib/Logic/Equiv/Basic.lean
@@ -14053,6 +14060,8 @@ topology.algebra.module.weak_dual:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/Algebra/Module/WeakDual.lean
