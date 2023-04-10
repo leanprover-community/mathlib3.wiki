@@ -12402,14 +12402,9 @@ order.grade:
     commit: 9003f28797c0664a49e4179487267c494477d853
     repo: leanprover-community/mathlib
 order.height:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Order/Height.lean
   mathlib4_pr: 2186
-  ported: false
+  ported: true
   source:
     commit: bf27744463e9620ca4e4ebe951fe83530ae6949b
     repo: leanprover-community/mathlib
