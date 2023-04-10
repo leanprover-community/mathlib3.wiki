@@ -3988,8 +3988,6 @@ category_theory.glue_data:
     repo: leanprover-community/mathlib
 category_theory.graded_object:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/GradedObject.lean
