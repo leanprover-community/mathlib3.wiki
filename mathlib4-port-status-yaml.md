@@ -2652,8 +2652,8 @@ algebraic_topology.simplex_category:
     repo: leanprover-community/mathlib
 algebraic_topology.simplicial_object:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicTopology/SimplicialObject.lean
@@ -7441,6 +7441,8 @@ data.matrix.pequiv:
     commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
     repo: leanprover-community/mathlib
 data.matrix.rank:
+  comment:
+    message: Please wait for mathlib3#18784 and mathlib3#18778
   ported: false
 data.matrix.reflection:
   ported: false
@@ -13526,8 +13528,8 @@ ring_theory.witt_vector.verschiebung:
   ported: false
 ring_theory.witt_vector.witt_polynomial:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/WittVector/WittPolynomial.lean
