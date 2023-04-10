@@ -3403,14 +3403,9 @@ analysis.sum_integral_comparisons:
 analysis.von_neumann_algebra.basic:
   ported: false
 category_theory.Fintype:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/FintypeCat.lean
   mathlib4_pr: 3365
-  ported: false
+  ported: true
   source:
     commit: c3019c79074b0619edb4b27553a91b2e82242395
     repo: leanprover-community/mathlib
