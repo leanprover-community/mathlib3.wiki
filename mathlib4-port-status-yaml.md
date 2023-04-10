@@ -3017,17 +3017,7 @@ analysis.locally_convex.bounded:
 analysis.locally_convex.continuous_of_bounded:
   ported: false
 analysis.locally_convex.polar:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Analysis/LocallyConvex/Polar.lean
-  mathlib4_pr: 3367
   ported: false
-  source:
-    commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
-    repo: leanprover-community/mathlib
 analysis.locally_convex.strong_topology:
   ported: false
 analysis.locally_convex.weak_dual:
@@ -5194,17 +5184,7 @@ category_theory.sites.left_exact:
 category_theory.sites.limits:
   ported: false
 category_theory.sites.plus:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/CategoryTheory/Sites/Plus.lean
-  mathlib4_pr: 3352
   ported: false
-  source:
-    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
-    repo: leanprover-community/mathlib
 category_theory.sites.pretopology:
   mathlib4_file: Mathlib/CategoryTheory/Sites/Pretopology.lean
   mathlib4_pr: 3093
@@ -9733,17 +9713,7 @@ field_theory.minpoly.field:
 field_theory.minpoly.is_integrally_closed:
   ported: false
 field_theory.mv_polynomial:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/FieldTheory/MvPolynomial.lean
-  mathlib4_pr: 3372
   ported: false
-  source:
-    commit: 039a089d2a4b93c761b234f3e5f5aeb752bac60f
-    repo: leanprover-community/mathlib
 field_theory.normal:
   ported: false
 field_theory.perfect_closure:
