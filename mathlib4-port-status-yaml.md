@@ -10639,7 +10639,7 @@ linear_algebra.dimension:
   mathlib4_pr: 3354
   ported: false
   source:
-    commit: 3a2039ad20626aebbece10cddb18ef010f7d912d
+    commit: 45ce3929e3bf9a086a216feea3b1ab6c14bf0e67
     repo: leanprover-community/mathlib
 linear_algebra.direct_sum.finsupp:
   mathlib4_file: Mathlib/LinearAlgebra/DirectSum/Finsupp.lean
