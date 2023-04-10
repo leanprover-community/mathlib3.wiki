@@ -10269,7 +10269,19 @@ group_theory.solvable:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
 group_theory.specific_groups.alternating:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/GroupTheory/SpecificGroups/Alternating.lean
+  mathlib4_pr: 3371
   ported: false
+  source:
+    commit: 0f6670b8af2dff699de1c0b4b49039b31bc13c46
+    repo: leanprover-community/mathlib
 group_theory.specific_groups.cyclic:
   ported: false
 group_theory.specific_groups.dihedral:

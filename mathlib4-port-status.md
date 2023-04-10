@@ -1954,7 +1954,7 @@ group_theory.schreier: 'No'
 group_theory.schur_zassenhaus: 'No'
 group_theory.semidirect_product: Yes mathlib4#1878 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 group_theory.solvable: Yes mathlib4#2221 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
-group_theory.specific_groups.alternating: 'No'
+group_theory.specific_groups.alternating: No mathlib4#3371 0f6670b8af2dff699de1c0b4b49039b31bc13c46
 group_theory.specific_groups.cyclic: 'No'
 group_theory.specific_groups.dihedral: 'No'
 group_theory.specific_groups.quaternion: 'No'
