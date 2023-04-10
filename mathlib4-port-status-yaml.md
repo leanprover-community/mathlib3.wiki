@@ -3040,10 +3040,10 @@ analysis.locally_convex.continuous_of_bounded:
   ported: false
 analysis.locally_convex.polar:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/LocallyConvex/Polar.lean
@@ -14058,10 +14058,10 @@ topology.algebra.module.strong_topology:
   ported: false
 topology.algebra.module.weak_dual:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/Algebra/Module/WeakDual.lean
