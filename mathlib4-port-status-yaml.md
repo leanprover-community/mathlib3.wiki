@@ -10695,7 +10695,17 @@ linear_algebra.free_module.basic:
 linear_algebra.free_module.determinant:
   ported: false
 linear_algebra.free_module.finite.basic:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/FreeModule/Finite/Basic.lean
+  mathlib4_pr: 3364
   ported: false
+  source:
+    commit: 59628387770d82eb6f6dd7b7107308aa2509ec95
+    repo: leanprover-community/mathlib
 linear_algebra.free_module.finite.matrix:
   ported: false
 linear_algebra.free_module.finite.rank:

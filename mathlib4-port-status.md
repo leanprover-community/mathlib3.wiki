@@ -2047,7 +2047,7 @@ linear_algebra.finsupp_vector_space: Yes mathlib4#3294 59628387770d82eb6f6dd7b71
 linear_algebra.free_algebra: 'No'
 linear_algebra.free_module.basic: Yes mathlib4#3317 4e7e7009099d4a88a750de710909b95487bf0124
 linear_algebra.free_module.determinant: 'No'
-linear_algebra.free_module.finite.basic: 'No'
+linear_algebra.free_module.finite.basic: No mathlib4#3364 59628387770d82eb6f6dd7b7107308aa2509ec95
 linear_algebra.free_module.finite.matrix: 'No'
 linear_algebra.free_module.finite.rank: 'No'
 linear_algebra.free_module.ideal_quotient: 'No'
