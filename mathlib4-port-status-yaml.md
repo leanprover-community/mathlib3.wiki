@@ -3404,10 +3404,10 @@ analysis.von_neumann_algebra.basic:
   ported: false
 category_theory.Fintype:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/FintypeCat.lean
   mathlib4_pr: 3365
   ported: false
@@ -3993,10 +3993,10 @@ category_theory.glue_data:
     repo: leanprover-community/mathlib
 category_theory.graded_object:
   labels:
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/GradedObject.lean
   mathlib4_pr: 3342
   ported: false
