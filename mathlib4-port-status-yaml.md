@@ -3424,7 +3424,17 @@ analysis.sum_integral_comparisons:
 analysis.von_neumann_algebra.basic:
   ported: false
 category_theory.Fintype:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Fintype.lean
+  mathlib4_pr: 3365
   ported: false
+  source:
+    commit: c3019c79074b0619edb4b27553a91b2e82242395
+    repo: leanprover-community/mathlib
 category_theory.abelian.basic:
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Basic.lean
   mathlib4_pr: 2769
@@ -5339,8 +5349,8 @@ category_theory.triangulated.rotate:
     repo: leanprover-community/mathlib
 category_theory.triangulated.triangulated:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Triangulated/Triangulated.lean
