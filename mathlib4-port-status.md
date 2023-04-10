@@ -202,7 +202,7 @@ algebra.group.pi: Yes mathlib4#1088 b3f25363ae62cb169e72cd6b8b1ac97bacf21ca7
 algebra.group.prod: Yes mathlib4#968 cf9386b56953fb40904843af98b7a80757bbe7f9
 algebra.group.semiconj: Yes mathlib4#457 a148d797a1094ab554ad4183a4ad6f130358ef64
 algebra.group.type_tags: Yes mathlib4#832 2e0975f6a25dd3fbfb9e41556a77f075f6269748
-algebra.group.ulift: Yes mathlib4#906 13e18cfa070ea337ea960176414f5ae3a1534aae
+algebra.group.ulift: Yes mathlib4#906 564bcc44d2b394a50c0cd6340c14a6b02a50a99a
 algebra.group.unique_prods: Yes mathlib4#1764 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 algebra.group.units: Yes mathlib4#457 369525b73f229ccd76a6ec0e0e0bf2be57599768
 algebra.group.with_one.basic: Yes mathlib4#922 4dc134b97a3de65ef2ed881f3513d56260971562
@@ -2047,7 +2047,7 @@ linear_algebra.finsupp_vector_space: Yes mathlib4#3294 59628387770d82eb6f6dd7b71
 linear_algebra.free_algebra: 'No'
 linear_algebra.free_module.basic: Yes mathlib4#3317 4e7e7009099d4a88a750de710909b95487bf0124
 linear_algebra.free_module.determinant: 'No'
-linear_algebra.free_module.finite.basic: No mathlib4#3364 59628387770d82eb6f6dd7b7107308aa2509ec95
+linear_algebra.free_module.finite.basic: Yes mathlib4#3364 59628387770d82eb6f6dd7b7107308aa2509ec95
 linear_algebra.free_module.finite.matrix: 'No'
 linear_algebra.free_module.finite.rank: 'No'
 linear_algebra.free_module.ideal_quotient: 'No'
@@ -2486,7 +2486,7 @@ order.pfilter: Yes mathlib4#2351 740acc0e6f9adf4423f92a485d0456fc271482da
 order.prime_ideal: Yes mathlib4#2352 740acc0e6f9adf4423f92a485d0456fc271482da
 order.prop_instances: Yes mathlib4#792 6623e6af705e97002a9054c1c05a980180276fc1
 order.rel_classes: Yes mathlib4#560 bc7d81beddb3d6c66f71449c5bc76c38cb77cf9e
-order.rel_iso.basic: Yes mathlib4#772 3353f661228bd27f632c600cd1a58b874d847c90
+order.rel_iso.basic: Yes mathlib4#772 f29120f82f6e24a6f6579896dfa2de6769fec962
 order.rel_iso.group: Yes mathlib4#813 62a5626868683c104774de8d85b9855234ac807c
 order.rel_iso.set: Yes mathlib4#1005 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 order.semiconj_Sup: Yes mathlib4#1265 422e70f7ce183d2900c586a8cda8381e788a0c62
@@ -2717,7 +2717,7 @@ ring_theory.witt_vector.truncated: 'No'
 ring_theory.witt_vector.verschiebung: 'No'
 ring_theory.witt_vector.witt_polynomial: No mathlib4#3355 c3019c79074b0619edb4b27553a91b2e82242395
 ring_theory.zmod: Yes mathlib4#3257 00d163e35035c3577c1c79fa53b68de17781ffc1
-set_theory.cardinal.basic: Yes mathlib4#2084 9dba31df156d9d65b9d78db449542ca73d147c68
+set_theory.cardinal.basic: Yes mathlib4#2084 e05ead7993520a432bec94ac504842d90707ad63
 set_theory.cardinal.cofinality: Yes mathlib4#2479 7c2ce0c2da15516b4e65d0c9e254bb6dc93abd1f
 set_theory.cardinal.continuum: Yes mathlib4#2474 e08a42b2dd544cf11eba72e5fc7bf199d4349925
 set_theory.cardinal.divisibility: Yes mathlib4#2473 ea050b44c0f9aba9d16a948c7cc7d2e7c8493567

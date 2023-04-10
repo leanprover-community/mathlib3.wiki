@@ -925,16 +925,9 @@ algebra.group.type_tags:
 algebra.group.ulift:
   mathlib4_file: Mathlib/Algebra/Group/ULift.lean
   mathlib4_pr: 906
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3362
   ported: true
   source:
-    commit: 13e18cfa070ea337ea960176414f5ae3a1534aae
+    commit: 564bcc44d2b394a50c0cd6340c14a6b02a50a99a
     repo: leanprover-community/mathlib
 algebra.group.unique_prods:
   mathlib4_file: Mathlib/Algebra/Group/UniqueProds.lean
@@ -5943,10 +5936,10 @@ control.fix:
     repo: leanprover-community/mathlib
 control.fold:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Control/Fold.lean
   mathlib4_pr: 2341
   ported: false
@@ -10749,14 +10742,9 @@ linear_algebra.free_module.basic:
 linear_algebra.free_module.determinant:
   ported: false
 linear_algebra.free_module.finite.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/FreeModule/Finite/Basic.lean
   mathlib4_pr: 3364
-  ported: false
+  ported: true
   source:
     commit: 59628387770d82eb6f6dd7b7107308aa2509ec95
     repo: leanprover-community/mathlib
@@ -12726,16 +12714,9 @@ order.rel_classes:
 order.rel_iso.basic:
   mathlib4_file: Mathlib/Order/RelIso/Basic.lean
   mathlib4_pr: 772
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3362
   ported: true
   source:
-    commit: 3353f661228bd27f632c600cd1a58b874d847c90
+    commit: f29120f82f6e24a6f6579896dfa2de6769fec962
     repo: leanprover-community/mathlib
 order.rel_iso.group:
   mathlib4_file: Mathlib/Order/RelIso/Group.lean
@@ -13695,16 +13676,9 @@ ring_theory.zmod:
 set_theory.cardinal.basic:
   mathlib4_file: Mathlib/SetTheory/Cardinal/Basic.lean
   mathlib4_pr: 2084
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3362
   ported: true
   source:
-    commit: 9dba31df156d9d65b9d78db449542ca73d147c68
+    commit: e05ead7993520a432bec94ac504842d90707ad63
     repo: leanprover-community/mathlib
 set_theory.cardinal.cofinality:
   mathlib4_file: Mathlib/SetTheory/Cardinal/Cofinality.lean
