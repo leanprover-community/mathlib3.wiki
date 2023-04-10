@@ -2140,8 +2140,7 @@ logic.embedding.basic: Yes mathlib4#700 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 logic.embedding.set: Yes mathlib4#986 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 logic.encodable.basic: Yes mathlib4#1517 7c523cb78f4153682c2929e3006c863bfef463d0
 logic.encodable.lattice: Yes mathlib4#1571 9003f28797c0664a49e4179487267c494477d853
-logic.equiv.array: No currently contains `d_array`s which I believe are not in Lean
-  4; maybe see `data.array.lemmas` above?
+logic.equiv.array: No not needed
 logic.equiv.basic: Yes mathlib4#631 d2d8742b0c21426362a9dacebc6005db895ca963
 logic.equiv.defs: Yes mathlib4#550 c4658a649d216f57e99621708b09dcb3dcccbd23
 logic.equiv.embedding: Yes mathlib4#1021 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
@@ -2784,7 +2783,7 @@ topology.algebra.module.multilinear: No mathlib4#3348 284fdd2962e67d2932fa3a79ce
   Please wait for mathlib3#18766
 topology.algebra.module.simple: Yes mathlib4#3307 f430769b562e0cedef59ee1ed968d67e0e0c86ba
 topology.algebra.module.strong_topology: 'No'
-topology.algebra.module.weak_dual: 'No'
+topology.algebra.module.weak_dual: No mathlib4#3366 f2ce6086713c78a7f880485f7917ea547a215982
 topology.algebra.monoid: Yes mathlib4#2245 6efec6bb9fcaed3cf1baaddb2eaadd8a2a06679c
 topology.algebra.mul_action: Yes mathlib4#2013 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 topology.algebra.nonarchimedean.adic_topology: 'No'

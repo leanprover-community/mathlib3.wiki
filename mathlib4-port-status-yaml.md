@@ -3429,7 +3429,7 @@ category_theory.Fintype:
     name: WIP
   - color: 006B75
     name: mathlib-port
-  mathlib4_file: Mathlib/CategoryTheory/Fintype.lean
+  mathlib4_file: Mathlib/CategoryTheory/FintypeCat.lean
   mathlib4_pr: 3365
   ported: false
   source:
@@ -11071,8 +11071,7 @@ logic.encodable.lattice:
     repo: leanprover-community/mathlib
 logic.equiv.array:
   comment:
-    message: currently contains `d_array`s which I believe are not in Lean 4; maybe
-      see `data.array.lemmas` above?
+    message: not needed
   ported: false
 logic.equiv.basic:
   mathlib4_file: Mathlib/Logic/Equiv/Basic.lean
@@ -14041,7 +14040,17 @@ topology.algebra.module.simple:
 topology.algebra.module.strong_topology:
   ported: false
 topology.algebra.module.weak_dual:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Algebra/Module/WeakDual.lean
+  mathlib4_pr: 3366
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.algebra.monoid:
   mathlib4_file: Mathlib/Topology/Algebra/Monoid.lean
   mathlib4_pr: 2245
