@@ -5244,7 +5244,7 @@ category_theory.triangulated.basic:
   mathlib4_pr: 3046
   ported: true
   source:
-    commit: 94d4e70e97c36c896cb70fb42821acfed040de60
+    commit: 6876fa15e3158ff3e4a4e2af1fb6e1945c6e8803
     repo: leanprover-community/mathlib
 category_theory.triangulated.pretriangulated:
   mathlib4_file: Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean
@@ -5258,17 +5258,12 @@ category_theory.triangulated.rotate:
   mathlib4_pr: 3047
   ported: true
   source:
-    commit: 6876fa15e3158ff3e4a4e2af1fb6e1945c6e8803
+    commit: 94d4e70e97c36c896cb70fb42821acfed040de60
     repo: leanprover-community/mathlib
 category_theory.triangulated.triangulated:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Triangulated/Triangulated.lean
   mathlib4_pr: 3072
-  ported: false
+  ported: true
   source:
     commit: 19786714ebe478f40b503acb4705fb058ba47303
     repo: leanprover-community/mathlib
