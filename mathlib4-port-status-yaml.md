@@ -2895,10 +2895,10 @@ analysis.convex.extreme:
     repo: leanprover-community/mathlib
 analysis.convex.function:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Convex/Function.lean
   mathlib4_pr: 3152
   ported: false
@@ -9854,8 +9854,10 @@ geometry.manifold.bump_function:
   ported: false
 geometry.manifold.charted_space:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: cc317c
+    name: help-wanted
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Geometry/Manifold/ChartedSpace.lean
