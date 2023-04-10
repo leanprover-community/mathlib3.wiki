@@ -3039,7 +3039,17 @@ analysis.locally_convex.bounded:
 analysis.locally_convex.continuous_of_bounded:
   ported: false
 analysis.locally_convex.polar:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/LocallyConvex/Polar.lean
+  mathlib4_pr: 3367
   ported: false
+  source:
+    commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
+    repo: leanprover-community/mathlib
 analysis.locally_convex.strong_topology:
   ported: false
 analysis.locally_convex.weak_dual:
@@ -14041,12 +14051,12 @@ topology.algebra.module.strong_topology:
   ported: false
 topology.algebra.module.weak_dual:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/Algebra/Module/WeakDual.lean
-  mathlib4_pr: 3366
+  mathlib4_pr: 3367
   ported: false
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
