@@ -927,8 +927,6 @@ algebra.group.ulift:
   mathlib4_pr: 906
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
     - color: ffee44
       name: awaiting-review
     - color: D4C5F9
@@ -3209,8 +3207,6 @@ analysis.normed_space.banach_steinhaus:
   ported: false
 analysis.normed_space.basic:
   labels:
-  - color: e899cd
-    name: WIP
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -12698,8 +12694,6 @@ order.rel_iso.basic:
   mathlib4_pr: 772
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
     - color: ffee44
       name: awaiting-review
     - color: D4C5F9
@@ -13669,8 +13663,6 @@ set_theory.cardinal.basic:
   mathlib4_pr: 2084
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
     - color: ffee44
       name: awaiting-review
     - color: D4C5F9
