@@ -10886,6 +10886,8 @@ linear_algebra.pi:
     repo: leanprover-community/mathlib
 linear_algebra.pi_tensor_product:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: e899cd
     name: WIP
   - color: 006B75
