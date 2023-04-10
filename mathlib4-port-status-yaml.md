@@ -2654,8 +2654,6 @@ algebraic_topology.simplicial_object:
   labels:
   - color: e899cd
     name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicTopology/SimplicialObject.lean
@@ -7374,14 +7372,9 @@ data.list.tfae:
     commit: 5a3e819569b0f12cbec59d740a2613018e7b8eec
     repo: leanprover-community/mathlib
 data.list.to_finsupp:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/List/ToFinsupp.lean
   mathlib4_pr: 3350
-  ported: false
+  ported: true
   source:
     commit: 06a655b5fcfbda03502f9158bbf6c0f1400886f9
     repo: leanprover-community/mathlib
@@ -9627,14 +9620,8 @@ field_theory.finite.trace:
   ported: false
 field_theory.finiteness:
   labels:
-  - color: bfd4f2
-    name: delegated
   - color: 006B75
     name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/FieldTheory/Finiteness.lean
   mathlib4_pr: 3373
   ported: false
@@ -10880,17 +10867,15 @@ linear_algebra.quotient:
     repo: leanprover-community/mathlib
 linear_algebra.quotient_pi:
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/QuotientPi.lean
   mathlib4_pr: 2378
   ported: false
   source:
-    commit: e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
+    commit: 398f60f60b43ef42154bd2bdadf5133daf1577a4
     repo: leanprover-community/mathlib
 linear_algebra.ray:
   mathlib4_file: Mathlib/LinearAlgebra/Ray.lean
@@ -14794,8 +14779,8 @@ topology.metric_space.partition_of_unity:
   ported: false
 topology.metric_space.pi_nat:
   mathlib4_file: Mathlib/Topology/MetricSpace/PiNat.lean
-  mathlib4_pr: 3357
-  ported: false
+  mathlib4_pr: 3344
+  ported: true
   source:
     commit: e1a7bdeb4fd826b7e71d130d34988f0a2d26a177
     repo: leanprover-community/mathlib

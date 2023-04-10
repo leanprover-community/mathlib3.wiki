@@ -1478,7 +1478,7 @@ data.list.sigma: Yes mathlib4#1493 f808feb6c18afddb25e66a71d317643cf7fb5fbb
 data.list.sort: Yes mathlib4#1632 f694c7dead66f5d4c80f446c796a5aad14707f0e
 data.list.sublists: Yes mathlib4#1494 ccad6d5093bd2f5c6ca621fc74674cce51355af6
 data.list.tfae: Yes mathlib4#1354 5a3e819569b0f12cbec59d740a2613018e7b8eec
-data.list.to_finsupp: No mathlib4#3350 06a655b5fcfbda03502f9158bbf6c0f1400886f9
+data.list.to_finsupp: Yes mathlib4#3350 06a655b5fcfbda03502f9158bbf6c0f1400886f9
 data.list.zip: Yes mathlib4#1416 134625f523e737f650a6ea7f0c82a6177e45e622
 data.matrix.basic: Yes mathlib4#2960 3e068ece210655b7b9a9477c3aff38a492400aa1 Likely
   to be annoying without leanprover/lean4#2042. It would be best to wait for mathlib3#18696.
@@ -2118,7 +2118,7 @@ linear_algebra.quadratic_form.isometry: 'No'
 linear_algebra.quadratic_form.prod: 'No'
 linear_algebra.quadratic_form.real: 'No'
 linear_algebra.quotient: Yes mathlib4#2286 48085f140e684306f9e7da907cd5932056d1aded
-linear_algebra.quotient_pi: No mathlib4#2378 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
+linear_algebra.quotient_pi: No mathlib4#2378 398f60f60b43ef42154bd2bdadf5133daf1577a4
 linear_algebra.ray: Yes mathlib4#2468 0f6670b8af2dff699de1c0b4b49039b31bc13c46
 linear_algebra.sesquilinear_form: Yes mathlib4#2607 87c54600fe3cdc7d32ff5b50873ac724d86aef8d
 linear_algebra.smodeq: Yes mathlib4#2788 146d3d1fa59c091fedaad8a4afa09d6802886d24
@@ -2932,7 +2932,7 @@ topology.metric_space.metric_separated: Yes mathlib4#2608 57ac39bd365c2f80589a70
 topology.metric_space.metrizable: 'No'
 topology.metric_space.metrizable_uniformity: 'No'
 topology.metric_space.partition_of_unity: 'No'
-topology.metric_space.pi_nat: No mathlib4#3357 e1a7bdeb4fd826b7e71d130d34988f0a2d26a177
+topology.metric_space.pi_nat: Yes mathlib4#3344 e1a7bdeb4fd826b7e71d130d34988f0a2d26a177
 topology.metric_space.polish: No mathlib4#3357 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.metric_space.shrinking_lemma: Yes mathlib4#2629 f2ce6086713c78a7f880485f7917ea547a215982
 topology.metric_space.thickened_indicator: 'No'
