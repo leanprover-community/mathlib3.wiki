@@ -11073,21 +11073,7 @@ logic.equiv.array:
   comment:
     message: currently contains `d_array`s which I believe are not in Lean 4; maybe
       see `data.array.lemmas` above?
-  labels:
-  - color: cc317c
-    name: help-wanted
-  - color: e899cd
-    name: WIP
-  - color: c5c5c5
-    name: please-adopt
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/Logic/Equiv/Array.lean
-  mathlib4_pr: 1733
   ported: false
-  source:
-    commit: 1126441d6bccf98c81214a0780c73d499f6721fe
-    repo: leanprover-community/mathlib
 logic.equiv.basic:
   mathlib4_file: Mathlib/Logic/Equiv/Basic.lean
   mathlib4_pr: 631
