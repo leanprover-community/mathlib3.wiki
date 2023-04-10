@@ -925,6 +925,13 @@ algebra.group.type_tags:
 algebra.group.ulift:
   mathlib4_file: Mathlib/Algebra/Group/ULift.lean
   mathlib4_pr: 906
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3362
   ported: true
   source:
     commit: 13e18cfa070ea337ea960176414f5ae3a1534aae
