@@ -927,6 +927,8 @@ algebra.group.ulift:
   mathlib4_pr: 906
   mathlib4_sync_prs:
   - labels:
+    - color: e899cd
+      name: WIP
     - color: ffee44
       name: awaiting-review
     - color: D4C5F9
@@ -13171,7 +13173,7 @@ ring_theory.ideal.quotient:
   mathlib4_pr: 2412
   ported: true
   source:
-    commit: bd9851ca476957ea4549eb19b40e7b5ade9428cc
+    commit: e064a7bf82ad94c3c17b5128bbd860d1ec34874e
     repo: leanprover-community/mathlib
 ring_theory.ideal.quotient_operations:
   mathlib4_file: Mathlib/RingTheory/Ideal/QuotientOperations.lean
@@ -13662,6 +13664,8 @@ set_theory.cardinal.basic:
   mathlib4_pr: 2084
   mathlib4_sync_prs:
   - labels:
+    - color: e899cd
+      name: WIP
     - color: ffee44
       name: awaiting-review
     - color: D4C5F9
