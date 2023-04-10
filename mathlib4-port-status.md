@@ -1991,7 +1991,7 @@ linear_algebra.affine_space.affine_map: Yes mathlib4#2570 bd1fc183335ea95a9519a1
 linear_algebra.affine_space.affine_subspace: Yes mathlib4#2923 e96bdfbd1e8c98a09ff75f7ac6204d142debc840
 linear_algebra.affine_space.basic: Yes mathlib4#2165 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 linear_algebra.affine_space.basis: 'No'
-linear_algebra.affine_space.combination: Yes mathlib4#3051 87c54600fe3cdc7d32ff5b50873ac724d86aef8d
+linear_algebra.affine_space.combination: Yes mathlib4#3051 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
 linear_algebra.affine_space.finite_dimensional: 'No'
 linear_algebra.affine_space.independent: No mathlib4#3341 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
 linear_algebra.affine_space.matrix: 'No'
