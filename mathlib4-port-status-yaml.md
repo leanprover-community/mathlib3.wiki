@@ -1465,14 +1465,9 @@ algebra.module.prod:
     commit: a437a2499163d85d670479f69f625f461cc5fef9
     repo: leanprover-community/mathlib
 algebra.module.projective:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Module/Projective.lean
   mathlib4_pr: 3335
-  ported: false
+  ported: true
   source:
     commit: 405ea5cee7a7070ff8fb8dcb4cfb003532e34bce
     repo: leanprover-community/mathlib
@@ -2002,14 +1997,9 @@ algebra.order.positive.ring:
     commit: 655994e298904d7e5bbd1e18c95defd7b543eb94
     repo: leanprover-community/mathlib
 algebra.order.rearrangement:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Order/Rearrangement.lean
   mathlib4_pr: 2268
-  ported: false
+  ported: true
   source:
     commit: b3f25363ae62cb169e72cd6b8b1ac97bacf21ca7
     repo: leanprover-community/mathlib
@@ -2887,14 +2877,9 @@ analysis.convex.extreme:
     commit: c5773405394e073885e2a144c9ca14637e8eb963
     repo: leanprover-community/mathlib
 analysis.convex.function:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Convex/Function.lean
   mathlib4_pr: 3152
-  ported: false
+  ported: true
   source:
     commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
     repo: leanprover-community/mathlib
@@ -8238,16 +8223,9 @@ data.num.bitwise:
     commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
     repo: leanprover-community/mathlib
 data.num.lemmas:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Data/Num/Lemmas.lean
-  mathlib4_pr: 2800
-  ported: false
+  mathlib4_pr: 2784
+  ported: true
   source:
     commit: 2196ab363eb097c008d4497125e0dde23fb36db2
     repo: leanprover-community/mathlib
@@ -9010,14 +8988,9 @@ data.seq.parallel:
 data.seq.seq:
   comment:
     message: merge mathlib#18284 first
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Seq/Seq.lean
   mathlib4_pr: 3187
-  ported: false
+  ported: true
   source:
     commit: a7e36e48519ab281320c4d192da6a7b348ce40ad
     repo: leanprover-community/mathlib
@@ -10596,14 +10569,9 @@ linear_algebra.alternating:
     message: 'Consider backporting a fun_like instance first (mathlib3#18766)
 
       '
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Alternating.lean
   mathlib4_pr: 3337
-  ported: false
+  ported: true
   source:
     commit: 284fdd2962e67d2932fa3a79ce19fcf92d38e228
     repo: leanprover-community/mathlib
@@ -13845,30 +13813,16 @@ set_theory.surreal.basic:
 set_theory.surreal.dyadic:
   ported: false
 set_theory.zfc.basic:
-  mathlib4_file: Mathlib/SetTheory/Zfc/Basic.lean
-  mathlib4_pr: 3165
-  mathlib4_sync_prs:
-  - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
-    - color: ffee44
-      name: awaiting-review
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3345
+  mathlib4_file: Mathlib/SetTheory/ZFC/Basic.lean
+  mathlib4_pr: 3334
   ported: true
   source:
     commit: 98bbc3526516bca903bff09ea10c4206bf079e6b
     repo: leanprover-community/mathlib
 set_theory.zfc.ordinal:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/SetTheory/ZFC/Ordinal.lean
   mathlib4_pr: 3334
-  ported: false
+  ported: true
   source:
     commit: 98bbc3526516bca903bff09ea10c4206bf079e6b
     repo: leanprover-community/mathlib
@@ -14708,14 +14662,9 @@ topology.list:
     commit: 48085f140e684306f9e7da907cd5932056d1aded
     repo: leanprover-community/mathlib
 topology.local_at_target:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/LocalAtTarget.lean
   mathlib4_pr: 2205
-  ported: false
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
@@ -14821,14 +14770,9 @@ topology.metric_space.completion:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 topology.metric_space.contracting:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/MetricSpace/Contracting.lean
   mathlib4_pr: 3323
-  ported: false
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
