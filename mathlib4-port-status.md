@@ -861,7 +861,7 @@ category_theory.category.Pointed: Yes mathlib4#2864 c8ab806ef73c20cab1d87b5157e4
 category_theory.category.Quiv: Yes mathlib4#2865 350a381705199e9a070f84e98e803c3c25a97a4c
 category_theory.category.Rel: Yes mathlib4#822 afad8e438d03f9d89da2914aa06cb4964ba87a18
 category_theory.category.Twop: Yes mathlib4#3169 c8ab806ef73c20cab1d87b5157e43a82c205f28e
-category_theory.category.basic: Yes mathlib4#749 8350c34a64b9bc3fc64335df8006bffcadc7baa6
+category_theory.category.basic: Yes mathlib4#749 2efd2423f8d25fa57cf7a179f5d8652ab4d0df44
 category_theory.category.galois_connection: Yes mathlib4#2440 d82b87871d9a274884dff5263fa4f5d93bcce1d6
 category_theory.category.pairwise: Yes mathlib4#2534 d82b87871d9a274884dff5263fa4f5d93bcce1d6
 category_theory.category.preorder: Yes mathlib4#2206 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
@@ -900,7 +900,7 @@ category_theory.essential_image: Yes mathlib4#1132 550b58538991c8977703fdeb7c9d5
 category_theory.essentially_small: Yes mathlib4#2452 f7707875544ef1f81b32cb68c79e0e24e45a0e76
 category_theory.extensive: 'No'
 category_theory.filtered: Yes mathlib4#2493 14e80e85cbca5872a329fbfd3d1f3fd64e306934
-category_theory.fin_category: Yes mathlib4#2423 c3019c79074b0619edb4b27553a91b2e82242395
+category_theory.fin_category: Yes mathlib4#2423 2efd2423f8d25fa57cf7a179f5d8652ab4d0df44
 category_theory.full_subcategory: Yes mathlib4#1126 550b58538991c8977703fdeb7c9d51a5aa27df11
 category_theory.functor.basic: Yes mathlib4#749 8350c34a64b9bc3fc64335df8006bffcadc7baa6
 category_theory.functor.category: Yes mathlib4#749 8350c34a64b9bc3fc64335df8006bffcadc7baa6
@@ -918,7 +918,7 @@ category_theory.generator: 'No'
 category_theory.glue_data: Yes mathlib4#3099 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
 category_theory.graded_object: No mathlib4#3342 6876fa15e3158ff3e4a4e2af1fb6e1945c6e8803
 category_theory.grothendieck: Yes mathlib4#3204 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
-category_theory.groupoid: Yes mathlib4#2282 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+category_theory.groupoid: Yes mathlib4#2282 2efd2423f8d25fa57cf7a179f5d8652ab4d0df44
 category_theory.groupoid.basic: Yes mathlib4#2335 740acc0e6f9adf4423f92a485d0456fc271482da
 category_theory.groupoid.free_groupoid: No mathlib4#3347 706d88f2b8fdfeb0b22796433d7a6c1a010af9f2
 category_theory.groupoid.subgroupoid: 'No'
@@ -1248,7 +1248,7 @@ control.bitraversable.lemmas: 'No'
 control.equiv_functor: Yes mathlib4#649 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 control.equiv_functor.instances: Yes mathlib4#1613 9003f28797c0664a49e4179487267c494477d853
 control.fix: Yes mathlib4#1194 207cfac9fcd06138865b5d04f7091e46d9320432
-control.fold: No mathlib4#2341 740acc0e6f9adf4423f92a485d0456fc271482da
+control.fold: Yes mathlib4#2341 740acc0e6f9adf4423f92a485d0456fc271482da
 control.functor: Yes mathlib4#612 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 control.functor.multivariate: Yes mathlib4#1638 008205aa645b3f194c1da47025c5f110c8406eab
 control.lawful_fix: Yes mathlib4#1739 92ca63f0fb391a9ca5f22d2409a6080e786d99f7

@@ -3691,16 +3691,9 @@ category_theory.category.Twop:
 category_theory.category.basic:
   mathlib4_file: Mathlib/CategoryTheory/Category/Basic.lean
   mathlib4_pr: 749
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3340
   ported: true
   source:
-    commit: 8350c34a64b9bc3fc64335df8006bffcadc7baa6
+    commit: 2efd2423f8d25fa57cf7a179f5d8652ab4d0df44
     repo: leanprover-community/mathlib
 category_theory.category.galois_connection:
   mathlib4_file: Mathlib/CategoryTheory/Category/GaloisConnection.lean
@@ -3906,27 +3899,13 @@ category_theory.filtered:
 category_theory.fin_category:
   mathlib4_file: Mathlib/CategoryTheory/FinCategory.lean
   mathlib4_pr: 2423
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3340
   ported: true
   source:
-    commit: c3019c79074b0619edb4b27553a91b2e82242395
+    commit: 2efd2423f8d25fa57cf7a179f5d8652ab4d0df44
     repo: leanprover-community/mathlib
 category_theory.full_subcategory:
   mathlib4_file: Mathlib/CategoryTheory/FullSubcategory.lean
   mathlib4_pr: 1126
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3340
   ported: true
   source:
     commit: 550b58538991c8977703fdeb7c9d51a5aa27df11
@@ -4036,16 +4015,9 @@ category_theory.grothendieck:
 category_theory.groupoid:
   mathlib4_file: Mathlib/CategoryTheory/Groupoid.lean
   mathlib4_pr: 2282
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3340
   ported: true
   source:
-    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    commit: 2efd2423f8d25fa57cf7a179f5d8652ab4d0df44
     repo: leanprover-community/mathlib
 category_theory.groupoid.basic:
   mathlib4_file: Mathlib/CategoryTheory/Groupoid/Basic.lean
@@ -4071,13 +4043,6 @@ category_theory.groupoid.subgroupoid:
 category_theory.groupoid.vertex_group:
   mathlib4_file: Mathlib/CategoryTheory/Groupoid/VertexGroup.lean
   mathlib4_pr: 2609
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3340
   ported: true
   source:
     commit: 47b51515e69f59bca5cf34ef456e6000fe205a69
@@ -4196,13 +4161,6 @@ category_theory.limits.cone_category:
 category_theory.limits.cones:
   mathlib4_file: Mathlib/CategoryTheory/Limits/Cones.lean
   mathlib4_pr: 2337
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3340
   ported: true
   source:
     commit: 740acc0e6f9adf4423f92a485d0456fc271482da
@@ -5094,13 +5052,6 @@ category_theory.products.associator:
 category_theory.products.basic:
   mathlib4_file: Mathlib/CategoryTheory/Products/Basic.lean
   mathlib4_pr: 2211
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3340
   ported: true
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
@@ -5214,13 +5165,6 @@ category_theory.sites.sheaf:
 category_theory.sites.sheaf_of_types:
   mathlib4_file: Mathlib/CategoryTheory/Sites/SheafOfTypes.lean
   mathlib4_pr: 3223
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3340
   ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
@@ -5912,14 +5856,9 @@ control.fix:
     commit: 207cfac9fcd06138865b5d04f7091e46d9320432
     repo: leanprover-community/mathlib
 control.fold:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Control/Fold.lean
   mathlib4_pr: 2341
-  ported: false
+  ported: true
   source:
     commit: 740acc0e6f9adf4423f92a485d0456fc271482da
     repo: leanprover-community/mathlib
