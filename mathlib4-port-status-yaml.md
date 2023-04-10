@@ -927,8 +927,8 @@ algebra.group.ulift:
   mathlib4_pr: 906
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3362
@@ -3036,8 +3036,6 @@ analysis.locally_convex.continuous_of_bounded:
   ported: false
 analysis.locally_convex.polar:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -5215,10 +5213,10 @@ category_theory.sites.limits:
   ported: false
 category_theory.sites.plus:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Sites/Plus.lean
   mathlib4_pr: 3352
   ported: false
@@ -10728,10 +10726,10 @@ linear_algebra.free_module.determinant:
   ported: false
 linear_algebra.free_module.finite.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/FreeModule/Finite/Basic.lean
   mathlib4_pr: 3364
   ported: false
@@ -12706,8 +12704,8 @@ order.rel_iso.basic:
   mathlib4_pr: 772
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3362
@@ -13675,8 +13673,8 @@ set_theory.cardinal.basic:
   mathlib4_pr: 2084
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3362
@@ -14072,16 +14070,9 @@ topology.algebra.module.simple:
 topology.algebra.module.strong_topology:
   ported: false
 topology.algebra.module.weak_dual:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Topology/Algebra/Module/WeakDual.lean
-  mathlib4_pr: 3367
-  ported: false
+  mathlib4_pr: 3366
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
