@@ -2010,6 +2010,8 @@ algebra.order.positive.ring:
     repo: leanprover-community/mathlib
 algebra.order.rearrangement:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Order/Rearrangement.lean
@@ -9751,7 +9753,17 @@ field_theory.minpoly.field:
 field_theory.minpoly.is_integrally_closed:
   ported: false
 field_theory.mv_polynomial:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/FieldTheory/MvPolynomial.lean
+  mathlib4_pr: 3372
   ported: false
+  source:
+    commit: 039a089d2a4b93c761b234f3e5f5aeb752bac60f
+    repo: leanprover-community/mathlib
 field_theory.normal:
   ported: false
 field_theory.perfect_closure:
@@ -9832,15 +9844,15 @@ geometry.manifold.bump_function:
   ported: false
 geometry.manifold.charted_space:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Geometry/Manifold/ChartedSpace.lean
   mathlib4_pr: 2365
   ported: false
   source:
-    commit: 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
+    commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
     repo: leanprover-community/mathlib
 geometry.manifold.complex:
   ported: false

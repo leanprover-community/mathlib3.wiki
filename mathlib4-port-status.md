@@ -1837,7 +1837,7 @@ field_theory.laurent: 'No'
 field_theory.minpoly.basic: 'No'
 field_theory.minpoly.field: 'No'
 field_theory.minpoly.is_integrally_closed: 'No'
-field_theory.mv_polynomial: 'No'
+field_theory.mv_polynomial: No mathlib4#3372 039a089d2a4b93c761b234f3e5f5aeb752bac60f
 field_theory.normal: 'No'
 field_theory.perfect_closure: Yes mathlib4#2879 70fd9563a21e7b963887c9360bd29b2393e6225a
 field_theory.polynomial_galois_group: 'No'
@@ -1872,7 +1872,7 @@ geometry.manifold.algebra.monoid: 'No'
 geometry.manifold.algebra.smooth_functions: 'No'
 geometry.manifold.algebra.structures: 'No'
 geometry.manifold.bump_function: 'No'
-geometry.manifold.charted_space: No mathlib4#2365 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
+geometry.manifold.charted_space: No mathlib4#2365 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 geometry.manifold.complex: 'No'
 geometry.manifold.conformal_groupoid: 'No'
 geometry.manifold.cont_mdiff: 'No'
