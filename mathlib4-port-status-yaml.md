@@ -10882,7 +10882,17 @@ linear_algebra.pi:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
 linear_algebra.pi_tensor_product:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/PiTensorProduct.lean
+  mathlib4_pr: 3361
   ported: false
+  source:
+    commit: ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
+    repo: leanprover-community/mathlib
 linear_algebra.prod:
   mathlib4_file: Mathlib/LinearAlgebra/Prod.lean
   mathlib4_pr: 2415
@@ -12478,15 +12488,15 @@ order.initial_seg:
     repo: leanprover-community/mathlib
 order.interval:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: c5c5c5
+    name: please-adopt
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Order/Interval.lean
-  mathlib4_pr: 1272
+  mathlib4_pr: 3360
   ported: false
   source:
-    commit: 09597669f02422ed388036273d8848119699c22f
+    commit: 6623e6af705e97002a9054c1c05a980180276fc1
     repo: leanprover-community/mathlib
 order.iterate:
   mathlib4_file: Mathlib/Order/Iterate.lean

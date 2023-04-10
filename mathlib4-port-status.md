@@ -2106,7 +2106,7 @@ linear_algebra.multilinear.finite_dimensional: 'No'
 linear_algebra.multilinear.tensor_product: Yes mathlib4#3328 ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
 linear_algebra.orientation: 'No'
 linear_algebra.pi: Yes mathlib4#2250 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
-linear_algebra.pi_tensor_product: 'No'
+linear_algebra.pi_tensor_product: No mathlib4#3361 ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
 linear_algebra.prod: Yes mathlib4#2415 bd9851ca476957ea4549eb19b40e7b5ade9428cc
 linear_algebra.projection: Yes mathlib4#2431 6d584f1709bedbed9175bd9350df46599bdd7213
 linear_algebra.projective_space.basic: 'No'
@@ -2462,7 +2462,7 @@ order.hom.order: Yes mathlib4#1152 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 order.hom.set: Yes mathlib4#1059 198161d833f2c01498c39c266b0b3dbe2c7a8c07
 order.ideal: Yes mathlib4#1985 59694bd07f0a39c5beccba34bd9f413a160782bf
 order.initial_seg: Yes mathlib4#1012 1a313d8bba1bad05faba71a4a4e9742ab5bd9efd
-order.interval: No mathlib4#1272 09597669f02422ed388036273d8848119699c22f
+order.interval: No mathlib4#3360 6623e6af705e97002a9054c1c05a980180276fc1
 order.iterate: Yes mathlib4#648 2258b40dacd2942571c8ce136215350c702dc78f
 order.jordan_holder: Yes mathlib4#2578 91288e351d51b3f0748f0a38faa7613fb0ae2ada
 order.lattice: Yes mathlib4#642 d6aad9528ddcac270ed35c6f7b5f1d8af25341d6
