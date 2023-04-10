@@ -11228,15 +11228,7 @@ measure_theory.function.ae_eq_of_integral:
 measure_theory.function.ae_measurable_order:
   ported: false
 measure_theory.function.ae_measurable_sequence:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/MeasureTheory/Function/AEMeasurableSequence.lean
-  mathlib4_pr: 2358
   ported: false
-  source:
-    commit: 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
-    repo: leanprover-community/mathlib
 measure_theory.function.conditional_expectation.basic:
   ported: false
 measure_theory.function.conditional_expectation.indicator:
@@ -14785,6 +14777,9 @@ topology.metric_space.pi_nat:
     commit: e1a7bdeb4fd826b7e71d130d34988f0a2d26a177
     repo: leanprover-community/mathlib
 topology.metric_space.polish:
+  labels:
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Topology/MetricSpace/Polish.lean
   mathlib4_pr: 3357
   ported: false
