@@ -1825,7 +1825,7 @@ field_theory.finite.basic: 'No'
 field_theory.finite.galois_field: 'No'
 field_theory.finite.polynomial: 'No'
 field_theory.finite.trace: 'No'
-field_theory.finiteness: 'No'
+field_theory.finiteness: No mathlib4#3373 039a089d2a4b93c761b234f3e5f5aeb752bac60f
 field_theory.fixed: 'No'
 field_theory.galois: 'No'
 field_theory.intermediate_field: 'No'

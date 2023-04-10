@@ -2669,8 +2669,8 @@ algebraic_topology.simplex_category:
     repo: leanprover-community/mathlib
 algebraic_topology.simplicial_object:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicTopology/SimplicialObject.lean
@@ -9729,7 +9729,17 @@ field_theory.finite.polynomial:
 field_theory.finite.trace:
   ported: false
 field_theory.finiteness:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
+  mathlib4_file: Mathlib/FieldTheory/Finiteness.lean
+  mathlib4_pr: 3373
   ported: false
+  source:
+    commit: 039a089d2a4b93c761b234f3e5f5aeb752bac60f
+    repo: leanprover-community/mathlib
 field_theory.fixed:
   ported: false
 field_theory.galois:
@@ -13874,10 +13884,10 @@ set_theory.zfc.basic:
     repo: leanprover-community/mathlib
 set_theory.zfc.ordinal:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/SetTheory/ZFC/Ordinal.lean
   mathlib4_pr: 3334
   ported: false
@@ -14834,10 +14844,10 @@ topology.metric_space.completion:
     repo: leanprover-community/mathlib
 topology.metric_space.contracting:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/MetricSpace/Contracting.lean
   mathlib4_pr: 3323
   ported: false
