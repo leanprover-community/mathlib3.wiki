@@ -3038,10 +3038,10 @@ analysis.locally_convex.continuous_of_bounded:
   ported: false
 analysis.locally_convex.polar:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/LocallyConvex/Polar.lean
   mathlib4_pr: 3367
   ported: false
@@ -7466,10 +7466,10 @@ data.list.tfae:
     repo: leanprover-community/mathlib
 data.list.to_finsupp:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/List/ToFinsupp.lean
   mathlib4_pr: 3350
   ported: false
@@ -9754,10 +9754,10 @@ field_theory.minpoly.is_integrally_closed:
   ported: false
 field_theory.mv_polynomial:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/FieldTheory/MvPolynomial.lean
   mathlib4_pr: 3372
   ported: false
