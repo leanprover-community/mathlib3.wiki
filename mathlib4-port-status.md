@@ -675,7 +675,7 @@ analysis.locally_convex.balanced_core_hull: 'No'
 analysis.locally_convex.basic: 'No'
 analysis.locally_convex.bounded: 'No'
 analysis.locally_convex.continuous_of_bounded: 'No'
-analysis.locally_convex.polar: 'No'
+analysis.locally_convex.polar: Yes mathlib4#3367 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 analysis.locally_convex.strong_topology: 'No'
 analysis.locally_convex.weak_dual: 'No'
 analysis.locally_convex.with_seminorms: 'No'
@@ -1127,7 +1127,7 @@ category_theory.sites.grothendieck: Yes mathlib4#2795 14b69e9f3c16630440a2cbd46f
 category_theory.sites.induced_topology: 'No'
 category_theory.sites.left_exact: 'No'
 category_theory.sites.limits: 'No'
-category_theory.sites.plus: 'No'
+category_theory.sites.plus: Yes mathlib4#3352 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.sites.pretopology: Yes mathlib4#3093 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
 category_theory.sites.pushforward: 'No'
 category_theory.sites.sheaf: Yes mathlib4#3244 a67ec23dd8dc08195d77b6df2cd21f9c64989131
@@ -1837,7 +1837,7 @@ field_theory.laurent: 'No'
 field_theory.minpoly.basic: 'No'
 field_theory.minpoly.field: 'No'
 field_theory.minpoly.is_integrally_closed: 'No'
-field_theory.mv_polynomial: 'No'
+field_theory.mv_polynomial: Yes mathlib4#3372 039a089d2a4b93c761b234f3e5f5aeb752bac60f
 field_theory.normal: 'No'
 field_theory.perfect_closure: Yes mathlib4#2879 70fd9563a21e7b963887c9360bd29b2393e6225a
 field_theory.polynomial_galois_group: 'No'
