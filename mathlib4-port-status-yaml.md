@@ -10635,14 +10635,9 @@ linear_algebra.dimension:
       to conclude.
 
       '
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Dimension.lean
   mathlib4_pr: 3354
-  ported: false
+  ported: true
   source:
     commit: 45ce3929e3bf9a086a216feea3b1ab6c14bf0e67
     repo: leanprover-community/mathlib
