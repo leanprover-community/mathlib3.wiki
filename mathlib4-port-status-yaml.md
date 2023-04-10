@@ -13665,6 +13665,13 @@ ring_theory.zmod:
 set_theory.cardinal.basic:
   mathlib4_file: Mathlib/SetTheory/Cardinal/Basic.lean
   mathlib4_pr: 2084
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3362
   ported: true
   source:
     commit: 9dba31df156d9d65b9d78db449542ca73d147c68
