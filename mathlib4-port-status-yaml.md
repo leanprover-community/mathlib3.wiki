@@ -2898,10 +2898,10 @@ analysis.convex.exposed:
   ported: false
 analysis.convex.extrema:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Convex/Extrema.lean
   mathlib4_pr: 3375
   ported: false
@@ -2964,10 +2964,10 @@ analysis.convex.simplicial_complex.basic:
   ported: false
 analysis.convex.slope:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Convex/Slope.lean
   mathlib4_pr: 3374
   ported: false
@@ -9822,7 +9822,12 @@ geometry.manifold.algebra.structures:
 geometry.manifold.bump_function:
   ported: false
 geometry.manifold.charted_space:
-  ported: false
+  mathlib4_file: Mathlib/Geometry/Manifold/ChartedSpace.lean
+  mathlib4_pr: 2365
+  ported: true
+  source:
+    commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
+    repo: leanprover-community/mathlib
 geometry.manifold.complex:
   ported: false
 geometry.manifold.conformal_groupoid:
