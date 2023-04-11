@@ -619,7 +619,7 @@ analysis.convex.complex: 'No'
 analysis.convex.cone.basic: 'No'
 analysis.convex.contractible: 'No'
 analysis.convex.exposed: 'No'
-analysis.convex.extrema: 'No'
+analysis.convex.extrema: No mathlib4#3375 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.convex.extreme: Yes mathlib4#3167 c5773405394e073885e2a144c9ca14637e8eb963
 analysis.convex.function: Yes mathlib4#3152 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 analysis.convex.gauge: 'No'
