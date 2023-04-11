@@ -1389,7 +1389,15 @@ algebra.lie.universal_enveloping:
 algebra.lie.weights:
   ported: false
 algebra.linear_recurrence:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/LinearRecurrence.lean
+  mathlib4_pr: 3380
   ported: false
+  source:
+    commit: 039a089d2a4b93c761b234f3e5f5aeb752bac60f
+    repo: leanprover-community/mathlib
 algebra.module.algebra:
   mathlib4_file: Mathlib/Algebra/Module/Algebra.lean
   mathlib4_pr: 2370
