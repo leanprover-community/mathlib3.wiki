@@ -1614,7 +1614,17 @@ algebra.order.archimedean:
     commit: 6f413f3f7330b94c92a5a27488fdc74e6d483a78
     repo: leanprover-community/mathlib
 algebra.order.chebyshev:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Order/Chebyshev.lean
+  mathlib4_pr: 3376
   ported: false
+  source:
+    commit: b7399344324326918d65d0c74e9571e3a8cb9199
+    repo: leanprover-community/mathlib
 algebra.order.complete_field:
   ported: false
 algebra.order.euclidean_absolute_value:
@@ -10649,7 +10659,17 @@ linear_algebra.free_module.ideal_quotient:
 linear_algebra.free_module.pid:
   ported: false
 linear_algebra.free_module.rank:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/FreeModule/Rank.lean
+  mathlib4_pr: 3377
   ported: false
+  source:
+    commit: 5aa3c1de9f3c642eac76e11071c852766f220fd0
+    repo: leanprover-community/mathlib
 linear_algebra.free_module.strong_rank_condition:
   ported: false
 linear_algebra.general_linear_group:

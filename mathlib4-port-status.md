@@ -331,7 +331,7 @@ algebra.opposites: Yes mathlib4#644 7a89b1aed52bcacbcc4a8ad515e72c5c07268940
 algebra.order.absolute_value: Yes mathlib4#974 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 algebra.order.algebra: Yes mathlib4#2535 f5a600f8102c8bfdbd22781968a20a539304c1b4
 algebra.order.archimedean: Yes mathlib4#1462 6f413f3f7330b94c92a5a27488fdc74e6d483a78
-algebra.order.chebyshev: 'No'
+algebra.order.chebyshev: No mathlib4#3376 b7399344324326918d65d0c74e9571e3a8cb9199
 algebra.order.complete_field: 'No'
 algebra.order.euclidean_absolute_value: Yes mathlib4#1267 422e70f7ce183d2900c586a8cda8381e788a0c62
 algebra.order.field.basic: Yes mathlib4#1065 acb3d204d4ee883eb686f45d486a2a6811a01329
@@ -2052,7 +2052,7 @@ linear_algebra.free_module.finite.matrix: 'No'
 linear_algebra.free_module.finite.rank: 'No'
 linear_algebra.free_module.ideal_quotient: 'No'
 linear_algebra.free_module.pid: 'No'
-linear_algebra.free_module.rank: 'No'
+linear_algebra.free_module.rank: No mathlib4#3377 5aa3c1de9f3c642eac76e11071c852766f220fd0
 linear_algebra.free_module.strong_rank_condition: 'No'
 linear_algebra.general_linear_group: Yes mathlib4#2035 2705404e701abc6b3127da906f40bae062a169c9
 linear_algebra.invariant_basis_number: Yes mathlib4#3025 5fd3186f1ec30a75d5f65732e3ce5e623382556f
