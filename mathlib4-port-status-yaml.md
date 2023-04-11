@@ -2127,14 +2127,9 @@ algebra.order.sub.with_top:
 algebra.order.to_interval_mod:
   comment:
     message: Would be nice to finish mathlib3#17743 first
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Order/ToIntervalMod.lean
   mathlib4_pr: 2148
-  ported: false
+  ported: true
   source:
     commit: 2196ab363eb097c008d4497125e0dde23fb36db2
     repo: leanprover-community/mathlib
@@ -14350,14 +14345,9 @@ topology.category.Profinite.projective:
 topology.category.Top.adjunctions:
   ported: false
 topology.category.Top.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Category/Top/Basic.lean
   mathlib4_pr: 2993
-  ported: false
+  ported: true
   source:
     commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
     repo: leanprover-community/mathlib

@@ -400,7 +400,7 @@ algebra.order.sub.basic: Yes mathlib4#936 10b4e499f43088dd3bb7b5796184ad5216648a
 algebra.order.sub.canonical: Yes mathlib4#814 62a5626868683c104774de8d85b9855234ac807c
 algebra.order.sub.defs: Yes mathlib4#732 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 algebra.order.sub.with_top: Yes mathlib4#932 afdb4fa3b32d41106a4a09b371ce549ad7958abd
-algebra.order.to_interval_mod: No mathlib4#2148 2196ab363eb097c008d4497125e0dde23fb36db2
+algebra.order.to_interval_mod: Yes mathlib4#2148 2196ab363eb097c008d4497125e0dde23fb36db2
   Would be nice to finish mathlib3#17743 first
 algebra.order.upper_lower: Yes mathlib4#2008 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 algebra.order.with_zero: Yes mathlib4#903 655994e298904d7e5bbd1e18c95defd7b543eb94
@@ -2837,7 +2837,7 @@ topology.category.Profinite.basic: 'No'
 topology.category.Profinite.cofiltered_limit: 'No'
 topology.category.Profinite.projective: 'No'
 topology.category.Top.adjunctions: 'No'
-topology.category.Top.basic: No mathlib4#2993 bcfa726826abd57587355b4b5b7e78ad6527b7e4
+topology.category.Top.basic: Yes mathlib4#2993 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.category.Top.epi_mono: 'No'
 topology.category.Top.limits: 'No'
 topology.category.Top.open_nhds: 'No'
