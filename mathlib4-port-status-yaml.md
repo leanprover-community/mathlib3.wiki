@@ -3106,10 +3106,10 @@ analysis.normed.group.seminorm:
     repo: leanprover-community/mathlib
 analysis.normed.order.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Normed/Order/Basic.lean
   mathlib4_pr: 3391
   ported: false
@@ -5147,16 +5147,9 @@ category_theory.sites.pushforward:
 category_theory.sites.sheaf:
   mathlib4_file: Mathlib/CategoryTheory/Sites/Sheaf.lean
   mathlib4_pr: 3244
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3389
   ported: true
   source:
-    commit: a67ec23dd8dc08195d77b6df2cd21f9c64989131
+    commit: 2efd2423f8d25fa57cf7a179f5d8652ab4d0df44
     repo: leanprover-community/mathlib
 category_theory.sites.sheaf_of_types:
   mathlib4_file: Mathlib/CategoryTheory/Sites/SheafOfTypes.lean
@@ -5578,16 +5571,9 @@ combinatorics.simple_graph.coloring:
 combinatorics.simple_graph.connectivity:
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Connectivity.lean
   mathlib4_pr: 2514
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3389
   ported: true
   source:
-    commit: 13cd3e89b30352d5b1b7349f5537ea18ba878e40
+    commit: e876965f7ee86f683b44e2f462ab5bfb47f993b3
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.degree_sum:
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/DegreeSum.lean
@@ -8176,16 +8162,9 @@ data.part:
 data.pequiv:
   mathlib4_file: Mathlib/Data/PEquiv.lean
   mathlib4_pr: 1008
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3389
   ported: true
   source:
-    commit: ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
+    commit: 7c3269ca3fa4c0c19e4d127cd7151edbdbf99ed4
     repo: leanprover-community/mathlib
 data.pfun:
   mathlib4_file: Mathlib/Data/PFun.lean
@@ -14201,8 +14180,8 @@ topology.category.Top.basic:
     repo: leanprover-community/mathlib
 topology.category.Top.epi_mono:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/Category/Top/EpiMono.lean
@@ -14368,16 +14347,9 @@ topology.fiber_bundle.is_homeomorphic_trivial_bundle:
 topology.fiber_bundle.trivialization:
   mathlib4_file: Mathlib/Topology/FiberBundle/Trivialization.lean
   mathlib4_pr: 2707
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3389
   ported: true
   source:
-    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    commit: be2c24f56783935652cefffb4bfca7e4b25d167e
     repo: leanprover-community/mathlib
 topology.filter:
   mathlib4_file: Mathlib/Topology/Filter.lean

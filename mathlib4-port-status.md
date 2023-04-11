@@ -1131,7 +1131,7 @@ category_theory.sites.limits: 'No'
 category_theory.sites.plus: Yes mathlib4#3352 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.sites.pretopology: Yes mathlib4#3093 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
 category_theory.sites.pushforward: 'No'
-category_theory.sites.sheaf: Yes mathlib4#3244 a67ec23dd8dc08195d77b6df2cd21f9c64989131
+category_theory.sites.sheaf: Yes mathlib4#3244 2efd2423f8d25fa57cf7a179f5d8652ab4d0df44
 category_theory.sites.sheaf_of_types: Yes mathlib4#3223 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.sites.sheafification: No mathlib4#3387 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.sites.sieves: Yes mathlib4#2691 239d882c4fb58361ee8b3b39fb2091320edef10a
@@ -1203,7 +1203,7 @@ combinatorics.simple_graph.adj_matrix: Yes mathlib4#3287 3e068ece210655b7b9a9477
 combinatorics.simple_graph.basic: Yes mathlib4#1883 c6ef6387ede9983aee397d442974e61f89dfd87b
 combinatorics.simple_graph.clique: Yes mathlib4#2489 cd7f0626a0b04be1dda223a26123313514a55fb4
 combinatorics.simple_graph.coloring: Yes mathlib4#2526 70fd9563a21e7b963887c9360bd29b2393e6225a
-combinatorics.simple_graph.connectivity: Yes mathlib4#2514 13cd3e89b30352d5b1b7349f5537ea18ba878e40
+combinatorics.simple_graph.connectivity: Yes mathlib4#2514 e876965f7ee86f683b44e2f462ab5bfb47f993b3
 combinatorics.simple_graph.degree_sum: Yes mathlib4#2895 90659cbe25e59ec302e2fb92b00e9732160cc620
 combinatorics.simple_graph.density: Yes mathlib4#2492 a4ec43f53b0bd44c697bcc3f5a62edd56f269ef1
 combinatorics.simple_graph.ends.defs: 'No'
@@ -1604,7 +1604,7 @@ data.option.n_ary: Yes mathlib4#656 995b47e555f1b6297c7cf16855f1023e355219fb
 data.ordmap.ordnode: No mathlib4#1455 dd71334db81d0bd444af1ee339a29298bef40734
 data.ordmap.ordset: 'No'
 data.part: Yes mathlib4#1007 80c43012d26f63026d362c3aba28f3c3bafb07e6
-data.pequiv: Yes mathlib4#1008 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
+data.pequiv: Yes mathlib4#1008 7c3269ca3fa4c0c19e4d127cd7151edbdbf99ed4
 data.pfun: Yes mathlib4#1179 207cfac9fcd06138865b5d04f7091e46d9320432
 data.pfunctor.multivariate.M: Yes mathlib4#2362 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 data.pfunctor.multivariate.W: Yes mathlib4#2233 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
@@ -2862,7 +2862,7 @@ topology.extend_from: Yes mathlib4#2055 b363547b3113d350d053abdf2884e9850a56b205
 topology.fiber_bundle.basic: Yes mathlib4#2862 be2c24f56783935652cefffb4bfca7e4b25d167e
 topology.fiber_bundle.constructions: No mathlib4#3145 be2c24f56783935652cefffb4bfca7e4b25d167e
 topology.fiber_bundle.is_homeomorphic_trivial_bundle: Yes mathlib4#2132 be2c24f56783935652cefffb4bfca7e4b25d167e
-topology.fiber_bundle.trivialization: Yes mathlib4#2707 f2ce6086713c78a7f880485f7917ea547a215982
+topology.fiber_bundle.trivialization: Yes mathlib4#2707 be2c24f56783935652cefffb4bfca7e4b25d167e
 topology.filter: Yes mathlib4#2117 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.gluing: 'No'
 topology.hom.open: Yes mathlib4#2172 98e83c3d541c77cdb7da20d79611a780ff8e7d90
