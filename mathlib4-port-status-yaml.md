@@ -3222,8 +3222,6 @@ analysis.normed_space.continuous_affine_map:
   ported: false
 analysis.normed_space.continuous_linear_map:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   mathlib4_file: Mathlib/Analysis/NormedSpace/ContinuousLinearMap.lean
