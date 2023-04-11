@@ -2106,7 +2106,7 @@ algebra.order.to_interval_mod:
   mathlib4_pr: 2148
   ported: false
   source:
-    commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+    commit: 2196ab363eb097c008d4497125e0dde23fb36db2
     repo: leanprover-community/mathlib
 algebra.order.upper_lower:
   mathlib4_file: Mathlib/Algebra/Order/UpperLower.lean
