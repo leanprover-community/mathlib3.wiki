@@ -5149,8 +5149,8 @@ category_theory.sites.sheaf:
   mathlib4_pr: 3244
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3389
@@ -5580,8 +5580,8 @@ combinatorics.simple_graph.connectivity:
   mathlib4_pr: 2514
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3389
@@ -8178,8 +8178,8 @@ data.pequiv:
   mathlib4_pr: 1008
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3389
@@ -14370,8 +14370,8 @@ topology.fiber_bundle.trivialization:
   mathlib4_pr: 2707
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3389
