@@ -336,10 +336,10 @@ algebra.category.Module.algebra:
   ported: false
 algebra.category.Module.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Basic.lean
   mathlib4_pr: 3260
   ported: false
@@ -1390,10 +1390,10 @@ algebra.lie.weights:
   ported: false
 algebra.linear_recurrence:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/LinearRecurrence.lean
   mathlib4_pr: 3380
   ported: false
@@ -1635,10 +1635,10 @@ algebra.order.archimedean:
     repo: leanprover-community/mathlib
 algebra.order.chebyshev:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Order/Chebyshev.lean
   mathlib4_pr: 3376
   ported: false
@@ -2681,10 +2681,10 @@ algebraic_topology.simplex_category:
     repo: leanprover-community/mathlib
 algebraic_topology.simplicial_object:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicTopology/SimplicialObject.lean
   mathlib4_pr: 3302
   ported: false
@@ -4049,10 +4049,10 @@ category_theory.glue_data:
     repo: leanprover-community/mathlib
 category_theory.graded_object:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/GradedObject.lean
   mathlib4_pr: 3342
   ported: false
@@ -9822,17 +9822,7 @@ geometry.manifold.algebra.structures:
 geometry.manifold.bump_function:
   ported: false
 geometry.manifold.charted_space:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Geometry/Manifold/ChartedSpace.lean
-  mathlib4_pr: 2365
   ported: false
-  source:
-    commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
-    repo: leanprover-community/mathlib
 geometry.manifold.complex:
   ported: false
 geometry.manifold.conformal_groupoid:
@@ -10704,10 +10694,10 @@ linear_algebra.finsupp_vector_space:
     repo: leanprover-community/mathlib
 linear_algebra.free_algebra:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/FreeAlgebra.lean
   mathlib4_pr: 3385
   ported: false

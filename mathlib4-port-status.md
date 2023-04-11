@@ -1873,7 +1873,7 @@ geometry.manifold.algebra.monoid: 'No'
 geometry.manifold.algebra.smooth_functions: 'No'
 geometry.manifold.algebra.structures: 'No'
 geometry.manifold.bump_function: 'No'
-geometry.manifold.charted_space: No mathlib4#2365 bcfa726826abd57587355b4b5b7e78ad6527b7e4
+geometry.manifold.charted_space: 'No'
 geometry.manifold.complex: 'No'
 geometry.manifold.conformal_groupoid: 'No'
 geometry.manifold.cont_mdiff: 'No'
