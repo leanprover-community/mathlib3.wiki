@@ -5773,16 +5773,9 @@ computability.ackermann:
     commit: 9b2660e1b25419042c8da10bf411aa3c67f14383
     repo: leanprover-community/mathlib
 computability.encoding:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Computability/Encoding.lean
-  mathlib4_pr: 2800
-  ported: false
+  mathlib4_pr: 2799
+  ported: true
   source:
     commit: b6395b3a5acd655b16385fa0cdbf1961d6c34b3e
     repo: leanprover-community/mathlib
@@ -5824,8 +5817,6 @@ computability.regular_expressions:
     repo: leanprover-community/mathlib
 computability.tm_computable:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   - color: f99094
@@ -13374,14 +13365,9 @@ ring_theory.polynomial.cyclotomic.eval:
 ring_theory.polynomial.dickson:
   ported: false
 ring_theory.polynomial.eisenstein.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Polynomial/Eisenstein/Basic.lean
   mathlib4_pr: 3382
-  ported: false
+  ported: true
   source:
     commit: 2032a878972d5672e7c27c957e7a6e297b044973
     repo: leanprover-community/mathlib

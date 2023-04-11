@@ -1232,7 +1232,7 @@ combinatorics.young.young_diagram: Yes mathlib4#1994 59694bd07f0a39c5beccba34bd9
 computability.DFA: Yes mathlib4#2317 32253a1a1071173b33dc7d6a218cf722c6feb514
 computability.NFA: Yes mathlib4#2338 32253a1a1071173b33dc7d6a218cf722c6feb514
 computability.ackermann: Yes mathlib4#2922 9b2660e1b25419042c8da10bf411aa3c67f14383
-computability.encoding: No mathlib4#2800 b6395b3a5acd655b16385fa0cdbf1961d6c34b3e
+computability.encoding: Yes mathlib4#2799 b6395b3a5acd655b16385fa0cdbf1961d6c34b3e
 computability.epsilon_NFA: Yes mathlib4#2386 28aa996fc6fb4317f0083c4e6daf79878d81be33
 computability.halting: 'No'
 computability.language: Yes mathlib4#1453 a239cd3e7ac2c7cde36c913808f9d40c411344f6
@@ -2652,7 +2652,7 @@ ring_theory.polynomial.content: Yes mathlib4#3066 7a030ab8eb5d99f05a891dccc49c5b
 ring_theory.polynomial.cyclotomic.basic: 'No'
 ring_theory.polynomial.cyclotomic.eval: 'No'
 ring_theory.polynomial.dickson: 'No'
-ring_theory.polynomial.eisenstein.basic: No mathlib4#3382 2032a878972d5672e7c27c957e7a6e297b044973
+ring_theory.polynomial.eisenstein.basic: Yes mathlib4#3382 2032a878972d5672e7c27c957e7a6e297b044973
 ring_theory.polynomial.eisenstein.is_integral: 'No'
 ring_theory.polynomial.gauss_lemma: 'No'
 ring_theory.polynomial.opposites: Yes mathlib4#2868 63417e01fbc711beaf25fa73b6edb395c0cfddd0
