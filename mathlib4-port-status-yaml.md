@@ -438,13 +438,6 @@ algebra.char_p.algebra:
 algebra.char_p.basic:
   mathlib4_file: Mathlib/Algebra/CharP/Basic.lean
   mathlib4_pr: 2845
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3303
   ported: true
   source:
     commit: 47a1a73351de8dd6c8d3d32b569c8e434b03ca47
@@ -644,16 +637,9 @@ algebra.direct_sum.ring:
 algebra.divisibility.basic:
   mathlib4_file: Mathlib/Algebra/Divisibility/Basic.lean
   mathlib4_pr: 833
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3303
   ported: true
   source:
-    commit: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
+    commit: e8638a0fcaf73e4500469f368ef9494e495099b3
     repo: leanprover-community/mathlib
 algebra.divisibility.units:
   mathlib4_file: Mathlib/Algebra/Divisibility/Units.lean
@@ -674,16 +660,9 @@ algebra.dual_quaternion:
 algebra.euclidean_domain.basic:
   mathlib4_file: Mathlib/Algebra/EuclideanDomain/Basic.lean
   mathlib4_pr: 919
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3303
   ported: true
   source:
-    commit: 655994e298904d7e5bbd1e18c95defd7b543eb94
+    commit: e8638a0fcaf73e4500469f368ef9494e495099b3
     repo: leanprover-community/mathlib
 algebra.euclidean_domain.defs:
   mathlib4_file: Mathlib/Algebra/EuclideanDomain/Defs.lean
@@ -944,16 +923,9 @@ algebra.group.unique_prods:
 algebra.group.units:
   mathlib4_file: Mathlib/Algebra/Group/Units.lean
   mathlib4_pr: 457
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3303
   ported: true
   source:
-    commit: 369525b73f229ccd76a6ec0e0e0bf2be57599768
+    commit: e8638a0fcaf73e4500469f368ef9494e495099b3
     repo: leanprover-community/mathlib
 algebra.group.with_one.basic:
   mathlib4_file: Mathlib/Algebra/Group/WithOne/Basic.lean
@@ -1042,16 +1014,9 @@ algebra.group_ring_action.subobjects:
 algebra.group_with_zero.basic:
   mathlib4_file: Mathlib/Algebra/GroupWithZero/Basic.lean
   mathlib4_pr: 669
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3303
   ported: true
   source:
-    commit: 2196ab363eb097c008d4497125e0dde23fb36db2
+    commit: e8638a0fcaf73e4500469f368ef9494e495099b3
     repo: leanprover-community/mathlib
 algebra.group_with_zero.commute:
   mathlib4_file: Mathlib/Algebra/GroupWithZero/Commute.lean
@@ -1070,16 +1035,9 @@ algebra.group_with_zero.defs:
 algebra.group_with_zero.divisibility:
   mathlib4_file: Mathlib/Algebra/GroupWithZero/Divisibility.lean
   mathlib4_pr: 870
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3303
   ported: true
   source:
-    commit: f1a2caaf51ef593799107fe9a8d5e411599f3996
+    commit: e8638a0fcaf73e4500469f368ef9494e495099b3
     repo: leanprover-community/mathlib
 algebra.group_with_zero.inj_surj:
   mathlib4_file: Mathlib/Algebra/GroupWithZero/InjSurj.lean
@@ -1105,16 +1063,9 @@ algebra.group_with_zero.semiconj:
 algebra.group_with_zero.units.basic:
   mathlib4_file: Mathlib/Algebra/GroupWithZero/Units/Basic.lean
   mathlib4_pr: 735
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3303
   ported: true
   source:
-    commit: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
+    commit: df5e9937a06fdd349fc60106f54b84d47b1434f0
     repo: leanprover-community/mathlib
 algebra.group_with_zero.units.lemmas:
   mathlib4_file: Mathlib/Algebra/GroupWithZero/Units/Lemmas.lean
@@ -1867,16 +1818,9 @@ algebra.order.monoid.cancel.defs:
 algebra.order.monoid.canonical.defs:
   mathlib4_file: Mathlib/Algebra/Order/Monoid/Canonical/Defs.lean
   mathlib4_pr: 778
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3303
   ported: true
   source:
-    commit: de87d5053a9fe5cbde723172c0fb7e27e7436473
+    commit: e8638a0fcaf73e4500469f368ef9494e495099b3
     repo: leanprover-community/mathlib
 algebra.order.monoid.defs:
   mathlib4_file: Mathlib/Algebra/Order/Monoid/Defs.lean
@@ -2291,16 +2235,9 @@ algebra.ring.defs:
 algebra.ring.divisibility:
   mathlib4_file: Mathlib/Algebra/Ring/Divisibility.lean
   mathlib4_pr: 864
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3303
   ported: true
   source:
-    commit: 47a1a73351de8dd6c8d3d32b569c8e434b03ca47
+    commit: e8638a0fcaf73e4500469f368ef9494e495099b3
     repo: leanprover-community/mathlib
 algebra.ring.equiv:
   mathlib4_file: Mathlib/Algebra/Ring/Equiv.lean
@@ -6990,30 +6927,16 @@ data.int.div:
 data.int.dvd.basic:
   mathlib4_file: Mathlib/Data/Int/Dvd/Basic.lean
   mathlib4_pr: 996
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3303
   ported: true
   source:
-    commit: e1bccd6e40ae78370f01659715d3c948716e3b7e
+    commit: e8638a0fcaf73e4500469f368ef9494e495099b3
     repo: leanprover-community/mathlib
 data.int.dvd.pow:
   mathlib4_file: Mathlib/Data/Int/Dvd/Pow.lean
   mathlib4_pr: 1087
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3303
   ported: true
   source:
-    commit: b3f25363ae62cb169e72cd6b8b1ac97bacf21ca7
+    commit: e8638a0fcaf73e4500469f368ef9494e495099b3
     repo: leanprover-community/mathlib
 data.int.gcd:
   mathlib4_file: Mathlib/Data/Int/GCD.lean
@@ -7067,16 +6990,9 @@ data.int.nat_prime:
 data.int.order.basic:
   mathlib4_file: Mathlib/Data/Int/Order/Basic.lean
   mathlib4_pr: 584
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3303
   ported: true
   source:
-    commit: 728baa2f54e6062c5879a3e397ac6bac323e506f
+    commit: e8638a0fcaf73e4500469f368ef9494e495099b3
     repo: leanprover-community/mathlib
 data.int.order.lemmas:
   mathlib4_file: Mathlib/Data/Int/Order/Lemmas.lean
@@ -7976,16 +7892,9 @@ data.nat.fib:
 data.nat.gcd.basic:
   mathlib4_file: Mathlib/Data/Nat/GCD/Basic.lean
   mathlib4_pr: 1183
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3303
   ported: true
   source:
-    commit: a47cda9662ff3925c6df271090b5808adbca5b46
+    commit: e8638a0fcaf73e4500469f368ef9494e495099b3
     repo: leanprover-community/mathlib
 data.nat.gcd.big_operators:
   mathlib4_file: Mathlib/Data/Nat/GCD/BigOperators.lean
@@ -8051,30 +7960,16 @@ data.nat.nth:
 data.nat.order.basic:
   mathlib4_file: Mathlib/Data/Nat/Order/Basic.lean
   mathlib4_pr: 907
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3303
   ported: true
   source:
-    commit: 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
+    commit: e8638a0fcaf73e4500469f368ef9494e495099b3
     repo: leanprover-community/mathlib
 data.nat.order.lemmas:
   mathlib4_file: Mathlib/Data/Nat/Order/Lemmas.lean
   mathlib4_pr: 927
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3303
   ported: true
   source:
-    commit: 47a1a73351de8dd6c8d3d32b569c8e434b03ca47
+    commit: e8638a0fcaf73e4500469f368ef9494e495099b3
     repo: leanprover-community/mathlib
 data.nat.pairing:
   mathlib4_file: Mathlib/Data/Nat/Pairing.lean
@@ -9672,13 +9567,6 @@ dynamics.omega_limit:
 dynamics.periodic_pts:
   mathlib4_file: Mathlib/Dynamics/PeriodicPts.lean
   mathlib4_pr: 1887
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3303
   ported: true
   source:
     commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
@@ -10143,16 +10031,9 @@ group_theory.perm.basic:
 group_theory.perm.cycle.basic:
   mathlib4_file: Mathlib/GroupTheory/Perm/Cycle/Basic.lean
   mathlib4_pr: 2528
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3303
   ported: true
   source:
-    commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
+    commit: e8638a0fcaf73e4500469f368ef9494e495099b3
     repo: leanprover-community/mathlib
 group_theory.perm.cycle.concrete:
   ported: false
@@ -11690,16 +11571,9 @@ number_theory.diophantine_approximation:
 number_theory.divisors:
   mathlib4_file: Mathlib/NumberTheory/Divisors.lean
   mathlib4_pr: 1912
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3303
   ported: true
   source:
-    commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+    commit: e8638a0fcaf73e4500469f368ef9494e495099b3
     repo: leanprover-community/mathlib
 number_theory.fermat4:
   mathlib4_file: Mathlib/NumberTheory/Fermat4.lean
@@ -11863,16 +11737,9 @@ number_theory.primorial:
 number_theory.pythagorean_triples:
   mathlib4_file: Mathlib/NumberTheory/PythagoreanTriples.lean
   mathlib4_pr: 3022
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3303
   ported: true
   source:
-    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    commit: e8638a0fcaf73e4500469f368ef9494e495099b3
     repo: leanprover-community/mathlib
 number_theory.ramification_inertia:
   ported: false
@@ -11891,16 +11758,9 @@ number_theory.zeta_values:
 number_theory.zsqrtd.basic:
   mathlib4_file: Mathlib/NumberTheory/Zsqrtd/Basic.lean
   mathlib4_pr: 3034
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3303
   ported: true
   source:
-    commit: 7ec294687917cbc5c73620b4414ae9b5dd9ae1b4
+    commit: e8638a0fcaf73e4500469f368ef9494e495099b3
     repo: leanprover-community/mathlib
 number_theory.zsqrtd.gaussian_int:
   ported: false
@@ -13258,16 +13118,9 @@ ring_theory.matrix_algebra:
 ring_theory.multiplicity:
   mathlib4_file: Mathlib/RingTheory/Multiplicity.lean
   mathlib4_pr: 2962
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3303
   ported: true
   source:
-    commit: ceb887ddf3344dab425292e497fa2af91498437c
+    commit: e8638a0fcaf73e4500469f368ef9494e495099b3
     repo: leanprover-community/mathlib
 ring_theory.mv_polynomial.basic:
   mathlib4_file: Mathlib/RingTheory/MvPolynomial/Basic.lean
