@@ -2922,7 +2922,17 @@ analysis.convex.side:
 analysis.convex.simplicial_complex.basic:
   ported: false
 analysis.convex.slope:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Convex/Slope.lean
+  mathlib4_pr: 3374
   ported: false
+  source:
+    commit: 78261225eb5cedc61c5c74ecb44e5b385d13b733
+    repo: leanprover-community/mathlib
 analysis.convex.specific_functions:
   ported: false
 analysis.convex.star:

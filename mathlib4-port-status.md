@@ -637,7 +637,7 @@ analysis.convex.quasiconvex: 'No'
 analysis.convex.segment: Yes mathlib4#2869 c5773405394e073885e2a144c9ca14637e8eb963
 analysis.convex.side: 'No'
 analysis.convex.simplicial_complex.basic: 'No'
-analysis.convex.slope: 'No'
+analysis.convex.slope: No mathlib4#3374 78261225eb5cedc61c5c74ecb44e5b385d13b733
 analysis.convex.specific_functions: 'No'
 analysis.convex.star: Yes mathlib4#3050 9003f28797c0664a49e4179487267c494477d853
 analysis.convex.stone_separation: 'No'
