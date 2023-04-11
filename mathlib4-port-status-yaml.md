@@ -336,6 +336,8 @@ algebra.category.Module.algebra:
   ported: false
 algebra.category.Module.basic:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Basic.lean
@@ -10676,7 +10678,12 @@ linear_algebra.finsupp_vector_space:
     commit: 59628387770d82eb6f6dd7b7107308aa2509ec95
     repo: leanprover-community/mathlib
 linear_algebra.free_algebra:
+  mathlib4_file: Mathlib/LinearAlgebra/FreeAlgebra.lean
+  mathlib4_pr: 3385
   ported: false
+  source:
+    commit: 039a089d2a4b93c761b234f3e5f5aeb752bac60f
+    repo: leanprover-community/mathlib
 linear_algebra.free_module.basic:
   mathlib4_file: Mathlib/LinearAlgebra/FreeModule/Basic.lean
   mathlib4_pr: 3317

@@ -2044,7 +2044,7 @@ linear_algebra.finite_dimensional: 'No'
 linear_algebra.finrank: No mathlib4#3378 8535b76e601f11868af3e612fbecb730998a5631
 linear_algebra.finsupp: Yes mathlib4#2277 3dec44d0b621a174c56e994da4aae15ba60110a2
 linear_algebra.finsupp_vector_space: Yes mathlib4#3294 59628387770d82eb6f6dd7b7107308aa2509ec95
-linear_algebra.free_algebra: 'No'
+linear_algebra.free_algebra: No mathlib4#3385 039a089d2a4b93c761b234f3e5f5aeb752bac60f
 linear_algebra.free_module.basic: Yes mathlib4#3317 4e7e7009099d4a88a750de710909b95487bf0124
 linear_algebra.free_module.determinant: 'No'
 linear_algebra.free_module.finite.basic: Yes mathlib4#3364 59628387770d82eb6f6dd7b7107308aa2509ec95
