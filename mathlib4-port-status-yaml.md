@@ -9797,10 +9797,8 @@ geometry.manifold.bump_function:
   ported: false
 geometry.manifold.charted_space:
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Geometry/Manifold/ChartedSpace.lean
