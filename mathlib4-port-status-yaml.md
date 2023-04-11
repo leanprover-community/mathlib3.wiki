@@ -2126,7 +2126,8 @@ algebra.order.sub.with_top:
     repo: leanprover-community/mathlib
 algebra.order.to_interval_mod:
   comment:
-    message: Would be nice to finish mathlib3#17743 first
+    message: Would be nice to finish mathlib3#17743 first. Once that lands, existing
+      work can be found in mathlib4#2148.
   mathlib4_file: Mathlib/Algebra/Order/ToIntervalMod.lean
   mathlib4_pr: 2148
   ported: true
@@ -5207,6 +5208,13 @@ category_theory.sites.pushforward:
 category_theory.sites.sheaf:
   mathlib4_file: Mathlib/CategoryTheory/Sites/Sheaf.lean
   mathlib4_pr: 3244
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3389
   ported: true
   source:
     commit: a67ec23dd8dc08195d77b6df2cd21f9c64989131
@@ -5631,6 +5639,13 @@ combinatorics.simple_graph.coloring:
 combinatorics.simple_graph.connectivity:
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Connectivity.lean
   mathlib4_pr: 2514
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3389
   ported: true
   source:
     commit: 13cd3e89b30352d5b1b7349f5537ea18ba878e40
@@ -8270,6 +8285,13 @@ data.part:
 data.pequiv:
   mathlib4_file: Mathlib/Data/PEquiv.lean
   mathlib4_pr: 1008
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3389
   ported: true
   source:
     commit: ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
@@ -14510,6 +14532,13 @@ topology.fiber_bundle.is_homeomorphic_trivial_bundle:
 topology.fiber_bundle.trivialization:
   mathlib4_file: Mathlib/Topology/FiberBundle/Trivialization.lean
   mathlib4_pr: 2707
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3389
   ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
