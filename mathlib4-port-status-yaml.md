@@ -3228,8 +3228,8 @@ analysis.normed_space.banach_steinhaus:
   ported: false
 analysis.normed_space.basic:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   mathlib4_file: Mathlib/Analysis/NormedSpace/Basic.lean
   mathlib4_pr: 3381
   ported: false
@@ -3250,8 +3250,8 @@ analysis.normed_space.continuous_affine_map:
   ported: false
 analysis.normed_space.continuous_linear_map:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   mathlib4_file: Mathlib/Analysis/NormedSpace/ContinuousLinearMap.lean
   mathlib4_pr: 3381
   ported: false
@@ -13641,6 +13641,8 @@ ring_theory.witt_vector.verschiebung:
   ported: false
 ring_theory.witt_vector.witt_polynomial:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/WittVector/WittPolynomial.lean
