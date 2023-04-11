@@ -336,8 +336,6 @@ algebra.category.Module.algebra:
   ported: false
 algebra.category.Module.basic:
   labels:
-  - color: cc317c
-    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Basic.lean
