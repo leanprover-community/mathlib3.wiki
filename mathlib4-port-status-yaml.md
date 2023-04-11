@@ -3174,6 +3174,8 @@ analysis.normed.ring.seminorm:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Normed/Ring/Seminorm.lean
   mathlib4_pr: 3211
   ported: false
@@ -5821,6 +5823,8 @@ computability.regular_expressions:
     repo: leanprover-community/mathlib
 computability.tm_computable:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Computability/TMComputable.lean
