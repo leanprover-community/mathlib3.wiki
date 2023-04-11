@@ -8208,6 +8208,9 @@ data.num.lemmas:
     commit: 2196ab363eb097c008d4497125e0dde23fb36db2
     repo: leanprover-community/mathlib
 data.num.prime:
+  labels:
+  - color: e899cd
+    name: WIP
   mathlib4_file: Mathlib/Data/Num/Prime.lean
   mathlib4_pr: 3386
   ported: false
@@ -13381,10 +13384,10 @@ ring_theory.polynomial.dickson:
   ported: false
 ring_theory.polynomial.eisenstein.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Polynomial/Eisenstein/Basic.lean
   mathlib4_pr: 3382
   ported: false
