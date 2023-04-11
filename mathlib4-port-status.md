@@ -673,7 +673,7 @@ analysis.inner_product_space.symmetric: 'No'
 analysis.inner_product_space.two_dim: 'No'
 analysis.locally_convex.abs_convex: 'No'
 analysis.locally_convex.balanced_core_hull: 'No'
-analysis.locally_convex.basic: 'No'
+analysis.locally_convex.basic: No mathlib4#3398 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.locally_convex.bounded: 'No'
 analysis.locally_convex.continuous_of_bounded: 'No'
 analysis.locally_convex.polar: Yes mathlib4#3367 bcfa726826abd57587355b4b5b7e78ad6527b7e4
@@ -744,7 +744,7 @@ analysis.normed_space.pi_Lp: 'No'
 analysis.normed_space.pointwise: 'No'
 analysis.normed_space.quaternion_exponential: 'No'
 analysis.normed_space.ray: No mathlib4#3392 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
-analysis.normed_space.riesz_lemma: 'No'
+analysis.normed_space.riesz_lemma: No mathlib4#3397 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.normed_space.spectrum: 'No'
 analysis.normed_space.star.basic: 'No'
 analysis.normed_space.star.continuous_functional_calculus: 'No'

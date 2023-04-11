@@ -2979,7 +2979,17 @@ analysis.locally_convex.abs_convex:
 analysis.locally_convex.balanced_core_hull:
   ported: false
 analysis.locally_convex.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/LocallyConvex/Basic.lean
+  mathlib4_pr: 3398
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.locally_convex.bounded:
   ported: false
 analysis.locally_convex.continuous_of_bounded:
@@ -3267,7 +3277,17 @@ analysis.normed_space.ray:
     commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
     repo: leanprover-community/mathlib
 analysis.normed_space.riesz_lemma:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/NormedSpace/RieszLemma.lean
+  mathlib4_pr: 3397
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.normed_space.spectrum:
   ported: false
 analysis.normed_space.star.basic:
