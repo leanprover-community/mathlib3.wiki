@@ -2923,8 +2923,8 @@ analysis.convex.simplicial_complex.basic:
   ported: false
 analysis.convex.slope:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Convex/Slope.lean
