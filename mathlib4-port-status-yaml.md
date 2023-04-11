@@ -3229,6 +3229,8 @@ analysis.normed_space.banach_steinhaus:
   ported: false
 analysis.normed_space.basic:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   mathlib4_file: Mathlib/Analysis/NormedSpace/Basic.lean
@@ -3251,6 +3253,8 @@ analysis.normed_space.continuous_affine_map:
   ported: false
 analysis.normed_space.continuous_linear_map:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   mathlib4_file: Mathlib/Analysis/NormedSpace/ContinuousLinearMap.lean
@@ -9819,10 +9823,10 @@ geometry.manifold.bump_function:
   ported: false
 geometry.manifold.charted_space:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Geometry/Manifold/ChartedSpace.lean
   mathlib4_pr: 2365
   ported: false
@@ -14354,7 +14358,17 @@ topology.category.Profinite.cofiltered_limit:
 topology.category.Profinite.projective:
   ported: false
 topology.category.Top.adjunctions:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
+  mathlib4_file: Mathlib/Topology/Category/Top/Adjunctions.lean
+  mathlib4_pr: 3390
   ported: false
+  source:
+    commit: f7baecbb54bd0f24f228576f97b1752fc3c9b318
+    repo: leanprover-community/mathlib
 topology.category.Top.basic:
   mathlib4_file: Mathlib/Topology/Category/Top/Basic.lean
   mathlib4_pr: 2993
