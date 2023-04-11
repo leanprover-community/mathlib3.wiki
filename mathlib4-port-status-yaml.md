@@ -335,14 +335,9 @@ algebra.category.Module.adjunctions:
 algebra.category.Module.algebra:
   ported: false
 algebra.category.Module.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Basic.lean
   mathlib4_pr: 3260
-  ported: false
+  ported: true
   source:
     commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
     repo: leanprover-community/mathlib
@@ -1389,14 +1384,9 @@ algebra.lie.universal_enveloping:
 algebra.lie.weights:
   ported: false
 algebra.linear_recurrence:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/LinearRecurrence.lean
   mathlib4_pr: 3380
-  ported: false
+  ported: true
   source:
     commit: 039a089d2a4b93c761b234f3e5f5aeb752bac60f
     repo: leanprover-community/mathlib
@@ -1634,14 +1624,9 @@ algebra.order.archimedean:
     commit: 6f413f3f7330b94c92a5a27488fdc74e6d483a78
     repo: leanprover-community/mathlib
 algebra.order.chebyshev:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Order/Chebyshev.lean
   mathlib4_pr: 3376
-  ported: false
+  ported: true
   source:
     commit: b7399344324326918d65d0c74e9571e3a8cb9199
     repo: leanprover-community/mathlib
@@ -2680,14 +2665,9 @@ algebraic_topology.simplex_category:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
     repo: leanprover-community/mathlib
 algebraic_topology.simplicial_object:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicTopology/SimplicialObject.lean
   mathlib4_pr: 3302
-  ported: false
+  ported: true
   source:
     commit: 5ed51dc37c6b891b79314ee11a50adc2b1df6fd6
     repo: leanprover-community/mathlib
@@ -4048,14 +4028,9 @@ category_theory.glue_data:
     commit: 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
     repo: leanprover-community/mathlib
 category_theory.graded_object:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/GradedObject.lean
   mathlib4_pr: 3342
-  ported: false
+  ported: true
   source:
     commit: 6876fa15e3158ff3e4a4e2af1fb6e1945c6e8803
     repo: leanprover-community/mathlib
@@ -8267,8 +8242,8 @@ data.option.n_ary:
     repo: leanprover-community/mathlib
 data.ordmap.ordnode:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Ordmap/Ordnode.lean
@@ -10698,14 +10673,9 @@ linear_algebra.finsupp_vector_space:
     commit: 59628387770d82eb6f6dd7b7107308aa2509ec95
     repo: leanprover-community/mathlib
 linear_algebra.free_algebra:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/FreeAlgebra.lean
   mathlib4_pr: 3385
-  ported: false
+  ported: true
   source:
     commit: 039a089d2a4b93c761b234f3e5f5aeb752bac60f
     repo: leanprover-community/mathlib
@@ -14353,14 +14323,9 @@ topology.category.Profinite.cofiltered_limit:
 topology.category.Profinite.projective:
   ported: false
 topology.category.Top.adjunctions:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Category/Top/Adjunctions.lean
   mathlib4_pr: 3390
-  ported: false
+  ported: true
   source:
     commit: f7baecbb54bd0f24f228576f97b1752fc3c9b318
     repo: leanprover-community/mathlib

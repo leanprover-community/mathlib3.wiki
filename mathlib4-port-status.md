@@ -97,7 +97,7 @@ algebra.category.GroupWithZero: 'No'
 algebra.category.Module.abelian: 'No'
 algebra.category.Module.adjunctions: 'No'
 algebra.category.Module.algebra: 'No'
-algebra.category.Module.basic: No mathlib4#3260 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
+algebra.category.Module.basic: Yes mathlib4#3260 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 algebra.category.Module.biproducts: 'No'
 algebra.category.Module.change_of_rings: 'No'
 algebra.category.Module.colimits: 'No'
@@ -289,7 +289,7 @@ algebra.lie.submodule: No mathlib4#3045 9822b65bfc4ac74537d77ae318d27df1df662471
 algebra.lie.tensor_product: 'No'
 algebra.lie.universal_enveloping: 'No'
 algebra.lie.weights: 'No'
-algebra.linear_recurrence: No mathlib4#3380 039a089d2a4b93c761b234f3e5f5aeb752bac60f
+algebra.linear_recurrence: Yes mathlib4#3380 039a089d2a4b93c761b234f3e5f5aeb752bac60f
 algebra.module.algebra: Yes mathlib4#2370 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
 algebra.module.basic: Yes mathlib4#1169 30413fc89f202a090a54d78e540963ed3de0056e
 algebra.module.big_operators: Yes mathlib4#1665 509de852e1de55e1efa8eacfa11df0823f26f226
@@ -331,7 +331,7 @@ algebra.opposites: Yes mathlib4#644 7a89b1aed52bcacbcc4a8ad515e72c5c07268940
 algebra.order.absolute_value: Yes mathlib4#974 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 algebra.order.algebra: Yes mathlib4#2535 f5a600f8102c8bfdbd22781968a20a539304c1b4
 algebra.order.archimedean: Yes mathlib4#1462 6f413f3f7330b94c92a5a27488fdc74e6d483a78
-algebra.order.chebyshev: No mathlib4#3376 b7399344324326918d65d0c74e9571e3a8cb9199
+algebra.order.chebyshev: Yes mathlib4#3376 b7399344324326918d65d0c74e9571e3a8cb9199
 algebra.order.complete_field: 'No'
 algebra.order.euclidean_absolute_value: Yes mathlib4#1267 422e70f7ce183d2900c586a8cda8381e788a0c62
 algebra.order.field.basic: Yes mathlib4#1065 acb3d204d4ee883eb686f45d486a2a6811a01329
@@ -525,7 +525,7 @@ algebraic_topology.fundamental_groupoid.punit: 'No'
 algebraic_topology.fundamental_groupoid.simply_connected: 'No'
 algebraic_topology.nerve: 'No'
 algebraic_topology.simplex_category: Yes mathlib4#3286 e8ac6315bcfcbaf2d19a046719c3b553206dac75
-algebraic_topology.simplicial_object: No mathlib4#3302 5ed51dc37c6b891b79314ee11a50adc2b1df6fd6
+algebraic_topology.simplicial_object: Yes mathlib4#3302 5ed51dc37c6b891b79314ee11a50adc2b1df6fd6
 algebraic_topology.simplicial_set: 'No'
 algebraic_topology.split_simplicial_object: 'No'
 algebraic_topology.topological_simplex: 'No'
@@ -917,7 +917,7 @@ category_theory.functor.left_derived: 'No'
 category_theory.functor.reflects_isomorphisms: Yes mathlib4#2332 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.generator: 'No'
 category_theory.glue_data: Yes mathlib4#3099 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
-category_theory.graded_object: No mathlib4#3342 6876fa15e3158ff3e4a4e2af1fb6e1945c6e8803
+category_theory.graded_object: Yes mathlib4#3342 6876fa15e3158ff3e4a4e2af1fb6e1945c6e8803
 category_theory.grothendieck: Yes mathlib4#3204 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
 category_theory.groupoid: Yes mathlib4#2282 2efd2423f8d25fa57cf7a179f5d8652ab4d0df44
 category_theory.groupoid.basic: Yes mathlib4#2335 740acc0e6f9adf4423f92a485d0456fc271482da
@@ -2038,7 +2038,7 @@ linear_algebra.finite_dimensional: 'No'
 linear_algebra.finrank: No mathlib4#3378 8535b76e601f11868af3e612fbecb730998a5631
 linear_algebra.finsupp: Yes mathlib4#2277 3dec44d0b621a174c56e994da4aae15ba60110a2
 linear_algebra.finsupp_vector_space: Yes mathlib4#3294 59628387770d82eb6f6dd7b7107308aa2509ec95
-linear_algebra.free_algebra: No mathlib4#3385 039a089d2a4b93c761b234f3e5f5aeb752bac60f
+linear_algebra.free_algebra: Yes mathlib4#3385 039a089d2a4b93c761b234f3e5f5aeb752bac60f
 linear_algebra.free_module.basic: Yes mathlib4#3317 4e7e7009099d4a88a750de710909b95487bf0124
 linear_algebra.free_module.determinant: 'No'
 linear_algebra.free_module.finite.basic: Yes mathlib4#3364 59628387770d82eb6f6dd7b7107308aa2509ec95
@@ -2829,7 +2829,7 @@ topology.category.Profinite.as_limit: 'No'
 topology.category.Profinite.basic: 'No'
 topology.category.Profinite.cofiltered_limit: 'No'
 topology.category.Profinite.projective: 'No'
-topology.category.Top.adjunctions: No mathlib4#3390 f7baecbb54bd0f24f228576f97b1752fc3c9b318
+topology.category.Top.adjunctions: Yes mathlib4#3390 f7baecbb54bd0f24f228576f97b1752fc3c9b318
 topology.category.Top.basic: Yes mathlib4#2993 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.category.Top.epi_mono: 'No'
 topology.category.Top.limits: 'No'
