@@ -713,7 +713,7 @@ analysis.normed_space.algebra: 'No'
 analysis.normed_space.ball_action: 'No'
 analysis.normed_space.banach: 'No'
 analysis.normed_space.banach_steinhaus: 'No'
-analysis.normed_space.basic: No mathlib4#3381 d3af0609f6db8691dffdc3e1fb7feb7da72698f2
+analysis.normed_space.basic: Yes mathlib4#3280 d3af0609f6db8691dffdc3e1fb7feb7da72698f2
 analysis.normed_space.bounded_linear_maps: 'No'
 analysis.normed_space.compact_operator: 'No'
 analysis.normed_space.complemented: 'No'

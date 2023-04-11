@@ -3202,14 +3202,9 @@ analysis.normed_space.banach:
 analysis.normed_space.banach_steinhaus:
   ported: false
 analysis.normed_space.basic:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
   mathlib4_file: Mathlib/Analysis/NormedSpace/Basic.lean
-  mathlib4_pr: 3381
-  ported: false
+  mathlib4_pr: 3280
+  ported: true
   source:
     commit: d3af0609f6db8691dffdc3e1fb7feb7da72698f2
     repo: leanprover-community/mathlib
