@@ -13215,7 +13215,12 @@ ring_theory.localization.integer:
 ring_theory.localization.integral:
   ported: false
 ring_theory.localization.inv_submonoid:
+  mathlib4_file: Mathlib/RingTheory/Localization/InvSubmonoid.lean
+  mathlib4_pr: 3384
   ported: false
+  source:
+    commit: 6e7ca692c98bbf8a64868f61a67fb9c33b10770d
+    repo: leanprover-community/mathlib
 ring_theory.localization.localization_localization:
   ported: false
 ring_theory.localization.module:
