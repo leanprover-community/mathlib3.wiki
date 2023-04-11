@@ -3158,7 +3158,17 @@ analysis.normed.group.seminorm:
     commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
     repo: leanprover-community/mathlib
 analysis.normed.order.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Normed/Order/Basic.lean
+  mathlib4_pr: 3391
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.normed.order.lattice:
   mathlib4_file: Mathlib/Analysis/Normed/Order/Lattice.lean
   mathlib4_pr: 2851
@@ -3301,7 +3311,19 @@ analysis.normed_space.pointwise:
 analysis.normed_space.quaternion_exponential:
   ported: false
 analysis.normed_space.ray:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/NormedSpace/Ray.lean
+  mathlib4_pr: 3392
   ported: false
+  source:
+    commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
+    repo: leanprover-community/mathlib
 analysis.normed_space.riesz_lemma:
   ported: false
 analysis.normed_space.spectrum:
