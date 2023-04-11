@@ -3224,6 +3224,10 @@ analysis.normed_space.continuous_linear_map:
   labels:
   - color: ffee44
     name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/NormedSpace/ContinuousLinearMap.lean
   mathlib4_pr: 3381
   ported: false
@@ -5819,8 +5823,6 @@ computability.tm_computable:
   labels:
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Computability/TMComputable.lean
   mathlib4_pr: 2800
   ported: false
