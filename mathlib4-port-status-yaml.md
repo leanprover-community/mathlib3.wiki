@@ -10698,8 +10698,8 @@ linear_algebra.free_module.pid:
   ported: false
 linear_algebra.free_module.rank:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/FreeModule/Rank.lean
