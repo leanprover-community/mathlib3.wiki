@@ -712,14 +712,14 @@ analysis.normed_space.algebra: 'No'
 analysis.normed_space.ball_action: 'No'
 analysis.normed_space.banach: 'No'
 analysis.normed_space.banach_steinhaus: 'No'
-analysis.normed_space.basic: No mathlib4#3280 d3af0609f6db8691dffdc3e1fb7feb7da72698f2
+analysis.normed_space.basic: No mathlib4#3381 d3af0609f6db8691dffdc3e1fb7feb7da72698f2
 analysis.normed_space.bounded_linear_maps: 'No'
 analysis.normed_space.compact_operator: 'No'
 analysis.normed_space.complemented: 'No'
 analysis.normed_space.completion: 'No'
 analysis.normed_space.conformal_linear_map: 'No'
 analysis.normed_space.continuous_affine_map: 'No'
-analysis.normed_space.continuous_linear_map: 'No'
+analysis.normed_space.continuous_linear_map: No mathlib4#3381 e0e2f10d64d8a5fd11140de398eaa1322eb46c07
 analysis.normed_space.dual: 'No'
 analysis.normed_space.dual_number: 'No'
 analysis.normed_space.enorm: 'No'

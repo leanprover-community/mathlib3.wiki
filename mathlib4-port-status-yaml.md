@@ -3226,12 +3226,10 @@ analysis.normed_space.banach_steinhaus:
   ported: false
 analysis.normed_space.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
+  - color: e899cd
+    name: WIP
   mathlib4_file: Mathlib/Analysis/NormedSpace/Basic.lean
-  mathlib4_pr: 3280
+  mathlib4_pr: 3381
   ported: false
   source:
     commit: d3af0609f6db8691dffdc3e1fb7feb7da72698f2
@@ -3249,7 +3247,15 @@ analysis.normed_space.conformal_linear_map:
 analysis.normed_space.continuous_affine_map:
   ported: false
 analysis.normed_space.continuous_linear_map:
+  labels:
+  - color: e899cd
+    name: WIP
+  mathlib4_file: Mathlib/Analysis/NormedSpace/ContinuousLinearMap.lean
+  mathlib4_pr: 3381
   ported: false
+  source:
+    commit: e0e2f10d64d8a5fd11140de398eaa1322eb46c07
+    repo: leanprover-community/mathlib
 analysis.normed_space.dual:
   ported: false
 analysis.normed_space.dual_number:
