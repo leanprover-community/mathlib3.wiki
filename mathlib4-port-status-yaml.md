@@ -14347,7 +14347,17 @@ topology.category.Top.basic:
     commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
     repo: leanprover-community/mathlib
 topology.category.Top.epi_mono:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Category/Top/EpiMono.lean
+  mathlib4_pr: 3394
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 topology.category.Top.limits:
   ported: false
 topology.category.Top.open_nhds:
