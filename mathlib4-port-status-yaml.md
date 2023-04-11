@@ -2877,14 +2877,9 @@ analysis.convex.contractible:
 analysis.convex.exposed:
   ported: false
 analysis.convex.extrema:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Convex/Extrema.lean
   mathlib4_pr: 3375
-  ported: false
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
@@ -2943,14 +2938,9 @@ analysis.convex.side:
 analysis.convex.simplicial_complex.basic:
   ported: false
 analysis.convex.slope:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Convex/Slope.lean
   mathlib4_pr: 3374
-  ported: false
+  ported: true
   source:
     commit: 78261225eb5cedc61c5c74ecb44e5b385d13b733
     repo: leanprover-community/mathlib

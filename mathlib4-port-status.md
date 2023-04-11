@@ -620,7 +620,7 @@ analysis.convex.complex: 'No'
 analysis.convex.cone.basic: 'No'
 analysis.convex.contractible: 'No'
 analysis.convex.exposed: 'No'
-analysis.convex.extrema: No mathlib4#3375 f2ce6086713c78a7f880485f7917ea547a215982
+analysis.convex.extrema: Yes mathlib4#3375 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.convex.extreme: Yes mathlib4#3167 c5773405394e073885e2a144c9ca14637e8eb963
 analysis.convex.function: Yes mathlib4#3152 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 analysis.convex.gauge: 'No'
@@ -638,7 +638,7 @@ analysis.convex.quasiconvex: 'No'
 analysis.convex.segment: Yes mathlib4#2869 c5773405394e073885e2a144c9ca14637e8eb963
 analysis.convex.side: 'No'
 analysis.convex.simplicial_complex.basic: 'No'
-analysis.convex.slope: No mathlib4#3374 78261225eb5cedc61c5c74ecb44e5b385d13b733
+analysis.convex.slope: Yes mathlib4#3374 78261225eb5cedc61c5c74ecb44e5b385d13b733
 analysis.convex.specific_functions: 'No'
 analysis.convex.star: Yes mathlib4#3050 9003f28797c0664a49e4179487267c494477d853
 analysis.convex.stone_separation: 'No'
