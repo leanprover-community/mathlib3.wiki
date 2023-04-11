@@ -12896,8 +12896,6 @@ ring_theory.finiteness:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3396
   ported: true
   source:
