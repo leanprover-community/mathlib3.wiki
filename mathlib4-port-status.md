@@ -439,7 +439,7 @@ algebra.ring.regular: Yes mathlib4#795 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
 algebra.ring.semiconj: Yes mathlib4#751 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 algebra.ring.ulift: Yes mathlib4#1240 13e18cfa070ea337ea960176414f5ae3a1534aae
 algebra.ring.units: Yes mathlib4#746 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
-algebra.ring_quot: 'No'
+algebra.ring_quot: No mathlib4#3383 e5820f6c8fcf1b75bcd7738ae4da1c5896191f72
 algebra.smul_with_zero: Yes mathlib4#1183 966e0cf0685c9cedf8a3283ac69eef4d5f2eaca2
 algebra.squarefree: Yes mathlib4#3018 00d163e35035c3577c1c79fa53b68de17781ffc1
 algebra.star.basic: Yes mathlib4#1331 30413fc89f202a090a54d78e540963ed3de0056e
@@ -2654,7 +2654,7 @@ ring_theory.polynomial.content: Yes mathlib4#3066 7a030ab8eb5d99f05a891dccc49c5b
 ring_theory.polynomial.cyclotomic.basic: 'No'
 ring_theory.polynomial.cyclotomic.eval: 'No'
 ring_theory.polynomial.dickson: 'No'
-ring_theory.polynomial.eisenstein.basic: 'No'
+ring_theory.polynomial.eisenstein.basic: No mathlib4#3382 2032a878972d5672e7c27c957e7a6e297b044973
 ring_theory.polynomial.eisenstein.is_integral: 'No'
 ring_theory.polynomial.gauss_lemma: 'No'
 ring_theory.polynomial.opposites: Yes mathlib4#2868 63417e01fbc711beaf25fa73b6edb395c0cfddd0

@@ -2402,7 +2402,12 @@ algebra.ring.units:
     commit: 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
     repo: leanprover-community/mathlib
 algebra.ring_quot:
+  mathlib4_file: Mathlib/Algebra/RingQuot.lean
+  mathlib4_pr: 3383
   ported: false
+  source:
+    commit: e5820f6c8fcf1b75bcd7738ae4da1c5896191f72
+    repo: leanprover-community/mathlib
 algebra.smul_with_zero:
   mathlib4_file: Mathlib/Algebra/SMulWithZero.lean
   mathlib4_pr: 1183
@@ -13371,7 +13376,17 @@ ring_theory.polynomial.cyclotomic.eval:
 ring_theory.polynomial.dickson:
   ported: false
 ring_theory.polynomial.eisenstein.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Polynomial/Eisenstein/Basic.lean
+  mathlib4_pr: 3382
   ported: false
+  source:
+    commit: 2032a878972d5672e7c27c957e7a6e297b044973
+    repo: leanprover-community/mathlib
 ring_theory.polynomial.eisenstein.is_integral:
   ported: false
 ring_theory.polynomial.gauss_lemma:
