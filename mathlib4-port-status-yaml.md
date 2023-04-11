@@ -8207,7 +8207,12 @@ data.num.lemmas:
     commit: 2196ab363eb097c008d4497125e0dde23fb36db2
     repo: leanprover-community/mathlib
 data.num.prime:
+  mathlib4_file: Mathlib/Data/Num/Prime.lean
+  mathlib4_pr: 3386
   ported: false
+  source:
+    commit: 58581d0fe523063f5651df0619be2bf65012a94a
+    repo: leanprover-community/mathlib
 data.opposite:
   mathlib4_file: Mathlib/Data/Opposite.lean
   mathlib4_pr: 650
