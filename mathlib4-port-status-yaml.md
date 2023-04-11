@@ -2700,7 +2700,17 @@ analysis.analytic.uniqueness:
 analysis.asymptotics.asymptotic_equivalent:
   ported: false
 analysis.asymptotics.asymptotics:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Asymptotics/Asymptotics.lean
+  mathlib4_pr: 3393
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.asymptotics.specific_asymptotics:
   ported: false
 analysis.asymptotics.superpolynomial_decay:
@@ -3159,8 +3169,8 @@ analysis.normed.group.seminorm:
     repo: leanprover-community/mathlib
 analysis.normed.order.basic:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Normed/Order/Basic.lean

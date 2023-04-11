@@ -539,7 +539,7 @@ analysis.analytic.linear: 'No'
 analysis.analytic.radius_liminf: 'No'
 analysis.analytic.uniqueness: 'No'
 analysis.asymptotics.asymptotic_equivalent: 'No'
-analysis.asymptotics.asymptotics: 'No'
+analysis.asymptotics.asymptotics: No mathlib4#3393 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.asymptotics.specific_asymptotics: 'No'
 analysis.asymptotics.superpolynomial_decay: 'No'
 analysis.asymptotics.theta: 'No'
