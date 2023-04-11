@@ -1390,6 +1390,8 @@ algebra.lie.weights:
   ported: false
 algebra.linear_recurrence:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/LinearRecurrence.lean
