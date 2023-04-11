@@ -2638,8 +2638,8 @@ analysis.asymptotics.asymptotic_equivalent:
   ported: false
 analysis.asymptotics.asymptotics:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Asymptotics/Asymptotics.lean
@@ -12890,6 +12890,15 @@ ring_theory.finite_type:
 ring_theory.finiteness:
   mathlib4_file: Mathlib/RingTheory/Finiteness.lean
   mathlib4_pr: 2811
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3396
   ported: true
   source:
     commit: f5edf4694f7c478cbca7a2451bddbd221fc7f869
