@@ -10693,6 +10693,11 @@ linear_algebra.finsupp_vector_space:
     commit: 59628387770d82eb6f6dd7b7107308aa2509ec95
     repo: leanprover-community/mathlib
 linear_algebra.free_algebra:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/FreeAlgebra.lean
   mathlib4_pr: 3385
   ported: false
@@ -10959,10 +10964,10 @@ linear_algebra.quotient:
     repo: leanprover-community/mathlib
 linear_algebra.quotient_pi:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/QuotientPi.lean
   mathlib4_pr: 2378
   ported: false
