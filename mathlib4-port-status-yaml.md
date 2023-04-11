@@ -10234,10 +10234,8 @@ group_theory.solvable:
     repo: leanprover-community/mathlib
 group_theory.specific_groups.alternating:
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/GroupTheory/SpecificGroups/Alternating.lean
@@ -10710,8 +10708,8 @@ linear_algebra.free_module.pid:
   ported: false
 linear_algebra.free_module.rank:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/FreeModule/Rank.lean
