@@ -3347,7 +3347,9 @@ analysis.special_functions.compare_exp:
   ported: false
 analysis.special_functions.complex.arg:
   comment:
-    message: please wait for mathlib4#3388
+    message: 'please wait for mathlib4#3388
+
+      '
   ported: false
 analysis.special_functions.complex.circle:
   ported: false
@@ -3393,7 +3395,9 @@ analysis.special_functions.stirling:
   ported: false
 analysis.special_functions.trigonometric.angle:
   comment:
-    message: please wait for mathlib4#3388
+    message: 'please wait for mathlib4#3388
+
+      '
   ported: false
 analysis.special_functions.trigonometric.arctan:
   ported: false
@@ -13377,8 +13381,8 @@ ring_theory.polynomial.dickson:
   ported: false
 ring_theory.polynomial.eisenstein.basic:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Polynomial/Eisenstein/Basic.lean
@@ -14563,7 +14567,9 @@ topology.inseparable:
     repo: leanprover-community/mathlib
 topology.instances.add_circle:
   comment:
-    message: please wait for mathlib4#3388
+    message: 'please wait for mathlib4#3388
+
+      '
   ported: false
 topology.instances.complex:
   ported: false
