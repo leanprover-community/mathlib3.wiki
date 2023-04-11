@@ -2128,10 +2128,10 @@ algebra.order.to_interval_mod:
   comment:
     message: Would be nice to finish mathlib3#17743 first
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Order/ToIntervalMod.lean
   mathlib4_pr: 2148
   ported: false
@@ -10694,8 +10694,8 @@ linear_algebra.finsupp_vector_space:
     repo: leanprover-community/mathlib
 linear_algebra.free_algebra:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/FreeAlgebra.lean
@@ -10963,14 +10963,9 @@ linear_algebra.quotient:
     commit: 48085f140e684306f9e7da907cd5932056d1aded
     repo: leanprover-community/mathlib
 linear_algebra.quotient_pi:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/QuotientPi.lean
   mathlib4_pr: 2378
-  ported: false
+  ported: true
   source:
     commit: 398f60f60b43ef42154bd2bdadf5133daf1577a4
     repo: leanprover-community/mathlib
@@ -13651,8 +13646,6 @@ ring_theory.witt_vector.verschiebung:
   ported: false
 ring_theory.witt_vector.witt_polynomial:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/WittVector/WittPolynomial.lean
@@ -14358,10 +14351,10 @@ topology.category.Top.adjunctions:
   ported: false
 topology.category.Top.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Category/Top/Basic.lean
   mathlib4_pr: 2993
   ported: false

@@ -2118,7 +2118,7 @@ linear_algebra.quadratic_form.isometry: 'No'
 linear_algebra.quadratic_form.prod: 'No'
 linear_algebra.quadratic_form.real: 'No'
 linear_algebra.quotient: Yes mathlib4#2286 48085f140e684306f9e7da907cd5932056d1aded
-linear_algebra.quotient_pi: No mathlib4#2378 398f60f60b43ef42154bd2bdadf5133daf1577a4
+linear_algebra.quotient_pi: Yes mathlib4#2378 398f60f60b43ef42154bd2bdadf5133daf1577a4
 linear_algebra.ray: Yes mathlib4#2468 0f6670b8af2dff699de1c0b4b49039b31bc13c46
 linear_algebra.sesquilinear_form: Yes mathlib4#2607 87c54600fe3cdc7d32ff5b50873ac724d86aef8d
 linear_algebra.smodeq: Yes mathlib4#2788 146d3d1fa59c091fedaad8a4afa09d6802886d24
