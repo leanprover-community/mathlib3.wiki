@@ -5224,7 +5224,17 @@ category_theory.sites.sheaf_of_types:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 category_theory.sites.sheafification:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Sites/Sheafification.lean
+  mathlib4_pr: 3387
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.sites.sieves:
   mathlib4_file: Mathlib/CategoryTheory/Sites/Sieves.lean
   mathlib4_pr: 2691
