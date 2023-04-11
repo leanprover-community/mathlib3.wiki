@@ -2002,10 +2002,7 @@ linear_algebra.affine_space.ordered: Yes mathlib4#3094 78261225eb5cedc61c5c74ecb
 linear_algebra.affine_space.pointwise: Yes mathlib4#3132 e96bdfbd1e8c98a09ff75f7ac6204d142debc840
 linear_algebra.affine_space.restrict: Yes mathlib4#3085 09258fb7f75d741b7eda9fa18d5c869e2135d9f1
 linear_algebra.affine_space.slope: Yes mathlib4#2728 70fd9563a21e7b963887c9360bd29b2393e6225a
-linear_algebra.alternating: 'Yes mathlib4#3337 284fdd2962e67d2932fa3a79ce19fcf92d38e228
-  Consider backporting a fun_like instance first (mathlib3#18766)
-
-  '
+linear_algebra.alternating: Yes mathlib4#3337 284fdd2962e67d2932fa3a79ce19fcf92d38e228
 linear_algebra.annihilating_polynomial: 'No'
 linear_algebra.basic: Yes mathlib4#1979 b363547b3113d350d053abdf2884e9850a56b205
 linear_algebra.basis: Yes mathlib4#2435 2f4cdce0c2f2f3b8cd58f05d556d03b468e1eb2e
@@ -2029,11 +2026,7 @@ linear_algebra.contraction: 'No'
 linear_algebra.cross_product: 'No'
 linear_algebra.determinant: 'No'
 linear_algebra.dfinsupp: Yes mathlib4#2550 a148d797a1094ab554ad4183a4ad6f130358ef64
-linear_algebra.dimension: 'Yes mathlib4#3354 45ce3929e3bf9a086a216feea3b1ab6c14bf0e67
-  Please wait for the refactor in [this Zulip thread](https://leanprover.zulipchat.com/#narrow/stream/113488-general/topic/naming.3A.20finrank.20and.20rank.20lemmas/near/346790440)
-  to conclude.
-
-  '
+linear_algebra.dimension: Yes mathlib4#3354 45ce3929e3bf9a086a216feea3b1ab6c14bf0e67
 linear_algebra.direct_sum.finsupp: Yes mathlib4#3205 9b9d125b7be0930f564a68f1d73ace10cf46064d
 linear_algebra.direct_sum.tensor_product: Yes mathlib4#2977 9b9d125b7be0930f564a68f1d73ace10cf46064d
 linear_algebra.dual: 'No'
@@ -2781,7 +2774,6 @@ topology.algebra.module.finite_dimension: 'No'
 topology.algebra.module.linear_pmap: Yes mathlib4#3297 f2ce6086713c78a7f880485f7917ea547a215982
 topology.algebra.module.locally_convex: 'No'
 topology.algebra.module.multilinear: No mathlib4#3348 284fdd2962e67d2932fa3a79ce19fcf92d38e228
-  Please wait for mathlib3#18766
 topology.algebra.module.simple: Yes mathlib4#3307 f430769b562e0cedef59ee1ed968d67e0e0c86ba
 topology.algebra.module.strong_topology: 'No'
 topology.algebra.module.weak_dual: Yes mathlib4#3366 f2ce6086713c78a7f880485f7917ea547a215982

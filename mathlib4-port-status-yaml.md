@@ -445,8 +445,8 @@ algebra.char_p.basic:
   mathlib4_pr: 2845
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3303
@@ -651,8 +651,8 @@ algebra.divisibility.basic:
   mathlib4_pr: 833
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3303
@@ -681,8 +681,8 @@ algebra.euclidean_domain.basic:
   mathlib4_pr: 919
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3303
@@ -951,8 +951,8 @@ algebra.group.units:
   mathlib4_pr: 457
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3303
@@ -1049,8 +1049,8 @@ algebra.group_with_zero.basic:
   mathlib4_pr: 669
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3303
@@ -1077,8 +1077,8 @@ algebra.group_with_zero.divisibility:
   mathlib4_pr: 870
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3303
@@ -1112,8 +1112,8 @@ algebra.group_with_zero.units.basic:
   mathlib4_pr: 735
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3303
@@ -1882,8 +1882,8 @@ algebra.order.monoid.canonical.defs:
   mathlib4_pr: 778
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3303
@@ -2306,8 +2306,8 @@ algebra.ring.divisibility:
   mathlib4_pr: 864
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3303
@@ -6999,8 +6999,8 @@ data.int.dvd.basic:
   mathlib4_pr: 996
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3303
@@ -7013,8 +7013,8 @@ data.int.dvd.pow:
   mathlib4_pr: 1087
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3303
@@ -7076,8 +7076,8 @@ data.int.order.basic:
   mathlib4_pr: 584
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3303
@@ -7985,8 +7985,8 @@ data.nat.gcd.basic:
   mathlib4_pr: 1183
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3303
@@ -8060,8 +8060,8 @@ data.nat.order.basic:
   mathlib4_pr: 907
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3303
@@ -8074,8 +8074,8 @@ data.nat.order.lemmas:
   mathlib4_pr: 927
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3303
@@ -9678,8 +9678,8 @@ dynamics.periodic_pts:
   mathlib4_pr: 1887
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3303
@@ -10154,8 +10154,8 @@ group_theory.perm.cycle.basic:
   mathlib4_pr: 2528
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3303
@@ -10560,10 +10560,6 @@ linear_algebra.affine_space.slope:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 linear_algebra.alternating:
-  comment:
-    message: 'Consider backporting a fun_like instance first (mathlib3#18766)
-
-      '
   mathlib4_file: Mathlib/LinearAlgebra/Alternating.lean
   mathlib4_pr: 3337
   ported: true
@@ -10642,11 +10638,6 @@ linear_algebra.dfinsupp:
     commit: a148d797a1094ab554ad4183a4ad6f130358ef64
     repo: leanprover-community/mathlib
 linear_algebra.dimension:
-  comment:
-    message: 'Please wait for the refactor in [this Zulip thread](https://leanprover.zulipchat.com/#narrow/stream/113488-general/topic/naming.3A.20finrank.20and.20rank.20lemmas/near/346790440)
-      to conclude.
-
-      '
   mathlib4_file: Mathlib/LinearAlgebra/Dimension.lean
   mathlib4_pr: 3354
   ported: true
@@ -11717,8 +11708,8 @@ number_theory.divisors:
   mathlib4_pr: 1912
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3303
@@ -11890,8 +11881,8 @@ number_theory.pythagorean_triples:
   mathlib4_pr: 3022
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3303
@@ -11918,8 +11909,8 @@ number_theory.zsqrtd.basic:
   mathlib4_pr: 3034
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3303
@@ -13285,8 +13276,8 @@ ring_theory.multiplicity:
   mathlib4_pr: 2962
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3303
@@ -14034,8 +14025,6 @@ topology.algebra.module.linear_pmap:
 topology.algebra.module.locally_convex:
   ported: false
 topology.algebra.module.multilinear:
-  comment:
-    message: Please wait for mathlib3#18766
   labels:
   - color: cc317c
     name: help-wanted
