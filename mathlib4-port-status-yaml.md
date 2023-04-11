@@ -3266,6 +3266,8 @@ analysis.normed_space.ray:
   labels:
   - color: ffee44
     name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/NormedSpace/Ray.lean
   mathlib4_pr: 3392
   ported: false
