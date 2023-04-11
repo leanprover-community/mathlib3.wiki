@@ -3264,8 +3264,6 @@ analysis.normed_space.quaternion_exponential:
   ported: false
 analysis.normed_space.ray:
   labels:
-  - color: cc317c
-    name: help-wanted
   - color: ffee44
     name: awaiting-review
   - color: E96E5B
