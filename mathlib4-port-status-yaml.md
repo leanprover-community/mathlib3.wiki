@@ -1371,6 +1371,8 @@ algebra.lie.submodule:
     name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Algebra/Lie/Submodule.lean
   mathlib4_pr: 3045
   ported: false
@@ -2717,6 +2719,8 @@ analysis.box_integral.box.basic:
     name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/BoxIntegral/Box/Basic.lean
   mathlib4_pr: 2625
   ported: false
@@ -3342,6 +3346,8 @@ analysis.special_functions.bernstein:
 analysis.special_functions.compare_exp:
   ported: false
 analysis.special_functions.complex.arg:
+  comment:
+    message: please wait for mathlib4#3388
   ported: false
 analysis.special_functions.complex.circle:
   ported: false
@@ -3386,6 +3392,8 @@ analysis.special_functions.sqrt:
 analysis.special_functions.stirling:
   ported: false
 analysis.special_functions.trigonometric.angle:
+  comment:
+    message: please wait for mathlib4#3388
   ported: false
 analysis.special_functions.trigonometric.arctan:
   ported: false
@@ -14554,6 +14562,8 @@ topology.inseparable:
     commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
     repo: leanprover-community/mathlib
 topology.instances.add_circle:
+  comment:
+    message: please wait for mathlib4#3388
   ported: false
 topology.instances.complex:
   ported: false
