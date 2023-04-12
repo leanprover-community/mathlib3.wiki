@@ -3697,6 +3697,8 @@ category_theory.bicategory.free:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Bicategory/Free.lean
   mathlib4_pr: 2482
   ported: false
