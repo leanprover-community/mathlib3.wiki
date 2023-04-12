@@ -3081,7 +3081,15 @@ analysis.inner_product_space.two_dim:
 analysis.locally_convex.abs_convex:
   ported: false
 analysis.locally_convex.balanced_core_hull:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/LocallyConvex/BalancedCoreHull.lean
+  mathlib4_pr: 3415
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.locally_convex.basic:
   mathlib4_file: Mathlib/Analysis/LocallyConvex/Basic.lean
   mathlib4_pr: 3398
