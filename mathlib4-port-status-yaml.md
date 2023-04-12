@@ -10839,8 +10839,8 @@ linear_algebra.finrank:
   labels:
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Finrank.lean
   mathlib4_pr: 3378
   ported: false
