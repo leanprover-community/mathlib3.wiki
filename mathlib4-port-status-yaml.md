@@ -8877,7 +8877,17 @@ data.seq.seq:
     commit: a7e36e48519ab281320c4d192da6a7b348ce40ad
     repo: leanprover-community/mathlib
 data.seq.wseq:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Seq/WSeq.lean
+  mathlib4_pr: 3405
   ported: false
+  source:
+    commit: a7e36e48519ab281320c4d192da6a7b348ce40ad
+    repo: leanprover-community/mathlib
 data.set.Union_lift:
   mathlib4_file: Mathlib/Data/Set/UnionLift.lean
   mathlib4_pr: 1193
