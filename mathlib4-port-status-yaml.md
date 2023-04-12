@@ -10407,10 +10407,10 @@ group_theory.solvable:
     repo: leanprover-community/mathlib
 group_theory.specific_groups.alternating:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/GroupTheory/SpecificGroups/Alternating.lean
   mathlib4_pr: 3371
   ported: false
