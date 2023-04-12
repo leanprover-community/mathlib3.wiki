@@ -3124,7 +3124,17 @@ analysis.normed.order.lattice:
     commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
     repo: leanprover-community/mathlib
 analysis.normed.order.upper_lower:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Normed/Order/UpperLower.lean
+  mathlib4_pr: 3409
   ported: false
+  source:
+    commit: 992efbda6f85a5c9074375d3c7cb9764c64d8f72
+    repo: leanprover-community/mathlib
 analysis.normed.ring.seminorm:
   labels:
   - color: cc317c
