@@ -744,7 +744,7 @@ analysis.normed_space.pi_Lp: 'No'
 analysis.normed_space.pointwise: 'No'
 analysis.normed_space.quaternion_exponential: 'No'
 analysis.normed_space.ray: No mathlib4#3392 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
-analysis.normed_space.riesz_lemma: No mathlib4#3397 f2ce6086713c78a7f880485f7917ea547a215982
+analysis.normed_space.riesz_lemma: Yes mathlib4#3397 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.normed_space.spectrum: 'No'
 analysis.normed_space.star.basic: 'No'
 analysis.normed_space.star.continuous_functional_calculus: 'No'
