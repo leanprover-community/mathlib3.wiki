@@ -967,8 +967,8 @@ algebra.group_power.lemmas:
   mathlib4_pr: 507
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3278
@@ -9717,8 +9717,8 @@ geometry.manifold.instances.units_of_normed_algebra:
   ported: false
 geometry.manifold.local_invariant_properties:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Geometry/Manifold/LocalInvariantProperties.lean
@@ -10173,8 +10173,8 @@ group_theory.subgroup.pointwise:
   mathlib4_pr: 1981
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3278
@@ -10201,8 +10201,8 @@ group_theory.subgroup.zpowers:
   mathlib4_pr: 1852
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3278
@@ -10243,8 +10243,8 @@ group_theory.submonoid.membership:
   mathlib4_pr: 1699
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3278
@@ -11801,8 +11801,8 @@ order.basic:
   mathlib4_pr: 348
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3248
@@ -11934,8 +11934,8 @@ order.compactly_generated:
   mathlib4_pr: 1976
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3248
@@ -12468,8 +12468,8 @@ order.order_iso_nat:
   mathlib4_pr: 1753
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3248
@@ -12643,8 +12643,8 @@ order.well_founded:
   mathlib4_pr: 970
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3248
@@ -13030,8 +13030,8 @@ ring_theory.int.basic:
   mathlib4_pr: 3014
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3278
@@ -13172,8 +13172,8 @@ ring_theory.noetherian:
   mathlib4_pr: 2976
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3248
