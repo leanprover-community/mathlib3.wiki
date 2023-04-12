@@ -2869,7 +2869,17 @@ analysis.convex.normed:
 analysis.convex.partition_of_unity:
   ported: false
 analysis.convex.quasiconvex:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Convex/Quasiconvex.lean
+  mathlib4_pr: 3412
   ported: false
+  source:
+    commit: 9003f28797c0664a49e4179487267c494477d853
+    repo: leanprover-community/mathlib
 analysis.convex.segment:
   mathlib4_file: Mathlib/Analysis/Convex/Segment.lean
   mathlib4_pr: 2869

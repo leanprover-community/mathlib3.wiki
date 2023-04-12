@@ -634,7 +634,7 @@ analysis.convex.krein_milman: 'No'
 analysis.convex.measure: 'No'
 analysis.convex.normed: 'No'
 analysis.convex.partition_of_unity: 'No'
-analysis.convex.quasiconvex: 'No'
+analysis.convex.quasiconvex: No mathlib4#3412 9003f28797c0664a49e4179487267c494477d853
 analysis.convex.segment: Yes mathlib4#2869 c5773405394e073885e2a144c9ca14637e8eb963
 analysis.convex.side: 'No'
 analysis.convex.simplicial_complex.basic: 'No'
