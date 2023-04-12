@@ -5183,8 +5183,6 @@ category_theory.sites.sheaf_of_types:
     repo: leanprover-community/mathlib
 category_theory.sites.sheafification:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Sites/Sheafification.lean
