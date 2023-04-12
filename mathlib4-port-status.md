@@ -720,7 +720,7 @@ analysis.normed_space.complemented: 'No'
 analysis.normed_space.completion: 'No'
 analysis.normed_space.conformal_linear_map: 'No'
 analysis.normed_space.continuous_affine_map: 'No'
-analysis.normed_space.continuous_linear_map: 'No'
+analysis.normed_space.continuous_linear_map: Yes mathlib4#3381 e0e2f10d64d8a5fd11140de398eaa1322eb46c07
 analysis.normed_space.dual: 'No'
 analysis.normed_space.dual_number: 'No'
 analysis.normed_space.enorm: 'No'
@@ -743,7 +743,7 @@ analysis.normed_space.operator_norm: 'No'
 analysis.normed_space.pi_Lp: 'No'
 analysis.normed_space.pointwise: 'No'
 analysis.normed_space.quaternion_exponential: 'No'
-analysis.normed_space.ray: 'No'
+analysis.normed_space.ray: Yes mathlib4#3392 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 analysis.normed_space.riesz_lemma: Yes mathlib4#3397 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.normed_space.spectrum: 'No'
 analysis.normed_space.star.basic: 'No'
@@ -931,7 +931,7 @@ category_theory.idempotents.functor_extension: Yes mathlib4#3300 5f68029a863bdf7
 category_theory.idempotents.homological_complex: 'No'
 category_theory.idempotents.karoubi: Yes mathlib4#3291 200eda15d8ff5669854ff6bcc10aaf37cb70498f
 category_theory.idempotents.karoubi_karoubi: Yes mathlib4#3298 31019c2504b17f85af7e0577585fad996935a317
-category_theory.idempotents.simplicial_object: 'No'
+category_theory.idempotents.simplicial_object: No mathlib4#3411 163d1a6d98caf9f0431704169027e49c5c6c6cc0
 category_theory.is_connected: Yes mathlib4#2443 024a4231815538ac739f52d08dd20a55da0d6b23
 category_theory.isomorphism: Yes mathlib4#749 8350c34a64b9bc3fc64335df8006bffcadc7baa6
 category_theory.isomorphism_classes: Yes mathlib4#2394 28aa996fc6fb4317f0083c4e6daf79878d81be33

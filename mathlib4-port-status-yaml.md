@@ -3190,7 +3190,12 @@ analysis.normed_space.conformal_linear_map:
 analysis.normed_space.continuous_affine_map:
   ported: false
 analysis.normed_space.continuous_linear_map:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/ContinuousLinearMap.lean
+  mathlib4_pr: 3381
+  ported: true
+  source:
+    commit: e0e2f10d64d8a5fd11140de398eaa1322eb46c07
+    repo: leanprover-community/mathlib
 analysis.normed_space.dual:
   ported: false
 analysis.normed_space.dual_number:
@@ -3258,7 +3263,12 @@ analysis.normed_space.pointwise:
 analysis.normed_space.quaternion_exponential:
   ported: false
 analysis.normed_space.ray:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/Ray.lean
+  mathlib4_pr: 3392
+  ported: true
+  source:
+    commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
+    repo: leanprover-community/mathlib
 analysis.normed_space.riesz_lemma:
   mathlib4_file: Mathlib/Analysis/NormedSpace/RieszLemma.lean
   mathlib4_pr: 3397
@@ -4069,7 +4079,17 @@ category_theory.idempotents.karoubi_karoubi:
     commit: 31019c2504b17f85af7e0577585fad996935a317
     repo: leanprover-community/mathlib
 category_theory.idempotents.simplicial_object:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Idempotents/SimplicialObject.lean
+  mathlib4_pr: 3411
   ported: false
+  source:
+    commit: 163d1a6d98caf9f0431704169027e49c5c6c6cc0
+    repo: leanprover-community/mathlib
 category_theory.is_connected:
   mathlib4_file: Mathlib/CategoryTheory/IsConnected.lean
   mathlib4_pr: 2443
@@ -10530,10 +10550,8 @@ linear_algebra.finite_dimensional:
   ported: false
 linear_algebra.finrank:
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Finrank.lean
