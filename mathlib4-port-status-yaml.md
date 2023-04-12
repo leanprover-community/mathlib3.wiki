@@ -965,16 +965,9 @@ algebra.group_power.identities:
 algebra.group_power.lemmas:
   mathlib4_file: Mathlib/Algebra/GroupPower/Lemmas.lean
   mathlib4_pr: 507
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3278
   ported: true
   source:
-    commit: 05101c3df9d9cfe9430edc205860c79b6d660102
+    commit: e655e4ea5c6d02854696f97494997ba4c31be802
     repo: leanprover-community/mathlib
 algebra.group_power.order:
   mathlib4_file: Mathlib/Algebra/GroupPower/Order.lean
@@ -10173,16 +10166,9 @@ group_theory.subgroup.mul_opposite:
 group_theory.subgroup.pointwise:
   mathlib4_file: Mathlib/GroupTheory/Subgroup/Pointwise.lean
   mathlib4_pr: 1981
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3278
   ported: true
   source:
-    commit: c10e724be91096453ee3db13862b9fb9a992fef2
+    commit: e655e4ea5c6d02854696f97494997ba4c31be802
     repo: leanprover-community/mathlib
 group_theory.subgroup.saturated:
   mathlib4_file: Mathlib/GroupTheory/Subgroup/Saturated.lean
@@ -10201,16 +10187,9 @@ group_theory.subgroup.simple:
 group_theory.subgroup.zpowers:
   mathlib4_file: Mathlib/GroupTheory/Subgroup/Zpowers.lean
   mathlib4_pr: 1852
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3278
   ported: true
   source:
-    commit: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
+    commit: e655e4ea5c6d02854696f97494997ba4c31be802
     repo: leanprover-community/mathlib
 group_theory.submonoid.basic:
   mathlib4_file: Mathlib/GroupTheory/Submonoid/Basic.lean
@@ -10243,16 +10222,9 @@ group_theory.submonoid.inverses:
 group_theory.submonoid.membership:
   mathlib4_file: Mathlib/GroupTheory/Submonoid/Membership.lean
   mathlib4_pr: 1699
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3278
   ported: true
   source:
-    commit: 2ec920d35348cb2d13ac0e1a2ad9df0fdf1a76b4
+    commit: e655e4ea5c6d02854696f97494997ba4c31be802
     repo: leanprover-community/mathlib
 group_theory.submonoid.operations:
   mathlib4_file: Mathlib/GroupTheory/Submonoid/Operations.lean
@@ -13002,13 +12974,6 @@ ring_theory.ideal.quotient_operations:
 ring_theory.int.basic:
   mathlib4_file: Mathlib/RingTheory/Int/Basic.lean
   mathlib4_pr: 3014
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3278
   ported: true
   source:
     commit: 2196ab363eb097c008d4497125e0dde23fb36db2

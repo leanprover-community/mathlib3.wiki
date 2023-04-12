@@ -210,7 +210,7 @@ algebra.group.with_one.defs: Yes mathlib4#841 995b47e555f1b6297c7cf16855f1023e35
 algebra.group.with_one.units: Yes mathlib4#955 4e87c8477c6c38b753f050bc9664b94ee859896c
 algebra.group_power.basic: Yes mathlib4#457 9b2660e1b25419042c8da10bf411aa3c67f14383
 algebra.group_power.identities: Yes mathlib4#531 c4658a649d216f57e99621708b09dcb3dcccbd23
-algebra.group_power.lemmas: Yes mathlib4#507 05101c3df9d9cfe9430edc205860c79b6d660102
+algebra.group_power.lemmas: Yes mathlib4#507 e655e4ea5c6d02854696f97494997ba4c31be802
 algebra.group_power.order: Yes mathlib4#1043 dd4c2044a9dee231309637e7fd4e61aea1506e33
 algebra.group_power.ring: Yes mathlib4#979 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 algebra.group_ring_action.basic: Yes _ 207cfac9fcd06138865b5d04f7091e46d9320432
@@ -1963,15 +1963,15 @@ group_theory.subgroup.actions: Yes mathlib4#1850 f93c11933efbc3c2f0299e47b8ff83e
 group_theory.subgroup.basic: Yes mathlib4#1797 6b60020790e39e77bfd633ba3d5562ff82e52c79
 group_theory.subgroup.finite: Yes mathlib4#1864 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 group_theory.subgroup.mul_opposite: Yes mathlib4#1857 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
-group_theory.subgroup.pointwise: Yes mathlib4#1981 c10e724be91096453ee3db13862b9fb9a992fef2
+group_theory.subgroup.pointwise: Yes mathlib4#1981 e655e4ea5c6d02854696f97494997ba4c31be802
 group_theory.subgroup.saturated: Yes mathlib4#1884 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 group_theory.subgroup.simple: Yes mathlib4#1858 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
-group_theory.subgroup.zpowers: Yes mathlib4#1852 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
+group_theory.subgroup.zpowers: Yes mathlib4#1852 e655e4ea5c6d02854696f97494997ba4c31be802
 group_theory.submonoid.basic: Yes mathlib4#1224 feb99064803fd3108e37c18b0f77d0a8344677a3
 group_theory.submonoid.center: Yes mathlib4#1315 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
 group_theory.submonoid.centralizer: Yes mathlib4#1324 44b58b42794e5abe2bf86397c38e26b587e07e59
 group_theory.submonoid.inverses: Yes mathlib4#1987 59694bd07f0a39c5beccba34bd9f413a160782bf
-group_theory.submonoid.membership: Yes mathlib4#1699 2ec920d35348cb2d13ac0e1a2ad9df0fdf1a76b4
+group_theory.submonoid.membership: Yes mathlib4#1699 e655e4ea5c6d02854696f97494997ba4c31be802
 group_theory.submonoid.operations: Yes mathlib4#1281 cf8e77c636317b059a8ce20807a29cf3772a0640
 group_theory.submonoid.pointwise: Yes mathlib4#1977 2bbc7e3884ba234309d2a43b19144105a753292e
 group_theory.subsemigroup.basic: Yes mathlib4#1180 feb99064803fd3108e37c18b0f77d0a8344677a3
