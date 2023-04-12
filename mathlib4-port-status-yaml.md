@@ -112,6 +112,8 @@ algebra.algebra.restrict_scalars:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -360,6 +362,8 @@ algebra.category.Module.epi_mono:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/EpiMono.lean
   mathlib4_pr: 3413
   ported: false
@@ -459,6 +463,8 @@ algebra.char_p.basic:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -665,6 +671,8 @@ algebra.divisibility.basic:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -695,6 +703,8 @@ algebra.euclidean_domain.basic:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -965,6 +975,8 @@ algebra.group.units:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -1014,6 +1026,8 @@ algebra.group_power.lemmas:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -1063,6 +1077,8 @@ algebra.group_with_zero.basic:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -1091,6 +1107,8 @@ algebra.group_with_zero.divisibility:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -1126,6 +1144,8 @@ algebra.group_with_zero.units.basic:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -1888,6 +1908,8 @@ algebra.order.monoid.canonical.defs:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -2312,6 +2334,8 @@ algebra.ring.divisibility:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -3145,6 +3169,8 @@ analysis.normed.group.basic:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -3205,6 +3231,8 @@ analysis.normed.order.basic:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -3268,6 +3296,8 @@ analysis.normed_space.basic:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -3374,6 +3404,8 @@ analysis.normed_space.riesz_lemma:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -4568,6 +4600,8 @@ category_theory.limits.presheaf:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Presheaf.lean
   mathlib4_pr: 3208
   ported: false
@@ -5266,6 +5300,8 @@ category_theory.sites.sheaf:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -5286,6 +5322,8 @@ category_theory.sites.sheafification:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Sites/Sheafification.lean
   mathlib4_pr: 3387
   ported: false
@@ -5697,6 +5735,8 @@ combinatorics.simple_graph.connectivity:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -5859,6 +5899,8 @@ computability.encoding:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -5908,6 +5950,8 @@ computability.tm_computable:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Computability/TMComputable.lean
   mathlib4_pr: 2800
   ported: false
@@ -7053,6 +7097,8 @@ data.int.dvd.basic:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -7067,6 +7113,8 @@ data.int.dvd.pow:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -7130,6 +7178,8 @@ data.int.order.basic:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -8039,6 +8089,8 @@ data.nat.gcd.basic:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -8114,6 +8166,8 @@ data.nat.order.basic:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -8128,6 +8182,8 @@ data.nat.order.lemmas:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -8344,6 +8400,8 @@ data.pequiv:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -8613,6 +8671,8 @@ data.polynomial.laurent:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Data/Polynomial/Laurent.lean
   mathlib4_pr: 2953
   ported: false
@@ -8639,6 +8699,8 @@ data.polynomial.module:
     name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Data/Polynomial/Module.lean
   mathlib4_pr: 3407
   ported: false
@@ -9067,6 +9129,8 @@ data.seq.wseq:
     name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Data/Seq/WSeq.lean
   mathlib4_pr: 3405
   ported: false
@@ -9748,6 +9812,8 @@ dynamics.periodic_pts:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -9918,6 +9984,8 @@ geometry.manifold.local_invariant_properties:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Geometry/Manifold/LocalInvariantProperties.lean
   mathlib4_pr: 3401
   ported: false
@@ -10195,6 +10263,8 @@ group_theory.monoid_localization:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -10236,6 +10306,8 @@ group_theory.perm.cycle.basic:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -10386,6 +10458,8 @@ group_theory.subgroup.pointwise:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -10414,6 +10488,8 @@ group_theory.subgroup.zpowers:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -10456,6 +10532,8 @@ group_theory.submonoid.membership:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -10722,6 +10800,8 @@ linear_algebra.dimension:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -10759,6 +10839,8 @@ linear_algebra.finrank:
   labels:
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/LinearAlgebra/Finrank.lean
   mathlib4_pr: 3378
   ported: false
@@ -10898,6 +10980,8 @@ linear_algebra.matrix.dot_product:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -11793,6 +11877,8 @@ number_theory.divisors:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -11919,6 +12005,8 @@ number_theory.padics.padic_numbers:
     name: please-adopt
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/NumberTheory/Padics/PadicNumbers.lean
   mathlib4_pr: 3095
   ported: false
@@ -11966,6 +12054,8 @@ number_theory.pythagorean_triples:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -11994,6 +12084,8 @@ number_theory.zsqrtd.basic:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -12045,6 +12137,8 @@ order.basic:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -12178,6 +12272,8 @@ order.compactly_generated:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -12712,6 +12808,8 @@ order.order_iso_nat:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -12880,6 +12978,8 @@ order.well_founded:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -13260,6 +13360,8 @@ ring_theory.int.basic:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -13298,6 +13400,8 @@ ring_theory.localization.basic:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -13314,6 +13418,8 @@ ring_theory.localization.fraction_ring:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -13368,6 +13474,8 @@ ring_theory.multiplicity:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -13423,6 +13531,8 @@ ring_theory.noetherian:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -13505,6 +13615,8 @@ ring_theory.polynomial.eisenstein.basic:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -13770,6 +13882,8 @@ set_theory.cardinal.basic:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -14474,6 +14588,8 @@ topology.category.Top.epi_mono:
     name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Topology/Category/Top/EpiMono.lean
   mathlib4_pr: 3394
   ported: false
@@ -14641,6 +14757,8 @@ topology.fiber_bundle.trivialization:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
