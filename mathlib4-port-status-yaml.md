@@ -2980,8 +2980,8 @@ analysis.locally_convex.balanced_core_hull:
   ported: false
 analysis.locally_convex.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/LocallyConvex/Basic.lean
@@ -3276,10 +3276,10 @@ analysis.normed_space.ray:
     repo: leanprover-community/mathlib
 analysis.normed_space.riesz_lemma:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/RieszLemma.lean
   mathlib4_pr: 3397
   ported: false
