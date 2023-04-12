@@ -11995,8 +11995,6 @@ number_theory.padics.padic_numbers:
     name: please-adopt
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/NumberTheory/Padics/PadicNumbers.lean
   mathlib4_pr: 3095
   ported: false
