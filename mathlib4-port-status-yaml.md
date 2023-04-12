@@ -11773,6 +11773,8 @@ model_theory.semantics:
     name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/ModelTheory/Semantics.lean
   mathlib4_pr: 3196
   ported: false
@@ -11789,6 +11791,8 @@ model_theory.syntax:
     name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/ModelTheory/Syntax.lean
   mathlib4_pr: 3196
   ported: false
