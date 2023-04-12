@@ -11801,16 +11801,9 @@ order.atoms.finite:
 order.basic:
   mathlib4_file: Mathlib/Order/Basic.lean
   mathlib4_pr: 348
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3248
   ported: true
   source:
-    commit: de87d5053a9fe5cbde723172c0fb7e27e7436473
+    commit: 210657c4ea4a4a7b234392f70a3a2a83346dfa90
     repo: leanprover-community/mathlib
 order.boolean_algebra:
   mathlib4_file: Mathlib/Order/BooleanAlgebra.lean
@@ -11934,16 +11927,9 @@ order.compactly_generated:
     message: needs TFAE tactic
   mathlib4_file: Mathlib/Order/CompactlyGenerated.lean
   mathlib4_pr: 1976
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3248
   ported: true
   source:
-    commit: 861a26926586cd46ff80264d121cdb6fa0e35cc1
+    commit: 210657c4ea4a4a7b234392f70a3a2a83346dfa90
     repo: leanprover-community/mathlib
 order.compare:
   mathlib4_file: Mathlib/Order/Compare.lean
@@ -12468,16 +12454,9 @@ order.ord_continuous:
 order.order_iso_nat:
   mathlib4_file: Mathlib/Order/OrderIsoNat.lean
   mathlib4_pr: 1753
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3248
   ported: true
   source:
-    commit: 6623e6af705e97002a9054c1c05a980180276fc1
+    commit: 210657c4ea4a4a7b234392f70a3a2a83346dfa90
     repo: leanprover-community/mathlib
 order.partial_sups:
   mathlib4_file: Mathlib/Order/PartialSups.lean
@@ -12643,16 +12622,9 @@ order.upper_lower.locally_finite:
 order.well_founded:
   mathlib4_file: Mathlib/Order/WellFounded.lean
   mathlib4_pr: 970
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3248
   ported: true
   source:
-    commit: 1c521b4fb909320eca16b2bb6f8b5b0490b1cb5e
+    commit: 210657c4ea4a4a7b234392f70a3a2a83346dfa90
     repo: leanprover-community/mathlib
 order.well_founded_set:
   mathlib4_file: Mathlib/Order/WellFoundedSet.lean
@@ -13172,16 +13144,9 @@ ring_theory.nilpotent:
 ring_theory.noetherian:
   mathlib4_file: Mathlib/RingTheory/Noetherian.lean
   mathlib4_pr: 2976
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3248
   ported: true
   source:
-    commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
+    commit: 210657c4ea4a4a7b234392f70a3a2a83346dfa90
     repo: leanprover-community/mathlib
 ring_theory.non_unital_subsemiring.basic:
   labels:
