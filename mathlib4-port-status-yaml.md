@@ -2631,10 +2631,10 @@ analysis.asymptotics.asymptotic_equivalent:
   ported: false
 analysis.asymptotics.asymptotics:
   labels:
-  - color: bfd4f2
-    name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Asymptotics/Asymptotics.lean
   mathlib4_pr: 3393
   ported: false
@@ -2870,10 +2870,10 @@ analysis.convex.partition_of_unity:
   ported: false
 analysis.convex.quasiconvex:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Convex/Quasiconvex.lean
   mathlib4_pr: 3412
   ported: false
@@ -4090,10 +4090,10 @@ category_theory.idempotents.karoubi_karoubi:
     repo: leanprover-community/mathlib
 category_theory.idempotents.simplicial_object:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Idempotents/SimplicialObject.lean
   mathlib4_pr: 3411
   ported: false
