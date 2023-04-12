@@ -3259,10 +3259,10 @@ analysis.normed_space.quaternion_exponential:
   ported: false
 analysis.normed_space.ray:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/Ray.lean
   mathlib4_pr: 3392
   ported: false
@@ -8459,7 +8459,17 @@ data.polynomial.mirror:
     commit: 2196ab363eb097c008d4497125e0dde23fb36db2
     repo: leanprover-community/mathlib
 data.polynomial.module:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Polynomial/Module.lean
+  mathlib4_pr: 3407
   ported: false
+  source:
+    commit: 63417e01fbc711beaf25fa73b6edb395c0cfddd0
+    repo: leanprover-community/mathlib
 data.polynomial.monic:
   mathlib4_file: Mathlib/Data/Polynomial/Monic.lean
   mathlib4_pr: 2745
