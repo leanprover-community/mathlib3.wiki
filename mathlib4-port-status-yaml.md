@@ -2983,10 +2983,10 @@ analysis.locally_convex.balanced_core_hull:
   ported: false
 analysis.locally_convex.basic:
   labels:
-  - color: bfd4f2
-    name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/LocallyConvex/Basic.lean
   mathlib4_pr: 3398
   ported: false
