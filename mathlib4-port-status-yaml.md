@@ -10511,6 +10511,13 @@ linear_algebra.dfinsupp:
 linear_algebra.dimension:
   mathlib4_file: Mathlib/LinearAlgebra/Dimension.lean
   mathlib4_pr: 3354
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3410
   ported: true
   source:
     commit: 45ce3929e3bf9a086a216feea3b1ab6c14bf0e67
@@ -10684,6 +10691,13 @@ linear_algebra.matrix.diagonal:
 linear_algebra.matrix.dot_product:
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/DotProduct.lean
   mathlib4_pr: 3311
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3410
   ported: true
   source:
     commit: 738c19f572805cff525a93aa4ffbdf232df05aa8
@@ -13004,6 +13018,13 @@ ring_theory.ideal.quotient_operations:
 ring_theory.int.basic:
   mathlib4_file: Mathlib/RingTheory/Int/Basic.lean
   mathlib4_pr: 3014
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3410
   ported: true
   source:
     commit: 2196ab363eb097c008d4497125e0dde23fb36db2
@@ -13470,6 +13491,13 @@ ring_theory.zmod:
 set_theory.cardinal.basic:
   mathlib4_file: Mathlib/SetTheory/Cardinal/Basic.lean
   mathlib4_pr: 2084
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3410
   ported: true
   source:
     commit: e05ead7993520a432bec94ac504842d90707ad63
@@ -13542,7 +13570,7 @@ set_theory.game.pgame:
   mathlib4_pr: 1512
   ported: false
   source:
-    commit: 7c523cb78f4153682c2929e3006c863bfef463d0
+    commit: dc9e5ba64653e017743ba5d2c28e42f9f486bf99
     repo: leanprover-community/mathlib
 set_theory.game.short:
   ported: false
@@ -14220,7 +14248,7 @@ topology.continuous_function.algebra:
   mathlib4_pr: 3332
   ported: false
   source:
-    commit: 6efec6bb9fcaed3cf1baaddb2eaadd8a2a06679c
+    commit: 37ffa4ee6ae02f5f6ca7226922143d3a10961e3d
     repo: leanprover-community/mathlib
 topology.continuous_function.basic:
   mathlib4_file: Mathlib/Topology/ContinuousFunction/Basic.lean
