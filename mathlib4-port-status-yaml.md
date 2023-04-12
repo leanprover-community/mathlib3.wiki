@@ -10836,14 +10836,9 @@ linear_algebra.exterior_algebra.of_alternating:
 linear_algebra.finite_dimensional:
   ported: false
 linear_algebra.finrank:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Finrank.lean
   mathlib4_pr: 3378
-  ported: false
+  ported: true
   source:
     commit: 8535b76e601f11868af3e612fbecb730998a5631
     repo: leanprover-community/mathlib
