@@ -9718,7 +9718,17 @@ geometry.manifold.instances.sphere:
 geometry.manifold.instances.units_of_normed_algebra:
   ported: false
 geometry.manifold.local_invariant_properties:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Geometry/Manifold/LocalInvariantProperties.lean
+  mathlib4_pr: 3401
   ported: false
+  source:
+    commit: be2c24f56783935652cefffb4bfca7e4b25d167e
+    repo: leanprover-community/mathlib
 geometry.manifold.metrizable:
   ported: false
 geometry.manifold.mfderiv:

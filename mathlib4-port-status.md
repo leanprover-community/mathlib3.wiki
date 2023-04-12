@@ -1884,7 +1884,7 @@ geometry.manifold.diffeomorph: 'No'
 geometry.manifold.instances.real: 'No'
 geometry.manifold.instances.sphere: 'No'
 geometry.manifold.instances.units_of_normed_algebra: 'No'
-geometry.manifold.local_invariant_properties: 'No'
+geometry.manifold.local_invariant_properties: No mathlib4#3401 be2c24f56783935652cefffb4bfca7e4b25d167e
 geometry.manifold.metrizable: 'No'
 geometry.manifold.mfderiv: 'No'
 geometry.manifold.partition_of_unity: 'No'
