@@ -3125,10 +3125,10 @@ analysis.normed.order.lattice:
     repo: leanprover-community/mathlib
 analysis.normed.order.upper_lower:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Normed/Order/UpperLower.lean
   mathlib4_pr: 3409
   ported: false
@@ -3190,17 +3190,7 @@ analysis.normed_space.conformal_linear_map:
 analysis.normed_space.continuous_affine_map:
   ported: false
 analysis.normed_space.continuous_linear_map:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Analysis/NormedSpace/ContinuousLinearMap.lean
-  mathlib4_pr: 3381
   ported: false
-  source:
-    commit: e0e2f10d64d8a5fd11140de398eaa1322eb46c07
-    repo: leanprover-community/mathlib
 analysis.normed_space.dual:
   ported: false
 analysis.normed_space.dual_number:
@@ -3268,17 +3258,7 @@ analysis.normed_space.pointwise:
 analysis.normed_space.quaternion_exponential:
   ported: false
 analysis.normed_space.ray:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Analysis/NormedSpace/Ray.lean
-  mathlib4_pr: 3392
   ported: false
-  source:
-    commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
-    repo: leanprover-community/mathlib
 analysis.normed_space.riesz_lemma:
   mathlib4_file: Mathlib/Analysis/NormedSpace/RieszLemma.lean
   mathlib4_pr: 3397

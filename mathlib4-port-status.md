@@ -720,7 +720,7 @@ analysis.normed_space.complemented: 'No'
 analysis.normed_space.completion: 'No'
 analysis.normed_space.conformal_linear_map: 'No'
 analysis.normed_space.continuous_affine_map: 'No'
-analysis.normed_space.continuous_linear_map: No mathlib4#3381 e0e2f10d64d8a5fd11140de398eaa1322eb46c07
+analysis.normed_space.continuous_linear_map: 'No'
 analysis.normed_space.dual: 'No'
 analysis.normed_space.dual_number: 'No'
 analysis.normed_space.enorm: 'No'
@@ -743,7 +743,7 @@ analysis.normed_space.operator_norm: 'No'
 analysis.normed_space.pi_Lp: 'No'
 analysis.normed_space.pointwise: 'No'
 analysis.normed_space.quaternion_exponential: 'No'
-analysis.normed_space.ray: No mathlib4#3392 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
+analysis.normed_space.ray: 'No'
 analysis.normed_space.riesz_lemma: Yes mathlib4#3397 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.normed_space.spectrum: 'No'
 analysis.normed_space.star.basic: 'No'
