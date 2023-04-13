@@ -2652,14 +2652,9 @@ analysis.asymptotics.asymptotics:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.asymptotics.specific_asymptotics:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Asymptotics/SpecificAsymptotics.lean
   mathlib4_pr: 3420
-  ported: false
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
