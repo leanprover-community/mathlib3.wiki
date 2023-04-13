@@ -2142,7 +2142,7 @@ algebra.quandle:
     repo: leanprover-community/mathlib
 algebra.quaternion:
   comment:
-    message: please wait for mathlib3#18349
+    message: please wait for mathlib3#18803
   ported: false
 algebra.quaternion_basis:
   ported: false
