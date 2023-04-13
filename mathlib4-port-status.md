@@ -760,7 +760,7 @@ analysis.normed_space.weak_dual: 'No'
 analysis.p_series: 'No'
 analysis.quaternion: 'No'
 analysis.schwartz_space: 'No'
-analysis.seminorm: No wait for
+analysis.seminorm: 'No'
 analysis.special_functions.arsinh: 'No'
 analysis.special_functions.bernstein: 'No'
 analysis.special_functions.compare_exp: 'No'

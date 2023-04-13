@@ -3344,8 +3344,6 @@ analysis.quaternion:
 analysis.schwartz_space:
   ported: false
 analysis.seminorm:
-  comment:
-    message: wait for
   ported: false
 analysis.special_functions.arsinh:
   ported: false
