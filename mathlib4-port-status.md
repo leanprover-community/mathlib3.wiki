@@ -101,7 +101,7 @@ algebra.category.Module.basic: Yes mathlib4#3260 829895f162a1f29d0133f4b3538f4cd
 algebra.category.Module.biproducts: 'No'
 algebra.category.Module.change_of_rings: 'No'
 algebra.category.Module.colimits: 'No'
-algebra.category.Module.epi_mono: 'No'
+algebra.category.Module.epi_mono: Yes mathlib4#3413 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Module.filtered_colimits: 'No'
 algebra.category.Module.images: 'No'
 algebra.category.Module.kernels: 'No'
@@ -690,7 +690,7 @@ analysis.normed.group.SemiNormedGroup: 'No'
 analysis.normed.group.SemiNormedGroup.completion: 'No'
 analysis.normed.group.SemiNormedGroup.kernels: 'No'
 analysis.normed.group.add_circle: 'No'
-analysis.normed.group.add_torsor: No mathlib4#3063 832a8ba8f10f11fea99367c469ff802e69a5b8ec
+analysis.normed.group.add_torsor: No mathlib4#3422 832a8ba8f10f11fea99367c469ff802e69a5b8ec
 analysis.normed.group.ball_sphere: Yes mathlib4#2771 3339976e2bcae9f1c81e620836d1eb736e3c4700
 analysis.normed.group.basic: Yes mathlib4#2736 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
 analysis.normed.group.completion: Yes mathlib4#2770 17ef379e997badd73e5eabb4d38f11919ab3c4b3
@@ -760,7 +760,7 @@ analysis.normed_space.weak_dual: 'No'
 analysis.p_series: 'No'
 analysis.quaternion: 'No'
 analysis.schwartz_space: 'No'
-analysis.seminorm: 'No'
+analysis.seminorm: No mathlib4#3422 832a8ba8f10f11fea99367c469ff802e69a5b8ec
 analysis.special_functions.arsinh: 'No'
 analysis.special_functions.bernstein: 'No'
 analysis.special_functions.compare_exp: 'No'
@@ -1133,7 +1133,7 @@ category_theory.sites.pretopology: Yes mathlib4#3093 9e7c80f638149bfb3504ba8ff48
 category_theory.sites.pushforward: 'No'
 category_theory.sites.sheaf: Yes mathlib4#3244 2efd2423f8d25fa57cf7a179f5d8652ab4d0df44
 category_theory.sites.sheaf_of_types: Yes mathlib4#3223 70fd9563a21e7b963887c9360bd29b2393e6225a
-category_theory.sites.sheafification: 'No'
+category_theory.sites.sheafification: Yes mathlib4#3387 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.sites.sieves: Yes mathlib4#2691 239d882c4fb58361ee8b3b39fb2091320edef10a
 category_theory.sites.spaces: Yes mathlib4#3111 b6fa3beb29f035598cf0434d919694c5e98091eb
 category_theory.sites.subsheaf: 'No'

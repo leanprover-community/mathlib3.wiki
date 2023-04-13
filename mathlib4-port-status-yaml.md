@@ -348,7 +348,12 @@ algebra.category.Module.change_of_rings:
 algebra.category.Module.colimits:
   ported: false
 algebra.category.Module.epi_mono:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Category/ModuleCat/EpiMono.lean
+  mathlib4_pr: 3413
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 algebra.category.Module.filtered_colimits:
   ported: false
 algebra.category.Module.images:
@@ -3077,14 +3082,10 @@ analysis.normed.group.add_circle:
   ported: false
 analysis.normed.group.add_torsor:
   labels:
-  - color: ffee44
-    name: awaiting-review
-  - color: 1d76db
-    name: blocked-by-core-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Normed/Group/AddTorsor.lean
-  mathlib4_pr: 3063
+  mathlib4_pr: 3422
   ported: false
   source:
     commit: 832a8ba8f10f11fea99367c469ff802e69a5b8ec
@@ -3347,7 +3348,15 @@ analysis.quaternion:
 analysis.schwartz_space:
   ported: false
 analysis.seminorm:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Seminorm.lean
+  mathlib4_pr: 3422
   ported: false
+  source:
+    commit: 832a8ba8f10f11fea99367c469ff802e69a5b8ec
+    repo: leanprover-community/mathlib
 analysis.special_functions.arsinh:
   ported: false
 analysis.special_functions.bernstein:
@@ -5221,7 +5230,12 @@ category_theory.sites.sheaf_of_types:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 category_theory.sites.sheafification:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Sites/Sheafification.lean
+  mathlib4_pr: 3387
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.sites.sieves:
   mathlib4_file: Mathlib/CategoryTheory/Sites/Sieves.lean
   mathlib4_pr: 2691
