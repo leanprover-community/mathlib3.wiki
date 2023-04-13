@@ -3355,6 +3355,10 @@ analysis.special_functions.bernstein:
 analysis.special_functions.compare_exp:
   ported: false
 analysis.special_functions.complex.arg:
+  comment:
+    message: 'please wait for mathlib4#3388
+
+      '
   ported: false
 analysis.special_functions.complex.circle:
   ported: false
@@ -3399,6 +3403,10 @@ analysis.special_functions.sqrt:
 analysis.special_functions.stirling:
   ported: false
 analysis.special_functions.trigonometric.angle:
+  comment:
+    message: 'please wait for mathlib4#3388
+
+      '
   ported: false
 analysis.special_functions.trigonometric.arctan:
   ported: false
@@ -14459,6 +14467,10 @@ topology.inseparable:
     commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
     repo: leanprover-community/mathlib
 topology.instances.add_circle:
+  comment:
+    message: 'please wait for mathlib4#3388
+
+      '
   ported: false
 topology.instances.complex:
   ported: false

@@ -764,7 +764,9 @@ analysis.seminorm: 'No'
 analysis.special_functions.arsinh: 'No'
 analysis.special_functions.bernstein: 'No'
 analysis.special_functions.compare_exp: 'No'
-analysis.special_functions.complex.arg: 'No'
+analysis.special_functions.complex.arg: 'No please wait for mathlib4#3388
+
+  '
 analysis.special_functions.complex.circle: 'No'
 analysis.special_functions.complex.log: 'No'
 analysis.special_functions.complex.log_deriv: 'No'
@@ -786,7 +788,9 @@ analysis.special_functions.pow: 'No'
 analysis.special_functions.pow_deriv: 'No'
 analysis.special_functions.sqrt: 'No'
 analysis.special_functions.stirling: 'No'
-analysis.special_functions.trigonometric.angle: 'No'
+analysis.special_functions.trigonometric.angle: 'No please wait for mathlib4#3388
+
+  '
 analysis.special_functions.trigonometric.arctan: 'No'
 analysis.special_functions.trigonometric.arctan_deriv: 'No'
 analysis.special_functions.trigonometric.basic: 'No'
@@ -2874,7 +2878,9 @@ topology.homotopy.homotopy_group: 'No'
 topology.homotopy.path: No mathlib4#3186 bb9d1c5085e0b7ea619806a68c5021927cecb2a6
 topology.homotopy.product: 'No'
 topology.inseparable: Yes mathlib4#1908 bcfa726826abd57587355b4b5b7e78ad6527b7e4
-topology.instances.add_circle: 'No'
+topology.instances.add_circle: 'No please wait for mathlib4#3388
+
+  '
 topology.instances.complex: 'No'
 topology.instances.discrete: 'No'
 topology.instances.ennreal: Yes mathlib4#2734 90ac7a91781abbb5f0206888d68bd095f88c4229
