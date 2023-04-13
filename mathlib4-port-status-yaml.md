@@ -2662,10 +2662,10 @@ analysis.asymptotics.superpolynomial_decay:
   ported: false
 analysis.asymptotics.theta:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Asymptotics/Theta.lean
   mathlib4_pr: 3416
   ported: false
@@ -3001,10 +3001,10 @@ analysis.locally_convex.abs_convex:
   ported: false
 analysis.locally_convex.balanced_core_hull:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/LocallyConvex/BalancedCoreHull.lean
   mathlib4_pr: 3415
   ported: false
@@ -3237,14 +3237,9 @@ analysis.normed_space.exponential:
 analysis.normed_space.extend:
   ported: false
 analysis.normed_space.extr:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/Extr.lean
   mathlib4_pr: 3418
-  ported: false
+  ported: true
   source:
     commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
     repo: leanprover-community/mathlib

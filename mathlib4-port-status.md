@@ -726,7 +726,7 @@ analysis.normed_space.dual_number: 'No'
 analysis.normed_space.enorm: 'No'
 analysis.normed_space.exponential: 'No'
 analysis.normed_space.extend: 'No'
-analysis.normed_space.extr: No mathlib4#3418 17ef379e997badd73e5eabb4d38f11919ab3c4b3
+analysis.normed_space.extr: Yes mathlib4#3418 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 analysis.normed_space.finite_dimension: 'No'
 analysis.normed_space.hahn_banach.extension: 'No'
 analysis.normed_space.hahn_banach.separation: 'No'
