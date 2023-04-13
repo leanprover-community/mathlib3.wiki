@@ -3528,7 +3528,17 @@ category_theory.abelian.right_derived:
 category_theory.abelian.subobject:
   ported: false
 category_theory.abelian.transfer:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Abelian/Transfer.lean
+  mathlib4_pr: 3424
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.action:
   ported: false
 category_theory.additive.basic:

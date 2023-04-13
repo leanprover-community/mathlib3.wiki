@@ -827,7 +827,7 @@ category_theory.abelian.projective: 'No'
 category_theory.abelian.pseudoelements: 'No'
 category_theory.abelian.right_derived: 'No'
 category_theory.abelian.subobject: 'No'
-category_theory.abelian.transfer: 'No'
+category_theory.abelian.transfer: No mathlib4#3424 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.action: 'No'
 category_theory.additive.basic: No mathlib4#2797 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.adhesive: 'No'
