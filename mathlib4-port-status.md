@@ -542,7 +542,7 @@ analysis.asymptotics.asymptotic_equivalent: 'No'
 analysis.asymptotics.asymptotics: Yes mathlib4#3393 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.asymptotics.specific_asymptotics: 'No'
 analysis.asymptotics.superpolynomial_decay: 'No'
-analysis.asymptotics.theta: 'No'
+analysis.asymptotics.theta: No mathlib4#3416 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.bounded_variation: 'No'
 analysis.box_integral.basic: 'No'
 analysis.box_integral.box.basic: No mathlib4#2625 f2ce6086713c78a7f880485f7917ea547a215982

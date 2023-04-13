@@ -2651,7 +2651,17 @@ analysis.asymptotics.specific_asymptotics:
 analysis.asymptotics.superpolynomial_decay:
   ported: false
 analysis.asymptotics.theta:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Asymptotics/Theta.lean
+  mathlib4_pr: 3416
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.bounded_variation:
   ported: false
 analysis.box_integral.basic:
