@@ -353,8 +353,6 @@ algebra.category.Module.epi_mono:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/EpiMono.lean
   mathlib4_pr: 3413
   ported: false
@@ -5796,8 +5794,6 @@ computability.tm_computable:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Computability/TMComputable.lean
   mathlib4_pr: 2800
   ported: false
@@ -14195,8 +14191,6 @@ topology.category.Top.epi_mono:
     name: delegated
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Topology/Category/Top/EpiMono.lean
   mathlib4_pr: 3394
   ported: false
