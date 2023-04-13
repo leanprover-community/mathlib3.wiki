@@ -349,10 +349,10 @@ algebra.category.Module.colimits:
   ported: false
 algebra.category.Module.epi_mono:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/EpiMono.lean
   mathlib4_pr: 3413
   ported: false
@@ -13191,8 +13191,8 @@ ring_theory.noetherian:
     repo: leanprover-community/mathlib
 ring_theory.non_unital_subsemiring.basic:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/NonUnitalSubsemiring/Basic.lean
