@@ -10581,8 +10581,8 @@ linear_algebra.dimension:
   mathlib4_pr: 3354
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -10621,8 +10621,8 @@ linear_algebra.finrank:
   mathlib4_pr: 3378
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -10761,8 +10761,8 @@ linear_algebra.matrix.dot_product:
   mathlib4_pr: 3311
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -13081,8 +13081,8 @@ ring_theory.int.basic:
   mathlib4_pr: 3014
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -13554,8 +13554,8 @@ set_theory.cardinal.basic:
   mathlib4_pr: 2084
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
