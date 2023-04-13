@@ -2664,6 +2664,8 @@ analysis.asymptotics.superpolynomial_decay:
     name: mathlib-port
   - color: 06e039
     name: ready-to-merge
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Asymptotics/SuperpolynomialDecay.lean
   mathlib4_pr: 3421
   ported: false
@@ -13873,8 +13875,6 @@ topology.algebra.module.locally_convex:
   ported: false
 topology.algebra.module.multilinear:
   labels:
-  - color: cc317c
-    name: help-wanted
   - color: e899cd
     name: WIP
   - color: 006B75
