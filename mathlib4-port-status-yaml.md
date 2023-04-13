@@ -3435,8 +3435,8 @@ analysis.specific_limits.floor_pow:
   ported: false
 analysis.specific_limits.normed:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/SpecificLimits/Normed.lean
