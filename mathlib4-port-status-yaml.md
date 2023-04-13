@@ -2652,8 +2652,8 @@ analysis.asymptotics.superpolynomial_decay:
   ported: false
 analysis.asymptotics.theta:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Asymptotics/Theta.lean
