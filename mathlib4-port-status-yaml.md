@@ -5188,8 +5188,6 @@ category_theory.sites.sheafification:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Sites/Sheafification.lean
   mathlib4_pr: 3387
   ported: false
