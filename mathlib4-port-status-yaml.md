@@ -108,15 +108,6 @@ algebra.algebra.prod:
 algebra.algebra.restrict_scalars:
   mathlib4_file: Mathlib/Algebra/Algebra/RestrictScalars.lean
   mathlib4_pr: 2563
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3410
   ported: true
   source:
     commit: c310cfdc40da4d99a10a58c33a95360ef9e6e0bf
@@ -459,15 +450,6 @@ algebra.char_p.algebra:
 algebra.char_p.basic:
   mathlib4_file: Mathlib/Algebra/CharP/Basic.lean
   mathlib4_pr: 2845
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3410
   ported: true
   source:
     commit: 47a1a73351de8dd6c8d3d32b569c8e434b03ca47
@@ -667,15 +649,6 @@ algebra.direct_sum.ring:
 algebra.divisibility.basic:
   mathlib4_file: Mathlib/Algebra/Divisibility/Basic.lean
   mathlib4_pr: 833
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3410
   ported: true
   source:
     commit: e8638a0fcaf73e4500469f368ef9494e495099b3
@@ -699,15 +672,6 @@ algebra.dual_quaternion:
 algebra.euclidean_domain.basic:
   mathlib4_file: Mathlib/Algebra/EuclideanDomain/Basic.lean
   mathlib4_pr: 919
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3410
   ported: true
   source:
     commit: e8638a0fcaf73e4500469f368ef9494e495099b3
@@ -971,15 +935,6 @@ algebra.group.unique_prods:
 algebra.group.units:
   mathlib4_file: Mathlib/Algebra/Group/Units.lean
   mathlib4_pr: 457
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3410
   ported: true
   source:
     commit: e8638a0fcaf73e4500469f368ef9494e495099b3
@@ -1022,15 +977,6 @@ algebra.group_power.identities:
 algebra.group_power.lemmas:
   mathlib4_file: Mathlib/Algebra/GroupPower/Lemmas.lean
   mathlib4_pr: 507
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3410
   ported: true
   source:
     commit: e655e4ea5c6d02854696f97494997ba4c31be802
@@ -1073,15 +1019,6 @@ algebra.group_ring_action.subobjects:
 algebra.group_with_zero.basic:
   mathlib4_file: Mathlib/Algebra/GroupWithZero/Basic.lean
   mathlib4_pr: 669
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3410
   ported: true
   source:
     commit: e8638a0fcaf73e4500469f368ef9494e495099b3
@@ -1103,15 +1040,6 @@ algebra.group_with_zero.defs:
 algebra.group_with_zero.divisibility:
   mathlib4_file: Mathlib/Algebra/GroupWithZero/Divisibility.lean
   mathlib4_pr: 870
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3410
   ported: true
   source:
     commit: e8638a0fcaf73e4500469f368ef9494e495099b3
@@ -1140,15 +1068,6 @@ algebra.group_with_zero.semiconj:
 algebra.group_with_zero.units.basic:
   mathlib4_file: Mathlib/Algebra/GroupWithZero/Units/Basic.lean
   mathlib4_pr: 735
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3410
   ported: true
   source:
     commit: df5e9937a06fdd349fc60106f54b84d47b1434f0
@@ -1904,15 +1823,6 @@ algebra.order.monoid.cancel.defs:
 algebra.order.monoid.canonical.defs:
   mathlib4_file: Mathlib/Algebra/Order/Monoid/Canonical/Defs.lean
   mathlib4_pr: 778
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3410
   ported: true
   source:
     commit: e8638a0fcaf73e4500469f368ef9494e495099b3
@@ -2330,15 +2240,6 @@ algebra.ring.defs:
 algebra.ring.divisibility:
   mathlib4_file: Mathlib/Algebra/Ring/Divisibility.lean
   mathlib4_pr: 864
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3410
   ported: true
   source:
     commit: e8638a0fcaf73e4500469f368ef9494e495099b3
@@ -3175,15 +3076,6 @@ analysis.normed.group.ball_sphere:
 analysis.normed.group.basic:
   mathlib4_file: Mathlib/Analysis/Normed/Group/Basic.lean
   mathlib4_pr: 2736
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3410
   ported: true
   source:
     commit: 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
@@ -3237,15 +3129,6 @@ analysis.normed.group.seminorm:
 analysis.normed.order.basic:
   mathlib4_file: Mathlib/Analysis/Normed/Order/Basic.lean
   mathlib4_pr: 3391
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3410
   ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
@@ -3302,15 +3185,6 @@ analysis.normed_space.banach_steinhaus:
 analysis.normed_space.basic:
   mathlib4_file: Mathlib/Analysis/NormedSpace/Basic.lean
   mathlib4_pr: 3280
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3410
   ported: true
   source:
     commit: d3af0609f6db8691dffdc3e1fb7feb7da72698f2
@@ -3410,15 +3284,6 @@ analysis.normed_space.ray:
 analysis.normed_space.riesz_lemma:
   mathlib4_file: Mathlib/Analysis/NormedSpace/RieszLemma.lean
   mathlib4_pr: 3397
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3410
   ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
@@ -5306,15 +5171,6 @@ category_theory.sites.pushforward:
 category_theory.sites.sheaf:
   mathlib4_file: Mathlib/CategoryTheory/Sites/Sheaf.lean
   mathlib4_pr: 3244
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3410
   ported: true
   source:
     commit: 2efd2423f8d25fa57cf7a179f5d8652ab4d0df44
@@ -5741,15 +5597,6 @@ combinatorics.simple_graph.coloring:
 combinatorics.simple_graph.connectivity:
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Connectivity.lean
   mathlib4_pr: 2514
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3410
   ported: true
   source:
     commit: e876965f7ee86f683b44e2f462ab5bfb47f993b3
@@ -5905,15 +5752,6 @@ computability.ackermann:
 computability.encoding:
   mathlib4_file: Mathlib/Computability/Encoding.lean
   mathlib4_pr: 2799
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3410
   ported: true
   source:
     commit: b6395b3a5acd655b16385fa0cdbf1961d6c34b3e
@@ -7103,15 +6941,6 @@ data.int.div:
 data.int.dvd.basic:
   mathlib4_file: Mathlib/Data/Int/Dvd/Basic.lean
   mathlib4_pr: 996
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3410
   ported: true
   source:
     commit: e8638a0fcaf73e4500469f368ef9494e495099b3
@@ -7119,15 +6948,6 @@ data.int.dvd.basic:
 data.int.dvd.pow:
   mathlib4_file: Mathlib/Data/Int/Dvd/Pow.lean
   mathlib4_pr: 1087
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3410
   ported: true
   source:
     commit: e8638a0fcaf73e4500469f368ef9494e495099b3
@@ -7184,15 +7004,6 @@ data.int.nat_prime:
 data.int.order.basic:
   mathlib4_file: Mathlib/Data/Int/Order/Basic.lean
   mathlib4_pr: 584
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3410
   ported: true
   source:
     commit: e8638a0fcaf73e4500469f368ef9494e495099b3
@@ -8095,15 +7906,6 @@ data.nat.fib:
 data.nat.gcd.basic:
   mathlib4_file: Mathlib/Data/Nat/GCD/Basic.lean
   mathlib4_pr: 1183
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3410
   ported: true
   source:
     commit: e8638a0fcaf73e4500469f368ef9494e495099b3
@@ -8172,15 +7974,6 @@ data.nat.nth:
 data.nat.order.basic:
   mathlib4_file: Mathlib/Data/Nat/Order/Basic.lean
   mathlib4_pr: 907
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3410
   ported: true
   source:
     commit: e8638a0fcaf73e4500469f368ef9494e495099b3
@@ -8188,15 +7981,6 @@ data.nat.order.basic:
 data.nat.order.lemmas:
   mathlib4_file: Mathlib/Data/Nat/Order/Lemmas.lean
   mathlib4_pr: 927
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3410
   ported: true
   source:
     commit: e8638a0fcaf73e4500469f368ef9494e495099b3
@@ -8406,15 +8190,6 @@ data.part:
 data.pequiv:
   mathlib4_file: Mathlib/Data/PEquiv.lean
   mathlib4_pr: 1008
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3410
   ported: true
   source:
     commit: 7c3269ca3fa4c0c19e4d127cd7151edbdbf99ed4
@@ -9818,15 +9593,6 @@ dynamics.omega_limit:
 dynamics.periodic_pts:
   mathlib4_file: Mathlib/Dynamics/PeriodicPts.lean
   mathlib4_pr: 1887
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3410
   ported: true
   source:
     commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
@@ -10269,15 +10035,6 @@ group_theory.is_free_group:
 group_theory.monoid_localization:
   mathlib4_file: Mathlib/GroupTheory/MonoidLocalization.lean
   mathlib4_pr: 1777
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3410
   ported: true
   source:
     commit: 1f0096e6caa61e9c849ec2adbd227e960e9dff58
@@ -10312,15 +10069,6 @@ group_theory.perm.basic:
 group_theory.perm.cycle.basic:
   mathlib4_file: Mathlib/GroupTheory/Perm/Cycle/Basic.lean
   mathlib4_pr: 2528
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3410
   ported: true
   source:
     commit: e8638a0fcaf73e4500469f368ef9494e495099b3
@@ -10459,15 +10207,6 @@ group_theory.subgroup.mul_opposite:
 group_theory.subgroup.pointwise:
   mathlib4_file: Mathlib/GroupTheory/Subgroup/Pointwise.lean
   mathlib4_pr: 1981
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3410
   ported: true
   source:
     commit: e655e4ea5c6d02854696f97494997ba4c31be802
@@ -10489,15 +10228,6 @@ group_theory.subgroup.simple:
 group_theory.subgroup.zpowers:
   mathlib4_file: Mathlib/GroupTheory/Subgroup/Zpowers.lean
   mathlib4_pr: 1852
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3410
   ported: true
   source:
     commit: e655e4ea5c6d02854696f97494997ba4c31be802
@@ -10533,15 +10263,6 @@ group_theory.submonoid.inverses:
 group_theory.submonoid.membership:
   mathlib4_file: Mathlib/GroupTheory/Submonoid/Membership.lean
   mathlib4_pr: 1699
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3410
   ported: true
   source:
     commit: e655e4ea5c6d02854696f97494997ba4c31be802
@@ -10805,8 +10526,6 @@ linear_algebra.dimension:
   - labels:
     - color: ffee44
       name: awaiting-review
-    - color: f99094
-      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -10843,6 +10562,13 @@ linear_algebra.finite_dimensional:
 linear_algebra.finrank:
   mathlib4_file: Mathlib/LinearAlgebra/Finrank.lean
   mathlib4_pr: 3378
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3410
   ported: true
   source:
     commit: 8535b76e601f11868af3e612fbecb730998a5631
@@ -10980,8 +10706,6 @@ linear_algebra.matrix.dot_product:
   - labels:
     - color: ffee44
       name: awaiting-review
-    - color: f99094
-      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -11872,15 +11596,6 @@ number_theory.diophantine_approximation:
 number_theory.divisors:
   mathlib4_file: Mathlib/NumberTheory/Divisors.lean
   mathlib4_pr: 1912
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3410
   ported: true
   source:
     commit: e8638a0fcaf73e4500469f368ef9494e495099b3
@@ -12047,15 +11762,6 @@ number_theory.primorial:
 number_theory.pythagorean_triples:
   mathlib4_file: Mathlib/NumberTheory/PythagoreanTriples.lean
   mathlib4_pr: 3022
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3410
   ported: true
   source:
     commit: e8638a0fcaf73e4500469f368ef9494e495099b3
@@ -12077,15 +11783,6 @@ number_theory.zeta_values:
 number_theory.zsqrtd.basic:
   mathlib4_file: Mathlib/NumberTheory/Zsqrtd/Basic.lean
   mathlib4_pr: 3034
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3410
   ported: true
   source:
     commit: e8638a0fcaf73e4500469f368ef9494e495099b3
@@ -12130,15 +11827,6 @@ order.atoms.finite:
 order.basic:
   mathlib4_file: Mathlib/Order/Basic.lean
   mathlib4_pr: 348
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3410
   ported: true
   source:
     commit: 210657c4ea4a4a7b234392f70a3a2a83346dfa90
@@ -12265,15 +11953,6 @@ order.compactly_generated:
     message: needs TFAE tactic
   mathlib4_file: Mathlib/Order/CompactlyGenerated.lean
   mathlib4_pr: 1976
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3410
   ported: true
   source:
     commit: 210657c4ea4a4a7b234392f70a3a2a83346dfa90
@@ -12801,15 +12480,6 @@ order.ord_continuous:
 order.order_iso_nat:
   mathlib4_file: Mathlib/Order/OrderIsoNat.lean
   mathlib4_pr: 1753
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3410
   ported: true
   source:
     commit: 210657c4ea4a4a7b234392f70a3a2a83346dfa90
@@ -12971,15 +12641,6 @@ order.upper_lower.locally_finite:
 order.well_founded:
   mathlib4_file: Mathlib/Order/WellFounded.lean
   mathlib4_pr: 970
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3410
   ported: true
   source:
     commit: 210657c4ea4a4a7b234392f70a3a2a83346dfa90
@@ -13357,8 +13018,6 @@ ring_theory.int.basic:
   - labels:
     - color: ffee44
       name: awaiting-review
-    - color: f99094
-      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -13393,15 +13052,6 @@ ring_theory.localization.away:
 ring_theory.localization.basic:
   mathlib4_file: Mathlib/RingTheory/Localization/Basic.lean
   mathlib4_pr: 2741
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3410
   ported: true
   source:
     commit: b69c9a770ecf37eb21f7b8cf4fa00de3b62694ec
@@ -13411,15 +13061,6 @@ ring_theory.localization.cardinality:
 ring_theory.localization.fraction_ring:
   mathlib4_file: Mathlib/RingTheory/Localization/FractionRing.lean
   mathlib4_pr: 2763
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3410
   ported: true
   source:
     commit: 831c494092374cfe9f50591ed0ac81a25efc5b86
@@ -13467,15 +13108,6 @@ ring_theory.matrix_algebra:
 ring_theory.multiplicity:
   mathlib4_file: Mathlib/RingTheory/Multiplicity.lean
   mathlib4_pr: 2962
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3410
   ported: true
   source:
     commit: e8638a0fcaf73e4500469f368ef9494e495099b3
@@ -13524,15 +13156,6 @@ ring_theory.nilpotent:
 ring_theory.noetherian:
   mathlib4_file: Mathlib/RingTheory/Noetherian.lean
   mathlib4_pr: 2976
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3410
   ported: true
   source:
     commit: 210657c4ea4a4a7b234392f70a3a2a83346dfa90
@@ -13608,15 +13231,6 @@ ring_theory.polynomial.dickson:
 ring_theory.polynomial.eisenstein.basic:
   mathlib4_file: Mathlib/RingTheory/Polynomial/Eisenstein/Basic.lean
   mathlib4_pr: 3382
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3410
   ported: true
   source:
     commit: 2032a878972d5672e7c27c957e7a6e297b044973
@@ -13879,8 +13493,6 @@ set_theory.cardinal.basic:
   - labels:
     - color: ffee44
       name: awaiting-review
-    - color: f99094
-      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3410
@@ -14750,15 +14362,6 @@ topology.fiber_bundle.is_homeomorphic_trivial_bundle:
 topology.fiber_bundle.trivialization:
   mathlib4_file: Mathlib/Topology/FiberBundle/Trivialization.lean
   mathlib4_pr: 2707
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3410
   ported: true
   source:
     commit: be2c24f56783935652cefffb4bfca7e4b25d167e
