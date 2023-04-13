@@ -3347,6 +3347,8 @@ analysis.quaternion:
 analysis.schwartz_space:
   ported: false
 analysis.seminorm:
+  comment:
+    message: wait for
   ported: false
 analysis.special_functions.arsinh:
   ported: false
@@ -4398,8 +4400,6 @@ category_theory.limits.opposites:
     repo: leanprover-community/mathlib
 category_theory.limits.over:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Over.lean
@@ -5283,8 +5283,6 @@ category_theory.subobject.limits:
   ported: false
 category_theory.subobject.mono_over:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Subobject/MonoOver.lean
