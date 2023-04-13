@@ -3237,7 +3237,17 @@ analysis.normed_space.exponential:
 analysis.normed_space.extend:
   ported: false
 analysis.normed_space.extr:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/NormedSpace/Extr.lean
+  mathlib4_pr: 3418
   ported: false
+  source:
+    commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
+    repo: leanprover-community/mathlib
 analysis.normed_space.finite_dimension:
   ported: false
 analysis.normed_space.hahn_banach.extension:
