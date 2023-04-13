@@ -10579,16 +10579,9 @@ linear_algebra.dfinsupp:
 linear_algebra.dimension:
   mathlib4_file: Mathlib/LinearAlgebra/Dimension.lean
   mathlib4_pr: 3354
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3410
   ported: true
   source:
-    commit: 45ce3929e3bf9a086a216feea3b1ab6c14bf0e67
+    commit: b5b5dd5a47b5744260e2c9185013075ce9dadccd
     repo: leanprover-community/mathlib
 linear_algebra.direct_sum.finsupp:
   mathlib4_file: Mathlib/LinearAlgebra/DirectSum/Finsupp.lean
@@ -10619,16 +10612,9 @@ linear_algebra.finite_dimensional:
 linear_algebra.finrank:
   mathlib4_file: Mathlib/LinearAlgebra/Finrank.lean
   mathlib4_pr: 3378
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3410
   ported: true
   source:
-    commit: 8535b76e601f11868af3e612fbecb730998a5631
+    commit: 347636a7a80595d55bedf6e6fbd996a3c39da69a
     repo: leanprover-community/mathlib
 linear_algebra.finsupp:
   mathlib4_file: Mathlib/LinearAlgebra/Finsupp.lean
@@ -10759,16 +10745,9 @@ linear_algebra.matrix.diagonal:
 linear_algebra.matrix.dot_product:
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/DotProduct.lean
   mathlib4_pr: 3311
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3410
   ported: true
   source:
-    commit: 738c19f572805cff525a93aa4ffbdf232df05aa8
+    commit: 46822d96c0c0a8e58a41a0cba1291620967575c5
     repo: leanprover-community/mathlib
 linear_algebra.matrix.dual:
   ported: false
@@ -13079,16 +13058,9 @@ ring_theory.ideal.quotient_operations:
 ring_theory.int.basic:
   mathlib4_file: Mathlib/RingTheory/Int/Basic.lean
   mathlib4_pr: 3014
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3410
   ported: true
   source:
-    commit: 2196ab363eb097c008d4497125e0dde23fb36db2
+    commit: e655e4ea5c6d02854696f97494997ba4c31be802
     repo: leanprover-community/mathlib
 ring_theory.integral_closure:
   ported: false
@@ -13552,16 +13524,9 @@ ring_theory.zmod:
 set_theory.cardinal.basic:
   mathlib4_file: Mathlib/SetTheory/Cardinal/Basic.lean
   mathlib4_pr: 2084
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3410
   ported: true
   source:
-    commit: e05ead7993520a432bec94ac504842d90707ad63
+    commit: 9bb28972724354ac0574e2b318be896ec252025f
     repo: leanprover-community/mathlib
 set_theory.cardinal.cofinality:
   mathlib4_file: Mathlib/SetTheory/Cardinal/Cofinality.lean
