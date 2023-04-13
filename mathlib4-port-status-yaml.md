@@ -5217,10 +5217,10 @@ category_theory.sites.sheaf_of_types:
     repo: leanprover-community/mathlib
 category_theory.sites.sheafification:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Sites/Sheafification.lean
   mathlib4_pr: 3387
   ported: false
