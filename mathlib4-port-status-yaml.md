@@ -3010,14 +3010,9 @@ analysis.inner_product_space.two_dim:
 analysis.locally_convex.abs_convex:
   ported: false
 analysis.locally_convex.balanced_core_hull:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/LocallyConvex/BalancedCoreHull.lean
   mathlib4_pr: 3415
-  ported: false
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
@@ -3082,6 +3077,8 @@ analysis.normed.group.add_circle:
   ported: false
 analysis.normed.group.add_torsor:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Normed/Group/AddTorsor.lean
@@ -3349,6 +3346,8 @@ analysis.schwartz_space:
   ported: false
 analysis.seminorm:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Seminorm.lean
@@ -4404,7 +4403,7 @@ category_theory.limits.over:
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Over.lean
-  mathlib4_pr: 3172
+  mathlib4_pr: 3423
   ported: false
   source:
     commit: 3e0dd193514c9380edc69f1da92e80c02713c41d
@@ -5283,7 +5282,17 @@ category_theory.subobject.lattice:
 category_theory.subobject.limits:
   ported: false
 category_theory.subobject.mono_over:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Subobject/MonoOver.lean
+  mathlib4_pr: 3423
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.subobject.types:
   ported: false
 category_theory.subobject.well_powered:

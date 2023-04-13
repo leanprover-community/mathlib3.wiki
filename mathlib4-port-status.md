@@ -672,7 +672,7 @@ analysis.inner_product_space.spectrum: 'No'
 analysis.inner_product_space.symmetric: 'No'
 analysis.inner_product_space.two_dim: 'No'
 analysis.locally_convex.abs_convex: 'No'
-analysis.locally_convex.balanced_core_hull: No mathlib4#3415 f2ce6086713c78a7f880485f7917ea547a215982
+analysis.locally_convex.balanced_core_hull: Yes mathlib4#3415 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.locally_convex.basic: Yes mathlib4#3398 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.locally_convex.bounded: 'No'
 analysis.locally_convex.continuous_of_bounded: 'No'
@@ -973,7 +973,7 @@ category_theory.limits.kan_extension: Yes mathlib4#2601 c9c9fa15fec7ca18e9ec9730
 category_theory.limits.lattice: Yes mathlib4#2787 c3019c79074b0619edb4b27553a91b2e82242395
 category_theory.limits.mono_coprod: Yes mathlib4#2803 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.limits.opposites: Yes mathlib4#2805 ac3ae212f394f508df43e37aa093722fa9b65d31
-category_theory.limits.over: No mathlib4#3172 3e0dd193514c9380edc69f1da92e80c02713c41d
+category_theory.limits.over: No mathlib4#3423 3e0dd193514c9380edc69f1da92e80c02713c41d
 category_theory.limits.pi: Yes mathlib4#2854 744d59af0b28d0c42f631038627df9b85ae1d1ce
 category_theory.limits.preserves.basic: Yes mathlib4#2377 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
 category_theory.limits.preserves.filtered: Yes mathlib4#2749 c43486ecf2a5a17479a32ce09e4818924145e90e
@@ -1147,7 +1147,7 @@ category_theory.subobject.comma: 'No'
 category_theory.subobject.factor_thru: 'No'
 category_theory.subobject.lattice: 'No'
 category_theory.subobject.limits: 'No'
-category_theory.subobject.mono_over: 'No'
+category_theory.subobject.mono_over: No mathlib4#3423 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.subobject.types: 'No'
 category_theory.subobject.well_powered: 'No'
 category_theory.subterminal: 'No'
