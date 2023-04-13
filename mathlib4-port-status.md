@@ -101,7 +101,7 @@ algebra.category.Module.basic: Yes mathlib4#3260 829895f162a1f29d0133f4b3538f4cd
 algebra.category.Module.biproducts: 'No'
 algebra.category.Module.change_of_rings: 'No'
 algebra.category.Module.colimits: 'No'
-algebra.category.Module.epi_mono: No mathlib4#3413 70fd9563a21e7b963887c9360bd29b2393e6225a
+algebra.category.Module.epi_mono: 'No'
 algebra.category.Module.filtered_colimits: 'No'
 algebra.category.Module.images: 'No'
 algebra.category.Module.kernels: 'No'
@@ -1133,7 +1133,7 @@ category_theory.sites.pretopology: Yes mathlib4#3093 9e7c80f638149bfb3504ba8ff48
 category_theory.sites.pushforward: 'No'
 category_theory.sites.sheaf: Yes mathlib4#3244 2efd2423f8d25fa57cf7a179f5d8652ab4d0df44
 category_theory.sites.sheaf_of_types: Yes mathlib4#3223 70fd9563a21e7b963887c9360bd29b2393e6225a
-category_theory.sites.sheafification: No mathlib4#3387 70fd9563a21e7b963887c9360bd29b2393e6225a
+category_theory.sites.sheafification: 'No'
 category_theory.sites.sieves: Yes mathlib4#2691 239d882c4fb58361ee8b3b39fb2091320edef10a
 category_theory.sites.spaces: Yes mathlib4#3111 b6fa3beb29f035598cf0434d919694c5e98091eb
 category_theory.sites.subsheaf: 'No'
