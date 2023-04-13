@@ -3082,6 +3082,8 @@ analysis.locally_convex.abs_convex:
   ported: false
 analysis.locally_convex.balanced_core_hull:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/LocallyConvex/BalancedCoreHull.lean
