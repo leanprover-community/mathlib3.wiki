@@ -3077,12 +3077,14 @@ analysis.normed.group.add_circle:
   ported: false
 analysis.normed.group.add_torsor:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 1d76db
-    name: blocked-by-other-PR
+    name: blocked-by-core-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Normed/Group/AddTorsor.lean
-  mathlib4_pr: 3422
+  mathlib4_pr: 3063
   ported: false
   source:
     commit: 832a8ba8f10f11fea99367c469ff802e69a5b8ec
@@ -3345,17 +3347,7 @@ analysis.quaternion:
 analysis.schwartz_space:
   ported: false
 analysis.seminorm:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/Analysis/Seminorm.lean
-  mathlib4_pr: 3422
   ported: false
-  source:
-    commit: 832a8ba8f10f11fea99367c469ff802e69a5b8ec
-    repo: leanprover-community/mathlib
 analysis.special_functions.arsinh:
   ported: false
 analysis.special_functions.bernstein:
