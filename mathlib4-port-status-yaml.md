@@ -8539,12 +8539,10 @@ data.polynomial.mirror:
     repo: leanprover-community/mathlib
 data.polynomial.module:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Data/Polynomial/Module.lean
   mathlib4_pr: 3407
   ported: false
