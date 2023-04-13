@@ -11746,7 +11746,15 @@ number_theory.modular_forms.slash_actions:
 number_theory.modular_forms.slash_invariant_forms:
   ported: false
 number_theory.multiplicity:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/NumberTheory/Multiplicity.lean
+  mathlib4_pr: 3425
   ported: false
+  source:
+    commit: e8638a0fcaf73e4500469f368ef9494e495099b3
+    repo: leanprover-community/mathlib
 number_theory.number_field.basic:
   ported: false
 number_theory.number_field.canonical_embedding:
