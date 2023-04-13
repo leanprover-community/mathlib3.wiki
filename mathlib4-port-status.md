@@ -1494,7 +1494,8 @@ data.matrix.dmatrix: Yes mathlib4#1605 9003f28797c0664a49e4179487267c494477d853
 data.matrix.dual_number: Yes mathlib4#3239 eb0cb4511aaef0da2462207b67358a0e1fe1e2ee
 data.matrix.hadamard: Yes mathlib4#3238 3e068ece210655b7b9a9477c3aff38a492400aa1
 data.matrix.kronecker: 'No'
-data.matrix.notation: No Needs the ToLevel construction in mathlib4#3215
+data.matrix.notation: No mathlib4#3427 3e068ece210655b7b9a9477c3aff38a492400aa1 Needs
+  the ToLevel construction in mathlib4#3215
 data.matrix.pequiv: Yes mathlib4#3234 3e068ece210655b7b9a9477c3aff38a492400aa1
 data.matrix.rank: No Please wait for mathlib3#18784 and mathlib3#18778
 data.matrix.reflection: 'No'
