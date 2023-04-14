@@ -2845,6 +2845,11 @@ analysis.convex.basic:
 analysis.convex.between:
   ported: false
 analysis.convex.body:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Convex/Body.lean
   mathlib4_pr: 3431
   ported: false
@@ -9619,7 +9624,12 @@ deprecated.subring:
     commit: 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
     repo: leanprover-community/mathlib
 dynamics.circle.rotation_number.translation_number:
+  mathlib4_file: Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean
+  mathlib4_pr: 3433
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 dynamics.ergodic.add_circle:
   ported: false
 dynamics.ergodic.conservative:
@@ -11713,6 +11723,9 @@ number_theory.liouville.measure:
 number_theory.liouville.residual:
   ported: false
 number_theory.lucas_lehmer:
+  labels:
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/NumberTheory/LucasLehmer.lean
   mathlib4_pr: 2988
   ported: false
