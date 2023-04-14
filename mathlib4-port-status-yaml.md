@@ -10675,6 +10675,8 @@ linear_algebra.free_module.pid:
     name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/LinearAlgebra/FreeModule/Pid.lean
   mathlib4_pr: 3434
   ported: false
