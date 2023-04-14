@@ -10684,7 +10684,17 @@ linear_algebra.free_module.finite.rank:
 linear_algebra.free_module.ideal_quotient:
   ported: false
 linear_algebra.free_module.pid:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/FreeModule/Pid.lean
+  mathlib4_pr: 3434
   ported: false
+  source:
+    commit: 210657c4ea4a4a7b234392f70a3a2a83346dfa90
+    repo: leanprover-community/mathlib
 linear_algebra.free_module.rank:
   labels:
   - color: ffee44
