@@ -5295,8 +5295,6 @@ category_theory.subobject.limits:
   ported: false
 category_theory.subobject.mono_over:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Subobject/MonoOver.lean
