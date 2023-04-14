@@ -11731,10 +11731,10 @@ number_theory.liouville.residual:
   ported: false
 number_theory.lucas_lehmer:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/LucasLehmer.lean
   mathlib4_pr: 2988
   ported: false
@@ -13240,10 +13240,10 @@ ring_theory.noetherian:
     repo: leanprover-community/mathlib
 ring_theory.non_unital_subsemiring.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/NonUnitalSubsemiring/Basic.lean
   mathlib4_pr: 1774
   ported: false
