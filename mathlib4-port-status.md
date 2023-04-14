@@ -527,7 +527,7 @@ algebraic_topology.nerve: 'No'
 algebraic_topology.simplex_category: Yes mathlib4#3286 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 algebraic_topology.simplicial_object: Yes mathlib4#3302 5ed51dc37c6b891b79314ee11a50adc2b1df6fd6
 algebraic_topology.simplicial_set: 'No'
-algebraic_topology.split_simplicial_object: 'No'
+algebraic_topology.split_simplicial_object: No mathlib4#3432 dd1f8496baa505636a82748e6b652165ea888733
 algebraic_topology.topological_simplex: 'No'
 analysis.ODE.gronwall: 'No'
 analysis.ODE.picard_lindelof: 'No'

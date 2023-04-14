@@ -2609,7 +2609,17 @@ algebraic_topology.simplicial_object:
 algebraic_topology.simplicial_set:
   ported: false
 algebraic_topology.split_simplicial_object:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/AlgebraicTopology/SplitSimplicialObject.lean
+  mathlib4_pr: 3432
   ported: false
+  source:
+    commit: dd1f8496baa505636a82748e6b652165ea888733
+    repo: leanprover-community/mathlib
 algebraic_topology.topological_simplex:
   ported: false
 analysis.ODE.gronwall:
