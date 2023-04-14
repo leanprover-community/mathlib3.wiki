@@ -2610,8 +2610,8 @@ algebraic_topology.simplicial_set:
   ported: false
 algebraic_topology.split_simplicial_object:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicTopology/SplitSimplicialObject.lean
