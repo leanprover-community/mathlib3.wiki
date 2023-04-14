@@ -2707,7 +2707,17 @@ analysis.box_integral.integrability:
 analysis.box_integral.partition.additive:
   ported: false
 analysis.box_integral.partition.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/BoxIntegral/Partition/Basic.lean
+  mathlib4_pr: 3438
   ported: false
+  source:
+    commit: 84dc0bd6619acaea625086d6f53cb35cdd554219
+    repo: leanprover-community/mathlib
 analysis.box_integral.partition.filter:
   ported: false
 analysis.box_integral.partition.measure:

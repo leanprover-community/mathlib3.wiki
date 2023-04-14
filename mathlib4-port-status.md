@@ -550,7 +550,7 @@ analysis.box_integral.box.subbox_induction: 'No'
 analysis.box_integral.divergence_theorem: 'No'
 analysis.box_integral.integrability: 'No'
 analysis.box_integral.partition.additive: 'No'
-analysis.box_integral.partition.basic: 'No'
+analysis.box_integral.partition.basic: No mathlib4#3438 84dc0bd6619acaea625086d6f53cb35cdd554219
 analysis.box_integral.partition.filter: 'No'
 analysis.box_integral.partition.measure: 'No'
 analysis.box_integral.partition.split: 'No'
