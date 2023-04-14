@@ -10687,14 +10687,9 @@ linear_algebra.free_module.pid:
     commit: 210657c4ea4a4a7b234392f70a3a2a83346dfa90
     repo: leanprover-community/mathlib
 linear_algebra.free_module.rank:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/FreeModule/Rank.lean
   mathlib4_pr: 3377
-  ported: false
+  ported: true
   source:
     commit: 465d4301d8da5945ef1dc1b29fb34c2f2b315ac4
     repo: leanprover-community/mathlib

@@ -2051,7 +2051,7 @@ linear_algebra.free_module.finite.matrix: 'No'
 linear_algebra.free_module.finite.rank: 'No'
 linear_algebra.free_module.ideal_quotient: 'No'
 linear_algebra.free_module.pid: No mathlib4#3434 210657c4ea4a4a7b234392f70a3a2a83346dfa90
-linear_algebra.free_module.rank: No mathlib4#3377 465d4301d8da5945ef1dc1b29fb34c2f2b315ac4
+linear_algebra.free_module.rank: Yes mathlib4#3377 465d4301d8da5945ef1dc1b29fb34c2f2b315ac4
 linear_algebra.free_module.strong_rank_condition: 'No'
 linear_algebra.general_linear_group: Yes mathlib4#2035 2705404e701abc6b3127da906f40bae062a169c9
 linear_algebra.invariant_basis_number: Yes mathlib4#3025 5fd3186f1ec30a75d5f65732e3ce5e623382556f
