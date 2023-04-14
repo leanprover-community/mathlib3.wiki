@@ -1320,8 +1320,6 @@ algebra.lie.submodule:
     name: WIP
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Algebra/Lie/Submodule.lean
   mathlib4_pr: 3045
   ported: false
@@ -2691,8 +2689,6 @@ analysis.box_integral.box.basic:
     name: WIP
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/BoxIntegral/Box/Basic.lean
   mathlib4_pr: 2625
   ported: false
@@ -8522,8 +8518,6 @@ data.polynomial.laurent:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Data/Polynomial/Laurent.lean
   mathlib4_pr: 2953
   ported: false
