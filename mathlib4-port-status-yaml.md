@@ -11734,6 +11734,8 @@ number_theory.liouville.residual:
   ported: false
 number_theory.lucas_lehmer:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/NumberTheory/LucasLehmer.lean
