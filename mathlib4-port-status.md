@@ -2048,7 +2048,9 @@ linear_algebra.free_module.basic: Yes mathlib4#3317 4e7e7009099d4a88a750de710909
 linear_algebra.free_module.determinant: 'No'
 linear_algebra.free_module.finite.basic: Yes mathlib4#3364 59628387770d82eb6f6dd7b7107308aa2509ec95
 linear_algebra.free_module.finite.matrix: 'No'
-linear_algebra.free_module.finite.rank: 'No'
+linear_algebra.free_module.finite.rank: 'No Please wait for mathlib3#18811
+
+  '
 linear_algebra.free_module.ideal_quotient: 'No'
 linear_algebra.free_module.pid: No mathlib4#3434 210657c4ea4a4a7b234392f70a3a2a83346dfa90
 linear_algebra.free_module.rank: Yes mathlib4#3377 465d4301d8da5945ef1dc1b29fb34c2f2b315ac4

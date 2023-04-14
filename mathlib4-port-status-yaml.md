@@ -10666,6 +10666,10 @@ linear_algebra.free_module.finite.basic:
 linear_algebra.free_module.finite.matrix:
   ported: false
 linear_algebra.free_module.finite.rank:
+  comment:
+    message: 'Please wait for mathlib3#18811
+
+      '
   ported: false
 linear_algebra.free_module.ideal_quotient:
   ported: false
