@@ -613,7 +613,7 @@ analysis.complex.upper_half_plane.topology: 'No'
 analysis.constant_speed: 'No'
 analysis.convex.basic: Yes mathlib4#3061 9003f28797c0664a49e4179487267c494477d853
 analysis.convex.between: 'No'
-analysis.convex.body: 'No'
+analysis.convex.body: No mathlib4#3431 858a10cf68fd6c06872950fc58c4dcc68d465591
 analysis.convex.caratheodory: 'No'
 analysis.convex.combination: 'No'
 analysis.convex.complex: 'No'
