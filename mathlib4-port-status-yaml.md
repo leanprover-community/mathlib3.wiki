@@ -2682,8 +2682,6 @@ analysis.asymptotics.superpolynomial_decay:
     name: mathlib-port
   - color: 06e039
     name: ready-to-merge
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Asymptotics/SuperpolynomialDecay.lean
   mathlib4_pr: 3421
   ported: false
@@ -12320,10 +12318,10 @@ order.filter.ultrafilter:
     repo: leanprover-community/mathlib
 order.filter.zero_and_bounded_at_filter:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Order/Filter/ZeroAndBoundedAtFilter.lean
   mathlib4_pr: 3435
   ported: false
