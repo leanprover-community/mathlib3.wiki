@@ -2836,7 +2836,7 @@ topology.category.Profinite.cofiltered_limit: 'No'
 topology.category.Profinite.projective: 'No'
 topology.category.Top.adjunctions: Yes mathlib4#3390 f7baecbb54bd0f24f228576f97b1752fc3c9b318
 topology.category.Top.basic: Yes mathlib4#2993 bcfa726826abd57587355b4b5b7e78ad6527b7e4
-topology.category.Top.epi_mono: No mathlib4#3394 70fd9563a21e7b963887c9360bd29b2393e6225a
+topology.category.Top.epi_mono: Yes mathlib4#3394 70fd9563a21e7b963887c9360bd29b2393e6225a
 topology.category.Top.limits: 'No'
 topology.category.Top.open_nhds: 'No'
 topology.category.Top.opens: 'No'
