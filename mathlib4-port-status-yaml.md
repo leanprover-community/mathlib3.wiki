@@ -2609,14 +2609,9 @@ algebraic_topology.simplicial_object:
 algebraic_topology.simplicial_set:
   ported: false
 algebraic_topology.split_simplicial_object:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicTopology/SplitSimplicialObject.lean
   mathlib4_pr: 3432
-  ported: false
+  ported: true
   source:
     commit: dd1f8496baa505636a82748e6b652165ea888733
     repo: leanprover-community/mathlib
@@ -2677,14 +2672,9 @@ analysis.asymptotics.specific_asymptotics:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.asymptotics.superpolynomial_decay:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Asymptotics/SuperpolynomialDecay.lean
   mathlib4_pr: 3421
-  ported: false
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
@@ -2701,10 +2691,10 @@ analysis.box_integral.basic:
   ported: false
 analysis.box_integral.box.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/BoxIntegral/Box/Basic.lean
   mathlib4_pr: 2625
   ported: false
@@ -4424,14 +4414,9 @@ category_theory.limits.opposites:
     commit: ac3ae212f394f508df43e37aa093722fa9b65d31
     repo: leanprover-community/mathlib
 category_theory.limits.over:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Over.lean
-  mathlib4_pr: 3423
-  ported: false
+  mathlib4_pr: 3172
+  ported: true
   source:
     commit: 3e0dd193514c9380edc69f1da92e80c02713c41d
     repo: leanprover-community/mathlib
@@ -12311,14 +12296,9 @@ order.filter.ultrafilter:
     commit: 8631e2d5ea77f6c13054d9151d82b83069680cb1
     repo: leanprover-community/mathlib
 order.filter.zero_and_bounded_at_filter:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Order/Filter/ZeroAndBoundedAtFilter.lean
   mathlib4_pr: 3435
-  ported: false
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib

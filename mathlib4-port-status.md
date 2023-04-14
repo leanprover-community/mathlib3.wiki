@@ -527,7 +527,7 @@ algebraic_topology.nerve: 'No'
 algebraic_topology.simplex_category: Yes mathlib4#3286 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 algebraic_topology.simplicial_object: Yes mathlib4#3302 5ed51dc37c6b891b79314ee11a50adc2b1df6fd6
 algebraic_topology.simplicial_set: 'No'
-algebraic_topology.split_simplicial_object: No mathlib4#3432 dd1f8496baa505636a82748e6b652165ea888733
+algebraic_topology.split_simplicial_object: Yes mathlib4#3432 dd1f8496baa505636a82748e6b652165ea888733
 algebraic_topology.topological_simplex: No mathlib4#3437 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
 analysis.ODE.gronwall: 'No'
 analysis.ODE.picard_lindelof: 'No'
@@ -541,7 +541,7 @@ analysis.analytic.uniqueness: 'No'
 analysis.asymptotics.asymptotic_equivalent: No mathlib4#3417 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.asymptotics.asymptotics: Yes mathlib4#3393 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.asymptotics.specific_asymptotics: Yes mathlib4#3420 f2ce6086713c78a7f880485f7917ea547a215982
-analysis.asymptotics.superpolynomial_decay: No mathlib4#3421 f2ce6086713c78a7f880485f7917ea547a215982
+analysis.asymptotics.superpolynomial_decay: Yes mathlib4#3421 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.asymptotics.theta: Yes mathlib4#3416 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.bounded_variation: 'No'
 analysis.box_integral.basic: 'No'
@@ -977,7 +977,7 @@ category_theory.limits.kan_extension: Yes mathlib4#2601 c9c9fa15fec7ca18e9ec9730
 category_theory.limits.lattice: Yes mathlib4#2787 c3019c79074b0619edb4b27553a91b2e82242395
 category_theory.limits.mono_coprod: Yes mathlib4#2803 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.limits.opposites: Yes mathlib4#2805 ac3ae212f394f508df43e37aa093722fa9b65d31
-category_theory.limits.over: No mathlib4#3423 3e0dd193514c9380edc69f1da92e80c02713c41d
+category_theory.limits.over: Yes mathlib4#3172 3e0dd193514c9380edc69f1da92e80c02713c41d
 category_theory.limits.pi: Yes mathlib4#2854 744d59af0b28d0c42f631038627df9b85ae1d1ce
 category_theory.limits.preserves.basic: Yes mathlib4#2377 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
 category_theory.limits.preserves.filtered: Yes mathlib4#2749 c43486ecf2a5a17479a32ce09e4818924145e90e
@@ -2440,7 +2440,7 @@ order.filter.pointwise: Yes mathlib4#1839 e3d9ab8faa9dea8f78155c6c27d62a621f4c15
 order.filter.prod: Yes mathlib4#1772 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 order.filter.small_sets: Yes mathlib4#1810 8631e2d5ea77f6c13054d9151d82b83069680cb1
 order.filter.ultrafilter: Yes mathlib4#1814 8631e2d5ea77f6c13054d9151d82b83069680cb1
-order.filter.zero_and_bounded_at_filter: No mathlib4#3435 f2ce6086713c78a7f880485f7917ea547a215982
+order.filter.zero_and_bounded_at_filter: Yes mathlib4#3435 f2ce6086713c78a7f880485f7917ea547a215982
 order.fixed_points: Yes mathlib4#1174 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 order.galois_connection: Yes mathlib4#1099 c5c7e2760814660967bc27f0de95d190a22297f3
 order.game_add: Yes mathlib4#645 fee218fb033b2fd390c447f8be27754bc9093be9
