@@ -9000,8 +9000,6 @@ data.seq.wseq:
     name: WIP
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Data/Seq/WSeq.lean
   mathlib4_pr: 3405
   ported: false
