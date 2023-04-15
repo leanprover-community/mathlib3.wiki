@@ -48,8 +48,6 @@ algebra.abs:
     commit: c4658a649d216f57e99621708b09dcb3dcccbd23
     repo: leanprover-community/mathlib
 algebra.add_torsor:
-  comment:
-    message: blocked by dangerous instances
   mathlib4_file: Mathlib/Algebra/AddTorsor.lean
   mathlib4_pr: 1542
   ported: true
@@ -9016,8 +9014,8 @@ data.seq.seq:
     repo: leanprover-community/mathlib
 data.seq.wseq:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Seq/WSeq.lean
