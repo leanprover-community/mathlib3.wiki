@@ -2040,6 +2040,11 @@ algebra.order.sub.canonical:
 algebra.order.sub.defs:
   mathlib4_file: Mathlib/Algebra/Order/Sub/Defs.lean
   mathlib4_pr: 732
+  mathlib4_sync_prs:
+  - labels:
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3443
   ported: true
   source:
     commit: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
@@ -8924,6 +8929,11 @@ data.real.irrational:
 data.real.nnreal:
   mathlib4_file: Mathlib/Data/Real/NNReal.lean
   mathlib4_pr: 2234
+  mathlib4_sync_prs:
+  - labels:
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3443
   ported: true
   source:
     commit: b3f4f007a962e3787aa0f3b5c7942a1317f7d88e
