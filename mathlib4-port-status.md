@@ -2620,7 +2620,7 @@ ring_theory.localization.away: 'No'
 ring_theory.localization.basic: Yes mathlib4#2741 b69c9a770ecf37eb21f7b8cf4fa00de3b62694ec
 ring_theory.localization.cardinality: 'No'
 ring_theory.localization.fraction_ring: Yes mathlib4#2763 831c494092374cfe9f50591ed0ac81a25efc5b86
-ring_theory.localization.ideal: 'No'
+ring_theory.localization.ideal: No mathlib4#3452 e7f0ddbf65bd7181a85edb74b64bdc35ba4bdc74
 ring_theory.localization.integer: Yes mathlib4#2875 9556784a5b84697562e9c6acb40500d4a82e675a
 ring_theory.localization.integral: 'No'
 ring_theory.localization.inv_submonoid: No mathlib4#3384 6e7ca692c98bbf8a64868f61a67fb9c33b10770d

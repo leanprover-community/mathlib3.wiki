@@ -13263,7 +13263,17 @@ ring_theory.localization.fraction_ring:
     commit: 831c494092374cfe9f50591ed0ac81a25efc5b86
     repo: leanprover-community/mathlib
 ring_theory.localization.ideal:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Localization/Ideal.lean
+  mathlib4_pr: 3452
   ported: false
+  source:
+    commit: e7f0ddbf65bd7181a85edb74b64bdc35ba4bdc74
+    repo: leanprover-community/mathlib
 ring_theory.localization.integer:
   mathlib4_file: Mathlib/RingTheory/Localization/Integer.lean
   mathlib4_pr: 2875
