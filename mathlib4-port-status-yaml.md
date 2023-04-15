@@ -10801,6 +10801,11 @@ linear_algebra.matrix.diagonal:
 linear_algebra.matrix.dot_product:
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/DotProduct.lean
   mathlib4_pr: 3311
+  mathlib4_sync_prs:
+  - labels:
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3443
   ported: true
   source:
     commit: 46822d96c0c0a8e58a41a0cba1291620967575c5
