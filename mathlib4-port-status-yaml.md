@@ -5308,7 +5308,7 @@ category_theory.subobject.basic:
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Subobject/Basic.lean
-  mathlib4_pr: 3445
+  mathlib4_pr: 3446
   ported: false
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
@@ -5342,8 +5342,8 @@ category_theory.subobject.types:
   ported: false
 category_theory.subobject.well_powered:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Subobject/WellPowered.lean
