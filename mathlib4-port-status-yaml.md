@@ -2699,7 +2699,15 @@ analysis.box_integral.box.basic:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.box_integral.box.subbox_induction:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/BoxIntegral/Box/SubboxInduction.lean
+  mathlib4_pr: 3440
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.box_integral.divergence_theorem:
   ported: false
 analysis.box_integral.integrability:

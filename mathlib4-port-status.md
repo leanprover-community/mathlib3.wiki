@@ -546,7 +546,7 @@ analysis.asymptotics.theta: Yes mathlib4#3416 f2ce6086713c78a7f880485f7917ea547a
 analysis.bounded_variation: 'No'
 analysis.box_integral.basic: 'No'
 analysis.box_integral.box.basic: Yes mathlib4#2625 f2ce6086713c78a7f880485f7917ea547a215982
-analysis.box_integral.box.subbox_induction: 'No'
+analysis.box_integral.box.subbox_induction: No mathlib4#3440 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.box_integral.divergence_theorem: 'No'
 analysis.box_integral.integrability: 'No'
 analysis.box_integral.partition.additive: 'No'
