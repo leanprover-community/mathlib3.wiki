@@ -1543,6 +1543,12 @@ algebra.order.absolute_value:
   mathlib4_pr: 974
   mathlib4_sync_prs:
   - labels:
+    - color: c5c5c5
+      name: please-adopt
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3448
+  - labels:
     - color: cc317c
       name: help-wanted
     - color: ffee44
@@ -5303,12 +5309,14 @@ category_theory.structured_arrow:
     repo: leanprover-community/mathlib
 category_theory.subobject.basic:
   labels:
+  - color: e899cd
+    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Subobject/Basic.lean
-  mathlib4_pr: 3446
+  mathlib4_pr: 3447
   ported: false
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
@@ -5317,18 +5325,32 @@ category_theory.subobject.comma:
   ported: false
 category_theory.subobject.factor_thru:
   labels:
+  - color: e899cd
+    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Subobject/FactorThru.lean
-  mathlib4_pr: 3445
+  mathlib4_pr: 3447
   ported: false
   source:
     commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
     repo: leanprover-community/mathlib
 category_theory.subobject.lattice:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Subobject/Lattice.lean
+  mathlib4_pr: 3447
   ported: false
+  source:
+    commit: 024a4231815538ac739f52d08dd20a55da0d6b23
+    repo: leanprover-community/mathlib
 category_theory.subobject.limits:
   ported: false
 category_theory.subobject.mono_over:
@@ -5342,12 +5364,14 @@ category_theory.subobject.types:
   ported: false
 category_theory.subobject.well_powered:
   labels:
+  - color: e899cd
+    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Subobject/WellPowered.lean
-  mathlib4_pr: 3446
+  mathlib4_pr: 3447
   ported: false
   source:
     commit: 29b834dfbba4ed1b7950628bbf5e69ab98c15b4c
