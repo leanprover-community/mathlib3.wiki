@@ -1737,6 +1737,12 @@ algebra.order.hom.basic:
   mathlib4_pr: 627
   mathlib4_sync_prs:
   - labels:
+    - color: c5c5c5
+      name: please-adopt
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3449
+  - labels:
     - color: cc317c
       name: help-wanted
     - color: ffee44
