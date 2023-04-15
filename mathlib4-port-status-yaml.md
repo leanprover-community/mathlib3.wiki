@@ -5303,8 +5303,8 @@ category_theory.structured_arrow:
     repo: leanprover-community/mathlib
 category_theory.subobject.basic:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Subobject/Basic.lean
@@ -5317,8 +5317,8 @@ category_theory.subobject.comma:
   ported: false
 category_theory.subobject.factor_thru:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Subobject/FactorThru.lean
@@ -5341,7 +5341,17 @@ category_theory.subobject.mono_over:
 category_theory.subobject.types:
   ported: false
 category_theory.subobject.well_powered:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Subobject/WellPowered.lean
+  mathlib4_pr: 3446
   ported: false
+  source:
+    commit: 29b834dfbba4ed1b7950628bbf5e69ab98c15b4c
+    repo: leanprover-community/mathlib
 category_theory.subterminal:
   ported: false
 category_theory.sums.associator:
