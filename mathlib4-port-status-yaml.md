@@ -5304,7 +5304,17 @@ category_theory.structured_arrow:
     commit: 8a318021995877a44630c898d0b2bc376fceef3b
     repo: leanprover-community/mathlib
 category_theory.subobject.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Subobject/Basic.lean
+  mathlib4_pr: 3444
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.subobject.comma:
   ported: false
 category_theory.subobject.factor_thru:
@@ -9977,8 +9987,8 @@ group_theory.free_abelian_group:
     repo: leanprover-community/mathlib
 group_theory.free_abelian_group_finsupp:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/GroupTheory/FreeAbelianGroupFinsupp.lean
