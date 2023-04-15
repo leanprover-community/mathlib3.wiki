@@ -249,7 +249,7 @@ algebra.homology.differential_object: 'No'
 algebra.homology.exact: 'No'
 algebra.homology.flip: 'No'
 algebra.homology.functor: 'No'
-algebra.homology.homological_complex: 'No'
+algebra.homology.homological_complex: No mathlib4#3451 88bca0ce5d22ebfd9e73e682e51d60ea13b48347
 algebra.homology.homology: 'No'
 algebra.homology.homotopy: 'No'
 algebra.homology.homotopy_category: 'No'
