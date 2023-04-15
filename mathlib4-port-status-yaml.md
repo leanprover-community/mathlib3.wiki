@@ -8281,8 +8281,8 @@ data.num.lemmas:
     repo: leanprover-community/mathlib
 data.num.prime:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   mathlib4_file: Mathlib/Data/Num/Prime.lean
   mathlib4_pr: 3386
   ported: false
