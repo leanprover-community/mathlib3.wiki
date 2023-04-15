@@ -5302,10 +5302,10 @@ category_theory.subobject.limits:
   ported: false
 category_theory.subobject.mono_over:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Subobject/MonoOver.lean
   mathlib4_pr: 3423
   ported: false
