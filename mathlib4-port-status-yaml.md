@@ -2700,6 +2700,8 @@ analysis.box_integral.box.basic:
     repo: leanprover-community/mathlib
 analysis.box_integral.box.subbox_induction:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/BoxIntegral/Box/SubboxInduction.lean
@@ -9957,7 +9959,17 @@ group_theory.free_abelian_group:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
 group_theory.free_abelian_group_finsupp:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/GroupTheory/FreeAbelianGroupFinsupp.lean
+  mathlib4_pr: 3441
   ported: false
+  source:
+    commit: 47b51515e69f59bca5cf34ef456e6000fe205a69
+    repo: leanprover-community/mathlib
 group_theory.free_group:
   mathlib4_file: Mathlib/GroupTheory/FreeGroup.lean
   mathlib4_pr: 1867
