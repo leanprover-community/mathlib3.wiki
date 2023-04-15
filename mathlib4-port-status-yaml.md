@@ -8293,6 +8293,8 @@ data.num.prime:
   labels:
   - color: cc317c
     name: help-wanted
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Data/Num/Prime.lean
   mathlib4_pr: 3386
   ported: false
