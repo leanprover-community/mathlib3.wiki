@@ -2907,7 +2907,19 @@ analysis.convex.cone.basic:
 analysis.convex.contractible:
   ported: false
 analysis.convex.exposed:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Convex/Exposed.lean
+  mathlib4_pr: 3453
   ported: false
+  source:
+    commit: 48024901a8e2a462363650c50d62248a77cbcab3
+    repo: leanprover-community/mathlib
 analysis.convex.extrema:
   mathlib4_file: Mathlib/Analysis/Convex/Extrema.lean
   mathlib4_pr: 3375
