@@ -10695,6 +10695,13 @@ linear_algebra.dfinsupp:
 linear_algebra.dimension:
   mathlib4_file: Mathlib/LinearAlgebra/Dimension.lean
   mathlib4_pr: 3354
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3454
   ported: true
   source:
     commit: b5b5dd5a47b5744260e2c9185013075ce9dadccd
