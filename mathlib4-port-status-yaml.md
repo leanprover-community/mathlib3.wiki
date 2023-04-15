@@ -2658,8 +2658,6 @@ analysis.asymptotics.asymptotic_equivalent:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Asymptotics/AsymptoticEquivalent.lean
   mathlib4_pr: 3417
   ported: false
