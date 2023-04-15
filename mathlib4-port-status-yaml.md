@@ -9960,8 +9960,8 @@ group_theory.free_abelian_group:
     repo: leanprover-community/mathlib
 group_theory.free_abelian_group_finsupp:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/GroupTheory/FreeAbelianGroupFinsupp.lean
@@ -11720,8 +11720,6 @@ number_theory.legendre_symbol.mul_character:
     name: WIP
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/MulCharacter.lean
   mathlib4_pr: 2994
   ported: false
