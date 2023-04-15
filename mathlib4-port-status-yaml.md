@@ -5308,7 +5308,7 @@ category_theory.subobject.basic:
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Subobject/Basic.lean
-  mathlib4_pr: 3444
+  mathlib4_pr: 3445
   ported: false
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
@@ -5316,7 +5316,17 @@ category_theory.subobject.basic:
 category_theory.subobject.comma:
   ported: false
 category_theory.subobject.factor_thru:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Subobject/FactorThru.lean
+  mathlib4_pr: 3445
   ported: false
+  source:
+    commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
+    repo: leanprover-community/mathlib
 category_theory.subobject.lattice:
   ported: false
 category_theory.subobject.limits:
