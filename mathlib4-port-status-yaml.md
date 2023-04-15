@@ -5317,6 +5317,8 @@ category_theory.subobject.basic:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Subobject/Basic.lean
@@ -5331,6 +5333,8 @@ category_theory.subobject.factor_thru:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Subobject/FactorThru.lean
@@ -5343,6 +5347,8 @@ category_theory.subobject.lattice:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Subobject/Lattice.lean
@@ -5355,6 +5361,8 @@ category_theory.subobject.limits:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Subobject/Limits.lean
@@ -5376,6 +5384,8 @@ category_theory.subobject.well_powered:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Subobject/WellPowered.lean
