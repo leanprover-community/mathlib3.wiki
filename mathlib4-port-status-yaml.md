@@ -1212,8 +1212,6 @@ algebra.homology.functor:
   ported: false
 algebra.homology.homological_complex:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
@@ -2064,8 +2062,8 @@ algebra.order.sub.defs:
   mathlib4_pr: 732
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3443
@@ -5339,8 +5337,6 @@ category_theory.structured_arrow:
     repo: leanprover-community/mathlib
 category_theory.subobject.basic:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
@@ -5355,8 +5351,6 @@ category_theory.subobject.comma:
   ported: false
 category_theory.subobject.factor_thru:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
@@ -5369,8 +5363,6 @@ category_theory.subobject.factor_thru:
     repo: leanprover-community/mathlib
 category_theory.subobject.lattice:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
@@ -5383,8 +5375,6 @@ category_theory.subobject.lattice:
     repo: leanprover-community/mathlib
 category_theory.subobject.limits:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
@@ -5406,8 +5396,6 @@ category_theory.subobject.types:
   ported: false
 category_theory.subobject.well_powered:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
@@ -7555,8 +7543,8 @@ data.matrix.basic:
   mathlib4_pr: 2960
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3443
@@ -9030,8 +9018,8 @@ data.real.nnreal:
   mathlib4_pr: 2234
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3443
@@ -10907,8 +10895,8 @@ linear_algebra.matrix.dot_product:
   mathlib4_pr: 3311
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3443
