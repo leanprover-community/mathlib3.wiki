@@ -2641,7 +2641,7 @@ ring_theory.mv_polynomial.weighted_homogeneous: Yes mathlib4#3192 bcbee715ab85a4
 ring_theory.nakayama: 'No'
 ring_theory.nilpotent: Yes mathlib4#2829 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 ring_theory.noetherian: Yes mathlib4#2976 210657c4ea4a4a7b234392f70a3a2a83346dfa90
-ring_theory.non_unital_subsemiring.basic: No mathlib4#1774 feb99064803fd3108e37c18b0f77d0a8344677a3
+ring_theory.non_unital_subsemiring.basic: Yes mathlib4#1774 feb99064803fd3108e37c18b0f77d0a8344677a3
 ring_theory.non_zero_divisors: Yes mathlib4#1717 1126441d6bccf98c81214a0780c73d499f6721fe
 ring_theory.norm: 'No'
 ring_theory.nullstellensatz: 'No'

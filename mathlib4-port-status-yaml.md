@@ -2849,8 +2849,8 @@ analysis.convex.between:
   ported: false
 analysis.convex.body:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Convex/Body.lean
@@ -13239,14 +13239,9 @@ ring_theory.noetherian:
     commit: 210657c4ea4a4a7b234392f70a3a2a83346dfa90
     repo: leanprover-community/mathlib
 ring_theory.non_unital_subsemiring.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/NonUnitalSubsemiring/Basic.lean
   mathlib4_pr: 1774
-  ported: false
+  ported: true
   source:
     commit: feb99064803fd3108e37c18b0f77d0a8344677a3
     repo: leanprover-community/mathlib
