@@ -1151,7 +1151,7 @@ category_theory.subobject.comma: 'No'
 category_theory.subobject.factor_thru: 'No'
 category_theory.subobject.lattice: 'No'
 category_theory.subobject.limits: 'No'
-category_theory.subobject.mono_over: No mathlib4#3423 70fd9563a21e7b963887c9360bd29b2393e6225a
+category_theory.subobject.mono_over: Yes mathlib4#3423 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.subobject.types: 'No'
 category_theory.subobject.well_powered: 'No'
 category_theory.subterminal: 'No'
@@ -2335,7 +2335,7 @@ number_theory.liouville.liouville_constant: 'No'
 number_theory.liouville.liouville_with: 'No'
 number_theory.liouville.measure: 'No'
 number_theory.liouville.residual: 'No'
-number_theory.lucas_lehmer: No mathlib4#2988 10b4e499f43088dd3bb7b5796184ad5216648ab1
+number_theory.lucas_lehmer: Yes mathlib4#2988 10b4e499f43088dd3bb7b5796184ad5216648ab1
 number_theory.lucas_primality: Yes mathlib4#3166 70fd9563a21e7b963887c9360bd29b2393e6225a
 number_theory.modular: 'No'
 number_theory.modular_forms.basic: 'No'
