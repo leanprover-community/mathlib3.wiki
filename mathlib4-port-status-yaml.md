@@ -9650,6 +9650,9 @@ deprecated.subring:
     commit: 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
     repo: leanprover-community/mathlib
 dynamics.circle.rotation_number.translation_number:
+  labels:
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean
   mathlib4_pr: 3433
   ported: false
