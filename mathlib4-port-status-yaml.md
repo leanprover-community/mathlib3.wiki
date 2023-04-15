@@ -7461,6 +7461,11 @@ data.matrix.basic:
       to wait for mathlib3#18696.
   mathlib4_file: Mathlib/Data/Matrix/Basic.lean
   mathlib4_pr: 2960
+  mathlib4_sync_prs:
+  - labels:
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3443
   ported: true
   source:
     commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
@@ -9535,8 +9540,8 @@ data.vector.zip:
     repo: leanprover-community/mathlib
 data.vector3:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Vector3.lean
