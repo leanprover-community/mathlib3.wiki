@@ -397,7 +397,7 @@ algebra.order.ring.with_top: Yes mathlib4#976 0111834459f5d7400215223ea95ae38a12
 algebra.order.smul: Yes mathlib4#1553 9003f28797c0664a49e4179487267c494477d853
 algebra.order.sub.basic: Yes mathlib4#936 10b4e499f43088dd3bb7b5796184ad5216648ab1
 algebra.order.sub.canonical: Yes mathlib4#814 62a5626868683c104774de8d85b9855234ac807c
-algebra.order.sub.defs: Yes mathlib4#732 70d50ecfd4900dd6d328da39ab7ebd516abe4025
+algebra.order.sub.defs: Yes mathlib4#732 de29c328903507bb7aff506af9135f4bdaf1849c
 algebra.order.sub.with_top: Yes mathlib4#932 afdb4fa3b32d41106a4a09b371ce549ad7958abd
 algebra.order.to_interval_mod: Yes mathlib4#2148 2196ab363eb097c008d4497125e0dde23fb36db2
   Would be nice to finish mathlib3#17743 first. Once that lands, existing work can
@@ -1484,7 +1484,7 @@ data.list.sublists: Yes mathlib4#1494 ccad6d5093bd2f5c6ca621fc74674cce51355af6
 data.list.tfae: Yes mathlib4#1354 5a3e819569b0f12cbec59d740a2613018e7b8eec
 data.list.to_finsupp: Yes mathlib4#3350 06a655b5fcfbda03502f9158bbf6c0f1400886f9
 data.list.zip: Yes mathlib4#1416 134625f523e737f650a6ea7f0c82a6177e45e622
-data.matrix.basic: Yes mathlib4#2960 3e068ece210655b7b9a9477c3aff38a492400aa1 Likely
+data.matrix.basic: Yes mathlib4#2960 0e2aab2b0d521f060f62a14d2cf2e2c54e8491d6 Likely
   to be annoying without leanprover/lean4#2042. It would be best to wait for mathlib3#18696.
 data.matrix.basis: Yes mathlib4#3243 320df450e9abeb5fc6417971e75acb6ae8bc3794
 data.matrix.block: Yes mathlib4#3232 3e068ece210655b7b9a9477c3aff38a492400aa1
@@ -1708,7 +1708,7 @@ data.real.ereal: Yes mathlib4#2501 2196ab363eb097c008d4497125e0dde23fb36db2 plea
 data.real.golden_ratio: 'No'
 data.real.hyperreal: 'No'
 data.real.irrational: 'No'
-data.real.nnreal: Yes mathlib4#2234 b3f4f007a962e3787aa0f3b5c7942a1317f7d88e
+data.real.nnreal: Yes mathlib4#2234 de29c328903507bb7aff506af9135f4bdaf1849c
 data.real.pi.bounds: 'No'
 data.real.pi.leibniz: 'No'
 data.real.pi.wallis: 'No'
@@ -2075,7 +2075,7 @@ linear_algebra.matrix.charpoly.minpoly: 'No'
 linear_algebra.matrix.circulant: 'No'
 linear_algebra.matrix.determinant: 'No'
 linear_algebra.matrix.diagonal: 'No'
-linear_algebra.matrix.dot_product: Yes mathlib4#3311 46822d96c0c0a8e58a41a0cba1291620967575c5
+linear_algebra.matrix.dot_product: Yes mathlib4#3311 5ac1dab1670014b4c07a82c86a67f3d064a1b3e1
 linear_algebra.matrix.dual: 'No'
 linear_algebra.matrix.finite_dimensional: 'No'
 linear_algebra.matrix.general_linear_group: 'No'

@@ -2060,16 +2060,9 @@ algebra.order.sub.canonical:
 algebra.order.sub.defs:
   mathlib4_file: Mathlib/Algebra/Order/Sub/Defs.lean
   mathlib4_pr: 732
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3443
   ported: true
   source:
-    commit: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
+    commit: de29c328903507bb7aff506af9135f4bdaf1849c
     repo: leanprover-community/mathlib
 algebra.order.sub.with_top:
   mathlib4_file: Mathlib/Algebra/Order/Sub/WithTop.lean
@@ -7541,16 +7534,9 @@ data.matrix.basic:
       to wait for mathlib3#18696.
   mathlib4_file: Mathlib/Data/Matrix/Basic.lean
   mathlib4_pr: 2960
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3443
   ported: true
   source:
-    commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
+    commit: 0e2aab2b0d521f060f62a14d2cf2e2c54e8491d6
     repo: leanprover-community/mathlib
 data.matrix.basis:
   mathlib4_file: Mathlib/Data/Matrix/Basis.lean
@@ -9016,16 +9002,9 @@ data.real.irrational:
 data.real.nnreal:
   mathlib4_file: Mathlib/Data/Real/NNReal.lean
   mathlib4_pr: 2234
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3443
   ported: true
   source:
-    commit: b3f4f007a962e3787aa0f3b5c7942a1317f7d88e
+    commit: de29c328903507bb7aff506af9135f4bdaf1849c
     repo: leanprover-community/mathlib
 data.real.pi.bounds:
   ported: false
@@ -10893,16 +10872,9 @@ linear_algebra.matrix.diagonal:
 linear_algebra.matrix.dot_product:
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/DotProduct.lean
   mathlib4_pr: 3311
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3443
   ported: true
   source:
-    commit: 46822d96c0c0a8e58a41a0cba1291620967575c5
+    commit: 5ac1dab1670014b4c07a82c86a67f3d064a1b3e1
     repo: leanprover-community/mathlib
 linear_algebra.matrix.dual:
   ported: false
