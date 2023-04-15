@@ -2042,6 +2042,8 @@ algebra.order.sub.defs:
   mathlib4_pr: 732
   mathlib4_sync_prs:
   - labels:
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 3443
@@ -7463,6 +7465,8 @@ data.matrix.basic:
   mathlib4_pr: 2960
   mathlib4_sync_prs:
   - labels:
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 3443
@@ -8936,6 +8940,8 @@ data.real.nnreal:
   mathlib4_pr: 2234
   mathlib4_sync_prs:
   - labels:
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 3443
@@ -10808,6 +10814,8 @@ linear_algebra.matrix.dot_product:
   mathlib4_pr: 3311
   mathlib4_sync_prs:
   - labels:
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 3443
