@@ -7656,7 +7656,7 @@ data.matrix.pequiv:
     repo: leanprover-community/mathlib
 data.matrix.rank:
   comment:
-    message: Please wait for mathlib3#18784 and mathlib3#18778
+    message: Please wait for mathlib3#18818
   ported: false
 data.matrix.reflection:
   ported: false

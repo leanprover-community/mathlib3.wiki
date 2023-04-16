@@ -1496,7 +1496,7 @@ data.matrix.kronecker: 'No'
 data.matrix.notation: No mathlib4#3427 3e068ece210655b7b9a9477c3aff38a492400aa1 Needs
   the ToLevel construction in mathlib4#3215
 data.matrix.pequiv: Yes mathlib4#3234 3e068ece210655b7b9a9477c3aff38a492400aa1
-data.matrix.rank: No Please wait for mathlib3#18784 and mathlib3#18778
+data.matrix.rank: No Please wait for mathlib3#18818
 data.matrix.reflection: 'No'
 data.mllist: Yes mathlib4#2945 8f6fd1b69096c6a587f745d354306c0d46396915 probably not
   needed
