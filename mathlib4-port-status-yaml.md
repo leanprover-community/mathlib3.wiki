@@ -10836,10 +10836,10 @@ linear_algebra.free_module.finite.rank:
 
       '
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/FreeModule/Finite/Rank.lean
   mathlib4_pr: 3455
   ported: false
@@ -10933,7 +10933,12 @@ linear_algebra.matrix.charpoly.linear_map:
 linear_algebra.matrix.charpoly.minpoly:
   ported: false
 linear_algebra.matrix.circulant:
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/Circulant.lean
+  mathlib4_pr: 3465
   ported: false
+  source:
+    commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.determinant:
   ported: false
 linear_algebra.matrix.diagonal:

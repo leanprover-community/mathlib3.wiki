@@ -2073,7 +2073,7 @@ linear_algebra.matrix.charpoly.coeff: 'No'
 linear_algebra.matrix.charpoly.finite_field: 'No'
 linear_algebra.matrix.charpoly.linear_map: 'No'
 linear_algebra.matrix.charpoly.minpoly: 'No'
-linear_algebra.matrix.circulant: 'No'
+linear_algebra.matrix.circulant: No mathlib4#3465 3e068ece210655b7b9a9477c3aff38a492400aa1
 linear_algebra.matrix.determinant: 'No'
 linear_algebra.matrix.diagonal: 'No'
 linear_algebra.matrix.dot_product: Yes mathlib4#3311 5ac1dab1670014b4c07a82c86a67f3d064a1b3e1
