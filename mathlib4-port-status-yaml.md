@@ -12070,7 +12070,17 @@ order.category.BoolAlg:
 order.category.CompleteLat:
   ported: false
 order.category.DistLat:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Order/Category/DistLatCat.lean
+  mathlib4_pr: 3458
   ported: false
+  source:
+    commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
+    repo: leanprover-community/mathlib
 order.category.FinBoolAlg:
   ported: false
 order.category.FinPartOrd:
