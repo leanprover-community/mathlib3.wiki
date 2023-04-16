@@ -10933,6 +10933,9 @@ linear_algebra.matrix.charpoly.linear_map:
 linear_algebra.matrix.charpoly.minpoly:
   ported: false
 linear_algebra.matrix.circulant:
+  labels:
+  - color: e899cd
+    name: WIP
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Circulant.lean
   mathlib4_pr: 3465
   ported: false
