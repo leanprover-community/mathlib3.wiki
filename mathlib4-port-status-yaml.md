@@ -9923,8 +9923,8 @@ geometry.manifold.instances.units_of_normed_algebra:
   ported: false
 geometry.manifold.local_invariant_properties:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Geometry/Manifold/LocalInvariantProperties.lean
