@@ -3233,8 +3233,6 @@ analysis.normed.ring.seminorm:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Normed/Ring/Seminorm.lean
   mathlib4_pr: 3211
   ported: false
