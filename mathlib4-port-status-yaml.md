@@ -4592,8 +4592,6 @@ category_theory.limits.presheaf:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Presheaf.lean
   mathlib4_pr: 3208
   ported: false
@@ -5338,6 +5336,8 @@ category_theory.sites.types:
   ported: false
 category_theory.sites.whiskering:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Sites/Whiskering.lean
