@@ -2038,7 +2038,7 @@ linear_algebra.eigenspace: 'No'
 linear_algebra.exterior_algebra.basic: 'No'
 linear_algebra.exterior_algebra.grading: 'No'
 linear_algebra.exterior_algebra.of_alternating: 'No'
-linear_algebra.finite_dimensional: 'No'
+linear_algebra.finite_dimensional: No mathlib4#3466 e95e4f92c8f8da3c7f693c3ec948bcf9b6683f51
 linear_algebra.finrank: Yes mathlib4#3378 347636a7a80595d55bedf6e6fbd996a3c39da69a
 linear_algebra.finsupp: Yes mathlib4#2277 3dec44d0b621a174c56e994da4aae15ba60110a2
 linear_algebra.finsupp_vector_space: Yes mathlib4#3294 59628387770d82eb6f6dd7b7107308aa2509ec95

@@ -3144,8 +3144,8 @@ analysis.normed.group.add_circle:
   ported: false
 analysis.normed.group.add_torsor:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Normed/Group/AddTorsor.lean
@@ -10785,7 +10785,21 @@ linear_algebra.exterior_algebra.grading:
 linear_algebra.exterior_algebra.of_alternating:
   ported: false
 linear_algebra.finite_dimensional:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: e899cd
+    name: WIP
+  - color: c5c5c5
+    name: please-adopt
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/FiniteDimensional.lean
+  mathlib4_pr: 3466
   ported: false
+  source:
+    commit: e95e4f92c8f8da3c7f693c3ec948bcf9b6683f51
+    repo: leanprover-community/mathlib
 linear_algebra.finrank:
   mathlib4_file: Mathlib/LinearAlgebra/Finrank.lean
   mathlib4_pr: 3378
