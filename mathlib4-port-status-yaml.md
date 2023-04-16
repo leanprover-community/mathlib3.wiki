@@ -5268,7 +5268,17 @@ category_theory.sites.induced_topology:
 category_theory.sites.left_exact:
   ported: false
 category_theory.sites.limits:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Sites/Limits.lean
+  mathlib4_pr: 3463
   ported: false
+  source:
+    commit: 94b2c2cba7d64557ac30df4df8a25e9bdfa50911
+    repo: leanprover-community/mathlib
 category_theory.sites.plus:
   mathlib4_file: Mathlib/CategoryTheory/Sites/Plus.lean
   mathlib4_pr: 3352
