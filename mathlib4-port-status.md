@@ -2047,7 +2047,7 @@ linear_algebra.free_module.basic: Yes mathlib4#3317 4e7e7009099d4a88a750de710909
 linear_algebra.free_module.determinant: 'No'
 linear_algebra.free_module.finite.basic: Yes mathlib4#3364 59628387770d82eb6f6dd7b7107308aa2509ec95
 linear_algebra.free_module.finite.matrix: 'No'
-linear_algebra.free_module.finite.rank: 'No mathlib4#3455 e95e4f92c8f8da3c7f693c3ec948bcf9b6683f51
+linear_algebra.free_module.finite.rank: 'Yes mathlib4#3455 e95e4f92c8f8da3c7f693c3ec948bcf9b6683f51
   Please wait for mathlib3#18811
 
   '
