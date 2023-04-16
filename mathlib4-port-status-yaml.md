@@ -5327,7 +5327,17 @@ category_theory.sites.surjective:
 category_theory.sites.types:
   ported: false
 category_theory.sites.whiskering:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Sites/Whiskering.lean
+  mathlib4_pr: 3461
   ported: false
+  source:
+    commit: 9f9015c645d85695581237cc761981036be8bd37
+    repo: leanprover-community/mathlib
 category_theory.skeletal:
   mathlib4_file: Mathlib/CategoryTheory/Skeletal.lean
   mathlib4_pr: 2432
