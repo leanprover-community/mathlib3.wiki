@@ -2352,6 +2352,9 @@ algebra.ring.units:
     commit: 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
     repo: leanprover-community/mathlib
 algebra.ring_quot:
+  labels:
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Algebra/RingQuot.lean
   mathlib4_pr: 3383
   ported: false
@@ -6009,6 +6012,8 @@ control.bitraversable.instances:
   ported: false
 control.bitraversable.lemmas:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Control/Bitraversable/Lemmas.lean
