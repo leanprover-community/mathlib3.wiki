@@ -13130,16 +13130,9 @@ ring_theory.finite_type:
 ring_theory.finiteness:
   mathlib4_file: Mathlib/RingTheory/Finiteness.lean
   mathlib4_pr: 2811
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3456
   ported: true
   source:
-    commit: 039ef89bef6e58b32b62898dd48e9d1a4312bb65
+    commit: e95e4f92c8f8da3c7f693c3ec948bcf9b6683f51
     repo: leanprover-community/mathlib
 ring_theory.fintype:
   mathlib4_file: Mathlib/RingTheory/Fintype.lean
@@ -14622,6 +14615,9 @@ topology.homotopy.equiv:
 topology.homotopy.homotopy_group:
   ported: false
 topology.homotopy.path:
+  labels:
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Topology/Homotopy/Path.lean
   mathlib4_pr: 3186
   ported: false

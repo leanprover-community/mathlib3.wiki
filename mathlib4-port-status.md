@@ -2581,7 +2581,7 @@ ring_theory.euclidean_domain: Yes mathlib4#3017 70fd9563a21e7b963887c9360bd29b23
 ring_theory.filtration: 'No'
 ring_theory.finite_presentation: No mathlib4#3316 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 ring_theory.finite_type: Yes mathlib4#3241 bb168510ef455e9280a152e7f31673cabd3d7496
-ring_theory.finiteness: Yes mathlib4#2811 039ef89bef6e58b32b62898dd48e9d1a4312bb65
+ring_theory.finiteness: Yes mathlib4#2811 e95e4f92c8f8da3c7f693c3ec948bcf9b6683f51
 ring_theory.fintype: Yes mathlib4#1712 1126441d6bccf98c81214a0780c73d499f6721fe
 ring_theory.flat: Yes mathlib4#3009 62c0a4ef1441edb463095ea02a06e87f3dfe135c
 ring_theory.fractional_ideal: 'No'
