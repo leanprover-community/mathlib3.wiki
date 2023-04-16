@@ -10783,7 +10783,19 @@ linear_algebra.free_module.finite.rank:
     message: 'Please wait for mathlib3#18811
 
       '
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/FreeModule/Finite/Rank.lean
+  mathlib4_pr: 3455
   ported: false
+  source:
+    commit: e95e4f92c8f8da3c7f693c3ec948bcf9b6683f51
+    repo: leanprover-community/mathlib
 linear_algebra.free_module.ideal_quotient:
   ported: false
 linear_algebra.free_module.pid:
