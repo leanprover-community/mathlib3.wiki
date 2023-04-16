@@ -13334,8 +13334,8 @@ ring_theory.localization.fraction_ring:
     repo: leanprover-community/mathlib
 ring_theory.localization.ideal:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Localization/Ideal.lean
