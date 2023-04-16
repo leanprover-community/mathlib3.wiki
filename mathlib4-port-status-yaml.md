@@ -3193,7 +3193,12 @@ analysis.normed.group.pointwise:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.normed.group.quotient:
+  mathlib4_file: Mathlib/Analysis/Normed/Group/Quotient.lean
+  mathlib4_pr: 3457
   ported: false
+  source:
+    commit: 2196ab363eb097c008d4497125e0dde23fb36db2
+    repo: leanprover-community/mathlib
 analysis.normed.group.seminorm:
   mathlib4_file: Mathlib/Analysis/Normed/Group/Seminorm.lean
   mathlib4_pr: 2400
@@ -9704,6 +9709,8 @@ deprecated.subring:
     repo: leanprover-community/mathlib
 dynamics.circle.rotation_number.translation_number:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean
@@ -14794,8 +14801,8 @@ topology.metric_space.cau_seq_filter:
     repo: leanprover-community/mathlib
 topology.metric_space.closeds:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/MetricSpace/Closeds.lean
