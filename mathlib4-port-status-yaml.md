@@ -1212,6 +1212,8 @@ algebra.homology.functor:
   ported: false
 algebra.homology.homological_complex:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Homology/HomologicalComplex.lean
@@ -2564,6 +2566,8 @@ algebraic_geometry.structure_sheaf:
   ported: false
 algebraic_topology.Moore_complex:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicTopology/MooreComplex.lean
@@ -5363,6 +5367,8 @@ category_theory.structured_arrow:
     repo: leanprover-community/mathlib
 category_theory.subobject.basic:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Subobject/Basic.lean
@@ -5375,6 +5381,8 @@ category_theory.subobject.comma:
   ported: false
 category_theory.subobject.factor_thru:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Subobject/FactorThru.lean
@@ -5385,6 +5393,8 @@ category_theory.subobject.factor_thru:
     repo: leanprover-community/mathlib
 category_theory.subobject.lattice:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Subobject/Lattice.lean
@@ -5395,6 +5405,8 @@ category_theory.subobject.lattice:
     repo: leanprover-community/mathlib
 category_theory.subobject.limits:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Subobject/Limits.lean
@@ -5414,6 +5426,8 @@ category_theory.subobject.types:
   ported: false
 category_theory.subobject.well_powered:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Subobject/WellPowered.lean
