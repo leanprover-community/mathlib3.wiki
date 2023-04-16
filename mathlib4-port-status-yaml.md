@@ -6008,7 +6008,15 @@ control.bitraversable.basic:
 control.bitraversable.instances:
   ported: false
 control.bitraversable.lemmas:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Control/Bitraversable/Lemmas.lean
+  mathlib4_pr: 3460
   ported: false
+  source:
+    commit: 58581d0fe523063f5651df0619be2bf65012a94a
+    repo: leanprover-community/mathlib
 control.equiv_functor:
   mathlib4_file: Mathlib/Control/EquivFunctor.lean
   mathlib4_pr: 649

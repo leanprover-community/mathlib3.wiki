@@ -1248,7 +1248,7 @@ control.basic: Yes mathlib4#588 08aeb33b5b693fb1392a7568ae2c0b253516535e
 control.bifunctor: Yes mathlib4#2439 dc1525fb3ef6eb4348fb1749c302d8abc303d34a
 control.bitraversable.basic: Yes mathlib4#2804 6f1d45dcccf674593073ee4e54da10ba35aedbc0
 control.bitraversable.instances: 'No'
-control.bitraversable.lemmas: 'No'
+control.bitraversable.lemmas: No mathlib4#3460 58581d0fe523063f5651df0619be2bf65012a94a
 control.equiv_functor: Yes mathlib4#649 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 control.equiv_functor.instances: Yes mathlib4#1613 9003f28797c0664a49e4179487267c494477d853
 control.fix: Yes mathlib4#1194 207cfac9fcd06138865b5d04f7091e46d9320432
