@@ -6118,8 +6118,8 @@ control.traversable.basic:
     repo: leanprover-community/mathlib
 control.traversable.derive:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: c5c5c5
+    name: please-adopt
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Control/Traversable/Derive.lean
