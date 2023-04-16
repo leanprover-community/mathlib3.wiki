@@ -13099,6 +13099,13 @@ ring_theory.finite_type:
 ring_theory.finiteness:
   mathlib4_file: Mathlib/RingTheory/Finiteness.lean
   mathlib4_pr: 2811
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3456
   ported: true
   source:
     commit: 039ef89bef6e58b32b62898dd48e9d1a4312bb65
