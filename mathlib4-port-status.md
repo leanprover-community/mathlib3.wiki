@@ -253,7 +253,7 @@ algebra.homology.homological_complex: No mathlib4#3451 88bca0ce5d22ebfd9e73e682e
 algebra.homology.homology: 'No'
 algebra.homology.homotopy: 'No'
 algebra.homology.homotopy_category: 'No'
-algebra.homology.image_to_kernel: 'No'
+algebra.homology.image_to_kernel: No mathlib4#3459 618ea3d5c99240cd7000d8376924906a148bf9ff
 algebra.homology.opposite: 'No'
 algebra.homology.quasi_iso: 'No'
 algebra.homology.short_exact.abelian: 'No'

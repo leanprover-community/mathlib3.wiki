@@ -1229,7 +1229,17 @@ algebra.homology.homotopy:
 algebra.homology.homotopy_category:
   ported: false
 algebra.homology.image_to_kernel:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Homology/ImageToKernel.lean
+  mathlib4_pr: 3459
   ported: false
+  source:
+    commit: 618ea3d5c99240cd7000d8376924906a148bf9ff
+    repo: leanprover-community/mathlib
 algebra.homology.opposite:
   ported: false
 algebra.homology.quasi_iso:
@@ -6074,6 +6084,8 @@ control.traversable.derive:
   labels:
   - color: f9d0c4
     name: awaiting-author
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Control/Traversable/Derive.lean
   mathlib4_pr: 3118
   ported: false
@@ -9542,6 +9554,8 @@ data.sym.card:
   labels:
   - color: f9d0c4
     name: awaiting-author
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Data/Sym/Card.lean
   mathlib4_pr: 3109
   ported: false
@@ -9610,6 +9624,8 @@ data.vector3:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 33DBEC
+    name: meta
   mathlib4_file: Mathlib/Data/Vector3.lean
   mathlib4_pr: 1204
   ported: false
@@ -13116,8 +13132,8 @@ ring_theory.finiteness:
   mathlib4_pr: 2811
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3456
@@ -13295,6 +13311,9 @@ ring_theory.localization.integer:
 ring_theory.localization.integral:
   ported: false
 ring_theory.localization.inv_submonoid:
+  labels:
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Localization/InvSubmonoid.lean
   mathlib4_pr: 3384
   ported: false
@@ -14993,6 +15012,8 @@ topology.order.hom.esakia:
   labels:
   - color: f9d0c4
     name: awaiting-author
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Topology/Order/Hom/Esakia.lean
   mathlib4_pr: 3108
   ported: false
