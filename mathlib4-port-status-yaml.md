@@ -14178,7 +14178,17 @@ topology.algebra.mul_action:
 topology.algebra.nonarchimedean.adic_topology:
   ported: false
 topology.algebra.nonarchimedean.bases:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Algebra/Nonarchimedean/Bases.lean
+  mathlib4_pr: 3476
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.algebra.nonarchimedean.basic:
   mathlib4_file: Mathlib/Topology/Algebra/Nonarchimedean/Basic.lean
   mathlib4_pr: 2958
