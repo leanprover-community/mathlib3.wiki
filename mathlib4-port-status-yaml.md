@@ -2758,8 +2758,6 @@ analysis.box_integral.partition.basic:
     name: WIP
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/BoxIntegral/Partition/Basic.lean
   mathlib4_pr: 3438
   ported: false
@@ -11773,12 +11771,10 @@ model_theory.satisfiability:
   ported: false
 model_theory.semantics:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/ModelTheory/Semantics.lean
   mathlib4_pr: 3196
   ported: false
