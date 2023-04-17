@@ -12015,7 +12015,12 @@ number_theory.padics.ring_homs:
 number_theory.pell:
   ported: false
 number_theory.pell_matiyasevic:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/PellMatiyasevic.lean
+  mathlib4_pr: 3083
+  ported: true
+  source:
+    commit: 795b501869b9fa7aa716d5fdadd00c03f983a605
+    repo: leanprover-community/mathlib
 number_theory.prime_counting:
   ported: false
 number_theory.primes_congruent_one:
