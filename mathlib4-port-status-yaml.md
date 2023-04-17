@@ -12009,10 +12009,10 @@ number_theory.pell:
   ported: false
 number_theory.pell_matiyasevic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/PellMatiyasevic.lean
   mathlib4_pr: 3083
   ported: false
