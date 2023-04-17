@@ -2586,6 +2586,8 @@ algebraic_topology.Moore_complex:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/AlgebraicTopology/MooreComplex.lean
   mathlib4_pr: 3467
   ported: false
