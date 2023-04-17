@@ -2922,10 +2922,10 @@ analysis.convex.contractible:
   ported: false
 analysis.convex.exposed:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Convex/Exposed.lean
   mathlib4_pr: 3453
   ported: false
