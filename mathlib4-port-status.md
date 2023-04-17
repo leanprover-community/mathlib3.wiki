@@ -782,7 +782,7 @@ analysis.special_functions.log.deriv: 'No'
 analysis.special_functions.log.monotone: 'No'
 analysis.special_functions.non_integrable: 'No'
 analysis.special_functions.polar_coord: 'No'
-analysis.special_functions.polynomials: 'No'
+analysis.special_functions.polynomials: No mathlib4#3478 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.special_functions.pow: 'No'
 analysis.special_functions.pow_deriv: 'No'
 analysis.special_functions.sqrt: 'No'

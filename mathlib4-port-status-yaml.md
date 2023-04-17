@@ -3471,7 +3471,15 @@ analysis.special_functions.non_integrable:
 analysis.special_functions.polar_coord:
   ported: false
 analysis.special_functions.polynomials:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Polynomials.lean
+  mathlib4_pr: 3478
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.special_functions.pow:
   ported: false
 analysis.special_functions.pow_deriv:
@@ -8846,8 +8854,8 @@ data.qpf.multivariate.constructions.sigma:
     repo: leanprover-community/mathlib
 data.qpf.univariate.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/QPF/Univariate/Basic.lean
@@ -13865,8 +13873,8 @@ set_theory.ordinal.cantor_normal_form:
   mathlib4_pr: 2471
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: f9d0c4
+      name: awaiting-author
     - color: D4C5F9
       name: mathlib3-pair
     num: 3189
