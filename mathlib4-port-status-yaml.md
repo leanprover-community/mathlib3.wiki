@@ -8875,7 +8875,7 @@ data.qpf.univariate.basic:
     name: WIP
   - color: 006B75
     name: mathlib-port
-  mathlib4_file: Mathlib/Data/Qpf/Univariate/Basic.lean
+  mathlib4_file: Mathlib/Data/QPF/Univariate/Basic.lean
   mathlib4_pr: 3470
   ported: false
   source:
