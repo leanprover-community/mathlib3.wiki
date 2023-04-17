@@ -14835,6 +14835,8 @@ topology.metric_space.basic:
   source:
     commit: 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
     repo: leanprover-community/mathlib
+topology.metric_space.cantor_scheme:
+  ported: false
 topology.metric_space.cau_seq_filter:
   mathlib4_file: Mathlib/Topology/MetricSpace/CauSeqFilter.lean
   mathlib4_pr: 2852
