@@ -5411,16 +5411,9 @@ category_theory.subobject.lattice:
     commit: 024a4231815538ac739f52d08dd20a55da0d6b23
     repo: leanprover-community/mathlib
 category_theory.subobject.limits:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Subobject/Limits.lean
-  mathlib4_pr: 3468
-  ported: false
+  mathlib4_pr: 3450
+  ported: true
   source:
     commit: 956af7c76589f444f2e1313911bad16366ea476d
     repo: leanprover-community/mathlib
