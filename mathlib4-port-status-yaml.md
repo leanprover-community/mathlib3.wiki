@@ -2571,8 +2571,6 @@ algebraic_geometry.structure_sheaf:
   ported: false
 algebraic_topology.Moore_complex:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicTopology/MooreComplex.lean
