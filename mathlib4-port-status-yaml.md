@@ -2699,7 +2699,12 @@ analysis.analytic.radius_liminf:
 analysis.analytic.uniqueness:
   ported: false
 analysis.asymptotics.asymptotic_equivalent:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Asymptotics/AsymptoticEquivalent.lean
+  mathlib4_pr: 3417
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.asymptotics.asymptotics:
   mathlib4_file: Mathlib/Analysis/Asymptotics/Asymptotics.lean
   mathlib4_pr: 3393
@@ -10113,10 +10118,10 @@ group_theory.free_abelian_group:
     repo: leanprover-community/mathlib
 group_theory.free_abelian_group_finsupp:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/GroupTheory/FreeAbelianGroupFinsupp.lean
   mathlib4_pr: 3441
   ported: false
@@ -10781,7 +10786,7 @@ linear_algebra.dimension:
   mathlib4_pr: 3354
   ported: true
   source:
-    commit: b5b5dd5a47b5744260e2c9185013075ce9dadccd
+    commit: 47a5f8186becdbc826190ced4312f8199f9db6a5
     repo: leanprover-community/mathlib
 linear_algebra.direct_sum.finsupp:
   mathlib4_file: Mathlib/LinearAlgebra/DirectSum/Finsupp.lean
@@ -14874,7 +14879,12 @@ topology.metric_space.antilipschitz:
     commit: 97f079b7e89566de3a1143f887713667328c38ba
     repo: leanprover-community/mathlib
 topology.metric_space.baire:
-  ported: false
+  mathlib4_file: Mathlib/Topology/MetricSpace/Baire.lean
+  mathlib4_pr: 3315
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.metric_space.basic:
   mathlib4_file: Mathlib/Topology/MetricSpace/Basic.lean
   mathlib4_pr: 2425
