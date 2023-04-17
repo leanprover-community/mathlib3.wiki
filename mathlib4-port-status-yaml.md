@@ -2571,6 +2571,8 @@ algebraic_geometry.structure_sheaf:
   ported: false
 algebraic_topology.Moore_complex:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicTopology/MooreComplex.lean
@@ -7617,6 +7619,8 @@ data.matrix.notation:
   comment:
     message: Needs the ToLevel construction in mathlib4#3215
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
