@@ -3372,14 +3372,9 @@ analysis.normed_space.operator_norm:
 analysis.normed_space.pi_Lp:
   ported: false
 analysis.normed_space.pointwise:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/Pointwise.lean
   mathlib4_pr: 3479
-  ported: false
+  ported: true
   source:
     commit: 832a8ba8f10f11fea99367c469ff802e69a5b8ec
     repo: leanprover-community/mathlib
@@ -13344,8 +13339,8 @@ ring_theory.localization.fraction_ring:
     repo: leanprover-community/mathlib
 ring_theory.localization.ideal:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Localization/Ideal.lean

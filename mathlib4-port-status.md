@@ -740,7 +740,7 @@ analysis.normed_space.mazur_ulam: 'No'
 analysis.normed_space.multilinear: 'No'
 analysis.normed_space.operator_norm: 'No'
 analysis.normed_space.pi_Lp: 'No'
-analysis.normed_space.pointwise: No mathlib4#3479 832a8ba8f10f11fea99367c469ff802e69a5b8ec
+analysis.normed_space.pointwise: Yes mathlib4#3479 832a8ba8f10f11fea99367c469ff802e69a5b8ec
 analysis.normed_space.quaternion_exponential: 'No'
 analysis.normed_space.ray: Yes mathlib4#3392 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 analysis.normed_space.riesz_lemma: Yes mathlib4#3397 f2ce6086713c78a7f880485f7917ea547a215982
