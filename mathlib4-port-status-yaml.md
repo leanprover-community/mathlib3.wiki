@@ -3246,10 +3246,10 @@ analysis.normed_space.M_structure:
     repo: leanprover-community/mathlib
 analysis.normed_space.add_torsor:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/AddTorsor.lean
   mathlib4_pr: 3477
   ported: false
