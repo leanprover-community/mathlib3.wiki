@@ -1152,7 +1152,7 @@ category_theory.subobject.lattice: No mathlib4#3468 024a4231815538ac739f52d08dd2
 category_theory.subobject.limits: No mathlib4#3468 956af7c76589f444f2e1313911bad16366ea476d
 category_theory.subobject.mono_over: Yes mathlib4#3423 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.subobject.types: 'No'
-category_theory.subobject.well_powered: No mathlib4#3468 29b834dfbba4ed1b7950628bbf5e69ab98c15b4c
+category_theory.subobject.well_powered: Yes mathlib4#3446 29b834dfbba4ed1b7950628bbf5e69ab98c15b4c
 category_theory.subterminal: 'No'
 category_theory.sums.associator: Yes mathlib4#2447 590f43db91071eb3134fef935ec9d7cd2a3bd4ce
 category_theory.sums.basic: Yes mathlib4#2246 dc6c365e751e34d100e80fe6e314c3c3e0fd2988

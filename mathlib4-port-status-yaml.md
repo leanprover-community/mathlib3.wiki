@@ -5441,16 +5441,9 @@ category_theory.subobject.mono_over:
 category_theory.subobject.types:
   ported: false
 category_theory.subobject.well_powered:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Subobject/WellPowered.lean
-  mathlib4_pr: 3468
-  ported: false
+  mathlib4_pr: 3446
+  ported: true
   source:
     commit: 29b834dfbba4ed1b7950628bbf5e69ab98c15b4c
     repo: leanprover-community/mathlib
