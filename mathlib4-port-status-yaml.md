@@ -3247,10 +3247,10 @@ analysis.normed.order.upper_lower:
     repo: leanprover-community/mathlib
 analysis.normed.ring.seminorm:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Normed/Ring/Seminorm.lean
   mathlib4_pr: 3211
   ported: false
@@ -12156,10 +12156,10 @@ order.category.CompleteLat:
   ported: false
 order.category.DistLat:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Order/Category/DistLatCat.lean
   mathlib4_pr: 3458
   ported: false
