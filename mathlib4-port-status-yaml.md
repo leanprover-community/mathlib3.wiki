@@ -12015,17 +12015,7 @@ number_theory.padics.ring_homs:
 number_theory.pell:
   ported: false
 number_theory.pell_matiyasevic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/NumberTheory/PellMatiyasevic.lean
-  mathlib4_pr: 3083
   ported: false
-  source:
-    commit: 795b501869b9fa7aa716d5fdadd00c03f983a605
-    repo: leanprover-community/mathlib
 number_theory.prime_counting:
   ported: false
 number_theory.primes_congruent_one:
