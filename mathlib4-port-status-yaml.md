@@ -1221,14 +1221,9 @@ algebra.homology.flip:
 algebra.homology.functor:
   ported: false
 algebra.homology.homological_complex:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Homology/HomologicalComplex.lean
-  mathlib4_pr: 3468
-  ported: false
+  mathlib4_pr: 3451
+  ported: true
   source:
     commit: 88bca0ce5d22ebfd9e73e682e51d60ea13b48347
     repo: leanprover-community/mathlib
