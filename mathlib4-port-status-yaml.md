@@ -1210,6 +1210,8 @@ algebra.homology.exact:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Algebra/Homology/Exact.lean
   mathlib4_pr: 3468
   ported: false
@@ -1244,6 +1246,8 @@ algebra.homology.image_to_kernel:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Algebra/Homology/ImageToKernel.lean
   mathlib4_pr: 3468
   ported: false
@@ -3434,6 +3438,8 @@ analysis.seminorm:
     name: please-adopt
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Seminorm.lean
   mathlib4_pr: 3484
   ported: false
@@ -5390,6 +5396,8 @@ category_theory.subobject.basic:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Subobject/Basic.lean
   mathlib4_pr: 3468
   ported: false
@@ -5404,6 +5412,8 @@ category_theory.subobject.factor_thru:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Subobject/FactorThru.lean
   mathlib4_pr: 3468
   ported: false
@@ -5416,6 +5426,8 @@ category_theory.subobject.lattice:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Subobject/Lattice.lean
   mathlib4_pr: 3468
   ported: false
@@ -5428,6 +5440,8 @@ category_theory.subobject.limits:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Subobject/Limits.lean
   mathlib4_pr: 3468
   ported: false
@@ -5449,6 +5463,8 @@ category_theory.subobject.well_powered:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Subobject/WellPowered.lean
   mathlib4_pr: 3468
   ported: false
