@@ -537,7 +537,7 @@ analysis.analytic.isolated_zeros: 'No'
 analysis.analytic.linear: 'No'
 analysis.analytic.radius_liminf: 'No'
 analysis.analytic.uniqueness: 'No'
-analysis.asymptotics.asymptotic_equivalent: No mathlib4#3417 f2ce6086713c78a7f880485f7917ea547a215982
+analysis.asymptotics.asymptotic_equivalent: 'No'
 analysis.asymptotics.asymptotics: Yes mathlib4#3393 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.asymptotics.specific_asymptotics: Yes mathlib4#3420 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.asymptotics.superpolynomial_decay: Yes mathlib4#3421 f2ce6086713c78a7f880485f7917ea547a215982
@@ -2910,7 +2910,7 @@ topology.locally_finite: Yes mathlib4#1877 55d771df074d0dd020139ee1cd4b95521422d
 topology.maps: Yes mathlib4#1873 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.metric_space.algebra: Yes mathlib4#2660 14d34b71b6d896b6e5f1ba2ec9124b9cd1f90fca
 topology.metric_space.antilipschitz: Yes mathlib4#2635 97f079b7e89566de3a1143f887713667328c38ba
-topology.metric_space.baire: No mathlib4#3315 f2ce6086713c78a7f880485f7917ea547a215982
+topology.metric_space.baire: 'No'
 topology.metric_space.basic: Yes mathlib4#2425 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
 topology.metric_space.cau_seq_filter: Yes mathlib4#2852 f2ce6086713c78a7f880485f7917ea547a215982
 topology.metric_space.closeds: No mathlib4#3338 f2ce6086713c78a7f880485f7917ea547a215982

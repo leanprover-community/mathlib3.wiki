@@ -2699,17 +2699,7 @@ analysis.analytic.radius_liminf:
 analysis.analytic.uniqueness:
   ported: false
 analysis.asymptotics.asymptotic_equivalent:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Analysis/Asymptotics/AsymptoticEquivalent.lean
-  mathlib4_pr: 3417
   ported: false
-  source:
-    commit: f2ce6086713c78a7f880485f7917ea547a215982
-    repo: leanprover-community/mathlib
 analysis.asymptotics.asymptotics:
   mathlib4_file: Mathlib/Analysis/Asymptotics/Asymptotics.lean
   mathlib4_pr: 3393
@@ -8355,10 +8345,10 @@ data.num.lemmas:
     repo: leanprover-community/mathlib
 data.num.prime:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Num/Prime.lean
   mathlib4_pr: 3386
   ported: false
@@ -10003,10 +9993,10 @@ geometry.manifold.instances.units_of_normed_algebra:
   ported: false
 geometry.manifold.local_invariant_properties:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Geometry/Manifold/LocalInvariantProperties.lean
   mathlib4_pr: 3401
   ported: false
@@ -10789,13 +10779,6 @@ linear_algebra.dfinsupp:
 linear_algebra.dimension:
   mathlib4_file: Mathlib/LinearAlgebra/Dimension.lean
   mathlib4_pr: 3354
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3454
   ported: true
   source:
     commit: b5b5dd5a47b5744260e2c9185013075ce9dadccd
@@ -14891,17 +14874,7 @@ topology.metric_space.antilipschitz:
     commit: 97f079b7e89566de3a1143f887713667328c38ba
     repo: leanprover-community/mathlib
 topology.metric_space.baire:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Topology/MetricSpace/Baire.lean
-  mathlib4_pr: 3315
   ported: false
-  source:
-    commit: f2ce6086713c78a7f880485f7917ea547a215982
-    repo: leanprover-community/mathlib
 topology.metric_space.basic:
   mathlib4_file: Mathlib/Topology/MetricSpace/Basic.lean
   mathlib4_pr: 2425
@@ -14918,10 +14891,10 @@ topology.metric_space.cau_seq_filter:
     repo: leanprover-community/mathlib
 topology.metric_space.closeds:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/MetricSpace/Closeds.lean
   mathlib4_pr: 3338
   ported: false
