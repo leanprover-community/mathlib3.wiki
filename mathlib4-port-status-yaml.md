@@ -1228,8 +1228,10 @@ algebra.homology.homological_complex:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Algebra/Homology/HomologicalComplex.lean
-  mathlib4_pr: 3467
+  mathlib4_pr: 3468
   ported: false
   source:
     commit: 88bca0ce5d22ebfd9e73e682e51d60ea13b48347
@@ -5384,16 +5386,9 @@ category_theory.structured_arrow:
     commit: 8a318021995877a44630c898d0b2bc376fceef3b
     repo: leanprover-community/mathlib
 category_theory.subobject.basic:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Subobject/Basic.lean
-  mathlib4_pr: 3468
-  ported: false
+  mathlib4_pr: 3444
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib

@@ -249,7 +249,7 @@ algebra.homology.differential_object: 'No'
 algebra.homology.exact: No mathlib4#3468 3feb151caefe53df080ca6ca67a0c6685cfd1b82
 algebra.homology.flip: 'No'
 algebra.homology.functor: 'No'
-algebra.homology.homological_complex: No mathlib4#3467 88bca0ce5d22ebfd9e73e682e51d60ea13b48347
+algebra.homology.homological_complex: No mathlib4#3468 88bca0ce5d22ebfd9e73e682e51d60ea13b48347
 algebra.homology.homology: 'No'
 algebra.homology.homotopy: 'No'
 algebra.homology.homotopy_category: 'No'
@@ -1145,7 +1145,7 @@ category_theory.sites.types: 'No'
 category_theory.sites.whiskering: Yes mathlib4#3461 9f9015c645d85695581237cc761981036be8bd37
 category_theory.skeletal: Yes mathlib4#2432 28aa996fc6fb4317f0083c4e6daf79878d81be33
 category_theory.structured_arrow: Yes mathlib4#2486 8a318021995877a44630c898d0b2bc376fceef3b
-category_theory.subobject.basic: No mathlib4#3468 70fd9563a21e7b963887c9360bd29b2393e6225a
+category_theory.subobject.basic: Yes mathlib4#3444 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.subobject.comma: 'No'
 category_theory.subobject.factor_thru: No mathlib4#3468 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.subobject.lattice: No mathlib4#3468 024a4231815538ac739f52d08dd20a55da0d6b23
