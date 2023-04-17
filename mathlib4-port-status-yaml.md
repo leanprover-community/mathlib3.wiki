@@ -3249,14 +3249,9 @@ analysis.normed_space.M_structure:
     commit: d11893b411025250c8e61ff2f12ccbd7ee35ab15
     repo: leanprover-community/mathlib
 analysis.normed_space.add_torsor:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/AddTorsor.lean
   mathlib4_pr: 3477
-  ported: false
+  ported: true
   source:
     commit: 78261225eb5cedc61c5c74ecb44e5b385d13b733
     repo: leanprover-community/mathlib

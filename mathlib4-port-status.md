@@ -705,7 +705,7 @@ analysis.normed.order.lattice: Yes mathlib4#2851 17ef379e997badd73e5eabb4d38f119
 analysis.normed.order.upper_lower: Yes mathlib4#3409 992efbda6f85a5c9074375d3c7cb9764c64d8f72
 analysis.normed.ring.seminorm: Yes mathlib4#3211 7ea604785a41a0681eac70c5a82372493dbefc68
 analysis.normed_space.M_structure: Yes mathlib4#2915 d11893b411025250c8e61ff2f12ccbd7ee35ab15
-analysis.normed_space.add_torsor: No mathlib4#3477 78261225eb5cedc61c5c74ecb44e5b385d13b733
+analysis.normed_space.add_torsor: Yes mathlib4#3477 78261225eb5cedc61c5c74ecb44e5b385d13b733
 analysis.normed_space.add_torsor_bases: 'No'
 analysis.normed_space.affine_isometry: 'No'
 analysis.normed_space.algebra: 'No'
