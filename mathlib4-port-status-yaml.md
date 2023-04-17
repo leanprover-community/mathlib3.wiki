@@ -7650,10 +7650,10 @@ data.matrix.notation:
   comment:
     message: Needs the ToLevel construction in mathlib4#3215
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Data/Matrix/Notation.lean
   mathlib4_pr: 3427
   ported: false
