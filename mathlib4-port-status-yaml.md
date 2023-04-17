@@ -3430,7 +3430,21 @@ analysis.quaternion:
 analysis.schwartz_space:
   ported: false
 analysis.seminorm:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: e899cd
+    name: WIP
+  - color: c5c5c5
+    name: please-adopt
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Seminorm.lean
+  mathlib4_pr: 3484
   ported: false
+  source:
+    commit: 7ebf83ed9c262adbf983ef64d5e8c2ae94b625f4
+    repo: leanprover-community/mathlib
 analysis.special_functions.arsinh:
   ported: false
 analysis.special_functions.bernstein:
