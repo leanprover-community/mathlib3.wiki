@@ -495,7 +495,7 @@ algebraic_geometry.ringed_space: 'No'
 algebraic_geometry.sheafed_space: 'No'
 algebraic_geometry.stalks: 'No'
 algebraic_geometry.structure_sheaf: 'No'
-algebraic_topology.Moore_complex: No mathlib4#3467 0bd2ea37bcba5769e14866170f251c9bc64e35d7
+algebraic_topology.Moore_complex: Yes mathlib4#3467 0bd2ea37bcba5769e14866170f251c9bc64e35d7
 algebraic_topology.alternating_face_map_complex: 'No'
 algebraic_topology.cech_nerve: 'No'
 algebraic_topology.dold_kan.compatibility: Yes mathlib4#3188 160f568dcf772b2477791c844fc605f2f91f73d1
@@ -2738,7 +2738,7 @@ set_theory.game.state: 'No'
 set_theory.lists: Yes mathlib4#1575 497d1e06409995dd8ec95301fa8d8f3480187f4c
 set_theory.ordinal.arithmetic: Yes mathlib4#2271 e08a42b2dd544cf11eba72e5fc7bf199d4349925
 set_theory.ordinal.basic: Yes mathlib4#2217 8da9e30545433fdd8fe55a0d3da208e5d9263f03
-set_theory.ordinal.cantor_normal_form: Yes mathlib4#2471 f1e061e3caef3022f0daa99d670ecf2c30e0b5c6
+set_theory.ordinal.cantor_normal_form: Yes mathlib4#2471 991ff3b5269848f6dd942ae8e9dd3c946035dc8b
 set_theory.ordinal.exponential: Yes mathlib4#2330 b67044ba53af18680e1dd246861d9584e968495d
 set_theory.ordinal.fixed_point: Yes mathlib4#2416 0dd4319a17376eda5763cd0a7e0d35bbaaa50e83
 set_theory.ordinal.natural_ops: Yes mathlib4#2353 740acc0e6f9adf4423f92a485d0456fc271482da

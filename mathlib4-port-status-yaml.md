@@ -2563,14 +2563,9 @@ algebraic_geometry.stalks:
 algebraic_geometry.structure_sheaf:
   ported: false
 algebraic_topology.Moore_complex:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicTopology/MooreComplex.lean
   mathlib4_pr: 3467
-  ported: false
+  ported: true
   source:
     commit: 0bd2ea37bcba5769e14866170f251c9bc64e35d7
     repo: leanprover-community/mathlib
@@ -13824,16 +13819,9 @@ set_theory.ordinal.basic:
 set_theory.ordinal.cantor_normal_form:
   mathlib4_file: Mathlib/SetTheory/Ordinal/CantorNormalForm.lean
   mathlib4_pr: 2471
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3189
   ported: true
   source:
-    commit: f1e061e3caef3022f0daa99d670ecf2c30e0b5c6
+    commit: 991ff3b5269848f6dd942ae8e9dd3c946035dc8b
     repo: leanprover-community/mathlib
 set_theory.ordinal.exponential:
   mathlib4_file: Mathlib/SetTheory/Ordinal/Exponential.lean
