@@ -2741,10 +2741,10 @@ analysis.box_integral.box.basic:
     repo: leanprover-community/mathlib
 analysis.box_integral.box.subbox_induction:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/BoxIntegral/Box/SubboxInduction.lean
   mathlib4_pr: 3440
   ported: false
@@ -8693,8 +8693,8 @@ data.polynomial.mirror:
     repo: leanprover-community/mathlib
 data.polynomial.module:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Polynomial/Module.lean
