@@ -5397,16 +5397,9 @@ category_theory.subobject.basic:
 category_theory.subobject.comma:
   ported: false
 category_theory.subobject.factor_thru:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Subobject/FactorThru.lean
-  mathlib4_pr: 3468
-  ported: false
+  mathlib4_pr: 3445
+  ported: true
   source:
     commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
     repo: leanprover-community/mathlib

@@ -1147,7 +1147,7 @@ category_theory.skeletal: Yes mathlib4#2432 28aa996fc6fb4317f0083c4e6daf79878d81
 category_theory.structured_arrow: Yes mathlib4#2486 8a318021995877a44630c898d0b2bc376fceef3b
 category_theory.subobject.basic: Yes mathlib4#3444 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.subobject.comma: 'No'
-category_theory.subobject.factor_thru: No mathlib4#3468 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
+category_theory.subobject.factor_thru: Yes mathlib4#3445 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.subobject.lattice: No mathlib4#3468 024a4231815538ac739f52d08dd20a55da0d6b23
 category_theory.subobject.limits: No mathlib4#3468 956af7c76589f444f2e1313911bad16366ea476d
 category_theory.subobject.mono_over: Yes mathlib4#3423 70fd9563a21e7b963887c9360bd29b2393e6225a
