@@ -10102,14 +10102,9 @@ group_theory.free_abelian_group:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
 group_theory.free_abelian_group_finsupp:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/GroupTheory/FreeAbelianGroupFinsupp.lean
   mathlib4_pr: 3441
-  ported: false
+  ported: true
   source:
     commit: 47b51515e69f59bca5cf34ef456e6000fe205a69
     repo: leanprover-community/mathlib
