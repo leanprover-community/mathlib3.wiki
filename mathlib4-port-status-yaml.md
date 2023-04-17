@@ -7619,8 +7619,6 @@ data.matrix.notation:
   comment:
     message: Needs the ToLevel construction in mathlib4#3215
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
