@@ -1600,7 +1600,7 @@ data.nat.with_bot: Yes mathlib4#1255 966e0cf0685c9cedf8a3283ac69eef4d5f2eaca2
 data.num.basic: Yes mathlib4#607 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.num.bitwise: Yes mathlib4#1919 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.num.lemmas: Yes mathlib4#2784 2196ab363eb097c008d4497125e0dde23fb36db2
-data.num.prime: No mathlib4#3386 58581d0fe523063f5651df0619be2bf65012a94a
+data.num.prime: Yes mathlib4#3386 58581d0fe523063f5651df0619be2bf65012a94a
 data.opposite: Yes mathlib4#650 99e8971dc62f1f7ecf693d75e75fbbabd55849de
 data.option.basic: Yes mathlib4#137 f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
 data.option.defs: Yes mathlib4#137 c4658a649d216f57e99621708b09dcb3dcccbd23
@@ -1811,7 +1811,7 @@ deprecated.subfield: Yes mathlib4#2410 bd9851ca476957ea4549eb19b40e7b5ade9428cc
 deprecated.subgroup: Yes mathlib4#1876 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 deprecated.submonoid: Yes mathlib4#1666 509de852e1de55e1efa8eacfa11df0823f26f226
 deprecated.subring: Yes mathlib4#2355 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
-dynamics.circle.rotation_number.translation_number: No mathlib4#3433 f2ce6086713c78a7f880485f7917ea547a215982
+dynamics.circle.rotation_number.translation_number: Yes mathlib4#3433 f2ce6086713c78a7f880485f7917ea547a215982
 dynamics.ergodic.add_circle: 'No'
 dynamics.ergodic.conservative: 'No'
 dynamics.ergodic.ergodic: 'No'
@@ -1888,7 +1888,7 @@ geometry.manifold.diffeomorph: 'No'
 geometry.manifold.instances.real: 'No'
 geometry.manifold.instances.sphere: 'No'
 geometry.manifold.instances.units_of_normed_algebra: 'No'
-geometry.manifold.local_invariant_properties: No mathlib4#3401 be2c24f56783935652cefffb4bfca7e4b25d167e
+geometry.manifold.local_invariant_properties: Yes mathlib4#3401 be2c24f56783935652cefffb4bfca7e4b25d167e
 geometry.manifold.metrizable: 'No'
 geometry.manifold.mfderiv: 'No'
 geometry.manifold.partition_of_unity: 'No'
@@ -2913,7 +2913,7 @@ topology.metric_space.antilipschitz: Yes mathlib4#2635 97f079b7e89566de3a1143f88
 topology.metric_space.baire: Yes mathlib4#3315 f2ce6086713c78a7f880485f7917ea547a215982
 topology.metric_space.basic: Yes mathlib4#2425 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
 topology.metric_space.cau_seq_filter: Yes mathlib4#2852 f2ce6086713c78a7f880485f7917ea547a215982
-topology.metric_space.closeds: No mathlib4#3338 f2ce6086713c78a7f880485f7917ea547a215982
+topology.metric_space.closeds: Yes mathlib4#3338 f2ce6086713c78a7f880485f7917ea547a215982
 topology.metric_space.completion: Yes mathlib4#2756 f2ce6086713c78a7f880485f7917ea547a215982
 topology.metric_space.contracting: Yes mathlib4#3323 f2ce6086713c78a7f880485f7917ea547a215982
 topology.metric_space.emetric_paracompact: Yes mathlib4#2599 57ac39bd365c2f80589a700f9fbb664d3a1a30c2

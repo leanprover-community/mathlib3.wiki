@@ -8349,14 +8349,9 @@ data.num.lemmas:
     commit: 2196ab363eb097c008d4497125e0dde23fb36db2
     repo: leanprover-community/mathlib
 data.num.prime:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Num/Prime.lean
   mathlib4_pr: 3386
-  ported: false
+  ported: true
   source:
     commit: 58581d0fe523063f5651df0619be2bf65012a94a
     repo: leanprover-community/mathlib
@@ -9778,14 +9773,9 @@ deprecated.subring:
     commit: 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
     repo: leanprover-community/mathlib
 dynamics.circle.rotation_number.translation_number:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean
   mathlib4_pr: 3433
-  ported: false
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
@@ -9997,14 +9987,9 @@ geometry.manifold.instances.sphere:
 geometry.manifold.instances.units_of_normed_algebra:
   ported: false
 geometry.manifold.local_invariant_properties:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Geometry/Manifold/LocalInvariantProperties.lean
   mathlib4_pr: 3401
-  ported: false
+  ported: true
   source:
     commit: be2c24f56783935652cefffb4bfca7e4b25d167e
     repo: leanprover-community/mathlib
@@ -10818,6 +10803,8 @@ linear_algebra.finite_dimensional:
     name: help-wanted
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: c5c5c5
     name: please-adopt
   - color: 006B75
@@ -14900,14 +14887,9 @@ topology.metric_space.cau_seq_filter:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 topology.metric_space.closeds:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/MetricSpace/Closeds.lean
   mathlib4_pr: 3338
-  ported: false
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
