@@ -2293,7 +2293,7 @@ model_theory.satisfiability: 'No'
 model_theory.semantics: No mathlib4#3196 d565b3df44619c1498326936be16f1a935df0728
 model_theory.skolem: 'No'
 model_theory.substructures: 'No'
-model_theory.syntax: No mathlib4#3196 d565b3df44619c1498326936be16f1a935df0728
+model_theory.syntax: Yes mathlib4#3195 d565b3df44619c1498326936be16f1a935df0728
 model_theory.types: 'No'
 model_theory.ultraproducts: 'No'
 number_theory.ADE_inequality: Yes mathlib4#2155 0a0ec35061ed9960bf0e7ffb0335f44447b58977

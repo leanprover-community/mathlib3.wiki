@@ -11792,16 +11792,9 @@ model_theory.skolem:
 model_theory.substructures:
   ported: false
 model_theory.syntax:
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/ModelTheory/Syntax.lean
-  mathlib4_pr: 3196
-  ported: false
+  mathlib4_pr: 3195
+  ported: true
   source:
     commit: d565b3df44619c1498326936be16f1a935df0728
     repo: leanprover-community/mathlib
