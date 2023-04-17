@@ -3491,10 +3491,10 @@ analysis.special_functions.polar_coord:
   ported: false
 analysis.special_functions.polynomials:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Polynomials.lean
   mathlib4_pr: 3478
   ported: false
@@ -14170,10 +14170,10 @@ topology.algebra.nonarchimedean.adic_topology:
   ported: false
 topology.algebra.nonarchimedean.bases:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Algebra/Nonarchimedean/Bases.lean
   mathlib4_pr: 3476
   ported: false
