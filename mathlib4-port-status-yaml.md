@@ -2670,10 +2670,10 @@ algebraic_topology.split_simplicial_object:
     repo: leanprover-community/mathlib
 algebraic_topology.topological_simplex:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicTopology/TopologicalSimplex.lean
   mathlib4_pr: 3437
   ported: false
@@ -5351,10 +5351,10 @@ category_theory.sites.types:
   ported: false
 category_theory.sites.whiskering:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Sites/Whiskering.lean
   mathlib4_pr: 3461
   ported: false
