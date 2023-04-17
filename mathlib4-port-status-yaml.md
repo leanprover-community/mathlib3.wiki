@@ -5280,7 +5280,7 @@ category_theory.sites.limits:
   mathlib4_pr: 3463
   ported: false
   source:
-    commit: 94b2c2cba7d64557ac30df4df8a25e9bdfa50911
+    commit: 95e83ced9542828815f53a1096a4d373c1b08a77
     repo: leanprover-community/mathlib
 category_theory.sites.plus:
   mathlib4_file: Mathlib/CategoryTheory/Sites/Plus.lean
