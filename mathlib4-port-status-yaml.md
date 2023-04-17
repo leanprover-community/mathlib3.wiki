@@ -1767,8 +1767,8 @@ algebra.order.hom.basic:
   mathlib4_pr: 627
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: f9d0c4
+      name: awaiting-author
     - color: D4C5F9
       name: mathlib3-pair
     num: 3449
@@ -3158,14 +3158,9 @@ analysis.normed.group.SemiNormedGroup.kernels:
 analysis.normed.group.add_circle:
   ported: false
 analysis.normed.group.add_torsor:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Normed/Group/AddTorsor.lean
   mathlib4_pr: 3063
-  ported: false
+  ported: true
   source:
     commit: 832a8ba8f10f11fea99367c469ff802e69a5b8ec
     repo: leanprover-community/mathlib
@@ -8871,8 +8866,8 @@ data.qpf.multivariate.constructions.sigma:
     repo: leanprover-community/mathlib
 data.qpf.univariate.basic:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/QPF/Univariate/Basic.lean
@@ -9789,10 +9784,10 @@ deprecated.subring:
     repo: leanprover-community/mathlib
 dynamics.circle.rotation_number.translation_number:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean
   mathlib4_pr: 3433
   ported: false
@@ -14897,10 +14892,10 @@ topology.metric_space.antilipschitz:
     repo: leanprover-community/mathlib
 topology.metric_space.baire:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/MetricSpace/Baire.lean
   mathlib4_pr: 3315
   ported: false
