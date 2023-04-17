@@ -527,7 +527,7 @@ algebraic_topology.simplex_category: Yes mathlib4#3286 e8ac6315bcfcbaf2d19a04671
 algebraic_topology.simplicial_object: Yes mathlib4#3302 5ed51dc37c6b891b79314ee11a50adc2b1df6fd6
 algebraic_topology.simplicial_set: 'No'
 algebraic_topology.split_simplicial_object: Yes mathlib4#3432 dd1f8496baa505636a82748e6b652165ea888733
-algebraic_topology.topological_simplex: No mathlib4#3437 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
+algebraic_topology.topological_simplex: Yes mathlib4#3437 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
 analysis.ODE.gronwall: 'No'
 analysis.ODE.picard_lindelof: 'No'
 analysis.analytic.basic: 'No'
@@ -618,7 +618,7 @@ analysis.convex.combination: 'No'
 analysis.convex.complex: 'No'
 analysis.convex.cone.basic: 'No'
 analysis.convex.contractible: 'No'
-analysis.convex.exposed: No mathlib4#3453 48024901a8e2a462363650c50d62248a77cbcab3
+analysis.convex.exposed: Yes mathlib4#3453 48024901a8e2a462363650c50d62248a77cbcab3
 analysis.convex.extrema: Yes mathlib4#3375 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.convex.extreme: Yes mathlib4#3167 c5773405394e073885e2a144c9ca14637e8eb963
 analysis.convex.function: Yes mathlib4#3152 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
@@ -703,9 +703,9 @@ analysis.normed.group.seminorm: Yes mathlib4#2400 28aa996fc6fb4317f0083c4e6daf79
 analysis.normed.order.basic: Yes mathlib4#3391 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.normed.order.lattice: Yes mathlib4#2851 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 analysis.normed.order.upper_lower: Yes mathlib4#3409 992efbda6f85a5c9074375d3c7cb9764c64d8f72
-analysis.normed.ring.seminorm: No mathlib4#3211 7ea604785a41a0681eac70c5a82372493dbefc68
+analysis.normed.ring.seminorm: Yes mathlib4#3211 7ea604785a41a0681eac70c5a82372493dbefc68
 analysis.normed_space.M_structure: Yes mathlib4#2915 d11893b411025250c8e61ff2f12ccbd7ee35ab15
-analysis.normed_space.add_torsor: 'No'
+analysis.normed_space.add_torsor: No mathlib4#3477 78261225eb5cedc61c5c74ecb44e5b385d13b733
 analysis.normed_space.add_torsor_bases: 'No'
 analysis.normed_space.affine_isometry: 'No'
 analysis.normed_space.algebra: 'No'
@@ -1142,7 +1142,7 @@ category_theory.sites.spaces: Yes mathlib4#3111 b6fa3beb29f035598cf0434d919694c5
 category_theory.sites.subsheaf: 'No'
 category_theory.sites.surjective: 'No'
 category_theory.sites.types: 'No'
-category_theory.sites.whiskering: No mathlib4#3461 9f9015c645d85695581237cc761981036be8bd37
+category_theory.sites.whiskering: Yes mathlib4#3461 9f9015c645d85695581237cc761981036be8bd37
 category_theory.skeletal: Yes mathlib4#2432 28aa996fc6fb4317f0083c4e6daf79878d81be33
 category_theory.structured_arrow: Yes mathlib4#2486 8a318021995877a44630c898d0b2bc376fceef3b
 category_theory.subobject.basic: No mathlib4#3468 70fd9563a21e7b963887c9360bd29b2393e6225a
@@ -2386,7 +2386,7 @@ order.category.BddLat: 'No'
 order.category.BddOrd: 'No'
 order.category.BoolAlg: 'No'
 order.category.CompleteLat: 'No'
-order.category.DistLat: No mathlib4#3458 e8ac6315bcfcbaf2d19a046719c3b553206dac75
+order.category.DistLat: Yes mathlib4#3458 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.FinBoolAlg: 'No'
 order.category.FinPartOrd: 'No'
 order.category.Frm: 'No'

@@ -2669,14 +2669,9 @@ algebraic_topology.split_simplicial_object:
     commit: dd1f8496baa505636a82748e6b652165ea888733
     repo: leanprover-community/mathlib
 algebraic_topology.topological_simplex:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicTopology/TopologicalSimplex.lean
   mathlib4_pr: 3437
-  ported: false
+  ported: true
   source:
     commit: 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
     repo: leanprover-community/mathlib
@@ -2921,14 +2916,9 @@ analysis.convex.cone.basic:
 analysis.convex.contractible:
   ported: false
 analysis.convex.exposed:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Convex/Exposed.lean
   mathlib4_pr: 3453
-  ported: false
+  ported: true
   source:
     commit: 48024901a8e2a462363650c50d62248a77cbcab3
     repo: leanprover-community/mathlib
@@ -3246,14 +3236,9 @@ analysis.normed.order.upper_lower:
     commit: 992efbda6f85a5c9074375d3c7cb9764c64d8f72
     repo: leanprover-community/mathlib
 analysis.normed.ring.seminorm:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Normed/Ring/Seminorm.lean
   mathlib4_pr: 3211
-  ported: false
+  ported: true
   source:
     commit: 7ea604785a41a0681eac70c5a82372493dbefc68
     repo: leanprover-community/mathlib
@@ -3265,7 +3250,17 @@ analysis.normed_space.M_structure:
     commit: d11893b411025250c8e61ff2f12ccbd7ee35ab15
     repo: leanprover-community/mathlib
 analysis.normed_space.add_torsor:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/NormedSpace/AddTorsor.lean
+  mathlib4_pr: 3477
   ported: false
+  source:
+    commit: 78261225eb5cedc61c5c74ecb44e5b385d13b733
+    repo: leanprover-community/mathlib
 analysis.normed_space.add_torsor_bases:
   ported: false
 analysis.normed_space.affine_isometry:
@@ -5350,14 +5345,9 @@ category_theory.sites.surjective:
 category_theory.sites.types:
   ported: false
 category_theory.sites.whiskering:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Sites/Whiskering.lean
   mathlib4_pr: 3461
-  ported: false
+  ported: true
   source:
     commit: 9f9015c645d85695581237cc761981036be8bd37
     repo: leanprover-community/mathlib
@@ -12150,14 +12140,9 @@ order.category.BoolAlg:
 order.category.CompleteLat:
   ported: false
 order.category.DistLat:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Order/Category/DistLatCat.lean
   mathlib4_pr: 3458
-  ported: false
+  ported: true
   source:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
     repo: leanprover-community/mathlib
