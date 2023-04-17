@@ -3373,10 +3373,10 @@ analysis.normed_space.pi_Lp:
   ported: false
 analysis.normed_space.pointwise:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/Pointwise.lean
   mathlib4_pr: 3479
   ported: false
@@ -13862,8 +13862,8 @@ set_theory.ordinal.cantor_normal_form:
   mathlib4_pr: 2471
   mathlib4_sync_prs:
   - labels:
-    - color: f9d0c4
-      name: awaiting-author
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 3189
