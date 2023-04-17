@@ -6033,8 +6033,8 @@ control.bitraversable.instances:
   ported: false
 control.bitraversable.lemmas:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Control/Bitraversable/Lemmas.lean
@@ -13333,8 +13333,8 @@ ring_theory.localization.fraction_ring:
     repo: leanprover-community/mathlib
 ring_theory.localization.ideal:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Localization/Ideal.lean
@@ -14159,8 +14159,8 @@ topology.algebra.nonarchimedean.adic_topology:
   ported: false
 topology.algebra.nonarchimedean.bases:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/Algebra/Nonarchimedean/Bases.lean
