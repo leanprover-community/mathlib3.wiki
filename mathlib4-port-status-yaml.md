@@ -1206,8 +1206,6 @@ algebra.homology.differential_object:
   ported: false
 algebra.homology.exact:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Homology/Exact.lean
@@ -1234,14 +1232,9 @@ algebra.homology.homotopy:
 algebra.homology.homotopy_category:
   ported: false
 algebra.homology.image_to_kernel:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Homology/ImageToKernel.lean
-  mathlib4_pr: 3468
-  ported: false
+  mathlib4_pr: 3459
+  ported: true
   source:
     commit: 618ea3d5c99240cd7000d8376924906a148bf9ff
     repo: leanprover-community/mathlib
