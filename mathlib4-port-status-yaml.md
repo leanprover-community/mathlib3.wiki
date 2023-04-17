@@ -14435,7 +14435,17 @@ topology.category.Top.epi_mono:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 topology.category.Top.limits:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Category/Top/Limits.lean
+  mathlib4_pr: 3487
   ported: false
+  source:
+    commit: 8195826f5c428fc283510bc67303dd4472d78498
+    repo: leanprover-community/mathlib
 topology.category.Top.open_nhds:
   ported: false
 topology.category.Top.opens:
