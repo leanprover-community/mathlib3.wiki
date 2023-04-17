@@ -1205,7 +1205,17 @@ algebra.homology.complex_shape:
 algebra.homology.differential_object:
   ported: false
 algebra.homology.exact:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Homology/Exact.lean
+  mathlib4_pr: 3468
   ported: false
+  source:
+    commit: 3feb151caefe53df080ca6ca67a0c6685cfd1b82
+    repo: leanprover-community/mathlib
 algebra.homology.flip:
   ported: false
 algebra.homology.functor:
@@ -3309,7 +3319,17 @@ analysis.normed_space.dual:
 analysis.normed_space.dual_number:
   ported: false
 analysis.normed_space.enorm:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/NormedSpace/Enorm.lean
+  mathlib4_pr: 3469
   ported: false
+  source:
+    commit: 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
+    repo: leanprover-community/mathlib
 analysis.normed_space.exponential:
   ported: false
 analysis.normed_space.extend:
@@ -10952,6 +10972,8 @@ linear_algebra.matrix.circulant:
     name: help-wanted
   - color: e899cd
     name: WIP
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Circulant.lean
   mathlib4_pr: 3465
   ported: false

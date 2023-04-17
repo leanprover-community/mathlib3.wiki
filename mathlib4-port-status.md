@@ -246,7 +246,7 @@ algebra.homology.additive: 'No'
 algebra.homology.augment: 'No'
 algebra.homology.complex_shape: Yes mathlib4#635 c4658a649d216f57e99621708b09dcb3dcccbd23
 algebra.homology.differential_object: 'No'
-algebra.homology.exact: 'No'
+algebra.homology.exact: No mathlib4#3468 3feb151caefe53df080ca6ca67a0c6685cfd1b82
 algebra.homology.flip: 'No'
 algebra.homology.functor: 'No'
 algebra.homology.homological_complex: No mathlib4#3467 88bca0ce5d22ebfd9e73e682e51d60ea13b48347
@@ -722,7 +722,7 @@ analysis.normed_space.continuous_affine_map: 'No'
 analysis.normed_space.continuous_linear_map: Yes mathlib4#3381 e0e2f10d64d8a5fd11140de398eaa1322eb46c07
 analysis.normed_space.dual: 'No'
 analysis.normed_space.dual_number: 'No'
-analysis.normed_space.enorm: 'No'
+analysis.normed_space.enorm: No mathlib4#3469 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
 analysis.normed_space.exponential: 'No'
 analysis.normed_space.extend: 'No'
 analysis.normed_space.extr: Yes mathlib4#3418 17ef379e997badd73e5eabb4d38f11919ab3c4b3
