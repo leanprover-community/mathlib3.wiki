@@ -10334,7 +10334,19 @@ group_theory.perm.cycle.basic:
     commit: e8638a0fcaf73e4500469f368ef9494e495099b3
     repo: leanprover-community/mathlib
 group_theory.perm.cycle.concrete:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/GroupTheory/Perm/Cycle/Concrete.lean
+  mathlib4_pr: 3472
   ported: false
+  source:
+    commit: 00638177efd1b2534fc5269363ebf42a7871df9a
+    repo: leanprover-community/mathlib
 group_theory.perm.cycle.type:
   mathlib4_file: Mathlib/GroupTheory/Perm/Cycle/Type.lean
   mathlib4_pr: 3027

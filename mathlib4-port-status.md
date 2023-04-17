@@ -1944,7 +1944,7 @@ group_theory.order_of_element: Yes mathlib4#2279 dc6c365e751e34d100e80fe6e314c3c
 group_theory.p_group: 'No'
 group_theory.perm.basic: Yes mathlib4#1105 b86832321b586c6ac23ef8cdef6a7a27e42b13bd
 group_theory.perm.cycle.basic: Yes mathlib4#2528 e8638a0fcaf73e4500469f368ef9494e495099b3
-group_theory.perm.cycle.concrete: 'No'
+group_theory.perm.cycle.concrete: No mathlib4#3472 00638177efd1b2534fc5269363ebf42a7871df9a
 group_theory.perm.cycle.type: Yes mathlib4#3027 47adfab39a11a072db552f47594bf8ed2cf8a722
 group_theory.perm.fin: Yes mathlib4#3288 7e1c1263b6a25eb90bf16e80d8f47a657e403c4c
 group_theory.perm.list: Yes mathlib4#1631 9003f28797c0664a49e4179487267c494477d853
