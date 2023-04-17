@@ -3485,14 +3485,9 @@ analysis.special_functions.non_integrable:
 analysis.special_functions.polar_coord:
   ported: false
 analysis.special_functions.polynomials:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Polynomials.lean
   mathlib4_pr: 3478
-  ported: false
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
@@ -14164,14 +14159,9 @@ topology.algebra.mul_action:
 topology.algebra.nonarchimedean.adic_topology:
   ported: false
 topology.algebra.nonarchimedean.bases:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Algebra/Nonarchimedean/Bases.lean
   mathlib4_pr: 3476
-  ported: false
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib

@@ -782,7 +782,7 @@ analysis.special_functions.log.deriv: 'No'
 analysis.special_functions.log.monotone: 'No'
 analysis.special_functions.non_integrable: 'No'
 analysis.special_functions.polar_coord: 'No'
-analysis.special_functions.polynomials: No mathlib4#3478 f2ce6086713c78a7f880485f7917ea547a215982
+analysis.special_functions.polynomials: Yes mathlib4#3478 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.special_functions.pow: 'No'
 analysis.special_functions.pow_deriv: 'No'
 analysis.special_functions.sqrt: 'No'
@@ -2787,7 +2787,7 @@ topology.algebra.module.weak_dual: Yes mathlib4#3366 f2ce6086713c78a7f880485f791
 topology.algebra.monoid: Yes mathlib4#2245 6efec6bb9fcaed3cf1baaddb2eaadd8a2a06679c
 topology.algebra.mul_action: Yes mathlib4#2013 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 topology.algebra.nonarchimedean.adic_topology: 'No'
-topology.algebra.nonarchimedean.bases: No mathlib4#3476 f2ce6086713c78a7f880485f7917ea547a215982
+topology.algebra.nonarchimedean.bases: Yes mathlib4#3476 f2ce6086713c78a7f880485f7917ea547a215982
 topology.algebra.nonarchimedean.basic: Yes mathlib4#2958 83f81aea33931a1edb94ce0f32b9a5d484de6978
 topology.algebra.open_subgroup: Yes mathlib4#2889 83f81aea33931a1edb94ce0f32b9a5d484de6978
 topology.algebra.order.archimedean: Yes mathlib4#2083 4c19a16e4b705bf135cf9a80ac18fcc99c438514
