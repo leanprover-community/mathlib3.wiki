@@ -11777,8 +11777,6 @@ model_theory.semantics:
   labels:
   - color: e899cd
     name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: f99094
     name: merge-conflict
   mathlib4_file: Mathlib/ModelTheory/Semantics.lean
