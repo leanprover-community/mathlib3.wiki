@@ -2700,10 +2700,10 @@ analysis.analytic.uniqueness:
   ported: false
 analysis.asymptotics.asymptotic_equivalent:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Asymptotics/AsymptoticEquivalent.lean
   mathlib4_pr: 3417
   ported: false
@@ -3159,10 +3159,10 @@ analysis.normed.group.add_circle:
   ported: false
 analysis.normed.group.add_torsor:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Normed/Group/AddTorsor.lean
   mathlib4_pr: 3063
   ported: false
@@ -10796,8 +10796,8 @@ linear_algebra.dimension:
   mathlib4_pr: 3354
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3454
