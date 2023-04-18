@@ -1228,7 +1228,17 @@ algebra.homology.homological_complex:
     commit: 88bca0ce5d22ebfd9e73e682e51d60ea13b48347
     repo: leanprover-community/mathlib
 algebra.homology.homology:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Homology/Homology.lean
+  mathlib4_pr: 3491
   ported: false
+  source:
+    commit: 618ea3d5c99240cd7000d8376924906a148bf9ff
+    repo: leanprover-community/mathlib
 algebra.homology.homotopy:
   ported: false
 algebra.homology.homotopy_category:

@@ -250,7 +250,7 @@ algebra.homology.exact: No mathlib4#3468 3feb151caefe53df080ca6ca67a0c6685cfd1b8
 algebra.homology.flip: 'No'
 algebra.homology.functor: 'No'
 algebra.homology.homological_complex: Yes mathlib4#3451 88bca0ce5d22ebfd9e73e682e51d60ea13b48347
-algebra.homology.homology: 'No'
+algebra.homology.homology: No mathlib4#3491 618ea3d5c99240cd7000d8376924906a148bf9ff
 algebra.homology.homotopy: 'No'
 algebra.homology.homotopy_category: 'No'
 algebra.homology.image_to_kernel: Yes mathlib4#3459 618ea3d5c99240cd7000d8376924906a148bf9ff
