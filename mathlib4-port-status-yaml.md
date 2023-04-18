@@ -1206,6 +1206,8 @@ algebra.homology.differential_object:
   ported: false
 algebra.homology.exact:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Homology/Exact.lean
@@ -15359,6 +15361,8 @@ topology.urysohns_bounded:
   ported: false
 topology.urysohns_lemma:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/UrysohnsLemma.lean
