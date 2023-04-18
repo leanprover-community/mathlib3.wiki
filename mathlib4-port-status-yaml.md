@@ -5954,10 +5954,10 @@ computability.regular_expressions:
     repo: leanprover-community/mathlib
 computability.tm_computable:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Computability/TMComputable.lean
   mathlib4_pr: 2800
   ported: false
@@ -6558,8 +6558,8 @@ data.finset.lattice:
   mathlib4_pr: 1606
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3489
