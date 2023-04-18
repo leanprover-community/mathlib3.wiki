@@ -1251,6 +1251,8 @@ algebra.homology.homology:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Homology/Homology.lean
@@ -1282,6 +1284,8 @@ algebra.homology.single:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Homology/Single.lean
@@ -8803,8 +8807,6 @@ data.qpf.multivariate.constructions.cofix:
     name: WIP
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Data/QPF/Multivariate/Constructions/Cofix.lean
   mathlib4_pr: 2444
   ported: false
