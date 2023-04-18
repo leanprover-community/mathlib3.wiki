@@ -14390,7 +14390,17 @@ topology.algebra.valuation:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 topology.algebra.valued_field:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Algebra/ValuedField.lean
+  mathlib4_pr: 3511
   ported: false
+  source:
+    commit: 3e0c4d76b6ebe9dfafb67d16f7286d2731ed6064
+    repo: leanprover-community/mathlib
 topology.algebra.with_zero_topology:
   mathlib4_file: Mathlib/Topology/Algebra/WithZeroTopology.lean
   mathlib4_pr: 2703
