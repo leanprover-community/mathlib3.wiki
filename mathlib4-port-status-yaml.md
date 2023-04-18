@@ -1229,7 +1229,17 @@ algebra.homology.flip:
     commit: ff511590476ef357b6132a45816adc120d5d7b1d
     repo: leanprover-community/mathlib
 algebra.homology.functor:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Homology/Functor.lean
+  mathlib4_pr: 3493
   ported: false
+  source:
+    commit: 8e25bb6c1645bb80670e13848b79a54aa45cb84f
+    repo: leanprover-community/mathlib
 algebra.homology.homological_complex:
   mathlib4_file: Mathlib/Algebra/Homology/HomologicalComplex.lean
   mathlib4_pr: 3451

@@ -248,7 +248,7 @@ algebra.homology.complex_shape: Yes mathlib4#635 c4658a649d216f57e99621708b09dcb
 algebra.homology.differential_object: 'No'
 algebra.homology.exact: No mathlib4#3468 3feb151caefe53df080ca6ca67a0c6685cfd1b82
 algebra.homology.flip: No mathlib4#3492 ff511590476ef357b6132a45816adc120d5d7b1d
-algebra.homology.functor: 'No'
+algebra.homology.functor: No mathlib4#3493 8e25bb6c1645bb80670e13848b79a54aa45cb84f
 algebra.homology.homological_complex: Yes mathlib4#3451 88bca0ce5d22ebfd9e73e682e51d60ea13b48347
 algebra.homology.homology: No mathlib4#3491 618ea3d5c99240cd7000d8376924906a148bf9ff
 algebra.homology.homotopy: 'No'
