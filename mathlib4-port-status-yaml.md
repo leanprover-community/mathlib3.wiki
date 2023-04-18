@@ -1249,12 +1249,12 @@ algebra.homology.homological_complex:
     repo: leanprover-community/mathlib
 algebra.homology.homology:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Homology/Homology.lean
-  mathlib4_pr: 3491
+  mathlib4_pr: 3495
   ported: false
   source:
     commit: 618ea3d5c99240cd7000d8376924906a148bf9ff
@@ -1279,7 +1279,17 @@ algebra.homology.short_exact.abelian:
 algebra.homology.short_exact.preadditive:
   ported: false
 algebra.homology.single:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Homology/Single.lean
+  mathlib4_pr: 3495
   ported: false
+  source:
+    commit: 324a7502510e835cdbd3de1519b6c66b51fb2467
+    repo: leanprover-community/mathlib
 algebra.indicator_function:
   mathlib4_file: Mathlib/Algebra/IndicatorFunction.lean
   mathlib4_pr: 1752
@@ -1481,6 +1491,11 @@ algebra.module.projective:
 algebra.module.submodule.basic:
   mathlib4_file: Mathlib/Algebra/Module/Submodule/Basic.lean
   mathlib4_pr: 1888
+  mathlib4_sync_prs:
+  - labels:
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3496
   ported: true
   source:
     commit: feb99064803fd3108e37c18b0f77d0a8344677a3
@@ -5985,14 +6000,9 @@ computability.regular_expressions:
     commit: 369525b73f229ccd76a6ec0e0e0bf2be57599768
     repo: leanprover-community/mathlib
 computability.tm_computable:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Computability/TMComputable.lean
   mathlib4_pr: 2800
-  ported: false
+  ported: true
   source:
     commit: 6f9cb03e8a39ea345796a13c6639cb330e50869b
     repo: leanprover-community/mathlib
@@ -6036,14 +6046,9 @@ control.bitraversable.basic:
 control.bitraversable.instances:
   ported: false
 control.bitraversable.lemmas:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Control/Bitraversable/Lemmas.lean
   mathlib4_pr: 3460
-  ported: false
+  ported: true
   source:
     commit: 58581d0fe523063f5651df0619be2bf65012a94a
     repo: leanprover-community/mathlib
@@ -6588,16 +6593,9 @@ data.finset.interval:
 data.finset.lattice:
   mathlib4_file: Mathlib/Data/Finset/Lattice.lean
   mathlib4_pr: 1606
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3489
   ported: true
   source:
-    commit: 1c857a1f6798cb054be942199463c2cf904cb937
+    commit: a968611b6a772cf7bdf61146e6d62fc882c92372
     repo: leanprover-community/mathlib
 data.finset.locally_finite:
   mathlib4_file: Mathlib/Data/Finset/LocallyFinite.lean
@@ -8805,6 +8803,8 @@ data.qpf.multivariate.constructions.cofix:
     name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Data/QPF/Multivariate/Constructions/Cofix.lean
   mathlib4_pr: 2444
   ported: false
@@ -8854,14 +8854,9 @@ data.qpf.multivariate.constructions.sigma:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
 data.qpf.univariate.basic:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Data/QPF/Univariate/Basic.lean
   mathlib4_pr: 3470
-  ported: false
+  ported: true
   source:
     commit: 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
     repo: leanprover-community/mathlib
@@ -11745,7 +11740,17 @@ model_theory.direct_limit:
 model_theory.elementary_maps:
   ported: false
 model_theory.encoding:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/ModelTheory/Encoding.lean
+  mathlib4_pr: 3494
   ported: false
+  source:
+    commit: 91288e351d51b3f0748f0a38faa7613fb0ae2ada
+    repo: leanprover-community/mathlib
 model_theory.finitely_generated:
   ported: false
 model_theory.fraisse:
@@ -13063,7 +13068,17 @@ ring_theory.artinian:
 ring_theory.bezout:
   ported: false
 ring_theory.chain_of_divisors:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/ChainOfDivisors.lean
+  mathlib4_pr: 3056
   ported: false
+  source:
+    commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
+    repo: leanprover-community/mathlib
 ring_theory.class_group:
   ported: false
 ring_theory.complex:
@@ -13970,7 +13985,17 @@ topology.algebra.constructions:
     commit: c10e724be91096453ee3db13862b9fb9a992fef2
     repo: leanprover-community/mathlib
 topology.algebra.continuous_affine_map:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Algebra/ContinuousAffineMap.lean
+  mathlib4_pr: 3277
   ported: false
+  source:
+    commit: bd1fc183335ea95a9519a1630bcf901fe9326d83
+    repo: leanprover-community/mathlib
 topology.algebra.continuous_monoid_hom:
   ported: false
 topology.algebra.equicontinuity:
@@ -15370,14 +15395,9 @@ topology.unit_interval:
 topology.urysohns_bounded:
   ported: false
 topology.urysohns_lemma:
-  labels:
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Topology/UrysohnsLemma.lean
   mathlib4_pr: 3490
-  ported: false
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib

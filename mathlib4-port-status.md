@@ -250,7 +250,7 @@ algebra.homology.exact: No mathlib4#3468 3feb151caefe53df080ca6ca67a0c6685cfd1b8
 algebra.homology.flip: No mathlib4#3492 ff511590476ef357b6132a45816adc120d5d7b1d
 algebra.homology.functor: No mathlib4#3493 8e25bb6c1645bb80670e13848b79a54aa45cb84f
 algebra.homology.homological_complex: Yes mathlib4#3451 88bca0ce5d22ebfd9e73e682e51d60ea13b48347
-algebra.homology.homology: No mathlib4#3491 618ea3d5c99240cd7000d8376924906a148bf9ff
+algebra.homology.homology: No mathlib4#3495 618ea3d5c99240cd7000d8376924906a148bf9ff
 algebra.homology.homotopy: 'No'
 algebra.homology.homotopy_category: 'No'
 algebra.homology.image_to_kernel: Yes mathlib4#3459 618ea3d5c99240cd7000d8376924906a148bf9ff
@@ -258,7 +258,7 @@ algebra.homology.opposite: 'No'
 algebra.homology.quasi_iso: 'No'
 algebra.homology.short_exact.abelian: 'No'
 algebra.homology.short_exact.preadditive: 'No'
-algebra.homology.single: 'No'
+algebra.homology.single: No mathlib4#3495 324a7502510e835cdbd3de1519b6c66b51fb2467
 algebra.indicator_function: Yes mathlib4#1752 2445c98ae4b87eabebdde552593519b9b6dc350c
 algebra.invertible: Yes mathlib4#930 10b4e499f43088dd3bb7b5796184ad5216648ab1
 algebra.is_prime_pow: Yes mathlib4#1925 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
@@ -1240,7 +1240,7 @@ computability.partrec_code: 'No'
 computability.primrec: Yes mathlib4#2360 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 computability.reduce: 'No'
 computability.regular_expressions: Yes mathlib4#2306 369525b73f229ccd76a6ec0e0e0bf2be57599768
-computability.tm_computable: No mathlib4#2800 6f9cb03e8a39ea345796a13c6639cb330e50869b
+computability.tm_computable: Yes mathlib4#2800 6f9cb03e8a39ea345796a13c6639cb330e50869b
 computability.tm_to_partrec: 'No'
 computability.turing_machine: Yes mathlib4#2125 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 control.applicative: Yes mathlib4#798 70d50ecfd4900dd6d328da39ab7ebd516abe4025
@@ -1248,7 +1248,7 @@ control.basic: Yes mathlib4#588 08aeb33b5b693fb1392a7568ae2c0b253516535e
 control.bifunctor: Yes mathlib4#2439 dc1525fb3ef6eb4348fb1749c302d8abc303d34a
 control.bitraversable.basic: Yes mathlib4#2804 6f1d45dcccf674593073ee4e54da10ba35aedbc0
 control.bitraversable.instances: 'No'
-control.bitraversable.lemmas: No mathlib4#3460 58581d0fe523063f5651df0619be2bf65012a94a
+control.bitraversable.lemmas: Yes mathlib4#3460 58581d0fe523063f5651df0619be2bf65012a94a
 control.equiv_functor: Yes mathlib4#649 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 control.equiv_functor.instances: Yes mathlib4#1613 9003f28797c0664a49e4179487267c494477d853
 control.fix: Yes mathlib4#1194 207cfac9fcd06138865b5d04f7091e46d9320432
@@ -1333,7 +1333,7 @@ data.finset.fold: Yes mathlib4#1588 9003f28797c0664a49e4179487267c494477d853
 data.finset.functor: Yes mathlib4#1974 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 data.finset.image: Yes mathlib4#1586 b685f506164f8d17a6404048bc4d696739c5d976
 data.finset.interval: Yes mathlib4#2169 98e83c3d541c77cdb7da20d79611a780ff8e7d90
-data.finset.lattice: Yes mathlib4#1606 1c857a1f6798cb054be942199463c2cf904cb937
+data.finset.lattice: Yes mathlib4#1606 a968611b6a772cf7bdf61146e6d62fc882c92372
 data.finset.locally_finite: Yes mathlib4#1837 f24cc2891c0e328f0ee8c57387103aa462c44b5e
 data.finset.mul_antidiagonal: Yes mathlib4#2158 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 data.finset.n_ary: Yes mathlib4#1610 5e526d18cea33550268dcbbddcb822d5cde40654
@@ -1672,7 +1672,7 @@ data.qpf.multivariate.constructions.fix: Yes mathlib4#2409 28aa996fc6fb4317f0083
 data.qpf.multivariate.constructions.prj: Yes mathlib4#2226 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 data.qpf.multivariate.constructions.quot: Yes mathlib4#2227 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 data.qpf.multivariate.constructions.sigma: Yes mathlib4#2225 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
-data.qpf.univariate.basic: No mathlib4#3470 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
+data.qpf.univariate.basic: Yes mathlib4#3470 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
 data.quot: Yes mathlib4#559 6ed6abbde29b8f630001a1b481603f657a3384f1
 data.rat.basic: Yes mathlib4#998 a59dad53320b73ef180174aae867addd707ef00e
 data.rat.big_operators: Yes mathlib4#1660 008205aa645b3f194c1da47025c5f110c8406eab
@@ -2282,7 +2282,7 @@ model_theory.bundled: 'No'
 model_theory.definability: 'No'
 model_theory.direct_limit: 'No'
 model_theory.elementary_maps: 'No'
-model_theory.encoding: 'No'
+model_theory.encoding: No mathlib4#3494 91288e351d51b3f0748f0a38faa7613fb0ae2ada
 model_theory.finitely_generated: 'No'
 model_theory.fraisse: 'No'
 model_theory.graph: 'No'
@@ -2555,7 +2555,7 @@ ring_theory.algebraic: 'No'
 ring_theory.algebraic_independent: 'No'
 ring_theory.artinian: 'No'
 ring_theory.bezout: 'No'
-ring_theory.chain_of_divisors: 'No'
+ring_theory.chain_of_divisors: No mathlib4#3056 f694c7dead66f5d4c80f446c796a5aad14707f0e
 ring_theory.class_group: 'No'
 ring_theory.complex: 'No'
 ring_theory.congruence: Yes mathlib4#1629 9003f28797c0664a49e4179487267c494477d853
@@ -2759,7 +2759,7 @@ topology.algebra.affine: Yes mathlib4#2693 717c073262cd9d59b1a1dcda7e8ab570c5b63
 topology.algebra.algebra: Yes mathlib4#3271 43afc5ad87891456c57b5a183e3e617d67c2b1db
 topology.algebra.const_mul_action: Yes mathlib4#2012 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 topology.algebra.constructions: Yes mathlib4#2011 c10e724be91096453ee3db13862b9fb9a992fef2
-topology.algebra.continuous_affine_map: 'No'
+topology.algebra.continuous_affine_map: No mathlib4#3277 bd1fc183335ea95a9519a1630bcf901fe9326d83
 topology.algebra.continuous_monoid_hom: 'No'
 topology.algebra.equicontinuity: 'No'
 topology.algebra.field: Yes mathlib4#2617 c10e724be91096453ee3db13862b9fb9a992fef2
@@ -3010,7 +3010,7 @@ topology.uniform_space.uniform_convergence_topology: Yes mathlib4#2159 98e83c3d5
 topology.uniform_space.uniform_embedding: Yes mathlib4#2038 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
 topology.unit_interval: Yes mathlib4#2684 f2ce6086713c78a7f880485f7917ea547a215982
 topology.urysohns_bounded: 'No'
-topology.urysohns_lemma: No mathlib4#3490 f2ce6086713c78a7f880485f7917ea547a215982
+topology.urysohns_lemma: Yes mathlib4#3490 f2ce6086713c78a7f880485f7917ea547a215982
 topology.vector_bundle.basic: 'No'
 topology.vector_bundle.constructions: 'No'
 topology.vector_bundle.hom: 'No'
