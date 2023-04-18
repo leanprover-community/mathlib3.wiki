@@ -5318,8 +5318,8 @@ category_theory.sites.left_exact:
   ported: false
 category_theory.sites.limits:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Sites/Limits.lean
@@ -6303,7 +6303,17 @@ data.complex.basic:
     commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
     repo: leanprover-community/mathlib
 data.complex.cardinality:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Complex/Cardinality.lean
+  mathlib4_pr: 3506
   ported: false
+  source:
+    commit: 1c4e18434eeb5546b212e830b2b39de6a83c473c
+    repo: leanprover-community/mathlib
 data.complex.determinant:
   ported: false
 data.complex.exponential:
@@ -11319,10 +11329,8 @@ logic.equiv.set:
     repo: leanprover-community/mathlib
 logic.equiv.transfer_instance:
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Logic/Equiv/TransferInstance.lean
