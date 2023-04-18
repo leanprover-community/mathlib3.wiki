@@ -15123,6 +15123,13 @@ topology.path_connected:
 topology.perfect:
   mathlib4_file: Mathlib/Topology/Perfect.lean
   mathlib4_pr: 2069
+  mathlib4_sync_prs:
+  - labels:
+    - color: e899cd
+      name: WIP
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3508
   ported: true
   source:
     commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
