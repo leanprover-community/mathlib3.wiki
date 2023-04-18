@@ -5187,7 +5187,19 @@ category_theory.preadditive.of_biproducts:
     commit: 061ea99a5610cfc72c286aa930d3c1f47f74f3d0
     repo: leanprover-community/mathlib
 category_theory.preadditive.opposite:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Preadditive/Opposite.lean
+  mathlib4_pr: 3505
   ported: false
+  source:
+    commit: f8d8465c3c392a93b9ed226956e26dee00975946
+    repo: leanprover-community/mathlib
 category_theory.preadditive.projective:
   ported: false
 category_theory.preadditive.projective_resolution:
