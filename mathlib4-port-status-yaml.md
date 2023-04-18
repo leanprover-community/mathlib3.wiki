@@ -15358,6 +15358,9 @@ topology.unit_interval:
 topology.urysohns_bounded:
   ported: false
 topology.urysohns_lemma:
+  labels:
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Topology/UrysohnsLemma.lean
   mathlib4_pr: 3490
   ported: false
