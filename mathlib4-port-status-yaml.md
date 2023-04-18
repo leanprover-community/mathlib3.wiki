@@ -13335,10 +13335,10 @@ ring_theory.localization.fraction_ring:
     repo: leanprover-community/mathlib
 ring_theory.localization.ideal:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Localization/Ideal.lean
   mathlib4_pr: 3452
   ported: false
