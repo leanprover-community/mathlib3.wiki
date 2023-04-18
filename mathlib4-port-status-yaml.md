@@ -13063,17 +13063,7 @@ ring_theory.artinian:
 ring_theory.bezout:
   ported: false
 ring_theory.chain_of_divisors:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/RingTheory/ChainOfDivisors.lean
-  mathlib4_pr: 3056
   ported: false
-  source:
-    commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
-    repo: leanprover-community/mathlib
 ring_theory.class_group:
   ported: false
 ring_theory.complex:
@@ -13980,17 +13970,7 @@ topology.algebra.constructions:
     commit: c10e724be91096453ee3db13862b9fb9a992fef2
     repo: leanprover-community/mathlib
 topology.algebra.continuous_affine_map:
-  labels:
-  - color: cc317c
-    name: help-wanted
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/Topology/Algebra/ContinuousAffineMap.lean
-  mathlib4_pr: 3277
   ported: false
-  source:
-    commit: bd1fc183335ea95a9519a1630bcf901fe9326d83
-    repo: leanprover-community/mathlib
 topology.algebra.continuous_monoid_hom:
   ported: false
 topology.algebra.equicontinuity:

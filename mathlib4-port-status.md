@@ -2555,7 +2555,7 @@ ring_theory.algebraic: 'No'
 ring_theory.algebraic_independent: 'No'
 ring_theory.artinian: 'No'
 ring_theory.bezout: 'No'
-ring_theory.chain_of_divisors: No mathlib4#3056 f694c7dead66f5d4c80f446c796a5aad14707f0e
+ring_theory.chain_of_divisors: 'No'
 ring_theory.class_group: 'No'
 ring_theory.complex: 'No'
 ring_theory.congruence: Yes mathlib4#1629 9003f28797c0664a49e4179487267c494477d853
@@ -2759,7 +2759,7 @@ topology.algebra.affine: Yes mathlib4#2693 717c073262cd9d59b1a1dcda7e8ab570c5b63
 topology.algebra.algebra: Yes mathlib4#3271 43afc5ad87891456c57b5a183e3e617d67c2b1db
 topology.algebra.const_mul_action: Yes mathlib4#2012 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 topology.algebra.constructions: Yes mathlib4#2011 c10e724be91096453ee3db13862b9fb9a992fef2
-topology.algebra.continuous_affine_map: No mathlib4#3277 bd1fc183335ea95a9519a1630bcf901fe9326d83
+topology.algebra.continuous_affine_map: 'No'
 topology.algebra.continuous_monoid_hom: 'No'
 topology.algebra.equicontinuity: 'No'
 topology.algebra.field: Yes mathlib4#2617 c10e724be91096453ee3db13862b9fb9a992fef2
