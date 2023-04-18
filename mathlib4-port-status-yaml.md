@@ -5269,7 +5269,19 @@ category_theory.sigma.basic:
     commit: ba2245edf0c8bb155f1569fd9b9492a9b384cde6
     repo: leanprover-community/mathlib
 category_theory.simple:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Simple.lean
+  mathlib4_pr: 3510
   ported: false
+  source:
+    commit: 4ed0bcaef698011b0692b93a042a2282f490f6b6
+    repo: leanprover-community/mathlib
 category_theory.single_obj:
   mathlib4_file: Mathlib/CategoryTheory/SingleObj.lean
   mathlib4_pr: 3021
@@ -15125,8 +15137,8 @@ topology.perfect:
   mathlib4_pr: 2069
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 3508
