@@ -5188,8 +5188,6 @@ category_theory.preadditive.of_biproducts:
     repo: leanprover-community/mathlib
 category_theory.preadditive.opposite:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
@@ -11329,12 +11327,12 @@ logic.equiv.set:
     repo: leanprover-community/mathlib
 logic.equiv.transfer_instance:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Logic/Equiv/TransferInstance.lean
-  mathlib4_pr: 3206
+  mathlib4_pr: 3505
   ported: false
   source:
     commit: ec1c7d810034d4202b0dd239112d1792be9f6fdc
