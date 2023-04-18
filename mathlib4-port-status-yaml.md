@@ -15358,7 +15358,12 @@ topology.unit_interval:
 topology.urysohns_bounded:
   ported: false
 topology.urysohns_lemma:
+  mathlib4_file: Mathlib/Topology/UrysohnsLemma.lean
+  mathlib4_pr: 3490
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.vector_bundle.basic:
   ported: false
 topology.vector_bundle.constructions:

@@ -3010,7 +3010,7 @@ topology.uniform_space.uniform_convergence_topology: Yes mathlib4#2159 98e83c3d5
 topology.uniform_space.uniform_embedding: Yes mathlib4#2038 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
 topology.unit_interval: Yes mathlib4#2684 f2ce6086713c78a7f880485f7917ea547a215982
 topology.urysohns_bounded: 'No'
-topology.urysohns_lemma: 'No'
+topology.urysohns_lemma: No mathlib4#3490 f2ce6086713c78a7f880485f7917ea547a215982
 topology.vector_bundle.basic: 'No'
 topology.vector_bundle.constructions: 'No'
 topology.vector_bundle.hom: 'No'
