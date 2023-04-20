@@ -2630,6 +2630,8 @@ algebraic_topology.dold_kan.decomposition:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/Decomposition.lean
   mathlib4_pr: 3548
   ported: false
@@ -2657,6 +2659,8 @@ algebraic_topology.dold_kan.functor_n:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/FunctorN.lean
   mathlib4_pr: 3548
   ported: false
@@ -2684,6 +2688,8 @@ algebraic_topology.dold_kan.n_reflects_iso:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/NReflectsIso.lean
   mathlib4_pr: 3548
   ported: false
@@ -2707,6 +2713,8 @@ algebraic_topology.dold_kan.p_infty:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/PInfty.lean
   mathlib4_pr: 3548
   ported: false
@@ -2721,6 +2729,8 @@ algebraic_topology.dold_kan.projections:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/Projections.lean
   mathlib4_pr: 3548
   ported: false
@@ -7817,7 +7827,17 @@ data.matrix.rank:
     message: Please wait for mathlib3#18818
   ported: false
 data.matrix.reflection:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Matrix/Reflection.lean
+  mathlib4_pr: 3551
   ported: false
+  source:
+    commit: 820b22968a2bc4a47ce5cf1d2f36a9ebe52510aa
+    repo: leanprover-community/mathlib
 data.mllist:
   comment:
     message: probably not needed
@@ -11075,6 +11095,8 @@ linear_algebra.matrix.circulant:
     name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Circulant.lean
   mathlib4_pr: 3465
   ported: false
@@ -11136,10 +11158,10 @@ linear_algebra.matrix.orthogonal:
     repo: leanprover-community/mathlib
 linear_algebra.matrix.polynomial:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Polynomial.lean
   mathlib4_pr: 3550
   ported: false
