@@ -11372,6 +11372,8 @@ linear_algebra.tensor_product:
   source:
     commit: b0c712376e4ef44c53c3b872157ef44dfe9f9599
     repo: leanprover-community/mathlib
+linear_algebra.tensor_product.matrix:
+  ported: false
 linear_algebra.tensor_product_basis:
   mathlib4_file: Mathlib/LinearAlgebra/TensorProductBasis.lean
   mathlib4_pr: 3295
