@@ -2645,7 +2645,17 @@ algebraic_topology.dold_kan.faces:
 algebraic_topology.dold_kan.functor_gamma:
   ported: false
 algebraic_topology.dold_kan.functor_n:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/FunctorN.lean
+  mathlib4_pr: 3542
   ported: false
+  source:
+    commit: 1995c7bbdbb0adb1b6d5acdc654f6cf46ed96cfa
+    repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.gamma_comp_n:
   ported: false
 algebraic_topology.dold_kan.homotopies:

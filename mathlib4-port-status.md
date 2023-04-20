@@ -501,7 +501,7 @@ algebraic_topology.dold_kan.degeneracies: 'No'
 algebraic_topology.dold_kan.equivalence_additive: 'No'
 algebraic_topology.dold_kan.faces: No mathlib4#3539 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebraic_topology.dold_kan.functor_gamma: 'No'
-algebraic_topology.dold_kan.functor_n: 'No'
+algebraic_topology.dold_kan.functor_n: No mathlib4#3542 1995c7bbdbb0adb1b6d5acdc654f6cf46ed96cfa
 algebraic_topology.dold_kan.gamma_comp_n: 'No'
 algebraic_topology.dold_kan.homotopies: Yes mathlib4#3523 b12099d3b7febf4209824444dd836ef5ad96db55
 algebraic_topology.dold_kan.homotopy_equivalence: 'No'
