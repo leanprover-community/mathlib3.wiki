@@ -11132,14 +11132,9 @@ linear_algebra.matrix.orthogonal:
     commit: 790e98fbb5ec433d89d833320954607e79ae9071
     repo: leanprover-community/mathlib
 linear_algebra.matrix.polynomial:
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Polynomial.lean
-  mathlib4_pr: 3554
-  ported: false
+  mathlib4_pr: 3550
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
