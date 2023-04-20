@@ -11078,12 +11078,12 @@ linear_algebra.matrix.circulant:
     repo: leanprover-community/mathlib
 linear_algebra.matrix.determinant:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Determinant.lean
-  mathlib4_pr: 3540
+  mathlib4_pr: 3547
   ported: false
   source:
     commit: c3019c79074b0619edb4b27553a91b2e82242395
@@ -11112,7 +11112,17 @@ linear_algebra.matrix.is_diag:
 linear_algebra.matrix.ldl:
   ported: false
 linear_algebra.matrix.mv_polynomial:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/MvPolynomial.lean
+  mathlib4_pr: 3547
   ported: false
+  source:
+    commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.nondegenerate:
   ported: false
 linear_algebra.matrix.nonsingular_inverse:
