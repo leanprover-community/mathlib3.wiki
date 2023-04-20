@@ -2722,18 +2722,9 @@ algebraic_topology.dold_kan.p_infty:
     commit: 31019c2504b17f85af7e0577585fad996935a317
     repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.projections:
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/Projections.lean
-  mathlib4_pr: 3548
-  ported: false
+  mathlib4_pr: 3536
+  ported: true
   source:
     commit: ed98c07faf6d9de3e52771d5b00394c4294ccb4d
     repo: leanprover-community/mathlib
@@ -8046,14 +8037,9 @@ data.mv_polynomial.expand:
     commit: 5da451b4c96b4c2e122c0325a7fce17d62ee46c6
     repo: leanprover-community/mathlib
 data.mv_polynomial.funext:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/MvPolynomial/Funext.lean
   mathlib4_pr: 3225
-  ported: false
+  ported: true
   source:
     commit: da01792ca4894d4f3a98d06b6c50455e5ed25da3
     repo: leanprover-community/mathlib
@@ -13275,16 +13261,9 @@ ring_theory.artinian:
 ring_theory.bezout:
   ported: false
 ring_theory.chain_of_divisors:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/ChainOfDivisors.lean
   mathlib4_pr: 3056
-  ported: false
+  ported: true
   source:
     commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
     repo: leanprover-community/mathlib

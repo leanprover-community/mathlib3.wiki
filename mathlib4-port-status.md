@@ -510,7 +510,7 @@ algebraic_topology.dold_kan.n_reflects_iso: No mathlib4#3548 88bca0ce5d22ebfd9e7
 algebraic_topology.dold_kan.normalized: 'No'
 algebraic_topology.dold_kan.notations: Yes mathlib4#3522 3d7987cda72abc473c7cdbbb075170e9ac620042
 algebraic_topology.dold_kan.p_infty: No mathlib4#3548 31019c2504b17f85af7e0577585fad996935a317
-algebraic_topology.dold_kan.projections: No mathlib4#3548 ed98c07faf6d9de3e52771d5b00394c4294ccb4d
+algebraic_topology.dold_kan.projections: Yes mathlib4#3536 ed98c07faf6d9de3e52771d5b00394c4294ccb4d
 algebraic_topology.dold_kan.split_simplicial_object: 'No'
 algebraic_topology.extra_degeneracy: 'No'
 algebraic_topology.fundamental_groupoid.basic: 'No'
@@ -1523,7 +1523,7 @@ data.mv_polynomial.derivation: 'No'
 data.mv_polynomial.division: Yes mathlib4#3100 72c366d0475675f1309d3027d3d7d47ee4423951
 data.mv_polynomial.equiv: Yes mathlib4#2997 70fd9563a21e7b963887c9360bd29b2393e6225a
 data.mv_polynomial.expand: Yes mathlib4#3261 5da451b4c96b4c2e122c0325a7fce17d62ee46c6
-data.mv_polynomial.funext: No mathlib4#3225 da01792ca4894d4f3a98d06b6c50455e5ed25da3
+data.mv_polynomial.funext: Yes mathlib4#3225 da01792ca4894d4f3a98d06b6c50455e5ed25da3
 data.mv_polynomial.invertible: Yes mathlib4#2963 f6c030fea3c2809bb489bc8901f307bf6b4bf0c0
 data.mv_polynomial.monad: Yes mathlib4#2887 5120cf49cb659e2499edd7e4d336a04efd598f2f
 data.mv_polynomial.pderiv: 'No'
@@ -2538,7 +2538,7 @@ ring_theory.algebraic: 'No'
 ring_theory.algebraic_independent: 'No'
 ring_theory.artinian: 'No'
 ring_theory.bezout: 'No'
-ring_theory.chain_of_divisors: No mathlib4#3056 f694c7dead66f5d4c80f446c796a5aad14707f0e
+ring_theory.chain_of_divisors: Yes mathlib4#3056 f694c7dead66f5d4c80f446c796a5aad14707f0e
 ring_theory.class_group: 'No'
 ring_theory.complex: 'No'
 ring_theory.congruence: Yes mathlib4#1629 9003f28797c0664a49e4179487267c494477d853
