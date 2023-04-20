@@ -2641,16 +2641,9 @@ algebraic_topology.dold_kan.degeneracies:
 algebraic_topology.dold_kan.equivalence_additive:
   ported: false
 algebraic_topology.dold_kan.faces:
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/Faces.lean
-  mathlib4_pr: 3548
-  ported: false
+  mathlib4_pr: 3526
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
@@ -5303,14 +5296,9 @@ category_theory.preadditive.biproducts:
     commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
     repo: leanprover-community/mathlib
 category_theory.preadditive.eilenberg_moore:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/EilenbergMoore.lean
   mathlib4_pr: 3546
-  ported: false
+  ported: true
   source:
     commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
     repo: leanprover-community/mathlib
@@ -9265,14 +9253,9 @@ data.seq.computation:
     commit: 1f0096e6caa61e9c849ec2adbd227e960e9dff58
     repo: leanprover-community/mathlib
 data.seq.parallel:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Seq/Parallel.lean
   mathlib4_pr: 3512
-  ported: false
+  ported: true
   source:
     commit: a7e36e48519ab281320c4d192da6a7b348ce40ad
     repo: leanprover-community/mathlib
@@ -11099,16 +11082,9 @@ linear_algebra.matrix.circulant:
     commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
     repo: leanprover-community/mathlib
 linear_algebra.matrix.determinant:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Determinant.lean
-  mathlib4_pr: 3547
-  ported: false
+  mathlib4_pr: 3540
+  ported: true
   source:
     commit: c3019c79074b0619edb4b27553a91b2e82242395
     repo: leanprover-community/mathlib
@@ -11137,8 +11113,6 @@ linear_algebra.matrix.ldl:
   ported: false
 linear_algebra.matrix.mv_polynomial:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: bfd4f2
     name: delegated
   - color: 006B75
@@ -11165,7 +11139,17 @@ linear_algebra.matrix.polynomial:
 linear_algebra.matrix.pos_def:
   ported: false
 linear_algebra.matrix.reindex:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/Reindex.lean
+  mathlib4_pr: 3549
   ported: false
+  source:
+    commit: 1cfdf5f34e1044ecb65d10be753008baaf118edf
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.schur_complement:
   ported: false
 linear_algebra.matrix.sesquilinear_form:
@@ -13244,6 +13228,8 @@ ring_theory.chain_of_divisors:
     name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/ChainOfDivisors.lean
   mathlib4_pr: 3056
   ported: false

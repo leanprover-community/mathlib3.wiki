@@ -499,7 +499,7 @@ algebraic_topology.dold_kan.compatibility: Yes mathlib4#3188 160f568dcf772b24777
 algebraic_topology.dold_kan.decomposition: No mathlib4#3548 9af20344b24ef1801b599d296aaed8b9fffdc360
 algebraic_topology.dold_kan.degeneracies: 'No'
 algebraic_topology.dold_kan.equivalence_additive: 'No'
-algebraic_topology.dold_kan.faces: No mathlib4#3548 70fd9563a21e7b963887c9360bd29b2393e6225a
+algebraic_topology.dold_kan.faces: Yes mathlib4#3526 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebraic_topology.dold_kan.functor_gamma: 'No'
 algebraic_topology.dold_kan.functor_n: No mathlib4#3548 1995c7bbdbb0adb1b6d5acdc654f6cf46ed96cfa
 algebraic_topology.dold_kan.gamma_comp_n: 'No'
@@ -1089,7 +1089,7 @@ category_theory.preadditive.Mat: 'No'
 category_theory.preadditive.additive_functor: Yes mathlib4#2779 ee89acdf96a0b45afe3eea493bceb2a80a0f2efa
 category_theory.preadditive.basic: Yes mathlib4#2735 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.preadditive.biproducts: Yes mathlib4#2760 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
-category_theory.preadditive.eilenberg_moore: No mathlib4#3546 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
+category_theory.preadditive.eilenberg_moore: Yes mathlib4#3546 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.preadditive.endo_functor: 'No'
 category_theory.preadditive.functor_category: Yes mathlib4#2746 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.preadditive.generator: 'No'
@@ -1709,7 +1709,7 @@ data.real.sqrt: Yes mathlib4#2674 f2ce6086713c78a7f880485f7917ea547a215982
 data.rel: Yes mathlib4#1134 706d88f2b8fdfeb0b22796433d7a6c1a010af9f2
 data.semiquot: Yes mathlib4#1275 09597669f02422ed388036273d8848119699c22f
 data.seq.computation: Yes mathlib4#1216 1f0096e6caa61e9c849ec2adbd227e960e9dff58
-data.seq.parallel: No mathlib4#3512 a7e36e48519ab281320c4d192da6a7b348ce40ad
+data.seq.parallel: Yes mathlib4#3512 a7e36e48519ab281320c4d192da6a7b348ce40ad
 data.seq.seq: Yes mathlib4#3187 a7e36e48519ab281320c4d192da6a7b348ce40ad
 data.seq.wseq: Yes mathlib4#3405 a7e36e48519ab281320c4d192da6a7b348ce40ad
 data.set.Union_lift: Yes mathlib4#1193 207cfac9fcd06138865b5d04f7091e46d9320432
@@ -2058,7 +2058,7 @@ linear_algebra.matrix.charpoly.finite_field: 'No'
 linear_algebra.matrix.charpoly.linear_map: 'No'
 linear_algebra.matrix.charpoly.minpoly: 'No'
 linear_algebra.matrix.circulant: No mathlib4#3465 3e068ece210655b7b9a9477c3aff38a492400aa1
-linear_algebra.matrix.determinant: No mathlib4#3547 c3019c79074b0619edb4b27553a91b2e82242395
+linear_algebra.matrix.determinant: Yes mathlib4#3540 c3019c79074b0619edb4b27553a91b2e82242395
 linear_algebra.matrix.diagonal: 'No'
 linear_algebra.matrix.dot_product: Yes mathlib4#3311 5ac1dab1670014b4c07a82c86a67f3d064a1b3e1
 linear_algebra.matrix.dual: 'No'
@@ -2074,7 +2074,7 @@ linear_algebra.matrix.nonsingular_inverse: 'No'
 linear_algebra.matrix.orthogonal: Yes mathlib4#3235 790e98fbb5ec433d89d833320954607e79ae9071
 linear_algebra.matrix.polynomial: 'No'
 linear_algebra.matrix.pos_def: 'No'
-linear_algebra.matrix.reindex: 'No'
+linear_algebra.matrix.reindex: No mathlib4#3549 1cfdf5f34e1044ecb65d10be753008baaf118edf
 linear_algebra.matrix.schur_complement: 'No'
 linear_algebra.matrix.sesquilinear_form: 'No'
 linear_algebra.matrix.special_linear_group: 'No'
