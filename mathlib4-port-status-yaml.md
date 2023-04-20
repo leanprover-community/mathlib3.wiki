@@ -10986,8 +10986,8 @@ linear_algebra.free_module.ideal_quotient:
   ported: false
 linear_algebra.free_module.pid:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/FreeModule/PID.lean
