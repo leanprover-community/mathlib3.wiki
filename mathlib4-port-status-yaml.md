@@ -5282,8 +5282,8 @@ category_theory.preadditive.biproducts:
     repo: leanprover-community/mathlib
 category_theory.preadditive.eilenberg_moore:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/EilenbergMoore.lean
@@ -10986,8 +10986,8 @@ linear_algebra.free_module.ideal_quotient:
   ported: false
 linear_algebra.free_module.pid:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/FreeModule/PID.lean
