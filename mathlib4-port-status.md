@@ -891,7 +891,7 @@ category_theory.discrete_category: Yes mathlib4#2326 369525b73f229ccd76a6ec0e0e0
 category_theory.elements: Yes mathlib4#2815 8a318021995877a44630c898d0b2bc376fceef3b
 category_theory.elementwise: Yes mathlib4#2872 70fd9563a21e7b963887c9360bd29b2393e6225a
   blocked by missing elementwise tactic
-category_theory.endofunctor.algebra: 'No'
+category_theory.endofunctor.algebra: No mathlib4#3541 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.endomorphism: Yes mathlib4#2310 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.enriched.basic: 'No'
 category_theory.epi_mono: Yes mathlib4#2292 48085f140e684306f9e7da907cd5932056d1aded
@@ -2058,7 +2058,7 @@ linear_algebra.matrix.charpoly.finite_field: 'No'
 linear_algebra.matrix.charpoly.linear_map: 'No'
 linear_algebra.matrix.charpoly.minpoly: 'No'
 linear_algebra.matrix.circulant: No mathlib4#3465 3e068ece210655b7b9a9477c3aff38a492400aa1
-linear_algebra.matrix.determinant: 'No'
+linear_algebra.matrix.determinant: No mathlib4#3540 c3019c79074b0619edb4b27553a91b2e82242395
 linear_algebra.matrix.diagonal: 'No'
 linear_algebra.matrix.dot_product: Yes mathlib4#3311 5ac1dab1670014b4c07a82c86a67f3d064a1b3e1
 linear_algebra.matrix.dual: 'No'
