@@ -2072,7 +2072,7 @@ linear_algebra.matrix.mv_polynomial: No mathlib4#3547 3e068ece210655b7b9a9477c3a
 linear_algebra.matrix.nondegenerate: 'No'
 linear_algebra.matrix.nonsingular_inverse: 'No'
 linear_algebra.matrix.orthogonal: Yes mathlib4#3235 790e98fbb5ec433d89d833320954607e79ae9071
-linear_algebra.matrix.polynomial: 'No'
+linear_algebra.matrix.polynomial: No mathlib4#3550 70fd9563a21e7b963887c9360bd29b2393e6225a
 linear_algebra.matrix.pos_def: 'No'
 linear_algebra.matrix.reindex: No mathlib4#3549 1cfdf5f34e1044ecb65d10be753008baaf118edf
 linear_algebra.matrix.schur_complement: 'No'
