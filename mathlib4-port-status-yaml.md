@@ -11186,7 +11186,15 @@ linear_algebra.matrix.symmetric:
     commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
     repo: leanprover-community/mathlib
 linear_algebra.matrix.to_lin:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/ToLin.lean
+  mathlib4_pr: 3552
   ported: false
+  source:
+    commit: 0e2aab2b0d521f060f62a14d2cf2e2c54e8491d6
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.to_linear_equiv:
   ported: false
 linear_algebra.matrix.trace:
