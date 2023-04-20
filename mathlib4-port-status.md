@@ -1203,7 +1203,7 @@ combinatorics.simple_graph.adj_matrix: Yes mathlib4#3287 3e068ece210655b7b9a9477
 combinatorics.simple_graph.basic: Yes mathlib4#1883 c6ef6387ede9983aee397d442974e61f89dfd87b
 combinatorics.simple_graph.clique: Yes mathlib4#2489 cd7f0626a0b04be1dda223a26123313514a55fb4
 combinatorics.simple_graph.coloring: Yes mathlib4#2526 70fd9563a21e7b963887c9360bd29b2393e6225a
-combinatorics.simple_graph.connectivity: Yes mathlib4#2514 e876965f7ee86f683b44e2f462ab5bfb47f993b3
+combinatorics.simple_graph.connectivity: Yes mathlib4#2514 b99e2d58a5e6861833fa8de11e51a81144258db4
 combinatorics.simple_graph.degree_sum: Yes mathlib4#2895 90659cbe25e59ec302e2fb92b00e9732160cc620
 combinatorics.simple_graph.density: Yes mathlib4#2492 a4ec43f53b0bd44c697bcc3f5a62edd56f269ef1
 combinatorics.simple_graph.ends.defs: 'No'
@@ -2038,7 +2038,7 @@ linear_algebra.free_module.finite.basic: Yes mathlib4#3364 59628387770d82eb6f6dd
 linear_algebra.free_module.finite.matrix: 'No'
 linear_algebra.free_module.finite.rank: Yes mathlib4#3455 e95e4f92c8f8da3c7f693c3ec948bcf9b6683f51
 linear_algebra.free_module.ideal_quotient: 'No'
-linear_algebra.free_module.pid: 'No'
+linear_algebra.free_module.pid: Yes mathlib4#3434 210657c4ea4a4a7b234392f70a3a2a83346dfa90
 linear_algebra.free_module.rank: Yes mathlib4#3377 465d4301d8da5945ef1dc1b29fb34c2f2b315ac4
 linear_algebra.free_module.strong_rank_condition: 'No'
 linear_algebra.general_linear_group: Yes mathlib4#2035 2705404e701abc6b3127da906f40bae062a169c9

@@ -5975,7 +5975,7 @@ combinatorics.simple_graph.connectivity:
   mathlib4_pr: 2514
   ported: true
   source:
-    commit: e876965f7ee86f683b44e2f462ab5bfb47f993b3
+    commit: b99e2d58a5e6861833fa8de11e51a81144258db4
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.degree_sum:
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/DegreeSum.lean
@@ -11003,7 +11003,12 @@ linear_algebra.free_module.finite.rank:
 linear_algebra.free_module.ideal_quotient:
   ported: false
 linear_algebra.free_module.pid:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/FreeModule/PID.lean
+  mathlib4_pr: 3434
+  ported: true
+  source:
+    commit: 210657c4ea4a4a7b234392f70a3a2a83346dfa90
+    repo: leanprover-community/mathlib
 linear_algebra.free_module.rank:
   mathlib4_file: Mathlib/LinearAlgebra/FreeModule/Rank.lean
   mathlib4_pr: 3377
