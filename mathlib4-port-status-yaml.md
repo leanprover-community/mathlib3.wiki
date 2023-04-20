@@ -7828,10 +7828,12 @@ data.matrix.rank:
   ported: false
 data.matrix.reflection:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Data/Matrix/Reflection.lean
   mathlib4_pr: 3551
   ported: false
@@ -8044,10 +8046,10 @@ data.mv_polynomial.expand:
     repo: leanprover-community/mathlib
 data.mv_polynomial.funext:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/MvPolynomial/Funext.lean
   mathlib4_pr: 3225
   ported: false
@@ -11172,10 +11174,10 @@ linear_algebra.matrix.pos_def:
   ported: false
 linear_algebra.matrix.reindex:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Reindex.lean
   mathlib4_pr: 3549
   ported: false
