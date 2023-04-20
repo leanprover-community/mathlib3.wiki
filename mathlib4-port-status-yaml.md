@@ -11003,8 +11003,8 @@ linear_algebra.matrix.absolute_value:
   ported: false
 linear_algebra.matrix.adjugate:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Adjugate.lean
