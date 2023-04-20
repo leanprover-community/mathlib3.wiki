@@ -5074,10 +5074,10 @@ category_theory.monad.monadicity:
   ported: false
 category_theory.monad.products:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Monad/Products.lean
   mathlib4_pr: 3553
   ported: false
