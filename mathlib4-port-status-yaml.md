@@ -2628,8 +2628,6 @@ algebraic_topology.dold_kan.decomposition:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/Decomposition.lean
   mathlib4_pr: 3548
   ported: false
@@ -2657,8 +2655,6 @@ algebraic_topology.dold_kan.functor_n:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/FunctorN.lean
   mathlib4_pr: 3548
   ported: false
@@ -2686,8 +2682,6 @@ algebraic_topology.dold_kan.n_reflects_iso:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/NReflectsIso.lean
   mathlib4_pr: 3548
   ported: false
@@ -2711,8 +2705,6 @@ algebraic_topology.dold_kan.p_infty:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/PInfty.lean
   mathlib4_pr: 3548
   ported: false
@@ -5071,14 +5063,9 @@ category_theory.monad.limits:
 category_theory.monad.monadicity:
   ported: false
 category_theory.monad.products:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Monad/Products.lean
   mathlib4_pr: 3553
-  ported: false
+  ported: true
   source:
     commit: d6814c584384ddf2825ff038e868451a7c956f31
     repo: leanprover-community/mathlib
