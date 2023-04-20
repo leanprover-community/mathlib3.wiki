@@ -7812,14 +7812,9 @@ data.matrix.rank:
     message: Please wait for mathlib3#18818
   ported: false
 data.matrix.reflection:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Matrix/Reflection.lean
   mathlib4_pr: 3551
-  ported: false
+  ported: true
   source:
     commit: 820b22968a2bc4a47ce5cf1d2f36a9ebe52510aa
     repo: leanprover-community/mathlib
