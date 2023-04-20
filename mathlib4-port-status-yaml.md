@@ -11078,8 +11078,10 @@ linear_algebra.matrix.circulant:
     repo: leanprover-community/mathlib
 linear_algebra.matrix.determinant:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Determinant.lean
@@ -11113,8 +11115,10 @@ linear_algebra.matrix.ldl:
   ported: false
 linear_algebra.matrix.mv_polynomial:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/MvPolynomial.lean
