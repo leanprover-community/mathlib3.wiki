@@ -1037,7 +1037,7 @@ category_theory.monad.basic: Yes mathlib4#2969 9c6816cab5872990d450d2c2e78321761
 category_theory.monad.coequalizer: 'No'
 category_theory.monad.equiv_mon: 'No'
 category_theory.monad.kleisli: Yes mathlib4#3209 545f0fb9837ce297da8eae0fec799d70191e97d4
-category_theory.monad.limits: No mathlib4#3533 70fd9563a21e7b963887c9360bd29b2393e6225a
+category_theory.monad.limits: Yes mathlib4#3533 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.monad.monadicity: 'No'
 category_theory.monad.products: Yes mathlib4#3553 d6814c584384ddf2825ff038e868451a7c956f31
 category_theory.monad.types: Yes mathlib4#3504 7c77279eec0b350e1e15ebda7cc4f74ee3fd58fb
