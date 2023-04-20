@@ -2048,7 +2048,7 @@ linear_algebra.lagrange: 'No'
 linear_algebra.linear_independent: Yes mathlib4#2436 6d584f1709bedbed9175bd9350df46599bdd7213
 linear_algebra.linear_pmap: Yes mathlib4#2422 8709a597a377df3433d863887978b3d01a07c587
 linear_algebra.matrix.absolute_value: 'No'
-linear_algebra.matrix.adjugate: 'No'
+linear_algebra.matrix.adjugate: No mathlib4#3554 0e2aab2b0d521f060f62a14d2cf2e2c54e8491d6
 linear_algebra.matrix.basis: 'No'
 linear_algebra.matrix.bilinear_form: 'No'
 linear_algebra.matrix.block: 'No'
@@ -2068,11 +2068,11 @@ linear_algebra.matrix.hermitian: 'No'
 linear_algebra.matrix.invariant_basis_number: 'No'
 linear_algebra.matrix.is_diag: 'No'
 linear_algebra.matrix.ldl: 'No'
-linear_algebra.matrix.mv_polynomial: No mathlib4#3547 3e068ece210655b7b9a9477c3aff38a492400aa1
+linear_algebra.matrix.mv_polynomial: No mathlib4#3554 3e068ece210655b7b9a9477c3aff38a492400aa1
 linear_algebra.matrix.nondegenerate: 'No'
 linear_algebra.matrix.nonsingular_inverse: 'No'
 linear_algebra.matrix.orthogonal: Yes mathlib4#3235 790e98fbb5ec433d89d833320954607e79ae9071
-linear_algebra.matrix.polynomial: No mathlib4#3550 70fd9563a21e7b963887c9360bd29b2393e6225a
+linear_algebra.matrix.polynomial: No mathlib4#3554 70fd9563a21e7b963887c9360bd29b2393e6225a
 linear_algebra.matrix.pos_def: 'No'
 linear_algebra.matrix.reindex: No mathlib4#3549 1cfdf5f34e1044ecb65d10be753008baaf118edf
 linear_algebra.matrix.schur_complement: 'No'
