@@ -5955,8 +5955,8 @@ combinatorics.simple_graph.connectivity:
   mathlib4_pr: 2514
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3545
@@ -11080,8 +11080,8 @@ linear_algebra.matrix.determinant:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Determinant.lean
@@ -11117,8 +11117,8 @@ linear_algebra.matrix.mv_polynomial:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/MvPolynomial.lean
