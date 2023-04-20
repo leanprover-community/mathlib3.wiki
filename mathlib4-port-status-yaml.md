@@ -5953,6 +5953,13 @@ combinatorics.simple_graph.coloring:
 combinatorics.simple_graph.connectivity:
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Connectivity.lean
   mathlib4_pr: 2514
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3545
   ported: true
   source:
     commit: e876965f7ee86f683b44e2f462ab5bfb47f993b3
