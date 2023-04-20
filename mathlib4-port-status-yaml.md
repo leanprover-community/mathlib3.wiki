@@ -1547,10 +1547,10 @@ algebra.monoid_algebra.grading:
   ported: false
 algebra.monoid_algebra.ideal:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/MonoidAlgebra/Ideal.lean
   mathlib4_pr: 3106
   ported: false
@@ -7828,10 +7828,10 @@ data.matrix.rank:
   ported: false
 data.matrix.reflection:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Matrix/Reflection.lean
   mathlib4_pr: 3551
   ported: false
