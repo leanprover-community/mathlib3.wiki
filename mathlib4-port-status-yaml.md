@@ -2692,14 +2692,9 @@ algebraic_topology.dold_kan.notations:
     commit: 3d7987cda72abc473c7cdbbb075170e9ac620042
     repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.p_infty:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/PInfty.lean
-  mathlib4_pr: 3548
-  ported: false
+  mathlib4_pr: 3539
+  ported: true
   source:
     commit: 31019c2504b17f85af7e0577585fad996935a317
     repo: leanprover-community/mathlib
