@@ -5973,13 +5973,6 @@ combinatorics.simple_graph.coloring:
 combinatorics.simple_graph.connectivity:
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Connectivity.lean
   mathlib4_pr: 2514
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3545
   ported: true
   source:
     commit: e876965f7ee86f683b44e2f462ab5bfb47f993b3
@@ -11010,17 +11003,7 @@ linear_algebra.free_module.finite.rank:
 linear_algebra.free_module.ideal_quotient:
   ported: false
 linear_algebra.free_module.pid:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/LinearAlgebra/FreeModule/PID.lean
-  mathlib4_pr: 3434
   ported: false
-  source:
-    commit: 210657c4ea4a4a7b234392f70a3a2a83346dfa90
-    repo: leanprover-community/mathlib
 linear_algebra.free_module.rank:
   mathlib4_file: Mathlib/LinearAlgebra/FreeModule/Rank.lean
   mathlib4_pr: 3377
