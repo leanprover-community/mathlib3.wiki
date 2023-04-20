@@ -2623,17 +2623,29 @@ algebraic_topology.dold_kan.compatibility:
     commit: 160f568dcf772b2477791c844fc605f2f91f73d1
     repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.decomposition:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/Decomposition.lean
+  mathlib4_pr: 3544
   ported: false
+  source:
+    commit: 9af20344b24ef1801b599d296aaed8b9fffdc360
+    repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.degeneracies:
   ported: false
 algebraic_topology.dold_kan.equivalence_additive:
   ported: false
 algebraic_topology.dold_kan.faces:
   labels:
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/Faces.lean
-  mathlib4_pr: 3543
+  mathlib4_pr: 3544
   ported: false
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
@@ -2642,10 +2654,12 @@ algebraic_topology.dold_kan.functor_gamma:
   ported: false
 algebraic_topology.dold_kan.functor_n:
   labels:
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/FunctorN.lean
-  mathlib4_pr: 3543
+  mathlib4_pr: 3544
   ported: false
   source:
     commit: 1995c7bbdbb0adb1b6d5acdc654f6cf46ed96cfa
@@ -2676,20 +2690,24 @@ algebraic_topology.dold_kan.notations:
     repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.p_infty:
   labels:
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/PInfty.lean
-  mathlib4_pr: 3543
+  mathlib4_pr: 3544
   ported: false
   source:
     commit: 31019c2504b17f85af7e0577585fad996935a317
     repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.projections:
   labels:
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/Projections.lean
-  mathlib4_pr: 3543
+  mathlib4_pr: 3544
   ported: false
   source:
     commit: ed98c07faf6d9de3e52771d5b00394c4294ccb4d
@@ -9209,8 +9227,8 @@ data.seq.computation:
     repo: leanprover-community/mathlib
 data.seq.parallel:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Seq/Parallel.lean
@@ -9227,14 +9245,9 @@ data.seq.seq:
     commit: a7e36e48519ab281320c4d192da6a7b348ce40ad
     repo: leanprover-community/mathlib
 data.seq.wseq:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Data/Seq/WSeq.lean
-  mathlib4_pr: 3512
-  ported: false
+  mathlib4_pr: 3405
+  ported: true
   source:
     commit: a7e36e48519ab281320c4d192da6a7b348ce40ad
     repo: leanprover-community/mathlib
@@ -10956,11 +10969,11 @@ linear_algebra.free_module.ideal_quotient:
   ported: false
 linear_algebra.free_module.pid:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  mathlib4_file: Mathlib/LinearAlgebra/FreeModule/Pid.lean
+  mathlib4_file: Mathlib/LinearAlgebra/FreeModule/PID.lean
   mathlib4_pr: 3434
   ported: false
   source:
@@ -13174,8 +13187,6 @@ ring_theory.bezout:
   ported: false
 ring_theory.chain_of_divisors:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: bfd4f2
     name: delegated
   - color: 006B75
@@ -15249,16 +15260,9 @@ topology.path_connected:
 topology.perfect:
   mathlib4_file: Mathlib/Topology/Perfect.lean
   mathlib4_pr: 2069
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3508
   ported: true
   source:
-    commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+    commit: 49b7f94aab3a3bdca1f9f34c5d818afb253b3993
     repo: leanprover-community/mathlib
 topology.quasi_separated:
   mathlib4_file: Mathlib/Topology/QuasiSeparated.lean

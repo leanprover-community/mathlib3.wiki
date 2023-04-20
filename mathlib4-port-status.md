@@ -496,12 +496,12 @@ algebraic_topology.Moore_complex: Yes mathlib4#3467 0bd2ea37bcba5769e14866170f25
 algebraic_topology.alternating_face_map_complex: Yes mathlib4#3519 88bca0ce5d22ebfd9e73e682e51d60ea13b48347
 algebraic_topology.cech_nerve: Yes mathlib4#3500 618ea3d5c99240cd7000d8376924906a148bf9ff
 algebraic_topology.dold_kan.compatibility: Yes mathlib4#3188 160f568dcf772b2477791c844fc605f2f91f73d1
-algebraic_topology.dold_kan.decomposition: 'No'
+algebraic_topology.dold_kan.decomposition: No mathlib4#3544 9af20344b24ef1801b599d296aaed8b9fffdc360
 algebraic_topology.dold_kan.degeneracies: 'No'
 algebraic_topology.dold_kan.equivalence_additive: 'No'
-algebraic_topology.dold_kan.faces: No mathlib4#3543 70fd9563a21e7b963887c9360bd29b2393e6225a
+algebraic_topology.dold_kan.faces: No mathlib4#3544 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebraic_topology.dold_kan.functor_gamma: 'No'
-algebraic_topology.dold_kan.functor_n: No mathlib4#3543 1995c7bbdbb0adb1b6d5acdc654f6cf46ed96cfa
+algebraic_topology.dold_kan.functor_n: No mathlib4#3544 1995c7bbdbb0adb1b6d5acdc654f6cf46ed96cfa
 algebraic_topology.dold_kan.gamma_comp_n: 'No'
 algebraic_topology.dold_kan.homotopies: Yes mathlib4#3523 b12099d3b7febf4209824444dd836ef5ad96db55
 algebraic_topology.dold_kan.homotopy_equivalence: 'No'
@@ -509,8 +509,8 @@ algebraic_topology.dold_kan.n_comp_gamma: 'No'
 algebraic_topology.dold_kan.n_reflects_iso: 'No'
 algebraic_topology.dold_kan.normalized: 'No'
 algebraic_topology.dold_kan.notations: Yes mathlib4#3522 3d7987cda72abc473c7cdbbb075170e9ac620042
-algebraic_topology.dold_kan.p_infty: No mathlib4#3543 31019c2504b17f85af7e0577585fad996935a317
-algebraic_topology.dold_kan.projections: No mathlib4#3543 ed98c07faf6d9de3e52771d5b00394c4294ccb4d
+algebraic_topology.dold_kan.p_infty: No mathlib4#3544 31019c2504b17f85af7e0577585fad996935a317
+algebraic_topology.dold_kan.projections: No mathlib4#3544 ed98c07faf6d9de3e52771d5b00394c4294ccb4d
 algebraic_topology.dold_kan.split_simplicial_object: 'No'
 algebraic_topology.extra_degeneracy: 'No'
 algebraic_topology.fundamental_groupoid.basic: 'No'
@@ -1711,7 +1711,7 @@ data.semiquot: Yes mathlib4#1275 09597669f02422ed388036273d8848119699c22f
 data.seq.computation: Yes mathlib4#1216 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 data.seq.parallel: No mathlib4#3512 a7e36e48519ab281320c4d192da6a7b348ce40ad
 data.seq.seq: Yes mathlib4#3187 a7e36e48519ab281320c4d192da6a7b348ce40ad
-data.seq.wseq: No mathlib4#3512 a7e36e48519ab281320c4d192da6a7b348ce40ad
+data.seq.wseq: Yes mathlib4#3405 a7e36e48519ab281320c4d192da6a7b348ce40ad
 data.set.Union_lift: Yes mathlib4#1193 207cfac9fcd06138865b5d04f7091e46d9320432
 data.set.accumulate: Yes mathlib4#1210 207cfac9fcd06138865b5d04f7091e46d9320432
 data.set.basic: Yes mathlib4#892 29cb56a7b35f72758b05a30490e1f10bd62c35c1
@@ -2937,7 +2937,7 @@ topology.paracompact: Yes mathlib4#2036 2705404e701abc6b3127da906f40bae062a169c9
 topology.partial: Yes mathlib4#2081 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.partition_of_unity: 'No'
 topology.path_connected: Yes mathlib4#2755 f2ce6086713c78a7f880485f7917ea547a215982
-topology.perfect: Yes mathlib4#2069 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+topology.perfect: Yes mathlib4#2069 49b7f94aab3a3bdca1f9f34c5d818afb253b3993
 topology.quasi_separated: Yes mathlib4#2261 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.semicontinuous: Yes mathlib4#2856 f2ce6086713c78a7f880485f7917ea547a215982
 topology.separation: Yes mathlib4#1940 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
