@@ -5037,10 +5037,10 @@ category_theory.localization.predicate:
     repo: leanprover-community/mathlib
 category_theory.monad.adjunction:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Monad/Adjunction.lean
@@ -5076,10 +5076,10 @@ category_theory.monad.kleisli:
     repo: leanprover-community/mathlib
 category_theory.monad.limits:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Monad/Limits.lean
