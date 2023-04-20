@@ -5091,7 +5091,17 @@ category_theory.monad.limits:
 category_theory.monad.monadicity:
   ported: false
 category_theory.monad.products:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Monad/Products.lean
+  mathlib4_pr: 3553
   ported: false
+  source:
+    commit: d6814c584384ddf2825ff038e868451a7c956f31
+    repo: leanprover-community/mathlib
 category_theory.monad.types:
   mathlib4_file: Mathlib/CategoryTheory/Monad/Types.lean
   mathlib4_pr: 3504
