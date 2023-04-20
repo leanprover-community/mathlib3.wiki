@@ -2632,12 +2632,10 @@ algebraic_topology.dold_kan.faces:
   labels:
   - color: e899cd
     name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/Faces.lean
-  mathlib4_pr: 3536
+  mathlib4_pr: 3539
   ported: false
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
@@ -2671,17 +2669,25 @@ algebraic_topology.dold_kan.notations:
     commit: 3d7987cda72abc473c7cdbbb075170e9ac620042
     repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.p_infty:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/PInfty.lean
+  mathlib4_pr: 3539
   ported: false
+  source:
+    commit: 31019c2504b17f85af7e0577585fad996935a317
+    repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.projections:
   labels:
   - color: e899cd
     name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/Projections.lean
-  mathlib4_pr: 3536
+  mathlib4_pr: 3539
   ported: false
   source:
     commit: ed98c07faf6d9de3e52771d5b00394c4294ccb4d

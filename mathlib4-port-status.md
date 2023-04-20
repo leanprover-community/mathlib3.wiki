@@ -499,7 +499,7 @@ algebraic_topology.dold_kan.compatibility: Yes mathlib4#3188 160f568dcf772b24777
 algebraic_topology.dold_kan.decomposition: 'No'
 algebraic_topology.dold_kan.degeneracies: 'No'
 algebraic_topology.dold_kan.equivalence_additive: 'No'
-algebraic_topology.dold_kan.faces: No mathlib4#3536 70fd9563a21e7b963887c9360bd29b2393e6225a
+algebraic_topology.dold_kan.faces: No mathlib4#3539 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebraic_topology.dold_kan.functor_gamma: 'No'
 algebraic_topology.dold_kan.functor_n: 'No'
 algebraic_topology.dold_kan.gamma_comp_n: 'No'
@@ -509,8 +509,8 @@ algebraic_topology.dold_kan.n_comp_gamma: 'No'
 algebraic_topology.dold_kan.n_reflects_iso: 'No'
 algebraic_topology.dold_kan.normalized: 'No'
 algebraic_topology.dold_kan.notations: Yes mathlib4#3522 3d7987cda72abc473c7cdbbb075170e9ac620042
-algebraic_topology.dold_kan.p_infty: 'No'
-algebraic_topology.dold_kan.projections: No mathlib4#3536 ed98c07faf6d9de3e52771d5b00394c4294ccb4d
+algebraic_topology.dold_kan.p_infty: No mathlib4#3539 31019c2504b17f85af7e0577585fad996935a317
+algebraic_topology.dold_kan.projections: No mathlib4#3539 ed98c07faf6d9de3e52771d5b00394c4294ccb4d
 algebraic_topology.dold_kan.split_simplicial_object: 'No'
 algebraic_topology.extra_degeneracy: 'No'
 algebraic_topology.fundamental_groupoid.basic: 'No'
