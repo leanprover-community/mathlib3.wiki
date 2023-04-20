@@ -2622,8 +2622,6 @@ algebraic_topology.dold_kan.compatibility:
     repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.decomposition:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
@@ -2649,8 +2647,6 @@ algebraic_topology.dold_kan.functor_gamma:
   ported: false
 algebraic_topology.dold_kan.functor_n:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
@@ -2676,8 +2672,6 @@ algebraic_topology.dold_kan.n_comp_gamma:
   ported: false
 algebraic_topology.dold_kan.n_reflects_iso:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
@@ -2699,8 +2693,6 @@ algebraic_topology.dold_kan.notations:
     repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.p_infty:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
