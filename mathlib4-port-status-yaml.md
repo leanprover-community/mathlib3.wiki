@@ -13835,8 +13835,6 @@ ring_theory.witt_vector.witt_polynomial:
     name: WIP
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/RingTheory/WittVector/WittPolynomial.lean
   mathlib4_pr: 3355
   ported: false
