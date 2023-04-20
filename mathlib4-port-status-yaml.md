@@ -11187,6 +11187,8 @@ linear_algebra.matrix.symmetric:
     repo: leanprover-community/mathlib
 linear_algebra.matrix.to_lin:
   labels:
+  - color: c5c5c5
+    name: please-adopt
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/ToLin.lean
