@@ -2624,8 +2624,6 @@ algebraic_topology.dold_kan.compatibility:
     repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.decomposition:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
@@ -2642,8 +2640,6 @@ algebraic_topology.dold_kan.equivalence_additive:
   ported: false
 algebraic_topology.dold_kan.faces:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
@@ -2658,8 +2654,6 @@ algebraic_topology.dold_kan.functor_gamma:
   ported: false
 algebraic_topology.dold_kan.functor_n:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
@@ -2696,8 +2690,6 @@ algebraic_topology.dold_kan.notations:
     repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.p_infty:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
@@ -2710,8 +2702,6 @@ algebraic_topology.dold_kan.p_infty:
     repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.projections:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
@@ -5291,7 +5281,17 @@ category_theory.preadditive.biproducts:
     commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
     repo: leanprover-community/mathlib
 category_theory.preadditive.eilenberg_moore:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Preadditive/EilenbergMoore.lean
+  mathlib4_pr: 3546
   ported: false
+  source:
+    commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
+    repo: leanprover-community/mathlib
 category_theory.preadditive.endo_functor:
   ported: false
 category_theory.preadditive.functor_category:
@@ -9244,10 +9244,10 @@ data.seq.computation:
     repo: leanprover-community/mathlib
 data.seq.parallel:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Seq/Parallel.lean
   mathlib4_pr: 3512
   ported: false
