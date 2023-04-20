@@ -1031,7 +1031,7 @@ category_theory.linear.yoneda: 'No'
 category_theory.localization.construction: Yes mathlib4#2917 1a5e56f2166e4e9d0964c71f4273b1d39227678d
 category_theory.localization.opposite: Yes mathlib4#2949 8efef279998820353694feb6ff5631ed0d309ecc
 category_theory.localization.predicate: Yes mathlib4#2930 8efef279998820353694feb6ff5631ed0d309ecc
-category_theory.monad.adjunction: No mathlib4#3533 ea3009f6c1a37dc031f741382dbb3ed93c965620
+category_theory.monad.adjunction: Yes mathlib4#3528 ea3009f6c1a37dc031f741382dbb3ed93c965620
 category_theory.monad.algebra: Yes mathlib4#3525 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
 category_theory.monad.basic: Yes mathlib4#2969 9c6816cab5872990d450d2c2e7832176167b1c07
 category_theory.monad.coequalizer: 'No'
@@ -2068,13 +2068,13 @@ linear_algebra.matrix.hermitian: 'No'
 linear_algebra.matrix.invariant_basis_number: 'No'
 linear_algebra.matrix.is_diag: 'No'
 linear_algebra.matrix.ldl: 'No'
-linear_algebra.matrix.mv_polynomial: No mathlib4#3554 3e068ece210655b7b9a9477c3aff38a492400aa1
+linear_algebra.matrix.mv_polynomial: Yes mathlib4#3547 3e068ece210655b7b9a9477c3aff38a492400aa1
 linear_algebra.matrix.nondegenerate: 'No'
 linear_algebra.matrix.nonsingular_inverse: 'No'
 linear_algebra.matrix.orthogonal: Yes mathlib4#3235 790e98fbb5ec433d89d833320954607e79ae9071
 linear_algebra.matrix.polynomial: No mathlib4#3554 70fd9563a21e7b963887c9360bd29b2393e6225a
 linear_algebra.matrix.pos_def: 'No'
-linear_algebra.matrix.reindex: No mathlib4#3549 1cfdf5f34e1044ecb65d10be753008baaf118edf
+linear_algebra.matrix.reindex: Yes mathlib4#3549 1cfdf5f34e1044ecb65d10be753008baaf118edf
 linear_algebra.matrix.schur_complement: 'No'
 linear_algebra.matrix.sesquilinear_form: 'No'
 linear_algebra.matrix.special_linear_group: 'No'

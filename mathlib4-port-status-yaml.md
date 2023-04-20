@@ -5027,16 +5027,9 @@ category_theory.localization.predicate:
     commit: 8efef279998820353694feb6ff5631ed0d309ecc
     repo: leanprover-community/mathlib
 category_theory.monad.adjunction:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Monad/Adjunction.lean
-  mathlib4_pr: 3533
-  ported: false
+  mathlib4_pr: 3528
+  ported: true
   source:
     commit: ea3009f6c1a37dc031f741382dbb3ed93c965620
     repo: leanprover-community/mathlib
@@ -5067,8 +5060,6 @@ category_theory.monad.kleisli:
     repo: leanprover-community/mathlib
 category_theory.monad.limits:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -11128,14 +11119,9 @@ linear_algebra.matrix.is_diag:
 linear_algebra.matrix.ldl:
   ported: false
 linear_algebra.matrix.mv_polynomial:
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/MvPolynomial.lean
-  mathlib4_pr: 3554
-  ported: false
+  mathlib4_pr: 3547
+  ported: true
   source:
     commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
     repo: leanprover-community/mathlib
@@ -11165,14 +11151,9 @@ linear_algebra.matrix.polynomial:
 linear_algebra.matrix.pos_def:
   ported: false
 linear_algebra.matrix.reindex:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Reindex.lean
   mathlib4_pr: 3549
-  ported: false
+  ported: true
   source:
     commit: 1cfdf5f34e1044ecb65d10be753008baaf118edf
     repo: leanprover-community/mathlib
