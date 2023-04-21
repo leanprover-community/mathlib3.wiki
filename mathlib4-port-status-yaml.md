@@ -2629,8 +2629,6 @@ algebraic_topology.dold_kan.decomposition:
     repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.degeneracies:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/Degeneracies.lean
@@ -3787,7 +3785,17 @@ category_theory.adjunction.opposites:
     commit: 0148d455199ed64bf8eb2f493a1e7eb9211ce170
     repo: leanprover-community/mathlib
 category_theory.adjunction.over:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Adjunction/Over.lean
+  mathlib4_pr: 3562
   ported: false
+  source:
+    commit: cea27692b3fdeb328a2ddba6aabf181754543184
+    repo: leanprover-community/mathlib
 category_theory.adjunction.reflective:
   mathlib4_file: Mathlib/CategoryTheory/Adjunction/Reflective.lean
   mathlib4_pr: 2467
