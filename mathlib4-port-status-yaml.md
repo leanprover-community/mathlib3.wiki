@@ -10735,10 +10735,10 @@ linear_algebra.affine_space.finite_dimensional:
   ported: false
 linear_algebra.affine_space.independent:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/Independent.lean
   mathlib4_pr: 3341
   ported: false
@@ -11101,7 +11101,17 @@ linear_algebra.matrix.mv_polynomial:
     commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
     repo: leanprover-community/mathlib
 linear_algebra.matrix.nondegenerate:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/Nondegenerate.lean
+  mathlib4_pr: 3564
   ported: false
+  source:
+    commit: 2a32c70c78096758af93e997b978a5d461007b4f
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.nonsingular_inverse:
   ported: false
 linear_algebra.matrix.orthogonal:
