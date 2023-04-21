@@ -2377,10 +2377,10 @@ algebra.ring.units:
     repo: leanprover-community/mathlib
 algebra.ring_quot:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/RingQuot.lean
   mathlib4_pr: 3383
   ported: false
