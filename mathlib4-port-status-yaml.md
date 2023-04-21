@@ -2755,16 +2755,9 @@ algebraic_topology.dold_kan.projections:
     commit: ed98c07faf6d9de3e52771d5b00394c4294ccb4d
     repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.split_simplicial_object:
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/SplitSimplicialObject.lean
-  mathlib4_pr: 3576
-  ported: false
+  mathlib4_pr: 3563
+  ported: true
   source:
     commit: 31019c2504b17f85af7e0577585fad996935a317
     repo: leanprover-community/mathlib
