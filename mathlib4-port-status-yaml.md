@@ -6686,8 +6686,6 @@ data.finmap:
     commit: cea83e192eae2d368ab2b500a0975667da42c920
     repo: leanprover-community/mathlib
 data.finset.basic:
-  comment:
-    message: ad hoc port exists
   mathlib4_file: Mathlib/Data/Finset/Basic.lean
   mathlib4_pr: 429
   ported: true
@@ -7022,8 +7020,6 @@ data.fintype.array:
     should_port: false
   ported: false
 data.fintype.basic:
-  comment:
-    message: ad hoc port exists
   mathlib4_file: Mathlib/Data/Fintype/Basic.lean
   mathlib4_pr: 429
   ported: true
@@ -7618,8 +7614,6 @@ data.list.of_fn:
     commit: bf27744463e9620ca4e4ebe951fe83530ae6949b
     repo: leanprover-community/mathlib
 data.list.pairwise:
-  comment:
-    message: ad hoc port exists
   mathlib4_file: Mathlib/Data/List/Pairwise.lean
   mathlib4_pr: 429
   ported: true
@@ -7662,8 +7656,6 @@ data.list.prod_sigma:
     commit: dd71334db81d0bd444af1ee339a29298bef40734
     repo: leanprover-community/mathlib
 data.list.range:
-  comment:
-    message: ad hoc port exists
   mathlib4_file: Mathlib/Data/List/Range.lean
   mathlib4_pr: 433
   ported: true
@@ -7828,8 +7820,6 @@ data.multiset.antidiagonal:
     commit: 9003f28797c0664a49e4179487267c494477d853
     repo: leanprover-community/mathlib
 data.multiset.basic:
-  comment:
-    message: ad hoc port exists
   mathlib4_file: Mathlib/Data/Multiset/Basic.lean
   mathlib4_pr: 429
   ported: true
@@ -7907,8 +7897,6 @@ data.multiset.nat_antidiagonal:
     commit: 9003f28797c0664a49e4179487267c494477d853
     repo: leanprover-community/mathlib
 data.multiset.nodup:
-  comment:
-    message: ad hoc port exists
   mathlib4_file: Mathlib/Data/Multiset/Nodup.lean
   mathlib4_pr: 429
   ported: true
