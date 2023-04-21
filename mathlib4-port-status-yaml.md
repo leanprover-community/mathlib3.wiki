@@ -11002,16 +11002,9 @@ linear_algebra.linear_pmap:
 linear_algebra.matrix.absolute_value:
   ported: false
 linear_algebra.matrix.adjugate:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Adjugate.lean
   mathlib4_pr: 3554
-  ported: false
+  ported: true
   source:
     commit: 0e2aab2b0d521f060f62a14d2cf2e2c54e8491d6
     repo: leanprover-community/mathlib
@@ -11128,8 +11121,8 @@ linear_algebra.matrix.symmetric:
     repo: leanprover-community/mathlib
 linear_algebra.matrix.to_lin:
   labels:
-  - color: c5c5c5
-    name: please-adopt
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/ToLin.lean
