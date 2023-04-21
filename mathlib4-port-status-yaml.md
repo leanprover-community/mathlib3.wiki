@@ -889,6 +889,13 @@ algebra.group.order_synonym:
 algebra.group.pi:
   mathlib4_file: Mathlib/Algebra/Group/Pi.lean
   mathlib4_pr: 1088
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3570
   ported: true
   source:
     commit: b3f25363ae62cb169e72cd6b8b1ac97bacf21ca7
@@ -6688,6 +6695,13 @@ data.finmap:
 data.finset.basic:
   mathlib4_file: Mathlib/Data/Finset/Basic.lean
   mathlib4_pr: 429
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3569
   ported: true
   source:
     commit: 68cc421841f2ebb8ad2b5a35a853895feb4b850a
@@ -9266,6 +9280,13 @@ data.set.accumulate:
 data.set.basic:
   mathlib4_file: Mathlib/Data/Set/Basic.lean
   mathlib4_pr: 892
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3569
   ported: true
   source:
     commit: 29cb56a7b35f72758b05a30490e1f10bd62c35c1
@@ -12252,6 +12273,13 @@ order.basic:
 order.boolean_algebra:
   mathlib4_file: Mathlib/Order/BooleanAlgebra.lean
   mathlib4_pr: 794
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3569
   ported: true
   source:
     commit: bc7d81beddb3d6c66f71449c5bc76c38cb77cf9e
@@ -12694,6 +12722,13 @@ order.height:
 order.heyting.basic:
   mathlib4_file: Mathlib/Order/Heyting/Basic.lean
   mathlib4_pr: 793
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3569
   ported: true
   source:
     commit: 4e42a9d0a79d151ee359c270e498b1a00cc6fa4e
