@@ -497,12 +497,12 @@ algebraic_topology.alternating_face_map_complex: Yes mathlib4#3519 88bca0ce5d22e
 algebraic_topology.cech_nerve: Yes mathlib4#3500 618ea3d5c99240cd7000d8376924906a148bf9ff
 algebraic_topology.dold_kan.compatibility: Yes mathlib4#3188 160f568dcf772b2477791c844fc605f2f91f73d1
 algebraic_topology.dold_kan.decomposition: Yes mathlib4#3544 9af20344b24ef1801b599d296aaed8b9fffdc360
-algebraic_topology.dold_kan.degeneracies: No mathlib4#3563 ec1c7d810034d4202b0dd239112d1792be9f6fdc
+algebraic_topology.dold_kan.degeneracies: No mathlib4#3568 ec1c7d810034d4202b0dd239112d1792be9f6fdc
 algebraic_topology.dold_kan.equivalence_additive: 'No'
 algebraic_topology.dold_kan.faces: Yes mathlib4#3526 70fd9563a21e7b963887c9360bd29b2393e6225a
-algebraic_topology.dold_kan.functor_gamma: No mathlib4#3566 5b8284148e8149728f4b90624888d98c36284454
+algebraic_topology.dold_kan.functor_gamma: No mathlib4#3568 5b8284148e8149728f4b90624888d98c36284454
 algebraic_topology.dold_kan.functor_n: Yes mathlib4#3543 1995c7bbdbb0adb1b6d5acdc654f6cf46ed96cfa
-algebraic_topology.dold_kan.gamma_comp_n: 'No'
+algebraic_topology.dold_kan.gamma_comp_n: No mathlib4#3568 5f68029a863bdf76029fa0f7a519e6163c14152e
 algebraic_topology.dold_kan.homotopies: Yes mathlib4#3523 b12099d3b7febf4209824444dd836ef5ad96db55
 algebraic_topology.dold_kan.homotopy_equivalence: 'No'
 algebraic_topology.dold_kan.n_comp_gamma: 'No'
@@ -511,7 +511,7 @@ algebraic_topology.dold_kan.normalized: 'No'
 algebraic_topology.dold_kan.notations: Yes mathlib4#3522 3d7987cda72abc473c7cdbbb075170e9ac620042
 algebraic_topology.dold_kan.p_infty: Yes mathlib4#3539 31019c2504b17f85af7e0577585fad996935a317
 algebraic_topology.dold_kan.projections: Yes mathlib4#3536 ed98c07faf6d9de3e52771d5b00394c4294ccb4d
-algebraic_topology.dold_kan.split_simplicial_object: No mathlib4#3563 31019c2504b17f85af7e0577585fad996935a317
+algebraic_topology.dold_kan.split_simplicial_object: No mathlib4#3568 31019c2504b17f85af7e0577585fad996935a317
 algebraic_topology.extra_degeneracy: 'No'
 algebraic_topology.fundamental_groupoid.basic: 'No'
 algebraic_topology.fundamental_groupoid.fundamental_group: 'No'

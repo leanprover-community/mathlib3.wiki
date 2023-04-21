@@ -2629,12 +2629,12 @@ algebraic_topology.dold_kan.decomposition:
     repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.degeneracies:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/Degeneracies.lean
-  mathlib4_pr: 3563
+  mathlib4_pr: 3568
   ported: false
   source:
     commit: ec1c7d810034d4202b0dd239112d1792be9f6fdc
@@ -2652,12 +2652,10 @@ algebraic_topology.dold_kan.functor_gamma:
   labels:
   - color: e899cd
     name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/FunctorGamma.lean
-  mathlib4_pr: 3566
+  mathlib4_pr: 3568
   ported: false
   source:
     commit: 5b8284148e8149728f4b90624888d98c36284454
@@ -2670,7 +2668,17 @@ algebraic_topology.dold_kan.functor_n:
     commit: 1995c7bbdbb0adb1b6d5acdc654f6cf46ed96cfa
     repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.gamma_comp_n:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/GammaCompN.lean
+  mathlib4_pr: 3568
   ported: false
+  source:
+    commit: 5f68029a863bdf76029fa0f7a519e6163c14152e
+    repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.homotopies:
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/Homotopies.lean
   mathlib4_pr: 3523
@@ -2719,12 +2727,12 @@ algebraic_topology.dold_kan.projections:
     repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.split_simplicial_object:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/SplitSimplicialObject.lean
-  mathlib4_pr: 3563
+  mathlib4_pr: 3568
   ported: false
   source:
     commit: 31019c2504b17f85af7e0577585fad996935a317
