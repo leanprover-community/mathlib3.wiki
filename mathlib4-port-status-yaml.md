@@ -2628,7 +2628,17 @@ algebraic_topology.dold_kan.decomposition:
     commit: 9af20344b24ef1801b599d296aaed8b9fffdc360
     repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.degeneracies:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/Degeneracies.lean
+  mathlib4_pr: 3561
   ported: false
+  source:
+    commit: ec1c7d810034d4202b0dd239112d1792be9f6fdc
+    repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.equivalence_additive:
   ported: false
 algebraic_topology.dold_kan.faces:
