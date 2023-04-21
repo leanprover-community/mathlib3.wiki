@@ -2674,8 +2674,6 @@ algebraic_topology.dold_kan.functor_gamma:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/FunctorGamma.lean
   mathlib4_pr: 3576
   ported: false
@@ -2697,8 +2695,6 @@ algebraic_topology.dold_kan.gamma_comp_n:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/GammaCompN.lean
   mathlib4_pr: 3576
   ported: false
@@ -2722,8 +2718,6 @@ algebraic_topology.dold_kan.n_comp_gamma:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/NCompGamma.lean
   mathlib4_pr: 3576
   ported: false
@@ -14886,6 +14880,13 @@ topology.extend_from:
 topology.fiber_bundle.basic:
   mathlib4_file: Mathlib/Topology/FiberBundle/Basic.lean
   mathlib4_pr: 2862
+  mathlib4_sync_prs:
+  - labels:
+    - color: bfd4f2
+      name: delegated
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3579
   ported: true
   source:
     commit: be2c24f56783935652cefffb4bfca7e4b25d167e
