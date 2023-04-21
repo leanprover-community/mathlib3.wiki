@@ -1204,7 +1204,12 @@ algebra.homology.additive:
     commit: 200eda15d8ff5669854ff6bcc10aaf37cb70498f
     repo: leanprover-community/mathlib
 algebra.homology.augment:
+  mathlib4_file: Mathlib/Algebra/Homology/Augment.lean
+  mathlib4_pr: 3560
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 algebra.homology.complex_shape:
   mathlib4_file: Mathlib/Algebra/Homology/ComplexShape.lean
   mathlib4_pr: 635
@@ -3270,10 +3275,10 @@ analysis.normed.group.pointwise:
     repo: leanprover-community/mathlib
 analysis.normed.group.quotient:
   labels:
-  - color: e899cd
-    name: WIP
-  - color: E96E5B
-    name: awaiting-CI
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Normed/Group/Quotient.lean
   mathlib4_pr: 3457
   ported: false

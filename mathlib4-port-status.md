@@ -243,7 +243,7 @@ algebra.hom.ring: Yes mathlib4#958 cf9386b56953fb40904843af98b7a80757bbe7f9
 algebra.hom.units: Yes mathlib4#745 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 algebra.homology.Module: 'No'
 algebra.homology.additive: Yes mathlib4#3517 200eda15d8ff5669854ff6bcc10aaf37cb70498f
-algebra.homology.augment: 'No'
+algebra.homology.augment: No mathlib4#3560 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.homology.complex_shape: Yes mathlib4#635 c4658a649d216f57e99621708b09dcb3dcccbd23
 algebra.homology.differential_object: 'No'
 algebra.homology.exact: Yes mathlib4#3468 3feb151caefe53df080ca6ca67a0c6685cfd1b82
