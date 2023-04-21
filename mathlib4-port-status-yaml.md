@@ -2377,8 +2377,8 @@ algebra.ring.units:
     repo: leanprover-community/mathlib
 algebra.ring_quot:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/RingQuot.lean
