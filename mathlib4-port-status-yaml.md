@@ -11173,7 +11173,7 @@ linear_algebra.matrix.nondegenerate:
     repo: leanprover-community/mathlib
 linear_algebra.matrix.nonsingular_inverse:
   comment:
-    message: 'Please wait for mathlib3#18843
+    message: 'Please wait for mathlib3#18850
 
       '
   ported: false

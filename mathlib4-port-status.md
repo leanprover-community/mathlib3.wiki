@@ -2064,7 +2064,7 @@ linear_algebra.matrix.is_diag: 'No'
 linear_algebra.matrix.ldl: 'No'
 linear_algebra.matrix.mv_polynomial: Yes mathlib4#3547 3e068ece210655b7b9a9477c3aff38a492400aa1
 linear_algebra.matrix.nondegenerate: Yes mathlib4#3564 2a32c70c78096758af93e997b978a5d461007b4f
-linear_algebra.matrix.nonsingular_inverse: 'No Please wait for mathlib3#18843
+linear_algebra.matrix.nonsingular_inverse: 'No Please wait for mathlib3#18850
 
   '
 linear_algebra.matrix.orthogonal: Yes mathlib4#3235 790e98fbb5ec433d89d833320954607e79ae9071
