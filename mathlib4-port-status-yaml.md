@@ -13596,10 +13596,10 @@ ring_theory.mv_polynomial.homogeneous:
   ported: false
 ring_theory.mv_polynomial.ideal:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/MvPolynomial/Ideal.lean
   mathlib4_pr: 3565
   ported: false
