@@ -2621,14 +2621,9 @@ algebraic_topology.dold_kan.compatibility:
     commit: 160f568dcf772b2477791c844fc605f2f91f73d1
     repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.decomposition:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/Decomposition.lean
-  mathlib4_pr: 3548
-  ported: false
+  mathlib4_pr: 3544
+  ported: true
   source:
     commit: 9af20344b24ef1801b599d296aaed8b9fffdc360
     repo: leanprover-community/mathlib
@@ -2667,8 +2662,8 @@ algebraic_topology.dold_kan.n_comp_gamma:
   ported: false
 algebraic_topology.dold_kan.n_reflects_iso:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/NReflectsIso.lean
