@@ -12429,6 +12429,15 @@ order.cover:
 order.directed:
   mathlib4_file: Mathlib/Order/Directed.lean
   mathlib4_pr: 963
+  mathlib4_sync_prs:
+  - labels:
+    - color: f9d0c4
+      name: awaiting-author
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E35DA4
+      name: forward-port-placeholder
+    num: 2543
   ported: true
   source:
     commit: 18a5306c091183ac90884daa9373fa3b178e8607
