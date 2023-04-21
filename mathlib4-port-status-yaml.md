@@ -1651,6 +1651,15 @@ algebra.order.euclidean_absolute_value:
 algebra.order.field.basic:
   mathlib4_file: Mathlib/Algebra/Order/Field/Basic.lean
   mathlib4_pr: 1065
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3572
   ported: true
   source:
     commit: acb3d204d4ee883eb686f45d486a2a6811a01329
@@ -2057,6 +2066,15 @@ algebra.order.ring.cone:
 algebra.order.ring.defs:
   mathlib4_file: Mathlib/Algebra/Order/Ring/Defs.lean
   mathlib4_pr: 905
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3572
   ported: true
   source:
     commit: 655994e298904d7e5bbd1e18c95defd7b543eb94
@@ -2071,6 +2089,15 @@ algebra.order.ring.inj_surj:
 algebra.order.ring.lemmas:
   mathlib4_file: Mathlib/Algebra/Order/Ring/Lemmas.lean
   mathlib4_pr: 482
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3572
   ported: true
   source:
     commit: c4658a649d216f57e99621708b09dcb3dcccbd23
@@ -9434,6 +9461,15 @@ data.set.intervals.order_iso:
 data.set.intervals.pi:
   mathlib4_file: Mathlib/Data/Set/Intervals/Pi.lean
   mathlib4_pr: 1223
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3573
   ported: true
   source:
     commit: 207cfac9fcd06138865b5d04f7091e46d9320432
@@ -9455,6 +9491,15 @@ data.set.intervals.surj_on:
 data.set.intervals.unordered_interval:
   mathlib4_file: Mathlib/Data/Set/Intervals/UnorderedInterval.lean
   mathlib4_pr: 1062
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3573
   ported: true
   source:
     commit: 9003f28797c0664a49e4179487267c494477d853
