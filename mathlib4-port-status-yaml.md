@@ -2674,6 +2674,8 @@ algebraic_topology.dold_kan.functor_gamma:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/FunctorGamma.lean
   mathlib4_pr: 3576
   ported: false
@@ -2695,6 +2697,8 @@ algebraic_topology.dold_kan.gamma_comp_n:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/GammaCompN.lean
   mathlib4_pr: 3576
   ported: false
@@ -2718,6 +2722,8 @@ algebraic_topology.dold_kan.n_comp_gamma:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/NCompGamma.lean
   mathlib4_pr: 3576
   ported: false
@@ -10780,7 +10786,19 @@ linear_algebra.affine_space.basic:
     commit: 98e83c3d541c77cdb7da20d79611a780ff8e7d90
     repo: leanprover-community/mathlib
 linear_algebra.affine_space.basis:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/Basis.lean
+  mathlib4_pr: 3578
   ported: false
+  source:
+    commit: 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
+    repo: leanprover-community/mathlib
 linear_algebra.affine_space.combination:
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/Combination.lean
   mathlib4_pr: 3051
@@ -15676,6 +15694,10 @@ topology.urysohns_lemma:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 topology.vector_bundle.basic:
+  comment:
+    message: 'please wait for mathlib3#18825 and mathlib3#18826
+
+      '
   ported: false
 topology.vector_bundle.constructions:
   ported: false

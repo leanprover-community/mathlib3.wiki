@@ -1978,7 +1978,7 @@ linear_algebra.affine_space.affine_equiv: Yes mathlib4#2692 bd1fc183335ea95a9519
 linear_algebra.affine_space.affine_map: Yes mathlib4#2570 bd1fc183335ea95a9519a1630bcf901fe9326d83
 linear_algebra.affine_space.affine_subspace: Yes mathlib4#2923 e96bdfbd1e8c98a09ff75f7ac6204d142debc840
 linear_algebra.affine_space.basic: Yes mathlib4#2165 98e83c3d541c77cdb7da20d79611a780ff8e7d90
-linear_algebra.affine_space.basis: 'No'
+linear_algebra.affine_space.basis: No mathlib4#3578 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
 linear_algebra.affine_space.combination: Yes mathlib4#3051 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
 linear_algebra.affine_space.finite_dimensional: 'No'
 linear_algebra.affine_space.independent: Yes mathlib4#3341 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
@@ -2992,7 +2992,9 @@ topology.uniform_space.uniform_embedding: Yes mathlib4#2038 195fcd60ff2bfe392543
 topology.unit_interval: Yes mathlib4#2684 f2ce6086713c78a7f880485f7917ea547a215982
 topology.urysohns_bounded: 'No'
 topology.urysohns_lemma: Yes mathlib4#3490 f2ce6086713c78a7f880485f7917ea547a215982
-topology.vector_bundle.basic: 'No'
+topology.vector_bundle.basic: 'No please wait for mathlib3#18825 and mathlib3#18826
+
+  '
 topology.vector_bundle.constructions: 'No'
 topology.vector_bundle.hom: 'No'
 ```
