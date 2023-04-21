@@ -12435,8 +12435,6 @@ order.directed:
       name: awaiting-author
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E35DA4
-      name: forward-port-placeholder
     num: 2543
   ported: true
   source:
