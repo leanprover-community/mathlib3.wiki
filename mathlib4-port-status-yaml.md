@@ -11389,6 +11389,15 @@ linear_algebra.tensor_product.matrix:
 linear_algebra.tensor_product_basis:
   mathlib4_file: Mathlib/LinearAlgebra/TensorProductBasis.lean
   mathlib4_pr: 3295
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3574
   ported: true
   source:
     commit: 4977fd9da637b6e0a805c1cf460c3a6b8df3f556
