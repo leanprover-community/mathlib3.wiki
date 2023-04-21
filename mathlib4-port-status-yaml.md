@@ -10385,6 +10385,13 @@ group_theory.is_free_group:
 group_theory.monoid_localization:
   mathlib4_file: Mathlib/GroupTheory/MonoidLocalization.lean
   mathlib4_pr: 1777
+  mathlib4_sync_prs:
+  - labels:
+    - color: e899cd
+      name: WIP
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3567
   ported: true
   source:
     commit: 1f0096e6caa61e9c849ec2adbd227e960e9dff58
@@ -11166,6 +11173,10 @@ linear_algebra.matrix.symmetric:
     repo: leanprover-community/mathlib
 linear_algebra.matrix.to_lin:
   labels:
+  - color: cc317c
+    name: help-wanted
+  - color: e899cd
+    name: WIP
   - color: c5c5c5
     name: please-adopt
   - color: 006B75
