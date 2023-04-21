@@ -1551,7 +1551,12 @@ algebra.monoid_algebra.division:
 algebra.monoid_algebra.grading:
   ported: false
 algebra.monoid_algebra.ideal:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/MonoidAlgebra/Ideal.lean
+  mathlib4_pr: 3106
+  ported: true
+  source:
+    commit: 72c366d0475675f1309d3027d3d7d47ee4423951
+    repo: leanprover-community/mathlib
 algebra.monoid_algebra.no_zero_divisors:
   mathlib4_file: Mathlib/Algebra/MonoidAlgebra/NoZeroDivisors.lean
   mathlib4_pr: 2938
