@@ -2613,7 +2613,7 @@ ring_theory.matrix_algebra: 'No'
 ring_theory.multiplicity: Yes mathlib4#2962 e8638a0fcaf73e4500469f368ef9494e495099b3
 ring_theory.mv_polynomial.basic: Yes mathlib4#3329 019ead10c09bb91f49b1b7005d442960b1e0485f
 ring_theory.mv_polynomial.homogeneous: 'No'
-ring_theory.mv_polynomial.ideal: No mathlib4#3565 72c366d0475675f1309d3027d3d7d47ee4423951
+ring_theory.mv_polynomial.ideal: Yes mathlib4#3565 72c366d0475675f1309d3027d3d7d47ee4423951
 ring_theory.mv_polynomial.symmetric: Yes mathlib4#2981 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.mv_polynomial.tower: Yes mathlib4#2897 bb168510ef455e9280a152e7f31673cabd3d7496
 ring_theory.mv_polynomial.weighted_homogeneous: Yes mathlib4#3192 bcbee715ab85a4f516c814effdf232618c0322af

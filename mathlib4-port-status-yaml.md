@@ -13647,14 +13647,9 @@ ring_theory.mv_polynomial.basic:
 ring_theory.mv_polynomial.homogeneous:
   ported: false
 ring_theory.mv_polynomial.ideal:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/MvPolynomial/Ideal.lean
   mathlib4_pr: 3565
-  ported: false
+  ported: true
   source:
     commit: 72c366d0475675f1309d3027d3d7d47ee4423951
     repo: leanprover-community/mathlib
