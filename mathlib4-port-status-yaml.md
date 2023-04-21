@@ -2376,14 +2376,9 @@ algebra.ring.units:
     commit: 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
     repo: leanprover-community/mathlib
 algebra.ring_quot:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/RingQuot.lean
   mathlib4_pr: 3383
-  ported: false
+  ported: true
   source:
     commit: e5820f6c8fcf1b75bcd7738ae4da1c5896191f72
     repo: leanprover-community/mathlib
@@ -2628,16 +2623,9 @@ algebraic_topology.dold_kan.decomposition:
     commit: 9af20344b24ef1801b599d296aaed8b9fffdc360
     repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.degeneracies:
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/Degeneracies.lean
-  mathlib4_pr: 3568
-  ported: false
+  mathlib4_pr: 3561
+  ported: true
   source:
     commit: ec1c7d810034d4202b0dd239112d1792be9f6fdc
     repo: leanprover-community/mathlib
@@ -2697,14 +2685,9 @@ algebraic_topology.dold_kan.homotopy_equivalence:
 algebraic_topology.dold_kan.n_comp_gamma:
   ported: false
 algebraic_topology.dold_kan.n_reflects_iso:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/NReflectsIso.lean
   mathlib4_pr: 3548
-  ported: false
+  ported: true
   source:
     commit: 88bca0ce5d22ebfd9e73e682e51d60ea13b48347
     repo: leanprover-community/mathlib
@@ -3825,14 +3808,9 @@ category_theory.adjunction.opposites:
     commit: 0148d455199ed64bf8eb2f493a1e7eb9211ce170
     repo: leanprover-community/mathlib
 category_theory.adjunction.over:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Adjunction/Over.lean
   mathlib4_pr: 3562
-  ported: false
+  ported: true
   source:
     commit: cea27692b3fdeb328a2ddba6aabf181754543184
     repo: leanprover-community/mathlib
@@ -10769,14 +10747,9 @@ linear_algebra.affine_space.combination:
 linear_algebra.affine_space.finite_dimensional:
   ported: false
 linear_algebra.affine_space.independent:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/Independent.lean
   mathlib4_pr: 3341
-  ported: false
+  ported: true
   source:
     commit: 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
     repo: leanprover-community/mathlib
@@ -11136,14 +11109,9 @@ linear_algebra.matrix.mv_polynomial:
     commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
     repo: leanprover-community/mathlib
 linear_algebra.matrix.nondegenerate:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Nondegenerate.lean
   mathlib4_pr: 3564
-  ported: false
+  ported: true
   source:
     commit: 2a32c70c78096758af93e997b978a5d461007b4f
     repo: leanprover-community/mathlib

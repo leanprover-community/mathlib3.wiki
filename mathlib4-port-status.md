@@ -436,7 +436,7 @@ algebra.ring.regular: Yes mathlib4#795 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
 algebra.ring.semiconj: Yes mathlib4#751 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 algebra.ring.ulift: Yes mathlib4#1240 13e18cfa070ea337ea960176414f5ae3a1534aae
 algebra.ring.units: Yes mathlib4#746 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
-algebra.ring_quot: No mathlib4#3383 e5820f6c8fcf1b75bcd7738ae4da1c5896191f72
+algebra.ring_quot: Yes mathlib4#3383 e5820f6c8fcf1b75bcd7738ae4da1c5896191f72
 algebra.smul_with_zero: Yes mathlib4#1183 966e0cf0685c9cedf8a3283ac69eef4d5f2eaca2
 algebra.squarefree: Yes mathlib4#3018 00d163e35035c3577c1c79fa53b68de17781ffc1
 algebra.star.basic: Yes mathlib4#1331 30413fc89f202a090a54d78e540963ed3de0056e
@@ -497,7 +497,7 @@ algebraic_topology.alternating_face_map_complex: Yes mathlib4#3519 88bca0ce5d22e
 algebraic_topology.cech_nerve: Yes mathlib4#3500 618ea3d5c99240cd7000d8376924906a148bf9ff
 algebraic_topology.dold_kan.compatibility: Yes mathlib4#3188 160f568dcf772b2477791c844fc605f2f91f73d1
 algebraic_topology.dold_kan.decomposition: Yes mathlib4#3544 9af20344b24ef1801b599d296aaed8b9fffdc360
-algebraic_topology.dold_kan.degeneracies: No mathlib4#3568 ec1c7d810034d4202b0dd239112d1792be9f6fdc
+algebraic_topology.dold_kan.degeneracies: Yes mathlib4#3561 ec1c7d810034d4202b0dd239112d1792be9f6fdc
 algebraic_topology.dold_kan.equivalence_additive: 'No'
 algebraic_topology.dold_kan.faces: Yes mathlib4#3526 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebraic_topology.dold_kan.functor_gamma: No mathlib4#3568 5b8284148e8149728f4b90624888d98c36284454
@@ -506,7 +506,7 @@ algebraic_topology.dold_kan.gamma_comp_n: No mathlib4#3568 5f68029a863bdf76029fa
 algebraic_topology.dold_kan.homotopies: Yes mathlib4#3523 b12099d3b7febf4209824444dd836ef5ad96db55
 algebraic_topology.dold_kan.homotopy_equivalence: 'No'
 algebraic_topology.dold_kan.n_comp_gamma: 'No'
-algebraic_topology.dold_kan.n_reflects_iso: No mathlib4#3548 88bca0ce5d22ebfd9e73e682e51d60ea13b48347
+algebraic_topology.dold_kan.n_reflects_iso: Yes mathlib4#3548 88bca0ce5d22ebfd9e73e682e51d60ea13b48347
 algebraic_topology.dold_kan.normalized: 'No'
 algebraic_topology.dold_kan.notations: Yes mathlib4#3522 3d7987cda72abc473c7cdbbb075170e9ac620042
 algebraic_topology.dold_kan.p_infty: Yes mathlib4#3539 31019c2504b17f85af7e0577585fad996935a317
@@ -836,7 +836,7 @@ category_theory.adjunction.lifting: 'No'
 category_theory.adjunction.limits: Yes mathlib4#2683 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
 category_theory.adjunction.mates: Yes mathlib4#2455 cea27692b3fdeb328a2ddba6aabf181754543184
 category_theory.adjunction.opposites: Yes mathlib4#2424 0148d455199ed64bf8eb2f493a1e7eb9211ce170
-category_theory.adjunction.over: No mathlib4#3562 cea27692b3fdeb328a2ddba6aabf181754543184
+category_theory.adjunction.over: Yes mathlib4#3562 cea27692b3fdeb328a2ddba6aabf181754543184
 category_theory.adjunction.reflective: Yes mathlib4#2467 239d882c4fb58361ee8b3b39fb2091320edef10a
 category_theory.adjunction.whiskering: Yes mathlib4#2408 28aa996fc6fb4317f0083c4e6daf79878d81be33
 category_theory.arrow: Yes mathlib4#2315 32253a1a1071173b33dc7d6a218cf722c6feb514
@@ -1987,7 +1987,7 @@ linear_algebra.affine_space.basic: Yes mathlib4#2165 98e83c3d541c77cdb7da20d7961
 linear_algebra.affine_space.basis: 'No'
 linear_algebra.affine_space.combination: Yes mathlib4#3051 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
 linear_algebra.affine_space.finite_dimensional: 'No'
-linear_algebra.affine_space.independent: No mathlib4#3341 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
+linear_algebra.affine_space.independent: Yes mathlib4#3341 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
 linear_algebra.affine_space.matrix: 'No'
 linear_algebra.affine_space.midpoint: Yes mathlib4#2866 2196ab363eb097c008d4497125e0dde23fb36db2
 linear_algebra.affine_space.midpoint_zero: Yes mathlib4#3084 78261225eb5cedc61c5c74ecb44e5b385d13b733
@@ -2069,7 +2069,7 @@ linear_algebra.matrix.invariant_basis_number: 'No'
 linear_algebra.matrix.is_diag: 'No'
 linear_algebra.matrix.ldl: 'No'
 linear_algebra.matrix.mv_polynomial: Yes mathlib4#3547 3e068ece210655b7b9a9477c3aff38a492400aa1
-linear_algebra.matrix.nondegenerate: No mathlib4#3564 2a32c70c78096758af93e997b978a5d461007b4f
+linear_algebra.matrix.nondegenerate: Yes mathlib4#3564 2a32c70c78096758af93e997b978a5d461007b4f
 linear_algebra.matrix.nonsingular_inverse: 'No Please wait for mathlib3#18843
 
   '
