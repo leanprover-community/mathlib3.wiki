@@ -320,7 +320,7 @@ algebra.monoid_algebra.division: 'Yes mathlib4#3068 72c366d0475675f1309d3027d3d7
 
   '
 algebra.monoid_algebra.grading: 'No'
-algebra.monoid_algebra.ideal: No mathlib4#3106 72c366d0475675f1309d3027d3d7d47ee4423951
+algebra.monoid_algebra.ideal: 'No'
 algebra.monoid_algebra.no_zero_divisors: Yes mathlib4#2938 3e067975886cf5801e597925328c335609511b1a
 algebra.monoid_algebra.support: Yes mathlib4#2720 16749fc4661828cba18cd0f4e3c5eb66a8e80598
 algebra.monoid_algebra.to_direct_sum: 'No'
