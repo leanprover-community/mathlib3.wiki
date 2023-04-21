@@ -8854,14 +8854,9 @@ data.polynomial.mirror:
     commit: 2196ab363eb097c008d4497125e0dde23fb36db2
     repo: leanprover-community/mathlib
 data.polynomial.module:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Data/Polynomial/Module.lean
   mathlib4_pr: 3407
-  ported: false
+  ported: true
   source:
     commit: 63417e01fbc711beaf25fa73b6edb395c0cfddd0
     repo: leanprover-community/mathlib
