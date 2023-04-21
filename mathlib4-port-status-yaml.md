@@ -2670,10 +2670,10 @@ algebraic_topology.dold_kan.n_comp_gamma:
   ported: false
 algebraic_topology.dold_kan.n_reflects_iso:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/NReflectsIso.lean
   mathlib4_pr: 3548
   ported: false
@@ -2707,6 +2707,8 @@ algebraic_topology.dold_kan.split_simplicial_object:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/SplitSimplicialObject.lean
