@@ -2713,6 +2713,8 @@ algebraic_topology.dold_kan.homotopy_equivalence:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/HomotopyEquivalence.lean
@@ -2744,6 +2746,8 @@ algebraic_topology.dold_kan.normalized:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/Normalized.lean
