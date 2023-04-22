@@ -12673,6 +12673,13 @@ order.filter.curry:
 order.filter.ennreal:
   mathlib4_file: Mathlib/Order/Filter/ENNReal.lean
   mathlib4_pr: 2512
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3590
   ported: true
   source:
     commit: 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
@@ -14567,6 +14574,13 @@ topology.algebra.order.left_right_lim:
 topology.algebra.order.liminf_limsup:
   mathlib4_file: Mathlib/Topology/Algebra/Order/LiminfLimsup.lean
   mathlib4_pr: 2161
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3590
   ported: true
   source:
     commit: 98e83c3d541c77cdb7da20d79611a780ff8e7d90
