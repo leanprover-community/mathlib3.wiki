@@ -895,7 +895,7 @@ algebra.group.pi:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    num: 3570
+    num: 3587
   ported: true
   source:
     commit: b3f25363ae62cb169e72cd6b8b1ac97bacf21ca7
@@ -12327,6 +12327,13 @@ order.atoms.finite:
 order.basic:
   mathlib4_file: Mathlib/Order/Basic.lean
   mathlib4_pr: 348
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3587
   ported: true
   source:
     commit: 210657c4ea4a4a7b234392f70a3a2a83346dfa90
@@ -12960,6 +12967,13 @@ order.modular_lattice:
 order.monotone.basic:
   mathlib4_file: Mathlib/Order/Monotone/Basic.lean
   mathlib4_pr: 947
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3587
   ported: true
   source:
     commit: ac5a7cec422c3909db52e13dde2e729657d19b0e
