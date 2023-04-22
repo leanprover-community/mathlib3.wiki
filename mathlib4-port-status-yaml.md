@@ -2664,6 +2664,8 @@ algebraic_topology.dold_kan.degeneracies:
     repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.equivalence_additive:
   labels:
+  - color: e899cd
+    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
@@ -2697,6 +2699,8 @@ algebraic_topology.dold_kan.functor_n:
     repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.gamma_comp_n:
   labels:
+  - color: e899cd
+    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
@@ -2718,6 +2722,8 @@ algebraic_topology.dold_kan.homotopy_equivalence:
   ported: false
 algebraic_topology.dold_kan.n_comp_gamma:
   labels:
+  - color: e899cd
+    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
@@ -7772,6 +7778,13 @@ data.list.zip:
 data.matrix.basic:
   mathlib4_file: Mathlib/Data/Matrix/Basic.lean
   mathlib4_pr: 2960
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3589
   ported: true
   source:
     commit: 0e2aab2b0d521f060f62a14d2cf2e2c54e8491d6
@@ -12571,8 +12584,8 @@ order.directed:
       name: mathlib3-pair
     num: 3588
   - labels:
-    - color: f9d0c4
-      name: awaiting-author
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 2543
