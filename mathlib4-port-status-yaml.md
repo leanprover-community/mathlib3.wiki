@@ -1211,6 +1211,11 @@ algebra.homology.additive:
     commit: 200eda15d8ff5669854ff6bcc10aaf37cb70498f
     repo: leanprover-community/mathlib
 algebra.homology.augment:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Homology/Augment.lean
   mathlib4_pr: 3560
   ported: false
