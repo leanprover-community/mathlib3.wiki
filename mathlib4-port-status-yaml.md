@@ -2710,7 +2710,17 @@ algebraic_topology.dold_kan.homotopies:
     commit: b12099d3b7febf4209824444dd836ef5ad96db55
     repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.homotopy_equivalence:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/HomotopyEquivalence.lean
+  mathlib4_pr: 3594
   ported: false
+  source:
+    commit: f951e201d416fb50cc7826171d80aa510ec20747
+    repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.n_comp_gamma:
   labels:
   - color: 1d76db
@@ -2737,7 +2747,7 @@ algebraic_topology.dold_kan.normalized:
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/Normalized.lean
-  mathlib4_pr: 3591
+  mathlib4_pr: 3594
   ported: false
   source:
     commit: d1d69e99ed34c95266668af4e288fc1c598b9a7f
