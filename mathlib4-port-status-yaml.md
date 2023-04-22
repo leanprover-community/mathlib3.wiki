@@ -11436,7 +11436,17 @@ linear_algebra.trace:
 linear_algebra.unitary_group:
   ported: false
 linear_algebra.vandermonde:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/Vandermonde.lean
+  mathlib4_pr: 3596
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 logic.basic:
   mathlib4_file: Mathlib/Logic/Basic.lean
   mathlib4_pr: null

@@ -2115,7 +2115,7 @@ linear_algebra.tensor_product.matrix: 'No'
 linear_algebra.tensor_product_basis: Yes mathlib4#3295 4977fd9da637b6e0a805c1cf460c3a6b8df3f556
 linear_algebra.trace: 'No'
 linear_algebra.unitary_group: 'No'
-linear_algebra.vandermonde: 'No'
+linear_algebra.vandermonde: No mathlib4#3596 70fd9563a21e7b963887c9360bd29b2393e6225a
 logic.basic: Yes _ d2d8742b0c21426362a9dacebc6005db895ca963
 logic.denumerable: Yes mathlib4#1682 509de852e1de55e1efa8eacfa11df0823f26f226
 logic.embedding.basic: Yes mathlib4#700 70d50ecfd4900dd6d328da39ab7ebd516abe4025
