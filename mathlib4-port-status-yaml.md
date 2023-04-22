@@ -2736,7 +2736,17 @@ algebraic_topology.dold_kan.n_reflects_iso:
     commit: 88bca0ce5d22ebfd9e73e682e51d60ea13b48347
     repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.normalized:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/Normalized.lean
+  mathlib4_pr: 3591
   ported: false
+  source:
+    commit: d1d69e99ed34c95266668af4e288fc1c598b9a7f
+    repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.notations:
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/Notations.lean
   mathlib4_pr: 3522

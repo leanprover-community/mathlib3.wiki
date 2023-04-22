@@ -507,7 +507,7 @@ algebraic_topology.dold_kan.homotopies: Yes mathlib4#3523 b12099d3b7febf42098244
 algebraic_topology.dold_kan.homotopy_equivalence: 'No'
 algebraic_topology.dold_kan.n_comp_gamma: No mathlib4#3581 19d6240dcc5e5c8bd6e1e3c588b92e837af76f9e
 algebraic_topology.dold_kan.n_reflects_iso: Yes mathlib4#3548 88bca0ce5d22ebfd9e73e682e51d60ea13b48347
-algebraic_topology.dold_kan.normalized: 'No'
+algebraic_topology.dold_kan.normalized: No mathlib4#3591 d1d69e99ed34c95266668af4e288fc1c598b9a7f
 algebraic_topology.dold_kan.notations: Yes mathlib4#3522 3d7987cda72abc473c7cdbbb075170e9ac620042
 algebraic_topology.dold_kan.p_infty: Yes mathlib4#3539 31019c2504b17f85af7e0577585fad996935a317
 algebraic_topology.dold_kan.projections: Yes mathlib4#3536 ed98c07faf6d9de3e52771d5b00394c4294ccb4d
