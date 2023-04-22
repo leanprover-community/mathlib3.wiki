@@ -9209,7 +9209,12 @@ data.real.ereal:
 data.real.golden_ratio:
   ported: false
 data.real.hyperreal:
+  mathlib4_file: Mathlib/Data/Real/Hyperreal.lean
+  mathlib4_pr: 3586
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 data.real.irrational:
   ported: false
 data.real.nnreal:

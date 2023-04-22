@@ -1691,7 +1691,7 @@ data.real.enat_ennreal: Yes mathlib4#2529 53b216bcc1146df1c4a0a86877890ea9f1f015
 data.real.ennreal: Yes mathlib4#2388 29cb56a7b35f72758b05a30490e1f10bd62c35c1
 data.real.ereal: Yes mathlib4#2501 2196ab363eb097c008d4497125e0dde23fb36db2
 data.real.golden_ratio: 'No'
-data.real.hyperreal: 'No'
+data.real.hyperreal: No mathlib4#3586 f2ce6086713c78a7f880485f7917ea547a215982
 data.real.irrational: 'No'
 data.real.nnreal: Yes mathlib4#2234 de29c328903507bb7aff506af9135f4bdaf1849c
 data.real.pi.bounds: 'No'
