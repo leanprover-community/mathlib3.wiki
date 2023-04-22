@@ -10447,10 +10447,12 @@ group_theory.monoid_localization:
   mathlib4_pr: 1777
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 3567
   ported: true
   source:
