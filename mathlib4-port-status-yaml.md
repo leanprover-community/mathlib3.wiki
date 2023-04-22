@@ -10785,10 +10785,8 @@ linear_algebra.affine_space.basic:
     repo: leanprover-community/mathlib
 linear_algebra.affine_space.basis:
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/Basis.lean
