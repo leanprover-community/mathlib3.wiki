@@ -3769,7 +3769,17 @@ category_theory.abelian.non_preadditive:
     commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
     repo: leanprover-community/mathlib
 category_theory.abelian.opposite:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Abelian/Opposite.lean
+  mathlib4_pr: 3595
   ported: false
+  source:
+    commit: 8c75ef3517d4106e89fe524e6281d0b0545f47fc
+    repo: leanprover-community/mathlib
 category_theory.abelian.projective:
   ported: false
 category_theory.abelian.pseudoelements:

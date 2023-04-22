@@ -818,7 +818,7 @@ category_theory.abelian.injective: 'No'
 category_theory.abelian.injective_resolution: 'No'
 category_theory.abelian.left_derived: 'No'
 category_theory.abelian.non_preadditive: Yes mathlib4#2752 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
-category_theory.abelian.opposite: 'No'
+category_theory.abelian.opposite: No mathlib4#3595 8c75ef3517d4106e89fe524e6281d0b0545f47fc
 category_theory.abelian.projective: 'No'
 category_theory.abelian.pseudoelements: 'No'
 category_theory.abelian.right_derived: 'No'
