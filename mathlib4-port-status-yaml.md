@@ -14084,19 +14084,7 @@ set_theory.game.ordinal:
 set_theory.game.pgame:
   comment:
     message: Contains a local tactic `pgame_wf_tac`
-  labels:
-  - color: cc317c
-    name: help-wanted
-  - color: e899cd
-    name: WIP
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/SetTheory/Game/Pgame.lean
-  mathlib4_pr: 1512
   ported: false
-  source:
-    commit: dc9e5ba64653e017743ba5d2c28e42f9f486bf99
-    repo: leanprover-community/mathlib
 set_theory.game.short:
   ported: false
 set_theory.game.state:
