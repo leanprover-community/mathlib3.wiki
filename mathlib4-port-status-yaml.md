@@ -3770,8 +3770,6 @@ category_theory.abelian.non_preadditive:
     repo: leanprover-community/mathlib
 category_theory.abelian.opposite:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Opposite.lean
