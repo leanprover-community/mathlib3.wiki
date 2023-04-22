@@ -2677,14 +2677,9 @@ algebraic_topology.dold_kan.faces:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.functor_gamma:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/FunctorGamma.lean
-  mathlib4_pr: 3581
-  ported: false
+  mathlib4_pr: 3566
+  ported: true
   source:
     commit: 5b8284148e8149728f4b90624888d98c36284454
     repo: leanprover-community/mathlib
