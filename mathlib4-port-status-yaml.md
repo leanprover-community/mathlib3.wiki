@@ -12468,6 +12468,15 @@ order.closure:
 order.compactly_generated:
   mathlib4_file: Mathlib/Order/CompactlyGenerated.lean
   mathlib4_pr: 1976
+  mathlib4_sync_prs:
+  - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3588
   ported: true
   source:
     commit: 210657c4ea4a4a7b234392f70a3a2a83346dfa90
@@ -12553,6 +12562,14 @@ order.directed:
   mathlib4_file: Mathlib/Order/Directed.lean
   mathlib4_pr: 963
   mathlib4_sync_prs:
+  - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3588
   - labels:
     - color: f9d0c4
       name: awaiting-author
