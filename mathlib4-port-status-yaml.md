@@ -4786,8 +4786,6 @@ category_theory.limits.preserves.shapes.zero:
     repo: leanprover-community/mathlib
 category_theory.limits.presheaf:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Presheaf.lean
@@ -14943,6 +14941,8 @@ topology.extend_from:
   source:
     commit: b363547b3113d350d053abdf2884e9850a56b205
     repo: leanprover-community/mathlib
+topology.extremally_disconnected:
+  ported: false
 topology.fiber_bundle.basic:
   mathlib4_file: Mathlib/Topology/FiberBundle/Basic.lean
   mathlib4_pr: 2862
