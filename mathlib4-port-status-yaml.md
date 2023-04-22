@@ -10804,14 +10804,9 @@ linear_algebra.affine_space.basic:
     commit: 98e83c3d541c77cdb7da20d79611a780ff8e7d90
     repo: leanprover-community/mathlib
 linear_algebra.affine_space.basis:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/Basis.lean
   mathlib4_pr: 3578
-  ported: false
+  ported: true
   source:
     commit: 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
     repo: leanprover-community/mathlib
