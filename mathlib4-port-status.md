@@ -990,7 +990,7 @@ category_theory.limits.preserves.shapes.products: Yes mathlib4#2656 024a42318155
 category_theory.limits.preserves.shapes.pullbacks: Yes mathlib4#2571 f11e306adb9f2a393539d2bb4293bf1b42caa7ac
 category_theory.limits.preserves.shapes.terminal: Yes mathlib4#2579 bbe25d4d92565a5fd773e52e041a90387eee3c93
 category_theory.limits.preserves.shapes.zero: Yes mathlib4#2622 bbe25d4d92565a5fd773e52e041a90387eee3c93
-category_theory.limits.presheaf: No mathlib4#3208 70fd9563a21e7b963887c9360bd29b2393e6225a
+category_theory.limits.presheaf: Yes mathlib4#3208 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.limits.shapes.binary_products: Yes mathlib4#2507 fec1d95fc61c750c1ddbb5b1f7f48b8e811a80d7
 category_theory.limits.shapes.biproducts: Yes mathlib4#2710 ac3ae212f394f508df43e37aa093722fa9b65d31
 category_theory.limits.shapes.comm_sq: Yes mathlib4#2867 70fd9563a21e7b963887c9360bd29b2393e6225a
