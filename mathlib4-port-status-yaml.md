@@ -2713,6 +2713,8 @@ algebraic_topology.dold_kan.homotopy_equivalence:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/HomotopyEquivalence.lean
   mathlib4_pr: 3594
   ported: false
@@ -2739,6 +2741,8 @@ algebraic_topology.dold_kan.normalized:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/Normalized.lean
   mathlib4_pr: 3594
   ported: false
