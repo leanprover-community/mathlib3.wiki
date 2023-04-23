@@ -11429,8 +11429,8 @@ linear_algebra.symplectic_group:
   ported: false
 linear_algebra.tensor_algebra.basic:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/TensorAlgebra/Basic.lean
