@@ -978,7 +978,7 @@ category_theory.limits.pi: Yes mathlib4#2854 744d59af0b28d0c42f631038627df9b85ae
 category_theory.limits.preserves.basic: Yes mathlib4#2377 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
 category_theory.limits.preserves.filtered: Yes mathlib4#2749 c43486ecf2a5a17479a32ce09e4818924145e90e
 category_theory.limits.preserves.finite: Yes mathlib4#2648 024a4231815538ac739f52d08dd20a55da0d6b23
-category_theory.limits.preserves.functor_category: 'No'
+category_theory.limits.preserves.functor_category: No mathlib4#3599 7cd8adb7a9d7d0498d2e76c23cd4255f966899f5
 category_theory.limits.preserves.limits: Yes mathlib4#2379 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
 category_theory.limits.preserves.opposites: Yes mathlib4#2826 9ed4366659f4fcca0ee70310d26ac5518dcb6dd0
 category_theory.limits.preserves.shapes.binary_products: Yes mathlib4#2654 024a4231815538ac739f52d08dd20a55da0d6b23
