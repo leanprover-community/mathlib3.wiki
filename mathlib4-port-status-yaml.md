@@ -3051,7 +3051,17 @@ analysis.convex.body:
 analysis.convex.caratheodory:
   ported: false
 analysis.convex.combination:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Convex/Combination.lean
+  mathlib4_pr: 3598
   ported: false
+  source:
+    commit: 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
+    repo: leanprover-community/mathlib
 analysis.convex.complex:
   ported: false
 analysis.convex.cone.basic:
