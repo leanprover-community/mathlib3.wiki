@@ -2664,8 +2664,6 @@ algebraic_topology.dold_kan.degeneracies:
     repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.equivalence_additive:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/EquivalenceAdditive.lean
@@ -11112,6 +11110,8 @@ linear_algebra.linear_pmap:
     repo: leanprover-community/mathlib
 linear_algebra.matrix.absolute_value:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/AbsoluteValue.lean
