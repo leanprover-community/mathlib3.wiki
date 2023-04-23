@@ -4727,8 +4727,8 @@ category_theory.limits.preserves.finite:
     repo: leanprover-community/mathlib
 category_theory.limits.preserves.functor_category:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/FunctorCategory.lean
