@@ -2722,14 +2722,9 @@ algebraic_topology.dold_kan.homotopy_equivalence:
     commit: f951e201d416fb50cc7826171d80aa510ec20747
     repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.n_comp_gamma:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/NCompGamma.lean
-  mathlib4_pr: 3581
-  ported: false
+  mathlib4_pr: 3576
+  ported: true
   source:
     commit: 19d6240dcc5e5c8bd6e1e3c588b92e837af76f9e
     repo: leanprover-community/mathlib
