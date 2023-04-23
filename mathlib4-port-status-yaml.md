@@ -11428,7 +11428,17 @@ linear_algebra.std_basis:
 linear_algebra.symplectic_group:
   ported: false
 linear_algebra.tensor_algebra.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/TensorAlgebra/Basic.lean
+  mathlib4_pr: 3600
   ported: false
+  source:
+    commit: b8d2eaa69d69ce8f03179a5cda774fc0cde984e4
+    repo: leanprover-community/mathlib
 linear_algebra.tensor_algebra.grading:
   ported: false
 linear_algebra.tensor_algebra.to_tensor_power:
