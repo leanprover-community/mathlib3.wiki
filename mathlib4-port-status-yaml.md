@@ -11116,7 +11116,15 @@ linear_algebra.linear_pmap:
     commit: 8709a597a377df3433d863887978b3d01a07c587
     repo: leanprover-community/mathlib
 linear_algebra.matrix.absolute_value:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/AbsoluteValue.lean
+  mathlib4_pr: 3597
   ported: false
+  source:
+    commit: ab0a2959c83b06280ef576bc830d4aa5fe8c8e61
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.adjugate:
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Adjugate.lean
   mathlib4_pr: 3554
