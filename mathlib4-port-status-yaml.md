@@ -3073,12 +3073,14 @@ analysis.convex.intrinsic:
   ported: false
 analysis.convex.jensen:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Convex/Jensen.lean
-  mathlib4_pr: 3622
+  mathlib4_pr: 3626
   ported: false
   source:
     commit: bfad3f455b388fbcc14c49d0cac884f774f14d20
@@ -3090,7 +3092,19 @@ analysis.convex.krein_milman:
 analysis.convex.measure:
   ported: false
 analysis.convex.normed:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Convex/Normed.lean
+  mathlib4_pr: 3626
   ported: false
+  source:
+    commit: a63928c34ec358b5edcda2bf7513c50052a5230f
+    repo: leanprover-community/mathlib
 analysis.convex.partition_of_unity:
   ported: false
 analysis.convex.quasiconvex:
@@ -3142,12 +3156,14 @@ analysis.convex.strict_convex_space:
   ported: false
 analysis.convex.topology:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Convex/Topology.lean
-  mathlib4_pr: 3624
+  mathlib4_pr: 3626
   ported: false
   source:
     commit: 0e3aacdc98d25e0afe035c452d876d28cbffaa7e
@@ -4597,7 +4613,17 @@ category_theory.limits.constructions.pullbacks:
     commit: cd7a8a184d7c5635e30083eabc4baf5589c30b7a
     repo: leanprover-community/mathlib
 category_theory.limits.constructions.weakly_initial:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/WeaklyInitial.lean
+  mathlib4_pr: 3627
   ported: false
+  source:
+    commit: 239d882c4fb58361ee8b3b39fb2091320edef10a
+    repo: leanprover-community/mathlib
 category_theory.limits.constructions.zero_objects:
   mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/ZeroObjects.lean
   mathlib4_pr: 2823
@@ -5013,10 +5039,12 @@ category_theory.limits.shapes.types:
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.wide_equalizers:
   labels:
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/WideEqualizers.lean
-  mathlib4_pr: 2713
+  mathlib4_pr: 3627
   ported: false
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a

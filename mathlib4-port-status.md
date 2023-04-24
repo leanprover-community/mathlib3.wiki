@@ -624,11 +624,11 @@ analysis.convex.hull: Yes mathlib4#3147 a50170a88a47570ed186b809ca754110590f9476
 analysis.convex.independent: 'No'
 analysis.convex.integral: 'No'
 analysis.convex.intrinsic: 'No'
-analysis.convex.jensen: No mathlib4#3622 bfad3f455b388fbcc14c49d0cac884f774f14d20
+analysis.convex.jensen: No mathlib4#3626 bfad3f455b388fbcc14c49d0cac884f774f14d20
 analysis.convex.join: 'No'
 analysis.convex.krein_milman: 'No'
 analysis.convex.measure: 'No'
-analysis.convex.normed: 'No'
+analysis.convex.normed: No mathlib4#3626 a63928c34ec358b5edcda2bf7513c50052a5230f
 analysis.convex.partition_of_unity: 'No'
 analysis.convex.quasiconvex: Yes mathlib4#3412 9003f28797c0664a49e4179487267c494477d853
 analysis.convex.segment: Yes mathlib4#2869 c5773405394e073885e2a144c9ca14637e8eb963
@@ -641,7 +641,7 @@ analysis.convex.stone_separation: 'No'
 analysis.convex.strict: Yes mathlib4#3148 84dc0bd6619acaea625086d6f53cb35cdd554219
 analysis.convex.strict_convex_between: 'No'
 analysis.convex.strict_convex_space: 'No'
-analysis.convex.topology: No mathlib4#3624 0e3aacdc98d25e0afe035c452d876d28cbffaa7e
+analysis.convex.topology: No mathlib4#3626 0e3aacdc98d25e0afe035c452d876d28cbffaa7e
 analysis.convex.uniform: 'No'
 analysis.convolution: 'No'
 analysis.fourier.add_circle: 'No'
@@ -956,7 +956,7 @@ category_theory.limits.constructions.over.connected: Yes mathlib4#2831 d6814c584
 category_theory.limits.constructions.over.default: No do not port default files
 category_theory.limits.constructions.over.products: 'No'
 category_theory.limits.constructions.pullbacks: Yes mathlib4#2658 cd7a8a184d7c5635e30083eabc4baf5589c30b7a
-category_theory.limits.constructions.weakly_initial: 'No'
+category_theory.limits.constructions.weakly_initial: No mathlib4#3627 239d882c4fb58361ee8b3b39fb2091320edef10a
 category_theory.limits.constructions.zero_objects: Yes mathlib4#2823 52a270e2ea4e342c2587c106f8be904524214a4b
 category_theory.limits.creates: Yes mathlib4#2646 fe5e4ce6c72d96d77ad40ac832a6e7f8040990bc
 category_theory.limits.essentially_small: Yes mathlib4#2778 952e7ee9eaf835f322f2d01ca6cf06ed0ab6d2c5
@@ -1016,7 +1016,7 @@ category_theory.limits.shapes.strict_initial: Yes mathlib4#2695 70fd9563a21e7b96
 category_theory.limits.shapes.strong_epi: Yes mathlib4#2327 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.limits.shapes.terminal: Yes mathlib4#2459 239d882c4fb58361ee8b3b39fb2091320edef10a
 category_theory.limits.shapes.types: Yes mathlib4#2809 70fd9563a21e7b963887c9360bd29b2393e6225a
-category_theory.limits.shapes.wide_equalizers: No mathlib4#2713 70fd9563a21e7b963887c9360bd29b2393e6225a
+category_theory.limits.shapes.wide_equalizers: No mathlib4#3627 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.limits.shapes.wide_pullbacks: Yes mathlib4#2453 f187f1074fa1857c94589cc653c786cadc4c35ff
 category_theory.limits.shapes.zero_morphisms: Yes mathlib4#2621 f7707875544ef1f81b32cb68c79e0e24e45a0e76
 category_theory.limits.shapes.zero_objects: Yes mathlib4#2594 74333bd53d25b6809203a2bfae80eea5fc1fc076
