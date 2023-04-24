@@ -252,7 +252,7 @@ algebra.homology.functor: Yes mathlib4#3493 8e25bb6c1645bb80670e13848b79a54aa45c
 algebra.homology.homological_complex: Yes mathlib4#3451 88bca0ce5d22ebfd9e73e682e51d60ea13b48347
 algebra.homology.homology: Yes mathlib4#3491 618ea3d5c99240cd7000d8376924906a148bf9ff
 algebra.homology.homotopy: Yes mathlib4#3524 618ea3d5c99240cd7000d8376924906a148bf9ff
-algebra.homology.homotopy_category: No mathlib4#3602 13ff898b0eee75d3cc75d1c06a491720eaaf911d
+algebra.homology.homotopy_category: 'No'
 algebra.homology.image_to_kernel: Yes mathlib4#3459 618ea3d5c99240cd7000d8376924906a148bf9ff
 algebra.homology.opposite: 'No'
 algebra.homology.quasi_iso: 'No'
@@ -498,7 +498,7 @@ algebraic_topology.cech_nerve: Yes mathlib4#3500 618ea3d5c99240cd7000d8376924906
 algebraic_topology.dold_kan.compatibility: Yes mathlib4#3188 160f568dcf772b2477791c844fc605f2f91f73d1
 algebraic_topology.dold_kan.decomposition: Yes mathlib4#3544 9af20344b24ef1801b599d296aaed8b9fffdc360
 algebraic_topology.dold_kan.degeneracies: Yes mathlib4#3561 ec1c7d810034d4202b0dd239112d1792be9f6fdc
-algebraic_topology.dold_kan.equivalence_additive: No mathlib4#3581 19d6240dcc5e5c8bd6e1e3c588b92e837af76f9e
+algebraic_topology.dold_kan.equivalence_additive: 'No'
 algebraic_topology.dold_kan.faces: Yes mathlib4#3526 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebraic_topology.dold_kan.functor_gamma: Yes mathlib4#3566 5b8284148e8149728f4b90624888d98c36284454
 algebraic_topology.dold_kan.functor_n: Yes mathlib4#3543 1995c7bbdbb0adb1b6d5acdc654f6cf46ed96cfa
@@ -1103,7 +1103,7 @@ category_theory.preadditive.projective: 'No'
 category_theory.preadditive.projective_resolution: 'No'
 category_theory.preadditive.schur: 'No'
 category_theory.preadditive.single_obj: Yes mathlib4#3030 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
-category_theory.preadditive.yoneda.basic: No mathlib4#3603 09f981f72d43749f1fa072deade828d9c1e185bb
+category_theory.preadditive.yoneda.basic: 'No'
 category_theory.preadditive.yoneda.injective: 'No'
 category_theory.preadditive.yoneda.limits: 'No'
 category_theory.preadditive.yoneda.projective: 'No'
@@ -2052,7 +2052,7 @@ linear_algebra.matrix.charpoly.coeff: 'No'
 linear_algebra.matrix.charpoly.finite_field: 'No'
 linear_algebra.matrix.charpoly.linear_map: 'No'
 linear_algebra.matrix.charpoly.minpoly: 'No'
-linear_algebra.matrix.circulant: No mathlib4#3465 3e068ece210655b7b9a9477c3aff38a492400aa1
+linear_algebra.matrix.circulant: 'No'
 linear_algebra.matrix.determinant: Yes mathlib4#3540 c3019c79074b0619edb4b27553a91b2e82242395
 linear_algebra.matrix.diagonal: 'No'
 linear_algebra.matrix.dot_product: Yes mathlib4#3311 5ac1dab1670014b4c07a82c86a67f3d064a1b3e1

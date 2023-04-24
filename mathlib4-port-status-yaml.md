@@ -1267,17 +1267,7 @@ algebra.homology.homotopy:
     commit: 618ea3d5c99240cd7000d8376924906a148bf9ff
     repo: leanprover-community/mathlib
 algebra.homology.homotopy_category:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Algebra/Homology/HomotopyCategory.lean
-  mathlib4_pr: 3602
   ported: false
-  source:
-    commit: 13ff898b0eee75d3cc75d1c06a491720eaaf911d
-    repo: leanprover-community/mathlib
 algebra.homology.image_to_kernel:
   mathlib4_file: Mathlib/Algebra/Homology/ImageToKernel.lean
   mathlib4_pr: 3459
@@ -2655,17 +2645,7 @@ algebraic_topology.dold_kan.degeneracies:
     commit: ec1c7d810034d4202b0dd239112d1792be9f6fdc
     repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.equivalence_additive:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/EquivalenceAdditive.lean
-  mathlib4_pr: 3581
   ported: false
-  source:
-    commit: 19d6240dcc5e5c8bd6e1e3c588b92e837af76f9e
-    repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.faces:
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/Faces.lean
   mathlib4_pr: 3526
@@ -5434,17 +5414,7 @@ category_theory.preadditive.single_obj:
     commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
     repo: leanprover-community/mathlib
 category_theory.preadditive.yoneda.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/CategoryTheory/Preadditive/Yoneda/Basic.lean
-  mathlib4_pr: 3603
   ported: false
-  source:
-    commit: 09f981f72d43749f1fa072deade828d9c1e185bb
-    repo: leanprover-community/mathlib
 category_theory.preadditive.yoneda.injective:
   ported: false
 category_theory.preadditive.yoneda.limits:
@@ -11184,17 +11154,7 @@ linear_algebra.matrix.charpoly.linear_map:
 linear_algebra.matrix.charpoly.minpoly:
   ported: false
 linear_algebra.matrix.circulant:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/LinearAlgebra/Matrix/Circulant.lean
-  mathlib4_pr: 3465
   ported: false
-  source:
-    commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
-    repo: leanprover-community/mathlib
 linear_algebra.matrix.determinant:
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Determinant.lean
   mathlib4_pr: 3540
@@ -12545,6 +12505,8 @@ order.compactly_generated:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3588
@@ -12636,6 +12598,8 @@ order.directed:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3588
