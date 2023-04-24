@@ -2693,6 +2693,8 @@ algebraic_topology.dold_kan.homotopies:
     repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.homotopy_equivalence:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/HomotopyEquivalence.lean
@@ -3750,8 +3752,6 @@ category_theory.abelian.non_preadditive:
     repo: leanprover-community/mathlib
 category_theory.abelian.opposite:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Opposite.lean
