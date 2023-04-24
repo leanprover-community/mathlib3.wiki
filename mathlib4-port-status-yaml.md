@@ -4341,8 +4341,6 @@ category_theory.functor.reflects_isomorphisms:
     repo: leanprover-community/mathlib
 category_theory.generator:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Generator.lean
@@ -5104,6 +5102,8 @@ category_theory.linear.linear_functor:
     repo: leanprover-community/mathlib
 category_theory.linear.yoneda:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Linear/Yoneda.lean
