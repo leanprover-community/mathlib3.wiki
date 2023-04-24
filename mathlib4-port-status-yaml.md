@@ -3086,6 +3086,9 @@ analysis.convex.jensen:
     commit: bfad3f455b388fbcc14c49d0cac884f774f14d20
     repo: leanprover-community/mathlib
 analysis.convex.join:
+  labels:
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Convex/Join.lean
   mathlib4_pr: 3633
   ported: false
@@ -3098,10 +3101,10 @@ analysis.convex.measure:
   ported: false
 analysis.convex.normed:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Convex/Normed.lean
   mathlib4_pr: 3626
   ported: false
@@ -9310,10 +9313,10 @@ data.real.golden_ratio:
   ported: false
 data.real.hyperreal:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Real/Hyperreal.lean
   mathlib4_pr: 3586
   ported: false
