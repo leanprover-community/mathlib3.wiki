@@ -3110,7 +3110,12 @@ analysis.convex.krein_milman:
 analysis.convex.measure:
   ported: false
 analysis.convex.normed:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Convex/Normed.lean
+  mathlib4_pr: 3626
+  ported: true
+  source:
+    commit: a63928c34ec358b5edcda2bf7513c50052a5230f
+    repo: leanprover-community/mathlib
 analysis.convex.partition_of_unity:
   ported: false
 analysis.convex.quasiconvex:
@@ -3771,7 +3776,12 @@ category_theory.abelian.non_preadditive:
     commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
     repo: leanprover-community/mathlib
 category_theory.abelian.opposite:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Abelian/Opposite.lean
+  mathlib4_pr: 3595
+  ported: true
+  source:
+    commit: 8c75ef3517d4106e89fe524e6281d0b0545f47fc
+    repo: leanprover-community/mathlib
 category_theory.abelian.projective:
   ported: false
 category_theory.abelian.pseudoelements:
@@ -4344,14 +4354,9 @@ category_theory.functor.reflects_isomorphisms:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
     repo: leanprover-community/mathlib
 category_theory.generator:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Generator.lean
-  mathlib4_pr: 3628
-  ported: false
+  mathlib4_pr: 3623
+  ported: true
   source:
     commit: f187f1074fa1857c94589cc653c786cadc4c35ff
     repo: leanprover-community/mathlib
@@ -9302,7 +9307,12 @@ data.real.ereal:
 data.real.golden_ratio:
   ported: false
 data.real.hyperreal:
-  ported: false
+  mathlib4_file: Mathlib/Data/Real/Hyperreal.lean
+  mathlib4_pr: 3586
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 data.real.irrational:
   ported: false
 data.real.nnreal:
