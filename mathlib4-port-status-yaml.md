@@ -9918,8 +9918,8 @@ data.zmod.basic:
   mathlib4_pr: 2870
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: f9d0c4
+      name: awaiting-author
     - color: acff3f
       name: easy
     - color: D4C5F9
@@ -10499,8 +10499,8 @@ group_theory.monoid_localization:
   mathlib4_pr: 1777
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: f9d0c4
+      name: awaiting-author
     - color: D4C5F9
       name: mathlib3-pair
     num: 3567
@@ -11485,8 +11485,8 @@ linear_algebra.unitary_group:
   ported: false
 linear_algebra.vandermonde:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Vandermonde.lean
