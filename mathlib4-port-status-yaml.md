@@ -3017,12 +3017,14 @@ analysis.convex.caratheodory:
   ported: false
 analysis.convex.combination:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: cc317c
+    name: help-wanted
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Convex/Combination.lean
-  mathlib4_pr: 3598
+  mathlib4_pr: 3622
   ported: false
   source:
     commit: 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
@@ -3077,7 +3079,19 @@ analysis.convex.integral:
 analysis.convex.intrinsic:
   ported: false
 analysis.convex.jensen:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Convex/Jensen.lean
+  mathlib4_pr: 3622
   ported: false
+  source:
+    commit: bfad3f455b388fbcc14c49d0cac884f774f14d20
+    repo: leanprover-community/mathlib
 analysis.convex.join:
   ported: false
 analysis.convex.krein_milman:
