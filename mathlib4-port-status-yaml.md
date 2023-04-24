@@ -1268,10 +1268,10 @@ algebra.homology.homotopy:
     repo: leanprover-community/mathlib
 algebra.homology.homotopy_category:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Homology/HomotopyCategory.lean
   mathlib4_pr: 3602
   ported: false
@@ -5435,10 +5435,10 @@ category_theory.preadditive.single_obj:
     repo: leanprover-community/mathlib
 category_theory.preadditive.yoneda.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/Yoneda/Basic.lean
   mathlib4_pr: 3603
   ported: false
