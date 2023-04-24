@@ -3777,8 +3777,6 @@ category_theory.abelian.opposite:
     name: mathlib-port
   - color: 06e039
     name: ready-to-merge
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Opposite.lean
   mathlib4_pr: 3595
   ported: false
@@ -3831,7 +3829,17 @@ category_theory.additive.basic:
 category_theory.adhesive:
   ported: false
 category_theory.adjunction.adjoint_functor_theorems:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Adjunction/AdjointFunctorTheorems.lean
+  mathlib4_pr: 3628
   ported: false
+  source:
+    commit: 361aa777b4d262212c31d7c4a245ccb23645c156
+    repo: leanprover-community/mathlib
 category_theory.adjunction.basic:
   mathlib4_file: Mathlib/CategoryTheory/Adjunction/Basic.lean
   mathlib4_pr: 2198
@@ -4616,6 +4624,8 @@ category_theory.limits.constructions.weakly_initial:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/WeaklyInitial.lean
@@ -5041,6 +5051,8 @@ category_theory.limits.shapes.wide_equalizers:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/WideEqualizers.lean

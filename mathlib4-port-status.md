@@ -827,7 +827,7 @@ category_theory.abelian.transfer: No mathlib4#3424 70fd9563a21e7b963887c9360bd29
 category_theory.action: 'No'
 category_theory.additive.basic: No mathlib4#2797 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.adhesive: 'No'
-category_theory.adjunction.adjoint_functor_theorems: 'No'
+category_theory.adjunction.adjoint_functor_theorems: No mathlib4#3628 361aa777b4d262212c31d7c4a245ccb23645c156
 category_theory.adjunction.basic: Yes mathlib4#2198 d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
 category_theory.adjunction.comma: Yes mathlib4#2591 8a318021995877a44630c898d0b2bc376fceef3b
 category_theory.adjunction.evaluation: Yes mathlib4#2698 937c692d73f5130c7fecd3fd32e81419f4e04eb7
