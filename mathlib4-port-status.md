@@ -625,7 +625,7 @@ analysis.convex.independent: 'No'
 analysis.convex.integral: 'No'
 analysis.convex.intrinsic: 'No'
 analysis.convex.jensen: No mathlib4#3626 bfad3f455b388fbcc14c49d0cac884f774f14d20
-analysis.convex.join: 'No'
+analysis.convex.join: No mathlib4#3633 951bf1d9e98a2042979ced62c0620bcfb3587cf8
 analysis.convex.krein_milman: 'No'
 analysis.convex.measure: 'No'
 analysis.convex.normed: No mathlib4#3626 a63928c34ec358b5edcda2bf7513c50052a5230f

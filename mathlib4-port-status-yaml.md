@@ -3086,7 +3086,12 @@ analysis.convex.jensen:
     commit: bfad3f455b388fbcc14c49d0cac884f774f14d20
     repo: leanprover-community/mathlib
 analysis.convex.join:
+  mathlib4_file: Mathlib/Analysis/Convex/Join.lean
+  mathlib4_pr: 3633
   ported: false
+  source:
+    commit: 951bf1d9e98a2042979ced62c0620bcfb3587cf8
+    repo: leanprover-community/mathlib
 analysis.convex.krein_milman:
   ported: false
 analysis.convex.measure:
