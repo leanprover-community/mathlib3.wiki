@@ -3151,10 +3151,10 @@ analysis.convex.strict_convex_space:
   ported: false
 analysis.convex.topology:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Convex/Topology.lean
@@ -3768,10 +3768,10 @@ category_theory.abelian.non_preadditive:
     repo: leanprover-community/mathlib
 category_theory.abelian.opposite:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Opposite.lean
   mathlib4_pr: 3595
   ported: false
