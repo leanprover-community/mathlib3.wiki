@@ -10977,7 +10977,17 @@ linear_algebra.coevaluation:
 linear_algebra.contraction:
   ported: false
 linear_algebra.cross_product:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/CrossProduct.lean
+  mathlib4_pr: 3625
   ported: false
+  source:
+    commit: 91288e351d51b3f0748f0a38faa7613fb0ae2ada
+    repo: leanprover-community/mathlib
 linear_algebra.determinant:
   ported: false
 linear_algebra.dfinsupp:
@@ -11465,10 +11475,10 @@ linear_algebra.unitary_group:
   ported: false
 linear_algebra.vandermonde:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Vandermonde.lean
   mathlib4_pr: 3596
   ported: false
