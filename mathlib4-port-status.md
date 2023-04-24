@@ -197,7 +197,7 @@ algebra.group.ext: Yes mathlib4#850 e574b1a4e891376b0ef974b926da39e05da12a06
 algebra.group.inj_surj: Yes mathlib4#707 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 algebra.group.opposite: Yes mathlib4#912 76de8ae01554c3b37d66544866659ff174e66e1f
 algebra.group.order_synonym: Yes mathlib4#651 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
-algebra.group.pi: Yes mathlib4#1088 b3f25363ae62cb169e72cd6b8b1ac97bacf21ca7
+algebra.group.pi: Yes mathlib4#1088 90df25ded755a2cf9651ea850d1abe429b1e4eb1
 algebra.group.prod: Yes mathlib4#968 cf9386b56953fb40904843af98b7a80757bbe7f9
 algebra.group.semiconj: Yes mathlib4#457 a148d797a1094ab554ad4183a4ad6f130358ef64
 algebra.group.type_tags: Yes mathlib4#832 2e0975f6a25dd3fbfb9e41556a77f075f6269748
@@ -252,12 +252,12 @@ algebra.homology.functor: Yes mathlib4#3493 8e25bb6c1645bb80670e13848b79a54aa45c
 algebra.homology.homological_complex: Yes mathlib4#3451 88bca0ce5d22ebfd9e73e682e51d60ea13b48347
 algebra.homology.homology: Yes mathlib4#3491 618ea3d5c99240cd7000d8376924906a148bf9ff
 algebra.homology.homotopy: Yes mathlib4#3524 618ea3d5c99240cd7000d8376924906a148bf9ff
-algebra.homology.homotopy_category: 'No'
+algebra.homology.homotopy_category: No mathlib4#3602 13ff898b0eee75d3cc75d1c06a491720eaaf911d
 algebra.homology.image_to_kernel: Yes mathlib4#3459 618ea3d5c99240cd7000d8376924906a148bf9ff
 algebra.homology.opposite: 'No'
 algebra.homology.quasi_iso: 'No'
 algebra.homology.short_exact.abelian: 'No'
-algebra.homology.short_exact.preadditive: 'No'
+algebra.homology.short_exact.preadditive: No mathlib4#3611 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
 algebra.homology.single: Yes mathlib4#3495 324a7502510e835cdbd3de1519b6c66b51fb2467
 algebra.indicator_function: Yes mathlib4#1752 2445c98ae4b87eabebdde552593519b9b6dc350c
 algebra.invertible: Yes mathlib4#930 10b4e499f43088dd3bb7b5796184ad5216648ab1
@@ -332,7 +332,7 @@ algebra.order.archimedean: Yes mathlib4#1462 6f413f3f7330b94c92a5a27488fdc74e6d4
 algebra.order.chebyshev: Yes mathlib4#3376 b7399344324326918d65d0c74e9571e3a8cb9199
 algebra.order.complete_field: 'No'
 algebra.order.euclidean_absolute_value: Yes mathlib4#1267 422e70f7ce183d2900c586a8cda8381e788a0c62
-algebra.order.field.basic: Yes mathlib4#1065 acb3d204d4ee883eb686f45d486a2a6811a01329
+algebra.order.field.basic: Yes mathlib4#1065 44e29dbcff83ba7114a464d592b8c3743987c1e5
 algebra.order.field.canonical.basic: Yes mathlib4#1018 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 algebra.order.field.canonical.defs: Yes mathlib4#985 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 algebra.order.field.defs: Yes mathlib4#905 655994e298904d7e5bbd1e18c95defd7b543eb94
@@ -389,9 +389,9 @@ algebra.order.ring.abs: Yes mathlib4#929 10b4e499f43088dd3bb7b5796184ad5216648ab
 algebra.order.ring.canonical: Yes mathlib4#905 824f9ae93a4f5174d2ea948e2d75843dd83447bb
 algebra.order.ring.char_zero: Yes mathlib4#905 655994e298904d7e5bbd1e18c95defd7b543eb94
 algebra.order.ring.cone: Yes mathlib4#935 10b4e499f43088dd3bb7b5796184ad5216648ab1
-algebra.order.ring.defs: Yes mathlib4#905 655994e298904d7e5bbd1e18c95defd7b543eb94
+algebra.order.ring.defs: Yes mathlib4#905 44e29dbcff83ba7114a464d592b8c3743987c1e5
 algebra.order.ring.inj_surj: Yes mathlib4#917 655994e298904d7e5bbd1e18c95defd7b543eb94
-algebra.order.ring.lemmas: Yes mathlib4#482 c4658a649d216f57e99621708b09dcb3dcccbd23
+algebra.order.ring.lemmas: Yes mathlib4#482 44e29dbcff83ba7114a464d592b8c3743987c1e5
 algebra.order.ring.with_top: Yes mathlib4#976 0111834459f5d7400215223ea95ae38a1265a907
 algebra.order.smul: Yes mathlib4#1553 9003f28797c0664a49e4179487267c494477d853
 algebra.order.sub.basic: Yes mathlib4#936 10b4e499f43088dd3bb7b5796184ad5216648ab1
@@ -822,7 +822,7 @@ category_theory.abelian.opposite: No mathlib4#3595 8c75ef3517d4106e89fe524e6281d
 category_theory.abelian.projective: 'No'
 category_theory.abelian.pseudoelements: 'No'
 category_theory.abelian.right_derived: 'No'
-category_theory.abelian.subobject: 'No'
+category_theory.abelian.subobject: Yes mathlib4#3607 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.abelian.transfer: No mathlib4#3424 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.action: 'No'
 category_theory.additive.basic: No mathlib4#2797 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
@@ -882,7 +882,7 @@ category_theory.concrete_category.bundled: Yes mathlib4#514 a148d797a1094ab554ad
 category_theory.concrete_category.bundled_hom: Yes mathlib4#2740 77ca1ed347337ecbafa9d9f4a55e330e44e9f9f8
 category_theory.concrete_category.elementwise: Yes mathlib4#2901 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.concrete_category.reflects_isomorphisms: Yes mathlib4#2739 73dd4b5411ec8fafb18a9d77c9c826907730af80
-category_theory.concrete_category.unbundled_hom: 'No'
+category_theory.concrete_category.unbundled_hom: Yes mathlib4#3608 f153a85a8dc0a96ce9133fed69e34df72f7f191f
 category_theory.conj: Yes mathlib4#2316 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.connected_components: Yes mathlib4#2843 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.core: Yes mathlib4#2305 369525b73f229ccd76a6ec0e0e0bf2be57599768
@@ -962,7 +962,7 @@ category_theory.limits.creates: Yes mathlib4#2646 fe5e4ce6c72d96d77ad40ac832a6e7
 category_theory.limits.essentially_small: Yes mathlib4#2778 952e7ee9eaf835f322f2d01ca6cf06ed0ab6d2c5
 category_theory.limits.exact_functor: Yes mathlib4#2697 9fc53308a90fac244ac715308e1f9c969e6843a4
 category_theory.limits.filtered: Yes mathlib4#2541 e4ee4e30418efcb8cf304ba76ad653aeec04ba6e
-category_theory.limits.filtered_colimit_commutes_finite_limit: 'No'
+category_theory.limits.filtered_colimit_commutes_finite_limit: No mathlib4#3605 3f409bd9df181d26dd223170da7b6830ece18442
 category_theory.limits.final: Yes mathlib4#2820 8a318021995877a44630c898d0b2bc376fceef3b
 category_theory.limits.fubini: 'No'
 category_theory.limits.full_subcategory: Yes mathlib4#2690 fe5e4ce6c72d96d77ad40ac832a6e7f8040990bc
@@ -978,7 +978,7 @@ category_theory.limits.pi: Yes mathlib4#2854 744d59af0b28d0c42f631038627df9b85ae
 category_theory.limits.preserves.basic: Yes mathlib4#2377 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
 category_theory.limits.preserves.filtered: Yes mathlib4#2749 c43486ecf2a5a17479a32ce09e4818924145e90e
 category_theory.limits.preserves.finite: Yes mathlib4#2648 024a4231815538ac739f52d08dd20a55da0d6b23
-category_theory.limits.preserves.functor_category: No mathlib4#3599 7cd8adb7a9d7d0498d2e76c23cd4255f966899f5
+category_theory.limits.preserves.functor_category: Yes mathlib4#3599 7cd8adb7a9d7d0498d2e76c23cd4255f966899f5
 category_theory.limits.preserves.limits: Yes mathlib4#2379 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
 category_theory.limits.preserves.opposites: Yes mathlib4#2826 9ed4366659f4fcca0ee70310d26ac5518dcb6dd0
 category_theory.limits.preserves.shapes.binary_products: Yes mathlib4#2654 024a4231815538ac739f52d08dd20a55da0d6b23
@@ -1103,7 +1103,7 @@ category_theory.preadditive.projective: 'No'
 category_theory.preadditive.projective_resolution: 'No'
 category_theory.preadditive.schur: 'No'
 category_theory.preadditive.single_obj: Yes mathlib4#3030 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
-category_theory.preadditive.yoneda.basic: 'No'
+category_theory.preadditive.yoneda.basic: No mathlib4#3603 09f981f72d43749f1fa072deade828d9c1e185bb
 category_theory.preadditive.yoneda.injective: 'No'
 category_theory.preadditive.yoneda.limits: 'No'
 category_theory.preadditive.yoneda.projective: 'No'
@@ -1729,10 +1729,10 @@ data.set.intervals.monotone: Yes mathlib4#1294 9aba7801eeecebb61f58a5763c2b6dd1b
 data.set.intervals.ord_connected: Yes mathlib4#1186 76de8ae01554c3b37d66544866659ff174e66e1f
 data.set.intervals.ord_connected_component: Yes mathlib4#1303 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 data.set.intervals.order_iso: Yes mathlib4#1067 d012cd09a9b256d870751284dd6a29882b0be105
-data.set.intervals.pi: Yes mathlib4#1223 207cfac9fcd06138865b5d04f7091e46d9320432
+data.set.intervals.pi: Yes mathlib4#1223 4020ddee5b4580a409bfda7d2f42726ce86ae674
 data.set.intervals.proj_Icc: Yes mathlib4#1051 aba57d4d3dae35460225919dcd82fe91355162f9
 data.set.intervals.surj_on: Yes mathlib4#1064 a59dad53320b73ef180174aae867addd707ef00e
-data.set.intervals.unordered_interval: Yes mathlib4#1062 9003f28797c0664a49e4179487267c494477d853
+data.set.intervals.unordered_interval: Yes mathlib4#1062 4020ddee5b4580a409bfda7d2f42726ce86ae674
 data.set.intervals.with_bot_top: Yes mathlib4#1072 d012cd09a9b256d870751284dd6a29882b0be105
 data.set.lattice: Yes mathlib4#1121 b86832321b586c6ac23ef8cdef6a7a27e42b13bd
 data.set.list: Yes mathlib4#3203 2ec920d35348cb2d13ac0e1a2ad9df0fdf1a76b4
@@ -1766,7 +1766,7 @@ data.sign: Yes mathlib4#1744 2445c98ae4b87eabebdde552593519b9b6dc350c
 data.stream.defs: Yes mathlib4#665 39af7d3bf61a98e928812dbc3e16f4ea8b795ca3
 data.stream.init: Yes mathlib4#849 207cfac9fcd06138865b5d04f7091e46d9320432
 data.string.basic: Yes mathlib4#1054 d13b3a4a392ea7273dfa4727dbd1892e26cfd518
-data.string.defs: No ad hoc port exists
+data.string.defs: No ad hoc port exists, WIP @chabulhwi
 data.subtype: Yes mathlib4#29 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.sum.basic: Yes mathlib4#497 bd9851ca476957ea4549eb19b40e7b5ade9428cc
 data.sum.interval: Yes mathlib4#1962 861a26926586cd46ff80264d121cdb6fa0e35cc1
@@ -2041,7 +2041,7 @@ linear_algebra.isomorphisms: Yes mathlib4#2364 2738d2ca56cbc63be80c3bd48e9ed90ad
 linear_algebra.lagrange: 'No'
 linear_algebra.linear_independent: Yes mathlib4#2436 6d584f1709bedbed9175bd9350df46599bdd7213
 linear_algebra.linear_pmap: Yes mathlib4#2422 8709a597a377df3433d863887978b3d01a07c587
-linear_algebra.matrix.absolute_value: No mathlib4#3597 ab0a2959c83b06280ef576bc830d4aa5fe8c8e61
+linear_algebra.matrix.absolute_value: Yes mathlib4#3597 ab0a2959c83b06280ef576bc830d4aa5fe8c8e61
 linear_algebra.matrix.adjugate: Yes mathlib4#3554 0e2aab2b0d521f060f62a14d2cf2e2c54e8491d6
 linear_algebra.matrix.basis: 'No'
 linear_algebra.matrix.bilinear_form: 'No'
@@ -2071,7 +2071,9 @@ linear_algebra.matrix.orthogonal: Yes mathlib4#3235 790e98fbb5ec433d89d833320954
 linear_algebra.matrix.polynomial: Yes mathlib4#3550 70fd9563a21e7b963887c9360bd29b2393e6225a
 linear_algebra.matrix.pos_def: 'No'
 linear_algebra.matrix.reindex: Yes mathlib4#3549 1cfdf5f34e1044ecb65d10be753008baaf118edf
-linear_algebra.matrix.schur_complement: 'No'
+linear_algebra.matrix.schur_complement: 'No Please wait for mathlib3#18843
+
+  '
 linear_algebra.matrix.sesquilinear_form: 'No'
 linear_algebra.matrix.special_linear_group: 'No'
 linear_algebra.matrix.spectrum: 'No'
@@ -2112,7 +2114,7 @@ linear_algebra.tensor_algebra.to_tensor_power: 'No'
 linear_algebra.tensor_power: 'No'
 linear_algebra.tensor_product: Yes mathlib4#2539 b0c712376e4ef44c53c3b872157ef44dfe9f9599
 linear_algebra.tensor_product.matrix: 'No'
-linear_algebra.tensor_product_basis: Yes mathlib4#3295 4977fd9da637b6e0a805c1cf460c3a6b8df3f556
+linear_algebra.tensor_product_basis: Yes mathlib4#3295 f784cc6142443d9ee623a20788c282112c322081
 linear_algebra.trace: 'No'
 linear_algebra.unitary_group: 'No'
 linear_algebra.vandermonde: No mathlib4#3596 70fd9563a21e7b963887c9360bd29b2393e6225a
@@ -2356,7 +2358,7 @@ order.antichain: Yes mathlib4#1206 c227d107bbada5d0d9d20287e3282c0a7f1651a0
 order.antisymmetrization: Yes mathlib4#876 3353f661228bd27f632c600cd1a58b874d847c90
 order.atoms: Yes mathlib4#1257 422e70f7ce183d2900c586a8cda8381e788a0c62
 order.atoms.finite: Yes mathlib4#1756 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
-order.basic: Yes mathlib4#348 210657c4ea4a4a7b234392f70a3a2a83346dfa90
+order.basic: Yes mathlib4#348 90df25ded755a2cf9651ea850d1abe429b1e4eb1
 order.boolean_algebra: Yes mathlib4#794 bc7d81beddb3d6c66f71449c5bc76c38cb77cf9e
 order.bounded: Yes mathlib4#1042 aba57d4d3dae35460225919dcd82fe91355162f9
 order.bounded_order: Yes mathlib4#697 70d50ecfd4900dd6d328da39ab7ebd516abe4025
@@ -2451,7 +2453,7 @@ order.max: Yes mathlib4#567 6623e6af705e97002a9054c1c05a980180276fc1
 order.min_max: Yes mathlib4#728 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 order.minimal: Yes mathlib4#1914 59694bd07f0a39c5beccba34bd9f413a160782bf
 order.modular_lattice: Yes mathlib4#1234 207cfac9fcd06138865b5d04f7091e46d9320432
-order.monotone.basic: Yes mathlib4#947 ac5a7cec422c3909db52e13dde2e729657d19b0e
+order.monotone.basic: Yes mathlib4#947 90df25ded755a2cf9651ea850d1abe429b1e4eb1
 order.monotone.extension: Yes mathlib4#1262 422e70f7ce183d2900c586a8cda8381e788a0c62
 order.monotone.monovary: Yes mathlib4#1085 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
 order.monotone.odd: Yes mathlib4#1162 9116dd6709f303dcf781632e15fdef382b0fc579
