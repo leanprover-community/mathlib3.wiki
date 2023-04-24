@@ -1288,10 +1288,10 @@ algebra.homology.short_exact.abelian:
   ported: false
 algebra.homology.short_exact.preadditive:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Homology/ShortExact/Preadditive.lean
   mathlib4_pr: 3611
   ported: false
@@ -2693,10 +2693,10 @@ algebraic_topology.dold_kan.homotopies:
     repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.homotopy_equivalence:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/HomotopyEquivalence.lean
   mathlib4_pr: 3594
   ported: false
@@ -5075,7 +5075,17 @@ category_theory.linear.linear_functor:
     commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
     repo: leanprover-community/mathlib
 category_theory.linear.yoneda:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Linear/Yoneda.lean
+  mathlib4_pr: 3619
   ported: false
+  source:
+    commit: 09f981f72d43749f1fa072deade828d9c1e185bb
+    repo: leanprover-community/mathlib
 category_theory.localization.construction:
   mathlib4_file: Mathlib/CategoryTheory/Localization/Construction.lean
   mathlib4_pr: 2917
@@ -6766,16 +6776,9 @@ data.finmap:
 data.finset.basic:
   mathlib4_file: Mathlib/Data/Finset/Basic.lean
   mathlib4_pr: 429
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3569
   ported: true
   source:
-    commit: 68cc421841f2ebb8ad2b5a35a853895feb4b850a
+    commit: 9ac7c0c8c4d7a535ec3e5b34b8859aab9233b2f4
     repo: leanprover-community/mathlib
 data.finset.card:
   mathlib4_file: Mathlib/Data/Finset/Card.lean
@@ -9358,16 +9361,9 @@ data.set.accumulate:
 data.set.basic:
   mathlib4_file: Mathlib/Data/Set/Basic.lean
   mathlib4_pr: 892
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3569
   ported: true
   source:
-    commit: 29cb56a7b35f72758b05a30490e1f10bd62c35c1
+    commit: 9ac7c0c8c4d7a535ec3e5b34b8859aab9233b2f4
     repo: leanprover-community/mathlib
 data.set.bool_indicator:
   mathlib4_file: Mathlib/Data/Set/BoolIndicator.lean
@@ -12388,16 +12384,9 @@ order.basic:
 order.boolean_algebra:
   mathlib4_file: Mathlib/Order/BooleanAlgebra.lean
   mathlib4_pr: 794
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3569
   ported: true
   source:
-    commit: bc7d81beddb3d6c66f71449c5bc76c38cb77cf9e
+    commit: 9ac7c0c8c4d7a535ec3e5b34b8859aab9233b2f4
     repo: leanprover-community/mathlib
 order.bounded:
   mathlib4_file: Mathlib/Order/Bounded.lean
@@ -12703,6 +12692,8 @@ order.filter.ennreal:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 3590
   ported: true
   source:
@@ -12851,16 +12842,9 @@ order.height:
 order.heyting.basic:
   mathlib4_file: Mathlib/Order/Heyting/Basic.lean
   mathlib4_pr: 793
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3569
   ported: true
   source:
-    commit: 4e42a9d0a79d151ee359c270e498b1a00cc6fa4e
+    commit: 9ac7c0c8c4d7a535ec3e5b34b8859aab9233b2f4
     repo: leanprover-community/mathlib
 order.heyting.boundary:
   mathlib4_file: Mathlib/Order/Heyting/Boundary.lean
@@ -14597,6 +14581,8 @@ topology.algebra.order.liminf_limsup:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 3590
   ported: true
   source:
@@ -14959,10 +14945,10 @@ topology.extend_from:
     repo: leanprover-community/mathlib
 topology.extremally_disconnected:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/ExtremallyDisconnected.lean
   mathlib4_pr: 3616
   ported: false
@@ -14976,6 +14962,8 @@ topology.fiber_bundle.basic:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3579

@@ -1027,7 +1027,7 @@ category_theory.limits.yoneda: Yes mathlib4#2381 e97cf15cd1aec9bd5c193b2ffac5a6d
 category_theory.linear.basic: Yes mathlib4#2744 3dec44d0b621a174c56e994da4aae15ba60110a2
 category_theory.linear.functor_category: Yes mathlib4#2793 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.linear.linear_functor: Yes mathlib4#2814 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
-category_theory.linear.yoneda: 'No'
+category_theory.linear.yoneda: No mathlib4#3619 09f981f72d43749f1fa072deade828d9c1e185bb
 category_theory.localization.construction: Yes mathlib4#2917 1a5e56f2166e4e9d0964c71f4273b1d39227678d
 category_theory.localization.opposite: Yes mathlib4#2949 8efef279998820353694feb6ff5631ed0d309ecc
 category_theory.localization.predicate: Yes mathlib4#2930 8efef279998820353694feb6ff5631ed0d309ecc
@@ -1321,7 +1321,7 @@ data.finite.card: Yes mathlib4#2183 dde670c9a3f503647fd5bfdf1037bad526d3397a
 data.finite.defs: Yes mathlib4#698 a148d797a1094ab554ad4183a4ad6f130358ef64
 data.finite.set: Yes mathlib4#1685 509de852e1de55e1efa8eacfa11df0823f26f226
 data.finmap: Yes mathlib4#1591 cea83e192eae2d368ab2b500a0975667da42c920
-data.finset.basic: Yes mathlib4#429 68cc421841f2ebb8ad2b5a35a853895feb4b850a
+data.finset.basic: Yes mathlib4#429 9ac7c0c8c4d7a535ec3e5b34b8859aab9233b2f4
 data.finset.card: Yes mathlib4#1589 9003f28797c0664a49e4179487267c494477d853
 data.finset.fin: Yes mathlib4#1597 9003f28797c0664a49e4179487267c494477d853
 data.finset.finsupp: Yes mathlib4#1990 59694bd07f0a39c5beccba34bd9f413a160782bf
@@ -1708,7 +1708,7 @@ data.seq.seq: Yes mathlib4#3187 a7e36e48519ab281320c4d192da6a7b348ce40ad
 data.seq.wseq: Yes mathlib4#3405 a7e36e48519ab281320c4d192da6a7b348ce40ad
 data.set.Union_lift: Yes mathlib4#1193 207cfac9fcd06138865b5d04f7091e46d9320432
 data.set.accumulate: Yes mathlib4#1210 207cfac9fcd06138865b5d04f7091e46d9320432
-data.set.basic: Yes mathlib4#892 29cb56a7b35f72758b05a30490e1f10bd62c35c1
+data.set.basic: Yes mathlib4#892 9ac7c0c8c4d7a535ec3e5b34b8859aab9233b2f4
 data.set.bool_indicator: Yes mathlib4#988 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 data.set.constructions: Yes mathlib4#1585 9003f28797c0664a49e4179487267c494477d853
 data.set.countable: Yes mathlib4#1788 1f0096e6caa61e9c849ec2adbd227e960e9dff58
@@ -2360,7 +2360,7 @@ order.antisymmetrization: Yes mathlib4#876 3353f661228bd27f632c600cd1a58b874d847
 order.atoms: Yes mathlib4#1257 422e70f7ce183d2900c586a8cda8381e788a0c62
 order.atoms.finite: Yes mathlib4#1756 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 order.basic: Yes mathlib4#348 90df25ded755a2cf9651ea850d1abe429b1e4eb1
-order.boolean_algebra: Yes mathlib4#794 bc7d81beddb3d6c66f71449c5bc76c38cb77cf9e
+order.boolean_algebra: Yes mathlib4#794 9ac7c0c8c4d7a535ec3e5b34b8859aab9233b2f4
 order.bounded: Yes mathlib4#1042 aba57d4d3dae35460225919dcd82fe91355162f9
 order.bounded_order: Yes mathlib4#697 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 order.bounds.basic: Yes mathlib4#1040 3310acfa9787aa171db6d4cba3945f6f275fe9f2
@@ -2430,7 +2430,7 @@ order.galois_connection: Yes mathlib4#1099 c5c7e2760814660967bc27f0de95d190a2229
 order.game_add: Yes mathlib4#645 fee218fb033b2fd390c447f8be27754bc9093be9
 order.grade: Yes mathlib4#1594 9003f28797c0664a49e4179487267c494477d853
 order.height: Yes mathlib4#2186 bf27744463e9620ca4e4ebe951fe83530ae6949b
-order.heyting.basic: Yes mathlib4#793 4e42a9d0a79d151ee359c270e498b1a00cc6fa4e
+order.heyting.basic: Yes mathlib4#793 9ac7c0c8c4d7a535ec3e5b34b8859aab9233b2f4
 order.heyting.boundary: Yes mathlib4#844 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 order.heyting.hom: Yes mathlib4#2077 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 order.heyting.regular: Yes mathlib4#1269 09597669f02422ed388036273d8848119699c22f
