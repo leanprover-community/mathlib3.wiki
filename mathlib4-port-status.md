@@ -628,7 +628,7 @@ analysis.convex.jensen: Yes mathlib4#3622 bfad3f455b388fbcc14c49d0cac884f774f14d
 analysis.convex.join: No mathlib4#3633 951bf1d9e98a2042979ced62c0620bcfb3587cf8
 analysis.convex.krein_milman: 'No'
 analysis.convex.measure: 'No'
-analysis.convex.normed: No mathlib4#3626 a63928c34ec358b5edcda2bf7513c50052a5230f
+analysis.convex.normed: 'No'
 analysis.convex.partition_of_unity: 'No'
 analysis.convex.quasiconvex: Yes mathlib4#3412 9003f28797c0664a49e4179487267c494477d853
 analysis.convex.segment: Yes mathlib4#2869 c5773405394e073885e2a144c9ca14637e8eb963
@@ -818,7 +818,7 @@ category_theory.abelian.injective: 'No'
 category_theory.abelian.injective_resolution: 'No'
 category_theory.abelian.left_derived: 'No'
 category_theory.abelian.non_preadditive: Yes mathlib4#2752 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
-category_theory.abelian.opposite: No mathlib4#3595 8c75ef3517d4106e89fe524e6281d0b0545f47fc
+category_theory.abelian.opposite: 'No'
 category_theory.abelian.projective: 'No'
 category_theory.abelian.pseudoelements: 'No'
 category_theory.abelian.right_derived: 'No'
@@ -1691,7 +1691,7 @@ data.real.enat_ennreal: Yes mathlib4#2529 53b216bcc1146df1c4a0a86877890ea9f1f015
 data.real.ennreal: Yes mathlib4#2388 29cb56a7b35f72758b05a30490e1f10bd62c35c1
 data.real.ereal: Yes mathlib4#2501 2196ab363eb097c008d4497125e0dde23fb36db2
 data.real.golden_ratio: 'No'
-data.real.hyperreal: No mathlib4#3586 f2ce6086713c78a7f880485f7917ea547a215982
+data.real.hyperreal: 'No'
 data.real.irrational: 'No'
 data.real.nnreal: Yes mathlib4#2234 de29c328903507bb7aff506af9135f4bdaf1849c
 data.real.pi.bounds: 'No'

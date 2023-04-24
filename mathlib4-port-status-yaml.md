@@ -3110,17 +3110,7 @@ analysis.convex.krein_milman:
 analysis.convex.measure:
   ported: false
 analysis.convex.normed:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Analysis/Convex/Normed.lean
-  mathlib4_pr: 3626
   ported: false
-  source:
-    commit: a63928c34ec358b5edcda2bf7513c50052a5230f
-    repo: leanprover-community/mathlib
 analysis.convex.partition_of_unity:
   ported: false
 analysis.convex.quasiconvex:
@@ -3781,17 +3771,7 @@ category_theory.abelian.non_preadditive:
     commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
     repo: leanprover-community/mathlib
 category_theory.abelian.opposite:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/CategoryTheory/Abelian/Opposite.lean
-  mathlib4_pr: 3595
   ported: false
-  source:
-    commit: 8c75ef3517d4106e89fe524e6281d0b0545f47fc
-    repo: leanprover-community/mathlib
 category_theory.abelian.projective:
   ported: false
 category_theory.abelian.pseudoelements:
@@ -9322,17 +9302,7 @@ data.real.ereal:
 data.real.golden_ratio:
   ported: false
 data.real.hyperreal:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Data/Real/Hyperreal.lean
-  mathlib4_pr: 3586
   ported: false
-  source:
-    commit: f2ce6086713c78a7f880485f7917ea547a215982
-    repo: leanprover-community/mathlib
 data.real.irrational:
   ported: false
 data.real.nnreal:
