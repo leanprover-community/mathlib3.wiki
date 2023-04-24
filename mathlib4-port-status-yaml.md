@@ -7829,6 +7829,8 @@ data.matrix.basic:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3589
@@ -14038,10 +14040,10 @@ ring_theory.unique_factorization_domain:
   mathlib4_pr: 3003
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E35DA4
+      name: forward-port-placeholder
     num: 3558
   ported: true
   source:
