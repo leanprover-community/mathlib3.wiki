@@ -5671,8 +5671,6 @@ category_theory.subobject.basic:
     repo: leanprover-community/mathlib
 category_theory.subobject.comma:
   labels:
-  - color: cc317c
-    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Subobject/Comma.lean
