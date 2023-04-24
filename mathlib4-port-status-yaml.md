@@ -3018,6 +3018,13 @@ analysis.convex.caratheodory:
 analysis.convex.combination:
   mathlib4_file: Mathlib/Analysis/Convex/Combination.lean
   mathlib4_pr: 3598
+  mathlib4_sync_prs:
+  - labels:
+    - color: f9c109
+      name: needs-mathlib-SHA
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3634
   ported: true
   source:
     commit: 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
@@ -3072,16 +3079,9 @@ analysis.convex.integral:
 analysis.convex.intrinsic:
   ported: false
 analysis.convex.jensen:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Convex/Jensen.lean
-  mathlib4_pr: 3626
-  ported: false
+  mathlib4_pr: 3622
+  ported: true
   source:
     commit: bfad3f455b388fbcc14c49d0cac884f774f14d20
     repo: leanprover-community/mathlib

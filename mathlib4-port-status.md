@@ -624,7 +624,7 @@ analysis.convex.hull: Yes mathlib4#3147 a50170a88a47570ed186b809ca754110590f9476
 analysis.convex.independent: 'No'
 analysis.convex.integral: 'No'
 analysis.convex.intrinsic: 'No'
-analysis.convex.jensen: No mathlib4#3626 bfad3f455b388fbcc14c49d0cac884f774f14d20
+analysis.convex.jensen: Yes mathlib4#3622 bfad3f455b388fbcc14c49d0cac884f774f14d20
 analysis.convex.join: No mathlib4#3633 951bf1d9e98a2042979ced62c0620bcfb3587cf8
 analysis.convex.krein_milman: 'No'
 analysis.convex.measure: 'No'
