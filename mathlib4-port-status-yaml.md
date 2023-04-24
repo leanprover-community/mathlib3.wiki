@@ -8883,17 +8883,7 @@ data.polynomial.integral_normalization:
     commit: 6f401acf4faec3ab9ab13a42789c4f68064a61cd
     repo: leanprover-community/mathlib
 data.polynomial.laurent:
-  labels:
-  - color: cc317c
-    name: help-wanted
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/Data/Polynomial/Laurent.lean
-  mathlib4_pr: 2953
   ported: false
-  source:
-    commit: 831c494092374cfe9f50591ed0ac81a25efc5b86
-    repo: leanprover-community/mathlib
 data.polynomial.lifts:
   mathlib4_file: Mathlib/Data/Polynomial/Lifts.lean
   mathlib4_pr: 2835
@@ -11455,8 +11445,8 @@ linear_algebra.unitary_group:
   ported: false
 linear_algebra.vandermonde:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Vandermonde.lean
@@ -14714,17 +14704,7 @@ topology.algebra.valuation:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 topology.algebra.valued_field:
-  labels:
-  - color: cc317c
-    name: help-wanted
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/Topology/Algebra/ValuedField.lean
-  mathlib4_pr: 3511
   ported: false
-  source:
-    commit: 3e0c4d76b6ebe9dfafb67d16f7286d2731ed6064
-    repo: leanprover-community/mathlib
 topology.algebra.with_zero_topology:
   mathlib4_file: Mathlib/Topology/Algebra/WithZeroTopology.lean
   mathlib4_pr: 2703
@@ -14948,17 +14928,7 @@ topology.extend_from:
     commit: b363547b3113d350d053abdf2884e9850a56b205
     repo: leanprover-community/mathlib
 topology.extremally_disconnected:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Topology/ExtremallyDisconnected.lean
-  mathlib4_pr: 3616
   ported: false
-  source:
-    commit: 7e281deff072232a3c5b3e90034bd65dde396312
-    repo: leanprover-community/mathlib
 topology.fiber_bundle.basic:
   mathlib4_file: Mathlib/Topology/FiberBundle/Basic.lean
   mathlib4_pr: 2862
