@@ -915,7 +915,7 @@ category_theory.functor.hom: Yes mathlib4#2295 369525b73f229ccd76a6ec0e0e0bf2be5
 category_theory.functor.inv_isos: Yes mathlib4#2237 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.functor.left_derived: 'No'
 category_theory.functor.reflects_isomorphisms: Yes mathlib4#2332 32253a1a1071173b33dc7d6a218cf722c6feb514
-category_theory.generator: No mathlib4#3623 f187f1074fa1857c94589cc653c786cadc4c35ff
+category_theory.generator: No mathlib4#3628 f187f1074fa1857c94589cc653c786cadc4c35ff
 category_theory.glue_data: Yes mathlib4#3099 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
 category_theory.graded_object: Yes mathlib4#3342 6876fa15e3158ff3e4a4e2af1fb6e1945c6e8803
 category_theory.grothendieck: Yes mathlib4#3204 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
@@ -956,7 +956,7 @@ category_theory.limits.constructions.over.connected: Yes mathlib4#2831 d6814c584
 category_theory.limits.constructions.over.default: No do not port default files
 category_theory.limits.constructions.over.products: 'No'
 category_theory.limits.constructions.pullbacks: Yes mathlib4#2658 cd7a8a184d7c5635e30083eabc4baf5589c30b7a
-category_theory.limits.constructions.weakly_initial: No mathlib4#3627 239d882c4fb58361ee8b3b39fb2091320edef10a
+category_theory.limits.constructions.weakly_initial: No mathlib4#3628 239d882c4fb58361ee8b3b39fb2091320edef10a
 category_theory.limits.constructions.zero_objects: Yes mathlib4#2823 52a270e2ea4e342c2587c106f8be904524214a4b
 category_theory.limits.creates: Yes mathlib4#2646 fe5e4ce6c72d96d77ad40ac832a6e7f8040990bc
 category_theory.limits.essentially_small: Yes mathlib4#2778 952e7ee9eaf835f322f2d01ca6cf06ed0ab6d2c5
@@ -1016,7 +1016,7 @@ category_theory.limits.shapes.strict_initial: Yes mathlib4#2695 70fd9563a21e7b96
 category_theory.limits.shapes.strong_epi: Yes mathlib4#2327 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.limits.shapes.terminal: Yes mathlib4#2459 239d882c4fb58361ee8b3b39fb2091320edef10a
 category_theory.limits.shapes.types: Yes mathlib4#2809 70fd9563a21e7b963887c9360bd29b2393e6225a
-category_theory.limits.shapes.wide_equalizers: No mathlib4#3627 70fd9563a21e7b963887c9360bd29b2393e6225a
+category_theory.limits.shapes.wide_equalizers: No mathlib4#3628 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.limits.shapes.wide_pullbacks: Yes mathlib4#2453 f187f1074fa1857c94589cc653c786cadc4c35ff
 category_theory.limits.shapes.zero_morphisms: Yes mathlib4#2621 f7707875544ef1f81b32cb68c79e0e24e45a0e76
 category_theory.limits.shapes.zero_objects: Yes mathlib4#2594 74333bd53d25b6809203a2bfae80eea5fc1fc076
@@ -1143,7 +1143,7 @@ category_theory.sites.whiskering: Yes mathlib4#3461 9f9015c645d85695581237cc7619
 category_theory.skeletal: Yes mathlib4#2432 28aa996fc6fb4317f0083c4e6daf79878d81be33
 category_theory.structured_arrow: Yes mathlib4#2486 8a318021995877a44630c898d0b2bc376fceef3b
 category_theory.subobject.basic: Yes mathlib4#3444 70fd9563a21e7b963887c9360bd29b2393e6225a
-category_theory.subobject.comma: No mathlib4#3502 70fd9563a21e7b963887c9360bd29b2393e6225a
+category_theory.subobject.comma: No mathlib4#3628 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.subobject.factor_thru: Yes mathlib4#3445 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.subobject.lattice: Yes mathlib4#3447 024a4231815538ac739f52d08dd20a55da0d6b23
 category_theory.subobject.limits: Yes mathlib4#3450 956af7c76589f444f2e1313911bad16366ea476d

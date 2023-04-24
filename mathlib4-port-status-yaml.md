@@ -3830,8 +3830,6 @@ category_theory.adhesive:
   ported: false
 category_theory.adjunction.adjoint_functor_theorems:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Adjunction/AdjointFunctorTheorems.lean
@@ -4356,12 +4354,10 @@ category_theory.functor.reflects_isomorphisms:
     repo: leanprover-community/mathlib
 category_theory.generator:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Generator.lean
-  mathlib4_pr: 3623
+  mathlib4_pr: 3628
   ported: false
   source:
     commit: f187f1074fa1857c94589cc653c786cadc4c35ff
@@ -4622,14 +4618,10 @@ category_theory.limits.constructions.pullbacks:
     repo: leanprover-community/mathlib
 category_theory.limits.constructions.weakly_initial:
   labels:
-  - color: e899cd
-    name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/WeaklyInitial.lean
-  mathlib4_pr: 3627
+  mathlib4_pr: 3628
   ported: false
   source:
     commit: 239d882c4fb58361ee8b3b39fb2091320edef10a
@@ -5049,14 +5041,10 @@ category_theory.limits.shapes.types:
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.wide_equalizers:
   labels:
-  - color: e899cd
-    name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/WideEqualizers.lean
-  mathlib4_pr: 3627
+  mathlib4_pr: 3628
   ported: false
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
@@ -5697,12 +5685,10 @@ category_theory.subobject.basic:
     repo: leanprover-community/mathlib
 category_theory.subobject.comma:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Subobject/Comma.lean
-  mathlib4_pr: 3502
+  mathlib4_pr: 3628
   ported: false
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
@@ -12553,8 +12539,6 @@ order.compactly_generated:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3588
   ported: true
   source:
@@ -12646,8 +12630,6 @@ order.directed:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3588
   ported: true
   source:
