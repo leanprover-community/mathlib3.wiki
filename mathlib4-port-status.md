@@ -1766,7 +1766,8 @@ data.sign: Yes mathlib4#1744 2445c98ae4b87eabebdde552593519b9b6dc350c
 data.stream.defs: Yes mathlib4#665 39af7d3bf61a98e928812dbc3e16f4ea8b795ca3
 data.stream.init: Yes mathlib4#849 207cfac9fcd06138865b5d04f7091e46d9320432
 data.string.basic: Yes mathlib4#1054 d13b3a4a392ea7273dfa4727dbd1892e26cfd518
-data.string.defs: No ad hoc port exists, WIP @chabulhwi
+data.string.defs: Yes mathlib4#66 e7131068d9696deec51e6cd7668b6d9ac69af6a4 ad hoc
+  port exists, WIP @chabulhwi
 data.subtype: Yes mathlib4#29 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.sum.basic: Yes mathlib4#497 bd9851ca476957ea4549eb19b40e7b5ade9428cc
 data.sum.interval: Yes mathlib4#1962 861a26926586cd46ff80264d121cdb6fa0e35cc1

@@ -9783,7 +9783,12 @@ data.string.basic:
 data.string.defs:
   comment:
     message: ad hoc port exists, WIP @chabulhwi
-  ported: false
+  mathlib4_file: Mathlib/Data/String/Defs.lean
+  mathlib4_pr: 66
+  ported: true
+  source:
+    commit: e7131068d9696deec51e6cd7668b6d9ac69af6a4
+    repo: leanprover-community/mathlib
 data.subtype:
   mathlib4_file: Mathlib/Data/Subtype.lean
   mathlib4_pr: 29
