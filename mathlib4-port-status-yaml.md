@@ -5404,7 +5404,12 @@ category_theory.preadditive.opposite:
     commit: f8d8465c3c392a93b9ed226956e26dee00975946
     repo: leanprover-community/mathlib
 category_theory.preadditive.projective:
+  mathlib4_file: Mathlib/CategoryTheory/Preadditive/Projective.lean
+  mathlib4_pr: 3615
   ported: false
+  source:
+    commit: f8d8465c3c392a93b9ed226956e26dee00975946
+    repo: leanprover-community/mathlib
 category_theory.preadditive.projective_resolution:
   ported: false
 category_theory.preadditive.schur:
