@@ -4332,6 +4332,8 @@ category_theory.functor.reflects_isomorphisms:
     repo: leanprover-community/mathlib
 category_theory.generator:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Generator.lean
@@ -5011,8 +5013,6 @@ category_theory.limits.shapes.types:
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.wide_equalizers:
   labels:
-  - color: cc317c
-    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/WideEqualizers.lean
@@ -5657,6 +5657,8 @@ category_theory.subobject.basic:
     repo: leanprover-community/mathlib
 category_theory.subobject.comma:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Subobject/Comma.lean
@@ -11014,6 +11016,8 @@ linear_algebra.exterior_algebra.of_alternating:
   ported: false
 linear_algebra.finite_dimensional:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
