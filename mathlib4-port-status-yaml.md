@@ -9901,8 +9901,8 @@ data.zmod.basic:
   mathlib4_pr: 2870
   mathlib4_sync_prs:
   - labels:
-    - color: f9d0c4
-      name: awaiting-author
+    - color: ffee44
+      name: awaiting-review
     - color: acff3f
       name: easy
     - color: D4C5F9
