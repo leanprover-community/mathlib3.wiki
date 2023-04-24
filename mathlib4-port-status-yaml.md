@@ -3016,16 +3016,9 @@ analysis.convex.body:
 analysis.convex.caratheodory:
   ported: false
 analysis.convex.combination:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Convex/Combination.lean
-  mathlib4_pr: 3622
-  ported: false
+  mathlib4_pr: 3598
+  ported: true
   source:
     commit: 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
     repo: leanprover-community/mathlib
@@ -3080,8 +3073,6 @@ analysis.convex.intrinsic:
   ported: false
 analysis.convex.jensen:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -5101,14 +5092,9 @@ category_theory.linear.linear_functor:
     commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
     repo: leanprover-community/mathlib
 category_theory.linear.yoneda:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Linear/Yoneda.lean
   mathlib4_pr: 3619
-  ported: false
+  ported: true
   source:
     commit: 09f981f72d43749f1fa072deade828d9c1e185bb
     repo: leanprover-community/mathlib
@@ -11472,14 +11458,9 @@ linear_algebra.trace:
 linear_algebra.unitary_group:
   ported: false
 linear_algebra.vandermonde:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Vandermonde.lean
   mathlib4_pr: 3596
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib

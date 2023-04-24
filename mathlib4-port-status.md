@@ -611,7 +611,7 @@ analysis.convex.basic: Yes mathlib4#3061 9003f28797c0664a49e4179487267c494477d85
 analysis.convex.between: 'No'
 analysis.convex.body: Yes mathlib4#3431 858a10cf68fd6c06872950fc58c4dcc68d465591
 analysis.convex.caratheodory: 'No'
-analysis.convex.combination: No mathlib4#3622 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
+analysis.convex.combination: Yes mathlib4#3598 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
 analysis.convex.complex: 'No'
 analysis.convex.cone.basic: 'No'
 analysis.convex.contractible: 'No'
@@ -1027,7 +1027,7 @@ category_theory.limits.yoneda: Yes mathlib4#2381 e97cf15cd1aec9bd5c193b2ffac5a6d
 category_theory.linear.basic: Yes mathlib4#2744 3dec44d0b621a174c56e994da4aae15ba60110a2
 category_theory.linear.functor_category: Yes mathlib4#2793 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.linear.linear_functor: Yes mathlib4#2814 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
-category_theory.linear.yoneda: No mathlib4#3619 09f981f72d43749f1fa072deade828d9c1e185bb
+category_theory.linear.yoneda: Yes mathlib4#3619 09f981f72d43749f1fa072deade828d9c1e185bb
 category_theory.localization.construction: Yes mathlib4#2917 1a5e56f2166e4e9d0964c71f4273b1d39227678d
 category_theory.localization.opposite: Yes mathlib4#2949 8efef279998820353694feb6ff5631ed0d309ecc
 category_theory.localization.predicate: Yes mathlib4#2930 8efef279998820353694feb6ff5631ed0d309ecc
@@ -2118,7 +2118,7 @@ linear_algebra.tensor_product.matrix: 'No'
 linear_algebra.tensor_product_basis: Yes mathlib4#3295 f784cc6142443d9ee623a20788c282112c322081
 linear_algebra.trace: 'No'
 linear_algebra.unitary_group: 'No'
-linear_algebra.vandermonde: No mathlib4#3596 70fd9563a21e7b963887c9360bd29b2393e6225a
+linear_algebra.vandermonde: Yes mathlib4#3596 70fd9563a21e7b963887c9360bd29b2393e6225a
 logic.basic: Yes _ d2d8742b0c21426362a9dacebc6005db895ca963
 logic.denumerable: Yes mathlib4#1682 509de852e1de55e1efa8eacfa11df0823f26f226
 logic.embedding.basic: Yes mathlib4#700 70d50ecfd4900dd6d328da39ab7ebd516abe4025
