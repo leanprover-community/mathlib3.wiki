@@ -3142,8 +3142,6 @@ analysis.convex.strict_convex_space:
   ported: false
 analysis.convex.topology:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -3763,6 +3761,8 @@ category_theory.abelian.opposite:
     name: mathlib-port
   - color: 06e039
     name: ready-to-merge
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Opposite.lean
   mathlib4_pr: 3595
   ported: false
