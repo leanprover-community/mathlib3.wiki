@@ -14962,7 +14962,15 @@ topology.extend_from:
     commit: b363547b3113d350d053abdf2884e9850a56b205
     repo: leanprover-community/mathlib
 topology.extremally_disconnected:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/ExtremallyDisconnected.lean
+  mathlib4_pr: 3616
   ported: false
+  source:
+    commit: 7e281deff072232a3c5b3e90034bd65dde396312
+    repo: leanprover-community/mathlib
 topology.fiber_bundle.basic:
   mathlib4_file: Mathlib/Topology/FiberBundle/Basic.lean
   mathlib4_pr: 2862
