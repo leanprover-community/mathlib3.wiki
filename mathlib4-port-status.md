@@ -1474,7 +1474,7 @@ data.list.sublists: Yes mathlib4#1494 ccad6d5093bd2f5c6ca621fc74674cce51355af6
 data.list.tfae: Yes mathlib4#1354 5a3e819569b0f12cbec59d740a2613018e7b8eec
 data.list.to_finsupp: Yes mathlib4#3350 06a655b5fcfbda03502f9158bbf6c0f1400886f9
 data.list.zip: Yes mathlib4#1416 134625f523e737f650a6ea7f0c82a6177e45e622
-data.matrix.basic: Yes mathlib4#2960 0e2aab2b0d521f060f62a14d2cf2e2c54e8491d6
+data.matrix.basic: Yes mathlib4#2960 eba5bb3155cab51d80af00e8d7d69fa271b1302b
 data.matrix.basis: Yes mathlib4#3243 320df450e9abeb5fc6417971e75acb6ae8bc3794
 data.matrix.block: Yes mathlib4#3232 3e068ece210655b7b9a9477c3aff38a492400aa1
 data.matrix.char_p: Yes mathlib4#3250 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
@@ -2763,7 +2763,7 @@ topology.algebra.module.determinant: 'No'
 topology.algebra.module.finite_dimension: 'No'
 topology.algebra.module.linear_pmap: Yes mathlib4#3297 f2ce6086713c78a7f880485f7917ea547a215982
 topology.algebra.module.locally_convex: 'No'
-topology.algebra.module.multilinear: 'No'
+topology.algebra.module.multilinear: No mathlib4#3348 284fdd2962e67d2932fa3a79ce19fcf92d38e228
 topology.algebra.module.simple: Yes mathlib4#3307 f430769b562e0cedef59ee1ed968d67e0e0c86ba
 topology.algebra.module.strong_topology: 'No'
 topology.algebra.module.weak_dual: Yes mathlib4#3366 f2ce6086713c78a7f880485f7917ea547a215982

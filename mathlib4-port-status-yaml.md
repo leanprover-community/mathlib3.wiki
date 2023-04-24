@@ -7825,18 +7825,9 @@ data.list.zip:
 data.matrix.basic:
   mathlib4_file: Mathlib/Data/Matrix/Basic.lean
   mathlib4_pr: 2960
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3589
   ported: true
   source:
-    commit: 0e2aab2b0d521f060f62a14d2cf2e2c54e8491d6
+    commit: eba5bb3155cab51d80af00e8d7d69fa271b1302b
     repo: leanprover-community/mathlib
 data.matrix.basis:
   mathlib4_file: Mathlib/Data/Matrix/Basis.lean
@@ -14484,7 +14475,17 @@ topology.algebra.module.linear_pmap:
 topology.algebra.module.locally_convex:
   ported: false
 topology.algebra.module.multilinear:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Algebra/Module/Multilinear.lean
+  mathlib4_pr: 3348
   ported: false
+  source:
+    commit: 284fdd2962e67d2932fa3a79ce19fcf92d38e228
+    repo: leanprover-community/mathlib
 topology.algebra.module.simple:
   mathlib4_file: Mathlib/Topology/Algebra/Module/Simple.lean
   mathlib4_pr: 3307
