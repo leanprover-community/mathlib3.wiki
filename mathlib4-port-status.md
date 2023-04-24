@@ -2397,7 +2397,7 @@ order.conditionally_complete_lattice.group: Yes mathlib4#1253 46a64b5b4268c594af
 order.copy: Yes mathlib4#1202 207cfac9fcd06138865b5d04f7091e46d9320432
 order.countable_dense_linear_order: Yes mathlib4#2037 2705404e701abc6b3127da906f40bae062a169c9
 order.cover: Yes mathlib4#1200 207cfac9fcd06138865b5d04f7091e46d9320432
-order.directed: Yes mathlib4#963 18a5306c091183ac90884daa9373fa3b178e8607
+order.directed: Yes mathlib4#963 485b24ed47b1b7978d38a1e445158c6224c3f42c
 order.disjoint: Yes mathlib4#773 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 order.disjointed: Yes mathlib4#1920 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 order.extension.linear: Yes mathlib4#1309 9830a300340708eaa85d477c3fb96dd25f9468a5

@@ -1293,8 +1293,8 @@ algebra.homology.short_exact.abelian:
   ported: false
 algebra.homology.short_exact.preadditive:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Homology/ShortExact/Preadditive.lean
@@ -12643,15 +12643,9 @@ order.directed:
     - color: D4C5F9
       name: mathlib3-pair
     num: 3588
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 2543
   ported: true
   source:
-    commit: 18a5306c091183ac90884daa9373fa3b178e8607
+    commit: 485b24ed47b1b7978d38a1e445158c6224c3f42c
     repo: leanprover-community/mathlib
 order.disjoint:
   mathlib4_file: Mathlib/Order/Disjoint.lean
