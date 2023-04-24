@@ -580,7 +580,7 @@ analysis.calculus.monotone: 'No'
 analysis.calculus.parametric_integral: 'No'
 analysis.calculus.parametric_interval_integral: 'No'
 analysis.calculus.series: 'No'
-analysis.calculus.tangent_cone: 'No'
+analysis.calculus.tangent_cone: No mathlib4#3636 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.calculus.taylor: 'No'
 analysis.calculus.uniform_limits_deriv: 'No'
 analysis.complex.abs_max: 'No'
