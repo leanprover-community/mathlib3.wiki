@@ -12738,8 +12738,6 @@ order.filter.ennreal:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3590
   ported: true
   source:
@@ -14625,8 +14623,6 @@ topology.algebra.order.liminf_limsup:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3590
   ported: true
   source:
