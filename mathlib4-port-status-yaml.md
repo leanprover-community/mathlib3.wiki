@@ -3760,6 +3760,8 @@ category_theory.abelian.non_preadditive:
     repo: leanprover-community/mathlib
 category_theory.abelian.opposite:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Opposite.lean
@@ -4330,7 +4332,17 @@ category_theory.functor.reflects_isomorphisms:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
     repo: leanprover-community/mathlib
 category_theory.generator:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Generator.lean
+  mathlib4_pr: 3623
   ported: false
+  source:
+    commit: f187f1074fa1857c94589cc653c786cadc4c35ff
+    repo: leanprover-community/mathlib
 category_theory.glue_data:
   mathlib4_file: Mathlib/CategoryTheory/GlueData.lean
   mathlib4_pr: 3099
