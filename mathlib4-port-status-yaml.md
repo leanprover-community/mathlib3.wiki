@@ -1292,6 +1292,11 @@ algebra.homology.quasi_iso:
 algebra.homology.short_exact.abelian:
   ported: false
 algebra.homology.short_exact.preadditive:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Homology/ShortExact/Preadditive.lean
   mathlib4_pr: 3611
   ported: false
