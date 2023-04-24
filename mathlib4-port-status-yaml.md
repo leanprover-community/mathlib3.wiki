@@ -3830,6 +3830,8 @@ category_theory.adhesive:
   ported: false
 category_theory.adjunction.adjoint_functor_theorems:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Adjunction/AdjointFunctorTheorems.lean
@@ -4354,6 +4356,8 @@ category_theory.functor.reflects_isomorphisms:
     repo: leanprover-community/mathlib
 category_theory.generator:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Generator.lean
@@ -4618,6 +4622,8 @@ category_theory.limits.constructions.pullbacks:
     repo: leanprover-community/mathlib
 category_theory.limits.constructions.weakly_initial:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/WeaklyInitial.lean
@@ -5041,6 +5047,8 @@ category_theory.limits.shapes.types:
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.wide_equalizers:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/WideEqualizers.lean
@@ -5685,6 +5693,8 @@ category_theory.subobject.basic:
     repo: leanprover-community/mathlib
 category_theory.subobject.comma:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Subobject/Comma.lean
