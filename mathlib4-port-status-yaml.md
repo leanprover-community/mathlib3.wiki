@@ -2692,14 +2692,9 @@ algebraic_topology.dold_kan.homotopies:
     commit: b12099d3b7febf4209824444dd836ef5ad96db55
     repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.homotopy_equivalence:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/HomotopyEquivalence.lean
   mathlib4_pr: 3594
-  ported: false
+  ported: true
   source:
     commit: f951e201d416fb50cc7826171d80aa510ec20747
     repo: leanprover-community/mathlib
@@ -8883,7 +8878,17 @@ data.polynomial.integral_normalization:
     commit: 6f401acf4faec3ab9ab13a42789c4f68064a61cd
     repo: leanprover-community/mathlib
 data.polynomial.laurent:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Polynomial/Laurent.lean
+  mathlib4_pr: 2953
   ported: false
+  source:
+    commit: 831c494092374cfe9f50591ed0ac81a25efc5b86
+    repo: leanprover-community/mathlib
 data.polynomial.lifts:
   mathlib4_file: Mathlib/Data/Polynomial/Lifts.lean
   mathlib4_pr: 2835
@@ -9885,18 +9890,9 @@ data.zmod.algebra:
 data.zmod.basic:
   mathlib4_file: Mathlib/Data/ZMod/Basic.lean
   mathlib4_pr: 2870
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: acff3f
-      name: easy
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3609
   ported: true
   source:
-    commit: 47a1a73351de8dd6c8d3d32b569c8e434b03ca47
+    commit: 74ad1c88c77e799d2fea62801d1dbbd698cff1b7
     repo: leanprover-community/mathlib
 data.zmod.coprime:
   mathlib4_file: Mathlib/Data/ZMod/Coprime.lean
@@ -10466,16 +10462,9 @@ group_theory.is_free_group:
 group_theory.monoid_localization:
   mathlib4_file: Mathlib/GroupTheory/MonoidLocalization.lean
   mathlib4_pr: 1777
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3567
   ported: true
   source:
-    commit: 1f0096e6caa61e9c849ec2adbd227e960e9dff58
+    commit: 10ee941346c27bdb5e87bb3535100c0b1f08ac41
     repo: leanprover-community/mathlib
 group_theory.nielsen_schreier:
   ported: false
@@ -14704,7 +14693,17 @@ topology.algebra.valuation:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 topology.algebra.valued_field:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Algebra/ValuedField.lean
+  mathlib4_pr: 3511
   ported: false
+  source:
+    commit: 3e0c4d76b6ebe9dfafb67d16f7286d2731ed6064
+    repo: leanprover-community/mathlib
 topology.algebra.with_zero_topology:
   mathlib4_file: Mathlib/Topology/Algebra/WithZeroTopology.lean
   mathlib4_pr: 2703
@@ -14928,22 +14927,18 @@ topology.extend_from:
     commit: b363547b3113d350d053abdf2884e9850a56b205
     repo: leanprover-community/mathlib
 topology.extremally_disconnected:
-  ported: false
+  mathlib4_file: Mathlib/Topology/ExtremallyDisconnected.lean
+  mathlib4_pr: 3616
+  ported: true
+  source:
+    commit: 7e281deff072232a3c5b3e90034bd65dde396312
+    repo: leanprover-community/mathlib
 topology.fiber_bundle.basic:
   mathlib4_file: Mathlib/Topology/FiberBundle/Basic.lean
   mathlib4_pr: 2862
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3579
   ported: true
   source:
-    commit: be2c24f56783935652cefffb4bfca7e4b25d167e
+    commit: 0187644979f2d3e10a06e916a869c994facd9a87
     repo: leanprover-community/mathlib
 topology.fiber_bundle.constructions:
   labels:
