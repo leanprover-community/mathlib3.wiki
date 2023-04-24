@@ -641,7 +641,7 @@ analysis.convex.stone_separation: 'No'
 analysis.convex.strict: Yes mathlib4#3148 84dc0bd6619acaea625086d6f53cb35cdd554219
 analysis.convex.strict_convex_between: 'No'
 analysis.convex.strict_convex_space: 'No'
-analysis.convex.topology: No mathlib4#3626 0e3aacdc98d25e0afe035c452d876d28cbffaa7e
+analysis.convex.topology: Yes mathlib4#3624 0e3aacdc98d25e0afe035c452d876d28cbffaa7e
 analysis.convex.uniform: 'No'
 analysis.convolution: 'No'
 analysis.fourier.add_circle: 'No'
