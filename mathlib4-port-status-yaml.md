@@ -12643,8 +12643,6 @@ order.directed:
       name: delegated
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 2543
   ported: true
   source:
