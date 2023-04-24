@@ -5462,6 +5462,11 @@ category_theory.preadditive.opposite:
     commit: f8d8465c3c392a93b9ed226956e26dee00975946
     repo: leanprover-community/mathlib
 category_theory.preadditive.projective:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/Projective.lean
   mathlib4_pr: 3615
   ported: false
@@ -9308,6 +9313,11 @@ data.real.ereal:
 data.real.golden_ratio:
   ported: false
 data.real.hyperreal:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Data/Real/Hyperreal.lean
   mathlib4_pr: 3586
   ported: false
