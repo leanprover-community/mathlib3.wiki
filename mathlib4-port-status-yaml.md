@@ -3021,6 +3021,8 @@ analysis.convex.combination:
     name: help-wanted
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Convex/Combination.lean
@@ -3084,6 +3086,8 @@ analysis.convex.jensen:
     name: help-wanted
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Convex/Jensen.lean
@@ -5080,8 +5084,6 @@ category_theory.linear.linear_functor:
     repo: leanprover-community/mathlib
 category_theory.linear.yoneda:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Linear/Yoneda.lean
