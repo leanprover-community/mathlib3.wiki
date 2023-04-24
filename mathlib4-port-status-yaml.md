@@ -3098,8 +3098,6 @@ analysis.convex.measure:
   ported: false
 analysis.convex.normed:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
