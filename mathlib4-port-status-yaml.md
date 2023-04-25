@@ -7910,16 +7910,9 @@ data.matrix.basis:
 data.matrix.block:
   mathlib4_file: Mathlib/Data/Matrix/Block.lean
   mathlib4_pr: 3232
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3642
   ported: true
   source:
-    commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
+    commit: eba5bb3155cab51d80af00e8d7d69fa271b1302b
     repo: leanprover-community/mathlib
 data.matrix.char_p:
   mathlib4_file: Mathlib/Data/Matrix/CharP.lean
