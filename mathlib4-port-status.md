@@ -110,7 +110,7 @@ algebra.category.Module.products: Yes mathlib4#3515 70fd9563a21e7b963887c9360bd2
 algebra.category.Module.projective: 'No'
 algebra.category.Module.simple: 'No'
 algebra.category.Module.subobject: 'No'
-algebra.category.Module.tannaka: 'No'
+algebra.category.Module.tannaka: No mathlib4#3645 71150516f28d9826c7341f8815b31f7d8770c212
 algebra.category.Mon.adjunctions: 'No'
 algebra.category.Mon.basic: Yes mathlib4#2902 0caf3701139ef2e69c215717665361cda205a90b
 algebra.category.Mon.colimits: 'No'
