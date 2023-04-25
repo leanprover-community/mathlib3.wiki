@@ -14461,7 +14461,17 @@ topology.algebra.module.linear_pmap:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 topology.algebra.module.locally_convex:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Algebra/Module/LocallyConvex.lean
+  mathlib4_pr: 3637
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.algebra.module.multilinear:
   labels:
   - color: e899cd
