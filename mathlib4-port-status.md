@@ -714,7 +714,7 @@ analysis.normed_space.bounded_linear_maps: 'No'
 analysis.normed_space.compact_operator: 'No'
 analysis.normed_space.complemented: 'No'
 analysis.normed_space.completion: 'No'
-analysis.normed_space.conformal_linear_map: No mathlib4#3648 d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
+analysis.normed_space.conformal_linear_map: 'No'
 analysis.normed_space.continuous_affine_map: 'No'
 analysis.normed_space.continuous_linear_map: Yes mathlib4#3381 e0e2f10d64d8a5fd11140de398eaa1322eb46c07
 analysis.normed_space.dual: 'No'
@@ -2065,7 +2065,7 @@ linear_algebra.matrix.is_diag: 'No'
 linear_algebra.matrix.ldl: 'No'
 linear_algebra.matrix.mv_polynomial: Yes mathlib4#3547 3e068ece210655b7b9a9477c3aff38a492400aa1
 linear_algebra.matrix.nondegenerate: Yes mathlib4#3564 2a32c70c78096758af93e997b978a5d461007b4f
-linear_algebra.matrix.nonsingular_inverse: No mathlib4#3647 a07a7ae98384cd6485d7825e161e528ba78ef3bc
+linear_algebra.matrix.nonsingular_inverse: 'No'
 linear_algebra.matrix.orthogonal: Yes mathlib4#3235 790e98fbb5ec433d89d833320954607e79ae9071
 linear_algebra.matrix.polynomial: Yes mathlib4#3550 70fd9563a21e7b963887c9360bd29b2393e6225a
 linear_algebra.matrix.pos_def: 'No'
