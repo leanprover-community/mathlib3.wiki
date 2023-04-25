@@ -3056,10 +3056,10 @@ analysis.convex.body:
     repo: leanprover-community/mathlib
 analysis.convex.caratheodory:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Convex/Caratheodory.lean
   mathlib4_pr: 3639
   ported: false
@@ -3571,10 +3571,10 @@ analysis.normed_space.is_R_or_C:
   ported: false
 analysis.normed_space.linear_isometry:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/LinearIsometry.lean
   mathlib4_pr: 3289
   ported: false
@@ -3895,10 +3895,10 @@ category_theory.adhesive:
   ported: false
 category_theory.adjunction.adjoint_functor_theorems:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Adjunction/AdjointFunctorTheorems.lean
   mathlib4_pr: 3628
   ported: false
@@ -11130,10 +11130,10 @@ linear_algebra.exterior_algebra.of_alternating:
   ported: false
 linear_algebra.finite_dimensional:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/FiniteDimensional.lean
   mathlib4_pr: 3466
   ported: false
