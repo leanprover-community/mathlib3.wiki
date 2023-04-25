@@ -3878,8 +3878,6 @@ category_theory.adhesive:
   ported: false
 category_theory.adjunction.adjoint_functor_theorems:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Adjunction/AdjointFunctorTheorems.lean
@@ -4665,8 +4663,6 @@ category_theory.limits.constructions.pullbacks:
     repo: leanprover-community/mathlib
 category_theory.limits.constructions.weakly_initial:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/WeaklyInitial.lean
