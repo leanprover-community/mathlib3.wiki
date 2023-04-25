@@ -3097,8 +3097,10 @@ analysis.convex.jensen:
     repo: leanprover-community/mathlib
 analysis.convex.join:
   labels:
-  - color: f99094
-    name: merge-conflict
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Convex/Join.lean
   mathlib4_pr: 3633
   ported: false
