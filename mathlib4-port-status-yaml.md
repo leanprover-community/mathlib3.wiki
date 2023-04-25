@@ -3615,14 +3615,9 @@ analysis.normed_space.riesz_lemma:
 analysis.normed_space.spectrum:
   ported: false
 analysis.normed_space.star.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/Star/Basic.lean
   mathlib4_pr: 3650
-  ported: false
+  ported: true
   source:
     commit: e65771194f9e923a70dfb49b6ca7be6e400d8b6f
     repo: leanprover-community/mathlib
