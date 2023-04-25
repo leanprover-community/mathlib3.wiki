@@ -383,14 +383,9 @@ algebra.category.Module.simple:
 algebra.category.Module.subobject:
   ported: false
 algebra.category.Module.tannaka:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Tannaka.lean
   mathlib4_pr: 3645
-  ported: false
+  ported: true
   source:
     commit: 71150516f28d9826c7341f8815b31f7d8770c212
     repo: leanprover-community/mathlib
@@ -14075,7 +14070,17 @@ ring_theory.subsemiring.pointwise:
     commit: 59694bd07f0a39c5beccba34bd9f413a160782bf
     repo: leanprover-community/mathlib
 ring_theory.tensor_product:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/TensorProduct.lean
+  mathlib4_pr: 3649
   ported: false
+  source:
+    commit: c4926d76bb9c5a4a62ed2f03d998081786132105
+    repo: leanprover-community/mathlib
 ring_theory.trace:
   ported: false
 ring_theory.unique_factorization_domain:
