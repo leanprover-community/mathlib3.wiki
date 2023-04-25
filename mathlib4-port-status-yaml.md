@@ -3093,7 +3093,15 @@ analysis.convex.hull:
     commit: a50170a88a47570ed186b809ca754110590f9476
     repo: leanprover-community/mathlib
 analysis.convex.independent:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Convex/Independent.lean
+  mathlib4_pr: 3641
   ported: false
+  source:
+    commit: fefd8a38be7811574cd2ec2f77d3a393a407f112
+    repo: leanprover-community/mathlib
 analysis.convex.integral:
   ported: false
 analysis.convex.intrinsic:
