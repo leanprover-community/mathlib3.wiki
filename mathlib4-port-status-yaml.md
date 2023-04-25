@@ -384,8 +384,6 @@ algebra.category.Module.subobject:
   ported: false
 algebra.category.Module.tannaka:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Tannaka.lean
@@ -14929,6 +14927,8 @@ topology.category.Top.epi_mono:
     repo: leanprover-community/mathlib
 topology.category.Top.limits:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: e899cd
     name: WIP
   - color: 006B75
