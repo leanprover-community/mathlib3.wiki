@@ -3573,10 +3573,8 @@ analysis.normed_space.is_R_or_C:
   ported: false
 analysis.normed_space.linear_isometry:
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/NormedSpace/LinearIsometry.lean
@@ -3899,6 +3897,8 @@ category_theory.adhesive:
   ported: false
 category_theory.adjunction.adjoint_functor_theorems:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Adjunction/AdjointFunctorTheorems.lean
@@ -5486,6 +5486,8 @@ category_theory.preadditive.functor_category:
     repo: leanprover-community/mathlib
 category_theory.preadditive.generator:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/Generator.lean
