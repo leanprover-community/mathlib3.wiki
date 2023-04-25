@@ -11291,10 +11291,6 @@ linear_algebra.matrix.nondegenerate:
     commit: 2a32c70c78096758af93e997b978a5d461007b4f
     repo: leanprover-community/mathlib
 linear_algebra.matrix.nonsingular_inverse:
-  comment:
-    message: 'Please wait for mathlib3#18850
-
-      '
   ported: false
 linear_algebra.matrix.orthogonal:
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Orthogonal.lean
@@ -12764,8 +12760,8 @@ order.filter.ennreal:
   mathlib4_pr: 2512
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3590
@@ -14659,8 +14655,8 @@ topology.algebra.order.liminf_limsup:
   mathlib4_pr: 2161
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3590
