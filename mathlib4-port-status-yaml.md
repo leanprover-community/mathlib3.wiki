@@ -3848,6 +3848,8 @@ category_theory.adjunction.adjoint_functor_theorems:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Adjunction/AdjointFunctorTheorems.lean
   mathlib4_pr: 3628
   ported: false
@@ -4635,6 +4637,8 @@ category_theory.limits.constructions.weakly_initial:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/WeaklyInitial.lean
   mathlib4_pr: 3628
   ported: false
