@@ -1092,7 +1092,7 @@ category_theory.preadditive.biproducts: Yes mathlib4#2760 829895f162a1f29d0133f4
 category_theory.preadditive.eilenberg_moore: Yes mathlib4#3546 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.preadditive.endo_functor: 'No'
 category_theory.preadditive.functor_category: Yes mathlib4#2746 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
-category_theory.preadditive.generator: 'No'
+category_theory.preadditive.generator: No mathlib4#3644 09f981f72d43749f1fa072deade828d9c1e185bb
 category_theory.preadditive.hom_orthogonal: 'No'
 category_theory.preadditive.injective: 'No'
 category_theory.preadditive.injective_resolution: 'No'
