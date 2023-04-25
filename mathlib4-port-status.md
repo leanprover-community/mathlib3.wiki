@@ -2407,7 +2407,7 @@ order.filter.basic: Yes mathlib4#1750 e1a7bdeb4fd826b7e71d130d34988f0a2d26a177
 order.filter.cofinite: Yes mathlib4#1813 8631e2d5ea77f6c13054d9151d82b83069680cb1
 order.filter.countable_Inter: Yes mathlib4#1803 8631e2d5ea77f6c13054d9151d82b83069680cb1
 order.filter.curry: Yes mathlib4#1773 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
-order.filter.ennreal: Yes mathlib4#2512 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
+order.filter.ennreal: Yes mathlib4#2512 52932b3a083d4142e78a15dc928084a22fea9ba0
 order.filter.extr: Yes mathlib4#1785 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 order.filter.filter_product: Yes mathlib4#2366 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 order.filter.germ: Yes mathlib4#1799 1f0096e6caa61e9c849ec2adbd227e960e9dff58
@@ -2783,7 +2783,7 @@ topology.algebra.order.group: Yes mathlib4#2426 84dc0bd6619acaea625086d6f53cb35c
 topology.algebra.order.intermediate_value: Yes mathlib4#2085 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.order.left_right: Yes mathlib4#1931 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.algebra.order.left_right_lim: Yes mathlib4#2131 0a0ec35061ed9960bf0e7ffb0335f44447b58977
-topology.algebra.order.liminf_limsup: Yes mathlib4#2161 98e83c3d541c77cdb7da20d79611a780ff8e7d90
+topology.algebra.order.liminf_limsup: Yes mathlib4#2161 52932b3a083d4142e78a15dc928084a22fea9ba0
 topology.algebra.order.monotone_continuity: Yes mathlib4#2098 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.order.monotone_convergence: Yes mathlib4#2097 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.order.proj_Icc: Yes mathlib4#2115 4c19a16e4b705bf135cf9a80ac18fcc99c438514

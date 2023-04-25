@@ -3158,6 +3158,8 @@ analysis.convex.side:
   ported: false
 analysis.convex.simplicial_complex.basic:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Convex/SimplicialComplex/Basic.lean
@@ -12756,16 +12758,9 @@ order.filter.curry:
 order.filter.ennreal:
   mathlib4_file: Mathlib/Order/Filter/ENNReal.lean
   mathlib4_pr: 2512
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3590
   ported: true
   source:
-    commit: 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
+    commit: 52932b3a083d4142e78a15dc928084a22fea9ba0
     repo: leanprover-community/mathlib
 order.filter.extr:
   mathlib4_file: Mathlib/Order/Filter/Extr.lean
@@ -14651,16 +14646,9 @@ topology.algebra.order.left_right_lim:
 topology.algebra.order.liminf_limsup:
   mathlib4_file: Mathlib/Topology/Algebra/Order/LiminfLimsup.lean
   mathlib4_pr: 2161
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3590
   ported: true
   source:
-    commit: 98e83c3d541c77cdb7da20d79611a780ff8e7d90
+    commit: 52932b3a083d4142e78a15dc928084a22fea9ba0
     repo: leanprover-community/mathlib
 topology.algebra.order.monotone_continuity:
   mathlib4_file: Mathlib/Topology/Algebra/Order/MonotoneContinuity.lean
