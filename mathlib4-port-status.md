@@ -610,7 +610,7 @@ analysis.constant_speed: 'No'
 analysis.convex.basic: Yes mathlib4#3061 9003f28797c0664a49e4179487267c494477d853
 analysis.convex.between: 'No'
 analysis.convex.body: Yes mathlib4#3431 858a10cf68fd6c06872950fc58c4dcc68d465591
-analysis.convex.caratheodory: 'No'
+analysis.convex.caratheodory: No mathlib4#3639 e6fab1dc073396d45da082c644642c4f8bff2264
 analysis.convex.combination: Yes mathlib4#3598 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
 analysis.convex.complex: 'No'
 analysis.convex.cone.basic: 'No'
