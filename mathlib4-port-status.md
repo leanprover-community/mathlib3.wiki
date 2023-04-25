@@ -808,7 +808,7 @@ analysis.von_neumann_algebra.basic: 'No'
 category_theory.Fintype: Yes mathlib4#3365 c3019c79074b0619edb4b27553a91b2e82242395
 category_theory.abelian.basic: Yes mathlib4#2769 8c75ef3517d4106e89fe524e6281d0b0545f47fc
 category_theory.abelian.diagram_lemmas.four: 'No'
-category_theory.abelian.exact: 'No'
+category_theory.abelian.exact: No mathlib4#3638 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.abelian.ext: 'No'
 category_theory.abelian.functor_category: Yes mathlib4#3327 8abfb3ba5e211d8376b855dab5d67f9eba9e0774
 category_theory.abelian.generator: 'No'

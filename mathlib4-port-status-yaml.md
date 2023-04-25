@@ -3743,7 +3743,12 @@ category_theory.abelian.basic:
 category_theory.abelian.diagram_lemmas.four:
   ported: false
 category_theory.abelian.exact:
+  mathlib4_file: Mathlib/CategoryTheory/Abelian/Exact.lean
+  mathlib4_pr: 3638
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.abelian.ext:
   ported: false
 category_theory.abelian.functor_category:
