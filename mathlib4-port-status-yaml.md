@@ -3608,7 +3608,17 @@ analysis.normed_space.riesz_lemma:
 analysis.normed_space.spectrum:
   ported: false
 analysis.normed_space.star.basic:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/NormedSpace/Star/Basic.lean
+  mathlib4_pr: 3650
   ported: false
+  source:
+    commit: e65771194f9e923a70dfb49b6ca7be6e400d8b6f
+    repo: leanprover-community/mathlib
 analysis.normed_space.star.continuous_functional_calculus:
   ported: false
 analysis.normed_space.star.exponential:
