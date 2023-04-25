@@ -3504,7 +3504,12 @@ analysis.normed_space.complemented:
 analysis.normed_space.completion:
   ported: false
 analysis.normed_space.conformal_linear_map:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/ConformalLinearMap.lean
+  mathlib4_pr: 3648
+  ported: true
+  source:
+    commit: d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
+    repo: leanprover-community/mathlib
 analysis.normed_space.continuous_affine_map:
   ported: false
 analysis.normed_space.continuous_linear_map:
@@ -11319,7 +11324,12 @@ linear_algebra.matrix.nondegenerate:
     commit: 2a32c70c78096758af93e997b978a5d461007b4f
     repo: leanprover-community/mathlib
 linear_algebra.matrix.nonsingular_inverse:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/NonsingularInverse.lean
+  mathlib4_pr: 3647
+  ported: true
+  source:
+    commit: a07a7ae98384cd6485d7825e161e528ba78ef3bc
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.orthogonal:
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Orthogonal.lean
   mathlib4_pr: 3235
