@@ -3659,7 +3659,7 @@ analysis.seminorm:
   mathlib4_pr: 3484
   ported: false
   source:
-    commit: 7ebf83ed9c262adbf983ef64d5e8c2ae94b625f4
+    commit: 09079525fd01b3dda35e96adaa08d2f943e1648c
     repo: leanprover-community/mathlib
 analysis.special_functions.arsinh:
   ported: false

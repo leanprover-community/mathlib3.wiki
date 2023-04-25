@@ -756,7 +756,7 @@ analysis.normed_space.weak_dual: 'No'
 analysis.p_series: 'No'
 analysis.quaternion: 'No'
 analysis.schwartz_space: 'No'
-analysis.seminorm: No mathlib4#3484 7ebf83ed9c262adbf983ef64d5e8c2ae94b625f4
+analysis.seminorm: No mathlib4#3484 09079525fd01b3dda35e96adaa08d2f943e1648c
 analysis.special_functions.arsinh: 'No'
 analysis.special_functions.bernstein: 'No'
 analysis.special_functions.compare_exp: 'No'
