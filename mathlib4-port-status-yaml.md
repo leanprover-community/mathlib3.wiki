@@ -3462,7 +3462,19 @@ analysis.normed_space.add_torsor:
 analysis.normed_space.add_torsor_bases:
   ported: false
 analysis.normed_space.affine_isometry:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/NormedSpace/AffineIsometry.lean
+  mathlib4_pr: 3651
   ported: false
+  source:
+    commit: 78261225eb5cedc61c5c74ecb44e5b385d13b733
+    repo: leanprover-community/mathlib
 analysis.normed_space.algebra:
   ported: false
 analysis.normed_space.ball_action:
