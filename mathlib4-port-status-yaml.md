@@ -11335,7 +11335,17 @@ linear_algebra.matrix.nondegenerate:
     commit: 2a32c70c78096758af93e997b978a5d461007b4f
     repo: leanprover-community/mathlib
 linear_algebra.matrix.nonsingular_inverse:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/NonsingularInverse.lean
+  mathlib4_pr: 3647
   ported: false
+  source:
+    commit: a07a7ae98384cd6485d7825e161e528ba78ef3bc
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.orthogonal:
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Orthogonal.lean
   mathlib4_pr: 3235
