@@ -3125,10 +3125,10 @@ analysis.convex.hull:
     repo: leanprover-community/mathlib
 analysis.convex.independent:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Convex/Independent.lean
   mathlib4_pr: 3641
   ported: false
@@ -3189,10 +3189,10 @@ analysis.convex.side:
   ported: false
 analysis.convex.simplicial_complex.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Convex/SimplicialComplex/Basic.lean
   mathlib4_pr: 3643
   ported: false
@@ -5483,14 +5483,9 @@ category_theory.preadditive.functor_category:
     commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
     repo: leanprover-community/mathlib
 category_theory.preadditive.generator:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/Generator.lean
   mathlib4_pr: 3644
-  ported: false
+  ported: true
   source:
     commit: 09f981f72d43749f1fa072deade828d9c1e185bb
     repo: leanprover-community/mathlib
