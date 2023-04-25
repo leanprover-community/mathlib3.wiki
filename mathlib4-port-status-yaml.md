@@ -630,6 +630,8 @@ algebra.direct_sum.module:
     repo: leanprover-community/mathlib
 algebra.direct_sum.ring:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: e899cd
     name: WIP
   - color: c5c5c5
