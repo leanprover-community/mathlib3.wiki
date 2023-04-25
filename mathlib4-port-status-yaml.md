@@ -57,6 +57,13 @@ algebra.add_torsor:
 algebra.algebra.basic:
   mathlib4_file: Mathlib/Algebra/Algebra/Basic.lean
   mathlib4_pr: 2244
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3646
   ported: true
   source:
     commit: 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
@@ -708,6 +715,13 @@ algebra.field.basic:
 algebra.field.defs:
   mathlib4_file: Mathlib/Algebra/Field/Defs.lean
   mathlib4_pr: 668
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3646
   ported: true
   source:
     commit: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
@@ -1552,6 +1566,13 @@ algebra.module.ulift:
 algebra.monoid_algebra.basic:
   mathlib4_file: Mathlib/Algebra/MonoidAlgebra/Basic.lean
   mathlib4_pr: 2589
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3646
   ported: true
   source:
     commit: 57e09a1296bfb4330ddf6624f1028ba186117d82
@@ -4662,12 +4683,9 @@ category_theory.limits.constructions.pullbacks:
     commit: cd7a8a184d7c5635e30083eabc4baf5589c30b7a
     repo: leanprover-community/mathlib
 category_theory.limits.constructions.weakly_initial:
-  labels:
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/WeaklyInitial.lean
-  mathlib4_pr: 3628
-  ported: false
+  mathlib4_pr: 3627
+  ported: true
   source:
     commit: 239d882c4fb58361ee8b3b39fb2091320edef10a
     repo: leanprover-community/mathlib
@@ -7092,6 +7110,13 @@ data.finsupp.antidiagonal:
 data.finsupp.basic:
   mathlib4_file: Mathlib/Data/Finsupp/Basic.lean
   mathlib4_pr: 1949
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3646
   ported: true
   source:
     commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
@@ -8840,6 +8865,13 @@ data.polynomial.algebra_map:
 data.polynomial.basic:
   mathlib4_file: Mathlib/Data/Polynomial/Basic.lean
   mathlib4_pr: 2620
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3646
   ported: true
   source:
     commit: 1f0096e6caa61e9c849ec2adbd227e960e9dff58
@@ -8863,6 +8895,13 @@ data.polynomial.cardinal:
 data.polynomial.coeff:
   mathlib4_file: Mathlib/Data/Polynomial/Coeff.lean
   mathlib4_pr: 2624
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3646
   ported: true
   source:
     commit: fa256f00ce018e7b40e1dc756e403c86680bf448

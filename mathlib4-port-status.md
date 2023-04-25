@@ -956,7 +956,7 @@ category_theory.limits.constructions.over.connected: Yes mathlib4#2831 d6814c584
 category_theory.limits.constructions.over.default: No do not port default files
 category_theory.limits.constructions.over.products: 'No'
 category_theory.limits.constructions.pullbacks: Yes mathlib4#2658 cd7a8a184d7c5635e30083eabc4baf5589c30b7a
-category_theory.limits.constructions.weakly_initial: No mathlib4#3628 239d882c4fb58361ee8b3b39fb2091320edef10a
+category_theory.limits.constructions.weakly_initial: Yes mathlib4#3627 239d882c4fb58361ee8b3b39fb2091320edef10a
 category_theory.limits.constructions.zero_objects: Yes mathlib4#2823 52a270e2ea4e342c2587c106f8be904524214a4b
 category_theory.limits.creates: Yes mathlib4#2646 fe5e4ce6c72d96d77ad40ac832a6e7f8040990bc
 category_theory.limits.essentially_small: Yes mathlib4#2778 952e7ee9eaf835f322f2d01ca6cf06ed0ab6d2c5
