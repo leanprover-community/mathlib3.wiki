@@ -3652,8 +3652,6 @@ analysis.seminorm:
     name: please-adopt
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Seminorm.lean
   mathlib4_pr: 3484
   ported: false
@@ -4713,8 +4711,8 @@ category_theory.limits.filtered:
     repo: leanprover-community/mathlib
 category_theory.limits.filtered_colimit_commutes_finite_limit:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Limits/FilteredColimitCommutesFiniteLimit.lean
