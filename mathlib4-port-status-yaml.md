@@ -11371,8 +11371,6 @@ linear_algebra.matrix.to_lin:
     name: help-wanted
   - color: e899cd
     name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: c5c5c5
     name: please-adopt
   - color: 006B75
