@@ -3158,8 +3158,6 @@ analysis.convex.side:
   ported: false
 analysis.convex.simplicial_complex.basic:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Convex/SimplicialComplex/Basic.lean
@@ -7912,8 +7910,8 @@ data.matrix.block:
   mathlib4_pr: 3232
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3642
