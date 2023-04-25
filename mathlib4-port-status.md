@@ -633,7 +633,7 @@ analysis.convex.partition_of_unity: 'No'
 analysis.convex.quasiconvex: Yes mathlib4#3412 9003f28797c0664a49e4179487267c494477d853
 analysis.convex.segment: Yes mathlib4#2869 c5773405394e073885e2a144c9ca14637e8eb963
 analysis.convex.side: 'No'
-analysis.convex.simplicial_complex.basic: No mathlib4#3643 70fd9563a21e7b963887c9360bd29b2393e6225a
+analysis.convex.simplicial_complex.basic: Yes mathlib4#3643 70fd9563a21e7b963887c9360bd29b2393e6225a
 analysis.convex.slope: Yes mathlib4#3374 78261225eb5cedc61c5c74ecb44e5b385d13b733
 analysis.convex.specific_functions: 'No'
 analysis.convex.star: Yes mathlib4#3050 9003f28797c0664a49e4179487267c494477d853

@@ -3188,14 +3188,9 @@ analysis.convex.segment:
 analysis.convex.side:
   ported: false
 analysis.convex.simplicial_complex.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Convex/SimplicialComplex/Basic.lean
   mathlib4_pr: 3643
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
