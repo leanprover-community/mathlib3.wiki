@@ -5457,6 +5457,8 @@ category_theory.preadditive.opposite:
     repo: leanprover-community/mathlib
 category_theory.preadditive.projective:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: e899cd
     name: WIP
   - color: E96E5B
