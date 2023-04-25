@@ -610,7 +610,7 @@ analysis.constant_speed: 'No'
 analysis.convex.basic: Yes mathlib4#3061 9003f28797c0664a49e4179487267c494477d853
 analysis.convex.between: 'No'
 analysis.convex.body: Yes mathlib4#3431 858a10cf68fd6c06872950fc58c4dcc68d465591
-analysis.convex.caratheodory: No mathlib4#3639 e6fab1dc073396d45da082c644642c4f8bff2264
+analysis.convex.caratheodory: Yes mathlib4#3639 e6fab1dc073396d45da082c644642c4f8bff2264
 analysis.convex.combination: Yes mathlib4#3598 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
 analysis.convex.complex: 'No'
 analysis.convex.cone.basic: 'No'
@@ -621,7 +621,7 @@ analysis.convex.extreme: Yes mathlib4#3167 c5773405394e073885e2a144c9ca14637e8eb
 analysis.convex.function: Yes mathlib4#3152 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 analysis.convex.gauge: 'No'
 analysis.convex.hull: Yes mathlib4#3147 a50170a88a47570ed186b809ca754110590f9476
-analysis.convex.independent: No mathlib4#3641 fefd8a38be7811574cd2ec2f77d3a393a407f112
+analysis.convex.independent: Yes mathlib4#3641 fefd8a38be7811574cd2ec2f77d3a393a407f112
 analysis.convex.integral: 'No'
 analysis.convex.intrinsic: 'No'
 analysis.convex.jensen: Yes mathlib4#3622 bfad3f455b388fbcc14c49d0cac884f774f14d20
@@ -729,7 +729,7 @@ analysis.normed_space.hahn_banach.separation: 'No'
 analysis.normed_space.indicator_function: Yes mathlib4#2774 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 analysis.normed_space.int: Yes mathlib4#2848 5cc2dfdd3e92f340411acea4427d701dc7ed26f8
 analysis.normed_space.is_R_or_C: 'No'
-analysis.normed_space.linear_isometry: No mathlib4#3289 4601791ea62fea875b488dafc4e6dede19e8363f
+analysis.normed_space.linear_isometry: Yes mathlib4#3289 4601791ea62fea875b488dafc4e6dede19e8363f
 analysis.normed_space.lp_equiv: 'No'
 analysis.normed_space.lp_space: 'No'
 analysis.normed_space.matrix_exponential: 'No'
@@ -827,7 +827,7 @@ category_theory.abelian.transfer: No mathlib4#3424 70fd9563a21e7b963887c9360bd29
 category_theory.action: 'No'
 category_theory.additive.basic: No mathlib4#2797 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.adhesive: 'No'
-category_theory.adjunction.adjoint_functor_theorems: No mathlib4#3628 361aa777b4d262212c31d7c4a245ccb23645c156
+category_theory.adjunction.adjoint_functor_theorems: Yes mathlib4#3628 361aa777b4d262212c31d7c4a245ccb23645c156
 category_theory.adjunction.basic: Yes mathlib4#2198 d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
 category_theory.adjunction.comma: Yes mathlib4#2591 8a318021995877a44630c898d0b2bc376fceef3b
 category_theory.adjunction.evaluation: Yes mathlib4#2698 937c692d73f5130c7fecd3fd32e81419f4e04eb7
@@ -2022,7 +2022,7 @@ linear_algebra.eigenspace: 'No'
 linear_algebra.exterior_algebra.basic: 'No'
 linear_algebra.exterior_algebra.grading: 'No'
 linear_algebra.exterior_algebra.of_alternating: 'No'
-linear_algebra.finite_dimensional: No mathlib4#3466 e95e4f92c8f8da3c7f693c3ec948bcf9b6683f51
+linear_algebra.finite_dimensional: Yes mathlib4#3466 e95e4f92c8f8da3c7f693c3ec948bcf9b6683f51
 linear_algebra.finrank: Yes mathlib4#3378 347636a7a80595d55bedf6e6fbd996a3c39da69a
 linear_algebra.finsupp: Yes mathlib4#2277 3dec44d0b621a174c56e994da4aae15ba60110a2
 linear_algebra.finsupp_vector_space: Yes mathlib4#3294 59628387770d82eb6f6dd7b7107308aa2509ec95

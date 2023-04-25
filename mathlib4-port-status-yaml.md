@@ -3055,14 +3055,9 @@ analysis.convex.body:
     commit: 858a10cf68fd6c06872950fc58c4dcc68d465591
     repo: leanprover-community/mathlib
 analysis.convex.caratheodory:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Convex/Caratheodory.lean
   mathlib4_pr: 3639
-  ported: false
+  ported: true
   source:
     commit: e6fab1dc073396d45da082c644642c4f8bff2264
     repo: leanprover-community/mathlib
@@ -3124,14 +3119,9 @@ analysis.convex.hull:
     commit: a50170a88a47570ed186b809ca754110590f9476
     repo: leanprover-community/mathlib
 analysis.convex.independent:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Convex/Independent.lean
   mathlib4_pr: 3641
-  ported: false
+  ported: true
   source:
     commit: fefd8a38be7811574cd2ec2f77d3a393a407f112
     repo: leanprover-community/mathlib
@@ -3565,14 +3555,9 @@ analysis.normed_space.int:
 analysis.normed_space.is_R_or_C:
   ported: false
 analysis.normed_space.linear_isometry:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/LinearIsometry.lean
   mathlib4_pr: 3289
-  ported: false
+  ported: true
   source:
     commit: 4601791ea62fea875b488dafc4e6dede19e8363f
     repo: leanprover-community/mathlib
@@ -3889,14 +3874,9 @@ category_theory.additive.basic:
 category_theory.adhesive:
   ported: false
 category_theory.adjunction.adjoint_functor_theorems:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Adjunction/AdjointFunctorTheorems.lean
   mathlib4_pr: 3628
-  ported: false
+  ported: true
   source:
     commit: 361aa777b4d262212c31d7c4a245ccb23645c156
     repo: leanprover-community/mathlib
@@ -11124,14 +11104,9 @@ linear_algebra.exterior_algebra.grading:
 linear_algebra.exterior_algebra.of_alternating:
   ported: false
 linear_algebra.finite_dimensional:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/FiniteDimensional.lean
   mathlib4_pr: 3466
-  ported: false
+  ported: true
   source:
     commit: e95e4f92c8f8da3c7f693c3ec948bcf9b6683f51
     repo: leanprover-community/mathlib
