@@ -2895,10 +2895,10 @@ analysis.box_integral.partition.additive:
   ported: false
 analysis.box_integral.partition.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/BoxIntegral/Partition/Basic.lean
   mathlib4_pr: 3438
   ported: false
