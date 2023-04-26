@@ -2823,7 +2823,7 @@ topology.category.Top.basic: Yes mathlib4#2993 bcfa726826abd57587355b4b5b7e78ad6
 topology.category.Top.epi_mono: Yes mathlib4#3394 70fd9563a21e7b963887c9360bd29b2393e6225a
 topology.category.Top.limits: 'No'
 topology.category.Top.open_nhds: 'No'
-topology.category.Top.opens: 'No'
+topology.category.Top.opens: No mathlib4#3662 d39590fc8728fbf6743249802486f8c91ffe07bc
 topology.category.TopCommRing: 'No'
 topology.category.UniformSpace: 'No'
 topology.compact_open: Yes mathlib4#2123 4c19a16e4b705bf135cf9a80ac18fcc99c438514
