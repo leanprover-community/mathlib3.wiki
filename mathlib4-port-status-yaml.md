@@ -2972,6 +2972,8 @@ analysis.calculus.tangent_cone:
     name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/TangentCone.lean
   mathlib4_pr: 3636
   ported: false
@@ -3639,8 +3641,8 @@ analysis.schwartz_space:
   ported: false
 analysis.seminorm:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Seminorm.lean
