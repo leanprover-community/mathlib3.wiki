@@ -2977,6 +2977,8 @@ analysis.calculus.tangent_cone:
     name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/TangentCone.lean
   mathlib4_pr: 3636
   ported: false
@@ -3285,10 +3287,10 @@ analysis.locally_convex.basic:
     repo: leanprover-community/mathlib
 analysis.locally_convex.bounded:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/LocallyConvex/Bounded.lean
   mathlib4_pr: 3656
   ported: false
@@ -3418,6 +3420,15 @@ analysis.normed.group.quotient:
 analysis.normed.group.seminorm:
   mathlib4_file: Mathlib/Analysis/Normed/Group/Seminorm.lean
   mathlib4_pr: 2400
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3660
   ported: true
   source:
     commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
@@ -14963,7 +14974,7 @@ topology.category.Top.limits:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  mathlib4_file: Mathlib/Topology/Category/Top/Limits.lean
+  mathlib4_file: Mathlib/Topology/Category/Top/Limits/Basic.lean
   mathlib4_pr: 3487
   ported: false
   source:
