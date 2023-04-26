@@ -59,8 +59,8 @@ algebra.algebra.basic:
   mathlib4_pr: 2244
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3646
@@ -712,8 +712,8 @@ algebra.field.defs:
   mathlib4_pr: 668
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3646
@@ -1563,8 +1563,8 @@ algebra.monoid_algebra.basic:
   mathlib4_pr: 2589
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3646
@@ -3509,8 +3509,8 @@ analysis.normed_space.basic:
   mathlib4_pr: 3280
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3646
@@ -7126,8 +7126,8 @@ data.finsupp.basic:
   mathlib4_pr: 1949
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3646
@@ -8891,8 +8891,8 @@ data.polynomial.basic:
   mathlib4_pr: 2620
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3646
@@ -8921,8 +8921,8 @@ data.polynomial.coeff:
   mathlib4_pr: 2624
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3646
@@ -14965,21 +14965,7 @@ topology.category.Top.epi_mono:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 topology.category.Top.limits:
-  labels:
-  - color: cc317c
-    name: help-wanted
-  - color: e899cd
-    name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/Topology/Category/Top/Limits/Basic.lean
-  mathlib4_pr: 3487
   ported: false
-  source:
-    commit: 8195826f5c428fc283510bc67303dd4472d78498
-    repo: leanprover-community/mathlib
 topology.category.Top.open_nhds:
   ported: false
 topology.category.Top.opens:
