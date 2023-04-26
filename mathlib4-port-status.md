@@ -549,7 +549,7 @@ analysis.box_integral.partition.additive: 'No'
 analysis.box_integral.partition.basic: Yes mathlib4#3438 84dc0bd6619acaea625086d6f53cb35cdd554219
 analysis.box_integral.partition.filter: 'No'
 analysis.box_integral.partition.measure: 'No'
-analysis.box_integral.partition.split: 'No'
+analysis.box_integral.partition.split: No mathlib4#3658 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
 analysis.box_integral.partition.subbox_induction: 'No'
 analysis.box_integral.partition.tagged: 'No'
 analysis.calculus.affine_map: 'No'
