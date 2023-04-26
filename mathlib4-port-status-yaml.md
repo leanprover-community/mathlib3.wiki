@@ -3503,6 +3503,13 @@ analysis.normed_space.banach_steinhaus:
 analysis.normed_space.basic:
   mathlib4_file: Mathlib/Analysis/NormedSpace/Basic.lean
   mathlib4_pr: 3280
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3646
   ported: true
   source:
     commit: d3af0609f6db8691dffdc3e1fb7feb7da72698f2
