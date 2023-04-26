@@ -3640,14 +3640,9 @@ analysis.quaternion:
 analysis.schwartz_space:
   ported: false
 analysis.seminorm:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Seminorm.lean
   mathlib4_pr: 3484
-  ported: false
+  ported: true
   source:
     commit: 09079525fd01b3dda35e96adaa08d2f943e1648c
     repo: leanprover-community/mathlib
@@ -7592,7 +7587,12 @@ data.int.units:
     commit: 641b6a82006416ec431b2987b354af9311fed4f2
     repo: leanprover-community/mathlib
 data.is_R_or_C.basic:
+  mathlib4_file: Mathlib/Data/IsROrC/Basic.lean
+  mathlib4_pr: 3654
   ported: false
+  source:
+    commit: 468b141b14016d54b479eb7a0fff1e360b7e3cf6
+    repo: leanprover-community/mathlib
 data.is_R_or_C.lemmas:
   ported: false
 data.json:
@@ -14339,6 +14339,13 @@ set_theory.surreal.dyadic:
 set_theory.zfc.basic:
   mathlib4_file: Mathlib/SetTheory/ZFC/Basic.lean
   mathlib4_pr: 3334
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3345
   ported: true
   source:
     commit: 98bbc3526516bca903bff09ea10c4206bf079e6b

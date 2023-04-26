@@ -756,7 +756,7 @@ analysis.normed_space.weak_dual: 'No'
 analysis.p_series: 'No'
 analysis.quaternion: 'No'
 analysis.schwartz_space: 'No'
-analysis.seminorm: No mathlib4#3484 09079525fd01b3dda35e96adaa08d2f943e1648c
+analysis.seminorm: Yes mathlib4#3484 09079525fd01b3dda35e96adaa08d2f943e1648c
 analysis.special_functions.arsinh: 'No'
 analysis.special_functions.bernstein: 'No'
 analysis.special_functions.compare_exp: 'No'
@@ -1427,7 +1427,7 @@ data.int.range: Yes mathlib4#1477 7b78d1776212a91ecc94cf601f83bdcc46b04213
 data.int.sqrt: Yes mathlib4#1167 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 data.int.succ_pred: Yes mathlib4#1543 9003f28797c0664a49e4179487267c494477d853
 data.int.units: Yes mathlib4#807 641b6a82006416ec431b2987b354af9311fed4f2
-data.is_R_or_C.basic: 'No'
+data.is_R_or_C.basic: No mathlib4#3654 468b141b14016d54b479eb7a0fff1e360b7e3cf6
 data.is_R_or_C.lemmas: 'No'
 data.json: 'No'
 data.lazy_list: Yes mathlib4#686 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
