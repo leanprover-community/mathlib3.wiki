@@ -11095,6 +11095,9 @@ linear_algebra.direct_sum.tensor_product:
     commit: 9b9d125b7be0930f564a68f1d73ace10cf46064d
     repo: leanprover-community/mathlib
 linear_algebra.dual:
+  labels:
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Dual.lean
   mathlib4_pr: 3659
   ported: false
