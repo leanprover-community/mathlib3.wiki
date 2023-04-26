@@ -2906,6 +2906,8 @@ analysis.box_integral.partition.measure:
   ported: false
 analysis.box_integral.partition.split:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/BoxIntegral/Partition/Split.lean
