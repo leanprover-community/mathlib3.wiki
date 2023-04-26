@@ -5596,10 +5596,8 @@ category_theory.sigma.basic:
     repo: leanprover-community/mathlib
 category_theory.simple:
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Simple.lean
