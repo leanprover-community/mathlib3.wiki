@@ -670,7 +670,7 @@ analysis.inner_product_space.two_dim: 'No'
 analysis.locally_convex.abs_convex: 'No'
 analysis.locally_convex.balanced_core_hull: Yes mathlib4#3415 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.locally_convex.basic: Yes mathlib4#3398 f2ce6086713c78a7f880485f7917ea547a215982
-analysis.locally_convex.bounded: 'No'
+analysis.locally_convex.bounded: No mathlib4#3656 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.locally_convex.continuous_of_bounded: 'No'
 analysis.locally_convex.polar: Yes mathlib4#3367 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 analysis.locally_convex.strong_topology: 'No'

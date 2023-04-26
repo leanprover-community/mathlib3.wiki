@@ -3281,7 +3281,19 @@ analysis.locally_convex.basic:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.locally_convex.bounded:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/LocallyConvex/Bounded.lean
+  mathlib4_pr: 3656
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.locally_convex.continuous_of_bounded:
   ported: false
 analysis.locally_convex.polar:
