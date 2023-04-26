@@ -2906,10 +2906,10 @@ analysis.box_integral.partition.measure:
   ported: false
 analysis.box_integral.partition.split:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/BoxIntegral/Partition/Split.lean
   mathlib4_pr: 3658
   ported: false
@@ -3889,8 +3889,6 @@ category_theory.abelian.transfer:
     repo: leanprover-community/mathlib
 category_theory.action:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Action.lean
