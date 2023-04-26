@@ -3426,8 +3426,6 @@ analysis.normed.group.seminorm:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3660
   ported: true
   source:
@@ -11106,17 +11104,7 @@ linear_algebra.coevaluation:
 linear_algebra.contraction:
   ported: false
 linear_algebra.cross_product:
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/LinearAlgebra/CrossProduct.lean
-  mathlib4_pr: 3625
   ported: false
-  source:
-    commit: 91288e351d51b3f0748f0a38faa7613fb0ae2ada
-    repo: leanprover-community/mathlib
 linear_algebra.determinant:
   ported: false
 linear_algebra.dfinsupp:
