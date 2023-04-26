@@ -11131,7 +11131,12 @@ linear_algebra.direct_sum.tensor_product:
     commit: 9b9d125b7be0930f564a68f1d73ace10cf46064d
     repo: leanprover-community/mathlib
 linear_algebra.dual:
+  mathlib4_file: Mathlib/LinearAlgebra/Dual.lean
+  mathlib4_pr: 3659
   ported: false
+  source:
+    commit: 039a089d2a4b93c761b234f3e5f5aeb752bac60f
+    repo: leanprover-community/mathlib
 linear_algebra.eigenspace:
   ported: false
 linear_algebra.exterior_algebra.basic:
