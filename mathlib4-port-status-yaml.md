@@ -2894,14 +2894,9 @@ analysis.box_integral.integrability:
 analysis.box_integral.partition.additive:
   ported: false
 analysis.box_integral.partition.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/BoxIntegral/Partition/Basic.lean
   mathlib4_pr: 3438
-  ported: false
+  ported: true
   source:
     commit: 84dc0bd6619acaea625086d6f53cb35cdd554219
     repo: leanprover-community/mathlib
