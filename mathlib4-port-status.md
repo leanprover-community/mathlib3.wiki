@@ -2873,7 +2873,7 @@ topology.instances.ennreal: Yes mathlib4#2734 90ac7a91781abbb5f0206888d68bd095f8
 topology.instances.ereal: Yes mathlib4#2796 f2ce6086713c78a7f880485f7917ea547a215982
 topology.instances.int: Yes mathlib4#2612 70fd9563a21e7b963887c9360bd29b2393e6225a
 topology.instances.irrational: 'No'
-topology.instances.matrix: 'No'
+topology.instances.matrix: No mathlib4#3655 3e068ece210655b7b9a9477c3aff38a492400aa1
 topology.instances.nat: Yes mathlib4#2616 620af85adf5cd4282f962eb060e6e562e3e0c0ba
 topology.instances.nnreal: Yes mathlib4#2672 32253a1a1071173b33dc7d6a218cf722c6feb514
 topology.instances.rat: Yes mathlib4#2643 560891c425c743b1a25d4f8447cce6dd60947c1a

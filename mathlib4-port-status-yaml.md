@@ -15187,7 +15187,12 @@ topology.instances.int:
 topology.instances.irrational:
   ported: false
 topology.instances.matrix:
+  mathlib4_file: Mathlib/Topology/Instances/Matrix.lean
+  mathlib4_pr: 3655
   ported: false
+  source:
+    commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
+    repo: leanprover-community/mathlib
 topology.instances.nat:
   mathlib4_file: Mathlib/Topology/Instances/Nat.lean
   mathlib4_pr: 2616
