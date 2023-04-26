@@ -3806,6 +3806,11 @@ category_theory.abelian.basic:
 category_theory.abelian.diagram_lemmas.four:
   ported: false
 category_theory.abelian.exact:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Exact.lean
   mathlib4_pr: 3638
   ported: false
@@ -7619,6 +7624,11 @@ data.int.units:
     commit: 641b6a82006416ec431b2987b354af9311fed4f2
     repo: leanprover-community/mathlib
 data.is_R_or_C.basic:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Data/IsROrC/Basic.lean
   mathlib4_pr: 3654
   ported: false
