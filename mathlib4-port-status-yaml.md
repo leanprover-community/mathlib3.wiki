@@ -14900,7 +14900,29 @@ topology.category.Top.epi_mono:
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
-topology.category.Top.limits:
+topology.category.Top.limits.basic:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: e899cd
+    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Category/Top/Limits/Basic.lean
+  mathlib4_pr: 3487
+  ported: false
+  source:
+    commit: 8195826f5c428fc283510bc67303dd4472d78498
+    repo: leanprover-community/mathlib
+topology.category.Top.limits.cofiltered:
+  ported: false
+topology.category.Top.limits.konig:
+  ported: false
+topology.category.Top.limits.products:
+  ported: false
+topology.category.Top.limits.pullbacks:
   ported: false
 topology.category.Top.open_nhds:
   ported: false
