@@ -14662,12 +14662,12 @@ topology.algebra.module.simple:
     repo: leanprover-community/mathlib
 topology.algebra.module.strong_topology:
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/Algebra/Module/StrongTopology.lean
   mathlib4_pr: 3684
   ported: false
@@ -14990,14 +14990,9 @@ topology.category.Born:
     commit: 2143571557740bf69d0631339deea0d0e479df54
     repo: leanprover-community/mathlib
 topology.category.CompHaus.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Category/CompHaus/Basic.lean
   mathlib4_pr: 3688
-  ported: false
+  ported: true
   source:
     commit: 178a32653e369dce2da68dc6b2694e385d484ef1
     repo: leanprover-community/mathlib
