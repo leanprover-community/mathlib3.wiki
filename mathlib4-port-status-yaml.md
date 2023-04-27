@@ -7978,8 +7978,6 @@ data.matrix.block:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3675
   ported: true
   source:
@@ -9764,6 +9762,15 @@ data.set.pointwise.basic:
 data.set.pointwise.big_operators:
   mathlib4_file: Mathlib/Data/Set/Pointwise/BigOperators.lean
   mathlib4_pr: 1651
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3678
   ported: true
   source:
     commit: 008205aa645b3f194c1da47025c5f110c8406eab
@@ -14997,8 +15004,8 @@ topology.category.Top.limits.basic:
   labels:
   - color: cc317c
     name: help-wanted
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/Category/Top/Limits/Basic.lean
