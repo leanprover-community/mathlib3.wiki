@@ -5588,14 +5588,9 @@ category_theory.sigma.basic:
     commit: ba2245edf0c8bb155f1569fd9b9492a9b384cde6
     repo: leanprover-community/mathlib
 category_theory.simple:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Simple.lean
   mathlib4_pr: 3510
-  ported: false
+  ported: true
   source:
     commit: 4ed0bcaef698011b0692b93a042a2282f490f6b6
     repo: leanprover-community/mathlib
