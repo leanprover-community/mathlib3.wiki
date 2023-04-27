@@ -4754,10 +4754,10 @@ category_theory.limits.filtered:
     repo: leanprover-community/mathlib
 category_theory.limits.filtered_colimit_commutes_finite_limit:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/FilteredColimitCommutesFiniteLimit.lean
   mathlib4_pr: 3605
   ported: false
