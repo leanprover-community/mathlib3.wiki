@@ -2794,7 +2794,17 @@ algebraic_topology.simplicial_object:
     commit: 5ed51dc37c6b891b79314ee11a50adc2b1df6fd6
     repo: leanprover-community/mathlib
 algebraic_topology.simplicial_set:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/AlgebraicTopology/SimplicialSet.lean
+  mathlib4_pr: 3689
   ported: false
+  source:
+    commit: 178a32653e369dce2da68dc6b2694e385d484ef1
+    repo: leanprover-community/mathlib
 algebraic_topology.split_simplicial_object:
   mathlib4_file: Mathlib/AlgebraicTopology/SplitSimplicialObject.lean
   mathlib4_pr: 3432
@@ -3197,10 +3207,10 @@ analysis.convex.star:
     repo: leanprover-community/mathlib
 analysis.convex.stone_separation:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Convex/StoneSeparation.lean
   mathlib4_pr: 3686
   ported: false
@@ -5433,10 +5443,10 @@ category_theory.natural_transformation:
     repo: leanprover-community/mathlib
 category_theory.noetherian:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Noetherian.lean
   mathlib4_pr: 3685
   ported: false
