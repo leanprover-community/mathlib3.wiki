@@ -7130,6 +7130,13 @@ data.finsupp.antidiagonal:
 data.finsupp.basic:
   mathlib4_file: Mathlib/Data/Finsupp/Basic.lean
   mathlib4_pr: 1949
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3679
   ported: true
   source:
     commit: 2651125b48fc5c170ab1111afd0817c903b1fc6c
@@ -15000,8 +15007,6 @@ topology.category.Top.epi_mono:
     repo: leanprover-community/mathlib
 topology.category.Top.limits.basic:
   labels:
-  - color: cc317c
-    name: help-wanted
   - color: 006B75
     name: mathlib-port
   - color: 06e039
