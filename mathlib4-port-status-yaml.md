@@ -11383,8 +11383,6 @@ linear_algebra.matrix.to_lin:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/ToLin.lean
   mathlib4_pr: 3552
   ported: false
