@@ -10941,7 +10941,17 @@ linear_algebra.affine_space.combination:
     commit: 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
     repo: leanprover-community/mathlib
 linear_algebra.affine_space.finite_dimensional:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/FiniteDimensional.lean
+  mathlib4_pr: 3670
   ported: false
+  source:
+    commit: 67e606eaea14c7854bdc556bd53d98aefdf76ec0
+    repo: leanprover-community/mathlib
 linear_algebra.affine_space.independent:
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/Independent.lean
   mathlib4_pr: 3341
