@@ -2795,6 +2795,8 @@ algebraic_topology.simplicial_object:
     repo: leanprover-community/mathlib
 algebraic_topology.simplicial_set:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicTopology/SimplicialSet.lean
@@ -14989,10 +14991,10 @@ topology.category.Born:
     repo: leanprover-community/mathlib
 topology.category.CompHaus.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Category/CompHaus/Basic.lean
   mathlib4_pr: 3688
   ported: false
