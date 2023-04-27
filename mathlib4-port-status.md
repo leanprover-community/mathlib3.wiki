@@ -2046,7 +2046,7 @@ linear_algebra.matrix.absolute_value: Yes mathlib4#3597 ab0a2959c83b06280ef576bc
 linear_algebra.matrix.adjugate: Yes mathlib4#3554 0e2aab2b0d521f060f62a14d2cf2e2c54e8491d6
 linear_algebra.matrix.basis: 'No'
 linear_algebra.matrix.bilinear_form: 'No'
-linear_algebra.matrix.block: 'No'
+linear_algebra.matrix.block: No mathlib4#3667 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
 linear_algebra.matrix.charpoly.basic: 'No'
 linear_algebra.matrix.charpoly.coeff: 'No'
 linear_algebra.matrix.charpoly.finite_field: 'No'

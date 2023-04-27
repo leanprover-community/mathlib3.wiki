@@ -11236,7 +11236,19 @@ linear_algebra.matrix.basis:
 linear_algebra.matrix.bilinear_form:
   ported: false
 linear_algebra.matrix.block:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/Block.lean
+  mathlib4_pr: 3667
   ported: false
+  source:
+    commit: 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.charpoly.basic:
   ported: false
 linear_algebra.matrix.charpoly.coeff:
