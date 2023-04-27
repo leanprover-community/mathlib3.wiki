@@ -7130,13 +7130,6 @@ data.finsupp.antidiagonal:
 data.finsupp.basic:
   mathlib4_file: Mathlib/Data/Finsupp/Basic.lean
   mathlib4_pr: 1949
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3679
   ported: true
   source:
     commit: 2651125b48fc5c170ab1111afd0817c903b1fc6c
@@ -14852,17 +14845,7 @@ topology.algebra.star_subalgebra:
     commit: b7f5a77fa29ad9a3ccc484109b0d7534178e7ecd
     repo: leanprover-community/mathlib
 topology.algebra.uniform_convergence:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Topology/Algebra/UniformConvergence.lean
-  mathlib4_pr: 3664
   ported: false
-  source:
-    commit: f2ce6086713c78a7f880485f7917ea547a215982
-    repo: leanprover-community/mathlib
 topology.algebra.uniform_field:
   mathlib4_file: Mathlib/Topology/Algebra/UniformField.lean
   mathlib4_pr: 3049
@@ -15004,17 +14987,7 @@ topology.category.Top.epi_mono:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 topology.category.Top.limits.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Topology/Category/Top/Limits/Basic.lean
-  mathlib4_pr: 3487
   ported: false
-  source:
-    commit: 8195826f5c428fc283510bc67303dd4472d78498
-    repo: leanprover-community/mathlib
 topology.category.Top.limits.cofiltered:
   ported: false
 topology.category.Top.limits.konig:
