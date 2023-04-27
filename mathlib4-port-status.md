@@ -2833,7 +2833,7 @@ topology.category.UniformSpace: 'No'
 topology.compact_open: Yes mathlib4#2123 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.connected: Yes mathlib4#1934 d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
 topology.constructions: Yes mathlib4#1906 55d771df074d0dd020139ee1cd4b95521422df9f
-topology.continuous_function.algebra: No mathlib4#3332 37ffa4ee6ae02f5f6ca7226922143d3a10961e3d
+topology.continuous_function.algebra: No mathlib4#3332 efe03a53241aaa777c1016a7a0e71dd3b92a4313
 topology.continuous_function.basic: Yes mathlib4#2053 55d771df074d0dd020139ee1cd4b95521422df9f
 topology.continuous_function.bounded: 'No'
 topology.continuous_function.cocompact_map: Yes mathlib4#2130 0a0ec35061ed9960bf0e7ffb0335f44447b58977

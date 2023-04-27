@@ -15066,7 +15066,7 @@ topology.continuous_function.algebra:
   mathlib4_pr: 3332
   ported: false
   source:
-    commit: 37ffa4ee6ae02f5f6ca7226922143d3a10961e3d
+    commit: efe03a53241aaa777c1016a7a0e71dd3b92a4313
     repo: leanprover-community/mathlib
 topology.continuous_function.basic:
   mathlib4_file: Mathlib/Topology/ContinuousFunction/Basic.lean
