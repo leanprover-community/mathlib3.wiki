@@ -14765,7 +14765,19 @@ topology.algebra.star_subalgebra:
     commit: b7f5a77fa29ad9a3ccc484109b0d7534178e7ecd
     repo: leanprover-community/mathlib
 topology.algebra.uniform_convergence:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Algebra/UniformConvergence.lean
+  mathlib4_pr: 3664
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.algebra.uniform_field:
   mathlib4_file: Mathlib/Topology/Algebra/UniformField.lean
   mathlib4_pr: 3049

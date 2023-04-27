@@ -2795,7 +2795,7 @@ topology.algebra.ring.ideal: Yes mathlib4#2754 9a59dcb7a2d06bf55da57b90301692199
 topology.algebra.semigroup: Yes mathlib4#2080 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.star: Yes mathlib4#2094 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.star_subalgebra: Yes mathlib4#3319 b7f5a77fa29ad9a3ccc484109b0d7534178e7ecd
-topology.algebra.uniform_convergence: 'No'
+topology.algebra.uniform_convergence: No mathlib4#3664 f2ce6086713c78a7f880485f7917ea547a215982
 topology.algebra.uniform_field: Yes mathlib4#3049 f2ce6086713c78a7f880485f7917ea547a215982
 topology.algebra.uniform_filter_basis: Yes mathlib4#3310 531db2ef0fdddf8b3c8dcdcd87138fe969e1a81a
 topology.algebra.uniform_group: Yes mathlib4#2480 bcfa726826abd57587355b4b5b7e78ad6527b7e4
