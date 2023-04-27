@@ -12075,16 +12075,9 @@ measure_theory.lattice:
 measure_theory.measurable_space:
   mathlib4_file: Mathlib/MeasureTheory/MeasurableSpace.lean
   mathlib4_pr: 2174
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3687
   ported: true
   source:
-    commit: 88fcb83fe7996142dfcfe7368d31304a9adc874a
+    commit: 9b2b58d6b14b895b2f375108e765cb47de71aebd
     repo: leanprover-community/mathlib
 measure_theory.measurable_space_def:
   mathlib4_file: Mathlib/MeasureTheory/MeasurableSpaceDef.lean
@@ -15737,16 +15730,9 @@ topology.path_connected:
 topology.perfect:
   mathlib4_file: Mathlib/Topology/Perfect.lean
   mathlib4_pr: 2069
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3687
   ported: true
   source:
-    commit: 49b7f94aab3a3bdca1f9f34c5d818afb253b3993
+    commit: 9b2b58d6b14b895b2f375108e765cb47de71aebd
     repo: leanprover-community/mathlib
 topology.quasi_separated:
   mathlib4_file: Mathlib/Topology/QuasiSeparated.lean

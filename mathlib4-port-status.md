@@ -2227,7 +2227,7 @@ measure_theory.integral.set_to_l1: 'No'
 measure_theory.integral.torus_integral: 'No'
 measure_theory.integral.vitali_caratheodory: 'No'
 measure_theory.lattice: 'No'
-measure_theory.measurable_space: Yes mathlib4#2174 88fcb83fe7996142dfcfe7368d31304a9adc874a
+measure_theory.measurable_space: Yes mathlib4#2174 9b2b58d6b14b895b2f375108e765cb47de71aebd
 measure_theory.measurable_space_def: Yes mathlib4#2108 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 measure_theory.measure.ae_disjoint: No mathlib4#3351 bc7d81beddb3d6c66f71449c5bc76c38cb77cf9e
 measure_theory.measure.ae_measurable: 'No'
@@ -2940,7 +2940,7 @@ topology.paracompact: Yes mathlib4#2036 2705404e701abc6b3127da906f40bae062a169c9
 topology.partial: Yes mathlib4#2081 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.partition_of_unity: 'No'
 topology.path_connected: Yes mathlib4#2755 f2ce6086713c78a7f880485f7917ea547a215982
-topology.perfect: Yes mathlib4#2069 49b7f94aab3a3bdca1f9f34c5d818afb253b3993
+topology.perfect: Yes mathlib4#2069 9b2b58d6b14b895b2f375108e765cb47de71aebd
 topology.quasi_separated: Yes mathlib4#2261 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.semicontinuous: Yes mathlib4#2856 f2ce6086713c78a7f880485f7917ea547a215982
 topology.separation: Yes mathlib4#1940 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
