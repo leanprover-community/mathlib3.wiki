@@ -12119,16 +12119,12 @@ measure_theory.measure.open_pos:
   ported: false
 measure_theory.measure.outer_measure:
   labels:
-  - color: e899cd
-    name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Measure/OuterMeasure.lean
-  mathlib4_pr: 3351
+  mathlib4_pr: 3674
   ported: false
   source:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
@@ -14976,12 +14972,8 @@ topology.category.Top.limits.basic:
     name: help-wanted
   - color: e899cd
     name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Topology/Category/Top/Limits/Basic.lean
   mathlib4_pr: 3487
   ported: false
