@@ -551,7 +551,7 @@ analysis.box_integral.partition.filter: 'No'
 analysis.box_integral.partition.measure: 'No'
 analysis.box_integral.partition.split: Yes mathlib4#3658 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
 analysis.box_integral.partition.subbox_induction: 'No'
-analysis.box_integral.partition.tagged: 'No'
+analysis.box_integral.partition.tagged: No mathlib4#3669 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
 analysis.calculus.affine_map: 'No'
 analysis.calculus.bump_function_findim: 'No'
 analysis.calculus.bump_function_inner: 'No'
