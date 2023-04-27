@@ -2810,7 +2810,7 @@ topology.bornology.basic: Yes mathlib4#1822 8631e2d5ea77f6c13054d9151d82b8306968
 topology.bornology.constructions: Yes mathlib4#1854 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
 topology.bornology.hom: Yes mathlib4#1855 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
 topology.category.Born: Yes mathlib4#2973 2143571557740bf69d0631339deea0d0e479df54
-topology.category.CompHaus.basic: 'No'
+topology.category.CompHaus.basic: No mathlib4#3688 178a32653e369dce2da68dc6b2694e385d484ef1
 topology.category.CompHaus.projective: 'No'
 topology.category.Compactum: 'No'
 topology.category.Locale: 'No'
