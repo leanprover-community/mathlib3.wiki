@@ -637,7 +637,7 @@ analysis.convex.simplicial_complex.basic: Yes mathlib4#3643 70fd9563a21e7b963887
 analysis.convex.slope: Yes mathlib4#3374 78261225eb5cedc61c5c74ecb44e5b385d13b733
 analysis.convex.specific_functions: 'No'
 analysis.convex.star: Yes mathlib4#3050 9003f28797c0664a49e4179487267c494477d853
-analysis.convex.stone_separation: No mathlib4#3686 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
+analysis.convex.stone_separation: 'No'
 analysis.convex.strict: Yes mathlib4#3148 84dc0bd6619acaea625086d6f53cb35cdd554219
 analysis.convex.strict_convex_between: 'No'
 analysis.convex.strict_convex_space: 'No'
@@ -1079,7 +1079,7 @@ category_theory.monoidal.types: 'No'
 category_theory.morphism_property: Yes mathlib4#2909 7f963633766aaa3ebc8253100a5229dd463040c7
 category_theory.natural_isomorphism: Yes mathlib4#820 6eb334bd8f3433d5b08ba156b8ec3e6af47e1904
 category_theory.natural_transformation: Yes mathlib4#749 8350c34a64b9bc3fc64335df8006bffcadc7baa6
-category_theory.noetherian: No mathlib4#3685 7c4c90f422a4a4477e4d8bc4dc9f1e634e6b2349
+category_theory.noetherian: 'No'
 category_theory.opposites: Yes mathlib4#2195 dde670c9a3f503647fd5bfdf1037bad526d3397a
 category_theory.over: Yes mathlib4#2496 8a318021995877a44630c898d0b2bc376fceef3b
 category_theory.path_category: Yes mathlib4#2580 c6dd521ebdce53bb372c527569dd7c25de53a08b
