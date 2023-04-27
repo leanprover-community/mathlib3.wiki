@@ -11404,8 +11404,8 @@ linear_algebra.matrix.transvection:
   ported: false
 linear_algebra.matrix.zpow:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Zpow.lean
