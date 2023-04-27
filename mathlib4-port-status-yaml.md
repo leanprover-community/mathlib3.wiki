@@ -7603,8 +7603,6 @@ data.int.units:
     repo: leanprover-community/mathlib
 data.is_R_or_C.basic:
   labels:
-  - color: cc317c
-    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/IsROrC/Basic.lean
@@ -11096,6 +11094,8 @@ linear_algebra.direct_sum.tensor_product:
     repo: leanprover-community/mathlib
 linear_algebra.dual:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Dual.lean
@@ -11247,10 +11247,10 @@ linear_algebra.matrix.bilinear_form:
   ported: false
 linear_algebra.matrix.block:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Block.lean
   mathlib4_pr: 3667
   ported: false
