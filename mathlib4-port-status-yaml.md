@@ -179,8 +179,6 @@ algebra.big_operators.fin:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3673
   ported: true
   source:
@@ -11443,6 +11441,8 @@ linear_algebra.matrix.to_lin:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/ToLin.lean
   mathlib4_pr: 3552
   ported: false
