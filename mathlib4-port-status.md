@@ -1353,7 +1353,7 @@ data.finset.sups: Yes mathlib4#1663 20715f4ac6819ef2453d9e5106ecd086a5dc2a5e
 data.finset.sym: Yes mathlib4#2168 02ba8949f486ebecf93fe7460f1ed0564b5e442c
 data.finsupp.alist: Yes mathlib4#1991 59694bd07f0a39c5beccba34bd9f413a160782bf
 data.finsupp.antidiagonal: Yes mathlib4#2142 0a0ec35061ed9960bf0e7ffb0335f44447b58977
-data.finsupp.basic: Yes mathlib4#1949 2651125b48fc5c170ab1111afd0817c903b1fc6c
+data.finsupp.basic: Yes mathlib4#1949 57911c5a05a1b040598e1e15b189f035ac5cc33c
 data.finsupp.big_operators: Yes mathlib4#1982 59694bd07f0a39c5beccba34bd9f413a160782bf
 data.finsupp.defs: Yes mathlib4#1807 842328d9df7e96fd90fc424e115679c15fb23a71
 data.finsupp.fin: Yes mathlib4#1895 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
@@ -2795,7 +2795,7 @@ topology.algebra.ring.ideal: Yes mathlib4#2754 9a59dcb7a2d06bf55da57b90301692199
 topology.algebra.semigroup: Yes mathlib4#2080 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.star: Yes mathlib4#2094 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.star_subalgebra: Yes mathlib4#3319 b7f5a77fa29ad9a3ccc484109b0d7534178e7ecd
-topology.algebra.uniform_convergence: 'No'
+topology.algebra.uniform_convergence: Yes mathlib4#3664 f2ce6086713c78a7f880485f7917ea547a215982
 topology.algebra.uniform_field: Yes mathlib4#3049 f2ce6086713c78a7f880485f7917ea547a215982
 topology.algebra.uniform_filter_basis: Yes mathlib4#3310 531db2ef0fdddf8b3c8dcdcd87138fe969e1a81a
 topology.algebra.uniform_group: Yes mathlib4#2480 bcfa726826abd57587355b4b5b7e78ad6527b7e4
@@ -2821,7 +2821,7 @@ topology.category.Profinite.projective: 'No'
 topology.category.Top.adjunctions: Yes mathlib4#3390 f7baecbb54bd0f24f228576f97b1752fc3c9b318
 topology.category.Top.basic: Yes mathlib4#2993 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.category.Top.epi_mono: Yes mathlib4#3394 70fd9563a21e7b963887c9360bd29b2393e6225a
-topology.category.Top.limits.basic: 'No'
+topology.category.Top.limits.basic: Yes mathlib4#3487 8195826f5c428fc283510bc67303dd4472d78498
 topology.category.Top.limits.cofiltered: 'No'
 topology.category.Top.limits.konig: 'No'
 topology.category.Top.limits.products: 'No'
