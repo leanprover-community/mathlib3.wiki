@@ -173,6 +173,13 @@ algebra.big_operators.basic:
 algebra.big_operators.fin:
   mathlib4_file: Mathlib/Algebra/BigOperators/Fin.lean
   mathlib4_pr: 1848
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3673
   ported: true
   source:
     commit: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
@@ -11277,17 +11284,7 @@ linear_algebra.matrix.basis:
 linear_algebra.matrix.bilinear_form:
   ported: false
 linear_algebra.matrix.block:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/LinearAlgebra/Matrix/Block.lean
-  mathlib4_pr: 3667
   ported: false
-  source:
-    commit: 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
-    repo: leanprover-community/mathlib
 linear_algebra.matrix.charpoly.basic:
   ported: false
 linear_algebra.matrix.charpoly.coeff:
