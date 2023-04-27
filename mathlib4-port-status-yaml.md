@@ -14945,14 +14945,9 @@ topology.category.Top.limits.pullbacks:
 topology.category.Top.open_nhds:
   ported: false
 topology.category.Top.opens:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Category/Top/Opens.lean
   mathlib4_pr: 3662
-  ported: false
+  ported: true
   source:
     commit: d39590fc8728fbf6743249802486f8c91ffe07bc
     repo: leanprover-community/mathlib
