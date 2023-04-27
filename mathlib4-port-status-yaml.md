@@ -2795,8 +2795,6 @@ algebraic_topology.simplicial_object:
     repo: leanprover-community/mathlib
 algebraic_topology.simplicial_set:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicTopology/SimplicialSet.lean
