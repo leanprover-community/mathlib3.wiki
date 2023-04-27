@@ -11441,8 +11441,6 @@ linear_algebra.matrix.to_lin:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/ToLin.lean
   mathlib4_pr: 3552
   ported: false
