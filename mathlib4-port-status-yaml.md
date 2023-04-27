@@ -5633,14 +5633,9 @@ category_theory.single_obj:
     commit: 56adee5b5eef9e734d82272918300fca4f3e7cef
     repo: leanprover-community/mathlib
 category_theory.sites.adjunction:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Sites/Adjunction.lean
   mathlib4_pr: 3663
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
