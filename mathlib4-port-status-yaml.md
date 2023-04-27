@@ -6985,6 +6985,8 @@ data.finset.locally_finite:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 3672
   ported: true
   source:
@@ -8539,6 +8541,8 @@ data.nat.lattice:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 3672
   ported: true
   source:
@@ -9578,6 +9582,8 @@ data.set.finite:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 3672
   ported: true
   source:
