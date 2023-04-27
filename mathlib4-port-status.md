@@ -1079,7 +1079,7 @@ category_theory.monoidal.types: 'No'
 category_theory.morphism_property: Yes mathlib4#2909 7f963633766aaa3ebc8253100a5229dd463040c7
 category_theory.natural_isomorphism: Yes mathlib4#820 6eb334bd8f3433d5b08ba156b8ec3e6af47e1904
 category_theory.natural_transformation: Yes mathlib4#749 8350c34a64b9bc3fc64335df8006bffcadc7baa6
-category_theory.noetherian: 'No'
+category_theory.noetherian: No mathlib4#3685 7c4c90f422a4a4477e4d8bc4dc9f1e634e6b2349
 category_theory.opposites: Yes mathlib4#2195 dde670c9a3f503647fd5bfdf1037bad526d3397a
 category_theory.over: Yes mathlib4#2496 8a318021995877a44630c898d0b2bc376fceef3b
 category_theory.path_category: Yes mathlib4#2580 c6dd521ebdce53bb372c527569dd7c25de53a08b
