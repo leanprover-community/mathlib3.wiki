@@ -14635,7 +14635,19 @@ topology.algebra.module.simple:
     commit: f430769b562e0cedef59ee1ed968d67e0e0c86ba
     repo: leanprover-community/mathlib
 topology.algebra.module.strong_topology:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Algebra/Module/StrongTopology.lean
+  mathlib4_pr: 3684
   ported: false
+  source:
+    commit: b8627dbac120a9ad6267a75575ae1e070d5bff5b
+    repo: leanprover-community/mathlib
 topology.algebra.module.weak_dual:
   mathlib4_file: Mathlib/Topology/Algebra/Module/WeakDual.lean
   mathlib4_pr: 3366
