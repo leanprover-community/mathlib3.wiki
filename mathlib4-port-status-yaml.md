@@ -6941,6 +6941,13 @@ data.finset.lattice:
 data.finset.locally_finite:
   mathlib4_file: Mathlib/Data/Finset/LocallyFinite.lean
   mathlib4_pr: 1837
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3672
   ported: true
   source:
     commit: f24cc2891c0e328f0ee8c57387103aa462c44b5e
@@ -8481,6 +8488,13 @@ data.nat.interval:
 data.nat.lattice:
   mathlib4_file: Mathlib/Data/Nat/Lattice.lean
   mathlib4_pr: 1751
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3672
   ported: true
   source:
     commit: 2445c98ae4b87eabebdde552593519b9b6dc350c
@@ -9513,6 +9527,13 @@ data.set.equitable:
 data.set.finite:
   mathlib4_file: Mathlib/Data/Set/Finite.lean
   mathlib4_pr: 1734
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3672
   ported: true
   source:
     commit: c941bb9426d62e266612b6d99e6c9fc93e7a1d07
