@@ -5423,8 +5423,6 @@ category_theory.natural_transformation:
     repo: leanprover-community/mathlib
 category_theory.noetherian:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Noetherian.lean
