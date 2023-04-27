@@ -11403,7 +11403,17 @@ linear_algebra.matrix.trace:
 linear_algebra.matrix.transvection:
   ported: false
 linear_algebra.matrix.zpow:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/Zpow.lean
+  mathlib4_pr: 3671
   ported: false
+  source:
+    commit: 03fda9112aa6708947da13944a19310684bfdfcb
+    repo: leanprover-community/mathlib
 linear_algebra.multilinear.basic:
   mathlib4_file: Mathlib/LinearAlgebra/Multilinear/Basic.lean
   mathlib4_pr: 2450
