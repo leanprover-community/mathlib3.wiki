@@ -12057,6 +12057,11 @@ measure_theory.lattice:
 measure_theory.measurable_space:
   mathlib4_file: Mathlib/MeasureTheory/MeasurableSpace.lean
   mathlib4_pr: 2174
+  mathlib4_sync_prs:
+  - labels:
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3687
   ported: true
   source:
     commit: 88fcb83fe7996142dfcfe7368d31304a9adc874a
@@ -15702,6 +15707,11 @@ topology.path_connected:
 topology.perfect:
   mathlib4_file: Mathlib/Topology/Perfect.lean
   mathlib4_pr: 2069
+  mathlib4_sync_prs:
+  - labels:
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3687
   ported: true
   source:
     commit: 49b7f94aab3a3bdca1f9f34c5d818afb253b3993
