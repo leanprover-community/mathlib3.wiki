@@ -3509,8 +3509,6 @@ analysis.normed_space.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3676
   ported: true
   source:
@@ -5638,8 +5636,6 @@ category_theory.single_obj:
     repo: leanprover-community/mathlib
 category_theory.sites.adjunction:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Sites/Adjunction.lean
@@ -11436,6 +11432,8 @@ linear_algebra.matrix.symmetric:
     repo: leanprover-community/mathlib
 linear_algebra.matrix.to_lin:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -11461,6 +11459,8 @@ linear_algebra.matrix.zpow:
   labels:
   - color: cc317c
     name: help-wanted
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Zpow.lean
@@ -15441,8 +15441,6 @@ topology.metric_space.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3676
   ported: true
   source:
