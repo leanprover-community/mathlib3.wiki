@@ -2428,6 +2428,15 @@ algebra.squarefree:
 algebra.star.basic:
   mathlib4_file: Mathlib/Algebra/Star/Basic.lean
   mathlib4_pr: 1331
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3677
   ported: true
   source:
     commit: 30413fc89f202a090a54d78e540963ed3de0056e
@@ -3494,6 +3503,15 @@ analysis.normed_space.banach_steinhaus:
 analysis.normed_space.basic:
   mathlib4_file: Mathlib/Analysis/NormedSpace/Basic.lean
   mathlib4_pr: 3280
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3676
   ported: true
   source:
     commit: d3af0609f6db8691dffdc3e1fb7feb7da72698f2
@@ -15410,6 +15428,15 @@ topology.metric_space.baire:
 topology.metric_space.basic:
   mathlib4_file: Mathlib/Topology/MetricSpace/Basic.lean
   mathlib4_pr: 2425
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3676
   ported: true
   source:
     commit: 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
