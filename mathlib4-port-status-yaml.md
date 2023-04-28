@@ -175,8 +175,8 @@ algebra.big_operators.fin:
   mathlib4_pr: 1848
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3673
@@ -2430,8 +2430,8 @@ algebra.star.basic:
   mathlib4_pr: 1331
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3677
@@ -3445,8 +3445,8 @@ analysis.normed.group.seminorm:
   mathlib4_pr: 2400
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3660
@@ -3530,8 +3530,8 @@ analysis.normed_space.basic:
   mathlib4_pr: 3280
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3676
@@ -7994,8 +7994,8 @@ data.matrix.block:
   mathlib4_pr: 3232
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3675
@@ -9788,8 +9788,8 @@ data.set.pointwise.big_operators:
   mathlib4_pr: 1651
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3678
@@ -11426,7 +11426,17 @@ linear_algebra.matrix.general_linear_group:
 linear_algebra.matrix.hermitian:
   ported: false
 linear_algebra.matrix.invariant_basis_number:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/InvariantBasisNumber.lean
+  mathlib4_pr: 3697
   ported: false
+  source:
+    commit: 843240b048bbb19942c581fd64caecbbe96337be
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.is_diag:
   ported: false
 linear_algebra.matrix.ldl:
@@ -11658,8 +11668,6 @@ linear_algebra.std_basis:
     repo: leanprover-community/mathlib
 linear_algebra.symplectic_group:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/SymplecticGroup.lean
@@ -15500,8 +15508,8 @@ topology.metric_space.basic:
   mathlib4_pr: 2425
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3676

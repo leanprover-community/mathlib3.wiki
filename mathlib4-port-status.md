@@ -2060,7 +2060,7 @@ linear_algebra.matrix.dual: 'No'
 linear_algebra.matrix.finite_dimensional: 'No'
 linear_algebra.matrix.general_linear_group: 'No'
 linear_algebra.matrix.hermitian: 'No'
-linear_algebra.matrix.invariant_basis_number: 'No'
+linear_algebra.matrix.invariant_basis_number: No mathlib4#3697 843240b048bbb19942c581fd64caecbbe96337be
 linear_algebra.matrix.is_diag: 'No'
 linear_algebra.matrix.ldl: 'No'
 linear_algebra.matrix.mv_polynomial: Yes mathlib4#3547 3e068ece210655b7b9a9477c3aff38a492400aa1
