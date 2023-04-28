@@ -11248,7 +11248,17 @@ linear_algebra.free_module.finite.basic:
     commit: 59628387770d82eb6f6dd7b7107308aa2509ec95
     repo: leanprover-community/mathlib
 linear_algebra.free_module.finite.matrix:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/FreeModule/Finite/Matrix.lean
+  mathlib4_pr: 3690
   ported: false
+  source:
+    commit: b1c23399f01266afe392a0d8f71f599a0dad4f7b
+    repo: leanprover-community/mathlib
 linear_algebra.free_module.finite.rank:
   mathlib4_file: Mathlib/LinearAlgebra/FreeModule/Finite/Rank.lean
   mathlib4_pr: 3455
@@ -11448,12 +11458,12 @@ linear_algebra.matrix.symmetric:
     repo: leanprover-community/mathlib
 linear_algebra.matrix.to_lin:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/ToLin.lean
-  mathlib4_pr: 3552
+  mathlib4_pr: 3690
   ported: false
   source:
     commit: 0e2aab2b0d521f060f62a14d2cf2e2c54e8491d6
