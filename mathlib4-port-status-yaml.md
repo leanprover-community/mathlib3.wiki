@@ -11073,6 +11073,11 @@ linear_algebra.basic:
 linear_algebra.basis:
   mathlib4_file: Mathlib/LinearAlgebra/Basis.lean
   mathlib4_pr: 2435
+  mathlib4_sync_prs:
+  - labels:
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3707
   ported: true
   source:
     commit: 2f4cdce0c2f2f3b8cd58f05d556d03b468e1eb2e
