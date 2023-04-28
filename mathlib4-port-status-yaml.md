@@ -7989,8 +7989,8 @@ data.matrix.block:
   mathlib4_pr: 3232
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: acff3f
       name: easy
     - color: D4C5F9
@@ -11386,10 +11386,10 @@ linear_algebra.matrix.determinant:
     repo: leanprover-community/mathlib
 linear_algebra.matrix.diagonal:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Diagonal.lean
   mathlib4_pr: 3695
   ported: false
