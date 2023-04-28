@@ -6970,8 +6970,8 @@ data.finset.lattice:
   mathlib4_pr: 1606
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: f9c109
       name: needs-mathlib-SHA
     - color: D4C5F9
@@ -11094,8 +11094,8 @@ linear_algebra.basis:
   mathlib4_pr: 2435
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3707
@@ -12771,8 +12771,8 @@ order.compactly_generated:
   mathlib4_pr: 1976
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: f9c109
       name: needs-mathlib-SHA
     - color: D4C5F9
@@ -13735,8 +13735,8 @@ ring_theory.finiteness:
   mathlib4_pr: 2811
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: f9c109
       name: needs-mathlib-SHA
     - color: D4C5F9
@@ -13979,8 +13979,8 @@ ring_theory.mv_polynomial.symmetric:
   mathlib4_pr: 2981
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: f9c109
       name: needs-mathlib-SHA
     - color: D4C5F9
