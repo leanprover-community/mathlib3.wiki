@@ -3885,8 +3885,6 @@ category_theory.abelian.transfer:
   labels:
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Transfer.lean
   mathlib4_pr: 3424
   ported: false
