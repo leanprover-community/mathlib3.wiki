@@ -14636,6 +14636,8 @@ topology.algebra.module.locally_convex:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Topology/Algebra/Module/LocallyConvex.lean
   mathlib4_pr: 3637
   ported: false
