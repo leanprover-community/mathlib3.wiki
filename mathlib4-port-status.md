@@ -2060,7 +2060,7 @@ linear_algebra.matrix.determinant: Yes mathlib4#3540 c3019c79074b0619edb4b27553a
 linear_algebra.matrix.diagonal: No mathlib4#3695 b1c23399f01266afe392a0d8f71f599a0dad4f7b
 linear_algebra.matrix.dot_product: Yes mathlib4#3311 5ac1dab1670014b4c07a82c86a67f3d064a1b3e1
 linear_algebra.matrix.dual: 'No'
-linear_algebra.matrix.finite_dimensional: No mathlib4#3698 b1c23399f01266afe392a0d8f71f599a0dad4f7b
+linear_algebra.matrix.finite_dimensional: Yes mathlib4#3698 b1c23399f01266afe392a0d8f71f599a0dad4f7b
 linear_algebra.matrix.general_linear_group: 'No'
 linear_algebra.matrix.hermitian: 'No'
 linear_algebra.matrix.invariant_basis_number: Yes mathlib4#3697 843240b048bbb19942c581fd64caecbbe96337be

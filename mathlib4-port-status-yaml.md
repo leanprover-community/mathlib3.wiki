@@ -11368,14 +11368,9 @@ linear_algebra.matrix.dot_product:
 linear_algebra.matrix.dual:
   ported: false
 linear_algebra.matrix.finite_dimensional:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/FiniteDimensional.lean
   mathlib4_pr: 3698
-  ported: false
+  ported: true
   source:
     commit: b1c23399f01266afe392a0d8f71f599a0dad4f7b
     repo: leanprover-community/mathlib
