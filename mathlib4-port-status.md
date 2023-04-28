@@ -2077,7 +2077,7 @@ linear_algebra.matrix.schur_complement: 'No Please wait for mathlib3#18843
 
   '
 linear_algebra.matrix.sesquilinear_form: 'No'
-linear_algebra.matrix.special_linear_group: 'No'
+linear_algebra.matrix.special_linear_group: No mathlib4#3710 f06058e64b7e8397234455038f3f8aec83aaba5a
 linear_algebra.matrix.spectrum: 'No'
 linear_algebra.matrix.symmetric: Yes mathlib4#3258 3e068ece210655b7b9a9477c3aff38a492400aa1
 linear_algebra.matrix.to_lin: Yes mathlib4#3552 0e2aab2b0d521f060f62a14d2cf2e2c54e8491d6
@@ -2386,7 +2386,7 @@ order.category.omega_complete_partial_order: 'No'
 order.chain: Yes mathlib4#1205 c227d107bbada5d0d9d20287e3282c0a7f1651a0
 order.circular: Yes mathlib4#1489 a2d2e18906e2b62627646b5d5be856e6a642062f
 order.closure: Yes mathlib4#1263 f252872231e87a5db80d9938fc05530e70f23a94
-order.compactly_generated: Yes mathlib4#1976 210657c4ea4a4a7b234392f70a3a2a83346dfa90
+order.compactly_generated: Yes mathlib4#1976 e8cf0cfec5fcab9baf46dc17d30c5e22048468be
 order.compare: Yes mathlib4#569 c4658a649d216f57e99621708b09dcb3dcccbd23
 order.complete_boolean_algebra: Yes mathlib4#1107 71b36b6f3bbe3b44e6538673819324d3ee9fcc96
 order.complete_lattice: Yes mathlib4#1053 5709b0d8725255e76f47debca6400c07b5c2d8e6
@@ -2398,7 +2398,7 @@ order.conditionally_complete_lattice.group: Yes mathlib4#1253 46a64b5b4268c594af
 order.copy: Yes mathlib4#1202 207cfac9fcd06138865b5d04f7091e46d9320432
 order.countable_dense_linear_order: Yes mathlib4#2037 2705404e701abc6b3127da906f40bae062a169c9
 order.cover: Yes mathlib4#1200 207cfac9fcd06138865b5d04f7091e46d9320432
-order.directed: Yes mathlib4#963 485b24ed47b1b7978d38a1e445158c6224c3f42c
+order.directed: Yes mathlib4#963 e8cf0cfec5fcab9baf46dc17d30c5e22048468be
 order.disjoint: Yes mathlib4#773 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 order.disjointed: Yes mathlib4#1920 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 order.extension.linear: Yes mathlib4#1309 9830a300340708eaa85d477c3fb96dd25f9468a5
