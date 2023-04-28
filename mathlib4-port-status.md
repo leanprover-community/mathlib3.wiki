@@ -2044,7 +2044,7 @@ linear_algebra.linear_independent: Yes mathlib4#2436 6d584f1709bedbed9175bd9350d
 linear_algebra.linear_pmap: Yes mathlib4#2422 8709a597a377df3433d863887978b3d01a07c587
 linear_algebra.matrix.absolute_value: Yes mathlib4#3597 ab0a2959c83b06280ef576bc830d4aa5fe8c8e61
 linear_algebra.matrix.adjugate: Yes mathlib4#3554 0e2aab2b0d521f060f62a14d2cf2e2c54e8491d6
-linear_algebra.matrix.basis: No mathlib4#3694 6c263e4bfc2e6714de30f22178b4d0ca4d149a76
+linear_algebra.matrix.basis: Yes mathlib4#3691 6c263e4bfc2e6714de30f22178b4d0ca4d149a76
 linear_algebra.matrix.bilinear_form: 'No'
 linear_algebra.matrix.block: Yes mathlib4#3667 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
 linear_algebra.matrix.charpoly.basic: 'No'

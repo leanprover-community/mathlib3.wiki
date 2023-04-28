@@ -11355,18 +11355,9 @@ linear_algebra.matrix.adjugate:
     commit: 0e2aab2b0d521f060f62a14d2cf2e2c54e8491d6
     repo: leanprover-community/mathlib
 linear_algebra.matrix.basis:
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
-  - color: 7C619C
-    name: eta-experiment
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Basis.lean
-  mathlib4_pr: 3694
-  ported: false
+  mathlib4_pr: 3691
+  ported: true
   source:
     commit: 6c263e4bfc2e6714de30f22178b4d0ca4d149a76
     repo: leanprover-community/mathlib
