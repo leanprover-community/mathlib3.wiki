@@ -522,7 +522,7 @@ algebraic_topology.fundamental_groupoid.simply_connected: 'No'
 algebraic_topology.nerve: 'No'
 algebraic_topology.simplex_category: Yes mathlib4#3286 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 algebraic_topology.simplicial_object: Yes mathlib4#3302 5ed51dc37c6b891b79314ee11a50adc2b1df6fd6
-algebraic_topology.simplicial_set: No mathlib4#3689 178a32653e369dce2da68dc6b2694e385d484ef1
+algebraic_topology.simplicial_set: Yes mathlib4#3689 178a32653e369dce2da68dc6b2694e385d484ef1
 algebraic_topology.split_simplicial_object: Yes mathlib4#3432 dd1f8496baa505636a82748e6b652165ea888733
 algebraic_topology.topological_simplex: Yes mathlib4#3437 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
 analysis.ODE.gronwall: 'No'
@@ -1954,7 +1954,7 @@ group_theory.subgroup.mul_opposite: Yes mathlib4#1857 f93c11933efbc3c2f0299e47b8
 group_theory.subgroup.pointwise: Yes mathlib4#1981 e655e4ea5c6d02854696f97494997ba4c31be802
 group_theory.subgroup.saturated: Yes mathlib4#1884 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 group_theory.subgroup.simple: Yes mathlib4#1858 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
-group_theory.subgroup.zpowers: Yes mathlib4#1852 e655e4ea5c6d02854696f97494997ba4c31be802
+group_theory.subgroup.zpowers: Yes mathlib4#3681 e655e4ea5c6d02854696f97494997ba4c31be802
 group_theory.submonoid.basic: Yes mathlib4#1224 feb99064803fd3108e37c18b0f77d0a8344677a3
 group_theory.submonoid.center: Yes mathlib4#1315 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
 group_theory.submonoid.centralizer: Yes mathlib4#1324 44b58b42794e5abe2bf86397c38e26b587e07e59

@@ -2794,14 +2794,9 @@ algebraic_topology.simplicial_object:
     commit: 5ed51dc37c6b891b79314ee11a50adc2b1df6fd6
     repo: leanprover-community/mathlib
 algebraic_topology.simplicial_set:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicTopology/SimplicialSet.lean
   mathlib4_pr: 3689
-  ported: false
+  ported: true
   source:
     commit: 178a32653e369dce2da68dc6b2694e385d484ef1
     repo: leanprover-community/mathlib
@@ -10850,8 +10845,8 @@ group_theory.subgroup.simple:
     commit: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
     repo: leanprover-community/mathlib
 group_theory.subgroup.zpowers:
-  mathlib4_file: Mathlib/GroupTheory/Subgroup/Zpowers.lean
-  mathlib4_pr: 1852
+  mathlib4_file: Mathlib/GroupTheory/Subgroup/ZPowers.lean
+  mathlib4_pr: 3681
   ported: true
   source:
     commit: e655e4ea5c6d02854696f97494997ba4c31be802
