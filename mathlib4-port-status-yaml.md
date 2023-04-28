@@ -11511,7 +11511,15 @@ linear_algebra.matrix.to_lin:
     commit: 0e2aab2b0d521f060f62a14d2cf2e2c54e8491d6
     repo: leanprover-community/mathlib
 linear_algebra.matrix.to_linear_equiv:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/ToLinearEquiv.lean
+  mathlib4_pr: 3702
   ported: false
+  source:
+    commit: b1c23399f01266afe392a0d8f71f599a0dad4f7b
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.trace:
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Trace.lean
   mathlib4_pr: 3231

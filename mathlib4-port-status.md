@@ -2078,7 +2078,7 @@ linear_algebra.matrix.special_linear_group: 'No'
 linear_algebra.matrix.spectrum: 'No'
 linear_algebra.matrix.symmetric: Yes mathlib4#3258 3e068ece210655b7b9a9477c3aff38a492400aa1
 linear_algebra.matrix.to_lin: Yes mathlib4#3552 0e2aab2b0d521f060f62a14d2cf2e2c54e8491d6
-linear_algebra.matrix.to_linear_equiv: 'No'
+linear_algebra.matrix.to_linear_equiv: No mathlib4#3702 b1c23399f01266afe392a0d8f71f599a0dad4f7b
 linear_algebra.matrix.trace: Yes mathlib4#3231 32b08ef840dd25ca2e47e035c5da03ce16d2dc3c
 linear_algebra.matrix.transvection: No mathlib4#3700 0e2aab2b0d521f060f62a14d2cf2e2c54e8491d6
 linear_algebra.matrix.zpow: No mathlib4#3671 03fda9112aa6708947da13944a19310684bfdfcb
