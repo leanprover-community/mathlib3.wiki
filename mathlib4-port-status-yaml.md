@@ -11520,7 +11520,17 @@ linear_algebra.matrix.trace:
     commit: 32b08ef840dd25ca2e47e035c5da03ce16d2dc3c
     repo: leanprover-community/mathlib
 linear_algebra.matrix.transvection:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/Transvection.lean
+  mathlib4_pr: 3700
   ported: false
+  source:
+    commit: 0e2aab2b0d521f060f62a14d2cf2e2c54e8491d6
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.zpow:
   labels:
   - color: cc317c
