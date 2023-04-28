@@ -173,16 +173,9 @@ algebra.big_operators.basic:
 algebra.big_operators.fin:
   mathlib4_file: Mathlib/Algebra/BigOperators/Fin.lean
   mathlib4_pr: 1848
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3673
   ported: true
   source:
-    commit: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
+    commit: cdb01be3c499930fd29be05dce960f4d8d201c54
     repo: leanprover-community/mathlib
 algebra.big_operators.finprod:
   mathlib4_file: Mathlib/Algebra/BigOperators/Finprod.lean
@@ -2428,16 +2421,9 @@ algebra.squarefree:
 algebra.star.basic:
   mathlib4_file: Mathlib/Algebra/Star/Basic.lean
   mathlib4_pr: 1331
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3677
   ported: true
   source:
-    commit: 30413fc89f202a090a54d78e540963ed3de0056e
+    commit: dc7ac07acd84584426773e69e51035bea9a770e7
     repo: leanprover-community/mathlib
 algebra.star.big_operators:
   mathlib4_file: Mathlib/Algebra/Star/BigOperators.lean
@@ -2778,14 +2764,9 @@ algebraic_topology.fundamental_groupoid.punit:
 algebraic_topology.fundamental_groupoid.simply_connected:
   ported: false
 algebraic_topology.nerve:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicTopology/Nerve.lean
   mathlib4_pr: 3693
-  ported: false
+  ported: true
   source:
     commit: 841aef25c9d7a5a5d63a3dcf7bc43386b2c206d6
     repo: leanprover-community/mathlib
@@ -3443,16 +3424,9 @@ analysis.normed.group.quotient:
 analysis.normed.group.seminorm:
   mathlib4_file: Mathlib/Analysis/Normed/Group/Seminorm.lean
   mathlib4_pr: 2400
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3660
   ported: true
   source:
-    commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
+    commit: 09079525fd01b3dda35e96adaa08d2f943e1648c
     repo: leanprover-community/mathlib
 analysis.normed.order.basic:
   mathlib4_file: Mathlib/Analysis/Normed/Order/Basic.lean
@@ -3528,16 +3502,9 @@ analysis.normed_space.banach_steinhaus:
 analysis.normed_space.basic:
   mathlib4_file: Mathlib/Analysis/NormedSpace/Basic.lean
   mathlib4_pr: 3280
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3676
   ported: true
   source:
-    commit: d3af0609f6db8691dffdc3e1fb7feb7da72698f2
+    commit: 8000bbbe2e9d39b84edb993d88781f536a8a3fa8
     repo: leanprover-community/mathlib
 analysis.normed_space.bounded_linear_maps:
   ported: false
@@ -7992,13 +7959,6 @@ data.matrix.basis:
 data.matrix.block:
   mathlib4_file: Mathlib/Data/Matrix/Block.lean
   mathlib4_pr: 3232
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3675
   ported: true
   source:
     commit: eba5bb3155cab51d80af00e8d7d69fa271b1302b
@@ -9786,16 +9746,9 @@ data.set.pointwise.basic:
 data.set.pointwise.big_operators:
   mathlib4_file: Mathlib/Data/Set/Pointwise/BigOperators.lean
   mathlib4_pr: 1651
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3678
   ported: true
   source:
-    commit: 008205aa645b3f194c1da47025c5f110c8406eab
+    commit: fa2cb8a9e2b987db233e4e6eb47645feafba8861
     repo: leanprover-community/mathlib
 data.set.pointwise.finite:
   mathlib4_file: Mathlib/Data/Set/Pointwise/Finite.lean
@@ -11429,14 +11382,9 @@ linear_algebra.matrix.general_linear_group:
 linear_algebra.matrix.hermitian:
   ported: false
 linear_algebra.matrix.invariant_basis_number:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/InvariantBasisNumber.lean
   mathlib4_pr: 3697
-  ported: false
+  ported: true
   source:
     commit: 843240b048bbb19942c581fd64caecbbe96337be
     repo: leanprover-community/mathlib
@@ -11516,6 +11464,10 @@ linear_algebra.matrix.to_lin:
     repo: leanprover-community/mathlib
 linear_algebra.matrix.to_linear_equiv:
   labels:
+  - color: cc317c
+    name: help-wanted
+  - color: c5c5c5
+    name: please-adopt
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/ToLinearEquiv.lean
@@ -15536,16 +15488,9 @@ topology.metric_space.baire:
 topology.metric_space.basic:
   mathlib4_file: Mathlib/Topology/MetricSpace/Basic.lean
   mathlib4_pr: 2425
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3676
   ported: true
   source:
-    commit: 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
+    commit: 8000bbbe2e9d39b84edb993d88781f536a8a3fa8
     repo: leanprover-community/mathlib
 topology.metric_space.cantor_scheme:
   mathlib4_file: Mathlib/Topology/MetricSpace/CantorScheme.lean
