@@ -2779,10 +2779,10 @@ algebraic_topology.fundamental_groupoid.simply_connected:
   ported: false
 algebraic_topology.nerve:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicTopology/Nerve.lean
   mathlib4_pr: 3693
   ported: false
@@ -11272,14 +11272,9 @@ linear_algebra.free_module.finite.basic:
     commit: 59628387770d82eb6f6dd7b7107308aa2509ec95
     repo: leanprover-community/mathlib
 linear_algebra.free_module.finite.matrix:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/FreeModule/Finite/Matrix.lean
   mathlib4_pr: 3690
-  ported: false
+  ported: true
   source:
     commit: b1c23399f01266afe392a0d8f71f599a0dad4f7b
     repo: leanprover-community/mathlib
