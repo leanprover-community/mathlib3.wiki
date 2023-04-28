@@ -7985,18 +7985,9 @@ data.matrix.basis:
 data.matrix.block:
   mathlib4_file: Mathlib/Data/Matrix/Block.lean
   mathlib4_pr: 3232
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: acff3f
-      name: easy
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3711
   ported: true
   source:
-    commit: eba5bb3155cab51d80af00e8d7d69fa271b1302b
+    commit: b5665fd3fb2a80ee05ff42b6031ef2055b8f9d85
     repo: leanprover-community/mathlib
 data.matrix.char_p:
   mathlib4_file: Mathlib/Data/Matrix/CharP.lean
@@ -11383,14 +11374,9 @@ linear_algebra.matrix.determinant:
     commit: c3019c79074b0619edb4b27553a91b2e82242395
     repo: leanprover-community/mathlib
 linear_algebra.matrix.diagonal:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Diagonal.lean
   mathlib4_pr: 3695
-  ported: false
+  ported: true
   source:
     commit: b1c23399f01266afe392a0d8f71f599a0dad4f7b
     repo: leanprover-community/mathlib
