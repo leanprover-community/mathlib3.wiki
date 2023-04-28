@@ -2795,10 +2795,10 @@ algebraic_topology.simplicial_object:
     repo: leanprover-community/mathlib
 algebraic_topology.simplicial_set:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicTopology/SimplicialSet.lean
   mathlib4_pr: 3689
   ported: false
@@ -11448,10 +11448,10 @@ linear_algebra.matrix.symmetric:
     repo: leanprover-community/mathlib
 linear_algebra.matrix.to_lin:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/ToLin.lean
   mathlib4_pr: 3552
   ported: false
@@ -11473,10 +11473,10 @@ linear_algebra.matrix.zpow:
   labels:
   - color: cc317c
     name: help-wanted
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/ZPow.lean
   mathlib4_pr: 3671
   ported: false
@@ -14656,14 +14656,9 @@ topology.algebra.module.simple:
     commit: f430769b562e0cedef59ee1ed968d67e0e0c86ba
     repo: leanprover-community/mathlib
 topology.algebra.module.strong_topology:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Algebra/Module/StrongTopology.lean
   mathlib4_pr: 3684
-  ported: false
+  ported: true
   source:
     commit: b8627dbac120a9ad6267a75575ae1e070d5bff5b
     repo: leanprover-community/mathlib
