@@ -5548,12 +5548,8 @@ category_theory.preadditive.opposite:
     repo: leanprover-community/mathlib
 category_theory.preadditive.projective:
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: e899cd
-    name: WIP
-  - color: E96E5B
-    name: awaiting-CI
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/Projective.lean
   mathlib4_pr: 3615
   ported: false
@@ -14652,8 +14648,6 @@ topology.algebra.module.multilinear:
     name: mathlib-port
   - color: 06e039
     name: ready-to-merge
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/Algebra/Module/Multilinear.lean
   mathlib4_pr: 3348
   ported: false
