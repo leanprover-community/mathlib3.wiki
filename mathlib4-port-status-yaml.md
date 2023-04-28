@@ -6977,8 +6977,8 @@ data.finset.locally_finite:
   mathlib4_pr: 1837
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3672
@@ -8526,8 +8526,8 @@ data.nat.lattice:
   mathlib4_pr: 1751
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3672
@@ -9565,8 +9565,8 @@ data.set.finite:
   mathlib4_pr: 1734
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3672
@@ -12751,13 +12751,6 @@ order.closure:
 order.compactly_generated:
   mathlib4_file: Mathlib/Order/CompactlyGenerated.lean
   mathlib4_pr: 1976
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3588
   ported: true
   source:
     commit: 210657c4ea4a4a7b234392f70a3a2a83346dfa90
@@ -12842,13 +12835,6 @@ order.cover:
 order.directed:
   mathlib4_file: Mathlib/Order/Directed.lean
   mathlib4_pr: 963
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3588
   ported: true
   source:
     commit: 485b24ed47b1b7978d38a1e445158c6224c3f42c
