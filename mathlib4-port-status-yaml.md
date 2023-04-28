@@ -11448,14 +11448,9 @@ linear_algebra.matrix.symmetric:
     commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
     repo: leanprover-community/mathlib
 linear_algebra.matrix.to_lin:
-  labels:
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/ToLin.lean
-  mathlib4_pr: 3690
-  ported: false
+  mathlib4_pr: 3552
+  ported: true
   source:
     commit: 0e2aab2b0d521f060f62a14d2cf2e2c54e8491d6
     repo: leanprover-community/mathlib
@@ -14631,8 +14626,6 @@ topology.algebra.module.locally_convex:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Topology/Algebra/Module/LocallyConvex.lean
   mathlib4_pr: 3637
   ported: false

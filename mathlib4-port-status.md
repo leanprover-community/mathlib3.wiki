@@ -2077,7 +2077,7 @@ linear_algebra.matrix.sesquilinear_form: 'No'
 linear_algebra.matrix.special_linear_group: 'No'
 linear_algebra.matrix.spectrum: 'No'
 linear_algebra.matrix.symmetric: Yes mathlib4#3258 3e068ece210655b7b9a9477c3aff38a492400aa1
-linear_algebra.matrix.to_lin: No mathlib4#3690 0e2aab2b0d521f060f62a14d2cf2e2c54e8491d6
+linear_algebra.matrix.to_lin: Yes mathlib4#3552 0e2aab2b0d521f060f62a14d2cf2e2c54e8491d6
 linear_algebra.matrix.to_linear_equiv: 'No'
 linear_algebra.matrix.trace: Yes mathlib4#3231 32b08ef840dd25ca2e47e035c5da03ce16d2dc3c
 linear_algebra.matrix.transvection: 'No'
