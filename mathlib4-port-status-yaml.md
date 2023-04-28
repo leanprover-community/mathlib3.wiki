@@ -15094,14 +15094,12 @@ topology.category.Profinite.as_limit:
   ported: false
 topology.category.Profinite.basic:
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/Category/Profinite/Basic.lean
   mathlib4_pr: 3705
   ported: false
