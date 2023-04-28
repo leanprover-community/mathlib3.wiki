@@ -11414,8 +11414,6 @@ linear_algebra.matrix.finite_dimensional:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/FiniteDimensional.lean
   mathlib4_pr: 3698
   ported: false
@@ -11527,6 +11525,8 @@ linear_algebra.matrix.zpow:
   labels:
   - color: cc317c
     name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/ZPow.lean
@@ -11716,7 +11716,12 @@ linear_algebra.tensor_product_basis:
 linear_algebra.trace:
   ported: false
 linear_algebra.unitary_group:
+  mathlib4_file: Mathlib/LinearAlgebra/UnitaryGroup.lean
+  mathlib4_pr: 3699
   ported: false
+  source:
+    commit: 2705404e701abc6b3127da906f40bae062a169c9
+    repo: leanprover-community/mathlib
 linear_algebra.vandermonde:
   mathlib4_file: Mathlib/LinearAlgebra/Vandermonde.lean
   mathlib4_pr: 3596
