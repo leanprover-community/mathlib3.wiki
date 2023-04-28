@@ -11554,7 +11554,12 @@ linear_algebra.projection:
     commit: 6d584f1709bedbed9175bd9350df46599bdd7213
     repo: leanprover-community/mathlib
 linear_algebra.projective_space.basic:
+  mathlib4_file: Mathlib/LinearAlgebra/ProjectiveSpace/Basic.lean
+  mathlib4_pr: 3692
   ported: false
+  source:
+    commit: c4658a649d216f57e99621708b09dcb3dcccbd23
+    repo: leanprover-community/mathlib
 linear_algebra.projective_space.independence:
   ported: false
 linear_algebra.projective_space.subspace:
