@@ -5560,6 +5560,8 @@ category_theory.preadditive.opposite:
     repo: leanprover-community/mathlib
 category_theory.preadditive.projective:
   labels:
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/Projective.lean
@@ -11155,6 +11157,15 @@ linear_algebra.contraction:
 linear_algebra.cross_product:
   ported: false
 linear_algebra.determinant:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  - color: 7C619C
+    name: eta-experiment
   mathlib4_file: Mathlib/LinearAlgebra/Determinant.lean
   mathlib4_pr: 3694
   ported: false
@@ -11349,6 +11360,15 @@ linear_algebra.matrix.adjugate:
     commit: 0e2aab2b0d521f060f62a14d2cf2e2c54e8491d6
     repo: leanprover-community/mathlib
 linear_algebra.matrix.basis:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  - color: 7C619C
+    name: eta-experiment
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Basis.lean
   mathlib4_pr: 3694
   ported: false
@@ -11389,7 +11409,12 @@ linear_algebra.matrix.determinant:
     commit: c3019c79074b0619edb4b27553a91b2e82242395
     repo: leanprover-community/mathlib
 linear_algebra.matrix.diagonal:
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/Diagonal.lean
+  mathlib4_pr: 3695
   ported: false
+  source:
+    commit: b1c23399f01266afe392a0d8f71f599a0dad4f7b
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.dot_product:
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/DotProduct.lean
   mathlib4_pr: 3311
