@@ -824,7 +824,7 @@ category_theory.abelian.pseudoelements: 'No'
 category_theory.abelian.right_derived: 'No'
 category_theory.abelian.subobject: Yes mathlib4#3607 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.abelian.transfer: No mathlib4#3424 70fd9563a21e7b963887c9360bd29b2393e6225a
-category_theory.action: No mathlib4#3657 aa812bd12a4dbbd2c129b38205f222df282df26d
+category_theory.action: Yes mathlib4#3657 aa812bd12a4dbbd2c129b38205f222df282df26d
 category_theory.additive.basic: No mathlib4#2797 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.adhesive: 'No'
 category_theory.adjunction.adjoint_functor_theorems: Yes mathlib4#3628 361aa777b4d262212c31d7c4a245ccb23645c156
@@ -1099,7 +1099,7 @@ category_theory.preadditive.injective_resolution: 'No'
 category_theory.preadditive.left_exact: Yes mathlib4#2853 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.preadditive.of_biproducts: Yes mathlib4#2939 061ea99a5610cfc72c286aa930d3c1f47f74f3d0
 category_theory.preadditive.opposite: Yes mathlib4#3505 f8d8465c3c392a93b9ed226956e26dee00975946
-category_theory.preadditive.projective: No mathlib4#3615 f8d8465c3c392a93b9ed226956e26dee00975946
+category_theory.preadditive.projective: Yes mathlib4#3615 f8d8465c3c392a93b9ed226956e26dee00975946
 category_theory.preadditive.projective_resolution: 'No'
 category_theory.preadditive.schur: 'No'
 category_theory.preadditive.single_obj: Yes mathlib4#3030 829895f162a1f29d0133f4b3538f4cd1fb5bffd3

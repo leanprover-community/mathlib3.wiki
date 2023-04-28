@@ -3880,14 +3880,9 @@ category_theory.abelian.transfer:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 category_theory.action:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Action.lean
   mathlib4_pr: 3657
-  ported: false
+  ported: true
   source:
     commit: aa812bd12a4dbbd2c129b38205f222df282df26d
     repo: leanprover-community/mathlib
@@ -5538,14 +5533,9 @@ category_theory.preadditive.opposite:
     commit: f8d8465c3c392a93b9ed226956e26dee00975946
     repo: leanprover-community/mathlib
 category_theory.preadditive.projective:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/Projective.lean
   mathlib4_pr: 3615
-  ported: false
+  ported: true
   source:
     commit: f8d8465c3c392a93b9ed226956e26dee00975946
     repo: leanprover-community/mathlib
