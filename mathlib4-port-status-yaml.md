@@ -6968,6 +6968,15 @@ data.finset.interval:
 data.finset.lattice:
   mathlib4_file: Mathlib/Data/Finset/Lattice.lean
   mathlib4_pr: 1606
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: f9c109
+      name: needs-mathlib-SHA
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3713
   ported: true
   source:
     commit: a968611b6a772cf7bdf61146e6d62fc882c92372
@@ -12769,6 +12778,15 @@ order.closure:
 order.compactly_generated:
   mathlib4_file: Mathlib/Order/CompactlyGenerated.lean
   mathlib4_pr: 1976
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: f9c109
+      name: needs-mathlib-SHA
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3713
   ported: true
   source:
     commit: e8cf0cfec5fcab9baf46dc17d30c5e22048468be
@@ -13724,6 +13742,15 @@ ring_theory.finite_type:
 ring_theory.finiteness:
   mathlib4_file: Mathlib/RingTheory/Finiteness.lean
   mathlib4_pr: 2811
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: f9c109
+      name: needs-mathlib-SHA
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3713
   ported: true
   source:
     commit: e95e4f92c8f8da3c7f693c3ec948bcf9b6683f51
@@ -13959,6 +13986,15 @@ ring_theory.mv_polynomial.ideal:
 ring_theory.mv_polynomial.symmetric:
   mathlib4_file: Mathlib/RingTheory/MvPolynomial/Symmetric.lean
   mathlib4_pr: 2981
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: f9c109
+      name: needs-mathlib-SHA
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3713
   ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
