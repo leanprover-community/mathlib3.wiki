@@ -7981,6 +7981,15 @@ data.matrix.basis:
 data.matrix.block:
   mathlib4_file: Mathlib/Data/Matrix/Block.lean
   mathlib4_pr: 3232
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: acff3f
+      name: easy
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3711
   ported: true
   source:
     commit: eba5bb3155cab51d80af00e8d7d69fa271b1302b
@@ -11518,14 +11527,9 @@ linear_algebra.matrix.trace:
     commit: 32b08ef840dd25ca2e47e035c5da03ce16d2dc3c
     repo: leanprover-community/mathlib
 linear_algebra.matrix.transvection:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Transvection.lean
   mathlib4_pr: 3700
-  ported: false
+  ported: true
   source:
     commit: 0e2aab2b0d521f060f62a14d2cf2e2c54e8491d6
     repo: leanprover-community/mathlib
