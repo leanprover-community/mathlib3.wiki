@@ -14657,10 +14657,10 @@ topology.algebra.module.simple:
     repo: leanprover-community/mathlib
 topology.algebra.module.strong_topology:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Algebra/Module/StrongTopology.lean
   mathlib4_pr: 3684
   ported: false
