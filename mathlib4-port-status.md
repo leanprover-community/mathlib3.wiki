@@ -1836,7 +1836,9 @@ field_theory.separable: 'No'
 field_theory.separable_degree: 'No'
 field_theory.splitting_field: 'No'
 field_theory.subfield: Yes mathlib4#2395 28aa996fc6fb4317f0083c4e6daf79878d81be33
-field_theory.tower: 'No'
+field_theory.tower: 'No Please wait for mathlib3#18885
+
+  '
 geometry.euclidean.angle.oriented.affine: 'No'
 geometry.euclidean.angle.oriented.basic: 'No'
 geometry.euclidean.angle.oriented.right_angle: 'No'
