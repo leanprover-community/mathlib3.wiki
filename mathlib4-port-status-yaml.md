@@ -11668,6 +11668,8 @@ linear_algebra.std_basis:
     repo: leanprover-community/mathlib
 linear_algebra.symplectic_group:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/SymplecticGroup.lean
