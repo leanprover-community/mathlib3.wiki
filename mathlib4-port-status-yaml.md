@@ -11505,7 +11505,12 @@ linear_algebra.matrix.transvection:
     commit: 0e2aab2b0d521f060f62a14d2cf2e2c54e8491d6
     repo: leanprover-community/mathlib
 linear_algebra.matrix.zpow:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/ZPow.lean
+  mathlib4_pr: 3671
+  ported: true
+  source:
+    commit: 03fda9112aa6708947da13944a19310684bfdfcb
+    repo: leanprover-community/mathlib
 linear_algebra.multilinear.basic:
   mathlib4_file: Mathlib/LinearAlgebra/Multilinear/Basic.lean
   mathlib4_pr: 2450
@@ -12737,8 +12742,8 @@ order.compactly_generated:
   mathlib4_pr: 1976
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3588
@@ -12828,8 +12833,8 @@ order.directed:
   mathlib4_pr: 963
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3588
