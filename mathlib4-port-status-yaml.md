@@ -6984,16 +6984,9 @@ data.finset.lattice:
 data.finset.locally_finite:
   mathlib4_file: Mathlib/Data/Finset/LocallyFinite.lean
   mathlib4_pr: 1837
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3672
   ported: true
   source:
-    commit: f24cc2891c0e328f0ee8c57387103aa462c44b5e
+    commit: 52fa514ec337dd970d71d8de8d0fd68b455a1e54
     repo: leanprover-community/mathlib
 data.finset.mul_antidiagonal:
   mathlib4_file: Mathlib/Data/Finset/MulAntidiagonal.lean
@@ -8542,16 +8535,9 @@ data.nat.interval:
 data.nat.lattice:
   mathlib4_file: Mathlib/Data/Nat/Lattice.lean
   mathlib4_pr: 1751
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3672
   ported: true
   source:
-    commit: 2445c98ae4b87eabebdde552593519b9b6dc350c
+    commit: 52fa514ec337dd970d71d8de8d0fd68b455a1e54
     repo: leanprover-community/mathlib
 data.nat.log:
   mathlib4_file: Mathlib/Data/Nat/Log.lean
@@ -9581,16 +9567,9 @@ data.set.equitable:
 data.set.finite:
   mathlib4_file: Mathlib/Data/Set/Finite.lean
   mathlib4_pr: 1734
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3672
   ported: true
   source:
-    commit: c941bb9426d62e266612b6d99e6c9fc93e7a1d07
+    commit: 52fa514ec337dd970d71d8de8d0fd68b455a1e54
     repo: leanprover-community/mathlib
 data.set.function:
   mathlib4_file: Mathlib/Data/Set/Function.lean
@@ -10301,7 +10280,19 @@ field_theory.tower:
     message: 'Please wait for mathlib3#18885
 
       '
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: c5c5c5
+    name: please-adopt
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/FieldTheory/Tower.lean
+  mathlib4_pr: 3716
   ported: false
+  source:
+    commit: fa78268d4d77cb2b2fbc89f0527e2e7807763780
+    repo: leanprover-community/mathlib
 geometry.euclidean.angle.oriented.affine:
   ported: false
 geometry.euclidean.angle.oriented.basic:

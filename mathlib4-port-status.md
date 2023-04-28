@@ -1330,7 +1330,7 @@ data.finset.functor: Yes mathlib4#1974 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 data.finset.image: Yes mathlib4#1586 b685f506164f8d17a6404048bc4d696739c5d976
 data.finset.interval: Yes mathlib4#2169 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 data.finset.lattice: Yes mathlib4#1606 a968611b6a772cf7bdf61146e6d62fc882c92372
-data.finset.locally_finite: Yes mathlib4#1837 f24cc2891c0e328f0ee8c57387103aa462c44b5e
+data.finset.locally_finite: Yes mathlib4#1837 52fa514ec337dd970d71d8de8d0fd68b455a1e54
 data.finset.mul_antidiagonal: Yes mathlib4#2158 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 data.finset.n_ary: Yes mathlib4#1610 5e526d18cea33550268dcbbddcb822d5cde40654
 data.finset.nat_antidiagonal: Yes mathlib4#1598 9003f28797c0664a49e4179487267c494477d853
@@ -1558,7 +1558,7 @@ data.nat.gcd.basic: Yes mathlib4#1183 e8638a0fcaf73e4500469f368ef9494e495099b3
 data.nat.gcd.big_operators: Yes mathlib4#1649 008205aa645b3f194c1da47025c5f110c8406eab
 data.nat.hyperoperation: Yes mathlib4#1882 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.nat.interval: Yes mathlib4#1838 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
-data.nat.lattice: Yes mathlib4#1751 2445c98ae4b87eabebdde552593519b9b6dc350c
+data.nat.lattice: Yes mathlib4#1751 52fa514ec337dd970d71d8de8d0fd68b455a1e54
 data.nat.log: Yes mathlib4#1089 3e00d81bdcbf77c8188bbd18f5524ddc3ed8cac6
 data.nat.modeq: Yes mathlib4#1274 47a1a73351de8dd6c8d3d32b569c8e434b03ca47
 data.nat.multiplicity: Yes mathlib4#2974 ceb887ddf3344dab425292e497fa2af91498437c
@@ -1715,7 +1715,7 @@ data.set.constructions: Yes mathlib4#1585 9003f28797c0664a49e4179487267c494477d8
 data.set.countable: Yes mathlib4#1788 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 data.set.enumerate: Yes mathlib4#1041 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 data.set.equitable: Yes mathlib4#1809 8631e2d5ea77f6c13054d9151d82b83069680cb1
-data.set.finite: Yes mathlib4#1734 c941bb9426d62e266612b6d99e6c9fc93e7a1d07
+data.set.finite: Yes mathlib4#1734 52fa514ec337dd970d71d8de8d0fd68b455a1e54
 data.set.function: Yes mathlib4#1035 996b0ff959da753a555053a480f36e5f264d4207
 data.set.functor: Yes mathlib4#1178 207cfac9fcd06138865b5d04f7091e46d9320432
 data.set.image: Yes mathlib4#949 4550138052d0a416b700c27056d492e2ef53214e
@@ -1837,7 +1837,8 @@ field_theory.separable: 'No'
 field_theory.separable_degree: 'No'
 field_theory.splitting_field: 'No'
 field_theory.subfield: Yes mathlib4#2395 28aa996fc6fb4317f0083c4e6daf79878d81be33
-field_theory.tower: 'No Please wait for mathlib3#18885
+field_theory.tower: 'No mathlib4#3716 fa78268d4d77cb2b2fbc89f0527e2e7807763780 Please
+  wait for mathlib3#18885
 
   '
 geometry.euclidean.angle.oriented.affine: 'No'
