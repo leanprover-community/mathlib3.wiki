@@ -3873,6 +3873,8 @@ category_theory.abelian.transfer:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Transfer.lean
   mathlib4_pr: 3424
   ported: false
@@ -6959,8 +6961,6 @@ data.finset.locally_finite:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3672
   ported: true
   source:
@@ -8510,8 +8510,6 @@ data.nat.lattice:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3672
   ported: true
   source:
@@ -9551,8 +9549,6 @@ data.set.finite:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3672
   ported: true
   source:
@@ -11484,10 +11480,10 @@ linear_algebra.matrix.trace:
     repo: leanprover-community/mathlib
 linear_algebra.matrix.transvection:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Transvection.lean
   mathlib4_pr: 3700
   ported: false
