@@ -4753,7 +4753,12 @@ category_theory.limits.filtered:
     commit: e4ee4e30418efcb8cf304ba76ad653aeec04ba6e
     repo: leanprover-community/mathlib
 category_theory.limits.filtered_colimit_commutes_finite_limit:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/FilteredColimitCommutesFiniteLimit.lean
+  mathlib4_pr: 3605
+  ported: true
+  source:
+    commit: 3f409bd9df181d26dd223170da7b6830ece18442
+    repo: leanprover-community/mathlib
 category_theory.limits.final:
   mathlib4_file: Mathlib/CategoryTheory/Limits/Final.lean
   mathlib4_pr: 2820
