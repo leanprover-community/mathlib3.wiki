@@ -4390,7 +4390,19 @@ category_theory.functor.epi_mono:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
     repo: leanprover-community/mathlib
 category_theory.functor.flat:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Functor/Flat.lean
+  mathlib4_pr: 3703
   ported: false
+  source:
+    commit: 14e80e85cbca5872a329fbfd3d1f3fd64e306934
+    repo: leanprover-community/mathlib
 category_theory.functor.fully_faithful:
   mathlib4_file: Mathlib/CategoryTheory/Functor/FullyFaithful.lean
   mathlib4_pr: 846
@@ -11482,6 +11494,8 @@ linear_algebra.matrix.trace:
     repo: leanprover-community/mathlib
 linear_algebra.matrix.transvection:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   - color: E96E5B
