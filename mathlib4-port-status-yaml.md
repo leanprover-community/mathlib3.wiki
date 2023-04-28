@@ -2778,7 +2778,17 @@ algebraic_topology.fundamental_groupoid.punit:
 algebraic_topology.fundamental_groupoid.simply_connected:
   ported: false
 algebraic_topology.nerve:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/AlgebraicTopology/Nerve.lean
+  mathlib4_pr: 3693
   ported: false
+  source:
+    commit: 841aef25c9d7a5a5d63a3dcf7bc43386b2c206d6
+    repo: leanprover-community/mathlib
 algebraic_topology.simplex_category:
   mathlib4_file: Mathlib/AlgebraicTopology/SimplexCategory.lean
   mathlib4_pr: 3286

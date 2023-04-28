@@ -519,7 +519,7 @@ algebraic_topology.fundamental_groupoid.induced_maps: 'No'
 algebraic_topology.fundamental_groupoid.product: 'No'
 algebraic_topology.fundamental_groupoid.punit: 'No'
 algebraic_topology.fundamental_groupoid.simply_connected: 'No'
-algebraic_topology.nerve: 'No'
+algebraic_topology.nerve: No mathlib4#3693 841aef25c9d7a5a5d63a3dcf7bc43386b2c206d6
 algebraic_topology.simplex_category: Yes mathlib4#3286 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 algebraic_topology.simplicial_object: Yes mathlib4#3302 5ed51dc37c6b891b79314ee11a50adc2b1df6fd6
 algebraic_topology.simplicial_set: Yes mathlib4#3689 178a32653e369dce2da68dc6b2694e385d484ef1
