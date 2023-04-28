@@ -6970,10 +6970,10 @@ data.finset.lattice:
   mathlib4_pr: 1606
   mathlib4_sync_prs:
   - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
     - color: bfd4f2
       name: delegated
-    - color: f9c109
-      name: needs-mathlib-SHA
     - color: D4C5F9
       name: mathlib3-pair
     num: 3713
@@ -12771,10 +12771,10 @@ order.compactly_generated:
   mathlib4_pr: 1976
   mathlib4_sync_prs:
   - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
     - color: bfd4f2
       name: delegated
-    - color: f9c109
-      name: needs-mathlib-SHA
     - color: D4C5F9
       name: mathlib3-pair
     num: 3713
@@ -13735,13 +13735,21 @@ ring_theory.finiteness:
   mathlib4_pr: 2811
   mathlib4_sync_prs:
   - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
     - color: bfd4f2
       name: delegated
-    - color: f9c109
-      name: needs-mathlib-SHA
     - color: D4C5F9
       name: mathlib3-pair
     num: 3713
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3717
   ported: true
   source:
     commit: e95e4f92c8f8da3c7f693c3ec948bcf9b6683f51
@@ -13979,10 +13987,10 @@ ring_theory.mv_polynomial.symmetric:
   mathlib4_pr: 2981
   mathlib4_sync_prs:
   - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
     - color: bfd4f2
       name: delegated
-    - color: f9c109
-      name: needs-mathlib-SHA
     - color: D4C5F9
       name: mathlib3-pair
     num: 3713
@@ -15071,10 +15079,10 @@ topology.category.CompHaus.basic:
     repo: leanprover-community/mathlib
 topology.category.CompHaus.projective:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Category/CompHaus/Projective.lean
   mathlib4_pr: 3715
   ported: false
