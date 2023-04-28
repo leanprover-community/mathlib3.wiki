@@ -1997,7 +1997,7 @@ linear_algebra.affine_space.slope: Yes mathlib4#2728 70fd9563a21e7b963887c9360bd
 linear_algebra.alternating: Yes mathlib4#3337 284fdd2962e67d2932fa3a79ce19fcf92d38e228
 linear_algebra.annihilating_polynomial: 'No'
 linear_algebra.basic: Yes mathlib4#1979 b363547b3113d350d053abdf2884e9850a56b205
-linear_algebra.basis: Yes mathlib4#2435 2f4cdce0c2f2f3b8cd58f05d556d03b468e1eb2e
+linear_algebra.basis: Yes mathlib4#2435 04cdee31e196e30f507e8e9eb2d06e02c9ff6310
 linear_algebra.basis.bilinear: Yes mathlib4#2546 87c54600fe3cdc7d32ff5b50873ac724d86aef8d
 linear_algebra.bilinear_form: 'No'
 linear_algebra.bilinear_form.tensor_product: 'No'

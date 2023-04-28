@@ -3598,8 +3598,12 @@ analysis.normed_space.multilinear:
   ported: false
 analysis.normed_space.operator_norm:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: e899cd
     name: WIP
+  - color: c5c5c5
+    name: please-adopt
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/NormedSpace/OperatorNorm.lean
@@ -11094,16 +11098,9 @@ linear_algebra.basic:
 linear_algebra.basis:
   mathlib4_file: Mathlib/LinearAlgebra/Basis.lean
   mathlib4_pr: 2435
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3707
   ported: true
   source:
-    commit: 2f4cdce0c2f2f3b8cd58f05d556d03b468e1eb2e
+    commit: 04cdee31e196e30f507e8e9eb2d06e02c9ff6310
     repo: leanprover-community/mathlib
 linear_algebra.basis.bilinear:
   mathlib4_file: Mathlib/LinearAlgebra/Basis/Bilinear.lean
