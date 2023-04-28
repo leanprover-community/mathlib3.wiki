@@ -1126,7 +1126,7 @@ category_theory.sites.cover_preserving: 'No'
 category_theory.sites.dense_subsite: 'No'
 category_theory.sites.grothendieck: Yes mathlib4#2795 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
 category_theory.sites.induced_topology: 'No'
-category_theory.sites.left_exact: 'No'
+category_theory.sites.left_exact: No mathlib4#3706 59382264386afdbaf1727e617f5fdda511992eb9
 category_theory.sites.limits: Yes mathlib4#3463 95e83ced9542828815f53a1096a4d373c1b08a77
 category_theory.sites.plus: Yes mathlib4#3352 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.sites.pretopology: Yes mathlib4#3093 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
