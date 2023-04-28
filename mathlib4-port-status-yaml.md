@@ -11160,8 +11160,6 @@ linear_algebra.determinant:
   labels:
   - color: e899cd
     name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   - color: 7C619C
@@ -11411,7 +11409,19 @@ linear_algebra.matrix.dot_product:
 linear_algebra.matrix.dual:
   ported: false
 linear_algebra.matrix.finite_dimensional:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/FiniteDimensional.lean
+  mathlib4_pr: 3698
   ported: false
+  source:
+    commit: b1c23399f01266afe392a0d8f71f599a0dad4f7b
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.general_linear_group:
   ported: false
 linear_algebra.matrix.hermitian:
