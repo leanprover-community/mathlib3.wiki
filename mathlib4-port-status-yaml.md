@@ -3147,6 +3147,13 @@ analysis.convex.intrinsic:
 analysis.convex.jensen:
   mathlib4_file: Mathlib/Analysis/Convex/Jensen.lean
   mathlib4_pr: 3622
+  mathlib4_sync_prs:
+  - labels:
+    - color: f9c109
+      name: needs-mathlib-SHA
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3634
   ported: true
   source:
     commit: bfad3f455b388fbcc14c49d0cac884f774f14d20
@@ -11148,7 +11155,12 @@ linear_algebra.contraction:
 linear_algebra.cross_product:
   ported: false
 linear_algebra.determinant:
+  mathlib4_file: Mathlib/LinearAlgebra/Determinant.lean
+  mathlib4_pr: 3694
   ported: false
+  source:
+    commit: b1c23399f01266afe392a0d8f71f599a0dad4f7b
+    repo: leanprover-community/mathlib
 linear_algebra.dfinsupp:
   mathlib4_file: Mathlib/LinearAlgebra/Dfinsupp.lean
   mathlib4_pr: 2550
@@ -11250,10 +11262,10 @@ linear_algebra.free_module.finite.basic:
     repo: leanprover-community/mathlib
 linear_algebra.free_module.finite.matrix:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/FreeModule/Finite/Matrix.lean
   mathlib4_pr: 3690
   ported: false
@@ -11337,17 +11349,8 @@ linear_algebra.matrix.adjugate:
     commit: 0e2aab2b0d521f060f62a14d2cf2e2c54e8491d6
     repo: leanprover-community/mathlib
 linear_algebra.matrix.basis:
-  labels:
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
-  - color: 7C619C
-    name: eta-experiment
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Basis.lean
-  mathlib4_pr: 3691
+  mathlib4_pr: 3694
   ported: false
   source:
     commit: 6c263e4bfc2e6714de30f22178b4d0ca4d149a76

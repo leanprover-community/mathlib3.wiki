@@ -2012,7 +2012,7 @@ linear_algebra.clifford_algebra.star: 'No'
 linear_algebra.coevaluation: 'No'
 linear_algebra.contraction: 'No'
 linear_algebra.cross_product: 'No'
-linear_algebra.determinant: 'No'
+linear_algebra.determinant: No mathlib4#3694 b1c23399f01266afe392a0d8f71f599a0dad4f7b
 linear_algebra.dfinsupp: Yes mathlib4#2550 a148d797a1094ab554ad4183a4ad6f130358ef64
 linear_algebra.dimension: Yes mathlib4#3354 47a5f8186becdbc826190ced4312f8199f9db6a5
 linear_algebra.direct_sum.finsupp: Yes mathlib4#3205 9b9d125b7be0930f564a68f1d73ace10cf46064d
@@ -2044,7 +2044,7 @@ linear_algebra.linear_independent: Yes mathlib4#2436 6d584f1709bedbed9175bd9350d
 linear_algebra.linear_pmap: Yes mathlib4#2422 8709a597a377df3433d863887978b3d01a07c587
 linear_algebra.matrix.absolute_value: Yes mathlib4#3597 ab0a2959c83b06280ef576bc830d4aa5fe8c8e61
 linear_algebra.matrix.adjugate: Yes mathlib4#3554 0e2aab2b0d521f060f62a14d2cf2e2c54e8491d6
-linear_algebra.matrix.basis: No mathlib4#3691 6c263e4bfc2e6714de30f22178b4d0ca4d149a76
+linear_algebra.matrix.basis: No mathlib4#3694 6c263e4bfc2e6714de30f22178b4d0ca4d149a76
 linear_algebra.matrix.bilinear_form: 'No'
 linear_algebra.matrix.block: Yes mathlib4#3667 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
 linear_algebra.matrix.charpoly.basic: 'No'
