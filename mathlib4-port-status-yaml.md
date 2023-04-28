@@ -14643,7 +14643,12 @@ topology.algebra.module.locally_convex:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 topology.algebra.module.multilinear:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/Module/Multilinear.lean
+  mathlib4_pr: 3348
+  ported: true
+  source:
+    commit: 284fdd2962e67d2932fa3a79ce19fcf92d38e228
+    repo: leanprover-community/mathlib
 topology.algebra.module.simple:
   mathlib4_file: Mathlib/Topology/Algebra/Module/Simple.lean
   mathlib4_pr: 3307
