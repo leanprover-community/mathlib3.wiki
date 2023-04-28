@@ -8250,6 +8250,8 @@ data.mv_polynomial.monad:
     repo: leanprover-community/mathlib
 data.mv_polynomial.pderiv:
   ported: false
+data.mv_polynomial.polynomial:
+  ported: false
 data.mv_polynomial.rename:
   mathlib4_file: Mathlib/Data/MvPolynomial/Rename.lean
   mathlib4_pr: 2886
@@ -11367,10 +11369,10 @@ linear_algebra.matrix.dual:
   ported: false
 linear_algebra.matrix.finite_dimensional:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/FiniteDimensional.lean
   mathlib4_pr: 3698
   ported: false
