@@ -3883,6 +3883,8 @@ category_theory.abelian.subobject:
     repo: leanprover-community/mathlib
 category_theory.abelian.transfer:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Transfer.lean
