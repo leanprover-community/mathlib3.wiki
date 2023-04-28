@@ -11385,6 +11385,11 @@ linear_algebra.matrix.determinant:
     commit: c3019c79074b0619edb4b27553a91b2e82242395
     repo: leanprover-community/mathlib
 linear_algebra.matrix.diagonal:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Diagonal.lean
   mathlib4_pr: 3695
   ported: false
