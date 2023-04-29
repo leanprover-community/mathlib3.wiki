@@ -13730,15 +13730,9 @@ ring_theory.finiteness:
     - color: D4C5F9
       name: mathlib3-pair
     num: 3713
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3717
   ported: true
   source:
-    commit: e95e4f92c8f8da3c7f693c3ec948bcf9b6683f51
+    commit: fa78268d4d77cb2b2fbc89f0527e2e7807763780
     repo: leanprover-community/mathlib
 ring_theory.fintype:
   mathlib4_file: Mathlib/RingTheory/Fintype.lean
