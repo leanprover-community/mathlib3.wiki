@@ -11149,8 +11149,8 @@ linear_algebra.contraction:
   ported: false
 linear_algebra.cross_product:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   - color: 7C619C
