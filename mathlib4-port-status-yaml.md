@@ -11163,7 +11163,19 @@ linear_algebra.coevaluation:
 linear_algebra.contraction:
   ported: false
 linear_algebra.cross_product:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  - color: 7C619C
+    name: eta-experiment
+  mathlib4_file: Mathlib/LinearAlgebra/CrossProduct.lean
+  mathlib4_pr: 3736
   ported: false
+  source:
+    commit: 91288e351d51b3f0748f0a38faa7613fb0ae2ada
+    repo: leanprover-community/mathlib
 linear_algebra.determinant:
   labels:
   - color: e899cd
