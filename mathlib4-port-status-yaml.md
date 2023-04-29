@@ -11669,6 +11669,8 @@ linear_algebra.tensor_algebra.basic:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/LinearAlgebra/TensorAlgebra/Basic.lean
   mathlib4_pr: 3600
   ported: false
