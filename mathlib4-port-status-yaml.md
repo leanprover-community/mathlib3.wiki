@@ -11657,17 +11657,7 @@ linear_algebra.std_basis:
     commit: f2edd790f6c6e1d660515f76768f63cb717434d7
     repo: leanprover-community/mathlib
 linear_algebra.symplectic_group:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/LinearAlgebra/SymplecticGroup.lean
-  mathlib4_pr: 3696
   ported: false
-  source:
-    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
-    repo: leanprover-community/mathlib
 linear_algebra.tensor_algebra.basic:
   labels:
   - color: cc317c
@@ -11705,6 +11695,11 @@ linear_algebra.tensor_product_basis:
 linear_algebra.trace:
   ported: false
 linear_algebra.unitary_group:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/UnitaryGroup.lean
   mathlib4_pr: 3699
   ported: false
