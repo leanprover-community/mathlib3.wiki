@@ -187,7 +187,7 @@ algebra.gcd_monoid.multiset: Yes mathlib4#1565 f694c7dead66f5d4c80f446c796a5aad1
 algebra.geom_sum: Yes mathlib4#1922 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.graded_monoid: Yes mathlib4#1689 008205aa645b3f194c1da47025c5f110c8406eab
 algebra.graded_mul_action: Yes mathlib4#1959 861a26926586cd46ff80264d121cdb6fa0e35cc1
-algebra.group.basic: Yes mathlib4#4 2196ab363eb097c008d4497125e0dde23fb36db2
+algebra.group.basic: Yes mathlib4#4 84771a9f5f0bd5e5d6218811556508ddf476dcbd
 algebra.group.commutator: Yes mathlib4#582 c4658a649d216f57e99621708b09dcb3dcccbd23
 algebra.group.commute: Yes mathlib4#457 05101c3df9d9cfe9430edc205860c79b6d660102
 algebra.group.conj: Yes mathlib4#1158 0743cc5d9d86bcd1bba10f480e948a257d65056f
@@ -332,7 +332,7 @@ algebra.order.archimedean: Yes mathlib4#1462 6f413f3f7330b94c92a5a27488fdc74e6d4
 algebra.order.chebyshev: Yes mathlib4#3376 b7399344324326918d65d0c74e9571e3a8cb9199
 algebra.order.complete_field: 'No'
 algebra.order.euclidean_absolute_value: Yes mathlib4#1267 422e70f7ce183d2900c586a8cda8381e788a0c62
-algebra.order.field.basic: Yes mathlib4#1065 44e29dbcff83ba7114a464d592b8c3743987c1e5
+algebra.order.field.basic: Yes mathlib4#1065 84771a9f5f0bd5e5d6218811556508ddf476dcbd
 algebra.order.field.canonical.basic: Yes mathlib4#1018 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 algebra.order.field.canonical.defs: Yes mathlib4#985 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 algebra.order.field.defs: Yes mathlib4#905 655994e298904d7e5bbd1e18c95defd7b543eb94
