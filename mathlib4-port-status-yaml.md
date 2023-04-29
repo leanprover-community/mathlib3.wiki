@@ -3906,14 +3906,9 @@ category_theory.abelian.subobject:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 category_theory.abelian.transfer:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Transfer.lean
   mathlib4_pr: 3424
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
@@ -6994,18 +6989,9 @@ data.finset.interval:
 data.finset.lattice:
   mathlib4_file: Mathlib/Data/Finset/Lattice.lean
   mathlib4_pr: 1606
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3713
   ported: true
   source:
-    commit: a968611b6a772cf7bdf61146e6d62fc882c92372
+    commit: c813ed7de0f5115f956239124e9b30f3a621966f
     repo: leanprover-community/mathlib
 data.finset.locally_finite:
   mathlib4_file: Mathlib/Data/Finset/LocallyFinite.lean
@@ -11623,14 +11609,9 @@ linear_algebra.projective_space.basic:
     commit: c4658a649d216f57e99621708b09dcb3dcccbd23
     repo: leanprover-community/mathlib
 linear_algebra.projective_space.independence:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/ProjectiveSpace/Independence.lean
   mathlib4_pr: 3728
-  ported: false
+  ported: true
   source:
     commit: 1e82f5ec4645f6a92bb9e02fce51e44e3bc3e1fe
     repo: leanprover-community/mathlib
@@ -12794,18 +12775,9 @@ order.closure:
 order.compactly_generated:
   mathlib4_file: Mathlib/Order/CompactlyGenerated.lean
   mathlib4_pr: 1976
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3713
   ported: true
   source:
-    commit: e8cf0cfec5fcab9baf46dc17d30c5e22048468be
+    commit: c813ed7de0f5115f956239124e9b30f3a621966f
     repo: leanprover-community/mathlib
 order.compare:
   mathlib4_file: Mathlib/Order/Compare.lean
@@ -13758,18 +13730,9 @@ ring_theory.finite_type:
 ring_theory.finiteness:
   mathlib4_file: Mathlib/RingTheory/Finiteness.lean
   mathlib4_pr: 2811
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3713
   ported: true
   source:
-    commit: fa78268d4d77cb2b2fbc89f0527e2e7807763780
+    commit: c813ed7de0f5115f956239124e9b30f3a621966f
     repo: leanprover-community/mathlib
 ring_theory.fintype:
   mathlib4_file: Mathlib/RingTheory/Fintype.lean
@@ -14002,18 +13965,9 @@ ring_theory.mv_polynomial.ideal:
 ring_theory.mv_polynomial.symmetric:
   mathlib4_file: Mathlib/RingTheory/MvPolynomial/Symmetric.lean
   mathlib4_pr: 2981
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3713
   ported: true
   source:
-    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    commit: c813ed7de0f5115f956239124e9b30f3a621966f
     repo: leanprover-community/mathlib
 ring_theory.mv_polynomial.tower:
   mathlib4_file: Mathlib/RingTheory/MvPolynomial/Tower.lean

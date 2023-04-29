@@ -823,7 +823,7 @@ category_theory.abelian.projective: 'No'
 category_theory.abelian.pseudoelements: 'No'
 category_theory.abelian.right_derived: 'No'
 category_theory.abelian.subobject: Yes mathlib4#3607 70fd9563a21e7b963887c9360bd29b2393e6225a
-category_theory.abelian.transfer: No mathlib4#3424 70fd9563a21e7b963887c9360bd29b2393e6225a
+category_theory.abelian.transfer: Yes mathlib4#3424 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.action: Yes mathlib4#3657 aa812bd12a4dbbd2c129b38205f222df282df26d
 category_theory.additive.basic: No mathlib4#2797 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.adhesive: 'No'
@@ -1329,7 +1329,7 @@ data.finset.fold: Yes mathlib4#1588 9003f28797c0664a49e4179487267c494477d853
 data.finset.functor: Yes mathlib4#1974 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 data.finset.image: Yes mathlib4#1586 b685f506164f8d17a6404048bc4d696739c5d976
 data.finset.interval: Yes mathlib4#2169 98e83c3d541c77cdb7da20d79611a780ff8e7d90
-data.finset.lattice: Yes mathlib4#1606 a968611b6a772cf7bdf61146e6d62fc882c92372
+data.finset.lattice: Yes mathlib4#1606 c813ed7de0f5115f956239124e9b30f3a621966f
 data.finset.locally_finite: Yes mathlib4#1837 52fa514ec337dd970d71d8de8d0fd68b455a1e54
 data.finset.mul_antidiagonal: Yes mathlib4#2158 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 data.finset.n_ary: Yes mathlib4#1610 5e526d18cea33550268dcbbddcb822d5cde40654
@@ -2096,7 +2096,7 @@ linear_algebra.pi_tensor_product: No mathlib4#3361 ce11c3c2a285bbe6937e26d9792fd
 linear_algebra.prod: Yes mathlib4#2415 bd9851ca476957ea4549eb19b40e7b5ade9428cc
 linear_algebra.projection: Yes mathlib4#2431 6d584f1709bedbed9175bd9350df46599bdd7213
 linear_algebra.projective_space.basic: Yes mathlib4#3692 c4658a649d216f57e99621708b09dcb3dcccbd23
-linear_algebra.projective_space.independence: No mathlib4#3728 1e82f5ec4645f6a92bb9e02fce51e44e3bc3e1fe
+linear_algebra.projective_space.independence: Yes mathlib4#3728 1e82f5ec4645f6a92bb9e02fce51e44e3bc3e1fe
 linear_algebra.projective_space.subspace: 'No'
 linear_algebra.quadratic_form.basic: 'No'
 linear_algebra.quadratic_form.complex: 'No'
@@ -2387,7 +2387,7 @@ order.category.omega_complete_partial_order: 'No'
 order.chain: Yes mathlib4#1205 c227d107bbada5d0d9d20287e3282c0a7f1651a0
 order.circular: Yes mathlib4#1489 a2d2e18906e2b62627646b5d5be856e6a642062f
 order.closure: Yes mathlib4#1263 f252872231e87a5db80d9938fc05530e70f23a94
-order.compactly_generated: Yes mathlib4#1976 e8cf0cfec5fcab9baf46dc17d30c5e22048468be
+order.compactly_generated: Yes mathlib4#1976 c813ed7de0f5115f956239124e9b30f3a621966f
 order.compare: Yes mathlib4#569 c4658a649d216f57e99621708b09dcb3dcccbd23
 order.complete_boolean_algebra: Yes mathlib4#1107 71b36b6f3bbe3b44e6538673819324d3ee9fcc96
 order.complete_lattice: Yes mathlib4#1053 5709b0d8725255e76f47debca6400c07b5c2d8e6
@@ -2565,7 +2565,7 @@ ring_theory.euclidean_domain: Yes mathlib4#3017 70fd9563a21e7b963887c9360bd29b23
 ring_theory.filtration: 'No'
 ring_theory.finite_presentation: No mathlib4#3316 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 ring_theory.finite_type: Yes mathlib4#3241 bb168510ef455e9280a152e7f31673cabd3d7496
-ring_theory.finiteness: Yes mathlib4#2811 fa78268d4d77cb2b2fbc89f0527e2e7807763780
+ring_theory.finiteness: Yes mathlib4#2811 c813ed7de0f5115f956239124e9b30f3a621966f
 ring_theory.fintype: Yes mathlib4#1712 1126441d6bccf98c81214a0780c73d499f6721fe
 ring_theory.flat: Yes mathlib4#3009 62c0a4ef1441edb463095ea02a06e87f3dfe135c
 ring_theory.fractional_ideal: 'No'
@@ -2619,7 +2619,7 @@ ring_theory.multiplicity: Yes mathlib4#2962 e8638a0fcaf73e4500469f368ef9494e4950
 ring_theory.mv_polynomial.basic: Yes mathlib4#3329 019ead10c09bb91f49b1b7005d442960b1e0485f
 ring_theory.mv_polynomial.homogeneous: 'No'
 ring_theory.mv_polynomial.ideal: Yes mathlib4#3565 72c366d0475675f1309d3027d3d7d47ee4423951
-ring_theory.mv_polynomial.symmetric: Yes mathlib4#2981 70fd9563a21e7b963887c9360bd29b2393e6225a
+ring_theory.mv_polynomial.symmetric: Yes mathlib4#2981 c813ed7de0f5115f956239124e9b30f3a621966f
 ring_theory.mv_polynomial.tower: Yes mathlib4#2897 bb168510ef455e9280a152e7f31673cabd3d7496
 ring_theory.mv_polynomial.weighted_homogeneous: Yes mathlib4#3192 bcbee715ab85a4f516c814effdf232618c0322af
 ring_theory.nakayama: 'No'
