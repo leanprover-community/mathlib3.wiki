@@ -2764,7 +2764,17 @@ algebraic_topology.dold_kan.split_simplicial_object:
     commit: 31019c2504b17f85af7e0577585fad996935a317
     repo: leanprover-community/mathlib
 algebraic_topology.extra_degeneracy:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/AlgebraicTopology/ExtraDegeneracy.lean
+  mathlib4_pr: 3729
   ported: false
+  source:
+    commit: 324a7502510e835cdbd3de1519b6c66b51fb2467
+    repo: leanprover-community/mathlib
 algebraic_topology.fundamental_groupoid.basic:
   ported: false
 algebraic_topology.fundamental_groupoid.fundamental_group:

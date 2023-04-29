@@ -512,7 +512,7 @@ algebraic_topology.dold_kan.notations: Yes mathlib4#3522 3d7987cda72abc473c7cdbb
 algebraic_topology.dold_kan.p_infty: Yes mathlib4#3539 31019c2504b17f85af7e0577585fad996935a317
 algebraic_topology.dold_kan.projections: Yes mathlib4#3536 ed98c07faf6d9de3e52771d5b00394c4294ccb4d
 algebraic_topology.dold_kan.split_simplicial_object: Yes mathlib4#3563 31019c2504b17f85af7e0577585fad996935a317
-algebraic_topology.extra_degeneracy: 'No'
+algebraic_topology.extra_degeneracy: No mathlib4#3729 324a7502510e835cdbd3de1519b6c66b51fb2467
 algebraic_topology.fundamental_groupoid.basic: 'No'
 algebraic_topology.fundamental_groupoid.fundamental_group: 'No'
 algebraic_topology.fundamental_groupoid.induced_maps: 'No'
