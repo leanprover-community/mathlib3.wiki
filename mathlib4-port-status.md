@@ -77,7 +77,7 @@ algebra.bounds: Yes mathlib4#1452 dd71334db81d0bd444af1ee339a29298bef40734
 algebra.category.Algebra.basic: 'No'
 algebra.category.Algebra.limits: 'No'
 algebra.category.BoolRing: 'No'
-algebra.category.Group.Z_Module_equivalence: No mathlib4#3732 bf1b813e20e108e8868341ca94bb3404a2506ae5
+algebra.category.Group.Z_Module_equivalence: Yes mathlib4#3732 bf1b813e20e108e8868341ca94bb3404a2506ae5
 algebra.category.Group.abelian: 'No'
 algebra.category.Group.adjunctions: 'No'
 algebra.category.Group.basic: Yes mathlib4#3036 524793de15bc4c52ee32d254e7d7867c7176b3af
@@ -512,7 +512,7 @@ algebraic_topology.dold_kan.notations: Yes mathlib4#3522 3d7987cda72abc473c7cdbb
 algebraic_topology.dold_kan.p_infty: Yes mathlib4#3539 31019c2504b17f85af7e0577585fad996935a317
 algebraic_topology.dold_kan.projections: Yes mathlib4#3536 ed98c07faf6d9de3e52771d5b00394c4294ccb4d
 algebraic_topology.dold_kan.split_simplicial_object: Yes mathlib4#3563 31019c2504b17f85af7e0577585fad996935a317
-algebraic_topology.extra_degeneracy: No mathlib4#3729 324a7502510e835cdbd3de1519b6c66b51fb2467
+algebraic_topology.extra_degeneracy: Yes mathlib4#3729 324a7502510e835cdbd3de1519b6c66b51fb2467
 algebraic_topology.fundamental_groupoid.basic: 'No'
 algebraic_topology.fundamental_groupoid.fundamental_group: 'No'
 algebraic_topology.fundamental_groupoid.induced_maps: 'No'

@@ -270,14 +270,9 @@ algebra.category.Algebra.limits:
 algebra.category.BoolRing:
   ported: false
 algebra.category.Group.Z_Module_equivalence:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/GroupCat/ZModuleEquivalence.lean
   mathlib4_pr: 3732
-  ported: false
+  ported: true
   source:
     commit: bf1b813e20e108e8868341ca94bb3404a2506ae5
     repo: leanprover-community/mathlib
@@ -2760,14 +2755,9 @@ algebraic_topology.dold_kan.split_simplicial_object:
     commit: 31019c2504b17f85af7e0577585fad996935a317
     repo: leanprover-community/mathlib
 algebraic_topology.extra_degeneracy:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicTopology/ExtraDegeneracy.lean
   mathlib4_pr: 3729
-  ported: false
+  ported: true
   source:
     commit: 324a7502510e835cdbd3de1519b6c66b51fb2467
     repo: leanprover-community/mathlib
