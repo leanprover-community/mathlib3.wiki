@@ -8275,7 +8275,12 @@ data.mv_polynomial.monad:
 data.mv_polynomial.pderiv:
   ported: false
 data.mv_polynomial.polynomial:
-  ported: false
+  mathlib4_file: Mathlib/Data/MvPolynomial/Polynomial.lean
+  mathlib4_pr: 3225
+  ported: true
+  source:
+    commit: 0b89934139d3be96f9dab477f10c20f9f93da580
+    repo: leanprover-community/mathlib
 data.mv_polynomial.rename:
   mathlib4_file: Mathlib/Data/MvPolynomial/Rename.lean
   mathlib4_pr: 2886
