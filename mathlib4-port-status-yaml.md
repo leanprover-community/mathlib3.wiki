@@ -2765,8 +2765,6 @@ algebraic_topology.dold_kan.split_simplicial_object:
     repo: leanprover-community/mathlib
 algebraic_topology.extra_degeneracy:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicTopology/ExtraDegeneracy.lean
