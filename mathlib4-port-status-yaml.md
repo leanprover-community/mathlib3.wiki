@@ -5267,14 +5267,9 @@ category_theory.monad.basic:
     commit: 9c6816cab5872990d450d2c2e7832176167b1c07
     repo: leanprover-community/mathlib
 category_theory.monad.coequalizer:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Monad/Coequalizer.lean
   mathlib4_pr: 3733
-  ported: false
+  ported: true
   source:
     commit: 3a061790136d13594ec10c7c90d202335ac5d854
     repo: leanprover-community/mathlib
