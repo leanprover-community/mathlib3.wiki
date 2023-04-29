@@ -11617,7 +11617,19 @@ linear_algebra.projective_space.basic:
     commit: c4658a649d216f57e99621708b09dcb3dcccbd23
     repo: leanprover-community/mathlib
 linear_algebra.projective_space.independence:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/LinearAlgebra/ProjectiveSpace/Independence.lean
+  mathlib4_pr: 3728
   ported: false
+  source:
+    commit: 1e82f5ec4645f6a92bb9e02fce51e44e3bc3e1fe
+    repo: leanprover-community/mathlib
 linear_algebra.projective_space.subspace:
   ported: false
 linear_algebra.quadratic_form.basic:
