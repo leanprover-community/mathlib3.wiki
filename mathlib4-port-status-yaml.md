@@ -6972,8 +6972,6 @@ data.finset.lattice:
   mathlib4_pr: 1606
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: bfd4f2
       name: delegated
     - color: D4C5F9
@@ -10276,8 +10274,6 @@ field_theory.tower:
   labels:
   - color: cc317c
     name: help-wanted
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: c5c5c5
     name: please-adopt
   - color: 006B75
@@ -12759,8 +12755,6 @@ order.compactly_generated:
   mathlib4_pr: 1976
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: bfd4f2
       name: delegated
     - color: D4C5F9
@@ -13723,8 +13717,6 @@ ring_theory.finiteness:
   mathlib4_pr: 2811
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: bfd4f2
       name: delegated
     - color: D4C5F9
@@ -13967,8 +13959,6 @@ ring_theory.mv_polynomial.symmetric:
   mathlib4_pr: 2981
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: bfd4f2
       name: delegated
     - color: D4C5F9
