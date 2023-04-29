@@ -270,7 +270,17 @@ algebra.category.Algebra.limits:
 algebra.category.BoolRing:
   ported: false
 algebra.category.Group.Z_Module_equivalence:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Category/GroupCat/ZModuleEquivalence.lean
+  mathlib4_pr: 3732
   ported: false
+  source:
+    commit: bf1b813e20e108e8868341ca94bb3404a2506ae5
+    repo: leanprover-community/mathlib
 algebra.category.Group.abelian:
   ported: false
 algebra.category.Group.adjunctions:
@@ -2765,6 +2775,8 @@ algebraic_topology.dold_kan.split_simplicial_object:
     repo: leanprover-community/mathlib
 algebraic_topology.extra_degeneracy:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicTopology/ExtraDegeneracy.lean

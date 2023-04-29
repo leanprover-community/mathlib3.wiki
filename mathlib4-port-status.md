@@ -77,7 +77,7 @@ algebra.bounds: Yes mathlib4#1452 dd71334db81d0bd444af1ee339a29298bef40734
 algebra.category.Algebra.basic: 'No'
 algebra.category.Algebra.limits: 'No'
 algebra.category.BoolRing: 'No'
-algebra.category.Group.Z_Module_equivalence: 'No'
+algebra.category.Group.Z_Module_equivalence: No mathlib4#3732 bf1b813e20e108e8868341ca94bb3404a2506ae5
 algebra.category.Group.abelian: 'No'
 algebra.category.Group.adjunctions: 'No'
 algebra.category.Group.basic: Yes mathlib4#3036 524793de15bc4c52ee32d254e7d7867c7176b3af
