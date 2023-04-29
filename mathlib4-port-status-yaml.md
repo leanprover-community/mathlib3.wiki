@@ -5552,8 +5552,6 @@ category_theory.preadditive.hom_orthogonal:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/HomOrthogonal.lean
   mathlib4_pr: 3734
   ported: false
@@ -5694,8 +5692,6 @@ category_theory.sites.closed:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Sites/Closed.lean
   mathlib4_pr: 3356
   ported: false
