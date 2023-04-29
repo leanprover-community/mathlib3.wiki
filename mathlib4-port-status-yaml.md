@@ -271,10 +271,10 @@ algebra.category.BoolRing:
   ported: false
 algebra.category.Group.Z_Module_equivalence:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/GroupCat/ZModuleEquivalence.lean
   mathlib4_pr: 3732
   ported: false
@@ -2761,10 +2761,10 @@ algebraic_topology.dold_kan.split_simplicial_object:
     repo: leanprover-community/mathlib
 algebraic_topology.extra_degeneracy:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicTopology/ExtraDegeneracy.lean
   mathlib4_pr: 3729
   ported: false
@@ -5268,10 +5268,10 @@ category_theory.monad.basic:
     repo: leanprover-community/mathlib
 category_theory.monad.coequalizer:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Monad/Coequalizer.lean
   mathlib4_pr: 3733
   ported: false
