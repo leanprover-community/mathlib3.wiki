@@ -11587,6 +11587,11 @@ linear_algebra.projection:
     commit: 6d584f1709bedbed9175bd9350df46599bdd7213
     repo: leanprover-community/mathlib
 linear_algebra.projective_space.basic:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/ProjectiveSpace/Basic.lean
   mathlib4_pr: 3692
   ported: false
@@ -11703,6 +11708,10 @@ linear_algebra.trace:
   ported: false
 linear_algebra.unitary_group:
   labels:
+  - color: cc317c
+    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/UnitaryGroup.lean
