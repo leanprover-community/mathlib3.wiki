@@ -5546,10 +5546,14 @@ category_theory.preadditive.generator:
     repo: leanprover-community/mathlib
 category_theory.preadditive.hom_orthogonal:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/HomOrthogonal.lean
   mathlib4_pr: 3734
   ported: false
