@@ -5286,8 +5286,6 @@ category_theory.monad.coequalizer:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/CategoryTheory/Monad/Coequalizer.lean
   mathlib4_pr: 3733
   ported: false
