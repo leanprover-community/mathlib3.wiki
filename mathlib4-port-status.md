@@ -2110,7 +2110,7 @@ linear_algebra.sesquilinear_form: Yes mathlib4#2607 87c54600fe3cdc7d32ff5b50873a
 linear_algebra.smodeq: Yes mathlib4#2788 146d3d1fa59c091fedaad8a4afa09d6802886d24
 linear_algebra.span: Yes mathlib4#2248 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 linear_algebra.std_basis: Yes mathlib4#3264 f2edd790f6c6e1d660515f76768f63cb717434d7
-linear_algebra.symplectic_group: 'No'
+linear_algebra.symplectic_group: Yes mathlib4#3696 70fd9563a21e7b963887c9360bd29b2393e6225a
 linear_algebra.tensor_algebra.basic: No mathlib4#3600 b8d2eaa69d69ce8f03179a5cda774fc0cde984e4
 linear_algebra.tensor_algebra.grading: 'No'
 linear_algebra.tensor_algebra.to_tensor_power: 'No'
