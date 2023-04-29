@@ -11608,14 +11608,9 @@ linear_algebra.projection:
     commit: 6d584f1709bedbed9175bd9350df46599bdd7213
     repo: leanprover-community/mathlib
 linear_algebra.projective_space.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/ProjectiveSpace/Basic.lean
   mathlib4_pr: 3692
-  ported: false
+  ported: true
   source:
     commit: c4658a649d216f57e99621708b09dcb3dcccbd23
     repo: leanprover-community/mathlib
