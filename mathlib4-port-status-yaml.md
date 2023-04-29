@@ -271,8 +271,6 @@ algebra.category.BoolRing:
   ported: false
 algebra.category.Group.Z_Module_equivalence:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Category/GroupCat/ZModuleEquivalence.lean
