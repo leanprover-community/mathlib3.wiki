@@ -817,6 +817,13 @@ algebra.graded_mul_action:
 algebra.group.basic:
   mathlib4_file: Mathlib/Algebra/Group/Basic.lean
   mathlib4_pr: 4
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3726
   ported: true
   source:
     commit: 2196ab363eb097c008d4497125e0dde23fb36db2
@@ -1666,6 +1673,13 @@ algebra.order.euclidean_absolute_value:
 algebra.order.field.basic:
   mathlib4_file: Mathlib/Algebra/Order/Field/Basic.lean
   mathlib4_pr: 1065
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3726
   ported: true
   source:
     commit: 44e29dbcff83ba7114a464d592b8c3743987c1e5
@@ -11593,10 +11607,10 @@ linear_algebra.projection:
     repo: leanprover-community/mathlib
 linear_algebra.projective_space.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/ProjectiveSpace/Basic.lean
   mathlib4_pr: 3692
   ported: false
