@@ -6974,8 +6974,6 @@ data.finset.lattice:
   - labels:
     - color: bfd4f2
       name: delegated
-    - color: f99094
-      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3713
@@ -12759,8 +12757,6 @@ order.compactly_generated:
   - labels:
     - color: bfd4f2
       name: delegated
-    - color: f99094
-      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3713
@@ -13723,8 +13719,6 @@ ring_theory.finiteness:
   - labels:
     - color: bfd4f2
       name: delegated
-    - color: f99094
-      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3713
@@ -13967,8 +13961,6 @@ ring_theory.mv_polynomial.symmetric:
   - labels:
     - color: bfd4f2
       name: delegated
-    - color: f99094
-      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3713
