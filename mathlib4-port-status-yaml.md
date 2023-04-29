@@ -819,10 +819,12 @@ algebra.group.basic:
   mathlib4_pr: 4
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 3726
   ported: true
   source:
@@ -1675,10 +1677,12 @@ algebra.order.field.basic:
   mathlib4_pr: 1065
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 3726
   ported: true
   source:
@@ -6988,6 +6992,8 @@ data.finset.lattice:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3713
@@ -12780,6 +12786,8 @@ order.compactly_generated:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3713
@@ -13742,6 +13750,8 @@ ring_theory.finiteness:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3713
@@ -13984,6 +13994,8 @@ ring_theory.mv_polynomial.symmetric:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3713
