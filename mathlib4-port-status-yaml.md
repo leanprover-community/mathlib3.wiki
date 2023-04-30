@@ -5704,6 +5704,8 @@ category_theory.sites.induced_topology:
   ported: false
 category_theory.sites.left_exact:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Sites/LeftExact.lean
