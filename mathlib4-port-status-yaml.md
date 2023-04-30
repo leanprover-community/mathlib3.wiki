@@ -12123,6 +12123,8 @@ measure_theory.integral.divergence_theorem:
   ported: false
 measure_theory.integral.exp_decay:
   ported: false
+measure_theory.integral.fund_thm_calculus:
+  ported: false
 measure_theory.integral.integrable_on:
   ported: false
 measure_theory.integral.integral_eq_improper:
