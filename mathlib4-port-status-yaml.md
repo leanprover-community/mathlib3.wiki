@@ -8783,8 +8783,8 @@ data.option.n_ary:
     repo: leanprover-community/mathlib
 data.ordmap.ordnode:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Ordmap/Ordnode.lean
