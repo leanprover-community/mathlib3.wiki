@@ -15076,8 +15076,8 @@ topology.category.Profinite.as_limit:
   ported: false
 topology.category.Profinite.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/Category/Profinite/Basic.lean
