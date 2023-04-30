@@ -166,6 +166,15 @@ algebra.big_operators.associated:
 algebra.big_operators.basic:
   mathlib4_file: Mathlib/Algebra/BigOperators/Basic.lean
   mathlib4_pr: 1628
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3742
   ported: true
   source:
     commit: c227d107bbada5d0d9d20287e3282c0a7f1651a0
@@ -238,6 +247,15 @@ algebra.big_operators.order:
 algebra.big_operators.pi:
   mathlib4_file: Mathlib/Algebra/BigOperators/Pi.lean
   mathlib4_pr: 1687
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3742
   ported: true
   source:
     commit: 509de852e1de55e1efa8eacfa11df0823f26f226
