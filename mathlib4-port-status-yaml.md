@@ -5579,6 +5579,8 @@ category_theory.preadditive.projective:
     repo: leanprover-community/mathlib
 category_theory.preadditive.projective_resolution:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/ProjectiveResolution.lean
