@@ -11168,6 +11168,8 @@ linear_algebra.cross_product:
     repo: leanprover-community/mathlib
 linear_algebra.determinant:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: e899cd
     name: WIP
   - color: 006B75
