@@ -10289,14 +10289,9 @@ field_theory.tower:
     message: 'Please wait for mathlib3#18885
 
       '
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/FieldTheory/Tower.lean
   mathlib4_pr: 3716
-  ported: false
+  ported: true
   source:
     commit: c7bce2818663f456335892ddbdd1809f111a5b72
     repo: leanprover-community/mathlib
