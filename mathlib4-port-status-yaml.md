@@ -8018,6 +8018,13 @@ data.matrix.basis:
 data.matrix.block:
   mathlib4_file: Mathlib/Data/Matrix/Block.lean
   mathlib4_pr: 3232
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3741
   ported: true
   source:
     commit: b5665fd3fb2a80ee05ff42b6031ef2055b8f9d85
