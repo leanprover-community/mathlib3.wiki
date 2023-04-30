@@ -6704,7 +6704,15 @@ data.complex.exponential:
 data.complex.exponential_bounds:
   ported: false
 data.complex.module:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Complex/Module.lean
+  mathlib4_pr: 3737
   ported: false
+  source:
+    commit: c7bce2818663f456335892ddbdd1809f111a5b72
+    repo: leanprover-community/mathlib
 data.complex.orientation:
   ported: false
 data.countable.basic:
