@@ -5624,14 +5624,9 @@ category_theory.preadditive.projective:
     commit: f8d8465c3c392a93b9ed226956e26dee00975946
     repo: leanprover-community/mathlib
 category_theory.preadditive.projective_resolution:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/ProjectiveResolution.lean
-  mathlib4_pr: 3754
-  ported: false
+  mathlib4_pr: 3740
+  ported: true
   source:
     commit: 324a7502510e835cdbd3de1519b6c66b51fb2467
     repo: leanprover-community/mathlib
