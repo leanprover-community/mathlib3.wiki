@@ -915,6 +915,13 @@ algebra.group.order_synonym:
 algebra.group.pi:
   mathlib4_file: Mathlib/Algebra/Group/Pi.lean
   mathlib4_pr: 1088
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3747
   ported: true
   source:
     commit: 90df25ded755a2cf9651ea850d1abe429b1e4eb1
@@ -9713,6 +9720,13 @@ data.set.intervals.order_iso:
 data.set.intervals.pi:
   mathlib4_file: Mathlib/Data/Set/Intervals/Pi.lean
   mathlib4_pr: 1223
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3747
   ported: true
   source:
     commit: 4020ddee5b4580a409bfda7d2f42726ce86ae674
@@ -13248,6 +13262,13 @@ order.jordan_holder:
 order.lattice:
   mathlib4_file: Mathlib/Order/Lattice.lean
   mathlib4_pr: 642
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3747
   ported: true
   source:
     commit: d6aad9528ddcac270ed35c6f7b5f1d8af25341d6
