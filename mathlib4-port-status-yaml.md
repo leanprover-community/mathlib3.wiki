@@ -8623,7 +8623,7 @@ data.nat.nth:
   mathlib4_pr: 2297
   ported: false
   source:
-    commit: 369525b73f229ccd76a6ec0e0e0bf2be57599768
+    commit: 52fa514ec337dd970d71d8de8d0fd68b455a1e54
     repo: leanprover-community/mathlib
 data.nat.order.basic:
   mathlib4_file: Mathlib/Data/Nat/Order/Basic.lean
@@ -13945,6 +13945,13 @@ ring_theory.ideal.quotient:
 ring_theory.ideal.quotient_operations:
   mathlib4_file: Mathlib/RingTheory/Ideal/QuotientOperations.lean
   mathlib4_pr: 2757
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3750
   ported: true
   source:
     commit: d3acee0d776b15ffb8318f327325ff343cc8bdcc
