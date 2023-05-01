@@ -4473,14 +4473,12 @@ category_theory.functor.inv_isos:
     repo: leanprover-community/mathlib
 category_theory.functor.left_derived:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Functor/LeftDerived.lean
-  mathlib4_pr: 3751
+  mathlib4_pr: 3754
   ported: false
   source:
     commit: 13ff898b0eee75d3cc75d1c06a491720eaaf911d
@@ -5456,8 +5454,6 @@ category_theory.monoidal.subcategory:
   ported: false
 category_theory.monoidal.tor:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
@@ -5641,14 +5637,12 @@ category_theory.preadditive.projective:
     repo: leanprover-community/mathlib
 category_theory.preadditive.projective_resolution:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/ProjectiveResolution.lean
-  mathlib4_pr: 3751
+  mathlib4_pr: 3754
   ported: false
   source:
     commit: 324a7502510e835cdbd3de1519b6c66b51fb2467
