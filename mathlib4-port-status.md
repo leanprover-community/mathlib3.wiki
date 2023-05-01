@@ -197,7 +197,7 @@ algebra.group.ext: Yes mathlib4#850 e574b1a4e891376b0ef974b926da39e05da12a06
 algebra.group.inj_surj: Yes mathlib4#707 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 algebra.group.opposite: Yes mathlib4#912 76de8ae01554c3b37d66544866659ff174e66e1f
 algebra.group.order_synonym: Yes mathlib4#651 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
-algebra.group.pi: Yes mathlib4#1088 90df25ded755a2cf9651ea850d1abe429b1e4eb1
+algebra.group.pi: Yes mathlib4#1088 e4bc74cbaf429d706cb9140902f7ca6c431e75a4
 algebra.group.prod: Yes mathlib4#968 cf9386b56953fb40904843af98b7a80757bbe7f9
 algebra.group.semiconj: Yes mathlib4#457 a148d797a1094ab554ad4183a4ad6f130358ef64
 algebra.group.type_tags: Yes mathlib4#832 2e0975f6a25dd3fbfb9e41556a77f075f6269748
@@ -1724,7 +1724,7 @@ data.set.intervals.monotone: Yes mathlib4#1294 9aba7801eeecebb61f58a5763c2b6dd1b
 data.set.intervals.ord_connected: Yes mathlib4#1186 76de8ae01554c3b37d66544866659ff174e66e1f
 data.set.intervals.ord_connected_component: Yes mathlib4#1303 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 data.set.intervals.order_iso: Yes mathlib4#1067 d012cd09a9b256d870751284dd6a29882b0be105
-data.set.intervals.pi: Yes mathlib4#1223 4020ddee5b4580a409bfda7d2f42726ce86ae674
+data.set.intervals.pi: Yes mathlib4#1223 e4bc74cbaf429d706cb9140902f7ca6c431e75a4
 data.set.intervals.proj_Icc: Yes mathlib4#1051 aba57d4d3dae35460225919dcd82fe91355162f9
 data.set.intervals.surj_on: Yes mathlib4#1064 a59dad53320b73ef180174aae867addd707ef00e
 data.set.intervals.unordered_interval: Yes mathlib4#1062 4020ddee5b4580a409bfda7d2f42726ce86ae674
@@ -2444,7 +2444,7 @@ order.initial_seg: Yes mathlib4#1012 1a313d8bba1bad05faba71a4a4e9742ab5bd9efd
 order.interval: No mathlib4#3360 6623e6af705e97002a9054c1c05a980180276fc1
 order.iterate: Yes mathlib4#648 2258b40dacd2942571c8ce136215350c702dc78f
 order.jordan_holder: Yes mathlib4#2578 91288e351d51b3f0748f0a38faa7613fb0ae2ada
-order.lattice: Yes mathlib4#642 d6aad9528ddcac270ed35c6f7b5f1d8af25341d6
+order.lattice: Yes mathlib4#642 e4bc74cbaf429d706cb9140902f7ca6c431e75a4
 order.lattice_intervals: Yes mathlib4#1070 d012cd09a9b256d870751284dd6a29882b0be105
 order.liminf_limsup: Yes mathlib4#2078 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 order.locally_finite: Yes mathlib4#1754 2445c98ae4b87eabebdde552593519b9b6dc350c
