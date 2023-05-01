@@ -15116,10 +15116,10 @@ topology.category.Profinite.as_limit:
   ported: false
 topology.category.Profinite.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Category/Profinite/Basic.lean
   mathlib4_pr: 3705
   ported: false
