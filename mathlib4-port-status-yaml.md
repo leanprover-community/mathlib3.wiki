@@ -6767,6 +6767,15 @@ data.complex.determinant:
 data.complex.exponential:
   mathlib4_file: Mathlib/Data/Complex/Exponential.lean
   mathlib4_pr: 2785
+  mathlib4_sync_prs:
+  - labels:
+    - color: bfd4f2
+      name: delegated
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3748
   ported: true
   source:
     commit: 372edc36e5d2caafdd135769e0136b5a59186834
@@ -14047,6 +14056,8 @@ ring_theory.ideal.quotient_operations:
   mathlib4_pr: 2757
   mathlib4_sync_prs:
   - labels:
+    - color: cc317c
+      name: help-wanted
     - color: ffee44
       name: awaiting-review
     - color: D4C5F9
