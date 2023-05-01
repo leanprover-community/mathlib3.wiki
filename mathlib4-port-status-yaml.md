@@ -11207,8 +11207,6 @@ linear_algebra.determinant:
     name: WIP
   - color: 006B75
     name: mathlib-port
-  - color: 7C619C
-    name: eta-experiment
   mathlib4_file: Mathlib/LinearAlgebra/Determinant.lean
   mathlib4_pr: 3694
   ported: false
