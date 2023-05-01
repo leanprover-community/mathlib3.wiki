@@ -12100,6 +12100,8 @@ measure_theory.function.lp_order:
   ported: false
 measure_theory.function.lp_space:
   ported: false
+measure_theory.function.simple_func:
+  ported: false
 measure_theory.function.simple_func_dense:
   ported: false
 measure_theory.function.simple_func_dense_lp:
