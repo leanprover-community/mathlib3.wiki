@@ -7022,6 +7022,13 @@ data.finset.interval:
 data.finset.lattice:
   mathlib4_file: Mathlib/Data/Finset/Lattice.lean
   mathlib4_pr: 1606
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3748
   ported: true
   source:
     commit: c813ed7de0f5115f956239124e9b30f3a621966f
@@ -11133,6 +11140,13 @@ linear_algebra.annihilating_polynomial:
 linear_algebra.basic:
   mathlib4_file: Mathlib/LinearAlgebra/Basic.lean
   mathlib4_pr: 1979
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3748
   ported: true
   source:
     commit: b363547b3113d350d053abdf2884e9850a56b205
@@ -11281,6 +11295,13 @@ linear_algebra.finrank:
 linear_algebra.finsupp:
   mathlib4_file: Mathlib/LinearAlgebra/Finsupp.lean
   mathlib4_pr: 2277
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3748
   ported: true
   source:
     commit: 3dec44d0b621a174c56e994da4aae15ba60110a2
@@ -11373,6 +11394,13 @@ linear_algebra.lagrange:
 linear_algebra.linear_independent:
   mathlib4_file: Mathlib/LinearAlgebra/LinearIndependent.lean
   mathlib4_pr: 2436
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3748
   ported: true
   source:
     commit: 6d584f1709bedbed9175bd9350df46599bdd7213
@@ -13192,6 +13220,13 @@ order.hom.bounded:
 order.hom.complete_lattice:
   mathlib4_file: Mathlib/Order/Hom/CompleteLattice.lean
   mathlib4_pr: 2054
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3748
   ported: true
   source:
     commit: 71b36b6f3bbe3b44e6538673819324d3ee9fcc96
@@ -13199,6 +13234,13 @@ order.hom.complete_lattice:
 order.hom.lattice:
   mathlib4_file: Mathlib/Order/Hom/Lattice.lean
   mathlib4_pr: 1636
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3748
   ported: true
   source:
     commit: 9003f28797c0664a49e4179487267c494477d853
