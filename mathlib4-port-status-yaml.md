@@ -3849,10 +3849,10 @@ category_theory.abelian.diagram_lemmas.four:
   ported: false
 category_theory.abelian.exact:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Exact.lean
   mathlib4_pr: 3638
   ported: false
