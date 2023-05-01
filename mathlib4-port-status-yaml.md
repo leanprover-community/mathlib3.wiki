@@ -11654,15 +11654,15 @@ linear_algebra.matrix.to_linear_equiv:
   labels:
   - color: cc317c
     name: help-wanted
-  - color: c5c5c5
-    name: please-adopt
+  - color: 1d76db
+    name: blocked-by-theory-file
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/ToLinearEquiv.lean
   mathlib4_pr: 3702
   ported: false
   source:
-    commit: b1c23399f01266afe392a0d8f71f599a0dad4f7b
+    commit: e42cfdb03b7902f8787a1eb552cb8f77766b45b9
     repo: leanprover-community/mathlib
 linear_algebra.matrix.trace:
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Trace.lean
