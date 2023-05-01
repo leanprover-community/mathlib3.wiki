@@ -8888,14 +8888,9 @@ data.option.n_ary:
     commit: 995b47e555f1b6297c7cf16855f1023e355219fb
     repo: leanprover-community/mathlib
 data.ordmap.ordnode:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Data/Ordmap/Ordnode.lean
   mathlib4_pr: 1455
-  ported: false
+  ported: true
   source:
     commit: dd71334db81d0bd444af1ee339a29298bef40734
     repo: leanprover-community/mathlib

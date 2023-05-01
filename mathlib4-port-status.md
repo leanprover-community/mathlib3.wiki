@@ -1586,7 +1586,7 @@ data.opposite: Yes mathlib4#650 99e8971dc62f1f7ecf693d75e75fbbabd55849de
 data.option.basic: Yes mathlib4#137 f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
 data.option.defs: Yes mathlib4#137 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.option.n_ary: Yes mathlib4#656 995b47e555f1b6297c7cf16855f1023e355219fb
-data.ordmap.ordnode: No mathlib4#1455 dd71334db81d0bd444af1ee339a29298bef40734
+data.ordmap.ordnode: Yes mathlib4#1455 dd71334db81d0bd444af1ee339a29298bef40734
 data.ordmap.ordset: 'No'
 data.part: Yes mathlib4#1007 80c43012d26f63026d362c3aba28f3c3bafb07e6
 data.pequiv: Yes mathlib4#1008 7c3269ca3fa4c0c19e4d127cd7151edbdbf99ed4
