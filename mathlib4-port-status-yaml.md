@@ -172,8 +172,6 @@ algebra.big_operators.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3742
   ported: true
   source:
@@ -253,8 +251,6 @@ algebra.big_operators.pi:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3742
   ported: true
   source:
