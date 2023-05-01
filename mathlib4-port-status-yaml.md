@@ -4458,7 +4458,19 @@ category_theory.functor.inv_isos:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
 category_theory.functor.left_derived:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Functor/LeftDerived.lean
+  mathlib4_pr: 3751
   ported: false
+  source:
+    commit: 13ff898b0eee75d3cc75d1c06a491720eaaf911d
+    repo: leanprover-community/mathlib
 category_theory.functor.reflects_isomorphisms:
   mathlib4_file: Mathlib/CategoryTheory/Functor/ReflectsIso.lean
   mathlib4_pr: 2332
@@ -7024,8 +7036,8 @@ data.finset.lattice:
   mathlib4_pr: 1606
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3748
@@ -8250,6 +8262,8 @@ data.mv_polynomial.basic:
   mathlib4_pr: 2861
   mathlib4_sync_prs:
   - labels:
+    - color: f9c109
+      name: needs-mathlib-SHA
     - color: D4C5F9
       name: mathlib3-pair
     - color: E35DA4
@@ -11142,8 +11156,8 @@ linear_algebra.basic:
   mathlib4_pr: 1979
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3748
@@ -11297,8 +11311,8 @@ linear_algebra.finsupp:
   mathlib4_pr: 2277
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3748
@@ -11396,8 +11410,8 @@ linear_algebra.linear_independent:
   mathlib4_pr: 2436
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3748
@@ -11712,6 +11726,13 @@ linear_algebra.quadratic_form.real:
 linear_algebra.quotient:
   mathlib4_file: Mathlib/LinearAlgebra/Quotient.lean
   mathlib4_pr: 2286
+  mathlib4_sync_prs:
+  - labels:
+    - color: bfd4f2
+      name: delegated
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3748
   ported: true
   source:
     commit: 48085f140e684306f9e7da907cd5932056d1aded
@@ -13222,8 +13243,8 @@ order.hom.complete_lattice:
   mathlib4_pr: 2054
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3748
@@ -13236,8 +13257,8 @@ order.hom.lattice:
   mathlib4_pr: 1636
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3748
@@ -15336,6 +15357,13 @@ topology.continuous_function.zero_at_infty:
 topology.continuous_on:
   mathlib4_file: Mathlib/Topology/ContinuousOn.lean
   mathlib4_pr: 1907
+  mathlib4_sync_prs:
+  - labels:
+    - color: bfd4f2
+      name: delegated
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3748
   ported: true
   source:
     commit: 55d771df074d0dd020139ee1cd4b95521422df9f
