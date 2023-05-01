@@ -6773,8 +6773,6 @@ data.complex.exponential:
       name: delegated
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3748
   ported: true
   source:
@@ -7085,8 +7083,6 @@ data.finset.lattice:
       name: delegated
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3748
   ported: true
   source:
@@ -11227,8 +11223,6 @@ linear_algebra.basic:
       name: delegated
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3748
   ported: true
   source:
@@ -11384,8 +11378,6 @@ linear_algebra.finsupp:
       name: delegated
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3748
   ported: true
   source:
@@ -11485,8 +11477,6 @@ linear_algebra.linear_independent:
       name: delegated
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3748
   ported: true
   source:
@@ -11805,8 +11795,6 @@ linear_algebra.quotient:
       name: delegated
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3748
   ported: true
   source:
@@ -13322,8 +13310,6 @@ order.hom.complete_lattice:
       name: delegated
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3748
   ported: true
   source:
@@ -13338,8 +13324,6 @@ order.hom.lattice:
       name: delegated
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3748
   ported: true
   source:
@@ -14044,8 +14028,6 @@ ring_theory.ideal.quotient:
       name: delegated
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3748
   ported: true
   source:
@@ -15455,8 +15437,6 @@ topology.continuous_on:
       name: delegated
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3748
   ported: true
   source:
