@@ -1578,11 +1578,6 @@ algebra.monoid_algebra.degree:
     commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
     repo: leanprover-community/mathlib
 algebra.monoid_algebra.division:
-  comment:
-    message: 'note dependent count computation of this file is a severe overestimate,
-      as the dependents are already ported.
-
-      '
   mathlib4_file: Mathlib/Algebra/MonoidAlgebra/Division.lean
   mathlib4_pr: 3068
   ported: true
@@ -2017,8 +2012,6 @@ algebra.order.nonneg.floor:
     commit: b3f4f007a962e3787aa0f3b5c7942a1317f7d88e
     repo: leanprover-community/mathlib
 algebra.order.nonneg.ring:
-  comment:
-    message: Blocked by difficult to diagnose timeout
   mathlib4_file: Mathlib/Algebra/Order/Nonneg/Ring.lean
   mathlib4_pr: 1260
   ported: true
@@ -2236,8 +2229,6 @@ algebra.quandle:
     commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
     repo: leanprover-community/mathlib
 algebra.quaternion:
-  comment:
-    message: please wait for mathlib3#18803
   ported: false
 algebra.quaternion_basis:
   ported: false
@@ -4297,8 +4288,6 @@ category_theory.elements:
     commit: 8a318021995877a44630c898d0b2bc376fceef3b
     repo: leanprover-community/mathlib
 category_theory.elementwise:
-  comment:
-    message: blocked by missing elementwise tactic
   mathlib4_file: Mathlib/CategoryTheory/Elementwise.lean
   mathlib4_pr: 2872
   ported: true
@@ -15129,8 +15118,6 @@ topology.category.Profinite.projective:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/Category/Profinite/Projective.lean
   mathlib4_pr: 3746
   ported: false

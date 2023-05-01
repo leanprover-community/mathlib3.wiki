@@ -314,11 +314,7 @@ algebra.module.torsion: No please wait for mathlib3#14734
 algebra.module.ulift: Yes mathlib4#1880 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.monoid_algebra.basic: Yes mathlib4#2589 2651125b48fc5c170ab1111afd0817c903b1fc6c
 algebra.monoid_algebra.degree: Yes mathlib4#2918 f694c7dead66f5d4c80f446c796a5aad14707f0e
-algebra.monoid_algebra.division: 'Yes mathlib4#3068 72c366d0475675f1309d3027d3d7d47ee4423951
-  note dependent count computation of this file is a severe overestimate, as the dependents
-  are already ported.
-
-  '
+algebra.monoid_algebra.division: Yes mathlib4#3068 72c366d0475675f1309d3027d3d7d47ee4423951
 algebra.monoid_algebra.grading: 'No'
 algebra.monoid_algebra.ideal: Yes mathlib4#3106 72c366d0475675f1309d3027d3d7d47ee4423951
 algebra.monoid_algebra.no_zero_divisors: Yes mathlib4#2938 3e067975886cf5801e597925328c335609511b1a
@@ -379,7 +375,6 @@ algebra.order.monoid.with_zero.defs: Yes mathlib4#851 4dc134b97a3de65ef2ed881f35
 algebra.order.nonneg.field: Yes mathlib4#2200 b3f4f007a962e3787aa0f3b5c7942a1317f7d88e
 algebra.order.nonneg.floor: Yes mathlib4#2911 b3f4f007a962e3787aa0f3b5c7942a1317f7d88e
 algebra.order.nonneg.ring: Yes mathlib4#1260 422e70f7ce183d2900c586a8cda8381e788a0c62
-  Blocked by difficult to diagnose timeout
 algebra.order.pi: Yes mathlib4#1259 422e70f7ce183d2900c586a8cda8381e788a0c62
 algebra.order.pointwise: Yes mathlib4#1533 9003f28797c0664a49e4179487267c494477d853
 algebra.order.positive.field: Yes mathlib4#1129 bbeb185db4ccee8ed07dc48449414ebfa39cb821
@@ -410,7 +405,7 @@ algebra.polynomial.group_ring_action: Yes mathlib4#2863 afad8e438d03f9d89da2914a
 algebra.punit_instances: Yes mathlib4#1319 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
 algebra.quadratic_discriminant: Yes mathlib4#2964 e085d1df33274f4b32f611f483aae678ba0b42df
 algebra.quandle: Yes mathlib4#1817 28aa996fc6fb4317f0083c4e6daf79878d81be33
-algebra.quaternion: No please wait for mathlib3#18803
+algebra.quaternion: 'No'
 algebra.quaternion_basis: 'No'
 algebra.quotient: Yes mathlib4#643 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 algebra.regular.basic: Yes mathlib4#758 5cd3c25312f210fec96ba1edb2aebfb2ccf2010f
@@ -890,7 +885,6 @@ category_theory.differential_object: 'No'
 category_theory.discrete_category: Yes mathlib4#2326 369525b73f229ccd76a6ec0e0e0bf2be57599768
 category_theory.elements: Yes mathlib4#2815 8a318021995877a44630c898d0b2bc376fceef3b
 category_theory.elementwise: Yes mathlib4#2872 70fd9563a21e7b963887c9360bd29b2393e6225a
-  blocked by missing elementwise tactic
 category_theory.endofunctor.algebra: No mathlib4#3541 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.endomorphism: Yes mathlib4#2310 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.enriched.basic: 'No'
