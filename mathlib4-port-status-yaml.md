@@ -4437,8 +4437,6 @@ category_theory.functor.flat:
     name: WIP
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/CategoryTheory/Functor/Flat.lean
   mathlib4_pr: 3703
   ported: false
