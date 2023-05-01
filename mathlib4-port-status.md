@@ -2820,7 +2820,7 @@ topology.category.CompHaus.projective: Yes mathlib4#3715 829895f162a1f29d0133f4b
 topology.category.Compactum: 'No'
 topology.category.Locale: 'No'
 topology.category.Profinite.as_limit: 'No'
-topology.category.Profinite.basic: No mathlib4#3705 bcfa726826abd57587355b4b5b7e78ad6527b7e4
+topology.category.Profinite.basic: Yes mathlib4#3705 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.category.Profinite.cofiltered_limit: 'No'
 topology.category.Profinite.projective: 'No'
 topology.category.Top.adjunctions: Yes mathlib4#3390 f7baecbb54bd0f24f228576f97b1752fc3c9b318
