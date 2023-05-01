@@ -15288,10 +15288,10 @@ topology.category.Profinite.cofiltered_limit:
   ported: false
 topology.category.Profinite.projective:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Category/Profinite/Projective.lean
   mathlib4_pr: 3746
   ported: false
