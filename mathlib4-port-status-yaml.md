@@ -3841,14 +3841,9 @@ category_theory.abelian.basic:
 category_theory.abelian.diagram_lemmas.four:
   ported: false
 category_theory.abelian.exact:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Exact.lean
   mathlib4_pr: 3638
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
@@ -6760,15 +6755,6 @@ data.complex.determinant:
 data.complex.exponential:
   mathlib4_file: Mathlib/Data/Complex/Exponential.lean
   mathlib4_pr: 2785
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3748
   ported: true
   source:
     commit: 372edc36e5d2caafdd135769e0136b5a59186834
@@ -7072,18 +7058,9 @@ data.finset.interval:
 data.finset.lattice:
   mathlib4_file: Mathlib/Data/Finset/Lattice.lean
   mathlib4_pr: 1606
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3748
   ported: true
   source:
-    commit: c813ed7de0f5115f956239124e9b30f3a621966f
+    commit: 9d684a893c52e1d6692a504a118bfccbae04feeb
     repo: leanprover-community/mathlib
 data.finset.locally_finite:
   mathlib4_file: Mathlib/Data/Finset/LocallyFinite.lean
@@ -11202,18 +11179,9 @@ linear_algebra.annihilating_polynomial:
 linear_algebra.basic:
   mathlib4_file: Mathlib/LinearAlgebra/Basic.lean
   mathlib4_pr: 1979
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3748
   ported: true
   source:
-    commit: b363547b3113d350d053abdf2884e9850a56b205
+    commit: 9d684a893c52e1d6692a504a118bfccbae04feeb
     repo: leanprover-community/mathlib
 linear_algebra.basis:
   mathlib4_file: Mathlib/LinearAlgebra/Basis.lean
@@ -11359,18 +11327,9 @@ linear_algebra.finrank:
 linear_algebra.finsupp:
   mathlib4_file: Mathlib/LinearAlgebra/Finsupp.lean
   mathlib4_pr: 2277
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3748
   ported: true
   source:
-    commit: 3dec44d0b621a174c56e994da4aae15ba60110a2
+    commit: 9d684a893c52e1d6692a504a118bfccbae04feeb
     repo: leanprover-community/mathlib
 linear_algebra.finsupp_vector_space:
   mathlib4_file: Mathlib/LinearAlgebra/FinsuppVectorSpace.lean
@@ -11460,18 +11419,9 @@ linear_algebra.lagrange:
 linear_algebra.linear_independent:
   mathlib4_file: Mathlib/LinearAlgebra/LinearIndependent.lean
   mathlib4_pr: 2436
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3748
   ported: true
   source:
-    commit: 6d584f1709bedbed9175bd9350df46599bdd7213
+    commit: 9d684a893c52e1d6692a504a118bfccbae04feeb
     repo: leanprover-community/mathlib
 linear_algebra.linear_pmap:
   mathlib4_file: Mathlib/LinearAlgebra/LinearPMap.lean
@@ -11780,15 +11730,6 @@ linear_algebra.quadratic_form.real:
 linear_algebra.quotient:
   mathlib4_file: Mathlib/LinearAlgebra/Quotient.lean
   mathlib4_pr: 2286
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3748
   ported: true
   source:
     commit: 48085f140e684306f9e7da907cd5932056d1aded
@@ -13297,34 +13238,16 @@ order.hom.bounded:
 order.hom.complete_lattice:
   mathlib4_file: Mathlib/Order/Hom/CompleteLattice.lean
   mathlib4_pr: 2054
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3748
   ported: true
   source:
-    commit: 71b36b6f3bbe3b44e6538673819324d3ee9fcc96
+    commit: 9d684a893c52e1d6692a504a118bfccbae04feeb
     repo: leanprover-community/mathlib
 order.hom.lattice:
   mathlib4_file: Mathlib/Order/Hom/Lattice.lean
   mathlib4_pr: 1636
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3748
   ported: true
   source:
-    commit: 9003f28797c0664a49e4179487267c494477d853
+    commit: 9d684a893c52e1d6692a504a118bfccbae04feeb
     repo: leanprover-community/mathlib
 order.hom.order:
   mathlib4_file: Mathlib/Order/Hom/Order.lean
@@ -14012,15 +13935,6 @@ ring_theory.ideal.prod:
 ring_theory.ideal.quotient:
   mathlib4_file: Mathlib/RingTheory/Ideal/Quotient.lean
   mathlib4_pr: 2412
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3748
   ported: true
   source:
     commit: e064a7bf82ad94c3c17b5128bbd860d1ec34874e
@@ -15418,15 +15332,6 @@ topology.continuous_function.zero_at_infty:
 topology.continuous_on:
   mathlib4_file: Mathlib/Topology/ContinuousOn.lean
   mathlib4_pr: 1907
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3748
   ported: true
   source:
     commit: 55d771df074d0dd020139ee1cd4b95521422df9f

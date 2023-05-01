@@ -803,7 +803,7 @@ analysis.von_neumann_algebra.basic: 'No'
 category_theory.Fintype: Yes mathlib4#3365 c3019c79074b0619edb4b27553a91b2e82242395
 category_theory.abelian.basic: Yes mathlib4#2769 8c75ef3517d4106e89fe524e6281d0b0545f47fc
 category_theory.abelian.diagram_lemmas.four: 'No'
-category_theory.abelian.exact: No mathlib4#3638 70fd9563a21e7b963887c9360bd29b2393e6225a
+category_theory.abelian.exact: Yes mathlib4#3638 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.abelian.ext: 'No'
 category_theory.abelian.functor_category: Yes mathlib4#3327 8abfb3ba5e211d8376b855dab5d67f9eba9e0774
 category_theory.abelian.generator: 'No'
@@ -1323,7 +1323,7 @@ data.finset.fold: Yes mathlib4#1588 9003f28797c0664a49e4179487267c494477d853
 data.finset.functor: Yes mathlib4#1974 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 data.finset.image: Yes mathlib4#1586 b685f506164f8d17a6404048bc4d696739c5d976
 data.finset.interval: Yes mathlib4#2169 98e83c3d541c77cdb7da20d79611a780ff8e7d90
-data.finset.lattice: Yes mathlib4#1606 c813ed7de0f5115f956239124e9b30f3a621966f
+data.finset.lattice: Yes mathlib4#1606 9d684a893c52e1d6692a504a118bfccbae04feeb
 data.finset.locally_finite: Yes mathlib4#1837 52fa514ec337dd970d71d8de8d0fd68b455a1e54
 data.finset.mul_antidiagonal: Yes mathlib4#2158 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 data.finset.n_ary: Yes mathlib4#1610 5e526d18cea33550268dcbbddcb822d5cde40654
@@ -1990,7 +1990,7 @@ linear_algebra.affine_space.restrict: Yes mathlib4#3085 09258fb7f75d741b7eda9fa1
 linear_algebra.affine_space.slope: Yes mathlib4#2728 70fd9563a21e7b963887c9360bd29b2393e6225a
 linear_algebra.alternating: Yes mathlib4#3337 284fdd2962e67d2932fa3a79ce19fcf92d38e228
 linear_algebra.annihilating_polynomial: 'No'
-linear_algebra.basic: Yes mathlib4#1979 b363547b3113d350d053abdf2884e9850a56b205
+linear_algebra.basic: Yes mathlib4#1979 9d684a893c52e1d6692a504a118bfccbae04feeb
 linear_algebra.basis: Yes mathlib4#2435 04cdee31e196e30f507e8e9eb2d06e02c9ff6310
 linear_algebra.basis.bilinear: Yes mathlib4#2546 87c54600fe3cdc7d32ff5b50873ac724d86aef8d
 linear_algebra.bilinear_form: 'No'
@@ -2022,7 +2022,7 @@ linear_algebra.exterior_algebra.grading: 'No'
 linear_algebra.exterior_algebra.of_alternating: 'No'
 linear_algebra.finite_dimensional: Yes mathlib4#3466 e95e4f92c8f8da3c7f693c3ec948bcf9b6683f51
 linear_algebra.finrank: Yes mathlib4#3378 347636a7a80595d55bedf6e6fbd996a3c39da69a
-linear_algebra.finsupp: Yes mathlib4#2277 3dec44d0b621a174c56e994da4aae15ba60110a2
+linear_algebra.finsupp: Yes mathlib4#2277 9d684a893c52e1d6692a504a118bfccbae04feeb
 linear_algebra.finsupp_vector_space: Yes mathlib4#3294 59628387770d82eb6f6dd7b7107308aa2509ec95
 linear_algebra.free_algebra: Yes mathlib4#3385 039a089d2a4b93c761b234f3e5f5aeb752bac60f
 linear_algebra.free_module.basic: Yes mathlib4#3317 4e7e7009099d4a88a750de710909b95487bf0124
@@ -2038,7 +2038,7 @@ linear_algebra.general_linear_group: Yes mathlib4#2035 2705404e701abc6b3127da906
 linear_algebra.invariant_basis_number: Yes mathlib4#3025 5fd3186f1ec30a75d5f65732e3ce5e623382556f
 linear_algebra.isomorphisms: Yes mathlib4#2364 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 linear_algebra.lagrange: 'No'
-linear_algebra.linear_independent: Yes mathlib4#2436 6d584f1709bedbed9175bd9350df46599bdd7213
+linear_algebra.linear_independent: Yes mathlib4#2436 9d684a893c52e1d6692a504a118bfccbae04feeb
 linear_algebra.linear_pmap: Yes mathlib4#2422 8709a597a377df3433d863887978b3d01a07c587
 linear_algebra.matrix.absolute_value: Yes mathlib4#3597 ab0a2959c83b06280ef576bc830d4aa5fe8c8e61
 linear_algebra.matrix.adjugate: Yes mathlib4#3554 0e2aab2b0d521f060f62a14d2cf2e2c54e8491d6
@@ -2435,8 +2435,8 @@ order.heyting.regular: Yes mathlib4#1269 09597669f02422ed388036273d8848119699c22
 order.hom.basic: Yes mathlib4#804 62a5626868683c104774de8d85b9855234ac807c
 order.hom.bounded: Yes mathlib4#888 f1a2caaf51ef593799107fe9a8d5e411599f3996 Blocked
   by type class issue. Impossible to satisfy the linter
-order.hom.complete_lattice: Yes mathlib4#2054 71b36b6f3bbe3b44e6538673819324d3ee9fcc96
-order.hom.lattice: Yes mathlib4#1636 9003f28797c0664a49e4179487267c494477d853
+order.hom.complete_lattice: Yes mathlib4#2054 9d684a893c52e1d6692a504a118bfccbae04feeb
+order.hom.lattice: Yes mathlib4#1636 9d684a893c52e1d6692a504a118bfccbae04feeb
 order.hom.order: Yes mathlib4#1152 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 order.hom.set: Yes mathlib4#1059 198161d833f2c01498c39c266b0b3dbe2c7a8c07
 order.ideal: Yes mathlib4#1985 59694bd07f0a39c5beccba34bd9f413a160782bf
