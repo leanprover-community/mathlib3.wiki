@@ -917,8 +917,8 @@ algebra.group.pi:
   mathlib4_pr: 1088
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3747
@@ -9801,8 +9801,8 @@ data.set.intervals.pi:
   mathlib4_pr: 1223
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3747
@@ -13392,8 +13392,8 @@ order.lattice:
   mathlib4_pr: 642
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3747
