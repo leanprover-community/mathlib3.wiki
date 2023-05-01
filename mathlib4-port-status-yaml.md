@@ -14697,16 +14697,9 @@ set_theory.surreal.dyadic:
 set_theory.zfc.basic:
   mathlib4_file: Mathlib/SetTheory/ZFC/Basic.lean
   mathlib4_pr: 3334
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3345
   ported: true
   source:
-    commit: 98bbc3526516bca903bff09ea10c4206bf079e6b
+    commit: f0b3759a8ef0bd8239ecdaa5e1089add5feebe1a
     repo: leanprover-community/mathlib
 set_theory.zfc.ordinal:
   mathlib4_file: Mathlib/SetTheory/ZFC/Ordinal.lean
