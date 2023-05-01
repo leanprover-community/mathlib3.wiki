@@ -4437,6 +4437,8 @@ category_theory.functor.flat:
     name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/CategoryTheory/Functor/Flat.lean
   mathlib4_pr: 3703
   ported: false
@@ -13361,8 +13363,8 @@ order.initial_seg:
     repo: leanprover-community/mathlib
 order.interval:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: c5c5c5
     name: please-adopt
   - color: 006B75
