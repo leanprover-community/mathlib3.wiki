@@ -5455,7 +5455,17 @@ category_theory.monoidal.skeleton:
 category_theory.monoidal.subcategory:
   ported: false
 category_theory.monoidal.tor:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Tor.lean
+  mathlib4_pr: 3754
   ported: false
+  source:
+    commit: 09f981f72d43749f1fa072deade828d9c1e185bb
+    repo: leanprover-community/mathlib
 category_theory.monoidal.transport:
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Transport.lean
   mathlib4_pr: 3151
@@ -5629,12 +5639,14 @@ category_theory.preadditive.projective:
     repo: leanprover-community/mathlib
 category_theory.preadditive.projective_resolution:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: e899cd
+    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/ProjectiveResolution.lean
-  mathlib4_pr: 3740
+  mathlib4_pr: 3751
   ported: false
   source:
     commit: 324a7502510e835cdbd3de1519b6c66b51fb2467

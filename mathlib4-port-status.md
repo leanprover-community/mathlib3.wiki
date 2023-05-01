@@ -1067,7 +1067,7 @@ category_theory.monoidal.rigid.functor_category: 'No'
 category_theory.monoidal.rigid.of_equivalence: 'No'
 category_theory.monoidal.skeleton: 'No'
 category_theory.monoidal.subcategory: 'No'
-category_theory.monoidal.tor: 'No'
+category_theory.monoidal.tor: No mathlib4#3754 09f981f72d43749f1fa072deade828d9c1e185bb
 category_theory.monoidal.transport: Yes mathlib4#3151 31529827d0f68d1fbd429edc393a928f677f4aba
 category_theory.monoidal.types: 'No'
 category_theory.morphism_property: Yes mathlib4#2909 7f963633766aaa3ebc8253100a5229dd463040c7
@@ -1094,7 +1094,7 @@ category_theory.preadditive.left_exact: Yes mathlib4#2853 70fd9563a21e7b963887c9
 category_theory.preadditive.of_biproducts: Yes mathlib4#2939 061ea99a5610cfc72c286aa930d3c1f47f74f3d0
 category_theory.preadditive.opposite: Yes mathlib4#3505 f8d8465c3c392a93b9ed226956e26dee00975946
 category_theory.preadditive.projective: Yes mathlib4#3615 f8d8465c3c392a93b9ed226956e26dee00975946
-category_theory.preadditive.projective_resolution: No mathlib4#3740 324a7502510e835cdbd3de1519b6c66b51fb2467
+category_theory.preadditive.projective_resolution: No mathlib4#3751 324a7502510e835cdbd3de1519b6c66b51fb2467
 category_theory.preadditive.schur: 'No'
 category_theory.preadditive.single_obj: Yes mathlib4#3030 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.preadditive.yoneda.basic: Yes mathlib4#3603 09f981f72d43749f1fa072deade828d9c1e185bb
