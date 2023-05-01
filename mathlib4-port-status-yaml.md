@@ -3834,6 +3834,13 @@ category_theory.Fintype:
 category_theory.abelian.basic:
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Basic.lean
   mathlib4_pr: 2769
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3752
   ported: true
   source:
     commit: 8c75ef3517d4106e89fe524e6281d0b0545f47fc
@@ -3888,6 +3895,13 @@ category_theory.abelian.non_preadditive:
 category_theory.abelian.opposite:
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Opposite.lean
   mathlib4_pr: 3595
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3752
   ported: true
   source:
     commit: 8c75ef3517d4106e89fe524e6281d0b0545f47fc
@@ -4884,6 +4898,13 @@ category_theory.limits.preserves.filtered:
 category_theory.limits.preserves.finite:
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Finite.lean
   mathlib4_pr: 2648
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3752
   ported: true
   source:
     commit: 024a4231815538ac739f52d08dd20a55da0d6b23
@@ -5595,6 +5616,13 @@ category_theory.preadditive.opposite:
 category_theory.preadditive.projective:
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/Projective.lean
   mathlib4_pr: 3615
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3752
   ported: true
   source:
     commit: f8d8465c3c392a93b9ed226956e26dee00975946
@@ -8262,6 +8290,12 @@ data.mv_polynomial.basic:
   mathlib4_pr: 2861
   mathlib4_sync_prs:
   - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3752
+  - labels:
     - color: f9c109
       name: needs-mathlib-SHA
     - color: D4C5F9
@@ -8327,6 +8361,13 @@ data.mv_polynomial.expand:
 data.mv_polynomial.funext:
   mathlib4_file: Mathlib/Data/MvPolynomial/Funext.lean
   mathlib4_pr: 3225
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3752
   ported: true
   source:
     commit: da01792ca4894d4f3a98d06b6c50455e5ed25da3
@@ -9664,6 +9705,15 @@ data.set.image:
 data.set.intervals.basic:
   mathlib4_file: Mathlib/Data/Set/Intervals/Basic.lean
   mathlib4_pr: 1033
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3753
   ported: true
   source:
     commit: 198161d833f2c01498c39c266b0b3dbe2c7a8c07
@@ -15248,6 +15298,13 @@ topology.category.Top.epi_mono:
 topology.category.Top.limits.basic:
   mathlib4_file: Mathlib/Topology/Category/Top/Limits/Basic.lean
   mathlib4_pr: 3487
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3752
   ported: true
   source:
     commit: 8195826f5c428fc283510bc67303dd4472d78498
