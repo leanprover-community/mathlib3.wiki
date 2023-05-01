@@ -7076,6 +7076,8 @@ data.finset.lattice:
       name: delegated
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 3748
   ported: true
   source:
@@ -11218,6 +11220,8 @@ linear_algebra.basic:
       name: delegated
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 3748
   ported: true
   source:
@@ -11373,6 +11377,8 @@ linear_algebra.finsupp:
       name: delegated
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 3748
   ported: true
   source:
@@ -11472,6 +11478,8 @@ linear_algebra.linear_independent:
       name: delegated
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 3748
   ported: true
   source:
@@ -11790,6 +11798,8 @@ linear_algebra.quotient:
       name: delegated
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 3748
   ported: true
   source:
@@ -13305,6 +13315,8 @@ order.hom.complete_lattice:
       name: delegated
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 3748
   ported: true
   source:
@@ -13319,6 +13331,8 @@ order.hom.lattice:
       name: delegated
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 3748
   ported: true
   source:
@@ -14017,6 +14031,15 @@ ring_theory.ideal.prod:
 ring_theory.ideal.quotient:
   mathlib4_file: Mathlib/RingTheory/Ideal/Quotient.lean
   mathlib4_pr: 2412
+  mathlib4_sync_prs:
+  - labels:
+    - color: bfd4f2
+      name: delegated
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3748
   ported: true
   source:
     commit: e064a7bf82ad94c3c17b5128bbd860d1ec34874e
@@ -15423,6 +15446,8 @@ topology.continuous_on:
       name: delegated
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 3748
   ported: true
   source:
