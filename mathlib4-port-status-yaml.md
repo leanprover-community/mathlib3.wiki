@@ -15275,14 +15275,9 @@ topology.category.Profinite.basic:
 topology.category.Profinite.cofiltered_limit:
   ported: false
 topology.category.Profinite.projective:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Category/Profinite/Projective.lean
   mathlib4_pr: 3746
-  ported: false
+  ported: true
   source:
     commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
     repo: leanprover-community/mathlib
