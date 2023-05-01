@@ -13269,6 +13269,13 @@ order.ideal:
 order.initial_seg:
   mathlib4_file: Mathlib/Order/InitialSeg.lean
   mathlib4_pr: 1012
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3749
   ported: true
   source:
     commit: 1a313d8bba1bad05faba71a4a4e9742ab5bd9efd
