@@ -15124,7 +15124,19 @@ topology.category.Profinite.basic:
 topology.category.Profinite.cofiltered_limit:
   ported: false
 topology.category.Profinite.projective:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Topology/Category/Profinite/Projective.lean
+  mathlib4_pr: 3746
   ported: false
+  source:
+    commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
+    repo: leanprover-community/mathlib
 topology.category.Top.adjunctions:
   mathlib4_file: Mathlib/Topology/Category/Top/Adjunctions.lean
   mathlib4_pr: 3390
