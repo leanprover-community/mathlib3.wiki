@@ -6751,7 +6751,17 @@ data.complex.cardinality:
     commit: 1c4e18434eeb5546b212e830b2b39de6a83c473c
     repo: leanprover-community/mathlib
 data.complex.determinant:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Complex/Determinant.lean
+  mathlib4_pr: 3765
   ported: false
+  source:
+    commit: 65ec59902eb17e4ab7da8d7e3d0bd9774d1b8b99
+    repo: leanprover-community/mathlib
 data.complex.exponential:
   mathlib4_file: Mathlib/Data/Complex/Exponential.lean
   mathlib4_pr: 2785
