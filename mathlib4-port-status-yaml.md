@@ -115,6 +115,15 @@ algebra.algebra.spectrum:
 algebra.algebra.subalgebra.basic:
   mathlib4_file: Mathlib/Algebra/Algebra/Subalgebra/Basic.lean
   mathlib4_pr: 2743
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3770
   ported: true
   source:
     commit: c4658a649d216f57e99621708b09dcb3dcccbd23
@@ -1527,6 +1536,15 @@ algebra.module.projective:
 algebra.module.submodule.basic:
   mathlib4_file: Mathlib/Algebra/Module/Submodule/Basic.lean
   mathlib4_pr: 1888
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3770
   ported: true
   source:
     commit: 155d5519569cecf21f48c534da8b729890e20ce6
@@ -5394,6 +5412,8 @@ category_theory.monoidal.free.coherence:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Free/Coherence.lean
