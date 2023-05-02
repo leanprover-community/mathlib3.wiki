@@ -8110,8 +8110,10 @@ data.matrix.rank:
   comment:
     message: Please wait for mathlib3#18818
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: cc317c
+    name: help-wanted
+  - color: c5c5c5
+    name: please-adopt
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Matrix/Rank.lean
