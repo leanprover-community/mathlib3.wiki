@@ -2150,12 +2150,7 @@ algebra.order.to_interval_mod:
       used to help re-port the file.
 
       '
-  mathlib4_file: Mathlib/Algebra/Order/ToIntervalMod.lean
-  mathlib4_pr: 2148
-  ported: true
-  source:
-    commit: 2196ab363eb097c008d4497125e0dde23fb36db2
-    repo: leanprover-community/mathlib
+  ported: false
 algebra.order.upper_lower:
   mathlib4_file: Mathlib/Algebra/Order/UpperLower.lean
   mathlib4_pr: 2008
@@ -5451,14 +5446,9 @@ category_theory.monoidal.skeleton:
 category_theory.monoidal.subcategory:
   ported: false
 category_theory.monoidal.tor:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Tor.lean
   mathlib4_pr: 3754
-  ported: false
+  ported: true
   source:
     commit: 09f981f72d43749f1fa072deade828d9c1e185bb
     repo: leanprover-community/mathlib

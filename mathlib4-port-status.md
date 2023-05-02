@@ -393,9 +393,8 @@ algebra.order.sub.basic: Yes mathlib4#936 10b4e499f43088dd3bb7b5796184ad5216648a
 algebra.order.sub.canonical: Yes mathlib4#814 62a5626868683c104774de8d85b9855234ac807c
 algebra.order.sub.defs: Yes mathlib4#732 de29c328903507bb7aff506af9135f4bdaf1849c
 algebra.order.sub.with_top: Yes mathlib4#932 afdb4fa3b32d41106a4a09b371ce549ad7958abd
-algebra.order.to_interval_mod: 'Yes mathlib4#2148 2196ab363eb097c008d4497125e0dde23fb36db2
-  Please wait mathlib#17743. Once this is merged, mathlib4#3388 can be used to help
-  re-port the file.
+algebra.order.to_interval_mod: 'No Please wait mathlib#17743. Once this is merged,
+  mathlib4#3388 can be used to help re-port the file.
 
   '
 algebra.order.upper_lower: Yes mathlib4#2008 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
@@ -1071,7 +1070,7 @@ category_theory.monoidal.rigid.functor_category: 'No'
 category_theory.monoidal.rigid.of_equivalence: 'No'
 category_theory.monoidal.skeleton: 'No'
 category_theory.monoidal.subcategory: 'No'
-category_theory.monoidal.tor: No mathlib4#3754 09f981f72d43749f1fa072deade828d9c1e185bb
+category_theory.monoidal.tor: Yes mathlib4#3754 09f981f72d43749f1fa072deade828d9c1e185bb
 category_theory.monoidal.transport: Yes mathlib4#3151 31529827d0f68d1fbd429edc393a928f677f4aba
 category_theory.monoidal.types: 'No'
 category_theory.morphism_property: Yes mathlib4#2909 7f963633766aaa3ebc8253100a5229dd463040c7
