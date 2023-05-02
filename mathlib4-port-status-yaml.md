@@ -5442,10 +5442,10 @@ category_theory.monoidal.subcategory:
   ported: false
 category_theory.monoidal.tor:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Tor.lean
   mathlib4_pr: 3754
   ported: false
@@ -11245,10 +11245,10 @@ linear_algebra.cross_product:
     repo: leanprover-community/mathlib
 linear_algebra.determinant:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Determinant.lean
   mathlib4_pr: 3694
   ported: false
