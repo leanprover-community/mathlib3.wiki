@@ -14806,7 +14806,19 @@ topology.algebra.module.basic:
 topology.algebra.module.character_space:
   ported: false
 topology.algebra.module.determinant:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Topology/Algebra/Module/Determinant.lean
+  mathlib4_pr: 3766
   ported: false
+  source:
+    commit: 4b262b8463002087e407be07080b91d213361e64
+    repo: leanprover-community/mathlib
 topology.algebra.module.finite_dimension:
   ported: false
 topology.algebra.module.linear_pmap:
