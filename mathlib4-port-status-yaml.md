@@ -4434,7 +4434,7 @@ category_theory.functor.flat:
   mathlib4_pr: 3703
   ported: false
   source:
-    commit: 14e80e85cbca5872a329fbfd3d1f3fd64e306934
+    commit: 39478763114722f0ec7613cb2f3f7701f9b86c8d
     repo: leanprover-community/mathlib
 category_theory.functor.fully_faithful:
   mathlib4_file: Mathlib/CategoryTheory/Functor/FullyFaithful.lean
