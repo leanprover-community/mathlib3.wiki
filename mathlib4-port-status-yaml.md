@@ -11368,8 +11368,6 @@ linear_algebra.free_module.determinant:
   labels:
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   - color: 7C619C
     name: eta-experiment
   mathlib4_file: Mathlib/LinearAlgebra/FreeModule/Determinant.lean
