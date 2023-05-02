@@ -611,7 +611,7 @@ analysis.convex.between: 'No'
 analysis.convex.body: Yes mathlib4#3431 858a10cf68fd6c06872950fc58c4dcc68d465591
 analysis.convex.caratheodory: Yes mathlib4#3639 e6fab1dc073396d45da082c644642c4f8bff2264
 analysis.convex.combination: Yes mathlib4#3598 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
-analysis.convex.complex: 'No'
+analysis.convex.complex: No mathlib4#3763 15730e8d0af237a2ebafeb8cfbbcf71f6160c2e9
 analysis.convex.cone.basic: 'No'
 analysis.convex.cone.proper: 'No'
 analysis.convex.contractible: 'No'
@@ -2015,7 +2015,7 @@ linear_algebra.clifford_algebra.star: 'No'
 linear_algebra.coevaluation: 'No'
 linear_algebra.contraction: 'No'
 linear_algebra.cross_product: No mathlib4#3736 91288e351d51b3f0748f0a38faa7613fb0ae2ada
-linear_algebra.determinant: No mathlib4#3694 b1c23399f01266afe392a0d8f71f599a0dad4f7b
+linear_algebra.determinant: Yes mathlib4#3694 b1c23399f01266afe392a0d8f71f599a0dad4f7b
 linear_algebra.dfinsupp: Yes mathlib4#2550 a148d797a1094ab554ad4183a4ad6f130358ef64
 linear_algebra.dimension: Yes mathlib4#3354 47a5f8186becdbc826190ced4312f8199f9db6a5
 linear_algebra.direct_sum.finsupp: Yes mathlib4#3205 9b9d125b7be0930f564a68f1d73ace10cf46064d

@@ -3094,7 +3094,17 @@ analysis.convex.combination:
     commit: 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
     repo: leanprover-community/mathlib
 analysis.convex.complex:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Convex/Complex.lean
+  mathlib4_pr: 3763
   ported: false
+  source:
+    commit: 15730e8d0af237a2ebafeb8cfbbcf71f6160c2e9
+    repo: leanprover-community/mathlib
 analysis.convex.cone.basic:
   ported: false
 analysis.convex.cone.proper:
@@ -11246,14 +11256,9 @@ linear_algebra.cross_product:
     commit: 91288e351d51b3f0748f0a38faa7613fb0ae2ada
     repo: leanprover-community/mathlib
 linear_algebra.determinant:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Determinant.lean
   mathlib4_pr: 3694
-  ported: false
+  ported: true
   source:
     commit: b1c23399f01266afe392a0d8f71f599a0dad4f7b
     repo: leanprover-community/mathlib
