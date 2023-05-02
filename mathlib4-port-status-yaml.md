@@ -4122,11 +4122,9 @@ category_theory.category.Cat.limit:
     repo: leanprover-community/mathlib
 category_theory.category.Groupoid:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
-  mathlib4_file: Mathlib/CategoryTheory/Category/Groupoid.lean
+  mathlib4_file: Mathlib/CategoryTheory/Category/Grpd.lean
   mathlib4_pr: 3761
   ported: false
   source:
