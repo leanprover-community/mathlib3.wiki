@@ -4467,14 +4467,9 @@ category_theory.functor.inv_isos:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
 category_theory.functor.left_derived:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Functor/LeftDerived.lean
-  mathlib4_pr: 3754
-  ported: false
+  mathlib4_pr: 3751
+  ported: true
   source:
     commit: 13ff898b0eee75d3cc75d1c06a491720eaaf911d
     repo: leanprover-community/mathlib
@@ -5449,8 +5444,8 @@ category_theory.monoidal.subcategory:
   ported: false
 category_theory.monoidal.tor:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Tor.lean
@@ -5763,14 +5758,9 @@ category_theory.sites.grothendieck:
 category_theory.sites.induced_topology:
   ported: false
 category_theory.sites.left_exact:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Sites/LeftExact.lean
   mathlib4_pr: 3706
-  ported: false
+  ported: true
   source:
     commit: 59382264386afdbaf1727e617f5fdda511992eb9
     repo: leanprover-community/mathlib
