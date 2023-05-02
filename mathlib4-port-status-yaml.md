@@ -11366,6 +11366,8 @@ linear_algebra.free_module.basic:
     repo: leanprover-community/mathlib
 linear_algebra.free_module.determinant:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   - color: 7C619C
