@@ -14820,14 +14820,9 @@ topology.algebra.module.basic:
 topology.algebra.module.character_space:
   ported: false
 topology.algebra.module.determinant:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Algebra/Module/Determinant.lean
   mathlib4_pr: 3766
-  ported: false
+  ported: true
   source:
     commit: 4b262b8463002087e407be07080b91d213361e64
     repo: leanprover-community/mathlib

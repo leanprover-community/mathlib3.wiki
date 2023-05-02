@@ -2762,7 +2762,7 @@ topology.algebra.infinite_sum.ring: Yes mathlib4#2640 9a59dcb7a2d06bf55da57b9030
 topology.algebra.localization: Yes mathlib4#2802 9a59dcb7a2d06bf55da57b9030169219980660cd
 topology.algebra.module.basic: Yes mathlib4#2983 f430769b562e0cedef59ee1ed968d67e0e0c86ba
 topology.algebra.module.character_space: 'No'
-topology.algebra.module.determinant: No mathlib4#3766 4b262b8463002087e407be07080b91d213361e64
+topology.algebra.module.determinant: Yes mathlib4#3766 4b262b8463002087e407be07080b91d213361e64
 topology.algebra.module.finite_dimension: 'No'
 topology.algebra.module.linear_pmap: Yes mathlib4#3297 f2ce6086713c78a7f880485f7917ea547a215982
 topology.algebra.module.locally_convex: No mathlib4#3637 f2ce6086713c78a7f880485f7917ea547a215982
