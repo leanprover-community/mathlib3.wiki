@@ -3097,6 +3097,8 @@ analysis.convex.complex:
   ported: false
 analysis.convex.cone.basic:
   ported: false
+analysis.convex.cone.proper:
+  ported: false
 analysis.convex.contractible:
   ported: false
 analysis.convex.exposed:
@@ -3927,20 +3929,6 @@ category_theory.action:
   ported: true
   source:
     commit: aa812bd12a4dbbd2c129b38205f222df282df26d
-    repo: leanprover-community/mathlib
-category_theory.additive.basic:
-  labels:
-  - color: 1d76db
-    name: blocked-by-core-PR
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
-  mathlib4_file: Mathlib/CategoryTheory/Additive/Basic.lean
-  mathlib4_pr: 2797
-  ported: false
-  source:
-    commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
     repo: leanprover-community/mathlib
 category_theory.adhesive:
   ported: false
@@ -5339,7 +5327,7 @@ category_theory.monoidal.End:
   source:
     commit: 85075bccb68ab7fa49fb05db816233fb790e4fe9
     repo: leanprover-community/mathlib
-category_theory.monoidal.Mod:
+category_theory.monoidal.Mod_:
   ported: false
 category_theory.monoidal.Mon_:
   ported: false

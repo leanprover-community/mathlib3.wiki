@@ -613,6 +613,7 @@ analysis.convex.caratheodory: Yes mathlib4#3639 e6fab1dc073396d45da082c644642c4f
 analysis.convex.combination: Yes mathlib4#3598 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
 analysis.convex.complex: 'No'
 analysis.convex.cone.basic: 'No'
+analysis.convex.cone.proper: 'No'
 analysis.convex.contractible: 'No'
 analysis.convex.exposed: Yes mathlib4#3453 48024901a8e2a462363650c50d62248a77cbcab3
 analysis.convex.extrema: Yes mathlib4#3375 f2ce6086713c78a7f880485f7917ea547a215982
@@ -824,7 +825,6 @@ category_theory.abelian.right_derived: 'No'
 category_theory.abelian.subobject: Yes mathlib4#3607 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.abelian.transfer: Yes mathlib4#3424 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.action: Yes mathlib4#3657 aa812bd12a4dbbd2c129b38205f222df282df26d
-category_theory.additive.basic: No mathlib4#2797 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.adhesive: 'No'
 category_theory.adjunction.adjoint_functor_theorems: Yes mathlib4#3628 361aa777b4d262212c31d7c4a245ccb23645c156
 category_theory.adjunction.basic: Yes mathlib4#2198 d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
@@ -1042,7 +1042,7 @@ category_theory.monad.types: Yes mathlib4#3504 7c77279eec0b350e1e15ebda7cc4f74ee
 category_theory.monoidal.Bimod: 'No'
 category_theory.monoidal.CommMon_: 'No'
 category_theory.monoidal.End: Yes mathlib4#2759 85075bccb68ab7fa49fb05db816233fb790e4fe9
-category_theory.monoidal.Mod: 'No'
+category_theory.monoidal.Mod_: 'No'
 category_theory.monoidal.Mon_: 'No'
 category_theory.monoidal.braided: 'No'
 category_theory.monoidal.category: Yes mathlib4#2318 32253a1a1071173b33dc7d6a218cf722c6feb514
