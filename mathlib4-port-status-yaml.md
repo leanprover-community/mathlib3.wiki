@@ -6743,10 +6743,10 @@ data.complex.exponential_bounds:
   ported: false
 data.complex.module:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Complex/Module.lean
   mathlib4_pr: 3737
   ported: false
