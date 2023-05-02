@@ -11237,6 +11237,8 @@ linear_algebra.cross_product:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   - color: 7C619C
     name: eta-experiment
   mathlib4_file: Mathlib/LinearAlgebra/CrossProduct.lean
