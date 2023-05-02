@@ -567,8 +567,8 @@ algebra.char_zero.quotient:
     repo: leanprover-community/mathlib
 algebra.continued_fractions.basic:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/ContinuedFractions/Basic.lean
