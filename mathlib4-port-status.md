@@ -393,9 +393,8 @@ algebra.order.sub.basic: Yes mathlib4#936 10b4e499f43088dd3bb7b5796184ad5216648a
 algebra.order.sub.canonical: Yes mathlib4#814 62a5626868683c104774de8d85b9855234ac807c
 algebra.order.sub.defs: Yes mathlib4#732 de29c328903507bb7aff506af9135f4bdaf1849c
 algebra.order.sub.with_top: Yes mathlib4#932 afdb4fa3b32d41106a4a09b371ce549ad7958abd
-algebra.order.to_interval_mod: 'No mathlib4#2148 814d76e2247d5ba8bc024843552da1278bfe9e5c
-  Please wait mathlib#17743. Once this is merged, mathlib4#3388 can be used to help
-  re-port the file.
+algebra.order.to_interval_mod: 'No Please wait mathlib#17743. Once this is merged,
+  mathlib4#3388 can be used to help re-port the file.
 
   '
 algebra.order.upper_lower: Yes mathlib4#2008 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
@@ -1051,7 +1050,7 @@ category_theory.monoidal.coherence: 'No'
 category_theory.monoidal.coherence_lemmas: 'No'
 category_theory.monoidal.discrete: Yes mathlib4#3038 8a0e71287eb4c80e87f72e8c174835f360a6ddd9
 category_theory.monoidal.free.basic: No mathlib4#2808 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
-category_theory.monoidal.free.coherence: 'No'
+category_theory.monoidal.free.coherence: No mathlib4#3769 f187f1074fa1857c94589cc653c786cadc4c35ff
 category_theory.monoidal.functor: Yes mathlib4#2445 3d7987cda72abc473c7cdbbb075170e9ac620042
 category_theory.monoidal.functor_category: 'No'
 category_theory.monoidal.functorial: Yes mathlib4#2504 73dd4b5411ec8fafb18a9d77c9c826907730af80
