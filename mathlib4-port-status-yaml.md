@@ -14819,10 +14819,10 @@ topology.algebra.module.character_space:
   ported: false
 topology.algebra.module.determinant:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Algebra/Module/Determinant.lean
   mathlib4_pr: 3766
   ported: false
