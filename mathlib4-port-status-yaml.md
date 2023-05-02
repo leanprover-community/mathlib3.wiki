@@ -4104,7 +4104,17 @@ category_theory.category.Cat.limit:
     commit: 1995c7bbdbb0adb1b6d5acdc654f6cf46ed96cfa
     repo: leanprover-community/mathlib
 category_theory.category.Groupoid:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Category/Groupoid.lean
+  mathlib4_pr: 3761
   ported: false
+  source:
+    commit: c9c9fa15fec7ca18e9ec97306fb8764bfe988a7e
+    repo: leanprover-community/mathlib
 category_theory.category.Kleisli:
   mathlib4_file: Mathlib/CategoryTheory/Category/KleisliCat.lean
   mathlib4_pr: 843
