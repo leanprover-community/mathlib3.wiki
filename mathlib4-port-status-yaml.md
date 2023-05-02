@@ -3782,7 +3782,17 @@ analysis.special_functions.trigonometric.basic:
 analysis.special_functions.trigonometric.bounds:
   ported: false
 analysis.special_functions.trigonometric.chebyshev:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Chebyshev.lean
+  mathlib4_pr: 3764
   ported: false
+  source:
+    commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
+    repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.complex:
   ported: false
 analysis.special_functions.trigonometric.complex_deriv:
