@@ -8109,7 +8109,17 @@ data.matrix.pequiv:
 data.matrix.rank:
   comment:
     message: Please wait for mathlib3#18818
+  labels:
+  - color: f9d0c4
+    name: awaiting-author
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Matrix/Rank.lean
+  mathlib4_pr: 3762
   ported: false
+  source:
+    commit: 17219820a8aa8abe85adf5dfde19af1dd1bd8ae7
+    repo: leanprover-community/mathlib
 data.matrix.reflection:
   mathlib4_file: Mathlib/Data/Matrix/Reflection.lean
   mathlib4_pr: 3551
