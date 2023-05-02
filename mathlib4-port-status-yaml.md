@@ -3101,6 +3101,8 @@ analysis.convex.complex:
     commit: 15730e8d0af237a2ebafeb8cfbbcf71f6160c2e9
     repo: leanprover-community/mathlib
 analysis.convex.cone.basic:
+  comment:
+    message: Please wait for mathlib3#16266
   ported: false
 analysis.convex.cone.proper:
   ported: false

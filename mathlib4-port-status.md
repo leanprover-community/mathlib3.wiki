@@ -611,7 +611,7 @@ analysis.convex.body: Yes mathlib4#3431 858a10cf68fd6c06872950fc58c4dcc68d465591
 analysis.convex.caratheodory: Yes mathlib4#3639 e6fab1dc073396d45da082c644642c4f8bff2264
 analysis.convex.combination: Yes mathlib4#3598 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
 analysis.convex.complex: No mathlib4#3763 15730e8d0af237a2ebafeb8cfbbcf71f6160c2e9
-analysis.convex.cone.basic: 'No'
+analysis.convex.cone.basic: No Please wait for mathlib3#16266
 analysis.convex.cone.proper: 'No'
 analysis.convex.contractible: 'No'
 analysis.convex.exposed: Yes mathlib4#3453 48024901a8e2a462363650c50d62248a77cbcab3
