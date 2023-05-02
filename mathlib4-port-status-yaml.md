@@ -8120,8 +8120,8 @@ data.matrix.rank:
   comment:
     message: Please wait for mathlib3#18818
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: c5c5c5
     name: please-adopt
   - color: 006B75
