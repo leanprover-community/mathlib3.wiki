@@ -11363,7 +11363,19 @@ linear_algebra.free_module.basic:
     commit: 4e7e7009099d4a88a750de710909b95487bf0124
     repo: leanprover-community/mathlib
 linear_algebra.free_module.determinant:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  - color: 7C619C
+    name: eta-experiment
+  mathlib4_file: Mathlib/LinearAlgebra/FreeModule/Determinant.lean
+  mathlib4_pr: 3767
   ported: false
+  source:
+    commit: 31c458dc7baf3de906b95d9c5c968b6a4d75fee1
+    repo: leanprover-community/mathlib
 linear_algebra.free_module.finite.basic:
   mathlib4_file: Mathlib/LinearAlgebra/FreeModule/Finite/Basic.lean
   mathlib4_pr: 3364

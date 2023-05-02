@@ -2030,7 +2030,7 @@ linear_algebra.finsupp: Yes mathlib4#2277 9d684a893c52e1d6692a504a118bfccbae04fe
 linear_algebra.finsupp_vector_space: Yes mathlib4#3294 59628387770d82eb6f6dd7b7107308aa2509ec95
 linear_algebra.free_algebra: Yes mathlib4#3385 039a089d2a4b93c761b234f3e5f5aeb752bac60f
 linear_algebra.free_module.basic: Yes mathlib4#3317 4e7e7009099d4a88a750de710909b95487bf0124
-linear_algebra.free_module.determinant: 'No'
+linear_algebra.free_module.determinant: No mathlib4#3767 31c458dc7baf3de906b95d9c5c968b6a4d75fee1
 linear_algebra.free_module.finite.basic: Yes mathlib4#3364 59628387770d82eb6f6dd7b7107308aa2509ec95
 linear_algebra.free_module.finite.matrix: Yes mathlib4#3690 b1c23399f01266afe392a0d8f71f599a0dad4f7b
 linear_algebra.free_module.finite.rank: Yes mathlib4#3455 e95e4f92c8f8da3c7f693c3ec948bcf9b6683f51
