@@ -8132,8 +8132,6 @@ data.matrix.rank:
   labels:
   - color: ffee44
     name: awaiting-review
-  - color: c5c5c5
-    name: please-adopt
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Matrix/Rank.lean
