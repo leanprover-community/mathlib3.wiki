@@ -14042,12 +14042,8 @@ ring_theory.localization.integral:
   ported: false
 ring_theory.localization.inv_submonoid:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/Localization/InvSubmonoid.lean
   mathlib4_pr: 3384
   ported: false
