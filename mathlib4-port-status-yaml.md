@@ -57,6 +57,13 @@ algebra.add_torsor:
 algebra.algebra.basic:
   mathlib4_file: Mathlib/Algebra/Algebra/Basic.lean
   mathlib4_pr: 2244
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3778
   ported: true
   source:
     commit: 2651125b48fc5c170ab1111afd0817c903b1fc6c
@@ -6793,6 +6800,13 @@ data.complex.exponential_bounds:
 data.complex.module:
   mathlib4_file: Mathlib/Data/Complex/Module.lean
   mathlib4_pr: 3737
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3778
   ported: true
   source:
     commit: c7bce2818663f456335892ddbdd1809f111a5b72
@@ -11697,7 +11711,17 @@ linear_algebra.multilinear.tensor_product:
     commit: ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
     repo: leanprover-community/mathlib
 linear_algebra.orientation:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/Orientation.lean
+  mathlib4_pr: 3777
   ported: false
+  source:
+    commit: ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
+    repo: leanprover-community/mathlib
 linear_algebra.pi:
   mathlib4_file: Mathlib/LinearAlgebra/Pi.lean
   mathlib4_pr: 2250
