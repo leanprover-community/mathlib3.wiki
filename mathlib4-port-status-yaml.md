@@ -11132,6 +11132,8 @@ linear_algebra.affine_space.combination:
     repo: leanprover-community/mathlib
 linear_algebra.affine_space.finite_dimensional:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/FiniteDimensional.lean
