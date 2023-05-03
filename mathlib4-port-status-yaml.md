@@ -3751,6 +3751,8 @@ analysis.special_functions.gamma:
   ported: false
 analysis.special_functions.gaussian:
   ported: false
+analysis.special_functions.improper_integrals:
+  ported: false
 analysis.special_functions.integrals:
   ported: false
 analysis.special_functions.japanese_bracket:
@@ -11130,8 +11132,6 @@ linear_algebra.affine_space.combination:
     repo: leanprover-community/mathlib
 linear_algebra.affine_space.finite_dimensional:
   labels:
-  - color: cc317c
-    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/FiniteDimensional.lean
@@ -11149,10 +11149,10 @@ linear_algebra.affine_space.independent:
     repo: leanprover-community/mathlib
 linear_algebra.affine_space.matrix:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   - color: 7C619C
     name: eta-experiment
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/Matrix.lean
@@ -11276,8 +11276,6 @@ linear_algebra.cross_product:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   - color: 7C619C
     name: eta-experiment
   mathlib4_file: Mathlib/LinearAlgebra/CrossProduct.lean
