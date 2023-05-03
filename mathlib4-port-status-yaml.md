@@ -128,8 +128,6 @@ algebra.algebra.subalgebra.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3770
   ported: true
   source:
@@ -1549,8 +1547,6 @@ algebra.module.submodule.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3770
   ported: true
   source:
