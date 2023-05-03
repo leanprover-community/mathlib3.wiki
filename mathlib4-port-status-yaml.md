@@ -598,7 +598,19 @@ algebra.continued_fractions.convergents_equiv:
 algebra.continued_fractions.terminated_stable:
   ported: false
 algebra.continued_fractions.translations:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Algebra/ContinuedFractions/Translations.lean
+  mathlib4_pr: 3783
   ported: false
+  source:
+    commit: a7e36e48519ab281320c4d192da6a7b348ce40ad
+    repo: leanprover-community/mathlib
 algebra.covariant_and_contravariant:
   mathlib4_file: Mathlib/Algebra/CovariantAndContravariant.lean
   mathlib4_pr: 467
