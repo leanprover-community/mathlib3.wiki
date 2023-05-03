@@ -57,16 +57,9 @@ algebra.add_torsor:
 algebra.algebra.basic:
   mathlib4_file: Mathlib/Algebra/Algebra/Basic.lean
   mathlib4_pr: 2244
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3778
   ported: true
   source:
-    commit: 2651125b48fc5c170ab1111afd0817c903b1fc6c
+    commit: 36b8aa61ea7c05727161f96a0532897bd72aedab
     repo: leanprover-community/mathlib
 algebra.algebra.bilinear:
   mathlib4_file: Mathlib/Algebra/Algebra/Bilinear.lean
@@ -6806,13 +6799,6 @@ data.complex.exponential_bounds:
 data.complex.module:
   mathlib4_file: Mathlib/Data/Complex/Module.lean
   mathlib4_pr: 3737
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3778
   ported: true
   source:
     commit: c7bce2818663f456335892ddbdd1809f111a5b72
