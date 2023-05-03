@@ -2559,7 +2559,8 @@ ring_theory.dedekind_domain.integral_closure: 'No'
 ring_theory.dedekind_domain.pid: 'No'
 ring_theory.dedekind_domain.selmer_group: 'No'
 ring_theory.derivation: 'No'
-ring_theory.discrete_valuation_ring: 'No'
+ring_theory.discrete_valuation_ring.basic: 'No'
+ring_theory.discrete_valuation_ring.tfae: 'No'
 ring_theory.discriminant: 'No'
 ring_theory.eisenstein_criterion: Yes mathlib4#3283 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 ring_theory.etale: 'No'
@@ -2684,7 +2685,6 @@ ring_theory.valuation.integers: Yes mathlib4#2966 7b7da89322fe46a16bf03eeb345b0a
 ring_theory.valuation.integral: 'No'
 ring_theory.valuation.quotient: Yes mathlib4#3322 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 ring_theory.valuation.ramification_group: 'No'
-ring_theory.valuation.tfae: 'No'
 ring_theory.valuation.valuation_ring: 'No'
 ring_theory.valuation.valuation_subring: 'No'
 ring_theory.witt_vector.basic: 'No'

@@ -4440,10 +4440,8 @@ category_theory.functor.epi_mono:
     repo: leanprover-community/mathlib
 category_theory.functor.flat:
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Functor/Flat.lean
@@ -5390,8 +5388,6 @@ category_theory.monoidal.free.coherence:
   labels:
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Free/Coherence.lean
   mathlib4_pr: 3769
   ported: false
@@ -13820,7 +13816,9 @@ ring_theory.dedekind_domain.selmer_group:
   ported: false
 ring_theory.derivation:
   ported: false
-ring_theory.discrete_valuation_ring:
+ring_theory.discrete_valuation_ring.basic:
+  ported: false
+ring_theory.discrete_valuation_ring.tfae:
   ported: false
 ring_theory.discriminant:
   ported: false
@@ -14422,8 +14420,6 @@ ring_theory.valuation.quotient:
     commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
     repo: leanprover-community/mathlib
 ring_theory.valuation.ramification_group:
-  ported: false
-ring_theory.valuation.tfae:
   ported: false
 ring_theory.valuation.valuation_ring:
   ported: false
