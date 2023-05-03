@@ -11149,10 +11149,10 @@ linear_algebra.affine_space.independent:
     repo: leanprover-community/mathlib
 linear_algebra.affine_space.matrix:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: 7C619C
+    name: eta-experiment
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/Matrix.lean
   mathlib4_pr: 3775
   ported: false
