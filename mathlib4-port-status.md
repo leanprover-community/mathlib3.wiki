@@ -141,7 +141,7 @@ algebra.char_zero.defs: Yes mathlib4#661 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777
 algebra.char_zero.infinite: Yes mathlib4#1694 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 algebra.char_zero.lemmas: Yes mathlib4#1164 acee671f47b8e7972a1eb6f4eed74b4b3abce829
 algebra.char_zero.quotient: Yes mathlib4#2022 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
-algebra.continued_fractions.basic: 'No'
+algebra.continued_fractions.basic: Yes mathlib4#3379 a7e36e48519ab281320c4d192da6a7b348ce40ad
 algebra.continued_fractions.computation.approximation_corollaries: 'No'
 algebra.continued_fractions.computation.approximations: 'No'
 algebra.continued_fractions.computation.basic: 'No'
@@ -1050,7 +1050,7 @@ category_theory.monoidal.center: 'No'
 category_theory.monoidal.coherence: 'No'
 category_theory.monoidal.coherence_lemmas: 'No'
 category_theory.monoidal.discrete: Yes mathlib4#3038 8a0e71287eb4c80e87f72e8c174835f360a6ddd9
-category_theory.monoidal.free.basic: No mathlib4#3769 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
+category_theory.monoidal.free.basic: Yes mathlib4#2808 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
 category_theory.monoidal.free.coherence: No mathlib4#3769 f187f1074fa1857c94589cc653c786cadc4c35ff
 category_theory.monoidal.functor: Yes mathlib4#2445 3d7987cda72abc473c7cdbbb075170e9ac620042
 category_theory.monoidal.functor_category: 'No'
@@ -1984,7 +1984,7 @@ linear_algebra.affine_space.affine_subspace: Yes mathlib4#2923 e96bdfbd1e8c98a09
 linear_algebra.affine_space.basic: Yes mathlib4#2165 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 linear_algebra.affine_space.basis: Yes mathlib4#3578 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
 linear_algebra.affine_space.combination: Yes mathlib4#3051 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
-linear_algebra.affine_space.finite_dimensional: 'No'
+linear_algebra.affine_space.finite_dimensional: Yes mathlib4#3670 67e606eaea14c7854bdc556bd53d98aefdf76ec0
 linear_algebra.affine_space.independent: Yes mathlib4#3341 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
 linear_algebra.affine_space.matrix: Yes mathlib4#3775 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
 linear_algebra.affine_space.midpoint: Yes mathlib4#2866 2196ab363eb097c008d4497125e0dde23fb36db2
@@ -2609,7 +2609,7 @@ ring_theory.localization.fraction_ring: Yes mathlib4#2763 831c494092374cfe9f5059
 ring_theory.localization.ideal: Yes mathlib4#3452 e7f0ddbf65bd7181a85edb74b64bdc35ba4bdc74
 ring_theory.localization.integer: Yes mathlib4#2875 9556784a5b84697562e9c6acb40500d4a82e675a
 ring_theory.localization.integral: 'No'
-ring_theory.localization.inv_submonoid: 'No'
+ring_theory.localization.inv_submonoid: Yes mathlib4#3384 6e7ca692c98bbf8a64868f61a67fb9c33b10770d
 ring_theory.localization.localization_localization: 'No'
 ring_theory.localization.module: Yes mathlib4#3129 2e59a6de168f95d16b16d217b808a36290398c0a
 ring_theory.localization.norm: 'No'

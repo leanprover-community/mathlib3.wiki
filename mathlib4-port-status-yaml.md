@@ -573,7 +573,12 @@ algebra.char_zero.quotient:
     commit: d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
     repo: leanprover-community/mathlib
 algebra.continued_fractions.basic:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/ContinuedFractions/Basic.lean
+  mathlib4_pr: 3379
+  ported: true
+  source:
+    commit: a7e36e48519ab281320c4d192da6a7b348ce40ad
+    repo: leanprover-community/mathlib
 algebra.continued_fractions.computation.approximation_corollaries:
   ported: false
 algebra.continued_fractions.computation.approximations:
@@ -5375,12 +5380,9 @@ category_theory.monoidal.discrete:
     commit: 8a0e71287eb4c80e87f72e8c174835f360a6ddd9
     repo: leanprover-community/mathlib
 category_theory.monoidal.free.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Free/Basic.lean
-  mathlib4_pr: 3769
-  ported: false
+  mathlib4_pr: 2808
+  ported: true
   source:
     commit: 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
     repo: leanprover-community/mathlib
@@ -11128,7 +11130,12 @@ linear_algebra.affine_space.combination:
     commit: 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
     repo: leanprover-community/mathlib
 linear_algebra.affine_space.finite_dimensional:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/FiniteDimensional.lean
+  mathlib4_pr: 3670
+  ported: true
+  source:
+    commit: 67e606eaea14c7854bdc556bd53d98aefdf76ec0
+    repo: leanprover-community/mathlib
 linear_algebra.affine_space.independent:
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/Independent.lean
   mathlib4_pr: 3341
@@ -14043,7 +14050,12 @@ ring_theory.localization.integer:
 ring_theory.localization.integral:
   ported: false
 ring_theory.localization.inv_submonoid:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Localization/InvSubmonoid.lean
+  mathlib4_pr: 3384
+  ported: true
+  source:
+    commit: 6e7ca692c98bbf8a64868f61a67fb9c33b10770d
+    repo: leanprover-community/mathlib
 ring_theory.localization.localization_localization:
   ported: false
 ring_theory.localization.module:
