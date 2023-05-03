@@ -5390,6 +5390,8 @@ category_theory.monoidal.free.coherence:
   labels:
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Free/Coherence.lean
   mathlib4_pr: 3769
   ported: false
