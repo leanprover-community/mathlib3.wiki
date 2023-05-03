@@ -574,10 +574,10 @@ algebra.char_zero.quotient:
     repo: leanprover-community/mathlib
 algebra.continued_fractions.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/ContinuedFractions/Basic.lean
   mathlib4_pr: 3379
   ported: false
@@ -14068,10 +14068,10 @@ ring_theory.localization.integral:
   ported: false
 ring_theory.localization.inv_submonoid:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   - color: 7C619C
     name: eta-experiment
   mathlib4_file: Mathlib/RingTheory/Localization/InvSubmonoid.lean
