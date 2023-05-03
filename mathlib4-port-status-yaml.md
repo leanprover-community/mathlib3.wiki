@@ -12412,10 +12412,12 @@ measure_theory.measure.open_pos:
   ported: false
 measure_theory.measure.outer_measure:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Measure/OuterMeasure.lean
   mathlib4_pr: 3674
   ported: false
