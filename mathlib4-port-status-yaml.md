@@ -2247,7 +2247,12 @@ algebra.quandle:
     commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
     repo: leanprover-community/mathlib
 algebra.quaternion:
+  mathlib4_file: Mathlib/Algebra/Quaternion.lean
+  mathlib4_pr: 3776
   ported: false
+  source:
+    commit: cf7a7252c1989efe5800e0b3cdfeb4228ac6b40e
+    repo: leanprover-community/mathlib
 algebra.quaternion_basis:
   ported: false
 algebra.quotient:
