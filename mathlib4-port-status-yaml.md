@@ -59,8 +59,8 @@ algebra.algebra.basic:
   mathlib4_pr: 2244
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3778
@@ -6802,8 +6802,8 @@ data.complex.module:
   mathlib4_pr: 3737
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3778
@@ -12416,8 +12416,6 @@ measure_theory.measure.outer_measure:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Measure/OuterMeasure.lean
   mathlib4_pr: 3674
   ported: false
