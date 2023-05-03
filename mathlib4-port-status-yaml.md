@@ -5386,6 +5386,8 @@ category_theory.monoidal.free.basic:
     repo: leanprover-community/mathlib
 category_theory.monoidal.free.coherence:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Free/Coherence.lean
