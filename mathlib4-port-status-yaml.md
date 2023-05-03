@@ -12303,8 +12303,6 @@ measure_theory.measure.ae_disjoint:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Measure/AEDisjoint.lean
   mathlib4_pr: 3351
   ported: false
@@ -12363,8 +12361,6 @@ measure_theory.measure.measure_space_def:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Measure/MeasureSpaceDef.lean
   mathlib4_pr: 3351
   ported: false
