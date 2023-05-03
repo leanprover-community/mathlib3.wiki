@@ -3107,14 +3107,9 @@ analysis.convex.combination:
     commit: 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
     repo: leanprover-community/mathlib
 analysis.convex.complex:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Convex/Complex.lean
   mathlib4_pr: 3763
-  ported: false
+  ported: true
   source:
     commit: 15730e8d0af237a2ebafeb8cfbbcf71f6160c2e9
     repo: leanprover-community/mathlib
@@ -3802,14 +3797,9 @@ analysis.special_functions.trigonometric.basic:
 analysis.special_functions.trigonometric.bounds:
   ported: false
 analysis.special_functions.trigonometric.chebyshev:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Chebyshev.lean
   mathlib4_pr: 3764
-  ported: false
+  ported: true
   source:
     commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
     repo: leanprover-community/mathlib
@@ -4139,14 +4129,9 @@ category_theory.category.Cat.limit:
     commit: 1995c7bbdbb0adb1b6d5acdc654f6cf46ed96cfa
     repo: leanprover-community/mathlib
 category_theory.category.Groupoid:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Category/Grpd.lean
   mathlib4_pr: 3761
-  ported: false
+  ported: true
   source:
     commit: c9c9fa15fec7ca18e9ec97306fb8764bfe988a7e
     repo: leanprover-community/mathlib
@@ -6785,14 +6770,9 @@ data.complex.cardinality:
     commit: 1c4e18434eeb5546b212e830b2b39de6a83c473c
     repo: leanprover-community/mathlib
 data.complex.determinant:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Complex/Determinant.lean
   mathlib4_pr: 3765
-  ported: false
+  ported: true
   source:
     commit: 65ec59902eb17e4ab7da8d7e3d0bd9774d1b8b99
     repo: leanprover-community/mathlib
@@ -8163,14 +8143,9 @@ data.matrix.pequiv:
 data.matrix.rank:
   comment:
     message: Please wait for mathlib3#18818
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Matrix/Rank.lean
   mathlib4_pr: 3762
-  ported: false
+  ported: true
   source:
     commit: 17219820a8aa8abe85adf5dfde19af1dd1bd8ae7
     repo: leanprover-community/mathlib
@@ -11397,14 +11372,9 @@ linear_algebra.free_module.basic:
     commit: 4e7e7009099d4a88a750de710909b95487bf0124
     repo: leanprover-community/mathlib
 linear_algebra.free_module.determinant:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/FreeModule/Determinant.lean
   mathlib4_pr: 3767
-  ported: false
+  ported: true
   source:
     commit: 31c458dc7baf3de906b95d9c5c968b6a4d75fee1
     repo: leanprover-community/mathlib
@@ -13327,16 +13297,9 @@ order.ideal:
 order.initial_seg:
   mathlib4_file: Mathlib/Order/InitialSeg.lean
   mathlib4_pr: 1012
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3749
   ported: true
   source:
-    commit: 1a313d8bba1bad05faba71a4a4e9742ab5bd9efd
+    commit: 730c6d4cab72b9d84fcfb9e95e8796e9cd8f40ba
     repo: leanprover-community/mathlib
 order.interval:
   labels:

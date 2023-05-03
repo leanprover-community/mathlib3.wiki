@@ -610,7 +610,7 @@ analysis.convex.between: 'No'
 analysis.convex.body: Yes mathlib4#3431 858a10cf68fd6c06872950fc58c4dcc68d465591
 analysis.convex.caratheodory: Yes mathlib4#3639 e6fab1dc073396d45da082c644642c4f8bff2264
 analysis.convex.combination: Yes mathlib4#3598 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
-analysis.convex.complex: No mathlib4#3763 15730e8d0af237a2ebafeb8cfbbcf71f6160c2e9
+analysis.convex.complex: Yes mathlib4#3763 15730e8d0af237a2ebafeb8cfbbcf71f6160c2e9
 analysis.convex.cone.basic: No Please wait for mathlib3#16266
 analysis.convex.cone.proper: 'No'
 analysis.convex.contractible: 'No'
@@ -790,7 +790,7 @@ analysis.special_functions.trigonometric.arctan: 'No'
 analysis.special_functions.trigonometric.arctan_deriv: 'No'
 analysis.special_functions.trigonometric.basic: 'No'
 analysis.special_functions.trigonometric.bounds: 'No'
-analysis.special_functions.trigonometric.chebyshev: No mathlib4#3764 2c1d8ca2812b64f88992a5294ea3dba144755cd1
+analysis.special_functions.trigonometric.chebyshev: Yes mathlib4#3764 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.special_functions.trigonometric.complex: 'No'
 analysis.special_functions.trigonometric.complex_deriv: 'No'
 analysis.special_functions.trigonometric.deriv: 'No'
@@ -853,7 +853,7 @@ category_theory.bicategory.strict: Yes mathlib4#2218 dc6c365e751e34d100e80fe6e31
 category_theory.category.Bipointed: Yes mathlib4#2931 c8ab806ef73c20cab1d87b5157e43a82c205f28e
 category_theory.category.Cat: Yes mathlib4#2375 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
 category_theory.category.Cat.limit: Yes mathlib4#2834 1995c7bbdbb0adb1b6d5acdc654f6cf46ed96cfa
-category_theory.category.Groupoid: No mathlib4#3761 c9c9fa15fec7ca18e9ec97306fb8764bfe988a7e
+category_theory.category.Groupoid: Yes mathlib4#3761 c9c9fa15fec7ca18e9ec97306fb8764bfe988a7e
 category_theory.category.Kleisli: Yes mathlib4#843 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 category_theory.category.PartialFun: 'No'
 category_theory.category.Pointed: Yes mathlib4#2864 c8ab806ef73c20cab1d87b5157e43a82c205f28e
@@ -1281,7 +1281,7 @@ data.bundle: Yes mathlib4#1288 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
 data.char: Yes _ c4658a649d216f57e99621708b09dcb3dcccbd23
 data.complex.basic: Yes mathlib4#2718 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 data.complex.cardinality: Yes mathlib4#3506 1c4e18434eeb5546b212e830b2b39de6a83c473c
-data.complex.determinant: No mathlib4#3765 65ec59902eb17e4ab7da8d7e3d0bd9774d1b8b99
+data.complex.determinant: Yes mathlib4#3765 65ec59902eb17e4ab7da8d7e3d0bd9774d1b8b99
 data.complex.exponential: Yes mathlib4#2785 372edc36e5d2caafdd135769e0136b5a59186834
 data.complex.exponential_bounds: 'No'
 data.complex.module: Yes mathlib4#3737 c7bce2818663f456335892ddbdd1809f111a5b72
@@ -1482,7 +1482,7 @@ data.matrix.kronecker: 'No'
 data.matrix.notation: Yes mathlib4#3427 3e068ece210655b7b9a9477c3aff38a492400aa1 Needs
   the ToLevel construction in mathlib4#3215
 data.matrix.pequiv: Yes mathlib4#3234 3e068ece210655b7b9a9477c3aff38a492400aa1
-data.matrix.rank: No mathlib4#3762 17219820a8aa8abe85adf5dfde19af1dd1bd8ae7 Please
+data.matrix.rank: Yes mathlib4#3762 17219820a8aa8abe85adf5dfde19af1dd1bd8ae7 Please
   wait for mathlib3#18818
 data.matrix.reflection: Yes mathlib4#3551 820b22968a2bc4a47ce5cf1d2f36a9ebe52510aa
 data.mllist: Yes mathlib4#3221 8f6fd1b69096c6a587f745d354306c0d46396915 probably not
@@ -2030,7 +2030,7 @@ linear_algebra.finsupp: Yes mathlib4#2277 9d684a893c52e1d6692a504a118bfccbae04fe
 linear_algebra.finsupp_vector_space: Yes mathlib4#3294 59628387770d82eb6f6dd7b7107308aa2509ec95
 linear_algebra.free_algebra: Yes mathlib4#3385 039a089d2a4b93c761b234f3e5f5aeb752bac60f
 linear_algebra.free_module.basic: Yes mathlib4#3317 4e7e7009099d4a88a750de710909b95487bf0124
-linear_algebra.free_module.determinant: No mathlib4#3767 31c458dc7baf3de906b95d9c5c968b6a4d75fee1
+linear_algebra.free_module.determinant: Yes mathlib4#3767 31c458dc7baf3de906b95d9c5c968b6a4d75fee1
 linear_algebra.free_module.finite.basic: Yes mathlib4#3364 59628387770d82eb6f6dd7b7107308aa2509ec95
 linear_algebra.free_module.finite.matrix: Yes mathlib4#3690 b1c23399f01266afe392a0d8f71f599a0dad4f7b
 linear_algebra.free_module.finite.rank: Yes mathlib4#3455 e95e4f92c8f8da3c7f693c3ec948bcf9b6683f51
@@ -2444,7 +2444,7 @@ order.hom.lattice: Yes mathlib4#1636 9d684a893c52e1d6692a504a118bfccbae04feeb
 order.hom.order: Yes mathlib4#1152 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 order.hom.set: Yes mathlib4#1059 198161d833f2c01498c39c266b0b3dbe2c7a8c07
 order.ideal: Yes mathlib4#1985 59694bd07f0a39c5beccba34bd9f413a160782bf
-order.initial_seg: Yes mathlib4#1012 1a313d8bba1bad05faba71a4a4e9742ab5bd9efd
+order.initial_seg: Yes mathlib4#1012 730c6d4cab72b9d84fcfb9e95e8796e9cd8f40ba
 order.interval: No mathlib4#3360 6623e6af705e97002a9054c1c05a980180276fc1
 order.iterate: Yes mathlib4#648 2258b40dacd2942571c8ce136215350c702dc78f
 order.jordan_holder: Yes mathlib4#2578 91288e351d51b3f0748f0a38faa7613fb0ae2ada
