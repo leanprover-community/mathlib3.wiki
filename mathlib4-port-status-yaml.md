@@ -3108,10 +3108,10 @@ analysis.convex.combination:
     repo: leanprover-community/mathlib
 analysis.convex.complex:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Convex/Complex.lean
   mathlib4_pr: 3763
   ported: false
@@ -3523,8 +3523,10 @@ analysis.normed_space.add_torsor_bases:
   ported: false
 analysis.normed_space.affine_isometry:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: cc317c
+    name: help-wanted
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/NormedSpace/AffineIsometry.lean
@@ -3801,10 +3803,10 @@ analysis.special_functions.trigonometric.bounds:
   ported: false
 analysis.special_functions.trigonometric.chebyshev:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Chebyshev.lean
   mathlib4_pr: 3764
   ported: false
@@ -4138,10 +4140,10 @@ category_theory.category.Cat.limit:
     repo: leanprover-community/mathlib
 category_theory.category.Groupoid:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Category/Grpd.lean
   mathlib4_pr: 3761
   ported: false
@@ -5398,12 +5400,14 @@ category_theory.monoidal.discrete:
     repo: leanprover-community/mathlib
 category_theory.monoidal.free.basic:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: e899cd
+    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Free/Basic.lean
-  mathlib4_pr: 2808
+  mathlib4_pr: 3769
   ported: false
   source:
     commit: 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
@@ -6782,10 +6786,10 @@ data.complex.cardinality:
     repo: leanprover-community/mathlib
 data.complex.determinant:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Complex/Determinant.lean
   mathlib4_pr: 3765
   ported: false
@@ -8160,10 +8164,10 @@ data.matrix.rank:
   comment:
     message: Please wait for mathlib3#18818
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Matrix/Rank.lean
   mathlib4_pr: 3762
   ported: false
@@ -11394,12 +11398,10 @@ linear_algebra.free_module.basic:
     repo: leanprover-community/mathlib
 linear_algebra.free_module.determinant:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: 7C619C
-    name: eta-experiment
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/FreeModule/Determinant.lean
   mathlib4_pr: 3767
   ported: false
