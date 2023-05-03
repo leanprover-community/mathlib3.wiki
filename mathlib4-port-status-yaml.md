@@ -6776,8 +6776,6 @@ data.complex.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3779
   ported: true
   source:
@@ -6806,8 +6804,6 @@ data.complex.exponential:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3779
   ported: true
   source:
