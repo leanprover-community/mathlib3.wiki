@@ -13704,7 +13704,9 @@ representation_theory.character:
   ported: false
 representation_theory.fdRep:
   ported: false
-representation_theory.group_cohomology_resolution:
+representation_theory.group_cohomology.basic:
+  ported: false
+representation_theory.group_cohomology.resolution:
   ported: false
 representation_theory.invariants:
   ported: false
