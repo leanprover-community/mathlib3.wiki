@@ -8338,6 +8338,8 @@ data.mv_polynomial.basic:
       name: mathlib3-pair
     num: 3752
   - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
     - color: f9c109
       name: needs-mathlib-SHA
     - color: D4C5F9
@@ -12422,10 +12424,10 @@ measure_theory.measure.open_pos:
   ported: false
 measure_theory.measure.outer_measure:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Measure/OuterMeasure.lean
   mathlib4_pr: 3674
   ported: false
