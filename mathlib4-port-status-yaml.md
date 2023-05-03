@@ -11448,7 +11448,17 @@ linear_algebra.isomorphisms:
     commit: 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
     repo: leanprover-community/mathlib
 linear_algebra.lagrange:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/Lagrange.lean
+  mathlib4_pr: 3784
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 linear_algebra.linear_independent:
   mathlib4_file: Mathlib/LinearAlgebra/LinearIndependent.lean
   mathlib4_pr: 2436
