@@ -573,17 +573,7 @@ algebra.char_zero.quotient:
     commit: d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
     repo: leanprover-community/mathlib
 algebra.continued_fractions.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Algebra/ContinuedFractions/Basic.lean
-  mathlib4_pr: 3379
   ported: false
-  source:
-    commit: a7e36e48519ab281320c4d192da6a7b348ce40ad
-    repo: leanprover-community/mathlib
 algebra.continued_fractions.computation.approximation_corollaries:
   ported: false
 algebra.continued_fractions.computation.approximations:
@@ -5386,8 +5376,6 @@ category_theory.monoidal.discrete:
     repo: leanprover-community/mathlib
 category_theory.monoidal.free.basic:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Free/Basic.lean
@@ -5398,8 +5386,6 @@ category_theory.monoidal.free.basic:
     repo: leanprover-community/mathlib
 category_theory.monoidal.free.coherence:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Free/Coherence.lean
@@ -11142,17 +11128,7 @@ linear_algebra.affine_space.combination:
     commit: 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
     repo: leanprover-community/mathlib
 linear_algebra.affine_space.finite_dimensional:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/FiniteDimensional.lean
-  mathlib4_pr: 3670
   ported: false
-  source:
-    commit: 67e606eaea14c7854bdc556bd53d98aefdf76ec0
-    repo: leanprover-community/mathlib
 linear_algebra.affine_space.independent:
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/Independent.lean
   mathlib4_pr: 3341
@@ -14067,19 +14043,7 @@ ring_theory.localization.integer:
 ring_theory.localization.integral:
   ported: false
 ring_theory.localization.inv_submonoid:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  - color: 7C619C
-    name: eta-experiment
-  mathlib4_file: Mathlib/RingTheory/Localization/InvSubmonoid.lean
-  mathlib4_pr: 3384
   ported: false
-  source:
-    commit: 6e7ca692c98bbf8a64868f61a67fb9c33b10770d
-    repo: leanprover-community/mathlib
 ring_theory.localization.localization_localization:
   ported: false
 ring_theory.localization.module:
