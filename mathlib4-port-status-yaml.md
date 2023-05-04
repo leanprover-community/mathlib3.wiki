@@ -585,6 +585,8 @@ algebra.continued_fractions.computation.approximations:
   ported: false
 algebra.continued_fractions.computation.basic:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   - color: 06e039
@@ -612,6 +614,8 @@ algebra.continued_fractions.convergents_equiv:
   ported: false
 algebra.continued_fractions.terminated_stable:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   - color: 06e039
