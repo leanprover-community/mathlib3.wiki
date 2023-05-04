@@ -12397,10 +12397,8 @@ measure_theory.measure.null_measurable:
     name: mathlib-port
   - color: f99094
     name: merge-conflict
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Measure/NullMeasurable.lean
-  mathlib4_pr: 3349
+  mathlib4_pr: 3324
   ported: false
   source:
     commit: e4edb23029fff178210b9945dcb77d293f001e1c
