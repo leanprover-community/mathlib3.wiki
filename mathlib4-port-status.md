@@ -144,7 +144,7 @@ algebra.char_zero.quotient: Yes mathlib4#2022 d90e4e186f1d18e375dcd4e5b5f6364b01
 algebra.continued_fractions.basic: Yes mathlib4#3379 a7e36e48519ab281320c4d192da6a7b348ce40ad
 algebra.continued_fractions.computation.approximation_corollaries: 'No'
 algebra.continued_fractions.computation.approximations: 'No'
-algebra.continued_fractions.computation.basic: 'No'
+algebra.continued_fractions.computation.basic: No mathlib4#3788 a7e36e48519ab281320c4d192da6a7b348ce40ad
 algebra.continued_fractions.computation.correctness_terminating: 'No'
 algebra.continued_fractions.computation.terminates_iff_rat: 'No'
 algebra.continued_fractions.computation.translations: 'No'

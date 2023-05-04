@@ -584,7 +584,17 @@ algebra.continued_fractions.computation.approximation_corollaries:
 algebra.continued_fractions.computation.approximations:
   ported: false
 algebra.continued_fractions.computation.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/ContinuedFractions/Computation/Basic.lean
+  mathlib4_pr: 3788
   ported: false
+  source:
+    commit: a7e36e48519ab281320c4d192da6a7b348ce40ad
+    repo: leanprover-community/mathlib
 algebra.continued_fractions.computation.correctness_terminating:
   ported: false
 algebra.continued_fractions.computation.terminates_iff_rat:
