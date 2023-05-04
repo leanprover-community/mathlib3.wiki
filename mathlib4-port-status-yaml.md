@@ -7863,6 +7863,13 @@ data.list.count:
 data.list.cycle:
   mathlib4_file: Mathlib/Data/List/Cycle.lean
   mathlib4_pr: 1642
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3793
   ported: true
   source:
     commit: 728baa2f54e6062c5879a3e397ac6bac323e506f
@@ -13543,6 +13550,13 @@ order.prop_instances:
 order.rel_classes:
   mathlib4_file: Mathlib/Order/RelClasses.lean
   mathlib4_pr: 560
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3793
   ported: true
   source:
     commit: 172bf2812857f5e56938cc148b7a539f52f84ca9
