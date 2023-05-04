@@ -2558,7 +2558,10 @@ ring_theory.dedekind_domain.ideal: 'No'
 ring_theory.dedekind_domain.integral_closure: 'No'
 ring_theory.dedekind_domain.pid: 'No'
 ring_theory.dedekind_domain.selmer_group: 'No'
-ring_theory.derivation: 'No'
+ring_theory.derivation: 'No Please wait for the pre-requisites of #18936 (but not
+  that PR itself)
+
+  '
 ring_theory.discrete_valuation_ring.basic: 'No'
 ring_theory.discrete_valuation_ring.tfae: 'No'
 ring_theory.discriminant: 'No'

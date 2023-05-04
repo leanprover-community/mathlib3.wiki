@@ -13837,6 +13837,10 @@ ring_theory.dedekind_domain.pid:
 ring_theory.dedekind_domain.selmer_group:
   ported: false
 ring_theory.derivation:
+  comment:
+    message: 'Please wait for the pre-requisites of #18936 (but not that PR itself)
+
+      '
   ported: false
 ring_theory.discrete_valuation_ring.basic:
   ported: false
