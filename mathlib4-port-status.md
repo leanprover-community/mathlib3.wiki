@@ -1280,10 +1280,10 @@ data.buffer.parser.basic: 'No'
 data.buffer.parser.numeral: 'No'
 data.bundle: Yes mathlib4#1288 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
 data.char: Yes _ c4658a649d216f57e99621708b09dcb3dcccbd23
-data.complex.basic: Yes mathlib4#2718 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
+data.complex.basic: Yes mathlib4#2718 caa58cbf5bfb7f81ccbaca4e8b8ac4bc2b39cc1c
 data.complex.cardinality: Yes mathlib4#3506 1c4e18434eeb5546b212e830b2b39de6a83c473c
 data.complex.determinant: Yes mathlib4#3765 65ec59902eb17e4ab7da8d7e3d0bd9774d1b8b99
-data.complex.exponential: Yes mathlib4#2785 372edc36e5d2caafdd135769e0136b5a59186834
+data.complex.exponential: Yes mathlib4#2785 caa58cbf5bfb7f81ccbaca4e8b8ac4bc2b39cc1c
 data.complex.exponential_bounds: 'No'
 data.complex.module: Yes mathlib4#3737 c7bce2818663f456335892ddbdd1809f111a5b72
 data.complex.orientation: 'No'
@@ -1474,7 +1474,7 @@ data.list.to_finsupp: Yes mathlib4#3350 06a655b5fcfbda03502f9158bbf6c0f1400886f9
 data.list.zip: Yes mathlib4#1416 134625f523e737f650a6ea7f0c82a6177e45e622
 data.matrix.basic: Yes mathlib4#2960 eba5bb3155cab51d80af00e8d7d69fa271b1302b
 data.matrix.basis: Yes mathlib4#3243 320df450e9abeb5fc6417971e75acb6ae8bc3794
-data.matrix.block: Yes mathlib4#3232 b5665fd3fb2a80ee05ff42b6031ef2055b8f9d85
+data.matrix.block: Yes mathlib4#3232 c060baa79af5ca092c54b8bf04f0f10592f59489
 data.matrix.char_p: Yes mathlib4#3250 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
 data.matrix.dmatrix: Yes mathlib4#1605 9003f28797c0664a49e4179487267c494477d853
 data.matrix.dual_number: Yes mathlib4#3239 eb0cb4511aaef0da2462207b67358a0e1fe1e2ee

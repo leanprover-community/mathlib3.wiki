@@ -6793,16 +6793,9 @@ data.char:
 data.complex.basic:
   mathlib4_file: Mathlib/Data/Complex/Basic.lean
   mathlib4_pr: 2718
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3779
   ported: true
   source:
-    commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
+    commit: caa58cbf5bfb7f81ccbaca4e8b8ac4bc2b39cc1c
     repo: leanprover-community/mathlib
 data.complex.cardinality:
   mathlib4_file: Mathlib/Data/Complex/Cardinality.lean
@@ -6821,16 +6814,9 @@ data.complex.determinant:
 data.complex.exponential:
   mathlib4_file: Mathlib/Data/Complex/Exponential.lean
   mathlib4_pr: 2785
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3779
   ported: true
   source:
-    commit: 372edc36e5d2caafdd135769e0136b5a59186834
+    commit: caa58cbf5bfb7f81ccbaca4e8b8ac4bc2b39cc1c
     repo: leanprover-community/mathlib
 data.complex.exponential_bounds:
   ported: false
@@ -8141,16 +8127,9 @@ data.matrix.basis:
 data.matrix.block:
   mathlib4_file: Mathlib/Data/Matrix/Block.lean
   mathlib4_pr: 3232
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3741
   ported: true
   source:
-    commit: b5665fd3fb2a80ee05ff42b6031ef2055b8f9d85
+    commit: c060baa79af5ca092c54b8bf04f0f10592f59489
     repo: leanprover-community/mathlib
 data.matrix.char_p:
   mathlib4_file: Mathlib/Data/Matrix/CharP.lean
@@ -9773,13 +9752,6 @@ data.set.image:
 data.set.intervals.basic:
   mathlib4_file: Mathlib/Data/Set/Intervals/Basic.lean
   mathlib4_pr: 1033
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3753
   ported: true
   source:
     commit: 198161d833f2c01498c39c266b0b3dbe2c7a8c07
