@@ -606,7 +606,7 @@ analysis.complex.upper_half_plane.metric: 'No'
 analysis.complex.upper_half_plane.topology: 'No'
 analysis.constant_speed: 'No'
 analysis.convex.basic: Yes mathlib4#3061 9003f28797c0664a49e4179487267c494477d853
-analysis.convex.between: No mathlib4#3790 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
+analysis.convex.between: No mathlib4#3790 f0c8bf9245297a541f468be517f1bde6195105e9
 analysis.convex.body: Yes mathlib4#3431 858a10cf68fd6c06872950fc58c4dcc68d465591
 analysis.convex.caratheodory: Yes mathlib4#3639 e6fab1dc073396d45da082c644642c4f8bff2264
 analysis.convex.combination: Yes mathlib4#3598 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
@@ -703,7 +703,7 @@ analysis.normed.ring.seminorm: Yes mathlib4#3211 7ea604785a41a0681eac70c5a823724
 analysis.normed_space.M_structure: Yes mathlib4#2915 d11893b411025250c8e61ff2f12ccbd7ee35ab15
 analysis.normed_space.add_torsor: Yes mathlib4#3477 78261225eb5cedc61c5c74ecb44e5b385d13b733
 analysis.normed_space.add_torsor_bases: 'No'
-analysis.normed_space.affine_isometry: No mathlib4#3651 78261225eb5cedc61c5c74ecb44e5b385d13b733
+analysis.normed_space.affine_isometry: No mathlib4#3651 f0c8bf9245297a541f468be517f1bde6195105e9
 analysis.normed_space.algebra: 'No'
 analysis.normed_space.ball_action: Yes mathlib4#3513 3339976e2bcae9f1c81e620836d1eb736e3c4700
 analysis.normed_space.banach: 'No'
@@ -2313,7 +2313,7 @@ number_theory.legendre_symbol.add_character: 'No'
 number_theory.legendre_symbol.gauss_eisenstein_lemmas: 'No'
 number_theory.legendre_symbol.gauss_sum: 'No'
 number_theory.legendre_symbol.jacobi_symbol: 'No'
-number_theory.legendre_symbol.mul_character: No mathlib4#2994 6623e6af705e97002a9054c1c05a980180276fc1
+number_theory.legendre_symbol.mul_character: No mathlib4#2994 f0c8bf9245297a541f468be517f1bde6195105e9
 number_theory.legendre_symbol.norm_num: 'No'
 number_theory.legendre_symbol.quadratic_char: 'No'
 number_theory.legendre_symbol.quadratic_reciprocity: 'No'
