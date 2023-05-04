@@ -585,8 +585,6 @@ algebra.continued_fractions.computation.approximations:
   ported: false
 algebra.continued_fractions.computation.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   - color: 06e039
@@ -12400,6 +12398,8 @@ measure_theory.measure.measure_space:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/MeasureTheory/Measure/MeasureSpace.lean
   mathlib4_pr: 3324
   ported: false
