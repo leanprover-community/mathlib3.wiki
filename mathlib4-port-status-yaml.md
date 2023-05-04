@@ -614,14 +614,9 @@ algebra.continued_fractions.continuants_recurrence:
     commit: 5f11361a98ae4acd77f5c1837686f6f0102cdc25
     repo: leanprover-community/mathlib
 algebra.continued_fractions.convergents_equiv:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/ContinuedFractions/ConvergentsEquiv.lean
   mathlib4_pr: 3795
-  ported: false
+  ported: true
   source:
     commit: a7e36e48519ab281320c4d192da6a7b348ce40ad
     repo: leanprover-community/mathlib
