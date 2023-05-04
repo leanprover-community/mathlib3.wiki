@@ -585,8 +585,6 @@ algebra.continued_fractions.computation.approximations:
   ported: false
 algebra.continued_fractions.computation.basic:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/ContinuedFractions/Computation/Basic.lean
