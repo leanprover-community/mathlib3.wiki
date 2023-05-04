@@ -14023,6 +14023,8 @@ ring_theory.jacobson:
   ported: false
 ring_theory.jacobson_ideal:
   ported: false
+ring_theory.kaehler:
+  ported: false
 ring_theory.laurent_series:
   ported: false
 ring_theory.local_properties:
