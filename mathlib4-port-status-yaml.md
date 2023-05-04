@@ -11476,8 +11476,8 @@ linear_algebra.isomorphisms:
     repo: leanprover-community/mathlib
 linear_algebra.lagrange:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Lagrange.lean
