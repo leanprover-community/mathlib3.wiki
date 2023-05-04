@@ -608,14 +608,9 @@ algebra.continued_fractions.convergents_equiv:
 algebra.continued_fractions.terminated_stable:
   ported: false
 algebra.continued_fractions.translations:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/ContinuedFractions/Translations.lean
   mathlib4_pr: 3783
-  ported: false
+  ported: true
   source:
     commit: a7e36e48519ab281320c4d192da6a7b348ce40ad
     repo: leanprover-community/mathlib
