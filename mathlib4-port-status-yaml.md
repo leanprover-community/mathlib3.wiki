@@ -623,8 +623,6 @@ algebra.continued_fractions.terminated_stable:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/ContinuedFractions/TerminatedStable.lean
   mathlib4_pr: 3792
   ported: false
