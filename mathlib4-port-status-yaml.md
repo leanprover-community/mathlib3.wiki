@@ -12363,8 +12363,6 @@ measure_theory.measure.measure_space:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/MeasureTheory/Measure/MeasureSpace.lean
   mathlib4_pr: 3324
   ported: false
