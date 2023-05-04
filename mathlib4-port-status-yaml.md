@@ -584,14 +584,9 @@ algebra.continued_fractions.computation.approximation_corollaries:
 algebra.continued_fractions.computation.approximations:
   ported: false
 algebra.continued_fractions.computation.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/ContinuedFractions/Computation/Basic.lean
   mathlib4_pr: 3788
-  ported: false
+  ported: true
   source:
     commit: a7e36e48519ab281320c4d192da6a7b348ce40ad
     repo: leanprover-community/mathlib
@@ -611,14 +606,9 @@ algebra.continued_fractions.continuants_recurrence:
 algebra.continued_fractions.convergents_equiv:
   ported: false
 algebra.continued_fractions.terminated_stable:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/ContinuedFractions/TerminatedStable.lean
   mathlib4_pr: 3792
-  ported: false
+  ported: true
   source:
     commit: a7e36e48519ab281320c4d192da6a7b348ce40ad
     repo: leanprover-community/mathlib
@@ -12423,8 +12413,6 @@ measure_theory.measure.null_measurable:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Measure/NullMeasurable.lean
   mathlib4_pr: 3349
   ported: false

@@ -144,13 +144,13 @@ algebra.char_zero.quotient: Yes mathlib4#2022 d90e4e186f1d18e375dcd4e5b5f6364b01
 algebra.continued_fractions.basic: Yes mathlib4#3379 a7e36e48519ab281320c4d192da6a7b348ce40ad
 algebra.continued_fractions.computation.approximation_corollaries: 'No'
 algebra.continued_fractions.computation.approximations: 'No'
-algebra.continued_fractions.computation.basic: No mathlib4#3788 a7e36e48519ab281320c4d192da6a7b348ce40ad
+algebra.continued_fractions.computation.basic: Yes mathlib4#3788 a7e36e48519ab281320c4d192da6a7b348ce40ad
 algebra.continued_fractions.computation.correctness_terminating: 'No'
 algebra.continued_fractions.computation.terminates_iff_rat: 'No'
 algebra.continued_fractions.computation.translations: 'No'
 algebra.continued_fractions.continuants_recurrence: Yes mathlib4#3791 5f11361a98ae4acd77f5c1837686f6f0102cdc25
 algebra.continued_fractions.convergents_equiv: 'No'
-algebra.continued_fractions.terminated_stable: No mathlib4#3792 a7e36e48519ab281320c4d192da6a7b348ce40ad
+algebra.continued_fractions.terminated_stable: Yes mathlib4#3792 a7e36e48519ab281320c4d192da6a7b348ce40ad
 algebra.continued_fractions.translations: Yes mathlib4#3783 a7e36e48519ab281320c4d192da6a7b348ce40ad
 algebra.covariant_and_contravariant: Yes mathlib4#467 2258b40dacd2942571c8ce136215350c702dc78f
 algebra.cubic_discriminant: Yes mathlib4#3142 930133160e24036d5242039fe4972407cd4f1222
