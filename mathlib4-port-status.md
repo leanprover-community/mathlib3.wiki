@@ -1436,7 +1436,7 @@ data.list.big_operators.basic: Yes mathlib4#1380 6c5f73fd6f6cc83122788a80a27cdd5
 data.list.big_operators.lemmas: Yes mathlib4#1423 f694c7dead66f5d4c80f446c796a5aad14707f0e
 data.list.chain: Yes mathlib4#433 dd71334db81d0bd444af1ee339a29298bef40734
 data.list.count: Yes mathlib4#1410 47adfab39a11a072db552f47594bf8ed2cf8a722
-data.list.cycle: Yes mathlib4#1642 728baa2f54e6062c5879a3e397ac6bac323e506f
+data.list.cycle: Yes mathlib4#1642 7413128c3bcb3b0818e3e18720abc9ea3100fb49
 data.list.dedup: Yes mathlib4#1460 f694c7dead66f5d4c80f446c796a5aad14707f0e
 data.list.defs: Yes mathlib4#112 d2d8742b0c21426362a9dacebc6005db895ca963
 data.list.destutter: Yes mathlib4#1466 7b78d1776212a91ecc94cf601f83bdcc46b04213
@@ -2472,7 +2472,7 @@ order.partition.finpartition: Yes mathlib4#1765 d6fad0e5bf2d6f48da9175d25c3dc570
 order.pfilter: Yes mathlib4#2351 740acc0e6f9adf4423f92a485d0456fc271482da
 order.prime_ideal: Yes mathlib4#2352 740acc0e6f9adf4423f92a485d0456fc271482da
 order.prop_instances: Yes mathlib4#792 6623e6af705e97002a9054c1c05a980180276fc1
-order.rel_classes: Yes mathlib4#560 172bf2812857f5e56938cc148b7a539f52f84ca9
+order.rel_classes: Yes mathlib4#560 7413128c3bcb3b0818e3e18720abc9ea3100fb49
 order.rel_iso.basic: Yes mathlib4#772 f29120f82f6e24a6f6579896dfa2de6769fec962
 order.rel_iso.group: Yes mathlib4#813 62a5626868683c104774de8d85b9855234ac807c
 order.rel_iso.set: Yes mathlib4#1005 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865

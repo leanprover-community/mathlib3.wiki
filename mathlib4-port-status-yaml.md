@@ -7863,16 +7863,9 @@ data.list.count:
 data.list.cycle:
   mathlib4_file: Mathlib/Data/List/Cycle.lean
   mathlib4_pr: 1642
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3793
   ported: true
   source:
-    commit: 728baa2f54e6062c5879a3e397ac6bac323e506f
+    commit: 7413128c3bcb3b0818e3e18720abc9ea3100fb49
     repo: leanprover-community/mathlib
 data.list.dedup:
   mathlib4_file: Mathlib/Data/List/Dedup.lean
@@ -13534,16 +13527,9 @@ order.prop_instances:
 order.rel_classes:
   mathlib4_file: Mathlib/Order/RelClasses.lean
   mathlib4_pr: 560
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3793
   ported: true
   source:
-    commit: 172bf2812857f5e56938cc148b7a539f52f84ca9
+    commit: 7413128c3bcb3b0818e3e18720abc9ea3100fb49
     repo: leanprover-community/mathlib
 order.rel_iso.basic:
   mathlib4_file: Mathlib/Order/RelIso/Basic.lean
