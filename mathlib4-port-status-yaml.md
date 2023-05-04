@@ -3899,8 +3899,8 @@ category_theory.abelian.basic:
   mathlib4_pr: 2769
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3752
@@ -3955,8 +3955,8 @@ category_theory.abelian.opposite:
   mathlib4_pr: 3595
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3752
@@ -4940,8 +4940,8 @@ category_theory.limits.preserves.finite:
   mathlib4_pr: 2648
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3752
@@ -5668,8 +5668,8 @@ category_theory.preadditive.projective:
   mathlib4_pr: 3615
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3752
@@ -8349,8 +8349,8 @@ data.mv_polynomial.basic:
   mathlib4_pr: 2861
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3752
@@ -8424,8 +8424,8 @@ data.mv_polynomial.funext:
   mathlib4_pr: 3225
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3752
@@ -15296,8 +15296,8 @@ topology.category.Top.limits.basic:
   mathlib4_pr: 3487
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 3752
