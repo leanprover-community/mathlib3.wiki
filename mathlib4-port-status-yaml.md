@@ -614,8 +614,6 @@ algebra.continued_fractions.convergents_equiv:
   ported: false
 algebra.continued_fractions.terminated_stable:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   - color: 06e039
@@ -12356,8 +12354,6 @@ measure_theory.measurable_space_def:
     repo: leanprover-community/mathlib
 measure_theory.measure.ae_disjoint:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -12411,16 +12407,9 @@ measure_theory.measure.measure_space:
     commit: 88fcb83fe7996142dfcfe7368d31304a9adc874a
     repo: leanprover-community/mathlib
 measure_theory.measure.measure_space_def:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Measure/MeasureSpaceDef.lean
-  mathlib4_pr: 3351
-  ported: false
+  mathlib4_pr: 3325
+  ported: true
   source:
     commit: 146a2eed7ad5887ade571e073d0805d2ac618043
     repo: leanprover-community/mathlib
@@ -12428,10 +12417,10 @@ measure_theory.measure.mutually_singular:
   ported: false
 measure_theory.measure.null_measurable:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   - color: E96E5B
