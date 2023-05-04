@@ -10384,6 +10384,8 @@ field_theory.abel_ruffini:
   ported: false
 field_theory.adjoin:
   ported: false
+field_theory.ax_grothendieck:
+  ported: false
 field_theory.cardinality:
   ported: false
 field_theory.chevalley_warning:

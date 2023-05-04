@@ -1808,6 +1808,7 @@ dynamics.omega_limit: Yes mathlib4#2490 f2ce6086713c78a7f880485f7917ea547a215982
 dynamics.periodic_pts: Yes mathlib4#1887 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 field_theory.abel_ruffini: 'No'
 field_theory.adjoin: 'No'
+field_theory.ax_grothendieck: 'No'
 field_theory.cardinality: 'No'
 field_theory.chevalley_warning: 'No'
 field_theory.finite.basic: 'No'
