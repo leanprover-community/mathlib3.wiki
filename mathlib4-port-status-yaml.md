@@ -596,10 +596,12 @@ algebra.continued_fractions.computation.terminates_iff_rat:
   ported: false
 algebra.continued_fractions.computation.translations:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/ContinuedFractions/Computation/Translations.lean
   mathlib4_pr: 3794
   ported: false
@@ -9763,8 +9765,8 @@ data.set.intervals.basic:
   mathlib4_pr: 1033
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3753
