@@ -602,14 +602,9 @@ algebra.continued_fractions.computation.terminates_iff_rat:
 algebra.continued_fractions.computation.translations:
   ported: false
 algebra.continued_fractions.continuants_recurrence:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/ContinuedFractions/ContinuantsRecurrence.lean
   mathlib4_pr: 3791
-  ported: false
+  ported: true
   source:
     commit: 5f11361a98ae4acd77f5c1837686f6f0102cdc25
     repo: leanprover-community/mathlib
