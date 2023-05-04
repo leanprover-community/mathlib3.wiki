@@ -14888,7 +14888,17 @@ topology.algebra.module.determinant:
     commit: 4b262b8463002087e407be07080b91d213361e64
     repo: leanprover-community/mathlib
 topology.algebra.module.finite_dimension:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Algebra/Module/FiniteDimension.lean
+  mathlib4_pr: 3796
   ported: false
+  source:
+    commit: 9425b6f8220e53b059f5a4904786c3c4b50fc057
+    repo: leanprover-community/mathlib
 topology.algebra.module.linear_pmap:
   mathlib4_file: Mathlib/Topology/Algebra/Module/LinearPMap.lean
   mathlib4_pr: 3297
