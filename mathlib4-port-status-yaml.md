@@ -605,10 +605,10 @@ algebra.continued_fractions.computation.translations:
   ported: false
 algebra.continued_fractions.continuants_recurrence:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/ContinuedFractions/ContinuantsRecurrence.lean
   mathlib4_pr: 3791
   ported: false
@@ -619,10 +619,10 @@ algebra.continued_fractions.convergents_equiv:
   ported: false
 algebra.continued_fractions.terminated_stable:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/ContinuedFractions/TerminatedStable.lean
   mathlib4_pr: 3792
   ported: false
