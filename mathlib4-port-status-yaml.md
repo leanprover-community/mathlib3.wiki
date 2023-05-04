@@ -14879,8 +14879,10 @@ topology.algebra.module.determinant:
     repo: leanprover-community/mathlib
 topology.algebra.module.finite_dimension:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
+  - color: c5c5c5
+    name: please-adopt
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/Algebra/Module/FiniteDimension.lean
