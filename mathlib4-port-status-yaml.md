@@ -9761,6 +9761,13 @@ data.set.image:
 data.set.intervals.basic:
   mathlib4_file: Mathlib/Data/Set/Intervals/Basic.lean
   mathlib4_pr: 1033
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3799
   ported: true
   source:
     commit: 198161d833f2c01498c39c266b0b3dbe2c7a8c07
@@ -14292,7 +14299,7 @@ ring_theory.polynomial.quotient:
   mathlib4_pr: 3292
   ported: false
   source:
-    commit: 5120cf49cb659e2499edd7e4d336a04efd598f2f
+    commit: 61d8b8248633da198afea97ae7a90ee63bdf8c1c
     repo: leanprover-community/mathlib
 ring_theory.polynomial.rational_root:
   ported: false
