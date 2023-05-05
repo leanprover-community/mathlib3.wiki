@@ -3781,7 +3781,17 @@ analysis.special_functions.complex.log:
 analysis.special_functions.complex.log_deriv:
   ported: false
 analysis.special_functions.exp:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Exp.lean
+  mathlib4_pr: 3804
   ported: false
+  source:
+    commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
+    repo: leanprover-community/mathlib
 analysis.special_functions.exp_deriv:
   ported: false
 analysis.special_functions.exponential:

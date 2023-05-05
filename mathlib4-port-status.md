@@ -765,7 +765,7 @@ analysis.special_functions.complex.arg: 'No please wait for mathlib4#3388
 analysis.special_functions.complex.circle: 'No'
 analysis.special_functions.complex.log: 'No'
 analysis.special_functions.complex.log_deriv: 'No'
-analysis.special_functions.exp: 'No'
+analysis.special_functions.exp: No mathlib4#3804 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.special_functions.exp_deriv: 'No'
 analysis.special_functions.exponential: 'No'
 analysis.special_functions.gamma: 'No'
