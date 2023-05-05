@@ -12696,6 +12696,8 @@ number_theory.number_field.embeddings:
   ported: false
 number_theory.number_field.norm:
   ported: false
+number_theory.number_field.units:
+  ported: false
 number_theory.padics.hensel:
   ported: false
 number_theory.padics.padic_integers:

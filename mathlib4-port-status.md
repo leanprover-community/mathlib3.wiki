@@ -2337,6 +2337,7 @@ number_theory.number_field.canonical_embedding: 'No'
 number_theory.number_field.class_number: 'No'
 number_theory.number_field.embeddings: 'No'
 number_theory.number_field.norm: 'No'
+number_theory.number_field.units: 'No'
 number_theory.padics.hensel: 'No'
 number_theory.padics.padic_integers: 'No'
 number_theory.padics.padic_norm: Yes mathlib4#3069 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
