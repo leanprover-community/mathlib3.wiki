@@ -3924,18 +3924,9 @@ category_theory.Fintype:
 category_theory.abelian.basic:
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Basic.lean
   mathlib4_pr: 2769
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3752
   ported: true
   source:
-    commit: 8c75ef3517d4106e89fe524e6281d0b0545f47fc
+    commit: a5ff45a1c92c278b03b52459a620cfd9c49ebc80
     repo: leanprover-community/mathlib
 category_theory.abelian.diagram_lemmas.four:
   ported: false
@@ -3982,18 +3973,9 @@ category_theory.abelian.non_preadditive:
 category_theory.abelian.opposite:
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Opposite.lean
   mathlib4_pr: 3595
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3752
   ported: true
   source:
-    commit: 8c75ef3517d4106e89fe524e6281d0b0545f47fc
+    commit: a5ff45a1c92c278b03b52459a620cfd9c49ebc80
     repo: leanprover-community/mathlib
 category_theory.abelian.projective:
   ported: false
@@ -4969,18 +4951,9 @@ category_theory.limits.preserves.filtered:
 category_theory.limits.preserves.finite:
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Finite.lean
   mathlib4_pr: 2648
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3752
   ported: true
   source:
-    commit: 024a4231815538ac739f52d08dd20a55da0d6b23
+    commit: 3974a774a707e2e06046a14c0eaef4654584fada
     repo: leanprover-community/mathlib
 category_theory.limits.preserves.functor_category:
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/FunctorCategory.lean
@@ -5699,18 +5672,9 @@ category_theory.preadditive.opposite:
 category_theory.preadditive.projective:
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/Projective.lean
   mathlib4_pr: 3615
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3752
   ported: true
   source:
-    commit: f8d8465c3c392a93b9ed226956e26dee00975946
+    commit: 3974a774a707e2e06046a14c0eaef4654584fada
     repo: leanprover-community/mathlib
 category_theory.preadditive.projective_resolution:
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/ProjectiveResolution.lean
@@ -8372,16 +8336,6 @@ data.mv_polynomial.basic:
   mathlib4_pr: 2861
   mathlib4_sync_prs:
   - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3752
-  - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: f9c109
       name: needs-mathlib-SHA
     - color: D4C5F9
@@ -8391,7 +8345,7 @@ data.mv_polynomial.basic:
     num: 3604
   ported: true
   source:
-    commit: 2d5739b61641ee4e7e53eca5688a08f66f2e6a60
+    commit: 0b89934139d3be96f9dab477f10c20f9f93da580
     repo: leanprover-community/mathlib
 data.mv_polynomial.cardinal:
   mathlib4_file: Mathlib/Data/MvPolynomial/Cardinal.lean
@@ -8447,18 +8401,9 @@ data.mv_polynomial.expand:
 data.mv_polynomial.funext:
   mathlib4_file: Mathlib/Data/MvPolynomial/Funext.lean
   mathlib4_pr: 3225
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3752
   ported: true
   source:
-    commit: da01792ca4894d4f3a98d06b6c50455e5ed25da3
+    commit: 0b89934139d3be96f9dab477f10c20f9f93da580
     repo: leanprover-community/mathlib
 data.mv_polynomial.invertible:
   mathlib4_file: Mathlib/Data/MvPolynomial/Invertible.lean
@@ -15338,18 +15283,9 @@ topology.category.Top.epi_mono:
 topology.category.Top.limits.basic:
   mathlib4_file: Mathlib/Topology/Category/Top/Limits/Basic.lean
   mathlib4_pr: 3487
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3752
   ported: true
   source:
-    commit: 8195826f5c428fc283510bc67303dd4472d78498
+    commit: 178a32653e369dce2da68dc6b2694e385d484ef1
     repo: leanprover-community/mathlib
 topology.category.Top.limits.cofiltered:
   ported: false
