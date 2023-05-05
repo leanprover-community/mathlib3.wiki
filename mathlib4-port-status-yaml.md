@@ -13809,6 +13809,15 @@ ring_theory.complex:
 ring_theory.congruence:
   mathlib4_file: Mathlib/RingTheory/Congruence.lean
   mathlib4_pr: 1629
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3806
   ported: true
   source:
     commit: 9003f28797c0664a49e4179487267c494477d853
@@ -14002,6 +14011,15 @@ ring_theory.ideal.prod:
 ring_theory.ideal.quotient:
   mathlib4_file: Mathlib/RingTheory/Ideal/Quotient.lean
   mathlib4_pr: 2412
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3806
   ported: true
   source:
     commit: e064a7bf82ad94c3c17b5128bbd860d1ec34874e
