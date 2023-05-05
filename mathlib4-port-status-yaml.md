@@ -13836,8 +13836,6 @@ ring_theory.congruence:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3806
   ported: true
   source:
@@ -14038,8 +14036,6 @@ ring_theory.ideal.quotient:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3806
   ported: true
   source:
