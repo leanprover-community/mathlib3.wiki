@@ -3603,8 +3603,10 @@ analysis.normed_space.bounded_linear_maps:
   ported: false
 analysis.normed_space.compact_operator:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/NormedSpace/CompactOperator.lean
