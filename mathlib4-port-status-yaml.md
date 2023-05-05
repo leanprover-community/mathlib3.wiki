@@ -3592,7 +3592,17 @@ analysis.normed_space.basic:
 analysis.normed_space.bounded_linear_maps:
   ported: false
 analysis.normed_space.compact_operator:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/NormedSpace/CompactOperator.lean
+  mathlib4_pr: 3805
   ported: false
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 analysis.normed_space.complemented:
   ported: false
 analysis.normed_space.completion:
@@ -9751,8 +9761,8 @@ data.set.intervals.basic:
   mathlib4_pr: 1033
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3799

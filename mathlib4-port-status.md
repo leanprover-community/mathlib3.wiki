@@ -710,7 +710,7 @@ analysis.normed_space.banach: 'No'
 analysis.normed_space.banach_steinhaus: 'No'
 analysis.normed_space.basic: Yes mathlib4#3280 8000bbbe2e9d39b84edb993d88781f536a8a3fa8
 analysis.normed_space.bounded_linear_maps: 'No'
-analysis.normed_space.compact_operator: 'No'
+analysis.normed_space.compact_operator: No mathlib4#3805 f0c8bf9245297a541f468be517f1bde6195105e9
 analysis.normed_space.complemented: 'No'
 analysis.normed_space.completion: 'No'
 analysis.normed_space.conformal_linear_map: Yes mathlib4#3648 d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
