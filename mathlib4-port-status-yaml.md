@@ -4977,15 +4977,6 @@ category_theory.limits.preserves.finite:
 category_theory.limits.preserves.functor_category:
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/FunctorCategory.lean
   mathlib4_pr: 3599
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: acff3f
-      name: easy
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3798
   ported: true
   source:
     commit: 7cd8adb7a9d7d0498d2e76c23cd4255f966899f5
