@@ -2176,7 +2176,7 @@ measure_theory.decomposition.unsigned_hahn: 'No'
 measure_theory.function.ae_eq_fun: 'No'
 measure_theory.function.ae_eq_of_integral: 'No'
 measure_theory.function.ae_measurable_order: 'No'
-measure_theory.function.ae_measurable_sequence: No mathlib4#3803 d003c55042c3cd08aefd1ae9a42ef89441cdaaf3
+measure_theory.function.ae_measurable_sequence: 'No'
 measure_theory.function.conditional_expectation.basic: 'No'
 measure_theory.function.conditional_expectation.indicator: 'No'
 measure_theory.function.conditional_expectation.real: 'No'
