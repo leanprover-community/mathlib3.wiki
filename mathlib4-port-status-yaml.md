@@ -4979,7 +4979,7 @@ category_theory.limits.preserves.functor_category:
   mathlib4_pr: 3599
   ported: true
   source:
-    commit: 7cd8adb7a9d7d0498d2e76c23cd4255f966899f5
+    commit: 39478763114722f0ec7613cb2f3f7701f9b86c8d
     repo: leanprover-community/mathlib
 category_theory.limits.preserves.limits:
   mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Limits.lean
