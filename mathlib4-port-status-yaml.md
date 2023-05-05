@@ -2273,6 +2273,9 @@ algebra.quandle:
     commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
     repo: leanprover-community/mathlib
 algebra.quaternion:
+  labels:
+  - color: cc317c
+    name: help-wanted
   mathlib4_file: Mathlib/Algebra/Quaternion.lean
   mathlib4_pr: 3776
   ported: false
