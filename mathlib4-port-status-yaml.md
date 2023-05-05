@@ -187,6 +187,13 @@ algebra.big_operators.basic:
 algebra.big_operators.fin:
   mathlib4_file: Mathlib/Algebra/BigOperators/Fin.lean
   mathlib4_pr: 1848
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3807
   ported: true
   source:
     commit: cdb01be3c499930fd29be05dce960f4d8d201c54
@@ -6954,6 +6961,13 @@ data.erased:
 data.fin.basic:
   mathlib4_file: Mathlib/Data/Fin/Basic.lean
   mathlib4_pr: 84
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3807
   ported: true
   source:
     commit: 008af8bb14b3ebef7e04ec3b0d63b947dee4d26a
@@ -6982,6 +6996,13 @@ data.fin.succ_pred:
 data.fin.tuple.basic:
   mathlib4_file: Mathlib/Data/Fin/Tuple/Basic.lean
   mathlib4_pr: 1516
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3807
   ported: true
   source:
     commit: d97a0c9f7a7efe6d76d652c5a6b7c9c634b70e0a
@@ -12208,8 +12229,8 @@ measure_theory.function.ae_measurable_order:
   ported: false
 measure_theory.function.ae_measurable_sequence:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Function/AEMeasurableSequence.lean
