@@ -9762,16 +9762,9 @@ data.set.image:
 data.set.intervals.basic:
   mathlib4_file: Mathlib/Data/Set/Intervals/Basic.lean
   mathlib4_pr: 1033
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3799
   ported: true
   source:
-    commit: 198161d833f2c01498c39c266b0b3dbe2c7a8c07
+    commit: 4367b192b58a665b6f18773f73eb492eb4df7990
     repo: leanprover-community/mathlib
 data.set.intervals.disjoint:
   mathlib4_file: Mathlib/Data/Set/Intervals/Disjoint.lean

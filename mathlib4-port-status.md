@@ -1718,7 +1718,7 @@ data.set.finite: Yes mathlib4#1734 52fa514ec337dd970d71d8de8d0fd68b455a1e54
 data.set.function: Yes mathlib4#1035 996b0ff959da753a555053a480f36e5f264d4207
 data.set.functor: Yes mathlib4#1178 207cfac9fcd06138865b5d04f7091e46d9320432
 data.set.image: Yes mathlib4#949 4550138052d0a416b700c27056d492e2ef53214e
-data.set.intervals.basic: Yes mathlib4#1033 198161d833f2c01498c39c266b0b3dbe2c7a8c07
+data.set.intervals.basic: Yes mathlib4#1033 4367b192b58a665b6f18773f73eb492eb4df7990
 data.set.intervals.disjoint: Yes mathlib4#1198 207cfac9fcd06138865b5d04f7091e46d9320432
 data.set.intervals.group: Yes mathlib4#1038 c227d107bbada5d0d9d20287e3282c0a7f1651a0
 data.set.intervals.infinite: Yes mathlib4#1792 1f0096e6caa61e9c849ec2adbd227e960e9dff58
