@@ -3928,6 +3928,8 @@ category_theory.abelian.basic:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3752
@@ -3984,6 +3986,8 @@ category_theory.abelian.opposite:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3752
@@ -4969,6 +4973,8 @@ category_theory.limits.preserves.finite:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3752
@@ -5697,6 +5703,8 @@ category_theory.preadditive.projective:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3752
@@ -8366,6 +8374,8 @@ data.mv_polynomial.basic:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3752
@@ -8441,6 +8451,8 @@ data.mv_polynomial.funext:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3752
@@ -15330,6 +15342,8 @@ topology.category.Top.limits.basic:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3752
