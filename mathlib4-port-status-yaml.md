@@ -12201,7 +12201,17 @@ measure_theory.function.ae_eq_of_integral:
 measure_theory.function.ae_measurable_order:
   ported: false
 measure_theory.function.ae_measurable_sequence:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/MeasureTheory/Function/AEMeasurableSequence.lean
+  mathlib4_pr: 3803
   ported: false
+  source:
+    commit: d003c55042c3cd08aefd1ae9a42ef89441cdaaf3
+    repo: leanprover-community/mathlib
 measure_theory.function.conditional_expectation.basic:
   ported: false
 measure_theory.function.conditional_expectation.indicator:
