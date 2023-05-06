@@ -1630,8 +1630,6 @@ algebra.monoid_algebra.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3604
   ported: true
   source:
@@ -7312,8 +7310,6 @@ data.finsupp.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3604
   ported: true
   source:
@@ -8372,8 +8368,6 @@ data.mv_polynomial.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3604
   ported: true
   source:
@@ -12431,6 +12425,8 @@ measure_theory.measure.mutually_singular:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   - color: E96E5B
     name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Measure/MutuallySingular.lean
@@ -12454,6 +12450,8 @@ measure_theory.measure.open_pos:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   - color: E96E5B
     name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Measure/OpenPos.lean
