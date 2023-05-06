@@ -15292,7 +15292,17 @@ topology.category.Top.limits.cofiltered:
 topology.category.Top.limits.konig:
   ported: false
 topology.category.Top.limits.products:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Category/Top/Limits/Products.lean
+  mathlib4_pr: 3709
   ported: false
+  source:
+    commit: 178a32653e369dce2da68dc6b2694e385d484ef1
+    repo: leanprover-community/mathlib
 topology.category.Top.limits.pullbacks:
   labels:
   - color: 1d76db
