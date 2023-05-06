@@ -1630,6 +1630,8 @@ algebra.monoid_algebra.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 3604
   ported: true
   source:
@@ -7310,6 +7312,8 @@ data.finsupp.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 3604
   ported: true
   source:
@@ -8368,6 +8372,8 @@ data.mv_polynomial.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 3604
   ported: true
   source:
@@ -12434,18 +12440,9 @@ measure_theory.measure.mutually_singular:
     commit: 70a4f2197832bceab57d7f41379b2592d1110570
     repo: leanprover-community/mathlib
 measure_theory.measure.null_measurable:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Measure/NullMeasurable.lean
-  mathlib4_pr: 3821
-  ported: false
+  mathlib4_pr: 3349
+  ported: true
   source:
     commit: e4edb23029fff178210b9945dcb77d293f001e1c
     repo: leanprover-community/mathlib
