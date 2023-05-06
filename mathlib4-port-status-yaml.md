@@ -1050,6 +1050,15 @@ algebra.group_power.lemmas:
 algebra.group_power.order:
   mathlib4_file: Mathlib/Algebra/GroupPower/Order.lean
   mathlib4_pr: 1043
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3813
   ported: true
   source:
     commit: dd4c2044a9dee231309637e7fd4e61aea1506e33
@@ -2385,6 +2394,15 @@ algebra.ring.divisibility:
 algebra.ring.equiv:
   mathlib4_file: Mathlib/Algebra/Ring/Equiv.lean
   mathlib4_pr: 1077
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3813
   ported: true
   source:
     commit: a59dad53320b73ef180174aae867addd707ef00e
@@ -8347,8 +8365,6 @@ data.mv_polynomial.basic:
       name: needs-mathlib-SHA
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E35DA4
-      name: forward-port-placeholder
     num: 3604
   ported: true
   source:
