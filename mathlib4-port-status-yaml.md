@@ -12395,8 +12395,6 @@ measure_theory.measure.measure_space:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/MeasureTheory/Measure/MeasureSpace.lean
   mathlib4_pr: 3324
   ported: false
@@ -12418,6 +12416,8 @@ measure_theory.measure.null_measurable:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Measure/NullMeasurable.lean
   mathlib4_pr: 3349
   ported: false
@@ -13984,14 +13984,9 @@ ring_theory.hahn_series:
 ring_theory.henselian:
   ported: false
 ring_theory.ideal.associated_prime:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Ideal/AssociatedPrime.lean
   mathlib4_pr: 3810
-  ported: false
+  ported: true
   source:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
