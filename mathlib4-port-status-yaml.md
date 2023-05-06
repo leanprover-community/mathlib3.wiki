@@ -12488,8 +12488,6 @@ measure_theory.measure.open_pos:
     name: mathlib-port
   - color: f99094
     name: merge-conflict
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Measure/OpenPos.lean
   mathlib4_pr: 3820
   ported: false
