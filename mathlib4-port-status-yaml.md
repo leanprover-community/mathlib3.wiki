@@ -11758,8 +11758,8 @@ linear_algebra.multilinear.tensor_product:
     repo: leanprover-community/mathlib
 linear_algebra.orientation:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Orientation.lean
