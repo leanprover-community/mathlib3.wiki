@@ -708,7 +708,7 @@ analysis.normed_space.algebra: 'No'
 analysis.normed_space.ball_action: Yes mathlib4#3513 3339976e2bcae9f1c81e620836d1eb736e3c4700
 analysis.normed_space.banach: 'No'
 analysis.normed_space.banach_steinhaus: 'No'
-analysis.normed_space.basic: Yes mathlib4#3280 8000bbbe2e9d39b84edb993d88781f536a8a3fa8
+analysis.normed_space.basic: Yes mathlib4#3280 f9dd3204df14a0749cd456fac1e6849dfe7d2b88
 analysis.normed_space.bounded_linear_maps: 'No'
 analysis.normed_space.compact_operator: No mathlib4#3805 f0c8bf9245297a541f468be517f1bde6195105e9
 analysis.normed_space.complemented: 'No'
@@ -1725,7 +1725,7 @@ data.set.intervals.infinite: Yes mathlib4#1792 1f0096e6caa61e9c849ec2adbd227e960
 data.set.intervals.instances: Yes mathlib4#1068 d012cd09a9b256d870751284dd6a29882b0be105
 data.set.intervals.iso_Ioo: Yes mathlib4#1321 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
 data.set.intervals.monoid: Yes mathlib4#1039 aba57d4d3dae35460225919dcd82fe91355162f9
-data.set.intervals.monotone: Yes mathlib4#1294 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
+data.set.intervals.monotone: Yes mathlib4#1294 4d06b17aea8cf2e220f0b0aa46cd0231593c5c97
 data.set.intervals.ord_connected: Yes mathlib4#1186 76de8ae01554c3b37d66544866659ff174e66e1f
 data.set.intervals.ord_connected_component: Yes mathlib4#1303 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 data.set.intervals.order_iso: Yes mathlib4#1067 d012cd09a9b256d870751284dd6a29882b0be105

@@ -3616,16 +3616,9 @@ analysis.normed_space.banach_steinhaus:
 analysis.normed_space.basic:
   mathlib4_file: Mathlib/Analysis/NormedSpace/Basic.lean
   mathlib4_pr: 3280
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3812
   ported: true
   source:
-    commit: 8000bbbe2e9d39b84edb993d88781f536a8a3fa8
+    commit: f9dd3204df14a0749cd456fac1e6849dfe7d2b88
     repo: leanprover-community/mathlib
 analysis.normed_space.bounded_linear_maps:
   ported: false
@@ -9815,16 +9808,9 @@ data.set.intervals.monoid:
 data.set.intervals.monotone:
   mathlib4_file: Mathlib/Data/Set/Intervals/Monotone.lean
   mathlib4_pr: 1294
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3812
   ported: true
   source:
-    commit: 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
+    commit: 4d06b17aea8cf2e220f0b0aa46cd0231593c5c97
     repo: leanprover-community/mathlib
 data.set.intervals.ord_connected:
   mathlib4_file: Mathlib/Data/Set/Intervals/OrdConnected.lean
