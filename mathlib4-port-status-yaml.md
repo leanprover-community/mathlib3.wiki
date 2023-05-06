@@ -12451,8 +12451,6 @@ measure_theory.measure.mutually_singular:
     name: mathlib-port
   - color: f99094
     name: merge-conflict
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Measure/MutuallySingular.lean
   mathlib4_pr: 3818
   ported: false
