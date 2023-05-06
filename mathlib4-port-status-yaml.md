@@ -1056,8 +1056,6 @@ algebra.group_power.order:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3813
   ported: true
   source:
@@ -2407,8 +2405,6 @@ algebra.ring.equiv:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3813
   ported: true
   source:
