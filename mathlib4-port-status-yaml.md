@@ -15962,8 +15962,8 @@ topology.order.hom.basic:
     repo: leanprover-community/mathlib
 topology.order.hom.esakia:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/Order/Hom/Esakia.lean
