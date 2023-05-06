@@ -12363,10 +12363,10 @@ measure_theory.measurable_space_def:
     repo: leanprover-community/mathlib
 measure_theory.measure.ae_disjoint:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Measure/AEDisjoint.lean
   mathlib4_pr: 3351
   ported: false
