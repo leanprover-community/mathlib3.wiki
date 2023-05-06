@@ -3595,6 +3595,13 @@ analysis.normed_space.banach_steinhaus:
 analysis.normed_space.basic:
   mathlib4_file: Mathlib/Analysis/NormedSpace/Basic.lean
   mathlib4_pr: 3280
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3812
   ported: true
   source:
     commit: 8000bbbe2e9d39b84edb993d88781f536a8a3fa8
@@ -9782,6 +9789,13 @@ data.set.intervals.monoid:
 data.set.intervals.monotone:
   mathlib4_file: Mathlib/Data/Set/Intervals/Monotone.lean
   mathlib4_pr: 1294
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3812
   ported: true
   source:
     commit: 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
@@ -15535,8 +15549,6 @@ topology.homotopy.path:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/Homotopy/Path.lean
   mathlib4_pr: 3186
   ported: false
