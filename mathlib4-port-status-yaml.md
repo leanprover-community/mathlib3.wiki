@@ -12358,14 +12358,9 @@ measure_theory.measurable_space_def:
     commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
     repo: leanprover-community/mathlib
 measure_theory.measure.ae_disjoint:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Measure/AEDisjoint.lean
   mathlib4_pr: 3351
-  ported: false
+  ported: true
   source:
     commit: bc7d81beddb3d6c66f71449c5bc76c38cb77cf9e
     repo: leanprover-community/mathlib
@@ -12422,8 +12417,6 @@ measure_theory.measure.mutually_singular:
   ported: false
 measure_theory.measure.null_measurable:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75

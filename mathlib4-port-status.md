@@ -2235,7 +2235,7 @@ measure_theory.integral.vitali_caratheodory: 'No'
 measure_theory.lattice: 'No'
 measure_theory.measurable_space: Yes mathlib4#2174 9b2b58d6b14b895b2f375108e765cb47de71aebd
 measure_theory.measurable_space_def: Yes mathlib4#2108 4c19a16e4b705bf135cf9a80ac18fcc99c438514
-measure_theory.measure.ae_disjoint: No mathlib4#3351 bc7d81beddb3d6c66f71449c5bc76c38cb77cf9e
+measure_theory.measure.ae_disjoint: Yes mathlib4#3351 bc7d81beddb3d6c66f71449c5bc76c38cb77cf9e
 measure_theory.measure.ae_measurable: 'No'
 measure_theory.measure.complex: 'No'
 measure_theory.measure.complex_lebesgue: 'No'
