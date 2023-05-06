@@ -2236,7 +2236,7 @@ measure_theory.lattice: 'No'
 measure_theory.measurable_space: Yes mathlib4#2174 9b2b58d6b14b895b2f375108e765cb47de71aebd
 measure_theory.measurable_space_def: Yes mathlib4#2108 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 measure_theory.measure.ae_disjoint: Yes mathlib4#3351 bc7d81beddb3d6c66f71449c5bc76c38cb77cf9e
-measure_theory.measure.ae_measurable: 'No'
+measure_theory.measure.ae_measurable: No mathlib4#3819 3310acfa9787aa171db6d4cba3945f6f275fe9f2
 measure_theory.measure.complex: 'No'
 measure_theory.measure.complex_lebesgue: 'No'
 measure_theory.measure.content: 'No'
@@ -2250,10 +2250,10 @@ measure_theory.measure.haar_of_inner: 'No'
 measure_theory.measure.haar_quotient: 'No'
 measure_theory.measure.hausdorff: 'No'
 measure_theory.measure.lebesgue: 'No'
-measure_theory.measure.measure_space: No mathlib4#3818 88fcb83fe7996142dfcfe7368d31304a9adc874a
+measure_theory.measure.measure_space: No mathlib4#3819 88fcb83fe7996142dfcfe7368d31304a9adc874a
 measure_theory.measure.measure_space_def: Yes mathlib4#3325 146a2eed7ad5887ade571e073d0805d2ac618043
 measure_theory.measure.mutually_singular: No mathlib4#3818 70a4f2197832bceab57d7f41379b2592d1110570
-measure_theory.measure.null_measurable: No mathlib4#3818 e4edb23029fff178210b9945dcb77d293f001e1c
+measure_theory.measure.null_measurable: No mathlib4#3819 e4edb23029fff178210b9945dcb77d293f001e1c
 measure_theory.measure.open_pos: 'No'
 measure_theory.measure.outer_measure: Yes mathlib4#3674 32253a1a1071173b33dc7d6a218cf722c6feb514
 measure_theory.measure.portmanteau: 'No'
@@ -2264,7 +2264,7 @@ measure_theory.measure.sub: 'No'
 measure_theory.measure.vector_measure: 'No'
 measure_theory.measure.with_density_vector_measure: 'No'
 measure_theory.pi_system: Yes mathlib4#2160 98e83c3d541c77cdb7da20d79611a780ff8e7d90
-measure_theory.tactic: No mathlib4#3818 f0c8bf9245297a541f468be517f1bde6195105e9
+measure_theory.tactic: No mathlib4#3819 f0c8bf9245297a541f468be517f1bde6195105e9
 model_theory.basic: Yes mathlib4#2296 369525b73f229ccd76a6ec0e0e0bf2be57599768
 model_theory.bundled: 'No'
 model_theory.definability: 'No'
