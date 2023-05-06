@@ -1626,6 +1626,15 @@ algebra.module.ulift:
 algebra.monoid_algebra.basic:
   mathlib4_file: Mathlib/Algebra/MonoidAlgebra/Basic.lean
   mathlib4_pr: 2589
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3604
   ported: true
   source:
     commit: 2651125b48fc5c170ab1111afd0817c903b1fc6c
@@ -7308,6 +7317,15 @@ data.finsupp.antidiagonal:
 data.finsupp.basic:
   mathlib4_file: Mathlib/Data/Finsupp/Basic.lean
   mathlib4_pr: 1949
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3604
   ported: true
   source:
     commit: 57911c5a05a1b040598e1e15b189f035ac5cc33c
@@ -8361,10 +8379,12 @@ data.mv_polynomial.basic:
   mathlib4_pr: 2861
   mathlib4_sync_prs:
   - labels:
-    - color: f9c109
-      name: needs-mathlib-SHA
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 3604
   ported: true
   source:
