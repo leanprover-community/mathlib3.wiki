@@ -3618,8 +3618,8 @@ analysis.normed_space.basic:
   mathlib4_pr: 3280
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3812
@@ -9817,8 +9817,8 @@ data.set.intervals.monotone:
   mathlib4_pr: 1294
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3812
@@ -12336,8 +12336,8 @@ measure_theory.measurable_space:
   mathlib4_pr: 2174
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3814
@@ -16021,8 +16021,8 @@ topology.perfect:
   mathlib4_pr: 2069
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3814
