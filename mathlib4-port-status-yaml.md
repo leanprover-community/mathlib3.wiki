@@ -11493,10 +11493,10 @@ linear_algebra.isomorphisms:
     repo: leanprover-community/mathlib
 linear_algebra.lagrange:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Lagrange.lean
   mathlib4_pr: 3784
   ported: false
@@ -13976,10 +13976,10 @@ ring_theory.henselian:
   ported: false
 ring_theory.ideal.associated_prime:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Ideal/AssociatedPrime.lean
   mathlib4_pr: 3810
   ported: false
