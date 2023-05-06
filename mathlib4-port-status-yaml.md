@@ -11492,14 +11492,9 @@ linear_algebra.isomorphisms:
     commit: 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
     repo: leanprover-community/mathlib
 linear_algebra.lagrange:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Lagrange.lean
   mathlib4_pr: 3784
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
@@ -12460,7 +12455,21 @@ measure_theory.pi_system:
     commit: 98e83c3d541c77cdb7da20d79611a780ff8e7d90
     repo: leanprover-community/mathlib
 measure_theory.tactic:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: 33DBEC
+    name: meta
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/MeasureTheory/Tactic.lean
+  mathlib4_pr: 3816
   ported: false
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 model_theory.basic:
   mathlib4_file: Mathlib/ModelTheory/Basic.lean
   mathlib4_pr: 2296

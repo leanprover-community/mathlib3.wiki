@@ -2043,7 +2043,7 @@ linear_algebra.free_module.strong_rank_condition: 'No'
 linear_algebra.general_linear_group: Yes mathlib4#2035 2705404e701abc6b3127da906f40bae062a169c9
 linear_algebra.invariant_basis_number: Yes mathlib4#3025 5fd3186f1ec30a75d5f65732e3ce5e623382556f
 linear_algebra.isomorphisms: Yes mathlib4#2364 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
-linear_algebra.lagrange: No mathlib4#3784 70fd9563a21e7b963887c9360bd29b2393e6225a
+linear_algebra.lagrange: Yes mathlib4#3784 70fd9563a21e7b963887c9360bd29b2393e6225a
 linear_algebra.linear_independent: Yes mathlib4#2436 9d684a893c52e1d6692a504a118bfccbae04feeb
 linear_algebra.linear_pmap: Yes mathlib4#2422 8709a597a377df3433d863887978b3d01a07c587
 linear_algebra.matrix.absolute_value: Yes mathlib4#3597 ab0a2959c83b06280ef576bc830d4aa5fe8c8e61
@@ -2264,7 +2264,7 @@ measure_theory.measure.sub: 'No'
 measure_theory.measure.vector_measure: 'No'
 measure_theory.measure.with_density_vector_measure: 'No'
 measure_theory.pi_system: Yes mathlib4#2160 98e83c3d541c77cdb7da20d79611a780ff8e7d90
-measure_theory.tactic: 'No'
+measure_theory.tactic: No mathlib4#3816 f0c8bf9245297a541f468be517f1bde6195105e9
 model_theory.basic: Yes mathlib4#2296 369525b73f229ccd76a6ec0e0e0bf2be57599768
 model_theory.bundled: 'No'
 model_theory.definability: 'No'
