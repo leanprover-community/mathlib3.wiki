@@ -2088,7 +2088,7 @@ linear_algebra.matrix.transvection: Yes mathlib4#3700 0e2aab2b0d521f060f62a14d2c
 linear_algebra.matrix.zpow: Yes mathlib4#3671 03fda9112aa6708947da13944a19310684bfdfcb
 linear_algebra.multilinear.basic: Yes mathlib4#2450 ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
 linear_algebra.multilinear.basis: Yes mathlib4#3330 ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
-linear_algebra.multilinear.finite_dimensional: 'No'
+linear_algebra.multilinear.finite_dimensional: No mathlib4#3822 ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
 linear_algebra.multilinear.tensor_product: Yes mathlib4#3328 ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
 linear_algebra.orientation: No mathlib4#3777 ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
 linear_algebra.pi: Yes mathlib4#2250 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
