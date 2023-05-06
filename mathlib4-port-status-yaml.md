@@ -12384,7 +12384,7 @@ measure_theory.measure.measure_space:
   - color: E96E5B
     name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Measure/MeasureSpace.lean
-  mathlib4_pr: 3324
+  mathlib4_pr: 3818
   ported: false
   source:
     commit: 88fcb83fe7996142dfcfe7368d31304a9adc874a
@@ -12397,15 +12397,33 @@ measure_theory.measure.measure_space_def:
     commit: 146a2eed7ad5887ade571e073d0805d2ac618043
     repo: leanprover-community/mathlib
 measure_theory.measure.mutually_singular:
-  ported: false
-measure_theory.measure.null_measurable:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/MeasureTheory/Measure/MutuallySingular.lean
+  mathlib4_pr: 3818
+  ported: false
+  source:
+    commit: 70a4f2197832bceab57d7f41379b2592d1110570
+    repo: leanprover-community/mathlib
+measure_theory.measure.null_measurable:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Measure/NullMeasurable.lean
-  mathlib4_pr: 3349
+  mathlib4_pr: 3818
   ported: false
   source:
     commit: e4edb23029fff178210b9945dcb77d293f001e1c
@@ -12442,14 +12460,16 @@ measure_theory.pi_system:
     repo: leanprover-community/mathlib
 measure_theory.tactic:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: 33DBEC
-    name: meta
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Tactic.lean
-  mathlib4_pr: 3816
+  mathlib4_pr: 3818
   ported: false
   source:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
