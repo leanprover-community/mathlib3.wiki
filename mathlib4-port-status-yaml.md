@@ -12354,7 +12354,15 @@ measure_theory.integral.torus_integral:
 measure_theory.integral.vitali_caratheodory:
   ported: false
 measure_theory.lattice:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  mathlib4_file: Mathlib/MeasureTheory/Lattice.lean
+  mathlib4_pr: 3824
   ported: false
+  source:
+    commit: a95b442734d137aef46c1871e147089877fd0f62
+    repo: leanprover-community/mathlib
 measure_theory.measurable_space:
   mathlib4_file: Mathlib/MeasureTheory/MeasurableSpace.lean
   mathlib4_pr: 2174
@@ -12380,14 +12388,8 @@ measure_theory.measure.ae_measurable:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Measure/AEMeasurable.lean
-  mathlib4_pr: 3823
+  mathlib4_pr: 3824
   ported: false
   source:
     commit: 3310acfa9787aa171db6d4cba3945f6f275fe9f2
@@ -12422,14 +12424,8 @@ measure_theory.measure.measure_space:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Measure/MeasureSpace.lean
-  mathlib4_pr: 3823
+  mathlib4_pr: 3824
   ported: false
   source:
     commit: 88fcb83fe7996142dfcfe7368d31304a9adc874a
@@ -12514,14 +12510,8 @@ measure_theory.tactic:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Tactic.lean
-  mathlib4_pr: 3823
+  mathlib4_pr: 3824
   ported: false
   source:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
