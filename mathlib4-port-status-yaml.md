@@ -12282,7 +12282,21 @@ measure_theory.group.action:
 measure_theory.group.add_circle:
   ported: false
 measure_theory.group.arithmetic:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/MeasureTheory/Group/Arithmetic.lean
+  mathlib4_pr: 3823
   ported: false
+  source:
+    commit: a75898643b2d774cced9ae7c0b28c21663b99666
+    repo: leanprover-community/mathlib
 measure_theory.group.fundamental_domain:
   ported: false
 measure_theory.group.geometry_of_numbers:
@@ -12373,7 +12387,7 @@ measure_theory.measure.ae_measurable:
   - color: E96E5B
     name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Measure/AEMeasurable.lean
-  mathlib4_pr: 3821
+  mathlib4_pr: 3823
   ported: false
   source:
     commit: 3310acfa9787aa171db6d4cba3945f6f275fe9f2
@@ -12415,7 +12429,7 @@ measure_theory.measure.measure_space:
   - color: E96E5B
     name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Measure/MeasureSpace.lean
-  mathlib4_pr: 3821
+  mathlib4_pr: 3823
   ported: false
   source:
     commit: 88fcb83fe7996142dfcfe7368d31304a9adc874a
@@ -12509,7 +12523,7 @@ measure_theory.tactic:
   - color: E96E5B
     name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Tactic.lean
-  mathlib4_pr: 3821
+  mathlib4_pr: 3823
   ported: false
   source:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
