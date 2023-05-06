@@ -603,8 +603,8 @@ algebra.continued_fractions.computation.terminates_iff_rat:
   ported: false
 algebra.continued_fractions.computation.translations:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/ContinuedFractions/Computation/Translations.lean
@@ -11753,8 +11753,8 @@ linear_algebra.multilinear.tensor_product:
     repo: leanprover-community/mathlib
 linear_algebra.orientation:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Orientation.lean
