@@ -1624,16 +1624,9 @@ algebra.module.ulift:
 algebra.monoid_algebra.basic:
   mathlib4_file: Mathlib/Algebra/MonoidAlgebra/Basic.lean
   mathlib4_pr: 2589
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3604
   ported: true
   source:
-    commit: 2651125b48fc5c170ab1111afd0817c903b1fc6c
+    commit: f69db8cecc668e2d5894d7e9bfc491da60db3b9f
     repo: leanprover-community/mathlib
 algebra.monoid_algebra.degree:
   mathlib4_file: Mathlib/Algebra/MonoidAlgebra/Degree.lean
@@ -7306,16 +7299,9 @@ data.finsupp.antidiagonal:
 data.finsupp.basic:
   mathlib4_file: Mathlib/Data/Finsupp/Basic.lean
   mathlib4_pr: 1949
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3604
   ported: true
   source:
-    commit: 57911c5a05a1b040598e1e15b189f035ac5cc33c
+    commit: f69db8cecc668e2d5894d7e9bfc491da60db3b9f
     repo: leanprover-community/mathlib
 data.finsupp.big_operators:
   mathlib4_file: Mathlib/Data/Finsupp/BigOperators.lean
@@ -8364,16 +8350,9 @@ data.multiset.sum:
 data.mv_polynomial.basic:
   mathlib4_file: Mathlib/Data/MvPolynomial/Basic.lean
   mathlib4_pr: 2861
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3604
   ported: true
   source:
-    commit: 0b89934139d3be96f9dab477f10c20f9f93da580
+    commit: f69db8cecc668e2d5894d7e9bfc491da60db3b9f
     repo: leanprover-community/mathlib
 data.mv_polynomial.cardinal:
   mathlib4_file: Mathlib/Data/MvPolynomial/Cardinal.lean

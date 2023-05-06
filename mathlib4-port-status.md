@@ -312,7 +312,7 @@ algebra.module.submodule.lattice: Yes mathlib4#1898 f7fc89d5d5ff1db2d1242c7bb0e9
 algebra.module.submodule.pointwise: Yes mathlib4#2285 48085f140e684306f9e7da907cd5932056d1aded
 algebra.module.torsion: No please wait for mathlib3#14734
 algebra.module.ulift: Yes mathlib4#1880 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-algebra.monoid_algebra.basic: Yes mathlib4#2589 2651125b48fc5c170ab1111afd0817c903b1fc6c
+algebra.monoid_algebra.basic: Yes mathlib4#2589 f69db8cecc668e2d5894d7e9bfc491da60db3b9f
 algebra.monoid_algebra.degree: Yes mathlib4#2918 f694c7dead66f5d4c80f446c796a5aad14707f0e
 algebra.monoid_algebra.division: Yes mathlib4#3068 72c366d0475675f1309d3027d3d7d47ee4423951
 algebra.monoid_algebra.grading: 'No'
@@ -1351,7 +1351,7 @@ data.finset.sups: Yes mathlib4#1663 20715f4ac6819ef2453d9e5106ecd086a5dc2a5e
 data.finset.sym: Yes mathlib4#2168 02ba8949f486ebecf93fe7460f1ed0564b5e442c
 data.finsupp.alist: Yes mathlib4#1991 59694bd07f0a39c5beccba34bd9f413a160782bf
 data.finsupp.antidiagonal: Yes mathlib4#2142 0a0ec35061ed9960bf0e7ffb0335f44447b58977
-data.finsupp.basic: Yes mathlib4#1949 57911c5a05a1b040598e1e15b189f035ac5cc33c
+data.finsupp.basic: Yes mathlib4#1949 f69db8cecc668e2d5894d7e9bfc491da60db3b9f
 data.finsupp.big_operators: Yes mathlib4#1982 59694bd07f0a39c5beccba34bd9f413a160782bf
 data.finsupp.defs: Yes mathlib4#1807 842328d9df7e96fd90fc424e115679c15fb23a71
 data.finsupp.fin: Yes mathlib4#1895 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
@@ -1507,7 +1507,7 @@ data.multiset.range: Yes mathlib4#1528 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 data.multiset.sections: Yes mathlib4#1554 9003f28797c0664a49e4179487267c494477d853
 data.multiset.sort: Yes mathlib4#1639 008205aa645b3f194c1da47025c5f110c8406eab
 data.multiset.sum: Yes mathlib4#1546 9003f28797c0664a49e4179487267c494477d853
-data.mv_polynomial.basic: Yes mathlib4#2861 0b89934139d3be96f9dab477f10c20f9f93da580
+data.mv_polynomial.basic: Yes mathlib4#2861 f69db8cecc668e2d5894d7e9bfc491da60db3b9f
 data.mv_polynomial.cardinal: Yes mathlib4#3090 3cd7b577c6acf365f59a6376c5867533124eff6b
 data.mv_polynomial.comap: Yes mathlib4#2904 aba31c938d3243cc671be7091b28a1e0814647ee
 data.mv_polynomial.comm_ring: Yes mathlib4#2971 972aa4234fa56ce119d19506045158a9d76881fd
