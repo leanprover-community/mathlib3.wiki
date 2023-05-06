@@ -7827,7 +7827,7 @@ data.is_R_or_C.basic:
   mathlib4_pr: 3654
   ported: false
   source:
-    commit: 468b141b14016d54b479eb7a0fff1e360b7e3cf6
+    commit: 25580801f04aed44a0daf912d3760d0eaaf6d1bb
     repo: leanprover-community/mathlib
 data.is_R_or_C.lemmas:
   ported: false
