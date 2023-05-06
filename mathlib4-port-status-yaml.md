@@ -10323,8 +10323,6 @@ dynamics.ergodic.measure_preserving:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Dynamics/Ergodic/MeasurePreserving.lean
   mathlib4_pr: 3821
   ported: false
@@ -15044,7 +15042,17 @@ topology.algebra.mul_action:
     commit: d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
     repo: leanprover-community/mathlib
 topology.algebra.nonarchimedean.adic_topology:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Algebra/Nonarchimedean/AdicTopology.lean
+  mathlib4_pr: 3826
   ported: false
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 topology.algebra.nonarchimedean.bases:
   mathlib4_file: Mathlib/Topology/Algebra/Nonarchimedean/Bases.lean
   mathlib4_pr: 3476

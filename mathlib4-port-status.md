@@ -2780,7 +2780,7 @@ topology.algebra.module.strong_topology: Yes mathlib4#3684 b8627dbac120a9ad6267a
 topology.algebra.module.weak_dual: Yes mathlib4#3366 f2ce6086713c78a7f880485f7917ea547a215982
 topology.algebra.monoid: Yes mathlib4#2245 6efec6bb9fcaed3cf1baaddb2eaadd8a2a06679c
 topology.algebra.mul_action: Yes mathlib4#2013 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
-topology.algebra.nonarchimedean.adic_topology: 'No'
+topology.algebra.nonarchimedean.adic_topology: No mathlib4#3826 f0c8bf9245297a541f468be517f1bde6195105e9
 topology.algebra.nonarchimedean.bases: Yes mathlib4#3476 f2ce6086713c78a7f880485f7917ea547a215982
 topology.algebra.nonarchimedean.basic: Yes mathlib4#2958 83f81aea33931a1edb94ce0f32b9a5d484de6978
 topology.algebra.open_subgroup: Yes mathlib4#2889 83f81aea33931a1edb94ce0f32b9a5d484de6978
