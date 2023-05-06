@@ -16147,7 +16147,12 @@ topology.sheaves.locally_surjective:
 topology.sheaves.operations:
   ported: false
 topology.sheaves.presheaf:
+  mathlib4_file: Mathlib/Topology/Sheaves/Presheaf.lean
+  mathlib4_pr: 3828
   ported: false
+  source:
+    commit: 8a318021995877a44630c898d0b2bc376fceef3b
+    repo: leanprover-community/mathlib
 topology.sheaves.presheaf_of_functions:
   ported: false
 topology.sheaves.punit:

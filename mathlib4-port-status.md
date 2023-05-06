@@ -2968,7 +2968,7 @@ topology.sheaves.limits: 'No'
 topology.sheaves.local_predicate: 'No'
 topology.sheaves.locally_surjective: 'No'
 topology.sheaves.operations: 'No'
-topology.sheaves.presheaf: 'No'
+topology.sheaves.presheaf: No mathlib4#3828 8a318021995877a44630c898d0b2bc376fceef3b
 topology.sheaves.presheaf_of_functions: 'No'
 topology.sheaves.punit: 'No'
 topology.sheaves.sheaf: 'No'
