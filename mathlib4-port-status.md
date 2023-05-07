@@ -51,7 +51,7 @@ algebra.algebra.pi: Yes mathlib4#2549 b16045e4bf61c6fd619a1a68854ab3d605dcd017
 algebra.algebra.prod: Yes mathlib4#2383 28aa996fc6fb4317f0083c4e6daf79878d81be33
 algebra.algebra.restrict_scalars: Yes mathlib4#2563 c310cfdc40da4d99a10a58c33a95360ef9e6e0bf
 algebra.algebra.spectrum: 'No'
-algebra.algebra.subalgebra.basic: Yes mathlib4#2743 c4658a649d216f57e99621708b09dcb3dcccbd23
+algebra.algebra.subalgebra.basic: Yes mathlib4#2743 8130e5155d637db35907c272de9aec9dc851c03a
 algebra.algebra.subalgebra.pointwise: Yes mathlib4#2913 b2c707cd190a58ea0565c86695a19e99ccecc215
 algebra.algebra.subalgebra.tower: Yes mathlib4#2790 a35ddf20601f85f78cd57e7f5b09ed528d71b7af
 algebra.algebra.tower: Yes mathlib4#2548 71150516f28d9826c7341f8815b31f7d8770c212
@@ -306,7 +306,7 @@ algebra.module.pid: 'No'
 algebra.module.pointwise_pi: Yes mathlib4#1557 9003f28797c0664a49e4179487267c494477d853
 algebra.module.prod: Yes mathlib4#1282 a437a2499163d85d670479f69f625f461cc5fef9
 algebra.module.projective: Yes mathlib4#3335 405ea5cee7a7070ff8fb8dcb4cfb003532e34bce
-algebra.module.submodule.basic: Yes mathlib4#1888 155d5519569cecf21f48c534da8b729890e20ce6
+algebra.module.submodule.basic: Yes mathlib4#1888 8130e5155d637db35907c272de9aec9dc851c03a
 algebra.module.submodule.bilinear: Yes mathlib4#2531 6010cf523816335f7bae7f8584cb2edaace73940
 algebra.module.submodule.lattice: Yes mathlib4#1898 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.module.submodule.pointwise: Yes mathlib4#2285 48085f140e684306f9e7da907cd5932056d1aded
@@ -2546,7 +2546,7 @@ ring_theory.bezout: 'No'
 ring_theory.chain_of_divisors: Yes mathlib4#3056 f694c7dead66f5d4c80f446c796a5aad14707f0e
 ring_theory.class_group: 'No'
 ring_theory.complex: 'No'
-ring_theory.congruence: Yes mathlib4#1629 9003f28797c0664a49e4179487267c494477d853
+ring_theory.congruence: Yes mathlib4#1629 2f39bcbc98f8255490f8d4562762c9467694c809
 ring_theory.coprime.basic: Yes mathlib4#899 a95b16cbade0f938fc24abd05412bde1e84bab9b
 ring_theory.coprime.ideal: Yes mathlib4#2903 2bbc7e3884ba234309d2a43b19144105a753292e
 ring_theory.coprime.lemmas: Yes mathlib4#1692 509de852e1de55e1efa8eacfa11df0823f26f226
@@ -2595,7 +2595,7 @@ ring_theory.ideal.norm: 'No'
 ring_theory.ideal.operations: Yes mathlib4#2701 e7f0ddbf65bd7181a85edb74b64bdc35ba4bdc74
 ring_theory.ideal.over: 'No'
 ring_theory.ideal.prod: Yes mathlib4#2877 052f6013363326d50cb99c6939814a4b8eb7b301
-ring_theory.ideal.quotient: Yes mathlib4#2412 e064a7bf82ad94c3c17b5128bbd860d1ec34874e
+ring_theory.ideal.quotient: Yes mathlib4#2412 2f39bcbc98f8255490f8d4562762c9467694c809
 ring_theory.ideal.quotient_operations: Yes mathlib4#2757 d3acee0d776b15ffb8318f327325ff343cc8bdcc
 ring_theory.int.basic: Yes mathlib4#3014 e655e4ea5c6d02854696f97494997ba4c31be802
 ring_theory.integral_closure: 'No'

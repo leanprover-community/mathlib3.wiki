@@ -115,16 +115,9 @@ algebra.algebra.spectrum:
 algebra.algebra.subalgebra.basic:
   mathlib4_file: Mathlib/Algebra/Algebra/Subalgebra/Basic.lean
   mathlib4_pr: 2743
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3770
   ported: true
   source:
-    commit: c4658a649d216f57e99621708b09dcb3dcccbd23
+    commit: 8130e5155d637db35907c272de9aec9dc851c03a
     repo: leanprover-community/mathlib
 algebra.algebra.subalgebra.pointwise:
   mathlib4_file: Mathlib/Algebra/Algebra/Subalgebra/Pointwise.lean
@@ -1578,16 +1571,9 @@ algebra.module.projective:
 algebra.module.submodule.basic:
   mathlib4_file: Mathlib/Algebra/Module/Submodule/Basic.lean
   mathlib4_pr: 1888
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3770
   ported: true
   source:
-    commit: 155d5519569cecf21f48c534da8b729890e20ce6
+    commit: 8130e5155d637db35907c272de9aec9dc851c03a
     repo: leanprover-community/mathlib
 algebra.module.submodule.bilinear:
   mathlib4_file: Mathlib/Algebra/Module/Submodule/Bilinear.lean
@@ -13886,16 +13872,9 @@ ring_theory.complex:
 ring_theory.congruence:
   mathlib4_file: Mathlib/RingTheory/Congruence.lean
   mathlib4_pr: 1629
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3806
   ported: true
   source:
-    commit: 9003f28797c0664a49e4179487267c494477d853
+    commit: 2f39bcbc98f8255490f8d4562762c9467694c809
     repo: leanprover-community/mathlib
 ring_theory.coprime.basic:
   mathlib4_file: Mathlib/RingTheory/Coprime/Basic.lean
@@ -14091,16 +14070,9 @@ ring_theory.ideal.prod:
 ring_theory.ideal.quotient:
   mathlib4_file: Mathlib/RingTheory/Ideal/Quotient.lean
   mathlib4_pr: 2412
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3806
   ported: true
   source:
-    commit: e064a7bf82ad94c3c17b5128bbd860d1ec34874e
+    commit: 2f39bcbc98f8255490f8d4562762c9467694c809
     repo: leanprover-community/mathlib
 ring_theory.ideal.quotient_operations:
   mathlib4_file: Mathlib/RingTheory/Ideal/QuotientOperations.lean
