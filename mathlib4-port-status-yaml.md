@@ -595,14 +595,9 @@ algebra.continued_fractions.computation.correctness_terminating:
 algebra.continued_fractions.computation.terminates_iff_rat:
   ported: false
 algebra.continued_fractions.computation.translations:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/ContinuedFractions/Computation/Translations.lean
   mathlib4_pr: 3794
-  ported: false
+  ported: true
   source:
     commit: a7e36e48519ab281320c4d192da6a7b348ce40ad
     repo: leanprover-community/mathlib
