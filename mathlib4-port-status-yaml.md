@@ -10313,6 +10313,8 @@ dynamics.ergodic.measure_preserving:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Dynamics/Ergodic/MeasurePreserving.lean
   mathlib4_pr: 3821
   ported: false
@@ -12277,6 +12279,8 @@ measure_theory.group.arithmetic:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Group/Arithmetic.lean
   mathlib4_pr: 3823
   ported: false
@@ -12347,6 +12351,8 @@ measure_theory.lattice:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Lattice.lean
   mathlib4_pr: 3824
   ported: false
@@ -12382,6 +12388,8 @@ measure_theory.measure.ae_measurable:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Measure/AEMeasurable.lean
   mathlib4_pr: 3824
   ported: false
@@ -12422,6 +12430,8 @@ measure_theory.measure.measure_space:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Measure/MeasureSpace.lean
   mathlib4_pr: 3824
   ported: false
@@ -12443,8 +12453,8 @@ measure_theory.measure.mutually_singular:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Measure/MutuallySingular.lean
   mathlib4_pr: 3818
   ported: false
@@ -12466,8 +12476,8 @@ measure_theory.measure.open_pos:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Measure/OpenPos.lean
   mathlib4_pr: 3820
   ported: false
@@ -12510,6 +12520,8 @@ measure_theory.tactic:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Tactic.lean
   mathlib4_pr: 3824
   ported: false
