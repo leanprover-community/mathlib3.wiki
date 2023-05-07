@@ -10191,19 +10191,7 @@ data.vector.zip:
     commit: 1126441d6bccf98c81214a0780c73d499f6721fe
     repo: leanprover-community/mathlib
 data.vector3:
-  labels:
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
-  - color: 33DBEC
-    name: meta
-  mathlib4_file: Mathlib/Data/Vector3.lean
-  mathlib4_pr: 1204
   ported: false
-  source:
-    commit: 3d7987cda72abc473c7cdbbb075170e9ac620042
-    repo: leanprover-community/mathlib
 data.zmod.algebra:
   mathlib4_file: Mathlib/Data/ZMod/Algebra.lean
   mathlib4_pr: 2990
