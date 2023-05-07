@@ -210,7 +210,7 @@ algebra.group.with_one.units: Yes mathlib4#955 4e87c8477c6c38b753f050bc9664b94ee
 algebra.group_power.basic: Yes mathlib4#457 9b2660e1b25419042c8da10bf411aa3c67f14383
 algebra.group_power.identities: Yes mathlib4#531 c4658a649d216f57e99621708b09dcb3dcccbd23
 algebra.group_power.lemmas: Yes mathlib4#507 e655e4ea5c6d02854696f97494997ba4c31be802
-algebra.group_power.order: Yes mathlib4#1043 dd4c2044a9dee231309637e7fd4e61aea1506e33
+algebra.group_power.order: Yes mathlib4#1043 00f91228655eecdcd3ac97a7fd8dbcb139fe990a
 algebra.group_power.ring: Yes mathlib4#979 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 algebra.group_ring_action.basic: Yes _ 207cfac9fcd06138865b5d04f7091e46d9320432
 algebra.group_ring_action.invariant: Yes mathlib4#2970 e7bab9a85e92cf46c02cb4725a7be2f04691e3a7
@@ -422,7 +422,7 @@ algebra.ring.commute: Yes mathlib4#759 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 algebra.ring.comp_typeclasses: Yes mathlib4#1226 207cfac9fcd06138865b5d04f7091e46d9320432
 algebra.ring.defs: Yes mathlib4#655 76de8ae01554c3b37d66544866659ff174e66e1f
 algebra.ring.divisibility: Yes mathlib4#864 e8638a0fcaf73e4500469f368ef9494e495099b3
-algebra.ring.equiv: Yes mathlib4#1077 a59dad53320b73ef180174aae867addd707ef00e
+algebra.ring.equiv: Yes mathlib4#1077 00f91228655eecdcd3ac97a7fd8dbcb139fe990a
 algebra.ring.fin: Yes mathlib4#1800 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 algebra.ring.idempotents: Yes mathlib4#918 655994e298904d7e5bbd1e18c95defd7b543eb94
 algebra.ring.inj_surj: Yes mathlib4#734 a148d797a1094ab554ad4183a4ad6f130358ef64
@@ -1782,7 +1782,7 @@ data.ulift: Yes mathlib4#703 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
 data.vector.basic: Yes mathlib4#1633 f694c7dead66f5d4c80f446c796a5aad14707f0e
 data.vector.mem: Yes mathlib4#1697 509de852e1de55e1efa8eacfa11df0823f26f226
 data.vector.zip: Yes mathlib4#1705 1126441d6bccf98c81214a0780c73d499f6721fe
-data.vector3: 'No'
+data.vector3: No mathlib4#1204 3d7987cda72abc473c7cdbbb075170e9ac620042
 data.zmod.algebra: Yes mathlib4#2990 972aa4234fa56ce119d19506045158a9d76881fd
 data.zmod.basic: Yes mathlib4#2870 74ad1c88c77e799d2fea62801d1dbbd698cff1b7
 data.zmod.coprime: Yes mathlib4#3019 4b4975cf92a1ffe2ddfeff6ff91b0c46a9162bf5
@@ -2505,6 +2505,8 @@ probability.integration: 'No'
 probability.kernel.basic: 'No'
 probability.kernel.composition: 'No'
 probability.kernel.invariance: 'No'
+probability.kernel.measurable_integral: 'No'
+probability.kernel.with_density: 'No'
 probability.martingale.basic: 'No'
 probability.martingale.borel_cantelli: 'No'
 probability.martingale.centering: 'No'

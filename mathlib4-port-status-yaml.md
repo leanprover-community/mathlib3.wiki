@@ -1043,16 +1043,9 @@ algebra.group_power.lemmas:
 algebra.group_power.order:
   mathlib4_file: Mathlib/Algebra/GroupPower/Order.lean
   mathlib4_pr: 1043
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3813
   ported: true
   source:
-    commit: dd4c2044a9dee231309637e7fd4e61aea1506e33
+    commit: 00f91228655eecdcd3ac97a7fd8dbcb139fe990a
     repo: leanprover-community/mathlib
 algebra.group_power.ring:
   mathlib4_file: Mathlib/Algebra/GroupPower/Ring.lean
@@ -2380,16 +2373,9 @@ algebra.ring.divisibility:
 algebra.ring.equiv:
   mathlib4_file: Mathlib/Algebra/Ring/Equiv.lean
   mathlib4_pr: 1077
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3813
   ported: true
   source:
-    commit: a59dad53320b73ef180174aae867addd707ef00e
+    commit: 00f91228655eecdcd3ac97a7fd8dbcb139fe990a
     repo: leanprover-community/mathlib
 algebra.ring.fin:
   mathlib4_file: Mathlib/Algebra/Ring/Fin.lean
@@ -10191,7 +10177,19 @@ data.vector.zip:
     commit: 1126441d6bccf98c81214a0780c73d499f6721fe
     repo: leanprover-community/mathlib
 data.vector3:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: 33DBEC
+    name: meta
+  mathlib4_file: Mathlib/Data/Vector3.lean
+  mathlib4_pr: 1204
   ported: false
+  source:
+    commit: 3d7987cda72abc473c7cdbbb075170e9ac620042
+    repo: leanprover-community/mathlib
 data.zmod.algebra:
   mathlib4_file: Mathlib/Data/ZMod/Algebra.lean
   mathlib4_pr: 2990
@@ -13759,6 +13757,10 @@ probability.kernel.basic:
 probability.kernel.composition:
   ported: false
 probability.kernel.invariance:
+  ported: false
+probability.kernel.measurable_integral:
+  ported: false
+probability.kernel.with_density:
   ported: false
 probability.martingale.basic:
   ported: false
