@@ -3962,6 +3962,8 @@ category_theory.abelian.projective:
   ported: false
 category_theory.abelian.pseudoelements:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Pseudoelements.lean
