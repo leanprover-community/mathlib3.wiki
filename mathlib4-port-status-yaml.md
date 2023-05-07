@@ -117,8 +117,8 @@ algebra.algebra.subalgebra.basic:
   mathlib4_pr: 2743
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3770
@@ -1580,8 +1580,8 @@ algebra.module.submodule.basic:
   mathlib4_pr: 1888
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3770
@@ -13878,8 +13878,8 @@ ring_theory.congruence:
   mathlib4_pr: 1629
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3806
@@ -14083,8 +14083,8 @@ ring_theory.ideal.quotient:
   mathlib4_pr: 2412
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3806
