@@ -8348,8 +8348,8 @@ data.mv_polynomial.basic:
   mathlib4_pr: 2861
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3829
@@ -15011,8 +15011,8 @@ topology.algebra.mul_action:
     repo: leanprover-community/mathlib
 topology.algebra.nonarchimedean.adic_topology:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/Algebra/Nonarchimedean/AdicTopology.lean
@@ -15445,8 +15445,6 @@ topology.continuous_function.algebra:
     name: help-wanted
   - color: e899cd
     name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/ContinuousFunction/Algebra.lean
