@@ -5620,8 +5620,6 @@ category_theory.preadditive.generator:
     repo: leanprover-community/mathlib
 category_theory.preadditive.hom_orthogonal:
   labels:
-  - color: cc317c
-    name: help-wanted
   - color: ffee44
     name: awaiting-review
   - color: 006B75
