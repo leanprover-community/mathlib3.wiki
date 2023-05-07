@@ -596,8 +596,8 @@ algebra.continued_fractions.computation.terminates_iff_rat:
   ported: false
 algebra.continued_fractions.computation.translations:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/ContinuedFractions/Computation/Translations.lean
