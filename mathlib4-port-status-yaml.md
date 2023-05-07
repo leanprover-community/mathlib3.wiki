@@ -1045,8 +1045,8 @@ algebra.group_power.order:
   mathlib4_pr: 1043
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3813
@@ -2382,8 +2382,8 @@ algebra.ring.equiv:
   mathlib4_pr: 1077
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3813
