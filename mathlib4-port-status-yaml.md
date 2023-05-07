@@ -8346,16 +8346,9 @@ data.multiset.sum:
 data.mv_polynomial.basic:
   mathlib4_file: Mathlib/Data/MvPolynomial/Basic.lean
   mathlib4_pr: 2861
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3829
   ported: true
   source:
-    commit: f69db8cecc668e2d5894d7e9bfc491da60db3b9f
+    commit: 4e529b03dd62b7b7d13806c3fb974d9d4848910e
     repo: leanprover-community/mathlib
 data.mv_polynomial.cardinal:
   mathlib4_file: Mathlib/Data/MvPolynomial/Cardinal.lean
@@ -11802,7 +11795,15 @@ linear_algebra.projective_space.independence:
     commit: 1e82f5ec4645f6a92bb9e02fce51e44e3bc3e1fe
     repo: leanprover-community/mathlib
 linear_algebra.projective_space.subspace:
+  labels:
+  - color: e899cd
+    name: WIP
+  mathlib4_file: Mathlib/LinearAlgebra/ProjectiveSpace/Subspace.lean
+  mathlib4_pr: 3832
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 linear_algebra.quadratic_form.basic:
   ported: false
 linear_algebra.quadratic_form.complex:

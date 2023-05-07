@@ -1507,7 +1507,7 @@ data.multiset.range: Yes mathlib4#1528 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 data.multiset.sections: Yes mathlib4#1554 9003f28797c0664a49e4179487267c494477d853
 data.multiset.sort: Yes mathlib4#1639 008205aa645b3f194c1da47025c5f110c8406eab
 data.multiset.sum: Yes mathlib4#1546 9003f28797c0664a49e4179487267c494477d853
-data.mv_polynomial.basic: Yes mathlib4#2861 f69db8cecc668e2d5894d7e9bfc491da60db3b9f
+data.mv_polynomial.basic: Yes mathlib4#2861 4e529b03dd62b7b7d13806c3fb974d9d4848910e
 data.mv_polynomial.cardinal: Yes mathlib4#3090 3cd7b577c6acf365f59a6376c5867533124eff6b
 data.mv_polynomial.comap: Yes mathlib4#2904 aba31c938d3243cc671be7091b28a1e0814647ee
 data.mv_polynomial.comm_ring: Yes mathlib4#2971 972aa4234fa56ce119d19506045158a9d76881fd
@@ -2097,7 +2097,7 @@ linear_algebra.prod: Yes mathlib4#2415 bd9851ca476957ea4549eb19b40e7b5ade9428cc
 linear_algebra.projection: Yes mathlib4#2431 6d584f1709bedbed9175bd9350df46599bdd7213
 linear_algebra.projective_space.basic: Yes mathlib4#3692 c4658a649d216f57e99621708b09dcb3dcccbd23
 linear_algebra.projective_space.independence: Yes mathlib4#3728 1e82f5ec4645f6a92bb9e02fce51e44e3bc3e1fe
-linear_algebra.projective_space.subspace: 'No'
+linear_algebra.projective_space.subspace: No mathlib4#3832 70fd9563a21e7b963887c9360bd29b2393e6225a
 linear_algebra.quadratic_form.basic: 'No'
 linear_algebra.quadratic_form.complex: 'No'
 linear_algebra.quadratic_form.isometry: 'No'
