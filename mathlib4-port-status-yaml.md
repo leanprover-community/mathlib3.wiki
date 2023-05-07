@@ -8350,6 +8350,15 @@ data.multiset.sum:
 data.mv_polynomial.basic:
   mathlib4_file: Mathlib/Data/MvPolynomial/Basic.lean
   mathlib4_pr: 2861
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 3829
   ported: true
   source:
     commit: f69db8cecc668e2d5894d7e9bfc491da60db3b9f
