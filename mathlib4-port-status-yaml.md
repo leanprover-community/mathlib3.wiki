@@ -6484,18 +6484,32 @@ computability.language:
     repo: leanprover-community/mathlib
 computability.partrec:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: e899cd
+    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Computability/Partrec.lean
-  mathlib4_pr: 3830
+  mathlib4_pr: 3833
   ported: false
   source:
     commit: 9ee02c6c2208fd7795005aa394107c0374906cca
     repo: leanprover-community/mathlib
 computability.partrec_code:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Computability/PartrecCode.lean
+  mathlib4_pr: 3833
   ported: false
+  source:
+    commit: 6155d4351090a6fad236e3d2e4e0e4e7342668e8
+    repo: leanprover-community/mathlib
 computability.primrec:
   mathlib4_file: Mathlib/Computability/Primrec.lean
   mathlib4_pr: 2360
@@ -15407,7 +15421,15 @@ topology.category.Top.limits.pullbacks:
     commit: 178a32653e369dce2da68dc6b2694e385d484ef1
     repo: leanprover-community/mathlib
 topology.category.Top.open_nhds:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Category/Top/OpenNhds.lean
+  mathlib4_pr: 3834
   ported: false
+  source:
+    commit: 1ec4876214bf9f1ddfbf97ae4b0d777ebd5d6938
+    repo: leanprover-community/mathlib
 topology.category.Top.opens:
   mathlib4_file: Mathlib/Topology/Category/Top/Opens.lean
   mathlib4_pr: 3662

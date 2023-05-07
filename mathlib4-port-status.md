@@ -1230,8 +1230,8 @@ computability.encoding: Yes mathlib4#2799 b6395b3a5acd655b16385fa0cdbf1961d6c34b
 computability.epsilon_NFA: Yes mathlib4#2386 28aa996fc6fb4317f0083c4e6daf79878d81be33
 computability.halting: 'No'
 computability.language: Yes mathlib4#1453 a239cd3e7ac2c7cde36c913808f9d40c411344f6
-computability.partrec: No mathlib4#3830 9ee02c6c2208fd7795005aa394107c0374906cca
-computability.partrec_code: 'No'
+computability.partrec: No mathlib4#3833 9ee02c6c2208fd7795005aa394107c0374906cca
+computability.partrec_code: No mathlib4#3833 6155d4351090a6fad236e3d2e4e0e4e7342668e8
 computability.primrec: Yes mathlib4#2360 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 computability.reduce: 'No'
 computability.regular_expressions: Yes mathlib4#2306 369525b73f229ccd76a6ec0e0e0bf2be57599768
@@ -2838,7 +2838,7 @@ topology.category.Top.limits.cofiltered: 'No'
 topology.category.Top.limits.konig: 'No'
 topology.category.Top.limits.products: No mathlib4#3709 178a32653e369dce2da68dc6b2694e385d484ef1
 topology.category.Top.limits.pullbacks: No mathlib4#3802 178a32653e369dce2da68dc6b2694e385d484ef1
-topology.category.Top.open_nhds: 'No'
+topology.category.Top.open_nhds: No mathlib4#3834 1ec4876214bf9f1ddfbf97ae4b0d777ebd5d6938
 topology.category.Top.opens: Yes mathlib4#3662 d39590fc8728fbf6743249802486f8c91ffe07bc
 topology.category.TopCommRing: 'No'
 topology.category.UniformSpace: 'No'
