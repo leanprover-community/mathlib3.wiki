@@ -12947,8 +12947,8 @@ order.category.FinBoolAlg:
   ported: false
 order.category.FinPartOrd:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Order/Category/FinPartOrdCat.lean
