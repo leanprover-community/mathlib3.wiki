@@ -1230,7 +1230,7 @@ computability.encoding: Yes mathlib4#2799 b6395b3a5acd655b16385fa0cdbf1961d6c34b
 computability.epsilon_NFA: Yes mathlib4#2386 28aa996fc6fb4317f0083c4e6daf79878d81be33
 computability.halting: 'No'
 computability.language: Yes mathlib4#1453 a239cd3e7ac2c7cde36c913808f9d40c411344f6
-computability.partrec: 'No'
+computability.partrec: No mathlib4#3830 9ee02c6c2208fd7795005aa394107c0374906cca
 computability.partrec_code: 'No'
 computability.primrec: Yes mathlib4#2360 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 computability.reduce: 'No'

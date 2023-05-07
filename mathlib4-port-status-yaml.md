@@ -6497,7 +6497,19 @@ computability.language:
     commit: a239cd3e7ac2c7cde36c913808f9d40c411344f6
     repo: leanprover-community/mathlib
 computability.partrec:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Computability/Partrec.lean
+  mathlib4_pr: 3830
   ported: false
+  source:
+    commit: 9ee02c6c2208fd7795005aa394107c0374906cca
+    repo: leanprover-community/mathlib
 computability.partrec_code:
   ported: false
 computability.primrec:
@@ -12275,8 +12287,6 @@ measure_theory.group.arithmetic:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Group/Arithmetic.lean
   mathlib4_pr: 3823
   ported: false
