@@ -13105,6 +13105,13 @@ order.directed:
 order.disjoint:
   mathlib4_file: Mathlib/Order/Disjoint.lean
   mathlib4_pr: 773
+  mathlib4_sync_prs:
+  - labels:
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E35DA4
+      name: forward-port-placeholder
+    num: 3842
   ported: true
   source:
     commit: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
@@ -14841,7 +14848,17 @@ topology.algebra.continuous_affine_map:
 topology.algebra.continuous_monoid_hom:
   ported: false
 topology.algebra.equicontinuity:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Algebra/Equicontinuity.lean
+  mathlib4_pr: 3841
   ported: false
+  source:
+    commit: 01ad394a11bf06b950232720cf7e8fc6b22f0d6a
+    repo: leanprover-community/mathlib
 topology.algebra.field:
   mathlib4_file: Mathlib/Topology/Algebra/Field.lean
   mathlib4_pr: 2617
