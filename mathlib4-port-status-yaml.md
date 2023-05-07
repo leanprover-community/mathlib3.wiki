@@ -12946,7 +12946,17 @@ order.category.DistLat:
 order.category.FinBoolAlg:
   ported: false
 order.category.FinPartOrd:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Order/Category/FinPartOrdCat.lean
+  mathlib4_pr: 3831
   ported: false
+  source:
+    commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
+    repo: leanprover-community/mathlib
 order.category.Frm:
   ported: false
 order.category.HeytAlg:
