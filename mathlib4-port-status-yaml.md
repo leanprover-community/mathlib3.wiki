@@ -3961,7 +3961,15 @@ category_theory.abelian.opposite:
 category_theory.abelian.projective:
   ported: false
 category_theory.abelian.pseudoelements:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Abelian/Pseudoelements.lean
+  mathlib4_pr: 3843
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.abelian.right_derived:
   ported: false
 category_theory.abelian.subobject:
