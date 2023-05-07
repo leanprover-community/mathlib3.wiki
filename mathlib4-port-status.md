@@ -354,7 +354,7 @@ algebra.order.hom.ring: Yes mathlib4#1482 92ca63f0fb391a9ca5f22d2409a6080e786d99
 algebra.order.interval: 'No'
 algebra.order.invertible: Yes mathlib4#1006 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 algebra.order.kleene: Yes mathlib4#2164 98e83c3d541c77cdb7da20d79611a780ff8e7d90
-algebra.order.lattice_group: Yes mathlib4#934 474656fdf40ae1741dfffcdd7c685a0f198da61a
+algebra.order.lattice_group: Yes mathlib4#934 db07e6feaf211fe704c1e79ba5f480fd6d218523
 algebra.order.module: Yes mathlib4#1573 9003f28797c0664a49e4179487267c494477d853
 algebra.order.monoid.basic: Yes mathlib4#872 9b2660e1b25419042c8da10bf411aa3c67f14383
 algebra.order.monoid.cancel.basic: Yes mathlib4#883 f1a2caaf51ef593799107fe9a8d5e411599f3996

@@ -1913,7 +1913,7 @@ algebra.order.lattice_group:
   mathlib4_pr: 934
   ported: true
   source:
-    commit: 474656fdf40ae1741dfffcdd7c685a0f198da61a
+    commit: db07e6feaf211fe704c1e79ba5f480fd6d218523
     repo: leanprover-community/mathlib
 algebra.order.module:
   mathlib4_file: Mathlib/Algebra/Order/Module.lean
