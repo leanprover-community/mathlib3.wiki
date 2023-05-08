@@ -12918,6 +12918,8 @@ order.category.DistLat:
   source:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
     repo: leanprover-community/mathlib
+order.category.FinBddDistLat:
+  ported: false
 order.category.FinBoolAlg:
   ported: false
 order.category.FinPartOrd:
