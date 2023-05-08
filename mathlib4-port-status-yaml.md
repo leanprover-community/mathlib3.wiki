@@ -6818,10 +6818,10 @@ data.complex.module:
     repo: leanprover-community/mathlib
 data.complex.orientation:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   - color: acff3f
     name: easy
   mathlib4_file: Mathlib/Data/Complex/Orientation.lean
