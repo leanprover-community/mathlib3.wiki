@@ -11730,10 +11730,10 @@ linear_algebra.multilinear.tensor_product:
     repo: leanprover-community/mathlib
 linear_algebra.orientation:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Orientation.lean
   mathlib4_pr: 3777
   ported: false
