@@ -15396,8 +15396,6 @@ topology.category.Top.limits.products:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Topology/Category/Top/Limits/Products.lean
   mathlib4_pr: 3709
   ported: false
