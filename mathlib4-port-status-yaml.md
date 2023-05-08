@@ -6473,16 +6473,9 @@ computability.language:
     commit: a239cd3e7ac2c7cde36c913808f9d40c411344f6
     repo: leanprover-community/mathlib
 computability.partrec:
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Computability/Partrec.lean
-  mathlib4_pr: 3833
-  ported: false
+  mathlib4_pr: 3830
+  ported: true
   source:
     commit: 9ee02c6c2208fd7795005aa394107c0374906cca
     repo: leanprover-community/mathlib
@@ -10114,10 +10107,10 @@ data.sym.basic:
     repo: leanprover-community/mathlib
 data.sym.card:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Sym/Card.lean
   mathlib4_pr: 3109
   ported: false
@@ -15413,6 +15406,8 @@ topology.category.Top.limits.products:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Topology/Category/Top/Limits/Products.lean
   mathlib4_pr: 3709
   ported: false
@@ -15425,6 +15420,8 @@ topology.category.Top.limits.pullbacks:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Topology/Category/Top/Limits/Pullbacks.lean
   mathlib4_pr: 3802
   ported: false
