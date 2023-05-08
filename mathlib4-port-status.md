@@ -2265,7 +2265,7 @@ measure_theory.measure.sub: 'No'
 measure_theory.measure.vector_measure: 'No'
 measure_theory.measure.with_density_vector_measure: 'No'
 measure_theory.pi_system: Yes mathlib4#2160 98e83c3d541c77cdb7da20d79611a780ff8e7d90
-measure_theory.tactic: No mathlib4#3824 f0c8bf9245297a541f468be517f1bde6195105e9
+measure_theory.tactic: Yes mathlib4#3816 f0c8bf9245297a541f468be517f1bde6195105e9
 model_theory.basic: Yes mathlib4#2296 369525b73f229ccd76a6ec0e0e0bf2be57599768
 model_theory.bundled: 'No'
 model_theory.definability: 'No'
