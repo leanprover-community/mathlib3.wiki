@@ -14347,17 +14347,7 @@ ring_theory.polynomial.pochhammer:
     commit: 53b216bcc1146df1c4a0a86877890ea9f1f01589
     repo: leanprover-community/mathlib
 ring_theory.polynomial.quotient:
-  labels:
-  - color: cc317c
-    name: help-wanted
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/RingTheory/Polynomial/Quotient.lean
-  mathlib4_pr: 3292
   ported: false
-  source:
-    commit: 61d8b8248633da198afea97ae7a90ee63bdf8c1c
-    repo: leanprover-community/mathlib
 ring_theory.polynomial.rational_root:
   ported: false
 ring_theory.polynomial.scale_roots:
