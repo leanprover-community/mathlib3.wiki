@@ -6476,6 +6476,8 @@ computability.partrec_code:
     name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Computability/PartrecCode.lean
   mathlib4_pr: 3833
   ported: false
@@ -11772,8 +11774,10 @@ linear_algebra.projective_space.independence:
     repo: leanprover-community/mathlib
 linear_algebra.projective_space.subspace:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/LinearAlgebra/ProjectiveSpace/Subspace.lean
   mathlib4_pr: 3832
   ported: false
