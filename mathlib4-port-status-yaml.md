@@ -2321,10 +2321,8 @@ algebra.ring.basic:
     repo: leanprover-community/mathlib
 algebra.ring.boolean_ring:
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: c5c5c5
-    name: please-adopt
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Ring/BooleanRing.lean
