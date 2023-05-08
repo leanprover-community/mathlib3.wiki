@@ -3862,14 +3862,9 @@ analysis.specific_limits.basic:
 analysis.specific_limits.floor_pow:
   ported: false
 analysis.specific_limits.normed:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/SpecificLimits/Normed.lean
   mathlib4_pr: 3419
-  ported: false
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
@@ -6479,8 +6474,6 @@ computability.partrec_code:
   labels:
   - color: e899cd
     name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Computability/PartrecCode.lean
@@ -11720,14 +11713,9 @@ linear_algebra.multilinear.tensor_product:
     commit: ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
     repo: leanprover-community/mathlib
 linear_algebra.orientation:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Orientation.lean
   mathlib4_pr: 3777
-  ported: false
+  ported: true
   source:
     commit: ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
     repo: leanprover-community/mathlib
@@ -14347,7 +14335,17 @@ ring_theory.polynomial.pochhammer:
     commit: 53b216bcc1146df1c4a0a86877890ea9f1f01589
     repo: leanprover-community/mathlib
 ring_theory.polynomial.quotient:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Polynomial/Quotient.lean
+  mathlib4_pr: 3292
   ported: false
+  source:
+    commit: 61d8b8248633da198afea97ae7a90ee63bdf8c1c
+    repo: leanprover-community/mathlib
 ring_theory.polynomial.rational_root:
   ported: false
 ring_theory.polynomial.scale_roots:

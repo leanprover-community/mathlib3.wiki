@@ -802,7 +802,7 @@ analysis.special_functions.trigonometric.inverse_deriv: 'No'
 analysis.special_functions.trigonometric.series: 'No'
 analysis.specific_limits.basic: Yes mathlib4#3242 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
 analysis.specific_limits.floor_pow: 'No'
-analysis.specific_limits.normed: No mathlib4#3419 f2ce6086713c78a7f880485f7917ea547a215982
+analysis.specific_limits.normed: Yes mathlib4#3419 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.subadditive: Yes mathlib4#2772 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.sum_integral_comparisons: 'No'
 analysis.von_neumann_algebra.basic: 'No'
@@ -2091,7 +2091,7 @@ linear_algebra.multilinear.basic: Yes mathlib4#2450 ce11c3c2a285bbe6937e26d9792f
 linear_algebra.multilinear.basis: Yes mathlib4#3330 ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
 linear_algebra.multilinear.finite_dimensional: No mathlib4#3822 ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
 linear_algebra.multilinear.tensor_product: Yes mathlib4#3328 ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
-linear_algebra.orientation: No mathlib4#3777 ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
+linear_algebra.orientation: Yes mathlib4#3777 ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
 linear_algebra.pi: Yes mathlib4#2250 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 linear_algebra.pi_tensor_product: No mathlib4#3361 ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
 linear_algebra.prod: Yes mathlib4#2415 bd9851ca476957ea4549eb19b40e7b5ade9428cc
@@ -2659,7 +2659,7 @@ ring_theory.polynomial.hermite: No Do not port without pinging @lukemantle who i
   actively developing this new file
 ring_theory.polynomial.opposites: Yes mathlib4#2868 63417e01fbc711beaf25fa73b6edb395c0cfddd0
 ring_theory.polynomial.pochhammer: Yes mathlib4#2733 53b216bcc1146df1c4a0a86877890ea9f1f01589
-ring_theory.polynomial.quotient: 'No'
+ring_theory.polynomial.quotient: No mathlib4#3292 61d8b8248633da198afea97ae7a90ee63bdf8c1c
 ring_theory.polynomial.rational_root: 'No'
 ring_theory.polynomial.scale_roots: Yes mathlib4#2841 40ac1b258344e0c2b4568dc37bfad937ec35a727
 ring_theory.polynomial.selmer: 'No'
