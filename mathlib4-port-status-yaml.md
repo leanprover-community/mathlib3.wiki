@@ -3581,6 +3581,8 @@ analysis.normed_space.compact_operator:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/NormedSpace/CompactOperator.lean
   mathlib4_pr: 3805
   ported: false
