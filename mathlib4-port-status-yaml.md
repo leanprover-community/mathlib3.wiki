@@ -6815,7 +6815,17 @@ data.complex.module:
     commit: c7bce2818663f456335892ddbdd1809f111a5b72
     repo: leanprover-community/mathlib
 data.complex.orientation:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  - color: acff3f
+    name: easy
+  mathlib4_file: Mathlib/Data/Complex/Orientation.lean
+  mathlib4_pr: 3849
   ported: false
+  source:
+    commit: cd8fafa2fac98e1a67097e8a91ad9901cfde48af
+    repo: leanprover-community/mathlib
 data.countable.basic:
   mathlib4_file: Mathlib/Data/Countable/Basic.lean
   mathlib4_pr: 1787
