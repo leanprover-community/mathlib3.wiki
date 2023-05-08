@@ -168,7 +168,7 @@ algebra.big_operators.basic:
   mathlib4_pr: 1628
   ported: true
   source:
-    commit: c227d107bbada5d0d9d20287e3282c0a7f1651a0
+    commit: fa2309577c7009ea243cffdf990cd6c84f0ad497
     repo: leanprover-community/mathlib
 algebra.big_operators.fin:
   mathlib4_file: Mathlib/Algebra/BigOperators/Fin.lean
@@ -247,7 +247,7 @@ algebra.big_operators.pi:
   mathlib4_pr: 1687
   ported: true
   source:
-    commit: 509de852e1de55e1efa8eacfa11df0823f26f226
+    commit: fa2309577c7009ea243cffdf990cd6c84f0ad497
     repo: leanprover-community/mathlib
 algebra.big_operators.ring:
   mathlib4_file: Mathlib/Algebra/BigOperators/Ring.lean
@@ -3474,7 +3474,12 @@ analysis.normed.group.pointwise:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.normed.group.quotient:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Normed/Group/Quotient.lean
+  mathlib4_pr: 3457
+  ported: true
+  source:
+    commit: 2196ab363eb097c008d4497125e0dde23fb36db2
+    repo: leanprover-community/mathlib
 analysis.normed.group.seminorm:
   mathlib4_file: Mathlib/Analysis/Normed/Group/Seminorm.lean
   mathlib4_pr: 2400

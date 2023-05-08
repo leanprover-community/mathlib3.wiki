@@ -59,7 +59,7 @@ algebra.algebra.unitization: Yes mathlib4#2892 8f66240cab125b938b327d3850169d490
 algebra.algebraic_card: 'No'
 algebra.associated: Yes mathlib4#1098 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
 algebra.big_operators.associated: Yes mathlib4#1943 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-algebra.big_operators.basic: Yes mathlib4#1628 c227d107bbada5d0d9d20287e3282c0a7f1651a0
+algebra.big_operators.basic: Yes mathlib4#1628 fa2309577c7009ea243cffdf990cd6c84f0ad497
 algebra.big_operators.fin: Yes mathlib4#1848 cdb01be3c499930fd29be05dce960f4d8d201c54
 algebra.big_operators.finprod: Yes mathlib4#1766 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 algebra.big_operators.finsupp: Yes mathlib4#1900 842328d9df7e96fd90fc424e115679c15fb23a71
@@ -70,7 +70,7 @@ algebra.big_operators.nat_antidiagonal: Yes mathlib4#1656 008205aa645b3f194c1da4
 algebra.big_operators.norm_num: 'No'
 algebra.big_operators.option: Yes mathlib4#1653 008205aa645b3f194c1da47025c5f110c8406eab
 algebra.big_operators.order: Yes mathlib4#1673 824f9ae93a4f5174d2ea948e2d75843dd83447bb
-algebra.big_operators.pi: Yes mathlib4#1687 509de852e1de55e1efa8eacfa11df0823f26f226
+algebra.big_operators.pi: Yes mathlib4#1687 fa2309577c7009ea243cffdf990cd6c84f0ad497
 algebra.big_operators.ring: Yes mathlib4#1645 008205aa645b3f194c1da47025c5f110c8406eab
 algebra.big_operators.ring_equiv: Yes mathlib4#1647 008205aa645b3f194c1da47025c5f110c8406eab
 algebra.bounds: Yes mathlib4#1452 dd71334db81d0bd444af1ee339a29298bef40734
@@ -694,7 +694,7 @@ analysis.normed.group.hom: Yes mathlib4#2748 3c4225288b55380a90df078ebae0991080b
 analysis.normed.group.hom_completion: Yes mathlib4#2818 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 analysis.normed.group.infinite_sum: Yes mathlib4#2753 9a59dcb7a2d06bf55da57b9030169219980660cd
 analysis.normed.group.pointwise: Yes mathlib4#3331 f2ce6086713c78a7f880485f7917ea547a215982
-analysis.normed.group.quotient: 'No'
+analysis.normed.group.quotient: Yes mathlib4#3457 2196ab363eb097c008d4497125e0dde23fb36db2
 analysis.normed.group.seminorm: Yes mathlib4#2400 09079525fd01b3dda35e96adaa08d2f943e1648c
 analysis.normed.order.basic: Yes mathlib4#3391 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.normed.order.lattice: Yes mathlib4#2851 17ef379e997badd73e5eabb4d38f11919ab3c4b3
