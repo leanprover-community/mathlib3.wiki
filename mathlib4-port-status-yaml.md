@@ -6816,10 +6816,14 @@ data.complex.module:
     repo: leanprover-community/mathlib
 data.complex.orientation:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   - color: acff3f
     name: easy
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Data/Complex/Orientation.lean
   mathlib4_pr: 3849
   ported: false
