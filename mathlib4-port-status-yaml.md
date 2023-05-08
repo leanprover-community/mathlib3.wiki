@@ -166,13 +166,6 @@ algebra.big_operators.associated:
 algebra.big_operators.basic:
   mathlib4_file: Mathlib/Algebra/BigOperators/Basic.lean
   mathlib4_pr: 1628
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3742
   ported: true
   source:
     commit: c227d107bbada5d0d9d20287e3282c0a7f1651a0
@@ -252,13 +245,6 @@ algebra.big_operators.order:
 algebra.big_operators.pi:
   mathlib4_file: Mathlib/Algebra/BigOperators/Pi.lean
   mathlib4_pr: 1687
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3742
   ported: true
   source:
     commit: 509de852e1de55e1efa8eacfa11df0823f26f226
@@ -3488,17 +3474,7 @@ analysis.normed.group.pointwise:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.normed.group.quotient:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Analysis/Normed/Group/Quotient.lean
-  mathlib4_pr: 3457
   ported: false
-  source:
-    commit: 2196ab363eb097c008d4497125e0dde23fb36db2
-    repo: leanprover-community/mathlib
 analysis.normed.group.seminorm:
   mathlib4_file: Mathlib/Analysis/Normed/Group/Seminorm.lean
   mathlib4_pr: 2400
