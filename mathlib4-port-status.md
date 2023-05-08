@@ -751,7 +751,7 @@ analysis.normed_space.star.mul: 'No'
 analysis.normed_space.star.multiplier: 'No'
 analysis.normed_space.star.spectrum: 'No'
 analysis.normed_space.triv_sq_zero_ext: 'No'
-analysis.normed_space.units: 'No'
+analysis.normed_space.units: No mathlib4#3856 9a59dcb7a2d06bf55da57b9030169219980660cd
 analysis.normed_space.weak_dual: 'No'
 analysis.p_series: 'No'
 analysis.quaternion: 'No'

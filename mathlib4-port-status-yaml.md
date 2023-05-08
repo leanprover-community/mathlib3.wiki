@@ -3740,7 +3740,12 @@ analysis.normed_space.star.spectrum:
 analysis.normed_space.triv_sq_zero_ext:
   ported: false
 analysis.normed_space.units:
+  mathlib4_file: Mathlib/Analysis/NormedSpace/Units.lean
+  mathlib4_pr: 3856
   ported: false
+  source:
+    commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
+    repo: leanprover-community/mathlib
 analysis.normed_space.weak_dual:
   ported: false
 analysis.p_series:
@@ -15457,10 +15462,10 @@ topology.constructions:
     repo: leanprover-community/mathlib
 topology.continuous_function.algebra:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/ContinuousFunction/Algebra.lean
   mathlib4_pr: 3332
   ported: false
