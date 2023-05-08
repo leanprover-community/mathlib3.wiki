@@ -1229,10 +1229,10 @@ computability.NFA: Yes mathlib4#2338 32253a1a1071173b33dc7d6a218cf722c6feb514
 computability.ackermann: Yes mathlib4#2922 9b2660e1b25419042c8da10bf411aa3c67f14383
 computability.encoding: Yes mathlib4#2799 b6395b3a5acd655b16385fa0cdbf1961d6c34b3e
 computability.epsilon_NFA: Yes mathlib4#2386 28aa996fc6fb4317f0083c4e6daf79878d81be33
-computability.halting: 'No'
+computability.halting: No mathlib4#3851 a50170a88a47570ed186b809ca754110590f9476
 computability.language: Yes mathlib4#1453 a239cd3e7ac2c7cde36c913808f9d40c411344f6
 computability.partrec: Yes mathlib4#3830 9ee02c6c2208fd7795005aa394107c0374906cca
-computability.partrec_code: No mathlib4#3833 6155d4351090a6fad236e3d2e4e0e4e7342668e8
+computability.partrec_code: No mathlib4#3851 6155d4351090a6fad236e3d2e4e0e4e7342668e8
 computability.primrec: Yes mathlib4#2360 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 computability.reduce: 'No'
 computability.regular_expressions: Yes mathlib4#2306 369525b73f229ccd76a6ec0e0e0bf2be57599768
