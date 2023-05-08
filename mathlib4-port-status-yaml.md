@@ -10104,14 +10104,9 @@ data.sym.basic:
     commit: 509de852e1de55e1efa8eacfa11df0823f26f226
     repo: leanprover-community/mathlib
 data.sym.card:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Sym/Card.lean
   mathlib4_pr: 3109
-  ported: false
+  ported: true
   source:
     commit: 0bd2ea37bcba5769e14866170f251c9bc64e35d7
     repo: leanprover-community/mathlib
