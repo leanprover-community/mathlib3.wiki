@@ -629,7 +629,7 @@ analysis.convex.join: Yes mathlib4#3633 951bf1d9e98a2042979ced62c0620bcfb3587cf8
 analysis.convex.krein_milman: 'No'
 analysis.convex.measure: 'No'
 analysis.convex.normed: Yes mathlib4#3626 a63928c34ec358b5edcda2bf7513c50052a5230f
-analysis.convex.partition_of_unity: 'No'
+analysis.convex.partition_of_unity: No mathlib4#3868 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.convex.quasiconvex: Yes mathlib4#3412 9003f28797c0664a49e4179487267c494477d853
 analysis.convex.segment: Yes mathlib4#2869 c5773405394e073885e2a144c9ca14637e8eb963
 analysis.convex.side: 'No'

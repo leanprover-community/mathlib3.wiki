@@ -3240,7 +3240,19 @@ analysis.convex.normed:
     commit: a63928c34ec358b5edcda2bf7513c50052a5230f
     repo: leanprover-community/mathlib
 analysis.convex.partition_of_unity:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/Convex/PartitionOfUnity.lean
+  mathlib4_pr: 3868
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.convex.quasiconvex:
   mathlib4_file: Mathlib/Analysis/Convex/Quasiconvex.lean
   mathlib4_pr: 3412
@@ -5643,10 +5655,10 @@ category_theory.preadditive.injective:
     repo: leanprover-community/mathlib
 category_theory.preadditive.injective_resolution:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/InjectiveResolution.lean
   mathlib4_pr: 3860
   ported: false
@@ -12543,10 +12555,10 @@ measure_theory.measure.stieltjes:
   ported: false
 measure_theory.measure.sub:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Measure/Sub.lean
   mathlib4_pr: 3866
   ported: false
@@ -13853,10 +13865,10 @@ probability.notation:
   ported: false
 probability.probability_mass_function.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Probability/ProbabilityMassFunction/Basic.lean
   mathlib4_pr: 3865
   ported: false
