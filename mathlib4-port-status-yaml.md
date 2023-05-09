@@ -5652,14 +5652,9 @@ category_theory.preadditive.injective:
     commit: 3974a774a707e2e06046a14c0eaef4654584fada
     repo: leanprover-community/mathlib
 category_theory.preadditive.injective_resolution:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/InjectiveResolution.lean
   mathlib4_pr: 3860
-  ported: false
+  ported: true
   source:
     commit: 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
     repo: leanprover-community/mathlib
@@ -10366,8 +10361,6 @@ dynamics.ergodic.measure_preserving:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Dynamics/Ergodic/MeasurePreserving.lean
   mathlib4_pr: 3821
   ported: false
@@ -12505,8 +12498,6 @@ measure_theory.measure.mutually_singular:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Measure/MutuallySingular.lean
   mathlib4_pr: 3818
   ported: false
@@ -12526,8 +12517,6 @@ measure_theory.measure.open_pos:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Measure/OpenPos.lean
   mathlib4_pr: 3820
   ported: false
@@ -13855,14 +13844,9 @@ probability.moments:
 probability.notation:
   ported: false
 probability.probability_mass_function.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Probability/ProbabilityMassFunction/Basic.lean
   mathlib4_pr: 3865
-  ported: false
+  ported: true
   source:
     commit: 4ac69b290818724c159de091daa3acd31da0ee6d
     repo: leanprover-community/mathlib

@@ -1094,7 +1094,7 @@ category_theory.preadditive.functor_category: Yes mathlib4#2746 829895f162a1f29d
 category_theory.preadditive.generator: Yes mathlib4#3644 09f981f72d43749f1fa072deade828d9c1e185bb
 category_theory.preadditive.hom_orthogonal: No mathlib4#3734 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.preadditive.injective: Yes mathlib4#3859 3974a774a707e2e06046a14c0eaef4654584fada
-category_theory.preadditive.injective_resolution: No mathlib4#3860 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
+category_theory.preadditive.injective_resolution: Yes mathlib4#3860 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
 category_theory.preadditive.left_exact: Yes mathlib4#2853 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.preadditive.of_biproducts: Yes mathlib4#2939 061ea99a5610cfc72c286aa930d3c1f47f74f3d0
 category_theory.preadditive.opposite: Yes mathlib4#3505 f8d8465c3c392a93b9ed226956e26dee00975946
@@ -2517,7 +2517,7 @@ probability.martingale.optional_stopping: 'No'
 probability.martingale.upcrossing: 'No'
 probability.moments: 'No'
 probability.notation: 'No'
-probability.probability_mass_function.basic: No mathlib4#3865 4ac69b290818724c159de091daa3acd31da0ee6d
+probability.probability_mass_function.basic: Yes mathlib4#3865 4ac69b290818724c159de091daa3acd31da0ee6d
 probability.probability_mass_function.constructions: 'No'
 probability.probability_mass_function.monad: 'No'
 probability.probability_mass_function.uniform: 'No'
