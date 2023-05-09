@@ -5623,7 +5623,17 @@ category_theory.preadditive.hom_orthogonal:
     commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
     repo: leanprover-community/mathlib
 category_theory.preadditive.injective:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Preadditive/Injective.lean
+  mathlib4_pr: 3859
   ported: false
+  source:
+    commit: 3974a774a707e2e06046a14c0eaef4654584fada
+    repo: leanprover-community/mathlib
 category_theory.preadditive.injective_resolution:
   ported: false
 category_theory.preadditive.left_exact:
