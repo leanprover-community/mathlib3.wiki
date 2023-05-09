@@ -15420,7 +15420,17 @@ topology.category.CompHaus.projective:
     commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
     repo: leanprover-community/mathlib
 topology.category.Compactum:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Category/Compactum.lean
+  mathlib4_pr: 3872
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.category.Locale:
   ported: false
 topology.category.Profinite.as_limit:
