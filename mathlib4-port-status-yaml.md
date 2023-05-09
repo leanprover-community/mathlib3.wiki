@@ -15686,6 +15686,13 @@ topology.hom.open:
 topology.homeomorph:
   mathlib4_file: Mathlib/Topology/Homeomorph.lean
   mathlib4_pr: 2004
+  mathlib4_sync_prs:
+  - labels:
+    - color: f9c109
+      name: needs-mathlib-SHA
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3874
   ported: true
   source:
     commit: 3b267e70a936eebb21ab546f49a8df34dd300b25
