@@ -11850,14 +11850,9 @@ linear_algebra.projective_space.independence:
     commit: 1e82f5ec4645f6a92bb9e02fce51e44e3bc3e1fe
     repo: leanprover-community/mathlib
 linear_algebra.projective_space.subspace:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/ProjectiveSpace/Subspace.lean
   mathlib4_pr: 3832
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
@@ -13854,8 +13849,6 @@ probability.probability_mass_function.basic:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Probability/ProbabilityMassFunction/Basic.lean
   mathlib4_pr: 3865
   ported: false
