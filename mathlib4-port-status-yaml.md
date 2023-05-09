@@ -12259,7 +12259,17 @@ measure_theory.decomposition.radon_nikodym:
 measure_theory.decomposition.signed_hahn:
   ported: false
 measure_theory.decomposition.unsigned_hahn:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/MeasureTheory/Decomposition/UnsignedHahn.lean
+  mathlib4_pr: 3870
   ported: false
+  source:
+    commit: 0f1becb755b3d008b242c622e248a70556ad19e6
+    repo: leanprover-community/mathlib
 measure_theory.function.ae_eq_fun:
   ported: false
 measure_theory.function.ae_eq_of_integral:
