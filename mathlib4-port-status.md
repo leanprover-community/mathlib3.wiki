@@ -2168,7 +2168,7 @@ measure_theory.covering.differentiation: 'No'
 measure_theory.covering.liminf_limsup: 'No'
 measure_theory.covering.one_dim: 'No'
 measure_theory.covering.vitali: 'No'
-measure_theory.covering.vitali_family: 'No'
+measure_theory.covering.vitali_family: No mathlib4#3867 f2ce6086713c78a7f880485f7917ea547a215982
 measure_theory.decomposition.jordan: 'No'
 measure_theory.decomposition.lebesgue: 'No'
 measure_theory.decomposition.radon_nikodym: 'No'

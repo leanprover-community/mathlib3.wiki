@@ -12240,7 +12240,17 @@ measure_theory.covering.one_dim:
 measure_theory.covering.vitali:
   ported: false
 measure_theory.covering.vitali_family:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/MeasureTheory/Covering/VitaliFamily.lean
+  mathlib4_pr: 3867
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 measure_theory.decomposition.jordan:
   ported: false
 measure_theory.decomposition.lebesgue:
@@ -12537,8 +12547,6 @@ measure_theory.measure.sub:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Measure/Sub.lean
   mathlib4_pr: 3866
   ported: false
