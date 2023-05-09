@@ -15423,7 +15423,19 @@ topology.category.Compactum:
 topology.category.Locale:
   ported: false
 topology.category.Profinite.as_limit:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Category/Profinite/AsLimit.lean
+  mathlib4_pr: 3875
   ported: false
+  source:
+    commit: d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
+    repo: leanprover-community/mathlib
 topology.category.Profinite.basic:
   mathlib4_file: Mathlib/Topology/Category/Profinite/Basic.lean
   mathlib4_pr: 3705
