@@ -2517,7 +2517,7 @@ probability.martingale.optional_stopping: 'No'
 probability.martingale.upcrossing: 'No'
 probability.moments: 'No'
 probability.notation: 'No'
-probability.probability_mass_function.basic: 'No'
+probability.probability_mass_function.basic: No mathlib4#3865 4ac69b290818724c159de091daa3acd31da0ee6d
 probability.probability_mass_function.constructions: 'No'
 probability.probability_mass_function.monad: 'No'
 probability.probability_mass_function.uniform: 'No'

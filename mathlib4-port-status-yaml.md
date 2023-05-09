@@ -13837,7 +13837,17 @@ probability.moments:
 probability.notation:
   ported: false
 probability.probability_mass_function.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Probability/ProbabilityMassFunction/Basic.lean
+  mathlib4_pr: 3865
   ported: false
+  source:
+    commit: 4ac69b290818724c159de091daa3acd31da0ee6d
+    repo: leanprover-community/mathlib
 probability.probability_mass_function.constructions:
   ported: false
 probability.probability_mass_function.monad:
