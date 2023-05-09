@@ -10357,8 +10357,6 @@ dynamics.ergodic.ergodic:
   ported: false
 dynamics.ergodic.measure_preserving:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -12341,8 +12339,6 @@ measure_theory.group.add_circle:
   ported: false
 measure_theory.group.arithmetic:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -12411,8 +12407,6 @@ measure_theory.integral.vitali_caratheodory:
   ported: false
 measure_theory.lattice:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
