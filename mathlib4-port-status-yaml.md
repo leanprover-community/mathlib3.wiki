@@ -12335,8 +12335,6 @@ measure_theory.group.arithmetic:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Group/Arithmetic.lean
   mathlib4_pr: 3823
   ported: false
@@ -12407,8 +12405,6 @@ measure_theory.lattice:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Lattice.lean
   mathlib4_pr: 3824
   ported: false
@@ -12444,8 +12440,6 @@ measure_theory.measure.ae_measurable:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Measure/AEMeasurable.lean
   mathlib4_pr: 3824
   ported: false
@@ -15467,6 +15461,8 @@ topology.category.Top.limits.products:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Topology/Category/Top/Limits/Products.lean
   mathlib4_pr: 3709
   ported: false
