@@ -2251,7 +2251,7 @@ measure_theory.measure.haar_of_inner: 'No'
 measure_theory.measure.haar_quotient: 'No'
 measure_theory.measure.hausdorff: 'No'
 measure_theory.measure.lebesgue: 'No'
-measure_theory.measure.measure_space: No mathlib4#3824 88fcb83fe7996142dfcfe7368d31304a9adc874a
+measure_theory.measure.measure_space: Yes mathlib4#3324 88fcb83fe7996142dfcfe7368d31304a9adc874a
 measure_theory.measure.measure_space_def: Yes mathlib4#3325 146a2eed7ad5887ade571e073d0805d2ac618043
 measure_theory.measure.mutually_singular: No mathlib4#3818 70a4f2197832bceab57d7f41379b2592d1110570
 measure_theory.measure.null_measurable: Yes mathlib4#3349 e4edb23029fff178210b9945dcb77d293f001e1c

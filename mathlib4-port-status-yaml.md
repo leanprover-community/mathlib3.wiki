@@ -12470,16 +12470,9 @@ measure_theory.measure.hausdorff:
 measure_theory.measure.lebesgue:
   ported: false
 measure_theory.measure.measure_space:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Measure/MeasureSpace.lean
-  mathlib4_pr: 3824
-  ported: false
+  mathlib4_pr: 3324
+  ported: true
   source:
     commit: 88fcb83fe7996142dfcfe7368d31304a9adc874a
     repo: leanprover-community/mathlib
@@ -12492,8 +12485,6 @@ measure_theory.measure.measure_space_def:
     repo: leanprover-community/mathlib
 measure_theory.measure.mutually_singular:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -12513,8 +12504,6 @@ measure_theory.measure.null_measurable:
     repo: leanprover-community/mathlib
 measure_theory.measure.open_pos:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
