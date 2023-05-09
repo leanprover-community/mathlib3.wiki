@@ -12445,16 +12445,9 @@ measure_theory.measure.ae_disjoint:
     commit: bc7d81beddb3d6c66f71449c5bc76c38cb77cf9e
     repo: leanprover-community/mathlib
 measure_theory.measure.ae_measurable:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Measure/AEMeasurable.lean
-  mathlib4_pr: 3824
-  ported: false
+  mathlib4_pr: 3819
+  ported: true
   source:
     commit: 3310acfa9787aa171db6d4cba3945f6f275fe9f2
     repo: leanprover-community/mathlib

@@ -2237,7 +2237,7 @@ measure_theory.lattice: No mathlib4#3824 a95b442734d137aef46c1871e147089877fd0f6
 measure_theory.measurable_space: Yes mathlib4#2174 3905fa80e62c0898131285baab35559fbc4e5cda
 measure_theory.measurable_space_def: Yes mathlib4#2108 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 measure_theory.measure.ae_disjoint: Yes mathlib4#3351 bc7d81beddb3d6c66f71449c5bc76c38cb77cf9e
-measure_theory.measure.ae_measurable: No mathlib4#3824 3310acfa9787aa171db6d4cba3945f6f275fe9f2
+measure_theory.measure.ae_measurable: Yes mathlib4#3819 3310acfa9787aa171db6d4cba3945f6f275fe9f2
 measure_theory.measure.complex: 'No'
 measure_theory.measure.complex_lebesgue: 'No'
 measure_theory.measure.content: 'No'
