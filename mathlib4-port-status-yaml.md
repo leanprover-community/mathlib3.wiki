@@ -3587,6 +3587,8 @@ analysis.normed_space.compact_operator:
   labels:
   - color: ffee44
     name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   - color: f99094
