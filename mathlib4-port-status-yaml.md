@@ -16120,7 +16120,17 @@ topology.partial:
     commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
     repo: leanprover-community/mathlib
 topology.partition_of_unity:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/PartitionOfUnity.lean
+  mathlib4_pr: 3863
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.path_connected:
   mathlib4_file: Mathlib/Topology/PathConnected.lean
   mathlib4_pr: 2755
