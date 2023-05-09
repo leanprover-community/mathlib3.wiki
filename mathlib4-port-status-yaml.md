@@ -309,15 +309,25 @@ algebra.category.Group.colimits:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 algebra.category.Group.epi_mono:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Category/GroupCat/EpiMono.lean
+  mathlib4_pr: 3871
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 algebra.category.Group.equivalence_Group_AddGroup:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Category/GroupCat/EquivalenceGroupAddGroup.lean
-  mathlib4_pr: 3861
+  mathlib4_pr: 3871
   ported: false
   source:
     commit: 47b51515e69f59bca5cf34ef456e6000fe205a69
