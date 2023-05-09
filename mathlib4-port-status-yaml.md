@@ -16127,10 +16127,10 @@ topology.partial:
     repo: leanprover-community/mathlib
 topology.partition_of_unity:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/PartitionOfUnity.lean
   mathlib4_pr: 3863
   ported: false
