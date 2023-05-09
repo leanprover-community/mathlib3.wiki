@@ -15402,8 +15402,6 @@ topology.category.CompHaus.projective:
     repo: leanprover-community/mathlib
 topology.category.Compactum:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/Category/Compactum.lean
