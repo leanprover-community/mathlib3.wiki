@@ -1521,7 +1521,17 @@ algebra.module.hom:
     commit: 134625f523e737f650a6ea7f0c82a6177e45e622
     repo: leanprover-community/mathlib
 algebra.module.injective:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Module/Injective.lean
+  mathlib4_pr: 3873
   ported: false
+  source:
+    commit: f8d8465c3c392a93b9ed226956e26dee00975946
+    repo: leanprover-community/mathlib
 algebra.module.linear_map:
   mathlib4_file: Mathlib/Algebra/Module/LinearMap.lean
   mathlib4_pr: 1587
