@@ -175,8 +175,6 @@ algebra.big_operators.fin:
   mathlib4_pr: 1848
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: D4C5F9
       name: mathlib3-pair
     num: 3807
@@ -7014,8 +7012,6 @@ data.fin.basic:
   mathlib4_pr: 84
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: D4C5F9
       name: mathlib3-pair
     num: 3807
@@ -7049,8 +7045,6 @@ data.fin.tuple.basic:
   mathlib4_pr: 1516
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: D4C5F9
       name: mathlib3-pair
     num: 3807
