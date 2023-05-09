@@ -15426,8 +15426,6 @@ topology.category.Profinite.as_limit:
   labels:
   - color: cc317c
     name: help-wanted
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/Category/Profinite/AsLimit.lean
