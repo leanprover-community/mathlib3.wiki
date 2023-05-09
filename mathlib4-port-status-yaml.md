@@ -3595,12 +3595,10 @@ analysis.normed_space.bounded_linear_maps:
   ported: false
 analysis.normed_space.compact_operator:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/NormedSpace/CompactOperator.lean
   mathlib4_pr: 3805
   ported: false
