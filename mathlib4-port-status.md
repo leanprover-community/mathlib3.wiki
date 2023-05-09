@@ -84,7 +84,7 @@ algebra.category.Group.basic: Yes mathlib4#3036 524793de15bc4c52ee32d254e7d7867c
 algebra.category.Group.biproducts: 'No'
 algebra.category.Group.colimits: No mathlib4#3217 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Group.epi_mono: 'No'
-algebra.category.Group.equivalence_Group_AddGroup: 'No'
+algebra.category.Group.equivalence_Group_AddGroup: No mathlib4#3861 47b51515e69f59bca5cf34ef456e6000fe205a69
 algebra.category.Group.filtered_colimits: 'No'
 algebra.category.Group.images: 'No'
 algebra.category.Group.injective: 'No'

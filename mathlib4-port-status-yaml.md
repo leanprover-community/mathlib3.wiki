@@ -311,7 +311,17 @@ algebra.category.Group.colimits:
 algebra.category.Group.epi_mono:
   ported: false
 algebra.category.Group.equivalence_Group_AddGroup:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Category/GroupCat/EquivalenceGroupAddGroup.lean
+  mathlib4_pr: 3861
   ported: false
+  source:
+    commit: 47b51515e69f59bca5cf34ef456e6000fe205a69
+    repo: leanprover-community/mathlib
 algebra.category.Group.filtered_colimits:
   ported: false
 algebra.category.Group.images:
@@ -5624,6 +5634,8 @@ category_theory.preadditive.hom_orthogonal:
     repo: leanprover-community/mathlib
 category_theory.preadditive.injective:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -5636,6 +5648,8 @@ category_theory.preadditive.injective:
     repo: leanprover-community/mathlib
 category_theory.preadditive.injective_resolution:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
