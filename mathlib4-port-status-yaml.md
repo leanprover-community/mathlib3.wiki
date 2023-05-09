@@ -12537,7 +12537,19 @@ measure_theory.measure.regular:
 measure_theory.measure.stieltjes:
   ported: false
 measure_theory.measure.sub:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/MeasureTheory/Measure/Sub.lean
+  mathlib4_pr: 3866
   ported: false
+  source:
+    commit: 562bbf524c595c153470e53d36c57b6f891cc480
+    repo: leanprover-community/mathlib
 measure_theory.measure.vector_measure:
   ported: false
 measure_theory.measure.with_density_vector_measure:
@@ -13838,8 +13850,12 @@ probability.notation:
   ported: false
 probability.probability_mass_function.basic:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Probability/ProbabilityMassFunction/Basic.lean
   mathlib4_pr: 3865
   ported: false
