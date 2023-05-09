@@ -11851,10 +11851,10 @@ linear_algebra.projective_space.independence:
     repo: leanprover-community/mathlib
 linear_algebra.projective_space.subspace:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/ProjectiveSpace/Subspace.lean
   mathlib4_pr: 3832
   ported: false
