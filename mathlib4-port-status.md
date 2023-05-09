@@ -2261,7 +2261,7 @@ measure_theory.measure.portmanteau: 'No'
 measure_theory.measure.probability_measure: 'No'
 measure_theory.measure.regular: 'No'
 measure_theory.measure.stieltjes: 'No'
-measure_theory.measure.sub: No mathlib4#3866 562bbf524c595c153470e53d36c57b6f891cc480
+measure_theory.measure.sub: Yes mathlib4#3866 562bbf524c595c153470e53d36c57b6f891cc480
 measure_theory.measure.vector_measure: 'No'
 measure_theory.measure.with_density_vector_measure: 'No'
 measure_theory.pi_system: Yes mathlib4#2160 98e83c3d541c77cdb7da20d79611a780ff8e7d90

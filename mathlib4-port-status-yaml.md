@@ -3245,8 +3245,6 @@ analysis.convex.partition_of_unity:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/Convex/PartitionOfUnity.lean
   mathlib4_pr: 3868
   ported: false
@@ -12507,8 +12505,8 @@ measure_theory.measure.mutually_singular:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Measure/MutuallySingular.lean
   mathlib4_pr: 3818
   ported: false
@@ -12552,14 +12550,9 @@ measure_theory.measure.regular:
 measure_theory.measure.stieltjes:
   ported: false
 measure_theory.measure.sub:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Measure/Sub.lean
   mathlib4_pr: 3866
-  ported: false
+  ported: true
   source:
     commit: 562bbf524c595c153470e53d36c57b6f891cc480
     repo: leanprover-community/mathlib
