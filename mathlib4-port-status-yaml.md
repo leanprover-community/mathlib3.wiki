@@ -5629,13 +5629,23 @@ category_theory.preadditive.injective:
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/Injective.lean
-  mathlib4_pr: 3859
+  mathlib4_pr: 3860
   ported: false
   source:
     commit: 3974a774a707e2e06046a14c0eaef4654584fada
     repo: leanprover-community/mathlib
 category_theory.preadditive.injective_resolution:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Preadditive/InjectiveResolution.lean
+  mathlib4_pr: 3860
   ported: false
+  source:
+    commit: 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
+    repo: leanprover-community/mathlib
 category_theory.preadditive.left_exact:
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/LeftExact.lean
   mathlib4_pr: 2853
