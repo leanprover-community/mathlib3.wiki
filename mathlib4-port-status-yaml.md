@@ -12240,8 +12240,8 @@ measure_theory.covering.vitali:
   ported: false
 measure_theory.covering.vitali_family:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Covering/VitaliFamily.lean
