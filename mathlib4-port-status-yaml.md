@@ -5633,16 +5633,9 @@ category_theory.preadditive.hom_orthogonal:
     commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
     repo: leanprover-community/mathlib
 category_theory.preadditive.injective:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/Injective.lean
-  mathlib4_pr: 3860
-  ported: false
+  mathlib4_pr: 3859
+  ported: true
   source:
     commit: 3974a774a707e2e06046a14c0eaef4654584fada
     repo: leanprover-community/mathlib
@@ -16115,14 +16108,9 @@ topology.partial:
     commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
     repo: leanprover-community/mathlib
 topology.partition_of_unity:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/PartitionOfUnity.lean
   mathlib4_pr: 3863
-  ported: false
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib

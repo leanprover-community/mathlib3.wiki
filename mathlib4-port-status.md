@@ -1093,7 +1093,7 @@ category_theory.preadditive.endo_functor: 'No'
 category_theory.preadditive.functor_category: Yes mathlib4#2746 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.preadditive.generator: Yes mathlib4#3644 09f981f72d43749f1fa072deade828d9c1e185bb
 category_theory.preadditive.hom_orthogonal: No mathlib4#3734 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
-category_theory.preadditive.injective: No mathlib4#3860 3974a774a707e2e06046a14c0eaef4654584fada
+category_theory.preadditive.injective: Yes mathlib4#3859 3974a774a707e2e06046a14c0eaef4654584fada
 category_theory.preadditive.injective_resolution: No mathlib4#3860 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
 category_theory.preadditive.left_exact: Yes mathlib4#2853 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.preadditive.of_biproducts: Yes mathlib4#2939 061ea99a5610cfc72c286aa930d3c1f47f74f3d0
@@ -2954,7 +2954,7 @@ topology.order.lower_topology: Yes mathlib4#2163 98e83c3d541c77cdb7da20d79611a78
 topology.order.priestley: Yes mathlib4#2070 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.paracompact: Yes mathlib4#2036 2705404e701abc6b3127da906f40bae062a169c9
 topology.partial: Yes mathlib4#2081 4c19a16e4b705bf135cf9a80ac18fcc99c438514
-topology.partition_of_unity: No mathlib4#3863 f2ce6086713c78a7f880485f7917ea547a215982
+topology.partition_of_unity: Yes mathlib4#3863 f2ce6086713c78a7f880485f7917ea547a215982
 topology.path_connected: Yes mathlib4#2755 f2ce6086713c78a7f880485f7917ea547a215982
 topology.perfect: Yes mathlib4#2069 3905fa80e62c0898131285baab35559fbc4e5cda
 topology.quasi_separated: Yes mathlib4#2261 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
