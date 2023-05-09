@@ -6495,14 +6495,14 @@ computability.epsilon_NFA:
     repo: leanprover-community/mathlib
 computability.halting:
   labels:
+  - color: e899cd
+    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Computability/Halting.lean
-  mathlib4_pr: 3862
+  mathlib4_pr: 3864
   ported: false
   source:
     commit: a50170a88a47570ed186b809ca754110590f9476
@@ -6523,14 +6523,14 @@ computability.partrec:
     repo: leanprover-community/mathlib
 computability.partrec_code:
   labels:
+  - color: e899cd
+    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Computability/PartrecCode.lean
-  mathlib4_pr: 3862
+  mathlib4_pr: 3864
   ported: false
   source:
     commit: 6155d4351090a6fad236e3d2e4e0e4e7342668e8
@@ -6571,7 +6571,19 @@ computability.tm_computable:
     commit: 6f9cb03e8a39ea345796a13c6639cb330e50869b
     repo: leanprover-community/mathlib
 computability.tm_to_partrec:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Computability/TMToPartrec.lean
+  mathlib4_pr: 3864
   ported: false
+  source:
+    commit: 6155d4351090a6fad236e3d2e4e0e4e7342668e8
+    repo: leanprover-community/mathlib
 computability.turing_machine:
   mathlib4_file: Mathlib/Computability/TuringMachine.lean
   mathlib4_pr: 2125
