@@ -12255,8 +12255,6 @@ measure_theory.covering.vitali_family:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Covering/VitaliFamily.lean
   mathlib4_pr: 3867
   ported: false
