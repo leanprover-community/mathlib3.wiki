@@ -13838,8 +13838,6 @@ probability.notation:
   ported: false
 probability.probability_mass_function.basic:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Probability/ProbabilityMassFunction/Basic.lean
