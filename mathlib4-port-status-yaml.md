@@ -4508,14 +4508,9 @@ category_theory.functor.epi_mono:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
     repo: leanprover-community/mathlib
 category_theory.functor.flat:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Functor/Flat.lean
   mathlib4_pr: 3703
-  ported: false
+  ported: true
   source:
     commit: 39478763114722f0ec7613cb2f3f7701f9b86c8d
     repo: leanprover-community/mathlib

@@ -907,7 +907,7 @@ category_theory.functor.category: Yes mathlib4#749 8350c34a64b9bc3fc64335df8006b
 category_theory.functor.const: Yes mathlib4#2208 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.functor.currying: Yes mathlib4#2298 369525b73f229ccd76a6ec0e0e0bf2be57599768
 category_theory.functor.epi_mono: Yes mathlib4#2331 32253a1a1071173b33dc7d6a218cf722c6feb514
-category_theory.functor.flat: No mathlib4#3703 39478763114722f0ec7613cb2f3f7701f9b86c8d
+category_theory.functor.flat: Yes mathlib4#3703 39478763114722f0ec7613cb2f3f7701f9b86c8d
 category_theory.functor.fully_faithful: Yes mathlib4#846 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 category_theory.functor.functorial: Yes mathlib4#822 afad8e438d03f9d89da2914aa06cb4964ba87a18
 category_theory.functor.hom: Yes mathlib4#2295 369525b73f229ccd76a6ec0e0e0bf2be57599768
