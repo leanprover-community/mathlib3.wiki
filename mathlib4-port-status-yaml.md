@@ -5647,8 +5647,6 @@ category_theory.preadditive.injective_resolution:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/InjectiveResolution.lean
   mathlib4_pr: 3860
   ported: false
@@ -12241,10 +12239,12 @@ measure_theory.covering.vitali:
   ported: false
 measure_theory.covering.vitali_family:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Covering/VitaliFamily.lean
   mathlib4_pr: 3867
   ported: false
@@ -15480,8 +15480,6 @@ topology.category.Top.limits.products:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Topology/Category/Top/Limits/Products.lean
   mathlib4_pr: 3709
   ported: false
