@@ -60,7 +60,7 @@ algebra.algebraic_card: 'No'
 algebra.associated: Yes mathlib4#1098 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
 algebra.big_operators.associated: Yes mathlib4#1943 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.big_operators.basic: Yes mathlib4#1628 fa2309577c7009ea243cffdf990cd6c84f0ad497
-algebra.big_operators.fin: Yes mathlib4#1848 cdb01be3c499930fd29be05dce960f4d8d201c54
+algebra.big_operators.fin: Yes mathlib4#1848 cc5dd6244981976cc9da7afc4eee5682b037a013
 algebra.big_operators.finprod: Yes mathlib4#1766 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 algebra.big_operators.finsupp: Yes mathlib4#1900 842328d9df7e96fd90fc424e115679c15fb23a71
 algebra.big_operators.intervals: Yes mathlib4#1901 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
@@ -83,7 +83,7 @@ algebra.category.Group.adjunctions: 'No'
 algebra.category.Group.basic: Yes mathlib4#3036 524793de15bc4c52ee32d254e7d7867c7176b3af
 algebra.category.Group.biproducts: 'No'
 algebra.category.Group.colimits: No mathlib4#3217 70fd9563a21e7b963887c9360bd29b2393e6225a
-algebra.category.Group.epi_mono: 'No'
+algebra.category.Group.epi_mono: Yes mathlib4#3871 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Group.equivalence_Group_AddGroup: Yes mathlib4#3861 47b51515e69f59bca5cf34ef456e6000fe205a69
 algebra.category.Group.filtered_colimits: 'No'
 algebra.category.Group.images: 'No'
@@ -1232,7 +1232,7 @@ computability.epsilon_NFA: Yes mathlib4#2386 28aa996fc6fb4317f0083c4e6daf79878d8
 computability.halting: No mathlib4#3864 a50170a88a47570ed186b809ca754110590f9476
 computability.language: Yes mathlib4#1453 a239cd3e7ac2c7cde36c913808f9d40c411344f6
 computability.partrec: Yes mathlib4#3830 9ee02c6c2208fd7795005aa394107c0374906cca
-computability.partrec_code: No mathlib4#3864 6155d4351090a6fad236e3d2e4e0e4e7342668e8
+computability.partrec_code: Yes mathlib4#3833 6155d4351090a6fad236e3d2e4e0e4e7342668e8
 computability.primrec: Yes mathlib4#2360 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 computability.reduce: No mathlib4#3862 d13b3a4a392ea7273dfa4727dbd1892e26cfd518
 computability.regular_expressions: Yes mathlib4#2306 369525b73f229ccd76a6ec0e0e0bf2be57599768
@@ -1307,7 +1307,7 @@ data.fin.basic: Yes mathlib4#84 008af8bb14b3ebef7e04ec3b0d63b947dee4d26a
 data.fin.fin2: Yes mathlib4#478 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.fin.interval: Yes mathlib4#1846 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 data.fin.succ_pred: Yes mathlib4#1511 7c523cb78f4153682c2929e3006c863bfef463d0
-data.fin.tuple.basic: Yes mathlib4#1516 d97a0c9f7a7efe6d76d652c5a6b7c9c634b70e0a
+data.fin.tuple.basic: Yes mathlib4#1516 ef997baa41b5c428be3fb50089a7139bf4ee886b
 data.fin.tuple.bubble_sort_induction: Yes mathlib4#2107 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 data.fin.tuple.monotone: Yes mathlib4#1827 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
 data.fin.tuple.nat_antidiagonal: Yes mathlib4#2170 98e83c3d541c77cdb7da20d79611a780ff8e7d90

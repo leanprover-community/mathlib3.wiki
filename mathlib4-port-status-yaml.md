@@ -175,7 +175,7 @@ algebra.big_operators.fin:
   mathlib4_pr: 1848
   ported: true
   source:
-    commit: cdb01be3c499930fd29be05dce960f4d8d201c54
+    commit: cc5dd6244981976cc9da7afc4eee5682b037a013
     repo: leanprover-community/mathlib
 algebra.big_operators.finprod:
   mathlib4_file: Mathlib/Algebra/BigOperators/Finprod.lean
@@ -302,7 +302,12 @@ algebra.category.Group.colimits:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 algebra.category.Group.epi_mono:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Category/GroupCat/EpiMono.lean
+  mathlib4_pr: 3871
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 algebra.category.Group.equivalence_Group_AddGroup:
   mathlib4_file: Mathlib/Algebra/Category/GroupCat/EquivalenceGroupAddGroup.lean
   mathlib4_pr: 3861
@@ -6500,6 +6505,8 @@ computability.halting:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Computability/Halting.lean
   mathlib4_pr: 3864
   ported: false
@@ -6521,16 +6528,9 @@ computability.partrec:
     commit: 9ee02c6c2208fd7795005aa394107c0374906cca
     repo: leanprover-community/mathlib
 computability.partrec_code:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Computability/PartrecCode.lean
-  mathlib4_pr: 3864
-  ported: false
+  mathlib4_pr: 3833
+  ported: true
   source:
     commit: 6155d4351090a6fad236e3d2e4e0e4e7342668e8
     repo: leanprover-community/mathlib
@@ -6549,6 +6549,8 @@ computability.reduce:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Computability/Reduce.lean
   mathlib4_pr: 3862
   ported: false
@@ -6577,6 +6579,8 @@ computability.tm_to_partrec:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Computability/TMToPartrec.lean
   mathlib4_pr: 3864
   ported: false
@@ -7035,7 +7039,7 @@ data.fin.tuple.basic:
   mathlib4_pr: 1516
   ported: true
   source:
-    commit: d97a0c9f7a7efe6d76d652c5a6b7c9c634b70e0a
+    commit: ef997baa41b5c428be3fb50089a7139bf4ee886b
     repo: leanprover-community/mathlib
 data.fin.tuple.bubble_sort_induction:
   mathlib4_file: Mathlib/Data/Fin/Tuple/BubbleSortInduction.lean
