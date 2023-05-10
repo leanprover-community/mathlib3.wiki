@@ -5648,8 +5648,6 @@ category_theory.preadditive.hom_orthogonal:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/HomOrthogonal.lean
   mathlib4_pr: 3734
   ported: false
@@ -7879,8 +7877,8 @@ data.int.units:
     repo: leanprover-community/mathlib
 data.is_R_or_C.basic:
   labels:
-  - color: 1d76db
-    name: blocked-by-theory-file
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/IsROrC/Basic.lean
