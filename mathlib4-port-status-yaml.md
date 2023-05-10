@@ -12268,8 +12268,6 @@ measure_theory.decomposition.unsigned_hahn:
     name: WIP
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/MeasureTheory/Decomposition/UnsignedHahn.lean
   mathlib4_pr: 3870
   ported: false
@@ -12347,8 +12345,6 @@ measure_theory.group.arithmetic:
     name: mathlib-port
   - color: 06e039
     name: ready-to-merge
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/MeasureTheory/Group/Arithmetic.lean
   mathlib4_pr: 3823
   ported: false
@@ -15416,14 +15412,9 @@ topology.category.Compactum:
 topology.category.Locale:
   ported: false
 topology.category.Profinite.as_limit:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Category/Profinite/AsLimit.lean
   mathlib4_pr: 3875
-  ported: false
+  ported: true
   source:
     commit: d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
     repo: leanprover-community/mathlib
