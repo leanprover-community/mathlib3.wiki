@@ -16066,7 +16066,17 @@ topology.metric_space.metrizable:
 topology.metric_space.metrizable_uniformity:
   ported: false
 topology.metric_space.partition_of_unity:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/MetricSpace/PartitionOfUnity.lean
+  mathlib4_pr: 3883
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.metric_space.pi_nat:
   mathlib4_file: Mathlib/Topology/MetricSpace/PiNat.lean
   mathlib4_pr: 3344
