@@ -6550,8 +6550,6 @@ computability.primrec:
     repo: leanprover-community/mathlib
 computability.reduce:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -6580,8 +6578,6 @@ computability.tm_computable:
     repo: leanprover-community/mathlib
 computability.tm_to_partrec:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
