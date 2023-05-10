@@ -10347,7 +10347,17 @@ dynamics.ergodic.add_circle:
 dynamics.ergodic.conservative:
   ported: false
 dynamics.ergodic.ergodic:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Dynamics/Ergodic/Ergodic.lean
+  mathlib4_pr: 3879
   ported: false
+  source:
+    commit: 809e920edfa343283cea507aedff916ea0f1bd88
+    repo: leanprover-community/mathlib
 dynamics.ergodic.measure_preserving:
   mathlib4_file: Mathlib/Dynamics/Ergodic/MeasurePreserving.lean
   mathlib4_pr: 3821
