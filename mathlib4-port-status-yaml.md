@@ -3985,10 +3985,12 @@ category_theory.abelian.projective:
   ported: false
 category_theory.abelian.pseudoelements:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Pseudoelements.lean
   mathlib4_pr: 3843
   ported: false
@@ -15567,7 +15569,12 @@ topology.continuous_function.compact:
 topology.continuous_function.ideals:
   ported: false
 topology.continuous_function.locally_constant:
-  ported: false
+  mathlib4_file: Mathlib/Topology/ContinuousFunction/LocallyConstant.lean
+  mathlib4_pr: 3877
+  ported: true
+  source:
+    commit: f0339374016bccf700da0b2e0129d107c4346521
+    repo: leanprover-community/mathlib
 topology.continuous_function.ordered:
   mathlib4_file: Mathlib/Topology/ContinuousFunction/Ordered.lean
   mathlib4_pr: 2448

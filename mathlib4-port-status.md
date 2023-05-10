@@ -2855,7 +2855,7 @@ topology.continuous_function.bounded: 'No'
 topology.continuous_function.cocompact_map: Yes mathlib4#2130 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 topology.continuous_function.compact: 'No'
 topology.continuous_function.ideals: 'No'
-topology.continuous_function.locally_constant: 'No'
+topology.continuous_function.locally_constant: Yes mathlib4#3877 f0339374016bccf700da0b2e0129d107c4346521
 topology.continuous_function.ordered: Yes mathlib4#2448 84dc0bd6619acaea625086d6f53cb35cdd554219
 topology.continuous_function.polynomial: No mathlib4#3881 a148d797a1094ab554ad4183a4ad6f130358ef64
 topology.continuous_function.stone_weierstrass: 'No'
