@@ -1869,6 +1869,8 @@ algebra.order.hom.basic:
   - labels:
     - color: f9d0c4
       name: awaiting-author
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3449
@@ -6999,6 +7001,13 @@ data.enat.basic:
 data.enat.lattice:
   mathlib4_file: Mathlib/Data/ENat/Lattice.lean
   mathlib4_pr: 1890
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3888
   ported: true
   source:
     commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
@@ -9612,6 +9621,13 @@ data.real.enat_ennreal:
 data.real.ennreal:
   mathlib4_file: Mathlib/Data/Real/ENNReal.lean
   mathlib4_pr: 2388
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3888
   ported: true
   source:
     commit: 29cb56a7b35f72758b05a30490e1f10bd62c35c1
@@ -13072,6 +13088,13 @@ order.concept:
 order.conditionally_complete_lattice.basic:
   mathlib4_file: Mathlib/Order/ConditionallyCompleteLattice/Basic.lean
   mathlib4_pr: null
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3888
   ported: true
   source:
     commit: 29cb56a7b35f72758b05a30490e1f10bd62c35c1
@@ -13345,6 +13368,13 @@ order.grade:
 order.height:
   mathlib4_file: Mathlib/Order/Height.lean
   mathlib4_pr: 2186
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3888
   ported: true
   source:
     commit: bf27744463e9620ca4e4ebe951fe83530ae6949b
@@ -15974,6 +16004,13 @@ topology.metric_space.hausdorff_dimension:
 topology.metric_space.hausdorff_distance:
   mathlib4_file: Mathlib/Topology/MetricSpace/HausdorffDistance.lean
   mathlib4_pr: 3313
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3888
   ported: true
   source:
     commit: 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
