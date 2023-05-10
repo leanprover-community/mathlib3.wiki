@@ -3481,10 +3481,10 @@ analysis.normed.group.completion:
     repo: leanprover-community/mathlib
 analysis.normed.group.controlled_closure:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Normed/Group/ControlledClosure.lean
   mathlib4_pr: 3880
   ported: false
@@ -15568,10 +15568,10 @@ topology.continuous_function.ideals:
   ported: false
 topology.continuous_function.locally_constant:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   - color: acff3f
     name: easy
   mathlib4_file: Mathlib/Topology/ContinuousFunction/LocallyConstant.lean
@@ -15589,6 +15589,8 @@ topology.continuous_function.ordered:
     repo: leanprover-community/mathlib
 topology.continuous_function.polynomial:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/ContinuousFunction/Polynomial.lean
