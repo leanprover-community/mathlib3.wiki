@@ -15547,8 +15547,6 @@ topology.continuous_function.locally_constant:
     name: mathlib-port
   - color: acff3f
     name: easy
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/ContinuousFunction/LocallyConstant.lean
   mathlib4_pr: 3877
   ported: false
