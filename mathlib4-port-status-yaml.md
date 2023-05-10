@@ -3991,16 +3991,9 @@ category_theory.abelian.opposite:
 category_theory.abelian.projective:
   ported: false
 category_theory.abelian.pseudoelements:
-  labels:
-  - color: cc317c
-    name: help-wanted
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Pseudoelements.lean
-  mathlib4_pr: 3882
-  ported: false
+  mathlib4_pr: 3843
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib

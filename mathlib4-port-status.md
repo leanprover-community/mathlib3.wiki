@@ -821,7 +821,7 @@ category_theory.abelian.left_derived: 'No'
 category_theory.abelian.non_preadditive: Yes mathlib4#2752 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.abelian.opposite: Yes mathlib4#3595 a5ff45a1c92c278b03b52459a620cfd9c49ebc80
 category_theory.abelian.projective: 'No'
-category_theory.abelian.pseudoelements: No mathlib4#3882 70fd9563a21e7b963887c9360bd29b2393e6225a
+category_theory.abelian.pseudoelements: Yes mathlib4#3843 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.abelian.right_derived: 'No'
 category_theory.abelian.subobject: Yes mathlib4#3607 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.abelian.transfer: Yes mathlib4#3424 70fd9563a21e7b963887c9360bd29b2393e6225a
