@@ -5829,8 +5829,8 @@ category_theory.sites.cover_lifting:
   ported: false
 category_theory.sites.cover_preserving:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Sites/CoverPreserving.lean
