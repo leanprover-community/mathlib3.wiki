@@ -15567,19 +15567,7 @@ topology.continuous_function.compact:
 topology.continuous_function.ideals:
   ported: false
 topology.continuous_function.locally_constant:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  - color: acff3f
-    name: easy
-  mathlib4_file: Mathlib/Topology/ContinuousFunction/LocallyConstant.lean
-  mathlib4_pr: 3877
   ported: false
-  source:
-    commit: f0339374016bccf700da0b2e0129d107c4346521
-    repo: leanprover-community/mathlib
 topology.continuous_function.ordered:
   mathlib4_file: Mathlib/Topology/ContinuousFunction/Ordered.lean
   mathlib4_pr: 2448
