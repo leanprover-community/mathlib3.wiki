@@ -10357,10 +10357,10 @@ dynamics.ergodic.conservative:
   ported: false
 dynamics.ergodic.ergodic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Dynamics/Ergodic/Ergodic.lean
   mathlib4_pr: 3879
   ported: false
@@ -14903,10 +14903,10 @@ topology.algebra.continuous_monoid_hom:
   ported: false
 topology.algebra.equicontinuity:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Algebra/Equicontinuity.lean
   mathlib4_pr: 3841
   ported: false
@@ -15417,10 +15417,10 @@ topology.category.Locale:
   ported: false
 topology.category.Profinite.as_limit:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Category/Profinite/AsLimit.lean
   mathlib4_pr: 3875
   ported: false
