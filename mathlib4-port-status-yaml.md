@@ -310,6 +310,8 @@ algebra.category.Group.epi_mono:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Category/GroupCat/EpiMono.lean
@@ -322,6 +324,8 @@ algebra.category.Group.equivalence_Group_AddGroup:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Category/GroupCat/EquivalenceGroupAddGroup.lean
@@ -12339,10 +12343,10 @@ measure_theory.group.add_circle:
   ported: false
 measure_theory.group.arithmetic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Group/Arithmetic.lean
   mathlib4_pr: 3823
   ported: false
@@ -12506,10 +12510,10 @@ measure_theory.measure.null_measurable:
     repo: leanprover-community/mathlib
 measure_theory.measure.open_pos:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Measure/OpenPos.lean
   mathlib4_pr: 3820
   ported: false
