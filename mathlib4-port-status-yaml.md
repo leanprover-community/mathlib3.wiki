@@ -308,8 +308,6 @@ algebra.category.Group.colimits:
     repo: leanprover-community/mathlib
 algebra.category.Group.epi_mono:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: bfd4f2
     name: delegated
   - color: 006B75
@@ -321,16 +319,9 @@ algebra.category.Group.epi_mono:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 algebra.category.Group.equivalence_Group_AddGroup:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Category/GroupCat/EquivalenceGroupAddGroup.lean
-  mathlib4_pr: 3871
-  ported: false
+  mathlib4_pr: 3861
+  ported: true
   source:
     commit: 47b51515e69f59bca5cf34ef456e6000fe205a69
     repo: leanprover-community/mathlib
@@ -10355,14 +10346,9 @@ dynamics.ergodic.conservative:
 dynamics.ergodic.ergodic:
   ported: false
 dynamics.ergodic.measure_preserving:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Dynamics/Ergodic/MeasurePreserving.lean
   mathlib4_pr: 3821
-  ported: false
+  ported: true
   source:
     commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
     repo: leanprover-community/mathlib
@@ -12240,14 +12226,9 @@ measure_theory.covering.one_dim:
 measure_theory.covering.vitali:
   ported: false
 measure_theory.covering.vitali_family:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Covering/VitaliFamily.lean
   mathlib4_pr: 3867
-  ported: false
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
@@ -12494,14 +12475,9 @@ measure_theory.measure.null_measurable:
     commit: e4edb23029fff178210b9945dcb77d293f001e1c
     repo: leanprover-community/mathlib
 measure_theory.measure.open_pos:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Measure/OpenPos.lean
   mathlib4_pr: 3820
-  ported: false
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
@@ -15564,7 +15540,21 @@ topology.continuous_function.compact:
 topology.continuous_function.ideals:
   ported: false
 topology.continuous_function.locally_constant:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: acff3f
+    name: easy
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Topology/ContinuousFunction/LocallyConstant.lean
+  mathlib4_pr: 3877
   ported: false
+  source:
+    commit: f0339374016bccf700da0b2e0129d107c4346521
+    repo: leanprover-community/mathlib
 topology.continuous_function.ordered:
   mathlib4_file: Mathlib/Topology/ContinuousFunction/Ordered.lean
   mathlib4_pr: 2448

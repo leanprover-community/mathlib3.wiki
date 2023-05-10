@@ -84,7 +84,7 @@ algebra.category.Group.basic: Yes mathlib4#3036 524793de15bc4c52ee32d254e7d7867c
 algebra.category.Group.biproducts: 'No'
 algebra.category.Group.colimits: No mathlib4#3217 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Group.epi_mono: No mathlib4#3871 70fd9563a21e7b963887c9360bd29b2393e6225a
-algebra.category.Group.equivalence_Group_AddGroup: No mathlib4#3871 47b51515e69f59bca5cf34ef456e6000fe205a69
+algebra.category.Group.equivalence_Group_AddGroup: Yes mathlib4#3861 47b51515e69f59bca5cf34ef456e6000fe205a69
 algebra.category.Group.filtered_colimits: 'No'
 algebra.category.Group.images: 'No'
 algebra.category.Group.injective: 'No'
@@ -1800,7 +1800,7 @@ dynamics.circle.rotation_number.translation_number: Yes mathlib4#3433 f2ce608671
 dynamics.ergodic.add_circle: 'No'
 dynamics.ergodic.conservative: 'No'
 dynamics.ergodic.ergodic: 'No'
-dynamics.ergodic.measure_preserving: No mathlib4#3821 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
+dynamics.ergodic.measure_preserving: Yes mathlib4#3821 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 dynamics.fixed_points.basic: Yes mathlib4#1131 b86832321b586c6ac23ef8cdef6a7a27e42b13bd
 dynamics.fixed_points.topology: Yes mathlib4#2023 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 dynamics.flow: Yes mathlib4#2451 717c073262cd9d59b1a1dcda7e8ab570c5b63370
@@ -2168,7 +2168,7 @@ measure_theory.covering.differentiation: 'No'
 measure_theory.covering.liminf_limsup: 'No'
 measure_theory.covering.one_dim: 'No'
 measure_theory.covering.vitali: 'No'
-measure_theory.covering.vitali_family: No mathlib4#3867 f2ce6086713c78a7f880485f7917ea547a215982
+measure_theory.covering.vitali_family: Yes mathlib4#3867 f2ce6086713c78a7f880485f7917ea547a215982
 measure_theory.decomposition.jordan: 'No'
 measure_theory.decomposition.lebesgue: 'No'
 measure_theory.decomposition.radon_nikodym: 'No'
@@ -2255,7 +2255,7 @@ measure_theory.measure.measure_space: Yes mathlib4#3324 88fcb83fe7996142dfcfe736
 measure_theory.measure.measure_space_def: Yes mathlib4#3325 146a2eed7ad5887ade571e073d0805d2ac618043
 measure_theory.measure.mutually_singular: Yes mathlib4#3818 70a4f2197832bceab57d7f41379b2592d1110570
 measure_theory.measure.null_measurable: Yes mathlib4#3349 e4edb23029fff178210b9945dcb77d293f001e1c
-measure_theory.measure.open_pos: No mathlib4#3820 f2ce6086713c78a7f880485f7917ea547a215982
+measure_theory.measure.open_pos: Yes mathlib4#3820 f2ce6086713c78a7f880485f7917ea547a215982
 measure_theory.measure.outer_measure: Yes mathlib4#3674 32253a1a1071173b33dc7d6a218cf722c6feb514
 measure_theory.measure.portmanteau: 'No'
 measure_theory.measure.probability_measure: 'No'
@@ -2855,7 +2855,7 @@ topology.continuous_function.bounded: 'No'
 topology.continuous_function.cocompact_map: Yes mathlib4#2130 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 topology.continuous_function.compact: 'No'
 topology.continuous_function.ideals: 'No'
-topology.continuous_function.locally_constant: 'No'
+topology.continuous_function.locally_constant: No mathlib4#3877 f0339374016bccf700da0b2e0129d107c4346521
 topology.continuous_function.ordered: Yes mathlib4#2448 84dc0bd6619acaea625086d6f53cb35cdd554219
 topology.continuous_function.polynomial: 'No'
 topology.continuous_function.stone_weierstrass: 'No'
