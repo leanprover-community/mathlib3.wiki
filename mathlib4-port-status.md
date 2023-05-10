@@ -629,7 +629,7 @@ analysis.convex.join: Yes mathlib4#3633 951bf1d9e98a2042979ced62c0620bcfb3587cf8
 analysis.convex.krein_milman: 'No'
 analysis.convex.measure: 'No'
 analysis.convex.normed: Yes mathlib4#3626 a63928c34ec358b5edcda2bf7513c50052a5230f
-analysis.convex.partition_of_unity: 'No'
+analysis.convex.partition_of_unity: Yes mathlib4#3868 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.convex.quasiconvex: Yes mathlib4#3412 9003f28797c0664a49e4179487267c494477d853
 analysis.convex.segment: Yes mathlib4#2869 c5773405394e073885e2a144c9ca14637e8eb963
 analysis.convex.side: 'No'
@@ -2233,7 +2233,7 @@ measure_theory.integral.set_integral: 'No'
 measure_theory.integral.set_to_l1: 'No'
 measure_theory.integral.torus_integral: 'No'
 measure_theory.integral.vitali_caratheodory: 'No'
-measure_theory.lattice: 'No'
+measure_theory.lattice: Yes mathlib4#3824 a95b442734d137aef46c1871e147089877fd0f62
 measure_theory.measurable_space: Yes mathlib4#2174 3905fa80e62c0898131285baab35559fbc4e5cda
 measure_theory.measurable_space_def: Yes mathlib4#2108 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 measure_theory.measure.ae_disjoint: Yes mathlib4#3351 bc7d81beddb3d6c66f71449c5bc76c38cb77cf9e
@@ -2253,7 +2253,7 @@ measure_theory.measure.hausdorff: 'No'
 measure_theory.measure.lebesgue: 'No'
 measure_theory.measure.measure_space: Yes mathlib4#3324 88fcb83fe7996142dfcfe7368d31304a9adc874a
 measure_theory.measure.measure_space_def: Yes mathlib4#3325 146a2eed7ad5887ade571e073d0805d2ac618043
-measure_theory.measure.mutually_singular: 'No'
+measure_theory.measure.mutually_singular: Yes mathlib4#3818 70a4f2197832bceab57d7f41379b2592d1110570
 measure_theory.measure.null_measurable: Yes mathlib4#3349 e4edb23029fff178210b9945dcb77d293f001e1c
 measure_theory.measure.open_pos: No mathlib4#3820 f2ce6086713c78a7f880485f7917ea547a215982
 measure_theory.measure.outer_measure: Yes mathlib4#3674 32253a1a1071173b33dc7d6a218cf722c6feb514
