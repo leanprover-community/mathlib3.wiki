@@ -173,15 +173,6 @@ algebra.big_operators.basic:
 algebra.big_operators.fin:
   mathlib4_file: Mathlib/Algebra/BigOperators/Fin.lean
   mathlib4_pr: 1848
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3807
   ported: true
   source:
     commit: cdb01be3c499930fd29be05dce960f4d8d201c54
@@ -311,17 +302,7 @@ algebra.category.Group.colimits:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 algebra.category.Group.epi_mono:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/Algebra/Category/GroupCat/EpiMono.lean
-  mathlib4_pr: 3871
   ported: false
-  source:
-    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
-    repo: leanprover-community/mathlib
 algebra.category.Group.equivalence_Group_AddGroup:
   mathlib4_file: Mathlib/Algebra/Category/GroupCat/EquivalenceGroupAddGroup.lean
   mathlib4_pr: 3861
@@ -7052,15 +7033,6 @@ data.fin.succ_pred:
 data.fin.tuple.basic:
   mathlib4_file: Mathlib/Data/Fin/Tuple/Basic.lean
   mathlib4_pr: 1516
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3807
   ported: true
   source:
     commit: d97a0c9f7a7efe6d76d652c5a6b7c9c634b70e0a
@@ -13785,7 +13757,17 @@ order.zorn_atoms:
 probability.borel_cantelli:
   ported: false
 probability.cond_count:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Probability/CondCount.lean
+  mathlib4_pr: 3889
   ported: false
+  source:
+    commit: 117e93f82b5f959f8193857370109935291f0cc4
+    repo: leanprover-community/mathlib
 probability.conditional_expectation:
   ported: false
 probability.conditional_probability:

@@ -83,7 +83,7 @@ algebra.category.Group.adjunctions: 'No'
 algebra.category.Group.basic: Yes mathlib4#3036 524793de15bc4c52ee32d254e7d7867c7176b3af
 algebra.category.Group.biproducts: 'No'
 algebra.category.Group.colimits: No mathlib4#3217 70fd9563a21e7b963887c9360bd29b2393e6225a
-algebra.category.Group.epi_mono: No mathlib4#3871 70fd9563a21e7b963887c9360bd29b2393e6225a
+algebra.category.Group.epi_mono: 'No'
 algebra.category.Group.equivalence_Group_AddGroup: Yes mathlib4#3861 47b51515e69f59bca5cf34ef456e6000fe205a69
 algebra.category.Group.filtered_colimits: 'No'
 algebra.category.Group.images: 'No'
@@ -2497,7 +2497,7 @@ order.with_bot: Yes mathlib4#777 0111834459f5d7400215223ea95ae38a1265a907
 order.zorn: Yes mathlib4#1254 46a64b5b4268c594af770c44d9e502afc6a515cb
 order.zorn_atoms: Yes mathlib4#1293 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
 probability.borel_cantelli: 'No'
-probability.cond_count: 'No'
+probability.cond_count: No mathlib4#3889 117e93f82b5f959f8193857370109935291f0cc4
 probability.conditional_expectation: 'No'
 probability.conditional_probability: Yes mathlib4#3885 70fd9563a21e7b963887c9360bd29b2393e6225a
 probability.density: 'No'
