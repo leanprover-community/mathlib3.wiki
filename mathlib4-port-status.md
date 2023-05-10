@@ -2204,7 +2204,7 @@ measure_theory.function.strongly_measurable.lp: 'No'
 measure_theory.function.uniform_integrable: 'No'
 measure_theory.group.action: 'No'
 measure_theory.group.add_circle: 'No'
-measure_theory.group.arithmetic: No mathlib4#3823 a75898643b2d774cced9ae7c0b28c21663b99666
+measure_theory.group.arithmetic: Yes mathlib4#3823 a75898643b2d774cced9ae7c0b28c21663b99666
 measure_theory.group.fundamental_domain: 'No'
 measure_theory.group.geometry_of_numbers: 'No'
 measure_theory.group.integration: 'No'
@@ -2499,7 +2499,7 @@ order.zorn_atoms: Yes mathlib4#1293 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
 probability.borel_cantelli: 'No'
 probability.cond_count: 'No'
 probability.conditional_expectation: 'No'
-probability.conditional_probability: 'No'
+probability.conditional_probability: No mathlib4#3885 70fd9563a21e7b963887c9360bd29b2393e6225a
 probability.density: 'No'
 probability.ident_distrib: 'No'
 probability.independence: 'No'

@@ -12346,14 +12346,9 @@ measure_theory.group.action:
 measure_theory.group.add_circle:
   ported: false
 measure_theory.group.arithmetic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Group/Arithmetic.lean
   mathlib4_pr: 3823
-  ported: false
+  ported: true
   source:
     commit: a75898643b2d774cced9ae7c0b28c21663b99666
     repo: leanprover-community/mathlib
@@ -13794,7 +13789,17 @@ probability.cond_count:
 probability.conditional_expectation:
   ported: false
 probability.conditional_probability:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Probability/ConditionalProbability.lean
+  mathlib4_pr: 3885
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 probability.density:
   ported: false
 probability.ident_distrib:
