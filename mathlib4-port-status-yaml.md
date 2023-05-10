@@ -5829,6 +5829,8 @@ category_theory.sites.compatible_plus:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Sites/CompatiblePlus.lean
   mathlib4_pr: 3836
   ported: false
@@ -5838,7 +5840,17 @@ category_theory.sites.compatible_plus:
 category_theory.sites.compatible_sheafification:
   ported: false
 category_theory.sites.cover_lifting:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Sites/CoverLifting.lean
+  mathlib4_pr: 3898
   ported: false
+  source:
+    commit: 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
+    repo: leanprover-community/mathlib
 category_theory.sites.cover_preserving:
   mathlib4_file: Mathlib/CategoryTheory/Sites/CoverPreserving.lean
   mathlib4_pr: 3884
