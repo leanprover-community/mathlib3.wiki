@@ -1459,6 +1459,8 @@ algebra.linear_recurrence:
   source:
     commit: 039a089d2a4b93c761b234f3e5f5aeb752bac60f
     repo: leanprover-community/mathlib
+algebra.modeq:
+  ported: false
 algebra.module.algebra:
   mathlib4_file: Mathlib/Algebra/Module/Algebra.lean
   mathlib4_pr: 2370
@@ -5636,17 +5638,7 @@ category_theory.preadditive.generator:
     commit: 09f981f72d43749f1fa072deade828d9c1e185bb
     repo: leanprover-community/mathlib
 category_theory.preadditive.hom_orthogonal:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/CategoryTheory/Preadditive/HomOrthogonal.lean
-  mathlib4_pr: 3734
   ported: false
-  source:
-    commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
-    repo: leanprover-community/mathlib
 category_theory.preadditive.injective:
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/Injective.lean
   mathlib4_pr: 3859
