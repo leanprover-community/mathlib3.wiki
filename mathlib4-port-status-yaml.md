@@ -2349,8 +2349,8 @@ algebra.ring.basic:
     repo: leanprover-community/mathlib
 algebra.ring.boolean_ring:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Ring/BooleanRing.lean
@@ -3612,14 +3612,9 @@ analysis.normed_space.basic:
 analysis.normed_space.bounded_linear_maps:
   ported: false
 analysis.normed_space.compact_operator:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/CompactOperator.lean
   mathlib4_pr: 3805
-  ported: false
+  ported: true
   source:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
@@ -10362,10 +10357,10 @@ dynamics.ergodic.ergodic:
   ported: false
 dynamics.ergodic.measure_preserving:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Dynamics/Ergodic/MeasurePreserving.lean
   mathlib4_pr: 3821
   ported: false
@@ -12492,10 +12487,10 @@ measure_theory.measure.measure_space_def:
     repo: leanprover-community/mathlib
 measure_theory.measure.mutually_singular:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Measure/MutuallySingular.lean
   mathlib4_pr: 3818
   ported: false
