@@ -1821,6 +1821,13 @@ algebra.order.group.min_max:
 algebra.order.group.order_iso:
   mathlib4_file: Mathlib/Algebra/Order/Group/OrderIso.lean
   mathlib4_pr: 895
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3890
   ported: true
   source:
     commit: a95b16cbade0f938fc24abd05412bde1e84bab9b
