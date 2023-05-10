@@ -3613,10 +3613,10 @@ analysis.normed_space.bounded_linear_maps:
   ported: false
 analysis.normed_space.compact_operator:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/CompactOperator.lean
   mathlib4_pr: 3805
   ported: false
@@ -12412,10 +12412,10 @@ measure_theory.integral.vitali_caratheodory:
   ported: false
 measure_theory.lattice:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Lattice.lean
   mathlib4_pr: 3824
   ported: false
