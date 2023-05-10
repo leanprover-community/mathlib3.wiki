@@ -5731,8 +5731,6 @@ category_theory.preadditive.yoneda.projective:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/Yoneda/Projective.lean
   mathlib4_pr: 3895
   ported: false
