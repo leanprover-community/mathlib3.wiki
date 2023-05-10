@@ -14575,7 +14575,7 @@ ring_theory.unique_factorization_domain:
   mathlib4_pr: 3003
   ported: true
   source:
-    commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
+    commit: 570e9f4877079b3a923135b3027ac3be8695ab8c
     repo: leanprover-community/mathlib
 ring_theory.valuation.basic:
   mathlib4_file: Mathlib/RingTheory/Valuation/Basic.lean
