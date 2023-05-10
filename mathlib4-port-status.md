@@ -1573,7 +1573,8 @@ data.nat.periodic: Yes mathlib4#2235 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 data.nat.pow: Yes mathlib4#1050 3e00d81bdcbf77c8188bbd18f5524ddc3ed8cac6
 data.nat.prime: Yes mathlib4#1156 8631e2d5ea77f6c13054d9151d82b83069680cb1
 data.nat.prime_fin: Yes mathlib4#1759 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
-data.nat.prime_norm_num: No meta code, do not port directly, instead rewrite the tactic
+data.nat.prime_norm_num: No mathlib4#3892 10b4e499f43088dd3bb7b5796184ad5216648ab1
+  meta code, do not port directly, instead rewrite the tactic
 data.nat.psub: Yes mathlib4#806 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 data.nat.set: Yes mathlib4#961 cf9386b56953fb40904843af98b7a80757bbe7f9
 data.nat.size: Yes mathlib4#1140 18a5306c091183ac90884daa9373fa3b178e8607
