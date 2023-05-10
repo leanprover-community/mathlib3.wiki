@@ -6519,8 +6519,6 @@ computability.halting:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Computability/Halting.lean
   mathlib4_pr: 3864
   ported: false
@@ -6549,8 +6547,6 @@ computability.partrec_code:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Computability/PartrecCode.lean
   mathlib4_pr: 3864
   ported: false
@@ -6600,8 +6596,6 @@ computability.tm_to_partrec:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Computability/TMToPartrec.lean
   mathlib4_pr: 3864
   ported: false
@@ -12771,8 +12765,8 @@ number_theory.modular_forms.slash_invariant_forms:
   ported: false
 number_theory.multiplicity:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: c5c5c5
+    name: please-adopt
   - color: 006B75
     name: mathlib-port
   - color: E96E5B
