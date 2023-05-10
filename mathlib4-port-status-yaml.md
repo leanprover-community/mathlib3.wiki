@@ -14570,8 +14570,6 @@ ring_theory.unique_factorization_domain:
   mathlib4_pr: 3003
   mathlib4_sync_prs:
   - labels:
-    - color: f9d0c4
-      name: awaiting-author
     - color: f9c109
       name: needs-mathlib-SHA
     - color: D4C5F9
