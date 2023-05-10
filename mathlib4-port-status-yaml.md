@@ -13836,8 +13836,8 @@ probability.probability_mass_function.constructions:
   ported: false
 probability.probability_mass_function.monad:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Probability/ProbabilityMassFunction/Monad.lean
