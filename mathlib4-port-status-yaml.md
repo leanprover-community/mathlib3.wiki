@@ -12265,14 +12265,9 @@ measure_theory.decomposition.radon_nikodym:
 measure_theory.decomposition.signed_hahn:
   ported: false
 measure_theory.decomposition.unsigned_hahn:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Decomposition/UnsignedHahn.lean
   mathlib4_pr: 3870
-  ported: false
+  ported: true
   source:
     commit: 0f1becb755b3d008b242c622e248a70556ad19e6
     repo: leanprover-community/mathlib
@@ -15489,8 +15484,6 @@ topology.category.Top.limits.pullbacks:
   labels:
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Topology/Category/Top/Limits/Pullbacks.lean
   mathlib4_pr: 3802
   ported: false
