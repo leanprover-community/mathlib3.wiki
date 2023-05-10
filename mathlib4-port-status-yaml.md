@@ -3953,7 +3953,17 @@ category_theory.abelian.functor_category:
 category_theory.abelian.generator:
   ported: false
 category_theory.abelian.homology:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/CategoryTheory/Abelian/Homology.lean
+  mathlib4_pr: 3882
   ported: false
+  source:
+    commit: 956af7c76589f444f2e1313911bad16366ea476d
+    repo: leanprover-community/mathlib
 category_theory.abelian.images:
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Images.lean
   mathlib4_pr: 2676
@@ -3985,14 +3995,12 @@ category_theory.abelian.projective:
   ported: false
 category_theory.abelian.pseudoelements:
   labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
+  - color: cc317c
+    name: help-wanted
   - color: E96E5B
     name: awaiting-CI
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Pseudoelements.lean
-  mathlib4_pr: 3843
+  mathlib4_pr: 3882
   ported: false
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
