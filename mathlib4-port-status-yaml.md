@@ -10366,14 +10366,9 @@ dynamics.ergodic.add_circle:
 dynamics.ergodic.conservative:
   ported: false
 dynamics.ergodic.ergodic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Dynamics/Ergodic/Ergodic.lean
   mathlib4_pr: 3879
-  ported: false
+  ported: true
   source:
     commit: 809e920edfa343283cea507aedff916ea0f1bd88
     repo: leanprover-community/mathlib
@@ -14908,14 +14903,9 @@ topology.algebra.continuous_affine_map:
 topology.algebra.continuous_monoid_hom:
   ported: false
 topology.algebra.equicontinuity:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Algebra/Equicontinuity.lean
   mathlib4_pr: 3841
-  ported: false
+  ported: true
   source:
     commit: 01ad394a11bf06b950232720cf7e8fc6b22f0d6a
     repo: leanprover-community/mathlib

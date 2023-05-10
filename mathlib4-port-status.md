@@ -1799,7 +1799,7 @@ deprecated.subring: Yes mathlib4#2355 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 dynamics.circle.rotation_number.translation_number: Yes mathlib4#3433 f2ce6086713c78a7f880485f7917ea547a215982
 dynamics.ergodic.add_circle: 'No'
 dynamics.ergodic.conservative: 'No'
-dynamics.ergodic.ergodic: No mathlib4#3879 809e920edfa343283cea507aedff916ea0f1bd88
+dynamics.ergodic.ergodic: Yes mathlib4#3879 809e920edfa343283cea507aedff916ea0f1bd88
 dynamics.ergodic.measure_preserving: Yes mathlib4#3821 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 dynamics.fixed_points.basic: Yes mathlib4#1131 b86832321b586c6ac23ef8cdef6a7a27e42b13bd
 dynamics.fixed_points.topology: Yes mathlib4#2023 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
@@ -2759,7 +2759,7 @@ topology.algebra.const_mul_action: Yes mathlib4#2012 d90e4e186f1d18e375dcd4e5b5f
 topology.algebra.constructions: Yes mathlib4#2011 c10e724be91096453ee3db13862b9fb9a992fef2
 topology.algebra.continuous_affine_map: No mathlib4#3277 bd1fc183335ea95a9519a1630bcf901fe9326d83
 topology.algebra.continuous_monoid_hom: 'No'
-topology.algebra.equicontinuity: No mathlib4#3841 01ad394a11bf06b950232720cf7e8fc6b22f0d6a
+topology.algebra.equicontinuity: Yes mathlib4#3841 01ad394a11bf06b950232720cf7e8fc6b22f0d6a
 topology.algebra.field: Yes mathlib4#2617 c10e724be91096453ee3db13862b9fb9a992fef2
 topology.algebra.filter_basis: Yes mathlib4#3279 f2ce6086713c78a7f880485f7917ea547a215982
 topology.algebra.group.basic: Yes mathlib4#2267 3b1890e71632be9e3b2086ab512c3259a7e9a3ef
