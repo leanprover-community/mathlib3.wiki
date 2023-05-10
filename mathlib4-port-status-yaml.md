@@ -3480,14 +3480,9 @@ analysis.normed.group.completion:
     commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
     repo: leanprover-community/mathlib
 analysis.normed.group.controlled_closure:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Normed/Group/ControlledClosure.lean
   mathlib4_pr: 3880
-  ported: false
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
@@ -3956,6 +3951,8 @@ category_theory.abelian.homology:
   labels:
   - color: cc317c
     name: help-wanted
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: E96E5B
     name: awaiting-CI
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Homology.lean
@@ -3997,6 +3994,8 @@ category_theory.abelian.pseudoelements:
   labels:
   - color: cc317c
     name: help-wanted
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: E96E5B
     name: awaiting-CI
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Pseudoelements.lean
