@@ -3480,7 +3480,15 @@ analysis.normed.group.completion:
     commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
     repo: leanprover-community/mathlib
 analysis.normed.group.controlled_closure:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Normed/Group/ControlledClosure.lean
+  mathlib4_pr: 3880
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.normed.group.hom:
   mathlib4_file: Mathlib/Analysis/Normed/Group/Hom.lean
   mathlib4_pr: 2748
