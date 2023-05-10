@@ -3262,17 +3262,7 @@ analysis.convex.normed:
     commit: a63928c34ec358b5edcda2bf7513c50052a5230f
     repo: leanprover-community/mathlib
 analysis.convex.partition_of_unity:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Analysis/Convex/PartitionOfUnity.lean
-  mathlib4_pr: 3868
   ported: false
-  source:
-    commit: f2ce6086713c78a7f880485f7917ea547a215982
-    repo: leanprover-community/mathlib
 analysis.convex.quasiconvex:
   mathlib4_file: Mathlib/Analysis/Convex/Quasiconvex.lean
   mathlib4_pr: 3412
@@ -12410,17 +12400,7 @@ measure_theory.integral.torus_integral:
 measure_theory.integral.vitali_caratheodory:
   ported: false
 measure_theory.lattice:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/MeasureTheory/Lattice.lean
-  mathlib4_pr: 3824
   ported: false
-  source:
-    commit: a95b442734d137aef46c1871e147089877fd0f62
-    repo: leanprover-community/mathlib
 measure_theory.measurable_space:
   mathlib4_file: Mathlib/MeasureTheory/MeasurableSpace.lean
   mathlib4_pr: 2174
@@ -12490,17 +12470,7 @@ measure_theory.measure.measure_space_def:
     commit: 146a2eed7ad5887ade571e073d0805d2ac618043
     repo: leanprover-community/mathlib
 measure_theory.measure.mutually_singular:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/MeasureTheory/Measure/MutuallySingular.lean
-  mathlib4_pr: 3818
   ported: false
-  source:
-    commit: 70a4f2197832bceab57d7f41379b2592d1110570
-    repo: leanprover-community/mathlib
 measure_theory.measure.null_measurable:
   mathlib4_file: Mathlib/MeasureTheory/Measure/NullMeasurable.lean
   mathlib4_pr: 3349
@@ -13850,7 +13820,17 @@ probability.probability_mass_function.basic:
 probability.probability_mass_function.constructions:
   ported: false
 probability.probability_mass_function.monad:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Probability/ProbabilityMassFunction/Monad.lean
+  mathlib4_pr: 3876
   ported: false
+  source:
+    commit: 4ac69b290818724c159de091daa3acd31da0ee6d
+    repo: leanprover-community/mathlib
 probability.probability_mass_function.uniform:
   ported: false
 probability.process.adapted:
