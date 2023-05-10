@@ -591,10 +591,10 @@ algebra.continued_fractions.computation.basic:
     repo: leanprover-community/mathlib
 algebra.continued_fractions.computation.correctness_terminating:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/ContinuedFractions/Computation/CorrectnessTerminating.lean
   mathlib4_pr: 3846
   ported: false
@@ -15487,10 +15487,10 @@ topology.category.Top.limits.konig:
   ported: false
 topology.category.Top.limits.products:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Category/Top/Limits/Products.lean
   mathlib4_pr: 3709
   ported: false
