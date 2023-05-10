@@ -145,8 +145,7 @@ algebra.continued_fractions.basic: Yes mathlib4#3379 a7e36e48519ab281320c4d192da
 algebra.continued_fractions.computation.approximation_corollaries: 'No'
 algebra.continued_fractions.computation.approximations: 'No'
 algebra.continued_fractions.computation.basic: Yes mathlib4#3788 a7e36e48519ab281320c4d192da6a7b348ce40ad
-algebra.continued_fractions.computation.correctness_terminating: No mathlib4#3846
-  d6814c584384ddf2825ff038e868451a7c956f31
+algebra.continued_fractions.computation.correctness_terminating: 'No'
 algebra.continued_fractions.computation.terminates_iff_rat: 'No'
 algebra.continued_fractions.computation.translations: Yes mathlib4#3794 a7e36e48519ab281320c4d192da6a7b348ce40ad
 algebra.continued_fractions.continuants_recurrence: Yes mathlib4#3791 5f11361a98ae4acd77f5c1837686f6f0102cdc25
@@ -2840,7 +2839,7 @@ topology.category.Top.epi_mono: Yes mathlib4#3394 70fd9563a21e7b963887c9360bd29b
 topology.category.Top.limits.basic: Yes mathlib4#3487 178a32653e369dce2da68dc6b2694e385d484ef1
 topology.category.Top.limits.cofiltered: 'No'
 topology.category.Top.limits.konig: 'No'
-topology.category.Top.limits.products: No mathlib4#3709 178a32653e369dce2da68dc6b2694e385d484ef1
+topology.category.Top.limits.products: 'No'
 topology.category.Top.limits.pullbacks: No mathlib4#3802 178a32653e369dce2da68dc6b2694e385d484ef1
 topology.category.Top.open_nhds: Yes mathlib4#3834 1ec4876214bf9f1ddfbf97ae4b0d777ebd5d6938
 topology.category.Top.opens: Yes mathlib4#3662 d39590fc8728fbf6743249802486f8c91ffe07bc
