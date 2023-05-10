@@ -14577,6 +14577,8 @@ ring_theory.unique_factorization_domain:
   - labels:
     - color: f9c109
       name: needs-mathlib-SHA
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3558
@@ -14898,8 +14900,6 @@ topology.algebra.continuous_affine_map:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Topology/Algebra/ContinuousAffineMap.lean
   mathlib4_pr: 3277
   ported: false
