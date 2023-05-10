@@ -175,8 +175,8 @@ algebra.big_operators.fin:
   mathlib4_pr: 1848
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
@@ -7054,8 +7054,8 @@ data.fin.tuple.basic:
   mathlib4_pr: 1516
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
@@ -14573,15 +14573,6 @@ ring_theory.trace:
 ring_theory.unique_factorization_domain:
   mathlib4_file: Mathlib/RingTheory/UniqueFactorizationDomain.lean
   mathlib4_pr: 3003
-  mathlib4_sync_prs:
-  - labels:
-    - color: f9c109
-      name: needs-mathlib-SHA
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3558
   ported: true
   source:
     commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
