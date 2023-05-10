@@ -6514,18 +6514,9 @@ computability.epsilon_NFA:
     commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
     repo: leanprover-community/mathlib
 computability.halting:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Computability/Halting.lean
-  mathlib4_pr: 3864
-  ported: false
+  mathlib4_pr: 3851
+  ported: true
   source:
     commit: a50170a88a47570ed186b809ca754110590f9476
     repo: leanprover-community/mathlib
