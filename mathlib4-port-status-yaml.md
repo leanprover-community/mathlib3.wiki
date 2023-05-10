@@ -175,8 +175,12 @@ algebra.big_operators.fin:
   mathlib4_pr: 1848
   mathlib4_sync_prs:
   - labels:
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 3807
   ported: true
   source:
@@ -7022,11 +7026,6 @@ data.erased:
 data.fin.basic:
   mathlib4_file: Mathlib/Data/Fin/Basic.lean
   mathlib4_pr: 84
-  mathlib4_sync_prs:
-  - labels:
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3807
   ported: true
   source:
     commit: 008af8bb14b3ebef7e04ec3b0d63b947dee4d26a
@@ -7057,8 +7056,12 @@ data.fin.tuple.basic:
   mathlib4_pr: 1516
   mathlib4_sync_prs:
   - labels:
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 3807
   ported: true
   source:
@@ -12346,10 +12349,10 @@ measure_theory.group.add_circle:
   ported: false
 measure_theory.group.arithmetic:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Group/Arithmetic.lean
   mathlib4_pr: 3823
   ported: false
@@ -14894,6 +14897,8 @@ topology.algebra.continuous_affine_map:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Topology/Algebra/ContinuousAffineMap.lean
   mathlib4_pr: 3277
   ported: false
@@ -15403,6 +15408,8 @@ topology.category.Compactum:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Topology/Category/Compactum.lean
   mathlib4_pr: 3872
   ported: false
