@@ -1502,8 +1502,8 @@ algebra.module.hom:
     repo: leanprover-community/mathlib
 algebra.module.injective:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Module/Injective.lean
