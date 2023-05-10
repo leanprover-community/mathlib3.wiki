@@ -12347,10 +12347,10 @@ measure_theory.group.add_circle:
   ported: false
 measure_theory.group.arithmetic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Group/Arithmetic.lean
   mathlib4_pr: 3823
   ported: false
