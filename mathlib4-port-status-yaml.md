@@ -12246,10 +12246,10 @@ measure_theory.decomposition.signed_hahn:
   ported: false
 measure_theory.decomposition.unsigned_hahn:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Decomposition/UnsignedHahn.lean
   mathlib4_pr: 3870
   ported: false
