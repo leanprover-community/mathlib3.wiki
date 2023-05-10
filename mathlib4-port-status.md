@@ -1130,7 +1130,7 @@ category_theory.sites.left_exact: Yes mathlib4#3706 59382264386afdbaf1727e617f5f
 category_theory.sites.limits: Yes mathlib4#3463 95e83ced9542828815f53a1096a4d373c1b08a77
 category_theory.sites.plus: Yes mathlib4#3352 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.sites.pretopology: Yes mathlib4#3093 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
-category_theory.sites.pushforward: 'No'
+category_theory.sites.pushforward: No mathlib4#3899 e2e38c005fc6f715502490da6cb0ec84df9ed228
 category_theory.sites.sheaf: Yes mathlib4#3244 2efd2423f8d25fa57cf7a179f5d8652ab4d0df44
 category_theory.sites.sheaf_of_types: Yes mathlib4#3223 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.sites.sheafification: Yes mathlib4#3387 70fd9563a21e7b963887c9360bd29b2393e6225a
