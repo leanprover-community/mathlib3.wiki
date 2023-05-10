@@ -590,7 +590,12 @@ algebra.continued_fractions.computation.basic:
     commit: a7e36e48519ab281320c4d192da6a7b348ce40ad
     repo: leanprover-community/mathlib
 algebra.continued_fractions.computation.correctness_terminating:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/ContinuedFractions/Computation/CorrectnessTerminating.lean
+  mathlib4_pr: 3846
+  ported: true
+  source:
+    commit: d6814c584384ddf2825ff038e868451a7c956f31
+    repo: leanprover-community/mathlib
 algebra.continued_fractions.computation.terminates_iff_rat:
   ported: false
 algebra.continued_fractions.computation.translations:
@@ -15471,11 +15476,14 @@ topology.category.Top.limits.cofiltered:
 topology.category.Top.limits.konig:
   ported: false
 topology.category.Top.limits.products:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Category/Top/Limits/Products.lean
+  mathlib4_pr: 3709
+  ported: true
+  source:
+    commit: 178a32653e369dce2da68dc6b2694e385d484ef1
+    repo: leanprover-community/mathlib
 topology.category.Top.limits.pullbacks:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   - color: f99094
