@@ -2499,7 +2499,7 @@ order.zorn_atoms: Yes mathlib4#1293 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
 probability.borel_cantelli: 'No'
 probability.cond_count: 'No'
 probability.conditional_expectation: 'No'
-probability.conditional_probability: No mathlib4#3885 70fd9563a21e7b963887c9360bd29b2393e6225a
+probability.conditional_probability: Yes mathlib4#3885 70fd9563a21e7b963887c9360bd29b2393e6225a
 probability.density: 'No'
 probability.ident_distrib: 'No'
 probability.independence: 'No'
