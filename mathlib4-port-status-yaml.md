@@ -5638,7 +5638,12 @@ category_theory.preadditive.generator:
     commit: 09f981f72d43749f1fa072deade828d9c1e185bb
     repo: leanprover-community/mathlib
 category_theory.preadditive.hom_orthogonal:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Preadditive/HomOrthogonal.lean
+  mathlib4_pr: 3734
+  ported: true
+  source:
+    commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
+    repo: leanprover-community/mathlib
 category_theory.preadditive.injective:
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/Injective.lean
   mathlib4_pr: 3859
