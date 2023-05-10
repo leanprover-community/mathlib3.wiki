@@ -3259,10 +3259,10 @@ analysis.convex.normed:
     repo: leanprover-community/mathlib
 analysis.convex.partition_of_unity:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Convex/PartitionOfUnity.lean
   mathlib4_pr: 3868
   ported: false
