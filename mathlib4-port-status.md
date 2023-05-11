@@ -2278,10 +2278,10 @@ model_theory.finitely_generated: 'No'
 model_theory.fraisse: 'No'
 model_theory.graph: 'No'
 model_theory.language_map: Yes mathlib4#3194 b3951c65c6e797ff162ae8b69eab0063bcfb3d73
-model_theory.order: 'No'
+model_theory.order: No mathlib4#3911 1ed3a113dbc6f5b33eae3b96211d4e26ca3a5e9d
 model_theory.quotients: 'No'
 model_theory.satisfiability: 'No'
-model_theory.semantics: No mathlib4#3909 d565b3df44619c1498326936be16f1a935df0728
+model_theory.semantics: No mathlib4#3911 d565b3df44619c1498326936be16f1a935df0728
 model_theory.skolem: 'No'
 model_theory.substructures: 'No'
 model_theory.syntax: Yes mathlib4#3195 d565b3df44619c1498326936be16f1a935df0728

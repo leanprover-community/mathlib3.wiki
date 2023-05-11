@@ -12603,7 +12603,19 @@ model_theory.language_map:
     commit: b3951c65c6e797ff162ae8b69eab0063bcfb3d73
     repo: leanprover-community/mathlib
 model_theory.order:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/ModelTheory/Order.lean
+  mathlib4_pr: 3911
   ported: false
+  source:
+    commit: 1ed3a113dbc6f5b33eae3b96211d4e26ca3a5e9d
+    repo: leanprover-community/mathlib
 model_theory.quotients:
   ported: false
 model_theory.satisfiability:
@@ -12614,10 +12626,10 @@ model_theory.semantics:
     name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/ModelTheory/Semantics.lean
-  mathlib4_pr: 3909
+  mathlib4_pr: 3911
   ported: false
   source:
     commit: d565b3df44619c1498326936be16f1a935df0728
