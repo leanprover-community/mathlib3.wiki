@@ -12608,8 +12608,6 @@ model_theory.order:
     name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/ModelTheory/Order.lean
   mathlib4_pr: 3911
   ported: false
@@ -12626,8 +12624,6 @@ model_theory.semantics:
     name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/ModelTheory/Semantics.lean
   mathlib4_pr: 3911
   ported: false
