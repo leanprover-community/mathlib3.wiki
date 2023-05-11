@@ -1507,7 +1507,19 @@ algebra.linear_recurrence:
     commit: 039a089d2a4b93c761b234f3e5f5aeb752bac60f
     repo: leanprover-community/mathlib
 algebra.modeq:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Modeq.lean
+  mathlib4_pr: 3921
   ported: false
+  source:
+    commit: a07d750983b94c530ab69a726862c2ab6802b38c
+    repo: leanprover-community/mathlib
 algebra.module.algebra:
   mathlib4_file: Mathlib/Algebra/Module/Algebra.lean
   mathlib4_pr: 2370
