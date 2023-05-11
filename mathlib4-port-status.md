@@ -2270,7 +2270,7 @@ measure_theory.pi_system: Yes mathlib4#2160 98e83c3d541c77cdb7da20d79611a780ff8e
 measure_theory.tactic: Yes mathlib4#3816 f0c8bf9245297a541f468be517f1bde6195105e9
 model_theory.basic: Yes mathlib4#2296 369525b73f229ccd76a6ec0e0e0bf2be57599768
 model_theory.bundled: 'No'
-model_theory.definability: 'No'
+model_theory.definability: No mathlib4#3909 70fd9563a21e7b963887c9360bd29b2393e6225a
 model_theory.direct_limit: 'No'
 model_theory.elementary_maps: 'No'
 model_theory.encoding: Yes mathlib4#3494 91288e351d51b3f0748f0a38faa7613fb0ae2ada
@@ -2281,7 +2281,7 @@ model_theory.language_map: Yes mathlib4#3194 b3951c65c6e797ff162ae8b69eab0063bcf
 model_theory.order: 'No'
 model_theory.quotients: 'No'
 model_theory.satisfiability: 'No'
-model_theory.semantics: No mathlib4#3196 d565b3df44619c1498326936be16f1a935df0728
+model_theory.semantics: No mathlib4#3909 d565b3df44619c1498326936be16f1a935df0728
 model_theory.skolem: 'No'
 model_theory.substructures: 'No'
 model_theory.syntax: Yes mathlib4#3195 d565b3df44619c1498326936be16f1a935df0728

@@ -5714,8 +5714,6 @@ category_theory.preadditive.yoneda.injective:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/Yoneda/Injective.lean
   mathlib4_pr: 3891
   ported: false
@@ -12567,7 +12565,21 @@ model_theory.basic:
 model_theory.bundled:
   ported: false
 model_theory.definability:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/ModelTheory/Definability.lean
+  mathlib4_pr: 3909
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 model_theory.direct_limit:
   ported: false
 model_theory.elementary_maps:
@@ -12600,12 +12612,16 @@ model_theory.satisfiability:
   ported: false
 model_theory.semantics:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/ModelTheory/Semantics.lean
-  mathlib4_pr: 3196
+  mathlib4_pr: 3909
   ported: false
   source:
     commit: d565b3df44619c1498326936be16f1a935df0728
@@ -15504,6 +15520,8 @@ topology.category.Top.limits.products:
     repo: leanprover-community/mathlib
 topology.category.Top.limits.pullbacks:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/Category/Top/Limits/Pullbacks.lean
