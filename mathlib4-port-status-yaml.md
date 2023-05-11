@@ -4661,7 +4661,17 @@ category_theory.idempotents.basic:
     commit: 3a061790136d13594ec10c7c90d202335ac5d854
     repo: leanprover-community/mathlib
 category_theory.idempotents.biproducts:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Idempotents/Biproducts.lean
+  mathlib4_pr: 3926
   ported: false
+  source:
+    commit: 362c2263e25ed3b9ed693773f32f91243612e1da
+    repo: leanprover-community/mathlib
 category_theory.idempotents.functor_categories:
   mathlib4_file: Mathlib/CategoryTheory/Idempotents/FunctorCategories.lean
   mathlib4_pr: 3301
@@ -12668,8 +12678,6 @@ model_theory.semantics:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/ModelTheory/Semantics.lean
   mathlib4_pr: 3913
   ported: false
@@ -12686,8 +12694,6 @@ model_theory.substructures:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/ModelTheory/Substructures.lean
   mathlib4_pr: 3913
   ported: false
