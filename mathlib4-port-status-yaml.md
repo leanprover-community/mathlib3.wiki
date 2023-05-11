@@ -12572,8 +12572,6 @@ model_theory.definability:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/ModelTheory/Definability.lean
   mathlib4_pr: 3909
   ported: false
@@ -12618,8 +12616,6 @@ model_theory.semantics:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/ModelTheory/Semantics.lean
   mathlib4_pr: 3909
   ported: false
