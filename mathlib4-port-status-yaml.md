@@ -13875,7 +13875,9 @@ probability.density:
   ported: false
 probability.ident_distrib:
   ported: false
-probability.independence:
+probability.independence.basic:
+  ported: false
+probability.independence.zero_one:
   ported: false
 probability.integration:
   ported: false
