@@ -320,7 +320,15 @@ algebra.category.Group.filtered_colimits:
 algebra.category.Group.images:
   ported: false
 algebra.category.Group.injective:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Category/GroupCat/Injective.lean
+  mathlib4_pr: 3908
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 algebra.category.Group.limits:
   ported: false
 algebra.category.Group.preadditive:
@@ -1500,12 +1508,10 @@ algebra.module.hom:
     repo: leanprover-community/mathlib
 algebra.module.injective:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Module/Injective.lean
-  mathlib4_pr: 3873
+  mathlib4_pr: 3908
   ported: false
   source:
     commit: f8d8465c3c392a93b9ed226956e26dee00975946
