@@ -321,8 +321,6 @@ algebra.category.Group.images:
   ported: false
 algebra.category.Group.injective:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Category/GroupCat/Injective.lean
@@ -1550,14 +1548,9 @@ algebra.module.hom:
     commit: 134625f523e737f650a6ea7f0c82a6177e45e622
     repo: leanprover-community/mathlib
 algebra.module.injective:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Module/Injective.lean
-  mathlib4_pr: 3908
-  ported: false
+  mathlib4_pr: 3873
+  ported: true
   source:
     commit: f8d8465c3c392a93b9ed226956e26dee00975946
     repo: leanprover-community/mathlib

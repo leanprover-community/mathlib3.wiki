@@ -299,7 +299,7 @@ algebra.module.dedekind_domain: 'No'
 algebra.module.equiv: Yes mathlib4#1732 ea94d7cd54ad9ca6b7710032868abb7c6a104c9c
 algebra.module.graded_module: 'No'
 algebra.module.hom: Yes mathlib4#1417 134625f523e737f650a6ea7f0c82a6177e45e622
-algebra.module.injective: No mathlib4#3908 f8d8465c3c392a93b9ed226956e26dee00975946
+algebra.module.injective: Yes mathlib4#3873 f8d8465c3c392a93b9ed226956e26dee00975946
 algebra.module.linear_map: Yes mathlib4#1587 cc8e88c7c8c7bc80f91f84d11adb584bf9bd658f
 algebra.module.localized_module: No please wait for mathlib3#17973
 algebra.module.opposites: Yes mathlib4#1879 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
