@@ -382,7 +382,17 @@ algebra.category.Module.filtered_colimits:
 algebra.category.Module.images:
   ported: false
 algebra.category.Module.kernels:
+  labels:
+  - color: c5c5c5
+    name: please-adopt
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Kernels.lean
+  mathlib4_pr: 3916
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 algebra.category.Module.limits:
   ported: false
 algebra.category.Module.monoidal:
@@ -577,7 +587,17 @@ algebra.continued_fractions.basic:
 algebra.continued_fractions.computation.approximation_corollaries:
   ported: false
 algebra.continued_fractions.computation.approximations:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/ContinuedFractions/Computation/Approximations.lean
+  mathlib4_pr: 3917
   ported: false
+  source:
+    commit: a7e36e48519ab281320c4d192da6a7b348ce40ad
+    repo: leanprover-community/mathlib
 algebra.continued_fractions.computation.basic:
   mathlib4_file: Mathlib/Algebra/ContinuedFractions/Computation/Basic.lean
   mathlib4_pr: 3788
@@ -16110,6 +16130,8 @@ topology.metric_space.metrizable_uniformity:
   ported: false
 topology.metric_space.partition_of_unity:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: e899cd
     name: WIP
   - color: 006B75
