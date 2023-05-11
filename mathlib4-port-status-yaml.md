@@ -321,6 +321,8 @@ algebra.category.Group.images:
   ported: false
 algebra.category.Group.injective:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Category/GroupCat/Injective.lean
