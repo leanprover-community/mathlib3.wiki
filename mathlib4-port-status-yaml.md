@@ -3967,8 +3967,8 @@ category_theory.abelian.functor_category:
     repo: leanprover-community/mathlib
 category_theory.abelian.generator:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Generator.lean
@@ -4660,8 +4660,6 @@ category_theory.idempotents.basic:
     repo: leanprover-community/mathlib
 category_theory.idempotents.biproducts:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Idempotents/Biproducts.lean
