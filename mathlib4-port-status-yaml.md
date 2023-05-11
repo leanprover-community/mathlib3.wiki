@@ -13852,10 +13852,10 @@ probability.borel_cantelli:
   ported: false
 probability.cond_count:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Probability/CondCount.lean
   mathlib4_pr: 3889
   ported: false
