@@ -1106,7 +1106,7 @@ category_theory.preadditive.single_obj: Yes mathlib4#3030 829895f162a1f29d0133f4
 category_theory.preadditive.yoneda.basic: Yes mathlib4#3603 09f981f72d43749f1fa072deade828d9c1e185bb
 category_theory.preadditive.yoneda.injective: No mathlib4#3891 f8d8465c3c392a93b9ed226956e26dee00975946
 category_theory.preadditive.yoneda.limits: 'No'
-category_theory.preadditive.yoneda.projective: No mathlib4#3895 f8d8465c3c392a93b9ed226956e26dee00975946
+category_theory.preadditive.yoneda.projective: Yes mathlib4#3895 f8d8465c3c392a93b9ed226956e26dee00975946
 category_theory.products.associator: Yes mathlib4#2274 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.products.basic: Yes mathlib4#2211 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.products.bifunctor: Yes mathlib4#2239 dc6c365e751e34d100e80fe6e314c3c3e0fd2988

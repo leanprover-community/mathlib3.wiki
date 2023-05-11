@@ -5713,14 +5713,9 @@ category_theory.preadditive.yoneda.injective:
 category_theory.preadditive.yoneda.limits:
   ported: false
 category_theory.preadditive.yoneda.projective:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/Yoneda/Projective.lean
   mathlib4_pr: 3895
-  ported: false
+  ported: true
   source:
     commit: f8d8465c3c392a93b9ed226956e26dee00975946
     repo: leanprover-community/mathlib
