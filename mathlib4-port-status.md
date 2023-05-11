@@ -2495,7 +2495,7 @@ order.with_bot: Yes mathlib4#777 0111834459f5d7400215223ea95ae38a1265a907
 order.zorn: Yes mathlib4#1254 46a64b5b4268c594af770c44d9e502afc6a515cb
 order.zorn_atoms: Yes mathlib4#1293 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
 probability.borel_cantelli: 'No'
-probability.cond_count: 'No'
+probability.cond_count: Yes mathlib4#3889 117e93f82b5f959f8193857370109935291f0cc4
 probability.conditional_expectation: 'No'
 probability.conditional_probability: Yes mathlib4#3885 70fd9563a21e7b963887c9360bd29b2393e6225a
 probability.density: 'No'
