@@ -12631,7 +12631,19 @@ model_theory.encoding:
     commit: 91288e351d51b3f0748f0a38faa7613fb0ae2ada
     repo: leanprover-community/mathlib
 model_theory.finitely_generated:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/ModelTheory/FinitelyGenerated.lean
+  mathlib4_pr: 3927
   ported: false
+  source:
+    commit: 0602c59878ff3d5f71dea69c2d32ccf2e93e5398
+    repo: leanprover-community/mathlib
 model_theory.fraisse:
   ported: false
 model_theory.graph:
@@ -12663,14 +12675,14 @@ model_theory.satisfiability:
   ported: false
 model_theory.semantics:
   labels:
+  - color: e899cd
+    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/ModelTheory/Semantics.lean
-  mathlib4_pr: 3913
+  mathlib4_pr: 3927
   ported: false
   source:
     commit: d565b3df44619c1498326936be16f1a935df0728
@@ -12679,14 +12691,14 @@ model_theory.skolem:
   ported: false
 model_theory.substructures:
   labels:
+  - color: e899cd
+    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/ModelTheory/Substructures.lean
-  mathlib4_pr: 3913
+  mathlib4_pr: 3927
   ported: false
   source:
     commit: 0602c59878ff3d5f71dea69c2d32ccf2e93e5398

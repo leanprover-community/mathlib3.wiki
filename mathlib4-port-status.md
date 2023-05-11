@@ -2270,16 +2270,16 @@ model_theory.definability: No mathlib4#3909 70fd9563a21e7b963887c9360bd29b2393e6
 model_theory.direct_limit: 'No'
 model_theory.elementary_maps: 'No'
 model_theory.encoding: Yes mathlib4#3494 91288e351d51b3f0748f0a38faa7613fb0ae2ada
-model_theory.finitely_generated: 'No'
+model_theory.finitely_generated: No mathlib4#3927 0602c59878ff3d5f71dea69c2d32ccf2e93e5398
 model_theory.fraisse: 'No'
 model_theory.graph: 'No'
 model_theory.language_map: Yes mathlib4#3194 b3951c65c6e797ff162ae8b69eab0063bcfb3d73
 model_theory.order: No mathlib4#3911 1ed3a113dbc6f5b33eae3b96211d4e26ca3a5e9d
 model_theory.quotients: 'No'
 model_theory.satisfiability: 'No'
-model_theory.semantics: No mathlib4#3913 d565b3df44619c1498326936be16f1a935df0728
+model_theory.semantics: No mathlib4#3927 d565b3df44619c1498326936be16f1a935df0728
 model_theory.skolem: 'No'
-model_theory.substructures: No mathlib4#3913 0602c59878ff3d5f71dea69c2d32ccf2e93e5398
+model_theory.substructures: No mathlib4#3927 0602c59878ff3d5f71dea69c2d32ccf2e93e5398
 model_theory.syntax: Yes mathlib4#3195 d565b3df44619c1498326936be16f1a935df0728
 model_theory.types: 'No'
 model_theory.ultraproducts: 'No'
