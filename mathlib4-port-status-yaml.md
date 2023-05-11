@@ -2219,8 +2219,7 @@ algebra.order.sub.with_top:
     repo: leanprover-community/mathlib
 algebra.order.to_interval_mod:
   comment:
-    message: 'Please wait mathlib#17743. Once this is merged, mathlib4#3388 can be
-      used to help re-port the file.
+    message: 'mathlib4#3388 can be used to help (re-)port the file.
 
       '
   ported: false
@@ -3810,10 +3809,6 @@ analysis.special_functions.bernstein:
 analysis.special_functions.compare_exp:
   ported: false
 analysis.special_functions.complex.arg:
-  comment:
-    message: 'please wait for mathlib4#3388
-
-      '
   ported: false
 analysis.special_functions.complex.circle:
   ported: false
@@ -3865,10 +3860,6 @@ analysis.special_functions.sqrt:
 analysis.special_functions.stirling:
   ported: false
 analysis.special_functions.trigonometric.angle:
-  comment:
-    message: 'please wait for mathlib4#3388
-
-      '
   ported: false
 analysis.special_functions.trigonometric.arctan:
   ported: false
@@ -12383,17 +12374,7 @@ measure_theory.group.measurable_equiv:
 measure_theory.group.measure:
   ported: false
 measure_theory.group.pointwise:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/MeasureTheory/Group/Pointwise.lean
-  mathlib4_pr: 3914
   ported: false
-  source:
-    commit: 66f7114a1d5cba41c47d417a034bbb2e96cf564a
-    repo: leanprover-community/mathlib
 measure_theory.group.prod:
   ported: false
 measure_theory.integral.average:
@@ -15821,10 +15802,6 @@ topology.inseparable:
     commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
     repo: leanprover-community/mathlib
 topology.instances.add_circle:
-  comment:
-    message: 'please wait for mathlib4#3388
-
-      '
   ported: false
 topology.instances.complex:
   ported: false

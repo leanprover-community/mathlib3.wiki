@@ -395,8 +395,8 @@ algebra.order.sub.basic: Yes mathlib4#936 10b4e499f43088dd3bb7b5796184ad5216648a
 algebra.order.sub.canonical: Yes mathlib4#814 62a5626868683c104774de8d85b9855234ac807c
 algebra.order.sub.defs: Yes mathlib4#732 de29c328903507bb7aff506af9135f4bdaf1849c
 algebra.order.sub.with_top: Yes mathlib4#932 afdb4fa3b32d41106a4a09b371ce549ad7958abd
-algebra.order.to_interval_mod: 'No Please wait mathlib#17743. Once this is merged,
-  mathlib4#3388 can be used to help re-port the file.
+algebra.order.to_interval_mod: 'No mathlib4#3388 can be used to help (re-)port the
+  file.
 
   '
 algebra.order.upper_lower: Yes mathlib4#2008 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
@@ -761,9 +761,7 @@ analysis.seminorm: Yes mathlib4#3484 09079525fd01b3dda35e96adaa08d2f943e1648c
 analysis.special_functions.arsinh: 'No'
 analysis.special_functions.bernstein: 'No'
 analysis.special_functions.compare_exp: 'No'
-analysis.special_functions.complex.arg: 'No please wait for mathlib4#3388
-
-  '
+analysis.special_functions.complex.arg: 'No'
 analysis.special_functions.complex.circle: 'No'
 analysis.special_functions.complex.log: 'No'
 analysis.special_functions.complex.log_deriv: 'No'
@@ -786,9 +784,7 @@ analysis.special_functions.pow: 'No'
 analysis.special_functions.pow_deriv: 'No'
 analysis.special_functions.sqrt: 'No'
 analysis.special_functions.stirling: 'No'
-analysis.special_functions.trigonometric.angle: 'No please wait for mathlib4#3388
-
-  '
+analysis.special_functions.trigonometric.angle: 'No'
 analysis.special_functions.trigonometric.arctan: 'No'
 analysis.special_functions.trigonometric.arctan_deriv: 'No'
 analysis.special_functions.trigonometric.basic: 'No'
@@ -2212,7 +2208,7 @@ measure_theory.group.geometry_of_numbers: 'No'
 measure_theory.group.integration: 'No'
 measure_theory.group.measurable_equiv: Yes mathlib4#3912 95413e23e3d29b45c701fcd31f2dbadaf1b79cba
 measure_theory.group.measure: 'No'
-measure_theory.group.pointwise: No mathlib4#3914 66f7114a1d5cba41c47d417a034bbb2e96cf564a
+measure_theory.group.pointwise: 'No'
 measure_theory.group.prod: 'No'
 measure_theory.integral.average: 'No'
 measure_theory.integral.bochner: 'No'
@@ -2886,9 +2882,7 @@ topology.homotopy.homotopy_group: 'No'
 topology.homotopy.path: No mathlib4#3186 bb9d1c5085e0b7ea619806a68c5021927cecb2a6
 topology.homotopy.product: 'No'
 topology.inseparable: Yes mathlib4#1908 bcfa726826abd57587355b4b5b7e78ad6527b7e4
-topology.instances.add_circle: 'No please wait for mathlib4#3388
-
-  '
+topology.instances.add_circle: 'No'
 topology.instances.complex: 'No'
 topology.instances.discrete: 'No'
 topology.instances.ennreal: Yes mathlib4#2734 90ac7a91781abbb5f0206888d68bd095f88c4229
