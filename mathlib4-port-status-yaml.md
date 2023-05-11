@@ -427,6 +427,9 @@ algebra.category.Mon.limits:
 algebra.category.Ring.adjunctions:
   ported: false
 algebra.category.Ring.basic:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   mathlib4_file: Mathlib/Algebra/Category/Ring/Basic.lean
   mathlib4_pr: 3901
   ported: false
