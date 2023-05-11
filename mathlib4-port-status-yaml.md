@@ -13851,17 +13851,7 @@ order.zorn_atoms:
 probability.borel_cantelli:
   ported: false
 probability.cond_count:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Probability/CondCount.lean
-  mathlib4_pr: 3889
   ported: false
-  source:
-    commit: 117e93f82b5f959f8193857370109935291f0cc4
-    repo: leanprover-community/mathlib
 probability.conditional_expectation:
   ported: false
 probability.conditional_probability:
