@@ -888,16 +888,9 @@ algebra.graded_mul_action:
 algebra.group.basic:
   mathlib4_file: Mathlib/Algebra/Group/Basic.lean
   mathlib4_pr: 4
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3920
   ported: true
   source:
-    commit: 84771a9f5f0bd5e5d6218811556508ddf476dcbd
+    commit: a07d750983b94c530ab69a726862c2ab6802b38c
     repo: leanprover-community/mathlib
 algebra.group.commutator:
   mathlib4_file: Mathlib/Algebra/Group/Commutator.lean
@@ -1058,16 +1051,9 @@ algebra.group_power.identities:
 algebra.group_power.lemmas:
   mathlib4_file: Mathlib/Algebra/GroupPower/Lemmas.lean
   mathlib4_pr: 507
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3920
   ported: true
   source:
-    commit: e655e4ea5c6d02854696f97494997ba4c31be802
+    commit: a07d750983b94c530ab69a726862c2ab6802b38c
     repo: leanprover-community/mathlib
 algebra.group_power.order:
   mathlib4_file: Mathlib/Algebra/GroupPower/Order.lean
@@ -1282,16 +1268,9 @@ algebra.hom.ring:
 algebra.hom.units:
   mathlib4_file: Mathlib/Algebra/Hom/Units.lean
   mathlib4_pr: 745
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3920
   ported: true
   source:
-    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    commit: a07d750983b94c530ab69a726862c2ab6802b38c
     repo: leanprover-community/mathlib
 algebra.homology.Module:
   ported: false

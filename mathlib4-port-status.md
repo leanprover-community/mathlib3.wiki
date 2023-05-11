@@ -188,7 +188,7 @@ algebra.gcd_monoid.multiset: Yes mathlib4#1565 f694c7dead66f5d4c80f446c796a5aad1
 algebra.geom_sum: Yes mathlib4#1922 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.graded_monoid: Yes mathlib4#1689 008205aa645b3f194c1da47025c5f110c8406eab
 algebra.graded_mul_action: Yes mathlib4#1959 861a26926586cd46ff80264d121cdb6fa0e35cc1
-algebra.group.basic: Yes mathlib4#4 84771a9f5f0bd5e5d6218811556508ddf476dcbd
+algebra.group.basic: Yes mathlib4#4 a07d750983b94c530ab69a726862c2ab6802b38c
 algebra.group.commutator: Yes mathlib4#582 c4658a649d216f57e99621708b09dcb3dcccbd23
 algebra.group.commute: Yes mathlib4#457 05101c3df9d9cfe9430edc205860c79b6d660102
 algebra.group.conj: Yes mathlib4#1158 0743cc5d9d86bcd1bba10f480e948a257d65056f
@@ -210,7 +210,7 @@ algebra.group.with_one.defs: Yes mathlib4#841 995b47e555f1b6297c7cf16855f1023e35
 algebra.group.with_one.units: Yes mathlib4#955 4e87c8477c6c38b753f050bc9664b94ee859896c
 algebra.group_power.basic: Yes mathlib4#457 9b2660e1b25419042c8da10bf411aa3c67f14383
 algebra.group_power.identities: Yes mathlib4#531 c4658a649d216f57e99621708b09dcb3dcccbd23
-algebra.group_power.lemmas: Yes mathlib4#507 e655e4ea5c6d02854696f97494997ba4c31be802
+algebra.group_power.lemmas: Yes mathlib4#507 a07d750983b94c530ab69a726862c2ab6802b38c
 algebra.group_power.order: Yes mathlib4#1043 00f91228655eecdcd3ac97a7fd8dbcb139fe990a
 algebra.group_power.ring: Yes mathlib4#979 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 algebra.group_ring_action.basic: Yes _ 207cfac9fcd06138865b5d04f7091e46d9320432
@@ -241,7 +241,7 @@ algebra.hom.group_instances: Yes mathlib4#941 2ed7e4aec72395b6a7c3ac4ac7873a7a43
 algebra.hom.iterate: Yes mathlib4#1133 792a2a264169d64986541c6f8f7e3bbb6acb6295
 algebra.hom.non_unital_alg: Yes mathlib4#2414 bd9851ca476957ea4549eb19b40e7b5ade9428cc
 algebra.hom.ring: Yes mathlib4#958 cf9386b56953fb40904843af98b7a80757bbe7f9
-algebra.hom.units: Yes mathlib4#745 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+algebra.hom.units: Yes mathlib4#745 a07d750983b94c530ab69a726862c2ab6802b38c
 algebra.homology.Module: 'No'
 algebra.homology.additive: Yes mathlib4#3517 200eda15d8ff5669854ff6bcc10aaf37cb70498f
 algebra.homology.augment: No mathlib4#3560 70fd9563a21e7b963887c9360bd29b2393e6225a
