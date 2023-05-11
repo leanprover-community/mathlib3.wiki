@@ -3692,17 +3692,8 @@ analysis.normed_space.mazur_ulam:
 analysis.normed_space.multilinear:
   ported: false
 analysis.normed_space.operator_norm:
-  labels:
-  - color: cc317c
-    name: help-wanted
-  - color: e899cd
-    name: WIP
-  - color: c5c5c5
-    name: please-adopt
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/NormedSpace/OperatorNorm.lean
-  mathlib4_pr: 3708
+  mathlib4_pr: 3903
   ported: false
   source:
     commit: 91862a6001a8b6ae3f261cdd8eea42f6ac596886
@@ -6577,8 +6568,6 @@ computability.reduce:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Computability/Reduce.lean
   mathlib4_pr: 3862
   ported: false
@@ -6605,8 +6594,6 @@ computability.tm_to_partrec:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Computability/TMToPartrec.lean
   mathlib4_pr: 3864
   ported: false
