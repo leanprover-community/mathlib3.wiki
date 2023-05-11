@@ -5710,10 +5710,10 @@ category_theory.preadditive.yoneda.basic:
     repo: leanprover-community/mathlib
 category_theory.preadditive.yoneda.injective:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/Yoneda/Injective.lean
   mathlib4_pr: 3891
   ported: false
@@ -6597,10 +6597,10 @@ computability.tm_computable:
     repo: leanprover-community/mathlib
 computability.tm_to_partrec:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Computability/TMToPartrec.lean
   mathlib4_pr: 3864
   ported: false
