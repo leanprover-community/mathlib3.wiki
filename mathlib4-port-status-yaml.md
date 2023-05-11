@@ -13915,14 +13915,9 @@ probability.probability_mass_function.basic:
 probability.probability_mass_function.constructions:
   ported: false
 probability.probability_mass_function.monad:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Probability/ProbabilityMassFunction/Monad.lean
   mathlib4_pr: 3876
-  ported: false
+  ported: true
   source:
     commit: 4ac69b290818724c159de091daa3acd31da0ee6d
     repo: leanprover-community/mathlib
@@ -15634,14 +15629,9 @@ topology.continuous_function.ordered:
     commit: 84dc0bd6619acaea625086d6f53cb35cdd554219
     repo: leanprover-community/mathlib
 topology.continuous_function.polynomial:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/ContinuousFunction/Polynomial.lean
   mathlib4_pr: 3881
-  ported: false
+  ported: true
   source:
     commit: a148d797a1094ab554ad4183a4ad6f130358ef64
     repo: leanprover-community/mathlib
