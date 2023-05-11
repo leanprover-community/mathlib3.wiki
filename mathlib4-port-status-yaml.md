@@ -5709,17 +5709,7 @@ category_theory.preadditive.yoneda.basic:
     commit: 09f981f72d43749f1fa072deade828d9c1e185bb
     repo: leanprover-community/mathlib
 category_theory.preadditive.yoneda.injective:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/CategoryTheory/Preadditive/Yoneda/Injective.lean
-  mathlib4_pr: 3891
   ported: false
-  source:
-    commit: f8d8465c3c392a93b9ed226956e26dee00975946
-    repo: leanprover-community/mathlib
 category_theory.preadditive.yoneda.limits:
   ported: false
 category_theory.preadditive.yoneda.projective:
@@ -5890,17 +5880,7 @@ category_theory.sites.pretopology:
     commit: 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
     repo: leanprover-community/mathlib
 category_theory.sites.pushforward:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/CategoryTheory/Sites/Pushforward.lean
-  mathlib4_pr: 3899
   ported: false
-  source:
-    commit: e2e38c005fc6f715502490da6cb0ec84df9ed228
-    repo: leanprover-community/mathlib
 category_theory.sites.sheaf:
   mathlib4_file: Mathlib/CategoryTheory/Sites/Sheaf.lean
   mathlib4_pr: 3244
@@ -6570,17 +6550,7 @@ computability.primrec:
     commit: 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
     repo: leanprover-community/mathlib
 computability.reduce:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Computability/Reduce.lean
-  mathlib4_pr: 3862
   ported: false
-  source:
-    commit: d13b3a4a392ea7273dfa4727dbd1892e26cfd518
-    repo: leanprover-community/mathlib
 computability.regular_expressions:
   mathlib4_file: Mathlib/Computability/RegularExpressions.lean
   mathlib4_pr: 2306
@@ -6596,17 +6566,7 @@ computability.tm_computable:
     commit: 6f9cb03e8a39ea345796a13c6639cb330e50869b
     repo: leanprover-community/mathlib
 computability.tm_to_partrec:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Computability/TMToPartrec.lean
-  mathlib4_pr: 3864
   ported: false
-  source:
-    commit: 6155d4351090a6fad236e3d2e4e0e4e7342668e8
-    repo: leanprover-community/mathlib
 computability.turing_machine:
   mathlib4_file: Mathlib/Computability/TuringMachine.lean
   mathlib4_pr: 2125
@@ -12372,21 +12332,23 @@ measure_theory.group.geometry_of_numbers:
 measure_theory.group.integration:
   ported: false
 measure_theory.group.measurable_equiv:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/MeasureTheory/Group/MeasurableEquiv.lean
-  mathlib4_pr: 3912
   ported: false
-  source:
-    commit: 95413e23e3d29b45c701fcd31f2dbadaf1b79cba
-    repo: leanprover-community/mathlib
 measure_theory.group.measure:
   ported: false
 measure_theory.group.pointwise:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/MeasureTheory/Group/Pointwise.lean
+  mathlib4_pr: 3914
   ported: false
+  source:
+    commit: 66f7114a1d5cba41c47d417a034bbb2e96cf564a
+    repo: leanprover-community/mathlib
 measure_theory.group.prod:
   ported: false
 measure_theory.integral.average:
