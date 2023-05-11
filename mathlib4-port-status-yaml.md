@@ -1643,8 +1643,6 @@ algebra.monoid_algebra.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3925
   ported: true
   source:
@@ -5877,10 +5875,10 @@ category_theory.sites.compatible_sheafification:
   ported: false
 category_theory.sites.cover_lifting:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Sites/CoverLifting.lean
   mathlib4_pr: 3898
   ported: false
@@ -9180,8 +9178,6 @@ data.polynomial.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3925
   ported: true
   source:
@@ -14269,8 +14265,6 @@ ring_theory.ideal.quotient:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3925
   ported: true
   source:
