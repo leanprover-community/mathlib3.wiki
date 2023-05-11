@@ -12630,12 +12630,14 @@ model_theory.satisfiability:
   ported: false
 model_theory.semantics:
   labels:
+  - color: e899cd
+    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/ModelTheory/Semantics.lean
-  mathlib4_pr: 3911
+  mathlib4_pr: 3913
   ported: false
   source:
     commit: d565b3df44619c1498326936be16f1a935df0728
@@ -12643,7 +12645,19 @@ model_theory.semantics:
 model_theory.skolem:
   ported: false
 model_theory.substructures:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/ModelTheory/Substructures.lean
+  mathlib4_pr: 3913
   ported: false
+  source:
+    commit: 0602c59878ff3d5f71dea69c2d32ccf2e93e5398
+    repo: leanprover-community/mathlib
 model_theory.syntax:
   mathlib4_file: Mathlib/ModelTheory/Syntax.lean
   mathlib4_pr: 3195
