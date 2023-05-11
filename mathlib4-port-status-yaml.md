@@ -13489,6 +13489,13 @@ order.hom.complete_lattice:
 order.hom.lattice:
   mathlib4_file: Mathlib/Order/Hom/Lattice.lean
   mathlib4_pr: 1636
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3918
   ported: true
   source:
     commit: 9d684a893c52e1d6692a504a118bfccbae04feeb
