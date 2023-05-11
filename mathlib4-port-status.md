@@ -2208,7 +2208,7 @@ measure_theory.group.geometry_of_numbers: 'No'
 measure_theory.group.integration: 'No'
 measure_theory.group.measurable_equiv: Yes mathlib4#3912 95413e23e3d29b45c701fcd31f2dbadaf1b79cba
 measure_theory.group.measure: 'No'
-measure_theory.group.pointwise: 'No'
+measure_theory.group.pointwise: Yes mathlib4#3914 66f7114a1d5cba41c47d417a034bbb2e96cf564a
 measure_theory.group.prod: 'No'
 measure_theory.integral.average: 'No'
 measure_theory.integral.bochner: 'No'

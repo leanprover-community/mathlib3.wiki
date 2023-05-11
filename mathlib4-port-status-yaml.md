@@ -12374,7 +12374,12 @@ measure_theory.group.measurable_equiv:
 measure_theory.group.measure:
   ported: false
 measure_theory.group.pointwise:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Group/Pointwise.lean
+  mathlib4_pr: 3914
+  ported: true
+  source:
+    commit: 66f7114a1d5cba41c47d417a034bbb2e96cf564a
+    repo: leanprover-community/mathlib
 measure_theory.group.prod:
   ported: false
 measure_theory.integral.average:
