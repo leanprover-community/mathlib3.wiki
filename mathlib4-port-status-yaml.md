@@ -3959,7 +3959,17 @@ category_theory.abelian.functor_category:
     commit: 8abfb3ba5e211d8376b855dab5d67f9eba9e0774
     repo: leanprover-community/mathlib
 category_theory.abelian.generator:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Abelian/Generator.lean
+  mathlib4_pr: 3924
   ported: false
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 category_theory.abelian.homology:
   labels:
   - color: cc317c
@@ -12634,12 +12644,14 @@ model_theory.satisfiability:
   ported: false
 model_theory.semantics:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/ModelTheory/Semantics.lean
   mathlib4_pr: 3913
   ported: false
@@ -12650,12 +12662,14 @@ model_theory.skolem:
   ported: false
 model_theory.substructures:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/ModelTheory/Substructures.lean
   mathlib4_pr: 3913
   ported: false
