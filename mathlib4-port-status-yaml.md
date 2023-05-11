@@ -15649,10 +15649,10 @@ topology.continuous_function.ordered:
     repo: leanprover-community/mathlib
 topology.continuous_function.polynomial:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/ContinuousFunction/Polynomial.lean
   mathlib4_pr: 3881
   ported: false
