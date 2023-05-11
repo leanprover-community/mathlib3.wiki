@@ -12384,10 +12384,10 @@ measure_theory.group.measure:
   ported: false
 measure_theory.group.pointwise:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Group/Pointwise.lean
   mathlib4_pr: 3914
   ported: false
@@ -13930,10 +13930,10 @@ probability.probability_mass_function.constructions:
   ported: false
 probability.probability_mass_function.monad:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Probability/ProbabilityMassFunction/Monad.lean
   mathlib4_pr: 3876
   ported: false
