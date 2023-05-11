@@ -427,15 +427,8 @@ algebra.category.Mon.limits:
 algebra.category.Ring.adjunctions:
   ported: false
 algebra.category.Ring.basic:
-  labels:
-  - color: cc317c
-    name: help-wanted
-  - color: c5c5c5
-    name: please-adopt
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Category/Ring/Basic.lean
-  mathlib4_pr: 3105
+  mathlib4_pr: 3901
   ported: false
   source:
     commit: 34b2a989ad80bce3a5de749d935a4f23726e26e9
