@@ -321,6 +321,8 @@ algebra.category.Group.images:
   ported: false
 algebra.category.Group.injective:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Category/GroupCat/Injective.lean
@@ -1508,6 +1510,8 @@ algebra.module.hom:
     repo: leanprover-community/mathlib
 algebra.module.injective:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Module/Injective.lean
