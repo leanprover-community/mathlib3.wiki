@@ -1104,7 +1104,7 @@ category_theory.preadditive.projective_resolution: Yes mathlib4#3740 324a7502510
 category_theory.preadditive.schur: 'No'
 category_theory.preadditive.single_obj: Yes mathlib4#3030 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.preadditive.yoneda.basic: Yes mathlib4#3603 09f981f72d43749f1fa072deade828d9c1e185bb
-category_theory.preadditive.yoneda.injective: 'No'
+category_theory.preadditive.yoneda.injective: Yes mathlib4#3891 f8d8465c3c392a93b9ed226956e26dee00975946
 category_theory.preadditive.yoneda.limits: 'No'
 category_theory.preadditive.yoneda.projective: Yes mathlib4#3895 f8d8465c3c392a93b9ed226956e26dee00975946
 category_theory.products.associator: Yes mathlib4#2274 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
@@ -1130,7 +1130,7 @@ category_theory.sites.left_exact: Yes mathlib4#3706 59382264386afdbaf1727e617f5f
 category_theory.sites.limits: Yes mathlib4#3463 95e83ced9542828815f53a1096a4d373c1b08a77
 category_theory.sites.plus: Yes mathlib4#3352 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.sites.pretopology: Yes mathlib4#3093 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
-category_theory.sites.pushforward: 'No'
+category_theory.sites.pushforward: Yes mathlib4#3899 e2e38c005fc6f715502490da6cb0ec84df9ed228
 category_theory.sites.sheaf: Yes mathlib4#3244 2efd2423f8d25fa57cf7a179f5d8652ab4d0df44
 category_theory.sites.sheaf_of_types: Yes mathlib4#3223 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.sites.sheafification: Yes mathlib4#3387 70fd9563a21e7b963887c9360bd29b2393e6225a
@@ -1235,10 +1235,10 @@ computability.language: Yes mathlib4#1453 a239cd3e7ac2c7cde36c913808f9d40c411344
 computability.partrec: Yes mathlib4#3830 9ee02c6c2208fd7795005aa394107c0374906cca
 computability.partrec_code: Yes mathlib4#3833 6155d4351090a6fad236e3d2e4e0e4e7342668e8
 computability.primrec: Yes mathlib4#2360 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
-computability.reduce: 'No'
+computability.reduce: Yes mathlib4#3862 d13b3a4a392ea7273dfa4727dbd1892e26cfd518
 computability.regular_expressions: Yes mathlib4#2306 369525b73f229ccd76a6ec0e0e0bf2be57599768
 computability.tm_computable: Yes mathlib4#2800 6f9cb03e8a39ea345796a13c6639cb330e50869b
-computability.tm_to_partrec: 'No'
+computability.tm_to_partrec: Yes mathlib4#3864 6155d4351090a6fad236e3d2e4e0e4e7342668e8
 computability.turing_machine: Yes mathlib4#2125 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 control.applicative: Yes mathlib4#798 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 control.basic: Yes mathlib4#588 08aeb33b5b693fb1392a7568ae2c0b253516535e
@@ -2210,7 +2210,7 @@ measure_theory.group.arithmetic: Yes mathlib4#3823 a75898643b2d774cced9ae7c0b28c
 measure_theory.group.fundamental_domain: 'No'
 measure_theory.group.geometry_of_numbers: 'No'
 measure_theory.group.integration: 'No'
-measure_theory.group.measurable_equiv: 'No'
+measure_theory.group.measurable_equiv: Yes mathlib4#3912 95413e23e3d29b45c701fcd31f2dbadaf1b79cba
 measure_theory.group.measure: 'No'
 measure_theory.group.pointwise: No mathlib4#3914 66f7114a1d5cba41c47d417a034bbb2e96cf564a
 measure_theory.group.prod: 'No'
