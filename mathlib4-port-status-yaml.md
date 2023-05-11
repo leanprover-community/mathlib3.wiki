@@ -588,8 +588,8 @@ algebra.continued_fractions.computation.approximation_corollaries:
   ported: false
 algebra.continued_fractions.computation.approximations:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/ContinuedFractions/Computation/Approximations.lean
