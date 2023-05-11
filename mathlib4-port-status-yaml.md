@@ -12370,7 +12370,17 @@ measure_theory.group.geometry_of_numbers:
 measure_theory.group.integration:
   ported: false
 measure_theory.group.measurable_equiv:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/MeasureTheory/Group/MeasurableEquiv.lean
+  mathlib4_pr: 3912
   ported: false
+  source:
+    commit: 95413e23e3d29b45c701fcd31f2dbadaf1b79cba
+    repo: leanprover-community/mathlib
 measure_theory.group.measure:
   ported: false
 measure_theory.group.pointwise:

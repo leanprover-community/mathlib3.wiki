@@ -2210,7 +2210,7 @@ measure_theory.group.arithmetic: Yes mathlib4#3823 a75898643b2d774cced9ae7c0b28c
 measure_theory.group.fundamental_domain: 'No'
 measure_theory.group.geometry_of_numbers: 'No'
 measure_theory.group.integration: 'No'
-measure_theory.group.measurable_equiv: 'No'
+measure_theory.group.measurable_equiv: No mathlib4#3912 95413e23e3d29b45c701fcd31f2dbadaf1b79cba
 measure_theory.group.measure: 'No'
 measure_theory.group.pointwise: 'No'
 measure_theory.group.prod: 'No'
