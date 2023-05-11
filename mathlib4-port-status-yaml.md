@@ -5891,10 +5891,10 @@ category_theory.sites.pretopology:
     repo: leanprover-community/mathlib
 category_theory.sites.pushforward:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Sites/Pushforward.lean
   mathlib4_pr: 3899
   ported: false
@@ -6571,10 +6571,10 @@ computability.primrec:
     repo: leanprover-community/mathlib
 computability.reduce:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Computability/Reduce.lean
   mathlib4_pr: 3862
   ported: false
