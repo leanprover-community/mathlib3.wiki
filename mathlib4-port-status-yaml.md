@@ -5841,8 +5841,6 @@ category_theory.sites.adjunction:
     repo: leanprover-community/mathlib
 category_theory.sites.canonical:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Sites/Canonical.lean
