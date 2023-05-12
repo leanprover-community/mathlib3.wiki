@@ -1487,10 +1487,8 @@ algebra.linear_recurrence:
     repo: leanprover-community/mathlib
 algebra.modeq:
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/ModEq.lean
