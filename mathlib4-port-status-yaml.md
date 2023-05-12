@@ -1365,14 +1365,9 @@ algebra.homology.opposite:
 algebra.homology.quasi_iso:
   ported: false
 algebra.homology.short_exact.abelian:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Homology/ShortExact/Abelian.lean
   mathlib4_pr: 3940
-  ported: false
+  ported: true
   source:
     commit: 356447fe00e75e54777321045cdff7c9ea212e60
     repo: leanprover-community/mathlib
