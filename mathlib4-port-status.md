@@ -2278,7 +2278,7 @@ model_theory.language_map: Yes mathlib4#3194 b3951c65c6e797ff162ae8b69eab0063bcf
 model_theory.order: No mathlib4#3911 1ed3a113dbc6f5b33eae3b96211d4e26ca3a5e9d
 model_theory.quotients: 'No'
 model_theory.satisfiability: 'No'
-model_theory.semantics: No mathlib4#3933 d565b3df44619c1498326936be16f1a935df0728
+model_theory.semantics: Yes mathlib4#3196 d565b3df44619c1498326936be16f1a935df0728
 model_theory.skolem: 'No'
 model_theory.substructures: No mathlib4#3933 0602c59878ff3d5f71dea69c2d32ccf2e93e5398
 model_theory.syntax: Yes mathlib4#3195 d565b3df44619c1498326936be16f1a935df0728

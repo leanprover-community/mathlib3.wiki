@@ -3237,10 +3237,10 @@ analysis.convex.function:
     repo: leanprover-community/mathlib
 analysis.convex.gauge:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Convex/Gauge.lean
   mathlib4_pr: 3942
   ported: false
@@ -12720,16 +12720,9 @@ model_theory.quotients:
 model_theory.satisfiability:
   ported: false
 model_theory.semantics:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/ModelTheory/Semantics.lean
-  mathlib4_pr: 3933
-  ported: false
+  mathlib4_pr: 3196
+  ported: true
   source:
     commit: d565b3df44619c1498326936be16f1a935df0728
     repo: leanprover-community/mathlib
