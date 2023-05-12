@@ -7905,8 +7905,8 @@ data.int.units:
     repo: leanprover-community/mathlib
 data.is_R_or_C.basic:
   mathlib4_file: Mathlib/Data/IsROrC/Basic.lean
-  mathlib4_pr: 3930
-  ported: false
+  mathlib4_pr: 3654
+  ported: true
   source:
     commit: 3f655f5297b030a87d641ad4e825af8d9679eb0b
     repo: leanprover-community/mathlib
