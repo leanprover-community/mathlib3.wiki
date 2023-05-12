@@ -2265,10 +2265,10 @@ measure_theory.measure.with_density_vector_measure: 'No'
 measure_theory.pi_system: Yes mathlib4#2160 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 measure_theory.tactic: Yes mathlib4#3816 f0c8bf9245297a541f468be517f1bde6195105e9
 model_theory.basic: Yes mathlib4#2296 369525b73f229ccd76a6ec0e0e0bf2be57599768
-model_theory.bundled: 'No'
+model_theory.bundled: No mathlib4#3933 b3951c65c6e797ff162ae8b69eab0063bcfb3d73
 model_theory.definability: No mathlib4#3909 70fd9563a21e7b963887c9360bd29b2393e6225a
 model_theory.direct_limit: 'No'
-model_theory.elementary_maps: No mathlib4#3931 d11893b411025250c8e61ff2f12ccbd7ee35ab15
+model_theory.elementary_maps: No mathlib4#3933 d11893b411025250c8e61ff2f12ccbd7ee35ab15
 model_theory.encoding: Yes mathlib4#3494 91288e351d51b3f0748f0a38faa7613fb0ae2ada
 model_theory.finitely_generated: No mathlib4#3927 0602c59878ff3d5f71dea69c2d32ccf2e93e5398
 model_theory.fraisse: 'No'
@@ -2277,9 +2277,9 @@ model_theory.language_map: Yes mathlib4#3194 b3951c65c6e797ff162ae8b69eab0063bcf
 model_theory.order: No mathlib4#3911 1ed3a113dbc6f5b33eae3b96211d4e26ca3a5e9d
 model_theory.quotients: 'No'
 model_theory.satisfiability: 'No'
-model_theory.semantics: No mathlib4#3931 d565b3df44619c1498326936be16f1a935df0728
+model_theory.semantics: No mathlib4#3933 d565b3df44619c1498326936be16f1a935df0728
 model_theory.skolem: 'No'
-model_theory.substructures: No mathlib4#3931 0602c59878ff3d5f71dea69c2d32ccf2e93e5398
+model_theory.substructures: No mathlib4#3933 0602c59878ff3d5f71dea69c2d32ccf2e93e5398
 model_theory.syntax: Yes mathlib4#3195 d565b3df44619c1498326936be16f1a935df0728
 model_theory.types: 'No'
 model_theory.ultraproducts: 'No'
@@ -2658,7 +2658,7 @@ ring_theory.polynomial.hermite: No Do not port without pinging @lukemantle who i
   actively developing this new file
 ring_theory.polynomial.opposites: Yes mathlib4#2868 63417e01fbc711beaf25fa73b6edb395c0cfddd0
 ring_theory.polynomial.pochhammer: Yes mathlib4#2733 53b216bcc1146df1c4a0a86877890ea9f1f01589
-ring_theory.polynomial.quotient: No mathlib4#3292 61d8b8248633da198afea97ae7a90ee63bdf8c1c
+ring_theory.polynomial.quotient: No mathlib4#3932 61d8b8248633da198afea97ae7a90ee63bdf8c1c
 ring_theory.polynomial.rational_root: 'No'
 ring_theory.polynomial.scale_roots: Yes mathlib4#2841 40ac1b258344e0c2b4568dc37bfad937ec35a727
 ring_theory.polynomial.selmer: 'No'
