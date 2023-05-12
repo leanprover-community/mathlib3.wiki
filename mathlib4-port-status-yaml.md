@@ -3943,7 +3943,15 @@ category_theory.abelian.basic:
     commit: a5ff45a1c92c278b03b52459a620cfd9c49ebc80
     repo: leanprover-community/mathlib
 category_theory.abelian.diagram_lemmas.four:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Abelian/DiagramLemmas/Four.lean
+  mathlib4_pr: 3935
   ported: false
+  source:
+    commit: d34cbcf6c94953e965448c933cd9cc485115ebbd
+    repo: leanprover-community/mathlib
 category_theory.abelian.exact:
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Exact.lean
   mathlib4_pr: 3638
