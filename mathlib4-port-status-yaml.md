@@ -1493,7 +1493,7 @@ algebra.modeq:
     name: WIP
   - color: 006B75
     name: mathlib-port
-  mathlib4_file: Mathlib/Algebra/Modeq.lean
+  mathlib4_file: Mathlib/Algebra/ModEq.lean
   mathlib4_pr: 3921
   ported: false
   source:
