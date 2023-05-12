@@ -3941,14 +3941,9 @@ category_theory.abelian.basic:
     commit: a5ff45a1c92c278b03b52459a620cfd9c49ebc80
     repo: leanprover-community/mathlib
 category_theory.abelian.diagram_lemmas.four:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Abelian/DiagramLemmas/Four.lean
   mathlib4_pr: 3935
-  ported: false
+  ported: true
   source:
     commit: d34cbcf6c94953e965448c933cd9cc485115ebbd
     repo: leanprover-community/mathlib
@@ -7246,6 +7241,13 @@ data.finset.interval:
 data.finset.lattice:
   mathlib4_file: Mathlib/Data/Finset/Lattice.lean
   mathlib4_pr: 1606
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3937
   ported: true
   source:
     commit: 9d684a893c52e1d6692a504a118bfccbae04feeb

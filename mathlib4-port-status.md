@@ -805,7 +805,7 @@ analysis.sum_integral_comparisons: 'No'
 analysis.von_neumann_algebra.basic: 'No'
 category_theory.Fintype: Yes mathlib4#3365 c3019c79074b0619edb4b27553a91b2e82242395
 category_theory.abelian.basic: Yes mathlib4#2769 a5ff45a1c92c278b03b52459a620cfd9c49ebc80
-category_theory.abelian.diagram_lemmas.four: No mathlib4#3935 d34cbcf6c94953e965448c933cd9cc485115ebbd
+category_theory.abelian.diagram_lemmas.four: Yes mathlib4#3935 d34cbcf6c94953e965448c933cd9cc485115ebbd
 category_theory.abelian.exact: Yes mathlib4#3638 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.abelian.ext: 'No'
 category_theory.abelian.functor_category: Yes mathlib4#3327 8abfb3ba5e211d8376b855dab5d67f9eba9e0774
