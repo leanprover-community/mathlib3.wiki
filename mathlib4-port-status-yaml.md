@@ -1363,7 +1363,17 @@ algebra.homology.opposite:
 algebra.homology.quasi_iso:
   ported: false
 algebra.homology.short_exact.abelian:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Homology/ShortExact/Abelian.lean
+  mathlib4_pr: 3940
   ported: false
+  source:
+    commit: 356447fe00e75e54777321045cdff7c9ea212e60
+    repo: leanprover-community/mathlib
 algebra.homology.short_exact.preadditive:
   mathlib4_file: Mathlib/Algebra/Homology/ShortExact/Preadditive.lean
   mathlib4_pr: 3611
