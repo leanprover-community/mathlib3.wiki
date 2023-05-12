@@ -449,6 +449,9 @@ algebra.category.Mon.limits:
 algebra.category.Ring.adjunctions:
   ported: false
 algebra.category.Ring.basic:
+  labels:
+  - color: bfd4f2
+    name: delegated
   mathlib4_file: Mathlib/Algebra/Category/Ring/Basic.lean
   mathlib4_pr: 3901
   ported: false
@@ -1363,6 +1366,8 @@ algebra.homology.quasi_iso:
   ported: false
 algebra.homology.short_exact.abelian:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Homology/ShortExact/Abelian.lean
