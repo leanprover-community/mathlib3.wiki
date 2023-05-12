@@ -3447,7 +3447,17 @@ analysis.locally_convex.bounded:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.locally_convex.continuous_of_bounded:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/LocallyConvex/ContinuousOfBounded.lean
+  mathlib4_pr: 3944
   ported: false
+  source:
+    commit: 3f655f5297b030a87d641ad4e825af8d9679eb0b
+    repo: leanprover-community/mathlib
 analysis.locally_convex.polar:
   mathlib4_file: Mathlib/Analysis/LocallyConvex/Polar.lean
   mathlib4_pr: 3367
@@ -6072,7 +6082,17 @@ category_theory.subobject.well_powered:
     commit: 29b834dfbba4ed1b7950628bbf5e69ab98c15b4c
     repo: leanprover-community/mathlib
 category_theory.subterminal:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Subterminal.lean
+  mathlib4_pr: 3943
   ported: false
+  source:
+    commit: bb103f356534a9a7d3596a672097e375290a4c3a
+    repo: leanprover-community/mathlib
 category_theory.sums.associator:
   mathlib4_file: Mathlib/CategoryTheory/Sums/Associator.lean
   mathlib4_pr: 2447
@@ -12641,12 +12661,10 @@ model_theory.bundled:
     repo: leanprover-community/mathlib
 model_theory.definability:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/ModelTheory/Definability.lean
   mathlib4_pr: 3909
   ported: false
@@ -12703,12 +12721,10 @@ model_theory.language_map:
     repo: leanprover-community/mathlib
 model_theory.order:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/ModelTheory/Order.lean
   mathlib4_pr: 3911
   ported: false

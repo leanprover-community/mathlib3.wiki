@@ -672,7 +672,7 @@ analysis.locally_convex.abs_convex: 'No'
 analysis.locally_convex.balanced_core_hull: Yes mathlib4#3415 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.locally_convex.basic: Yes mathlib4#3398 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.locally_convex.bounded: Yes mathlib4#3656 f2ce6086713c78a7f880485f7917ea547a215982
-analysis.locally_convex.continuous_of_bounded: 'No'
+analysis.locally_convex.continuous_of_bounded: No mathlib4#3944 3f655f5297b030a87d641ad4e825af8d9679eb0b
 analysis.locally_convex.polar: Yes mathlib4#3367 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 analysis.locally_convex.strong_topology: 'No'
 analysis.locally_convex.weak_dual: 'No'
@@ -1147,7 +1147,7 @@ category_theory.subobject.limits: Yes mathlib4#3450 956af7c76589f444f2e1313911ba
 category_theory.subobject.mono_over: Yes mathlib4#3423 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.subobject.types: Yes mathlib4#3503 610955826b3be3caaab5170fef04ecd5458521bf
 category_theory.subobject.well_powered: Yes mathlib4#3446 29b834dfbba4ed1b7950628bbf5e69ab98c15b4c
-category_theory.subterminal: 'No'
+category_theory.subterminal: No mathlib4#3943 bb103f356534a9a7d3596a672097e375290a4c3a
 category_theory.sums.associator: Yes mathlib4#2447 590f43db91071eb3134fef935ec9d7cd2a3bd4ce
 category_theory.sums.basic: Yes mathlib4#2246 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.thin: Yes mathlib4#822 afad8e438d03f9d89da2914aa06cb4964ba87a18
