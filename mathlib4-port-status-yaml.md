@@ -2378,14 +2378,9 @@ algebra.ring.basic:
     commit: 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
     repo: leanprover-community/mathlib
 algebra.ring.boolean_ring:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Ring/BooleanRing.lean
   mathlib4_pr: 2104
-  ported: false
+  ported: true
   source:
     commit: e8638a0fcaf73e4500469f368ef9494e495099b3
     repo: leanprover-community/mathlib
