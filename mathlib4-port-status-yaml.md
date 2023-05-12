@@ -3942,10 +3942,10 @@ category_theory.abelian.basic:
     repo: leanprover-community/mathlib
 category_theory.abelian.diagram_lemmas.four:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Abelian/DiagramLemmas/Four.lean
   mathlib4_pr: 3935
   ported: false
@@ -5845,7 +5845,17 @@ category_theory.sites.adjunction:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 category_theory.sites.canonical:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Sites/Canonical.lean
+  mathlib4_pr: 3936
   ported: false
+  source:
+    commit: 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
+    repo: leanprover-community/mathlib
 category_theory.sites.closed:
   labels:
   - color: cc317c
