@@ -6078,6 +6078,8 @@ category_theory.subobject.well_powered:
     repo: leanprover-community/mathlib
 category_theory.subterminal:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Subterminal.lean
@@ -12646,8 +12648,8 @@ model_theory.bundled:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/ModelTheory/Bundled.lean
   mathlib4_pr: 3933
   ported: false
@@ -12671,8 +12673,8 @@ model_theory.elementary_maps:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/ModelTheory/ElementaryMaps.lean
   mathlib4_pr: 3933
   ported: false
@@ -12688,12 +12690,12 @@ model_theory.encoding:
     repo: leanprover-community/mathlib
 model_theory.finitely_generated:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/ModelTheory/FinitelyGenerated.lean
   mathlib4_pr: 3927
   ported: false
