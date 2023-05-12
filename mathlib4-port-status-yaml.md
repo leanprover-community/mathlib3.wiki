@@ -3995,8 +3995,8 @@ category_theory.abelian.homology:
   labels:
   - color: cc317c
     name: help-wanted
-  - color: E96E5B
-    name: awaiting-CI
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Homology.lean
   mathlib4_pr: 3882
   ported: false
@@ -16394,8 +16394,6 @@ topology.sets.order:
     repo: leanprover-community/mathlib
 topology.sheaves.abelian:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/Sheaves/Abelian.lean
