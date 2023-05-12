@@ -12627,8 +12627,6 @@ model_theory.elementary_maps:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/ModelTheory/ElementaryMaps.lean
   mathlib4_pr: 3931
   ported: false
@@ -12693,8 +12691,6 @@ model_theory.semantics:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/ModelTheory/Semantics.lean
   mathlib4_pr: 3931
   ported: false
@@ -12711,8 +12707,6 @@ model_theory.substructures:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/ModelTheory/Substructures.lean
   mathlib4_pr: 3931
   ported: false
