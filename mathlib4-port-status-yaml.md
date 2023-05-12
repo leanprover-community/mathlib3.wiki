@@ -12653,6 +12653,8 @@ model_theory.bundled:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/ModelTheory/Bundled.lean
   mathlib4_pr: 3933
   ported: false
@@ -12681,6 +12683,8 @@ model_theory.elementary_maps:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/ModelTheory/ElementaryMaps.lean
   mathlib4_pr: 3933
   ported: false
@@ -12702,6 +12706,8 @@ model_theory.finitely_generated:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/ModelTheory/FinitelyGenerated.lean
   mathlib4_pr: 3927
   ported: false
@@ -12752,6 +12758,8 @@ model_theory.substructures:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/ModelTheory/Substructures.lean
   mathlib4_pr: 3933
   ported: false
