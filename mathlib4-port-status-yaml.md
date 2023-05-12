@@ -3447,14 +3447,9 @@ analysis.locally_convex.bounded:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.locally_convex.continuous_of_bounded:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/LocallyConvex/ContinuousOfBounded.lean
   mathlib4_pr: 3944
-  ported: false
+  ported: true
   source:
     commit: 3f655f5297b030a87d641ad4e825af8d9679eb0b
     repo: leanprover-community/mathlib
@@ -12662,14 +12657,9 @@ model_theory.bundled:
     commit: b3951c65c6e797ff162ae8b69eab0063bcfb3d73
     repo: leanprover-community/mathlib
 model_theory.definability:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/ModelTheory/Definability.lean
   mathlib4_pr: 3909
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
@@ -12702,8 +12692,6 @@ model_theory.finitely_generated:
   labels:
   - color: e899cd
     name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   - color: f99094
@@ -12726,14 +12714,9 @@ model_theory.language_map:
     commit: b3951c65c6e797ff162ae8b69eab0063bcfb3d73
     repo: leanprover-community/mathlib
 model_theory.order:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/ModelTheory/Order.lean
   mathlib4_pr: 3911
-  ported: false
+  ported: true
   source:
     commit: 1ed3a113dbc6f5b33eae3b96211d4e26ca3a5e9d
     repo: leanprover-community/mathlib
@@ -12751,18 +12734,9 @@ model_theory.semantics:
 model_theory.skolem:
   ported: false
 model_theory.substructures:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/ModelTheory/Substructures.lean
-  mathlib4_pr: 3933
-  ported: false
+  mathlib4_pr: 3913
+  ported: true
   source:
     commit: 0602c59878ff3d5f71dea69c2d32ccf2e93e5398
     repo: leanprover-community/mathlib
