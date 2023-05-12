@@ -1497,10 +1497,10 @@ algebra.linear_recurrence:
     repo: leanprover-community/mathlib
 algebra.modeq:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/ModEq.lean
   mathlib4_pr: 3921
   ported: false
@@ -3977,10 +3977,10 @@ category_theory.abelian.functor_category:
     repo: leanprover-community/mathlib
 category_theory.abelian.generator:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Generator.lean
   mathlib4_pr: 3924
   ported: false
@@ -4670,10 +4670,10 @@ category_theory.idempotents.basic:
     repo: leanprover-community/mathlib
 category_theory.idempotents.biproducts:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Idempotents/Biproducts.lean
   mathlib4_pr: 3926
   ported: false
@@ -15657,10 +15657,10 @@ topology.category.Top.limits.products:
     repo: leanprover-community/mathlib
 topology.category.Top.limits.pullbacks:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Category/Top/Limits/Pullbacks.lean
   mathlib4_pr: 3802
   ported: false
