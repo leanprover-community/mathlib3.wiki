@@ -15637,16 +15637,9 @@ topology.category.Top.limits.products:
     commit: 178a32653e369dce2da68dc6b2694e385d484ef1
     repo: leanprover-community/mathlib
 topology.category.Top.limits.pullbacks:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  - color: acff3f
-    name: easy
   mathlib4_file: Mathlib/Topology/Category/Top/Limits/Pullbacks.lean
   mathlib4_pr: 3802
-  ported: false
+  ported: true
   source:
     commit: 178a32653e369dce2da68dc6b2694e385d484ef1
     repo: leanprover-community/mathlib
