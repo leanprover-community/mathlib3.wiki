@@ -620,7 +620,7 @@ analysis.convex.exposed: Yes mathlib4#3453 48024901a8e2a462363650c50d62248a77cbc
 analysis.convex.extrema: Yes mathlib4#3375 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.convex.extreme: Yes mathlib4#3167 c5773405394e073885e2a144c9ca14637e8eb963
 analysis.convex.function: Yes mathlib4#3152 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
-analysis.convex.gauge: 'No'
+analysis.convex.gauge: No mathlib4#3942 3f655f5297b030a87d641ad4e825af8d9679eb0b
 analysis.convex.hull: Yes mathlib4#3147 a50170a88a47570ed186b809ca754110590f9476
 analysis.convex.independent: Yes mathlib4#3641 fefd8a38be7811574cd2ec2f77d3a393a407f112
 analysis.convex.integral: 'No'
