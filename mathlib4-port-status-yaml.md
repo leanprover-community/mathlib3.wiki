@@ -13966,6 +13966,8 @@ probability.probability_mass_function.basic:
     repo: leanprover-community/mathlib
 probability.probability_mass_function.constructions:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Probability/ProbabilityMassFunction/Constructions.lean
