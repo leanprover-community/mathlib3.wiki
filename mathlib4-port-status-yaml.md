@@ -3102,7 +3102,12 @@ analysis.complex.abs_max:
 analysis.complex.arg:
   ported: false
 analysis.complex.basic:
+  mathlib4_file: Mathlib/Analysis/Complex/Basic.lean
+  mathlib4_pr: 3930
   ported: false
+  source:
+    commit: 3f655f5297b030a87d641ad4e825af8d9679eb0b
+    repo: leanprover-community/mathlib
 analysis.complex.cauchy_integral:
   ported: false
 analysis.complex.circle:
@@ -7899,13 +7904,8 @@ data.int.units:
     commit: 641b6a82006416ec431b2987b354af9311fed4f2
     repo: leanprover-community/mathlib
 data.is_R_or_C.basic:
-  labels:
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Data/IsROrC/Basic.lean
-  mathlib4_pr: 3654
+  mathlib4_pr: 3930
   ported: false
   source:
     commit: 3f655f5297b030a87d641ad4e825af8d9679eb0b

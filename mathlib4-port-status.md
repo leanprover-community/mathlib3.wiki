@@ -585,7 +585,7 @@ analysis.calculus.taylor: 'No'
 analysis.calculus.uniform_limits_deriv: 'No'
 analysis.complex.abs_max: 'No'
 analysis.complex.arg: 'No'
-analysis.complex.basic: 'No'
+analysis.complex.basic: No mathlib4#3930 3f655f5297b030a87d641ad4e825af8d9679eb0b
 analysis.complex.cauchy_integral: 'No'
 analysis.complex.circle: 'No'
 analysis.complex.conformal: 'No'
@@ -1423,7 +1423,7 @@ data.int.range: Yes mathlib4#1477 7b78d1776212a91ecc94cf601f83bdcc46b04213
 data.int.sqrt: Yes mathlib4#1167 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 data.int.succ_pred: Yes mathlib4#1543 9003f28797c0664a49e4179487267c494477d853
 data.int.units: Yes mathlib4#807 641b6a82006416ec431b2987b354af9311fed4f2
-data.is_R_or_C.basic: No mathlib4#3654 3f655f5297b030a87d641ad4e825af8d9679eb0b
+data.is_R_or_C.basic: No mathlib4#3930 3f655f5297b030a87d641ad4e825af8d9679eb0b
 data.is_R_or_C.lemmas: 'No'
 data.json: 'No'
 data.lazy_list: Yes mathlib4#686 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
