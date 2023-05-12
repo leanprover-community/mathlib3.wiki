@@ -3797,7 +3797,12 @@ analysis.normed_space.star.spectrum:
 analysis.normed_space.triv_sq_zero_ext:
   ported: false
 analysis.normed_space.units:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/Units.lean
+  mathlib4_pr: 3856
+  ported: true
+  source:
+    commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
+    repo: leanprover-community/mathlib
 analysis.normed_space.weak_dual:
   ported: false
 analysis.p_series:
