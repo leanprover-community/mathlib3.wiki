@@ -13965,7 +13965,15 @@ probability.probability_mass_function.basic:
     commit: 4ac69b290818724c159de091daa3acd31da0ee6d
     repo: leanprover-community/mathlib
 probability.probability_mass_function.constructions:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Probability/ProbabilityMassFunction/Constructions.lean
+  mathlib4_pr: 3928
   ported: false
+  source:
+    commit: 4ac69b290818724c159de091daa3acd31da0ee6d
+    repo: leanprover-community/mathlib
 probability.probability_mass_function.monad:
   mathlib4_file: Mathlib/Probability/ProbabilityMassFunction/Monad.lean
   mathlib4_pr: 3876
