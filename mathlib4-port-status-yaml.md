@@ -15638,10 +15638,12 @@ topology.category.Top.limits.products:
     repo: leanprover-community/mathlib
 topology.category.Top.limits.pullbacks:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: acff3f
+    name: easy
   mathlib4_file: Mathlib/Topology/Category/Top/Limits/Pullbacks.lean
   mathlib4_pr: 3802
   ported: false
