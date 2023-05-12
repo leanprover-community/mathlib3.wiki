@@ -295,7 +295,7 @@ algebra.category.Group.colimits:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
-  mathlib4_file: Mathlib/Algebra/Category/Group/Colimits.lean
+  mathlib4_file: Mathlib/Algebra/Category/GroupCat/Colimits.lean
   mathlib4_pr: 3217
   ported: false
   source:
