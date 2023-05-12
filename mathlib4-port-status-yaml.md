@@ -3798,10 +3798,10 @@ analysis.normed_space.triv_sq_zero_ext:
   ported: false
 analysis.normed_space.units:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/Units.lean
   mathlib4_pr: 3856
   ported: false
