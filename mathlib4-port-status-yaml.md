@@ -3448,10 +3448,10 @@ analysis.locally_convex.bounded:
     repo: leanprover-community/mathlib
 analysis.locally_convex.continuous_of_bounded:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/LocallyConvex/ContinuousOfBounded.lean
   mathlib4_pr: 3944
   ported: false
