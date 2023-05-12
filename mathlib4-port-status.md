@@ -2963,7 +2963,7 @@ topology.sets.closeds: Yes mathlib4#2216 dc6c365e751e34d100e80fe6e314c3c3e0fd298
 topology.sets.compacts: Yes mathlib4#2265 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.sets.opens: Yes mathlib4#2118 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.sets.order: Yes mathlib4#2232 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
-topology.sheaves.abelian: 'No'
+topology.sheaves.abelian: No mathlib4#3949 ac3ae212f394f508df43e37aa093722fa9b65d31
 topology.sheaves.forget: 'No'
 topology.sheaves.functors: 'No'
 topology.sheaves.limits: 'No'

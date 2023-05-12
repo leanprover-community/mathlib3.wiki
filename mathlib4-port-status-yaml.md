@@ -3995,8 +3995,6 @@ category_theory.abelian.homology:
   labels:
   - color: cc317c
     name: help-wanted
-  - color: f99094
-    name: merge-conflict
   - color: E96E5B
     name: awaiting-CI
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Homology.lean
@@ -16395,7 +16393,17 @@ topology.sets.order:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
 topology.sheaves.abelian:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Sheaves/Abelian.lean
+  mathlib4_pr: 3949
   ported: false
+  source:
+    commit: ac3ae212f394f508df43e37aa093722fa9b65d31
+    repo: leanprover-community/mathlib
 topology.sheaves.forget:
   ported: false
 topology.sheaves.functors:
