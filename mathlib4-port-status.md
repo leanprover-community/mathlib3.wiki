@@ -680,6 +680,7 @@ analysis.locally_convex.with_seminorms: 'No'
 analysis.matrix: 'No'
 analysis.mean_inequalities: 'No'
 analysis.mean_inequalities_pow: 'No'
+analysis.mellin_transform: 'No'
 analysis.normed.field.basic: Yes mathlib4#2792 f06058e64b7e8397234455038f3f8aec83aaba5a
 analysis.normed.field.infinite_sum: Yes mathlib4#2860 008205aa645b3f194c1da47025c5f110c8406eab
 analysis.normed.field.unit_ball: Yes mathlib4#2857 3339976e2bcae9f1c81e620836d1eb736e3c4700
@@ -1119,7 +1120,7 @@ category_theory.sites.compatible_plus: No mathlib4#3836 70fd9563a21e7b963887c936
 category_theory.sites.compatible_sheafification: 'No'
 category_theory.sites.cover_lifting: Yes mathlib4#3898 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
 category_theory.sites.cover_preserving: Yes mathlib4#3884 f0c8bf9245297a541f468be517f1bde6195105e9
-category_theory.sites.dense_subsite: 'No'
+category_theory.sites.dense_subsite: No mathlib4#3939 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
 category_theory.sites.grothendieck: Yes mathlib4#2795 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
 category_theory.sites.induced_topology: 'No'
 category_theory.sites.left_exact: Yes mathlib4#3706 59382264386afdbaf1727e617f5fdda511992eb9
@@ -2654,8 +2655,8 @@ ring_theory.polynomial.dickson: 'No'
 ring_theory.polynomial.eisenstein.basic: Yes mathlib4#3382 2032a878972d5672e7c27c957e7a6e297b044973
 ring_theory.polynomial.eisenstein.is_integral: 'No'
 ring_theory.polynomial.gauss_lemma: 'No'
-ring_theory.polynomial.hermite: No Do not port without pinging @lukemantle who is
-  actively developing this new file
+ring_theory.polynomial.hermite.basic: 'No'
+ring_theory.polynomial.hermite.gaussian: 'No'
 ring_theory.polynomial.opposites: Yes mathlib4#2868 63417e01fbc711beaf25fa73b6edb395c0cfddd0
 ring_theory.polynomial.pochhammer: Yes mathlib4#2733 53b216bcc1146df1c4a0a86877890ea9f1f01589
 ring_theory.polynomial.quotient: No mathlib4#3932 61d8b8248633da198afea97ae7a90ee63bdf8c1c

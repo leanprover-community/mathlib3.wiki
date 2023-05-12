@@ -3455,6 +3455,8 @@ analysis.mean_inequalities:
   ported: false
 analysis.mean_inequalities_pow:
   ported: false
+analysis.mellin_transform:
+  ported: false
 analysis.normed.field.basic:
   mathlib4_file: Mathlib/Analysis/Normed/Field/Basic.lean
   mathlib4_pr: 2792
@@ -5894,7 +5896,17 @@ category_theory.sites.cover_preserving:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
 category_theory.sites.dense_subsite:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Sites/DenseSubsite.lean
+  mathlib4_pr: 3939
   ported: false
+  source:
+    commit: 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
+    repo: leanprover-community/mathlib
 category_theory.sites.grothendieck:
   mathlib4_file: Mathlib/CategoryTheory/Sites/Grothendieck.lean
   mathlib4_pr: 2795
@@ -14570,10 +14582,9 @@ ring_theory.polynomial.eisenstein.is_integral:
   ported: false
 ring_theory.polynomial.gauss_lemma:
   ported: false
-ring_theory.polynomial.hermite:
-  comment:
-    message: Do not port without pinging @lukemantle who is actively developing this
-      new file
+ring_theory.polynomial.hermite.basic:
+  ported: false
+ring_theory.polynomial.hermite.gaussian:
   ported: false
 ring_theory.polynomial.opposites:
   mathlib4_file: Mathlib/RingTheory/Polynomial/Opposites.lean
