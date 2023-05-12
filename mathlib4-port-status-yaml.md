@@ -1493,14 +1493,9 @@ algebra.linear_recurrence:
     commit: 039a089d2a4b93c761b234f3e5f5aeb752bac60f
     repo: leanprover-community/mathlib
 algebra.modeq:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/ModEq.lean
   mathlib4_pr: 3921
-  ported: false
+  ported: true
   source:
     commit: a07d750983b94c530ab69a726862c2ab6802b38c
     repo: leanprover-community/mathlib
@@ -3973,14 +3968,9 @@ category_theory.abelian.functor_category:
     commit: 8abfb3ba5e211d8376b855dab5d67f9eba9e0774
     repo: leanprover-community/mathlib
 category_theory.abelian.generator:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Generator.lean
   mathlib4_pr: 3924
-  ported: false
+  ported: true
   source:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
@@ -4666,14 +4656,9 @@ category_theory.idempotents.basic:
     commit: 3a061790136d13594ec10c7c90d202335ac5d854
     repo: leanprover-community/mathlib
 category_theory.idempotents.biproducts:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Idempotents/Biproducts.lean
   mathlib4_pr: 3926
-  ported: false
+  ported: true
   source:
     commit: 362c2263e25ed3b9ed693773f32f91243612e1da
     repo: leanprover-community/mathlib
@@ -15654,10 +15639,10 @@ topology.category.Top.limits.products:
     repo: leanprover-community/mathlib
 topology.category.Top.limits.pullbacks:
   labels:
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Category/Top/Limits/Pullbacks.lean
   mathlib4_pr: 3802
   ported: false

@@ -290,7 +290,7 @@ algebra.lie.tensor_product: 'No'
 algebra.lie.universal_enveloping: 'No'
 algebra.lie.weights: 'No'
 algebra.linear_recurrence: Yes mathlib4#3380 039a089d2a4b93c761b234f3e5f5aeb752bac60f
-algebra.modeq: No mathlib4#3921 a07d750983b94c530ab69a726862c2ab6802b38c
+algebra.modeq: Yes mathlib4#3921 a07d750983b94c530ab69a726862c2ab6802b38c
 algebra.module.algebra: Yes mathlib4#2370 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
 algebra.module.basic: Yes mathlib4#1169 30413fc89f202a090a54d78e540963ed3de0056e
 algebra.module.big_operators: Yes mathlib4#1665 509de852e1de55e1efa8eacfa11df0823f26f226
@@ -810,7 +810,7 @@ category_theory.abelian.diagram_lemmas.four: Yes mathlib4#3935 d34cbcf6c94953e96
 category_theory.abelian.exact: Yes mathlib4#3638 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.abelian.ext: 'No'
 category_theory.abelian.functor_category: Yes mathlib4#3327 8abfb3ba5e211d8376b855dab5d67f9eba9e0774
-category_theory.abelian.generator: No mathlib4#3924 f0c8bf9245297a541f468be517f1bde6195105e9
+category_theory.abelian.generator: Yes mathlib4#3924 f0c8bf9245297a541f468be517f1bde6195105e9
 category_theory.abelian.homology: No mathlib4#3882 956af7c76589f444f2e1313911bad16366ea476d
 category_theory.abelian.images: Yes mathlib4#2676 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
 category_theory.abelian.injective: 'No'
@@ -922,7 +922,7 @@ category_theory.groupoid.free_groupoid: No mathlib4#3347 706d88f2b8fdfeb0b227964
 category_theory.groupoid.subgroupoid: 'No'
 category_theory.groupoid.vertex_group: Yes mathlib4#2609 47b51515e69f59bca5cf34ef456e6000fe205a69
 category_theory.idempotents.basic: Yes mathlib4#3290 3a061790136d13594ec10c7c90d202335ac5d854
-category_theory.idempotents.biproducts: No mathlib4#3926 362c2263e25ed3b9ed693773f32f91243612e1da
+category_theory.idempotents.biproducts: Yes mathlib4#3926 362c2263e25ed3b9ed693773f32f91243612e1da
 category_theory.idempotents.functor_categories: Yes mathlib4#3301 31019c2504b17f85af7e0577585fad996935a317
 category_theory.idempotents.functor_extension: Yes mathlib4#3300 5f68029a863bdf76029fa0f7a519e6163c14152e
 category_theory.idempotents.homological_complex: Yes mathlib4#3532 200eda15d8ff5669854ff6bcc10aaf37cb70498f
