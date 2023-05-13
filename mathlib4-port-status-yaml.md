@@ -1643,8 +1643,8 @@ algebra.monoid_algebra.basic:
   mathlib4_pr: 2589
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: f9d0c4
+      name: awaiting-author
     - color: D4C5F9
       name: mathlib3-pair
     num: 3925
@@ -9208,8 +9208,8 @@ data.polynomial.basic:
   mathlib4_pr: 2620
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: f9d0c4
+      name: awaiting-author
     - color: D4C5F9
       name: mathlib3-pair
     num: 3925
@@ -14330,8 +14330,8 @@ ring_theory.ideal.quotient:
   mathlib4_pr: 2412
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: f9d0c4
+      name: awaiting-author
     - color: D4C5F9
       name: mathlib3-pair
     num: 3925
