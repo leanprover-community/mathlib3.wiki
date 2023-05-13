@@ -1288,14 +1288,9 @@ algebra.homology.additive:
     commit: 200eda15d8ff5669854ff6bcc10aaf37cb70498f
     repo: leanprover-community/mathlib
 algebra.homology.augment:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Homology/Augment.lean
   mathlib4_pr: 3560
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
@@ -1867,16 +1862,9 @@ algebra.order.group.min_max:
 algebra.order.group.order_iso:
   mathlib4_file: Mathlib/Algebra/Order/Group/OrderIso.lean
   mathlib4_pr: 895
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3890
   ported: true
   source:
-    commit: a95b16cbade0f938fc24abd05412bde1e84bab9b
+    commit: 6632ca2081e55ff5cf228ca63011979a0efb495b
     repo: leanprover-community/mathlib
 algebra.order.group.prod:
   mathlib4_file: Mathlib/Algebra/Order/Group/Prod.lean

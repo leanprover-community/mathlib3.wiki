@@ -244,7 +244,7 @@ algebra.hom.ring: Yes mathlib4#958 cf9386b56953fb40904843af98b7a80757bbe7f9
 algebra.hom.units: Yes mathlib4#745 a07d750983b94c530ab69a726862c2ab6802b38c
 algebra.homology.Module: 'No'
 algebra.homology.additive: Yes mathlib4#3517 200eda15d8ff5669854ff6bcc10aaf37cb70498f
-algebra.homology.augment: No mathlib4#3560 70fd9563a21e7b963887c9360bd29b2393e6225a
+algebra.homology.augment: Yes mathlib4#3560 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.homology.complex_shape: Yes mathlib4#635 c4658a649d216f57e99621708b09dcb3dcccbd23
 algebra.homology.differential_object: 'No'
 algebra.homology.exact: Yes mathlib4#3468 3feb151caefe53df080ca6ca67a0c6685cfd1b82
@@ -345,7 +345,7 @@ algebra.order.group.densely_ordered: Yes mathlib4#956 4e87c8477c6c38b753f050bc96
 algebra.order.group.inj_surj: Yes mathlib4#916 655994e298904d7e5bbd1e18c95defd7b543eb94
 algebra.order.group.instances: Yes mathlib4#890 55bbb8076236154a4f53939a62ad1e4fddbc14c8
 algebra.order.group.min_max: Yes mathlib4#933 10b4e499f43088dd3bb7b5796184ad5216648ab1
-algebra.order.group.order_iso: Yes mathlib4#895 a95b16cbade0f938fc24abd05412bde1e84bab9b
+algebra.order.group.order_iso: Yes mathlib4#895 6632ca2081e55ff5cf228ca63011979a0efb495b
 algebra.order.group.prod: Yes mathlib4#1026 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 algebra.order.group.type_tags: Yes mathlib4#921 2258b40dacd2942571c8ce136215350c702dc78f
 algebra.order.group.units: Yes mathlib4#898 a95b16cbade0f938fc24abd05412bde1e84bab9b
