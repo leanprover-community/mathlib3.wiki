@@ -811,7 +811,7 @@ category_theory.abelian.exact: Yes mathlib4#3638 70fd9563a21e7b963887c9360bd29b2
 category_theory.abelian.ext: 'No'
 category_theory.abelian.functor_category: Yes mathlib4#3327 8abfb3ba5e211d8376b855dab5d67f9eba9e0774
 category_theory.abelian.generator: Yes mathlib4#3924 f0c8bf9245297a541f468be517f1bde6195105e9
-category_theory.abelian.homology: No mathlib4#3882 956af7c76589f444f2e1313911bad16366ea476d
+category_theory.abelian.homology: Yes mathlib4#3882 956af7c76589f444f2e1313911bad16366ea476d
 category_theory.abelian.images: Yes mathlib4#2676 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
 category_theory.abelian.injective: 'No'
 category_theory.abelian.injective_resolution: 'No'
@@ -2271,7 +2271,7 @@ model_theory.definability: Yes mathlib4#3909 70fd9563a21e7b963887c9360bd29b2393e
 model_theory.direct_limit: 'No'
 model_theory.elementary_maps: No mathlib4#3951 d11893b411025250c8e61ff2f12ccbd7ee35ab15
 model_theory.encoding: Yes mathlib4#3494 91288e351d51b3f0748f0a38faa7613fb0ae2ada
-model_theory.finitely_generated: No mathlib4#3927 0602c59878ff3d5f71dea69c2d32ccf2e93e5398
+model_theory.finitely_generated: Yes mathlib4#3927 0602c59878ff3d5f71dea69c2d32ccf2e93e5398
 model_theory.fraisse: 'No'
 model_theory.graph: 'No'
 model_theory.language_map: Yes mathlib4#3194 b3951c65c6e797ff162ae8b69eab0063bcfb3d73
@@ -2881,7 +2881,7 @@ topology.homotopy.basic: Yes mathlib4#2825 11c53f174270aa43140c0b26dabce5fc4a253
 topology.homotopy.contractible: 'No'
 topology.homotopy.equiv: Yes mathlib4#2919 3d7987cda72abc473c7cdbbb075170e9ac620042
 topology.homotopy.homotopy_group: 'No'
-topology.homotopy.path: No mathlib4#3186 bb9d1c5085e0b7ea619806a68c5021927cecb2a6
+topology.homotopy.path: Yes mathlib4#3186 bb9d1c5085e0b7ea619806a68c5021927cecb2a6
 topology.homotopy.product: 'No'
 topology.inseparable: Yes mathlib4#1908 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.instances.add_circle: 'No'

@@ -3982,14 +3982,9 @@ category_theory.abelian.generator:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
 category_theory.abelian.homology:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Homology.lean
   mathlib4_pr: 3882
-  ported: false
+  ported: true
   source:
     commit: 956af7c76589f444f2e1313911bad16366ea476d
     repo: leanprover-community/mathlib
@@ -12673,14 +12668,9 @@ model_theory.encoding:
     commit: 91288e351d51b3f0748f0a38faa7613fb0ae2ada
     repo: leanprover-community/mathlib
 model_theory.finitely_generated:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/ModelTheory/FinitelyGenerated.lean
   mathlib4_pr: 3927
-  ported: false
+  ported: true
   source:
     commit: 0602c59878ff3d5f71dea69c2d32ccf2e93e5398
     repo: leanprover-community/mathlib
@@ -15874,14 +15864,9 @@ topology.homotopy.equiv:
 topology.homotopy.homotopy_group:
   ported: false
 topology.homotopy.path:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Homotopy/Path.lean
   mathlib4_pr: 3186
-  ported: false
+  ported: true
   source:
     commit: bb9d1c5085e0b7ea619806a68c5021927cecb2a6
     repo: leanprover-community/mathlib
