@@ -2240,17 +2240,7 @@ algebra.order.to_interval_mod:
     message: 'mathlib4#3388 can be used to help (re-)port the file.
 
       '
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Algebra/Order/ToIntervalMod.lean
-  mathlib4_pr: 3952
   ported: false
-  source:
-    commit: 213b0cff7bc5ab6696ee07cceec80829ce42efec
-    repo: leanprover-community/mathlib
 algebra.order.upper_lower:
   mathlib4_file: Mathlib/Algebra/Order/UpperLower.lean
   mathlib4_pr: 2008
