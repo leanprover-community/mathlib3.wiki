@@ -8914,8 +8914,6 @@ data.nat.prime_norm_num:
   labels:
   - color: ffee44
     name: awaiting-review
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Data/Nat/NormNum.lean
   mathlib4_pr: 3892
   ported: false
@@ -9704,6 +9702,12 @@ data.real.ennreal:
     - color: D4C5F9
       name: mathlib3-pair
     num: 3888
+  - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3956
   ported: true
   source:
     commit: 29cb56a7b35f72758b05a30490e1f10bd62c35c1
@@ -12586,6 +12590,8 @@ measure_theory.measure.outer_measure:
   mathlib4_pr: 3674
   mathlib4_sync_prs:
   - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
     - color: D4C5F9
       name: mathlib3-pair
     num: 3956
@@ -15879,6 +15885,8 @@ topology.instances.ennreal:
   mathlib4_pr: 2734
   mathlib4_sync_prs:
   - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
     - color: D4C5F9
       name: mathlib3-pair
     num: 3956
