@@ -3993,8 +3993,8 @@ category_theory.abelian.generator:
     repo: leanprover-community/mathlib
 category_theory.abelian.homology:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Homology.lean
@@ -12844,6 +12844,8 @@ number_theory.legendre_symbol.mul_character:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/MulCharacter.lean
   mathlib4_pr: 2994
   ported: false
