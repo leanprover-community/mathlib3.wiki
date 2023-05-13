@@ -16368,6 +16368,13 @@ topology.sets.closeds:
 topology.sets.compacts:
   mathlib4_file: Mathlib/Topology/Sets/Compacts.lean
   mathlib4_pr: 2265
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3958
   ported: true
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
