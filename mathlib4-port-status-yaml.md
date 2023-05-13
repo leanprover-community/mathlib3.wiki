@@ -763,8 +763,6 @@ algebra.euclidean_domain.defs:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3953
   ported: true
   source:
@@ -13201,8 +13199,6 @@ order.circular:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 3953
   ported: true
   source:
