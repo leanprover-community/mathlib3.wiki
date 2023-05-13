@@ -3042,7 +3042,23 @@ analysis.calculus.dslope:
   ported: false
 analysis.calculus.extend_deriv:
   ported: false
+analysis.calculus.fderiv.add:
+  ported: false
 analysis.calculus.fderiv.basic:
+  ported: false
+analysis.calculus.fderiv.bilinear:
+  ported: false
+analysis.calculus.fderiv.comp:
+  ported: false
+analysis.calculus.fderiv.equiv:
+  ported: false
+analysis.calculus.fderiv.linear:
+  ported: false
+analysis.calculus.fderiv.mul:
+  ported: false
+analysis.calculus.fderiv.prod:
+  ported: false
+analysis.calculus.fderiv.restrict_scalars:
   ported: false
 analysis.calculus.fderiv_analytic:
   ported: false
