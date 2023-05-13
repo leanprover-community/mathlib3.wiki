@@ -1147,7 +1147,7 @@ category_theory.subobject.limits: Yes mathlib4#3450 956af7c76589f444f2e1313911ba
 category_theory.subobject.mono_over: Yes mathlib4#3423 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.subobject.types: Yes mathlib4#3503 610955826b3be3caaab5170fef04ecd5458521bf
 category_theory.subobject.well_powered: Yes mathlib4#3446 29b834dfbba4ed1b7950628bbf5e69ab98c15b4c
-category_theory.subterminal: No mathlib4#3943 bb103f356534a9a7d3596a672097e375290a4c3a
+category_theory.subterminal: Yes mathlib4#3943 bb103f356534a9a7d3596a672097e375290a4c3a
 category_theory.sums.associator: Yes mathlib4#2447 590f43db91071eb3134fef935ec9d7cd2a3bd4ce
 category_theory.sums.basic: Yes mathlib4#2246 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.thin: Yes mathlib4#822 afad8e438d03f9d89da2914aa06cb4964ba87a18
@@ -2269,7 +2269,7 @@ model_theory.basic: Yes mathlib4#2296 369525b73f229ccd76a6ec0e0e0bf2be57599768
 model_theory.bundled: No mathlib4#3933 b3951c65c6e797ff162ae8b69eab0063bcfb3d73
 model_theory.definability: Yes mathlib4#3909 70fd9563a21e7b963887c9360bd29b2393e6225a
 model_theory.direct_limit: 'No'
-model_theory.elementary_maps: No mathlib4#3951 d11893b411025250c8e61ff2f12ccbd7ee35ab15
+model_theory.elementary_maps: Yes mathlib4#3931 d11893b411025250c8e61ff2f12ccbd7ee35ab15
 model_theory.encoding: Yes mathlib4#3494 91288e351d51b3f0748f0a38faa7613fb0ae2ada
 model_theory.finitely_generated: Yes mathlib4#3927 0602c59878ff3d5f71dea69c2d32ccf2e93e5398
 model_theory.fraisse: 'No'
@@ -2963,7 +2963,7 @@ topology.sets.closeds: Yes mathlib4#2216 dc6c365e751e34d100e80fe6e314c3c3e0fd298
 topology.sets.compacts: Yes mathlib4#2265 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.sets.opens: Yes mathlib4#2118 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.sets.order: Yes mathlib4#2232 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
-topology.sheaves.abelian: No mathlib4#3949 ac3ae212f394f508df43e37aa093722fa9b65d31
+topology.sheaves.abelian: Yes mathlib4#3949 ac3ae212f394f508df43e37aa093722fa9b65d31
 topology.sheaves.forget: 'No'
 topology.sheaves.functors: 'No'
 topology.sheaves.limits: 'No'

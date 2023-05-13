@@ -6058,14 +6058,9 @@ category_theory.subobject.well_powered:
     commit: 29b834dfbba4ed1b7950628bbf5e69ab98c15b4c
     repo: leanprover-community/mathlib
 category_theory.subterminal:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Subterminal.lean
   mathlib4_pr: 3943
-  ported: false
+  ported: true
   source:
     commit: bb103f356534a9a7d3596a672097e375290a4c3a
     repo: leanprover-community/mathlib
@@ -12623,8 +12618,6 @@ model_theory.basic:
     repo: leanprover-community/mathlib
 model_theory.bundled:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -12645,16 +12638,9 @@ model_theory.definability:
 model_theory.direct_limit:
   ported: false
 model_theory.elementary_maps:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/ModelTheory/ElementaryMaps.lean
-  mathlib4_pr: 3951
-  ported: false
+  mathlib4_pr: 3931
+  ported: true
   source:
     commit: d11893b411025250c8e61ff2f12ccbd7ee35ab15
     repo: leanprover-community/mathlib
@@ -12703,12 +12689,10 @@ model_theory.semantics:
     repo: leanprover-community/mathlib
 model_theory.skolem:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/ModelTheory/Skolem.lean
   mathlib4_pr: 3951
   ported: false
@@ -16383,14 +16367,9 @@ topology.sets.order:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
 topology.sheaves.abelian:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Sheaves/Abelian.lean
   mathlib4_pr: 3949
-  ported: false
+  ported: true
   source:
     commit: ac3ae212f394f508df43e37aa093722fa9b65d31
     repo: leanprover-community/mathlib
