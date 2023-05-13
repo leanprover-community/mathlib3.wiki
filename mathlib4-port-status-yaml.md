@@ -2853,7 +2853,17 @@ algebraic_topology.extra_degeneracy:
     commit: 324a7502510e835cdbd3de1519b6c66b51fb2467
     repo: leanprover-community/mathlib
 algebraic_topology.fundamental_groupoid.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/AlgebraicTopology/FundamentalGroupoid/Basic.lean
+  mathlib4_pr: 3955
   ported: false
+  source:
+    commit: 3d7987cda72abc473c7cdbbb075170e9ac620042
+    repo: leanprover-community/mathlib
 algebraic_topology.fundamental_groupoid.fundamental_group:
   ported: false
 algebraic_topology.fundamental_groupoid.induced_maps:
@@ -12688,14 +12698,9 @@ model_theory.semantics:
     commit: d565b3df44619c1498326936be16f1a935df0728
     repo: leanprover-community/mathlib
 model_theory.skolem:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/ModelTheory/Skolem.lean
   mathlib4_pr: 3951
-  ported: false
+  ported: true
   source:
     commit: 3d7987cda72abc473c7cdbbb075170e9ac620042
     repo: leanprover-community/mathlib
@@ -16389,6 +16394,8 @@ topology.sheaves.presheaf:
   labels:
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Topology/Sheaves/Presheaf.lean
   mathlib4_pr: 3828
   ported: false

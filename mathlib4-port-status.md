@@ -513,7 +513,7 @@ algebraic_topology.dold_kan.p_infty: Yes mathlib4#3539 31019c2504b17f85af7e05775
 algebraic_topology.dold_kan.projections: Yes mathlib4#3536 ed98c07faf6d9de3e52771d5b00394c4294ccb4d
 algebraic_topology.dold_kan.split_simplicial_object: Yes mathlib4#3563 31019c2504b17f85af7e0577585fad996935a317
 algebraic_topology.extra_degeneracy: Yes mathlib4#3729 324a7502510e835cdbd3de1519b6c66b51fb2467
-algebraic_topology.fundamental_groupoid.basic: 'No'
+algebraic_topology.fundamental_groupoid.basic: No mathlib4#3955 3d7987cda72abc473c7cdbbb075170e9ac620042
 algebraic_topology.fundamental_groupoid.fundamental_group: 'No'
 algebraic_topology.fundamental_groupoid.induced_maps: 'No'
 algebraic_topology.fundamental_groupoid.product: 'No'
@@ -2279,7 +2279,7 @@ model_theory.order: Yes mathlib4#3911 1ed3a113dbc6f5b33eae3b96211d4e26ca3a5e9d
 model_theory.quotients: 'No'
 model_theory.satisfiability: 'No'
 model_theory.semantics: Yes mathlib4#3196 d565b3df44619c1498326936be16f1a935df0728
-model_theory.skolem: No mathlib4#3951 3d7987cda72abc473c7cdbbb075170e9ac620042
+model_theory.skolem: Yes mathlib4#3951 3d7987cda72abc473c7cdbbb075170e9ac620042
 model_theory.substructures: Yes mathlib4#3913 0602c59878ff3d5f71dea69c2d32ccf2e93e5398
 model_theory.syntax: Yes mathlib4#3195 d565b3df44619c1498326936be16f1a935df0728
 model_theory.types: 'No'
