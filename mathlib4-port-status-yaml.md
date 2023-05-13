@@ -12665,14 +12665,14 @@ model_theory.direct_limit:
   ported: false
 model_theory.elementary_maps:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/ModelTheory/ElementaryMaps.lean
-  mathlib4_pr: 3933
+  mathlib4_pr: 3951
   ported: false
   source:
     commit: d11893b411025250c8e61ff2f12ccbd7ee35ab15
@@ -12726,7 +12726,19 @@ model_theory.semantics:
     commit: d565b3df44619c1498326936be16f1a935df0728
     repo: leanprover-community/mathlib
 model_theory.skolem:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/ModelTheory/Skolem.lean
+  mathlib4_pr: 3951
   ported: false
+  source:
+    commit: 3d7987cda72abc473c7cdbbb075170e9ac620042
+    repo: leanprover-community/mathlib
 model_theory.substructures:
   mathlib4_file: Mathlib/ModelTheory/Substructures.lean
   mathlib4_pr: 3913
