@@ -12671,8 +12671,6 @@ model_theory.elementary_maps:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/ModelTheory/ElementaryMaps.lean
   mathlib4_pr: 3951
   ported: false
@@ -12735,8 +12733,6 @@ model_theory.skolem:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/ModelTheory/Skolem.lean
   mathlib4_pr: 3951
   ported: false
