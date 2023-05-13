@@ -752,13 +752,6 @@ algebra.euclidean_domain.basic:
 algebra.euclidean_domain.defs:
   mathlib4_file: Mathlib/Algebra/EuclideanDomain/Defs.lean
   mathlib4_pr: 871
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3953
   ported: true
   source:
     commit: f1a2caaf51ef593799107fe9a8d5e411599f3996
@@ -13154,13 +13147,6 @@ order.chain:
 order.circular:
   mathlib4_file: Mathlib/Order/Circular.lean
   mathlib4_pr: 1489
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3953
   ported: true
   source:
     commit: a2d2e18906e2b62627646b5d5be856e6a642062f
