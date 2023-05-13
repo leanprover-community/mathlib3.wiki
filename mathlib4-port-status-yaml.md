@@ -12584,6 +12584,11 @@ measure_theory.measure.open_pos:
 measure_theory.measure.outer_measure:
   mathlib4_file: Mathlib/MeasureTheory/Measure/OuterMeasure.lean
   mathlib4_pr: 3674
+  mathlib4_sync_prs:
+  - labels:
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3956
   ported: true
   source:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
@@ -15872,6 +15877,11 @@ topology.instances.discrete:
 topology.instances.ennreal:
   mathlib4_file: Mathlib/Topology/Instances/ENNReal.lean
   mathlib4_pr: 2734
+  mathlib4_sync_prs:
+  - labels:
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3956
   ported: true
   source:
     commit: 90ac7a91781abbb5f0206888d68bd095f88c4229
