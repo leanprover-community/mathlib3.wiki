@@ -12665,6 +12665,8 @@ model_theory.direct_limit:
   ported: false
 model_theory.elementary_maps:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -12727,6 +12729,8 @@ model_theory.semantics:
     repo: leanprover-community/mathlib
 model_theory.skolem:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
