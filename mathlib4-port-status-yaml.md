@@ -345,7 +345,17 @@ algebra.category.Group.zero:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 algebra.category.GroupWithZero:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Category/GroupWithZero.lean
+  mathlib4_pr: 3962
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 algebra.category.Module.abelian:
   ported: false
 algebra.category.Module.adjunctions:
@@ -15882,7 +15892,17 @@ topology.homotopy.path:
     commit: bb9d1c5085e0b7ea619806a68c5021927cecb2a6
     repo: leanprover-community/mathlib
 topology.homotopy.product:
+  labels:
+  - color: c5c5c5
+    name: please-adopt
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Homotopy/Product.lean
+  mathlib4_pr: 3961
   ported: false
+  source:
+    commit: 6a51706df6baee825ace37c94dc9f75b64d7f035
+    repo: leanprover-community/mathlib
 topology.inseparable:
   mathlib4_file: Mathlib/Topology/Inseparable.lean
   mathlib4_pr: 1908

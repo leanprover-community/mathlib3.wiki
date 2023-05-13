@@ -92,7 +92,7 @@ algebra.category.Group.limits: 'No'
 algebra.category.Group.preadditive: Yes mathlib4#3144 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 algebra.category.Group.subobject: 'No'
 algebra.category.Group.zero: Yes mathlib4#3092 70fd9563a21e7b963887c9360bd29b2393e6225a
-algebra.category.GroupWithZero: 'No'
+algebra.category.GroupWithZero: No mathlib4#3962 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Module.abelian: 'No'
 algebra.category.Module.adjunctions: 'No'
 algebra.category.Module.algebra: 'No'
@@ -2890,7 +2890,7 @@ topology.homotopy.contractible: No mathlib4#3960 16728b3064a1751103e1dc2815ed8d0
 topology.homotopy.equiv: Yes mathlib4#2919 3d7987cda72abc473c7cdbbb075170e9ac620042
 topology.homotopy.homotopy_group: 'No'
 topology.homotopy.path: Yes mathlib4#3186 bb9d1c5085e0b7ea619806a68c5021927cecb2a6
-topology.homotopy.product: 'No'
+topology.homotopy.product: No mathlib4#3961 6a51706df6baee825ace37c94dc9f75b64d7f035
 topology.inseparable: Yes mathlib4#1908 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.instances.add_circle: 'No'
 topology.instances.complex: 'No'
