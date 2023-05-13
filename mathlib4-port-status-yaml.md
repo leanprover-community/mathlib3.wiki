@@ -3051,7 +3051,7 @@ analysis.calculus.dslope:
   ported: false
 analysis.calculus.extend_deriv:
   ported: false
-analysis.calculus.fderiv:
+analysis.calculus.fderiv.basic:
   ported: false
 analysis.calculus.fderiv_analytic:
   ported: false
