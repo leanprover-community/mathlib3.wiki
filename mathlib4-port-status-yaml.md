@@ -321,10 +321,10 @@ algebra.category.Group.images:
   ported: false
 algebra.category.Group.injective:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/GroupCat/Injective.lean
   mathlib4_pr: 3908
   ported: false
