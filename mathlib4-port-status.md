@@ -168,7 +168,7 @@ algebra.divisibility.units: Yes mathlib4#848 e574b1a4e891376b0ef974b926da39e05da
 algebra.dual_number: Yes mathlib4#2987 b8d2eaa69d69ce8f03179a5cda774fc0cde984e4
 algebra.dual_quaternion: 'No'
 algebra.euclidean_domain.basic: Yes mathlib4#919 e8638a0fcaf73e4500469f368ef9494e495099b3
-algebra.euclidean_domain.defs: Yes mathlib4#871 f1a2caaf51ef593799107fe9a8d5e411599f3996
+algebra.euclidean_domain.defs: Yes mathlib4#871 ee7b9f9a9ac2a8d9f04ea39bbfe6b1a3be053b38
 algebra.euclidean_domain.instances: Yes mathlib4#959 e1bccd6e40ae78370f01659715d3c948716e3b7e
 algebra.field.basic: Yes mathlib4#975 05101c3df9d9cfe9430edc205860c79b6d660102
 algebra.field.defs: Yes mathlib4#668 2651125b48fc5c170ab1111afd0817c903b1fc6c
@@ -2389,7 +2389,7 @@ order.category.Preord: Yes mathlib4#3265 e8ac6315bcfcbaf2d19a046719c3b553206dac7
 order.category.Semilat: 'No'
 order.category.omega_complete_partial_order: 'No'
 order.chain: Yes mathlib4#1205 c227d107bbada5d0d9d20287e3282c0a7f1651a0
-order.circular: Yes mathlib4#1489 a2d2e18906e2b62627646b5d5be856e6a642062f
+order.circular: Yes mathlib4#1489 213b0cff7bc5ab6696ee07cceec80829ce42efec
 order.closure: Yes mathlib4#1263 f252872231e87a5db80d9938fc05530e70f23a94
 order.compactly_generated: Yes mathlib4#1976 c813ed7de0f5115f956239124e9b30f3a621966f
 order.compare: Yes mathlib4#569 c4658a649d216f57e99621708b09dcb3dcccbd23

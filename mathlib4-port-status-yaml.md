@@ -754,7 +754,7 @@ algebra.euclidean_domain.defs:
   mathlib4_pr: 871
   ported: true
   source:
-    commit: f1a2caaf51ef593799107fe9a8d5e411599f3996
+    commit: ee7b9f9a9ac2a8d9f04ea39bbfe6b1a3be053b38
     repo: leanprover-community/mathlib
 algebra.euclidean_domain.instances:
   mathlib4_file: Mathlib/Algebra/EuclideanDomain/Instances.lean
@@ -13149,7 +13149,7 @@ order.circular:
   mathlib4_pr: 1489
   ported: true
   source:
-    commit: a2d2e18906e2b62627646b5d5be856e6a642062f
+    commit: 213b0cff7bc5ab6696ee07cceec80829ce42efec
     repo: leanprover-community/mathlib
 order.closure:
   mathlib4_file: Mathlib/Order/Closure.lean
