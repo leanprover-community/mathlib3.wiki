@@ -410,7 +410,17 @@ algebra.category.Module.products:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 algebra.category.Module.projective:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Category/Module/Projective.lean
+  mathlib4_pr: 3964
   ported: false
+  source:
+    commit: 201a3f4a0e59b5f836fe8a6c1a462ee674327211
+    repo: leanprover-community/mathlib
 algebra.category.Module.simple:
   ported: false
 algebra.category.Module.subobject:

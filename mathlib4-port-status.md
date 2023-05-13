@@ -107,7 +107,7 @@ algebra.category.Module.kernels: No mathlib4#3916 70fd9563a21e7b963887c9360bd29b
 algebra.category.Module.limits: 'No'
 algebra.category.Module.monoidal: 'No'
 algebra.category.Module.products: Yes mathlib4#3515 70fd9563a21e7b963887c9360bd29b2393e6225a
-algebra.category.Module.projective: 'No'
+algebra.category.Module.projective: No mathlib4#3964 201a3f4a0e59b5f836fe8a6c1a462ee674327211
 algebra.category.Module.simple: 'No'
 algebra.category.Module.subobject: 'No'
 algebra.category.Module.tannaka: Yes mathlib4#3645 71150516f28d9826c7341f8815b31f7d8770c212
