@@ -8912,9 +8912,11 @@ data.nat.prime_norm_num:
   comment:
     message: meta code, do not port directly, instead rewrite the tactic
   labels:
-  - color: e899cd
-    name: WIP
-  mathlib4_file: Mathlib/Data/Nat/PrimeNormNum.lean
+  - color: ffee44
+    name: awaiting-review
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Data/Nat/NormNum.lean
   mathlib4_pr: 3892
   ported: false
   source:
@@ -12627,14 +12629,9 @@ model_theory.basic:
     commit: 369525b73f229ccd76a6ec0e0e0bf2be57599768
     repo: leanprover-community/mathlib
 model_theory.bundled:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/ModelTheory/Bundled.lean
   mathlib4_pr: 3933
-  ported: false
+  ported: true
   source:
     commit: b3951c65c6e797ff162ae8b69eab0063bcfb3d73
     repo: leanprover-community/mathlib
