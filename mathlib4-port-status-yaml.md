@@ -3995,10 +3995,10 @@ category_theory.abelian.generator:
     repo: leanprover-community/mathlib
 category_theory.abelian.homology:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Homology.lean
   mathlib4_pr: 3882
   ported: false
@@ -6080,10 +6080,10 @@ category_theory.subobject.well_powered:
     repo: leanprover-community/mathlib
 category_theory.subterminal:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Subterminal.lean
   mathlib4_pr: 3943
   ported: false
@@ -12688,10 +12688,10 @@ model_theory.encoding:
     repo: leanprover-community/mathlib
 model_theory.finitely_generated:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/ModelTheory/FinitelyGenerated.lean
   mathlib4_pr: 3927
   ported: false
@@ -15889,10 +15889,10 @@ topology.homotopy.homotopy_group:
   ported: false
 topology.homotopy.path:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Homotopy/Path.lean
   mathlib4_pr: 3186
   ported: false
@@ -16415,10 +16415,10 @@ topology.sets.order:
     repo: leanprover-community/mathlib
 topology.sheaves.abelian:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Sheaves/Abelian.lean
   mathlib4_pr: 3949
   ported: false
