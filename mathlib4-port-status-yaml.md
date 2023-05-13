@@ -8937,6 +8937,8 @@ data.nat.prime_norm_num:
   labels:
   - color: ffee44
     name: awaiting-review
+  - color: 33DBEC
+    name: meta
   mathlib4_file: Mathlib/Data/Nat/NormNum.lean
   mathlib4_pr: 3892
   ported: false
