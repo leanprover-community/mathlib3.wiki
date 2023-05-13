@@ -87,7 +87,7 @@ algebra.category.Group.epi_mono: Yes mathlib4#3871 70fd9563a21e7b963887c9360bd29
 algebra.category.Group.equivalence_Group_AddGroup: Yes mathlib4#3861 47b51515e69f59bca5cf34ef456e6000fe205a69
 algebra.category.Group.filtered_colimits: 'No'
 algebra.category.Group.images: 'No'
-algebra.category.Group.injective: No mathlib4#3908 70fd9563a21e7b963887c9360bd29b2393e6225a
+algebra.category.Group.injective: Yes mathlib4#3908 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Group.limits: 'No'
 algebra.category.Group.preadditive: Yes mathlib4#3144 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 algebra.category.Group.subobject: 'No'
