@@ -13154,6 +13154,8 @@ order.category.FinPartOrd:
     repo: leanprover-community/mathlib
 order.category.Frm:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Order/Category/FrmCat.lean
