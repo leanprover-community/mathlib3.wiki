@@ -1660,8 +1660,8 @@ algebra.monoid_algebra.basic:
   mathlib4_pr: 2589
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3925
@@ -9291,8 +9291,8 @@ data.polynomial.basic:
   mathlib4_pr: 2620
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3925
@@ -9796,8 +9796,6 @@ data.real.ennreal:
   mathlib4_pr: 2388
   mathlib4_sync_prs:
   - labels:
-    - color: f99094
-      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3956
@@ -12693,8 +12691,6 @@ measure_theory.measure.outer_measure:
   mathlib4_pr: 3674
   mathlib4_sync_prs:
   - labels:
-    - color: f99094
-      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3956
@@ -14423,8 +14419,8 @@ ring_theory.ideal.quotient:
   mathlib4_pr: 2412
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3925
@@ -16077,8 +16073,6 @@ topology.instances.ennreal:
   mathlib4_pr: 2734
   mathlib4_sync_prs:
   - labels:
-    - color: f99094
-      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3956
