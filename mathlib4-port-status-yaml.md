@@ -4379,6 +4379,8 @@ category_theory.closed.zero:
   ported: false
 category_theory.cofiltered_system:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/CofilteredSystem.lean
