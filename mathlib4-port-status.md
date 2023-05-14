@@ -593,7 +593,7 @@ analysis.calculus.taylor: 'No'
 analysis.calculus.uniform_limits_deriv: 'No'
 analysis.complex.abs_max: 'No'
 analysis.complex.arg: 'No'
-analysis.complex.basic: No mathlib4#3930 3f655f5297b030a87d641ad4e825af8d9679eb0b
+analysis.complex.basic: No mathlib4#3988 3f655f5297b030a87d641ad4e825af8d9679eb0b
 analysis.complex.cauchy_integral: 'No'
 analysis.complex.circle: 'No'
 analysis.complex.conformal: 'No'
@@ -774,7 +774,7 @@ analysis.special_functions.complex.arg: 'No'
 analysis.special_functions.complex.circle: 'No'
 analysis.special_functions.complex.log: 'No'
 analysis.special_functions.complex.log_deriv: 'No'
-analysis.special_functions.exp: 'No'
+analysis.special_functions.exp: No mathlib4#3988 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.special_functions.exp_deriv: 'No'
 analysis.special_functions.exponential: 'No'
 analysis.special_functions.gamma.basic: 'No'

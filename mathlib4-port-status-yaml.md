@@ -3160,8 +3160,13 @@ analysis.complex.abs_max:
 analysis.complex.arg:
   ported: false
 analysis.complex.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   mathlib4_file: Mathlib/Analysis/Complex/Basic.lean
-  mathlib4_pr: 3930
+  mathlib4_pr: 3988
   ported: false
   source:
     commit: 3f655f5297b030a87d641ad4e825af8d9679eb0b
@@ -3919,7 +3924,17 @@ analysis.special_functions.complex.log:
 analysis.special_functions.complex.log_deriv:
   ported: false
 analysis.special_functions.exp:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Exp.lean
+  mathlib4_pr: 3988
   ported: false
+  source:
+    commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
+    repo: leanprover-community/mathlib
 analysis.special_functions.exp_deriv:
   ported: false
 analysis.special_functions.exponential:
