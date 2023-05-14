@@ -7694,6 +7694,9 @@ data.fintype.quotient:
   comment:
     message: please wait for [this Zulip thread](https://leanprover.zulipchat.com/#narrow/stream/217875-Is-there-code-for-X.3F/topic/quotient.2Elift_on_family/near/286096782)
       to resolve
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   mathlib4_file: Mathlib/Data/Fintype/Quotient.lean
   mathlib4_pr: 3980
   ported: false
@@ -12772,6 +12775,9 @@ model_theory.order:
     commit: 1ed3a113dbc6f5b33eae3b96211d4e26ca3a5e9d
     repo: leanprover-community/mathlib
 model_theory.quotients:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   mathlib4_file: Mathlib/ModelTheory/Quotients.lean
   mathlib4_pr: 3980
   ported: false
@@ -12779,6 +12785,9 @@ model_theory.quotients:
     commit: d78597269638367c3863d40d45108f52207e03cf
     repo: leanprover-community/mathlib
 model_theory.satisfiability:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   mathlib4_file: Mathlib/ModelTheory/Satisfiability.lean
   mathlib4_pr: 3980
   ported: false
@@ -12816,6 +12825,9 @@ model_theory.syntax:
 model_theory.types:
   ported: false
 model_theory.ultraproducts:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   mathlib4_file: Mathlib/ModelTheory/Ultraproducts.lean
   mathlib4_pr: 3980
   ported: false
