@@ -5980,15 +5980,15 @@ category_theory.sites.cover_preserving:
     repo: leanprover-community/mathlib
 category_theory.sites.dense_subsite:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Sites/DenseSubsite.lean
-  mathlib4_pr: 3939
+  mathlib4_pr: 3985
   ported: false
   source:
-    commit: 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
+    commit: 1d650c2e131f500f3c17f33b4d19d2ea15987f2c
     repo: leanprover-community/mathlib
 category_theory.sites.grothendieck:
   mathlib4_file: Mathlib/CategoryTheory/Sites/Grothendieck.lean
@@ -16029,6 +16029,8 @@ topology.instances.add_circle:
   labels:
   - color: e899cd
     name: WIP
+  - color: c5c5c5
+    name: please-adopt
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/Instances/AddCircle.lean
