@@ -1374,7 +1374,17 @@ algebra.homology.image_to_kernel:
 algebra.homology.opposite:
   ported: false
 algebra.homology.quasi_iso:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Homology/QuasiIso.lean
+  mathlib4_pr: 3969
   ported: false
+  source:
+    commit: 956af7c76589f444f2e1313911bad16366ea476d
+    repo: leanprover-community/mathlib
 algebra.homology.short_exact.abelian:
   mathlib4_file: Mathlib/Algebra/Homology/ShortExact/Abelian.lean
   mathlib4_pr: 3940
