@@ -7694,8 +7694,10 @@ data.fintype.quotient:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Data/Fintype/Quotient.lean
-  mathlib4_pr: 3972
+  mathlib4_pr: 3976
   ported: false
   source:
     commit: d78597269638367c3863d40d45108f52207e03cf
@@ -12765,8 +12767,10 @@ model_theory.quotients:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/ModelTheory/Quotients.lean
-  mathlib4_pr: 3972
+  mathlib4_pr: 3976
   ported: false
   source:
     commit: d78597269638367c3863d40d45108f52207e03cf
@@ -12804,7 +12808,21 @@ model_theory.syntax:
 model_theory.types:
   ported: false
 model_theory.ultraproducts:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/ModelTheory/Ultraproducts.lean
+  mathlib4_pr: 3976
   ported: false
+  source:
+    commit: f1ae620609496a37534c2ab3640b641d5be8b6f0
+    repo: leanprover-community/mathlib
 number_theory.ADE_inequality:
   mathlib4_file: Mathlib/NumberTheory/ADEInequality.lean
   mathlib4_pr: 2155
@@ -15734,7 +15752,17 @@ topology.category.Top.opens:
     commit: d39590fc8728fbf6743249802486f8c91ffe07bc
     repo: leanprover-community/mathlib
 topology.category.TopCommRing:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Category/TopCommRingCat.lean
+  mathlib4_pr: 3975
   ported: false
+  source:
+    commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
+    repo: leanprover-community/mathlib
 topology.category.UniformSpace:
   ported: false
 topology.compact_open:

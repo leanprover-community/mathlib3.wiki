@@ -1388,7 +1388,7 @@ data.fintype.perm: Yes mathlib4#1691 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.pi: Yes mathlib4#1602 9003f28797c0664a49e4179487267c494477d853
 data.fintype.powerset: Yes mathlib4#1678 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.prod: Yes mathlib4#1676 509de852e1de55e1efa8eacfa11df0823f26f226
-data.fintype.quotient: No mathlib4#3972 d78597269638367c3863d40d45108f52207e03cf please
+data.fintype.quotient: No mathlib4#3976 d78597269638367c3863d40d45108f52207e03cf please
   wait for [this Zulip thread](https://leanprover.zulipchat.com/#narrow/stream/217875-Is-there-code-for-X.3F/topic/quotient.2Elift_on_family/near/286096782)
   to resolve
 data.fintype.sigma: Yes mathlib4#1625 9003f28797c0664a49e4179487267c494477d853
@@ -2285,14 +2285,14 @@ model_theory.fraisse: 'No'
 model_theory.graph: 'No'
 model_theory.language_map: Yes mathlib4#3194 b3951c65c6e797ff162ae8b69eab0063bcfb3d73
 model_theory.order: Yes mathlib4#3911 1ed3a113dbc6f5b33eae3b96211d4e26ca3a5e9d
-model_theory.quotients: No mathlib4#3972 d78597269638367c3863d40d45108f52207e03cf
+model_theory.quotients: No mathlib4#3976 d78597269638367c3863d40d45108f52207e03cf
 model_theory.satisfiability: 'No'
 model_theory.semantics: Yes mathlib4#3196 d565b3df44619c1498326936be16f1a935df0728
 model_theory.skolem: Yes mathlib4#3951 3d7987cda72abc473c7cdbbb075170e9ac620042
 model_theory.substructures: Yes mathlib4#3913 0602c59878ff3d5f71dea69c2d32ccf2e93e5398
 model_theory.syntax: Yes mathlib4#3195 d565b3df44619c1498326936be16f1a935df0728
 model_theory.types: 'No'
-model_theory.ultraproducts: 'No'
+model_theory.ultraproducts: No mathlib4#3976 f1ae620609496a37534c2ab3640b641d5be8b6f0
 number_theory.ADE_inequality: Yes mathlib4#2155 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 number_theory.arithmetic_function: 'No'
 number_theory.basic: Yes mathlib4#2773 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
@@ -2853,7 +2853,7 @@ topology.category.Top.limits.products: Yes mathlib4#3709 178a32653e369dce2da68dc
 topology.category.Top.limits.pullbacks: Yes mathlib4#3802 178a32653e369dce2da68dc6b2694e385d484ef1
 topology.category.Top.open_nhds: Yes mathlib4#3834 1ec4876214bf9f1ddfbf97ae4b0d777ebd5d6938
 topology.category.Top.opens: Yes mathlib4#3662 d39590fc8728fbf6743249802486f8c91ffe07bc
-topology.category.TopCommRing: 'No'
+topology.category.TopCommRing: No mathlib4#3975 9a59dcb7a2d06bf55da57b9030169219980660cd
 topology.category.UniformSpace: 'No'
 topology.compact_open: Yes mathlib4#2123 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.connected: Yes mathlib4#1934 d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
