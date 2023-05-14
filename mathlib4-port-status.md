@@ -880,7 +880,7 @@ category_theory.closed.ideal: 'No'
 category_theory.closed.monoidal: Yes mathlib4#3002 0caf3701139ef2e69c215717665361cda205a90b
 category_theory.closed.types: 'No'
 category_theory.closed.zero: 'No'
-category_theory.cofiltered_system: 'No'
+category_theory.cofiltered_system: No mathlib4#3977 178a32653e369dce2da68dc6b2694e385d484ef1
 category_theory.comm_sq: Yes mathlib4#2322 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.comma: Yes mathlib4#2260 8a318021995877a44630c898d0b2bc376fceef3b
 category_theory.concrete_category.basic: Yes mathlib4#2619 05b820ec79b3c98a7dbf1cb32e181584166da2ca

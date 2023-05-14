@@ -4378,7 +4378,15 @@ category_theory.closed.types:
 category_theory.closed.zero:
   ported: false
 category_theory.cofiltered_system:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/CofilteredSystem.lean
+  mathlib4_pr: 3977
   ported: false
+  source:
+    commit: 178a32653e369dce2da68dc6b2694e385d484ef1
+    repo: leanprover-community/mathlib
 category_theory.comm_sq:
   mathlib4_file: Mathlib/CategoryTheory/CommSq.lean
   mathlib4_pr: 2322
