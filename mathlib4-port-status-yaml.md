@@ -15962,7 +15962,17 @@ topology.filter:
     commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
     repo: leanprover-community/mathlib
 topology.gluing:
+  labels:
+  - color: c5c5c5
+    name: please-adopt
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Gluing.lean
+  mathlib4_pr: 3987
   ported: false
+  source:
+    commit: 178a32653e369dce2da68dc6b2694e385d484ef1
+    repo: leanprover-community/mathlib
 topology.hom.open:
   mathlib4_file: Mathlib/Topology/Hom/Open.lean
   mathlib4_pr: 2172
