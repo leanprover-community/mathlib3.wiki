@@ -7125,6 +7125,8 @@ data.enat.lattice:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3888
@@ -9776,12 +9778,16 @@ data.real.ennreal:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3888
   - labels:
     - color: 1d76db
       name: blocked-by-other-PR
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3956
@@ -12669,6 +12675,8 @@ measure_theory.measure.outer_measure:
   - labels:
     - color: 1d76db
       name: blocked-by-other-PR
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3956
@@ -13325,6 +13333,8 @@ order.conditionally_complete_lattice.basic:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3888
@@ -13605,6 +13615,8 @@ order.height:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3888
@@ -16031,6 +16043,8 @@ topology.instances.ennreal:
   - labels:
     - color: 1d76db
       name: blocked-by-other-PR
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3956
@@ -16279,6 +16293,8 @@ topology.metric_space.hausdorff_distance:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3888
