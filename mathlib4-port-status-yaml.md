@@ -455,8 +455,6 @@ algebra.category.Mon.limits:
     name: WIP
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Algebra/Category/MonCat/Limits.lean
   mathlib4_pr: 3073
   ported: false
