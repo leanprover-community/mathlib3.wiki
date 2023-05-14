@@ -3241,6 +3241,8 @@ analysis.convex.combination:
   - labels:
     - color: f9c109
       name: needs-mathlib-SHA
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3634
@@ -3323,6 +3325,8 @@ analysis.convex.jensen:
   - labels:
     - color: f9c109
       name: needs-mathlib-SHA
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3634
