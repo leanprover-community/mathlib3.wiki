@@ -1699,7 +1699,7 @@ data.real.cau_seq: Yes mathlib4#1124 9116dd6709f303dcf781632e15fdef382b0fc579
 data.real.cau_seq_completion: Yes mathlib4#1440 cf4c49c445991489058260d75dae0ff2b1abca28
 data.real.conjugate_exponents: Yes mathlib4#2411 2196ab363eb097c008d4497125e0dde23fb36db2
 data.real.enat_ennreal: Yes mathlib4#2529 53b216bcc1146df1c4a0a86877890ea9f1f01589
-data.real.ennreal: Yes mathlib4#2388 29cb56a7b35f72758b05a30490e1f10bd62c35c1
+data.real.ennreal: Yes mathlib4#2388 c1686dff26eaecf4efd4edd141ebf78de309ae80
 data.real.ereal: Yes mathlib4#2501 2196ab363eb097c008d4497125e0dde23fb36db2
 data.real.golden_ratio: 'No'
 data.real.hyperreal: Yes mathlib4#3586 f2ce6086713c78a7f880485f7917ea547a215982
@@ -2937,7 +2937,7 @@ topology.metric_space.gluing: Yes mathlib4#2711 e1a7bdeb4fd826b7e71d130d34988f0a
 topology.metric_space.gromov_hausdorff: 'No'
 topology.metric_space.gromov_hausdorff_realized: 'No'
 topology.metric_space.hausdorff_dimension: 'No'
-topology.metric_space.hausdorff_distance: Yes mathlib4#3313 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
+topology.metric_space.hausdorff_distance: Yes mathlib4#3313 c1686dff26eaecf4efd4edd141ebf78de309ae80
 topology.metric_space.holder: 'No'
 topology.metric_space.infsep: Yes mathlib4#2613 5316314b553dcf8c6716541851517c1a9715e22b
 topology.metric_space.isometric_smul: Yes mathlib4#2675 832a8ba8f10f11fea99367c469ff802e69a5b8ec

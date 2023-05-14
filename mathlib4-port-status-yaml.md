@@ -9796,14 +9796,6 @@ data.real.ennreal:
   mathlib4_pr: 2388
   mathlib4_sync_prs:
   - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3888
-  - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: f99094
       name: merge-conflict
     - color: D4C5F9
@@ -9811,7 +9803,7 @@ data.real.ennreal:
     num: 3956
   ported: true
   source:
-    commit: 29cb56a7b35f72758b05a30490e1f10bd62c35c1
+    commit: c1686dff26eaecf4efd4edd141ebf78de309ae80
     repo: leanprover-community/mathlib
 data.real.ereal:
   mathlib4_file: Mathlib/Data/Real/EReal.lean
@@ -12701,8 +12693,6 @@ measure_theory.measure.outer_measure:
   mathlib4_pr: 3674
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: f99094
       name: merge-conflict
     - color: D4C5F9
@@ -16087,8 +16077,6 @@ topology.instances.ennreal:
   mathlib4_pr: 2734
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: f99094
       name: merge-conflict
     - color: D4C5F9
@@ -16335,16 +16323,9 @@ topology.metric_space.hausdorff_dimension:
 topology.metric_space.hausdorff_distance:
   mathlib4_file: Mathlib/Topology/MetricSpace/HausdorffDistance.lean
   mathlib4_pr: 3313
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3888
   ported: true
   source:
-    commit: 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
+    commit: c1686dff26eaecf4efd4edd141ebf78de309ae80
     repo: leanprover-community/mathlib
 topology.metric_space.holder:
   ported: false
