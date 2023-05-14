@@ -1982,6 +1982,11 @@ algebra.order.kleene:
 algebra.order.lattice_group:
   mathlib4_file: Mathlib/Algebra/Order/LatticeGroup.lean
   mathlib4_pr: 934
+  mathlib4_sync_prs:
+  - labels:
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3982
   ported: true
   source:
     commit: db07e6feaf211fe704c1e79ba5f480fd6d218523
@@ -3645,6 +3650,11 @@ analysis.normed.order.basic:
 analysis.normed.order.lattice:
   mathlib4_file: Mathlib/Analysis/Normed/Order/Lattice.lean
   mathlib4_pr: 2851
+  mathlib4_sync_prs:
+  - labels:
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3982
   ported: true
   source:
     commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
@@ -7312,7 +7322,7 @@ data.finset.lattice:
   mathlib4_pr: 1606
   ported: true
   source:
-    commit: 9d684a893c52e1d6692a504a118bfccbae04feeb
+    commit: 2d44d6823a96f9c79b7d1ab185918377be663424
     repo: leanprover-community/mathlib
 data.finset.locally_finite:
   mathlib4_file: Mathlib/Data/Finset/LocallyFinite.lean
@@ -7690,6 +7700,8 @@ data.fintype.quotient:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   mathlib4_file: Mathlib/Data/Fintype/Quotient.lean
   mathlib4_pr: 3980
   ported: false
@@ -12771,6 +12783,8 @@ model_theory.quotients:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   mathlib4_file: Mathlib/ModelTheory/Quotients.lean
   mathlib4_pr: 3980
   ported: false
@@ -12781,6 +12795,8 @@ model_theory.satisfiability:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   mathlib4_file: Mathlib/ModelTheory/Satisfiability.lean
   mathlib4_pr: 3980
   ported: false
@@ -12821,6 +12837,8 @@ model_theory.ultraproducts:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   mathlib4_file: Mathlib/ModelTheory/Ultraproducts.lean
   mathlib4_pr: 3980
   ported: false
