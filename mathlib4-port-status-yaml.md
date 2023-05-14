@@ -3269,14 +3269,9 @@ analysis.convex.cone.basic:
 analysis.convex.cone.proper:
   ported: false
 analysis.convex.contractible:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Convex/Contractible.lean
   mathlib4_pr: 3983
-  ported: false
+  ported: true
   source:
     commit: 3339976e2bcae9f1c81e620836d1eb736e3c4700
     repo: leanprover-community/mathlib
