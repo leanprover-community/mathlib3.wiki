@@ -1658,13 +1658,6 @@ algebra.module.ulift:
 algebra.monoid_algebra.basic:
   mathlib4_file: Mathlib/Algebra/MonoidAlgebra/Basic.lean
   mathlib4_pr: 2589
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3925
   ported: true
   source:
     commit: f69db8cecc668e2d5894d7e9bfc491da60db3b9f
@@ -9289,13 +9282,6 @@ data.polynomial.algebra_map:
 data.polynomial.basic:
   mathlib4_file: Mathlib/Data/Polynomial/Basic.lean
   mathlib4_pr: 2620
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3925
   ported: true
   source:
     commit: 2651125b48fc5c170ab1111afd0817c903b1fc6c
@@ -14417,13 +14403,6 @@ ring_theory.ideal.prod:
 ring_theory.ideal.quotient:
   mathlib4_file: Mathlib/RingTheory/Ideal/Quotient.lean
   mathlib4_pr: 2412
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3925
   ported: true
   source:
     commit: 2f39bcbc98f8255490f8d4562762c9467694c809
