@@ -15974,14 +15974,9 @@ topology.homotopy.basic:
     commit: 11c53f174270aa43140c0b26dabce5fc4a253e80
     repo: leanprover-community/mathlib
 topology.homotopy.contractible:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Homotopy/Contractible.lean
   mathlib4_pr: 3960
-  ported: false
+  ported: true
   source:
     commit: 16728b3064a1751103e1dc2815ed8d00560e0d87
     repo: leanprover-community/mathlib
