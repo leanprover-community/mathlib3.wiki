@@ -469,6 +469,8 @@ algebra.category.Ring.basic:
   labels:
   - color: bfd4f2
     name: delegated
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/Ring/Basic.lean
   mathlib4_pr: 3901
   ported: false
@@ -1842,6 +1844,13 @@ algebra.order.group.bounds:
 algebra.order.group.defs:
   mathlib4_file: Mathlib/Algebra/Order/Group/Defs.lean
   mathlib4_pr: 869
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3905
   ported: true
   source:
     commit: 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
