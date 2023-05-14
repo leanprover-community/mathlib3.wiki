@@ -1660,7 +1660,7 @@ algebra.monoid_algebra.basic:
   mathlib4_pr: 2589
   ported: true
   source:
-    commit: f69db8cecc668e2d5894d7e9bfc491da60db3b9f
+    commit: 949dc57e616a621462062668c9f39e4e17b64b69
     repo: leanprover-community/mathlib
 algebra.monoid_algebra.degree:
   mathlib4_file: Mathlib/Algebra/MonoidAlgebra/Degree.lean
@@ -9284,7 +9284,7 @@ data.polynomial.basic:
   mathlib4_pr: 2620
   ported: true
   source:
-    commit: 2651125b48fc5c170ab1111afd0817c903b1fc6c
+    commit: 949dc57e616a621462062668c9f39e4e17b64b69
     repo: leanprover-community/mathlib
 data.polynomial.cancel_leads:
   comment:
@@ -14405,7 +14405,7 @@ ring_theory.ideal.quotient:
   mathlib4_pr: 2412
   ported: true
   source:
-    commit: 2f39bcbc98f8255490f8d4562762c9467694c809
+    commit: 949dc57e616a621462062668c9f39e4e17b64b69
     repo: leanprover-community/mathlib
 ring_theory.ideal.quotient_operations:
   mathlib4_file: Mathlib/RingTheory/Ideal/QuotientOperations.lean

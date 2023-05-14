@@ -314,7 +314,7 @@ algebra.module.submodule.lattice: Yes mathlib4#1898 f7fc89d5d5ff1db2d1242c7bb0e9
 algebra.module.submodule.pointwise: Yes mathlib4#2285 48085f140e684306f9e7da907cd5932056d1aded
 algebra.module.torsion: No please wait for mathlib3#14734
 algebra.module.ulift: Yes mathlib4#1880 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-algebra.monoid_algebra.basic: Yes mathlib4#2589 f69db8cecc668e2d5894d7e9bfc491da60db3b9f
+algebra.monoid_algebra.basic: Yes mathlib4#2589 949dc57e616a621462062668c9f39e4e17b64b69
 algebra.monoid_algebra.degree: Yes mathlib4#2918 f694c7dead66f5d4c80f446c796a5aad14707f0e
 algebra.monoid_algebra.division: Yes mathlib4#3068 72c366d0475675f1309d3027d3d7d47ee4423951
 algebra.monoid_algebra.grading: 'No'
@@ -1623,7 +1623,7 @@ data.pnat.interval: Yes mathlib4#1894 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.pnat.prime: Yes mathlib4#1270 09597669f02422ed388036273d8848119699c22f
 data.pnat.xgcd: Yes mathlib4#1408 6afc9b06856ad973f6a2619e3e8a0a8d537a58f2
 data.polynomial.algebra_map: Yes mathlib4#2822 e064a7bf82ad94c3c17b5128bbd860d1ec34874e
-data.polynomial.basic: Yes mathlib4#2620 2651125b48fc5c170ab1111afd0817c903b1fc6c
+data.polynomial.basic: Yes mathlib4#2620 949dc57e616a621462062668c9f39e4e17b64b69
 data.polynomial.cancel_leads: Yes mathlib4#2730 70fd9563a21e7b963887c9360bd29b2393e6225a
   Relies on `compute_degree_le` tactic which is not yet implemented
 data.polynomial.cardinal: Yes mathlib4#2627 62c0a4ef1441edb463095ea02a06e87f3dfe135c
@@ -2610,7 +2610,7 @@ ring_theory.ideal.norm: 'No'
 ring_theory.ideal.operations: Yes mathlib4#2701 e7f0ddbf65bd7181a85edb74b64bdc35ba4bdc74
 ring_theory.ideal.over: 'No'
 ring_theory.ideal.prod: Yes mathlib4#2877 052f6013363326d50cb99c6939814a4b8eb7b301
-ring_theory.ideal.quotient: Yes mathlib4#2412 2f39bcbc98f8255490f8d4562762c9467694c809
+ring_theory.ideal.quotient: Yes mathlib4#2412 949dc57e616a621462062668c9f39e4e17b64b69
 ring_theory.ideal.quotient_operations: Yes mathlib4#2757 d3acee0d776b15ffb8318f327325ff343cc8bdcc
 ring_theory.int.basic: Yes mathlib4#3014 e655e4ea5c6d02854696f97494997ba4c31be802
 ring_theory.integral_closure: 'No'
