@@ -7687,7 +7687,21 @@ data.fintype.quotient:
   comment:
     message: please wait for [this Zulip thread](https://leanprover.zulipchat.com/#narrow/stream/217875-Is-there-code-for-X.3F/topic/quotient.2Elift_on_family/near/286096782)
       to resolve
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Data/Fintype/Quotient.lean
+  mathlib4_pr: 3971
   ported: false
+  source:
+    commit: d78597269638367c3863d40d45108f52207e03cf
+    repo: leanprover-community/mathlib
 data.fintype.sigma:
   mathlib4_file: Mathlib/Data/Fintype/Sigma.lean
   mathlib4_pr: 1625
