@@ -16589,8 +16589,6 @@ topology.sheaves.presheaf:
   labels:
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Topology/Sheaves/Presheaf.lean
   mathlib4_pr: 3828
   ported: false
