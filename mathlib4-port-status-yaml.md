@@ -346,6 +346,8 @@ algebra.category.Group.zero:
     repo: leanprover-community/mathlib
 algebra.category.GroupWithZero:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: e899cd
     name: WIP
   - color: 006B75
