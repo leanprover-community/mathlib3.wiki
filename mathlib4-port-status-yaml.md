@@ -14679,8 +14679,8 @@ ring_theory.polynomial.gauss_lemma:
   ported: false
 ring_theory.polynomial.hermite.basic:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Polynomial/Hermite/Basic.lean
