@@ -3915,7 +3915,11 @@ analysis.special_functions.exp_deriv:
   ported: false
 analysis.special_functions.exponential:
   ported: false
-analysis.special_functions.gamma:
+analysis.special_functions.gamma.basic:
+  ported: false
+analysis.special_functions.gamma.beta:
+  ported: false
+analysis.special_functions.gamma.bohr_mollerup:
   ported: false
 analysis.special_functions.gaussian:
   ported: false
