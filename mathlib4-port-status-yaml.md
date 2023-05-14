@@ -7121,15 +7121,6 @@ data.enat.basic:
 data.enat.lattice:
   mathlib4_file: Mathlib/Data/ENat/Lattice.lean
   mathlib4_pr: 1890
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3888
   ported: true
   source:
     commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
@@ -7703,15 +7694,8 @@ data.fintype.quotient:
   comment:
     message: please wait for [this Zulip thread](https://leanprover.zulipchat.com/#narrow/stream/217875-Is-there-code-for-X.3F/topic/quotient.2Elift_on_family/near/286096782)
       to resolve
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Data/Fintype/Quotient.lean
-  mathlib4_pr: 3976
+  mathlib4_pr: 3980
   ported: false
   source:
     commit: d78597269638367c3863d40d45108f52207e03cf
@@ -9778,8 +9762,6 @@ data.real.ennreal:
   - labels:
     - color: ffee44
       name: awaiting-review
-    - color: f99094
-      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3888
@@ -11033,7 +11015,17 @@ group_theory.monoid_localization:
     commit: 10ee941346c27bdb5e87bb3535100c0b1f08ac41
     repo: leanprover-community/mathlib
 group_theory.nielsen_schreier:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/GroupTheory/NielsenSchreier.lean
+  mathlib4_pr: 3981
   ported: false
+  source:
+    commit: 1bda4fc53de6ade5ab9da36f2192e24e2084a2ce
+    repo: leanprover-community/mathlib
 group_theory.nilpotent:
   ported: false
 group_theory.noncomm_pi_coprod:
@@ -12780,21 +12772,19 @@ model_theory.order:
     commit: 1ed3a113dbc6f5b33eae3b96211d4e26ca3a5e9d
     repo: leanprover-community/mathlib
 model_theory.quotients:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/ModelTheory/Quotients.lean
-  mathlib4_pr: 3976
+  mathlib4_pr: 3980
   ported: false
   source:
     commit: d78597269638367c3863d40d45108f52207e03cf
     repo: leanprover-community/mathlib
 model_theory.satisfiability:
+  mathlib4_file: Mathlib/ModelTheory/Satisfiability.lean
+  mathlib4_pr: 3980
   ported: false
+  source:
+    commit: d565b3df44619c1498326936be16f1a935df0728
+    repo: leanprover-community/mathlib
 model_theory.semantics:
   mathlib4_file: Mathlib/ModelTheory/Semantics.lean
   mathlib4_pr: 3196
@@ -12826,15 +12816,8 @@ model_theory.syntax:
 model_theory.types:
   ported: false
 model_theory.ultraproducts:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/ModelTheory/Ultraproducts.lean
-  mathlib4_pr: 3976
+  mathlib4_pr: 3980
   ported: false
   source:
     commit: f1ae620609496a37534c2ab3640b641d5be8b6f0
@@ -13329,15 +13312,6 @@ order.concept:
 order.conditionally_complete_lattice.basic:
   mathlib4_file: Mathlib/Order/ConditionallyCompleteLattice/Basic.lean
   mathlib4_pr: null
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3888
   ported: true
   source:
     commit: 29cb56a7b35f72758b05a30490e1f10bd62c35c1
@@ -13611,15 +13585,6 @@ order.grade:
 order.height:
   mathlib4_file: Mathlib/Order/Height.lean
   mathlib4_pr: 2186
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3888
   ported: true
   source:
     commit: bf27744463e9620ca4e4ebe951fe83530ae6949b
@@ -16293,8 +16258,6 @@ topology.metric_space.hausdorff_distance:
   - labels:
     - color: ffee44
       name: awaiting-review
-    - color: f99094
-      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3888

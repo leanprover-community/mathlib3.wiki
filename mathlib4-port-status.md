@@ -1388,7 +1388,7 @@ data.fintype.perm: Yes mathlib4#1691 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.pi: Yes mathlib4#1602 9003f28797c0664a49e4179487267c494477d853
 data.fintype.powerset: Yes mathlib4#1678 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.prod: Yes mathlib4#1676 509de852e1de55e1efa8eacfa11df0823f26f226
-data.fintype.quotient: No mathlib4#3976 d78597269638367c3863d40d45108f52207e03cf please
+data.fintype.quotient: No mathlib4#3980 d78597269638367c3863d40d45108f52207e03cf please
   wait for [this Zulip thread](https://leanprover.zulipchat.com/#narrow/stream/217875-Is-there-code-for-X.3F/topic/quotient.2Elift_on_family/near/286096782)
   to resolve
 data.fintype.sigma: Yes mathlib4#1625 9003f28797c0664a49e4179487267c494477d853
@@ -1934,7 +1934,7 @@ group_theory.group_action.units: Yes mathlib4#878 f1a2caaf51ef593799107fe9a8d5e4
 group_theory.index: Yes mathlib4#2222 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 group_theory.is_free_group: Yes mathlib4#1889 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 group_theory.monoid_localization: Yes mathlib4#1777 10ee941346c27bdb5e87bb3535100c0b1f08ac41
-group_theory.nielsen_schreier: 'No'
+group_theory.nielsen_schreier: No mathlib4#3981 1bda4fc53de6ade5ab9da36f2192e24e2084a2ce
 group_theory.nilpotent: 'No'
 group_theory.noncomm_pi_coprod: Yes mathlib4#2449 6f9f36364eae3f42368b04858fd66d6d9ae730d8
 group_theory.order_of_element: Yes mathlib4#2279 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
@@ -2285,14 +2285,14 @@ model_theory.fraisse: 'No'
 model_theory.graph: 'No'
 model_theory.language_map: Yes mathlib4#3194 b3951c65c6e797ff162ae8b69eab0063bcfb3d73
 model_theory.order: Yes mathlib4#3911 1ed3a113dbc6f5b33eae3b96211d4e26ca3a5e9d
-model_theory.quotients: No mathlib4#3976 d78597269638367c3863d40d45108f52207e03cf
-model_theory.satisfiability: 'No'
+model_theory.quotients: No mathlib4#3980 d78597269638367c3863d40d45108f52207e03cf
+model_theory.satisfiability: No mathlib4#3980 d565b3df44619c1498326936be16f1a935df0728
 model_theory.semantics: Yes mathlib4#3196 d565b3df44619c1498326936be16f1a935df0728
 model_theory.skolem: Yes mathlib4#3951 3d7987cda72abc473c7cdbbb075170e9ac620042
 model_theory.substructures: Yes mathlib4#3913 0602c59878ff3d5f71dea69c2d32ccf2e93e5398
 model_theory.syntax: Yes mathlib4#3195 d565b3df44619c1498326936be16f1a935df0728
 model_theory.types: 'No'
-model_theory.ultraproducts: No mathlib4#3976 f1ae620609496a37534c2ab3640b641d5be8b6f0
+model_theory.ultraproducts: No mathlib4#3980 f1ae620609496a37534c2ab3640b641d5be8b6f0
 number_theory.ADE_inequality: Yes mathlib4#2155 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 number_theory.arithmetic_function: 'No'
 number_theory.basic: Yes mathlib4#2773 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
