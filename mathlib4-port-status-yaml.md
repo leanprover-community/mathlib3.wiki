@@ -14675,6 +14675,9 @@ ring_theory.polynomial.eisenstein.is_integral:
 ring_theory.polynomial.gauss_lemma:
   ported: false
 ring_theory.polynomial.hermite.basic:
+  comment:
+    message: Do not port without pinging @lukemantle who is actively developing this
+      new file
   labels:
   - color: f9d0c4
     name: awaiting-author

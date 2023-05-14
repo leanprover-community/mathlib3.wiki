@@ -2667,6 +2667,7 @@ ring_theory.polynomial.eisenstein.basic: Yes mathlib4#3382 2032a878972d5672e7c27
 ring_theory.polynomial.eisenstein.is_integral: 'No'
 ring_theory.polynomial.gauss_lemma: 'No'
 ring_theory.polynomial.hermite.basic: No mathlib4#3967 066ecdb4834c7a4693e0f0e5154935a6f3d3f90c
+  Do not port without pinging @lukemantle who is actively developing this new file
 ring_theory.polynomial.hermite.gaussian: 'No'
 ring_theory.polynomial.opposites: Yes mathlib4#2868 63417e01fbc711beaf25fa73b6edb395c0cfddd0
 ring_theory.polynomial.pochhammer: Yes mathlib4#2733 53b216bcc1146df1c4a0a86877890ea9f1f01589
