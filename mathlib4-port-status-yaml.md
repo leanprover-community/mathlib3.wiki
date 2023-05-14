@@ -466,7 +466,12 @@ algebra.category.Mon.limits:
 algebra.category.Ring.adjunctions:
   ported: false
 algebra.category.Ring.basic:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Category/Ring/Basic.lean
+  mathlib4_pr: 3901
+  ported: true
+  source:
+    commit: 34b2a989ad80bce3a5de749d935a4f23726e26e9
+    repo: leanprover-community/mathlib
 algebra.category.Ring.colimits:
   ported: false
 algebra.category.Ring.constructions:
@@ -14591,7 +14596,17 @@ ring_theory.polynomial.eisenstein.is_integral:
 ring_theory.polynomial.gauss_lemma:
   ported: false
 ring_theory.polynomial.hermite.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Polynomial/Hermite/Basic.lean
+  mathlib4_pr: 3967
   ported: false
+  source:
+    commit: 066ecdb4834c7a4693e0f0e5154935a6f3d3f90c
+    repo: leanprover-community/mathlib
 ring_theory.polynomial.hermite.gaussian:
   ported: false
 ring_theory.polynomial.opposites:

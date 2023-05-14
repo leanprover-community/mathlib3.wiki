@@ -117,7 +117,7 @@ algebra.category.Mon.colimits: 'No'
 algebra.category.Mon.filtered_colimits: 'No'
 algebra.category.Mon.limits: No mathlib4#3073 c43486ecf2a5a17479a32ce09e4818924145e90e
 algebra.category.Ring.adjunctions: 'No'
-algebra.category.Ring.basic: 'No'
+algebra.category.Ring.basic: Yes mathlib4#3901 34b2a989ad80bce3a5de749d935a4f23726e26e9
 algebra.category.Ring.colimits: 'No'
 algebra.category.Ring.constructions: 'No'
 algebra.category.Ring.filtered_colimits: 'No'
@@ -2663,7 +2663,7 @@ ring_theory.polynomial.dickson: 'No'
 ring_theory.polynomial.eisenstein.basic: Yes mathlib4#3382 2032a878972d5672e7c27c957e7a6e297b044973
 ring_theory.polynomial.eisenstein.is_integral: 'No'
 ring_theory.polynomial.gauss_lemma: 'No'
-ring_theory.polynomial.hermite.basic: 'No'
+ring_theory.polynomial.hermite.basic: No mathlib4#3967 066ecdb4834c7a4693e0f0e5154935a6f3d3f90c
 ring_theory.polynomial.hermite.gaussian: 'No'
 ring_theory.polynomial.opposites: Yes mathlib4#2868 63417e01fbc711beaf25fa73b6edb395c0cfddd0
 ring_theory.polynomial.pochhammer: Yes mathlib4#2733 53b216bcc1146df1c4a0a86877890ea9f1f01589
