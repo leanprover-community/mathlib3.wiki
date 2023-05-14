@@ -2387,7 +2387,7 @@ order.category.DistLat: Yes mathlib4#3458 e8ac6315bcfcbaf2d19a046719c3b553206dac
 order.category.FinBddDistLat: 'No'
 order.category.FinBoolAlg: 'No'
 order.category.FinPartOrd: No mathlib4#3831 937b1c59c58710ef8ed91f8727ef402d49d621a2
-order.category.Frm: 'No'
+order.category.Frm: No mathlib4#3970 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.HeytAlg: 'No'
 order.category.Lat: Yes mathlib4#3268 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.LinOrd: Yes mathlib4#3281 e8ac6315bcfcbaf2d19a046719c3b553206dac75
