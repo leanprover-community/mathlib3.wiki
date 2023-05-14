@@ -16026,7 +16026,17 @@ topology.inseparable:
     commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
     repo: leanprover-community/mathlib
 topology.instances.add_circle:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Instances/AddCircle.lean
+  mathlib4_pr: 3984
   ported: false
+  source:
+    commit: 213b0cff7bc5ab6696ee07cceec80829ce42efec
+    repo: leanprover-community/mathlib
 topology.instances.complex:
   ported: false
 topology.instances.discrete:

@@ -2895,7 +2895,7 @@ topology.homotopy.homotopy_group: 'No'
 topology.homotopy.path: Yes mathlib4#3186 bb9d1c5085e0b7ea619806a68c5021927cecb2a6
 topology.homotopy.product: No mathlib4#3961 6a51706df6baee825ace37c94dc9f75b64d7f035
 topology.inseparable: Yes mathlib4#1908 bcfa726826abd57587355b4b5b7e78ad6527b7e4
-topology.instances.add_circle: 'No'
+topology.instances.add_circle: No mathlib4#3984 213b0cff7bc5ab6696ee07cceec80829ce42efec
 topology.instances.complex: 'No'
 topology.instances.discrete: 'No'
 topology.instances.ennreal: Yes mathlib4#2734 90ac7a91781abbb5f0206888d68bd095f88c4229
