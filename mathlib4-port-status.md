@@ -1388,7 +1388,7 @@ data.fintype.perm: Yes mathlib4#1691 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.pi: Yes mathlib4#1602 9003f28797c0664a49e4179487267c494477d853
 data.fintype.powerset: Yes mathlib4#1678 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.prod: Yes mathlib4#1676 509de852e1de55e1efa8eacfa11df0823f26f226
-data.fintype.quotient: No mathlib4#3971 d78597269638367c3863d40d45108f52207e03cf please
+data.fintype.quotient: No mathlib4#3972 d78597269638367c3863d40d45108f52207e03cf please
   wait for [this Zulip thread](https://leanprover.zulipchat.com/#narrow/stream/217875-Is-there-code-for-X.3F/topic/quotient.2Elift_on_family/near/286096782)
   to resolve
 data.fintype.sigma: Yes mathlib4#1625 9003f28797c0664a49e4179487267c494477d853
@@ -2285,7 +2285,7 @@ model_theory.fraisse: 'No'
 model_theory.graph: 'No'
 model_theory.language_map: Yes mathlib4#3194 b3951c65c6e797ff162ae8b69eab0063bcfb3d73
 model_theory.order: Yes mathlib4#3911 1ed3a113dbc6f5b33eae3b96211d4e26ca3a5e9d
-model_theory.quotients: 'No'
+model_theory.quotients: No mathlib4#3972 d78597269638367c3863d40d45108f52207e03cf
 model_theory.satisfiability: 'No'
 model_theory.semantics: Yes mathlib4#3196 d565b3df44619c1498326936be16f1a935df0728
 model_theory.skolem: Yes mathlib4#3951 3d7987cda72abc473c7cdbbb075170e9ac620042

@@ -7694,8 +7694,10 @@ data.fintype.quotient:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Data/Fintype/Quotient.lean
-  mathlib4_pr: 3971
+  mathlib4_pr: 3972
   ported: false
   source:
     commit: d78597269638367c3863d40d45108f52207e03cf
@@ -12758,7 +12760,21 @@ model_theory.order:
     commit: 1ed3a113dbc6f5b33eae3b96211d4e26ca3a5e9d
     repo: leanprover-community/mathlib
 model_theory.quotients:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/ModelTheory/Quotients.lean
+  mathlib4_pr: 3972
   ported: false
+  source:
+    commit: d78597269638367c3863d40d45108f52207e03cf
+    repo: leanprover-community/mathlib
 model_theory.satisfiability:
   ported: false
 model_theory.semantics:
