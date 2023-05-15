@@ -4540,10 +4540,12 @@ category_theory.elementwise:
     repo: leanprover-community/mathlib
 category_theory.endofunctor.algebra:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/CategoryTheory/Endofunctor/Algebra.lean
   mathlib4_pr: 3541
   ported: false
