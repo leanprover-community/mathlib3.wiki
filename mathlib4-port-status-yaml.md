@@ -6090,7 +6090,17 @@ category_theory.sites.spaces:
     commit: b6fa3beb29f035598cf0434d919694c5e98091eb
     repo: leanprover-community/mathlib
 category_theory.sites.subsheaf:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Sites/Subsheaf.lean
+  mathlib4_pr: 3997
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.sites.surjective:
   ported: false
 category_theory.sites.types:

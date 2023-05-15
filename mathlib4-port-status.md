@@ -1143,7 +1143,7 @@ category_theory.sites.sheaf_of_types: Yes mathlib4#3223 70fd9563a21e7b963887c936
 category_theory.sites.sheafification: Yes mathlib4#3387 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.sites.sieves: Yes mathlib4#2691 239d882c4fb58361ee8b3b39fb2091320edef10a
 category_theory.sites.spaces: Yes mathlib4#3111 b6fa3beb29f035598cf0434d919694c5e98091eb
-category_theory.sites.subsheaf: 'No'
+category_theory.sites.subsheaf: No mathlib4#3997 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.sites.surjective: 'No'
 category_theory.sites.types: 'No'
 category_theory.sites.whiskering: Yes mathlib4#3461 9f9015c645d85695581237cc761981036be8bd37
