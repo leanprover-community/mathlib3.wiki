@@ -16027,6 +16027,8 @@ topology.inseparable:
     repo: leanprover-community/mathlib
 topology.instances.add_circle:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: e899cd
     name: WIP
   - color: c5c5c5
