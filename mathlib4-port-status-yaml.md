@@ -7719,8 +7719,6 @@ data.fintype.quotient:
     name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Data/Fintype/Quotient.lean
   mathlib4_pr: 3991
   ported: false
@@ -12793,8 +12791,6 @@ model_theory.quotients:
     name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/ModelTheory/Quotients.lean
   mathlib4_pr: 3991
   ported: false
@@ -12807,8 +12803,6 @@ model_theory.satisfiability:
     name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/ModelTheory/Satisfiability.lean
   mathlib4_pr: 3991
   ported: false
@@ -12849,8 +12843,6 @@ model_theory.types:
     name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/ModelTheory/Types.lean
   mathlib4_pr: 3991
   ported: false
@@ -12863,8 +12855,6 @@ model_theory.ultraproducts:
     name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/ModelTheory/Ultraproducts.lean
   mathlib4_pr: 3991
   ported: false
