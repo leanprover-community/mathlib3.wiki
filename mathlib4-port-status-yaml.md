@@ -6008,7 +6008,17 @@ category_theory.sites.grothendieck:
     commit: 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
     repo: leanprover-community/mathlib
 category_theory.sites.induced_topology:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Sites/InducedTopology.lean
+  mathlib4_pr: 3995
   ported: false
+  source:
+    commit: ba43124c37cfe0009bbfc57505f9503ae0e8c1af
+    repo: leanprover-community/mathlib
 category_theory.sites.left_exact:
   mathlib4_file: Mathlib/CategoryTheory/Sites/LeftExact.lean
   mathlib4_pr: 3706
