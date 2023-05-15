@@ -1587,8 +1587,8 @@ algebra.module.linear_map:
     repo: leanprover-community/mathlib
 algebra.module.localized_module:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Module/LocalizedModule.lean
