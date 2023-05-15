@@ -1576,7 +1576,17 @@ algebra.module.linear_map:
     commit: cc8e88c7c8c7bc80f91f84d11adb584bf9bd658f
     repo: leanprover-community/mathlib
 algebra.module.localized_module:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Module/LocalizedModule.lean
+  mathlib4_pr: 3993
   ported: false
+  source:
+    commit: 831c494092374cfe9f50591ed0ac81a25efc5b86
+    repo: leanprover-community/mathlib
 algebra.module.opposites:
   mathlib4_file: Mathlib/Algebra/Module/Opposites.lean
   mathlib4_pr: 1879
