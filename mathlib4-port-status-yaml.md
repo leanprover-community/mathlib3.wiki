@@ -3164,18 +3164,9 @@ analysis.complex.abs_max:
 analysis.complex.arg:
   ported: false
 analysis.complex.basic:
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Complex/Basic.lean
-  mathlib4_pr: 3988
-  ported: false
+  mathlib4_pr: 3930
+  ported: true
   source:
     commit: 3f655f5297b030a87d641ad4e825af8d9679eb0b
     repo: leanprover-community/mathlib
@@ -3935,8 +3926,6 @@ analysis.special_functions.exp:
   labels:
   - color: e899cd
     name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   - color: f99094
