@@ -9040,7 +9040,7 @@ data.nat.prime_norm_num:
     name: awaiting-review
   - color: 33DBEC
     name: meta
-  mathlib4_file: Mathlib/Data/Nat/NormNum.lean
+  mathlib4_file: Mathlib/Tactic/NormNum/Prime.lean
   mathlib4_pr: 3892
   ported: false
   source:
