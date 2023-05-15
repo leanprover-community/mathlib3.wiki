@@ -3928,8 +3928,6 @@ analysis.special_functions.exp:
     name: WIP
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Exp.lean
   mathlib4_pr: 3988
   ported: false
@@ -14979,6 +14977,13 @@ ring_theory.subsemiring.pointwise:
     commit: 59694bd07f0a39c5beccba34bd9f413a160782bf
     repo: leanprover-community/mathlib
 ring_theory.tensor_product:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: c5c5c5
+    name: please-adopt
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/TensorProduct.lean
   mathlib4_pr: 4004
   ported: false
