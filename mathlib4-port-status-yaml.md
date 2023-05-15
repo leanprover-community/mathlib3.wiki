@@ -3149,14 +3149,9 @@ analysis.calculus.parametric_interval_integral:
 analysis.calculus.series:
   ported: false
 analysis.calculus.tangent_cone:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Calculus/TangentCone.lean
   mathlib4_pr: 3636
-  ported: false
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
@@ -4433,14 +4428,9 @@ category_theory.closed.types:
 category_theory.closed.zero:
   ported: false
 category_theory.cofiltered_system:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/CofilteredSystem.lean
   mathlib4_pr: 3977
-  ported: false
+  ported: true
   source:
     commit: 178a32653e369dce2da68dc6b2694e385d484ef1
     repo: leanprover-community/mathlib
@@ -6020,14 +6010,9 @@ category_theory.sites.grothendieck:
     commit: 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
     repo: leanprover-community/mathlib
 category_theory.sites.induced_topology:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Sites/InducedTopology.lean
   mathlib4_pr: 3995
-  ported: false
+  ported: true
   source:
     commit: ba43124c37cfe0009bbfc57505f9503ae0e8c1af
     repo: leanprover-community/mathlib
@@ -13273,14 +13258,9 @@ order.category.FinPartOrd:
     commit: 937b1c59c58710ef8ed91f8727ef402d49d621a2
     repo: leanprover-community/mathlib
 order.category.Frm:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Order/Category/FrmCat.lean
   mathlib4_pr: 3970
-  ported: false
+  ported: true
   source:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
     repo: leanprover-community/mathlib

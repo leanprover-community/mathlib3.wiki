@@ -588,7 +588,7 @@ analysis.calculus.monotone: 'No'
 analysis.calculus.parametric_integral: 'No'
 analysis.calculus.parametric_interval_integral: 'No'
 analysis.calculus.series: 'No'
-analysis.calculus.tangent_cone: No mathlib4#3636 f2ce6086713c78a7f880485f7917ea547a215982
+analysis.calculus.tangent_cone: Yes mathlib4#3636 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.calculus.taylor: 'No'
 analysis.calculus.uniform_limits_deriv: 'No'
 analysis.complex.abs_max: 'No'
@@ -882,7 +882,7 @@ category_theory.closed.ideal: 'No'
 category_theory.closed.monoidal: Yes mathlib4#3002 0caf3701139ef2e69c215717665361cda205a90b
 category_theory.closed.types: 'No'
 category_theory.closed.zero: 'No'
-category_theory.cofiltered_system: No mathlib4#3977 178a32653e369dce2da68dc6b2694e385d484ef1
+category_theory.cofiltered_system: Yes mathlib4#3977 178a32653e369dce2da68dc6b2694e385d484ef1
 category_theory.comm_sq: Yes mathlib4#2322 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.comma: Yes mathlib4#2260 8a318021995877a44630c898d0b2bc376fceef3b
 category_theory.concrete_category.basic: Yes mathlib4#2619 05b820ec79b3c98a7dbf1cb32e181584166da2ca
@@ -1132,7 +1132,7 @@ category_theory.sites.cover_lifting: Yes mathlib4#3898 14b69e9f3c16630440a2cbd46
 category_theory.sites.cover_preserving: Yes mathlib4#3884 f0c8bf9245297a541f468be517f1bde6195105e9
 category_theory.sites.dense_subsite: Yes mathlib4#3985 1d650c2e131f500f3c17f33b4d19d2ea15987f2c
 category_theory.sites.grothendieck: Yes mathlib4#2795 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
-category_theory.sites.induced_topology: No mathlib4#3995 ba43124c37cfe0009bbfc57505f9503ae0e8c1af
+category_theory.sites.induced_topology: Yes mathlib4#3995 ba43124c37cfe0009bbfc57505f9503ae0e8c1af
 category_theory.sites.left_exact: Yes mathlib4#3706 59382264386afdbaf1727e617f5fdda511992eb9
 category_theory.sites.limits: Yes mathlib4#3463 95e83ced9542828815f53a1096a4d373c1b08a77
 category_theory.sites.plus: Yes mathlib4#3352 70fd9563a21e7b963887c9360bd29b2393e6225a
@@ -2394,7 +2394,7 @@ order.category.DistLat: Yes mathlib4#3458 e8ac6315bcfcbaf2d19a046719c3b553206dac
 order.category.FinBddDistLat: 'No'
 order.category.FinBoolAlg: 'No'
 order.category.FinPartOrd: No mathlib4#3831 937b1c59c58710ef8ed91f8727ef402d49d621a2
-order.category.Frm: No mathlib4#3970 e8ac6315bcfcbaf2d19a046719c3b553206dac75
+order.category.Frm: Yes mathlib4#3970 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.HeytAlg: 'No'
 order.category.Lat: Yes mathlib4#3268 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.LinOrd: Yes mathlib4#3281 e8ac6315bcfcbaf2d19a046719c3b553206dac75
