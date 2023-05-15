@@ -3132,6 +3132,8 @@ analysis.calculus.series:
   ported: false
 analysis.calculus.tangent_cone:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Calculus/TangentCone.lean
