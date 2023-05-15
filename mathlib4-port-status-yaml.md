@@ -16199,14 +16199,12 @@ topology.inseparable:
     repo: leanprover-community/mathlib
 topology.instances.add_circle:
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: e899cd
-    name: WIP
-  - color: c5c5c5
-    name: please-adopt
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/Instances/AddCircle.lean
   mathlib4_pr: 3984
   ported: false
