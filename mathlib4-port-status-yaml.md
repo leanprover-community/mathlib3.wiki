@@ -6094,10 +6094,12 @@ category_theory.sites.spaces:
     repo: leanprover-community/mathlib
 category_theory.sites.subsheaf:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/CategoryTheory/Sites/Subsheaf.lean
   mathlib4_pr: 3997
   ported: false
@@ -16621,6 +16623,8 @@ topology.sheaves.operations:
   ported: false
 topology.sheaves.presheaf:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/Sheaves/Presheaf.lean
