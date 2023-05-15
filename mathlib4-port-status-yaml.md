@@ -1372,7 +1372,17 @@ algebra.homology.image_to_kernel:
     commit: 618ea3d5c99240cd7000d8376924906a148bf9ff
     repo: leanprover-community/mathlib
 algebra.homology.opposite:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Homology/Opposite.lean
+  mathlib4_pr: 3998
   ported: false
+  source:
+    commit: 8c75ef3517d4106e89fe524e6281d0b0545f47fc
+    repo: leanprover-community/mathlib
 algebra.homology.quasi_iso:
   labels:
   - color: cc317c

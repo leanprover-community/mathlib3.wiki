@@ -255,7 +255,7 @@ algebra.homology.homology: Yes mathlib4#3491 618ea3d5c99240cd7000d8376924906a148
 algebra.homology.homotopy: Yes mathlib4#3524 618ea3d5c99240cd7000d8376924906a148bf9ff
 algebra.homology.homotopy_category: Yes mathlib4#3602 13ff898b0eee75d3cc75d1c06a491720eaaf911d
 algebra.homology.image_to_kernel: Yes mathlib4#3459 618ea3d5c99240cd7000d8376924906a148bf9ff
-algebra.homology.opposite: 'No'
+algebra.homology.opposite: No mathlib4#3998 8c75ef3517d4106e89fe524e6281d0b0545f47fc
 algebra.homology.quasi_iso: No mathlib4#3969 956af7c76589f444f2e1313911bad16366ea476d
 algebra.homology.short_exact.abelian: Yes mathlib4#3940 356447fe00e75e54777321045cdff7c9ea212e60
 algebra.homology.short_exact.preadditive: Yes mathlib4#3611 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
