@@ -3984,9 +3984,19 @@ analysis.special_functions.polynomials:
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
-analysis.special_functions.pow:
+analysis.special_functions.pow.asymptotics:
   ported: false
-analysis.special_functions.pow_deriv:
+analysis.special_functions.pow.complex:
+  ported: false
+analysis.special_functions.pow.continuity:
+  ported: false
+analysis.special_functions.pow.deriv:
+  ported: false
+analysis.special_functions.pow.nnreal:
+  ported: false
+analysis.special_functions.pow.real:
+  ported: false
+analysis.special_functions.pow.tactic:
   ported: false
 analysis.special_functions.sqrt:
   ported: false
@@ -4544,8 +4554,6 @@ category_theory.endofunctor.algebra:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/CategoryTheory/Endofunctor/Algebra.lean
   mathlib4_pr: 3541
   ported: false
