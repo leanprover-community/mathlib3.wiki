@@ -2845,7 +2845,7 @@ topology.category.Born: Yes mathlib4#2973 2143571557740bf69d0631339deea0d0e479df
 topology.category.CompHaus.basic: Yes mathlib4#3688 178a32653e369dce2da68dc6b2694e385d484ef1
 topology.category.CompHaus.projective: Yes mathlib4#3715 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 topology.category.Compactum: No mathlib4#3872 f2ce6086713c78a7f880485f7917ea547a215982
-topology.category.Locale: 'No'
+topology.category.Locale: No mathlib4#4011 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 topology.category.Profinite.as_limit: Yes mathlib4#3875 d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
 topology.category.Profinite.basic: Yes mathlib4#3705 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.category.Profinite.cofiltered_limit: 'No'

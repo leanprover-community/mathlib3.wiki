@@ -15821,7 +15821,19 @@ topology.category.Compactum:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 topology.category.Locale:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Topology/Category/Locale.lean
+  mathlib4_pr: 4011
   ported: false
+  source:
+    commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
+    repo: leanprover-community/mathlib
 topology.category.Profinite.as_limit:
   mathlib4_file: Mathlib/Topology/Category/Profinite/AsLimit.lean
   mathlib4_pr: 3875
