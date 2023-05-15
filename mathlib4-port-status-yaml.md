@@ -3070,6 +3070,8 @@ analysis.box_integral.partition.tagged:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/BoxIntegral/Partition/Tagged.lean
   mathlib4_pr: 3669
   ported: false
@@ -3171,6 +3173,8 @@ analysis.complex.basic:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Complex/Basic.lean
   mathlib4_pr: 3988
   ported: false
@@ -3937,6 +3941,8 @@ analysis.special_functions.exp:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Exp.lean
   mathlib4_pr: 3988
   ported: false
@@ -13251,6 +13257,8 @@ order.category.FinPartOrd:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Order/Category/FinPartOrd.lean
   mathlib4_pr: 3831
   ported: false
