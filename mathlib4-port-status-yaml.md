@@ -6098,8 +6098,6 @@ category_theory.sites.subsheaf:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/CategoryTheory/Sites/Subsheaf.lean
   mathlib4_pr: 3997
   ported: false
@@ -14878,15 +14876,8 @@ ring_theory.subsemiring.pointwise:
     commit: 59694bd07f0a39c5beccba34bd9f413a160782bf
     repo: leanprover-community/mathlib
 ring_theory.tensor_product:
-  labels:
-  - color: cc317c
-    name: help-wanted
-  - color: c5c5c5
-    name: please-adopt
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/TensorProduct.lean
-  mathlib4_pr: 3649
+  mathlib4_pr: 4004
   ported: false
   source:
     commit: c4926d76bb9c5a4a62ed2f03d998081786132105
