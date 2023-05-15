@@ -8639,6 +8639,15 @@ data.mv_polynomial.comap:
 data.mv_polynomial.comm_ring:
   mathlib4_file: Mathlib/Data/MvPolynomial/CommRing.lean
   mathlib4_pr: 2971
+  mathlib4_sync_prs:
+  - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
+    - color: f9d0c4
+      name: awaiting-author
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4007
   ported: true
   source:
     commit: 972aa4234fa56ce119d19506045158a9d76881fd
@@ -8662,6 +8671,15 @@ data.mv_polynomial.division:
 data.mv_polynomial.equiv:
   mathlib4_file: Mathlib/Data/MvPolynomial/Equiv.lean
   mathlib4_pr: 2997
+  mathlib4_sync_prs:
+  - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
+    - color: f9d0c4
+      name: awaiting-author
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4007
   ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
@@ -8690,6 +8708,15 @@ data.mv_polynomial.invertible:
 data.mv_polynomial.monad:
   mathlib4_file: Mathlib/Data/MvPolynomial/Monad.lean
   mathlib4_pr: 2887
+  mathlib4_sync_prs:
+  - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
+    - color: f9d0c4
+      name: awaiting-author
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4007
   ported: true
   source:
     commit: 5120cf49cb659e2499edd7e4d336a04efd598f2f
@@ -8706,6 +8733,15 @@ data.mv_polynomial.polynomial:
 data.mv_polynomial.rename:
   mathlib4_file: Mathlib/Data/MvPolynomial/Rename.lean
   mathlib4_pr: 2886
+  mathlib4_sync_prs:
+  - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
+    - color: f9d0c4
+      name: awaiting-author
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4007
   ported: true
   source:
     commit: eabc6192c84ccce3936a8577a987b80b95ba75f6
@@ -8713,6 +8749,15 @@ data.mv_polynomial.rename:
 data.mv_polynomial.supported:
   mathlib4_file: Mathlib/Data/MvPolynomial/Supported.lean
   mathlib4_pr: 2972
+  mathlib4_sync_prs:
+  - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
+    - color: f9d0c4
+      name: awaiting-author
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4007
   ported: true
   source:
     commit: a26d17fcd679e43d380d0583b33c9eca5359d41e
@@ -8720,6 +8765,15 @@ data.mv_polynomial.supported:
 data.mv_polynomial.variables:
   mathlib4_file: Mathlib/Data/MvPolynomial/Variables.lean
   mathlib4_pr: 2961
+  mathlib4_sync_prs:
+  - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
+    - color: f9d0c4
+      name: awaiting-author
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4007
   ported: true
   source:
     commit: 5120cf49cb659e2499edd7e4d336a04efd598f2f
@@ -14600,6 +14654,15 @@ ring_theory.multiplicity:
 ring_theory.mv_polynomial.basic:
   mathlib4_file: Mathlib/RingTheory/MvPolynomial/Basic.lean
   mathlib4_pr: 3329
+  mathlib4_sync_prs:
+  - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
+    - color: f9d0c4
+      name: awaiting-author
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4007
   ported: true
   source:
     commit: 019ead10c09bb91f49b1b7005d442960b1e0485f
@@ -14616,6 +14679,15 @@ ring_theory.mv_polynomial.ideal:
 ring_theory.mv_polynomial.symmetric:
   mathlib4_file: Mathlib/RingTheory/MvPolynomial/Symmetric.lean
   mathlib4_pr: 2981
+  mathlib4_sync_prs:
+  - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
+    - color: f9d0c4
+      name: awaiting-author
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4007
   ported: true
   source:
     commit: c813ed7de0f5115f956239124e9b30f3a621966f
@@ -14630,6 +14702,15 @@ ring_theory.mv_polynomial.tower:
 ring_theory.mv_polynomial.weighted_homogeneous:
   mathlib4_file: Mathlib/RingTheory/MvPolynomial/WeightedHomogeneous.lean
   mathlib4_pr: 3192
+  mathlib4_sync_prs:
+  - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
+    - color: f9d0c4
+      name: awaiting-author
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4007
   ported: true
   source:
     commit: bcbee715ab85a4f516c814effdf232618c0322af
