@@ -1184,7 +1184,7 @@ combinatorics.derangements.exponential: 'No'
 combinatorics.derangements.finite: Yes mathlib4#3102 c3019c79074b0619edb4b27553a91b2e82242395
 combinatorics.double_counting: Yes mathlib4#1715 1126441d6bccf98c81214a0780c73d499f6721fe
 combinatorics.hales_jewett: Yes mathlib4#1704 1126441d6bccf98c81214a0780c73d499f6721fe
-combinatorics.hall.basic: 'No'
+combinatorics.hall.basic: No mathlib4#3999 8195826f5c428fc283510bc67303dd4472d78498
 combinatorics.hall.finite: Yes mathlib4#1763 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 combinatorics.hindman: Yes mathlib4#2280 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 combinatorics.partition: Yes mathlib4#2264 dc6c365e751e34d100e80fe6e314c3c3e0fd2988

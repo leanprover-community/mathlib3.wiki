@@ -6360,7 +6360,17 @@ combinatorics.hales_jewett:
     commit: 1126441d6bccf98c81214a0780c73d499f6721fe
     repo: leanprover-community/mathlib
 combinatorics.hall.basic:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Combinatorics/Hall/Basic.lean
+  mathlib4_pr: 3999
   ported: false
+  source:
+    commit: 8195826f5c428fc283510bc67303dd4472d78498
+    repo: leanprover-community/mathlib
 combinatorics.hall.finite:
   mathlib4_file: Mathlib/Combinatorics/Hall/Finite.lean
   mathlib4_pr: 1763
