@@ -6570,7 +6570,17 @@ combinatorics.simple_graph.density:
     commit: a4ec43f53b0bd44c697bcc3f5a62edd56f269ef1
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.ends.defs:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Ends/Defs.lean
+  mathlib4_pr: 4002
   ported: false
+  source:
+    commit: b99e2d58a5e6861833fa8de11e51a81144258db4
+    repo: leanprover-community/mathlib
 combinatorics.simple_graph.ends.properties:
   ported: false
 combinatorics.simple_graph.finsubgraph:

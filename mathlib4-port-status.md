@@ -1213,7 +1213,7 @@ combinatorics.simple_graph.coloring: Yes mathlib4#2526 70fd9563a21e7b963887c9360
 combinatorics.simple_graph.connectivity: Yes mathlib4#2514 b99e2d58a5e6861833fa8de11e51a81144258db4
 combinatorics.simple_graph.degree_sum: Yes mathlib4#2895 90659cbe25e59ec302e2fb92b00e9732160cc620
 combinatorics.simple_graph.density: Yes mathlib4#2492 a4ec43f53b0bd44c697bcc3f5a62edd56f269ef1
-combinatorics.simple_graph.ends.defs: 'No'
+combinatorics.simple_graph.ends.defs: No mathlib4#4002 b99e2d58a5e6861833fa8de11e51a81144258db4
 combinatorics.simple_graph.ends.properties: 'No'
 combinatorics.simple_graph.finsubgraph: 'No'
 combinatorics.simple_graph.hasse: Yes mathlib4#2582 8a38a697305292b37a61650e2c3bd3502d98c805
