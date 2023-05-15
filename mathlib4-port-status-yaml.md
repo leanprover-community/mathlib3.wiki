@@ -9438,7 +9438,12 @@ data.polynomial.integral_normalization:
     commit: 6f401acf4faec3ab9ab13a42789c4f68064a61cd
     repo: leanprover-community/mathlib
 data.polynomial.laurent:
-  ported: false
+  mathlib4_file: Mathlib/Data/Polynomial/Laurent.lean
+  mathlib4_pr: 2953
+  ported: true
+  source:
+    commit: 831c494092374cfe9f50591ed0ac81a25efc5b86
+    repo: leanprover-community/mathlib
 data.polynomial.lifts:
   mathlib4_file: Mathlib/Data/Polynomial/Lifts.lean
   mathlib4_pr: 2835
