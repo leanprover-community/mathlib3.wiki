@@ -7719,8 +7719,10 @@ data.fintype.quotient:
     name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Data/Fintype/Quotient.lean
-  mathlib4_pr: 3980
+  mathlib4_pr: 3989
   ported: false
   source:
     commit: d78597269638367c3863d40d45108f52207e03cf
@@ -12760,7 +12762,19 @@ model_theory.finitely_generated:
 model_theory.fraisse:
   ported: false
 model_theory.graph:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/ModelTheory/Graph.lean
+  mathlib4_pr: 3989
   ported: false
+  source:
+    commit: e56b8fea84d60fe434632b9d3b829ee685fb0c8f
+    repo: leanprover-community/mathlib
 model_theory.language_map:
   mathlib4_file: Mathlib/ModelTheory/LanguageMap.lean
   mathlib4_pr: 3194
@@ -12781,8 +12795,10 @@ model_theory.quotients:
     name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/ModelTheory/Quotients.lean
-  mathlib4_pr: 3980
+  mathlib4_pr: 3989
   ported: false
   source:
     commit: d78597269638367c3863d40d45108f52207e03cf
@@ -12793,8 +12809,10 @@ model_theory.satisfiability:
     name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/ModelTheory/Satisfiability.lean
-  mathlib4_pr: 3980
+  mathlib4_pr: 3989
   ported: false
   source:
     commit: d565b3df44619c1498326936be16f1a935df0728
@@ -12835,8 +12853,10 @@ model_theory.ultraproducts:
     name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/ModelTheory/Ultraproducts.lean
-  mathlib4_pr: 3980
+  mathlib4_pr: 3989
   ported: false
   source:
     commit: f1ae620609496a37534c2ab3640b641d5be8b6f0
