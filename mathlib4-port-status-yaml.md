@@ -6580,7 +6580,19 @@ combinatorics.simple_graph.ends.defs:
 combinatorics.simple_graph.ends.properties:
   ported: false
 combinatorics.simple_graph.finsubgraph:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: c5c5c5
+    name: please-adopt
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Finsubgraph.lean
+  mathlib4_pr: 4010
   ported: false
+  source:
+    commit: c6ef6387ede9983aee397d442974e61f89dfd87b
+    repo: leanprover-community/mathlib
 combinatorics.simple_graph.hasse:
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Hasse.lean
   mathlib4_pr: 2582

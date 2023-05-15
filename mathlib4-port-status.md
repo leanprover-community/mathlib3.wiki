@@ -1215,7 +1215,7 @@ combinatorics.simple_graph.degree_sum: Yes mathlib4#2895 90659cbe25e59ec302e2fb9
 combinatorics.simple_graph.density: Yes mathlib4#2492 a4ec43f53b0bd44c697bcc3f5a62edd56f269ef1
 combinatorics.simple_graph.ends.defs: No mathlib4#4002 b99e2d58a5e6861833fa8de11e51a81144258db4
 combinatorics.simple_graph.ends.properties: 'No'
-combinatorics.simple_graph.finsubgraph: 'No'
+combinatorics.simple_graph.finsubgraph: No mathlib4#4010 c6ef6387ede9983aee397d442974e61f89dfd87b
 combinatorics.simple_graph.hasse: Yes mathlib4#2582 8a38a697305292b37a61650e2c3bd3502d98c805
 combinatorics.simple_graph.inc_matrix: Yes mathlib4#3274 bb168510ef455e9280a152e7f31673cabd3d7496
 combinatorics.simple_graph.matching: Yes mathlib4#3071 138448ae98f529ef34eeb61114191975ee2ca508
