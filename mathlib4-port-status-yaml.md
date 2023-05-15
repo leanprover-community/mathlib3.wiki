@@ -5994,14 +5994,9 @@ category_theory.sites.cover_preserving:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
 category_theory.sites.dense_subsite:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Sites/DenseSubsite.lean
   mathlib4_pr: 3985
-  ported: false
+  ported: true
   source:
     commit: 1d650c2e131f500f3c17f33b4d19d2ea15987f2c
     repo: leanprover-community/mathlib
