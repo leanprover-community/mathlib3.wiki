@@ -11056,14 +11056,9 @@ group_theory.monoid_localization:
     commit: 10ee941346c27bdb5e87bb3535100c0b1f08ac41
     repo: leanprover-community/mathlib
 group_theory.nielsen_schreier:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/GroupTheory/NielsenSchreier.lean
   mathlib4_pr: 3981
-  ported: false
+  ported: true
   source:
     commit: 1bda4fc53de6ade5ab9da36f2192e24e2084a2ce
     repo: leanprover-community/mathlib
