@@ -1578,14 +1578,9 @@ algebra.module.linear_map:
     commit: cc8e88c7c8c7bc80f91f84d11adb584bf9bd658f
     repo: leanprover-community/mathlib
 algebra.module.localized_module:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Module/LocalizedModule.lean
   mathlib4_pr: 3993
-  ported: false
+  ported: true
   source:
     commit: 831c494092374cfe9f50591ed0ac81a25efc5b86
     repo: leanprover-community/mathlib
@@ -1978,16 +1973,9 @@ algebra.order.kleene:
 algebra.order.lattice_group:
   mathlib4_file: Mathlib/Algebra/Order/LatticeGroup.lean
   mathlib4_pr: 934
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3982
   ported: true
   source:
-    commit: db07e6feaf211fe704c1e79ba5f480fd6d218523
+    commit: 5dc275ec639221ca4d5f56938eb966f6ad9bc89f
     repo: leanprover-community/mathlib
 algebra.order.module:
   mathlib4_file: Mathlib/Algebra/Order/Module.lean
@@ -3657,16 +3645,9 @@ analysis.normed.order.basic:
 analysis.normed.order.lattice:
   mathlib4_file: Mathlib/Analysis/Normed/Order/Lattice.lean
   mathlib4_pr: 2851
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3982
   ported: true
   source:
-    commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
+    commit: 5dc275ec639221ca4d5f56938eb966f6ad9bc89f
     repo: leanprover-community/mathlib
 analysis.normed.order.upper_lower:
   mathlib4_file: Mathlib/Analysis/Normed/Order/UpperLower.lean
@@ -6126,14 +6107,9 @@ category_theory.sites.spaces:
     commit: b6fa3beb29f035598cf0434d919694c5e98091eb
     repo: leanprover-community/mathlib
 category_theory.sites.subsheaf:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Sites/Subsheaf.lean
   mathlib4_pr: 3997
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
