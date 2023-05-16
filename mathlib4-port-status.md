@@ -695,7 +695,7 @@ analysis.normed.field.unit_ball: Yes mathlib4#2857 3339976e2bcae9f1c81e620836d1e
 analysis.normed.group.SemiNormedGroup: 'No'
 analysis.normed.group.SemiNormedGroup.completion: 'No'
 analysis.normed.group.SemiNormedGroup.kernels: 'No'
-analysis.normed.group.add_circle: 'No'
+analysis.normed.group.add_circle: No mathlib4#4023 084f76e20c88eae536222583331abd9468b08e1c
 analysis.normed.group.add_torsor: Yes mathlib4#3063 832a8ba8f10f11fea99367c469ff802e69a5b8ec
 analysis.normed.group.ball_sphere: Yes mathlib4#2771 3339976e2bcae9f1c81e620836d1eb736e3c4700
 analysis.normed.group.basic: Yes mathlib4#2736 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
@@ -910,7 +910,7 @@ category_theory.eq_to_hom: Yes mathlib4#2207 dc6c365e751e34d100e80fe6e314c3c3e0f
 category_theory.equivalence: Yes mathlib4#1287 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
 category_theory.essential_image: Yes mathlib4#1132 550b58538991c8977703fdeb7c9d51a5aa27df11
 category_theory.essentially_small: Yes mathlib4#2452 f7707875544ef1f81b32cb68c79e0e24e45a0e76
-category_theory.extensive: 'No'
+category_theory.extensive: No mathlib4#4022 178a32653e369dce2da68dc6b2694e385d484ef1
 category_theory.filtered: Yes mathlib4#2493 14e80e85cbca5872a329fbfd3d1f3fd64e306934
 category_theory.fin_category: Yes mathlib4#2423 2efd2423f8d25fa57cf7a179f5d8652ab4d0df44
 category_theory.full_subcategory: Yes mathlib4#1126 550b58538991c8977703fdeb7c9d51a5aa27df11

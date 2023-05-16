@@ -3586,7 +3586,17 @@ analysis.normed.group.SemiNormedGroup.completion:
 analysis.normed.group.SemiNormedGroup.kernels:
   ported: false
 analysis.normed.group.add_circle:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Normed/Group/AddCircle.lean
+  mathlib4_pr: 4023
   ported: false
+  source:
+    commit: 084f76e20c88eae536222583331abd9468b08e1c
+    repo: leanprover-community/mathlib
 analysis.normed.group.add_torsor:
   mathlib4_file: Mathlib/Analysis/Normed/Group/AddTorsor.lean
   mathlib4_pr: 3063
@@ -4632,7 +4642,17 @@ category_theory.essentially_small:
     commit: f7707875544ef1f81b32cb68c79e0e24e45a0e76
     repo: leanprover-community/mathlib
 category_theory.extensive:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Extensive.lean
+  mathlib4_pr: 4022
   ported: false
+  source:
+    commit: 178a32653e369dce2da68dc6b2694e385d484ef1
+    repo: leanprover-community/mathlib
 category_theory.filtered:
   mathlib4_file: Mathlib/CategoryTheory/Filtered.lean
   mathlib4_pr: 2493
@@ -9155,8 +9175,6 @@ data.nat.prime_norm_num:
   labels:
   - color: ffee44
     name: awaiting-review
-  - color: f99094
-    name: merge-conflict
   - color: 33DBEC
     name: meta
   mathlib4_file: Mathlib/Tactic/NormNum/Prime.lean
