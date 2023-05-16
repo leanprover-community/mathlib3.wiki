@@ -3810,8 +3810,6 @@ analysis.normed_space.operator_norm:
   labels:
   - color: ffee44
     name: awaiting-review
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/NormedSpace/OperatorNorm.lean
   mathlib4_pr: 3903
   ported: false
