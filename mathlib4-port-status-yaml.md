@@ -6647,8 +6647,6 @@ combinatorics.simple_graph.finsubgraph:
     name: mathlib-port
   - color: 06e039
     name: ready-to-merge
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Finsubgraph.lean
   mathlib4_pr: 4010
   ported: false
