@@ -3163,6 +3163,8 @@ analysis.complex.cauchy_integral:
   ported: false
 analysis.complex.circle:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   - color: 06e039
@@ -3191,6 +3193,8 @@ analysis.complex.polynomial:
   ported: false
 analysis.complex.re_im_topology:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   - color: 06e039
@@ -6595,6 +6599,8 @@ combinatorics.simple_graph.density:
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.ends.defs:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   - color: 06e039
@@ -6609,6 +6615,8 @@ combinatorics.simple_graph.ends.properties:
   ported: false
 combinatorics.simple_graph.finsubgraph:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   - color: 06e039
