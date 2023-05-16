@@ -527,8 +527,6 @@ algebra.char_p.mixed_char_zero:
   labels:
   - color: e899cd
     name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/CharP/MixedCharZero.lean
@@ -14904,6 +14902,13 @@ ring_theory.polynomial.pochhammer:
     commit: 53b216bcc1146df1c4a0a86877890ea9f1f01589
     repo: leanprover-community/mathlib
 ring_theory.polynomial.quotient:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Polynomial/Quotient.lean
   mathlib4_pr: 3932
   ported: false
