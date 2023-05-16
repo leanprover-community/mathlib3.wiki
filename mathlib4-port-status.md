@@ -802,14 +802,14 @@ analysis.special_functions.stirling: 'No'
 analysis.special_functions.trigonometric.angle: 'No'
 analysis.special_functions.trigonometric.arctan: 'No'
 analysis.special_functions.trigonometric.arctan_deriv: 'No'
-analysis.special_functions.trigonometric.basic: No mathlib4#4015 2c1d8ca2812b64f88992a5294ea3dba144755cd1
+analysis.special_functions.trigonometric.basic: No mathlib4#4037 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.special_functions.trigonometric.bounds: 'No'
 analysis.special_functions.trigonometric.chebyshev: Yes mathlib4#3764 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.special_functions.trigonometric.complex: 'No'
 analysis.special_functions.trigonometric.complex_deriv: 'No'
 analysis.special_functions.trigonometric.deriv: 'No'
 analysis.special_functions.trigonometric.euler_sine_prod: 'No'
-analysis.special_functions.trigonometric.inverse: 'No'
+analysis.special_functions.trigonometric.inverse: No mathlib4#4037 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.special_functions.trigonometric.inverse_deriv: 'No'
 analysis.special_functions.trigonometric.series: 'No'
 analysis.specific_limits.basic: Yes mathlib4#3242 57ac39bd365c2f80589a700f9fbb664d3a1a30c2

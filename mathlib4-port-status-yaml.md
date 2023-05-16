@@ -4023,13 +4023,8 @@ analysis.special_functions.trigonometric.arctan:
 analysis.special_functions.trigonometric.arctan_deriv:
   ported: false
 analysis.special_functions.trigonometric.basic:
-  labels:
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean
-  mathlib4_pr: 4015
+  mathlib4_pr: 4037
   ported: false
   source:
     commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
@@ -4052,7 +4047,12 @@ analysis.special_functions.trigonometric.deriv:
 analysis.special_functions.trigonometric.euler_sine_prod:
   ported: false
 analysis.special_functions.trigonometric.inverse:
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Inverse.lean
+  mathlib4_pr: 4037
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.inverse_deriv:
   ported: false
 analysis.special_functions.trigonometric.series:
