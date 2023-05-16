@@ -6389,10 +6389,10 @@ combinatorics.hales_jewett:
     repo: leanprover-community/mathlib
 combinatorics.hall.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Combinatorics/Hall/Basic.lean
   mathlib4_pr: 3999
   ported: false
@@ -6597,10 +6597,10 @@ combinatorics.simple_graph.density:
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.ends.defs:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Ends/Defs.lean
   mathlib4_pr: 4002
   ported: false
