@@ -4013,7 +4013,12 @@ analysis.special_functions.trigonometric.arctan:
 analysis.special_functions.trigonometric.arctan_deriv:
   ported: false
 analysis.special_functions.trigonometric.basic:
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean
+  mathlib4_pr: 4015
   ported: false
+  source:
+    commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
+    repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.bounds:
   ported: false
 analysis.special_functions.trigonometric.chebyshev:

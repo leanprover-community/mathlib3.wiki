@@ -803,7 +803,7 @@ analysis.special_functions.stirling: 'No'
 analysis.special_functions.trigonometric.angle: 'No'
 analysis.special_functions.trigonometric.arctan: 'No'
 analysis.special_functions.trigonometric.arctan_deriv: 'No'
-analysis.special_functions.trigonometric.basic: 'No'
+analysis.special_functions.trigonometric.basic: No mathlib4#4015 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.special_functions.trigonometric.bounds: 'No'
 analysis.special_functions.trigonometric.chebyshev: Yes mathlib4#3764 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.special_functions.trigonometric.complex: 'No'
