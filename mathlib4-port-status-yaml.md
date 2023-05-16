@@ -3154,8 +3154,6 @@ analysis.complex.cauchy_integral:
   ported: false
 analysis.complex.circle:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   - color: 06e039
@@ -15514,6 +15512,8 @@ topology.algebra.module.finite_dimension:
     name: please-adopt
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Topology/Algebra/Module/FiniteDimension.lean
   mathlib4_pr: 3796
   ported: false
@@ -15900,6 +15900,8 @@ topology.category.Compactum:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Topology/Category/Compactum.lean
   mathlib4_pr: 3872
   ported: false
