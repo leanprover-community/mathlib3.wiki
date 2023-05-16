@@ -1583,8 +1583,6 @@ algebra.module.linear_map:
     repo: leanprover-community/mathlib
 algebra.module.localized_module:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -3856,8 +3854,6 @@ analysis.normed_space.multilinear:
   ported: false
 analysis.normed_space.operator_norm:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: E96E5B
@@ -14567,8 +14563,6 @@ ring_theory.fractional_ideal:
   ported: false
 ring_theory.free_comm_ring:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -14965,8 +14959,6 @@ ring_theory.polynomial.pochhammer:
     repo: leanprover-community/mathlib
 ring_theory.polynomial.quotient:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -15103,8 +15095,6 @@ ring_theory.tensor_product:
   labels:
   - color: e899cd
     name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: c5c5c5
     name: please-adopt
   - color: 006B75
