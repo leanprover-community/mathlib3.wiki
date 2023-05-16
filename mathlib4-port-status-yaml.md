@@ -12834,7 +12834,17 @@ measure_theory.measure.sub:
     commit: 562bbf524c595c153470e53d36c57b6f891cc480
     repo: leanprover-community/mathlib
 measure_theory.measure.vector_measure:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/MeasureTheory/Measure/VectorMeasure.lean
+  mathlib4_pr: 4016
   ported: false
+  source:
+    commit: 70a4f2197832bceab57d7f41379b2592d1110570
+    repo: leanprover-community/mathlib
 measure_theory.measure.with_density_vector_measure:
   ported: false
 measure_theory.pi_system:
