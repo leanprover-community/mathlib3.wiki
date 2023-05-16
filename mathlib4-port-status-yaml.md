@@ -13254,12 +13254,12 @@ number_theory.padics.padic_norm:
     repo: leanprover-community/mathlib
 number_theory.padics.padic_numbers:
   labels:
-  - color: e899cd
-    name: WIP
-  - color: c5c5c5
-    name: please-adopt
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/NumberTheory/Padics/PadicNumbers.lean
   mathlib4_pr: 3095
   ported: false
