@@ -6391,14 +6391,9 @@ combinatorics.hales_jewett:
     commit: 1126441d6bccf98c81214a0780c73d499f6721fe
     repo: leanprover-community/mathlib
 combinatorics.hall.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Combinatorics/Hall/Basic.lean
   mathlib4_pr: 3999
-  ported: false
+  ported: true
   source:
     commit: 8195826f5c428fc283510bc67303dd4472d78498
     repo: leanprover-community/mathlib
@@ -14367,8 +14362,8 @@ ring_theory.adjoin.basic:
     commit: a35ddf20601f85f78cd57e7f5b09ed528d71b7af
     repo: leanprover-community/mathlib
 ring_theory.adjoin.fg:
-  mathlib4_file: Mathlib/RingTheory/Adjoin/Fg.lean
-  mathlib4_pr: 3199
+  mathlib4_file: Mathlib/RingTheory/Adjoin/FG.lean
+  mathlib4_pr: 3948
   ported: true
   source:
     commit: c4658a649d216f57e99621708b09dcb3dcccbd23
@@ -14588,8 +14583,8 @@ ring_theory.ideal.basic:
 ring_theory.ideal.cotangent:
   ported: false
 ring_theory.ideal.idempotent_fg:
-  mathlib4_file: Mathlib/RingTheory/Ideal/IdempotentFg.lean
-  mathlib4_pr: 2980
+  mathlib4_file: Mathlib/RingTheory/Ideal/IdempotentFG.lean
+  mathlib4_pr: 3948
   ported: true
   source:
     commit: 25cf7631da8ddc2d5f957c388bf5e4b25a77d8dc
@@ -16292,14 +16287,9 @@ topology.inseparable:
     commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
     repo: leanprover-community/mathlib
 topology.instances.add_circle:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Instances/AddCircle.lean
   mathlib4_pr: 3984
-  ported: false
+  ported: true
   source:
     commit: 213b0cff7bc5ab6696ee07cceec80829ce42efec
     repo: leanprover-community/mathlib

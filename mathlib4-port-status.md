@@ -1188,7 +1188,7 @@ combinatorics.derangements.exponential: 'No'
 combinatorics.derangements.finite: Yes mathlib4#3102 c3019c79074b0619edb4b27553a91b2e82242395
 combinatorics.double_counting: Yes mathlib4#1715 1126441d6bccf98c81214a0780c73d499f6721fe
 combinatorics.hales_jewett: Yes mathlib4#1704 1126441d6bccf98c81214a0780c73d499f6721fe
-combinatorics.hall.basic: No mathlib4#3999 8195826f5c428fc283510bc67303dd4472d78498
+combinatorics.hall.basic: Yes mathlib4#3999 8195826f5c428fc283510bc67303dd4472d78498
 combinatorics.hall.finite: Yes mathlib4#1763 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 combinatorics.hindman: Yes mathlib4#2280 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 combinatorics.partition: Yes mathlib4#2264 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
@@ -2556,7 +2556,7 @@ representation_theory.group_cohomology.resolution: 'No'
 representation_theory.invariants: 'No'
 representation_theory.maschke: Yes mathlib4#2986 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.adjoin.basic: Yes mathlib4#2817 a35ddf20601f85f78cd57e7f5b09ed528d71b7af
-ring_theory.adjoin.fg: Yes mathlib4#3199 c4658a649d216f57e99621708b09dcb3dcccbd23
+ring_theory.adjoin.fg: Yes mathlib4#3948 c4658a649d216f57e99621708b09dcb3dcccbd23
 ring_theory.adjoin.field: 'No'
 ring_theory.adjoin.power_basis: 'No'
 ring_theory.adjoin.tower: Yes mathlib4#3210 70fd9563a21e7b963887c9360bd29b2393e6225a
@@ -2611,7 +2611,7 @@ ring_theory.henselian: 'No'
 ring_theory.ideal.associated_prime: Yes mathlib4#3810 f0c8bf9245297a541f468be517f1bde6195105e9
 ring_theory.ideal.basic: Yes mathlib4#2283 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 ring_theory.ideal.cotangent: 'No'
-ring_theory.ideal.idempotent_fg: Yes mathlib4#2980 25cf7631da8ddc2d5f957c388bf5e4b25a77d8dc
+ring_theory.ideal.idempotent_fg: Yes mathlib4#3948 25cf7631da8ddc2d5f957c388bf5e4b25a77d8dc
 ring_theory.ideal.local_ring: 'No'
 ring_theory.ideal.minimal_prime: 'No'
 ring_theory.ideal.norm: 'No'
@@ -2904,7 +2904,7 @@ topology.homotopy.homotopy_group: 'No'
 topology.homotopy.path: Yes mathlib4#3186 bb9d1c5085e0b7ea619806a68c5021927cecb2a6
 topology.homotopy.product: No mathlib4#3961 6a51706df6baee825ace37c94dc9f75b64d7f035
 topology.inseparable: Yes mathlib4#1908 bcfa726826abd57587355b4b5b7e78ad6527b7e4
-topology.instances.add_circle: No mathlib4#3984 213b0cff7bc5ab6696ee07cceec80829ce42efec
+topology.instances.add_circle: Yes mathlib4#3984 213b0cff7bc5ab6696ee07cceec80829ce42efec
 topology.instances.complex: 'No'
 topology.instances.discrete: 'No'
 topology.instances.ennreal: Yes mathlib4#2734 90ac7a91781abbb5f0206888d68bd095f88c4229
