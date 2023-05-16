@@ -1984,8 +1984,8 @@ algebra.order.lattice_group:
   mathlib4_pr: 934
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3982
@@ -3682,8 +3682,8 @@ analysis.normed.order.lattice:
   mathlib4_pr: 2851
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3982
