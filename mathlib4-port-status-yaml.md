@@ -3858,8 +3858,6 @@ analysis.normed_space.operator_norm:
     name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
-  - color: f99094
-    name: merge-conflict
   - color: E96E5B
     name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/NormedSpace/OperatorNorm.lean
