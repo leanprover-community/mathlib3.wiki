@@ -604,7 +604,7 @@ analysis.complex.open_mapping: 'No'
 analysis.complex.operator_norm: 'No'
 analysis.complex.phragmen_lindelof: 'No'
 analysis.complex.polynomial: 'No'
-analysis.complex.re_im_topology: No mathlib4#4013 468b141b14016d54b479eb7a0fff1e360b7e3cf6
+analysis.complex.re_im_topology: No mathlib4#4014 468b141b14016d54b479eb7a0fff1e360b7e3cf6
 analysis.complex.real_deriv: 'No'
 analysis.complex.removable_singularity: 'No'
 analysis.complex.roots_of_unity: 'No'
@@ -1217,7 +1217,7 @@ combinatorics.simple_graph.coloring: Yes mathlib4#2526 70fd9563a21e7b963887c9360
 combinatorics.simple_graph.connectivity: Yes mathlib4#2514 b99e2d58a5e6861833fa8de11e51a81144258db4
 combinatorics.simple_graph.degree_sum: Yes mathlib4#2895 90659cbe25e59ec302e2fb92b00e9732160cc620
 combinatorics.simple_graph.density: Yes mathlib4#2492 a4ec43f53b0bd44c697bcc3f5a62edd56f269ef1
-combinatorics.simple_graph.ends.defs: No mathlib4#4002 b99e2d58a5e6861833fa8de11e51a81144258db4
+combinatorics.simple_graph.ends.defs: No mathlib4#4010 b99e2d58a5e6861833fa8de11e51a81144258db4
 combinatorics.simple_graph.ends.properties: 'No'
 combinatorics.simple_graph.finsubgraph: No mathlib4#4010 c6ef6387ede9983aee397d442974e61f89dfd87b
 combinatorics.simple_graph.hasse: Yes mathlib4#2582 8a38a697305292b37a61650e2c3bd3502d98c805

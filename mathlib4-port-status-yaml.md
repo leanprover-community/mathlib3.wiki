@@ -3055,10 +3055,10 @@ analysis.box_integral.partition.subbox_induction:
   ported: false
 analysis.box_integral.partition.tagged:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/BoxIntegral/Partition/Tagged.lean
   mathlib4_pr: 3669
   ported: false
@@ -3196,7 +3196,7 @@ analysis.complex.re_im_topology:
   - color: 06e039
     name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Complex/ReImTopology.lean
-  mathlib4_pr: 4013
+  mathlib4_pr: 4014
   ported: false
   source:
     commit: 468b141b14016d54b479eb7a0fff1e360b7e3cf6
@@ -6600,7 +6600,7 @@ combinatorics.simple_graph.ends.defs:
   - color: 06e039
     name: ready-to-merge
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Ends/Defs.lean
-  mathlib4_pr: 4002
+  mathlib4_pr: 4010
   ported: false
   source:
     commit: b99e2d58a5e6861833fa8de11e51a81144258db4
