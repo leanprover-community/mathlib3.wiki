@@ -3850,6 +3850,13 @@ analysis.normed_space.mazur_ulam:
 analysis.normed_space.multilinear:
   ported: false
 analysis.normed_space.operator_norm:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/NormedSpace/OperatorNorm.lean
   mathlib4_pr: 3903
   ported: false
@@ -9141,6 +9148,8 @@ data.nat.prime_norm_num:
   labels:
   - color: ffee44
     name: awaiting-review
+  - color: f99094
+    name: merge-conflict
   - color: 33DBEC
     name: meta
   mathlib4_file: Mathlib/Tactic/NormNum/Prime.lean
@@ -12524,7 +12533,21 @@ measure_theory.card_measurable_space:
 measure_theory.category.Meas:
   ported: false
 measure_theory.constructions.borel_space.basic:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  - color: 33DBEC
+    name: meta
+  mathlib4_file: Mathlib/MeasureTheory/Constructions/BorelSpace/Basic.lean
+  mathlib4_pr: 4018
   ported: false
+  source:
+    commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+    repo: leanprover-community/mathlib
 measure_theory.constructions.borel_space.complex:
   ported: false
 measure_theory.constructions.borel_space.continuous_linear_map:
@@ -15013,6 +15036,8 @@ ring_theory.tensor_product:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: c5c5c5
     name: please-adopt
   - color: 006B75
