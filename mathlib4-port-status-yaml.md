@@ -4570,8 +4570,8 @@ category_theory.elementwise:
     repo: leanprover-community/mathlib
 category_theory.endofunctor.algebra:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Endofunctor/Algebra.lean
@@ -16273,10 +16273,10 @@ topology.inseparable:
     repo: leanprover-community/mathlib
 topology.instances.add_circle:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Instances/AddCircle.lean
   mathlib4_pr: 3984
   ported: false
