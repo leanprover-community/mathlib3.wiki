@@ -3969,10 +3969,10 @@ analysis.special_functions.log.base:
   ported: false
 analysis.special_functions.log.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Log/Basic.lean
   mathlib4_pr: 4019
   ported: false
