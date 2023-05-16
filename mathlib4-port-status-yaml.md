@@ -3970,7 +3970,12 @@ analysis.special_functions.japanese_bracket:
 analysis.special_functions.log.base:
   ported: false
 analysis.special_functions.log.basic:
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Log/Basic.lean
+  mathlib4_pr: 4017
   ported: false
+  source:
+    commit: 2196ab363eb097c008d4497125e0dde23fb36db2
+    repo: leanprover-community/mathlib
 analysis.special_functions.log.deriv:
   ported: false
 analysis.special_functions.log.monotone:

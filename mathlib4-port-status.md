@@ -785,7 +785,7 @@ analysis.special_functions.improper_integrals: 'No'
 analysis.special_functions.integrals: 'No'
 analysis.special_functions.japanese_bracket: 'No'
 analysis.special_functions.log.base: 'No'
-analysis.special_functions.log.basic: 'No'
+analysis.special_functions.log.basic: No mathlib4#4017 2196ab363eb097c008d4497125e0dde23fb36db2
 analysis.special_functions.log.deriv: 'No'
 analysis.special_functions.log.monotone: 'No'
 analysis.special_functions.non_integrable: 'No'
