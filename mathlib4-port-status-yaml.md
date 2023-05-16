@@ -6614,10 +6614,10 @@ combinatorics.simple_graph.ends.properties:
   ported: false
 combinatorics.simple_graph.finsubgraph:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Finsubgraph.lean
   mathlib4_pr: 4010
   ported: false
