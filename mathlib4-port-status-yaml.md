@@ -1365,8 +1365,8 @@ algebra.homology.image_to_kernel:
     repo: leanprover-community/mathlib
 algebra.homology.opposite:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Homology/Opposite.lean
