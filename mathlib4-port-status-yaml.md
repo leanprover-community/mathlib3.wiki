@@ -3196,8 +3196,6 @@ analysis.complex.re_im_topology:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/Complex/ReImTopology.lean
   mathlib4_pr: 4013
   ported: false
@@ -3935,14 +3933,9 @@ analysis.special_functions.complex.log:
 analysis.special_functions.complex.log_deriv:
   ported: false
 analysis.special_functions.exp:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Exp.lean
   mathlib4_pr: 3988
-  ported: false
+  ported: true
   source:
     commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
     repo: leanprover-community/mathlib
