@@ -6381,7 +6381,17 @@ combinatorics.composition:
     commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
     repo: leanprover-community/mathlib
 combinatorics.configuration:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Combinatorics/Configuration.lean
+  mathlib4_pr: 4025
   ported: false
+  source:
+    commit: d2d8742b0c21426362a9dacebc6005db895ca963
+    repo: leanprover-community/mathlib
 combinatorics.derangements.basic:
   mathlib4_file: Mathlib/Combinatorics/Derangements/Basic.lean
   mathlib4_pr: 2530
