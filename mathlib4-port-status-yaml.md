@@ -3969,10 +3969,10 @@ analysis.special_functions.log.base:
   ported: false
 analysis.special_functions.log.basic:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Log/Basic.lean
   mathlib4_pr: 4019
   ported: false
@@ -4539,7 +4539,17 @@ category_theory.core:
     commit: 369525b73f229ccd76a6ec0e0e0bf2be57599768
     repo: leanprover-community/mathlib
 category_theory.differential_object:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/DifferentialObject.lean
+  mathlib4_pr: 4020
   ported: false
+  source:
+    commit: 6876fa15e3158ff3e4a4e2af1fb6e1945c6e8803
+    repo: leanprover-community/mathlib
 category_theory.discrete_category:
   mathlib4_file: Mathlib/CategoryTheory/DiscreteCategory.lean
   mathlib4_pr: 2326
@@ -4567,8 +4577,6 @@ category_theory.endofunctor.algebra:
     name: delegated
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/CategoryTheory/Endofunctor/Algebra.lean
   mathlib4_pr: 3541
   ported: false
