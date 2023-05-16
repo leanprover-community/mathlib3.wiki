@@ -1856,16 +1856,9 @@ algebra.order.group.bounds:
 algebra.order.group.defs:
   mathlib4_file: Mathlib/Algebra/Order/Group/Defs.lean
   mathlib4_pr: 869
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3905
   ported: true
   source:
-    commit: 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
+    commit: b599f4e4e5cf1fbcb4194503671d3d9e569c1fce
     repo: leanprover-community/mathlib
 algebra.order.group.densely_ordered:
   mathlib4_file: Mathlib/Algebra/Order/Group/DenselyOrdered.lean
@@ -9926,6 +9919,12 @@ data.real.ennreal:
   mathlib4_pr: 2388
   mathlib4_sync_prs:
   - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4001
+  - labels:
     - color: ffee44
       name: awaiting-review
     - color: D4C5F9
@@ -12803,6 +12802,13 @@ measure_theory.measure.lebesgue:
 measure_theory.measure.measure_space:
   mathlib4_file: Mathlib/MeasureTheory/Measure/MeasureSpace.lean
   mathlib4_pr: 3324
+  mathlib4_sync_prs:
+  - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4001
   ported: true
   source:
     commit: 88fcb83fe7996142dfcfe7368d31304a9adc874a
@@ -12839,6 +12845,12 @@ measure_theory.measure.outer_measure:
   mathlib4_file: Mathlib/MeasureTheory/Measure/OuterMeasure.lean
   mathlib4_pr: 3674
   mathlib4_sync_prs:
+  - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4001
   - labels:
     - color: ffee44
       name: awaiting-review
@@ -16291,6 +16303,12 @@ topology.instances.ennreal:
   mathlib4_file: Mathlib/Topology/Instances/ENNReal.lean
   mathlib4_pr: 2734
   mathlib4_sync_prs:
+  - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4001
   - labels:
     - color: ffee44
       name: awaiting-review

@@ -340,7 +340,7 @@ algebra.order.field.power: Yes mathlib4#1256 acb3d204d4ee883eb686f45d486a2a6811a
 algebra.order.floor: Yes mathlib4#1304 afdb43429311b885a7988ea15d0bac2aac80f69c
 algebra.order.group.abs: Yes mathlib4#896 2196ab363eb097c008d4497125e0dde23fb36db2
 algebra.order.group.bounds: Yes mathlib4#1069 d012cd09a9b256d870751284dd6a29882b0be105
-algebra.order.group.defs: Yes mathlib4#869 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
+algebra.order.group.defs: Yes mathlib4#869 b599f4e4e5cf1fbcb4194503671d3d9e569c1fce
 algebra.order.group.densely_ordered: Yes mathlib4#956 4e87c8477c6c38b753f050bc9664b94ee859896c
 algebra.order.group.inj_surj: Yes mathlib4#916 655994e298904d7e5bbd1e18c95defd7b543eb94
 algebra.order.group.instances: Yes mathlib4#890 55bbb8076236154a4f53939a62ad1e4fddbc14c8
