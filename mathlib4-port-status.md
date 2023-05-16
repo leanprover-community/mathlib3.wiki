@@ -604,7 +604,7 @@ analysis.complex.open_mapping: 'No'
 analysis.complex.operator_norm: 'No'
 analysis.complex.phragmen_lindelof: 'No'
 analysis.complex.polynomial: 'No'
-analysis.complex.re_im_topology: 'No'
+analysis.complex.re_im_topology: No mathlib4#4013 468b141b14016d54b479eb7a0fff1e360b7e3cf6
 analysis.complex.real_deriv: 'No'
 analysis.complex.removable_singularity: 'No'
 analysis.complex.roots_of_unity: 'No'

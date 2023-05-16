@@ -3191,7 +3191,19 @@ analysis.complex.phragmen_lindelof:
 analysis.complex.polynomial:
   ported: false
 analysis.complex.re_im_topology:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/Complex/ReImTopology.lean
+  mathlib4_pr: 4013
   ported: false
+  source:
+    commit: 468b141b14016d54b479eb7a0fff1e360b7e3cf6
+    repo: leanprover-community/mathlib
 analysis.complex.real_deriv:
   ported: false
 analysis.complex.removable_singularity:
@@ -3924,10 +3936,10 @@ analysis.special_functions.complex.log_deriv:
   ported: false
 analysis.special_functions.exp:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Exp.lean
   mathlib4_pr: 3988
   ported: false
