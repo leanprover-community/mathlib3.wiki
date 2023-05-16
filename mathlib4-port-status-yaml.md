@@ -6630,13 +6630,25 @@ combinatorics.simple_graph.ends.defs:
     commit: b99e2d58a5e6861833fa8de11e51a81144258db4
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.ends.properties:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Ends/Properties.lean
+  mathlib4_pr: 4034
   ported: false
+  source:
+    commit: db53863fb135228820ee0b08e8dce9349a3d911b
+    repo: leanprover-community/mathlib
 combinatorics.simple_graph.finsubgraph:
   labels:
   - color: 006B75
     name: mathlib-port
   - color: 06e039
     name: ready-to-merge
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Finsubgraph.lean
   mathlib4_pr: 4010
   ported: false
