@@ -1583,8 +1583,8 @@ algebra.module.linear_map:
     repo: leanprover-community/mathlib
 algebra.module.localized_module:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Module/LocalizedModule.lean
@@ -3976,10 +3976,10 @@ analysis.special_functions.log.base:
   ported: false
 analysis.special_functions.log.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Log/Basic.lean
   mathlib4_pr: 4019
   ported: false
