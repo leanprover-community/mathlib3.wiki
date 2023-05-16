@@ -6147,6 +6147,8 @@ category_theory.sites.spaces:
     repo: leanprover-community/mathlib
 category_theory.sites.subsheaf:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: ffee44
     name: awaiting-review
   - color: 006B75
