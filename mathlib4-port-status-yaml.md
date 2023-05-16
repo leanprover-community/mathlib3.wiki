@@ -3173,7 +3173,19 @@ analysis.complex.basic:
 analysis.complex.cauchy_integral:
   ported: false
 analysis.complex.circle:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/Complex/Circle.lean
+  mathlib4_pr: 4014
   ported: false
+  source:
+    commit: ad3dfaca9ea2465198bcf58aa114401c324e29d1
+    repo: leanprover-community/mathlib
 analysis.complex.conformal:
   ported: false
 analysis.complex.isometry:
