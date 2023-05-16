@@ -3055,10 +3055,12 @@ analysis.box_integral.partition.subbox_induction:
   ported: false
 analysis.box_integral.partition.tagged:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/BoxIntegral/Partition/Tagged.lean
   mathlib4_pr: 3669
   ported: false
