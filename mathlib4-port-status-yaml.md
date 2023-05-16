@@ -4023,6 +4023,11 @@ analysis.special_functions.trigonometric.arctan:
 analysis.special_functions.trigonometric.arctan_deriv:
   ported: false
 analysis.special_functions.trigonometric.basic:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean
   mathlib4_pr: 4015
   ported: false
