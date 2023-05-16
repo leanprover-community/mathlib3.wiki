@@ -1583,10 +1583,10 @@ algebra.module.linear_map:
     repo: leanprover-community/mathlib
 algebra.module.localized_module:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Module/LocalizedModule.lean
   mathlib4_pr: 3993
   ported: false
@@ -6625,8 +6625,8 @@ combinatorics.simple_graph.ends.defs:
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.ends.properties:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Ends/Properties.lean
@@ -9159,8 +9159,8 @@ data.nat.prime_norm_num:
   comment:
     message: meta code, do not port directly, instead rewrite the tactic
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 33DBEC
     name: meta
   mathlib4_file: Mathlib/Tactic/NormNum/Prime.lean
