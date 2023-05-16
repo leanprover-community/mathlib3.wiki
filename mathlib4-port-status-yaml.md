@@ -4000,8 +4000,6 @@ analysis.special_functions.pow.nnreal:
   ported: false
 analysis.special_functions.pow.real:
   ported: false
-analysis.special_functions.pow.tactic:
-  ported: false
 analysis.special_functions.sqrt:
   ported: false
 analysis.special_functions.stirling:
