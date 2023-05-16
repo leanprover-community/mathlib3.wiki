@@ -1377,8 +1377,8 @@ algebra.homology.opposite:
     repo: leanprover-community/mathlib
 algebra.homology.quasi_iso:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Homology/QuasiIso.lean
@@ -12522,6 +12522,8 @@ measure_theory.constructions.borel_space.basic:
     name: help-wanted
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   - color: 33DBEC
