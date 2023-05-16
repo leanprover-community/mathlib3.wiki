@@ -3587,10 +3587,10 @@ analysis.normed.group.SemiNormedGroup.kernels:
   ported: false
 analysis.normed.group.add_circle:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Normed/Group/AddCircle.lean
   mathlib4_pr: 4023
   ported: false
@@ -6384,8 +6384,8 @@ combinatorics.composition:
     repo: leanprover-community/mathlib
 combinatorics.configuration:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Combinatorics/Configuration.lean
