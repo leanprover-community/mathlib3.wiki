@@ -3975,8 +3975,15 @@ analysis.special_functions.japanese_bracket:
 analysis.special_functions.log.base:
   ported: false
 analysis.special_functions.log.basic:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Log/Basic.lean
-  mathlib4_pr: 4017
+  mathlib4_pr: 4019
   ported: false
   source:
     commit: 2196ab363eb097c008d4497125e0dde23fb36db2
@@ -12861,8 +12868,8 @@ measure_theory.measure.sub:
     repo: leanprover-community/mathlib
 measure_theory.measure.vector_measure:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Measure/VectorMeasure.lean
@@ -14513,8 +14520,14 @@ ring_theory.fractional_ideal:
   ported: false
 ring_theory.free_comm_ring:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/FreeCommRing.lean
   mathlib4_pr: 3994
   ported: false
