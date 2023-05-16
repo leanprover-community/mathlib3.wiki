@@ -4584,14 +4584,9 @@ category_theory.elementwise:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 category_theory.endofunctor.algebra:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Endofunctor/Algebra.lean
   mathlib4_pr: 3541
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
@@ -6628,16 +6623,9 @@ combinatorics.simple_graph.density:
     commit: a4ec43f53b0bd44c697bcc3f5a62edd56f269ef1
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.ends.defs:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Ends/Defs.lean
-  mathlib4_pr: 4010
-  ported: false
+  mathlib4_pr: 4002
+  ported: true
   source:
     commit: b99e2d58a5e6861833fa8de11e51a81144258db4
     repo: leanprover-community/mathlib
@@ -6645,8 +6633,6 @@ combinatorics.simple_graph.ends.properties:
   ported: false
 combinatorics.simple_graph.finsubgraph:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   - color: 06e039
@@ -8685,8 +8671,6 @@ data.mv_polynomial.basic:
   mathlib4_pr: 2861
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: f9d0c4
       name: awaiting-author
     - color: D4C5F9
@@ -8715,8 +8699,6 @@ data.mv_polynomial.comm_ring:
   mathlib4_pr: 2971
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: f9d0c4
       name: awaiting-author
     - color: D4C5F9
@@ -8747,8 +8729,6 @@ data.mv_polynomial.equiv:
   mathlib4_pr: 2997
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: f9d0c4
       name: awaiting-author
     - color: D4C5F9
@@ -8784,8 +8764,6 @@ data.mv_polynomial.monad:
   mathlib4_pr: 2887
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: f9d0c4
       name: awaiting-author
     - color: D4C5F9
@@ -8809,8 +8787,6 @@ data.mv_polynomial.rename:
   mathlib4_pr: 2886
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: f9d0c4
       name: awaiting-author
     - color: D4C5F9
@@ -8825,8 +8801,6 @@ data.mv_polynomial.supported:
   mathlib4_pr: 2972
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: f9d0c4
       name: awaiting-author
     - color: D4C5F9
@@ -8841,8 +8815,6 @@ data.mv_polynomial.variables:
   mathlib4_pr: 2961
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: f9d0c4
       name: awaiting-author
     - color: D4C5F9
@@ -14781,8 +14753,6 @@ ring_theory.mv_polynomial.basic:
   mathlib4_pr: 3329
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: f9d0c4
       name: awaiting-author
     - color: D4C5F9
@@ -14806,8 +14776,6 @@ ring_theory.mv_polynomial.symmetric:
   mathlib4_pr: 2981
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: f9d0c4
       name: awaiting-author
     - color: D4C5F9
@@ -14829,8 +14797,6 @@ ring_theory.mv_polynomial.weighted_homogeneous:
   mathlib4_pr: 3192
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: f9d0c4
       name: awaiting-author
     - color: D4C5F9

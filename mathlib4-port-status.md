@@ -902,7 +902,7 @@ category_theory.differential_object: No mathlib4#4020 6876fa15e3158ff3e4a4e2af1f
 category_theory.discrete_category: Yes mathlib4#2326 369525b73f229ccd76a6ec0e0e0bf2be57599768
 category_theory.elements: Yes mathlib4#2815 8a318021995877a44630c898d0b2bc376fceef3b
 category_theory.elementwise: Yes mathlib4#2872 70fd9563a21e7b963887c9360bd29b2393e6225a
-category_theory.endofunctor.algebra: No mathlib4#3541 70fd9563a21e7b963887c9360bd29b2393e6225a
+category_theory.endofunctor.algebra: Yes mathlib4#3541 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.endomorphism: Yes mathlib4#2310 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.enriched.basic: 'No'
 category_theory.epi_mono: Yes mathlib4#2292 48085f140e684306f9e7da907cd5932056d1aded
@@ -1217,7 +1217,7 @@ combinatorics.simple_graph.coloring: Yes mathlib4#2526 70fd9563a21e7b963887c9360
 combinatorics.simple_graph.connectivity: Yes mathlib4#2514 b99e2d58a5e6861833fa8de11e51a81144258db4
 combinatorics.simple_graph.degree_sum: Yes mathlib4#2895 90659cbe25e59ec302e2fb92b00e9732160cc620
 combinatorics.simple_graph.density: Yes mathlib4#2492 a4ec43f53b0bd44c697bcc3f5a62edd56f269ef1
-combinatorics.simple_graph.ends.defs: No mathlib4#4010 b99e2d58a5e6861833fa8de11e51a81144258db4
+combinatorics.simple_graph.ends.defs: Yes mathlib4#4002 b99e2d58a5e6861833fa8de11e51a81144258db4
 combinatorics.simple_graph.ends.properties: 'No'
 combinatorics.simple_graph.finsubgraph: No mathlib4#4010 c6ef6387ede9983aee397d442974e61f89dfd87b
 combinatorics.simple_graph.hasse: Yes mathlib4#2582 8a38a697305292b37a61650e2c3bd3502d98c805
