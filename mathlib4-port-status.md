@@ -551,7 +551,7 @@ analysis.box_integral.partition.filter: 'No'
 analysis.box_integral.partition.measure: 'No'
 analysis.box_integral.partition.split: Yes mathlib4#3658 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
 analysis.box_integral.partition.subbox_induction: 'No'
-analysis.box_integral.partition.tagged: No mathlib4#3669 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
+analysis.box_integral.partition.tagged: Yes mathlib4#3669 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
 analysis.calculus.affine_map: 'No'
 analysis.calculus.bump_function_findim: 'No'
 analysis.calculus.bump_function_inner: 'No'
@@ -604,7 +604,7 @@ analysis.complex.open_mapping: 'No'
 analysis.complex.operator_norm: 'No'
 analysis.complex.phragmen_lindelof: 'No'
 analysis.complex.polynomial: 'No'
-analysis.complex.re_im_topology: No mathlib4#4014 468b141b14016d54b479eb7a0fff1e360b7e3cf6
+analysis.complex.re_im_topology: Yes mathlib4#4013 468b141b14016d54b479eb7a0fff1e360b7e3cf6
 analysis.complex.real_deriv: 'No'
 analysis.complex.removable_singularity: 'No'
 analysis.complex.roots_of_unity: 'No'
@@ -695,7 +695,7 @@ analysis.normed.field.unit_ball: Yes mathlib4#2857 3339976e2bcae9f1c81e620836d1e
 analysis.normed.group.SemiNormedGroup: 'No'
 analysis.normed.group.SemiNormedGroup.completion: 'No'
 analysis.normed.group.SemiNormedGroup.kernels: 'No'
-analysis.normed.group.add_circle: No mathlib4#4023 084f76e20c88eae536222583331abd9468b08e1c
+analysis.normed.group.add_circle: Yes mathlib4#4023 084f76e20c88eae536222583331abd9468b08e1c
 analysis.normed.group.add_torsor: Yes mathlib4#3063 832a8ba8f10f11fea99367c469ff802e69a5b8ec
 analysis.normed.group.ball_sphere: Yes mathlib4#2771 3339976e2bcae9f1c81e620836d1eb736e3c4700
 analysis.normed.group.basic: Yes mathlib4#2736 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
@@ -785,7 +785,7 @@ analysis.special_functions.improper_integrals: 'No'
 analysis.special_functions.integrals: 'No'
 analysis.special_functions.japanese_bracket: 'No'
 analysis.special_functions.log.base: 'No'
-analysis.special_functions.log.basic: No mathlib4#4019 2196ab363eb097c008d4497125e0dde23fb36db2
+analysis.special_functions.log.basic: Yes mathlib4#4019 2196ab363eb097c008d4497125e0dde23fb36db2
 analysis.special_functions.log.deriv: 'No'
 analysis.special_functions.log.monotone: 'No'
 analysis.special_functions.non_integrable: 'No'
@@ -2849,7 +2849,7 @@ topology.category.Born: Yes mathlib4#2973 2143571557740bf69d0631339deea0d0e479df
 topology.category.CompHaus.basic: Yes mathlib4#3688 178a32653e369dce2da68dc6b2694e385d484ef1
 topology.category.CompHaus.projective: Yes mathlib4#3715 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 topology.category.Compactum: No mathlib4#3872 f2ce6086713c78a7f880485f7917ea547a215982
-topology.category.Locale: No mathlib4#4011 e8ac6315bcfcbaf2d19a046719c3b553206dac75
+topology.category.Locale: Yes mathlib4#4011 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 topology.category.Profinite.as_limit: Yes mathlib4#3875 d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
 topology.category.Profinite.basic: Yes mathlib4#3705 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.category.Profinite.cofiltered_limit: 'No'

@@ -3050,14 +3050,9 @@ analysis.box_integral.partition.split:
 analysis.box_integral.partition.subbox_induction:
   ported: false
 analysis.box_integral.partition.tagged:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/BoxIntegral/Partition/Tagged.lean
   mathlib4_pr: 3669
-  ported: false
+  ported: true
   source:
     commit: 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
     repo: leanprover-community/mathlib
@@ -3188,16 +3183,9 @@ analysis.complex.phragmen_lindelof:
 analysis.complex.polynomial:
   ported: false
 analysis.complex.re_im_topology:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Complex/ReImTopology.lean
-  mathlib4_pr: 4014
-  ported: false
+  mathlib4_pr: 4013
+  ported: true
   source:
     commit: 468b141b14016d54b479eb7a0fff1e360b7e3cf6
     repo: leanprover-community/mathlib
@@ -3578,14 +3566,9 @@ analysis.normed.group.SemiNormedGroup.completion:
 analysis.normed.group.SemiNormedGroup.kernels:
   ported: false
 analysis.normed.group.add_circle:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Normed/Group/AddCircle.lean
   mathlib4_pr: 4023
-  ported: false
+  ported: true
   source:
     commit: 084f76e20c88eae536222583331abd9468b08e1c
     repo: leanprover-community/mathlib
@@ -3970,14 +3953,9 @@ analysis.special_functions.japanese_bracket:
 analysis.special_functions.log.base:
   ported: false
 analysis.special_functions.log.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Log/Basic.lean
   mathlib4_pr: 4019
-  ported: false
+  ported: true
   source:
     commit: 2196ab363eb097c008d4497125e0dde23fb36db2
     repo: leanprover-community/mathlib
@@ -6650,6 +6628,8 @@ combinatorics.simple_graph.ends.properties:
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.finsubgraph:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   - color: 06e039
@@ -15927,14 +15907,9 @@ topology.category.Compactum:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 topology.category.Locale:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Category/Locale.lean
   mathlib4_pr: 4011
-  ported: false
+  ported: true
   source:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
     repo: leanprover-community/mathlib
