@@ -720,10 +720,10 @@ algebra.direct_sum.module:
     repo: leanprover-community/mathlib
 algebra.direct_sum.ring:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/DirectSum/Ring.lean
   mathlib4_pr: 1968
   ported: false
@@ -1365,10 +1365,10 @@ algebra.homology.image_to_kernel:
     repo: leanprover-community/mathlib
 algebra.homology.opposite:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Homology/Opposite.lean
   mathlib4_pr: 3998
   ported: false
@@ -1377,10 +1377,10 @@ algebra.homology.opposite:
     repo: leanprover-community/mathlib
 algebra.homology.quasi_iso:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Homology/QuasiIso.lean
   mathlib4_pr: 3969
   ported: false
@@ -2874,10 +2874,10 @@ algebraic_topology.extra_degeneracy:
     repo: leanprover-community/mathlib
 algebraic_topology.fundamental_groupoid.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicTopology/FundamentalGroupoid/Basic.lean
   mathlib4_pr: 3955
   ported: false
@@ -5811,10 +5811,10 @@ category_theory.preadditive.eilenberg_moore:
     repo: leanprover-community/mathlib
 category_theory.preadditive.endo_functor:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/EndoFunctor.lean
   mathlib4_pr: 4042
   ported: false
@@ -14556,10 +14556,10 @@ ring_theory.fractional_ideal:
   ported: false
 ring_theory.free_comm_ring:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/FreeCommRing.lean
   mathlib4_pr: 3994
   ported: false
@@ -14954,8 +14954,8 @@ ring_theory.polynomial.pochhammer:
     repo: leanprover-community/mathlib
 ring_theory.polynomial.quotient:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Polynomial/Quotient.lean
@@ -16623,10 +16623,10 @@ topology.metric_space.metrizable_uniformity:
   ported: false
 topology.metric_space.partition_of_unity:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/MetricSpace/PartitionOfUnity.lean
   mathlib4_pr: 3883
   ported: false
