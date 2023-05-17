@@ -1365,10 +1365,10 @@ algebra.homology.opposite:
     repo: leanprover-community/mathlib
 algebra.homology.quasi_iso:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   - color: acff3f
     name: easy
   mathlib4_file: Mathlib/Algebra/Homology/QuasiIso.lean
@@ -3527,7 +3527,12 @@ analysis.normed.field.unit_ball:
     commit: 3339976e2bcae9f1c81e620836d1eb736e3c4700
     repo: leanprover-community/mathlib
 analysis.normed.group.SemiNormedGroup:
+  mathlib4_file: Mathlib/Analysis/Normed/Group/SemiNormedGroup.lean
+  mathlib4_pr: 4047
   ported: false
+  source:
+    commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
+    repo: leanprover-community/mathlib
 analysis.normed.group.SemiNormedGroup.completion:
   ported: false
 analysis.normed.group.SemiNormedGroup.kernels:
@@ -3791,6 +3796,8 @@ analysis.normed_space.operator_norm:
   labels:
   - color: ffee44
     name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/NormedSpace/OperatorNorm.lean
   mathlib4_pr: 3903
   ported: false
@@ -3883,8 +3890,6 @@ analysis.special_functions.complex.arg:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Complex/Arg.lean
   mathlib4_pr: 4041
   ported: false
@@ -4005,8 +4010,6 @@ analysis.special_functions.trigonometric.inverse:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Inverse.lean
   mathlib4_pr: 4041
   ported: false
@@ -6605,8 +6608,6 @@ combinatorics.simple_graph.ends.properties:
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.finsubgraph:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   - color: 06e039
