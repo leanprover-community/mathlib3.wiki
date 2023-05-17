@@ -680,17 +680,7 @@ algebra.cubic_discriminant:
 algebra.direct_limit:
   ported: false
 algebra.direct_sum.algebra:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Algebra/DirectSum/Algebra.lean
-  mathlib4_pr: 4049
   ported: false
-  source:
-    commit: e5ba338e9ae4e7feae5027fd5198850971f0fa6a
-    repo: leanprover-community/mathlib
 algebra.direct_sum.basic:
   mathlib4_file: Mathlib/Algebra/DirectSum/Basic.lean
   mathlib4_pr: 1923
