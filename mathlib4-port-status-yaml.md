@@ -3817,7 +3817,17 @@ analysis.normed_space.int:
     commit: 5cc2dfdd3e92f340411acea4427d701dc7ed26f8
     repo: leanprover-community/mathlib
 analysis.normed_space.is_R_or_C:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/NormedSpace/IsROrC.lean
+  mathlib4_pr: 4055
   ported: false
+  source:
+    commit: 3f655f5297b030a87d641ad4e825af8d9679eb0b
+    repo: leanprover-community/mathlib
 analysis.normed_space.linear_isometry:
   mathlib4_file: Mathlib/Analysis/NormedSpace/LinearIsometry.lean
   mathlib4_pr: 3289
