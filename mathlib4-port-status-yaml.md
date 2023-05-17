@@ -3025,7 +3025,17 @@ analysis.box_integral.divergence_theorem:
 analysis.box_integral.integrability:
   ported: false
 analysis.box_integral.partition.additive:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/BoxIntegral/Partition/Additive.lean
+  mathlib4_pr: 4054
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 analysis.box_integral.partition.basic:
   mathlib4_file: Mathlib/Analysis/BoxIntegral/Partition/Basic.lean
   mathlib4_pr: 3438
