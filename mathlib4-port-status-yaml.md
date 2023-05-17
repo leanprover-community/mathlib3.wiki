@@ -1364,16 +1364,9 @@ algebra.homology.opposite:
     commit: 8c75ef3517d4106e89fe524e6281d0b0545f47fc
     repo: leanprover-community/mathlib
 algebra.homology.quasi_iso:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  - color: acff3f
-    name: easy
   mathlib4_file: Mathlib/Algebra/Homology/QuasiIso.lean
   mathlib4_pr: 3969
-  ported: false
+  ported: true
   source:
     commit: 956af7c76589f444f2e1313911bad16366ea476d
     repo: leanprover-community/mathlib
@@ -6610,14 +6603,9 @@ combinatorics.simple_graph.ends.properties:
     commit: db53863fb135228820ee0b08e8dce9349a3d911b
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.finsubgraph:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Finsubgraph.lean
   mathlib4_pr: 4010
-  ported: false
+  ported: true
   source:
     commit: c6ef6387ede9983aee397d442974e61f89dfd87b
     repo: leanprover-community/mathlib

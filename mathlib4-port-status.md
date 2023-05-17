@@ -256,7 +256,7 @@ algebra.homology.homotopy: Yes mathlib4#3524 618ea3d5c99240cd7000d8376924906a148
 algebra.homology.homotopy_category: Yes mathlib4#3602 13ff898b0eee75d3cc75d1c06a491720eaaf911d
 algebra.homology.image_to_kernel: Yes mathlib4#3459 618ea3d5c99240cd7000d8376924906a148bf9ff
 algebra.homology.opposite: Yes mathlib4#3998 8c75ef3517d4106e89fe524e6281d0b0545f47fc
-algebra.homology.quasi_iso: No mathlib4#3969 956af7c76589f444f2e1313911bad16366ea476d
+algebra.homology.quasi_iso: Yes mathlib4#3969 956af7c76589f444f2e1313911bad16366ea476d
 algebra.homology.short_exact.abelian: Yes mathlib4#3940 356447fe00e75e54777321045cdff7c9ea212e60
 algebra.homology.short_exact.preadditive: Yes mathlib4#3611 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
 algebra.homology.single: Yes mathlib4#3495 324a7502510e835cdbd3de1519b6c66b51fb2467
@@ -1219,7 +1219,7 @@ combinatorics.simple_graph.degree_sum: Yes mathlib4#2895 90659cbe25e59ec302e2fb9
 combinatorics.simple_graph.density: Yes mathlib4#2492 a4ec43f53b0bd44c697bcc3f5a62edd56f269ef1
 combinatorics.simple_graph.ends.defs: Yes mathlib4#4002 b99e2d58a5e6861833fa8de11e51a81144258db4
 combinatorics.simple_graph.ends.properties: Yes mathlib4#4034 db53863fb135228820ee0b08e8dce9349a3d911b
-combinatorics.simple_graph.finsubgraph: No mathlib4#4010 c6ef6387ede9983aee397d442974e61f89dfd87b
+combinatorics.simple_graph.finsubgraph: Yes mathlib4#4010 c6ef6387ede9983aee397d442974e61f89dfd87b
 combinatorics.simple_graph.hasse: Yes mathlib4#2582 8a38a697305292b37a61650e2c3bd3502d98c805
 combinatorics.simple_graph.inc_matrix: Yes mathlib4#3274 bb168510ef455e9280a152e7f31673cabd3d7496
 combinatorics.simple_graph.matching: Yes mathlib4#3071 138448ae98f529ef34eeb61114191975ee2ca508
