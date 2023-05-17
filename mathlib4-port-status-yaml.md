@@ -3018,10 +3018,10 @@ analysis.box_integral.partition.split:
     repo: leanprover-community/mathlib
 analysis.box_integral.partition.subbox_induction:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/BoxIntegral/Partition/SubboxInduction.lean
   mathlib4_pr: 4045
   ported: false
