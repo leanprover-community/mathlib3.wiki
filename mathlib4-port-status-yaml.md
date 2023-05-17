@@ -3893,7 +3893,17 @@ analysis.special_functions.bernstein:
 analysis.special_functions.compare_exp:
   ported: false
 analysis.special_functions.complex.arg:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Complex/Arg.lean
+  mathlib4_pr: 4041
   ported: false
+  source:
+    commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
+    repo: leanprover-community/mathlib
 analysis.special_functions.complex.circle:
   ported: false
 analysis.special_functions.complex.log:
@@ -3967,14 +3977,12 @@ analysis.special_functions.stirling:
   ported: false
 analysis.special_functions.trigonometric.angle:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Angle.lean
-  mathlib4_pr: 4040
+  mathlib4_pr: 4041
   ported: false
   source:
     commit: 213b0cff7bc5ab6696ee07cceec80829ce42efec
@@ -3985,14 +3993,12 @@ analysis.special_functions.trigonometric.arctan_deriv:
   ported: false
 analysis.special_functions.trigonometric.basic:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean
-  mathlib4_pr: 4040
+  mathlib4_pr: 4041
   ported: false
   source:
     commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
@@ -4016,14 +4022,12 @@ analysis.special_functions.trigonometric.euler_sine_prod:
   ported: false
 analysis.special_functions.trigonometric.inverse:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Inverse.lean
-  mathlib4_pr: 4037
+  mathlib4_pr: 4041
   ported: false
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982

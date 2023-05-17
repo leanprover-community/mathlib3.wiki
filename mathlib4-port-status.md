@@ -770,7 +770,7 @@ analysis.seminorm: Yes mathlib4#3484 09079525fd01b3dda35e96adaa08d2f943e1648c
 analysis.special_functions.arsinh: 'No'
 analysis.special_functions.bernstein: 'No'
 analysis.special_functions.compare_exp: 'No'
-analysis.special_functions.complex.arg: 'No'
+analysis.special_functions.complex.arg: No mathlib4#4041 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.special_functions.complex.circle: 'No'
 analysis.special_functions.complex.log: 'No'
 analysis.special_functions.complex.log_deriv: 'No'
@@ -799,17 +799,17 @@ analysis.special_functions.pow.nnreal: 'No'
 analysis.special_functions.pow.real: 'No'
 analysis.special_functions.sqrt: 'No'
 analysis.special_functions.stirling: 'No'
-analysis.special_functions.trigonometric.angle: No mathlib4#4040 213b0cff7bc5ab6696ee07cceec80829ce42efec
+analysis.special_functions.trigonometric.angle: No mathlib4#4041 213b0cff7bc5ab6696ee07cceec80829ce42efec
 analysis.special_functions.trigonometric.arctan: 'No'
 analysis.special_functions.trigonometric.arctan_deriv: 'No'
-analysis.special_functions.trigonometric.basic: No mathlib4#4040 2c1d8ca2812b64f88992a5294ea3dba144755cd1
+analysis.special_functions.trigonometric.basic: No mathlib4#4041 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.special_functions.trigonometric.bounds: 'No'
 analysis.special_functions.trigonometric.chebyshev: Yes mathlib4#3764 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.special_functions.trigonometric.complex: 'No'
 analysis.special_functions.trigonometric.complex_deriv: 'No'
 analysis.special_functions.trigonometric.deriv: 'No'
 analysis.special_functions.trigonometric.euler_sine_prod: 'No'
-analysis.special_functions.trigonometric.inverse: No mathlib4#4037 f2ce6086713c78a7f880485f7917ea547a215982
+analysis.special_functions.trigonometric.inverse: No mathlib4#4041 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.special_functions.trigonometric.inverse_deriv: 'No'
 analysis.special_functions.trigonometric.series: 'No'
 analysis.specific_limits.basic: Yes mathlib4#3242 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
