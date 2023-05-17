@@ -2868,7 +2868,17 @@ algebraic_topology.fundamental_groupoid.basic:
     commit: 3d7987cda72abc473c7cdbbb075170e9ac620042
     repo: leanprover-community/mathlib
 algebraic_topology.fundamental_groupoid.fundamental_group:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/AlgebraicTopology/FundamentalGroupoid/FundamentalGroup.lean
+  mathlib4_pr: 4051
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 algebraic_topology.fundamental_groupoid.induced_maps:
   ported: false
 algebraic_topology.fundamental_groupoid.product:
@@ -12252,8 +12262,6 @@ linear_algebra.trace:
   ported: false
 linear_algebra.unitary_group:
   labels:
-  - color: cc317c
-    name: help-wanted
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -16129,8 +16137,6 @@ topology.fiber_bundle.constructions:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/FiberBundle/Constructions.lean
   mathlib4_pr: 3145
   ported: false
