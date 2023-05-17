@@ -14949,8 +14949,8 @@ ring_theory.polynomial.pochhammer:
     repo: leanprover-community/mathlib
 ring_theory.polynomial.quotient:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Polynomial/Quotient.lean
