@@ -1364,9 +1364,16 @@ algebra.homology.image_to_kernel:
     commit: 618ea3d5c99240cd7000d8376924906a148bf9ff
     repo: leanprover-community/mathlib
 algebra.homology.opposite:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Homology/Opposite.lean
+  mathlib4_pr: 3998
+  ported: true
+  source:
+    commit: 8c75ef3517d4106e89fe524e6281d0b0545f47fc
+    repo: leanprover-community/mathlib
 algebra.homology.quasi_iso:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   - color: 06e039
@@ -3979,16 +3986,9 @@ analysis.special_functions.trigonometric.arctan:
 analysis.special_functions.trigonometric.arctan_deriv:
   ported: false
 analysis.special_functions.trigonometric.basic:
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean
-  mathlib4_pr: 4041
-  ported: false
+  mathlib4_pr: 4015
+  ported: true
   source:
     commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
     repo: leanprover-community/mathlib
@@ -5795,7 +5795,12 @@ category_theory.preadditive.eilenberg_moore:
     commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
     repo: leanprover-community/mathlib
 category_theory.preadditive.endo_functor:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Preadditive/EndoFunctor.lean
+  mathlib4_pr: 4042
+  ported: true
+  source:
+    commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
+    repo: leanprover-community/mathlib
 category_theory.preadditive.functor_category:
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/FunctorCategory.lean
   mathlib4_pr: 2746
@@ -14530,7 +14535,12 @@ ring_theory.flat:
 ring_theory.fractional_ideal:
   ported: false
 ring_theory.free_comm_ring:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/FreeCommRing.lean
+  mathlib4_pr: 3994
+  ported: true
+  source:
+    commit: 62c0a4ef1441edb463095ea02a06e87f3dfe135c
+    repo: leanprover-community/mathlib
 ring_theory.free_ring:
   mathlib4_file: Mathlib/RingTheory/FreeRing.lean
   mathlib4_pr: 2885
