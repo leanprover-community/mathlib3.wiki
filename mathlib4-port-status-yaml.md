@@ -719,14 +719,9 @@ algebra.direct_sum.module:
     commit: 6623e6af705e97002a9054c1c05a980180276fc1
     repo: leanprover-community/mathlib
 algebra.direct_sum.ring:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/DirectSum/Ring.lean
   mathlib4_pr: 1968
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
@@ -2870,14 +2865,9 @@ algebraic_topology.extra_degeneracy:
     commit: 324a7502510e835cdbd3de1519b6c66b51fb2467
     repo: leanprover-community/mathlib
 algebraic_topology.fundamental_groupoid.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicTopology/FundamentalGroupoid/Basic.lean
   mathlib4_pr: 3955
-  ported: false
+  ported: true
   source:
     commit: 3d7987cda72abc473c7cdbbb075170e9ac620042
     repo: leanprover-community/mathlib
@@ -16597,14 +16587,9 @@ topology.metric_space.metrizable:
 topology.metric_space.metrizable_uniformity:
   ported: false
 topology.metric_space.partition_of_unity:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/MetricSpace/PartitionOfUnity.lean
   mathlib4_pr: 3883
-  ported: false
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib

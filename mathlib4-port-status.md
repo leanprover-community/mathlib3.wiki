@@ -162,7 +162,7 @@ algebra.direct_sum.decomposition: No mathlib4#3001 4e861f25ba5ceef42ba0712d8ffeb
 algebra.direct_sum.finsupp: Yes mathlib4#2995 aca0874a9ce95510752f4075f80f273172e9b177
 algebra.direct_sum.internal: 'No'
 algebra.direct_sum.module: Yes mathlib4#2596 6623e6af705e97002a9054c1c05a980180276fc1
-algebra.direct_sum.ring: No mathlib4#1968 70fd9563a21e7b963887c9360bd29b2393e6225a
+algebra.direct_sum.ring: Yes mathlib4#1968 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.divisibility.basic: Yes mathlib4#833 e8638a0fcaf73e4500469f368ef9494e495099b3
 algebra.divisibility.units: Yes mathlib4#848 e574b1a4e891376b0ef974b926da39e05da12a06
 algebra.dual_number: Yes mathlib4#2987 b8d2eaa69d69ce8f03179a5cda774fc0cde984e4
@@ -513,7 +513,7 @@ algebraic_topology.dold_kan.p_infty: Yes mathlib4#3539 31019c2504b17f85af7e05775
 algebraic_topology.dold_kan.projections: Yes mathlib4#3536 ed98c07faf6d9de3e52771d5b00394c4294ccb4d
 algebraic_topology.dold_kan.split_simplicial_object: Yes mathlib4#3563 31019c2504b17f85af7e0577585fad996935a317
 algebraic_topology.extra_degeneracy: Yes mathlib4#3729 324a7502510e835cdbd3de1519b6c66b51fb2467
-algebraic_topology.fundamental_groupoid.basic: No mathlib4#3955 3d7987cda72abc473c7cdbbb075170e9ac620042
+algebraic_topology.fundamental_groupoid.basic: Yes mathlib4#3955 3d7987cda72abc473c7cdbbb075170e9ac620042
 algebraic_topology.fundamental_groupoid.fundamental_group: 'No'
 algebraic_topology.fundamental_groupoid.induced_maps: 'No'
 algebraic_topology.fundamental_groupoid.product: 'No'
@@ -2955,7 +2955,7 @@ topology.metric_space.lipschitz: Yes mathlib4#2634 f2ce6086713c78a7f880485f7917e
 topology.metric_space.metric_separated: Yes mathlib4#2608 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
 topology.metric_space.metrizable: 'No'
 topology.metric_space.metrizable_uniformity: 'No'
-topology.metric_space.partition_of_unity: No mathlib4#3883 f2ce6086713c78a7f880485f7917ea547a215982
+topology.metric_space.partition_of_unity: Yes mathlib4#3883 f2ce6086713c78a7f880485f7917ea547a215982
 topology.metric_space.pi_nat: Yes mathlib4#3344 49b7f94aab3a3bdca1f9f34c5d818afb253b3993
 topology.metric_space.polish: Yes mathlib4#3357 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.metric_space.shrinking_lemma: Yes mathlib4#2629 f2ce6086713c78a7f880485f7917ea547a215982
