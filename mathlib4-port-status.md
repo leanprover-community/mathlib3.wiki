@@ -965,7 +965,7 @@ category_theory.limits.constructions.limits_of_products_and_equalizers: Yes math
   c3019c79074b0619edb4b27553a91b2e82242395
 category_theory.limits.constructions.over.connected: Yes mathlib4#2831 d6814c584384ddf2825ff038e868451a7c956f31
 category_theory.limits.constructions.over.default: No do not port default files
-category_theory.limits.constructions.over.products: No mathlib4#4046 ac3ae212f394f508df43e37aa093722fa9b65d31
+category_theory.limits.constructions.over.products: Yes mathlib4#4046 ac3ae212f394f508df43e37aa093722fa9b65d31
 category_theory.limits.constructions.pullbacks: Yes mathlib4#2658 cd7a8a184d7c5635e30083eabc4baf5589c30b7a
 category_theory.limits.constructions.weakly_initial: Yes mathlib4#3627 239d882c4fb58361ee8b3b39fb2091320edef10a
 category_theory.limits.constructions.zero_objects: Yes mathlib4#2823 52a270e2ea4e342c2587c106f8be904524214a4b
@@ -2708,7 +2708,7 @@ ring_theory.subring.basic: Yes mathlib4#1945 feb99064803fd3108e37c18b0f77d0a8344
 ring_theory.subring.pointwise: Yes mathlib4#2212 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 ring_theory.subsemiring.basic: Yes mathlib4#1862 feb99064803fd3108e37c18b0f77d0a8344677a3
 ring_theory.subsemiring.pointwise: Yes mathlib4#1983 59694bd07f0a39c5beccba34bd9f413a160782bf
-ring_theory.tensor_product: No mathlib4#4004 c4926d76bb9c5a4a62ed2f03d998081786132105
+ring_theory.tensor_product: Yes mathlib4#4004 c4926d76bb9c5a4a62ed2f03d998081786132105
 ring_theory.trace: 'No'
 ring_theory.unique_factorization_domain: Yes mathlib4#3003 570e9f4877079b3a923135b3027ac3be8695ab8c
 ring_theory.valuation.basic: Yes mathlib4#2846 2196ab363eb097c008d4497125e0dde23fb36db2
@@ -2797,7 +2797,7 @@ topology.algebra.localization: Yes mathlib4#2802 9a59dcb7a2d06bf55da57b903016921
 topology.algebra.module.basic: Yes mathlib4#2983 f430769b562e0cedef59ee1ed968d67e0e0c86ba
 topology.algebra.module.character_space: 'No'
 topology.algebra.module.determinant: Yes mathlib4#3766 4b262b8463002087e407be07080b91d213361e64
-topology.algebra.module.finite_dimension: No mathlib4#3796 9425b6f8220e53b059f5a4904786c3c4b50fc057
+topology.algebra.module.finite_dimension: Yes mathlib4#3796 9425b6f8220e53b059f5a4904786c3c4b50fc057
 topology.algebra.module.linear_pmap: Yes mathlib4#3297 f2ce6086713c78a7f880485f7917ea547a215982
 topology.algebra.module.locally_convex: No mathlib4#3637 f2ce6086713c78a7f880485f7917ea547a215982
 topology.algebra.module.multilinear: Yes mathlib4#3348 284fdd2962e67d2932fa3a79ce19fcf92d38e228

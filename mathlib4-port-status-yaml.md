@@ -5015,14 +5015,9 @@ category_theory.limits.constructions.over.default:
     should_port: false
   ported: false
 category_theory.limits.constructions.over.products:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/Over/Products.lean
   mathlib4_pr: 4046
-  ported: false
+  ported: true
   source:
     commit: ac3ae212f394f508df43e37aa093722fa9b65d31
     repo: leanprover-community/mathlib
@@ -15070,14 +15065,9 @@ ring_theory.subsemiring.pointwise:
     commit: 59694bd07f0a39c5beccba34bd9f413a160782bf
     repo: leanprover-community/mathlib
 ring_theory.tensor_product:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/TensorProduct.lean
   mathlib4_pr: 4004
-  ported: false
+  ported: true
   source:
     commit: c4926d76bb9c5a4a62ed2f03d998081786132105
     repo: leanprover-community/mathlib
@@ -15522,14 +15512,9 @@ topology.algebra.module.determinant:
     commit: 4b262b8463002087e407be07080b91d213361e64
     repo: leanprover-community/mathlib
 topology.algebra.module.finite_dimension:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Algebra/Module/FiniteDimension.lean
   mathlib4_pr: 3796
-  ported: false
+  ported: true
   source:
     commit: 9425b6f8220e53b059f5a4904786c3c4b50fc057
     repo: leanprover-community/mathlib
