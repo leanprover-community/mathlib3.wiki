@@ -5025,10 +5025,10 @@ category_theory.limits.constructions.over.default:
   ported: false
 category_theory.limits.constructions.over.products:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/Over/Products.lean
   mathlib4_pr: 4046
   ported: false
@@ -12119,17 +12119,7 @@ linear_algebra.multilinear.basis:
     commit: ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
     repo: leanprover-community/mathlib
 linear_algebra.multilinear.finite_dimensional:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/LinearAlgebra/Multilinear/FiniteDimensional.lean
-  mathlib4_pr: 3822
   ported: false
-  source:
-    commit: ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
-    repo: leanprover-community/mathlib
 linear_algebra.multilinear.tensor_product:
   mathlib4_file: Mathlib/LinearAlgebra/Multilinear/TensorProduct.lean
   mathlib4_pr: 3328
@@ -14943,17 +14933,7 @@ ring_theory.polynomial.pochhammer:
     commit: 53b216bcc1146df1c4a0a86877890ea9f1f01589
     repo: leanprover-community/mathlib
 ring_theory.polynomial.quotient:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/RingTheory/Polynomial/Quotient.lean
-  mathlib4_pr: 3932
   ported: false
-  source:
-    commit: 61d8b8248633da198afea97ae7a90ee63bdf8c1c
-    repo: leanprover-community/mathlib
 ring_theory.polynomial.rational_root:
   ported: false
 ring_theory.polynomial.scale_roots:
@@ -15078,10 +15058,10 @@ ring_theory.subsemiring.pointwise:
     repo: leanprover-community/mathlib
 ring_theory.tensor_product:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/TensorProduct.lean
   mathlib4_pr: 4004
   ported: false

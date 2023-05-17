@@ -2104,7 +2104,7 @@ linear_algebra.matrix.transvection: Yes mathlib4#3700 0e2aab2b0d521f060f62a14d2c
 linear_algebra.matrix.zpow: Yes mathlib4#3671 03fda9112aa6708947da13944a19310684bfdfcb
 linear_algebra.multilinear.basic: Yes mathlib4#2450 ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
 linear_algebra.multilinear.basis: Yes mathlib4#3330 ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
-linear_algebra.multilinear.finite_dimensional: No mathlib4#3822 ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
+linear_algebra.multilinear.finite_dimensional: 'No'
 linear_algebra.multilinear.tensor_product: Yes mathlib4#3328 ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
 linear_algebra.orientation: Yes mathlib4#3777 ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
 linear_algebra.pi: Yes mathlib4#2250 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
@@ -2681,7 +2681,7 @@ ring_theory.polynomial.hermite.basic: No mathlib4#3967 066ecdb4834c7a4693e0f0e51
 ring_theory.polynomial.hermite.gaussian: 'No'
 ring_theory.polynomial.opposites: Yes mathlib4#2868 63417e01fbc711beaf25fa73b6edb395c0cfddd0
 ring_theory.polynomial.pochhammer: Yes mathlib4#2733 53b216bcc1146df1c4a0a86877890ea9f1f01589
-ring_theory.polynomial.quotient: No mathlib4#3932 61d8b8248633da198afea97ae7a90ee63bdf8c1c
+ring_theory.polynomial.quotient: 'No'
 ring_theory.polynomial.rational_root: 'No'
 ring_theory.polynomial.scale_roots: Yes mathlib4#2841 40ac1b258344e0c2b4568dc37bfad937ec35a727
 ring_theory.polynomial.selmer: 'No'
