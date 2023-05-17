@@ -3085,6 +3085,8 @@ analysis.calculus.extend_deriv:
 analysis.calculus.fderiv.add:
   ported: false
 analysis.calculus.fderiv.basic:
+  comment:
+    message: Please do not port without pinging @urkud
   ported: false
 analysis.calculus.fderiv.bilinear:
   ported: false

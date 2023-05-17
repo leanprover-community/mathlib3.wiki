@@ -565,7 +565,7 @@ analysis.calculus.diff_cont_on_cl: 'No'
 analysis.calculus.dslope: 'No'
 analysis.calculus.extend_deriv: 'No'
 analysis.calculus.fderiv.add: 'No'
-analysis.calculus.fderiv.basic: 'No'
+analysis.calculus.fderiv.basic: No Please do not port without pinging @urkud
 analysis.calculus.fderiv.bilinear: 'No'
 analysis.calculus.fderiv.comp: 'No'
 analysis.calculus.fderiv.equiv: 'No'
