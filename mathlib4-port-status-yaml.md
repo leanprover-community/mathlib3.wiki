@@ -13142,12 +13142,10 @@ number_theory.legendre_symbol.jacobi_symbol:
   ported: false
 number_theory.legendre_symbol.mul_character:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/MulCharacter.lean
   mathlib4_pr: 2994
   ported: false
