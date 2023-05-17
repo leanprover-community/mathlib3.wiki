@@ -678,7 +678,17 @@ algebra.cubic_discriminant:
     commit: 930133160e24036d5242039fe4972407cd4f1222
     repo: leanprover-community/mathlib
 algebra.direct_limit:
+  labels:
+  - color: c5c5c5
+    name: please-adopt
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/DirectLimit.lean
+  mathlib4_pr: 4052
   ported: false
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 algebra.direct_sum.algebra:
   mathlib4_file: Mathlib/Algebra/DirectSum/Algebra.lean
   mathlib4_pr: 4049
@@ -2869,8 +2879,8 @@ algebraic_topology.fundamental_groupoid.basic:
     repo: leanprover-community/mathlib
 algebraic_topology.fundamental_groupoid.fundamental_group:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicTopology/FundamentalGroupoid/FundamentalGroup.lean
