@@ -1369,8 +1369,8 @@ algebra.homology.quasi_iso:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
+  - color: acff3f
+    name: easy
   mathlib4_file: Mathlib/Algebra/Homology/QuasiIso.lean
   mathlib4_pr: 3969
   ported: false
@@ -14256,6 +14256,8 @@ probability.integration:
 probability.kernel.basic:
   ported: false
 probability.kernel.composition:
+  ported: false
+probability.kernel.cond_cdf:
   ported: false
 probability.kernel.invariance:
   ported: false
