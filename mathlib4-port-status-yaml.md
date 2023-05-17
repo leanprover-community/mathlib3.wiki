@@ -3826,7 +3826,12 @@ analysis.normed_space.mazur_ulam:
 analysis.normed_space.multilinear:
   ported: false
 analysis.normed_space.operator_norm:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/OperatorNorm.lean
+  mathlib4_pr: 3903
+  ported: true
+  source:
+    commit: 91862a6001a8b6ae3f261cdd8eea42f6ac596886
+    repo: leanprover-community/mathlib
 analysis.normed_space.pi_Lp:
   ported: false
 analysis.normed_space.pointwise:
