@@ -8654,12 +8654,8 @@ data.mv_polynomial.basic:
   mathlib4_pr: 2861
   mathlib4_sync_prs:
   - labels:
-    - color: cc317c
-      name: help-wanted
-    - color: e899cd
-      name: WIP
-    - color: f9d0c4
-      name: awaiting-author
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 4007
@@ -8686,12 +8682,8 @@ data.mv_polynomial.comm_ring:
   mathlib4_pr: 2971
   mathlib4_sync_prs:
   - labels:
-    - color: cc317c
-      name: help-wanted
-    - color: e899cd
-      name: WIP
-    - color: f9d0c4
-      name: awaiting-author
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 4007
@@ -8720,12 +8712,8 @@ data.mv_polynomial.equiv:
   mathlib4_pr: 2997
   mathlib4_sync_prs:
   - labels:
-    - color: cc317c
-      name: help-wanted
-    - color: e899cd
-      name: WIP
-    - color: f9d0c4
-      name: awaiting-author
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 4007
@@ -8759,12 +8747,8 @@ data.mv_polynomial.monad:
   mathlib4_pr: 2887
   mathlib4_sync_prs:
   - labels:
-    - color: cc317c
-      name: help-wanted
-    - color: e899cd
-      name: WIP
-    - color: f9d0c4
-      name: awaiting-author
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 4007
@@ -8786,12 +8770,8 @@ data.mv_polynomial.rename:
   mathlib4_pr: 2886
   mathlib4_sync_prs:
   - labels:
-    - color: cc317c
-      name: help-wanted
-    - color: e899cd
-      name: WIP
-    - color: f9d0c4
-      name: awaiting-author
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 4007
@@ -8804,12 +8784,8 @@ data.mv_polynomial.supported:
   mathlib4_pr: 2972
   mathlib4_sync_prs:
   - labels:
-    - color: cc317c
-      name: help-wanted
-    - color: e899cd
-      name: WIP
-    - color: f9d0c4
-      name: awaiting-author
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 4007
@@ -8822,12 +8798,8 @@ data.mv_polynomial.variables:
   mathlib4_pr: 2961
   mathlib4_sync_prs:
   - labels:
-    - color: cc317c
-      name: help-wanted
-    - color: e899cd
-      name: WIP
-    - color: f9d0c4
-      name: awaiting-author
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 4007
@@ -14761,12 +14733,8 @@ ring_theory.mv_polynomial.basic:
   mathlib4_pr: 3329
   mathlib4_sync_prs:
   - labels:
-    - color: cc317c
-      name: help-wanted
-    - color: e899cd
-      name: WIP
-    - color: f9d0c4
-      name: awaiting-author
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 4007
@@ -14788,12 +14756,8 @@ ring_theory.mv_polynomial.symmetric:
   mathlib4_pr: 2981
   mathlib4_sync_prs:
   - labels:
-    - color: cc317c
-      name: help-wanted
-    - color: e899cd
-      name: WIP
-    - color: f9d0c4
-      name: awaiting-author
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 4007
@@ -14813,12 +14777,8 @@ ring_theory.mv_polynomial.weighted_homogeneous:
   mathlib4_pr: 3192
   mathlib4_sync_prs:
   - labels:
-    - color: cc317c
-      name: help-wanted
-    - color: e899cd
-      name: WIP
-    - color: f9d0c4
-      name: awaiting-author
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 4007
