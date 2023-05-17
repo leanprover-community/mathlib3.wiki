@@ -3527,6 +3527,9 @@ analysis.normed.field.unit_ball:
     commit: 3339976e2bcae9f1c81e620836d1eb736e3c4700
     repo: leanprover-community/mathlib
 analysis.normed.group.SemiNormedGroup:
+  labels:
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Normed/Group/SemiNormedGroup.lean
   mathlib4_pr: 4047
   ported: false
