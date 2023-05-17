@@ -3968,7 +3968,19 @@ analysis.special_functions.sqrt:
 analysis.special_functions.stirling:
   ported: false
 analysis.special_functions.trigonometric.angle:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Angle.lean
+  mathlib4_pr: 4040
   ported: false
+  source:
+    commit: 213b0cff7bc5ab6696ee07cceec80829ce42efec
+    repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.arctan:
   ported: false
 analysis.special_functions.trigonometric.arctan_deriv:
@@ -3982,7 +3994,7 @@ analysis.special_functions.trigonometric.basic:
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean
-  mathlib4_pr: 4037
+  mathlib4_pr: 4040
   ported: false
   source:
     commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
