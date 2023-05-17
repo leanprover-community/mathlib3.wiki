@@ -4977,7 +4977,17 @@ category_theory.limits.constructions.over.default:
     should_port: false
   ported: false
 category_theory.limits.constructions.over.products:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/Over/Products.lean
+  mathlib4_pr: 4046
   ported: false
+  source:
+    commit: ac3ae212f394f508df43e37aa093722fa9b65d31
+    repo: leanprover-community/mathlib
 category_theory.limits.constructions.pullbacks:
   mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/Pullbacks.lean
   mathlib4_pr: 2658
@@ -6596,14 +6606,9 @@ combinatorics.simple_graph.ends.defs:
     commit: b99e2d58a5e6861833fa8de11e51a81144258db4
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.ends.properties:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Ends/Properties.lean
   mathlib4_pr: 4034
-  ported: false
+  ported: true
   source:
     commit: db53863fb135228820ee0b08e8dce9349a3d911b
     repo: leanprover-community/mathlib

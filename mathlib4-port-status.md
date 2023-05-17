@@ -965,7 +965,7 @@ category_theory.limits.constructions.limits_of_products_and_equalizers: Yes math
   c3019c79074b0619edb4b27553a91b2e82242395
 category_theory.limits.constructions.over.connected: Yes mathlib4#2831 d6814c584384ddf2825ff038e868451a7c956f31
 category_theory.limits.constructions.over.default: No do not port default files
-category_theory.limits.constructions.over.products: 'No'
+category_theory.limits.constructions.over.products: No mathlib4#4046 ac3ae212f394f508df43e37aa093722fa9b65d31
 category_theory.limits.constructions.pullbacks: Yes mathlib4#2658 cd7a8a184d7c5635e30083eabc4baf5589c30b7a
 category_theory.limits.constructions.weakly_initial: Yes mathlib4#3627 239d882c4fb58361ee8b3b39fb2091320edef10a
 category_theory.limits.constructions.zero_objects: Yes mathlib4#2823 52a270e2ea4e342c2587c106f8be904524214a4b
@@ -1218,7 +1218,7 @@ combinatorics.simple_graph.connectivity: Yes mathlib4#2514 b99e2d58a5e6861833fa8
 combinatorics.simple_graph.degree_sum: Yes mathlib4#2895 90659cbe25e59ec302e2fb92b00e9732160cc620
 combinatorics.simple_graph.density: Yes mathlib4#2492 a4ec43f53b0bd44c697bcc3f5a62edd56f269ef1
 combinatorics.simple_graph.ends.defs: Yes mathlib4#4002 b99e2d58a5e6861833fa8de11e51a81144258db4
-combinatorics.simple_graph.ends.properties: No mathlib4#4034 db53863fb135228820ee0b08e8dce9349a3d911b
+combinatorics.simple_graph.ends.properties: Yes mathlib4#4034 db53863fb135228820ee0b08e8dce9349a3d911b
 combinatorics.simple_graph.finsubgraph: No mathlib4#4010 c6ef6387ede9983aee397d442974e61f89dfd87b
 combinatorics.simple_graph.hasse: Yes mathlib4#2582 8a38a697305292b37a61650e2c3bd3502d98c805
 combinatorics.simple_graph.inc_matrix: Yes mathlib4#3274 bb168510ef455e9280a152e7f31673cabd3d7496
