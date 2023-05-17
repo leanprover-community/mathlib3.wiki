@@ -595,7 +595,7 @@ analysis.complex.abs_max: 'No'
 analysis.complex.arg: 'No'
 analysis.complex.basic: Yes mathlib4#3930 3f655f5297b030a87d641ad4e825af8d9679eb0b
 analysis.complex.cauchy_integral: 'No'
-analysis.complex.circle: 'No'
+analysis.complex.circle: Yes mathlib4#4014 ad3dfaca9ea2465198bcf58aa114401c324e29d1
 analysis.complex.conformal: 'No'
 analysis.complex.isometry: 'No'
 analysis.complex.liouville: 'No'
