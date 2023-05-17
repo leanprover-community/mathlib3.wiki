@@ -4982,8 +4982,6 @@ category_theory.limits.constructions.over.products:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/Over/Products.lean
   mathlib4_pr: 4046
   ported: false
@@ -9168,8 +9166,8 @@ data.nat.prime_norm_num:
   comment:
     message: meta code, do not port directly, instead rewrite the tactic
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 33DBEC
     name: meta
   mathlib4_file: Mathlib/Tactic/NormNum/Prime.lean
@@ -12564,8 +12562,6 @@ measure_theory.constructions.borel_space.basic:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Constructions/BorelSpace/Basic.lean
   mathlib4_pr: 4043
   ported: false
@@ -12669,8 +12665,6 @@ measure_theory.function.simple_func:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/SimpleFunc.lean
   mathlib4_pr: 4043
   ported: false
