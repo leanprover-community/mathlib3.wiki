@@ -3826,17 +3826,7 @@ analysis.normed_space.mazur_ulam:
 analysis.normed_space.multilinear:
   ported: false
 analysis.normed_space.operator_norm:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Analysis/NormedSpace/OperatorNorm.lean
-  mathlib4_pr: 3903
   ported: false
-  source:
-    commit: 91862a6001a8b6ae3f261cdd8eea42f6ac596886
-    repo: leanprover-community/mathlib
 analysis.normed_space.pi_Lp:
   ported: false
 analysis.normed_space.pointwise:
