@@ -12125,10 +12125,10 @@ linear_algebra.multilinear.basis:
     repo: leanprover-community/mathlib
 linear_algebra.multilinear.finite_dimensional:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Multilinear/FiniteDimensional.lean
   mathlib4_pr: 3822
   ported: false
@@ -14949,10 +14949,10 @@ ring_theory.polynomial.pochhammer:
     repo: leanprover-community/mathlib
 ring_theory.polynomial.quotient:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Polynomial/Quotient.lean
   mathlib4_pr: 3932
   ported: false
