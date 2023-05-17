@@ -3896,6 +3896,8 @@ analysis.special_functions.complex.arg:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Complex/Arg.lean
@@ -3979,6 +3981,8 @@ analysis.special_functions.trigonometric.angle:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Angle.lean
@@ -3995,6 +3999,8 @@ analysis.special_functions.trigonometric.basic:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean
@@ -4024,6 +4030,8 @@ analysis.special_functions.trigonometric.inverse:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Inverse.lean
@@ -5804,7 +5812,19 @@ category_theory.preadditive.eilenberg_moore:
     commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
     repo: leanprover-community/mathlib
 category_theory.preadditive.endo_functor:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/CategoryTheory/Preadditive/EndoFunctor.lean
+  mathlib4_pr: 4042
   ported: false
+  source:
+    commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
+    repo: leanprover-community/mathlib
 category_theory.preadditive.functor_category:
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/FunctorCategory.lean
   mathlib4_pr: 2746
@@ -13228,19 +13248,7 @@ number_theory.modular_forms.slash_actions:
 number_theory.modular_forms.slash_invariant_forms:
   ported: false
 number_theory.multiplicity:
-  labels:
-  - color: c5c5c5
-    name: please-adopt
-  - color: 006B75
-    name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
-  mathlib4_file: Mathlib/NumberTheory/Multiplicity.lean
-  mathlib4_pr: 3425
   ported: false
-  source:
-    commit: e8638a0fcaf73e4500469f368ef9494e495099b3
-    repo: leanprover-community/mathlib
 number_theory.number_field.basic:
   ported: false
 number_theory.number_field.canonical_embedding:

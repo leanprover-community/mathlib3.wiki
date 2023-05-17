@@ -1101,7 +1101,7 @@ category_theory.preadditive.additive_functor: Yes mathlib4#2779 ee89acdf96a0b45a
 category_theory.preadditive.basic: Yes mathlib4#2735 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.preadditive.biproducts: Yes mathlib4#2760 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.preadditive.eilenberg_moore: Yes mathlib4#3546 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
-category_theory.preadditive.endo_functor: 'No'
+category_theory.preadditive.endo_functor: No mathlib4#4042 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.preadditive.functor_category: Yes mathlib4#2746 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.preadditive.generator: Yes mathlib4#3644 09f981f72d43749f1fa072deade828d9c1e185bb
 category_theory.preadditive.hom_orthogonal: Yes mathlib4#3734 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
@@ -2350,7 +2350,7 @@ number_theory.modular_forms.congruence_subgroups: 'No'
 number_theory.modular_forms.jacobi_theta: 'No'
 number_theory.modular_forms.slash_actions: 'No'
 number_theory.modular_forms.slash_invariant_forms: 'No'
-number_theory.multiplicity: No mathlib4#3425 e8638a0fcaf73e4500469f368ef9494e495099b3
+number_theory.multiplicity: 'No'
 number_theory.number_field.basic: 'No'
 number_theory.number_field.canonical_embedding: 'No'
 number_theory.number_field.class_number: 'No'
