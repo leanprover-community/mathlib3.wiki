@@ -3963,18 +3963,9 @@ analysis.special_functions.sqrt:
 analysis.special_functions.stirling:
   ported: false
 analysis.special_functions.trigonometric.angle:
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Angle.lean
-  mathlib4_pr: 4041
-  ported: false
+  mathlib4_pr: 4040
+  ported: true
   source:
     commit: 213b0cff7bc5ab6696ee07cceec80829ce42efec
     repo: leanprover-community/mathlib

@@ -799,7 +799,7 @@ analysis.special_functions.pow.nnreal: 'No'
 analysis.special_functions.pow.real: 'No'
 analysis.special_functions.sqrt: 'No'
 analysis.special_functions.stirling: 'No'
-analysis.special_functions.trigonometric.angle: No mathlib4#4041 213b0cff7bc5ab6696ee07cceec80829ce42efec
+analysis.special_functions.trigonometric.angle: Yes mathlib4#4040 213b0cff7bc5ab6696ee07cceec80829ce42efec
 analysis.special_functions.trigonometric.arctan: 'No'
 analysis.special_functions.trigonometric.arctan_deriv: 'No'
 analysis.special_functions.trigonometric.basic: Yes mathlib4#4015 2c1d8ca2812b64f88992a5294ea3dba144755cd1
