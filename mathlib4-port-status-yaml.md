@@ -2874,14 +2874,12 @@ algebraic_topology.extra_degeneracy:
     repo: leanprover-community/mathlib
 algebraic_topology.fundamental_groupoid.basic:
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: e899cd
-    name: WIP
-  - color: c5c5c5
-    name: please-adopt
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/AlgebraicTopology/FundamentalGroupoid/Basic.lean
   mathlib4_pr: 3955
   ported: false
