@@ -2036,7 +2036,7 @@ linear_algebra.dfinsupp: Yes mathlib4#2550 a148d797a1094ab554ad4183a4ad6f130358e
 linear_algebra.dimension: Yes mathlib4#3354 47a5f8186becdbc826190ced4312f8199f9db6a5
 linear_algebra.direct_sum.finsupp: Yes mathlib4#3205 9b9d125b7be0930f564a68f1d73ace10cf46064d
 linear_algebra.direct_sum.tensor_product: Yes mathlib4#2977 9b9d125b7be0930f564a68f1d73ace10cf46064d
-linear_algebra.dual: No mathlib4#3659 039a089d2a4b93c761b234f3e5f5aeb752bac60f
+linear_algebra.dual: No mathlib4#3659 b1c017582e9f18d8494e5c18602a8cb4a6f843ac
 linear_algebra.eigenspace: 'No'
 linear_algebra.exterior_algebra.basic: 'No'
 linear_algebra.exterior_algebra.grading: 'No'
