@@ -15496,8 +15496,6 @@ topology.algebra.module.finite_dimension:
     name: please-adopt
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Topology/Algebra/Module/FiniteDimension.lean
   mathlib4_pr: 3796
   ported: false
