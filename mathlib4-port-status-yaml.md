@@ -680,7 +680,12 @@ algebra.cubic_discriminant:
 algebra.direct_limit:
   ported: false
 algebra.direct_sum.algebra:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/DirectSum/Algebra.lean
+  mathlib4_pr: 4049
+  ported: true
+  source:
+    commit: e5ba338e9ae4e7feae5027fd5198850971f0fa6a
+    repo: leanprover-community/mathlib
 algebra.direct_sum.basic:
   mathlib4_file: Mathlib/Algebra/DirectSum/Basic.lean
   mathlib4_pr: 1923
@@ -4753,10 +4758,12 @@ category_theory.groupoid.basic:
     repo: leanprover-community/mathlib
 category_theory.groupoid.free_groupoid:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/CategoryTheory/Groupoid/FreeGroupoid.lean
   mathlib4_pr: 3347
   ported: false
@@ -12066,8 +12073,8 @@ linear_algebra.multilinear.basis:
     repo: leanprover-community/mathlib
 linear_algebra.multilinear.finite_dimensional:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Multilinear/FiniteDimensional.lean
