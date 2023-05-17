@@ -2350,7 +2350,7 @@ number_theory.modular_forms.congruence_subgroups: 'No'
 number_theory.modular_forms.jacobi_theta: 'No'
 number_theory.modular_forms.slash_actions: 'No'
 number_theory.modular_forms.slash_invariant_forms: 'No'
-number_theory.multiplicity: 'No'
+number_theory.multiplicity: No mathlib4#4044 e8638a0fcaf73e4500469f368ef9494e495099b3
 number_theory.number_field.basic: 'No'
 number_theory.number_field.canonical_embedding: 'No'
 number_theory.number_field.class_number: 'No'
