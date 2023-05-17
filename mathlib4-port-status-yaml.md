@@ -3137,17 +3137,7 @@ analysis.complex.basic:
 analysis.complex.cauchy_integral:
   ported: false
 analysis.complex.circle:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Analysis/Complex/Circle.lean
-  mathlib4_pr: 4014
   ported: false
-  source:
-    commit: ad3dfaca9ea2465198bcf58aa114401c324e29d1
-    repo: leanprover-community/mathlib
 analysis.complex.conformal:
   ported: false
 analysis.complex.isometry:
