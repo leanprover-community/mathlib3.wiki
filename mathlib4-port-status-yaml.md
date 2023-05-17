@@ -3937,8 +3937,8 @@ analysis.special_functions.compare_exp:
   ported: false
 analysis.special_functions.complex.arg:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Complex/Arg.lean
@@ -12548,15 +12548,8 @@ measure_theory.card_measurable_space:
 measure_theory.category.Meas:
   ported: false
 measure_theory.constructions.borel_space.basic:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Constructions/BorelSpace/Basic.lean
-  mathlib4_pr: 4043
+  mathlib4_pr: 4058
   ported: false
   source:
     commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
@@ -12651,15 +12644,8 @@ measure_theory.function.lp_order:
 measure_theory.function.lp_space:
   ported: false
 measure_theory.function.simple_func:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Function/SimpleFunc.lean
-  mathlib4_pr: 4043
+  mathlib4_pr: 4058
   ported: false
   source:
     commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
@@ -12742,7 +12728,12 @@ measure_theory.integral.interval_integral:
 measure_theory.integral.layercake:
   ported: false
 measure_theory.integral.lebesgue:
+  mathlib4_file: Mathlib/MeasureTheory/Integral/Lebesgue.lean
+  mathlib4_pr: 4058
   ported: false
+  source:
+    commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+    repo: leanprover-community/mathlib
 measure_theory.integral.lebesgue_normed_space:
   ported: false
 measure_theory.integral.mean_inequalities:
@@ -13170,8 +13161,8 @@ number_theory.legendre_symbol.jacobi_symbol:
   ported: false
 number_theory.legendre_symbol.mul_character:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/MulCharacter.lean
