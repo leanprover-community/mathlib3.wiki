@@ -3017,14 +3017,9 @@ analysis.box_integral.partition.split:
     commit: 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
     repo: leanprover-community/mathlib
 analysis.box_integral.partition.subbox_induction:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/BoxIntegral/Partition/SubboxInduction.lean
   mathlib4_pr: 4045
-  ported: false
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib

@@ -550,7 +550,7 @@ analysis.box_integral.partition.basic: Yes mathlib4#3438 84dc0bd6619acaea625086d
 analysis.box_integral.partition.filter: 'No'
 analysis.box_integral.partition.measure: 'No'
 analysis.box_integral.partition.split: Yes mathlib4#3658 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
-analysis.box_integral.partition.subbox_induction: No mathlib4#4045 f2ce6086713c78a7f880485f7917ea547a215982
+analysis.box_integral.partition.subbox_induction: Yes mathlib4#4045 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.box_integral.partition.tagged: Yes mathlib4#3669 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
 analysis.calculus.affine_map: 'No'
 analysis.calculus.bump_function_findim: 'No'
