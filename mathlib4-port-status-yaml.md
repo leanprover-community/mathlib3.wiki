@@ -1364,17 +1364,7 @@ algebra.homology.image_to_kernel:
     commit: 618ea3d5c99240cd7000d8376924906a148bf9ff
     repo: leanprover-community/mathlib
 algebra.homology.opposite:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Algebra/Homology/Opposite.lean
-  mathlib4_pr: 3998
   ported: false
-  source:
-    commit: 8c75ef3517d4106e89fe524e6281d0b0545f47fc
-    repo: leanprover-community/mathlib
 algebra.homology.quasi_iso:
   labels:
   - color: 006B75
@@ -5805,17 +5795,7 @@ category_theory.preadditive.eilenberg_moore:
     commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
     repo: leanprover-community/mathlib
 category_theory.preadditive.endo_functor:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/CategoryTheory/Preadditive/EndoFunctor.lean
-  mathlib4_pr: 4042
   ported: false
-  source:
-    commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
-    repo: leanprover-community/mathlib
 category_theory.preadditive.functor_category:
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/FunctorCategory.lean
   mathlib4_pr: 2746
@@ -14550,17 +14530,7 @@ ring_theory.flat:
 ring_theory.fractional_ideal:
   ported: false
 ring_theory.free_comm_ring:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/RingTheory/FreeCommRing.lean
-  mathlib4_pr: 3994
   ported: false
-  source:
-    commit: 62c0a4ef1441edb463095ea02a06e87f3dfe135c
-    repo: leanprover-community/mathlib
 ring_theory.free_ring:
   mathlib4_file: Mathlib/RingTheory/FreeRing.lean
   mathlib4_pr: 2885

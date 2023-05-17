@@ -255,7 +255,7 @@ algebra.homology.homology: Yes mathlib4#3491 618ea3d5c99240cd7000d8376924906a148
 algebra.homology.homotopy: Yes mathlib4#3524 618ea3d5c99240cd7000d8376924906a148bf9ff
 algebra.homology.homotopy_category: Yes mathlib4#3602 13ff898b0eee75d3cc75d1c06a491720eaaf911d
 algebra.homology.image_to_kernel: Yes mathlib4#3459 618ea3d5c99240cd7000d8376924906a148bf9ff
-algebra.homology.opposite: No mathlib4#3998 8c75ef3517d4106e89fe524e6281d0b0545f47fc
+algebra.homology.opposite: 'No'
 algebra.homology.quasi_iso: No mathlib4#3969 956af7c76589f444f2e1313911bad16366ea476d
 algebra.homology.short_exact.abelian: Yes mathlib4#3940 356447fe00e75e54777321045cdff7c9ea212e60
 algebra.homology.short_exact.preadditive: Yes mathlib4#3611 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
@@ -1101,7 +1101,7 @@ category_theory.preadditive.additive_functor: Yes mathlib4#2779 ee89acdf96a0b45a
 category_theory.preadditive.basic: Yes mathlib4#2735 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.preadditive.biproducts: Yes mathlib4#2760 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.preadditive.eilenberg_moore: Yes mathlib4#3546 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
-category_theory.preadditive.endo_functor: No mathlib4#4042 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
+category_theory.preadditive.endo_functor: 'No'
 category_theory.preadditive.functor_category: Yes mathlib4#2746 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.preadditive.generator: Yes mathlib4#3644 09f981f72d43749f1fa072deade828d9c1e185bb
 category_theory.preadditive.hom_orthogonal: Yes mathlib4#3734 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
@@ -2600,7 +2600,7 @@ ring_theory.finiteness: Yes mathlib4#2811 c813ed7de0f5115f956239124e9b30f3a62196
 ring_theory.fintype: Yes mathlib4#1712 1126441d6bccf98c81214a0780c73d499f6721fe
 ring_theory.flat: Yes mathlib4#3009 62c0a4ef1441edb463095ea02a06e87f3dfe135c
 ring_theory.fractional_ideal: 'No'
-ring_theory.free_comm_ring: No mathlib4#3994 62c0a4ef1441edb463095ea02a06e87f3dfe135c
+ring_theory.free_comm_ring: 'No'
 ring_theory.free_ring: Yes mathlib4#2885 d6814c584384ddf2825ff038e868451a7c956f31
 ring_theory.graded_algebra.basic: 'No'
 ring_theory.graded_algebra.homogeneous_ideal: 'No'
