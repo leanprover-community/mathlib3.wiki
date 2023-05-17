@@ -3020,10 +3020,12 @@ analysis.box_integral.partition.split:
     repo: leanprover-community/mathlib
 analysis.box_integral.partition.subbox_induction:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/BoxIntegral/Partition/SubboxInduction.lean
   mathlib4_pr: 4045
   ported: false
