@@ -10894,6 +10894,8 @@ geometry.manifold.vector_bundle.basic:
   ported: false
 geometry.manifold.vector_bundle.fiberwise_linear:
   ported: false
+geometry.manifold.vector_bundle.hom:
+  ported: false
 geometry.manifold.vector_bundle.pullback:
   ported: false
 geometry.manifold.vector_bundle.tangent:
