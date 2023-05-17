@@ -3817,14 +3817,9 @@ analysis.normed_space.int:
     commit: 5cc2dfdd3e92f340411acea4427d701dc7ed26f8
     repo: leanprover-community/mathlib
 analysis.normed_space.is_R_or_C:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/IsROrC.lean
   mathlib4_pr: 4055
-  ported: false
+  ported: true
   source:
     commit: 3f655f5297b030a87d641ad4e825af8d9679eb0b
     repo: leanprover-community/mathlib
@@ -15535,10 +15530,10 @@ topology.algebra.module.determinant:
     repo: leanprover-community/mathlib
 topology.algebra.module.finite_dimension:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Algebra/Module/FiniteDimension.lean
   mathlib4_pr: 3796
   ported: false
