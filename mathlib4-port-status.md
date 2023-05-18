@@ -2127,7 +2127,7 @@ linear_algebra.ray: Yes mathlib4#2468 0f6670b8af2dff699de1c0b4b49039b31bc13c46
 linear_algebra.sesquilinear_form: Yes mathlib4#2607 87c54600fe3cdc7d32ff5b50873ac724d86aef8d
 linear_algebra.smodeq: Yes mathlib4#2788 146d3d1fa59c091fedaad8a4afa09d6802886d24
 linear_algebra.span: Yes mathlib4#2248 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
-linear_algebra.std_basis: Yes mathlib4#3264 f2edd790f6c6e1d660515f76768f63cb717434d7
+linear_algebra.std_basis: Yes mathlib4#3264 f8c79b0a623404854a2902b836eac32156fd7712
 linear_algebra.symplectic_group: Yes mathlib4#3696 70fd9563a21e7b963887c9360bd29b2393e6225a
 linear_algebra.tensor_algebra.basic: No mathlib4#3600 b8d2eaa69d69ce8f03179a5cda774fc0cde984e4
 linear_algebra.tensor_algebra.grading: 'No'
@@ -2953,7 +2953,7 @@ topology.metric_space.hausdorff_distance: Yes mathlib4#3313 c1686dff26eaecf4efd4
 topology.metric_space.holder: 'No'
 topology.metric_space.infsep: Yes mathlib4#2613 5316314b553dcf8c6716541851517c1a9715e22b
 topology.metric_space.isometric_smul: Yes mathlib4#2675 832a8ba8f10f11fea99367c469ff802e69a5b8ec
-topology.metric_space.isometry: Yes mathlib4#2651 832a8ba8f10f11fea99367c469ff802e69a5b8ec
+topology.metric_space.isometry: Yes mathlib4#2651 b1859b6d4636fdbb78c5d5cefd24530653cfd3eb
 topology.metric_space.kuratowski: 'No'
 topology.metric_space.lipschitz: Yes mathlib4#2634 f2ce6086713c78a7f880485f7917ea547a215982
 topology.metric_space.metric_separated: Yes mathlib4#2608 57ac39bd365c2f80589a700f9fbb664d3a1a30c2

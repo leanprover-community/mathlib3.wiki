@@ -12320,16 +12320,9 @@ linear_algebra.span:
 linear_algebra.std_basis:
   mathlib4_file: Mathlib/LinearAlgebra/StdBasis.lean
   mathlib4_pr: 3264
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4076
   ported: true
   source:
-    commit: f2edd790f6c6e1d660515f76768f63cb717434d7
+    commit: f8c79b0a623404854a2902b836eac32156fd7712
     repo: leanprover-community/mathlib
 linear_algebra.symplectic_group:
   mathlib4_file: Mathlib/LinearAlgebra/SymplecticGroup.lean
@@ -16714,16 +16707,9 @@ topology.metric_space.isometric_smul:
 topology.metric_space.isometry:
   mathlib4_file: Mathlib/Topology/MetricSpace/Isometry.lean
   mathlib4_pr: 2651
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4076
   ported: true
   source:
-    commit: 832a8ba8f10f11fea99367c469ff802e69a5b8ec
+    commit: b1859b6d4636fdbb78c5d5cefd24530653cfd3eb
     repo: leanprover-community/mathlib
 topology.metric_space.kuratowski:
   ported: false
