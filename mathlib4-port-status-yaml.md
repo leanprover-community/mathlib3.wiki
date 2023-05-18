@@ -520,7 +520,19 @@ algebra.char_p.invertible:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 algebra.char_p.local_ring:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Algebra/CharP/LocalRing.lean
+  mathlib4_pr: 4082
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 algebra.char_p.mixed_char_zero:
   labels:
   - color: e899cd
@@ -703,10 +715,10 @@ algebra.direct_sum.basic:
     repo: leanprover-community/mathlib
 algebra.direct_sum.decomposition:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/DirectSum/Decomposition.lean
   mathlib4_pr: 4081
   ported: false
@@ -3807,8 +3819,8 @@ analysis.normed_space.exponential:
   ported: false
 analysis.normed_space.extend:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/NormedSpace/Extend.lean
@@ -13338,8 +13350,6 @@ number_theory.multiplicity:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/NumberTheory/Multiplicity.lean
   mathlib4_pr: 4044
   ported: false
