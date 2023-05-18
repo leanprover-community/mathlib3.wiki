@@ -13295,10 +13295,10 @@ number_theory.legendre_symbol.jacobi_symbol:
   ported: false
 number_theory.legendre_symbol.mul_character:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/MulCharacter.lean
   mathlib4_pr: 2994
   ported: false
@@ -16966,10 +16966,10 @@ topology.sheaves.punit:
   ported: false
 topology.sheaves.sheaf:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Sheaves/Sheaf.lean
   mathlib4_pr: 4088
   ported: false
