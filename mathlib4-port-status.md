@@ -321,7 +321,7 @@ algebra.monoid_algebra.grading: 'No'
 algebra.monoid_algebra.ideal: Yes mathlib4#3106 72c366d0475675f1309d3027d3d7d47ee4423951
 algebra.monoid_algebra.no_zero_divisors: Yes mathlib4#2938 3e067975886cf5801e597925328c335609511b1a
 algebra.monoid_algebra.support: Yes mathlib4#2720 16749fc4661828cba18cd0f4e3c5eb66a8e80598
-algebra.monoid_algebra.to_direct_sum: 'No'
+algebra.monoid_algebra.to_direct_sum: No mathlib4#4087 c0a51cf2de54089d69301befc4c73bbc2f5c7342
 algebra.ne_zero: Yes mathlib4#557 f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
 algebra.opposites: Yes mathlib4#644 7a89b1aed52bcacbcc4a8ad515e72c5c07268940
 algebra.order.absolute_value: Yes mathlib4#974 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
