@@ -2879,10 +2879,10 @@ algebraic_topology.fundamental_groupoid.basic:
     repo: leanprover-community/mathlib
 algebraic_topology.fundamental_groupoid.fundamental_group:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicTopology/FundamentalGroupoid/FundamentalGroup.lean
   mathlib4_pr: 4051
   ported: false
@@ -2895,8 +2895,8 @@ algebraic_topology.fundamental_groupoid.product:
   ported: false
 algebraic_topology.fundamental_groupoid.punit:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicTopology/FundamentalGroupoid/PUnit.lean
@@ -3185,10 +3185,10 @@ analysis.complex.open_mapping:
   ported: false
 analysis.complex.operator_norm:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Complex/OperatorNorm.lean
   mathlib4_pr: 4065
   ported: false
@@ -3798,7 +3798,19 @@ analysis.normed_space.enorm:
 analysis.normed_space.exponential:
   ported: false
 analysis.normed_space.extend:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/NormedSpace/Extend.lean
+  mathlib4_pr: 4069
   ported: false
+  source:
+    commit: 3f655f5297b030a87d641ad4e825af8d9679eb0b
+    repo: leanprover-community/mathlib
 analysis.normed_space.extr:
   mathlib4_file: Mathlib/Analysis/NormedSpace/Extr.lean
   mathlib4_pr: 3418
@@ -4826,10 +4838,10 @@ category_theory.groupoid.basic:
     repo: leanprover-community/mathlib
 category_theory.groupoid.free_groupoid:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Groupoid/FreeGroupoid.lean
   mathlib4_pr: 3347
   ported: false
@@ -5679,8 +5691,8 @@ category_theory.monoidal.free.basic:
     repo: leanprover-community/mathlib
 category_theory.monoidal.free.coherence:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Free/Coherence.lean
@@ -12330,14 +12342,9 @@ linear_algebra.tensor_product_basis:
 linear_algebra.trace:
   ported: false
 linear_algebra.unitary_group:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/UnitaryGroup.lean
   mathlib4_pr: 3699
-  ported: false
+  ported: true
   source:
     commit: 2705404e701abc6b3127da906f40bae062a169c9
     repo: leanprover-community/mathlib
@@ -13245,8 +13252,8 @@ number_theory.legendre_symbol.jacobi_symbol:
   ported: false
 number_theory.legendre_symbol.mul_character:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/MulCharacter.lean

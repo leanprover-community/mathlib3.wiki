@@ -731,7 +731,7 @@ analysis.normed_space.dual: 'No'
 analysis.normed_space.dual_number: 'No'
 analysis.normed_space.enorm: No mathlib4#3469 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
 analysis.normed_space.exponential: 'No'
-analysis.normed_space.extend: 'No'
+analysis.normed_space.extend: No mathlib4#4069 3f655f5297b030a87d641ad4e825af8d9679eb0b
 analysis.normed_space.extr: Yes mathlib4#3418 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 analysis.normed_space.finite_dimension: 'No'
 analysis.normed_space.hahn_banach.extension: 'No'
@@ -2136,7 +2136,7 @@ linear_algebra.tensor_product: Yes mathlib4#2539 b0c712376e4ef44c53c3b872157ef44
 linear_algebra.tensor_product.matrix: 'No'
 linear_algebra.tensor_product_basis: Yes mathlib4#3295 f784cc6142443d9ee623a20788c282112c322081
 linear_algebra.trace: 'No'
-linear_algebra.unitary_group: No mathlib4#3699 2705404e701abc6b3127da906f40bae062a169c9
+linear_algebra.unitary_group: Yes mathlib4#3699 2705404e701abc6b3127da906f40bae062a169c9
 linear_algebra.vandermonde: Yes mathlib4#3596 70fd9563a21e7b963887c9360bd29b2393e6225a
 logic.basic: Yes _ d2d8742b0c21426362a9dacebc6005db895ca963
 logic.denumerable: Yes mathlib4#1682 509de852e1de55e1efa8eacfa11df0823f26f226
