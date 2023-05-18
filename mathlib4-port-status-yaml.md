@@ -13348,14 +13348,9 @@ number_theory.modular_forms.slash_actions:
 number_theory.modular_forms.slash_invariant_forms:
   ported: false
 number_theory.multiplicity:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/Multiplicity.lean
   mathlib4_pr: 4044
-  ported: false
+  ported: true
   source:
     commit: e8638a0fcaf73e4500469f368ef9494e495099b3
     repo: leanprover-community/mathlib
@@ -14953,7 +14948,19 @@ ring_theory.mv_polynomial.weighted_homogeneous:
     commit: bcbee715ab85a4f516c814effdf232618c0322af
     repo: leanprover-community/mathlib
 ring_theory.nakayama:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/RingTheory/Nakayama.lean
+  mathlib4_pr: 4084
   ported: false
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 ring_theory.nilpotent:
   mathlib4_file: Mathlib/RingTheory/Nilpotent.lean
   mathlib4_pr: 2829
