@@ -4167,8 +4167,8 @@ category_theory.abelian.injective:
   ported: false
 category_theory.abelian.injective_resolution:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Abelian/InjectiveResolution.lean
@@ -4338,6 +4338,8 @@ category_theory.bicategory.coherence:
   labels:
   - color: cc317c
     name: help-wanted
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Bicategory/Coherence.lean
@@ -4352,6 +4354,8 @@ category_theory.bicategory.free:
   labels:
   - color: cc317c
     name: help-wanted
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Bicategory/Free.lean
@@ -14787,7 +14791,19 @@ ring_theory.localization.submodule:
     commit: 1ebb20602a8caef435ce47f6373e1aa40851a177
     repo: leanprover-community/mathlib
 ring_theory.matrix_algebra:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: c5c5c5
+    name: please-adopt
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/MatrixAlgebra.lean
+  mathlib4_pr: 4063
   ported: false
+  source:
+    commit: 6c351a8fb9b06e5a542fdf427bfb9f46724f9453
+    repo: leanprover-community/mathlib
 ring_theory.multiplicity:
   mathlib4_file: Mathlib/RingTheory/Multiplicity.lean
   mathlib4_pr: 2962
