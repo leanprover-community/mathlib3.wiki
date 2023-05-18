@@ -294,7 +294,7 @@ algebra.modeq: Yes mathlib4#3921 a07d750983b94c530ab69a726862c2ab6802b38c
 algebra.module.algebra: Yes mathlib4#2370 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
 algebra.module.basic: Yes mathlib4#1169 30413fc89f202a090a54d78e540963ed3de0056e
 algebra.module.big_operators: Yes mathlib4#1665 509de852e1de55e1efa8eacfa11df0823f26f226
-algebra.module.bimodule: 'No'
+algebra.module.bimodule: No mathlib4#4077 58cef51f7a819e7227224461e392dee423302f2d
 algebra.module.dedekind_domain: 'No'
 algebra.module.equiv: Yes mathlib4#1732 ea94d7cd54ad9ca6b7710032868abb7c6a104c9c
 algebra.module.graded_module: 'No'
@@ -792,7 +792,7 @@ analysis.special_functions.non_integrable: 'No'
 analysis.special_functions.polar_coord: 'No'
 analysis.special_functions.polynomials: Yes mathlib4#3478 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.special_functions.pow.asymptotics: 'No'
-analysis.special_functions.pow.complex: No mathlib4#4070 4fa54b337f7d52805480306db1b1439c741848c8
+analysis.special_functions.pow.complex: 'No'
 analysis.special_functions.pow.continuity: 'No'
 analysis.special_functions.pow.deriv: 'No'
 analysis.special_functions.pow.nnreal: 'No'

@@ -1540,7 +1540,17 @@ algebra.module.big_operators:
     commit: 509de852e1de55e1efa8eacfa11df0823f26f226
     repo: leanprover-community/mathlib
 algebra.module.bimodule:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Module/Bimodule.lean
+  mathlib4_pr: 4077
   ported: false
+  source:
+    commit: 58cef51f7a819e7227224461e392dee423302f2d
+    repo: leanprover-community/mathlib
 algebra.module.dedekind_domain:
   ported: false
 algebra.module.equiv:
@@ -4013,17 +4023,7 @@ analysis.special_functions.polynomials:
 analysis.special_functions.pow.asymptotics:
   ported: false
 analysis.special_functions.pow.complex:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Pow/Complex.lean
-  mathlib4_pr: 4070
   ported: false
-  source:
-    commit: 4fa54b337f7d52805480306db1b1439c741848c8
-    repo: leanprover-community/mathlib
 analysis.special_functions.pow.continuity:
   ported: false
 analysis.special_functions.pow.deriv:
