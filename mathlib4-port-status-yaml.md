@@ -9600,10 +9600,12 @@ data.polynomial.eval:
     repo: leanprover-community/mathlib
 data.polynomial.expand:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Data/Polynomial/Expand.lean
   mathlib4_pr: 4083
   ported: false
@@ -14626,8 +14628,6 @@ ring_theory.finite_presentation:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/FinitePresentation.lean
   mathlib4_pr: 3316
   ported: false
