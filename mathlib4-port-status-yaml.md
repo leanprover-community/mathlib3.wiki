@@ -8525,7 +8525,19 @@ data.matrix.hadamard:
     commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
     repo: leanprover-community/mathlib
 data.matrix.kronecker:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Data/Matrix/Kronecker.lean
+  mathlib4_pr: 4068
   ported: false
+  source:
+    commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
+    repo: leanprover-community/mathlib
 data.matrix.notation:
   comment:
     message: Needs the ToLevel construction in mathlib4#3215
@@ -9028,6 +9040,8 @@ data.nat.factorial.cast:
   source:
     commit: d50b12ae8e2bd910d08a94823976adae9825718b
     repo: leanprover-community/mathlib
+data.nat.factorial.double_factorial:
+  ported: false
 data.nat.factorization.basic:
   mathlib4_file: Mathlib/Data/Nat/Factorization/Basic.lean
   mathlib4_pr: 3043
@@ -10645,8 +10659,13 @@ data.zmod.parity:
     commit: 048240e809f04e2bde02482ab44bc230744cc6c9
     repo: leanprover-community/mathlib
 data.zmod.quotient:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Data/ZMod/Quotient.lean
-  mathlib4_pr: 4050
+  mathlib4_pr: 3333
   ported: false
   source:
     commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
@@ -12575,8 +12594,6 @@ measure_theory.constructions.borel_space.basic:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Constructions/BorelSpace/Basic.lean
   mathlib4_pr: 4067
   ported: false
@@ -12944,8 +12961,6 @@ measure_theory.measure.stieltjes:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Measure/Stieltjes.lean
   mathlib4_pr: 4067
   ported: false

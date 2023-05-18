@@ -1493,7 +1493,7 @@ data.matrix.char_p: Yes mathlib4#3250 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
 data.matrix.dmatrix: Yes mathlib4#1605 9003f28797c0664a49e4179487267c494477d853
 data.matrix.dual_number: Yes mathlib4#3239 eb0cb4511aaef0da2462207b67358a0e1fe1e2ee
 data.matrix.hadamard: Yes mathlib4#3238 3e068ece210655b7b9a9477c3aff38a492400aa1
-data.matrix.kronecker: 'No'
+data.matrix.kronecker: No mathlib4#4068 3e068ece210655b7b9a9477c3aff38a492400aa1
 data.matrix.notation: Yes mathlib4#3427 3e068ece210655b7b9a9477c3aff38a492400aa1 Needs
   the ToLevel construction in mathlib4#3215
 data.matrix.pequiv: Yes mathlib4#3234 3e068ece210655b7b9a9477c3aff38a492400aa1
@@ -1563,6 +1563,7 @@ data.nat.even_odd_rec: Yes mathlib4#1148 18a5306c091183ac90884daa9373fa3b178e860
 data.nat.factorial.basic: Yes mathlib4#1066 d012cd09a9b256d870751284dd6a29882b0be105
 data.nat.factorial.big_operators: Yes mathlib4#1721 1126441d6bccf98c81214a0780c73d499f6721fe
 data.nat.factorial.cast: Yes mathlib4#2801 d50b12ae8e2bd910d08a94823976adae9825718b
+data.nat.factorial.double_factorial: 'No'
 data.nat.factorization.basic: Yes mathlib4#3043 f694c7dead66f5d4c80f446c796a5aad14707f0e
 data.nat.factorization.prime_pow: Yes mathlib4#3157 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
 data.nat.factors: Yes mathlib4#1664 008205aa645b3f194c1da47025c5f110c8406eab
@@ -1803,7 +1804,7 @@ data.zmod.basic: Yes mathlib4#2870 74ad1c88c77e799d2fea62801d1dbbd698cff1b7
 data.zmod.coprime: Yes mathlib4#3019 4b4975cf92a1ffe2ddfeff6ff91b0c46a9162bf5
 data.zmod.defs: Yes mathlib4#1713 1126441d6bccf98c81214a0780c73d499f6721fe
 data.zmod.parity: Yes mathlib4#2893 048240e809f04e2bde02482ab44bc230744cc6c9
-data.zmod.quotient: No mathlib4#4050 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
+data.zmod.quotient: No mathlib4#3333 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 deprecated.group: Yes mathlib4#1368 5a3e819569b0f12cbec59d740a2613018e7b8eec
 deprecated.ring: Yes mathlib4#1368 5a3e819569b0f12cbec59d740a2613018e7b8eec
 deprecated.subfield: Yes mathlib4#2410 bd9851ca476957ea4549eb19b40e7b5ade9428cc
