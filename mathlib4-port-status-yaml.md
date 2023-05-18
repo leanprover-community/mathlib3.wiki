@@ -3946,10 +3946,10 @@ analysis.special_functions.complex.circle:
   ported: false
 analysis.special_functions.complex.log:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Complex/Log.lean
   mathlib4_pr: 4060
   ported: false
@@ -14705,10 +14705,10 @@ ring_theory.jacobson:
   ported: false
 ring_theory.jacobson_ideal:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/JacobsonIdeal.lean
   mathlib4_pr: 4061
   ported: false
