@@ -828,7 +828,7 @@ category_theory.abelian.generator: Yes mathlib4#3924 f0c8bf9245297a541f468be517f
 category_theory.abelian.homology: Yes mathlib4#3882 956af7c76589f444f2e1313911bad16366ea476d
 category_theory.abelian.images: Yes mathlib4#2676 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
 category_theory.abelian.injective: 'No'
-category_theory.abelian.injective_resolution: 'No'
+category_theory.abelian.injective_resolution: No mathlib4#4059 f0c8bf9245297a541f468be517f1bde6195105e9
 category_theory.abelian.left_derived: 'No'
 category_theory.abelian.non_preadditive: Yes mathlib4#2752 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.abelian.opposite: Yes mathlib4#3595 a5ff45a1c92c278b03b52459a620cfd9c49ebc80
