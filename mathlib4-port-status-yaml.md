@@ -520,17 +520,7 @@ algebra.char_p.invertible:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 algebra.char_p.local_ring:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Algebra/CharP/LocalRing.lean
-  mathlib4_pr: 4082
   ported: false
-  source:
-    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
-    repo: leanprover-community/mathlib
 algebra.char_p.mixed_char_zero:
   labels:
   - color: e899cd
@@ -726,17 +716,7 @@ algebra.direct_sum.finsupp:
     commit: aca0874a9ce95510752f4075f80f273172e9b177
     repo: leanprover-community/mathlib
 algebra.direct_sum.internal:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Algebra/DirectSum/Internal.lean
-  mathlib4_pr: 4078
   ported: false
-  source:
-    commit: 9936c3dfc04e5876f4368aeb2e60f8d8358d095a
-    repo: leanprover-community/mathlib
 algebra.direct_sum.module:
   mathlib4_file: Mathlib/Algebra/DirectSum/Module.lean
   mathlib4_pr: 2596
@@ -1555,17 +1535,7 @@ algebra.module.big_operators:
     commit: 509de852e1de55e1efa8eacfa11df0823f26f226
     repo: leanprover-community/mathlib
 algebra.module.bimodule:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Algebra/Module/Bimodule.lean
-  mathlib4_pr: 4077
   ported: false
-  source:
-    commit: 58cef51f7a819e7227224461e392dee423302f2d
-    repo: leanprover-community/mathlib
 algebra.module.dedekind_domain:
   ported: false
 algebra.module.equiv:
