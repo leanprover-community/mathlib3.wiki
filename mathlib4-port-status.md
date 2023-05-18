@@ -2335,7 +2335,7 @@ number_theory.legendre_symbol.add_character: 'No'
 number_theory.legendre_symbol.gauss_eisenstein_lemmas: 'No'
 number_theory.legendre_symbol.gauss_sum: 'No'
 number_theory.legendre_symbol.jacobi_symbol: 'No'
-number_theory.legendre_symbol.mul_character: No mathlib4#2994 f0c8bf9245297a541f468be517f1bde6195105e9
+number_theory.legendre_symbol.mul_character: 'No'
 number_theory.legendre_symbol.norm_num: 'No'
 number_theory.legendre_symbol.quadratic_char: 'No'
 number_theory.legendre_symbol.quadratic_reciprocity: 'No'
