@@ -346,10 +346,8 @@ algebra.category.Group.zero:
     repo: leanprover-community/mathlib
 algebra.category.GroupWithZero:
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Category/GroupWithZero.lean
@@ -3748,12 +3746,10 @@ analysis.normed_space.complemented:
   ported: false
 analysis.normed_space.completion:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/Completion.lean
   mathlib4_pr: 4072
   ported: false
@@ -4023,10 +4019,10 @@ analysis.special_functions.pow.asymptotics:
   ported: false
 analysis.special_functions.pow.complex:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Pow/Complex.lean
   mathlib4_pr: 4070
   ported: false
@@ -10664,13 +10660,8 @@ data.zmod.parity:
     commit: 048240e809f04e2bde02482ab44bc230744cc6c9
     repo: leanprover-community/mathlib
 data.zmod.quotient:
-  labels:
-  - color: cc317c
-    name: help-wanted
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Data/ZMod/Quotient.lean
-  mathlib4_pr: 3333
+  mathlib4_pr: 4074
   ported: false
   source:
     commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
@@ -12594,8 +12585,6 @@ measure_theory.constructions.borel_space.basic:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Constructions/BorelSpace/Basic.lean
   mathlib4_pr: 4073
   ported: false
@@ -12674,8 +12663,6 @@ measure_theory.function.ae_measurable_order:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/AEMeasurableOrder.lean
   mathlib4_pr: 4073
   ported: false
@@ -16163,7 +16150,19 @@ topology.continuous_function.basic:
     commit: 55d771df074d0dd020139ee1cd4b95521422df9f
     repo: leanprover-community/mathlib
 topology.continuous_function.bounded:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/ContinuousFunction/Bounded.lean
+  mathlib4_pr: 4075
   ported: false
+  source:
+    commit: 5dc275ec639221ca4d5f56938eb966f6ad9bc89f
+    repo: leanprover-community/mathlib
 topology.continuous_function.cocompact_map:
   mathlib4_file: Mathlib/Topology/ContinuousFunction/CocompactMap.lean
   mathlib4_pr: 2130
