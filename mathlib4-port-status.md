@@ -3000,7 +3000,7 @@ topology.sheaves.local_predicate: 'No'
 topology.sheaves.locally_surjective: 'No'
 topology.sheaves.operations: 'No'
 topology.sheaves.presheaf: Yes mathlib4#3828 8a318021995877a44630c898d0b2bc376fceef3b
-topology.sheaves.presheaf_of_functions: 'No'
+topology.sheaves.presheaf_of_functions: No mathlib4#4092 6c31dd6563a3745bf8e0b80bdd077167583ebb8f
 topology.sheaves.punit: 'No'
 topology.sheaves.sheaf: Yes mathlib4#4088 70fd9563a21e7b963887c9360bd29b2393e6225a
 topology.sheaves.sheaf_condition.equalizer_products: 'No'
