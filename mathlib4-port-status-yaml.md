@@ -12350,8 +12350,6 @@ linear_algebra.tensor_product.matrix:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/LinearAlgebra/TensorProduct/Matrix.lean
   mathlib4_pr: 4080
   ported: false
@@ -14724,8 +14722,6 @@ ring_theory.ideal.local_ring:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/Ideal/LocalRing.lean
   mathlib4_pr: 4066
   ported: false
@@ -16162,10 +16158,12 @@ topology.category.Top.opens:
     repo: leanprover-community/mathlib
 topology.category.TopCommRing:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/Category/TopCommRingCat.lean
   mathlib4_pr: 3975
   ported: false
