@@ -525,8 +525,6 @@ algebra.char_p.local_ring:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/CharP/LocalRing.lean
   mathlib4_pr: 4082
   ported: false
@@ -714,14 +712,9 @@ algebra.direct_sum.basic:
     commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
     repo: leanprover-community/mathlib
 algebra.direct_sum.decomposition:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/DirectSum/Decomposition.lean
   mathlib4_pr: 4081
-  ported: false
+  ported: true
   source:
     commit: 4e861f25ba5ceef42ba0712d8ffeb32f38ad6441
     repo: leanprover-community/mathlib
@@ -13346,10 +13339,10 @@ number_theory.modular_forms.slash_invariant_forms:
   ported: false
 number_theory.multiplicity:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/Multiplicity.lean
   mathlib4_pr: 4044
   ported: false
@@ -16031,8 +16024,6 @@ topology.category.Compactum:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Topology/Category/Compactum.lean
   mathlib4_pr: 3872
   ported: false
