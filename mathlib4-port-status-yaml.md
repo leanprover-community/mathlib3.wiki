@@ -13294,7 +13294,12 @@ number_theory.legendre_symbol.gauss_sum:
 number_theory.legendre_symbol.jacobi_symbol:
   ported: false
 number_theory.legendre_symbol.mul_character:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/MulCharacter.lean
+  mathlib4_pr: 2994
+  ported: true
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 number_theory.legendre_symbol.norm_num:
   ported: false
 number_theory.legendre_symbol.quadratic_char:
