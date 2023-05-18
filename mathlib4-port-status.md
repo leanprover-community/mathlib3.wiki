@@ -131,7 +131,7 @@ algebra.char_p.basic: Yes mathlib4#2845 47a1a73351de8dd6c8d3d32b569c8e434b03ca47
 algebra.char_p.char_and_card: Yes mathlib4#3285 2fae5fd7f90711febdadf19c44dc60fae8834d1b
 algebra.char_p.exp_char: Yes mathlib4#2894 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.char_p.invertible: Yes mathlib4#2855 70fd9563a21e7b963887c9360bd29b2393e6225a
-algebra.char_p.local_ring: 'No'
+algebra.char_p.local_ring: Yes mathlib4#4082 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.char_p.mixed_char_zero: No mathlib4#3222 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.char_p.pi: Yes mathlib4#2874 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
 algebra.char_p.quotient: Yes mathlib4#3131 85e3c05a94b27c84dc6f234cf88326d5e0096ec3
@@ -160,7 +160,7 @@ algebra.direct_sum.algebra: Yes mathlib4#4049 e5ba338e9ae4e7feae5027fd5198850971
 algebra.direct_sum.basic: Yes mathlib4#1923 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.direct_sum.decomposition: Yes mathlib4#4081 4e861f25ba5ceef42ba0712d8ffeb32f38ad6441
 algebra.direct_sum.finsupp: Yes mathlib4#2995 aca0874a9ce95510752f4075f80f273172e9b177
-algebra.direct_sum.internal: 'No'
+algebra.direct_sum.internal: Yes mathlib4#4078 9936c3dfc04e5876f4368aeb2e60f8d8358d095a
 algebra.direct_sum.module: Yes mathlib4#2596 6623e6af705e97002a9054c1c05a980180276fc1
 algebra.direct_sum.ring: Yes mathlib4#1968 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.divisibility.basic: Yes mathlib4#833 e8638a0fcaf73e4500469f368ef9494e495099b3
@@ -294,7 +294,7 @@ algebra.modeq: Yes mathlib4#3921 a07d750983b94c530ab69a726862c2ab6802b38c
 algebra.module.algebra: Yes mathlib4#2370 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
 algebra.module.basic: Yes mathlib4#1169 30413fc89f202a090a54d78e540963ed3de0056e
 algebra.module.big_operators: Yes mathlib4#1665 509de852e1de55e1efa8eacfa11df0823f26f226
-algebra.module.bimodule: 'No'
+algebra.module.bimodule: Yes mathlib4#4077 58cef51f7a819e7227224461e392dee423302f2d
 algebra.module.dedekind_domain: 'No'
 algebra.module.equiv: Yes mathlib4#1732 ea94d7cd54ad9ca6b7710032868abb7c6a104c9c
 algebra.module.graded_module: 'No'
