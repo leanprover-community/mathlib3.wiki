@@ -14817,8 +14817,6 @@ ring_theory.localization.at_prime:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/Localization/AtPrime.lean
   mathlib4_pr: 4086
   ported: false
@@ -16982,8 +16980,12 @@ topology.sheaves.punit:
   ported: false
 topology.sheaves.sheaf:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/Sheaves/Sheaf.lean
   mathlib4_pr: 4088
   ported: false
