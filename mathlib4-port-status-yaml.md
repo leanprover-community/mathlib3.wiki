@@ -14715,8 +14715,6 @@ ring_theory.jacobson_ideal:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/JacobsonIdeal.lean
   mathlib4_pr: 4061
   ported: false
@@ -14803,8 +14801,6 @@ ring_theory.matrix_algebra:
   labels:
   - color: cc317c
     name: help-wanted
-  - color: c5c5c5
-    name: please-adopt
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/MatrixAlgebra.lean
