@@ -3872,10 +3872,12 @@ analysis.normed_space.mazur_ulam:
   ported: false
 analysis.normed_space.multilinear:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/NormedSpace/Multilinear.lean
   mathlib4_pr: 4057
   ported: false
@@ -16960,14 +16962,9 @@ topology.sheaves.presheaf_of_functions:
 topology.sheaves.punit:
   ported: false
 topology.sheaves.sheaf:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Sheaves/Sheaf.lean
   mathlib4_pr: 4088
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
