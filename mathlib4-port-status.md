@@ -116,7 +116,7 @@ algebra.category.Module.tannaka: Yes mathlib4#3645 71150516f28d9826c7341f8815b31
 algebra.category.Mon.adjunctions: 'No'
 algebra.category.Mon.basic: Yes mathlib4#2902 0caf3701139ef2e69c215717665361cda205a90b
 algebra.category.Mon.colimits: 'No'
-algebra.category.Mon.filtered_colimits: 'No'
+algebra.category.Mon.filtered_colimits: No mathlib4#4094 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Mon.limits: Yes mathlib4#3073 c43486ecf2a5a17479a32ce09e4818924145e90e
 algebra.category.Ring.adjunctions: 'No'
 algebra.category.Ring.basic: Yes mathlib4#3901 34b2a989ad80bce3a5de749d935a4f23726e26e9
@@ -2223,6 +2223,7 @@ measure_theory.function.simple_func_dense_lp: 'No'
 measure_theory.function.special_functions.arctan: 'No'
 measure_theory.function.special_functions.basic: 'No'
 measure_theory.function.special_functions.inner: 'No'
+measure_theory.function.special_functions.is_R_or_C: 'No'
 measure_theory.function.strongly_measurable.basic: 'No'
 measure_theory.function.strongly_measurable.inner: 'No'
 measure_theory.function.strongly_measurable.lp: 'No'

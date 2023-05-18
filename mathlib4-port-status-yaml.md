@@ -448,7 +448,15 @@ algebra.category.Mon.basic:
 algebra.category.Mon.colimits:
   ported: false
 algebra.category.Mon.filtered_colimits:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Category/Mon/FilteredColimits.lean
+  mathlib4_pr: 4094
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 algebra.category.Mon.limits:
   mathlib4_file: Mathlib/Algebra/Category/MonCat/Limits.lean
   mathlib4_pr: 3073
@@ -12808,6 +12816,8 @@ measure_theory.function.special_functions.basic:
   ported: false
 measure_theory.function.special_functions.inner:
   ported: false
+measure_theory.function.special_functions.is_R_or_C:
+  ported: false
 measure_theory.function.strongly_measurable.basic:
   ported: false
 measure_theory.function.strongly_measurable.inner:
@@ -16988,8 +16998,12 @@ topology.sheaves.presheaf:
     repo: leanprover-community/mathlib
 topology.sheaves.presheaf_of_functions:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/Sheaves/PresheafOfFunctions.lean
   mathlib4_pr: 4092
   ported: false
