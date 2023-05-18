@@ -3423,7 +3423,9 @@ analysis.convex.slope:
   source:
     commit: 78261225eb5cedc61c5c74ecb44e5b385d13b733
     repo: leanprover-community/mathlib
-analysis.convex.specific_functions:
+analysis.convex.specific_functions.basic:
+  ported: false
+analysis.convex.specific_functions.deriv:
   ported: false
 analysis.convex.star:
   mathlib4_file: Mathlib/Analysis/Convex/Star.lean
