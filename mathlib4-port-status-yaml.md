@@ -10127,6 +10127,17 @@ data.seq.wseq:
 data.set.Union_lift:
   mathlib4_file: Mathlib/Data/Set/UnionLift.lean
   mathlib4_pr: 1193
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: f9c109
+      name: needs-mathlib-SHA
+    - color: acff3f
+      name: easy
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4071
   ported: true
   source:
     commit: 207cfac9fcd06138865b5d04f7091e46d9320432
