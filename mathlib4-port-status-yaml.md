@@ -13344,8 +13344,6 @@ number_theory.modular_forms.slash_invariant_forms:
   ported: false
 number_theory.multiplicity:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/NumberTheory/Multiplicity.lean
