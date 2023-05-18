@@ -3179,7 +3179,12 @@ analysis.complex.locally_uniform_limit:
 analysis.complex.open_mapping:
   ported: false
 analysis.complex.operator_norm:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Complex/OperatorNorm.lean
+  mathlib4_pr: 4065
+  ported: true
+  source:
+    commit: 468b141b14016d54b479eb7a0fff1e360b7e3cf6
+    repo: leanprover-community/mathlib
 analysis.complex.phragmen_lindelof:
   ported: false
 analysis.complex.polynomial:

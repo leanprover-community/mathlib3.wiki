@@ -601,7 +601,7 @@ analysis.complex.isometry: 'No'
 analysis.complex.liouville: 'No'
 analysis.complex.locally_uniform_limit: 'No'
 analysis.complex.open_mapping: 'No'
-analysis.complex.operator_norm: 'No'
+analysis.complex.operator_norm: Yes mathlib4#4065 468b141b14016d54b479eb7a0fff1e360b7e3cf6
 analysis.complex.phragmen_lindelof: 'No'
 analysis.complex.polynomial: 'No'
 analysis.complex.re_im_topology: Yes mathlib4#4013 468b141b14016d54b479eb7a0fff1e360b7e3cf6
