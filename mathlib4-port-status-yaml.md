@@ -14813,7 +14813,15 @@ ring_theory.local_properties:
 ring_theory.localization.as_subring:
   ported: false
 ring_theory.localization.at_prime:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Localization/AtPrime.lean
+  mathlib4_pr: 4086
   ported: false
+  source:
+    commit: b86c528d08a52a1fdb50d999232408e1c7e85d7d
+    repo: leanprover-community/mathlib
 ring_theory.localization.away:
   ported: false
 ring_theory.localization.basic:
