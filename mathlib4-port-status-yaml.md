@@ -400,7 +400,11 @@ algebra.category.Module.kernels:
     repo: leanprover-community/mathlib
 algebra.category.Module.limits:
   ported: false
-algebra.category.Module.monoidal:
+algebra.category.Module.monoidal.basic:
+  ported: false
+algebra.category.Module.monoidal.closed:
+  ported: false
+algebra.category.Module.monoidal.symmetric:
   ported: false
 algebra.category.Module.products:
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Products.lean
@@ -3878,8 +3882,6 @@ analysis.normed_space.multilinear:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/NormedSpace/Multilinear.lean
   mathlib4_pr: 4057
   ported: false
@@ -5765,7 +5767,9 @@ category_theory.monoidal.natural_transformation:
   source:
     commit: d047eb4671130d5998b185e49a0443a0d2e9b191
     repo: leanprover-community/mathlib
-category_theory.monoidal.of_chosen_finite_products:
+category_theory.monoidal.of_chosen_finite_products.basic:
+  ported: false
+category_theory.monoidal.of_chosen_finite_products.symmetric:
   ported: false
 category_theory.monoidal.of_has_finite_products:
   ported: false
@@ -5802,7 +5806,11 @@ category_theory.monoidal.transport:
   source:
     commit: 31529827d0f68d1fbd429edc393a928f677f4aba
     repo: leanprover-community/mathlib
-category_theory.monoidal.types:
+category_theory.monoidal.types.basic:
+  ported: false
+category_theory.monoidal.types.coyoneda:
+  ported: false
+category_theory.monoidal.types.symmetric:
   ported: false
 category_theory.morphism_property:
   mathlib4_file: Mathlib/CategoryTheory/MorphismProperty.lean

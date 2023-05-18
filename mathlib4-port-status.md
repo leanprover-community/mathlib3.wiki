@@ -105,7 +105,9 @@ algebra.category.Module.filtered_colimits: 'No'
 algebra.category.Module.images: 'No'
 algebra.category.Module.kernels: No mathlib4#3916 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Module.limits: 'No'
-algebra.category.Module.monoidal: 'No'
+algebra.category.Module.monoidal.basic: 'No'
+algebra.category.Module.monoidal.closed: 'No'
+algebra.category.Module.monoidal.symmetric: 'No'
 algebra.category.Module.products: Yes mathlib4#3515 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Module.projective: No mathlib4#3964 201a3f4a0e59b5f836fe8a6c1a462ee674327211
 algebra.category.Module.simple: 'No'
@@ -1076,7 +1078,8 @@ category_theory.monoidal.internal.types: 'No'
 category_theory.monoidal.limits: 'No'
 category_theory.monoidal.linear: Yes mathlib4#3112 986c4d5761f938b2e1c43c01f001b6d9d88c2055
 category_theory.monoidal.natural_transformation: Yes mathlib4#2466 d047eb4671130d5998b185e49a0443a0d2e9b191
-category_theory.monoidal.of_chosen_finite_products: 'No'
+category_theory.monoidal.of_chosen_finite_products.basic: 'No'
+category_theory.monoidal.of_chosen_finite_products.symmetric: 'No'
 category_theory.monoidal.of_has_finite_products: 'No'
 category_theory.monoidal.opposite: 'No'
 category_theory.monoidal.preadditive: Yes mathlib4#3033 986c4d5761f938b2e1c43c01f001b6d9d88c2055
@@ -1087,7 +1090,9 @@ category_theory.monoidal.skeleton: 'No'
 category_theory.monoidal.subcategory: 'No'
 category_theory.monoidal.tor: Yes mathlib4#3754 09f981f72d43749f1fa072deade828d9c1e185bb
 category_theory.monoidal.transport: Yes mathlib4#3151 31529827d0f68d1fbd429edc393a928f677f4aba
-category_theory.monoidal.types: 'No'
+category_theory.monoidal.types.basic: 'No'
+category_theory.monoidal.types.coyoneda: 'No'
+category_theory.monoidal.types.symmetric: 'No'
 category_theory.morphism_property: Yes mathlib4#2909 7f963633766aaa3ebc8253100a5229dd463040c7
 category_theory.natural_isomorphism: Yes mathlib4#820 6eb334bd8f3433d5b08ba156b8ec3e6af47e1904
 category_theory.natural_transformation: Yes mathlib4#749 8350c34a64b9bc3fc64335df8006bffcadc7baa6
