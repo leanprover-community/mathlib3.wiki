@@ -158,7 +158,7 @@ algebra.cubic_discriminant: Yes mathlib4#3142 930133160e24036d5242039fe4972407cd
 algebra.direct_limit: No mathlib4#4052 f0c8bf9245297a541f468be517f1bde6195105e9
 algebra.direct_sum.algebra: Yes mathlib4#4049 e5ba338e9ae4e7feae5027fd5198850971f0fa6a
 algebra.direct_sum.basic: Yes mathlib4#1923 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-algebra.direct_sum.decomposition: No mathlib4#3001 4e861f25ba5ceef42ba0712d8ffeb32f38ad6441
+algebra.direct_sum.decomposition: No mathlib4#4081 4e861f25ba5ceef42ba0712d8ffeb32f38ad6441
 algebra.direct_sum.finsupp: Yes mathlib4#2995 aca0874a9ce95510752f4075f80f273172e9b177
 algebra.direct_sum.internal: No mathlib4#4078 9936c3dfc04e5876f4368aeb2e60f8d8358d095a
 algebra.direct_sum.module: Yes mathlib4#2596 6623e6af705e97002a9054c1c05a980180276fc1

@@ -703,12 +703,12 @@ algebra.direct_sum.basic:
     repo: leanprover-community/mathlib
 algebra.direct_sum.decomposition:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/DirectSum/Decomposition.lean
-  mathlib4_pr: 3001
+  mathlib4_pr: 4081
   ported: false
   source:
     commit: 4e861f25ba5ceef42ba0712d8ffeb32f38ad6441
