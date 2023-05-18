@@ -14968,14 +14968,9 @@ ring_theory.mv_polynomial.weighted_homogeneous:
     commit: bcbee715ab85a4f516c814effdf232618c0322af
     repo: leanprover-community/mathlib
 ring_theory.nakayama:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Nakayama.lean
   mathlib4_pr: 4084
-  ported: false
+  ported: true
   source:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
@@ -16989,10 +16984,10 @@ topology.sheaves.operations:
   ported: false
 topology.sheaves.presheaf:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Sheaves/Presheaf.lean
   mathlib4_pr: 3828
   ported: false
