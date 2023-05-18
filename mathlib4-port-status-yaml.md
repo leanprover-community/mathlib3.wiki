@@ -4351,16 +4351,9 @@ category_theory.bicategory.coherence:
 category_theory.bicategory.coherence_tactic:
   ported: false
 category_theory.bicategory.free:
-  labels:
-  - color: cc317c
-    name: help-wanted
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Bicategory/Free.lean
-  mathlib4_pr: 4062
-  ported: false
+  mathlib4_pr: 2482
+  ported: true
   source:
     commit: 3d7987cda72abc473c7cdbbb075170e9ac620042
     repo: leanprover-community/mathlib
