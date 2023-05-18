@@ -14704,14 +14704,9 @@ ring_theory.is_tensor_product:
 ring_theory.jacobson:
   ported: false
 ring_theory.jacobson_ideal:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/JacobsonIdeal.lean
   mathlib4_pr: 4061
-  ported: false
+  ported: true
   source:
     commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
     repo: leanprover-community/mathlib

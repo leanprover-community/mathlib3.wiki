@@ -2629,7 +2629,7 @@ ring_theory.integrally_closed: 'No'
 ring_theory.is_adjoin_root: 'No'
 ring_theory.is_tensor_product: 'No'
 ring_theory.jacobson: 'No'
-ring_theory.jacobson_ideal: No mathlib4#4061 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
+ring_theory.jacobson_ideal: Yes mathlib4#4061 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 ring_theory.kaehler: 'No'
 ring_theory.laurent_series: 'No'
 ring_theory.local_properties: 'No'
