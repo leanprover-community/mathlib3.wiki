@@ -521,10 +521,10 @@ algebra.char_p.invertible:
     repo: leanprover-community/mathlib
 algebra.char_p.local_ring:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/CharP/LocalRing.lean
   mathlib4_pr: 4082
   ported: false
@@ -13305,8 +13305,8 @@ number_theory.legendre_symbol.jacobi_symbol:
   ported: false
 number_theory.legendre_symbol.mul_character:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/MulCharacter.lean
@@ -14969,10 +14969,10 @@ ring_theory.mv_polynomial.weighted_homogeneous:
     repo: leanprover-community/mathlib
 ring_theory.nakayama:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Nakayama.lean
   mathlib4_pr: 4084
   ported: false
