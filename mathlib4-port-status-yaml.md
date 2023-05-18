@@ -12026,8 +12026,6 @@ linear_algebra.matrix.is_diag:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/IsDiag.lean
   mathlib4_pr: 4079
   ported: false
@@ -12309,8 +12307,6 @@ linear_algebra.std_basis:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 4076
   ported: true
   source:
@@ -12349,7 +12345,19 @@ linear_algebra.tensor_product:
     commit: b0c712376e4ef44c53c3b872157ef44dfe9f9599
     repo: leanprover-community/mathlib
 linear_algebra.tensor_product.matrix:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/LinearAlgebra/TensorProduct/Matrix.lean
+  mathlib4_pr: 4080
   ported: false
+  source:
+    commit: f784cc6142443d9ee623a20788c282112c322081
+    repo: leanprover-community/mathlib
 linear_algebra.tensor_product_basis:
   mathlib4_file: Mathlib/LinearAlgebra/TensorProductBasis.lean
   mathlib4_pr: 3295
@@ -16105,8 +16113,6 @@ topology.category.Top.limits.cofiltered:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 4076
   ported: true
   source:
@@ -16121,8 +16127,6 @@ topology.category.Top.limits.konig:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 4076
   ported: true
   source:
@@ -16722,8 +16726,6 @@ topology.metric_space.isometry:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 4076
   ported: true
   source:

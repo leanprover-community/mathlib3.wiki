@@ -2133,7 +2133,7 @@ linear_algebra.tensor_algebra.grading: 'No'
 linear_algebra.tensor_algebra.to_tensor_power: 'No'
 linear_algebra.tensor_power: 'No'
 linear_algebra.tensor_product: Yes mathlib4#2539 b0c712376e4ef44c53c3b872157ef44dfe9f9599
-linear_algebra.tensor_product.matrix: 'No'
+linear_algebra.tensor_product.matrix: No mathlib4#4080 f784cc6142443d9ee623a20788c282112c322081
 linear_algebra.tensor_product_basis: Yes mathlib4#3295 f784cc6142443d9ee623a20788c282112c322081
 linear_algebra.trace: 'No'
 linear_algebra.unitary_group: Yes mathlib4#3699 2705404e701abc6b3127da906f40bae062a169c9
