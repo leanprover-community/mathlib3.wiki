@@ -3757,7 +3757,17 @@ analysis.normed_space.basic:
     commit: f9dd3204df14a0749cd456fac1e6849dfe7d2b88
     repo: leanprover-community/mathlib
 analysis.normed_space.bounded_linear_maps:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/NormedSpace/BoundedLinearMaps.lean
+  mathlib4_pr: 4091
   ported: false
+  source:
+    commit: ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
+    repo: leanprover-community/mathlib
 analysis.normed_space.compact_operator:
   mathlib4_file: Mathlib/Analysis/NormedSpace/CompactOperator.lean
   mathlib4_pr: 3805
