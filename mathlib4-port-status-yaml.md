@@ -3957,7 +3957,12 @@ analysis.special_functions.complex.arg:
 analysis.special_functions.complex.circle:
   ported: false
 analysis.special_functions.complex.log:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Complex/Log.lean
+  mathlib4_pr: 4060
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.special_functions.complex.log_deriv:
   ported: false
 analysis.special_functions.exp:
@@ -14640,7 +14645,12 @@ ring_theory.ideal.idempotent_fg:
     commit: 25cf7631da8ddc2d5f957c388bf5e4b25a77d8dc
     repo: leanprover-community/mathlib
 ring_theory.ideal.local_ring:
+  mathlib4_file: Mathlib/RingTheory/Ideal/LocalRing.lean
+  mathlib4_pr: 4066
   ported: false
+  source:
+    commit: ec1c7d810034d4202b0dd239112d1792be9f6fdc
+    repo: leanprover-community/mathlib
 ring_theory.ideal.minimal_prime:
   ported: false
 ring_theory.ideal.norm:

@@ -772,7 +772,7 @@ analysis.special_functions.bernstein: 'No'
 analysis.special_functions.compare_exp: 'No'
 analysis.special_functions.complex.arg: Yes mathlib4#4041 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.special_functions.complex.circle: 'No'
-analysis.special_functions.complex.log: 'No'
+analysis.special_functions.complex.log: Yes mathlib4#4060 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.special_functions.complex.log_deriv: 'No'
 analysis.special_functions.exp: Yes mathlib4#3988 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.special_functions.exp_deriv: 'No'
@@ -2614,7 +2614,7 @@ ring_theory.ideal.associated_prime: Yes mathlib4#3810 f0c8bf9245297a541f468be517
 ring_theory.ideal.basic: Yes mathlib4#2283 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 ring_theory.ideal.cotangent: 'No'
 ring_theory.ideal.idempotent_fg: Yes mathlib4#3948 25cf7631da8ddc2d5f957c388bf5e4b25a77d8dc
-ring_theory.ideal.local_ring: 'No'
+ring_theory.ideal.local_ring: No mathlib4#4066 ec1c7d810034d4202b0dd239112d1792be9f6fdc
 ring_theory.ideal.minimal_prime: 'No'
 ring_theory.ideal.norm: 'No'
 ring_theory.ideal.operations: Yes mathlib4#2701 e7f0ddbf65bd7181a85edb74b64bdc35ba4bdc74
