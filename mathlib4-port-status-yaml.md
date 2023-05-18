@@ -12021,14 +12021,9 @@ linear_algebra.matrix.invariant_basis_number:
     commit: 843240b048bbb19942c581fd64caecbbe96337be
     repo: leanprover-community/mathlib
 linear_algebra.matrix.is_diag:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/IsDiag.lean
   mathlib4_pr: 4079
-  ported: false
+  ported: true
   source:
     commit: 55e2dfde0cff928ce5c70926a3f2c7dee3e2dd99
     repo: leanprover-community/mathlib
@@ -12345,14 +12340,9 @@ linear_algebra.tensor_product:
     commit: b0c712376e4ef44c53c3b872157ef44dfe9f9599
     repo: leanprover-community/mathlib
 linear_algebra.tensor_product.matrix:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/TensorProduct/Matrix.lean
   mathlib4_pr: 4080
-  ported: false
+  ported: true
   source:
     commit: f784cc6142443d9ee623a20788c282112c322081
     repo: leanprover-community/mathlib
@@ -14715,14 +14705,9 @@ ring_theory.ideal.idempotent_fg:
     commit: 25cf7631da8ddc2d5f957c388bf5e4b25a77d8dc
     repo: leanprover-community/mathlib
 ring_theory.ideal.local_ring:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Ideal/LocalRing.lean
   mathlib4_pr: 4066
-  ported: false
+  ported: true
   source:
     commit: ec1c7d810034d4202b0dd239112d1792be9f6fdc
     repo: leanprover-community/mathlib

@@ -2082,7 +2082,7 @@ linear_algebra.matrix.finite_dimensional: Yes mathlib4#3698 b1c23399f01266afe392
 linear_algebra.matrix.general_linear_group: 'No'
 linear_algebra.matrix.hermitian: 'No'
 linear_algebra.matrix.invariant_basis_number: Yes mathlib4#3697 843240b048bbb19942c581fd64caecbbe96337be
-linear_algebra.matrix.is_diag: No mathlib4#4079 55e2dfde0cff928ce5c70926a3f2c7dee3e2dd99
+linear_algebra.matrix.is_diag: Yes mathlib4#4079 55e2dfde0cff928ce5c70926a3f2c7dee3e2dd99
 linear_algebra.matrix.ldl: 'No'
 linear_algebra.matrix.mv_polynomial: Yes mathlib4#3547 3e068ece210655b7b9a9477c3aff38a492400aa1
 linear_algebra.matrix.nondegenerate: Yes mathlib4#3564 2a32c70c78096758af93e997b978a5d461007b4f
@@ -2133,7 +2133,7 @@ linear_algebra.tensor_algebra.grading: 'No'
 linear_algebra.tensor_algebra.to_tensor_power: 'No'
 linear_algebra.tensor_power: 'No'
 linear_algebra.tensor_product: Yes mathlib4#2539 b0c712376e4ef44c53c3b872157ef44dfe9f9599
-linear_algebra.tensor_product.matrix: No mathlib4#4080 f784cc6142443d9ee623a20788c282112c322081
+linear_algebra.tensor_product.matrix: Yes mathlib4#4080 f784cc6142443d9ee623a20788c282112c322081
 linear_algebra.tensor_product_basis: Yes mathlib4#3295 f784cc6142443d9ee623a20788c282112c322081
 linear_algebra.trace: 'No'
 linear_algebra.unitary_group: Yes mathlib4#3699 2705404e701abc6b3127da906f40bae062a169c9
@@ -2615,7 +2615,7 @@ ring_theory.ideal.associated_prime: Yes mathlib4#3810 f0c8bf9245297a541f468be517
 ring_theory.ideal.basic: Yes mathlib4#2283 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 ring_theory.ideal.cotangent: 'No'
 ring_theory.ideal.idempotent_fg: Yes mathlib4#3948 25cf7631da8ddc2d5f957c388bf5e4b25a77d8dc
-ring_theory.ideal.local_ring: No mathlib4#4066 ec1c7d810034d4202b0dd239112d1792be9f6fdc
+ring_theory.ideal.local_ring: Yes mathlib4#4066 ec1c7d810034d4202b0dd239112d1792be9f6fdc
 ring_theory.ideal.minimal_prime: 'No'
 ring_theory.ideal.norm: 'No'
 ring_theory.ideal.operations: Yes mathlib4#2701 e7f0ddbf65bd7181a85edb74b64bdc35ba4bdc74
