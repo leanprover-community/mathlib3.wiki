@@ -2867,7 +2867,7 @@ topology.category.Top.limits.products: Yes mathlib4#3709 178a32653e369dce2da68dc
 topology.category.Top.limits.pullbacks: Yes mathlib4#3802 178a32653e369dce2da68dc6b2694e385d484ef1
 topology.category.Top.open_nhds: Yes mathlib4#3834 1ec4876214bf9f1ddfbf97ae4b0d777ebd5d6938
 topology.category.Top.opens: Yes mathlib4#3662 d39590fc8728fbf6743249802486f8c91ffe07bc
-topology.category.TopCommRing: No mathlib4#3975 9a59dcb7a2d06bf55da57b9030169219980660cd
+topology.category.TopCommRing: Yes mathlib4#3975 9a59dcb7a2d06bf55da57b9030169219980660cd
 topology.category.UniformSpace: 'No'
 topology.compact_open: Yes mathlib4#2123 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.connected: Yes mathlib4#1934 d101e93197bb5f6ea89bd7ba386b7f7dff1f3903

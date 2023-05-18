@@ -16155,14 +16155,9 @@ topology.category.Top.opens:
     commit: d39590fc8728fbf6743249802486f8c91ffe07bc
     repo: leanprover-community/mathlib
 topology.category.TopCommRing:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Category/TopCommRingCat.lean
   mathlib4_pr: 3975
-  ported: false
+  ported: true
   source:
     commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
     repo: leanprover-community/mathlib
