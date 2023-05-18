@@ -705,8 +705,6 @@ algebra.direct_sum.decomposition:
   labels:
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/DirectSum/Decomposition.lean
   mathlib4_pr: 4081
   ported: false
