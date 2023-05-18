@@ -4326,8 +4326,8 @@ category_theory.bicategory.coherence_tactic:
   ported: false
 category_theory.bicategory.free:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Bicategory/Free.lean
