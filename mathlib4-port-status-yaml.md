@@ -3936,16 +3936,9 @@ analysis.special_functions.bernstein:
 analysis.special_functions.compare_exp:
   ported: false
 analysis.special_functions.complex.arg:
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Complex/Arg.lean
-  mathlib4_pr: 4060
-  ported: false
+  mathlib4_pr: 4041
+  ported: true
   source:
     commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
     repo: leanprover-community/mathlib
@@ -3955,8 +3948,6 @@ analysis.special_functions.complex.log:
   labels:
   - color: e899cd
     name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Complex/Log.lean
