@@ -117,7 +117,7 @@ algebra.category.Mon.adjunctions: 'No'
 algebra.category.Mon.basic: Yes mathlib4#2902 0caf3701139ef2e69c215717665361cda205a90b
 algebra.category.Mon.colimits: 'No'
 algebra.category.Mon.filtered_colimits: 'No'
-algebra.category.Mon.limits: No mathlib4#3073 c43486ecf2a5a17479a32ce09e4818924145e90e
+algebra.category.Mon.limits: Yes mathlib4#3073 c43486ecf2a5a17479a32ce09e4818924145e90e
 algebra.category.Ring.adjunctions: 'No'
 algebra.category.Ring.basic: Yes mathlib4#3901 34b2a989ad80bce3a5de749d935a4f23726e26e9
 algebra.category.Ring.colimits: 'No'

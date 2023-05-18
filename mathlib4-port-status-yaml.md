@@ -450,14 +450,9 @@ algebra.category.Mon.colimits:
 algebra.category.Mon.filtered_colimits:
   ported: false
 algebra.category.Mon.limits:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/MonCat/Limits.lean
   mathlib4_pr: 3073
-  ported: false
+  ported: true
   source:
     commit: c43486ecf2a5a17479a32ce09e4818924145e90e
     repo: leanprover-community/mathlib
@@ -14627,12 +14622,12 @@ ring_theory.filtration:
   ported: false
 ring_theory.finite_presentation:
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: c5c5c5
-    name: please-adopt
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/FinitePresentation.lean
   mathlib4_pr: 3316
   ported: false
