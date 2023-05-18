@@ -3803,8 +3803,6 @@ analysis.normed_space.extend:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/NormedSpace/Extend.lean
   mathlib4_pr: 4069
   ported: false
@@ -8542,8 +8540,6 @@ data.matrix.kronecker:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Data/Matrix/Kronecker.lean
   mathlib4_pr: 4068
   ported: false
