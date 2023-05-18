@@ -1493,7 +1493,7 @@ data.matrix.char_p: Yes mathlib4#3250 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
 data.matrix.dmatrix: Yes mathlib4#1605 9003f28797c0664a49e4179487267c494477d853
 data.matrix.dual_number: Yes mathlib4#3239 eb0cb4511aaef0da2462207b67358a0e1fe1e2ee
 data.matrix.hadamard: Yes mathlib4#3238 3e068ece210655b7b9a9477c3aff38a492400aa1
-data.matrix.kronecker: No mathlib4#4068 3e068ece210655b7b9a9477c3aff38a492400aa1
+data.matrix.kronecker: Yes mathlib4#4068 3e068ece210655b7b9a9477c3aff38a492400aa1
 data.matrix.notation: Yes mathlib4#3427 3e068ece210655b7b9a9477c3aff38a492400aa1 Needs
   the ToLevel construction in mathlib4#3215
 data.matrix.pequiv: Yes mathlib4#3234 3e068ece210655b7b9a9477c3aff38a492400aa1
@@ -2173,7 +2173,7 @@ logic.small.list: Yes mathlib4#1701 509de852e1de55e1efa8eacfa11df0823f26f226
 logic.unique: Yes mathlib4#512 c4658a649d216f57e99621708b09dcb3dcccbd23
 measure_theory.card_measurable_space: Yes mathlib4#2516 f2b108e8e97ba393f22bf794989984ddcc1da89b
 measure_theory.category.Meas: 'No'
-measure_theory.constructions.borel_space.basic: No mathlib4#4067 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+measure_theory.constructions.borel_space.basic: No mathlib4#4073 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.constructions.borel_space.complex: 'No'
 measure_theory.constructions.borel_space.continuous_linear_map: 'No'
 measure_theory.constructions.borel_space.metrizable: 'No'
@@ -2195,7 +2195,7 @@ measure_theory.decomposition.signed_hahn: 'No'
 measure_theory.decomposition.unsigned_hahn: Yes mathlib4#3870 0f1becb755b3d008b242c622e248a70556ad19e6
 measure_theory.function.ae_eq_fun: 'No'
 measure_theory.function.ae_eq_of_integral: 'No'
-measure_theory.function.ae_measurable_order: 'No'
+measure_theory.function.ae_measurable_order: No mathlib4#4073 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.function.ae_measurable_sequence: Yes mathlib4#3803 d003c55042c3cd08aefd1ae9a42ef89441cdaaf3
 measure_theory.function.conditional_expectation.basic: 'No'
 measure_theory.function.conditional_expectation.indicator: 'No'

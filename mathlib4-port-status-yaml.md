@@ -8537,14 +8537,9 @@ data.matrix.hadamard:
     commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
     repo: leanprover-community/mathlib
 data.matrix.kronecker:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Matrix/Kronecker.lean
   mathlib4_pr: 4068
-  ported: false
+  ported: true
   source:
     commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
     repo: leanprover-community/mathlib
@@ -12599,8 +12594,10 @@ measure_theory.constructions.borel_space.basic:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Constructions/BorelSpace/Basic.lean
-  mathlib4_pr: 4067
+  mathlib4_pr: 4073
   ported: false
   source:
     commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
@@ -12670,7 +12667,21 @@ measure_theory.function.ae_eq_fun:
 measure_theory.function.ae_eq_of_integral:
   ported: false
 measure_theory.function.ae_measurable_order:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/MeasureTheory/Function/AEMeasurableOrder.lean
+  mathlib4_pr: 4073
   ported: false
+  source:
+    commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+    repo: leanprover-community/mathlib
 measure_theory.function.ae_measurable_sequence:
   mathlib4_file: Mathlib/MeasureTheory/Function/AEMeasurableSequence.lean
   mathlib4_pr: 3803
@@ -14679,6 +14690,9 @@ ring_theory.ideal.idempotent_fg:
     commit: 25cf7631da8ddc2d5f957c388bf5e4b25a77d8dc
     repo: leanprover-community/mathlib
 ring_theory.ideal.local_ring:
+  labels:
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Ideal/LocalRing.lean
   mathlib4_pr: 4066
   ported: false
