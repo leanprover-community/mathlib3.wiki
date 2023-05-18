@@ -747,7 +747,7 @@ analysis.normed_space.lp_equiv: 'No'
 analysis.normed_space.lp_space: 'No'
 analysis.normed_space.matrix_exponential: 'No'
 analysis.normed_space.mazur_ulam: 'No'
-analysis.normed_space.multilinear: 'No'
+analysis.normed_space.multilinear: Yes mathlib4#4057 284fdd2962e67d2932fa3a79ce19fcf92d38e228
 analysis.normed_space.operator_norm: Yes mathlib4#3903 91862a6001a8b6ae3f261cdd8eea42f6ac596886
 analysis.normed_space.pi_Lp: 'No'
 analysis.normed_space.pointwise: Yes mathlib4#3479 832a8ba8f10f11fea99367c469ff802e69a5b8ec
