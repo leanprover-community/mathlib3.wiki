@@ -6340,10 +6340,12 @@ category_theory.whiskering:
     repo: leanprover-community/mathlib
 category_theory.with_terminal:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/CategoryTheory/WithTerminal.lean
   mathlib4_pr: 2630
   ported: false
