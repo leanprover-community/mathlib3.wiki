@@ -16118,13 +16118,6 @@ topology.category.Top.limits.basic:
 topology.category.Top.limits.cofiltered:
   mathlib4_file: Mathlib/Topology/Category/Top/Limits/Cofiltered.lean
   mathlib4_pr: 3855
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4076
   ported: true
   source:
     commit: 8195826f5c428fc283510bc67303dd4472d78498
@@ -16132,13 +16125,6 @@ topology.category.Top.limits.cofiltered:
 topology.category.Top.limits.konig:
   mathlib4_file: Mathlib/Topology/Category/Top/Limits/Konig.lean
   mathlib4_pr: 3853
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4076
   ported: true
   source:
     commit: 8195826f5c428fc283510bc67303dd4472d78498
