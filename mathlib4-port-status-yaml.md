@@ -3747,7 +3747,19 @@ analysis.normed_space.compact_operator:
 analysis.normed_space.complemented:
   ported: false
 analysis.normed_space.completion:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/NormedSpace/Completion.lean
+  mathlib4_pr: 4072
   ported: false
+  source:
+    commit: d3af0609f6db8691dffdc3e1fb7feb7da72698f2
+    repo: leanprover-community/mathlib
 analysis.normed_space.conformal_linear_map:
   mathlib4_file: Mathlib/Analysis/NormedSpace/ConformalLinearMap.lean
   mathlib4_pr: 3648

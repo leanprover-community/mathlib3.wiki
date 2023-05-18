@@ -723,7 +723,7 @@ analysis.normed_space.basic: Yes mathlib4#3280 f9dd3204df14a0749cd456fac1e6849df
 analysis.normed_space.bounded_linear_maps: 'No'
 analysis.normed_space.compact_operator: Yes mathlib4#3805 f0c8bf9245297a541f468be517f1bde6195105e9
 analysis.normed_space.complemented: 'No'
-analysis.normed_space.completion: 'No'
+analysis.normed_space.completion: No mathlib4#4072 d3af0609f6db8691dffdc3e1fb7feb7da72698f2
 analysis.normed_space.conformal_linear_map: Yes mathlib4#3648 d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
 analysis.normed_space.continuous_affine_map: 'No'
 analysis.normed_space.continuous_linear_map: Yes mathlib4#3381 e0e2f10d64d8a5fd11140de398eaa1322eb46c07
