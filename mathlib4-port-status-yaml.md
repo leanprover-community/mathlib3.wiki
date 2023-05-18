@@ -13306,6 +13306,8 @@ number_theory.padics.padic_norm:
     repo: leanprover-community/mathlib
 number_theory.padics.padic_numbers:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: ffee44
     name: awaiting-review
   - color: 006B75
