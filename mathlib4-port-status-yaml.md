@@ -3937,12 +3937,14 @@ analysis.special_functions.compare_exp:
   ported: false
 analysis.special_functions.complex.arg:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: e899cd
+    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Complex/Arg.lean
-  mathlib4_pr: 4041
+  mathlib4_pr: 4060
   ported: false
   source:
     commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
@@ -3950,7 +3952,19 @@ analysis.special_functions.complex.arg:
 analysis.special_functions.complex.circle:
   ported: false
 analysis.special_functions.complex.log:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Complex/Log.lean
+  mathlib4_pr: 4060
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.special_functions.complex.log_deriv:
   ported: false
 analysis.special_functions.exp:

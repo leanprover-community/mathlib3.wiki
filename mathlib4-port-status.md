@@ -770,9 +770,9 @@ analysis.seminorm: Yes mathlib4#3484 09079525fd01b3dda35e96adaa08d2f943e1648c
 analysis.special_functions.arsinh: 'No'
 analysis.special_functions.bernstein: 'No'
 analysis.special_functions.compare_exp: 'No'
-analysis.special_functions.complex.arg: No mathlib4#4041 2c1d8ca2812b64f88992a5294ea3dba144755cd1
+analysis.special_functions.complex.arg: No mathlib4#4060 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.special_functions.complex.circle: 'No'
-analysis.special_functions.complex.log: 'No'
+analysis.special_functions.complex.log: No mathlib4#4060 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.special_functions.complex.log_deriv: 'No'
 analysis.special_functions.exp: Yes mathlib4#3988 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.special_functions.exp_deriv: 'No'
