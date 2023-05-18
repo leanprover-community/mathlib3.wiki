@@ -3184,7 +3184,19 @@ analysis.complex.locally_uniform_limit:
 analysis.complex.open_mapping:
   ported: false
 analysis.complex.operator_norm:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/Complex/OperatorNorm.lean
+  mathlib4_pr: 4065
   ported: false
+  source:
+    commit: 468b141b14016d54b479eb7a0fff1e360b7e3cf6
+    repo: leanprover-community/mathlib
 analysis.complex.phragmen_lindelof:
   ported: false
 analysis.complex.polynomial:
@@ -3945,17 +3957,7 @@ analysis.special_functions.complex.arg:
 analysis.special_functions.complex.circle:
   ported: false
 analysis.special_functions.complex.log:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Complex/Log.lean
-  mathlib4_pr: 4060
   ported: false
-  source:
-    commit: f2ce6086713c78a7f880485f7917ea547a215982
-    repo: leanprover-community/mathlib
 analysis.special_functions.complex.log_deriv:
   ported: false
 analysis.special_functions.exp:

@@ -601,7 +601,7 @@ analysis.complex.isometry: 'No'
 analysis.complex.liouville: 'No'
 analysis.complex.locally_uniform_limit: 'No'
 analysis.complex.open_mapping: 'No'
-analysis.complex.operator_norm: 'No'
+analysis.complex.operator_norm: No mathlib4#4065 468b141b14016d54b479eb7a0fff1e360b7e3cf6
 analysis.complex.phragmen_lindelof: 'No'
 analysis.complex.polynomial: 'No'
 analysis.complex.re_im_topology: Yes mathlib4#4013 468b141b14016d54b479eb7a0fff1e360b7e3cf6
@@ -772,7 +772,7 @@ analysis.special_functions.bernstein: 'No'
 analysis.special_functions.compare_exp: 'No'
 analysis.special_functions.complex.arg: Yes mathlib4#4041 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.special_functions.complex.circle: 'No'
-analysis.special_functions.complex.log: No mathlib4#4060 f2ce6086713c78a7f880485f7917ea547a215982
+analysis.special_functions.complex.log: 'No'
 analysis.special_functions.complex.log_deriv: 'No'
 analysis.special_functions.exp: Yes mathlib4#3988 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.special_functions.exp_deriv: 'No'
