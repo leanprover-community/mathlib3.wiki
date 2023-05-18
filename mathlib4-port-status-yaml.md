@@ -12582,12 +12582,14 @@ measure_theory.category.Meas:
   ported: false
 measure_theory.constructions.borel_space.basic:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Constructions/BorelSpace/Basic.lean
   mathlib4_pr: 4058
   ported: false
@@ -12685,12 +12687,14 @@ measure_theory.function.lp_space:
   ported: false
 measure_theory.function.simple_func:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/SimpleFunc.lean
   mathlib4_pr: 4058
   ported: false
@@ -12776,12 +12780,14 @@ measure_theory.integral.layercake:
   ported: false
 measure_theory.integral.lebesgue:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Integral/Lebesgue.lean
   mathlib4_pr: 4058
   ported: false
