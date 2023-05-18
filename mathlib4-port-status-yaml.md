@@ -2878,14 +2878,9 @@ algebraic_topology.fundamental_groupoid.basic:
     commit: 3d7987cda72abc473c7cdbbb075170e9ac620042
     repo: leanprover-community/mathlib
 algebraic_topology.fundamental_groupoid.fundamental_group:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicTopology/FundamentalGroupoid/FundamentalGroup.lean
   mathlib4_pr: 4051
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
@@ -4835,14 +4830,9 @@ category_theory.groupoid.basic:
     commit: 740acc0e6f9adf4423f92a485d0456fc271482da
     repo: leanprover-community/mathlib
 category_theory.groupoid.free_groupoid:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Groupoid/FreeGroupoid.lean
   mathlib4_pr: 3347
-  ported: false
+  ported: true
   source:
     commit: 706d88f2b8fdfeb0b22796433d7a6c1a010af9f2
     repo: leanprover-community/mathlib
@@ -16245,14 +16235,9 @@ topology.fiber_bundle.basic:
     commit: 0187644979f2d3e10a06e916a869c994facd9a87
     repo: leanprover-community/mathlib
 topology.fiber_bundle.constructions:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/FiberBundle/Constructions.lean
   mathlib4_pr: 3145
-  ported: false
+  ported: true
   source:
     commit: be2c24f56783935652cefffb4bfca7e4b25d167e
     repo: leanprover-community/mathlib

@@ -514,7 +514,7 @@ algebraic_topology.dold_kan.projections: Yes mathlib4#3536 ed98c07faf6d9de3e5277
 algebraic_topology.dold_kan.split_simplicial_object: Yes mathlib4#3563 31019c2504b17f85af7e0577585fad996935a317
 algebraic_topology.extra_degeneracy: Yes mathlib4#3729 324a7502510e835cdbd3de1519b6c66b51fb2467
 algebraic_topology.fundamental_groupoid.basic: Yes mathlib4#3955 3d7987cda72abc473c7cdbbb075170e9ac620042
-algebraic_topology.fundamental_groupoid.fundamental_group: No mathlib4#4051 70fd9563a21e7b963887c9360bd29b2393e6225a
+algebraic_topology.fundamental_groupoid.fundamental_group: Yes mathlib4#4051 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebraic_topology.fundamental_groupoid.induced_maps: 'No'
 algebraic_topology.fundamental_groupoid.product: 'No'
 algebraic_topology.fundamental_groupoid.punit: No mathlib4#4053 70fd9563a21e7b963887c9360bd29b2393e6225a
@@ -932,7 +932,7 @@ category_theory.graded_object: Yes mathlib4#3342 6876fa15e3158ff3e4a4e2af1fb6e19
 category_theory.grothendieck: Yes mathlib4#3204 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
 category_theory.groupoid: Yes mathlib4#2282 2efd2423f8d25fa57cf7a179f5d8652ab4d0df44
 category_theory.groupoid.basic: Yes mathlib4#2335 740acc0e6f9adf4423f92a485d0456fc271482da
-category_theory.groupoid.free_groupoid: No mathlib4#3347 706d88f2b8fdfeb0b22796433d7a6c1a010af9f2
+category_theory.groupoid.free_groupoid: Yes mathlib4#3347 706d88f2b8fdfeb0b22796433d7a6c1a010af9f2
 category_theory.groupoid.subgroupoid: 'No'
 category_theory.groupoid.vertex_group: Yes mathlib4#2609 47b51515e69f59bca5cf34ef456e6000fe205a69
 category_theory.idempotents.basic: Yes mathlib4#3290 3a061790136d13594ec10c7c90d202335ac5d854
@@ -2893,7 +2893,7 @@ topology.discrete_quotient: Yes mathlib4#2157 d101e93197bb5f6ea89bd7ba386b7f7dff
 topology.extend_from: Yes mathlib4#2055 b363547b3113d350d053abdf2884e9850a56b205
 topology.extremally_disconnected: Yes mathlib4#3616 7e281deff072232a3c5b3e90034bd65dde396312
 topology.fiber_bundle.basic: Yes mathlib4#2862 0187644979f2d3e10a06e916a869c994facd9a87
-topology.fiber_bundle.constructions: No mathlib4#3145 be2c24f56783935652cefffb4bfca7e4b25d167e
+topology.fiber_bundle.constructions: Yes mathlib4#3145 be2c24f56783935652cefffb4bfca7e4b25d167e
 topology.fiber_bundle.is_homeomorphic_trivial_bundle: Yes mathlib4#2132 be2c24f56783935652cefffb4bfca7e4b25d167e
 topology.fiber_bundle.trivialization: Yes mathlib4#2707 be2c24f56783935652cefffb4bfca7e4b25d167e
 topology.filter: Yes mathlib4#2117 4c19a16e4b705bf135cf9a80ac18fcc99c438514
