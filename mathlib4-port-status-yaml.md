@@ -12570,8 +12570,10 @@ measure_theory.constructions.borel_space.basic:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Constructions/BorelSpace/Basic.lean
-  mathlib4_pr: 4058
+  mathlib4_pr: 4064
   ported: false
   source:
     commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
@@ -12585,7 +12587,21 @@ measure_theory.constructions.borel_space.metrizable:
 measure_theory.constructions.pi:
   ported: false
 measure_theory.constructions.polish:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/MeasureTheory/Constructions/Polish.lean
+  mathlib4_pr: 4064
   ported: false
+  source:
+    commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+    repo: leanprover-community/mathlib
 measure_theory.constructions.prod:
   ported: false
 measure_theory.covering.besicovitch:
