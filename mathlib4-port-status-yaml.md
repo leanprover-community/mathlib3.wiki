@@ -721,7 +721,17 @@ algebra.direct_sum.finsupp:
     commit: aca0874a9ce95510752f4075f80f273172e9b177
     repo: leanprover-community/mathlib
 algebra.direct_sum.internal:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/DirectSum/Internal.lean
+  mathlib4_pr: 4078
   ported: false
+  source:
+    commit: 9936c3dfc04e5876f4368aeb2e60f8d8358d095a
+    repo: leanprover-community/mathlib
 algebra.direct_sum.module:
   mathlib4_file: Mathlib/Algebra/DirectSum/Module.lean
   mathlib4_pr: 2596
@@ -4023,7 +4033,12 @@ analysis.special_functions.polynomials:
 analysis.special_functions.pow.asymptotics:
   ported: false
 analysis.special_functions.pow.complex:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Pow/Complex.lean
+  mathlib4_pr: 4070
+  ported: true
+  source:
+    commit: 4fa54b337f7d52805480306db1b1439c741848c8
+    repo: leanprover-community/mathlib
 analysis.special_functions.pow.continuity:
   ported: false
 analysis.special_functions.pow.deriv:
@@ -12006,7 +12021,19 @@ linear_algebra.matrix.invariant_basis_number:
     commit: 843240b048bbb19942c581fd64caecbbe96337be
     repo: leanprover-community/mathlib
 linear_algebra.matrix.is_diag:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/IsDiag.lean
+  mathlib4_pr: 4079
   ported: false
+  source:
+    commit: 55e2dfde0cff928ce5c70926a3f2c7dee3e2dd99
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.ldl:
   ported: false
 linear_algebra.matrix.mv_polynomial:
@@ -14685,8 +14712,12 @@ ring_theory.ideal.idempotent_fg:
     repo: leanprover-community/mathlib
 ring_theory.ideal.local_ring:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/Ideal/LocalRing.lean
   mathlib4_pr: 4066
   ported: false

@@ -160,7 +160,7 @@ algebra.direct_sum.algebra: Yes mathlib4#4049 e5ba338e9ae4e7feae5027fd5198850971
 algebra.direct_sum.basic: Yes mathlib4#1923 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.direct_sum.decomposition: No mathlib4#3001 4e861f25ba5ceef42ba0712d8ffeb32f38ad6441
 algebra.direct_sum.finsupp: Yes mathlib4#2995 aca0874a9ce95510752f4075f80f273172e9b177
-algebra.direct_sum.internal: 'No'
+algebra.direct_sum.internal: No mathlib4#4078 9936c3dfc04e5876f4368aeb2e60f8d8358d095a
 algebra.direct_sum.module: Yes mathlib4#2596 6623e6af705e97002a9054c1c05a980180276fc1
 algebra.direct_sum.ring: Yes mathlib4#1968 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.divisibility.basic: Yes mathlib4#833 e8638a0fcaf73e4500469f368ef9494e495099b3
@@ -792,7 +792,7 @@ analysis.special_functions.non_integrable: 'No'
 analysis.special_functions.polar_coord: 'No'
 analysis.special_functions.polynomials: Yes mathlib4#3478 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.special_functions.pow.asymptotics: 'No'
-analysis.special_functions.pow.complex: 'No'
+analysis.special_functions.pow.complex: Yes mathlib4#4070 4fa54b337f7d52805480306db1b1439c741848c8
 analysis.special_functions.pow.continuity: 'No'
 analysis.special_functions.pow.deriv: 'No'
 analysis.special_functions.pow.nnreal: 'No'
@@ -2082,7 +2082,7 @@ linear_algebra.matrix.finite_dimensional: Yes mathlib4#3698 b1c23399f01266afe392
 linear_algebra.matrix.general_linear_group: 'No'
 linear_algebra.matrix.hermitian: 'No'
 linear_algebra.matrix.invariant_basis_number: Yes mathlib4#3697 843240b048bbb19942c581fd64caecbbe96337be
-linear_algebra.matrix.is_diag: 'No'
+linear_algebra.matrix.is_diag: No mathlib4#4079 55e2dfde0cff928ce5c70926a3f2c7dee3e2dd99
 linear_algebra.matrix.ldl: 'No'
 linear_algebra.matrix.mv_polynomial: Yes mathlib4#3547 3e068ece210655b7b9a9477c3aff38a492400aa1
 linear_algebra.matrix.nondegenerate: Yes mathlib4#3564 2a32c70c78096758af93e997b978a5d461007b4f
