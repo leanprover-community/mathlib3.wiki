@@ -451,10 +451,6 @@ algebra.category.Mon.filtered_colimits:
   ported: false
 algebra.category.Mon.limits:
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   - color: 06e039
@@ -3879,17 +3875,7 @@ analysis.normed_space.matrix_exponential:
 analysis.normed_space.mazur_ulam:
   ported: false
 analysis.normed_space.multilinear:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Analysis/NormedSpace/Multilinear.lean
-  mathlib4_pr: 4057
   ported: false
-  source:
-    commit: 284fdd2962e67d2932fa3a79ce19fcf92d38e228
-    repo: leanprover-community/mathlib
 analysis.normed_space.operator_norm:
   mathlib4_file: Mathlib/Analysis/NormedSpace/OperatorNorm.lean
   mathlib4_pr: 3903
