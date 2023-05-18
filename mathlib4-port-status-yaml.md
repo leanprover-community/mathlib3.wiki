@@ -12022,10 +12022,10 @@ linear_algebra.matrix.invariant_basis_number:
     repo: leanprover-community/mathlib
 linear_algebra.matrix.is_diag:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/IsDiag.lean
   mathlib4_pr: 4079
   ported: false
@@ -12346,10 +12346,10 @@ linear_algebra.tensor_product:
     repo: leanprover-community/mathlib
 linear_algebra.tensor_product.matrix:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/TensorProduct/Matrix.lean
   mathlib4_pr: 4080
   ported: false
@@ -14716,10 +14716,10 @@ ring_theory.ideal.idempotent_fg:
     repo: leanprover-community/mathlib
 ring_theory.ideal.local_ring:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Ideal/LocalRing.lean
   mathlib4_pr: 4066
   ported: false
@@ -16156,10 +16156,10 @@ topology.category.Top.opens:
     repo: leanprover-community/mathlib
 topology.category.TopCommRing:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Category/TopCommRingCat.lean
   mathlib4_pr: 3975
   ported: false
