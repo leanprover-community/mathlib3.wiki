@@ -2889,14 +2889,9 @@ algebraic_topology.fundamental_groupoid.induced_maps:
 algebraic_topology.fundamental_groupoid.product:
   ported: false
 algebraic_topology.fundamental_groupoid.punit:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicTopology/FundamentalGroupoid/PUnit.lean
   mathlib4_pr: 4053
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
@@ -4016,8 +4011,8 @@ analysis.special_functions.pow.asymptotics:
   ported: false
 analysis.special_functions.pow.complex:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Pow/Complex.lean

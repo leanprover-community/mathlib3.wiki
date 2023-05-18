@@ -517,7 +517,7 @@ algebraic_topology.fundamental_groupoid.basic: Yes mathlib4#3955 3d7987cda72abc4
 algebraic_topology.fundamental_groupoid.fundamental_group: Yes mathlib4#4051 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebraic_topology.fundamental_groupoid.induced_maps: 'No'
 algebraic_topology.fundamental_groupoid.product: 'No'
-algebraic_topology.fundamental_groupoid.punit: No mathlib4#4053 70fd9563a21e7b963887c9360bd29b2393e6225a
+algebraic_topology.fundamental_groupoid.punit: Yes mathlib4#4053 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebraic_topology.fundamental_groupoid.simply_connected: 'No'
 algebraic_topology.nerve: Yes mathlib4#3693 841aef25c9d7a5a5d63a3dcf7bc43386b2c206d6
 algebraic_topology.simplex_category: Yes mathlib4#3286 e8ac6315bcfcbaf2d19a046719c3b553206dac75
