@@ -727,10 +727,10 @@ algebra.direct_sum.finsupp:
     repo: leanprover-community/mathlib
 algebra.direct_sum.internal:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/DirectSum/Internal.lean
   mathlib4_pr: 4078
   ported: false
@@ -1556,10 +1556,10 @@ algebra.module.big_operators:
     repo: leanprover-community/mathlib
 algebra.module.bimodule:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Module/Bimodule.lean
   mathlib4_pr: 4077
   ported: false
