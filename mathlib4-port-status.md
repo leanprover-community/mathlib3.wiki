@@ -478,7 +478,7 @@ algebraic_geometry.morphisms.quasi_separated: 'No'
 algebraic_geometry.morphisms.ring_hom_properties: 'No'
 algebraic_geometry.morphisms.universally_closed: 'No'
 algebraic_geometry.open_immersion: 'No'
-algebraic_geometry.presheafed_space: 'No'
+algebraic_geometry.presheafed_space: No mathlib4#4093 d39590fc8728fbf6743249802486f8c91ffe07bc
 algebraic_geometry.presheafed_space.gluing: 'No'
 algebraic_geometry.presheafed_space.has_colimits: 'No'
 algebraic_geometry.prime_spectrum.basic: 'No'

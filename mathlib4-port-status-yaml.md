@@ -2709,7 +2709,17 @@ algebraic_geometry.morphisms.universally_closed:
 algebraic_geometry.open_immersion:
   ported: false
 algebraic_geometry.presheafed_space:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/AlgebraicGeometry/PresheafedSpace.lean
+  mathlib4_pr: 4093
   ported: false
+  source:
+    commit: d39590fc8728fbf6743249802486f8c91ffe07bc
+    repo: leanprover-community/mathlib
 algebraic_geometry.presheafed_space.gluing:
   ported: false
 algebraic_geometry.presheafed_space.has_colimits:
