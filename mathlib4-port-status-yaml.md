@@ -3745,14 +3745,9 @@ analysis.normed_space.compact_operator:
 analysis.normed_space.complemented:
   ported: false
 analysis.normed_space.completion:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/Completion.lean
   mathlib4_pr: 4072
-  ported: false
+  ported: true
   source:
     commit: d3af0609f6db8691dffdc3e1fb7feb7da72698f2
     repo: leanprover-community/mathlib
@@ -10660,6 +10655,9 @@ data.zmod.parity:
     commit: 048240e809f04e2bde02482ab44bc230744cc6c9
     repo: leanprover-community/mathlib
 data.zmod.quotient:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   mathlib4_file: Mathlib/Data/ZMod/Quotient.lean
   mathlib4_pr: 4074
   ported: false
@@ -12278,6 +12276,15 @@ linear_algebra.span:
 linear_algebra.std_basis:
   mathlib4_file: Mathlib/LinearAlgebra/StdBasis.lean
   mathlib4_pr: 3264
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 4076
   ported: true
   source:
     commit: f2edd790f6c6e1d660515f76768f63cb717434d7
@@ -16061,6 +16068,15 @@ topology.category.Top.limits.basic:
 topology.category.Top.limits.cofiltered:
   mathlib4_file: Mathlib/Topology/Category/Top/Limits/Cofiltered.lean
   mathlib4_pr: 3855
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 4076
   ported: true
   source:
     commit: 8195826f5c428fc283510bc67303dd4472d78498
@@ -16068,6 +16084,15 @@ topology.category.Top.limits.cofiltered:
 topology.category.Top.limits.konig:
   mathlib4_file: Mathlib/Topology/Category/Top/Limits/Konig.lean
   mathlib4_pr: 3853
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 4076
   ported: true
   source:
     commit: 8195826f5c428fc283510bc67303dd4472d78498
@@ -16660,6 +16685,15 @@ topology.metric_space.isometric_smul:
 topology.metric_space.isometry:
   mathlib4_file: Mathlib/Topology/MetricSpace/Isometry.lean
   mathlib4_pr: 2651
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 4076
   ported: true
   source:
     commit: 832a8ba8f10f11fea99367c469ff802e69a5b8ec
