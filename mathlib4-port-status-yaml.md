@@ -4335,17 +4335,27 @@ category_theory.bicategory.basic:
     commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
     repo: leanprover-community/mathlib
 category_theory.bicategory.coherence:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Bicategory/Coherence.lean
+  mathlib4_pr: 4062
   ported: false
+  source:
+    commit: f187f1074fa1857c94589cc653c786cadc4c35ff
+    repo: leanprover-community/mathlib
 category_theory.bicategory.coherence_tactic:
   ported: false
 category_theory.bicategory.free:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Bicategory/Free.lean
-  mathlib4_pr: 2482
+  mathlib4_pr: 4062
   ported: false
   source:
     commit: 3d7987cda72abc473c7cdbbb075170e9ac620042
@@ -14694,7 +14704,12 @@ ring_theory.is_tensor_product:
 ring_theory.jacobson:
   ported: false
 ring_theory.jacobson_ideal:
+  mathlib4_file: Mathlib/RingTheory/JacobsonIdeal.lean
+  mathlib4_pr: 4061
   ported: false
+  source:
+    commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
+    repo: leanprover-community/mathlib
 ring_theory.kaehler:
   ported: false
 ring_theory.laurent_series:

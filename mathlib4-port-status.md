@@ -855,9 +855,9 @@ category_theory.arrow: Yes mathlib4#2315 32253a1a1071173b33dc7d6a218cf722c6feb51
 category_theory.balanced: Yes mathlib4#2313 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.bicategory.End: Yes mathlib4#2454 6abb6de90754c5613a3aab6261eea9e5c72d539d
 category_theory.bicategory.basic: Yes mathlib4#2126 4c19a16e4b705bf135cf9a80ac18fcc99c438514
-category_theory.bicategory.coherence: 'No'
+category_theory.bicategory.coherence: No mathlib4#4062 f187f1074fa1857c94589cc653c786cadc4c35ff
 category_theory.bicategory.coherence_tactic: 'No'
-category_theory.bicategory.free: No mathlib4#2482 3d7987cda72abc473c7cdbbb075170e9ac620042
+category_theory.bicategory.free: No mathlib4#4062 3d7987cda72abc473c7cdbbb075170e9ac620042
 category_theory.bicategory.functor: Yes mathlib4#2301 369525b73f229ccd76a6ec0e0e0bf2be57599768
 category_theory.bicategory.functor_bicategory: 'No'
 category_theory.bicategory.locally_discrete: Yes mathlib4#2813 c9c9fa15fec7ca18e9ec97306fb8764bfe988a7e
@@ -2629,7 +2629,7 @@ ring_theory.integrally_closed: 'No'
 ring_theory.is_adjoin_root: 'No'
 ring_theory.is_tensor_product: 'No'
 ring_theory.jacobson: 'No'
-ring_theory.jacobson_ideal: 'No'
+ring_theory.jacobson_ideal: No mathlib4#4061 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 ring_theory.kaehler: 'No'
 ring_theory.laurent_series: 'No'
 ring_theory.local_properties: 'No'
