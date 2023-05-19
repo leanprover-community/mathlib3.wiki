@@ -5795,10 +5795,12 @@ category_theory.monoidal.natural_transformation:
     repo: leanprover-community/mathlib
 category_theory.monoidal.of_chosen_finite_products.basic:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/OfChosenFiniteProducts/Basic.lean
   mathlib4_pr: 4115
   ported: false
@@ -15253,8 +15255,6 @@ ring_theory.polynomial_algebra:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/PolynomialAlgebra.lean
   mathlib4_pr: 4106
   ported: false
