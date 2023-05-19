@@ -5791,18 +5791,9 @@ category_theory.monoidal.natural_transformation:
     commit: d047eb4671130d5998b185e49a0443a0d2e9b191
     repo: leanprover-community/mathlib
 category_theory.monoidal.of_chosen_finite_products.basic:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/OfChosenFiniteProducts/Basic.lean
   mathlib4_pr: 4115
-  ported: false
+  ported: true
   source:
     commit: 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
     repo: leanprover-community/mathlib
