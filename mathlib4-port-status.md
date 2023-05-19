@@ -2764,7 +2764,8 @@ set_theory.game.domineering: 'No'
 set_theory.game.impartial: 'No'
 set_theory.game.nim: 'No'
 set_theory.game.ordinal: 'No'
-set_theory.game.pgame: No Contains a local tactic `pgame_wf_tac`
+set_theory.game.pgame: Yes mathlib4#1512 dc9e5ba64653e017743ba5d2c28e42f9f486bf99
+  Contains a local tactic `pgame_wf_tac`
 set_theory.game.short: 'No'
 set_theory.game.state: 'No'
 set_theory.lists: Yes mathlib4#1575 497d1e06409995dd8ec95301fa8d8f3480187f4c
@@ -2869,16 +2870,16 @@ topology.category.Profinite.as_limit: Yes mathlib4#3875 d101e93197bb5f6ea89bd7ba
 topology.category.Profinite.basic: Yes mathlib4#3705 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.category.Profinite.cofiltered_limit: 'No'
 topology.category.Profinite.projective: Yes mathlib4#3746 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
-topology.category.Top.adjunctions: Yes mathlib4#3390 f7baecbb54bd0f24f228576f97b1752fc3c9b318
-topology.category.Top.basic: Yes mathlib4#2993 bcfa726826abd57587355b4b5b7e78ad6527b7e4
-topology.category.Top.epi_mono: Yes mathlib4#3394 70fd9563a21e7b963887c9360bd29b2393e6225a
-topology.category.Top.limits.basic: Yes mathlib4#3487 178a32653e369dce2da68dc6b2694e385d484ef1
-topology.category.Top.limits.cofiltered: Yes mathlib4#3855 8195826f5c428fc283510bc67303dd4472d78498
-topology.category.Top.limits.konig: Yes mathlib4#3853 8195826f5c428fc283510bc67303dd4472d78498
-topology.category.Top.limits.products: Yes mathlib4#3709 178a32653e369dce2da68dc6b2694e385d484ef1
-topology.category.Top.limits.pullbacks: Yes mathlib4#3802 178a32653e369dce2da68dc6b2694e385d484ef1
-topology.category.Top.open_nhds: Yes mathlib4#3834 1ec4876214bf9f1ddfbf97ae4b0d777ebd5d6938
-topology.category.Top.opens: Yes mathlib4#3662 d39590fc8728fbf6743249802486f8c91ffe07bc
+topology.category.Top.adjunctions: Yes mathlib4#4089 f7baecbb54bd0f24f228576f97b1752fc3c9b318
+topology.category.Top.basic: Yes mathlib4#4089 bcfa726826abd57587355b4b5b7e78ad6527b7e4
+topology.category.Top.epi_mono: Yes mathlib4#4089 70fd9563a21e7b963887c9360bd29b2393e6225a
+topology.category.Top.limits.basic: Yes mathlib4#4089 178a32653e369dce2da68dc6b2694e385d484ef1
+topology.category.Top.limits.cofiltered: Yes mathlib4#4089 8195826f5c428fc283510bc67303dd4472d78498
+topology.category.Top.limits.konig: Yes mathlib4#4089 8195826f5c428fc283510bc67303dd4472d78498
+topology.category.Top.limits.products: Yes mathlib4#4089 178a32653e369dce2da68dc6b2694e385d484ef1
+topology.category.Top.limits.pullbacks: Yes mathlib4#4089 178a32653e369dce2da68dc6b2694e385d484ef1
+topology.category.Top.open_nhds: Yes mathlib4#4089 1ec4876214bf9f1ddfbf97ae4b0d777ebd5d6938
+topology.category.Top.opens: Yes mathlib4#4089 d39590fc8728fbf6743249802486f8c91ffe07bc
 topology.category.TopCommRing: Yes mathlib4#3975 9a59dcb7a2d06bf55da57b9030169219980660cd
 topology.category.UniformSpace: 'No'
 topology.compact_open: Yes mathlib4#2123 4c19a16e4b705bf135cf9a80ac18fcc99c438514

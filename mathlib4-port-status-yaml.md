@@ -388,8 +388,8 @@ algebra.category.Module.images:
   ported: false
 algebra.category.Module.kernels:
   labels:
-  - color: c5c5c5
-    name: please-adopt
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Kernels.lean
@@ -15520,7 +15520,12 @@ set_theory.game.ordinal:
 set_theory.game.pgame:
   comment:
     message: Contains a local tactic `pgame_wf_tac`
-  ported: false
+  mathlib4_file: Mathlib/SetTheory/Game/PGame.lean
+  mathlib4_pr: 1512
+  ported: true
+  source:
+    commit: dc9e5ba64653e017743ba5d2c28e42f9f486bf99
+    repo: leanprover-community/mathlib
 set_theory.game.short:
   ported: false
 set_theory.game.state:
@@ -16217,71 +16222,71 @@ topology.category.Profinite.projective:
     commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
     repo: leanprover-community/mathlib
 topology.category.Top.adjunctions:
-  mathlib4_file: Mathlib/Topology/Category/Top/Adjunctions.lean
-  mathlib4_pr: 3390
+  mathlib4_file: Mathlib/Topology/Category/TopCat/Adjunctions.lean
+  mathlib4_pr: 4089
   ported: true
   source:
     commit: f7baecbb54bd0f24f228576f97b1752fc3c9b318
     repo: leanprover-community/mathlib
 topology.category.Top.basic:
-  mathlib4_file: Mathlib/Topology/Category/Top/Basic.lean
-  mathlib4_pr: 2993
+  mathlib4_file: Mathlib/Topology/Category/TopCat/Basic.lean
+  mathlib4_pr: 4089
   ported: true
   source:
     commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
     repo: leanprover-community/mathlib
 topology.category.Top.epi_mono:
-  mathlib4_file: Mathlib/Topology/Category/Top/EpiMono.lean
-  mathlib4_pr: 3394
+  mathlib4_file: Mathlib/Topology/Category/TopCat/EpiMono.lean
+  mathlib4_pr: 4089
   ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 topology.category.Top.limits.basic:
-  mathlib4_file: Mathlib/Topology/Category/Top/Limits/Basic.lean
-  mathlib4_pr: 3487
+  mathlib4_file: Mathlib/Topology/Category/TopCat/Limits/Basic.lean
+  mathlib4_pr: 4089
   ported: true
   source:
     commit: 178a32653e369dce2da68dc6b2694e385d484ef1
     repo: leanprover-community/mathlib
 topology.category.Top.limits.cofiltered:
-  mathlib4_file: Mathlib/Topology/Category/Top/Limits/Cofiltered.lean
-  mathlib4_pr: 3855
+  mathlib4_file: Mathlib/Topology/Category/TopCat/Limits/Cofiltered.lean
+  mathlib4_pr: 4089
   ported: true
   source:
     commit: 8195826f5c428fc283510bc67303dd4472d78498
     repo: leanprover-community/mathlib
 topology.category.Top.limits.konig:
-  mathlib4_file: Mathlib/Topology/Category/Top/Limits/Konig.lean
-  mathlib4_pr: 3853
+  mathlib4_file: Mathlib/Topology/Category/TopCat/Limits/Konig.lean
+  mathlib4_pr: 4089
   ported: true
   source:
     commit: 8195826f5c428fc283510bc67303dd4472d78498
     repo: leanprover-community/mathlib
 topology.category.Top.limits.products:
-  mathlib4_file: Mathlib/Topology/Category/Top/Limits/Products.lean
-  mathlib4_pr: 3709
+  mathlib4_file: Mathlib/Topology/Category/TopCat/Limits/Products.lean
+  mathlib4_pr: 4089
   ported: true
   source:
     commit: 178a32653e369dce2da68dc6b2694e385d484ef1
     repo: leanprover-community/mathlib
 topology.category.Top.limits.pullbacks:
-  mathlib4_file: Mathlib/Topology/Category/Top/Limits/Pullbacks.lean
-  mathlib4_pr: 3802
+  mathlib4_file: Mathlib/Topology/Category/TopCat/Limits/Pullbacks.lean
+  mathlib4_pr: 4089
   ported: true
   source:
     commit: 178a32653e369dce2da68dc6b2694e385d484ef1
     repo: leanprover-community/mathlib
 topology.category.Top.open_nhds:
-  mathlib4_file: Mathlib/Topology/Category/Top/OpenNhds.lean
-  mathlib4_pr: 3834
+  mathlib4_file: Mathlib/Topology/Category/TopCat/OpenNhds.lean
+  mathlib4_pr: 4089
   ported: true
   source:
     commit: 1ec4876214bf9f1ddfbf97ae4b0d777ebd5d6938
     repo: leanprover-community/mathlib
 topology.category.Top.opens:
-  mathlib4_file: Mathlib/Topology/Category/Top/Opens.lean
-  mathlib4_pr: 3662
+  mathlib4_file: Mathlib/Topology/Category/TopCat/Opens.lean
+  mathlib4_pr: 4089
   ported: true
   source:
     commit: d39590fc8728fbf6743249802486f8c91ffe07bc
