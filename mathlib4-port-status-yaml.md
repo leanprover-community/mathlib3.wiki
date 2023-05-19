@@ -3302,6 +3302,8 @@ analysis.convex.cone.basic:
   comment:
     message: Please wait for mathlib3#16266
   ported: false
+analysis.convex.cone.dual:
+  ported: false
 analysis.convex.cone.proper:
   ported: false
 analysis.convex.contractible:
