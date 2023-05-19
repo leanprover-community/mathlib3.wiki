@@ -2659,7 +2659,7 @@ ring_theory.localization.module: Yes mathlib4#3129 2e59a6de168f95d16b16d217b808a
 ring_theory.localization.norm: 'No'
 ring_theory.localization.num_denom: Yes mathlib4#3044 831c494092374cfe9f50591ed0ac81a25efc5b86
 ring_theory.localization.submodule: Yes mathlib4#3514 1ebb20602a8caef435ce47f6373e1aa40851a177
-ring_theory.matrix_algebra: 'No'
+ring_theory.matrix_algebra: Yes mathlib4#4063 6c351a8fb9b06e5a542fdf427bfb9f46724f9453
 ring_theory.multiplicity: Yes mathlib4#2962 e8638a0fcaf73e4500469f368ef9494e495099b3
 ring_theory.mv_polynomial.basic: Yes mathlib4#3329 019ead10c09bb91f49b1b7005d442960b1e0485f
 ring_theory.mv_polynomial.homogeneous: 'No'

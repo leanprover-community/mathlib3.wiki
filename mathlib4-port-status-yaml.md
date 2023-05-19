@@ -10154,8 +10154,6 @@ data.set.Union_lift:
   - labels:
     - color: ffee44
       name: awaiting-review
-    - color: f9c109
-      name: needs-mathlib-SHA
     - color: acff3f
       name: easy
     - color: D4C5F9
@@ -14972,7 +14970,12 @@ ring_theory.localization.submodule:
     commit: 1ebb20602a8caef435ce47f6373e1aa40851a177
     repo: leanprover-community/mathlib
 ring_theory.matrix_algebra:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/MatrixAlgebra.lean
+  mathlib4_pr: 4063
+  ported: true
+  source:
+    commit: 6c351a8fb9b06e5a542fdf427bfb9f46724f9453
+    repo: leanprover-community/mathlib
 ring_theory.multiplicity:
   mathlib4_file: Mathlib/RingTheory/Multiplicity.lean
   mathlib4_pr: 2962
