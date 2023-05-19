@@ -533,10 +533,10 @@ algebra.char_p.local_ring:
     repo: leanprover-community/mathlib
 algebra.char_p.mixed_char_zero:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/CharP/MixedCharZero.lean
   mathlib4_pr: 3222
   ported: false
