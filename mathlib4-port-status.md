@@ -653,7 +653,7 @@ analysis.convex.star: Yes mathlib4#3050 9003f28797c0664a49e4179487267c494477d853
 analysis.convex.stone_separation: Yes mathlib4#3686 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
 analysis.convex.strict: Yes mathlib4#3148 84dc0bd6619acaea625086d6f53cb35cdd554219
 analysis.convex.strict_convex_between: 'No'
-analysis.convex.strict_convex_space: 'No'
+analysis.convex.strict_convex_space: No mathlib4#4120 a63928c34ec358b5edcda2bf7513c50052a5230f
 analysis.convex.topology: Yes mathlib4#3624 0e3aacdc98d25e0afe035c452d876d28cbffaa7e
 analysis.convex.uniform: 'No'
 analysis.convolution: 'No'
@@ -718,7 +718,7 @@ analysis.normed.ring.seminorm: Yes mathlib4#3211 7ea604785a41a0681eac70c5a823724
 analysis.normed_space.M_structure: Yes mathlib4#2915 d11893b411025250c8e61ff2f12ccbd7ee35ab15
 analysis.normed_space.add_torsor: Yes mathlib4#3477 78261225eb5cedc61c5c74ecb44e5b385d13b733
 analysis.normed_space.add_torsor_bases: 'No'
-analysis.normed_space.affine_isometry: 'No'
+analysis.normed_space.affine_isometry: Yes mathlib4#3651 f0c8bf9245297a541f468be517f1bde6195105e9
 analysis.normed_space.algebra: 'No'
 analysis.normed_space.ball_action: Yes mathlib4#3513 3339976e2bcae9f1c81e620836d1eb736e3c4700
 analysis.normed_space.banach: 'No'

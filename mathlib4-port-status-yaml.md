@@ -3482,7 +3482,17 @@ analysis.convex.strict:
 analysis.convex.strict_convex_between:
   ported: false
 analysis.convex.strict_convex_space:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Convex/StrictConvexSpace.lean
+  mathlib4_pr: 4120
   ported: false
+  source:
+    commit: a63928c34ec358b5edcda2bf7513c50052a5230f
+    repo: leanprover-community/mathlib
 analysis.convex.topology:
   mathlib4_file: Mathlib/Analysis/Convex/Topology.lean
   mathlib4_pr: 3624
@@ -3760,7 +3770,12 @@ analysis.normed_space.add_torsor:
 analysis.normed_space.add_torsor_bases:
   ported: false
 analysis.normed_space.affine_isometry:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/AffineIsometry.lean
+  mathlib4_pr: 3651
+  ported: true
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 analysis.normed_space.algebra:
   ported: false
 analysis.normed_space.ball_action:
