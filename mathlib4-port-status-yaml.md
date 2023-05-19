@@ -12677,7 +12677,7 @@ measure_theory.constructions.borel_space.basic:
   mathlib4_pr: 4073
   ported: false
   source:
-    commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+    commit: 20d5763051978e9bc6428578ed070445df6a18b3
     repo: leanprover-community/mathlib
 measure_theory.constructions.borel_space.complex:
   ported: false
