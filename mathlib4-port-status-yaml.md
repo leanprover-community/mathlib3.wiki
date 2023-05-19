@@ -14681,8 +14681,8 @@ ring_theory.filtration:
   ported: false
 ring_theory.finite_presentation:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/FinitePresentation.lean
