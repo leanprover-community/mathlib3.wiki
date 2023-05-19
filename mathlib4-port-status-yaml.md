@@ -426,7 +426,7 @@ algebra.category.Module.projective:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  mathlib4_file: Mathlib/Algebra/Category/Module/Projective.lean
+  mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Projective.lean
   mathlib4_pr: 3964
   ported: false
   source:
