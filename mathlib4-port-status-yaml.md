@@ -3142,7 +3142,17 @@ analysis.calculus.fderiv_measurable:
 analysis.calculus.fderiv_symmetric:
   ported: false
 analysis.calculus.formal_multilinear_series:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Calculus/FormalMultilinearSeries.lean
+  mathlib4_pr: 4114
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.calculus.implicit:
   ported: false
 analysis.calculus.inverse:
@@ -5784,7 +5794,17 @@ category_theory.monoidal.natural_transformation:
     commit: d047eb4671130d5998b185e49a0443a0d2e9b191
     repo: leanprover-community/mathlib
 category_theory.monoidal.of_chosen_finite_products.basic:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/OfChosenFiniteProducts/Basic.lean
+  mathlib4_pr: 4115
   ported: false
+  source:
+    commit: 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
+    repo: leanprover-community/mathlib
 category_theory.monoidal.of_chosen_finite_products.symmetric:
   ported: false
 category_theory.monoidal.of_has_finite_products:
