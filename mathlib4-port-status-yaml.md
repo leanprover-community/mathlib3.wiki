@@ -12041,7 +12041,17 @@ linear_algebra.matrix.block:
     commit: 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
     repo: leanprover-community/mathlib
 linear_algebra.matrix.charpoly.basic:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/Charpoly/Basic.lean
+  mathlib4_pr: 4118
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.charpoly.coeff:
   ported: false
 linear_algebra.matrix.charpoly.finite_field:
@@ -15253,12 +15263,12 @@ ring_theory.polynomial.vieta:
     repo: leanprover-community/mathlib
 ring_theory.polynomial_algebra:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/PolynomialAlgebra.lean
-  mathlib4_pr: 4106
+  mathlib4_pr: 4118
   ported: false
   source:
     commit: 565eb991e264d0db702722b4bde52ee5173c9950
