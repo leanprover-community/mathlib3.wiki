@@ -15494,11 +15494,11 @@ set_theory.game.pgame:
   comment:
     message: Contains a local tactic `pgame_wf_tac`
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  mathlib4_file: Mathlib/SetTheory/Game/Pgame.lean
+  - color: 06e039
+    name: ready-to-merge
+  mathlib4_file: Mathlib/SetTheory/Game/PGame.lean
   mathlib4_pr: 1512
   ported: false
   source:
