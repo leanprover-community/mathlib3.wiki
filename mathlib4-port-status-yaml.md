@@ -3763,10 +3763,10 @@ analysis.normed_space.banach:
   ported: false
 analysis.normed_space.banach_steinhaus:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/BanachSteinhaus.lean
   mathlib4_pr: 4111
   ported: false
@@ -10150,7 +10150,7 @@ data.set.Union_lift:
   mathlib4_pr: 1193
   ported: true
   source:
-    commit: 207cfac9fcd06138865b5d04f7091e46d9320432
+    commit: 5a4ea8453f128345f73cc656e80a49de2a54f481
     repo: leanprover-community/mathlib
 data.set.accumulate:
   mathlib4_file: Mathlib/Data/Set/Accumulate.lean

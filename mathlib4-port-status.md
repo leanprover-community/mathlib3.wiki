@@ -1728,7 +1728,7 @@ data.seq.computation: Yes mathlib4#1216 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 data.seq.parallel: Yes mathlib4#3512 a7e36e48519ab281320c4d192da6a7b348ce40ad
 data.seq.seq: Yes mathlib4#3187 a7e36e48519ab281320c4d192da6a7b348ce40ad
 data.seq.wseq: Yes mathlib4#3405 a7e36e48519ab281320c4d192da6a7b348ce40ad
-data.set.Union_lift: Yes mathlib4#1193 207cfac9fcd06138865b5d04f7091e46d9320432
+data.set.Union_lift: Yes mathlib4#1193 5a4ea8453f128345f73cc656e80a49de2a54f481
 data.set.accumulate: Yes mathlib4#1210 207cfac9fcd06138865b5d04f7091e46d9320432
 data.set.basic: Yes mathlib4#892 9ac7c0c8c4d7a535ec3e5b34b8859aab9233b2f4
 data.set.bool_indicator: Yes mathlib4#988 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
