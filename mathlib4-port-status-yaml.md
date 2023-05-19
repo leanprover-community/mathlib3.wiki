@@ -12667,6 +12667,9 @@ measure_theory.card_measurable_space:
 measure_theory.category.Meas:
   ported: false
 measure_theory.constructions.borel_space.basic:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   mathlib4_file: Mathlib/MeasureTheory/Constructions/BorelSpace/Basic.lean
   mathlib4_pr: 4103
   ported: false
@@ -12813,6 +12816,9 @@ measure_theory.function.lp_order:
 measure_theory.function.lp_space:
   ported: false
 measure_theory.function.simple_func:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   mathlib4_file: Mathlib/MeasureTheory/Function/SimpleFunc.lean
   mathlib4_pr: 4103
   ported: false
@@ -12911,6 +12917,9 @@ measure_theory.integral.interval_integral:
 measure_theory.integral.layercake:
   ported: false
 measure_theory.integral.lebesgue:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   mathlib4_file: Mathlib/MeasureTheory/Integral/Lebesgue.lean
   mathlib4_pr: 4103
   ported: false
@@ -12979,6 +12988,9 @@ measure_theory.measure.doubling:
 measure_theory.measure.finite_measure:
   ported: false
 measure_theory.measure.giry_monad:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   mathlib4_file: Mathlib/MeasureTheory/Measure/GiryMonad.lean
   mathlib4_pr: 4103
   ported: false
