@@ -2588,8 +2588,8 @@ algebra.star.module:
   mathlib4_pr: 2441
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4102
@@ -10145,8 +10145,8 @@ data.set.Union_lift:
   mathlib4_pr: 1193
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: acff3f
       name: easy
     - color: D4C5F9
@@ -14915,14 +14915,9 @@ ring_theory.local_properties:
 ring_theory.localization.as_subring:
   ported: false
 ring_theory.localization.at_prime:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Localization/AtPrime.lean
   mathlib4_pr: 4086
-  ported: false
+  ported: true
   source:
     commit: b86c528d08a52a1fdb50d999232408e1c7e85d7d
     repo: leanprover-community/mathlib
