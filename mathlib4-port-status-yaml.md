@@ -9116,10 +9116,10 @@ data.nat.factorial.cast:
     repo: leanprover-community/mathlib
 data.nat.factorial.double_factorial:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Nat/Factorial/DoubleFactorial.lean
   mathlib4_pr: 4117
   ported: false
@@ -12042,6 +12042,8 @@ linear_algebra.matrix.block:
     repo: leanprover-community/mathlib
 linear_algebra.matrix.charpoly.basic:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   - color: E96E5B
@@ -15263,6 +15265,8 @@ ring_theory.polynomial.vieta:
     repo: leanprover-community/mathlib
 ring_theory.polynomial_algebra:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   - color: E96E5B
