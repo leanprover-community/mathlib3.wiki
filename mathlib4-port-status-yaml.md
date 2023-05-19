@@ -3762,7 +3762,17 @@ analysis.normed_space.ball_action:
 analysis.normed_space.banach:
   ported: false
 analysis.normed_space.banach_steinhaus:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/NormedSpace/BanachSteinhaus.lean
+  mathlib4_pr: 4111
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.normed_space.basic:
   mathlib4_file: Mathlib/Analysis/NormedSpace/Basic.lean
   mathlib4_pr: 3280
@@ -10138,15 +10148,6 @@ data.seq.wseq:
 data.set.Union_lift:
   mathlib4_file: Mathlib/Data/Set/UnionLift.lean
   mathlib4_pr: 1193
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: acff3f
-      name: easy
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4071
   ported: true
   source:
     commit: 207cfac9fcd06138865b5d04f7091e46d9320432
