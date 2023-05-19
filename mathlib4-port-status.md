@@ -2179,7 +2179,7 @@ logic.small.list: Yes mathlib4#1701 509de852e1de55e1efa8eacfa11df0823f26f226
 logic.unique: Yes mathlib4#512 c4658a649d216f57e99621708b09dcb3dcccbd23
 measure_theory.card_measurable_space: Yes mathlib4#2516 f2b108e8e97ba393f22bf794989984ddcc1da89b
 measure_theory.category.Meas: 'No'
-measure_theory.constructions.borel_space.basic: No mathlib4#4103 20d5763051978e9bc6428578ed070445df6a18b3
+measure_theory.constructions.borel_space.basic: No mathlib4#4105 20d5763051978e9bc6428578ed070445df6a18b3
 measure_theory.constructions.borel_space.complex: No mathlib4#4095 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.constructions.borel_space.continuous_linear_map: 'No'
 measure_theory.constructions.borel_space.metrizable: 'No'
@@ -2229,7 +2229,7 @@ measure_theory.function.strongly_measurable.basic: 'No'
 measure_theory.function.strongly_measurable.inner: 'No'
 measure_theory.function.strongly_measurable.lp: 'No'
 measure_theory.function.uniform_integrable: 'No'
-measure_theory.group.action: 'No'
+measure_theory.group.action: No mathlib4#4105 f2ce6086713c78a7f880485f7917ea547a215982
 measure_theory.group.add_circle: 'No'
 measure_theory.group.arithmetic: Yes mathlib4#3823 a75898643b2d774cced9ae7c0b28c21663b99666
 measure_theory.group.fundamental_domain: 'No'
@@ -2289,7 +2289,7 @@ measure_theory.measure.open_pos: Yes mathlib4#3820 f2ce6086713c78a7f880485f7917e
 measure_theory.measure.outer_measure: Yes mathlib4#3674 32253a1a1071173b33dc7d6a218cf722c6feb514
 measure_theory.measure.portmanteau: 'No'
 measure_theory.measure.probability_measure: 'No'
-measure_theory.measure.regular: No mathlib4#4101 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+measure_theory.measure.regular: No mathlib4#4105 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.measure.stieltjes: No mathlib4#4067 20d5763051978e9bc6428578ed070445df6a18b3
 measure_theory.measure.sub: Yes mathlib4#3866 562bbf524c595c153470e53d36c57b6f891cc480
 measure_theory.measure.vector_measure: No mathlib4#4016 70a4f2197832bceab57d7f41379b2592d1110570
