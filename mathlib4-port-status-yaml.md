@@ -5736,14 +5736,9 @@ category_theory.monoidal.free.basic:
     commit: 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
     repo: leanprover-community/mathlib
 category_theory.monoidal.free.coherence:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Free/Coherence.lean
   mathlib4_pr: 3769
-  ported: false
+  ported: true
   source:
     commit: f187f1074fa1857c94589cc653c786cadc4c35ff
     repo: leanprover-community/mathlib
