@@ -3774,14 +3774,9 @@ analysis.normed_space.ball_action:
 analysis.normed_space.banach:
   ported: false
 analysis.normed_space.banach_steinhaus:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/BanachSteinhaus.lean
   mathlib4_pr: 4111
-  ported: false
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
@@ -14768,14 +14763,9 @@ ring_theory.euclidean_domain:
 ring_theory.filtration:
   ported: false
 ring_theory.finite_presentation:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/FinitePresentation.lean
   mathlib4_pr: 3316
-  ported: false
+  ported: true
   source:
     commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
     repo: leanprover-community/mathlib
