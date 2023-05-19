@@ -734,7 +734,7 @@ analysis.normed_space.dual: 'No'
 analysis.normed_space.dual_number: 'No'
 analysis.normed_space.enorm: No mathlib4#3469 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
 analysis.normed_space.exponential: 'No'
-analysis.normed_space.extend: No mathlib4#4069 3f655f5297b030a87d641ad4e825af8d9679eb0b
+analysis.normed_space.extend: 'No'
 analysis.normed_space.extr: Yes mathlib4#3418 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 analysis.normed_space.finite_dimension: 'No'
 analysis.normed_space.hahn_banach.extension: 'No'
@@ -3000,12 +3000,12 @@ topology.sets.order: Yes mathlib4#2232 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.sheaves.abelian: Yes mathlib4#3949 ac3ae212f394f508df43e37aa093722fa9b65d31
 topology.sheaves.forget: 'No'
 topology.sheaves.functors: 'No'
-topology.sheaves.limits: No mathlib4#4096 70fd9563a21e7b963887c9360bd29b2393e6225a
+topology.sheaves.limits: 'No'
 topology.sheaves.local_predicate: 'No'
 topology.sheaves.locally_surjective: 'No'
 topology.sheaves.operations: 'No'
 topology.sheaves.presheaf: Yes mathlib4#3828 8a318021995877a44630c898d0b2bc376fceef3b
-topology.sheaves.presheaf_of_functions: No mathlib4#4092 6c31dd6563a3745bf8e0b80bdd077167583ebb8f
+topology.sheaves.presheaf_of_functions: 'No'
 topology.sheaves.punit: 'No'
 topology.sheaves.sheaf: Yes mathlib4#4088 70fd9563a21e7b963887c9360bd29b2393e6225a
 topology.sheaves.sheaf_condition.equalizer_products: 'No'

@@ -2588,6 +2588,15 @@ algebra.star.free:
 algebra.star.module:
   mathlib4_file: Mathlib/Algebra/Star/Module.lean
   mathlib4_pr: 2441
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 4102
   ported: true
   source:
     commit: 30413fc89f202a090a54d78e540963ed3de0056e
@@ -3839,17 +3848,7 @@ analysis.normed_space.enorm:
 analysis.normed_space.exponential:
   ported: false
 analysis.normed_space.extend:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Analysis/NormedSpace/Extend.lean
-  mathlib4_pr: 4069
   ported: false
-  source:
-    commit: 3f655f5297b030a87d641ad4e825af8d9679eb0b
-    repo: leanprover-community/mathlib
 analysis.normed_space.extr:
   mathlib4_file: Mathlib/Analysis/NormedSpace/Extr.lean
   mathlib4_pr: 3418
@@ -12666,8 +12665,6 @@ measure_theory.constructions.borel_space.basic:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Constructions/BorelSpace/Basic.lean
   mathlib4_pr: 4101
   ported: false
@@ -13089,8 +13086,6 @@ measure_theory.measure.regular:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Measure/Regular.lean
   mathlib4_pr: 4101
   ported: false
@@ -17030,17 +17025,7 @@ topology.sheaves.forget:
 topology.sheaves.functors:
   ported: false
 topology.sheaves.limits:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Topology/Sheaves/Limits.lean
-  mathlib4_pr: 4096
   ported: false
-  source:
-    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
-    repo: leanprover-community/mathlib
 topology.sheaves.local_predicate:
   ported: false
 topology.sheaves.locally_surjective:
@@ -17055,17 +17040,7 @@ topology.sheaves.presheaf:
     commit: 8a318021995877a44630c898d0b2bc376fceef3b
     repo: leanprover-community/mathlib
 topology.sheaves.presheaf_of_functions:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Topology/Sheaves/PresheafOfFunctions.lean
-  mathlib4_pr: 4092
   ported: false
-  source:
-    commit: 6c31dd6563a3745bf8e0b80bdd077167583ebb8f
-    repo: leanprover-community/mathlib
 topology.sheaves.punit:
   ported: false
 topology.sheaves.sheaf:
