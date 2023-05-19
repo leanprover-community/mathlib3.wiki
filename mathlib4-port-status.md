@@ -2179,7 +2179,7 @@ logic.small.list: Yes mathlib4#1701 509de852e1de55e1efa8eacfa11df0823f26f226
 logic.unique: Yes mathlib4#512 c4658a649d216f57e99621708b09dcb3dcccbd23
 measure_theory.card_measurable_space: Yes mathlib4#2516 f2b108e8e97ba393f22bf794989984ddcc1da89b
 measure_theory.category.Meas: 'No'
-measure_theory.constructions.borel_space.basic: No mathlib4#4099 20d5763051978e9bc6428578ed070445df6a18b3
+measure_theory.constructions.borel_space.basic: No mathlib4#4101 20d5763051978e9bc6428578ed070445df6a18b3
 measure_theory.constructions.borel_space.complex: No mathlib4#4095 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.constructions.borel_space.continuous_linear_map: 'No'
 measure_theory.constructions.borel_space.metrizable: 'No'
@@ -2289,7 +2289,7 @@ measure_theory.measure.open_pos: Yes mathlib4#3820 f2ce6086713c78a7f880485f7917e
 measure_theory.measure.outer_measure: Yes mathlib4#3674 32253a1a1071173b33dc7d6a218cf722c6feb514
 measure_theory.measure.portmanteau: 'No'
 measure_theory.measure.probability_measure: 'No'
-measure_theory.measure.regular: 'No'
+measure_theory.measure.regular: No mathlib4#4101 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.measure.stieltjes: No mathlib4#4067 20d5763051978e9bc6428578ed070445df6a18b3
 measure_theory.measure.sub: Yes mathlib4#3866 562bbf524c595c153470e53d36c57b6f891cc480
 measure_theory.measure.vector_measure: No mathlib4#4016 70a4f2197832bceab57d7f41379b2592d1110570
@@ -2659,7 +2659,7 @@ ring_theory.localization.module: Yes mathlib4#3129 2e59a6de168f95d16b16d217b808a
 ring_theory.localization.norm: 'No'
 ring_theory.localization.num_denom: Yes mathlib4#3044 831c494092374cfe9f50591ed0ac81a25efc5b86
 ring_theory.localization.submodule: Yes mathlib4#3514 1ebb20602a8caef435ce47f6373e1aa40851a177
-ring_theory.matrix_algebra: No mathlib4#4063 6c351a8fb9b06e5a542fdf427bfb9f46724f9453
+ring_theory.matrix_algebra: 'No'
 ring_theory.multiplicity: Yes mathlib4#2962 e8638a0fcaf73e4500469f368ef9494e495099b3
 ring_theory.mv_polynomial.basic: Yes mathlib4#3329 019ead10c09bb91f49b1b7005d442960b1e0485f
 ring_theory.mv_polynomial.homogeneous: 'No'
