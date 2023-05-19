@@ -3839,6 +3839,8 @@ analysis.normed_space.enorm:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/NormedSpace/Enorm.lean
   mathlib4_pr: 3469
   ported: false
@@ -3848,7 +3850,12 @@ analysis.normed_space.enorm:
 analysis.normed_space.exponential:
   ported: false
 analysis.normed_space.extend:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/Extend.lean
+  mathlib4_pr: 4069
+  ported: true
+  source:
+    commit: 3f655f5297b030a87d641ad4e825af8d9679eb0b
+    repo: leanprover-community/mathlib
 analysis.normed_space.extr:
   mathlib4_file: Mathlib/Analysis/NormedSpace/Extr.lean
   mathlib4_pr: 3418
@@ -10157,6 +10164,8 @@ data.set.Union_lift:
       name: easy
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 4071
   ported: true
   source:
@@ -12658,15 +12667,8 @@ measure_theory.card_measurable_space:
 measure_theory.category.Meas:
   ported: false
 measure_theory.constructions.borel_space.basic:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Constructions/BorelSpace/Basic.lean
-  mathlib4_pr: 4101
+  mathlib4_pr: 4103
   ported: false
   source:
     commit: 20d5763051978e9bc6428578ed070445df6a18b3
@@ -12811,15 +12813,8 @@ measure_theory.function.lp_order:
 measure_theory.function.lp_space:
   ported: false
 measure_theory.function.simple_func:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Function/SimpleFunc.lean
-  mathlib4_pr: 4099
+  mathlib4_pr: 4103
   ported: false
   source:
     commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
@@ -12916,15 +12911,8 @@ measure_theory.integral.interval_integral:
 measure_theory.integral.layercake:
   ported: false
 measure_theory.integral.lebesgue:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Integral/Lebesgue.lean
-  mathlib4_pr: 4058
+  mathlib4_pr: 4103
   ported: false
   source:
     commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
@@ -12991,7 +12979,12 @@ measure_theory.measure.doubling:
 measure_theory.measure.finite_measure:
   ported: false
 measure_theory.measure.giry_monad:
+  mathlib4_file: Mathlib/MeasureTheory/Measure/GiryMonad.lean
+  mathlib4_pr: 4103
   ported: false
+  source:
+    commit: 56f4cd1ef396e9fd389b5d8371ee9ad91d163625
+    repo: leanprover-community/mathlib
 measure_theory.measure.haar.basic:
   ported: false
 measure_theory.measure.haar.inner_product_space:
@@ -17025,7 +17018,12 @@ topology.sheaves.forget:
 topology.sheaves.functors:
   ported: false
 topology.sheaves.limits:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Sheaves/Limits.lean
+  mathlib4_pr: 4096
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 topology.sheaves.local_predicate:
   ported: false
 topology.sheaves.locally_surjective:
@@ -17040,7 +17038,12 @@ topology.sheaves.presheaf:
     commit: 8a318021995877a44630c898d0b2bc376fceef3b
     repo: leanprover-community/mathlib
 topology.sheaves.presheaf_of_functions:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Sheaves/PresheafOfFunctions.lean
+  mathlib4_pr: 4092
+  ported: true
+  source:
+    commit: 6c31dd6563a3745bf8e0b80bdd077167583ebb8f
+    repo: leanprover-community/mathlib
 topology.sheaves.punit:
   ported: false
 topology.sheaves.sheaf:

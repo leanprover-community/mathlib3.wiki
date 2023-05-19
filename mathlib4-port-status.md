@@ -734,7 +734,7 @@ analysis.normed_space.dual: 'No'
 analysis.normed_space.dual_number: 'No'
 analysis.normed_space.enorm: No mathlib4#3469 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
 analysis.normed_space.exponential: 'No'
-analysis.normed_space.extend: 'No'
+analysis.normed_space.extend: Yes mathlib4#4069 3f655f5297b030a87d641ad4e825af8d9679eb0b
 analysis.normed_space.extr: Yes mathlib4#3418 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 analysis.normed_space.finite_dimension: 'No'
 analysis.normed_space.hahn_banach.extension: 'No'
@@ -2179,7 +2179,7 @@ logic.small.list: Yes mathlib4#1701 509de852e1de55e1efa8eacfa11df0823f26f226
 logic.unique: Yes mathlib4#512 c4658a649d216f57e99621708b09dcb3dcccbd23
 measure_theory.card_measurable_space: Yes mathlib4#2516 f2b108e8e97ba393f22bf794989984ddcc1da89b
 measure_theory.category.Meas: 'No'
-measure_theory.constructions.borel_space.basic: No mathlib4#4101 20d5763051978e9bc6428578ed070445df6a18b3
+measure_theory.constructions.borel_space.basic: No mathlib4#4103 20d5763051978e9bc6428578ed070445df6a18b3
 measure_theory.constructions.borel_space.complex: No mathlib4#4095 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.constructions.borel_space.continuous_linear_map: 'No'
 measure_theory.constructions.borel_space.metrizable: 'No'
@@ -2218,7 +2218,7 @@ measure_theory.function.l2_space: 'No'
 measure_theory.function.locally_integrable: 'No'
 measure_theory.function.lp_order: 'No'
 measure_theory.function.lp_space: 'No'
-measure_theory.function.simple_func: No mathlib4#4099 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+measure_theory.function.simple_func: No mathlib4#4103 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.function.simple_func_dense: No mathlib4#4099 7317149f12f55affbc900fc873d0d422485122b9
 measure_theory.function.simple_func_dense_lp: 'No'
 measure_theory.function.special_functions.arctan: 'No'
@@ -2251,7 +2251,7 @@ measure_theory.integral.integral_eq_improper: 'No'
 measure_theory.integral.interval_average: 'No'
 measure_theory.integral.interval_integral: 'No'
 measure_theory.integral.layercake: 'No'
-measure_theory.integral.lebesgue: No mathlib4#4058 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+measure_theory.integral.lebesgue: No mathlib4#4103 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.integral.lebesgue_normed_space: 'No'
 measure_theory.integral.mean_inequalities: 'No'
 measure_theory.integral.peak_function: 'No'
@@ -2270,7 +2270,7 @@ measure_theory.measure.complex: 'No'
 measure_theory.measure.content: 'No'
 measure_theory.measure.doubling: 'No'
 measure_theory.measure.finite_measure: 'No'
-measure_theory.measure.giry_monad: 'No'
+measure_theory.measure.giry_monad: No mathlib4#4103 56f4cd1ef396e9fd389b5d8371ee9ad91d163625
 measure_theory.measure.haar.basic: 'No'
 measure_theory.measure.haar.inner_product_space: 'No'
 measure_theory.measure.haar.normed_space: 'No'
@@ -3000,12 +3000,12 @@ topology.sets.order: Yes mathlib4#2232 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.sheaves.abelian: Yes mathlib4#3949 ac3ae212f394f508df43e37aa093722fa9b65d31
 topology.sheaves.forget: 'No'
 topology.sheaves.functors: 'No'
-topology.sheaves.limits: 'No'
+topology.sheaves.limits: Yes mathlib4#4096 70fd9563a21e7b963887c9360bd29b2393e6225a
 topology.sheaves.local_predicate: 'No'
 topology.sheaves.locally_surjective: 'No'
 topology.sheaves.operations: 'No'
 topology.sheaves.presheaf: Yes mathlib4#3828 8a318021995877a44630c898d0b2bc376fceef3b
-topology.sheaves.presheaf_of_functions: 'No'
+topology.sheaves.presheaf_of_functions: Yes mathlib4#4092 6c31dd6563a3745bf8e0b80bdd077167583ebb8f
 topology.sheaves.punit: 'No'
 topology.sheaves.sheaf: Yes mathlib4#4088 70fd9563a21e7b963887c9360bd29b2393e6225a
 topology.sheaves.sheaf_condition.equalizer_products: 'No'
