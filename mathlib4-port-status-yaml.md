@@ -9117,14 +9117,9 @@ data.nat.factorial.cast:
     commit: d50b12ae8e2bd910d08a94823976adae9825718b
     repo: leanprover-community/mathlib
 data.nat.factorial.double_factorial:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Nat/Factorial/DoubleFactorial.lean
   mathlib4_pr: 4117
-  ported: false
+  ported: true
   source:
     commit: 7daeaf3072304c498b653628add84a88d0e78767
     repo: leanprover-community/mathlib
