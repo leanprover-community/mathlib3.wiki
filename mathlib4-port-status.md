@@ -1091,7 +1091,7 @@ category_theory.monoidal.skeleton: 'No'
 category_theory.monoidal.subcategory: 'No'
 category_theory.monoidal.tor: Yes mathlib4#3754 09f981f72d43749f1fa072deade828d9c1e185bb
 category_theory.monoidal.transport: Yes mathlib4#3151 31529827d0f68d1fbd429edc393a928f677f4aba
-category_theory.monoidal.types.basic: 'No'
+category_theory.monoidal.types.basic: No mathlib4#4121 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
 category_theory.monoidal.types.coyoneda: 'No'
 category_theory.monoidal.types.symmetric: 'No'
 category_theory.morphism_property: Yes mathlib4#2909 7f963633766aaa3ebc8253100a5229dd463040c7

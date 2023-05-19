@@ -5847,7 +5847,19 @@ category_theory.monoidal.transport:
     commit: 31529827d0f68d1fbd429edc393a928f677f4aba
     repo: leanprover-community/mathlib
 category_theory.monoidal.types.basic:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Types/Basic.lean
+  mathlib4_pr: 4121
   ported: false
+  source:
+    commit: 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
+    repo: leanprover-community/mathlib
 category_theory.monoidal.types.coyoneda:
   ported: false
 category_theory.monoidal.types.symmetric:
