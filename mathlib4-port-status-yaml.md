@@ -11850,8 +11850,8 @@ linear_algebra.direct_sum.tensor_product:
     repo: leanprover-community/mathlib
 linear_algebra.dual:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Dual.lean
