@@ -3840,8 +3840,8 @@ analysis.normed_space.exponential:
   ported: false
 analysis.normed_space.extend:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/NormedSpace/Extend.lean
@@ -9629,7 +9629,12 @@ data.polynomial.eval:
     commit: 728baa2f54e6062c5879a3e397ac6bac323e506f
     repo: leanprover-community/mathlib
 data.polynomial.expand:
-  ported: false
+  mathlib4_file: Mathlib/Data/Polynomial/Expand.lean
+  mathlib4_pr: 4083
+  ported: true
+  source:
+    commit: bbeb185db4ccee8ed07dc48449414ebfa39cb821
+    repo: leanprover-community/mathlib
 data.polynomial.field_division:
   mathlib4_file: Mathlib/Data/Polynomial/FieldDivision.lean
   mathlib4_pr: 3057
@@ -12663,8 +12668,6 @@ measure_theory.constructions.borel_space.basic:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Constructions/BorelSpace/Basic.lean
   mathlib4_pr: 4095
   ported: false
@@ -12679,8 +12682,6 @@ measure_theory.constructions.borel_space.complex:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Constructions/BorelSpace/Complex.lean
   mathlib4_pr: 4095
   ported: false
