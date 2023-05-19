@@ -2179,7 +2179,7 @@ logic.small.list: Yes mathlib4#1701 509de852e1de55e1efa8eacfa11df0823f26f226
 logic.unique: Yes mathlib4#512 c4658a649d216f57e99621708b09dcb3dcccbd23
 measure_theory.card_measurable_space: Yes mathlib4#2516 f2b108e8e97ba393f22bf794989984ddcc1da89b
 measure_theory.category.Meas: 'No'
-measure_theory.constructions.borel_space.basic: No mathlib4#4098 20d5763051978e9bc6428578ed070445df6a18b3
+measure_theory.constructions.borel_space.basic: No mathlib4#4099 20d5763051978e9bc6428578ed070445df6a18b3
 measure_theory.constructions.borel_space.complex: No mathlib4#4095 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.constructions.borel_space.continuous_linear_map: 'No'
 measure_theory.constructions.borel_space.metrizable: 'No'
@@ -2218,8 +2218,8 @@ measure_theory.function.l2_space: 'No'
 measure_theory.function.locally_integrable: 'No'
 measure_theory.function.lp_order: 'No'
 measure_theory.function.lp_space: 'No'
-measure_theory.function.simple_func: No mathlib4#4058 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
-measure_theory.function.simple_func_dense: 'No'
+measure_theory.function.simple_func: No mathlib4#4099 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+measure_theory.function.simple_func_dense: No mathlib4#4099 7317149f12f55affbc900fc873d0d422485122b9
 measure_theory.function.simple_func_dense_lp: 'No'
 measure_theory.function.special_functions.arctan: 'No'
 measure_theory.function.special_functions.basic: 'No'
