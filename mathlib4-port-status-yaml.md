@@ -2586,13 +2586,6 @@ algebra.star.free:
 algebra.star.module:
   mathlib4_file: Mathlib/Algebra/Star/Module.lean
   mathlib4_pr: 2441
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4102
   ported: true
   source:
     commit: 30413fc89f202a090a54d78e540963ed3de0056e
@@ -7916,6 +7909,8 @@ data.fintype.quotient:
     name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Data/Fintype/Quotient.lean
   mathlib4_pr: 3991
   ported: false
@@ -13211,6 +13206,8 @@ model_theory.graph:
     name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/ModelTheory/Graph.lean
   mathlib4_pr: 3989
   ported: false
@@ -13237,6 +13234,8 @@ model_theory.quotients:
     name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/ModelTheory/Quotients.lean
   mathlib4_pr: 3991
   ported: false
@@ -13249,6 +13248,8 @@ model_theory.satisfiability:
     name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/ModelTheory/Satisfiability.lean
   mathlib4_pr: 3991
   ported: false
@@ -13289,6 +13290,8 @@ model_theory.types:
     name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/ModelTheory/Types.lean
   mathlib4_pr: 3991
   ported: false
@@ -13301,6 +13304,8 @@ model_theory.ultraproducts:
     name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/ModelTheory/Ultraproducts.lean
   mathlib4_pr: 3991
   ported: false
