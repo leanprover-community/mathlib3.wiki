@@ -6805,6 +6805,8 @@ combinatorics.simple_graph.prod:
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.regularity.bound:
   ported: false
+combinatorics.simple_graph.regularity.chunk:
+  ported: false
 combinatorics.simple_graph.regularity.energy:
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Regularity/Energy.lean
   mathlib4_pr: 2575
