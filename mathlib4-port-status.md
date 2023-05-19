@@ -2179,7 +2179,7 @@ logic.small.list: Yes mathlib4#1701 509de852e1de55e1efa8eacfa11df0823f26f226
 logic.unique: Yes mathlib4#512 c4658a649d216f57e99621708b09dcb3dcccbd23
 measure_theory.card_measurable_space: Yes mathlib4#2516 f2b108e8e97ba393f22bf794989984ddcc1da89b
 measure_theory.category.Meas: 'No'
-measure_theory.constructions.borel_space.basic: No mathlib4#4095 20d5763051978e9bc6428578ed070445df6a18b3
+measure_theory.constructions.borel_space.basic: No mathlib4#4098 20d5763051978e9bc6428578ed070445df6a18b3
 measure_theory.constructions.borel_space.complex: No mathlib4#4095 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.constructions.borel_space.continuous_linear_map: 'No'
 measure_theory.constructions.borel_space.metrizable: 'No'
@@ -2210,7 +2210,7 @@ measure_theory.function.conditional_expectation.real: 'No'
 measure_theory.function.continuous_map_dense: 'No'
 measure_theory.function.convergence_in_measure: 'No'
 measure_theory.function.egorov: 'No'
-measure_theory.function.ess_sup: 'No'
+measure_theory.function.ess_sup: No mathlib4#4098 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.function.floor: 'No'
 measure_theory.function.jacobian: 'No'
 measure_theory.function.l1_space: 'No'
