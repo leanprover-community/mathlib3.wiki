@@ -14949,7 +14949,9 @@ ring_theory.localization.at_prime:
   source:
     commit: b86c528d08a52a1fdb50d999232408e1c7e85d7d
     repo: leanprover-community/mathlib
-ring_theory.localization.away:
+ring_theory.localization.away.adjoin_root:
+  ported: false
+ring_theory.localization.away.basic:
   ported: false
 ring_theory.localization.basic:
   mathlib4_file: Mathlib/RingTheory/Localization/Basic.lean

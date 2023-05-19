@@ -2647,7 +2647,8 @@ ring_theory.laurent_series: 'No'
 ring_theory.local_properties: 'No'
 ring_theory.localization.as_subring: 'No'
 ring_theory.localization.at_prime: Yes mathlib4#4086 b86c528d08a52a1fdb50d999232408e1c7e85d7d
-ring_theory.localization.away: 'No'
+ring_theory.localization.away.adjoin_root: 'No'
+ring_theory.localization.away.basic: 'No'
 ring_theory.localization.basic: Yes mathlib4#2741 b69c9a770ecf37eb21f7b8cf4fa00de3b62694ec
 ring_theory.localization.cardinality: 'No'
 ring_theory.localization.fraction_ring: Yes mathlib4#2763 831c494092374cfe9f50591ed0ac81a25efc5b86
