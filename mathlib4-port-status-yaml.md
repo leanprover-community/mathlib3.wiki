@@ -14627,7 +14627,17 @@ ring_theory.algebraic:
 ring_theory.algebraic_independent:
   ported: false
 ring_theory.artinian:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Artinian.lean
+  mathlib4_pr: 4104
   ported: false
+  source:
+    commit: 210657c4ea4a4a7b234392f70a3a2a83346dfa90
+    repo: leanprover-community/mathlib
 ring_theory.bezout:
   ported: false
 ring_theory.chain_of_divisors:

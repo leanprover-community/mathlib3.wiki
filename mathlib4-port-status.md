@@ -2577,7 +2577,7 @@ ring_theory.adjoin_root: 'No'
 ring_theory.algebra_tower: Yes mathlib4#2586 94825b2b0b982306be14d891c4f063a1eca4f370
 ring_theory.algebraic: 'No'
 ring_theory.algebraic_independent: 'No'
-ring_theory.artinian: 'No'
+ring_theory.artinian: No mathlib4#4104 210657c4ea4a4a7b234392f70a3a2a83346dfa90
 ring_theory.bezout: 'No'
 ring_theory.chain_of_divisors: Yes mathlib4#3056 f694c7dead66f5d4c80f446c796a5aad14707f0e
 ring_theory.class_group: 'No'
