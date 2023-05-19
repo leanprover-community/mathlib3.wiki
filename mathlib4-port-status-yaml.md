@@ -245,6 +245,13 @@ algebra.big_operators.pi:
 algebra.big_operators.ring:
   mathlib4_file: Mathlib/Algebra/BigOperators/Ring.lean
   mathlib4_pr: 1645
+  mathlib4_sync_prs:
+  - labels:
+    - color: f9c109
+      name: needs-mathlib-SHA
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4119
   ported: true
   source:
     commit: 008205aa645b3f194c1da47025c5f110c8406eab
@@ -3753,17 +3760,7 @@ analysis.normed_space.add_torsor:
 analysis.normed_space.add_torsor_bases:
   ported: false
 analysis.normed_space.affine_isometry:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Analysis/NormedSpace/AffineIsometry.lean
-  mathlib4_pr: 3651
   ported: false
-  source:
-    commit: f0c8bf9245297a541f468be517f1bde6195105e9
-    repo: leanprover-community/mathlib
 analysis.normed_space.algebra:
   ported: false
 analysis.normed_space.ball_action:
@@ -7614,6 +7611,13 @@ data.finset.pairwise:
 data.finset.pi:
   mathlib4_file: Mathlib/Data/Finset/Pi.lean
   mathlib4_pr: 1590
+  mathlib4_sync_prs:
+  - labels:
+    - color: f9c109
+      name: needs-mathlib-SHA
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4119
   ported: true
   source:
     commit: 4c586d291f189eecb9d00581aeb3dd998ac34442
@@ -8740,6 +8744,13 @@ data.multiset.nodup:
 data.multiset.pi:
   mathlib4_file: Mathlib/Data/Multiset/Pi.lean
   mathlib4_pr: 1551
+  mathlib4_sync_prs:
+  - labels:
+    - color: f9c109
+      name: needs-mathlib-SHA
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4119
   ported: true
   source:
     commit: 4c586d291f189eecb9d00581aeb3dd998ac34442

@@ -718,7 +718,7 @@ analysis.normed.ring.seminorm: Yes mathlib4#3211 7ea604785a41a0681eac70c5a823724
 analysis.normed_space.M_structure: Yes mathlib4#2915 d11893b411025250c8e61ff2f12ccbd7ee35ab15
 analysis.normed_space.add_torsor: Yes mathlib4#3477 78261225eb5cedc61c5c74ecb44e5b385d13b733
 analysis.normed_space.add_torsor_bases: 'No'
-analysis.normed_space.affine_isometry: No mathlib4#3651 f0c8bf9245297a541f468be517f1bde6195105e9
+analysis.normed_space.affine_isometry: 'No'
 analysis.normed_space.algebra: 'No'
 analysis.normed_space.ball_action: Yes mathlib4#3513 3339976e2bcae9f1c81e620836d1eb736e3c4700
 analysis.normed_space.banach: 'No'
