@@ -2185,7 +2185,8 @@ measure_theory.constructions.borel_space.continuous_linear_map: 'No'
 measure_theory.constructions.borel_space.metrizable: 'No'
 measure_theory.constructions.pi: 'No'
 measure_theory.constructions.polish: No mathlib4#4064 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
-measure_theory.constructions.prod: 'No'
+measure_theory.constructions.prod.basic: 'No'
+measure_theory.constructions.prod.integral: 'No'
 measure_theory.covering.besicovitch: 'No'
 measure_theory.covering.besicovitch_vector_space: 'No'
 measure_theory.covering.density_theorem: 'No'
@@ -2266,18 +2267,20 @@ measure_theory.measurable_space_def: Yes mathlib4#2108 4c19a16e4b705bf135cf9a80a
 measure_theory.measure.ae_disjoint: Yes mathlib4#3351 bc7d81beddb3d6c66f71449c5bc76c38cb77cf9e
 measure_theory.measure.ae_measurable: Yes mathlib4#3819 3310acfa9787aa171db6d4cba3945f6f275fe9f2
 measure_theory.measure.complex: 'No'
-measure_theory.measure.complex_lebesgue: 'No'
 measure_theory.measure.content: 'No'
 measure_theory.measure.doubling: 'No'
 measure_theory.measure.finite_measure: 'No'
 measure_theory.measure.giry_monad: 'No'
-measure_theory.measure.haar: 'No'
-measure_theory.measure.haar_lebesgue: 'No'
-measure_theory.measure.haar_of_basis: 'No'
-measure_theory.measure.haar_of_inner: 'No'
-measure_theory.measure.haar_quotient: 'No'
+measure_theory.measure.haar.basic: 'No'
+measure_theory.measure.haar.inner_product_space: 'No'
+measure_theory.measure.haar.normed_space: 'No'
+measure_theory.measure.haar.of_basis: 'No'
+measure_theory.measure.haar.quotient: 'No'
 measure_theory.measure.hausdorff: 'No'
-measure_theory.measure.lebesgue: 'No'
+measure_theory.measure.lebesgue.basic: 'No'
+measure_theory.measure.lebesgue.complex: 'No'
+measure_theory.measure.lebesgue.eq_haar: 'No'
+measure_theory.measure.lebesgue.integral: 'No'
 measure_theory.measure.measure_space: Yes mathlib4#3324 88fcb83fe7996142dfcfe7368d31304a9adc874a
 measure_theory.measure.measure_space_def: Yes mathlib4#3325 146a2eed7ad5887ade571e073d0805d2ac618043
 measure_theory.measure.mutually_singular: Yes mathlib4#3818 70a4f2197832bceab57d7f41379b2592d1110570
@@ -2810,6 +2813,7 @@ topology.algebra.module.linear_pmap: Yes mathlib4#3297 f2ce6086713c78a7f880485f7
 topology.algebra.module.locally_convex: No mathlib4#3637 f2ce6086713c78a7f880485f7917ea547a215982
 topology.algebra.module.multilinear: Yes mathlib4#3348 284fdd2962e67d2932fa3a79ce19fcf92d38e228
 topology.algebra.module.simple: Yes mathlib4#3307 f430769b562e0cedef59ee1ed968d67e0e0c86ba
+topology.algebra.module.star: 'No'
 topology.algebra.module.strong_topology: Yes mathlib4#3684 b8627dbac120a9ad6267a75575ae1e070d5bff5b
 topology.algebra.module.weak_dual: Yes mathlib4#3366 f2ce6086713c78a7f880485f7917ea547a215982
 topology.algebra.monoid: Yes mathlib4#2245 6efec6bb9fcaed3cf1baaddb2eaadd8a2a06679c
@@ -2996,7 +3000,7 @@ topology.sets.order: Yes mathlib4#2232 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.sheaves.abelian: Yes mathlib4#3949 ac3ae212f394f508df43e37aa093722fa9b65d31
 topology.sheaves.forget: 'No'
 topology.sheaves.functors: 'No'
-topology.sheaves.limits: 'No'
+topology.sheaves.limits: No mathlib4#4096 70fd9563a21e7b963887c9360bd29b2393e6225a
 topology.sheaves.local_predicate: 'No'
 topology.sheaves.locally_surjective: 'No'
 topology.sheaves.operations: 'No'
