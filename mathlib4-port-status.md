@@ -445,7 +445,7 @@ algebra.star.basic: Yes mathlib4#1331 dc7ac07acd84584426773e69e51035bea9a770e7
 algebra.star.big_operators: Yes mathlib4#1648 008205aa645b3f194c1da47025c5f110c8406eab
 algebra.star.chsh: Yes mathlib4#3135 468b141b14016d54b479eb7a0fff1e360b7e3cf6
 algebra.star.free: Yes mathlib4#3007 07c3cf2d851866ff7198219ed3fedf42e901f25c
-algebra.star.module: Yes mathlib4#2441 30413fc89f202a090a54d78e540963ed3de0056e
+algebra.star.module: Yes mathlib4#2441 aa6669832974f87406a3d9d70fc5707a60546207
 algebra.star.pi: Yes mathlib4#1432 9abfa6f0727d5adc99067e325e15d1a9de17fd8e
 algebra.star.pointwise: Yes mathlib4#1749 30413fc89f202a090a54d78e540963ed3de0056e
 algebra.star.prod: Yes mathlib4#1434 9abfa6f0727d5adc99067e325e15d1a9de17fd8e

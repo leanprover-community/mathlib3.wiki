@@ -2588,7 +2588,7 @@ algebra.star.module:
   mathlib4_pr: 2441
   ported: true
   source:
-    commit: 30413fc89f202a090a54d78e540963ed3de0056e
+    commit: aa6669832974f87406a3d9d70fc5707a60546207
     repo: leanprover-community/mathlib
 algebra.star.pi:
   mathlib4_file: Mathlib/Algebra/Star/Pi.lean
@@ -14118,8 +14118,8 @@ order.hom.lattice:
   mathlib4_pr: 1636
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: f9d0c4
+      name: awaiting-author
     - color: D4C5F9
       name: mathlib3-pair
     num: 3918
