@@ -9629,17 +9629,7 @@ data.polynomial.eval:
     commit: 728baa2f54e6062c5879a3e397ac6bac323e506f
     repo: leanprover-community/mathlib
 data.polynomial.expand:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Data/Polynomial/Expand.lean
-  mathlib4_pr: 4083
   ported: false
-  source:
-    commit: bbeb185db4ccee8ed07dc48449414ebfa39cb821
-    repo: leanprover-community/mathlib
 data.polynomial.field_division:
   mathlib4_file: Mathlib/Data/Polynomial/FieldDivision.lean
   mathlib4_pr: 3057

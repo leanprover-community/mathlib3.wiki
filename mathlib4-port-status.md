@@ -1648,7 +1648,7 @@ data.polynomial.derivative: Yes mathlib4#2725 bbeb185db4ccee8ed07dc48449414ebfa3
 data.polynomial.div: Yes mathlib4#2975 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 data.polynomial.erase_lead: Yes mathlib4#2721 fa256f00ce018e7b40e1dc756e403c86680bf448
 data.polynomial.eval: Yes mathlib4#2645 728baa2f54e6062c5879a3e397ac6bac323e506f
-data.polynomial.expand: No mathlib4#4083 bbeb185db4ccee8ed07dc48449414ebfa39cb821
+data.polynomial.expand: 'No'
 data.polynomial.field_division: Yes mathlib4#3057 bbeb185db4ccee8ed07dc48449414ebfa39cb821
 data.polynomial.hasse_deriv: Yes mathlib4#2842 a148d797a1094ab554ad4183a4ad6f130358ef64
 data.polynomial.identities: Yes mathlib4#2914 4e1eeebe63ac6d44585297e89c6e7ee5cbda487a
