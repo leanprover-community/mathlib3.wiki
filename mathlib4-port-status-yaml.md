@@ -15249,10 +15249,12 @@ ring_theory.polynomial.vieta:
     repo: leanprover-community/mathlib
 ring_theory.polynomial_algebra:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/PolynomialAlgebra.lean
   mathlib4_pr: 4106
   ported: false
@@ -15518,17 +15520,7 @@ set_theory.game.ordinal:
 set_theory.game.pgame:
   comment:
     message: Contains a local tactic `pgame_wf_tac`
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/SetTheory/Game/PGame.lean
-  mathlib4_pr: 1512
   ported: false
-  source:
-    commit: dc9e5ba64653e017743ba5d2c28e42f9f486bf99
-    repo: leanprover-community/mathlib
 set_theory.game.short:
   ported: false
 set_theory.game.state:

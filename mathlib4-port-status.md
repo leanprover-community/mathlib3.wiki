@@ -2764,8 +2764,7 @@ set_theory.game.domineering: 'No'
 set_theory.game.impartial: 'No'
 set_theory.game.nim: 'No'
 set_theory.game.ordinal: 'No'
-set_theory.game.pgame: No mathlib4#1512 dc9e5ba64653e017743ba5d2c28e42f9f486bf99 Contains
-  a local tactic `pgame_wf_tac`
+set_theory.game.pgame: No Contains a local tactic `pgame_wf_tac`
 set_theory.game.short: 'No'
 set_theory.game.state: 'No'
 set_theory.lists: Yes mathlib4#1575 497d1e06409995dd8ec95301fa8d8f3480187f4c
