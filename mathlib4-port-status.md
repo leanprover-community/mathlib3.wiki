@@ -1091,7 +1091,7 @@ category_theory.monoidal.skeleton: 'No'
 category_theory.monoidal.subcategory: 'No'
 category_theory.monoidal.tor: Yes mathlib4#3754 09f981f72d43749f1fa072deade828d9c1e185bb
 category_theory.monoidal.transport: Yes mathlib4#3151 31529827d0f68d1fbd429edc393a928f677f4aba
-category_theory.monoidal.types.basic: No mathlib4#4121 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
+category_theory.monoidal.types.basic: Yes mathlib4#4121 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
 category_theory.monoidal.types.coyoneda: 'No'
 category_theory.monoidal.types.symmetric: 'No'
 category_theory.morphism_property: Yes mathlib4#2909 7f963633766aaa3ebc8253100a5229dd463040c7
@@ -2039,14 +2039,14 @@ linear_algebra.clifford_algebra.fold: 'No'
 linear_algebra.clifford_algebra.grading: 'No'
 linear_algebra.clifford_algebra.star: 'No'
 linear_algebra.coevaluation: 'No'
-linear_algebra.contraction: 'No'
+linear_algebra.contraction: No mathlib4#4124 657df4339ae6ceada048c8a2980fb10e393143ec
 linear_algebra.cross_product: No mathlib4#3736 91288e351d51b3f0748f0a38faa7613fb0ae2ada
 linear_algebra.determinant: Yes mathlib4#3694 b1c23399f01266afe392a0d8f71f599a0dad4f7b
 linear_algebra.dfinsupp: Yes mathlib4#2550 a148d797a1094ab554ad4183a4ad6f130358ef64
 linear_algebra.dimension: Yes mathlib4#3354 47a5f8186becdbc826190ced4312f8199f9db6a5
 linear_algebra.direct_sum.finsupp: Yes mathlib4#3205 9b9d125b7be0930f564a68f1d73ace10cf46064d
 linear_algebra.direct_sum.tensor_product: Yes mathlib4#2977 9b9d125b7be0930f564a68f1d73ace10cf46064d
-linear_algebra.dual: No mathlib4#3659 b1c017582e9f18d8494e5c18602a8cb4a6f843ac
+linear_algebra.dual: No mathlib4#4124 b1c017582e9f18d8494e5c18602a8cb4a6f843ac
 linear_algebra.eigenspace: 'No'
 linear_algebra.exterior_algebra.basic: 'No'
 linear_algebra.exterior_algebra.grading: 'No'

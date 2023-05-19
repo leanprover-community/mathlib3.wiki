@@ -5867,14 +5867,9 @@ category_theory.monoidal.transport:
     commit: 31529827d0f68d1fbd429edc393a928f677f4aba
     repo: leanprover-community/mathlib
 category_theory.monoidal.types.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Types/Basic.lean
   mathlib4_pr: 4121
-  ported: false
+  ported: true
   source:
     commit: 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
     repo: leanprover-community/mathlib
@@ -11858,7 +11853,19 @@ linear_algebra.clifford_algebra.star:
 linear_algebra.coevaluation:
   ported: false
 linear_algebra.contraction:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/Contraction.lean
+  mathlib4_pr: 4124
   ported: false
+  source:
+    commit: 657df4339ae6ceada048c8a2980fb10e393143ec
+    repo: leanprover-community/mathlib
 linear_algebra.cross_product:
   labels:
   - color: cc317c
@@ -11908,12 +11915,14 @@ linear_algebra.direct_sum.tensor_product:
     repo: leanprover-community/mathlib
 linear_algebra.dual:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: cc317c
+    name: help-wanted
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Dual.lean
-  mathlib4_pr: 3659
+  mathlib4_pr: 4124
   ported: false
   source:
     commit: b1c017582e9f18d8494e5c18602a8cb4a6f843ac
