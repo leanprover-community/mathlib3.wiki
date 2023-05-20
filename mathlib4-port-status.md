@@ -3016,7 +3016,7 @@ topology.sheaves.sheaf: Yes mathlib4#4088 70fd9563a21e7b963887c9360bd29b2393e622
 topology.sheaves.sheaf_condition.equalizer_products: 'No'
 topology.sheaves.sheaf_condition.opens_le_cover: 'No'
 topology.sheaves.sheaf_condition.pairwise_intersections: 'No'
-topology.sheaves.sheaf_condition.sites: 'No'
+topology.sheaves.sheaf_condition.sites: No mathlib4#4150 d39590fc8728fbf6743249802486f8c91ffe07bc
 topology.sheaves.sheaf_condition.unique_gluing: 'No'
 topology.sheaves.sheaf_of_functions: 'No'
 topology.sheaves.sheafify: 'No'
