@@ -3518,8 +3518,10 @@ analysis.convex.strict_convex_space:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/Convex/StrictConvexSpace.lean
-  mathlib4_pr: 4128
+  mathlib4_pr: 4134
   ported: false
   source:
     commit: a63928c34ec358b5edcda2bf7513c50052a5230f
@@ -3532,7 +3534,21 @@ analysis.convex.topology:
     commit: 0e3aacdc98d25e0afe035c452d876d28cbffaa7e
     repo: leanprover-community/mathlib
 analysis.convex.uniform:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/Convex/Uniform.lean
+  mathlib4_pr: 4134
   ported: false
+  source:
+    commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
+    repo: leanprover-community/mathlib
 analysis.convolution:
   ported: false
 analysis.fourier.add_circle:
