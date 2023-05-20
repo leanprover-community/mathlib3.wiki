@@ -11757,10 +11757,10 @@ lean_core.data.vector:
     repo: leanprover-community/lean
 linear_algebra.adic_completion:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/AdicCompletion.lean
   mathlib4_pr: 4133
   ported: false
@@ -15213,8 +15213,6 @@ ring_theory.mv_polynomial.homogeneous:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/MvPolynomial/Homogeneous.lean
   mathlib4_pr: 4138
   ported: false
