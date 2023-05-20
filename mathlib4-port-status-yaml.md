@@ -6515,14 +6515,9 @@ combinatorics.additive.ruzsa_covering:
     commit: b363547b3113d350d053abdf2884e9850a56b205
     repo: leanprover-community/mathlib
 combinatorics.additive.salem_spencer:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Combinatorics/Additive/SalemSpencer.lean
   mathlib4_pr: 4128
-  ported: false
+  ported: true
   source:
     commit: acf5258c81d0bc7cb254ed026c1352e685df306c
     repo: leanprover-community/mathlib
@@ -15059,8 +15054,8 @@ ring_theory.localization.away.adjoin_root:
   ported: false
 ring_theory.localization.away.basic:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Localization/Away/Basic.lean
