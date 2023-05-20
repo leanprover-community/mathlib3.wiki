@@ -3493,12 +3493,16 @@ analysis.convex.strict_convex_between:
   ported: false
 analysis.convex.strict_convex_space:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/Convex/StrictConvexSpace.lean
-  mathlib4_pr: 4120
+  mathlib4_pr: 4128
   ported: false
   source:
     commit: a63928c34ec358b5edcda2bf7513c50052a5230f
@@ -6496,7 +6500,21 @@ combinatorics.additive.ruzsa_covering:
     commit: b363547b3113d350d053abdf2884e9850a56b205
     repo: leanprover-community/mathlib
 combinatorics.additive.salem_spencer:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Combinatorics/Additive/SalemSpencer.lean
+  mathlib4_pr: 4128
   ported: false
+  source:
+    commit: acf5258c81d0bc7cb254ed026c1352e685df306c
+    repo: leanprover-community/mathlib
 combinatorics.catalan:
   mathlib4_file: Mathlib/Combinatorics/Catalan.lean
   mathlib4_pr: 2588

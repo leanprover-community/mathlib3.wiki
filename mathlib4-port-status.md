@@ -653,7 +653,7 @@ analysis.convex.star: Yes mathlib4#3050 9003f28797c0664a49e4179487267c494477d853
 analysis.convex.stone_separation: Yes mathlib4#3686 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
 analysis.convex.strict: Yes mathlib4#3148 84dc0bd6619acaea625086d6f53cb35cdd554219
 analysis.convex.strict_convex_between: 'No'
-analysis.convex.strict_convex_space: No mathlib4#4120 a63928c34ec358b5edcda2bf7513c50052a5230f
+analysis.convex.strict_convex_space: No mathlib4#4128 a63928c34ec358b5edcda2bf7513c50052a5230f
 analysis.convex.topology: Yes mathlib4#3624 0e3aacdc98d25e0afe035c452d876d28cbffaa7e
 analysis.convex.uniform: 'No'
 analysis.convolution: 'No'
@@ -1185,7 +1185,7 @@ combinatorics.additive.e_transform: Yes mathlib4#3229 207c92594599a06e7c134f8d00
 combinatorics.additive.energy: Yes mathlib4#1702 509de852e1de55e1efa8eacfa11df0823f26f226
 combinatorics.additive.pluennecke_ruzsa: Yes mathlib4#2433 4aab2abced69a9e579b1e6dc2856ed3db48e2cbd
 combinatorics.additive.ruzsa_covering: Yes mathlib4#2065 b363547b3113d350d053abdf2884e9850a56b205
-combinatorics.additive.salem_spencer: 'No'
+combinatorics.additive.salem_spencer: No mathlib4#4128 acf5258c81d0bc7cb254ed026c1352e685df306c
 combinatorics.catalan: Yes mathlib4#2588 26b40791e4a5772a4e53d0e28e4df092119dc7da
 combinatorics.colex: Yes mathlib4#1926 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 combinatorics.composition: Yes mathlib4#2043 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
