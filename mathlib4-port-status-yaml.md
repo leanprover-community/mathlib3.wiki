@@ -3139,7 +3139,17 @@ analysis.calculus.fderiv.add:
 analysis.calculus.fderiv.basic:
   comment:
     message: Please do not port without pinging @urkud
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Basic.lean
+  mathlib4_pr: 4132
   ported: false
+  source:
+    commit: e3fb84046afd187b710170887195d50bada934ee
+    repo: leanprover-community/mathlib
 analysis.calculus.fderiv.bilinear:
   ported: false
 analysis.calculus.fderiv.comp:
@@ -3827,12 +3837,12 @@ analysis.normed_space.basic:
     repo: leanprover-community/mathlib
 analysis.normed_space.bounded_linear_maps:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/NormedSpace/BoundedLinearMaps.lean
-  mathlib4_pr: 4091
+  mathlib4_pr: 4132
   ported: false
   source:
     commit: ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
@@ -3850,8 +3860,6 @@ analysis.normed_space.complemented:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/NormedSpace/Complemented.lean
   mathlib4_pr: 4131
   ported: false
