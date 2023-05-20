@@ -2272,7 +2272,7 @@ measure_theory.measure.ae_disjoint: Yes mathlib4#3351 bc7d81beddb3d6c66f71449c5b
 measure_theory.measure.ae_measurable: Yes mathlib4#3819 3310acfa9787aa171db6d4cba3945f6f275fe9f2
 measure_theory.measure.complex: 'No'
 measure_theory.measure.content: 'No'
-measure_theory.measure.doubling: 'No'
+measure_theory.measure.doubling: Yes mathlib4#4149 5f6e827d81dfbeb6151d7016586ceeb0099b9655
 measure_theory.measure.finite_measure: 'No'
 measure_theory.measure.giry_monad: No mathlib4#4103 56f4cd1ef396e9fd389b5d8371ee9ad91d163625
 measure_theory.measure.haar.basic: 'No'
