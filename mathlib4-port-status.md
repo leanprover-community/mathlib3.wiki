@@ -2042,7 +2042,7 @@ linear_algebra.clifford_algebra.grading: 'No'
 linear_algebra.clifford_algebra.star: 'No'
 linear_algebra.coevaluation: 'No'
 linear_algebra.contraction: No mathlib4#4124 657df4339ae6ceada048c8a2980fb10e393143ec
-linear_algebra.cross_product: No mathlib4#3736 91288e351d51b3f0748f0a38faa7613fb0ae2ada
+linear_algebra.cross_product: 'No'
 linear_algebra.determinant: Yes mathlib4#3694 b1c23399f01266afe392a0d8f71f599a0dad4f7b
 linear_algebra.dfinsupp: Yes mathlib4#2550 a148d797a1094ab554ad4183a4ad6f130358ef64
 linear_algebra.dimension: Yes mathlib4#3354 47a5f8186becdbc826190ced4312f8199f9db6a5
