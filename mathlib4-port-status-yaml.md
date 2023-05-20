@@ -1720,14 +1720,9 @@ algebra.monoid_algebra.support:
     commit: 16749fc4661828cba18cd0f4e3c5eb66a8e80598
     repo: leanprover-community/mathlib
 algebra.monoid_algebra.to_direct_sum:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/MonoidAlgebra/ToDirectSum.lean
   mathlib4_pr: 4087
-  ported: false
+  ported: true
   source:
     commit: c0a51cf2de54089d69301befc4c73bbc2f5c7342
     repo: leanprover-community/mathlib
