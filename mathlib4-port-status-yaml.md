@@ -4135,12 +4135,12 @@ analysis.special_functions.log.deriv:
   ported: false
 analysis.special_functions.log.monotone:
   labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
+  - color: ffee44
+    name: awaiting-review
+  - color: D4C5F9
+    name: mathlib3-pair
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Log/Monotone.lean
-  mathlib4_pr: 4144
+  mathlib4_pr: 4136
   ported: false
   source:
     commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
@@ -16005,13 +16005,6 @@ topology.algebra.module.simple:
 topology.algebra.module.star:
   mathlib4_file: Mathlib/Topology/Algebra/Module/Star.lean
   mathlib4_pr: 4135
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4136
   ported: true
   source:
     commit: aa6669832974f87406a3d9d70fc5707a60546207
