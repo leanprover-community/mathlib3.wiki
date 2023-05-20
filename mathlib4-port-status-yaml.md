@@ -458,6 +458,8 @@ algebra.category.Mon.filtered_colimits:
   labels:
   - color: cc317c
     name: help-wanted
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Category/Mon/FilteredColimits.lean
