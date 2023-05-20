@@ -4102,17 +4102,7 @@ analysis.special_functions.integrals:
 analysis.special_functions.japanese_bracket:
   ported: false
 analysis.special_functions.log.base:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Log/Base.lean
-  mathlib4_pr: 4140
   ported: false
-  source:
-    commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
-    repo: leanprover-community/mathlib
 analysis.special_functions.log.basic:
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Log/Basic.lean
   mathlib4_pr: 4019
