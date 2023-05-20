@@ -3135,8 +3135,6 @@ analysis.calculus.fderiv.basic:
   labels:
   - color: e899cd
     name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Basic.lean
@@ -3519,10 +3517,10 @@ analysis.convex.topology:
     repo: leanprover-community/mathlib
 analysis.convex.uniform:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Convex/Uniform.lean
   mathlib4_pr: 4134
   ported: false
@@ -11444,10 +11442,8 @@ group_theory.perm.cycle.basic:
     repo: leanprover-community/mathlib
 group_theory.perm.cycle.concrete:
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/GroupTheory/Perm/Cycle/Concrete.lean
