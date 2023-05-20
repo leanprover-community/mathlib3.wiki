@@ -549,7 +549,7 @@ analysis.box_integral.divergence_theorem: 'No'
 analysis.box_integral.integrability: 'No'
 analysis.box_integral.partition.additive: No mathlib4#4054 70fd9563a21e7b963887c9360bd29b2393e6225a
 analysis.box_integral.partition.basic: Yes mathlib4#3438 84dc0bd6619acaea625086d6f53cb35cdd554219
-analysis.box_integral.partition.filter: 'No'
+analysis.box_integral.partition.filter: No mathlib4#4126 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 analysis.box_integral.partition.measure: 'No'
 analysis.box_integral.partition.split: Yes mathlib4#3658 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
 analysis.box_integral.partition.subbox_induction: Yes mathlib4#4045 f2ce6086713c78a7f880485f7917ea547a215982
@@ -737,7 +737,7 @@ analysis.normed_space.enorm: No mathlib4#3469 57ac39bd365c2f80589a700f9fbb664d3a
 analysis.normed_space.exponential: 'No'
 analysis.normed_space.extend: Yes mathlib4#4069 3f655f5297b030a87d641ad4e825af8d9679eb0b
 analysis.normed_space.extr: Yes mathlib4#3418 17ef379e997badd73e5eabb4d38f11919ab3c4b3
-analysis.normed_space.finite_dimension: No mathlib4#4123 9425b6f8220e53b059f5a4904786c3c4b50fc057
+analysis.normed_space.finite_dimension: 'No'
 analysis.normed_space.hahn_banach.extension: 'No'
 analysis.normed_space.hahn_banach.separation: 'No'
 analysis.normed_space.indicator_function: Yes mathlib4#2774 17ef379e997badd73e5eabb4d38f11919ab3c4b3

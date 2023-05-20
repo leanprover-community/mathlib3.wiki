@@ -3076,7 +3076,17 @@ analysis.box_integral.partition.basic:
     commit: 84dc0bd6619acaea625086d6f53cb35cdd554219
     repo: leanprover-community/mathlib
 analysis.box_integral.partition.filter:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/BoxIntegral/Partition/Filter.lean
+  mathlib4_pr: 4126
   ported: false
+  source:
+    commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
+    repo: leanprover-community/mathlib
 analysis.box_integral.partition.measure:
   ported: false
 analysis.box_integral.partition.split:
@@ -3890,17 +3900,7 @@ analysis.normed_space.extr:
     commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
     repo: leanprover-community/mathlib
 analysis.normed_space.finite_dimension:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Analysis/NormedSpace/FiniteDimension.lean
-  mathlib4_pr: 4123
   ported: false
-  source:
-    commit: 9425b6f8220e53b059f5a4904786c3c4b50fc057
-    repo: leanprover-community/mathlib
 analysis.normed_space.hahn_banach.extension:
   ported: false
 analysis.normed_space.hahn_banach.separation:
