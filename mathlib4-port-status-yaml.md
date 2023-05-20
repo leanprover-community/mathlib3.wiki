@@ -3955,7 +3955,19 @@ analysis.normed_space.lp_space:
 analysis.normed_space.matrix_exponential:
   ported: false
 analysis.normed_space.mazur_ulam:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/NormedSpace/MazurUlam.lean
+  mathlib4_pr: 4145
   ported: false
+  source:
+    commit: 78261225eb5cedc61c5c74ecb44e5b385d13b733
+    repo: leanprover-community/mathlib
 analysis.normed_space.multilinear:
   mathlib4_file: Mathlib/Analysis/NormedSpace/Multilinear.lean
   mathlib4_pr: 4057
