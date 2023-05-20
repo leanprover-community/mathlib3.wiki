@@ -3142,6 +3142,8 @@ analysis.calculus.fderiv.basic:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Basic.lean
@@ -3839,6 +3841,8 @@ analysis.normed_space.bounded_linear_maps:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/NormedSpace/BoundedLinearMaps.lean
