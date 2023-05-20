@@ -721,7 +721,7 @@ analysis.normed_space.add_torsor_bases: 'No'
 analysis.normed_space.affine_isometry: Yes mathlib4#3651 f0c8bf9245297a541f468be517f1bde6195105e9
 analysis.normed_space.algebra: 'No'
 analysis.normed_space.ball_action: Yes mathlib4#3513 3339976e2bcae9f1c81e620836d1eb736e3c4700
-analysis.normed_space.banach: No mathlib4#4122 f2ce6086713c78a7f880485f7917ea547a215982
+analysis.normed_space.banach: Yes mathlib4#4122 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.normed_space.banach_steinhaus: Yes mathlib4#4111 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.normed_space.basic: Yes mathlib4#3280 f9dd3204df14a0749cd456fac1e6849dfe7d2b88
 analysis.normed_space.bounded_linear_maps: No mathlib4#4091 ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
