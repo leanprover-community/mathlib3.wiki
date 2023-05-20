@@ -11854,8 +11854,6 @@ linear_algebra.coevaluation:
   ported: false
 linear_algebra.contraction:
   labels:
-  - color: cc317c
-    name: help-wanted
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
@@ -11915,8 +11913,6 @@ linear_algebra.direct_sum.tensor_product:
     repo: leanprover-community/mathlib
 linear_algebra.dual:
   labels:
-  - color: cc317c
-    name: help-wanted
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
