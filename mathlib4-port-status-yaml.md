@@ -4176,8 +4176,8 @@ analysis.special_functions.pow.nnreal:
   ported: false
 analysis.special_functions.pow.real:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Pow/Real.lean
