@@ -3957,14 +3957,9 @@ analysis.normed_space.lp_space:
 analysis.normed_space.matrix_exponential:
   ported: false
 analysis.normed_space.mazur_ulam:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/MazurUlam.lean
   mathlib4_pr: 4145
-  ported: false
+  ported: true
   source:
     commit: 78261225eb5cedc61c5c74ecb44e5b385d13b733
     repo: leanprover-community/mathlib
