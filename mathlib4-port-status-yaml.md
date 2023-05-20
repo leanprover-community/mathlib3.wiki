@@ -3460,6 +3460,13 @@ analysis.convex.simplicial_complex.basic:
 analysis.convex.slope:
   mathlib4_file: Mathlib/Analysis/Convex/Slope.lean
   mathlib4_pr: 3374
+  mathlib4_sync_prs:
+  - labels:
+    - color: e899cd
+      name: WIP
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4129
   ported: true
   source:
     commit: 78261225eb5cedc61c5c74ecb44e5b385d13b733
@@ -4083,6 +4090,13 @@ analysis.special_functions.log.base:
 analysis.special_functions.log.basic:
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Log/Basic.lean
   mathlib4_pr: 4019
+  mathlib4_sync_prs:
+  - labels:
+    - color: e899cd
+      name: WIP
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4129
   ported: true
   source:
     commit: 2196ab363eb097c008d4497125e0dde23fb36db2
@@ -7305,6 +7319,13 @@ data.complex.determinant:
 data.complex.exponential:
   mathlib4_file: Mathlib/Data/Complex/Exponential.lean
   mathlib4_pr: 2785
+  mathlib4_sync_prs:
+  - labels:
+    - color: e899cd
+      name: WIP
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4129
   ported: true
   source:
     commit: caa58cbf5bfb7f81ccbaca4e8b8ac4bc2b39cc1c
