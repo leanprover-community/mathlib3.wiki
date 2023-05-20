@@ -792,7 +792,7 @@ analysis.special_functions.japanese_bracket: 'No'
 analysis.special_functions.log.base: Yes mathlib4#4140 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 analysis.special_functions.log.basic: Yes mathlib4#4019 2196ab363eb097c008d4497125e0dde23fb36db2
 analysis.special_functions.log.deriv: 'No'
-analysis.special_functions.log.monotone: No mathlib4#4136 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
+analysis.special_functions.log.monotone: Yes mathlib4#4144 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 analysis.special_functions.non_integrable: 'No'
 analysis.special_functions.polar_coord: 'No'
 analysis.special_functions.polynomials: Yes mathlib4#3478 f2ce6086713c78a7f880485f7917ea547a215982
@@ -2630,7 +2630,7 @@ ring_theory.ideal.basic: Yes mathlib4#2283 dc6c365e751e34d100e80fe6e314c3c3e0fd2
 ring_theory.ideal.cotangent: 'No'
 ring_theory.ideal.idempotent_fg: Yes mathlib4#3948 25cf7631da8ddc2d5f957c388bf5e4b25a77d8dc
 ring_theory.ideal.local_ring: Yes mathlib4#4066 ec1c7d810034d4202b0dd239112d1792be9f6fdc
-ring_theory.ideal.minimal_prime: 'No'
+ring_theory.ideal.minimal_prime: No mathlib4#4146 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.ideal.norm: 'No'
 ring_theory.ideal.operations: Yes mathlib4#2701 e7f0ddbf65bd7181a85edb74b64bdc35ba4bdc74
 ring_theory.ideal.over: 'No'

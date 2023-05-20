@@ -3960,8 +3960,6 @@ analysis.normed_space.mazur_ulam:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/NormedSpace/MazurUlam.lean
   mathlib4_pr: 4145
   ported: false
@@ -4134,14 +4132,9 @@ analysis.special_functions.log.basic:
 analysis.special_functions.log.deriv:
   ported: false
 analysis.special_functions.log.monotone:
-  labels:
-  - color: ffee44
-    name: awaiting-review
-  - color: D4C5F9
-    name: mathlib3-pair
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Log/Monotone.lean
-  mathlib4_pr: 4136
-  ported: false
+  mathlib4_pr: 4144
+  ported: true
   source:
     commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
     repo: leanprover-community/mathlib
@@ -15000,7 +14993,17 @@ ring_theory.ideal.local_ring:
     commit: ec1c7d810034d4202b0dd239112d1792be9f6fdc
     repo: leanprover-community/mathlib
 ring_theory.ideal.minimal_prime:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Ideal/MinimalPrime.lean
+  mathlib4_pr: 4146
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 ring_theory.ideal.norm:
   ported: false
 ring_theory.ideal.operations:
