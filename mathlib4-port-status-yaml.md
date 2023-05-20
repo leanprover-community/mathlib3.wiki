@@ -4127,7 +4127,19 @@ analysis.special_functions.log.basic:
 analysis.special_functions.log.deriv:
   ported: false
 analysis.special_functions.log.monotone:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Log/Monotone.lean
+  mathlib4_pr: 4144
   ported: false
+  source:
+    commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
+    repo: leanprover-community/mathlib
 analysis.special_functions.non_integrable:
   ported: false
 analysis.special_functions.polar_coord:
