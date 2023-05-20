@@ -3506,8 +3506,6 @@ analysis.convex.strict_convex_space:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/Convex/StrictConvexSpace.lean
   mathlib4_pr: 4128
   ported: false
@@ -3829,8 +3827,8 @@ analysis.normed_space.basic:
     repo: leanprover-community/mathlib
 analysis.normed_space.bounded_linear_maps:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/NormedSpace/BoundedLinearMaps.lean
@@ -6521,8 +6519,6 @@ combinatorics.additive.salem_spencer:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Combinatorics/Additive/SalemSpencer.lean
   mathlib4_pr: 4128
   ported: false
