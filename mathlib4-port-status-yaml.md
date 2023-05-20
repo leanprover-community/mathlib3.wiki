@@ -337,7 +337,7 @@ algebra.category.Group.limits:
   labels:
   - color: 006B75
     name: mathlib-port
-  mathlib4_file: Mathlib/Algebra/Category/Group/Limits.lean
+  mathlib4_file: Mathlib/Algebra/Category/GroupCat/Limits.lean
   mathlib4_pr: 4148
   ported: false
   source:
