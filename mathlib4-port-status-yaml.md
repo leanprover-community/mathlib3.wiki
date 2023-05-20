@@ -6521,10 +6521,10 @@ combinatorics.additive.ruzsa_covering:
     repo: leanprover-community/mathlib
 combinatorics.additive.salem_spencer:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Combinatorics/Additive/SalemSpencer.lean
   mathlib4_pr: 4128
   ported: false
