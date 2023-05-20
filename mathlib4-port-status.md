@@ -624,9 +624,9 @@ analysis.convex.body: Yes mathlib4#3431 858a10cf68fd6c06872950fc58c4dcc68d465591
 analysis.convex.caratheodory: Yes mathlib4#3639 e6fab1dc073396d45da082c644642c4f8bff2264
 analysis.convex.combination: Yes mathlib4#3598 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
 analysis.convex.complex: Yes mathlib4#3763 15730e8d0af237a2ebafeb8cfbbcf71f6160c2e9
-analysis.convex.cone.basic: No Please wait for mathlib3#16266
+analysis.convex.cone.basic: 'No'
 analysis.convex.cone.dual: 'No'
-analysis.convex.cone.proper: 'No'
+analysis.convex.cone.proper: No Please wait for mathlib3#18913 and mathlib3#19008
 analysis.convex.contractible: Yes mathlib4#3983 3339976e2bcae9f1c81e620836d1eb736e3c4700
 analysis.convex.exposed: Yes mathlib4#3453 48024901a8e2a462363650c50d62248a77cbcab3
 analysis.convex.extrema: Yes mathlib4#3375 f2ce6086713c78a7f880485f7917ea547a215982
@@ -776,7 +776,7 @@ analysis.special_functions.arsinh: 'No'
 analysis.special_functions.bernstein: 'No'
 analysis.special_functions.compare_exp: 'No'
 analysis.special_functions.complex.arg: Yes mathlib4#4041 2c1d8ca2812b64f88992a5294ea3dba144755cd1
-analysis.special_functions.complex.circle: 'No'
+analysis.special_functions.complex.circle: No mathlib4#4151 f333194f5ecd1482191452c5ea60b37d4d6afa08
 analysis.special_functions.complex.log: Yes mathlib4#4060 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.special_functions.complex.log_deriv: 'No'
 analysis.special_functions.exp: Yes mathlib4#3988 2c1d8ca2812b64f88992a5294ea3dba144755cd1

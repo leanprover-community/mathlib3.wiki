@@ -3336,12 +3336,12 @@ analysis.convex.complex:
     commit: 15730e8d0af237a2ebafeb8cfbbcf71f6160c2e9
     repo: leanprover-community/mathlib
 analysis.convex.cone.basic:
-  comment:
-    message: Please wait for mathlib3#16266
   ported: false
 analysis.convex.cone.dual:
   ported: false
 analysis.convex.cone.proper:
+  comment:
+    message: Please wait for mathlib3#18913 and mathlib3#19008
   ported: false
 analysis.convex.contractible:
   mathlib4_file: Mathlib/Analysis/Convex/Contractible.lean
@@ -4088,7 +4088,17 @@ analysis.special_functions.complex.arg:
     commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
     repo: leanprover-community/mathlib
 analysis.special_functions.complex.circle:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Complex/Circle.lean
+  mathlib4_pr: 4151
   ported: false
+  source:
+    commit: f333194f5ecd1482191452c5ea60b37d4d6afa08
+    repo: leanprover-community/mathlib
 analysis.special_functions.complex.log:
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Complex/Log.lean
   mathlib4_pr: 4060
@@ -12978,6 +12988,8 @@ measure_theory.function.simple_func:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/MeasureTheory/Function/SimpleFunc.lean
   mathlib4_pr: 4103
   ported: false
@@ -13095,6 +13107,8 @@ measure_theory.integral.lebesgue:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/MeasureTheory/Integral/Lebesgue.lean
   mathlib4_pr: 4103
   ported: false
@@ -13175,6 +13189,8 @@ measure_theory.measure.giry_monad:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/MeasureTheory/Measure/GiryMonad.lean
   mathlib4_pr: 4103
   ported: false
