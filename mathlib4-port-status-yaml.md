@@ -460,8 +460,6 @@ algebra.category.Mon.filtered_colimits:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/Category/Mon/FilteredColimits.lean
   mathlib4_pr: 4094
   ported: false
@@ -3789,10 +3787,10 @@ analysis.normed_space.ball_action:
     repo: leanprover-community/mathlib
 analysis.normed_space.banach:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/Banach.lean
   mathlib4_pr: 4122
   ported: false
@@ -3893,10 +3891,10 @@ analysis.normed_space.extr:
     repo: leanprover-community/mathlib
 analysis.normed_space.finite_dimension:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/FiniteDimension.lean
   mathlib4_pr: 4123
   ported: false
