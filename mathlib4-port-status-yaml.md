@@ -4036,8 +4036,8 @@ analysis.normed_space.star.matrix:
   ported: false
 analysis.normed_space.star.mul:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/NormedSpace/Star/Mul.lean
