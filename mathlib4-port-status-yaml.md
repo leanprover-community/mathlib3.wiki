@@ -6846,6 +6846,8 @@ combinatorics.simple_graph.regularity.equitabilise:
   source:
     commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
     repo: leanprover-community/mathlib
+combinatorics.simple_graph.regularity.increment:
+  ported: false
 combinatorics.simple_graph.regularity.uniform:
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean
   mathlib4_pr: 2547
