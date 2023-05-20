@@ -3336,7 +3336,17 @@ analysis.convex.complex:
     commit: 15730e8d0af237a2ebafeb8cfbbcf71f6160c2e9
     repo: leanprover-community/mathlib
 analysis.convex.cone.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Convex/Cone/Basic.lean
+  mathlib4_pr: 4152
   ported: false
+  source:
+    commit: 915591b2bb3ea303648db07284a161a7f2a9e3d4
+    repo: leanprover-community/mathlib
 analysis.convex.cone.dual:
   ported: false
 analysis.convex.cone.proper:
