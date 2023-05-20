@@ -13159,7 +13159,17 @@ measure_theory.measure.complex:
 measure_theory.measure.content:
   ported: false
 measure_theory.measure.doubling:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/MeasureTheory/Measure/Doubling.lean
+  mathlib4_pr: 4149
   ported: false
+  source:
+    commit: 5f6e827d81dfbeb6151d7016586ceeb0099b9655
+    repo: leanprover-community/mathlib
 measure_theory.measure.finite_measure:
   ported: false
 measure_theory.measure.giry_monad:
