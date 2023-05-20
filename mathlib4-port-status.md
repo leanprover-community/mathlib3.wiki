@@ -789,7 +789,7 @@ analysis.special_functions.gaussian: 'No'
 analysis.special_functions.improper_integrals: 'No'
 analysis.special_functions.integrals: 'No'
 analysis.special_functions.japanese_bracket: 'No'
-analysis.special_functions.log.base: 'No'
+analysis.special_functions.log.base: No mathlib4#4140 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 analysis.special_functions.log.basic: Yes mathlib4#4019 2196ab363eb097c008d4497125e0dde23fb36db2
 analysis.special_functions.log.deriv: 'No'
 analysis.special_functions.log.monotone: 'No'

@@ -4092,7 +4092,19 @@ analysis.special_functions.integrals:
 analysis.special_functions.japanese_bracket:
   ported: false
 analysis.special_functions.log.base:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Log/Base.lean
+  mathlib4_pr: 4140
   ported: false
+  source:
+    commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
+    repo: leanprover-community/mathlib
 analysis.special_functions.log.basic:
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Log/Basic.lean
   mathlib4_pr: 4019
@@ -13612,8 +13624,6 @@ number_theory.padics.padic_norm:
     repo: leanprover-community/mathlib
 number_theory.padics.padic_numbers:
   labels:
-  - color: cc317c
-    name: help-wanted
   - color: ffee44
     name: awaiting-review
   - color: 006B75
