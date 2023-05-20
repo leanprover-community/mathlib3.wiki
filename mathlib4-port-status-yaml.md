@@ -11740,7 +11740,19 @@ lean_core.data.vector:
     commit: 855e5b74e3a52a40552e8f067169d747d48743fd
     repo: leanprover-community/lean
 linear_algebra.adic_completion:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/LinearAlgebra/AdicCompletion.lean
+  mathlib4_pr: 4133
   ported: false
+  source:
+    commit: 2bbc7e3884ba234309d2a43b19144105a753292e
+    repo: leanprover-community/mathlib
 linear_algebra.affine_space.affine_equiv:
   mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/AffineEquiv.lean
   mathlib4_pr: 2692
