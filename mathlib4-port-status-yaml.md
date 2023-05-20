@@ -4030,6 +4030,8 @@ analysis.normed_space.star.basic:
   mathlib4_pr: 3650
   mathlib4_sync_prs:
   - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
     - color: ffee44
       name: awaiting-review
     - color: D4C5F9
@@ -16005,6 +16007,8 @@ topology.algebra.module.simple:
     repo: leanprover-community/mathlib
 topology.algebra.module.star:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: D4C5F9
