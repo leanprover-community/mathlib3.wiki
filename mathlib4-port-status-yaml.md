@@ -4027,7 +4027,17 @@ analysis.normed_space.star.gelfand_duality:
 analysis.normed_space.star.matrix:
   ported: false
 analysis.normed_space.star.mul:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/NormedSpace/Star/Mul.lean
+  mathlib4_pr: 4147
   ported: false
+  source:
+    commit: b2ff9a3d7a15fd5b0f060b135421d6a89a999c2f
+    repo: leanprover-community/mathlib
 analysis.normed_space.star.multiplier:
   ported: false
 analysis.normed_space.star.spectrum:
