@@ -109,7 +109,7 @@ algebra.category.Module.monoidal.basic: 'No'
 algebra.category.Module.monoidal.closed: 'No'
 algebra.category.Module.monoidal.symmetric: 'No'
 algebra.category.Module.products: Yes mathlib4#3515 70fd9563a21e7b963887c9360bd29b2393e6225a
-algebra.category.Module.projective: No mathlib4#3964 201a3f4a0e59b5f836fe8a6c1a462ee674327211
+algebra.category.Module.projective: Yes mathlib4#3964 201a3f4a0e59b5f836fe8a6c1a462ee674327211
 algebra.category.Module.simple: 'No'
 algebra.category.Module.subobject: 'No'
 algebra.category.Module.tannaka: Yes mathlib4#3645 71150516f28d9826c7341f8815b31f7d8770c212
@@ -725,7 +725,7 @@ analysis.normed_space.ball_action: Yes mathlib4#3513 3339976e2bcae9f1c81e620836d
 analysis.normed_space.banach: Yes mathlib4#4122 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.normed_space.banach_steinhaus: Yes mathlib4#4111 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.normed_space.basic: Yes mathlib4#3280 f9dd3204df14a0749cd456fac1e6849dfe7d2b88
-analysis.normed_space.bounded_linear_maps: No mathlib4#4132 ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
+analysis.normed_space.bounded_linear_maps: Yes mathlib4#4091 ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
 analysis.normed_space.compact_operator: Yes mathlib4#3805 f0c8bf9245297a541f468be517f1bde6195105e9
 analysis.normed_space.complemented: Yes mathlib4#4131 3397560e65278e5f31acefcdea63138bd53d1cd4
 analysis.normed_space.completion: Yes mathlib4#4072 d3af0609f6db8691dffdc3e1fb7feb7da72698f2

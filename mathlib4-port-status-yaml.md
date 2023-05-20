@@ -421,14 +421,9 @@ algebra.category.Module.products:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 algebra.category.Module.projective:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Projective.lean
   mathlib4_pr: 3964
-  ported: false
+  ported: true
   source:
     commit: 201a3f4a0e59b5f836fe8a6c1a462ee674327211
     repo: leanprover-community/mathlib
@@ -3661,8 +3656,6 @@ analysis.normed.field.unit_ball:
     repo: leanprover-community/mathlib
 analysis.normed.group.SemiNormedGroup:
   labels:
-  - color: cc317c
-    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Normed/Group/SemiNormedGroup.lean
@@ -3841,16 +3834,9 @@ analysis.normed_space.basic:
     commit: f9dd3204df14a0749cd456fac1e6849dfe7d2b88
     repo: leanprover-community/mathlib
 analysis.normed_space.bounded_linear_maps:
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/NormedSpace/BoundedLinearMaps.lean
-  mathlib4_pr: 4132
-  ported: false
+  mathlib4_pr: 4091
+  ported: true
   source:
     commit: ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
     repo: leanprover-community/mathlib
