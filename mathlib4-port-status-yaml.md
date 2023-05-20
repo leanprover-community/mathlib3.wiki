@@ -11899,7 +11899,12 @@ linear_algebra.contraction:
     commit: 657df4339ae6ceada048c8a2980fb10e393143ec
     repo: leanprover-community/mathlib
 linear_algebra.cross_product:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/CrossProduct.lean
+  mathlib4_pr: 3736
+  ported: true
+  source:
+    commit: 91288e351d51b3f0748f0a38faa7613fb0ae2ada
+    repo: leanprover-community/mathlib
 linear_algebra.determinant:
   mathlib4_file: Mathlib/LinearAlgebra/Determinant.lean
   mathlib4_pr: 3694
