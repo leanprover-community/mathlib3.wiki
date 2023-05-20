@@ -3475,7 +3475,17 @@ analysis.convex.slope:
     commit: 78261225eb5cedc61c5c74ecb44e5b385d13b733
     repo: leanprover-community/mathlib
 analysis.convex.specific_functions.basic:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Convex/SpecificFunctions/Basic.lean
+  mathlib4_pr: 4142
   ported: false
+  source:
+    commit: 8f9fea08977f7e450770933ee6abb20733b47c92
+    repo: leanprover-community/mathlib
 analysis.convex.specific_functions.deriv:
   ported: false
 analysis.convex.star:
@@ -4093,10 +4103,10 @@ analysis.special_functions.japanese_bracket:
   ported: false
 analysis.special_functions.log.base:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Log/Base.lean
   mathlib4_pr: 4140
   ported: false
@@ -8326,10 +8336,10 @@ data.is_R_or_C.basic:
     repo: leanprover-community/mathlib
 data.is_R_or_C.lemmas:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/IsROrC/Lemmas.lean
   mathlib4_pr: 4141
   ported: false

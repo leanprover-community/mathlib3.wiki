@@ -648,7 +648,7 @@ analysis.convex.segment: Yes mathlib4#2869 c5773405394e073885e2a144c9ca14637e8eb
 analysis.convex.side: 'No'
 analysis.convex.simplicial_complex.basic: Yes mathlib4#3643 70fd9563a21e7b963887c9360bd29b2393e6225a
 analysis.convex.slope: Yes mathlib4#3374 78261225eb5cedc61c5c74ecb44e5b385d13b733
-analysis.convex.specific_functions.basic: 'No'
+analysis.convex.specific_functions.basic: No mathlib4#4142 8f9fea08977f7e450770933ee6abb20733b47c92
 analysis.convex.specific_functions.deriv: 'No'
 analysis.convex.star: Yes mathlib4#3050 9003f28797c0664a49e4179487267c494477d853
 analysis.convex.stone_separation: Yes mathlib4#3686 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
