@@ -726,7 +726,7 @@ analysis.normed_space.banach_steinhaus: Yes mathlib4#4111 f2ce6086713c78a7f88048
 analysis.normed_space.basic: Yes mathlib4#3280 f9dd3204df14a0749cd456fac1e6849dfe7d2b88
 analysis.normed_space.bounded_linear_maps: No mathlib4#4091 ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
 analysis.normed_space.compact_operator: Yes mathlib4#3805 f0c8bf9245297a541f468be517f1bde6195105e9
-analysis.normed_space.complemented: 'No'
+analysis.normed_space.complemented: No mathlib4#4131 3397560e65278e5f31acefcdea63138bd53d1cd4
 analysis.normed_space.completion: Yes mathlib4#4072 d3af0609f6db8691dffdc3e1fb7feb7da72698f2
 analysis.normed_space.conformal_linear_map: Yes mathlib4#3648 d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
 analysis.normed_space.continuous_affine_map: 'No'
