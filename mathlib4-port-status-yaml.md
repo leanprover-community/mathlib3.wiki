@@ -15482,7 +15482,19 @@ ring_theory.valuation.basic:
     commit: 2196ab363eb097c008d4497125e0dde23fb36db2
     repo: leanprover-community/mathlib
 ring_theory.valuation.extend_to_localization:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/RingTheory/Valuation/ExtendToLocalization.lean
+  mathlib4_pr: 4130
   ported: false
+  source:
+    commit: 64b3576ff5bbac1387223e93988368644fcbcd7e
+    repo: leanprover-community/mathlib
 ring_theory.valuation.integers:
   mathlib4_file: Mathlib/RingTheory/Valuation/Integers.lean
   mathlib4_pr: 2966

@@ -2727,7 +2727,7 @@ ring_theory.tensor_product: Yes mathlib4#4004 c4926d76bb9c5a4a62ed2f03d998081786
 ring_theory.trace: 'No'
 ring_theory.unique_factorization_domain: Yes mathlib4#3003 570e9f4877079b3a923135b3027ac3be8695ab8c
 ring_theory.valuation.basic: Yes mathlib4#2846 2196ab363eb097c008d4497125e0dde23fb36db2
-ring_theory.valuation.extend_to_localization: 'No'
+ring_theory.valuation.extend_to_localization: No mathlib4#4130 64b3576ff5bbac1387223e93988368644fcbcd7e
 ring_theory.valuation.integers: Yes mathlib4#2966 7b7da89322fe46a16bf03eeb345b0acfc73fe10e
 ring_theory.valuation.integral: 'No'
 ring_theory.valuation.quotient: Yes mathlib4#3322 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
