@@ -3900,7 +3900,12 @@ analysis.normed_space.extr:
     commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
     repo: leanprover-community/mathlib
 analysis.normed_space.finite_dimension:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/FiniteDimension.lean
+  mathlib4_pr: 4123
+  ported: true
+  source:
+    commit: 9425b6f8220e53b059f5a4904786c3c4b50fc057
+    repo: leanprover-community/mathlib
 analysis.normed_space.hahn_banach.extension:
   ported: false
 analysis.normed_space.hahn_banach.separation:
