@@ -4097,8 +4097,6 @@ analysis.special_functions.log.base:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Log/Base.lean
   mathlib4_pr: 4140
   ported: false
@@ -8327,7 +8325,17 @@ data.is_R_or_C.basic:
     commit: 3f655f5297b030a87d641ad4e825af8d9679eb0b
     repo: leanprover-community/mathlib
 data.is_R_or_C.lemmas:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/IsROrC/Lemmas.lean
+  mathlib4_pr: 4141
   ported: false
+  source:
+    commit: 468b141b14016d54b479eb7a0fff1e360b7e3cf6
+    repo: leanprover-community/mathlib
 data.json:
   ported: false
 data.lazy_list:
@@ -11904,8 +11912,6 @@ linear_algebra.contraction:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/LinearAlgebra/Contraction.lean
   mathlib4_pr: 4124
   ported: false
@@ -11960,8 +11966,6 @@ linear_algebra.dual:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/LinearAlgebra/Dual.lean
   mathlib4_pr: 4124
   ported: false
