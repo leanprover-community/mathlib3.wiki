@@ -1721,8 +1721,8 @@ algebra.monoid_algebra.support:
     repo: leanprover-community/mathlib
 algebra.monoid_algebra.to_direct_sum:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/MonoidAlgebra/ToDirectSum.lean
