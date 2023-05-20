@@ -654,7 +654,7 @@ analysis.convex.star: Yes mathlib4#3050 9003f28797c0664a49e4179487267c494477d853
 analysis.convex.stone_separation: Yes mathlib4#3686 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
 analysis.convex.strict: Yes mathlib4#3148 84dc0bd6619acaea625086d6f53cb35cdd554219
 analysis.convex.strict_convex_between: 'No'
-analysis.convex.strict_convex_space: No mathlib4#4134 a63928c34ec358b5edcda2bf7513c50052a5230f
+analysis.convex.strict_convex_space: Yes mathlib4#4120 a63928c34ec358b5edcda2bf7513c50052a5230f
 analysis.convex.topology: Yes mathlib4#3624 0e3aacdc98d25e0afe035c452d876d28cbffaa7e
 analysis.convex.uniform: No mathlib4#4134 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 analysis.convolution: 'No'
@@ -727,7 +727,7 @@ analysis.normed_space.banach_steinhaus: Yes mathlib4#4111 f2ce6086713c78a7f88048
 analysis.normed_space.basic: Yes mathlib4#3280 f9dd3204df14a0749cd456fac1e6849dfe7d2b88
 analysis.normed_space.bounded_linear_maps: No mathlib4#4132 ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
 analysis.normed_space.compact_operator: Yes mathlib4#3805 f0c8bf9245297a541f468be517f1bde6195105e9
-analysis.normed_space.complemented: No mathlib4#4131 3397560e65278e5f31acefcdea63138bd53d1cd4
+analysis.normed_space.complemented: Yes mathlib4#4131 3397560e65278e5f31acefcdea63138bd53d1cd4
 analysis.normed_space.completion: Yes mathlib4#4072 d3af0609f6db8691dffdc3e1fb7feb7da72698f2
 analysis.normed_space.conformal_linear_map: Yes mathlib4#3648 d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
 analysis.normed_space.continuous_affine_map: 'No'
@@ -2005,7 +2005,7 @@ information_theory.hamming: Yes mathlib4#2891 17ef379e997badd73e5eabb4d38f11919a
 lean_core.data.buffer.parser: 'No'
 lean_core.data.dlist: No Waiting on tactic abstract
 lean_core.data.vector: Yes mathlib4#834 _
-linear_algebra.adic_completion: No mathlib4#4133 2bbc7e3884ba234309d2a43b19144105a753292e
+linear_algebra.adic_completion: Yes mathlib4#4133 2bbc7e3884ba234309d2a43b19144105a753292e
 linear_algebra.affine_space.affine_equiv: Yes mathlib4#2692 bd1fc183335ea95a9519a1630bcf901fe9326d83
 linear_algebra.affine_space.affine_map: Yes mathlib4#2570 bd1fc183335ea95a9519a1630bcf901fe9326d83
 linear_algebra.affine_space.affine_subspace: Yes mathlib4#2923 e96bdfbd1e8c98a09ff75f7ac6204d142debc840
@@ -2651,7 +2651,7 @@ ring_theory.local_properties: 'No'
 ring_theory.localization.as_subring: 'No'
 ring_theory.localization.at_prime: Yes mathlib4#4086 b86c528d08a52a1fdb50d999232408e1c7e85d7d
 ring_theory.localization.away.adjoin_root: 'No'
-ring_theory.localization.away.basic: 'No'
+ring_theory.localization.away.basic: No mathlib4#4139 a7c017d750512a352b623b1824d75da5998457d0
 ring_theory.localization.basic: Yes mathlib4#2741 b69c9a770ecf37eb21f7b8cf4fa00de3b62694ec
 ring_theory.localization.cardinality: 'No'
 ring_theory.localization.fraction_ring: Yes mathlib4#2763 831c494092374cfe9f50591ed0ac81a25efc5b86
@@ -2667,7 +2667,7 @@ ring_theory.localization.submodule: Yes mathlib4#3514 1ebb20602a8caef435ce47f637
 ring_theory.matrix_algebra: Yes mathlib4#4063 6c351a8fb9b06e5a542fdf427bfb9f46724f9453
 ring_theory.multiplicity: Yes mathlib4#2962 e8638a0fcaf73e4500469f368ef9494e495099b3
 ring_theory.mv_polynomial.basic: Yes mathlib4#3329 019ead10c09bb91f49b1b7005d442960b1e0485f
-ring_theory.mv_polynomial.homogeneous: No mathlib4#4138 2f5b500a507264de86d666a5f87ddb976e2d8de4
+ring_theory.mv_polynomial.homogeneous: Yes mathlib4#4138 2f5b500a507264de86d666a5f87ddb976e2d8de4
 ring_theory.mv_polynomial.ideal: Yes mathlib4#3565 72c366d0475675f1309d3027d3d7d47ee4423951
 ring_theory.mv_polynomial.symmetric: Yes mathlib4#2981 c813ed7de0f5115f956239124e9b30f3a621966f
 ring_theory.mv_polynomial.tower: Yes mathlib4#2897 bb168510ef455e9280a152e7f31673cabd3d7496
@@ -2728,7 +2728,7 @@ ring_theory.tensor_product: Yes mathlib4#4004 c4926d76bb9c5a4a62ed2f03d998081786
 ring_theory.trace: 'No'
 ring_theory.unique_factorization_domain: Yes mathlib4#3003 570e9f4877079b3a923135b3027ac3be8695ab8c
 ring_theory.valuation.basic: Yes mathlib4#2846 2196ab363eb097c008d4497125e0dde23fb36db2
-ring_theory.valuation.extend_to_localization: No mathlib4#4130 64b3576ff5bbac1387223e93988368644fcbcd7e
+ring_theory.valuation.extend_to_localization: Yes mathlib4#4130 64b3576ff5bbac1387223e93988368644fcbcd7e
 ring_theory.valuation.integers: Yes mathlib4#2966 7b7da89322fe46a16bf03eeb345b0acfc73fe10e
 ring_theory.valuation.integral: 'No'
 ring_theory.valuation.quotient: Yes mathlib4#3322 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff

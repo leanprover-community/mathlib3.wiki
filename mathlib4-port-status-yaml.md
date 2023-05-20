@@ -3509,16 +3509,9 @@ analysis.convex.strict:
 analysis.convex.strict_convex_between:
   ported: false
 analysis.convex.strict_convex_space:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Convex/StrictConvexSpace.lean
-  mathlib4_pr: 4134
-  ported: false
+  mathlib4_pr: 4120
+  ported: true
   source:
     commit: a63928c34ec358b5edcda2bf7513c50052a5230f
     repo: leanprover-community/mathlib
@@ -3531,8 +3524,6 @@ analysis.convex.topology:
     repo: leanprover-community/mathlib
 analysis.convex.uniform:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -3871,14 +3862,9 @@ analysis.normed_space.compact_operator:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
 analysis.normed_space.complemented:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/Complemented.lean
   mathlib4_pr: 4131
-  ported: false
+  ported: true
   source:
     commit: 3397560e65278e5f31acefcdea63138bd53d1cd4
     repo: leanprover-community/mathlib
@@ -6551,8 +6537,6 @@ combinatorics.additive.ruzsa_covering:
     repo: leanprover-community/mathlib
 combinatorics.additive.salem_spencer:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -11754,14 +11738,9 @@ lean_core.data.vector:
     commit: 855e5b74e3a52a40552e8f067169d747d48743fd
     repo: leanprover-community/lean
 linear_algebra.adic_completion:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/AdicCompletion.lean
   mathlib4_pr: 4133
-  ported: false
+  ported: true
   source:
     commit: 2bbc7e3884ba234309d2a43b19144105a753292e
     repo: leanprover-community/mathlib
@@ -15102,7 +15081,17 @@ ring_theory.localization.at_prime:
 ring_theory.localization.away.adjoin_root:
   ported: false
 ring_theory.localization.away.basic:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Localization/Away/Basic.lean
+  mathlib4_pr: 4139
   ported: false
+  source:
+    commit: a7c017d750512a352b623b1824d75da5998457d0
+    repo: leanprover-community/mathlib
 ring_theory.localization.basic:
   mathlib4_file: Mathlib/RingTheory/Localization/Basic.lean
   mathlib4_pr: 2741
@@ -15206,14 +15195,9 @@ ring_theory.mv_polynomial.basic:
     commit: 019ead10c09bb91f49b1b7005d442960b1e0485f
     repo: leanprover-community/mathlib
 ring_theory.mv_polynomial.homogeneous:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/MvPolynomial/Homogeneous.lean
   mathlib4_pr: 4138
-  ported: false
+  ported: true
   source:
     commit: 2f5b500a507264de86d666a5f87ddb976e2d8de4
     repo: leanprover-community/mathlib
@@ -15550,14 +15534,9 @@ ring_theory.valuation.basic:
     commit: 2196ab363eb097c008d4497125e0dde23fb36db2
     repo: leanprover-community/mathlib
 ring_theory.valuation.extend_to_localization:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Valuation/ExtendToLocalization.lean
   mathlib4_pr: 4130
-  ported: false
+  ported: true
   source:
     commit: 64b3576ff5bbac1387223e93988368644fcbcd7e
     repo: leanprover-community/mathlib
