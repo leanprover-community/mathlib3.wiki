@@ -3516,14 +3516,9 @@ analysis.convex.topology:
     commit: 0e3aacdc98d25e0afe035c452d876d28cbffaa7e
     repo: leanprover-community/mathlib
 analysis.convex.uniform:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Convex/Uniform.lean
   mathlib4_pr: 4134
-  ported: false
+  ported: true
   source:
     commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
     repo: leanprover-community/mathlib
