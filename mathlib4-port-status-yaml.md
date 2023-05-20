@@ -4028,6 +4028,15 @@ analysis.normed_space.spectrum:
 analysis.normed_space.star.basic:
   mathlib4_file: Mathlib/Analysis/NormedSpace/Star/Basic.lean
   mathlib4_pr: 3650
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 4136
   ported: true
   source:
     commit: e65771194f9e923a70dfb49b6ca7be6e400d8b6f
@@ -15995,7 +16004,19 @@ topology.algebra.module.simple:
     commit: f430769b562e0cedef59ee1ed968d67e0e0c86ba
     repo: leanprover-community/mathlib
 topology.algebra.module.star:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: D4C5F9
+    name: mathlib3-pair
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Topology/Algebra/Module/Star.lean
+  mathlib4_pr: 4136
   ported: false
+  source:
+    commit: aa6669832974f87406a3d9d70fc5707a60546207
+    repo: leanprover-community/mathlib
 topology.algebra.module.strong_topology:
   mathlib4_file: Mathlib/Topology/Algebra/Module/StrongTopology.lean
   mathlib4_pr: 3684
