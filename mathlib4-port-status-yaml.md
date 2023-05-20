@@ -15208,7 +15208,19 @@ ring_theory.mv_polynomial.basic:
     commit: 019ead10c09bb91f49b1b7005d442960b1e0485f
     repo: leanprover-community/mathlib
 ring_theory.mv_polynomial.homogeneous:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/RingTheory/MvPolynomial/Homogeneous.lean
+  mathlib4_pr: 4138
   ported: false
+  source:
+    commit: 2f5b500a507264de86d666a5f87ddb976e2d8de4
+    repo: leanprover-community/mathlib
 ring_theory.mv_polynomial.ideal:
   mathlib4_file: Mathlib/RingTheory/MvPolynomial/Ideal.lean
   mathlib4_pr: 3565
