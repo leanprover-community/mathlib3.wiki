@@ -789,7 +789,7 @@ analysis.special_functions.gaussian: 'No'
 analysis.special_functions.improper_integrals: 'No'
 analysis.special_functions.integrals: 'No'
 analysis.special_functions.japanese_bracket: 'No'
-analysis.special_functions.log.base: 'No'
+analysis.special_functions.log.base: Yes mathlib4#4140 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 analysis.special_functions.log.basic: Yes mathlib4#4019 2196ab363eb097c008d4497125e0dde23fb36db2
 analysis.special_functions.log.deriv: 'No'
 analysis.special_functions.log.monotone: 'No'
@@ -2619,7 +2619,7 @@ ring_theory.flat: Yes mathlib4#3009 62c0a4ef1441edb463095ea02a06e87f3dfe135c
 ring_theory.fractional_ideal: 'No'
 ring_theory.free_comm_ring: Yes mathlib4#3994 62c0a4ef1441edb463095ea02a06e87f3dfe135c
 ring_theory.free_ring: Yes mathlib4#2885 d6814c584384ddf2825ff038e868451a7c956f31
-ring_theory.graded_algebra.basic: 'No'
+ring_theory.graded_algebra.basic: No mathlib4#4143 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.graded_algebra.homogeneous_ideal: 'No'
 ring_theory.graded_algebra.homogeneous_localization: 'No'
 ring_theory.graded_algebra.radical: 'No'

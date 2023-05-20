@@ -4102,7 +4102,12 @@ analysis.special_functions.integrals:
 analysis.special_functions.japanese_bracket:
   ported: false
 analysis.special_functions.log.base:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Log/Base.lean
+  mathlib4_pr: 4140
+  ported: true
+  source:
+    commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
+    repo: leanprover-community/mathlib
 analysis.special_functions.log.basic:
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Log/Basic.lean
   mathlib4_pr: 4019
@@ -14931,7 +14936,17 @@ ring_theory.free_ring:
     commit: d6814c584384ddf2825ff038e868451a7c956f31
     repo: leanprover-community/mathlib
 ring_theory.graded_algebra.basic:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
+  mathlib4_file: Mathlib/RingTheory/GradedAlgebra/Basic.lean
+  mathlib4_pr: 4143
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 ring_theory.graded_algebra.homogeneous_ideal:
   ported: false
 ring_theory.graded_algebra.homogeneous_localization:
