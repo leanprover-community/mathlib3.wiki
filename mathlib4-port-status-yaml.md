@@ -11900,10 +11900,10 @@ linear_algebra.contraction:
     repo: leanprover-community/mathlib
 linear_algebra.cross_product:
   labels:
-  - color: cc317c
-    name: help-wanted
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/CrossProduct.lean
   mathlib4_pr: 3736
   ported: false
