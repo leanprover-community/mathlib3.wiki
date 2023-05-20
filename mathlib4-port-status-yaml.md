@@ -3518,8 +3518,6 @@ analysis.convex.strict_convex_space:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/Convex/StrictConvexSpace.lean
   mathlib4_pr: 4134
   ported: false
@@ -3541,8 +3539,6 @@ analysis.convex.uniform:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/Convex/Uniform.lean
   mathlib4_pr: 4134
   ported: false
