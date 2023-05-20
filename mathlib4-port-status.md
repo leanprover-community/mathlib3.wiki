@@ -2818,7 +2818,7 @@ topology.algebra.module.linear_pmap: Yes mathlib4#3297 f2ce6086713c78a7f880485f7
 topology.algebra.module.locally_convex: No mathlib4#3637 f2ce6086713c78a7f880485f7917ea547a215982
 topology.algebra.module.multilinear: Yes mathlib4#3348 284fdd2962e67d2932fa3a79ce19fcf92d38e228
 topology.algebra.module.simple: Yes mathlib4#3307 f430769b562e0cedef59ee1ed968d67e0e0c86ba
-topology.algebra.module.star: No mathlib4#4136 aa6669832974f87406a3d9d70fc5707a60546207
+topology.algebra.module.star: Yes mathlib4#4135 aa6669832974f87406a3d9d70fc5707a60546207
 topology.algebra.module.strong_topology: Yes mathlib4#3684 b8627dbac120a9ad6267a75575ae1e070d5bff5b
 topology.algebra.module.weak_dual: Yes mathlib4#3366 f2ce6086713c78a7f880485f7917ea547a215982
 topology.algebra.monoid: Yes mathlib4#2245 6efec6bb9fcaed3cf1baaddb2eaadd8a2a06679c

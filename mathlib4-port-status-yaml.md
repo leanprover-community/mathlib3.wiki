@@ -422,10 +422,10 @@ algebra.category.Module.products:
     repo: leanprover-community/mathlib
 algebra.category.Module.projective:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Projective.lean
   mathlib4_pr: 3964
   ported: false
@@ -3872,10 +3872,10 @@ analysis.normed_space.compact_operator:
     repo: leanprover-community/mathlib
 analysis.normed_space.complemented:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/Complemented.lean
   mathlib4_pr: 4131
   ported: false
@@ -15209,10 +15209,10 @@ ring_theory.mv_polynomial.basic:
     repo: leanprover-community/mathlib
 ring_theory.mv_polynomial.homogeneous:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/MvPolynomial/Homogeneous.lean
   mathlib4_pr: 4138
   ported: false
@@ -15553,10 +15553,10 @@ ring_theory.valuation.basic:
     repo: leanprover-community/mathlib
 ring_theory.valuation.extend_to_localization:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Valuation/ExtendToLocalization.lean
   mathlib4_pr: 4130
   ported: false
@@ -16019,16 +16019,18 @@ topology.algebra.module.simple:
     commit: f430769b562e0cedef59ee1ed968d67e0e0c86ba
     repo: leanprover-community/mathlib
 topology.algebra.module.star:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: D4C5F9
-    name: mathlib3-pair
   mathlib4_file: Mathlib/Topology/Algebra/Module/Star.lean
-  mathlib4_pr: 4136
-  ported: false
+  mathlib4_pr: 4135
+  mathlib4_sync_prs:
+  - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4136
+  ported: true
   source:
     commit: aa6669832974f87406a3d9d70fc5707a60546207
     repo: leanprover-community/mathlib
