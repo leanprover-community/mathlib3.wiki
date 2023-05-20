@@ -13160,10 +13160,10 @@ measure_theory.measure.content:
   ported: false
 measure_theory.measure.doubling:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Measure/Doubling.lean
   mathlib4_pr: 4149
   ported: false
