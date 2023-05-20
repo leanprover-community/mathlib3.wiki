@@ -8335,14 +8335,9 @@ data.is_R_or_C.basic:
     commit: 3f655f5297b030a87d641ad4e825af8d9679eb0b
     repo: leanprover-community/mathlib
 data.is_R_or_C.lemmas:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/IsROrC/Lemmas.lean
   mathlib4_pr: 4141
-  ported: false
+  ported: true
   source:
     commit: 468b141b14016d54b479eb7a0fff1e360b7e3cf6
     repo: leanprover-community/mathlib
