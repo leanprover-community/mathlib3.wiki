@@ -14994,6 +14994,8 @@ ring_theory.ideal.local_ring:
     repo: leanprover-community/mathlib
 ring_theory.ideal.minimal_prime:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: e899cd
     name: WIP
   - color: 006B75
