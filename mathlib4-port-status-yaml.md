@@ -4036,8 +4036,6 @@ analysis.normed_space.star.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 4136
   ported: true
   source:
@@ -16013,8 +16011,6 @@ topology.algebra.module.star:
     name: awaiting-review
   - color: D4C5F9
     name: mathlib3-pair
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/Algebra/Module/Star.lean
   mathlib4_pr: 4136
   ported: false
