@@ -2735,17 +2735,7 @@ algebraic_geometry.projective_spectrum.scheme:
 algebraic_geometry.projective_spectrum.structure_sheaf:
   ported: false
 algebraic_geometry.projective_spectrum.topology:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/AlgebraicGeometry/ProjectiveSpectrum/Topology.lean
-  mathlib4_pr: 4171
   ported: false
-  source:
-    commit: d39590fc8728fbf6743249802486f8c91ffe07bc
-    repo: leanprover-community/mathlib
 algebraic_geometry.properties:
   ported: false
 algebraic_geometry.pullbacks:
