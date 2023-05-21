@@ -13031,7 +13031,17 @@ measure_theory.function.simple_func_dense_lp:
 measure_theory.function.special_functions.arctan:
   ported: false
 measure_theory.function.special_functions.basic:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/MeasureTheory/Function/SpecialFunctions/Basic.lean
+  mathlib4_pr: 4175
   ported: false
+  source:
+    commit: 83a66c8775fa14ee5180c85cab98e970956401ad
+    repo: leanprover-community/mathlib
 measure_theory.function.special_functions.inner:
   ported: false
 measure_theory.function.special_functions.is_R_or_C:
