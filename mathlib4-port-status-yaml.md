@@ -4040,14 +4040,9 @@ analysis.normed_space.star.gelfand_duality:
 analysis.normed_space.star.matrix:
   ported: false
 analysis.normed_space.star.mul:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/NormedSpace/Star/Mul.lean
   mathlib4_pr: 4147
-  ported: false
+  ported: true
   source:
     commit: b2ff9a3d7a15fd5b0f060b135421d6a89a999c2f
     repo: leanprover-community/mathlib
@@ -15975,7 +15970,17 @@ topology.algebra.continuous_affine_map:
     commit: bd1fc183335ea95a9519a1630bcf901fe9326d83
     repo: leanprover-community/mathlib
 topology.algebra.continuous_monoid_hom:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Algebra/ContinuousMonoidHom.lean
+  mathlib4_pr: 4162
   ported: false
+  source:
+    commit: 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
+    repo: leanprover-community/mathlib
 topology.algebra.equicontinuity:
   mathlib4_file: Mathlib/Topology/Algebra/Equicontinuity.lean
   mathlib4_pr: 3841

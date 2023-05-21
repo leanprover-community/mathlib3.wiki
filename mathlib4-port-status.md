@@ -762,7 +762,7 @@ analysis.normed_space.star.continuous_functional_calculus: 'No'
 analysis.normed_space.star.exponential: 'No'
 analysis.normed_space.star.gelfand_duality: 'No'
 analysis.normed_space.star.matrix: 'No'
-analysis.normed_space.star.mul: No mathlib4#4147 b2ff9a3d7a15fd5b0f060b135421d6a89a999c2f
+analysis.normed_space.star.mul: Yes mathlib4#4147 b2ff9a3d7a15fd5b0f060b135421d6a89a999c2f
 analysis.normed_space.star.multiplier: 'No'
 analysis.normed_space.star.spectrum: 'No'
 analysis.normed_space.triv_sq_zero_ext: 'No'
@@ -2796,7 +2796,7 @@ topology.algebra.algebra: Yes mathlib4#3271 43afc5ad87891456c57b5a183e3e617d67c2
 topology.algebra.const_mul_action: Yes mathlib4#2012 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 topology.algebra.constructions: Yes mathlib4#2011 c10e724be91096453ee3db13862b9fb9a992fef2
 topology.algebra.continuous_affine_map: No mathlib4#3277 bd1fc183335ea95a9519a1630bcf901fe9326d83
-topology.algebra.continuous_monoid_hom: 'No'
+topology.algebra.continuous_monoid_hom: No mathlib4#4162 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
 topology.algebra.equicontinuity: Yes mathlib4#3841 01ad394a11bf06b950232720cf7e8fc6b22f0d6a
 topology.algebra.field: Yes mathlib4#2617 c10e724be91096453ee3db13862b9fb9a992fef2
 topology.algebra.filter_basis: Yes mathlib4#3279 f2ce6086713c78a7f880485f7917ea547a215982
