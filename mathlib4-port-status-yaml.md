@@ -14918,8 +14918,8 @@ ring_theory.derivation:
   ported: false
 ring_theory.discrete_valuation_ring.basic:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/DiscreteValuationRing/Basic.lean
