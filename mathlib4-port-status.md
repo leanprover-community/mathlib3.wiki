@@ -2185,7 +2185,7 @@ measure_theory.card_measurable_space: Yes mathlib4#2516 f2b108e8e97ba393f22bf794
 measure_theory.category.Meas: 'No'
 measure_theory.constructions.borel_space.basic: Yes mathlib4#4018 20d5763051978e9bc6428578ed070445df6a18b3
 measure_theory.constructions.borel_space.complex: Yes mathlib4#4095 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
-measure_theory.constructions.borel_space.continuous_linear_map: No mathlib4#4163 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+measure_theory.constructions.borel_space.continuous_linear_map: 'No'
 measure_theory.constructions.borel_space.metrizable: 'No'
 measure_theory.constructions.pi: 'No'
 measure_theory.constructions.polish: Yes mathlib4#4064 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
@@ -2294,7 +2294,7 @@ measure_theory.measure.outer_measure: Yes mathlib4#3674 32253a1a1071173b33dc7d6a
 measure_theory.measure.portmanteau: 'No'
 measure_theory.measure.probability_measure: 'No'
 measure_theory.measure.regular: Yes mathlib4#4101 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
-measure_theory.measure.stieltjes: No mathlib4#4067 20d5763051978e9bc6428578ed070445df6a18b3
+measure_theory.measure.stieltjes: 'No'
 measure_theory.measure.sub: Yes mathlib4#3866 562bbf524c595c153470e53d36c57b6f891cc480
 measure_theory.measure.vector_measure: No mathlib4#4016 70a4f2197832bceab57d7f41379b2592d1110570
 measure_theory.measure.with_density_vector_measure: 'No'
