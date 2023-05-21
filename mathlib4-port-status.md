@@ -2188,7 +2188,7 @@ measure_theory.constructions.borel_space.complex: Yes mathlib4#4095 bf6a01357ff5
 measure_theory.constructions.borel_space.continuous_linear_map: No mathlib4#4163 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.constructions.borel_space.metrizable: 'No'
 measure_theory.constructions.pi: 'No'
-measure_theory.constructions.polish: No mathlib4#4064 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+measure_theory.constructions.polish: Yes mathlib4#4064 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.constructions.prod.basic: No mathlib4#4168 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.constructions.prod.integral: 'No'
 measure_theory.covering.besicovitch: 'No'
@@ -2215,7 +2215,7 @@ measure_theory.function.continuous_map_dense: 'No'
 measure_theory.function.convergence_in_measure: 'No'
 measure_theory.function.egorov: 'No'
 measure_theory.function.ess_sup: Yes mathlib4#4098 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
-measure_theory.function.floor: No mathlib4#4166 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+measure_theory.function.floor: Yes mathlib4#4166 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.function.jacobian: 'No'
 measure_theory.function.l1_space: 'No'
 measure_theory.function.l2_space: 'No'
@@ -2293,7 +2293,7 @@ measure_theory.measure.open_pos: Yes mathlib4#3820 f2ce6086713c78a7f880485f7917e
 measure_theory.measure.outer_measure: Yes mathlib4#3674 32253a1a1071173b33dc7d6a218cf722c6feb514
 measure_theory.measure.portmanteau: 'No'
 measure_theory.measure.probability_measure: 'No'
-measure_theory.measure.regular: No mathlib4#4105 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+measure_theory.measure.regular: Yes mathlib4#4101 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.measure.stieltjes: No mathlib4#4067 20d5763051978e9bc6428578ed070445df6a18b3
 measure_theory.measure.sub: Yes mathlib4#3866 562bbf524c595c153470e53d36c57b6f891cc480
 measure_theory.measure.vector_measure: No mathlib4#4016 70a4f2197832bceab57d7f41379b2592d1110570

@@ -12206,10 +12206,12 @@ linear_algebra.matrix.charpoly.basic:
     repo: leanprover-community/mathlib
 linear_algebra.matrix.charpoly.coeff:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Charpoly/Coeff.lean
   mathlib4_pr: 4169
   ported: false
@@ -12883,16 +12885,9 @@ measure_theory.constructions.borel_space.metrizable:
 measure_theory.constructions.pi:
   ported: false
 measure_theory.constructions.polish:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Constructions/Polish.lean
   mathlib4_pr: 4064
-  ported: false
+  ported: true
   source:
     commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
     repo: leanprover-community/mathlib
@@ -12988,16 +12983,9 @@ measure_theory.function.ess_sup:
     commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
     repo: leanprover-community/mathlib
 measure_theory.function.floor:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Function/Floor.lean
   mathlib4_pr: 4166
-  ported: false
+  ported: true
   source:
     commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
     repo: leanprover-community/mathlib
@@ -13022,12 +13010,10 @@ measure_theory.function.simple_func:
     repo: leanprover-community/mathlib
 measure_theory.function.simple_func_dense:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Function/SimpleFuncDense.lean
   mathlib4_pr: 4099
   ported: false
@@ -13310,18 +13296,9 @@ measure_theory.measure.portmanteau:
 measure_theory.measure.probability_measure:
   ported: false
 measure_theory.measure.regular:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/MeasureTheory/Measure/Regular.lean
-  mathlib4_pr: 4105
-  ported: false
+  mathlib4_pr: 4101
+  ported: true
   source:
     commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
     repo: leanprover-community/mathlib
