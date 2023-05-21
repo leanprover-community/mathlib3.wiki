@@ -12874,8 +12874,6 @@ measure_theory.constructions.borel_space.basic:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Constructions/BorelSpace/Basic.lean
   mathlib4_pr: 4163
   ported: false
@@ -12904,8 +12902,6 @@ measure_theory.constructions.borel_space.continuous_linear_map:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Constructions/BorelSpace/ContinuousLinearMap.lean
   mathlib4_pr: 4163
   ported: false
