@@ -4196,6 +4196,8 @@ analysis.special_functions.pow.deriv:
   ported: false
 analysis.special_functions.pow.nnreal:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: e899cd
     name: WIP
   - color: 006B75
