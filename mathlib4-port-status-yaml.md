@@ -13551,7 +13551,19 @@ number_theory.class_number.admissible_absolute_value:
     commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
     repo: leanprover-community/mathlib
 number_theory.class_number.admissible_card_pow_degree:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/NumberTheory/ClassNumber/AdmissibleCardPowDegree.lean
+  mathlib4_pr: 4158
   ported: false
+  source:
+    commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
+    repo: leanprover-community/mathlib
 number_theory.class_number.finite:
   ported: false
 number_theory.class_number.function_field:

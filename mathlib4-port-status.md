@@ -2327,7 +2327,7 @@ number_theory.bernoulli_polynomials: 'No'
 number_theory.bertrand: 'No'
 number_theory.class_number.admissible_abs: Yes mathlib4#2372 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
 number_theory.class_number.admissible_absolute_value: Yes mathlib4#1941 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-number_theory.class_number.admissible_card_pow_degree: 'No'
+number_theory.class_number.admissible_card_pow_degree: No mathlib4#4158 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 number_theory.class_number.finite: 'No'
 number_theory.class_number.function_field: 'No'
 number_theory.cyclotomic.basic: 'No'
