@@ -2214,7 +2214,7 @@ measure_theory.function.conditional_expectation.real: 'No'
 measure_theory.function.continuous_map_dense: 'No'
 measure_theory.function.convergence_in_measure: 'No'
 measure_theory.function.egorov: 'No'
-measure_theory.function.ess_sup: No mathlib4#4098 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+measure_theory.function.ess_sup: Yes mathlib4#4098 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.function.floor: No mathlib4#4166 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.function.jacobian: 'No'
 measure_theory.function.l1_space: 'No'

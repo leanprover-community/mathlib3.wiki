@@ -12968,14 +12968,9 @@ measure_theory.function.convergence_in_measure:
 measure_theory.function.egorov:
   ported: false
 measure_theory.function.ess_sup:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Function/EssSup.lean
   mathlib4_pr: 4098
-  ported: false
+  ported: true
   source:
     commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
     repo: leanprover-community/mathlib
@@ -14849,8 +14844,8 @@ ring_theory.algebraic_independent:
   ported: false
 ring_theory.artinian:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Artinian.lean
