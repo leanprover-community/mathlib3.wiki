@@ -15002,10 +15002,12 @@ ring_theory.graded_algebra.homogeneous_ideal:
   ported: false
 ring_theory.graded_algebra.homogeneous_localization:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/GradedAlgebra/HomogeneousLocalization.lean
   mathlib4_pr: 4155
   ported: false
