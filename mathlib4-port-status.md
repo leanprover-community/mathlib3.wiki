@@ -116,7 +116,7 @@ algebra.category.Module.tannaka: Yes mathlib4#3645 71150516f28d9826c7341f8815b31
 algebra.category.Mon.adjunctions: 'No'
 algebra.category.Mon.basic: Yes mathlib4#2902 0caf3701139ef2e69c215717665361cda205a90b
 algebra.category.Mon.colimits: 'No'
-algebra.category.Mon.filtered_colimits: No mathlib4#4094 70fd9563a21e7b963887c9360bd29b2393e6225a
+algebra.category.Mon.filtered_colimits: Yes mathlib4#4094 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Mon.limits: Yes mathlib4#3073 c43486ecf2a5a17479a32ce09e4818924145e90e
 algebra.category.Ring.adjunctions: 'No'
 algebra.category.Ring.basic: Yes mathlib4#3901 34b2a989ad80bce3a5de749d935a4f23726e26e9
@@ -478,7 +478,7 @@ algebraic_geometry.morphisms.quasi_separated: 'No'
 algebraic_geometry.morphisms.ring_hom_properties: 'No'
 algebraic_geometry.morphisms.universally_closed: 'No'
 algebraic_geometry.open_immersion: 'No'
-algebraic_geometry.presheafed_space: No mathlib4#4093 d39590fc8728fbf6743249802486f8c91ffe07bc
+algebraic_geometry.presheafed_space: Yes mathlib4#4093 d39590fc8728fbf6743249802486f8c91ffe07bc
 algebraic_geometry.presheafed_space.gluing: 'No'
 algebraic_geometry.presheafed_space.has_colimits: 'No'
 algebraic_geometry.prime_spectrum.basic: 'No'
@@ -2206,7 +2206,7 @@ measure_theory.decomposition.signed_hahn: 'No'
 measure_theory.decomposition.unsigned_hahn: Yes mathlib4#3870 0f1becb755b3d008b242c622e248a70556ad19e6
 measure_theory.function.ae_eq_fun: 'No'
 measure_theory.function.ae_eq_of_integral: 'No'
-measure_theory.function.ae_measurable_order: No mathlib4#4073 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+measure_theory.function.ae_measurable_order: Yes mathlib4#4073 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.function.ae_measurable_sequence: Yes mathlib4#3803 d003c55042c3cd08aefd1ae9a42ef89441cdaaf3
 measure_theory.function.conditional_expectation.basic: 'No'
 measure_theory.function.conditional_expectation.indicator: 'No'

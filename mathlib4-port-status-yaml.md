@@ -455,14 +455,9 @@ algebra.category.Mon.basic:
 algebra.category.Mon.colimits:
   ported: false
 algebra.category.Mon.filtered_colimits:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/Mon/FilteredColimits.lean
   mathlib4_pr: 4094
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
@@ -2722,14 +2717,9 @@ algebraic_geometry.morphisms.universally_closed:
 algebraic_geometry.open_immersion:
   ported: false
 algebraic_geometry.presheafed_space:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicGeometry/PresheafedSpace.lean
   mathlib4_pr: 4093
-  ported: false
+  ported: true
   source:
     commit: d39590fc8728fbf6743249802486f8c91ffe07bc
     repo: leanprover-community/mathlib
@@ -12861,6 +12851,8 @@ measure_theory.constructions.borel_space.complex:
     repo: leanprover-community/mathlib
 measure_theory.constructions.borel_space.continuous_linear_map:
   labels:
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   - color: 06e039
@@ -12897,8 +12889,8 @@ measure_theory.constructions.prod.basic:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/MeasureTheory/Constructions/Prod/Basic.lean
   mathlib4_pr: 4168
   ported: false
@@ -12948,14 +12940,9 @@ measure_theory.function.ae_eq_fun:
 measure_theory.function.ae_eq_of_integral:
   ported: false
 measure_theory.function.ae_measurable_order:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Function/AEMeasurableOrder.lean
   mathlib4_pr: 4073
-  ported: false
+  ported: true
   source:
     commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
     repo: leanprover-community/mathlib
@@ -13019,8 +13006,8 @@ measure_theory.function.simple_func:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/MeasureTheory/Function/SimpleFunc.lean
   mathlib4_pr: 4168
   ported: false
@@ -13142,8 +13129,8 @@ measure_theory.integral.lebesgue:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/MeasureTheory/Integral/Lebesgue.lean
   mathlib4_pr: 4168
   ported: false
@@ -13224,8 +13211,8 @@ measure_theory.measure.giry_monad:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/MeasureTheory/Measure/GiryMonad.lean
   mathlib4_pr: 4168
   ported: false
