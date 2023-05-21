@@ -487,7 +487,7 @@ algebraic_geometry.prime_spectrum.maximal: 'No'
 algebraic_geometry.prime_spectrum.noetherian: 'No'
 algebraic_geometry.projective_spectrum.scheme: 'No'
 algebraic_geometry.projective_spectrum.structure_sheaf: 'No'
-algebraic_geometry.projective_spectrum.topology: 'No'
+algebraic_geometry.projective_spectrum.topology: Yes mathlib4#4171 d39590fc8728fbf6743249802486f8c91ffe07bc
 algebraic_geometry.properties: 'No'
 algebraic_geometry.pullbacks: 'No'
 algebraic_geometry.ringed_space: 'No'
