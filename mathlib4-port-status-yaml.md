@@ -3127,6 +3127,9 @@ analysis.calculus.fderiv.add:
 analysis.calculus.fderiv.basic:
   comment:
     message: Please do not port without pinging @urkud
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Basic.lean
   mathlib4_pr: 4177
   ported: false
@@ -3630,8 +3633,8 @@ analysis.locally_convex.weak_dual:
   ported: false
 analysis.locally_convex.with_seminorms:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/LocallyConvex/WithSeminorms.lean
@@ -12224,17 +12227,7 @@ linear_algebra.matrix.charpoly.coeff:
 linear_algebra.matrix.charpoly.finite_field:
   ported: false
 linear_algebra.matrix.charpoly.linear_map:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/LinearAlgebra/Matrix/Charpoly/LinearMap.lean
-  mathlib4_pr: 4172
   ported: false
-  source:
-    commit: 62c0a4ef1441edb463095ea02a06e87f3dfe135c
-    repo: leanprover-community/mathlib
 linear_algebra.matrix.charpoly.minpoly:
   ported: false
 linear_algebra.matrix.circulant:
