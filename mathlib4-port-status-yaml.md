@@ -334,17 +334,7 @@ algebra.category.Group.injective:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 algebra.category.Group.limits:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Algebra/Category/GroupCat/Limits.lean
-  mathlib4_pr: 4148
   ported: false
-  source:
-    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
-    repo: leanprover-community/mathlib
 algebra.category.Group.preadditive:
   mathlib4_file: Mathlib/Algebra/Category/GroupCat/Preadditive.lean
   mathlib4_pr: 3144
@@ -6922,8 +6912,6 @@ combinatorics.simple_graph.regularity.energy:
       name: delegated
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 4160
   ported: true
   source:
@@ -6938,8 +6926,6 @@ combinatorics.simple_graph.regularity.equitabilise:
       name: delegated
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 4160
   ported: true
   source:
@@ -6956,8 +6942,6 @@ combinatorics.simple_graph.regularity.uniform:
       name: delegated
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 4160
   ported: true
   source:
