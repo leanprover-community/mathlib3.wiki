@@ -2733,10 +2733,10 @@ algebraic_geometry.open_immersion:
   ported: false
 algebraic_geometry.presheafed_space:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicGeometry/PresheafedSpace.lean
   mathlib4_pr: 4093
   ported: false
@@ -12954,10 +12954,10 @@ measure_theory.function.ae_eq_of_integral:
   ported: false
 measure_theory.function.ae_measurable_order:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Function/AEMeasurableOrder.lean
   mathlib4_pr: 4073
   ported: false
@@ -13001,8 +13001,6 @@ measure_theory.function.floor:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/Floor.lean
   mathlib4_pr: 4166
   ported: false
