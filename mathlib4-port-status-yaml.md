@@ -12865,7 +12865,12 @@ measure_theory.constructions.borel_space.complex:
     commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
     repo: leanprover-community/mathlib
 measure_theory.constructions.borel_space.continuous_linear_map:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Constructions/BorelSpace/ContinuousLinearMap.lean
+  mathlib4_pr: 4163
+  ported: true
+  source:
+    commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+    repo: leanprover-community/mathlib
 measure_theory.constructions.borel_space.metrizable:
   ported: false
 measure_theory.constructions.pi:
@@ -13093,18 +13098,9 @@ measure_theory.integral.interval_integral:
 measure_theory.integral.layercake:
   ported: false
 measure_theory.integral.lebesgue:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/MeasureTheory/Integral/Lebesgue.lean
-  mathlib4_pr: 4168
-  ported: false
+  mathlib4_pr: 4058
+  ported: true
   source:
     commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
     repo: leanprover-community/mathlib
@@ -13284,7 +13280,12 @@ measure_theory.measure.regular:
     commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
     repo: leanprover-community/mathlib
 measure_theory.measure.stieltjes:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Measure/Stieltjes.lean
+  mathlib4_pr: 4067
+  ported: true
+  source:
+    commit: 20d5763051978e9bc6428578ed070445df6a18b3
+    repo: leanprover-community/mathlib
 measure_theory.measure.sub:
   mathlib4_file: Mathlib/MeasureTheory/Measure/Sub.lean
   mathlib4_pr: 3866
