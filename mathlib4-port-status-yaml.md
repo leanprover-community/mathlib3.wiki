@@ -12222,7 +12222,17 @@ linear_algebra.matrix.charpoly.coeff:
 linear_algebra.matrix.charpoly.finite_field:
   ported: false
 linear_algebra.matrix.charpoly.linear_map:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/Charpoly/LinearMap.lean
+  mathlib4_pr: 4172
   ported: false
+  source:
+    commit: 62c0a4ef1441edb463095ea02a06e87f3dfe135c
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.charpoly.minpoly:
   ported: false
 linear_algebra.matrix.circulant:
