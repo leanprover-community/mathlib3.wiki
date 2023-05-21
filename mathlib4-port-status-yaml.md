@@ -13556,8 +13556,6 @@ number_theory.class_number.admissible_card_pow_degree:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/NumberTheory/ClassNumber/AdmissibleCardPowDegree.lean
   mathlib4_pr: 4158
   ported: false
