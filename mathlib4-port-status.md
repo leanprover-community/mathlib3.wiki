@@ -689,7 +689,7 @@ analysis.locally_convex.continuous_of_bounded: Yes mathlib4#3944 3f655f5297b030a
 analysis.locally_convex.polar: Yes mathlib4#3367 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 analysis.locally_convex.strong_topology: 'No'
 analysis.locally_convex.weak_dual: 'No'
-analysis.locally_convex.with_seminorms: 'No'
+analysis.locally_convex.with_seminorms: No mathlib4#4170 b31173ee05c911d61ad6a05bd2196835c932e0ec
 analysis.matrix: 'No'
 analysis.mean_inequalities: 'No'
 analysis.mean_inequalities_pow: 'No'

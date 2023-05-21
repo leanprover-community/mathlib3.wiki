@@ -3629,7 +3629,17 @@ analysis.locally_convex.strong_topology:
 analysis.locally_convex.weak_dual:
   ported: false
 analysis.locally_convex.with_seminorms:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/LocallyConvex/WithSeminorms.lean
+  mathlib4_pr: 4170
   ported: false
+  source:
+    commit: b31173ee05c911d61ad6a05bd2196835c932e0ec
+    repo: leanprover-community/mathlib
 analysis.matrix:
   ported: false
 analysis.mean_inequalities:
@@ -13012,8 +13022,6 @@ measure_theory.function.simple_func:
     repo: leanprover-community/mathlib
 measure_theory.function.simple_func_dense:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
