@@ -800,7 +800,7 @@ analysis.special_functions.pow.asymptotics: 'No'
 analysis.special_functions.pow.complex: Yes mathlib4#4070 4fa54b337f7d52805480306db1b1439c741848c8
 analysis.special_functions.pow.continuity: 'No'
 analysis.special_functions.pow.deriv: 'No'
-analysis.special_functions.pow.nnreal: 'No'
+analysis.special_functions.pow.nnreal: No mathlib4#4161 4fa54b337f7d52805480306db1b1439c741848c8
 analysis.special_functions.pow.real: Yes mathlib4#4085 4fa54b337f7d52805480306db1b1439c741848c8
 analysis.special_functions.sqrt: 'No'
 analysis.special_functions.stirling: 'No'

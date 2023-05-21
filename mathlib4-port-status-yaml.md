@@ -4195,7 +4195,17 @@ analysis.special_functions.pow.continuity:
 analysis.special_functions.pow.deriv:
   ported: false
 analysis.special_functions.pow.nnreal:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Pow/NNReal.lean
+  mathlib4_pr: 4161
   ported: false
+  source:
+    commit: 4fa54b337f7d52805480306db1b1439c741848c8
+    repo: leanprover-community/mathlib
 analysis.special_functions.pow.real:
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Pow/Real.lean
   mathlib4_pr: 4085
