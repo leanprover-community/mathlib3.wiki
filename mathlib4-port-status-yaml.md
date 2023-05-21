@@ -3482,6 +3482,8 @@ analysis.convex.slope:
   - labels:
     - color: e899cd
       name: WIP
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 4129
@@ -4157,6 +4159,8 @@ analysis.special_functions.log.basic:
   - labels:
     - color: e899cd
       name: WIP
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 4129
@@ -7377,6 +7381,8 @@ data.complex.exponential:
   - labels:
     - color: e899cd
       name: WIP
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 4129
