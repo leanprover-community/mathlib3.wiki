@@ -796,7 +796,7 @@ analysis.special_functions.log.monotone: Yes mathlib4#4144 0b9eaaa7686280fad8cce
 analysis.special_functions.non_integrable: 'No'
 analysis.special_functions.polar_coord: 'No'
 analysis.special_functions.polynomials: Yes mathlib4#3478 f2ce6086713c78a7f880485f7917ea547a215982
-analysis.special_functions.pow.asymptotics: 'No'
+analysis.special_functions.pow.asymptotics: No mathlib4#4174 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 analysis.special_functions.pow.complex: Yes mathlib4#4070 4fa54b337f7d52805480306db1b1439c741848c8
 analysis.special_functions.pow.continuity: 'No'
 analysis.special_functions.pow.deriv: 'No'
@@ -3012,7 +3012,7 @@ topology.sheaves.locally_surjective: 'No'
 topology.sheaves.operations: 'No'
 topology.sheaves.presheaf: Yes mathlib4#3828 8a318021995877a44630c898d0b2bc376fceef3b
 topology.sheaves.presheaf_of_functions: Yes mathlib4#4092 6c31dd6563a3745bf8e0b80bdd077167583ebb8f
-topology.sheaves.punit: 'No'
+topology.sheaves.punit: No mathlib4#4173 d39590fc8728fbf6743249802486f8c91ffe07bc
 topology.sheaves.sheaf: Yes mathlib4#4088 70fd9563a21e7b963887c9360bd29b2393e6225a
 topology.sheaves.sheaf_condition.equalizer_products: 'No'
 topology.sheaves.sheaf_condition.opens_le_cover: 'No'

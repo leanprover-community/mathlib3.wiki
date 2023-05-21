@@ -4172,7 +4172,17 @@ analysis.special_functions.polynomials:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.special_functions.pow.asymptotics:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Pow/Asymptotics.lean
+  mathlib4_pr: 4174
   ported: false
+  source:
+    commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
+    repo: leanprover-community/mathlib
 analysis.special_functions.pow.complex:
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Pow/Complex.lean
   mathlib4_pr: 4070
@@ -17333,7 +17343,17 @@ topology.sheaves.presheaf_of_functions:
     commit: 6c31dd6563a3745bf8e0b80bdd077167583ebb8f
     repo: leanprover-community/mathlib
 topology.sheaves.punit:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Sheaves/Punit.lean
+  mathlib4_pr: 4173
   ported: false
+  source:
+    commit: d39590fc8728fbf6743249802486f8c91ffe07bc
+    repo: leanprover-community/mathlib
 topology.sheaves.sheaf:
   mathlib4_file: Mathlib/Topology/Sheaves/Sheaf.lean
   mathlib4_pr: 4088
