@@ -12877,6 +12877,8 @@ measure_theory.constructions.pi:
   ported: false
 measure_theory.constructions.polish:
   labels:
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   - color: 06e039
@@ -12985,6 +12987,8 @@ measure_theory.function.ess_sup:
     repo: leanprover-community/mathlib
 measure_theory.function.floor:
   labels:
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   - color: 06e039
@@ -13332,6 +13336,8 @@ measure_theory.measure.regular:
     repo: leanprover-community/mathlib
 measure_theory.measure.stieltjes:
   labels:
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   - color: 06e039
