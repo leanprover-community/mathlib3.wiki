@@ -3140,7 +3140,17 @@ analysis.calculus.fderiv.comp:
 analysis.calculus.fderiv.equiv:
   ported: false
 analysis.calculus.fderiv.linear:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Linear.lean
+  mathlib4_pr: 4177
   ported: false
+  source:
+    commit: e3fb84046afd187b710170887195d50bada934ee
+    repo: leanprover-community/mathlib
 analysis.calculus.fderiv.mul:
   ported: false
 analysis.calculus.fderiv.prod:
@@ -3159,6 +3169,8 @@ analysis.calculus.formal_multilinear_series:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/FormalMultilinearSeries.lean
   mathlib4_pr: 4114
   ported: false
@@ -14864,10 +14876,10 @@ ring_theory.derivation:
   ported: false
 ring_theory.discrete_valuation_ring.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/DiscreteValuationRing/Basic.lean
   mathlib4_pr: 4156
   ported: false
@@ -15150,10 +15162,10 @@ ring_theory.localization.inv_submonoid:
     repo: leanprover-community/mathlib
 ring_theory.localization.localization_localization:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Localization/LocalizationLocalization.lean
   mathlib4_pr: 4137
   ported: false
