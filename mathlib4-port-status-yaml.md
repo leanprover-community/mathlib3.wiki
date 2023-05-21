@@ -3141,10 +3141,10 @@ analysis.calculus.fderiv.equiv:
   ported: false
 analysis.calculus.fderiv.linear:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Linear.lean
   mathlib4_pr: 4177
   ported: false
@@ -6615,10 +6615,10 @@ combinatorics.composition:
     repo: leanprover-community/mathlib
 combinatorics.configuration:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Combinatorics/Configuration.lean
   mathlib4_pr: 4025
   ported: false
@@ -11482,10 +11482,10 @@ group_theory.perm.cycle.basic:
     repo: leanprover-community/mathlib
 group_theory.perm.cycle.concrete:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/GroupTheory/Perm/Cycle/Concrete.lean
   mathlib4_pr: 3472
   ported: false
