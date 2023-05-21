@@ -13004,18 +13004,9 @@ measure_theory.function.lp_order:
 measure_theory.function.lp_space:
   ported: false
 measure_theory.function.simple_func:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/MeasureTheory/Function/SimpleFunc.lean
-  mathlib4_pr: 4168
-  ported: false
+  mathlib4_pr: 4043
+  ported: true
   source:
     commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
     repo: leanprover-community/mathlib

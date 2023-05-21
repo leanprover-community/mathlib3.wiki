@@ -2222,7 +2222,7 @@ measure_theory.function.l2_space: 'No'
 measure_theory.function.locally_integrable: 'No'
 measure_theory.function.lp_order: 'No'
 measure_theory.function.lp_space: 'No'
-measure_theory.function.simple_func: No mathlib4#4168 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+measure_theory.function.simple_func: Yes mathlib4#4043 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.function.simple_func_dense: No mathlib4#4099 7317149f12f55affbc900fc873d0d422485122b9
 measure_theory.function.simple_func_dense_lp: 'No'
 measure_theory.function.special_functions.arctan: 'No'
