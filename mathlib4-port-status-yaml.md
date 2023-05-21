@@ -554,14 +554,9 @@ algebra.char_p.local_ring:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 algebra.char_p.mixed_char_zero:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/CharP/MixedCharZero.lean
   mathlib4_pr: 3222
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
@@ -12898,10 +12893,10 @@ measure_theory.constructions.pi:
   ported: false
 measure_theory.constructions.polish:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Constructions/Polish.lean
   mathlib4_pr: 4064
   ported: false

@@ -134,7 +134,7 @@ algebra.char_p.char_and_card: Yes mathlib4#3285 2fae5fd7f90711febdadf19c44dc60fa
 algebra.char_p.exp_char: Yes mathlib4#2894 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.char_p.invertible: Yes mathlib4#2855 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.char_p.local_ring: Yes mathlib4#4082 70fd9563a21e7b963887c9360bd29b2393e6225a
-algebra.char_p.mixed_char_zero: No mathlib4#3222 70fd9563a21e7b963887c9360bd29b2393e6225a
+algebra.char_p.mixed_char_zero: Yes mathlib4#3222 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.char_p.pi: Yes mathlib4#2874 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
 algebra.char_p.quotient: Yes mathlib4#3131 85e3c05a94b27c84dc6f234cf88326d5e0096ec3
 algebra.char_p.subring: Yes mathlib4#2876 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
