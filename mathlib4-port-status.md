@@ -120,7 +120,7 @@ algebra.category.Mon.filtered_colimits: No mathlib4#4094 70fd9563a21e7b963887c93
 algebra.category.Mon.limits: Yes mathlib4#3073 c43486ecf2a5a17479a32ce09e4818924145e90e
 algebra.category.Ring.adjunctions: 'No'
 algebra.category.Ring.basic: Yes mathlib4#3901 34b2a989ad80bce3a5de749d935a4f23726e26e9
-algebra.category.Ring.colimits: 'No'
+algebra.category.Ring.colimits: No mathlib4#4164 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Ring.constructions: 'No'
 algebra.category.Ring.filtered_colimits: 'No'
 algebra.category.Ring.instances: 'No'
@@ -2183,7 +2183,7 @@ logic.small.list: Yes mathlib4#1701 509de852e1de55e1efa8eacfa11df0823f26f226
 logic.unique: Yes mathlib4#512 c4658a649d216f57e99621708b09dcb3dcccbd23
 measure_theory.card_measurable_space: Yes mathlib4#2516 f2b108e8e97ba393f22bf794989984ddcc1da89b
 measure_theory.category.Meas: 'No'
-measure_theory.constructions.borel_space.basic: No mathlib4#4163 20d5763051978e9bc6428578ed070445df6a18b3
+measure_theory.constructions.borel_space.basic: Yes mathlib4#4018 20d5763051978e9bc6428578ed070445df6a18b3
 measure_theory.constructions.borel_space.complex: No mathlib4#4095 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.constructions.borel_space.continuous_linear_map: No mathlib4#4163 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.constructions.borel_space.metrizable: 'No'

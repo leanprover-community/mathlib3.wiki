@@ -490,7 +490,15 @@ algebra.category.Ring.basic:
     commit: 34b2a989ad80bce3a5de749d935a4f23726e26e9
     repo: leanprover-community/mathlib
 algebra.category.Ring.colimits:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Category/Ring/Colimits.lean
+  mathlib4_pr: 4164
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 algebra.category.Ring.constructions:
   ported: false
 algebra.category.Ring.filtered_colimits:
@@ -12871,23 +12879,14 @@ measure_theory.card_measurable_space:
 measure_theory.category.Meas:
   ported: false
 measure_theory.constructions.borel_space.basic:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Constructions/BorelSpace/Basic.lean
-  mathlib4_pr: 4163
-  ported: false
+  mathlib4_pr: 4018
+  ported: true
   source:
     commit: 20d5763051978e9bc6428578ed070445df6a18b3
     repo: leanprover-community/mathlib
 measure_theory.constructions.borel_space.complex:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -12900,8 +12899,6 @@ measure_theory.constructions.borel_space.complex:
     repo: leanprover-community/mathlib
 measure_theory.constructions.borel_space.continuous_linear_map:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -12918,8 +12915,6 @@ measure_theory.constructions.pi:
   ported: false
 measure_theory.constructions.polish:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -12976,8 +12971,6 @@ measure_theory.function.ae_eq_of_integral:
   ported: false
 measure_theory.function.ae_measurable_order:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -13009,8 +13002,6 @@ measure_theory.function.egorov:
   ported: false
 measure_theory.function.ess_sup:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -13348,8 +13339,6 @@ measure_theory.measure.regular:
     repo: leanprover-community/mathlib
 measure_theory.measure.stieltjes:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
