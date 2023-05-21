@@ -12227,7 +12227,12 @@ linear_algebra.matrix.charpoly.coeff:
 linear_algebra.matrix.charpoly.finite_field:
   ported: false
 linear_algebra.matrix.charpoly.linear_map:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/Charpoly/LinearMap.lean
+  mathlib4_pr: 4172
+  ported: true
+  source:
+    commit: 62c0a4ef1441edb463095ea02a06e87f3dfe135c
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.charpoly.minpoly:
   ported: false
 linear_algebra.matrix.circulant:
@@ -12921,7 +12926,17 @@ measure_theory.covering.liminf_limsup:
 measure_theory.covering.one_dim:
   ported: false
 measure_theory.covering.vitali:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/MeasureTheory/Covering/Vitali.lean
+  mathlib4_pr: 4178
   ported: false
+  source:
+    commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+    repo: leanprover-community/mathlib
 measure_theory.covering.vitali_family:
   mathlib4_file: Mathlib/MeasureTheory/Covering/VitaliFamily.lean
   mathlib4_pr: 3867
@@ -15141,8 +15156,8 @@ ring_theory.localization.away.adjoin_root:
   ported: false
 ring_theory.localization.away.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Localization/Away/Basic.lean
