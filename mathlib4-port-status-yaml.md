@@ -4027,16 +4027,9 @@ analysis.normed_space.spectrum:
 analysis.normed_space.star.basic:
   mathlib4_file: Mathlib/Analysis/NormedSpace/Star/Basic.lean
   mathlib4_pr: 3650
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4136
   ported: true
   source:
-    commit: e65771194f9e923a70dfb49b6ca7be6e400d8b6f
+    commit: aa6669832974f87406a3d9d70fc5707a60546207
     repo: leanprover-community/mathlib
 analysis.normed_space.star.continuous_functional_calculus:
   ported: false
