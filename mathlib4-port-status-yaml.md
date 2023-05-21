@@ -15887,6 +15887,8 @@ topology.algebra.continuous_affine_map:
     repo: leanprover-community/mathlib
 topology.algebra.continuous_monoid_hom:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: e899cd
     name: WIP
   - color: 006B75
