@@ -6925,10 +6925,12 @@ combinatorics.simple_graph.regularity.energy:
   mathlib4_pr: 2575
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 4160
   ported: true
   source:
@@ -6939,10 +6941,12 @@ combinatorics.simple_graph.regularity.equitabilise:
   mathlib4_pr: 2087
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 4160
   ported: true
   source:
@@ -6955,10 +6959,12 @@ combinatorics.simple_graph.regularity.uniform:
   mathlib4_pr: 2547
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 4160
   ported: true
   source:
@@ -12216,8 +12222,6 @@ linear_algebra.matrix.block:
     repo: leanprover-community/mathlib
 linear_algebra.matrix.charpoly.basic:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -15525,16 +15529,9 @@ ring_theory.polynomial.vieta:
     commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
     repo: leanprover-community/mathlib
 ring_theory.polynomial_algebra:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/PolynomialAlgebra.lean
-  mathlib4_pr: 4118
-  ported: false
+  mathlib4_pr: 4106
+  ported: true
   source:
     commit: 565eb991e264d0db702722b4bde52ee5173c9950
     repo: leanprover-community/mathlib
