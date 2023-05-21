@@ -2078,7 +2078,7 @@ linear_algebra.matrix.adjugate: Yes mathlib4#3554 0e2aab2b0d521f060f62a14d2cf2e2
 linear_algebra.matrix.basis: Yes mathlib4#3691 6c263e4bfc2e6714de30f22178b4d0ca4d149a76
 linear_algebra.matrix.bilinear_form: 'No'
 linear_algebra.matrix.block: Yes mathlib4#3667 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
-linear_algebra.matrix.charpoly.basic: No mathlib4#4118 70fd9563a21e7b963887c9360bd29b2393e6225a
+linear_algebra.matrix.charpoly.basic: Yes mathlib4#4118 70fd9563a21e7b963887c9360bd29b2393e6225a
 linear_algebra.matrix.charpoly.coeff: 'No'
 linear_algebra.matrix.charpoly.finite_field: 'No'
 linear_algebra.matrix.charpoly.linear_map: 'No'
@@ -2215,7 +2215,7 @@ measure_theory.function.continuous_map_dense: 'No'
 measure_theory.function.convergence_in_measure: 'No'
 measure_theory.function.egorov: 'No'
 measure_theory.function.ess_sup: No mathlib4#4098 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
-measure_theory.function.floor: 'No'
+measure_theory.function.floor: No mathlib4#4166 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.function.jacobian: 'No'
 measure_theory.function.l1_space: 'No'
 measure_theory.function.l2_space: 'No'
@@ -2705,7 +2705,7 @@ ring_theory.polynomial.tower: Yes mathlib4#2840 bb168510ef455e9280a152e7f31673ca
 ring_theory.polynomial.vieta: Yes mathlib4#3137 f694c7dead66f5d4c80f446c796a5aad14707f0e
 ring_theory.polynomial_algebra: Yes mathlib4#4106 565eb991e264d0db702722b4bde52ee5173c9950
 ring_theory.power_basis: 'No'
-ring_theory.power_series.basic: 'No'
+ring_theory.power_series.basic: No mathlib4#4167 2d5739b61641ee4e7e53eca5688a08f66f2e6a60
 ring_theory.power_series.well_known: 'No'
 ring_theory.prime: Yes mathlib4#1646 008205aa645b3f194c1da47025c5f110c8406eab
 ring_theory.principal_ideal_domain: Yes mathlib4#3012 6010cf523816335f7bae7f8584cb2edaace73940

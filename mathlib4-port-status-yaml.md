@@ -461,10 +461,10 @@ algebra.category.Mon.colimits:
   ported: false
 algebra.category.Mon.filtered_colimits:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/Mon/FilteredColimits.lean
   mathlib4_pr: 4094
   ported: false
@@ -12219,14 +12219,9 @@ linear_algebra.matrix.block:
     commit: 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
     repo: leanprover-community/mathlib
 linear_algebra.matrix.charpoly.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Charpoly/Basic.lean
   mathlib4_pr: 4118
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
@@ -13001,7 +12996,19 @@ measure_theory.function.ess_sup:
     commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
     repo: leanprover-community/mathlib
 measure_theory.function.floor:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/MeasureTheory/Function/Floor.lean
+  mathlib4_pr: 4166
   ported: false
+  source:
+    commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+    repo: leanprover-community/mathlib
 measure_theory.function.jacobian:
   ported: false
 measure_theory.function.l1_space:
@@ -13022,8 +13029,6 @@ measure_theory.function.simple_func:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/SimpleFunc.lean
   mathlib4_pr: 4103
   ported: false
@@ -13070,8 +13075,6 @@ measure_theory.group.action:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Group/Action.lean
   mathlib4_pr: 4105
   ported: false
@@ -13143,8 +13146,6 @@ measure_theory.integral.lebesgue:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Integral/Lebesgue.lean
   mathlib4_pr: 4103
   ported: false
@@ -13225,8 +13226,6 @@ measure_theory.measure.giry_monad:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Measure/GiryMonad.lean
   mathlib4_pr: 4103
   ported: false
@@ -13327,8 +13326,6 @@ measure_theory.measure.regular:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Measure/Regular.lean
   mathlib4_pr: 4105
   ported: false
@@ -15523,7 +15520,17 @@ ring_theory.polynomial_algebra:
 ring_theory.power_basis:
   ported: false
 ring_theory.power_series.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/PowerSeries/Basic.lean
+  mathlib4_pr: 4167
   ported: false
+  source:
+    commit: 2d5739b61641ee4e7e53eca5688a08f66f2e6a60
+    repo: leanprover-community/mathlib
 ring_theory.power_series.well_known:
   ported: false
 ring_theory.prime:
