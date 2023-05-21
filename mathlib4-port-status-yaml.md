@@ -12206,12 +12206,10 @@ linear_algebra.matrix.charpoly.basic:
     repo: leanprover-community/mathlib
 linear_algebra.matrix.charpoly.coeff:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Charpoly/Coeff.lean
   mathlib4_pr: 4169
   ported: false
@@ -13009,14 +13007,9 @@ measure_theory.function.simple_func:
     commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
     repo: leanprover-community/mathlib
 measure_theory.function.simple_func_dense:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Function/SimpleFuncDense.lean
   mathlib4_pr: 4099
-  ported: false
+  ported: true
   source:
     commit: 7317149f12f55affbc900fc873d0d422485122b9
     repo: leanprover-community/mathlib
