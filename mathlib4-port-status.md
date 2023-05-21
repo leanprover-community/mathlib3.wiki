@@ -2184,7 +2184,7 @@ logic.unique: Yes mathlib4#512 c4658a649d216f57e99621708b09dcb3dcccbd23
 measure_theory.card_measurable_space: Yes mathlib4#2516 f2b108e8e97ba393f22bf794989984ddcc1da89b
 measure_theory.category.Meas: 'No'
 measure_theory.constructions.borel_space.basic: Yes mathlib4#4018 20d5763051978e9bc6428578ed070445df6a18b3
-measure_theory.constructions.borel_space.complex: No mathlib4#4095 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+measure_theory.constructions.borel_space.complex: Yes mathlib4#4095 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.constructions.borel_space.continuous_linear_map: No mathlib4#4163 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.constructions.borel_space.metrizable: 'No'
 measure_theory.constructions.pi: 'No'

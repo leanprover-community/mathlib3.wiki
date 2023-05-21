@@ -12853,14 +12853,9 @@ measure_theory.constructions.borel_space.basic:
     commit: 20d5763051978e9bc6428578ed070445df6a18b3
     repo: leanprover-community/mathlib
 measure_theory.constructions.borel_space.complex:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Constructions/BorelSpace/Complex.lean
   mathlib4_pr: 4095
-  ported: false
+  ported: true
   source:
     commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
     repo: leanprover-community/mathlib
@@ -14923,8 +14918,8 @@ ring_theory.derivation:
   ported: false
 ring_theory.discrete_valuation_ring.basic:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/DiscreteValuationRing/Basic.lean
@@ -16070,10 +16065,10 @@ topology.algebra.module.linear_pmap:
     repo: leanprover-community/mathlib
 topology.algebra.module.locally_convex:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Algebra/Module/LocallyConvex.lean
   mathlib4_pr: 3637
   ported: false
