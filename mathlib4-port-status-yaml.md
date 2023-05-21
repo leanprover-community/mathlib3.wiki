@@ -6598,8 +6598,6 @@ combinatorics.composition:
     repo: leanprover-community/mathlib
 combinatorics.configuration:
   labels:
-  - color: cc317c
-    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Combinatorics/Configuration.lean
@@ -13001,6 +12999,8 @@ measure_theory.function.simple_func:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/MeasureTheory/Function/SimpleFunc.lean
   mathlib4_pr: 4103
   ported: false
@@ -13015,6 +13015,8 @@ measure_theory.function.simple_func_dense:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/MeasureTheory/Function/SimpleFuncDense.lean
   mathlib4_pr: 4099
   ported: false
@@ -13047,6 +13049,8 @@ measure_theory.group.action:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/MeasureTheory/Group/Action.lean
   mathlib4_pr: 4105
   ported: false
@@ -13118,6 +13122,8 @@ measure_theory.integral.lebesgue:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/MeasureTheory/Integral/Lebesgue.lean
   mathlib4_pr: 4103
   ported: false
@@ -13198,6 +13204,8 @@ measure_theory.measure.giry_monad:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/MeasureTheory/Measure/GiryMonad.lean
   mathlib4_pr: 4103
   ported: false
@@ -13298,6 +13306,8 @@ measure_theory.measure.regular:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/MeasureTheory/Measure/Regular.lean
   mathlib4_pr: 4105
   ported: false
@@ -15065,10 +15075,10 @@ ring_theory.ideal.local_ring:
     repo: leanprover-community/mathlib
 ring_theory.ideal.minimal_prime:
   labels:
-  - color: cc317c
-    name: help-wanted
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Ideal/MinimalPrime.lean
   mathlib4_pr: 4146
   ported: false
