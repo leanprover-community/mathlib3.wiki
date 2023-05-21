@@ -12896,6 +12896,8 @@ measure_theory.constructions.borel_space.continuous_linear_map:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/MeasureTheory/Constructions/BorelSpace/ContinuousLinearMap.lean
   mathlib4_pr: 4163
   ported: false
@@ -12912,6 +12914,8 @@ measure_theory.constructions.polish:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/MeasureTheory/Constructions/Polish.lean
   mathlib4_pr: 4064
   ported: false
@@ -15045,6 +15049,8 @@ ring_theory.graded_algebra.homogeneous_ideal:
     name: mathlib-port
   - color: 06e039
     name: ready-to-merge
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/RingTheory/GradedAlgebra/HomogeneousIdeal.lean
   mathlib4_pr: 4159
   ported: false
