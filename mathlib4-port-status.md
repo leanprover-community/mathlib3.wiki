@@ -2079,7 +2079,7 @@ linear_algebra.matrix.basis: Yes mathlib4#3691 6c263e4bfc2e6714de30f22178b4d0ca4
 linear_algebra.matrix.bilinear_form: 'No'
 linear_algebra.matrix.block: Yes mathlib4#3667 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
 linear_algebra.matrix.charpoly.basic: Yes mathlib4#4118 70fd9563a21e7b963887c9360bd29b2393e6225a
-linear_algebra.matrix.charpoly.coeff: No mathlib4#4169 9745b093210e9dac443af24da9dba0f9e2b6c912
+linear_algebra.matrix.charpoly.coeff: Yes mathlib4#4169 9745b093210e9dac443af24da9dba0f9e2b6c912
 linear_algebra.matrix.charpoly.finite_field: 'No'
 linear_algebra.matrix.charpoly.linear_map: 'No'
 linear_algebra.matrix.charpoly.minpoly: 'No'
