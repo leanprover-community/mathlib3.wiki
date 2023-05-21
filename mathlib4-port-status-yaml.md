@@ -555,10 +555,10 @@ algebra.char_p.local_ring:
     repo: leanprover-community/mathlib
 algebra.char_p.mixed_char_zero:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/CharP/MixedCharZero.lean
   mathlib4_pr: 3222
   ported: false
@@ -12879,8 +12879,6 @@ measure_theory.constructions.borel_space.complex:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Constructions/BorelSpace/Complex.lean
   mathlib4_pr: 4095
   ported: false
@@ -12893,8 +12891,6 @@ measure_theory.constructions.borel_space.continuous_linear_map:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Constructions/BorelSpace/ContinuousLinearMap.lean
   mathlib4_pr: 4163
   ported: false
@@ -12969,8 +12965,6 @@ measure_theory.function.ae_measurable_order:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/AEMeasurableOrder.lean
   mathlib4_pr: 4073
   ported: false
