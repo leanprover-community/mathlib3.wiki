@@ -2621,7 +2621,7 @@ ring_theory.free_comm_ring: Yes mathlib4#3994 62c0a4ef1441edb463095ea02a06e87f3d
 ring_theory.free_ring: Yes mathlib4#2885 d6814c584384ddf2825ff038e868451a7c956f31
 ring_theory.graded_algebra.basic: Yes mathlib4#4143 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.graded_algebra.homogeneous_ideal: 'No'
-ring_theory.graded_algebra.homogeneous_localization: 'No'
+ring_theory.graded_algebra.homogeneous_localization: No mathlib4#4155 831c494092374cfe9f50591ed0ac81a25efc5b86
 ring_theory.graded_algebra.radical: 'No'
 ring_theory.hahn_series: 'No'
 ring_theory.henselian: 'No'

@@ -15001,7 +15001,17 @@ ring_theory.graded_algebra.basic:
 ring_theory.graded_algebra.homogeneous_ideal:
   ported: false
 ring_theory.graded_algebra.homogeneous_localization:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/GradedAlgebra/HomogeneousLocalization.lean
+  mathlib4_pr: 4155
   ported: false
+  source:
+    commit: 831c494092374cfe9f50591ed0ac81a25efc5b86
+    repo: leanprover-community/mathlib
 ring_theory.graded_algebra.radical:
   ported: false
 ring_theory.hahn_series:
