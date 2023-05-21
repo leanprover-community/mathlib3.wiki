@@ -4191,8 +4191,8 @@ analysis.special_functions.pow.deriv:
   ported: false
 analysis.special_functions.pow.nnreal:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Pow/NNReal.lean
@@ -13039,8 +13039,6 @@ measure_theory.function.simple_func:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/SimpleFunc.lean
   mathlib4_pr: 4103
   ported: false
@@ -13158,8 +13156,6 @@ measure_theory.integral.lebesgue:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Integral/Lebesgue.lean
   mathlib4_pr: 4103
   ported: false
@@ -13240,8 +13236,6 @@ measure_theory.measure.giry_monad:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Measure/GiryMonad.lean
   mathlib4_pr: 4103
   ported: false
