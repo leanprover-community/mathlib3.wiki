@@ -3127,12 +3127,9 @@ analysis.calculus.fderiv.add:
 analysis.calculus.fderiv.basic:
   comment:
     message: Please do not port without pinging @urkud
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Basic.lean
-  mathlib4_pr: 4177
-  ported: false
+  mathlib4_pr: 4132
+  ported: true
   source:
     commit: e3fb84046afd187b710170887195d50bada934ee
     repo: leanprover-community/mathlib
@@ -8956,16 +8953,9 @@ data.multiset.sum:
 data.mv_polynomial.basic:
   mathlib4_file: Mathlib/Data/MvPolynomial/Basic.lean
   mathlib4_pr: 2861
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4007
   ported: true
   source:
-    commit: 4e529b03dd62b7b7d13806c3fb974d9d4848910e
+    commit: 2f5b500a507264de86d666a5f87ddb976e2d8de4
     repo: leanprover-community/mathlib
 data.mv_polynomial.cardinal:
   mathlib4_file: Mathlib/Data/MvPolynomial/Cardinal.lean
@@ -8984,16 +8974,9 @@ data.mv_polynomial.comap:
 data.mv_polynomial.comm_ring:
   mathlib4_file: Mathlib/Data/MvPolynomial/CommRing.lean
   mathlib4_pr: 2971
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4007
   ported: true
   source:
-    commit: 972aa4234fa56ce119d19506045158a9d76881fd
+    commit: 2f5b500a507264de86d666a5f87ddb976e2d8de4
     repo: leanprover-community/mathlib
 data.mv_polynomial.counit:
   mathlib4_file: Mathlib/Data/MvPolynomial/Counit.lean
@@ -9014,16 +8997,9 @@ data.mv_polynomial.division:
 data.mv_polynomial.equiv:
   mathlib4_file: Mathlib/Data/MvPolynomial/Equiv.lean
   mathlib4_pr: 2997
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4007
   ported: true
   source:
-    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    commit: 2f5b500a507264de86d666a5f87ddb976e2d8de4
     repo: leanprover-community/mathlib
 data.mv_polynomial.expand:
   mathlib4_file: Mathlib/Data/MvPolynomial/Expand.lean
@@ -9049,16 +9025,9 @@ data.mv_polynomial.invertible:
 data.mv_polynomial.monad:
   mathlib4_file: Mathlib/Data/MvPolynomial/Monad.lean
   mathlib4_pr: 2887
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4007
   ported: true
   source:
-    commit: 5120cf49cb659e2499edd7e4d336a04efd598f2f
+    commit: 2f5b500a507264de86d666a5f87ddb976e2d8de4
     repo: leanprover-community/mathlib
 data.mv_polynomial.pderiv:
   ported: false
@@ -9072,44 +9041,23 @@ data.mv_polynomial.polynomial:
 data.mv_polynomial.rename:
   mathlib4_file: Mathlib/Data/MvPolynomial/Rename.lean
   mathlib4_pr: 2886
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4007
   ported: true
   source:
-    commit: eabc6192c84ccce3936a8577a987b80b95ba75f6
+    commit: 2f5b500a507264de86d666a5f87ddb976e2d8de4
     repo: leanprover-community/mathlib
 data.mv_polynomial.supported:
   mathlib4_file: Mathlib/Data/MvPolynomial/Supported.lean
   mathlib4_pr: 2972
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4007
   ported: true
   source:
-    commit: a26d17fcd679e43d380d0583b33c9eca5359d41e
+    commit: 2f5b500a507264de86d666a5f87ddb976e2d8de4
     repo: leanprover-community/mathlib
 data.mv_polynomial.variables:
   mathlib4_file: Mathlib/Data/MvPolynomial/Variables.lean
   mathlib4_pr: 2961
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4007
   ported: true
   source:
-    commit: 5120cf49cb659e2499edd7e4d336a04efd598f2f
+    commit: 2f5b500a507264de86d666a5f87ddb976e2d8de4
     repo: leanprover-community/mathlib
 data.nat.basic:
   mathlib4_file: Mathlib/Data/Nat/Basic.lean
@@ -13034,14 +12982,9 @@ measure_theory.function.simple_func_dense_lp:
 measure_theory.function.special_functions.arctan:
   ported: false
 measure_theory.function.special_functions.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Function/SpecialFunctions/Basic.lean
   mathlib4_pr: 4175
-  ported: false
+  ported: true
   source:
     commit: 83a66c8775fa14ee5180c85cab98e970956401ad
     repo: leanprover-community/mathlib
@@ -13693,10 +13636,10 @@ number_theory.padics.padic_norm:
     repo: leanprover-community/mathlib
 number_theory.padics.padic_numbers:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/Padics/PadicNumbers.lean
   mathlib4_pr: 3095
   ported: false
@@ -14842,10 +14785,10 @@ ring_theory.algebraic_independent:
   ported: false
 ring_theory.artinian:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Artinian.lean
   mathlib4_pr: 4104
   ported: false
@@ -15257,16 +15200,9 @@ ring_theory.multiplicity:
 ring_theory.mv_polynomial.basic:
   mathlib4_file: Mathlib/RingTheory/MvPolynomial/Basic.lean
   mathlib4_pr: 3329
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4007
   ported: true
   source:
-    commit: 019ead10c09bb91f49b1b7005d442960b1e0485f
+    commit: 2f5b500a507264de86d666a5f87ddb976e2d8de4
     repo: leanprover-community/mathlib
 ring_theory.mv_polynomial.homogeneous:
   mathlib4_file: Mathlib/RingTheory/MvPolynomial/Homogeneous.lean
@@ -15285,16 +15221,9 @@ ring_theory.mv_polynomial.ideal:
 ring_theory.mv_polynomial.symmetric:
   mathlib4_file: Mathlib/RingTheory/MvPolynomial/Symmetric.lean
   mathlib4_pr: 2981
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4007
   ported: true
   source:
-    commit: c813ed7de0f5115f956239124e9b30f3a621966f
+    commit: 2f5b500a507264de86d666a5f87ddb976e2d8de4
     repo: leanprover-community/mathlib
 ring_theory.mv_polynomial.tower:
   mathlib4_file: Mathlib/RingTheory/MvPolynomial/Tower.lean
@@ -15306,16 +15235,9 @@ ring_theory.mv_polynomial.tower:
 ring_theory.mv_polynomial.weighted_homogeneous:
   mathlib4_file: Mathlib/RingTheory/MvPolynomial/WeightedHomogeneous.lean
   mathlib4_pr: 3192
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4007
   ported: true
   source:
-    commit: bcbee715ab85a4f516c814effdf232618c0322af
+    commit: 2f5b500a507264de86d666a5f87ddb976e2d8de4
     repo: leanprover-community/mathlib
 ring_theory.nakayama:
   mathlib4_file: Mathlib/RingTheory/Nakayama.lean
@@ -15675,8 +15597,6 @@ ring_theory.witt_vector.verschiebung:
   ported: false
 ring_theory.witt_vector.witt_polynomial:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/WittVector/WittPolynomial.lean
@@ -16582,14 +16502,9 @@ topology.continuous_function.basic:
     commit: 55d771df074d0dd020139ee1cd4b95521422df9f
     repo: leanprover-community/mathlib
 topology.continuous_function.bounded:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Topology/ContinuousFunction/Bounded.lean
   mathlib4_pr: 4075
-  ported: false
+  ported: true
   source:
     commit: 5dc275ec639221ca4d5f56938eb966f6ad9bc89f
     repo: leanprover-community/mathlib

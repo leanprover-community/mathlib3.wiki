@@ -567,7 +567,7 @@ analysis.calculus.diff_cont_on_cl: 'No'
 analysis.calculus.dslope: 'No'
 analysis.calculus.extend_deriv: 'No'
 analysis.calculus.fderiv.add: 'No'
-analysis.calculus.fderiv.basic: No mathlib4#4177 e3fb84046afd187b710170887195d50bada934ee
+analysis.calculus.fderiv.basic: Yes mathlib4#4132 e3fb84046afd187b710170887195d50bada934ee
   Please do not port without pinging @urkud
 analysis.calculus.fderiv.bilinear: 'No'
 analysis.calculus.fderiv.comp: 'No'
@@ -1531,23 +1531,23 @@ data.multiset.range: Yes mathlib4#1528 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 data.multiset.sections: Yes mathlib4#1554 9003f28797c0664a49e4179487267c494477d853
 data.multiset.sort: Yes mathlib4#1639 008205aa645b3f194c1da47025c5f110c8406eab
 data.multiset.sum: Yes mathlib4#1546 9003f28797c0664a49e4179487267c494477d853
-data.mv_polynomial.basic: Yes mathlib4#2861 4e529b03dd62b7b7d13806c3fb974d9d4848910e
+data.mv_polynomial.basic: Yes mathlib4#2861 2f5b500a507264de86d666a5f87ddb976e2d8de4
 data.mv_polynomial.cardinal: Yes mathlib4#3090 3cd7b577c6acf365f59a6376c5867533124eff6b
 data.mv_polynomial.comap: Yes mathlib4#2904 aba31c938d3243cc671be7091b28a1e0814647ee
-data.mv_polynomial.comm_ring: Yes mathlib4#2971 972aa4234fa56ce119d19506045158a9d76881fd
+data.mv_polynomial.comm_ring: Yes mathlib4#2971 2f5b500a507264de86d666a5f87ddb976e2d8de4
 data.mv_polynomial.counit: Yes mathlib4#2900 abb3121f210743a930dea73cd766d988079bdf8b
 data.mv_polynomial.derivation: 'No'
 data.mv_polynomial.division: Yes mathlib4#3100 72c366d0475675f1309d3027d3d7d47ee4423951
-data.mv_polynomial.equiv: Yes mathlib4#2997 70fd9563a21e7b963887c9360bd29b2393e6225a
+data.mv_polynomial.equiv: Yes mathlib4#2997 2f5b500a507264de86d666a5f87ddb976e2d8de4
 data.mv_polynomial.expand: Yes mathlib4#3261 5da451b4c96b4c2e122c0325a7fce17d62ee46c6
 data.mv_polynomial.funext: Yes mathlib4#3225 0b89934139d3be96f9dab477f10c20f9f93da580
 data.mv_polynomial.invertible: Yes mathlib4#2963 f6c030fea3c2809bb489bc8901f307bf6b4bf0c0
-data.mv_polynomial.monad: Yes mathlib4#2887 5120cf49cb659e2499edd7e4d336a04efd598f2f
+data.mv_polynomial.monad: Yes mathlib4#2887 2f5b500a507264de86d666a5f87ddb976e2d8de4
 data.mv_polynomial.pderiv: 'No'
 data.mv_polynomial.polynomial: Yes mathlib4#3225 0b89934139d3be96f9dab477f10c20f9f93da580
-data.mv_polynomial.rename: Yes mathlib4#2886 eabc6192c84ccce3936a8577a987b80b95ba75f6
-data.mv_polynomial.supported: Yes mathlib4#2972 a26d17fcd679e43d380d0583b33c9eca5359d41e
-data.mv_polynomial.variables: Yes mathlib4#2961 5120cf49cb659e2499edd7e4d336a04efd598f2f
+data.mv_polynomial.rename: Yes mathlib4#2886 2f5b500a507264de86d666a5f87ddb976e2d8de4
+data.mv_polynomial.supported: Yes mathlib4#2972 2f5b500a507264de86d666a5f87ddb976e2d8de4
+data.mv_polynomial.variables: Yes mathlib4#2961 2f5b500a507264de86d666a5f87ddb976e2d8de4
 data.nat.basic: Yes _ bd835ef554f37ef9b804f0903089211f89cb370b
 data.nat.bits: Yes mathlib4#1095 d012cd09a9b256d870751284dd6a29882b0be105
 data.nat.bitwise: Yes mathlib4#1404 6afc9b06856ad973f6a2619e3e8a0a8d537a58f2
@@ -2227,7 +2227,7 @@ measure_theory.function.simple_func: Yes mathlib4#4043 bf6a01357ff5684b1ebcd0f1a
 measure_theory.function.simple_func_dense: Yes mathlib4#4099 7317149f12f55affbc900fc873d0d422485122b9
 measure_theory.function.simple_func_dense_lp: 'No'
 measure_theory.function.special_functions.arctan: 'No'
-measure_theory.function.special_functions.basic: No mathlib4#4175 83a66c8775fa14ee5180c85cab98e970956401ad
+measure_theory.function.special_functions.basic: Yes mathlib4#4175 83a66c8775fa14ee5180c85cab98e970956401ad
 measure_theory.function.special_functions.inner: 'No'
 measure_theory.function.special_functions.is_R_or_C: 'No'
 measure_theory.function.strongly_measurable.basic: 'No'
@@ -2667,12 +2667,12 @@ ring_theory.localization.num_denom: Yes mathlib4#3044 831c494092374cfe9f50591ed0
 ring_theory.localization.submodule: Yes mathlib4#3514 1ebb20602a8caef435ce47f6373e1aa40851a177
 ring_theory.matrix_algebra: Yes mathlib4#4063 6c351a8fb9b06e5a542fdf427bfb9f46724f9453
 ring_theory.multiplicity: Yes mathlib4#2962 e8638a0fcaf73e4500469f368ef9494e495099b3
-ring_theory.mv_polynomial.basic: Yes mathlib4#3329 019ead10c09bb91f49b1b7005d442960b1e0485f
+ring_theory.mv_polynomial.basic: Yes mathlib4#3329 2f5b500a507264de86d666a5f87ddb976e2d8de4
 ring_theory.mv_polynomial.homogeneous: Yes mathlib4#4138 2f5b500a507264de86d666a5f87ddb976e2d8de4
 ring_theory.mv_polynomial.ideal: Yes mathlib4#3565 72c366d0475675f1309d3027d3d7d47ee4423951
-ring_theory.mv_polynomial.symmetric: Yes mathlib4#2981 c813ed7de0f5115f956239124e9b30f3a621966f
+ring_theory.mv_polynomial.symmetric: Yes mathlib4#2981 2f5b500a507264de86d666a5f87ddb976e2d8de4
 ring_theory.mv_polynomial.tower: Yes mathlib4#2897 bb168510ef455e9280a152e7f31673cabd3d7496
-ring_theory.mv_polynomial.weighted_homogeneous: Yes mathlib4#3192 bcbee715ab85a4f516c814effdf232618c0322af
+ring_theory.mv_polynomial.weighted_homogeneous: Yes mathlib4#3192 2f5b500a507264de86d666a5f87ddb976e2d8de4
 ring_theory.nakayama: Yes mathlib4#4084 f0c8bf9245297a541f468be517f1bde6195105e9
 ring_theory.nilpotent: Yes mathlib4#2829 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 ring_theory.noetherian: Yes mathlib4#2976 210657c4ea4a4a7b234392f70a3a2a83346dfa90
@@ -2891,7 +2891,7 @@ topology.connected: Yes mathlib4#1934 d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
 topology.constructions: Yes mathlib4#1906 55d771df074d0dd020139ee1cd4b95521422df9f
 topology.continuous_function.algebra: Yes mathlib4#3332 16e59248c0ebafabd5d071b1cd41743eb8698ffb
 topology.continuous_function.basic: Yes mathlib4#2053 55d771df074d0dd020139ee1cd4b95521422df9f
-topology.continuous_function.bounded: No mathlib4#4075 5dc275ec639221ca4d5f56938eb966f6ad9bc89f
+topology.continuous_function.bounded: Yes mathlib4#4075 5dc275ec639221ca4d5f56938eb966f6ad9bc89f
 topology.continuous_function.cocompact_map: Yes mathlib4#2130 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 topology.continuous_function.compact: 'No'
 topology.continuous_function.ideals: 'No'
