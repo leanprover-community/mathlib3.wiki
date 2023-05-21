@@ -6598,6 +6598,8 @@ combinatorics.composition:
     repo: leanprover-community/mathlib
 combinatorics.configuration:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Combinatorics/Configuration.lean
@@ -12886,7 +12888,21 @@ measure_theory.constructions.polish:
     commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
     repo: leanprover-community/mathlib
 measure_theory.constructions.prod.basic:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/MeasureTheory/Constructions/Prod/Basic.lean
+  mathlib4_pr: 4168
   ported: false
+  source:
+    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    repo: leanprover-community/mathlib
 measure_theory.constructions.prod.integral:
   ported: false
 measure_theory.covering.besicovitch:
@@ -12999,10 +13015,10 @@ measure_theory.function.simple_func:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/SimpleFunc.lean
-  mathlib4_pr: 4103
+  mathlib4_pr: 4168
   ported: false
   source:
     commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
@@ -13122,10 +13138,10 @@ measure_theory.integral.lebesgue:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Integral/Lebesgue.lean
-  mathlib4_pr: 4103
+  mathlib4_pr: 4168
   ported: false
   source:
     commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
@@ -13204,10 +13220,10 @@ measure_theory.measure.giry_monad:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Measure/GiryMonad.lean
-  mathlib4_pr: 4103
+  mathlib4_pr: 4168
   ported: false
   source:
     commit: 56f4cd1ef396e9fd389b5d8371ee9ad91d163625
@@ -15019,14 +15035,9 @@ ring_theory.graded_algebra.basic:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 ring_theory.graded_algebra.homogeneous_ideal:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/GradedAlgebra/HomogeneousIdeal.lean
   mathlib4_pr: 4159
-  ported: false
+  ported: true
   source:
     commit: 4e861f25ba5ceef42ba0712d8ffeb32f38ad6441
     repo: leanprover-community/mathlib

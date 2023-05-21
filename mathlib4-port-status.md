@@ -2189,7 +2189,7 @@ measure_theory.constructions.borel_space.continuous_linear_map: No mathlib4#4163
 measure_theory.constructions.borel_space.metrizable: 'No'
 measure_theory.constructions.pi: 'No'
 measure_theory.constructions.polish: No mathlib4#4064 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
-measure_theory.constructions.prod.basic: 'No'
+measure_theory.constructions.prod.basic: No mathlib4#4168 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.constructions.prod.integral: 'No'
 measure_theory.covering.besicovitch: 'No'
 measure_theory.covering.besicovitch_vector_space: 'No'
@@ -2222,7 +2222,7 @@ measure_theory.function.l2_space: 'No'
 measure_theory.function.locally_integrable: 'No'
 measure_theory.function.lp_order: 'No'
 measure_theory.function.lp_space: 'No'
-measure_theory.function.simple_func: No mathlib4#4103 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+measure_theory.function.simple_func: No mathlib4#4168 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.function.simple_func_dense: No mathlib4#4099 7317149f12f55affbc900fc873d0d422485122b9
 measure_theory.function.simple_func_dense_lp: 'No'
 measure_theory.function.special_functions.arctan: 'No'
@@ -2255,7 +2255,7 @@ measure_theory.integral.integral_eq_improper: 'No'
 measure_theory.integral.interval_average: 'No'
 measure_theory.integral.interval_integral: 'No'
 measure_theory.integral.layercake: 'No'
-measure_theory.integral.lebesgue: No mathlib4#4103 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+measure_theory.integral.lebesgue: No mathlib4#4168 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.integral.lebesgue_normed_space: 'No'
 measure_theory.integral.mean_inequalities: 'No'
 measure_theory.integral.peak_function: 'No'
@@ -2274,7 +2274,7 @@ measure_theory.measure.complex: 'No'
 measure_theory.measure.content: 'No'
 measure_theory.measure.doubling: Yes mathlib4#4149 5f6e827d81dfbeb6151d7016586ceeb0099b9655
 measure_theory.measure.finite_measure: 'No'
-measure_theory.measure.giry_monad: No mathlib4#4103 56f4cd1ef396e9fd389b5d8371ee9ad91d163625
+measure_theory.measure.giry_monad: No mathlib4#4168 56f4cd1ef396e9fd389b5d8371ee9ad91d163625
 measure_theory.measure.haar.basic: 'No'
 measure_theory.measure.haar.inner_product_space: 'No'
 measure_theory.measure.haar.normed_space: 'No'
@@ -2620,7 +2620,7 @@ ring_theory.fractional_ideal: 'No'
 ring_theory.free_comm_ring: Yes mathlib4#3994 62c0a4ef1441edb463095ea02a06e87f3dfe135c
 ring_theory.free_ring: Yes mathlib4#2885 d6814c584384ddf2825ff038e868451a7c956f31
 ring_theory.graded_algebra.basic: Yes mathlib4#4143 70fd9563a21e7b963887c9360bd29b2393e6225a
-ring_theory.graded_algebra.homogeneous_ideal: No mathlib4#4159 4e861f25ba5ceef42ba0712d8ffeb32f38ad6441
+ring_theory.graded_algebra.homogeneous_ideal: Yes mathlib4#4159 4e861f25ba5ceef42ba0712d8ffeb32f38ad6441
 ring_theory.graded_algebra.homogeneous_localization: Yes mathlib4#4155 831c494092374cfe9f50591ed0ac81a25efc5b86
 ring_theory.graded_algebra.radical: 'No'
 ring_theory.hahn_series: 'No'
