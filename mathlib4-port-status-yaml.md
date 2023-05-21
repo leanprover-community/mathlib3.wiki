@@ -334,7 +334,12 @@ algebra.category.Group.injective:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 algebra.category.Group.limits:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Category/GroupCat/Limits.lean
+  mathlib4_pr: 4148
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 algebra.category.Group.preadditive:
   mathlib4_file: Mathlib/Algebra/Category/GroupCat/Preadditive.lean
   mathlib4_pr: 3144
@@ -395,10 +400,10 @@ algebra.category.Module.images:
   ported: false
 algebra.category.Module.kernels:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Kernels.lean
   mathlib4_pr: 3916
   ported: false
@@ -16070,8 +16075,8 @@ topology.algebra.module.linear_pmap:
     repo: leanprover-community/mathlib
 topology.algebra.module.locally_convex:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/Algebra/Module/LocallyConvex.lean
