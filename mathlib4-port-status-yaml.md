@@ -14917,7 +14917,17 @@ ring_theory.derivation:
       '
   ported: false
 ring_theory.discrete_valuation_ring.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/DiscreteValuationRing/Basic.lean
+  mathlib4_pr: 4156
   ported: false
+  source:
+    commit: c163ec99dfc664628ca15d215fce0a5b9c265b68
+    repo: leanprover-community/mathlib
 ring_theory.discrete_valuation_ring.tfae:
   ported: false
 ring_theory.discriminant:

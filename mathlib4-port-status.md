@@ -2604,7 +2604,7 @@ ring_theory.derivation: 'No Please wait for the pre-requisites of #18936 (but no
   that PR itself)
 
   '
-ring_theory.discrete_valuation_ring.basic: 'No'
+ring_theory.discrete_valuation_ring.basic: No mathlib4#4156 c163ec99dfc664628ca15d215fce0a5b9c265b68
 ring_theory.discrete_valuation_ring.tfae: 'No'
 ring_theory.discriminant: 'No'
 ring_theory.eisenstein_criterion: Yes mathlib4#3283 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
