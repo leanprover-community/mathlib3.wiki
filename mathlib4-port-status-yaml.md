@@ -335,10 +335,10 @@ algebra.category.Group.injective:
     repo: leanprover-community/mathlib
 algebra.category.Group.limits:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/GroupCat/Limits.lean
   mathlib4_pr: 4148
   ported: false
@@ -12875,10 +12875,10 @@ measure_theory.constructions.borel_space.basic:
     repo: leanprover-community/mathlib
 measure_theory.constructions.borel_space.complex:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Constructions/BorelSpace/Complex.lean
   mathlib4_pr: 4095
   ported: false
@@ -12887,10 +12887,10 @@ measure_theory.constructions.borel_space.complex:
     repo: leanprover-community/mathlib
 measure_theory.constructions.borel_space.continuous_linear_map:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Constructions/BorelSpace/ContinuousLinearMap.lean
   mathlib4_pr: 4163
   ported: false
@@ -12907,8 +12907,6 @@ measure_theory.constructions.polish:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Constructions/Polish.lean
   mathlib4_pr: 4064
   ported: false
@@ -12992,12 +12990,10 @@ measure_theory.function.egorov:
   ported: false
 measure_theory.function.ess_sup:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Function/EssSup.lean
   mathlib4_pr: 4098
   ported: false
@@ -13042,8 +13038,6 @@ measure_theory.function.simple_func_dense:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/SimpleFuncDense.lean
   mathlib4_pr: 4099
   ported: false
@@ -13347,8 +13341,6 @@ measure_theory.measure.stieltjes:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Measure/Stieltjes.lean
   mathlib4_pr: 4067
   ported: false
@@ -15053,8 +15045,6 @@ ring_theory.graded_algebra.homogeneous_ideal:
     name: mathlib-port
   - color: 06e039
     name: ready-to-merge
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/RingTheory/GradedAlgebra/HomogeneousIdeal.lean
   mathlib4_pr: 4159
   ported: false
