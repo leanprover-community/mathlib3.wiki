@@ -399,14 +399,9 @@ algebra.category.Module.filtered_colimits:
 algebra.category.Module.images:
   ported: false
 algebra.category.Module.kernels:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Kernels.lean
   mathlib4_pr: 3916
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
@@ -12200,7 +12195,15 @@ linear_algebra.matrix.charpoly.basic:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 linear_algebra.matrix.charpoly.coeff:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/Charpoly/Coeff.lean
+  mathlib4_pr: 4169
   ported: false
+  source:
+    commit: 9745b093210e9dac443af24da9dba0f9e2b6c912
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.charpoly.finite_field:
   ported: false
 linear_algebra.matrix.charpoly.linear_map:
@@ -15078,14 +15081,9 @@ ring_theory.ideal.local_ring:
     commit: ec1c7d810034d4202b0dd239112d1792be9f6fdc
     repo: leanprover-community/mathlib
 ring_theory.ideal.minimal_prime:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Ideal/MinimalPrime.lean
   mathlib4_pr: 4146
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
@@ -16078,14 +16076,9 @@ topology.algebra.module.linear_pmap:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 topology.algebra.module.locally_convex:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Algebra/Module/LocallyConvex.lean
   mathlib4_pr: 3637
-  ported: false
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib

@@ -103,7 +103,7 @@ algebra.category.Module.colimits: 'No'
 algebra.category.Module.epi_mono: Yes mathlib4#3413 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Module.filtered_colimits: 'No'
 algebra.category.Module.images: 'No'
-algebra.category.Module.kernels: No mathlib4#3916 70fd9563a21e7b963887c9360bd29b2393e6225a
+algebra.category.Module.kernels: Yes mathlib4#3916 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Module.limits: 'No'
 algebra.category.Module.monoidal.basic: 'No'
 algebra.category.Module.monoidal.closed: 'No'
@@ -2079,7 +2079,7 @@ linear_algebra.matrix.basis: Yes mathlib4#3691 6c263e4bfc2e6714de30f22178b4d0ca4
 linear_algebra.matrix.bilinear_form: 'No'
 linear_algebra.matrix.block: Yes mathlib4#3667 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
 linear_algebra.matrix.charpoly.basic: Yes mathlib4#4118 70fd9563a21e7b963887c9360bd29b2393e6225a
-linear_algebra.matrix.charpoly.coeff: 'No'
+linear_algebra.matrix.charpoly.coeff: No mathlib4#4169 9745b093210e9dac443af24da9dba0f9e2b6c912
 linear_algebra.matrix.charpoly.finite_field: 'No'
 linear_algebra.matrix.charpoly.linear_map: 'No'
 linear_algebra.matrix.charpoly.minpoly: 'No'
@@ -2630,7 +2630,7 @@ ring_theory.ideal.basic: Yes mathlib4#2283 dc6c365e751e34d100e80fe6e314c3c3e0fd2
 ring_theory.ideal.cotangent: 'No'
 ring_theory.ideal.idempotent_fg: Yes mathlib4#3948 25cf7631da8ddc2d5f957c388bf5e4b25a77d8dc
 ring_theory.ideal.local_ring: Yes mathlib4#4066 ec1c7d810034d4202b0dd239112d1792be9f6fdc
-ring_theory.ideal.minimal_prime: No mathlib4#4146 70fd9563a21e7b963887c9360bd29b2393e6225a
+ring_theory.ideal.minimal_prime: Yes mathlib4#4146 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.ideal.norm: 'No'
 ring_theory.ideal.operations: Yes mathlib4#2701 e7f0ddbf65bd7181a85edb74b64bdc35ba4bdc74
 ring_theory.ideal.over: 'No'
@@ -2815,7 +2815,7 @@ topology.algebra.module.character_space: 'No'
 topology.algebra.module.determinant: Yes mathlib4#3766 4b262b8463002087e407be07080b91d213361e64
 topology.algebra.module.finite_dimension: Yes mathlib4#3796 9425b6f8220e53b059f5a4904786c3c4b50fc057
 topology.algebra.module.linear_pmap: Yes mathlib4#3297 f2ce6086713c78a7f880485f7917ea547a215982
-topology.algebra.module.locally_convex: No mathlib4#3637 f2ce6086713c78a7f880485f7917ea547a215982
+topology.algebra.module.locally_convex: Yes mathlib4#3637 f2ce6086713c78a7f880485f7917ea547a215982
 topology.algebra.module.multilinear: Yes mathlib4#3348 284fdd2962e67d2932fa3a79ce19fcf92d38e228
 topology.algebra.module.simple: Yes mathlib4#3307 f430769b562e0cedef59ee1ed968d67e0e0c86ba
 topology.algebra.module.star: Yes mathlib4#4135 aa6669832974f87406a3d9d70fc5707a60546207
