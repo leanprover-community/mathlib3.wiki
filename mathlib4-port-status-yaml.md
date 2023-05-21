@@ -4195,14 +4195,9 @@ analysis.special_functions.pow.continuity:
 analysis.special_functions.pow.deriv:
   ported: false
 analysis.special_functions.pow.nnreal:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Pow/NNReal.lean
   mathlib4_pr: 4161
-  ported: false
+  ported: true
   source:
     commit: 4fa54b337f7d52805480306db1b1439c741848c8
     repo: leanprover-community/mathlib
@@ -12225,10 +12220,10 @@ linear_algebra.matrix.block:
     repo: leanprover-community/mathlib
 linear_algebra.matrix.charpoly.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Charpoly/Basic.lean
   mathlib4_pr: 4118
   ported: false
@@ -12884,6 +12879,8 @@ measure_theory.constructions.borel_space.complex:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Constructions/BorelSpace/Complex.lean
   mathlib4_pr: 4095
   ported: false
@@ -12896,8 +12893,8 @@ measure_theory.constructions.borel_space.continuous_linear_map:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Constructions/BorelSpace/ContinuousLinearMap.lean
   mathlib4_pr: 4163
   ported: false
@@ -12914,8 +12911,8 @@ measure_theory.constructions.polish:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Constructions/Polish.lean
   mathlib4_pr: 4064
   ported: false
@@ -12972,6 +12969,8 @@ measure_theory.function.ae_measurable_order:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/AEMeasurableOrder.lean
   mathlib4_pr: 4073
   ported: false
@@ -13003,6 +13002,8 @@ measure_theory.function.ess_sup:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/EssSup.lean
   mathlib4_pr: 4098
   ported: false
@@ -13031,6 +13032,8 @@ measure_theory.function.simple_func:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/SimpleFunc.lean
   mathlib4_pr: 4103
   ported: false
@@ -13045,6 +13048,8 @@ measure_theory.function.simple_func_dense:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/SimpleFuncDense.lean
   mathlib4_pr: 4099
   ported: false
@@ -13077,6 +13082,8 @@ measure_theory.group.action:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Group/Action.lean
   mathlib4_pr: 4105
   ported: false
@@ -13148,6 +13155,8 @@ measure_theory.integral.lebesgue:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Integral/Lebesgue.lean
   mathlib4_pr: 4103
   ported: false
@@ -13228,6 +13237,8 @@ measure_theory.measure.giry_monad:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Measure/GiryMonad.lean
   mathlib4_pr: 4103
   ported: false
@@ -13328,6 +13339,8 @@ measure_theory.measure.regular:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Measure/Regular.lean
   mathlib4_pr: 4105
   ported: false
@@ -13340,6 +13353,8 @@ measure_theory.measure.stieltjes:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Measure/Stieltjes.lean
   mathlib4_pr: 4067
   ported: false
@@ -13576,14 +13591,9 @@ number_theory.class_number.admissible_absolute_value:
     commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
     repo: leanprover-community/mathlib
 number_theory.class_number.admissible_card_pow_degree:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/ClassNumber/AdmissibleCardPowDegree.lean
   mathlib4_pr: 4158
-  ported: false
+  ported: true
   source:
     commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
     repo: leanprover-community/mathlib
