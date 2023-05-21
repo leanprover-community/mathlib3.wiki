@@ -2736,10 +2736,10 @@ algebraic_geometry.projective_spectrum.structure_sheaf:
   ported: false
 algebraic_geometry.projective_spectrum.topology:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicGeometry/ProjectiveSpectrum/Topology.lean
   mathlib4_pr: 4171
   ported: false
@@ -12225,8 +12225,8 @@ linear_algebra.matrix.charpoly.finite_field:
   ported: false
 linear_algebra.matrix.charpoly.linear_map:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Charpoly/LinearMap.lean
