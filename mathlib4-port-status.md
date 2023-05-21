@@ -776,7 +776,7 @@ analysis.special_functions.arsinh: 'No'
 analysis.special_functions.bernstein: 'No'
 analysis.special_functions.compare_exp: 'No'
 analysis.special_functions.complex.arg: Yes mathlib4#4041 2c1d8ca2812b64f88992a5294ea3dba144755cd1
-analysis.special_functions.complex.circle: No mathlib4#4151 f333194f5ecd1482191452c5ea60b37d4d6afa08
+analysis.special_functions.complex.circle: Yes mathlib4#4151 f333194f5ecd1482191452c5ea60b37d4d6afa08
 analysis.special_functions.complex.log: Yes mathlib4#4060 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.special_functions.complex.log_deriv: 'No'
 analysis.special_functions.exp: Yes mathlib4#3988 2c1d8ca2812b64f88992a5294ea3dba144755cd1
@@ -2621,7 +2621,7 @@ ring_theory.free_comm_ring: Yes mathlib4#3994 62c0a4ef1441edb463095ea02a06e87f3d
 ring_theory.free_ring: Yes mathlib4#2885 d6814c584384ddf2825ff038e868451a7c956f31
 ring_theory.graded_algebra.basic: Yes mathlib4#4143 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.graded_algebra.homogeneous_ideal: No mathlib4#4159 4e861f25ba5ceef42ba0712d8ffeb32f38ad6441
-ring_theory.graded_algebra.homogeneous_localization: No mathlib4#4155 831c494092374cfe9f50591ed0ac81a25efc5b86
+ring_theory.graded_algebra.homogeneous_localization: Yes mathlib4#4155 831c494092374cfe9f50591ed0ac81a25efc5b86
 ring_theory.graded_algebra.radical: 'No'
 ring_theory.hahn_series: 'No'
 ring_theory.henselian: 'No'
@@ -3016,7 +3016,7 @@ topology.sheaves.sheaf: Yes mathlib4#4088 70fd9563a21e7b963887c9360bd29b2393e622
 topology.sheaves.sheaf_condition.equalizer_products: 'No'
 topology.sheaves.sheaf_condition.opens_le_cover: 'No'
 topology.sheaves.sheaf_condition.pairwise_intersections: 'No'
-topology.sheaves.sheaf_condition.sites: No mathlib4#4150 d39590fc8728fbf6743249802486f8c91ffe07bc
+topology.sheaves.sheaf_condition.sites: Yes mathlib4#4150 d39590fc8728fbf6743249802486f8c91ffe07bc
 topology.sheaves.sheaf_condition.unique_gluing: 'No'
 topology.sheaves.sheaf_of_functions: 'No'
 topology.sheaves.sheafify: 'No'
