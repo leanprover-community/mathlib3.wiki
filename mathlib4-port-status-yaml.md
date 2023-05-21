@@ -12196,6 +12196,8 @@ linear_algebra.matrix.charpoly.basic:
     repo: leanprover-community/mathlib
 linear_algebra.matrix.charpoly.coeff:
   labels:
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Charpoly/Coeff.lean
