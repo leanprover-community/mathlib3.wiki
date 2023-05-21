@@ -3127,13 +3127,8 @@ analysis.calculus.fderiv.add:
 analysis.calculus.fderiv.basic:
   comment:
     message: Please do not port without pinging @urkud
-  labels:
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Basic.lean
-  mathlib4_pr: 4132
+  mathlib4_pr: 4177
   ported: false
   source:
     commit: e3fb84046afd187b710170887195d50bada934ee
@@ -8960,8 +8955,8 @@ data.mv_polynomial.basic:
   mathlib4_pr: 2861
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4007
@@ -8988,8 +8983,8 @@ data.mv_polynomial.comm_ring:
   mathlib4_pr: 2971
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4007
@@ -9018,8 +9013,8 @@ data.mv_polynomial.equiv:
   mathlib4_pr: 2997
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4007
@@ -9053,8 +9048,8 @@ data.mv_polynomial.monad:
   mathlib4_pr: 2887
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4007
@@ -9076,8 +9071,8 @@ data.mv_polynomial.rename:
   mathlib4_pr: 2886
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4007
@@ -9090,8 +9085,8 @@ data.mv_polynomial.supported:
   mathlib4_pr: 2972
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4007
@@ -9104,8 +9099,8 @@ data.mv_polynomial.variables:
   mathlib4_pr: 2961
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4007
@@ -12230,10 +12225,10 @@ linear_algebra.matrix.charpoly.finite_field:
   ported: false
 linear_algebra.matrix.charpoly.linear_map:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Charpoly/LinearMap.lean
   mathlib4_pr: 4172
   ported: false
@@ -13032,10 +13027,10 @@ measure_theory.function.special_functions.arctan:
   ported: false
 measure_theory.function.special_functions.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Function/SpecialFunctions/Basic.lean
   mathlib4_pr: 4175
   ported: false
@@ -15256,8 +15251,8 @@ ring_theory.mv_polynomial.basic:
   mathlib4_pr: 3329
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4007
@@ -15284,8 +15279,8 @@ ring_theory.mv_polynomial.symmetric:
   mathlib4_pr: 2981
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4007
@@ -15305,8 +15300,8 @@ ring_theory.mv_polynomial.weighted_homogeneous:
   mathlib4_pr: 3192
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4007
