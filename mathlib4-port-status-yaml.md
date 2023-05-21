@@ -15020,10 +15020,12 @@ ring_theory.graded_algebra.basic:
     repo: leanprover-community/mathlib
 ring_theory.graded_algebra.homogeneous_ideal:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/GradedAlgebra/HomogeneousIdeal.lean
   mathlib4_pr: 4159
   ported: false
