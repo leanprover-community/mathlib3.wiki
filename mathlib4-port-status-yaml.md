@@ -335,8 +335,12 @@ algebra.category.Group.injective:
     repo: leanprover-community/mathlib
 algebra.category.Group.limits:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/Category/GroupCat/Limits.lean
   mathlib4_pr: 4148
   ported: false
@@ -4089,10 +4093,10 @@ analysis.special_functions.complex.arg:
     repo: leanprover-community/mathlib
 analysis.special_functions.complex.circle:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Complex/Circle.lean
   mathlib4_pr: 4151
   ported: false
@@ -15067,10 +15071,10 @@ ring_theory.graded_algebra.homogeneous_ideal:
     repo: leanprover-community/mathlib
 ring_theory.graded_algebra.homogeneous_localization:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/GradedAlgebra/HomogeneousLocalization.lean
   mathlib4_pr: 4155
   ported: false
@@ -17424,10 +17428,10 @@ topology.sheaves.sheaf_condition.pairwise_intersections:
   ported: false
 topology.sheaves.sheaf_condition.sites:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Sheaves/SheafCondition/Sites.lean
   mathlib4_pr: 4150
   ported: false
