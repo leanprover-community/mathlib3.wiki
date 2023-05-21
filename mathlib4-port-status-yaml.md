@@ -12839,12 +12839,14 @@ measure_theory.category.Meas:
   ported: false
 measure_theory.constructions.borel_space.basic:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Constructions/BorelSpace/Basic.lean
   mathlib4_pr: 4105
   ported: false
@@ -13040,12 +13042,14 @@ measure_theory.function.uniform_integrable:
   ported: false
 measure_theory.group.action:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Group/Action.lean
   mathlib4_pr: 4105
   ported: false
@@ -13295,12 +13299,14 @@ measure_theory.measure.probability_measure:
   ported: false
 measure_theory.measure.regular:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Measure/Regular.lean
   mathlib4_pr: 4105
   ported: false
