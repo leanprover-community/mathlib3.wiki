@@ -15019,7 +15019,17 @@ ring_theory.graded_algebra.basic:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 ring_theory.graded_algebra.homogeneous_ideal:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/GradedAlgebra/HomogeneousIdeal.lean
+  mathlib4_pr: 4159
   ported: false
+  source:
+    commit: 4e861f25ba5ceef42ba0712d8ffeb32f38ad6441
+    repo: leanprover-community/mathlib
 ring_theory.graded_algebra.homogeneous_localization:
   labels:
   - color: ffee44
