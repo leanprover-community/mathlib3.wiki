@@ -4191,10 +4191,10 @@ analysis.special_functions.pow.deriv:
   ported: false
 analysis.special_functions.pow.nnreal:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Pow/NNReal.lean
   mathlib4_pr: 4161
   ported: false
@@ -13587,10 +13587,10 @@ number_theory.class_number.admissible_absolute_value:
     repo: leanprover-community/mathlib
 number_theory.class_number.admissible_card_pow_degree:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/ClassNumber/AdmissibleCardPowDegree.lean
   mathlib4_pr: 4158
   ported: false
@@ -15055,10 +15055,10 @@ ring_theory.graded_algebra.basic:
     repo: leanprover-community/mathlib
 ring_theory.graded_algebra.homogeneous_ideal:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/GradedAlgebra/HomogeneousIdeal.lean
   mathlib4_pr: 4159
   ported: false
