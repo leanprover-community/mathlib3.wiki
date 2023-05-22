@@ -149,10 +149,10 @@ algebra.algebra.unitization:
     repo: leanprover-community/mathlib
 algebra.algebraic_card:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/AlgebraicCard.lean
   mathlib4_pr: 4236
   ported: false
@@ -499,17 +499,7 @@ algebra.category.Ring.constructions:
 algebra.category.Ring.filtered_colimits:
   ported: false
 algebra.category.Ring.instances:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Algebra/Category/Ring/Instances.lean
-  mathlib4_pr: 4185
   ported: false
-  source:
-    commit: a7c017d750512a352b623b1824d75da5998457d0
-    repo: leanprover-community/mathlib
 algebra.category.Ring.limits:
   labels:
   - color: 006B75
@@ -11066,8 +11056,6 @@ field_theory.ax_grothendieck:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/FieldTheory/AxGrothendieck.lean
   mathlib4_pr: 4237
   ported: false
