@@ -691,7 +691,7 @@ analysis.locally_convex.basic: Yes mathlib4#3398 f2ce6086713c78a7f880485f7917ea5
 analysis.locally_convex.bounded: Yes mathlib4#3656 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.locally_convex.continuous_of_bounded: Yes mathlib4#3944 3f655f5297b030a87d641ad4e825af8d9679eb0b
 analysis.locally_convex.polar: Yes mathlib4#3367 bcfa726826abd57587355b4b5b7e78ad6527b7e4
-analysis.locally_convex.strong_topology: No mathlib4#4193 47b12e7f2502f14001f891ca87fbae2b4acaed3f
+analysis.locally_convex.strong_topology: Yes mathlib4#4193 47b12e7f2502f14001f891ca87fbae2b4acaed3f
 analysis.locally_convex.weak_dual: 'No'
 analysis.locally_convex.with_seminorms: No mathlib4#4170 b31173ee05c911d61ad6a05bd2196835c932e0ec
 analysis.matrix: 'No'
@@ -1830,7 +1830,7 @@ deprecated.submonoid: Yes mathlib4#1666 509de852e1de55e1efa8eacfa11df0823f26f226
 deprecated.subring: Yes mathlib4#2355 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 dynamics.circle.rotation_number.translation_number: Yes mathlib4#3433 f2ce6086713c78a7f880485f7917ea547a215982
 dynamics.ergodic.add_circle: 'No'
-dynamics.ergodic.conservative: 'No'
+dynamics.ergodic.conservative: No mathlib4#4230 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 dynamics.ergodic.ergodic: Yes mathlib4#3879 809e920edfa343283cea507aedff916ea0f1bd88
 dynamics.ergodic.measure_preserving: Yes mathlib4#3821 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 dynamics.fixed_points.basic: Yes mathlib4#1131 b86832321b586c6ac23ef8cdef6a7a27e42b13bd
@@ -2268,7 +2268,7 @@ measure_theory.integral.lebesgue_normed_space: No mathlib4#4189 bf6a01357ff5684b
 measure_theory.integral.mean_inequalities: 'No'
 measure_theory.integral.peak_function: 'No'
 measure_theory.integral.periodic: 'No'
-measure_theory.integral.riesz_markov_kakutani: No mathlib4#4195 b2ff9a3d7a15fd5b0f060b135421d6a89a999c2f
+measure_theory.integral.riesz_markov_kakutani: Yes mathlib4#4195 b2ff9a3d7a15fd5b0f060b135421d6a89a999c2f
 measure_theory.integral.set_integral: 'No'
 measure_theory.integral.set_to_l1: 'No'
 measure_theory.integral.torus_integral: 'No'
@@ -2279,7 +2279,7 @@ measure_theory.measurable_space_def: Yes mathlib4#2108 4c19a16e4b705bf135cf9a80a
 measure_theory.measure.ae_disjoint: Yes mathlib4#3351 bc7d81beddb3d6c66f71449c5bc76c38cb77cf9e
 measure_theory.measure.ae_measurable: Yes mathlib4#3819 3310acfa9787aa171db6d4cba3945f6f275fe9f2
 measure_theory.measure.complex: 'No'
-measure_theory.measure.content: No mathlib4#4198 d39590fc8728fbf6743249802486f8c91ffe07bc
+measure_theory.measure.content: Yes mathlib4#4198 d39590fc8728fbf6743249802486f8c91ffe07bc
 measure_theory.measure.doubling: Yes mathlib4#4149 5f6e827d81dfbeb6151d7016586ceeb0099b9655
 measure_theory.measure.finite_measure: 'No'
 measure_theory.measure.giry_monad: Yes mathlib4#4103 56f4cd1ef396e9fd389b5d8371ee9ad91d163625
@@ -2293,12 +2293,12 @@ measure_theory.measure.lebesgue.basic: 'No'
 measure_theory.measure.lebesgue.complex: 'No'
 measure_theory.measure.lebesgue.eq_haar: 'No'
 measure_theory.measure.lebesgue.integral: 'No'
-measure_theory.measure.measure_space: Yes mathlib4#3324 88fcb83fe7996142dfcfe7368d31304a9adc874a
+measure_theory.measure.measure_space: Yes mathlib4#3324 343e80208d29d2d15f8050b929aa50fe4ce71b55
 measure_theory.measure.measure_space_def: Yes mathlib4#3325 146a2eed7ad5887ade571e073d0805d2ac618043
 measure_theory.measure.mutually_singular: Yes mathlib4#3818 70a4f2197832bceab57d7f41379b2592d1110570
 measure_theory.measure.null_measurable: Yes mathlib4#3349 e4edb23029fff178210b9945dcb77d293f001e1c
 measure_theory.measure.open_pos: Yes mathlib4#3820 f2ce6086713c78a7f880485f7917ea547a215982
-measure_theory.measure.outer_measure: Yes mathlib4#3674 ec4b2eeb50364487f80421c0b4c41328a611f30d
+measure_theory.measure.outer_measure: Yes mathlib4#3674 343e80208d29d2d15f8050b929aa50fe4ce71b55
 measure_theory.measure.portmanteau: 'No'
 measure_theory.measure.probability_measure: 'No'
 measure_theory.measure.regular: Yes mathlib4#4101 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
@@ -2588,7 +2588,7 @@ ring_theory.adjoin.power_basis: 'No'
 ring_theory.adjoin.tower: Yes mathlib4#3210 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.adjoin_root: 'No'
 ring_theory.algebra_tower: Yes mathlib4#2586 94825b2b0b982306be14d891c4f063a1eca4f370
-ring_theory.algebraic: No mathlib4#4217 2196ab363eb097c008d4497125e0dde23fb36db2
+ring_theory.algebraic: No mathlib4#4231 2196ab363eb097c008d4497125e0dde23fb36db2
 ring_theory.algebraic_independent: 'No'
 ring_theory.artinian: Yes mathlib4#4104 210657c4ea4a4a7b234392f70a3a2a83346dfa90
 ring_theory.bezout: 'No'
@@ -2613,7 +2613,7 @@ ring_theory.derivation: 'No Please wait for the pre-requisites of #18936 (but no
   that PR itself)
 
   '
-ring_theory.discrete_valuation_ring.basic: No mathlib4#4156 c163ec99dfc664628ca15d215fce0a5b9c265b68
+ring_theory.discrete_valuation_ring.basic: Yes mathlib4#4156 c163ec99dfc664628ca15d215fce0a5b9c265b68
 ring_theory.discrete_valuation_ring.tfae: 'No'
 ring_theory.discriminant: 'No'
 ring_theory.eisenstein_criterion: Yes mathlib4#3283 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
@@ -2666,7 +2666,7 @@ ring_theory.localization.cardinality: Yes mathlib4#4192 3b09a2601bb7690643936643
 ring_theory.localization.fraction_ring: Yes mathlib4#2763 831c494092374cfe9f50591ed0ac81a25efc5b86
 ring_theory.localization.ideal: Yes mathlib4#3452 e7f0ddbf65bd7181a85edb74b64bdc35ba4bdc74
 ring_theory.localization.integer: Yes mathlib4#2875 9556784a5b84697562e9c6acb40500d4a82e675a
-ring_theory.localization.integral: 'No'
+ring_theory.localization.integral: No mathlib4#4231 831c494092374cfe9f50591ed0ac81a25efc5b86
 ring_theory.localization.inv_submonoid: Yes mathlib4#3384 6e7ca692c98bbf8a64868f61a67fb9c33b10770d
 ring_theory.localization.localization_localization: Yes mathlib4#4137 831c494092374cfe9f50591ed0ac81a25efc5b86
 ring_theory.localization.module: Yes mathlib4#3129 2e59a6de168f95d16b16d217b808a36290398c0a
@@ -2761,7 +2761,7 @@ ring_theory.witt_vector.structure_polynomial: 'No'
 ring_theory.witt_vector.teichmuller: 'No'
 ring_theory.witt_vector.truncated: 'No'
 ring_theory.witt_vector.verschiebung: 'No'
-ring_theory.witt_vector.witt_polynomial: No mathlib4#3355 c3019c79074b0619edb4b27553a91b2e82242395
+ring_theory.witt_vector.witt_polynomial: Yes mathlib4#3355 c3019c79074b0619edb4b27553a91b2e82242395
 ring_theory.zmod: Yes mathlib4#3257 00d163e35035c3577c1c79fa53b68de17781ffc1
 set_theory.cardinal.basic: Yes mathlib4#2084 9bb28972724354ac0574e2b318be896ec252025f
 set_theory.cardinal.cofinality: Yes mathlib4#2479 7c2ce0c2da15516b4e65d0c9e254bb6dc93abd1f
@@ -2987,7 +2987,7 @@ topology.metric_space.partition_of_unity: Yes mathlib4#3883 f2ce6086713c78a7f880
 topology.metric_space.pi_nat: Yes mathlib4#3344 49b7f94aab3a3bdca1f9f34c5d818afb253b3993
 topology.metric_space.polish: Yes mathlib4#3357 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.metric_space.shrinking_lemma: Yes mathlib4#2629 f2ce6086713c78a7f880485f7917ea547a215982
-topology.metric_space.thickened_indicator: No mathlib4#4191 f2ce6086713c78a7f880485f7917ea547a215982
+topology.metric_space.thickened_indicator: Yes mathlib4#4191 f2ce6086713c78a7f880485f7917ea547a215982
 topology.nhds_set: Yes mathlib4#1875 f2ce6086713c78a7f880485f7917ea547a215982
 topology.noetherian_space: Yes mathlib4#2219 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.omega_complete_partial_order: Yes mathlib4#2034 2705404e701abc6b3127da906f40bae062a169c9

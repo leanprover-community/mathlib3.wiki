@@ -3724,14 +3724,9 @@ analysis.locally_convex.polar:
     commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
     repo: leanprover-community/mathlib
 analysis.locally_convex.strong_topology:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/LocallyConvex/StrongTopology.lean
   mathlib4_pr: 4193
-  ported: false
+  ported: true
   source:
     commit: 47b12e7f2502f14001f891ca87fbae2b4acaed3f
     repo: leanprover-community/mathlib
@@ -10991,7 +10986,19 @@ dynamics.circle.rotation_number.translation_number:
 dynamics.ergodic.add_circle:
   ported: false
 dynamics.ergodic.conservative:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Dynamics/Ergodic/Conservative.lean
+  mathlib4_pr: 4230
   ported: false
+  source:
+    commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+    repo: leanprover-community/mathlib
 dynamics.ergodic.ergodic:
   mathlib4_file: Mathlib/Dynamics/Ergodic/Ergodic.lean
   mathlib4_pr: 3879
@@ -11091,10 +11098,10 @@ field_theory.laurent:
   ported: false
 field_theory.minpoly.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/FieldTheory/Minpoly/Basic.lean
   mathlib4_pr: 4216
   ported: false
@@ -13197,14 +13204,9 @@ measure_theory.integral.peak_function:
 measure_theory.integral.periodic:
   ported: false
 measure_theory.integral.riesz_markov_kakutani:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Integral/RieszMarkovKakutani.lean
   mathlib4_pr: 4195
-  ported: false
+  ported: true
   source:
     commit: b2ff9a3d7a15fd5b0f060b135421d6a89a999c2f
     repo: leanprover-community/mathlib
@@ -13254,14 +13256,9 @@ measure_theory.measure.ae_measurable:
 measure_theory.measure.complex:
   ported: false
 measure_theory.measure.content:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Measure/Content.lean
   mathlib4_pr: 4198
-  ported: false
+  ported: true
   source:
     commit: d39590fc8728fbf6743249802486f8c91ffe07bc
     repo: leanprover-community/mathlib
@@ -13304,16 +13301,9 @@ measure_theory.measure.lebesgue.integral:
 measure_theory.measure.measure_space:
   mathlib4_file: Mathlib/MeasureTheory/Measure/MeasureSpace.lean
   mathlib4_pr: 3324
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4001
   ported: true
   source:
-    commit: 88fcb83fe7996142dfcfe7368d31304a9adc874a
+    commit: 343e80208d29d2d15f8050b929aa50fe4ce71b55
     repo: leanprover-community/mathlib
 measure_theory.measure.measure_space_def:
   mathlib4_file: Mathlib/MeasureTheory/Measure/MeasureSpaceDef.lean
@@ -13346,16 +13336,9 @@ measure_theory.measure.open_pos:
 measure_theory.measure.outer_measure:
   mathlib4_file: Mathlib/MeasureTheory/Measure/OuterMeasure.lean
   mathlib4_pr: 3674
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4001
   ported: true
   source:
-    commit: ec4b2eeb50364487f80421c0b4c41328a611f30d
+    commit: 343e80208d29d2d15f8050b929aa50fe4ce71b55
     repo: leanprover-community/mathlib
 measure_theory.measure.portmanteau:
   ported: false
@@ -14903,12 +14886,10 @@ ring_theory.algebra_tower:
     repo: leanprover-community/mathlib
 ring_theory.algebraic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Algebraic.lean
-  mathlib4_pr: 4217
+  mathlib4_pr: 4231
   ported: false
   source:
     commit: 2196ab363eb097c008d4497125e0dde23fb36db2
@@ -14990,14 +14971,9 @@ ring_theory.derivation:
       '
   ported: false
 ring_theory.discrete_valuation_ring.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/DiscreteValuationRing/Basic.lean
   mathlib4_pr: 4156
-  ported: false
+  ported: true
   source:
     commit: c163ec99dfc664628ca15d215fce0a5b9c265b68
     repo: leanprover-community/mathlib
@@ -15294,7 +15270,15 @@ ring_theory.localization.integer:
     commit: 9556784a5b84697562e9c6acb40500d4a82e675a
     repo: leanprover-community/mathlib
 ring_theory.localization.integral:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Localization/Integral.lean
+  mathlib4_pr: 4231
   ported: false
+  source:
+    commit: 831c494092374cfe9f50591ed0ac81a25efc5b86
+    repo: leanprover-community/mathlib
 ring_theory.localization.inv_submonoid:
   mathlib4_file: Mathlib/RingTheory/Localization/InvSubmonoid.lean
   mathlib4_pr: 3384
@@ -15564,12 +15548,10 @@ ring_theory.power_series.basic:
     repo: leanprover-community/mathlib
 ring_theory.power_series.well_known:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/PowerSeries/WellKnown.lean
   mathlib4_pr: 4215
   ported: false
@@ -15752,14 +15734,9 @@ ring_theory.witt_vector.truncated:
 ring_theory.witt_vector.verschiebung:
   ported: false
 ring_theory.witt_vector.witt_polynomial:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/WittVector/WittPolynomial.lean
   mathlib4_pr: 3355
-  ported: false
+  ported: true
   source:
     commit: c3019c79074b0619edb4b27553a91b2e82242395
     repo: leanprover-community/mathlib
@@ -17252,14 +17229,9 @@ topology.metric_space.shrinking_lemma:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 topology.metric_space.thickened_indicator:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/MetricSpace/ThickenedIndicator.lean
   mathlib4_pr: 4191
-  ported: false
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
