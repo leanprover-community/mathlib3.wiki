@@ -12922,8 +12922,10 @@ measure_theory.constructions.borel_space.continuous_linear_map:
     repo: leanprover-community/mathlib
 measure_theory.constructions.borel_space.metrizable:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Constructions/BorelSpace/Metrizable.lean
   mathlib4_pr: 4222
   ported: false
@@ -17071,6 +17073,13 @@ topology.metric_space.antilipschitz:
 topology.metric_space.baire:
   mathlib4_file: Mathlib/Topology/MetricSpace/Baire.lean
   mathlib4_pr: 3315
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4209
   ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
