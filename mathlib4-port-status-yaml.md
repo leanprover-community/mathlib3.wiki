@@ -247,8 +247,8 @@ algebra.big_operators.ring:
   mathlib4_pr: 1645
   mathlib4_sync_prs:
   - labels:
-    - color: f9c109
-      name: needs-mathlib-SHA
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 4119
@@ -7780,8 +7780,8 @@ data.finset.pi:
   mathlib4_pr: 1590
   mathlib4_sync_prs:
   - labels:
-    - color: f9c109
-      name: needs-mathlib-SHA
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 4119
@@ -8918,8 +8918,8 @@ data.multiset.pi:
   mathlib4_pr: 1551
   mathlib4_sync_prs:
   - labels:
-    - color: f9c109
-      name: needs-mathlib-SHA
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 4119
