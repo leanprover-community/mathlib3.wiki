@@ -3271,7 +3271,17 @@ analysis.complex.roots_of_unity:
 analysis.complex.schwarz:
   ported: false
 analysis.complex.unit_disc.basic:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Complex/UnitDisc/Basic.lean
+  mathlib4_pr: 4180
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 analysis.complex.upper_half_plane.basic:
   ported: false
 analysis.complex.upper_half_plane.functions_bounded_at_infty:
