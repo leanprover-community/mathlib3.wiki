@@ -3186,6 +3186,8 @@ analysis.calculus.fderiv.basic:
     repo: leanprover-community/mathlib
 analysis.calculus.fderiv.bilinear:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -11120,12 +11122,16 @@ field_theory.minpoly.basic:
     repo: leanprover-community/mathlib
 field_theory.minpoly.field:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/FieldTheory/Minpoly/Field.lean
-  mathlib4_pr: 4232
+  mathlib4_pr: 4238
   ported: false
   source:
     commit: cbdf7b565832144d024caa5a550117c6df0204a5
@@ -15551,7 +15557,21 @@ ring_theory.polynomial_algebra:
     commit: 565eb991e264d0db702722b4bde52ee5173c9950
     repo: leanprover-community/mathlib
 ring_theory.power_basis:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/RingTheory/PowerBasis.lean
+  mathlib4_pr: 4238
   ported: false
+  source:
+    commit: d1d69e99ed34c95266668af4e288fc1c598b9a7f
+    repo: leanprover-community/mathlib
 ring_theory.power_series.basic:
   mathlib4_file: Mathlib/RingTheory/PowerSeries/Basic.lean
   mathlib4_pr: 4167
