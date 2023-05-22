@@ -783,8 +783,6 @@ algebra.dual_quaternion:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/DualQuaternion.lean
   mathlib4_pr: 4225
   ported: false
@@ -12922,12 +12920,12 @@ measure_theory.constructions.borel_space.continuous_linear_map:
     repo: leanprover-community/mathlib
 measure_theory.constructions.borel_space.metrizable:
   labels:
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Constructions/BorelSpace/Metrizable.lean
-  mathlib4_pr: 4222
+  mathlib4_pr: 4226
   ported: false
   source:
     commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
@@ -13094,7 +13092,17 @@ measure_theory.function.special_functions.is_R_or_C:
     commit: 83a66c8775fa14ee5180c85cab98e970956401ad
     repo: leanprover-community/mathlib
 measure_theory.function.strongly_measurable.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/MeasureTheory/Function/StronglyMeasurable/Basic.lean
+  mathlib4_pr: 4226
   ported: false
+  source:
+    commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+    repo: leanprover-community/mathlib
 measure_theory.function.strongly_measurable.inner:
   ported: false
 measure_theory.function.strongly_measurable.lp:

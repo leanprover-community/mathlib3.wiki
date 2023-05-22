@@ -2194,7 +2194,7 @@ measure_theory.constructions.borel_space.basic: Yes mathlib4#4018 20d5763051978e
 measure_theory.constructions.borel_space.complex: Yes mathlib4#4095 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.constructions.borel_space.continuous_linear_map: Yes mathlib4#4163
   bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
-measure_theory.constructions.borel_space.metrizable: No mathlib4#4222 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+measure_theory.constructions.borel_space.metrizable: No mathlib4#4226 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.constructions.pi: 'No'
 measure_theory.constructions.polish: Yes mathlib4#4064 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.constructions.prod.basic: No mathlib4#4168 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
@@ -2237,7 +2237,7 @@ measure_theory.function.special_functions.arctan: 'No'
 measure_theory.function.special_functions.basic: Yes mathlib4#4175 83a66c8775fa14ee5180c85cab98e970956401ad
 measure_theory.function.special_functions.inner: 'No'
 measure_theory.function.special_functions.is_R_or_C: No mathlib4#4194 83a66c8775fa14ee5180c85cab98e970956401ad
-measure_theory.function.strongly_measurable.basic: 'No'
+measure_theory.function.strongly_measurable.basic: No mathlib4#4226 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.function.strongly_measurable.inner: 'No'
 measure_theory.function.strongly_measurable.lp: 'No'
 measure_theory.function.uniform_integrable: 'No'
