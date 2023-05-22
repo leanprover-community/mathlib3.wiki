@@ -3178,10 +3178,10 @@ analysis.calculus.fderiv.prod:
   ported: false
 analysis.calculus.fderiv.restrict_scalars:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/RestrictScalars.lean
   mathlib4_pr: 4186
   ported: false
@@ -3678,7 +3678,19 @@ analysis.locally_convex.polar:
     commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
     repo: leanprover-community/mathlib
 analysis.locally_convex.strong_topology:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/LocallyConvex/StrongTopology.lean
+  mathlib4_pr: 4193
   ported: false
+  source:
+    commit: 47b12e7f2502f14001f891ca87fbae2b4acaed3f
+    repo: leanprover-community/mathlib
 analysis.locally_convex.weak_dual:
   ported: false
 analysis.locally_convex.with_seminorms:
@@ -17104,10 +17116,10 @@ topology.metric_space.metric_separated:
     repo: leanprover-community/mathlib
 topology.metric_space.metrizable:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/MetricSpace/Metrizable.lean
   mathlib4_pr: 4181
   ported: false
@@ -17150,8 +17162,6 @@ topology.metric_space.thickened_indicator:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/MetricSpace/ThickenedIndicator.lean
   mathlib4_pr: 4191
   ported: false
