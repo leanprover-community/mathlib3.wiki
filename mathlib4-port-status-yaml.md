@@ -11927,8 +11927,8 @@ linear_algebra.basis.bilinear:
     repo: leanprover-community/mathlib
 linear_algebra.bilinear_form:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/BilinearForm.lean
@@ -17081,7 +17081,17 @@ topology.metric_space.gluing:
 topology.metric_space.gromov_hausdorff:
   ported: false
 topology.metric_space.gromov_hausdorff_realized:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/MetricSpace/GromovHausdorffRealized.lean
+  mathlib4_pr: 4206
   ported: false
+  source:
+    commit: 0c1f285a9f6e608ae2bdffa3f993eafb01eba829
+    repo: leanprover-community/mathlib
 topology.metric_space.hausdorff_dimension:
   ported: false
 topology.metric_space.hausdorff_distance:
