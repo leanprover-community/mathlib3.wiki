@@ -3145,6 +3145,8 @@ analysis.calculus.fderiv.comp:
     name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Comp.lean
   mathlib4_pr: 4184
   ported: false
@@ -3166,6 +3168,8 @@ analysis.calculus.fderiv.prod:
   ported: false
 analysis.calculus.fderiv.restrict_scalars:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   - color: 06e039
@@ -12899,6 +12903,8 @@ measure_theory.constructions.prod.basic:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/MeasureTheory/Constructions/Prod/Basic.lean
   mathlib4_pr: 4168
   ported: false
@@ -14926,6 +14932,8 @@ ring_theory.derivation:
   ported: false
 ring_theory.discrete_valuation_ring.basic:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   - color: 06e039
