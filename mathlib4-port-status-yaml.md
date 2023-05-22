@@ -14122,6 +14122,13 @@ order.filter.cofinite:
 order.filter.countable_Inter:
   mathlib4_file: Mathlib/Order/Filter/CountableInter.lean
   mathlib4_pr: 1803
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4209
   ported: true
   source:
     commit: 8631e2d5ea77f6c13054d9151d82b83069680cb1
@@ -15883,6 +15890,13 @@ testing.slim_check.testable:
 topology.G_delta:
   mathlib4_file: Mathlib/Topology/GDelta.lean
   mathlib4_pr: 2064
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4209
   ported: true
   source:
     commit: b363547b3113d350d053abdf2884e9850a56b205
