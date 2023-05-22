@@ -15182,8 +15182,6 @@ ring_theory.localization.as_subring:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/Localization/AsSubring.lean
   mathlib4_pr: 4201
   ported: false
