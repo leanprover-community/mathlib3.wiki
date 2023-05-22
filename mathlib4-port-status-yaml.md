@@ -10263,10 +10263,10 @@ data.real.hyperreal:
     repo: leanprover-community/mathlib
 data.real.irrational:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Real/Irrational.lean
   mathlib4_pr: 4234
   ported: false
@@ -11094,8 +11094,8 @@ field_theory.minpoly.basic:
     repo: leanprover-community/mathlib
 field_theory.minpoly.field:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/FieldTheory/Minpoly/Field.lean
