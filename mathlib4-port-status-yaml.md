@@ -778,7 +778,19 @@ algebra.dual_number:
     commit: b8d2eaa69d69ce8f03179a5cda774fc0cde984e4
     repo: leanprover-community/mathlib
 algebra.dual_quaternion:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Algebra/DualQuaternion.lean
+  mathlib4_pr: 4225
   ported: false
+  source:
+    commit: 536c256e5de12c1dc0352b6b60b44f3c6c5ef340
+    repo: leanprover-community/mathlib
 algebra.euclidean_domain.basic:
   mathlib4_file: Mathlib/Algebra/EuclideanDomain/Basic.lean
   mathlib4_pr: 919
@@ -3577,10 +3589,10 @@ analysis.convex.strict:
     repo: leanprover-community/mathlib
 analysis.convex.strict_convex_between:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Convex/StrictConvexBetween.lean
   mathlib4_pr: 4220
   ported: false
@@ -11990,10 +12002,10 @@ linear_algebra.clifford_algebra.star:
   ported: false
 linear_algebra.coevaluation:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Coevaluation.lean
   mathlib4_pr: 4219
   ported: false
@@ -15751,10 +15763,10 @@ ring_theory.witt_vector.verschiebung:
   ported: false
 ring_theory.witt_vector.witt_polynomial:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/WittVector/WittPolynomial.lean
   mathlib4_pr: 3355
   ported: false

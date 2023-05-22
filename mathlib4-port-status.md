@@ -168,7 +168,7 @@ algebra.direct_sum.ring: Yes mathlib4#1968 70fd9563a21e7b963887c9360bd29b2393e62
 algebra.divisibility.basic: Yes mathlib4#833 e8638a0fcaf73e4500469f368ef9494e495099b3
 algebra.divisibility.units: Yes mathlib4#848 e574b1a4e891376b0ef974b926da39e05da12a06
 algebra.dual_number: Yes mathlib4#2987 b8d2eaa69d69ce8f03179a5cda774fc0cde984e4
-algebra.dual_quaternion: 'No'
+algebra.dual_quaternion: No mathlib4#4225 536c256e5de12c1dc0352b6b60b44f3c6c5ef340
 algebra.euclidean_domain.basic: Yes mathlib4#919 e8638a0fcaf73e4500469f368ef9494e495099b3
 algebra.euclidean_domain.defs: Yes mathlib4#871 ee7b9f9a9ac2a8d9f04ea39bbfe6b1a3be053b38
 algebra.euclidean_domain.instances: Yes mathlib4#959 e1bccd6e40ae78370f01659715d3c948716e3b7e
