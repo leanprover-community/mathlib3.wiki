@@ -3185,6 +3185,11 @@ analysis.calculus.fderiv.basic:
     commit: e3fb84046afd187b710170887195d50bada934ee
     repo: leanprover-community/mathlib
 analysis.calculus.fderiv.bilinear:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Bilinear.lean
   mathlib4_pr: 4221
   ported: false
@@ -3410,8 +3415,8 @@ analysis.convex.complex:
     repo: leanprover-community/mathlib
 analysis.convex.cone.basic:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Convex/Cone/Basic.lean
