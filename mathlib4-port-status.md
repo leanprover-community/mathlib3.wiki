@@ -572,8 +572,8 @@ analysis.calculus.fderiv.add: 'No'
 analysis.calculus.fderiv.basic: Yes mathlib4#4132 e3fb84046afd187b710170887195d50bada934ee
   Please do not port without pinging @urkud
 analysis.calculus.fderiv.bilinear: 'No'
-analysis.calculus.fderiv.comp: No mathlib4#4208 e3fb84046afd187b710170887195d50bada934ee
-analysis.calculus.fderiv.equiv: 'No'
+analysis.calculus.fderiv.comp: No mathlib4#4210 e3fb84046afd187b710170887195d50bada934ee
+analysis.calculus.fderiv.equiv: No mathlib4#4210 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.linear: Yes mathlib4#4177 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.mul: 'No'
 analysis.calculus.fderiv.prod: No mathlib4#4208 e3fb84046afd187b710170887195d50bada934ee
@@ -1719,7 +1719,7 @@ data.real.cau_seq: Yes mathlib4#1124 9116dd6709f303dcf781632e15fdef382b0fc579
 data.real.cau_seq_completion: Yes mathlib4#1440 cf4c49c445991489058260d75dae0ff2b1abca28
 data.real.conjugate_exponents: Yes mathlib4#2411 2196ab363eb097c008d4497125e0dde23fb36db2
 data.real.enat_ennreal: Yes mathlib4#2529 53b216bcc1146df1c4a0a86877890ea9f1f01589
-data.real.ennreal: Yes mathlib4#2388 c1686dff26eaecf4efd4edd141ebf78de309ae80
+data.real.ennreal: Yes mathlib4#2388 ec4b2eeb50364487f80421c0b4c41328a611f30d
 data.real.ereal: Yes mathlib4#2501 2196ab363eb097c008d4497125e0dde23fb36db2
 data.real.golden_ratio: 'No'
 data.real.hyperreal: Yes mathlib4#3586 f2ce6086713c78a7f880485f7917ea547a215982
@@ -2296,7 +2296,7 @@ measure_theory.measure.measure_space_def: Yes mathlib4#3325 146a2eed7ad5887ade57
 measure_theory.measure.mutually_singular: Yes mathlib4#3818 70a4f2197832bceab57d7f41379b2592d1110570
 measure_theory.measure.null_measurable: Yes mathlib4#3349 e4edb23029fff178210b9945dcb77d293f001e1c
 measure_theory.measure.open_pos: Yes mathlib4#3820 f2ce6086713c78a7f880485f7917ea547a215982
-measure_theory.measure.outer_measure: Yes mathlib4#3674 32253a1a1071173b33dc7d6a218cf722c6feb514
+measure_theory.measure.outer_measure: Yes mathlib4#3674 ec4b2eeb50364487f80421c0b4c41328a611f30d
 measure_theory.measure.portmanteau: 'No'
 measure_theory.measure.probability_measure: 'No'
 measure_theory.measure.regular: Yes mathlib4#4101 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
@@ -2933,7 +2933,7 @@ topology.inseparable: Yes mathlib4#1908 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.instances.add_circle: Yes mathlib4#3984 213b0cff7bc5ab6696ee07cceec80829ce42efec
 topology.instances.complex: 'No'
 topology.instances.discrete: 'No'
-topology.instances.ennreal: Yes mathlib4#2734 90ac7a91781abbb5f0206888d68bd095f88c4229
+topology.instances.ennreal: Yes mathlib4#2734 ec4b2eeb50364487f80421c0b4c41328a611f30d
 topology.instances.ereal: Yes mathlib4#2796 f2ce6086713c78a7f880485f7917ea547a215982
 topology.instances.int: Yes mathlib4#2612 70fd9563a21e7b963887c9360bd29b2393e6225a
 topology.instances.irrational: 'No'

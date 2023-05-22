@@ -3149,13 +3149,18 @@ analysis.calculus.fderiv.bilinear:
   ported: false
 analysis.calculus.fderiv.comp:
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Comp.lean
-  mathlib4_pr: 4208
+  mathlib4_pr: 4210
   ported: false
   source:
     commit: e3fb84046afd187b710170887195d50bada934ee
     repo: leanprover-community/mathlib
 analysis.calculus.fderiv.equiv:
+  mathlib4_file: Mathlib/Analysis/Calculus/Fderiv/Equiv.lean
+  mathlib4_pr: 4210
   ported: false
+  source:
+    commit: e3fb84046afd187b710170887195d50bada934ee
+    repo: leanprover-community/mathlib
 analysis.calculus.fderiv.linear:
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Linear.lean
   mathlib4_pr: 4177
@@ -3326,10 +3331,10 @@ analysis.convex.basic:
     repo: leanprover-community/mathlib
 analysis.convex.between:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Convex/Between.lean
   mathlib4_pr: 3790
   ported: false
@@ -10219,15 +10224,9 @@ data.real.ennreal:
     - color: D4C5F9
       name: mathlib3-pair
     num: 4001
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3956
   ported: true
   source:
-    commit: c1686dff26eaecf4efd4edd141ebf78de309ae80
+    commit: ec4b2eeb50364487f80421c0b4c41328a611f30d
     repo: leanprover-community/mathlib
 data.real.ereal:
   mathlib4_file: Mathlib/Data/Real/EReal.lean
@@ -13303,15 +13302,9 @@ measure_theory.measure.outer_measure:
     - color: D4C5F9
       name: mathlib3-pair
     num: 4001
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3956
   ported: true
   source:
-    commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
+    commit: ec4b2eeb50364487f80421c0b4c41328a611f30d
     repo: leanprover-community/mathlib
 measure_theory.measure.portmanteau:
   ported: false
@@ -14382,10 +14375,10 @@ order.initial_seg:
     repo: leanprover-community/mathlib
 order.interval:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Order/Interval.lean
   mathlib4_pr: 3360
   ported: false
@@ -15211,10 +15204,10 @@ ring_theory.localization.basic:
     repo: leanprover-community/mathlib
 ring_theory.localization.cardinality:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Localization/Cardinality.lean
   mathlib4_pr: 4192
   ported: false
@@ -16850,15 +16843,9 @@ topology.instances.ennreal:
     - color: D4C5F9
       name: mathlib3-pair
     num: 4001
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3956
   ported: true
   source:
-    commit: 90ac7a91781abbb5f0206888d68bd095f88c4229
+    commit: ec4b2eeb50364487f80421c0b4c41328a611f30d
     repo: leanprover-community/mathlib
 topology.instances.ereal:
   mathlib4_file: Mathlib/Topology/Instances/EReal.lean
