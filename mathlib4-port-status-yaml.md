@@ -3179,8 +3179,6 @@ analysis.calculus.fderiv.prod:
     repo: leanprover-community/mathlib
 analysis.calculus.fderiv.restrict_scalars:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   - color: 06e039
@@ -10219,8 +10217,6 @@ data.real.ennreal:
   mathlib4_pr: 2388
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: D4C5F9
       name: mathlib3-pair
     num: 4001
@@ -13255,8 +13251,6 @@ measure_theory.measure.measure_space:
   mathlib4_pr: 3324
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: D4C5F9
       name: mathlib3-pair
     num: 4001
@@ -13297,8 +13291,6 @@ measure_theory.measure.outer_measure:
   mathlib4_pr: 3674
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: D4C5F9
       name: mathlib3-pair
     num: 4001
@@ -14935,8 +14927,6 @@ ring_theory.derivation:
   ported: false
 ring_theory.discrete_valuation_ring.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   - color: 06e039
@@ -15169,10 +15159,10 @@ ring_theory.local_properties:
   ported: false
 ring_theory.localization.as_subring:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Localization/AsSubring.lean
   mathlib4_pr: 4201
   ported: false
@@ -16838,8 +16828,6 @@ topology.instances.ennreal:
   mathlib4_pr: 2734
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: D4C5F9
       name: mathlib3-pair
     num: 4001
