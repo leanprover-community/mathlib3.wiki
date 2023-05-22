@@ -6992,14 +6992,14 @@ combinatorics.simple_graph.regularity.energy:
   mathlib4_pr: 2575
   ported: true
   source:
-    commit: f7707875544ef1f81b32cb68c79e0e24e45a0e76
+    commit: bf7ef0e83e5b7e6c1169e97f055e58a2e4e9d52d
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.regularity.equitabilise:
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Regularity/Equitabilise.lean
   mathlib4_pr: 2087
   ported: true
   source:
-    commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+    commit: bf7ef0e83e5b7e6c1169e97f055e58a2e4e9d52d
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.regularity.increment:
   ported: false
@@ -7010,7 +7010,7 @@ combinatorics.simple_graph.regularity.uniform:
   mathlib4_pr: 2547
   ported: true
   source:
-    commit: 32b08ef840dd25ca2e47e035c5da03ce16d2dc3c
+    commit: bf7ef0e83e5b7e6c1169e97f055e58a2e4e9d52d
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.strongly_regular:
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/StronglyRegular.lean
