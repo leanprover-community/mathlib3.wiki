@@ -2360,17 +2360,7 @@ algebra.quandle:
     commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
     repo: leanprover-community/mathlib
 algebra.quaternion:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Algebra/Quaternion.lean
-  mathlib4_pr: 3776
   ported: false
-  source:
-    commit: cf7a7252c1989efe5800e0b3cdfeb4228ac6b40e
-    repo: leanprover-community/mathlib
 algebra.quaternion_basis:
   ported: false
 algebra.quotient:
@@ -6674,17 +6664,7 @@ combinatorics.composition:
     commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
     repo: leanprover-community/mathlib
 combinatorics.configuration:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Combinatorics/Configuration.lean
-  mathlib4_pr: 4025
   ported: false
-  source:
-    commit: d2d8742b0c21426362a9dacebc6005db895ca963
-    repo: leanprover-community/mathlib
 combinatorics.derangements.basic:
   mathlib4_file: Mathlib/Combinatorics/Derangements/Basic.lean
   mathlib4_pr: 2530
@@ -11543,17 +11523,7 @@ group_theory.perm.cycle.basic:
     commit: e8638a0fcaf73e4500469f368ef9494e495099b3
     repo: leanprover-community/mathlib
 group_theory.perm.cycle.concrete:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/GroupTheory/Perm/Cycle/Concrete.lean
-  mathlib4_pr: 3472
   ported: false
-  source:
-    commit: 00638177efd1b2534fc5269363ebf42a7871df9a
-    repo: leanprover-community/mathlib
 group_theory.perm.cycle.type:
   mathlib4_file: Mathlib/GroupTheory/Perm/Cycle/Type.lean
   mathlib4_pr: 3027
@@ -13700,17 +13670,7 @@ number_theory.padics.padic_norm:
     commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
     repo: leanprover-community/mathlib
 number_theory.padics.padic_numbers:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/NumberTheory/Padics/PadicNumbers.lean
-  mathlib4_pr: 3095
   ported: false
-  source:
-    commit: b9b2114f7711fec1c1e055d507f082f8ceb2c3b7
-    repo: leanprover-community/mathlib
 number_theory.padics.padic_val:
   mathlib4_file: Mathlib/NumberTheory/Padics/PadicVal.lean
   mathlib4_pr: 3020
@@ -17582,7 +17542,12 @@ topology.vector_bundle.basic:
       changed, please wait 1 week
 
       '
+  mathlib4_file: Mathlib/Topology/VectorBundle/Basic.lean
+  mathlib4_pr: 4187
   ported: false
+  source:
+    commit: d2d964c64f8ddcccd6704a731c41f95d13e72f5c
+    repo: leanprover-community/mathlib
 topology.vector_bundle.constructions:
   ported: false
 topology.vector_bundle.hom:

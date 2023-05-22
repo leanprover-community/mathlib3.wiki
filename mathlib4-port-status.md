@@ -412,7 +412,7 @@ algebra.polynomial.group_ring_action: Yes mathlib4#2863 afad8e438d03f9d89da2914a
 algebra.punit_instances: Yes mathlib4#1319 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
 algebra.quadratic_discriminant: Yes mathlib4#2964 e085d1df33274f4b32f611f483aae678ba0b42df
 algebra.quandle: Yes mathlib4#1817 28aa996fc6fb4317f0083c4e6daf79878d81be33
-algebra.quaternion: No mathlib4#3776 cf7a7252c1989efe5800e0b3cdfeb4228ac6b40e
+algebra.quaternion: 'No'
 algebra.quaternion_basis: 'No'
 algebra.quotient: Yes mathlib4#643 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 algebra.regular.basic: Yes mathlib4#758 5cd3c25312f210fec96ba1edb2aebfb2ccf2010f
@@ -1194,7 +1194,7 @@ combinatorics.additive.salem_spencer: Yes mathlib4#4128 acf5258c81d0bc7cb254ed02
 combinatorics.catalan: Yes mathlib4#2588 26b40791e4a5772a4e53d0e28e4df092119dc7da
 combinatorics.colex: Yes mathlib4#1926 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 combinatorics.composition: Yes mathlib4#2043 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
-combinatorics.configuration: No mathlib4#4025 d2d8742b0c21426362a9dacebc6005db895ca963
+combinatorics.configuration: 'No'
 combinatorics.derangements.basic: Yes mathlib4#2530 9407b03373c8cd201df99d6bc5514fc2db44054f
 combinatorics.derangements.exponential: 'No'
 combinatorics.derangements.finite: Yes mathlib4#3102 c3019c79074b0619edb4b27553a91b2e82242395
@@ -1964,7 +1964,7 @@ group_theory.order_of_element: Yes mathlib4#2279 dc6c365e751e34d100e80fe6e314c3c
 group_theory.p_group: 'No'
 group_theory.perm.basic: Yes mathlib4#1105 b86832321b586c6ac23ef8cdef6a7a27e42b13bd
 group_theory.perm.cycle.basic: Yes mathlib4#2528 e8638a0fcaf73e4500469f368ef9494e495099b3
-group_theory.perm.cycle.concrete: No mathlib4#3472 00638177efd1b2534fc5269363ebf42a7871df9a
+group_theory.perm.cycle.concrete: 'No'
 group_theory.perm.cycle.type: Yes mathlib4#3027 47adfab39a11a072db552f47594bf8ed2cf8a722
 group_theory.perm.fin: Yes mathlib4#3288 7e1c1263b6a25eb90bf16e80d8f47a657e403c4c
 group_theory.perm.list: Yes mathlib4#1631 9003f28797c0664a49e4179487267c494477d853
@@ -2382,7 +2382,7 @@ number_theory.number_field.units: 'No'
 number_theory.padics.hensel: 'No'
 number_theory.padics.padic_integers: 'No'
 number_theory.padics.padic_norm: Yes mathlib4#3069 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
-number_theory.padics.padic_numbers: No mathlib4#3095 b9b2114f7711fec1c1e055d507f082f8ceb2c3b7
+number_theory.padics.padic_numbers: 'No'
 number_theory.padics.padic_val: Yes mathlib4#3020 60fa54e778c9e85d930efae172435f42fb0d71f7
 number_theory.padics.ring_homs: 'No'
 number_theory.pell: 'No'
@@ -3057,8 +3057,9 @@ topology.uniform_space.uniform_embedding: Yes mathlib4#2038 195fcd60ff2bfe392543
 topology.unit_interval: Yes mathlib4#2684 f2ce6086713c78a7f880485f7917ea547a215982
 topology.urysohns_bounded: 'No'
 topology.urysohns_lemma: Yes mathlib4#3490 f2ce6086713c78a7f880485f7917ea547a215982
-topology.vector_bundle.basic: 'No 21 May @hrmacbeth is thinking about a definition
-  that may need to be changed, please wait 1 week
+topology.vector_bundle.basic: 'No mathlib4#4187 d2d964c64f8ddcccd6704a731c41f95d13e72f5c
+  21 May @hrmacbeth is thinking about a definition that may need to be changed, please
+  wait 1 week
 
   '
 topology.vector_bundle.constructions: 'No'
