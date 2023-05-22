@@ -16574,8 +16574,8 @@ topology.continuous_function.cocompact_map:
     repo: leanprover-community/mathlib
 topology.continuous_function.compact:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/ContinuousFunction/Compact.lean
