@@ -14852,7 +14852,17 @@ representation_theory.Action:
 representation_theory.Rep:
   ported: false
 representation_theory.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RepresentationTheory/Basic.lean
+  mathlib4_pr: 4240
   ported: false
+  source:
+    commit: c04bc6e93e23aa0182aba53661a2211e80b6feac
+    repo: leanprover-community/mathlib
 representation_theory.character:
   ported: false
 representation_theory.fdRep:
