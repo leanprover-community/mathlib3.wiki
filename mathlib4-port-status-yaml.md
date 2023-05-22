@@ -4272,10 +4272,10 @@ analysis.special_functions.polynomials:
     repo: leanprover-community/mathlib
 analysis.special_functions.pow.asymptotics:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Pow/Asymptotics.lean
   mathlib4_pr: 4174
   ported: false
