@@ -11063,7 +11063,19 @@ field_theory.abel_ruffini:
 field_theory.adjoin:
   ported: false
 field_theory.ax_grothendieck:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/FieldTheory/AxGrothendieck.lean
+  mathlib4_pr: 4237
   ported: false
+  source:
+    commit: 4e529b03dd62b7b7d13806c3fb974d9d4848910e
+    repo: leanprover-community/mathlib
 field_theory.cardinality:
   ported: false
 field_theory.chevalley_warning:
@@ -11112,8 +11124,6 @@ field_theory.minpoly.field:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/FieldTheory/Minpoly/Field.lean
   mathlib4_pr: 4232
   ported: false
