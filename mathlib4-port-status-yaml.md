@@ -3738,6 +3738,8 @@ analysis.locally_convex.with_seminorms:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/LocallyConvex/WithSeminorms.lean
   mathlib4_pr: 4170
   ported: false
@@ -11109,7 +11111,17 @@ field_theory.minpoly.basic:
     commit: df0098f0db291900600f32070f6abb3e178be2ba
     repo: leanprover-community/mathlib
 field_theory.minpoly.field:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/FieldTheory/Minpoly/Field.lean
+  mathlib4_pr: 4232
   ported: false
+  source:
+    commit: cbdf7b565832144d024caa5a550117c6df0204a5
+    repo: leanprover-community/mathlib
 field_theory.minpoly.is_integrally_closed:
   ported: false
 field_theory.mv_polynomial:
@@ -14886,6 +14898,8 @@ ring_theory.algebra_tower:
     repo: leanprover-community/mathlib
 ring_theory.algebraic:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Algebraic.lean
@@ -15271,6 +15285,8 @@ ring_theory.localization.integer:
     repo: leanprover-community/mathlib
 ring_theory.localization.integral:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Localization/Integral.lean

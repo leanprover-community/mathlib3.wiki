@@ -1858,7 +1858,7 @@ field_theory.is_alg_closed.classification: 'No'
 field_theory.krull_topology: 'No'
 field_theory.laurent: 'No'
 field_theory.minpoly.basic: No mathlib4#4216 df0098f0db291900600f32070f6abb3e178be2ba
-field_theory.minpoly.field: 'No'
+field_theory.minpoly.field: No mathlib4#4232 cbdf7b565832144d024caa5a550117c6df0204a5
 field_theory.minpoly.is_integrally_closed: 'No'
 field_theory.mv_polynomial: Yes mathlib4#3372 039a089d2a4b93c761b234f3e5f5aeb752bac60f
 field_theory.normal: 'No'
