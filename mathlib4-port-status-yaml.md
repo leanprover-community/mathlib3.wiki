@@ -10224,8 +10224,8 @@ data.real.ennreal:
       name: mathlib3-pair
     num: 4001
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3956
@@ -13308,8 +13308,8 @@ measure_theory.measure.outer_measure:
       name: mathlib3-pair
     num: 4001
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3956
@@ -16839,8 +16839,8 @@ topology.instances.ennreal:
       name: mathlib3-pair
     num: 4001
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3956
@@ -17337,8 +17337,8 @@ topology.sets.compacts:
   mathlib4_pr: 2265
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3958
