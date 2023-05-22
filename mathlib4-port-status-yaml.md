@@ -4058,6 +4058,10 @@ analysis.normed_space.star.multiplier:
 analysis.normed_space.star.spectrum:
   ported: false
 analysis.normed_space.triv_sq_zero_ext:
+  comment:
+    message: 'Please wait for mathlib3#19049
+
+      '
   ported: false
 analysis.normed_space.units:
   mathlib4_file: Mathlib/Analysis/NormedSpace/Units.lean
