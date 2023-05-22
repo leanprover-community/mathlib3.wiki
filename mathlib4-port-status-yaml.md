@@ -14738,6 +14738,8 @@ probability.kernel.composition:
   ported: false
 probability.kernel.cond_cdf:
   ported: false
+probability.kernel.disintegration:
+  ported: false
 probability.kernel.invariance:
   ported: false
 probability.kernel.measurable_integral:
