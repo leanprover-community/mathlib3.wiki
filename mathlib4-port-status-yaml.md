@@ -350,17 +350,7 @@ algebra.category.Group.zero:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 algebra.category.GroupWithZero:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Algebra/Category/GroupWithZeroCat.lean
-  mathlib4_pr: 3962
   ported: false
-  source:
-    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
-    repo: leanprover-community/mathlib
 algebra.category.Module.abelian:
   ported: false
 algebra.category.Module.adjunctions:
@@ -424,8 +414,8 @@ algebra.category.Module.simple:
   ported: false
 algebra.category.Module.subobject:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Subobject.lean
@@ -3188,17 +3178,7 @@ analysis.calculus.fderiv.comp:
     commit: e3fb84046afd187b710170887195d50bada934ee
     repo: leanprover-community/mathlib
 analysis.calculus.fderiv.equiv:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Equiv.lean
-  mathlib4_pr: 4210
   ported: false
-  source:
-    commit: e3fb84046afd187b710170887195d50bada934ee
-    repo: leanprover-community/mathlib
 analysis.calculus.fderiv.linear:
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Linear.lean
   mathlib4_pr: 4177
@@ -10980,17 +10960,7 @@ dynamics.circle.rotation_number.translation_number:
 dynamics.ergodic.add_circle:
   ported: false
 dynamics.ergodic.conservative:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Dynamics/Ergodic/Conservative.lean
-  mathlib4_pr: 4230
   ported: false
-  source:
-    commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
-    repo: leanprover-community/mathlib
 dynamics.ergodic.ergodic:
   mathlib4_file: Mathlib/Dynamics/Ergodic/Ergodic.lean
   mathlib4_pr: 3879
@@ -13662,17 +13632,7 @@ number_theory.legendre_symbol.quadratic_char:
 number_theory.legendre_symbol.quadratic_reciprocity:
   ported: false
 number_theory.legendre_symbol.zmod_char:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/ZModChar.lean
-  mathlib4_pr: 4205
   ported: false
-  source:
-    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
-    repo: leanprover-community/mathlib
 number_theory.liouville.basic:
   ported: false
 number_theory.liouville.liouville_constant:
