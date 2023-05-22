@@ -355,7 +355,7 @@ algebra.category.GroupWithZero:
     name: awaiting-author
   - color: 006B75
     name: mathlib-port
-  mathlib4_file: Mathlib/Algebra/Category/GroupWithZero.lean
+  mathlib4_file: Mathlib/Algebra/Category/GroupWithZeroCat.lean
   mathlib4_pr: 3962
   ported: false
   source:
@@ -3156,10 +3156,10 @@ analysis.calculus.extend_deriv:
   ported: false
 analysis.calculus.fderiv.add:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Add.lean
   mathlib4_pr: 4211
   ported: false
@@ -3176,6 +3176,9 @@ analysis.calculus.fderiv.basic:
     commit: e3fb84046afd187b710170887195d50bada934ee
     repo: leanprover-community/mathlib
 analysis.calculus.fderiv.bilinear:
+  labels:
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Bilinear.lean
   mathlib4_pr: 4221
   ported: false
@@ -3190,6 +3193,11 @@ analysis.calculus.fderiv.comp:
     commit: e3fb84046afd187b710170887195d50bada934ee
     repo: leanprover-community/mathlib
 analysis.calculus.fderiv.equiv:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Equiv.lean
   mathlib4_pr: 4210
   ported: false
@@ -3206,6 +3214,9 @@ analysis.calculus.fderiv.linear:
 analysis.calculus.fderiv.mul:
   ported: false
 analysis.calculus.fderiv.prod:
+  labels:
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Prod.lean
   mathlib4_pr: 4221
   ported: false
@@ -14892,8 +14903,8 @@ ring_theory.algebra_tower:
     repo: leanprover-community/mathlib
 ring_theory.algebraic:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Algebraic.lean
@@ -15201,6 +15212,8 @@ ring_theory.is_tensor_product:
     name: please-adopt
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/RingTheory/IsTensorProduct.lean
   mathlib4_pr: 4227
   ported: false
@@ -15555,6 +15568,8 @@ ring_theory.power_series.well_known:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/RingTheory/PowerSeries/WellKnown.lean
   mathlib4_pr: 4215
   ported: false
@@ -17697,10 +17712,10 @@ topology.vector_bundle.basic:
     repo: leanprover-community/mathlib
 topology.vector_bundle.constructions:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/VectorBundle/Constructions.lean
   mathlib4_pr: 4207
   ported: false
