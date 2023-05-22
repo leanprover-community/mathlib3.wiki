@@ -13148,8 +13148,6 @@ measure_theory.integral.lebesgue_normed_space:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Integral/LebesgueNormedSpace.lean
   mathlib4_pr: 4189
   ported: false
@@ -15174,7 +15172,19 @@ ring_theory.localization.basic:
     commit: b69c9a770ecf37eb21f7b8cf4fa00de3b62694ec
     repo: leanprover-community/mathlib
 ring_theory.localization.cardinality:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/RingTheory/Localization/Cardinality.lean
+  mathlib4_pr: 4192
   ported: false
+  source:
+    commit: 3b09a2601bb7690643936643e99bba0fedfbf6ed
+    repo: leanprover-community/mathlib
 ring_theory.localization.fraction_ring:
   mathlib4_file: Mathlib/RingTheory/Localization/FractionRing.lean
   mathlib4_pr: 2763
@@ -17136,10 +17146,12 @@ topology.metric_space.shrinking_lemma:
     repo: leanprover-community/mathlib
 topology.metric_space.thickened_indicator:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/MetricSpace/ThickenedIndicator.lean
   mathlib4_pr: 4191
   ported: false
@@ -17585,8 +17597,6 @@ topology.urysohns_bounded:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/UrysohnsBounded.lean
   mathlib4_pr: 4190
   ported: false
