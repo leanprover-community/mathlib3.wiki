@@ -2654,7 +2654,7 @@ ring_theory.jacobson_ideal: Yes mathlib4#4061 da420a8c6dd5bdfb85c4ced85c34388f63
 ring_theory.kaehler: 'No'
 ring_theory.laurent_series: 'No'
 ring_theory.local_properties: 'No'
-ring_theory.localization.as_subring: 'No'
+ring_theory.localization.as_subring: No mathlib4#4201 649ca66bf4d62796b5eefef966e622d91aa471f3
 ring_theory.localization.at_prime: Yes mathlib4#4086 b86c528d08a52a1fdb50d999232408e1c7e85d7d
 ring_theory.localization.away.adjoin_root: 'No'
 ring_theory.localization.away.basic: Yes mathlib4#4139 a7c017d750512a352b623b1824d75da5998457d0

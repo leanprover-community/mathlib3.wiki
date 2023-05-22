@@ -15177,7 +15177,19 @@ ring_theory.laurent_series:
 ring_theory.local_properties:
   ported: false
 ring_theory.localization.as_subring:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/RingTheory/Localization/AsSubring.lean
+  mathlib4_pr: 4201
   ported: false
+  source:
+    commit: 649ca66bf4d62796b5eefef966e622d91aa471f3
+    repo: leanprover-community/mathlib
 ring_theory.localization.at_prime:
   mathlib4_file: Mathlib/RingTheory/Localization/AtPrime.lean
   mathlib4_pr: 4086
