@@ -562,7 +562,9 @@ analysis.calculus.conformal.normed_space: 'No'
 analysis.calculus.cont_diff: 'No'
 analysis.calculus.cont_diff_def: 'No'
 analysis.calculus.darboux: 'No'
-analysis.calculus.deriv: 'No'
+analysis.calculus.deriv: 'No Please wait for mathlib3#19038
+
+  '
 analysis.calculus.diff_cont_on_cl: 'No'
 analysis.calculus.dslope: 'No'
 analysis.calculus.extend_deriv: 'No'

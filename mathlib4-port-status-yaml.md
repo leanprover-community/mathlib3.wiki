@@ -247,8 +247,8 @@ algebra.big_operators.ring:
   mathlib4_pr: 1645
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4119
@@ -3115,6 +3115,10 @@ analysis.calculus.cont_diff_def:
 analysis.calculus.darboux:
   ported: false
 analysis.calculus.deriv:
+  comment:
+    message: 'Please wait for mathlib3#19038
+
+      '
   ported: false
 analysis.calculus.diff_cont_on_cl:
   ported: false
@@ -7786,8 +7790,8 @@ data.finset.pi:
   mathlib4_pr: 1590
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4119
@@ -8924,8 +8928,8 @@ data.multiset.pi:
   mathlib4_pr: 1551
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4119
@@ -12897,8 +12901,6 @@ measure_theory.covering.vitali:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Covering/Vitali.lean
   mathlib4_pr: 4178
   ported: false
