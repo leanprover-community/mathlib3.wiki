@@ -2360,7 +2360,17 @@ algebra.quaternion:
     commit: cf7a7252c1989efe5800e0b3cdfeb4228ac6b40e
     repo: leanprover-community/mathlib
 algebra.quaternion_basis:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/QuaternionBasis.lean
+  mathlib4_pr: 4199
   ported: false
+  source:
+    commit: 3aa5b8a9ed7a7cabd36e6e1d022c9858ab8a8c2d
+    repo: leanprover-community/mathlib
 algebra.quotient:
   mathlib4_file: Mathlib/Algebra/Quotient.lean
   mathlib4_pr: 643
