@@ -17043,7 +17043,17 @@ topology.metric_space.metric_separated:
     commit: 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
     repo: leanprover-community/mathlib
 topology.metric_space.metrizable:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/MetricSpace/Metrizable.lean
+  mathlib4_pr: 4181
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.metric_space.metrizable_uniformity:
   ported: false
 topology.metric_space.partition_of_unity:
