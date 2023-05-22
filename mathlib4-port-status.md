@@ -2194,7 +2194,7 @@ measure_theory.constructions.borel_space.basic: Yes mathlib4#4018 20d5763051978e
 measure_theory.constructions.borel_space.complex: Yes mathlib4#4095 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.constructions.borel_space.continuous_linear_map: Yes mathlib4#4163
   bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
-measure_theory.constructions.borel_space.metrizable: 'No'
+measure_theory.constructions.borel_space.metrizable: No mathlib4#4222 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.constructions.pi: 'No'
 measure_theory.constructions.polish: Yes mathlib4#4064 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.constructions.prod.basic: No mathlib4#4168 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
@@ -2631,7 +2631,7 @@ ring_theory.free_ring: Yes mathlib4#2885 d6814c584384ddf2825ff038e868451a7c956f3
 ring_theory.graded_algebra.basic: Yes mathlib4#4143 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.graded_algebra.homogeneous_ideal: Yes mathlib4#4159 4e861f25ba5ceef42ba0712d8ffeb32f38ad6441
 ring_theory.graded_algebra.homogeneous_localization: Yes mathlib4#4155 831c494092374cfe9f50591ed0ac81a25efc5b86
-ring_theory.graded_algebra.radical: 'No'
+ring_theory.graded_algebra.radical: No mathlib4#4223 f1944b30c97c5eb626e498307dec8b022a05bd0a
 ring_theory.hahn_series: 'No'
 ring_theory.henselian: 'No'
 ring_theory.ideal.associated_prime: Yes mathlib4#3810 f0c8bf9245297a541f468be517f1bde6195105e9

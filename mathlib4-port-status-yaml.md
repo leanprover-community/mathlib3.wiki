@@ -12906,7 +12906,15 @@ measure_theory.constructions.borel_space.continuous_linear_map:
     commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
     repo: leanprover-community/mathlib
 measure_theory.constructions.borel_space.metrizable:
+  labels:
+  - color: e899cd
+    name: WIP
+  mathlib4_file: Mathlib/MeasureTheory/Constructions/BorelSpace/Metrizable.lean
+  mathlib4_pr: 4222
   ported: false
+  source:
+    commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+    repo: leanprover-community/mathlib
 measure_theory.constructions.pi:
   ported: false
 measure_theory.constructions.polish:
@@ -15075,7 +15083,12 @@ ring_theory.graded_algebra.homogeneous_localization:
     commit: 831c494092374cfe9f50591ed0ac81a25efc5b86
     repo: leanprover-community/mathlib
 ring_theory.graded_algebra.radical:
+  mathlib4_file: Mathlib/RingTheory/GradedAlgebra/Radical.lean
+  mathlib4_pr: 4223
   ported: false
+  source:
+    commit: f1944b30c97c5eb626e498307dec8b022a05bd0a
+    repo: leanprover-community/mathlib
 ring_theory.hahn_series:
   ported: false
 ring_theory.henselian:
