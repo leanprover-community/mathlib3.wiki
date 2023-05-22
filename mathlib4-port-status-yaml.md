@@ -6556,8 +6556,8 @@ category_theory.whiskering:
     repo: leanprover-community/mathlib
 category_theory.with_terminal:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/WithTerminal.lean
@@ -17044,10 +17044,12 @@ topology.metric_space.metric_separated:
     repo: leanprover-community/mathlib
 topology.metric_space.metrizable:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/MetricSpace/Metrizable.lean
   mathlib4_pr: 4181
   ported: false
