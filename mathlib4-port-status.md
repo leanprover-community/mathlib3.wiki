@@ -2984,7 +2984,7 @@ topology.metric_space.partition_of_unity: Yes mathlib4#3883 f2ce6086713c78a7f880
 topology.metric_space.pi_nat: Yes mathlib4#3344 49b7f94aab3a3bdca1f9f34c5d818afb253b3993
 topology.metric_space.polish: Yes mathlib4#3357 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.metric_space.shrinking_lemma: Yes mathlib4#2629 f2ce6086713c78a7f880485f7917ea547a215982
-topology.metric_space.thickened_indicator: 'No'
+topology.metric_space.thickened_indicator: No mathlib4#4191 f2ce6086713c78a7f880485f7917ea547a215982
 topology.nhds_set: Yes mathlib4#1875 f2ce6086713c78a7f880485f7917ea547a215982
 topology.noetherian_space: Yes mathlib4#2219 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.omega_complete_partial_order: Yes mathlib4#2034 2705404e701abc6b3127da906f40bae062a169c9
@@ -3055,7 +3055,7 @@ topology.uniform_space.uniform_convergence: Yes mathlib4#2051 2705404e701abc6b31
 topology.uniform_space.uniform_convergence_topology: Yes mathlib4#2159 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 topology.uniform_space.uniform_embedding: Yes mathlib4#2038 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
 topology.unit_interval: Yes mathlib4#2684 f2ce6086713c78a7f880485f7917ea547a215982
-topology.urysohns_bounded: 'No'
+topology.urysohns_bounded: No mathlib4#4190 af683b11d1bd89d1e85a03bf1eb5519379aabdc9
 topology.urysohns_lemma: Yes mathlib4#3490 f2ce6086713c78a7f880485f7917ea547a215982
 topology.vector_bundle.basic: 'No mathlib4#4187 d2d964c64f8ddcccd6704a731c41f95d13e72f5c
   21 May @hrmacbeth is thinking about a definition that may need to be changed, please

@@ -17135,7 +17135,17 @@ topology.metric_space.shrinking_lemma:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 topology.metric_space.thickened_indicator:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/MetricSpace/ThickenedIndicator.lean
+  mathlib4_pr: 4191
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.nhds_set:
   mathlib4_file: Mathlib/Topology/NhdsSet.lean
   mathlib4_pr: 1875
@@ -17570,7 +17580,19 @@ topology.unit_interval:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 topology.urysohns_bounded:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Topology/UrysohnsBounded.lean
+  mathlib4_pr: 4190
   ported: false
+  source:
+    commit: af683b11d1bd89d1e85a03bf1eb5519379aabdc9
+    repo: leanprover-community/mathlib
 topology.urysohns_lemma:
   mathlib4_file: Mathlib/Topology/UrysohnsLemma.lean
   mathlib4_pr: 3490
