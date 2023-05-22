@@ -3613,6 +3613,10 @@ analysis.hofer:
 analysis.inner_product_space.adjoint:
   ported: false
 analysis.inner_product_space.basic:
+  comment:
+    message: 'Please wait for mathlib3#19058
+
+      '
   ported: false
 analysis.inner_product_space.calculus:
   ported: false
@@ -17388,10 +17392,10 @@ topology.sheaves.presheaf_of_functions:
     repo: leanprover-community/mathlib
 topology.sheaves.punit:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Sheaves/Punit.lean
   mathlib4_pr: 4173
   ported: false
