@@ -15138,8 +15138,6 @@ ring_theory.int.basic:
     repo: leanprover-community/mathlib
 ring_theory.integral_closure:
   labels:
-  - color: cc317c
-    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/IntegralClosure.lean
@@ -17082,8 +17080,8 @@ topology.metric_space.gromov_hausdorff:
   ported: false
 topology.metric_space.gromov_hausdorff_realized:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/MetricSpace/GromovHausdorffRealized.lean
