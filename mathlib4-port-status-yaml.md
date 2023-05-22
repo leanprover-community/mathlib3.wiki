@@ -13267,8 +13267,8 @@ measure_theory.measure.measure_space:
   mathlib4_pr: 3324
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4001
@@ -13309,8 +13309,8 @@ measure_theory.measure.outer_measure:
   mathlib4_pr: 3674
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4001
@@ -15715,6 +15715,8 @@ ring_theory.witt_vector.verschiebung:
   ported: false
 ring_theory.witt_vector.witt_polynomial:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/WittVector/WittPolynomial.lean
