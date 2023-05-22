@@ -509,6 +509,8 @@ algebra.category.Ring.limits:
   labels:
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Algebra/Category/Ring/Limits.lean
   mathlib4_pr: 4235
   ported: false
@@ -3734,8 +3736,6 @@ analysis.locally_convex.with_seminorms:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/LocallyConvex/WithSeminorms.lean
   mathlib4_pr: 4170
   ported: false
@@ -4224,6 +4224,10 @@ analysis.special_functions.exp:
 analysis.special_functions.exp_deriv:
   ported: false
 analysis.special_functions.exponential:
+  comment:
+    message: 'Please wait for mathlib3#19062
+
+      '
   ported: false
 analysis.special_functions.gamma.basic:
   ported: false

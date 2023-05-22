@@ -787,7 +787,9 @@ analysis.special_functions.complex.log: Yes mathlib4#4060 f2ce6086713c78a7f88048
 analysis.special_functions.complex.log_deriv: 'No'
 analysis.special_functions.exp: Yes mathlib4#3988 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.special_functions.exp_deriv: 'No'
-analysis.special_functions.exponential: 'No'
+analysis.special_functions.exponential: 'No Please wait for mathlib3#19062
+
+  '
 analysis.special_functions.gamma.basic: 'No'
 analysis.special_functions.gamma.beta: 'No'
 analysis.special_functions.gamma.bohr_mollerup: 'No'
