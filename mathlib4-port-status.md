@@ -571,12 +571,12 @@ analysis.calculus.extend_deriv: 'No'
 analysis.calculus.fderiv.add: No mathlib4#4211 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.basic: Yes mathlib4#4132 e3fb84046afd187b710170887195d50bada934ee
   Please do not port without pinging @urkud
-analysis.calculus.fderiv.bilinear: 'No'
-analysis.calculus.fderiv.comp: No mathlib4#4211 e3fb84046afd187b710170887195d50bada934ee
+analysis.calculus.fderiv.bilinear: No mathlib4#4221 e3fb84046afd187b710170887195d50bada934ee
+analysis.calculus.fderiv.comp: No mathlib4#4221 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.equiv: No mathlib4#4210 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.linear: Yes mathlib4#4177 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.mul: 'No'
-analysis.calculus.fderiv.prod: No mathlib4#4208 e3fb84046afd187b710170887195d50bada934ee
+analysis.calculus.fderiv.prod: No mathlib4#4221 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.restrict_scalars: No mathlib4#4186 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv_analytic: 'No'
 analysis.calculus.fderiv_measurable: 'No'
@@ -655,7 +655,7 @@ analysis.convex.specific_functions.deriv: 'No'
 analysis.convex.star: Yes mathlib4#3050 9003f28797c0664a49e4179487267c494477d853
 analysis.convex.stone_separation: Yes mathlib4#3686 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
 analysis.convex.strict: Yes mathlib4#3148 84dc0bd6619acaea625086d6f53cb35cdd554219
-analysis.convex.strict_convex_between: 'No'
+analysis.convex.strict_convex_between: No mathlib4#4220 e1730698f86560a342271c0471e4cb72d021aabf
 analysis.convex.strict_convex_space: Yes mathlib4#4120 a63928c34ec358b5edcda2bf7513c50052a5230f
 analysis.convex.topology: Yes mathlib4#3624 0e3aacdc98d25e0afe035c452d876d28cbffaa7e
 analysis.convex.uniform: Yes mathlib4#4134 17ef379e997badd73e5eabb4d38f11919ab3c4b3

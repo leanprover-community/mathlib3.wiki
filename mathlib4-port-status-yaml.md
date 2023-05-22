@@ -3151,10 +3151,15 @@ analysis.calculus.fderiv.basic:
     commit: e3fb84046afd187b710170887195d50bada934ee
     repo: leanprover-community/mathlib
 analysis.calculus.fderiv.bilinear:
+  mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Bilinear.lean
+  mathlib4_pr: 4221
   ported: false
+  source:
+    commit: e3fb84046afd187b710170887195d50bada934ee
+    repo: leanprover-community/mathlib
 analysis.calculus.fderiv.comp:
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Comp.lean
-  mathlib4_pr: 4211
+  mathlib4_pr: 4221
   ported: false
   source:
     commit: e3fb84046afd187b710170887195d50bada934ee
@@ -3177,7 +3182,7 @@ analysis.calculus.fderiv.mul:
   ported: false
 analysis.calculus.fderiv.prod:
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Prod.lean
-  mathlib4_pr: 4208
+  mathlib4_pr: 4221
   ported: false
   source:
     commit: e3fb84046afd187b710170887195d50bada934ee
@@ -3566,7 +3571,19 @@ analysis.convex.strict:
     commit: 84dc0bd6619acaea625086d6f53cb35cdd554219
     repo: leanprover-community/mathlib
 analysis.convex.strict_convex_between:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/Convex/StrictConvexBetween.lean
+  mathlib4_pr: 4220
   ported: false
+  source:
+    commit: e1730698f86560a342271c0471e4cb72d021aabf
+    repo: leanprover-community/mathlib
 analysis.convex.strict_convex_space:
   mathlib4_file: Mathlib/Analysis/Convex/StrictConvexSpace.lean
   mathlib4_pr: 4120
@@ -11974,8 +11991,6 @@ linear_algebra.coevaluation:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/LinearAlgebra/Coevaluation.lean
   mathlib4_pr: 4219
   ported: false
