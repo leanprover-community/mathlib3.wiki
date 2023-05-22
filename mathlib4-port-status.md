@@ -2034,7 +2034,7 @@ linear_algebra.basic: Yes mathlib4#1979 9d684a893c52e1d6692a504a118bfccbae04feeb
 linear_algebra.basis: Yes mathlib4#2435 04cdee31e196e30f507e8e9eb2d06e02c9ff6310
 linear_algebra.basis.bilinear: Yes mathlib4#2546 87c54600fe3cdc7d32ff5b50873ac724d86aef8d
 linear_algebra.bilinear_form: Yes mathlib4#4202 f0c8bf9245297a541f468be517f1bde6195105e9
-linear_algebra.bilinear_form.tensor_product: No mathlib4#4233 f0c8bf9245297a541f468be517f1bde6195105e9
+linear_algebra.bilinear_form.tensor_product: Yes mathlib4#4233 f0c8bf9245297a541f468be517f1bde6195105e9
 linear_algebra.bilinear_map: Yes mathlib4#2434 87c54600fe3cdc7d32ff5b50873ac724d86aef8d
 linear_algebra.charpoly.basic: 'No'
 linear_algebra.charpoly.to_matrix: 'No'

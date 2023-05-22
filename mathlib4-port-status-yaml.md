@@ -11967,14 +11967,9 @@ linear_algebra.bilinear_form:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
 linear_algebra.bilinear_form.tensor_product:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/BilinearForm/TensorProduct.lean
   mathlib4_pr: 4233
-  ported: false
+  ported: true
   source:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
