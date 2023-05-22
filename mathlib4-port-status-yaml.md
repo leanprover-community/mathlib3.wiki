@@ -12910,8 +12910,8 @@ measure_theory.constructions.borel_space.continuous_linear_map:
     repo: leanprover-community/mathlib
 measure_theory.constructions.borel_space.metrizable:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   mathlib4_file: Mathlib/MeasureTheory/Constructions/BorelSpace/Metrizable.lean
   mathlib4_pr: 4222
   ported: false
