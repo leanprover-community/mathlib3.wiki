@@ -474,8 +474,12 @@ algebra.category.Ring.basic:
     repo: leanprover-community/mathlib
 algebra.category.Ring.colimits:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/Category/Ring/Colimits.lean
   mathlib4_pr: 4164
   ported: false
@@ -17054,8 +17058,6 @@ topology.metric_space.metrizable:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/MetricSpace/Metrizable.lean
   mathlib4_pr: 4181
   ported: false
