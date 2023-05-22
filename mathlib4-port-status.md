@@ -71,7 +71,7 @@ algebra.big_operators.norm_num: 'No'
 algebra.big_operators.option: Yes mathlib4#1653 008205aa645b3f194c1da47025c5f110c8406eab
 algebra.big_operators.order: Yes mathlib4#1673 824f9ae93a4f5174d2ea948e2d75843dd83447bb
 algebra.big_operators.pi: Yes mathlib4#1687 fa2309577c7009ea243cffdf990cd6c84f0ad497
-algebra.big_operators.ring: Yes mathlib4#1645 008205aa645b3f194c1da47025c5f110c8406eab
+algebra.big_operators.ring: Yes mathlib4#1645 b2c89893177f66a48daf993b7ba5ef7cddeff8c9
 algebra.big_operators.ring_equiv: Yes mathlib4#1647 008205aa645b3f194c1da47025c5f110c8406eab
 algebra.bounds: Yes mathlib4#1452 dd71334db81d0bd444af1ee339a29298bef40734
 algebra.category.Algebra.basic: 'No'
@@ -574,7 +574,7 @@ analysis.calculus.fderiv.basic: Yes mathlib4#4132 e3fb84046afd187b710170887195d5
 analysis.calculus.fderiv.bilinear: 'No'
 analysis.calculus.fderiv.comp: No mathlib4#4184 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.equiv: 'No'
-analysis.calculus.fderiv.linear: No mathlib4#4177 e3fb84046afd187b710170887195d50bada934ee
+analysis.calculus.fderiv.linear: Yes mathlib4#4177 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.mul: 'No'
 analysis.calculus.fderiv.prod: 'No'
 analysis.calculus.fderiv.restrict_scalars: No mathlib4#4186 e3fb84046afd187b710170887195d50bada934ee
@@ -1364,7 +1364,7 @@ data.finset.noncomm_prod: Yes mathlib4#1681 509de852e1de55e1efa8eacfa11df0823f26
 data.finset.option: Yes mathlib4#1596 c227d107bbada5d0d9d20287e3282c0a7f1651a0
 data.finset.order: Yes mathlib4#1584 9003f28797c0664a49e4179487267c494477d853
 data.finset.pairwise: Yes mathlib4#1624 9003f28797c0664a49e4179487267c494477d853
-data.finset.pi: Yes mathlib4#1590 4c586d291f189eecb9d00581aeb3dd998ac34442
+data.finset.pi: Yes mathlib4#1590 b2c89893177f66a48daf993b7ba5ef7cddeff8c9
 data.finset.pi_induction: Yes mathlib4#1859 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 data.finset.pimage: Yes mathlib4#1965 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.finset.pointwise: Yes mathlib4#1911 5e526d18cea33550268dcbbddcb822d5cde40654
@@ -1530,7 +1530,7 @@ data.multiset.lattice: Yes mathlib4#1556 9003f28797c0664a49e4179487267c494477d85
 data.multiset.locally_finite: Yes mathlib4#1980 59694bd07f0a39c5beccba34bd9f413a160782bf
 data.multiset.nat_antidiagonal: Yes mathlib4#1561 9003f28797c0664a49e4179487267c494477d853
 data.multiset.nodup: Yes mathlib4#429 f694c7dead66f5d4c80f446c796a5aad14707f0e
-data.multiset.pi: Yes mathlib4#1551 4c586d291f189eecb9d00581aeb3dd998ac34442
+data.multiset.pi: Yes mathlib4#1551 b2c89893177f66a48daf993b7ba5ef7cddeff8c9
 data.multiset.powerset: Yes mathlib4#1544 9003f28797c0664a49e4179487267c494477d853
 data.multiset.range: Yes mathlib4#1528 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 data.multiset.sections: Yes mathlib4#1554 9003f28797c0664a49e4179487267c494477d853
@@ -2203,7 +2203,7 @@ measure_theory.covering.density_theorem: 'No'
 measure_theory.covering.differentiation: 'No'
 measure_theory.covering.liminf_limsup: 'No'
 measure_theory.covering.one_dim: 'No'
-measure_theory.covering.vitali: No mathlib4#4178 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+measure_theory.covering.vitali: Yes mathlib4#4178 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.covering.vitali_family: Yes mathlib4#3867 f2ce6086713c78a7f880485f7917ea547a215982
 measure_theory.decomposition.jordan: 'No'
 measure_theory.decomposition.lebesgue: 'No'
@@ -2277,10 +2277,10 @@ measure_theory.measurable_space_def: Yes mathlib4#2108 4c19a16e4b705bf135cf9a80a
 measure_theory.measure.ae_disjoint: Yes mathlib4#3351 bc7d81beddb3d6c66f71449c5bc76c38cb77cf9e
 measure_theory.measure.ae_measurable: Yes mathlib4#3819 3310acfa9787aa171db6d4cba3945f6f275fe9f2
 measure_theory.measure.complex: 'No'
-measure_theory.measure.content: 'No'
+measure_theory.measure.content: No mathlib4#4198 d39590fc8728fbf6743249802486f8c91ffe07bc
 measure_theory.measure.doubling: Yes mathlib4#4149 5f6e827d81dfbeb6151d7016586ceeb0099b9655
 measure_theory.measure.finite_measure: 'No'
-measure_theory.measure.giry_monad: No mathlib4#4168 56f4cd1ef396e9fd389b5d8371ee9ad91d163625
+measure_theory.measure.giry_monad: Yes mathlib4#4103 56f4cd1ef396e9fd389b5d8371ee9ad91d163625
 measure_theory.measure.haar.basic: 'No'
 measure_theory.measure.haar.inner_product_space: 'No'
 measure_theory.measure.haar.normed_space: 'No'
@@ -2665,7 +2665,7 @@ ring_theory.localization.ideal: Yes mathlib4#3452 e7f0ddbf65bd7181a85edb74b64bdc
 ring_theory.localization.integer: Yes mathlib4#2875 9556784a5b84697562e9c6acb40500d4a82e675a
 ring_theory.localization.integral: 'No'
 ring_theory.localization.inv_submonoid: Yes mathlib4#3384 6e7ca692c98bbf8a64868f61a67fb9c33b10770d
-ring_theory.localization.localization_localization: No mathlib4#4137 831c494092374cfe9f50591ed0ac81a25efc5b86
+ring_theory.localization.localization_localization: Yes mathlib4#4137 831c494092374cfe9f50591ed0ac81a25efc5b86
 ring_theory.localization.module: Yes mathlib4#3129 2e59a6de168f95d16b16d217b808a36290398c0a
 ring_theory.localization.norm: 'No'
 ring_theory.localization.num_denom: Yes mathlib4#3044 831c494092374cfe9f50591ed0ac81a25efc5b86

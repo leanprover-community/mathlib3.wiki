@@ -245,16 +245,9 @@ algebra.big_operators.pi:
 algebra.big_operators.ring:
   mathlib4_file: Mathlib/Algebra/BigOperators/Ring.lean
   mathlib4_pr: 1645
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4119
   ported: true
   source:
-    commit: 008205aa645b3f194c1da47025c5f110c8406eab
+    commit: b2c89893177f66a48daf993b7ba5ef7cddeff8c9
     repo: leanprover-community/mathlib
 algebra.big_operators.ring_equiv:
   mathlib4_file: Mathlib/Algebra/BigOperators/RingEquiv.lean
@@ -3161,14 +3154,9 @@ analysis.calculus.fderiv.comp:
 analysis.calculus.fderiv.equiv:
   ported: false
 analysis.calculus.fderiv.linear:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Linear.lean
   mathlib4_pr: 4177
-  ported: false
+  ported: true
   source:
     commit: e3fb84046afd187b710170887195d50bada934ee
     repo: leanprover-community/mathlib
@@ -7840,16 +7828,9 @@ data.finset.pairwise:
 data.finset.pi:
   mathlib4_file: Mathlib/Data/Finset/Pi.lean
   mathlib4_pr: 1590
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4119
   ported: true
   source:
-    commit: 4c586d291f189eecb9d00581aeb3dd998ac34442
+    commit: b2c89893177f66a48daf993b7ba5ef7cddeff8c9
     repo: leanprover-community/mathlib
 data.finset.pi_induction:
   mathlib4_file: Mathlib/Data/Finset/PiInduction.lean
@@ -8978,16 +8959,9 @@ data.multiset.nodup:
 data.multiset.pi:
   mathlib4_file: Mathlib/Data/Multiset/Pi.lean
   mathlib4_pr: 1551
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4119
   ported: true
   source:
-    commit: 4c586d291f189eecb9d00581aeb3dd998ac34442
+    commit: b2c89893177f66a48daf993b7ba5ef7cddeff8c9
     repo: leanprover-community/mathlib
 data.multiset.powerset:
   mathlib4_file: Mathlib/Data/Multiset/Powerset.lean
@@ -12946,14 +12920,9 @@ measure_theory.covering.liminf_limsup:
 measure_theory.covering.one_dim:
   ported: false
 measure_theory.covering.vitali:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Covering/Vitali.lean
   mathlib4_pr: 4178
-  ported: false
+  ported: true
   source:
     commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
     repo: leanprover-community/mathlib
@@ -13238,7 +13207,17 @@ measure_theory.measure.ae_measurable:
 measure_theory.measure.complex:
   ported: false
 measure_theory.measure.content:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/MeasureTheory/Measure/Content.lean
+  mathlib4_pr: 4198
   ported: false
+  source:
+    commit: d39590fc8728fbf6743249802486f8c91ffe07bc
+    repo: leanprover-community/mathlib
 measure_theory.measure.doubling:
   mathlib4_file: Mathlib/MeasureTheory/Measure/Doubling.lean
   mathlib4_pr: 4149
@@ -13249,16 +13228,9 @@ measure_theory.measure.doubling:
 measure_theory.measure.finite_measure:
   ported: false
 measure_theory.measure.giry_monad:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Measure/GiryMonad.lean
-  mathlib4_pr: 4168
-  ported: false
+  mathlib4_pr: 4103
+  ported: true
   source:
     commit: 56f4cd1ef396e9fd389b5d8371ee9ad91d163625
     repo: leanprover-community/mathlib
@@ -15254,14 +15226,9 @@ ring_theory.localization.inv_submonoid:
     commit: 6e7ca692c98bbf8a64868f61a67fb9c33b10770d
     repo: leanprover-community/mathlib
 ring_theory.localization.localization_localization:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Localization/LocalizationLocalization.lean
   mathlib4_pr: 4137
-  ported: false
+  ported: true
   source:
     commit: 831c494092374cfe9f50591ed0ac81a25efc5b86
     repo: leanprover-community/mathlib
