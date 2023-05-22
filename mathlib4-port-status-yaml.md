@@ -423,7 +423,12 @@ algebra.category.Module.projective:
 algebra.category.Module.simple:
   ported: false
 algebra.category.Module.subobject:
+  mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Subobject.lean
+  mathlib4_pr: 4224
   ported: false
+  source:
+    commit: 6d584f1709bedbed9175bd9350df46599bdd7213
+    repo: leanprover-community/mathlib
 algebra.category.Module.tannaka:
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Tannaka.lean
   mathlib4_pr: 3645
@@ -3576,8 +3581,6 @@ analysis.convex.strict_convex_between:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/Convex/StrictConvexBetween.lean
   mathlib4_pr: 4220
   ported: false
@@ -15083,6 +15086,11 @@ ring_theory.graded_algebra.homogeneous_localization:
     commit: 831c494092374cfe9f50591ed0ac81a25efc5b86
     repo: leanprover-community/mathlib
 ring_theory.graded_algebra.radical:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/GradedAlgebra/Radical.lean
   mathlib4_pr: 4223
   ported: false
