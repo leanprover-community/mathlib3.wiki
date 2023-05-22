@@ -2361,8 +2361,6 @@ algebra.quaternion:
     repo: leanprover-community/mathlib
 algebra.quaternion_basis:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   - color: 06e039
@@ -3137,7 +3135,12 @@ analysis.calculus.dslope:
 analysis.calculus.extend_deriv:
   ported: false
 analysis.calculus.fderiv.add:
+  mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Add.lean
+  mathlib4_pr: 4211
   ported: false
+  source:
+    commit: e3fb84046afd187b710170887195d50bada934ee
+    repo: leanprover-community/mathlib
 analysis.calculus.fderiv.basic:
   comment:
     message: Please do not port without pinging @urkud
@@ -3151,7 +3154,7 @@ analysis.calculus.fderiv.bilinear:
   ported: false
 analysis.calculus.fderiv.comp:
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Comp.lean
-  mathlib4_pr: 4210
+  mathlib4_pr: 4211
   ported: false
   source:
     commit: e3fb84046afd187b710170887195d50bada934ee
@@ -3682,10 +3685,10 @@ analysis.locally_convex.polar:
     repo: leanprover-community/mathlib
 analysis.locally_convex.strong_topology:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/LocallyConvex/StrongTopology.lean
   mathlib4_pr: 4193
   ported: false
@@ -10217,11 +10220,6 @@ data.real.enat_ennreal:
 data.real.ennreal:
   mathlib4_file: Mathlib/Data/Real/ENNReal.lean
   mathlib4_pr: 2388
-  mathlib4_sync_prs:
-  - labels:
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4001
   ported: true
   source:
     commit: ec4b2eeb50364487f80421c0b4c41328a611f30d
@@ -12247,10 +12245,10 @@ linear_algebra.matrix.dot_product:
     repo: leanprover-community/mathlib
 linear_algebra.matrix.dual:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Dual.lean
   mathlib4_pr: 4188
   ported: false
@@ -13029,10 +13027,10 @@ measure_theory.function.special_functions.inner:
   ported: false
 measure_theory.function.special_functions.is_R_or_C:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Function/SpecialFunctions/IsROrC.lean
   mathlib4_pr: 4194
   ported: false
@@ -13127,10 +13125,10 @@ measure_theory.integral.lebesgue:
     repo: leanprover-community/mathlib
 measure_theory.integral.lebesgue_normed_space:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Integral/LebesgueNormedSpace.lean
   mathlib4_pr: 4189
   ported: false
@@ -13145,10 +13143,10 @@ measure_theory.integral.periodic:
   ported: false
 measure_theory.integral.riesz_markov_kakutani:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Integral/RieszMarkovKakutani.lean
   mathlib4_pr: 4195
   ported: false
@@ -13202,10 +13200,10 @@ measure_theory.measure.complex:
   ported: false
 measure_theory.measure.content:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Measure/Content.lean
   mathlib4_pr: 4198
   ported: false
@@ -13253,6 +13251,8 @@ measure_theory.measure.measure_space:
   mathlib4_pr: 3324
   mathlib4_sync_prs:
   - labels:
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 4001
@@ -13293,6 +13293,8 @@ measure_theory.measure.outer_measure:
   mathlib4_pr: 3674
   mathlib4_sync_prs:
   - labels:
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 4001
@@ -15128,6 +15130,8 @@ ring_theory.int.basic:
     repo: leanprover-community/mathlib
 ring_theory.integral_closure:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/IntegralClosure.lean
@@ -16828,11 +16832,6 @@ topology.instances.discrete:
 topology.instances.ennreal:
   mathlib4_file: Mathlib/Topology/Instances/ENNReal.lean
   mathlib4_pr: 2734
-  mathlib4_sync_prs:
-  - labels:
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4001
   ported: true
   source:
     commit: ec4b2eeb50364487f80421c0b4c41328a611f30d
@@ -17166,10 +17165,10 @@ topology.metric_space.shrinking_lemma:
     repo: leanprover-community/mathlib
 topology.metric_space.thickened_indicator:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/MetricSpace/ThickenedIndicator.lean
   mathlib4_pr: 4191
   ported: false
@@ -17611,10 +17610,10 @@ topology.unit_interval:
     repo: leanprover-community/mathlib
 topology.urysohns_bounded:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/UrysohnsBounded.lean
   mathlib4_pr: 4190
   ported: false

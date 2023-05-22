@@ -568,11 +568,11 @@ analysis.calculus.deriv: 'No Please wait for mathlib3#19038
 analysis.calculus.diff_cont_on_cl: 'No'
 analysis.calculus.dslope: 'No'
 analysis.calculus.extend_deriv: 'No'
-analysis.calculus.fderiv.add: 'No'
+analysis.calculus.fderiv.add: No mathlib4#4211 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.basic: Yes mathlib4#4132 e3fb84046afd187b710170887195d50bada934ee
   Please do not port without pinging @urkud
 analysis.calculus.fderiv.bilinear: 'No'
-analysis.calculus.fderiv.comp: No mathlib4#4210 e3fb84046afd187b710170887195d50bada934ee
+analysis.calculus.fderiv.comp: No mathlib4#4211 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.equiv: No mathlib4#4210 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.linear: Yes mathlib4#4177 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.mul: 'No'
