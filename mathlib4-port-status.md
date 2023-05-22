@@ -772,7 +772,7 @@ analysis.normed_space.triv_sq_zero_ext: 'No Please wait for mathlib3#19049
   '
 analysis.normed_space.units: Yes mathlib4#3856 9a59dcb7a2d06bf55da57b9030169219980660cd
 analysis.normed_space.weak_dual: 'No'
-analysis.p_series: 'No'
+analysis.p_series: No mathlib4#4182 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 analysis.quaternion: 'No'
 analysis.schwartz_space: 'No'
 analysis.seminorm: Yes mathlib4#3484 09079525fd01b3dda35e96adaa08d2f943e1648c

@@ -4087,7 +4087,17 @@ analysis.normed_space.units:
 analysis.normed_space.weak_dual:
   ported: false
 analysis.p_series:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/PSeries.lean
+  mathlib4_pr: 4182
   ported: false
+  source:
+    commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
+    repo: leanprover-community/mathlib
 analysis.quaternion:
   ported: false
 analysis.schwartz_space:
@@ -12878,8 +12888,6 @@ measure_theory.constructions.prod.basic:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/MeasureTheory/Constructions/Prod/Basic.lean
   mathlib4_pr: 4168
   ported: false
@@ -13181,8 +13189,6 @@ measure_theory.measure.giry_monad:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/MeasureTheory/Measure/GiryMonad.lean
   mathlib4_pr: 4168
   ported: false
