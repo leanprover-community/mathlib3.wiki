@@ -2360,7 +2360,12 @@ algebra.quandle:
     commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
     repo: leanprover-community/mathlib
 algebra.quaternion:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Quaternion.lean
+  mathlib4_pr: 3776
+  ported: true
+  source:
+    commit: cf7a7252c1989efe5800e0b3cdfeb4228ac6b40e
+    repo: leanprover-community/mathlib
 algebra.quaternion_basis:
   ported: false
 algebra.quotient:
@@ -6664,7 +6669,12 @@ combinatorics.composition:
     commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
     repo: leanprover-community/mathlib
 combinatorics.configuration:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/Configuration.lean
+  mathlib4_pr: 4025
+  ported: true
+  source:
+    commit: d2d8742b0c21426362a9dacebc6005db895ca963
+    repo: leanprover-community/mathlib
 combinatorics.derangements.basic:
   mathlib4_file: Mathlib/Combinatorics/Derangements/Basic.lean
   mathlib4_pr: 2530
@@ -11523,7 +11533,12 @@ group_theory.perm.cycle.basic:
     commit: e8638a0fcaf73e4500469f368ef9494e495099b3
     repo: leanprover-community/mathlib
 group_theory.perm.cycle.concrete:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/Perm/Cycle/Concrete.lean
+  mathlib4_pr: 3472
+  ported: true
+  source:
+    commit: 00638177efd1b2534fc5269363ebf42a7871df9a
+    repo: leanprover-community/mathlib
 group_theory.perm.cycle.type:
   mathlib4_file: Mathlib/GroupTheory/Perm/Cycle/Type.lean
   mathlib4_pr: 3027
@@ -12251,7 +12266,19 @@ linear_algebra.matrix.dot_product:
     commit: 5ac1dab1670014b4c07a82c86a67f3d064a1b3e1
     repo: leanprover-community/mathlib
 linear_algebra.matrix.dual:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/Dual.lean
+  mathlib4_pr: 4188
   ported: false
+  source:
+    commit: 738c19f572805cff525a93aa4ffbdf232df05aa8
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.finite_dimensional:
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/FiniteDimensional.lean
   mathlib4_pr: 3698
@@ -13670,7 +13697,12 @@ number_theory.padics.padic_norm:
     commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
     repo: leanprover-community/mathlib
 number_theory.padics.padic_numbers:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/Padics/PadicNumbers.lean
+  mathlib4_pr: 3095
+  ported: true
+  source:
+    commit: b9b2114f7711fec1c1e055d507f082f8ceb2c3b7
+    repo: leanprover-community/mathlib
 number_theory.padics.padic_val:
   mathlib4_file: Mathlib/NumberTheory/Padics/PadicVal.lean
   mathlib4_pr: 3020
