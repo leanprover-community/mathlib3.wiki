@@ -6568,8 +6568,8 @@ category_theory.whiskering:
     repo: leanprover-community/mathlib
 category_theory.with_terminal:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/WithTerminal.lean
@@ -16541,7 +16541,17 @@ topology.continuous_function.cocompact_map:
     commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
     repo: leanprover-community/mathlib
 topology.continuous_function.compact:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/ContinuousFunction/Compact.lean
+  mathlib4_pr: 4183
   ported: false
+  source:
+    commit: d3af0609f6db8691dffdc3e1fb7feb7da72698f2
+    repo: leanprover-community/mathlib
 topology.continuous_function.ideals:
   ported: false
 topology.continuous_function.locally_constant:
