@@ -423,6 +423,11 @@ algebra.category.Module.projective:
 algebra.category.Module.simple:
   ported: false
 algebra.category.Module.subobject:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Subobject.lean
   mathlib4_pr: 4224
   ported: false
@@ -779,10 +784,10 @@ algebra.dual_number:
     repo: leanprover-community/mathlib
 algebra.dual_quaternion:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/DualQuaternion.lean
   mathlib4_pr: 4225
   ported: false
@@ -15227,7 +15232,17 @@ ring_theory.integrally_closed:
 ring_theory.is_adjoin_root:
   ported: false
 ring_theory.is_tensor_product:
+  labels:
+  - color: c5c5c5
+    name: please-adopt
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/IsTensorProduct.lean
+  mathlib4_pr: 4227
   ported: false
+  source:
+    commit: c4926d76bb9c5a4a62ed2f03d998081786132105
+    repo: leanprover-community/mathlib
 ring_theory.jacobson:
   ported: false
 ring_theory.jacobson_ideal:
