@@ -3057,7 +3057,8 @@ topology.uniform_space.uniform_embedding: Yes mathlib4#2038 195fcd60ff2bfe392543
 topology.unit_interval: Yes mathlib4#2684 f2ce6086713c78a7f880485f7917ea547a215982
 topology.urysohns_bounded: 'No'
 topology.urysohns_lemma: Yes mathlib4#3490 f2ce6086713c78a7f880485f7917ea547a215982
-topology.vector_bundle.basic: 'No please wait for mathlib3#18825 and mathlib3#18826
+topology.vector_bundle.basic: 'No 21 May @hrmacbeth is thinking about a definition
+  that may need to be changed, please wait 1 week
 
   '
 topology.vector_bundle.constructions: 'No'

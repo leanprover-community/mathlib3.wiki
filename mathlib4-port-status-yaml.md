@@ -3187,8 +3187,6 @@ analysis.calculus.fderiv.restrict_scalars:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/RestrictScalars.lean
   mathlib4_pr: 4186
   ported: false
@@ -17580,7 +17578,8 @@ topology.urysohns_lemma:
     repo: leanprover-community/mathlib
 topology.vector_bundle.basic:
   comment:
-    message: 'please wait for mathlib3#18825 and mathlib3#18826
+    message: '21 May @hrmacbeth is thinking about a definition that may need to be
+      changed, please wait 1 week
 
       '
   ported: false
