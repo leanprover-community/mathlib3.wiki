@@ -11969,7 +11969,19 @@ linear_algebra.clifford_algebra.grading:
 linear_algebra.clifford_algebra.star:
   ported: false
 linear_algebra.coevaluation:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/LinearAlgebra/Coevaluation.lean
+  mathlib4_pr: 4219
   ported: false
+  source:
+    commit: d6814c584384ddf2825ff038e868451a7c956f31
+    repo: leanprover-community/mathlib
 linear_algebra.contraction:
   mathlib4_file: Mathlib/LinearAlgebra/Contraction.lean
   mathlib4_pr: 4124
@@ -15500,10 +15512,10 @@ ring_theory.power_basis:
   ported: false
 ring_theory.power_series.basic:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/PowerSeries/Basic.lean
@@ -15514,10 +15526,10 @@ ring_theory.power_series.basic:
     repo: leanprover-community/mathlib
 ring_theory.power_series.well_known:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/PowerSeries/WellKnown.lean
