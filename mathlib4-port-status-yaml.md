@@ -499,7 +499,12 @@ algebra.category.Ring.constructions:
 algebra.category.Ring.filtered_colimits:
   ported: false
 algebra.category.Ring.instances:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Category/Ring/Instances.lean
+  mathlib4_pr: 4185
+  ported: true
+  source:
+    commit: a7c017d750512a352b623b1824d75da5998457d0
+    repo: leanprover-community/mathlib
 algebra.category.Ring.limits:
   labels:
   - color: 006B75
