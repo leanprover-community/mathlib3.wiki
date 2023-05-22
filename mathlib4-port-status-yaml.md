@@ -10262,7 +10262,17 @@ data.real.hyperreal:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 data.real.irrational:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Real/Irrational.lean
+  mathlib4_pr: 4234
   ported: false
+  source:
+    commit: 7e7aaccf9b0182576cabdde36cf1b5ad3585b70d
+    repo: leanprover-community/mathlib
 data.real.nnreal:
   mathlib4_file: Mathlib/Data/Real/NNReal.lean
   mathlib4_pr: 2234
