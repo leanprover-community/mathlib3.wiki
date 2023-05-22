@@ -571,11 +571,11 @@ analysis.calculus.extend_deriv: 'No'
 analysis.calculus.fderiv.add: Yes mathlib4#4211 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.basic: Yes mathlib4#4132 e3fb84046afd187b710170887195d50bada934ee
   Please do not port without pinging @urkud
-analysis.calculus.fderiv.bilinear: No mathlib4#4221 e3fb84046afd187b710170887195d50bada934ee
+analysis.calculus.fderiv.bilinear: No mathlib4#4241 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.comp: Yes mathlib4#4184 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.equiv: Yes mathlib4#4210 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.linear: Yes mathlib4#4177 e3fb84046afd187b710170887195d50bada934ee
-analysis.calculus.fderiv.mul: 'No'
+analysis.calculus.fderiv.mul: No mathlib4#4241 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.prod: Yes mathlib4#4208 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.restrict_scalars: Yes mathlib4#4186 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv_analytic: 'No'

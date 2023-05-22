@@ -3188,12 +3188,8 @@ analysis.calculus.fderiv.bilinear:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Bilinear.lean
-  mathlib4_pr: 4221
+  mathlib4_pr: 4241
   ported: false
   source:
     commit: e3fb84046afd187b710170887195d50bada934ee
@@ -3220,7 +3216,15 @@ analysis.calculus.fderiv.linear:
     commit: e3fb84046afd187b710170887195d50bada934ee
     repo: leanprover-community/mathlib
 analysis.calculus.fderiv.mul:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Mul.lean
+  mathlib4_pr: 4241
   ported: false
+  source:
+    commit: e3fb84046afd187b710170887195d50bada934ee
+    repo: leanprover-community/mathlib
 analysis.calculus.fderiv.prod:
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Prod.lean
   mathlib4_pr: 4208
