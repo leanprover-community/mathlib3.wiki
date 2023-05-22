@@ -3218,17 +3218,7 @@ analysis.calculus.fderiv.prod:
     commit: e3fb84046afd187b710170887195d50bada934ee
     repo: leanprover-community/mathlib
 analysis.calculus.fderiv.restrict_scalars:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/RestrictScalars.lean
-  mathlib4_pr: 4186
   ported: false
-  source:
-    commit: e3fb84046afd187b710170887195d50bada934ee
-    repo: leanprover-community/mathlib
 analysis.calculus.fderiv_analytic:
   ported: false
 analysis.calculus.fderiv_measurable:
@@ -12303,17 +12293,7 @@ linear_algebra.matrix.dot_product:
     commit: 5ac1dab1670014b4c07a82c86a67f3d064a1b3e1
     repo: leanprover-community/mathlib
 linear_algebra.matrix.dual:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/LinearAlgebra/Matrix/Dual.lean
-  mathlib4_pr: 4188
   ported: false
-  source:
-    commit: 738c19f572805cff525a93aa4ffbdf232df05aa8
-    repo: leanprover-community/mathlib
 linear_algebra.matrix.finite_dimensional:
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/FiniteDimensional.lean
   mathlib4_pr: 3698
@@ -14449,17 +14429,7 @@ order.initial_seg:
     commit: 730c6d4cab72b9d84fcfb9e95e8796e9cd8f40ba
     repo: leanprover-community/mathlib
 order.interval:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Order/Interval.lean
-  mathlib4_pr: 3360
   ported: false
-  source:
-    commit: 6623e6af705e97002a9054c1c05a980180276fc1
-    repo: leanprover-community/mathlib
 order.iterate:
   mathlib4_file: Mathlib/Order/Iterate.lean
   mathlib4_pr: 648
@@ -17265,7 +17235,17 @@ topology.metric_space.metrizable:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 topology.metric_space.metrizable_uniformity:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/MetricSpace/MetrizableUniformity.lean
+  mathlib4_pr: 4229
   ported: false
+  source:
+    commit: 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
+    repo: leanprover-community/mathlib
 topology.metric_space.partition_of_unity:
   mathlib4_file: Mathlib/Topology/MetricSpace/PartitionOfUnity.lean
   mathlib4_pr: 3883
@@ -17511,17 +17491,7 @@ topology.sheaves.presheaf_of_functions:
     commit: 6c31dd6563a3745bf8e0b80bdd077167583ebb8f
     repo: leanprover-community/mathlib
 topology.sheaves.punit:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Topology/Sheaves/PUnit.lean
-  mathlib4_pr: 4173
   ported: false
-  source:
-    commit: d39590fc8728fbf6743249802486f8c91ffe07bc
-    repo: leanprover-community/mathlib
 topology.sheaves.sheaf:
   mathlib4_file: Mathlib/Topology/Sheaves/Sheaf.lean
   mathlib4_pr: 4088
@@ -17733,17 +17703,7 @@ topology.unit_interval:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 topology.urysohns_bounded:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Topology/UrysohnsBounded.lean
-  mathlib4_pr: 4190
   ported: false
-  source:
-    commit: af683b11d1bd89d1e85a03bf1eb5519379aabdc9
-    repo: leanprover-community/mathlib
 topology.urysohns_lemma:
   mathlib4_file: Mathlib/Topology/UrysohnsLemma.lean
   mathlib4_pr: 3490

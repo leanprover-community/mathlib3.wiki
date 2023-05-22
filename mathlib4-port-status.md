@@ -577,7 +577,7 @@ analysis.calculus.fderiv.equiv: No mathlib4#4210 e3fb84046afd187b710170887195d50
 analysis.calculus.fderiv.linear: Yes mathlib4#4177 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.mul: 'No'
 analysis.calculus.fderiv.prod: No mathlib4#4221 e3fb84046afd187b710170887195d50bada934ee
-analysis.calculus.fderiv.restrict_scalars: No mathlib4#4186 e3fb84046afd187b710170887195d50bada934ee
+analysis.calculus.fderiv.restrict_scalars: 'No'
 analysis.calculus.fderiv_analytic: 'No'
 analysis.calculus.fderiv_measurable: 'No'
 analysis.calculus.fderiv_symmetric: 'No'
@@ -2094,7 +2094,7 @@ linear_algebra.matrix.circulant: Yes mathlib4#3465 3e068ece210655b7b9a9477c3aff3
 linear_algebra.matrix.determinant: Yes mathlib4#3540 c3019c79074b0619edb4b27553a91b2e82242395
 linear_algebra.matrix.diagonal: Yes mathlib4#3695 b1c23399f01266afe392a0d8f71f599a0dad4f7b
 linear_algebra.matrix.dot_product: Yes mathlib4#3311 5ac1dab1670014b4c07a82c86a67f3d064a1b3e1
-linear_algebra.matrix.dual: No mathlib4#4188 738c19f572805cff525a93aa4ffbdf232df05aa8
+linear_algebra.matrix.dual: 'No'
 linear_algebra.matrix.finite_dimensional: Yes mathlib4#3698 b1c23399f01266afe392a0d8f71f599a0dad4f7b
 linear_algebra.matrix.general_linear_group: 'No'
 linear_algebra.matrix.hermitian: 'No'
@@ -2492,7 +2492,7 @@ order.hom.order: Yes mathlib4#1152 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 order.hom.set: Yes mathlib4#1059 198161d833f2c01498c39c266b0b3dbe2c7a8c07
 order.ideal: Yes mathlib4#1985 59694bd07f0a39c5beccba34bd9f413a160782bf
 order.initial_seg: Yes mathlib4#1012 730c6d4cab72b9d84fcfb9e95e8796e9cd8f40ba
-order.interval: No mathlib4#3360 6623e6af705e97002a9054c1c05a980180276fc1
+order.interval: 'No'
 order.iterate: Yes mathlib4#648 2258b40dacd2942571c8ce136215350c702dc78f
 order.jordan_holder: Yes mathlib4#2578 91288e351d51b3f0748f0a38faa7613fb0ae2ada
 order.lattice: Yes mathlib4#642 e4bc74cbaf429d706cb9140902f7ca6c431e75a4
@@ -2982,7 +2982,7 @@ topology.metric_space.kuratowski: 'No'
 topology.metric_space.lipschitz: Yes mathlib4#2634 f2ce6086713c78a7f880485f7917ea547a215982
 topology.metric_space.metric_separated: Yes mathlib4#2608 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
 topology.metric_space.metrizable: Yes mathlib4#4181 f2ce6086713c78a7f880485f7917ea547a215982
-topology.metric_space.metrizable_uniformity: 'No'
+topology.metric_space.metrizable_uniformity: No mathlib4#4229 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
 topology.metric_space.partition_of_unity: Yes mathlib4#3883 f2ce6086713c78a7f880485f7917ea547a215982
 topology.metric_space.pi_nat: Yes mathlib4#3344 49b7f94aab3a3bdca1f9f34c5d818afb253b3993
 topology.metric_space.polish: Yes mathlib4#3357 bcfa726826abd57587355b4b5b7e78ad6527b7e4
@@ -3020,7 +3020,7 @@ topology.sheaves.locally_surjective: 'No'
 topology.sheaves.operations: 'No'
 topology.sheaves.presheaf: Yes mathlib4#3828 8a318021995877a44630c898d0b2bc376fceef3b
 topology.sheaves.presheaf_of_functions: Yes mathlib4#4092 6c31dd6563a3745bf8e0b80bdd077167583ebb8f
-topology.sheaves.punit: No mathlib4#4173 d39590fc8728fbf6743249802486f8c91ffe07bc
+topology.sheaves.punit: 'No'
 topology.sheaves.sheaf: Yes mathlib4#4088 70fd9563a21e7b963887c9360bd29b2393e6225a
 topology.sheaves.sheaf_condition.equalizer_products: 'No'
 topology.sheaves.sheaf_condition.opens_le_cover: 'No'
@@ -3058,7 +3058,7 @@ topology.uniform_space.uniform_convergence: Yes mathlib4#2051 2705404e701abc6b31
 topology.uniform_space.uniform_convergence_topology: Yes mathlib4#2159 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 topology.uniform_space.uniform_embedding: Yes mathlib4#2038 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
 topology.unit_interval: Yes mathlib4#2684 f2ce6086713c78a7f880485f7917ea547a215982
-topology.urysohns_bounded: No mathlib4#4190 af683b11d1bd89d1e85a03bf1eb5519379aabdc9
+topology.urysohns_bounded: 'No'
 topology.urysohns_lemma: Yes mathlib4#3490 f2ce6086713c78a7f880485f7917ea547a215982
 topology.vector_bundle.basic: 'No mathlib4#4207 d2d964c64f8ddcccd6704a731c41f95d13e72f5c
   21 May @hrmacbeth is thinking about a definition that may need to be changed, please
