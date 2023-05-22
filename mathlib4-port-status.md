@@ -299,7 +299,7 @@ algebra.module.big_operators: Yes mathlib4#1665 509de852e1de55e1efa8eacfa11df082
 algebra.module.bimodule: Yes mathlib4#4077 58cef51f7a819e7227224461e392dee423302f2d
 algebra.module.dedekind_domain: 'No'
 algebra.module.equiv: Yes mathlib4#1732 ea94d7cd54ad9ca6b7710032868abb7c6a104c9c
-algebra.module.graded_module: 'No'
+algebra.module.graded_module: No mathlib4#4228 59cdeb0da2480abbc235b7e611ccd9a7e5603d7c
 algebra.module.hom: Yes mathlib4#1417 134625f523e737f650a6ea7f0c82a6177e45e622
 algebra.module.injective: Yes mathlib4#3873 f8d8465c3c392a93b9ed226956e26dee00975946
 algebra.module.linear_map: Yes mathlib4#1587 cc8e88c7c8c7bc80f91f84d11adb584bf9bd658f

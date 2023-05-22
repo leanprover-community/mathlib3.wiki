@@ -1591,7 +1591,17 @@ algebra.module.equiv:
     commit: ea94d7cd54ad9ca6b7710032868abb7c6a104c9c
     repo: leanprover-community/mathlib
 algebra.module.graded_module:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Module/GradedModule.lean
+  mathlib4_pr: 4228
   ported: false
+  source:
+    commit: 59cdeb0da2480abbc235b7e611ccd9a7e5603d7c
+    repo: leanprover-community/mathlib
 algebra.module.hom:
   mathlib4_file: Mathlib/Algebra/Module/Hom.lean
   mathlib4_pr: 1417
@@ -15118,8 +15128,8 @@ ring_theory.graded_algebra.homogeneous_localization:
     repo: leanprover-community/mathlib
 ring_theory.graded_algebra.radical:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/GradedAlgebra/Radical.lean
