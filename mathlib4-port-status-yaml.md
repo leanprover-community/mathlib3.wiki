@@ -13068,8 +13068,6 @@ measure_theory.function.special_functions.is_R_or_C:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/SpecialFunctions/IsROrC.lean
   mathlib4_pr: 4194
   ported: false
@@ -13188,8 +13186,6 @@ measure_theory.integral.riesz_markov_kakutani:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Integral/RieszMarkovKakutani.lean
   mathlib4_pr: 4195
   ported: false
