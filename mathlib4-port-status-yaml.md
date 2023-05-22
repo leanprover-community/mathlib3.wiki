@@ -6955,6 +6955,8 @@ combinatorics.simple_graph.regularity.equitabilise:
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.regularity.increment:
   ported: false
+combinatorics.simple_graph.regularity.lemma:
+  ported: false
 combinatorics.simple_graph.regularity.uniform:
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean
   mathlib4_pr: 2547
@@ -12887,10 +12889,12 @@ measure_theory.covering.one_dim:
   ported: false
 measure_theory.covering.vitali:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Covering/Vitali.lean
   mathlib4_pr: 4178
   ported: false

@@ -1239,6 +1239,7 @@ combinatorics.simple_graph.regularity.chunk: 'No'
 combinatorics.simple_graph.regularity.energy: Yes mathlib4#2575 f7707875544ef1f81b32cb68c79e0e24e45a0e76
 combinatorics.simple_graph.regularity.equitabilise: Yes mathlib4#2087 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 combinatorics.simple_graph.regularity.increment: 'No'
+combinatorics.simple_graph.regularity.lemma: 'No'
 combinatorics.simple_graph.regularity.uniform: Yes mathlib4#2547 32b08ef840dd25ca2e47e035c5da03ce16d2dc3c
 combinatorics.simple_graph.strongly_regular: Yes mathlib4#2476 2b35fc7bea4640cb75e477e83f32fbd538920822
 combinatorics.simple_graph.subgraph: Yes mathlib4#2495 c6ef6387ede9983aee397d442974e61f89dfd87b
