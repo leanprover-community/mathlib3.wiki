@@ -351,10 +351,10 @@ algebra.category.Group.zero:
     repo: leanprover-community/mathlib
 algebra.category.GroupWithZero:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/GroupWithZeroCat.lean
   mathlib4_pr: 3962
   ported: false
