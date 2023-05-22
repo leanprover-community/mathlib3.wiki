@@ -2234,7 +2234,7 @@ measure_theory.function.simple_func_dense_lp: 'No'
 measure_theory.function.special_functions.arctan: 'No'
 measure_theory.function.special_functions.basic: Yes mathlib4#4175 83a66c8775fa14ee5180c85cab98e970956401ad
 measure_theory.function.special_functions.inner: 'No'
-measure_theory.function.special_functions.is_R_or_C: 'No'
+measure_theory.function.special_functions.is_R_or_C: No mathlib4#4194 83a66c8775fa14ee5180c85cab98e970956401ad
 measure_theory.function.strongly_measurable.basic: 'No'
 measure_theory.function.strongly_measurable.inner: 'No'
 measure_theory.function.strongly_measurable.lp: 'No'
@@ -2266,7 +2266,7 @@ measure_theory.integral.lebesgue_normed_space: No mathlib4#4189 bf6a01357ff5684b
 measure_theory.integral.mean_inequalities: 'No'
 measure_theory.integral.peak_function: 'No'
 measure_theory.integral.periodic: 'No'
-measure_theory.integral.riesz_markov_kakutani: 'No'
+measure_theory.integral.riesz_markov_kakutani: No mathlib4#4195 b2ff9a3d7a15fd5b0f060b135421d6a89a999c2f
 measure_theory.integral.set_integral: 'No'
 measure_theory.integral.set_to_l1: 'No'
 measure_theory.integral.torus_integral: 'No'

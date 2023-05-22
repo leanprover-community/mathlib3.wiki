@@ -3683,8 +3683,6 @@ analysis.locally_convex.strong_topology:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/LocallyConvex/StrongTopology.lean
   mathlib4_pr: 4193
   ported: false
@@ -13065,7 +13063,19 @@ measure_theory.function.special_functions.basic:
 measure_theory.function.special_functions.inner:
   ported: false
 measure_theory.function.special_functions.is_R_or_C:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/MeasureTheory/Function/SpecialFunctions/IsROrC.lean
+  mathlib4_pr: 4194
   ported: false
+  source:
+    commit: 83a66c8775fa14ee5180c85cab98e970956401ad
+    repo: leanprover-community/mathlib
 measure_theory.function.strongly_measurable.basic:
   ported: false
 measure_theory.function.strongly_measurable.inner:
@@ -13173,7 +13183,19 @@ measure_theory.integral.peak_function:
 measure_theory.integral.periodic:
   ported: false
 measure_theory.integral.riesz_markov_kakutani:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/MeasureTheory/Integral/RieszMarkovKakutani.lean
+  mathlib4_pr: 4195
   ported: false
+  source:
+    commit: b2ff9a3d7a15fd5b0f060b135421d6a89a999c2f
+    repo: leanprover-community/mathlib
 measure_theory.integral.set_integral:
   ported: false
 measure_theory.integral.set_to_l1:
@@ -15189,8 +15211,6 @@ ring_theory.localization.cardinality:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/Localization/Cardinality.lean
   mathlib4_pr: 4192
   ported: false
