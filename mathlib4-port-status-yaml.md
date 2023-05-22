@@ -11054,7 +11054,17 @@ field_theory.krull_topology:
 field_theory.laurent:
   ported: false
 field_theory.minpoly.basic:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/FieldTheory/Minpoly/Basic.lean
+  mathlib4_pr: 4216
   ported: false
+  source:
+    commit: df0098f0db291900600f32070f6abb3e178be2ba
+    repo: leanprover-community/mathlib
 field_theory.minpoly.field:
   ported: false
 field_theory.minpoly.is_integrally_closed:
@@ -11922,10 +11932,10 @@ linear_algebra.basis.bilinear:
     repo: leanprover-community/mathlib
 linear_algebra.bilinear_form:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/BilinearForm.lean
   mathlib4_pr: 4202
   ported: false
@@ -13630,10 +13640,10 @@ number_theory.legendre_symbol.quadratic_reciprocity:
   ported: false
 number_theory.legendre_symbol.zmod_char:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/ZmodChar.lean
   mathlib4_pr: 4205
   ported: false
@@ -15134,12 +15144,12 @@ ring_theory.int.basic:
     repo: leanprover-community/mathlib
 ring_theory.integral_closure:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/IntegralClosure.lean
-  mathlib4_pr: 4196
+  mathlib4_pr: 4216
   ported: false
   source:
     commit: 641b6a82006416ec431b2987b354af9311fed4f2
@@ -15510,7 +15520,19 @@ ring_theory.power_series.basic:
     commit: 2d5739b61641ee4e7e53eca5688a08f66f2e6a60
     repo: leanprover-community/mathlib
 ring_theory.power_series.well_known:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/PowerSeries/WellKnown.lean
+  mathlib4_pr: 4215
   ported: false
+  source:
+    commit: 8199f6717c150a7fe91c4534175f4cf99725978f
+    repo: leanprover-community/mathlib
 ring_theory.prime:
   mathlib4_file: Mathlib/RingTheory/Prime.lean
   mathlib4_pr: 1646
@@ -17396,7 +17418,7 @@ topology.sheaves.punit:
     name: mathlib-port
   - color: 06e039
     name: ready-to-merge
-  mathlib4_file: Mathlib/Topology/Sheaves/Punit.lean
+  mathlib4_file: Mathlib/Topology/Sheaves/PUnit.lean
   mathlib4_pr: 4173
   ported: false
   source:

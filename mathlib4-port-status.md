@@ -1857,7 +1857,7 @@ field_theory.is_alg_closed.basic: 'No'
 field_theory.is_alg_closed.classification: 'No'
 field_theory.krull_topology: 'No'
 field_theory.laurent: 'No'
-field_theory.minpoly.basic: 'No'
+field_theory.minpoly.basic: No mathlib4#4216 df0098f0db291900600f32070f6abb3e178be2ba
 field_theory.minpoly.field: 'No'
 field_theory.minpoly.is_integrally_closed: 'No'
 field_theory.mv_polynomial: Yes mathlib4#3372 039a089d2a4b93c761b234f3e5f5aeb752bac60f
@@ -2647,7 +2647,7 @@ ring_theory.ideal.prod: Yes mathlib4#2877 052f6013363326d50cb99c6939814a4b8eb7b3
 ring_theory.ideal.quotient: Yes mathlib4#2412 949dc57e616a621462062668c9f39e4e17b64b69
 ring_theory.ideal.quotient_operations: Yes mathlib4#2757 d3acee0d776b15ffb8318f327325ff343cc8bdcc
 ring_theory.int.basic: Yes mathlib4#3014 e655e4ea5c6d02854696f97494997ba4c31be802
-ring_theory.integral_closure: No mathlib4#4196 641b6a82006416ec431b2987b354af9311fed4f2
+ring_theory.integral_closure: No mathlib4#4216 641b6a82006416ec431b2987b354af9311fed4f2
 ring_theory.integral_domain: 'No'
 ring_theory.integrally_closed: 'No'
 ring_theory.is_adjoin_root: 'No'
@@ -2715,7 +2715,7 @@ ring_theory.polynomial.vieta: Yes mathlib4#3137 f694c7dead66f5d4c80f446c796a5aad
 ring_theory.polynomial_algebra: Yes mathlib4#4106 565eb991e264d0db702722b4bde52ee5173c9950
 ring_theory.power_basis: 'No'
 ring_theory.power_series.basic: No mathlib4#4167 2d5739b61641ee4e7e53eca5688a08f66f2e6a60
-ring_theory.power_series.well_known: 'No'
+ring_theory.power_series.well_known: No mathlib4#4215 8199f6717c150a7fe91c4534175f4cf99725978f
 ring_theory.prime: Yes mathlib4#1646 008205aa645b3f194c1da47025c5f110c8406eab
 ring_theory.principal_ideal_domain: Yes mathlib4#3012 6010cf523816335f7bae7f8584cb2edaace73940
 ring_theory.quotient_nilpotent: Yes mathlib4#3293 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
