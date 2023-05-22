@@ -12271,8 +12271,6 @@ linear_algebra.matrix.dual:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Dual.lean
   mathlib4_pr: 4188
   ported: false
@@ -13145,7 +13143,19 @@ measure_theory.integral.lebesgue:
     commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
     repo: leanprover-community/mathlib
 measure_theory.integral.lebesgue_normed_space:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/MeasureTheory/Integral/LebesgueNormedSpace.lean
+  mathlib4_pr: 4189
   ported: false
+  source:
+    commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+    repo: leanprover-community/mathlib
 measure_theory.integral.mean_inequalities:
   ported: false
 measure_theory.integral.peak_function:

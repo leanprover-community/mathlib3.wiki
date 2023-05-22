@@ -2262,7 +2262,7 @@ measure_theory.integral.interval_average: 'No'
 measure_theory.integral.interval_integral: 'No'
 measure_theory.integral.layercake: 'No'
 measure_theory.integral.lebesgue: Yes mathlib4#4058 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
-measure_theory.integral.lebesgue_normed_space: 'No'
+measure_theory.integral.lebesgue_normed_space: No mathlib4#4189 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.integral.mean_inequalities: 'No'
 measure_theory.integral.peak_function: 'No'
 measure_theory.integral.periodic: 'No'
