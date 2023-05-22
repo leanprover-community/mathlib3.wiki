@@ -3189,10 +3189,10 @@ analysis.calculus.fderiv.comp:
     repo: leanprover-community/mathlib
 analysis.calculus.fderiv.equiv:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Equiv.lean
   mathlib4_pr: 4210
   ported: false
@@ -11978,7 +11978,19 @@ linear_algebra.bilinear_form:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
 linear_algebra.bilinear_form.tensor_product:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/LinearAlgebra/BilinearForm/TensorProduct.lean
+  mathlib4_pr: 4233
   ported: false
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 linear_algebra.bilinear_map:
   mathlib4_file: Mathlib/LinearAlgebra/BilinearMap.lean
   mathlib4_pr: 2434
@@ -13178,14 +13190,9 @@ measure_theory.integral.lebesgue:
     commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
     repo: leanprover-community/mathlib
 measure_theory.integral.lebesgue_normed_space:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Integral/LebesgueNormedSpace.lean
   mathlib4_pr: 4189
-  ported: false
+  ported: true
   source:
     commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
     repo: leanprover-community/mathlib
@@ -14877,18 +14884,9 @@ ring_theory.algebra_tower:
     commit: 94825b2b0b982306be14d891c4f063a1eca4f370
     repo: leanprover-community/mathlib
 ring_theory.algebraic:
-  labels:
-  - color: cc317c
-    name: help-wanted
-  - color: e899cd
-    name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Algebraic.lean
-  mathlib4_pr: 4231
-  ported: false
+  mathlib4_pr: 4217
+  ported: true
   source:
     commit: 2196ab363eb097c008d4497125e0dde23fb36db2
     repo: leanprover-community/mathlib
@@ -15273,8 +15271,6 @@ ring_theory.localization.integral:
     name: help-wanted
   - color: e899cd
     name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Localization/Integral.lean
@@ -15551,14 +15547,9 @@ ring_theory.power_series.basic:
     commit: 2d5739b61641ee4e7e53eca5688a08f66f2e6a60
     repo: leanprover-community/mathlib
 ring_theory.power_series.well_known:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/PowerSeries/WellKnown.lean
   mathlib4_pr: 4215
-  ported: false
+  ported: true
   source:
     commit: 8199f6717c150a7fe91c4534175f4cf99725978f
     repo: leanprover-community/mathlib

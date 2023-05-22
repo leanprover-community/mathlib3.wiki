@@ -2034,7 +2034,7 @@ linear_algebra.basic: Yes mathlib4#1979 9d684a893c52e1d6692a504a118bfccbae04feeb
 linear_algebra.basis: Yes mathlib4#2435 04cdee31e196e30f507e8e9eb2d06e02c9ff6310
 linear_algebra.basis.bilinear: Yes mathlib4#2546 87c54600fe3cdc7d32ff5b50873ac724d86aef8d
 linear_algebra.bilinear_form: Yes mathlib4#4202 f0c8bf9245297a541f468be517f1bde6195105e9
-linear_algebra.bilinear_form.tensor_product: 'No'
+linear_algebra.bilinear_form.tensor_product: No mathlib4#4233 f0c8bf9245297a541f468be517f1bde6195105e9
 linear_algebra.bilinear_map: Yes mathlib4#2434 87c54600fe3cdc7d32ff5b50873ac724d86aef8d
 linear_algebra.charpoly.basic: 'No'
 linear_algebra.charpoly.to_matrix: 'No'
@@ -2264,7 +2264,7 @@ measure_theory.integral.interval_average: 'No'
 measure_theory.integral.interval_integral: 'No'
 measure_theory.integral.layercake: 'No'
 measure_theory.integral.lebesgue: Yes mathlib4#4058 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
-measure_theory.integral.lebesgue_normed_space: No mathlib4#4189 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+measure_theory.integral.lebesgue_normed_space: Yes mathlib4#4189 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.integral.mean_inequalities: 'No'
 measure_theory.integral.peak_function: 'No'
 measure_theory.integral.periodic: 'No'
@@ -2588,7 +2588,7 @@ ring_theory.adjoin.power_basis: 'No'
 ring_theory.adjoin.tower: Yes mathlib4#3210 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.adjoin_root: 'No'
 ring_theory.algebra_tower: Yes mathlib4#2586 94825b2b0b982306be14d891c4f063a1eca4f370
-ring_theory.algebraic: No mathlib4#4231 2196ab363eb097c008d4497125e0dde23fb36db2
+ring_theory.algebraic: Yes mathlib4#4217 2196ab363eb097c008d4497125e0dde23fb36db2
 ring_theory.algebraic_independent: 'No'
 ring_theory.artinian: Yes mathlib4#4104 210657c4ea4a4a7b234392f70a3a2a83346dfa90
 ring_theory.bezout: 'No'
@@ -2715,7 +2715,7 @@ ring_theory.polynomial.vieta: Yes mathlib4#3137 f694c7dead66f5d4c80f446c796a5aad
 ring_theory.polynomial_algebra: Yes mathlib4#4106 565eb991e264d0db702722b4bde52ee5173c9950
 ring_theory.power_basis: 'No'
 ring_theory.power_series.basic: Yes mathlib4#4167 2d5739b61641ee4e7e53eca5688a08f66f2e6a60
-ring_theory.power_series.well_known: No mathlib4#4215 8199f6717c150a7fe91c4534175f4cf99725978f
+ring_theory.power_series.well_known: Yes mathlib4#4215 8199f6717c150a7fe91c4534175f4cf99725978f
 ring_theory.prime: Yes mathlib4#1646 008205aa645b3f194c1da47025c5f110c8406eab
 ring_theory.principal_ideal_domain: Yes mathlib4#3012 6010cf523816335f7bae7f8584cb2edaace73940
 ring_theory.quotient_nilpotent: Yes mathlib4#3293 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
