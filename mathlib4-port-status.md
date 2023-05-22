@@ -621,7 +621,7 @@ analysis.complex.upper_half_plane.metric: 'No'
 analysis.complex.upper_half_plane.topology: 'No'
 analysis.constant_speed: 'No'
 analysis.convex.basic: Yes mathlib4#3061 9003f28797c0664a49e4179487267c494477d853
-analysis.convex.between: 'No'
+analysis.convex.between: Yes mathlib4#3790 f0c8bf9245297a541f468be517f1bde6195105e9
 analysis.convex.body: Yes mathlib4#3431 858a10cf68fd6c06872950fc58c4dcc68d465591
 analysis.convex.caratheodory: Yes mathlib4#3639 e6fab1dc073396d45da082c644642c4f8bff2264
 analysis.convex.combination: Yes mathlib4#3598 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
@@ -2048,7 +2048,7 @@ linear_algebra.clifford_algebra.fold: 'No'
 linear_algebra.clifford_algebra.grading: 'No'
 linear_algebra.clifford_algebra.star: 'No'
 linear_algebra.coevaluation: 'No'
-linear_algebra.contraction: 'No'
+linear_algebra.contraction: Yes mathlib4#4124 657df4339ae6ceada048c8a2980fb10e393143ec
 linear_algebra.cross_product: Yes mathlib4#3736 91288e351d51b3f0748f0a38faa7613fb0ae2ada
 linear_algebra.determinant: Yes mathlib4#3694 b1c23399f01266afe392a0d8f71f599a0dad4f7b
 linear_algebra.dfinsupp: Yes mathlib4#2550 a148d797a1094ab554ad4183a4ad6f130358ef64
@@ -2662,7 +2662,7 @@ ring_theory.localization.at_prime: Yes mathlib4#4086 b86c528d08a52a1fdb50d999232
 ring_theory.localization.away.adjoin_root: 'No'
 ring_theory.localization.away.basic: Yes mathlib4#4139 a7c017d750512a352b623b1824d75da5998457d0
 ring_theory.localization.basic: Yes mathlib4#2741 b69c9a770ecf37eb21f7b8cf4fa00de3b62694ec
-ring_theory.localization.cardinality: 'No'
+ring_theory.localization.cardinality: Yes mathlib4#4192 3b09a2601bb7690643936643e99bba0fedfbf6ed
 ring_theory.localization.fraction_ring: Yes mathlib4#2763 831c494092374cfe9f50591ed0ac81a25efc5b86
 ring_theory.localization.ideal: Yes mathlib4#3452 e7f0ddbf65bd7181a85edb74b64bdc35ba4bdc74
 ring_theory.localization.integer: Yes mathlib4#2875 9556784a5b84697562e9c6acb40500d4a82e675a
@@ -3008,7 +3008,7 @@ topology.semicontinuous: Yes mathlib4#2856 f2ce6086713c78a7f880485f7917ea547a215
 topology.separation: Yes mathlib4#1940 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
 topology.sequences: Yes mathlib4#2604 f2ce6086713c78a7f880485f7917ea547a215982
 topology.sets.closeds: Yes mathlib4#2216 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
-topology.sets.compacts: Yes mathlib4#2265 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+topology.sets.compacts: Yes mathlib4#2265 8c1b484d6a214e059531e22f1be9898ed6c1fd47
 topology.sets.opens: Yes mathlib4#2118 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.sets.order: Yes mathlib4#2232 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.sheaves.abelian: Yes mathlib4#3949 ac3ae212f394f508df43e37aa093722fa9b65d31

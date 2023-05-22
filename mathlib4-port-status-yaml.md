@@ -3333,7 +3333,12 @@ analysis.convex.basic:
     commit: 9003f28797c0664a49e4179487267c494477d853
     repo: leanprover-community/mathlib
 analysis.convex.between:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Convex/Between.lean
+  mathlib4_pr: 3790
+  ported: true
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 analysis.convex.body:
   mathlib4_file: Mathlib/Analysis/Convex/Body.lean
   mathlib4_pr: 3431
@@ -11966,7 +11971,12 @@ linear_algebra.clifford_algebra.star:
 linear_algebra.coevaluation:
   ported: false
 linear_algebra.contraction:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Contraction.lean
+  mathlib4_pr: 4124
+  ported: true
+  source:
+    commit: 657df4339ae6ceada048c8a2980fb10e393143ec
+    repo: leanprover-community/mathlib
 linear_algebra.cross_product:
   mathlib4_file: Mathlib/LinearAlgebra/CrossProduct.lean
   mathlib4_pr: 3736
@@ -15199,7 +15209,12 @@ ring_theory.localization.basic:
     commit: b69c9a770ecf37eb21f7b8cf4fa00de3b62694ec
     repo: leanprover-community/mathlib
 ring_theory.localization.cardinality:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Localization/Cardinality.lean
+  mathlib4_pr: 4192
+  ported: true
+  source:
+    commit: 3b09a2601bb7690643936643e99bba0fedfbf6ed
+    repo: leanprover-community/mathlib
 ring_theory.localization.fraction_ring:
   mathlib4_file: Mathlib/RingTheory/Localization/FractionRing.lean
   mathlib4_pr: 2763
@@ -17327,7 +17342,7 @@ topology.sets.compacts:
   mathlib4_pr: 2265
   ported: true
   source:
-    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    commit: 8c1b484d6a214e059531e22f1be9898ed6c1fd47
     repo: leanprover-community/mathlib
 topology.sets.opens:
   mathlib4_file: Mathlib/Topology/Sets/Opens.lean
