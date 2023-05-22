@@ -568,7 +568,7 @@ analysis.calculus.deriv: 'No Please wait for mathlib3#19038
 analysis.calculus.diff_cont_on_cl: 'No'
 analysis.calculus.dslope: 'No'
 analysis.calculus.extend_deriv: 'No'
-analysis.calculus.fderiv.add: No mathlib4#4211 e3fb84046afd187b710170887195d50bada934ee
+analysis.calculus.fderiv.add: Yes mathlib4#4211 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.basic: Yes mathlib4#4132 e3fb84046afd187b710170887195d50bada934ee
   Please do not port without pinging @urkud
 analysis.calculus.fderiv.bilinear: No mathlib4#4221 e3fb84046afd187b710170887195d50bada934ee
@@ -576,7 +576,7 @@ analysis.calculus.fderiv.comp: Yes mathlib4#4184 e3fb84046afd187b710170887195d50
 analysis.calculus.fderiv.equiv: No mathlib4#4210 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.linear: Yes mathlib4#4177 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.mul: 'No'
-analysis.calculus.fderiv.prod: No mathlib4#4221 e3fb84046afd187b710170887195d50bada934ee
+analysis.calculus.fderiv.prod: Yes mathlib4#4208 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.restrict_scalars: Yes mathlib4#4186 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv_analytic: 'No'
 analysis.calculus.fderiv_measurable: 'No'
@@ -1857,7 +1857,7 @@ field_theory.is_alg_closed.basic: 'No'
 field_theory.is_alg_closed.classification: 'No'
 field_theory.krull_topology: 'No'
 field_theory.laurent: 'No'
-field_theory.minpoly.basic: No mathlib4#4216 df0098f0db291900600f32070f6abb3e178be2ba
+field_theory.minpoly.basic: Yes mathlib4#4216 df0098f0db291900600f32070f6abb3e178be2ba
 field_theory.minpoly.field: No mathlib4#4232 cbdf7b565832144d024caa5a550117c6df0204a5
 field_theory.minpoly.is_integrally_closed: 'No'
 field_theory.mv_polynomial: Yes mathlib4#3372 039a089d2a4b93c761b234f3e5f5aeb752bac60f
@@ -2236,7 +2236,7 @@ measure_theory.function.simple_func_dense_lp: 'No'
 measure_theory.function.special_functions.arctan: 'No'
 measure_theory.function.special_functions.basic: Yes mathlib4#4175 83a66c8775fa14ee5180c85cab98e970956401ad
 measure_theory.function.special_functions.inner: 'No'
-measure_theory.function.special_functions.is_R_or_C: No mathlib4#4194 83a66c8775fa14ee5180c85cab98e970956401ad
+measure_theory.function.special_functions.is_R_or_C: Yes mathlib4#4194 83a66c8775fa14ee5180c85cab98e970956401ad
 measure_theory.function.strongly_measurable.basic: No mathlib4#4226 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.function.strongly_measurable.inner: 'No'
 measure_theory.function.strongly_measurable.lp: 'No'
@@ -3065,6 +3065,6 @@ topology.vector_bundle.basic: 'Yes mathlib4#4187 d2d964c64f8ddcccd6704a731c41f95
   wait 1 week
 
   '
-topology.vector_bundle.constructions: No mathlib4#4207 be2c24f56783935652cefffb4bfca7e4b25d167e
+topology.vector_bundle.constructions: Yes mathlib4#4207 be2c24f56783935652cefffb4bfca7e4b25d167e
 topology.vector_bundle.hom: 'No'
 ```

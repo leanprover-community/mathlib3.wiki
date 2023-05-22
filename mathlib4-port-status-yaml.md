@@ -351,8 +351,8 @@ algebra.category.Group.zero:
     repo: leanprover-community/mathlib
 algebra.category.GroupWithZero:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Category/GroupWithZeroCat.lean
@@ -3155,14 +3155,9 @@ analysis.calculus.dslope:
 analysis.calculus.extend_deriv:
   ported: false
 analysis.calculus.fderiv.add:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Add.lean
   mathlib4_pr: 4211
-  ported: false
+  ported: true
   source:
     commit: e3fb84046afd187b710170887195d50bada934ee
     repo: leanprover-community/mathlib
@@ -3214,12 +3209,9 @@ analysis.calculus.fderiv.linear:
 analysis.calculus.fderiv.mul:
   ported: false
 analysis.calculus.fderiv.prod:
-  labels:
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Prod.lean
-  mathlib4_pr: 4221
-  ported: false
+  mathlib4_pr: 4208
+  ported: true
   source:
     commit: e3fb84046afd187b710170887195d50bada934ee
     repo: leanprover-community/mathlib
@@ -10989,12 +10981,10 @@ dynamics.ergodic.add_circle:
   ported: false
 dynamics.ergodic.conservative:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Dynamics/Ergodic/Conservative.lean
   mathlib4_pr: 4230
   ported: false
@@ -11099,14 +11089,9 @@ field_theory.krull_topology:
 field_theory.laurent:
   ported: false
 field_theory.minpoly.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/FieldTheory/Minpoly/Basic.lean
   mathlib4_pr: 4216
-  ported: false
+  ported: true
   source:
     commit: df0098f0db291900600f32070f6abb3e178be2ba
     repo: leanprover-community/mathlib
@@ -13090,14 +13075,9 @@ measure_theory.function.special_functions.basic:
 measure_theory.function.special_functions.inner:
   ported: false
 measure_theory.function.special_functions.is_R_or_C:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Function/SpecialFunctions/IsROrC.lean
   mathlib4_pr: 4194
-  ported: false
+  ported: true
   source:
     commit: 83a66c8775fa14ee5180c85cab98e970956401ad
     repo: leanprover-community/mathlib
@@ -14163,8 +14143,8 @@ order.filter.countable_Inter:
   mathlib4_pr: 1803
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 4209
@@ -14898,6 +14878,10 @@ ring_theory.algebra_tower:
     repo: leanprover-community/mathlib
 ring_theory.algebraic:
   labels:
+  - color: cc317c
+    name: help-wanted
+  - color: e899cd
+    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
@@ -15285,6 +15269,10 @@ ring_theory.localization.integer:
     repo: leanprover-community/mathlib
 ring_theory.localization.integral:
   labels:
+  - color: cc317c
+    name: help-wanted
+  - color: e899cd
+    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
@@ -15945,8 +15933,8 @@ topology.G_delta:
   mathlib4_pr: 2064
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 4209
@@ -17056,8 +17044,8 @@ topology.metric_space.baire:
   mathlib4_pr: 3315
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 4209
@@ -17699,14 +17687,9 @@ topology.vector_bundle.basic:
     commit: d2d964c64f8ddcccd6704a731c41f95d13e72f5c
     repo: leanprover-community/mathlib
 topology.vector_bundle.constructions:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/VectorBundle/Constructions.lean
   mathlib4_pr: 4207
-  ported: false
+  ported: true
   source:
     commit: be2c24f56783935652cefffb4bfca7e4b25d167e
     repo: leanprover-community/mathlib
