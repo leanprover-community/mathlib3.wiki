@@ -13644,7 +13644,7 @@ number_theory.legendre_symbol.zmod_char:
     name: mathlib-port
   - color: 06e039
     name: ready-to-merge
-  mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/ZmodChar.lean
+  mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/ZModChar.lean
   mathlib4_pr: 4205
   ported: false
   source:
@@ -14866,7 +14866,15 @@ ring_theory.algebra_tower:
     commit: 94825b2b0b982306be14d891c4f063a1eca4f370
     repo: leanprover-community/mathlib
 ring_theory.algebraic:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  mathlib4_file: Mathlib/RingTheory/Algebraic.lean
+  mathlib4_pr: 4217
   ported: false
+  source:
+    commit: 2196ab363eb097c008d4497125e0dde23fb36db2
+    repo: leanprover-community/mathlib
 ring_theory.algebraic_independent:
   ported: false
 ring_theory.artinian:
@@ -15146,10 +15154,8 @@ ring_theory.integral_closure:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/IntegralClosure.lean
-  mathlib4_pr: 4216
+  mathlib4_pr: 4217
   ported: false
   source:
     commit: 641b6a82006416ec431b2987b354af9311fed4f2
