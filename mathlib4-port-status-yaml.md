@@ -467,8 +467,8 @@ algebra.category.Ring.basic:
     repo: leanprover-community/mathlib
 algebra.category.Ring.colimits:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Category/Ring/Colimits.lean
@@ -13630,8 +13630,8 @@ number_theory.legendre_symbol.quadratic_reciprocity:
   ported: false
 number_theory.legendre_symbol.zmod_char:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/ZmodChar.lean
@@ -15499,10 +15499,10 @@ ring_theory.power_basis:
   ported: false
 ring_theory.power_series.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/PowerSeries/Basic.lean
   mathlib4_pr: 4167
   ported: false
