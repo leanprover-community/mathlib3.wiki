@@ -15152,7 +15152,17 @@ ring_theory.int.basic:
     commit: e655e4ea5c6d02854696f97494997ba4c31be802
     repo: leanprover-community/mathlib
 ring_theory.integral_closure:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/IntegralClosure.lean
+  mathlib4_pr: 4196
   ported: false
+  source:
+    commit: 641b6a82006416ec431b2987b354af9311fed4f2
+    repo: leanprover-community/mathlib
 ring_theory.integral_domain:
   ported: false
 ring_theory.integrally_closed:
