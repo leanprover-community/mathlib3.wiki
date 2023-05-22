@@ -148,7 +148,19 @@ algebra.algebra.unitization:
     commit: 8f66240cab125b938b327d3850169d490cfbcdd8
     repo: leanprover-community/mathlib
 algebra.algebraic_card:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Algebra/AlgebraicCard.lean
+  mathlib4_pr: 4236
   ported: false
+  source:
+    commit: 40494fe75ecbd6d2ec61711baa630cf0a7b7d064
+    repo: leanprover-community/mathlib
 algebra.associated:
   mathlib4_file: Mathlib/Algebra/Associated.lean
   mathlib4_pr: 1098
@@ -478,8 +490,6 @@ algebra.category.Ring.colimits:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/Category/Ring/Colimits.lean
   mathlib4_pr: 4164
   ported: false
