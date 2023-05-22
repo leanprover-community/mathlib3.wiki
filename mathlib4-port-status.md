@@ -2714,7 +2714,7 @@ ring_theory.polynomial.tower: Yes mathlib4#2840 bb168510ef455e9280a152e7f31673ca
 ring_theory.polynomial.vieta: Yes mathlib4#3137 f694c7dead66f5d4c80f446c796a5aad14707f0e
 ring_theory.polynomial_algebra: Yes mathlib4#4106 565eb991e264d0db702722b4bde52ee5173c9950
 ring_theory.power_basis: 'No'
-ring_theory.power_series.basic: No mathlib4#4167 2d5739b61641ee4e7e53eca5688a08f66f2e6a60
+ring_theory.power_series.basic: No mathlib4#4215 2d5739b61641ee4e7e53eca5688a08f66f2e6a60
 ring_theory.power_series.well_known: No mathlib4#4215 8199f6717c150a7fe91c4534175f4cf99725978f
 ring_theory.prime: Yes mathlib4#1646 008205aa645b3f194c1da47025c5f110c8406eab
 ring_theory.principal_ideal_domain: Yes mathlib4#3012 6010cf523816335f7bae7f8584cb2edaace73940

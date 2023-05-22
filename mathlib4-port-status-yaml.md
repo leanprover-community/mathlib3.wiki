@@ -15500,12 +15500,14 @@ ring_theory.power_basis:
   ported: false
 ring_theory.power_series.basic:
   labels:
+  - color: e899cd
+    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/PowerSeries/Basic.lean
-  mathlib4_pr: 4167
+  mathlib4_pr: 4215
   ported: false
   source:
     commit: 2d5739b61641ee4e7e53eca5688a08f66f2e6a60
