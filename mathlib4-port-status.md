@@ -3057,11 +3057,11 @@ topology.uniform_space.uniform_embedding: Yes mathlib4#2038 195fcd60ff2bfe392543
 topology.unit_interval: Yes mathlib4#2684 f2ce6086713c78a7f880485f7917ea547a215982
 topology.urysohns_bounded: No mathlib4#4190 af683b11d1bd89d1e85a03bf1eb5519379aabdc9
 topology.urysohns_lemma: Yes mathlib4#3490 f2ce6086713c78a7f880485f7917ea547a215982
-topology.vector_bundle.basic: 'No mathlib4#4187 d2d964c64f8ddcccd6704a731c41f95d13e72f5c
+topology.vector_bundle.basic: 'No mathlib4#4207 d2d964c64f8ddcccd6704a731c41f95d13e72f5c
   21 May @hrmacbeth is thinking about a definition that may need to be changed, please
   wait 1 week
 
   '
-topology.vector_bundle.constructions: 'No'
+topology.vector_bundle.constructions: No mathlib4#4207 be2c24f56783935652cefffb4bfca7e4b25d167e
 topology.vector_bundle.hom: 'No'
 ```

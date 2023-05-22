@@ -17646,13 +17646,18 @@ topology.vector_bundle.basic:
 
       '
   mathlib4_file: Mathlib/Topology/VectorBundle/Basic.lean
-  mathlib4_pr: 4187
+  mathlib4_pr: 4207
   ported: false
   source:
     commit: d2d964c64f8ddcccd6704a731c41f95d13e72f5c
     repo: leanprover-community/mathlib
 topology.vector_bundle.constructions:
+  mathlib4_file: Mathlib/Topology/VectorBundle/Constructions.lean
+  mathlib4_pr: 4207
   ported: false
+  source:
+    commit: be2c24f56783935652cefffb4bfca7e4b25d167e
+    repo: leanprover-community/mathlib
 topology.vector_bundle.hom:
   ported: false
 ```
