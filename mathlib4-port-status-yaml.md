@@ -783,7 +783,12 @@ algebra.dual_number:
     commit: b8d2eaa69d69ce8f03179a5cda774fc0cde984e4
     repo: leanprover-community/mathlib
 algebra.dual_quaternion:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/DualQuaternion.lean
+  mathlib4_pr: 4225
+  ported: true
+  source:
+    commit: 536c256e5de12c1dc0352b6b60b44f3c6c5ef340
+    repo: leanprover-community/mathlib
 algebra.euclidean_domain.basic:
   mathlib4_file: Mathlib/Algebra/EuclideanDomain/Basic.lean
   mathlib4_pr: 919
@@ -2380,7 +2385,12 @@ algebra.quaternion:
     commit: cf7a7252c1989efe5800e0b3cdfeb4228ac6b40e
     repo: leanprover-community/mathlib
 algebra.quaternion_basis:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/QuaternionBasis.lean
+  mathlib4_pr: 4199
+  ported: true
+  source:
+    commit: 3aa5b8a9ed7a7cabd36e6e1d022c9858ab8a8c2d
+    repo: leanprover-community/mathlib
 algebra.quotient:
   mathlib4_file: Mathlib/Algebra/Quotient.lean
   mathlib4_pr: 643
@@ -3145,6 +3155,11 @@ analysis.calculus.dslope:
 analysis.calculus.extend_deriv:
   ported: false
 analysis.calculus.fderiv.add:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Add.lean
   mathlib4_pr: 4211
   ported: false
@@ -3576,7 +3591,12 @@ analysis.convex.strict:
     commit: 84dc0bd6619acaea625086d6f53cb35cdd554219
     repo: leanprover-community/mathlib
 analysis.convex.strict_convex_between:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Convex/StrictConvexBetween.lean
+  mathlib4_pr: 4220
+  ported: true
+  source:
+    commit: e1730698f86560a342271c0471e4cb72d021aabf
+    repo: leanprover-community/mathlib
 analysis.convex.strict_convex_space:
   mathlib4_file: Mathlib/Analysis/Convex/StrictConvexSpace.lean
   mathlib4_pr: 4120
@@ -11936,7 +11956,12 @@ linear_algebra.basis.bilinear:
     commit: 87c54600fe3cdc7d32ff5b50873ac724d86aef8d
     repo: leanprover-community/mathlib
 linear_algebra.bilinear_form:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/BilinearForm.lean
+  mathlib4_pr: 4202
+  ported: true
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 linear_algebra.bilinear_form.tensor_product:
   ported: false
 linear_algebra.bilinear_map:
@@ -11969,7 +11994,12 @@ linear_algebra.clifford_algebra.grading:
 linear_algebra.clifford_algebra.star:
   ported: false
 linear_algebra.coevaluation:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Coevaluation.lean
+  mathlib4_pr: 4219
+  ported: true
+  source:
+    commit: d6814c584384ddf2825ff038e868451a7c956f31
+    repo: leanprover-community/mathlib
 linear_algebra.contraction:
   mathlib4_file: Mathlib/LinearAlgebra/Contraction.lean
   mathlib4_pr: 4124
@@ -12874,14 +12904,9 @@ measure_theory.constructions.borel_space.continuous_linear_map:
     commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
     repo: leanprover-community/mathlib
 measure_theory.constructions.borel_space.metrizable:
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Constructions/BorelSpace/Metrizable.lean
-  mathlib4_pr: 4226
-  ported: false
+  mathlib4_pr: 4222
+  ported: true
   source:
     commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
     repo: leanprover-community/mathlib
@@ -15060,7 +15085,12 @@ ring_theory.graded_algebra.homogeneous_localization:
     commit: 831c494092374cfe9f50591ed0ac81a25efc5b86
     repo: leanprover-community/mathlib
 ring_theory.graded_algebra.radical:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/GradedAlgebra/Radical.lean
+  mathlib4_pr: 4223
+  ported: true
+  source:
+    commit: f1944b30c97c5eb626e498307dec8b022a05bd0a
+    repo: leanprover-community/mathlib
 ring_theory.hahn_series:
   ported: false
 ring_theory.henselian:
@@ -15193,7 +15223,12 @@ ring_theory.laurent_series:
 ring_theory.local_properties:
   ported: false
 ring_theory.localization.as_subring:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Localization/AsSubring.lean
+  mathlib4_pr: 4201
+  ported: true
+  source:
+    commit: 649ca66bf4d62796b5eefef966e622d91aa471f3
+    repo: leanprover-community/mathlib
 ring_theory.localization.at_prime:
   mathlib4_file: Mathlib/RingTheory/Localization/AtPrime.lean
   mathlib4_pr: 4086

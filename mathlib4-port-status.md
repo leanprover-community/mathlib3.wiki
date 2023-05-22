@@ -168,7 +168,7 @@ algebra.direct_sum.ring: Yes mathlib4#1968 70fd9563a21e7b963887c9360bd29b2393e62
 algebra.divisibility.basic: Yes mathlib4#833 e8638a0fcaf73e4500469f368ef9494e495099b3
 algebra.divisibility.units: Yes mathlib4#848 e574b1a4e891376b0ef974b926da39e05da12a06
 algebra.dual_number: Yes mathlib4#2987 b8d2eaa69d69ce8f03179a5cda774fc0cde984e4
-algebra.dual_quaternion: 'No'
+algebra.dual_quaternion: Yes mathlib4#4225 536c256e5de12c1dc0352b6b60b44f3c6c5ef340
 algebra.euclidean_domain.basic: Yes mathlib4#919 e8638a0fcaf73e4500469f368ef9494e495099b3
 algebra.euclidean_domain.defs: Yes mathlib4#871 ee7b9f9a9ac2a8d9f04ea39bbfe6b1a3be053b38
 algebra.euclidean_domain.instances: Yes mathlib4#959 e1bccd6e40ae78370f01659715d3c948716e3b7e
@@ -413,7 +413,7 @@ algebra.punit_instances: Yes mathlib4#1319 6cb77a8eaff0ddd100e87b1591c6d3ad31951
 algebra.quadratic_discriminant: Yes mathlib4#2964 e085d1df33274f4b32f611f483aae678ba0b42df
 algebra.quandle: Yes mathlib4#1817 28aa996fc6fb4317f0083c4e6daf79878d81be33
 algebra.quaternion: Yes mathlib4#3776 cf7a7252c1989efe5800e0b3cdfeb4228ac6b40e
-algebra.quaternion_basis: 'No'
+algebra.quaternion_basis: Yes mathlib4#4199 3aa5b8a9ed7a7cabd36e6e1d022c9858ab8a8c2d
 algebra.quotient: Yes mathlib4#643 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 algebra.regular.basic: Yes mathlib4#758 5cd3c25312f210fec96ba1edb2aebfb2ccf2010f
 algebra.regular.pow: Yes mathlib4#1248 46a64b5b4268c594af770c44d9e502afc6a515cb
@@ -655,7 +655,7 @@ analysis.convex.specific_functions.deriv: 'No'
 analysis.convex.star: Yes mathlib4#3050 9003f28797c0664a49e4179487267c494477d853
 analysis.convex.stone_separation: Yes mathlib4#3686 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
 analysis.convex.strict: Yes mathlib4#3148 84dc0bd6619acaea625086d6f53cb35cdd554219
-analysis.convex.strict_convex_between: 'No'
+analysis.convex.strict_convex_between: Yes mathlib4#4220 e1730698f86560a342271c0471e4cb72d021aabf
 analysis.convex.strict_convex_space: Yes mathlib4#4120 a63928c34ec358b5edcda2bf7513c50052a5230f
 analysis.convex.topology: Yes mathlib4#3624 0e3aacdc98d25e0afe035c452d876d28cbffaa7e
 analysis.convex.uniform: Yes mathlib4#4134 17ef379e997badd73e5eabb4d38f11919ab3c4b3
@@ -2033,7 +2033,7 @@ linear_algebra.annihilating_polynomial: 'No'
 linear_algebra.basic: Yes mathlib4#1979 9d684a893c52e1d6692a504a118bfccbae04feeb
 linear_algebra.basis: Yes mathlib4#2435 04cdee31e196e30f507e8e9eb2d06e02c9ff6310
 linear_algebra.basis.bilinear: Yes mathlib4#2546 87c54600fe3cdc7d32ff5b50873ac724d86aef8d
-linear_algebra.bilinear_form: 'No'
+linear_algebra.bilinear_form: Yes mathlib4#4202 f0c8bf9245297a541f468be517f1bde6195105e9
 linear_algebra.bilinear_form.tensor_product: 'No'
 linear_algebra.bilinear_map: Yes mathlib4#2434 87c54600fe3cdc7d32ff5b50873ac724d86aef8d
 linear_algebra.charpoly.basic: 'No'
@@ -2047,7 +2047,7 @@ linear_algebra.clifford_algebra.even_equiv: 'No'
 linear_algebra.clifford_algebra.fold: 'No'
 linear_algebra.clifford_algebra.grading: 'No'
 linear_algebra.clifford_algebra.star: 'No'
-linear_algebra.coevaluation: 'No'
+linear_algebra.coevaluation: Yes mathlib4#4219 d6814c584384ddf2825ff038e868451a7c956f31
 linear_algebra.contraction: Yes mathlib4#4124 657df4339ae6ceada048c8a2980fb10e393143ec
 linear_algebra.cross_product: Yes mathlib4#3736 91288e351d51b3f0748f0a38faa7613fb0ae2ada
 linear_algebra.determinant: Yes mathlib4#3694 b1c23399f01266afe392a0d8f71f599a0dad4f7b
@@ -2194,7 +2194,7 @@ measure_theory.constructions.borel_space.basic: Yes mathlib4#4018 20d5763051978e
 measure_theory.constructions.borel_space.complex: Yes mathlib4#4095 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.constructions.borel_space.continuous_linear_map: Yes mathlib4#4163
   bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
-measure_theory.constructions.borel_space.metrizable: No mathlib4#4226 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+measure_theory.constructions.borel_space.metrizable: Yes mathlib4#4222 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.constructions.pi: 'No'
 measure_theory.constructions.polish: Yes mathlib4#4064 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.constructions.prod.basic: No mathlib4#4168 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
@@ -2631,7 +2631,7 @@ ring_theory.free_ring: Yes mathlib4#2885 d6814c584384ddf2825ff038e868451a7c956f3
 ring_theory.graded_algebra.basic: Yes mathlib4#4143 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.graded_algebra.homogeneous_ideal: Yes mathlib4#4159 4e861f25ba5ceef42ba0712d8ffeb32f38ad6441
 ring_theory.graded_algebra.homogeneous_localization: Yes mathlib4#4155 831c494092374cfe9f50591ed0ac81a25efc5b86
-ring_theory.graded_algebra.radical: 'No'
+ring_theory.graded_algebra.radical: Yes mathlib4#4223 f1944b30c97c5eb626e498307dec8b022a05bd0a
 ring_theory.hahn_series: 'No'
 ring_theory.henselian: 'No'
 ring_theory.ideal.associated_prime: Yes mathlib4#3810 f0c8bf9245297a541f468be517f1bde6195105e9
@@ -2657,7 +2657,7 @@ ring_theory.jacobson_ideal: Yes mathlib4#4061 da420a8c6dd5bdfb85c4ced85c34388f63
 ring_theory.kaehler: 'No'
 ring_theory.laurent_series: 'No'
 ring_theory.local_properties: 'No'
-ring_theory.localization.as_subring: 'No'
+ring_theory.localization.as_subring: Yes mathlib4#4201 649ca66bf4d62796b5eefef966e622d91aa471f3
 ring_theory.localization.at_prime: Yes mathlib4#4086 b86c528d08a52a1fdb50d999232408e1c7e85d7d
 ring_theory.localization.away.adjoin_root: 'No'
 ring_theory.localization.away.basic: Yes mathlib4#4139 a7c017d750512a352b623b1824d75da5998457d0
