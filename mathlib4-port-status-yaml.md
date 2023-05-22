@@ -3189,8 +3189,8 @@ analysis.calculus.fderiv.bilinear:
     repo: leanprover-community/mathlib
 analysis.calculus.fderiv.comp:
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Comp.lean
-  mathlib4_pr: 4221
-  ported: false
+  mathlib4_pr: 4184
+  ported: true
   source:
     commit: e3fb84046afd187b710170887195d50bada934ee
     repo: leanprover-community/mathlib
@@ -3218,7 +3218,12 @@ analysis.calculus.fderiv.prod:
     commit: e3fb84046afd187b710170887195d50bada934ee
     repo: leanprover-community/mathlib
 analysis.calculus.fderiv.restrict_scalars:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/RestrictScalars.lean
+  mathlib4_pr: 4186
+  ported: true
+  source:
+    commit: e3fb84046afd187b710170887195d50bada934ee
+    repo: leanprover-community/mathlib
 analysis.calculus.fderiv_analytic:
   ported: false
 analysis.calculus.fderiv_measurable:
@@ -11085,8 +11090,8 @@ field_theory.laurent:
   ported: false
 field_theory.minpoly.basic:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/FieldTheory/Minpoly/Basic.lean
@@ -12293,7 +12298,12 @@ linear_algebra.matrix.dot_product:
     commit: 5ac1dab1670014b4c07a82c86a67f3d064a1b3e1
     repo: leanprover-community/mathlib
 linear_algebra.matrix.dual:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/Dual.lean
+  mathlib4_pr: 4188
+  ported: true
+  source:
+    commit: 738c19f572805cff525a93aa4ffbdf232df05aa8
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.finite_dimensional:
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/FiniteDimensional.lean
   mathlib4_pr: 3698
@@ -14429,7 +14439,12 @@ order.initial_seg:
     commit: 730c6d4cab72b9d84fcfb9e95e8796e9cd8f40ba
     repo: leanprover-community/mathlib
 order.interval:
-  ported: false
+  mathlib4_file: Mathlib/Order/Interval.lean
+  mathlib4_pr: 3360
+  ported: true
+  source:
+    commit: 6623e6af705e97002a9054c1c05a980180276fc1
+    repo: leanprover-community/mathlib
 order.iterate:
   mathlib4_file: Mathlib/Order/Iterate.lean
   mathlib4_pr: 648
@@ -14904,8 +14919,6 @@ ring_theory.algebraic:
   labels:
   - color: cc317c
     name: help-wanted
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Algebraic.lean
@@ -15200,16 +15213,9 @@ ring_theory.int.basic:
     commit: e655e4ea5c6d02854696f97494997ba4c31be802
     repo: leanprover-community/mathlib
 ring_theory.integral_closure:
-  labels:
-  - color: cc317c
-    name: help-wanted
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/IntegralClosure.lean
-  mathlib4_pr: 4217
-  ported: false
+  mathlib4_pr: 4196
+  ported: true
   source:
     commit: 641b6a82006416ec431b2987b354af9311fed4f2
     repo: leanprover-community/mathlib
@@ -15572,23 +15578,14 @@ ring_theory.polynomial_algebra:
 ring_theory.power_basis:
   ported: false
 ring_theory.power_series.basic:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/PowerSeries/Basic.lean
-  mathlib4_pr: 4215
-  ported: false
+  mathlib4_pr: 4167
+  ported: true
   source:
     commit: 2d5739b61641ee4e7e53eca5688a08f66f2e6a60
     repo: leanprover-community/mathlib
 ring_theory.power_series.well_known:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -17491,7 +17488,12 @@ topology.sheaves.presheaf_of_functions:
     commit: 6c31dd6563a3745bf8e0b80bdd077167583ebb8f
     repo: leanprover-community/mathlib
 topology.sheaves.punit:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Sheaves/PUnit.lean
+  mathlib4_pr: 4173
+  ported: true
+  source:
+    commit: d39590fc8728fbf6743249802486f8c91ffe07bc
+    repo: leanprover-community/mathlib
 topology.sheaves.sheaf:
   mathlib4_file: Mathlib/Topology/Sheaves/Sheaf.lean
   mathlib4_pr: 4088
@@ -17703,7 +17705,12 @@ topology.unit_interval:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 topology.urysohns_bounded:
-  ported: false
+  mathlib4_file: Mathlib/Topology/UrysohnsBounded.lean
+  mathlib4_pr: 4190
+  ported: true
+  source:
+    commit: af683b11d1bd89d1e85a03bf1eb5519379aabdc9
+    repo: leanprover-community/mathlib
 topology.urysohns_lemma:
   mathlib4_file: Mathlib/Topology/UrysohnsLemma.lean
   mathlib4_pr: 3490
@@ -17718,8 +17725,8 @@ topology.vector_bundle.basic:
 
       '
   mathlib4_file: Mathlib/Topology/VectorBundle/Basic.lean
-  mathlib4_pr: 4207
-  ported: false
+  mathlib4_pr: 4187
+  ported: true
   source:
     commit: d2d964c64f8ddcccd6704a731c41f95d13e72f5c
     repo: leanprover-community/mathlib

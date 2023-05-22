@@ -572,12 +572,12 @@ analysis.calculus.fderiv.add: No mathlib4#4211 e3fb84046afd187b710170887195d50ba
 analysis.calculus.fderiv.basic: Yes mathlib4#4132 e3fb84046afd187b710170887195d50bada934ee
   Please do not port without pinging @urkud
 analysis.calculus.fderiv.bilinear: No mathlib4#4221 e3fb84046afd187b710170887195d50bada934ee
-analysis.calculus.fderiv.comp: No mathlib4#4221 e3fb84046afd187b710170887195d50bada934ee
+analysis.calculus.fderiv.comp: Yes mathlib4#4184 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.equiv: No mathlib4#4210 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.linear: Yes mathlib4#4177 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.mul: 'No'
 analysis.calculus.fderiv.prod: No mathlib4#4221 e3fb84046afd187b710170887195d50bada934ee
-analysis.calculus.fderiv.restrict_scalars: 'No'
+analysis.calculus.fderiv.restrict_scalars: Yes mathlib4#4186 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv_analytic: 'No'
 analysis.calculus.fderiv_measurable: 'No'
 analysis.calculus.fderiv_symmetric: 'No'
@@ -2094,7 +2094,7 @@ linear_algebra.matrix.circulant: Yes mathlib4#3465 3e068ece210655b7b9a9477c3aff3
 linear_algebra.matrix.determinant: Yes mathlib4#3540 c3019c79074b0619edb4b27553a91b2e82242395
 linear_algebra.matrix.diagonal: Yes mathlib4#3695 b1c23399f01266afe392a0d8f71f599a0dad4f7b
 linear_algebra.matrix.dot_product: Yes mathlib4#3311 5ac1dab1670014b4c07a82c86a67f3d064a1b3e1
-linear_algebra.matrix.dual: 'No'
+linear_algebra.matrix.dual: Yes mathlib4#4188 738c19f572805cff525a93aa4ffbdf232df05aa8
 linear_algebra.matrix.finite_dimensional: Yes mathlib4#3698 b1c23399f01266afe392a0d8f71f599a0dad4f7b
 linear_algebra.matrix.general_linear_group: 'No'
 linear_algebra.matrix.hermitian: 'No'
@@ -2492,7 +2492,7 @@ order.hom.order: Yes mathlib4#1152 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 order.hom.set: Yes mathlib4#1059 198161d833f2c01498c39c266b0b3dbe2c7a8c07
 order.ideal: Yes mathlib4#1985 59694bd07f0a39c5beccba34bd9f413a160782bf
 order.initial_seg: Yes mathlib4#1012 730c6d4cab72b9d84fcfb9e95e8796e9cd8f40ba
-order.interval: 'No'
+order.interval: Yes mathlib4#3360 6623e6af705e97002a9054c1c05a980180276fc1
 order.iterate: Yes mathlib4#648 2258b40dacd2942571c8ce136215350c702dc78f
 order.jordan_holder: Yes mathlib4#2578 91288e351d51b3f0748f0a38faa7613fb0ae2ada
 order.lattice: Yes mathlib4#642 e4bc74cbaf429d706cb9140902f7ca6c431e75a4
@@ -2647,7 +2647,7 @@ ring_theory.ideal.prod: Yes mathlib4#2877 052f6013363326d50cb99c6939814a4b8eb7b3
 ring_theory.ideal.quotient: Yes mathlib4#2412 949dc57e616a621462062668c9f39e4e17b64b69
 ring_theory.ideal.quotient_operations: Yes mathlib4#2757 d3acee0d776b15ffb8318f327325ff343cc8bdcc
 ring_theory.int.basic: Yes mathlib4#3014 e655e4ea5c6d02854696f97494997ba4c31be802
-ring_theory.integral_closure: No mathlib4#4217 641b6a82006416ec431b2987b354af9311fed4f2
+ring_theory.integral_closure: Yes mathlib4#4196 641b6a82006416ec431b2987b354af9311fed4f2
 ring_theory.integral_domain: 'No'
 ring_theory.integrally_closed: 'No'
 ring_theory.is_adjoin_root: 'No'
@@ -2714,7 +2714,7 @@ ring_theory.polynomial.tower: Yes mathlib4#2840 bb168510ef455e9280a152e7f31673ca
 ring_theory.polynomial.vieta: Yes mathlib4#3137 f694c7dead66f5d4c80f446c796a5aad14707f0e
 ring_theory.polynomial_algebra: Yes mathlib4#4106 565eb991e264d0db702722b4bde52ee5173c9950
 ring_theory.power_basis: 'No'
-ring_theory.power_series.basic: No mathlib4#4215 2d5739b61641ee4e7e53eca5688a08f66f2e6a60
+ring_theory.power_series.basic: Yes mathlib4#4167 2d5739b61641ee4e7e53eca5688a08f66f2e6a60
 ring_theory.power_series.well_known: No mathlib4#4215 8199f6717c150a7fe91c4534175f4cf99725978f
 ring_theory.prime: Yes mathlib4#1646 008205aa645b3f194c1da47025c5f110c8406eab
 ring_theory.principal_ideal_domain: Yes mathlib4#3012 6010cf523816335f7bae7f8584cb2edaace73940
@@ -3020,7 +3020,7 @@ topology.sheaves.locally_surjective: 'No'
 topology.sheaves.operations: 'No'
 topology.sheaves.presheaf: Yes mathlib4#3828 8a318021995877a44630c898d0b2bc376fceef3b
 topology.sheaves.presheaf_of_functions: Yes mathlib4#4092 6c31dd6563a3745bf8e0b80bdd077167583ebb8f
-topology.sheaves.punit: 'No'
+topology.sheaves.punit: Yes mathlib4#4173 d39590fc8728fbf6743249802486f8c91ffe07bc
 topology.sheaves.sheaf: Yes mathlib4#4088 70fd9563a21e7b963887c9360bd29b2393e6225a
 topology.sheaves.sheaf_condition.equalizer_products: 'No'
 topology.sheaves.sheaf_condition.opens_le_cover: 'No'
@@ -3058,9 +3058,9 @@ topology.uniform_space.uniform_convergence: Yes mathlib4#2051 2705404e701abc6b31
 topology.uniform_space.uniform_convergence_topology: Yes mathlib4#2159 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 topology.uniform_space.uniform_embedding: Yes mathlib4#2038 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
 topology.unit_interval: Yes mathlib4#2684 f2ce6086713c78a7f880485f7917ea547a215982
-topology.urysohns_bounded: 'No'
+topology.urysohns_bounded: Yes mathlib4#4190 af683b11d1bd89d1e85a03bf1eb5519379aabdc9
 topology.urysohns_lemma: Yes mathlib4#3490 f2ce6086713c78a7f880485f7917ea547a215982
-topology.vector_bundle.basic: 'No mathlib4#4207 d2d964c64f8ddcccd6704a731c41f95d13e72f5c
+topology.vector_bundle.basic: 'Yes mathlib4#4187 d2d964c64f8ddcccd6704a731c41f95d13e72f5c
   21 May @hrmacbeth is thinking about a definition that may need to be changed, please
   wait 1 week
 
