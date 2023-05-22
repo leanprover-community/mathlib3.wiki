@@ -15165,8 +15165,6 @@ ring_theory.is_tensor_product:
     name: please-adopt
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/RingTheory/IsTensorProduct.lean
   mathlib4_pr: 4227
   ported: false
