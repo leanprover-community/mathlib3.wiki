@@ -1725,7 +1725,7 @@ data.real.ennreal: Yes mathlib4#2388 ec4b2eeb50364487f80421c0b4c41328a611f30d
 data.real.ereal: Yes mathlib4#2501 2196ab363eb097c008d4497125e0dde23fb36db2
 data.real.golden_ratio: 'No'
 data.real.hyperreal: Yes mathlib4#3586 f2ce6086713c78a7f880485f7917ea547a215982
-data.real.irrational: No mathlib4#4234 7e7aaccf9b0182576cabdde36cf1b5ad3585b70d
+data.real.irrational: Yes mathlib4#4234 7e7aaccf9b0182576cabdde36cf1b5ad3585b70d
 data.real.nnreal: Yes mathlib4#2234 de29c328903507bb7aff506af9135f4bdaf1849c
 data.real.pi.bounds: 'No'
 data.real.pi.leibniz: 'No'
