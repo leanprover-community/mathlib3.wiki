@@ -123,7 +123,7 @@ algebra.category.Ring.basic: Yes mathlib4#3901 34b2a989ad80bce3a5de749d935a4f237
 algebra.category.Ring.colimits: No mathlib4#4164 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Ring.constructions: 'No'
 algebra.category.Ring.filtered_colimits: 'No'
-algebra.category.Ring.instances: 'No'
+algebra.category.Ring.instances: No mathlib4#4185 a7c017d750512a352b623b1824d75da5998457d0
 algebra.category.Ring.limits: 'No'
 algebra.category.Semigroup.basic: 'No'
 algebra.category.fgModule.basic: 'No'
@@ -572,12 +572,12 @@ analysis.calculus.fderiv.add: 'No'
 analysis.calculus.fderiv.basic: Yes mathlib4#4132 e3fb84046afd187b710170887195d50bada934ee
   Please do not port without pinging @urkud
 analysis.calculus.fderiv.bilinear: 'No'
-analysis.calculus.fderiv.comp: 'No'
+analysis.calculus.fderiv.comp: No mathlib4#4184 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.equiv: 'No'
 analysis.calculus.fderiv.linear: No mathlib4#4177 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.mul: 'No'
 analysis.calculus.fderiv.prod: 'No'
-analysis.calculus.fderiv.restrict_scalars: 'No'
+analysis.calculus.fderiv.restrict_scalars: No mathlib4#4186 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv_analytic: 'No'
 analysis.calculus.fderiv_measurable: 'No'
 analysis.calculus.fderiv_symmetric: 'No'

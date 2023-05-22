@@ -489,7 +489,15 @@ algebra.category.Ring.constructions:
 algebra.category.Ring.filtered_colimits:
   ported: false
 algebra.category.Ring.instances:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Category/Ring/Instances.lean
+  mathlib4_pr: 4185
   ported: false
+  source:
+    commit: a7c017d750512a352b623b1824d75da5998457d0
+    repo: leanprover-community/mathlib
 algebra.category.Ring.limits:
   ported: false
 algebra.category.Semigroup.basic:
@@ -3142,7 +3150,19 @@ analysis.calculus.fderiv.basic:
 analysis.calculus.fderiv.bilinear:
   ported: false
 analysis.calculus.fderiv.comp:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Comp.lean
+  mathlib4_pr: 4184
   ported: false
+  source:
+    commit: e3fb84046afd187b710170887195d50bada934ee
+    repo: leanprover-community/mathlib
 analysis.calculus.fderiv.equiv:
   ported: false
 analysis.calculus.fderiv.linear:
@@ -3162,7 +3182,19 @@ analysis.calculus.fderiv.mul:
 analysis.calculus.fderiv.prod:
   ported: false
 analysis.calculus.fderiv.restrict_scalars:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/RestrictScalars.lean
+  mathlib4_pr: 4186
   ported: false
+  source:
+    commit: e3fb84046afd187b710170887195d50bada934ee
+    repo: leanprover-community/mathlib
 analysis.calculus.fderiv_analytic:
   ported: false
 analysis.calculus.fderiv_measurable:
