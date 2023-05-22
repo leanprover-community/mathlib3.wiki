@@ -153,8 +153,6 @@ algebra.algebraic_card:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/AlgebraicCard.lean
   mathlib4_pr: 4236
   ported: false
@@ -486,10 +484,10 @@ algebra.category.Ring.basic:
     repo: leanprover-community/mathlib
 algebra.category.Ring.colimits:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/Ring/Colimits.lean
   mathlib4_pr: 4164
   ported: false
@@ -502,10 +500,10 @@ algebra.category.Ring.filtered_colimits:
   ported: false
 algebra.category.Ring.instances:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/Ring/Instances.lean
   mathlib4_pr: 4185
   ported: false
@@ -9482,8 +9480,8 @@ data.nat.prime_norm_num:
   comment:
     message: meta code, do not port directly, instead rewrite the tactic
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: 06e039
+    name: ready-to-merge
   - color: 33DBEC
     name: meta
   mathlib4_file: Mathlib/Tactic/NormNum/Prime.lean
@@ -11120,10 +11118,10 @@ field_theory.minpoly.basic:
     repo: leanprover-community/mathlib
 field_theory.minpoly.field:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/FieldTheory/Minpoly/Field.lean
   mathlib4_pr: 4232
   ported: false
