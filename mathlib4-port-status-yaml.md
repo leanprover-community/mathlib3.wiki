@@ -13640,7 +13640,17 @@ number_theory.legendre_symbol.quadratic_char:
 number_theory.legendre_symbol.quadratic_reciprocity:
   ported: false
 number_theory.legendre_symbol.zmod_char:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/ZmodChar.lean
+  mathlib4_pr: 4205
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 number_theory.liouville.basic:
   ported: false
 number_theory.liouville.liouville_constant:

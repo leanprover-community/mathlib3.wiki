@@ -2358,7 +2358,7 @@ number_theory.legendre_symbol.mul_character: Yes mathlib4#2994 f0c8bf9245297a541
 number_theory.legendre_symbol.norm_num: 'No'
 number_theory.legendre_symbol.quadratic_char: 'No'
 number_theory.legendre_symbol.quadratic_reciprocity: 'No'
-number_theory.legendre_symbol.zmod_char: 'No'
+number_theory.legendre_symbol.zmod_char: No mathlib4#4205 70fd9563a21e7b963887c9360bd29b2393e6225a
 number_theory.liouville.basic: 'No'
 number_theory.liouville.liouville_constant: 'No'
 number_theory.liouville.liouville_with: 'No'
