@@ -2053,7 +2053,7 @@ linear_algebra.dfinsupp: Yes mathlib4#2550 a148d797a1094ab554ad4183a4ad6f130358e
 linear_algebra.dimension: Yes mathlib4#3354 47a5f8186becdbc826190ced4312f8199f9db6a5
 linear_algebra.direct_sum.finsupp: Yes mathlib4#3205 9b9d125b7be0930f564a68f1d73ace10cf46064d
 linear_algebra.direct_sum.tensor_product: Yes mathlib4#2977 9b9d125b7be0930f564a68f1d73ace10cf46064d
-linear_algebra.dual: No mathlib4#4124 b1c017582e9f18d8494e5c18602a8cb4a6f843ac
+linear_algebra.dual: Yes mathlib4#3659 b1c017582e9f18d8494e5c18602a8cb4a6f843ac
 linear_algebra.eigenspace: 'No'
 linear_algebra.exterior_algebra.basic: 'No'
 linear_algebra.exterior_algebra.grading: 'No'
@@ -2587,7 +2587,7 @@ ring_theory.adjoin_root: 'No'
 ring_theory.algebra_tower: Yes mathlib4#2586 94825b2b0b982306be14d891c4f063a1eca4f370
 ring_theory.algebraic: 'No'
 ring_theory.algebraic_independent: 'No'
-ring_theory.artinian: No mathlib4#4104 210657c4ea4a4a7b234392f70a3a2a83346dfa90
+ring_theory.artinian: Yes mathlib4#4104 210657c4ea4a4a7b234392f70a3a2a83346dfa90
 ring_theory.bezout: 'No'
 ring_theory.chain_of_divisors: Yes mathlib4#3056 f694c7dead66f5d4c80f446c796a5aad14707f0e
 ring_theory.class_group: 'No'
@@ -2657,7 +2657,7 @@ ring_theory.local_properties: 'No'
 ring_theory.localization.as_subring: 'No'
 ring_theory.localization.at_prime: Yes mathlib4#4086 b86c528d08a52a1fdb50d999232408e1c7e85d7d
 ring_theory.localization.away.adjoin_root: 'No'
-ring_theory.localization.away.basic: No mathlib4#4139 a7c017d750512a352b623b1824d75da5998457d0
+ring_theory.localization.away.basic: Yes mathlib4#4139 a7c017d750512a352b623b1824d75da5998457d0
 ring_theory.localization.basic: Yes mathlib4#2741 b69c9a770ecf37eb21f7b8cf4fa00de3b62694ec
 ring_theory.localization.cardinality: 'No'
 ring_theory.localization.fraction_ring: Yes mathlib4#2763 831c494092374cfe9f50591ed0ac81a25efc5b86

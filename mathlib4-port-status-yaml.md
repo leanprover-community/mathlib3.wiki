@@ -12001,14 +12001,9 @@ linear_algebra.direct_sum.tensor_product:
     commit: 9b9d125b7be0930f564a68f1d73ace10cf46064d
     repo: leanprover-community/mathlib
 linear_algebra.dual:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Dual.lean
-  mathlib4_pr: 4124
-  ported: false
+  mathlib4_pr: 3659
+  ported: true
   source:
     commit: b1c017582e9f18d8494e5c18602a8cb4a6f843ac
     repo: leanprover-community/mathlib
@@ -14806,14 +14801,9 @@ ring_theory.algebraic:
 ring_theory.algebraic_independent:
   ported: false
 ring_theory.artinian:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Artinian.lean
   mathlib4_pr: 4104
-  ported: false
+  ported: true
   source:
     commit: 210657c4ea4a4a7b234392f70a3a2a83346dfa90
     repo: leanprover-community/mathlib
@@ -15120,14 +15110,9 @@ ring_theory.localization.at_prime:
 ring_theory.localization.away.adjoin_root:
   ported: false
 ring_theory.localization.away.basic:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Localization/Away/Basic.lean
   mathlib4_pr: 4139
-  ported: false
+  ported: true
   source:
     commit: a7c017d750512a352b623b1824d75da5998457d0
     repo: leanprover-community/mathlib
