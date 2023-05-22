@@ -423,6 +423,8 @@ algebra.category.Module.subobject:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Subobject.lean
   mathlib4_pr: 4224
   ported: false
@@ -11086,6 +11088,8 @@ field_theory.minpoly.field:
     name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/FieldTheory/Minpoly/Field.lean
   mathlib4_pr: 4232
   ported: false
@@ -11964,12 +11968,10 @@ linear_algebra.bilinear_form:
     repo: leanprover-community/mathlib
 linear_algebra.bilinear_form.tensor_product:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/BilinearForm/TensorProduct.lean
   mathlib4_pr: 4233
   ported: false
@@ -13084,6 +13086,8 @@ measure_theory.function.strongly_measurable.basic:
     name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/MeasureTheory/Function/StronglyMeasurable/Basic.lean
   mathlib4_pr: 4226
   ported: false
@@ -13104,6 +13108,8 @@ measure_theory.group.action:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/MeasureTheory/Group/Action.lean
   mathlib4_pr: 4105
   ported: false
