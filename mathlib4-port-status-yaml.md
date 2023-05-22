@@ -3148,17 +3148,8 @@ analysis.calculus.fderiv.basic:
 analysis.calculus.fderiv.bilinear:
   ported: false
 analysis.calculus.fderiv.comp:
-  labels:
-  - color: cc317c
-    name: help-wanted
-  - color: e899cd
-    name: WIP
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Comp.lean
-  mathlib4_pr: 4184
+  mathlib4_pr: 4208
   ported: false
   source:
     commit: e3fb84046afd187b710170887195d50bada934ee
@@ -3175,7 +3166,12 @@ analysis.calculus.fderiv.linear:
 analysis.calculus.fderiv.mul:
   ported: false
 analysis.calculus.fderiv.prod:
+  mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Prod.lean
+  mathlib4_pr: 4208
   ported: false
+  source:
+    commit: e3fb84046afd187b710170887195d50bada934ee
+    repo: leanprover-community/mathlib
 analysis.calculus.fderiv.restrict_scalars:
   labels:
   - color: ffee44
