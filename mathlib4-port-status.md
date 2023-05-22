@@ -92,7 +92,7 @@ algebra.category.Group.limits: Yes mathlib4#4148 70fd9563a21e7b963887c9360bd29b2
 algebra.category.Group.preadditive: Yes mathlib4#3144 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 algebra.category.Group.subobject: 'No'
 algebra.category.Group.zero: Yes mathlib4#3092 70fd9563a21e7b963887c9360bd29b2393e6225a
-algebra.category.GroupWithZero: 'No'
+algebra.category.GroupWithZero: Yes mathlib4#3962 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Module.abelian: 'No'
 algebra.category.Module.adjunctions: 'No'
 algebra.category.Module.algebra: 'No'
@@ -573,7 +573,7 @@ analysis.calculus.fderiv.basic: Yes mathlib4#4132 e3fb84046afd187b710170887195d5
   Please do not port without pinging @urkud
 analysis.calculus.fderiv.bilinear: No mathlib4#4221 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.comp: Yes mathlib4#4184 e3fb84046afd187b710170887195d50bada934ee
-analysis.calculus.fderiv.equiv: 'No'
+analysis.calculus.fderiv.equiv: Yes mathlib4#4210 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.linear: Yes mathlib4#4177 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.mul: 'No'
 analysis.calculus.fderiv.prod: Yes mathlib4#4208 e3fb84046afd187b710170887195d50bada934ee
@@ -1830,7 +1830,7 @@ deprecated.submonoid: Yes mathlib4#1666 509de852e1de55e1efa8eacfa11df0823f26f226
 deprecated.subring: Yes mathlib4#2355 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 dynamics.circle.rotation_number.translation_number: Yes mathlib4#3433 f2ce6086713c78a7f880485f7917ea547a215982
 dynamics.ergodic.add_circle: 'No'
-dynamics.ergodic.conservative: 'No'
+dynamics.ergodic.conservative: Yes mathlib4#4230 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 dynamics.ergodic.ergodic: Yes mathlib4#3879 809e920edfa343283cea507aedff916ea0f1bd88
 dynamics.ergodic.measure_preserving: Yes mathlib4#3821 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 dynamics.fixed_points.basic: Yes mathlib4#1131 b86832321b586c6ac23ef8cdef6a7a27e42b13bd
@@ -2360,7 +2360,7 @@ number_theory.legendre_symbol.mul_character: Yes mathlib4#2994 f0c8bf9245297a541
 number_theory.legendre_symbol.norm_num: 'No'
 number_theory.legendre_symbol.quadratic_char: 'No'
 number_theory.legendre_symbol.quadratic_reciprocity: 'No'
-number_theory.legendre_symbol.zmod_char: 'No'
+number_theory.legendre_symbol.zmod_char: Yes mathlib4#4205 70fd9563a21e7b963887c9360bd29b2393e6225a
 number_theory.liouville.basic: 'No'
 number_theory.liouville.liouville_constant: 'No'
 number_theory.liouville.liouville_with: 'No'
