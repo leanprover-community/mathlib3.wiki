@@ -481,7 +481,7 @@ algebraic_geometry.open_immersion: 'No'
 algebraic_geometry.presheafed_space: Yes mathlib4#4093 d39590fc8728fbf6743249802486f8c91ffe07bc
 algebraic_geometry.presheafed_space.gluing: 'No'
 algebraic_geometry.presheafed_space.has_colimits: 'No'
-algebraic_geometry.prime_spectrum.basic: 'No'
+algebraic_geometry.prime_spectrum.basic: No mathlib4#4276 a7c017d750512a352b623b1824d75da5998457d0
 algebraic_geometry.prime_spectrum.is_open_comap_C: 'No'
 algebraic_geometry.prime_spectrum.maximal: 'No'
 algebraic_geometry.prime_spectrum.noetherian: 'No'
@@ -529,7 +529,7 @@ algebraic_topology.split_simplicial_object: Yes mathlib4#3432 dd1f8496baa505636a
 algebraic_topology.topological_simplex: Yes mathlib4#3437 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
 analysis.ODE.gronwall: 'No'
 analysis.ODE.picard_lindelof: 'No'
-analysis.analytic.basic: 'No'
+analysis.analytic.basic: No mathlib4#4275 32253a1a1071173b33dc7d6a218cf722c6feb514
 analysis.analytic.composition: 'No'
 analysis.analytic.inverse: 'No'
 analysis.analytic.isolated_zeros: 'No'
@@ -3028,7 +3028,7 @@ topology.sheaves.presheaf_of_functions: Yes mathlib4#4092 6c31dd6563a3745bf8e0b8
 topology.sheaves.punit: Yes mathlib4#4173 d39590fc8728fbf6743249802486f8c91ffe07bc
 topology.sheaves.sheaf: Yes mathlib4#4088 70fd9563a21e7b963887c9360bd29b2393e6225a
 topology.sheaves.sheaf_condition.equalizer_products: 'No'
-topology.sheaves.sheaf_condition.opens_le_cover: No mathlib4#4273 85d6221d32c37e68f05b2e42cde6cee658dae5e9
+topology.sheaves.sheaf_condition.opens_le_cover: 'No'
 topology.sheaves.sheaf_condition.pairwise_intersections: 'No'
 topology.sheaves.sheaf_condition.sites: Yes mathlib4#4150 d39590fc8728fbf6743249802486f8c91ffe07bc
 topology.sheaves.sheaf_condition.unique_gluing: 'No'

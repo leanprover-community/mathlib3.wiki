@@ -322,8 +322,12 @@ algebra.category.Group.equivalence_Group_AddGroup:
     repo: leanprover-community/mathlib
 algebra.category.Group.filtered_colimits:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/Category/GroupCat/FilteredColimits.lean
   mathlib4_pr: 4274
   ported: false
@@ -2761,7 +2765,15 @@ algebraic_geometry.presheafed_space.gluing:
 algebraic_geometry.presheafed_space.has_colimits:
   ported: false
 algebraic_geometry.prime_spectrum.basic:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/AlgebraicGeometry/PrimeSpectrum/Basic.lean
+  mathlib4_pr: 4276
   ported: false
+  source:
+    commit: a7c017d750512a352b623b1824d75da5998457d0
+    repo: leanprover-community/mathlib
 algebraic_geometry.prime_spectrum.is_open_comap_C:
   ported: false
 algebraic_geometry.prime_spectrum.maximal:
@@ -3012,7 +3024,17 @@ analysis.ODE.gronwall:
 analysis.ODE.picard_lindelof:
   ported: false
 analysis.analytic.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Analytic/Basic.lean
+  mathlib4_pr: 4275
   ported: false
+  source:
+    commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
+    repo: leanprover-community/mathlib
 analysis.analytic.composition:
   ported: false
 analysis.analytic.inverse:
@@ -17614,17 +17636,7 @@ topology.sheaves.sheaf:
 topology.sheaves.sheaf_condition.equalizer_products:
   ported: false
 topology.sheaves.sheaf_condition.opens_le_cover:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Topology/Sheaves/SheafCondition/OpensLeCover.lean
-  mathlib4_pr: 4273
   ported: false
-  source:
-    commit: 85d6221d32c37e68f05b2e42cde6cee658dae5e9
-    repo: leanprover-community/mathlib
 topology.sheaves.sheaf_condition.pairwise_intersections:
   ported: false
 topology.sheaves.sheaf_condition.sites:
