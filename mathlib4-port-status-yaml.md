@@ -389,7 +389,17 @@ algebra.category.Module.biproducts:
 algebra.category.Module.change_of_rings:
   ported: false
 algebra.category.Module.colimits:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Colimits.lean
+  mathlib4_pr: 4282
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 algebra.category.Module.epi_mono:
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/EpiMono.lean
   mathlib4_pr: 3413
