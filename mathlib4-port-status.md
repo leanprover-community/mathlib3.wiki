@@ -1843,7 +1843,7 @@ dynamics.omega_limit: Yes mathlib4#2490 f2ce6086713c78a7f880485f7917ea547a215982
 dynamics.periodic_pts: Yes mathlib4#1887 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 field_theory.abel_ruffini: 'No'
 field_theory.adjoin: 'No'
-field_theory.ax_grothendieck: 'No'
+field_theory.ax_grothendieck: Yes mathlib4#4237 4e529b03dd62b7b7d13806c3fb974d9d4848910e
 field_theory.cardinality: 'No'
 field_theory.chevalley_warning: 'No'
 field_theory.finite.basic: 'No'
@@ -3041,7 +3041,7 @@ topology.subset_properties: Yes mathlib4#1913 55d771df074d0dd020139ee1cd4b955214
 topology.support: Yes mathlib4#2002 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 topology.tactic: Yes mathlib4#2481 79abf670d5f946912964c232736e97a761f29ebb Contains
   the `continuity` tactic, which is now in `Tactic.Continuity`
-topology.tietze_extension: 'No'
+topology.tietze_extension: No mathlib4#4246 f2ce6086713c78a7f880485f7917ea547a215982
 topology.uniform_space.absolute_value: Yes mathlib4#2044 e1a7bdeb4fd826b7e71d130d34988f0a2d26a177
 topology.uniform_space.abstract_completion: Yes mathlib4#2238 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.uniform_space.basic: Yes mathlib4#1993 195fcd60ff2bfe392543bceb0ec2adcdb472db4c

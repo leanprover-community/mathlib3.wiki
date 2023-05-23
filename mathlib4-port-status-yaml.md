@@ -11064,7 +11064,12 @@ field_theory.abel_ruffini:
 field_theory.adjoin:
   ported: false
 field_theory.ax_grothendieck:
-  ported: false
+  mathlib4_file: Mathlib/FieldTheory/AxGrothendieck.lean
+  mathlib4_pr: 4237
+  ported: true
+  source:
+    commit: 4e529b03dd62b7b7d13806c3fb974d9d4848910e
+    repo: leanprover-community/mathlib
 field_theory.cardinality:
   ported: false
 field_theory.chevalley_warning:
@@ -15560,8 +15565,6 @@ ring_theory.power_basis:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/PowerBasis.lean
   mathlib4_pr: 4238
   ported: false
@@ -17563,7 +17566,17 @@ topology.tactic:
     commit: 79abf670d5f946912964c232736e97a761f29ebb
     repo: leanprover-community/mathlib
 topology.tietze_extension:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/TietzeExtension.lean
+  mathlib4_pr: 4246
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.uniform_space.absolute_value:
   mathlib4_file: Mathlib/Topology/UniformSpace/AbsoluteValue.lean
   mathlib4_pr: 2044
