@@ -12737,14 +12737,9 @@ linear_algebra.tensor_product_basis:
     commit: f784cc6142443d9ee623a20788c282112c322081
     repo: leanprover-community/mathlib
 linear_algebra.trace:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Trace.lean
   mathlib4_pr: 4264
-  ported: false
+  ported: true
   source:
     commit: 4cf7ca0e69e048b006674cf4499e5c7d296a89e0
     repo: leanprover-community/mathlib
@@ -13661,8 +13656,8 @@ number_theory.basic:
     repo: leanprover-community/mathlib
 number_theory.bernoulli:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/NumberTheory/Bernoulli.lean
@@ -15217,8 +15212,6 @@ ring_theory.hahn_series:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/HahnSeries.lean
   mathlib4_pr: 4261
   ported: false
