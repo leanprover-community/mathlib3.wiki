@@ -148,14 +148,9 @@ algebra.algebra.unitization:
     commit: 8f66240cab125b938b327d3850169d490cfbcdd8
     repo: leanprover-community/mathlib
 algebra.algebraic_card:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/AlgebraicCard.lean
   mathlib4_pr: 4236
-  ported: false
+  ported: true
   source:
     commit: 40494fe75ecbd6d2ec61711baa630cf0a7b7d064
     repo: leanprover-community/mathlib
@@ -3161,7 +3156,15 @@ analysis.calculus.deriv:
     message: 'Please wait for mathlib3#19038
 
       '
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  mathlib4_file: Mathlib/Analysis/Calculus/Deriv.lean
+  mathlib4_pr: 4242
   ported: false
+  source:
+    commit: e3fb84046afd187b710170887195d50bada934ee
+    repo: leanprover-community/mathlib
 analysis.calculus.diff_cont_on_cl:
   ported: false
 analysis.calculus.dslope:
@@ -3189,7 +3192,7 @@ analysis.calculus.fderiv.bilinear:
   - color: 1d76db
     name: blocked-by-other-PR
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Bilinear.lean
-  mathlib4_pr: 4241
+  mathlib4_pr: 4242
   ported: false
   source:
     commit: e3fb84046afd187b710170887195d50bada934ee
@@ -3220,7 +3223,7 @@ analysis.calculus.fderiv.mul:
   - color: 1d76db
     name: blocked-by-other-PR
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Mul.lean
-  mathlib4_pr: 4241
+  mathlib4_pr: 4242
   ported: false
   source:
     commit: e3fb84046afd187b710170887195d50bada934ee
@@ -9489,17 +9492,7 @@ data.nat.prime_fin:
 data.nat.prime_norm_num:
   comment:
     message: meta code, do not port directly, instead rewrite the tactic
-  labels:
-  - color: 06e039
-    name: ready-to-merge
-  - color: 33DBEC
-    name: meta
-  mathlib4_file: Mathlib/Tactic/NormNum/Prime.lean
-  mathlib4_pr: 3892
   ported: false
-  source:
-    commit: 10b4e499f43088dd3bb7b5796184ad5216648ab1
-    repo: leanprover-community/mathlib
 data.nat.psub:
   mathlib4_file: Mathlib/Data/Nat/PSub.lean
   mathlib4_pr: 806
@@ -11125,18 +11118,9 @@ field_theory.minpoly.basic:
     commit: df0098f0db291900600f32070f6abb3e178be2ba
     repo: leanprover-community/mathlib
 field_theory.minpoly.field:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/FieldTheory/Minpoly/Field.lean
-  mathlib4_pr: 4238
-  ported: false
+  mathlib4_pr: 4232
+  ported: true
   source:
     commit: cbdf7b565832144d024caa5a550117c6df0204a5
     repo: leanprover-community/mathlib

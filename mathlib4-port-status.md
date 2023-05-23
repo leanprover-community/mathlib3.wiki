@@ -56,7 +56,7 @@ algebra.algebra.subalgebra.pointwise: Yes mathlib4#2913 b2c707cd190a58ea0565c866
 algebra.algebra.subalgebra.tower: Yes mathlib4#2790 a35ddf20601f85f78cd57e7f5b09ed528d71b7af
 algebra.algebra.tower: Yes mathlib4#2548 71150516f28d9826c7341f8815b31f7d8770c212
 algebra.algebra.unitization: Yes mathlib4#2892 8f66240cab125b938b327d3850169d490cfbcdd8
-algebra.algebraic_card: No mathlib4#4236 40494fe75ecbd6d2ec61711baa630cf0a7b7d064
+algebra.algebraic_card: Yes mathlib4#4236 40494fe75ecbd6d2ec61711baa630cf0a7b7d064
 algebra.associated: Yes mathlib4#1098 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
 algebra.big_operators.associated: Yes mathlib4#1943 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.big_operators.basic: Yes mathlib4#1628 fa2309577c7009ea243cffdf990cd6c84f0ad497
@@ -562,7 +562,8 @@ analysis.calculus.conformal.normed_space: 'No'
 analysis.calculus.cont_diff: 'No'
 analysis.calculus.cont_diff_def: 'No'
 analysis.calculus.darboux: 'No'
-analysis.calculus.deriv: 'No Please wait for mathlib3#19038
+analysis.calculus.deriv: 'No mathlib4#4242 e3fb84046afd187b710170887195d50bada934ee
+  Please wait for mathlib3#19038
 
   '
 analysis.calculus.diff_cont_on_cl: 'No'
@@ -571,11 +572,11 @@ analysis.calculus.extend_deriv: 'No'
 analysis.calculus.fderiv.add: Yes mathlib4#4211 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.basic: Yes mathlib4#4132 e3fb84046afd187b710170887195d50bada934ee
   Please do not port without pinging @urkud
-analysis.calculus.fderiv.bilinear: No mathlib4#4241 e3fb84046afd187b710170887195d50bada934ee
+analysis.calculus.fderiv.bilinear: No mathlib4#4242 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.comp: Yes mathlib4#4184 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.equiv: Yes mathlib4#4210 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.linear: Yes mathlib4#4177 e3fb84046afd187b710170887195d50bada934ee
-analysis.calculus.fderiv.mul: No mathlib4#4241 e3fb84046afd187b710170887195d50bada934ee
+analysis.calculus.fderiv.mul: No mathlib4#4242 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.prod: Yes mathlib4#4208 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.restrict_scalars: Yes mathlib4#4186 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv_analytic: 'No'
@@ -1605,8 +1606,7 @@ data.nat.periodic: Yes mathlib4#2235 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 data.nat.pow: Yes mathlib4#1050 3e00d81bdcbf77c8188bbd18f5524ddc3ed8cac6
 data.nat.prime: Yes mathlib4#1156 8631e2d5ea77f6c13054d9151d82b83069680cb1
 data.nat.prime_fin: Yes mathlib4#1759 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
-data.nat.prime_norm_num: No mathlib4#3892 10b4e499f43088dd3bb7b5796184ad5216648ab1
-  meta code, do not port directly, instead rewrite the tactic
+data.nat.prime_norm_num: No meta code, do not port directly, instead rewrite the tactic
 data.nat.psub: Yes mathlib4#806 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 data.nat.set: Yes mathlib4#961 cf9386b56953fb40904843af98b7a80757bbe7f9
 data.nat.size: Yes mathlib4#1140 18a5306c091183ac90884daa9373fa3b178e8607
@@ -1860,7 +1860,7 @@ field_theory.is_alg_closed.classification: 'No'
 field_theory.krull_topology: 'No'
 field_theory.laurent: 'No'
 field_theory.minpoly.basic: Yes mathlib4#4216 df0098f0db291900600f32070f6abb3e178be2ba
-field_theory.minpoly.field: No mathlib4#4238 cbdf7b565832144d024caa5a550117c6df0204a5
+field_theory.minpoly.field: Yes mathlib4#4232 cbdf7b565832144d024caa5a550117c6df0204a5
 field_theory.minpoly.is_integrally_closed: 'No'
 field_theory.mv_polynomial: Yes mathlib4#3372 039a089d2a4b93c761b234f3e5f5aeb752bac60f
 field_theory.normal: 'No'
