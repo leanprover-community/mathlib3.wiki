@@ -845,13 +845,13 @@ category_theory.abelian.generator: Yes mathlib4#3924 f0c8bf9245297a541f468be517f
 category_theory.abelian.homology: Yes mathlib4#3882 956af7c76589f444f2e1313911bad16366ea476d
 category_theory.abelian.images: Yes mathlib4#2676 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
 category_theory.abelian.injective: 'No'
-category_theory.abelian.injective_resolution: No mathlib4#4059 f0c8bf9245297a541f468be517f1bde6195105e9
+category_theory.abelian.injective_resolution: No mathlib4#4284 f0c8bf9245297a541f468be517f1bde6195105e9
 category_theory.abelian.left_derived: 'No'
 category_theory.abelian.non_preadditive: Yes mathlib4#2752 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.abelian.opposite: Yes mathlib4#3595 a5ff45a1c92c278b03b52459a620cfd9c49ebc80
 category_theory.abelian.projective: 'No'
 category_theory.abelian.pseudoelements: Yes mathlib4#3843 70fd9563a21e7b963887c9360bd29b2393e6225a
-category_theory.abelian.right_derived: 'No'
+category_theory.abelian.right_derived: No mathlib4#4284 024a4231815538ac739f52d08dd20a55da0d6b23
 category_theory.abelian.subobject: Yes mathlib4#3607 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.abelian.transfer: Yes mathlib4#3424 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.action: Yes mathlib4#3657 aa812bd12a4dbbd2c129b38205f222df282df26d
@@ -2932,6 +2932,7 @@ topology.filter: Yes mathlib4#2117 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.gluing: No mathlib4#3987 178a32653e369dce2da68dc6b2694e385d484ef1
 topology.hom.open: Yes mathlib4#2172 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 topology.homeomorph: Yes mathlib4#2004 3b267e70a936eebb21ab546f49a8df34dd300b25
+topology.homotopy.H_spaces: 'No'
 topology.homotopy.basic: Yes mathlib4#2825 11c53f174270aa43140c0b26dabce5fc4a253e80
 topology.homotopy.contractible: Yes mathlib4#3960 16728b3064a1751103e1dc2815ed8d00560e0d87
 topology.homotopy.equiv: Yes mathlib4#2919 3d7987cda72abc473c7cdbbb075170e9ac620042
