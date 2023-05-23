@@ -9580,7 +9580,17 @@ data.nat.sqrt_norm_num:
     message: meta code, do not port directly, instead rewrite the tactic
   ported: false
 data.nat.squarefree:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Nat/Squarefree.lean
+  mathlib4_pr: 4278
   ported: false
+  source:
+    commit: 3c1368cac4abd5a5cbe44317ba7e87379d51ed88
+    repo: leanprover-community/mathlib
 data.nat.succ_pred:
   mathlib4_file: Mathlib/Data/Nat/SuccPred.lean
   mathlib4_pr: 1480
@@ -13206,10 +13216,10 @@ measure_theory.function.special_functions.is_R_or_C:
     repo: leanprover-community/mathlib
 measure_theory.function.strongly_measurable.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Function/StronglyMeasurable/Basic.lean
   mathlib4_pr: 4226
   ported: false
@@ -15187,8 +15197,6 @@ ring_theory.fractional_ideal:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/FractionalIdeal.lean
   mathlib4_pr: 4243
   ported: false
