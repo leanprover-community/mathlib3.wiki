@@ -12008,14 +12008,9 @@ linear_algebra.alternating:
     commit: 284fdd2962e67d2932fa3a79ce19fcf92d38e228
     repo: leanprover-community/mathlib
 linear_algebra.annihilating_polynomial:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/AnnihilatingPolynomial.lean
   mathlib4_pr: 4252
-  ported: false
+  ported: true
   source:
     commit: d3e8e0a0237c10c2627bf52c246b15ff8e7df4c0
     repo: leanprover-community/mathlib
@@ -13658,7 +13653,17 @@ number_theory.basic:
     commit: 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
     repo: leanprover-community/mathlib
 number_theory.bernoulli:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/NumberTheory/Bernoulli.lean
+  mathlib4_pr: 4259
   ported: false
+  source:
+    commit: 2196ab363eb097c008d4497125e0dde23fb36db2
+    repo: leanprover-community/mathlib
 number_theory.bernoulli_polynomials:
   ported: false
 number_theory.bertrand:
