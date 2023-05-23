@@ -2774,8 +2774,12 @@ algebraic_geometry.presheafed_space.has_colimits:
   ported: false
 algebraic_geometry.prime_spectrum.basic:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/AlgebraicGeometry/PrimeSpectrum/Basic.lean
   mathlib4_pr: 4276
   ported: false
@@ -15420,10 +15424,10 @@ ring_theory.kaehler:
   ported: false
 ring_theory.laurent_series:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/LaurentSeries.lean
   mathlib4_pr: 4283
   ported: false
