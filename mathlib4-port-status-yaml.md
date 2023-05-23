@@ -3575,8 +3575,6 @@ analysis.convex.side:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/Convex/Side.lean
   mathlib4_pr: 4250
   ported: false
@@ -11997,10 +11995,10 @@ linear_algebra.alternating:
     repo: leanprover-community/mathlib
 linear_algebra.annihilating_polynomial:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/AnnihilatingPolynomial.lean
   mathlib4_pr: 4252
   ported: false
@@ -12051,10 +12049,10 @@ linear_algebra.bilinear_map:
     repo: leanprover-community/mathlib
 linear_algebra.charpoly.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Charpoly/Basic.lean
   mathlib4_pr: 4251
   ported: false
