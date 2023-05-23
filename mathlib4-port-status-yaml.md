@@ -15282,14 +15282,9 @@ ring_theory.ideal.operations:
     commit: e7f0ddbf65bd7181a85edb74b64bdc35ba4bdc74
     repo: leanprover-community/mathlib
 ring_theory.ideal.over:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Ideal/Over.lean
   mathlib4_pr: 4270
-  ported: false
+  ported: true
   source:
     commit: 198cb64d5c961e1a8d0d3e219feb7058d5353861
     repo: leanprover-community/mathlib
