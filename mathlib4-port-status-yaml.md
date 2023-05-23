@@ -11039,6 +11039,8 @@ data.zmod.quotient:
   labels:
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Data/ZMod/Quotient.lean
   mathlib4_pr: 4074
   ported: false
