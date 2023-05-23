@@ -2771,7 +2771,15 @@ algebraic_geometry.presheafed_space:
 algebraic_geometry.presheafed_space.gluing:
   ported: false
 algebraic_geometry.presheafed_space.has_colimits:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/AlgebraicGeometry/PresheafedSpace/HasColimits.lean
+  mathlib4_pr: 4285
   ported: false
+  source:
+    commit: 178a32653e369dce2da68dc6b2694e385d484ef1
+    repo: leanprover-community/mathlib
 algebraic_geometry.prime_spectrum.basic:
   labels:
   - color: ffee44
