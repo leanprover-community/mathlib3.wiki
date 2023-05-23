@@ -11064,17 +11064,7 @@ field_theory.abel_ruffini:
 field_theory.adjoin:
   ported: false
 field_theory.ax_grothendieck:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/FieldTheory/AxGrothendieck.lean
-  mathlib4_pr: 4237
   ported: false
-  source:
-    commit: 4e529b03dd62b7b7d13806c3fb974d9d4848910e
-    repo: leanprover-community/mathlib
 field_theory.cardinality:
   ported: false
 field_theory.chevalley_warning:
