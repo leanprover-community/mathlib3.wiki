@@ -11134,6 +11134,8 @@ field_theory.intermediate_field:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/FieldTheory/IntermediateField.lean
   mathlib4_pr: 4258
   ported: false
@@ -12355,10 +12357,10 @@ linear_algebra.matrix.charpoly.linear_map:
     repo: leanprover-community/mathlib
 linear_algebra.matrix.charpoly.minpoly:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Charpoly/Minpoly.lean
   mathlib4_pr: 4266
   ported: false
