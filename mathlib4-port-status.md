@@ -2913,7 +2913,7 @@ topology.continuous_function.stone_weierstrass: 'No'
 topology.continuous_function.t0_sierpinski: Yes mathlib4#2240 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.continuous_function.units: 'No'
 topology.continuous_function.weierstrass: 'No'
-topology.continuous_function.zero_at_infty: 'No'
+topology.continuous_function.zero_at_infty: No mathlib4#4255 d3af0609f6db8691dffdc3e1fb7feb7da72698f2
 topology.continuous_on: Yes mathlib4#1907 55d771df074d0dd020139ee1cd4b95521422df9f
 topology.covering: Yes mathlib4#3031 b8c810e2aac4a30bf8cda1e1c38d4f2e6065b2e7
 topology.dense_embedding: Yes mathlib4#2003 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46

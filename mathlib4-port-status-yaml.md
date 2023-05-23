@@ -3156,6 +3156,9 @@ analysis.calculus.deriv:
     message: 'Please wait for mathlib3#19038
 
       '
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv.lean
   mathlib4_pr: 4254
   ported: false
@@ -3185,6 +3188,9 @@ analysis.calculus.fderiv.basic:
     commit: e3fb84046afd187b710170887195d50bada934ee
     repo: leanprover-community/mathlib
 analysis.calculus.fderiv.bilinear:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Bilinear.lean
   mathlib4_pr: 4254
   ported: false
@@ -3213,6 +3219,9 @@ analysis.calculus.fderiv.linear:
     commit: e3fb84046afd187b710170887195d50bada934ee
     repo: leanprover-community/mathlib
 analysis.calculus.fderiv.mul:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Mul.lean
   mathlib4_pr: 4254
   ported: false
@@ -16774,7 +16783,17 @@ topology.continuous_function.units:
 topology.continuous_function.weierstrass:
   ported: false
 topology.continuous_function.zero_at_infty:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/ContinuousFunction/ZeroAtInfty.lean
+  mathlib4_pr: 4255
   ported: false
+  source:
+    commit: d3af0609f6db8691dffdc3e1fb7feb7da72698f2
+    repo: leanprover-community/mathlib
 topology.continuous_on:
   mathlib4_file: Mathlib/Topology/ContinuousOn.lean
   mathlib4_pr: 1907
@@ -17608,10 +17627,12 @@ topology.tactic:
     repo: leanprover-community/mathlib
 topology.tietze_extension:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/TietzeExtension.lean
   mathlib4_pr: 4246
   ported: false
