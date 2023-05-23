@@ -15014,10 +15014,8 @@ ring_theory.adjoin.field:
   ported: false
 ring_theory.adjoin.power_basis:
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   - color: E96E5B
@@ -15212,17 +15210,7 @@ ring_theory.flat:
     commit: 62c0a4ef1441edb463095ea02a06e87f3dfe135c
     repo: leanprover-community/mathlib
 ring_theory.fractional_ideal:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/RingTheory/FractionalIdeal.lean
-  mathlib4_pr: 4243
   ported: false
-  source:
-    commit: ed90a7d327c3a5caf65a6faf7e8a0d63c4605df7
-    repo: leanprover-community/mathlib
 ring_theory.free_comm_ring:
   mathlib4_file: Mathlib/RingTheory/FreeCommRing.lean
   mathlib4_pr: 3994
