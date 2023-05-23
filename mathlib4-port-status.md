@@ -2948,7 +2948,7 @@ topology.instances.matrix: Yes mathlib4#3655 3e068ece210655b7b9a9477c3aff38a4924
 topology.instances.nat: Yes mathlib4#2616 620af85adf5cd4282f962eb060e6e562e3e0c0ba
 topology.instances.nnreal: Yes mathlib4#2672 32253a1a1071173b33dc7d6a218cf722c6feb514
 topology.instances.rat: Yes mathlib4#2643 560891c425c743b1a25d4f8447cce6dd60947c1a
-topology.instances.rat_lemmas: 'No'
+topology.instances.rat_lemmas: No mathlib4#4277 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 topology.instances.real: Yes mathlib4#2633 9a59dcb7a2d06bf55da57b9030169219980660cd
 topology.instances.real_vector_space: Yes mathlib4#3270 70fd9563a21e7b963887c9360bd29b2393e6225a
 topology.instances.sign: Yes mathlib4#2100 4c19a16e4b705bf135cf9a80ac18fcc99c438514
