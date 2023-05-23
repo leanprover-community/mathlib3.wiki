@@ -2590,7 +2590,7 @@ ring_theory.adjoin.fg: Yes mathlib4#3948 c4658a649d216f57e99621708b09dcb3dcccbd2
 ring_theory.adjoin.field: 'No'
 ring_theory.adjoin.power_basis: 'No'
 ring_theory.adjoin.tower: Yes mathlib4#3210 70fd9563a21e7b963887c9360bd29b2393e6225a
-ring_theory.adjoin_root: 'No'
+ring_theory.adjoin_root: No mathlib4#4271 949dc57e616a621462062668c9f39e4e17b64b69
 ring_theory.algebra_tower: Yes mathlib4#2586 94825b2b0b982306be14d891c4f063a1eca4f370
 ring_theory.algebraic: Yes mathlib4#4217 2196ab363eb097c008d4497125e0dde23fb36db2
 ring_theory.algebraic_independent: No mathlib4#4263 949dc57e616a621462062668c9f39e4e17b64b69
@@ -2646,7 +2646,7 @@ ring_theory.ideal.local_ring: Yes mathlib4#4066 ec1c7d810034d4202b0dd239112d1792
 ring_theory.ideal.minimal_prime: Yes mathlib4#4146 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.ideal.norm: 'No'
 ring_theory.ideal.operations: Yes mathlib4#2701 e7f0ddbf65bd7181a85edb74b64bdc35ba4bdc74
-ring_theory.ideal.over: 'No'
+ring_theory.ideal.over: No mathlib4#4270 198cb64d5c961e1a8d0d3e219feb7058d5353861
 ring_theory.ideal.prod: Yes mathlib4#2877 052f6013363326d50cb99c6939814a4b8eb7b301
 ring_theory.ideal.quotient: Yes mathlib4#2412 949dc57e616a621462062668c9f39e4e17b64b69
 ring_theory.ideal.quotient_operations: Yes mathlib4#2757 d3acee0d776b15ffb8318f327325ff343cc8bdcc
