@@ -12344,7 +12344,19 @@ linear_algebra.matrix.charpoly.linear_map:
     commit: 62c0a4ef1441edb463095ea02a06e87f3dfe135c
     repo: leanprover-community/mathlib
 linear_algebra.matrix.charpoly.minpoly:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/Charpoly/Minpoly.lean
+  mathlib4_pr: 4266
   ported: false
+  source:
+    commit: 7ae139f966795f684fc689186f9ccbaedd31bf31
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.circulant:
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Circulant.lean
   mathlib4_pr: 3465
@@ -15210,8 +15222,12 @@ ring_theory.graded_algebra.radical:
     repo: leanprover-community/mathlib
 ring_theory.hahn_series:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/HahnSeries.lean
   mathlib4_pr: 4261
   ported: false
