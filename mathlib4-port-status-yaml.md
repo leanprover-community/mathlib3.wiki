@@ -12423,12 +12423,12 @@ linear_algebra.matrix.sesquilinear_form:
   ported: false
 linear_algebra.matrix.special_linear_group:
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/SpecialLinearGroup.lean
   mathlib4_pr: 3710
   ported: false
@@ -13130,8 +13130,6 @@ measure_theory.function.strongly_measurable.basic:
     name: WIP
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/MeasureTheory/Function/StronglyMeasurable/Basic.lean
   mathlib4_pr: 4226
   ported: false
