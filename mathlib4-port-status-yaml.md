@@ -326,8 +326,6 @@ algebra.category.Group.filtered_colimits:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/Category/GroupCat/FilteredColimits.lean
   mathlib4_pr: 4274
   ported: false
@@ -3025,8 +3023,8 @@ analysis.ODE.picard_lindelof:
   ported: false
 analysis.analytic.basic:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: c5c5c5
+    name: please-adopt
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Analytic/Basic.lean
