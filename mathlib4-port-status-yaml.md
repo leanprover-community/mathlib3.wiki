@@ -11133,8 +11133,8 @@ field_theory.galois:
   ported: false
 field_theory.intermediate_field:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/FieldTheory/IntermediateField.lean
@@ -15192,9 +15192,25 @@ ring_theory.graded_algebra.radical:
     commit: f1944b30c97c5eb626e498307dec8b022a05bd0a
     repo: leanprover-community/mathlib
 ring_theory.hahn_series:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/HahnSeries.lean
+  mathlib4_pr: 4261
   ported: false
+  source:
+    commit: a484a7d0eade4e1268f4fb402859b6686037f965
+    repo: leanprover-community/mathlib
 ring_theory.henselian:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Henselian.lean
+  mathlib4_pr: 4260
   ported: false
+  source:
+    commit: d1accf4f9cddb3666c6e8e4da0ac2d19c4ed73f0
+    repo: leanprover-community/mathlib
 ring_theory.ideal.associated_prime:
   mathlib4_file: Mathlib/RingTheory/Ideal/AssociatedPrime.lean
   mathlib4_pr: 3810
