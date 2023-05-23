@@ -15210,10 +15210,10 @@ ring_theory.hahn_series:
     repo: leanprover-community/mathlib
 ring_theory.henselian:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Henselian.lean
   mathlib4_pr: 4260
   ported: false
@@ -15403,10 +15403,10 @@ ring_theory.localization.integer:
     repo: leanprover-community/mathlib
 ring_theory.localization.integral:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Localization/Integral.lean
   mathlib4_pr: 4231
   ported: false
