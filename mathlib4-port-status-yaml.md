@@ -12071,8 +12071,6 @@ linear_algebra.charpoly.basic:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/LinearAlgebra/Charpoly/Basic.lean
   mathlib4_pr: 4262
   ported: false
@@ -12264,8 +12262,6 @@ linear_algebra.free_module.strong_rank_condition:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/LinearAlgebra/FreeModule/StrongRankCondition.lean
   mathlib4_pr: 4262
   ported: false
