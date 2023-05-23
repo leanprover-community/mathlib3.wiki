@@ -497,10 +497,12 @@ algebra.category.Ring.instances:
     repo: leanprover-community/mathlib
 algebra.category.Ring.limits:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/Category/Ring/Limits.lean
   mathlib4_pr: 4235
   ported: false
