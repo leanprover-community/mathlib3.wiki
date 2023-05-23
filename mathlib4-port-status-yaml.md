@@ -12030,8 +12030,6 @@ linear_algebra.basis:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 4257
   ported: true
   source:
@@ -12067,12 +12065,16 @@ linear_algebra.bilinear_map:
     repo: leanprover-community/mathlib
 linear_algebra.charpoly.basic:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/LinearAlgebra/Charpoly/Basic.lean
-  mathlib4_pr: 4251
+  mathlib4_pr: 4262
   ported: false
   source:
     commit: d3e8e0a0237c10c2627bf52c246b15ff8e7df4c0
@@ -12255,7 +12257,21 @@ linear_algebra.free_module.rank:
     commit: 465d4301d8da5945ef1dc1b29fb34c2f2b315ac4
     repo: leanprover-community/mathlib
 linear_algebra.free_module.strong_rank_condition:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/LinearAlgebra/FreeModule/StrongRankCondition.lean
+  mathlib4_pr: 4262
   ported: false
+  source:
+    commit: f37e88f3ec14ee5eab18a9330ace717740e9c92c
+    repo: leanprover-community/mathlib
 linear_algebra.general_linear_group:
   mathlib4_file: Mathlib/LinearAlgebra/GeneralLinearGroup.lean
   mathlib4_pr: 2035
@@ -12686,8 +12702,6 @@ linear_algebra.std_basis:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 4257
   ported: true
   source:
