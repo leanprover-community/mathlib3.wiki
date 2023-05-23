@@ -11065,10 +11065,10 @@ field_theory.adjoin:
   ported: false
 field_theory.ax_grothendieck:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/FieldTheory/AxGrothendieck.lean
   mathlib4_pr: 4237
   ported: false
@@ -16938,8 +16938,6 @@ topology.instances.irrational:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/Instances/Irrational.lean
   mathlib4_pr: 4244
   ported: false
