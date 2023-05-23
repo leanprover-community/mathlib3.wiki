@@ -1854,7 +1854,7 @@ field_theory.finite.trace: 'No'
 field_theory.finiteness: Yes mathlib4#3373 039a089d2a4b93c761b234f3e5f5aeb752bac60f
 field_theory.fixed: 'No'
 field_theory.galois: 'No'
-field_theory.intermediate_field: 'No'
+field_theory.intermediate_field: No mathlib4#4258 c596622fccd6e0321979d94931c964054dea2d26
 field_theory.is_alg_closed.algebraic_closure: 'No'
 field_theory.is_alg_closed.basic: 'No'
 field_theory.is_alg_closed.classification: 'No'

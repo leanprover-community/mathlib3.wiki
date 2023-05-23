@@ -9523,8 +9523,8 @@ data.nat.prime_norm_num:
   comment:
     message: meta code, do not port directly, instead rewrite the tactic
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Nat/PrimeNormNum.lean
   mathlib4_pr: 4253
   ported: false
@@ -11132,7 +11132,17 @@ field_theory.fixed:
 field_theory.galois:
   ported: false
 field_theory.intermediate_field:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/FieldTheory/IntermediateField.lean
+  mathlib4_pr: 4258
   ported: false
+  source:
+    commit: c596622fccd6e0321979d94931c964054dea2d26
+    repo: leanprover-community/mathlib
 field_theory.is_alg_closed.algebraic_closure:
   ported: false
 field_theory.is_alg_closed.basic:
@@ -17011,10 +17021,10 @@ topology.instances.int:
     repo: leanprover-community/mathlib
 topology.instances.irrational:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Instances/Irrational.lean
   mathlib4_pr: 4244
   ported: false
