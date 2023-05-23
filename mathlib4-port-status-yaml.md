@@ -3254,8 +3254,6 @@ analysis.calculus.formal_multilinear_series:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/FormalMultilinearSeries.lean
   mathlib4_pr: 4114
   ported: false
@@ -17627,6 +17625,8 @@ topology.tactic:
     repo: leanprover-community/mathlib
 topology.tietze_extension:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: ffee44
     name: awaiting-review
   - color: 006B75
