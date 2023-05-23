@@ -4070,7 +4070,17 @@ analysis.normed_space.finite_dimension:
     commit: 9425b6f8220e53b059f5a4904786c3c4b50fc057
     repo: leanprover-community/mathlib
 analysis.normed_space.hahn_banach.extension:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/NormedSpace/HahnBanach/Extension.lean
+  mathlib4_pr: 4268
   ported: false
+  source:
+    commit: 915591b2bb3ea303648db07284a161a7f2a9e3d4
+    repo: leanprover-community/mathlib
 analysis.normed_space.hahn_banach.separation:
   ported: false
 analysis.normed_space.indicator_function:
@@ -12349,8 +12359,6 @@ linear_algebra.matrix.charpoly.minpoly:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Charpoly/Minpoly.lean
   mathlib4_pr: 4266
   ported: false
@@ -14256,18 +14264,9 @@ order.filter.cofinite:
 order.filter.countable_Inter:
   mathlib4_file: Mathlib/Order/Filter/CountableInter.lean
   mathlib4_pr: 1803
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4209
   ported: true
   source:
-    commit: 8631e2d5ea77f6c13054d9151d82b83069680cb1
+    commit: b9e46fe101fc897fb2e7edaf0bf1f09ea49eb81a
     repo: leanprover-community/mathlib
 order.filter.curry:
   mathlib4_file: Mathlib/Order/Filter/Curry.lean
@@ -16087,18 +16086,9 @@ testing.slim_check.testable:
 topology.G_delta:
   mathlib4_file: Mathlib/Topology/GDelta.lean
   mathlib4_pr: 2064
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4209
   ported: true
   source:
-    commit: b363547b3113d350d053abdf2884e9850a56b205
+    commit: b9e46fe101fc897fb2e7edaf0bf1f09ea49eb81a
     repo: leanprover-community/mathlib
 topology.alexandroff:
   mathlib4_file: Mathlib/Topology/Alexandroff.lean
@@ -17215,18 +17205,9 @@ topology.metric_space.antilipschitz:
 topology.metric_space.baire:
   mathlib4_file: Mathlib/Topology/MetricSpace/Baire.lean
   mathlib4_pr: 3315
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4209
   ported: true
   source:
-    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    commit: b9e46fe101fc897fb2e7edaf0bf1f09ea49eb81a
     repo: leanprover-community/mathlib
 topology.metric_space.basic:
   mathlib4_file: Mathlib/Topology/MetricSpace/Basic.lean

@@ -744,7 +744,7 @@ analysis.normed_space.exponential: 'No'
 analysis.normed_space.extend: Yes mathlib4#4069 3f655f5297b030a87d641ad4e825af8d9679eb0b
 analysis.normed_space.extr: Yes mathlib4#3418 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 analysis.normed_space.finite_dimension: Yes mathlib4#4123 9425b6f8220e53b059f5a4904786c3c4b50fc057
-analysis.normed_space.hahn_banach.extension: 'No'
+analysis.normed_space.hahn_banach.extension: No mathlib4#4268 915591b2bb3ea303648db07284a161a7f2a9e3d4
 analysis.normed_space.hahn_banach.separation: 'No'
 analysis.normed_space.indicator_function: Yes mathlib4#2774 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 analysis.normed_space.int: Yes mathlib4#2848 5cc2dfdd3e92f340411acea4427d701dc7ed26f8
@@ -2459,7 +2459,7 @@ order.filter.at_top_bot: Yes mathlib4#1795 1f0096e6caa61e9c849ec2adbd227e960e9df
 order.filter.bases: Yes mathlib4#1791 996b0ff959da753a555053a480f36e5f264d4207
 order.filter.basic: Yes mathlib4#1750 e1a7bdeb4fd826b7e71d130d34988f0a2d26a177
 order.filter.cofinite: Yes mathlib4#1813 8631e2d5ea77f6c13054d9151d82b83069680cb1
-order.filter.countable_Inter: Yes mathlib4#1803 8631e2d5ea77f6c13054d9151d82b83069680cb1
+order.filter.countable_Inter: Yes mathlib4#1803 b9e46fe101fc897fb2e7edaf0bf1f09ea49eb81a
 order.filter.curry: Yes mathlib4#1773 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 order.filter.ennreal: Yes mathlib4#2512 52932b3a083d4142e78a15dc928084a22fea9ba0
 order.filter.extr: Yes mathlib4#1785 1f0096e6caa61e9c849ec2adbd227e960e9dff58
@@ -2802,7 +2802,7 @@ testing.slim_check.functions: 'No'
 testing.slim_check.gen: 'No'
 testing.slim_check.sampleable: 'No'
 testing.slim_check.testable: 'No'
-topology.G_delta: Yes mathlib4#2064 b363547b3113d350d053abdf2884e9850a56b205
+topology.G_delta: Yes mathlib4#2064 b9e46fe101fc897fb2e7edaf0bf1f09ea49eb81a
 topology.alexandroff: Yes mathlib4#2229 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.algebra.affine: Yes mathlib4#2693 717c073262cd9d59b1a1dcda7e8ab570c5b63370
 topology.algebra.algebra: Yes mathlib4#3271 43afc5ad87891456c57b5a183e3e617d67c2b1db
@@ -2963,7 +2963,7 @@ topology.locally_finite: Yes mathlib4#1877 55d771df074d0dd020139ee1cd4b95521422d
 topology.maps: Yes mathlib4#1873 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.metric_space.algebra: Yes mathlib4#2660 14d34b71b6d896b6e5f1ba2ec9124b9cd1f90fca
 topology.metric_space.antilipschitz: Yes mathlib4#2635 97f079b7e89566de3a1143f887713667328c38ba
-topology.metric_space.baire: Yes mathlib4#3315 f2ce6086713c78a7f880485f7917ea547a215982
+topology.metric_space.baire: Yes mathlib4#3315 b9e46fe101fc897fb2e7edaf0bf1f09ea49eb81a
 topology.metric_space.basic: Yes mathlib4#2425 8000bbbe2e9d39b84edb993d88781f536a8a3fa8
 topology.metric_space.cantor_scheme: Yes mathlib4#3498 49b7f94aab3a3bdca1f9f34c5d818afb253b3993
 topology.metric_space.cau_seq_filter: Yes mathlib4#2852 f2ce6086713c78a7f880485f7917ea547a215982
