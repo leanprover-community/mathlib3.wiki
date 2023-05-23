@@ -15220,14 +15220,9 @@ ring_theory.graded_algebra.radical:
     commit: f1944b30c97c5eb626e498307dec8b022a05bd0a
     repo: leanprover-community/mathlib
 ring_theory.hahn_series:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/HahnSeries.lean
   mathlib4_pr: 4261
-  ported: false
+  ported: true
   source:
     commit: a484a7d0eade4e1268f4fb402859b6686037f965
     repo: leanprover-community/mathlib

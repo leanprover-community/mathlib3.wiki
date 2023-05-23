@@ -2636,7 +2636,7 @@ ring_theory.graded_algebra.basic: Yes mathlib4#4143 70fd9563a21e7b963887c9360bd2
 ring_theory.graded_algebra.homogeneous_ideal: Yes mathlib4#4159 4e861f25ba5ceef42ba0712d8ffeb32f38ad6441
 ring_theory.graded_algebra.homogeneous_localization: Yes mathlib4#4155 831c494092374cfe9f50591ed0ac81a25efc5b86
 ring_theory.graded_algebra.radical: Yes mathlib4#4223 f1944b30c97c5eb626e498307dec8b022a05bd0a
-ring_theory.hahn_series: No mathlib4#4261 a484a7d0eade4e1268f4fb402859b6686037f965
+ring_theory.hahn_series: Yes mathlib4#4261 a484a7d0eade4e1268f4fb402859b6686037f965
 ring_theory.henselian: Yes mathlib4#4260 d1accf4f9cddb3666c6e8e4da0ac2d19c4ed73f0
 ring_theory.ideal.associated_prime: Yes mathlib4#3810 f0c8bf9245297a541f468be517f1bde6195105e9
 ring_theory.ideal.basic: Yes mathlib4#2283 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
