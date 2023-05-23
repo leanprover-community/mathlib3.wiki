@@ -3934,6 +3934,8 @@ analysis.normed.group.seminorm:
   source:
     commit: 09079525fd01b3dda35e96adaa08d2f943e1648c
     repo: leanprover-community/mathlib
+analysis.normed.mul_action:
+  ported: false
 analysis.normed.order.basic:
   mathlib4_file: Mathlib/Analysis/Normed/Order/Basic.lean
   mathlib4_pr: 3391
