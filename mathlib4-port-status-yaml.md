@@ -12071,8 +12071,10 @@ linear_algebra.charpoly.basic:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/LinearAlgebra/Charpoly/Basic.lean
-  mathlib4_pr: 4262
+  mathlib4_pr: 4264
   ported: false
   source:
     commit: d3e8e0a0237c10c2627bf52c246b15ff8e7df4c0
@@ -12262,8 +12264,10 @@ linear_algebra.free_module.strong_rank_condition:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/LinearAlgebra/FreeModule/StrongRankCondition.lean
-  mathlib4_pr: 4262
+  mathlib4_pr: 4264
   ported: false
   source:
     commit: f37e88f3ec14ee5eab18a9330ace717740e9c92c
@@ -12750,7 +12754,21 @@ linear_algebra.tensor_product_basis:
     commit: f784cc6142443d9ee623a20788c282112c322081
     repo: leanprover-community/mathlib
 linear_algebra.trace:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/LinearAlgebra/Trace.lean
+  mathlib4_pr: 4264
   ported: false
+  source:
+    commit: 4cf7ca0e69e048b006674cf4499e5c7d296a89e0
+    repo: leanprover-community/mathlib
 linear_algebra.unitary_group:
   mathlib4_file: Mathlib/LinearAlgebra/UnitaryGroup.lean
   mathlib4_pr: 3699

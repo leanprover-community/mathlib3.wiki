@@ -2039,7 +2039,7 @@ linear_algebra.basis.bilinear: Yes mathlib4#2546 87c54600fe3cdc7d32ff5b50873ac72
 linear_algebra.bilinear_form: Yes mathlib4#4202 f0c8bf9245297a541f468be517f1bde6195105e9
 linear_algebra.bilinear_form.tensor_product: Yes mathlib4#4233 f0c8bf9245297a541f468be517f1bde6195105e9
 linear_algebra.bilinear_map: Yes mathlib4#2434 87c54600fe3cdc7d32ff5b50873ac724d86aef8d
-linear_algebra.charpoly.basic: No mathlib4#4262 d3e8e0a0237c10c2627bf52c246b15ff8e7df4c0
+linear_algebra.charpoly.basic: No mathlib4#4264 d3e8e0a0237c10c2627bf52c246b15ff8e7df4c0
 linear_algebra.charpoly.to_matrix: 'No'
 linear_algebra.clifford_algebra.basic: 'No'
 linear_algebra.clifford_algebra.conjugation: 'No'
@@ -2076,7 +2076,7 @@ linear_algebra.free_module.finite.rank: Yes mathlib4#3455 e95e4f92c8f8da3c7f693c
 linear_algebra.free_module.ideal_quotient: 'No'
 linear_algebra.free_module.pid: Yes mathlib4#3434 210657c4ea4a4a7b234392f70a3a2a83346dfa90
 linear_algebra.free_module.rank: Yes mathlib4#3377 465d4301d8da5945ef1dc1b29fb34c2f2b315ac4
-linear_algebra.free_module.strong_rank_condition: No mathlib4#4262 f37e88f3ec14ee5eab18a9330ace717740e9c92c
+linear_algebra.free_module.strong_rank_condition: No mathlib4#4264 f37e88f3ec14ee5eab18a9330ace717740e9c92c
 linear_algebra.general_linear_group: Yes mathlib4#2035 2705404e701abc6b3127da906f40bae062a169c9
 linear_algebra.invariant_basis_number: Yes mathlib4#3025 5fd3186f1ec30a75d5f65732e3ce5e623382556f
 linear_algebra.isomorphisms: Yes mathlib4#2364 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
@@ -2155,7 +2155,7 @@ linear_algebra.tensor_power: 'No'
 linear_algebra.tensor_product: Yes mathlib4#2539 b0c712376e4ef44c53c3b872157ef44dfe9f9599
 linear_algebra.tensor_product.matrix: Yes mathlib4#4080 f784cc6142443d9ee623a20788c282112c322081
 linear_algebra.tensor_product_basis: Yes mathlib4#3295 f784cc6142443d9ee623a20788c282112c322081
-linear_algebra.trace: 'No'
+linear_algebra.trace: No mathlib4#4264 4cf7ca0e69e048b006674cf4499e5c7d296a89e0
 linear_algebra.unitary_group: Yes mathlib4#3699 2705404e701abc6b3127da906f40bae062a169c9
 linear_algebra.vandermonde: Yes mathlib4#3596 70fd9563a21e7b963887c9360bd29b2393e6225a
 logic.basic: Yes _ d2d8742b0c21426362a9dacebc6005db895ca963
