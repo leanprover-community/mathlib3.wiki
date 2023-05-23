@@ -12742,8 +12742,6 @@ linear_algebra.tensor_product_basis:
     repo: leanprover-community/mathlib
 linear_algebra.trace:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
