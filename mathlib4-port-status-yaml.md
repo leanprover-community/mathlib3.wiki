@@ -11003,6 +11003,8 @@ data.zmod.quotient:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Data/ZMod/Quotient.lean
   mathlib4_pr: 4074
   ported: false
@@ -15202,10 +15204,10 @@ ring_theory.flat:
     repo: leanprover-community/mathlib
 ring_theory.fractional_ideal:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/FractionalIdeal.lean
   mathlib4_pr: 4243
   ported: false
