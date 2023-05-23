@@ -12076,8 +12076,8 @@ linear_algebra.basis:
   mathlib4_pr: 2435
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4257
@@ -12450,8 +12450,8 @@ linear_algebra.matrix.finite_dimensional:
     repo: leanprover-community/mathlib
 linear_algebra.matrix.general_linear_group:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup.lean
@@ -12740,8 +12740,8 @@ linear_algebra.std_basis:
   mathlib4_pr: 3264
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4257
