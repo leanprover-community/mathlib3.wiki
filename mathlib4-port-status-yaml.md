@@ -17636,7 +17636,12 @@ topology.sheaves.sheaf:
 topology.sheaves.sheaf_condition.equalizer_products:
   ported: false
 topology.sheaves.sheaf_condition.opens_le_cover:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Sheaves/SheafCondition/OpensLeCover.lean
+  mathlib4_pr: 4273
+  ported: true
+  source:
+    commit: 85d6221d32c37e68f05b2e42cde6cee658dae5e9
+    repo: leanprover-community/mathlib
 topology.sheaves.sheaf_condition.pairwise_intersections:
   ported: false
 topology.sheaves.sheaf_condition.sites:
