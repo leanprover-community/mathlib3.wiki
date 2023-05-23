@@ -2589,7 +2589,7 @@ representation_theory.maschke: Yes mathlib4#2986 70fd9563a21e7b963887c9360bd29b2
 ring_theory.adjoin.basic: Yes mathlib4#2817 a35ddf20601f85f78cd57e7f5b09ed528d71b7af
 ring_theory.adjoin.fg: Yes mathlib4#3948 c4658a649d216f57e99621708b09dcb3dcccbd23
 ring_theory.adjoin.field: 'No'
-ring_theory.adjoin.power_basis: 'No'
+ring_theory.adjoin.power_basis: No mathlib4#4279 825edd3cd735e87495b0c2a2114fc3929eefce41
 ring_theory.adjoin.tower: Yes mathlib4#3210 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.adjoin_root: No mathlib4#4271 949dc57e616a621462062668c9f39e4e17b64b69
 ring_theory.algebra_tower: Yes mathlib4#2586 94825b2b0b982306be14d891c4f063a1eca4f370

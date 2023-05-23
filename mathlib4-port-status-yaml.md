@@ -15007,7 +15007,21 @@ ring_theory.adjoin.fg:
 ring_theory.adjoin.field:
   ported: false
 ring_theory.adjoin.power_basis:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/RingTheory/Adjoin/PowerBasis.lean
+  mathlib4_pr: 4279
   ported: false
+  source:
+    commit: 825edd3cd735e87495b0c2a2114fc3929eefce41
+    repo: leanprover-community/mathlib
 ring_theory.adjoin.tower:
   mathlib4_file: Mathlib/RingTheory/Adjoin/Tower.lean
   mathlib4_pr: 3210
