@@ -3569,10 +3569,10 @@ analysis.convex.segment:
     repo: leanprover-community/mathlib
 analysis.convex.side:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Convex/Side.lean
   mathlib4_pr: 4250
   ported: false
@@ -15609,10 +15609,10 @@ ring_theory.polynomial_algebra:
     repo: leanprover-community/mathlib
 ring_theory.power_basis:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/PowerBasis.lean
   mathlib4_pr: 4238
   ported: false
