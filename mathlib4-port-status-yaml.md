@@ -11122,10 +11122,10 @@ field_theory.galois:
   ported: false
 field_theory.intermediate_field:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/FieldTheory/IntermediateField.lean
   mathlib4_pr: 4258
   ported: false
@@ -12734,10 +12734,10 @@ linear_algebra.tensor_product_basis:
     repo: leanprover-community/mathlib
 linear_algebra.trace:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Trace.lean
   mathlib4_pr: 4264
   ported: false
@@ -13825,7 +13825,17 @@ number_theory.number_field.units:
 number_theory.padics.hensel:
   ported: false
 number_theory.padics.padic_integers:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/NumberTheory/Padics/PadicIntegers.lean
+  mathlib4_pr: 4269
   ported: false
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 number_theory.padics.padic_norm:
   mathlib4_file: Mathlib/NumberTheory/Padics/PadicNorm.lean
   mathlib4_pr: 3069

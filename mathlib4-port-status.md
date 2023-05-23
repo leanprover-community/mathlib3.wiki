@@ -2385,7 +2385,7 @@ number_theory.number_field.embeddings: 'No'
 number_theory.number_field.norm: 'No'
 number_theory.number_field.units: 'No'
 number_theory.padics.hensel: 'No'
-number_theory.padics.padic_integers: 'No'
+number_theory.padics.padic_integers: No mathlib4#4269 f0c8bf9245297a541f468be517f1bde6195105e9
 number_theory.padics.padic_norm: Yes mathlib4#3069 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 number_theory.padics.padic_numbers: Yes mathlib4#3095 b9b2114f7711fec1c1e055d507f082f8ceb2c3b7
 number_theory.padics.padic_val: Yes mathlib4#3020 60fa54e778c9e85d930efae172435f42fb0d71f7
