@@ -3148,7 +3148,15 @@ analysis.calculus.conformal.normed_space:
 analysis.calculus.cont_diff:
   ported: false
 analysis.calculus.cont_diff_def:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  mathlib4_file: Mathlib/Analysis/Calculus/ContDiffDef.lean
+  mathlib4_pr: 4256
   ported: false
+  source:
+    commit: e3fb84046afd187b710170887195d50bada934ee
+    repo: leanprover-community/mathlib
 analysis.calculus.darboux:
   ported: false
 analysis.calculus.deriv:
@@ -3192,7 +3200,7 @@ analysis.calculus.fderiv.bilinear:
   - color: 1d76db
     name: blocked-by-other-PR
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Bilinear.lean
-  mathlib4_pr: 4254
+  mathlib4_pr: 4256
   ported: false
   source:
     commit: e3fb84046afd187b710170887195d50bada934ee
@@ -3223,7 +3231,7 @@ analysis.calculus.fderiv.mul:
   - color: 1d76db
     name: blocked-by-other-PR
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Mul.lean
-  mathlib4_pr: 4254
+  mathlib4_pr: 4256
   ported: false
   source:
     commit: e3fb84046afd187b710170887195d50bada934ee
@@ -3250,12 +3258,10 @@ analysis.calculus.fderiv_symmetric:
   ported: false
 analysis.calculus.formal_multilinear_series:
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: 006B75
-    name: mathlib-port
+  - color: 1d76db
+    name: blocked-by-other-PR
   mathlib4_file: Mathlib/Analysis/Calculus/FormalMultilinearSeries.lean
-  mathlib4_pr: 4114
+  mathlib4_pr: 4256
   ported: false
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
@@ -3438,10 +3444,10 @@ analysis.convex.complex:
     repo: leanprover-community/mathlib
 analysis.convex.cone.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Convex/Cone/Basic.lean
   mathlib4_pr: 4152
   ported: false
@@ -12013,6 +12019,15 @@ linear_algebra.basic:
 linear_algebra.basis:
   mathlib4_file: Mathlib/LinearAlgebra/Basis.lean
   mathlib4_pr: 2435
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 4257
   ported: true
   source:
     commit: 04cdee31e196e30f507e8e9eb2d06e02c9ff6310
@@ -12449,10 +12464,10 @@ linear_algebra.matrix.sesquilinear_form:
   ported: false
 linear_algebra.matrix.special_linear_group:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/SpecialLinearGroup.lean
   mathlib4_pr: 3710
   ported: false
@@ -12660,6 +12675,15 @@ linear_algebra.span:
 linear_algebra.std_basis:
   mathlib4_file: Mathlib/LinearAlgebra/StdBasis.lean
   mathlib4_pr: 3264
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 4257
   ported: true
   source:
     commit: f8c79b0a623404854a2902b836eac32156fd7712
