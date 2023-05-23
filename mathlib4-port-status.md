@@ -2632,7 +2632,7 @@ ring_theory.finite_type: Yes mathlib4#3241 bb168510ef455e9280a152e7f31673cabd3d7
 ring_theory.finiteness: Yes mathlib4#2811 c813ed7de0f5115f956239124e9b30f3a621966f
 ring_theory.fintype: Yes mathlib4#1712 1126441d6bccf98c81214a0780c73d499f6721fe
 ring_theory.flat: Yes mathlib4#3009 62c0a4ef1441edb463095ea02a06e87f3dfe135c
-ring_theory.fractional_ideal: 'No'
+ring_theory.fractional_ideal: Yes mathlib4#4243 ed90a7d327c3a5caf65a6faf7e8a0d63c4605df7
 ring_theory.free_comm_ring: Yes mathlib4#3994 62c0a4ef1441edb463095ea02a06e87f3dfe135c
 ring_theory.free_ring: Yes mathlib4#2885 d6814c584384ddf2825ff038e868451a7c956f31
 ring_theory.graded_algebra.basic: Yes mathlib4#4143 70fd9563a21e7b963887c9360bd29b2393e6225a
