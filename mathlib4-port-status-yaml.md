@@ -16058,6 +16058,8 @@ set_theory.ordinal.notation:
   labels:
   - color: cc317c
     name: help-wanted
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: c5c5c5
     name: please-adopt
   - color: 006B75
