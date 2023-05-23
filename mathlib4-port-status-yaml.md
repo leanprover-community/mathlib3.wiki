@@ -3252,12 +3252,9 @@ analysis.calculus.fderiv_measurable:
 analysis.calculus.fderiv_symmetric:
   ported: false
 analysis.calculus.formal_multilinear_series:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   mathlib4_file: Mathlib/Analysis/Calculus/FormalMultilinearSeries.lean
-  mathlib4_pr: 4256
-  ported: false
+  mathlib4_pr: 4114
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
@@ -12342,14 +12339,9 @@ linear_algebra.matrix.charpoly.linear_map:
     commit: 62c0a4ef1441edb463095ea02a06e87f3dfe135c
     repo: leanprover-community/mathlib
 linear_algebra.matrix.charpoly.minpoly:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Charpoly/Minpoly.lean
   mathlib4_pr: 4266
-  ported: false
+  ported: true
   source:
     commit: 7ae139f966795f684fc689186f9ccbaedd31bf31
     repo: leanprover-community/mathlib

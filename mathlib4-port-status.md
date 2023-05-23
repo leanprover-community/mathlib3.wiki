@@ -582,7 +582,7 @@ analysis.calculus.fderiv.restrict_scalars: Yes mathlib4#4186 e3fb84046afd187b710
 analysis.calculus.fderiv_analytic: 'No'
 analysis.calculus.fderiv_measurable: 'No'
 analysis.calculus.fderiv_symmetric: 'No'
-analysis.calculus.formal_multilinear_series: No mathlib4#4256 f2ce6086713c78a7f880485f7917ea547a215982
+analysis.calculus.formal_multilinear_series: Yes mathlib4#4114 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.calculus.implicit: 'No'
 analysis.calculus.inverse: 'No'
 analysis.calculus.iterated_deriv: 'No'
@@ -2092,7 +2092,7 @@ linear_algebra.matrix.charpoly.basic: Yes mathlib4#4118 70fd9563a21e7b963887c936
 linear_algebra.matrix.charpoly.coeff: Yes mathlib4#4169 9745b093210e9dac443af24da9dba0f9e2b6c912
 linear_algebra.matrix.charpoly.finite_field: 'No'
 linear_algebra.matrix.charpoly.linear_map: Yes mathlib4#4172 62c0a4ef1441edb463095ea02a06e87f3dfe135c
-linear_algebra.matrix.charpoly.minpoly: No mathlib4#4266 7ae139f966795f684fc689186f9ccbaedd31bf31
+linear_algebra.matrix.charpoly.minpoly: Yes mathlib4#4266 7ae139f966795f684fc689186f9ccbaedd31bf31
 linear_algebra.matrix.circulant: Yes mathlib4#3465 3e068ece210655b7b9a9477c3aff38a492400aa1
 linear_algebra.matrix.determinant: Yes mathlib4#3540 c3019c79074b0619edb4b27553a91b2e82242395
 linear_algebra.matrix.diagonal: Yes mathlib4#3695 b1c23399f01266afe392a0d8f71f599a0dad4f7b
