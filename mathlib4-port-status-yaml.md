@@ -14987,8 +14987,8 @@ ring_theory.adjoin.tower:
     repo: leanprover-community/mathlib
 ring_theory.adjoin_root:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/AdjoinRoot.lean
@@ -17611,7 +17611,15 @@ topology.sheaves.sheaf:
 topology.sheaves.sheaf_condition.equalizer_products:
   ported: false
 topology.sheaves.sheaf_condition.opens_le_cover:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Sheaves/SheafCondition/OpensLeCover.lean
+  mathlib4_pr: 4273
   ported: false
+  source:
+    commit: 85d6221d32c37e68f05b2e42cde6cee658dae5e9
+    repo: leanprover-community/mathlib
 topology.sheaves.sheaf_condition.pairwise_intersections:
   ported: false
 topology.sheaves.sheaf_condition.sites:
