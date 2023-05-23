@@ -3104,10 +3104,10 @@ analysis.box_integral.integrability:
   ported: false
 analysis.box_integral.partition.additive:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/BoxIntegral/Partition/Additive.lean
   mathlib4_pr: 4054
   ported: false
@@ -11209,10 +11209,10 @@ field_theory.ratfunc:
   ported: false
 field_theory.separable:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/FieldTheory/Separable.lean
   mathlib4_pr: 4272
   ported: false
@@ -17119,8 +17119,6 @@ topology.instances.rat_lemmas:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/Instances/RatLemmas.lean
   mathlib4_pr: 4277
   ported: false
