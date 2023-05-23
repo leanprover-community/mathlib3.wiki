@@ -11127,14 +11127,9 @@ field_theory.fixed:
 field_theory.galois:
   ported: false
 field_theory.intermediate_field:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/FieldTheory/IntermediateField.lean
   mathlib4_pr: 4258
-  ported: false
+  ported: true
   source:
     commit: c596622fccd6e0321979d94931c964054dea2d26
     repo: leanprover-community/mathlib
@@ -12395,8 +12390,8 @@ linear_algebra.matrix.finite_dimensional:
     repo: leanprover-community/mathlib
 linear_algebra.matrix.general_linear_group:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup.lean
