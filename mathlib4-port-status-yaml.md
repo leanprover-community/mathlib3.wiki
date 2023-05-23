@@ -3243,6 +3243,8 @@ analysis.calculus.fderiv.restrict_scalars:
   source:
     commit: e3fb84046afd187b710170887195d50bada934ee
     repo: leanprover-community/mathlib
+analysis.calculus.fderiv.star:
+  ported: false
 analysis.calculus.fderiv_analytic:
   ported: false
 analysis.calculus.fderiv_measurable:

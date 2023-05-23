@@ -579,6 +579,7 @@ analysis.calculus.fderiv.linear: Yes mathlib4#4177 e3fb84046afd187b710170887195d
 analysis.calculus.fderiv.mul: No mathlib4#4256 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.prod: Yes mathlib4#4208 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.restrict_scalars: Yes mathlib4#4186 e3fb84046afd187b710170887195d50bada934ee
+analysis.calculus.fderiv.star: 'No'
 analysis.calculus.fderiv_analytic: 'No'
 analysis.calculus.fderiv_measurable: 'No'
 analysis.calculus.fderiv_symmetric: 'No'
