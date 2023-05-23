@@ -15008,7 +15008,17 @@ ring_theory.algebraic:
     commit: 2196ab363eb097c008d4497125e0dde23fb36db2
     repo: leanprover-community/mathlib
 ring_theory.algebraic_independent:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/AlgebraicIndependent.lean
+  mathlib4_pr: 4263
   ported: false
+  source:
+    commit: 949dc57e616a621462062668c9f39e4e17b64b69
+    repo: leanprover-community/mathlib
 ring_theory.artinian:
   mathlib4_file: Mathlib/RingTheory/Artinian.lean
   mathlib4_pr: 4104
