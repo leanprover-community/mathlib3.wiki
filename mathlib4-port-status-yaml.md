@@ -14962,14 +14962,9 @@ representation_theory.Action:
 representation_theory.Rep:
   ported: false
 representation_theory.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RepresentationTheory/Basic.lean
   mathlib4_pr: 4240
-  ported: false
+  ported: true
   source:
     commit: c04bc6e93e23aa0182aba53661a2211e80b6feac
     repo: leanprover-community/mathlib

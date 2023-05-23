@@ -2579,7 +2579,7 @@ probability.strong_law: 'No'
 probability.variance: 'No'
 representation_theory.Action: 'No'
 representation_theory.Rep: 'No'
-representation_theory.basic: No mathlib4#4240 c04bc6e93e23aa0182aba53661a2211e80b6feac
+representation_theory.basic: Yes mathlib4#4240 c04bc6e93e23aa0182aba53661a2211e80b6feac
 representation_theory.character: 'No'
 representation_theory.fdRep: 'No'
 representation_theory.group_cohomology.basic: 'No'
