@@ -324,7 +324,7 @@ algebra.category.Group.filtered_colimits:
   labels:
   - color: 006B75
     name: mathlib-port
-  mathlib4_file: Mathlib/Algebra/Category/Group/FilteredColimits.lean
+  mathlib4_file: Mathlib/Algebra/Category/GroupCat/FilteredColimits.lean
   mathlib4_pr: 4274
   ported: false
   source:
