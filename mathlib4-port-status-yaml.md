@@ -321,7 +321,15 @@ algebra.category.Group.equivalence_Group_AddGroup:
     commit: 47b51515e69f59bca5cf34ef456e6000fe205a69
     repo: leanprover-community/mathlib
 algebra.category.Group.filtered_colimits:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Category/Group/FilteredColimits.lean
+  mathlib4_pr: 4274
   ported: false
+  source:
+    commit: c43486ecf2a5a17479a32ce09e4818924145e90e
+    repo: leanprover-community/mathlib
 algebra.category.Group.images:
   ported: false
 algebra.category.Group.injective:
@@ -17607,8 +17615,12 @@ topology.sheaves.sheaf_condition.equalizer_products:
   ported: false
 topology.sheaves.sheaf_condition.opens_le_cover:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/Sheaves/SheafCondition/OpensLeCover.lean
   mathlib4_pr: 4273
   ported: false
