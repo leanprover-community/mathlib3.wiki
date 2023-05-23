@@ -3103,14 +3103,9 @@ analysis.box_integral.divergence_theorem:
 analysis.box_integral.integrability:
   ported: false
 analysis.box_integral.partition.additive:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/BoxIntegral/Partition/Additive.lean
   mathlib4_pr: 4054
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
@@ -11208,14 +11203,9 @@ field_theory.primitive_element:
 field_theory.ratfunc:
   ported: false
 field_theory.separable:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/FieldTheory/Separable.lean
   mathlib4_pr: 4272
-  ported: false
+  ported: true
   source:
     commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
     repo: leanprover-community/mathlib

@@ -547,7 +547,7 @@ analysis.box_integral.box.basic: Yes mathlib4#2625 f2ce6086713c78a7f880485f7917e
 analysis.box_integral.box.subbox_induction: Yes mathlib4#3440 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.box_integral.divergence_theorem: 'No'
 analysis.box_integral.integrability: 'No'
-analysis.box_integral.partition.additive: No mathlib4#4054 70fd9563a21e7b963887c9360bd29b2393e6225a
+analysis.box_integral.partition.additive: Yes mathlib4#4054 70fd9563a21e7b963887c9360bd29b2393e6225a
 analysis.box_integral.partition.basic: Yes mathlib4#3438 84dc0bd6619acaea625086d6f53cb35cdd554219
 analysis.box_integral.partition.filter: No mathlib4#4126 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 analysis.box_integral.partition.measure: 'No'
@@ -1870,7 +1870,7 @@ field_theory.perfect_closure: Yes mathlib4#2879 70fd9563a21e7b963887c9360bd29b23
 field_theory.polynomial_galois_group: 'No'
 field_theory.primitive_element: 'No'
 field_theory.ratfunc: 'No'
-field_theory.separable: No mathlib4#4272 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
+field_theory.separable: Yes mathlib4#4272 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 field_theory.separable_degree: 'No'
 field_theory.splitting_field: 'No'
 field_theory.subfield: Yes mathlib4#2395 28aa996fc6fb4317f0083c4e6daf79878d81be33
