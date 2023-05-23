@@ -12388,7 +12388,17 @@ linear_algebra.matrix.finite_dimensional:
     commit: b1c23399f01266afe392a0d8f71f599a0dad4f7b
     repo: leanprover-community/mathlib
 linear_algebra.matrix.general_linear_group:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup.lean
+  mathlib4_pr: 4265
   ported: false
+  source:
+    commit: 2705404e701abc6b3127da906f40bae062a169c9
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.hermitian:
   ported: false
 linear_algebra.matrix.invariant_basis_number:
