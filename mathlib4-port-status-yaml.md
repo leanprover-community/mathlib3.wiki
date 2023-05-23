@@ -3104,8 +3104,8 @@ analysis.box_integral.integrability:
   ported: false
 analysis.box_integral.partition.additive:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/BoxIntegral/Partition/Additive.lean
@@ -11209,8 +11209,8 @@ field_theory.ratfunc:
   ported: false
 field_theory.separable:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/FieldTheory/Separable.lean
