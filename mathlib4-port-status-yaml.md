@@ -428,8 +428,6 @@ algebra.category.Module.subobject:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Subobject.lean
   mathlib4_pr: 4224
   ported: false
@@ -12496,6 +12494,8 @@ linear_algebra.matrix.to_linear_equiv:
   - color: cc317c
     name: help-wanted
   - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 1d76db
     name: blocked-by-theory-file
   - color: 006B75
     name: mathlib-port
@@ -13200,8 +13200,6 @@ measure_theory.group.action:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/MeasureTheory/Group/Action.lean
   mathlib4_pr: 4105
   ported: false
