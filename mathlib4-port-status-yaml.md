@@ -12030,7 +12030,19 @@ linear_algebra.bilinear_map:
     commit: 87c54600fe3cdc7d32ff5b50873ac724d86aef8d
     repo: leanprover-community/mathlib
 linear_algebra.charpoly.basic:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/LinearAlgebra/Charpoly/Basic.lean
+  mathlib4_pr: 4251
   ported: false
+  source:
+    commit: d3e8e0a0237c10c2627bf52c246b15ff8e7df4c0
+    repo: leanprover-community/mathlib
 linear_algebra.charpoly.to_matrix:
   ported: false
 linear_algebra.clifford_algebra.basic:
@@ -12427,8 +12439,6 @@ linear_algebra.matrix.special_linear_group:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/SpecialLinearGroup.lean
   mathlib4_pr: 3710
   ported: false
