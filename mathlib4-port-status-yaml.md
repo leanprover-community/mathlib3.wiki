@@ -13217,7 +13217,12 @@ measure_theory.function.special_functions.is_R_or_C:
     commit: 83a66c8775fa14ee5180c85cab98e970956401ad
     repo: leanprover-community/mathlib
 measure_theory.function.strongly_measurable.basic:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Function/StronglyMeasurable/Basic.lean
+  mathlib4_pr: 4226
+  ported: true
+  source:
+    commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+    repo: leanprover-community/mathlib
 measure_theory.function.strongly_measurable.inner:
   ported: false
 measure_theory.function.strongly_measurable.lp:
