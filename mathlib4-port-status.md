@@ -2662,7 +2662,7 @@ ring_theory.is_tensor_product: No mathlib4#4227 c4926d76bb9c5a4a62ed2f03d9980817
 ring_theory.jacobson: 'No'
 ring_theory.jacobson_ideal: Yes mathlib4#4061 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 ring_theory.kaehler: 'No'
-ring_theory.laurent_series: 'No'
+ring_theory.laurent_series: No mathlib4#4283 831c494092374cfe9f50591ed0ac81a25efc5b86
 ring_theory.local_properties: 'No'
 ring_theory.localization.as_subring: Yes mathlib4#4201 649ca66bf4d62796b5eefef966e622d91aa471f3
 ring_theory.localization.at_prime: Yes mathlib4#4086 b86c528d08a52a1fdb50d999232408e1c7e85d7d

@@ -15405,7 +15405,19 @@ ring_theory.jacobson_ideal:
 ring_theory.kaehler:
   ported: false
 ring_theory.laurent_series:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/RingTheory/LaurentSeries.lean
+  mathlib4_pr: 4283
   ported: false
+  source:
+    commit: 831c494092374cfe9f50591ed0ac81a25efc5b86
+    repo: leanprover-community/mathlib
 ring_theory.local_properties:
   ported: false
 ring_theory.localization.as_subring:
