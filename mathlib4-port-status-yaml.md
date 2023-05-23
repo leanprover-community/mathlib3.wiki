@@ -15178,8 +15178,6 @@ ring_theory.ideal.quotient_operations:
   mathlib4_pr: 2757
   mathlib4_sync_prs:
   - labels:
-    - color: cc317c
-      name: help-wanted
     - color: ffee44
       name: awaiting-review
     - color: D4C5F9
@@ -16940,6 +16938,8 @@ topology.instances.irrational:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/Instances/Irrational.lean
   mathlib4_pr: 4244
   ported: false
