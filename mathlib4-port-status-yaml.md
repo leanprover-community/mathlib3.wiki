@@ -11986,7 +11986,19 @@ linear_algebra.alternating:
     commit: 284fdd2962e67d2932fa3a79ce19fcf92d38e228
     repo: leanprover-community/mathlib
 linear_algebra.annihilating_polynomial:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/LinearAlgebra/AnnihilatingPolynomial.lean
+  mathlib4_pr: 4252
   ported: false
+  source:
+    commit: d3e8e0a0237c10c2627bf52c246b15ff8e7df4c0
+    repo: leanprover-community/mathlib
 linear_algebra.basic:
   mathlib4_file: Mathlib/LinearAlgebra/Basic.lean
   mathlib4_pr: 1979
@@ -12035,8 +12047,6 @@ linear_algebra.charpoly.basic:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/LinearAlgebra/Charpoly/Basic.lean
   mathlib4_pr: 4251
   ported: false
