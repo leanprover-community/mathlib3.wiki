@@ -562,7 +562,7 @@ analysis.calculus.conformal.normed_space: 'No'
 analysis.calculus.cont_diff: 'No'
 analysis.calculus.cont_diff_def: 'No'
 analysis.calculus.darboux: 'No'
-analysis.calculus.deriv: 'No mathlib4#4242 e3fb84046afd187b710170887195d50bada934ee
+analysis.calculus.deriv: 'No mathlib4#4247 e3fb84046afd187b710170887195d50bada934ee
   Please wait for mathlib3#19038
 
   '
@@ -572,11 +572,11 @@ analysis.calculus.extend_deriv: 'No'
 analysis.calculus.fderiv.add: Yes mathlib4#4211 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.basic: Yes mathlib4#4132 e3fb84046afd187b710170887195d50bada934ee
   Please do not port without pinging @urkud
-analysis.calculus.fderiv.bilinear: No mathlib4#4242 e3fb84046afd187b710170887195d50bada934ee
+analysis.calculus.fderiv.bilinear: No mathlib4#4247 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.comp: Yes mathlib4#4184 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.equiv: Yes mathlib4#4210 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.linear: Yes mathlib4#4177 e3fb84046afd187b710170887195d50bada934ee
-analysis.calculus.fderiv.mul: No mathlib4#4242 e3fb84046afd187b710170887195d50bada934ee
+analysis.calculus.fderiv.mul: No mathlib4#4247 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.prod: Yes mathlib4#4208 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.restrict_scalars: Yes mathlib4#4186 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv_analytic: 'No'
@@ -588,7 +588,7 @@ analysis.calculus.inverse: 'No'
 analysis.calculus.iterated_deriv: 'No'
 analysis.calculus.lagrange_multipliers: 'No'
 analysis.calculus.lhopital: 'No'
-analysis.calculus.local_extr: 'No'
+analysis.calculus.local_extr: No mathlib4#4247 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.calculus.mean_value: 'No'
 analysis.calculus.monotone: 'No'
 analysis.calculus.parametric_integral: 'No'

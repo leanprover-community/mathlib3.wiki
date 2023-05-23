@@ -3156,11 +3156,8 @@ analysis.calculus.deriv:
     message: 'Please wait for mathlib3#19038
 
       '
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv.lean
-  mathlib4_pr: 4242
+  mathlib4_pr: 4247
   ported: false
   source:
     commit: e3fb84046afd187b710170887195d50bada934ee
@@ -3188,11 +3185,8 @@ analysis.calculus.fderiv.basic:
     commit: e3fb84046afd187b710170887195d50bada934ee
     repo: leanprover-community/mathlib
 analysis.calculus.fderiv.bilinear:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Bilinear.lean
-  mathlib4_pr: 4242
+  mathlib4_pr: 4247
   ported: false
   source:
     commit: e3fb84046afd187b710170887195d50bada934ee
@@ -3219,11 +3213,8 @@ analysis.calculus.fderiv.linear:
     commit: e3fb84046afd187b710170887195d50bada934ee
     repo: leanprover-community/mathlib
 analysis.calculus.fderiv.mul:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Mul.lean
-  mathlib4_pr: 4242
+  mathlib4_pr: 4247
   ported: false
   source:
     commit: e3fb84046afd187b710170887195d50bada934ee
@@ -3273,7 +3264,12 @@ analysis.calculus.lagrange_multipliers:
 analysis.calculus.lhopital:
   ported: false
 analysis.calculus.local_extr:
+  mathlib4_file: Mathlib/Analysis/Calculus/LocalExtr.lean
+  mathlib4_pr: 4247
   ported: false
+  source:
+    commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
+    repo: leanprover-community/mathlib
 analysis.calculus.mean_value:
   ported: false
 analysis.calculus.monotone:
