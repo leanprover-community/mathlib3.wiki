@@ -3704,7 +3704,17 @@ analysis.inner_product_space.basic:
     message: 'Please wait for mathlib3#19058
 
       '
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/InnerProductSpace/Basic.lean
+  mathlib4_pr: 4280
   ported: false
+  source:
+    commit: 3f655f5297b030a87d641ad4e825af8d9679eb0b
+    repo: leanprover-community/mathlib
 analysis.inner_product_space.calculus:
   ported: false
 analysis.inner_product_space.conformal_linear_map:
@@ -13237,6 +13247,8 @@ measure_theory.group.action:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/MeasureTheory/Group/Action.lean
   mathlib4_pr: 4105
   ported: false
