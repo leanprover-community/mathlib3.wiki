@@ -478,14 +478,9 @@ algebra.category.Ring.basic:
     commit: 34b2a989ad80bce3a5de749d935a4f23726e26e9
     repo: leanprover-community/mathlib
 algebra.category.Ring.colimits:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/Ring/Colimits.lean
   mathlib4_pr: 4164
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
@@ -11134,8 +11129,6 @@ field_theory.intermediate_field:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/FieldTheory/IntermediateField.lean
   mathlib4_pr: 4258
   ported: false
@@ -12247,16 +12240,9 @@ linear_algebra.free_module.rank:
     commit: 465d4301d8da5945ef1dc1b29fb34c2f2b315ac4
     repo: leanprover-community/mathlib
 linear_algebra.free_module.strong_rank_condition:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/FreeModule/StrongRankCondition.lean
-  mathlib4_pr: 4264
-  ported: false
+  mathlib4_pr: 4262
+  ported: true
   source:
     commit: f37e88f3ec14ee5eab18a9330ace717740e9c92c
     repo: leanprover-community/mathlib
@@ -15236,14 +15222,9 @@ ring_theory.hahn_series:
     commit: a484a7d0eade4e1268f4fb402859b6686037f965
     repo: leanprover-community/mathlib
 ring_theory.henselian:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Henselian.lean
   mathlib4_pr: 4260
-  ported: false
+  ported: true
   source:
     commit: d1accf4f9cddb3666c6e8e4da0ac2d19c4ed73f0
     repo: leanprover-community/mathlib
@@ -15429,14 +15410,9 @@ ring_theory.localization.integer:
     commit: 9556784a5b84697562e9c6acb40500d4a82e675a
     repo: leanprover-community/mathlib
 ring_theory.localization.integral:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Localization/Integral.lean
   mathlib4_pr: 4231
-  ported: false
+  ported: true
   source:
     commit: 831c494092374cfe9f50591ed0ac81a25efc5b86
     repo: leanprover-community/mathlib
