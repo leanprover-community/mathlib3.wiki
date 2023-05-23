@@ -4500,8 +4500,8 @@ category_theory.abelian.injective:
   ported: false
 category_theory.abelian.injective_resolution:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Abelian/InjectiveResolution.lean
@@ -11178,7 +11178,17 @@ field_theory.primitive_element:
 field_theory.ratfunc:
   ported: false
 field_theory.separable:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/FieldTheory/Separable.lean
+  mathlib4_pr: 4272
   ported: false
+  source:
+    commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
+    repo: leanprover-community/mathlib
 field_theory.separable_degree:
   ported: false
 field_theory.splitting_field:
