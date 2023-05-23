@@ -3571,10 +3571,12 @@ analysis.convex.segment:
     repo: leanprover-community/mathlib
 analysis.convex.side:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/Convex/Side.lean
   mathlib4_pr: 4250
   ported: false
@@ -9518,7 +9520,15 @@ data.nat.prime_fin:
 data.nat.prime_norm_num:
   comment:
     message: meta code, do not port directly, instead rewrite the tactic
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  mathlib4_file: Mathlib/Data/Nat/PrimeNormNum.lean
+  mathlib4_pr: 4253
   ported: false
+  source:
+    commit: 10b4e499f43088dd3bb7b5796184ad5216648ab1
+    repo: leanprover-community/mathlib
 data.nat.psub:
   mathlib4_file: Mathlib/Data/Nat/PSub.lean
   mathlib4_pr: 806
