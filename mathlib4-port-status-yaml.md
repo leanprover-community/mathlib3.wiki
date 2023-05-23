@@ -3443,14 +3443,9 @@ analysis.convex.complex:
     commit: 15730e8d0af237a2ebafeb8cfbbcf71f6160c2e9
     repo: leanprover-community/mathlib
 analysis.convex.cone.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Convex/Cone/Basic.lean
   mathlib4_pr: 4152
-  ported: false
+  ported: true
   source:
     commit: 915591b2bb3ea303648db07284a161a7f2a9e3d4
     repo: leanprover-community/mathlib
@@ -3574,14 +3569,9 @@ analysis.convex.segment:
     commit: c5773405394e073885e2a144c9ca14637e8eb963
     repo: leanprover-community/mathlib
 analysis.convex.side:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Convex/Side.lean
   mathlib4_pr: 4250
-  ported: false
+  ported: true
   source:
     commit: a63928c34ec358b5edcda2bf7513c50052a5230f
     repo: leanprover-community/mathlib
@@ -9522,12 +9512,9 @@ data.nat.prime_fin:
 data.nat.prime_norm_num:
   comment:
     message: meta code, do not port directly, instead rewrite the tactic
-  labels:
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Nat/PrimeNormNum.lean
   mathlib4_pr: 4253
-  ported: false
+  ported: true
   source:
     commit: 10b4e499f43088dd3bb7b5796184ad5216648ab1
     repo: leanprover-community/mathlib
@@ -12064,16 +12051,9 @@ linear_algebra.bilinear_map:
     commit: 87c54600fe3cdc7d32ff5b50873ac724d86aef8d
     repo: leanprover-community/mathlib
 linear_algebra.charpoly.basic:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Charpoly/Basic.lean
-  mathlib4_pr: 4264
-  ported: false
+  mathlib4_pr: 4251
+  ported: true
   source:
     commit: d3e8e0a0237c10c2627bf52c246b15ff8e7df4c0
     repo: leanprover-community/mathlib
@@ -12480,14 +12460,9 @@ linear_algebra.matrix.schur_complement:
 linear_algebra.matrix.sesquilinear_form:
   ported: false
 linear_algebra.matrix.special_linear_group:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/SpecialLinearGroup.lean
   mathlib4_pr: 3710
-  ported: false
+  ported: true
   source:
     commit: f06058e64b7e8397234455038f3f8aec83aaba5a
     repo: leanprover-community/mathlib
@@ -14879,6 +14854,8 @@ probability.kernel.cond_cdf:
   ported: false
 probability.kernel.disintegration:
   ported: false
+probability.kernel.integral_comp_prod:
+  ported: false
 probability.kernel.invariance:
   ported: false
 probability.kernel.measurable_integral:
@@ -15697,14 +15674,9 @@ ring_theory.polynomial_algebra:
     commit: 565eb991e264d0db702722b4bde52ee5173c9950
     repo: leanprover-community/mathlib
 ring_theory.power_basis:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/PowerBasis.lean
   mathlib4_pr: 4238
-  ported: false
+  ported: true
   source:
     commit: d1d69e99ed34c95266668af4e288fc1c598b9a7f
     repo: leanprover-community/mathlib
@@ -17075,14 +17047,9 @@ topology.instances.int:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 topology.instances.irrational:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Instances/Irrational.lean
   mathlib4_pr: 4244
-  ported: false
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
