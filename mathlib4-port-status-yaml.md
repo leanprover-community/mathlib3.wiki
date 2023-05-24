@@ -4135,7 +4135,17 @@ analysis.normed_space.continuous_linear_map:
     commit: e0e2f10d64d8a5fd11140de398eaa1322eb46c07
     repo: leanprover-community/mathlib
 analysis.normed_space.dual:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/NormedSpace/Dual.lean
+  mathlib4_pr: 4310
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.normed_space.dual_number:
   ported: false
 analysis.normed_space.enorm:

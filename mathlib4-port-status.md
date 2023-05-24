@@ -734,7 +734,7 @@ analysis.normed_space.completion: Yes mathlib4#4072 d3af0609f6db8691dffdc3e1fb7f
 analysis.normed_space.conformal_linear_map: Yes mathlib4#3648 d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
 analysis.normed_space.continuous_affine_map: 'No'
 analysis.normed_space.continuous_linear_map: Yes mathlib4#3381 e0e2f10d64d8a5fd11140de398eaa1322eb46c07
-analysis.normed_space.dual: 'No'
+analysis.normed_space.dual: No mathlib4#4310 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.normed_space.dual_number: 'No'
 analysis.normed_space.enorm: No mathlib4#3469 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
 analysis.normed_space.exponential: 'No'
