@@ -3961,10 +3961,10 @@ analysis.normed.group.seminorm:
     repo: leanprover-community/mathlib
 analysis.normed.mul_action:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   - color: D4C5F9
     name: mathlib3-pair
   mathlib4_file: Mathlib/Analysis/Normed/MulAction.lean
@@ -4052,10 +4052,10 @@ analysis.normed_space.basic:
   mathlib4_pr: 3280
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
     - color: 006B75
       name: mathlib-port
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4288
@@ -4335,10 +4335,10 @@ analysis.special_functions.exp:
   mathlib4_pr: 3988
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
     - color: 006B75
       name: mathlib-port
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4288
