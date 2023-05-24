@@ -2786,8 +2786,6 @@ algebraic_geometry.prime_spectrum.basic:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/AlgebraicGeometry/PrimeSpectrum/Basic.lean
   mathlib4_pr: 4276
   ported: false
@@ -3722,10 +3720,6 @@ analysis.hofer:
 analysis.inner_product_space.adjoint:
   ported: false
 analysis.inner_product_space.basic:
-  comment:
-    message: 'Please wait for mathlib3#19058
-
-      '
   labels:
   - color: e899cd
     name: WIP
