@@ -651,7 +651,7 @@ analysis.convex.quasiconvex: Yes mathlib4#3412 9003f28797c0664a49e4179487267c494
 analysis.convex.segment: Yes mathlib4#2869 c5773405394e073885e2a144c9ca14637e8eb963
 analysis.convex.side: Yes mathlib4#4250 a63928c34ec358b5edcda2bf7513c50052a5230f
 analysis.convex.simplicial_complex.basic: Yes mathlib4#3643 70fd9563a21e7b963887c9360bd29b2393e6225a
-analysis.convex.slope: Yes mathlib4#3374 78261225eb5cedc61c5c74ecb44e5b385d13b733
+analysis.convex.slope: Yes mathlib4#3374 a8b2226cfb0a79f5986492053fc49b1a0c6aeffb
 analysis.convex.specific_functions.basic: No mathlib4#4142 8f9fea08977f7e450770933ee6abb20733b47c92
 analysis.convex.specific_functions.deriv: 'No'
 analysis.convex.star: Yes mathlib4#3050 9003f28797c0664a49e4179487267c494477d853
@@ -801,7 +801,7 @@ analysis.special_functions.improper_integrals: 'No'
 analysis.special_functions.integrals: 'No'
 analysis.special_functions.japanese_bracket: 'No'
 analysis.special_functions.log.base: Yes mathlib4#4140 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
-analysis.special_functions.log.basic: Yes mathlib4#4019 2196ab363eb097c008d4497125e0dde23fb36db2
+analysis.special_functions.log.basic: Yes mathlib4#4019 a8b2226cfb0a79f5986492053fc49b1a0c6aeffb
 analysis.special_functions.log.deriv: 'No'
 analysis.special_functions.log.monotone: Yes mathlib4#4144 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 analysis.special_functions.non_integrable: 'No'
@@ -1318,7 +1318,7 @@ data.char: Yes _ c4658a649d216f57e99621708b09dcb3dcccbd23
 data.complex.basic: Yes mathlib4#2718 caa58cbf5bfb7f81ccbaca4e8b8ac4bc2b39cc1c
 data.complex.cardinality: Yes mathlib4#3506 1c4e18434eeb5546b212e830b2b39de6a83c473c
 data.complex.determinant: Yes mathlib4#3765 65ec59902eb17e4ab7da8d7e3d0bd9774d1b8b99
-data.complex.exponential: Yes mathlib4#2785 caa58cbf5bfb7f81ccbaca4e8b8ac4bc2b39cc1c
+data.complex.exponential: Yes mathlib4#2785 a8b2226cfb0a79f5986492053fc49b1a0c6aeffb
 data.complex.exponential_bounds: 'No'
 data.complex.module: Yes mathlib4#3737 c7bce2818663f456335892ddbdd1809f111a5b72
 data.complex.orientation: Yes mathlib4#3849 cd8fafa2fac98e1a67097e8a91ad9901cfde48af
@@ -2920,7 +2920,7 @@ topology.continuous_function.stone_weierstrass: 'No'
 topology.continuous_function.t0_sierpinski: Yes mathlib4#2240 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.continuous_function.units: 'No'
 topology.continuous_function.weierstrass: 'No'
-topology.continuous_function.zero_at_infty: No mathlib4#4255 d3af0609f6db8691dffdc3e1fb7feb7da72698f2
+topology.continuous_function.zero_at_infty: No mathlib4#4255 ba5ff5ad5d120fb0ef094ad2994967e9bfaf5112
 topology.continuous_on: Yes mathlib4#1907 55d771df074d0dd020139ee1cd4b95521422df9f
 topology.covering: Yes mathlib4#3031 b8c810e2aac4a30bf8cda1e1c38d4f2e6065b2e7
 topology.dense_embedding: Yes mathlib4#2003 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46

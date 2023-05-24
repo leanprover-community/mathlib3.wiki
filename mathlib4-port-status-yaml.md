@@ -3670,18 +3670,9 @@ analysis.convex.simplicial_complex.basic:
 analysis.convex.slope:
   mathlib4_file: Mathlib/Analysis/Convex/Slope.lean
   mathlib4_pr: 3374
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4129
   ported: true
   source:
-    commit: 78261225eb5cedc61c5c74ecb44e5b385d13b733
+    commit: a8b2226cfb0a79f5986492053fc49b1a0c6aeffb
     repo: leanprover-community/mathlib
 analysis.convex.specific_functions.basic:
   labels:
@@ -4389,18 +4380,9 @@ analysis.special_functions.log.base:
 analysis.special_functions.log.basic:
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Log/Basic.lean
   mathlib4_pr: 4019
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4129
   ported: true
   source:
-    commit: 2196ab363eb097c008d4497125e0dde23fb36db2
+    commit: a8b2226cfb0a79f5986492053fc49b1a0c6aeffb
     repo: leanprover-community/mathlib
 analysis.special_functions.log.deriv:
   ported: false
@@ -7633,18 +7615,9 @@ data.complex.determinant:
 data.complex.exponential:
   mathlib4_file: Mathlib/Data/Complex/Exponential.lean
   mathlib4_pr: 2785
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4129
   ported: true
   source:
-    commit: caa58cbf5bfb7f81ccbaca4e8b8ac4bc2b39cc1c
+    commit: a8b2226cfb0a79f5986492053fc49b1a0c6aeffb
     repo: leanprover-community/mathlib
 data.complex.exponential_bounds:
   ported: false
@@ -15089,8 +15062,8 @@ ring_theory.adjoin.fg:
     repo: leanprover-community/mathlib
 ring_theory.adjoin.field:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Adjoin/Field.lean
@@ -16974,7 +16947,7 @@ topology.continuous_function.zero_at_infty:
   mathlib4_pr: 4255
   ported: false
   source:
-    commit: d3af0609f6db8691dffdc3e1fb7feb7da72698f2
+    commit: ba5ff5ad5d120fb0ef094ad2994967e9bfaf5112
     repo: leanprover-community/mathlib
 topology.continuous_on:
   mathlib4_file: Mathlib/Topology/ContinuousOn.lean
