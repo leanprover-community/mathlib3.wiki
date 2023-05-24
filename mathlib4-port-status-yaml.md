@@ -1618,8 +1618,8 @@ algebra.module.equiv:
     repo: leanprover-community/mathlib
 algebra.module.graded_module:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Module/GradedModule.lean
@@ -3957,16 +3957,9 @@ analysis.normed.group.seminorm:
     commit: 09079525fd01b3dda35e96adaa08d2f943e1648c
     repo: leanprover-community/mathlib
 analysis.normed.mul_action:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  - color: D4C5F9
-    name: mathlib3-pair
   mathlib4_file: Mathlib/Analysis/Normed/MulAction.lean
   mathlib4_pr: 4288
-  ported: false
+  ported: true
   source:
     commit: ba5ff5ad5d120fb0ef094ad2994967e9bfaf5112
     repo: leanprover-community/mathlib
@@ -4047,18 +4040,9 @@ analysis.normed_space.banach_steinhaus:
 analysis.normed_space.basic:
   mathlib4_file: Mathlib/Analysis/NormedSpace/Basic.lean
   mathlib4_pr: 3280
-  mathlib4_sync_prs:
-  - labels:
-    - color: 006B75
-      name: mathlib-port
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4288
   ported: true
   source:
-    commit: f9dd3204df14a0749cd456fac1e6849dfe7d2b88
+    commit: ba5ff5ad5d120fb0ef094ad2994967e9bfaf5112
     repo: leanprover-community/mathlib
 analysis.normed_space.bounded_linear_maps:
   mathlib4_file: Mathlib/Analysis/NormedSpace/BoundedLinearMaps.lean
@@ -4330,18 +4314,9 @@ analysis.special_functions.complex.log_deriv:
 analysis.special_functions.exp:
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Exp.lean
   mathlib4_pr: 3988
-  mathlib4_sync_prs:
-  - labels:
-    - color: 006B75
-      name: mathlib-port
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4288
   ported: true
   source:
-    commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
+    commit: ba5ff5ad5d120fb0ef094ad2994967e9bfaf5112
     repo: leanprover-community/mathlib
 analysis.special_functions.exp_deriv:
   ported: false
@@ -8308,16 +8283,9 @@ data.fintype.quotient:
   comment:
     message: please wait for [this Zulip thread](https://leanprover.zulipchat.com/#narrow/stream/217875-Is-there-code-for-X.3F/topic/quotient.2Elift_on_family/near/286096782)
       to resolve
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Data/Fintype/Quotient.lean
-  mathlib4_pr: 3991
-  ported: false
+  mathlib4_pr: 3971
+  ported: true
   source:
     commit: d78597269638367c3863d40d45108f52207e03cf
     repo: leanprover-community/mathlib
@@ -15092,14 +15060,9 @@ ring_theory.adjoin.tower:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 ring_theory.adjoin_root:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/AdjoinRoot.lean
   mathlib4_pr: 4271
-  ported: false
+  ported: true
   source:
     commit: 949dc57e616a621462062668c9f39e4e17b64b69
     repo: leanprover-community/mathlib

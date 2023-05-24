@@ -716,7 +716,7 @@ analysis.normed.group.infinite_sum: Yes mathlib4#2753 9a59dcb7a2d06bf55da57b9030
 analysis.normed.group.pointwise: Yes mathlib4#3331 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.normed.group.quotient: Yes mathlib4#3457 2196ab363eb097c008d4497125e0dde23fb36db2
 analysis.normed.group.seminorm: Yes mathlib4#2400 09079525fd01b3dda35e96adaa08d2f943e1648c
-analysis.normed.mul_action: No mathlib4#4288 ba5ff5ad5d120fb0ef094ad2994967e9bfaf5112
+analysis.normed.mul_action: Yes mathlib4#4288 ba5ff5ad5d120fb0ef094ad2994967e9bfaf5112
 analysis.normed.order.basic: Yes mathlib4#3391 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.normed.order.lattice: Yes mathlib4#2851 5dc275ec639221ca4d5f56938eb966f6ad9bc89f
 analysis.normed.order.upper_lower: Yes mathlib4#3409 992efbda6f85a5c9074375d3c7cb9764c64d8f72
@@ -729,7 +729,7 @@ analysis.normed_space.algebra: 'No'
 analysis.normed_space.ball_action: Yes mathlib4#3513 3339976e2bcae9f1c81e620836d1eb736e3c4700
 analysis.normed_space.banach: Yes mathlib4#4122 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.normed_space.banach_steinhaus: Yes mathlib4#4111 f2ce6086713c78a7f880485f7917ea547a215982
-analysis.normed_space.basic: Yes mathlib4#3280 f9dd3204df14a0749cd456fac1e6849dfe7d2b88
+analysis.normed_space.basic: Yes mathlib4#3280 ba5ff5ad5d120fb0ef094ad2994967e9bfaf5112
 analysis.normed_space.bounded_linear_maps: Yes mathlib4#4091 ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
 analysis.normed_space.compact_operator: Yes mathlib4#3805 f0c8bf9245297a541f468be517f1bde6195105e9
 analysis.normed_space.complemented: Yes mathlib4#4131 3397560e65278e5f31acefcdea63138bd53d1cd4
@@ -786,7 +786,7 @@ analysis.special_functions.complex.arg: Yes mathlib4#4041 2c1d8ca2812b64f88992a5
 analysis.special_functions.complex.circle: Yes mathlib4#4151 f333194f5ecd1482191452c5ea60b37d4d6afa08
 analysis.special_functions.complex.log: Yes mathlib4#4060 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.special_functions.complex.log_deriv: 'No'
-analysis.special_functions.exp: Yes mathlib4#3988 2c1d8ca2812b64f88992a5294ea3dba144755cd1
+analysis.special_functions.exp: Yes mathlib4#3988 ba5ff5ad5d120fb0ef094ad2994967e9bfaf5112
 analysis.special_functions.exp_deriv: 'No'
 analysis.special_functions.exponential: 'No Please wait for mathlib3#19062
 
@@ -1414,8 +1414,8 @@ data.fintype.perm: Yes mathlib4#1691 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.pi: Yes mathlib4#1602 9003f28797c0664a49e4179487267c494477d853
 data.fintype.powerset: Yes mathlib4#1678 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.prod: Yes mathlib4#1676 509de852e1de55e1efa8eacfa11df0823f26f226
-data.fintype.quotient: No mathlib4#3991 d78597269638367c3863d40d45108f52207e03cf please
-  wait for [this Zulip thread](https://leanprover.zulipchat.com/#narrow/stream/217875-Is-there-code-for-X.3F/topic/quotient.2Elift_on_family/near/286096782)
+data.fintype.quotient: Yes mathlib4#3971 d78597269638367c3863d40d45108f52207e03cf
+  please wait for [this Zulip thread](https://leanprover.zulipchat.com/#narrow/stream/217875-Is-there-code-for-X.3F/topic/quotient.2Elift_on_family/near/286096782)
   to resolve
 data.fintype.sigma: Yes mathlib4#1625 9003f28797c0664a49e4179487267c494477d853
 data.fintype.small: Yes mathlib4#1703 1126441d6bccf98c81214a0780c73d499f6721fe
@@ -2592,7 +2592,7 @@ ring_theory.adjoin.fg: Yes mathlib4#3948 c4658a649d216f57e99621708b09dcb3dcccbd2
 ring_theory.adjoin.field: 'No'
 ring_theory.adjoin.power_basis: Yes mathlib4#4279 825edd3cd735e87495b0c2a2114fc3929eefce41
 ring_theory.adjoin.tower: Yes mathlib4#3210 70fd9563a21e7b963887c9360bd29b2393e6225a
-ring_theory.adjoin_root: No mathlib4#4271 949dc57e616a621462062668c9f39e4e17b64b69
+ring_theory.adjoin_root: Yes mathlib4#4271 949dc57e616a621462062668c9f39e4e17b64b69
 ring_theory.algebra_tower: Yes mathlib4#2586 94825b2b0b982306be14d891c4f063a1eca4f370
 ring_theory.algebraic: Yes mathlib4#4217 2196ab363eb097c008d4497125e0dde23fb36db2
 ring_theory.algebraic_independent: No mathlib4#4263 949dc57e616a621462062668c9f39e4e17b64b69
