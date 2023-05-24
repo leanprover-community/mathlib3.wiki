@@ -4306,8 +4306,8 @@ analysis.normed_space.star.mul:
     repo: leanprover-community/mathlib
 analysis.normed_space.star.multiplier:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/NormedSpace/Star/Multiplier.lean
