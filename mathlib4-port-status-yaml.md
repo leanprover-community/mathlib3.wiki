@@ -3212,6 +3212,8 @@ analysis.calculus.cont_diff_def:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/ContDiffDef.lean
   mathlib4_pr: 4256
   ported: false
@@ -3256,6 +3258,8 @@ analysis.calculus.fderiv.bilinear:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Bilinear.lean
   mathlib4_pr: 4256
   ported: false
@@ -3287,6 +3291,8 @@ analysis.calculus.fderiv.mul:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Mul.lean
   mathlib4_pr: 4256
   ported: false
