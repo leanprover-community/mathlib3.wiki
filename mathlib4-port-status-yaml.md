@@ -13232,6 +13232,10 @@ measure_theory.function.locally_integrable:
 measure_theory.function.lp_order:
   ported: false
 measure_theory.function.lp_space:
+  comment:
+    message: 'Please ping @eric-wieser
+
+      '
   ported: false
 measure_theory.function.simple_func:
   mathlib4_file: Mathlib/MeasureTheory/Function/SimpleFunc.lean
