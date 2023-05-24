@@ -13946,8 +13946,8 @@ number_theory.padics.hensel:
   ported: false
 number_theory.padics.padic_integers:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/NumberTheory/Padics/PadicIntegers.lean
