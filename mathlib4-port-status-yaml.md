@@ -370,6 +370,8 @@ algebra.category.Module.abelian:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Category/Module/Abelian.lean
@@ -427,6 +429,8 @@ algebra.category.Module.limits:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Limits.lean
@@ -741,6 +745,8 @@ algebra.direct_limit:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/DirectLimit.lean
@@ -13612,6 +13618,8 @@ model_theory.graph:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/ModelTheory/Graph.lean
   mathlib4_pr: 3989
   ported: false
@@ -13647,6 +13655,8 @@ model_theory.satisfiability:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/ModelTheory/Satisfiability.lean
   mathlib4_pr: 3991
   ported: false
@@ -13689,6 +13699,8 @@ model_theory.types:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/ModelTheory/Types.lean
   mathlib4_pr: 3991
   ported: false
@@ -13703,6 +13715,8 @@ model_theory.ultraproducts:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/ModelTheory/Ultraproducts.lean
   mathlib4_pr: 3991
   ported: false
