@@ -3676,8 +3676,10 @@ analysis.convex.slope:
     repo: leanprover-community/mathlib
 analysis.convex.specific_functions.basic:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
+  - color: cc317c
+    name: help-wanted
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Convex/SpecificFunctions/Basic.lean
@@ -15692,6 +15694,10 @@ ring_theory.polynomial.content:
 ring_theory.polynomial.cyclotomic.basic:
   ported: false
 ring_theory.polynomial.cyclotomic.eval:
+  ported: false
+ring_theory.polynomial.cyclotomic.expand:
+  ported: false
+ring_theory.polynomial.cyclotomic.roots:
   ported: false
 ring_theory.polynomial.dickson:
   ported: false
