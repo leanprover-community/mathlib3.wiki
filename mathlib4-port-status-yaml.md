@@ -322,10 +322,10 @@ algebra.category.Group.equivalence_Group_AddGroup:
     repo: leanprover-community/mathlib
 algebra.category.Group.filtered_colimits:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/GroupCat/FilteredColimits.lean
   mathlib4_pr: 4274
   ported: false
@@ -2796,10 +2796,10 @@ algebraic_geometry.presheafed_space.has_colimits:
     repo: leanprover-community/mathlib
 algebraic_geometry.prime_spectrum.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicGeometry/PrimeSpectrum/Basic.lean
   mathlib4_pr: 4276
   ported: false
@@ -4158,10 +4158,10 @@ analysis.normed_space.finite_dimension:
     repo: leanprover-community/mathlib
 analysis.normed_space.hahn_banach.extension:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/HahnBanach/Extension.lean
   mathlib4_pr: 4268
   ported: false
@@ -13928,8 +13928,6 @@ number_theory.modular_forms.congruence_subgroups:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/NumberTheory/ModularForms/CongruenceSubgroups.lean
   mathlib4_pr: 4296
   ported: false
@@ -17416,10 +17414,10 @@ topology.metric_space.gromov_hausdorff:
   ported: false
 topology.metric_space.gromov_hausdorff_realized:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/MetricSpace/GromovHausdorffRealized.lean
   mathlib4_pr: 4206
   ported: false
