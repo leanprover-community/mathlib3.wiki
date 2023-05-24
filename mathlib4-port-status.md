@@ -2228,7 +2228,9 @@ measure_theory.function.egorov: 'No'
 measure_theory.function.ess_sup: Yes mathlib4#4098 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.function.floor: Yes mathlib4#4166 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.function.jacobian: 'No'
-measure_theory.function.l1_space: 'No'
+measure_theory.function.l1_space: 'No Please wait for mathlib3#19073
+
+  '
 measure_theory.function.l2_space: 'No'
 measure_theory.function.locally_integrable: 'No'
 measure_theory.function.lp_order: 'No'

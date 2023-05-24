@@ -13241,6 +13241,10 @@ measure_theory.function.floor:
 measure_theory.function.jacobian:
   ported: false
 measure_theory.function.l1_space:
+  comment:
+    message: 'Please wait for mathlib3#19073
+
+      '
   ported: false
 measure_theory.function.l2_space:
   ported: false
