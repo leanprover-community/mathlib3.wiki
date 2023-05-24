@@ -3845,7 +3845,19 @@ analysis.locally_convex.strong_topology:
     commit: 47b12e7f2502f14001f891ca87fbae2b4acaed3f
     repo: leanprover-community/mathlib
 analysis.locally_convex.weak_dual:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/LocallyConvex/WeakDual.lean
+  mathlib4_pr: 4307
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.locally_convex.with_seminorms:
   mathlib4_file: Mathlib/Analysis/LocallyConvex/WithSeminorms.lean
   mathlib4_pr: 4170
@@ -11048,8 +11060,8 @@ data.zmod.parity:
     repo: leanprover-community/mathlib
 data.zmod.quotient:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/ZMod/Quotient.lean
