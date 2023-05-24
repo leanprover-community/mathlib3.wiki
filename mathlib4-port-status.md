@@ -104,7 +104,7 @@ algebra.category.Module.epi_mono: Yes mathlib4#3413 70fd9563a21e7b963887c9360bd2
 algebra.category.Module.filtered_colimits: 'No'
 algebra.category.Module.images: 'No'
 algebra.category.Module.kernels: Yes mathlib4#3916 70fd9563a21e7b963887c9360bd29b2393e6225a
-algebra.category.Module.limits: No mathlib4#4299 c43486ecf2a5a17479a32ce09e4818924145e90e
+algebra.category.Module.limits: Yes mathlib4#4297 c43486ecf2a5a17479a32ce09e4818924145e90e
 algebra.category.Module.monoidal.basic: 'No'
 algebra.category.Module.monoidal.closed: 'No'
 algebra.category.Module.monoidal.symmetric: 'No'
@@ -482,7 +482,7 @@ algebraic_geometry.presheafed_space: Yes mathlib4#4093 d39590fc8728fbf6743249802
 algebraic_geometry.presheafed_space.gluing: 'No'
 algebraic_geometry.presheafed_space.has_colimits: No mathlib4#4285 178a32653e369dce2da68dc6b2694e385d484ef1
 algebraic_geometry.prime_spectrum.basic: Yes mathlib4#4276 a7c017d750512a352b623b1824d75da5998457d0
-algebraic_geometry.prime_spectrum.is_open_comap_C: No mathlib4#4302 052f6013363326d50cb99c6939814a4b8eb7b301
+algebraic_geometry.prime_spectrum.is_open_comap_C: Yes mathlib4#4302 052f6013363326d50cb99c6939814a4b8eb7b301
 algebraic_geometry.prime_spectrum.maximal: 'No'
 algebraic_geometry.prime_spectrum.noetherian: 'No'
 algebraic_geometry.projective_spectrum.scheme: 'No'
@@ -576,7 +576,7 @@ analysis.calculus.fderiv.linear: Yes mathlib4#4177 e3fb84046afd187b710170887195d
 analysis.calculus.fderiv.mul: No mathlib4#4256 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.prod: Yes mathlib4#4208 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.restrict_scalars: Yes mathlib4#4186 e3fb84046afd187b710170887195d50bada934ee
-analysis.calculus.fderiv.star: No mathlib4#4301 ad84a13c884fd19e286fb7abb36f4b9ba7e2f615
+analysis.calculus.fderiv.star: Yes mathlib4#4301 ad84a13c884fd19e286fb7abb36f4b9ba7e2f615
 analysis.calculus.fderiv_analytic: 'No'
 analysis.calculus.fderiv_measurable: 'No'
 analysis.calculus.fderiv_symmetric: 'No'
@@ -2649,7 +2649,7 @@ ring_theory.ideal.operations: Yes mathlib4#2701 e7f0ddbf65bd7181a85edb74b64bdc35
 ring_theory.ideal.over: Yes mathlib4#4270 198cb64d5c961e1a8d0d3e219feb7058d5353861
 ring_theory.ideal.prod: Yes mathlib4#2877 052f6013363326d50cb99c6939814a4b8eb7b301
 ring_theory.ideal.quotient: Yes mathlib4#2412 949dc57e616a621462062668c9f39e4e17b64b69
-ring_theory.ideal.quotient_operations: Yes mathlib4#2757 d3acee0d776b15ffb8318f327325ff343cc8bdcc
+ring_theory.ideal.quotient_operations: Yes mathlib4#2757 b88d81c84530450a8989e918608e5960f015e6c8
 ring_theory.int.basic: Yes mathlib4#3014 e655e4ea5c6d02854696f97494997ba4c31be802
 ring_theory.integral_closure: Yes mathlib4#4196 641b6a82006416ec431b2987b354af9311fed4f2
 ring_theory.integral_domain: 'No'

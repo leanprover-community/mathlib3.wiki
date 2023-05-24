@@ -368,8 +368,6 @@ algebra.category.GroupWithZero:
     repo: leanprover-community/mathlib
 algebra.category.Module.abelian:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   - color: E96E5B
@@ -436,16 +434,9 @@ algebra.category.Module.kernels:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 algebra.category.Module.limits:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Limits.lean
-  mathlib4_pr: 4299
-  ported: false
+  mathlib4_pr: 4297
+  ported: true
   source:
     commit: c43486ecf2a5a17479a32ce09e4818924145e90e
     repo: leanprover-community/mathlib
@@ -2822,14 +2813,9 @@ algebraic_geometry.prime_spectrum.basic:
     commit: a7c017d750512a352b623b1824d75da5998457d0
     repo: leanprover-community/mathlib
 algebraic_geometry.prime_spectrum.is_open_comap_C:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicGeometry/PrimeSpectrum/IsOpenComapC.lean
   mathlib4_pr: 4302
-  ported: false
+  ported: true
   source:
     commit: 052f6013363326d50cb99c6939814a4b8eb7b301
     repo: leanprover-community/mathlib
@@ -3322,14 +3308,9 @@ analysis.calculus.fderiv.restrict_scalars:
     commit: e3fb84046afd187b710170887195d50bada934ee
     repo: leanprover-community/mathlib
 analysis.calculus.fderiv.star:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Star.lean
   mathlib4_pr: 4301
-  ported: false
+  ported: true
   source:
     commit: ad84a13c884fd19e286fb7abb36f4b9ba7e2f615
     repo: leanprover-community/mathlib
@@ -15443,16 +15424,9 @@ ring_theory.ideal.quotient:
 ring_theory.ideal.quotient_operations:
   mathlib4_file: Mathlib/RingTheory/Ideal/QuotientOperations.lean
   mathlib4_pr: 2757
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3750
   ported: true
   source:
-    commit: d3acee0d776b15ffb8318f327325ff343cc8bdcc
+    commit: b88d81c84530450a8989e918608e5960f015e6c8
     repo: leanprover-community/mathlib
 ring_theory.int.basic:
   mathlib4_file: Mathlib/RingTheory/Int/Basic.lean
