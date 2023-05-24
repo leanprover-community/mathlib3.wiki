@@ -535,8 +535,12 @@ algebra.category.Ring.constructions:
   ported: false
 algebra.category.Ring.filtered_colimits:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/Category/Ring/FilteredColimits.lean
   mathlib4_pr: 4305
   ported: false
@@ -2802,6 +2806,8 @@ algebraic_geometry.presheafed_space.gluing:
   ported: false
 algebraic_geometry.presheafed_space.has_colimits:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicGeometry/PresheafedSpace/HasColimits.lean
