@@ -12619,10 +12619,8 @@ linear_algebra.matrix.to_lin:
     repo: leanprover-community/mathlib
 linear_algebra.matrix.to_linear_equiv:
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: 1d76db
-    name: blocked-by-theory-file
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/ToLinearEquiv.lean
