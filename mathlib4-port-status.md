@@ -122,7 +122,7 @@ algebra.category.Ring.adjunctions: 'No'
 algebra.category.Ring.basic: Yes mathlib4#3901 34b2a989ad80bce3a5de749d935a4f23726e26e9
 algebra.category.Ring.colimits: Yes mathlib4#4164 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Ring.constructions: 'No'
-algebra.category.Ring.filtered_colimits: 'No'
+algebra.category.Ring.filtered_colimits: No mathlib4#4305 c43486ecf2a5a17479a32ce09e4818924145e90e
 algebra.category.Ring.instances: Yes mathlib4#4185 a7c017d750512a352b623b1824d75da5998457d0
 algebra.category.Ring.limits: No mathlib4#4235 c43486ecf2a5a17479a32ce09e4818924145e90e
 algebra.category.Semigroup.basic: 'No'
@@ -314,7 +314,7 @@ algebra.module.submodule.basic: Yes mathlib4#1888 8130e5155d637db35907c272de9aec
 algebra.module.submodule.bilinear: Yes mathlib4#2531 6010cf523816335f7bae7f8584cb2edaace73940
 algebra.module.submodule.lattice: Yes mathlib4#1898 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.module.submodule.pointwise: Yes mathlib4#2285 48085f140e684306f9e7da907cd5932056d1aded
-algebra.module.torsion: No please wait for mathlib3#14734
+algebra.module.torsion: 'No'
 algebra.module.ulift: Yes mathlib4#1880 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.monoid_algebra.basic: Yes mathlib4#2589 949dc57e616a621462062668c9f39e4e17b64b69
 algebra.monoid_algebra.degree: Yes mathlib4#2918 f694c7dead66f5d4c80f446c796a5aad14707f0e
@@ -562,10 +562,7 @@ analysis.calculus.conformal.normed_space: 'No'
 analysis.calculus.cont_diff: 'No'
 analysis.calculus.cont_diff_def: No mathlib4#4256 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.darboux: 'No'
-analysis.calculus.deriv: 'No mathlib4#4254 e3fb84046afd187b710170887195d50bada934ee
-  Please wait for mathlib3#19038
-
-  '
+analysis.calculus.deriv: No mathlib4#4254 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.diff_cont_on_cl: 'No'
 analysis.calculus.dslope: 'No'
 analysis.calculus.extend_deriv: 'No'
@@ -1519,8 +1516,7 @@ data.matrix.kronecker: Yes mathlib4#4068 3e068ece210655b7b9a9477c3aff38a492400aa
 data.matrix.notation: Yes mathlib4#3427 3e068ece210655b7b9a9477c3aff38a492400aa1 Needs
   the ToLevel construction in mathlib4#3215
 data.matrix.pequiv: Yes mathlib4#3234 3e068ece210655b7b9a9477c3aff38a492400aa1
-data.matrix.rank: Yes mathlib4#3762 17219820a8aa8abe85adf5dfde19af1dd1bd8ae7 Please
-  wait for mathlib3#18818
+data.matrix.rank: Yes mathlib4#3762 17219820a8aa8abe85adf5dfde19af1dd1bd8ae7
 data.matrix.reflection: Yes mathlib4#3551 820b22968a2bc4a47ce5cf1d2f36a9ebe52510aa
 data.mllist: Yes mathlib4#3221 8f6fd1b69096c6a587f745d354306c0d46396915 probably not
   needed
@@ -1875,10 +1871,7 @@ field_theory.separable: Yes mathlib4#4272 92ca63f0fb391a9ca5f22d2409a6080e786d99
 field_theory.separable_degree: Yes mathlib4#4287 d11893b411025250c8e61ff2f12ccbd7ee35ab15
 field_theory.splitting_field: 'No'
 field_theory.subfield: Yes mathlib4#2395 28aa996fc6fb4317f0083c4e6daf79878d81be33
-field_theory.tower: 'Yes mathlib4#3716 c7bce2818663f456335892ddbdd1809f111a5b72 Please
-  wait for mathlib3#18885
-
-  '
+field_theory.tower: Yes mathlib4#3716 c7bce2818663f456335892ddbdd1809f111a5b72
 geometry.euclidean.angle.oriented.affine: 'No'
 geometry.euclidean.angle.oriented.basic: 'No'
 geometry.euclidean.angle.oriented.right_angle: 'No'
@@ -2230,7 +2223,8 @@ measure_theory.function.egorov: 'No'
 measure_theory.function.ess_sup: Yes mathlib4#4098 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.function.floor: Yes mathlib4#4166 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.function.jacobian: 'No'
-measure_theory.function.l1_space: 'No Please wait for mathlib3#19073
+measure_theory.function.l1_space: 'No Please wait for mathlib3#19073, which depends
+  on mathlib3#19080 and mathlib3#19081
 
   '
 measure_theory.function.l2_space: 'No'

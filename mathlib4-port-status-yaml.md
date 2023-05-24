@@ -534,7 +534,15 @@ algebra.category.Ring.colimits:
 algebra.category.Ring.constructions:
   ported: false
 algebra.category.Ring.filtered_colimits:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Category/Ring/FilteredColimits.lean
+  mathlib4_pr: 4305
   ported: false
+  source:
+    commit: c43486ecf2a5a17479a32ce09e4818924145e90e
+    repo: leanprover-community/mathlib
 algebra.category.Ring.instances:
   mathlib4_file: Mathlib/Algebra/Category/Ring/Instances.lean
   mathlib4_pr: 4185
@@ -1737,8 +1745,6 @@ algebra.module.submodule.pointwise:
     commit: 48085f140e684306f9e7da907cd5932056d1aded
     repo: leanprover-community/mathlib
 algebra.module.torsion:
-  comment:
-    message: please wait for mathlib3#14734
   ported: false
 algebra.module.ulift:
   mathlib4_file: Mathlib/Algebra/Module/ULift.lean
@@ -3227,10 +3233,6 @@ analysis.calculus.cont_diff_def:
 analysis.calculus.darboux:
   ported: false
 analysis.calculus.deriv:
-  comment:
-    message: 'Please wait for mathlib3#19038
-
-      '
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
@@ -8989,8 +8991,6 @@ data.matrix.pequiv:
     commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
     repo: leanprover-community/mathlib
 data.matrix.rank:
-  comment:
-    message: Please wait for mathlib3#18818
   mathlib4_file: Mathlib/Data/Matrix/Rank.lean
   mathlib4_pr: 3762
   ported: true
@@ -11299,10 +11299,6 @@ field_theory.subfield:
     commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
     repo: leanprover-community/mathlib
 field_theory.tower:
-  comment:
-    message: 'Please wait for mathlib3#18885
-
-      '
   mathlib4_file: Mathlib/FieldTheory/Tower.lean
   mathlib4_pr: 3716
   ported: true
@@ -13224,7 +13220,8 @@ measure_theory.function.jacobian:
   ported: false
 measure_theory.function.l1_space:
   comment:
-    message: 'Please wait for mathlib3#19073
+    message: 'Please wait for mathlib3#19073, which depends on mathlib3#19080 and
+      mathlib3#19081
 
       '
   ported: false
