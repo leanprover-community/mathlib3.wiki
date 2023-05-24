@@ -2815,8 +2815,6 @@ algebraic_geometry.prime_spectrum.is_open_comap_C:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/AlgebraicGeometry/PrimeSpectrum/IsOpenComapC.lean
   mathlib4_pr: 4302
   ported: false
@@ -15082,7 +15080,17 @@ ring_theory.adjoin.fg:
     commit: c4658a649d216f57e99621708b09dcb3dcccbd23
     repo: leanprover-community/mathlib
 ring_theory.adjoin.field:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Adjoin/Field.lean
+  mathlib4_pr: 4303
   ported: false
+  source:
+    commit: c4658a649d216f57e99621708b09dcb3dcccbd23
+    repo: leanprover-community/mathlib
 ring_theory.adjoin.power_basis:
   mathlib4_file: Mathlib/RingTheory/Adjoin/PowerBasis.lean
   mathlib4_pr: 4279
