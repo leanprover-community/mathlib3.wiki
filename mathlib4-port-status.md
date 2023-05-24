@@ -85,7 +85,7 @@ algebra.category.Group.biproducts: 'No'
 algebra.category.Group.colimits: No mathlib4#3217 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Group.epi_mono: Yes mathlib4#3871 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Group.equivalence_Group_AddGroup: Yes mathlib4#3861 47b51515e69f59bca5cf34ef456e6000fe205a69
-algebra.category.Group.filtered_colimits: No mathlib4#4274 c43486ecf2a5a17479a32ce09e4818924145e90e
+algebra.category.Group.filtered_colimits: Yes mathlib4#4274 c43486ecf2a5a17479a32ce09e4818924145e90e
 algebra.category.Group.images: 'No'
 algebra.category.Group.injective: Yes mathlib4#3908 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Group.limits: Yes mathlib4#4148 70fd9563a21e7b963887c9360bd29b2393e6225a
@@ -481,7 +481,7 @@ algebraic_geometry.open_immersion: 'No'
 algebraic_geometry.presheafed_space: Yes mathlib4#4093 d39590fc8728fbf6743249802486f8c91ffe07bc
 algebraic_geometry.presheafed_space.gluing: 'No'
 algebraic_geometry.presheafed_space.has_colimits: No mathlib4#4285 178a32653e369dce2da68dc6b2694e385d484ef1
-algebraic_geometry.prime_spectrum.basic: No mathlib4#4276 a7c017d750512a352b623b1824d75da5998457d0
+algebraic_geometry.prime_spectrum.basic: Yes mathlib4#4276 a7c017d750512a352b623b1824d75da5998457d0
 algebraic_geometry.prime_spectrum.is_open_comap_C: 'No'
 algebraic_geometry.prime_spectrum.maximal: 'No'
 algebraic_geometry.prime_spectrum.noetherian: 'No'
@@ -744,7 +744,7 @@ analysis.normed_space.exponential: 'No'
 analysis.normed_space.extend: Yes mathlib4#4069 3f655f5297b030a87d641ad4e825af8d9679eb0b
 analysis.normed_space.extr: Yes mathlib4#3418 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 analysis.normed_space.finite_dimension: Yes mathlib4#4123 9425b6f8220e53b059f5a4904786c3c4b50fc057
-analysis.normed_space.hahn_banach.extension: No mathlib4#4268 915591b2bb3ea303648db07284a161a7f2a9e3d4
+analysis.normed_space.hahn_banach.extension: Yes mathlib4#4268 915591b2bb3ea303648db07284a161a7f2a9e3d4
 analysis.normed_space.hahn_banach.separation: 'No'
 analysis.normed_space.indicator_function: Yes mathlib4#2774 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 analysis.normed_space.int: Yes mathlib4#2848 5cc2dfdd3e92f340411acea4427d701dc7ed26f8
@@ -2040,7 +2040,7 @@ linear_algebra.bilinear_form: Yes mathlib4#4202 f0c8bf9245297a541f468be517f1bde6
 linear_algebra.bilinear_form.tensor_product: Yes mathlib4#4233 f0c8bf9245297a541f468be517f1bde6195105e9
 linear_algebra.bilinear_map: Yes mathlib4#2434 87c54600fe3cdc7d32ff5b50873ac724d86aef8d
 linear_algebra.charpoly.basic: Yes mathlib4#4251 d3e8e0a0237c10c2627bf52c246b15ff8e7df4c0
-linear_algebra.charpoly.to_matrix: No mathlib4#4295 baab5d3091555838751562e6caad33c844bea15e
+linear_algebra.charpoly.to_matrix: Yes mathlib4#4295 baab5d3091555838751562e6caad33c844bea15e
 linear_algebra.clifford_algebra.basic: 'No'
 linear_algebra.clifford_algebra.conjugation: 'No'
 linear_algebra.clifford_algebra.contraction: 'No'
@@ -2119,7 +2119,7 @@ linear_algebra.matrix.special_linear_group: Yes mathlib4#3710 f06058e64b7e839723
 linear_algebra.matrix.spectrum: 'No'
 linear_algebra.matrix.symmetric: Yes mathlib4#3258 3e068ece210655b7b9a9477c3aff38a492400aa1
 linear_algebra.matrix.to_lin: Yes mathlib4#3552 0e2aab2b0d521f060f62a14d2cf2e2c54e8491d6
-linear_algebra.matrix.to_linear_equiv: No mathlib4#3702 e42cfdb03b7902f8787a1eb552cb8f77766b45b9
+linear_algebra.matrix.to_linear_equiv: Yes mathlib4#3702 e42cfdb03b7902f8787a1eb552cb8f77766b45b9
 linear_algebra.matrix.trace: Yes mathlib4#3231 32b08ef840dd25ca2e47e035c5da03ce16d2dc3c
 linear_algebra.matrix.transvection: Yes mathlib4#3700 0e2aab2b0d521f060f62a14d2cf2e2c54e8491d6
 linear_algebra.matrix.zpow: Yes mathlib4#3671 03fda9112aa6708947da13944a19310684bfdfcb
@@ -2948,7 +2948,7 @@ topology.instances.matrix: Yes mathlib4#3655 3e068ece210655b7b9a9477c3aff38a4924
 topology.instances.nat: Yes mathlib4#2616 620af85adf5cd4282f962eb060e6e562e3e0c0ba
 topology.instances.nnreal: Yes mathlib4#2672 32253a1a1071173b33dc7d6a218cf722c6feb514
 topology.instances.rat: Yes mathlib4#2643 560891c425c743b1a25d4f8447cce6dd60947c1a
-topology.instances.rat_lemmas: No mathlib4#4277 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
+topology.instances.rat_lemmas: Yes mathlib4#4277 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 topology.instances.real: Yes mathlib4#2633 9a59dcb7a2d06bf55da57b9030169219980660cd
 topology.instances.real_vector_space: Yes mathlib4#3270 70fd9563a21e7b963887c9360bd29b2393e6225a
 topology.instances.sign: Yes mathlib4#2100 4c19a16e4b705bf135cf9a80ac18fcc99c438514

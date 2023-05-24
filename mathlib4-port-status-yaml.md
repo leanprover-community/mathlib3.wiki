@@ -321,14 +321,9 @@ algebra.category.Group.equivalence_Group_AddGroup:
     commit: 47b51515e69f59bca5cf34ef456e6000fe205a69
     repo: leanprover-community/mathlib
 algebra.category.Group.filtered_colimits:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/GroupCat/FilteredColimits.lean
   mathlib4_pr: 4274
-  ported: false
+  ported: true
   source:
     commit: c43486ecf2a5a17479a32ce09e4818924145e90e
     repo: leanprover-community/mathlib
@@ -2795,14 +2790,9 @@ algebraic_geometry.presheafed_space.has_colimits:
     commit: 178a32653e369dce2da68dc6b2694e385d484ef1
     repo: leanprover-community/mathlib
 algebraic_geometry.prime_spectrum.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicGeometry/PrimeSpectrum/Basic.lean
   mathlib4_pr: 4276
-  ported: false
+  ported: true
   source:
     commit: a7c017d750512a352b623b1824d75da5998457d0
     repo: leanprover-community/mathlib
@@ -4157,14 +4147,9 @@ analysis.normed_space.finite_dimension:
     commit: 9425b6f8220e53b059f5a4904786c3c4b50fc057
     repo: leanprover-community/mathlib
 analysis.normed_space.hahn_banach.extension:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/HahnBanach/Extension.lean
   mathlib4_pr: 4268
-  ported: false
+  ported: true
   source:
     commit: 915591b2bb3ea303648db07284a161a7f2a9e3d4
     repo: leanprover-community/mathlib
@@ -11301,8 +11286,8 @@ field_theory.primitive_element:
   ported: false
 field_theory.ratfunc:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/FieldTheory/Ratfunc.lean
@@ -12194,14 +12179,9 @@ linear_algebra.charpoly.basic:
     commit: d3e8e0a0237c10c2627bf52c246b15ff8e7df4c0
     repo: leanprover-community/mathlib
 linear_algebra.charpoly.to_matrix:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Charpoly/ToMatrix.lean
   mathlib4_pr: 4295
-  ported: false
+  ported: true
   source:
     commit: baab5d3091555838751562e6caad33c844bea15e
     repo: leanprover-community/mathlib
@@ -12632,14 +12612,9 @@ linear_algebra.matrix.to_lin:
     commit: 0e2aab2b0d521f060f62a14d2cf2e2c54e8491d6
     repo: leanprover-community/mathlib
 linear_algebra.matrix.to_linear_equiv:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/ToLinearEquiv.lean
   mathlib4_pr: 3702
-  ported: false
+  ported: true
   source:
     commit: e42cfdb03b7902f8787a1eb552cb8f77766b45b9
     repo: leanprover-community/mathlib
@@ -17217,14 +17192,9 @@ topology.instances.rat:
     commit: 560891c425c743b1a25d4f8447cce6dd60947c1a
     repo: leanprover-community/mathlib
 topology.instances.rat_lemmas:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Instances/RatLemmas.lean
   mathlib4_pr: 4277
-  ported: false
+  ported: true
   source:
     commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
     repo: leanprover-community/mathlib
