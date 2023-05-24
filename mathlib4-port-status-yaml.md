@@ -3758,8 +3758,8 @@ analysis.inner_product_space.adjoint:
   ported: false
 analysis.inner_product_space.basic:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/Basic.lean
@@ -3846,10 +3846,10 @@ analysis.locally_convex.strong_topology:
     repo: leanprover-community/mathlib
 analysis.locally_convex.weak_dual:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/LocallyConvex/WeakDual.lean
   mathlib4_pr: 4307
   ported: false
