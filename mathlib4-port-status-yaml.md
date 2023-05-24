@@ -11311,10 +11311,10 @@ field_theory.separable:
     repo: leanprover-community/mathlib
 field_theory.separable_degree:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/FieldTheory/SeparableDegree.lean
   mathlib4_pr: 4287
   ported: false
@@ -13205,10 +13205,10 @@ measure_theory.decomposition.unsigned_hahn:
     repo: leanprover-community/mathlib
 measure_theory.function.ae_eq_fun:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Function/AEEqFun.lean
   mathlib4_pr: 4286
   ported: false
