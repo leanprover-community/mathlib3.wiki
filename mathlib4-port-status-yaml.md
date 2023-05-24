@@ -2810,7 +2810,19 @@ algebraic_geometry.prime_spectrum.basic:
     commit: a7c017d750512a352b623b1824d75da5998457d0
     repo: leanprover-community/mathlib
 algebraic_geometry.prime_spectrum.is_open_comap_C:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/AlgebraicGeometry/PrimeSpectrum/IsOpenComapC.lean
+  mathlib4_pr: 4302
   ported: false
+  source:
+    commit: 052f6013363326d50cb99c6939814a4b8eb7b301
+    repo: leanprover-community/mathlib
 algebraic_geometry.prime_spectrum.maximal:
   ported: false
 algebraic_geometry.prime_spectrum.noetherian:
@@ -3305,10 +3317,10 @@ analysis.calculus.fderiv.restrict_scalars:
     repo: leanprover-community/mathlib
 analysis.calculus.fderiv.star:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Star.lean
   mathlib4_pr: 4301
   ported: false

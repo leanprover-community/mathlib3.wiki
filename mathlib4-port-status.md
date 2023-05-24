@@ -482,7 +482,7 @@ algebraic_geometry.presheafed_space: Yes mathlib4#4093 d39590fc8728fbf6743249802
 algebraic_geometry.presheafed_space.gluing: 'No'
 algebraic_geometry.presheafed_space.has_colimits: No mathlib4#4285 178a32653e369dce2da68dc6b2694e385d484ef1
 algebraic_geometry.prime_spectrum.basic: Yes mathlib4#4276 a7c017d750512a352b623b1824d75da5998457d0
-algebraic_geometry.prime_spectrum.is_open_comap_C: 'No'
+algebraic_geometry.prime_spectrum.is_open_comap_C: No mathlib4#4302 052f6013363326d50cb99c6939814a4b8eb7b301
 algebraic_geometry.prime_spectrum.maximal: 'No'
 algebraic_geometry.prime_spectrum.noetherian: 'No'
 algebraic_geometry.projective_spectrum.scheme: 'No'
