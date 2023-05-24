@@ -12560,8 +12560,6 @@ linear_algebra.matrix.to_linear_equiv:
   - color: cc317c
     name: help-wanted
   - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 1d76db
     name: blocked-by-theory-file
   - color: 006B75
     name: mathlib-port
