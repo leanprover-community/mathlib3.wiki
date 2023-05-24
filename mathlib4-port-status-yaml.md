@@ -728,8 +728,6 @@ algebra.direct_limit:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/DirectLimit.lean
   mathlib4_pr: 4052
   ported: false
@@ -13148,7 +13146,17 @@ measure_theory.decomposition.unsigned_hahn:
     commit: 0f1becb755b3d008b242c622e248a70556ad19e6
     repo: leanprover-community/mathlib
 measure_theory.function.ae_eq_fun:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/MeasureTheory/Function/AeEqFun.lean
+  mathlib4_pr: 4286
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 measure_theory.function.ae_eq_of_integral:
   ported: false
 measure_theory.function.ae_measurable_order:

@@ -2215,7 +2215,7 @@ measure_theory.decomposition.lebesgue: 'No'
 measure_theory.decomposition.radon_nikodym: 'No'
 measure_theory.decomposition.signed_hahn: 'No'
 measure_theory.decomposition.unsigned_hahn: Yes mathlib4#3870 0f1becb755b3d008b242c622e248a70556ad19e6
-measure_theory.function.ae_eq_fun: 'No'
+measure_theory.function.ae_eq_fun: No mathlib4#4286 f2ce6086713c78a7f880485f7917ea547a215982
 measure_theory.function.ae_eq_of_integral: 'No'
 measure_theory.function.ae_measurable_order: Yes mathlib4#4073 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.function.ae_measurable_sequence: Yes mathlib4#3803 d003c55042c3cd08aefd1ae9a42ef89441cdaaf3
