@@ -3672,10 +3672,10 @@ analysis.convex.slope:
   mathlib4_pr: 3374
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4129
@@ -4202,6 +4202,10 @@ analysis.normed_space.linear_isometry:
 analysis.normed_space.lp_equiv:
   ported: false
 analysis.normed_space.lp_space:
+  comment:
+    message: 'Please wait for mathlib3#19085
+
+      '
   ported: false
 analysis.normed_space.matrix_exponential:
   ported: false
@@ -4387,10 +4391,10 @@ analysis.special_functions.log.basic:
   mathlib4_pr: 4019
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4129
@@ -7631,10 +7635,10 @@ data.complex.exponential:
   mathlib4_pr: 2785
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4129
