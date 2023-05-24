@@ -13163,7 +13163,7 @@ measure_theory.function.ae_eq_fun:
     name: WIP
   - color: 006B75
     name: mathlib-port
-  mathlib4_file: Mathlib/MeasureTheory/Function/AeEqFun.lean
+  mathlib4_file: Mathlib/MeasureTheory/Function/AEEqFun.lean
   mathlib4_pr: 4286
   ported: false
   source:
