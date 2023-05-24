@@ -3830,10 +3830,10 @@ analysis.locally_convex.weak_dual:
   ported: false
 analysis.locally_convex.with_seminorms:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/LocallyConvex/WithSeminorms.lean
   mathlib4_pr: 4170
   ported: false
@@ -13924,10 +13924,10 @@ number_theory.modular_forms.basic:
   ported: false
 number_theory.modular_forms.congruence_subgroups:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/ModularForms/CongruenceSubgroups.lean
   mathlib4_pr: 4296
   ported: false
