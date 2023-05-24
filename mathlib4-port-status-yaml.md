@@ -11092,10 +11092,10 @@ data.zmod.parity:
     repo: leanprover-community/mathlib
 data.zmod.quotient:
   labels:
-  - color: cc317c
-    name: help-wanted
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/ZMod/Quotient.lean
@@ -11523,10 +11523,10 @@ group_theory.eckmann_hilton:
     repo: leanprover-community/mathlib
 group_theory.exponent:
   labels:
-  - color: cc317c
-    name: help-wanted
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/GroupTheory/Exponent.lean
