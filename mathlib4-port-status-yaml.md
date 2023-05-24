@@ -11092,12 +11092,14 @@ data.zmod.parity:
     repo: leanprover-community/mathlib
 data.zmod.quotient:
   labels:
-  - color: bfd4f2
-    name: delegated
+  - color: cc317c
+    name: help-wanted
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/ZMod/Quotient.lean
-  mathlib4_pr: 4074
+  mathlib4_pr: 4313
   ported: false
   source:
     commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
@@ -11520,7 +11522,19 @@ group_theory.eckmann_hilton:
     commit: 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
     repo: leanprover-community/mathlib
 group_theory.exponent:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/GroupTheory/Exponent.lean
+  mathlib4_pr: 4313
   ported: false
+  source:
+    commit: 52fa514ec337dd970d71d8de8d0fd68b455a1e54
+    repo: leanprover-community/mathlib
 group_theory.finite_abelian:
   ported: false
 group_theory.finiteness:

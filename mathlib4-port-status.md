@@ -1822,7 +1822,7 @@ data.zmod.basic: Yes mathlib4#2870 74ad1c88c77e799d2fea62801d1dbbd698cff1b7
 data.zmod.coprime: Yes mathlib4#3019 4b4975cf92a1ffe2ddfeff6ff91b0c46a9162bf5
 data.zmod.defs: Yes mathlib4#1713 1126441d6bccf98c81214a0780c73d499f6721fe
 data.zmod.parity: Yes mathlib4#2893 048240e809f04e2bde02482ab44bc230744cc6c9
-data.zmod.quotient: No mathlib4#4074 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
+data.zmod.quotient: No mathlib4#4313 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 deprecated.group: Yes mathlib4#1368 5a3e819569b0f12cbec59d740a2613018e7b8eec
 deprecated.ring: Yes mathlib4#1368 5a3e819569b0f12cbec59d740a2613018e7b8eec
 deprecated.subfield: Yes mathlib4#2410 bd9851ca476957ea4549eb19b40e7b5ade9428cc
@@ -1929,7 +1929,7 @@ group_theory.coset: Yes mathlib4#1874 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 group_theory.divisible: Yes mathlib4#2149 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 group_theory.double_coset: Yes mathlib4#2076 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 group_theory.eckmann_hilton: Yes mathlib4#626 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
-group_theory.exponent: 'No'
+group_theory.exponent: No mathlib4#4313 52fa514ec337dd970d71d8de8d0fd68b455a1e54
 group_theory.finite_abelian: 'No'
 group_theory.finiteness: Yes mathlib4#2187 dde670c9a3f503647fd5bfdf1037bad526d3397a
 group_theory.free_abelian_group: Yes mathlib4#2247 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
