@@ -98,7 +98,7 @@ algebra.category.Module.adjunctions: 'No'
 algebra.category.Module.algebra: 'No'
 algebra.category.Module.basic: Yes mathlib4#3260 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 algebra.category.Module.biproducts: 'No'
-algebra.category.Module.change_of_rings: 'No'
+algebra.category.Module.change_of_rings: No mathlib4#4300 56b71f0b55c03f70332b862e65c3aa1aa1249ca1
 algebra.category.Module.colimits: No mathlib4#4282 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Module.epi_mono: Yes mathlib4#3413 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Module.filtered_colimits: 'No'

@@ -368,8 +368,6 @@ algebra.category.GroupWithZero:
     repo: leanprover-community/mathlib
 algebra.category.Module.abelian:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
@@ -394,7 +392,17 @@ algebra.category.Module.basic:
 algebra.category.Module.biproducts:
   ported: false
 algebra.category.Module.change_of_rings:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Category/ModuleCat/ChangeOfRings.lean
+  mathlib4_pr: 4300
   ported: false
+  source:
+    commit: 56b71f0b55c03f70332b862e65c3aa1aa1249ca1
+    repo: leanprover-community/mathlib
 algebra.category.Module.colimits:
   labels:
   - color: e899cd
@@ -427,8 +435,6 @@ algebra.category.Module.kernels:
     repo: leanprover-community/mathlib
 algebra.category.Module.limits:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
