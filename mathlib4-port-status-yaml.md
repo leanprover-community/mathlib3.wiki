@@ -3391,14 +3391,9 @@ analysis.complex.circle:
 analysis.complex.conformal:
   ported: false
 analysis.complex.isometry:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Complex/Isometry.lean
   mathlib4_pr: 4292
-  ported: false
+  ported: true
   source:
     commit: ae690b0c236e488a0043f6faa8ce3546e7f2f9c5
     repo: leanprover-community/mathlib
@@ -11324,14 +11319,9 @@ field_theory.separable:
     commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
     repo: leanprover-community/mathlib
 field_theory.separable_degree:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/FieldTheory/SeparableDegree.lean
   mathlib4_pr: 4287
-  ported: false
+  ported: true
   source:
     commit: d11893b411025250c8e61ff2f12ccbd7ee35ab15
     repo: leanprover-community/mathlib
@@ -13228,14 +13218,9 @@ measure_theory.decomposition.unsigned_hahn:
     commit: 0f1becb755b3d008b242c622e248a70556ad19e6
     repo: leanprover-community/mathlib
 measure_theory.function.ae_eq_fun:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Function/AEEqFun.lean
   mathlib4_pr: 4286
-  ported: false
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib

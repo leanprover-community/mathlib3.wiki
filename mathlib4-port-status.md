@@ -604,7 +604,7 @@ analysis.complex.basic: Yes mathlib4#3930 3f655f5297b030a87d641ad4e825af8d9679eb
 analysis.complex.cauchy_integral: 'No'
 analysis.complex.circle: Yes mathlib4#4014 ad3dfaca9ea2465198bcf58aa114401c324e29d1
 analysis.complex.conformal: 'No'
-analysis.complex.isometry: No mathlib4#4292 ae690b0c236e488a0043f6faa8ce3546e7f2f9c5
+analysis.complex.isometry: Yes mathlib4#4292 ae690b0c236e488a0043f6faa8ce3546e7f2f9c5
 analysis.complex.liouville: 'No'
 analysis.complex.locally_uniform_limit: 'No'
 analysis.complex.open_mapping: 'No'
@@ -1870,7 +1870,7 @@ field_theory.polynomial_galois_group: 'No'
 field_theory.primitive_element: 'No'
 field_theory.ratfunc: No mathlib4#4293 ec80bb1545ee17237ac0961a91bb2072780643c9
 field_theory.separable: Yes mathlib4#4272 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
-field_theory.separable_degree: No mathlib4#4287 d11893b411025250c8e61ff2f12ccbd7ee35ab15
+field_theory.separable_degree: Yes mathlib4#4287 d11893b411025250c8e61ff2f12ccbd7ee35ab15
 field_theory.splitting_field: 'No'
 field_theory.subfield: Yes mathlib4#2395 28aa996fc6fb4317f0083c4e6daf79878d81be33
 field_theory.tower: 'Yes mathlib4#3716 c7bce2818663f456335892ddbdd1809f111a5b72 Please
@@ -2215,7 +2215,7 @@ measure_theory.decomposition.lebesgue: 'No'
 measure_theory.decomposition.radon_nikodym: 'No'
 measure_theory.decomposition.signed_hahn: 'No'
 measure_theory.decomposition.unsigned_hahn: Yes mathlib4#3870 0f1becb755b3d008b242c622e248a70556ad19e6
-measure_theory.function.ae_eq_fun: No mathlib4#4286 f2ce6086713c78a7f880485f7917ea547a215982
+measure_theory.function.ae_eq_fun: Yes mathlib4#4286 f2ce6086713c78a7f880485f7917ea547a215982
 measure_theory.function.ae_eq_of_integral: 'No'
 measure_theory.function.ae_measurable_order: Yes mathlib4#4073 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.function.ae_measurable_sequence: Yes mathlib4#3803 d003c55042c3cd08aefd1ae9a42ef89441cdaaf3
