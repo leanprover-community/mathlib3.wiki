@@ -3676,10 +3676,10 @@ analysis.convex.slope:
     repo: leanprover-community/mathlib
 analysis.convex.specific_functions.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Convex/SpecificFunctions/Basic.lean
   mathlib4_pr: 4142
   ported: false
