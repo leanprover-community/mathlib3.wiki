@@ -11088,10 +11088,10 @@ data.zmod.parity:
     repo: leanprover-community/mathlib
 data.zmod.quotient:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Data/ZMod/Quotient.lean
   mathlib4_pr: 4074
   ported: false
@@ -12195,10 +12195,10 @@ linear_algebra.charpoly.basic:
     repo: leanprover-community/mathlib
 linear_algebra.charpoly.to_matrix:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Charpoly/ToMatrix.lean
   mathlib4_pr: 4295
   ported: false
@@ -12633,10 +12633,10 @@ linear_algebra.matrix.to_lin:
     repo: leanprover-community/mathlib
 linear_algebra.matrix.to_linear_equiv:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/ToLinearEquiv.lean
   mathlib4_pr: 3702
   ported: false
@@ -17220,10 +17220,10 @@ topology.instances.rat:
     repo: leanprover-community/mathlib
 topology.instances.rat_lemmas:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Instances/RatLemmas.lean
   mathlib4_pr: 4277
   ported: false
