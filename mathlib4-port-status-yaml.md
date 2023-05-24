@@ -13627,16 +13627,9 @@ model_theory.order:
     commit: 1ed3a113dbc6f5b33eae3b96211d4e26ca3a5e9d
     repo: leanprover-community/mathlib
 model_theory.quotients:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/ModelTheory/Quotients.lean
-  mathlib4_pr: 3991
-  ported: false
+  mathlib4_pr: 3972
+  ported: true
   source:
     commit: d78597269638367c3863d40d45108f52207e03cf
     repo: leanprover-community/mathlib
