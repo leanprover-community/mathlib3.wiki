@@ -13253,7 +13253,7 @@ measure_theory.function.lp_order:
   ported: false
 measure_theory.function.lp_space:
   comment:
-    message: 'Please ping @eric-wieser
+    message: 'Please wait for mathlib3#19083
 
       '
   ported: false
