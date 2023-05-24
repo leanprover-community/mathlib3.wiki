@@ -4118,8 +4118,6 @@ analysis.normed_space.finite_dimension:
     repo: leanprover-community/mathlib
 analysis.normed_space.hahn_banach.extension:
   labels:
-  - color: cc317c
-    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/NormedSpace/HahnBanach/Extension.lean
@@ -15063,8 +15061,8 @@ ring_theory.adjoin.tower:
     repo: leanprover-community/mathlib
 ring_theory.adjoin_root:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/AdjoinRoot.lean
