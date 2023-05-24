@@ -1868,7 +1868,7 @@ field_theory.normal: 'No'
 field_theory.perfect_closure: Yes mathlib4#2879 70fd9563a21e7b963887c9360bd29b2393e6225a
 field_theory.polynomial_galois_group: 'No'
 field_theory.primitive_element: 'No'
-field_theory.ratfunc: 'No'
+field_theory.ratfunc: No mathlib4#4293 ec80bb1545ee17237ac0961a91bb2072780643c9
 field_theory.separable: Yes mathlib4#4272 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 field_theory.separable_degree: No mathlib4#4287 d11893b411025250c8e61ff2f12ccbd7ee35ab15
 field_theory.splitting_field: 'No'
