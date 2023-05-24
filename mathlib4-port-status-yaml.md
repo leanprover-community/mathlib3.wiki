@@ -374,7 +374,7 @@ algebra.category.Module.abelian:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  mathlib4_file: Mathlib/Algebra/Category/Module/Abelian.lean
+  mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Abelian.lean
   mathlib4_pr: 4299
   ported: false
   source:
@@ -742,16 +742,9 @@ algebra.cubic_discriminant:
     commit: 930133160e24036d5242039fe4972407cd4f1222
     repo: leanprover-community/mathlib
 algebra.direct_limit:
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Algebra/DirectLimit.lean
-  mathlib4_pr: 4299
-  ported: false
+  mathlib4_pr: 4052
+  ported: true
   source:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
