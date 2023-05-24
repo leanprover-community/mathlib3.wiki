@@ -3821,14 +3821,9 @@ analysis.locally_convex.strong_topology:
 analysis.locally_convex.weak_dual:
   ported: false
 analysis.locally_convex.with_seminorms:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/LocallyConvex/WithSeminorms.lean
   mathlib4_pr: 4170
-  ported: false
+  ported: true
   source:
     commit: b31173ee05c911d61ad6a05bd2196835c932e0ec
     repo: leanprover-community/mathlib
@@ -13900,14 +13895,9 @@ number_theory.modular:
 number_theory.modular_forms.basic:
   ported: false
 number_theory.modular_forms.congruence_subgroups:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/ModularForms/CongruenceSubgroups.lean
   mathlib4_pr: 4296
-  ported: false
+  ported: true
   source:
     commit: ae690b0c236e488a0043f6faa8ce3546e7f2f9c5
     repo: leanprover-community/mathlib
@@ -15408,8 +15398,8 @@ ring_theory.ideal.quotient_operations:
   mathlib4_pr: 2757
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: f9d0c4
+      name: awaiting-author
     - color: D4C5F9
       name: mathlib3-pair
     num: 3750
@@ -17385,14 +17375,9 @@ topology.metric_space.gluing:
 topology.metric_space.gromov_hausdorff:
   ported: false
 topology.metric_space.gromov_hausdorff_realized:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/MetricSpace/GromovHausdorffRealized.lean
   mathlib4_pr: 4206
-  ported: false
+  ported: true
   source:
     commit: 0c1f285a9f6e608ae2bdffa3f993eafb01eba829
     repo: leanprover-community/mathlib

@@ -693,7 +693,7 @@ analysis.locally_convex.continuous_of_bounded: Yes mathlib4#3944 3f655f5297b030a
 analysis.locally_convex.polar: Yes mathlib4#3367 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 analysis.locally_convex.strong_topology: Yes mathlib4#4193 47b12e7f2502f14001f891ca87fbae2b4acaed3f
 analysis.locally_convex.weak_dual: 'No'
-analysis.locally_convex.with_seminorms: No mathlib4#4170 b31173ee05c911d61ad6a05bd2196835c932e0ec
+analysis.locally_convex.with_seminorms: Yes mathlib4#4170 b31173ee05c911d61ad6a05bd2196835c932e0ec
 analysis.matrix: 'No'
 analysis.mean_inequalities: 'No'
 analysis.mean_inequalities_pow: 'No'
@@ -2373,7 +2373,7 @@ number_theory.lucas_lehmer: Yes mathlib4#2988 10b4e499f43088dd3bb7b5796184ad5216
 number_theory.lucas_primality: Yes mathlib4#3166 70fd9563a21e7b963887c9360bd29b2393e6225a
 number_theory.modular: 'No'
 number_theory.modular_forms.basic: 'No'
-number_theory.modular_forms.congruence_subgroups: No mathlib4#4296 ae690b0c236e488a0043f6faa8ce3546e7f2f9c5
+number_theory.modular_forms.congruence_subgroups: Yes mathlib4#4296 ae690b0c236e488a0043f6faa8ce3546e7f2f9c5
 number_theory.modular_forms.jacobi_theta: 'No'
 number_theory.modular_forms.slash_actions: 'No'
 number_theory.modular_forms.slash_invariant_forms: 'No'
@@ -2976,7 +2976,7 @@ topology.metric_space.emetric_space: Yes mathlib4#2407 195fcd60ff2bfe392543bceb0
 topology.metric_space.equicontinuity: Yes mathlib4#2638 f2ce6086713c78a7f880485f7917ea547a215982
 topology.metric_space.gluing: Yes mathlib4#2711 e1a7bdeb4fd826b7e71d130d34988f0a2d26a177
 topology.metric_space.gromov_hausdorff: 'No'
-topology.metric_space.gromov_hausdorff_realized: No mathlib4#4206 0c1f285a9f6e608ae2bdffa3f993eafb01eba829
+topology.metric_space.gromov_hausdorff_realized: Yes mathlib4#4206 0c1f285a9f6e608ae2bdffa3f993eafb01eba829
 topology.metric_space.hausdorff_dimension: 'No'
 topology.metric_space.hausdorff_distance: Yes mathlib4#3313 c1686dff26eaecf4efd4edd141ebf78de309ae80
 topology.metric_space.holder: 'No'
