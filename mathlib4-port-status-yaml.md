@@ -2804,8 +2804,6 @@ algebraic_geometry.presheafed_space.has_colimits:
   labels:
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/AlgebraicGeometry/PresheafedSpace/HasColimits.lean
   mathlib4_pr: 4285
   ported: false
