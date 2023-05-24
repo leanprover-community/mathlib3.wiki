@@ -15419,14 +15419,9 @@ ring_theory.jacobson_ideal:
 ring_theory.kaehler:
   ported: false
 ring_theory.laurent_series:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/LaurentSeries.lean
   mathlib4_pr: 4283
-  ported: false
+  ported: true
   source:
     commit: 831c494092374cfe9f50591ed0ac81a25efc5b86
     repo: leanprover-community/mathlib
