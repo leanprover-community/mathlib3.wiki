@@ -3958,8 +3958,6 @@ analysis.normed.mul_action:
     name: mathlib-port
   - color: D4C5F9
     name: mathlib3-pair
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/Normed/MulAction.lean
   mathlib4_pr: 4288
   ported: false
@@ -4051,8 +4049,6 @@ analysis.normed_space.basic:
       name: mathlib-port
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 4288
   ported: true
   source:
@@ -4341,8 +4337,6 @@ analysis.special_functions.exp:
       name: mathlib-port
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 4288
   ported: true
   source:
@@ -16382,6 +16376,15 @@ topology.algebra.module.simple:
 topology.algebra.module.star:
   mathlib4_file: Mathlib/Topology/Algebra/Module/Star.lean
   mathlib4_pr: 4135
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 4290
   ported: true
   source:
     commit: aa6669832974f87406a3d9d70fc5707a60546207
