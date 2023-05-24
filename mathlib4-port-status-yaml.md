@@ -3309,8 +3309,6 @@ analysis.calculus.fderiv.star:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Star.lean
   mathlib4_pr: 4301
   ported: false
