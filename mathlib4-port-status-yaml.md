@@ -3378,10 +3378,10 @@ analysis.complex.conformal:
   ported: false
 analysis.complex.isometry:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Complex/Isometry.lean
   mathlib4_pr: 4292
   ported: false
@@ -16396,8 +16396,8 @@ topology.algebra.module.star:
   mathlib4_pr: 4135
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4290
