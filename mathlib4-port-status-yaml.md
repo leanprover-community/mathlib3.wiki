@@ -724,8 +724,8 @@ algebra.cubic_discriminant:
     repo: leanprover-community/mathlib
 algebra.direct_limit:
   labels:
-  - color: c5c5c5
-    name: please-adopt
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/DirectLimit.lean
@@ -4551,8 +4551,6 @@ category_theory.abelian.injective:
   ported: false
 category_theory.abelian.injective_resolution:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
@@ -4590,8 +4588,6 @@ category_theory.abelian.pseudoelements:
     repo: leanprover-community/mathlib
 category_theory.abelian.right_derived:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
@@ -12092,16 +12088,9 @@ linear_algebra.basic:
 linear_algebra.basis:
   mathlib4_file: Mathlib/LinearAlgebra/Basis.lean
   mathlib4_pr: 2435
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4257
   ported: true
   source:
-    commit: 04cdee31e196e30f507e8e9eb2d06e02c9ff6310
+    commit: 13bce9a6b6c44f6b4c91ac1c1d2a816e2533d395
     repo: leanprover-community/mathlib
 linear_algebra.basis.bilinear:
   mathlib4_file: Mathlib/LinearAlgebra/Basis/Bilinear.lean
@@ -12467,14 +12456,9 @@ linear_algebra.matrix.finite_dimensional:
     commit: b1c23399f01266afe392a0d8f71f599a0dad4f7b
     repo: leanprover-community/mathlib
 linear_algebra.matrix.general_linear_group:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup.lean
   mathlib4_pr: 4265
-  ported: false
+  ported: true
   source:
     commit: 2705404e701abc6b3127da906f40bae062a169c9
     repo: leanprover-community/mathlib
@@ -12756,16 +12740,9 @@ linear_algebra.span:
 linear_algebra.std_basis:
   mathlib4_file: Mathlib/LinearAlgebra/StdBasis.lean
   mathlib4_pr: 3264
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4257
   ported: true
   source:
-    commit: f8c79b0a623404854a2902b836eac32156fd7712
+    commit: 13bce9a6b6c44f6b4c91ac1c1d2a816e2533d395
     repo: leanprover-community/mathlib
 linear_algebra.symplectic_group:
   mathlib4_file: Mathlib/LinearAlgebra/SymplecticGroup.lean
@@ -15041,14 +15018,9 @@ ring_theory.adjoin.fg:
 ring_theory.adjoin.field:
   ported: false
 ring_theory.adjoin.power_basis:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Adjoin/PowerBasis.lean
   mathlib4_pr: 4279
-  ported: false
+  ported: true
   source:
     commit: 825edd3cd735e87495b0c2a2114fc3929eefce41
     repo: leanprover-community/mathlib

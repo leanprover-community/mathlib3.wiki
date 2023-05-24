@@ -2034,7 +2034,7 @@ linear_algebra.affine_space.slope: Yes mathlib4#2728 70fd9563a21e7b963887c9360bd
 linear_algebra.alternating: Yes mathlib4#3337 284fdd2962e67d2932fa3a79ce19fcf92d38e228
 linear_algebra.annihilating_polynomial: Yes mathlib4#4252 d3e8e0a0237c10c2627bf52c246b15ff8e7df4c0
 linear_algebra.basic: Yes mathlib4#1979 9d684a893c52e1d6692a504a118bfccbae04feeb
-linear_algebra.basis: Yes mathlib4#2435 04cdee31e196e30f507e8e9eb2d06e02c9ff6310
+linear_algebra.basis: Yes mathlib4#2435 13bce9a6b6c44f6b4c91ac1c1d2a816e2533d395
 linear_algebra.basis.bilinear: Yes mathlib4#2546 87c54600fe3cdc7d32ff5b50873ac724d86aef8d
 linear_algebra.bilinear_form: Yes mathlib4#4202 f0c8bf9245297a541f468be517f1bde6195105e9
 linear_algebra.bilinear_form.tensor_product: Yes mathlib4#4233 f0c8bf9245297a541f468be517f1bde6195105e9
@@ -2099,7 +2099,7 @@ linear_algebra.matrix.diagonal: Yes mathlib4#3695 b1c23399f01266afe392a0d8f71f59
 linear_algebra.matrix.dot_product: Yes mathlib4#3311 5ac1dab1670014b4c07a82c86a67f3d064a1b3e1
 linear_algebra.matrix.dual: Yes mathlib4#4188 738c19f572805cff525a93aa4ffbdf232df05aa8
 linear_algebra.matrix.finite_dimensional: Yes mathlib4#3698 b1c23399f01266afe392a0d8f71f599a0dad4f7b
-linear_algebra.matrix.general_linear_group: No mathlib4#4265 2705404e701abc6b3127da906f40bae062a169c9
+linear_algebra.matrix.general_linear_group: Yes mathlib4#4265 2705404e701abc6b3127da906f40bae062a169c9
 linear_algebra.matrix.hermitian: 'No'
 linear_algebra.matrix.invariant_basis_number: Yes mathlib4#3697 843240b048bbb19942c581fd64caecbbe96337be
 linear_algebra.matrix.is_diag: Yes mathlib4#4079 55e2dfde0cff928ce5c70926a3f2c7dee3e2dd99
@@ -2146,7 +2146,7 @@ linear_algebra.ray: Yes mathlib4#2468 0f6670b8af2dff699de1c0b4b49039b31bc13c46
 linear_algebra.sesquilinear_form: Yes mathlib4#2607 87c54600fe3cdc7d32ff5b50873ac724d86aef8d
 linear_algebra.smodeq: Yes mathlib4#2788 146d3d1fa59c091fedaad8a4afa09d6802886d24
 linear_algebra.span: Yes mathlib4#2248 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
-linear_algebra.std_basis: Yes mathlib4#3264 f8c79b0a623404854a2902b836eac32156fd7712
+linear_algebra.std_basis: Yes mathlib4#3264 13bce9a6b6c44f6b4c91ac1c1d2a816e2533d395
 linear_algebra.symplectic_group: Yes mathlib4#3696 70fd9563a21e7b963887c9360bd29b2393e6225a
 linear_algebra.tensor_algebra.basic: No mathlib4#3600 b8d2eaa69d69ce8f03179a5cda774fc0cde984e4
 linear_algebra.tensor_algebra.grading: 'No'
@@ -2588,7 +2588,7 @@ representation_theory.maschke: Yes mathlib4#2986 70fd9563a21e7b963887c9360bd29b2
 ring_theory.adjoin.basic: Yes mathlib4#2817 a35ddf20601f85f78cd57e7f5b09ed528d71b7af
 ring_theory.adjoin.fg: Yes mathlib4#3948 c4658a649d216f57e99621708b09dcb3dcccbd23
 ring_theory.adjoin.field: 'No'
-ring_theory.adjoin.power_basis: No mathlib4#4279 825edd3cd735e87495b0c2a2114fc3929eefce41
+ring_theory.adjoin.power_basis: Yes mathlib4#4279 825edd3cd735e87495b0c2a2114fc3929eefce41
 ring_theory.adjoin.tower: Yes mathlib4#3210 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.adjoin_root: No mathlib4#4271 949dc57e616a621462062668c9f39e4e17b64b69
 ring_theory.algebra_tower: Yes mathlib4#2586 94825b2b0b982306be14d891c4f063a1eca4f370
