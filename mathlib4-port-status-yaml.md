@@ -539,8 +539,6 @@ algebra.category.Ring.filtered_colimits:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/Category/Ring/FilteredColimits.lean
   mathlib4_pr: 4305
   ported: false
@@ -16071,7 +16069,17 @@ set_theory.cardinal.schroeder_bernstein:
     commit: 1e05171a5e8cf18d98d9cf7b207540acb044acae
     repo: leanprover-community/mathlib
 set_theory.game.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/SetTheory/Game/Basic.lean
+  mathlib4_pr: 4311
   ported: false
+  source:
+    commit: 6623e6af705e97002a9054c1c05a980180276fc1
+    repo: leanprover-community/mathlib
 set_theory.game.birthday:
   ported: false
 set_theory.game.domineering:
