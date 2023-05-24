@@ -3416,7 +3416,17 @@ analysis.complex.circle:
     commit: ad3dfaca9ea2465198bcf58aa114401c324e29d1
     repo: leanprover-community/mathlib
 analysis.complex.conformal:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Complex/Conformal.lean
+  mathlib4_pr: 4309
   ported: false
+  source:
+    commit: 468b141b14016d54b479eb7a0fff1e360b7e3cf6
+    repo: leanprover-community/mathlib
 analysis.complex.isometry:
   mathlib4_file: Mathlib/Analysis/Complex/Isometry.lean
   mathlib4_pr: 4292
@@ -4416,8 +4426,8 @@ analysis.special_functions.polynomials:
     repo: leanprover-community/mathlib
 analysis.special_functions.pow.asymptotics:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Pow/Asymptotics.lean

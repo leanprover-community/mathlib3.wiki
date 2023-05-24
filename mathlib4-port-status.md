@@ -600,7 +600,7 @@ analysis.complex.arg: 'No'
 analysis.complex.basic: Yes mathlib4#3930 3f655f5297b030a87d641ad4e825af8d9679eb0b
 analysis.complex.cauchy_integral: 'No'
 analysis.complex.circle: Yes mathlib4#4014 ad3dfaca9ea2465198bcf58aa114401c324e29d1
-analysis.complex.conformal: 'No'
+analysis.complex.conformal: No mathlib4#4309 468b141b14016d54b479eb7a0fff1e360b7e3cf6
 analysis.complex.isometry: Yes mathlib4#4292 ae690b0c236e488a0043f6faa8ce3546e7f2f9c5
 analysis.complex.liouville: 'No'
 analysis.complex.locally_uniform_limit: 'No'
