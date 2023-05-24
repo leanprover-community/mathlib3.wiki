@@ -3304,7 +3304,19 @@ analysis.calculus.fderiv.restrict_scalars:
     commit: e3fb84046afd187b710170887195d50bada934ee
     repo: leanprover-community/mathlib
 analysis.calculus.fderiv.star:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Star.lean
+  mathlib4_pr: 4301
   ported: false
+  source:
+    commit: ad84a13c884fd19e286fb7abb36f4b9ba7e2f615
+    repo: leanprover-community/mathlib
 analysis.calculus.fderiv_analytic:
   ported: false
 analysis.calculus.fderiv_measurable:
