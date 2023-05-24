@@ -1870,7 +1870,7 @@ field_theory.polynomial_galois_group: 'No'
 field_theory.primitive_element: 'No'
 field_theory.ratfunc: 'No'
 field_theory.separable: Yes mathlib4#4272 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
-field_theory.separable_degree: 'No'
+field_theory.separable_degree: No mathlib4#4287 d11893b411025250c8e61ff2f12ccbd7ee35ab15
 field_theory.splitting_field: 'No'
 field_theory.subfield: Yes mathlib4#2395 28aa996fc6fb4317f0083c4e6daf79878d81be33
 field_theory.tower: 'Yes mathlib4#3716 c7bce2818663f456335892ddbdd1809f111a5b72 Please

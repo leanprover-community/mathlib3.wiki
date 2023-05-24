@@ -11260,7 +11260,12 @@ field_theory.separable:
     commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
     repo: leanprover-community/mathlib
 field_theory.separable_degree:
+  mathlib4_file: Mathlib/FieldTheory/SeparableDegree.lean
+  mathlib4_pr: 4287
   ported: false
+  source:
+    commit: d11893b411025250c8e61ff2f12ccbd7ee35ab15
+    repo: leanprover-community/mathlib
 field_theory.splitting_field:
   ported: false
 field_theory.subfield:
