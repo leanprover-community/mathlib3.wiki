@@ -367,7 +367,17 @@ algebra.category.GroupWithZero:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 algebra.category.Module.abelian:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Category/Module/Abelian.lean
+  mathlib4_pr: 4299
   ported: false
+  source:
+    commit: 09f981f72d43749f1fa072deade828d9c1e185bb
+    repo: leanprover-community/mathlib
 algebra.category.Module.adjunctions:
   ported: false
 algebra.category.Module.algebra:
@@ -417,12 +427,10 @@ algebra.category.Module.limits:
   labels:
   - color: e899cd
     name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Limits.lean
-  mathlib4_pr: 4297
+  mathlib4_pr: 4299
   ported: false
   source:
     commit: c43486ecf2a5a17479a32ce09e4818924145e90e
@@ -733,12 +741,10 @@ algebra.direct_limit:
   labels:
   - color: e899cd
     name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/DirectLimit.lean
-  mathlib4_pr: 4297
+  mathlib4_pr: 4299
   ported: false
   source:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
