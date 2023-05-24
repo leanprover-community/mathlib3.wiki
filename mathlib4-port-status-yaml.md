@@ -12190,7 +12190,19 @@ linear_algebra.charpoly.basic:
     commit: d3e8e0a0237c10c2627bf52c246b15ff8e7df4c0
     repo: leanprover-community/mathlib
 linear_algebra.charpoly.to_matrix:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/LinearAlgebra/Charpoly/ToMatrix.lean
+  mathlib4_pr: 4295
   ported: false
+  source:
+    commit: baab5d3091555838751562e6caad33c844bea15e
+    repo: leanprover-community/mathlib
 linear_algebra.clifford_algebra.basic:
   ported: false
 linear_algebra.clifford_algebra.conjugation:
@@ -13914,7 +13926,19 @@ number_theory.modular:
 number_theory.modular_forms.basic:
   ported: false
 number_theory.modular_forms.congruence_subgroups:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/NumberTheory/ModularForms/CongruenceSubgroups.lean
+  mathlib4_pr: 4296
   ported: false
+  source:
+    commit: ae690b0c236e488a0043f6faa8ce3546e7f2f9c5
+    repo: leanprover-community/mathlib
 number_theory.modular_forms.jacobi_theta:
   ported: false
 number_theory.modular_forms.slash_actions:
@@ -15103,10 +15127,10 @@ ring_theory.adjoin.tower:
     repo: leanprover-community/mathlib
 ring_theory.adjoin_root:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/AdjoinRoot.lean
   mathlib4_pr: 4271
   ported: false
@@ -16394,13 +16418,6 @@ topology.algebra.module.simple:
 topology.algebra.module.star:
   mathlib4_file: Mathlib/Topology/Algebra/Module/Star.lean
   mathlib4_pr: 4135
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4290
   ported: true
   source:
     commit: aa6669832974f87406a3d9d70fc5707a60546207

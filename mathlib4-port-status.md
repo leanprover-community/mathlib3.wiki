@@ -2040,7 +2040,7 @@ linear_algebra.bilinear_form: Yes mathlib4#4202 f0c8bf9245297a541f468be517f1bde6
 linear_algebra.bilinear_form.tensor_product: Yes mathlib4#4233 f0c8bf9245297a541f468be517f1bde6195105e9
 linear_algebra.bilinear_map: Yes mathlib4#2434 87c54600fe3cdc7d32ff5b50873ac724d86aef8d
 linear_algebra.charpoly.basic: Yes mathlib4#4251 d3e8e0a0237c10c2627bf52c246b15ff8e7df4c0
-linear_algebra.charpoly.to_matrix: 'No'
+linear_algebra.charpoly.to_matrix: No mathlib4#4295 baab5d3091555838751562e6caad33c844bea15e
 linear_algebra.clifford_algebra.basic: 'No'
 linear_algebra.clifford_algebra.conjugation: 'No'
 linear_algebra.clifford_algebra.contraction: 'No'
@@ -2373,7 +2373,7 @@ number_theory.lucas_lehmer: Yes mathlib4#2988 10b4e499f43088dd3bb7b5796184ad5216
 number_theory.lucas_primality: Yes mathlib4#3166 70fd9563a21e7b963887c9360bd29b2393e6225a
 number_theory.modular: 'No'
 number_theory.modular_forms.basic: 'No'
-number_theory.modular_forms.congruence_subgroups: 'No'
+number_theory.modular_forms.congruence_subgroups: No mathlib4#4296 ae690b0c236e488a0043f6faa8ce3546e7f2f9c5
 number_theory.modular_forms.jacobi_theta: 'No'
 number_theory.modular_forms.slash_actions: 'No'
 number_theory.modular_forms.slash_invariant_forms: 'No'
