@@ -419,7 +419,19 @@ algebra.category.Module.kernels:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 algebra.category.Module.limits:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Limits.lean
+  mathlib4_pr: 4297
   ported: false
+  source:
+    commit: c43486ecf2a5a17479a32ce09e4818924145e90e
+    repo: leanprover-community/mathlib
 algebra.category.Module.monoidal.basic:
   ported: false
 algebra.category.Module.monoidal.closed:
@@ -724,12 +736,14 @@ algebra.cubic_discriminant:
     repo: leanprover-community/mathlib
 algebra.direct_limit:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: e899cd
+    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/DirectLimit.lean
-  mathlib4_pr: 4052
+  mathlib4_pr: 4297
   ported: false
   source:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
@@ -16420,7 +16434,7 @@ topology.algebra.module.star:
   mathlib4_pr: 4135
   ported: true
   source:
-    commit: aa6669832974f87406a3d9d70fc5707a60546207
+    commit: ad84a13c884fd19e286fb7abb36f4b9ba7e2f615
     repo: leanprover-community/mathlib
 topology.algebra.module.strong_topology:
   mathlib4_file: Mathlib/Topology/Algebra/Module/StrongTopology.lean

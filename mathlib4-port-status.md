@@ -104,7 +104,7 @@ algebra.category.Module.epi_mono: Yes mathlib4#3413 70fd9563a21e7b963887c9360bd2
 algebra.category.Module.filtered_colimits: 'No'
 algebra.category.Module.images: 'No'
 algebra.category.Module.kernels: Yes mathlib4#3916 70fd9563a21e7b963887c9360bd29b2393e6225a
-algebra.category.Module.limits: 'No'
+algebra.category.Module.limits: No mathlib4#4297 c43486ecf2a5a17479a32ce09e4818924145e90e
 algebra.category.Module.monoidal.basic: 'No'
 algebra.category.Module.monoidal.closed: 'No'
 algebra.category.Module.monoidal.symmetric: 'No'
@@ -157,7 +157,7 @@ algebra.continued_fractions.terminated_stable: Yes mathlib4#3792 a7e36e48519ab28
 algebra.continued_fractions.translations: Yes mathlib4#3783 a7e36e48519ab281320c4d192da6a7b348ce40ad
 algebra.covariant_and_contravariant: Yes mathlib4#467 2258b40dacd2942571c8ce136215350c702dc78f
 algebra.cubic_discriminant: Yes mathlib4#3142 930133160e24036d5242039fe4972407cd4f1222
-algebra.direct_limit: No mathlib4#4052 f0c8bf9245297a541f468be517f1bde6195105e9
+algebra.direct_limit: No mathlib4#4297 f0c8bf9245297a541f468be517f1bde6195105e9
 algebra.direct_sum.algebra: Yes mathlib4#4049 e5ba338e9ae4e7feae5027fd5198850971f0fa6a
 algebra.direct_sum.basic: Yes mathlib4#1923 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.direct_sum.decomposition: Yes mathlib4#4081 4e861f25ba5ceef42ba0712d8ffeb32f38ad6441
@@ -2831,7 +2831,7 @@ topology.algebra.module.linear_pmap: Yes mathlib4#3297 f2ce6086713c78a7f880485f7
 topology.algebra.module.locally_convex: Yes mathlib4#3637 f2ce6086713c78a7f880485f7917ea547a215982
 topology.algebra.module.multilinear: Yes mathlib4#3348 284fdd2962e67d2932fa3a79ce19fcf92d38e228
 topology.algebra.module.simple: Yes mathlib4#3307 f430769b562e0cedef59ee1ed968d67e0e0c86ba
-topology.algebra.module.star: Yes mathlib4#4135 aa6669832974f87406a3d9d70fc5707a60546207
+topology.algebra.module.star: Yes mathlib4#4135 ad84a13c884fd19e286fb7abb36f4b9ba7e2f615
 topology.algebra.module.strong_topology: Yes mathlib4#3684 b8627dbac120a9ad6267a75575ae1e070d5bff5b
 topology.algebra.module.weak_dual: Yes mathlib4#3366 f2ce6086713c78a7f880485f7917ea547a215982
 topology.algebra.monoid: Yes mathlib4#2245 6efec6bb9fcaed3cf1baaddb2eaadd8a2a06679c
