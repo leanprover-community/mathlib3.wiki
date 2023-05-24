@@ -11260,6 +11260,13 @@ field_theory.separable:
     commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
     repo: leanprover-community/mathlib
 field_theory.separable_degree:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/FieldTheory/SeparableDegree.lean
   mathlib4_pr: 4287
   ported: false
