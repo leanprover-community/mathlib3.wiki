@@ -12209,8 +12209,6 @@ linear_algebra.charpoly.to_matrix:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/LinearAlgebra/Charpoly/ToMatrix.lean
   mathlib4_pr: 4295
   ported: false
