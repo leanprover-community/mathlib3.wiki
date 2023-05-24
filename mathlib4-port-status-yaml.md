@@ -3377,7 +3377,19 @@ analysis.complex.circle:
 analysis.complex.conformal:
   ported: false
 analysis.complex.isometry:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/Complex/Isometry.lean
+  mathlib4_pr: 4292
   ported: false
+  source:
+    commit: ae690b0c236e488a0043f6faa8ce3546e7f2f9c5
+    repo: leanprover-community/mathlib
 analysis.complex.liouville:
   ported: false
 analysis.complex.locally_uniform_limit:
@@ -17384,10 +17396,12 @@ topology.metric_space.gromov_hausdorff:
   ported: false
 topology.metric_space.gromov_hausdorff_realized:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/MetricSpace/GromovHausdorffRealized.lean
   mathlib4_pr: 4206
   ported: false
