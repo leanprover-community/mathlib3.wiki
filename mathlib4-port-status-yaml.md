@@ -3676,10 +3676,8 @@ analysis.convex.slope:
     repo: leanprover-community/mathlib
 analysis.convex.specific_functions.basic:
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Convex/SpecificFunctions/Basic.lean
@@ -15389,8 +15387,8 @@ ring_theory.ideal.quotient_operations:
   mathlib4_pr: 2757
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3750
