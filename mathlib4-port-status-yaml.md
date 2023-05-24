@@ -3951,7 +3951,21 @@ analysis.normed.group.seminorm:
     commit: 09079525fd01b3dda35e96adaa08d2f943e1648c
     repo: leanprover-community/mathlib
 analysis.normed.mul_action:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: D4C5F9
+    name: mathlib3-pair
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/Normed/MulAction.lean
+  mathlib4_pr: 4288
   ported: false
+  source:
+    commit: ba5ff5ad5d120fb0ef094ad2994967e9bfaf5112
+    repo: leanprover-community/mathlib
 analysis.normed.order.basic:
   mathlib4_file: Mathlib/Analysis/Normed/Order/Basic.lean
   mathlib4_pr: 3391
@@ -4029,6 +4043,17 @@ analysis.normed_space.banach_steinhaus:
 analysis.normed_space.basic:
   mathlib4_file: Mathlib/Analysis/NormedSpace/Basic.lean
   mathlib4_pr: 3280
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: 006B75
+      name: mathlib-port
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 4288
   ported: true
   source:
     commit: f9dd3204df14a0749cd456fac1e6849dfe7d2b88
@@ -4308,6 +4333,17 @@ analysis.special_functions.complex.log_deriv:
 analysis.special_functions.exp:
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Exp.lean
   mathlib4_pr: 3988
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: 006B75
+      name: mathlib-port
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 4288
   ported: true
   source:
     commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
