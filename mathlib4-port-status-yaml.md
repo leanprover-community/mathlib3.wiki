@@ -372,6 +372,8 @@ algebra.category.Module.abelian:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Abelian.lean
   mathlib4_pr: 4299
   ported: false
@@ -439,6 +441,8 @@ algebra.category.Module.limits:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Limits.lean
   mathlib4_pr: 4299
   ported: false
@@ -15411,8 +15415,8 @@ ring_theory.ideal.quotient_operations:
   mathlib4_pr: 2757
   mathlib4_sync_prs:
   - labels:
-    - color: f9d0c4
-      name: awaiting-author
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 3750
