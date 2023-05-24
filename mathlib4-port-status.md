@@ -767,7 +767,7 @@ analysis.normed_space.star.exponential: 'No'
 analysis.normed_space.star.gelfand_duality: 'No'
 analysis.normed_space.star.matrix: 'No'
 analysis.normed_space.star.mul: Yes mathlib4#4147 b2ff9a3d7a15fd5b0f060b135421d6a89a999c2f
-analysis.normed_space.star.multiplier: 'No'
+analysis.normed_space.star.multiplier: No mathlib4#4312 ba5ff5ad5d120fb0ef094ad2994967e9bfaf5112
 analysis.normed_space.star.spectrum: 'No'
 analysis.normed_space.triv_sq_zero_ext: 'No Please wait for mathlib3#19049
 

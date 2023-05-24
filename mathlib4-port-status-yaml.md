@@ -4305,7 +4305,17 @@ analysis.normed_space.star.mul:
     commit: b2ff9a3d7a15fd5b0f060b135421d6a89a999c2f
     repo: leanprover-community/mathlib
 analysis.normed_space.star.multiplier:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/NormedSpace/Star/Multiplier.lean
+  mathlib4_pr: 4312
   ported: false
+  source:
+    commit: ba5ff5ad5d120fb0ef094ad2994967e9bfaf5112
+    repo: leanprover-community/mathlib
 analysis.normed_space.star.spectrum:
   ported: false
 analysis.normed_space.triv_sq_zero_ext:
@@ -16934,8 +16944,8 @@ topology.continuous_function.cocompact_map:
     repo: leanprover-community/mathlib
 topology.continuous_function.compact:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/ContinuousFunction/Compact.lean
