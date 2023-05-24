@@ -724,10 +724,12 @@ algebra.cubic_discriminant:
     repo: leanprover-community/mathlib
 algebra.direct_limit:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/DirectLimit.lean
   mathlib4_pr: 4052
   ported: false
@@ -4122,8 +4124,6 @@ analysis.normed_space.hahn_banach.extension:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/NormedSpace/HahnBanach/Extension.lean
   mathlib4_pr: 4268
   ported: false
@@ -13096,6 +13096,8 @@ measure_theory.constructions.prod.basic:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/MeasureTheory/Constructions/Prod/Basic.lean
   mathlib4_pr: 4168
   ported: false
