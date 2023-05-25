@@ -17266,7 +17266,17 @@ topology.homeomorph:
     commit: 3b267e70a936eebb21ab546f49a8df34dd300b25
     repo: leanprover-community/mathlib
 topology.homotopy.H_spaces:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Homotopy/HSpaces.lean
+  mathlib4_pr: 4334
   ported: false
+  source:
+    commit: 8d33f09cd7089ecf074b4791907588245aec5d1b
+    repo: leanprover-community/mathlib
 topology.homotopy.basic:
   mathlib4_file: Mathlib/Topology/Homotopy/Basic.lean
   mathlib4_pr: 2825
