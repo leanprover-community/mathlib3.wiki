@@ -4000,13 +4000,6 @@ analysis.normed.group.seminorm:
 analysis.normed.mul_action:
   mathlib4_file: Mathlib/Analysis/Normed/MulAction.lean
   mathlib4_pr: 4288
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4328
   ported: true
   source:
     commit: ba5ff5ad5d120fb0ef094ad2994967e9bfaf5112
@@ -4088,13 +4081,6 @@ analysis.normed_space.banach_steinhaus:
 analysis.normed_space.basic:
   mathlib4_file: Mathlib/Analysis/NormedSpace/Basic.lean
   mathlib4_pr: 3280
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4328
   ported: true
   source:
     commit: ba5ff5ad5d120fb0ef094ad2994967e9bfaf5112
@@ -4267,13 +4253,6 @@ analysis.normed_space.pi_Lp:
 analysis.normed_space.pointwise:
   mathlib4_file: Mathlib/Analysis/NormedSpace/Pointwise.lean
   mathlib4_pr: 3479
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4328
   ported: true
   source:
     commit: 832a8ba8f10f11fea99367c469ff802e69a5b8ec
@@ -10456,13 +10435,6 @@ data.real.enat_ennreal:
 data.real.ennreal:
   mathlib4_file: Mathlib/Data/Real/ENNReal.lean
   mathlib4_pr: 2388
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4328
   ported: true
   source:
     commit: ec4b2eeb50364487f80421c0b4c41328a611f30d
@@ -14038,17 +14010,7 @@ number_theory.number_field.units:
 number_theory.padics.hensel:
   ported: false
 number_theory.padics.padic_integers:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/NumberTheory/Padics/PadicIntegers.lean
-  mathlib4_pr: 4269
   ported: false
-  source:
-    commit: f0c8bf9245297a541f468be517f1bde6195105e9
-    repo: leanprover-community/mathlib
 number_theory.padics.padic_norm:
   mathlib4_file: Mathlib/NumberTheory/Padics/PadicNorm.lean
   mathlib4_pr: 3069
@@ -15230,17 +15192,7 @@ ring_theory.algebraic:
     commit: 2196ab363eb097c008d4497125e0dde23fb36db2
     repo: leanprover-community/mathlib
 ring_theory.algebraic_independent:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/RingTheory/AlgebraicIndependent.lean
-  mathlib4_pr: 4263
   ported: false
-  source:
-    commit: 949dc57e616a621462062668c9f39e4e17b64b69
-    repo: leanprover-community/mathlib
 ring_theory.artinian:
   mathlib4_file: Mathlib/RingTheory/Artinian.lean
   mathlib4_pr: 4104
@@ -15537,17 +15489,7 @@ ring_theory.integrally_closed:
 ring_theory.is_adjoin_root:
   ported: false
 ring_theory.is_tensor_product:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/RingTheory/IsTensorProduct.lean
-  mathlib4_pr: 4227
   ported: false
-  source:
-    commit: c4926d76bb9c5a4a62ed2f03d998081786132105
-    repo: leanprover-community/mathlib
 ring_theory.jacobson:
   labels:
   - color: e899cd
@@ -17536,13 +17478,6 @@ topology.metric_space.hausdorff_dimension:
 topology.metric_space.hausdorff_distance:
   mathlib4_file: Mathlib/Topology/MetricSpace/HausdorffDistance.lean
   mathlib4_pr: 3313
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4328
   ported: true
   source:
     commit: c1686dff26eaecf4efd4edd141ebf78de309ae80
@@ -17559,13 +17494,6 @@ topology.metric_space.infsep:
 topology.metric_space.isometric_smul:
   mathlib4_file: Mathlib/Topology/MetricSpace/IsometricSMul.lean
   mathlib4_pr: 2675
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4328
   ported: true
   source:
     commit: 832a8ba8f10f11fea99367c469ff802e69a5b8ec
