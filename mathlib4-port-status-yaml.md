@@ -12427,7 +12427,21 @@ linear_algebra.free_module.finite.rank:
     commit: e95e4f92c8f8da3c7f693c3ec948bcf9b6683f51
     repo: leanprover-community/mathlib
 linear_algebra.free_module.ideal_quotient:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/LinearAlgebra/FreeModule/IdealQuotient.lean
+  mathlib4_pr: 4356
   ported: false
+  source:
+    commit: 6623e6af705e97002a9054c1c05a980180276fc1
+    repo: leanprover-community/mathlib
 linear_algebra.free_module.pid:
   mathlib4_file: Mathlib/LinearAlgebra/FreeModule/PID.lean
   mathlib4_pr: 3434
