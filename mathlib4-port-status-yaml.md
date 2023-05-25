@@ -3437,8 +3437,8 @@ analysis.complex.schwarz:
   ported: false
 analysis.complex.unit_disc.basic:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Complex/UnitDisc/Basic.lean
@@ -4646,14 +4646,9 @@ category_theory.abelian.pseudoelements:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 category_theory.abelian.right_derived:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Abelian/RightDerived.lean
   mathlib4_pr: 4284
-  ported: false
+  ported: true
   source:
     commit: 024a4231815538ac739f52d08dd20a55da0d6b23
     repo: leanprover-community/mathlib
