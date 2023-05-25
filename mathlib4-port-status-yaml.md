@@ -3242,6 +3242,8 @@ analysis.calculus.deriv:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv.lean
   mathlib4_pr: 4254
   ported: false
@@ -3888,8 +3890,6 @@ analysis.mean_inequalities:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/MeanInequalities.lean
   mathlib4_pr: 4329
   ported: false
