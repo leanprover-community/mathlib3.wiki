@@ -4330,8 +4330,6 @@ analysis.normed_space.weak_dual:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/NormedSpace/WeakDual.lean
   mathlib4_pr: 4351
   ported: false
