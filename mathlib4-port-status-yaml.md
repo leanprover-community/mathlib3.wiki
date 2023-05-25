@@ -300,10 +300,12 @@ algebra.category.Group.biproducts:
   ported: false
 algebra.category.Group.colimits:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/Category/GroupCat/Colimits.lean
   mathlib4_pr: 3217
   ported: false
@@ -12067,10 +12069,10 @@ group_theory.sylow:
   ported: false
 group_theory.torsion:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/GroupTheory/Torsion.lean
   mathlib4_pr: 4321
   ported: false
