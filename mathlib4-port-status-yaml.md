@@ -3756,10 +3756,10 @@ analysis.inner_product_space.adjoint:
   ported: false
 analysis.inner_product_space.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/Basic.lean
   mathlib4_pr: 4280
   ported: false
