@@ -9678,8 +9678,8 @@ data.nat.sqrt_norm_num:
   ported: false
 data.nat.squarefree:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Nat/Squarefree.lean
