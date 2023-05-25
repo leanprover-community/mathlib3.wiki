@@ -643,7 +643,7 @@ analysis.convex.integral: 'No'
 analysis.convex.intrinsic: 'No'
 analysis.convex.jensen: Yes mathlib4#3622 bfad3f455b388fbcc14c49d0cac884f774f14d20
 analysis.convex.join: Yes mathlib4#3633 951bf1d9e98a2042979ced62c0620bcfb3587cf8
-analysis.convex.krein_milman: 'No'
+analysis.convex.krein_milman: No mathlib4#4347 279297937dede7b1b3451b7b0f1786352ad011fa
 analysis.convex.measure: 'No'
 analysis.convex.normed: Yes mathlib4#3626 a63928c34ec358b5edcda2bf7513c50052a5230f
 analysis.convex.partition_of_unity: Yes mathlib4#3868 f2ce6086713c78a7f880485f7917ea547a215982
@@ -843,7 +843,7 @@ category_theory.abelian.functor_category: Yes mathlib4#3327 8abfb3ba5e211d8376b8
 category_theory.abelian.generator: Yes mathlib4#3924 f0c8bf9245297a541f468be517f1bde6195105e9
 category_theory.abelian.homology: Yes mathlib4#3882 956af7c76589f444f2e1313911bad16366ea476d
 category_theory.abelian.images: Yes mathlib4#2676 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
-category_theory.abelian.injective: 'No'
+category_theory.abelian.injective: No mathlib4#4348 f8d8465c3c392a93b9ed226956e26dee00975946
 category_theory.abelian.injective_resolution: Yes mathlib4#4059 f0c8bf9245297a541f468be517f1bde6195105e9
 category_theory.abelian.left_derived: 'No'
 category_theory.abelian.non_preadditive: Yes mathlib4#2752 829895f162a1f29d0133f4b3538f4cd1fb5bffd3

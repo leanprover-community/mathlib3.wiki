@@ -3623,7 +3623,19 @@ analysis.convex.join:
     commit: 951bf1d9e98a2042979ced62c0620bcfb3587cf8
     repo: leanprover-community/mathlib
 analysis.convex.krein_milman:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/Convex/KreinMilman.lean
+  mathlib4_pr: 4347
   ported: false
+  source:
+    commit: 279297937dede7b1b3451b7b0f1786352ad011fa
+    repo: leanprover-community/mathlib
 analysis.convex.measure:
   ported: false
 analysis.convex.normed:
@@ -4622,7 +4634,19 @@ category_theory.abelian.images:
     commit: 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
     repo: leanprover-community/mathlib
 category_theory.abelian.injective:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/CategoryTheory/Abelian/Injective.lean
+  mathlib4_pr: 4348
   ported: false
+  source:
+    commit: f8d8465c3c392a93b9ed226956e26dee00975946
+    repo: leanprover-community/mathlib
 category_theory.abelian.injective_resolution:
   mathlib4_file: Mathlib/CategoryTheory/Abelian/InjectiveResolution.lean
   mathlib4_pr: 4059
