@@ -17584,8 +17584,8 @@ topology.metric_space.metrizable:
     repo: leanprover-community/mathlib
 topology.metric_space.metrizable_uniformity:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/MetricSpace/MetrizableUniformity.lean
