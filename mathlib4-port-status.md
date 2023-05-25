@@ -483,7 +483,7 @@ algebraic_geometry.morphisms.universally_closed: 'No'
 algebraic_geometry.open_immersion: 'No'
 algebraic_geometry.presheafed_space: Yes mathlib4#4093 d39590fc8728fbf6743249802486f8c91ffe07bc
 algebraic_geometry.presheafed_space.gluing: 'No'
-algebraic_geometry.presheafed_space.has_colimits: No mathlib4#4285 178a32653e369dce2da68dc6b2694e385d484ef1
+algebraic_geometry.presheafed_space.has_colimits: Yes mathlib4#4285 178a32653e369dce2da68dc6b2694e385d484ef1
 algebraic_geometry.prime_spectrum.basic: Yes mathlib4#4276 a7c017d750512a352b623b1824d75da5998457d0
 algebraic_geometry.prime_spectrum.is_open_comap_C: Yes mathlib4#4302 052f6013363326d50cb99c6939814a4b8eb7b301
 algebraic_geometry.prime_spectrum.maximal: Yes mathlib4#4323 052f6013363326d50cb99c6939814a4b8eb7b301
@@ -576,7 +576,7 @@ analysis.calculus.fderiv.bilinear: Yes mathlib4#4221 e3fb84046afd187b71017088719
 analysis.calculus.fderiv.comp: Yes mathlib4#4184 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.equiv: Yes mathlib4#4210 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.linear: Yes mathlib4#4177 e3fb84046afd187b710170887195d50bada934ee
-analysis.calculus.fderiv.mul: No mathlib4#4256 e3fb84046afd187b710170887195d50bada934ee
+analysis.calculus.fderiv.mul: Yes mathlib4#4241 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.prod: Yes mathlib4#4208 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.restrict_scalars: Yes mathlib4#4186 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.star: Yes mathlib4#4301 ad84a13c884fd19e286fb7abb36f4b9ba7e2f615
@@ -696,7 +696,7 @@ analysis.locally_convex.weak_dual: Yes mathlib4#4307 f2ce6086713c78a7f880485f791
 analysis.locally_convex.with_seminorms: Yes mathlib4#4170 b31173ee05c911d61ad6a05bd2196835c932e0ec
 analysis.matrix: 'No'
 analysis.mean_inequalities: Yes mathlib4#4329 8f9fea08977f7e450770933ee6abb20733b47c92
-analysis.mean_inequalities_pow: No mathlib4#4331 8f9fea08977f7e450770933ee6abb20733b47c92
+analysis.mean_inequalities_pow: No mathlib4#4337 8f9fea08977f7e450770933ee6abb20733b47c92
 analysis.mellin_transform: 'No'
 analysis.normed.field.basic: Yes mathlib4#2792 f06058e64b7e8397234455038f3f8aec83aaba5a
 analysis.normed.field.infinite_sum: Yes mathlib4#2860 008205aa645b3f194c1da47025c5f110c8406eab
@@ -2222,7 +2222,7 @@ measure_theory.function.conditional_expectation.indicator: 'No'
 measure_theory.function.conditional_expectation.real: 'No'
 measure_theory.function.continuous_map_dense: 'No'
 measure_theory.function.convergence_in_measure: 'No'
-measure_theory.function.egorov: No mathlib4#4333 f2ce6086713c78a7f880485f7917ea547a215982
+measure_theory.function.egorov: Yes mathlib4#4333 f2ce6086713c78a7f880485f7917ea547a215982
 measure_theory.function.ess_sup: Yes mathlib4#4098 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.function.floor: Yes mathlib4#4166 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.function.jacobian: 'No'
@@ -2271,7 +2271,7 @@ measure_theory.integral.interval_integral: 'No'
 measure_theory.integral.layercake: 'No'
 measure_theory.integral.lebesgue: Yes mathlib4#4058 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.integral.lebesgue_normed_space: Yes mathlib4#4189 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
-measure_theory.integral.mean_inequalities: 'No'
+measure_theory.integral.mean_inequalities: No mathlib4#4337 13bf7613c96a9fd66a81b9020a82cad9a6ea1fcf
 measure_theory.integral.peak_function: 'No'
 measure_theory.integral.periodic: 'No'
 measure_theory.integral.riesz_markov_kakutani: Yes mathlib4#4195 b2ff9a3d7a15fd5b0f060b135421d6a89a999c2f

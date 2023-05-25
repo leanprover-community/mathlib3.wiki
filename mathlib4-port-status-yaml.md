@@ -2785,14 +2785,9 @@ algebraic_geometry.presheafed_space:
 algebraic_geometry.presheafed_space.gluing:
   ported: false
 algebraic_geometry.presheafed_space.has_colimits:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicGeometry/PresheafedSpace/HasColimits.lean
   mathlib4_pr: 4285
-  ported: false
+  ported: true
   source:
     commit: 178a32653e369dce2da68dc6b2694e385d484ef1
     repo: leanprover-community/mathlib
@@ -3201,8 +3196,6 @@ analysis.calculus.cont_diff:
   ported: false
 analysis.calculus.cont_diff_def:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: f99094
     name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/ContDiffDef.lean
@@ -3245,8 +3238,6 @@ analysis.calculus.fderiv.basic:
   mathlib4_pr: 4132
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: ffee44
       name: awaiting-review
     - color: D4C5F9
@@ -3285,14 +3276,9 @@ analysis.calculus.fderiv.linear:
     commit: e3fb84046afd187b710170887195d50bada934ee
     repo: leanprover-community/mathlib
 analysis.calculus.fderiv.mul:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Mul.lean
-  mathlib4_pr: 4256
-  ported: false
+  mathlib4_pr: 4241
+  ported: true
   source:
     commit: e3fb84046afd187b710170887195d50bada934ee
     repo: leanprover-community/mathlib
@@ -3876,12 +3862,16 @@ analysis.mean_inequalities:
     repo: leanprover-community/mathlib
 analysis.mean_inequalities_pow:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/MeanInequalitiesPow.lean
-  mathlib4_pr: 4331
+  mathlib4_pr: 4337
   ported: false
   source:
     commit: 8f9fea08977f7e450770933ee6abb20733b47c92
@@ -13355,14 +13345,9 @@ measure_theory.function.continuous_map_dense:
 measure_theory.function.convergence_in_measure:
   ported: false
 measure_theory.function.egorov:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Function/Egorov.lean
   mathlib4_pr: 4333
-  ported: false
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
@@ -13534,7 +13519,21 @@ measure_theory.integral.lebesgue_normed_space:
     commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
     repo: leanprover-community/mathlib
 measure_theory.integral.mean_inequalities:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/MeasureTheory/Integral/MeanInequalities.lean
+  mathlib4_pr: 4337
   ported: false
+  source:
+    commit: 13bf7613c96a9fd66a81b9020a82cad9a6ea1fcf
+    repo: leanprover-community/mathlib
 measure_theory.integral.peak_function:
   ported: false
 measure_theory.integral.periodic:
@@ -14458,19 +14457,11 @@ order.filter.basic:
   mathlib4_pr: 1750
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: ffee44
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 4330
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4327
   ported: true
   source:
     commit: e1a7bdeb4fd826b7e71d130d34988f0a2d26a177
@@ -17091,19 +17082,11 @@ topology.continuous_on:
   mathlib4_pr: 1907
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: ffee44
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 4330
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4327
   ported: true
   source:
     commit: 55d771df074d0dd020139ee1cd4b95521422df9f
