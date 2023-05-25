@@ -2826,7 +2826,19 @@ algebraic_geometry.prime_spectrum.is_open_comap_C:
     commit: 052f6013363326d50cb99c6939814a4b8eb7b301
     repo: leanprover-community/mathlib
 algebraic_geometry.prime_spectrum.maximal:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/AlgebraicGeometry/PrimeSpectrum/Maximal.lean
+  mathlib4_pr: 4323
   ported: false
+  source:
+    commit: 052f6013363326d50cb99c6939814a4b8eb7b301
+    repo: leanprover-community/mathlib
 algebraic_geometry.prime_spectrum.noetherian:
   ported: false
 algebraic_geometry.projective_spectrum.scheme:
