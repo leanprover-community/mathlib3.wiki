@@ -4183,8 +4183,8 @@ analysis.normed_space.hahn_banach.extension:
     repo: leanprover-community/mathlib
 analysis.normed_space.hahn_banach.separation:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/NormedSpace/HahnBanach/Separation.lean
