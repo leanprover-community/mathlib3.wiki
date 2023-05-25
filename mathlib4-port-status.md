@@ -2338,7 +2338,7 @@ number_theory.ADE_inequality: Yes mathlib4#2155 0a0ec35061ed9960bf0e7ffb0335f444
 number_theory.arithmetic_function: 'No'
 number_theory.basic: Yes mathlib4#2773 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
 number_theory.bernoulli: Yes mathlib4#4259 2196ab363eb097c008d4497125e0dde23fb36db2
-number_theory.bernoulli_polynomials: 'No'
+number_theory.bernoulli_polynomials: No mathlib4#4352 ca3d21f7f4fd613c2a3c54ac7871163e1e5ecb3a
 number_theory.bertrand: 'No'
 number_theory.class_number.admissible_abs: Yes mathlib4#2372 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
 number_theory.class_number.admissible_absolute_value: Yes mathlib4#1941 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c

@@ -13389,6 +13389,8 @@ measure_theory.function.lp_space:
     name: help-wanted
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Function/LpSpace.lean
@@ -13877,7 +13879,17 @@ number_theory.bernoulli:
     commit: 2196ab363eb097c008d4497125e0dde23fb36db2
     repo: leanprover-community/mathlib
 number_theory.bernoulli_polynomials:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/NumberTheory/BernoulliPolynomials.lean
+  mathlib4_pr: 4352
   ported: false
+  source:
+    commit: ca3d21f7f4fd613c2a3c54ac7871163e1e5ecb3a
+    repo: leanprover-community/mathlib
 number_theory.bertrand:
   ported: false
 number_theory.class_number.admissible_abs:
