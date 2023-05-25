@@ -4502,10 +4502,10 @@ analysis.special_functions.polynomials:
     repo: leanprover-community/mathlib
 analysis.special_functions.pow.asymptotics:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Pow/Asymptotics.lean
   mathlib4_pr: 4174
   ported: false
@@ -15234,10 +15234,10 @@ ring_theory.adjoin.fg:
     repo: leanprover-community/mathlib
 ring_theory.adjoin.field:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Adjoin/Field.lean
   mathlib4_pr: 4303
   ported: false
