@@ -617,7 +617,7 @@ analysis.complex.removable_singularity: 'No'
 analysis.complex.roots_of_unity: 'No'
 analysis.complex.schwarz: 'No'
 analysis.complex.unit_disc.basic: No mathlib4#4180 70fd9563a21e7b963887c9360bd29b2393e6225a
-analysis.complex.upper_half_plane.basic: 'No'
+analysis.complex.upper_half_plane.basic: No mathlib4#4335 34d3797325d202bd7250431275bb871133cdb611
 analysis.complex.upper_half_plane.functions_bounded_at_infty: 'No'
 analysis.complex.upper_half_plane.metric: 'No'
 analysis.complex.upper_half_plane.topology: 'No'
