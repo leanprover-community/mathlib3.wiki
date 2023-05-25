@@ -2271,7 +2271,7 @@ measure_theory.integral.interval_integral: 'No'
 measure_theory.integral.layercake: 'No'
 measure_theory.integral.lebesgue: Yes mathlib4#4058 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.integral.lebesgue_normed_space: Yes mathlib4#4189 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
-measure_theory.integral.mean_inequalities: No mathlib4#4337 13bf7613c96a9fd66a81b9020a82cad9a6ea1fcf
+measure_theory.integral.mean_inequalities: 'No'
 measure_theory.integral.peak_function: 'No'
 measure_theory.integral.periodic: 'No'
 measure_theory.integral.riesz_markov_kakutani: Yes mathlib4#4195 b2ff9a3d7a15fd5b0f060b135421d6a89a999c2f
@@ -2336,7 +2336,7 @@ model_theory.ultraproducts: Yes mathlib4#3976 f1ae620609496a37534c2ab3640b641d5b
 number_theory.ADE_inequality: Yes mathlib4#2155 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 number_theory.arithmetic_function: 'No'
 number_theory.basic: Yes mathlib4#2773 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
-number_theory.bernoulli: No mathlib4#4259 2196ab363eb097c008d4497125e0dde23fb36db2
+number_theory.bernoulli: 'No'
 number_theory.bernoulli_polynomials: 'No'
 number_theory.bertrand: 'No'
 number_theory.class_number.admissible_abs: Yes mathlib4#2372 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b

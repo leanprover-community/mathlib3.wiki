@@ -3748,8 +3748,6 @@ analysis.inner_product_space.basic:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/Basic.lean
   mathlib4_pr: 4280
   ported: false
@@ -11533,6 +11531,8 @@ group_theory.exponent:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/GroupTheory/Exponent.lean
   mathlib4_pr: 4321
   ported: false
@@ -11752,6 +11752,8 @@ group_theory.p_group:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/GroupTheory/PGroup.lean
   mathlib4_pr: 4321
   ported: false
@@ -11880,6 +11882,8 @@ group_theory.specific_groups.cyclic:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/GroupTheory/SpecificGroups/Cyclic.lean
   mathlib4_pr: 4321
   ported: false
@@ -12038,6 +12042,8 @@ group_theory.torsion:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/GroupTheory/Torsion.lean
   mathlib4_pr: 4321
   ported: false
@@ -13466,17 +13472,7 @@ measure_theory.integral.lebesgue_normed_space:
     commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
     repo: leanprover-community/mathlib
 measure_theory.integral.mean_inequalities:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/MeasureTheory/Integral/MeanInequalities.lean
-  mathlib4_pr: 4337
   ported: false
-  source:
-    commit: 13bf7613c96a9fd66a81b9020a82cad9a6ea1fcf
-    repo: leanprover-community/mathlib
 measure_theory.integral.peak_function:
   ported: false
 measure_theory.integral.periodic:
@@ -13811,17 +13807,7 @@ number_theory.basic:
     commit: 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
     repo: leanprover-community/mathlib
 number_theory.bernoulli:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/NumberTheory/Bernoulli.lean
-  mathlib4_pr: 4259
   ported: false
-  source:
-    commit: 2196ab363eb097c008d4497125e0dde23fb36db2
-    repo: leanprover-community/mathlib
 number_theory.bernoulli_polynomials:
   ported: false
 number_theory.bertrand:
