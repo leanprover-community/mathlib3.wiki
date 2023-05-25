@@ -3366,6 +3366,8 @@ analysis.complex.arg:
     name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Complex/Arg.lean
   mathlib4_pr: 4355
   ported: false
@@ -12428,8 +12430,6 @@ linear_algebra.free_module.ideal_quotient:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/LinearAlgebra/FreeModule/IdealQuotient.lean
   mathlib4_pr: 4356
   ported: false
