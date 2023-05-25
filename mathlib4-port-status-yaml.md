@@ -11094,7 +11094,7 @@ data.zmod.quotient:
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/ZMod/Quotient.lean
-  mathlib4_pr: 4316
+  mathlib4_pr: 4318
   ported: false
   source:
     commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
@@ -11523,7 +11523,7 @@ group_theory.exponent:
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/GroupTheory/Exponent.lean
-  mathlib4_pr: 4316
+  mathlib4_pr: 4318
   ported: false
   source:
     commit: 52fa514ec337dd970d71d8de8d0fd68b455a1e54
@@ -11736,7 +11736,17 @@ group_theory.order_of_element:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
 group_theory.p_group:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/GroupTheory/PGroup.lean
+  mathlib4_pr: 4318
   ported: false
+  source:
+    commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
+    repo: leanprover-community/mathlib
 group_theory.perm.basic:
   mathlib4_file: Mathlib/GroupTheory/Perm/Basic.lean
   mathlib4_pr: 1105
@@ -11860,7 +11870,7 @@ group_theory.specific_groups.cyclic:
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/GroupTheory/SpecificGroups/Cyclic.lean
-  mathlib4_pr: 4316
+  mathlib4_pr: 4318
   ported: false
   source:
     commit: 0f6670b8af2dff699de1c0b4b49039b31bc13c46
