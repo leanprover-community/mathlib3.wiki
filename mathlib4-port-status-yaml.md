@@ -11311,10 +11311,10 @@ field_theory.primitive_element:
   ported: false
 field_theory.ratfunc:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/FieldTheory/RatFunc.lean
   mathlib4_pr: 4293
   ported: false
