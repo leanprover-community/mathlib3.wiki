@@ -4354,10 +4354,8 @@ analysis.normed_space.weak_dual:
     repo: leanprover-community/mathlib
 analysis.p_series:
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/PSeries.lean
