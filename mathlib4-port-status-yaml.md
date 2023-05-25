@@ -3238,8 +3238,8 @@ analysis.calculus.fderiv.basic:
   mathlib4_pr: 4132
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4330
@@ -6135,6 +6135,8 @@ category_theory.monoidal.center:
   ported: false
 category_theory.monoidal.coherence:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -6149,6 +6151,8 @@ category_theory.monoidal.coherence:
     repo: leanprover-community/mathlib
 category_theory.monoidal.coherence_lemmas:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -12068,10 +12072,10 @@ group_theory.sylow:
   ported: false
 group_theory.torsion:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/GroupTheory/Torsion.lean
   mathlib4_pr: 4321
   ported: false
