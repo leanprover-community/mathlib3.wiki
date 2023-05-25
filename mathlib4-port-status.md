@@ -685,7 +685,7 @@ analysis.inner_product_space.rayleigh: 'No'
 analysis.inner_product_space.spectrum: 'No'
 analysis.inner_product_space.symmetric: 'No'
 analysis.inner_product_space.two_dim: 'No'
-analysis.locally_convex.abs_convex: 'No'
+analysis.locally_convex.abs_convex: No mathlib4#4320 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.locally_convex.balanced_core_hull: Yes mathlib4#3415 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.locally_convex.basic: Yes mathlib4#3398 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.locally_convex.bounded: Yes mathlib4#3656 f2ce6086713c78a7f880485f7917ea547a215982
@@ -1825,7 +1825,7 @@ data.zmod.basic: Yes mathlib4#2870 74ad1c88c77e799d2fea62801d1dbbd698cff1b7
 data.zmod.coprime: Yes mathlib4#3019 4b4975cf92a1ffe2ddfeff6ff91b0c46a9162bf5
 data.zmod.defs: Yes mathlib4#1713 1126441d6bccf98c81214a0780c73d499f6721fe
 data.zmod.parity: Yes mathlib4#2893 048240e809f04e2bde02482ab44bc230744cc6c9
-data.zmod.quotient: No mathlib4#4318 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
+data.zmod.quotient: No mathlib4#4321 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 deprecated.group: Yes mathlib4#1368 5a3e819569b0f12cbec59d740a2613018e7b8eec
 deprecated.ring: Yes mathlib4#1368 5a3e819569b0f12cbec59d740a2613018e7b8eec
 deprecated.subfield: Yes mathlib4#2410 bd9851ca476957ea4549eb19b40e7b5ade9428cc
@@ -1932,7 +1932,7 @@ group_theory.coset: Yes mathlib4#1874 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 group_theory.divisible: Yes mathlib4#2149 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 group_theory.double_coset: Yes mathlib4#2076 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 group_theory.eckmann_hilton: Yes mathlib4#626 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
-group_theory.exponent: No mathlib4#4318 52fa514ec337dd970d71d8de8d0fd68b455a1e54
+group_theory.exponent: No mathlib4#4321 52fa514ec337dd970d71d8de8d0fd68b455a1e54
 group_theory.finite_abelian: 'No'
 group_theory.finiteness: Yes mathlib4#2187 dde670c9a3f503647fd5bfdf1037bad526d3397a
 group_theory.free_abelian_group: Yes mathlib4#2247 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
@@ -1964,7 +1964,7 @@ group_theory.nielsen_schreier: Yes mathlib4#3981 1bda4fc53de6ade5ab9da36f2192e24
 group_theory.nilpotent: 'No'
 group_theory.noncomm_pi_coprod: Yes mathlib4#2449 6f9f36364eae3f42368b04858fd66d6d9ae730d8
 group_theory.order_of_element: Yes mathlib4#2279 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
-group_theory.p_group: No mathlib4#4318 f694c7dead66f5d4c80f446c796a5aad14707f0e
+group_theory.p_group: No mathlib4#4321 f694c7dead66f5d4c80f446c796a5aad14707f0e
 group_theory.perm.basic: Yes mathlib4#1105 b86832321b586c6ac23ef8cdef6a7a27e42b13bd
 group_theory.perm.cycle.basic: Yes mathlib4#2528 e8638a0fcaf73e4500469f368ef9494e495099b3
 group_theory.perm.cycle.concrete: Yes mathlib4#3472 00638177efd1b2534fc5269363ebf42a7871df9a
@@ -1983,7 +1983,7 @@ group_theory.schur_zassenhaus: 'No'
 group_theory.semidirect_product: Yes mathlib4#1878 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 group_theory.solvable: Yes mathlib4#2221 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 group_theory.specific_groups.alternating: Yes mathlib4#3371 0f6670b8af2dff699de1c0b4b49039b31bc13c46
-group_theory.specific_groups.cyclic: No mathlib4#4318 0f6670b8af2dff699de1c0b4b49039b31bc13c46
+group_theory.specific_groups.cyclic: No mathlib4#4321 0f6670b8af2dff699de1c0b4b49039b31bc13c46
 group_theory.specific_groups.dihedral: 'No'
 group_theory.specific_groups.quaternion: 'No'
 group_theory.subgroup.actions: Yes mathlib4#1850 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
@@ -2007,7 +2007,7 @@ group_theory.subsemigroup.centralizer: Yes mathlib4#1286 ffc3730d545623aedf5d5bd
 group_theory.subsemigroup.membership: Yes mathlib4#1318 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
 group_theory.subsemigroup.operations: Yes mathlib4#1235 207cfac9fcd06138865b5d04f7091e46d9320432
 group_theory.sylow: 'No'
-group_theory.torsion: 'No'
+group_theory.torsion: No mathlib4#4321 1f4705ccdfe1e557fc54a0ce081a05e33d2e6240
 group_theory.transfer: 'No'
 information_theory.hamming: Yes mathlib4#2891 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 lean_core.data.buffer.parser: 'No'

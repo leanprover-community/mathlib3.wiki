@@ -3804,7 +3804,17 @@ analysis.inner_product_space.symmetric:
 analysis.inner_product_space.two_dim:
   ported: false
 analysis.locally_convex.abs_convex:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/LocallyConvex/AbsConvex.lean
+  mathlib4_pr: 4320
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.locally_convex.balanced_core_hull:
   mathlib4_file: Mathlib/Analysis/LocallyConvex/BalancedCoreHull.lean
   mathlib4_pr: 3415
@@ -11094,12 +11104,10 @@ data.zmod.parity:
     repo: leanprover-community/mathlib
 data.zmod.quotient:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/ZMod/Quotient.lean
-  mathlib4_pr: 4318
+  mathlib4_pr: 4321
   ported: false
   source:
     commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
@@ -11523,12 +11531,10 @@ group_theory.eckmann_hilton:
     repo: leanprover-community/mathlib
 group_theory.exponent:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/GroupTheory/Exponent.lean
-  mathlib4_pr: 4318
+  mathlib4_pr: 4321
   ported: false
   source:
     commit: 52fa514ec337dd970d71d8de8d0fd68b455a1e54
@@ -11742,12 +11748,10 @@ group_theory.order_of_element:
     repo: leanprover-community/mathlib
 group_theory.p_group:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/GroupTheory/PGroup.lean
-  mathlib4_pr: 4318
+  mathlib4_pr: 4321
   ported: false
   source:
     commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
@@ -11870,12 +11874,10 @@ group_theory.specific_groups.alternating:
     repo: leanprover-community/mathlib
 group_theory.specific_groups.cyclic:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/GroupTheory/SpecificGroups/Cyclic.lean
-  mathlib4_pr: 4318
+  mathlib4_pr: 4321
   ported: false
   source:
     commit: 0f6670b8af2dff699de1c0b4b49039b31bc13c46
@@ -12027,7 +12029,15 @@ group_theory.subsemigroup.operations:
 group_theory.sylow:
   ported: false
 group_theory.torsion:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/GroupTheory/Torsion.lean
+  mathlib4_pr: 4321
   ported: false
+  source:
+    commit: 1f4705ccdfe1e557fc54a0ce081a05e33d2e6240
+    repo: leanprover-community/mathlib
 group_theory.transfer:
   ported: false
 information_theory.hamming:
