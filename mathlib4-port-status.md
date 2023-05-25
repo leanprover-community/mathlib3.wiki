@@ -572,7 +572,7 @@ analysis.calculus.extend_deriv: 'No'
 analysis.calculus.fderiv.add: Yes mathlib4#4211 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.basic: Yes mathlib4#4132 e3fb84046afd187b710170887195d50bada934ee
   Please do not port without pinging @urkud
-analysis.calculus.fderiv.bilinear: No mathlib4#4256 e3fb84046afd187b710170887195d50bada934ee
+analysis.calculus.fderiv.bilinear: Yes mathlib4#4221 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.comp: Yes mathlib4#4184 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.equiv: Yes mathlib4#4210 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.linear: Yes mathlib4#4177 e3fb84046afd187b710170887195d50bada934ee
@@ -2326,7 +2326,7 @@ model_theory.graph: No mathlib4#3989 e56b8fea84d60fe434632b9d3b829ee685fb0c8f
 model_theory.language_map: Yes mathlib4#3194 b3951c65c6e797ff162ae8b69eab0063bcfb3d73
 model_theory.order: Yes mathlib4#3911 1ed3a113dbc6f5b33eae3b96211d4e26ca3a5e9d
 model_theory.quotients: Yes mathlib4#3972 d78597269638367c3863d40d45108f52207e03cf
-model_theory.satisfiability: No mathlib4#3991 d565b3df44619c1498326936be16f1a935df0728
+model_theory.satisfiability: Yes mathlib4#3980 d565b3df44619c1498326936be16f1a935df0728
 model_theory.semantics: Yes mathlib4#3196 d565b3df44619c1498326936be16f1a935df0728
 model_theory.skolem: Yes mathlib4#3951 3d7987cda72abc473c7cdbbb075170e9ac620042
 model_theory.substructures: Yes mathlib4#3913 0602c59878ff3d5f71dea69c2d32ccf2e93e5398

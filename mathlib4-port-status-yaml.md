@@ -532,10 +532,10 @@ algebra.category.Ring.constructions:
   ported: false
 algebra.category.Ring.filtered_colimits:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/Ring/FilteredColimits.lean
   mathlib4_pr: 4305
   ported: false
@@ -3282,14 +3282,9 @@ analysis.calculus.fderiv.basic:
     commit: e3fb84046afd187b710170887195d50bada934ee
     repo: leanprover-community/mathlib
 analysis.calculus.fderiv.bilinear:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Bilinear.lean
-  mathlib4_pr: 4256
-  ported: false
+  mathlib4_pr: 4221
+  ported: true
   source:
     commit: e3fb84046afd187b710170887195d50bada934ee
     repo: leanprover-community/mathlib
@@ -13788,12 +13783,10 @@ model_theory.fraisse:
   ported: false
 model_theory.graph:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/ModelTheory/Graph.lean
   mathlib4_pr: 3989
   ported: false
@@ -13822,16 +13815,9 @@ model_theory.quotients:
     commit: d78597269638367c3863d40d45108f52207e03cf
     repo: leanprover-community/mathlib
 model_theory.satisfiability:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/ModelTheory/Satisfiability.lean
-  mathlib4_pr: 3991
-  ported: false
+  mathlib4_pr: 3980
+  ported: true
   source:
     commit: d565b3df44619c1498326936be16f1a935df0728
     repo: leanprover-community/mathlib
@@ -13865,8 +13851,6 @@ model_theory.syntax:
     repo: leanprover-community/mathlib
 model_theory.types:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
