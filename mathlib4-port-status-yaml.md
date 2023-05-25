@@ -3624,10 +3624,10 @@ analysis.convex.join:
     repo: leanprover-community/mathlib
 analysis.convex.krein_milman:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Convex/KreinMilman.lean
   mathlib4_pr: 4347
   ported: false
@@ -4633,10 +4633,10 @@ category_theory.abelian.images:
     repo: leanprover-community/mathlib
 category_theory.abelian.injective:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Injective.lean
   mathlib4_pr: 4348
   ported: false
