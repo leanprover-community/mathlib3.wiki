@@ -3876,12 +3876,12 @@ analysis.mean_inequalities:
     repo: leanprover-community/mathlib
 analysis.mean_inequalities_pow:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/MeanInequalitiesPow.lean
   mathlib4_pr: 4331
   ported: false
@@ -4493,8 +4493,6 @@ analysis.special_functions.pow.continuity:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Pow/Continuity.lean
   mathlib4_pr: 4336
   ported: false
@@ -15555,10 +15553,10 @@ ring_theory.is_adjoin_root:
   ported: false
 ring_theory.is_tensor_product:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/IsTensorProduct.lean
   mathlib4_pr: 4227
   ported: false
