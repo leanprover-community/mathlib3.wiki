@@ -599,7 +599,7 @@ analysis.calculus.tangent_cone: Yes mathlib4#3636 f2ce6086713c78a7f880485f7917ea
 analysis.calculus.taylor: 'No'
 analysis.calculus.uniform_limits_deriv: 'No'
 analysis.complex.abs_max: 'No'
-analysis.complex.arg: 'No'
+analysis.complex.arg: No mathlib4#4355 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 analysis.complex.basic: Yes mathlib4#3930 3f655f5297b030a87d641ad4e825af8d9679eb0b
 analysis.complex.cauchy_integral: 'No'
 analysis.complex.circle: Yes mathlib4#4014 ad3dfaca9ea2465198bcf58aa114401c324e29d1

@@ -3372,7 +3372,17 @@ analysis.calculus.uniform_limits_deriv:
 analysis.complex.abs_max:
   ported: false
 analysis.complex.arg:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Complex/Arg.lean
+  mathlib4_pr: 4355
   ported: false
+  source:
+    commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
+    repo: leanprover-community/mathlib
 analysis.complex.basic:
   mathlib4_file: Mathlib/Analysis/Complex/Basic.lean
   mathlib4_pr: 3930
@@ -4323,6 +4333,8 @@ analysis.normed_space.weak_dual:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/NormedSpace/WeakDual.lean
   mathlib4_pr: 4351
   ported: false
