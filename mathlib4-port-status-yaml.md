@@ -3868,8 +3868,6 @@ analysis.mean_inequalities_pow:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/MeanInequalitiesPow.lean
   mathlib4_pr: 4337
   ported: false
@@ -13526,8 +13524,6 @@ measure_theory.integral.mean_inequalities:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Integral/MeanInequalities.lean
   mathlib4_pr: 4337
   ported: false
