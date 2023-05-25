@@ -1870,7 +1870,7 @@ field_theory.normal: 'No'
 field_theory.perfect_closure: Yes mathlib4#2879 70fd9563a21e7b963887c9360bd29b2393e6225a
 field_theory.polynomial_galois_group: 'No'
 field_theory.primitive_element: 'No'
-field_theory.ratfunc: No mathlib4#4293 ec80bb1545ee17237ac0961a91bb2072780643c9
+field_theory.ratfunc: 'No'
 field_theory.separable: Yes mathlib4#4272 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 field_theory.separable_degree: Yes mathlib4#4287 d11893b411025250c8e61ff2f12ccbd7ee35ab15
 field_theory.splitting_field: No mathlib4#4339 b353176c24d96c23f0ce1cc63efc3f55019702d9
@@ -2085,7 +2085,7 @@ linear_algebra.linear_pmap: Yes mathlib4#2422 8709a597a377df3433d863887978b3d01a
 linear_algebra.matrix.absolute_value: Yes mathlib4#3597 ab0a2959c83b06280ef576bc830d4aa5fe8c8e61
 linear_algebra.matrix.adjugate: Yes mathlib4#3554 0e2aab2b0d521f060f62a14d2cf2e2c54e8491d6
 linear_algebra.matrix.basis: Yes mathlib4#3691 6c263e4bfc2e6714de30f22178b4d0ca4d149a76
-linear_algebra.matrix.bilinear_form: 'No'
+linear_algebra.matrix.bilinear_form: No mathlib4#4361 075b3f7d19b9da85a0b54b3e33055a74fc388dec
 linear_algebra.matrix.block: Yes mathlib4#3667 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
 linear_algebra.matrix.charpoly.basic: Yes mathlib4#4118 70fd9563a21e7b963887c9360bd29b2393e6225a
 linear_algebra.matrix.charpoly.coeff: Yes mathlib4#4169 9745b093210e9dac443af24da9dba0f9e2b6c912
@@ -2657,7 +2657,7 @@ ring_theory.ideal.quotient: Yes mathlib4#2412 949dc57e616a621462062668c9f39e4e17
 ring_theory.ideal.quotient_operations: Yes mathlib4#2757 b88d81c84530450a8989e918608e5960f015e6c8
 ring_theory.int.basic: Yes mathlib4#3014 e655e4ea5c6d02854696f97494997ba4c31be802
 ring_theory.integral_closure: Yes mathlib4#4196 641b6a82006416ec431b2987b354af9311fed4f2
-ring_theory.integral_domain: 'No'
+ring_theory.integral_domain: No mathlib4#4362 6e70e0d419bf686784937d64ed4bfde866ff229e
 ring_theory.integrally_closed: 'No'
 ring_theory.is_adjoin_root: 'No'
 ring_theory.is_tensor_product: Yes mathlib4#4227 c4926d76bb9c5a4a62ed2f03d998081786132105

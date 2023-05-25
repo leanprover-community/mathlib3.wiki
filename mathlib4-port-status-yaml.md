@@ -3214,8 +3214,6 @@ analysis.calculus.deriv:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv.lean
   mathlib4_pr: 4254
   ported: false
@@ -3327,8 +3325,6 @@ analysis.calculus.local_extr:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/LocalExtr.lean
   mathlib4_pr: 4249
   ported: false
@@ -3339,8 +3335,6 @@ analysis.calculus.mean_value:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/MeanValue.lean
   mathlib4_pr: 4249
   ported: false
@@ -11340,17 +11334,7 @@ field_theory.polynomial_galois_group:
 field_theory.primitive_element:
   ported: false
 field_theory.ratfunc:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/FieldTheory/RatFunc.lean
-  mathlib4_pr: 4293
   ported: false
-  source:
-    commit: ec80bb1545ee17237ac0961a91bb2072780643c9
-    repo: leanprover-community/mathlib
 field_theory.separable:
   mathlib4_file: Mathlib/FieldTheory/Separable.lean
   mathlib4_pr: 4272
@@ -12539,7 +12523,21 @@ linear_algebra.matrix.basis:
     commit: 6c263e4bfc2e6714de30f22178b4d0ca4d149a76
     repo: leanprover-community/mathlib
 linear_algebra.matrix.bilinear_form:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/BilinearForm.lean
+  mathlib4_pr: 4361
   ported: false
+  source:
+    commit: 075b3f7d19b9da85a0b54b3e33055a74fc388dec
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.block:
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Block.lean
   mathlib4_pr: 3667
@@ -15540,7 +15538,17 @@ ring_theory.integral_closure:
     commit: 641b6a82006416ec431b2987b354af9311fed4f2
     repo: leanprover-community/mathlib
 ring_theory.integral_domain:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/IntegralDomain.lean
+  mathlib4_pr: 4362
   ported: false
+  source:
+    commit: 6e70e0d419bf686784937d64ed4bfde866ff229e
+    repo: leanprover-community/mathlib
 ring_theory.integrally_closed:
   ported: false
 ring_theory.is_adjoin_root:
