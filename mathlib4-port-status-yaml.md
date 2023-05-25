@@ -14464,6 +14464,13 @@ order.filter.bases:
 order.filter.basic:
   mathlib4_file: Mathlib/Order/Filter/Basic.lean
   mathlib4_pr: 1750
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4327
   ported: true
   source:
     commit: e1a7bdeb4fd826b7e71d130d34988f0a2d26a177
@@ -17092,6 +17099,13 @@ topology.continuous_function.zero_at_infty:
 topology.continuous_on:
   mathlib4_file: Mathlib/Topology/ContinuousOn.lean
   mathlib4_pr: 1907
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4327
   ported: true
   source:
     commit: 55d771df074d0dd020139ee1cd4b95521422df9f
