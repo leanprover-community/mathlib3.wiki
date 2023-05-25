@@ -371,6 +371,9 @@ algebra.category.GroupWithZero:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 algebra.category.Module.abelian:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Abelian.lean
   mathlib4_pr: 4319
   ported: false
@@ -3845,14 +3848,9 @@ analysis.locally_convex.strong_topology:
     commit: 47b12e7f2502f14001f891ca87fbae2b4acaed3f
     repo: leanprover-community/mathlib
 analysis.locally_convex.weak_dual:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/LocallyConvex/WeakDual.lean
   mathlib4_pr: 4307
-  ported: false
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
@@ -6435,6 +6433,9 @@ category_theory.preadditive.yoneda.injective:
     commit: f8d8465c3c392a93b9ed226956e26dee00975946
     repo: leanprover-community/mathlib
 category_theory.preadditive.yoneda.limits:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/Yoneda/Limits.lean
   mathlib4_pr: 4319
   ported: false
