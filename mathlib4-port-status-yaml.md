@@ -1640,10 +1640,10 @@ algebra.module.equiv:
     repo: leanprover-community/mathlib
 algebra.module.graded_module:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Module/GradedModule.lean
   mathlib4_pr: 4228
   ported: false
@@ -3901,7 +3901,17 @@ analysis.mean_inequalities:
     commit: 8f9fea08977f7e450770933ee6abb20733b47c92
     repo: leanprover-community/mathlib
 analysis.mean_inequalities_pow:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/MeanInequalitiesPow.lean
+  mathlib4_pr: 4331
   ported: false
+  source:
+    commit: 8f9fea08977f7e450770933ee6abb20733b47c92
+    repo: leanprover-community/mathlib
 analysis.mellin_transform:
   ported: false
 analysis.normed.field.basic:
@@ -13851,10 +13861,10 @@ model_theory.syntax:
     repo: leanprover-community/mathlib
 model_theory.types:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/ModelTheory/Types.lean
   mathlib4_pr: 3991
   ported: false

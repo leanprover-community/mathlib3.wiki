@@ -696,7 +696,7 @@ analysis.locally_convex.weak_dual: Yes mathlib4#4307 f2ce6086713c78a7f880485f791
 analysis.locally_convex.with_seminorms: Yes mathlib4#4170 b31173ee05c911d61ad6a05bd2196835c932e0ec
 analysis.matrix: 'No'
 analysis.mean_inequalities: No mathlib4#4329 8f9fea08977f7e450770933ee6abb20733b47c92
-analysis.mean_inequalities_pow: 'No'
+analysis.mean_inequalities_pow: No mathlib4#4331 8f9fea08977f7e450770933ee6abb20733b47c92
 analysis.mellin_transform: 'No'
 analysis.normed.field.basic: Yes mathlib4#2792 f06058e64b7e8397234455038f3f8aec83aaba5a
 analysis.normed.field.infinite_sum: Yes mathlib4#2860 008205aa645b3f194c1da47025c5f110c8406eab
