@@ -11334,7 +11334,12 @@ field_theory.polynomial_galois_group:
 field_theory.primitive_element:
   ported: false
 field_theory.ratfunc:
-  ported: false
+  mathlib4_file: Mathlib/FieldTheory/RatFunc.lean
+  mathlib4_pr: 4293
+  ported: true
+  source:
+    commit: ec80bb1545ee17237ac0961a91bb2072780643c9
+    repo: leanprover-community/mathlib
 field_theory.separable:
   mathlib4_file: Mathlib/FieldTheory/Separable.lean
   mathlib4_pr: 4272
