@@ -551,10 +551,10 @@ algebra.category.Ring.instances:
     repo: leanprover-community/mathlib
 algebra.category.Ring.limits:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/Ring/Limits.lean
   mathlib4_pr: 4235
   ported: false
@@ -13390,10 +13390,12 @@ measure_theory.function.convergence_in_measure:
   ported: false
 measure_theory.function.egorov:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/Egorov.lean
   mathlib4_pr: 4333
   ported: false
