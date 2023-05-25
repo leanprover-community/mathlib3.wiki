@@ -4649,10 +4649,10 @@ category_theory.abelian.pseudoelements:
     repo: leanprover-community/mathlib
 category_theory.abelian.right_derived:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Abelian/RightDerived.lean
   mathlib4_pr: 4284
   ported: false
@@ -11094,14 +11094,9 @@ data.zmod.parity:
     commit: 048240e809f04e2bde02482ab44bc230744cc6c9
     repo: leanprover-community/mathlib
 data.zmod.quotient:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Data/ZMod/Quotient.lean
-  mathlib4_pr: 4321
-  ported: false
+  mathlib4_pr: 4074
+  ported: true
   source:
     commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
     repo: leanprover-community/mathlib
