@@ -11081,12 +11081,10 @@ data.zmod.quotient:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/ZMod/Quotient.lean
-  mathlib4_pr: 4313
+  mathlib4_pr: 4316
   ported: false
   source:
     commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
@@ -11512,12 +11510,10 @@ group_theory.exponent:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/GroupTheory/Exponent.lean
-  mathlib4_pr: 4313
+  mathlib4_pr: 4316
   ported: false
   source:
     commit: 52fa514ec337dd970d71d8de8d0fd68b455a1e54
@@ -11848,7 +11844,17 @@ group_theory.specific_groups.alternating:
     commit: 0f6670b8af2dff699de1c0b4b49039b31bc13c46
     repo: leanprover-community/mathlib
 group_theory.specific_groups.cyclic:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/GroupTheory/SpecificGroups/Cyclic.lean
+  mathlib4_pr: 4316
   ported: false
+  source:
+    commit: 0f6670b8af2dff699de1c0b4b49039b31bc13c46
+    repo: leanprover-community/mathlib
 group_theory.specific_groups.dihedral:
   ported: false
 group_theory.specific_groups.quaternion:
@@ -17176,10 +17182,10 @@ topology.instances.add_circle:
     repo: leanprover-community/mathlib
 topology.instances.complex:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Instances/Complex.lean
   mathlib4_pr: 4314
   ported: false
