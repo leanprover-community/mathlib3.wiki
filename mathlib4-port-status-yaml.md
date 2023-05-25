@@ -3628,8 +3628,6 @@ analysis.convex.krein_milman:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/Convex/KreinMilman.lean
   mathlib4_pr: 4347
   ported: false
@@ -4639,8 +4637,6 @@ category_theory.abelian.injective:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Injective.lean
   mathlib4_pr: 4348
   ported: false
