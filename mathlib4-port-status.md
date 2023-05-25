@@ -809,7 +809,7 @@ analysis.special_functions.polar_coord: 'No'
 analysis.special_functions.polynomials: Yes mathlib4#3478 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.special_functions.pow.asymptotics: Yes mathlib4#4174 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 analysis.special_functions.pow.complex: Yes mathlib4#4070 4fa54b337f7d52805480306db1b1439c741848c8
-analysis.special_functions.pow.continuity: No mathlib4#4336 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
+analysis.special_functions.pow.continuity: 'No'
 analysis.special_functions.pow.deriv: 'No'
 analysis.special_functions.pow.nnreal: Yes mathlib4#4161 4fa54b337f7d52805480306db1b1439c741848c8
 analysis.special_functions.pow.real: Yes mathlib4#4085 4fa54b337f7d52805480306db1b1439c741848c8

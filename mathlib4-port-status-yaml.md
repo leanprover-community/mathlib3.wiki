@@ -3862,8 +3862,6 @@ analysis.mean_inequalities:
     repo: leanprover-community/mathlib
 analysis.mean_inequalities_pow:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -4453,17 +4451,7 @@ analysis.special_functions.pow.complex:
     commit: 4fa54b337f7d52805480306db1b1439c741848c8
     repo: leanprover-community/mathlib
 analysis.special_functions.pow.continuity:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Pow/Continuity.lean
-  mathlib4_pr: 4336
   ported: false
-  source:
-    commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
-    repo: leanprover-community/mathlib
 analysis.special_functions.pow.deriv:
   ported: false
 analysis.special_functions.pow.nnreal:
@@ -4619,8 +4607,6 @@ category_theory.abelian.injective:
   ported: false
 category_theory.abelian.injective_resolution:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Abelian/InjectiveResolution.lean
@@ -4666,8 +4652,6 @@ category_theory.abelian.pseudoelements:
     repo: leanprover-community/mathlib
 category_theory.abelian.right_derived:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Abelian/RightDerived.lean
@@ -13489,8 +13473,6 @@ measure_theory.integral.lebesgue_normed_space:
     repo: leanprover-community/mathlib
 measure_theory.integral.mean_inequalities:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -13836,10 +13818,12 @@ number_theory.basic:
     repo: leanprover-community/mathlib
 number_theory.bernoulli:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/NumberTheory/Bernoulli.lean
   mathlib4_pr: 4259
   ported: false
