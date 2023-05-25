@@ -600,7 +600,7 @@ analysis.calculus.tangent_cone: Yes mathlib4#3636 f2ce6086713c78a7f880485f7917ea
 analysis.calculus.taylor: 'No'
 analysis.calculus.uniform_limits_deriv: 'No'
 analysis.complex.abs_max: 'No'
-analysis.complex.arg: No mathlib4#4355 17ef379e997badd73e5eabb4d38f11919ab3c4b3
+analysis.complex.arg: No mathlib4#4355 45a46f4f03f8ae41491bf3605e8e0e363ba192fd
 analysis.complex.basic: Yes mathlib4#3930 3f655f5297b030a87d641ad4e825af8d9679eb0b
 analysis.complex.cauchy_integral: 'No'
 analysis.complex.circle: Yes mathlib4#4014 ad3dfaca9ea2465198bcf58aa114401c324e29d1
@@ -2008,7 +2008,7 @@ group_theory.subsemigroup.centralizer: Yes mathlib4#1286 ffc3730d545623aedf5d5bd
 group_theory.subsemigroup.membership: Yes mathlib4#1318 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
 group_theory.subsemigroup.operations: Yes mathlib4#1235 207cfac9fcd06138865b5d04f7091e46d9320432
 group_theory.sylow: 'No'
-group_theory.torsion: No mathlib4#4321 1f4705ccdfe1e557fc54a0ce081a05e33d2e6240
+group_theory.torsion: Yes mathlib4#4321 1f4705ccdfe1e557fc54a0ce081a05e33d2e6240
 group_theory.transfer: 'No'
 information_theory.hamming: Yes mathlib4#2891 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 lean_core.data.buffer.parser: 'No'

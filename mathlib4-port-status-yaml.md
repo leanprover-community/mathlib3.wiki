@@ -304,8 +304,6 @@ algebra.category.Group.colimits:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/Category/GroupCat/Colimits.lean
   mathlib4_pr: 3217
   ported: false
@@ -3372,7 +3370,7 @@ analysis.complex.arg:
   mathlib4_pr: 4355
   ported: false
   source:
-    commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
+    commit: 45a46f4f03f8ae41491bf3605e8e0e363ba192fd
     repo: leanprover-community/mathlib
 analysis.complex.basic:
   mathlib4_file: Mathlib/Analysis/Complex/Basic.lean
@@ -12055,14 +12053,9 @@ group_theory.subsemigroup.operations:
 group_theory.sylow:
   ported: false
 group_theory.torsion:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/GroupTheory/Torsion.lean
   mathlib4_pr: 4321
-  ported: false
+  ported: true
   source:
     commit: 1f4705ccdfe1e557fc54a0ce081a05e33d2e6240
     repo: leanprover-community/mathlib
