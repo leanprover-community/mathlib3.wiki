@@ -260,6 +260,7 @@ algebra.homology.homology: Yes mathlib4#3491 618ea3d5c99240cd7000d8376924906a148
 algebra.homology.homotopy: Yes mathlib4#3524 618ea3d5c99240cd7000d8376924906a148bf9ff
 algebra.homology.homotopy_category: Yes mathlib4#3602 13ff898b0eee75d3cc75d1c06a491720eaaf911d
 algebra.homology.image_to_kernel: Yes mathlib4#3459 618ea3d5c99240cd7000d8376924906a148bf9ff
+algebra.homology.local_cohomology: 'No'
 algebra.homology.opposite: Yes mathlib4#3998 8c75ef3517d4106e89fe524e6281d0b0545f47fc
 algebra.homology.quasi_iso: Yes mathlib4#3969 956af7c76589f444f2e1313911bad16366ea476d
 algebra.homology.short_exact.abelian: Yes mathlib4#3940 356447fe00e75e54777321045cdff7c9ea212e60
@@ -570,7 +571,7 @@ analysis.calculus.diff_cont_on_cl: 'No'
 analysis.calculus.dslope: 'No'
 analysis.calculus.extend_deriv: 'No'
 analysis.calculus.fderiv.add: Yes mathlib4#4211 e3fb84046afd187b710170887195d50bada934ee
-analysis.calculus.fderiv.basic: Yes mathlib4#4132 e3fb84046afd187b710170887195d50bada934ee
+analysis.calculus.fderiv.basic: Yes mathlib4#4132 3a69562db5a458db8322b190ec8d9a8bbd8a5b14
   Please do not port without pinging @urkud
 analysis.calculus.fderiv.bilinear: Yes mathlib4#4221 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.comp: Yes mathlib4#4184 e3fb84046afd187b710170887195d50bada934ee

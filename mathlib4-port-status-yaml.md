@@ -1437,6 +1437,8 @@ algebra.homology.image_to_kernel:
   source:
     commit: 618ea3d5c99240cd7000d8376924906a148bf9ff
     repo: leanprover-community/mathlib
+algebra.homology.local_cohomology:
+  ported: false
 algebra.homology.opposite:
   mathlib4_file: Mathlib/Algebra/Homology/Opposite.lean
   mathlib4_pr: 3998
@@ -3236,16 +3238,9 @@ analysis.calculus.fderiv.basic:
     message: Please do not port without pinging @urkud
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Basic.lean
   mathlib4_pr: 4132
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4330
   ported: true
   source:
-    commit: e3fb84046afd187b710170887195d50bada934ee
+    commit: 3a69562db5a458db8322b190ec8d9a8bbd8a5b14
     repo: leanprover-community/mathlib
 analysis.calculus.fderiv.bilinear:
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Bilinear.lean
@@ -12447,10 +12442,8 @@ linear_algebra.free_module.finite.rank:
     repo: leanprover-community/mathlib
 linear_algebra.free_module.ideal_quotient:
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   - color: E96E5B
