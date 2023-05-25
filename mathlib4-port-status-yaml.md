@@ -225,6 +225,10 @@ algebra.big_operators.nat_antidiagonal:
     commit: 008205aa645b3f194c1da47025c5f110c8406eab
     repo: leanprover-community/mathlib
 algebra.big_operators.norm_num:
+  comment:
+    message: '@Vierkantor: work in progress on `norm_num-bigop` branch
+
+      '
   ported: false
 algebra.big_operators.option:
   mathlib4_file: Mathlib/Algebra/BigOperators/Option.lean
