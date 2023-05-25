@@ -4016,8 +4016,8 @@ analysis.normed.mul_action:
   mathlib4_pr: 4288
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4328
@@ -4104,8 +4104,8 @@ analysis.normed_space.basic:
   mathlib4_pr: 3280
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4328
@@ -4283,8 +4283,8 @@ analysis.normed_space.pointwise:
   mathlib4_pr: 3479
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4328
@@ -4488,7 +4488,19 @@ analysis.special_functions.pow.complex:
     commit: 4fa54b337f7d52805480306db1b1439c741848c8
     repo: leanprover-community/mathlib
 analysis.special_functions.pow.continuity:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Pow/Continuity.lean
+  mathlib4_pr: 4336
   ported: false
+  source:
+    commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
+    repo: leanprover-community/mathlib
 analysis.special_functions.pow.deriv:
   ported: false
 analysis.special_functions.pow.nnreal:
@@ -10462,8 +10474,8 @@ data.real.ennreal:
   mathlib4_pr: 2388
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4328
@@ -17541,8 +17553,8 @@ topology.metric_space.hausdorff_distance:
   mathlib4_pr: 3313
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4328
@@ -17564,8 +17576,8 @@ topology.metric_space.isometric_smul:
   mathlib4_pr: 2675
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4328
