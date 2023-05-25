@@ -4182,7 +4182,17 @@ analysis.normed_space.hahn_banach.extension:
     commit: 915591b2bb3ea303648db07284a161a7f2a9e3d4
     repo: leanprover-community/mathlib
 analysis.normed_space.hahn_banach.separation:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/NormedSpace/HahnBanach/Separation.lean
+  mathlib4_pr: 4317
   ported: false
+  source:
+    commit: 915591b2bb3ea303648db07284a161a7f2a9e3d4
+    repo: leanprover-community/mathlib
 analysis.normed_space.indicator_function:
   mathlib4_file: Mathlib/Analysis/NormedSpace/IndicatorFunction.lean
   mathlib4_pr: 2774

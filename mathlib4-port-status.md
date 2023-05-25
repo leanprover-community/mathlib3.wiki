@@ -742,7 +742,7 @@ analysis.normed_space.extend: Yes mathlib4#4069 3f655f5297b030a87d641ad4e825af8d
 analysis.normed_space.extr: Yes mathlib4#3418 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 analysis.normed_space.finite_dimension: Yes mathlib4#4123 9425b6f8220e53b059f5a4904786c3c4b50fc057
 analysis.normed_space.hahn_banach.extension: Yes mathlib4#4268 915591b2bb3ea303648db07284a161a7f2a9e3d4
-analysis.normed_space.hahn_banach.separation: 'No'
+analysis.normed_space.hahn_banach.separation: No mathlib4#4317 915591b2bb3ea303648db07284a161a7f2a9e3d4
 analysis.normed_space.indicator_function: Yes mathlib4#2774 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 analysis.normed_space.int: Yes mathlib4#2848 5cc2dfdd3e92f340411acea4427d701dc7ed26f8
 analysis.normed_space.is_R_or_C: Yes mathlib4#4055 3f655f5297b030a87d641ad4e825af8d9679eb0b
