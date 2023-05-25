@@ -3268,6 +3268,15 @@ analysis.calculus.fderiv.basic:
     message: Please do not port without pinging @urkud
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Basic.lean
   mathlib4_pr: 4132
+  mathlib4_sync_prs:
+  - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4330
   ported: true
   source:
     commit: e3fb84046afd187b710170887195d50bada934ee
@@ -13785,8 +13794,6 @@ model_theory.graph:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/ModelTheory/Graph.lean
   mathlib4_pr: 3989
   ported: false
@@ -13822,8 +13829,6 @@ model_theory.satisfiability:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/ModelTheory/Satisfiability.lean
   mathlib4_pr: 3991
   ported: false
@@ -13866,8 +13871,6 @@ model_theory.types:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/ModelTheory/Types.lean
   mathlib4_pr: 3991
   ported: false
@@ -14486,6 +14489,14 @@ order.filter.basic:
   mathlib4_file: Mathlib/Order/Filter/Basic.lean
   mathlib4_pr: 1750
   mathlib4_sync_prs:
+  - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4330
   - labels:
     - color: ffee44
       name: awaiting-review
@@ -17121,6 +17132,14 @@ topology.continuous_on:
   mathlib4_file: Mathlib/Topology/ContinuousOn.lean
   mathlib4_pr: 1907
   mathlib4_sync_prs:
+  - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4330
   - labels:
     - color: ffee44
       name: awaiting-review
