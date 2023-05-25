@@ -2827,10 +2827,10 @@ algebraic_geometry.prime_spectrum.is_open_comap_C:
     repo: leanprover-community/mathlib
 algebraic_geometry.prime_spectrum.maximal:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicGeometry/PrimeSpectrum/Maximal.lean
   mathlib4_pr: 4323
   ported: false
@@ -3424,10 +3424,10 @@ analysis.complex.circle:
     repo: leanprover-community/mathlib
 analysis.complex.conformal:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Complex/Conformal.lean
   mathlib4_pr: 4309
   ported: false
@@ -3819,10 +3819,10 @@ analysis.inner_product_space.two_dim:
   ported: false
 analysis.locally_convex.abs_convex:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/LocallyConvex/AbsConvex.lean
   mathlib4_pr: 4320
   ported: false
@@ -4148,10 +4148,10 @@ analysis.normed_space.continuous_linear_map:
     repo: leanprover-community/mathlib
 analysis.normed_space.dual:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/Dual.lean
   mathlib4_pr: 4310
   ported: false
@@ -4204,10 +4204,10 @@ analysis.normed_space.hahn_banach.extension:
     repo: leanprover-community/mathlib
 analysis.normed_space.hahn_banach.separation:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/HahnBanach/Separation.lean
   mathlib4_pr: 4317
   ported: false
@@ -12687,10 +12687,10 @@ linear_algebra.matrix.schur_complement:
   ported: false
 linear_algebra.matrix.sesquilinear_form:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/SesquilinearForm.lean
   mathlib4_pr: 4315
   ported: false
@@ -17031,10 +17031,10 @@ topology.continuous_function.cocompact_map:
     repo: leanprover-community/mathlib
 topology.continuous_function.compact:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/ContinuousFunction/Compact.lean
   mathlib4_pr: 4183
   ported: false
