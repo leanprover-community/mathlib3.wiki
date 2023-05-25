@@ -1135,7 +1135,7 @@ category_theory.preadditive.schur: 'No'
 category_theory.preadditive.single_obj: Yes mathlib4#3030 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.preadditive.yoneda.basic: Yes mathlib4#3603 09f981f72d43749f1fa072deade828d9c1e185bb
 category_theory.preadditive.yoneda.injective: Yes mathlib4#3891 f8d8465c3c392a93b9ed226956e26dee00975946
-category_theory.preadditive.yoneda.limits: No mathlib4#4322 09f981f72d43749f1fa072deade828d9c1e185bb
+category_theory.preadditive.yoneda.limits: Yes mathlib4#4319 09f981f72d43749f1fa072deade828d9c1e185bb
 category_theory.preadditive.yoneda.projective: Yes mathlib4#3895 f8d8465c3c392a93b9ed226956e26dee00975946
 category_theory.products.associator: Yes mathlib4#2274 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.products.basic: Yes mathlib4#2211 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
@@ -1872,7 +1872,7 @@ field_theory.primitive_element: 'No'
 field_theory.ratfunc: No mathlib4#4293 ec80bb1545ee17237ac0961a91bb2072780643c9
 field_theory.separable: Yes mathlib4#4272 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 field_theory.separable_degree: Yes mathlib4#4287 d11893b411025250c8e61ff2f12ccbd7ee35ab15
-field_theory.splitting_field: 'No'
+field_theory.splitting_field: No mathlib4#4339 b353176c24d96c23f0ce1cc63efc3f55019702d9
 field_theory.subfield: Yes mathlib4#2395 28aa996fc6fb4317f0083c4e6daf79878d81be33
 field_theory.tower: Yes mathlib4#3716 c7bce2818663f456335892ddbdd1809f111a5b72
 geometry.euclidean.angle.oriented.affine: 'No'
@@ -2388,7 +2388,7 @@ number_theory.number_field.embeddings: 'No'
 number_theory.number_field.norm: 'No'
 number_theory.number_field.units: 'No'
 number_theory.padics.hensel: 'No'
-number_theory.padics.padic_integers: 'No'
+number_theory.padics.padic_integers: Yes mathlib4#4269 f0c8bf9245297a541f468be517f1bde6195105e9
 number_theory.padics.padic_norm: Yes mathlib4#3069 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 number_theory.padics.padic_numbers: Yes mathlib4#3095 b9b2114f7711fec1c1e055d507f082f8ceb2c3b7
 number_theory.padics.padic_val: Yes mathlib4#3020 60fa54e778c9e85d930efae172435f42fb0d71f7
@@ -2596,7 +2596,7 @@ ring_theory.adjoin.tower: Yes mathlib4#3210 70fd9563a21e7b963887c9360bd29b2393e6
 ring_theory.adjoin_root: Yes mathlib4#4271 949dc57e616a621462062668c9f39e4e17b64b69
 ring_theory.algebra_tower: Yes mathlib4#2586 94825b2b0b982306be14d891c4f063a1eca4f370
 ring_theory.algebraic: Yes mathlib4#4217 2196ab363eb097c008d4497125e0dde23fb36db2
-ring_theory.algebraic_independent: 'No'
+ring_theory.algebraic_independent: Yes mathlib4#4263 949dc57e616a621462062668c9f39e4e17b64b69
 ring_theory.artinian: Yes mathlib4#4104 210657c4ea4a4a7b234392f70a3a2a83346dfa90
 ring_theory.bezout: 'No'
 ring_theory.chain_of_divisors: Yes mathlib4#3056 f694c7dead66f5d4c80f446c796a5aad14707f0e
@@ -2658,7 +2658,7 @@ ring_theory.integral_closure: Yes mathlib4#4196 641b6a82006416ec431b2987b354af93
 ring_theory.integral_domain: 'No'
 ring_theory.integrally_closed: 'No'
 ring_theory.is_adjoin_root: 'No'
-ring_theory.is_tensor_product: 'No'
+ring_theory.is_tensor_product: Yes mathlib4#4227 c4926d76bb9c5a4a62ed2f03d998081786132105
 ring_theory.jacobson: No mathlib4#4338 a7c017d750512a352b623b1824d75da5998457d0
 ring_theory.jacobson_ideal: Yes mathlib4#4061 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 ring_theory.kaehler: 'No'

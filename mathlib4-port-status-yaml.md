@@ -4649,8 +4649,6 @@ category_theory.abelian.projective:
   labels:
   - color: e899cd
     name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Projective.lean
@@ -6446,16 +6444,9 @@ category_theory.preadditive.yoneda.injective:
     commit: f8d8465c3c392a93b9ed226956e26dee00975946
     repo: leanprover-community/mathlib
 category_theory.preadditive.yoneda.limits:
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/Yoneda/Limits.lean
-  mathlib4_pr: 4322
-  ported: false
+  mathlib4_pr: 4319
+  ported: true
   source:
     commit: 09f981f72d43749f1fa072deade828d9c1e185bb
     repo: leanprover-community/mathlib
@@ -11359,7 +11350,17 @@ field_theory.separable_degree:
     commit: d11893b411025250c8e61ff2f12ccbd7ee35ab15
     repo: leanprover-community/mathlib
 field_theory.splitting_field:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/FieldTheory/SplittingField.lean
+  mathlib4_pr: 4339
   ported: false
+  source:
+    commit: b353176c24d96c23f0ce1cc63efc3f55019702d9
+    repo: leanprover-community/mathlib
 field_theory.subfield:
   mathlib4_file: Mathlib/FieldTheory/Subfield.lean
   mathlib4_pr: 2395
@@ -13230,8 +13231,6 @@ measure_theory.constructions.prod.basic:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Constructions/Prod/Basic.lean
   mathlib4_pr: 4168
   ported: false
@@ -14010,7 +14009,12 @@ number_theory.number_field.units:
 number_theory.padics.hensel:
   ported: false
 number_theory.padics.padic_integers:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/Padics/PadicIntegers.lean
+  mathlib4_pr: 4269
+  ported: true
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 number_theory.padics.padic_norm:
   mathlib4_file: Mathlib/NumberTheory/Padics/PadicNorm.lean
   mathlib4_pr: 3069
@@ -15192,7 +15196,12 @@ ring_theory.algebraic:
     commit: 2196ab363eb097c008d4497125e0dde23fb36db2
     repo: leanprover-community/mathlib
 ring_theory.algebraic_independent:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/AlgebraicIndependent.lean
+  mathlib4_pr: 4263
+  ported: true
+  source:
+    commit: 949dc57e616a621462062668c9f39e4e17b64b69
+    repo: leanprover-community/mathlib
 ring_theory.artinian:
   mathlib4_file: Mathlib/RingTheory/Artinian.lean
   mathlib4_pr: 4104
@@ -15489,7 +15498,12 @@ ring_theory.integrally_closed:
 ring_theory.is_adjoin_root:
   ported: false
 ring_theory.is_tensor_product:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/IsTensorProduct.lean
+  mathlib4_pr: 4227
+  ported: true
+  source:
+    commit: c4926d76bb9c5a4a62ed2f03d998081786132105
+    repo: leanprover-community/mathlib
 ring_theory.jacobson:
   labels:
   - color: e899cd
