@@ -467,6 +467,8 @@ algebra.category.Module.subobject:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Subobject.lean
   mathlib4_pr: 4224
   ported: false
@@ -3770,6 +3772,8 @@ analysis.inner_product_space.basic:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/Basic.lean
   mathlib4_pr: 4280
   ported: false
@@ -3886,6 +3890,8 @@ analysis.mean_inequalities_pow:
     name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/MeanInequalitiesPow.lean
   mathlib4_pr: 4331
   ported: false
