@@ -372,10 +372,14 @@ algebra.category.GroupWithZero:
     repo: leanprover-community/mathlib
 algebra.category.Module.abelian:
   labels:
+  - color: e899cd
+    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Abelian.lean
-  mathlib4_pr: 4319
+  mathlib4_pr: 4322
   ported: false
   source:
     commit: 09f981f72d43749f1fa072deade828d9c1e185bb
@@ -4655,7 +4659,19 @@ category_theory.abelian.opposite:
     commit: a5ff45a1c92c278b03b52459a620cfd9c49ebc80
     repo: leanprover-community/mathlib
 category_theory.abelian.projective:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Abelian/Projective.lean
+  mathlib4_pr: 4322
   ported: false
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 category_theory.abelian.pseudoelements:
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Pseudoelements.lean
   mathlib4_pr: 3843
@@ -6444,10 +6460,14 @@ category_theory.preadditive.yoneda.injective:
     repo: leanprover-community/mathlib
 category_theory.preadditive.yoneda.limits:
   labels:
+  - color: e899cd
+    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/Yoneda/Limits.lean
-  mathlib4_pr: 4319
+  mathlib4_pr: 4322
   ported: false
   source:
     commit: 09f981f72d43749f1fa072deade828d9c1e185bb
@@ -11104,6 +11124,8 @@ data.zmod.parity:
     repo: leanprover-community/mathlib
 data.zmod.quotient:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/ZMod/Quotient.lean
@@ -11531,6 +11553,8 @@ group_theory.eckmann_hilton:
     repo: leanprover-community/mathlib
 group_theory.exponent:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/GroupTheory/Exponent.lean
@@ -11748,6 +11772,8 @@ group_theory.order_of_element:
     repo: leanprover-community/mathlib
 group_theory.p_group:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/GroupTheory/PGroup.lean
@@ -11874,6 +11900,8 @@ group_theory.specific_groups.alternating:
     repo: leanprover-community/mathlib
 group_theory.specific_groups.cyclic:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/GroupTheory/SpecificGroups/Cyclic.lean
@@ -12030,6 +12058,8 @@ group_theory.sylow:
   ported: false
 group_theory.torsion:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/GroupTheory/Torsion.lean
