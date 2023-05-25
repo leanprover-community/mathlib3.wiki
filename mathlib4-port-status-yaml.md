@@ -14048,10 +14048,10 @@ number_theory.padics.hensel:
   ported: false
 number_theory.padics.padic_integers:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/Padics/PadicIntegers.lean
   mathlib4_pr: 4269
   ported: false
@@ -15248,10 +15248,10 @@ ring_theory.algebraic:
     repo: leanprover-community/mathlib
 ring_theory.algebraic_independent:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/AlgebraicIndependent.lean
   mathlib4_pr: 4263
   ported: false
