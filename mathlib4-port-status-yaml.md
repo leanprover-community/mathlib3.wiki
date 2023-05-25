@@ -3192,12 +3192,10 @@ analysis.calculus.conformal.inner_product:
   ported: false
 analysis.calculus.conformal.normed_space:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Calculus/Conformal/NormedSpace.lean
   mathlib4_pr: 4343
   ported: false
@@ -4252,7 +4250,17 @@ analysis.normed_space.operator_norm:
     commit: 91862a6001a8b6ae3f261cdd8eea42f6ac596886
     repo: leanprover-community/mathlib
 analysis.normed_space.pi_Lp:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/NormedSpace/PiLp.lean
+  mathlib4_pr: 4345
   ported: false
+  source:
+    commit: 13bce9a6b6c44f6b4c91ac1c1d2a816e2533d395
+    repo: leanprover-community/mathlib
 analysis.normed_space.pointwise:
   mathlib4_file: Mathlib/Analysis/NormedSpace/Pointwise.lean
   mathlib4_pr: 3479
@@ -13991,7 +13999,17 @@ number_theory.number_field.norm:
 number_theory.number_field.units:
   ported: false
 number_theory.padics.hensel:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/NumberTheory/Padics/Hensel.lean
+  mathlib4_pr: 4344
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 number_theory.padics.padic_integers:
   mathlib4_file: Mathlib/NumberTheory/Padics/PadicIntegers.lean
   mathlib4_pr: 4269

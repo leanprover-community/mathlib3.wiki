@@ -758,7 +758,7 @@ analysis.normed_space.matrix_exponential: 'No'
 analysis.normed_space.mazur_ulam: Yes mathlib4#4145 78261225eb5cedc61c5c74ecb44e5b385d13b733
 analysis.normed_space.multilinear: Yes mathlib4#4057 284fdd2962e67d2932fa3a79ce19fcf92d38e228
 analysis.normed_space.operator_norm: Yes mathlib4#3903 91862a6001a8b6ae3f261cdd8eea42f6ac596886
-analysis.normed_space.pi_Lp: 'No'
+analysis.normed_space.pi_Lp: No mathlib4#4345 13bce9a6b6c44f6b4c91ac1c1d2a816e2533d395
 analysis.normed_space.pointwise: Yes mathlib4#3479 832a8ba8f10f11fea99367c469ff802e69a5b8ec
 analysis.normed_space.quaternion_exponential: 'No'
 analysis.normed_space.ray: Yes mathlib4#3392 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
@@ -2388,7 +2388,7 @@ number_theory.number_field.class_number: 'No'
 number_theory.number_field.embeddings: 'No'
 number_theory.number_field.norm: 'No'
 number_theory.number_field.units: 'No'
-number_theory.padics.hensel: 'No'
+number_theory.padics.hensel: No mathlib4#4344 f2ce6086713c78a7f880485f7917ea547a215982
 number_theory.padics.padic_integers: Yes mathlib4#4269 f0c8bf9245297a541f468be517f1bde6195105e9
 number_theory.padics.padic_norm: Yes mathlib4#3069 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 number_theory.padics.padic_numbers: Yes mathlib4#3095 b9b2114f7711fec1c1e055d507f082f8ceb2c3b7
