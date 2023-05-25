@@ -4651,6 +4651,8 @@ category_theory.abelian.right_derived:
   labels:
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Abelian/RightDerived.lean
   mathlib4_pr: 4284
   ported: false
@@ -13470,10 +13472,10 @@ measure_theory.integral.lebesgue_normed_space:
     repo: leanprover-community/mathlib
 measure_theory.integral.mean_inequalities:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Integral/MeanInequalities.lean
   mathlib4_pr: 4337
   ported: false
@@ -13815,12 +13817,10 @@ number_theory.basic:
     repo: leanprover-community/mathlib
 number_theory.bernoulli:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/Bernoulli.lean
   mathlib4_pr: 4259
   ported: false
@@ -15484,6 +15484,8 @@ ring_theory.jacobson:
     name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/RingTheory/Jacobson.lean
   mathlib4_pr: 4338
   ported: false
