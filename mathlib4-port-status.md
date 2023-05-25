@@ -96,7 +96,7 @@ algebra.category.Group.preadditive: Yes mathlib4#3144 829895f162a1f29d0133f4b353
 algebra.category.Group.subobject: 'No'
 algebra.category.Group.zero: Yes mathlib4#3092 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.GroupWithZero: Yes mathlib4#3962 70fd9563a21e7b963887c9360bd29b2393e6225a
-algebra.category.Module.abelian: No mathlib4#4322 09f981f72d43749f1fa072deade828d9c1e185bb
+algebra.category.Module.abelian: Yes mathlib4#4299 09f981f72d43749f1fa072deade828d9c1e185bb
 algebra.category.Module.adjunctions: 'No'
 algebra.category.Module.algebra: 'No'
 algebra.category.Module.basic: Yes mathlib4#3260 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
@@ -125,7 +125,7 @@ algebra.category.Ring.adjunctions: 'No'
 algebra.category.Ring.basic: Yes mathlib4#3901 34b2a989ad80bce3a5de749d935a4f23726e26e9
 algebra.category.Ring.colimits: Yes mathlib4#4164 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Ring.constructions: 'No'
-algebra.category.Ring.filtered_colimits: No mathlib4#4305 c43486ecf2a5a17479a32ce09e4818924145e90e
+algebra.category.Ring.filtered_colimits: Yes mathlib4#4305 c43486ecf2a5a17479a32ce09e4818924145e90e
 algebra.category.Ring.instances: Yes mathlib4#4185 a7c017d750512a352b623b1824d75da5998457d0
 algebra.category.Ring.limits: No mathlib4#4235 c43486ecf2a5a17479a32ce09e4818924145e90e
 algebra.category.Semigroup.basic: 'No'
@@ -486,7 +486,7 @@ algebraic_geometry.presheafed_space.gluing: 'No'
 algebraic_geometry.presheafed_space.has_colimits: No mathlib4#4285 178a32653e369dce2da68dc6b2694e385d484ef1
 algebraic_geometry.prime_spectrum.basic: Yes mathlib4#4276 a7c017d750512a352b623b1824d75da5998457d0
 algebraic_geometry.prime_spectrum.is_open_comap_C: Yes mathlib4#4302 052f6013363326d50cb99c6939814a4b8eb7b301
-algebraic_geometry.prime_spectrum.maximal: No mathlib4#4323 052f6013363326d50cb99c6939814a4b8eb7b301
+algebraic_geometry.prime_spectrum.maximal: Yes mathlib4#4323 052f6013363326d50cb99c6939814a4b8eb7b301
 algebraic_geometry.prime_spectrum.noetherian: 'No'
 algebraic_geometry.projective_spectrum.scheme: 'No'
 algebraic_geometry.projective_spectrum.structure_sheaf: 'No'
@@ -603,7 +603,7 @@ analysis.complex.arg: 'No'
 analysis.complex.basic: Yes mathlib4#3930 3f655f5297b030a87d641ad4e825af8d9679eb0b
 analysis.complex.cauchy_integral: 'No'
 analysis.complex.circle: Yes mathlib4#4014 ad3dfaca9ea2465198bcf58aa114401c324e29d1
-analysis.complex.conformal: No mathlib4#4309 468b141b14016d54b479eb7a0fff1e360b7e3cf6
+analysis.complex.conformal: Yes mathlib4#4309 468b141b14016d54b479eb7a0fff1e360b7e3cf6
 analysis.complex.isometry: Yes mathlib4#4292 ae690b0c236e488a0043f6faa8ce3546e7f2f9c5
 analysis.complex.liouville: 'No'
 analysis.complex.locally_uniform_limit: 'No'
@@ -685,7 +685,7 @@ analysis.inner_product_space.rayleigh: 'No'
 analysis.inner_product_space.spectrum: 'No'
 analysis.inner_product_space.symmetric: 'No'
 analysis.inner_product_space.two_dim: 'No'
-analysis.locally_convex.abs_convex: No mathlib4#4320 f2ce6086713c78a7f880485f7917ea547a215982
+analysis.locally_convex.abs_convex: Yes mathlib4#4320 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.locally_convex.balanced_core_hull: Yes mathlib4#3415 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.locally_convex.basic: Yes mathlib4#3398 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.locally_convex.bounded: Yes mathlib4#3656 f2ce6086713c78a7f880485f7917ea547a215982
@@ -695,7 +695,7 @@ analysis.locally_convex.strong_topology: Yes mathlib4#4193 47b12e7f2502f14001f89
 analysis.locally_convex.weak_dual: Yes mathlib4#4307 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.locally_convex.with_seminorms: Yes mathlib4#4170 b31173ee05c911d61ad6a05bd2196835c932e0ec
 analysis.matrix: 'No'
-analysis.mean_inequalities: No mathlib4#4329 8f9fea08977f7e450770933ee6abb20733b47c92
+analysis.mean_inequalities: Yes mathlib4#4329 8f9fea08977f7e450770933ee6abb20733b47c92
 analysis.mean_inequalities_pow: No mathlib4#4331 8f9fea08977f7e450770933ee6abb20733b47c92
 analysis.mellin_transform: 'No'
 analysis.normed.field.basic: Yes mathlib4#2792 f06058e64b7e8397234455038f3f8aec83aaba5a
@@ -737,7 +737,7 @@ analysis.normed_space.completion: Yes mathlib4#4072 d3af0609f6db8691dffdc3e1fb7f
 analysis.normed_space.conformal_linear_map: Yes mathlib4#3648 d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
 analysis.normed_space.continuous_affine_map: 'No'
 analysis.normed_space.continuous_linear_map: Yes mathlib4#3381 e0e2f10d64d8a5fd11140de398eaa1322eb46c07
-analysis.normed_space.dual: No mathlib4#4310 f2ce6086713c78a7f880485f7917ea547a215982
+analysis.normed_space.dual: Yes mathlib4#4310 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.normed_space.dual_number: 'No'
 analysis.normed_space.enorm: No mathlib4#3469 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
 analysis.normed_space.exponential: 'No'
@@ -745,7 +745,7 @@ analysis.normed_space.extend: Yes mathlib4#4069 3f655f5297b030a87d641ad4e825af8d
 analysis.normed_space.extr: Yes mathlib4#3418 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 analysis.normed_space.finite_dimension: Yes mathlib4#4123 9425b6f8220e53b059f5a4904786c3c4b50fc057
 analysis.normed_space.hahn_banach.extension: Yes mathlib4#4268 915591b2bb3ea303648db07284a161a7f2a9e3d4
-analysis.normed_space.hahn_banach.separation: No mathlib4#4317 915591b2bb3ea303648db07284a161a7f2a9e3d4
+analysis.normed_space.hahn_banach.separation: Yes mathlib4#4317 915591b2bb3ea303648db07284a161a7f2a9e3d4
 analysis.normed_space.indicator_function: Yes mathlib4#2774 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 analysis.normed_space.int: Yes mathlib4#2848 5cc2dfdd3e92f340411acea4427d701dc7ed26f8
 analysis.normed_space.is_R_or_C: Yes mathlib4#4055 3f655f5297b030a87d641ad4e825af8d9679eb0b
@@ -807,7 +807,7 @@ analysis.special_functions.log.monotone: Yes mathlib4#4144 0b9eaaa7686280fad8cce
 analysis.special_functions.non_integrable: 'No'
 analysis.special_functions.polar_coord: 'No'
 analysis.special_functions.polynomials: Yes mathlib4#3478 f2ce6086713c78a7f880485f7917ea547a215982
-analysis.special_functions.pow.asymptotics: No mathlib4#4174 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
+analysis.special_functions.pow.asymptotics: Yes mathlib4#4174 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 analysis.special_functions.pow.complex: Yes mathlib4#4070 4fa54b337f7d52805480306db1b1439c741848c8
 analysis.special_functions.pow.continuity: 'No'
 analysis.special_functions.pow.deriv: 'No'
@@ -2112,7 +2112,7 @@ linear_algebra.matrix.reindex: Yes mathlib4#3549 1cfdf5f34e1044ecb65d10be753008b
 linear_algebra.matrix.schur_complement: 'No Please wait for mathlib3#18843
 
   '
-linear_algebra.matrix.sesquilinear_form: No mathlib4#4315 84582d2872fb47c0c17eec7382dc097c9ec7137a
+linear_algebra.matrix.sesquilinear_form: Yes mathlib4#4315 84582d2872fb47c0c17eec7382dc097c9ec7137a
 linear_algebra.matrix.special_linear_group: Yes mathlib4#3710 f06058e64b7e8397234455038f3f8aec83aaba5a
 linear_algebra.matrix.spectrum: 'No'
 linear_algebra.matrix.symmetric: Yes mathlib4#3258 3e068ece210655b7b9a9477c3aff38a492400aa1
@@ -2590,7 +2590,7 @@ representation_theory.invariants: 'No'
 representation_theory.maschke: Yes mathlib4#2986 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.adjoin.basic: Yes mathlib4#2817 a35ddf20601f85f78cd57e7f5b09ed528d71b7af
 ring_theory.adjoin.fg: Yes mathlib4#3948 c4658a649d216f57e99621708b09dcb3dcccbd23
-ring_theory.adjoin.field: No mathlib4#4303 c4658a649d216f57e99621708b09dcb3dcccbd23
+ring_theory.adjoin.field: Yes mathlib4#4303 c4658a649d216f57e99621708b09dcb3dcccbd23
 ring_theory.adjoin.power_basis: Yes mathlib4#4279 825edd3cd735e87495b0c2a2114fc3929eefce41
 ring_theory.adjoin.tower: Yes mathlib4#3210 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.adjoin_root: Yes mathlib4#4271 949dc57e616a621462062668c9f39e4e17b64b69
@@ -2910,7 +2910,7 @@ topology.continuous_function.algebra: Yes mathlib4#3332 16e59248c0ebafabd5d071b1
 topology.continuous_function.basic: Yes mathlib4#2053 55d771df074d0dd020139ee1cd4b95521422df9f
 topology.continuous_function.bounded: Yes mathlib4#4075 5dc275ec639221ca4d5f56938eb966f6ad9bc89f
 topology.continuous_function.cocompact_map: Yes mathlib4#2130 0a0ec35061ed9960bf0e7ffb0335f44447b58977
-topology.continuous_function.compact: No mathlib4#4183 d3af0609f6db8691dffdc3e1fb7feb7da72698f2
+topology.continuous_function.compact: Yes mathlib4#4183 d3af0609f6db8691dffdc3e1fb7feb7da72698f2
 topology.continuous_function.ideals: 'No'
 topology.continuous_function.locally_constant: Yes mathlib4#3877 f0339374016bccf700da0b2e0129d107c4346521
 topology.continuous_function.ordered: Yes mathlib4#2448 84dc0bd6619acaea625086d6f53cb35cdd554219

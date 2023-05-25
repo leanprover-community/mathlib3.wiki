@@ -371,16 +371,9 @@ algebra.category.GroupWithZero:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 algebra.category.Module.abelian:
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Abelian.lean
-  mathlib4_pr: 4322
-  ported: false
+  mathlib4_pr: 4299
+  ported: true
   source:
     commit: 09f981f72d43749f1fa072deade828d9c1e185bb
     repo: leanprover-community/mathlib
@@ -531,14 +524,9 @@ algebra.category.Ring.colimits:
 algebra.category.Ring.constructions:
   ported: false
 algebra.category.Ring.filtered_colimits:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/Ring/FilteredColimits.lean
   mathlib4_pr: 4305
-  ported: false
+  ported: true
   source:
     commit: c43486ecf2a5a17479a32ce09e4818924145e90e
     repo: leanprover-community/mathlib
@@ -2826,14 +2814,9 @@ algebraic_geometry.prime_spectrum.is_open_comap_C:
     commit: 052f6013363326d50cb99c6939814a4b8eb7b301
     repo: leanprover-community/mathlib
 algebraic_geometry.prime_spectrum.maximal:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicGeometry/PrimeSpectrum/Maximal.lean
   mathlib4_pr: 4323
-  ported: false
+  ported: true
   source:
     commit: 052f6013363326d50cb99c6939814a4b8eb7b301
     repo: leanprover-community/mathlib
@@ -3429,14 +3412,9 @@ analysis.complex.circle:
     commit: ad3dfaca9ea2465198bcf58aa114401c324e29d1
     repo: leanprover-community/mathlib
 analysis.complex.conformal:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Complex/Conformal.lean
   mathlib4_pr: 4309
-  ported: false
+  ported: true
   source:
     commit: 468b141b14016d54b479eb7a0fff1e360b7e3cf6
     repo: leanprover-community/mathlib
@@ -3819,14 +3797,9 @@ analysis.inner_product_space.symmetric:
 analysis.inner_product_space.two_dim:
   ported: false
 analysis.locally_convex.abs_convex:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/LocallyConvex/AbsConvex.lean
   mathlib4_pr: 4320
-  ported: false
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
@@ -3889,14 +3862,9 @@ analysis.locally_convex.with_seminorms:
 analysis.matrix:
   ported: false
 analysis.mean_inequalities:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/MeanInequalities.lean
   mathlib4_pr: 4329
-  ported: false
+  ported: true
   source:
     commit: 8f9fea08977f7e450770933ee6abb20733b47c92
     repo: leanprover-community/mathlib
@@ -4182,14 +4150,9 @@ analysis.normed_space.continuous_linear_map:
     commit: e0e2f10d64d8a5fd11140de398eaa1322eb46c07
     repo: leanprover-community/mathlib
 analysis.normed_space.dual:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/Dual.lean
   mathlib4_pr: 4310
-  ported: false
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
@@ -4201,6 +4164,8 @@ analysis.normed_space.enorm:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/NormedSpace/Enorm.lean
   mathlib4_pr: 3469
   ported: false
@@ -4238,14 +4203,9 @@ analysis.normed_space.hahn_banach.extension:
     commit: 915591b2bb3ea303648db07284a161a7f2a9e3d4
     repo: leanprover-community/mathlib
 analysis.normed_space.hahn_banach.separation:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/HahnBanach/Separation.lean
   mathlib4_pr: 4317
-  ported: false
+  ported: true
   source:
     commit: 915591b2bb3ea303648db07284a161a7f2a9e3d4
     repo: leanprover-community/mathlib
@@ -4506,14 +4466,9 @@ analysis.special_functions.polynomials:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.special_functions.pow.asymptotics:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Pow/Asymptotics.lean
   mathlib4_pr: 4174
-  ported: false
+  ported: true
   source:
     commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
     repo: leanprover-community/mathlib
@@ -12740,14 +12695,9 @@ linear_algebra.matrix.schur_complement:
       '
   ported: false
 linear_algebra.matrix.sesquilinear_form:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/SesquilinearForm.lean
   mathlib4_pr: 4315
-  ported: false
+  ported: true
   source:
     commit: 84582d2872fb47c0c17eec7382dc097c9ec7137a
     repo: leanprover-community/mathlib
@@ -15245,14 +15195,9 @@ ring_theory.adjoin.fg:
     commit: c4658a649d216f57e99621708b09dcb3dcccbd23
     repo: leanprover-community/mathlib
 ring_theory.adjoin.field:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Adjoin/Field.lean
   mathlib4_pr: 4303
-  ported: false
+  ported: true
   source:
     commit: c4658a649d216f57e99621708b09dcb3dcccbd23
     repo: leanprover-community/mathlib
@@ -17081,14 +17026,9 @@ topology.continuous_function.cocompact_map:
     commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
     repo: leanprover-community/mathlib
 topology.continuous_function.compact:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/ContinuousFunction/Compact.lean
   mathlib4_pr: 4183
-  ported: false
+  ported: true
   source:
     commit: d3af0609f6db8691dffdc3e1fb7feb7da72698f2
     repo: leanprover-community/mathlib
