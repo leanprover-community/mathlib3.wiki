@@ -2109,7 +2109,7 @@ linear_algebra.matrix.reindex: Yes mathlib4#3549 1cfdf5f34e1044ecb65d10be753008b
 linear_algebra.matrix.schur_complement: 'No Please wait for mathlib3#18843
 
   '
-linear_algebra.matrix.sesquilinear_form: 'No'
+linear_algebra.matrix.sesquilinear_form: No mathlib4#4315 84582d2872fb47c0c17eec7382dc097c9ec7137a
 linear_algebra.matrix.special_linear_group: Yes mathlib4#3710 f06058e64b7e8397234455038f3f8aec83aaba5a
 linear_algebra.matrix.spectrum: 'No'
 linear_algebra.matrix.symmetric: Yes mathlib4#3258 3e068ece210655b7b9a9477c3aff38a492400aa1
@@ -2940,7 +2940,7 @@ topology.homotopy.path: Yes mathlib4#3186 bb9d1c5085e0b7ea619806a68c5021927cecb2
 topology.homotopy.product: No mathlib4#3961 6a51706df6baee825ace37c94dc9f75b64d7f035
 topology.inseparable: Yes mathlib4#1908 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.instances.add_circle: Yes mathlib4#3984 213b0cff7bc5ab6696ee07cceec80829ce42efec
-topology.instances.complex: 'No'
+topology.instances.complex: No mathlib4#4314 f0c8bf9245297a541f468be517f1bde6195105e9
 topology.instances.discrete: 'No'
 topology.instances.ennreal: Yes mathlib4#2734 ec4b2eeb50364487f80421c0b4c41328a611f30d
 topology.instances.ereal: Yes mathlib4#2796 f2ce6086713c78a7f880485f7917ea547a215982
