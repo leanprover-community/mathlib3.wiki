@@ -561,7 +561,7 @@ analysis.calculus.affine_map: 'No'
 analysis.calculus.bump_function_findim: 'No'
 analysis.calculus.bump_function_inner: 'No'
 analysis.calculus.conformal.inner_product: 'No'
-analysis.calculus.conformal.normed_space: 'No'
+analysis.calculus.conformal.normed_space: No mathlib4#4343 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.cont_diff: 'No'
 analysis.calculus.cont_diff_def: No mathlib4#4256 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.darboux: 'No'

@@ -541,10 +541,10 @@ algebra.category.Ring.instances:
     repo: leanprover-community/mathlib
 algebra.category.Ring.limits:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/Ring/Limits.lean
   mathlib4_pr: 4235
   ported: false
@@ -3191,7 +3191,19 @@ analysis.calculus.bump_function_inner:
 analysis.calculus.conformal.inner_product:
   ported: false
 analysis.calculus.conformal.normed_space:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/Calculus/Conformal/NormedSpace.lean
+  mathlib4_pr: 4343
   ported: false
+  source:
+    commit: e3fb84046afd187b710170887195d50bada934ee
+    repo: leanprover-community/mathlib
 analysis.calculus.cont_diff:
   ported: false
 analysis.calculus.cont_diff_def:
