@@ -541,10 +541,10 @@ algebra.category.Ring.instances:
     repo: leanprover-community/mathlib
 algebra.category.Ring.limits:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/Ring/Limits.lean
   mathlib4_pr: 4235
   ported: false
@@ -3449,10 +3449,10 @@ analysis.complex.schwarz:
   ported: false
 analysis.complex.unit_disc.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Complex/UnitDisc/Basic.lean
   mathlib4_pr: 4180
   ported: false
