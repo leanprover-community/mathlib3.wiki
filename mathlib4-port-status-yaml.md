@@ -4353,6 +4353,8 @@ analysis.normed_space.weak_dual:
   ported: false
 analysis.p_series:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: e899cd
     name: WIP
   - color: 006B75
