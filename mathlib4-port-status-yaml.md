@@ -540,14 +540,9 @@ algebra.category.Ring.instances:
     commit: a7c017d750512a352b623b1824d75da5998457d0
     repo: leanprover-community/mathlib
 algebra.category.Ring.limits:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/Ring/Limits.lean
   mathlib4_pr: 4235
-  ported: false
+  ported: true
   source:
     commit: c43486ecf2a5a17479a32ce09e4818924145e90e
     repo: leanprover-community/mathlib
@@ -3191,14 +3186,9 @@ analysis.calculus.bump_function_inner:
 analysis.calculus.conformal.inner_product:
   ported: false
 analysis.calculus.conformal.normed_space:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Calculus/Conformal/NormedSpace.lean
   mathlib4_pr: 4343
-  ported: false
+  ported: true
   source:
     commit: e3fb84046afd187b710170887195d50bada934ee
     repo: leanprover-community/mathlib
@@ -3446,14 +3436,9 @@ analysis.complex.roots_of_unity:
 analysis.complex.schwarz:
   ported: false
 analysis.complex.unit_disc.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Complex/UnitDisc/Basic.lean
   mathlib4_pr: 4180
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
@@ -3623,14 +3608,9 @@ analysis.convex.join:
     commit: 951bf1d9e98a2042979ced62c0620bcfb3587cf8
     repo: leanprover-community/mathlib
 analysis.convex.krein_milman:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Convex/KreinMilman.lean
   mathlib4_pr: 4347
-  ported: false
+  ported: true
   source:
     commit: 279297937dede7b1b3451b7b0f1786352ad011fa
     repo: leanprover-community/mathlib
@@ -3763,14 +3743,9 @@ analysis.hofer:
 analysis.inner_product_space.adjoint:
   ported: false
 analysis.inner_product_space.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/Basic.lean
   mathlib4_pr: 4280
-  ported: false
+  ported: true
   source:
     commit: 3f655f5297b030a87d641ad4e825af8d9679eb0b
     repo: leanprover-community/mathlib
@@ -4013,7 +3988,7 @@ analysis.normed.mul_action:
   mathlib4_pr: 4288
   ported: true
   source:
-    commit: ba5ff5ad5d120fb0ef094ad2994967e9bfaf5112
+    commit: bc91ed7093bf098d253401e69df601fc33dde156
     repo: leanprover-community/mathlib
 analysis.normed.order.basic:
   mathlib4_file: Mathlib/Analysis/Normed/Order/Basic.lean
@@ -4094,7 +4069,7 @@ analysis.normed_space.basic:
   mathlib4_pr: 3280
   ported: true
   source:
-    commit: ba5ff5ad5d120fb0ef094ad2994967e9bfaf5112
+    commit: bc91ed7093bf098d253401e69df601fc33dde156
     repo: leanprover-community/mathlib
 analysis.normed_space.bounded_linear_maps:
   mathlib4_file: Mathlib/Analysis/NormedSpace/BoundedLinearMaps.lean
@@ -4276,7 +4251,7 @@ analysis.normed_space.pointwise:
   mathlib4_pr: 3479
   ported: true
   source:
-    commit: 832a8ba8f10f11fea99367c469ff802e69a5b8ec
+    commit: bc91ed7093bf098d253401e69df601fc33dde156
     repo: leanprover-community/mathlib
 analysis.normed_space.quaternion_exponential:
   ported: false
@@ -4640,14 +4615,9 @@ category_theory.abelian.images:
     commit: 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
     repo: leanprover-community/mathlib
 category_theory.abelian.injective:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Injective.lean
   mathlib4_pr: 4348
-  ported: false
+  ported: true
   source:
     commit: f8d8465c3c392a93b9ed226956e26dee00975946
     repo: leanprover-community/mathlib
@@ -9705,14 +9675,9 @@ data.nat.sqrt_norm_num:
     message: meta code, do not port directly, instead rewrite the tactic
   ported: false
 data.nat.squarefree:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Nat/Squarefree.lean
   mathlib4_pr: 4278
-  ported: false
+  ported: true
   source:
     commit: 3c1368cac4abd5a5cbe44317ba7e87379d51ed88
     repo: leanprover-community/mathlib
@@ -10452,7 +10417,7 @@ data.real.ennreal:
   mathlib4_pr: 2388
   ported: true
   source:
-    commit: ec4b2eeb50364487f80421c0b4c41328a611f30d
+    commit: bc91ed7093bf098d253401e69df601fc33dde156
     repo: leanprover-community/mathlib
 data.real.ereal:
   mathlib4_file: Mathlib/Data/Real/EReal.lean
@@ -11923,16 +11888,9 @@ group_theory.specific_groups.alternating:
     commit: 0f6670b8af2dff699de1c0b4b49039b31bc13c46
     repo: leanprover-community/mathlib
 group_theory.specific_groups.cyclic:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/GroupTheory/SpecificGroups/Cyclic.lean
-  mathlib4_pr: 4321
-  ported: false
+  mathlib4_pr: 4316
+  ported: true
   source:
     commit: 0f6670b8af2dff699de1c0b4b49039b31bc13c46
     repo: leanprover-community/mathlib
@@ -14471,7 +14429,7 @@ order.filter.basic:
   mathlib4_pr: 1750
   ported: true
   source:
-    commit: e1a7bdeb4fd826b7e71d130d34988f0a2d26a177
+    commit: d4f691b9e5f94cfc64639973f3544c95f8d5d494
     repo: leanprover-community/mathlib
 order.filter.cofinite:
   mathlib4_file: Mathlib/Order/Filter/Cofinite.lean
@@ -17091,7 +17049,7 @@ topology.continuous_on:
   mathlib4_pr: 1907
   ported: true
   source:
-    commit: 55d771df074d0dd020139ee1cd4b95521422df9f
+    commit: d4f691b9e5f94cfc64639973f3544c95f8d5d494
     repo: leanprover-community/mathlib
 topology.covering:
   mathlib4_file: Mathlib/Topology/Covering.lean
@@ -17534,7 +17492,7 @@ topology.metric_space.hausdorff_distance:
   mathlib4_pr: 3313
   ported: true
   source:
-    commit: c1686dff26eaecf4efd4edd141ebf78de309ae80
+    commit: bc91ed7093bf098d253401e69df601fc33dde156
     repo: leanprover-community/mathlib
 topology.metric_space.holder:
   ported: false
@@ -17550,7 +17508,7 @@ topology.metric_space.isometric_smul:
   mathlib4_pr: 2675
   ported: true
   source:
-    commit: 832a8ba8f10f11fea99367c469ff802e69a5b8ec
+    commit: bc91ed7093bf098d253401e69df601fc33dde156
     repo: leanprover-community/mathlib
 topology.metric_space.isometry:
   mathlib4_file: Mathlib/Topology/MetricSpace/Isometry.lean
