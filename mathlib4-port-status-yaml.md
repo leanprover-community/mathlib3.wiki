@@ -1629,14 +1629,9 @@ algebra.module.equiv:
     commit: ea94d7cd54ad9ca6b7710032868abb7c6a104c9c
     repo: leanprover-community/mathlib
 algebra.module.graded_module:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Module/GradedModule.lean
   mathlib4_pr: 4228
-  ported: false
+  ported: true
   source:
     commit: 59cdeb0da2480abbc235b7e611ccd9a7e5603d7c
     repo: leanprover-community/mathlib
@@ -3163,14 +3158,9 @@ analysis.box_integral.partition.basic:
     commit: 84dc0bd6619acaea625086d6f53cb35cdd554219
     repo: leanprover-community/mathlib
 analysis.box_integral.partition.filter:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/BoxIntegral/Partition/Filter.lean
   mathlib4_pr: 4126
-  ported: false
+  ported: true
   source:
     commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
     repo: leanprover-community/mathlib
@@ -13778,14 +13768,9 @@ model_theory.finitely_generated:
 model_theory.fraisse:
   ported: false
 model_theory.graph:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/ModelTheory/Graph.lean
   mathlib4_pr: 3989
-  ported: false
+  ported: true
   source:
     commit: e56b8fea84d60fe434632b9d3b829ee685fb0c8f
     repo: leanprover-community/mathlib
@@ -13846,14 +13831,9 @@ model_theory.syntax:
     commit: d565b3df44619c1498326936be16f1a935df0728
     repo: leanprover-community/mathlib
 model_theory.types:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/ModelTheory/Types.lean
   mathlib4_pr: 3991
-  ported: false
+  ported: true
   source:
     commit: 98bd247d933fb581ff37244a5998bd33d81dd46d
     repo: leanprover-community/mathlib
@@ -14478,8 +14458,8 @@ order.filter.basic:
       name: mathlib3-pair
     num: 4330
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4327
@@ -17111,8 +17091,8 @@ topology.continuous_on:
       name: mathlib3-pair
     num: 4330
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4327

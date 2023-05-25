@@ -302,7 +302,7 @@ algebra.module.big_operators: Yes mathlib4#1665 509de852e1de55e1efa8eacfa11df082
 algebra.module.bimodule: Yes mathlib4#4077 58cef51f7a819e7227224461e392dee423302f2d
 algebra.module.dedekind_domain: 'No'
 algebra.module.equiv: Yes mathlib4#1732 ea94d7cd54ad9ca6b7710032868abb7c6a104c9c
-algebra.module.graded_module: No mathlib4#4228 59cdeb0da2480abbc235b7e611ccd9a7e5603d7c
+algebra.module.graded_module: Yes mathlib4#4228 59cdeb0da2480abbc235b7e611ccd9a7e5603d7c
 algebra.module.hom: Yes mathlib4#1417 134625f523e737f650a6ea7f0c82a6177e45e622
 algebra.module.injective: Yes mathlib4#3873 f8d8465c3c392a93b9ed226956e26dee00975946
 algebra.module.linear_map: Yes mathlib4#1587 cc8e88c7c8c7bc80f91f84d11adb584bf9bd658f
@@ -552,7 +552,7 @@ analysis.box_integral.divergence_theorem: 'No'
 analysis.box_integral.integrability: 'No'
 analysis.box_integral.partition.additive: Yes mathlib4#4054 70fd9563a21e7b963887c9360bd29b2393e6225a
 analysis.box_integral.partition.basic: Yes mathlib4#3438 84dc0bd6619acaea625086d6f53cb35cdd554219
-analysis.box_integral.partition.filter: No mathlib4#4126 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
+analysis.box_integral.partition.filter: Yes mathlib4#4126 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 analysis.box_integral.partition.measure: 'No'
 analysis.box_integral.partition.split: Yes mathlib4#3658 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
 analysis.box_integral.partition.subbox_induction: Yes mathlib4#4045 f2ce6086713c78a7f880485f7917ea547a215982
@@ -2322,7 +2322,7 @@ model_theory.elementary_maps: Yes mathlib4#3931 d11893b411025250c8e61ff2f12ccbd7
 model_theory.encoding: Yes mathlib4#3494 91288e351d51b3f0748f0a38faa7613fb0ae2ada
 model_theory.finitely_generated: Yes mathlib4#3927 0602c59878ff3d5f71dea69c2d32ccf2e93e5398
 model_theory.fraisse: 'No'
-model_theory.graph: No mathlib4#3989 e56b8fea84d60fe434632b9d3b829ee685fb0c8f
+model_theory.graph: Yes mathlib4#3989 e56b8fea84d60fe434632b9d3b829ee685fb0c8f
 model_theory.language_map: Yes mathlib4#3194 b3951c65c6e797ff162ae8b69eab0063bcfb3d73
 model_theory.order: Yes mathlib4#3911 1ed3a113dbc6f5b33eae3b96211d4e26ca3a5e9d
 model_theory.quotients: Yes mathlib4#3972 d78597269638367c3863d40d45108f52207e03cf
@@ -2331,7 +2331,7 @@ model_theory.semantics: Yes mathlib4#3196 d565b3df44619c1498326936be16f1a935df07
 model_theory.skolem: Yes mathlib4#3951 3d7987cda72abc473c7cdbbb075170e9ac620042
 model_theory.substructures: Yes mathlib4#3913 0602c59878ff3d5f71dea69c2d32ccf2e93e5398
 model_theory.syntax: Yes mathlib4#3195 d565b3df44619c1498326936be16f1a935df0728
-model_theory.types: No mathlib4#3991 98bd247d933fb581ff37244a5998bd33d81dd46d
+model_theory.types: Yes mathlib4#3991 98bd247d933fb581ff37244a5998bd33d81dd46d
 model_theory.ultraproducts: Yes mathlib4#3976 f1ae620609496a37534c2ab3640b641d5be8b6f0
 number_theory.ADE_inequality: Yes mathlib4#2155 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 number_theory.arithmetic_function: 'No'
