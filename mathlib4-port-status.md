@@ -1076,8 +1076,8 @@ category_theory.monoidal.Mon_: 'No'
 category_theory.monoidal.braided: 'No'
 category_theory.monoidal.category: Yes mathlib4#2318 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.monoidal.center: 'No'
-category_theory.monoidal.coherence: No mathlib4#4357 f187f1074fa1857c94589cc653c786cadc4c35ff
-category_theory.monoidal.coherence_lemmas: 'No'
+category_theory.monoidal.coherence: No mathlib4#4359 f187f1074fa1857c94589cc653c786cadc4c35ff
+category_theory.monoidal.coherence_lemmas: No mathlib4#4359 b8b8bf3ea0c625fa1f950034a184e07c67f7bcfe
 category_theory.monoidal.discrete: Yes mathlib4#3038 8a0e71287eb4c80e87f72e8c174835f360a6ddd9
 category_theory.monoidal.free.basic: Yes mathlib4#2808 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
 category_theory.monoidal.free.coherence: Yes mathlib4#3769 f187f1074fa1857c94589cc653c786cadc4c35ff
@@ -2335,7 +2335,7 @@ model_theory.syntax: Yes mathlib4#3195 d565b3df44619c1498326936be16f1a935df0728
 model_theory.types: Yes mathlib4#3991 98bd247d933fb581ff37244a5998bd33d81dd46d
 model_theory.ultraproducts: Yes mathlib4#3976 f1ae620609496a37534c2ab3640b641d5be8b6f0
 number_theory.ADE_inequality: Yes mathlib4#2155 0a0ec35061ed9960bf0e7ffb0335f44447b58977
-number_theory.arithmetic_function: 'No'
+number_theory.arithmetic_function: No mathlib4#4358 e8638a0fcaf73e4500469f368ef9494e495099b3
 number_theory.basic: Yes mathlib4#2773 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
 number_theory.bernoulli: Yes mathlib4#4259 2196ab363eb097c008d4497125e0dde23fb36db2
 number_theory.bernoulli_polynomials: No mathlib4#4352 ca3d21f7f4fd613c2a3c54ac7871163e1e5ecb3a

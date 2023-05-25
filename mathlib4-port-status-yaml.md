@@ -6137,14 +6137,30 @@ category_theory.monoidal.coherence:
   labels:
   - color: ffee44
     name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Coherence.lean
-  mathlib4_pr: 4357
+  mathlib4_pr: 4359
   ported: false
   source:
     commit: f187f1074fa1857c94589cc653c786cadc4c35ff
     repo: leanprover-community/mathlib
 category_theory.monoidal.coherence_lemmas:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/CoherenceLemmas.lean
+  mathlib4_pr: 4359
   ported: false
+  source:
+    commit: b8b8bf3ea0c625fa1f950034a184e07c67f7bcfe
+    repo: leanprover-community/mathlib
 category_theory.monoidal.discrete:
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Discrete.lean
   mathlib4_pr: 3038
@@ -13843,7 +13859,17 @@ number_theory.ADE_inequality:
     commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
     repo: leanprover-community/mathlib
 number_theory.arithmetic_function:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/NumberTheory/ArithmeticFunction.lean
+  mathlib4_pr: 4358
   ported: false
+  source:
+    commit: e8638a0fcaf73e4500469f368ef9494e495099b3
+    repo: leanprover-community/mathlib
 number_theory.basic:
   mathlib4_file: Mathlib/NumberTheory/Basic.lean
   mathlib4_pr: 2773
