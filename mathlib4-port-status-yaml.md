@@ -6134,7 +6134,15 @@ category_theory.monoidal.category:
 category_theory.monoidal.center:
   ported: false
 category_theory.monoidal.coherence:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Coherence.lean
+  mathlib4_pr: 4357
   ported: false
+  source:
+    commit: f187f1074fa1857c94589cc653c786cadc4c35ff
+    repo: leanprover-community/mathlib
 category_theory.monoidal.coherence_lemmas:
   ported: false
 category_theory.monoidal.discrete:
@@ -12044,8 +12052,6 @@ group_theory.sylow:
   ported: false
 group_theory.torsion:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   - color: f99094

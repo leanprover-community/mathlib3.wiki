@@ -1076,7 +1076,7 @@ category_theory.monoidal.Mon_: 'No'
 category_theory.monoidal.braided: 'No'
 category_theory.monoidal.category: Yes mathlib4#2318 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.monoidal.center: 'No'
-category_theory.monoidal.coherence: 'No'
+category_theory.monoidal.coherence: No mathlib4#4357 f187f1074fa1857c94589cc653c786cadc4c35ff
 category_theory.monoidal.coherence_lemmas: 'No'
 category_theory.monoidal.discrete: Yes mathlib4#3038 8a0e71287eb4c80e87f72e8c174835f360a6ddd9
 category_theory.monoidal.free.basic: Yes mathlib4#2808 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
