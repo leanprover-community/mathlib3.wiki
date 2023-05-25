@@ -555,8 +555,6 @@ algebra.category.Ring.limits:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Algebra/Category/Ring/Limits.lean
   mathlib4_pr: 4235
   ported: false
@@ -13391,7 +13389,17 @@ measure_theory.function.continuous_map_dense:
 measure_theory.function.convergence_in_measure:
   ported: false
 measure_theory.function.egorov:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/MeasureTheory/Function/Egorov.lean
+  mathlib4_pr: 4333
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 measure_theory.function.ess_sup:
   mathlib4_file: Mathlib/MeasureTheory/Function/EssSup.lean
   mathlib4_pr: 4098
