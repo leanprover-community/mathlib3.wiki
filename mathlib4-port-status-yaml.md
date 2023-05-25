@@ -4017,6 +4017,13 @@ analysis.normed.group.seminorm:
 analysis.normed.mul_action:
   mathlib4_file: Mathlib/Analysis/Normed/MulAction.lean
   mathlib4_pr: 4288
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4328
   ported: true
   source:
     commit: ba5ff5ad5d120fb0ef094ad2994967e9bfaf5112
@@ -4098,6 +4105,13 @@ analysis.normed_space.banach_steinhaus:
 analysis.normed_space.basic:
   mathlib4_file: Mathlib/Analysis/NormedSpace/Basic.lean
   mathlib4_pr: 3280
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4328
   ported: true
   source:
     commit: ba5ff5ad5d120fb0ef094ad2994967e9bfaf5112
@@ -4278,6 +4292,13 @@ analysis.normed_space.pi_Lp:
 analysis.normed_space.pointwise:
   mathlib4_file: Mathlib/Analysis/NormedSpace/Pointwise.lean
   mathlib4_pr: 3479
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4328
   ported: true
   source:
     commit: 832a8ba8f10f11fea99367c469ff802e69a5b8ec
@@ -10460,6 +10481,13 @@ data.real.enat_ennreal:
 data.real.ennreal:
   mathlib4_file: Mathlib/Data/Real/ENNReal.lean
   mathlib4_pr: 2388
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4328
   ported: true
   source:
     commit: ec4b2eeb50364487f80421c0b4c41328a611f30d
@@ -17544,6 +17572,13 @@ topology.metric_space.hausdorff_dimension:
 topology.metric_space.hausdorff_distance:
   mathlib4_file: Mathlib/Topology/MetricSpace/HausdorffDistance.lean
   mathlib4_pr: 3313
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4328
   ported: true
   source:
     commit: c1686dff26eaecf4efd4edd141ebf78de309ae80
@@ -17560,6 +17595,13 @@ topology.metric_space.infsep:
 topology.metric_space.isometric_smul:
   mathlib4_file: Mathlib/Topology/MetricSpace/IsometricSMul.lean
   mathlib4_pr: 2675
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4328
   ported: true
   source:
     commit: 832a8ba8f10f11fea99367c469ff802e69a5b8ec
