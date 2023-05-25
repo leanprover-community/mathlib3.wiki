@@ -11336,8 +11336,8 @@ field_theory.primitive_element:
   ported: false
 field_theory.ratfunc:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/FieldTheory/Ratfunc.lean
