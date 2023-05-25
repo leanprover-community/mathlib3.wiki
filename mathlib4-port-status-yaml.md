@@ -371,13 +371,8 @@ algebra.category.GroupWithZero:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 algebra.category.Module.abelian:
-  labels:
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Abelian.lean
-  mathlib4_pr: 4299
+  mathlib4_pr: 4319
   ported: false
   source:
     commit: 09f981f72d43749f1fa072deade828d9c1e185bb
@@ -6440,7 +6435,12 @@ category_theory.preadditive.yoneda.injective:
     commit: f8d8465c3c392a93b9ed226956e26dee00975946
     repo: leanprover-community/mathlib
 category_theory.preadditive.yoneda.limits:
+  mathlib4_file: Mathlib/CategoryTheory/Preadditive/Yoneda/Limits.lean
+  mathlib4_pr: 4319
   ported: false
+  source:
+    commit: 09f981f72d43749f1fa072deade828d9c1e185bb
+    repo: leanprover-community/mathlib
 category_theory.preadditive.yoneda.projective:
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/Yoneda/Projective.lean
   mathlib4_pr: 3895
