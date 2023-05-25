@@ -696,7 +696,7 @@ analysis.locally_convex.weak_dual: Yes mathlib4#4307 f2ce6086713c78a7f880485f791
 analysis.locally_convex.with_seminorms: Yes mathlib4#4170 b31173ee05c911d61ad6a05bd2196835c932e0ec
 analysis.matrix: 'No'
 analysis.mean_inequalities: Yes mathlib4#4329 8f9fea08977f7e450770933ee6abb20733b47c92
-analysis.mean_inequalities_pow: No mathlib4#4337 8f9fea08977f7e450770933ee6abb20733b47c92
+analysis.mean_inequalities_pow: Yes mathlib4#4331 8f9fea08977f7e450770933ee6abb20733b47c92
 analysis.mellin_transform: 'No'
 analysis.normed.field.basic: Yes mathlib4#2792 f06058e64b7e8397234455038f3f8aec83aaba5a
 analysis.normed.field.infinite_sum: Yes mathlib4#2860 008205aa645b3f194c1da47025c5f110c8406eab
@@ -809,7 +809,7 @@ analysis.special_functions.polar_coord: 'No'
 analysis.special_functions.polynomials: Yes mathlib4#3478 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.special_functions.pow.asymptotics: Yes mathlib4#4174 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 analysis.special_functions.pow.complex: Yes mathlib4#4070 4fa54b337f7d52805480306db1b1439c741848c8
-analysis.special_functions.pow.continuity: 'No'
+analysis.special_functions.pow.continuity: Yes mathlib4#4336 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 analysis.special_functions.pow.deriv: 'No'
 analysis.special_functions.pow.nnreal: Yes mathlib4#4161 4fa54b337f7d52805480306db1b1439c741848c8
 analysis.special_functions.pow.real: Yes mathlib4#4085 4fa54b337f7d52805480306db1b1439c741848c8
@@ -844,7 +844,7 @@ category_theory.abelian.generator: Yes mathlib4#3924 f0c8bf9245297a541f468be517f
 category_theory.abelian.homology: Yes mathlib4#3882 956af7c76589f444f2e1313911bad16366ea476d
 category_theory.abelian.images: Yes mathlib4#2676 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
 category_theory.abelian.injective: 'No'
-category_theory.abelian.injective_resolution: No mathlib4#4284 f0c8bf9245297a541f468be517f1bde6195105e9
+category_theory.abelian.injective_resolution: Yes mathlib4#4059 f0c8bf9245297a541f468be517f1bde6195105e9
 category_theory.abelian.left_derived: 'No'
 category_theory.abelian.non_preadditive: Yes mathlib4#2752 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.abelian.opposite: Yes mathlib4#3595 a5ff45a1c92c278b03b52459a620cfd9c49ebc80

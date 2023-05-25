@@ -3861,14 +3861,9 @@ analysis.mean_inequalities:
     commit: 8f9fea08977f7e450770933ee6abb20733b47c92
     repo: leanprover-community/mathlib
 analysis.mean_inequalities_pow:
-  labels:
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/MeanInequalitiesPow.lean
-  mathlib4_pr: 4337
-  ported: false
+  mathlib4_pr: 4331
+  ported: true
   source:
     commit: 8f9fea08977f7e450770933ee6abb20733b47c92
     repo: leanprover-community/mathlib
@@ -4451,7 +4446,12 @@ analysis.special_functions.pow.complex:
     commit: 4fa54b337f7d52805480306db1b1439c741848c8
     repo: leanprover-community/mathlib
 analysis.special_functions.pow.continuity:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Pow/Continuity.lean
+  mathlib4_pr: 4336
+  ported: true
+  source:
+    commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
+    repo: leanprover-community/mathlib
 analysis.special_functions.pow.deriv:
   ported: false
 analysis.special_functions.pow.nnreal:
@@ -4606,12 +4606,9 @@ category_theory.abelian.images:
 category_theory.abelian.injective:
   ported: false
 category_theory.abelian.injective_resolution:
-  labels:
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Abelian/InjectiveResolution.lean
-  mathlib4_pr: 4284
-  ported: false
+  mathlib4_pr: 4059
+  ported: true
   source:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
@@ -14401,13 +14398,6 @@ order.filter.bases:
 order.filter.basic:
   mathlib4_file: Mathlib/Order/Filter/Basic.lean
   mathlib4_pr: 1750
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4330
   ported: true
   source:
     commit: e1a7bdeb4fd826b7e71d130d34988f0a2d26a177
@@ -17026,13 +17016,6 @@ topology.continuous_function.zero_at_infty:
 topology.continuous_on:
   mathlib4_file: Mathlib/Topology/ContinuousOn.lean
   mathlib4_pr: 1907
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4330
   ported: true
   source:
     commit: 55d771df074d0dd020139ee1cd4b95521422df9f
