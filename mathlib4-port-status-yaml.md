@@ -17267,8 +17267,8 @@ topology.homeomorph:
     repo: leanprover-community/mathlib
 topology.homotopy.H_spaces:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/Homotopy/HSpaces.lean
