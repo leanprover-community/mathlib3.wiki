@@ -11526,16 +11526,9 @@ group_theory.eckmann_hilton:
     commit: 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
     repo: leanprover-community/mathlib
 group_theory.exponent:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/GroupTheory/Exponent.lean
-  mathlib4_pr: 4321
-  ported: false
+  mathlib4_pr: 4313
+  ported: true
   source:
     commit: 52fa514ec337dd970d71d8de8d0fd68b455a1e54
     repo: leanprover-community/mathlib

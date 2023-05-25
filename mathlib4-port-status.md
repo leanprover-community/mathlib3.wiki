@@ -1932,7 +1932,7 @@ group_theory.coset: Yes mathlib4#1874 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 group_theory.divisible: Yes mathlib4#2149 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 group_theory.double_coset: Yes mathlib4#2076 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 group_theory.eckmann_hilton: Yes mathlib4#626 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
-group_theory.exponent: No mathlib4#4321 52fa514ec337dd970d71d8de8d0fd68b455a1e54
+group_theory.exponent: Yes mathlib4#4313 52fa514ec337dd970d71d8de8d0fd68b455a1e54
 group_theory.finite_abelian: 'No'
 group_theory.finiteness: Yes mathlib4#2187 dde670c9a3f503647fd5bfdf1037bad526d3397a
 group_theory.free_abelian_group: Yes mathlib4#2247 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
