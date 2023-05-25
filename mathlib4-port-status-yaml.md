@@ -11315,7 +11315,7 @@ field_theory.ratfunc:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  mathlib4_file: Mathlib/FieldTheory/Ratfunc.lean
+  mathlib4_file: Mathlib/FieldTheory/RatFunc.lean
   mathlib4_pr: 4293
   ported: false
   source:
