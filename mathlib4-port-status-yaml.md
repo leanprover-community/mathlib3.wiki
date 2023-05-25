@@ -3373,8 +3373,8 @@ analysis.complex.abs_max:
   ported: false
 analysis.complex.arg:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Complex/Arg.lean
@@ -11767,16 +11767,9 @@ group_theory.order_of_element:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
 group_theory.p_group:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/GroupTheory/PGroup.lean
-  mathlib4_pr: 4321
-  ported: false
+  mathlib4_pr: 4318
+  ported: true
   source:
     commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
     repo: leanprover-community/mathlib

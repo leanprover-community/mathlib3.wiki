@@ -1964,7 +1964,7 @@ group_theory.nielsen_schreier: Yes mathlib4#3981 1bda4fc53de6ade5ab9da36f2192e24
 group_theory.nilpotent: 'No'
 group_theory.noncomm_pi_coprod: Yes mathlib4#2449 6f9f36364eae3f42368b04858fd66d6d9ae730d8
 group_theory.order_of_element: Yes mathlib4#2279 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
-group_theory.p_group: No mathlib4#4321 f694c7dead66f5d4c80f446c796a5aad14707f0e
+group_theory.p_group: Yes mathlib4#4318 f694c7dead66f5d4c80f446c796a5aad14707f0e
 group_theory.perm.basic: Yes mathlib4#1105 b86832321b586c6ac23ef8cdef6a7a27e42b13bd
 group_theory.perm.cycle.basic: Yes mathlib4#2528 e8638a0fcaf73e4500469f368ef9494e495099b3
 group_theory.perm.cycle.concrete: Yes mathlib4#3472 00638177efd1b2534fc5269363ebf42a7871df9a
