@@ -404,8 +404,8 @@ algebra.category.Module.change_of_rings:
     repo: leanprover-community/mathlib
 algebra.category.Module.colimits:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Colimits.lean
@@ -4329,10 +4329,10 @@ analysis.normed_space.weak_dual:
     repo: leanprover-community/mathlib
 analysis.p_series:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/PSeries.lean
   mathlib4_pr: 4182
   ported: false
