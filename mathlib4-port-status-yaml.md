@@ -4341,7 +4341,17 @@ analysis.normed_space.units:
     commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
     repo: leanprover-community/mathlib
 analysis.normed_space.weak_dual:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/NormedSpace/WeakDual.lean
+  mathlib4_pr: 4351
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.p_series:
   labels:
   - color: cc317c
@@ -11525,8 +11535,8 @@ group_theory.commuting_probability:
     repo: leanprover-community/mathlib
 group_theory.complement:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/GroupTheory/Complement.lean
