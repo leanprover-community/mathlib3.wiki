@@ -3692,14 +3692,9 @@ analysis.convex.slope:
     commit: a8b2226cfb0a79f5986492053fc49b1a0c6aeffb
     repo: leanprover-community/mathlib
 analysis.convex.specific_functions.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Convex/SpecificFunctions/Basic.lean
   mathlib4_pr: 4142
-  ported: false
+  ported: true
   source:
     commit: 8f9fea08977f7e450770933ee6abb20733b47c92
     repo: leanprover-community/mathlib
@@ -3888,7 +3883,19 @@ analysis.locally_convex.with_seminorms:
 analysis.matrix:
   ported: false
 analysis.mean_inequalities:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/MeanInequalities.lean
+  mathlib4_pr: 4329
   ported: false
+  source:
+    commit: 8f9fea08977f7e450770933ee6abb20733b47c92
+    repo: leanprover-community/mathlib
 analysis.mean_inequalities_pow:
   ported: false
 analysis.mellin_transform:
@@ -4344,14 +4351,9 @@ analysis.normed_space.star.mul:
     commit: b2ff9a3d7a15fd5b0f060b135421d6a89a999c2f
     repo: leanprover-community/mathlib
 analysis.normed_space.star.multiplier:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/Star/Multiplier.lean
   mathlib4_pr: 4312
-  ported: false
+  ported: true
   source:
     commit: ba5ff5ad5d120fb0ef094ad2994967e9bfaf5112
     repo: leanprover-community/mathlib
@@ -13873,18 +13875,9 @@ model_theory.types:
     commit: 98bd247d933fb581ff37244a5998bd33d81dd46d
     repo: leanprover-community/mathlib
 model_theory.ultraproducts:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/ModelTheory/Ultraproducts.lean
-  mathlib4_pr: 3991
-  ported: false
+  mathlib4_pr: 3976
+  ported: true
   source:
     commit: f1ae620609496a37534c2ab3640b641d5be8b6f0
     repo: leanprover-community/mathlib
@@ -17300,14 +17293,9 @@ topology.instances.add_circle:
     commit: 213b0cff7bc5ab6696ee07cceec80829ce42efec
     repo: leanprover-community/mathlib
 topology.instances.complex:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Instances/Complex.lean
   mathlib4_pr: 4314
-  ported: false
+  ported: true
   source:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib

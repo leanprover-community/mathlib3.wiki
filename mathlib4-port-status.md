@@ -652,7 +652,7 @@ analysis.convex.segment: Yes mathlib4#2869 c5773405394e073885e2a144c9ca14637e8eb
 analysis.convex.side: Yes mathlib4#4250 a63928c34ec358b5edcda2bf7513c50052a5230f
 analysis.convex.simplicial_complex.basic: Yes mathlib4#3643 70fd9563a21e7b963887c9360bd29b2393e6225a
 analysis.convex.slope: Yes mathlib4#3374 a8b2226cfb0a79f5986492053fc49b1a0c6aeffb
-analysis.convex.specific_functions.basic: No mathlib4#4142 8f9fea08977f7e450770933ee6abb20733b47c92
+analysis.convex.specific_functions.basic: Yes mathlib4#4142 8f9fea08977f7e450770933ee6abb20733b47c92
 analysis.convex.specific_functions.deriv: 'No'
 analysis.convex.star: Yes mathlib4#3050 9003f28797c0664a49e4179487267c494477d853
 analysis.convex.stone_separation: Yes mathlib4#3686 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
@@ -695,7 +695,7 @@ analysis.locally_convex.strong_topology: Yes mathlib4#4193 47b12e7f2502f14001f89
 analysis.locally_convex.weak_dual: Yes mathlib4#4307 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.locally_convex.with_seminorms: Yes mathlib4#4170 b31173ee05c911d61ad6a05bd2196835c932e0ec
 analysis.matrix: 'No'
-analysis.mean_inequalities: 'No'
+analysis.mean_inequalities: No mathlib4#4329 8f9fea08977f7e450770933ee6abb20733b47c92
 analysis.mean_inequalities_pow: 'No'
 analysis.mellin_transform: 'No'
 analysis.normed.field.basic: Yes mathlib4#2792 f06058e64b7e8397234455038f3f8aec83aaba5a
@@ -770,7 +770,7 @@ analysis.normed_space.star.exponential: 'No'
 analysis.normed_space.star.gelfand_duality: 'No'
 analysis.normed_space.star.matrix: 'No'
 analysis.normed_space.star.mul: Yes mathlib4#4147 b2ff9a3d7a15fd5b0f060b135421d6a89a999c2f
-analysis.normed_space.star.multiplier: No mathlib4#4312 ba5ff5ad5d120fb0ef094ad2994967e9bfaf5112
+analysis.normed_space.star.multiplier: Yes mathlib4#4312 ba5ff5ad5d120fb0ef094ad2994967e9bfaf5112
 analysis.normed_space.star.spectrum: 'No'
 analysis.normed_space.triv_sq_zero_ext: 'No Please wait for mathlib3#19049
 
@@ -2332,7 +2332,7 @@ model_theory.skolem: Yes mathlib4#3951 3d7987cda72abc473c7cdbbb075170e9ac620042
 model_theory.substructures: Yes mathlib4#3913 0602c59878ff3d5f71dea69c2d32ccf2e93e5398
 model_theory.syntax: Yes mathlib4#3195 d565b3df44619c1498326936be16f1a935df0728
 model_theory.types: No mathlib4#3991 98bd247d933fb581ff37244a5998bd33d81dd46d
-model_theory.ultraproducts: No mathlib4#3991 f1ae620609496a37534c2ab3640b641d5be8b6f0
+model_theory.ultraproducts: Yes mathlib4#3976 f1ae620609496a37534c2ab3640b641d5be8b6f0
 number_theory.ADE_inequality: Yes mathlib4#2155 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 number_theory.arithmetic_function: 'No'
 number_theory.basic: Yes mathlib4#2773 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
@@ -2943,7 +2943,7 @@ topology.homotopy.path: Yes mathlib4#3186 bb9d1c5085e0b7ea619806a68c5021927cecb2
 topology.homotopy.product: No mathlib4#3961 6a51706df6baee825ace37c94dc9f75b64d7f035
 topology.inseparable: Yes mathlib4#1908 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.instances.add_circle: Yes mathlib4#3984 213b0cff7bc5ab6696ee07cceec80829ce42efec
-topology.instances.complex: No mathlib4#4314 f0c8bf9245297a541f468be517f1bde6195105e9
+topology.instances.complex: Yes mathlib4#4314 f0c8bf9245297a541f468be517f1bde6195105e9
 topology.instances.discrete: 'No'
 topology.instances.ennreal: Yes mathlib4#2734 ec4b2eeb50364487f80421c0b4c41328a611f30d
 topology.instances.ereal: Yes mathlib4#2796 f2ce6086713c78a7f880485f7917ea547a215982
