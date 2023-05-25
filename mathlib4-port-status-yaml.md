@@ -4477,10 +4477,10 @@ analysis.special_functions.pow.complex:
     repo: leanprover-community/mathlib
 analysis.special_functions.pow.continuity:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Pow/Continuity.lean
   mathlib4_pr: 4336
   ported: false
@@ -15553,7 +15553,17 @@ ring_theory.is_tensor_product:
     commit: c4926d76bb9c5a4a62ed2f03d998081786132105
     repo: leanprover-community/mathlib
 ring_theory.jacobson:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Jacobson.lean
+  mathlib4_pr: 4338
   ported: false
+  source:
+    commit: a7c017d750512a352b623b1824d75da5998457d0
+    repo: leanprover-community/mathlib
 ring_theory.jacobson_ideal:
   mathlib4_file: Mathlib/RingTheory/JacobsonIdeal.lean
   mathlib4_pr: 4061
