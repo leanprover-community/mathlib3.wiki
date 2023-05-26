@@ -678,7 +678,7 @@ analysis.inner_product_space.gram_schmidt_ortho: 'No'
 analysis.inner_product_space.l2_space: 'No'
 analysis.inner_product_space.lax_milgram: 'No'
 analysis.inner_product_space.orientation: 'No'
-analysis.inner_product_space.orthogonal: No mathlib4#4363 f0c8bf9245297a541f468be517f1bde6195105e9
+analysis.inner_product_space.orthogonal: 'No'
 analysis.inner_product_space.pi_L2: 'No'
 analysis.inner_product_space.positive: 'No'
 analysis.inner_product_space.projection: 'No'
@@ -2233,8 +2233,8 @@ measure_theory.function.l1_space: 'No Please wait for mathlib3#19073, which depe
   '
 measure_theory.function.l2_space: 'No'
 measure_theory.function.locally_integrable: 'No'
-measure_theory.function.lp_order: 'No'
-measure_theory.function.lp_space: 'No mathlib4#4341 8f9fea08977f7e450770933ee6abb20733b47c92
+measure_theory.function.lp_order: No mathlib4#4374 5dc275ec639221ca4d5f56938eb966f6ad9bc89f
+measure_theory.function.lp_space: 'No mathlib4#4374 8f9fea08977f7e450770933ee6abb20733b47c92
   Please wait for mathlib3#19083
 
   '

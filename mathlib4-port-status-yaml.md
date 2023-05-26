@@ -3797,17 +3797,7 @@ analysis.inner_product_space.lax_milgram:
 analysis.inner_product_space.orientation:
   ported: false
 analysis.inner_product_space.orthogonal:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Analysis/InnerProductSpace/Orthogonal.lean
-  mathlib4_pr: 4363
   ported: false
-  source:
-    commit: f0c8bf9245297a541f468be517f1bde6195105e9
-    repo: leanprover-community/mathlib
 analysis.inner_product_space.pi_L2:
   ported: false
 analysis.inner_product_space.positive:
@@ -13426,7 +13416,21 @@ measure_theory.function.l2_space:
 measure_theory.function.locally_integrable:
   ported: false
 measure_theory.function.lp_order:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/MeasureTheory/Function/LpOrder.lean
+  mathlib4_pr: 4374
   ported: false
+  source:
+    commit: 5dc275ec639221ca4d5f56938eb966f6ad9bc89f
+    repo: leanprover-community/mathlib
 measure_theory.function.lp_space:
   comment:
     message: 'Please wait for mathlib3#19083
@@ -13442,7 +13446,7 @@ measure_theory.function.lp_space:
   - color: E96E5B
     name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/LpSpace.lean
-  mathlib4_pr: 4341
+  mathlib4_pr: 4374
   ported: false
   source:
     commit: 8f9fea08977f7e450770933ee6abb20733b47c92
