@@ -2810,7 +2810,15 @@ algebraic_geometry.prime_spectrum.maximal:
     commit: 052f6013363326d50cb99c6939814a4b8eb7b301
     repo: leanprover-community/mathlib
 algebraic_geometry.prime_spectrum.noetherian:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/AlgebraicGeometry/PrimeSpectrum/Noetherian.lean
+  mathlib4_pr: 4364
   ported: false
+  source:
+    commit: 052f6013363326d50cb99c6939814a4b8eb7b301
+    repo: leanprover-community/mathlib
 algebraic_geometry.projective_spectrum.scheme:
   ported: false
 algebraic_geometry.projective_spectrum.structure_sheaf:
