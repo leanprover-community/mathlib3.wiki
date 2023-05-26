@@ -3825,8 +3825,6 @@ analysis.inner_product_space.projection:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/Projection.lean
   mathlib4_pr: 4393
   ported: false
@@ -14208,7 +14206,17 @@ number_theory.padics.padic_val:
     commit: 60fa54e778c9e85d930efae172435f42fb0d71f7
     repo: leanprover-community/mathlib
 number_theory.padics.ring_homs:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/NumberTheory/Padics/RingHoms.lean
+  mathlib4_pr: 4395
   ported: false
+  source:
+    commit: 565eb991e264d0db702722b4bde52ee5173c9950
+    repo: leanprover-community/mathlib
 number_theory.pell:
   ported: false
 number_theory.pell_matiyasevic:
@@ -15244,8 +15252,8 @@ probability.probability_mass_function.basic:
     repo: leanprover-community/mathlib
 probability.probability_mass_function.constructions:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Probability/ProbabilityMassFunction/Constructions.lean
