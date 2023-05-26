@@ -561,7 +561,7 @@ analysis.box_integral.partition.tagged: Yes mathlib4#3669 6ca1a09bc9aa75824bf973
 analysis.calculus.affine_map: 'No'
 analysis.calculus.bump_function_findim: 'No'
 analysis.calculus.bump_function_inner: 'No'
-analysis.calculus.conformal.inner_product: 'No'
+analysis.calculus.conformal.inner_product: No mathlib4#4389 46b633fd842bef9469441c0209906f6dddd2b4f5
 analysis.calculus.conformal.normed_space: Yes mathlib4#4343 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.cont_diff: 'No'
 analysis.calculus.cont_diff_def: No mathlib4#4256 e3fb84046afd187b710170887195d50bada934ee

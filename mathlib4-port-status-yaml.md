@@ -3225,7 +3225,19 @@ analysis.calculus.bump_function_findim:
 analysis.calculus.bump_function_inner:
   ported: false
 analysis.calculus.conformal.inner_product:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/Calculus/Conformal/InnerProduct.lean
+  mathlib4_pr: 4389
   ported: false
+  source:
+    commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
+    repo: leanprover-community/mathlib
 analysis.calculus.conformal.normed_space:
   mathlib4_file: Mathlib/Analysis/Calculus/Conformal/NormedSpace.lean
   mathlib4_pr: 4343
@@ -17972,10 +17984,10 @@ topology.sheaves.sheaf_condition.opens_le_cover:
     repo: leanprover-community/mathlib
 topology.sheaves.sheaf_condition.pairwise_intersections:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Sheaves/SheafCondition/PairwiseIntersections.lean
   mathlib4_pr: 4384
   ported: false
