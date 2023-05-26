@@ -286,7 +286,19 @@ algebra.category.Group.Z_Module_equivalence:
     commit: bf1b813e20e108e8868341ca94bb3404a2506ae5
     repo: leanprover-community/mathlib
 algebra.category.Group.abelian:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Algebra/Category/GroupCat/Abelian.lean
+  mathlib4_pr: 4380
   ported: false
+  source:
+    commit: f7baecbb54bd0f24f228576f97b1752fc3c9b318
+    repo: leanprover-community/mathlib
 algebra.category.Group.adjunctions:
   ported: false
 algebra.category.Group.basic:
@@ -3773,8 +3785,6 @@ analysis.inner_product_space.conformal_linear_map:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/ConformalLinearMap.lean
   mathlib4_pr: 4378
   ported: false
@@ -3811,17 +3821,7 @@ analysis.inner_product_space.rayleigh:
 analysis.inner_product_space.spectrum:
   ported: false
 analysis.inner_product_space.symmetric:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Analysis/InnerProductSpace/Symmetric.lean
-  mathlib4_pr: 4367
   ported: false
-  source:
-    commit: 3f655f5297b030a87d641ad4e825af8d9679eb0b
-    repo: leanprover-community/mathlib
 analysis.inner_product_space.two_dim:
   ported: false
 analysis.locally_convex.abs_convex:
@@ -13502,8 +13502,6 @@ measure_theory.function.special_functions.inner:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/SpecialFunctions/Inner.lean
   mathlib4_pr: 4377
   ported: false

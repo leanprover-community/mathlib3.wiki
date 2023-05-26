@@ -81,7 +81,7 @@ algebra.category.Algebra.basic: 'No'
 algebra.category.Algebra.limits: 'No'
 algebra.category.BoolRing: 'No'
 algebra.category.Group.Z_Module_equivalence: Yes mathlib4#3732 bf1b813e20e108e8868341ca94bb3404a2506ae5
-algebra.category.Group.abelian: 'No'
+algebra.category.Group.abelian: No mathlib4#4380 f7baecbb54bd0f24f228576f97b1752fc3c9b318
 algebra.category.Group.adjunctions: 'No'
 algebra.category.Group.basic: Yes mathlib4#3036 524793de15bc4c52ee32d254e7d7867c7176b3af
 algebra.category.Group.biproducts: 'No'
@@ -684,7 +684,7 @@ analysis.inner_product_space.positive: 'No'
 analysis.inner_product_space.projection: 'No'
 analysis.inner_product_space.rayleigh: 'No'
 analysis.inner_product_space.spectrum: 'No'
-analysis.inner_product_space.symmetric: No mathlib4#4367 3f655f5297b030a87d641ad4e825af8d9679eb0b
+analysis.inner_product_space.symmetric: 'No'
 analysis.inner_product_space.two_dim: 'No'
 analysis.locally_convex.abs_convex: Yes mathlib4#4320 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.locally_convex.balanced_core_hull: Yes mathlib4#3415 f2ce6086713c78a7f880485f7917ea547a215982
