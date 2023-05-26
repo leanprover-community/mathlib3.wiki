@@ -13973,8 +13973,8 @@ number_theory.ADE_inequality:
     repo: leanprover-community/mathlib
 number_theory.arithmetic_function:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/NumberTheory/ArithmeticFunction.lean
@@ -17946,8 +17946,6 @@ topology.sheaves.functors:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/Sheaves/Functors.lean
   mathlib4_pr: 4392
   ported: false
