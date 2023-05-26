@@ -13498,8 +13498,6 @@ measure_theory.function.strongly_measurable.inner:
     name: mathlib-port
   - color: acff3f
     name: easy
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/StronglyMeasurable/Inner.lean
   mathlib4_pr: 4371
   ported: false
