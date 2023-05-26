@@ -11530,6 +11530,8 @@ geometry.euclidean.basic:
     name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Geometry/Euclidean/Basic.lean
   mathlib4_pr: 4406
   ported: false
