@@ -684,7 +684,7 @@ analysis.inner_product_space.positive: 'No'
 analysis.inner_product_space.projection: 'No'
 analysis.inner_product_space.rayleigh: 'No'
 analysis.inner_product_space.spectrum: 'No'
-analysis.inner_product_space.symmetric: 'No'
+analysis.inner_product_space.symmetric: Yes mathlib4#4367 3f655f5297b030a87d641ad4e825af8d9679eb0b
 analysis.inner_product_space.two_dim: 'No'
 analysis.locally_convex.abs_convex: Yes mathlib4#4320 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.locally_convex.balanced_core_hull: Yes mathlib4#3415 f2ce6086713c78a7f880485f7917ea547a215982
