@@ -401,6 +401,8 @@ algebra.category.Module.change_of_rings:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/ChangeOfRings.lean
   mathlib4_pr: 4300
   ported: false
@@ -413,6 +415,8 @@ algebra.category.Module.colimits:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Colimits.lean
   mathlib4_pr: 4282
   ported: false
@@ -17972,8 +17976,12 @@ topology.sheaves.sheaf_condition.opens_le_cover:
     repo: leanprover-community/mathlib
 topology.sheaves.sheaf_condition.pairwise_intersections:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/Sheaves/SheafCondition/PairwiseIntersections.lean
   mathlib4_pr: 4384
   ported: false
