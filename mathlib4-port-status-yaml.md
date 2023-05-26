@@ -1066,6 +1066,15 @@ algebra.group.inj_surj:
 algebra.group.opposite:
   mathlib4_file: Mathlib/Algebra/Group/Opposite.lean
   mathlib4_pr: 912
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 4398
   ported: true
   source:
     commit: 76de8ae01554c3b37d66544866659ff174e66e1f
@@ -13558,6 +13567,15 @@ measure_theory.function.special_functions.is_R_or_C:
 measure_theory.function.strongly_measurable.basic:
   mathlib4_file: Mathlib/MeasureTheory/Function/StronglyMeasurable/Basic.lean
   mathlib4_pr: 4226
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 4399
   ported: true
   source:
     commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
