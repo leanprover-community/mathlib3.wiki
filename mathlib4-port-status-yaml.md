@@ -4658,6 +4658,13 @@ category_theory.abelian.exact:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 category_theory.abelian.ext:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: bfd4f2
+    name: delegated
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Ext.lean
   mathlib4_pr: 4401
   ported: false
@@ -4723,6 +4730,13 @@ category_theory.abelian.opposite:
     commit: a5ff45a1c92c278b03b52459a620cfd9c49ebc80
     repo: leanprover-community/mathlib
 category_theory.abelian.projective:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: bfd4f2
+    name: delegated
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Projective.lean
   mathlib4_pr: 4401
   ported: false
