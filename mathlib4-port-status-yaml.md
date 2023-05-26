@@ -530,10 +530,10 @@ algebra.category.Ring.colimits:
     repo: leanprover-community/mathlib
 algebra.category.Ring.constructions:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/Ring/Constructions.lean
   mathlib4_pr: 4366
   ported: false
@@ -1742,10 +1742,10 @@ algebra.module.submodule.pointwise:
     repo: leanprover-community/mathlib
 algebra.module.torsion:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Module/Torsion.lean
   mathlib4_pr: 4365
   ported: false
@@ -2836,10 +2836,10 @@ algebraic_geometry.prime_spectrum.maximal:
     repo: leanprover-community/mathlib
 algebraic_geometry.prime_spectrum.noetherian:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicGeometry/PrimeSpectrum/Noetherian.lean
   mathlib4_pr: 4364
   ported: false
@@ -13490,10 +13490,10 @@ measure_theory.function.strongly_measurable.basic:
     repo: leanprover-community/mathlib
 measure_theory.function.strongly_measurable.inner:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   - color: acff3f
     name: easy
   mathlib4_file: Mathlib/MeasureTheory/Function/StronglyMeasurable/Inner.lean
