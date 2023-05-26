@@ -4597,6 +4597,8 @@ analysis.specific_limits.basic:
     repo: leanprover-community/mathlib
 analysis.specific_limits.floor_pow:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: e899cd
     name: WIP
   - color: 006B75
