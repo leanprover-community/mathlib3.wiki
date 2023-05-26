@@ -286,14 +286,9 @@ algebra.category.Group.Z_Module_equivalence:
     commit: bf1b813e20e108e8868341ca94bb3404a2506ae5
     repo: leanprover-community/mathlib
 algebra.category.Group.abelian:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/GroupCat/Abelian.lean
   mathlib4_pr: 4380
-  ported: false
+  ported: true
   source:
     commit: f7baecbb54bd0f24f228576f97b1752fc3c9b318
     repo: leanprover-community/mathlib
@@ -399,8 +394,6 @@ algebra.category.Module.biproducts:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Biproducts.lean
   mathlib4_pr: 4386
   ported: false
@@ -441,14 +434,9 @@ algebra.category.Module.epi_mono:
 algebra.category.Module.filtered_colimits:
   ported: false
 algebra.category.Module.images:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Images.lean
   mathlib4_pr: 4385
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
@@ -3798,14 +3786,9 @@ analysis.inner_product_space.basic:
 analysis.inner_product_space.calculus:
   ported: false
 analysis.inner_product_space.conformal_linear_map:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/ConformalLinearMap.lean
   mathlib4_pr: 4378
-  ported: false
+  ported: true
   source:
     commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
     repo: leanprover-community/mathlib
@@ -13527,14 +13510,9 @@ measure_theory.function.special_functions.basic:
     commit: 83a66c8775fa14ee5180c85cab98e970956401ad
     repo: leanprover-community/mathlib
 measure_theory.function.special_functions.inner:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Function/SpecialFunctions/Inner.lean
   mathlib4_pr: 4377
-  ported: false
+  ported: true
   source:
     commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
     repo: leanprover-community/mathlib
@@ -17676,14 +17654,9 @@ topology.metric_space.hausdorff_distance:
     commit: bc91ed7093bf098d253401e69df601fc33dde156
     repo: leanprover-community/mathlib
 topology.metric_space.holder:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/MetricSpace/Holder.lean
   mathlib4_pr: 4381
-  ported: false
+  ported: true
   source:
     commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
     repo: leanprover-community/mathlib
