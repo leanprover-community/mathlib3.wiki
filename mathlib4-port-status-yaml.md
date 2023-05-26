@@ -520,8 +520,12 @@ algebra.category.Ring.colimits:
     repo: leanprover-community/mathlib
 algebra.category.Ring.constructions:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/Category/Ring/Constructions.lean
   mathlib4_pr: 4366
   ported: false
