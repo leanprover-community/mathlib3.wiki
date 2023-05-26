@@ -3804,8 +3804,6 @@ analysis.inner_product_space.symmetric:
     name: mathlib-port
   - color: 06e039
     name: ready-to-merge
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/Symmetric.lean
   mathlib4_pr: 4367
   ported: false
@@ -4674,6 +4672,8 @@ category_theory.abelian.opposite:
     repo: leanprover-community/mathlib
 category_theory.abelian.projective:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: e899cd
     name: WIP
   - color: 006B75
@@ -11424,8 +11424,6 @@ geometry.euclidean.angle.unoriented.basic:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Geometry/Euclidean/Angle/Unoriented/Basic.lean
   mathlib4_pr: 4376
   ported: false
