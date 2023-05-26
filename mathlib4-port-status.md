@@ -105,7 +105,7 @@ algebra.category.Module.change_of_rings: No mathlib4#4300 56b71f0b55c03f70332b86
 algebra.category.Module.colimits: No mathlib4#4282 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Module.epi_mono: Yes mathlib4#3413 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Module.filtered_colimits: 'No'
-algebra.category.Module.images: 'No'
+algebra.category.Module.images: No mathlib4#4385 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Module.kernels: Yes mathlib4#3916 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Module.limits: Yes mathlib4#4297 c43486ecf2a5a17479a32ce09e4818924145e90e
 algebra.category.Module.monoidal.basic: No mathlib4#4368 74403a3b2551b0970855e14ef5e8fd0d6af1bfc2
@@ -1902,7 +1902,7 @@ geometry.manifold.algebra.structures: 'No'
 geometry.manifold.bump_function: 'No'
 geometry.manifold.charted_space: Yes mathlib4#2365 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 geometry.manifold.complex: 'No'
-geometry.manifold.conformal_groupoid: No mathlib4#4372 d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
+geometry.manifold.conformal_groupoid: Yes mathlib4#4372 d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
 geometry.manifold.cont_mdiff: 'No'
 geometry.manifold.cont_mdiff_map: 'No'
 geometry.manifold.cont_mdiff_mfderiv: 'No'

@@ -429,7 +429,19 @@ algebra.category.Module.epi_mono:
 algebra.category.Module.filtered_colimits:
   ported: false
 algebra.category.Module.images:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Images.lean
+  mathlib4_pr: 4385
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 algebra.category.Module.kernels:
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Kernels.lean
   mathlib4_pr: 3916
@@ -11499,14 +11511,9 @@ geometry.manifold.charted_space:
 geometry.manifold.complex:
   ported: false
 geometry.manifold.conformal_groupoid:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Geometry/Manifold/ConformalGroupoid.lean
   mathlib4_pr: 4372
-  ported: false
+  ported: true
   source:
     commit: d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
     repo: leanprover-community/mathlib
@@ -13444,8 +13451,6 @@ measure_theory.function.l1_space:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/L1Space.lean
   mathlib4_pr: 4383
   ported: false
@@ -13464,8 +13469,6 @@ measure_theory.function.lp_order:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/LpOrder.lean
   mathlib4_pr: 4383
   ported: false
@@ -13484,8 +13487,6 @@ measure_theory.function.lp_space:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/LpSpace.lean
   mathlib4_pr: 4383
   ported: false
