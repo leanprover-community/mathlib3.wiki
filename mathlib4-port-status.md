@@ -2007,7 +2007,7 @@ group_theory.subsemigroup.center: Yes mathlib4#1278 a437a2499163d85d670479f69f62
 group_theory.subsemigroup.centralizer: Yes mathlib4#1286 ffc3730d545623aedf5d5bd46a3153cbf41f6c2c
 group_theory.subsemigroup.membership: Yes mathlib4#1318 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
 group_theory.subsemigroup.operations: Yes mathlib4#1235 207cfac9fcd06138865b5d04f7091e46d9320432
-group_theory.sylow: 'No'
+group_theory.sylow: No mathlib4#4387 c55911f6166b348e1c72b08c8664e3af5f1ce334
 group_theory.torsion: Yes mathlib4#4321 1f4705ccdfe1e557fc54a0ce081a05e33d2e6240
 group_theory.transfer: 'No'
 information_theory.hamming: Yes mathlib4#2891 17ef379e997badd73e5eabb4d38f11919ab3c4b3

@@ -390,10 +390,10 @@ algebra.category.Module.basic:
     repo: leanprover-community/mathlib
 algebra.category.Module.biproducts:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Biproducts.lean
   mathlib4_pr: 4386
   ported: false
@@ -12132,7 +12132,17 @@ group_theory.subsemigroup.operations:
     commit: 207cfac9fcd06138865b5d04f7091e46d9320432
     repo: leanprover-community/mathlib
 group_theory.sylow:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/GroupTheory/Sylow.lean
+  mathlib4_pr: 4387
   ported: false
+  source:
+    commit: c55911f6166b348e1c72b08c8664e3af5f1ce334
+    repo: leanprover-community/mathlib
 group_theory.torsion:
   mathlib4_file: Mathlib/GroupTheory/Torsion.lean
   mathlib4_pr: 4321
