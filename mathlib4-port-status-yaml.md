@@ -11437,6 +11437,8 @@ geometry.euclidean.angle.unoriented.basic:
     name: mathlib-port
   - color: 06e039
     name: ready-to-merge
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Geometry/Euclidean/Angle/Unoriented/Basic.lean
   mathlib4_pr: 4376
   ported: false
@@ -11452,14 +11454,9 @@ geometry.euclidean.basic:
 geometry.euclidean.circumcenter:
   ported: false
 geometry.euclidean.inversion:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Geometry/Euclidean/Inversion.lean
   mathlib4_pr: 4375
-  ported: false
+  ported: true
   source:
     commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
     repo: leanprover-community/mathlib
