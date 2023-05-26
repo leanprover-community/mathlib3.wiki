@@ -436,6 +436,8 @@ algebra.category.Module.limits:
     repo: leanprover-community/mathlib
 algebra.category.Module.monoidal.basic:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Monoidal/Basic.lean
