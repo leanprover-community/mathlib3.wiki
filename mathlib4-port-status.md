@@ -2738,7 +2738,7 @@ ring_theory.ring_hom.finite: 'No'
 ring_theory.ring_hom.finite_type: 'No'
 ring_theory.ring_hom.integral: 'No'
 ring_theory.ring_hom.surjective: 'No'
-ring_theory.ring_hom_properties: 'No'
+ring_theory.ring_hom_properties: No mathlib4#4404 a7c017d750512a352b623b1824d75da5998457d0
 ring_theory.ring_invo: Yes mathlib4#1276 ec2dfcae3677bcdc0d8e906831b1d251dfcbc0f1
 ring_theory.roots_of_unity: 'No'
 ring_theory.simple_module: Yes mathlib4#3267 cce7f68a7eaadadf74c82bbac20721cdc03a1cc1

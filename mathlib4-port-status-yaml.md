@@ -16180,7 +16180,17 @@ ring_theory.ring_hom.integral:
 ring_theory.ring_hom.surjective:
   ported: false
 ring_theory.ring_hom_properties:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/RingHomProperties.lean
+  mathlib4_pr: 4404
   ported: false
+  source:
+    commit: a7c017d750512a352b623b1824d75da5998457d0
+    repo: leanprover-community/mathlib
 ring_theory.ring_invo:
   mathlib4_file: Mathlib/RingTheory/RingInvo.lean
   mathlib4_pr: 1276
