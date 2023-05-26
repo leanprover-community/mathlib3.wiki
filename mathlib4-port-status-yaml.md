@@ -529,14 +529,9 @@ algebra.category.Ring.colimits:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 algebra.category.Ring.constructions:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/Ring/Constructions.lean
   mathlib4_pr: 4366
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
@@ -1741,14 +1736,9 @@ algebra.module.submodule.pointwise:
     commit: 48085f140e684306f9e7da907cd5932056d1aded
     repo: leanprover-community/mathlib
 algebra.module.torsion:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Module/Torsion.lean
   mathlib4_pr: 4365
-  ported: false
+  ported: true
   source:
     commit: cdc34484a07418af43daf8198beaf5c00324bca8
     repo: leanprover-community/mathlib
@@ -2835,14 +2825,9 @@ algebraic_geometry.prime_spectrum.maximal:
     commit: 052f6013363326d50cb99c6939814a4b8eb7b301
     repo: leanprover-community/mathlib
 algebraic_geometry.prime_spectrum.noetherian:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicGeometry/PrimeSpectrum/Noetherian.lean
   mathlib4_pr: 4364
-  ported: false
+  ported: true
   source:
     commit: 052f6013363326d50cb99c6939814a4b8eb7b301
     repo: leanprover-community/mathlib
@@ -3819,6 +3804,8 @@ analysis.inner_product_space.symmetric:
     name: mathlib-port
   - color: 06e039
     name: ready-to-merge
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/Symmetric.lean
   mathlib4_pr: 4367
   ported: false
@@ -11459,8 +11446,6 @@ geometry.euclidean.inversion:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Geometry/Euclidean/Inversion.lean
   mathlib4_pr: 4375
   ported: false
@@ -13518,16 +13503,9 @@ measure_theory.function.strongly_measurable.basic:
     commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
     repo: leanprover-community/mathlib
 measure_theory.function.strongly_measurable.inner:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  - color: acff3f
-    name: easy
   mathlib4_file: Mathlib/MeasureTheory/Function/StronglyMeasurable/Inner.lean
   mathlib4_pr: 4371
-  ported: false
+  ported: true
   source:
     commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
     repo: leanprover-community/mathlib
@@ -15636,14 +15614,9 @@ ring_theory.integral_closure:
     commit: 641b6a82006416ec431b2987b354af9311fed4f2
     repo: leanprover-community/mathlib
 ring_theory.integral_domain:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/IntegralDomain.lean
   mathlib4_pr: 4362
-  ported: false
+  ported: true
   source:
     commit: 6e70e0d419bf686784937d64ed4bfde866ff229e
     repo: leanprover-community/mathlib

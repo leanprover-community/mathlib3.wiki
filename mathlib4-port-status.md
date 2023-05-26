@@ -124,7 +124,7 @@ algebra.category.Mon.limits: Yes mathlib4#3073 c43486ecf2a5a17479a32ce09e4818924
 algebra.category.Ring.adjunctions: 'No'
 algebra.category.Ring.basic: Yes mathlib4#3901 34b2a989ad80bce3a5de749d935a4f23726e26e9
 algebra.category.Ring.colimits: Yes mathlib4#4164 70fd9563a21e7b963887c9360bd29b2393e6225a
-algebra.category.Ring.constructions: No mathlib4#4366 70fd9563a21e7b963887c9360bd29b2393e6225a
+algebra.category.Ring.constructions: Yes mathlib4#4366 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Ring.filtered_colimits: Yes mathlib4#4305 c43486ecf2a5a17479a32ce09e4818924145e90e
 algebra.category.Ring.instances: Yes mathlib4#4185 a7c017d750512a352b623b1824d75da5998457d0
 algebra.category.Ring.limits: Yes mathlib4#4235 c43486ecf2a5a17479a32ce09e4818924145e90e
@@ -318,7 +318,7 @@ algebra.module.submodule.basic: Yes mathlib4#1888 8130e5155d637db35907c272de9aec
 algebra.module.submodule.bilinear: Yes mathlib4#2531 6010cf523816335f7bae7f8584cb2edaace73940
 algebra.module.submodule.lattice: Yes mathlib4#1898 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.module.submodule.pointwise: Yes mathlib4#2285 48085f140e684306f9e7da907cd5932056d1aded
-algebra.module.torsion: No mathlib4#4365 cdc34484a07418af43daf8198beaf5c00324bca8
+algebra.module.torsion: Yes mathlib4#4365 cdc34484a07418af43daf8198beaf5c00324bca8
 algebra.module.ulift: Yes mathlib4#1880 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.monoid_algebra.basic: Yes mathlib4#2589 949dc57e616a621462062668c9f39e4e17b64b69
 algebra.monoid_algebra.degree: Yes mathlib4#2918 f694c7dead66f5d4c80f446c796a5aad14707f0e
@@ -488,7 +488,7 @@ algebraic_geometry.presheafed_space.has_colimits: Yes mathlib4#4285 178a32653e36
 algebraic_geometry.prime_spectrum.basic: Yes mathlib4#4276 a7c017d750512a352b623b1824d75da5998457d0
 algebraic_geometry.prime_spectrum.is_open_comap_C: Yes mathlib4#4302 052f6013363326d50cb99c6939814a4b8eb7b301
 algebraic_geometry.prime_spectrum.maximal: Yes mathlib4#4323 052f6013363326d50cb99c6939814a4b8eb7b301
-algebraic_geometry.prime_spectrum.noetherian: No mathlib4#4364 052f6013363326d50cb99c6939814a4b8eb7b301
+algebraic_geometry.prime_spectrum.noetherian: Yes mathlib4#4364 052f6013363326d50cb99c6939814a4b8eb7b301
 algebraic_geometry.projective_spectrum.scheme: 'No'
 algebraic_geometry.projective_spectrum.structure_sheaf: 'No'
 algebraic_geometry.projective_spectrum.topology: Yes mathlib4#4171 d39590fc8728fbf6743249802486f8c91ffe07bc
@@ -2246,7 +2246,7 @@ measure_theory.function.special_functions.basic: Yes mathlib4#4175 83a66c8775fa1
 measure_theory.function.special_functions.inner: 'No'
 measure_theory.function.special_functions.is_R_or_C: Yes mathlib4#4194 83a66c8775fa14ee5180c85cab98e970956401ad
 measure_theory.function.strongly_measurable.basic: Yes mathlib4#4226 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
-measure_theory.function.strongly_measurable.inner: No mathlib4#4371 46b633fd842bef9469441c0209906f6dddd2b4f5
+measure_theory.function.strongly_measurable.inner: Yes mathlib4#4371 46b633fd842bef9469441c0209906f6dddd2b4f5
 measure_theory.function.strongly_measurable.lp: 'No'
 measure_theory.function.uniform_integrable: 'No'
 measure_theory.group.action: No mathlib4#4105 f2ce6086713c78a7f880485f7917ea547a215982
@@ -2657,7 +2657,7 @@ ring_theory.ideal.quotient: Yes mathlib4#2412 949dc57e616a621462062668c9f39e4e17
 ring_theory.ideal.quotient_operations: Yes mathlib4#2757 b88d81c84530450a8989e918608e5960f015e6c8
 ring_theory.int.basic: Yes mathlib4#3014 e655e4ea5c6d02854696f97494997ba4c31be802
 ring_theory.integral_closure: Yes mathlib4#4196 641b6a82006416ec431b2987b354af9311fed4f2
-ring_theory.integral_domain: No mathlib4#4362 6e70e0d419bf686784937d64ed4bfde866ff229e
+ring_theory.integral_domain: Yes mathlib4#4362 6e70e0d419bf686784937d64ed4bfde866ff229e
 ring_theory.integrally_closed: 'No'
 ring_theory.is_adjoin_root: 'No'
 ring_theory.is_tensor_product: Yes mathlib4#4227 c4926d76bb9c5a4a62ed2f03d998081786132105
