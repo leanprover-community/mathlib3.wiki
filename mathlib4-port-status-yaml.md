@@ -434,8 +434,6 @@ algebra.category.Module.images:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Images.lean
   mathlib4_pr: 4385
   ported: false
@@ -3486,8 +3484,6 @@ analysis.complex.upper_half_plane.basic:
     name: WIP
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Complex/UpperHalfPlane/Basic.lean
   mathlib4_pr: 4335
   ported: false
@@ -11988,10 +11984,10 @@ group_theory.specific_groups.cyclic:
     repo: leanprover-community/mathlib
 group_theory.specific_groups.dihedral:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/GroupTheory/SpecificGroups/Dihedral.lean
   mathlib4_pr: 4370
   ported: false
@@ -15953,10 +15949,10 @@ ring_theory.polynomial.cyclotomic.roots:
   ported: false
 ring_theory.polynomial.dickson:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Polynomial/Dickson.lean
   mathlib4_pr: 4382
   ported: false
@@ -17674,10 +17670,10 @@ topology.metric_space.hausdorff_distance:
     repo: leanprover-community/mathlib
 topology.metric_space.holder:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/MetricSpace/Holder.lean
   mathlib4_pr: 4381
   ported: false
