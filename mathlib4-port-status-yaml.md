@@ -3361,7 +3361,12 @@ analysis.calculus.uniform_limits_deriv:
 analysis.complex.abs_max:
   ported: false
 analysis.complex.arg:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Complex/Arg.lean
+  mathlib4_pr: 4355
+  ported: true
+  source:
+    commit: 45a46f4f03f8ae41491bf3605e8e0e363ba192fd
+    repo: leanprover-community/mathlib
 analysis.complex.basic:
   mathlib4_file: Mathlib/Analysis/Complex/Basic.lean
   mathlib4_pr: 3930
