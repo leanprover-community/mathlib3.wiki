@@ -851,7 +851,7 @@ category_theory.abelian.injective_resolution: Yes mathlib4#4059 f0c8bf9245297a54
 category_theory.abelian.left_derived: 'No'
 category_theory.abelian.non_preadditive: Yes mathlib4#2752 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.abelian.opposite: Yes mathlib4#3595 a5ff45a1c92c278b03b52459a620cfd9c49ebc80
-category_theory.abelian.projective: No mathlib4#4401 f0c8bf9245297a541f468be517f1bde6195105e9
+category_theory.abelian.projective: Yes mathlib4#4322 f0c8bf9245297a541f468be517f1bde6195105e9
 category_theory.abelian.pseudoelements: Yes mathlib4#3843 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.abelian.right_derived: Yes mathlib4#4284 024a4231815538ac739f52d08dd20a55da0d6b23
 category_theory.abelian.subobject: Yes mathlib4#3607 70fd9563a21e7b963887c9360bd29b2393e6225a
@@ -1885,7 +1885,7 @@ geometry.euclidean.angle.oriented.rotation: 'No'
 geometry.euclidean.angle.sphere: 'No'
 geometry.euclidean.angle.unoriented.affine: No mathlib4#4400 46b633fd842bef9469441c0209906f6dddd2b4f5
 geometry.euclidean.angle.unoriented.basic: Yes mathlib4#4376 46b633fd842bef9469441c0209906f6dddd2b4f5
-geometry.euclidean.angle.unoriented.conformal: No mathlib4#4397 46b633fd842bef9469441c0209906f6dddd2b4f5
+geometry.euclidean.angle.unoriented.conformal: Yes mathlib4#4397 46b633fd842bef9469441c0209906f6dddd2b4f5
 geometry.euclidean.angle.unoriented.right_angle: 'No'
 geometry.euclidean.basic: 'No'
 geometry.euclidean.circumcenter: 'No'
