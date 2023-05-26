@@ -2087,7 +2087,7 @@ linear_algebra.linear_pmap: Yes mathlib4#2422 8709a597a377df3433d863887978b3d01a
 linear_algebra.matrix.absolute_value: Yes mathlib4#3597 ab0a2959c83b06280ef576bc830d4aa5fe8c8e61
 linear_algebra.matrix.adjugate: Yes mathlib4#3554 0e2aab2b0d521f060f62a14d2cf2e2c54e8491d6
 linear_algebra.matrix.basis: Yes mathlib4#3691 6c263e4bfc2e6714de30f22178b4d0ca4d149a76
-linear_algebra.matrix.bilinear_form: No mathlib4#4361 075b3f7d19b9da85a0b54b3e33055a74fc388dec
+linear_algebra.matrix.bilinear_form: Yes mathlib4#4361 075b3f7d19b9da85a0b54b3e33055a74fc388dec
 linear_algebra.matrix.block: Yes mathlib4#3667 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
 linear_algebra.matrix.charpoly.basic: Yes mathlib4#4118 70fd9563a21e7b963887c9360bd29b2393e6225a
 linear_algebra.matrix.charpoly.coeff: Yes mathlib4#4169 9745b093210e9dac443af24da9dba0f9e2b6c912
@@ -3036,7 +3036,7 @@ topology.sheaves.presheaf: Yes mathlib4#3828 8a318021995877a44630c898d0b2bc376fc
 topology.sheaves.presheaf_of_functions: Yes mathlib4#4092 6c31dd6563a3745bf8e0b80bdd077167583ebb8f
 topology.sheaves.punit: Yes mathlib4#4173 d39590fc8728fbf6743249802486f8c91ffe07bc
 topology.sheaves.sheaf: Yes mathlib4#4088 70fd9563a21e7b963887c9360bd29b2393e6225a
-topology.sheaves.sheaf_condition.equalizer_products: No mathlib4#4394 85d6221d32c37e68f05b2e42cde6cee658dae5e9
+topology.sheaves.sheaf_condition.equalizer_products: Yes mathlib4#4394 85d6221d32c37e68f05b2e42cde6cee658dae5e9
 topology.sheaves.sheaf_condition.opens_le_cover: Yes mathlib4#4273 85d6221d32c37e68f05b2e42cde6cee658dae5e9
 topology.sheaves.sheaf_condition.pairwise_intersections: Yes mathlib4#4384 8a318021995877a44630c898d0b2bc376fceef3b
 topology.sheaves.sheaf_condition.sites: Yes mathlib4#4150 d39590fc8728fbf6743249802486f8c91ffe07bc
