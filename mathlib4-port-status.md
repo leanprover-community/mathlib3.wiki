@@ -1248,7 +1248,7 @@ combinatorics.simple_graph.matching: Yes mathlib4#3071 138448ae98f529ef34eeb6111
 combinatorics.simple_graph.metric: Yes mathlib4#2572 352ecfe114946c903338006dd3287cb5a9955ff2
 combinatorics.simple_graph.partition: Yes mathlib4#2536 2303b3e299f1c75b07bceaaac130ce23044d1386
 combinatorics.simple_graph.prod: Yes mathlib4#2565 2985fa3c31a27274aed06c433510bc14b73d6488
-combinatorics.simple_graph.regularity.bound: 'No'
+combinatorics.simple_graph.regularity.bound: No mathlib4#4409 bf7ef0e83e5b7e6c1169e97f055e58a2e4e9d52d
 combinatorics.simple_graph.regularity.chunk: 'No'
 combinatorics.simple_graph.regularity.energy: Yes mathlib4#2575 bf7ef0e83e5b7e6c1169e97f055e58a2e4e9d52d
 combinatorics.simple_graph.regularity.equitabilise: Yes mathlib4#2087 bf7ef0e83e5b7e6c1169e97f055e58a2e4e9d52d

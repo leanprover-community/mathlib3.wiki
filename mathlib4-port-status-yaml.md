@@ -7333,7 +7333,17 @@ combinatorics.simple_graph.prod:
     commit: 2985fa3c31a27274aed06c433510bc14b73d6488
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.regularity.bound:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Regularity/Bound.lean
+  mathlib4_pr: 4409
   ported: false
+  source:
+    commit: bf7ef0e83e5b7e6c1169e97f055e58a2e4e9d52d
+    repo: leanprover-community/mathlib
 combinatorics.simple_graph.regularity.chunk:
   ported: false
 combinatorics.simple_graph.regularity.energy:
