@@ -495,7 +495,7 @@ algebraic_geometry.projective_spectrum.topology: Yes mathlib4#4171 d39590fc8728f
 algebraic_geometry.properties: 'No'
 algebraic_geometry.pullbacks: 'No'
 algebraic_geometry.ringed_space: 'No'
-algebraic_geometry.sheafed_space: 'No'
+algebraic_geometry.sheafed_space: No mathlib4#4405 f384f5d1a4e39f36817b8d22afff7b52af8121d1
 algebraic_geometry.stalks: 'No'
 algebraic_geometry.structure_sheaf: 'No'
 algebraic_topology.Moore_complex: Yes mathlib4#3467 0bd2ea37bcba5769e14866170f251c9bc64e35d7
