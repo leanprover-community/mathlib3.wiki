@@ -2708,7 +2708,7 @@ ring_theory.polynomial.cyclotomic.basic: 'No'
 ring_theory.polynomial.cyclotomic.eval: 'No'
 ring_theory.polynomial.cyclotomic.expand: 'No'
 ring_theory.polynomial.cyclotomic.roots: 'No'
-ring_theory.polynomial.dickson: 'No'
+ring_theory.polynomial.dickson: No mathlib4#4382 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.polynomial.eisenstein.basic: Yes mathlib4#3382 2032a878972d5672e7c27c957e7a6e297b044973
 ring_theory.polynomial.eisenstein.is_integral: 'No'
 ring_theory.polynomial.gauss_lemma: 'No'

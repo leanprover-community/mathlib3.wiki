@@ -15937,7 +15937,19 @@ ring_theory.polynomial.cyclotomic.expand:
 ring_theory.polynomial.cyclotomic.roots:
   ported: false
 ring_theory.polynomial.dickson:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/RingTheory/Polynomial/Dickson.lean
+  mathlib4_pr: 4382
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 ring_theory.polynomial.eisenstein.basic:
   mathlib4_file: Mathlib/RingTheory/Polynomial/Eisenstein/Basic.lean
   mathlib4_pr: 3382
