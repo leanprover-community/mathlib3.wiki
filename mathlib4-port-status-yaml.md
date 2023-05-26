@@ -3768,7 +3768,19 @@ analysis.inner_product_space.basic:
 analysis.inner_product_space.calculus:
   ported: false
 analysis.inner_product_space.conformal_linear_map:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/InnerProductSpace/ConformalLinearMap.lean
+  mathlib4_pr: 4378
   ported: false
+  source:
+    commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
+    repo: leanprover-community/mathlib
 analysis.inner_product_space.dual:
   ported: false
 analysis.inner_product_space.euclidean_dist:
@@ -13485,7 +13497,19 @@ measure_theory.function.special_functions.basic:
     commit: 83a66c8775fa14ee5180c85cab98e970956401ad
     repo: leanprover-community/mathlib
 measure_theory.function.special_functions.inner:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/MeasureTheory/Function/SpecialFunctions/Inner.lean
+  mathlib4_pr: 4377
   ported: false
+  source:
+    commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+    repo: leanprover-community/mathlib
 measure_theory.function.special_functions.is_R_or_C:
   mathlib4_file: Mathlib/MeasureTheory/Function/SpecialFunctions/IsROrC.lean
   mathlib4_pr: 4194
@@ -13519,6 +13543,8 @@ measure_theory.group.action:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/MeasureTheory/Group/Action.lean
   mathlib4_pr: 4105
   ported: false
