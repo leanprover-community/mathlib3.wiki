@@ -124,7 +124,7 @@ algebra.category.Mon.limits: Yes mathlib4#3073 c43486ecf2a5a17479a32ce09e4818924
 algebra.category.Ring.adjunctions: 'No'
 algebra.category.Ring.basic: Yes mathlib4#3901 34b2a989ad80bce3a5de749d935a4f23726e26e9
 algebra.category.Ring.colimits: Yes mathlib4#4164 70fd9563a21e7b963887c9360bd29b2393e6225a
-algebra.category.Ring.constructions: 'No'
+algebra.category.Ring.constructions: No mathlib4#4366 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Ring.filtered_colimits: Yes mathlib4#4305 c43486ecf2a5a17479a32ce09e4818924145e90e
 algebra.category.Ring.instances: Yes mathlib4#4185 a7c017d750512a352b623b1824d75da5998457d0
 algebra.category.Ring.limits: Yes mathlib4#4235 c43486ecf2a5a17479a32ce09e4818924145e90e
@@ -318,7 +318,7 @@ algebra.module.submodule.basic: Yes mathlib4#1888 8130e5155d637db35907c272de9aec
 algebra.module.submodule.bilinear: Yes mathlib4#2531 6010cf523816335f7bae7f8584cb2edaace73940
 algebra.module.submodule.lattice: Yes mathlib4#1898 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.module.submodule.pointwise: Yes mathlib4#2285 48085f140e684306f9e7da907cd5932056d1aded
-algebra.module.torsion: 'No'
+algebra.module.torsion: No mathlib4#4365 cdc34484a07418af43daf8198beaf5c00324bca8
 algebra.module.ulift: Yes mathlib4#1880 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.monoid_algebra.basic: Yes mathlib4#2589 949dc57e616a621462062668c9f39e4e17b64b69
 algebra.monoid_algebra.degree: Yes mathlib4#2918 f694c7dead66f5d4c80f446c796a5aad14707f0e

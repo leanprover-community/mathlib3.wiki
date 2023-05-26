@@ -524,7 +524,15 @@ algebra.category.Ring.colimits:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 algebra.category.Ring.constructions:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Category/Ring/Constructions.lean
+  mathlib4_pr: 4366
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 algebra.category.Ring.filtered_colimits:
   mathlib4_file: Mathlib/Algebra/Category/Ring/FilteredColimits.lean
   mathlib4_pr: 4305
@@ -1726,7 +1734,17 @@ algebra.module.submodule.pointwise:
     commit: 48085f140e684306f9e7da907cd5932056d1aded
     repo: leanprover-community/mathlib
 algebra.module.torsion:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Module/Torsion.lean
+  mathlib4_pr: 4365
   ported: false
+  source:
+    commit: cdc34484a07418af43daf8198beaf5c00324bca8
+    repo: leanprover-community/mathlib
 algebra.module.ulift:
   mathlib4_file: Mathlib/Algebra/Module/ULift.lean
   mathlib4_pr: 1880
