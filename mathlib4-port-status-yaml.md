@@ -4592,7 +4592,17 @@ analysis.specific_limits.basic:
     commit: 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
     repo: leanprover-community/mathlib
 analysis.specific_limits.floor_pow:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/SpecificLimits/FloorPow.lean
+  mathlib4_pr: 4396
   ported: false
+  source:
+    commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
+    repo: leanprover-community/mathlib
 analysis.specific_limits.normed:
   mathlib4_file: Mathlib/Analysis/SpecificLimits/Normed.lean
   mathlib4_pr: 3419
@@ -14169,10 +14179,10 @@ number_theory.number_field.units:
   ported: false
 number_theory.padics.hensel:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/Padics/Hensel.lean
   mathlib4_pr: 4344
   ported: false
@@ -14369,10 +14379,10 @@ order.category.FinBoolAlg:
   ported: false
 order.category.FinPartOrd:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Order/Category/FinPartOrd.lean
   mathlib4_pr: 3831
   ported: false
