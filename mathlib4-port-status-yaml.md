@@ -389,14 +389,9 @@ algebra.category.Module.basic:
     commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
     repo: leanprover-community/mathlib
 algebra.category.Module.biproducts:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Biproducts.lean
   mathlib4_pr: 4386
-  ported: false
+  ported: true
   source:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
