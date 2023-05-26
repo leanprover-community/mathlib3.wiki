@@ -11482,7 +11482,19 @@ geometry.manifold.charted_space:
 geometry.manifold.complex:
   ported: false
 geometry.manifold.conformal_groupoid:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Geometry/Manifold/ConformalGroupoid.lean
+  mathlib4_pr: 4372
   ported: false
+  source:
+    commit: d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
+    repo: leanprover-community/mathlib
 geometry.manifold.cont_mdiff:
   ported: false
 geometry.manifold.cont_mdiff_map:
