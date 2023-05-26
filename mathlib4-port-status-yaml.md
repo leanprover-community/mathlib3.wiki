@@ -3821,10 +3821,12 @@ analysis.inner_product_space.positive:
   ported: false
 analysis.inner_product_space.projection:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/Projection.lean
   mathlib4_pr: 4393
   ported: false
@@ -13971,8 +13973,8 @@ number_theory.ADE_inequality:
     repo: leanprover-community/mathlib
 number_theory.arithmetic_function:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/NumberTheory/ArithmeticFunction.lean
@@ -14167,8 +14169,8 @@ number_theory.number_field.units:
   ported: false
 number_theory.padics.hensel:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/NumberTheory/Padics/Hensel.lean
@@ -18003,8 +18005,12 @@ topology.sheaves.sheaf:
     repo: leanprover-community/mathlib
 topology.sheaves.sheaf_condition.equalizer_products:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/Sheaves/SheafCondition/EqualizerProducts.lean
   mathlib4_pr: 4394
   ported: false
