@@ -291,8 +291,6 @@ algebra.category.Group.abelian:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/Category/GroupCat/Abelian.lean
   mathlib4_pr: 4380
   ported: false
