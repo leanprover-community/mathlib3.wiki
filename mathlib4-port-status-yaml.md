@@ -11436,8 +11436,6 @@ geometry.euclidean.angle.unoriented.basic:
     name: mathlib-port
   - color: 06e039
     name: ready-to-merge
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Geometry/Euclidean/Angle/Unoriented/Basic.lean
   mathlib4_pr: 4376
   ported: false
