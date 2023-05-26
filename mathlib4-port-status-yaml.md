@@ -15254,10 +15254,10 @@ probability.probability_mass_function.basic:
     repo: leanprover-community/mathlib
 probability.probability_mass_function.constructions:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Probability/ProbabilityMassFunction/Constructions.lean
   mathlib4_pr: 3928
   ported: false
@@ -17952,10 +17952,10 @@ topology.sheaves.forget:
   ported: false
 topology.sheaves.functors:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Sheaves/Functors.lean
   mathlib4_pr: 4392
   ported: false
