@@ -3225,7 +3225,12 @@ analysis.calculus.bump_function_findim:
 analysis.calculus.bump_function_inner:
   ported: false
 analysis.calculus.conformal.inner_product:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/Conformal/InnerProduct.lean
+  mathlib4_pr: 4389
+  ported: true
+  source:
+    commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
+    repo: leanprover-community/mathlib
 analysis.calculus.conformal.normed_space:
   mathlib4_file: Mathlib/Analysis/Calculus/Conformal/NormedSpace.lean
   mathlib4_pr: 4343
