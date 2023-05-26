@@ -89,7 +89,7 @@ algebra.category.Group.colimits: Yes mathlib4#3217 70fd9563a21e7b963887c9360bd29
 algebra.category.Group.epi_mono: Yes mathlib4#3871 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Group.equivalence_Group_AddGroup: Yes mathlib4#3861 47b51515e69f59bca5cf34ef456e6000fe205a69
 algebra.category.Group.filtered_colimits: Yes mathlib4#4274 c43486ecf2a5a17479a32ce09e4818924145e90e
-algebra.category.Group.images: No mathlib4#4403 70fd9563a21e7b963887c9360bd29b2393e6225a
+algebra.category.Group.images: Yes mathlib4#4403 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Group.injective: Yes mathlib4#3908 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Group.limits: Yes mathlib4#4148 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Group.preadditive: Yes mathlib4#3144 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
@@ -495,7 +495,7 @@ algebraic_geometry.projective_spectrum.topology: Yes mathlib4#4171 d39590fc8728f
 algebraic_geometry.properties: 'No'
 algebraic_geometry.pullbacks: 'No'
 algebraic_geometry.ringed_space: 'No'
-algebraic_geometry.sheafed_space: No mathlib4#4405 f384f5d1a4e39f36817b8d22afff7b52af8121d1
+algebraic_geometry.sheafed_space: Yes mathlib4#4405 f384f5d1a4e39f36817b8d22afff7b52af8121d1
 algebraic_geometry.stalks: 'No'
 algebraic_geometry.structure_sheaf: 'No'
 algebraic_topology.Moore_complex: Yes mathlib4#3467 0bd2ea37bcba5769e14866170f251c9bc64e35d7
@@ -672,7 +672,7 @@ analysis.inner_product_space.adjoint: 'No'
 analysis.inner_product_space.basic: Yes mathlib4#4280 3f655f5297b030a87d641ad4e825af8d9679eb0b
 analysis.inner_product_space.calculus: 'No'
 analysis.inner_product_space.conformal_linear_map: Yes mathlib4#4378 46b633fd842bef9469441c0209906f6dddd2b4f5
-analysis.inner_product_space.dual: No mathlib4#4402 46b633fd842bef9469441c0209906f6dddd2b4f5
+analysis.inner_product_space.dual: Yes mathlib4#4402 46b633fd842bef9469441c0209906f6dddd2b4f5
 analysis.inner_product_space.euclidean_dist: 'No'
 analysis.inner_product_space.gram_schmidt_ortho: 'No'
 analysis.inner_product_space.l2_space: 'No'
@@ -1883,11 +1883,11 @@ geometry.euclidean.angle.oriented.basic: 'No'
 geometry.euclidean.angle.oriented.right_angle: 'No'
 geometry.euclidean.angle.oriented.rotation: 'No'
 geometry.euclidean.angle.sphere: 'No'
-geometry.euclidean.angle.unoriented.affine: No mathlib4#4400 46b633fd842bef9469441c0209906f6dddd2b4f5
+geometry.euclidean.angle.unoriented.affine: Yes mathlib4#4400 46b633fd842bef9469441c0209906f6dddd2b4f5
 geometry.euclidean.angle.unoriented.basic: Yes mathlib4#4376 46b633fd842bef9469441c0209906f6dddd2b4f5
 geometry.euclidean.angle.unoriented.conformal: Yes mathlib4#4397 46b633fd842bef9469441c0209906f6dddd2b4f5
 geometry.euclidean.angle.unoriented.right_angle: 'No'
-geometry.euclidean.basic: No mathlib4#4408 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
+geometry.euclidean.basic: Yes mathlib4#4406 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
 geometry.euclidean.circumcenter: 'No'
 geometry.euclidean.inversion: Yes mathlib4#4375 46b633fd842bef9469441c0209906f6dddd2b4f5
 geometry.euclidean.monge_point: 'No'

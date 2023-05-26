@@ -332,14 +332,9 @@ algebra.category.Group.filtered_colimits:
     commit: c43486ecf2a5a17479a32ce09e4818924145e90e
     repo: leanprover-community/mathlib
 algebra.category.Group.images:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/GroupCat/Images.lean
   mathlib4_pr: 4403
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
@@ -2885,14 +2880,9 @@ algebraic_geometry.pullbacks:
 algebraic_geometry.ringed_space:
   ported: false
 algebraic_geometry.sheafed_space:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicGeometry/SheafedSpace.lean
   mathlib4_pr: 4405
-  ported: false
+  ported: true
   source:
     commit: f384f5d1a4e39f36817b8d22afff7b52af8121d1
     repo: leanprover-community/mathlib
@@ -3824,14 +3814,9 @@ analysis.inner_product_space.conformal_linear_map:
     commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
     repo: leanprover-community/mathlib
 analysis.inner_product_space.dual:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/Dual.lean
   mathlib4_pr: 4402
-  ported: false
+  ported: true
   source:
     commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
     repo: leanprover-community/mathlib
@@ -11502,14 +11487,9 @@ geometry.euclidean.angle.oriented.rotation:
 geometry.euclidean.angle.sphere:
   ported: false
 geometry.euclidean.angle.unoriented.affine:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Geometry/Euclidean/Angle/Unoriented/Affine.lean
   mathlib4_pr: 4400
-  ported: false
+  ported: true
   source:
     commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
     repo: leanprover-community/mathlib
@@ -11530,16 +11510,9 @@ geometry.euclidean.angle.unoriented.conformal:
 geometry.euclidean.angle.unoriented.right_angle:
   ported: false
 geometry.euclidean.basic:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Geometry/Euclidean/Basic.lean
-  mathlib4_pr: 4408
-  ported: false
+  mathlib4_pr: 4406
+  ported: true
   source:
     commit: 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
     repo: leanprover-community/mathlib
