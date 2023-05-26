@@ -1882,7 +1882,7 @@ geometry.euclidean.angle.oriented.right_angle: 'No'
 geometry.euclidean.angle.oriented.rotation: 'No'
 geometry.euclidean.angle.sphere: 'No'
 geometry.euclidean.angle.unoriented.affine: 'No'
-geometry.euclidean.angle.unoriented.basic: No mathlib4#4376 46b633fd842bef9469441c0209906f6dddd2b4f5
+geometry.euclidean.angle.unoriented.basic: Yes mathlib4#4376 46b633fd842bef9469441c0209906f6dddd2b4f5
 geometry.euclidean.angle.unoriented.conformal: 'No'
 geometry.euclidean.angle.unoriented.right_angle: 'No'
 geometry.euclidean.basic: 'No'
@@ -2319,7 +2319,7 @@ measure_theory.tactic: Yes mathlib4#3816 f0c8bf9245297a541f468be517f1bde6195105e
 model_theory.basic: Yes mathlib4#2296 369525b73f229ccd76a6ec0e0e0bf2be57599768
 model_theory.bundled: Yes mathlib4#3933 b3951c65c6e797ff162ae8b69eab0063bcfb3d73
 model_theory.definability: Yes mathlib4#3909 70fd9563a21e7b963887c9360bd29b2393e6225a
-model_theory.direct_limit: 'No'
+model_theory.direct_limit: No mathlib4#4391 f53b23994ac4c13afa38d31195c588a1121d1860
 model_theory.elementary_maps: Yes mathlib4#3931 d11893b411025250c8e61ff2f12ccbd7ee35ab15
 model_theory.encoding: Yes mathlib4#3494 91288e351d51b3f0748f0a38faa7613fb0ae2ada
 model_theory.finitely_generated: Yes mathlib4#3927 0602c59878ff3d5f71dea69c2d32ccf2e93e5398

@@ -3226,10 +3226,10 @@ analysis.calculus.bump_function_inner:
   ported: false
 analysis.calculus.conformal.inner_product:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Calculus/Conformal/InnerProduct.lean
   mathlib4_pr: 4389
   ported: false
@@ -4694,8 +4694,6 @@ category_theory.abelian.opposite:
     repo: leanprover-community/mathlib
 category_theory.abelian.projective:
   labels:
-  - color: e899cd
-    name: WIP
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -11441,14 +11439,9 @@ geometry.euclidean.angle.sphere:
 geometry.euclidean.angle.unoriented.affine:
   ported: false
 geometry.euclidean.angle.unoriented.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Geometry/Euclidean/Angle/Unoriented/Basic.lean
   mathlib4_pr: 4376
-  ported: false
+  ported: true
   source:
     commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
     repo: leanprover-community/mathlib
@@ -13853,7 +13846,17 @@ model_theory.definability:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 model_theory.direct_limit:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/ModelTheory/DirectLimit.lean
+  mathlib4_pr: 4391
   ported: false
+  source:
+    commit: f53b23994ac4c13afa38d31195c588a1121d1860
+    repo: leanprover-community/mathlib
 model_theory.elementary_maps:
   mathlib4_file: Mathlib/ModelTheory/ElementaryMaps.lean
   mathlib4_pr: 3931
