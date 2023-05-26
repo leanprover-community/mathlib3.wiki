@@ -11526,12 +11526,16 @@ geometry.euclidean.angle.unoriented.right_angle:
   ported: false
 geometry.euclidean.basic:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Geometry/Euclidean/Basic.lean
-  mathlib4_pr: 4406
+  mathlib4_pr: 4408
   ported: false
   source:
     commit: 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
@@ -11548,7 +11552,21 @@ geometry.euclidean.inversion:
 geometry.euclidean.monge_point:
   ported: false
 geometry.euclidean.sphere.basic:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Geometry/Euclidean/Sphere/Basic.lean
+  mathlib4_pr: 4408
   ported: false
+  source:
+    commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
+    repo: leanprover-community/mathlib
 geometry.euclidean.sphere.power:
   ported: false
 geometry.euclidean.sphere.ptolemy:
