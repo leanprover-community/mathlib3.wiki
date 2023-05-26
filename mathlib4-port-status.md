@@ -672,7 +672,7 @@ analysis.inner_product_space.adjoint: 'No'
 analysis.inner_product_space.basic: Yes mathlib4#4280 3f655f5297b030a87d641ad4e825af8d9679eb0b
 analysis.inner_product_space.calculus: 'No'
 analysis.inner_product_space.conformal_linear_map: Yes mathlib4#4378 46b633fd842bef9469441c0209906f6dddd2b4f5
-analysis.inner_product_space.dual: 'No'
+analysis.inner_product_space.dual: No mathlib4#4402 46b633fd842bef9469441c0209906f6dddd2b4f5
 analysis.inner_product_space.euclidean_dist: 'No'
 analysis.inner_product_space.gram_schmidt_ortho: 'No'
 analysis.inner_product_space.l2_space: 'No'

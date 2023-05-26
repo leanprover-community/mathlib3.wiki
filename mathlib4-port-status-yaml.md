@@ -3806,7 +3806,19 @@ analysis.inner_product_space.conformal_linear_map:
     commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
     repo: leanprover-community/mathlib
 analysis.inner_product_space.dual:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/InnerProductSpace/Dual.lean
+  mathlib4_pr: 4402
   ported: false
+  source:
+    commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
+    repo: leanprover-community/mathlib
 analysis.inner_product_space.euclidean_dist:
   ported: false
 analysis.inner_product_space.gram_schmidt_ortho:
