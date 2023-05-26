@@ -300,10 +300,10 @@ algebra.category.Group.biproducts:
   ported: false
 algebra.category.Group.colimits:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/GroupCat/Colimits.lean
   mathlib4_pr: 3217
   ported: false
@@ -12419,10 +12419,10 @@ linear_algebra.free_module.finite.rank:
     repo: leanprover-community/mathlib
 linear_algebra.free_module.ideal_quotient:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/FreeModule/IdealQuotient.lean
   mathlib4_pr: 4356
   ported: false
