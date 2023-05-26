@@ -3784,8 +3784,8 @@ analysis.inner_product_space.orientation:
   ported: false
 analysis.inner_product_space.orthogonal:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/Orthogonal.lean
@@ -3805,7 +3805,17 @@ analysis.inner_product_space.rayleigh:
 analysis.inner_product_space.spectrum:
   ported: false
 analysis.inner_product_space.symmetric:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/InnerProductSpace/Symmetric.lean
+  mathlib4_pr: 4367
   ported: false
+  source:
+    commit: 3f655f5297b030a87d641ad4e825af8d9679eb0b
+    repo: leanprover-community/mathlib
 analysis.inner_product_space.two_dim:
   ported: false
 analysis.locally_convex.abs_convex:
