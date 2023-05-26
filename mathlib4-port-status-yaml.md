@@ -2890,8 +2890,6 @@ algebraic_geometry.sheafed_space:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/AlgebraicGeometry/SheafedSpace.lean
   mathlib4_pr: 4405
   ported: false
@@ -4693,6 +4691,8 @@ category_theory.abelian.ext:
     name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Ext.lean
   mathlib4_pr: 4401
   ported: false
