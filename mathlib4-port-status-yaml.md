@@ -4349,10 +4349,12 @@ analysis.normed_space.units:
     repo: leanprover-community/mathlib
 analysis.normed_space.weak_dual:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/NormedSpace/WeakDual.lean
   mathlib4_pr: 4351
   ported: false
@@ -6159,8 +6161,6 @@ category_theory.monoidal.coherence:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Coherence.lean
   mathlib4_pr: 4359
   ported: false
@@ -6175,8 +6175,6 @@ category_theory.monoidal.coherence_lemmas:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/CoherenceLemmas.lean
   mathlib4_pr: 4359
   ported: false
@@ -12557,8 +12555,6 @@ linear_algebra.matrix.bilinear_form:
     name: WIP
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/BilinearForm.lean
   mathlib4_pr: 4361
   ported: false
@@ -15566,10 +15562,12 @@ ring_theory.integral_closure:
     repo: leanprover-community/mathlib
 ring_theory.integral_domain:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/IntegralDomain.lean
   mathlib4_pr: 4362
   ported: false
