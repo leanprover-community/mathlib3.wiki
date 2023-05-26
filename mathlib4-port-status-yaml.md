@@ -435,7 +435,15 @@ algebra.category.Module.limits:
     commit: c43486ecf2a5a17479a32ce09e4818924145e90e
     repo: leanprover-community/mathlib
 algebra.category.Module.monoidal.basic:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Monoidal/Basic.lean
+  mathlib4_pr: 4368
   ported: false
+  source:
+    commit: 74403a3b2551b0970855e14ef5e8fd0d6af1bfc2
+    repo: leanprover-community/mathlib
 algebra.category.Module.monoidal.closed:
   ported: false
 algebra.category.Module.monoidal.symmetric:
@@ -1736,8 +1744,6 @@ algebra.module.torsion:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Algebra/Module/Torsion.lean
   mathlib4_pr: 4365
   ported: false

@@ -108,7 +108,7 @@ algebra.category.Module.filtered_colimits: 'No'
 algebra.category.Module.images: 'No'
 algebra.category.Module.kernels: Yes mathlib4#3916 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Module.limits: Yes mathlib4#4297 c43486ecf2a5a17479a32ce09e4818924145e90e
-algebra.category.Module.monoidal.basic: 'No'
+algebra.category.Module.monoidal.basic: No mathlib4#4368 74403a3b2551b0970855e14ef5e8fd0d6af1bfc2
 algebra.category.Module.monoidal.closed: 'No'
 algebra.category.Module.monoidal.symmetric: 'No'
 algebra.category.Module.products: Yes mathlib4#3515 70fd9563a21e7b963887c9360bd29b2393e6225a
