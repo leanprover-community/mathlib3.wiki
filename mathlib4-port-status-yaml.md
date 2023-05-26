@@ -3797,7 +3797,12 @@ analysis.inner_product_space.lax_milgram:
 analysis.inner_product_space.orientation:
   ported: false
 analysis.inner_product_space.orthogonal:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/InnerProductSpace/Orthogonal.lean
+  mathlib4_pr: 4363
+  ported: true
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 analysis.inner_product_space.pi_L2:
   ported: false
 analysis.inner_product_space.positive:
@@ -11437,7 +11442,19 @@ geometry.euclidean.basic:
 geometry.euclidean.circumcenter:
   ported: false
 geometry.euclidean.inversion:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Geometry/Euclidean/Inversion.lean
+  mathlib4_pr: 4375
   ported: false
+  source:
+    commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
+    repo: leanprover-community/mathlib
 geometry.euclidean.monge_point:
   ported: false
 geometry.euclidean.sphere.basic:
