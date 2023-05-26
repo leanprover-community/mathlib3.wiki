@@ -561,7 +561,7 @@ analysis.box_integral.partition.tagged: Yes mathlib4#3669 6ca1a09bc9aa75824bf973
 analysis.calculus.affine_map: 'No'
 analysis.calculus.bump_function_findim: 'No'
 analysis.calculus.bump_function_inner: 'No'
-analysis.calculus.conformal.inner_product: No mathlib4#4389 46b633fd842bef9469441c0209906f6dddd2b4f5
+analysis.calculus.conformal.inner_product: 'No'
 analysis.calculus.conformal.normed_space: Yes mathlib4#4343 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.cont_diff: 'No'
 analysis.calculus.cont_diff_def: No mathlib4#4256 e3fb84046afd187b710170887195d50bada934ee
@@ -3025,7 +3025,7 @@ topology.sets.opens: Yes mathlib4#2118 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.sets.order: Yes mathlib4#2232 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.sheaves.abelian: Yes mathlib4#3949 ac3ae212f394f508df43e37aa093722fa9b65d31
 topology.sheaves.forget: 'No'
-topology.sheaves.functors: 'No'
+topology.sheaves.functors: No mathlib4#4392 85d6221d32c37e68f05b2e42cde6cee658dae5e9
 topology.sheaves.limits: Yes mathlib4#4096 70fd9563a21e7b963887c9360bd29b2393e6225a
 topology.sheaves.local_predicate: 'No'
 topology.sheaves.locally_surjective: 'No'
