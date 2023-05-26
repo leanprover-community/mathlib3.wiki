@@ -2389,7 +2389,7 @@ number_theory.number_field.class_number: 'No'
 number_theory.number_field.embeddings: 'No'
 number_theory.number_field.norm: 'No'
 number_theory.number_field.units: 'No'
-number_theory.padics.hensel: No mathlib4#4344 f2ce6086713c78a7f880485f7917ea547a215982
+number_theory.padics.hensel: Yes mathlib4#4344 f2ce6086713c78a7f880485f7917ea547a215982
 number_theory.padics.padic_integers: Yes mathlib4#4269 f0c8bf9245297a541f468be517f1bde6195105e9
 number_theory.padics.padic_norm: Yes mathlib4#3069 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 number_theory.padics.padic_numbers: Yes mathlib4#3095 b9b2114f7711fec1c1e055d507f082f8ceb2c3b7
@@ -2429,7 +2429,7 @@ order.category.CompleteLat: 'No'
 order.category.DistLat: Yes mathlib4#3458 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.FinBddDistLat: 'No'
 order.category.FinBoolAlg: 'No'
-order.category.FinPartOrd: No mathlib4#3831 937b1c59c58710ef8ed91f8727ef402d49d621a2
+order.category.FinPartOrd: Yes mathlib4#3831 937b1c59c58710ef8ed91f8727ef402d49d621a2
 order.category.Frm: Yes mathlib4#3970 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.HeytAlg: 'No'
 order.category.Lat: Yes mathlib4#3268 e8ac6315bcfcbaf2d19a046719c3b553206dac75
@@ -2572,7 +2572,7 @@ probability.martingale.upcrossing: 'No'
 probability.moments: 'No'
 probability.notation: 'No'
 probability.probability_mass_function.basic: Yes mathlib4#3865 4ac69b290818724c159de091daa3acd31da0ee6d
-probability.probability_mass_function.constructions: No mathlib4#3928 4ac69b290818724c159de091daa3acd31da0ee6d
+probability.probability_mass_function.constructions: Yes mathlib4#3928 4ac69b290818724c159de091daa3acd31da0ee6d
 probability.probability_mass_function.monad: Yes mathlib4#3876 4ac69b290818724c159de091daa3acd31da0ee6d
 probability.probability_mass_function.uniform: 'No'
 probability.process.adapted: 'No'
@@ -3025,7 +3025,7 @@ topology.sets.opens: Yes mathlib4#2118 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.sets.order: Yes mathlib4#2232 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.sheaves.abelian: Yes mathlib4#3949 ac3ae212f394f508df43e37aa093722fa9b65d31
 topology.sheaves.forget: 'No'
-topology.sheaves.functors: No mathlib4#4392 85d6221d32c37e68f05b2e42cde6cee658dae5e9
+topology.sheaves.functors: Yes mathlib4#4392 85d6221d32c37e68f05b2e42cde6cee658dae5e9
 topology.sheaves.limits: Yes mathlib4#4096 70fd9563a21e7b963887c9360bd29b2393e6225a
 topology.sheaves.local_predicate: 'No'
 topology.sheaves.locally_surjective: 'No'

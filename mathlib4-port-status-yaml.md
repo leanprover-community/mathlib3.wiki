@@ -14181,14 +14181,9 @@ number_theory.number_field.norm:
 number_theory.number_field.units:
   ported: false
 number_theory.padics.hensel:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/Padics/Hensel.lean
   mathlib4_pr: 4344
-  ported: false
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
@@ -14381,14 +14376,9 @@ order.category.FinBddDistLat:
 order.category.FinBoolAlg:
   ported: false
 order.category.FinPartOrd:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Order/Category/FinPartOrd.lean
   mathlib4_pr: 3831
-  ported: false
+  ported: true
   source:
     commit: 937b1c59c58710ef8ed91f8727ef402d49d621a2
     repo: leanprover-community/mathlib
@@ -15266,14 +15256,9 @@ probability.probability_mass_function.basic:
     commit: 4ac69b290818724c159de091daa3acd31da0ee6d
     repo: leanprover-community/mathlib
 probability.probability_mass_function.constructions:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Probability/ProbabilityMassFunction/Constructions.lean
   mathlib4_pr: 3928
-  ported: false
+  ported: true
   source:
     commit: 4ac69b290818724c159de091daa3acd31da0ee6d
     repo: leanprover-community/mathlib
@@ -17964,14 +17949,9 @@ topology.sheaves.abelian:
 topology.sheaves.forget:
   ported: false
 topology.sheaves.functors:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Sheaves/Functors.lean
   mathlib4_pr: 4392
-  ported: false
+  ported: true
   source:
     commit: 85d6221d32c37e68f05b2e42cde6cee658dae5e9
     repo: leanprover-community/mathlib
