@@ -759,7 +759,7 @@ analysis.normed_space.matrix_exponential: 'No'
 analysis.normed_space.mazur_ulam: Yes mathlib4#4145 78261225eb5cedc61c5c74ecb44e5b385d13b733
 analysis.normed_space.multilinear: Yes mathlib4#4057 284fdd2962e67d2932fa3a79ce19fcf92d38e228
 analysis.normed_space.operator_norm: Yes mathlib4#3903 91862a6001a8b6ae3f261cdd8eea42f6ac596886
-analysis.normed_space.pi_Lp: No mathlib4#4345 13bce9a6b6c44f6b4c91ac1c1d2a816e2533d395
+analysis.normed_space.pi_Lp: Yes mathlib4#4345 13bce9a6b6c44f6b4c91ac1c1d2a816e2533d395
 analysis.normed_space.pointwise: Yes mathlib4#3479 bc91ed7093bf098d253401e69df601fc33dde156
 analysis.normed_space.quaternion_exponential: 'No'
 analysis.normed_space.ray: Yes mathlib4#3392 92ca63f0fb391a9ca5f22d2409a6080e786d99f7

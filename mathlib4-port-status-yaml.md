@@ -4330,14 +4330,9 @@ analysis.normed_space.operator_norm:
     commit: 91862a6001a8b6ae3f261cdd8eea42f6ac596886
     repo: leanprover-community/mathlib
 analysis.normed_space.pi_Lp:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/PiLp.lean
   mathlib4_pr: 4345
-  ported: false
+  ported: true
   source:
     commit: 13bce9a6b6c44f6b4c91ac1c1d2a816e2533d395
     repo: leanprover-community/mathlib
