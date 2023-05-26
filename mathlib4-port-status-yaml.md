@@ -4685,8 +4685,6 @@ category_theory.abelian.exact:
     repo: leanprover-community/mathlib
 category_theory.abelian.ext:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: bfd4f2
     name: delegated
   - color: 006B75
