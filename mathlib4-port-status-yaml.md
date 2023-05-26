@@ -332,7 +332,19 @@ algebra.category.Group.filtered_colimits:
     commit: c43486ecf2a5a17479a32ce09e4818924145e90e
     repo: leanprover-community/mathlib
 algebra.category.Group.images:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Algebra/Category/GroupCat/Images.lean
+  mathlib4_pr: 4403
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 algebra.category.Group.injective:
   mathlib4_file: Mathlib/Algebra/Category/GroupCat/Injective.lean
   mathlib4_pr: 3908
