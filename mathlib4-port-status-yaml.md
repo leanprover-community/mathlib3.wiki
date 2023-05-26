@@ -4658,7 +4658,12 @@ category_theory.abelian.exact:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 category_theory.abelian.ext:
+  mathlib4_file: Mathlib/CategoryTheory/Abelian/Ext.lean
+  mathlib4_pr: 4401
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.abelian.functor_category:
   mathlib4_file: Mathlib/CategoryTheory/Abelian/FunctorCategory.lean
   mathlib4_pr: 3327
@@ -4718,13 +4723,8 @@ category_theory.abelian.opposite:
     commit: a5ff45a1c92c278b03b52459a620cfd9c49ebc80
     repo: leanprover-community/mathlib
 category_theory.abelian.projective:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Projective.lean
-  mathlib4_pr: 4322
+  mathlib4_pr: 4401
   ported: false
   source:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
