@@ -3762,7 +3762,17 @@ analysis.inner_product_space.lax_milgram:
 analysis.inner_product_space.orientation:
   ported: false
 analysis.inner_product_space.orthogonal:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/InnerProductSpace/Orthogonal.lean
+  mathlib4_pr: 4363
   ported: false
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 analysis.inner_product_space.pi_L2:
   ported: false
 analysis.inner_product_space.positive:
