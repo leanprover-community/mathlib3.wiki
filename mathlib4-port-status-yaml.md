@@ -13450,6 +13450,8 @@ measure_theory.function.lp_order:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/LpOrder.lean
   mathlib4_pr: 4374
   ported: false
@@ -13468,6 +13470,8 @@ measure_theory.function.lp_space:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/LpSpace.lean
   mathlib4_pr: 4374
   ported: false
@@ -17644,7 +17648,19 @@ topology.metric_space.hausdorff_distance:
     commit: bc91ed7093bf098d253401e69df601fc33dde156
     repo: leanprover-community/mathlib
 topology.metric_space.holder:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Topology/MetricSpace/Holder.lean
+  mathlib4_pr: 4381
   ported: false
+  source:
+    commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
+    repo: leanprover-community/mathlib
 topology.metric_space.infsep:
   mathlib4_file: Mathlib/Topology/MetricSpace/Infsep.lean
   mathlib4_pr: 2613
