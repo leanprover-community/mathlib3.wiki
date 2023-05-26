@@ -780,7 +780,9 @@ analysis.normed_space.units: Yes mathlib4#3856 9a59dcb7a2d06bf55da57b90301692199
 analysis.normed_space.weak_dual: Yes mathlib4#4351 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.p_series: Yes mathlib4#4182 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 analysis.quaternion: 'No'
-analysis.schwartz_space: 'No'
+analysis.schwartz_space: 'No Please wait for mathlib3#18649 and mathlib3#18755
+
+  '
 analysis.seminorm: Yes mathlib4#3484 09079525fd01b3dda35e96adaa08d2f943e1648c
 analysis.special_functions.arsinh: 'No'
 analysis.special_functions.bernstein: 'No'

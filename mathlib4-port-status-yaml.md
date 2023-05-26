@@ -4397,6 +4397,10 @@ analysis.p_series:
 analysis.quaternion:
   ported: false
 analysis.schwartz_space:
+  comment:
+    message: 'Please wait for mathlib3#18649 and mathlib3#18755
+
+      '
   ported: false
 analysis.seminorm:
   mathlib4_file: Mathlib/Analysis/Seminorm.lean
@@ -12614,6 +12618,8 @@ linear_algebra.matrix.bilinear_form:
     name: help-wanted
   - color: e899cd
     name: WIP
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/BilinearForm.lean
