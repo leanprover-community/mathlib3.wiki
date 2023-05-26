@@ -287,10 +287,10 @@ algebra.category.Group.Z_Module_equivalence:
     repo: leanprover-community/mathlib
 algebra.category.Group.abelian:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/GroupCat/Abelian.lean
   mathlib4_pr: 4380
   ported: false
@@ -430,10 +430,10 @@ algebra.category.Module.filtered_colimits:
   ported: false
 algebra.category.Module.images:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Images.lean
   mathlib4_pr: 4385
   ported: false
@@ -3787,10 +3787,10 @@ analysis.inner_product_space.calculus:
   ported: false
 analysis.inner_product_space.conformal_linear_map:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/ConformalLinearMap.lean
   mathlib4_pr: 4378
   ported: false
@@ -4371,10 +4371,10 @@ analysis.normed_space.units:
     repo: leanprover-community/mathlib
 analysis.normed_space.weak_dual:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/WeakDual.lean
   mathlib4_pr: 4351
   ported: false
@@ -11443,10 +11443,10 @@ geometry.euclidean.angle.unoriented.affine:
   ported: false
 geometry.euclidean.angle.unoriented.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Geometry/Euclidean/Angle/Unoriented/Basic.lean
   mathlib4_pr: 4376
   ported: false
@@ -11463,10 +11463,10 @@ geometry.euclidean.circumcenter:
   ported: false
 geometry.euclidean.inversion:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Geometry/Euclidean/Inversion.lean
   mathlib4_pr: 4375
   ported: false
@@ -13516,10 +13516,10 @@ measure_theory.function.special_functions.basic:
     repo: leanprover-community/mathlib
 measure_theory.function.special_functions.inner:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Function/SpecialFunctions/Inner.lean
   mathlib4_pr: 4377
   ported: false
