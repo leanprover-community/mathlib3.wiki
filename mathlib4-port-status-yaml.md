@@ -3820,7 +3820,21 @@ analysis.inner_product_space.pi_L2:
 analysis.inner_product_space.positive:
   ported: false
 analysis.inner_product_space.projection:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/InnerProductSpace/Projection.lean
+  mathlib4_pr: 4393
   ported: false
+  source:
+    commit: 67e606eaea14c7854bdc556bd53d98aefdf76ec0
+    repo: leanprover-community/mathlib
 analysis.inner_product_space.rayleigh:
   ported: false
 analysis.inner_product_space.spectrum:
@@ -4289,8 +4303,8 @@ analysis.normed_space.operator_norm:
     repo: leanprover-community/mathlib
 analysis.normed_space.pi_Lp:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/NormedSpace/PiLp.lean
