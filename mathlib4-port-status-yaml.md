@@ -13481,7 +13481,21 @@ measure_theory.function.strongly_measurable.basic:
     commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
     repo: leanprover-community/mathlib
 measure_theory.function.strongly_measurable.inner:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: acff3f
+    name: easy
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/MeasureTheory/Function/StronglyMeasurable/Inner.lean
+  mathlib4_pr: 4371
   ported: false
+  source:
+    commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
+    repo: leanprover-community/mathlib
 measure_theory.function.strongly_measurable.lp:
   ported: false
 measure_theory.function.uniform_integrable:

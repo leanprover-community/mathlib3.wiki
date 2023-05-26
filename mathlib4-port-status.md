@@ -2246,7 +2246,7 @@ measure_theory.function.special_functions.basic: Yes mathlib4#4175 83a66c8775fa1
 measure_theory.function.special_functions.inner: 'No'
 measure_theory.function.special_functions.is_R_or_C: Yes mathlib4#4194 83a66c8775fa14ee5180c85cab98e970956401ad
 measure_theory.function.strongly_measurable.basic: Yes mathlib4#4226 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
-measure_theory.function.strongly_measurable.inner: 'No'
+measure_theory.function.strongly_measurable.inner: No mathlib4#4371 46b633fd842bef9469441c0209906f6dddd2b4f5
 measure_theory.function.strongly_measurable.lp: 'No'
 measure_theory.function.uniform_integrable: 'No'
 measure_theory.group.action: No mathlib4#4105 f2ce6086713c78a7f880485f7917ea547a215982
