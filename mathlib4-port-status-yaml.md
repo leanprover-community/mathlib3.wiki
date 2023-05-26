@@ -13480,7 +13480,8 @@ measure_theory.function.lp_order:
     repo: leanprover-community/mathlib
 measure_theory.function.lp_space:
   comment:
-    message: 'Please wait for mathlib3#19083
+    message: 'Please wait for mathlib3#19083, and then for @eric-wieser to split the
+      file
 
       '
   labels:
