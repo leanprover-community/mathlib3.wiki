@@ -2199,7 +2199,7 @@ measure_theory.constructions.borel_space.continuous_linear_map: Yes mathlib4#416
 measure_theory.constructions.borel_space.metrizable: Yes mathlib4#4222 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.constructions.pi: 'No'
 measure_theory.constructions.polish: Yes mathlib4#4064 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
-measure_theory.constructions.prod.basic: No mathlib4#4168 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+measure_theory.constructions.prod.basic: No mathlib4#4168 3b88f4005dc2e28d42f974cc1ce838f0dafb39b8
 measure_theory.constructions.prod.integral: 'No'
 measure_theory.covering.besicovitch: 'No'
 measure_theory.covering.besicovitch_vector_space: 'No'

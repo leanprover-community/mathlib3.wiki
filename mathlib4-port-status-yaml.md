@@ -13318,13 +13318,11 @@ measure_theory.constructions.prod.basic:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/MeasureTheory/Constructions/Prod/Basic.lean
   mathlib4_pr: 4168
   ported: false
   source:
-    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    commit: 3b88f4005dc2e28d42f974cc1ce838f0dafb39b8
     repo: leanprover-community/mathlib
 measure_theory.constructions.prod.integral:
   ported: false
