@@ -2886,10 +2886,10 @@ algebraic_geometry.ringed_space:
   ported: false
 algebraic_geometry.sheafed_space:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicGeometry/SheafedSpace.lean
   mathlib4_pr: 4405
   ported: false
@@ -4331,10 +4331,10 @@ analysis.normed_space.operator_norm:
     repo: leanprover-community/mathlib
 analysis.normed_space.pi_Lp:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/PiLp.lean
   mathlib4_pr: 4345
   ported: false
