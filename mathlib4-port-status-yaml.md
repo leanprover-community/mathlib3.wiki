@@ -3829,16 +3829,9 @@ analysis.inner_product_space.pi_L2:
 analysis.inner_product_space.positive:
   ported: false
 analysis.inner_product_space.projection:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/Projection.lean
   mathlib4_pr: 4393
-  ported: false
+  ported: true
   source:
     commit: 67e606eaea14c7854bdc556bd53d98aefdf76ec0
     repo: leanprover-community/mathlib
@@ -11470,6 +11463,8 @@ geometry.euclidean.angle.sphere:
   ported: false
 geometry.euclidean.angle.unoriented.affine:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   - color: E96E5B

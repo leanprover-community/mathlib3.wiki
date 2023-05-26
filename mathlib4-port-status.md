@@ -681,7 +681,7 @@ analysis.inner_product_space.orientation: 'No'
 analysis.inner_product_space.orthogonal: Yes mathlib4#4363 f0c8bf9245297a541f468be517f1bde6195105e9
 analysis.inner_product_space.pi_L2: 'No'
 analysis.inner_product_space.positive: 'No'
-analysis.inner_product_space.projection: No mathlib4#4393 67e606eaea14c7854bdc556bd53d98aefdf76ec0
+analysis.inner_product_space.projection: Yes mathlib4#4393 67e606eaea14c7854bdc556bd53d98aefdf76ec0
 analysis.inner_product_space.rayleigh: 'No'
 analysis.inner_product_space.spectrum: 'No'
 analysis.inner_product_space.symmetric: Yes mathlib4#4367 3f655f5297b030a87d641ad4e825af8d9679eb0b
