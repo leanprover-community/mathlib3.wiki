@@ -524,8 +524,6 @@ algebra.category.Ring.constructions:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/Category/Ring/Constructions.lean
   mathlib4_pr: 4366
   ported: false
@@ -2828,6 +2826,8 @@ algebraic_geometry.prime_spectrum.maximal:
     repo: leanprover-community/mathlib
 algebraic_geometry.prime_spectrum.noetherian:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicGeometry/PrimeSpectrum/Noetherian.lean
@@ -3810,8 +3810,8 @@ analysis.inner_product_space.spectrum:
   ported: false
 analysis.inner_product_space.symmetric:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/Symmetric.lean
