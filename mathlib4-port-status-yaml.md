@@ -394,7 +394,19 @@ algebra.category.Module.basic:
     commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
     repo: leanprover-community/mathlib
 algebra.category.Module.biproducts:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Biproducts.lean
+  mathlib4_pr: 4386
   ported: false
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 algebra.category.Module.change_of_rings:
   labels:
   - color: cc317c
@@ -15948,7 +15960,12 @@ ring_theory.polynomial.cyclotomic.expand:
 ring_theory.polynomial.cyclotomic.roots:
   ported: false
 ring_theory.polynomial.dickson:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Polynomial/Dickson.lean
+  mathlib4_pr: 4382
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 ring_theory.polynomial.eisenstein.basic:
   mathlib4_file: Mathlib/RingTheory/Polynomial/Eisenstein/Basic.lean
   mathlib4_pr: 3382

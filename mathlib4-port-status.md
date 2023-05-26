@@ -100,7 +100,7 @@ algebra.category.Module.abelian: Yes mathlib4#4299 09f981f72d43749f1fa072deade82
 algebra.category.Module.adjunctions: 'No'
 algebra.category.Module.algebra: 'No'
 algebra.category.Module.basic: Yes mathlib4#3260 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
-algebra.category.Module.biproducts: 'No'
+algebra.category.Module.biproducts: No mathlib4#4386 f0c8bf9245297a541f468be517f1bde6195105e9
 algebra.category.Module.change_of_rings: No mathlib4#4300 56b71f0b55c03f70332b862e65c3aa1aa1249ca1
 algebra.category.Module.colimits: No mathlib4#4282 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Module.epi_mono: Yes mathlib4#3413 70fd9563a21e7b963887c9360bd29b2393e6225a
@@ -2708,7 +2708,7 @@ ring_theory.polynomial.cyclotomic.basic: 'No'
 ring_theory.polynomial.cyclotomic.eval: 'No'
 ring_theory.polynomial.cyclotomic.expand: 'No'
 ring_theory.polynomial.cyclotomic.roots: 'No'
-ring_theory.polynomial.dickson: 'No'
+ring_theory.polynomial.dickson: Yes mathlib4#4382 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.polynomial.eisenstein.basic: Yes mathlib4#3382 2032a878972d5672e7c27c957e7a6e297b044973
 ring_theory.polynomial.eisenstein.is_integral: 'No'
 ring_theory.polynomial.gauss_lemma: 'No'
