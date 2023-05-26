@@ -13437,7 +13437,21 @@ measure_theory.function.l1_space:
       mathlib3#19081
 
       '
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/MeasureTheory/Function/L1Space.lean
+  mathlib4_pr: 4383
   ported: false
+  source:
+    commit: 9b33e5f30c5f161e1d1b16b6b9b922bf49943377
+    repo: leanprover-community/mathlib
 measure_theory.function.l2_space:
   ported: false
 measure_theory.function.locally_integrable:
@@ -13453,7 +13467,7 @@ measure_theory.function.lp_order:
   - color: E96E5B
     name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/LpOrder.lean
-  mathlib4_pr: 4374
+  mathlib4_pr: 4383
   ported: false
   source:
     commit: 5dc275ec639221ca4d5f56938eb966f6ad9bc89f
@@ -13473,7 +13487,7 @@ measure_theory.function.lp_space:
   - color: E96E5B
     name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/LpSpace.lean
-  mathlib4_pr: 4374
+  mathlib4_pr: 4383
   ported: false
   source:
     commit: 8f9fea08977f7e450770933ee6abb20733b47c92

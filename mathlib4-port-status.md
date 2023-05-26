@@ -2227,14 +2227,14 @@ measure_theory.function.egorov: Yes mathlib4#4333 f2ce6086713c78a7f880485f7917ea
 measure_theory.function.ess_sup: Yes mathlib4#4098 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.function.floor: Yes mathlib4#4166 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.function.jacobian: 'No'
-measure_theory.function.l1_space: 'No Please wait for mathlib3#19073, which depends
-  on mathlib3#19080 and mathlib3#19081
+measure_theory.function.l1_space: 'No mathlib4#4383 9b33e5f30c5f161e1d1b16b6b9b922bf49943377
+  Please wait for mathlib3#19073, which depends on mathlib3#19080 and mathlib3#19081
 
   '
 measure_theory.function.l2_space: 'No'
 measure_theory.function.locally_integrable: 'No'
-measure_theory.function.lp_order: No mathlib4#4374 5dc275ec639221ca4d5f56938eb966f6ad9bc89f
-measure_theory.function.lp_space: 'No mathlib4#4374 8f9fea08977f7e450770933ee6abb20733b47c92
+measure_theory.function.lp_order: No mathlib4#4383 5dc275ec639221ca4d5f56938eb966f6ad9bc89f
+measure_theory.function.lp_space: 'No mathlib4#4383 8f9fea08977f7e450770933ee6abb20733b47c92
   Please wait for mathlib3#19083
 
   '
