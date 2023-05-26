@@ -11500,10 +11500,10 @@ geometry.manifold.complex:
   ported: false
 geometry.manifold.conformal_groupoid:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Geometry/Manifold/ConformalGroupoid.lean
   mathlib4_pr: 4372
   ported: false
@@ -18002,7 +18002,15 @@ topology.sheaves.sheaf_condition.opens_le_cover:
     commit: 85d6221d32c37e68f05b2e42cde6cee658dae5e9
     repo: leanprover-community/mathlib
 topology.sheaves.sheaf_condition.pairwise_intersections:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Sheaves/SheafCondition/PairwiseIntersections.lean
+  mathlib4_pr: 4384
   ported: false
+  source:
+    commit: 8a318021995877a44630c898d0b2bc376fceef3b
+    repo: leanprover-community/mathlib
 topology.sheaves.sheaf_condition.sites:
   mathlib4_file: Mathlib/Topology/Sheaves/SheafCondition/Sites.lean
   mathlib4_pr: 4150
