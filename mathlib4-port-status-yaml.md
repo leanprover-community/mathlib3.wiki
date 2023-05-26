@@ -3798,10 +3798,10 @@ analysis.inner_product_space.orientation:
   ported: false
 analysis.inner_product_space.orthogonal:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/Orthogonal.lean
   mathlib4_pr: 4363
   ported: false
@@ -3820,10 +3820,10 @@ analysis.inner_product_space.spectrum:
   ported: false
 analysis.inner_product_space.symmetric:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/Symmetric.lean
   mathlib4_pr: 4367
   ported: false
@@ -13433,14 +13433,14 @@ measure_theory.function.lp_space:
 
       '
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/LpSpace.lean
   mathlib4_pr: 4341
   ported: false
@@ -15608,10 +15608,10 @@ ring_theory.integral_closure:
     repo: leanprover-community/mathlib
 ring_theory.integral_domain:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/IntegralDomain.lean
   mathlib4_pr: 4362
   ported: false
