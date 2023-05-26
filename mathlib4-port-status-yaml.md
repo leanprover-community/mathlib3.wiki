@@ -15665,6 +15665,8 @@ ring_theory.is_tensor_product:
     repo: leanprover-community/mathlib
 ring_theory.jacobson:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: e899cd
     name: WIP
   - color: 006B75
@@ -17981,14 +17983,9 @@ topology.sheaves.sheaf_condition.opens_le_cover:
     commit: 85d6221d32c37e68f05b2e42cde6cee658dae5e9
     repo: leanprover-community/mathlib
 topology.sheaves.sheaf_condition.pairwise_intersections:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Sheaves/SheafCondition/PairwiseIntersections.lean
   mathlib4_pr: 4384
-  ported: false
+  ported: true
   source:
     commit: 8a318021995877a44630c898d0b2bc376fceef3b
     repo: leanprover-community/mathlib
