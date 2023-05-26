@@ -1985,7 +1985,7 @@ group_theory.semidirect_product: Yes mathlib4#1878 f7fc89d5d5ff1db2d1242c7bb0e90
 group_theory.solvable: Yes mathlib4#2221 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 group_theory.specific_groups.alternating: Yes mathlib4#3371 0f6670b8af2dff699de1c0b4b49039b31bc13c46
 group_theory.specific_groups.cyclic: Yes mathlib4#4316 0f6670b8af2dff699de1c0b4b49039b31bc13c46
-group_theory.specific_groups.dihedral: 'No'
+group_theory.specific_groups.dihedral: No mathlib4#4370 70fd9563a21e7b963887c9360bd29b2393e6225a
 group_theory.specific_groups.quaternion: 'No'
 group_theory.subgroup.actions: Yes mathlib4#1850 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 group_theory.subgroup.basic: Yes mathlib4#1797 6b60020790e39e77bfd633ba3d5562ff82e52c79

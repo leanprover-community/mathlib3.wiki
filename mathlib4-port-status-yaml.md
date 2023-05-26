@@ -11953,7 +11953,17 @@ group_theory.specific_groups.cyclic:
     commit: 0f6670b8af2dff699de1c0b4b49039b31bc13c46
     repo: leanprover-community/mathlib
 group_theory.specific_groups.dihedral:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/GroupTheory/SpecificGroups/Dihedral.lean
+  mathlib4_pr: 4370
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 group_theory.specific_groups.quaternion:
   ported: false
 group_theory.subgroup.actions:
