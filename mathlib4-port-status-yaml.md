@@ -2886,8 +2886,12 @@ algebraic_geometry.ringed_space:
   ported: false
 algebraic_geometry.sheafed_space:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/AlgebraicGeometry/SheafedSpace.lean
   mathlib4_pr: 4405
   ported: false
@@ -11521,7 +11525,17 @@ geometry.euclidean.angle.unoriented.conformal:
 geometry.euclidean.angle.unoriented.right_angle:
   ported: false
 geometry.euclidean.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Geometry/Euclidean/Basic.lean
+  mathlib4_pr: 4406
   ported: false
+  source:
+    commit: 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
+    repo: leanprover-community/mathlib
 geometry.euclidean.circumcenter:
   ported: false
 geometry.euclidean.inversion:
@@ -18012,7 +18026,15 @@ topology.sheaves.abelian:
     commit: ac3ae212f394f508df43e37aa093722fa9b65d31
     repo: leanprover-community/mathlib
 topology.sheaves.forget:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Sheaves/Forget.lean
+  mathlib4_pr: 4407
   ported: false
+  source:
+    commit: 85d6221d32c37e68f05b2e42cde6cee658dae5e9
+    repo: leanprover-community/mathlib
 topology.sheaves.functors:
   mathlib4_file: Mathlib/Topology/Sheaves/Functors.lean
   mathlib4_pr: 4392

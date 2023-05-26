@@ -1887,7 +1887,7 @@ geometry.euclidean.angle.unoriented.affine: No mathlib4#4400 46b633fd842bef94694
 geometry.euclidean.angle.unoriented.basic: Yes mathlib4#4376 46b633fd842bef9469441c0209906f6dddd2b4f5
 geometry.euclidean.angle.unoriented.conformal: Yes mathlib4#4397 46b633fd842bef9469441c0209906f6dddd2b4f5
 geometry.euclidean.angle.unoriented.right_angle: 'No'
-geometry.euclidean.basic: 'No'
+geometry.euclidean.basic: No mathlib4#4406 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
 geometry.euclidean.circumcenter: 'No'
 geometry.euclidean.inversion: Yes mathlib4#4375 46b633fd842bef9469441c0209906f6dddd2b4f5
 geometry.euclidean.monge_point: 'No'
@@ -3026,7 +3026,7 @@ topology.sets.compacts: Yes mathlib4#2265 8c1b484d6a214e059531e22f1be9898ed6c1fd
 topology.sets.opens: Yes mathlib4#2118 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.sets.order: Yes mathlib4#2232 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.sheaves.abelian: Yes mathlib4#3949 ac3ae212f394f508df43e37aa093722fa9b65d31
-topology.sheaves.forget: 'No'
+topology.sheaves.forget: No mathlib4#4407 85d6221d32c37e68f05b2e42cde6cee658dae5e9
 topology.sheaves.functors: Yes mathlib4#4392 85d6221d32c37e68f05b2e42cde6cee658dae5e9
 topology.sheaves.limits: Yes mathlib4#4096 70fd9563a21e7b963887c9360bd29b2393e6225a
 topology.sheaves.local_predicate: 'No'
