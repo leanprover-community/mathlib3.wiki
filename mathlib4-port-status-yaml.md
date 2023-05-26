@@ -11469,7 +11469,19 @@ geometry.euclidean.angle.unoriented.basic:
     commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
     repo: leanprover-community/mathlib
 geometry.euclidean.angle.unoriented.conformal:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Geometry/Euclidean/Angle/Unoriented/Conformal.lean
+  mathlib4_pr: 4397
   ported: false
+  source:
+    commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
+    repo: leanprover-community/mathlib
 geometry.euclidean.angle.unoriented.right_angle:
   ported: false
 geometry.euclidean.basic:
@@ -13490,8 +13502,7 @@ measure_theory.function.lp_order:
     repo: leanprover-community/mathlib
 measure_theory.function.lp_space:
   comment:
-    message: 'Please wait for mathlib3#19083, and then for @eric-wieser to split the
-      file
+    message: 'Please wait for mathlib3#19083, and [this Zulip thread](https://leanprover.zulipchat.com/#narrow/stream/113488-general/topic/Splitting.20file.23measure_theory.2Ffunction.2Flp_space/near/361359360)
 
       '
   labels:
@@ -14020,8 +14031,8 @@ number_theory.bernoulli:
     repo: leanprover-community/mathlib
 number_theory.bernoulli_polynomials:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/NumberTheory/BernoulliPolynomials.lean
