@@ -17944,8 +17944,12 @@ topology.sheaves.forget:
   ported: false
 topology.sheaves.functors:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/Sheaves/Functors.lean
   mathlib4_pr: 4392
   ported: false
@@ -17994,7 +17998,15 @@ topology.sheaves.sheaf:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 topology.sheaves.sheaf_condition.equalizer_products:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Sheaves/SheafCondition/EqualizerProducts.lean
+  mathlib4_pr: 4394
   ported: false
+  source:
+    commit: 85d6221d32c37e68f05b2e42cde6cee658dae5e9
+    repo: leanprover-community/mathlib
 topology.sheaves.sheaf_condition.opens_le_cover:
   mathlib4_file: Mathlib/Topology/Sheaves/SheafCondition/OpensLeCover.lean
   mathlib4_pr: 4273
