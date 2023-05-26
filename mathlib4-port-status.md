@@ -1882,7 +1882,7 @@ geometry.euclidean.angle.oriented.right_angle: 'No'
 geometry.euclidean.angle.oriented.rotation: 'No'
 geometry.euclidean.angle.sphere: 'No'
 geometry.euclidean.angle.unoriented.affine: 'No'
-geometry.euclidean.angle.unoriented.basic: 'No'
+geometry.euclidean.angle.unoriented.basic: No mathlib4#4376 46b633fd842bef9469441c0209906f6dddd2b4f5
 geometry.euclidean.angle.unoriented.conformal: 'No'
 geometry.euclidean.angle.unoriented.right_angle: 'No'
 geometry.euclidean.basic: 'No'

@@ -11432,7 +11432,19 @@ geometry.euclidean.angle.sphere:
 geometry.euclidean.angle.unoriented.affine:
   ported: false
 geometry.euclidean.angle.unoriented.basic:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Geometry/Euclidean/Angle/Unoriented/Basic.lean
+  mathlib4_pr: 4376
   ported: false
+  source:
+    commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
+    repo: leanprover-community/mathlib
 geometry.euclidean.angle.unoriented.conformal:
   ported: false
 geometry.euclidean.angle.unoriented.right_angle:
@@ -13440,8 +13452,6 @@ measure_theory.function.lp_order:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/LpOrder.lean
   mathlib4_pr: 4374
   ported: false
@@ -13460,8 +13470,6 @@ measure_theory.function.lp_space:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/LpSpace.lean
   mathlib4_pr: 4374
   ported: false
