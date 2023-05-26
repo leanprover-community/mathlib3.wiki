@@ -333,10 +333,10 @@ algebra.category.Group.filtered_colimits:
     repo: leanprover-community/mathlib
 algebra.category.Group.images:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/GroupCat/Images.lean
   mathlib4_pr: 4403
   ported: false
@@ -3825,10 +3825,10 @@ analysis.inner_product_space.conformal_linear_map:
     repo: leanprover-community/mathlib
 analysis.inner_product_space.dual:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/Dual.lean
   mathlib4_pr: 4402
   ported: false
@@ -11508,10 +11508,10 @@ geometry.euclidean.angle.sphere:
   ported: false
 geometry.euclidean.angle.unoriented.affine:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Geometry/Euclidean/Angle/Unoriented/Affine.lean
   mathlib4_pr: 4400
   ported: false
