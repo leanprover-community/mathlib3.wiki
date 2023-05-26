@@ -337,8 +337,6 @@ algebra.category.Group.images:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/Category/GroupCat/Images.lean
   mathlib4_pr: 4403
   ported: false
@@ -11503,8 +11501,6 @@ geometry.euclidean.angle.unoriented.affine:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Geometry/Euclidean/Angle/Unoriented/Affine.lean
   mathlib4_pr: 4400
   ported: false
