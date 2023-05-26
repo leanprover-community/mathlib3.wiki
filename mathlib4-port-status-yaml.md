@@ -1855,12 +1855,12 @@ algebra.order.absolute_value:
   - labels:
     - color: cc317c
       name: help-wanted
-    - color: ffee44
-      name: awaiting-review
     - color: f99094
       name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 1238
   ported: true
   source:
@@ -2051,12 +2051,12 @@ algebra.order.hom.basic:
   - labels:
     - color: cc317c
       name: help-wanted
-    - color: ffee44
-      name: awaiting-review
     - color: f99094
       name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 1238
   ported: true
   source:
@@ -11469,7 +11469,17 @@ geometry.euclidean.angle.oriented.rotation:
 geometry.euclidean.angle.sphere:
   ported: false
 geometry.euclidean.angle.unoriented.affine:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Geometry/Euclidean/Angle/Unoriented/Affine.lean
+  mathlib4_pr: 4400
   ported: false
+  source:
+    commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
+    repo: leanprover-community/mathlib
 geometry.euclidean.angle.unoriented.basic:
   mathlib4_file: Mathlib/Geometry/Euclidean/Angle/Unoriented/Basic.lean
   mathlib4_pr: 4376
@@ -11479,10 +11489,10 @@ geometry.euclidean.angle.unoriented.basic:
     repo: leanprover-community/mathlib
 geometry.euclidean.angle.unoriented.conformal:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Geometry/Euclidean/Angle/Unoriented/Conformal.lean
   mathlib4_pr: 4397
   ported: false
@@ -12635,10 +12645,6 @@ linear_algebra.matrix.basis:
     repo: leanprover-community/mathlib
 linear_algebra.matrix.bilinear_form:
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: e899cd
-    name: WIP
   - color: bfd4f2
     name: delegated
   - color: 006B75
