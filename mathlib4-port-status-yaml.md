@@ -11529,8 +11529,6 @@ geometry.euclidean.monge_point:
   ported: false
 geometry.euclidean.sphere.basic:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
