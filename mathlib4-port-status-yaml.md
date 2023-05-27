@@ -14345,8 +14345,8 @@ number_theory.padics.padic_val:
     repo: leanprover-community/mathlib
 number_theory.padics.ring_homs:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/NumberTheory/Padics/RingHoms.lean
@@ -18168,14 +18168,9 @@ topology.sheaves.sheaf_condition.sites:
     commit: d39590fc8728fbf6743249802486f8c91ffe07bc
     repo: leanprover-community/mathlib
 topology.sheaves.sheaf_condition.unique_gluing:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Sheaves/SheafCondition/UniqueGluing.lean
   mathlib4_pr: 4424
-  ported: false
+  ported: true
   source:
     commit: 618ea3d5c99240cd7000d8376924906a148bf9ff
     repo: leanprover-community/mathlib
