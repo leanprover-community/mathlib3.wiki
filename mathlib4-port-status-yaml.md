@@ -11611,8 +11611,6 @@ geometry.euclidean.sphere.power:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Geometry/Euclidean/Sphere/Power.lean
   mathlib4_pr: 4418
   ported: false
