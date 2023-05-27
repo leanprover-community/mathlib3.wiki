@@ -18047,8 +18047,12 @@ topology.sheaves.abelian:
     repo: leanprover-community/mathlib
 topology.sheaves.forget:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/Sheaves/Forget.lean
   mathlib4_pr: 4407
   ported: false
