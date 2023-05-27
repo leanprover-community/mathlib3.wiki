@@ -3852,8 +3852,8 @@ analysis.inner_product_space.orthogonal:
     repo: leanprover-community/mathlib
 analysis.inner_product_space.pi_L2:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/PiL2.lean
