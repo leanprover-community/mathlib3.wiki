@@ -1083,8 +1083,8 @@ algebra.group.opposite:
   mathlib4_pr: 912
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4398
@@ -14344,7 +14344,12 @@ number_theory.padics.padic_val:
     commit: 60fa54e778c9e85d930efae172435f42fb0d71f7
     repo: leanprover-community/mathlib
 number_theory.padics.ring_homs:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/Padics/RingHoms.lean
+  mathlib4_pr: 4395
+  ported: true
+  source:
+    commit: 565eb991e264d0db702722b4bde52ee5173c9950
+    repo: leanprover-community/mathlib
 number_theory.pell:
   ported: false
 number_theory.pell_matiyasevic:
