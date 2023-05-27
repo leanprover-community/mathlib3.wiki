@@ -3862,8 +3862,6 @@ analysis.inner_product_space.lax_milgram:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/LaxMilgram.lean
   mathlib4_pr: 4415
   ported: false
