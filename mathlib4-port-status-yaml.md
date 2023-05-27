@@ -13587,10 +13587,6 @@ measure_theory.function.lp_order:
 measure_theory.function.lp_seminorm:
   ported: false
 measure_theory.function.lp_space:
-  comment:
-    message: 'Please wait for [this Zulip thread](https://leanprover.zulipchat.com/#narrow/stream/113488-general/topic/Splitting.20file.23measure_theory.2Ffunction.2Flp_space/near/361359360)
-
-      '
   labels:
   - color: e899cd
     name: WIP
