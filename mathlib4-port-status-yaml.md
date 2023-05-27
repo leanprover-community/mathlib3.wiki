@@ -4446,7 +4446,17 @@ analysis.special_functions.arsinh:
 analysis.special_functions.bernstein:
   ported: false
 analysis.special_functions.compare_exp:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/CompareExp.lean
+  mathlib4_pr: 4412
   ported: false
+  source:
+    commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
+    repo: leanprover-community/mathlib
 analysis.special_functions.complex.arg:
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Complex/Arg.lean
   mathlib4_pr: 4041
