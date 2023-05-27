@@ -3868,7 +3868,17 @@ analysis.inner_product_space.orthogonal:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
 analysis.inner_product_space.pi_L2:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/InnerProductSpace/PiL2.lean
+  mathlib4_pr: 4420
   ported: false
+  source:
+    commit: 13bce9a6b6c44f6b4c91ac1c1d2a816e2533d395
+    repo: leanprover-community/mathlib
 analysis.inner_product_space.positive:
   ported: false
 analysis.inner_product_space.projection:
