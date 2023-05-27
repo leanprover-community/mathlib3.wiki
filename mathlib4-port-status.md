@@ -2236,6 +2236,7 @@ measure_theory.function.l1_space: 'No mathlib4#4383 9b33e5f30c5f161e1d1b16b6b9b9
 measure_theory.function.l2_space: 'No'
 measure_theory.function.locally_integrable: 'No'
 measure_theory.function.lp_order: No mathlib4#4383 5dc275ec639221ca4d5f56938eb966f6ad9bc89f
+measure_theory.function.lp_seminorm: 'No'
 measure_theory.function.lp_space: 'No mathlib4#4383 8f9fea08977f7e450770933ee6abb20733b47c92
   Please wait for mathlib3#19083, and [this Zulip thread](https://leanprover.zulipchat.com/#narrow/stream/113488-general/topic/Splitting.20file.23measure_theory.2Ffunction.2Flp_space/near/361359360)
 

@@ -13617,6 +13617,8 @@ measure_theory.function.lp_order:
   source:
     commit: 5dc275ec639221ca4d5f56938eb966f6ad9bc89f
     repo: leanprover-community/mathlib
+measure_theory.function.lp_seminorm:
+  ported: false
 measure_theory.function.lp_space:
   comment:
     message: 'Please wait for mathlib3#19083, and [this Zulip thread](https://leanprover.zulipchat.com/#narrow/stream/113488-general/topic/Splitting.20file.23measure_theory.2Ffunction.2Flp_space/near/361359360)
