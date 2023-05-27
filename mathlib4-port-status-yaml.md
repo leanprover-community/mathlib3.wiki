@@ -11596,10 +11596,10 @@ geometry.euclidean.sphere.basic:
     repo: leanprover-community/mathlib
 geometry.euclidean.sphere.power:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Geometry/Euclidean/Sphere/Power.lean
   mathlib4_pr: 4418
   ported: false
