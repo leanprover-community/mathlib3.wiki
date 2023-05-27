@@ -11598,23 +11598,14 @@ geometry.euclidean.inversion:
 geometry.euclidean.monge_point:
   ported: false
 geometry.euclidean.sphere.basic:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Geometry/Euclidean/Sphere/Basic.lean
-  mathlib4_pr: 4419
-  ported: false
+  mathlib4_pr: 4408
+  ported: true
   source:
     commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
     repo: leanprover-community/mathlib
 geometry.euclidean.sphere.power:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -11629,8 +11620,6 @@ geometry.euclidean.sphere.ptolemy:
   ported: false
 geometry.euclidean.sphere.second_inter:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
