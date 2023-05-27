@@ -302,14 +302,9 @@ algebra.category.Group.basic:
     commit: 524793de15bc4c52ee32d254e7d7867c7176b3af
     repo: leanprover-community/mathlib
 algebra.category.Group.biproducts:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/GroupCat/Biproducts.lean
   mathlib4_pr: 4411
-  ported: false
+  ported: true
   source:
     commit: 234ddfeaa5572bc13716dd215c6444410a679a8e
     repo: leanprover-community/mathlib
@@ -3591,14 +3586,9 @@ analysis.convex.cone.basic:
     commit: 915591b2bb3ea303648db07284a161a7f2a9e3d4
     repo: leanprover-community/mathlib
 analysis.convex.cone.dual:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Convex/Cone/Dual.lean
   mathlib4_pr: 4410
-  ported: false
+  ported: true
   source:
     commit: 915591b2bb3ea303648db07284a161a7f2a9e3d4
     repo: leanprover-community/mathlib
@@ -11624,6 +11614,8 @@ geometry.euclidean.sphere.second_inter:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Geometry/Euclidean/Sphere/SecondInter.lean
   mathlib4_pr: 4419
   ported: false
@@ -18105,14 +18097,9 @@ topology.sheaves.abelian:
     commit: ac3ae212f394f508df43e37aa093722fa9b65d31
     repo: leanprover-community/mathlib
 topology.sheaves.forget:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Sheaves/Forget.lean
   mathlib4_pr: 4407
-  ported: false
+  ported: true
   source:
     commit: 85d6221d32c37e68f05b2e42cde6cee658dae5e9
     repo: leanprover-community/mathlib

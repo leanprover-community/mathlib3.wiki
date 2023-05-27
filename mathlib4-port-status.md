@@ -84,7 +84,7 @@ algebra.category.Group.Z_Module_equivalence: Yes mathlib4#3732 bf1b813e20e108e88
 algebra.category.Group.abelian: Yes mathlib4#4380 f7baecbb54bd0f24f228576f97b1752fc3c9b318
 algebra.category.Group.adjunctions: 'No'
 algebra.category.Group.basic: Yes mathlib4#3036 524793de15bc4c52ee32d254e7d7867c7176b3af
-algebra.category.Group.biproducts: No mathlib4#4411 234ddfeaa5572bc13716dd215c6444410a679a8e
+algebra.category.Group.biproducts: Yes mathlib4#4411 234ddfeaa5572bc13716dd215c6444410a679a8e
 algebra.category.Group.colimits: Yes mathlib4#3217 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Group.epi_mono: Yes mathlib4#3871 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Group.equivalence_Group_AddGroup: Yes mathlib4#3861 47b51515e69f59bca5cf34ef456e6000fe205a69
@@ -630,7 +630,7 @@ analysis.convex.caratheodory: Yes mathlib4#3639 e6fab1dc073396d45da082c644642c4f
 analysis.convex.combination: Yes mathlib4#3598 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
 analysis.convex.complex: Yes mathlib4#3763 15730e8d0af237a2ebafeb8cfbbcf71f6160c2e9
 analysis.convex.cone.basic: Yes mathlib4#4152 915591b2bb3ea303648db07284a161a7f2a9e3d4
-analysis.convex.cone.dual: No mathlib4#4410 915591b2bb3ea303648db07284a161a7f2a9e3d4
+analysis.convex.cone.dual: Yes mathlib4#4410 915591b2bb3ea303648db07284a161a7f2a9e3d4
 analysis.convex.cone.proper: No Please wait for mathlib3#18913 and mathlib3#19008
 analysis.convex.contractible: Yes mathlib4#3983 3339976e2bcae9f1c81e620836d1eb736e3c4700
 analysis.convex.exposed: Yes mathlib4#3453 48024901a8e2a462363650c50d62248a77cbcab3
@@ -3027,7 +3027,7 @@ topology.sets.compacts: Yes mathlib4#2265 8c1b484d6a214e059531e22f1be9898ed6c1fd
 topology.sets.opens: Yes mathlib4#2118 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.sets.order: Yes mathlib4#2232 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.sheaves.abelian: Yes mathlib4#3949 ac3ae212f394f508df43e37aa093722fa9b65d31
-topology.sheaves.forget: No mathlib4#4407 85d6221d32c37e68f05b2e42cde6cee658dae5e9
+topology.sheaves.forget: Yes mathlib4#4407 85d6221d32c37e68f05b2e42cde6cee658dae5e9
 topology.sheaves.functors: Yes mathlib4#4392 85d6221d32c37e68f05b2e42cde6cee658dae5e9
 topology.sheaves.limits: Yes mathlib4#4096 70fd9563a21e7b963887c9360bd29b2393e6225a
 topology.sheaves.local_predicate: 'No'
