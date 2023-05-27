@@ -1891,8 +1891,8 @@ geometry.euclidean.basic: Yes mathlib4#4406 2de9c37fa71dde2f1c6feff19876dd6a7b15
 geometry.euclidean.circumcenter: 'No'
 geometry.euclidean.inversion: Yes mathlib4#4375 46b633fd842bef9469441c0209906f6dddd2b4f5
 geometry.euclidean.monge_point: 'No'
-geometry.euclidean.sphere.basic: No mathlib4#4408 46b633fd842bef9469441c0209906f6dddd2b4f5
-geometry.euclidean.sphere.power: 'No'
+geometry.euclidean.sphere.basic: No mathlib4#4418 46b633fd842bef9469441c0209906f6dddd2b4f5
+geometry.euclidean.sphere.power: No mathlib4#4418 46b633fd842bef9469441c0209906f6dddd2b4f5
 geometry.euclidean.sphere.ptolemy: 'No'
 geometry.euclidean.sphere.second_inter: 'No'
 geometry.euclidean.triangle: 'No'
