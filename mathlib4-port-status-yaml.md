@@ -13634,6 +13634,8 @@ measure_theory.function.simple_func_dense:
     commit: 7317149f12f55affbc900fc873d0d422485122b9
     repo: leanprover-community/mathlib
 measure_theory.function.simple_func_dense_lp:
+  comment:
+    message: Please wait for mathlib3#19111
   ported: false
 measure_theory.function.special_functions.arctan:
   ported: false
