@@ -464,7 +464,12 @@ algebra.category.Module.limits:
     commit: c43486ecf2a5a17479a32ce09e4818924145e90e
     repo: leanprover-community/mathlib
 algebra.category.Module.monoidal.basic:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Monoidal/Basic.lean
+  mathlib4_pr: 4368
+  ported: true
+  source:
+    commit: 74403a3b2551b0970855e14ef5e8fd0d6af1bfc2
+    repo: leanprover-community/mathlib
 algebra.category.Module.monoidal.closed:
   ported: false
 algebra.category.Module.monoidal.symmetric:
