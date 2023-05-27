@@ -4316,10 +4316,6 @@ analysis.normed_space.linear_isometry:
 analysis.normed_space.lp_equiv:
   ported: false
 analysis.normed_space.lp_space:
-  comment:
-    message: 'Please wait for mathlib3#19085
-
-      '
   ported: false
 analysis.normed_space.matrix_exponential:
   ported: false
@@ -4498,10 +4494,6 @@ analysis.special_functions.exp:
 analysis.special_functions.exp_deriv:
   ported: false
 analysis.special_functions.exponential:
-  comment:
-    message: 'Please wait for mathlib3#19062
-
-      '
   ported: false
 analysis.special_functions.gamma.basic:
   ported: false
@@ -8522,9 +8514,6 @@ data.fintype.prod:
     commit: 509de852e1de55e1efa8eacfa11df0823f26f226
     repo: leanprover-community/mathlib
 data.fintype.quotient:
-  comment:
-    message: please wait for [this Zulip thread](https://leanprover.zulipchat.com/#narrow/stream/217875-Is-there-code-for-X.3F/topic/quotient.2Elift_on_family/near/286096782)
-      to resolve
   mathlib4_file: Mathlib/Data/Fintype/Quotient.lean
   mathlib4_pr: 3971
   ported: true
@@ -13561,8 +13550,7 @@ measure_theory.function.jacobian:
   ported: false
 measure_theory.function.l1_space:
   comment:
-    message: 'Please wait for mathlib3#19073, which depends on mathlib3#19080 and
-      mathlib3#19081
+    message: 'Please wait for mathlib3#19073
 
       '
   labels:
@@ -13600,7 +13588,7 @@ measure_theory.function.lp_seminorm:
   ported: false
 measure_theory.function.lp_space:
   comment:
-    message: 'Please wait for mathlib3#19083, and [this Zulip thread](https://leanprover.zulipchat.com/#narrow/stream/113488-general/topic/Splitting.20file.23measure_theory.2Ffunction.2Flp_space/near/361359360)
+    message: 'Please wait for [this Zulip thread](https://leanprover.zulipchat.com/#narrow/stream/113488-general/topic/Splitting.20file.23measure_theory.2Ffunction.2Flp_space/near/361359360)
 
       '
   labels:
@@ -13631,8 +13619,6 @@ measure_theory.function.simple_func_dense:
     commit: 7317149f12f55affbc900fc873d0d422485122b9
     repo: leanprover-community/mathlib
 measure_theory.function.simple_func_dense_lp:
-  comment:
-    message: Please wait for mathlib3#19111
   ported: false
 measure_theory.function.special_functions.arctan:
   ported: false
@@ -15566,10 +15552,6 @@ ring_theory.dedekind_domain.pid:
 ring_theory.dedekind_domain.selmer_group:
   ported: false
 ring_theory.derivation:
-  comment:
-    message: 'Please wait for the pre-requisites of #18936 (but not that PR itself)
-
-      '
   ported: false
 ring_theory.discrete_valuation_ring.basic:
   mathlib4_file: Mathlib/RingTheory/DiscreteValuationRing/Basic.lean

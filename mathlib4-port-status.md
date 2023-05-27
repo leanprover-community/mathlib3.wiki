@@ -752,9 +752,7 @@ analysis.normed_space.int: Yes mathlib4#2848 5cc2dfdd3e92f340411acea4427d701dc7e
 analysis.normed_space.is_R_or_C: Yes mathlib4#4055 3f655f5297b030a87d641ad4e825af8d9679eb0b
 analysis.normed_space.linear_isometry: Yes mathlib4#3289 4601791ea62fea875b488dafc4e6dede19e8363f
 analysis.normed_space.lp_equiv: 'No'
-analysis.normed_space.lp_space: 'No Please wait for mathlib3#19085
-
-  '
+analysis.normed_space.lp_space: 'No'
 analysis.normed_space.matrix_exponential: 'No'
 analysis.normed_space.mazur_ulam: Yes mathlib4#4145 78261225eb5cedc61c5c74ecb44e5b385d13b733
 analysis.normed_space.multilinear: Yes mathlib4#4057 284fdd2962e67d2932fa3a79ce19fcf92d38e228
@@ -793,9 +791,7 @@ analysis.special_functions.complex.log: Yes mathlib4#4060 f2ce6086713c78a7f88048
 analysis.special_functions.complex.log_deriv: 'No'
 analysis.special_functions.exp: Yes mathlib4#3988 ba5ff5ad5d120fb0ef094ad2994967e9bfaf5112
 analysis.special_functions.exp_deriv: 'No'
-analysis.special_functions.exponential: 'No Please wait for mathlib3#19062
-
-  '
+analysis.special_functions.exponential: 'No'
 analysis.special_functions.gamma.basic: 'No'
 analysis.special_functions.gamma.beta: 'No'
 analysis.special_functions.gamma.bohr_mollerup: 'No'
@@ -1420,8 +1416,6 @@ data.fintype.pi: Yes mathlib4#1602 9003f28797c0664a49e4179487267c494477d853
 data.fintype.powerset: Yes mathlib4#1678 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.prod: Yes mathlib4#1676 509de852e1de55e1efa8eacfa11df0823f26f226
 data.fintype.quotient: Yes mathlib4#3971 d78597269638367c3863d40d45108f52207e03cf
-  please wait for [this Zulip thread](https://leanprover.zulipchat.com/#narrow/stream/217875-Is-there-code-for-X.3F/topic/quotient.2Elift_on_family/near/286096782)
-  to resolve
 data.fintype.sigma: Yes mathlib4#1625 9003f28797c0664a49e4179487267c494477d853
 data.fintype.small: Yes mathlib4#1703 1126441d6bccf98c81214a0780c73d499f6721fe
 data.fintype.sort: Yes mathlib4#1690 509de852e1de55e1efa8eacfa11df0823f26f226
@@ -2230,7 +2224,7 @@ measure_theory.function.ess_sup: Yes mathlib4#4098 bf6a01357ff5684b1ebcd0f1a13be
 measure_theory.function.floor: Yes mathlib4#4166 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.function.jacobian: 'No'
 measure_theory.function.l1_space: 'No mathlib4#4383 9b33e5f30c5f161e1d1b16b6b9b922bf49943377
-  Please wait for mathlib3#19073, which depends on mathlib3#19080 and mathlib3#19081
+  Please wait for mathlib3#19073
 
   '
 measure_theory.function.l2_space: 'No'
@@ -2238,12 +2232,12 @@ measure_theory.function.locally_integrable: 'No'
 measure_theory.function.lp_order: No mathlib4#4383 5dc275ec639221ca4d5f56938eb966f6ad9bc89f
 measure_theory.function.lp_seminorm: 'No'
 measure_theory.function.lp_space: 'No mathlib4#4383 8f9fea08977f7e450770933ee6abb20733b47c92
-  Please wait for mathlib3#19083, and [this Zulip thread](https://leanprover.zulipchat.com/#narrow/stream/113488-general/topic/Splitting.20file.23measure_theory.2Ffunction.2Flp_space/near/361359360)
+  Please wait for [this Zulip thread](https://leanprover.zulipchat.com/#narrow/stream/113488-general/topic/Splitting.20file.23measure_theory.2Ffunction.2Flp_space/near/361359360)
 
   '
 measure_theory.function.simple_func: Yes mathlib4#4043 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.function.simple_func_dense: Yes mathlib4#4099 7317149f12f55affbc900fc873d0d422485122b9
-measure_theory.function.simple_func_dense_lp: No Please wait for mathlib3#19111
+measure_theory.function.simple_func_dense_lp: 'No'
 measure_theory.function.special_functions.arctan: 'No'
 measure_theory.function.special_functions.basic: Yes mathlib4#4175 83a66c8775fa14ee5180c85cab98e970956401ad
 measure_theory.function.special_functions.inner: Yes mathlib4#4377 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
@@ -2621,10 +2615,7 @@ ring_theory.dedekind_domain.ideal: 'No'
 ring_theory.dedekind_domain.integral_closure: 'No'
 ring_theory.dedekind_domain.pid: 'No'
 ring_theory.dedekind_domain.selmer_group: 'No'
-ring_theory.derivation: 'No Please wait for the pre-requisites of #18936 (but not
-  that PR itself)
-
-  '
+ring_theory.derivation: 'No'
 ring_theory.discrete_valuation_ring.basic: Yes mathlib4#4156 c163ec99dfc664628ca15d215fce0a5b9c265b68
 ring_theory.discrete_valuation_ring.tfae: 'No'
 ring_theory.discriminant: 'No'
