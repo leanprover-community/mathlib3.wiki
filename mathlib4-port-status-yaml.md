@@ -547,14 +547,9 @@ algebra.category.Mon.limits:
     commit: c43486ecf2a5a17479a32ce09e4818924145e90e
     repo: leanprover-community/mathlib
 algebra.category.Ring.adjunctions:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/Ring/Adjunctions.lean
   mathlib4_pr: 4413
-  ported: false
+  ported: true
   source:
     commit: 79ffb5563b56fefdea3d60b5736dad168a9494ab
     repo: leanprover-community/mathlib
