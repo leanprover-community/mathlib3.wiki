@@ -3857,7 +3857,19 @@ analysis.inner_product_space.gram_schmidt_ortho:
 analysis.inner_product_space.l2_space:
   ported: false
 analysis.inner_product_space.lax_milgram:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/InnerProductSpace/LaxMilgram.lean
+  mathlib4_pr: 4415
   ported: false
+  source:
+    commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
+    repo: leanprover-community/mathlib
 analysis.inner_product_space.orientation:
   ported: false
 analysis.inner_product_space.orthogonal:
