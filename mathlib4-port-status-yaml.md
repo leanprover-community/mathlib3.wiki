@@ -11595,8 +11595,6 @@ geometry.euclidean.sphere.basic:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Geometry/Euclidean/Sphere/Basic.lean
   mathlib4_pr: 4419
   ported: false
@@ -11627,8 +11625,6 @@ geometry.euclidean.sphere.second_inter:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Geometry/Euclidean/Sphere/SecondInter.lean
   mathlib4_pr: 4419
   ported: false
