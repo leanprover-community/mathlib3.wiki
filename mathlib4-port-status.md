@@ -676,7 +676,7 @@ analysis.inner_product_space.dual: Yes mathlib4#4402 46b633fd842bef9469441c02099
 analysis.inner_product_space.euclidean_dist: 'No'
 analysis.inner_product_space.gram_schmidt_ortho: 'No'
 analysis.inner_product_space.l2_space: 'No'
-analysis.inner_product_space.lax_milgram: No mathlib4#4415 46b633fd842bef9469441c0209906f6dddd2b4f5
+analysis.inner_product_space.lax_milgram: Yes mathlib4#4415 46b633fd842bef9469441c0209906f6dddd2b4f5
 analysis.inner_product_space.orientation: 'No'
 analysis.inner_product_space.orthogonal: Yes mathlib4#4363 f0c8bf9245297a541f468be517f1bde6195105e9
 analysis.inner_product_space.pi_L2: 'No'
