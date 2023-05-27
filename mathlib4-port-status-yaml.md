@@ -11598,7 +11598,7 @@ geometry.euclidean.sphere.basic:
   - color: E96E5B
     name: awaiting-CI
   mathlib4_file: Mathlib/Geometry/Euclidean/Sphere/Basic.lean
-  mathlib4_pr: 4418
+  mathlib4_pr: 4419
   ported: false
   source:
     commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
@@ -11622,7 +11622,21 @@ geometry.euclidean.sphere.power:
 geometry.euclidean.sphere.ptolemy:
   ported: false
 geometry.euclidean.sphere.second_inter:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Geometry/Euclidean/Sphere/SecondInter.lean
+  mathlib4_pr: 4419
   ported: false
+  source:
+    commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
+    repo: leanprover-community/mathlib
 geometry.euclidean.triangle:
   ported: false
 geometry.manifold.algebra.left_invariant_derivation:
