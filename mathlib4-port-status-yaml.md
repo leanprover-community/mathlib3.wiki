@@ -11604,14 +11604,9 @@ geometry.euclidean.sphere.power:
 geometry.euclidean.sphere.ptolemy:
   ported: false
 geometry.euclidean.sphere.second_inter:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Geometry/Euclidean/Sphere/SecondInter.lean
   mathlib4_pr: 4419
-  ported: false
+  ported: true
   source:
     commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
     repo: leanprover-community/mathlib
@@ -18178,8 +18173,6 @@ topology.sheaves.sheaf_condition.unique_gluing:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/Sheaves/SheafCondition/UniqueGluing.lean
   mathlib4_pr: 4424
   ported: false
