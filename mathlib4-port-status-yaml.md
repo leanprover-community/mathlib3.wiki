@@ -18174,8 +18174,12 @@ topology.sheaves.sheaf_condition.sites:
     repo: leanprover-community/mathlib
 topology.sheaves.sheaf_condition.unique_gluing:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/Sheaves/SheafCondition/UniqueGluing.lean
   mathlib4_pr: 4424
   ported: false
