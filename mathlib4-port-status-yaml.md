@@ -4857,7 +4857,17 @@ category_theory.adjunction.fully_faithful:
     commit: 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
     repo: leanprover-community/mathlib
 category_theory.adjunction.lifting:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Adjunction/Lifting.lean
+  mathlib4_pr: 4414
   ported: false
+  source:
+    commit: 9bc7dfa6e50f902fb0684c9670a680459ebaed68
+    repo: leanprover-community/mathlib
 category_theory.adjunction.limits:
   mathlib4_file: Mathlib/CategoryTheory/Adjunction/Limits.lean
   mathlib4_pr: 2683

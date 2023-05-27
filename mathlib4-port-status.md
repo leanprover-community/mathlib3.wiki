@@ -863,7 +863,7 @@ category_theory.adjunction.basic: Yes mathlib4#2198 d101e93197bb5f6ea89bd7ba386b
 category_theory.adjunction.comma: Yes mathlib4#2591 8a318021995877a44630c898d0b2bc376fceef3b
 category_theory.adjunction.evaluation: Yes mathlib4#2698 937c692d73f5130c7fecd3fd32e81419f4e04eb7
 category_theory.adjunction.fully_faithful: Yes mathlib4#2418 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
-category_theory.adjunction.lifting: 'No'
+category_theory.adjunction.lifting: No mathlib4#4414 9bc7dfa6e50f902fb0684c9670a680459ebaed68
 category_theory.adjunction.limits: Yes mathlib4#2683 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
 category_theory.adjunction.mates: Yes mathlib4#2455 cea27692b3fdeb328a2ddba6aabf181754543184
 category_theory.adjunction.opposites: Yes mathlib4#2424 0148d455199ed64bf8eb2f493a1e7eb9211ce170
