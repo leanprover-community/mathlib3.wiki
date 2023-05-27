@@ -3267,16 +3267,34 @@ analysis.calculus.cont_diff_def:
     repo: leanprover-community/mathlib
 analysis.calculus.darboux:
   ported: false
-analysis.calculus.deriv:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  mathlib4_file: Mathlib/Analysis/Calculus/Deriv.lean
-  mathlib4_pr: 4254
+analysis.calculus.deriv.add:
   ported: false
-  source:
-    commit: e3fb84046afd187b710170887195d50bada934ee
-    repo: leanprover-community/mathlib
+analysis.calculus.deriv.basic:
+  ported: false
+analysis.calculus.deriv.comp:
+  ported: false
+analysis.calculus.deriv.inv:
+  ported: false
+analysis.calculus.deriv.inverse:
+  ported: false
+analysis.calculus.deriv.linear:
+  ported: false
+analysis.calculus.deriv.mul:
+  ported: false
+analysis.calculus.deriv.polynomial:
+  ported: false
+analysis.calculus.deriv.pow:
+  ported: false
+analysis.calculus.deriv.prod:
+  ported: false
+analysis.calculus.deriv.slope:
+  ported: false
+analysis.calculus.deriv.star:
+  ported: false
+analysis.calculus.deriv.support:
+  ported: false
+analysis.calculus.deriv.zpow:
+  ported: false
 analysis.calculus.diff_cont_on_cl:
   ported: false
 analysis.calculus.dslope:
