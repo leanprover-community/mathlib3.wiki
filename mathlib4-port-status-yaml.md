@@ -14345,10 +14345,10 @@ number_theory.padics.padic_val:
     repo: leanprover-community/mathlib
 number_theory.padics.ring_homs:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/Padics/RingHoms.lean
   mathlib4_pr: 4395
   ported: false
