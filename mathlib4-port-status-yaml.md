@@ -11614,8 +11614,6 @@ geometry.euclidean.sphere.second_inter:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Geometry/Euclidean/Sphere/SecondInter.lean
   mathlib4_pr: 4419
   ported: false
