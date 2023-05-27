@@ -3041,7 +3041,7 @@ topology.sheaves.sheaf_condition.equalizer_products: Yes mathlib4#4394 85d6221d3
 topology.sheaves.sheaf_condition.opens_le_cover: Yes mathlib4#4273 85d6221d32c37e68f05b2e42cde6cee658dae5e9
 topology.sheaves.sheaf_condition.pairwise_intersections: Yes mathlib4#4384 8a318021995877a44630c898d0b2bc376fceef3b
 topology.sheaves.sheaf_condition.sites: Yes mathlib4#4150 d39590fc8728fbf6743249802486f8c91ffe07bc
-topology.sheaves.sheaf_condition.unique_gluing: 'No'
+topology.sheaves.sheaf_condition.unique_gluing: No mathlib4#4424 618ea3d5c99240cd7000d8376924906a148bf9ff
 topology.sheaves.sheaf_of_functions: 'No'
 topology.sheaves.sheafify: 'No'
 topology.sheaves.skyscraper: 'No'

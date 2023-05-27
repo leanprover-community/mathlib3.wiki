@@ -3859,8 +3859,8 @@ analysis.inner_product_space.orthogonal:
     repo: leanprover-community/mathlib
 analysis.inner_product_space.pi_L2:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/PiL2.lean
@@ -4940,8 +4940,8 @@ category_theory.bicategory.basic:
     repo: leanprover-community/mathlib
 category_theory.bicategory.coherence:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Bicategory/Coherence.lean
@@ -18180,7 +18180,15 @@ topology.sheaves.sheaf_condition.sites:
     commit: d39590fc8728fbf6743249802486f8c91ffe07bc
     repo: leanprover-community/mathlib
 topology.sheaves.sheaf_condition.unique_gluing:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Sheaves/SheafCondition/UniqueGluing.lean
+  mathlib4_pr: 4424
   ported: false
+  source:
+    commit: 618ea3d5c99240cd7000d8376924906a148bf9ff
+    repo: leanprover-community/mathlib
 topology.sheaves.sheaf_of_functions:
   ported: false
 topology.sheaves.sheafify:
