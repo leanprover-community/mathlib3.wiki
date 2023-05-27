@@ -84,7 +84,7 @@ algebra.category.Group.Z_Module_equivalence: Yes mathlib4#3732 bf1b813e20e108e88
 algebra.category.Group.abelian: Yes mathlib4#4380 f7baecbb54bd0f24f228576f97b1752fc3c9b318
 algebra.category.Group.adjunctions: 'No'
 algebra.category.Group.basic: Yes mathlib4#3036 524793de15bc4c52ee32d254e7d7867c7176b3af
-algebra.category.Group.biproducts: 'No'
+algebra.category.Group.biproducts: No mathlib4#4411 234ddfeaa5572bc13716dd215c6444410a679a8e
 algebra.category.Group.colimits: Yes mathlib4#3217 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Group.epi_mono: Yes mathlib4#3871 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Group.equivalence_Group_AddGroup: Yes mathlib4#3861 47b51515e69f59bca5cf34ef456e6000fe205a69

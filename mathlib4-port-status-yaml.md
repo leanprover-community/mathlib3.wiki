@@ -302,7 +302,19 @@ algebra.category.Group.basic:
     commit: 524793de15bc4c52ee32d254e7d7867c7176b3af
     repo: leanprover-community/mathlib
 algebra.category.Group.biproducts:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Algebra/Category/GroupCat/Biproducts.lean
+  mathlib4_pr: 4411
   ported: false
+  source:
+    commit: 234ddfeaa5572bc13716dd215c6444410a679a8e
+    repo: leanprover-community/mathlib
 algebra.category.Group.colimits:
   mathlib4_file: Mathlib/Algebra/Category/GroupCat/Colimits.lean
   mathlib4_pr: 3217
@@ -3581,8 +3593,6 @@ analysis.convex.cone.dual:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/Convex/Cone/Dual.lean
   mathlib4_pr: 4410
   ported: false
