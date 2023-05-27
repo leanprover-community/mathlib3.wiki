@@ -3592,10 +3592,10 @@ analysis.convex.cone.basic:
     repo: leanprover-community/mathlib
 analysis.convex.cone.dual:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Convex/Cone/Dual.lean
   mathlib4_pr: 4410
   ported: false
@@ -18107,10 +18107,10 @@ topology.sheaves.abelian:
     repo: leanprover-community/mathlib
 topology.sheaves.forget:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Sheaves/Forget.lean
   mathlib4_pr: 4407
   ported: false
