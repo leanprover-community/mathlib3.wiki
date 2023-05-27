@@ -3858,10 +3858,10 @@ analysis.inner_product_space.l2_space:
   ported: false
 analysis.inner_product_space.lax_milgram:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/LaxMilgram.lean
   mathlib4_pr: 4415
   ported: false
