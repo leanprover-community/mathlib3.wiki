@@ -18156,7 +18156,15 @@ topology.sheaves.sheaf_condition.unique_gluing:
     commit: 618ea3d5c99240cd7000d8376924906a148bf9ff
     repo: leanprover-community/mathlib
 topology.sheaves.sheaf_of_functions:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Sheaves/SheafOfFunctions.lean
+  mathlib4_pr: 4426
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 topology.sheaves.sheafify:
   ported: false
 topology.sheaves.skyscraper:

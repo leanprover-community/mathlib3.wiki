@@ -3043,7 +3043,7 @@ topology.sheaves.sheaf_condition.opens_le_cover: Yes mathlib4#4273 85d6221d32c37
 topology.sheaves.sheaf_condition.pairwise_intersections: Yes mathlib4#4384 8a318021995877a44630c898d0b2bc376fceef3b
 topology.sheaves.sheaf_condition.sites: Yes mathlib4#4150 d39590fc8728fbf6743249802486f8c91ffe07bc
 topology.sheaves.sheaf_condition.unique_gluing: Yes mathlib4#4424 618ea3d5c99240cd7000d8376924906a148bf9ff
-topology.sheaves.sheaf_of_functions: 'No'
+topology.sheaves.sheaf_of_functions: No mathlib4#4426 70fd9563a21e7b963887c9360bd29b2393e6225a
 topology.sheaves.sheafify: 'No'
 topology.sheaves.skyscraper: 'No'
 topology.sheaves.stalks: 'No'
