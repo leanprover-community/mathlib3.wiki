@@ -1081,16 +1081,9 @@ algebra.group.inj_surj:
 algebra.group.opposite:
   mathlib4_file: Mathlib/Algebra/Group/Opposite.lean
   mathlib4_pr: 912
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4398
   ported: true
   source:
-    commit: 76de8ae01554c3b37d66544866659ff174e66e1f
+    commit: 0372d31fb681ef40a687506bc5870fd55ebc8bb9
     repo: leanprover-community/mathlib
 algebra.group.order_synonym:
   mathlib4_file: Mathlib/Algebra/Group/OrderSynonym.lean

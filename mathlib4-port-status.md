@@ -201,7 +201,7 @@ algebra.group.conj_finite: Yes mathlib4#1737 1126441d6bccf98c81214a0780c73d499f6
 algebra.group.defs: Yes mathlib4#4 2e0975f6a25dd3fbfb9e41556a77f075f6269748
 algebra.group.ext: Yes mathlib4#850 e574b1a4e891376b0ef974b926da39e05da12a06
 algebra.group.inj_surj: Yes mathlib4#707 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
-algebra.group.opposite: Yes mathlib4#912 76de8ae01554c3b37d66544866659ff174e66e1f
+algebra.group.opposite: Yes mathlib4#912 0372d31fb681ef40a687506bc5870fd55ebc8bb9
 algebra.group.order_synonym: Yes mathlib4#651 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 algebra.group.pi: Yes mathlib4#1088 e4bc74cbaf429d706cb9140902f7ca6c431e75a4
 algebra.group.prod: Yes mathlib4#968 cf9386b56953fb40904843af98b7a80757bbe7f9
