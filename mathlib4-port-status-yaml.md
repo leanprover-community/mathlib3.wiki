@@ -11683,7 +11683,19 @@ geometry.euclidean.basic:
     commit: 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
     repo: leanprover-community/mathlib
 geometry.euclidean.circumcenter:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Geometry/Euclidean/Circumcenter.lean
+  mathlib4_pr: 4446
   ported: false
+  source:
+    commit: 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
+    repo: leanprover-community/mathlib
 geometry.euclidean.inversion:
   mathlib4_file: Mathlib/Geometry/Euclidean/Inversion.lean
   mathlib4_pr: 4375
@@ -13712,8 +13724,6 @@ measure_theory.function.lp_seminorm:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/LpSeminorm.lean
   mathlib4_pr: 4445
   ported: false
