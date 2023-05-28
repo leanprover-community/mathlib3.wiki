@@ -3296,14 +3296,9 @@ analysis.calculus.deriv.basic:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
 analysis.calculus.deriv.comp:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Comp.lean
-  mathlib4_pr: 4447
-  ported: false
+  mathlib4_pr: 4436
+  ported: true
   source:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
@@ -3321,8 +3316,6 @@ analysis.calculus.deriv.inv:
     repo: leanprover-community/mathlib
 analysis.calculus.deriv.inverse:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: f99094
     name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Inverse.lean
@@ -3337,6 +3330,8 @@ analysis.calculus.deriv.linear:
     name: mathlib-port
   - color: 06e039
     name: ready-to-merge
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Linear.lean
   mathlib4_pr: 4439
   ported: false
@@ -3387,6 +3382,8 @@ analysis.calculus.deriv.slope:
     name: mathlib-port
   - color: 06e039
     name: ready-to-merge
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Slope.lean
   mathlib4_pr: 4444
   ported: false
@@ -3395,10 +3392,12 @@ analysis.calculus.deriv.slope:
     repo: leanprover-community/mathlib
 analysis.calculus.deriv.star:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Star.lean
   mathlib4_pr: 4452
   ported: false
@@ -3411,6 +3410,8 @@ analysis.calculus.deriv.support:
     name: mathlib-port
   - color: 06e039
     name: ready-to-merge
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Support.lean
   mathlib4_pr: 4442
   ported: false
@@ -3552,7 +3553,7 @@ analysis.calculus.mean_value:
   mathlib4_pr: 4249
   ported: false
   source:
-    commit: 75e7fca56381d056096ce5d05e938f63a6567828
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
 analysis.calculus.monotone:
   ported: false
