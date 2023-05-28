@@ -13552,53 +13552,17 @@ measure_theory.function.l1_space:
     message: 'Please wait for mathlib3#19073
 
       '
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/MeasureTheory/Function/L1Space.lean
-  mathlib4_pr: 4383
   ported: false
-  source:
-    commit: 9b33e5f30c5f161e1d1b16b6b9b922bf49943377
-    repo: leanprover-community/mathlib
 measure_theory.function.l2_space:
   ported: false
 measure_theory.function.locally_integrable:
   ported: false
 measure_theory.function.lp_order:
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/MeasureTheory/Function/LpOrder.lean
-  mathlib4_pr: 4383
   ported: false
-  source:
-    commit: 5dc275ec639221ca4d5f56938eb966f6ad9bc89f
-    repo: leanprover-community/mathlib
 measure_theory.function.lp_seminorm:
   ported: false
 measure_theory.function.lp_space:
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/MeasureTheory/Function/LpSpace.lean
-  mathlib4_pr: 4383
   ported: false
-  source:
-    commit: 8f9fea08977f7e450770933ee6abb20733b47c92
-    repo: leanprover-community/mathlib
 measure_theory.function.simple_func:
   mathlib4_file: Mathlib/MeasureTheory/Function/SimpleFunc.lean
   mathlib4_pr: 4043
@@ -13673,8 +13637,6 @@ measure_theory.group.action:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Group/Action.lean
   mathlib4_pr: 4431
   ported: false
