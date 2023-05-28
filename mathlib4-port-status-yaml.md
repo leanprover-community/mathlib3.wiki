@@ -3780,6 +3780,13 @@ analysis.convex.function:
 analysis.convex.gauge:
   mathlib4_file: Mathlib/Analysis/Convex/Gauge.lean
   mathlib4_pr: 3942
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4453
   ported: true
   source:
     commit: 3f655f5297b030a87d641ad4e825af8d9679eb0b
@@ -4772,6 +4779,13 @@ analysis.special_functions.trigonometric.euler_sine_prod:
 analysis.special_functions.trigonometric.inverse:
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Inverse.lean
   mathlib4_pr: 4037
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4454
   ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
@@ -11011,6 +11025,13 @@ data.set.intervals.pi:
 data.set.intervals.proj_Icc:
   mathlib4_file: Mathlib/Data/Set/Intervals/ProjIcc.lean
   mathlib4_pr: 1051
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4454
   ported: true
   source:
     commit: aba57d4d3dae35460225919dcd82fe91355162f9
@@ -17641,6 +17662,13 @@ topology.homotopy.H_spaces:
 topology.homotopy.basic:
   mathlib4_file: Mathlib/Topology/Homotopy/Basic.lean
   mathlib4_pr: 2825
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4454
   ported: true
   source:
     commit: 11c53f174270aa43140c0b26dabce5fc4a253e80
@@ -17853,6 +17881,13 @@ topology.locally_finite:
 topology.maps:
   mathlib4_file: Mathlib/Topology/Maps.lean
   mathlib4_pr: 1873
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4455
   ported: true
   source:
     commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
@@ -18163,6 +18198,13 @@ topology.partition_of_unity:
 topology.path_connected:
   mathlib4_file: Mathlib/Topology/PathConnected.lean
   mathlib4_pr: 2755
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4454
   ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
@@ -18191,6 +18233,13 @@ topology.semicontinuous:
 topology.separation:
   mathlib4_file: Mathlib/Topology/Separation.lean
   mathlib4_pr: 1940
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4455
   ported: true
   source:
     commit: 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
