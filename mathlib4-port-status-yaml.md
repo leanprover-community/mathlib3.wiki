@@ -13452,8 +13452,6 @@ measure_theory.constructions.prod.basic:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Constructions/Prod/Basic.lean
   mathlib4_pr: 4433
   ported: false
