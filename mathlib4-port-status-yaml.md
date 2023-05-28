@@ -3288,6 +3288,8 @@ analysis.calculus.deriv.basic:
     repo: leanprover-community/mathlib
 analysis.calculus.deriv.comp:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: f99094
     name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Comp.lean
@@ -3298,6 +3300,8 @@ analysis.calculus.deriv.comp:
     repo: leanprover-community/mathlib
 analysis.calculus.deriv.inv:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: f99094
     name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Inv.lean
@@ -3332,6 +3336,8 @@ analysis.calculus.deriv.linear:
     repo: leanprover-community/mathlib
 analysis.calculus.deriv.mul:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: f99094
     name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Mul.lean
@@ -3344,6 +3350,8 @@ analysis.calculus.deriv.polynomial:
   ported: false
 analysis.calculus.deriv.pow:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: f99094
     name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Pow.lean
@@ -3392,6 +3400,8 @@ analysis.calculus.deriv.support:
     repo: leanprover-community/mathlib
 analysis.calculus.deriv.zpow:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: f99094
     name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/ZPow.lean
@@ -11686,8 +11696,6 @@ geometry.euclidean.circumcenter:
   labels:
   - color: cc317c
     name: help-wanted
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Geometry/Euclidean/Circumcenter.lean
