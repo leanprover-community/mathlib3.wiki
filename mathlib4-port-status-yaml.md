@@ -4782,8 +4782,8 @@ analysis.special_functions.trigonometric.inverse:
   mathlib4_pr: 4037
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 4454
@@ -11028,8 +11028,8 @@ data.set.intervals.proj_Icc:
   mathlib4_pr: 1051
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 4454
@@ -13777,10 +13777,10 @@ measure_theory.function.lp_order:
     repo: leanprover-community/mathlib
 measure_theory.function.lp_seminorm:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Function/LpSeminorm.lean
   mathlib4_pr: 4445
   ported: false
@@ -14293,8 +14293,8 @@ number_theory.ADE_inequality:
     repo: leanprover-community/mathlib
 number_theory.arithmetic_function:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/NumberTheory/ArithmeticFunction.lean
@@ -17665,8 +17665,8 @@ topology.homotopy.basic:
   mathlib4_pr: 2825
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 4454
@@ -17884,8 +17884,8 @@ topology.maps:
   mathlib4_pr: 1873
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 4455
@@ -18201,8 +18201,8 @@ topology.path_connected:
   mathlib4_pr: 2755
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 4454
@@ -18236,8 +18236,8 @@ topology.separation:
   mathlib4_pr: 1940
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 4455
