@@ -13741,8 +13741,8 @@ measure_theory.function.lp_order:
     repo: leanprover-community/mathlib
 measure_theory.function.lp_seminorm:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Function/LpSeminorm.lean
