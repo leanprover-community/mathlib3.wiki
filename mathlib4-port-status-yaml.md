@@ -226,7 +226,7 @@ algebra.big_operators.nat_antidiagonal:
     repo: leanprover-community/mathlib
 algebra.big_operators.norm_num:
   comment:
-    message: '@Vierkantor: work in progress on `norm_num-bigop` branch
+    message: '@Vierkantor work in progress on `norm_num-bigop` branch
 
       '
   ported: false
