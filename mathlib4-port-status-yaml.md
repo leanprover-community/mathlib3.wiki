@@ -13640,7 +13640,12 @@ measure_theory.function.locally_integrable:
 measure_theory.function.lp_order:
   ported: false
 measure_theory.function.lp_seminorm:
+  mathlib4_file: Mathlib/MeasureTheory/Function/LpSeminorm.lean
+  mathlib4_pr: 4445
   ported: false
+  source:
+    commit: c4015acc0a223449d44061e27ddac1835a3852b9
+    repo: leanprover-community/mathlib
 measure_theory.function.lp_space:
   ported: false
 measure_theory.function.simple_func:
