@@ -1800,7 +1800,17 @@ algebra.monoid_algebra.division:
     commit: 72c366d0475675f1309d3027d3d7d47ee4423951
     repo: leanprover-community/mathlib
 algebra.monoid_algebra.grading:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/MonoidAlgebra/Grading.lean
+  mathlib4_pr: 4450
   ported: false
+  source:
+    commit: feb99064803fd3108e37c18b0f77d0a8344677a3
+    repo: leanprover-community/mathlib
 algebra.monoid_algebra.ideal:
   mathlib4_file: Mathlib/Algebra/MonoidAlgebra/Ideal.lean
   mathlib4_pr: 3106
@@ -18329,7 +18339,17 @@ topology.sheaves.sheafify:
 topology.sheaves.skyscraper:
   ported: false
 topology.sheaves.stalks:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Sheaves/Stalks.lean
+  mathlib4_pr: 4449
   ported: false
+  source:
+    commit: e2e38c005fc6f715502490da6cb0ec84df9ed228
+    repo: leanprover-community/mathlib
 topology.shrinking_lemma:
   mathlib4_file: Mathlib/Topology/ShrinkingLemma.lean
   mathlib4_pr: 2068

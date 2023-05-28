@@ -323,7 +323,7 @@ algebra.module.ulift: Yes mathlib4#1880 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.monoid_algebra.basic: Yes mathlib4#2589 949dc57e616a621462062668c9f39e4e17b64b69
 algebra.monoid_algebra.degree: Yes mathlib4#2918 f694c7dead66f5d4c80f446c796a5aad14707f0e
 algebra.monoid_algebra.division: Yes mathlib4#3068 72c366d0475675f1309d3027d3d7d47ee4423951
-algebra.monoid_algebra.grading: 'No'
+algebra.monoid_algebra.grading: No mathlib4#4450 feb99064803fd3108e37c18b0f77d0a8344677a3
 algebra.monoid_algebra.ideal: Yes mathlib4#3106 72c366d0475675f1309d3027d3d7d47ee4423951
 algebra.monoid_algebra.no_zero_divisors: Yes mathlib4#2938 3e067975886cf5801e597925328c335609511b1a
 algebra.monoid_algebra.support: Yes mathlib4#2720 16749fc4661828cba18cd0f4e3c5eb66a8e80598
@@ -3046,7 +3046,7 @@ topology.sheaves.sheaf_condition.unique_gluing: Yes mathlib4#4424 618ea3d5c99240
 topology.sheaves.sheaf_of_functions: No mathlib4#4426 70fd9563a21e7b963887c9360bd29b2393e6225a
 topology.sheaves.sheafify: 'No'
 topology.sheaves.skyscraper: 'No'
-topology.sheaves.stalks: 'No'
+topology.sheaves.stalks: No mathlib4#4449 e2e38c005fc6f715502490da6cb0ec84df9ed228
 topology.shrinking_lemma: Yes mathlib4#2068 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.sober: Yes mathlib4#2134 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 topology.spectral.hom: Yes mathlib4#2127 4c19a16e4b705bf135cf9a80ac18fcc99c438514
