@@ -5056,10 +5056,10 @@ category_theory.bicategory.basic:
     repo: leanprover-community/mathlib
 category_theory.bicategory.coherence:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Bicategory/Coherence.lean
   mathlib4_pr: 4062
   ported: false
