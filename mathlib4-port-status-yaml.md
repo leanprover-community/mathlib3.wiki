@@ -18330,8 +18330,8 @@ topology.sheaves.skyscraper:
   ported: false
 topology.sheaves.stalks:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/Sheaves/Stalks.lean
