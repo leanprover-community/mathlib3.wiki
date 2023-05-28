@@ -2256,7 +2256,7 @@ measure_theory.function.strongly_measurable.basic: Yes mathlib4#4226 bf6a01357ff
 measure_theory.function.strongly_measurable.inner: Yes mathlib4#4371 46b633fd842bef9469441c0209906f6dddd2b4f5
 measure_theory.function.strongly_measurable.lp: 'No'
 measure_theory.function.uniform_integrable: 'No'
-measure_theory.group.action: No mathlib4#4105 f2ce6086713c78a7f880485f7917ea547a215982
+measure_theory.group.action: 'No'
 measure_theory.group.add_circle: 'No'
 measure_theory.group.arithmetic: Yes mathlib4#3823 a75898643b2d774cced9ae7c0b28c21663b99666
 measure_theory.group.fundamental_domain: 'No'

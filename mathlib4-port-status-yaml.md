@@ -13677,21 +13677,7 @@ measure_theory.function.strongly_measurable.lp:
 measure_theory.function.uniform_integrable:
   ported: false
 measure_theory.group.action:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
-  mathlib4_file: Mathlib/MeasureTheory/Group/Action.lean
-  mathlib4_pr: 4105
   ported: false
-  source:
-    commit: f2ce6086713c78a7f880485f7917ea547a215982
-    repo: leanprover-community/mathlib
 measure_theory.group.add_circle:
   ported: false
 measure_theory.group.arithmetic:
