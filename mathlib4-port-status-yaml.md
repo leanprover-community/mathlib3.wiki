@@ -15856,7 +15856,12 @@ ring_theory.ideal.basic:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
 ring_theory.ideal.cotangent:
+  mathlib4_file: Mathlib/RingTheory/Ideal/Cotangent.lean
+  mathlib4_pr: 4451
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 ring_theory.ideal.idempotent_fg:
   mathlib4_file: Mathlib/RingTheory/Ideal/IdempotentFG.lean
   mathlib4_pr: 3948
