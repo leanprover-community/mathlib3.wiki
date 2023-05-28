@@ -3256,6 +3256,11 @@ analysis.calculus.conformal.normed_space:
 analysis.calculus.cont_diff:
   ported: false
 analysis.calculus.cont_diff_def:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Calculus/ContDiffDef.lean
   mathlib4_pr: 4256
   ported: false
