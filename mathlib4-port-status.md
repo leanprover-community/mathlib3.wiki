@@ -97,7 +97,7 @@ algebra.category.Group.subobject: 'No'
 algebra.category.Group.zero: Yes mathlib4#3092 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.GroupWithZero: Yes mathlib4#3962 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Module.abelian: Yes mathlib4#4299 09f981f72d43749f1fa072deade828d9c1e185bb
-algebra.category.Module.adjunctions: 'No'
+algebra.category.Module.adjunctions: No mathlib4#4457 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
 algebra.category.Module.algebra: 'No'
 algebra.category.Module.basic: Yes mathlib4#3260 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 algebra.category.Module.biproducts: Yes mathlib4#4386 f0c8bf9245297a541f468be517f1bde6195105e9
@@ -572,9 +572,9 @@ analysis.calculus.deriv.comp: Yes mathlib4#4436 3bce8d800a6f2b8f63fe1e588fd76a9f
 analysis.calculus.deriv.inv: No mathlib4#4447 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.deriv.inverse: No mathlib4#4438 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.deriv.linear: No mathlib4#4439 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
-analysis.calculus.deriv.mul: No mathlib4#4447 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
-analysis.calculus.deriv.polynomial: 'No'
-analysis.calculus.deriv.pow: No mathlib4#4447 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+analysis.calculus.deriv.mul: No mathlib4#4459 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+analysis.calculus.deriv.polynomial: No mathlib4#4459 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+analysis.calculus.deriv.pow: No mathlib4#4459 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.deriv.prod: No mathlib4#4437 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.deriv.slope: No mathlib4#4444 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.deriv.star: No mathlib4#4452 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe

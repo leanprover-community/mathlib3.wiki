@@ -388,7 +388,17 @@ algebra.category.Module.abelian:
     commit: 09f981f72d43749f1fa072deade828d9c1e185bb
     repo: leanprover-community/mathlib
 algebra.category.Module.adjunctions:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Adjunctions.lean
+  mathlib4_pr: 4457
   ported: false
+  source:
+    commit: 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
+    repo: leanprover-community/mathlib
 algebra.category.Module.algebra:
   ported: false
 algebra.category.Module.basic:
@@ -1801,10 +1811,10 @@ algebra.monoid_algebra.division:
     repo: leanprover-community/mathlib
 algebra.monoid_algebra.grading:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/MonoidAlgebra/Grading.lean
   mathlib4_pr: 4450
   ported: false
@@ -3342,24 +3352,28 @@ analysis.calculus.deriv.mul:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Mul.lean
-  mathlib4_pr: 4447
+  mathlib4_pr: 4459
   ported: false
   source:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
 analysis.calculus.deriv.polynomial:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Polynomial.lean
+  mathlib4_pr: 4459
   ported: false
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 analysis.calculus.deriv.pow:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Pow.lean
-  mathlib4_pr: 4447
+  mathlib4_pr: 4459
   ported: false
   source:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
@@ -3783,8 +3797,8 @@ analysis.convex.gauge:
   mathlib4_pr: 3942
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4453
@@ -4784,6 +4798,8 @@ analysis.special_functions.trigonometric.inverse:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4454
@@ -11030,6 +11046,8 @@ data.set.intervals.proj_Icc:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4454
@@ -11882,8 +11900,8 @@ group_theory.commuting_probability:
     repo: leanprover-community/mathlib
 group_theory.complement:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/GroupTheory/Complement.lean
@@ -13845,8 +13863,8 @@ measure_theory.function.strongly_measurable.basic:
   mathlib4_pr: 4226
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4399
@@ -14293,8 +14311,8 @@ number_theory.ADE_inequality:
     repo: leanprover-community/mathlib
 number_theory.arithmetic_function:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/NumberTheory/ArithmeticFunction.lean
@@ -15651,6 +15669,13 @@ ring_theory.adjoin.tower:
 ring_theory.adjoin_root:
   mathlib4_file: Mathlib/RingTheory/AdjoinRoot.lean
   mathlib4_pr: 4271
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4456
   ported: true
   source:
     commit: 949dc57e616a621462062668c9f39e4e17b64b69
@@ -17451,6 +17476,13 @@ topology.connected:
 topology.constructions:
   mathlib4_file: Mathlib/Topology/Constructions.lean
   mathlib4_pr: 1906
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4458
   ported: true
   source:
     commit: 55d771df074d0dd020139ee1cd4b95521422df9f
@@ -17667,6 +17699,8 @@ topology.homotopy.basic:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4454
@@ -17886,6 +17920,8 @@ topology.maps:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4455
@@ -18203,6 +18239,8 @@ topology.path_connected:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4454
@@ -18238,6 +18276,8 @@ topology.separation:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4455
@@ -18431,6 +18471,13 @@ topology.stone_cech:
 topology.subset_properties:
   mathlib4_file: Mathlib/Topology/SubsetProperties.lean
   mathlib4_pr: 1913
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4458
   ported: true
   source:
     commit: 55d771df074d0dd020139ee1cd4b95521422df9f
