@@ -13757,8 +13757,6 @@ measure_theory.function.lp_seminorm:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/LpSeminorm.lean
   mathlib4_pr: 4445
   ported: false
