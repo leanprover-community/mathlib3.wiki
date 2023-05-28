@@ -1810,14 +1810,9 @@ algebra.monoid_algebra.division:
     commit: 72c366d0475675f1309d3027d3d7d47ee4423951
     repo: leanprover-community/mathlib
 algebra.monoid_algebra.grading:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/MonoidAlgebra/Grading.lean
   mathlib4_pr: 4450
-  ported: false
+  ported: true
   source:
     commit: feb99064803fd3108e37c18b0f77d0a8344677a3
     repo: leanprover-community/mathlib
@@ -3379,14 +3374,9 @@ analysis.calculus.deriv.pow:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
 analysis.calculus.deriv.prod:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Prod.lean
   mathlib4_pr: 4437
-  ported: false
+  ported: true
   source:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
@@ -3795,16 +3785,9 @@ analysis.convex.function:
 analysis.convex.gauge:
   mathlib4_file: Mathlib/Analysis/Convex/Gauge.lean
   mathlib4_pr: 3942
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4453
   ported: true
   source:
-    commit: 3f655f5297b030a87d641ad4e825af8d9679eb0b
+    commit: 373b03b5b9d0486534edbe94747f23cb3712f93d
     repo: leanprover-community/mathlib
 analysis.convex.hull:
   mathlib4_file: Mathlib/Analysis/Convex/Hull.lean
@@ -4794,15 +4777,6 @@ analysis.special_functions.trigonometric.euler_sine_prod:
 analysis.special_functions.trigonometric.inverse:
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Inverse.lean
   mathlib4_pr: 4037
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4454
   ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
@@ -11042,18 +11016,9 @@ data.set.intervals.pi:
 data.set.intervals.proj_Icc:
   mathlib4_file: Mathlib/Data/Set/Intervals/ProjIcc.lean
   mathlib4_pr: 1051
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4454
   ported: true
   source:
-    commit: aba57d4d3dae35460225919dcd82fe91355162f9
+    commit: 42e9a1fd3a99e10f82830349ba7f4f10e8961c2a
     repo: leanprover-community/mathlib
 data.set.intervals.surj_on:
   mathlib4_file: Mathlib/Data/Set/Intervals/SurjOn.lean
@@ -13794,14 +13759,9 @@ measure_theory.function.lp_order:
     commit: 5dc275ec639221ca4d5f56938eb966f6ad9bc89f
     repo: leanprover-community/mathlib
 measure_theory.function.lp_seminorm:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Function/LpSeminorm.lean
   mathlib4_pr: 4445
-  ported: false
+  ported: true
   source:
     commit: c4015acc0a223449d44061e27ddac1835a3852b9
     repo: leanprover-community/mathlib
@@ -13861,16 +13821,9 @@ measure_theory.function.special_functions.is_R_or_C:
 measure_theory.function.strongly_measurable.basic:
   mathlib4_file: Mathlib/MeasureTheory/Function/StronglyMeasurable/Basic.lean
   mathlib4_pr: 4226
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4399
   ported: true
   source:
-    commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+    commit: ef95945cd48c932c9e034872bd25c3c220d9c946
     repo: leanprover-community/mathlib
 measure_theory.function.strongly_measurable.inner:
   mathlib4_file: Mathlib/MeasureTheory/Function/StronglyMeasurable/Inner.lean
@@ -17695,15 +17648,6 @@ topology.homotopy.H_spaces:
 topology.homotopy.basic:
   mathlib4_file: Mathlib/Topology/Homotopy/Basic.lean
   mathlib4_pr: 2825
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4454
   ported: true
   source:
     commit: 11c53f174270aa43140c0b26dabce5fc4a253e80
@@ -17916,18 +17860,9 @@ topology.locally_finite:
 topology.maps:
   mathlib4_file: Mathlib/Topology/Maps.lean
   mathlib4_pr: 1873
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4455
   ported: true
   source:
-    commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
+    commit: d91e7f7a7f1c7e9f0e18fdb6bde4f652004c735d
     repo: leanprover-community/mathlib
 topology.metric_space.algebra:
   mathlib4_file: Mathlib/Topology/MetricSpace/Algebra.lean
@@ -18235,15 +18170,6 @@ topology.partition_of_unity:
 topology.path_connected:
   mathlib4_file: Mathlib/Topology/PathConnected.lean
   mathlib4_pr: 2755
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4454
   ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
@@ -18272,18 +18198,9 @@ topology.semicontinuous:
 topology.separation:
   mathlib4_file: Mathlib/Topology/Separation.lean
   mathlib4_pr: 1940
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4455
   ported: true
   source:
-    commit: 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
+    commit: d91e7f7a7f1c7e9f0e18fdb6bde4f652004c735d
     repo: leanprover-community/mathlib
 topology.sequences:
   mathlib4_file: Mathlib/Topology/Sequences.lean

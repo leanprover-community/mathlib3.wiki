@@ -323,7 +323,7 @@ algebra.module.ulift: Yes mathlib4#1880 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.monoid_algebra.basic: Yes mathlib4#2589 949dc57e616a621462062668c9f39e4e17b64b69
 algebra.monoid_algebra.degree: Yes mathlib4#2918 f694c7dead66f5d4c80f446c796a5aad14707f0e
 algebra.monoid_algebra.division: Yes mathlib4#3068 72c366d0475675f1309d3027d3d7d47ee4423951
-algebra.monoid_algebra.grading: No mathlib4#4450 feb99064803fd3108e37c18b0f77d0a8344677a3
+algebra.monoid_algebra.grading: Yes mathlib4#4450 feb99064803fd3108e37c18b0f77d0a8344677a3
 algebra.monoid_algebra.ideal: Yes mathlib4#3106 72c366d0475675f1309d3027d3d7d47ee4423951
 algebra.monoid_algebra.no_zero_divisors: Yes mathlib4#2938 3e067975886cf5801e597925328c335609511b1a
 algebra.monoid_algebra.support: Yes mathlib4#2720 16749fc4661828cba18cd0f4e3c5eb66a8e80598
@@ -575,7 +575,7 @@ analysis.calculus.deriv.linear: No mathlib4#4439 3bce8d800a6f2b8f63fe1e588fd76a9
 analysis.calculus.deriv.mul: No mathlib4#4459 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.deriv.polynomial: No mathlib4#4459 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.deriv.pow: No mathlib4#4459 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
-analysis.calculus.deriv.prod: No mathlib4#4437 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+analysis.calculus.deriv.prod: Yes mathlib4#4437 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.deriv.slope: No mathlib4#4444 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.deriv.star: No mathlib4#4452 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.deriv.support: No mathlib4#4442 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
@@ -650,7 +650,7 @@ analysis.convex.exposed: Yes mathlib4#3453 48024901a8e2a462363650c50d62248a77cbc
 analysis.convex.extrema: Yes mathlib4#3375 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.convex.extreme: Yes mathlib4#3167 c5773405394e073885e2a144c9ca14637e8eb963
 analysis.convex.function: Yes mathlib4#3152 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
-analysis.convex.gauge: Yes mathlib4#3942 3f655f5297b030a87d641ad4e825af8d9679eb0b
+analysis.convex.gauge: Yes mathlib4#3942 373b03b5b9d0486534edbe94747f23cb3712f93d
 analysis.convex.hull: Yes mathlib4#3147 a50170a88a47570ed186b809ca754110590f9476
 analysis.convex.independent: Yes mathlib4#3641 fefd8a38be7811574cd2ec2f77d3a393a407f112
 analysis.convex.integral: 'No'
@@ -1777,7 +1777,7 @@ data.set.intervals.ord_connected: Yes mathlib4#1186 76de8ae01554c3b37d6654486665
 data.set.intervals.ord_connected_component: Yes mathlib4#1303 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 data.set.intervals.order_iso: Yes mathlib4#1067 d012cd09a9b256d870751284dd6a29882b0be105
 data.set.intervals.pi: Yes mathlib4#1223 e4bc74cbaf429d706cb9140902f7ca6c431e75a4
-data.set.intervals.proj_Icc: Yes mathlib4#1051 aba57d4d3dae35460225919dcd82fe91355162f9
+data.set.intervals.proj_Icc: Yes mathlib4#1051 42e9a1fd3a99e10f82830349ba7f4f10e8961c2a
 data.set.intervals.surj_on: Yes mathlib4#1064 a59dad53320b73ef180174aae867addd707ef00e
 data.set.intervals.unordered_interval: Yes mathlib4#1062 4020ddee5b4580a409bfda7d2f42726ce86ae674
 data.set.intervals.with_bot_top: Yes mathlib4#1072 d012cd09a9b256d870751284dd6a29882b0be105
@@ -2243,7 +2243,7 @@ measure_theory.function.l1_space: 'No mathlib4#4383 9b33e5f30c5f161e1d1b16b6b9b9
 measure_theory.function.l2_space: 'No'
 measure_theory.function.locally_integrable: 'No'
 measure_theory.function.lp_order: No mathlib4#4383 5dc275ec639221ca4d5f56938eb966f6ad9bc89f
-measure_theory.function.lp_seminorm: No mathlib4#4445 c4015acc0a223449d44061e27ddac1835a3852b9
+measure_theory.function.lp_seminorm: Yes mathlib4#4445 c4015acc0a223449d44061e27ddac1835a3852b9
 measure_theory.function.lp_space: No mathlib4#4383 c4015acc0a223449d44061e27ddac1835a3852b9
 measure_theory.function.simple_func: Yes mathlib4#4043 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.function.simple_func_dense: Yes mathlib4#4099 7317149f12f55affbc900fc873d0d422485122b9
@@ -2252,7 +2252,7 @@ measure_theory.function.special_functions.arctan: 'No'
 measure_theory.function.special_functions.basic: Yes mathlib4#4175 83a66c8775fa14ee5180c85cab98e970956401ad
 measure_theory.function.special_functions.inner: Yes mathlib4#4377 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.function.special_functions.is_R_or_C: Yes mathlib4#4194 83a66c8775fa14ee5180c85cab98e970956401ad
-measure_theory.function.strongly_measurable.basic: Yes mathlib4#4226 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+measure_theory.function.strongly_measurable.basic: Yes mathlib4#4226 ef95945cd48c932c9e034872bd25c3c220d9c946
 measure_theory.function.strongly_measurable.inner: Yes mathlib4#4371 46b633fd842bef9469441c0209906f6dddd2b4f5
 measure_theory.function.strongly_measurable.lp: 'No'
 measure_theory.function.uniform_integrable: 'No'
@@ -2972,7 +2972,7 @@ topology.local_homeomorph: Yes mathlib4#2231 dc6c365e751e34d100e80fe6e314c3c3e0f
 topology.locally_constant.algebra: Yes mathlib4#2592 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.locally_constant.basic: Yes mathlib4#2141 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 topology.locally_finite: Yes mathlib4#1877 55d771df074d0dd020139ee1cd4b95521422df9f
-topology.maps: Yes mathlib4#1873 bcfa726826abd57587355b4b5b7e78ad6527b7e4
+topology.maps: Yes mathlib4#1873 d91e7f7a7f1c7e9f0e18fdb6bde4f652004c735d
 topology.metric_space.algebra: Yes mathlib4#2660 14d34b71b6d896b6e5f1ba2ec9124b9cd1f90fca
 topology.metric_space.antilipschitz: Yes mathlib4#2635 97f079b7e89566de3a1143f887713667328c38ba
 topology.metric_space.baire: Yes mathlib4#3315 b9e46fe101fc897fb2e7edaf0bf1f09ea49eb81a
@@ -3021,7 +3021,7 @@ topology.path_connected: Yes mathlib4#2755 f2ce6086713c78a7f880485f7917ea547a215
 topology.perfect: Yes mathlib4#2069 3905fa80e62c0898131285baab35559fbc4e5cda
 topology.quasi_separated: Yes mathlib4#2261 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.semicontinuous: Yes mathlib4#2856 f2ce6086713c78a7f880485f7917ea547a215982
-topology.separation: Yes mathlib4#1940 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
+topology.separation: Yes mathlib4#1940 d91e7f7a7f1c7e9f0e18fdb6bde4f652004c735d
 topology.sequences: Yes mathlib4#2604 f2ce6086713c78a7f880485f7917ea547a215982
 topology.sets.closeds: Yes mathlib4#2216 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.sets.compacts: Yes mathlib4#2265 8c1b484d6a214e059531e22f1be9898ed6c1fd47
