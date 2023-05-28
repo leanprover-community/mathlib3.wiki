@@ -3279,14 +3279,14 @@ analysis.calculus.deriv.add:
     repo: leanprover-community/mathlib
 analysis.calculus.deriv.basic:
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Basic.lean
-  mathlib4_pr: 4439
+  mathlib4_pr: 4442
   ported: false
   source:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
 analysis.calculus.deriv.comp:
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Comp.lean
-  mathlib4_pr: 4438
+  mathlib4_pr: 4441
   ported: false
   source:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
@@ -3294,6 +3294,9 @@ analysis.calculus.deriv.comp:
 analysis.calculus.deriv.inv:
   ported: false
 analysis.calculus.deriv.inverse:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Inverse.lean
   mathlib4_pr: 4438
   ported: false
@@ -3301,6 +3304,9 @@ analysis.calculus.deriv.inverse:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
 analysis.calculus.deriv.linear:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Linear.lean
   mathlib4_pr: 4439
   ported: false
@@ -3308,11 +3314,21 @@ analysis.calculus.deriv.linear:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
 analysis.calculus.deriv.mul:
+  mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Mul.lean
+  mathlib4_pr: 4441
   ported: false
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 analysis.calculus.deriv.polynomial:
   ported: false
 analysis.calculus.deriv.pow:
+  mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Pow.lean
+  mathlib4_pr: 4441
   ported: false
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 analysis.calculus.deriv.prod:
   labels:
   - color: 1d76db
@@ -3328,7 +3344,12 @@ analysis.calculus.deriv.slope:
 analysis.calculus.deriv.star:
   ported: false
 analysis.calculus.deriv.support:
+  mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Support.lean
+  mathlib4_pr: 4442
   ported: false
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 analysis.calculus.deriv.zpow:
   ported: false
 analysis.calculus.diff_cont_on_cl:

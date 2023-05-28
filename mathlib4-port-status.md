@@ -567,18 +567,18 @@ analysis.calculus.cont_diff: 'No'
 analysis.calculus.cont_diff_def: No mathlib4#4256 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.darboux: 'No'
 analysis.calculus.deriv.add: No mathlib4#4435 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
-analysis.calculus.deriv.basic: No mathlib4#4439 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
-analysis.calculus.deriv.comp: No mathlib4#4438 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+analysis.calculus.deriv.basic: No mathlib4#4442 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+analysis.calculus.deriv.comp: No mathlib4#4441 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.deriv.inv: 'No'
 analysis.calculus.deriv.inverse: No mathlib4#4438 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.deriv.linear: No mathlib4#4439 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
-analysis.calculus.deriv.mul: 'No'
+analysis.calculus.deriv.mul: No mathlib4#4441 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.deriv.polynomial: 'No'
-analysis.calculus.deriv.pow: 'No'
+analysis.calculus.deriv.pow: No mathlib4#4441 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.deriv.prod: No mathlib4#4437 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.deriv.slope: 'No'
 analysis.calculus.deriv.star: 'No'
-analysis.calculus.deriv.support: 'No'
+analysis.calculus.deriv.support: No mathlib4#4442 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.deriv.zpow: 'No'
 analysis.calculus.diff_cont_on_cl: 'No'
 analysis.calculus.dslope: 'No'
