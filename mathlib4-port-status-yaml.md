@@ -12398,8 +12398,8 @@ group_theory.subsemigroup.operations:
     repo: leanprover-community/mathlib
 group_theory.sylow:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/GroupTheory/Sylow.lean
