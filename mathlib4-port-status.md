@@ -2143,7 +2143,7 @@ linear_algebra.projection: Yes mathlib4#2431 6d584f1709bedbed9175bd9350df46599bd
 linear_algebra.projective_space.basic: Yes mathlib4#3692 c4658a649d216f57e99621708b09dcb3dcccbd23
 linear_algebra.projective_space.independence: Yes mathlib4#3728 1e82f5ec4645f6a92bb9e02fce51e44e3bc3e1fe
 linear_algebra.projective_space.subspace: Yes mathlib4#3832 70fd9563a21e7b963887c9360bd29b2393e6225a
-linear_algebra.quadratic_form.basic: 'No'
+linear_algebra.quadratic_form.basic: No mathlib4#4432 11b92770e4d49ff3982504c4dab918ac0887fe33
 linear_algebra.quadratic_form.complex: 'No'
 linear_algebra.quadratic_form.isometry: 'No'
 linear_algebra.quadratic_form.prod: 'No'
@@ -2256,7 +2256,7 @@ measure_theory.function.strongly_measurable.basic: Yes mathlib4#4226 bf6a01357ff
 measure_theory.function.strongly_measurable.inner: Yes mathlib4#4371 46b633fd842bef9469441c0209906f6dddd2b4f5
 measure_theory.function.strongly_measurable.lp: 'No'
 measure_theory.function.uniform_integrable: 'No'
-measure_theory.group.action: 'No'
+measure_theory.group.action: No mathlib4#4431 f2ce6086713c78a7f880485f7917ea547a215982
 measure_theory.group.add_circle: 'No'
 measure_theory.group.arithmetic: Yes mathlib4#3823 a75898643b2d774cced9ae7c0b28c21663b99666
 measure_theory.group.fundamental_domain: 'No'

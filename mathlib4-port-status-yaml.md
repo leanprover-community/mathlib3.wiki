@@ -3869,8 +3869,6 @@ analysis.inner_product_space.pi_L2:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/PiL2.lean
   mathlib4_pr: 4420
   ported: false
@@ -13043,7 +13041,12 @@ linear_algebra.projective_space.subspace:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 linear_algebra.quadratic_form.basic:
+  mathlib4_file: Mathlib/LinearAlgebra/QuadraticForm/Basic.lean
+  mathlib4_pr: 4432
   ported: false
+  source:
+    commit: 11b92770e4d49ff3982504c4dab918ac0887fe33
+    repo: leanprover-community/mathlib
 linear_algebra.quadratic_form.complex:
   ported: false
 linear_algebra.quadratic_form.isometry:
@@ -13677,7 +13680,21 @@ measure_theory.function.strongly_measurable.lp:
 measure_theory.function.uniform_integrable:
   ported: false
 measure_theory.group.action:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/MeasureTheory/Group/Action.lean
+  mathlib4_pr: 4431
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 measure_theory.group.add_circle:
   ported: false
 measure_theory.group.arithmetic:
