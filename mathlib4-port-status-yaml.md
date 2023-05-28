@@ -1801,10 +1801,12 @@ algebra.monoid_algebra.division:
     repo: leanprover-community/mathlib
 algebra.monoid_algebra.grading:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/MonoidAlgebra/Grading.lean
   mathlib4_pr: 4450
   ported: false
@@ -3271,6 +3273,8 @@ analysis.calculus.cont_diff_def:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/ContDiffDef.lean
   mathlib4_pr: 4256
   ported: false
@@ -3991,8 +3995,8 @@ analysis.inner_product_space.orthogonal:
     repo: leanprover-community/mathlib
 analysis.inner_product_space.pi_L2:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/PiL2.lean
@@ -18327,6 +18331,8 @@ topology.sheaves.stalks:
     name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Topology/Sheaves/Stalks.lean
   mathlib4_pr: 4449
   ported: false
