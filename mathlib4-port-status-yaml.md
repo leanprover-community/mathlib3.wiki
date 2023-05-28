@@ -3282,13 +3282,21 @@ analysis.calculus.deriv.basic:
   - color: 1d76db
     name: blocked-by-other-PR
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Basic.lean
-  mathlib4_pr: 4435
+  mathlib4_pr: 4437
   ported: false
   source:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
 analysis.calculus.deriv.comp:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Comp.lean
+  mathlib4_pr: 4436
   ported: false
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 analysis.calculus.deriv.inv:
   ported: false
 analysis.calculus.deriv.inverse:
@@ -3302,7 +3310,15 @@ analysis.calculus.deriv.polynomial:
 analysis.calculus.deriv.pow:
   ported: false
 analysis.calculus.deriv.prod:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Prod.lean
+  mathlib4_pr: 4437
   ported: false
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 analysis.calculus.deriv.slope:
   ported: false
 analysis.calculus.deriv.star:
