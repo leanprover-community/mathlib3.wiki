@@ -13825,8 +13825,6 @@ measure_theory.function.strongly_measurable.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 4399
   ported: true
   source:
