@@ -3280,14 +3280,9 @@ analysis.calculus.cont_diff_def:
 analysis.calculus.darboux:
   ported: false
 analysis.calculus.deriv.add:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Add.lean
   mathlib4_pr: 4435
-  ported: false
+  ported: true
   source:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
@@ -5070,14 +5065,9 @@ category_theory.bicategory.basic:
     commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
     repo: leanprover-community/mathlib
 category_theory.bicategory.coherence:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Bicategory/Coherence.lean
   mathlib4_pr: 4062
-  ported: false
+  ported: true
   source:
     commit: f187f1074fa1857c94589cc653c786cadc4c35ff
     repo: leanprover-community/mathlib
@@ -18321,14 +18311,9 @@ topology.sheaves.sheaf_condition.unique_gluing:
     commit: 618ea3d5c99240cd7000d8376924906a148bf9ff
     repo: leanprover-community/mathlib
 topology.sheaves.sheaf_of_functions:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Sheaves/SheafOfFunctions.lean
   mathlib4_pr: 4426
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib

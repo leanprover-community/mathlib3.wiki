@@ -566,7 +566,7 @@ analysis.calculus.conformal.normed_space: Yes mathlib4#4343 e3fb84046afd187b7101
 analysis.calculus.cont_diff: 'No'
 analysis.calculus.cont_diff_def: No mathlib4#4256 3a69562db5a458db8322b190ec8d9a8bbd8a5b14
 analysis.calculus.darboux: 'No'
-analysis.calculus.deriv.add: No mathlib4#4435 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+analysis.calculus.deriv.add: Yes mathlib4#4435 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.deriv.basic: Yes mathlib4#4434 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.deriv.comp: No mathlib4#4447 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.deriv.inv: No mathlib4#4447 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
@@ -883,7 +883,7 @@ category_theory.arrow: Yes mathlib4#2315 32253a1a1071173b33dc7d6a218cf722c6feb51
 category_theory.balanced: Yes mathlib4#2313 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.bicategory.End: Yes mathlib4#2454 6abb6de90754c5613a3aab6261eea9e5c72d539d
 category_theory.bicategory.basic: Yes mathlib4#2126 4c19a16e4b705bf135cf9a80ac18fcc99c438514
-category_theory.bicategory.coherence: No mathlib4#4062 f187f1074fa1857c94589cc653c786cadc4c35ff
+category_theory.bicategory.coherence: Yes mathlib4#4062 f187f1074fa1857c94589cc653c786cadc4c35ff
 category_theory.bicategory.coherence_tactic: 'No'
 category_theory.bicategory.free: Yes mathlib4#2482 3d7987cda72abc473c7cdbbb075170e9ac620042
 category_theory.bicategory.functor: Yes mathlib4#2301 369525b73f229ccd76a6ec0e0e0bf2be57599768
@@ -3043,7 +3043,7 @@ topology.sheaves.sheaf_condition.opens_le_cover: Yes mathlib4#4273 85d6221d32c37
 topology.sheaves.sheaf_condition.pairwise_intersections: Yes mathlib4#4384 8a318021995877a44630c898d0b2bc376fceef3b
 topology.sheaves.sheaf_condition.sites: Yes mathlib4#4150 d39590fc8728fbf6743249802486f8c91ffe07bc
 topology.sheaves.sheaf_condition.unique_gluing: Yes mathlib4#4424 618ea3d5c99240cd7000d8376924906a148bf9ff
-topology.sheaves.sheaf_of_functions: No mathlib4#4426 70fd9563a21e7b963887c9360bd29b2393e6225a
+topology.sheaves.sheaf_of_functions: Yes mathlib4#4426 70fd9563a21e7b963887c9360bd29b2393e6225a
 topology.sheaves.sheafify: 'No'
 topology.sheaves.skyscraper: 'No'
 topology.sheaves.stalks: No mathlib4#4449 e2e38c005fc6f715502490da6cb0ec84df9ed228
