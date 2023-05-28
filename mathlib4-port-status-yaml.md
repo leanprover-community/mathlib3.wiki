@@ -3256,23 +3256,20 @@ analysis.calculus.conformal.normed_space:
 analysis.calculus.cont_diff:
   ported: false
 analysis.calculus.cont_diff_def:
-  labels:
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/ContDiffDef.lean
   mathlib4_pr: 4256
   ported: false
   source:
-    commit: e3fb84046afd187b710170887195d50bada934ee
+    commit: 3a69562db5a458db8322b190ec8d9a8bbd8a5b14
     repo: leanprover-community/mathlib
 analysis.calculus.darboux:
   ported: false
 analysis.calculus.deriv.add:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Add.lean
   mathlib4_pr: 4435
   ported: false
@@ -3362,10 +3359,10 @@ analysis.calculus.deriv.pow:
     repo: leanprover-community/mathlib
 analysis.calculus.deriv.prod:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Prod.lean
   mathlib4_pr: 4437
   ported: false
@@ -3374,10 +3371,10 @@ analysis.calculus.deriv.prod:
     repo: leanprover-community/mathlib
 analysis.calculus.deriv.slope:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Slope.lean
   mathlib4_pr: 4444
   ported: false
