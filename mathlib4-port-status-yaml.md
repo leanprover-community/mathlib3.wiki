@@ -3268,15 +3268,21 @@ analysis.calculus.cont_diff_def:
 analysis.calculus.darboux:
   ported: false
 analysis.calculus.deriv.add:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Add.lean
+  mathlib4_pr: 4435
   ported: false
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 analysis.calculus.deriv.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
+  - color: 1d76db
+    name: blocked-by-other-PR
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Basic.lean
-  mathlib4_pr: 4434
+  mathlib4_pr: 4435
   ported: false
   source:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
