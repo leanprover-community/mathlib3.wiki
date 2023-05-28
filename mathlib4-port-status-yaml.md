@@ -3269,8 +3269,10 @@ analysis.calculus.darboux:
   ported: false
 analysis.calculus.deriv.add:
   labels:
-  - color: f99094
-    name: merge-conflict
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Add.lean
   mathlib4_pr: 4435
   ported: false
@@ -3322,8 +3324,10 @@ analysis.calculus.deriv.inverse:
     repo: leanprover-community/mathlib
 analysis.calculus.deriv.linear:
   labels:
-  - color: f99094
-    name: merge-conflict
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Linear.lean
   mathlib4_pr: 4439
   ported: false
@@ -3358,8 +3362,10 @@ analysis.calculus.deriv.pow:
     repo: leanprover-community/mathlib
 analysis.calculus.deriv.prod:
   labels:
-  - color: f99094
-    name: merge-conflict
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Prod.lean
   mathlib4_pr: 4437
   ported: false
@@ -3367,6 +3373,11 @@ analysis.calculus.deriv.prod:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
 analysis.calculus.deriv.slope:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Slope.lean
   mathlib4_pr: 4444
   ported: false
@@ -3376,6 +3387,11 @@ analysis.calculus.deriv.slope:
 analysis.calculus.deriv.star:
   ported: false
 analysis.calculus.deriv.support:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Support.lean
   mathlib4_pr: 4442
   ported: false
@@ -13541,8 +13557,8 @@ measure_theory.constructions.polish:
     repo: leanprover-community/mathlib
 measure_theory.constructions.prod.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Constructions/Prod/Basic.lean
