@@ -572,7 +572,7 @@ analysis.calculus.deriv.comp: Yes mathlib4#4436 3bce8d800a6f2b8f63fe1e588fd76a9f
 analysis.calculus.deriv.inv: No mathlib4#4447 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.deriv.inverse: No mathlib4#4438 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.deriv.linear: No mathlib4#4439 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
-analysis.calculus.deriv.mul: No mathlib4#4459 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+analysis.calculus.deriv.mul: Yes mathlib4#4440 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.deriv.polynomial: No mathlib4#4459 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.deriv.pow: No mathlib4#4459 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.deriv.prod: Yes mathlib4#4437 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe

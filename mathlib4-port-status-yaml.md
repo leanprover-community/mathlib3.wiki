@@ -3125,8 +3125,8 @@ analysis.ODE.picard_lindelof:
   ported: false
 analysis.analytic.basic:
   labels:
-  - color: c5c5c5
-    name: please-adopt
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Analytic/Basic.lean
@@ -3321,8 +3321,10 @@ analysis.calculus.deriv.inv:
     repo: leanprover-community/mathlib
 analysis.calculus.deriv.inverse:
   labels:
-  - color: f99094
-    name: merge-conflict
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Inverse.lean
   mathlib4_pr: 4438
   ported: false
@@ -3335,8 +3337,6 @@ analysis.calculus.deriv.linear:
     name: mathlib-port
   - color: 06e039
     name: ready-to-merge
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Linear.lean
   mathlib4_pr: 4439
   ported: false
@@ -3344,12 +3344,9 @@ analysis.calculus.deriv.linear:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
 analysis.calculus.deriv.mul:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Mul.lean
-  mathlib4_pr: 4459
-  ported: false
+  mathlib4_pr: 4440
+  ported: true
   source:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
@@ -3357,6 +3354,8 @@ analysis.calculus.deriv.polynomial:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Polynomial.lean
   mathlib4_pr: 4459
   ported: false
@@ -3367,6 +3366,8 @@ analysis.calculus.deriv.pow:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Pow.lean
   mathlib4_pr: 4459
   ported: false
@@ -13734,6 +13735,8 @@ measure_theory.function.l1_space:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/MeasureTheory/Function/L1Space.lean
   mathlib4_pr: 4383
   ported: false
@@ -13752,6 +13755,8 @@ measure_theory.function.lp_order:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/MeasureTheory/Function/LpOrder.lean
   mathlib4_pr: 4383
   ported: false
@@ -13773,6 +13778,8 @@ measure_theory.function.lp_space:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/MeasureTheory/Function/LpSpace.lean
   mathlib4_pr: 4383
   ported: false
@@ -14291,7 +14298,7 @@ number_theory.bernoulli:
 number_theory.bernoulli_polynomials:
   labels:
   - color: cc317c
-    name: help-wanted
+    name: question
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/NumberTheory/BernoulliPolynomials.lean
