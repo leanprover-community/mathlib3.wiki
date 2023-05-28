@@ -5837,10 +5837,12 @@ category_theory.limits.final:
     repo: leanprover-community/mathlib
 category_theory.limits.fubini:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/CategoryTheory/Limits/Fubini.lean
   mathlib4_pr: 4416
   ported: false
@@ -18329,8 +18331,6 @@ topology.sheaves.stalks:
     name: WIP
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Topology/Sheaves/Stalks.lean
   mathlib4_pr: 4449
   ported: false
