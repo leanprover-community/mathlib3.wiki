@@ -13447,21 +13447,7 @@ measure_theory.constructions.polish:
     commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
     repo: leanprover-community/mathlib
 measure_theory.constructions.prod.basic:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
-  mathlib4_file: Mathlib/MeasureTheory/Constructions/Prod/Basic.lean
-  mathlib4_pr: 4168
   ported: false
-  source:
-    commit: 3b88f4005dc2e28d42f974cc1ce838f0dafb39b8
-    repo: leanprover-community/mathlib
 measure_theory.constructions.prod.integral:
   ported: false
 measure_theory.covering.besicovitch:
