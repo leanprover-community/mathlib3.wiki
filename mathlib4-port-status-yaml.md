@@ -3288,24 +3288,20 @@ analysis.calculus.deriv.basic:
     repo: leanprover-community/mathlib
 analysis.calculus.deriv.comp:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: f99094
     name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Comp.lean
-  mathlib4_pr: 4443
+  mathlib4_pr: 4447
   ported: false
   source:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
 analysis.calculus.deriv.inv:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: f99094
     name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Inv.lean
-  mathlib4_pr: 4443
+  mathlib4_pr: 4447
   ported: false
   source:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
@@ -3336,12 +3332,10 @@ analysis.calculus.deriv.linear:
     repo: leanprover-community/mathlib
 analysis.calculus.deriv.mul:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: f99094
     name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Mul.lean
-  mathlib4_pr: 4443
+  mathlib4_pr: 4447
   ported: false
   source:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
@@ -3350,12 +3344,10 @@ analysis.calculus.deriv.polynomial:
   ported: false
 analysis.calculus.deriv.pow:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: f99094
     name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Pow.lean
-  mathlib4_pr: 4441
+  mathlib4_pr: 4447
   ported: false
   source:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
@@ -3399,7 +3391,15 @@ analysis.calculus.deriv.support:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
 analysis.calculus.deriv.zpow:
+  labels:
+  - color: f99094
+    name: merge-conflict
+  mathlib4_file: Mathlib/Analysis/Calculus/Deriv/ZPow.lean
+  mathlib4_pr: 4447
   ported: false
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 analysis.calculus.diff_cont_on_cl:
   ported: false
 analysis.calculus.dslope:
@@ -13162,6 +13162,11 @@ linear_algebra.projective_space.subspace:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 linear_algebra.quadratic_form.basic:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/QuadraticForm/Basic.lean
   mathlib4_pr: 4432
   ported: false
@@ -13690,8 +13695,6 @@ measure_theory.function.l1_space:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/L1Space.lean
   mathlib4_pr: 4383
   ported: false
@@ -13710,8 +13713,6 @@ measure_theory.function.lp_order:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/LpOrder.lean
   mathlib4_pr: 4383
   ported: false
@@ -13738,8 +13739,6 @@ measure_theory.function.lp_space:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/LpSpace.lean
   mathlib4_pr: 4383
   ported: false
