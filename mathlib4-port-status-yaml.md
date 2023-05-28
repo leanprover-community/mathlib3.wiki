@@ -3268,6 +3268,9 @@ analysis.calculus.cont_diff_def:
 analysis.calculus.darboux:
   ported: false
 analysis.calculus.deriv.add:
+  labels:
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Add.lean
   mathlib4_pr: 4435
   ported: false
@@ -3285,6 +3288,8 @@ analysis.calculus.deriv.comp:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Comp.lean
   mathlib4_pr: 4443
   ported: false
@@ -3295,6 +3300,8 @@ analysis.calculus.deriv.inv:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Inv.lean
   mathlib4_pr: 4443
   ported: false
@@ -3305,6 +3312,8 @@ analysis.calculus.deriv.inverse:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Inverse.lean
   mathlib4_pr: 4438
   ported: false
@@ -3312,6 +3321,9 @@ analysis.calculus.deriv.inverse:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
 analysis.calculus.deriv.linear:
+  labels:
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Linear.lean
   mathlib4_pr: 4439
   ported: false
@@ -3322,6 +3334,8 @@ analysis.calculus.deriv.mul:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Mul.lean
   mathlib4_pr: 4443
   ported: false
@@ -3334,6 +3348,8 @@ analysis.calculus.deriv.pow:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Pow.lean
   mathlib4_pr: 4441
   ported: false
@@ -3341,6 +3357,9 @@ analysis.calculus.deriv.pow:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
 analysis.calculus.deriv.prod:
+  labels:
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Prod.lean
   mathlib4_pr: 4437
   ported: false
@@ -3470,6 +3489,8 @@ analysis.calculus.local_extr:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/LocalExtr.lean
   mathlib4_pr: 4249
   ported: false
@@ -3480,6 +3501,8 @@ analysis.calculus.mean_value:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/MeanValue.lean
   mathlib4_pr: 4249
   ported: false
@@ -13632,14 +13655,49 @@ measure_theory.function.l1_space:
     message: 'Please wait for mathlib3#19073
 
       '
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/MeasureTheory/Function/L1Space.lean
+  mathlib4_pr: 4383
   ported: false
+  source:
+    commit: 9b33e5f30c5f161e1d1b16b6b9b922bf49943377
+    repo: leanprover-community/mathlib
 measure_theory.function.l2_space:
   ported: false
 measure_theory.function.locally_integrable:
   ported: false
 measure_theory.function.lp_order:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/MeasureTheory/Function/LpOrder.lean
+  mathlib4_pr: 4383
   ported: false
+  source:
+    commit: 5dc275ec639221ca4d5f56938eb966f6ad9bc89f
+    repo: leanprover-community/mathlib
 measure_theory.function.lp_seminorm:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/LpSeminorm.lean
   mathlib4_pr: 4445
   ported: false
@@ -13647,7 +13705,21 @@ measure_theory.function.lp_seminorm:
     commit: c4015acc0a223449d44061e27ddac1835a3852b9
     repo: leanprover-community/mathlib
 measure_theory.function.lp_space:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/MeasureTheory/Function/LpSpace.lean
+  mathlib4_pr: 4383
   ported: false
+  source:
+    commit: c4015acc0a223449d44061e27ddac1835a3852b9
+    repo: leanprover-community/mathlib
 measure_theory.function.simple_func:
   mathlib4_file: Mathlib/MeasureTheory/Function/SimpleFunc.lean
   mathlib4_pr: 4043
