@@ -3270,7 +3270,12 @@ analysis.calculus.darboux:
 analysis.calculus.deriv.add:
   ported: false
 analysis.calculus.deriv.basic:
+  mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Basic.lean
+  mathlib4_pr: 4434
   ported: false
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 analysis.calculus.deriv.comp:
   ported: false
 analysis.calculus.deriv.inv:

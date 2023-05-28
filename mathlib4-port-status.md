@@ -567,7 +567,7 @@ analysis.calculus.cont_diff: 'No'
 analysis.calculus.cont_diff_def: No mathlib4#4256 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.darboux: 'No'
 analysis.calculus.deriv.add: 'No'
-analysis.calculus.deriv.basic: 'No'
+analysis.calculus.deriv.basic: No mathlib4#4434 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.deriv.comp: 'No'
 analysis.calculus.deriv.inv: 'No'
 analysis.calculus.deriv.inverse: 'No'
