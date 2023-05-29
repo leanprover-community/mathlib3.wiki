@@ -12377,14 +12377,9 @@ group_theory.subsemigroup.operations:
     commit: 207cfac9fcd06138865b5d04f7091e46d9320432
     repo: leanprover-community/mathlib
 group_theory.sylow:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/GroupTheory/Sylow.lean
   mathlib4_pr: 4387
-  ported: false
+  ported: true
   source:
     commit: c55911f6166b348e1c72b08c8664e3af5f1ce334
     repo: leanprover-community/mathlib
