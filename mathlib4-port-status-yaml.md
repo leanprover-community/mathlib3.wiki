@@ -17733,8 +17733,6 @@ topology.instances.discrete:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/Instances/Discrete.lean
   mathlib4_pr: 4479
   ported: false
