@@ -389,10 +389,10 @@ algebra.category.Module.abelian:
     repo: leanprover-community/mathlib
 algebra.category.Module.adjunctions:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Adjunctions.lean
   mathlib4_pr: 4457
   ported: false
@@ -13712,8 +13712,6 @@ measure_theory.function.l1_space:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/L1Space.lean
   mathlib4_pr: 4383
   ported: false
@@ -17553,6 +17551,13 @@ topology.extremally_disconnected:
 topology.fiber_bundle.basic:
   mathlib4_file: Mathlib/Topology/FiberBundle/Basic.lean
   mathlib4_pr: 2862
+  mathlib4_sync_prs:
+  - labels:
+    - color: e899cd
+      name: WIP
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4470
   ported: true
   source:
     commit: 0187644979f2d3e10a06e916a869c994facd9a87
