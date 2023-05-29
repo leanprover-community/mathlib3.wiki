@@ -3989,10 +3989,10 @@ analysis.inner_product_space.orthogonal:
     repo: leanprover-community/mathlib
 analysis.inner_product_space.pi_L2:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/PiL2.lean
   mathlib4_pr: 4420
   ported: false
@@ -6393,10 +6393,10 @@ category_theory.monoidal.center:
   ported: false
 category_theory.monoidal.coherence:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Coherence.lean
   mathlib4_pr: 4359
   ported: false
@@ -6405,10 +6405,10 @@ category_theory.monoidal.coherence:
     repo: leanprover-community/mathlib
 category_theory.monoidal.coherence_lemmas:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/CoherenceLemmas.lean
   mathlib4_pr: 4359
   ported: false
