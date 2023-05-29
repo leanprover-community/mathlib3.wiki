@@ -2293,7 +2293,7 @@ measure_theory.measurable_space: Yes mathlib4#2174 3905fa80e62c0898131285baab355
 measure_theory.measurable_space_def: Yes mathlib4#2108 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 measure_theory.measure.ae_disjoint: Yes mathlib4#3351 bc7d81beddb3d6c66f71449c5bc76c38cb77cf9e
 measure_theory.measure.ae_measurable: Yes mathlib4#3819 3310acfa9787aa171db6d4cba3945f6f275fe9f2
-measure_theory.measure.complex: No mathlib4#4471 17b3357baa47f48697ca9c243e300eb8cdd16a15
+measure_theory.measure.complex: Yes mathlib4#4471 17b3357baa47f48697ca9c243e300eb8cdd16a15
 measure_theory.measure.content: Yes mathlib4#4198 d39590fc8728fbf6743249802486f8c91ffe07bc
 measure_theory.measure.doubling: Yes mathlib4#4149 5f6e827d81dfbeb6151d7016586ceeb0099b9655
 measure_theory.measure.finite_measure: 'No'

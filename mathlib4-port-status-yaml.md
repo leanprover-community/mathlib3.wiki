@@ -13947,14 +13947,9 @@ measure_theory.measure.ae_measurable:
     commit: 3310acfa9787aa171db6d4cba3945f6f275fe9f2
     repo: leanprover-community/mathlib
 measure_theory.measure.complex:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Measure/Complex.lean
   mathlib4_pr: 4471
-  ported: false
+  ported: true
   source:
     commit: 17b3357baa47f48697ca9c243e300eb8cdd16a15
     repo: leanprover-community/mathlib
