@@ -15831,6 +15831,8 @@ ring_theory.ideal.cotangent:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Ideal/Cotangent.lean
   mathlib4_pr: 4451
   ported: false
