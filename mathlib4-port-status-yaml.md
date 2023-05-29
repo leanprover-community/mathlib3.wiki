@@ -3507,21 +3507,14 @@ analysis.calculus.lagrange_multipliers:
 analysis.calculus.lhopital:
   ported: false
 analysis.calculus.local_extr:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/LocalExtr.lean
-  mathlib4_pr: 4249
-  ported: false
+  mathlib4_pr: 4247
+  ported: true
   source:
-    commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
 analysis.calculus.mean_value:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: f99094
     name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/MeanValue.lean
@@ -18031,14 +18024,9 @@ topology.metric_space.metrizable:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 topology.metric_space.metrizable_uniformity:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/MetricSpace/MetrizableUniformity.lean
   mathlib4_pr: 4229
-  ported: false
+  ported: true
   source:
     commit: 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
     repo: leanprover-community/mathlib
@@ -18353,8 +18341,8 @@ topology.sheaves.skyscraper:
   ported: false
 topology.sheaves.stalks:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/Sheaves/Stalks.lean
