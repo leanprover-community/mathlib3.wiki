@@ -2221,7 +2221,7 @@ measure_theory.covering.vitali_family: Yes mathlib4#3867 f2ce6086713c78a7f880485
 measure_theory.decomposition.jordan: 'No'
 measure_theory.decomposition.lebesgue: 'No'
 measure_theory.decomposition.radon_nikodym: 'No'
-measure_theory.decomposition.signed_hahn: 'No'
+measure_theory.decomposition.signed_hahn: No mathlib4#4480 bc7d81beddb3d6c66f71449c5bc76c38cb77cf9e
 measure_theory.decomposition.unsigned_hahn: Yes mathlib4#3870 0f1becb755b3d008b242c622e248a70556ad19e6
 measure_theory.function.ae_eq_fun: Yes mathlib4#4286 f2ce6086713c78a7f880485f7917ea547a215982
 measure_theory.function.ae_eq_of_integral: 'No'

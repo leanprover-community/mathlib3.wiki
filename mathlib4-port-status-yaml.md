@@ -13665,7 +13665,17 @@ measure_theory.decomposition.lebesgue:
 measure_theory.decomposition.radon_nikodym:
   ported: false
 measure_theory.decomposition.signed_hahn:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/MeasureTheory/Decomposition/SignedHahn.lean
+  mathlib4_pr: 4480
   ported: false
+  source:
+    commit: bc7d81beddb3d6c66f71449c5bc76c38cb77cf9e
+    repo: leanprover-community/mathlib
 measure_theory.decomposition.unsigned_hahn:
   mathlib4_file: Mathlib/MeasureTheory/Decomposition/UnsignedHahn.lean
   mathlib4_pr: 3870
