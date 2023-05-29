@@ -3483,7 +3483,17 @@ analysis.calculus.fderiv.star:
 analysis.calculus.fderiv_analytic:
   ported: false
 analysis.calculus.fderiv_measurable:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Calculus/FDerivMeasurable.lean
+  mathlib4_pr: 4468
   ported: false
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 analysis.calculus.fderiv_symmetric:
   ported: false
 analysis.calculus.formal_multilinear_series:
@@ -15827,8 +15837,6 @@ ring_theory.ideal.basic:
     repo: leanprover-community/mathlib
 ring_theory.ideal.cotangent:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   - color: 06e039
