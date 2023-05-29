@@ -3342,8 +3342,6 @@ analysis.calculus.deriv.mul:
     repo: leanprover-community/mathlib
 analysis.calculus.deriv.polynomial:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: f99094
     name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Polynomial.lean
@@ -15512,6 +15510,8 @@ probability.probability_mass_function.monad:
     repo: leanprover-community/mathlib
 probability.probability_mass_function.uniform:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: e899cd
     name: WIP
   - color: 006B75
