@@ -3352,8 +3352,10 @@ analysis.calculus.deriv.mul:
     repo: leanprover-community/mathlib
 analysis.calculus.deriv.polynomial:
   labels:
-  - color: f99094
-    name: merge-conflict
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Polynomial.lean
   mathlib4_pr: 4459
   ported: false
@@ -14075,10 +14077,10 @@ measure_theory.measure.sub:
     repo: leanprover-community/mathlib
 measure_theory.measure.vector_measure:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Measure/VectorMeasure.lean
   mathlib4_pr: 4016
   ported: false
