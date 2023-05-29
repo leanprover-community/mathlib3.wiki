@@ -3372,16 +3372,9 @@ analysis.calculus.deriv.slope:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
 analysis.calculus.deriv.star:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Star.lean
   mathlib4_pr: 4452
-  ported: false
+  ported: true
   source:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
@@ -13573,8 +13566,8 @@ measure_theory.constructions.polish:
     repo: leanprover-community/mathlib
 measure_theory.constructions.prod.basic:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Constructions/Prod/Basic.lean
