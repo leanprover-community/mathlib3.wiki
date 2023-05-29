@@ -681,7 +681,7 @@ analysis.fourier.fourier_transform: 'No'
 analysis.fourier.poisson_summation: 'No'
 analysis.fourier.riemann_lebesgue_lemma: 'No'
 analysis.hofer: Yes mathlib4#3321 f2ce6086713c78a7f880485f7917ea547a215982
-analysis.inner_product_space.adjoint: 'No'
+analysis.inner_product_space.adjoint: No mathlib4#4476 46b633fd842bef9469441c0209906f6dddd2b4f5
 analysis.inner_product_space.basic: Yes mathlib4#4280 3f655f5297b030a87d641ad4e825af8d9679eb0b
 analysis.inner_product_space.calculus: 'No'
 analysis.inner_product_space.conformal_linear_map: Yes mathlib4#4378 46b633fd842bef9469441c0209906f6dddd2b4f5

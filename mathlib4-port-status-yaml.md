@@ -3928,7 +3928,17 @@ analysis.hofer:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.inner_product_space.adjoint:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/InnerProductSpace/Adjoint.lean
+  mathlib4_pr: 4476
   ported: false
+  source:
+    commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
+    repo: leanprover-community/mathlib
 analysis.inner_product_space.basic:
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/Basic.lean
   mathlib4_pr: 4280
