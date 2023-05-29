@@ -17420,16 +17420,9 @@ topology.connected:
 topology.constructions:
   mathlib4_file: Mathlib/Topology/Constructions.lean
   mathlib4_pr: 1906
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4458
   ported: true
   source:
-    commit: 55d771df074d0dd020139ee1cd4b95521422df9f
+    commit: 76f9c990d4b7c3dd26b87c4c4b51759e249d9e66
     repo: leanprover-community/mathlib
 topology.continuous_function.algebra:
   mathlib4_file: Mathlib/Topology/ContinuousFunction/Algebra.lean
@@ -18379,16 +18372,9 @@ topology.stone_cech:
 topology.subset_properties:
   mathlib4_file: Mathlib/Topology/SubsetProperties.lean
   mathlib4_pr: 1913
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4458
   ported: true
   source:
-    commit: 55d771df074d0dd020139ee1cd4b95521422df9f
+    commit: 76f9c990d4b7c3dd26b87c4c4b51759e249d9e66
     repo: leanprover-community/mathlib
 topology.support:
   mathlib4_file: Mathlib/Topology/Support.lean

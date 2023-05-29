@@ -2911,7 +2911,7 @@ topology.category.TopCommRing: Yes mathlib4#3975 9a59dcb7a2d06bf55da57b903016921
 topology.category.UniformSpace: 'No'
 topology.compact_open: Yes mathlib4#2123 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.connected: Yes mathlib4#1934 d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
-topology.constructions: Yes mathlib4#1906 55d771df074d0dd020139ee1cd4b95521422df9f
+topology.constructions: Yes mathlib4#1906 76f9c990d4b7c3dd26b87c4c4b51759e249d9e66
 topology.continuous_function.algebra: Yes mathlib4#3332 16e59248c0ebafabd5d071b1cd41743eb8698ffb
 topology.continuous_function.basic: Yes mathlib4#2053 55d771df074d0dd020139ee1cd4b95521422df9f
 topology.continuous_function.bounded: Yes mathlib4#4075 5dc275ec639221ca4d5f56938eb966f6ad9bc89f
@@ -3051,7 +3051,7 @@ topology.shrinking_lemma: Yes mathlib4#2068 4c19a16e4b705bf135cf9a80ac18fcc99c43
 topology.sober: Yes mathlib4#2134 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 topology.spectral.hom: Yes mathlib4#2127 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.stone_cech: Yes mathlib4#2147 0a0ec35061ed9960bf0e7ffb0335f44447b58977
-topology.subset_properties: Yes mathlib4#1913 55d771df074d0dd020139ee1cd4b95521422df9f
+topology.subset_properties: Yes mathlib4#1913 76f9c990d4b7c3dd26b87c4c4b51759e249d9e66
 topology.support: Yes mathlib4#2002 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 topology.tactic: Yes mathlib4#2481 79abf670d5f946912964c232736e97a761f29ebb Contains
   the `continuity` tactic, which is now in `Tactic.Continuity`
