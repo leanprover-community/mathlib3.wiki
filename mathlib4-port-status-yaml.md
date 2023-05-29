@@ -14014,6 +14014,10 @@ measure_theory.measure.haar.of_basis:
 measure_theory.measure.haar.quotient:
   ported: false
 measure_theory.measure.hausdorff:
+  comment:
+    message: 'Please wait for mathlib3#18981
+
+      '
   ported: false
 measure_theory.measure.lebesgue.basic:
   ported: false

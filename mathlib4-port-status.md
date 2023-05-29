@@ -2303,7 +2303,9 @@ measure_theory.measure.haar.inner_product_space: 'No'
 measure_theory.measure.haar.normed_space: 'No'
 measure_theory.measure.haar.of_basis: 'No'
 measure_theory.measure.haar.quotient: 'No'
-measure_theory.measure.hausdorff: 'No'
+measure_theory.measure.hausdorff: 'No Please wait for mathlib3#18981
+
+  '
 measure_theory.measure.lebesgue.basic: 'No'
 measure_theory.measure.lebesgue.complex: 'No'
 measure_theory.measure.lebesgue.eq_haar: 'No'
