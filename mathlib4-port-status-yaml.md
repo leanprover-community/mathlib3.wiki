@@ -4474,8 +4474,8 @@ analysis.normed_space.operator_norm:
   mathlib4_pr: 3903
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 4470
@@ -6400,17 +6400,7 @@ category_theory.monoidal.category:
 category_theory.monoidal.center:
   ported: false
 category_theory.monoidal.coherence:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Coherence.lean
-  mathlib4_pr: 4359
   ported: false
-  source:
-    commit: f187f1074fa1857c94589cc653c786cadc4c35ff
-    repo: leanprover-community/mathlib
 category_theory.monoidal.coherence_lemmas:
   labels:
   - color: 006B75
@@ -13950,8 +13940,6 @@ measure_theory.measure.complex:
   labels:
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Measure/Complex.lean
   mathlib4_pr: 4471
   ported: false
@@ -16931,8 +16919,8 @@ topology.algebra.module.strong_topology:
   mathlib4_pr: 3684
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 4470
@@ -17414,8 +17402,8 @@ topology.constructions:
   mathlib4_pr: 1906
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 4470
@@ -17553,8 +17541,8 @@ topology.fiber_bundle.basic:
   mathlib4_pr: 2862
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 4470
@@ -18559,6 +18547,13 @@ topology.vector_bundle.basic:
       '
   mathlib4_file: Mathlib/Topology/VectorBundle/Basic.lean
   mathlib4_pr: 4187
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4470
   ported: true
   source:
     commit: d2d964c64f8ddcccd6704a731c41f95d13e72f5c
