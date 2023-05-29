@@ -11838,10 +11838,10 @@ group_theory.commuting_probability:
     repo: leanprover-community/mathlib
 group_theory.complement:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/GroupTheory/Complement.lean
   mathlib4_pr: 4349
   ported: false
@@ -13586,10 +13586,10 @@ measure_theory.constructions.polish:
     repo: leanprover-community/mathlib
 measure_theory.constructions.prod.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Constructions/Prod/Basic.lean
   mathlib4_pr: 4433
   ported: false
@@ -14079,8 +14079,6 @@ measure_theory.measure.vector_measure:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Measure/VectorMeasure.lean
   mathlib4_pr: 4016
   ported: false
@@ -15617,8 +15615,8 @@ ring_theory.adjoin_root:
   mathlib4_pr: 4271
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 4456
@@ -17424,8 +17422,8 @@ topology.constructions:
   mathlib4_pr: 1906
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4458
@@ -18383,8 +18381,8 @@ topology.subset_properties:
   mathlib4_pr: 1913
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4458
