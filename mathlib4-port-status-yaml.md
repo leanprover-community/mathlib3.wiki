@@ -6402,14 +6402,9 @@ category_theory.monoidal.center:
 category_theory.monoidal.coherence:
   ported: false
 category_theory.monoidal.coherence_lemmas:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/CoherenceLemmas.lean
   mathlib4_pr: 4359
-  ported: false
+  ported: true
   source:
     commit: b8b8bf3ea0c625fa1f950034a184e07c67f7bcfe
     repo: leanprover-community/mathlib
@@ -13708,10 +13703,12 @@ measure_theory.function.l1_space:
 
       '
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/L1Space.lean
   mathlib4_pr: 4383
   ported: false
