@@ -3291,7 +3291,19 @@ analysis.calculus.cont_diff_def:
     commit: 3a69562db5a458db8322b190ec8d9a8bbd8a5b14
     repo: leanprover-community/mathlib
 analysis.calculus.darboux:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/Calculus/Darboux.lean
+  mathlib4_pr: 4483
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.calculus.deriv.add:
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Add.lean
   mathlib4_pr: 4435
