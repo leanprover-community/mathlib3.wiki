@@ -14065,10 +14065,12 @@ measure_theory.measure.sub:
     repo: leanprover-community/mathlib
 measure_theory.measure.vector_measure:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Measure/VectorMeasure.lean
   mathlib4_pr: 4016
   ported: false
