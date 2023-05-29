@@ -359,7 +359,7 @@ algebra.order.group.with_top: Yes mathlib4#946 f178c0e25af359f6cbc72a96a243efd3b
 algebra.order.hom.basic: Yes mathlib4#627 28aa996fc6fb4317f0083c4e6daf79878d81be33
 algebra.order.hom.monoid: Yes mathlib4#944 3342d1b2178381196f818146ff79bc0e7ccd9e2d
 algebra.order.hom.ring: Yes mathlib4#1482 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
-algebra.order.interval: 'No'
+algebra.order.interval: No mathlib4#4464 f0c8bf9245297a541f468be517f1bde6195105e9
 algebra.order.invertible: Yes mathlib4#1006 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 algebra.order.kleene: Yes mathlib4#2164 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 algebra.order.lattice_group: Yes mathlib4#934 5dc275ec639221ca4d5f56938eb966f6ad9bc89f
@@ -791,7 +791,7 @@ analysis.normed_space.units: Yes mathlib4#3856 9a59dcb7a2d06bf55da57b90301692199
 analysis.normed_space.weak_dual: Yes mathlib4#4351 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.p_series: Yes mathlib4#4182 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 analysis.quaternion: 'No'
-analysis.schwartz_space: 'No Please wait for mathlib3#18649 and mathlib3#18755
+analysis.schwartz_space: 'No Please wait for mathlib3#18649
 
   '
 analysis.seminorm: Yes mathlib4#3484 09079525fd01b3dda35e96adaa08d2f943e1648c

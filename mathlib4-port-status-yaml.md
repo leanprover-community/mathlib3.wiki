@@ -2093,7 +2093,17 @@ algebra.order.hom.ring:
     commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
     repo: leanprover-community/mathlib
 algebra.order.interval:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Order/Interval.lean
+  mathlib4_pr: 4464
   ported: false
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 algebra.order.invertible:
   mathlib4_file: Mathlib/Algebra/Order/Invertible.lean
   mathlib4_pr: 1006
@@ -4545,7 +4555,7 @@ analysis.quaternion:
   ported: false
 analysis.schwartz_space:
   comment:
-    message: 'Please wait for mathlib3#18649 and mathlib3#18755
+    message: 'Please wait for mathlib3#18649
 
       '
   ported: false
