@@ -3296,8 +3296,6 @@ analysis.calculus.darboux:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/Calculus/Darboux.lean
   mathlib4_pr: 4483
   ported: false
@@ -4496,6 +4494,8 @@ analysis.normed_space.operator_norm:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4470
@@ -4510,6 +4510,8 @@ analysis.normed_space.pi_Lp:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4470
@@ -16933,6 +16935,8 @@ topology.algebra.module.basic:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4470
@@ -16998,6 +17002,8 @@ topology.algebra.module.strong_topology:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4470
@@ -17481,6 +17487,8 @@ topology.constructions:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4470
@@ -17620,6 +17628,8 @@ topology.fiber_bundle.basic:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4470
@@ -18633,6 +18643,8 @@ topology.vector_bundle.basic:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4470
