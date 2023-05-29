@@ -435,8 +435,6 @@ algebra.category.Module.colimits:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Colimits.lean
   mathlib4_pr: 4282
   ported: false
