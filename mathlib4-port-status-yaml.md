@@ -12963,10 +12963,10 @@ linear_algebra.matrix.general_linear_group:
     repo: leanprover-community/mathlib
 linear_algebra.matrix.hermitian:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Hermitian.lean
   mathlib4_pr: 4467
   ported: false
@@ -16936,6 +16936,13 @@ topology.algebra.module.star:
 topology.algebra.module.strong_topology:
   mathlib4_file: Mathlib/Topology/Algebra/Module/StrongTopology.lean
   mathlib4_pr: 3684
+  mathlib4_sync_prs:
+  - labels:
+    - color: e899cd
+      name: WIP
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4470
   ported: true
   source:
     commit: b8627dbac120a9ad6267a75575ae1e070d5bff5b
