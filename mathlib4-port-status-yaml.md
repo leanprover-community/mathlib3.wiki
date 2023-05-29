@@ -5832,17 +5832,7 @@ category_theory.limits.final:
     commit: 8a318021995877a44630c898d0b2bc376fceef3b
     repo: leanprover-community/mathlib
 category_theory.limits.fubini:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/CategoryTheory/Limits/Fubini.lean
-  mathlib4_pr: 4416
   ported: false
-  source:
-    commit: 59382264386afdbaf1727e617f5fdda511992eb9
-    repo: leanprover-community/mathlib
 category_theory.limits.full_subcategory:
   mathlib4_file: Mathlib/CategoryTheory/Limits/FullSubcategory.lean
   mathlib4_pr: 2690
