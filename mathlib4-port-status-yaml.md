@@ -4914,7 +4914,19 @@ category_theory.abelian.injective_resolution:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
 category_theory.abelian.left_derived:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/CategoryTheory/Abelian/LeftDerived.lean
+  mathlib4_pr: 4477
   ported: false
+  source:
+    commit: 8001ea54ece3bd5c0d0932f1e4f6d0f142ea20d9
+    repo: leanprover-community/mathlib
 category_theory.abelian.non_preadditive:
   mathlib4_file: Mathlib/CategoryTheory/Abelian/NonPreadditive.lean
   mathlib4_pr: 2752
