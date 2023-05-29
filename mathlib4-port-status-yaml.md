@@ -12943,7 +12943,17 @@ linear_algebra.matrix.general_linear_group:
     commit: 2705404e701abc6b3127da906f40bae062a169c9
     repo: leanprover-community/mathlib
 linear_algebra.matrix.hermitian:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/Hermitian.lean
+  mathlib4_pr: 4467
   ported: false
+  source:
+    commit: caa58cbf5bfb7f81ccbaca4e8b8ac4bc2b39cc1c
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.invariant_basis_number:
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/InvariantBasisNumber.lean
   mathlib4_pr: 3697
@@ -15821,6 +15831,11 @@ ring_theory.ideal.basic:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
 ring_theory.ideal.cotangent:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/Ideal/Cotangent.lean
   mathlib4_pr: 4451
   ported: false
