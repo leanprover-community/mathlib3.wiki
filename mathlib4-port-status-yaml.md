@@ -3384,6 +3384,8 @@ analysis.calculus.deriv.star:
     name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Star.lean
   mathlib4_pr: 4452
   ported: false
