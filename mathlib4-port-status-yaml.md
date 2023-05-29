@@ -441,7 +441,7 @@ algebra.category.Module.colimits:
   mathlib4_pr: 4282
   ported: false
   source:
-    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    commit: 5a684ce82399d820475609907c6ef8dba5b1b97c
     repo: leanprover-community/mathlib
 algebra.category.Module.epi_mono:
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/EpiMono.lean
@@ -4486,8 +4486,8 @@ analysis.normed_space.operator_norm:
   mathlib4_pr: 3903
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 4470
@@ -10672,6 +10672,13 @@ data.rbtree.min_max:
 data.real.basic:
   mathlib4_file: Mathlib/Data/Real/Basic.lean
   mathlib4_pr: 1514
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4475
   ported: true
   source:
     commit: 7c523cb78f4153682c2929e3006c863bfef463d0
@@ -16875,8 +16882,8 @@ topology.algebra.module.basic:
   mathlib4_pr: 2983
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 4470
@@ -16940,8 +16947,8 @@ topology.algebra.module.strong_topology:
   mathlib4_pr: 3684
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 4470
@@ -17423,8 +17430,8 @@ topology.constructions:
   mathlib4_pr: 1906
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 4470
@@ -17562,8 +17569,8 @@ topology.fiber_bundle.basic:
   mathlib4_pr: 2862
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 4470
@@ -18025,8 +18032,8 @@ topology.metric_space.metrizable:
     repo: leanprover-community/mathlib
 topology.metric_space.metrizable_uniformity:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/MetricSpace/MetrizableUniformity.lean
@@ -18570,8 +18577,8 @@ topology.vector_bundle.basic:
   mathlib4_pr: 4187
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 4470
