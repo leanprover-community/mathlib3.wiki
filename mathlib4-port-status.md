@@ -2581,7 +2581,7 @@ probability.notation: 'No'
 probability.probability_mass_function.basic: Yes mathlib4#3865 4ac69b290818724c159de091daa3acd31da0ee6d
 probability.probability_mass_function.constructions: Yes mathlib4#3928 4ac69b290818724c159de091daa3acd31da0ee6d
 probability.probability_mass_function.monad: Yes mathlib4#3876 4ac69b290818724c159de091daa3acd31da0ee6d
-probability.probability_mass_function.uniform: 'No'
+probability.probability_mass_function.uniform: No mathlib4#4463 e50b8c261b0a000b806ec0e1356b41945eda61f7
 probability.process.adapted: 'No'
 probability.process.filtration: 'No'
 probability.process.hitting_time: 'No'

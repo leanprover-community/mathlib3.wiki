@@ -15528,7 +15528,17 @@ probability.probability_mass_function.monad:
     commit: 4ac69b290818724c159de091daa3acd31da0ee6d
     repo: leanprover-community/mathlib
 probability.probability_mass_function.uniform:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Probability/ProbabilityMassFunction/Uniform.lean
+  mathlib4_pr: 4463
   ported: false
+  source:
+    commit: e50b8c261b0a000b806ec0e1356b41945eda61f7
+    repo: leanprover-community/mathlib
 probability.process.adapted:
   ported: false
 probability.process.filtration:
