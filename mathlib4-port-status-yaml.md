@@ -3481,14 +3481,9 @@ analysis.calculus.fderiv.star:
 analysis.calculus.fderiv_analytic:
   ported: false
 analysis.calculus.fderiv_measurable:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Calculus/FDerivMeasurable.lean
   mathlib4_pr: 4468
-  ported: false
+  ported: true
   source:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
