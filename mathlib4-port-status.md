@@ -1003,7 +1003,7 @@ category_theory.limits.exact_functor: Yes mathlib4#2697 9fc53308a90fac244ac71530
 category_theory.limits.filtered: Yes mathlib4#2541 e4ee4e30418efcb8cf304ba76ad653aeec04ba6e
 category_theory.limits.filtered_colimit_commutes_finite_limit: Yes mathlib4#3605 3f409bd9df181d26dd223170da7b6830ece18442
 category_theory.limits.final: Yes mathlib4#2820 8a318021995877a44630c898d0b2bc376fceef3b
-category_theory.limits.fubini: 'No'
+category_theory.limits.fubini: Yes mathlib4#4416 59382264386afdbaf1727e617f5fdda511992eb9
 category_theory.limits.full_subcategory: Yes mathlib4#2690 fe5e4ce6c72d96d77ad40ac832a6e7f8040990bc
 category_theory.limits.functor_category: Yes mathlib4#2380 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
 category_theory.limits.has_limits: Yes mathlib4#2368 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
