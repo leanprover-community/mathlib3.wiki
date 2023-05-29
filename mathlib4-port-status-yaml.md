@@ -4440,8 +4440,8 @@ analysis.normed_space.lp_equiv:
   ported: false
 analysis.normed_space.lp_space:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/NormedSpace/LpSpace.lean
@@ -12385,10 +12385,10 @@ group_theory.subsemigroup.operations:
     repo: leanprover-community/mathlib
 group_theory.sylow:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/GroupTheory/Sylow.lean
   mathlib4_pr: 4387
   ported: false
