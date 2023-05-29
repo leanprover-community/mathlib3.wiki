@@ -13701,8 +13701,6 @@ measure_theory.function.l1_space:
   labels:
   - color: e899cd
     name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   - color: f99094
@@ -13718,18 +13716,9 @@ measure_theory.function.l2_space:
 measure_theory.function.locally_integrable:
   ported: false
 measure_theory.function.lp_order:
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/MeasureTheory/Function/LpOrder.lean
-  mathlib4_pr: 4383
-  ported: false
+  mathlib4_pr: 4374
+  ported: true
   source:
     commit: 5dc275ec639221ca4d5f56938eb966f6ad9bc89f
     repo: leanprover-community/mathlib
