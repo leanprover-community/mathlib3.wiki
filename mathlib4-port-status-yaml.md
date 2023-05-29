@@ -11839,14 +11839,9 @@ group_theory.commuting_probability:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
 group_theory.complement:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/GroupTheory/Complement.lean
   mathlib4_pr: 4349
-  ported: false
+  ported: true
   source:
     commit: 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
     repo: leanprover-community/mathlib
@@ -13585,14 +13580,9 @@ measure_theory.constructions.polish:
     commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
     repo: leanprover-community/mathlib
 measure_theory.constructions.prod.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Constructions/Prod/Basic.lean
   mathlib4_pr: 4433
-  ported: false
+  ported: true
   source:
     commit: 3b88f4005dc2e28d42f974cc1ce838f0dafb39b8
     repo: leanprover-community/mathlib
@@ -13743,18 +13733,9 @@ measure_theory.function.lp_seminorm:
     commit: c4015acc0a223449d44061e27ddac1835a3852b9
     repo: leanprover-community/mathlib
 measure_theory.function.lp_space:
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/MeasureTheory/Function/LpSpace.lean
-  mathlib4_pr: 4383
-  ported: false
+  mathlib4_pr: 4341
+  ported: true
   source:
     commit: c4015acc0a223449d44061e27ddac1835a3852b9
     repo: leanprover-community/mathlib
@@ -14074,14 +14055,9 @@ measure_theory.measure.sub:
     commit: 562bbf524c595c153470e53d36c57b6f891cc480
     repo: leanprover-community/mathlib
 measure_theory.measure.vector_measure:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Measure/VectorMeasure.lean
   mathlib4_pr: 4016
-  ported: false
+  ported: true
   source:
     commit: 70a4f2197832bceab57d7f41379b2592d1110570
     repo: leanprover-community/mathlib
@@ -15613,16 +15589,9 @@ ring_theory.adjoin.tower:
 ring_theory.adjoin_root:
   mathlib4_file: Mathlib/RingTheory/AdjoinRoot.lean
   mathlib4_pr: 4271
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4456
   ported: true
   source:
-    commit: 949dc57e616a621462062668c9f39e4e17b64b69
+    commit: 5c4b3d41a84bd2a1d79c7d9265e58a891e71be89
     repo: leanprover-community/mathlib
 ring_theory.algebra_tower:
   mathlib4_file: Mathlib/RingTheory/AlgebraTower.lean

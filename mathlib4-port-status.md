@@ -1936,7 +1936,7 @@ group_theory.archimedean: Yes mathlib4#1856 f93c11933efbc3c2f0299e47b8ff83e9b539
 group_theory.commensurable: Yes mathlib4#2293 48085f140e684306f9e7da907cd5932056d1aded
 group_theory.commutator: Yes mathlib4#2143 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 group_theory.commuting_probability: Yes mathlib4#2284 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
-group_theory.complement: No mathlib4#4349 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
+group_theory.complement: Yes mathlib4#4349 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
 group_theory.congruence: Yes mathlib4#1316 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
 group_theory.coset: Yes mathlib4#1874 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 group_theory.divisible: Yes mathlib4#2149 0a0ec35061ed9960bf0e7ffb0335f44447b58977
@@ -2208,7 +2208,7 @@ measure_theory.constructions.borel_space.continuous_linear_map: Yes mathlib4#416
 measure_theory.constructions.borel_space.metrizable: Yes mathlib4#4222 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.constructions.pi: 'No'
 measure_theory.constructions.polish: Yes mathlib4#4064 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
-measure_theory.constructions.prod.basic: No mathlib4#4433 3b88f4005dc2e28d42f974cc1ce838f0dafb39b8
+measure_theory.constructions.prod.basic: Yes mathlib4#4433 3b88f4005dc2e28d42f974cc1ce838f0dafb39b8
 measure_theory.constructions.prod.integral: 'No'
 measure_theory.covering.besicovitch: 'No'
 measure_theory.covering.besicovitch_vector_space: 'No'
@@ -2244,7 +2244,7 @@ measure_theory.function.l2_space: 'No'
 measure_theory.function.locally_integrable: 'No'
 measure_theory.function.lp_order: No mathlib4#4383 5dc275ec639221ca4d5f56938eb966f6ad9bc89f
 measure_theory.function.lp_seminorm: Yes mathlib4#4445 c4015acc0a223449d44061e27ddac1835a3852b9
-measure_theory.function.lp_space: No mathlib4#4383 c4015acc0a223449d44061e27ddac1835a3852b9
+measure_theory.function.lp_space: Yes mathlib4#4341 c4015acc0a223449d44061e27ddac1835a3852b9
 measure_theory.function.simple_func: Yes mathlib4#4043 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.function.simple_func_dense: Yes mathlib4#4099 7317149f12f55affbc900fc873d0d422485122b9
 measure_theory.function.simple_func_dense_lp: 'No'
@@ -2319,7 +2319,7 @@ measure_theory.measure.probability_measure: 'No'
 measure_theory.measure.regular: Yes mathlib4#4101 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.measure.stieltjes: Yes mathlib4#4067 20d5763051978e9bc6428578ed070445df6a18b3
 measure_theory.measure.sub: Yes mathlib4#3866 562bbf524c595c153470e53d36c57b6f891cc480
-measure_theory.measure.vector_measure: No mathlib4#4016 70a4f2197832bceab57d7f41379b2592d1110570
+measure_theory.measure.vector_measure: Yes mathlib4#4016 70a4f2197832bceab57d7f41379b2592d1110570
 measure_theory.measure.with_density_vector_measure: 'No'
 measure_theory.pi_system: Yes mathlib4#2160 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 measure_theory.tactic: Yes mathlib4#3816 f0c8bf9245297a541f468be517f1bde6195105e9
@@ -2602,7 +2602,7 @@ ring_theory.adjoin.fg: Yes mathlib4#3948 c4658a649d216f57e99621708b09dcb3dcccbd2
 ring_theory.adjoin.field: Yes mathlib4#4303 c4658a649d216f57e99621708b09dcb3dcccbd23
 ring_theory.adjoin.power_basis: Yes mathlib4#4279 825edd3cd735e87495b0c2a2114fc3929eefce41
 ring_theory.adjoin.tower: Yes mathlib4#3210 70fd9563a21e7b963887c9360bd29b2393e6225a
-ring_theory.adjoin_root: Yes mathlib4#4271 949dc57e616a621462062668c9f39e4e17b64b69
+ring_theory.adjoin_root: Yes mathlib4#4271 5c4b3d41a84bd2a1d79c7d9265e58a891e71be89
 ring_theory.algebra_tower: Yes mathlib4#2586 94825b2b0b982306be14d891c4f063a1eca4f370
 ring_theory.algebraic: Yes mathlib4#4217 2196ab363eb097c008d4497125e0dde23fb36db2
 ring_theory.algebraic_independent: Yes mathlib4#4263 949dc57e616a621462062668c9f39e4e17b64b69
