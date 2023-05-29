@@ -12962,14 +12962,9 @@ linear_algebra.matrix.general_linear_group:
     commit: 2705404e701abc6b3127da906f40bae062a169c9
     repo: leanprover-community/mathlib
 linear_algebra.matrix.hermitian:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Hermitian.lean
   mathlib4_pr: 4467
-  ported: false
+  ported: true
   source:
     commit: caa58cbf5bfb7f81ccbaca4e8b8ac4bc2b39cc1c
     repo: leanprover-community/mathlib
