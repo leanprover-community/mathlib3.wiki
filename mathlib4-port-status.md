@@ -574,7 +574,7 @@ analysis.calculus.deriv.inverse: Yes mathlib4#4438 3bce8d800a6f2b8f63fe1e588fd76
 analysis.calculus.deriv.linear: Yes mathlib4#4439 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.deriv.mul: Yes mathlib4#4440 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.deriv.polynomial: No mathlib4#4459 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
-analysis.calculus.deriv.pow: No mathlib4#4459 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+analysis.calculus.deriv.pow: Yes mathlib4#4441 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.deriv.prod: Yes mathlib4#4437 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.deriv.slope: Yes mathlib4#4444 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.deriv.star: No mathlib4#4452 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
@@ -692,7 +692,7 @@ analysis.inner_product_space.l2_space: 'No'
 analysis.inner_product_space.lax_milgram: Yes mathlib4#4415 46b633fd842bef9469441c0209906f6dddd2b4f5
 analysis.inner_product_space.orientation: 'No'
 analysis.inner_product_space.orthogonal: Yes mathlib4#4363 f0c8bf9245297a541f468be517f1bde6195105e9
-analysis.inner_product_space.pi_L2: No mathlib4#4420 13bce9a6b6c44f6b4c91ac1c1d2a816e2533d395
+analysis.inner_product_space.pi_L2: Yes mathlib4#4420 13bce9a6b6c44f6b4c91ac1c1d2a816e2533d395
 analysis.inner_product_space.positive: 'No'
 analysis.inner_product_space.projection: Yes mathlib4#4393 67e606eaea14c7854bdc556bd53d98aefdf76ec0
 analysis.inner_product_space.rayleigh: 'No'

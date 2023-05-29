@@ -3353,14 +3353,9 @@ analysis.calculus.deriv.polynomial:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
 analysis.calculus.deriv.pow:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Pow.lean
-  mathlib4_pr: 4459
-  ported: false
+  mathlib4_pr: 4441
+  ported: true
   source:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
@@ -3988,14 +3983,9 @@ analysis.inner_product_space.orthogonal:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
 analysis.inner_product_space.pi_L2:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/PiL2.lean
   mathlib4_pr: 4420
-  ported: false
+  ported: true
   source:
     commit: 13bce9a6b6c44f6b4c91ac1c1d2a816e2533d395
     repo: leanprover-community/mathlib
