@@ -573,7 +573,7 @@ analysis.calculus.deriv.inv: No mathlib4#4447 3bce8d800a6f2b8f63fe1e588fd76a9ff4
 analysis.calculus.deriv.inverse: Yes mathlib4#4438 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.deriv.linear: Yes mathlib4#4439 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.deriv.mul: Yes mathlib4#4440 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
-analysis.calculus.deriv.polynomial: No mathlib4#4459 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+analysis.calculus.deriv.polynomial: Yes mathlib4#4459 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.deriv.pow: Yes mathlib4#4441 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.deriv.prod: Yes mathlib4#4437 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.deriv.slope: Yes mathlib4#4444 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
@@ -2414,6 +2414,7 @@ number_theory.sum_two_squares: 'No'
 number_theory.von_mangoldt: 'No'
 number_theory.well_approximable: 'No'
 number_theory.wilson: 'No'
+number_theory.zeta_function: 'No'
 number_theory.zeta_values: 'No'
 number_theory.zsqrtd.basic: Yes mathlib4#3034 e8638a0fcaf73e4500469f368ef9494e495099b3
 number_theory.zsqrtd.gaussian_int: 'No'

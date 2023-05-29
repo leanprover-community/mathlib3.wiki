@@ -506,8 +506,6 @@ algebra.category.Module.subobject:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Subobject.lean
   mathlib4_pr: 4224
   ported: false
@@ -3351,14 +3349,9 @@ analysis.calculus.deriv.mul:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
 analysis.calculus.deriv.polynomial:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Polynomial.lean
   mathlib4_pr: 4459
-  ported: false
+  ported: true
   source:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
@@ -14493,6 +14486,8 @@ number_theory.von_mangoldt:
 number_theory.well_approximable:
   ported: false
 number_theory.wilson:
+  ported: false
+number_theory.zeta_function:
   ported: false
 number_theory.zeta_values:
   ported: false
