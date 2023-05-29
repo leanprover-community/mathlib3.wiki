@@ -3969,7 +3969,19 @@ analysis.inner_product_space.dual:
 analysis.inner_product_space.euclidean_dist:
   ported: false
 analysis.inner_product_space.gram_schmidt_ortho:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/InnerProductSpace/GramSchmidtOrtho.lean
+  mathlib4_pr: 4473
   ported: false
+  source:
+    commit: 1a4df69ca1a9a0e5e26bfe12e2b92814216016d0
+    repo: leanprover-community/mathlib
 analysis.inner_product_space.l2_space:
   ported: false
 analysis.inner_product_space.lax_milgram:
