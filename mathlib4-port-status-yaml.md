@@ -3396,8 +3396,6 @@ analysis.calculus.deriv.support:
     name: mathlib-port
   - color: 06e039
     name: ready-to-merge
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Support.lean
   mathlib4_pr: 4442
   ported: false
