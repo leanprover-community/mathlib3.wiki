@@ -389,10 +389,10 @@ algebra.category.Module.abelian:
     repo: leanprover-community/mathlib
 algebra.category.Module.adjunctions:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Adjunctions.lean
   mathlib4_pr: 4457
   ported: false
@@ -12086,7 +12086,17 @@ group_theory.nielsen_schreier:
     commit: 1bda4fc53de6ade5ab9da36f2192e24e2084a2ce
     repo: leanprover-community/mathlib
 group_theory.nilpotent:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/GroupTheory/Nilpotent.lean
+  mathlib4_pr: 4472
   ported: false
+  source:
+    commit: 2bbc7e3884ba234309d2a43b19144105a753292e
+    repo: leanprover-community/mathlib
 group_theory.noncomm_pi_coprod:
   mathlib4_file: Mathlib/GroupTheory/NoncommPiCoprod.lean
   mathlib4_pr: 2449
@@ -13940,6 +13950,8 @@ measure_theory.measure.complex:
   labels:
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Measure/Complex.lean
   mathlib4_pr: 4471
   ported: false
