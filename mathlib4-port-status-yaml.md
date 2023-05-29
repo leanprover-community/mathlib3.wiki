@@ -4496,6 +4496,13 @@ analysis.normed_space.operator_norm:
 analysis.normed_space.pi_Lp:
   mathlib4_file: Mathlib/Analysis/NormedSpace/PiLp.lean
   mathlib4_pr: 4345
+  mathlib4_sync_prs:
+  - labels:
+    - color: bfd4f2
+      name: delegated
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4470
   ported: true
   source:
     commit: 13bce9a6b6c44f6b4c91ac1c1d2a816e2533d395
@@ -18030,10 +18037,10 @@ topology.metric_space.metrizable:
     repo: leanprover-community/mathlib
 topology.metric_space.metrizable_uniformity:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/MetricSpace/MetrizableUniformity.lean
   mathlib4_pr: 4229
   ported: false
