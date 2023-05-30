@@ -4490,15 +4490,6 @@ analysis.normed_space.multilinear:
 analysis.normed_space.operator_norm:
   mathlib4_file: Mathlib/Analysis/NormedSpace/OperatorNorm.lean
   mathlib4_pr: 3903
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4470
   ported: true
   source:
     commit: 91862a6001a8b6ae3f261cdd8eea42f6ac596886
@@ -4506,15 +4497,6 @@ analysis.normed_space.operator_norm:
 analysis.normed_space.pi_Lp:
   mathlib4_file: Mathlib/Analysis/NormedSpace/PiLp.lean
   mathlib4_pr: 4345
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4470
   ported: true
   source:
     commit: 13bce9a6b6c44f6b4c91ac1c1d2a816e2533d395
@@ -13779,8 +13761,8 @@ measure_theory.function.l1_space:
 
       '
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Function/L1Space.lean
@@ -16941,15 +16923,6 @@ topology.algebra.localization:
 topology.algebra.module.basic:
   mathlib4_file: Mathlib/Topology/Algebra/Module/Basic.lean
   mathlib4_pr: 2983
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4470
   ported: true
   source:
     commit: f430769b562e0cedef59ee1ed968d67e0e0c86ba
@@ -17008,15 +16981,6 @@ topology.algebra.module.star:
 topology.algebra.module.strong_topology:
   mathlib4_file: Mathlib/Topology/Algebra/Module/StrongTopology.lean
   mathlib4_pr: 3684
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4470
   ported: true
   source:
     commit: b8627dbac120a9ad6267a75575ae1e070d5bff5b
@@ -17493,15 +17457,6 @@ topology.connected:
 topology.constructions:
   mathlib4_file: Mathlib/Topology/Constructions.lean
   mathlib4_pr: 1906
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4470
   ported: true
   source:
     commit: 76f9c990d4b7c3dd26b87c4c4b51759e249d9e66
@@ -17634,15 +17589,6 @@ topology.extremally_disconnected:
 topology.fiber_bundle.basic:
   mathlib4_file: Mathlib/Topology/FiberBundle/Basic.lean
   mathlib4_pr: 2862
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4470
   ported: true
   source:
     commit: 0187644979f2d3e10a06e916a869c994facd9a87
@@ -18649,15 +18595,6 @@ topology.vector_bundle.basic:
       '
   mathlib4_file: Mathlib/Topology/VectorBundle/Basic.lean
   mathlib4_pr: 4187
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4470
   ported: true
   source:
     commit: d2d964c64f8ddcccd6704a731c41f95d13e72f5c
