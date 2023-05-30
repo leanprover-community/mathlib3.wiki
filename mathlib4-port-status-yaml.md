@@ -11062,6 +11062,8 @@ data.set.n_ary:
   source:
     commit: 5e526d18cea33550268dcbbddcb822d5cde40654
     repo: leanprover-community/mathlib
+data.set.ncard:
+  ported: false
 data.set.opposite:
   mathlib4_file: Mathlib/Data/Set/Opposite.lean
   mathlib4_pr: 983
@@ -13208,8 +13210,8 @@ linear_algebra.projective_space.subspace:
     repo: leanprover-community/mathlib
 linear_algebra.quadratic_form.basic:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/QuadraticForm/Basic.lean
