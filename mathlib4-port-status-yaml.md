@@ -4377,8 +4377,6 @@ analysis.normed_space.enorm:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/NormedSpace/Enorm.lean
   mathlib4_pr: 3469
   ported: false
@@ -14267,17 +14265,7 @@ number_theory.ADE_inequality:
     commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
     repo: leanprover-community/mathlib
 number_theory.arithmetic_function:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/NumberTheory/ArithmeticFunction.lean
-  mathlib4_pr: 4358
   ported: false
-  source:
-    commit: e8638a0fcaf73e4500469f368ef9494e495099b3
-    repo: leanprover-community/mathlib
 number_theory.basic:
   mathlib4_file: Mathlib/NumberTheory/Basic.lean
   mathlib4_pr: 2773
