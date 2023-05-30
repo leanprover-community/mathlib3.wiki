@@ -3391,7 +3391,19 @@ analysis.calculus.deriv.zpow:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
 analysis.calculus.diff_cont_on_cl:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/Calculus/DiffContOnCl.lean
+  mathlib4_pr: 4492
   ported: false
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 analysis.calculus.dslope:
   labels:
   - color: ffee44
@@ -13828,6 +13840,8 @@ measure_theory.group.action:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Group/Action.lean
   mathlib4_pr: 4431
   ported: false
