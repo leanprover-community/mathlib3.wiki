@@ -2220,7 +2220,7 @@ measure_theory.covering.liminf_limsup: 'No'
 measure_theory.covering.one_dim: 'No'
 measure_theory.covering.vitali: Yes mathlib4#4178 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.covering.vitali_family: Yes mathlib4#3867 f2ce6086713c78a7f880485f7917ea547a215982
-measure_theory.decomposition.jordan: 'No'
+measure_theory.decomposition.jordan: Yes mathlib4#4500 70a4f2197832bceab57d7f41379b2592d1110570
 measure_theory.decomposition.lebesgue: 'No'
 measure_theory.decomposition.radon_nikodym: 'No'
 measure_theory.decomposition.signed_hahn: Yes mathlib4#4480 bc7d81beddb3d6c66f71449c5bc76c38cb77cf9e

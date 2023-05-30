@@ -13684,7 +13684,12 @@ measure_theory.covering.vitali_family:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 measure_theory.decomposition.jordan:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Decomposition/Jordan.lean
+  mathlib4_pr: 4500
+  ported: true
+  source:
+    commit: 70a4f2197832bceab57d7f41379b2592d1110570
+    repo: leanprover-community/mathlib
 measure_theory.decomposition.lebesgue:
   ported: false
 measure_theory.decomposition.radon_nikodym:
