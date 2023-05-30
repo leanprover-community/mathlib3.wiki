@@ -14520,7 +14520,19 @@ number_theory.sum_four_squares:
 number_theory.sum_two_squares:
   ported: false
 number_theory.von_mangoldt:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/NumberTheory/VonMangoldt.lean
+  mathlib4_pr: 4494
   ported: false
+  source:
+    commit: c946d6097a6925ad16d7ec55677bbc977f9846de
+    repo: leanprover-community/mathlib
 number_theory.well_approximable:
   ported: false
 number_theory.wilson:

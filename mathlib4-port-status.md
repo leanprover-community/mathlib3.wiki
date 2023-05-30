@@ -2413,7 +2413,7 @@ number_theory.pythagorean_triples: Yes mathlib4#3022 e8638a0fcaf73e4500469f368ef
 number_theory.ramification_inertia: 'No'
 number_theory.sum_four_squares: 'No'
 number_theory.sum_two_squares: 'No'
-number_theory.von_mangoldt: 'No'
+number_theory.von_mangoldt: No mathlib4#4494 c946d6097a6925ad16d7ec55677bbc977f9846de
 number_theory.well_approximable: 'No'
 number_theory.wilson: 'No'
 number_theory.zeta_function: 'No'
