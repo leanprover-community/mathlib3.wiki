@@ -13875,10 +13875,10 @@ measure_theory.group.measurable_equiv:
     repo: leanprover-community/mathlib
 measure_theory.group.measure:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Group/Measure.lean
   mathlib4_pr: 4496
   ported: false
