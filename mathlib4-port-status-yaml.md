@@ -17688,7 +17688,12 @@ topology.homotopy.equiv:
     commit: 3d7987cda72abc473c7cdbbb075170e9ac620042
     repo: leanprover-community/mathlib
 topology.homotopy.homotopy_group:
+  mathlib4_file: Mathlib/Topology/Homotopy/HomotopyGroup.lean
+  mathlib4_pr: 4485
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.homotopy.path:
   mathlib4_file: Mathlib/Topology/Homotopy/Path.lean
   mathlib4_pr: 3186

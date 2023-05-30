@@ -2947,7 +2947,7 @@ topology.homotopy.H_spaces: No mathlib4#4334 8d33f09cd7089ecf074b4791907588245ae
 topology.homotopy.basic: Yes mathlib4#2825 11c53f174270aa43140c0b26dabce5fc4a253e80
 topology.homotopy.contractible: Yes mathlib4#3960 16728b3064a1751103e1dc2815ed8d00560e0d87
 topology.homotopy.equiv: Yes mathlib4#2919 3d7987cda72abc473c7cdbbb075170e9ac620042
-topology.homotopy.homotopy_group: 'No'
+topology.homotopy.homotopy_group: No mathlib4#4485 f2ce6086713c78a7f880485f7917ea547a215982
 topology.homotopy.path: Yes mathlib4#3186 bb9d1c5085e0b7ea619806a68c5021927cecb2a6
 topology.homotopy.product: No mathlib4#3961 6a51706df6baee825ace37c94dc9f75b64d7f035
 topology.inseparable: Yes mathlib4#1908 bcfa726826abd57587355b4b5b7e78ad6527b7e4
