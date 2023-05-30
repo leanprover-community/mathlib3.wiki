@@ -580,7 +580,7 @@ analysis.calculus.deriv.slope: Yes mathlib4#4444 3bce8d800a6f2b8f63fe1e588fd76a9
 analysis.calculus.deriv.star: Yes mathlib4#4452 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.deriv.support: Yes mathlib4#4442 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.deriv.zpow: No mathlib4#4447 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
-analysis.calculus.diff_cont_on_cl: No mathlib4#4492 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+analysis.calculus.diff_cont_on_cl: Yes mathlib4#4492 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.dslope: Yes mathlib4#4491 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.extend_deriv: 'No'
 analysis.calculus.fderiv.add: Yes mathlib4#4211 e3fb84046afd187b710170887195d50bada934ee
@@ -2263,7 +2263,7 @@ measure_theory.group.fundamental_domain: 'No'
 measure_theory.group.geometry_of_numbers: 'No'
 measure_theory.group.integration: 'No'
 measure_theory.group.measurable_equiv: Yes mathlib4#3912 95413e23e3d29b45c701fcd31f2dbadaf1b79cba
-measure_theory.group.measure: No mathlib4#4496 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+measure_theory.group.measure: Yes mathlib4#4496 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.group.pointwise: Yes mathlib4#3914 66f7114a1d5cba41c47d417a034bbb2e96cf564a
 measure_theory.group.prod: 'No'
 measure_theory.integral.average: 'No'

@@ -3410,14 +3410,9 @@ analysis.calculus.deriv.zpow:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
 analysis.calculus.diff_cont_on_cl:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Calculus/DiffContOnCl.lean
   mathlib4_pr: 4492
-  ported: false
+  ported: true
   source:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
@@ -13874,14 +13869,9 @@ measure_theory.group.measurable_equiv:
     commit: 95413e23e3d29b45c701fcd31f2dbadaf1b79cba
     repo: leanprover-community/mathlib
 measure_theory.group.measure:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Group/Measure.lean
   mathlib4_pr: 4496
-  ported: false
+  ported: true
   source:
     commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
     repo: leanprover-community/mathlib
