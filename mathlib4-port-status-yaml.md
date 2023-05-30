@@ -13858,7 +13858,19 @@ measure_theory.group.measurable_equiv:
     commit: 95413e23e3d29b45c701fcd31f2dbadaf1b79cba
     repo: leanprover-community/mathlib
 measure_theory.group.measure:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/MeasureTheory/Group/Measure.lean
+  mathlib4_pr: 4496
   ported: false
+  source:
+    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    repo: leanprover-community/mathlib
 measure_theory.group.pointwise:
   mathlib4_file: Mathlib/MeasureTheory/Group/Pointwise.lean
   mathlib4_pr: 3914
@@ -14354,10 +14366,10 @@ number_theory.kummer_dedekind:
   ported: false
 number_theory.l_series:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/LSeries.lean
   mathlib4_pr: 4495
   ported: false
@@ -14528,7 +14540,12 @@ number_theory.sum_four_squares:
 number_theory.sum_two_squares:
   ported: false
 number_theory.von_mangoldt:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/VonMangoldt.lean
+  mathlib4_pr: 4494
+  ported: true
+  source:
+    commit: c946d6097a6925ad16d7ec55677bbc977f9846de
+    repo: leanprover-community/mathlib
 number_theory.well_approximable:
   ported: false
 number_theory.wilson:

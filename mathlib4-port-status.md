@@ -2263,7 +2263,7 @@ measure_theory.group.fundamental_domain: 'No'
 measure_theory.group.geometry_of_numbers: 'No'
 measure_theory.group.integration: 'No'
 measure_theory.group.measurable_equiv: Yes mathlib4#3912 95413e23e3d29b45c701fcd31f2dbadaf1b79cba
-measure_theory.group.measure: 'No'
+measure_theory.group.measure: No mathlib4#4496 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.group.pointwise: Yes mathlib4#3914 66f7114a1d5cba41c47d417a034bbb2e96cf564a
 measure_theory.group.prod: 'No'
 measure_theory.integral.average: 'No'
@@ -2413,7 +2413,7 @@ number_theory.pythagorean_triples: Yes mathlib4#3022 e8638a0fcaf73e4500469f368ef
 number_theory.ramification_inertia: 'No'
 number_theory.sum_four_squares: 'No'
 number_theory.sum_two_squares: 'No'
-number_theory.von_mangoldt: 'No'
+number_theory.von_mangoldt: Yes mathlib4#4494 c946d6097a6925ad16d7ec55677bbc977f9846de
 number_theory.well_approximable: 'No'
 number_theory.wilson: 'No'
 number_theory.zeta_function: 'No'
