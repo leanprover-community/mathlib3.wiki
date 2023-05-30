@@ -77,7 +77,7 @@ algebra.big_operators.pi: Yes mathlib4#1687 fa2309577c7009ea243cffdf990cd6c84f0a
 algebra.big_operators.ring: Yes mathlib4#1645 b2c89893177f66a48daf993b7ba5ef7cddeff8c9
 algebra.big_operators.ring_equiv: Yes mathlib4#1647 008205aa645b3f194c1da47025c5f110c8406eab
 algebra.bounds: Yes mathlib4#1452 dd71334db81d0bd444af1ee339a29298bef40734
-algebra.category.Algebra.basic: 'No'
+algebra.category.Algebra.basic: No mathlib4#4504 79ffb5563b56fefdea3d60b5736dad168a9494ab
 algebra.category.Algebra.limits: 'No'
 algebra.category.BoolRing: 'No'
 algebra.category.Group.Z_Module_equivalence: Yes mathlib4#3732 bf1b813e20e108e8868341ca94bb3404a2506ae5
