@@ -10729,10 +10729,10 @@ data.real.ereal:
     repo: leanprover-community/mathlib
 data.real.golden_ratio:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Real/GoldenRatio.lean
   mathlib4_pr: 4332
   ported: false
@@ -18445,10 +18445,10 @@ topology.tactic:
     repo: leanprover-community/mathlib
 topology.tietze_extension:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/TietzeExtension.lean
   mathlib4_pr: 4246
   ported: false
