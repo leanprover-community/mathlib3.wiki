@@ -10733,8 +10733,6 @@ data.real.golden_ratio:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Data/Real/GoldenRatio.lean
   mathlib4_pr: 4332
   ported: false
@@ -13859,6 +13857,8 @@ measure_theory.group.action:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Group/Action.lean
   mathlib4_pr: 4431
   ported: false
@@ -17743,14 +17743,9 @@ topology.instances.complex:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
 topology.instances.discrete:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Instances/Discrete.lean
   mathlib4_pr: 4479
-  ported: false
+  ported: true
   source:
     commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
     repo: leanprover-community/mathlib

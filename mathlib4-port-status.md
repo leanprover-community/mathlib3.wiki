@@ -2953,7 +2953,7 @@ topology.homotopy.product: No mathlib4#3961 6a51706df6baee825ace37c94dc9f75b64d7
 topology.inseparable: Yes mathlib4#1908 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.instances.add_circle: Yes mathlib4#3984 213b0cff7bc5ab6696ee07cceec80829ce42efec
 topology.instances.complex: Yes mathlib4#4314 f0c8bf9245297a541f468be517f1bde6195105e9
-topology.instances.discrete: No mathlib4#4479 bcfa726826abd57587355b4b5b7e78ad6527b7e4
+topology.instances.discrete: Yes mathlib4#4479 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.instances.ennreal: Yes mathlib4#2734 ec4b2eeb50364487f80421c0b4c41328a611f30d
 topology.instances.ereal: Yes mathlib4#2796 f2ce6086713c78a7f880485f7917ea547a215982
 topology.instances.int: Yes mathlib4#2612 70fd9563a21e7b963887c9360bd29b2393e6225a
