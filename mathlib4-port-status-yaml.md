@@ -3392,12 +3392,10 @@ analysis.calculus.deriv.zpow:
     repo: leanprover-community/mathlib
 analysis.calculus.diff_cont_on_cl:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Calculus/DiffContOnCl.lean
   mathlib4_pr: 4492
   ported: false
@@ -3406,10 +3404,10 @@ analysis.calculus.diff_cont_on_cl:
     repo: leanprover-community/mathlib
 analysis.calculus.dslope:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Calculus/Dslope.lean
   mathlib4_pr: 4491
   ported: false
@@ -13834,12 +13832,10 @@ measure_theory.function.uniform_integrable:
   ported: false
 measure_theory.group.action:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Group/Action.lean
   mathlib4_pr: 4431
   ported: false
@@ -16803,10 +16799,10 @@ topology.algebra.continuous_affine_map:
     repo: leanprover-community/mathlib
 topology.algebra.continuous_monoid_hom:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Algebra/ContinuousMonoidHom.lean
   mathlib4_pr: 4162
   ported: false
@@ -18357,10 +18353,10 @@ topology.sheaves.skyscraper:
   ported: false
 topology.sheaves.stalks:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Sheaves/Stalks.lean
   mathlib4_pr: 4449
   ported: false
