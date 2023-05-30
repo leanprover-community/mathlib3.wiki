@@ -10740,7 +10740,12 @@ data.real.ereal:
     commit: 2196ab363eb097c008d4497125e0dde23fb36db2
     repo: leanprover-community/mathlib
 data.real.golden_ratio:
-  ported: false
+  mathlib4_file: Mathlib/Data/Real/GoldenRatio.lean
+  mathlib4_pr: 4332
+  ported: true
+  source:
+    commit: 2196ab363eb097c008d4497125e0dde23fb36db2
+    repo: leanprover-community/mathlib
 data.real.hyperreal:
   mathlib4_file: Mathlib/Data/Real/Hyperreal.lean
   mathlib4_pr: 3586
@@ -14285,10 +14290,10 @@ number_theory.ADE_inequality:
     repo: leanprover-community/mathlib
 number_theory.arithmetic_function:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/ArithmeticFunction.lean
   mathlib4_pr: 4358
   ported: false
