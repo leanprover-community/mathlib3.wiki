@@ -13840,8 +13840,6 @@ measure_theory.group.action:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Group/Action.lean
   mathlib4_pr: 4431
   ported: false
@@ -14265,7 +14263,12 @@ number_theory.ADE_inequality:
     commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
     repo: leanprover-community/mathlib
 number_theory.arithmetic_function:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/ArithmeticFunction.lean
+  mathlib4_pr: 4358
+  ported: true
+  source:
+    commit: e8638a0fcaf73e4500469f368ef9494e495099b3
+    repo: leanprover-community/mathlib
 number_theory.basic:
   mathlib4_file: Mathlib/NumberTheory/Basic.lean
   mathlib4_pr: 2773
