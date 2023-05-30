@@ -494,9 +494,9 @@ algebraic_geometry.projective_spectrum.structure_sheaf: 'No'
 algebraic_geometry.projective_spectrum.topology: Yes mathlib4#4171 d39590fc8728fbf6743249802486f8c91ffe07bc
 algebraic_geometry.properties: 'No'
 algebraic_geometry.pullbacks: 'No'
-algebraic_geometry.ringed_space: 'No'
+algebraic_geometry.ringed_space: No mathlib4#4499 d39590fc8728fbf6743249802486f8c91ffe07bc
 algebraic_geometry.sheafed_space: Yes mathlib4#4405 f384f5d1a4e39f36817b8d22afff7b52af8121d1
-algebraic_geometry.stalks: 'No'
+algebraic_geometry.stalks: No mathlib4#4498 d39590fc8728fbf6743249802486f8c91ffe07bc
 algebraic_geometry.structure_sheaf: 'No'
 algebraic_topology.Moore_complex: Yes mathlib4#3467 0bd2ea37bcba5769e14866170f251c9bc64e35d7
 algebraic_topology.alternating_face_map_complex: Yes mathlib4#3519 88bca0ce5d22ebfd9e73e682e51d60ea13b48347
@@ -3034,7 +3034,7 @@ topology.sheaves.abelian: Yes mathlib4#3949 ac3ae212f394f508df43e37aa093722fa9b6
 topology.sheaves.forget: Yes mathlib4#4407 85d6221d32c37e68f05b2e42cde6cee658dae5e9
 topology.sheaves.functors: Yes mathlib4#4392 85d6221d32c37e68f05b2e42cde6cee658dae5e9
 topology.sheaves.limits: Yes mathlib4#4096 70fd9563a21e7b963887c9360bd29b2393e6225a
-topology.sheaves.local_predicate: 'No'
+topology.sheaves.local_predicate: No mathlib4#4497 b8fb47c4f31648a8273c864e75f06c7b759e468c
 topology.sheaves.locally_surjective: 'No'
 topology.sheaves.operations: 'No'
 topology.sheaves.presheaf: Yes mathlib4#3828 8a318021995877a44630c898d0b2bc376fceef3b

@@ -2892,7 +2892,15 @@ algebraic_geometry.properties:
 algebraic_geometry.pullbacks:
   ported: false
 algebraic_geometry.ringed_space:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/AlgebraicGeometry/RingedSpace.lean
+  mathlib4_pr: 4499
   ported: false
+  source:
+    commit: d39590fc8728fbf6743249802486f8c91ffe07bc
+    repo: leanprover-community/mathlib
 algebraic_geometry.sheafed_space:
   mathlib4_file: Mathlib/AlgebraicGeometry/SheafedSpace.lean
   mathlib4_pr: 4405
@@ -2901,7 +2909,15 @@ algebraic_geometry.sheafed_space:
     commit: f384f5d1a4e39f36817b8d22afff7b52af8121d1
     repo: leanprover-community/mathlib
 algebraic_geometry.stalks:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/AlgebraicGeometry/Stalks.lean
+  mathlib4_pr: 4498
   ported: false
+  source:
+    commit: d39590fc8728fbf6743249802486f8c91ffe07bc
+    repo: leanprover-community/mathlib
 algebraic_geometry.structure_sheaf:
   ported: false
 algebraic_topology.Moore_complex:
@@ -18289,7 +18305,15 @@ topology.sheaves.limits:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 topology.sheaves.local_predicate:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Sheaves/LocalPredicate.lean
+  mathlib4_pr: 4497
   ported: false
+  source:
+    commit: b8fb47c4f31648a8273c864e75f06c7b759e468c
+    repo: leanprover-community/mathlib
 topology.sheaves.locally_surjective:
   ported: false
 topology.sheaves.operations:
