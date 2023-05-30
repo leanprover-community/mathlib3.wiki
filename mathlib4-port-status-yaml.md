@@ -13578,10 +13578,10 @@ measure_theory.card_measurable_space:
     repo: leanprover-community/mathlib
 measure_theory.category.Meas:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Category/MeasCat.lean
   mathlib4_pr: 4487
   ported: false
@@ -13668,10 +13668,10 @@ measure_theory.decomposition.radon_nikodym:
   ported: false
 measure_theory.decomposition.signed_hahn:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Decomposition/SignedHahn.lean
   mathlib4_pr: 4480
   ported: false
