@@ -4854,16 +4854,9 @@ category_theory.abelian.exact:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 category_theory.abelian.ext:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Abelian/Ext.lean
   mathlib4_pr: 4401
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
@@ -13591,7 +13584,15 @@ measure_theory.card_measurable_space:
     commit: f2b108e8e97ba393f22bf794989984ddcc1da89b
     repo: leanprover-community/mathlib
 measure_theory.category.Meas:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/MeasureTheory/Category/MeasCat.lean
+  mathlib4_pr: 4487
   ported: false
+  source:
+    commit: d6814c584384ddf2825ff038e868451a7c956f31
+    repo: leanprover-community/mathlib
 measure_theory.constructions.borel_space.basic:
   mathlib4_file: Mathlib/MeasureTheory/Constructions/BorelSpace/Basic.lean
   mathlib4_pr: 4018
@@ -13765,8 +13766,6 @@ measure_theory.function.l1_space:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/L1Space.lean
   mathlib4_pr: 4383
   ported: false

@@ -850,7 +850,7 @@ category_theory.Fintype: Yes mathlib4#3365 c3019c79074b0619edb4b27553a91b2e82242
 category_theory.abelian.basic: Yes mathlib4#2769 a5ff45a1c92c278b03b52459a620cfd9c49ebc80
 category_theory.abelian.diagram_lemmas.four: Yes mathlib4#3935 d34cbcf6c94953e965448c933cd9cc485115ebbd
 category_theory.abelian.exact: Yes mathlib4#3638 70fd9563a21e7b963887c9360bd29b2393e6225a
-category_theory.abelian.ext: No mathlib4#4401 70fd9563a21e7b963887c9360bd29b2393e6225a
+category_theory.abelian.ext: Yes mathlib4#4401 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.abelian.functor_category: Yes mathlib4#3327 8abfb3ba5e211d8376b855dab5d67f9eba9e0774
 category_theory.abelian.generator: Yes mathlib4#3924 f0c8bf9245297a541f468be517f1bde6195105e9
 category_theory.abelian.homology: Yes mathlib4#3882 956af7c76589f444f2e1313911bad16366ea476d
@@ -2200,7 +2200,7 @@ logic.small.basic: Yes mathlib4#1079 d012cd09a9b256d870751284dd6a29882b0be105
 logic.small.list: Yes mathlib4#1701 509de852e1de55e1efa8eacfa11df0823f26f226
 logic.unique: Yes mathlib4#512 c4658a649d216f57e99621708b09dcb3dcccbd23
 measure_theory.card_measurable_space: Yes mathlib4#2516 f2b108e8e97ba393f22bf794989984ddcc1da89b
-measure_theory.category.Meas: 'No'
+measure_theory.category.Meas: No mathlib4#4487 d6814c584384ddf2825ff038e868451a7c956f31
 measure_theory.constructions.borel_space.basic: Yes mathlib4#4018 20d5763051978e9bc6428578ed070445df6a18b3
 measure_theory.constructions.borel_space.complex: Yes mathlib4#4095 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.constructions.borel_space.continuous_linear_map: Yes mathlib4#4163
