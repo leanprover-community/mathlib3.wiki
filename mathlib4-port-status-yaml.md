@@ -14353,7 +14353,19 @@ number_theory.function_field:
 number_theory.kummer_dedekind:
   ported: false
 number_theory.l_series:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/NumberTheory/LSeries.lean
+  mathlib4_pr: 4495
   ported: false
+  source:
+    commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
+    repo: leanprover-community/mathlib
 number_theory.legendre_symbol.add_character:
   ported: false
 number_theory.legendre_symbol.gauss_eisenstein_lemmas:
@@ -14519,10 +14531,10 @@ number_theory.sum_two_squares:
   ported: false
 number_theory.von_mangoldt:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/VonMangoldt.lean
   mathlib4_pr: 4494
   ported: false
@@ -18352,17 +18364,7 @@ topology.sheaves.sheafify:
 topology.sheaves.skyscraper:
   ported: false
 topology.sheaves.stalks:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Topology/Sheaves/Stalks.lean
-  mathlib4_pr: 4449
   ported: false
-  source:
-    commit: e2e38c005fc6f715502490da6cb0ec84df9ed228
-    repo: leanprover-community/mathlib
 topology.shrinking_lemma:
   mathlib4_file: Mathlib/Topology/ShrinkingLemma.lean
   mathlib4_pr: 2068
