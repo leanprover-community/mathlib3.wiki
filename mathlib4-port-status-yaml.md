@@ -4897,8 +4897,8 @@ category_theory.abelian.injective_resolution:
     repo: leanprover-community/mathlib
 category_theory.abelian.left_derived:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Abelian/LeftDerived.lean
@@ -5118,12 +5118,10 @@ category_theory.bicategory.natural_transformation:
   ported: false
 category_theory.bicategory.single_obj:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Bicategory/SingleObj.lean
   mathlib4_pr: 4489
   ported: false
@@ -13584,17 +13582,7 @@ measure_theory.card_measurable_space:
     commit: f2b108e8e97ba393f22bf794989984ddcc1da89b
     repo: leanprover-community/mathlib
 measure_theory.category.Meas:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/MeasureTheory/Category/MeasCat.lean
-  mathlib4_pr: 4487
   ported: false
-  source:
-    commit: d6814c584384ddf2825ff038e868451a7c956f31
-    repo: leanprover-community/mathlib
 measure_theory.constructions.borel_space.basic:
   mathlib4_file: Mathlib/MeasureTheory/Constructions/BorelSpace/Basic.lean
   mathlib4_pr: 4018
@@ -13674,17 +13662,7 @@ measure_theory.decomposition.lebesgue:
 measure_theory.decomposition.radon_nikodym:
   ported: false
 measure_theory.decomposition.signed_hahn:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/MeasureTheory/Decomposition/SignedHahn.lean
-  mathlib4_pr: 4480
   ported: false
-  source:
-    commit: bc7d81beddb3d6c66f71449c5bc76c38cb77cf9e
-    repo: leanprover-community/mathlib
 measure_theory.decomposition.unsigned_hahn:
   mathlib4_file: Mathlib/MeasureTheory/Decomposition/UnsignedHahn.lean
   mathlib4_pr: 3870
@@ -18451,17 +18429,7 @@ topology.tactic:
     commit: 79abf670d5f946912964c232736e97a761f29ebb
     repo: leanprover-community/mathlib
 topology.tietze_extension:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Topology/TietzeExtension.lean
-  mathlib4_pr: 4246
   ported: false
-  source:
-    commit: f2ce6086713c78a7f880485f7917ea547a215982
-    repo: leanprover-community/mathlib
 topology.uniform_space.absolute_value:
   mathlib4_file: Mathlib/Topology/UniformSpace/AbsoluteValue.lean
   mathlib4_pr: 2044

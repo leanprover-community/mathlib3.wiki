@@ -2200,7 +2200,7 @@ logic.small.basic: Yes mathlib4#1079 d012cd09a9b256d870751284dd6a29882b0be105
 logic.small.list: Yes mathlib4#1701 509de852e1de55e1efa8eacfa11df0823f26f226
 logic.unique: Yes mathlib4#512 c4658a649d216f57e99621708b09dcb3dcccbd23
 measure_theory.card_measurable_space: Yes mathlib4#2516 f2b108e8e97ba393f22bf794989984ddcc1da89b
-measure_theory.category.Meas: No mathlib4#4487 d6814c584384ddf2825ff038e868451a7c956f31
+measure_theory.category.Meas: 'No'
 measure_theory.constructions.borel_space.basic: Yes mathlib4#4018 20d5763051978e9bc6428578ed070445df6a18b3
 measure_theory.constructions.borel_space.complex: Yes mathlib4#4095 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.constructions.borel_space.continuous_linear_map: Yes mathlib4#4163
@@ -2221,7 +2221,7 @@ measure_theory.covering.vitali_family: Yes mathlib4#3867 f2ce6086713c78a7f880485
 measure_theory.decomposition.jordan: 'No'
 measure_theory.decomposition.lebesgue: 'No'
 measure_theory.decomposition.radon_nikodym: 'No'
-measure_theory.decomposition.signed_hahn: No mathlib4#4480 bc7d81beddb3d6c66f71449c5bc76c38cb77cf9e
+measure_theory.decomposition.signed_hahn: 'No'
 measure_theory.decomposition.unsigned_hahn: Yes mathlib4#3870 0f1becb755b3d008b242c622e248a70556ad19e6
 measure_theory.function.ae_eq_fun: Yes mathlib4#4286 f2ce6086713c78a7f880485f7917ea547a215982
 measure_theory.function.ae_eq_of_integral: 'No'
@@ -3058,7 +3058,7 @@ topology.subset_properties: Yes mathlib4#1913 76f9c990d4b7c3dd26b87c4c4b51759e24
 topology.support: Yes mathlib4#2002 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 topology.tactic: Yes mathlib4#2481 79abf670d5f946912964c232736e97a761f29ebb Contains
   the `continuity` tactic, which is now in `Tactic.Continuity`
-topology.tietze_extension: No mathlib4#4246 f2ce6086713c78a7f880485f7917ea547a215982
+topology.tietze_extension: 'No'
 topology.uniform_space.absolute_value: Yes mathlib4#2044 e1a7bdeb4fd826b7e71d130d34988f0a2d26a177
 topology.uniform_space.abstract_completion: Yes mathlib4#2238 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.uniform_space.basic: Yes mathlib4#1993 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
