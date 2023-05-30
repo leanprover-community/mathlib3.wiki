@@ -13681,10 +13681,10 @@ measure_theory.covering.vitali_family:
     repo: leanprover-community/mathlib
 measure_theory.decomposition.jordan:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Decomposition/Jordan.lean
   mathlib4_pr: 4500
   ported: false
