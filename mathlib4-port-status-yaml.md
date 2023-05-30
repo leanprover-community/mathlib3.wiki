@@ -13587,8 +13587,6 @@ measure_theory.category.Meas:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Category/MeasCat.lean
   mathlib4_pr: 4487
   ported: false
@@ -13675,10 +13673,12 @@ measure_theory.decomposition.radon_nikodym:
   ported: false
 measure_theory.decomposition.signed_hahn:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Decomposition/SignedHahn.lean
   mathlib4_pr: 4480
   ported: false
