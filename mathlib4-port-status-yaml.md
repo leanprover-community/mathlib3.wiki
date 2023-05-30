@@ -4492,7 +4492,7 @@ analysis.normed_space.operator_norm:
   mathlib4_pr: 3903
   ported: true
   source:
-    commit: 91862a6001a8b6ae3f261cdd8eea42f6ac596886
+    commit: f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
     repo: leanprover-community/mathlib
 analysis.normed_space.pi_Lp:
   mathlib4_file: Mathlib/Analysis/NormedSpace/PiLp.lean
@@ -16983,7 +16983,7 @@ topology.algebra.module.strong_topology:
   mathlib4_pr: 3684
   ported: true
   source:
-    commit: b8627dbac120a9ad6267a75575ae1e070d5bff5b
+    commit: f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
     repo: leanprover-community/mathlib
 topology.algebra.module.weak_dual:
   mathlib4_file: Mathlib/Topology/Algebra/Module/WeakDual.lean
@@ -17459,7 +17459,7 @@ topology.constructions:
   mathlib4_pr: 1906
   ported: true
   source:
-    commit: 76f9c990d4b7c3dd26b87c4c4b51759e249d9e66
+    commit: f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
     repo: leanprover-community/mathlib
 topology.continuous_function.algebra:
   mathlib4_file: Mathlib/Topology/ContinuousFunction/Algebra.lean
@@ -17591,7 +17591,7 @@ topology.fiber_bundle.basic:
   mathlib4_pr: 2862
   ported: true
   source:
-    commit: 0187644979f2d3e10a06e916a869c994facd9a87
+    commit: f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
     repo: leanprover-community/mathlib
 topology.fiber_bundle.constructions:
   mathlib4_file: Mathlib/Topology/FiberBundle/Constructions.lean
@@ -18597,7 +18597,7 @@ topology.vector_bundle.basic:
   mathlib4_pr: 4187
   ported: true
   source:
-    commit: d2d964c64f8ddcccd6704a731c41f95d13e72f5c
+    commit: f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
     repo: leanprover-community/mathlib
 topology.vector_bundle.constructions:
   mathlib4_file: Mathlib/Topology/VectorBundle/Constructions.lean

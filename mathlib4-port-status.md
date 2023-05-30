@@ -769,7 +769,7 @@ analysis.normed_space.lp_space: No mathlib4#4465 de83b43717abe353f425855fcf0cedf
 analysis.normed_space.matrix_exponential: 'No'
 analysis.normed_space.mazur_ulam: Yes mathlib4#4145 78261225eb5cedc61c5c74ecb44e5b385d13b733
 analysis.normed_space.multilinear: Yes mathlib4#4057 284fdd2962e67d2932fa3a79ce19fcf92d38e228
-analysis.normed_space.operator_norm: Yes mathlib4#3903 91862a6001a8b6ae3f261cdd8eea42f6ac596886
+analysis.normed_space.operator_norm: Yes mathlib4#3903 f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
 analysis.normed_space.pi_Lp: Yes mathlib4#4345 13bce9a6b6c44f6b4c91ac1c1d2a816e2533d395
 analysis.normed_space.pointwise: Yes mathlib4#3479 bc91ed7093bf098d253401e69df601fc33dde156
 analysis.normed_space.quaternion_exponential: 'No'
@@ -2846,7 +2846,7 @@ topology.algebra.module.locally_convex: Yes mathlib4#3637 f2ce6086713c78a7f88048
 topology.algebra.module.multilinear: Yes mathlib4#3348 284fdd2962e67d2932fa3a79ce19fcf92d38e228
 topology.algebra.module.simple: Yes mathlib4#3307 f430769b562e0cedef59ee1ed968d67e0e0c86ba
 topology.algebra.module.star: Yes mathlib4#4135 ad84a13c884fd19e286fb7abb36f4b9ba7e2f615
-topology.algebra.module.strong_topology: Yes mathlib4#3684 b8627dbac120a9ad6267a75575ae1e070d5bff5b
+topology.algebra.module.strong_topology: Yes mathlib4#3684 f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
 topology.algebra.module.weak_dual: Yes mathlib4#3366 f2ce6086713c78a7f880485f7917ea547a215982
 topology.algebra.monoid: Yes mathlib4#2245 6efec6bb9fcaed3cf1baaddb2eaadd8a2a06679c
 topology.algebra.mul_action: Yes mathlib4#2013 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
@@ -2914,7 +2914,7 @@ topology.category.TopCommRing: Yes mathlib4#3975 9a59dcb7a2d06bf55da57b903016921
 topology.category.UniformSpace: 'No'
 topology.compact_open: Yes mathlib4#2123 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.connected: Yes mathlib4#1934 d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
-topology.constructions: Yes mathlib4#1906 76f9c990d4b7c3dd26b87c4c4b51759e249d9e66
+topology.constructions: Yes mathlib4#1906 f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
 topology.continuous_function.algebra: Yes mathlib4#3332 16e59248c0ebafabd5d071b1cd41743eb8698ffb
 topology.continuous_function.basic: Yes mathlib4#2053 55d771df074d0dd020139ee1cd4b95521422df9f
 topology.continuous_function.bounded: Yes mathlib4#4075 5dc275ec639221ca4d5f56938eb966f6ad9bc89f
@@ -2935,7 +2935,7 @@ topology.dense_embedding: Yes mathlib4#2003 d90e4e186f1d18e375dcd4e5b5f6364b01cb
 topology.discrete_quotient: Yes mathlib4#2157 d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
 topology.extend_from: Yes mathlib4#2055 b363547b3113d350d053abdf2884e9850a56b205
 topology.extremally_disconnected: Yes mathlib4#3616 7e281deff072232a3c5b3e90034bd65dde396312
-topology.fiber_bundle.basic: Yes mathlib4#2862 0187644979f2d3e10a06e916a869c994facd9a87
+topology.fiber_bundle.basic: Yes mathlib4#2862 f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
 topology.fiber_bundle.constructions: Yes mathlib4#3145 be2c24f56783935652cefffb4bfca7e4b25d167e
 topology.fiber_bundle.is_homeomorphic_trivial_bundle: Yes mathlib4#2132 be2c24f56783935652cefffb4bfca7e4b25d167e
 topology.fiber_bundle.trivialization: Yes mathlib4#2707 be2c24f56783935652cefffb4bfca7e4b25d167e
@@ -3079,7 +3079,7 @@ topology.uniform_space.uniform_embedding: Yes mathlib4#2038 195fcd60ff2bfe392543
 topology.unit_interval: Yes mathlib4#2684 f2ce6086713c78a7f880485f7917ea547a215982
 topology.urysohns_bounded: Yes mathlib4#4190 af683b11d1bd89d1e85a03bf1eb5519379aabdc9
 topology.urysohns_lemma: Yes mathlib4#3490 f2ce6086713c78a7f880485f7917ea547a215982
-topology.vector_bundle.basic: 'Yes mathlib4#4187 d2d964c64f8ddcccd6704a731c41f95d13e72f5c
+topology.vector_bundle.basic: 'Yes mathlib4#4187 f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
   21 May @hrmacbeth is thinking about a definition that may need to be changed, please
   wait 1 week
 
