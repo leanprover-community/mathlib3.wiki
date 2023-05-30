@@ -6856,8 +6856,8 @@ category_theory.sites.canonical:
     repo: leanprover-community/mathlib
 category_theory.sites.closed:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Sites/Closed.lean
@@ -16825,8 +16825,8 @@ topology.G_delta:
     commit: b9e46fe101fc897fb2e7edaf0bf1f09ea49eb81a
     repo: leanprover-community/mathlib
 topology.alexandroff:
-  mathlib4_file: Mathlib/Topology/Alexandroff.lean
-  mathlib4_pr: 2229
+  mathlib4_file: Mathlib/Topology/Compactification/OnePoint.lean
+  mathlib4_pr: 4506
   ported: true
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
