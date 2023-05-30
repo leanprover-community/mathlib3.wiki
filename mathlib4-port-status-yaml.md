@@ -12112,10 +12112,10 @@ group_theory.nielsen_schreier:
     repo: leanprover-community/mathlib
 group_theory.nilpotent:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/GroupTheory/Nilpotent.lean
   mathlib4_pr: 4472
   ported: false
@@ -12931,6 +12931,8 @@ linear_algebra.matrix.charpoly.coeff:
   source:
     commit: 9745b093210e9dac443af24da9dba0f9e2b6c912
     repo: leanprover-community/mathlib
+linear_algebra.matrix.charpoly.eigs:
+  ported: false
 linear_algebra.matrix.charpoly.finite_field:
   ported: false
 linear_algebra.matrix.charpoly.linear_map:
