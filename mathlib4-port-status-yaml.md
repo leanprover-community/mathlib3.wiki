@@ -3976,10 +3976,8 @@ analysis.inner_product_space.euclidean_dist:
   ported: false
 analysis.inner_product_space.gram_schmidt_ortho:
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/GramSchmidtOrtho.lean
@@ -13585,8 +13583,12 @@ measure_theory.card_measurable_space:
     repo: leanprover-community/mathlib
 measure_theory.category.Meas:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Category/MeasCat.lean
   mathlib4_pr: 4487
   ported: false
