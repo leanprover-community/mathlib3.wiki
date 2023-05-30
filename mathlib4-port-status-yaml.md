@@ -3292,10 +3292,10 @@ analysis.calculus.cont_diff_def:
     repo: leanprover-community/mathlib
 analysis.calculus.darboux:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Calculus/Darboux.lean
   mathlib4_pr: 4483
   ported: false
@@ -13677,8 +13677,6 @@ measure_theory.decomposition.signed_hahn:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Decomposition/SignedHahn.lean
   mathlib4_pr: 4480
   ported: false
@@ -15783,7 +15781,17 @@ ring_theory.euclidean_domain:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 ring_theory.filtration:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Filtration.lean
+  mathlib4_pr: 4488
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 ring_theory.finite_presentation:
   mathlib4_file: Mathlib/RingTheory/FinitePresentation.lean
   mathlib4_pr: 3316
