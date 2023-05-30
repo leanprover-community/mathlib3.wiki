@@ -12586,6 +12586,13 @@ linear_algebra.affine_space.slope:
 linear_algebra.alternating:
   mathlib4_file: Mathlib/LinearAlgebra/Alternating.lean
   mathlib4_pr: 3337
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4509
   ported: true
   source:
     commit: 284fdd2962e67d2932fa3a79ce19fcf92d38e228
@@ -13132,6 +13139,13 @@ linear_algebra.matrix.zpow:
 linear_algebra.multilinear.basic:
   mathlib4_file: Mathlib/LinearAlgebra/Multilinear/Basic.lean
   mathlib4_pr: 2450
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4509
   ported: true
   source:
     commit: ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
