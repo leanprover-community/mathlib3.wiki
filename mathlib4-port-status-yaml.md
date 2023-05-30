@@ -2926,8 +2926,6 @@ algebraic_geometry.stalks:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/AlgebraicGeometry/Stalks.lean
   mathlib4_pr: 4498
   ported: false
@@ -4828,10 +4826,10 @@ analysis.specific_limits.basic:
     repo: leanprover-community/mathlib
 analysis.specific_limits.floor_pow:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/SpecificLimits/FloorPow.lean
   mathlib4_pr: 4396
   ported: false
