@@ -3384,9 +3384,6 @@ analysis.calculus.deriv.support:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
 analysis.calculus.deriv.zpow:
-  labels:
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/ZPow.lean
   mathlib4_pr: 4447
   ported: false
@@ -3396,7 +3393,19 @@ analysis.calculus.deriv.zpow:
 analysis.calculus.diff_cont_on_cl:
   ported: false
 analysis.calculus.dslope:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/Calculus/Dslope.lean
+  mathlib4_pr: 4491
   ported: false
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 analysis.calculus.extend_deriv:
   ported: false
 analysis.calculus.fderiv.add:
@@ -4887,19 +4896,7 @@ category_theory.abelian.injective_resolution:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
 category_theory.abelian.left_derived:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/CategoryTheory/Abelian/LeftDerived.lean
-  mathlib4_pr: 4477
   ported: false
-  source:
-    commit: 8001ea54ece3bd5c0d0932f1e4f6d0f142ea20d9
-    repo: leanprover-community/mathlib
 category_theory.abelian.non_preadditive:
   mathlib4_file: Mathlib/CategoryTheory/Abelian/NonPreadditive.lean
   mathlib4_pr: 2752
@@ -6818,8 +6815,6 @@ category_theory.sites.canonical:
     repo: leanprover-community/mathlib
 category_theory.sites.closed:
   labels:
-  - color: cc317c
-    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Sites/Closed.lean
@@ -13824,8 +13819,6 @@ measure_theory.function.uniform_integrable:
   ported: false
 measure_theory.group.action:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
