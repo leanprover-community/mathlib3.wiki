@@ -13609,7 +13609,17 @@ measure_theory.constructions.borel_space.metrizable:
     commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
     repo: leanprover-community/mathlib
 measure_theory.constructions.pi:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/MeasureTheory/Constructions/Pi.lean
+  mathlib4_pr: 4501
   ported: false
+  source:
+    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    repo: leanprover-community/mathlib
 measure_theory.constructions.polish:
   mathlib4_file: Mathlib/MeasureTheory/Constructions/Polish.lean
   mathlib4_pr: 4064
@@ -13658,6 +13668,8 @@ measure_theory.decomposition.jordan:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Decomposition/Jordan.lean
   mathlib4_pr: 4500
   ported: false
@@ -13890,7 +13902,19 @@ measure_theory.group.pointwise:
     commit: 66f7114a1d5cba41c47d417a034bbb2e96cf564a
     repo: leanprover-community/mathlib
 measure_theory.group.prod:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/MeasureTheory/Group/Prod.lean
+  mathlib4_pr: 4502
   ported: false
+  source:
+    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    repo: leanprover-community/mathlib
 measure_theory.integral.average:
   ported: false
 measure_theory.integral.bochner:

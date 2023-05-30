@@ -2206,7 +2206,7 @@ measure_theory.constructions.borel_space.complex: Yes mathlib4#4095 bf6a01357ff5
 measure_theory.constructions.borel_space.continuous_linear_map: Yes mathlib4#4163
   bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.constructions.borel_space.metrizable: Yes mathlib4#4222 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
-measure_theory.constructions.pi: 'No'
+measure_theory.constructions.pi: No mathlib4#4501 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.constructions.polish: Yes mathlib4#4064 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.constructions.prod.basic: Yes mathlib4#4433 3b88f4005dc2e28d42f974cc1ce838f0dafb39b8
 measure_theory.constructions.prod.integral: 'No'
@@ -2265,7 +2265,7 @@ measure_theory.group.integration: 'No'
 measure_theory.group.measurable_equiv: Yes mathlib4#3912 95413e23e3d29b45c701fcd31f2dbadaf1b79cba
 measure_theory.group.measure: Yes mathlib4#4496 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.group.pointwise: Yes mathlib4#3914 66f7114a1d5cba41c47d417a034bbb2e96cf564a
-measure_theory.group.prod: 'No'
+measure_theory.group.prod: No mathlib4#4502 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.integral.average: 'No'
 measure_theory.integral.bochner: 'No'
 measure_theory.integral.circle_integral: 'No'
