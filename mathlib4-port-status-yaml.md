@@ -12114,8 +12114,6 @@ group_theory.nilpotent:
   labels:
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/GroupTheory/Nilpotent.lean
   mathlib4_pr: 4472
   ported: false
