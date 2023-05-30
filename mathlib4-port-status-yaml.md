@@ -12588,8 +12588,8 @@ linear_algebra.alternating:
   mathlib4_pr: 3337
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 4509
@@ -13141,8 +13141,8 @@ linear_algebra.multilinear.basic:
   mathlib4_pr: 2450
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 4509
