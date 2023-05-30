@@ -18364,7 +18364,12 @@ topology.sheaves.sheafify:
 topology.sheaves.skyscraper:
   ported: false
 topology.sheaves.stalks:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Sheaves/Stalks.lean
+  mathlib4_pr: 4449
+  ported: true
+  source:
+    commit: e2e38c005fc6f715502490da6cb0ec84df9ed228
+    repo: leanprover-community/mathlib
 topology.shrinking_lemma:
   mathlib4_file: Mathlib/Topology/ShrinkingLemma.lean
   mathlib4_pr: 2068
