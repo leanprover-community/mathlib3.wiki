@@ -97,7 +97,7 @@ algebra.category.Group.subobject: 'No'
 algebra.category.Group.zero: Yes mathlib4#3092 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.GroupWithZero: Yes mathlib4#3962 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Module.abelian: Yes mathlib4#4299 09f981f72d43749f1fa072deade828d9c1e185bb
-algebra.category.Module.adjunctions: No mathlib4#4457 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
+algebra.category.Module.adjunctions: 'No'
 algebra.category.Module.algebra: 'No'
 algebra.category.Module.basic: Yes mathlib4#3260 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 algebra.category.Module.biproducts: Yes mathlib4#4386 f0c8bf9245297a541f468be517f1bde6195105e9
@@ -687,7 +687,7 @@ analysis.inner_product_space.calculus: 'No'
 analysis.inner_product_space.conformal_linear_map: Yes mathlib4#4378 46b633fd842bef9469441c0209906f6dddd2b4f5
 analysis.inner_product_space.dual: Yes mathlib4#4402 46b633fd842bef9469441c0209906f6dddd2b4f5
 analysis.inner_product_space.euclidean_dist: 'No'
-analysis.inner_product_space.gram_schmidt_ortho: No mathlib4#4473 1a4df69ca1a9a0e5e26bfe12e2b92814216016d0
+analysis.inner_product_space.gram_schmidt_ortho: 'No'
 analysis.inner_product_space.l2_space: 'No'
 analysis.inner_product_space.lax_milgram: Yes mathlib4#4415 46b633fd842bef9469441c0209906f6dddd2b4f5
 analysis.inner_product_space.orientation: 'No'
@@ -708,7 +708,7 @@ analysis.locally_convex.polar: Yes mathlib4#3367 bcfa726826abd57587355b4b5b7e78a
 analysis.locally_convex.strong_topology: Yes mathlib4#4193 47b12e7f2502f14001f891ca87fbae2b4acaed3f
 analysis.locally_convex.weak_dual: Yes mathlib4#4307 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.locally_convex.with_seminorms: Yes mathlib4#4170 b31173ee05c911d61ad6a05bd2196835c932e0ec
-analysis.matrix: 'No'
+analysis.matrix: No mathlib4#4490 46b633fd842bef9469441c0209906f6dddd2b4f5
 analysis.mean_inequalities: Yes mathlib4#4329 8f9fea08977f7e450770933ee6abb20733b47c92
 analysis.mean_inequalities_pow: Yes mathlib4#4331 8f9fea08977f7e450770933ee6abb20733b47c92
 analysis.mellin_transform: 'No'
@@ -890,7 +890,7 @@ category_theory.bicategory.functor: Yes mathlib4#2301 369525b73f229ccd76a6ec0e0e
 category_theory.bicategory.functor_bicategory: 'No'
 category_theory.bicategory.locally_discrete: Yes mathlib4#2813 c9c9fa15fec7ca18e9ec97306fb8764bfe988a7e
 category_theory.bicategory.natural_transformation: 'No'
-category_theory.bicategory.single_obj: No mathlib4#4489 70fd9563a21e7b963887c9360bd29b2393e6225a
+category_theory.bicategory.single_obj: 'No'
 category_theory.bicategory.strict: Yes mathlib4#2218 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.category.Bipointed: Yes mathlib4#2931 c8ab806ef73c20cab1d87b5157e43a82c205f28e
 category_theory.category.Cat: Yes mathlib4#2375 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b

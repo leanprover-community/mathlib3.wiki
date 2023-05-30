@@ -388,17 +388,7 @@ algebra.category.Module.abelian:
     commit: 09f981f72d43749f1fa072deade828d9c1e185bb
     repo: leanprover-community/mathlib
 algebra.category.Module.adjunctions:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Adjunctions.lean
-  mathlib4_pr: 4457
   ported: false
-  source:
-    commit: 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
-    repo: leanprover-community/mathlib
 algebra.category.Module.algebra:
   ported: false
 algebra.category.Module.basic:
@@ -3320,8 +3310,6 @@ analysis.calculus.deriv.comp:
     repo: leanprover-community/mathlib
 analysis.calculus.deriv.inv:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: f99094
     name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Inv.lean
@@ -3395,8 +3383,6 @@ analysis.calculus.deriv.support:
     repo: leanprover-community/mathlib
 analysis.calculus.deriv.zpow:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: f99094
     name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/ZPow.lean
@@ -3970,17 +3956,7 @@ analysis.inner_product_space.dual:
 analysis.inner_product_space.euclidean_dist:
   ported: false
 analysis.inner_product_space.gram_schmidt_ortho:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Analysis/InnerProductSpace/GramSchmidtOrtho.lean
-  mathlib4_pr: 4473
   ported: false
-  source:
-    commit: 1a4df69ca1a9a0e5e26bfe12e2b92814216016d0
-    repo: leanprover-community/mathlib
 analysis.inner_product_space.l2_space:
   ported: false
 analysis.inner_product_space.lax_milgram:
@@ -4092,7 +4068,17 @@ analysis.locally_convex.with_seminorms:
     commit: b31173ee05c911d61ad6a05bd2196835c932e0ec
     repo: leanprover-community/mathlib
 analysis.matrix:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Matrix.lean
+  mathlib4_pr: 4490
   ported: false
+  source:
+    commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
+    repo: leanprover-community/mathlib
 analysis.mean_inequalities:
   mathlib4_file: Mathlib/Analysis/MeanInequalities.lean
   mathlib4_pr: 4329
@@ -5117,17 +5103,7 @@ category_theory.bicategory.locally_discrete:
 category_theory.bicategory.natural_transformation:
   ported: false
 category_theory.bicategory.single_obj:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/CategoryTheory/Bicategory/SingleObj.lean
-  mathlib4_pr: 4489
   ported: false
-  source:
-    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
-    repo: leanprover-community/mathlib
 category_theory.bicategory.strict:
   mathlib4_file: Mathlib/CategoryTheory/Bicategory/Strict.lean
   mathlib4_pr: 2218
