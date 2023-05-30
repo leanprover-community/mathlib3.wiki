@@ -389,10 +389,10 @@ algebra.category.Module.abelian:
     repo: leanprover-community/mathlib
 algebra.category.Module.adjunctions:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Adjunctions.lean
   mathlib4_pr: 4457
   ported: false
@@ -3971,10 +3971,10 @@ analysis.inner_product_space.euclidean_dist:
   ported: false
 analysis.inner_product_space.gram_schmidt_ortho:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/GramSchmidtOrtho.lean
   mathlib4_pr: 4473
   ported: false
@@ -7794,17 +7794,7 @@ control.traversable.basic:
     commit: 1fc36cc9c8264e6e81253f88be7fb2cb6c92d76a
     repo: leanprover-community/mathlib
 control.traversable.derive:
-  labels:
-  - color: c5c5c5
-    name: please-adopt
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/Control/Traversable/Derive.lean
-  mathlib4_pr: 3118
   ported: false
-  source:
-    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
-    repo: leanprover-community/mathlib
 control.traversable.equiv:
   mathlib4_file: Mathlib/Control/Traversable/Equiv.lean
   mathlib4_pr: 1136
@@ -13582,7 +13572,12 @@ measure_theory.card_measurable_space:
     commit: f2b108e8e97ba393f22bf794989984ddcc1da89b
     repo: leanprover-community/mathlib
 measure_theory.category.Meas:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Category/MeasCat.lean
+  mathlib4_pr: 4487
+  ported: true
+  source:
+    commit: d6814c584384ddf2825ff038e868451a7c956f31
+    repo: leanprover-community/mathlib
 measure_theory.constructions.borel_space.basic:
   mathlib4_file: Mathlib/MeasureTheory/Constructions/BorelSpace/Basic.lean
   mathlib4_pr: 4018
@@ -13662,7 +13657,12 @@ measure_theory.decomposition.lebesgue:
 measure_theory.decomposition.radon_nikodym:
   ported: false
 measure_theory.decomposition.signed_hahn:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Decomposition/SignedHahn.lean
+  mathlib4_pr: 4480
+  ported: true
+  source:
+    commit: bc7d81beddb3d6c66f71449c5bc76c38cb77cf9e
+    repo: leanprover-community/mathlib
 measure_theory.decomposition.unsigned_hahn:
   mathlib4_file: Mathlib/MeasureTheory/Decomposition/UnsignedHahn.lean
   mathlib4_pr: 3870
@@ -18429,7 +18429,12 @@ topology.tactic:
     commit: 79abf670d5f946912964c232736e97a761f29ebb
     repo: leanprover-community/mathlib
 topology.tietze_extension:
-  ported: false
+  mathlib4_file: Mathlib/Topology/TietzeExtension.lean
+  mathlib4_pr: 4246
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.uniform_space.absolute_value:
   mathlib4_file: Mathlib/Topology/UniformSpace/AbsoluteValue.lean
   mathlib4_pr: 2044
