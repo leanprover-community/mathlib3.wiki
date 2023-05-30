@@ -5117,7 +5117,19 @@ category_theory.bicategory.locally_discrete:
 category_theory.bicategory.natural_transformation:
   ported: false
 category_theory.bicategory.single_obj:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/CategoryTheory/Bicategory/SingleObj.lean
+  mathlib4_pr: 4489
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.bicategory.strict:
   mathlib4_file: Mathlib/CategoryTheory/Bicategory/Strict.lean
   mathlib4_pr: 2218
@@ -10728,17 +10740,7 @@ data.real.ereal:
     commit: 2196ab363eb097c008d4497125e0dde23fb36db2
     repo: leanprover-community/mathlib
 data.real.golden_ratio:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Data/Real/GoldenRatio.lean
-  mathlib4_pr: 4332
   ported: false
-  source:
-    commit: 2196ab363eb097c008d4497125e0dde23fb36db2
-    repo: leanprover-community/mathlib
 data.real.hyperreal:
   mathlib4_file: Mathlib/Data/Real/Hyperreal.lean
   mathlib4_pr: 3586

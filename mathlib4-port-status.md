@@ -890,7 +890,7 @@ category_theory.bicategory.functor: Yes mathlib4#2301 369525b73f229ccd76a6ec0e0e
 category_theory.bicategory.functor_bicategory: 'No'
 category_theory.bicategory.locally_discrete: Yes mathlib4#2813 c9c9fa15fec7ca18e9ec97306fb8764bfe988a7e
 category_theory.bicategory.natural_transformation: 'No'
-category_theory.bicategory.single_obj: 'No'
+category_theory.bicategory.single_obj: No mathlib4#4489 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.bicategory.strict: Yes mathlib4#2218 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.category.Bipointed: Yes mathlib4#2931 c8ab806ef73c20cab1d87b5157e43a82c205f28e
 category_theory.category.Cat: Yes mathlib4#2375 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
@@ -1737,7 +1737,7 @@ data.real.conjugate_exponents: Yes mathlib4#2411 2196ab363eb097c008d4497125e0dde
 data.real.enat_ennreal: Yes mathlib4#2529 53b216bcc1146df1c4a0a86877890ea9f1f01589
 data.real.ennreal: Yes mathlib4#2388 bc91ed7093bf098d253401e69df601fc33dde156
 data.real.ereal: Yes mathlib4#2501 2196ab363eb097c008d4497125e0dde23fb36db2
-data.real.golden_ratio: No mathlib4#4332 2196ab363eb097c008d4497125e0dde23fb36db2
+data.real.golden_ratio: 'No'
 data.real.hyperreal: Yes mathlib4#3586 f2ce6086713c78a7f880485f7917ea547a215982
 data.real.irrational: Yes mathlib4#4234 7e7aaccf9b0182576cabdde36cf1b5ad3585b70d
 data.real.nnreal: Yes mathlib4#2234 de29c328903507bb7aff506af9135f4bdaf1849c
