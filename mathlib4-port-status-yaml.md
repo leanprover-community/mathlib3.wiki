@@ -6834,6 +6834,8 @@ category_theory.sites.canonical:
     repo: leanprover-community/mathlib
 category_theory.sites.closed:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Sites/Closed.lean
@@ -10885,16 +10887,9 @@ data.set.equitable:
 data.set.finite:
   mathlib4_file: Mathlib/Data/Set/Finite.lean
   mathlib4_pr: 1734
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4469
   ported: true
   source:
-    commit: 52fa514ec337dd970d71d8de8d0fd68b455a1e54
+    commit: 5bb9fffd23f9f65b367f5d451da18cc60bf47335
     repo: leanprover-community/mathlib
 data.set.function:
   mathlib4_file: Mathlib/Data/Set/Function.lean
