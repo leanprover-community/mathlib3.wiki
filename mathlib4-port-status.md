@@ -565,7 +565,7 @@ analysis.calculus.conformal.inner_product: Yes mathlib4#4389 46b633fd842bef94694
 analysis.calculus.conformal.normed_space: Yes mathlib4#4343 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.cont_diff: 'No'
 analysis.calculus.cont_diff_def: No mathlib4#4256 3a69562db5a458db8322b190ec8d9a8bbd8a5b14
-analysis.calculus.darboux: No mathlib4#4483 f2ce6086713c78a7f880485f7917ea547a215982
+analysis.calculus.darboux: Yes mathlib4#4483 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.calculus.deriv.add: Yes mathlib4#4435 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.deriv.basic: Yes mathlib4#4434 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.deriv.comp: Yes mathlib4#4436 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
