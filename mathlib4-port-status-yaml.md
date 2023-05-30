@@ -13739,7 +13739,17 @@ measure_theory.function.conditional_expectation.real:
 measure_theory.function.continuous_map_dense:
   ported: false
 measure_theory.function.convergence_in_measure:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/MeasureTheory/Function/ConvergenceInMeasure.lean
+  mathlib4_pr: 4484
   ported: false
+  source:
+    commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
+    repo: leanprover-community/mathlib
 measure_theory.function.egorov:
   mathlib4_file: Mathlib/MeasureTheory/Function/Egorov.lean
   mathlib4_pr: 4333
