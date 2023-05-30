@@ -13829,7 +13829,12 @@ measure_theory.function.strongly_measurable.lp:
 measure_theory.function.uniform_integrable:
   ported: false
 measure_theory.group.action:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Group/Action.lean
+  mathlib4_pr: 4431
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 measure_theory.group.add_circle:
   ported: false
 measure_theory.group.arithmetic:
@@ -14518,8 +14523,6 @@ number_theory.von_mangoldt:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/NumberTheory/VonMangoldt.lean
   mathlib4_pr: 4494
   ported: false
@@ -16791,6 +16794,8 @@ topology.algebra.continuous_affine_map:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Topology/Algebra/ContinuousAffineMap.lean
   mathlib4_pr: 3277
   ported: false
@@ -16798,7 +16803,12 @@ topology.algebra.continuous_affine_map:
     commit: bd1fc183335ea95a9519a1630bcf901fe9326d83
     repo: leanprover-community/mathlib
 topology.algebra.continuous_monoid_hom:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/ContinuousMonoidHom.lean
+  mathlib4_pr: 4162
+  ported: true
+  source:
+    commit: 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
+    repo: leanprover-community/mathlib
 topology.algebra.equicontinuity:
   mathlib4_file: Mathlib/Topology/Algebra/Equicontinuity.lean
   mathlib4_pr: 3841
