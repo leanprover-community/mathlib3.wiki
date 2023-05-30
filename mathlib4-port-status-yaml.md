@@ -388,7 +388,12 @@ algebra.category.Module.abelian:
     commit: 09f981f72d43749f1fa072deade828d9c1e185bb
     repo: leanprover-community/mathlib
 algebra.category.Module.adjunctions:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Adjunctions.lean
+  mathlib4_pr: 4457
+  ported: true
+  source:
+    commit: 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
+    repo: leanprover-community/mathlib
 algebra.category.Module.algebra:
   ported: false
 algebra.category.Module.basic:
@@ -3309,12 +3314,9 @@ analysis.calculus.deriv.comp:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
 analysis.calculus.deriv.inv:
-  labels:
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Inv.lean
-  mathlib4_pr: 4447
-  ported: false
+  mathlib4_pr: 4443
+  ported: true
   source:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
@@ -3956,7 +3958,12 @@ analysis.inner_product_space.dual:
 analysis.inner_product_space.euclidean_dist:
   ported: false
 analysis.inner_product_space.gram_schmidt_ortho:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/InnerProductSpace/GramSchmidtOrtho.lean
+  mathlib4_pr: 4473
+  ported: true
+  source:
+    commit: 1a4df69ca1a9a0e5e26bfe12e2b92814216016d0
+    repo: leanprover-community/mathlib
 analysis.inner_product_space.l2_space:
   ported: false
 analysis.inner_product_space.lax_milgram:
@@ -5103,7 +5110,12 @@ category_theory.bicategory.locally_discrete:
 category_theory.bicategory.natural_transformation:
   ported: false
 category_theory.bicategory.single_obj:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Bicategory/SingleObj.lean
+  mathlib4_pr: 4489
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.bicategory.strict:
   mathlib4_file: Mathlib/CategoryTheory/Bicategory/Strict.lean
   mathlib4_pr: 2218
