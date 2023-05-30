@@ -13722,8 +13722,8 @@ measure_theory.function.continuous_map_dense:
   ported: false
 measure_theory.function.convergence_in_measure:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Function/ConvergenceInMeasure.lean
