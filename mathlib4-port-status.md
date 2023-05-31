@@ -1972,7 +1972,7 @@ group_theory.index: Yes mathlib4#2222 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 group_theory.is_free_group: Yes mathlib4#1889 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 group_theory.monoid_localization: Yes mathlib4#1777 10ee941346c27bdb5e87bb3535100c0b1f08ac41
 group_theory.nielsen_schreier: Yes mathlib4#3981 1bda4fc53de6ade5ab9da36f2192e24e2084a2ce
-group_theory.nilpotent: No mathlib4#4472 2bbc7e3884ba234309d2a43b19144105a753292e
+group_theory.nilpotent: Yes mathlib4#4472 2bbc7e3884ba234309d2a43b19144105a753292e
 group_theory.noncomm_pi_coprod: Yes mathlib4#2449 6f9f36364eae3f42368b04858fd66d6d9ae730d8
 group_theory.order_of_element: Yes mathlib4#2279 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 group_theory.p_group: Yes mathlib4#4318 f694c7dead66f5d4c80f446c796a5aad14707f0e
