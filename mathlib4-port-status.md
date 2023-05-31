@@ -2243,7 +2243,7 @@ measure_theory.function.l1_space: 'Yes mathlib4#4383 13b0d72fd8533ba459ac66e9a88
 
   '
 measure_theory.function.l2_space: 'No'
-measure_theory.function.locally_integrable: 'No'
+measure_theory.function.locally_integrable: No mathlib4#4524 08a4542bec7242a5c60f179e4e49de8c0d677b1b
 measure_theory.function.lp_order: Yes mathlib4#4374 5dc275ec639221ca4d5f56938eb966f6ad9bc89f
 measure_theory.function.lp_seminorm: Yes mathlib4#4445 c4015acc0a223449d44061e27ddac1835a3852b9
 measure_theory.function.lp_space: Yes mathlib4#4341 c4015acc0a223449d44061e27ddac1835a3852b9
