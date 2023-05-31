@@ -11589,6 +11589,11 @@ field_theory.is_alg_closed.classification:
 field_theory.krull_topology:
   ported: false
 field_theory.laurent:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   mathlib4_file: Mathlib/FieldTheory/Laurent.lean
   mathlib4_pr: 4512
   ported: false
