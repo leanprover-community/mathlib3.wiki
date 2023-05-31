@@ -13794,17 +13794,7 @@ measure_theory.function.l1_space:
     message: 'Please wait for mathlib3#19073
 
       '
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/MeasureTheory/Function/L1Space.lean
-  mathlib4_pr: 4383
   ported: false
-  source:
-    commit: 13b0d72fd8533ba459ac66e9a885e35ffabb32b2
-    repo: leanprover-community/mathlib
 measure_theory.function.l2_space:
   ported: false
 measure_theory.function.locally_integrable:
