@@ -14080,7 +14080,17 @@ measure_theory.measure.haar.inner_product_space:
 measure_theory.measure.haar.normed_space:
   ported: false
 measure_theory.measure.haar.of_basis:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/MeasureTheory/Measure/Haar/OfBasis.lean
+  mathlib4_pr: 4523
   ported: false
+  source:
+    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    repo: leanprover-community/mathlib
 measure_theory.measure.haar.quotient:
   ported: false
 measure_theory.measure.hausdorff:

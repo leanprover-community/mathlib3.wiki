@@ -2303,7 +2303,7 @@ measure_theory.measure.giry_monad: Yes mathlib4#4103 56f4cd1ef396e9fd389b5d8371e
 measure_theory.measure.haar.basic: Yes mathlib4#4517 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.measure.haar.inner_product_space: 'No'
 measure_theory.measure.haar.normed_space: 'No'
-measure_theory.measure.haar.of_basis: 'No'
+measure_theory.measure.haar.of_basis: No mathlib4#4523 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.measure.haar.quotient: 'No'
 measure_theory.measure.hausdorff: 'No Please wait for mathlib3#18981
 
