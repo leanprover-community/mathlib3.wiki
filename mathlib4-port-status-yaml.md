@@ -2926,6 +2926,8 @@ algebraic_geometry.stalks:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/AlgebraicGeometry/Stalks.lean
   mathlib4_pr: 4498
   ported: false
@@ -3164,8 +3166,8 @@ analysis.ODE.picard_lindelof:
   ported: false
 analysis.analytic.basic:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Analytic/Basic.lean
@@ -3422,17 +3424,7 @@ analysis.calculus.deriv.support:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
 analysis.calculus.deriv.zpow:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Analysis/Calculus/Deriv/ZPow.lean
-  mathlib4_pr: 4447
   ported: false
-  source:
-    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
-    repo: leanprover-community/mathlib
 analysis.calculus.diff_cont_on_cl:
   mathlib4_file: Mathlib/Analysis/Calculus/DiffContOnCl.lean
   mathlib4_pr: 4492
@@ -14104,10 +14096,10 @@ measure_theory.measure.haar.normed_space:
   ported: false
 measure_theory.measure.haar.of_basis:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Measure/Haar/OfBasis.lean
   mathlib4_pr: 4523
   ported: false
