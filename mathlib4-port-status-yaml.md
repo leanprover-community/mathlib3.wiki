@@ -4616,7 +4616,17 @@ analysis.p_series:
     commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
     repo: leanprover-community/mathlib
 analysis.quaternion:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Quaternion.lean
+  mathlib4_pr: 4515
   ported: false
+  source:
+    commit: 07992a1d1f7a4176c6d3f160209608be4e198566
+    repo: leanprover-community/mathlib
 analysis.schwartz_space:
   comment:
     message: 'Please wait for mathlib3#18649
