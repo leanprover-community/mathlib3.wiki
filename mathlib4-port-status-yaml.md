@@ -4505,8 +4505,8 @@ analysis.normed_space.lp_equiv:
   ported: false
 analysis.normed_space.lp_space:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/NormedSpace/LpSpace.lean
