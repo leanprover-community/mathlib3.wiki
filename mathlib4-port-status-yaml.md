@@ -14068,8 +14068,6 @@ measure_theory.measure.giry_monad:
     repo: leanprover-community/mathlib
 measure_theory.measure.haar.basic:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
