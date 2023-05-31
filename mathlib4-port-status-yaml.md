@@ -13951,8 +13951,6 @@ measure_theory.integral.integrable_on:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Integral/IntegrableOn.lean
   mathlib4_pr: 4520
   ported: false
