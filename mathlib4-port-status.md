@@ -1859,7 +1859,7 @@ field_theory.adjoin: 'No'
 field_theory.ax_grothendieck: Yes mathlib4#4237 4e529b03dd62b7b7d13806c3fb974d9d4848910e
 field_theory.cardinality: 'No'
 field_theory.chevalley_warning: 'No'
-field_theory.finite.basic: No mathlib4#4526 2196ab363eb097c008d4497125e0dde23fb36db2
+field_theory.finite.basic: 'No'
 field_theory.finite.galois_field: 'No'
 field_theory.finite.polynomial: 'No'
 field_theory.finite.trace: 'No'
