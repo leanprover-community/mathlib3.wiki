@@ -6851,6 +6851,8 @@ category_theory.sites.canonical:
   labels:
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Sites/Canonical.lean
   mathlib4_pr: 3936
   ported: false
@@ -6870,6 +6872,8 @@ category_theory.sites.compatible_plus:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Sites/CompatiblePlus.lean
   mathlib4_pr: 3836
   ported: false
@@ -12122,10 +12126,10 @@ group_theory.nielsen_schreier:
     repo: leanprover-community/mathlib
 group_theory.nilpotent:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/GroupTheory/Nilpotent.lean
   mathlib4_pr: 4472
   ported: false
@@ -18356,10 +18360,10 @@ topology.sheaves.limits:
     repo: leanprover-community/mathlib
 topology.sheaves.local_predicate:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Sheaves/LocalPredicate.lean
   mathlib4_pr: 4497
   ported: false
