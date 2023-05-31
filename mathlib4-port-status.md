@@ -3087,8 +3087,8 @@ topology.vector_bundle.basic: 'Yes mathlib4#4187 f7ebde7ee0d1505dfccac8644ae1237
 
   '
 topology.vector_bundle.constructions: Yes mathlib4#4207 be2c24f56783935652cefffb4bfca7e4b25d167e
-topology.vector_bundle.hom: 'No mathlib#19107 should be forward-ported before this
-  is ported
+topology.vector_bundle.hom: 'No mathlib4#4514 f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
+  mathlib#19107 should be forward-ported before this is ported
 
   '
 ```

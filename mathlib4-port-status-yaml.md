@@ -11592,6 +11592,8 @@ field_theory.laurent:
   labels:
   - color: cc317c
     name: help-wanted
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   mathlib4_file: Mathlib/FieldTheory/Laurent.lean
@@ -17720,6 +17722,8 @@ topology.homotopy.H_spaces:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Topology/Homotopy/HSpaces.lean
   mathlib4_pr: 4334
   ported: false
@@ -18671,5 +18675,10 @@ topology.vector_bundle.hom:
     message: 'mathlib#19107 should be forward-ported before this is ported
 
       '
+  mathlib4_file: Mathlib/Topology/VectorBundle/Hom.lean
+  mathlib4_pr: 4514
   ported: false
+  source:
+    commit: f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
+    repo: leanprover-community/mathlib
 ```
