@@ -6858,17 +6858,7 @@ category_theory.sites.canonical:
     commit: 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
     repo: leanprover-community/mathlib
 category_theory.sites.closed:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/CategoryTheory/Sites/Closed.lean
-  mathlib4_pr: 3356
   ported: false
-  source:
-    commit: 4cfc30e317caad46858393f1a7a33f609296cc30
-    repo: leanprover-community/mathlib
 category_theory.sites.compatible_plus:
   labels:
   - color: cc317c

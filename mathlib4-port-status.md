@@ -1160,7 +1160,7 @@ category_theory.simple: Yes mathlib4#3510 4ed0bcaef698011b0692b93a042a2282f490f6
 category_theory.single_obj: Yes mathlib4#3021 56adee5b5eef9e734d82272918300fca4f3e7cef
 category_theory.sites.adjunction: Yes mathlib4#3663 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.sites.canonical: No mathlib4#3936 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
-category_theory.sites.closed: No mathlib4#3356 4cfc30e317caad46858393f1a7a33f609296cc30
+category_theory.sites.closed: 'No'
 category_theory.sites.compatible_plus: No mathlib4#3836 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.sites.compatible_sheafification: 'No'
 category_theory.sites.cover_lifting: Yes mathlib4#3898 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
