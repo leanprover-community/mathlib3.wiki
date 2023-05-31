@@ -2926,8 +2926,6 @@ algebraic_geometry.stalks:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/AlgebraicGeometry/Stalks.lean
   mathlib4_pr: 4498
   ported: false
@@ -14103,8 +14101,6 @@ measure_theory.measure.haar.of_basis:
   labels:
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Measure/Haar/OfBasis.lean
   mathlib4_pr: 4523
   ported: false
@@ -17529,7 +17525,12 @@ topology.category.TopCommRing:
     commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
     repo: leanprover-community/mathlib
 topology.category.UniformSpace:
+  mathlib4_file: Mathlib/Topology/Category/UniformSpace.lean
+  mathlib4_pr: 4531
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 topology.compact_open:
   mathlib4_file: Mathlib/Topology/CompactOpen.lean
   mathlib4_pr: 2123
