@@ -11558,7 +11558,17 @@ field_theory.cardinality:
 field_theory.chevalley_warning:
   ported: false
 field_theory.finite.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/FieldTheory/Finite/Basic.lean
+  mathlib4_pr: 4526
   ported: false
+  source:
+    commit: 2196ab363eb097c008d4497125e0dde23fb36db2
+    repo: leanprover-community/mathlib
 field_theory.finite.galois_field:
   ported: false
 field_theory.finite.polynomial:
