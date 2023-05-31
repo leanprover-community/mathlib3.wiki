@@ -2933,7 +2933,15 @@ algebraic_geometry.stalks:
     commit: d39590fc8728fbf6743249802486f8c91ffe07bc
     repo: leanprover-community/mathlib
 algebraic_geometry.structure_sheaf:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/AlgebraicGeometry/StructureSheaf.lean
+  mathlib4_pr: 4522
   ported: false
+  source:
+    commit: d39590fc8728fbf6743249802486f8c91ffe07bc
+    repo: leanprover-community/mathlib
 algebraic_topology.Moore_complex:
   mathlib4_file: Mathlib/AlgebraicTopology/MooreComplex.lean
   mathlib4_pr: 3467

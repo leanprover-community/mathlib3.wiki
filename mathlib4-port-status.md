@@ -497,7 +497,7 @@ algebraic_geometry.pullbacks: 'No'
 algebraic_geometry.ringed_space: No mathlib4#4499 d39590fc8728fbf6743249802486f8c91ffe07bc
 algebraic_geometry.sheafed_space: Yes mathlib4#4405 f384f5d1a4e39f36817b8d22afff7b52af8121d1
 algebraic_geometry.stalks: No mathlib4#4498 d39590fc8728fbf6743249802486f8c91ffe07bc
-algebraic_geometry.structure_sheaf: 'No'
+algebraic_geometry.structure_sheaf: No mathlib4#4522 d39590fc8728fbf6743249802486f8c91ffe07bc
 algebraic_topology.Moore_complex: Yes mathlib4#3467 0bd2ea37bcba5769e14866170f251c9bc64e35d7
 algebraic_topology.alternating_face_map_complex: Yes mathlib4#3519 88bca0ce5d22ebfd9e73e682e51d60ea13b48347
 algebraic_topology.cech_nerve: Yes mathlib4#3500 618ea3d5c99240cd7000d8376924906a148bf9ff
