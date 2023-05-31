@@ -4618,17 +4618,7 @@ analysis.p_series:
     commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
     repo: leanprover-community/mathlib
 analysis.quaternion:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Analysis/Quaternion.lean
-  mathlib4_pr: 4515
   ported: false
-  source:
-    commit: 07992a1d1f7a4176c6d3f160209608be4e198566
-    repo: leanprover-community/mathlib
 analysis.schwartz_space:
   comment:
     message: 'Please wait for mathlib3#18649
@@ -13943,17 +13933,7 @@ measure_theory.integral.exp_decay:
 measure_theory.integral.fund_thm_calculus:
   ported: false
 measure_theory.integral.integrable_on:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/MeasureTheory/Integral/IntegrableOn.lean
-  mathlib4_pr: 4520
   ported: false
-  source:
-    commit: 8b8ba04e2f326f3f7cf24ad129beda58531ada61
-    repo: leanprover-community/mathlib
 measure_theory.integral.integral_eq_improper:
   ported: false
 measure_theory.integral.interval_average:
