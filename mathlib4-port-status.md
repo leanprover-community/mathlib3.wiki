@@ -790,7 +790,7 @@ analysis.normed_space.triv_sq_zero_ext: 'No Please wait for mathlib3#19049
 analysis.normed_space.units: Yes mathlib4#3856 9a59dcb7a2d06bf55da57b9030169219980660cd
 analysis.normed_space.weak_dual: Yes mathlib4#4351 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.p_series: Yes mathlib4#4182 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
-analysis.quaternion: 'No'
+analysis.quaternion: Yes mathlib4#4515 07992a1d1f7a4176c6d3f160209608be4e198566
 analysis.schwartz_space: 'No Please wait for mathlib3#18649
 
   '
@@ -2275,7 +2275,7 @@ measure_theory.integral.circle_transform: 'No'
 measure_theory.integral.divergence_theorem: 'No'
 measure_theory.integral.exp_decay: 'No'
 measure_theory.integral.fund_thm_calculus: 'No'
-measure_theory.integral.integrable_on: 'No'
+measure_theory.integral.integrable_on: Yes mathlib4#4520 8b8ba04e2f326f3f7cf24ad129beda58531ada61
 measure_theory.integral.integral_eq_improper: 'No'
 measure_theory.integral.interval_average: 'No'
 measure_theory.integral.interval_integral: 'No'
