@@ -3555,8 +3555,6 @@ analysis.calculus.mean_value:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/MeanValue.lean
   mathlib4_pr: 4249
   ported: false
