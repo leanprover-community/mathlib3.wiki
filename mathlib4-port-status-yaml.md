@@ -3545,6 +3545,8 @@ analysis.calculus.local_extr:
     repo: leanprover-community/mathlib
 analysis.calculus.mean_value:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: f99094
     name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/MeanValue.lean
@@ -13942,10 +13944,10 @@ measure_theory.integral.fund_thm_calculus:
   ported: false
 measure_theory.integral.integrable_on:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Integral/IntegrableOn.lean
   mathlib4_pr: 4520
   ported: false
