@@ -10694,7 +10694,7 @@ data.real.basic:
   mathlib4_pr: 1514
   ported: true
   source:
-    commit: 7c523cb78f4153682c2929e3006c863bfef463d0
+    commit: cb42593171ba005beaaf4549fcfe0dece9ada4c9
     repo: leanprover-community/mathlib
 data.real.cardinality:
   mathlib4_file: Mathlib/Data/Real/Cardinality.lean
