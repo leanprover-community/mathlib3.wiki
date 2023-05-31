@@ -579,7 +579,7 @@ analysis.calculus.deriv.prod: Yes mathlib4#4437 3bce8d800a6f2b8f63fe1e588fd76a9f
 analysis.calculus.deriv.slope: Yes mathlib4#4444 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.deriv.star: Yes mathlib4#4452 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.deriv.support: Yes mathlib4#4442 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
-analysis.calculus.deriv.zpow: 'No'
+analysis.calculus.deriv.zpow: Yes mathlib4#4447 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.diff_cont_on_cl: Yes mathlib4#4492 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.dslope: Yes mathlib4#4491 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.extend_deriv: 'No'

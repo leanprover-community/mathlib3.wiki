@@ -3424,7 +3424,12 @@ analysis.calculus.deriv.support:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
 analysis.calculus.deriv.zpow:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/Deriv/ZPow.lean
+  mathlib4_pr: 4447
+  ported: true
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 analysis.calculus.diff_cont_on_cl:
   mathlib4_file: Mathlib/Analysis/Calculus/DiffContOnCl.lean
   mathlib4_pr: 4492
