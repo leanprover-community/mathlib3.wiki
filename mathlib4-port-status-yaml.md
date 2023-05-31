@@ -14061,17 +14061,7 @@ measure_theory.measure.giry_monad:
     commit: 56f4cd1ef396e9fd389b5d8371ee9ad91d163625
     repo: leanprover-community/mathlib
 measure_theory.measure.haar.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/MeasureTheory/Measure/Haar/Basic.lean
-  mathlib4_pr: 4517
   ported: false
-  source:
-    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
-    repo: leanprover-community/mathlib
 measure_theory.measure.haar.inner_product_space:
   ported: false
 measure_theory.measure.haar.normed_space:
