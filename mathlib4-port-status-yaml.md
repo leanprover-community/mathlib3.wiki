@@ -13794,10 +13794,12 @@ measure_theory.function.l2_space:
   ported: false
 measure_theory.function.locally_integrable:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/LocallyIntegrable.lean
   mathlib4_pr: 4524
   ported: false
@@ -15584,6 +15586,10 @@ probability.kernel.basic:
 probability.kernel.composition:
   ported: false
 probability.kernel.cond_cdf:
+  ported: false
+probability.kernel.cond_distrib:
+  ported: false
+probability.kernel.condexp:
   ported: false
 probability.kernel.disintegration:
   ported: false
