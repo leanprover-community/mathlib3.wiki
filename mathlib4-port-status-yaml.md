@@ -10692,13 +10692,6 @@ data.rbtree.min_max:
 data.real.basic:
   mathlib4_file: Mathlib/Data/Real/Basic.lean
   mathlib4_pr: 1514
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4475
   ported: true
   source:
     commit: 7c523cb78f4153682c2929e3006c863bfef463d0
@@ -14069,10 +14062,10 @@ measure_theory.measure.giry_monad:
     repo: leanprover-community/mathlib
 measure_theory.measure.haar.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Measure/Haar/Basic.lean
   mathlib4_pr: 4517
   ported: false
