@@ -3962,8 +3962,8 @@ analysis.hofer:
     repo: leanprover-community/mathlib
 analysis.inner_product_space.adjoint:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/Adjoint.lean
