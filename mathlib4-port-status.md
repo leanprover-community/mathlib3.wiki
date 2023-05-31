@@ -2040,7 +2040,7 @@ linear_algebra.affine_space.ordered: Yes mathlib4#3094 78261225eb5cedc61c5c74ecb
 linear_algebra.affine_space.pointwise: Yes mathlib4#3132 e96bdfbd1e8c98a09ff75f7ac6204d142debc840
 linear_algebra.affine_space.restrict: Yes mathlib4#3085 09258fb7f75d741b7eda9fa18d5c869e2135d9f1
 linear_algebra.affine_space.slope: Yes mathlib4#2728 70fd9563a21e7b963887c9360bd29b2393e6225a
-linear_algebra.alternating: Yes mathlib4#3337 284fdd2962e67d2932fa3a79ce19fcf92d38e228
+linear_algebra.alternating: Yes mathlib4#3337 78fdf68dcd2fdb3fe64c0dd6f88926a49418a6ea
 linear_algebra.annihilating_polynomial: Yes mathlib4#4252 d3e8e0a0237c10c2627bf52c246b15ff8e7df4c0
 linear_algebra.basic: Yes mathlib4#1979 9d684a893c52e1d6692a504a118bfccbae04feeb
 linear_algebra.basis: Yes mathlib4#2435 13bce9a6b6c44f6b4c91ac1c1d2a816e2533d395
@@ -2133,7 +2133,7 @@ linear_algebra.matrix.to_linear_equiv: Yes mathlib4#3702 e42cfdb03b7902f8787a1eb
 linear_algebra.matrix.trace: Yes mathlib4#3231 32b08ef840dd25ca2e47e035c5da03ce16d2dc3c
 linear_algebra.matrix.transvection: Yes mathlib4#3700 0e2aab2b0d521f060f62a14d2cf2e2c54e8491d6
 linear_algebra.matrix.zpow: Yes mathlib4#3671 03fda9112aa6708947da13944a19310684bfdfcb
-linear_algebra.multilinear.basic: Yes mathlib4#2450 ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
+linear_algebra.multilinear.basic: Yes mathlib4#2450 78fdf68dcd2fdb3fe64c0dd6f88926a49418a6ea
 linear_algebra.multilinear.basis: Yes mathlib4#3330 ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
 linear_algebra.multilinear.finite_dimensional: Yes mathlib4#3822 ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
 linear_algebra.multilinear.tensor_product: Yes mathlib4#3328 ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
@@ -2267,7 +2267,7 @@ measure_theory.group.integration: 'No'
 measure_theory.group.measurable_equiv: Yes mathlib4#3912 95413e23e3d29b45c701fcd31f2dbadaf1b79cba
 measure_theory.group.measure: Yes mathlib4#4496 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.group.pointwise: Yes mathlib4#3914 66f7114a1d5cba41c47d417a034bbb2e96cf564a
-measure_theory.group.prod: No mathlib4#4502 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+measure_theory.group.prod: Yes mathlib4#4502 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.integral.average: 'No'
 measure_theory.integral.bochner: 'No'
 measure_theory.integral.circle_integral: 'No'

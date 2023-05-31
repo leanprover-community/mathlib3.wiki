@@ -12601,18 +12601,9 @@ linear_algebra.affine_space.slope:
 linear_algebra.alternating:
   mathlib4_file: Mathlib/LinearAlgebra/Alternating.lean
   mathlib4_pr: 3337
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4509
   ported: true
   source:
-    commit: 284fdd2962e67d2932fa3a79ce19fcf92d38e228
+    commit: 78fdf68dcd2fdb3fe64c0dd6f88926a49418a6ea
     repo: leanprover-community/mathlib
 linear_algebra.annihilating_polynomial:
   mathlib4_file: Mathlib/LinearAlgebra/AnnihilatingPolynomial.lean
@@ -13156,18 +13147,9 @@ linear_algebra.matrix.zpow:
 linear_algebra.multilinear.basic:
   mathlib4_file: Mathlib/LinearAlgebra/Multilinear/Basic.lean
   mathlib4_pr: 2450
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4509
   ported: true
   source:
-    commit: ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
+    commit: 78fdf68dcd2fdb3fe64c0dd6f88926a49418a6ea
     repo: leanprover-community/mathlib
 linear_algebra.multilinear.basis:
   mathlib4_file: Mathlib/LinearAlgebra/Multilinear/Basis.lean
@@ -13949,14 +13931,9 @@ measure_theory.group.pointwise:
     commit: 66f7114a1d5cba41c47d417a034bbb2e96cf564a
     repo: leanprover-community/mathlib
 measure_theory.group.prod:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Group/Prod.lean
   mathlib4_pr: 4502
-  ported: false
+  ported: true
   source:
     commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
     repo: leanprover-community/mathlib
