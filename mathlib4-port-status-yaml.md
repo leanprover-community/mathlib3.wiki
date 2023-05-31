@@ -13831,7 +13831,17 @@ measure_theory.function.simple_func_dense:
     commit: 7317149f12f55affbc900fc873d0d422485122b9
     repo: leanprover-community/mathlib
 measure_theory.function.simple_func_dense_lp:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/MeasureTheory/Function/SimpleFuncDenseLp.lean
+  mathlib4_pr: 4521
   ported: false
+  source:
+    commit: 5a2df4cd59cb31e97a516d4603a14bed5c2f9425
+    repo: leanprover-community/mathlib
 measure_theory.function.special_functions.arctan:
   ported: false
 measure_theory.function.special_functions.basic:
