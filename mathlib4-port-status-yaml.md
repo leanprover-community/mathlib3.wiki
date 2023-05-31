@@ -6858,7 +6858,12 @@ category_theory.sites.canonical:
     commit: 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
     repo: leanprover-community/mathlib
 category_theory.sites.closed:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Sites/Closed.lean
+  mathlib4_pr: 3356
+  ported: true
+  source:
+    commit: 4cfc30e317caad46858393f1a7a33f609296cc30
+    repo: leanprover-community/mathlib
 category_theory.sites.compatible_plus:
   labels:
   - color: cc317c
@@ -13937,7 +13942,19 @@ measure_theory.integral.exp_decay:
 measure_theory.integral.fund_thm_calculus:
   ported: false
 measure_theory.integral.integrable_on:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/MeasureTheory/Integral/IntegrableOn.lean
+  mathlib4_pr: 4520
   ported: false
+  source:
+    commit: 8b8ba04e2f326f3f7cf24ad129beda58531ada61
+    repo: leanprover-community/mathlib
 measure_theory.integral.integral_eq_improper:
   ported: false
 measure_theory.integral.interval_average:
