@@ -18352,17 +18352,7 @@ topology.sheaves.limits:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 topology.sheaves.local_predicate:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Topology/Sheaves/LocalPredicate.lean
-  mathlib4_pr: 4497
   ported: false
-  source:
-    commit: b8fb47c4f31648a8273c864e75f06c7b759e468c
-    repo: leanprover-community/mathlib
 topology.sheaves.locally_surjective:
   ported: false
 topology.sheaves.operations:
