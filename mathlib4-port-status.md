@@ -2238,7 +2238,8 @@ measure_theory.function.egorov: Yes mathlib4#4333 f2ce6086713c78a7f880485f7917ea
 measure_theory.function.ess_sup: Yes mathlib4#4098 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.function.floor: Yes mathlib4#4166 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.function.jacobian: 'No'
-measure_theory.function.l1_space: 'No Please wait for mathlib3#19073
+measure_theory.function.l1_space: 'Yes mathlib4#4383 13b0d72fd8533ba459ac66e9a885e35ffabb32b2
+  Please wait for mathlib3#19073
 
   '
 measure_theory.function.l2_space: 'No'

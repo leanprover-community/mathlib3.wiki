@@ -13794,7 +13794,12 @@ measure_theory.function.l1_space:
     message: 'Please wait for mathlib3#19073
 
       '
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Function/L1Space.lean
+  mathlib4_pr: 4383
+  ported: true
+  source:
+    commit: 13b0d72fd8533ba459ac66e9a885e35ffabb32b2
+    repo: leanprover-community/mathlib
 measure_theory.function.l2_space:
   ported: false
 measure_theory.function.locally_integrable:
@@ -14062,8 +14067,6 @@ measure_theory.measure.haar.basic:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Measure/Haar/Basic.lean
   mathlib4_pr: 4517
   ported: false
