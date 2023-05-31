@@ -841,7 +841,7 @@ analysis.special_functions.trigonometric.inverse: Yes mathlib4#4037 f2ce6086713c
 analysis.special_functions.trigonometric.inverse_deriv: 'No'
 analysis.special_functions.trigonometric.series: 'No'
 analysis.specific_limits.basic: Yes mathlib4#3242 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
-analysis.specific_limits.floor_pow: No mathlib4#4396 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
+analysis.specific_limits.floor_pow: Yes mathlib4#4396 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 analysis.specific_limits.normed: Yes mathlib4#3419 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.subadditive: Yes mathlib4#2772 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.sum_integral_comparisons: 'No'
@@ -1871,7 +1871,7 @@ field_theory.is_alg_closed.algebraic_closure: 'No'
 field_theory.is_alg_closed.basic: 'No'
 field_theory.is_alg_closed.classification: 'No'
 field_theory.krull_topology: 'No'
-field_theory.laurent: 'No'
+field_theory.laurent: No mathlib4#4512 70fd9563a21e7b963887c9360bd29b2393e6225a
 field_theory.minpoly.basic: Yes mathlib4#4216 df0098f0db291900600f32070f6abb3e178be2ba
 field_theory.minpoly.field: Yes mathlib4#4232 cbdf7b565832144d024caa5a550117c6df0204a5
 field_theory.minpoly.is_integrally_closed: 'No'
@@ -2949,7 +2949,7 @@ topology.homotopy.H_spaces: No mathlib4#4334 8d33f09cd7089ecf074b4791907588245ae
 topology.homotopy.basic: Yes mathlib4#2825 11c53f174270aa43140c0b26dabce5fc4a253e80
 topology.homotopy.contractible: Yes mathlib4#3960 16728b3064a1751103e1dc2815ed8d00560e0d87
 topology.homotopy.equiv: Yes mathlib4#2919 3d7987cda72abc473c7cdbbb075170e9ac620042
-topology.homotopy.homotopy_group: No mathlib4#4485 f2ce6086713c78a7f880485f7917ea547a215982
+topology.homotopy.homotopy_group: Yes mathlib4#4485 f2ce6086713c78a7f880485f7917ea547a215982
 topology.homotopy.path: Yes mathlib4#3186 bb9d1c5085e0b7ea619806a68c5021927cecb2a6
 topology.homotopy.product: No mathlib4#3961 6a51706df6baee825ace37c94dc9f75b64d7f035
 topology.inseparable: Yes mathlib4#1908 bcfa726826abd57587355b4b5b7e78ad6527b7e4

@@ -4825,14 +4825,9 @@ analysis.specific_limits.basic:
     commit: 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
     repo: leanprover-community/mathlib
 analysis.specific_limits.floor_pow:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/SpecificLimits/FloorPow.lean
   mathlib4_pr: 4396
-  ported: false
+  ported: true
   source:
     commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
     repo: leanprover-community/mathlib
@@ -11594,7 +11589,12 @@ field_theory.is_alg_closed.classification:
 field_theory.krull_topology:
   ported: false
 field_theory.laurent:
+  mathlib4_file: Mathlib/FieldTheory/Laurent.lean
+  mathlib4_pr: 4512
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 field_theory.minpoly.basic:
   mathlib4_file: Mathlib/FieldTheory/Minpoly/Basic.lean
   mathlib4_pr: 4216
@@ -17743,14 +17743,9 @@ topology.homotopy.equiv:
     commit: 3d7987cda72abc473c7cdbbb075170e9ac620042
     repo: leanprover-community/mathlib
 topology.homotopy.homotopy_group:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Homotopy/HomotopyGroup.lean
   mathlib4_pr: 4485
-  ported: false
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
