@@ -825,7 +825,7 @@ analysis.special_functions.pow.continuity: Yes mathlib4#4336 0b9eaaa7686280fad8c
 analysis.special_functions.pow.deriv: 'No'
 analysis.special_functions.pow.nnreal: Yes mathlib4#4161 4fa54b337f7d52805480306db1b1439c741848c8
 analysis.special_functions.pow.real: Yes mathlib4#4085 4fa54b337f7d52805480306db1b1439c741848c8
-analysis.special_functions.sqrt: 'No'
+analysis.special_functions.sqrt: No mathlib4#4529 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.special_functions.stirling: 'No'
 analysis.special_functions.trigonometric.angle: Yes mathlib4#4040 213b0cff7bc5ab6696ee07cceec80829ce42efec
 analysis.special_functions.trigonometric.arctan: 'No'

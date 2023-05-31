@@ -4784,7 +4784,17 @@ analysis.special_functions.pow.real:
     commit: 4fa54b337f7d52805480306db1b1439c741848c8
     repo: leanprover-community/mathlib
 analysis.special_functions.sqrt:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Sqrt.lean
+  mathlib4_pr: 4529
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.special_functions.stirling:
   ported: false
 analysis.special_functions.trigonometric.angle:
