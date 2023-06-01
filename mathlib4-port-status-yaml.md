@@ -15726,14 +15726,9 @@ probability.probability_mass_function.monad:
     commit: 4ac69b290818724c159de091daa3acd31da0ee6d
     repo: leanprover-community/mathlib
 probability.probability_mass_function.uniform:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Probability/ProbabilityMassFunction/Uniform.lean
   mathlib4_pr: 4463
-  ported: false
+  ported: true
   source:
     commit: e50b8c261b0a000b806ec0e1356b41945eda61f7
     repo: leanprover-community/mathlib
@@ -17405,14 +17400,9 @@ topology.algebra.valuation:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 topology.algebra.valued_field:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Algebra/ValuedField.lean
   mathlib4_pr: 3511
-  ported: false
+  ported: true
   source:
     commit: 3e0c4d76b6ebe9dfafb67d16f7286d2731ed6064
     repo: leanprover-community/mathlib

@@ -2587,7 +2587,7 @@ probability.notation: 'No'
 probability.probability_mass_function.basic: Yes mathlib4#3865 4ac69b290818724c159de091daa3acd31da0ee6d
 probability.probability_mass_function.constructions: Yes mathlib4#3928 4ac69b290818724c159de091daa3acd31da0ee6d
 probability.probability_mass_function.monad: Yes mathlib4#3876 4ac69b290818724c159de091daa3acd31da0ee6d
-probability.probability_mass_function.uniform: No mathlib4#4463 e50b8c261b0a000b806ec0e1356b41945eda61f7
+probability.probability_mass_function.uniform: Yes mathlib4#4463 e50b8c261b0a000b806ec0e1356b41945eda61f7
 probability.process.adapted: 'No'
 probability.process.filtration: 'No'
 probability.process.hitting_time: 'No'
@@ -2887,7 +2887,7 @@ topology.algebra.uniform_group: Yes mathlib4#2480 bcfa726826abd57587355b4b5b7e78
 topology.algebra.uniform_mul_action: Yes mathlib4#2499 70fd9563a21e7b963887c9360bd29b2393e6225a
 topology.algebra.uniform_ring: Yes mathlib4#2789 9a59dcb7a2d06bf55da57b9030169219980660cd
 topology.algebra.valuation: Yes mathlib4#3499 f2ce6086713c78a7f880485f7917ea547a215982
-topology.algebra.valued_field: No mathlib4#3511 3e0c4d76b6ebe9dfafb67d16f7286d2731ed6064
+topology.algebra.valued_field: Yes mathlib4#3511 3e0c4d76b6ebe9dfafb67d16f7286d2731ed6064
 topology.algebra.with_zero_topology: Yes mathlib4#2703 3e0c4d76b6ebe9dfafb67d16f7286d2731ed6064
 topology.bases: Yes mathlib4#1910 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.basic: Yes mathlib4#1826 e8da5f215e815d9ed3455f0216ef52b53e05438a
