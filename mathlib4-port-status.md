@@ -688,7 +688,7 @@ analysis.inner_product_space.conformal_linear_map: Yes mathlib4#4378 46b633fd842
 analysis.inner_product_space.dual: Yes mathlib4#4402 46b633fd842bef9469441c0209906f6dddd2b4f5
 analysis.inner_product_space.euclidean_dist: 'No'
 analysis.inner_product_space.gram_schmidt_ortho: Yes mathlib4#4473 1a4df69ca1a9a0e5e26bfe12e2b92814216016d0
-analysis.inner_product_space.l2_space: 'No'
+analysis.inner_product_space.l2_space: No mathlib4#4555 46b633fd842bef9469441c0209906f6dddd2b4f5
 analysis.inner_product_space.lax_milgram: Yes mathlib4#4415 46b633fd842bef9469441c0209906f6dddd2b4f5
 analysis.inner_product_space.orientation: No mathlib4#4503 46b633fd842bef9469441c0209906f6dddd2b4f5
 analysis.inner_product_space.orthogonal: Yes mathlib4#4363 f0c8bf9245297a541f468be517f1bde6195105e9

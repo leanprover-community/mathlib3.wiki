@@ -4005,7 +4005,17 @@ analysis.inner_product_space.gram_schmidt_ortho:
     commit: 1a4df69ca1a9a0e5e26bfe12e2b92814216016d0
     repo: leanprover-community/mathlib
 analysis.inner_product_space.l2_space:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/InnerProductSpace/L2Space.lean
+  mathlib4_pr: 4555
   ported: false
+  source:
+    commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
+    repo: leanprover-community/mathlib
 analysis.inner_product_space.lax_milgram:
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/LaxMilgram.lean
   mathlib4_pr: 4415
