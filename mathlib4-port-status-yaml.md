@@ -13823,14 +13823,9 @@ measure_theory.function.l1_space:
 measure_theory.function.l2_space:
   ported: false
 measure_theory.function.locally_integrable:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Function/LocallyIntegrable.lean
   mathlib4_pr: 4524
-  ported: false
+  ported: true
   source:
     commit: 08a4542bec7242a5c60f179e4e49de8c0d677b1b
     repo: leanprover-community/mathlib
@@ -14515,7 +14510,7 @@ number_theory.liouville.basic:
   comment:
     message: please wait for mathlib3#19126
   ported: false
-number_theory.liouville.liouville_constant:
+number_theory.liouville.liouville_number:
   ported: false
 number_theory.liouville.liouville_with:
   ported: false
