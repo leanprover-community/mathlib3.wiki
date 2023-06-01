@@ -4515,10 +4515,10 @@ analysis.normed_space.linear_isometry:
     repo: leanprover-community/mathlib
 analysis.normed_space.lp_equiv:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/LpEquiv.lean
   mathlib4_pr: 4554
   ported: false
