@@ -1606,8 +1606,8 @@ algebra.lie.subalgebra:
     repo: leanprover-community/mathlib
 algebra.lie.submodule:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Lie/Submodule.lean
@@ -3181,8 +3181,8 @@ analysis.analytic.linear:
     repo: leanprover-community/mathlib
 analysis.analytic.radius_liminf:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Analytic/RadiusLiminf.lean
@@ -3537,7 +3537,17 @@ analysis.calculus.fderiv.star:
     commit: ad84a13c884fd19e286fb7abb36f4b9ba7e2f615
     repo: leanprover-community/mathlib
 analysis.calculus.fderiv_analytic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Calculus/FDerivAnalytic.lean
+  mathlib4_pr: 4568
   ported: false
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 analysis.calculus.fderiv_measurable:
   mathlib4_file: Mathlib/Analysis/Calculus/FDerivMeasurable.lean
   mathlib4_pr: 4468
@@ -3569,8 +3579,8 @@ analysis.calculus.lagrange_multipliers:
   ported: false
 analysis.calculus.lhopital:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Calculus/LHopital.lean
