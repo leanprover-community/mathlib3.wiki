@@ -3154,10 +3154,10 @@ analysis.ODE.picard_lindelof:
   ported: false
 analysis.analytic.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Analytic/Basic.lean
   mathlib4_pr: 4275
   ported: false
@@ -4025,10 +4025,10 @@ analysis.inner_product_space.lax_milgram:
     repo: leanprover-community/mathlib
 analysis.inner_product_space.orientation:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/Orientation.lean
   mathlib4_pr: 4503
   ported: false
@@ -4514,17 +4514,7 @@ analysis.normed_space.linear_isometry:
     commit: 4601791ea62fea875b488dafc4e6dede19e8363f
     repo: leanprover-community/mathlib
 analysis.normed_space.lp_equiv:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Analysis/NormedSpace/LpEquiv.lean
-  mathlib4_pr: 4554
   ported: false
-  source:
-    commit: 6afc9b06856ad973f6a2619e3e8a0a8d537a58f2
-    repo: leanprover-community/mathlib
 analysis.normed_space.lp_space:
   mathlib4_file: Mathlib/Analysis/NormedSpace/LpSpace.lean
   mathlib4_pr: 4465
