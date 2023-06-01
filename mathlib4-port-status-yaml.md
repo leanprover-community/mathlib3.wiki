@@ -9385,6 +9385,15 @@ data.matrix.notation:
     message: Needs the ToLevel construction in mathlib4#3215
   mathlib4_file: Mathlib/Data/Matrix/Notation.lean
   mathlib4_pr: 3427
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 4549
   ported: true
   source:
     commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
@@ -12954,6 +12963,15 @@ linear_algebra.matrix.absolute_value:
 linear_algebra.matrix.adjugate:
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Adjugate.lean
   mathlib4_pr: 3554
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 4549
   ported: true
   source:
     commit: 0e2aab2b0d521f060f62a14d2cf2e2c54e8491d6
