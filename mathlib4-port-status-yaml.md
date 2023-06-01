@@ -3545,10 +3545,10 @@ analysis.calculus.inverse:
   ported: false
 analysis.calculus.iterated_deriv:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Calculus/IteratedDeriv.lean
   mathlib4_pr: 4545
   ported: false
@@ -14141,10 +14141,10 @@ measure_theory.measure.haar.normed_space:
   ported: false
 measure_theory.measure.haar.of_basis:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Measure/Haar/OfBasis.lean
   mathlib4_pr: 4523
   ported: false
@@ -18181,10 +18181,10 @@ topology.metric_space.isometry:
     repo: leanprover-community/mathlib
 topology.metric_space.kuratowski:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/MetricSpace/Kuratowski.lean
   mathlib4_pr: 4544
   ported: false
