@@ -4019,8 +4019,6 @@ analysis.inner_product_space.orientation:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/Orientation.lean
   mathlib4_pr: 4503
   ported: false
@@ -4042,14 +4040,9 @@ analysis.inner_product_space.pi_L2:
     commit: 13bce9a6b6c44f6b4c91ac1c1d2a816e2533d395
     repo: leanprover-community/mathlib
 analysis.inner_product_space.positive:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/Positive.lean
   mathlib4_pr: 4553
-  ported: false
+  ported: true
   source:
     commit: caa58cbf5bfb7f81ccbaca4e8b8ac4bc2b39cc1c
     repo: leanprover-community/mathlib
