@@ -9089,17 +9089,7 @@ data.json:
   comment:
     message: is ported to `Mathlib.Lean.Json`
     should_port: false
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Lean/Json.lean
-  mathlib4_pr: 4538
   ported: false
-  source:
-    commit: b93a64dac6f7e8f10164b867ac329dda0747e075
-    repo: leanprover-community/mathlib
 data.lazy_list:
   mathlib4_file: Mathlib/Data/LazyList.lean
   mathlib4_pr: 686
