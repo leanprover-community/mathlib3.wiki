@@ -1106,7 +1106,7 @@ category_theory.monoidal.of_chosen_finite_products.symmetric: 'No'
 category_theory.monoidal.of_has_finite_products: 'No'
 category_theory.monoidal.opposite: 'No'
 category_theory.monoidal.preadditive: Yes mathlib4#3033 986c4d5761f938b2e1c43c01f001b6d9d88c2055
-category_theory.monoidal.rigid.basic: 'No'
+category_theory.monoidal.rigid.basic: No mathlib4#4563 3d7987cda72abc473c7cdbbb075170e9ac620042
 category_theory.monoidal.rigid.functor_category: 'No'
 category_theory.monoidal.rigid.of_equivalence: 'No'
 category_theory.monoidal.skeleton: 'No'
