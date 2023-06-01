@@ -13678,17 +13678,7 @@ measure_theory.constructions.borel_space.metrizable:
     commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
     repo: leanprover-community/mathlib
 measure_theory.constructions.pi:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/MeasureTheory/Constructions/Pi.lean
-  mathlib4_pr: 4501
   ported: false
-  source:
-    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
-    repo: leanprover-community/mathlib
 measure_theory.constructions.polish:
   mathlib4_file: Mathlib/MeasureTheory/Constructions/Polish.lean
   mathlib4_pr: 4064
