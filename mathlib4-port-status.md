@@ -3002,7 +3002,7 @@ topology.metric_space.holder: Yes mathlib4#4381 0b9eaaa7686280fad8cce467f5c3c57e
 topology.metric_space.infsep: Yes mathlib4#2613 5316314b553dcf8c6716541851517c1a9715e22b
 topology.metric_space.isometric_smul: Yes mathlib4#2675 bc91ed7093bf098d253401e69df601fc33dde156
 topology.metric_space.isometry: Yes mathlib4#2651 b1859b6d4636fdbb78c5d5cefd24530653cfd3eb
-topology.metric_space.kuratowski: 'No'
+topology.metric_space.kuratowski: No mathlib4#4544 95d4f6586d313c8c28e00f36621d2a6a66893aa6
 topology.metric_space.lipschitz: Yes mathlib4#2634 f2ce6086713c78a7f880485f7917ea547a215982
 topology.metric_space.metric_separated: Yes mathlib4#2608 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
 topology.metric_space.metrizable: Yes mathlib4#4181 f2ce6086713c78a7f880485f7917ea547a215982

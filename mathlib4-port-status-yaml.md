@@ -18146,7 +18146,19 @@ topology.metric_space.isometry:
     commit: b1859b6d4636fdbb78c5d5cefd24530653cfd3eb
     repo: leanprover-community/mathlib
 topology.metric_space.kuratowski:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Topology/MetricSpace/Kuratowski.lean
+  mathlib4_pr: 4544
   ported: false
+  source:
+    commit: 95d4f6586d313c8c28e00f36621d2a6a66893aa6
+    repo: leanprover-community/mathlib
 topology.metric_space.lipschitz:
   mathlib4_file: Mathlib/Topology/MetricSpace/Lipschitz.lean
   mathlib4_pr: 2634
