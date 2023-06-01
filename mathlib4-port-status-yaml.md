@@ -3166,7 +3166,19 @@ analysis.analytic.inverse:
 analysis.analytic.isolated_zeros:
   ported: false
 analysis.analytic.linear:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/Analytic/Linear.lean
+  mathlib4_pr: 4566
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.analytic.radius_liminf:
   labels:
   - color: e899cd
@@ -4022,10 +4034,10 @@ analysis.inner_product_space.gram_schmidt_ortho:
     repo: leanprover-community/mathlib
 analysis.inner_product_space.l2_space:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/l2Space.lean
   mathlib4_pr: 4555
   ported: false
@@ -12705,8 +12717,8 @@ linear_algebra.alternating:
   mathlib4_pr: 3337
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4510
@@ -12821,8 +12833,8 @@ linear_algebra.determinant:
   mathlib4_pr: 3694
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4510
@@ -13302,8 +13314,8 @@ linear_algebra.orientation:
   mathlib4_pr: 3777
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4510

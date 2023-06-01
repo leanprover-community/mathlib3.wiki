@@ -537,7 +537,7 @@ analysis.analytic.basic: Yes mathlib4#4275 32253a1a1071173b33dc7d6a218cf722c6feb
 analysis.analytic.composition: 'No'
 analysis.analytic.inverse: 'No'
 analysis.analytic.isolated_zeros: 'No'
-analysis.analytic.linear: 'No'
+analysis.analytic.linear: No mathlib4#4566 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.analytic.radius_liminf: No mathlib4#4559 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 analysis.analytic.uniqueness: 'No'
 analysis.asymptotics.asymptotic_equivalent: Yes mathlib4#3417 f2ce6086713c78a7f880485f7917ea547a215982
