@@ -3975,14 +3975,9 @@ analysis.hofer:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.inner_product_space.adjoint:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/Adjoint.lean
   mathlib4_pr: 4476
-  ported: false
+  ported: true
   source:
     commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
     repo: leanprover-community/mathlib
@@ -5391,10 +5386,12 @@ category_theory.core:
     repo: leanprover-community/mathlib
 category_theory.differential_object:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/CategoryTheory/DifferentialObject.lean
   mathlib4_pr: 4020
   ported: false
@@ -10158,8 +10155,6 @@ data.ordmap.ordset:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Data/Ordmap/Ordset.lean
   mathlib4_pr: 4541
   ported: false
