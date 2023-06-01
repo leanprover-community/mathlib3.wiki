@@ -2919,23 +2919,13 @@ algebraic_geometry.sheafed_space:
     commit: f384f5d1a4e39f36817b8d22afff7b52af8121d1
     repo: leanprover-community/mathlib
 algebraic_geometry.stalks:
+  ported: false
+algebraic_geometry.structure_sheaf:
   labels:
   - color: 006B75
     name: mathlib-port
   - color: 06e039
     name: ready-to-merge
-  mathlib4_file: Mathlib/AlgebraicGeometry/Stalks.lean
-  mathlib4_pr: 4498
-  ported: false
-  source:
-    commit: d39590fc8728fbf6743249802486f8c91ffe07bc
-    repo: leanprover-community/mathlib
-algebraic_geometry.structure_sheaf:
-  labels:
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicGeometry/StructureSheaf.lean
   mathlib4_pr: 4522
   ported: false
@@ -13825,10 +13815,10 @@ measure_theory.function.continuous_map_dense:
   ported: false
 measure_theory.function.convergence_in_measure:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Function/ConvergenceInMeasure.lean
   mathlib4_pr: 4484
   ported: false
@@ -15930,10 +15920,10 @@ ring_theory.euclidean_domain:
     repo: leanprover-community/mathlib
 ring_theory.filtration:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Filtration.lean
   mathlib4_pr: 4488
   ported: false
@@ -17828,7 +17818,7 @@ topology.homotopy.H_spaces:
   mathlib4_pr: 4334
   ported: false
   source:
-    commit: 8d33f09cd7089ecf074b4791907588245aec5d1b
+    commit: 729d23f9e1640e1687141be89b106d3c8f9d10c0
     repo: leanprover-community/mathlib
 topology.homotopy.basic:
   mathlib4_file: Mathlib/Topology/Homotopy/Basic.lean

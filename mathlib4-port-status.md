@@ -496,7 +496,7 @@ algebraic_geometry.properties: 'No'
 algebraic_geometry.pullbacks: 'No'
 algebraic_geometry.ringed_space: No mathlib4#4499 d39590fc8728fbf6743249802486f8c91ffe07bc
 algebraic_geometry.sheafed_space: Yes mathlib4#4405 f384f5d1a4e39f36817b8d22afff7b52af8121d1
-algebraic_geometry.stalks: No mathlib4#4498 d39590fc8728fbf6743249802486f8c91ffe07bc
+algebraic_geometry.stalks: 'No'
 algebraic_geometry.structure_sheaf: No mathlib4#4522 d39590fc8728fbf6743249802486f8c91ffe07bc
 algebraic_topology.Moore_complex: Yes mathlib4#3467 0bd2ea37bcba5769e14866170f251c9bc64e35d7
 algebraic_topology.alternating_face_map_complex: Yes mathlib4#3519 88bca0ce5d22ebfd9e73e682e51d60ea13b48347
@@ -2946,7 +2946,7 @@ topology.filter: Yes mathlib4#2117 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.gluing: No mathlib4#3987 178a32653e369dce2da68dc6b2694e385d484ef1
 topology.hom.open: Yes mathlib4#2172 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 topology.homeomorph: Yes mathlib4#2004 3b267e70a936eebb21ab546f49a8df34dd300b25
-topology.homotopy.H_spaces: No mathlib4#4334 8d33f09cd7089ecf074b4791907588245aec5d1b
+topology.homotopy.H_spaces: No mathlib4#4334 729d23f9e1640e1687141be89b106d3c8f9d10c0
 topology.homotopy.basic: Yes mathlib4#2825 11c53f174270aa43140c0b26dabce5fc4a253e80
 topology.homotopy.contractible: Yes mathlib4#3960 16728b3064a1751103e1dc2815ed8d00560e0d87
 topology.homotopy.equiv: Yes mathlib4#2919 3d7987cda72abc473c7cdbbb075170e9ac620042
