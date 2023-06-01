@@ -3308,6 +3308,9 @@ analysis.calculus.conformal.normed_space:
     commit: e3fb84046afd187b710170887195d50bada934ee
     repo: leanprover-community/mathlib
 analysis.calculus.cont_diff:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   mathlib4_file: Mathlib/Analysis/Calculus/ContDiff.lean
   mathlib4_pr: 4532
   ported: false
@@ -3315,6 +3318,9 @@ analysis.calculus.cont_diff:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
 analysis.calculus.cont_diff_def:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   mathlib4_file: Mathlib/Analysis/Calculus/ContDiffDef.lean
   mathlib4_pr: 4532
   ported: false
@@ -3550,6 +3556,9 @@ analysis.calculus.local_extr:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
 analysis.calculus.mean_value:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   mathlib4_file: Mathlib/Analysis/Calculus/MeanValue.lean
   mathlib4_pr: 4532
   ported: false
@@ -8991,8 +9000,6 @@ data.json:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Lean/Json.lean
   mathlib4_pr: 4538
   ported: false
