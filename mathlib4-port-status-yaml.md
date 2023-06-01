@@ -13673,10 +13673,10 @@ measure_theory.constructions.borel_space.metrizable:
     repo: leanprover-community/mathlib
 measure_theory.constructions.pi:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Constructions/Pi.lean
   mathlib4_pr: 4501
   ported: false
@@ -14517,6 +14517,8 @@ number_theory.legendre_symbol.zmod_char:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 number_theory.liouville.basic:
+  comment:
+    message: please wait for mathlib3#19126
   ported: false
 number_theory.liouville.liouville_constant:
   ported: false
