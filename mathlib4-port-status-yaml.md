@@ -3544,7 +3544,19 @@ analysis.calculus.implicit:
 analysis.calculus.inverse:
   ported: false
 analysis.calculus.iterated_deriv:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/Calculus/IteratedDeriv.lean
+  mathlib4_pr: 4545
   ported: false
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 analysis.calculus.lagrange_multipliers:
   ported: false
 analysis.calculus.lhopital:
@@ -18155,8 +18167,6 @@ topology.metric_space.kuratowski:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/MetricSpace/Kuratowski.lean
   mathlib4_pr: 4544
   ported: false

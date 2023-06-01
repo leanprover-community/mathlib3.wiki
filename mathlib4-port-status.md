@@ -600,7 +600,7 @@ analysis.calculus.fderiv_symmetric: 'No'
 analysis.calculus.formal_multilinear_series: Yes mathlib4#4114 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.calculus.implicit: 'No'
 analysis.calculus.inverse: 'No'
-analysis.calculus.iterated_deriv: 'No'
+analysis.calculus.iterated_deriv: No mathlib4#4545 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.lagrange_multipliers: 'No'
 analysis.calculus.lhopital: 'No'
 analysis.calculus.local_extr: Yes mathlib4#4247 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
