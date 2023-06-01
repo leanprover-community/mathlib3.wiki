@@ -8990,7 +8990,7 @@ data.json:
     name: mathlib-port
   - color: E96E5B
     name: awaiting-CI
-  mathlib4_file: Mathlib/Data/Json.lean
+  mathlib4_file: Mathlib/Lean/Json.lean
   mathlib4_pr: 4538
   ported: false
   source:
