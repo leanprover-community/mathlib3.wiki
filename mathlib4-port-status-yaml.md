@@ -4510,10 +4510,10 @@ analysis.normed_space.lp_equiv:
   ported: false
 analysis.normed_space.lp_space:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/LpSpace.lean
   mathlib4_pr: 4465
   ported: false
@@ -14129,6 +14129,8 @@ measure_theory.measure.haar.normed_space:
   ported: false
 measure_theory.measure.haar.of_basis:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Measure/Haar/OfBasis.lean
