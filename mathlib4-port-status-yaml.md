@@ -3181,8 +3181,8 @@ analysis.analytic.linear:
     repo: leanprover-community/mathlib
 analysis.analytic.radius_liminf:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Analytic/RadiusLiminf.lean
@@ -3454,10 +3454,10 @@ analysis.calculus.dslope:
     repo: leanprover-community/mathlib
 analysis.calculus.extend_deriv:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Calculus/ExtendDeriv.lean
   mathlib4_pr: 4562
   ported: false
@@ -4477,7 +4477,17 @@ analysis.normed_space.enorm:
     commit: 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
     repo: leanprover-community/mathlib
 analysis.normed_space.exponential:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/NormedSpace/Exponential.lean
+  mathlib4_pr: 4567
   ported: false
+  source:
+    commit: 62748956a1ece9b26b33243e2e3a2852176666f5
+    repo: leanprover-community/mathlib
 analysis.normed_space.extend:
   mathlib4_file: Mathlib/Analysis/NormedSpace/Extend.lean
   mathlib4_pr: 4069
@@ -5425,8 +5435,8 @@ category_theory.core:
     repo: leanprover-community/mathlib
 category_theory.differential_object:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/DifferentialObject.lean
