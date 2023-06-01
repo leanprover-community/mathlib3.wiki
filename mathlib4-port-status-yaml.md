@@ -4512,8 +4512,8 @@ analysis.normed_space.linear_isometry:
     repo: leanprover-community/mathlib
 analysis.normed_space.lp_equiv:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/NormedSpace/LpEquiv.lean
@@ -15724,10 +15724,10 @@ probability.probability_mass_function.monad:
     repo: leanprover-community/mathlib
 probability.probability_mass_function.uniform:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Probability/ProbabilityMassFunction/Uniform.lean
   mathlib4_pr: 4463
   ported: false
