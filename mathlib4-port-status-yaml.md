@@ -4645,10 +4645,6 @@ analysis.quaternion:
     commit: 07992a1d1f7a4176c6d3f160209608be4e198566
     repo: leanprover-community/mathlib
 analysis.schwartz_space:
-  comment:
-    message: 'Please wait for mathlib3#18649
-
-      '
   ported: false
 analysis.seminorm:
   mathlib4_file: Mathlib/Analysis/Seminorm.lean
@@ -7396,6 +7392,13 @@ combinatorics.set_family.compression.down:
 combinatorics.set_family.compression.uv:
   mathlib4_file: Mathlib/Combinatorics/SetFamily/Compression/UV.lean
   mathlib4_pr: 1600
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4546
   ported: true
   source:
     commit: 9003f28797c0664a49e4179487267c494477d853
