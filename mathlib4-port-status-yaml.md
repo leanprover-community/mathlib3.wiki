@@ -3306,6 +3306,8 @@ analysis.calculus.cont_diff:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   mathlib4_file: Mathlib/Analysis/Calculus/ContDiff.lean
   mathlib4_pr: 4532
   ported: false
@@ -13328,8 +13330,8 @@ linear_algebra.projective_space.subspace:
     repo: leanprover-community/mathlib
 linear_algebra.quadratic_form.basic:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   - color: E96E5B
@@ -18795,6 +18797,8 @@ topology.vector_bundle.hom:
 
       '
   labels:
+  - color: 006B75
+    name: mathlib-port
   - color: E96E5B
     name: awaiting-CI
   mathlib4_file: Mathlib/Topology/VectorBundle/Hom.lean
