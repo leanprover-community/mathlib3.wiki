@@ -3306,8 +3306,6 @@ analysis.calculus.cont_diff:
   labels:
   - color: e899cd
     name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   mathlib4_file: Mathlib/Analysis/Calculus/ContDiff.lean
   mathlib4_pr: 4532
   ported: false
@@ -3547,8 +3545,6 @@ analysis.calculus.lagrange_multipliers:
   ported: false
 analysis.calculus.lhopital:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -3567,16 +3563,9 @@ analysis.calculus.local_extr:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
 analysis.calculus.mean_value:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Calculus/MeanValue.lean
-  mathlib4_pr: 4556
-  ported: false
+  mathlib4_pr: 4249
+  ported: true
   source:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib

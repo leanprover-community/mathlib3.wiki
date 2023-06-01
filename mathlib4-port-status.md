@@ -604,7 +604,7 @@ analysis.calculus.iterated_deriv: Yes mathlib4#4545 3bce8d800a6f2b8f63fe1e588fd7
 analysis.calculus.lagrange_multipliers: 'No'
 analysis.calculus.lhopital: No mathlib4#4556 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.local_extr: Yes mathlib4#4247 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
-analysis.calculus.mean_value: No mathlib4#4556 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+analysis.calculus.mean_value: Yes mathlib4#4249 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.monotone: 'No'
 analysis.calculus.parametric_integral: 'No'
 analysis.calculus.parametric_interval_integral: 'No'
