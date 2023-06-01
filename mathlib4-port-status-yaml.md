@@ -9041,10 +9041,10 @@ data.json:
     message: is ported to `Mathlib.Lean.Json`
     should_port: false
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Lean/Json.lean
   mathlib4_pr: 4538
   ported: false
