@@ -3313,6 +3313,8 @@ analysis.calculus.cont_diff:
     name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/ContDiff.lean
   mathlib4_pr: 4532
   ported: false
@@ -3560,6 +3562,8 @@ analysis.calculus.mean_value:
     name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/MeanValue.lean
   mathlib4_pr: 4532
   ported: false
