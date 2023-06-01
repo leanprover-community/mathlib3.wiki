@@ -3168,7 +3168,17 @@ analysis.analytic.isolated_zeros:
 analysis.analytic.linear:
   ported: false
 analysis.analytic.radius_liminf:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Analytic/RadiusLiminf.lean
+  mathlib4_pr: 4559
   ported: false
+  source:
+    commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
+    repo: leanprover-community/mathlib
 analysis.analytic.uniqueness:
   ported: false
 analysis.asymptotics.asymptotic_equivalent:
