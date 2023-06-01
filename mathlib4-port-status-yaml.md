@@ -4337,6 +4337,15 @@ analysis.normed_space.M_structure:
 analysis.normed_space.add_torsor:
   mathlib4_file: Mathlib/Analysis/NormedSpace/AddTorsor.lean
   mathlib4_pr: 3477
+  mathlib4_sync_prs:
+  - labels:
+    - color: f9d0c4
+      name: awaiting-author
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 4550
   ported: true
   source:
     commit: 78261225eb5cedc61c5c74ecb44e5b385d13b733
