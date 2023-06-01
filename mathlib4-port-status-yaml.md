@@ -17559,6 +17559,9 @@ topology.category.TopCommRing:
     commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
     repo: leanprover-community/mathlib
 topology.category.UniformSpace:
+  labels:
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/Category/UniformSpace.lean
   mathlib4_pr: 4531
   ported: false
@@ -18731,6 +18734,9 @@ topology.vector_bundle.hom:
     message: 'mathlib#19107 should be forward-ported before this is ported
 
       '
+  labels:
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/VectorBundle/Hom.lean
   mathlib4_pr: 4514
   ported: false
