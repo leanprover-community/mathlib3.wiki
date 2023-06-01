@@ -4026,8 +4026,8 @@ analysis.inner_product_space.lax_milgram:
     repo: leanprover-community/mathlib
 analysis.inner_product_space.orientation:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/Orientation.lean
@@ -15725,8 +15725,6 @@ probability.probability_mass_function.uniform:
   labels:
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Probability/ProbabilityMassFunction/Uniform.lean
   mathlib4_pr: 4463
   ported: false
