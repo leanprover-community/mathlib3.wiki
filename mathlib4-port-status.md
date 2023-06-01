@@ -582,7 +582,7 @@ analysis.calculus.deriv.support: Yes mathlib4#4442 3bce8d800a6f2b8f63fe1e588fd76
 analysis.calculus.deriv.zpow: Yes mathlib4#4447 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.diff_cont_on_cl: Yes mathlib4#4492 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.dslope: Yes mathlib4#4491 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
-analysis.calculus.extend_deriv: 'No'
+analysis.calculus.extend_deriv: No mathlib4#4562 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.calculus.fderiv.add: Yes mathlib4#4211 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.basic: Yes mathlib4#4132 3a69562db5a458db8322b190ec8d9a8bbd8a5b14
   Please do not port without pinging @urkud

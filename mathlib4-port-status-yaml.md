@@ -3441,7 +3441,17 @@ analysis.calculus.dslope:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
 analysis.calculus.extend_deriv:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Calculus/ExtendDeriv.lean
+  mathlib4_pr: 4562
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.calculus.fderiv.add:
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Add.lean
   mathlib4_pr: 4211
