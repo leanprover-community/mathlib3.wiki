@@ -2232,7 +2232,7 @@ measure_theory.function.conditional_expectation.basic: 'No'
 measure_theory.function.conditional_expectation.indicator: 'No'
 measure_theory.function.conditional_expectation.real: 'No'
 measure_theory.function.continuous_map_dense: 'No'
-measure_theory.function.convergence_in_measure: 'No'
+measure_theory.function.convergence_in_measure: Yes mathlib4#4484 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 measure_theory.function.egorov: Yes mathlib4#4333 f2ce6086713c78a7f880485f7917ea547a215982
 measure_theory.function.ess_sup: Yes mathlib4#4098 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.function.floor: Yes mathlib4#4166 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
@@ -2307,7 +2307,7 @@ measure_theory.measure.haar.quotient: 'No'
 measure_theory.measure.hausdorff: 'No Please wait for mathlib3#18981
 
   '
-measure_theory.measure.lebesgue.basic: 'No'
+measure_theory.measure.lebesgue.basic: No mathlib4#4552 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.measure.lebesgue.complex: 'No'
 measure_theory.measure.lebesgue.eq_haar: 'No'
 measure_theory.measure.lebesgue.integral: 'No'
@@ -2638,7 +2638,7 @@ ring_theory.discriminant: 'No'
 ring_theory.eisenstein_criterion: Yes mathlib4#3283 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 ring_theory.etale: 'No'
 ring_theory.euclidean_domain: Yes mathlib4#3017 70fd9563a21e7b963887c9360bd29b2393e6225a
-ring_theory.filtration: 'No'
+ring_theory.filtration: Yes mathlib4#4488 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.finite_presentation: Yes mathlib4#3316 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 ring_theory.finite_type: Yes mathlib4#3241 bb168510ef455e9280a152e7f31673cabd3d7496
 ring_theory.finiteness: Yes mathlib4#2811 c813ed7de0f5115f956239124e9b30f3a621966f

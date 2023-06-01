@@ -13821,7 +13821,12 @@ measure_theory.function.conditional_expectation.real:
 measure_theory.function.continuous_map_dense:
   ported: false
 measure_theory.function.convergence_in_measure:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Function/ConvergenceInMeasure.lean
+  mathlib4_pr: 4484
+  ported: true
+  source:
+    commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
+    repo: leanprover-community/mathlib
 measure_theory.function.egorov:
   mathlib4_file: Mathlib/MeasureTheory/Function/Egorov.lean
   mathlib4_pr: 4333
@@ -14164,7 +14169,17 @@ measure_theory.measure.hausdorff:
       '
   ported: false
 measure_theory.measure.lebesgue.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/MeasureTheory/Measure/Lebesgue/Basic.lean
+  mathlib4_pr: 4552
   ported: false
+  source:
+    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    repo: leanprover-community/mathlib
 measure_theory.measure.lebesgue.complex:
   ported: false
 measure_theory.measure.lebesgue.eq_haar:
@@ -15916,7 +15931,12 @@ ring_theory.euclidean_domain:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 ring_theory.filtration:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Filtration.lean
+  mathlib4_pr: 4488
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 ring_theory.finite_presentation:
   mathlib4_file: Mathlib/RingTheory/FinitePresentation.lean
   mathlib4_pr: 3316
@@ -17379,10 +17399,12 @@ topology.algebra.valuation:
     repo: leanprover-community/mathlib
 topology.algebra.valued_field:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/Algebra/ValuedField.lean
   mathlib4_pr: 3511
   ported: false
