@@ -8983,7 +8983,17 @@ data.is_R_or_C.lemmas:
     commit: 468b141b14016d54b479eb7a0fff1e360b7e3cf6
     repo: leanprover-community/mathlib
 data.json:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Json.lean
+  mathlib4_pr: 4538
   ported: false
+  source:
+    commit: b93a64dac6f7e8f10164b867ac329dda0747e075
+    repo: leanprover-community/mathlib
 data.lazy_list:
   mathlib4_file: Mathlib/Data/LazyList.lean
   mathlib4_pr: 686
