@@ -4343,8 +4343,6 @@ analysis.normed_space.add_torsor:
       name: awaiting-author
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 4550
   ported: true
   source:
