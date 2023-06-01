@@ -15855,8 +15855,8 @@ ring_theory.euclidean_domain:
     repo: leanprover-community/mathlib
 ring_theory.filtration:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Filtration.lean
