@@ -6478,7 +6478,19 @@ category_theory.monoidal.Mod_:
 category_theory.monoidal.Mon_:
   ported: false
 category_theory.monoidal.braided:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Braided.lean
+  mathlib4_pr: 4560
   ported: false
+  source:
+    commit: 2efd2423f8d25fa57cf7a179f5d8652ab4d0df44
+    repo: leanprover-community/mathlib
 category_theory.monoidal.category:
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Category.lean
   mathlib4_pr: 2318

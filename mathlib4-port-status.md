@@ -1083,7 +1083,7 @@ category_theory.monoidal.CommMon_: 'No'
 category_theory.monoidal.End: Yes mathlib4#2759 85075bccb68ab7fa49fb05db816233fb790e4fe9
 category_theory.monoidal.Mod_: 'No'
 category_theory.monoidal.Mon_: 'No'
-category_theory.monoidal.braided: 'No'
+category_theory.monoidal.braided: No mathlib4#4560 2efd2423f8d25fa57cf7a179f5d8652ab4d0df44
 category_theory.monoidal.category: Yes mathlib4#2318 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.monoidal.center: 'No'
 category_theory.monoidal.coherence: 'No'
