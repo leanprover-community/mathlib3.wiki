@@ -2932,6 +2932,8 @@ algebraic_geometry.stalks:
     repo: leanprover-community/mathlib
 algebraic_geometry.structure_sheaf:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicGeometry/StructureSheaf.lean
