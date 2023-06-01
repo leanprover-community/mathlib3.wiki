@@ -2919,7 +2919,12 @@ algebraic_geometry.sheafed_space:
     commit: f384f5d1a4e39f36817b8d22afff7b52af8121d1
     repo: leanprover-community/mathlib
 algebraic_geometry.stalks:
-  ported: false
+  mathlib4_file: Mathlib/AlgebraicGeometry/Stalks.lean
+  mathlib4_pr: 4498
+  ported: true
+  source:
+    commit: d39590fc8728fbf6743249802486f8c91ffe07bc
+    repo: leanprover-community/mathlib
 algebraic_geometry.structure_sheaf:
   labels:
   - color: 006B75
@@ -3971,10 +3976,10 @@ analysis.hofer:
     repo: leanprover-community/mathlib
 analysis.inner_product_space.adjoint:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/Adjoint.lean
   mathlib4_pr: 4476
   ported: false
