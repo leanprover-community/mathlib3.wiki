@@ -3153,14 +3153,9 @@ analysis.ODE.gronwall:
 analysis.ODE.picard_lindelof:
   ported: false
 analysis.analytic.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Analytic/Basic.lean
   mathlib4_pr: 4275
-  ported: false
+  ported: true
   source:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
     repo: leanprover-community/mathlib
@@ -3548,8 +3543,6 @@ analysis.calculus.lhopital:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/Calculus/LHopital.lean
   mathlib4_pr: 4556
   ported: false
@@ -3571,8 +3564,6 @@ analysis.calculus.mean_value:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/Calculus/MeanValue.lean
   mathlib4_pr: 4556
   ported: false

@@ -533,7 +533,7 @@ algebraic_topology.split_simplicial_object: Yes mathlib4#3432 dd1f8496baa505636a
 algebraic_topology.topological_simplex: Yes mathlib4#3437 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
 analysis.ODE.gronwall: 'No'
 analysis.ODE.picard_lindelof: 'No'
-analysis.analytic.basic: No mathlib4#4275 32253a1a1071173b33dc7d6a218cf722c6feb514
+analysis.analytic.basic: Yes mathlib4#4275 32253a1a1071173b33dc7d6a218cf722c6feb514
 analysis.analytic.composition: 'No'
 analysis.analytic.inverse: 'No'
 analysis.analytic.isolated_zeros: 'No'
