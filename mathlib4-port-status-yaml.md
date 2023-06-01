@@ -15725,12 +15725,10 @@ probability.probability_mass_function.monad:
     repo: leanprover-community/mathlib
 probability.probability_mass_function.uniform:
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Probability/ProbabilityMassFunction/Uniform.lean
   mathlib4_pr: 4463
   ported: false
