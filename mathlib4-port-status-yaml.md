@@ -2926,16 +2926,9 @@ algebraic_geometry.stalks:
     commit: d39590fc8728fbf6743249802486f8c91ffe07bc
     repo: leanprover-community/mathlib
 algebraic_geometry.structure_sheaf:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicGeometry/StructureSheaf.lean
   mathlib4_pr: 4522
-  ported: false
+  ported: true
   source:
     commit: d39590fc8728fbf6743249802486f8c91ffe07bc
     repo: leanprover-community/mathlib
@@ -3310,8 +3303,6 @@ analysis.calculus.cont_diff:
     name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/ContDiff.lean
   mathlib4_pr: 4532
   ported: false
@@ -3564,8 +3555,6 @@ analysis.calculus.mean_value:
     name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/MeanValue.lean
   mathlib4_pr: 4532
   ported: false
@@ -4520,7 +4509,17 @@ analysis.normed_space.linear_isometry:
     commit: 4601791ea62fea875b488dafc4e6dede19e8363f
     repo: leanprover-community/mathlib
 analysis.normed_space.lp_equiv:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/NormedSpace/LpEquiv.lean
+  mathlib4_pr: 4554
   ported: false
+  source:
+    commit: 6afc9b06856ad973f6a2619e3e8a0a8d537a58f2
+    repo: leanprover-community/mathlib
 analysis.normed_space.lp_space:
   mathlib4_file: Mathlib/Analysis/NormedSpace/LpSpace.lean
   mathlib4_pr: 4465
@@ -15723,6 +15722,8 @@ probability.probability_mass_function.monad:
     repo: leanprover-community/mathlib
 probability.probability_mass_function.uniform:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Probability/ProbabilityMassFunction/Uniform.lean

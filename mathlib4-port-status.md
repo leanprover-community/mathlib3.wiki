@@ -497,7 +497,7 @@ algebraic_geometry.pullbacks: 'No'
 algebraic_geometry.ringed_space: No mathlib4#4499 d39590fc8728fbf6743249802486f8c91ffe07bc
 algebraic_geometry.sheafed_space: Yes mathlib4#4405 f384f5d1a4e39f36817b8d22afff7b52af8121d1
 algebraic_geometry.stalks: Yes mathlib4#4498 d39590fc8728fbf6743249802486f8c91ffe07bc
-algebraic_geometry.structure_sheaf: No mathlib4#4522 d39590fc8728fbf6743249802486f8c91ffe07bc
+algebraic_geometry.structure_sheaf: Yes mathlib4#4522 d39590fc8728fbf6743249802486f8c91ffe07bc
 algebraic_topology.Moore_complex: Yes mathlib4#3467 0bd2ea37bcba5769e14866170f251c9bc64e35d7
 algebraic_topology.alternating_face_map_complex: Yes mathlib4#3519 88bca0ce5d22ebfd9e73e682e51d60ea13b48347
 algebraic_topology.cech_nerve: Yes mathlib4#3500 618ea3d5c99240cd7000d8376924906a148bf9ff
@@ -764,7 +764,7 @@ analysis.normed_space.indicator_function: Yes mathlib4#2774 17ef379e997badd73e5e
 analysis.normed_space.int: Yes mathlib4#2848 5cc2dfdd3e92f340411acea4427d701dc7ed26f8
 analysis.normed_space.is_R_or_C: Yes mathlib4#4055 3f655f5297b030a87d641ad4e825af8d9679eb0b
 analysis.normed_space.linear_isometry: Yes mathlib4#3289 4601791ea62fea875b488dafc4e6dede19e8363f
-analysis.normed_space.lp_equiv: 'No'
+analysis.normed_space.lp_equiv: No mathlib4#4554 6afc9b06856ad973f6a2619e3e8a0a8d537a58f2
 analysis.normed_space.lp_space: Yes mathlib4#4465 de83b43717abe353f425855fcf0cedf9ea0fe8a4
 analysis.normed_space.matrix_exponential: 'No'
 analysis.normed_space.mazur_ulam: Yes mathlib4#4145 78261225eb5cedc61c5c74ecb44e5b385d13b733
