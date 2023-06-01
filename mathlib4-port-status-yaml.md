@@ -3541,7 +3541,21 @@ analysis.calculus.iterated_deriv:
 analysis.calculus.lagrange_multipliers:
   ported: false
 analysis.calculus.lhopital:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/Calculus/LHopital.lean
+  mathlib4_pr: 4556
   ported: false
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 analysis.calculus.local_extr:
   mathlib4_file: Mathlib/Analysis/Calculus/LocalExtr.lean
   mathlib4_pr: 4247
@@ -3551,12 +3565,16 @@ analysis.calculus.local_extr:
     repo: leanprover-community/mathlib
 analysis.calculus.mean_value:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/Calculus/MeanValue.lean
-  mathlib4_pr: 4532
+  mathlib4_pr: 4556
   ported: false
   source:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
@@ -4514,10 +4532,15 @@ analysis.normed_space.linear_isometry:
     commit: 4601791ea62fea875b488dafc4e6dede19e8363f
     repo: leanprover-community/mathlib
 analysis.normed_space.lp_equiv:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/LpEquiv.lean
+  mathlib4_pr: 4554
+  ported: true
+  source:
+    commit: 6afc9b06856ad973f6a2619e3e8a0a8d537a58f2
+    repo: leanprover-community/mathlib
 analysis.normed_space.lp_space:
-  mathlib4_file: Mathlib/Analysis/NormedSpace/LpSpace.lean
-  mathlib4_pr: 4465
+  mathlib4_file: Mathlib/Analysis/NormedSpace/lpSpace.lean
+  mathlib4_pr: 4554
   ported: true
   source:
     commit: de83b43717abe353f425855fcf0cedf9ea0fe8a4

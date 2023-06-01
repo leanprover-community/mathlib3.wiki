@@ -602,9 +602,9 @@ analysis.calculus.implicit: 'No'
 analysis.calculus.inverse: 'No'
 analysis.calculus.iterated_deriv: Yes mathlib4#4545 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.lagrange_multipliers: 'No'
-analysis.calculus.lhopital: 'No'
+analysis.calculus.lhopital: No mathlib4#4556 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.local_extr: Yes mathlib4#4247 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
-analysis.calculus.mean_value: No mathlib4#4532 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+analysis.calculus.mean_value: No mathlib4#4556 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.monotone: 'No'
 analysis.calculus.parametric_integral: 'No'
 analysis.calculus.parametric_interval_integral: 'No'
@@ -764,8 +764,8 @@ analysis.normed_space.indicator_function: Yes mathlib4#2774 17ef379e997badd73e5e
 analysis.normed_space.int: Yes mathlib4#2848 5cc2dfdd3e92f340411acea4427d701dc7ed26f8
 analysis.normed_space.is_R_or_C: Yes mathlib4#4055 3f655f5297b030a87d641ad4e825af8d9679eb0b
 analysis.normed_space.linear_isometry: Yes mathlib4#3289 4601791ea62fea875b488dafc4e6dede19e8363f
-analysis.normed_space.lp_equiv: 'No'
-analysis.normed_space.lp_space: Yes mathlib4#4465 de83b43717abe353f425855fcf0cedf9ea0fe8a4
+analysis.normed_space.lp_equiv: Yes mathlib4#4554 6afc9b06856ad973f6a2619e3e8a0a8d537a58f2
+analysis.normed_space.lp_space: Yes mathlib4#4554 de83b43717abe353f425855fcf0cedf9ea0fe8a4
 analysis.normed_space.matrix_exponential: 'No'
 analysis.normed_space.mazur_ulam: Yes mathlib4#4145 78261225eb5cedc61c5c74ecb44e5b385d13b733
 analysis.normed_space.multilinear: Yes mathlib4#4057 284fdd2962e67d2932fa3a79ce19fcf92d38e228
