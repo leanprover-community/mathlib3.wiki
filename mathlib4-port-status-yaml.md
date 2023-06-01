@@ -3733,8 +3733,6 @@ analysis.convex.combination:
   - labels:
     - color: f9c109
       name: needs-mathlib-SHA
-    - color: f99094
-      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3634
@@ -3834,8 +3832,6 @@ analysis.convex.jensen:
   - labels:
     - color: f9c109
       name: needs-mathlib-SHA
-    - color: f99094
-      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 3634
@@ -15678,7 +15674,17 @@ probability.density:
 probability.ident_distrib:
   ported: false
 probability.independence.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Probability/Independence/Basic.lean
+  mathlib4_pr: 4557
   ported: false
+  source:
+    commit: 2f8347015b12b0864dfaf366ec4909eb70c78740
+    repo: leanprover-community/mathlib
 probability.independence.zero_one:
   ported: false
 probability.integration:
