@@ -2927,6 +2927,8 @@ algebraic_geometry.stalks:
     repo: leanprover-community/mathlib
 algebraic_geometry.structure_sheaf:
   labels:
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   - color: 06e039
