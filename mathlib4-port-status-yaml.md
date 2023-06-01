@@ -4509,14 +4509,9 @@ analysis.normed_space.linear_isometry:
 analysis.normed_space.lp_equiv:
   ported: false
 analysis.normed_space.lp_space:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/LpSpace.lean
   mathlib4_pr: 4465
-  ported: false
+  ported: true
   source:
     commit: de83b43717abe353f425855fcf0cedf9ea0fe8a4
     repo: leanprover-community/mathlib
