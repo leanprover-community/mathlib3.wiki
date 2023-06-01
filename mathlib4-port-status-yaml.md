@@ -3549,8 +3549,6 @@ analysis.calculus.iterated_deriv:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/Calculus/IteratedDeriv.lean
   mathlib4_pr: 4545
   ported: false
