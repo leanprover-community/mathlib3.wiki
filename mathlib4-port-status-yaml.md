@@ -10154,10 +10154,12 @@ data.ordmap.ordnode:
     repo: leanprover-community/mathlib
 data.ordmap.ordset:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Data/Ordmap/Ordset.lean
   mathlib4_pr: 4541
   ported: false
@@ -13819,17 +13821,7 @@ measure_theory.function.conditional_expectation.real:
 measure_theory.function.continuous_map_dense:
   ported: false
 measure_theory.function.convergence_in_measure:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/MeasureTheory/Function/ConvergenceInMeasure.lean
-  mathlib4_pr: 4484
   ported: false
-  source:
-    commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
-    repo: leanprover-community/mathlib
 measure_theory.function.egorov:
   mathlib4_file: Mathlib/MeasureTheory/Function/Egorov.lean
   mathlib4_pr: 4333
@@ -15924,17 +15916,7 @@ ring_theory.euclidean_domain:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 ring_theory.filtration:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/RingTheory/Filtration.lean
-  mathlib4_pr: 4488
   ported: false
-  source:
-    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
-    repo: leanprover-community/mathlib
 ring_theory.finite_presentation:
   mathlib4_file: Mathlib/RingTheory/FinitePresentation.lean
   mathlib4_pr: 3316
