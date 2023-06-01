@@ -3309,6 +3309,8 @@ analysis.calculus.conformal.normed_space:
     repo: leanprover-community/mathlib
 analysis.calculus.cont_diff:
   labels:
+  - color: e899cd
+    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   mathlib4_file: Mathlib/Analysis/Calculus/ContDiff.lean
@@ -3319,6 +3321,8 @@ analysis.calculus.cont_diff:
     repo: leanprover-community/mathlib
 analysis.calculus.cont_diff_def:
   labels:
+  - color: e899cd
+    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   mathlib4_file: Mathlib/Analysis/Calculus/ContDiffDef.lean
@@ -3557,6 +3561,8 @@ analysis.calculus.local_extr:
     repo: leanprover-community/mathlib
 analysis.calculus.mean_value:
   labels:
+  - color: e899cd
+    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   mathlib4_file: Mathlib/Analysis/Calculus/MeanValue.lean
