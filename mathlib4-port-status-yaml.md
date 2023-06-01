@@ -4011,11 +4011,11 @@ analysis.inner_product_space.gram_schmidt_ortho:
     repo: leanprover-community/mathlib
 analysis.inner_product_space.l2_space:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  mathlib4_file: Mathlib/Analysis/InnerProductSpace/L2Space.lean
+  mathlib4_file: Mathlib/Analysis/InnerProductSpace/l2Space.lean
   mathlib4_pr: 4555
   ported: false
   source:
