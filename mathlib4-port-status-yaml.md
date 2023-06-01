@@ -3544,17 +3544,7 @@ analysis.calculus.implicit:
 analysis.calculus.inverse:
   ported: false
 analysis.calculus.iterated_deriv:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Analysis/Calculus/IteratedDeriv.lean
-  mathlib4_pr: 4545
   ported: false
-  source:
-    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
-    repo: leanprover-community/mathlib
 analysis.calculus.lagrange_multipliers:
   ported: false
 analysis.calculus.lhopital:
@@ -14142,17 +14132,7 @@ measure_theory.measure.haar.inner_product_space:
 measure_theory.measure.haar.normed_space:
   ported: false
 measure_theory.measure.haar.of_basis:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/MeasureTheory/Measure/Haar/OfBasis.lean
-  mathlib4_pr: 4523
   ported: false
-  source:
-    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
-    repo: leanprover-community/mathlib
 measure_theory.measure.haar.quotient:
   ported: false
 measure_theory.measure.hausdorff:
@@ -18182,17 +18162,7 @@ topology.metric_space.isometry:
     commit: b1859b6d4636fdbb78c5d5cefd24530653cfd3eb
     repo: leanprover-community/mathlib
 topology.metric_space.kuratowski:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Topology/MetricSpace/Kuratowski.lean
-  mathlib4_pr: 4544
   ported: false
-  source:
-    commit: 95d4f6586d313c8c28e00f36621d2a6a66893aa6
-    repo: leanprover-community/mathlib
 topology.metric_space.lipschitz:
   mathlib4_file: Mathlib/Topology/MetricSpace/Lipschitz.lean
   mathlib4_pr: 2634
