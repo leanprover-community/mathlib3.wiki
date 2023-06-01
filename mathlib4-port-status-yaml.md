@@ -11610,7 +11610,17 @@ field_theory.cardinality:
 field_theory.chevalley_warning:
   ported: false
 field_theory.finite.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/FieldTheory/Finite/Basic.lean
+  mathlib4_pr: 4547
   ported: false
+  source:
+    commit: 12a85fac627bea918960da036049d611b1a3ee43
+    repo: leanprover-community/mathlib
 field_theory.finite.galois_field:
   ported: false
 field_theory.finite.polynomial:
@@ -14815,6 +14825,13 @@ order.category.LinOrd:
 order.category.NonemptyFinLinOrd:
   mathlib4_file: Mathlib/Order/Category/NonemptyFinLinOrdCat.lean
   mathlib4_pr: 3282
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4548
   ported: true
   source:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
