@@ -3320,14 +3320,9 @@ analysis.calculus.cont_diff:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
 analysis.calculus.cont_diff_def:
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   mathlib4_file: Mathlib/Analysis/Calculus/ContDiffDef.lean
-  mathlib4_pr: 4532
-  ported: false
+  mathlib4_pr: 4256
+  ported: true
   source:
     commit: 3a69562db5a458db8322b190ec8d9a8bbd8a5b14
     repo: leanprover-community/mathlib
