@@ -15959,7 +15959,11 @@ ring_theory.dedekind_domain.pid:
   ported: false
 ring_theory.dedekind_domain.selmer_group:
   ported: false
-ring_theory.derivation:
+ring_theory.derivation.basic:
+  ported: false
+ring_theory.derivation.lie:
+  ported: false
+ring_theory.derivation.to_square_zero:
   ported: false
 ring_theory.discrete_valuation_ring.basic:
   mathlib4_file: Mathlib/RingTheory/DiscreteValuationRing/Basic.lean
