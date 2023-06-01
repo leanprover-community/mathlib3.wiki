@@ -843,7 +843,7 @@ analysis.specific_limits.floor_pow: Yes mathlib4#4396 0b9eaaa7686280fad8cce467f5
 analysis.specific_limits.normed: Yes mathlib4#3419 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.subadditive: Yes mathlib4#2772 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.sum_integral_comparisons: 'No'
-analysis.von_neumann_algebra.basic: 'No'
+analysis.von_neumann_algebra.basic: No mathlib4#4569 46b633fd842bef9469441c0209906f6dddd2b4f5
 category_theory.Fintype: Yes mathlib4#3365 c3019c79074b0619edb4b27553a91b2e82242395
 category_theory.abelian.basic: Yes mathlib4#2769 a5ff45a1c92c278b03b52459a620cfd9c49ebc80
 category_theory.abelian.diagram_lemmas.four: Yes mathlib4#3935 d34cbcf6c94953e965448c933cd9cc485115ebbd

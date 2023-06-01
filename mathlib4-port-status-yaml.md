@@ -4930,7 +4930,17 @@ analysis.subadditive:
 analysis.sum_integral_comparisons:
   ported: false
 analysis.von_neumann_algebra.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/VonNeumannAlgebra/Basic.lean
+  mathlib4_pr: 4569
   ported: false
+  source:
+    commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
+    repo: leanprover-community/mathlib
 category_theory.Fintype:
   mathlib4_file: Mathlib/CategoryTheory/FintypeCat.lean
   mathlib4_pr: 3365
