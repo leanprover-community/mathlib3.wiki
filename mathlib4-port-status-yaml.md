@@ -4496,14 +4496,9 @@ analysis.normed_space.enorm:
     commit: 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
     repo: leanprover-community/mathlib
 analysis.normed_space.exponential:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/Exponential.lean
   mathlib4_pr: 4567
-  ported: false
+  ported: true
   source:
     commit: 62748956a1ece9b26b33243e2e3a2852176666f5
     repo: leanprover-community/mathlib
@@ -4950,14 +4945,9 @@ analysis.subadditive:
 analysis.sum_integral_comparisons:
   ported: false
 analysis.von_neumann_algebra.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/VonNeumannAlgebra/Basic.lean
   mathlib4_pr: 4569
-  ported: false
+  ported: true
   source:
     commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
     repo: leanprover-community/mathlib
@@ -6539,14 +6529,9 @@ category_theory.monoidal.Mod_:
 category_theory.monoidal.Mon_:
   ported: false
 category_theory.monoidal.braided:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Braided.lean
   mathlib4_pr: 4560
-  ported: false
+  ported: true
   source:
     commit: 2efd2423f8d25fa57cf7a179f5d8652ab4d0df44
     repo: leanprover-community/mathlib
@@ -6650,14 +6635,9 @@ category_theory.monoidal.preadditive:
     commit: 986c4d5761f938b2e1c43c01f001b6d9d88c2055
     repo: leanprover-community/mathlib
 category_theory.monoidal.rigid.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Rigid/Basic.lean
   mathlib4_pr: 4563
-  ported: false
+  ported: true
   source:
     commit: 3d7987cda72abc473c7cdbbb075170e9ac620042
     repo: leanprover-community/mathlib
@@ -16308,14 +16288,9 @@ ring_theory.integral_domain:
     commit: 6e70e0d419bf686784937d64ed4bfde866ff229e
     repo: leanprover-community/mathlib
 ring_theory.integrally_closed:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/IntegrallyClosed.lean
   mathlib4_pr: 4574
-  ported: false
+  ported: true
   source:
     commit: d35b4ff446f1421bd551fafa4b8efd98ac3ac408
     repo: leanprover-community/mathlib

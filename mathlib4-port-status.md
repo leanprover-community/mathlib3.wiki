@@ -754,7 +754,7 @@ analysis.normed_space.continuous_linear_map: Yes mathlib4#3381 e0e2f10d64d8a5fd1
 analysis.normed_space.dual: Yes mathlib4#4310 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.normed_space.dual_number: 'No'
 analysis.normed_space.enorm: No mathlib4#3469 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
-analysis.normed_space.exponential: No mathlib4#4567 62748956a1ece9b26b33243e2e3a2852176666f5
+analysis.normed_space.exponential: Yes mathlib4#4567 62748956a1ece9b26b33243e2e3a2852176666f5
 analysis.normed_space.extend: Yes mathlib4#4069 3f655f5297b030a87d641ad4e825af8d9679eb0b
 analysis.normed_space.extr: Yes mathlib4#3418 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 analysis.normed_space.finite_dimension: Yes mathlib4#4123 9425b6f8220e53b059f5a4904786c3c4b50fc057
@@ -843,7 +843,7 @@ analysis.specific_limits.floor_pow: Yes mathlib4#4396 0b9eaaa7686280fad8cce467f5
 analysis.specific_limits.normed: Yes mathlib4#3419 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.subadditive: Yes mathlib4#2772 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.sum_integral_comparisons: 'No'
-analysis.von_neumann_algebra.basic: No mathlib4#4569 46b633fd842bef9469441c0209906f6dddd2b4f5
+analysis.von_neumann_algebra.basic: Yes mathlib4#4569 46b633fd842bef9469441c0209906f6dddd2b4f5
 category_theory.Fintype: Yes mathlib4#3365 c3019c79074b0619edb4b27553a91b2e82242395
 category_theory.abelian.basic: Yes mathlib4#2769 a5ff45a1c92c278b03b52459a620cfd9c49ebc80
 category_theory.abelian.diagram_lemmas.four: Yes mathlib4#3935 d34cbcf6c94953e965448c933cd9cc485115ebbd
@@ -1083,7 +1083,7 @@ category_theory.monoidal.CommMon_: 'No'
 category_theory.monoidal.End: Yes mathlib4#2759 85075bccb68ab7fa49fb05db816233fb790e4fe9
 category_theory.monoidal.Mod_: 'No'
 category_theory.monoidal.Mon_: 'No'
-category_theory.monoidal.braided: No mathlib4#4560 2efd2423f8d25fa57cf7a179f5d8652ab4d0df44
+category_theory.monoidal.braided: Yes mathlib4#4560 2efd2423f8d25fa57cf7a179f5d8652ab4d0df44
 category_theory.monoidal.category: Yes mathlib4#2318 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.monoidal.center: 'No'
 category_theory.monoidal.coherence: 'No'
@@ -1106,7 +1106,7 @@ category_theory.monoidal.of_chosen_finite_products.symmetric: 'No'
 category_theory.monoidal.of_has_finite_products: 'No'
 category_theory.monoidal.opposite: 'No'
 category_theory.monoidal.preadditive: Yes mathlib4#3033 986c4d5761f938b2e1c43c01f001b6d9d88c2055
-category_theory.monoidal.rigid.basic: No mathlib4#4563 3d7987cda72abc473c7cdbbb075170e9ac620042
+category_theory.monoidal.rigid.basic: Yes mathlib4#4563 3d7987cda72abc473c7cdbbb075170e9ac620042
 category_theory.monoidal.rigid.functor_category: 'No'
 category_theory.monoidal.rigid.of_equivalence: 'No'
 category_theory.monoidal.skeleton: 'No'
@@ -2670,7 +2670,7 @@ ring_theory.ideal.quotient_operations: Yes mathlib4#2757 b88d81c84530450a8989e91
 ring_theory.int.basic: Yes mathlib4#3014 e655e4ea5c6d02854696f97494997ba4c31be802
 ring_theory.integral_closure: Yes mathlib4#4196 641b6a82006416ec431b2987b354af9311fed4f2
 ring_theory.integral_domain: Yes mathlib4#4362 6e70e0d419bf686784937d64ed4bfde866ff229e
-ring_theory.integrally_closed: No mathlib4#4574 d35b4ff446f1421bd551fafa4b8efd98ac3ac408
+ring_theory.integrally_closed: Yes mathlib4#4574 d35b4ff446f1421bd551fafa4b8efd98ac3ac408
 ring_theory.is_adjoin_root: 'No'
 ring_theory.is_tensor_product: Yes mathlib4#4227 c4926d76bb9c5a4a62ed2f03d998081786132105
 ring_theory.jacobson: No mathlib4#4338 a7c017d750512a352b623b1824d75da5998457d0
