@@ -2380,7 +2380,7 @@ number_theory.legendre_symbol.zmod_char: Yes mathlib4#4205 70fd9563a21e7b963887c
 number_theory.liouville.basic: Yes mathlib4#4576 04e80bb7e8510958cd9aacd32fe2dc147af0b9f1
   please wait for mathlib3#19126
 number_theory.liouville.liouville_number: 'No'
-number_theory.liouville.liouville_with: No mathlib4#4596 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
+number_theory.liouville.liouville_with: Yes mathlib4#4596 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 number_theory.liouville.measure: 'No'
 number_theory.liouville.residual: Yes mathlib4#4592 32b08ef840dd25ca2e47e035c5da03ce16d2dc3c
 number_theory.lucas_lehmer: Yes mathlib4#2988 10b4e499f43088dd3bb7b5796184ad5216648ab1

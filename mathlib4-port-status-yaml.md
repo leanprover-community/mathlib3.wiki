@@ -14675,14 +14675,9 @@ number_theory.liouville.basic:
 number_theory.liouville.liouville_number:
   ported: false
 number_theory.liouville.liouville_with:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/Liouville/LiouvilleWith.lean
   mathlib4_pr: 4596
-  ported: false
+  ported: true
   source:
     commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
     repo: leanprover-community/mathlib
@@ -15983,8 +15978,6 @@ ring_theory.bezout:
   labels:
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/Bezout.lean
   mathlib4_pr: 4607
   ported: false
