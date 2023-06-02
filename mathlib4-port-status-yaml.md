@@ -4115,6 +4115,11 @@ analysis.inner_product_space.symmetric:
     commit: 3f655f5297b030a87d641ad4e825af8d9679eb0b
     repo: leanprover-community/mathlib
 analysis.inner_product_space.two_dim:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/TwoDim.lean
   mathlib4_pr: 4602
   ported: false
@@ -9654,6 +9659,11 @@ data.mv_polynomial.counit:
     commit: abb3121f210743a930dea73cd766d988079bdf8b
     repo: leanprover-community/mathlib
 data.mv_polynomial.derivation:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Data/MvPolynomial/Derivation.lean
   mathlib4_pr: 4603
   ported: false
