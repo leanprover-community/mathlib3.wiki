@@ -14676,12 +14676,10 @@ number_theory.liouville.liouville_number:
   ported: false
 number_theory.liouville.liouville_with:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/NumberTheory/Liouville/LiouvilleWith.lean
   mathlib4_pr: 4596
   ported: false
