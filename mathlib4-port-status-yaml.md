@@ -13094,14 +13094,9 @@ linear_algebra.matrix.charpoly.coeff:
 linear_algebra.matrix.charpoly.eigs:
   ported: false
 linear_algebra.matrix.charpoly.finite_field:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Charpoly/FiniteField.lean
   mathlib4_pr: 4601
-  ported: false
+  ported: true
   source:
     commit: b95b8c7a484a298228805c72c142f6b062eb0d70
     repo: leanprover-community/mathlib
@@ -14829,7 +14824,12 @@ number_theory.pythagorean_triples:
 number_theory.ramification_inertia:
   ported: false
 number_theory.sum_four_squares:
+  mathlib4_file: Mathlib/NumberTheory/SumFourSquares.lean
+  mathlib4_pr: 4604
   ported: false
+  source:
+    commit: bd9851ca476957ea4549eb19b40e7b5ade9428cc
+    repo: leanprover-community/mathlib
 number_theory.sum_two_squares:
   ported: false
 number_theory.von_mangoldt:
@@ -16830,14 +16830,9 @@ ring_theory.valuation.integers:
     commit: 7b7da89322fe46a16bf03eeb345b0acfc73fe10e
     repo: leanprover-community/mathlib
 ring_theory.valuation.integral:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Valuation/Integral.lean
   mathlib4_pr: 4600
-  ported: false
+  ported: true
   source:
     commit: 9b2660e1b25419042c8da10bf411aa3c67f14383
     repo: leanprover-community/mathlib

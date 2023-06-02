@@ -2098,7 +2098,7 @@ linear_algebra.matrix.block: Yes mathlib4#3667 6ca1a09bc9aa75824bf97388c9e3b441f
 linear_algebra.matrix.charpoly.basic: Yes mathlib4#4118 70fd9563a21e7b963887c9360bd29b2393e6225a
 linear_algebra.matrix.charpoly.coeff: Yes mathlib4#4169 9745b093210e9dac443af24da9dba0f9e2b6c912
 linear_algebra.matrix.charpoly.eigs: 'No'
-linear_algebra.matrix.charpoly.finite_field: No mathlib4#4601 b95b8c7a484a298228805c72c142f6b062eb0d70
+linear_algebra.matrix.charpoly.finite_field: Yes mathlib4#4601 b95b8c7a484a298228805c72c142f6b062eb0d70
 linear_algebra.matrix.charpoly.linear_map: Yes mathlib4#4172 62c0a4ef1441edb463095ea02a06e87f3dfe135c
 linear_algebra.matrix.charpoly.minpoly: Yes mathlib4#4266 7ae139f966795f684fc689186f9ccbaedd31bf31
 linear_algebra.matrix.circulant: Yes mathlib4#3465 3e068ece210655b7b9a9477c3aff38a492400aa1
@@ -2412,7 +2412,7 @@ number_theory.primes_congruent_one: 'No'
 number_theory.primorial: Yes mathlib4#2137 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 number_theory.pythagorean_triples: Yes mathlib4#3022 e8638a0fcaf73e4500469f368ef9494e495099b3
 number_theory.ramification_inertia: 'No'
-number_theory.sum_four_squares: 'No'
+number_theory.sum_four_squares: No mathlib4#4604 bd9851ca476957ea4549eb19b40e7b5ade9428cc
 number_theory.sum_two_squares: 'No'
 number_theory.von_mangoldt: Yes mathlib4#4494 c946d6097a6925ad16d7ec55677bbc977f9846de
 number_theory.well_approximable: 'No'
@@ -2762,7 +2762,7 @@ ring_theory.unique_factorization_domain: Yes mathlib4#3003 570e9f4877079b3a92313
 ring_theory.valuation.basic: Yes mathlib4#2846 2196ab363eb097c008d4497125e0dde23fb36db2
 ring_theory.valuation.extend_to_localization: Yes mathlib4#4130 64b3576ff5bbac1387223e93988368644fcbcd7e
 ring_theory.valuation.integers: Yes mathlib4#2966 7b7da89322fe46a16bf03eeb345b0acfc73fe10e
-ring_theory.valuation.integral: No mathlib4#4600 9b2660e1b25419042c8da10bf411aa3c67f14383
+ring_theory.valuation.integral: Yes mathlib4#4600 9b2660e1b25419042c8da10bf411aa3c67f14383
 ring_theory.valuation.quotient: Yes mathlib4#3322 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 ring_theory.valuation.ramification_group: 'No'
 ring_theory.valuation.valuation_ring: 'No'
