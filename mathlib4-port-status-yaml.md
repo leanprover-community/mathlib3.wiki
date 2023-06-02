@@ -15976,6 +15976,8 @@ ring_theory.artinian:
     repo: leanprover-community/mathlib
 ring_theory.bezout:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Bezout.lean
