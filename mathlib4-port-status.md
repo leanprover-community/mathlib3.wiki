@@ -1554,7 +1554,7 @@ data.mv_polynomial.cardinal: Yes mathlib4#3090 3cd7b577c6acf365f59a6376c58675331
 data.mv_polynomial.comap: Yes mathlib4#2904 aba31c938d3243cc671be7091b28a1e0814647ee
 data.mv_polynomial.comm_ring: Yes mathlib4#2971 2f5b500a507264de86d666a5f87ddb976e2d8de4
 data.mv_polynomial.counit: Yes mathlib4#2900 abb3121f210743a930dea73cd766d988079bdf8b
-data.mv_polynomial.derivation: No mathlib4#4603 b608348ffaeb7f557f2fd46876037abafd326ff3
+data.mv_polynomial.derivation: 'No'
 data.mv_polynomial.division: Yes mathlib4#3100 72c366d0475675f1309d3027d3d7d47ee4423951
 data.mv_polynomial.equiv: Yes mathlib4#2997 2f5b500a507264de86d666a5f87ddb976e2d8de4
 data.mv_polynomial.expand: Yes mathlib4#3261 5da451b4c96b4c2e122c0325a7fce17d62ee46c6
@@ -2563,7 +2563,7 @@ probability.conditional_probability: Yes mathlib4#3885 70fd9563a21e7b963887c9360
 probability.density: 'No'
 probability.ident_distrib: 'No'
 probability.independence.basic: Yes mathlib4#4557 2f8347015b12b0864dfaf366ec4909eb70c78740
-probability.independence.zero_one: 'No'
+probability.independence.zero_one: Yes mathlib4#4606 2f8347015b12b0864dfaf366ec4909eb70c78740
 probability.integration: 'No'
 probability.kernel.basic: 'No'
 probability.kernel.composition: 'No'
