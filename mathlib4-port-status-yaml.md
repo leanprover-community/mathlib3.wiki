@@ -5210,7 +5210,19 @@ category_theory.bicategory.coherence:
     commit: f187f1074fa1857c94589cc653c786cadc4c35ff
     repo: leanprover-community/mathlib
 category_theory.bicategory.coherence_tactic:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  - color: 33DBEC
+    name: meta
+  mathlib4_file: Mathlib/CategoryTheory/Bicategory/CoherenceTactic.lean
+  mathlib4_pr: 4610
   ported: false
+  source:
+    commit: 3d7987cda72abc473c7cdbbb075170e9ac620042
+    repo: leanprover-community/mathlib
 category_theory.bicategory.free:
   mathlib4_file: Mathlib/CategoryTheory/Bicategory/Free.lean
   mathlib4_pr: 2482
