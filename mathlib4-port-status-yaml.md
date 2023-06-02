@@ -4249,6 +4249,13 @@ analysis.normed.group.add_circle:
 analysis.normed.group.add_torsor:
   mathlib4_file: Mathlib/Analysis/Normed/Group/AddTorsor.lean
   mathlib4_pr: 3063
+  mathlib4_sync_prs:
+  - labels:
+    - color: f9d0c4
+      name: awaiting-author
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4550
   ported: true
   source:
     commit: 832a8ba8f10f11fea99367c469ff802e69a5b8ec
