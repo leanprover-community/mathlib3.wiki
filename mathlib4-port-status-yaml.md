@@ -4487,10 +4487,10 @@ analysis.normed_space.enorm:
     repo: leanprover-community/mathlib
 analysis.normed_space.exponential:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/Exponential.lean
   mathlib4_pr: 4567
   ported: false
@@ -6632,10 +6632,10 @@ category_theory.monoidal.preadditive:
     repo: leanprover-community/mathlib
 category_theory.monoidal.rigid.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Rigid/Basic.lean
   mathlib4_pr: 4563
   ported: false
@@ -13982,12 +13982,12 @@ measure_theory.function.simple_func_dense:
     repo: leanprover-community/mathlib
 measure_theory.function.simple_func_dense_lp:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Function/SimpleFuncDenseLp.lean
-  mathlib4_pr: 4521
+  mathlib4_pr: 4578
   ported: false
   source:
     commit: 5a2df4cd59cb31e97a516d4603a14bed5c2f9425
@@ -14030,9 +14030,29 @@ measure_theory.function.strongly_measurable.inner:
     commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
     repo: leanprover-community/mathlib
 measure_theory.function.strongly_measurable.lp:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/MeasureTheory/Function/StronglyMeasurable/Lp.lean
+  mathlib4_pr: 4578
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 measure_theory.function.uniform_integrable:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/MeasureTheory/Function/UniformIntegrable.lean
+  mathlib4_pr: 4577
   ported: false
+  source:
+    commit: 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
+    repo: leanprover-community/mathlib
 measure_theory.group.action:
   mathlib4_file: Mathlib/MeasureTheory/Group/Action.lean
   mathlib4_pr: 4431

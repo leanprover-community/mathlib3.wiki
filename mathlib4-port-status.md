@@ -2247,15 +2247,15 @@ measure_theory.function.lp_seminorm: Yes mathlib4#4445 c4015acc0a223449d44061e27
 measure_theory.function.lp_space: Yes mathlib4#4341 c4015acc0a223449d44061e27ddac1835a3852b9
 measure_theory.function.simple_func: Yes mathlib4#4043 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.function.simple_func_dense: Yes mathlib4#4099 7317149f12f55affbc900fc873d0d422485122b9
-measure_theory.function.simple_func_dense_lp: No mathlib4#4521 5a2df4cd59cb31e97a516d4603a14bed5c2f9425
+measure_theory.function.simple_func_dense_lp: No mathlib4#4578 5a2df4cd59cb31e97a516d4603a14bed5c2f9425
 measure_theory.function.special_functions.arctan: 'No'
 measure_theory.function.special_functions.basic: Yes mathlib4#4175 83a66c8775fa14ee5180c85cab98e970956401ad
 measure_theory.function.special_functions.inner: Yes mathlib4#4377 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.function.special_functions.is_R_or_C: Yes mathlib4#4194 83a66c8775fa14ee5180c85cab98e970956401ad
 measure_theory.function.strongly_measurable.basic: Yes mathlib4#4226 ef95945cd48c932c9e034872bd25c3c220d9c946
 measure_theory.function.strongly_measurable.inner: Yes mathlib4#4371 46b633fd842bef9469441c0209906f6dddd2b4f5
-measure_theory.function.strongly_measurable.lp: 'No'
-measure_theory.function.uniform_integrable: 'No'
+measure_theory.function.strongly_measurable.lp: No mathlib4#4578 f2ce6086713c78a7f880485f7917ea547a215982
+measure_theory.function.uniform_integrable: No mathlib4#4577 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
 measure_theory.group.action: Yes mathlib4#4431 f2ce6086713c78a7f880485f7917ea547a215982
 measure_theory.group.add_circle: 'No'
 measure_theory.group.arithmetic: Yes mathlib4#3823 a75898643b2d774cced9ae7c0b28c21663b99666
