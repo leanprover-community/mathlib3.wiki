@@ -3580,7 +3580,12 @@ analysis.calculus.iterated_deriv:
 analysis.calculus.lagrange_multipliers:
   ported: false
 analysis.calculus.lhopital:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/LHopital.lean
+  mathlib4_pr: 4556
+  ported: true
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 analysis.calculus.local_extr:
   mathlib4_file: Mathlib/Analysis/Calculus/LocalExtr.lean
   mathlib4_pr: 4247
@@ -14062,10 +14067,10 @@ measure_theory.function.strongly_measurable.lp:
     repo: leanprover-community/mathlib
 measure_theory.function.uniform_integrable:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Function/UniformIntegrable.lean
   mathlib4_pr: 4577
   ported: false
