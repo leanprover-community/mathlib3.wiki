@@ -5568,8 +5568,6 @@ category_theory.extensive:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/CategoryTheory/Extensive.lean
   mathlib4_pr: 4022
   ported: false
@@ -11716,8 +11714,8 @@ field_theory.chevalley_warning:
   ported: false
 field_theory.finite.basic:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/FieldTheory/Finite/Basic.lean
@@ -11764,6 +11762,8 @@ field_theory.laurent:
     name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/FieldTheory/Laurent.lean
   mathlib4_pr: 4512
   ported: false
