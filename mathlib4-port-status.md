@@ -2247,7 +2247,7 @@ measure_theory.function.lp_seminorm: Yes mathlib4#4445 c4015acc0a223449d44061e27
 measure_theory.function.lp_space: Yes mathlib4#4341 c4015acc0a223449d44061e27ddac1835a3852b9
 measure_theory.function.simple_func: Yes mathlib4#4043 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.function.simple_func_dense: Yes mathlib4#4099 7317149f12f55affbc900fc873d0d422485122b9
-measure_theory.function.simple_func_dense_lp: No mathlib4#4578 5a2df4cd59cb31e97a516d4603a14bed5c2f9425
+measure_theory.function.simple_func_dense_lp: No mathlib4#4579 5a2df4cd59cb31e97a516d4603a14bed5c2f9425
 measure_theory.function.special_functions.arctan: 'No'
 measure_theory.function.special_functions.basic: Yes mathlib4#4175 83a66c8775fa14ee5180c85cab98e970956401ad
 measure_theory.function.special_functions.inner: Yes mathlib4#4377 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
@@ -2285,7 +2285,7 @@ measure_theory.integral.peak_function: 'No'
 measure_theory.integral.periodic: 'No'
 measure_theory.integral.riesz_markov_kakutani: Yes mathlib4#4195 b2ff9a3d7a15fd5b0f060b135421d6a89a999c2f
 measure_theory.integral.set_integral: 'No'
-measure_theory.integral.set_to_l1: 'No'
+measure_theory.integral.set_to_l1: No mathlib4#4579 f2ce6086713c78a7f880485f7917ea547a215982
 measure_theory.integral.torus_integral: 'No'
 measure_theory.integral.vitali_caratheodory: 'No'
 measure_theory.lattice: Yes mathlib4#3824 a95b442734d137aef46c1871e147089877fd0f62
