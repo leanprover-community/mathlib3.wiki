@@ -14676,12 +14676,12 @@ number_theory.liouville.liouville_number:
   ported: false
 number_theory.liouville.liouville_with:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   - color: f99094
     name: merge-conflict
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/NumberTheory/Liouville/LiouvilleWith.lean
   mathlib4_pr: 4596
   ported: false
@@ -15982,7 +15982,17 @@ ring_theory.artinian:
     commit: 210657c4ea4a4a7b234392f70a3a2a83346dfa90
     repo: leanprover-community/mathlib
 ring_theory.bezout:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Bezout.lean
+  mathlib4_pr: 4607
   ported: false
+  source:
+    commit: 6623e6af705e97002a9054c1c05a980180276fc1
+    repo: leanprover-community/mathlib
 ring_theory.chain_of_divisors:
   mathlib4_file: Mathlib/RingTheory/ChainOfDivisors.lean
   mathlib4_pr: 3056

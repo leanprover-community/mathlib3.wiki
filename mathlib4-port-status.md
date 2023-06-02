@@ -2612,7 +2612,7 @@ ring_theory.algebra_tower: Yes mathlib4#2586 94825b2b0b982306be14d891c4f063a1eca
 ring_theory.algebraic: Yes mathlib4#4217 2196ab363eb097c008d4497125e0dde23fb36db2
 ring_theory.algebraic_independent: Yes mathlib4#4263 949dc57e616a621462062668c9f39e4e17b64b69
 ring_theory.artinian: Yes mathlib4#4104 210657c4ea4a4a7b234392f70a3a2a83346dfa90
-ring_theory.bezout: 'No'
+ring_theory.bezout: No mathlib4#4607 6623e6af705e97002a9054c1c05a980180276fc1
 ring_theory.chain_of_divisors: Yes mathlib4#3056 f694c7dead66f5d4c80f446c796a5aad14707f0e
 ring_theory.class_group: 'No'
 ring_theory.complex: 'No'
