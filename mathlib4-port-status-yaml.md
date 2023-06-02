@@ -9658,10 +9658,10 @@ data.mv_polynomial.counit:
     repo: leanprover-community/mathlib
 data.mv_polynomial.derivation:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/MvPolynomial/Derivation.lean
   mathlib4_pr: 4603
   ported: false
@@ -15804,17 +15804,7 @@ probability.independence.basic:
     commit: 2f8347015b12b0864dfaf366ec4909eb70c78740
     repo: leanprover-community/mathlib
 probability.independence.zero_one:
-  labels:
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/Probability/Independence/ZeroOne.lean
-  mathlib4_pr: 4606
   ported: false
-  source:
-    commit: 2f8347015b12b0864dfaf366ec4909eb70c78740
-    repo: leanprover-community/mathlib
 probability.integration:
   ported: false
 probability.kernel.basic:
