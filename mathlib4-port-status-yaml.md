@@ -14613,7 +14613,17 @@ number_theory.fermat4:
     commit: 10b4e499f43088dd3bb7b5796184ad5216648ab1
     repo: leanprover-community/mathlib
 number_theory.fermat_psp:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/NumberTheory/FermatPsp.lean
+  mathlib4_pr: 4605
   ported: false
+  source:
+    commit: c0439b4877c24a117bfdd9e32faf62eee9b115eb
+    repo: leanprover-community/mathlib
 number_theory.frobenius_number:
   mathlib4_file: Mathlib/NumberTheory/FrobeniusNumber.lean
   mathlib4_pr: 1719
