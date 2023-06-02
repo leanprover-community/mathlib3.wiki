@@ -7925,7 +7925,7 @@ control.monad.cont:
   ported: false
 control.monad.writer:
   comment:
-    message: needs control_laws_tac?
+    message: is ported
   ported: false
 control.random:
   comment:
