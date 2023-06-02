@@ -13989,10 +13989,12 @@ measure_theory.function.strongly_measurable.inner:
     repo: leanprover-community/mathlib
 measure_theory.function.strongly_measurable.lp:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/StronglyMeasurable/Lp.lean
   mathlib4_pr: 4578
   ported: false
