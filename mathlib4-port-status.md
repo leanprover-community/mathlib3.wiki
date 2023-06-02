@@ -188,7 +188,7 @@ algebra.free_non_unital_non_assoc_algebra: Yes mathlib4#2642 2f1a4aff21c9aadf7cf
 algebra.gcd_monoid.basic: Yes mathlib4#1135 550b58538991c8977703fdeb7c9d51a5aa27df11
 algebra.gcd_monoid.div: Yes mathlib4#3143 b537794f8409bc9598febb79cd510b1df5f4539d
 algebra.gcd_monoid.finset: Yes mathlib4#1612 9003f28797c0664a49e4179487267c494477d853
-algebra.gcd_monoid.integrally_closed: 'No'
+algebra.gcd_monoid.integrally_closed: No mathlib4#4588 2032a878972d5672e7c27c957e7a6e297b044973
 algebra.gcd_monoid.multiset: Yes mathlib4#1565 f694c7dead66f5d4c80f446c796a5aad14707f0e
 algebra.geom_sum: Yes mathlib4#1922 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.graded_monoid: Yes mathlib4#1689 008205aa645b3f194c1da47025c5f110c8406eab
@@ -472,7 +472,7 @@ algebraic_geometry.elliptic_curve.weierstrass: 'No'
 algebraic_geometry.function_field: 'No'
 algebraic_geometry.gluing: 'No'
 algebraic_geometry.limits: 'No'
-algebraic_geometry.locally_ringed_space: 'No'
+algebraic_geometry.locally_ringed_space: No mathlib4#4589 f0c8bf9245297a541f468be517f1bde6195105e9
 algebraic_geometry.locally_ringed_space.has_colimits: 'No'
 algebraic_geometry.morphisms.basic: 'No'
 algebraic_geometry.morphisms.finite_type: 'No'
@@ -778,7 +778,7 @@ analysis.normed_space.riesz_lemma: Yes mathlib4#3397 f2ce6086713c78a7f880485f791
 analysis.normed_space.spectrum: 'No'
 analysis.normed_space.star.basic: Yes mathlib4#3650 aa6669832974f87406a3d9d70fc5707a60546207
 analysis.normed_space.star.continuous_functional_calculus: 'No'
-analysis.normed_space.star.exponential: 'No'
+analysis.normed_space.star.exponential: No mathlib4#4587 1e3201306d4d9eb1fd54c60d7c4510ad5126f6f9
 analysis.normed_space.star.gelfand_duality: 'No'
 analysis.normed_space.star.matrix: 'No'
 analysis.normed_space.star.mul: Yes mathlib4#4147 b2ff9a3d7a15fd5b0f060b135421d6a89a999c2f
@@ -2267,7 +2267,7 @@ measure_theory.group.measure: Yes mathlib4#4496 fd5edc43dc4f10b85abfe544b88f82cf
 measure_theory.group.pointwise: Yes mathlib4#3914 66f7114a1d5cba41c47d417a034bbb2e96cf564a
 measure_theory.group.prod: Yes mathlib4#4502 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.integral.average: 'No'
-measure_theory.integral.bochner: 'No'
+measure_theory.integral.bochner: No mathlib4#4590 8f9fea08977f7e450770933ee6abb20733b47c92
 measure_theory.integral.circle_integral: 'No'
 measure_theory.integral.circle_transform: 'No'
 measure_theory.integral.divergence_theorem: 'No'

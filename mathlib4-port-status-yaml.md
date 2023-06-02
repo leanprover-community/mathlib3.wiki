@@ -990,7 +990,17 @@ algebra.gcd_monoid.finset:
     commit: 9003f28797c0664a49e4179487267c494477d853
     repo: leanprover-community/mathlib
 algebra.gcd_monoid.integrally_closed:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/GCDMonoid/IntegrallyClosed.lean
+  mathlib4_pr: 4588
   ported: false
+  source:
+    commit: 2032a878972d5672e7c27c957e7a6e297b044973
+    repo: leanprover-community/mathlib
 algebra.gcd_monoid.multiset:
   mathlib4_file: Mathlib/Algebra/GCDMonoid/Multiset.lean
   mathlib4_pr: 1565
@@ -2821,7 +2831,15 @@ algebraic_geometry.gluing:
 algebraic_geometry.limits:
   ported: false
 algebraic_geometry.locally_ringed_space:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/AlgebraicGeometry/LocallyRingedSpace.lean
+  mathlib4_pr: 4589
   ported: false
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 algebraic_geometry.locally_ringed_space.has_colimits:
   ported: false
 algebraic_geometry.morphisms.basic:
@@ -3315,6 +3333,8 @@ analysis.calculus.cont_diff:
     name: help-wanted
   - color: e899cd
     name: WIP
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Calculus/ContDiff.lean
   mathlib4_pr: 4532
   ported: false
@@ -4634,7 +4654,19 @@ analysis.normed_space.star.basic:
 analysis.normed_space.star.continuous_functional_calculus:
   ported: false
 analysis.normed_space.star.exponential:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/NormedSpace/Star/Exponential.lean
+  mathlib4_pr: 4587
   ported: false
+  source:
+    commit: 1e3201306d4d9eb1fd54c60d7c4510ad5126f6f9
+    repo: leanprover-community/mathlib
 analysis.normed_space.star.gelfand_duality:
   ported: false
 analysis.normed_space.star.matrix:
@@ -14057,7 +14089,17 @@ measure_theory.group.prod:
 measure_theory.integral.average:
   ported: false
 measure_theory.integral.bochner:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/MeasureTheory/Integral/Bochner.lean
+  mathlib4_pr: 4590
   ported: false
+  source:
+    commit: 8f9fea08977f7e450770933ee6abb20733b47c92
+    repo: leanprover-community/mathlib
 measure_theory.integral.circle_integral:
   ported: false
 measure_theory.integral.circle_transform:
