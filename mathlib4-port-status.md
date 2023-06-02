@@ -628,7 +628,6 @@ analysis.complex.polynomial: 'No'
 analysis.complex.re_im_topology: Yes mathlib4#4013 468b141b14016d54b479eb7a0fff1e360b7e3cf6
 analysis.complex.real_deriv: 'No'
 analysis.complex.removable_singularity: 'No'
-analysis.complex.roots_of_unity: 'No'
 analysis.complex.schwarz: 'No'
 analysis.complex.unit_disc.basic: Yes mathlib4#4180 70fd9563a21e7b963887c9360bd29b2393e6225a
 analysis.complex.upper_half_plane.basic: No mathlib4#4335 34d3797325d202bd7250431275bb871133cdb611
@@ -2750,7 +2749,9 @@ ring_theory.ring_hom.integral: 'No'
 ring_theory.ring_hom.surjective: 'No'
 ring_theory.ring_hom_properties: No mathlib4#4404 a7c017d750512a352b623b1824d75da5998457d0
 ring_theory.ring_invo: Yes mathlib4#1276 ec2dfcae3677bcdc0d8e906831b1d251dfcbc0f1
-ring_theory.roots_of_unity: 'No'
+ring_theory.roots_of_unity.basic: 'No'
+ring_theory.roots_of_unity.complex: 'No'
+ring_theory.roots_of_unity.minpoly: 'No'
 ring_theory.simple_module: Yes mathlib4#3267 cce7f68a7eaadadf74c82bbac20721cdc03a1cc1
 ring_theory.subring.basic: Yes mathlib4#1945 feb99064803fd3108e37c18b0f77d0a8344677a3
 ring_theory.subring.pointwise: Yes mathlib4#2212 dc6c365e751e34d100e80fe6e314c3c3e0fd2988

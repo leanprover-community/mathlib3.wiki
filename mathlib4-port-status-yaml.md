@@ -3701,8 +3701,6 @@ analysis.complex.real_deriv:
   ported: false
 analysis.complex.removable_singularity:
   ported: false
-analysis.complex.roots_of_unity:
-  ported: false
 analysis.complex.schwarz:
   ported: false
 analysis.complex.unit_disc.basic:
@@ -16757,7 +16755,11 @@ ring_theory.ring_invo:
   source:
     commit: ec2dfcae3677bcdc0d8e906831b1d251dfcbc0f1
     repo: leanprover-community/mathlib
-ring_theory.roots_of_unity:
+ring_theory.roots_of_unity.basic:
+  ported: false
+ring_theory.roots_of_unity.complex:
+  ported: false
+ring_theory.roots_of_unity.minpoly:
   ported: false
 ring_theory.simple_module:
   mathlib4_file: Mathlib/RingTheory/SimpleModule.lean
