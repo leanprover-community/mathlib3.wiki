@@ -2622,7 +2622,7 @@ ring_theory.coprime.ideal: Yes mathlib4#2903 2bbc7e3884ba234309d2a43b19144105a75
 ring_theory.coprime.lemmas: Yes mathlib4#1692 509de852e1de55e1efa8eacfa11df0823f26f226
 ring_theory.dedekind_domain.S_integer: 'No'
 ring_theory.dedekind_domain.adic_valuation: 'No'
-ring_theory.dedekind_domain.basic: 'No'
+ring_theory.dedekind_domain.basic: No mathlib4#4608 926daa81fd8acb2a04e15572c4ff20af2753c2ae
 ring_theory.dedekind_domain.dvr: 'No'
 ring_theory.dedekind_domain.factorization: 'No'
 ring_theory.dedekind_domain.finite_adele_ring: 'No'

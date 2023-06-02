@@ -16035,7 +16035,17 @@ ring_theory.dedekind_domain.S_integer:
 ring_theory.dedekind_domain.adic_valuation:
   ported: false
 ring_theory.dedekind_domain.basic:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/DedekindDomain/Basic.lean
+  mathlib4_pr: 4608
   ported: false
+  source:
+    commit: 926daa81fd8acb2a04e15572c4ff20af2753c2ae
+    repo: leanprover-community/mathlib
 ring_theory.dedekind_domain.dvr:
   ported: false
 ring_theory.dedekind_domain.factorization:
