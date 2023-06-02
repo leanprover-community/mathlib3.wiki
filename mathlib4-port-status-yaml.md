@@ -15809,8 +15809,6 @@ probability.independence.zero_one:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Probability/Independence/ZeroOne.lean
   mathlib4_pr: 4606
   ported: false
