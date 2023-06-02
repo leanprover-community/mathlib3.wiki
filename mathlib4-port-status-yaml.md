@@ -3622,10 +3622,10 @@ analysis.calculus.tangent_cone:
     repo: leanprover-community/mathlib
 analysis.calculus.taylor:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Calculus/Taylor.lean
   mathlib4_pr: 4582
   ported: false
@@ -5562,10 +5562,10 @@ category_theory.essentially_small:
     repo: leanprover-community/mathlib
 category_theory.extensive:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Extensive.lean
   mathlib4_pr: 4022
   ported: false
@@ -14076,8 +14076,6 @@ measure_theory.function.uniform_integrable:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/UniformIntegrable.lean
   mathlib4_pr: 4577
   ported: false
