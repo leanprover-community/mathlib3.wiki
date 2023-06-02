@@ -534,7 +534,7 @@ algebraic_topology.topological_simplex: Yes mathlib4#3437 6ca1a09bc9aa75824bf973
 analysis.ODE.gronwall: 'No'
 analysis.ODE.picard_lindelof: 'No'
 analysis.analytic.basic: Yes mathlib4#4275 32253a1a1071173b33dc7d6a218cf722c6feb514
-analysis.analytic.composition: 'No'
+analysis.analytic.composition: No mathlib4#4572 ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
 analysis.analytic.inverse: 'No'
 analysis.analytic.isolated_zeros: 'No'
 analysis.analytic.linear: No mathlib4#4566 f2ce6086713c78a7f880485f7917ea547a215982

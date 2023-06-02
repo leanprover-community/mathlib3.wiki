@@ -3160,7 +3160,17 @@ analysis.analytic.basic:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
     repo: leanprover-community/mathlib
 analysis.analytic.composition:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Analytic/Composition.lean
+  mathlib4_pr: 4572
   ported: false
+  source:
+    commit: ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
+    repo: leanprover-community/mathlib
 analysis.analytic.inverse:
   ported: false
 analysis.analytic.isolated_zeros:
