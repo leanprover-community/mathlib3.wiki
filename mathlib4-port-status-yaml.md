@@ -990,14 +990,9 @@ algebra.gcd_monoid.finset:
     commit: 9003f28797c0664a49e4179487267c494477d853
     repo: leanprover-community/mathlib
 algebra.gcd_monoid.integrally_closed:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/GCDMonoid/IntegrallyClosed.lean
   mathlib4_pr: 4588
-  ported: false
+  ported: true
   source:
     commit: 2032a878972d5672e7c27c957e7a6e297b044973
     repo: leanprover-community/mathlib
@@ -1615,14 +1610,9 @@ algebra.lie.subalgebra:
     commit: 6d584f1709bedbed9175bd9350df46599bdd7213
     repo: leanprover-community/mathlib
 algebra.lie.submodule:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Lie/Submodule.lean
   mathlib4_pr: 3045
-  ported: false
+  ported: true
   source:
     commit: 9822b65bfc4ac74537d77ae318d27df1df662471
     repo: leanprover-community/mathlib
@@ -2819,7 +2809,15 @@ algebraic_geometry.Gamma_Spec_adjunction:
 algebraic_geometry.Scheme:
   ported: false
 algebraic_geometry.Spec:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/AlgebraicGeometry/Spec.lean
+  mathlib4_pr: 4599
   ported: false
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 algebraic_geometry.elliptic_curve.point:
   ported: false
 algebraic_geometry.elliptic_curve.weierstrass:
@@ -2831,12 +2829,9 @@ algebraic_geometry.gluing:
 algebraic_geometry.limits:
   ported: false
 algebraic_geometry.locally_ringed_space:
-  labels:
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicGeometry/LocallyRingedSpace.lean
   mathlib4_pr: 4589
-  ported: false
+  ported: true
   source:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
@@ -3633,14 +3628,9 @@ analysis.calculus.taylor:
     commit: 3a69562db5a458db8322b190ec8d9a8bbd8a5b14
     repo: leanprover-community/mathlib
 analysis.calculus.uniform_limits_deriv:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Calculus/UniformLimitsDeriv.lean
   mathlib4_pr: 4584
-  ported: false
+  ported: true
   source:
     commit: 3f655f5297b030a87d641ad4e825af8d9679eb0b
     repo: leanprover-community/mathlib
@@ -4125,7 +4115,12 @@ analysis.inner_product_space.symmetric:
     commit: 3f655f5297b030a87d641ad4e825af8d9679eb0b
     repo: leanprover-community/mathlib
 analysis.inner_product_space.two_dim:
+  mathlib4_file: Mathlib/Analysis/InnerProductSpace/TwoDim.lean
+  mathlib4_pr: 4602
   ported: false
+  source:
+    commit: cd8fafa2fac98e1a67097e8a91ad9901cfde48af
+    repo: leanprover-community/mathlib
 analysis.locally_convex.abs_convex:
   mathlib4_file: Mathlib/Analysis/LocallyConvex/AbsConvex.lean
   mathlib4_pr: 4320
@@ -4264,16 +4259,9 @@ analysis.normed.group.add_circle:
 analysis.normed.group.add_torsor:
   mathlib4_file: Mathlib/Analysis/Normed/Group/AddTorsor.lean
   mathlib4_pr: 3063
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4550
   ported: true
   source:
-    commit: 832a8ba8f10f11fea99367c469ff802e69a5b8ec
+    commit: 837f72de63ad6cd96519cde5f1ffd5ed8d280ad0
     repo: leanprover-community/mathlib
 analysis.normed.group.ball_sphere:
   mathlib4_file: Mathlib/Analysis/Normed/Group/BallSphere.lean
@@ -4390,16 +4378,9 @@ analysis.normed_space.M_structure:
 analysis.normed_space.add_torsor:
   mathlib4_file: Mathlib/Analysis/NormedSpace/AddTorsor.lean
   mathlib4_pr: 3477
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4550
   ported: true
   source:
-    commit: 78261225eb5cedc61c5c74ecb44e5b385d13b733
+    commit: 837f72de63ad6cd96519cde5f1ffd5ed8d280ad0
     repo: leanprover-community/mathlib
 analysis.normed_space.add_torsor_bases:
   ported: false
@@ -4656,14 +4637,9 @@ analysis.normed_space.star.basic:
 analysis.normed_space.star.continuous_functional_calculus:
   ported: false
 analysis.normed_space.star.exponential:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/Star/Exponential.lean
   mathlib4_pr: 4587
-  ported: false
+  ported: true
   source:
     commit: 1e3201306d4d9eb1fd54c60d7c4510ad5126f6f9
     repo: leanprover-community/mathlib
@@ -5256,7 +5232,17 @@ category_theory.bicategory.locally_discrete:
     commit: c9c9fa15fec7ca18e9ec97306fb8764bfe988a7e
     repo: leanprover-community/mathlib
 category_theory.bicategory.natural_transformation:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Bicategory/NaturalTransformation.lean
+  mathlib4_pr: 4594
   ported: false
+  source:
+    commit: 4ff75f5b8502275a4c2eb2d2f02bdf84d7fb8993
+    repo: leanprover-community/mathlib
 category_theory.bicategory.single_obj:
   mathlib4_file: Mathlib/CategoryTheory/Bicategory/SingleObj.lean
   mathlib4_pr: 4489
@@ -9465,16 +9451,9 @@ data.matrix.notation:
     message: Needs the ToLevel construction in mathlib4#3215
   mathlib4_file: Mathlib/Data/Matrix/Notation.lean
   mathlib4_pr: 3427
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4549
   ported: true
   source:
-    commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
+    commit: a99f85220eaf38f14f94e04699943e185a5e1d1a
     repo: leanprover-community/mathlib
 data.matrix.pequiv:
   mathlib4_file: Mathlib/Data/Matrix/PEquiv.lean
@@ -9675,7 +9654,12 @@ data.mv_polynomial.counit:
     commit: abb3121f210743a930dea73cd766d988079bdf8b
     repo: leanprover-community/mathlib
 data.mv_polynomial.derivation:
+  mathlib4_file: Mathlib/Data/MvPolynomial/Derivation.lean
+  mathlib4_pr: 4603
   ported: false
+  source:
+    commit: b608348ffaeb7f557f2fd46876037abafd326ff3
+    repo: leanprover-community/mathlib
 data.mv_polynomial.division:
   mathlib4_file: Mathlib/Data/MvPolynomial/Division.lean
   mathlib4_pr: 3100
@@ -11202,7 +11186,15 @@ data.set.n_ary:
     commit: 5e526d18cea33550268dcbbddcb822d5cde40654
     repo: leanprover-community/mathlib
 data.set.ncard:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  mathlib4_file: Mathlib/Data/Set/Ncard.lean
+  mathlib4_pr: 4591
   ported: false
+  source:
+    commit: 74c2af38a828107941029b03839882c5c6f87a04
+    repo: leanprover-community/mathlib
 data.set.opposite:
   mathlib4_file: Mathlib/Data/Set/Opposite.lean
   mathlib4_pr: 983
@@ -11696,7 +11688,17 @@ field_theory.finite.basic:
 field_theory.finite.galois_field:
   ported: false
 field_theory.finite.polynomial:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
+  mathlib4_file: Mathlib/FieldTheory/Finite/Polynomial.lean
+  mathlib4_pr: 4597
   ported: false
+  source:
+    commit: 5aa3c1de9f3c642eac76e11071c852766f220fd0
+    repo: leanprover-community/mathlib
 field_theory.finite.trace:
   ported: false
 field_theory.finiteness:
@@ -11729,8 +11731,8 @@ field_theory.laurent:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/FieldTheory/Laurent.lean
@@ -13040,16 +13042,9 @@ linear_algebra.matrix.absolute_value:
 linear_algebra.matrix.adjugate:
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Adjugate.lean
   mathlib4_pr: 3554
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4549
   ported: true
   source:
-    commit: 0e2aab2b0d521f060f62a14d2cf2e2c54e8491d6
+    commit: a99f85220eaf38f14f94e04699943e185a5e1d1a
     repo: leanprover-community/mathlib
 linear_algebra.matrix.basis:
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Basis.lean
@@ -13089,7 +13084,17 @@ linear_algebra.matrix.charpoly.coeff:
 linear_algebra.matrix.charpoly.eigs:
   ported: false
 linear_algebra.matrix.charpoly.finite_field:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/Charpoly/FiniteField.lean
+  mathlib4_pr: 4601
   ported: false
+  source:
+    commit: b95b8c7a484a298228805c72c142f6b062eb0d70
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.charpoly.linear_map:
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Charpoly/LinearMap.lean
   mathlib4_pr: 4172
@@ -13328,14 +13333,10 @@ linear_algebra.pi:
     repo: leanprover-community/mathlib
 linear_algebra.pi_tensor_product:
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: e899cd
-    name: WIP
-  - color: c5c5c5
-    name: please-adopt
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/PiTensorProduct.lean
   mathlib4_pr: 3361
   ported: false
@@ -14090,8 +14091,8 @@ measure_theory.integral.average:
   ported: false
 measure_theory.integral.bochner:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Integral/Bochner.lean
@@ -14262,21 +14263,24 @@ measure_theory.measure.hausdorff:
       '
   ported: false
 measure_theory.measure.lebesgue.basic:
-  labels:
-  - color: cc317c
-    name: help-wanted
-  - color: e899cd
-    name: WIP
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Measure/Lebesgue/Basic.lean
   mathlib4_pr: 4552
-  ported: false
+  ported: true
   source:
     commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
     repo: leanprover-community/mathlib
 measure_theory.measure.lebesgue.complex:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
+  mathlib4_file: Mathlib/MeasureTheory/Measure/Lebesgue/Complex.lean
+  mathlib4_pr: 4598
   ported: false
+  source:
+    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    repo: leanprover-community/mathlib
 measure_theory.measure.lebesgue.eq_haar:
   ported: false
 measure_theory.measure.lebesgue.integral:
@@ -14673,11 +14677,26 @@ number_theory.liouville.basic:
 number_theory.liouville.liouville_number:
   ported: false
 number_theory.liouville.liouville_with:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/NumberTheory/Liouville/LiouvilleWith.lean
+  mathlib4_pr: 4596
   ported: false
+  source:
+    commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
+    repo: leanprover-community/mathlib
 number_theory.liouville.measure:
   ported: false
 number_theory.liouville.residual:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/Liouville/Residual.lean
+  mathlib4_pr: 4592
+  ported: true
+  source:
+    commit: 32b08ef840dd25ca2e47e035c5da03ce16d2dc3c
+    repo: leanprover-community/mathlib
 number_theory.lucas_lehmer:
   mathlib4_file: Mathlib/NumberTheory/LucasLehmer.lean
   mathlib4_pr: 2988
@@ -15768,14 +15787,9 @@ probability.density:
 probability.ident_distrib:
   ported: false
 probability.independence.basic:
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Probability/Independence/Basic.lean
   mathlib4_pr: 4557
-  ported: false
+  ported: true
   source:
     commit: 2f8347015b12b0864dfaf366ec4909eb70c78740
     repo: leanprover-community/mathlib
@@ -16612,14 +16626,9 @@ ring_theory.polynomial.quotient:
     commit: 61d8b8248633da198afea97ae7a90ee63bdf8c1c
     repo: leanprover-community/mathlib
 ring_theory.polynomial.rational_root:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Polynomial/RationalRoot.lean
   mathlib4_pr: 4585
-  ported: false
+  ported: true
   source:
     commit: 62c0a4ef1441edb463095ea02a06e87f3dfe135c
     repo: leanprover-community/mathlib
@@ -16811,7 +16820,17 @@ ring_theory.valuation.integers:
     commit: 7b7da89322fe46a16bf03eeb345b0acfc73fe10e
     repo: leanprover-community/mathlib
 ring_theory.valuation.integral:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
+  mathlib4_file: Mathlib/RingTheory/Valuation/Integral.lean
+  mathlib4_pr: 4600
   ported: false
+  source:
+    commit: 9b2660e1b25419042c8da10bf411aa3c67f14383
+    repo: leanprover-community/mathlib
 ring_theory.valuation.quotient:
   mathlib4_file: Mathlib/RingTheory/Valuation/Quotient.lean
   mathlib4_pr: 3322
