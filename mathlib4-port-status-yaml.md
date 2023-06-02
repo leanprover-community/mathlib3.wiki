@@ -4932,10 +4932,10 @@ analysis.sum_integral_comparisons:
   ported: false
 analysis.von_neumann_algebra.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/VonNeumannAlgebra/Basic.lean
   mathlib4_pr: 4569
   ported: false
@@ -14666,6 +14666,11 @@ number_theory.legendre_symbol.zmod_char:
 number_theory.liouville.basic:
   comment:
     message: please wait for mathlib3#19126
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/NumberTheory/Liouville/Basic.lean
   mathlib4_pr: 4576
   ported: false
@@ -16270,10 +16275,10 @@ ring_theory.integral_domain:
     repo: leanprover-community/mathlib
 ring_theory.integrally_closed:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/IntegrallyClosed.lean
   mathlib4_pr: 4574
   ported: false
