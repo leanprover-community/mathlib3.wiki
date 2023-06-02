@@ -991,10 +991,10 @@ algebra.gcd_monoid.finset:
     repo: leanprover-community/mathlib
 algebra.gcd_monoid.integrally_closed:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/GCDMonoid/IntegrallyClosed.lean
   mathlib4_pr: 4588
   ported: false
