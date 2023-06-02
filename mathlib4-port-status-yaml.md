@@ -3621,7 +3621,19 @@ analysis.calculus.tangent_cone:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.calculus.taylor:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/Calculus/Taylor.lean
+  mathlib4_pr: 4582
   ported: false
+  source:
+    commit: 3a69562db5a458db8322b190ec8d9a8bbd8a5b14
+    repo: leanprover-community/mathlib
 analysis.calculus.uniform_limits_deriv:
   ported: false
 analysis.complex.abs_max:
@@ -4613,8 +4625,6 @@ analysis.normed_space.pi_Lp:
       name: easy
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 4581
   ported: true
   source:
@@ -11706,8 +11716,6 @@ field_theory.chevalley_warning:
   ported: false
 field_theory.finite.basic:
   labels:
-  - color: cc317c
-    name: help-wanted
   - color: e899cd
     name: WIP
   - color: 006B75
@@ -11752,8 +11760,6 @@ field_theory.krull_topology:
   ported: false
 field_theory.laurent:
   labels:
-  - color: cc317c
-    name: help-wanted
   - color: 1d76db
     name: blocked-by-other-PR
   - color: ffee44
