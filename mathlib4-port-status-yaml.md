@@ -2901,10 +2901,10 @@ algebraic_geometry.pullbacks:
   ported: false
 algebraic_geometry.ringed_space:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicGeometry/RingedSpace.lean
   mathlib4_pr: 4499
   ported: false
@@ -3320,8 +3320,6 @@ analysis.calculus.cont_diff:
     name: help-wanted
   - color: e899cd
     name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   mathlib4_file: Mathlib/Analysis/Calculus/ContDiff.lean
   mathlib4_pr: 4532
   ported: false
@@ -11662,6 +11660,11 @@ field_theory.cardinality:
 field_theory.chevalley_warning:
   ported: false
 field_theory.finite.basic:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/FieldTheory/Finite/Basic.lean
   mathlib4_pr: 4583
   ported: false
@@ -14131,12 +14134,10 @@ measure_theory.integral.set_integral:
   ported: false
 measure_theory.integral.set_to_l1:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Integral/SetToL1.lean
   mathlib4_pr: 4579
   ported: false
