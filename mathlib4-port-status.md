@@ -2563,7 +2563,7 @@ probability.conditional_probability: Yes mathlib4#3885 70fd9563a21e7b963887c9360
 probability.density: 'No'
 probability.ident_distrib: 'No'
 probability.independence.basic: Yes mathlib4#4557 2f8347015b12b0864dfaf366ec4909eb70c78740
-probability.independence.zero_one: 'No'
+probability.independence.zero_one: No mathlib4#4606 2f8347015b12b0864dfaf366ec4909eb70c78740
 probability.integration: 'No'
 probability.kernel.basic: 'No'
 probability.kernel.composition: 'No'
