@@ -4062,10 +4062,10 @@ analysis.inner_product_space.lax_milgram:
     repo: leanprover-community/mathlib
 analysis.inner_product_space.orientation:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/Orientation.lean
   mathlib4_pr: 4503
   ported: false
