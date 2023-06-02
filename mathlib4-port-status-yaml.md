@@ -11698,14 +11698,9 @@ field_theory.finite.basic:
 field_theory.finite.galois_field:
   ported: false
 field_theory.finite.polynomial:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/FieldTheory/Finite/Polynomial.lean
   mathlib4_pr: 4597
-  ported: false
+  ported: true
   source:
     commit: 5aa3c1de9f3c642eac76e11071c852766f220fd0
     repo: leanprover-community/mathlib
@@ -14275,14 +14270,9 @@ measure_theory.measure.lebesgue.basic:
     commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
     repo: leanprover-community/mathlib
 measure_theory.measure.lebesgue.complex:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Measure/Lebesgue/Complex.lean
   mathlib4_pr: 4598
-  ported: false
+  ported: true
   source:
     commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
     repo: leanprover-community/mathlib

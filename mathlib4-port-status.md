@@ -1859,7 +1859,7 @@ field_theory.cardinality: 'No'
 field_theory.chevalley_warning: 'No'
 field_theory.finite.basic: Yes mathlib4#4583 12a85fac627bea918960da036049d611b1a3ee43
 field_theory.finite.galois_field: 'No'
-field_theory.finite.polynomial: No mathlib4#4597 5aa3c1de9f3c642eac76e11071c852766f220fd0
+field_theory.finite.polynomial: Yes mathlib4#4597 5aa3c1de9f3c642eac76e11071c852766f220fd0
 field_theory.finite.trace: 'No'
 field_theory.finiteness: Yes mathlib4#3373 039a089d2a4b93c761b234f3e5f5aeb752bac60f
 field_theory.fixed: 'No'
@@ -2307,7 +2307,7 @@ measure_theory.measure.hausdorff: 'No Please wait for mathlib3#18981
 
   '
 measure_theory.measure.lebesgue.basic: Yes mathlib4#4552 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
-measure_theory.measure.lebesgue.complex: No mathlib4#4598 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+measure_theory.measure.lebesgue.complex: Yes mathlib4#4598 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.measure.lebesgue.eq_haar: 'No'
 measure_theory.measure.lebesgue.integral: 'No'
 measure_theory.measure.measure_space: Yes mathlib4#3324 343e80208d29d2d15f8050b929aa50fe4ce71b55
