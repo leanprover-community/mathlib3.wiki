@@ -9657,7 +9657,12 @@ data.mv_polynomial.counit:
     commit: abb3121f210743a930dea73cd766d988079bdf8b
     repo: leanprover-community/mathlib
 data.mv_polynomial.derivation:
-  ported: false
+  mathlib4_file: Mathlib/Data/MvPolynomial/Derivation.lean
+  mathlib4_pr: 4603
+  ported: true
+  source:
+    commit: b608348ffaeb7f557f2fd46876037abafd326ff3
+    repo: leanprover-community/mathlib
 data.mv_polynomial.division:
   mathlib4_file: Mathlib/Data/MvPolynomial/Division.lean
   mathlib4_pr: 3100
