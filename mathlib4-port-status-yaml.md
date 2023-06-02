@@ -9436,8 +9436,6 @@ data.matrix.notation:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 4549
   ported: true
   source:
@@ -13013,8 +13011,6 @@ linear_algebra.matrix.adjugate:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 4549
   ported: true
   source:
