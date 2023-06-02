@@ -3580,17 +3580,7 @@ analysis.calculus.iterated_deriv:
 analysis.calculus.lagrange_multipliers:
   ported: false
 analysis.calculus.lhopital:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/Analysis/Calculus/LHopital.lean
-  mathlib4_pr: 4556
   ported: false
-  source:
-    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
-    repo: leanprover-community/mathlib
 analysis.calculus.local_extr:
   mathlib4_file: Mathlib/Analysis/Calculus/LocalExtr.lean
   mathlib4_pr: 4247
