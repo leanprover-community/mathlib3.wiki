@@ -13991,17 +13991,7 @@ measure_theory.function.strongly_measurable.inner:
     commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
     repo: leanprover-community/mathlib
 measure_theory.function.strongly_measurable.lp:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/MeasureTheory/Function/StronglyMeasurable/Lp.lean
-  mathlib4_pr: 4578
   ported: false
-  source:
-    commit: f2ce6086713c78a7f880485f7917ea547a215982
-    repo: leanprover-community/mathlib
 measure_theory.function.uniform_integrable:
   mathlib4_file: Mathlib/MeasureTheory/Function/UniformIntegrable.lean
   mathlib4_pr: 4577
@@ -14123,17 +14113,7 @@ measure_theory.integral.riesz_markov_kakutani:
 measure_theory.integral.set_integral:
   ported: false
 measure_theory.integral.set_to_l1:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/MeasureTheory/Integral/SetToL1.lean
-  mathlib4_pr: 4579
   ported: false
-  source:
-    commit: f2ce6086713c78a7f880485f7917ea547a215982
-    repo: leanprover-community/mathlib
 measure_theory.integral.torus_integral:
   ported: false
 measure_theory.integral.vitali_caratheodory:
@@ -16580,7 +16560,17 @@ ring_theory.polynomial.quotient:
     commit: 61d8b8248633da198afea97ae7a90ee63bdf8c1c
     repo: leanprover-community/mathlib
 ring_theory.polynomial.rational_root:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Polynomial/RationalRoot.lean
+  mathlib4_pr: 4585
   ported: false
+  source:
+    commit: 62c0a4ef1441edb463095ea02a06e87f3dfe135c
+    repo: leanprover-community/mathlib
 ring_theory.polynomial.scale_roots:
   mathlib4_file: Mathlib/RingTheory/Polynomial/ScaleRoots.lean
   mathlib4_pr: 2841

@@ -2254,7 +2254,7 @@ measure_theory.function.special_functions.inner: Yes mathlib4#4377 bf6a01357ff56
 measure_theory.function.special_functions.is_R_or_C: Yes mathlib4#4194 83a66c8775fa14ee5180c85cab98e970956401ad
 measure_theory.function.strongly_measurable.basic: Yes mathlib4#4226 ef95945cd48c932c9e034872bd25c3c220d9c946
 measure_theory.function.strongly_measurable.inner: Yes mathlib4#4371 46b633fd842bef9469441c0209906f6dddd2b4f5
-measure_theory.function.strongly_measurable.lp: No mathlib4#4578 f2ce6086713c78a7f880485f7917ea547a215982
+measure_theory.function.strongly_measurable.lp: 'No'
 measure_theory.function.uniform_integrable: Yes mathlib4#4577 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
 measure_theory.group.action: Yes mathlib4#4431 f2ce6086713c78a7f880485f7917ea547a215982
 measure_theory.group.add_circle: 'No'
@@ -2285,7 +2285,7 @@ measure_theory.integral.peak_function: 'No'
 measure_theory.integral.periodic: 'No'
 measure_theory.integral.riesz_markov_kakutani: Yes mathlib4#4195 b2ff9a3d7a15fd5b0f060b135421d6a89a999c2f
 measure_theory.integral.set_integral: 'No'
-measure_theory.integral.set_to_l1: No mathlib4#4579 f2ce6086713c78a7f880485f7917ea547a215982
+measure_theory.integral.set_to_l1: 'No'
 measure_theory.integral.torus_integral: 'No'
 measure_theory.integral.vitali_caratheodory: 'No'
 measure_theory.lattice: Yes mathlib4#3824 a95b442734d137aef46c1871e147089877fd0f62
@@ -2730,7 +2730,7 @@ ring_theory.polynomial.hermite.gaussian: 'No'
 ring_theory.polynomial.opposites: Yes mathlib4#2868 63417e01fbc711beaf25fa73b6edb395c0cfddd0
 ring_theory.polynomial.pochhammer: Yes mathlib4#2733 53b216bcc1146df1c4a0a86877890ea9f1f01589
 ring_theory.polynomial.quotient: Yes mathlib4#3932 61d8b8248633da198afea97ae7a90ee63bdf8c1c
-ring_theory.polynomial.rational_root: 'No'
+ring_theory.polynomial.rational_root: No mathlib4#4585 62c0a4ef1441edb463095ea02a06e87f3dfe135c
 ring_theory.polynomial.scale_roots: Yes mathlib4#2841 40ac1b258344e0c2b4568dc37bfad937ec35a727
 ring_theory.polynomial.selmer: 'No'
 ring_theory.polynomial.tower: Yes mathlib4#2840 bb168510ef455e9280a152e7f31673cabd3d7496
