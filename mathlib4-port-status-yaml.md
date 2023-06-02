@@ -3174,6 +3174,8 @@ analysis.analytic.basic:
     repo: leanprover-community/mathlib
 analysis.analytic.composition:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: e899cd
     name: WIP
   - color: 006B75
