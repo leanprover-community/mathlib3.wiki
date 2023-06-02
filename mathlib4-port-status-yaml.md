@@ -13991,10 +13991,12 @@ measure_theory.function.simple_func_dense:
     repo: leanprover-community/mathlib
 measure_theory.function.simple_func_dense_lp:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/SimpleFuncDenseLp.lean
   mathlib4_pr: 4521
   ported: false
@@ -16243,7 +16245,19 @@ ring_theory.integral_domain:
     commit: 6e70e0d419bf686784937d64ed4bfde866ff229e
     repo: leanprover-community/mathlib
 ring_theory.integrally_closed:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/RingTheory/IntegrallyClosed.lean
+  mathlib4_pr: 4574
   ported: false
+  source:
+    commit: d35b4ff446f1421bd551fafa4b8efd98ac3ac408
+    repo: leanprover-community/mathlib
 ring_theory.is_adjoin_root:
   ported: false
 ring_theory.is_tensor_product:
