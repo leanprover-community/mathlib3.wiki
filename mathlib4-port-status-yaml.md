@@ -3618,7 +3618,17 @@ analysis.calculus.taylor:
     commit: 3a69562db5a458db8322b190ec8d9a8bbd8a5b14
     repo: leanprover-community/mathlib
 analysis.calculus.uniform_limits_deriv:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Calculus/UniformLimitsDeriv.lean
+  mathlib4_pr: 4584
   ported: false
+  source:
+    commit: 3f655f5297b030a87d641ad4e825af8d9679eb0b
+    repo: leanprover-community/mathlib
 analysis.complex.abs_max:
   ported: false
 analysis.complex.arg:
@@ -13993,8 +14003,6 @@ measure_theory.function.strongly_measurable.lp:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/StronglyMeasurable/Lp.lean
   mathlib4_pr: 4578
   ported: false
@@ -14123,8 +14131,12 @@ measure_theory.integral.set_integral:
   ported: false
 measure_theory.integral.set_to_l1:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Integral/SetToL1.lean
   mathlib4_pr: 4579
   ported: false

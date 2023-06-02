@@ -611,7 +611,7 @@ analysis.calculus.parametric_interval_integral: 'No'
 analysis.calculus.series: 'No'
 analysis.calculus.tangent_cone: Yes mathlib4#3636 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.calculus.taylor: Yes mathlib4#4582 3a69562db5a458db8322b190ec8d9a8bbd8a5b14
-analysis.calculus.uniform_limits_deriv: 'No'
+analysis.calculus.uniform_limits_deriv: No mathlib4#4584 3f655f5297b030a87d641ad4e825af8d9679eb0b
 analysis.complex.abs_max: 'No'
 analysis.complex.arg: Yes mathlib4#4355 45a46f4f03f8ae41491bf3605e8e0e363ba192fd
 analysis.complex.basic: Yes mathlib4#3930 3f655f5297b030a87d641ad4e825af8d9679eb0b
