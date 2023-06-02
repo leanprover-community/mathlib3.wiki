@@ -4251,8 +4251,8 @@ analysis.normed.group.add_torsor:
   mathlib4_pr: 3063
   mathlib4_sync_prs:
   - labels:
-    - color: f9d0c4
-      name: awaiting-author
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 4550
@@ -4377,8 +4377,8 @@ analysis.normed_space.add_torsor:
   mathlib4_pr: 3477
   mathlib4_sync_prs:
   - labels:
-    - color: f9d0c4
-      name: awaiting-author
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 4550
@@ -5554,10 +5554,12 @@ category_theory.essentially_small:
     repo: leanprover-community/mathlib
 category_theory.extensive:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/CategoryTheory/Extensive.lean
   mathlib4_pr: 4022
   ported: false
@@ -11809,8 +11811,6 @@ field_theory.ratfunc:
       name: mathlib-port
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 4580
   ported: true
   source:
