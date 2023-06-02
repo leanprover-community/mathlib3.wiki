@@ -3178,7 +3178,12 @@ analysis.analytic.inverse:
 analysis.analytic.isolated_zeros:
   ported: false
 analysis.analytic.linear:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Analytic/Linear.lean
+  mathlib4_pr: 4566
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.analytic.radius_liminf:
   mathlib4_file: Mathlib/Analysis/Analytic/RadiusLiminf.lean
   mathlib4_pr: 4559
@@ -3606,7 +3611,12 @@ analysis.calculus.tangent_cone:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.calculus.taylor:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/Taylor.lean
+  mathlib4_pr: 4582
+  ported: true
+  source:
+    commit: 3a69562db5a458db8322b190ec8d9a8bbd8a5b14
+    repo: leanprover-community/mathlib
 analysis.calculus.uniform_limits_deriv:
   ported: false
 analysis.complex.abs_max:
@@ -4044,7 +4054,12 @@ analysis.inner_product_space.lax_milgram:
     commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
     repo: leanprover-community/mathlib
 analysis.inner_product_space.orientation:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/InnerProductSpace/Orientation.lean
+  mathlib4_pr: 4503
+  ported: true
+  source:
+    commit: bd65478311e4dfd41f48bf38c7e3b02fb75d0163
+    repo: leanprover-community/mathlib
 analysis.inner_product_space.orthogonal:
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/Orthogonal.lean
   mathlib4_pr: 4363
@@ -4579,7 +4594,7 @@ analysis.normed_space.pi_Lp:
   mathlib4_pr: 4345
   ported: true
   source:
-    commit: 13bce9a6b6c44f6b4c91ac1c1d2a816e2533d395
+    commit: 9d013ad8430ddddd350cff5c3db830278ded3c79
     repo: leanprover-community/mathlib
 analysis.normed_space.pointwise:
   mathlib4_file: Mathlib/Analysis/NormedSpace/Pointwise.lean
@@ -5509,7 +5524,12 @@ category_theory.essentially_small:
     commit: f7707875544ef1f81b32cb68c79e0e24e45a0e76
     repo: leanprover-community/mathlib
 category_theory.extensive:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Extensive.lean
+  mathlib4_pr: 4022
+  ported: true
+  source:
+    commit: 178a32653e369dce2da68dc6b2694e385d484ef1
+    repo: leanprover-community/mathlib
 category_theory.filtered:
   mathlib4_file: Mathlib/CategoryTheory/Filtered.lean
   mathlib4_pr: 2493
@@ -10176,7 +10196,12 @@ data.ordmap.ordnode:
     commit: dd71334db81d0bd444af1ee339a29298bef40734
     repo: leanprover-community/mathlib
 data.ordmap.ordset:
-  ported: false
+  mathlib4_file: Mathlib/Data/Ordmap/Ordset.lean
+  mathlib4_pr: 4541
+  ported: true
+  source:
+    commit: 47b51515e69f59bca5cf34ef456e6000fe205a69
+    repo: leanprover-community/mathlib
 data.part:
   mathlib4_file: Mathlib/Data/Part.lean
   mathlib4_pr: 1007
@@ -13923,14 +13948,9 @@ measure_theory.function.simple_func_dense:
     commit: 7317149f12f55affbc900fc873d0d422485122b9
     repo: leanprover-community/mathlib
 measure_theory.function.simple_func_dense_lp:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Function/SimpleFuncDenseLp.lean
-  mathlib4_pr: 4579
-  ported: false
+  mathlib4_pr: 4521
+  ported: true
   source:
     commit: 5a2df4cd59cb31e97a516d4603a14bed5c2f9425
     repo: leanprover-community/mathlib
@@ -13973,8 +13993,6 @@ measure_theory.function.strongly_measurable.inner:
     repo: leanprover-community/mathlib
 measure_theory.function.strongly_measurable.lp:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Function/StronglyMeasurable/Lp.lean
@@ -13984,7 +14002,12 @@ measure_theory.function.strongly_measurable.lp:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 measure_theory.function.uniform_integrable:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Function/UniformIntegrable.lean
+  mathlib4_pr: 4577
+  ported: true
+  source:
+    commit: 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
+    repo: leanprover-community/mathlib
 measure_theory.group.action:
   mathlib4_file: Mathlib/MeasureTheory/Group/Action.lean
   mathlib4_pr: 4431
@@ -14100,8 +14123,6 @@ measure_theory.integral.set_integral:
   ported: false
 measure_theory.integral.set_to_l1:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Integral/SetToL1.lean
@@ -14608,7 +14629,12 @@ number_theory.legendre_symbol.zmod_char:
 number_theory.liouville.basic:
   comment:
     message: please wait for mathlib3#19126
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/Liouville/Basic.lean
+  mathlib4_pr: 4576
+  ported: true
+  source:
+    commit: 04e80bb7e8510958cd9aacd32fe2dc147af0b9f1
+    repo: leanprover-community/mathlib
 number_theory.liouville.liouville_number:
   ported: false
 number_theory.liouville.liouville_with:
@@ -15958,7 +15984,12 @@ ring_theory.dedekind_domain.pid:
 ring_theory.dedekind_domain.selmer_group:
   ported: false
 ring_theory.derivation.basic:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Derivation/Basic.lean
+  mathlib4_pr: 4575
+  ported: true
+  source:
+    commit: b608348ffaeb7f557f2fd46876037abafd326ff3
+    repo: leanprover-community/mathlib
 ring_theory.derivation.lie:
   ported: false
 ring_theory.derivation.to_square_zero:
@@ -17880,7 +17911,12 @@ topology.homeomorph:
     commit: 3b267e70a936eebb21ab546f49a8df34dd300b25
     repo: leanprover-community/mathlib
 topology.homotopy.H_spaces:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Homotopy/HSpaces.lean
+  mathlib4_pr: 4334
+  ported: true
+  source:
+    commit: 729d23f9e1640e1687141be89b106d3c8f9d10c0
+    repo: leanprover-community/mathlib
 topology.homotopy.basic:
   mathlib4_file: Mathlib/Topology/Homotopy/Basic.lean
   mathlib4_pr: 2825
