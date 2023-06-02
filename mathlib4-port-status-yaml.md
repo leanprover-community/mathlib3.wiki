@@ -3626,8 +3626,6 @@ analysis.calculus.taylor:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/Calculus/Taylor.lean
   mathlib4_pr: 4582
   ported: false
@@ -14074,10 +14072,12 @@ measure_theory.function.strongly_measurable.lp:
     repo: leanprover-community/mathlib
 measure_theory.function.uniform_integrable:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/UniformIntegrable.lean
   mathlib4_pr: 4577
   ported: false
