@@ -4931,8 +4931,8 @@ analysis.sum_integral_comparisons:
   ported: false
 analysis.von_neumann_algebra.basic:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/VonNeumannAlgebra/Basic.lean
