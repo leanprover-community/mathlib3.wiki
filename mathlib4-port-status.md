@@ -494,7 +494,7 @@ algebraic_geometry.projective_spectrum.structure_sheaf: 'No'
 algebraic_geometry.projective_spectrum.topology: Yes mathlib4#4171 d39590fc8728fbf6743249802486f8c91ffe07bc
 algebraic_geometry.properties: 'No'
 algebraic_geometry.pullbacks: 'No'
-algebraic_geometry.ringed_space: No mathlib4#4499 d39590fc8728fbf6743249802486f8c91ffe07bc
+algebraic_geometry.ringed_space: Yes mathlib4#4499 d39590fc8728fbf6743249802486f8c91ffe07bc
 algebraic_geometry.sheafed_space: Yes mathlib4#4405 f384f5d1a4e39f36817b8d22afff7b52af8121d1
 algebraic_geometry.stalks: Yes mathlib4#4498 d39590fc8728fbf6743249802486f8c91ffe07bc
 algebraic_geometry.structure_sheaf: Yes mathlib4#4522 d39590fc8728fbf6743249802486f8c91ffe07bc
@@ -1857,7 +1857,7 @@ field_theory.adjoin: 'No'
 field_theory.ax_grothendieck: Yes mathlib4#4237 4e529b03dd62b7b7d13806c3fb974d9d4848910e
 field_theory.cardinality: 'No'
 field_theory.chevalley_warning: 'No'
-field_theory.finite.basic: No mathlib4#4583 12a85fac627bea918960da036049d611b1a3ee43
+field_theory.finite.basic: Yes mathlib4#4583 12a85fac627bea918960da036049d611b1a3ee43
 field_theory.finite.galois_field: 'No'
 field_theory.finite.polynomial: 'No'
 field_theory.finite.trace: 'No'
