@@ -13995,6 +13995,8 @@ measure_theory.function.strongly_measurable.lp:
   labels:
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/MeasureTheory/Function/StronglyMeasurable/Lp.lean
   mathlib4_pr: 4578
   ported: false
