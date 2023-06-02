@@ -13991,7 +13991,12 @@ measure_theory.function.strongly_measurable.inner:
     commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
     repo: leanprover-community/mathlib
 measure_theory.function.strongly_measurable.lp:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Function/StronglyMeasurable/Lp.lean
+  mathlib4_pr: 4578
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 measure_theory.function.uniform_integrable:
   mathlib4_file: Mathlib/MeasureTheory/Function/UniformIntegrable.lean
   mathlib4_pr: 4577
@@ -14113,7 +14118,12 @@ measure_theory.integral.riesz_markov_kakutani:
 measure_theory.integral.set_integral:
   ported: false
 measure_theory.integral.set_to_l1:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Integral/SetToL1.lean
+  mathlib4_pr: 4579
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 measure_theory.integral.torus_integral:
   ported: false
 measure_theory.integral.vitali_caratheodory:
