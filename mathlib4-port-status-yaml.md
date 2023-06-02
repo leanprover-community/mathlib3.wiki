@@ -12745,7 +12745,7 @@ linear_algebra.alternating:
   mathlib4_pr: 3337
   ported: true
   source:
-    commit: 78fdf68dcd2fdb3fe64c0dd6f88926a49418a6ea
+    commit: bd65478311e4dfd41f48bf38c7e3b02fb75d0163
     repo: leanprover-community/mathlib
 linear_algebra.annihilating_polynomial:
   mathlib4_file: Mathlib/LinearAlgebra/AnnihilatingPolynomial.lean
@@ -12854,7 +12854,7 @@ linear_algebra.determinant:
   mathlib4_pr: 3694
   ported: true
   source:
-    commit: b1c23399f01266afe392a0d8f71f599a0dad4f7b
+    commit: bd65478311e4dfd41f48bf38c7e3b02fb75d0163
     repo: leanprover-community/mathlib
 linear_algebra.dfinsupp:
   mathlib4_file: Mathlib/LinearAlgebra/Dfinsupp.lean
