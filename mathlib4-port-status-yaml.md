@@ -3612,8 +3612,8 @@ analysis.calculus.taylor:
     repo: leanprover-community/mathlib
 analysis.calculus.uniform_limits_deriv:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Calculus/UniformLimitsDeriv.lean
