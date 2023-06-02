@@ -1616,10 +1616,10 @@ algebra.lie.subalgebra:
     repo: leanprover-community/mathlib
 algebra.lie.submodule:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Lie/Submodule.lean
   mathlib4_pr: 3045
   ported: false
@@ -3632,10 +3632,10 @@ analysis.calculus.taylor:
     repo: leanprover-community/mathlib
 analysis.calculus.uniform_limits_deriv:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Calculus/UniformLimitsDeriv.lean
   mathlib4_pr: 4584
   ported: false
@@ -4655,12 +4655,10 @@ analysis.normed_space.star.continuous_functional_calculus:
   ported: false
 analysis.normed_space.star.exponential:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/Star/Exponential.lean
   mathlib4_pr: 4587
   ported: false
