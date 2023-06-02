@@ -538,7 +538,7 @@ analysis.analytic.composition: No mathlib4#4572 ce11c3c2a285bbe6937e26d9792fda4e
 analysis.analytic.inverse: 'No'
 analysis.analytic.isolated_zeros: 'No'
 analysis.analytic.linear: No mathlib4#4566 f2ce6086713c78a7f880485f7917ea547a215982
-analysis.analytic.radius_liminf: No mathlib4#4559 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
+analysis.analytic.radius_liminf: Yes mathlib4#4559 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 analysis.analytic.uniqueness: 'No'
 analysis.asymptotics.asymptotic_equivalent: Yes mathlib4#3417 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.asymptotics.asymptotics: Yes mathlib4#3393 f2ce6086713c78a7f880485f7917ea547a215982
@@ -688,7 +688,7 @@ analysis.inner_product_space.conformal_linear_map: Yes mathlib4#4378 46b633fd842
 analysis.inner_product_space.dual: Yes mathlib4#4402 46b633fd842bef9469441c0209906f6dddd2b4f5
 analysis.inner_product_space.euclidean_dist: 'No'
 analysis.inner_product_space.gram_schmidt_ortho: Yes mathlib4#4473 1a4df69ca1a9a0e5e26bfe12e2b92814216016d0
-analysis.inner_product_space.l2_space: No mathlib4#4555 46b633fd842bef9469441c0209906f6dddd2b4f5
+analysis.inner_product_space.l2_space: Yes mathlib4#4555 46b633fd842bef9469441c0209906f6dddd2b4f5
 analysis.inner_product_space.lax_milgram: Yes mathlib4#4415 46b633fd842bef9469441c0209906f6dddd2b4f5
 analysis.inner_product_space.orientation: No mathlib4#4503 46b633fd842bef9469441c0209906f6dddd2b4f5
 analysis.inner_product_space.orthogonal: Yes mathlib4#4363 f0c8bf9245297a541f468be517f1bde6195105e9
@@ -2630,7 +2630,7 @@ ring_theory.dedekind_domain.ideal: 'No'
 ring_theory.dedekind_domain.integral_closure: 'No'
 ring_theory.dedekind_domain.pid: 'No'
 ring_theory.dedekind_domain.selmer_group: 'No'
-ring_theory.derivation.basic: 'No'
+ring_theory.derivation.basic: No mathlib4#4575 b608348ffaeb7f557f2fd46876037abafd326ff3
 ring_theory.derivation.lie: 'No'
 ring_theory.derivation.to_square_zero: 'No'
 ring_theory.discrete_valuation_ring.basic: Yes mathlib4#4156 c163ec99dfc664628ca15d215fce0a5b9c265b68

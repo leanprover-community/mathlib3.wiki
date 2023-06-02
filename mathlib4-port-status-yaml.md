@@ -3188,14 +3188,9 @@ analysis.analytic.linear:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.analytic.radius_liminf:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Analytic/RadiusLiminf.lean
   mathlib4_pr: 4559
-  ported: false
+  ported: true
   source:
     commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
     repo: leanprover-community/mathlib
@@ -3324,6 +3319,8 @@ analysis.calculus.conformal.normed_space:
     repo: leanprover-community/mathlib
 analysis.calculus.cont_diff:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: e899cd
     name: WIP
   - color: 1d76db
@@ -4051,14 +4048,9 @@ analysis.inner_product_space.gram_schmidt_ortho:
     commit: 1a4df69ca1a9a0e5e26bfe12e2b92814216016d0
     repo: leanprover-community/mathlib
 analysis.inner_product_space.l2_space:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/l2Space.lean
   mathlib4_pr: 4555
-  ported: false
+  ported: true
   source:
     commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
     repo: leanprover-community/mathlib
@@ -13995,8 +13987,6 @@ measure_theory.function.simple_func_dense_lp:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/SimpleFuncDenseLp.lean
   mathlib4_pr: 4521
   ported: false
@@ -16007,7 +15997,12 @@ ring_theory.dedekind_domain.pid:
 ring_theory.dedekind_domain.selmer_group:
   ported: false
 ring_theory.derivation.basic:
+  mathlib4_file: Mathlib/RingTheory/Derivation/Basic.lean
+  mathlib4_pr: 4575
   ported: false
+  source:
+    commit: b608348ffaeb7f557f2fd46876037abafd326ff3
+    repo: leanprover-community/mathlib
 ring_theory.derivation.lie:
   ported: false
 ring_theory.derivation.to_square_zero:
