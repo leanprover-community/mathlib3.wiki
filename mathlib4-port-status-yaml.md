@@ -4598,6 +4598,17 @@ analysis.normed_space.operator_norm:
 analysis.normed_space.pi_Lp:
   mathlib4_file: Mathlib/Analysis/NormedSpace/PiLp.lean
   mathlib4_pr: 4345
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: acff3f
+      name: easy
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 4581
   ported: true
   source:
     commit: 13bce9a6b6c44f6b4c91ac1c1d2a816e2533d395
