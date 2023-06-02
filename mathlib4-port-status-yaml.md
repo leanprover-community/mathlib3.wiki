@@ -11783,6 +11783,17 @@ field_theory.primitive_element:
 field_theory.ratfunc:
   mathlib4_file: Mathlib/FieldTheory/RatFunc.lean
   mathlib4_pr: 4293
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: 006B75
+      name: mathlib-port
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 4580
   ported: true
   source:
     commit: ec80bb1545ee17237ac0961a91bb2072780643c9
