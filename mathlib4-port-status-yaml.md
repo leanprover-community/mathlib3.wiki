@@ -6521,10 +6521,10 @@ category_theory.monoidal.Mon_:
   ported: false
 category_theory.monoidal.braided:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Braided.lean
   mathlib4_pr: 4560
   ported: false
