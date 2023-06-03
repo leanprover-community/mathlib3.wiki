@@ -269,7 +269,7 @@ algebra.homology.single: Yes mathlib4#3495 324a7502510e835cdbd3de1519b6c66b51fb2
 algebra.indicator_function: Yes mathlib4#1752 2445c98ae4b87eabebdde552593519b9b6dc350c
 algebra.invertible: Yes mathlib4#930 10b4e499f43088dd3bb7b5796184ad5216648ab1
 algebra.is_prime_pow: Yes mathlib4#1925 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-algebra.jordan.basic: No mathlib4#4625 70fd9563a21e7b963887c9360bd29b2393e6225a
+algebra.jordan.basic: Yes mathlib4#4625 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.lie.abelian: 'No'
 algebra.lie.base_change: 'No'
 algebra.lie.basic: Yes mathlib4#2262 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
