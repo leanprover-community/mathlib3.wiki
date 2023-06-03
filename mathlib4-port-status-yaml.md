@@ -4720,8 +4720,6 @@ analysis.normed_space.triv_sq_zero_ext:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/NormedSpace/TrivSqZeroExt.lean
   mathlib4_pr: 4626
   ported: false
@@ -11865,8 +11863,8 @@ field_theory.ratfunc:
   mathlib4_pr: 4293
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: 006B75
       name: mathlib-port
     - color: D4C5F9
