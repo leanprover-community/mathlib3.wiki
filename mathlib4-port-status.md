@@ -783,7 +783,8 @@ analysis.normed_space.star.matrix: 'No'
 analysis.normed_space.star.mul: Yes mathlib4#4147 b2ff9a3d7a15fd5b0f060b135421d6a89a999c2f
 analysis.normed_space.star.multiplier: Yes mathlib4#4312 ba5ff5ad5d120fb0ef094ad2994967e9bfaf5112
 analysis.normed_space.star.spectrum: 'No'
-analysis.normed_space.triv_sq_zero_ext: 'No Please wait for mathlib3#19049
+analysis.normed_space.triv_sq_zero_ext: 'No mathlib4#4626 88a563b158f59f2983cfad685664da95502e8cdd
+  Please wait for mathlib3#19049
 
   '
 analysis.normed_space.units: Yes mathlib4#3856 9a59dcb7a2d06bf55da57b9030169219980660cd
