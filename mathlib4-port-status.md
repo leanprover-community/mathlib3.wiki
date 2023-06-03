@@ -285,7 +285,7 @@ algebra.lie.matrix: 'No'
 algebra.lie.nilpotent: 'No'
 algebra.lie.non_unital_non_assoc_algebra: Yes mathlib4#2602 841ac1a3d9162bf51c6327812ecb6e5e71883ac4
 algebra.lie.normalizer: 'No'
-algebra.lie.of_associative: No mathlib4#4617 f0f3d964763ecd0090c9eb3ae0d15871d08781c4
+algebra.lie.of_associative: Yes mathlib4#4617 f0f3d964763ecd0090c9eb3ae0d15871d08781c4
 algebra.lie.quotient: 'No'
 algebra.lie.semisimple: 'No'
 algebra.lie.skew_adjoint: 'No'
@@ -1855,7 +1855,7 @@ field_theory.abel_ruffini: 'No'
 field_theory.adjoin: 'No'
 field_theory.ax_grothendieck: Yes mathlib4#4237 4e529b03dd62b7b7d13806c3fb974d9d4848910e
 field_theory.cardinality: 'No'
-field_theory.chevalley_warning: 'No'
+field_theory.chevalley_warning: No mathlib4#4619 e001509c11c4d0f549d91d89da95b4a0b43c714f
 field_theory.finite.basic: Yes mathlib4#4583 12a85fac627bea918960da036049d611b1a3ee43
 field_theory.finite.galois_field: 'No'
 field_theory.finite.polynomial: Yes mathlib4#4597 5aa3c1de9f3c642eac76e11071c852766f220fd0

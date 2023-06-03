@@ -1603,14 +1603,9 @@ algebra.lie.non_unital_non_assoc_algebra:
 algebra.lie.normalizer:
   ported: false
 algebra.lie.of_associative:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Lie/OfAssociative.lean
   mathlib4_pr: 4617
-  ported: false
+  ported: true
   source:
     commit: f0f3d964763ecd0090c9eb3ae0d15871d08781c4
     repo: leanprover-community/mathlib
@@ -3600,7 +3595,7 @@ analysis.calculus.fderiv_symmetric:
     name: WIP
   - color: 006B75
     name: mathlib-port
-  mathlib4_file: Mathlib/Analysis/Calculus/FderivSymmetric.lean
+  mathlib4_file: Mathlib/Analysis/Calculus/FDerivSymmetric.lean
   mathlib4_pr: 4616
   ported: false
   source:
@@ -9761,10 +9756,10 @@ data.mv_polynomial.monad:
     repo: leanprover-community/mathlib
 data.mv_polynomial.pderiv:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/MvPolynomial/PDeriv.lean
   mathlib4_pr: 4612
   ported: false
@@ -11746,7 +11741,19 @@ field_theory.ax_grothendieck:
 field_theory.cardinality:
   ported: false
 field_theory.chevalley_warning:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/FieldTheory/ChevalleyWarning.lean
+  mathlib4_pr: 4619
   ported: false
+  source:
+    commit: e001509c11c4d0f549d91d89da95b4a0b43c714f
+    repo: leanprover-community/mathlib
 field_theory.finite.basic:
   mathlib4_file: Mathlib/FieldTheory/Finite/Basic.lean
   mathlib4_pr: 4583
@@ -16059,10 +16066,10 @@ ring_theory.artinian:
     repo: leanprover-community/mathlib
 ring_theory.bezout:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Bezout.lean
   mathlib4_pr: 4607
   ported: false
@@ -16114,10 +16121,10 @@ ring_theory.dedekind_domain.adic_valuation:
   ported: false
 ring_theory.dedekind_domain.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/DedekindDomain/Basic.lean
   mathlib4_pr: 4608
   ported: false
