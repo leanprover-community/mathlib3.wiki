@@ -1588,8 +1588,6 @@ algebra.lie.ideal_operations:
     name: WIP
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Algebra/Lie/IdealOperations.lean
   mathlib4_pr: 4618
   ported: false
@@ -4525,8 +4523,6 @@ analysis.normed_space.dual_number:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/NormedSpace/DualNumber.lean
   mathlib4_pr: 4627
   ported: false
