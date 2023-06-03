@@ -554,7 +554,7 @@ analysis.box_integral.integrability: 'No'
 analysis.box_integral.partition.additive: Yes mathlib4#4054 70fd9563a21e7b963887c9360bd29b2393e6225a
 analysis.box_integral.partition.basic: Yes mathlib4#3438 84dc0bd6619acaea625086d6f53cb35cdd554219
 analysis.box_integral.partition.filter: Yes mathlib4#4126 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
-analysis.box_integral.partition.measure: 'No'
+analysis.box_integral.partition.measure: No mathlib4#4611 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 analysis.box_integral.partition.split: Yes mathlib4#3658 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
 analysis.box_integral.partition.subbox_induction: Yes mathlib4#4045 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.box_integral.partition.tagged: Yes mathlib4#3669 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f

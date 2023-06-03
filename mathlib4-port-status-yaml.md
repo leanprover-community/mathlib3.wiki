@@ -3284,7 +3284,17 @@ analysis.box_integral.partition.filter:
     commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
     repo: leanprover-community/mathlib
 analysis.box_integral.partition.measure:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/BoxIntegral/Partition/Measure.lean
+  mathlib4_pr: 4611
   ported: false
+  source:
+    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    repo: leanprover-community/mathlib
 analysis.box_integral.partition.split:
   mathlib4_file: Mathlib/Analysis/BoxIntegral/Partition/Split.lean
   mathlib4_pr: 3658
