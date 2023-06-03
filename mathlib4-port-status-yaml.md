@@ -2798,7 +2798,17 @@ algebra.support:
     commit: 29cb56a7b35f72758b05a30490e1f10bd62c35c1
     repo: leanprover-community/mathlib
 algebra.symmetrized:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Symmetrized.lean
+  mathlib4_pr: 4632
   ported: false
+  source:
+    commit: 933547832736be61a5de6576e22db351c6c2fbfd
+    repo: leanprover-community/mathlib
 algebra.triv_sq_zero_ext:
   mathlib4_file: Mathlib/Algebra/TrivSqZeroExt.lean
   mathlib4_pr: 2951

@@ -458,7 +458,7 @@ algebra.star.star_alg_hom: Yes mathlib4#2603 35882ddc66524b6980532a123a4ad4166db
 algebra.star.subalgebra: Yes mathlib4#2819 160ef3e338a2a4f21a280e4c152d4016156e516d
 algebra.star.unitary: Yes mathlib4#1436 247a102b14f3cebfee126293341af5f6bed00237
 algebra.support: Yes mathlib4#1747 29cb56a7b35f72758b05a30490e1f10bd62c35c1
-algebra.symmetrized: 'No'
+algebra.symmetrized: No mathlib4#4632 933547832736be61a5de6576e22db351c6c2fbfd
 algebra.triv_sq_zero_ext: Yes mathlib4#2951 ce7e9d53d4bbc38065db3b595cd5bd73c323bc1d
 algebra.tropical.basic: Yes mathlib4#1165 9116dd6709f303dcf781632e15fdef382b0fc579
 algebra.tropical.big_operators: Yes mathlib4#1760 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
