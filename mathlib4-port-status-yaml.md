@@ -4518,14 +4518,9 @@ analysis.normed_space.dual:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.normed_space.dual_number:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/DualNumber.lean
   mathlib4_pr: 4627
-  ported: false
+  ported: true
   source:
     commit: 806c0bb86f6128cfa2f702285727518eb5244390
     repo: leanprover-community/mathlib
