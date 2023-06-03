@@ -5133,14 +5133,9 @@ category_theory.action:
     commit: aa812bd12a4dbbd2c129b38205f222df282df26d
     repo: leanprover-community/mathlib
 category_theory.adhesive:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Adhesive.lean
   mathlib4_pr: 4622
-  ported: false
+  ported: true
   source:
     commit: afff1f24a6b68d0077c9d63782a1d093e337758c
     repo: leanprover-community/mathlib

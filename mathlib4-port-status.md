@@ -863,7 +863,7 @@ category_theory.abelian.right_derived: Yes mathlib4#4284 024a4231815538ac739f52d
 category_theory.abelian.subobject: Yes mathlib4#3607 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.abelian.transfer: Yes mathlib4#3424 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.action: Yes mathlib4#3657 aa812bd12a4dbbd2c129b38205f222df282df26d
-category_theory.adhesive: No mathlib4#4622 afff1f24a6b68d0077c9d63782a1d093e337758c
+category_theory.adhesive: Yes mathlib4#4622 afff1f24a6b68d0077c9d63782a1d093e337758c
 category_theory.adjunction.adjoint_functor_theorems: Yes mathlib4#3628 361aa777b4d262212c31d7c4a245ccb23645c156
 category_theory.adjunction.basic: Yes mathlib4#2198 d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
 category_theory.adjunction.comma: Yes mathlib4#2591 8a318021995877a44630c898d0b2bc376fceef3b
