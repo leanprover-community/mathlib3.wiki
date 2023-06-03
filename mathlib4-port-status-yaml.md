@@ -18454,7 +18454,12 @@ topology.metric_space.gluing:
     commit: e1a7bdeb4fd826b7e71d130d34988f0a2d26a177
     repo: leanprover-community/mathlib
 topology.metric_space.gromov_hausdorff:
+  mathlib4_file: Mathlib/Topology/MetricSpace/GromovHausdorff.lean
+  mathlib4_pr: 4635
   ported: false
+  source:
+    commit: 0c1f285a9f6e608ae2bdffa3f993eafb01eba829
+    repo: leanprover-community/mathlib
 topology.metric_space.gromov_hausdorff_realized:
   mathlib4_file: Mathlib/Topology/MetricSpace/GromovHausdorffRealized.lean
   mathlib4_pr: 4206

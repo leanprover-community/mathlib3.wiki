@@ -2996,7 +2996,7 @@ topology.metric_space.emetric_paracompact: Yes mathlib4#2599 57ac39bd365c2f80589
 topology.metric_space.emetric_space: Yes mathlib4#2407 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
 topology.metric_space.equicontinuity: Yes mathlib4#2638 f2ce6086713c78a7f880485f7917ea547a215982
 topology.metric_space.gluing: Yes mathlib4#2711 e1a7bdeb4fd826b7e71d130d34988f0a2d26a177
-topology.metric_space.gromov_hausdorff: 'No'
+topology.metric_space.gromov_hausdorff: No mathlib4#4635 0c1f285a9f6e608ae2bdffa3f993eafb01eba829
 topology.metric_space.gromov_hausdorff_realized: Yes mathlib4#4206 0c1f285a9f6e608ae2bdffa3f993eafb01eba829
 topology.metric_space.hausdorff_dimension: 'No'
 topology.metric_space.hausdorff_distance: Yes mathlib4#3313 bc91ed7093bf098d253401e69df601fc33dde156
