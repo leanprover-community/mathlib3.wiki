@@ -1586,8 +1586,6 @@ algebra.lie.ideal_operations:
   labels:
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/Lie/IdealOperations.lean
   mathlib4_pr: 4618
   ported: false
@@ -16651,7 +16649,17 @@ ring_theory.ore_localization.ore_set:
     commit: 422e70f7ce183d2900c586a8cda8381e788a0c62
     repo: leanprover-community/mathlib
 ring_theory.perfection:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Perfection.lean
+  mathlib4_pr: 4629
   ported: false
+  source:
+    commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
+    repo: leanprover-community/mathlib
 ring_theory.polynomial.basic:
   mathlib4_file: Mathlib/RingTheory/Polynomial/Basic.lean
   mathlib4_pr: 3067
