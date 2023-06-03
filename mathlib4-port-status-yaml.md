@@ -14694,14 +14694,9 @@ number_theory.fermat4:
     commit: 10b4e499f43088dd3bb7b5796184ad5216648ab1
     repo: leanprover-community/mathlib
 number_theory.fermat_psp:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/FermatPsp.lean
   mathlib4_pr: 4605
-  ported: false
+  ported: true
   source:
     commit: c0439b4877c24a117bfdd9e32faf62eee9b115eb
     repo: leanprover-community/mathlib
@@ -14775,6 +14770,9 @@ number_theory.liouville.liouville_with:
     commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
     repo: leanprover-community/mathlib
 number_theory.liouville.measure:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   mathlib4_file: Mathlib/NumberTheory/Liouville/Measure.lean
   mathlib4_pr: 4613
   ported: false

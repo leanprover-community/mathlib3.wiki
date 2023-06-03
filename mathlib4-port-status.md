@@ -2364,7 +2364,7 @@ number_theory.dioph: 'No'
 number_theory.diophantine_approximation: 'No'
 number_theory.divisors: Yes mathlib4#1912 e8638a0fcaf73e4500469f368ef9494e495099b3
 number_theory.fermat4: Yes mathlib4#3064 10b4e499f43088dd3bb7b5796184ad5216648ab1
-number_theory.fermat_psp: No mathlib4#4605 c0439b4877c24a117bfdd9e32faf62eee9b115eb
+number_theory.fermat_psp: Yes mathlib4#4605 c0439b4877c24a117bfdd9e32faf62eee9b115eb
 number_theory.frobenius_number: Yes mathlib4#1719 1126441d6bccf98c81214a0780c73d499f6721fe
 number_theory.function_field: 'No'
 number_theory.kummer_dedekind: 'No'
