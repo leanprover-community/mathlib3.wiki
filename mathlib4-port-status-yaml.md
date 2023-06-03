@@ -1590,17 +1590,7 @@ algebra.lie.ideal_operations:
     commit: 8983bec7cdf6cb2dd1f21315c8a34ab00d7b2f6d
     repo: leanprover-community/mathlib
 algebra.lie.matrix:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Algebra/Lie/Matrix.lean
-  mathlib4_pr: 4621
   ported: false
-  source:
-    commit: 55e2dfde0cff928ce5c70926a3f2c7dee3e2dd99
-    repo: leanprover-community/mathlib
 algebra.lie.nilpotent:
   ported: false
 algebra.lie.non_unital_non_assoc_algebra:
@@ -5131,8 +5121,6 @@ category_theory.adhesive:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/CategoryTheory/Adhesive.lean
   mathlib4_pr: 4622
   ported: false
@@ -16143,7 +16131,12 @@ ring_theory.derivation.basic:
     commit: b608348ffaeb7f557f2fd46876037abafd326ff3
     repo: leanprover-community/mathlib
 ring_theory.derivation.lie:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Derivation/Lie.lean
+  mathlib4_pr: 4620
+  ported: true
+  source:
+    commit: b608348ffaeb7f557f2fd46876037abafd326ff3
+    repo: leanprover-community/mathlib
 ring_theory.derivation.to_square_zero:
   mathlib4_file: Mathlib/RingTheory/Derivation/ToSquareZero.lean
   mathlib4_pr: 4614

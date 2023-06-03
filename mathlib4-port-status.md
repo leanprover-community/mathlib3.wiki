@@ -281,7 +281,7 @@ algebra.lie.direct_sum: 'No'
 algebra.lie.engel: 'No'
 algebra.lie.free: 'No'
 algebra.lie.ideal_operations: No mathlib4#4618 8983bec7cdf6cb2dd1f21315c8a34ab00d7b2f6d
-algebra.lie.matrix: No mathlib4#4621 55e2dfde0cff928ce5c70926a3f2c7dee3e2dd99
+algebra.lie.matrix: 'No'
 algebra.lie.nilpotent: 'No'
 algebra.lie.non_unital_non_assoc_algebra: Yes mathlib4#2602 841ac1a3d9162bf51c6327812ecb6e5e71883ac4
 algebra.lie.normalizer: 'No'
@@ -2631,7 +2631,7 @@ ring_theory.dedekind_domain.integral_closure: 'No'
 ring_theory.dedekind_domain.pid: 'No'
 ring_theory.dedekind_domain.selmer_group: 'No'
 ring_theory.derivation.basic: Yes mathlib4#4575 b608348ffaeb7f557f2fd46876037abafd326ff3
-ring_theory.derivation.lie: 'No'
+ring_theory.derivation.lie: Yes mathlib4#4620 b608348ffaeb7f557f2fd46876037abafd326ff3
 ring_theory.derivation.to_square_zero: Yes mathlib4#4614 b608348ffaeb7f557f2fd46876037abafd326ff3
 ring_theory.discrete_valuation_ring.basic: Yes mathlib4#4156 c163ec99dfc664628ca15d215fce0a5b9c265b68
 ring_theory.discrete_valuation_ring.tfae: 'No'
