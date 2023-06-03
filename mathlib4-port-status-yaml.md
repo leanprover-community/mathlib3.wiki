@@ -1563,8 +1563,6 @@ algebra.lie.abelian:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/Lie/Abelian.lean
   mathlib4_pr: 4631
   ported: false
@@ -3319,6 +3317,8 @@ analysis.box_integral.partition.measure:
   labels:
   - color: cc317c
     name: help-wanted
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/BoxIntegral/Partition/Measure.lean
@@ -5312,8 +5312,8 @@ category_theory.bicategory.locally_discrete:
     repo: leanprover-community/mathlib
 category_theory.bicategory.natural_transformation:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Bicategory/NaturalTransformation.lean
