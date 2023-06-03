@@ -4254,8 +4254,6 @@ analysis.normed.group.SemiNormedGroup:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/Normed/Group/SemiNormedGroup.lean
   mathlib4_pr: 4047
   ported: false
