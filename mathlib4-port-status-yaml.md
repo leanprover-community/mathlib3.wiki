@@ -3591,10 +3591,10 @@ analysis.calculus.fderiv_measurable:
     repo: leanprover-community/mathlib
 analysis.calculus.fderiv_symmetric:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Calculus/FDerivSymmetric.lean
   mathlib4_pr: 4616
   ported: false
@@ -11737,10 +11737,10 @@ field_theory.cardinality:
   ported: false
 field_theory.chevalley_warning:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/FieldTheory/ChevalleyWarning.lean
   mathlib4_pr: 4619
   ported: false
@@ -16131,7 +16131,19 @@ ring_theory.derivation.basic:
     commit: b608348ffaeb7f557f2fd46876037abafd326ff3
     repo: leanprover-community/mathlib
 ring_theory.derivation.lie:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/RingTheory/Derivation/Lie.lean
+  mathlib4_pr: 4620
   ported: false
+  source:
+    commit: b608348ffaeb7f557f2fd46876037abafd326ff3
+    repo: leanprover-community/mathlib
 ring_theory.derivation.to_square_zero:
   mathlib4_file: Mathlib/RingTheory/Derivation/ToSquareZero.lean
   mathlib4_pr: 4614
