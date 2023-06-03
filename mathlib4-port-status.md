@@ -481,7 +481,9 @@ algebraic_geometry.morphisms.quasi_compact: 'No'
 algebraic_geometry.morphisms.quasi_separated: 'No'
 algebraic_geometry.morphisms.ring_hom_properties: 'No'
 algebraic_geometry.morphisms.universally_closed: 'No'
-algebraic_geometry.open_immersion: 'No'
+algebraic_geometry.open_immersion: 'No please wait for mathlib3#19149
+
+  '
 algebraic_geometry.presheafed_space: Yes mathlib4#4093 d39590fc8728fbf6743249802486f8c91ffe07bc
 algebraic_geometry.presheafed_space.gluing: 'No'
 algebraic_geometry.presheafed_space.has_colimits: Yes mathlib4#4285 178a32653e369dce2da68dc6b2694e385d484ef1
