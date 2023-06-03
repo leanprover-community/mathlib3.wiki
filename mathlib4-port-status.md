@@ -280,7 +280,7 @@ algebra.lie.classical: 'No'
 algebra.lie.direct_sum: 'No'
 algebra.lie.engel: 'No'
 algebra.lie.free: 'No'
-algebra.lie.ideal_operations: 'No'
+algebra.lie.ideal_operations: Yes mathlib4#4618 8983bec7cdf6cb2dd1f21315c8a34ab00d7b2f6d
 algebra.lie.matrix: Yes mathlib4#4621 55e2dfde0cff928ce5c70926a3f2c7dee3e2dd99
 algebra.lie.nilpotent: 'No'
 algebra.lie.non_unital_non_assoc_algebra: Yes mathlib4#2602 841ac1a3d9162bf51c6327812ecb6e5e71883ac4

@@ -1583,7 +1583,12 @@ algebra.lie.engel:
 algebra.lie.free:
   ported: false
 algebra.lie.ideal_operations:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Lie/IdealOperations.lean
+  mathlib4_pr: 4618
+  ported: true
+  source:
+    commit: 8983bec7cdf6cb2dd1f21315c8a34ab00d7b2f6d
+    repo: leanprover-community/mathlib
 algebra.lie.matrix:
   mathlib4_file: Mathlib/Algebra/Lie/Matrix.lean
   mathlib4_pr: 4621
@@ -11798,8 +11803,6 @@ field_theory.krull_topology:
   ported: false
 field_theory.laurent:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: f9d0c4
     name: awaiting-author
   - color: 006B75
