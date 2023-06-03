@@ -9730,7 +9730,17 @@ data.mv_polynomial.monad:
     commit: 2f5b500a507264de86d666a5f87ddb976e2d8de4
     repo: leanprover-community/mathlib
 data.mv_polynomial.pderiv:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/MvPolynomial/Pderiv.lean
+  mathlib4_pr: 4612
   ported: false
+  source:
+    commit: 2f5b500a507264de86d666a5f87ddb976e2d8de4
+    repo: leanprover-community/mathlib
 data.mv_polynomial.polynomial:
   mathlib4_file: Mathlib/Data/MvPolynomial/Polynomial.lean
   mathlib4_pr: 3225
@@ -14708,7 +14718,12 @@ number_theory.liouville.liouville_with:
     commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
     repo: leanprover-community/mathlib
 number_theory.liouville.measure:
+  mathlib4_file: Mathlib/NumberTheory/Liouville/Measure.lean
+  mathlib4_pr: 4613
   ported: false
+  source:
+    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    repo: leanprover-community/mathlib
 number_theory.liouville.residual:
   mathlib4_file: Mathlib/NumberTheory/Liouville/Residual.lean
   mathlib4_pr: 4592

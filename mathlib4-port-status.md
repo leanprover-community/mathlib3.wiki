@@ -1561,7 +1561,7 @@ data.mv_polynomial.expand: Yes mathlib4#3261 5da451b4c96b4c2e122c0325a7fce17d62e
 data.mv_polynomial.funext: Yes mathlib4#3225 0b89934139d3be96f9dab477f10c20f9f93da580
 data.mv_polynomial.invertible: Yes mathlib4#2963 f6c030fea3c2809bb489bc8901f307bf6b4bf0c0
 data.mv_polynomial.monad: Yes mathlib4#2887 2f5b500a507264de86d666a5f87ddb976e2d8de4
-data.mv_polynomial.pderiv: 'No'
+data.mv_polynomial.pderiv: No mathlib4#4612 2f5b500a507264de86d666a5f87ddb976e2d8de4
 data.mv_polynomial.polynomial: Yes mathlib4#3225 0b89934139d3be96f9dab477f10c20f9f93da580
 data.mv_polynomial.rename: Yes mathlib4#2886 2f5b500a507264de86d666a5f87ddb976e2d8de4
 data.mv_polynomial.supported: Yes mathlib4#2972 2f5b500a507264de86d666a5f87ddb976e2d8de4
@@ -2381,7 +2381,7 @@ number_theory.liouville.basic: Yes mathlib4#4576 04e80bb7e8510958cd9aacd32fe2dc1
   please wait for mathlib3#19126
 number_theory.liouville.liouville_number: 'No'
 number_theory.liouville.liouville_with: Yes mathlib4#4596 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
-number_theory.liouville.measure: 'No'
+number_theory.liouville.measure: No mathlib4#4613 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 number_theory.liouville.residual: Yes mathlib4#4592 32b08ef840dd25ca2e47e035c5da03ce16d2dc3c
 number_theory.lucas_lehmer: Yes mathlib4#2988 10b4e499f43088dd3bb7b5796184ad5216648ab1
 number_theory.lucas_primality: Yes mathlib4#3166 70fd9563a21e7b963887c9360bd29b2393e6225a
