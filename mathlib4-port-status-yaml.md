@@ -1583,6 +1583,8 @@ algebra.lie.ideal_operations:
     name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Algebra/Lie/IdealOperations.lean
   mathlib4_pr: 4618
   ported: false
@@ -1590,7 +1592,12 @@ algebra.lie.ideal_operations:
     commit: 8983bec7cdf6cb2dd1f21315c8a34ab00d7b2f6d
     repo: leanprover-community/mathlib
 algebra.lie.matrix:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Lie/Matrix.lean
+  mathlib4_pr: 4621
+  ported: true
+  source:
+    commit: 55e2dfde0cff928ce5c70926a3f2c7dee3e2dd99
+    repo: leanprover-community/mathlib
 algebra.lie.nilpotent:
   ported: false
 algebra.lie.non_unital_non_assoc_algebra:
