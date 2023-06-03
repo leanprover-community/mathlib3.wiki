@@ -1558,7 +1558,19 @@ algebra.jordan.basic:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 algebra.lie.abelian:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Algebra/Lie/Abelian.lean
+  mathlib4_pr: 4631
   ported: false
+  source:
+    commit: 8983bec7cdf6cb2dd1f21315c8a34ab00d7b2f6d
+    repo: leanprover-community/mathlib
 algebra.lie.base_change:
   ported: false
 algebra.lie.basic:
