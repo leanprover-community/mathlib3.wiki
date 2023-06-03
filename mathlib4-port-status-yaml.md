@@ -5127,8 +5127,12 @@ category_theory.action:
     repo: leanprover-community/mathlib
 category_theory.adhesive:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/CategoryTheory/Adhesive.lean
   mathlib4_pr: 4622
   ported: false
@@ -16139,17 +16143,7 @@ ring_theory.derivation.basic:
     commit: b608348ffaeb7f557f2fd46876037abafd326ff3
     repo: leanprover-community/mathlib
 ring_theory.derivation.lie:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/RingTheory/Derivation/Lie.lean
-  mathlib4_pr: 4620
   ported: false
-  source:
-    commit: b608348ffaeb7f557f2fd46876037abafd326ff3
-    repo: leanprover-community/mathlib
 ring_theory.derivation.to_square_zero:
   mathlib4_file: Mathlib/RingTheory/Derivation/ToSquareZero.lean
   mathlib4_pr: 4614
