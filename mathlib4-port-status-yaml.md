@@ -1552,10 +1552,10 @@ algebra.is_prime_pow:
     repo: leanprover-community/mathlib
 algebra.jordan.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Jordan/Basic.lean
   mathlib4_pr: 4625
   ported: false
@@ -5134,10 +5134,10 @@ category_theory.action:
     repo: leanprover-community/mathlib
 category_theory.adhesive:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Adhesive.lean
   mathlib4_pr: 4622
   ported: false
