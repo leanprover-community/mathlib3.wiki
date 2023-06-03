@@ -4715,17 +4715,7 @@ analysis.normed_space.triv_sq_zero_ext:
     message: 'Please wait for mathlib3#19049
 
       '
-  labels:
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/Analysis/NormedSpace/TrivSqZeroExt.lean
-  mathlib4_pr: 4626
   ported: false
-  source:
-    commit: 88a563b158f59f2983cfad685664da95502e8cdd
-    repo: leanprover-community/mathlib
 analysis.normed_space.units:
   mathlib4_file: Mathlib/Analysis/NormedSpace/Units.lean
   mathlib4_pr: 3856
