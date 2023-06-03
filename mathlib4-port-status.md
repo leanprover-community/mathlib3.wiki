@@ -280,7 +280,7 @@ algebra.lie.classical: 'No'
 algebra.lie.direct_sum: 'No'
 algebra.lie.engel: 'No'
 algebra.lie.free: 'No'
-algebra.lie.ideal_operations: No mathlib4#4618 8983bec7cdf6cb2dd1f21315c8a34ab00d7b2f6d
+algebra.lie.ideal_operations: 'No'
 algebra.lie.matrix: Yes mathlib4#4621 55e2dfde0cff928ce5c70926a3f2c7dee3e2dd99
 algebra.lie.nilpotent: 'No'
 algebra.lie.non_unital_non_assoc_algebra: Yes mathlib4#2602 841ac1a3d9162bf51c6327812ecb6e5e71883ac4
@@ -1878,7 +1878,7 @@ field_theory.normal: 'No'
 field_theory.perfect_closure: Yes mathlib4#2879 70fd9563a21e7b963887c9360bd29b2393e6225a
 field_theory.polynomial_galois_group: 'No'
 field_theory.primitive_element: 'No'
-field_theory.ratfunc: Yes mathlib4#4293 ec80bb1545ee17237ac0961a91bb2072780643c9
+field_theory.ratfunc: Yes mathlib4#4293 67237461d7cbf410706a6a06f4d40cbb594c32dc
 field_theory.separable: Yes mathlib4#4272 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 field_theory.separable_degree: Yes mathlib4#4287 d11893b411025250c8e61ff2f12ccbd7ee35ab15
 field_theory.splitting_field: No mathlib4#4339 b353176c24d96c23f0ce1cc63efc3f55019702d9
@@ -2627,7 +2627,7 @@ ring_theory.dedekind_domain.basic: Yes mathlib4#4608 926daa81fd8acb2a04e15572c4f
 ring_theory.dedekind_domain.dvr: 'No'
 ring_theory.dedekind_domain.factorization: 'No'
 ring_theory.dedekind_domain.finite_adele_ring: 'No'
-ring_theory.dedekind_domain.ideal: 'No'
+ring_theory.dedekind_domain.ideal: No mathlib4#4630 2bbc7e3884ba234309d2a43b19144105a753292e
 ring_theory.dedekind_domain.integral_closure: 'No'
 ring_theory.dedekind_domain.pid: 'No'
 ring_theory.dedekind_domain.selmer_group: 'No'

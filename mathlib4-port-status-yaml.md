@@ -1583,17 +1583,7 @@ algebra.lie.engel:
 algebra.lie.free:
   ported: false
 algebra.lie.ideal_operations:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Algebra/Lie/IdealOperations.lean
-  mathlib4_pr: 4618
   ported: false
-  source:
-    commit: 8983bec7cdf6cb2dd1f21315c8a34ab00d7b2f6d
-    repo: leanprover-community/mathlib
 algebra.lie.matrix:
   mathlib4_file: Mathlib/Algebra/Lie/Matrix.lean
   mathlib4_pr: 4621
@@ -11859,20 +11849,9 @@ field_theory.primitive_element:
 field_theory.ratfunc:
   mathlib4_file: Mathlib/FieldTheory/RatFunc.lean
   mathlib4_pr: 4293
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 006B75
-      name: mathlib-port
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4580
   ported: true
   source:
-    commit: ec80bb1545ee17237ac0961a91bb2072780643c9
+    commit: 67237461d7cbf410706a6a06f4d40cbb594c32dc
     repo: leanprover-community/mathlib
 field_theory.separable:
   mathlib4_file: Mathlib/FieldTheory/Separable.lean
@@ -16131,7 +16110,17 @@ ring_theory.dedekind_domain.factorization:
 ring_theory.dedekind_domain.finite_adele_ring:
   ported: false
 ring_theory.dedekind_domain.ideal:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/DedekindDomain/Ideal.lean
+  mathlib4_pr: 4630
   ported: false
+  source:
+    commit: 2bbc7e3884ba234309d2a43b19144105a753292e
+    repo: leanprover-community/mathlib
 ring_theory.dedekind_domain.integral_closure:
   ported: false
 ring_theory.dedekind_domain.pid:
