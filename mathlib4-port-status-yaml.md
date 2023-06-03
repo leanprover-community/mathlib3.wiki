@@ -1578,7 +1578,17 @@ algebra.lie.engel:
 algebra.lie.free:
   ported: false
 algebra.lie.ideal_operations:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Lie/IdealOperations.lean
+  mathlib4_pr: 4618
   ported: false
+  source:
+    commit: 8983bec7cdf6cb2dd1f21315c8a34ab00d7b2f6d
+    repo: leanprover-community/mathlib
 algebra.lie.matrix:
   ported: false
 algebra.lie.nilpotent:
@@ -1594,10 +1604,10 @@ algebra.lie.normalizer:
   ported: false
 algebra.lie.of_associative:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Lie/OfAssociative.lean
   mathlib4_pr: 4617
   ported: false
@@ -14732,10 +14742,10 @@ number_theory.liouville.basic:
     repo: leanprover-community/mathlib
 number_theory.liouville.liouville_number:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/Liouville/LiouvilleNumber.lean
   mathlib4_pr: 4615
   ported: false
@@ -16139,10 +16149,10 @@ ring_theory.derivation.lie:
   ported: false
 ring_theory.derivation.to_square_zero:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Derivation/ToSquareZero.lean
   mathlib4_pr: 4614
   ported: false
