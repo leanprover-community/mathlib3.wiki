@@ -1551,7 +1551,19 @@ algebra.is_prime_pow:
     commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
     repo: leanprover-community/mathlib
 algebra.jordan.basic:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Algebra/Jordan/Basic.lean
+  mathlib4_pr: 4625
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 algebra.lie.abelian:
   ported: false
 algebra.lie.base_change:
@@ -18805,8 +18817,6 @@ topology.sheaves.sheafify:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/Sheaves/Sheafify.lean
   mathlib4_pr: 4624
   ported: false
