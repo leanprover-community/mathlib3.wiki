@@ -281,7 +281,7 @@ algebra.lie.direct_sum: 'No'
 algebra.lie.engel: 'No'
 algebra.lie.free: 'No'
 algebra.lie.ideal_operations: No mathlib4#4618 8983bec7cdf6cb2dd1f21315c8a34ab00d7b2f6d
-algebra.lie.matrix: 'No'
+algebra.lie.matrix: No mathlib4#4621 55e2dfde0cff928ce5c70926a3f2c7dee3e2dd99
 algebra.lie.nilpotent: 'No'
 algebra.lie.non_unital_non_assoc_algebra: Yes mathlib4#2602 841ac1a3d9162bf51c6327812ecb6e5e71883ac4
 algebra.lie.normalizer: 'No'
@@ -596,7 +596,7 @@ analysis.calculus.fderiv.restrict_scalars: Yes mathlib4#4186 e3fb84046afd187b710
 analysis.calculus.fderiv.star: Yes mathlib4#4301 ad84a13c884fd19e286fb7abb36f4b9ba7e2f615
 analysis.calculus.fderiv_analytic: No mathlib4#4568 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.fderiv_measurable: Yes mathlib4#4468 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
-analysis.calculus.fderiv_symmetric: No mathlib4#4616 2c1d8ca2812b64f88992a5294ea3dba144755cd1
+analysis.calculus.fderiv_symmetric: 'No'
 analysis.calculus.formal_multilinear_series: Yes mathlib4#4114 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.calculus.implicit: 'No'
 analysis.calculus.inverse: 'No'
@@ -1855,7 +1855,7 @@ field_theory.abel_ruffini: 'No'
 field_theory.adjoin: 'No'
 field_theory.ax_grothendieck: Yes mathlib4#4237 4e529b03dd62b7b7d13806c3fb974d9d4848910e
 field_theory.cardinality: 'No'
-field_theory.chevalley_warning: No mathlib4#4619 e001509c11c4d0f549d91d89da95b4a0b43c714f
+field_theory.chevalley_warning: 'No'
 field_theory.finite.basic: Yes mathlib4#4583 12a85fac627bea918960da036049d611b1a3ee43
 field_theory.finite.galois_field: 'No'
 field_theory.finite.polynomial: Yes mathlib4#4597 5aa3c1de9f3c642eac76e11071c852766f220fd0

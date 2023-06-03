@@ -1590,7 +1590,19 @@ algebra.lie.ideal_operations:
     commit: 8983bec7cdf6cb2dd1f21315c8a34ab00d7b2f6d
     repo: leanprover-community/mathlib
 algebra.lie.matrix:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Algebra/Lie/Matrix.lean
+  mathlib4_pr: 4621
   ported: false
+  source:
+    commit: 55e2dfde0cff928ce5c70926a3f2c7dee3e2dd99
+    repo: leanprover-community/mathlib
 algebra.lie.nilpotent:
   ported: false
 algebra.lie.non_unital_non_assoc_algebra:
@@ -3590,17 +3602,7 @@ analysis.calculus.fderiv_measurable:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
 analysis.calculus.fderiv_symmetric:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Analysis/Calculus/FDerivSymmetric.lean
-  mathlib4_pr: 4616
   ported: false
-  source:
-    commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
-    repo: leanprover-community/mathlib
 analysis.calculus.formal_multilinear_series:
   mathlib4_file: Mathlib/Analysis/Calculus/FormalMultilinearSeries.lean
   mathlib4_pr: 4114
@@ -11736,17 +11738,7 @@ field_theory.ax_grothendieck:
 field_theory.cardinality:
   ported: false
 field_theory.chevalley_warning:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/FieldTheory/ChevalleyWarning.lean
-  mathlib4_pr: 4619
   ported: false
-  source:
-    commit: e001509c11c4d0f549d91d89da95b4a0b43c714f
-    repo: leanprover-community/mathlib
 field_theory.finite.basic:
   mathlib4_file: Mathlib/FieldTheory/Finite/Basic.lean
   mathlib4_pr: 4583
@@ -16136,8 +16128,6 @@ ring_theory.derivation.lie:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/Derivation/Lie.lean
   mathlib4_pr: 4620
   ported: false
