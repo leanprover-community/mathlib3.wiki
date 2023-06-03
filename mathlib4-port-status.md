@@ -1561,7 +1561,7 @@ data.mv_polynomial.expand: Yes mathlib4#3261 5da451b4c96b4c2e122c0325a7fce17d62e
 data.mv_polynomial.funext: Yes mathlib4#3225 0b89934139d3be96f9dab477f10c20f9f93da580
 data.mv_polynomial.invertible: Yes mathlib4#2963 f6c030fea3c2809bb489bc8901f307bf6b4bf0c0
 data.mv_polynomial.monad: Yes mathlib4#2887 2f5b500a507264de86d666a5f87ddb976e2d8de4
-data.mv_polynomial.pderiv: No mathlib4#4612 2f5b500a507264de86d666a5f87ddb976e2d8de4
+data.mv_polynomial.pderiv: Yes mathlib4#4612 2f5b500a507264de86d666a5f87ddb976e2d8de4
 data.mv_polynomial.polynomial: Yes mathlib4#3225 0b89934139d3be96f9dab477f10c20f9f93da580
 data.mv_polynomial.rename: Yes mathlib4#2886 2f5b500a507264de86d666a5f87ddb976e2d8de4
 data.mv_polynomial.supported: Yes mathlib4#2972 2f5b500a507264de86d666a5f87ddb976e2d8de4
@@ -2379,7 +2379,7 @@ number_theory.legendre_symbol.quadratic_reciprocity: 'No'
 number_theory.legendre_symbol.zmod_char: Yes mathlib4#4205 70fd9563a21e7b963887c9360bd29b2393e6225a
 number_theory.liouville.basic: Yes mathlib4#4576 04e80bb7e8510958cd9aacd32fe2dc147af0b9f1
   please wait for mathlib3#19126
-number_theory.liouville.liouville_number: No mathlib4#4615 04e80bb7e8510958cd9aacd32fe2dc147af0b9f1
+number_theory.liouville.liouville_number: Yes mathlib4#4615 04e80bb7e8510958cd9aacd32fe2dc147af0b9f1
 number_theory.liouville.liouville_with: Yes mathlib4#4596 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 number_theory.liouville.measure: No mathlib4#4613 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 number_theory.liouville.residual: Yes mathlib4#4592 32b08ef840dd25ca2e47e035c5da03ce16d2dc3c
@@ -2612,7 +2612,7 @@ ring_theory.algebra_tower: Yes mathlib4#2586 94825b2b0b982306be14d891c4f063a1eca
 ring_theory.algebraic: Yes mathlib4#4217 2196ab363eb097c008d4497125e0dde23fb36db2
 ring_theory.algebraic_independent: Yes mathlib4#4263 949dc57e616a621462062668c9f39e4e17b64b69
 ring_theory.artinian: Yes mathlib4#4104 210657c4ea4a4a7b234392f70a3a2a83346dfa90
-ring_theory.bezout: No mathlib4#4607 6623e6af705e97002a9054c1c05a980180276fc1
+ring_theory.bezout: Yes mathlib4#4607 6623e6af705e97002a9054c1c05a980180276fc1
 ring_theory.chain_of_divisors: Yes mathlib4#3056 f694c7dead66f5d4c80f446c796a5aad14707f0e
 ring_theory.class_group: 'No'
 ring_theory.complex: 'No'
@@ -2622,7 +2622,7 @@ ring_theory.coprime.ideal: Yes mathlib4#2903 2bbc7e3884ba234309d2a43b19144105a75
 ring_theory.coprime.lemmas: Yes mathlib4#1692 509de852e1de55e1efa8eacfa11df0823f26f226
 ring_theory.dedekind_domain.S_integer: 'No'
 ring_theory.dedekind_domain.adic_valuation: 'No'
-ring_theory.dedekind_domain.basic: No mathlib4#4608 926daa81fd8acb2a04e15572c4ff20af2753c2ae
+ring_theory.dedekind_domain.basic: Yes mathlib4#4608 926daa81fd8acb2a04e15572c4ff20af2753c2ae
 ring_theory.dedekind_domain.dvr: 'No'
 ring_theory.dedekind_domain.factorization: 'No'
 ring_theory.dedekind_domain.finite_adele_ring: 'No'
@@ -2632,7 +2632,7 @@ ring_theory.dedekind_domain.pid: 'No'
 ring_theory.dedekind_domain.selmer_group: 'No'
 ring_theory.derivation.basic: Yes mathlib4#4575 b608348ffaeb7f557f2fd46876037abafd326ff3
 ring_theory.derivation.lie: 'No'
-ring_theory.derivation.to_square_zero: No mathlib4#4614 b608348ffaeb7f557f2fd46876037abafd326ff3
+ring_theory.derivation.to_square_zero: Yes mathlib4#4614 b608348ffaeb7f557f2fd46876037abafd326ff3
 ring_theory.discrete_valuation_ring.basic: Yes mathlib4#4156 c163ec99dfc664628ca15d215fce0a5b9c265b68
 ring_theory.discrete_valuation_ring.tfae: 'No'
 ring_theory.discriminant: 'No'

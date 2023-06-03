@@ -3591,8 +3591,8 @@ analysis.calculus.fderiv_measurable:
     repo: leanprover-community/mathlib
 analysis.calculus.fderiv_symmetric:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Calculus/FDerivSymmetric.lean
@@ -9755,14 +9755,9 @@ data.mv_polynomial.monad:
     commit: 2f5b500a507264de86d666a5f87ddb976e2d8de4
     repo: leanprover-community/mathlib
 data.mv_polynomial.pderiv:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/MvPolynomial/PDeriv.lean
   mathlib4_pr: 4612
-  ported: false
+  ported: true
   source:
     commit: 2f5b500a507264de86d666a5f87ddb976e2d8de4
     repo: leanprover-community/mathlib
@@ -11746,8 +11741,6 @@ field_theory.chevalley_warning:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/FieldTheory/ChevalleyWarning.lean
   mathlib4_pr: 4619
   ported: false
@@ -14748,14 +14741,9 @@ number_theory.liouville.basic:
     commit: 04e80bb7e8510958cd9aacd32fe2dc147af0b9f1
     repo: leanprover-community/mathlib
 number_theory.liouville.liouville_number:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/Liouville/LiouvilleNumber.lean
   mathlib4_pr: 4615
-  ported: false
+  ported: true
   source:
     commit: 04e80bb7e8510958cd9aacd32fe2dc147af0b9f1
     repo: leanprover-community/mathlib
@@ -16065,14 +16053,9 @@ ring_theory.artinian:
     commit: 210657c4ea4a4a7b234392f70a3a2a83346dfa90
     repo: leanprover-community/mathlib
 ring_theory.bezout:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Bezout.lean
   mathlib4_pr: 4607
-  ported: false
+  ported: true
   source:
     commit: 6623e6af705e97002a9054c1c05a980180276fc1
     repo: leanprover-community/mathlib
@@ -16120,14 +16103,9 @@ ring_theory.dedekind_domain.S_integer:
 ring_theory.dedekind_domain.adic_valuation:
   ported: false
 ring_theory.dedekind_domain.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/DedekindDomain/Basic.lean
   mathlib4_pr: 4608
-  ported: false
+  ported: true
   source:
     commit: 926daa81fd8acb2a04e15572c4ff20af2753c2ae
     repo: leanprover-community/mathlib
@@ -16155,14 +16133,9 @@ ring_theory.derivation.basic:
 ring_theory.derivation.lie:
   ported: false
 ring_theory.derivation.to_square_zero:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Derivation/ToSquareZero.lean
   mathlib4_pr: 4614
-  ported: false
+  ported: true
   source:
     commit: b608348ffaeb7f557f2fd46876037abafd326ff3
     repo: leanprover-community/mathlib
