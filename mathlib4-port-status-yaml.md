@@ -4520,7 +4520,19 @@ analysis.normed_space.dual:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.normed_space.dual_number:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/NormedSpace/DualNumber.lean
+  mathlib4_pr: 4627
   ported: false
+  source:
+    commit: 806c0bb86f6128cfa2f702285727518eb5244390
+    repo: leanprover-community/mathlib
 analysis.normed_space.enorm:
   labels:
   - color: cc317c
@@ -4715,7 +4727,12 @@ analysis.normed_space.triv_sq_zero_ext:
     message: 'Please wait for mathlib3#19049
 
       '
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/TrivSqZeroExt.lean
+  mathlib4_pr: 4626
+  ported: true
+  source:
+    commit: 88a563b158f59f2983cfad685664da95502e8cdd
+    repo: leanprover-community/mathlib
 analysis.normed_space.units:
   mathlib4_file: Mathlib/Analysis/NormedSpace/Units.lean
   mathlib4_pr: 3856
@@ -14682,8 +14699,8 @@ number_theory.fermat4:
     repo: leanprover-community/mathlib
 number_theory.fermat_psp:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/NumberTheory/FermatPsp.lean

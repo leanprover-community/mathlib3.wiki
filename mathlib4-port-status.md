@@ -751,7 +751,7 @@ analysis.normed_space.conformal_linear_map: Yes mathlib4#3648 d1bd9c5df2867c1cb4
 analysis.normed_space.continuous_affine_map: 'No'
 analysis.normed_space.continuous_linear_map: Yes mathlib4#3381 e0e2f10d64d8a5fd11140de398eaa1322eb46c07
 analysis.normed_space.dual: Yes mathlib4#4310 f2ce6086713c78a7f880485f7917ea547a215982
-analysis.normed_space.dual_number: 'No'
+analysis.normed_space.dual_number: No mathlib4#4627 806c0bb86f6128cfa2f702285727518eb5244390
 analysis.normed_space.enorm: No mathlib4#3469 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
 analysis.normed_space.exponential: Yes mathlib4#4567 62748956a1ece9b26b33243e2e3a2852176666f5
 analysis.normed_space.extend: Yes mathlib4#4069 3f655f5297b030a87d641ad4e825af8d9679eb0b
@@ -783,7 +783,8 @@ analysis.normed_space.star.matrix: 'No'
 analysis.normed_space.star.mul: Yes mathlib4#4147 b2ff9a3d7a15fd5b0f060b135421d6a89a999c2f
 analysis.normed_space.star.multiplier: Yes mathlib4#4312 ba5ff5ad5d120fb0ef094ad2994967e9bfaf5112
 analysis.normed_space.star.spectrum: 'No'
-analysis.normed_space.triv_sq_zero_ext: 'No Please wait for mathlib3#19049
+analysis.normed_space.triv_sq_zero_ext: 'Yes mathlib4#4626 88a563b158f59f2983cfad685664da95502e8cdd
+  Please wait for mathlib3#19049
 
   '
 analysis.normed_space.units: Yes mathlib4#3856 9a59dcb7a2d06bf55da57b9030169219980660cd
