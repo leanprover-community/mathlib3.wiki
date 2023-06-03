@@ -596,7 +596,7 @@ analysis.calculus.fderiv.restrict_scalars: Yes mathlib4#4186 e3fb84046afd187b710
 analysis.calculus.fderiv.star: Yes mathlib4#4301 ad84a13c884fd19e286fb7abb36f4b9ba7e2f615
 analysis.calculus.fderiv_analytic: No mathlib4#4568 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.fderiv_measurable: Yes mathlib4#4468 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
-analysis.calculus.fderiv_symmetric: 'No'
+analysis.calculus.fderiv_symmetric: Yes mathlib4#4616 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.calculus.formal_multilinear_series: Yes mathlib4#4114 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.calculus.implicit: 'No'
 analysis.calculus.inverse: 'No'
@@ -863,7 +863,7 @@ category_theory.abelian.right_derived: Yes mathlib4#4284 024a4231815538ac739f52d
 category_theory.abelian.subobject: Yes mathlib4#3607 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.abelian.transfer: Yes mathlib4#3424 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.action: Yes mathlib4#3657 aa812bd12a4dbbd2c129b38205f222df282df26d
-category_theory.adhesive: 'No'
+category_theory.adhesive: No mathlib4#4622 afff1f24a6b68d0077c9d63782a1d093e337758c
 category_theory.adjunction.adjoint_functor_theorems: Yes mathlib4#3628 361aa777b4d262212c31d7c4a245ccb23645c156
 category_theory.adjunction.basic: Yes mathlib4#2198 d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
 category_theory.adjunction.comma: Yes mathlib4#2591 8a318021995877a44630c898d0b2bc376fceef3b
@@ -1855,7 +1855,7 @@ field_theory.abel_ruffini: 'No'
 field_theory.adjoin: 'No'
 field_theory.ax_grothendieck: Yes mathlib4#4237 4e529b03dd62b7b7d13806c3fb974d9d4848910e
 field_theory.cardinality: 'No'
-field_theory.chevalley_warning: 'No'
+field_theory.chevalley_warning: Yes mathlib4#4619 e001509c11c4d0f549d91d89da95b4a0b43c714f
 field_theory.finite.basic: Yes mathlib4#4583 12a85fac627bea918960da036049d611b1a3ee43
 field_theory.finite.galois_field: 'No'
 field_theory.finite.polynomial: Yes mathlib4#4597 5aa3c1de9f3c642eac76e11071c852766f220fd0

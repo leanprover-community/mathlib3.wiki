@@ -1591,12 +1591,10 @@ algebra.lie.ideal_operations:
     repo: leanprover-community/mathlib
 algebra.lie.matrix:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Lie/Matrix.lean
   mathlib4_pr: 4621
   ported: false
@@ -3602,7 +3600,12 @@ analysis.calculus.fderiv_measurable:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
 analysis.calculus.fderiv_symmetric:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/FDerivSymmetric.lean
+  mathlib4_pr: 4616
+  ported: true
+  source:
+    commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
+    repo: leanprover-community/mathlib
 analysis.calculus.formal_multilinear_series:
   mathlib4_file: Mathlib/Analysis/Calculus/FormalMultilinearSeries.lean
   mathlib4_pr: 4114
@@ -5123,7 +5126,15 @@ category_theory.action:
     commit: aa812bd12a4dbbd2c129b38205f222df282df26d
     repo: leanprover-community/mathlib
 category_theory.adhesive:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Adhesive.lean
+  mathlib4_pr: 4622
   ported: false
+  source:
+    commit: afff1f24a6b68d0077c9d63782a1d093e337758c
+    repo: leanprover-community/mathlib
 category_theory.adjunction.adjoint_functor_theorems:
   mathlib4_file: Mathlib/CategoryTheory/Adjunction/AdjointFunctorTheorems.lean
   mathlib4_pr: 3628
@@ -11738,7 +11749,12 @@ field_theory.ax_grothendieck:
 field_theory.cardinality:
   ported: false
 field_theory.chevalley_warning:
-  ported: false
+  mathlib4_file: Mathlib/FieldTheory/ChevalleyWarning.lean
+  mathlib4_pr: 4619
+  ported: true
+  source:
+    commit: e001509c11c4d0f549d91d89da95b4a0b43c714f
+    repo: leanprover-community/mathlib
 field_theory.finite.basic:
   mathlib4_file: Mathlib/FieldTheory/Finite/Basic.lean
   mathlib4_pr: 4583
@@ -16124,10 +16140,10 @@ ring_theory.derivation.basic:
     repo: leanprover-community/mathlib
 ring_theory.derivation.lie:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Derivation/Lie.lean
   mathlib4_pr: 4620
   ported: false
