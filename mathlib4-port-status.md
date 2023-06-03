@@ -2782,7 +2782,7 @@ ring_theory.witt_vector.is_poly: 'No'
 ring_theory.witt_vector.isocrystal: 'No'
 ring_theory.witt_vector.mul_coeff: 'No'
 ring_theory.witt_vector.mul_p: 'No'
-ring_theory.witt_vector.structure_polynomial: 'No'
+ring_theory.witt_vector.structure_polynomial: No mathlib4#4633 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.witt_vector.teichmuller: 'No'
 ring_theory.witt_vector.truncated: 'No'
 ring_theory.witt_vector.verschiebung: 'No'

@@ -2799,8 +2799,8 @@ algebra.support:
     repo: leanprover-community/mathlib
 algebra.symmetrized:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Symmetrized.lean
@@ -16998,7 +16998,17 @@ ring_theory.witt_vector.mul_coeff:
 ring_theory.witt_vector.mul_p:
   ported: false
 ring_theory.witt_vector.structure_polynomial:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/WittVector/StructurePolynomial.lean
+  mathlib4_pr: 4633
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 ring_theory.witt_vector.teichmuller:
   ported: false
 ring_theory.witt_vector.truncated:
