@@ -4519,10 +4519,10 @@ analysis.normed_space.dual:
     repo: leanprover-community/mathlib
 analysis.normed_space.dual_number:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/DualNumber.lean
   mathlib4_pr: 4627
   ported: false
@@ -14695,10 +14695,10 @@ number_theory.fermat4:
     repo: leanprover-community/mathlib
 number_theory.fermat_psp:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/FermatPsp.lean
   mathlib4_pr: 4605
   ported: false
