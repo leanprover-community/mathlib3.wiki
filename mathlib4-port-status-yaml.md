@@ -1556,8 +1556,6 @@ algebra.jordan.basic:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/Jordan/Basic.lean
   mathlib4_pr: 4625
   ported: false
@@ -11268,8 +11266,8 @@ data.set.n_ary:
     repo: leanprover-community/mathlib
 data.set.ncard:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Set/Ncard.lean
@@ -18813,10 +18811,10 @@ topology.sheaves.sheaf_of_functions:
     repo: leanprover-community/mathlib
 topology.sheaves.sheafify:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Sheaves/Sheafify.lean
   mathlib4_pr: 4624
   ported: false
