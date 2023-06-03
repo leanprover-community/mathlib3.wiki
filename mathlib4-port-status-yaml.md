@@ -1626,7 +1626,19 @@ algebra.lie.semisimple:
 algebra.lie.skew_adjoint:
   ported: false
 algebra.lie.solvable:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Algebra/Lie/Solvable.lean
+  mathlib4_pr: 4634
   ported: false
+  source:
+    commit: a50170a88a47570ed186b809ca754110590f9476
+    repo: leanprover-community/mathlib
 algebra.lie.subalgebra:
   mathlib4_file: Mathlib/Algebra/Lie/Subalgebra.lean
   mathlib4_pr: 3016
@@ -14897,6 +14909,11 @@ number_theory.pythagorean_triples:
 number_theory.ramification_inertia:
   ported: false
 number_theory.sum_four_squares:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/NumberTheory/SumFourSquares.lean
   mathlib4_pr: 4604
   ported: false

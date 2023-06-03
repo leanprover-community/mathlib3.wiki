@@ -289,7 +289,7 @@ algebra.lie.of_associative: Yes mathlib4#4617 f0f3d964763ecd0090c9eb3ae0d15871d0
 algebra.lie.quotient: 'No'
 algebra.lie.semisimple: 'No'
 algebra.lie.skew_adjoint: 'No'
-algebra.lie.solvable: 'No'
+algebra.lie.solvable: No mathlib4#4634 a50170a88a47570ed186b809ca754110590f9476
 algebra.lie.subalgebra: Yes mathlib4#3016 6d584f1709bedbed9175bd9350df46599bdd7213
 algebra.lie.submodule: Yes mathlib4#3045 9822b65bfc4ac74537d77ae318d27df1df662471
 algebra.lie.tensor_product: 'No'
