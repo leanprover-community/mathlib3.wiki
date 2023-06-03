@@ -18810,7 +18810,12 @@ topology.sheaves.sheaf_of_functions:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 topology.sheaves.sheafify:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Sheaves/Sheafify.lean
+  mathlib4_pr: 4624
+  ported: true
+  source:
+    commit: bb103f356534a9a7d3596a672097e375290a4c3a
+    repo: leanprover-community/mathlib
 topology.sheaves.skyscraper:
   ported: false
 topology.sheaves.stalks:
