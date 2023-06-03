@@ -14709,7 +14709,19 @@ number_theory.liouville.basic:
     commit: 04e80bb7e8510958cd9aacd32fe2dc147af0b9f1
     repo: leanprover-community/mathlib
 number_theory.liouville.liouville_number:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/NumberTheory/Liouville/LiouvilleNumber.lean
+  mathlib4_pr: 4615
   ported: false
+  source:
+    commit: 04e80bb7e8510958cd9aacd32fe2dc147af0b9f1
+    repo: leanprover-community/mathlib
 number_theory.liouville.liouville_with:
   mathlib4_file: Mathlib/NumberTheory/Liouville/LiouvilleWith.lean
   mathlib4_pr: 4596
