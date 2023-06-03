@@ -1584,6 +1584,8 @@ algebra.lie.free:
   ported: false
 algebra.lie.ideal_operations:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Lie/IdealOperations.lean
