@@ -1593,7 +1593,19 @@ algebra.lie.non_unital_non_assoc_algebra:
 algebra.lie.normalizer:
   ported: false
 algebra.lie.of_associative:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Algebra/Lie/OfAssociative.lean
+  mathlib4_pr: 4617
   ported: false
+  source:
+    commit: f0f3d964763ecd0090c9eb3ae0d15871d08781c4
+    repo: leanprover-community/mathlib
 algebra.lie.quotient:
   ported: false
 algebra.lie.semisimple:
@@ -3575,7 +3587,17 @@ analysis.calculus.fderiv_measurable:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
 analysis.calculus.fderiv_symmetric:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Calculus/FderivSymmetric.lean
+  mathlib4_pr: 4616
   ported: false
+  source:
+    commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
+    repo: leanprover-community/mathlib
 analysis.calculus.formal_multilinear_series:
   mathlib4_file: Mathlib/Analysis/Calculus/FormalMultilinearSeries.lean
   mathlib4_pr: 4114

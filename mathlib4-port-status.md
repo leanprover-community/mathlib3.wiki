@@ -285,7 +285,7 @@ algebra.lie.matrix: 'No'
 algebra.lie.nilpotent: 'No'
 algebra.lie.non_unital_non_assoc_algebra: Yes mathlib4#2602 841ac1a3d9162bf51c6327812ecb6e5e71883ac4
 algebra.lie.normalizer: 'No'
-algebra.lie.of_associative: 'No'
+algebra.lie.of_associative: No mathlib4#4617 f0f3d964763ecd0090c9eb3ae0d15871d08781c4
 algebra.lie.quotient: 'No'
 algebra.lie.semisimple: 'No'
 algebra.lie.skew_adjoint: 'No'
@@ -596,7 +596,7 @@ analysis.calculus.fderiv.restrict_scalars: Yes mathlib4#4186 e3fb84046afd187b710
 analysis.calculus.fderiv.star: Yes mathlib4#4301 ad84a13c884fd19e286fb7abb36f4b9ba7e2f615
 analysis.calculus.fderiv_analytic: No mathlib4#4568 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.fderiv_measurable: Yes mathlib4#4468 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
-analysis.calculus.fderiv_symmetric: 'No'
+analysis.calculus.fderiv_symmetric: No mathlib4#4616 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.calculus.formal_multilinear_series: Yes mathlib4#4114 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.calculus.implicit: 'No'
 analysis.calculus.inverse: 'No'
