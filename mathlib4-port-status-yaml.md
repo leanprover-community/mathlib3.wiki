@@ -9735,7 +9735,7 @@ data.mv_polynomial.pderiv:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  mathlib4_file: Mathlib/Data/MvPolynomial/Pderiv.lean
+  mathlib4_file: Mathlib/Data/MvPolynomial/PDeriv.lean
   mathlib4_pr: 4612
   ported: false
   source:
@@ -16106,7 +16106,15 @@ ring_theory.derivation.basic:
 ring_theory.derivation.lie:
   ported: false
 ring_theory.derivation.to_square_zero:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Derivation/ToSquareZero.lean
+  mathlib4_pr: 4614
   ported: false
+  source:
+    commit: b608348ffaeb7f557f2fd46876037abafd326ff3
+    repo: leanprover-community/mathlib
 ring_theory.discrete_valuation_ring.basic:
   mathlib4_file: Mathlib/RingTheory/DiscreteValuationRing/Basic.lean
   mathlib4_pr: 4156
