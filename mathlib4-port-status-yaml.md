@@ -3350,6 +3350,8 @@ analysis.box_integral.partition.measure:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/BoxIntegral/Partition/Measure.lean
   mathlib4_pr: 4611
   ported: false
@@ -14803,6 +14805,8 @@ number_theory.liouville.measure:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/NumberTheory/Liouville/Measure.lean
   mathlib4_pr: 4613
   ported: false
