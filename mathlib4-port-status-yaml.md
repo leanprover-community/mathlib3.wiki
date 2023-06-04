@@ -12139,6 +12139,8 @@ geometry.manifold.diffeomorph:
   ported: false
 geometry.manifold.instances.real:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Geometry/Manifold/Instances/Real.lean
