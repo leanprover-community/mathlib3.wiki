@@ -13609,10 +13609,10 @@ linear_algebra.tensor_algebra.to_tensor_power:
   ported: false
 linear_algebra.tensor_power:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/TensorPower.lean
   mathlib4_pr: 4648
   ported: false
@@ -14972,14 +14972,9 @@ number_theory.pythagorean_triples:
 number_theory.ramification_inertia:
   ported: false
 number_theory.sum_four_squares:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/SumFourSquares.lean
   mathlib4_pr: 4604
-  ported: false
+  ported: true
   source:
     commit: bd9851ca476957ea4549eb19b40e7b5ade9428cc
     repo: leanprover-community/mathlib
