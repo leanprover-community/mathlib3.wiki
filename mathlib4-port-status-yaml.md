@@ -3684,6 +3684,11 @@ analysis.calculus.iterated_deriv:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
 analysis.calculus.lagrange_multipliers:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Calculus/LagrangeMultipliers.lean
   mathlib4_pr: 4663
   ported: false
@@ -4150,8 +4155,6 @@ analysis.inner_product_space.basic:
     repo: leanprover-community/mathlib
 analysis.inner_product_space.calculus:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -5000,16 +5003,9 @@ analysis.special_functions.pow.real:
     commit: 4fa54b337f7d52805480306db1b1439c741848c8
     repo: leanprover-community/mathlib
 analysis.special_functions.sqrt:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Sqrt.lean
-  mathlib4_pr: 4659
-  ported: false
+  mathlib4_pr: 4529
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
