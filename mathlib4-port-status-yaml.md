@@ -14963,10 +14963,10 @@ number_theory.ramification_inertia:
   ported: false
 number_theory.sum_four_squares:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/SumFourSquares.lean
   mathlib4_pr: 4604
   ported: false
