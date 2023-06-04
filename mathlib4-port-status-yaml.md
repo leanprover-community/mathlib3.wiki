@@ -1652,7 +1652,19 @@ algebra.lie.submodule:
     commit: 9822b65bfc4ac74537d77ae318d27df1df662471
     repo: leanprover-community/mathlib
 algebra.lie.tensor_product:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Algebra/Lie/TensorProduct.lean
+  mathlib4_pr: 4638
   ported: false
+  source:
+    commit: 657df4339ae6ceada048c8a2980fb10e393143ec
+    repo: leanprover-community/mathlib
 algebra.lie.universal_enveloping:
   ported: false
 algebra.lie.weights:
