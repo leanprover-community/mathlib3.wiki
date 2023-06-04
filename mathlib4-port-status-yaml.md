@@ -3399,6 +3399,8 @@ analysis.calculus.conformal.normed_space:
     repo: leanprover-community/mathlib
 analysis.calculus.cont_diff:
   labels:
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Calculus/ContDiff.lean
@@ -12082,6 +12084,8 @@ geometry.manifold.partition_of_unity:
   ported: false
 geometry.manifold.smooth_manifold_with_corners:
   labels:
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Geometry/Manifold/SmoothManifoldWithCorners.lean
