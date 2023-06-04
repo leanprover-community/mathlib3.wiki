@@ -4136,6 +4136,13 @@ analysis.inner_product_space.basic:
     commit: 3f655f5297b030a87d641ad4e825af8d9679eb0b
     repo: leanprover-community/mathlib
 analysis.inner_product_space.calculus:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/Calculus.lean
   mathlib4_pr: 4659
   ported: false
@@ -4980,6 +4987,13 @@ analysis.special_functions.pow.real:
     commit: 4fa54b337f7d52805480306db1b1439c741848c8
     repo: leanprover-community/mathlib
 analysis.special_functions.sqrt:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Sqrt.lean
   mathlib4_pr: 4659
   ported: false
@@ -6824,8 +6838,6 @@ category_theory.monoidal.rigid.functor_category:
     repo: leanprover-community/mathlib
 category_theory.monoidal.rigid.of_equivalence:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Rigid/OfEquivalence.lean
@@ -14907,6 +14919,11 @@ number_theory.liouville.liouville_with:
     commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
     repo: leanprover-community/mathlib
 number_theory.liouville.measure:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/NumberTheory/Liouville/Measure.lean
   mathlib4_pr: 4613
   ported: false
@@ -16819,7 +16836,17 @@ ring_theory.polynomial.basic:
     commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
     repo: leanprover-community/mathlib
 ring_theory.polynomial.bernstein:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Polynomial/Bernstein.lean
+  mathlib4_pr: 4661
   ported: false
+  source:
+    commit: bbeb185db4ccee8ed07dc48449414ebfa39cb821
+    repo: leanprover-community/mathlib
 ring_theory.polynomial.chebyshev:
   mathlib4_file: Mathlib/RingTheory/Polynomial/Chebyshev.lean
   mathlib4_pr: 2880

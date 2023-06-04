@@ -2718,7 +2718,7 @@ ring_theory.ore_localization.basic: Yes mathlib4#1964 861a26926586cd46ff80264d12
 ring_theory.ore_localization.ore_set: Yes mathlib4#1266 422e70f7ce183d2900c586a8cda8381e788a0c62
 ring_theory.perfection: No mathlib4#4629 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 ring_theory.polynomial.basic: Yes mathlib4#3067 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
-ring_theory.polynomial.bernstein: 'No'
+ring_theory.polynomial.bernstein: No mathlib4#4661 bbeb185db4ccee8ed07dc48449414ebfa39cb821
 ring_theory.polynomial.chebyshev: Yes mathlib4#2880 d774451114d6045faeb6751c396bea1eb9058946
 ring_theory.polynomial.content: Yes mathlib4#3066 7a030ab8eb5d99f05a891dccc49c5b5b90c947d3
 ring_theory.polynomial.cyclotomic.basic: 'No'
