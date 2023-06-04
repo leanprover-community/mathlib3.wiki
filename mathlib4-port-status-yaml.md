@@ -12038,6 +12038,10 @@ geometry.manifold.conformal_groupoid:
     commit: d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
     repo: leanprover-community/mathlib
 geometry.manifold.cont_mdiff:
+  comment:
+    message: 'please wait for mathlib3#19094
+
+      '
   ported: false
 geometry.manifold.cont_mdiff_map:
   ported: false
