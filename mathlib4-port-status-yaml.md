@@ -3399,7 +3399,7 @@ analysis.calculus.conformal.normed_space:
     repo: leanprover-community/mathlib
 analysis.calculus.cont_diff:
   mathlib4_file: Mathlib/Analysis/Calculus/ContDiff.lean
-  mathlib4_pr: 4642
+  mathlib4_pr: 4644
   ported: false
   source:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
@@ -3645,7 +3645,12 @@ analysis.calculus.formal_multilinear_series:
 analysis.calculus.implicit:
   ported: false
 analysis.calculus.inverse:
+  mathlib4_file: Mathlib/Analysis/Calculus/Inverse.lean
+  mathlib4_pr: 4644
   ported: false
+  source:
+    commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
+    repo: leanprover-community/mathlib
 analysis.calculus.iterated_deriv:
   mathlib4_file: Mathlib/Analysis/Calculus/IteratedDeriv.lean
   mathlib4_pr: 4545
