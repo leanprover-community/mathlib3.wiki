@@ -6689,7 +6689,15 @@ category_theory.monoidal.functor:
     commit: 3d7987cda72abc473c7cdbbb075170e9ac620042
     repo: leanprover-community/mathlib
 category_theory.monoidal.functor_category:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/FunctorCategory.lean
+  mathlib4_pr: 4646
   ported: false
+  source:
+    commit: 73dd4b5411ec8fafb18a9d77c9c826907730af80
+    repo: leanprover-community/mathlib
 category_theory.monoidal.functorial:
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Functorial.lean
   mathlib4_pr: 2504
@@ -6749,7 +6757,19 @@ category_theory.monoidal.rigid.basic:
     commit: 3d7987cda72abc473c7cdbbb075170e9ac620042
     repo: leanprover-community/mathlib
 category_theory.monoidal.rigid.functor_category:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Rigid/FunctorCategory.lean
+  mathlib4_pr: 4647
   ported: false
+  source:
+    commit: a6275694804455fe8995bd530e86b67ddab5cff1
+    repo: leanprover-community/mathlib
 category_theory.monoidal.rigid.of_equivalence:
   ported: false
 category_theory.monoidal.skeleton:

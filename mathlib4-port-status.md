@@ -1094,7 +1094,7 @@ category_theory.monoidal.discrete: Yes mathlib4#3038 8a0e71287eb4c80e87f72e8c174
 category_theory.monoidal.free.basic: Yes mathlib4#2808 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
 category_theory.monoidal.free.coherence: Yes mathlib4#3769 f187f1074fa1857c94589cc653c786cadc4c35ff
 category_theory.monoidal.functor: Yes mathlib4#2445 3d7987cda72abc473c7cdbbb075170e9ac620042
-category_theory.monoidal.functor_category: 'No'
+category_theory.monoidal.functor_category: No mathlib4#4646 73dd4b5411ec8fafb18a9d77c9c826907730af80
 category_theory.monoidal.functorial: Yes mathlib4#2504 73dd4b5411ec8fafb18a9d77c9c826907730af80
 category_theory.monoidal.internal.Module: 'No'
 category_theory.monoidal.internal.functor_category: 'No'
@@ -1109,7 +1109,7 @@ category_theory.monoidal.of_has_finite_products: 'No'
 category_theory.monoidal.opposite: 'No'
 category_theory.monoidal.preadditive: Yes mathlib4#3033 986c4d5761f938b2e1c43c01f001b6d9d88c2055
 category_theory.monoidal.rigid.basic: Yes mathlib4#4563 3d7987cda72abc473c7cdbbb075170e9ac620042
-category_theory.monoidal.rigid.functor_category: 'No'
+category_theory.monoidal.rigid.functor_category: No mathlib4#4647 a6275694804455fe8995bd530e86b67ddab5cff1
 category_theory.monoidal.rigid.of_equivalence: 'No'
 category_theory.monoidal.skeleton: 'No'
 category_theory.monoidal.subcategory: 'No'
