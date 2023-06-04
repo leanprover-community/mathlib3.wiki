@@ -3795,10 +3795,10 @@ analysis.complex.re_im_topology:
     repo: leanprover-community/mathlib
 analysis.complex.real_deriv:
   labels:
-  - color: cc317c
-    name: help-wanted
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Complex/RealDeriv.lean
@@ -4875,10 +4875,10 @@ analysis.special_functions.exp:
     repo: leanprover-community/mathlib
 analysis.special_functions.exp_deriv:
   labels:
-  - color: cc317c
-    name: help-wanted
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/ExpDeriv.lean
@@ -5021,10 +5021,10 @@ analysis.special_functions.trigonometric.complex_deriv:
   ported: false
 analysis.special_functions.trigonometric.deriv:
   labels:
-  - color: cc317c
-    name: help-wanted
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Deriv.lean
@@ -17115,10 +17115,12 @@ ring_theory.witt_vector.mul_p:
   ported: false
 ring_theory.witt_vector.structure_polynomial:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/WittVector/StructurePolynomial.lean
   mathlib4_pr: 4633
   ported: false
