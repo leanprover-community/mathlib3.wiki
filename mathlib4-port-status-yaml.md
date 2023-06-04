@@ -4918,16 +4918,9 @@ analysis.special_functions.exp:
     commit: ba5ff5ad5d120fb0ef094ad2994967e9bfaf5112
     repo: leanprover-community/mathlib
 analysis.special_functions.exp_deriv:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/ExpDeriv.lean
-  mathlib4_pr: 4653
-  ported: false
+  mathlib4_pr: 4651
+  ported: true
   source:
     commit: 6a5c85000ab93fe5dcfdf620676f614ba8e18c26
     repo: leanprover-community/mathlib
@@ -5060,8 +5053,6 @@ analysis.special_functions.trigonometric.complex_deriv:
   ported: false
 analysis.special_functions.trigonometric.deriv:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -11980,6 +11971,8 @@ field_theory.krull_topology:
   ported: false
 field_theory.laurent:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: f9d0c4
     name: awaiting-author
   - color: 006B75

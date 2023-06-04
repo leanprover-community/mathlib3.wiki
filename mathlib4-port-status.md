@@ -803,7 +803,7 @@ analysis.special_functions.complex.circle: Yes mathlib4#4151 f333194f5ecd1482191
 analysis.special_functions.complex.log: Yes mathlib4#4060 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.special_functions.complex.log_deriv: 'No'
 analysis.special_functions.exp: Yes mathlib4#3988 ba5ff5ad5d120fb0ef094ad2994967e9bfaf5112
-analysis.special_functions.exp_deriv: No mathlib4#4653 6a5c85000ab93fe5dcfdf620676f614ba8e18c26
+analysis.special_functions.exp_deriv: Yes mathlib4#4651 6a5c85000ab93fe5dcfdf620676f614ba8e18c26
 analysis.special_functions.exponential: 'No'
 analysis.special_functions.gamma.basic: 'No'
 analysis.special_functions.gamma.beta: 'No'
