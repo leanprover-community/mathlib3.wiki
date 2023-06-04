@@ -18557,6 +18557,11 @@ topology.metric_space.gluing:
     commit: e1a7bdeb4fd826b7e71d130d34988f0a2d26a177
     repo: leanprover-community/mathlib
 topology.metric_space.gromov_hausdorff:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Topology/MetricSpace/GromovHausdorff.lean
   mathlib4_pr: 4635
   ported: false
