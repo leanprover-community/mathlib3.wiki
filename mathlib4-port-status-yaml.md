@@ -3705,6 +3705,11 @@ analysis.calculus.parametric_integral:
 analysis.calculus.parametric_interval_integral:
   ported: false
 analysis.calculus.series:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Calculus/Series.lean
   mathlib4_pr: 4657
   ported: false
@@ -12133,6 +12138,9 @@ geometry.manifold.derivation_bundle:
 geometry.manifold.diffeomorph:
   ported: false
 geometry.manifold.instances.real:
+  labels:
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Geometry/Manifold/Instances/Real.lean
   mathlib4_pr: 4654
   ported: false
