@@ -292,7 +292,7 @@ algebra.lie.skew_adjoint: 'No'
 algebra.lie.solvable: No mathlib4#4634 a50170a88a47570ed186b809ca754110590f9476
 algebra.lie.subalgebra: Yes mathlib4#3016 6d584f1709bedbed9175bd9350df46599bdd7213
 algebra.lie.submodule: Yes mathlib4#3045 9822b65bfc4ac74537d77ae318d27df1df662471
-algebra.lie.tensor_product: No mathlib4#4638 657df4339ae6ceada048c8a2980fb10e393143ec
+algebra.lie.tensor_product: Yes mathlib4#4638 657df4339ae6ceada048c8a2980fb10e393143ec
 algebra.lie.universal_enveloping: 'No'
 algebra.lie.weights: 'No'
 algebra.linear_recurrence: Yes mathlib4#3380 039a089d2a4b93c761b234f3e5f5aeb752bac60f

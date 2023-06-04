@@ -1652,14 +1652,9 @@ algebra.lie.submodule:
     commit: 9822b65bfc4ac74537d77ae318d27df1df662471
     repo: leanprover-community/mathlib
 algebra.lie.tensor_product:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Lie/TensorProduct.lean
   mathlib4_pr: 4638
-  ported: false
+  ported: true
   source:
     commit: 657df4339ae6ceada048c8a2980fb10e393143ec
     repo: leanprover-community/mathlib
