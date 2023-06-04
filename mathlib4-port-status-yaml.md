@@ -12131,6 +12131,9 @@ geometry.manifold.cont_mdiff:
     message: 'please wait for mathlib3#19094
 
       '
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   mathlib4_file: Mathlib/Geometry/Manifold/ContMDiff.lean
   mathlib4_pr: 4656
   ported: false
@@ -12175,6 +12178,9 @@ geometry.manifold.mfderiv:
 geometry.manifold.partition_of_unity:
   ported: false
 geometry.manifold.smooth_manifold_with_corners:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   mathlib4_file: Mathlib/Geometry/Manifold/SmoothManifoldWithCorners.lean
   mathlib4_pr: 4656
   ported: false
