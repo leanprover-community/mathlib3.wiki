@@ -601,7 +601,7 @@ analysis.calculus.fderiv_measurable: Yes mathlib4#4468 3bce8d800a6f2b8f63fe1e588
 analysis.calculus.fderiv_symmetric: Yes mathlib4#4616 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.calculus.formal_multilinear_series: Yes mathlib4#4114 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.calculus.implicit: 'No'
-analysis.calculus.inverse: 'No'
+analysis.calculus.inverse: Yes mathlib4#4644 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.calculus.iterated_deriv: Yes mathlib4#4545 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.lagrange_multipliers: 'No'
 analysis.calculus.lhopital: Yes mathlib4#4556 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
@@ -1913,7 +1913,8 @@ geometry.manifold.bump_function: 'No'
 geometry.manifold.charted_space: Yes mathlib4#2365 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 geometry.manifold.complex: 'No'
 geometry.manifold.conformal_groupoid: Yes mathlib4#4372 d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
-geometry.manifold.cont_mdiff: 'No please wait for mathlib3#19094
+geometry.manifold.cont_mdiff: 'No mathlib4#4656 0187644979f2d3e10a06e916a869c994facd9a87
+  please wait for mathlib3#19094
 
   '
 geometry.manifold.cont_mdiff_map: 'No'
@@ -1927,7 +1928,7 @@ geometry.manifold.local_invariant_properties: Yes mathlib4#3401 be2c24f567839356
 geometry.manifold.metrizable: 'No'
 geometry.manifold.mfderiv: 'No'
 geometry.manifold.partition_of_unity: 'No'
-geometry.manifold.smooth_manifold_with_corners: No mathlib4#4654 ddec54a71a0dd025c05445d467f1a2b7d586a3ba
+geometry.manifold.smooth_manifold_with_corners: No mathlib4#4656 ddec54a71a0dd025c05445d467f1a2b7d586a3ba
 geometry.manifold.vector_bundle.basic: 'No'
 geometry.manifold.vector_bundle.fiberwise_linear: 'No'
 geometry.manifold.vector_bundle.hom: 'No'

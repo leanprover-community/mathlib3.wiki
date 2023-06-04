@@ -3662,7 +3662,12 @@ analysis.calculus.formal_multilinear_series:
 analysis.calculus.implicit:
   ported: false
 analysis.calculus.inverse:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/Inverse.lean
+  mathlib4_pr: 4644
+  ported: true
+  source:
+    commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
+    repo: leanprover-community/mathlib
 analysis.calculus.iterated_deriv:
   mathlib4_file: Mathlib/Analysis/Calculus/IteratedDeriv.lean
   mathlib4_pr: 4545
@@ -12108,7 +12113,12 @@ geometry.manifold.cont_mdiff:
     message: 'please wait for mathlib3#19094
 
       '
+  mathlib4_file: Mathlib/Geometry/Manifold/ContMDiff.lean
+  mathlib4_pr: 4656
   ported: false
+  source:
+    commit: 0187644979f2d3e10a06e916a869c994facd9a87
+    repo: leanprover-community/mathlib
 geometry.manifold.cont_mdiff_map:
   ported: false
 geometry.manifold.cont_mdiff_mfderiv:
@@ -12143,7 +12153,7 @@ geometry.manifold.partition_of_unity:
   ported: false
 geometry.manifold.smooth_manifold_with_corners:
   mathlib4_file: Mathlib/Geometry/Manifold/SmoothManifoldWithCorners.lean
-  mathlib4_pr: 4654
+  mathlib4_pr: 4656
   ported: false
   source:
     commit: ddec54a71a0dd025c05445d467f1a2b7d586a3ba
