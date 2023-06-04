@@ -288,7 +288,7 @@ algebra.lie.normalizer: 'No'
 algebra.lie.of_associative: Yes mathlib4#4617 f0f3d964763ecd0090c9eb3ae0d15871d08781c4
 algebra.lie.quotient: 'No'
 algebra.lie.semisimple: 'No'
-algebra.lie.skew_adjoint: 'No'
+algebra.lie.skew_adjoint: No mathlib4#4649 075b3f7d19b9da85a0b54b3e33055a74fc388dec
 algebra.lie.solvable: No mathlib4#4634 a50170a88a47570ed186b809ca754110590f9476
 algebra.lie.subalgebra: Yes mathlib4#3016 6d584f1709bedbed9175bd9350df46599bdd7213
 algebra.lie.submodule: Yes mathlib4#3045 9822b65bfc4ac74537d77ae318d27df1df662471
@@ -1094,7 +1094,7 @@ category_theory.monoidal.discrete: Yes mathlib4#3038 8a0e71287eb4c80e87f72e8c174
 category_theory.monoidal.free.basic: Yes mathlib4#2808 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
 category_theory.monoidal.free.coherence: Yes mathlib4#3769 f187f1074fa1857c94589cc653c786cadc4c35ff
 category_theory.monoidal.functor: Yes mathlib4#2445 3d7987cda72abc473c7cdbbb075170e9ac620042
-category_theory.monoidal.functor_category: No mathlib4#4647 73dd4b5411ec8fafb18a9d77c9c826907730af80
+category_theory.monoidal.functor_category: Yes mathlib4#4646 73dd4b5411ec8fafb18a9d77c9c826907730af80
 category_theory.monoidal.functorial: Yes mathlib4#2504 73dd4b5411ec8fafb18a9d77c9c826907730af80
 category_theory.monoidal.internal.Module: 'No'
 category_theory.monoidal.internal.functor_category: 'No'
