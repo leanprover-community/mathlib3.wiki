@@ -13613,8 +13613,6 @@ linear_algebra.tensor_power:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/LinearAlgebra/TensorPower.lean
   mathlib4_pr: 4648
   ported: false
