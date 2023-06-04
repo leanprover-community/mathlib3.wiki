@@ -12128,7 +12128,12 @@ geometry.manifold.derivation_bundle:
 geometry.manifold.diffeomorph:
   ported: false
 geometry.manifold.instances.real:
+  mathlib4_file: Mathlib/Geometry/Manifold/Instances/Real.lean
+  mathlib4_pr: 4654
   ported: false
+  source:
+    commit: 6a033cb3d188a12ca5c509b33e2eaac1c61916cd
+    repo: leanprover-community/mathlib
 geometry.manifold.instances.sphere:
   ported: false
 geometry.manifold.instances.units_of_normed_algebra:
@@ -12147,13 +12152,8 @@ geometry.manifold.mfderiv:
 geometry.manifold.partition_of_unity:
   ported: false
 geometry.manifold.smooth_manifold_with_corners:
-  labels:
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Geometry/Manifold/SmoothManifoldWithCorners.lean
-  mathlib4_pr: 4636
+  mathlib4_pr: 4654
   ported: false
   source:
     commit: ddec54a71a0dd025c05445d467f1a2b7d586a3ba
