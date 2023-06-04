@@ -684,7 +684,7 @@ analysis.fourier.riemann_lebesgue_lemma: 'No'
 analysis.hofer: Yes mathlib4#3321 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.inner_product_space.adjoint: Yes mathlib4#4476 46b633fd842bef9469441c0209906f6dddd2b4f5
 analysis.inner_product_space.basic: Yes mathlib4#4280 3f655f5297b030a87d641ad4e825af8d9679eb0b
-analysis.inner_product_space.calculus: 'No'
+analysis.inner_product_space.calculus: No mathlib4#4659 f9dd3204df14a0749cd456fac1e6849dfe7d2b88
 analysis.inner_product_space.conformal_linear_map: Yes mathlib4#4378 46b633fd842bef9469441c0209906f6dddd2b4f5
 analysis.inner_product_space.dual: Yes mathlib4#4402 46b633fd842bef9469441c0209906f6dddd2b4f5
 analysis.inner_product_space.euclidean_dist: 'No'
@@ -825,7 +825,7 @@ analysis.special_functions.pow.continuity: Yes mathlib4#4336 0b9eaaa7686280fad8c
 analysis.special_functions.pow.deriv: 'No'
 analysis.special_functions.pow.nnreal: Yes mathlib4#4161 4fa54b337f7d52805480306db1b1439c741848c8
 analysis.special_functions.pow.real: Yes mathlib4#4085 4fa54b337f7d52805480306db1b1439c741848c8
-analysis.special_functions.sqrt: No mathlib4#4529 f2ce6086713c78a7f880485f7917ea547a215982
+analysis.special_functions.sqrt: No mathlib4#4659 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.special_functions.stirling: 'No'
 analysis.special_functions.trigonometric.angle: Yes mathlib4#4040 213b0cff7bc5ab6696ee07cceec80829ce42efec
 analysis.special_functions.trigonometric.arctan: 'No'
