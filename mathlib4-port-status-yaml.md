@@ -3662,9 +3662,6 @@ analysis.calculus.formal_multilinear_series:
 analysis.calculus.implicit:
   ported: false
 analysis.calculus.inverse:
-  labels:
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Calculus/Inverse.lean
   mathlib4_pr: 4644
   ported: false
