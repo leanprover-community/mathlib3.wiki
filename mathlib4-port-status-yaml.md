@@ -3662,6 +3662,11 @@ analysis.calculus.formal_multilinear_series:
 analysis.calculus.implicit:
   ported: false
 analysis.calculus.inverse:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Calculus/Inverse.lean
   mathlib4_pr: 4644
   ported: false
@@ -12147,8 +12152,6 @@ geometry.manifold.smooth_manifold_with_corners:
     name: WIP
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Geometry/Manifold/SmoothManifoldWithCorners.lean
   mathlib4_pr: 4636
   ported: false
