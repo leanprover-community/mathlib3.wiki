@@ -487,11 +487,9 @@ algebra.category.Module.monoidal.closed:
   ported: false
 algebra.category.Module.monoidal.symmetric:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
-  mathlib4_file: Mathlib/Algebra/Category/Module/Monoidal/Symmetric.lean
+  mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Monoidal/Symmetric.lean
   mathlib4_pr: 4664
   ported: false
   source:
@@ -6853,6 +6851,8 @@ category_theory.monoidal.rigid.functor_category:
     repo: leanprover-community/mathlib
 category_theory.monoidal.rigid.of_equivalence:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Rigid/OfEquivalence.lean
