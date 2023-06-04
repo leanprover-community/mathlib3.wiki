@@ -271,7 +271,7 @@ algebra.invertible: Yes mathlib4#930 10b4e499f43088dd3bb7b5796184ad5216648ab1
 algebra.is_prime_pow: Yes mathlib4#1925 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.jordan.basic: Yes mathlib4#4625 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.lie.abelian: Yes mathlib4#4631 8983bec7cdf6cb2dd1f21315c8a34ab00d7b2f6d
-algebra.lie.base_change: 'No'
+algebra.lie.base_change: No mathlib4#4650 9264b15ee696b7ca83f13c8ad67c83d6eb70b730
 algebra.lie.basic: Yes mathlib4#2262 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 algebra.lie.cartan_matrix: 'No'
 algebra.lie.cartan_subalgebra: 'No'
@@ -565,7 +565,7 @@ analysis.calculus.bump_function_findim: 'No'
 analysis.calculus.bump_function_inner: 'No'
 analysis.calculus.conformal.inner_product: Yes mathlib4#4389 46b633fd842bef9469441c0209906f6dddd2b4f5
 analysis.calculus.conformal.normed_space: Yes mathlib4#4343 e3fb84046afd187b710170887195d50bada934ee
-analysis.calculus.cont_diff: No mathlib4#4644 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+analysis.calculus.cont_diff: Yes mathlib4#4532 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.cont_diff_def: Yes mathlib4#4256 3a69562db5a458db8322b190ec8d9a8bbd8a5b14
 analysis.calculus.darboux: Yes mathlib4#4483 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.calculus.deriv.add: Yes mathlib4#4435 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
@@ -803,7 +803,7 @@ analysis.special_functions.complex.circle: Yes mathlib4#4151 f333194f5ecd1482191
 analysis.special_functions.complex.log: Yes mathlib4#4060 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.special_functions.complex.log_deriv: 'No'
 analysis.special_functions.exp: Yes mathlib4#3988 ba5ff5ad5d120fb0ef094ad2994967e9bfaf5112
-analysis.special_functions.exp_deriv: 'No'
+analysis.special_functions.exp_deriv: No mathlib4#4651 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.special_functions.exponential: 'No'
 analysis.special_functions.gamma.basic: 'No'
 analysis.special_functions.gamma.beta: 'No'

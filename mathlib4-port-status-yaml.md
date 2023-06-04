@@ -1565,7 +1565,19 @@ algebra.lie.abelian:
     commit: 8983bec7cdf6cb2dd1f21315c8a34ab00d7b2f6d
     repo: leanprover-community/mathlib
 algebra.lie.base_change:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Algebra/Lie/BaseChange.lean
+  mathlib4_pr: 4650
   ported: false
+  source:
+    commit: 9264b15ee696b7ca83f13c8ad67c83d6eb70b730
+    repo: leanprover-community/mathlib
 algebra.lie.basic:
   mathlib4_file: Mathlib/Algebra/Lie/Basic.lean
   mathlib4_pr: 2262
@@ -3406,8 +3418,8 @@ analysis.calculus.conformal.normed_space:
     repo: leanprover-community/mathlib
 analysis.calculus.cont_diff:
   mathlib4_file: Mathlib/Analysis/Calculus/ContDiff.lean
-  mathlib4_pr: 4644
-  ported: false
+  mathlib4_pr: 4532
+  ported: true
   source:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
@@ -4854,7 +4866,19 @@ analysis.special_functions.exp:
     commit: ba5ff5ad5d120fb0ef094ad2994967e9bfaf5112
     repo: leanprover-community/mathlib
 analysis.special_functions.exp_deriv:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/ExpDeriv.lean
+  mathlib4_pr: 4651
   ported: false
+  source:
+    commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
+    repo: leanprover-community/mathlib
 analysis.special_functions.exponential:
   ported: false
 analysis.special_functions.gamma.basic:
@@ -4946,8 +4970,6 @@ analysis.special_functions.sqrt:
   labels:
   - color: e899cd
     name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Sqrt.lean
