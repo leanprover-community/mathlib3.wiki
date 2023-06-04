@@ -3705,7 +3705,12 @@ analysis.calculus.parametric_integral:
 analysis.calculus.parametric_interval_integral:
   ported: false
 analysis.calculus.series:
+  mathlib4_file: Mathlib/Analysis/Calculus/Series.lean
+  mathlib4_pr: 4657
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.calculus.tangent_cone:
   mathlib4_file: Mathlib/Analysis/Calculus/TangentCone.lean
   mathlib4_pr: 3636
