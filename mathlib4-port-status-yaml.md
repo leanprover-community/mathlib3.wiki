@@ -13592,6 +13592,8 @@ linear_algebra.tensor_algebra.basic:
     name: awaiting-author
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/LinearAlgebra/TensorAlgebra/Basic.lean
   mathlib4_pr: 3600
   ported: false
@@ -13603,14 +13605,9 @@ linear_algebra.tensor_algebra.grading:
 linear_algebra.tensor_algebra.to_tensor_power:
   ported: false
 linear_algebra.tensor_power:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/TensorPower.lean
   mathlib4_pr: 4648
-  ported: false
+  ported: true
   source:
     commit: ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
     repo: leanprover-community/mathlib
