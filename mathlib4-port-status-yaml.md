@@ -3663,8 +3663,8 @@ analysis.calculus.implicit:
   ported: false
 analysis.calculus.inverse:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Calculus/Inverse.lean
