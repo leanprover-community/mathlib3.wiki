@@ -3626,8 +3626,10 @@ analysis.calculus.fderiv.star:
     repo: leanprover-community/mathlib
 analysis.calculus.fderiv_analytic:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
+  - color: c5c5c5
+    name: please-adopt
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Calculus/FDerivAnalytic.lean
@@ -6821,7 +6823,17 @@ category_theory.monoidal.rigid.functor_category:
     commit: a6275694804455fe8995bd530e86b67ddab5cff1
     repo: leanprover-community/mathlib
 category_theory.monoidal.rigid.of_equivalence:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Rigid/OfEquivalence.lean
+  mathlib4_pr: 4660
   ported: false
+  source:
+    commit: a6275694804455fe8995bd530e86b67ddab5cff1
+    repo: leanprover-community/mathlib
 category_theory.monoidal.skeleton:
   ported: false
 category_theory.monoidal.subcategory:
