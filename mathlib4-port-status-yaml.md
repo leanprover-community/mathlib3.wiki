@@ -3662,19 +3662,7 @@ analysis.calculus.formal_multilinear_series:
 analysis.calculus.implicit:
   ported: false
 analysis.calculus.inverse:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Analysis/Calculus/Inverse.lean
-  mathlib4_pr: 4644
   ported: false
-  source:
-    commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
-    repo: leanprover-community/mathlib
 analysis.calculus.iterated_deriv:
   mathlib4_file: Mathlib/Analysis/Calculus/IteratedDeriv.lean
   mathlib4_pr: 4545
