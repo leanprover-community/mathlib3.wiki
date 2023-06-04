@@ -3361,8 +3361,6 @@ analysis.box_integral.partition.measure:
   labels:
   - color: cc317c
     name: help-wanted
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   - color: f99094
@@ -6781,7 +6779,17 @@ category_theory.monoidal.of_chosen_finite_products.basic:
     commit: 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
     repo: leanprover-community/mathlib
 category_theory.monoidal.of_chosen_finite_products.symmetric:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/OfChosenFiniteProducts/Symmetric.lean
+  mathlib4_pr: 4658
   ported: false
+  source:
+    commit: 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
+    repo: leanprover-community/mathlib
 category_theory.monoidal.of_has_finite_products:
   ported: false
 category_theory.monoidal.opposite:
@@ -14882,8 +14890,6 @@ number_theory.liouville.liouville_with:
     repo: leanprover-community/mathlib
 number_theory.liouville.measure:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: f99094
     name: merge-conflict
   mathlib4_file: Mathlib/NumberTheory/Liouville/Measure.lean
