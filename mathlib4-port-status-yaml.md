@@ -4929,7 +4929,7 @@ analysis.special_functions.exp_deriv:
   mathlib4_pr: 4653
   ported: false
   source:
-    commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
+    commit: 6a5c85000ab93fe5dcfdf620676f614ba8e18c26
     repo: leanprover-community/mathlib
 analysis.special_functions.exponential:
   ported: false
@@ -14544,6 +14544,11 @@ measure_theory.measure.lebesgue.complex:
     commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
     repo: leanprover-community/mathlib
 measure_theory.measure.lebesgue.eq_haar:
+  labels:
+  - color: f9d0c4
+    name: awaiting-author
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Measure/Lebesgue/EqHaar.lean
   mathlib4_pr: 4666
   ported: false
