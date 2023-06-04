@@ -565,7 +565,7 @@ analysis.calculus.bump_function_findim: 'No'
 analysis.calculus.bump_function_inner: 'No'
 analysis.calculus.conformal.inner_product: Yes mathlib4#4389 46b633fd842bef9469441c0209906f6dddd2b4f5
 analysis.calculus.conformal.normed_space: Yes mathlib4#4343 e3fb84046afd187b710170887195d50bada934ee
-analysis.calculus.cont_diff: No mathlib4#4532 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+analysis.calculus.cont_diff: No mathlib4#4636 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.cont_diff_def: Yes mathlib4#4256 3a69562db5a458db8322b190ec8d9a8bbd8a5b14
 analysis.calculus.darboux: Yes mathlib4#4483 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.calculus.deriv.add: Yes mathlib4#4435 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
@@ -1925,7 +1925,7 @@ geometry.manifold.local_invariant_properties: Yes mathlib4#3401 be2c24f567839356
 geometry.manifold.metrizable: 'No'
 geometry.manifold.mfderiv: 'No'
 geometry.manifold.partition_of_unity: 'No'
-geometry.manifold.smooth_manifold_with_corners: 'No'
+geometry.manifold.smooth_manifold_with_corners: No mathlib4#4636 ddec54a71a0dd025c05445d467f1a2b7d586a3ba
 geometry.manifold.vector_bundle.basic: 'No'
 geometry.manifold.vector_bundle.fiberwise_linear: 'No'
 geometry.manifold.vector_bundle.hom: 'No'

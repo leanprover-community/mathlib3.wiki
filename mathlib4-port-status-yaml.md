@@ -3389,12 +3389,10 @@ analysis.calculus.conformal.normed_space:
     repo: leanprover-community/mathlib
 analysis.calculus.cont_diff:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Calculus/ContDiff.lean
-  mathlib4_pr: 4532
+  mathlib4_pr: 4636
   ported: false
   source:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
@@ -12069,7 +12067,15 @@ geometry.manifold.mfderiv:
 geometry.manifold.partition_of_unity:
   ported: false
 geometry.manifold.smooth_manifold_with_corners:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Geometry/Manifold/SmoothManifoldWithCorners.lean
+  mathlib4_pr: 4636
   ported: false
+  source:
+    commit: ddec54a71a0dd025c05445d467f1a2b7d586a3ba
+    repo: leanprover-community/mathlib
 geometry.manifold.vector_bundle.basic:
   ported: false
 geometry.manifold.vector_bundle.fiberwise_linear:
