@@ -487,6 +487,8 @@ algebra.category.Module.monoidal.closed:
   ported: false
 algebra.category.Module.monoidal.symmetric:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Monoidal/Symmetric.lean
@@ -14538,7 +14540,12 @@ measure_theory.measure.lebesgue.complex:
     commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
     repo: leanprover-community/mathlib
 measure_theory.measure.lebesgue.eq_haar:
+  mathlib4_file: Mathlib/MeasureTheory/Measure/Lebesgue/EqHaar.lean
+  mathlib4_pr: 4666
   ported: false
+  source:
+    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    repo: leanprover-community/mathlib
 measure_theory.measure.lebesgue.integral:
   ported: false
 measure_theory.measure.measure_space:

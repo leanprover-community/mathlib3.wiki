@@ -2313,7 +2313,7 @@ measure_theory.measure.hausdorff: 'No Please wait for mathlib3#18981
   '
 measure_theory.measure.lebesgue.basic: Yes mathlib4#4552 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.measure.lebesgue.complex: Yes mathlib4#4598 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
-measure_theory.measure.lebesgue.eq_haar: 'No'
+measure_theory.measure.lebesgue.eq_haar: No mathlib4#4666 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.measure.lebesgue.integral: 'No'
 measure_theory.measure.measure_space: Yes mathlib4#3324 343e80208d29d2d15f8050b929aa50fe4ce71b55
 measure_theory.measure.measure_space_def: Yes mathlib4#3325 146a2eed7ad5887ade571e073d0805d2ac618043
