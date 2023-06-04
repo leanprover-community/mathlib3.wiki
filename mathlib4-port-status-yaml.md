@@ -6780,6 +6780,8 @@ category_theory.monoidal.of_chosen_finite_products.basic:
     repo: leanprover-community/mathlib
 category_theory.monoidal.of_chosen_finite_products.symmetric:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/OfChosenFiniteProducts/Symmetric.lean
