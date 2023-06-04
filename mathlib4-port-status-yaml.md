@@ -3795,14 +3795,14 @@ analysis.complex.re_im_topology:
     repo: leanprover-community/mathlib
 analysis.complex.real_deriv:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Complex/RealDeriv.lean
-  mathlib4_pr: 4651
+  mathlib4_pr: 4653
   ported: false
   source:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
@@ -4875,14 +4875,14 @@ analysis.special_functions.exp:
     repo: leanprover-community/mathlib
 analysis.special_functions.exp_deriv:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/ExpDeriv.lean
-  mathlib4_pr: 4651
+  mathlib4_pr: 4653
   ported: false
   source:
     commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
@@ -5020,7 +5020,19 @@ analysis.special_functions.trigonometric.complex:
 analysis.special_functions.trigonometric.complex_deriv:
   ported: false
 analysis.special_functions.trigonometric.deriv:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Deriv.lean
+  mathlib4_pr: 4653
   ported: false
+  source:
+    commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
+    repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.euler_sine_prod:
   ported: false
 analysis.special_functions.trigonometric.inverse:
@@ -17101,8 +17113,8 @@ ring_theory.witt_vector.mul_p:
   ported: false
 ring_theory.witt_vector.structure_polynomial:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/WittVector/StructurePolynomial.lean
