@@ -565,7 +565,7 @@ analysis.calculus.bump_function_findim: 'No'
 analysis.calculus.bump_function_inner: 'No'
 analysis.calculus.conformal.inner_product: Yes mathlib4#4389 46b633fd842bef9469441c0209906f6dddd2b4f5
 analysis.calculus.conformal.normed_space: Yes mathlib4#4343 e3fb84046afd187b710170887195d50bada934ee
-analysis.calculus.cont_diff: No mathlib4#4636 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+analysis.calculus.cont_diff: No mathlib4#4642 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.cont_diff_def: Yes mathlib4#4256 3a69562db5a458db8322b190ec8d9a8bbd8a5b14
 analysis.calculus.darboux: Yes mathlib4#4483 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.calculus.deriv.add: Yes mathlib4#4435 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
@@ -628,7 +628,7 @@ analysis.complex.operator_norm: Yes mathlib4#4065 468b141b14016d54b479eb7a0fff1e
 analysis.complex.phragmen_lindelof: 'No'
 analysis.complex.polynomial: 'No'
 analysis.complex.re_im_topology: Yes mathlib4#4013 468b141b14016d54b479eb7a0fff1e360b7e3cf6
-analysis.complex.real_deriv: 'No'
+analysis.complex.real_deriv: No mathlib4#4642 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.complex.removable_singularity: 'No'
 analysis.complex.schwarz: 'No'
 analysis.complex.unit_disc.basic: Yes mathlib4#4180 70fd9563a21e7b963887c9360bd29b2393e6225a
