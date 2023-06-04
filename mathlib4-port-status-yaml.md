@@ -3676,7 +3676,12 @@ analysis.calculus.iterated_deriv:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
 analysis.calculus.lagrange_multipliers:
+  mathlib4_file: Mathlib/Analysis/Calculus/LagrangeMultipliers.lean
+  mathlib4_pr: 4663
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.calculus.lhopital:
   mathlib4_file: Mathlib/Analysis/Calculus/LHopital.lean
   mathlib4_pr: 4556
@@ -6796,12 +6801,12 @@ category_theory.monoidal.of_chosen_finite_products.basic:
     repo: leanprover-community/mathlib
 category_theory.monoidal.of_chosen_finite_products.symmetric:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/OfChosenFiniteProducts/Symmetric.lean
-  mathlib4_pr: 4658
+  mathlib4_pr: 4662
   ported: false
   source:
     commit: 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
@@ -6874,7 +6879,17 @@ category_theory.monoidal.types.basic:
 category_theory.monoidal.types.coyoneda:
   ported: false
 category_theory.monoidal.types.symmetric:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Types/Symmetric.lean
+  mathlib4_pr: 4662
   ported: false
+  source:
+    commit: 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
+    repo: leanprover-community/mathlib
 category_theory.morphism_property:
   mathlib4_file: Mathlib/CategoryTheory/MorphismProperty.lean
   mathlib4_pr: 2909

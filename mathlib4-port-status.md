@@ -603,7 +603,7 @@ analysis.calculus.formal_multilinear_series: Yes mathlib4#4114 f2ce6086713c78a7f
 analysis.calculus.implicit: 'No'
 analysis.calculus.inverse: Yes mathlib4#4644 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.calculus.iterated_deriv: Yes mathlib4#4545 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
-analysis.calculus.lagrange_multipliers: 'No'
+analysis.calculus.lagrange_multipliers: No mathlib4#4663 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.calculus.lhopital: Yes mathlib4#4556 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.local_extr: Yes mathlib4#4247 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.mean_value: Yes mathlib4#4249 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
@@ -1104,7 +1104,7 @@ category_theory.monoidal.limits: 'No'
 category_theory.monoidal.linear: Yes mathlib4#3112 986c4d5761f938b2e1c43c01f001b6d9d88c2055
 category_theory.monoidal.natural_transformation: Yes mathlib4#2466 d047eb4671130d5998b185e49a0443a0d2e9b191
 category_theory.monoidal.of_chosen_finite_products.basic: Yes mathlib4#4115 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
-category_theory.monoidal.of_chosen_finite_products.symmetric: No mathlib4#4658 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
+category_theory.monoidal.of_chosen_finite_products.symmetric: No mathlib4#4662 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
 category_theory.monoidal.of_has_finite_products: 'No'
 category_theory.monoidal.opposite: 'No'
 category_theory.monoidal.preadditive: Yes mathlib4#3033 986c4d5761f938b2e1c43c01f001b6d9d88c2055
@@ -1117,7 +1117,7 @@ category_theory.monoidal.tor: Yes mathlib4#3754 09f981f72d43749f1fa072deade828d9
 category_theory.monoidal.transport: Yes mathlib4#3151 31529827d0f68d1fbd429edc393a928f677f4aba
 category_theory.monoidal.types.basic: Yes mathlib4#4121 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
 category_theory.monoidal.types.coyoneda: 'No'
-category_theory.monoidal.types.symmetric: 'No'
+category_theory.monoidal.types.symmetric: No mathlib4#4662 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
 category_theory.morphism_property: Yes mathlib4#2909 7f963633766aaa3ebc8253100a5229dd463040c7
 category_theory.natural_isomorphism: Yes mathlib4#820 6eb334bd8f3433d5b08ba156b8ec3e6af47e1904
 category_theory.natural_transformation: Yes mathlib4#749 8350c34a64b9bc3fc64335df8006bffcadc7baa6
