@@ -6690,10 +6690,12 @@ category_theory.monoidal.functor:
     repo: leanprover-community/mathlib
 category_theory.monoidal.functor_category:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/FunctorCategory.lean
-  mathlib4_pr: 4646
+  mathlib4_pr: 4647
   ported: false
   source:
     commit: 73dd4b5411ec8fafb18a9d77c9c826907730af80
@@ -6758,8 +6760,6 @@ category_theory.monoidal.rigid.basic:
     repo: leanprover-community/mathlib
 category_theory.monoidal.rigid.functor_category:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
