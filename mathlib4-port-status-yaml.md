@@ -6802,6 +6802,8 @@ category_theory.monoidal.rigid.basic:
     repo: leanprover-community/mathlib
 category_theory.monoidal.rigid.functor_category:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Rigid/FunctorCategory.lean
