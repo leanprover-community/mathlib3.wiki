@@ -600,7 +600,7 @@ analysis.calculus.fderiv_analytic: No mathlib4#4568 3bce8d800a6f2b8f63fe1e588fd7
 analysis.calculus.fderiv_measurable: Yes mathlib4#4468 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.fderiv_symmetric: Yes mathlib4#4616 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.calculus.formal_multilinear_series: Yes mathlib4#4114 f2ce6086713c78a7f880485f7917ea547a215982
-analysis.calculus.implicit: 'No'
+analysis.calculus.implicit: No mathlib4#4665 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.calculus.inverse: Yes mathlib4#4644 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.calculus.iterated_deriv: Yes mathlib4#4545 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.lagrange_multipliers: No mathlib4#4663 f2ce6086713c78a7f880485f7917ea547a215982

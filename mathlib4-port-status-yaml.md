@@ -3668,7 +3668,17 @@ analysis.calculus.formal_multilinear_series:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.calculus.implicit:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Calculus/Implicit.lean
+  mathlib4_pr: 4665
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.calculus.inverse:
   mathlib4_file: Mathlib/Analysis/Calculus/Inverse.lean
   mathlib4_pr: 4644
