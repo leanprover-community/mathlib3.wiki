@@ -2163,7 +2163,7 @@ linear_algebra.symplectic_group: Yes mathlib4#3696 70fd9563a21e7b963887c9360bd29
 linear_algebra.tensor_algebra.basic: No mathlib4#3600 b8d2eaa69d69ce8f03179a5cda774fc0cde984e4
 linear_algebra.tensor_algebra.grading: 'No'
 linear_algebra.tensor_algebra.to_tensor_power: 'No'
-linear_algebra.tensor_power: 'No'
+linear_algebra.tensor_power: No mathlib4#4648 ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
 linear_algebra.tensor_product: Yes mathlib4#2539 b0c712376e4ef44c53c3b872157ef44dfe9f9599
 linear_algebra.tensor_product.matrix: Yes mathlib4#4080 f784cc6142443d9ee623a20788c282112c322081
 linear_algebra.tensor_product_basis: Yes mathlib4#3295 f784cc6142443d9ee623a20788c282112c322081

@@ -13608,7 +13608,19 @@ linear_algebra.tensor_algebra.grading:
 linear_algebra.tensor_algebra.to_tensor_power:
   ported: false
 linear_algebra.tensor_power:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/LinearAlgebra/TensorPower.lean
+  mathlib4_pr: 4648
   ported: false
+  source:
+    commit: ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
+    repo: leanprover-community/mathlib
 linear_algebra.tensor_product:
   mathlib4_file: Mathlib/LinearAlgebra/TensorProduct.lean
   mathlib4_pr: 2539
