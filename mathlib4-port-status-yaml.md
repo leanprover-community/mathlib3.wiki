@@ -486,7 +486,17 @@ algebra.category.Module.monoidal.basic:
 algebra.category.Module.monoidal.closed:
   ported: false
 algebra.category.Module.monoidal.symmetric:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Category/Module/Monoidal/Symmetric.lean
+  mathlib4_pr: 4664
   ported: false
+  source:
+    commit: 74403a3b2551b0970855e14ef5e8fd0d6af1bfc2
+    repo: leanprover-community/mathlib
 algebra.category.Module.products:
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Products.lean
   mathlib4_pr: 3515
@@ -16852,10 +16862,12 @@ ring_theory.polynomial.basic:
     repo: leanprover-community/mathlib
 ring_theory.polynomial.bernstein:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/Polynomial/Bernstein.lean
   mathlib4_pr: 4661
   ported: false
