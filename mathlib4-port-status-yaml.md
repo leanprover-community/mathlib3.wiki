@@ -18221,6 +18221,8 @@ topology.continuous_function.stone_weierstrass:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/ContinuousFunction/StoneWeierstrass.lean
@@ -18242,6 +18244,8 @@ topology.continuous_function.weierstrass:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/ContinuousFunction/Weierstrass.lean
