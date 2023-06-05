@@ -12196,10 +12196,10 @@ geometry.manifold.instances.sphere:
   ported: false
 geometry.manifold.instances.units_of_normed_algebra:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Geometry/Manifold/Instances/UnitsOfNormedAlgebra.lean
   mathlib4_pr: 4681
   ported: false
@@ -12215,10 +12215,10 @@ geometry.manifold.local_invariant_properties:
     repo: leanprover-community/mathlib
 geometry.manifold.metrizable:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Geometry/Manifold/Metrizable.lean
   mathlib4_pr: 4679
   ported: false
