@@ -1594,8 +1594,8 @@ algebra.lie.cartan_subalgebra:
   ported: false
 algebra.lie.character:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Lie/Character.lean
@@ -6893,10 +6893,10 @@ category_theory.monoidal.types.coyoneda:
   ported: false
 category_theory.monoidal.types.symmetric:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Types/Symmetric.lean
   mathlib4_pr: 4662
   ported: false
