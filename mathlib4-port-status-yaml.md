@@ -14393,8 +14393,8 @@ measure_theory.integral.riesz_markov_kakutani:
     repo: leanprover-community/mathlib
 measure_theory.integral.set_integral:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Integral/SetIntegral.lean
@@ -14413,7 +14413,15 @@ measure_theory.integral.set_to_l1:
 measure_theory.integral.torus_integral:
   ported: false
 measure_theory.integral.vitali_caratheodory:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/MeasureTheory/Integral/VitaliCaratheodory.lean
+  mathlib4_pr: 4692
   ported: false
+  source:
+    commit: 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
+    repo: leanprover-community/mathlib
 measure_theory.lattice:
   mathlib4_file: Mathlib/MeasureTheory/Lattice.lean
   mathlib4_pr: 3824
