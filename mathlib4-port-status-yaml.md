@@ -3626,14 +3626,9 @@ analysis.calculus.fderiv.star:
     commit: ad84a13c884fd19e286fb7abb36f4b9ba7e2f615
     repo: leanprover-community/mathlib
 analysis.calculus.fderiv_analytic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Calculus/FDerivAnalytic.lean
   mathlib4_pr: 4568
-  ported: false
+  ported: true
   source:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
@@ -17180,8 +17175,6 @@ ring_theory.witt_vector.basic:
     name: please-adopt
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/RingTheory/WittVector/Basic.lean
   mathlib4_pr: 4688
   ported: false
