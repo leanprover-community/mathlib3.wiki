@@ -683,7 +683,7 @@ analysis.fourier.riemann_lebesgue_lemma: 'No'
 analysis.hofer: Yes mathlib4#3321 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.inner_product_space.adjoint: Yes mathlib4#4476 46b633fd842bef9469441c0209906f6dddd2b4f5
 analysis.inner_product_space.basic: Yes mathlib4#4280 3f655f5297b030a87d641ad4e825af8d9679eb0b
-analysis.inner_product_space.calculus: No mathlib4#4659 f9dd3204df14a0749cd456fac1e6849dfe7d2b88
+analysis.inner_product_space.calculus: Yes mathlib4#4659 f9dd3204df14a0749cd456fac1e6849dfe7d2b88
 analysis.inner_product_space.conformal_linear_map: Yes mathlib4#4378 46b633fd842bef9469441c0209906f6dddd2b4f5
 analysis.inner_product_space.dual: Yes mathlib4#4402 46b633fd842bef9469441c0209906f6dddd2b4f5
 analysis.inner_product_space.euclidean_dist: 'No'
@@ -796,7 +796,7 @@ analysis.schwartz_space: 'No'
 analysis.seminorm: Yes mathlib4#3484 09079525fd01b3dda35e96adaa08d2f943e1648c
 analysis.special_functions.arsinh: 'No'
 analysis.special_functions.bernstein: 'No'
-analysis.special_functions.compare_exp: No mathlib4#4412 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
+analysis.special_functions.compare_exp: Yes mathlib4#4412 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 analysis.special_functions.complex.arg: Yes mathlib4#4041 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.special_functions.complex.circle: Yes mathlib4#4151 f333194f5ecd1482191452c5ea60b37d4d6afa08
 analysis.special_functions.complex.log: Yes mathlib4#4060 f2ce6086713c78a7f880485f7917ea547a215982
@@ -888,7 +888,7 @@ category_theory.bicategory.free: Yes mathlib4#2482 3d7987cda72abc473c7cdbbb07517
 category_theory.bicategory.functor: Yes mathlib4#2301 369525b73f229ccd76a6ec0e0e0bf2be57599768
 category_theory.bicategory.functor_bicategory: 'No'
 category_theory.bicategory.locally_discrete: Yes mathlib4#2813 c9c9fa15fec7ca18e9ec97306fb8764bfe988a7e
-category_theory.bicategory.natural_transformation: No mathlib4#4594 4ff75f5b8502275a4c2eb2d2f02bdf84d7fb8993
+category_theory.bicategory.natural_transformation: Yes mathlib4#4594 4ff75f5b8502275a4c2eb2d2f02bdf84d7fb8993
 category_theory.bicategory.single_obj: Yes mathlib4#4489 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.bicategory.strict: Yes mathlib4#2218 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.category.Bipointed: Yes mathlib4#2931 c8ab806ef73c20cab1d87b5157e43a82c205f28e

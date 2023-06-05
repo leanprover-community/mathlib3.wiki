@@ -4173,14 +4173,9 @@ analysis.inner_product_space.basic:
     commit: 3f655f5297b030a87d641ad4e825af8d9679eb0b
     repo: leanprover-community/mathlib
 analysis.inner_product_space.calculus:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/Calculus.lean
   mathlib4_pr: 4659
-  ported: false
+  ported: true
   source:
     commit: f9dd3204df14a0749cd456fac1e6849dfe7d2b88
     repo: leanprover-community/mathlib
@@ -4879,14 +4874,9 @@ analysis.special_functions.arsinh:
 analysis.special_functions.bernstein:
   ported: false
 analysis.special_functions.compare_exp:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/CompareExp.lean
   mathlib4_pr: 4412
-  ported: false
+  ported: true
   source:
     commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
     repo: leanprover-community/mathlib
@@ -5442,14 +5432,9 @@ category_theory.bicategory.locally_discrete:
     commit: c9c9fa15fec7ca18e9ec97306fb8764bfe988a7e
     repo: leanprover-community/mathlib
 category_theory.bicategory.natural_transformation:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Bicategory/NaturalTransformation.lean
   mathlib4_pr: 4594
-  ported: false
+  ported: true
   source:
     commit: 4ff75f5b8502275a4c2eb2d2f02bdf84d7fb8993
     repo: leanprover-community/mathlib
