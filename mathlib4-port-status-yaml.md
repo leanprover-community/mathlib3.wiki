@@ -6831,14 +6831,9 @@ category_theory.monoidal.of_chosen_finite_products.basic:
     commit: 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
     repo: leanprover-community/mathlib
 category_theory.monoidal.of_chosen_finite_products.symmetric:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/OfChosenFiniteProducts/Symmetric.lean
-  mathlib4_pr: 4662
-  ported: false
+  mathlib4_pr: 4658
+  ported: true
   source:
     commit: 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
     repo: leanprover-community/mathlib
@@ -6873,7 +6868,12 @@ category_theory.monoidal.rigid.functor_category:
     commit: a6275694804455fe8995bd530e86b67ddab5cff1
     repo: leanprover-community/mathlib
 category_theory.monoidal.rigid.of_equivalence:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Rigid/OfEquivalence.lean
+  mathlib4_pr: 4660
+  ported: true
+  source:
+    commit: a6275694804455fe8995bd530e86b67ddab5cff1
+    repo: leanprover-community/mathlib
 category_theory.monoidal.skeleton:
   ported: false
 category_theory.monoidal.subcategory:
@@ -6903,8 +6903,6 @@ category_theory.monoidal.types.coyoneda:
   ported: false
 category_theory.monoidal.types.symmetric:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Types/Symmetric.lean
