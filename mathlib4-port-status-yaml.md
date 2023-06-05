@@ -4919,6 +4919,8 @@ analysis.special_functions.complex.log_deriv:
     name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Complex/LogDeriv.lean
   mathlib4_pr: 4671
   ported: false
