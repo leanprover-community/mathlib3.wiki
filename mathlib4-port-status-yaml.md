@@ -4950,6 +4950,11 @@ analysis.special_functions.log.basic:
     commit: a8b2226cfb0a79f5986492053fc49b1a0c6aeffb
     repo: leanprover-community/mathlib
 analysis.special_functions.log.deriv:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Log/Deriv.lean
   mathlib4_pr: 4669
   ported: false
