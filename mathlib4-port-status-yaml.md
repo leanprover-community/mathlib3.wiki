@@ -12203,17 +12203,7 @@ geometry.manifold.instances.real:
 geometry.manifold.instances.sphere:
   ported: false
 geometry.manifold.instances.units_of_normed_algebra:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Geometry/Manifold/Instances/UnitsOfNormedAlgebra.lean
-  mathlib4_pr: 4681
   ported: false
-  source:
-    commit: ef901ea68d3bb1dd08f8bc3034ab6b32b2e6ecdf
-    repo: leanprover-community/mathlib
 geometry.manifold.local_invariant_properties:
   mathlib4_file: Mathlib/Geometry/Manifold/LocalInvariantProperties.lean
   mathlib4_pr: 3401
@@ -12222,17 +12212,7 @@ geometry.manifold.local_invariant_properties:
     commit: be2c24f56783935652cefffb4bfca7e4b25d167e
     repo: leanprover-community/mathlib
 geometry.manifold.metrizable:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Geometry/Manifold/Metrizable.lean
-  mathlib4_pr: 4679
   ported: false
-  source:
-    commit: d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
-    repo: leanprover-community/mathlib
 geometry.manifold.mfderiv:
   ported: false
 geometry.manifold.partition_of_unity:
@@ -17185,17 +17165,31 @@ ring_theory.valuation.valuation_ring:
 ring_theory.valuation.valuation_subring:
   ported: false
 ring_theory.witt_vector.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/WittVector/Basic.lean
+  mathlib4_pr: 4688
   ported: false
+  source:
+    commit: 9556784a5b84697562e9c6acb40500d4a82e675a
+    repo: leanprover-community/mathlib
 ring_theory.witt_vector.compare:
   ported: false
 ring_theory.witt_vector.defs:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: e899cd
+    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/WittVector/Defs.lean
-  mathlib4_pr: 4687
+  mathlib4_pr: 4688
   ported: false
   source:
     commit: f1944b30c97c5eb626e498307dec8b022a05bd0a

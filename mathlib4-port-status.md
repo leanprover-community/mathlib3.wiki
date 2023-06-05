@@ -1924,9 +1924,9 @@ geometry.manifold.derivation_bundle: 'No'
 geometry.manifold.diffeomorph: 'No'
 geometry.manifold.instances.real: No mathlib4#4654 6a033cb3d188a12ca5c509b33e2eaac1c61916cd
 geometry.manifold.instances.sphere: 'No'
-geometry.manifold.instances.units_of_normed_algebra: No mathlib4#4681 ef901ea68d3bb1dd08f8bc3034ab6b32b2e6ecdf
+geometry.manifold.instances.units_of_normed_algebra: 'No'
 geometry.manifold.local_invariant_properties: Yes mathlib4#3401 be2c24f56783935652cefffb4bfca7e4b25d167e
-geometry.manifold.metrizable: No mathlib4#4679 d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
+geometry.manifold.metrizable: 'No'
 geometry.manifold.mfderiv: 'No'
 geometry.manifold.partition_of_unity: 'No'
 geometry.manifold.smooth_manifold_with_corners: Yes mathlib4#4636 ddec54a71a0dd025c05445d467f1a2b7d586a3ba
@@ -2775,9 +2775,9 @@ ring_theory.valuation.quotient: Yes mathlib4#3322 da420a8c6dd5bdfb85c4ced85c3438
 ring_theory.valuation.ramification_group: 'No'
 ring_theory.valuation.valuation_ring: 'No'
 ring_theory.valuation.valuation_subring: 'No'
-ring_theory.witt_vector.basic: 'No'
+ring_theory.witt_vector.basic: No mathlib4#4688 9556784a5b84697562e9c6acb40500d4a82e675a
 ring_theory.witt_vector.compare: 'No'
-ring_theory.witt_vector.defs: No mathlib4#4687 f1944b30c97c5eb626e498307dec8b022a05bd0a
+ring_theory.witt_vector.defs: No mathlib4#4688 f1944b30c97c5eb626e498307dec8b022a05bd0a
 ring_theory.witt_vector.discrete_valuation_ring: 'No'
 ring_theory.witt_vector.domain: 'No'
 ring_theory.witt_vector.frobenius: 'No'
