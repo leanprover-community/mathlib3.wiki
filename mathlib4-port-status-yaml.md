@@ -12856,6 +12856,8 @@ group_theory.transfer:
     name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/GroupTheory/Transfer.lean
   mathlib4_pr: 4482
   ported: false
