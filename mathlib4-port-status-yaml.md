@@ -4950,7 +4950,12 @@ analysis.special_functions.log.basic:
     commit: a8b2226cfb0a79f5986492053fc49b1a0c6aeffb
     repo: leanprover-community/mathlib
 analysis.special_functions.log.deriv:
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Log/Deriv.lean
+  mathlib4_pr: 4669
   ported: false
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 analysis.special_functions.log.monotone:
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Log/Monotone.lean
   mathlib4_pr: 4144
