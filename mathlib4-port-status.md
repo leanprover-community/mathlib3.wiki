@@ -277,7 +277,7 @@ algebra.lie.cartan_matrix: 'No'
 algebra.lie.cartan_subalgebra: 'No'
 algebra.lie.character: Yes mathlib4#4683 132328c4dd48da87adca5d408ca54f315282b719
 algebra.lie.classical: 'No'
-algebra.lie.direct_sum: No mathlib4#4684 c0cc689babd41c0e9d5f02429211ffbe2403472a
+algebra.lie.direct_sum: Yes mathlib4#4684 c0cc689babd41c0e9d5f02429211ffbe2403472a
 algebra.lie.engel: 'No'
 algebra.lie.free: 'No'
 algebra.lie.ideal_operations: Yes mathlib4#4618 8983bec7cdf6cb2dd1f21315c8a34ab00d7b2f6d

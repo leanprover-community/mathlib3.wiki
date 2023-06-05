@@ -1605,14 +1605,9 @@ algebra.lie.character:
 algebra.lie.classical:
   ported: false
 algebra.lie.direct_sum:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Lie/DirectSum.lean
   mathlib4_pr: 4684
-  ported: false
+  ported: true
   source:
     commit: c0cc689babd41c0e9d5f02429211ffbe2403472a
     repo: leanprover-community/mathlib
