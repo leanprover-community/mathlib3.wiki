@@ -1741,8 +1741,8 @@ algebra.module.bimodule:
     repo: leanprover-community/mathlib
 algebra.module.dedekind_domain:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
@@ -1811,8 +1811,8 @@ algebra.module.pi:
     repo: leanprover-community/mathlib
 algebra.module.pid:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
@@ -18259,14 +18259,9 @@ topology.continuous_function.polynomial:
     commit: a148d797a1094ab554ad4183a4ad6f130358ef64
     repo: leanprover-community/mathlib
 topology.continuous_function.stone_weierstrass:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/ContinuousFunction/StoneWeierstrass.lean
   mathlib4_pr: 4701
-  ported: false
+  ported: true
   source:
     commit: 16e59248c0ebafabd5d071b1cd41743eb8698ffb
     repo: leanprover-community/mathlib
