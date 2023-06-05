@@ -1637,7 +1637,19 @@ algebra.lie.of_associative:
 algebra.lie.quotient:
   ported: false
 algebra.lie.semisimple:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Algebra/Lie/Semisimple.lean
+  mathlib4_pr: 4680
   ported: false
+  source:
+    commit: 356447fe00e75e54777321045cdff7c9ea212e60
+    repo: leanprover-community/mathlib
 algebra.lie.skew_adjoint:
   labels:
   - color: 006B75
@@ -12193,8 +12205,6 @@ geometry.manifold.metrizable:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Geometry/Manifold/Metrizable.lean
   mathlib4_pr: 4679
   ported: false
