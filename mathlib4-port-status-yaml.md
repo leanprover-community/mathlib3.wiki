@@ -485,8 +485,6 @@ algebra.category.Module.monoidal.basic:
     repo: leanprover-community/mathlib
 algebra.category.Module.monoidal.closed:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Monoidal/Closed.lean
@@ -3877,8 +3875,6 @@ analysis.convex.between:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 4667
   ported: true
   source:
@@ -4245,6 +4241,15 @@ analysis.inner_product_space.positive:
 analysis.inner_product_space.projection:
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/Projection.lean
   mathlib4_pr: 4393
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 4699
   ported: true
   source:
     commit: 67e606eaea14c7854bdc556bd53d98aefdf76ec0
@@ -4880,10 +4885,8 @@ analysis.special_functions.bernstein:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Bernstein.lean
-  mathlib4_pr: 4697
+  mathlib4_pr: 4698
   ported: false
   source:
     commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
@@ -18224,7 +18227,17 @@ topology.continuous_function.t0_sierpinski:
 topology.continuous_function.units:
   ported: false
 topology.continuous_function.weierstrass:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/ContinuousFunction/Weierstrass.lean
+  mathlib4_pr: 4698
   ported: false
+  source:
+    commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
+    repo: leanprover-community/mathlib
 topology.continuous_function.zero_at_infty:
   labels:
   - color: cc317c
