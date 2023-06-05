@@ -1110,7 +1110,7 @@ category_theory.monoidal.opposite: 'No'
 category_theory.monoidal.preadditive: Yes mathlib4#3033 986c4d5761f938b2e1c43c01f001b6d9d88c2055
 category_theory.monoidal.rigid.basic: Yes mathlib4#4563 3d7987cda72abc473c7cdbbb075170e9ac620042
 category_theory.monoidal.rigid.functor_category: No mathlib4#4647 a6275694804455fe8995bd530e86b67ddab5cff1
-category_theory.monoidal.rigid.of_equivalence: No mathlib4#4660 a6275694804455fe8995bd530e86b67ddab5cff1
+category_theory.monoidal.rigid.of_equivalence: 'No'
 category_theory.monoidal.skeleton: 'No'
 category_theory.monoidal.subcategory: 'No'
 category_theory.monoidal.tor: Yes mathlib4#3754 09f981f72d43749f1fa072deade828d9c1e185bb

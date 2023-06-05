@@ -3243,6 +3243,11 @@ algebraic_topology.topological_simplex:
     commit: 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
     repo: leanprover-community/mathlib
 analysis.ODE.gronwall:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/ODE/Gronwall.lean
   mathlib4_pr: 4672
   ported: false
@@ -6868,17 +6873,7 @@ category_theory.monoidal.rigid.functor_category:
     commit: a6275694804455fe8995bd530e86b67ddab5cff1
     repo: leanprover-community/mathlib
 category_theory.monoidal.rigid.of_equivalence:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Rigid/OfEquivalence.lean
-  mathlib4_pr: 4660
   ported: false
-  source:
-    commit: a6275694804455fe8995bd530e86b67ddab5cff1
-    repo: leanprover-community/mathlib
 category_theory.monoidal.skeleton:
   ported: false
 category_theory.monoidal.subcategory:
