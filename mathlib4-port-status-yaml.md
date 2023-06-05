@@ -11418,8 +11418,8 @@ data.set.n_ary:
     repo: leanprover-community/mathlib
 data.set.ncard:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Set/Ncard.lean
@@ -13615,14 +13615,9 @@ linear_algebra.projective_space.subspace:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 linear_algebra.quadratic_form.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/QuadraticForm/Basic.lean
   mathlib4_pr: 4432
-  ported: false
+  ported: true
   source:
     commit: 11b92770e4d49ff3982504c4dab918ac0887fe33
     repo: leanprover-community/mathlib
@@ -14429,8 +14424,6 @@ measure_theory.integral.vitali_caratheodory:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Integral/VitaliCaratheodory.lean
   mathlib4_pr: 4692
   ported: false

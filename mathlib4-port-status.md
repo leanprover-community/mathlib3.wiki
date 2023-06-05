@@ -2149,7 +2149,7 @@ linear_algebra.projection: Yes mathlib4#2431 6d584f1709bedbed9175bd9350df46599bd
 linear_algebra.projective_space.basic: Yes mathlib4#3692 c4658a649d216f57e99621708b09dcb3dcccbd23
 linear_algebra.projective_space.independence: Yes mathlib4#3728 1e82f5ec4645f6a92bb9e02fce51e44e3bc3e1fe
 linear_algebra.projective_space.subspace: Yes mathlib4#3832 70fd9563a21e7b963887c9360bd29b2393e6225a
-linear_algebra.quadratic_form.basic: No mathlib4#4432 11b92770e4d49ff3982504c4dab918ac0887fe33
+linear_algebra.quadratic_form.basic: Yes mathlib4#4432 11b92770e4d49ff3982504c4dab918ac0887fe33
 linear_algebra.quadratic_form.complex: 'No'
 linear_algebra.quadratic_form.isometry: 'No'
 linear_algebra.quadratic_form.prod: 'No'
