@@ -2933,11 +2933,9 @@ algebraic_geometry.morphisms.ring_hom_properties:
   ported: false
 algebraic_geometry.morphisms.universally_closed:
   ported: false
-algebraic_geometry.open_immersion:
-  comment:
-    message: 'please wait for mathlib3#19149
-
-      '
+algebraic_geometry.open_immersion.Scheme:
+  ported: false
+algebraic_geometry.open_immersion.basic:
   ported: false
 algebraic_geometry.presheafed_space:
   mathlib4_file: Mathlib/AlgebraicGeometry/PresheafedSpace.lean
