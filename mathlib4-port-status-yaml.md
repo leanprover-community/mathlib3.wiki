@@ -16327,14 +16327,9 @@ ring_theory.dedekind_domain.factorization:
 ring_theory.dedekind_domain.finite_adele_ring:
   ported: false
 ring_theory.dedekind_domain.ideal:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/DedekindDomain/Ideal.lean
   mathlib4_pr: 4630
-  ported: false
+  ported: true
   source:
     commit: 2bbc7e3884ba234309d2a43b19144105a753292e
     repo: leanprover-community/mathlib
