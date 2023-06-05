@@ -4885,8 +4885,6 @@ analysis.special_functions.arsinh:
     name: delegated
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Arsinh.lean
   mathlib4_pr: 4674
   ported: false
