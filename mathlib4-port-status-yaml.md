@@ -7177,8 +7177,6 @@ category_theory.sites.canonical:
   labels:
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Sites/Canonical.lean
   mathlib4_pr: 3936
   ported: false
