@@ -908,7 +908,7 @@ category_theory.category.preorder: Yes mathlib4#2206 dc6c365e751e34d100e80fe6e31
 category_theory.category.ulift: Yes mathlib4#2312 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.closed.cartesian: 'No'
 category_theory.closed.functor: 'No'
-category_theory.closed.functor_category: 'No'
+category_theory.closed.functor_category: No mathlib4#4686 0caf3701139ef2e69c215717665361cda205a90b
 category_theory.closed.ideal: 'No'
 category_theory.closed.monoidal: Yes mathlib4#3002 0caf3701139ef2e69c215717665361cda205a90b
 category_theory.closed.types: 'No'

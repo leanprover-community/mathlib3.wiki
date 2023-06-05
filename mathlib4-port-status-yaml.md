@@ -1608,10 +1608,12 @@ algebra.lie.classical:
   ported: false
 algebra.lie.direct_sum:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/Lie/DirectSum.lean
   mathlib4_pr: 4684
   ported: false
@@ -5565,7 +5567,19 @@ category_theory.closed.cartesian:
 category_theory.closed.functor:
   ported: false
 category_theory.closed.functor_category:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/CategoryTheory/Closed/FunctorCategory.lean
+  mathlib4_pr: 4686
   ported: false
+  source:
+    commit: 0caf3701139ef2e69c215717665361cda205a90b
+    repo: leanprover-community/mathlib
 category_theory.closed.ideal:
   ported: false
 category_theory.closed.monoidal:
