@@ -4880,16 +4880,9 @@ analysis.special_functions.arsinh:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.special_functions.bernstein:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Bernstein.lean
-  mathlib4_pr: 4698
-  ported: false
+  mathlib4_pr: 4697
+  ported: true
   source:
     commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
     repo: leanprover-community/mathlib
@@ -18225,7 +18218,17 @@ topology.continuous_function.polynomial:
     commit: a148d797a1094ab554ad4183a4ad6f130358ef64
     repo: leanprover-community/mathlib
 topology.continuous_function.stone_weierstrass:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/ContinuousFunction/StoneWeierstrass.lean
+  mathlib4_pr: 4701
   ported: false
+  source:
+    commit: 16e59248c0ebafabd5d071b1cd41743eb8698ffb
+    repo: leanprover-community/mathlib
 topology.continuous_function.t0_sierpinski:
   mathlib4_file: Mathlib/Topology/ContinuousFunction/T0Sierpinski.lean
   mathlib4_pr: 2240
@@ -18237,14 +18240,12 @@ topology.continuous_function.units:
   ported: false
 topology.continuous_function.weierstrass:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/ContinuousFunction/Weierstrass.lean
-  mathlib4_pr: 4698
+  mathlib4_pr: 4701
   ported: false
   source:
     commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3

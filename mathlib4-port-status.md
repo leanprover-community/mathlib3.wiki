@@ -795,7 +795,7 @@ analysis.quaternion: Yes mathlib4#4515 07992a1d1f7a4176c6d3f160209608be4e198566
 analysis.schwartz_space: 'No'
 analysis.seminorm: Yes mathlib4#3484 09079525fd01b3dda35e96adaa08d2f943e1648c
 analysis.special_functions.arsinh: Yes mathlib4#4674 f2ce6086713c78a7f880485f7917ea547a215982
-analysis.special_functions.bernstein: No mathlib4#4698 2c1d8ca2812b64f88992a5294ea3dba144755cd1
+analysis.special_functions.bernstein: Yes mathlib4#4697 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.special_functions.compare_exp: Yes mathlib4#4412 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 analysis.special_functions.complex.arg: Yes mathlib4#4041 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.special_functions.complex.circle: Yes mathlib4#4151 f333194f5ecd1482191452c5ea60b37d4d6afa08
@@ -2937,10 +2937,10 @@ topology.continuous_function.ideals: 'No'
 topology.continuous_function.locally_constant: Yes mathlib4#3877 f0339374016bccf700da0b2e0129d107c4346521
 topology.continuous_function.ordered: Yes mathlib4#2448 84dc0bd6619acaea625086d6f53cb35cdd554219
 topology.continuous_function.polynomial: Yes mathlib4#3881 a148d797a1094ab554ad4183a4ad6f130358ef64
-topology.continuous_function.stone_weierstrass: 'No'
+topology.continuous_function.stone_weierstrass: No mathlib4#4701 16e59248c0ebafabd5d071b1cd41743eb8698ffb
 topology.continuous_function.t0_sierpinski: Yes mathlib4#2240 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.continuous_function.units: 'No'
-topology.continuous_function.weierstrass: No mathlib4#4698 17ef379e997badd73e5eabb4d38f11919ab3c4b3
+topology.continuous_function.weierstrass: No mathlib4#4701 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 topology.continuous_function.zero_at_infty: No mathlib4#4255 ba5ff5ad5d120fb0ef094ad2994967e9bfaf5112
 topology.continuous_on: Yes mathlib4#1907 d4f691b9e5f94cfc64639973f3544c95f8d5d494
 topology.covering: Yes mathlib4#3031 b8c810e2aac4a30bf8cda1e1c38d4f2e6065b2e7
