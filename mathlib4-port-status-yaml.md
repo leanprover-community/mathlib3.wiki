@@ -1741,12 +1741,12 @@ algebra.module.bimodule:
     repo: leanprover-community/mathlib
 algebra.module.dedekind_domain:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Module/DedekindDomain.lean
-  mathlib4_pr: 4705
+  mathlib4_pr: 4707
   ported: false
   source:
     commit: cdc34484a07418af43daf8198beaf5c00324bca8
@@ -1808,7 +1808,17 @@ algebra.module.pi:
     commit: a437a2499163d85d670479f69f625f461cc5fef9
     repo: leanprover-community/mathlib
 algebra.module.pid:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Module/PID.lean
+  mathlib4_pr: 4707
   ported: false
+  source:
+    commit: cdc34484a07418af43daf8198beaf5c00324bca8
+    repo: leanprover-community/mathlib
 algebra.module.pointwise_pi:
   mathlib4_file: Mathlib/Algebra/Module/PointwisePi.lean
   mathlib4_pr: 1557
@@ -12653,7 +12663,19 @@ group_theory.quotient_group:
     commit: 59694bd07f0a39c5beccba34bd9f413a160782bf
     repo: leanprover-community/mathlib
 group_theory.schreier:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/GroupTheory/Schreier.lean
+  mathlib4_pr: 4706
   ported: false
+  source:
+    commit: 8350c34a64b9bc3fc64335df8006bffcadc7baa6
+    repo: leanprover-community/mathlib
 group_theory.schur_zassenhaus:
   ported: false
 group_theory.semidirect_product:
