@@ -4194,7 +4194,17 @@ analysis.inner_product_space.dual:
     commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
     repo: leanprover-community/mathlib
 analysis.inner_product_space.euclidean_dist:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/InnerProductSpace/EuclideanDist.lean
+  mathlib4_pr: 4675
   ported: false
+  source:
+    commit: 9425b6f8220e53b059f5a4904786c3c4b50fc057
+    repo: leanprover-community/mathlib
 analysis.inner_product_space.gram_schmidt_ortho:
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/GramSchmidtOrtho.lean
   mathlib4_pr: 4473
@@ -4870,7 +4880,19 @@ analysis.seminorm:
     commit: 09079525fd01b3dda35e96adaa08d2f943e1648c
     repo: leanprover-community/mathlib
 analysis.special_functions.arsinh:
+  labels:
+  - color: bfd4f2
+    name: delegated
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Arsinh.lean
+  mathlib4_pr: 4674
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.special_functions.bernstein:
   ported: false
 analysis.special_functions.compare_exp:
@@ -4902,16 +4924,9 @@ analysis.special_functions.complex.log:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.special_functions.complex.log_deriv:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Complex/LogDeriv.lean
   mathlib4_pr: 4671
-  ported: false
+  ported: true
   source:
     commit: 6a5c85000ab93fe5dcfdf620676f614ba8e18c26
     repo: leanprover-community/mathlib
@@ -5083,7 +5098,12 @@ analysis.special_functions.trigonometric.inverse:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.inverse_deriv:
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/InverseDeriv.lean
+  mathlib4_pr: 4676
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.series:
   ported: false
 analysis.specific_limits.basic:

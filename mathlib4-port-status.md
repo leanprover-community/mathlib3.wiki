@@ -686,7 +686,7 @@ analysis.inner_product_space.basic: Yes mathlib4#4280 3f655f5297b030a87d641ad4e8
 analysis.inner_product_space.calculus: Yes mathlib4#4659 f9dd3204df14a0749cd456fac1e6849dfe7d2b88
 analysis.inner_product_space.conformal_linear_map: Yes mathlib4#4378 46b633fd842bef9469441c0209906f6dddd2b4f5
 analysis.inner_product_space.dual: Yes mathlib4#4402 46b633fd842bef9469441c0209906f6dddd2b4f5
-analysis.inner_product_space.euclidean_dist: 'No'
+analysis.inner_product_space.euclidean_dist: No mathlib4#4675 9425b6f8220e53b059f5a4904786c3c4b50fc057
 analysis.inner_product_space.gram_schmidt_ortho: Yes mathlib4#4473 1a4df69ca1a9a0e5e26bfe12e2b92814216016d0
 analysis.inner_product_space.l2_space: Yes mathlib4#4555 46b633fd842bef9469441c0209906f6dddd2b4f5
 analysis.inner_product_space.lax_milgram: Yes mathlib4#4415 46b633fd842bef9469441c0209906f6dddd2b4f5
@@ -794,13 +794,13 @@ analysis.p_series: Yes mathlib4#4182 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 analysis.quaternion: Yes mathlib4#4515 07992a1d1f7a4176c6d3f160209608be4e198566
 analysis.schwartz_space: 'No'
 analysis.seminorm: Yes mathlib4#3484 09079525fd01b3dda35e96adaa08d2f943e1648c
-analysis.special_functions.arsinh: 'No'
+analysis.special_functions.arsinh: No mathlib4#4674 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.special_functions.bernstein: 'No'
 analysis.special_functions.compare_exp: Yes mathlib4#4412 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 analysis.special_functions.complex.arg: Yes mathlib4#4041 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.special_functions.complex.circle: Yes mathlib4#4151 f333194f5ecd1482191452c5ea60b37d4d6afa08
 analysis.special_functions.complex.log: Yes mathlib4#4060 f2ce6086713c78a7f880485f7917ea547a215982
-analysis.special_functions.complex.log_deriv: No mathlib4#4671 6a5c85000ab93fe5dcfdf620676f614ba8e18c26
+analysis.special_functions.complex.log_deriv: Yes mathlib4#4671 6a5c85000ab93fe5dcfdf620676f614ba8e18c26
 analysis.special_functions.exp: Yes mathlib4#3988 ba5ff5ad5d120fb0ef094ad2994967e9bfaf5112
 analysis.special_functions.exp_deriv: Yes mathlib4#4651 6a5c85000ab93fe5dcfdf620676f614ba8e18c26
 analysis.special_functions.exponential: 'No'
@@ -837,7 +837,7 @@ analysis.special_functions.trigonometric.complex_deriv: 'No'
 analysis.special_functions.trigonometric.deriv: Yes mathlib4#4653 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.special_functions.trigonometric.euler_sine_prod: 'No'
 analysis.special_functions.trigonometric.inverse: Yes mathlib4#4037 f2ce6086713c78a7f880485f7917ea547a215982
-analysis.special_functions.trigonometric.inverse_deriv: 'No'
+analysis.special_functions.trigonometric.inverse_deriv: No mathlib4#4676 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.special_functions.trigonometric.series: 'No'
 analysis.specific_limits.basic: Yes mathlib4#3242 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
 analysis.specific_limits.floor_pow: Yes mathlib4#4396 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
