@@ -1743,6 +1743,8 @@ algebra.module.dedekind_domain:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Module/DedekindDomain.lean
@@ -1811,6 +1813,8 @@ algebra.module.pid:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Module/PID.lean
@@ -12668,8 +12672,6 @@ group_theory.schreier:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/GroupTheory/Schreier.lean
   mathlib4_pr: 4706
   ported: false
@@ -14550,10 +14552,10 @@ measure_theory.measure.haar.inner_product_space:
   ported: false
 measure_theory.measure.haar.normed_space:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Measure/Haar/NormedSpace.lean
   mathlib4_pr: 4704
   ported: false
@@ -18258,10 +18260,10 @@ topology.continuous_function.polynomial:
     repo: leanprover-community/mathlib
 topology.continuous_function.stone_weierstrass:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/ContinuousFunction/StoneWeierstrass.lean
   mathlib4_pr: 4701
   ported: false
