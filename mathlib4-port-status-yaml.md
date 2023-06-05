@@ -16619,8 +16619,8 @@ ring_theory.jacobson_ideal:
     repo: leanprover-community/mathlib
 ring_theory.kaehler:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: c5c5c5
+    name: please-adopt
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Kaehler.lean
