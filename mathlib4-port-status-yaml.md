@@ -4910,8 +4910,8 @@ analysis.special_functions.complex.log:
     repo: leanprover-community/mathlib
 analysis.special_functions.complex.log_deriv:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Complex/LogDeriv.lean
