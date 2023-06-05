@@ -2940,7 +2940,7 @@ topology.continuous_function.polynomial: Yes mathlib4#3881 a148d797a1094ab554ad4
 topology.continuous_function.stone_weierstrass: No mathlib4#4701 16e59248c0ebafabd5d071b1cd41743eb8698ffb
 topology.continuous_function.t0_sierpinski: Yes mathlib4#2240 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.continuous_function.units: 'No'
-topology.continuous_function.weierstrass: No mathlib4#4701 17ef379e997badd73e5eabb4d38f11919ab3c4b3
+topology.continuous_function.weierstrass: Yes mathlib4#4698 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 topology.continuous_function.zero_at_infty: No mathlib4#4255 ba5ff5ad5d120fb0ef094ad2994967e9bfaf5112
 topology.continuous_on: Yes mathlib4#1907 d4f691b9e5f94cfc64639973f3544c95f8d5d494
 topology.covering: Yes mathlib4#3031 b8c810e2aac4a30bf8cda1e1c38d4f2e6065b2e7

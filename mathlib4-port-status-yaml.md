@@ -12852,8 +12852,8 @@ group_theory.torsion:
     repo: leanprover-community/mathlib
 group_theory.transfer:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/GroupTheory/Transfer.lean
@@ -16328,10 +16328,12 @@ ring_theory.dedekind_domain.finite_adele_ring:
   ported: false
 ring_theory.dedekind_domain.ideal:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/DedekindDomain/Ideal.lean
   mathlib4_pr: 4630
   ported: false
@@ -18221,8 +18223,6 @@ topology.continuous_function.stone_weierstrass:
   labels:
   - color: e899cd
     name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/ContinuousFunction/StoneWeierstrass.lean
@@ -18241,16 +18241,9 @@ topology.continuous_function.t0_sierpinski:
 topology.continuous_function.units:
   ported: false
 topology.continuous_function.weierstrass:
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Topology/ContinuousFunction/Weierstrass.lean
-  mathlib4_pr: 4701
-  ported: false
+  mathlib4_pr: 4698
+  ported: true
   source:
     commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
     repo: leanprover-community/mathlib
