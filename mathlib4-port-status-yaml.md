@@ -3627,12 +3627,12 @@ analysis.calculus.fderiv.star:
     repo: leanprover-community/mathlib
 analysis.calculus.fderiv_analytic:
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: c5c5c5
-    name: please-adopt
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/Calculus/FDerivAnalytic.lean
   mathlib4_pr: 4568
   ported: false
@@ -13617,8 +13617,6 @@ linear_algebra.projective_space.subspace:
     repo: leanprover-community/mathlib
 linear_algebra.quadratic_form.basic:
   labels:
-  - color: cc317c
-    name: help-wanted
   - color: ffee44
     name: awaiting-review
   - color: 006B75
