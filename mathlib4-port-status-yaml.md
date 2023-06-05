@@ -487,8 +487,8 @@ algebra.category.Module.monoidal.closed:
   ported: false
 algebra.category.Module.monoidal.symmetric:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Monoidal/Symmetric.lean
@@ -4166,10 +4166,10 @@ analysis.inner_product_space.basic:
     repo: leanprover-community/mathlib
 analysis.inner_product_space.calculus:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/Calculus.lean
   mathlib4_pr: 4659
   ported: false
@@ -4904,7 +4904,12 @@ analysis.special_functions.complex.log:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.special_functions.complex.log_deriv:
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Complex/LogDeriv.lean
+  mathlib4_pr: 4671
   ported: false
+  source:
+    commit: 6a5c85000ab93fe5dcfdf620676f614ba8e18c26
+    repo: leanprover-community/mathlib
 analysis.special_functions.exp:
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Exp.lean
   mathlib4_pr: 3988
@@ -5423,10 +5428,10 @@ category_theory.bicategory.locally_discrete:
     repo: leanprover-community/mathlib
 category_theory.bicategory.natural_transformation:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Bicategory/NaturalTransformation.lean
   mathlib4_pr: 4594
   ported: false
@@ -6842,10 +6847,10 @@ category_theory.monoidal.rigid.basic:
     repo: leanprover-community/mathlib
 category_theory.monoidal.rigid.functor_category:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Rigid/FunctorCategory.lean
   mathlib4_pr: 4647
   ported: false
@@ -6854,10 +6859,10 @@ category_theory.monoidal.rigid.functor_category:
     repo: leanprover-community/mathlib
 category_theory.monoidal.rigid.of_equivalence:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Rigid/OfEquivalence.lean
   mathlib4_pr: 4660
   ported: false
