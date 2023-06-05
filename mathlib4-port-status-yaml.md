@@ -5096,6 +5096,11 @@ analysis.special_functions.trigonometric.inverse:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.inverse_deriv:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/InverseDeriv.lean
   mathlib4_pr: 4676
   ported: false
@@ -17107,7 +17112,12 @@ ring_theory.ring_invo:
     commit: ec2dfcae3677bcdc0d8e906831b1d251dfcbc0f1
     repo: leanprover-community/mathlib
 ring_theory.roots_of_unity.basic:
+  mathlib4_file: Mathlib/RingTheory/RootsOfUnity/Basic.lean
+  mathlib4_pr: 4677
   ported: false
+  source:
+    commit: 7fdeecc0d03cd40f7a165e6cf00a4d2286db599f
+    repo: leanprover-community/mathlib
 ring_theory.roots_of_unity.complex:
   ported: false
 ring_theory.roots_of_unity.minpoly:
