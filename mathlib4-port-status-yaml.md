@@ -2885,6 +2885,8 @@ algebraic_geometry.Scheme:
   ported: false
 algebraic_geometry.Spec:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: f9d0c4
     name: awaiting-author
   - color: 006B75
