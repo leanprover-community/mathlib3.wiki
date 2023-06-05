@@ -14425,8 +14425,12 @@ measure_theory.integral.torus_integral:
   ported: false
 measure_theory.integral.vitali_caratheodory:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Integral/VitaliCaratheodory.lean
   mathlib4_pr: 4692
   ported: false
@@ -14540,10 +14544,12 @@ measure_theory.measure.lebesgue.complex:
     repo: leanprover-community/mathlib
 measure_theory.measure.lebesgue.eq_haar:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Measure/Lebesgue/EqHaar.lean
   mathlib4_pr: 4666
   ported: false
