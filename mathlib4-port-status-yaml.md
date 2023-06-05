@@ -1645,10 +1645,10 @@ algebra.lie.semisimple:
   ported: false
 algebra.lie.skew_adjoint:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Lie/SkewAdjoint.lean
   mathlib4_pr: 4649
   ported: false
@@ -1657,10 +1657,10 @@ algebra.lie.skew_adjoint:
     repo: leanprover-community/mathlib
 algebra.lie.solvable:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Lie/Solvable.lean
   mathlib4_pr: 4634
   ported: false
@@ -4200,7 +4200,7 @@ analysis.inner_product_space.euclidean_dist:
   - color: 06e039
     name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/EuclideanDist.lean
-  mathlib4_pr: 4675
+  mathlib4_pr: 4647
   ported: false
   source:
     commit: 9425b6f8220e53b059f5a4904786c3c4b50fc057
@@ -5092,10 +5092,10 @@ analysis.special_functions.trigonometric.inverse:
     repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.inverse_deriv:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/InverseDeriv.lean
   mathlib4_pr: 4676
   ported: false
@@ -16896,8 +16896,8 @@ ring_theory.polynomial.basic:
     repo: leanprover-community/mathlib
 ring_theory.polynomial.bernstein:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Polynomial/Bernstein.lean
