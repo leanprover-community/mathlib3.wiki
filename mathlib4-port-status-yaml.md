@@ -1575,14 +1575,9 @@ algebra.lie.abelian:
     commit: 8983bec7cdf6cb2dd1f21315c8a34ab00d7b2f6d
     repo: leanprover-community/mathlib
 algebra.lie.base_change:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Lie/BaseChange.lean
   mathlib4_pr: 4650
-  ported: false
+  ported: true
   source:
     commit: 9264b15ee696b7ca83f13c8ad67c83d6eb70b730
     repo: leanprover-community/mathlib
@@ -12194,10 +12189,12 @@ geometry.manifold.local_invariant_properties:
     repo: leanprover-community/mathlib
 geometry.manifold.metrizable:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Geometry/Manifold/Metrizable.lean
   mathlib4_pr: 4679
   ported: false
