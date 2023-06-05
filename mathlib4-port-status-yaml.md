@@ -1638,10 +1638,10 @@ algebra.lie.quotient:
   ported: false
 algebra.lie.semisimple:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Lie/Semisimple.lean
   mathlib4_pr: 4680
   ported: false
@@ -1650,8 +1650,6 @@ algebra.lie.semisimple:
     repo: leanprover-community/mathlib
 algebra.lie.skew_adjoint:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   - color: 06e039
@@ -4385,8 +4383,8 @@ analysis.normed.field.unit_ball:
     repo: leanprover-community/mathlib
 analysis.normed.group.SemiNormedGroup:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Normed/Group/SemiNormedGroup.lean
