@@ -3631,8 +3631,6 @@ analysis.calculus.fderiv_analytic:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/Calculus/FDerivAnalytic.lean
   mathlib4_pr: 4568
   ported: false
@@ -7469,8 +7467,8 @@ category_theory.whiskering:
     repo: leanprover-community/mathlib
 category_theory.with_terminal:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/WithTerminal.lean
@@ -13621,8 +13619,6 @@ linear_algebra.quadratic_form.basic:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/LinearAlgebra/QuadraticForm/Basic.lean
   mathlib4_pr: 4432
   ported: false
