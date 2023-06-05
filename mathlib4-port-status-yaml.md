@@ -12175,8 +12175,6 @@ geometry.manifold.instances.real:
   labels:
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Geometry/Manifold/Instances/Real.lean
   mathlib4_pr: 4654
   ported: false
@@ -12195,7 +12193,17 @@ geometry.manifold.local_invariant_properties:
     commit: be2c24f56783935652cefffb4bfca7e4b25d167e
     repo: leanprover-community/mathlib
 geometry.manifold.metrizable:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Geometry/Manifold/Metrizable.lean
+  mathlib4_pr: 4679
   ported: false
+  source:
+    commit: d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
+    repo: leanprover-community/mathlib
 geometry.manifold.mfderiv:
   ported: false
 geometry.manifold.partition_of_unity:

@@ -1925,7 +1925,7 @@ geometry.manifold.instances.real: No mathlib4#4654 6a033cb3d188a12ca5c509b33e2ea
 geometry.manifold.instances.sphere: 'No'
 geometry.manifold.instances.units_of_normed_algebra: 'No'
 geometry.manifold.local_invariant_properties: Yes mathlib4#3401 be2c24f56783935652cefffb4bfca7e4b25d167e
-geometry.manifold.metrizable: 'No'
+geometry.manifold.metrizable: No mathlib4#4679 d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
 geometry.manifold.mfderiv: 'No'
 geometry.manifold.partition_of_unity: 'No'
 geometry.manifold.smooth_manifold_with_corners: Yes mathlib4#4636 ddec54a71a0dd025c05445d467f1a2b7d586a3ba
