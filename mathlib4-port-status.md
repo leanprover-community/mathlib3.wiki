@@ -1108,7 +1108,7 @@ category_theory.monoidal.of_has_finite_products: 'No'
 category_theory.monoidal.opposite: 'No'
 category_theory.monoidal.preadditive: Yes mathlib4#3033 986c4d5761f938b2e1c43c01f001b6d9d88c2055
 category_theory.monoidal.rigid.basic: Yes mathlib4#4563 3d7987cda72abc473c7cdbbb075170e9ac620042
-category_theory.monoidal.rigid.functor_category: No mathlib4#4647 a6275694804455fe8995bd530e86b67ddab5cff1
+category_theory.monoidal.rigid.functor_category: Yes mathlib4#4647 a6275694804455fe8995bd530e86b67ddab5cff1
 category_theory.monoidal.rigid.of_equivalence: Yes mathlib4#4660 a6275694804455fe8995bd530e86b67ddab5cff1
 category_theory.monoidal.skeleton: 'No'
 category_theory.monoidal.subcategory: 'No'
@@ -1233,7 +1233,7 @@ combinatorics.quiver.single_obj: Yes mathlib4#1686 509de852e1de55e1efa8eacfa11df
 combinatorics.quiver.subquiver: Yes mathlib4#828 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 combinatorics.quiver.symmetric: Yes mathlib4#971 706d88f2b8fdfeb0b22796433d7a6c1a010af9f2
 combinatorics.set_family.compression.down: Yes mathlib4#1604 9003f28797c0664a49e4179487267c494477d853
-combinatorics.set_family.compression.uv: Yes mathlib4#1600 9003f28797c0664a49e4179487267c494477d853
+combinatorics.set_family.compression.uv: Yes mathlib4#1600 6f8ab7de1c4b78a68ab8cf7dd83d549eb78a68a1
 combinatorics.set_family.harris_kleitman: Yes mathlib4#2060 b363547b3113d350d053abdf2884e9850a56b205
 combinatorics.set_family.intersecting: Yes mathlib4#2005 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 combinatorics.set_family.kleitman: Yes mathlib4#2071 4c19a16e4b705bf135cf9a80ac18fcc99c438514
@@ -1622,7 +1622,7 @@ data.nat.psub: Yes mathlib4#806 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 data.nat.set: Yes mathlib4#961 cf9386b56953fb40904843af98b7a80757bbe7f9
 data.nat.size: Yes mathlib4#1140 18a5306c091183ac90884daa9373fa3b178e8607
 data.nat.sqrt: Yes mathlib4#1142 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
-data.nat.sqrt_norm_num: No mathlib4#4678 ca80c8b003dcb3f7dbe0017d2e951bc687b9ad3f
+data.nat.sqrt_norm_num: Yes mathlib4#4678 ca80c8b003dcb3f7dbe0017d2e951bc687b9ad3f
   meta code, do not port directly, instead rewrite the tactic
 data.nat.squarefree: Yes mathlib4#4278 3c1368cac4abd5a5cbe44317ba7e87379d51ed88
 data.nat.succ_pred: Yes mathlib4#1480 a2d2e18906e2b62627646b5d5be856e6a642062f
@@ -2450,7 +2450,7 @@ order.category.Frm: Yes mathlib4#3970 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.HeytAlg: 'No'
 order.category.Lat: Yes mathlib4#3268 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.LinOrd: Yes mathlib4#3281 e8ac6315bcfcbaf2d19a046719c3b553206dac75
-order.category.NonemptyFinLinOrd: Yes mathlib4#3282 e8ac6315bcfcbaf2d19a046719c3b553206dac75
+order.category.NonemptyFinLinOrd: Yes mathlib4#3282 fa4a805d16a9cd9c96e0f8edeb57dc5a07af1a19
 order.category.PartOrd: Yes mathlib4#3266 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.Preord: Yes mathlib4#3265 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.Semilat: 'No'

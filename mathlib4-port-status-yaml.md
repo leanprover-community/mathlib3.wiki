@@ -4949,8 +4949,8 @@ analysis.special_functions.log.basic:
     repo: leanprover-community/mathlib
 analysis.special_functions.log.deriv:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Log/Deriv.lean
@@ -6834,16 +6834,9 @@ category_theory.monoidal.rigid.basic:
     commit: 3d7987cda72abc473c7cdbbb075170e9ac620042
     repo: leanprover-community/mathlib
 category_theory.monoidal.rigid.functor_category:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Rigid/FunctorCategory.lean
   mathlib4_pr: 4647
-  ported: false
+  ported: true
   source:
     commit: a6275694804455fe8995bd530e86b67ddab5cff1
     repo: leanprover-community/mathlib
@@ -7686,16 +7679,9 @@ combinatorics.set_family.compression.down:
 combinatorics.set_family.compression.uv:
   mathlib4_file: Mathlib/Combinatorics/SetFamily/Compression/UV.lean
   mathlib4_pr: 1600
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4546
   ported: true
   source:
-    commit: 9003f28797c0664a49e4179487267c494477d853
+    commit: 6f8ab7de1c4b78a68ab8cf7dd83d549eb78a68a1
     repo: leanprover-community/mathlib
 combinatorics.set_family.harris_kleitman:
   mathlib4_file: Mathlib/Combinatorics/SetFamily/HarrisKleitman.lean
@@ -10334,14 +10320,9 @@ data.nat.sqrt:
 data.nat.sqrt_norm_num:
   comment:
     message: meta code, do not port directly, instead rewrite the tactic
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Data/Nat/SqrtNormNum.lean
   mathlib4_pr: 4678
-  ported: false
+  ported: true
   source:
     commit: ca80c8b003dcb3f7dbe0017d2e951bc687b9ad3f
     repo: leanprover-community/mathlib
@@ -14336,8 +14317,8 @@ measure_theory.integral.average:
   ported: false
 measure_theory.integral.bochner:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Integral/Bochner.lean
@@ -15242,16 +15223,9 @@ order.category.LinOrd:
 order.category.NonemptyFinLinOrd:
   mathlib4_file: Mathlib/Order/Category/NonemptyFinLinOrdCat.lean
   mathlib4_pr: 3282
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4548
   ported: true
   source:
-    commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
+    commit: fa4a805d16a9cd9c96e0f8edeb57dc5a07af1a19
     repo: leanprover-community/mathlib
 order.category.PartOrd:
   mathlib4_file: Mathlib/Order/Category/PartOrdCat.lean
