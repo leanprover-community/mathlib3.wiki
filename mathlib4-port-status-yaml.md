@@ -3279,6 +3279,8 @@ analysis.analytic.composition:
     name: help-wanted
   - color: e899cd
     name: WIP
+  - color: c5c5c5
+    name: please-adopt
   - color: 006B75
     name: mathlib-port
   - color: f99094
