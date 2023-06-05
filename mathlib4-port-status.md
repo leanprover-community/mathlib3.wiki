@@ -275,7 +275,7 @@ algebra.lie.base_change: Yes mathlib4#4650 9264b15ee696b7ca83f13c8ad67c83d6eb70b
 algebra.lie.basic: Yes mathlib4#2262 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 algebra.lie.cartan_matrix: 'No'
 algebra.lie.cartan_subalgebra: 'No'
-algebra.lie.character: No mathlib4#4684 132328c4dd48da87adca5d408ca54f315282b719
+algebra.lie.character: Yes mathlib4#4683 132328c4dd48da87adca5d408ca54f315282b719
 algebra.lie.classical: 'No'
 algebra.lie.direct_sum: No mathlib4#4684 c0cc689babd41c0e9d5f02429211ffbe2403472a
 algebra.lie.engel: 'No'
@@ -287,7 +287,7 @@ algebra.lie.non_unital_non_assoc_algebra: Yes mathlib4#2602 841ac1a3d9162bf51c63
 algebra.lie.normalizer: 'No'
 algebra.lie.of_associative: Yes mathlib4#4617 f0f3d964763ecd0090c9eb3ae0d15871d08781c4
 algebra.lie.quotient: 'No'
-algebra.lie.semisimple: No mathlib4#4680 356447fe00e75e54777321045cdff7c9ea212e60
+algebra.lie.semisimple: 'No'
 algebra.lie.skew_adjoint: Yes mathlib4#4649 075b3f7d19b9da85a0b54b3e33055a74fc388dec
 algebra.lie.solvable: Yes mathlib4#4634 a50170a88a47570ed186b809ca754110590f9476
 algebra.lie.subalgebra: Yes mathlib4#3016 6d584f1709bedbed9175bd9350df46599bdd7213
@@ -2777,7 +2777,7 @@ ring_theory.valuation.valuation_ring: 'No'
 ring_theory.valuation.valuation_subring: 'No'
 ring_theory.witt_vector.basic: No mathlib4#4688 9556784a5b84697562e9c6acb40500d4a82e675a
 ring_theory.witt_vector.compare: 'No'
-ring_theory.witt_vector.defs: No mathlib4#4688 f1944b30c97c5eb626e498307dec8b022a05bd0a
+ring_theory.witt_vector.defs: Yes mathlib4#4687 f1944b30c97c5eb626e498307dec8b022a05bd0a
 ring_theory.witt_vector.discrete_valuation_ring: 'No'
 ring_theory.witt_vector.domain: 'No'
 ring_theory.witt_vector.frobenius: 'No'

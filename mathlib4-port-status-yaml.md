@@ -1588,14 +1588,9 @@ algebra.lie.cartan_matrix:
 algebra.lie.cartan_subalgebra:
   ported: false
 algebra.lie.character:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Lie/Character.lean
-  mathlib4_pr: 4684
-  ported: false
+  mathlib4_pr: 4683
+  ported: true
   source:
     commit: 132328c4dd48da87adca5d408ca54f315282b719
     repo: leanprover-community/mathlib
@@ -1652,17 +1647,7 @@ algebra.lie.of_associative:
 algebra.lie.quotient:
   ported: false
 algebra.lie.semisimple:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Algebra/Lie/Semisimple.lean
-  mathlib4_pr: 4680
   ported: false
-  source:
-    commit: 356447fe00e75e54777321045cdff7c9ea212e60
-    repo: leanprover-community/mathlib
 algebra.lie.skew_adjoint:
   mathlib4_file: Mathlib/Algebra/Lie/SkewAdjoint.lean
   mathlib4_pr: 4649
@@ -12166,6 +12151,9 @@ geometry.manifold.cont_mdiff:
     message: 'please wait for mathlib3#19094
 
       '
+  labels:
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Geometry/Manifold/ContMDiff.lean
   mathlib4_pr: 4656
   ported: false
@@ -12184,6 +12172,8 @@ geometry.manifold.instances.real:
   labels:
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Geometry/Manifold/Instances/Real.lean
   mathlib4_pr: 4654
   ported: false
@@ -17163,10 +17153,10 @@ ring_theory.witt_vector.basic:
   labels:
   - color: e899cd
     name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/RingTheory/WittVector/Basic.lean
   mathlib4_pr: 4688
   ported: false
@@ -17176,16 +17166,9 @@ ring_theory.witt_vector.basic:
 ring_theory.witt_vector.compare:
   ported: false
 ring_theory.witt_vector.defs:
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/WittVector/Defs.lean
-  mathlib4_pr: 4688
-  ported: false
+  mathlib4_pr: 4687
+  ported: true
   source:
     commit: f1944b30c97c5eb626e498307dec8b022a05bd0a
     repo: leanprover-community/mathlib
