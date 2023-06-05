@@ -301,7 +301,7 @@ algebra.module.algebra: Yes mathlib4#2370 e97cf15cd1aec9bd5c193b2ffac5a6dc911891
 algebra.module.basic: Yes mathlib4#1169 30413fc89f202a090a54d78e540963ed3de0056e
 algebra.module.big_operators: Yes mathlib4#1665 509de852e1de55e1efa8eacfa11df0823f26f226
 algebra.module.bimodule: Yes mathlib4#4077 58cef51f7a819e7227224461e392dee423302f2d
-algebra.module.dedekind_domain: No mathlib4#4707 cdc34484a07418af43daf8198beaf5c00324bca8
+algebra.module.dedekind_domain: Yes mathlib4#4705 cdc34484a07418af43daf8198beaf5c00324bca8
 algebra.module.equiv: Yes mathlib4#1732 ea94d7cd54ad9ca6b7710032868abb7c6a104c9c
 algebra.module.graded_module: Yes mathlib4#4228 59cdeb0da2480abbc235b7e611ccd9a7e5603d7c
 algebra.module.hom: Yes mathlib4#1417 134625f523e737f650a6ea7f0c82a6177e45e622
@@ -2306,7 +2306,7 @@ measure_theory.measure.finite_measure: 'No'
 measure_theory.measure.giry_monad: Yes mathlib4#4103 56f4cd1ef396e9fd389b5d8371ee9ad91d163625
 measure_theory.measure.haar.basic: Yes mathlib4#4517 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.measure.haar.inner_product_space: 'No'
-measure_theory.measure.haar.normed_space: No mathlib4#4704 b84aee748341da06a6d78491367e2c0e9f15e8a5
+measure_theory.measure.haar.normed_space: Yes mathlib4#4704 b84aee748341da06a6d78491367e2c0e9f15e8a5
 measure_theory.measure.haar.of_basis: Yes mathlib4#4523 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.measure.haar.quotient: 'No'
 measure_theory.measure.hausdorff: 'No Please wait for mathlib3#18981

@@ -1740,16 +1740,9 @@ algebra.module.bimodule:
     commit: 58cef51f7a819e7227224461e392dee423302f2d
     repo: leanprover-community/mathlib
 algebra.module.dedekind_domain:
-  labels:
-  - color: cc317c
-    name: help-wanted
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Module/DedekindDomain.lean
-  mathlib4_pr: 4707
-  ported: false
+  mathlib4_pr: 4705
+  ported: true
   source:
     commit: cdc34484a07418af43daf8198beaf5c00324bca8
     repo: leanprover-community/mathlib
@@ -14551,14 +14544,9 @@ measure_theory.measure.haar.basic:
 measure_theory.measure.haar.inner_product_space:
   ported: false
 measure_theory.measure.haar.normed_space:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Measure/Haar/NormedSpace.lean
   mathlib4_pr: 4704
-  ported: false
+  ported: true
   source:
     commit: b84aee748341da06a6d78491367e2c0e9f15e8a5
     repo: leanprover-community/mathlib
