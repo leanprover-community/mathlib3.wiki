@@ -12851,14 +12851,9 @@ group_theory.torsion:
     commit: 1f4705ccdfe1e557fc54a0ce081a05e33d2e6240
     repo: leanprover-community/mathlib
 group_theory.transfer:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/GroupTheory/Transfer.lean
   mathlib4_pr: 4482
-  ported: false
+  ported: true
   source:
     commit: 56489b558d42c30f6aac5947cafc9a594f60813b
     repo: leanprover-community/mathlib

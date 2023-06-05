@@ -2023,7 +2023,7 @@ group_theory.subsemigroup.membership: Yes mathlib4#1318 6cb77a8eaff0ddd100e87b15
 group_theory.subsemigroup.operations: Yes mathlib4#1235 207cfac9fcd06138865b5d04f7091e46d9320432
 group_theory.sylow: Yes mathlib4#4387 c55911f6166b348e1c72b08c8664e3af5f1ce334
 group_theory.torsion: Yes mathlib4#4321 1f4705ccdfe1e557fc54a0ce081a05e33d2e6240
-group_theory.transfer: No mathlib4#4482 56489b558d42c30f6aac5947cafc9a594f60813b
+group_theory.transfer: Yes mathlib4#4482 56489b558d42c30f6aac5947cafc9a594f60813b
 information_theory.hamming: Yes mathlib4#2891 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 lean_core.data.buffer.parser: 'No'
 lean_core.data.dlist: No Waiting on tactic abstract
