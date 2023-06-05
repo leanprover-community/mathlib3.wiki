@@ -485,6 +485,8 @@ algebra.category.Module.monoidal.basic:
     repo: leanprover-community/mathlib
 algebra.category.Module.monoidal.closed:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Monoidal/Closed.lean
@@ -14515,7 +14517,17 @@ measure_theory.measure.haar.basic:
 measure_theory.measure.haar.inner_product_space:
   ported: false
 measure_theory.measure.haar.normed_space:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/MeasureTheory/Measure/Haar/NormedSpace.lean
+  mathlib4_pr: 4704
   ported: false
+  source:
+    commit: b84aee748341da06a6d78491367e2c0e9f15e8a5
+    repo: leanprover-community/mathlib
 measure_theory.measure.haar.of_basis:
   mathlib4_file: Mathlib/MeasureTheory/Measure/Haar/OfBasis.lean
   mathlib4_pr: 4523
@@ -16157,8 +16169,8 @@ probability.variance:
   ported: false
 representation_theory.Action:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RepresentationTheory/Action.lean
