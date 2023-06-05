@@ -1598,8 +1598,6 @@ algebra.lie.character:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/Lie/Character.lean
   mathlib4_pr: 4683
   ported: false
@@ -6895,6 +6893,8 @@ category_theory.monoidal.types.coyoneda:
   ported: false
 category_theory.monoidal.types.symmetric:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Types/Symmetric.lean
