@@ -1647,7 +1647,12 @@ algebra.lie.of_associative:
 algebra.lie.quotient:
   ported: false
 algebra.lie.semisimple:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Lie/Semisimple.lean
+  mathlib4_pr: 4680
+  ported: true
+  source:
+    commit: 356447fe00e75e54777321045cdff7c9ea212e60
+    repo: leanprover-community/mathlib
 algebra.lie.skew_adjoint:
   mathlib4_file: Mathlib/Algebra/Lie/SkewAdjoint.lean
   mathlib4_pr: 4649
@@ -4987,7 +4992,17 @@ analysis.special_functions.pow.continuity:
     commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
     repo: leanprover-community/mathlib
 analysis.special_functions.pow.deriv:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Pow/Deriv.lean
+  mathlib4_pr: 4689
   ported: false
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 analysis.special_functions.pow.nnreal:
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Pow/NNReal.lean
   mathlib4_pr: 4161

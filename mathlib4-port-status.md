@@ -287,7 +287,7 @@ algebra.lie.non_unital_non_assoc_algebra: Yes mathlib4#2602 841ac1a3d9162bf51c63
 algebra.lie.normalizer: 'No'
 algebra.lie.of_associative: Yes mathlib4#4617 f0f3d964763ecd0090c9eb3ae0d15871d08781c4
 algebra.lie.quotient: 'No'
-algebra.lie.semisimple: 'No'
+algebra.lie.semisimple: Yes mathlib4#4680 356447fe00e75e54777321045cdff7c9ea212e60
 algebra.lie.skew_adjoint: Yes mathlib4#4649 075b3f7d19b9da85a0b54b3e33055a74fc388dec
 algebra.lie.solvable: Yes mathlib4#4634 a50170a88a47570ed186b809ca754110590f9476
 algebra.lie.subalgebra: Yes mathlib4#3016 6d584f1709bedbed9175bd9350df46599bdd7213
@@ -821,7 +821,7 @@ analysis.special_functions.polynomials: Yes mathlib4#3478 f2ce6086713c78a7f88048
 analysis.special_functions.pow.asymptotics: Yes mathlib4#4174 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 analysis.special_functions.pow.complex: Yes mathlib4#4070 4fa54b337f7d52805480306db1b1439c741848c8
 analysis.special_functions.pow.continuity: Yes mathlib4#4336 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
-analysis.special_functions.pow.deriv: 'No'
+analysis.special_functions.pow.deriv: No mathlib4#4689 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.special_functions.pow.nnreal: Yes mathlib4#4161 4fa54b337f7d52805480306db1b1439c741848c8
 analysis.special_functions.pow.real: Yes mathlib4#4085 4fa54b337f7d52805480306db1b1439c741848c8
 analysis.special_functions.sqrt: Yes mathlib4#4529 f2ce6086713c78a7f880485f7917ea547a215982
