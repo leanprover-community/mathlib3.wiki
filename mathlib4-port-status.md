@@ -275,7 +275,7 @@ algebra.lie.base_change: Yes mathlib4#4650 9264b15ee696b7ca83f13c8ad67c83d6eb70b
 algebra.lie.basic: Yes mathlib4#2262 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 algebra.lie.cartan_matrix: 'No'
 algebra.lie.cartan_subalgebra: 'No'
-algebra.lie.character: No mathlib4#4683 132328c4dd48da87adca5d408ca54f315282b719
+algebra.lie.character: No mathlib4#4684 132328c4dd48da87adca5d408ca54f315282b719
 algebra.lie.classical: 'No'
 algebra.lie.direct_sum: No mathlib4#4684 c0cc689babd41c0e9d5f02429211ffbe2403472a
 algebra.lie.engel: 'No'
@@ -555,7 +555,7 @@ analysis.box_integral.integrability: 'No'
 analysis.box_integral.partition.additive: Yes mathlib4#4054 70fd9563a21e7b963887c9360bd29b2393e6225a
 analysis.box_integral.partition.basic: Yes mathlib4#3438 84dc0bd6619acaea625086d6f53cb35cdd554219
 analysis.box_integral.partition.filter: Yes mathlib4#4126 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
-analysis.box_integral.partition.measure: 'No'
+analysis.box_integral.partition.measure: Yes mathlib4#4611 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 analysis.box_integral.partition.split: Yes mathlib4#3658 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
 analysis.box_integral.partition.subbox_induction: Yes mathlib4#4045 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.box_integral.partition.tagged: Yes mathlib4#3669 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
@@ -1330,7 +1330,7 @@ data.complex.basic: Yes mathlib4#2718 caa58cbf5bfb7f81ccbaca4e8b8ac4bc2b39cc1c
 data.complex.cardinality: Yes mathlib4#3506 1c4e18434eeb5546b212e830b2b39de6a83c473c
 data.complex.determinant: Yes mathlib4#3765 65ec59902eb17e4ab7da8d7e3d0bd9774d1b8b99
 data.complex.exponential: Yes mathlib4#2785 a8b2226cfb0a79f5986492053fc49b1a0c6aeffb
-data.complex.exponential_bounds: 'No'
+data.complex.exponential_bounds: Yes mathlib4#4682 402f8982dddc1864bd703da2d6e2ee304a866973
 data.complex.module: Yes mathlib4#3737 c7bce2818663f456335892ddbdd1809f111a5b72
 data.complex.orientation: Yes mathlib4#3849 cd8fafa2fac98e1a67097e8a91ad9901cfde48af
 data.countable.basic: Yes mathlib4#1787 1f0096e6caa61e9c849ec2adbd227e960e9dff58
@@ -2719,7 +2719,7 @@ ring_theory.ore_localization.basic: Yes mathlib4#1964 861a26926586cd46ff80264d12
 ring_theory.ore_localization.ore_set: Yes mathlib4#1266 422e70f7ce183d2900c586a8cda8381e788a0c62
 ring_theory.perfection: No mathlib4#4629 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 ring_theory.polynomial.basic: Yes mathlib4#3067 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
-ring_theory.polynomial.bernstein: 'No'
+ring_theory.polynomial.bernstein: Yes mathlib4#4661 bbeb185db4ccee8ed07dc48449414ebfa39cb821
 ring_theory.polynomial.chebyshev: Yes mathlib4#2880 d774451114d6045faeb6751c396bea1eb9058946
 ring_theory.polynomial.content: Yes mathlib4#3066 7a030ab8eb5d99f05a891dccc49c5b5b90c947d3
 ring_theory.polynomial.cyclotomic.basic: 'No'

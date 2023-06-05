@@ -1589,12 +1589,12 @@ algebra.lie.cartan_subalgebra:
   ported: false
 algebra.lie.character:
   labels:
-  - color: bfd4f2
-    name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Lie/Character.lean
-  mathlib4_pr: 4683
+  mathlib4_pr: 4684
   ported: false
   source:
     commit: 132328c4dd48da87adca5d408ca54f315282b719
@@ -3376,7 +3376,12 @@ analysis.box_integral.partition.filter:
     commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
     repo: leanprover-community/mathlib
 analysis.box_integral.partition.measure:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/BoxIntegral/Partition/Measure.lean
+  mathlib4_pr: 4611
+  ported: true
+  source:
+    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    repo: leanprover-community/mathlib
 analysis.box_integral.partition.split:
   mathlib4_file: Mathlib/Analysis/BoxIntegral/Partition/Split.lean
   mathlib4_pr: 3658
@@ -8312,7 +8317,12 @@ data.complex.exponential:
     commit: a8b2226cfb0a79f5986492053fc49b1a0c6aeffb
     repo: leanprover-community/mathlib
 data.complex.exponential_bounds:
-  ported: false
+  mathlib4_file: Mathlib/Data/Complex/ExponentialBounds.lean
+  mathlib4_pr: 4682
+  ported: true
+  source:
+    commit: 402f8982dddc1864bd703da2d6e2ee304a866973
+    repo: leanprover-community/mathlib
 data.complex.module:
   mathlib4_file: Mathlib/Data/Complex/Module.lean
   mathlib4_pr: 3737
@@ -16842,7 +16852,12 @@ ring_theory.polynomial.basic:
     commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
     repo: leanprover-community/mathlib
 ring_theory.polynomial.bernstein:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Polynomial/Bernstein.lean
+  mathlib4_pr: 4661
+  ported: true
+  source:
+    commit: bbeb185db4ccee8ed07dc48449414ebfa39cb821
+    repo: leanprover-community/mathlib
 ring_theory.polynomial.chebyshev:
   mathlib4_file: Mathlib/RingTheory/Polynomial/Chebyshev.lean
   mathlib4_pr: 2880
