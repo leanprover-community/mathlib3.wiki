@@ -17189,7 +17189,17 @@ ring_theory.witt_vector.basic:
 ring_theory.witt_vector.compare:
   ported: false
 ring_theory.witt_vector.defs:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/WittVector/Defs.lean
+  mathlib4_pr: 4687
   ported: false
+  source:
+    commit: f1944b30c97c5eb626e498307dec8b022a05bd0a
+    repo: leanprover-community/mathlib
 ring_theory.witt_vector.discrete_valuation_ring:
   ported: false
 ring_theory.witt_vector.domain:

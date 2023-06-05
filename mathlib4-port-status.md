@@ -2777,7 +2777,7 @@ ring_theory.valuation.valuation_ring: 'No'
 ring_theory.valuation.valuation_subring: 'No'
 ring_theory.witt_vector.basic: 'No'
 ring_theory.witt_vector.compare: 'No'
-ring_theory.witt_vector.defs: 'No'
+ring_theory.witt_vector.defs: No mathlib4#4687 f1944b30c97c5eb626e498307dec8b022a05bd0a
 ring_theory.witt_vector.discrete_valuation_ring: 'No'
 ring_theory.witt_vector.domain: 'No'
 ring_theory.witt_vector.frobenius: 'No'
