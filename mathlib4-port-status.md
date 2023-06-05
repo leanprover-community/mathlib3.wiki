@@ -2290,7 +2290,7 @@ measure_theory.integral.mean_inequalities: Yes mathlib4#4337 13bf7613c96a9fd66a8
 measure_theory.integral.peak_function: 'No'
 measure_theory.integral.periodic: 'No'
 measure_theory.integral.riesz_markov_kakutani: Yes mathlib4#4195 b2ff9a3d7a15fd5b0f060b135421d6a89a999c2f
-measure_theory.integral.set_integral: 'No'
+measure_theory.integral.set_integral: No mathlib4#4690 24e0c85412ff6adbeca08022c25ba4876eedf37a
 measure_theory.integral.set_to_l1: Yes mathlib4#4579 f2ce6086713c78a7f880485f7917ea547a215982
 measure_theory.integral.torus_integral: 'No'
 measure_theory.integral.vitali_caratheodory: 'No'

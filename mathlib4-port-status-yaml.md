@@ -14400,7 +14400,17 @@ measure_theory.integral.riesz_markov_kakutani:
     commit: b2ff9a3d7a15fd5b0f060b135421d6a89a999c2f
     repo: leanprover-community/mathlib
 measure_theory.integral.set_integral:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/MeasureTheory/Integral/SetIntegral.lean
+  mathlib4_pr: 4690
   ported: false
+  source:
+    commit: 24e0c85412ff6adbeca08022c25ba4876eedf37a
+    repo: leanprover-community/mathlib
 measure_theory.integral.set_to_l1:
   mathlib4_file: Mathlib/MeasureTheory/Integral/SetToL1.lean
   mathlib4_pr: 4579
