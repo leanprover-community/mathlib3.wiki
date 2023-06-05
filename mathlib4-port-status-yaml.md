@@ -4195,10 +4195,10 @@ analysis.inner_product_space.dual:
     repo: leanprover-community/mathlib
 analysis.inner_product_space.euclidean_dist:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/EuclideanDist.lean
   mathlib4_pr: 4675
   ported: false
