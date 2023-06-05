@@ -486,17 +486,7 @@ algebra.category.Module.monoidal.basic:
 algebra.category.Module.monoidal.closed:
   ported: false
 algebra.category.Module.monoidal.symmetric:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Monoidal/Symmetric.lean
-  mathlib4_pr: 4664
   ported: false
-  source:
-    commit: 74403a3b2551b0970855e14ef5e8fd0d6af1bfc2
-    repo: leanprover-community/mathlib
 algebra.category.Module.products:
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Products.lean
   mathlib4_pr: 3515
@@ -1608,10 +1598,10 @@ algebra.lie.classical:
   ported: false
 algebra.lie.direct_sum:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Lie/DirectSum.lean
   mathlib4_pr: 4684
   ported: false
@@ -6900,17 +6890,7 @@ category_theory.monoidal.types.basic:
 category_theory.monoidal.types.coyoneda:
   ported: false
 category_theory.monoidal.types.symmetric:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Types/Symmetric.lean
-  mathlib4_pr: 4662
   ported: false
-  source:
-    commit: 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
-    repo: leanprover-community/mathlib
 category_theory.morphism_property:
   mathlib4_file: Mathlib/CategoryTheory/MorphismProperty.lean
   mathlib4_pr: 2909
@@ -7208,17 +7188,7 @@ category_theory.sites.closed:
     commit: 4cfc30e317caad46858393f1a7a33f609296cc30
     repo: leanprover-community/mathlib
 category_theory.sites.compatible_plus:
-  labels:
-  - color: cc317c
-    name: help-wanted
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/CategoryTheory/Sites/CompatiblePlus.lean
-  mathlib4_pr: 3836
   ported: false
-  source:
-    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
-    repo: leanprover-community/mathlib
 category_theory.sites.compatible_sheafification:
   ported: false
 category_theory.sites.cover_lifting:

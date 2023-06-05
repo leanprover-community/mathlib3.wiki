@@ -110,7 +110,7 @@ algebra.category.Module.kernels: Yes mathlib4#3916 70fd9563a21e7b963887c9360bd29
 algebra.category.Module.limits: Yes mathlib4#4297 c43486ecf2a5a17479a32ce09e4818924145e90e
 algebra.category.Module.monoidal.basic: Yes mathlib4#4368 74403a3b2551b0970855e14ef5e8fd0d6af1bfc2
 algebra.category.Module.monoidal.closed: 'No'
-algebra.category.Module.monoidal.symmetric: No mathlib4#4664 74403a3b2551b0970855e14ef5e8fd0d6af1bfc2
+algebra.category.Module.monoidal.symmetric: 'No'
 algebra.category.Module.products: Yes mathlib4#3515 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Module.projective: Yes mathlib4#3964 201a3f4a0e59b5f836fe8a6c1a462ee674327211
 algebra.category.Module.simple: 'No'
@@ -1116,7 +1116,7 @@ category_theory.monoidal.tor: Yes mathlib4#3754 09f981f72d43749f1fa072deade828d9
 category_theory.monoidal.transport: Yes mathlib4#3151 31529827d0f68d1fbd429edc393a928f677f4aba
 category_theory.monoidal.types.basic: Yes mathlib4#4121 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
 category_theory.monoidal.types.coyoneda: 'No'
-category_theory.monoidal.types.symmetric: No mathlib4#4662 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
+category_theory.monoidal.types.symmetric: 'No'
 category_theory.morphism_property: Yes mathlib4#2909 7f963633766aaa3ebc8253100a5229dd463040c7
 category_theory.natural_isomorphism: Yes mathlib4#820 6eb334bd8f3433d5b08ba156b8ec3e6af47e1904
 category_theory.natural_transformation: Yes mathlib4#749 8350c34a64b9bc3fc64335df8006bffcadc7baa6
@@ -1160,7 +1160,7 @@ category_theory.single_obj: Yes mathlib4#3021 56adee5b5eef9e734d82272918300fca4f
 category_theory.sites.adjunction: Yes mathlib4#3663 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.sites.canonical: No mathlib4#3936 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
 category_theory.sites.closed: Yes mathlib4#3356 4cfc30e317caad46858393f1a7a33f609296cc30
-category_theory.sites.compatible_plus: No mathlib4#3836 70fd9563a21e7b963887c9360bd29b2393e6225a
+category_theory.sites.compatible_plus: 'No'
 category_theory.sites.compatible_sheafification: 'No'
 category_theory.sites.cover_lifting: Yes mathlib4#3898 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
 category_theory.sites.cover_preserving: Yes mathlib4#3884 f0c8bf9245297a541f468be517f1bde6195105e9
