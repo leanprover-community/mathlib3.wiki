@@ -489,7 +489,7 @@ algebra.category.Module.monoidal.closed:
     name: WIP
   - color: 006B75
     name: mathlib-port
-  mathlib4_file: Mathlib/Algebra/Category/Module/Monoidal/Closed.lean
+  mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Monoidal/Closed.lean
   mathlib4_pr: 4696
   ported: false
   source:
@@ -4875,7 +4875,19 @@ analysis.special_functions.arsinh:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.special_functions.bernstein:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Bernstein.lean
+  mathlib4_pr: 4697
   ported: false
+  source:
+    commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
+    repo: leanprover-community/mathlib
 analysis.special_functions.compare_exp:
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/CompareExp.lean
   mathlib4_pr: 4412

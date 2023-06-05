@@ -795,7 +795,7 @@ analysis.quaternion: Yes mathlib4#4515 07992a1d1f7a4176c6d3f160209608be4e198566
 analysis.schwartz_space: 'No'
 analysis.seminorm: Yes mathlib4#3484 09079525fd01b3dda35e96adaa08d2f943e1648c
 analysis.special_functions.arsinh: Yes mathlib4#4674 f2ce6086713c78a7f880485f7917ea547a215982
-analysis.special_functions.bernstein: 'No'
+analysis.special_functions.bernstein: No mathlib4#4697 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.special_functions.compare_exp: Yes mathlib4#4412 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 analysis.special_functions.complex.arg: Yes mathlib4#4041 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.special_functions.complex.circle: Yes mathlib4#4151 f333194f5ecd1482191452c5ea60b37d4d6afa08
