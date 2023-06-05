@@ -5052,7 +5052,12 @@ analysis.special_functions.trigonometric.complex:
 analysis.special_functions.trigonometric.complex_deriv:
   ported: false
 analysis.special_functions.trigonometric.deriv:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Deriv.lean
+  mathlib4_pr: 4653
+  ported: true
+  source:
+    commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
+    repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.euler_sine_prod:
   ported: false
 analysis.special_functions.trigonometric.inverse:
