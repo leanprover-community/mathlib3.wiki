@@ -3376,17 +3376,7 @@ analysis.box_integral.partition.filter:
     commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
     repo: leanprover-community/mathlib
 analysis.box_integral.partition.measure:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Analysis/BoxIntegral/Partition/Measure.lean
-  mathlib4_pr: 4611
   ported: false
-  source:
-    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
-    repo: leanprover-community/mathlib
 analysis.box_integral.partition.split:
   mathlib4_file: Mathlib/Analysis/BoxIntegral/Partition/Split.lean
   mathlib4_pr: 3658
@@ -8322,17 +8312,7 @@ data.complex.exponential:
     commit: a8b2226cfb0a79f5986492053fc49b1a0c6aeffb
     repo: leanprover-community/mathlib
 data.complex.exponential_bounds:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Data/Complex/ExponentialBounds.lean
-  mathlib4_pr: 4682
   ported: false
-  source:
-    commit: 402f8982dddc1864bd703da2d6e2ee304a866973
-    repo: leanprover-community/mathlib
 data.complex.module:
   mathlib4_file: Mathlib/Data/Complex/Module.lean
   mathlib4_pr: 3737
@@ -12203,7 +12183,12 @@ geometry.manifold.instances.real:
 geometry.manifold.instances.sphere:
   ported: false
 geometry.manifold.instances.units_of_normed_algebra:
-  ported: false
+  mathlib4_file: Mathlib/Geometry/Manifold/Instances/UnitsOfNormedAlgebra.lean
+  mathlib4_pr: 4681
+  ported: true
+  source:
+    commit: ef901ea68d3bb1dd08f8bc3034ab6b32b2e6ecdf
+    repo: leanprover-community/mathlib
 geometry.manifold.local_invariant_properties:
   mathlib4_file: Mathlib/Geometry/Manifold/LocalInvariantProperties.lean
   mathlib4_pr: 3401
@@ -12212,7 +12197,12 @@ geometry.manifold.local_invariant_properties:
     commit: be2c24f56783935652cefffb4bfca7e4b25d167e
     repo: leanprover-community/mathlib
 geometry.manifold.metrizable:
-  ported: false
+  mathlib4_file: Mathlib/Geometry/Manifold/Metrizable.lean
+  mathlib4_pr: 4679
+  ported: true
+  source:
+    commit: d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
+    repo: leanprover-community/mathlib
 geometry.manifold.mfderiv:
   ported: false
 geometry.manifold.partition_of_unity:
@@ -16852,17 +16842,7 @@ ring_theory.polynomial.basic:
     commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
     repo: leanprover-community/mathlib
 ring_theory.polynomial.bernstein:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/RingTheory/Polynomial/Bernstein.lean
-  mathlib4_pr: 4661
   ported: false
-  source:
-    commit: bbeb185db4ccee8ed07dc48449414ebfa39cb821
-    repo: leanprover-community/mathlib
 ring_theory.polynomial.chebyshev:
   mathlib4_file: Mathlib/RingTheory/Polynomial/Chebyshev.lean
   mathlib4_pr: 2880
