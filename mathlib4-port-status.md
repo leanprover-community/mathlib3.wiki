@@ -813,7 +813,7 @@ analysis.special_functions.integrals: 'No'
 analysis.special_functions.japanese_bracket: 'No'
 analysis.special_functions.log.base: Yes mathlib4#4140 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 analysis.special_functions.log.basic: Yes mathlib4#4019 a8b2226cfb0a79f5986492053fc49b1a0c6aeffb
-analysis.special_functions.log.deriv: No mathlib4#4669 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+analysis.special_functions.log.deriv: No mathlib4#4682 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.special_functions.log.monotone: Yes mathlib4#4144 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 analysis.special_functions.non_integrable: 'No'
 analysis.special_functions.polar_coord: 'No'
@@ -1330,7 +1330,7 @@ data.complex.basic: Yes mathlib4#2718 caa58cbf5bfb7f81ccbaca4e8b8ac4bc2b39cc1c
 data.complex.cardinality: Yes mathlib4#3506 1c4e18434eeb5546b212e830b2b39de6a83c473c
 data.complex.determinant: Yes mathlib4#3765 65ec59902eb17e4ab7da8d7e3d0bd9774d1b8b99
 data.complex.exponential: Yes mathlib4#2785 a8b2226cfb0a79f5986492053fc49b1a0c6aeffb
-data.complex.exponential_bounds: 'No'
+data.complex.exponential_bounds: No mathlib4#4682 402f8982dddc1864bd703da2d6e2ee304a866973
 data.complex.module: Yes mathlib4#3737 c7bce2818663f456335892ddbdd1809f111a5b72
 data.complex.orientation: Yes mathlib4#3849 cd8fafa2fac98e1a67097e8a91ad9901cfde48af
 data.countable.basic: Yes mathlib4#1787 1f0096e6caa61e9c849ec2adbd227e960e9dff58
@@ -1883,7 +1883,8 @@ field_theory.primitive_element: 'No'
 field_theory.ratfunc: Yes mathlib4#4293 67237461d7cbf410706a6a06f4d40cbb594c32dc
 field_theory.separable: Yes mathlib4#4272 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 field_theory.separable_degree: Yes mathlib4#4287 d11893b411025250c8e61ff2f12ccbd7ee35ab15
-field_theory.splitting_field: No mathlib4#4339 b353176c24d96c23f0ce1cc63efc3f55019702d9
+field_theory.splitting_field.construction: 'No'
+field_theory.splitting_field.is_splitting_field: 'No'
 field_theory.subfield: Yes mathlib4#2395 28aa996fc6fb4317f0083c4e6daf79878d81be33
 field_theory.tower: Yes mathlib4#3716 c7bce2818663f456335892ddbdd1809f111a5b72
 geometry.euclidean.angle.oriented.affine: 'No'
@@ -1923,7 +1924,7 @@ geometry.manifold.derivation_bundle: 'No'
 geometry.manifold.diffeomorph: 'No'
 geometry.manifold.instances.real: No mathlib4#4654 6a033cb3d188a12ca5c509b33e2eaac1c61916cd
 geometry.manifold.instances.sphere: 'No'
-geometry.manifold.instances.units_of_normed_algebra: 'No'
+geometry.manifold.instances.units_of_normed_algebra: No mathlib4#4681 ef901ea68d3bb1dd08f8bc3034ab6b32b2e6ecdf
 geometry.manifold.local_invariant_properties: Yes mathlib4#3401 be2c24f56783935652cefffb4bfca7e4b25d167e
 geometry.manifold.metrizable: No mathlib4#4679 d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
 geometry.manifold.mfderiv: 'No'

@@ -1650,6 +1650,8 @@ algebra.lie.semisimple:
     repo: leanprover-community/mathlib
 algebra.lie.skew_adjoint:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   - color: 06e039
@@ -4954,12 +4956,16 @@ analysis.special_functions.log.basic:
     repo: leanprover-community/mathlib
 analysis.special_functions.log.deriv:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Log/Deriv.lean
-  mathlib4_pr: 4669
+  mathlib4_pr: 4682
   ported: false
   source:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
@@ -8310,7 +8316,21 @@ data.complex.exponential:
     commit: a8b2226cfb0a79f5986492053fc49b1a0c6aeffb
     repo: leanprover-community/mathlib
 data.complex.exponential_bounds:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Data/Complex/ExponentialBounds.lean
+  mathlib4_pr: 4682
   ported: false
+  source:
+    commit: 402f8982dddc1864bd703da2d6e2ee304a866973
+    repo: leanprover-community/mathlib
 data.complex.module:
   mathlib4_file: Mathlib/Data/Complex/Module.lean
   mathlib4_pr: 3737
@@ -12017,18 +12037,10 @@ field_theory.separable_degree:
   source:
     commit: d11893b411025250c8e61ff2f12ccbd7ee35ab15
     repo: leanprover-community/mathlib
-field_theory.splitting_field:
-  labels:
-  - color: cc317c
-    name: help-wanted
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/FieldTheory/SplittingField.lean
-  mathlib4_pr: 4339
+field_theory.splitting_field.construction:
   ported: false
-  source:
-    commit: b353176c24d96c23f0ce1cc63efc3f55019702d9
-    repo: leanprover-community/mathlib
+field_theory.splitting_field.is_splitting_field:
+  ported: false
 field_theory.subfield:
   mathlib4_file: Mathlib/FieldTheory/Subfield.lean
   mathlib4_pr: 2395
@@ -12189,7 +12201,19 @@ geometry.manifold.instances.real:
 geometry.manifold.instances.sphere:
   ported: false
 geometry.manifold.instances.units_of_normed_algebra:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Geometry/Manifold/Instances/UnitsOfNormedAlgebra.lean
+  mathlib4_pr: 4681
   ported: false
+  source:
+    commit: ef901ea68d3bb1dd08f8bc3034ab6b32b2e6ecdf
+    repo: leanprover-community/mathlib
 geometry.manifold.local_invariant_properties:
   mathlib4_file: Mathlib/Geometry/Manifold/LocalInvariantProperties.lean
   mathlib4_pr: 3401
