@@ -3731,10 +3731,10 @@ analysis.calculus.parametric_interval_integral:
   ported: false
 analysis.calculus.series:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Calculus/Series.lean
   mathlib4_pr: 4657
   ported: false
