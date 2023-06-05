@@ -17128,6 +17128,8 @@ ring_theory.ring_invo:
     repo: leanprover-community/mathlib
 ring_theory.roots_of_unity.basic:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/RootsOfUnity/Basic.lean
