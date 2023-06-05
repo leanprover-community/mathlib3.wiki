@@ -1659,14 +1659,9 @@ algebra.lie.semisimple:
     commit: 356447fe00e75e54777321045cdff7c9ea212e60
     repo: leanprover-community/mathlib
 algebra.lie.skew_adjoint:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Lie/SkewAdjoint.lean
   mathlib4_pr: 4649
-  ported: false
+  ported: true
   source:
     commit: 075b3f7d19b9da85a0b54b3e33055a74fc388dec
     repo: leanprover-community/mathlib
@@ -4963,16 +4958,9 @@ analysis.special_functions.log.basic:
     commit: a8b2226cfb0a79f5986492053fc49b1a0c6aeffb
     repo: leanprover-community/mathlib
 analysis.special_functions.log.deriv:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Log/Deriv.lean
-  mathlib4_pr: 4682
-  ported: false
+  mathlib4_pr: 4669
+  ported: true
   source:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
@@ -8325,8 +8313,6 @@ data.complex.exponential:
     repo: leanprover-community/mathlib
 data.complex.exponential_bounds:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -14358,10 +14344,10 @@ measure_theory.integral.average:
   ported: false
 measure_theory.integral.bochner:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Integral/Bochner.lean
   mathlib4_pr: 4590
   ported: false
