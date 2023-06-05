@@ -3243,7 +3243,12 @@ algebraic_topology.topological_simplex:
     commit: 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
     repo: leanprover-community/mathlib
 analysis.ODE.gronwall:
+  mathlib4_file: Mathlib/Analysis/ODE/Gronwall.lean
+  mathlib4_pr: 4672
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.ODE.picard_lindelof:
   ported: false
 analysis.analytic.basic:
@@ -4872,10 +4877,10 @@ analysis.special_functions.bernstein:
   ported: false
 analysis.special_functions.compare_exp:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/CompareExp.lean
   mathlib4_pr: 4412
   ported: false
@@ -4904,6 +4909,11 @@ analysis.special_functions.complex.log:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.special_functions.complex.log_deriv:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Complex/LogDeriv.lean
   mathlib4_pr: 4671
   ported: false
