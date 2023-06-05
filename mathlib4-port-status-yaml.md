@@ -3377,8 +3377,6 @@ analysis.box_integral.partition.filter:
     repo: leanprover-community/mathlib
 analysis.box_integral.partition.measure:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   - color: 06e039
