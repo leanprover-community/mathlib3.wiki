@@ -1576,8 +1576,8 @@ algebra.lie.abelian:
     repo: leanprover-community/mathlib
 algebra.lie.base_change:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Lie/BaseChange.lean
@@ -1656,17 +1656,7 @@ algebra.lie.skew_adjoint:
     commit: 075b3f7d19b9da85a0b54b3e33055a74fc388dec
     repo: leanprover-community/mathlib
 algebra.lie.solvable:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Algebra/Lie/Solvable.lean
-  mathlib4_pr: 4634
   ported: false
-  source:
-    commit: a50170a88a47570ed186b809ca754110590f9476
-    repo: leanprover-community/mathlib
 algebra.lie.subalgebra:
   mathlib4_file: Mathlib/Algebra/Lie/Subalgebra.lean
   mathlib4_pr: 3016
@@ -2844,10 +2834,10 @@ algebra.support:
     repo: leanprover-community/mathlib
 algebra.symmetrized:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Symmetrized.lean
   mathlib4_pr: 4632
   ported: false
@@ -3242,10 +3232,10 @@ algebraic_topology.topological_simplex:
     repo: leanprover-community/mathlib
 analysis.ODE.gronwall:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/ODE/Gronwall.lean
   mathlib4_pr: 4672
   ported: false
@@ -4194,14 +4184,9 @@ analysis.inner_product_space.dual:
     commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
     repo: leanprover-community/mathlib
 analysis.inner_product_space.euclidean_dist:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/EuclideanDist.lean
-  mathlib4_pr: 4647
-  ported: false
+  mathlib4_pr: 4675
+  ported: true
   source:
     commit: 9425b6f8220e53b059f5a4904786c3c4b50fc057
     repo: leanprover-community/mathlib
@@ -5091,17 +5076,7 @@ analysis.special_functions.trigonometric.inverse:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.inverse_deriv:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/InverseDeriv.lean
-  mathlib4_pr: 4676
   ported: false
-  source:
-    commit: f2ce6086713c78a7f880485f7917ea547a215982
-    repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.series:
   ported: false
 analysis.specific_limits.basic:
@@ -6860,6 +6835,8 @@ category_theory.monoidal.rigid.basic:
     repo: leanprover-community/mathlib
 category_theory.monoidal.rigid.functor_category:
   labels:
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   - color: 06e039
@@ -10357,7 +10334,17 @@ data.nat.sqrt:
 data.nat.sqrt_norm_num:
   comment:
     message: meta code, do not port directly, instead rewrite the tactic
+  labels:
+  - color: bfd4f2
+    name: delegated
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Nat/SqrtNormNum.lean
+  mathlib4_pr: 4678
   ported: false
+  source:
+    commit: ca80c8b003dcb3f7dbe0017d2e951bc687b9ad3f
+    repo: leanprover-community/mathlib
 data.nat.squarefree:
   mathlib4_file: Mathlib/Data/Nat/Squarefree.lean
   mathlib4_pr: 4278
@@ -11982,10 +11969,10 @@ field_theory.krull_topology:
   ported: false
 field_theory.laurent:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/FieldTheory/Laurent.lean
   mathlib4_pr: 4512
   ported: false
@@ -14969,10 +14956,10 @@ number_theory.liouville.liouville_with:
     repo: leanprover-community/mathlib
 number_theory.liouville.measure:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/Liouville/Measure.lean
   mathlib4_pr: 4613
   ported: false
@@ -17235,10 +17222,10 @@ ring_theory.witt_vector.mul_p:
   ported: false
 ring_theory.witt_vector.structure_polynomial:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/WittVector/StructurePolynomial.lean
   mathlib4_pr: 4633
   ported: false

@@ -289,7 +289,7 @@ algebra.lie.of_associative: Yes mathlib4#4617 f0f3d964763ecd0090c9eb3ae0d15871d0
 algebra.lie.quotient: 'No'
 algebra.lie.semisimple: 'No'
 algebra.lie.skew_adjoint: No mathlib4#4649 075b3f7d19b9da85a0b54b3e33055a74fc388dec
-algebra.lie.solvable: No mathlib4#4634 a50170a88a47570ed186b809ca754110590f9476
+algebra.lie.solvable: 'No'
 algebra.lie.subalgebra: Yes mathlib4#3016 6d584f1709bedbed9175bd9350df46599bdd7213
 algebra.lie.submodule: Yes mathlib4#3045 9822b65bfc4ac74537d77ae318d27df1df662471
 algebra.lie.tensor_product: Yes mathlib4#4638 657df4339ae6ceada048c8a2980fb10e393143ec
@@ -686,7 +686,7 @@ analysis.inner_product_space.basic: Yes mathlib4#4280 3f655f5297b030a87d641ad4e8
 analysis.inner_product_space.calculus: Yes mathlib4#4659 f9dd3204df14a0749cd456fac1e6849dfe7d2b88
 analysis.inner_product_space.conformal_linear_map: Yes mathlib4#4378 46b633fd842bef9469441c0209906f6dddd2b4f5
 analysis.inner_product_space.dual: Yes mathlib4#4402 46b633fd842bef9469441c0209906f6dddd2b4f5
-analysis.inner_product_space.euclidean_dist: No mathlib4#4647 9425b6f8220e53b059f5a4904786c3c4b50fc057
+analysis.inner_product_space.euclidean_dist: Yes mathlib4#4675 9425b6f8220e53b059f5a4904786c3c4b50fc057
 analysis.inner_product_space.gram_schmidt_ortho: Yes mathlib4#4473 1a4df69ca1a9a0e5e26bfe12e2b92814216016d0
 analysis.inner_product_space.l2_space: Yes mathlib4#4555 46b633fd842bef9469441c0209906f6dddd2b4f5
 analysis.inner_product_space.lax_milgram: Yes mathlib4#4415 46b633fd842bef9469441c0209906f6dddd2b4f5
@@ -837,7 +837,7 @@ analysis.special_functions.trigonometric.complex_deriv: 'No'
 analysis.special_functions.trigonometric.deriv: Yes mathlib4#4653 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.special_functions.trigonometric.euler_sine_prod: 'No'
 analysis.special_functions.trigonometric.inverse: Yes mathlib4#4037 f2ce6086713c78a7f880485f7917ea547a215982
-analysis.special_functions.trigonometric.inverse_deriv: No mathlib4#4676 f2ce6086713c78a7f880485f7917ea547a215982
+analysis.special_functions.trigonometric.inverse_deriv: 'No'
 analysis.special_functions.trigonometric.series: 'No'
 analysis.specific_limits.basic: Yes mathlib4#3242 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
 analysis.specific_limits.floor_pow: Yes mathlib4#4396 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
@@ -1622,7 +1622,8 @@ data.nat.psub: Yes mathlib4#806 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 data.nat.set: Yes mathlib4#961 cf9386b56953fb40904843af98b7a80757bbe7f9
 data.nat.size: Yes mathlib4#1140 18a5306c091183ac90884daa9373fa3b178e8607
 data.nat.sqrt: Yes mathlib4#1142 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
-data.nat.sqrt_norm_num: No meta code, do not port directly, instead rewrite the tactic
+data.nat.sqrt_norm_num: No mathlib4#4678 ca80c8b003dcb3f7dbe0017d2e951bc687b9ad3f
+  meta code, do not port directly, instead rewrite the tactic
 data.nat.squarefree: Yes mathlib4#4278 3c1368cac4abd5a5cbe44317ba7e87379d51ed88
 data.nat.succ_pred: Yes mathlib4#1480 a2d2e18906e2b62627646b5d5be856e6a642062f
 data.nat.totient: Yes mathlib4#3156 5cc2dfdd3e92f340411acea4427d701dc7ed26f8
