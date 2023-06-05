@@ -14553,14 +14553,9 @@ measure_theory.measure.lebesgue.complex:
     commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
     repo: leanprover-community/mathlib
 measure_theory.measure.lebesgue.eq_haar:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Measure/Lebesgue/EqHaar.lean
   mathlib4_pr: 4666
-  ported: false
+  ported: true
   source:
     commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
     repo: leanprover-community/mathlib
@@ -17218,6 +17213,8 @@ ring_theory.witt_vector.basic:
     name: please-adopt
   - color: 006B75
     name: mathlib-port
+  - color: 33DBEC
+    name: meta
   mathlib4_file: Mathlib/RingTheory/WittVector/Basic.lean
   mathlib4_pr: 4688
   ported: false
