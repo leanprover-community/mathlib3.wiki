@@ -2838,7 +2838,12 @@ algebra.support:
     commit: 29cb56a7b35f72758b05a30490e1f10bd62c35c1
     repo: leanprover-community/mathlib
 algebra.symmetrized:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Symmetrized.lean
+  mathlib4_pr: 4632
+  ported: true
+  source:
+    commit: 933547832736be61a5de6576e22db351c6c2fbfd
+    repo: leanprover-community/mathlib
 algebra.triv_sq_zero_ext:
   mathlib4_file: Mathlib/Algebra/TrivSqZeroExt.lean
   mathlib4_pr: 2951
@@ -3226,7 +3231,12 @@ algebraic_topology.topological_simplex:
     commit: 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
     repo: leanprover-community/mathlib
 analysis.ODE.gronwall:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/ODE/Gronwall.lean
+  mathlib4_pr: 4672
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.ODE.picard_lindelof:
   ported: false
 analysis.analytic.basic:
@@ -11958,7 +11968,12 @@ field_theory.is_alg_closed.classification:
 field_theory.krull_topology:
   ported: false
 field_theory.laurent:
-  ported: false
+  mathlib4_file: Mathlib/FieldTheory/Laurent.lean
+  mathlib4_pr: 4512
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 field_theory.minpoly.basic:
   mathlib4_file: Mathlib/FieldTheory/Minpoly/Basic.lean
   mathlib4_pr: 4216
@@ -12179,6 +12194,8 @@ geometry.manifold.instances.real:
   labels:
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Geometry/Manifold/Instances/Real.lean
   mathlib4_pr: 4654
   ported: false
@@ -14927,7 +14944,12 @@ number_theory.liouville.liouville_with:
     commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
     repo: leanprover-community/mathlib
 number_theory.liouville.measure:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/Liouville/Measure.lean
+  mathlib4_pr: 4613
+  ported: true
+  source:
+    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    repo: leanprover-community/mathlib
 number_theory.liouville.residual:
   mathlib4_file: Mathlib/NumberTheory/Liouville/Residual.lean
   mathlib4_pr: 4592
@@ -17183,7 +17205,12 @@ ring_theory.witt_vector.mul_coeff:
 ring_theory.witt_vector.mul_p:
   ported: false
 ring_theory.witt_vector.structure_polynomial:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/WittVector/StructurePolynomial.lean
+  mathlib4_pr: 4633
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 ring_theory.witt_vector.teichmuller:
   ported: false
 ring_theory.witt_vector.truncated:
