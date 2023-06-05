@@ -4962,8 +4962,6 @@ analysis.special_functions.log.deriv:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Log/Deriv.lean
   mathlib4_pr: 4682
   ported: false
@@ -8323,8 +8321,6 @@ data.complex.exponential_bounds:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Data/Complex/ExponentialBounds.lean
   mathlib4_pr: 4682
   ported: false
@@ -12206,8 +12202,6 @@ geometry.manifold.instances.units_of_normed_algebra:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Geometry/Manifold/Instances/UnitsOfNormedAlgebra.lean
   mathlib4_pr: 4681
   ported: false
