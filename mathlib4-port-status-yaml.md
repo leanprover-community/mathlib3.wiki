@@ -7170,10 +7170,10 @@ category_theory.sites.adjunction:
     repo: leanprover-community/mathlib
 category_theory.sites.canonical:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Sites/Canonical.lean
   mathlib4_pr: 3936
   ported: false
@@ -12180,10 +12180,10 @@ geometry.manifold.diffeomorph:
   ported: false
 geometry.manifold.instances.real:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Geometry/Manifold/Instances/Real.lean
   mathlib4_pr: 4654
   ported: false
@@ -14298,6 +14298,8 @@ measure_theory.group.geometry_of_numbers:
   ported: false
 measure_theory.group.integration:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Group/Integration.lean
