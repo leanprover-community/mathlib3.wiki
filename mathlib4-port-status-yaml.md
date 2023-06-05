@@ -12852,10 +12852,10 @@ group_theory.torsion:
     repo: leanprover-community/mathlib
 group_theory.transfer:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/GroupTheory/Transfer.lean
   mathlib4_pr: 4482
   ported: false
