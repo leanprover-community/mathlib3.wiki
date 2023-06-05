@@ -5398,7 +5398,7 @@ category_theory.bicategory.coherence_tactic:
     name: mathlib-port
   - color: 33DBEC
     name: meta
-  mathlib4_file: Mathlib/CategoryTheory/Bicategory/CoherenceTactic.lean
+  mathlib4_file: Mathlib/Tactic/CategoryTheory/BicategoryCoherence.lean
   mathlib4_pr: 4610
   ported: false
   source:
@@ -12187,8 +12187,6 @@ geometry.manifold.instances.real:
   labels:
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Geometry/Manifold/Instances/Real.lean
   mathlib4_pr: 4654
   ported: false
