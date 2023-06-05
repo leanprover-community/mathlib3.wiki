@@ -14537,10 +14537,10 @@ measure_theory.measure.lebesgue.complex:
     repo: leanprover-community/mathlib
 measure_theory.measure.lebesgue.eq_haar:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Measure/Lebesgue/EqHaar.lean
   mathlib4_pr: 4666
   ported: false
