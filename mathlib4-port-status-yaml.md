@@ -484,7 +484,17 @@ algebra.category.Module.monoidal.basic:
     commit: 74403a3b2551b0970855e14ef5e8fd0d6af1bfc2
     repo: leanprover-community/mathlib
 algebra.category.Module.monoidal.closed:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Category/Module/Monoidal/Closed.lean
+  mathlib4_pr: 4696
   ported: false
+  source:
+    commit: 74403a3b2551b0970855e14ef5e8fd0d6af1bfc2
+    repo: leanprover-community/mathlib
 algebra.category.Module.monoidal.symmetric:
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Monoidal/Symmetric.lean
   mathlib4_pr: 4664
@@ -14414,7 +14424,12 @@ measure_theory.integral.set_to_l1:
 measure_theory.integral.torus_integral:
   ported: false
 measure_theory.integral.vitali_caratheodory:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Integral/VitaliCaratheodory.lean
+  mathlib4_pr: 4692
+  ported: true
+  source:
+    commit: 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
+    repo: leanprover-community/mathlib
 measure_theory.lattice:
   mathlib4_file: Mathlib/MeasureTheory/Lattice.lean
   mathlib4_pr: 3824
@@ -17065,6 +17080,9 @@ ring_theory.ring_invo:
     commit: ec2dfcae3677bcdc0d8e906831b1d251dfcbc0f1
     repo: leanprover-community/mathlib
 ring_theory.roots_of_unity.basic:
+  labels:
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/RootsOfUnity/Basic.lean
   mathlib4_pr: 4677
   ported: false

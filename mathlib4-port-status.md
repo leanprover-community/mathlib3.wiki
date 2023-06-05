@@ -109,7 +109,7 @@ algebra.category.Module.images: Yes mathlib4#4385 70fd9563a21e7b963887c9360bd29b
 algebra.category.Module.kernels: Yes mathlib4#3916 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Module.limits: Yes mathlib4#4297 c43486ecf2a5a17479a32ce09e4818924145e90e
 algebra.category.Module.monoidal.basic: Yes mathlib4#4368 74403a3b2551b0970855e14ef5e8fd0d6af1bfc2
-algebra.category.Module.monoidal.closed: 'No'
+algebra.category.Module.monoidal.closed: No mathlib4#4696 74403a3b2551b0970855e14ef5e8fd0d6af1bfc2
 algebra.category.Module.monoidal.symmetric: Yes mathlib4#4664 74403a3b2551b0970855e14ef5e8fd0d6af1bfc2
 algebra.category.Module.products: Yes mathlib4#3515 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Module.projective: Yes mathlib4#3964 201a3f4a0e59b5f836fe8a6c1a462ee674327211
@@ -2293,7 +2293,7 @@ measure_theory.integral.riesz_markov_kakutani: Yes mathlib4#4195 b2ff9a3d7a15fd5
 measure_theory.integral.set_integral: No mathlib4#4690 24e0c85412ff6adbeca08022c25ba4876eedf37a
 measure_theory.integral.set_to_l1: Yes mathlib4#4579 f2ce6086713c78a7f880485f7917ea547a215982
 measure_theory.integral.torus_integral: 'No'
-measure_theory.integral.vitali_caratheodory: 'No'
+measure_theory.integral.vitali_caratheodory: Yes mathlib4#4692 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
 measure_theory.lattice: Yes mathlib4#3824 a95b442734d137aef46c1871e147089877fd0f62
 measure_theory.measurable_space: Yes mathlib4#2174 3905fa80e62c0898131285baab35559fbc4e5cda
 measure_theory.measurable_space_def: Yes mathlib4#2108 4c19a16e4b705bf135cf9a80ac18fcc99c438514
