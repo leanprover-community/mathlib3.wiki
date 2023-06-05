@@ -547,7 +547,7 @@ analysis.asymptotics.specific_asymptotics: Yes mathlib4#3420 f2ce6086713c78a7f88
 analysis.asymptotics.superpolynomial_decay: Yes mathlib4#3421 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.asymptotics.theta: Yes mathlib4#3416 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.bounded_variation: 'No'
-analysis.box_integral.basic: 'No'
+analysis.box_integral.basic: No mathlib4#4695 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.box_integral.box.basic: Yes mathlib4#2625 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.box_integral.box.subbox_induction: Yes mathlib4#3440 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.box_integral.divergence_theorem: 'No'
@@ -1158,7 +1158,7 @@ category_theory.sigma.basic: Yes mathlib4#1147 ba2245edf0c8bb155f1569fd9b9492a9b
 category_theory.simple: Yes mathlib4#3510 4ed0bcaef698011b0692b93a042a2282f490f6b6
 category_theory.single_obj: Yes mathlib4#3021 56adee5b5eef9e734d82272918300fca4f3e7cef
 category_theory.sites.adjunction: Yes mathlib4#3663 70fd9563a21e7b963887c9360bd29b2393e6225a
-category_theory.sites.canonical: 'No'
+category_theory.sites.canonical: Yes mathlib4#3936 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
 category_theory.sites.closed: Yes mathlib4#3356 4cfc30e317caad46858393f1a7a33f609296cc30
 category_theory.sites.compatible_plus: No mathlib4#3836 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.sites.compatible_sheafification: 'No'
@@ -1922,7 +1922,7 @@ geometry.manifold.cont_mdiff_map: 'No'
 geometry.manifold.cont_mdiff_mfderiv: 'No'
 geometry.manifold.derivation_bundle: 'No'
 geometry.manifold.diffeomorph: 'No'
-geometry.manifold.instances.real: 'No'
+geometry.manifold.instances.real: Yes mathlib4#4654 6a033cb3d188a12ca5c509b33e2eaac1c61916cd
 geometry.manifold.instances.sphere: 'No'
 geometry.manifold.instances.units_of_normed_algebra: Yes mathlib4#4681 ef901ea68d3bb1dd08f8bc3034ab6b32b2e6ecdf
 geometry.manifold.local_invariant_properties: Yes mathlib4#3401 be2c24f56783935652cefffb4bfca7e4b25d167e
@@ -2293,7 +2293,7 @@ measure_theory.integral.riesz_markov_kakutani: Yes mathlib4#4195 b2ff9a3d7a15fd5
 measure_theory.integral.set_integral: No mathlib4#4690 24e0c85412ff6adbeca08022c25ba4876eedf37a
 measure_theory.integral.set_to_l1: Yes mathlib4#4579 f2ce6086713c78a7f880485f7917ea547a215982
 measure_theory.integral.torus_integral: 'No'
-measure_theory.integral.vitali_caratheodory: No mathlib4#4692 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
+measure_theory.integral.vitali_caratheodory: 'No'
 measure_theory.lattice: Yes mathlib4#3824 a95b442734d137aef46c1871e147089877fd0f62
 measure_theory.measurable_space: Yes mathlib4#2174 3905fa80e62c0898131285baab35559fbc4e5cda
 measure_theory.measurable_space_def: Yes mathlib4#2108 4c19a16e4b705bf135cf9a80ac18fcc99c438514

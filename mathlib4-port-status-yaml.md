@@ -3327,7 +3327,12 @@ analysis.asymptotics.theta:
 analysis.bounded_variation:
   ported: false
 analysis.box_integral.basic:
+  mathlib4_file: Mathlib/Analysis/BoxIntegral/Basic.lean
+  mathlib4_pr: 4695
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.box_integral.box.basic:
   mathlib4_file: Mathlib/Analysis/BoxIntegral/Box/Basic.lean
   mathlib4_pr: 2625
@@ -7169,7 +7174,12 @@ category_theory.sites.adjunction:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 category_theory.sites.canonical:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Sites/Canonical.lean
+  mathlib4_pr: 3936
+  ported: true
+  source:
+    commit: 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
+    repo: leanprover-community/mathlib
 category_theory.sites.closed:
   mathlib4_file: Mathlib/CategoryTheory/Sites/Closed.lean
   mathlib4_pr: 3356
@@ -12169,7 +12179,12 @@ geometry.manifold.derivation_bundle:
 geometry.manifold.diffeomorph:
   ported: false
 geometry.manifold.instances.real:
-  ported: false
+  mathlib4_file: Mathlib/Geometry/Manifold/Instances/Real.lean
+  mathlib4_pr: 4654
+  ported: true
+  source:
+    commit: 6a033cb3d188a12ca5c509b33e2eaac1c61916cd
+    repo: leanprover-community/mathlib
 geometry.manifold.instances.sphere:
   ported: false
 geometry.manifold.instances.units_of_normed_algebra:
@@ -14399,17 +14414,7 @@ measure_theory.integral.set_to_l1:
 measure_theory.integral.torus_integral:
   ported: false
 measure_theory.integral.vitali_caratheodory:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/MeasureTheory/Integral/VitaliCaratheodory.lean
-  mathlib4_pr: 4692
   ported: false
-  source:
-    commit: 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
-    repo: leanprover-community/mathlib
 measure_theory.lattice:
   mathlib4_file: Mathlib/MeasureTheory/Lattice.lean
   mathlib4_pr: 3824
