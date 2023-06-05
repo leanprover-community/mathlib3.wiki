@@ -13629,7 +13629,17 @@ linear_algebra.quadratic_form.basic:
 linear_algebra.quadratic_form.complex:
   ported: false
 linear_algebra.quadratic_form.isometry:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/QuadraticForm/Isometry.lean
+  mathlib4_pr: 4703
   ported: false
+  source:
+    commit: 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
+    repo: leanprover-community/mathlib
 linear_algebra.quadratic_form.prod:
   ported: false
 linear_algebra.quadratic_form.real:
