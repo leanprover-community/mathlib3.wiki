@@ -275,7 +275,7 @@ algebra.lie.base_change: Yes mathlib4#4650 9264b15ee696b7ca83f13c8ad67c83d6eb70b
 algebra.lie.basic: Yes mathlib4#2262 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 algebra.lie.cartan_matrix: 'No'
 algebra.lie.cartan_subalgebra: 'No'
-algebra.lie.character: 'No'
+algebra.lie.character: No mathlib4#4683 132328c4dd48da87adca5d408ca54f315282b719
 algebra.lie.classical: 'No'
 algebra.lie.direct_sum: 'No'
 algebra.lie.engel: 'No'

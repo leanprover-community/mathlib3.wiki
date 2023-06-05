@@ -1593,7 +1593,19 @@ algebra.lie.cartan_matrix:
 algebra.lie.cartan_subalgebra:
   ported: false
 algebra.lie.character:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Algebra/Lie/Character.lean
+  mathlib4_pr: 4683
   ported: false
+  source:
+    commit: 132328c4dd48da87adca5d408ca54f315282b719
+    repo: leanprover-community/mathlib
 algebra.lie.classical:
   ported: false
 algebra.lie.direct_sum:
