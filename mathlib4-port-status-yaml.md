@@ -1612,8 +1612,6 @@ algebra.lie.direct_sum:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/Lie/DirectSum.lean
   mathlib4_pr: 4684
   ported: false
@@ -3388,8 +3386,6 @@ analysis.box_integral.partition.measure:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/BoxIntegral/Partition/Measure.lean
   mathlib4_pr: 4611
   ported: false
@@ -5568,8 +5564,8 @@ category_theory.closed.functor:
   ported: false
 category_theory.closed.functor_category:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   - color: E96E5B
