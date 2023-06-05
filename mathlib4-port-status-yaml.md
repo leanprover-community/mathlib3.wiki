@@ -7170,6 +7170,8 @@ category_theory.sites.adjunction:
     repo: leanprover-community/mathlib
 category_theory.sites.canonical:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Sites/Canonical.lean
@@ -14293,7 +14295,15 @@ measure_theory.group.fundamental_domain:
 measure_theory.group.geometry_of_numbers:
   ported: false
 measure_theory.group.integration:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/MeasureTheory/Group/Integration.lean
+  mathlib4_pr: 4694
   ported: false
+  source:
+    commit: ec247d43814751ffceb33b758e8820df2372bf6f
+    repo: leanprover-community/mathlib
 measure_theory.group.measurable_equiv:
   mathlib4_file: Mathlib/MeasureTheory/Group/MeasurableEquiv.lean
   mathlib4_pr: 3912
