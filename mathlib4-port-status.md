@@ -301,7 +301,7 @@ algebra.module.algebra: Yes mathlib4#2370 e97cf15cd1aec9bd5c193b2ffac5a6dc911891
 algebra.module.basic: Yes mathlib4#1169 30413fc89f202a090a54d78e540963ed3de0056e
 algebra.module.big_operators: Yes mathlib4#1665 509de852e1de55e1efa8eacfa11df0823f26f226
 algebra.module.bimodule: Yes mathlib4#4077 58cef51f7a819e7227224461e392dee423302f2d
-algebra.module.dedekind_domain: 'No'
+algebra.module.dedekind_domain: No mathlib4#4705 cdc34484a07418af43daf8198beaf5c00324bca8
 algebra.module.equiv: Yes mathlib4#1732 ea94d7cd54ad9ca6b7710032868abb7c6a104c9c
 algebra.module.graded_module: Yes mathlib4#4228 59cdeb0da2480abbc235b7e611ccd9a7e5603d7c
 algebra.module.hom: Yes mathlib4#1417 134625f523e737f650a6ea7f0c82a6177e45e622

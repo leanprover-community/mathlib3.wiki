@@ -1740,7 +1740,17 @@ algebra.module.bimodule:
     commit: 58cef51f7a819e7227224461e392dee423302f2d
     repo: leanprover-community/mathlib
 algebra.module.dedekind_domain:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Module/DedekindDomain.lean
+  mathlib4_pr: 4705
   ported: false
+  source:
+    commit: cdc34484a07418af43daf8198beaf5c00324bca8
+    repo: leanprover-community/mathlib
 algebra.module.equiv:
   mathlib4_file: Mathlib/Algebra/Module/Equiv.lean
   mathlib4_pr: 1732
