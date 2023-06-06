@@ -1501,8 +1501,6 @@ algebra.homology.local_cohomology:
   labels:
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/Homology/LocalCohomology.lean
   mathlib4_pr: 4749
   ported: false
@@ -5103,7 +5101,21 @@ analysis.special_functions.trigonometric.angle:
     commit: 213b0cff7bc5ab6696ee07cceec80829ce42efec
     repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.arctan:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Arctan.lean
+  mathlib4_pr: 4750
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.arctan_deriv:
   ported: false
 analysis.special_functions.trigonometric.basic:
@@ -12050,6 +12062,8 @@ field_theory.is_alg_closed.basic:
   ported: false
 field_theory.is_alg_closed.classification:
   ported: false
+field_theory.is_alg_closed.spectrum:
+  ported: false
 field_theory.krull_topology:
   ported: false
 field_theory.laurent:
@@ -14422,16 +14436,9 @@ measure_theory.group.arithmetic:
     commit: a75898643b2d774cced9ae7c0b28c21663b99666
     repo: leanprover-community/mathlib
 measure_theory.group.fundamental_domain:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Group/FundamentalDomain.lean
   mathlib4_pr: 4740
-  ported: false
+  ported: true
   source:
     commit: eb810cf549db839dadf13353dbe69bac55acdbbc
     repo: leanprover-community/mathlib

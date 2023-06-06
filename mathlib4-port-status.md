@@ -827,7 +827,7 @@ analysis.special_functions.pow.real: Yes mathlib4#4085 4fa54b337f7d52805480306db
 analysis.special_functions.sqrt: Yes mathlib4#4529 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.special_functions.stirling: 'No'
 analysis.special_functions.trigonometric.angle: Yes mathlib4#4040 213b0cff7bc5ab6696ee07cceec80829ce42efec
-analysis.special_functions.trigonometric.arctan: 'No'
+analysis.special_functions.trigonometric.arctan: No mathlib4#4750 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.special_functions.trigonometric.arctan_deriv: 'No'
 analysis.special_functions.trigonometric.basic: Yes mathlib4#4015 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.special_functions.trigonometric.bounds: 'No'
@@ -1870,6 +1870,7 @@ field_theory.intermediate_field: Yes mathlib4#4258 c596622fccd6e0321979d94931c96
 field_theory.is_alg_closed.algebraic_closure: 'No'
 field_theory.is_alg_closed.basic: 'No'
 field_theory.is_alg_closed.classification: 'No'
+field_theory.is_alg_closed.spectrum: 'No'
 field_theory.krull_topology: 'No'
 field_theory.laurent: Yes mathlib4#4512 70fd9563a21e7b963887c9360bd29b2393e6225a
 field_theory.minpoly.basic: Yes mathlib4#4216 df0098f0db291900600f32070f6abb3e178be2ba
@@ -2265,7 +2266,7 @@ measure_theory.function.uniform_integrable: Yes mathlib4#4577 57ac39bd365c2f8058
 measure_theory.group.action: Yes mathlib4#4431 f2ce6086713c78a7f880485f7917ea547a215982
 measure_theory.group.add_circle: 'No'
 measure_theory.group.arithmetic: Yes mathlib4#3823 a75898643b2d774cced9ae7c0b28c21663b99666
-measure_theory.group.fundamental_domain: No mathlib4#4740 eb810cf549db839dadf13353dbe69bac55acdbbc
+measure_theory.group.fundamental_domain: Yes mathlib4#4740 eb810cf549db839dadf13353dbe69bac55acdbbc
 measure_theory.group.geometry_of_numbers: 'No'
 measure_theory.group.integration: No mathlib4#4694 ec247d43814751ffceb33b758e8820df2372bf6f
 measure_theory.group.measurable_equiv: Yes mathlib4#3912 95413e23e3d29b45c701fcd31f2dbadaf1b79cba
