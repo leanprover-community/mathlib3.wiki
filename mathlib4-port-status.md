@@ -1203,7 +1203,7 @@ category_theory.types: Yes mathlib4#2294 48085f140e684306f9e7da907cd5932056d1ade
 category_theory.whiskering: Yes mathlib4#1071 d012cd09a9b256d870751284dd6a29882b0be105
 category_theory.with_terminal: Yes mathlib4#2630 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
 category_theory.yoneda: Yes mathlib4#2299 369525b73f229ccd76a6ec0e0e0bf2be57599768
-combinatorics.additive.behrend: 'No'
+combinatorics.additive.behrend: No mathlib4#4730 4fa54b337f7d52805480306db1b1439c741848c8
 combinatorics.additive.e_transform: Yes mathlib4#3229 207c92594599a06e7c134f8d00a030a83e6c7259
 combinatorics.additive.energy: Yes mathlib4#1702 509de852e1de55e1efa8eacfa11df0823f26f226
 combinatorics.additive.pluennecke_ruzsa: Yes mathlib4#2433 4aab2abced69a9e579b1e6dc2856ed3db48e2cbd
@@ -2151,7 +2151,7 @@ linear_algebra.projective_space.independence: Yes mathlib4#3728 1e82f5ec4645f6a9
 linear_algebra.projective_space.subspace: Yes mathlib4#3832 70fd9563a21e7b963887c9360bd29b2393e6225a
 linear_algebra.quadratic_form.basic: Yes mathlib4#4432 11b92770e4d49ff3982504c4dab918ac0887fe33
 linear_algebra.quadratic_form.complex: 'No'
-linear_algebra.quadratic_form.isometry: No mathlib4#4703 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
+linear_algebra.quadratic_form.isometry: Yes mathlib4#4703 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
 linear_algebra.quadratic_form.prod: 'No'
 linear_algebra.quadratic_form.real: 'No'
 linear_algebra.quotient: Yes mathlib4#2286 48085f140e684306f9e7da907cd5932056d1aded
@@ -2631,7 +2631,7 @@ ring_theory.dedekind_domain.S_integer: 'No'
 ring_theory.dedekind_domain.adic_valuation: 'No'
 ring_theory.dedekind_domain.basic: Yes mathlib4#4608 926daa81fd8acb2a04e15572c4ff20af2753c2ae
 ring_theory.dedekind_domain.dvr: 'No'
-ring_theory.dedekind_domain.factorization: No mathlib4#4721 2f588be38bb5bec02f218ba14f82fc82eb663f87
+ring_theory.dedekind_domain.factorization: Yes mathlib4#4721 2f588be38bb5bec02f218ba14f82fc82eb663f87
 ring_theory.dedekind_domain.finite_adele_ring: 'No'
 ring_theory.dedekind_domain.ideal: Yes mathlib4#4630 2bbc7e3884ba234309d2a43b19144105a753292e
 ring_theory.dedekind_domain.integral_closure: 'No'
@@ -3049,7 +3049,7 @@ topology.sheaves.functors: Yes mathlib4#4392 85d6221d32c37e68f05b2e42cde6cee658d
 topology.sheaves.limits: Yes mathlib4#4096 70fd9563a21e7b963887c9360bd29b2393e6225a
 topology.sheaves.local_predicate: Yes mathlib4#4497 b8fb47c4f31648a8273c864e75f06c7b759e468c
 topology.sheaves.locally_surjective: 'No'
-topology.sheaves.operations: 'No'
+topology.sheaves.operations: No mathlib4#4731 70fd9563a21e7b963887c9360bd29b2393e6225a
 topology.sheaves.presheaf: Yes mathlib4#3828 8a318021995877a44630c898d0b2bc376fceef3b
 topology.sheaves.presheaf_of_functions: Yes mathlib4#4092 6c31dd6563a3745bf8e0b80bdd077167583ebb8f
 topology.sheaves.punit: Yes mathlib4#4173 d39590fc8728fbf6743249802486f8c91ffe07bc

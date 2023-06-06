@@ -7519,7 +7519,19 @@ category_theory.yoneda:
     commit: 369525b73f229ccd76a6ec0e0e0bf2be57599768
     repo: leanprover-community/mathlib
 combinatorics.additive.behrend:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Combinatorics/Additive/Behrend.lean
+  mathlib4_pr: 4730
   ported: false
+  source:
+    commit: 4fa54b337f7d52805480306db1b1439c741848c8
+    repo: leanprover-community/mathlib
 combinatorics.additive.e_transform:
   mathlib4_file: Mathlib/Combinatorics/Additive/Etransform.lean
   mathlib4_pr: 3229
@@ -13674,14 +13686,9 @@ linear_algebra.quadratic_form.basic:
 linear_algebra.quadratic_form.complex:
   ported: false
 linear_algebra.quadratic_form.isometry:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/QuadraticForm/Isometry.lean
   mathlib4_pr: 4703
-  ported: false
+  ported: true
   source:
     commit: 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
     repo: leanprover-community/mathlib
@@ -16410,14 +16417,9 @@ ring_theory.dedekind_domain.basic:
 ring_theory.dedekind_domain.dvr:
   ported: false
 ring_theory.dedekind_domain.factorization:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/DedekindDomain/Factorization.lean
   mathlib4_pr: 4721
-  ported: false
+  ported: true
   source:
     commit: 2f588be38bb5bec02f218ba14f82fc82eb663f87
     repo: leanprover-community/mathlib
@@ -17300,10 +17302,12 @@ ring_theory.valuation.ramification_group:
   ported: false
 ring_theory.valuation.valuation_ring:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/Valuation/ValuationRing.lean
   mathlib4_pr: 4720
   ported: false
@@ -19133,7 +19137,17 @@ topology.sheaves.local_predicate:
 topology.sheaves.locally_surjective:
   ported: false
 topology.sheaves.operations:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Sheaves/Operations.lean
+  mathlib4_pr: 4731
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 topology.sheaves.presheaf:
   mathlib4_file: Mathlib/Topology/Sheaves/Presheaf.lean
   mathlib4_pr: 3828
