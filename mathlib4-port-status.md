@@ -2305,7 +2305,7 @@ measure_theory.measure.doubling: Yes mathlib4#4149 5f6e827d81dfbeb6151d7016586ce
 measure_theory.measure.finite_measure: 'No'
 measure_theory.measure.giry_monad: Yes mathlib4#4103 56f4cd1ef396e9fd389b5d8371ee9ad91d163625
 measure_theory.measure.haar.basic: Yes mathlib4#4517 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
-measure_theory.measure.haar.inner_product_space: 'No'
+measure_theory.measure.haar.inner_product_space: No mathlib4#4708 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.measure.haar.normed_space: Yes mathlib4#4704 b84aee748341da06a6d78491367e2c0e9f15e8a5
 measure_theory.measure.haar.of_basis: Yes mathlib4#4523 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.measure.haar.quotient: 'No'

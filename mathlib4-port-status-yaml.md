@@ -14542,7 +14542,19 @@ measure_theory.measure.haar.basic:
     commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
     repo: leanprover-community/mathlib
 measure_theory.measure.haar.inner_product_space:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/MeasureTheory/Measure/Haar/InnerProductSpace.lean
+  mathlib4_pr: 4708
   ported: false
+  source:
+    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    repo: leanprover-community/mathlib
 measure_theory.measure.haar.normed_space:
   mathlib4_file: Mathlib/MeasureTheory/Measure/Haar/NormedSpace.lean
   mathlib4_pr: 4704
