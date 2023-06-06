@@ -6811,7 +6811,17 @@ category_theory.monoidal.End:
 category_theory.monoidal.Mod_:
   ported: false
 category_theory.monoidal.Mon_:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Mon_.lean
+  mathlib4_pr: 4763
   ported: false
+  source:
+    commit: a836c6dba9bd1ee2a0cdc9af0006a596f243031c
+    repo: leanprover-community/mathlib
 category_theory.monoidal.braided:
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Braided.lean
   mathlib4_pr: 4560
@@ -14277,8 +14287,8 @@ measure_theory.function.conditional_expectation.real:
   ported: false
 measure_theory.function.continuous_map_dense:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Function/ContinuousMapDense.lean
