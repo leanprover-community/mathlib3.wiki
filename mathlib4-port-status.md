@@ -838,7 +838,7 @@ analysis.special_functions.trigonometric.deriv: Yes mathlib4#4653 2c1d8ca2812b64
 analysis.special_functions.trigonometric.euler_sine_prod: 'No'
 analysis.special_functions.trigonometric.inverse: Yes mathlib4#4037 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.special_functions.trigonometric.inverse_deriv: Yes mathlib4#4676 f2ce6086713c78a7f880485f7917ea547a215982
-analysis.special_functions.trigonometric.series: No mathlib4#4717 ccf84e0d918668460a34aa19d02fe2e0e2286da0
+analysis.special_functions.trigonometric.series: 'No'
 analysis.specific_limits.basic: Yes mathlib4#3242 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
 analysis.specific_limits.floor_pow: Yes mathlib4#4396 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 analysis.specific_limits.normed: Yes mathlib4#3419 f2ce6086713c78a7f880485f7917ea547a215982
@@ -1214,7 +1214,7 @@ combinatorics.colex: Yes mathlib4#1926 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 combinatorics.composition: Yes mathlib4#2043 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 combinatorics.configuration: Yes mathlib4#4025 d2d8742b0c21426362a9dacebc6005db895ca963
 combinatorics.derangements.basic: Yes mathlib4#2530 9407b03373c8cd201df99d6bc5514fc2db44054f
-combinatorics.derangements.exponential: No mathlib4#4716 f2ce6086713c78a7f880485f7917ea547a215982
+combinatorics.derangements.exponential: 'No'
 combinatorics.derangements.finite: Yes mathlib4#3102 c3019c79074b0619edb4b27553a91b2e82242395
 combinatorics.double_counting: Yes mathlib4#1715 1126441d6bccf98c81214a0780c73d499f6721fe
 combinatorics.hales_jewett: Yes mathlib4#1704 1126441d6bccf98c81214a0780c73d499f6721fe

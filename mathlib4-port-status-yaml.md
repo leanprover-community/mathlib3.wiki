@@ -5113,17 +5113,7 @@ analysis.special_functions.trigonometric.inverse_deriv:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.series:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Series.lean
-  mathlib4_pr: 4717
   ported: false
-  source:
-    commit: ccf84e0d918668460a34aa19d02fe2e0e2286da0
-    repo: leanprover-community/mathlib
 analysis.specific_limits.basic:
   mathlib4_file: Mathlib/Analysis/SpecificLimits/Basic.lean
   mathlib4_pr: 3242
@@ -7588,17 +7578,7 @@ combinatorics.derangements.basic:
     commit: 9407b03373c8cd201df99d6bc5514fc2db44054f
     repo: leanprover-community/mathlib
 combinatorics.derangements.exponential:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Combinatorics/Derangements/Exponential.lean
-  mathlib4_pr: 4716
   ported: false
-  source:
-    commit: f2ce6086713c78a7f880485f7917ea547a215982
-    repo: leanprover-community/mathlib
 combinatorics.derangements.finite:
   mathlib4_file: Mathlib/Combinatorics/Derangements/Finite.lean
   mathlib4_pr: 3102
@@ -12070,10 +12050,10 @@ field_theory.splitting_field.construction:
   ported: false
 field_theory.splitting_field.is_splitting_field:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/FieldTheory/SplittingField/IsSplittingField.lean
   mathlib4_pr: 4714
   ported: false
