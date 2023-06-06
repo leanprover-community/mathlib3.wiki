@@ -4096,7 +4096,17 @@ analysis.convex.specific_functions.basic:
     commit: 8f9fea08977f7e450770933ee6abb20733b47c92
     repo: leanprover-community/mathlib
 analysis.convex.specific_functions.deriv:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Convex/SpecificFunctions/Deriv.lean
+  mathlib4_pr: 4738
   ported: false
+  source:
+    commit: a16665637b378379689c566204817ae792ac8b39
+    repo: leanprover-community/mathlib
 analysis.convex.star:
   mathlib4_file: Mathlib/Analysis/Convex/Star.lean
   mathlib4_pr: 3050
