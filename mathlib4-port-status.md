@@ -1993,7 +1993,7 @@ group_theory.perm.support: Yes mathlib4#1614 9003f28797c0664a49e4179487267c49447
 group_theory.perm.via_embedding: Yes mathlib4#1163 9116dd6709f303dcf781632e15fdef382b0fc579
 group_theory.presented_group: Yes mathlib4#2010 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 group_theory.quotient_group: Yes mathlib4#1996 59694bd07f0a39c5beccba34bd9f413a160782bf
-group_theory.schreier: No mathlib4#4706 8350c34a64b9bc3fc64335df8006bffcadc7baa6
+group_theory.schreier: Yes mathlib4#4706 8350c34a64b9bc3fc64335df8006bffcadc7baa6
 group_theory.schur_zassenhaus: 'No'
 group_theory.semidirect_product: Yes mathlib4#1878 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 group_theory.solvable: Yes mathlib4#2221 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
@@ -2230,7 +2230,7 @@ measure_theory.decomposition.radon_nikodym: 'No'
 measure_theory.decomposition.signed_hahn: Yes mathlib4#4480 bc7d81beddb3d6c66f71449c5bc76c38cb77cf9e
 measure_theory.decomposition.unsigned_hahn: Yes mathlib4#3870 0f1becb755b3d008b242c622e248a70556ad19e6
 measure_theory.function.ae_eq_fun: Yes mathlib4#4286 f2ce6086713c78a7f880485f7917ea547a215982
-measure_theory.function.ae_eq_of_integral: No mathlib4#4711 915591b2bb3ea303648db07284a161a7f2a9e3d4
+measure_theory.function.ae_eq_of_integral: Yes mathlib4#4711 915591b2bb3ea303648db07284a161a7f2a9e3d4
 measure_theory.function.ae_measurable_order: Yes mathlib4#4073 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.function.ae_measurable_sequence: Yes mathlib4#3803 d003c55042c3cd08aefd1ae9a42ef89441cdaaf3
 measure_theory.function.conditional_expectation.basic: 'No'
@@ -2305,7 +2305,7 @@ measure_theory.measure.doubling: Yes mathlib4#4149 5f6e827d81dfbeb6151d7016586ce
 measure_theory.measure.finite_measure: 'No'
 measure_theory.measure.giry_monad: Yes mathlib4#4103 56f4cd1ef396e9fd389b5d8371ee9ad91d163625
 measure_theory.measure.haar.basic: Yes mathlib4#4517 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
-measure_theory.measure.haar.inner_product_space: No mathlib4#4708 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+measure_theory.measure.haar.inner_product_space: Yes mathlib4#4708 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.measure.haar.normed_space: Yes mathlib4#4704 b84aee748341da06a6d78491367e2c0e9f15e8a5
 measure_theory.measure.haar.of_basis: Yes mathlib4#4523 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.measure.haar.quotient: 'No'
