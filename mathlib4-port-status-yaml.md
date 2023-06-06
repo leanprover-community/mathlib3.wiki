@@ -13144,6 +13144,11 @@ linear_algebra.charpoly.to_matrix:
     commit: baab5d3091555838751562e6caad33c844bea15e
     repo: leanprover-community/mathlib
 linear_algebra.clifford_algebra.basic:
+  comment:
+    message: 'If porting is challenging, consider whether mathlib3#18179 will help.
+      If everything is easy, then the mathlib3 PR is probably not needed.
+
+      '
   ported: false
 linear_algebra.clifford_algebra.conjugation:
   ported: false
