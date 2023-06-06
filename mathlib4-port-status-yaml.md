@@ -3366,7 +3366,7 @@ analysis.box_integral.divergence_theorem:
   - color: 06e039
     name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/BoxIntegral/DivergenceTheorem.lean
-  mathlib4_pr: 4741
+  mathlib4_pr: 4742
   ported: false
   source:
     commit: e3fb84046afd187b710170887195d50bada934ee

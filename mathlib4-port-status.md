@@ -550,7 +550,7 @@ analysis.bounded_variation: 'No'
 analysis.box_integral.basic: Yes mathlib4#4695 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.box_integral.box.basic: Yes mathlib4#2625 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.box_integral.box.subbox_induction: Yes mathlib4#3440 f2ce6086713c78a7f880485f7917ea547a215982
-analysis.box_integral.divergence_theorem: No mathlib4#4741 e3fb84046afd187b710170887195d50bada934ee
+analysis.box_integral.divergence_theorem: No mathlib4#4742 e3fb84046afd187b710170887195d50bada934ee
 analysis.box_integral.integrability: No mathlib4#4742 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 analysis.box_integral.partition.additive: Yes mathlib4#4054 70fd9563a21e7b963887c9360bd29b2393e6225a
 analysis.box_integral.partition.basic: Yes mathlib4#3438 84dc0bd6619acaea625086d6f53cb35cdd554219
