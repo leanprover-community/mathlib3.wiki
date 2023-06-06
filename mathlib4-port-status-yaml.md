@@ -3340,12 +3340,12 @@ analysis.bounded_variation:
   ported: false
 analysis.box_integral.basic:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
   - color: bfd4f2
     name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/BoxIntegral/Basic.lean
   mathlib4_pr: 4695
   ported: false
