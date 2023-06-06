@@ -13741,8 +13741,6 @@ linear_algebra.tensor_algebra.basic:
     name: awaiting-author
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/LinearAlgebra/TensorAlgebra/Basic.lean
   mathlib4_pr: 3600
   ported: false
@@ -14690,10 +14688,10 @@ measure_theory.measure.vector_measure:
     repo: leanprover-community/mathlib
 measure_theory.measure.with_density_vector_measure:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Measure/WithDensityVectorMeasure.lean
   mathlib4_pr: 4715
   ported: false
