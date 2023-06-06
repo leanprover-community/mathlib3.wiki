@@ -803,7 +803,7 @@ analysis.special_functions.complex.log: Yes mathlib4#4060 f2ce6086713c78a7f88048
 analysis.special_functions.complex.log_deriv: Yes mathlib4#4671 6a5c85000ab93fe5dcfdf620676f614ba8e18c26
 analysis.special_functions.exp: Yes mathlib4#3988 ba5ff5ad5d120fb0ef094ad2994967e9bfaf5112
 analysis.special_functions.exp_deriv: Yes mathlib4#4651 6a5c85000ab93fe5dcfdf620676f614ba8e18c26
-analysis.special_functions.exponential: No mathlib4#4713 e1a18cad9cd462973d760af7de36b05776b8811c
+analysis.special_functions.exponential: 'No'
 analysis.special_functions.gamma.basic: 'No'
 analysis.special_functions.gamma.beta: 'No'
 analysis.special_functions.gamma.bohr_mollerup: 'No'
@@ -1884,7 +1884,7 @@ field_theory.ratfunc: Yes mathlib4#4293 67237461d7cbf410706a6a06f4d40cbb594c32dc
 field_theory.separable: Yes mathlib4#4272 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 field_theory.separable_degree: Yes mathlib4#4287 d11893b411025250c8e61ff2f12ccbd7ee35ab15
 field_theory.splitting_field.construction: 'No'
-field_theory.splitting_field.is_splitting_field: 'No'
+field_theory.splitting_field.is_splitting_field: No mathlib4#4714 df76f43357840485b9d04ed5dee5ab115d420e87
 field_theory.subfield: Yes mathlib4#2395 28aa996fc6fb4317f0083c4e6daf79878d81be33
 field_theory.tower: Yes mathlib4#3716 c7bce2818663f456335892ddbdd1809f111a5b72
 geometry.euclidean.angle.oriented.affine: 'No'

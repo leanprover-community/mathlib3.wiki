@@ -4943,17 +4943,7 @@ analysis.special_functions.exp_deriv:
     commit: 6a5c85000ab93fe5dcfdf620676f614ba8e18c26
     repo: leanprover-community/mathlib
 analysis.special_functions.exponential:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Exponential.lean
-  mathlib4_pr: 4713
   ported: false
-  source:
-    commit: e1a18cad9cd462973d760af7de36b05776b8811c
-    repo: leanprover-community/mathlib
 analysis.special_functions.gamma.basic:
   ported: false
 analysis.special_functions.gamma.beta:
@@ -12054,7 +12044,19 @@ field_theory.separable_degree:
 field_theory.splitting_field.construction:
   ported: false
 field_theory.splitting_field.is_splitting_field:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/FieldTheory/SplittingField/IsSplittingField.lean
+  mathlib4_pr: 4714
   ported: false
+  source:
+    commit: df76f43357840485b9d04ed5dee5ab115d420e87
+    repo: leanprover-community/mathlib
 field_theory.subfield:
   mathlib4_file: Mathlib/FieldTheory/Subfield.lean
   mathlib4_pr: 2395
