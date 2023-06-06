@@ -653,7 +653,7 @@ analysis.convex.function: Yes mathlib4#3152 92ca63f0fb391a9ca5f22d2409a6080e786d
 analysis.convex.gauge: Yes mathlib4#3942 373b03b5b9d0486534edbe94747f23cb3712f93d
 analysis.convex.hull: Yes mathlib4#3147 a50170a88a47570ed186b809ca754110590f9476
 analysis.convex.independent: Yes mathlib4#3641 fefd8a38be7811574cd2ec2f77d3a393a407f112
-analysis.convex.integral: No mathlib4#4718 f2ce6086713c78a7f880485f7917ea547a215982
+analysis.convex.integral: 'No'
 analysis.convex.intrinsic: 'No'
 analysis.convex.jensen: Yes mathlib4#3622 bfad3f455b388fbcc14c49d0cac884f774f14d20
 analysis.convex.join: Yes mathlib4#3633 951bf1d9e98a2042979ced62c0620bcfb3587cf8
@@ -821,7 +821,7 @@ analysis.special_functions.polynomials: Yes mathlib4#3478 f2ce6086713c78a7f88048
 analysis.special_functions.pow.asymptotics: Yes mathlib4#4174 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 analysis.special_functions.pow.complex: Yes mathlib4#4070 4fa54b337f7d52805480306db1b1439c741848c8
 analysis.special_functions.pow.continuity: Yes mathlib4#4336 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
-analysis.special_functions.pow.deriv: No mathlib4#4689 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+analysis.special_functions.pow.deriv: 'No'
 analysis.special_functions.pow.nnreal: Yes mathlib4#4161 4fa54b337f7d52805480306db1b1439c741848c8
 analysis.special_functions.pow.real: Yes mathlib4#4085 4fa54b337f7d52805480306db1b1439c741848c8
 analysis.special_functions.sqrt: Yes mathlib4#4529 f2ce6086713c78a7f880485f7917ea547a215982
@@ -2150,7 +2150,7 @@ linear_algebra.projective_space.basic: Yes mathlib4#3692 c4658a649d216f57e996217
 linear_algebra.projective_space.independence: Yes mathlib4#3728 1e82f5ec4645f6a92bb9e02fce51e44e3bc3e1fe
 linear_algebra.projective_space.subspace: Yes mathlib4#3832 70fd9563a21e7b963887c9360bd29b2393e6225a
 linear_algebra.quadratic_form.basic: Yes mathlib4#4432 11b92770e4d49ff3982504c4dab918ac0887fe33
-linear_algebra.quadratic_form.complex: No mathlib4#4733 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
+linear_algebra.quadratic_form.complex: 'No'
 linear_algebra.quadratic_form.isometry: Yes mathlib4#4703 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
 linear_algebra.quadratic_form.prod: No mathlib4#4735 9b2755b951bc323c962bd072cd447b375cf58101
 linear_algebra.quadratic_form.real: 'No'
