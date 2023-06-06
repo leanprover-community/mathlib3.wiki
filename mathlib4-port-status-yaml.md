@@ -3361,10 +3361,10 @@ analysis.box_integral.box.subbox_induction:
     repo: leanprover-community/mathlib
 analysis.box_integral.divergence_theorem:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/BoxIntegral/DivergenceTheorem.lean
   mathlib4_pr: 4741
   ported: false
@@ -3373,10 +3373,10 @@ analysis.box_integral.divergence_theorem:
     repo: leanprover-community/mathlib
 analysis.box_integral.integrability:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/BoxIntegral/Integrability.lean
   mathlib4_pr: 4742
   ported: false
@@ -3437,7 +3437,12 @@ analysis.calculus.affine_map:
 analysis.calculus.bump_function_findim:
   ported: false
 analysis.calculus.bump_function_inner:
+  mathlib4_file: Mathlib/Analysis/Calculus/BumpFunctionInner.lean
+  mathlib4_pr: 4745
   ported: false
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 analysis.calculus.conformal.inner_product:
   mathlib4_file: Mathlib/Analysis/Calculus/Conformal/InnerProduct.lean
   mathlib4_pr: 4389
@@ -3749,6 +3754,11 @@ analysis.calculus.mean_value:
 analysis.calculus.monotone:
   ported: false
 analysis.calculus.parametric_integral:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Calculus/ParametricIntegral.lean
   mathlib4_pr: 4743
   ported: false
@@ -5107,8 +5117,8 @@ analysis.special_functions.trigonometric.chebyshev:
     repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.complex:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Complex.lean
