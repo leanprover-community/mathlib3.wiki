@@ -16765,8 +16765,8 @@ ring_theory.localization.at_prime:
     repo: leanprover-community/mathlib
 ring_theory.localization.away.adjoin_root:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Localization/Away/AdjoinRoot.lean
