@@ -13683,17 +13683,7 @@ linear_algebra.quadratic_form.isometry:
     commit: 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
     repo: leanprover-community/mathlib
 linear_algebra.quadratic_form.prod:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/LinearAlgebra/QuadraticForm/Prod.lean
-  mathlib4_pr: 4735
   ported: false
-  source:
-    commit: 9b2755b951bc323c962bd072cd447b375cf58101
-    repo: leanprover-community/mathlib
 linear_algebra.quadratic_form.real:
   ported: false
 linear_algebra.quotient:
@@ -14112,17 +14102,7 @@ measure_theory.constructions.prod.basic:
     commit: 3b88f4005dc2e28d42f974cc1ce838f0dafb39b8
     repo: leanprover-community/mathlib
 measure_theory.constructions.prod.integral:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/MeasureTheory/Constructions/Prod/Integral.lean
-  mathlib4_pr: 4727
   ported: false
-  source:
-    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
-    repo: leanprover-community/mathlib
 measure_theory.covering.besicovitch:
   ported: false
 measure_theory.covering.besicovitch_vector_space:

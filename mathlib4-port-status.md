@@ -2152,7 +2152,7 @@ linear_algebra.projective_space.subspace: Yes mathlib4#3832 70fd9563a21e7b963887
 linear_algebra.quadratic_form.basic: Yes mathlib4#4432 11b92770e4d49ff3982504c4dab918ac0887fe33
 linear_algebra.quadratic_form.complex: Yes mathlib4#4733 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 linear_algebra.quadratic_form.isometry: Yes mathlib4#4703 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
-linear_algebra.quadratic_form.prod: No mathlib4#4735 9b2755b951bc323c962bd072cd447b375cf58101
+linear_algebra.quadratic_form.prod: 'No'
 linear_algebra.quadratic_form.real: 'No'
 linear_algebra.quotient: Yes mathlib4#2286 48085f140e684306f9e7da907cd5932056d1aded
 linear_algebra.quotient_pi: Yes mathlib4#2378 398f60f60b43ef42154bd2bdadf5133daf1577a4
@@ -2215,7 +2215,7 @@ measure_theory.constructions.borel_space.metrizable: Yes mathlib4#4222 bf6a01357
 measure_theory.constructions.pi: Yes mathlib4#4501 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.constructions.polish: Yes mathlib4#4064 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.constructions.prod.basic: Yes mathlib4#4433 3b88f4005dc2e28d42f974cc1ce838f0dafb39b8
-measure_theory.constructions.prod.integral: No mathlib4#4727 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+measure_theory.constructions.prod.integral: 'No'
 measure_theory.covering.besicovitch: 'No'
 measure_theory.covering.besicovitch_vector_space: 'No'
 measure_theory.covering.density_theorem: 'No'
