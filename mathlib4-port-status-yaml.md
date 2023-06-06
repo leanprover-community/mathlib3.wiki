@@ -5445,8 +5445,6 @@ category_theory.bicategory.coherence_tactic:
     name: mathlib-port
   - color: 33DBEC
     name: meta
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Tactic/CategoryTheory/BicategoryCoherence.lean
   mathlib4_pr: 4610
   ported: false
@@ -12069,7 +12067,12 @@ field_theory.separable_degree:
 field_theory.splitting_field.construction:
   ported: false
 field_theory.splitting_field.is_splitting_field:
-  ported: false
+  mathlib4_file: Mathlib/FieldTheory/SplittingField/IsSplittingField.lean
+  mathlib4_pr: 4714
+  ported: true
+  source:
+    commit: df76f43357840485b9d04ed5dee5ab115d420e87
+    repo: leanprover-community/mathlib
 field_theory.subfield:
   mathlib4_file: Mathlib/FieldTheory/Subfield.lean
   mathlib4_pr: 2395
@@ -12713,8 +12716,8 @@ group_theory.specific_groups.dihedral:
     repo: leanprover-community/mathlib
 group_theory.specific_groups.quaternion:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/GroupTheory/SpecificGroups/Quaternion.lean
@@ -14691,8 +14694,6 @@ measure_theory.measure.with_density_vector_measure:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Measure/WithDensityVectorMeasure.lean
   mathlib4_pr: 4715
   ported: false
