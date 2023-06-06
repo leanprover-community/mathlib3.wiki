@@ -13703,8 +13703,6 @@ linear_algebra.quadratic_form.prod:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/LinearAlgebra/QuadraticForm/Prod.lean
   mathlib4_pr: 4735
   ported: false
@@ -14130,10 +14128,10 @@ measure_theory.constructions.prod.basic:
     repo: leanprover-community/mathlib
 measure_theory.constructions.prod.integral:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Constructions/Prod/Integral.lean
   mathlib4_pr: 4727
   ported: false
@@ -16805,14 +16803,9 @@ ring_theory.localization.at_prime:
     commit: b86c528d08a52a1fdb50d999232408e1c7e85d7d
     repo: leanprover-community/mathlib
 ring_theory.localization.away.adjoin_root:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Localization/Away/AdjoinRoot.lean
   mathlib4_pr: 4725
-  ported: false
+  ported: true
   source:
     commit: a7c017d750512a352b623b1824d75da5998457d0
     repo: leanprover-community/mathlib
