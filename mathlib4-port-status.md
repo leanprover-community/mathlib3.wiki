@@ -550,7 +550,7 @@ analysis.bounded_variation: 'No'
 analysis.box_integral.basic: Yes mathlib4#4695 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.box_integral.box.basic: Yes mathlib4#2625 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.box_integral.box.subbox_induction: Yes mathlib4#3440 f2ce6086713c78a7f880485f7917ea547a215982
-analysis.box_integral.divergence_theorem: No mathlib4#4742 e3fb84046afd187b710170887195d50bada934ee
+analysis.box_integral.divergence_theorem: Yes mathlib4#4741 e3fb84046afd187b710170887195d50bada934ee
 analysis.box_integral.integrability: No mathlib4#4742 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 analysis.box_integral.partition.additive: Yes mathlib4#4054 70fd9563a21e7b963887c9360bd29b2393e6225a
 analysis.box_integral.partition.basic: Yes mathlib4#3438 84dc0bd6619acaea625086d6f53cb35cdd554219
@@ -2302,7 +2302,7 @@ measure_theory.measure.ae_measurable: Yes mathlib4#3819 3310acfa9787aa171db6d4cb
 measure_theory.measure.complex: Yes mathlib4#4471 17b3357baa47f48697ca9c243e300eb8cdd16a15
 measure_theory.measure.content: Yes mathlib4#4198 d39590fc8728fbf6743249802486f8c91ffe07bc
 measure_theory.measure.doubling: Yes mathlib4#4149 5f6e827d81dfbeb6151d7016586ceeb0099b9655
-measure_theory.measure.finite_measure: 'No'
+measure_theory.measure.finite_measure: No mathlib4#4747 f2ce6086713c78a7f880485f7917ea547a215982
 measure_theory.measure.giry_monad: Yes mathlib4#4103 56f4cd1ef396e9fd389b5d8371ee9ad91d163625
 measure_theory.measure.haar.basic: Yes mathlib4#4517 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.measure.haar.inner_product_space: Yes mathlib4#4708 fd5edc43dc4f10b85abfe544b88f82cf13c5f844

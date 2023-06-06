@@ -3360,14 +3360,9 @@ analysis.box_integral.box.subbox_induction:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.box_integral.divergence_theorem:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/BoxIntegral/DivergenceTheorem.lean
-  mathlib4_pr: 4742
-  ported: false
+  mathlib4_pr: 4741
+  ported: true
   source:
     commit: e3fb84046afd187b710170887195d50bada934ee
     repo: leanprover-community/mathlib
@@ -14633,7 +14628,17 @@ measure_theory.measure.doubling:
     commit: 5f6e827d81dfbeb6151d7016586ceeb0099b9655
     repo: leanprover-community/mathlib
 measure_theory.measure.finite_measure:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/MeasureTheory/Measure/FiniteMeasure.lean
+  mathlib4_pr: 4747
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 measure_theory.measure.giry_monad:
   mathlib4_file: Mathlib/MeasureTheory/Measure/GiryMonad.lean
   mathlib4_pr: 4103
