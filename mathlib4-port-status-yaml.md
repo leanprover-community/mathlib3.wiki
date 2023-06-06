@@ -3890,8 +3890,8 @@ analysis.convex.between:
   mathlib4_pr: 3790
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4667
@@ -14154,7 +14154,17 @@ measure_theory.function.ae_eq_fun:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 measure_theory.function.ae_eq_of_integral:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/MeasureTheory/Function/AeEqOfIntegral.lean
+  mathlib4_pr: 4711
   ported: false
+  source:
+    commit: 915591b2bb3ea303648db07284a161a7f2a9e3d4
+    repo: leanprover-community/mathlib
 measure_theory.function.ae_measurable_order:
   mathlib4_file: Mathlib/MeasureTheory/Function/AEMeasurableOrder.lean
   mathlib4_pr: 4073
