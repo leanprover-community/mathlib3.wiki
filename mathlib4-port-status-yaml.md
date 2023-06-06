@@ -1500,7 +1500,12 @@ algebra.homology.image_to_kernel:
     commit: 618ea3d5c99240cd7000d8376924906a148bf9ff
     repo: leanprover-community/mathlib
 algebra.homology.local_cohomology:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Homology/LocalCohomology.lean
+  mathlib4_pr: 4749
+  ported: true
+  source:
+    commit: 5a684ce82399d820475609907c6ef8dba5b1b97c
+    repo: leanprover-community/mathlib
 algebra.homology.opposite:
   mathlib4_file: Mathlib/Algebra/Homology/Opposite.lean
   mathlib4_pr: 3998
@@ -5125,12 +5130,10 @@ analysis.special_functions.trigonometric.complex:
     repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.complex_deriv:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/ComplexDeriv.lean
   mathlib4_pr: 4753
   ported: false
@@ -12729,10 +12732,10 @@ group_theory.schreier:
     repo: leanprover-community/mathlib
 group_theory.schur_zassenhaus:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/GroupTheory/SchurZassenhaus.lean
   mathlib4_pr: 4752
   ported: false
@@ -14660,8 +14663,8 @@ measure_theory.measure.doubling:
     repo: leanprover-community/mathlib
 measure_theory.measure.finite_measure:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Measure/FiniteMeasure.lean
