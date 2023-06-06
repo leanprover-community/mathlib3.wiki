@@ -3339,19 +3339,7 @@ analysis.asymptotics.theta:
 analysis.bounded_variation:
   ported: false
 analysis.box_integral.basic:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Analysis/BoxIntegral/Basic.lean
-  mathlib4_pr: 4695
   ported: false
-  source:
-    commit: f2ce6086713c78a7f880485f7917ea547a215982
-    repo: leanprover-community/mathlib
 analysis.box_integral.box.basic:
   mathlib4_file: Mathlib/Analysis/BoxIntegral/Box/Basic.lean
   mathlib4_pr: 2625
