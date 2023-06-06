@@ -803,7 +803,7 @@ analysis.special_functions.complex.log: Yes mathlib4#4060 f2ce6086713c78a7f88048
 analysis.special_functions.complex.log_deriv: Yes mathlib4#4671 6a5c85000ab93fe5dcfdf620676f614ba8e18c26
 analysis.special_functions.exp: Yes mathlib4#3988 ba5ff5ad5d120fb0ef094ad2994967e9bfaf5112
 analysis.special_functions.exp_deriv: Yes mathlib4#4651 6a5c85000ab93fe5dcfdf620676f614ba8e18c26
-analysis.special_functions.exponential: 'No'
+analysis.special_functions.exponential: Yes mathlib4#4713 e1a18cad9cd462973d760af7de36b05776b8811c
 analysis.special_functions.gamma.basic: 'No'
 analysis.special_functions.gamma.beta: 'No'
 analysis.special_functions.gamma.bohr_mollerup: 'No'
@@ -838,7 +838,7 @@ analysis.special_functions.trigonometric.deriv: Yes mathlib4#4653 2c1d8ca2812b64
 analysis.special_functions.trigonometric.euler_sine_prod: 'No'
 analysis.special_functions.trigonometric.inverse: Yes mathlib4#4037 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.special_functions.trigonometric.inverse_deriv: Yes mathlib4#4676 f2ce6086713c78a7f880485f7917ea547a215982
-analysis.special_functions.trigonometric.series: 'No'
+analysis.special_functions.trigonometric.series: No mathlib4#4717 ccf84e0d918668460a34aa19d02fe2e0e2286da0
 analysis.specific_limits.basic: Yes mathlib4#3242 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
 analysis.specific_limits.floor_pow: Yes mathlib4#4396 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 analysis.specific_limits.normed: Yes mathlib4#3419 f2ce6086713c78a7f880485f7917ea547a215982
@@ -1214,7 +1214,7 @@ combinatorics.colex: Yes mathlib4#1926 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 combinatorics.composition: Yes mathlib4#2043 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 combinatorics.configuration: Yes mathlib4#4025 d2d8742b0c21426362a9dacebc6005db895ca963
 combinatorics.derangements.basic: Yes mathlib4#2530 9407b03373c8cd201df99d6bc5514fc2db44054f
-combinatorics.derangements.exponential: 'No'
+combinatorics.derangements.exponential: No mathlib4#4716 f2ce6086713c78a7f880485f7917ea547a215982
 combinatorics.derangements.finite: Yes mathlib4#3102 c3019c79074b0619edb4b27553a91b2e82242395
 combinatorics.double_counting: Yes mathlib4#1715 1126441d6bccf98c81214a0780c73d499f6721fe
 combinatorics.hales_jewett: Yes mathlib4#1704 1126441d6bccf98c81214a0780c73d499f6721fe
@@ -2328,7 +2328,7 @@ measure_theory.measure.regular: Yes mathlib4#4101 bf6a01357ff5684b1ebcd0f1a13be3
 measure_theory.measure.stieltjes: Yes mathlib4#4067 20d5763051978e9bc6428578ed070445df6a18b3
 measure_theory.measure.sub: Yes mathlib4#3866 562bbf524c595c153470e53d36c57b6f891cc480
 measure_theory.measure.vector_measure: Yes mathlib4#4016 70a4f2197832bceab57d7f41379b2592d1110570
-measure_theory.measure.with_density_vector_measure: 'No'
+measure_theory.measure.with_density_vector_measure: No mathlib4#4715 d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
 measure_theory.pi_system: Yes mathlib4#2160 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 measure_theory.tactic: Yes mathlib4#3816 f0c8bf9245297a541f468be517f1bde6195105e9
 model_theory.basic: Yes mathlib4#2296 369525b73f229ccd76a6ec0e0e0bf2be57599768
