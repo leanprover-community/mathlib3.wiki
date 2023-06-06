@@ -827,13 +827,13 @@ analysis.special_functions.pow.real: Yes mathlib4#4085 4fa54b337f7d52805480306db
 analysis.special_functions.sqrt: Yes mathlib4#4529 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.special_functions.stirling: 'No'
 analysis.special_functions.trigonometric.angle: Yes mathlib4#4040 213b0cff7bc5ab6696ee07cceec80829ce42efec
-analysis.special_functions.trigonometric.arctan: No mathlib4#4750 f2ce6086713c78a7f880485f7917ea547a215982
+analysis.special_functions.trigonometric.arctan: No mathlib4#4754 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.special_functions.trigonometric.arctan_deriv: 'No'
 analysis.special_functions.trigonometric.basic: Yes mathlib4#4015 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.special_functions.trigonometric.bounds: 'No'
 analysis.special_functions.trigonometric.chebyshev: Yes mathlib4#3764 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.special_functions.trigonometric.complex: Yes mathlib4#4744 8f9fea08977f7e450770933ee6abb20733b47c92
-analysis.special_functions.trigonometric.complex_deriv: 'No'
+analysis.special_functions.trigonometric.complex_deriv: No mathlib4#4753 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.special_functions.trigonometric.deriv: Yes mathlib4#4653 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.special_functions.trigonometric.euler_sine_prod: 'No'
 analysis.special_functions.trigonometric.inverse: Yes mathlib4#4037 f2ce6086713c78a7f880485f7917ea547a215982
@@ -2255,7 +2255,7 @@ measure_theory.function.lp_space: Yes mathlib4#4341 c4015acc0a223449d44061e27dda
 measure_theory.function.simple_func: Yes mathlib4#4043 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.function.simple_func_dense: Yes mathlib4#4099 7317149f12f55affbc900fc873d0d422485122b9
 measure_theory.function.simple_func_dense_lp: Yes mathlib4#4521 5a2df4cd59cb31e97a516d4603a14bed5c2f9425
-measure_theory.function.special_functions.arctan: 'No'
+measure_theory.function.special_functions.arctan: No mathlib4#4754 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.function.special_functions.basic: Yes mathlib4#4175 83a66c8775fa14ee5180c85cab98e970956401ad
 measure_theory.function.special_functions.inner: Yes mathlib4#4377 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.function.special_functions.is_R_or_C: Yes mathlib4#4194 83a66c8775fa14ee5180c85cab98e970956401ad

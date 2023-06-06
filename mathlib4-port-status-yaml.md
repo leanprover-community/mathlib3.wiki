@@ -5094,6 +5094,8 @@ analysis.special_functions.trigonometric.angle:
     repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.arctan:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -5101,7 +5103,7 @@ analysis.special_functions.trigonometric.arctan:
   - color: E96E5B
     name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Arctan.lean
-  mathlib4_pr: 4750
+  mathlib4_pr: 4754
   ported: false
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
@@ -5132,7 +5134,19 @@ analysis.special_functions.trigonometric.complex:
     commit: 8f9fea08977f7e450770933ee6abb20733b47c92
     repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.complex_deriv:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/ComplexDeriv.lean
+  mathlib4_pr: 4753
   ported: false
+  source:
+    commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
+    repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.deriv:
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Deriv.lean
   mathlib4_pr: 4653
@@ -14359,7 +14373,21 @@ measure_theory.function.simple_func_dense_lp:
     commit: 5a2df4cd59cb31e97a516d4603a14bed5c2f9425
     repo: leanprover-community/mathlib
 measure_theory.function.special_functions.arctan:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/MeasureTheory/Function/SpecialFunctions/Arctan.lean
+  mathlib4_pr: 4754
   ported: false
+  source:
+    commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+    repo: leanprover-community/mathlib
 measure_theory.function.special_functions.basic:
   mathlib4_file: Mathlib/MeasureTheory/Function/SpecialFunctions/Basic.lean
   mathlib4_pr: 4175
