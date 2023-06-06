@@ -16756,7 +16756,17 @@ ring_theory.localization.at_prime:
     commit: b86c528d08a52a1fdb50d999232408e1c7e85d7d
     repo: leanprover-community/mathlib
 ring_theory.localization.away.adjoin_root:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Localization/Away/AdjoinRoot.lean
+  mathlib4_pr: 4725
   ported: false
+  source:
+    commit: a7c017d750512a352b623b1824d75da5998457d0
+    repo: leanprover-community/mathlib
 ring_theory.localization.away.basic:
   mathlib4_file: Mathlib/RingTheory/Localization/Away/Basic.lean
   mathlib4_pr: 4139
