@@ -3888,16 +3888,9 @@ analysis.convex.basic:
 analysis.convex.between:
   mathlib4_file: Mathlib/Analysis/Convex/Between.lean
   mathlib4_pr: 3790
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4667
   ported: true
   source:
-    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    commit: 571e13cacbed7bf042fd3058ce27157101433842
     repo: leanprover-community/mathlib
 analysis.convex.body:
   mathlib4_file: Mathlib/Analysis/Convex/Body.lean
@@ -16226,8 +16219,8 @@ probability.variance:
   ported: false
 representation_theory.Action:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RepresentationTheory/Action.lean

@@ -637,7 +637,7 @@ analysis.complex.upper_half_plane.metric: 'No'
 analysis.complex.upper_half_plane.topology: 'No'
 analysis.constant_speed: 'No'
 analysis.convex.basic: Yes mathlib4#3061 9003f28797c0664a49e4179487267c494477d853
-analysis.convex.between: Yes mathlib4#3790 f0c8bf9245297a541f468be517f1bde6195105e9
+analysis.convex.between: Yes mathlib4#3790 571e13cacbed7bf042fd3058ce27157101433842
 analysis.convex.body: Yes mathlib4#3431 858a10cf68fd6c06872950fc58c4dcc68d465591
 analysis.convex.caratheodory: Yes mathlib4#3639 e6fab1dc073396d45da082c644642c4f8bff2264
 analysis.convex.combination: Yes mathlib4#3598 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
