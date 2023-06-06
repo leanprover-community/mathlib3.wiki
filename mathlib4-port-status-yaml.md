@@ -1499,10 +1499,10 @@ algebra.homology.image_to_kernel:
     repo: leanprover-community/mathlib
 algebra.homology.local_cohomology:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/Homology/LocalCohomology.lean
   mathlib4_pr: 4749
   ported: false
