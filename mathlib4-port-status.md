@@ -772,7 +772,7 @@ analysis.normed_space.multilinear: Yes mathlib4#4057 284fdd2962e67d2932fa3a79ce1
 analysis.normed_space.operator_norm: Yes mathlib4#3903 f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
 analysis.normed_space.pi_Lp: Yes mathlib4#4345 9d013ad8430ddddd350cff5c3db830278ded3c79
 analysis.normed_space.pointwise: Yes mathlib4#3479 bc91ed7093bf098d253401e69df601fc33dde156
-analysis.normed_space.quaternion_exponential: 'No'
+analysis.normed_space.quaternion_exponential: No mathlib4#4756 f0c8bf9245297a541f468be517f1bde6195105e9
 analysis.normed_space.ray: Yes mathlib4#3392 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 analysis.normed_space.riesz_lemma: Yes mathlib4#3397 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.normed_space.spectrum: 'No'

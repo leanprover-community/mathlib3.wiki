@@ -4805,7 +4805,17 @@ analysis.normed_space.pointwise:
     commit: bc91ed7093bf098d253401e69df601fc33dde156
     repo: leanprover-community/mathlib
 analysis.normed_space.quaternion_exponential:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/NormedSpace/QuaternionExponential.lean
+  mathlib4_pr: 4756
   ported: false
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 analysis.normed_space.ray:
   mathlib4_file: Mathlib/Analysis/NormedSpace/Ray.lean
   mathlib4_pr: 3392
@@ -5095,8 +5105,6 @@ analysis.special_functions.trigonometric.arctan:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Arctan.lean
   mathlib4_pr: 4754
   ported: false
@@ -14373,8 +14381,6 @@ measure_theory.function.special_functions.arctan:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/SpecialFunctions/Arctan.lean
   mathlib4_pr: 4754
   ported: false
