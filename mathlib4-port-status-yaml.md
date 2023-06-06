@@ -5098,16 +5098,9 @@ analysis.special_functions.trigonometric.angle:
     commit: 213b0cff7bc5ab6696ee07cceec80829ce42efec
     repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.arctan:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Arctan.lean
-  mathlib4_pr: 4754
-  ported: false
+  mathlib4_pr: 4750
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
@@ -14380,8 +14373,6 @@ measure_theory.function.simple_func_dense_lp:
     repo: leanprover-community/mathlib
 measure_theory.function.special_functions.arctan:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -18477,12 +18468,10 @@ topology.continuous_function.weierstrass:
     repo: leanprover-community/mathlib
 topology.continuous_function.zero_at_infty:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Topology/ContinuousFunction/ZeroAtInfty.lean
   mathlib4_pr: 4255
   ported: false
