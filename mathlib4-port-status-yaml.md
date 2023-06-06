@@ -13738,10 +13738,10 @@ linear_algebra.quadratic_form.prod:
     repo: leanprover-community/mathlib
 linear_algebra.quadratic_form.real:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/QuadraticForm/Real.lean
   mathlib4_pr: 4758
   ported: false
