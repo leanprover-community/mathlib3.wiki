@@ -13675,10 +13675,8 @@ linear_algebra.quadratic_form.complex:
   ported: false
 linear_algebra.quadratic_form.isometry:
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/QuadraticForm/Isometry.lean
