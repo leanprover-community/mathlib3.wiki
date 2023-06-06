@@ -607,7 +607,7 @@ analysis.calculus.lhopital: Yes mathlib4#4556 3bce8d800a6f2b8f63fe1e588fd76a9ff4
 analysis.calculus.local_extr: Yes mathlib4#4247 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.mean_value: Yes mathlib4#4249 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.monotone: 'No'
-analysis.calculus.parametric_integral: 'No'
+analysis.calculus.parametric_integral: Yes mathlib4#4743 8f9fea08977f7e450770933ee6abb20733b47c92
 analysis.calculus.parametric_interval_integral: 'No'
 analysis.calculus.series: Yes mathlib4#4657 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.calculus.tangent_cone: Yes mathlib4#3636 f2ce6086713c78a7f880485f7917ea547a215982
@@ -832,7 +832,7 @@ analysis.special_functions.trigonometric.arctan_deriv: 'No'
 analysis.special_functions.trigonometric.basic: Yes mathlib4#4015 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.special_functions.trigonometric.bounds: 'No'
 analysis.special_functions.trigonometric.chebyshev: Yes mathlib4#3764 2c1d8ca2812b64f88992a5294ea3dba144755cd1
-analysis.special_functions.trigonometric.complex: 'No'
+analysis.special_functions.trigonometric.complex: Yes mathlib4#4744 8f9fea08977f7e450770933ee6abb20733b47c92
 analysis.special_functions.trigonometric.complex_deriv: 'No'
 analysis.special_functions.trigonometric.deriv: Yes mathlib4#4653 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.special_functions.trigonometric.euler_sine_prod: 'No'

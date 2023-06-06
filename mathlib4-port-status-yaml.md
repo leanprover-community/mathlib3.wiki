@@ -3759,7 +3759,12 @@ analysis.calculus.mean_value:
 analysis.calculus.monotone:
   ported: false
 analysis.calculus.parametric_integral:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/ParametricIntegral.lean
+  mathlib4_pr: 4743
+  ported: true
+  source:
+    commit: 8f9fea08977f7e450770933ee6abb20733b47c92
+    repo: leanprover-community/mathlib
 analysis.calculus.parametric_interval_integral:
   ported: false
 analysis.calculus.series:
@@ -5092,8 +5097,6 @@ analysis.special_functions.trigonometric.angle:
     repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.arctan:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -5125,7 +5128,12 @@ analysis.special_functions.trigonometric.chebyshev:
     commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
     repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.complex:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Complex.lean
+  mathlib4_pr: 4744
+  ported: true
+  source:
+    commit: 8f9fea08977f7e450770933ee6abb20733b47c92
+    repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.complex_deriv:
   ported: false
 analysis.special_functions.trigonometric.deriv:
