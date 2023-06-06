@@ -13737,14 +13737,9 @@ linear_algebra.quadratic_form.prod:
     commit: 9b2755b951bc323c962bd072cd447b375cf58101
     repo: leanprover-community/mathlib
 linear_algebra.quadratic_form.real:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/QuadraticForm/Real.lean
   mathlib4_pr: 4758
-  ported: false
+  ported: true
   source:
     commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
     repo: leanprover-community/mathlib
