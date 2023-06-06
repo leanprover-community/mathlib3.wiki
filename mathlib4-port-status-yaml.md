@@ -4806,8 +4806,8 @@ analysis.normed_space.pointwise:
     repo: leanprover-community/mathlib
 analysis.normed_space.quaternion_exponential:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/NormedSpace/QuaternionExponential.lean
@@ -5137,14 +5137,9 @@ analysis.special_functions.trigonometric.complex:
     commit: 8f9fea08977f7e450770933ee6abb20733b47c92
     repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.complex_deriv:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/ComplexDeriv.lean
   mathlib4_pr: 4753
-  ported: false
+  ported: true
   source:
     commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
     repo: leanprover-community/mathlib
