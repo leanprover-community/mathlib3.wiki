@@ -14105,7 +14105,17 @@ measure_theory.constructions.prod.basic:
     commit: 3b88f4005dc2e28d42f974cc1ce838f0dafb39b8
     repo: leanprover-community/mathlib
 measure_theory.constructions.prod.integral:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/MeasureTheory/Constructions/Prod/Integral.lean
+  mathlib4_pr: 4727
   ported: false
+  source:
+    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    repo: leanprover-community/mathlib
 measure_theory.covering.besicovitch:
   ported: false
 measure_theory.covering.besicovitch_vector_space:
