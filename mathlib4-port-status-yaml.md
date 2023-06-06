@@ -3998,10 +3998,12 @@ analysis.convex.independent:
     repo: leanprover-community/mathlib
 analysis.convex.integral:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/Convex/Integral.lean
   mathlib4_pr: 4718
   ported: false
@@ -14688,8 +14690,8 @@ measure_theory.measure.vector_measure:
     repo: leanprover-community/mathlib
 measure_theory.measure.with_density_vector_measure:
   mathlib4_file: Mathlib/MeasureTheory/Measure/WithDensityVectorMeasure.lean
-  mathlib4_pr: 4720
-  ported: false
+  mathlib4_pr: 4715
+  ported: true
   source:
     commit: d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
     repo: leanprover-community/mathlib
@@ -17255,6 +17257,11 @@ ring_theory.valuation.quotient:
 ring_theory.valuation.ramification_group:
   ported: false
 ring_theory.valuation.valuation_ring:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Valuation/ValuationRing.lean
   mathlib4_pr: 4720
   ported: false
