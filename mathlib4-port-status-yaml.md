@@ -5585,8 +5585,6 @@ category_theory.closed.functor_category:
     name: delegated
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/CategoryTheory/Closed/FunctorCategory.lean
   mathlib4_pr: 4686
   ported: false
@@ -7492,16 +7490,9 @@ category_theory.whiskering:
     commit: d012cd09a9b256d870751284dd6a29882b0be105
     repo: leanprover-community/mathlib
 category_theory.with_terminal:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/WithTerminal.lean
   mathlib4_pr: 2630
-  ported: false
+  ported: true
   source:
     commit: 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
     repo: leanprover-community/mathlib
@@ -14145,11 +14136,13 @@ measure_theory.function.ae_eq_fun:
     repo: leanprover-community/mathlib
 measure_theory.function.ae_eq_of_integral:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  mathlib4_file: Mathlib/MeasureTheory/Function/AeEqOfIntegral.lean
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/MeasureTheory/Function/AEEqOfIntegral.lean
   mathlib4_pr: 4711
   ported: false
   source:

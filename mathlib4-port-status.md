@@ -1201,7 +1201,7 @@ category_theory.triangulated.rotate: Yes mathlib4#3047 94d4e70e97c36c896cb70fb42
 category_theory.triangulated.triangulated: Yes mathlib4#3072 19786714ebe478f40b503acb4705fb058ba47303
 category_theory.types: Yes mathlib4#2294 48085f140e684306f9e7da907cd5932056d1aded
 category_theory.whiskering: Yes mathlib4#1071 d012cd09a9b256d870751284dd6a29882b0be105
-category_theory.with_terminal: No mathlib4#2630 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
+category_theory.with_terminal: Yes mathlib4#2630 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
 category_theory.yoneda: Yes mathlib4#2299 369525b73f229ccd76a6ec0e0e0bf2be57599768
 combinatorics.additive.behrend: 'No'
 combinatorics.additive.e_transform: Yes mathlib4#3229 207c92594599a06e7c134f8d00a030a83e6c7259
