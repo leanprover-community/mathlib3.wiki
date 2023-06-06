@@ -3345,6 +3345,8 @@ analysis.bounded_variation:
   ported: false
 analysis.box_integral.basic:
   labels:
+  - color: f9d0c4
+    name: awaiting-author
   - color: bfd4f2
     name: delegated
   - color: 006B75
@@ -5035,10 +5037,12 @@ analysis.special_functions.pow.continuity:
     repo: leanprover-community/mathlib
 analysis.special_functions.pow.deriv:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Pow/Deriv.lean
   mathlib4_pr: 4689
   ported: false
@@ -7519,14 +7523,9 @@ category_theory.yoneda:
     commit: 369525b73f229ccd76a6ec0e0e0bf2be57599768
     repo: leanprover-community/mathlib
 combinatorics.additive.behrend:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Combinatorics/Additive/Behrend.lean
   mathlib4_pr: 4730
-  ported: false
+  ported: true
   source:
     commit: 4fa54b337f7d52805480306db1b1439c741848c8
     repo: leanprover-community/mathlib
@@ -14111,8 +14110,6 @@ measure_theory.constructions.prod.basic:
     repo: leanprover-community/mathlib
 measure_theory.constructions.prod.integral:
   labels:
-  - color: cc317c
-    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Constructions/Prod/Integral.lean
