@@ -3379,14 +3379,9 @@ analysis.box_integral.divergence_theorem:
     commit: e3fb84046afd187b710170887195d50bada934ee
     repo: leanprover-community/mathlib
 analysis.box_integral.integrability:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/BoxIntegral/Integrability.lean
   mathlib4_pr: 4742
-  ported: false
+  ported: true
   source:
     commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
     repo: leanprover-community/mathlib
@@ -11501,14 +11496,9 @@ data.set.n_ary:
     commit: 5e526d18cea33550268dcbbddcb822d5cde40654
     repo: leanprover-community/mathlib
 data.set.ncard:
-  labels:
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Data/Set/Ncard.lean
   mathlib4_pr: 4591
-  ported: false
+  ported: true
   source:
     commit: 74c2af38a828107941029b03839882c5c6f87a04
     repo: leanprover-community/mathlib
@@ -16345,16 +16335,9 @@ probability.strong_law:
 probability.variance:
   ported: false
 representation_theory.Action:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RepresentationTheory/Action.lean
   mathlib4_pr: 4700
-  ported: false
+  ported: true
   source:
     commit: 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
     repo: leanprover-community/mathlib

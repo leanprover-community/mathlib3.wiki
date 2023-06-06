@@ -551,7 +551,7 @@ analysis.box_integral.basic: Yes mathlib4#4695 f2ce6086713c78a7f880485f7917ea547
 analysis.box_integral.box.basic: Yes mathlib4#2625 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.box_integral.box.subbox_induction: Yes mathlib4#3440 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.box_integral.divergence_theorem: Yes mathlib4#4741 e3fb84046afd187b710170887195d50bada934ee
-analysis.box_integral.integrability: No mathlib4#4742 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+analysis.box_integral.integrability: Yes mathlib4#4742 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 analysis.box_integral.partition.additive: Yes mathlib4#4054 70fd9563a21e7b963887c9360bd29b2393e6225a
 analysis.box_integral.partition.basic: Yes mathlib4#3438 84dc0bd6619acaea625086d6f53cb35cdd554219
 analysis.box_integral.partition.filter: Yes mathlib4#4126 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
@@ -1785,7 +1785,7 @@ data.set.lattice: Yes mathlib4#1121 b86832321b586c6ac23ef8cdef6a7a27e42b13bd
 data.set.list: Yes mathlib4#3203 2ec920d35348cb2d13ac0e1a2ad9df0fdf1a76b4
 data.set.mul_antidiagonal: Yes mathlib4#2152 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 data.set.n_ary: Yes mathlib4#969 5e526d18cea33550268dcbbddcb822d5cde40654
-data.set.ncard: No mathlib4#4591 74c2af38a828107941029b03839882c5c6f87a04
+data.set.ncard: Yes mathlib4#4591 74c2af38a828107941029b03839882c5c6f87a04
 data.set.opposite: Yes mathlib4#983 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 data.set.pairwise.basic: Yes mathlib4#3117 c227d107bbada5d0d9d20287e3282c0a7f1651a0
 data.set.pairwise.lattice: Yes mathlib4#3117 c227d107bbada5d0d9d20287e3282c0a7f1651a0
@@ -2601,7 +2601,7 @@ probability.process.hitting_time: 'No'
 probability.process.stopping: 'No'
 probability.strong_law: 'No'
 probability.variance: 'No'
-representation_theory.Action: No mathlib4#4700 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
+representation_theory.Action: Yes mathlib4#4700 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
 representation_theory.Rep: 'No'
 representation_theory.basic: Yes mathlib4#4240 c04bc6e93e23aa0182aba53661a2211e80b6feac
 representation_theory.character: 'No'
