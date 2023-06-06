@@ -1500,17 +1500,7 @@ algebra.homology.image_to_kernel:
     commit: 618ea3d5c99240cd7000d8376924906a148bf9ff
     repo: leanprover-community/mathlib
 algebra.homology.local_cohomology:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Algebra/Homology/LocalCohomology.lean
-  mathlib4_pr: 4749
   ported: false
-  source:
-    commit: 5a684ce82399d820475609907c6ef8dba5b1b97c
-    repo: leanprover-community/mathlib
 algebra.homology.opposite:
   mathlib4_file: Mathlib/Algebra/Homology/Opposite.lean
   mathlib4_pr: 3998
