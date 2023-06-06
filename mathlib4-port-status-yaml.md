@@ -4943,7 +4943,19 @@ analysis.special_functions.exp_deriv:
     commit: 6a5c85000ab93fe5dcfdf620676f614ba8e18c26
     repo: leanprover-community/mathlib
 analysis.special_functions.exponential:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Exponential.lean
+  mathlib4_pr: 4713
   ported: false
+  source:
+    commit: e1a18cad9cd462973d760af7de36b05776b8811c
+    repo: leanprover-community/mathlib
 analysis.special_functions.gamma.basic:
   ported: false
 analysis.special_functions.gamma.beta:
@@ -5582,16 +5594,9 @@ category_theory.closed.cartesian:
 category_theory.closed.functor:
   ported: false
 category_theory.closed.functor_category:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Closed/FunctorCategory.lean
   mathlib4_pr: 4686
-  ported: false
+  ported: true
   source:
     commit: 0caf3701139ef2e69c215717665361cda205a90b
     repo: leanprover-community/mathlib
@@ -12651,10 +12656,10 @@ group_theory.quotient_group:
     repo: leanprover-community/mathlib
 group_theory.schreier:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/GroupTheory/Schreier.lean
   mathlib4_pr: 4706
   ported: false
@@ -13649,8 +13654,8 @@ linear_algebra.quadratic_form.complex:
   ported: false
 linear_algebra.quadratic_form.isometry:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/QuadraticForm/Isometry.lean
@@ -14140,10 +14145,10 @@ measure_theory.function.ae_eq_fun:
     repo: leanprover-community/mathlib
 measure_theory.function.ae_eq_of_integral:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Function/AEEqOfIntegral.lean
   mathlib4_pr: 4711
   ported: false
@@ -14377,10 +14382,10 @@ measure_theory.group.prod:
     repo: leanprover-community/mathlib
 measure_theory.integral.average:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Integral/Average.lean
   mathlib4_pr: 4709
   ported: false
@@ -14553,10 +14558,10 @@ measure_theory.measure.haar.basic:
     repo: leanprover-community/mathlib
 measure_theory.measure.haar.inner_product_space:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Measure/Haar/InnerProductSpace.lean
   mathlib4_pr: 4708
   ported: false

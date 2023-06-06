@@ -803,7 +803,7 @@ analysis.special_functions.complex.log: Yes mathlib4#4060 f2ce6086713c78a7f88048
 analysis.special_functions.complex.log_deriv: Yes mathlib4#4671 6a5c85000ab93fe5dcfdf620676f614ba8e18c26
 analysis.special_functions.exp: Yes mathlib4#3988 ba5ff5ad5d120fb0ef094ad2994967e9bfaf5112
 analysis.special_functions.exp_deriv: Yes mathlib4#4651 6a5c85000ab93fe5dcfdf620676f614ba8e18c26
-analysis.special_functions.exponential: 'No'
+analysis.special_functions.exponential: No mathlib4#4713 e1a18cad9cd462973d760af7de36b05776b8811c
 analysis.special_functions.gamma.basic: 'No'
 analysis.special_functions.gamma.beta: 'No'
 analysis.special_functions.gamma.bohr_mollerup: 'No'
@@ -908,7 +908,7 @@ category_theory.category.preorder: Yes mathlib4#2206 dc6c365e751e34d100e80fe6e31
 category_theory.category.ulift: Yes mathlib4#2312 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.closed.cartesian: 'No'
 category_theory.closed.functor: 'No'
-category_theory.closed.functor_category: No mathlib4#4686 0caf3701139ef2e69c215717665361cda205a90b
+category_theory.closed.functor_category: Yes mathlib4#4686 0caf3701139ef2e69c215717665361cda205a90b
 category_theory.closed.ideal: 'No'
 category_theory.closed.monoidal: Yes mathlib4#3002 0caf3701139ef2e69c215717665361cda205a90b
 category_theory.closed.types: 'No'
