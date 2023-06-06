@@ -3339,7 +3339,12 @@ analysis.asymptotics.theta:
 analysis.bounded_variation:
   ported: false
 analysis.box_integral.basic:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/BoxIntegral/Basic.lean
+  mathlib4_pr: 4695
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.box_integral.box.basic:
   mathlib4_file: Mathlib/Analysis/BoxIntegral/Box/Basic.lean
   mathlib4_pr: 2625
