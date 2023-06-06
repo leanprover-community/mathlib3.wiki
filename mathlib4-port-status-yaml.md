@@ -5037,10 +5037,10 @@ analysis.special_functions.pow.continuity:
     repo: leanprover-community/mathlib
 analysis.special_functions.pow.deriv:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Pow/Deriv.lean
   mathlib4_pr: 4689
   ported: false
@@ -13684,8 +13684,6 @@ linear_algebra.quadratic_form.complex:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/LinearAlgebra/QuadraticForm/Complex.lean
   mathlib4_pr: 4733
   ported: false
@@ -13700,7 +13698,19 @@ linear_algebra.quadratic_form.isometry:
     commit: 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
     repo: leanprover-community/mathlib
 linear_algebra.quadratic_form.prod:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/LinearAlgebra/QuadraticForm/Prod.lean
+  mathlib4_pr: 4735
   ported: false
+  source:
+    commit: 9b2755b951bc323c962bd072cd447b375cf58101
+    repo: leanprover-community/mathlib
 linear_algebra.quadratic_form.real:
   ported: false
 linear_algebra.quotient:
