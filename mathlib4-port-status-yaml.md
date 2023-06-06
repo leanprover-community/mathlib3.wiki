@@ -4001,7 +4001,12 @@ analysis.convex.independent:
     commit: fefd8a38be7811574cd2ec2f77d3a393a407f112
     repo: leanprover-community/mathlib
 analysis.convex.integral:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Convex/Integral.lean
+  mathlib4_pr: 4718
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.convex.intrinsic:
   ported: false
 analysis.convex.jensen:
@@ -5028,7 +5033,12 @@ analysis.special_functions.pow.continuity:
     commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
     repo: leanprover-community/mathlib
 analysis.special_functions.pow.deriv:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Pow/Deriv.lean
+  mathlib4_pr: 4689
+  ported: true
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 analysis.special_functions.pow.nnreal:
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Pow/NNReal.lean
   mathlib4_pr: 4161
@@ -13661,7 +13671,12 @@ linear_algebra.quadratic_form.basic:
     commit: 11b92770e4d49ff3982504c4dab918ac0887fe33
     repo: leanprover-community/mathlib
 linear_algebra.quadratic_form.complex:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/QuadraticForm/Complex.lean
+  mathlib4_pr: 4733
+  ported: true
+  source:
+    commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
+    repo: leanprover-community/mathlib
 linear_algebra.quadratic_form.isometry:
   mathlib4_file: Mathlib/LinearAlgebra/QuadraticForm/Isometry.lean
   mathlib4_pr: 4703
