@@ -1499,6 +1499,8 @@ algebra.homology.image_to_kernel:
     repo: leanprover-community/mathlib
 algebra.homology.local_cohomology:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Homology/LocalCohomology.lean
@@ -3757,19 +3759,7 @@ analysis.calculus.mean_value:
 analysis.calculus.monotone:
   ported: false
 analysis.calculus.parametric_integral:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Analysis/Calculus/ParametricIntegral.lean
-  mathlib4_pr: 4743
   ported: false
-  source:
-    commit: 8f9fea08977f7e450770933ee6abb20733b47c92
-    repo: leanprover-community/mathlib
 analysis.calculus.parametric_interval_integral:
   ported: false
 analysis.calculus.series:
@@ -5135,17 +5125,7 @@ analysis.special_functions.trigonometric.chebyshev:
     commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
     repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.complex:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Complex.lean
-  mathlib4_pr: 4744
   ported: false
-  source:
-    commit: 8f9fea08977f7e450770933ee6abb20733b47c92
-    repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.complex_deriv:
   ported: false
 analysis.special_functions.trigonometric.deriv:
@@ -14450,6 +14430,8 @@ measure_theory.group.integration:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/MeasureTheory/Group/Integration.lean
   mathlib4_pr: 4694
   ported: false
@@ -19323,7 +19305,17 @@ topology.sheaves.sheafify:
     commit: bb103f356534a9a7d3596a672097e375290a4c3a
     repo: leanprover-community/mathlib
 topology.sheaves.skyscraper:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Sheaves/Skyscraper.lean
+  mathlib4_pr: 4751
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 topology.sheaves.stalks:
   mathlib4_file: Mathlib/Topology/Sheaves/Stalks.lean
   mathlib4_pr: 4449

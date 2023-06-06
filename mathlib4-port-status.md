@@ -607,7 +607,7 @@ analysis.calculus.lhopital: Yes mathlib4#4556 3bce8d800a6f2b8f63fe1e588fd76a9ff4
 analysis.calculus.local_extr: Yes mathlib4#4247 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.mean_value: Yes mathlib4#4249 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.monotone: 'No'
-analysis.calculus.parametric_integral: No mathlib4#4743 8f9fea08977f7e450770933ee6abb20733b47c92
+analysis.calculus.parametric_integral: 'No'
 analysis.calculus.parametric_interval_integral: 'No'
 analysis.calculus.series: Yes mathlib4#4657 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.calculus.tangent_cone: Yes mathlib4#3636 f2ce6086713c78a7f880485f7917ea547a215982
@@ -832,7 +832,7 @@ analysis.special_functions.trigonometric.arctan_deriv: 'No'
 analysis.special_functions.trigonometric.basic: Yes mathlib4#4015 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.special_functions.trigonometric.bounds: 'No'
 analysis.special_functions.trigonometric.chebyshev: Yes mathlib4#3764 2c1d8ca2812b64f88992a5294ea3dba144755cd1
-analysis.special_functions.trigonometric.complex: No mathlib4#4744 8f9fea08977f7e450770933ee6abb20733b47c92
+analysis.special_functions.trigonometric.complex: 'No'
 analysis.special_functions.trigonometric.complex_deriv: 'No'
 analysis.special_functions.trigonometric.deriv: Yes mathlib4#4653 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.special_functions.trigonometric.euler_sine_prod: 'No'
@@ -3062,7 +3062,7 @@ topology.sheaves.sheaf_condition.sites: Yes mathlib4#4150 d39590fc8728fbf6743249
 topology.sheaves.sheaf_condition.unique_gluing: Yes mathlib4#4424 618ea3d5c99240cd7000d8376924906a148bf9ff
 topology.sheaves.sheaf_of_functions: Yes mathlib4#4426 70fd9563a21e7b963887c9360bd29b2393e6225a
 topology.sheaves.sheafify: Yes mathlib4#4624 bb103f356534a9a7d3596a672097e375290a4c3a
-topology.sheaves.skyscraper: 'No'
+topology.sheaves.skyscraper: No mathlib4#4751 70fd9563a21e7b963887c9360bd29b2393e6225a
 topology.sheaves.stalks: Yes mathlib4#4449 e2e38c005fc6f715502490da6cb0ec84df9ed228
 topology.shrinking_lemma: Yes mathlib4#2068 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.sober: Yes mathlib4#2134 0a0ec35061ed9960bf0e7ffb0335f44447b58977
