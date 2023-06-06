@@ -2272,7 +2272,7 @@ measure_theory.group.measurable_equiv: Yes mathlib4#3912 95413e23e3d29b45c701fcd
 measure_theory.group.measure: Yes mathlib4#4496 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.group.pointwise: Yes mathlib4#3914 66f7114a1d5cba41c47d417a034bbb2e96cf564a
 measure_theory.group.prod: Yes mathlib4#4502 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
-measure_theory.integral.average: No mathlib4#4709 f2ce6086713c78a7f880485f7917ea547a215982
+measure_theory.integral.average: Yes mathlib4#4709 f2ce6086713c78a7f880485f7917ea547a215982
 measure_theory.integral.bochner: Yes mathlib4#4590 8f9fea08977f7e450770933ee6abb20733b47c92
 measure_theory.integral.circle_integral: 'No'
 measure_theory.integral.circle_transform: 'No'
