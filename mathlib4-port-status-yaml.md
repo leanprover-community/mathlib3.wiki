@@ -3764,6 +3764,8 @@ analysis.calculus.parametric_integral:
     name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Calculus/ParametricIntegral.lean
   mathlib4_pr: 4743
   ported: false
@@ -5122,10 +5124,10 @@ analysis.special_functions.trigonometric.chebyshev:
     repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.complex:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Complex.lean
   mathlib4_pr: 4744
   ported: false
@@ -14425,6 +14427,8 @@ measure_theory.group.fundamental_domain:
     name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Group/FundamentalDomain.lean
   mathlib4_pr: 4740
   ported: false
