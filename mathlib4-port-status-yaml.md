@@ -14687,13 +14687,8 @@ measure_theory.measure.vector_measure:
     commit: 70a4f2197832bceab57d7f41379b2592d1110570
     repo: leanprover-community/mathlib
 measure_theory.measure.with_density_vector_measure:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Measure/WithDensityVectorMeasure.lean
-  mathlib4_pr: 4715
+  mathlib4_pr: 4720
   ported: false
   source:
     commit: d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
@@ -17260,7 +17255,12 @@ ring_theory.valuation.quotient:
 ring_theory.valuation.ramification_group:
   ported: false
 ring_theory.valuation.valuation_ring:
+  mathlib4_file: Mathlib/RingTheory/Valuation/ValuationRing.lean
+  mathlib4_pr: 4720
   ported: false
+  source:
+    commit: c163ec99dfc664628ca15d215fce0a5b9c265b68
+    repo: leanprover-community/mathlib
 ring_theory.valuation.valuation_subring:
   ported: false
 ring_theory.witt_vector.basic:

@@ -2328,7 +2328,7 @@ measure_theory.measure.regular: Yes mathlib4#4101 bf6a01357ff5684b1ebcd0f1a13be3
 measure_theory.measure.stieltjes: Yes mathlib4#4067 20d5763051978e9bc6428578ed070445df6a18b3
 measure_theory.measure.sub: Yes mathlib4#3866 562bbf524c595c153470e53d36c57b6f891cc480
 measure_theory.measure.vector_measure: Yes mathlib4#4016 70a4f2197832bceab57d7f41379b2592d1110570
-measure_theory.measure.with_density_vector_measure: No mathlib4#4715 d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
+measure_theory.measure.with_density_vector_measure: No mathlib4#4720 d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
 measure_theory.pi_system: Yes mathlib4#2160 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 measure_theory.tactic: Yes mathlib4#3816 f0c8bf9245297a541f468be517f1bde6195105e9
 model_theory.basic: Yes mathlib4#2296 369525b73f229ccd76a6ec0e0e0bf2be57599768
@@ -2773,7 +2773,7 @@ ring_theory.valuation.integers: Yes mathlib4#2966 7b7da89322fe46a16bf03eeb345b0a
 ring_theory.valuation.integral: Yes mathlib4#4600 9b2660e1b25419042c8da10bf411aa3c67f14383
 ring_theory.valuation.quotient: Yes mathlib4#3322 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 ring_theory.valuation.ramification_group: 'No'
-ring_theory.valuation.valuation_ring: 'No'
+ring_theory.valuation.valuation_ring: No mathlib4#4720 c163ec99dfc664628ca15d215fce0a5b9c265b68
 ring_theory.valuation.valuation_subring: 'No'
 ring_theory.witt_vector.basic: No mathlib4#4688 9556784a5b84697562e9c6acb40500d4a82e675a
 ring_theory.witt_vector.compare: 'No'
