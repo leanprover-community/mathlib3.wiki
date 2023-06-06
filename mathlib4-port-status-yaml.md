@@ -4002,8 +4002,6 @@ analysis.convex.integral:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/Convex/Integral.lean
   mathlib4_pr: 4718
   ported: false
