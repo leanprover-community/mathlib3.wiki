@@ -102,7 +102,7 @@ algebra.category.Module.algebra: 'No'
 algebra.category.Module.basic: Yes mathlib4#3260 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 algebra.category.Module.biproducts: Yes mathlib4#4386 f0c8bf9245297a541f468be517f1bde6195105e9
 algebra.category.Module.change_of_rings: No mathlib4#4300 56b71f0b55c03f70332b862e65c3aa1aa1249ca1
-algebra.category.Module.colimits: No mathlib4#4282 5a684ce82399d820475609907c6ef8dba5b1b97c
+algebra.category.Module.colimits: Yes mathlib4#4282 5a684ce82399d820475609907c6ef8dba5b1b97c
 algebra.category.Module.epi_mono: Yes mathlib4#3413 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Module.filtered_colimits: 'No'
 algebra.category.Module.images: Yes mathlib4#4385 70fd9563a21e7b963887c9360bd29b2393e6225a
@@ -2000,7 +2000,7 @@ group_theory.solvable: Yes mathlib4#2221 dc6c365e751e34d100e80fe6e314c3c3e0fd298
 group_theory.specific_groups.alternating: Yes mathlib4#3371 0f6670b8af2dff699de1c0b4b49039b31bc13c46
 group_theory.specific_groups.cyclic: Yes mathlib4#4316 0f6670b8af2dff699de1c0b4b49039b31bc13c46
 group_theory.specific_groups.dihedral: Yes mathlib4#4370 70fd9563a21e7b963887c9360bd29b2393e6225a
-group_theory.specific_groups.quaternion: No mathlib4#4448 879155bff5af618b9062cbb2915347dafd749ad6
+group_theory.specific_groups.quaternion: Yes mathlib4#4448 879155bff5af618b9062cbb2915347dafd749ad6
 group_theory.subgroup.actions: Yes mathlib4#1850 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 group_theory.subgroup.basic: Yes mathlib4#1797 6b60020790e39e77bfd633ba3d5562ff82e52c79
 group_theory.subgroup.finite: Yes mathlib4#1864 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
@@ -2265,7 +2265,7 @@ measure_theory.function.uniform_integrable: Yes mathlib4#4577 57ac39bd365c2f8058
 measure_theory.group.action: Yes mathlib4#4431 f2ce6086713c78a7f880485f7917ea547a215982
 measure_theory.group.add_circle: 'No'
 measure_theory.group.arithmetic: Yes mathlib4#3823 a75898643b2d774cced9ae7c0b28c21663b99666
-measure_theory.group.fundamental_domain: 'No'
+measure_theory.group.fundamental_domain: No mathlib4#4740 eb810cf549db839dadf13353dbe69bac55acdbbc
 measure_theory.group.geometry_of_numbers: 'No'
 measure_theory.group.integration: No mathlib4#4694 ec247d43814751ffceb33b758e8820df2372bf6f
 measure_theory.group.measurable_equiv: Yes mathlib4#3912 95413e23e3d29b45c701fcd31f2dbadaf1b79cba

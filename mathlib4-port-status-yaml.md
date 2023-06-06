@@ -435,16 +435,9 @@ algebra.category.Module.change_of_rings:
     commit: 56b71f0b55c03f70332b862e65c3aa1aa1249ca1
     repo: leanprover-community/mathlib
 algebra.category.Module.colimits:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Colimits.lean
   mathlib4_pr: 4282
-  ported: false
+  ported: true
   source:
     commit: 5a684ce82399d820475609907c6ef8dba5b1b97c
     repo: leanprover-community/mathlib
@@ -12734,14 +12727,9 @@ group_theory.specific_groups.dihedral:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 group_theory.specific_groups.quaternion:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/GroupTheory/SpecificGroups/Quaternion.lean
   mathlib4_pr: 4448
-  ported: false
+  ported: true
   source:
     commit: 879155bff5af618b9062cbb2915347dafd749ad6
     repo: leanprover-community/mathlib
@@ -14404,7 +14392,12 @@ measure_theory.group.arithmetic:
     commit: a75898643b2d774cced9ae7c0b28c21663b99666
     repo: leanprover-community/mathlib
 measure_theory.group.fundamental_domain:
+  mathlib4_file: Mathlib/MeasureTheory/Group/FundamentalDomain.lean
+  mathlib4_pr: 4740
   ported: false
+  source:
+    commit: eb810cf549db839dadf13353dbe69bac55acdbbc
+    repo: leanprover-community/mathlib
 measure_theory.group.geometry_of_numbers:
   ported: false
 measure_theory.group.integration:
