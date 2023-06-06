@@ -14443,10 +14443,12 @@ measure_theory.integral.interval_average:
   ported: false
 measure_theory.integral.interval_integral:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Integral/IntervalIntegral.lean
   mathlib4_pr: 4710
   ported: false
