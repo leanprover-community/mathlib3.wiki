@@ -3755,8 +3755,8 @@ analysis.calculus.monotone:
   ported: false
 analysis.calculus.parametric_integral:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Calculus/ParametricIntegral.lean
@@ -14416,8 +14416,8 @@ measure_theory.group.arithmetic:
     repo: leanprover-community/mathlib
 measure_theory.group.fundamental_domain:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Group/FundamentalDomain.lean
