@@ -13680,10 +13680,10 @@ linear_algebra.quadratic_form.basic:
     repo: leanprover-community/mathlib
 linear_algebra.quadratic_form.complex:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/QuadraticForm/Complex.lean
   mathlib4_pr: 4733
   ported: false
@@ -14134,8 +14134,6 @@ measure_theory.constructions.prod.integral:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Constructions/Prod/Integral.lean
   mathlib4_pr: 4727
   ported: false
@@ -17358,6 +17356,8 @@ ring_theory.witt_vector.basic:
     name: please-adopt
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   - color: 33DBEC
     name: meta
   mathlib4_file: Mathlib/RingTheory/WittVector/Basic.lean
