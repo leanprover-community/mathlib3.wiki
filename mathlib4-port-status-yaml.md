@@ -5041,8 +5041,6 @@ analysis.special_functions.pow.deriv:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Pow/Deriv.lean
   mathlib4_pr: 4689
   ported: false
@@ -14122,8 +14120,12 @@ measure_theory.constructions.prod.basic:
     repo: leanprover-community/mathlib
 measure_theory.constructions.prod.integral:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Constructions/Prod/Integral.lean
   mathlib4_pr: 4727
   ported: false
