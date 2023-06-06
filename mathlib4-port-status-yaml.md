@@ -5419,12 +5419,14 @@ category_theory.bicategory.coherence:
     repo: leanprover-community/mathlib
 category_theory.bicategory.coherence_tactic:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   - color: 33DBEC
     name: meta
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Tactic/CategoryTheory/BicategoryCoherence.lean
   mathlib4_pr: 4610
   ported: false
@@ -5585,6 +5587,8 @@ category_theory.closed.functor_category:
     name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Closed/FunctorCategory.lean
   mathlib4_pr: 4686
   ported: false
@@ -14140,8 +14144,6 @@ measure_theory.function.ae_eq_of_integral:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/AEEqOfIntegral.lean
   mathlib4_pr: 4711
   ported: false
