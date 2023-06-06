@@ -607,7 +607,7 @@ analysis.calculus.lhopital: Yes mathlib4#4556 3bce8d800a6f2b8f63fe1e588fd76a9ff4
 analysis.calculus.local_extr: Yes mathlib4#4247 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.mean_value: Yes mathlib4#4249 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.monotone: 'No'
-analysis.calculus.parametric_integral: 'No'
+analysis.calculus.parametric_integral: No mathlib4#4743 8f9fea08977f7e450770933ee6abb20733b47c92
 analysis.calculus.parametric_interval_integral: 'No'
 analysis.calculus.series: Yes mathlib4#4657 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.calculus.tangent_cone: Yes mathlib4#3636 f2ce6086713c78a7f880485f7917ea547a215982
@@ -667,7 +667,7 @@ analysis.convex.side: Yes mathlib4#4250 a63928c34ec358b5edcda2bf7513c50052a5230f
 analysis.convex.simplicial_complex.basic: Yes mathlib4#3643 70fd9563a21e7b963887c9360bd29b2393e6225a
 analysis.convex.slope: Yes mathlib4#3374 a8b2226cfb0a79f5986492053fc49b1a0c6aeffb
 analysis.convex.specific_functions.basic: Yes mathlib4#4142 8f9fea08977f7e450770933ee6abb20733b47c92
-analysis.convex.specific_functions.deriv: No mathlib4#4738 a16665637b378379689c566204817ae792ac8b39
+analysis.convex.specific_functions.deriv: Yes mathlib4#4738 a16665637b378379689c566204817ae792ac8b39
 analysis.convex.star: Yes mathlib4#3050 9003f28797c0664a49e4179487267c494477d853
 analysis.convex.stone_separation: Yes mathlib4#3686 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
 analysis.convex.strict: Yes mathlib4#3148 84dc0bd6619acaea625086d6f53cb35cdd554219
@@ -832,7 +832,7 @@ analysis.special_functions.trigonometric.arctan_deriv: 'No'
 analysis.special_functions.trigonometric.basic: Yes mathlib4#4015 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.special_functions.trigonometric.bounds: 'No'
 analysis.special_functions.trigonometric.chebyshev: Yes mathlib4#3764 2c1d8ca2812b64f88992a5294ea3dba144755cd1
-analysis.special_functions.trigonometric.complex: 'No'
+analysis.special_functions.trigonometric.complex: No mathlib4#4744 8f9fea08977f7e450770933ee6abb20733b47c92
 analysis.special_functions.trigonometric.complex_deriv: 'No'
 analysis.special_functions.trigonometric.deriv: Yes mathlib4#4653 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.special_functions.trigonometric.euler_sine_prod: 'No'
