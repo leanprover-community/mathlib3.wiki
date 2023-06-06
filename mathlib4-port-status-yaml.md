@@ -19264,6 +19264,8 @@ topology.sheaves.locally_surjective:
   ported: false
 topology.sheaves.operations:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: e899cd
     name: WIP
   - color: 1d76db
