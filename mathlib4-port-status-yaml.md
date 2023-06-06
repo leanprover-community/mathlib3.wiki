@@ -14266,7 +14266,17 @@ measure_theory.function.conditional_expectation.indicator:
 measure_theory.function.conditional_expectation.real:
   ported: false
 measure_theory.function.continuous_map_dense:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/MeasureTheory/Function/ContinuousMapDense.lean
+  mathlib4_pr: 4760
   ported: false
+  source:
+    commit: e0736bb5b48bdadbca19dbd857e12bee38ccfbb8
+    repo: leanprover-community/mathlib
 measure_theory.function.convergence_in_measure:
   mathlib4_file: Mathlib/MeasureTheory/Function/ConvergenceInMeasure.lean
   mathlib4_pr: 4484
