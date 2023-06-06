@@ -3360,9 +3360,29 @@ analysis.box_integral.box.subbox_induction:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.box_integral.divergence_theorem:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/BoxIntegral/DivergenceTheorem.lean
+  mathlib4_pr: 4741
   ported: false
+  source:
+    commit: e3fb84046afd187b710170887195d50bada934ee
+    repo: leanprover-community/mathlib
 analysis.box_integral.integrability:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/BoxIntegral/Integrability.lean
+  mathlib4_pr: 4742
   ported: false
+  source:
+    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    repo: leanprover-community/mathlib
 analysis.box_integral.partition.additive:
   mathlib4_file: Mathlib/Analysis/BoxIntegral/Partition/Additive.lean
   mathlib4_pr: 4054
@@ -14375,6 +14395,11 @@ measure_theory.group.arithmetic:
     commit: a75898643b2d774cced9ae7c0b28c21663b99666
     repo: leanprover-community/mathlib
 measure_theory.group.fundamental_domain:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Group/FundamentalDomain.lean
   mathlib4_pr: 4740
   ported: false
