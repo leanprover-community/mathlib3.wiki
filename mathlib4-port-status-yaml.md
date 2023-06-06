@@ -436,8 +436,8 @@ algebra.category.Module.change_of_rings:
     repo: leanprover-community/mathlib
 algebra.category.Module.colimits:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Colimits.lean
@@ -5114,12 +5114,10 @@ analysis.special_functions.trigonometric.inverse_deriv:
     repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.series:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Series.lean
   mathlib4_pr: 4717
   ported: false
@@ -7591,12 +7589,10 @@ combinatorics.derangements.basic:
     repo: leanprover-community/mathlib
 combinatorics.derangements.exponential:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Combinatorics/Derangements/Exponential.lean
   mathlib4_pr: 4716
   ported: false
@@ -14433,6 +14429,11 @@ measure_theory.integral.integral_eq_improper:
 measure_theory.integral.interval_average:
   ported: false
 measure_theory.integral.interval_integral:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Integral/IntervalIntegral.lean
   mathlib4_pr: 4710
   ported: false
