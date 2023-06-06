@@ -484,14 +484,9 @@ algebra.category.Module.monoidal.basic:
     commit: 74403a3b2551b0970855e14ef5e8fd0d6af1bfc2
     repo: leanprover-community/mathlib
 algebra.category.Module.monoidal.closed:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Monoidal/Closed.lean
   mathlib4_pr: 4696
-  ported: false
+  ported: true
   source:
     commit: 74403a3b2551b0970855e14ef5e8fd0d6af1bfc2
     repo: leanprover-community/mathlib
@@ -3350,8 +3345,8 @@ analysis.bounded_variation:
   ported: false
 analysis.box_integral.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/BoxIntegral/Basic.lean
@@ -7502,6 +7497,8 @@ category_theory.with_terminal:
     name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/WithTerminal.lean
   mathlib4_pr: 2630
   ported: false

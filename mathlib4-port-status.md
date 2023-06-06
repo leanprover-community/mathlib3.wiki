@@ -109,7 +109,7 @@ algebra.category.Module.images: Yes mathlib4#4385 70fd9563a21e7b963887c9360bd29b
 algebra.category.Module.kernels: Yes mathlib4#3916 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Module.limits: Yes mathlib4#4297 c43486ecf2a5a17479a32ce09e4818924145e90e
 algebra.category.Module.monoidal.basic: Yes mathlib4#4368 74403a3b2551b0970855e14ef5e8fd0d6af1bfc2
-algebra.category.Module.monoidal.closed: No mathlib4#4696 74403a3b2551b0970855e14ef5e8fd0d6af1bfc2
+algebra.category.Module.monoidal.closed: Yes mathlib4#4696 74403a3b2551b0970855e14ef5e8fd0d6af1bfc2
 algebra.category.Module.monoidal.symmetric: Yes mathlib4#4664 74403a3b2551b0970855e14ef5e8fd0d6af1bfc2
 algebra.category.Module.products: Yes mathlib4#3515 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Module.projective: Yes mathlib4#3964 201a3f4a0e59b5f836fe8a6c1a462ee674327211
