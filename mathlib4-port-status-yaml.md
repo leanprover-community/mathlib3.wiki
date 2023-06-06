@@ -14172,7 +14172,17 @@ measure_theory.decomposition.jordan:
     commit: 70a4f2197832bceab57d7f41379b2592d1110570
     repo: leanprover-community/mathlib
 measure_theory.decomposition.lebesgue:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/MeasureTheory/Decomposition/Lebesgue.lean
+  mathlib4_pr: 4736
   ported: false
+  source:
+    commit: b2ff9a3d7a15fd5b0f060b135421d6a89a999c2f
+    repo: leanprover-community/mathlib
 measure_theory.decomposition.radon_nikodym:
   ported: false
 measure_theory.decomposition.signed_hahn:
