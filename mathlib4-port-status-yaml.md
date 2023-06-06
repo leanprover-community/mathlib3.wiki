@@ -7520,12 +7520,10 @@ category_theory.yoneda:
     repo: leanprover-community/mathlib
 combinatorics.additive.behrend:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Combinatorics/Additive/Behrend.lean
   mathlib4_pr: 4730
   ported: false
@@ -17316,8 +17314,6 @@ ring_theory.valuation.valuation_ring:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/Valuation/ValuationRing.lean
   mathlib4_pr: 4720
   ported: false
