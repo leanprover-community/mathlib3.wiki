@@ -4002,6 +4002,8 @@ analysis.convex.integral:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Convex/Integral.lean
   mathlib4_pr: 4718
   ported: false
@@ -5439,10 +5441,10 @@ category_theory.bicategory.coherence:
     repo: leanprover-community/mathlib
 category_theory.bicategory.coherence_tactic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   - color: 33DBEC
     name: meta
   mathlib4_file: Mathlib/Tactic/CategoryTheory/BicategoryCoherence.lean
@@ -12716,10 +12718,10 @@ group_theory.specific_groups.dihedral:
     repo: leanprover-community/mathlib
 group_theory.specific_groups.quaternion:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/GroupTheory/SpecificGroups/Quaternion.lean
   mathlib4_pr: 4448
   ported: false
@@ -16386,7 +16388,19 @@ ring_theory.dedekind_domain.basic:
 ring_theory.dedekind_domain.dvr:
   ported: false
 ring_theory.dedekind_domain.factorization:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/RingTheory/DedekindDomain/Factorization.lean
+  mathlib4_pr: 4721
   ported: false
+  source:
+    commit: 2f588be38bb5bec02f218ba14f82fc82eb663f87
+    repo: leanprover-community/mathlib
 ring_theory.dedekind_domain.finite_adele_ring:
   ported: false
 ring_theory.dedekind_domain.ideal:
