@@ -14448,10 +14448,10 @@ measure_theory.integral.riesz_markov_kakutani:
     repo: leanprover-community/mathlib
 measure_theory.integral.set_integral:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Integral/SetIntegral.lean
   mathlib4_pr: 4690
   ported: false
