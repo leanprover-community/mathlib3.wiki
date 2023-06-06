@@ -11939,7 +11939,17 @@ dynamics.periodic_pts:
 field_theory.abel_ruffini:
   ported: false
 field_theory.adjoin:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/FieldTheory/Adjoin.lean
+  mathlib4_pr: 4723
   ported: false
+  source:
+    commit: df76f43357840485b9d04ed5dee5ab115d420e87
+    repo: leanprover-community/mathlib
 field_theory.ax_grothendieck:
   mathlib4_file: Mathlib/FieldTheory/AxGrothendieck.lean
   mathlib4_pr: 4237
@@ -13739,10 +13749,12 @@ linear_algebra.symplectic_group:
     repo: leanprover-community/mathlib
 linear_algebra.tensor_algebra.basic:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/LinearAlgebra/TensorAlgebra/Basic.lean
   mathlib4_pr: 3600
   ported: false
