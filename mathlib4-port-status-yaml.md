@@ -3997,7 +3997,17 @@ analysis.convex.independent:
     commit: fefd8a38be7811574cd2ec2f77d3a393a407f112
     repo: leanprover-community/mathlib
 analysis.convex.integral:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Convex/Integral.lean
+  mathlib4_pr: 4718
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.convex.intrinsic:
   ported: false
 analysis.convex.jensen:
@@ -5113,7 +5123,12 @@ analysis.special_functions.trigonometric.inverse_deriv:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.series:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Series.lean
+  mathlib4_pr: 4717
+  ported: true
+  source:
+    commit: ccf84e0d918668460a34aa19d02fe2e0e2286da0
+    repo: leanprover-community/mathlib
 analysis.specific_limits.basic:
   mathlib4_file: Mathlib/Analysis/SpecificLimits/Basic.lean
   mathlib4_pr: 3242
@@ -7578,7 +7593,12 @@ combinatorics.derangements.basic:
     commit: 9407b03373c8cd201df99d6bc5514fc2db44054f
     repo: leanprover-community/mathlib
 combinatorics.derangements.exponential:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/Derangements/Exponential.lean
+  mathlib4_pr: 4716
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 combinatorics.derangements.finite:
   mathlib4_file: Mathlib/Combinatorics/Derangements/Finite.lean
   mathlib4_pr: 3102
@@ -12049,17 +12069,7 @@ field_theory.separable_degree:
 field_theory.splitting_field.construction:
   ported: false
 field_theory.splitting_field.is_splitting_field:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/FieldTheory/SplittingField/IsSplittingField.lean
-  mathlib4_pr: 4714
   ported: false
-  source:
-    commit: df76f43357840485b9d04ed5dee5ab115d420e87
-    repo: leanprover-community/mathlib
 field_theory.subfield:
   mathlib4_file: Mathlib/FieldTheory/Subfield.lean
   mathlib4_pr: 2395
@@ -14677,10 +14687,12 @@ measure_theory.measure.vector_measure:
     repo: leanprover-community/mathlib
 measure_theory.measure.with_density_vector_measure:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Measure/WithDensityVectorMeasure.lean
   mathlib4_pr: 4715
   ported: false
