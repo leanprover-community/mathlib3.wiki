@@ -14160,8 +14160,8 @@ measure_theory.decomposition.jordan:
     repo: leanprover-community/mathlib
 measure_theory.decomposition.lebesgue:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Decomposition/Lebesgue.lean
@@ -14264,7 +14264,19 @@ measure_theory.function.l1_space:
     commit: 13b0d72fd8533ba459ac66e9a885e35ffabb32b2
     repo: leanprover-community/mathlib
 measure_theory.function.l2_space:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/MeasureTheory/Function/L2Space.lean
+  mathlib4_pr: 4737
   ported: false
+  source:
+    commit: 83a66c8775fa14ee5180c85cab98e970956401ad
+    repo: leanprover-community/mathlib
 measure_theory.function.locally_integrable:
   mathlib4_file: Mathlib/MeasureTheory/Function/LocallyIntegrable.lean
   mathlib4_pr: 4524
@@ -14657,8 +14669,8 @@ measure_theory.measure.lebesgue.eq_haar:
     repo: leanprover-community/mathlib
 measure_theory.measure.lebesgue.integral:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Measure/Lebesgue/Integral.lean
