@@ -1499,10 +1499,10 @@ algebra.homology.image_to_kernel:
     repo: leanprover-community/mathlib
 algebra.homology.local_cohomology:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Homology/LocalCohomology.lean
   mathlib4_pr: 4749
   ported: false
@@ -12732,7 +12732,17 @@ group_theory.schreier:
     commit: 8350c34a64b9bc3fc64335df8006bffcadc7baa6
     repo: leanprover-community/mathlib
 group_theory.schur_zassenhaus:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/GroupTheory/SchurZassenhaus.lean
+  mathlib4_pr: 4752
   ported: false
+  source:
+    commit: d57133e49cf06508700ef69030cd099917e0f0de
+    repo: leanprover-community/mathlib
 group_theory.semidirect_product:
   mathlib4_file: Mathlib/GroupTheory/SemidirectProduct.lean
   mathlib4_pr: 1878
