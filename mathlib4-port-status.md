@@ -2773,7 +2773,7 @@ ring_theory.valuation.integers: Yes mathlib4#2966 7b7da89322fe46a16bf03eeb345b0a
 ring_theory.valuation.integral: Yes mathlib4#4600 9b2660e1b25419042c8da10bf411aa3c67f14383
 ring_theory.valuation.quotient: Yes mathlib4#3322 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 ring_theory.valuation.ramification_group: 'No'
-ring_theory.valuation.valuation_ring: No mathlib4#4720 c163ec99dfc664628ca15d215fce0a5b9c265b68
+ring_theory.valuation.valuation_ring: Yes mathlib4#4720 c163ec99dfc664628ca15d215fce0a5b9c265b68
 ring_theory.valuation.valuation_subring: 'No'
 ring_theory.witt_vector.basic: No mathlib4#4688 9556784a5b84697562e9c6acb40500d4a82e675a
 ring_theory.witt_vector.compare: 'No'

@@ -5441,10 +5441,10 @@ category_theory.bicategory.coherence:
     repo: leanprover-community/mathlib
 category_theory.bicategory.coherence_tactic:
   labels:
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   - color: 33DBEC
     name: meta
   mathlib4_file: Mathlib/Tactic/CategoryTheory/BicategoryCoherence.lean
@@ -17332,14 +17332,9 @@ ring_theory.valuation.quotient:
 ring_theory.valuation.ramification_group:
   ported: false
 ring_theory.valuation.valuation_ring:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Valuation/ValuationRing.lean
   mathlib4_pr: 4720
-  ported: false
+  ported: true
   source:
     commit: c163ec99dfc664628ca15d215fce0a5b9c265b68
     repo: leanprover-community/mathlib
