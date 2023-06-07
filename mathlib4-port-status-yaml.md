@@ -14627,8 +14627,6 @@ measure_theory.integral.exp_decay:
   ported: false
 measure_theory.integral.fund_thm_calculus:
   labels:
-  - color: cc317c
-    name: help-wanted
   - color: 006B75
     name: mathlib-port
   - color: '425681'
@@ -17466,14 +17464,9 @@ ring_theory.roots_of_unity.basic:
     commit: 7fdeecc0d03cd40f7a165e6cf00a4d2286db599f
     repo: leanprover-community/mathlib
 ring_theory.roots_of_unity.complex:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/RootsOfUnity/Complex.lean
   mathlib4_pr: 4798
-  ported: false
+  ported: true
   source:
     commit: 7fdeecc0d03cd40f7a165e6cf00a4d2286db599f
     repo: leanprover-community/mathlib
