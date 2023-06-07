@@ -14234,6 +14234,8 @@ measure_theory.covering.besicovitch_vector_space:
   ported: false
 measure_theory.covering.density_theorem:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -14241,7 +14243,7 @@ measure_theory.covering.density_theorem:
   - color: E96E5B
     name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Covering/DensityTheorem.lean
-  mathlib4_pr: 4789
+  mathlib4_pr: 4790
   ported: false
   source:
     commit: 5f6e827d81dfbeb6151d7016586ceeb0099b9655
@@ -14256,7 +14258,21 @@ measure_theory.covering.differentiation:
 measure_theory.covering.liminf_limsup:
   ported: false
 measure_theory.covering.one_dim:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/MeasureTheory/Covering/OneDim.lean
+  mathlib4_pr: 4790
   ported: false
+  source:
+    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    repo: leanprover-community/mathlib
 measure_theory.covering.vitali:
   mathlib4_file: Mathlib/MeasureTheory/Covering/Vitali.lean
   mathlib4_pr: 4178
