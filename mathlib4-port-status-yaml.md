@@ -5500,21 +5500,7 @@ category_theory.bicategory.coherence:
     commit: f187f1074fa1857c94589cc653c786cadc4c35ff
     repo: leanprover-community/mathlib
 category_theory.bicategory.coherence_tactic:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  - color: 33DBEC
-    name: meta
-  mathlib4_file: Mathlib/Tactic/CategoryTheory/BicategoryCoherence.lean
-  mathlib4_pr: 4610
   ported: false
-  source:
-    commit: 3d7987cda72abc473c7cdbbb075170e9ac620042
-    repo: leanprover-community/mathlib
 category_theory.bicategory.free:
   mathlib4_file: Mathlib/CategoryTheory/Bicategory/Free.lean
   mathlib4_pr: 2482
@@ -14284,8 +14270,6 @@ measure_theory.decomposition.lebesgue:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Decomposition/Lebesgue.lean
   mathlib4_pr: 4736
   ported: false
