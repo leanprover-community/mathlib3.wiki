@@ -276,7 +276,7 @@ algebra.lie.basic: Yes mathlib4#2262 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 algebra.lie.cartan_matrix: 'No'
 algebra.lie.cartan_subalgebra: 'No'
 algebra.lie.character: Yes mathlib4#4683 132328c4dd48da87adca5d408ca54f315282b719
-algebra.lie.classical: 'No'
+algebra.lie.classical: No mathlib4#4788 3e068ece210655b7b9a9477c3aff38a492400aa1
 algebra.lie.direct_sum: Yes mathlib4#4684 c0cc689babd41c0e9d5f02429211ffbe2403472a
 algebra.lie.engel: 'No'
 algebra.lie.free: 'No'
@@ -2226,7 +2226,7 @@ measure_theory.constructions.prod.integral: Yes mathlib4#4727 fd5edc43dc4f10b85a
 measure_theory.covering.besicovitch: 'No'
 measure_theory.covering.besicovitch_vector_space: 'No'
 measure_theory.covering.density_theorem: 'No'
-measure_theory.covering.differentiation: No mathlib4#4779 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
+measure_theory.covering.differentiation: 'No'
 measure_theory.covering.liminf_limsup: 'No'
 measure_theory.covering.one_dim: 'No'
 measure_theory.covering.vitali: Yes mathlib4#4178 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf

@@ -1612,7 +1612,17 @@ algebra.lie.character:
     commit: 132328c4dd48da87adca5d408ca54f315282b719
     repo: leanprover-community/mathlib
 algebra.lie.classical:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Lie/Classical.lean
+  mathlib4_pr: 4788
   ported: false
+  source:
+    commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
+    repo: leanprover-community/mathlib
 algebra.lie.direct_sum:
   mathlib4_file: Mathlib/Algebra/Lie/DirectSum.lean
   mathlib4_pr: 4684
@@ -14225,17 +14235,7 @@ measure_theory.covering.besicovitch_vector_space:
 measure_theory.covering.density_theorem:
   ported: false
 measure_theory.covering.differentiation:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/MeasureTheory/Covering/Differentiation.lean
-  mathlib4_pr: 4779
   ported: false
-  source:
-    commit: 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
-    repo: leanprover-community/mathlib
 measure_theory.covering.liminf_limsup:
   ported: false
 measure_theory.covering.one_dim:
