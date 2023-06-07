@@ -5115,7 +5115,19 @@ analysis.special_functions.trigonometric.arctan:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.arctan_deriv:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/ArctanDeriv.lean
+  mathlib4_pr: 4764
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.basic:
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean
   mathlib4_pr: 4015
@@ -6812,6 +6824,8 @@ category_theory.monoidal.Mod_:
   ported: false
 category_theory.monoidal.Mon_:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   - color: E96E5B
