@@ -14282,10 +14282,10 @@ measure_theory.constructions.prod.integral:
     repo: leanprover-community/mathlib
 measure_theory.covering.besicovitch:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Covering/Besicovitch.lean
   mathlib4_pr: 4794
   ported: false
@@ -17305,7 +17305,19 @@ ring_theory.polynomial.content:
     commit: 7a030ab8eb5d99f05a891dccc49c5b5b90c947d3
     repo: leanprover-community/mathlib
 ring_theory.polynomial.cyclotomic.basic:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/RingTheory/Polynomial/Cyclotomic/Basic.lean
+  mathlib4_pr: 4805
   ported: false
+  source:
+    commit: 7fdeecc0d03cd40f7a165e6cf00a4d2286db599f
+    repo: leanprover-community/mathlib
 ring_theory.polynomial.cyclotomic.eval:
   ported: false
 ring_theory.polynomial.cyclotomic.expand:
@@ -17613,14 +17625,14 @@ ring_theory.valuation.valuation_subring:
     repo: leanprover-community/mathlib
 ring_theory.witt_vector.basic:
   labels:
-  - color: e899cd
-    name: WIP
-  - color: c5c5c5
-    name: please-adopt
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   - color: 33DBEC
     name: meta
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/WittVector/Basic.lean
   mathlib4_pr: 4688
   ported: false

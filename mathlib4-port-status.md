@@ -2730,7 +2730,7 @@ ring_theory.polynomial.basic: Yes mathlib4#3067 da420a8c6dd5bdfb85c4ced85c34388f
 ring_theory.polynomial.bernstein: Yes mathlib4#4661 bbeb185db4ccee8ed07dc48449414ebfa39cb821
 ring_theory.polynomial.chebyshev: Yes mathlib4#2880 d774451114d6045faeb6751c396bea1eb9058946
 ring_theory.polynomial.content: Yes mathlib4#3066 7a030ab8eb5d99f05a891dccc49c5b5b90c947d3
-ring_theory.polynomial.cyclotomic.basic: 'No'
+ring_theory.polynomial.cyclotomic.basic: No mathlib4#4805 7fdeecc0d03cd40f7a165e6cf00a4d2286db599f
 ring_theory.polynomial.cyclotomic.eval: 'No'
 ring_theory.polynomial.cyclotomic.expand: 'No'
 ring_theory.polynomial.cyclotomic.roots: 'No'
