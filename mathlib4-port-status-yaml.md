@@ -3766,17 +3766,7 @@ analysis.calculus.mean_value:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
 analysis.calculus.monotone:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Analysis/Calculus/Monotone.lean
-  mathlib4_pr: 4792
   ported: false
-  source:
-    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
-    repo: leanprover-community/mathlib
 analysis.calculus.parametric_integral:
   mathlib4_file: Mathlib/Analysis/Calculus/ParametricIntegral.lean
   mathlib4_pr: 4743
@@ -14267,7 +14257,19 @@ measure_theory.covering.differentiation:
     commit: 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
     repo: leanprover-community/mathlib
 measure_theory.covering.liminf_limsup:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/MeasureTheory/Covering/LiminfLimsup.lean
+  mathlib4_pr: 4797
   ported: false
+  source:
+    commit: 5f6e827d81dfbeb6151d7016586ceeb0099b9655
+    repo: leanprover-community/mathlib
 measure_theory.covering.one_dim:
   mathlib4_file: Mathlib/MeasureTheory/Covering/OneDim.lean
   mathlib4_pr: 4790
@@ -14408,8 +14410,8 @@ measure_theory.function.l1_space:
     repo: leanprover-community/mathlib
 measure_theory.function.l2_space:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   - color: E96E5B
@@ -16622,10 +16624,10 @@ ring_theory.chain_of_divisors:
     repo: leanprover-community/mathlib
 ring_theory.class_group:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/ClassGroup.lean
   mathlib4_pr: 4732
   ported: false

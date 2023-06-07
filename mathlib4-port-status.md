@@ -606,7 +606,7 @@ analysis.calculus.lagrange_multipliers: Yes mathlib4#4663 f2ce6086713c78a7f88048
 analysis.calculus.lhopital: Yes mathlib4#4556 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.local_extr: Yes mathlib4#4247 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.mean_value: Yes mathlib4#4249 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
-analysis.calculus.monotone: No mathlib4#4792 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+analysis.calculus.monotone: 'No'
 analysis.calculus.parametric_integral: Yes mathlib4#4743 8f9fea08977f7e450770933ee6abb20733b47c92
 analysis.calculus.parametric_interval_integral: Yes mathlib4#4782 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.calculus.series: Yes mathlib4#4657 f2ce6086713c78a7f880485f7917ea547a215982
@@ -2227,7 +2227,7 @@ measure_theory.covering.besicovitch: No mathlib4#4794 5f6e827d81dfbeb6151d701658
 measure_theory.covering.besicovitch_vector_space: 'No'
 measure_theory.covering.density_theorem: Yes mathlib4#4789 5f6e827d81dfbeb6151d7016586ceeb0099b9655
 measure_theory.covering.differentiation: Yes mathlib4#4779 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
-measure_theory.covering.liminf_limsup: 'No'
+measure_theory.covering.liminf_limsup: No mathlib4#4797 5f6e827d81dfbeb6151d7016586ceeb0099b9655
 measure_theory.covering.one_dim: Yes mathlib4#4790 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.covering.vitali: Yes mathlib4#4178 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.covering.vitali_family: Yes mathlib4#3867 f2ce6086713c78a7f880485f7917ea547a215982
