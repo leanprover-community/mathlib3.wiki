@@ -3441,6 +3441,8 @@ analysis.calculus.bump_function_inner:
     name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Calculus/BumpFunctionInner.lean
   mathlib4_pr: 4745
   ported: false
@@ -5131,14 +5133,9 @@ analysis.special_functions.trigonometric.basic:
     commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
     repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.bounds:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Bounds.lean
   mathlib4_pr: 4768
-  ported: false
+  ported: true
   source:
     commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
     repo: leanprover-community/mathlib
@@ -11253,14 +11250,9 @@ data.real.nnreal:
 data.real.pi.bounds:
   ported: false
 data.real.pi.leibniz:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Real/Pi/Leibniz.lean
   mathlib4_pr: 4766
-  ported: false
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
@@ -12223,14 +12215,9 @@ geometry.euclidean.angle.unoriented.conformal:
     commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
     repo: leanprover-community/mathlib
 geometry.euclidean.angle.unoriented.right_angle:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Geometry/Euclidean/Angle/Unoriented/RightAngle.lean
   mathlib4_pr: 4767
-  ported: false
+  ported: true
   source:
     commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
     repo: leanprover-community/mathlib
@@ -14262,14 +14249,9 @@ measure_theory.decomposition.jordan:
     commit: 70a4f2197832bceab57d7f41379b2592d1110570
     repo: leanprover-community/mathlib
 measure_theory.decomposition.lebesgue:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Decomposition/Lebesgue.lean
   mathlib4_pr: 4736
-  ported: false
+  ported: true
   source:
     commit: b2ff9a3d7a15fd5b0f060b135421d6a89a999c2f
     repo: leanprover-community/mathlib
@@ -14628,14 +14610,9 @@ measure_theory.integral.mean_inequalities:
     commit: 13bf7613c96a9fd66a81b9020a82cad9a6ea1fcf
     repo: leanprover-community/mathlib
 measure_theory.integral.peak_function:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Integral/PeakFunction.lean
   mathlib4_pr: 4772
-  ported: false
+  ported: true
   source:
     commit: 13b0d72fd8533ba459ac66e9a885e35ffabb32b2
     repo: leanprover-community/mathlib
@@ -14770,14 +14747,9 @@ measure_theory.measure.haar.of_basis:
     commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
     repo: leanprover-community/mathlib
 measure_theory.measure.haar.quotient:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Measure/Haar/Quotient.lean
   mathlib4_pr: 4770
-  ported: false
+  ported: true
   source:
     commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
     repo: leanprover-community/mathlib
@@ -16359,14 +16331,9 @@ probability.independence.zero_one:
     commit: 2f8347015b12b0864dfaf366ec4909eb70c78740
     repo: leanprover-community/mathlib
 probability.integration:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Probability/Integration.lean
   mathlib4_pr: 4759
-  ported: false
+  ported: true
   source:
     commit: 2f8347015b12b0864dfaf366ec4909eb70c78740
     repo: leanprover-community/mathlib

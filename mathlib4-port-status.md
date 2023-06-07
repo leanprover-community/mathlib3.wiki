@@ -830,7 +830,7 @@ analysis.special_functions.trigonometric.angle: Yes mathlib4#4040 213b0cff7bc5ab
 analysis.special_functions.trigonometric.arctan: Yes mathlib4#4750 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.special_functions.trigonometric.arctan_deriv: Yes mathlib4#4764 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.special_functions.trigonometric.basic: Yes mathlib4#4015 2c1d8ca2812b64f88992a5294ea3dba144755cd1
-analysis.special_functions.trigonometric.bounds: No mathlib4#4768 2c1d8ca2812b64f88992a5294ea3dba144755cd1
+analysis.special_functions.trigonometric.bounds: Yes mathlib4#4768 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.special_functions.trigonometric.chebyshev: Yes mathlib4#3764 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.special_functions.trigonometric.complex: Yes mathlib4#4744 8f9fea08977f7e450770933ee6abb20733b47c92
 analysis.special_functions.trigonometric.complex_deriv: Yes mathlib4#4753 2c1d8ca2812b64f88992a5294ea3dba144755cd1
@@ -1742,7 +1742,7 @@ data.real.hyperreal: Yes mathlib4#3586 f2ce6086713c78a7f880485f7917ea547a215982
 data.real.irrational: Yes mathlib4#4234 7e7aaccf9b0182576cabdde36cf1b5ad3585b70d
 data.real.nnreal: Yes mathlib4#2234 de29c328903507bb7aff506af9135f4bdaf1849c
 data.real.pi.bounds: 'No'
-data.real.pi.leibniz: No mathlib4#4766 f2ce6086713c78a7f880485f7917ea547a215982
+data.real.pi.leibniz: Yes mathlib4#4766 f2ce6086713c78a7f880485f7917ea547a215982
 data.real.pi.wallis: 'No'
 data.real.pointwise: Yes mathlib4#2196 dde670c9a3f503647fd5bfdf1037bad526d3397a
 data.real.sign: Yes mathlib4#1618 9003f28797c0664a49e4179487267c494477d853
@@ -1896,7 +1896,7 @@ geometry.euclidean.angle.sphere: 'No'
 geometry.euclidean.angle.unoriented.affine: Yes mathlib4#4400 46b633fd842bef9469441c0209906f6dddd2b4f5
 geometry.euclidean.angle.unoriented.basic: Yes mathlib4#4376 46b633fd842bef9469441c0209906f6dddd2b4f5
 geometry.euclidean.angle.unoriented.conformal: Yes mathlib4#4397 46b633fd842bef9469441c0209906f6dddd2b4f5
-geometry.euclidean.angle.unoriented.right_angle: No mathlib4#4767 46b633fd842bef9469441c0209906f6dddd2b4f5
+geometry.euclidean.angle.unoriented.right_angle: Yes mathlib4#4767 46b633fd842bef9469441c0209906f6dddd2b4f5
 geometry.euclidean.basic: Yes mathlib4#4406 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
 geometry.euclidean.circumcenter: No mathlib4#4446 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
 geometry.euclidean.inversion: Yes mathlib4#4375 46b633fd842bef9469441c0209906f6dddd2b4f5
@@ -2230,7 +2230,7 @@ measure_theory.covering.one_dim: 'No'
 measure_theory.covering.vitali: Yes mathlib4#4178 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.covering.vitali_family: Yes mathlib4#3867 f2ce6086713c78a7f880485f7917ea547a215982
 measure_theory.decomposition.jordan: Yes mathlib4#4500 70a4f2197832bceab57d7f41379b2592d1110570
-measure_theory.decomposition.lebesgue: No mathlib4#4736 b2ff9a3d7a15fd5b0f060b135421d6a89a999c2f
+measure_theory.decomposition.lebesgue: Yes mathlib4#4736 b2ff9a3d7a15fd5b0f060b135421d6a89a999c2f
 measure_theory.decomposition.radon_nikodym: 'No'
 measure_theory.decomposition.signed_hahn: Yes mathlib4#4480 bc7d81beddb3d6c66f71449c5bc76c38cb77cf9e
 measure_theory.decomposition.unsigned_hahn: Yes mathlib4#3870 0f1becb755b3d008b242c622e248a70556ad19e6
@@ -2292,7 +2292,7 @@ measure_theory.integral.layercake: 'No'
 measure_theory.integral.lebesgue: Yes mathlib4#4058 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.integral.lebesgue_normed_space: Yes mathlib4#4189 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.integral.mean_inequalities: Yes mathlib4#4337 13bf7613c96a9fd66a81b9020a82cad9a6ea1fcf
-measure_theory.integral.peak_function: No mathlib4#4772 13b0d72fd8533ba459ac66e9a885e35ffabb32b2
+measure_theory.integral.peak_function: Yes mathlib4#4772 13b0d72fd8533ba459ac66e9a885e35ffabb32b2
 measure_theory.integral.periodic: 'No'
 measure_theory.integral.riesz_markov_kakutani: Yes mathlib4#4195 b2ff9a3d7a15fd5b0f060b135421d6a89a999c2f
 measure_theory.integral.set_integral: Yes mathlib4#4690 24e0c85412ff6adbeca08022c25ba4876eedf37a
@@ -2313,7 +2313,7 @@ measure_theory.measure.haar.basic: Yes mathlib4#4517 fd5edc43dc4f10b85abfe544b88
 measure_theory.measure.haar.inner_product_space: Yes mathlib4#4708 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.measure.haar.normed_space: Yes mathlib4#4704 b84aee748341da06a6d78491367e2c0e9f15e8a5
 measure_theory.measure.haar.of_basis: Yes mathlib4#4523 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
-measure_theory.measure.haar.quotient: No mathlib4#4770 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+measure_theory.measure.haar.quotient: Yes mathlib4#4770 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.measure.hausdorff: 'No Please wait for mathlib3#18981
 
   '
@@ -2576,7 +2576,7 @@ probability.density: 'No'
 probability.ident_distrib: 'No'
 probability.independence.basic: Yes mathlib4#4557 2f8347015b12b0864dfaf366ec4909eb70c78740
 probability.independence.zero_one: Yes mathlib4#4606 2f8347015b12b0864dfaf366ec4909eb70c78740
-probability.integration: No mathlib4#4759 2f8347015b12b0864dfaf366ec4909eb70c78740
+probability.integration: Yes mathlib4#4759 2f8347015b12b0864dfaf366ec4909eb70c78740
 probability.kernel.basic: 'No'
 probability.kernel.composition: 'No'
 probability.kernel.cond_cdf: 'No'
