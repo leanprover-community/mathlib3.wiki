@@ -111,7 +111,17 @@ algebra.algebra.restrict_scalars:
     commit: c310cfdc40da4d99a10a58c33a95360ef9e6e0bf
     repo: leanprover-community/mathlib
 algebra.algebra.spectrum:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Algebra/Spectrum.lean
+  mathlib4_pr: 4778
   ported: false
+  source:
+    commit: 58a272265b5e05f258161260dd2c5d247213cbd3
+    repo: leanprover-community/mathlib
 algebra.algebra.subalgebra.basic:
   mathlib4_file: Mathlib/Algebra/Algebra/Subalgebra/Basic.lean
   mathlib4_pr: 2743
@@ -6814,10 +6824,10 @@ category_theory.monoidal.Mod_:
   ported: false
 category_theory.monoidal.Mon_:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Mon_.lean
   mathlib4_pr: 4763
   ported: false
@@ -6965,10 +6975,10 @@ category_theory.monoidal.skeleton:
   ported: false
 category_theory.monoidal.subcategory:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Subcategory.lean
   mathlib4_pr: 4769
   ported: false
@@ -14853,8 +14863,8 @@ measure_theory.measure.portmanteau:
   ported: false
 measure_theory.measure.probability_measure:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Measure/ProbabilityMeasure.lean
@@ -15100,7 +15110,17 @@ number_theory.bernoulli_polynomials:
     commit: ca3d21f7f4fd613c2a3c54ac7871163e1e5ecb3a
     repo: leanprover-community/mathlib
 number_theory.bertrand:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/NumberTheory/Bertrand.lean
+  mathlib4_pr: 4777
   ported: false
+  source:
+    commit: a16665637b378379689c566204817ae792ac8b39
+    repo: leanprover-community/mathlib
 number_theory.class_number.admissible_abs:
   mathlib4_file: Mathlib/NumberTheory/ClassNumber/AdmissibleAbs.lean
   mathlib4_pr: 2372

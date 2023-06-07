@@ -50,7 +50,7 @@ algebra.algebra.operations: Yes mathlib4#2568 27b54c47c3137250a521aa64e9f1db90be
 algebra.algebra.pi: Yes mathlib4#2549 b16045e4bf61c6fd619a1a68854ab3d605dcd017
 algebra.algebra.prod: Yes mathlib4#2383 28aa996fc6fb4317f0083c4e6daf79878d81be33
 algebra.algebra.restrict_scalars: Yes mathlib4#2563 c310cfdc40da4d99a10a58c33a95360ef9e6e0bf
-algebra.algebra.spectrum: 'No'
+algebra.algebra.spectrum: No mathlib4#4778 58a272265b5e05f258161260dd2c5d247213cbd3
 algebra.algebra.subalgebra.basic: Yes mathlib4#2743 8130e5155d637db35907c272de9aec9dc851c03a
 algebra.algebra.subalgebra.pointwise: Yes mathlib4#2913 b2c707cd190a58ea0565c86695a19e99ccecc215
 algebra.algebra.subalgebra.tower: Yes mathlib4#2790 a35ddf20601f85f78cd57e7f5b09ed528d71b7af
@@ -2360,7 +2360,7 @@ number_theory.arithmetic_function: Yes mathlib4#4358 e8638a0fcaf73e4500469f368ef
 number_theory.basic: Yes mathlib4#2773 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
 number_theory.bernoulli: Yes mathlib4#4259 2196ab363eb097c008d4497125e0dde23fb36db2
 number_theory.bernoulli_polynomials: No mathlib4#4352 ca3d21f7f4fd613c2a3c54ac7871163e1e5ecb3a
-number_theory.bertrand: 'No'
+number_theory.bertrand: No mathlib4#4777 a16665637b378379689c566204817ae792ac8b39
 number_theory.class_number.admissible_abs: Yes mathlib4#2372 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
 number_theory.class_number.admissible_absolute_value: Yes mathlib4#1941 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 number_theory.class_number.admissible_card_pow_degree: Yes mathlib4#4158 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
