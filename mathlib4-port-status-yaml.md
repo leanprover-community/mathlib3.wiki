@@ -3792,17 +3792,7 @@ analysis.calculus.parametric_integral:
     commit: 8f9fea08977f7e450770933ee6abb20733b47c92
     repo: leanprover-community/mathlib
 analysis.calculus.parametric_interval_integral:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Analysis/Calculus/ParametricIntervalIntegral.lean
-  mathlib4_pr: 4782
   ported: false
-  source:
-    commit: f2ce6086713c78a7f880485f7917ea547a215982
-    repo: leanprover-community/mathlib
 analysis.calculus.series:
   mathlib4_file: Mathlib/Analysis/Calculus/Series.lean
   mathlib4_pr: 4657
@@ -14642,17 +14632,7 @@ measure_theory.integral.integrable_on:
 measure_theory.integral.integral_eq_improper:
   ported: false
 measure_theory.integral.interval_average:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/MeasureTheory/Integral/IntervalAverage.lean
-  mathlib4_pr: 4783
   ported: false
-  source:
-    commit: 9003f28797c0664a49e4179487267c494477d853
-    repo: leanprover-community/mathlib
 measure_theory.integral.interval_integral:
   mathlib4_file: Mathlib/MeasureTheory/Integral/IntervalIntegral.lean
   mathlib4_pr: 4710
