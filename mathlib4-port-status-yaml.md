@@ -16360,6 +16360,11 @@ probability.independence.zero_one:
     commit: 2f8347015b12b0864dfaf366ec4909eb70c78740
     repo: leanprover-community/mathlib
 probability.integration:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Probability/Integration.lean
   mathlib4_pr: 4759
   ported: false
