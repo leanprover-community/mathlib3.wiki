@@ -1720,15 +1720,15 @@ data.rat.meta_defs: 'No'
 data.rat.nnrat: Yes mathlib4#2392 b3f4f007a962e3787aa0f3b5c7942a1317f7d88e
 data.rat.order: Yes mathlib4#733 a59dad53320b73ef180174aae867addd707ef00e
 data.rat.sqrt: Yes mathlib4#1252 46a64b5b4268c594af770c44d9e502afc6a515cb
-data.rbmap.basic: No WIP @digama0
-data.rbmap.default: No WIP @digama0 do not port default files
-data.rbtree.basic: No WIP @digama0
-data.rbtree.default_lt: No WIP @digama0
-data.rbtree.find: No WIP @digama0
-data.rbtree.init: No WIP @digama0
-data.rbtree.insert: No WIP @digama0
-data.rbtree.main: No WIP @digama0
-data.rbtree.min_max: No WIP @digama0
+data.rbmap.basic: No essentially already ported to Std4
+data.rbmap.default: No do not port default files
+data.rbtree.basic: No essentially already ported to Std4
+data.rbtree.default_lt: No essentially already ported to Std4
+data.rbtree.find: No essentially already ported to Std4
+data.rbtree.init: No essentially already ported to Std4
+data.rbtree.insert: No essentially already ported to Std4
+data.rbtree.main: No essentially already ported to Std4
+data.rbtree.min_max: No essentially already ported to Std4
 data.real.basic: Yes mathlib4#1514 cb42593171ba005beaaf4549fcfe0dece9ada4c9
 data.real.cardinality: Yes mathlib4#3312 7e7aaccf9b0182576cabdde36cf1b5ad3585b70d
 data.real.cau_seq: Yes mathlib4#1124 9116dd6709f303dcf781632e15fdef382b0fc579

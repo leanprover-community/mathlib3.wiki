@@ -11132,40 +11132,48 @@ data.rat.sqrt:
     repo: leanprover-community/mathlib
 data.rbmap.basic:
   comment:
-    message: WIP @digama0
+    message: essentially already ported to Std4
+    should_port: false
   ported: false
 data.rbmap.default:
   comment:
-    message: WIP @digama0 do not port default files
+    message: do not port default files
     should_port: false
   ported: false
 data.rbtree.basic:
   comment:
-    message: WIP @digama0
+    message: essentially already ported to Std4
+    should_port: false
   ported: false
 data.rbtree.default_lt:
   comment:
-    message: WIP @digama0
+    message: essentially already ported to Std4
+    should_port: false
   ported: false
 data.rbtree.find:
   comment:
-    message: WIP @digama0
+    message: essentially already ported to Std4
+    should_port: false
   ported: false
 data.rbtree.init:
   comment:
-    message: WIP @digama0
+    message: essentially already ported to Std4
+    should_port: false
   ported: false
 data.rbtree.insert:
   comment:
-    message: WIP @digama0
+    message: essentially already ported to Std4
+    should_port: false
   ported: false
 data.rbtree.main:
   comment:
-    message: WIP @digama0
+    message: essentially already ported to Std4
+    should_port: false
   ported: false
 data.rbtree.min_max:
   comment:
-    message: WIP @digama0
+    message: essentially already ported to Std4
+    should_port: false
   ported: false
 data.real.basic:
   mathlib4_file: Mathlib/Data/Real/Basic.lean
