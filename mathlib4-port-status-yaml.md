@@ -3767,10 +3767,10 @@ analysis.calculus.mean_value:
     repo: leanprover-community/mathlib
 analysis.calculus.monotone:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Calculus/Monotone.lean
   mathlib4_pr: 4792
   ported: false
@@ -7082,7 +7082,17 @@ category_theory.pi.basic:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
 category_theory.preadditive.Mat:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Preadditive/Mat.lean
+  mathlib4_pr: 4796
   ported: false
+  source:
+    commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
+    repo: leanprover-community/mathlib
 category_theory.preadditive.additive_functor:
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/AdditiveFunctor.lean
   mathlib4_pr: 2779
@@ -17442,10 +17452,10 @@ ring_theory.ring_invo:
     repo: leanprover-community/mathlib
 ring_theory.roots_of_unity.basic:
   labels:
-  - color: cc317c
-    name: help-wanted
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/RootsOfUnity/Basic.lean
   mathlib4_pr: 4677
   ported: false
