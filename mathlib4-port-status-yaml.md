@@ -2200,8 +2200,8 @@ algebra.order.hom.ring:
     repo: leanprover-community/mathlib
 algebra.order.interval:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   - color: 33DBEC
