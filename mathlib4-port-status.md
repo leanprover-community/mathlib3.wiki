@@ -2424,7 +2424,7 @@ number_theory.prime_counting: 'No'
 number_theory.primes_congruent_one: 'No'
 number_theory.primorial: Yes mathlib4#2137 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 number_theory.pythagorean_triples: Yes mathlib4#3022 e8638a0fcaf73e4500469f368ef9494e495099b3
-number_theory.ramification_inertia: 'No'
+number_theory.ramification_inertia: No mathlib4#4795 039a089d2a4b93c761b234f3e5f5aeb752bac60f
 number_theory.sum_four_squares: Yes mathlib4#4604 bd9851ca476957ea4549eb19b40e7b5ade9428cc
 number_theory.sum_two_squares: 'No'
 number_theory.von_mangoldt: Yes mathlib4#4494 c946d6097a6925ad16d7ec55677bbc977f9846de
