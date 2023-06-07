@@ -14466,14 +14466,9 @@ measure_theory.function.l1_space:
     commit: 13b0d72fd8533ba459ac66e9a885e35ffabb32b2
     repo: leanprover-community/mathlib
 measure_theory.function.l2_space:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Function/L2Space.lean
   mathlib4_pr: 4737
-  ported: false
+  ported: true
   source:
     commit: 83a66c8775fa14ee5180c85cab98e970956401ad
     repo: leanprover-community/mathlib
