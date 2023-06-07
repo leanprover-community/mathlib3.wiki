@@ -772,7 +772,7 @@ analysis.normed_space.multilinear: Yes mathlib4#4057 284fdd2962e67d2932fa3a79ce1
 analysis.normed_space.operator_norm: Yes mathlib4#3903 f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
 analysis.normed_space.pi_Lp: Yes mathlib4#4345 9d013ad8430ddddd350cff5c3db830278ded3c79
 analysis.normed_space.pointwise: Yes mathlib4#3479 bc91ed7093bf098d253401e69df601fc33dde156
-analysis.normed_space.quaternion_exponential: No mathlib4#4756 f0c8bf9245297a541f468be517f1bde6195105e9
+analysis.normed_space.quaternion_exponential: Yes mathlib4#4756 f0c8bf9245297a541f468be517f1bde6195105e9
 analysis.normed_space.ray: Yes mathlib4#3392 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 analysis.normed_space.riesz_lemma: Yes mathlib4#3397 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.normed_space.spectrum: 'No'
@@ -828,7 +828,7 @@ analysis.special_functions.sqrt: Yes mathlib4#4529 f2ce6086713c78a7f880485f7917e
 analysis.special_functions.stirling: 'No'
 analysis.special_functions.trigonometric.angle: Yes mathlib4#4040 213b0cff7bc5ab6696ee07cceec80829ce42efec
 analysis.special_functions.trigonometric.arctan: Yes mathlib4#4750 f2ce6086713c78a7f880485f7917ea547a215982
-analysis.special_functions.trigonometric.arctan_deriv: No mathlib4#4766 f2ce6086713c78a7f880485f7917ea547a215982
+analysis.special_functions.trigonometric.arctan_deriv: Yes mathlib4#4764 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.special_functions.trigonometric.basic: Yes mathlib4#4015 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.special_functions.trigonometric.bounds: 'No'
 analysis.special_functions.trigonometric.chebyshev: Yes mathlib4#3764 2c1d8ca2812b64f88992a5294ea3dba144755cd1
@@ -2241,7 +2241,7 @@ measure_theory.function.ae_measurable_sequence: Yes mathlib4#3803 d003c55042c3cd
 measure_theory.function.conditional_expectation.basic: 'No'
 measure_theory.function.conditional_expectation.indicator: 'No'
 measure_theory.function.conditional_expectation.real: 'No'
-measure_theory.function.continuous_map_dense: No mathlib4#4760 e0736bb5b48bdadbca19dbd857e12bee38ccfbb8
+measure_theory.function.continuous_map_dense: Yes mathlib4#4760 e0736bb5b48bdadbca19dbd857e12bee38ccfbb8
 measure_theory.function.convergence_in_measure: Yes mathlib4#4484 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 measure_theory.function.egorov: Yes mathlib4#4333 f2ce6086713c78a7f880485f7917ea547a215982
 measure_theory.function.ess_sup: Yes mathlib4#4098 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
@@ -2259,7 +2259,7 @@ measure_theory.function.lp_space: Yes mathlib4#4341 c4015acc0a223449d44061e27dda
 measure_theory.function.simple_func: Yes mathlib4#4043 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.function.simple_func_dense: Yes mathlib4#4099 7317149f12f55affbc900fc873d0d422485122b9
 measure_theory.function.simple_func_dense_lp: Yes mathlib4#4521 5a2df4cd59cb31e97a516d4603a14bed5c2f9425
-measure_theory.function.special_functions.arctan: No mathlib4#4754 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+measure_theory.function.special_functions.arctan: Yes mathlib4#4754 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.function.special_functions.basic: Yes mathlib4#4175 83a66c8775fa14ee5180c85cab98e970956401ad
 measure_theory.function.special_functions.inner: Yes mathlib4#4377 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.function.special_functions.is_R_or_C: Yes mathlib4#4194 83a66c8775fa14ee5180c85cab98e970956401ad
@@ -3031,7 +3031,7 @@ topology.omega_complete_partial_order: Yes mathlib4#2034 2705404e701abc6b3127da9
 topology.order: Yes mathlib4#1843 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.order.basic: Yes mathlib4#2052 c985ae9840e06836a71db38de372f20acb49b790
 topology.order.hom.basic: Yes mathlib4#2138 0a0ec35061ed9960bf0e7ffb0335f44447b58977
-topology.order.hom.esakia: No mathlib4#3108 9822b65bfc4ac74537d77ae318d27df1df662471
+topology.order.hom.esakia: Yes mathlib4#3108 9822b65bfc4ac74537d77ae318d27df1df662471
 topology.order.lattice: Yes mathlib4#2129 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 topology.order.lower_topology: Yes mathlib4#2163 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 topology.order.priestley: Yes mathlib4#2070 4c19a16e4b705bf135cf9a80ac18fcc99c438514

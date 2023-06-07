@@ -4805,14 +4805,9 @@ analysis.normed_space.pointwise:
     commit: bc91ed7093bf098d253401e69df601fc33dde156
     repo: leanprover-community/mathlib
 analysis.normed_space.quaternion_exponential:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/QuaternionExponential.lean
   mathlib4_pr: 4756
-  ported: false
+  ported: true
   source:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
@@ -5115,18 +5110,9 @@ analysis.special_functions.trigonometric.arctan:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.arctan_deriv:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/ArctanDeriv.lean
-  mathlib4_pr: 4766
-  ported: false
+  mathlib4_pr: 4764
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
@@ -7304,6 +7290,8 @@ category_theory.sites.compatible_plus:
   labels:
   - color: cc317c
     name: help-wanted
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Sites/CompatiblePlus.lean
@@ -14318,14 +14306,9 @@ measure_theory.function.conditional_expectation.indicator:
 measure_theory.function.conditional_expectation.real:
   ported: false
 measure_theory.function.continuous_map_dense:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Function/ContinuousMapDense.lean
   mathlib4_pr: 4760
-  ported: false
+  ported: true
   source:
     commit: e0736bb5b48bdadbca19dbd857e12bee38ccfbb8
     repo: leanprover-community/mathlib
@@ -14434,14 +14417,9 @@ measure_theory.function.simple_func_dense_lp:
     commit: 5a2df4cd59cb31e97a516d4603a14bed5c2f9425
     repo: leanprover-community/mathlib
 measure_theory.function.special_functions.arctan:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Function/SpecialFunctions/Arctan.lean
   mathlib4_pr: 4754
-  ported: false
+  ported: true
   source:
     commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
     repo: leanprover-community/mathlib
@@ -16438,6 +16416,8 @@ representation_theory.Action:
     repo: leanprover-community/mathlib
 representation_theory.Rep:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: e899cd
     name: WIP
   - color: 006B75
@@ -19161,14 +19141,9 @@ topology.order.hom.basic:
     commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
     repo: leanprover-community/mathlib
 topology.order.hom.esakia:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Order/Hom/Esakia.lean
   mathlib4_pr: 3108
-  ported: false
+  ported: true
   source:
     commit: 9822b65bfc4ac74537d77ae318d27df1df662471
     repo: leanprover-community/mathlib
