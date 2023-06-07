@@ -2182,6 +2182,8 @@ algebra.order.interval:
   labels:
   - color: cc317c
     name: help-wanted
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Order/Interval.lean
@@ -3435,8 +3437,8 @@ analysis.calculus.bump_function_findim:
   ported: false
 analysis.calculus.bump_function_inner:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Calculus/BumpFunctionInner.lean
@@ -5130,10 +5132,10 @@ analysis.special_functions.trigonometric.basic:
     repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.bounds:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Bounds.lean
   mathlib4_pr: 4768
   ported: false
@@ -14266,10 +14268,10 @@ measure_theory.decomposition.jordan:
     repo: leanprover-community/mathlib
 measure_theory.decomposition.lebesgue:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Decomposition/Lebesgue.lean
   mathlib4_pr: 4736
   ported: false
@@ -14632,12 +14634,10 @@ measure_theory.integral.mean_inequalities:
     repo: leanprover-community/mathlib
 measure_theory.integral.peak_function:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Integral/PeakFunction.lean
   mathlib4_pr: 4772
   ported: false
@@ -14776,10 +14776,10 @@ measure_theory.measure.haar.of_basis:
     repo: leanprover-community/mathlib
 measure_theory.measure.haar.quotient:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Measure/Haar/Quotient.lean
   mathlib4_pr: 4770
   ported: false
