@@ -14212,10 +14212,12 @@ measure_theory.covering.density_theorem:
   ported: false
 measure_theory.covering.differentiation:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Covering/Differentiation.lean
   mathlib4_pr: 4779
   ported: false
@@ -14255,7 +14257,19 @@ measure_theory.decomposition.lebesgue:
     commit: b2ff9a3d7a15fd5b0f060b135421d6a89a999c2f
     repo: leanprover-community/mathlib
 measure_theory.decomposition.radon_nikodym:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/MeasureTheory/Decomposition/RadonNikodym.lean
+  mathlib4_pr: 4781
   ported: false
+  source:
+    commit: fc75855907eaa8ff39791039710f567f37d4556f
+    repo: leanprover-community/mathlib
 measure_theory.decomposition.signed_hahn:
   mathlib4_file: Mathlib/MeasureTheory/Decomposition/SignedHahn.lean
   mathlib4_pr: 4480
