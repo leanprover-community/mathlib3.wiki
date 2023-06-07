@@ -3775,8 +3775,6 @@ analysis.calculus.parametric_interval_integral:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/Calculus/ParametricIntervalIntegral.lean
   mathlib4_pr: 4782
   ported: false
@@ -14604,8 +14602,6 @@ measure_theory.integral.interval_average:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Integral/IntervalAverage.lean
   mathlib4_pr: 4783
   ported: false
