@@ -4806,10 +4806,10 @@ analysis.normed_space.pointwise:
     repo: leanprover-community/mathlib
 analysis.normed_space.quaternion_exponential:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/QuaternionExponential.lean
   mathlib4_pr: 4756
   ported: false
@@ -14241,6 +14241,8 @@ measure_theory.decomposition.lebesgue:
   labels:
   - color: cc317c
     name: help-wanted
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Decomposition/Lebesgue.lean
@@ -14301,10 +14303,10 @@ measure_theory.function.conditional_expectation.real:
   ported: false
 measure_theory.function.continuous_map_dense:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Function/ContinuousMapDense.lean
   mathlib4_pr: 4760
   ported: false
@@ -14417,10 +14419,10 @@ measure_theory.function.simple_func_dense_lp:
     repo: leanprover-community/mathlib
 measure_theory.function.special_functions.arctan:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Function/SpecialFunctions/Arctan.lean
   mathlib4_pr: 4754
   ported: false
@@ -14709,10 +14711,10 @@ measure_theory.measure.doubling:
     repo: leanprover-community/mathlib
 measure_theory.measure.finite_measure:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Measure/FiniteMeasure.lean
   mathlib4_pr: 4747
   ported: false
@@ -19137,10 +19139,10 @@ topology.order.hom.basic:
     repo: leanprover-community/mathlib
 topology.order.hom.esakia:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Order/Hom/Esakia.lean
   mathlib4_pr: 3108
   ported: false
