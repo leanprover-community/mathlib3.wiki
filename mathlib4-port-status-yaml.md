@@ -3434,6 +3434,11 @@ analysis.calculus.affine_map:
 analysis.calculus.bump_function_findim:
   ported: false
 analysis.calculus.bump_function_inner:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Calculus/BumpFunctionInner.lean
   mathlib4_pr: 4745
   ported: false
@@ -5129,8 +5134,6 @@ analysis.special_functions.trigonometric.bounds:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Bounds.lean
   mathlib4_pr: 4768
   ported: false
@@ -6979,8 +6982,6 @@ category_theory.monoidal.subcategory:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Subcategory.lean
   mathlib4_pr: 4769
   ported: false
@@ -13884,8 +13885,6 @@ linear_algebra.tensor_algebra.basic:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/LinearAlgebra/TensorAlgebra/Basic.lean
   mathlib4_pr: 3600
   ported: false
@@ -17771,10 +17770,16 @@ set_theory.zfc.ordinal:
 testing.slim_check.functions:
   ported: false
 testing.slim_check.gen:
+  comment:
+    message: already manually ported
   ported: false
 testing.slim_check.sampleable:
+  comment:
+    message: already manually ported
   ported: false
 testing.slim_check.testable:
+  comment:
+    message: already manually ported
   ported: false
 topology.G_delta:
   mathlib4_file: Mathlib/Topology/GDelta.lean
