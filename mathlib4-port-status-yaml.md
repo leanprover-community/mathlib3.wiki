@@ -13280,7 +13280,11 @@ linear_algebra.dual:
   source:
     commit: b1c017582e9f18d8494e5c18602a8cb4a6f843ac
     repo: leanprover-community/mathlib
-linear_algebra.eigenspace:
+linear_algebra.eigenspace.basic:
+  ported: false
+linear_algebra.eigenspace.is_alg_closed:
+  ported: false
+linear_algebra.eigenspace.minpoly:
   ported: false
 linear_algebra.exterior_algebra.basic:
   ported: false
