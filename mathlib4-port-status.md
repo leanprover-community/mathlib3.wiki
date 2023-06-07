@@ -883,7 +883,7 @@ category_theory.balanced: Yes mathlib4#2313 32253a1a1071173b33dc7d6a218cf722c6fe
 category_theory.bicategory.End: Yes mathlib4#2454 6abb6de90754c5613a3aab6261eea9e5c72d539d
 category_theory.bicategory.basic: Yes mathlib4#2126 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 category_theory.bicategory.coherence: Yes mathlib4#4062 f187f1074fa1857c94589cc653c786cadc4c35ff
-category_theory.bicategory.coherence_tactic: 'No'
+category_theory.bicategory.coherence_tactic: Yes mathlib4#4610 3d7987cda72abc473c7cdbbb075170e9ac620042
 category_theory.bicategory.free: Yes mathlib4#2482 3d7987cda72abc473c7cdbbb075170e9ac620042
 category_theory.bicategory.functor: Yes mathlib4#2301 369525b73f229ccd76a6ec0e0e0bf2be57599768
 category_theory.bicategory.functor_bicategory: 'No'
@@ -1087,7 +1087,7 @@ category_theory.monoidal.Mon_: Yes mathlib4#4763 a836c6dba9bd1ee2a0cdc9af0006a59
 category_theory.monoidal.braided: Yes mathlib4#4560 2efd2423f8d25fa57cf7a179f5d8652ab4d0df44
 category_theory.monoidal.category: Yes mathlib4#2318 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.monoidal.center: 'No'
-category_theory.monoidal.coherence: 'No'
+category_theory.monoidal.coherence: Yes mathlib4#4357 f187f1074fa1857c94589cc653c786cadc4c35ff
 category_theory.monoidal.coherence_lemmas: Yes mathlib4#4359 b8b8bf3ea0c625fa1f950034a184e07c67f7bcfe
 category_theory.monoidal.discrete: Yes mathlib4#3038 8a0e71287eb4c80e87f72e8c174835f360a6ddd9
 category_theory.monoidal.free.basic: Yes mathlib4#2808 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
@@ -1472,7 +1472,8 @@ data.int.succ_pred: Yes mathlib4#1543 9003f28797c0664a49e4179487267c494477d853
 data.int.units: Yes mathlib4#807 641b6a82006416ec431b2987b354af9311fed4f2
 data.is_R_or_C.basic: Yes mathlib4#3654 3f655f5297b030a87d641ad4e825af8d9679eb0b
 data.is_R_or_C.lemmas: Yes mathlib4#4141 468b141b14016d54b479eb7a0fff1e360b7e3cf6
-data.json: No is ported to `Mathlib.Lean.Json`
+data.json: Yes mathlib4#4538 b93a64dac6f7e8f10164b867ac329dda0747e075 is ported to
+  `Mathlib.Lean.Json`
 data.lazy_list: Yes mathlib4#686 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
 data.lazy_list.basic: Yes mathlib4#1776 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 data.list.alist: Yes mathlib4#1530 f808feb6c18afddb25e66a71d317643cf7fb5fbb
@@ -1616,7 +1617,7 @@ data.nat.periodic: Yes mathlib4#2235 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 data.nat.pow: Yes mathlib4#1050 3e00d81bdcbf77c8188bbd18f5524ddc3ed8cac6
 data.nat.prime: Yes mathlib4#1156 8631e2d5ea77f6c13054d9151d82b83069680cb1
 data.nat.prime_fin: Yes mathlib4#1759 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
-data.nat.prime_norm_num: Yes mathlib4#4253 10b4e499f43088dd3bb7b5796184ad5216648ab1
+data.nat.prime_norm_num: Yes mathlib4#3892 10b4e499f43088dd3bb7b5796184ad5216648ab1
   meta code, do not port directly, instead rewrite the tactic
 data.nat.psub: Yes mathlib4#806 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 data.nat.set: Yes mathlib4#961 cf9386b56953fb40904843af98b7a80757bbe7f9

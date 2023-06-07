@@ -5517,7 +5517,12 @@ category_theory.bicategory.coherence:
     commit: f187f1074fa1857c94589cc653c786cadc4c35ff
     repo: leanprover-community/mathlib
 category_theory.bicategory.coherence_tactic:
-  ported: false
+  mathlib4_file: Mathlib/Tactic/CategoryTheory/BicategoryCoherence.lean
+  mathlib4_pr: 4610
+  ported: true
+  source:
+    commit: 3d7987cda72abc473c7cdbbb075170e9ac620042
+    repo: leanprover-community/mathlib
 category_theory.bicategory.free:
   mathlib4_file: Mathlib/CategoryTheory/Bicategory/Free.lean
   mathlib4_pr: 2482
@@ -6854,7 +6859,12 @@ category_theory.monoidal.category:
 category_theory.monoidal.center:
   ported: false
 category_theory.monoidal.coherence:
-  ported: false
+  mathlib4_file: Mathlib/Tactic/CategoryTheory/Coherence.lean
+  mathlib4_pr: 4357
+  ported: true
+  source:
+    commit: f187f1074fa1857c94589cc653c786cadc4c35ff
+    repo: leanprover-community/mathlib
 category_theory.monoidal.coherence_lemmas:
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/CoherenceLemmas.lean
   mathlib4_pr: 4359
@@ -9434,7 +9444,12 @@ data.json:
   comment:
     message: is ported to `Mathlib.Lean.Json`
     should_port: false
-  ported: false
+  mathlib4_file: Mathlib/Lean/Json.lean
+  mathlib4_pr: 4538
+  ported: true
+  source:
+    commit: b93a64dac6f7e8f10164b867ac329dda0747e075
+    repo: leanprover-community/mathlib
 data.lazy_list:
   mathlib4_file: Mathlib/Data/LazyList.lean
   mathlib4_pr: 686
@@ -10427,8 +10442,8 @@ data.nat.prime_fin:
 data.nat.prime_norm_num:
   comment:
     message: meta code, do not port directly, instead rewrite the tactic
-  mathlib4_file: Mathlib/Data/Nat/PrimeNormNum.lean
-  mathlib4_pr: 4253
+  mathlib4_file: Mathlib/Tactic/NormNum/Prime.lean
+  mathlib4_pr: 3892
   ported: true
   source:
     commit: 10b4e499f43088dd3bb7b5796184ad5216648ab1
