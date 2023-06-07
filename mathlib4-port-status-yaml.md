@@ -41,25 +41,75 @@
 
 ```
 algebra.abs:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Abs.lean
+  mathlib4_pr: 477
+  ported: true
+  source:
+    commit: c4658a649d216f57e99621708b09dcb3dcccbd23
+    repo: leanprover-community/mathlib
 algebra.add_torsor:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/AddTorsor.lean
+  mathlib4_pr: 1542
+  ported: true
+  source:
+    commit: 9003f28797c0664a49e4179487267c494477d853
+    repo: leanprover-community/mathlib
 algebra.algebra.basic:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Algebra/Basic.lean
+  mathlib4_pr: 2244
+  ported: true
+  source:
+    commit: 36b8aa61ea7c05727161f96a0532897bd72aedab
+    repo: leanprover-community/mathlib
 algebra.algebra.bilinear:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Algebra/Bilinear.lean
+  mathlib4_pr: 2552
+  ported: true
+  source:
+    commit: 657df4339ae6ceada048c8a2980fb10e393143ec
+    repo: leanprover-community/mathlib
 algebra.algebra.equiv:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Algebra/Equiv.lean
+  mathlib4_pr: 2413
+  ported: true
+  source:
+    commit: bd9851ca476957ea4549eb19b40e7b5ade9428cc
+    repo: leanprover-community/mathlib
 algebra.algebra.hom:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Algebra/Hom.lean
+  mathlib4_pr: 2371
+  ported: true
+  source:
+    commit: e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
+    repo: leanprover-community/mathlib
 algebra.algebra.operations:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Algebra/Operations.lean
+  mathlib4_pr: 2568
+  ported: true
+  source:
+    commit: 27b54c47c3137250a521aa64e9f1db90be5f6a26
+    repo: leanprover-community/mathlib
 algebra.algebra.pi:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Algebra/Pi.lean
+  mathlib4_pr: 2549
+  ported: true
+  source:
+    commit: b16045e4bf61c6fd619a1a68854ab3d605dcd017
+    repo: leanprover-community/mathlib
 algebra.algebra.prod:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Algebra/Prod.lean
+  mathlib4_pr: 2383
+  ported: true
+  source:
+    commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
+    repo: leanprover-community/mathlib
 algebra.algebra.restrict_scalars:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Algebra/RestrictScalars.lean
+  mathlib4_pr: 2563
+  ported: true
+  source:
+    commit: c310cfdc40da4d99a10a58c33a95360ef9e6e0bf
+    repo: leanprover-community/mathlib
 algebra.algebra.spectrum:
   labels:
   - color: e899cd
@@ -73,37 +123,117 @@ algebra.algebra.spectrum:
     commit: 58a272265b5e05f258161260dd2c5d247213cbd3
     repo: leanprover-community/mathlib
 algebra.algebra.subalgebra.basic:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Algebra/Subalgebra/Basic.lean
+  mathlib4_pr: 2743
+  ported: true
+  source:
+    commit: 8130e5155d637db35907c272de9aec9dc851c03a
+    repo: leanprover-community/mathlib
 algebra.algebra.subalgebra.pointwise:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Algebra/Subalgebra/Pointwise.lean
+  mathlib4_pr: 2913
+  ported: true
+  source:
+    commit: b2c707cd190a58ea0565c86695a19e99ccecc215
+    repo: leanprover-community/mathlib
 algebra.algebra.subalgebra.tower:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Algebra/Subalgebra/Tower.lean
+  mathlib4_pr: 2790
+  ported: true
+  source:
+    commit: a35ddf20601f85f78cd57e7f5b09ed528d71b7af
+    repo: leanprover-community/mathlib
 algebra.algebra.tower:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Algebra/Tower.lean
+  mathlib4_pr: 2548
+  ported: true
+  source:
+    commit: 71150516f28d9826c7341f8815b31f7d8770c212
+    repo: leanprover-community/mathlib
 algebra.algebra.unitization:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Algebra/Unitization.lean
+  mathlib4_pr: 2892
+  ported: true
+  source:
+    commit: 8f66240cab125b938b327d3850169d490cfbcdd8
+    repo: leanprover-community/mathlib
 algebra.algebraic_card:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/AlgebraicCard.lean
+  mathlib4_pr: 4236
+  ported: true
+  source:
+    commit: 40494fe75ecbd6d2ec61711baa630cf0a7b7d064
+    repo: leanprover-community/mathlib
 algebra.associated:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Associated.lean
+  mathlib4_pr: 1098
+  ported: true
+  source:
+    commit: 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
+    repo: leanprover-community/mathlib
 algebra.big_operators.associated:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/BigOperators/Associated.lean
+  mathlib4_pr: 1943
+  ported: true
+  source:
+    commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+    repo: leanprover-community/mathlib
 algebra.big_operators.basic:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/BigOperators/Basic.lean
+  mathlib4_pr: 1628
+  ported: true
+  source:
+    commit: fa2309577c7009ea243cffdf990cd6c84f0ad497
+    repo: leanprover-community/mathlib
 algebra.big_operators.fin:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/BigOperators/Fin.lean
+  mathlib4_pr: 1848
+  ported: true
+  source:
+    commit: cc5dd6244981976cc9da7afc4eee5682b037a013
+    repo: leanprover-community/mathlib
 algebra.big_operators.finprod:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/BigOperators/Finprod.lean
+  mathlib4_pr: 1766
+  ported: true
+  source:
+    commit: d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
+    repo: leanprover-community/mathlib
 algebra.big_operators.finsupp:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/BigOperators/Finsupp.lean
+  mathlib4_pr: 1900
+  ported: true
+  source:
+    commit: 842328d9df7e96fd90fc424e115679c15fb23a71
+    repo: leanprover-community/mathlib
 algebra.big_operators.intervals:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/BigOperators/Intervals.lean
+  mathlib4_pr: 1901
+  ported: true
+  source:
+    commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+    repo: leanprover-community/mathlib
 algebra.big_operators.multiset.basic:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/BigOperators/Multiset/Basic.lean
+  mathlib4_pr: 1526
+  ported: true
+  source:
+    commit: 6c5f73fd6f6cc83122788a80a27cdd54663609f4
+    repo: leanprover-community/mathlib
 algebra.big_operators.multiset.lemmas:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/BigOperators/Multiset/Lemmas.lean
+  mathlib4_pr: 1536
+  ported: true
+  source:
+    commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+    repo: leanprover-community/mathlib
 algebra.big_operators.nat_antidiagonal:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/BigOperators/NatAntidiagonal.lean
+  mathlib4_pr: 1656
+  ported: true
+  source:
+    commit: 008205aa645b3f194c1da47025c5f110c8406eab
+    repo: leanprover-community/mathlib
 algebra.big_operators.norm_num:
   comment:
     message: '@Vierkantor work in progress on `norm_num-bigop` branch
@@ -111,17 +241,47 @@ algebra.big_operators.norm_num:
       '
   ported: false
 algebra.big_operators.option:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/BigOperators/Option.lean
+  mathlib4_pr: 1653
+  ported: true
+  source:
+    commit: 008205aa645b3f194c1da47025c5f110c8406eab
+    repo: leanprover-community/mathlib
 algebra.big_operators.order:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/BigOperators/Order.lean
+  mathlib4_pr: 1673
+  ported: true
+  source:
+    commit: 824f9ae93a4f5174d2ea948e2d75843dd83447bb
+    repo: leanprover-community/mathlib
 algebra.big_operators.pi:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/BigOperators/Pi.lean
+  mathlib4_pr: 1687
+  ported: true
+  source:
+    commit: fa2309577c7009ea243cffdf990cd6c84f0ad497
+    repo: leanprover-community/mathlib
 algebra.big_operators.ring:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/BigOperators/Ring.lean
+  mathlib4_pr: 1645
+  ported: true
+  source:
+    commit: b2c89893177f66a48daf993b7ba5ef7cddeff8c9
+    repo: leanprover-community/mathlib
 algebra.big_operators.ring_equiv:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/BigOperators/RingEquiv.lean
+  mathlib4_pr: 1647
+  ported: true
+  source:
+    commit: 008205aa645b3f194c1da47025c5f110c8406eab
+    repo: leanprover-community/mathlib
 algebra.bounds:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Bounds.lean
+  mathlib4_pr: 1452
+  ported: true
+  source:
+    commit: dd71334db81d0bd444af1ee339a29298bef40734
+    repo: leanprover-community/mathlib
 algebra.category.Algebra.basic:
   labels:
   - color: e899cd
@@ -141,47 +301,147 @@ algebra.category.Algebra.limits:
 algebra.category.BoolRing:
   ported: false
 algebra.category.Group.Z_Module_equivalence:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Category/GroupCat/ZModuleEquivalence.lean
+  mathlib4_pr: 3732
+  ported: true
+  source:
+    commit: bf1b813e20e108e8868341ca94bb3404a2506ae5
+    repo: leanprover-community/mathlib
 algebra.category.Group.abelian:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Category/GroupCat/Abelian.lean
+  mathlib4_pr: 4380
+  ported: true
+  source:
+    commit: f7baecbb54bd0f24f228576f97b1752fc3c9b318
+    repo: leanprover-community/mathlib
 algebra.category.Group.adjunctions:
   ported: false
 algebra.category.Group.basic:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Category/GroupCat/Basic.lean
+  mathlib4_pr: 3036
+  ported: true
+  source:
+    commit: 524793de15bc4c52ee32d254e7d7867c7176b3af
+    repo: leanprover-community/mathlib
 algebra.category.Group.biproducts:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Category/GroupCat/Biproducts.lean
+  mathlib4_pr: 4411
+  ported: true
+  source:
+    commit: 234ddfeaa5572bc13716dd215c6444410a679a8e
+    repo: leanprover-community/mathlib
 algebra.category.Group.colimits:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Category/GroupCat/Colimits.lean
+  mathlib4_pr: 3217
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 algebra.category.Group.epi_mono:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Category/GroupCat/EpiMono.lean
+  mathlib4_pr: 3871
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 algebra.category.Group.equivalence_Group_AddGroup:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Category/GroupCat/EquivalenceGroupAddGroup.lean
+  mathlib4_pr: 3861
+  ported: true
+  source:
+    commit: 47b51515e69f59bca5cf34ef456e6000fe205a69
+    repo: leanprover-community/mathlib
 algebra.category.Group.filtered_colimits:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Category/GroupCat/FilteredColimits.lean
+  mathlib4_pr: 4274
+  ported: true
+  source:
+    commit: c43486ecf2a5a17479a32ce09e4818924145e90e
+    repo: leanprover-community/mathlib
 algebra.category.Group.images:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Category/GroupCat/Images.lean
+  mathlib4_pr: 4403
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 algebra.category.Group.injective:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Category/GroupCat/Injective.lean
+  mathlib4_pr: 3908
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 algebra.category.Group.limits:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Category/GroupCat/Limits.lean
+  mathlib4_pr: 4148
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 algebra.category.Group.preadditive:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Category/GroupCat/Preadditive.lean
+  mathlib4_pr: 3144
+  ported: true
+  source:
+    commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
+    repo: leanprover-community/mathlib
 algebra.category.Group.subobject:
   ported: false
 algebra.category.Group.zero:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Category/GroupCat/Zero.lean
+  mathlib4_pr: 3092
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 algebra.category.GroupWithZero:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Category/GroupWithZeroCat.lean
+  mathlib4_pr: 3962
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 algebra.category.Module.abelian:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Abelian.lean
+  mathlib4_pr: 4299
+  ported: true
+  source:
+    commit: 09f981f72d43749f1fa072deade828d9c1e185bb
+    repo: leanprover-community/mathlib
 algebra.category.Module.adjunctions:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Adjunctions.lean
+  mathlib4_pr: 4457
+  ported: true
+  source:
+    commit: 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
+    repo: leanprover-community/mathlib
 algebra.category.Module.algebra:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Category/Module/Algebra.lean
+  mathlib4_pr: 4801
   ported: false
+  source:
+    commit: 1c775cc661988d96c477aa4ca6f7b5641a2a924b
+    repo: leanprover-community/mathlib
 algebra.category.Module.basic:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Basic.lean
+  mathlib4_pr: 3260
+  ported: true
+  source:
+    commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
+    repo: leanprover-community/mathlib
 algebra.category.Module.biproducts:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Biproducts.lean
+  mathlib4_pr: 4386
+  ported: true
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 algebra.category.Module.change_of_rings:
   labels:
   - color: cc317c
@@ -197,27 +457,77 @@ algebra.category.Module.change_of_rings:
     commit: 56b71f0b55c03f70332b862e65c3aa1aa1249ca1
     repo: leanprover-community/mathlib
 algebra.category.Module.colimits:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Colimits.lean
+  mathlib4_pr: 4282
+  ported: true
+  source:
+    commit: 5a684ce82399d820475609907c6ef8dba5b1b97c
+    repo: leanprover-community/mathlib
 algebra.category.Module.epi_mono:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Category/ModuleCat/EpiMono.lean
+  mathlib4_pr: 3413
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 algebra.category.Module.filtered_colimits:
   ported: false
 algebra.category.Module.images:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Images.lean
+  mathlib4_pr: 4385
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 algebra.category.Module.kernels:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Kernels.lean
+  mathlib4_pr: 3916
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 algebra.category.Module.limits:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Limits.lean
+  mathlib4_pr: 4297
+  ported: true
+  source:
+    commit: c43486ecf2a5a17479a32ce09e4818924145e90e
+    repo: leanprover-community/mathlib
 algebra.category.Module.monoidal.basic:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Monoidal/Basic.lean
+  mathlib4_pr: 4368
+  ported: true
+  source:
+    commit: 74403a3b2551b0970855e14ef5e8fd0d6af1bfc2
+    repo: leanprover-community/mathlib
 algebra.category.Module.monoidal.closed:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Monoidal/Closed.lean
+  mathlib4_pr: 4696
+  ported: true
+  source:
+    commit: 74403a3b2551b0970855e14ef5e8fd0d6af1bfc2
+    repo: leanprover-community/mathlib
 algebra.category.Module.monoidal.symmetric:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Monoidal/Symmetric.lean
+  mathlib4_pr: 4664
+  ported: true
+  source:
+    commit: 74403a3b2551b0970855e14ef5e8fd0d6af1bfc2
+    repo: leanprover-community/mathlib
 algebra.category.Module.products:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Products.lean
+  mathlib4_pr: 3515
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 algebra.category.Module.projective:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Projective.lean
+  mathlib4_pr: 3964
+  ported: true
+  source:
+    commit: 201a3f4a0e59b5f836fe8a6c1a462ee674327211
+    repo: leanprover-community/mathlib
 algebra.category.Module.simple:
   ported: false
 algebra.category.Module.subobject:
@@ -233,31 +543,86 @@ algebra.category.Module.subobject:
     commit: 6d584f1709bedbed9175bd9350df46599bdd7213
     repo: leanprover-community/mathlib
 algebra.category.Module.tannaka:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Tannaka.lean
+  mathlib4_pr: 3645
+  ported: true
+  source:
+    commit: 71150516f28d9826c7341f8815b31f7d8770c212
+    repo: leanprover-community/mathlib
 algebra.category.Mon.adjunctions:
   ported: false
 algebra.category.Mon.basic:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Category/MonCat/Basic.lean
+  mathlib4_pr: 2902
+  ported: true
+  source:
+    commit: 0caf3701139ef2e69c215717665361cda205a90b
+    repo: leanprover-community/mathlib
 algebra.category.Mon.colimits:
   ported: false
 algebra.category.Mon.filtered_colimits:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Category/Mon/FilteredColimits.lean
+  mathlib4_pr: 4094
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 algebra.category.Mon.limits:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Category/MonCat/Limits.lean
+  mathlib4_pr: 3073
+  ported: true
+  source:
+    commit: c43486ecf2a5a17479a32ce09e4818924145e90e
+    repo: leanprover-community/mathlib
 algebra.category.Ring.adjunctions:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Category/Ring/Adjunctions.lean
+  mathlib4_pr: 4413
+  ported: true
+  source:
+    commit: 79ffb5563b56fefdea3d60b5736dad168a9494ab
+    repo: leanprover-community/mathlib
 algebra.category.Ring.basic:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Category/Ring/Basic.lean
+  mathlib4_pr: 3901
+  ported: true
+  source:
+    commit: 34b2a989ad80bce3a5de749d935a4f23726e26e9
+    repo: leanprover-community/mathlib
 algebra.category.Ring.colimits:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Category/Ring/Colimits.lean
+  mathlib4_pr: 4164
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 algebra.category.Ring.constructions:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Category/Ring/Constructions.lean
+  mathlib4_pr: 4366
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 algebra.category.Ring.filtered_colimits:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Category/Ring/FilteredColimits.lean
+  mathlib4_pr: 4305
+  ported: true
+  source:
+    commit: c43486ecf2a5a17479a32ce09e4818924145e90e
+    repo: leanprover-community/mathlib
 algebra.category.Ring.instances:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Category/Ring/Instances.lean
+  mathlib4_pr: 4185
+  ported: true
+  source:
+    commit: a7c017d750512a352b623b1824d75da5998457d0
+    repo: leanprover-community/mathlib
 algebra.category.Ring.limits:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Category/Ring/Limits.lean
+  mathlib4_pr: 4235
+  ported: true
+  source:
+    commit: c43486ecf2a5a17479a32ce09e4818924145e90e
+    repo: leanprover-community/mathlib
 algebra.category.Semigroup.basic:
   ported: false
 algebra.category.fgModule.basic:
@@ -265,37 +630,117 @@ algebra.category.fgModule.basic:
 algebra.category.fgModule.limits:
   ported: false
 algebra.char_p.algebra:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/CharP/Algebra.lean
+  mathlib4_pr: 3037
+  ported: true
+  source:
+    commit: 96782a2d6dcded92116d8ac9ae48efb41d46a27c
+    repo: leanprover-community/mathlib
 algebra.char_p.basic:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/CharP/Basic.lean
+  mathlib4_pr: 2845
+  ported: true
+  source:
+    commit: 47a1a73351de8dd6c8d3d32b569c8e434b03ca47
+    repo: leanprover-community/mathlib
 algebra.char_p.char_and_card:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/CharP/CharAndCard.lean
+  mathlib4_pr: 3285
+  ported: true
+  source:
+    commit: 2fae5fd7f90711febdadf19c44dc60fae8834d1b
+    repo: leanprover-community/mathlib
 algebra.char_p.exp_char:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/CharP/ExpChar.lean
+  mathlib4_pr: 2894
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 algebra.char_p.invertible:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/CharP/Invertible.lean
+  mathlib4_pr: 2855
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 algebra.char_p.local_ring:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/CharP/LocalRing.lean
+  mathlib4_pr: 4082
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 algebra.char_p.mixed_char_zero:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/CharP/MixedCharZero.lean
+  mathlib4_pr: 3222
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 algebra.char_p.pi:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/CharP/Pi.lean
+  mathlib4_pr: 2874
+  ported: true
+  source:
+    commit: 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
+    repo: leanprover-community/mathlib
 algebra.char_p.quotient:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/CharP/Quotient.lean
+  mathlib4_pr: 3131
+  ported: true
+  source:
+    commit: 85e3c05a94b27c84dc6f234cf88326d5e0096ec3
+    repo: leanprover-community/mathlib
 algebra.char_p.subring:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/CharP/Subring.lean
+  mathlib4_pr: 2876
+  ported: true
+  source:
+    commit: 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
+    repo: leanprover-community/mathlib
 algebra.char_p.two:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/CharP/Two.lean
+  mathlib4_pr: 2873
+  ported: true
+  source:
+    commit: 7f1ba1a333d66eed531ecb4092493cd1b6715450
+    repo: leanprover-community/mathlib
 algebra.char_zero.defs:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/CharZero/Defs.lean
+  mathlib4_pr: 661
+  ported: true
+  source:
+    commit: d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
+    repo: leanprover-community/mathlib
 algebra.char_zero.infinite:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/CharZero/Infinite.lean
+  mathlib4_pr: 1694
+  ported: true
+  source:
+    commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+    repo: leanprover-community/mathlib
 algebra.char_zero.lemmas:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/CharZero/Lemmas.lean
+  mathlib4_pr: 1164
+  ported: true
+  source:
+    commit: acee671f47b8e7972a1eb6f4eed74b4b3abce829
+    repo: leanprover-community/mathlib
 algebra.char_zero.quotient:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/CharZero/Quotient.lean
+  mathlib4_pr: 2022
+  ported: true
+  source:
+    commit: d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
+    repo: leanprover-community/mathlib
 algebra.continued_fractions.basic:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/ContinuedFractions/Basic.lean
+  mathlib4_pr: 3379
+  ported: true
+  source:
+    commit: a7e36e48519ab281320c4d192da6a7b348ce40ad
+    repo: leanprover-community/mathlib
 algebra.continued_fractions.computation.approximation_corollaries:
   ported: false
 algebra.continued_fractions.computation.approximations:
@@ -311,325 +756,1074 @@ algebra.continued_fractions.computation.approximations:
     commit: a7e36e48519ab281320c4d192da6a7b348ce40ad
     repo: leanprover-community/mathlib
 algebra.continued_fractions.computation.basic:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/ContinuedFractions/Computation/Basic.lean
+  mathlib4_pr: 3788
+  ported: true
+  source:
+    commit: a7e36e48519ab281320c4d192da6a7b348ce40ad
+    repo: leanprover-community/mathlib
 algebra.continued_fractions.computation.correctness_terminating:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/ContinuedFractions/Computation/CorrectnessTerminating.lean
+  mathlib4_pr: 3846
+  ported: true
+  source:
+    commit: d6814c584384ddf2825ff038e868451a7c956f31
+    repo: leanprover-community/mathlib
 algebra.continued_fractions.computation.terminates_iff_rat:
   ported: false
 algebra.continued_fractions.computation.translations:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/ContinuedFractions/Computation/Translations.lean
+  mathlib4_pr: 3794
+  ported: true
+  source:
+    commit: a7e36e48519ab281320c4d192da6a7b348ce40ad
+    repo: leanprover-community/mathlib
 algebra.continued_fractions.continuants_recurrence:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/ContinuedFractions/ContinuantsRecurrence.lean
+  mathlib4_pr: 3791
+  ported: true
+  source:
+    commit: 5f11361a98ae4acd77f5c1837686f6f0102cdc25
+    repo: leanprover-community/mathlib
 algebra.continued_fractions.convergents_equiv:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/ContinuedFractions/ConvergentsEquiv.lean
+  mathlib4_pr: 3795
+  ported: true
+  source:
+    commit: a7e36e48519ab281320c4d192da6a7b348ce40ad
+    repo: leanprover-community/mathlib
 algebra.continued_fractions.terminated_stable:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/ContinuedFractions/TerminatedStable.lean
+  mathlib4_pr: 3792
+  ported: true
+  source:
+    commit: a7e36e48519ab281320c4d192da6a7b348ce40ad
+    repo: leanprover-community/mathlib
 algebra.continued_fractions.translations:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/ContinuedFractions/Translations.lean
+  mathlib4_pr: 3783
+  ported: true
+  source:
+    commit: a7e36e48519ab281320c4d192da6a7b348ce40ad
+    repo: leanprover-community/mathlib
 algebra.covariant_and_contravariant:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/CovariantAndContravariant.lean
+  mathlib4_pr: 467
+  ported: true
+  source:
+    commit: 2258b40dacd2942571c8ce136215350c702dc78f
+    repo: leanprover-community/mathlib
 algebra.cubic_discriminant:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/CubicDiscriminant.lean
+  mathlib4_pr: 3142
+  ported: true
+  source:
+    commit: 930133160e24036d5242039fe4972407cd4f1222
+    repo: leanprover-community/mathlib
 algebra.direct_limit:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/DirectLimit.lean
+  mathlib4_pr: 4052
+  ported: true
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 algebra.direct_sum.algebra:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/DirectSum/Algebra.lean
+  mathlib4_pr: 4049
+  ported: true
+  source:
+    commit: e5ba338e9ae4e7feae5027fd5198850971f0fa6a
+    repo: leanprover-community/mathlib
 algebra.direct_sum.basic:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/DirectSum/Basic.lean
+  mathlib4_pr: 1923
+  ported: true
+  source:
+    commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+    repo: leanprover-community/mathlib
 algebra.direct_sum.decomposition:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/DirectSum/Decomposition.lean
+  mathlib4_pr: 4081
+  ported: true
+  source:
+    commit: 4e861f25ba5ceef42ba0712d8ffeb32f38ad6441
+    repo: leanprover-community/mathlib
 algebra.direct_sum.finsupp:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/DirectSum/Finsupp.lean
+  mathlib4_pr: 2995
+  ported: true
+  source:
+    commit: aca0874a9ce95510752f4075f80f273172e9b177
+    repo: leanprover-community/mathlib
 algebra.direct_sum.internal:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/DirectSum/Internal.lean
+  mathlib4_pr: 4078
+  ported: true
+  source:
+    commit: 9936c3dfc04e5876f4368aeb2e60f8d8358d095a
+    repo: leanprover-community/mathlib
 algebra.direct_sum.module:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/DirectSum/Module.lean
+  mathlib4_pr: 2596
+  ported: true
+  source:
+    commit: 6623e6af705e97002a9054c1c05a980180276fc1
+    repo: leanprover-community/mathlib
 algebra.direct_sum.ring:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/DirectSum/Ring.lean
+  mathlib4_pr: 1968
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 algebra.divisibility.basic:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Divisibility/Basic.lean
+  mathlib4_pr: 833
+  ported: true
+  source:
+    commit: e8638a0fcaf73e4500469f368ef9494e495099b3
+    repo: leanprover-community/mathlib
 algebra.divisibility.units:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Divisibility/Units.lean
+  mathlib4_pr: 848
+  ported: true
+  source:
+    commit: e574b1a4e891376b0ef974b926da39e05da12a06
+    repo: leanprover-community/mathlib
 algebra.dual_number:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/DualNumber.lean
+  mathlib4_pr: 2987
+  ported: true
+  source:
+    commit: b8d2eaa69d69ce8f03179a5cda774fc0cde984e4
+    repo: leanprover-community/mathlib
 algebra.dual_quaternion:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/DualQuaternion.lean
+  mathlib4_pr: 4225
+  ported: true
+  source:
+    commit: 536c256e5de12c1dc0352b6b60b44f3c6c5ef340
+    repo: leanprover-community/mathlib
 algebra.euclidean_domain.basic:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/EuclideanDomain/Basic.lean
+  mathlib4_pr: 919
+  ported: true
+  source:
+    commit: e8638a0fcaf73e4500469f368ef9494e495099b3
+    repo: leanprover-community/mathlib
 algebra.euclidean_domain.defs:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/EuclideanDomain/Defs.lean
+  mathlib4_pr: 871
+  ported: true
+  source:
+    commit: ee7b9f9a9ac2a8d9f04ea39bbfe6b1a3be053b38
+    repo: leanprover-community/mathlib
 algebra.euclidean_domain.instances:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/EuclideanDomain/Instances.lean
+  mathlib4_pr: 959
+  ported: true
+  source:
+    commit: e1bccd6e40ae78370f01659715d3c948716e3b7e
+    repo: leanprover-community/mathlib
 algebra.field.basic:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Field/Basic.lean
+  mathlib4_pr: 975
+  ported: true
+  source:
+    commit: 05101c3df9d9cfe9430edc205860c79b6d660102
+    repo: leanprover-community/mathlib
 algebra.field.defs:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Field/Defs.lean
+  mathlib4_pr: 668
+  ported: true
+  source:
+    commit: 2651125b48fc5c170ab1111afd0817c903b1fc6c
+    repo: leanprover-community/mathlib
 algebra.field.opposite:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Field/Opposite.lean
+  mathlib4_pr: 1049
+  ported: true
+  source:
+    commit: 76de8ae01554c3b37d66544866659ff174e66e1f
+    repo: leanprover-community/mathlib
 algebra.field.power:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Field/Power.lean
+  mathlib4_pr: 1305
+  ported: true
+  source:
+    commit: 1e05171a5e8cf18d98d9cf7b207540acb044acae
+    repo: leanprover-community/mathlib
 algebra.field.ulift:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Field/ULift.lean
+  mathlib4_pr: 2911
+  ported: true
+  source:
+    commit: 13e18cfa070ea337ea960176414f5ae3a1534aae
+    repo: leanprover-community/mathlib
 algebra.free:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Free.lean
+  mathlib4_pr: 1353
+  ported: true
+  source:
+    commit: 6d0adfa76594f304b4650d098273d4366edeb61b
+    repo: leanprover-community/mathlib
 algebra.free_algebra:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/FreeAlgebra.lean
+  mathlib4_pr: 2905
+  ported: true
+  source:
+    commit: 6623e6af705e97002a9054c1c05a980180276fc1
+    repo: leanprover-community/mathlib
 algebra.free_monoid.basic:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/FreeMonoid/Basic.lean
+  mathlib4_pr: 1443
+  ported: true
+  source:
+    commit: 657df4339ae6ceada048c8a2980fb10e393143ec
+    repo: leanprover-community/mathlib
 algebra.free_monoid.count:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/FreeMonoid/Count.lean
+  mathlib4_pr: 1483
+  ported: true
+  source:
+    commit: a2d2e18906e2b62627646b5d5be856e6a642062f
+    repo: leanprover-community/mathlib
 algebra.free_non_unital_non_assoc_algebra:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/FreeNonUnitalNonAssocAlgebra.lean
+  mathlib4_pr: 2642
+  ported: true
+  source:
+    commit: 2f1a4aff21c9aadf7cfb96911734754d6c228029
+    repo: leanprover-community/mathlib
 algebra.gcd_monoid.basic:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/GCDMonoid/Basic.lean
+  mathlib4_pr: 1135
+  ported: true
+  source:
+    commit: 550b58538991c8977703fdeb7c9d51a5aa27df11
+    repo: leanprover-community/mathlib
 algebra.gcd_monoid.div:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/GCDMonoid/Div.lean
+  mathlib4_pr: 3143
+  ported: true
+  source:
+    commit: b537794f8409bc9598febb79cd510b1df5f4539d
+    repo: leanprover-community/mathlib
 algebra.gcd_monoid.finset:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/GCDMonoid/Finset.lean
+  mathlib4_pr: 1612
+  ported: true
+  source:
+    commit: 9003f28797c0664a49e4179487267c494477d853
+    repo: leanprover-community/mathlib
 algebra.gcd_monoid.integrally_closed:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/GCDMonoid/IntegrallyClosed.lean
+  mathlib4_pr: 4588
+  ported: true
+  source:
+    commit: 2032a878972d5672e7c27c957e7a6e297b044973
+    repo: leanprover-community/mathlib
 algebra.gcd_monoid.multiset:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/GCDMonoid/Multiset.lean
+  mathlib4_pr: 1565
+  ported: true
+  source:
+    commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
+    repo: leanprover-community/mathlib
 algebra.geom_sum:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/GeomSum.lean
+  mathlib4_pr: 1922
+  ported: true
+  source:
+    commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+    repo: leanprover-community/mathlib
 algebra.graded_monoid:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/GradedMonoid.lean
+  mathlib4_pr: 1689
+  ported: true
+  source:
+    commit: 008205aa645b3f194c1da47025c5f110c8406eab
+    repo: leanprover-community/mathlib
 algebra.graded_mul_action:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/GradedMulAction.lean
+  mathlib4_pr: 1959
+  ported: true
+  source:
+    commit: 861a26926586cd46ff80264d121cdb6fa0e35cc1
+    repo: leanprover-community/mathlib
 algebra.group.basic:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Group/Basic.lean
+  mathlib4_pr: 4
+  ported: true
+  source:
+    commit: a07d750983b94c530ab69a726862c2ab6802b38c
+    repo: leanprover-community/mathlib
 algebra.group.commutator:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Group/Commutator.lean
+  mathlib4_pr: 582
+  ported: true
+  source:
+    commit: c4658a649d216f57e99621708b09dcb3dcccbd23
+    repo: leanprover-community/mathlib
 algebra.group.commute:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Group/Commute.lean
+  mathlib4_pr: 457
+  ported: true
+  source:
+    commit: 05101c3df9d9cfe9430edc205860c79b6d660102
+    repo: leanprover-community/mathlib
 algebra.group.conj:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Group/Conj.lean
+  mathlib4_pr: 1158
+  ported: true
+  source:
+    commit: 0743cc5d9d86bcd1bba10f480e948a257d65056f
+    repo: leanprover-community/mathlib
 algebra.group.conj_finite:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Group/ConjFinite.lean
+  mathlib4_pr: 1737
+  ported: true
+  source:
+    commit: 1126441d6bccf98c81214a0780c73d499f6721fe
+    repo: leanprover-community/mathlib
 algebra.group.defs:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Group/Defs.lean
+  mathlib4_pr: 4
+  mathlib4_sync_prs:
+  - labels:
+    - color: f9d0c4
+      name: awaiting-author
+    - color: f99094
+      name: merge-conflict
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 862
+  ported: true
+  source:
+    commit: 2e0975f6a25dd3fbfb9e41556a77f075f6269748
+    repo: leanprover-community/mathlib
 algebra.group.ext:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Group/Ext.lean
+  mathlib4_pr: 850
+  ported: true
+  source:
+    commit: e574b1a4e891376b0ef974b926da39e05da12a06
+    repo: leanprover-community/mathlib
 algebra.group.inj_surj:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Group/InjSurj.lean
+  mathlib4_pr: 707
+  ported: true
+  source:
+    commit: d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
+    repo: leanprover-community/mathlib
 algebra.group.opposite:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Group/Opposite.lean
+  mathlib4_pr: 912
+  ported: true
+  source:
+    commit: 0372d31fb681ef40a687506bc5870fd55ebc8bb9
+    repo: leanprover-community/mathlib
 algebra.group.order_synonym:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Group/OrderSynonym.lean
+  mathlib4_pr: 651
+  ported: true
+  source:
+    commit: d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
+    repo: leanprover-community/mathlib
 algebra.group.pi:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Group/Pi.lean
+  mathlib4_pr: 1088
+  ported: true
+  source:
+    commit: e4bc74cbaf429d706cb9140902f7ca6c431e75a4
+    repo: leanprover-community/mathlib
 algebra.group.prod:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Group/Prod.lean
+  mathlib4_pr: 968
+  ported: true
+  source:
+    commit: cf9386b56953fb40904843af98b7a80757bbe7f9
+    repo: leanprover-community/mathlib
 algebra.group.semiconj:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Group/Semiconj.lean
+  mathlib4_pr: 457
+  ported: true
+  source:
+    commit: a148d797a1094ab554ad4183a4ad6f130358ef64
+    repo: leanprover-community/mathlib
 algebra.group.type_tags:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Group/TypeTags.lean
+  mathlib4_pr: 832
+  ported: true
+  source:
+    commit: 2e0975f6a25dd3fbfb9e41556a77f075f6269748
+    repo: leanprover-community/mathlib
 algebra.group.ulift:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Group/ULift.lean
+  mathlib4_pr: 906
+  ported: true
+  source:
+    commit: 564bcc44d2b394a50c0cd6340c14a6b02a50a99a
+    repo: leanprover-community/mathlib
 algebra.group.unique_prods:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Group/UniqueProds.lean
+  mathlib4_pr: 1764
+  ported: true
+  source:
+    commit: d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
+    repo: leanprover-community/mathlib
 algebra.group.units:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Group/Units.lean
+  mathlib4_pr: 457
+  ported: true
+  source:
+    commit: e8638a0fcaf73e4500469f368ef9494e495099b3
+    repo: leanprover-community/mathlib
 algebra.group.with_one.basic:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Group/WithOne/Basic.lean
+  mathlib4_pr: 922
+  ported: true
+  source:
+    commit: 4dc134b97a3de65ef2ed881f3513d56260971562
+    repo: leanprover-community/mathlib
 algebra.group.with_one.defs:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Group/WithOne/Defs.lean
+  mathlib4_pr: 841
+  ported: true
+  source:
+    commit: 995b47e555f1b6297c7cf16855f1023e355219fb
+    repo: leanprover-community/mathlib
 algebra.group.with_one.units:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Group/WithOne/Units.lean
+  mathlib4_pr: 955
+  ported: true
+  source:
+    commit: 4e87c8477c6c38b753f050bc9664b94ee859896c
+    repo: leanprover-community/mathlib
 algebra.group_power.basic:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/GroupPower/Basic.lean
+  mathlib4_pr: 457
+  ported: true
+  source:
+    commit: 9b2660e1b25419042c8da10bf411aa3c67f14383
+    repo: leanprover-community/mathlib
 algebra.group_power.identities:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/GroupPower/Identities.lean
+  mathlib4_pr: 531
+  ported: true
+  source:
+    commit: c4658a649d216f57e99621708b09dcb3dcccbd23
+    repo: leanprover-community/mathlib
 algebra.group_power.lemmas:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/GroupPower/Lemmas.lean
+  mathlib4_pr: 507
+  ported: true
+  source:
+    commit: a07d750983b94c530ab69a726862c2ab6802b38c
+    repo: leanprover-community/mathlib
 algebra.group_power.order:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/GroupPower/Order.lean
+  mathlib4_pr: 1043
+  ported: true
+  source:
+    commit: 00f91228655eecdcd3ac97a7fd8dbcb139fe990a
+    repo: leanprover-community/mathlib
 algebra.group_power.ring:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/GroupPower/Ring.lean
+  mathlib4_pr: 979
+  ported: true
+  source:
+    commit: fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
+    repo: leanprover-community/mathlib
 algebra.group_ring_action.basic:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/GroupRingAction/Basic.lean
+  mathlib4_pr: null
+  ported: true
+  source:
+    commit: 207cfac9fcd06138865b5d04f7091e46d9320432
+    repo: leanprover-community/mathlib
 algebra.group_ring_action.invariant:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/GroupRingAction/Invariant.lean
+  mathlib4_pr: 2970
+  ported: true
+  source:
+    commit: e7bab9a85e92cf46c02cb4725a7be2f04691e3a7
+    repo: leanprover-community/mathlib
 algebra.group_ring_action.subobjects:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/GroupRingAction/Subobjects.lean
+  mathlib4_pr: 1849
+  ported: true
+  source:
+    commit: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
+    repo: leanprover-community/mathlib
 algebra.group_with_zero.basic:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/GroupWithZero/Basic.lean
+  mathlib4_pr: 669
+  ported: true
+  source:
+    commit: e8638a0fcaf73e4500469f368ef9494e495099b3
+    repo: leanprover-community/mathlib
 algebra.group_with_zero.commute:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/GroupWithZero/Commute.lean
+  mathlib4_pr: 762
+  ported: true
+  source:
+    commit: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
+    repo: leanprover-community/mathlib
 algebra.group_with_zero.defs:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/GroupWithZero/Defs.lean
+  mathlib4_pr: 4
+  ported: true
+  source:
+    commit: 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
+    repo: leanprover-community/mathlib
 algebra.group_with_zero.divisibility:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/GroupWithZero/Divisibility.lean
+  mathlib4_pr: 870
+  ported: true
+  source:
+    commit: e8638a0fcaf73e4500469f368ef9494e495099b3
+    repo: leanprover-community/mathlib
 algebra.group_with_zero.inj_surj:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/GroupWithZero/InjSurj.lean
+  mathlib4_pr: 722
+  ported: true
+  source:
+    commit: a148d797a1094ab554ad4183a4ad6f130358ef64
+    repo: leanprover-community/mathlib
 algebra.group_with_zero.power:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/GroupWithZero/Power.lean
+  mathlib4_pr: 1251
+  ported: true
+  source:
+    commit: 46a64b5b4268c594af770c44d9e502afc6a515cb
+    repo: leanprover-community/mathlib
 algebra.group_with_zero.semiconj:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/GroupWithZero/Semiconj.lean
+  mathlib4_pr: 757
+  ported: true
+  source:
+    commit: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
+    repo: leanprover-community/mathlib
 algebra.group_with_zero.units.basic:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/GroupWithZero/Units/Basic.lean
+  mathlib4_pr: 735
+  ported: true
+  source:
+    commit: df5e9937a06fdd349fc60106f54b84d47b1434f0
+    repo: leanprover-community/mathlib
 algebra.group_with_zero.units.lemmas:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/GroupWithZero/Units/Lemmas.lean
+  mathlib4_pr: 920
+  ported: true
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 algebra.hierarchy_design:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/HierarchyDesign.lean
+  mathlib4_pr: 657
+  ported: true
+  source:
+    commit: 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
+    repo: leanprover-community/mathlib
 algebra.hom.aut:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Hom/Aut.lean
+  mathlib4_pr: 1111
+  ported: true
+  source:
+    commit: d4f69d96f3532729da8ebb763f4bc26fcf640f06
+    repo: leanprover-community/mathlib
 algebra.hom.centroid:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Hom/Centroid.lean
+  mathlib4_pr: 1325
+  ported: true
+  source:
+    commit: 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
+    repo: leanprover-community/mathlib
 algebra.hom.commute:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Hom/Commute.lean
+  mathlib4_pr: 831
+  ported: true
+  source:
+    commit: 6eb334bd8f3433d5b08ba156b8ec3e6af47e1904
+    repo: leanprover-community/mathlib
 algebra.hom.embedding:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Hom/Embedding.lean
+  mathlib4_pr: 764
+  ported: true
+  source:
+    commit: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
+    repo: leanprover-community/mathlib
 algebra.hom.equiv.basic:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Hom/Equiv/Basic.lean
+  mathlib4_pr: 835
+  ported: true
+  source:
+    commit: 67f362670ed961bcb80239dc40ca18bcd4289c77
+    repo: leanprover-community/mathlib
 algebra.hom.equiv.type_tags:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Hom/Equiv/TypeTags.lean
+  mathlib4_pr: 943
+  ported: true
+  source:
+    commit: 3342d1b2178381196f818146ff79bc0e7ccd9e2d
+    repo: leanprover-community/mathlib
 algebra.hom.equiv.units.basic:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Hom/Equiv/Units/Basic.lean
+  mathlib4_pr: 895
+  ported: true
+  source:
+    commit: a95b16cbade0f938fc24abd05412bde1e84bab9b
+    repo: leanprover-community/mathlib
 algebra.hom.equiv.units.group_with_zero:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Hom/Equiv/Units/GroupWithZero.lean
+  mathlib4_pr: 901
+  ported: true
+  source:
+    commit: 655994e298904d7e5bbd1e18c95defd7b543eb94
+    repo: leanprover-community/mathlib
 algebra.hom.freiman:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Hom/Freiman.lean
+  mathlib4_pr: 1538
+  ported: true
+  source:
+    commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
+    repo: leanprover-community/mathlib
 algebra.hom.group:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Hom/Group.lean
+  mathlib4_pr: 659
+  ported: true
+  source:
+    commit: a148d797a1094ab554ad4183a4ad6f130358ef64
+    repo: leanprover-community/mathlib
 algebra.hom.group_action:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Hom/GroupAction.lean
+  mathlib4_pr: 1424
+  ported: true
+  source:
+    commit: e7bab9a85e92cf46c02cb4725a7be2f04691e3a7
+    repo: leanprover-community/mathlib
 algebra.hom.group_instances:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Hom/GroupInstances.lean
+  mathlib4_pr: 941
+  ported: true
+  source:
+    commit: 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
+    repo: leanprover-community/mathlib
 algebra.hom.iterate:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Hom/Iterate.lean
+  mathlib4_pr: 1133
+  ported: true
+  source:
+    commit: 792a2a264169d64986541c6f8f7e3bbb6acb6295
+    repo: leanprover-community/mathlib
 algebra.hom.non_unital_alg:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Hom/NonUnitalAlg.lean
+  mathlib4_pr: 2414
+  ported: true
+  source:
+    commit: bd9851ca476957ea4549eb19b40e7b5ade9428cc
+    repo: leanprover-community/mathlib
 algebra.hom.ring:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Hom/Ring.lean
+  mathlib4_pr: 958
+  ported: true
+  source:
+    commit: cf9386b56953fb40904843af98b7a80757bbe7f9
+    repo: leanprover-community/mathlib
 algebra.hom.units:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Hom/Units.lean
+  mathlib4_pr: 745
+  ported: true
+  source:
+    commit: a07d750983b94c530ab69a726862c2ab6802b38c
+    repo: leanprover-community/mathlib
 algebra.homology.Module:
   ported: false
 algebra.homology.additive:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Homology/Additive.lean
+  mathlib4_pr: 3517
+  ported: true
+  source:
+    commit: 200eda15d8ff5669854ff6bcc10aaf37cb70498f
+    repo: leanprover-community/mathlib
 algebra.homology.augment:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Homology/Augment.lean
+  mathlib4_pr: 3560
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 algebra.homology.complex_shape:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Homology/ComplexShape.lean
+  mathlib4_pr: 635
+  ported: true
+  source:
+    commit: c4658a649d216f57e99621708b09dcb3dcccbd23
+    repo: leanprover-community/mathlib
 algebra.homology.differential_object:
   ported: false
 algebra.homology.exact:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Homology/Exact.lean
+  mathlib4_pr: 3468
+  ported: true
+  source:
+    commit: 3feb151caefe53df080ca6ca67a0c6685cfd1b82
+    repo: leanprover-community/mathlib
 algebra.homology.flip:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Homology/Flip.lean
+  mathlib4_pr: 3492
+  ported: true
+  source:
+    commit: ff511590476ef357b6132a45816adc120d5d7b1d
+    repo: leanprover-community/mathlib
 algebra.homology.functor:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Homology/Functor.lean
+  mathlib4_pr: 3493
+  ported: true
+  source:
+    commit: 8e25bb6c1645bb80670e13848b79a54aa45cb84f
+    repo: leanprover-community/mathlib
 algebra.homology.homological_complex:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Homology/HomologicalComplex.lean
+  mathlib4_pr: 3451
+  ported: true
+  source:
+    commit: 88bca0ce5d22ebfd9e73e682e51d60ea13b48347
+    repo: leanprover-community/mathlib
 algebra.homology.homology:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Homology/Homology.lean
+  mathlib4_pr: 3491
+  ported: true
+  source:
+    commit: 618ea3d5c99240cd7000d8376924906a148bf9ff
+    repo: leanprover-community/mathlib
 algebra.homology.homotopy:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Homology/Homotopy.lean
+  mathlib4_pr: 3524
+  ported: true
+  source:
+    commit: 618ea3d5c99240cd7000d8376924906a148bf9ff
+    repo: leanprover-community/mathlib
 algebra.homology.homotopy_category:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Homology/HomotopyCategory.lean
+  mathlib4_pr: 3602
+  ported: true
+  source:
+    commit: 13ff898b0eee75d3cc75d1c06a491720eaaf911d
+    repo: leanprover-community/mathlib
 algebra.homology.image_to_kernel:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Homology/ImageToKernel.lean
+  mathlib4_pr: 3459
+  ported: true
+  source:
+    commit: 618ea3d5c99240cd7000d8376924906a148bf9ff
+    repo: leanprover-community/mathlib
 algebra.homology.local_cohomology:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Homology/LocalCohomology.lean
+  mathlib4_pr: 4749
+  ported: true
+  source:
+    commit: 5a684ce82399d820475609907c6ef8dba5b1b97c
+    repo: leanprover-community/mathlib
 algebra.homology.opposite:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Homology/Opposite.lean
+  mathlib4_pr: 3998
+  ported: true
+  source:
+    commit: 8c75ef3517d4106e89fe524e6281d0b0545f47fc
+    repo: leanprover-community/mathlib
 algebra.homology.quasi_iso:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Homology/QuasiIso.lean
+  mathlib4_pr: 3969
+  ported: true
+  source:
+    commit: 956af7c76589f444f2e1313911bad16366ea476d
+    repo: leanprover-community/mathlib
 algebra.homology.short_exact.abelian:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Homology/ShortExact/Abelian.lean
+  mathlib4_pr: 3940
+  ported: true
+  source:
+    commit: 356447fe00e75e54777321045cdff7c9ea212e60
+    repo: leanprover-community/mathlib
 algebra.homology.short_exact.preadditive:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Homology/ShortExact/Preadditive.lean
+  mathlib4_pr: 3611
+  ported: true
+  source:
+    commit: 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
+    repo: leanprover-community/mathlib
 algebra.homology.single:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Homology/Single.lean
+  mathlib4_pr: 3495
+  ported: true
+  source:
+    commit: 324a7502510e835cdbd3de1519b6c66b51fb2467
+    repo: leanprover-community/mathlib
 algebra.indicator_function:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/IndicatorFunction.lean
+  mathlib4_pr: 1752
+  ported: true
+  source:
+    commit: 2445c98ae4b87eabebdde552593519b9b6dc350c
+    repo: leanprover-community/mathlib
 algebra.invertible:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Invertible.lean
+  mathlib4_pr: 930
+  ported: true
+  source:
+    commit: 10b4e499f43088dd3bb7b5796184ad5216648ab1
+    repo: leanprover-community/mathlib
 algebra.is_prime_pow:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/IsPrimePow.lean
+  mathlib4_pr: 1925
+  ported: true
+  source:
+    commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+    repo: leanprover-community/mathlib
 algebra.jordan.basic:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Jordan/Basic.lean
+  mathlib4_pr: 4625
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 algebra.lie.abelian:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Lie/Abelian.lean
+  mathlib4_pr: 4631
+  ported: true
+  source:
+    commit: 8983bec7cdf6cb2dd1f21315c8a34ab00d7b2f6d
+    repo: leanprover-community/mathlib
 algebra.lie.base_change:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Lie/BaseChange.lean
+  mathlib4_pr: 4650
+  ported: true
+  source:
+    commit: 9264b15ee696b7ca83f13c8ad67c83d6eb70b730
+    repo: leanprover-community/mathlib
 algebra.lie.basic:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Lie/Basic.lean
+  mathlib4_pr: 2262
+  ported: true
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 algebra.lie.cartan_matrix:
   ported: false
 algebra.lie.cartan_subalgebra:
   ported: false
 algebra.lie.character:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Lie/Character.lean
+  mathlib4_pr: 4683
+  ported: true
+  source:
+    commit: 132328c4dd48da87adca5d408ca54f315282b719
+    repo: leanprover-community/mathlib
 algebra.lie.classical:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Lie/Classical.lean
+  mathlib4_pr: 4788
+  ported: true
+  source:
+    commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
+    repo: leanprover-community/mathlib
 algebra.lie.direct_sum:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Lie/DirectSum.lean
+  mathlib4_pr: 4684
+  ported: true
+  source:
+    commit: c0cc689babd41c0e9d5f02429211ffbe2403472a
+    repo: leanprover-community/mathlib
 algebra.lie.engel:
   ported: false
 algebra.lie.free:
   ported: false
 algebra.lie.ideal_operations:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Lie/IdealOperations.lean
+  mathlib4_pr: 4618
+  ported: true
+  source:
+    commit: 8983bec7cdf6cb2dd1f21315c8a34ab00d7b2f6d
+    repo: leanprover-community/mathlib
 algebra.lie.matrix:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Lie/Matrix.lean
+  mathlib4_pr: 4621
+  ported: true
+  source:
+    commit: 55e2dfde0cff928ce5c70926a3f2c7dee3e2dd99
+    repo: leanprover-community/mathlib
 algebra.lie.nilpotent:
   ported: false
 algebra.lie.non_unital_non_assoc_algebra:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Lie/NonUnitalNonAssocAlgebra.lean
+  mathlib4_pr: 2602
+  ported: true
+  source:
+    commit: 841ac1a3d9162bf51c6327812ecb6e5e71883ac4
+    repo: leanprover-community/mathlib
 algebra.lie.normalizer:
   ported: false
 algebra.lie.of_associative:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Lie/OfAssociative.lean
+  mathlib4_pr: 4617
+  ported: true
+  source:
+    commit: f0f3d964763ecd0090c9eb3ae0d15871d08781c4
+    repo: leanprover-community/mathlib
 algebra.lie.quotient:
   ported: false
 algebra.lie.semisimple:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Lie/Semisimple.lean
+  mathlib4_pr: 4680
+  ported: true
+  source:
+    commit: 356447fe00e75e54777321045cdff7c9ea212e60
+    repo: leanprover-community/mathlib
 algebra.lie.skew_adjoint:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Lie/SkewAdjoint.lean
+  mathlib4_pr: 4649
+  ported: true
+  source:
+    commit: 075b3f7d19b9da85a0b54b3e33055a74fc388dec
+    repo: leanprover-community/mathlib
 algebra.lie.solvable:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Lie/Solvable.lean
+  mathlib4_pr: 4634
+  ported: true
+  source:
+    commit: a50170a88a47570ed186b809ca754110590f9476
+    repo: leanprover-community/mathlib
 algebra.lie.subalgebra:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Lie/Subalgebra.lean
+  mathlib4_pr: 3016
+  ported: true
+  source:
+    commit: 6d584f1709bedbed9175bd9350df46599bdd7213
+    repo: leanprover-community/mathlib
 algebra.lie.submodule:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Lie/Submodule.lean
+  mathlib4_pr: 3045
+  ported: true
+  source:
+    commit: 9822b65bfc4ac74537d77ae318d27df1df662471
+    repo: leanprover-community/mathlib
 algebra.lie.tensor_product:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Lie/TensorProduct.lean
+  mathlib4_pr: 4638
+  ported: true
+  source:
+    commit: 657df4339ae6ceada048c8a2980fb10e393143ec
+    repo: leanprover-community/mathlib
 algebra.lie.universal_enveloping:
   ported: false
 algebra.lie.weights:
   ported: false
 algebra.linear_recurrence:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/LinearRecurrence.lean
+  mathlib4_pr: 3380
+  ported: true
+  source:
+    commit: 039a089d2a4b93c761b234f3e5f5aeb752bac60f
+    repo: leanprover-community/mathlib
 algebra.modeq:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/ModEq.lean
+  mathlib4_pr: 3921
+  ported: true
+  source:
+    commit: a07d750983b94c530ab69a726862c2ab6802b38c
+    repo: leanprover-community/mathlib
 algebra.module.algebra:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Module/Algebra.lean
+  mathlib4_pr: 2370
+  ported: true
+  source:
+    commit: e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
+    repo: leanprover-community/mathlib
 algebra.module.basic:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Module/Basic.lean
+  mathlib4_pr: 1169
+  ported: true
+  source:
+    commit: 30413fc89f202a090a54d78e540963ed3de0056e
+    repo: leanprover-community/mathlib
 algebra.module.big_operators:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Module/BigOperators.lean
+  mathlib4_pr: 1665
+  ported: true
+  source:
+    commit: 509de852e1de55e1efa8eacfa11df0823f26f226
+    repo: leanprover-community/mathlib
 algebra.module.bimodule:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Module/Bimodule.lean
+  mathlib4_pr: 4077
+  ported: true
+  source:
+    commit: 58cef51f7a819e7227224461e392dee423302f2d
+    repo: leanprover-community/mathlib
 algebra.module.dedekind_domain:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Module/DedekindDomain.lean
+  mathlib4_pr: 4705
+  ported: true
+  source:
+    commit: cdc34484a07418af43daf8198beaf5c00324bca8
+    repo: leanprover-community/mathlib
 algebra.module.equiv:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Module/Equiv.lean
+  mathlib4_pr: 1732
+  ported: true
+  source:
+    commit: ea94d7cd54ad9ca6b7710032868abb7c6a104c9c
+    repo: leanprover-community/mathlib
 algebra.module.graded_module:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Module/GradedModule.lean
+  mathlib4_pr: 4228
+  ported: true
+  source:
+    commit: 59cdeb0da2480abbc235b7e611ccd9a7e5603d7c
+    repo: leanprover-community/mathlib
 algebra.module.hom:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Module/Hom.lean
+  mathlib4_pr: 1417
+  ported: true
+  source:
+    commit: 134625f523e737f650a6ea7f0c82a6177e45e622
+    repo: leanprover-community/mathlib
 algebra.module.injective:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Module/Injective.lean
+  mathlib4_pr: 3873
+  ported: true
+  source:
+    commit: f8d8465c3c392a93b9ed226956e26dee00975946
+    repo: leanprover-community/mathlib
 algebra.module.linear_map:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Module/LinearMap.lean
+  mathlib4_pr: 1587
+  ported: true
+  source:
+    commit: cc8e88c7c8c7bc80f91f84d11adb584bf9bd658f
+    repo: leanprover-community/mathlib
 algebra.module.localized_module:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Module/LocalizedModule.lean
+  mathlib4_pr: 3993
+  ported: true
+  source:
+    commit: 831c494092374cfe9f50591ed0ac81a25efc5b86
+    repo: leanprover-community/mathlib
 algebra.module.opposites:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Module/Opposites.lean
+  mathlib4_pr: 1879
+  ported: true
+  source:
+    commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+    repo: leanprover-community/mathlib
 algebra.module.pi:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Module/Pi.lean
+  mathlib4_pr: 1283
+  ported: true
+  source:
+    commit: a437a2499163d85d670479f69f625f461cc5fef9
+    repo: leanprover-community/mathlib
 algebra.module.pid:
   labels:
   - color: cc317c
@@ -643,101 +1837,372 @@ algebra.module.pid:
     commit: cdc34484a07418af43daf8198beaf5c00324bca8
     repo: leanprover-community/mathlib
 algebra.module.pointwise_pi:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Module/PointwisePi.lean
+  mathlib4_pr: 1557
+  ported: true
+  source:
+    commit: 9003f28797c0664a49e4179487267c494477d853
+    repo: leanprover-community/mathlib
 algebra.module.prod:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Module/Prod.lean
+  mathlib4_pr: 1282
+  ported: true
+  source:
+    commit: a437a2499163d85d670479f69f625f461cc5fef9
+    repo: leanprover-community/mathlib
 algebra.module.projective:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Module/Projective.lean
+  mathlib4_pr: 3335
+  ported: true
+  source:
+    commit: 405ea5cee7a7070ff8fb8dcb4cfb003532e34bce
+    repo: leanprover-community/mathlib
 algebra.module.submodule.basic:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Module/Submodule/Basic.lean
+  mathlib4_pr: 1888
+  ported: true
+  source:
+    commit: 8130e5155d637db35907c272de9aec9dc851c03a
+    repo: leanprover-community/mathlib
 algebra.module.submodule.bilinear:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Module/Submodule/Bilinear.lean
+  mathlib4_pr: 2531
+  ported: true
+  source:
+    commit: 6010cf523816335f7bae7f8584cb2edaace73940
+    repo: leanprover-community/mathlib
 algebra.module.submodule.lattice:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Module/Submodule/Lattice.lean
+  mathlib4_pr: 1898
+  ported: true
+  source:
+    commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+    repo: leanprover-community/mathlib
 algebra.module.submodule.pointwise:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Module/Submodule/Pointwise.lean
+  mathlib4_pr: 2285
+  ported: true
+  source:
+    commit: 48085f140e684306f9e7da907cd5932056d1aded
+    repo: leanprover-community/mathlib
 algebra.module.torsion:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Module/Torsion.lean
+  mathlib4_pr: 4365
+  ported: true
+  source:
+    commit: cdc34484a07418af43daf8198beaf5c00324bca8
+    repo: leanprover-community/mathlib
 algebra.module.ulift:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Module/ULift.lean
+  mathlib4_pr: 1880
+  ported: true
+  source:
+    commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+    repo: leanprover-community/mathlib
 algebra.monoid_algebra.basic:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/MonoidAlgebra/Basic.lean
+  mathlib4_pr: 2589
+  ported: true
+  source:
+    commit: 949dc57e616a621462062668c9f39e4e17b64b69
+    repo: leanprover-community/mathlib
 algebra.monoid_algebra.degree:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/MonoidAlgebra/Degree.lean
+  mathlib4_pr: 2918
+  ported: true
+  source:
+    commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
+    repo: leanprover-community/mathlib
 algebra.monoid_algebra.division:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/MonoidAlgebra/Division.lean
+  mathlib4_pr: 3068
+  ported: true
+  source:
+    commit: 72c366d0475675f1309d3027d3d7d47ee4423951
+    repo: leanprover-community/mathlib
 algebra.monoid_algebra.grading:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/MonoidAlgebra/Grading.lean
+  mathlib4_pr: 4450
+  ported: true
+  source:
+    commit: feb99064803fd3108e37c18b0f77d0a8344677a3
+    repo: leanprover-community/mathlib
 algebra.monoid_algebra.ideal:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/MonoidAlgebra/Ideal.lean
+  mathlib4_pr: 3106
+  ported: true
+  source:
+    commit: 72c366d0475675f1309d3027d3d7d47ee4423951
+    repo: leanprover-community/mathlib
 algebra.monoid_algebra.no_zero_divisors:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/MonoidAlgebra/NoZeroDivisors.lean
+  mathlib4_pr: 2938
+  ported: true
+  source:
+    commit: 3e067975886cf5801e597925328c335609511b1a
+    repo: leanprover-community/mathlib
 algebra.monoid_algebra.support:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/MonoidAlgebra/Support.lean
+  mathlib4_pr: 2720
+  ported: true
+  source:
+    commit: 16749fc4661828cba18cd0f4e3c5eb66a8e80598
+    repo: leanprover-community/mathlib
 algebra.monoid_algebra.to_direct_sum:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/MonoidAlgebra/ToDirectSum.lean
+  mathlib4_pr: 4087
+  ported: true
+  source:
+    commit: c0a51cf2de54089d69301befc4c73bbc2f5c7342
+    repo: leanprover-community/mathlib
 algebra.ne_zero:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/NeZero.lean
+  mathlib4_pr: 557
+  ported: true
+  source:
+    commit: f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
+    repo: leanprover-community/mathlib
 algebra.opposites:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Opposites.lean
+  mathlib4_pr: 644
+  ported: true
+  source:
+    commit: 7a89b1aed52bcacbcc4a8ad515e72c5c07268940
+    repo: leanprover-community/mathlib
 algebra.order.absolute_value:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/AbsoluteValue.lean
+  mathlib4_pr: 974
+  mathlib4_sync_prs:
+  - labels:
+    - color: c5c5c5
+      name: please-adopt
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3448
+  - labels:
+    - color: cc317c
+      name: help-wanted
+    - color: f99094
+      name: merge-conflict
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 1238
+  ported: true
+  source:
+    commit: fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
+    repo: leanprover-community/mathlib
 algebra.order.algebra:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Algebra.lean
+  mathlib4_pr: 2535
+  ported: true
+  source:
+    commit: f5a600f8102c8bfdbd22781968a20a539304c1b4
+    repo: leanprover-community/mathlib
 algebra.order.archimedean:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Archimedean.lean
+  mathlib4_pr: 1462
+  ported: true
+  source:
+    commit: 6f413f3f7330b94c92a5a27488fdc74e6d483a78
+    repo: leanprover-community/mathlib
 algebra.order.chebyshev:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Chebyshev.lean
+  mathlib4_pr: 3376
+  ported: true
+  source:
+    commit: b7399344324326918d65d0c74e9571e3a8cb9199
+    repo: leanprover-community/mathlib
 algebra.order.complete_field:
   ported: false
 algebra.order.euclidean_absolute_value:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/EuclideanAbsoluteValue.lean
+  mathlib4_pr: 1267
+  ported: true
+  source:
+    commit: 422e70f7ce183d2900c586a8cda8381e788a0c62
+    repo: leanprover-community/mathlib
 algebra.order.field.basic:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Field/Basic.lean
+  mathlib4_pr: 1065
+  ported: true
+  source:
+    commit: 84771a9f5f0bd5e5d6218811556508ddf476dcbd
+    repo: leanprover-community/mathlib
 algebra.order.field.canonical.basic:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Field/Canonical/Basic.lean
+  mathlib4_pr: 1018
+  ported: true
+  source:
+    commit: ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
+    repo: leanprover-community/mathlib
 algebra.order.field.canonical.defs:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Field/Canonical/Defs.lean
+  mathlib4_pr: 985
+  ported: true
+  source:
+    commit: fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
+    repo: leanprover-community/mathlib
 algebra.order.field.defs:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Field/Defs.lean
+  mathlib4_pr: 905
+  ported: true
+  source:
+    commit: 655994e298904d7e5bbd1e18c95defd7b543eb94
+    repo: leanprover-community/mathlib
 algebra.order.field.inj_surj:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Field/InjSurj.lean
+  mathlib4_pr: 1017
+  ported: true
+  source:
+    commit: ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
+    repo: leanprover-community/mathlib
 algebra.order.field.pi:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Field/Pi.lean
+  mathlib4_pr: 1695
+  ported: true
+  source:
+    commit: 509de852e1de55e1efa8eacfa11df0823f26f226
+    repo: leanprover-community/mathlib
 algebra.order.field.power:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Field/Power.lean
+  mathlib4_pr: 1256
+  ported: true
+  source:
+    commit: acb3d204d4ee883eb686f45d486a2a6811a01329
+    repo: leanprover-community/mathlib
 algebra.order.floor:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Floor.lean
+  mathlib4_pr: 1304
+  ported: true
+  source:
+    commit: afdb43429311b885a7988ea15d0bac2aac80f69c
+    repo: leanprover-community/mathlib
 algebra.order.group.abs:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Group/Abs.lean
+  mathlib4_pr: 896
+  ported: true
+  source:
+    commit: 2196ab363eb097c008d4497125e0dde23fb36db2
+    repo: leanprover-community/mathlib
 algebra.order.group.bounds:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Group/Bounds.lean
+  mathlib4_pr: 1069
+  ported: true
+  source:
+    commit: d012cd09a9b256d870751284dd6a29882b0be105
+    repo: leanprover-community/mathlib
 algebra.order.group.defs:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Group/Defs.lean
+  mathlib4_pr: 869
+  ported: true
+  source:
+    commit: b599f4e4e5cf1fbcb4194503671d3d9e569c1fce
+    repo: leanprover-community/mathlib
 algebra.order.group.densely_ordered:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Group/DenselyOrdered.lean
+  mathlib4_pr: 956
+  ported: true
+  source:
+    commit: 4e87c8477c6c38b753f050bc9664b94ee859896c
+    repo: leanprover-community/mathlib
 algebra.order.group.inj_surj:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Group/InjSurj.lean
+  mathlib4_pr: 916
+  ported: true
+  source:
+    commit: 655994e298904d7e5bbd1e18c95defd7b543eb94
+    repo: leanprover-community/mathlib
 algebra.order.group.instances:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Group/Instances.lean
+  mathlib4_pr: 890
+  ported: true
+  source:
+    commit: 55bbb8076236154a4f53939a62ad1e4fddbc14c8
+    repo: leanprover-community/mathlib
 algebra.order.group.min_max:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Group/MinMax.lean
+  mathlib4_pr: 933
+  ported: true
+  source:
+    commit: 10b4e499f43088dd3bb7b5796184ad5216648ab1
+    repo: leanprover-community/mathlib
 algebra.order.group.order_iso:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Group/OrderIso.lean
+  mathlib4_pr: 895
+  ported: true
+  source:
+    commit: 6632ca2081e55ff5cf228ca63011979a0efb495b
+    repo: leanprover-community/mathlib
 algebra.order.group.prod:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Group/Prod.lean
+  mathlib4_pr: 1026
+  ported: true
+  source:
+    commit: ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
+    repo: leanprover-community/mathlib
 algebra.order.group.type_tags:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Group/TypeTags.lean
+  mathlib4_pr: 921
+  ported: true
+  source:
+    commit: 2258b40dacd2942571c8ce136215350c702dc78f
+    repo: leanprover-community/mathlib
 algebra.order.group.units:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Group/Units.lean
+  mathlib4_pr: 898
+  ported: true
+  source:
+    commit: a95b16cbade0f938fc24abd05412bde1e84bab9b
+    repo: leanprover-community/mathlib
 algebra.order.group.with_top:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Group/WithTop.lean
+  mathlib4_pr: 946
+  ported: true
+  source:
+    commit: f178c0e25af359f6cbc72a96a243efd3b12423a3
+    repo: leanprover-community/mathlib
 algebra.order.hom.basic:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Hom/Basic.lean
+  mathlib4_pr: 627
+  mathlib4_sync_prs:
+  - labels:
+    - color: f9d0c4
+      name: awaiting-author
+    - color: f99094
+      name: merge-conflict
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3449
+  - labels:
+    - color: cc317c
+      name: help-wanted
+    - color: f99094
+      name: merge-conflict
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 1238
+  ported: true
+  source:
+    commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
+    repo: leanprover-community/mathlib
 algebra.order.hom.monoid:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Hom/Monoid.lean
+  mathlib4_pr: 944
+  ported: true
+  source:
+    commit: 3342d1b2178381196f818146ff79bc0e7ccd9e2d
+    repo: leanprover-community/mathlib
 algebra.order.hom.ring:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Hom/Ring.lean
+  mathlib4_pr: 1482
+  ported: true
+  source:
+    commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
+    repo: leanprover-community/mathlib
 algebra.order.interval:
   labels:
   - color: bfd4f2
@@ -753,209 +2218,709 @@ algebra.order.interval:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
 algebra.order.invertible:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Invertible.lean
+  mathlib4_pr: 1006
+  ported: true
+  source:
+    commit: ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
+    repo: leanprover-community/mathlib
 algebra.order.kleene:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Kleene.lean
+  mathlib4_pr: 2164
+  ported: true
+  source:
+    commit: 98e83c3d541c77cdb7da20d79611a780ff8e7d90
+    repo: leanprover-community/mathlib
 algebra.order.lattice_group:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/LatticeGroup.lean
+  mathlib4_pr: 934
+  ported: true
+  source:
+    commit: 5dc275ec639221ca4d5f56938eb966f6ad9bc89f
+    repo: leanprover-community/mathlib
 algebra.order.module:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Module.lean
+  mathlib4_pr: 1573
+  ported: true
+  source:
+    commit: 9003f28797c0664a49e4179487267c494477d853
+    repo: leanprover-community/mathlib
 algebra.order.monoid.basic:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Monoid/Basic.lean
+  mathlib4_pr: 872
+  ported: true
+  source:
+    commit: 9b2660e1b25419042c8da10bf411aa3c67f14383
+    repo: leanprover-community/mathlib
 algebra.order.monoid.cancel.basic:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Monoid/Cancel/Basic.lean
+  mathlib4_pr: 883
+  ported: true
+  source:
+    commit: f1a2caaf51ef593799107fe9a8d5e411599f3996
+    repo: leanprover-community/mathlib
 algebra.order.monoid.cancel.defs:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Monoid/Cancel/Defs.lean
+  mathlib4_pr: 774
+  ported: true
+  source:
+    commit: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
+    repo: leanprover-community/mathlib
 algebra.order.monoid.canonical.defs:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Monoid/Canonical/Defs.lean
+  mathlib4_pr: 778
+  ported: true
+  source:
+    commit: e8638a0fcaf73e4500469f368ef9494e495099b3
+    repo: leanprover-community/mathlib
 algebra.order.monoid.defs:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Monoid/Defs.lean
+  mathlib4_pr: 771
+  ported: true
+  source:
+    commit: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
+    repo: leanprover-community/mathlib
 algebra.order.monoid.lemmas:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Monoid/Lemmas.lean
+  mathlib4_pr: 608
+  ported: true
+  source:
+    commit: 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
+    repo: leanprover-community/mathlib
 algebra.order.monoid.min_max:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Monoid/MinMax.lean
+  mathlib4_pr: 763
+  ported: true
+  source:
+    commit: de87d5053a9fe5cbde723172c0fb7e27e7436473
+    repo: leanprover-community/mathlib
 algebra.order.monoid.nat_cast:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Monoid/NatCast.lean
+  mathlib4_pr: 893
+  ported: true
+  source:
+    commit: 07fee0ca54c320250c98bacf31ca5f288b2bcbe2
+    repo: leanprover-community/mathlib
 algebra.order.monoid.order_dual:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Monoid/OrderDual.lean
+  mathlib4_pr: 786
+  ported: true
+  source:
+    commit: 2258b40dacd2942571c8ce136215350c702dc78f
+    repo: leanprover-community/mathlib
 algebra.order.monoid.prod:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Monoid/Prod.lean
+  mathlib4_pr: 987
+  ported: true
+  source:
+    commit: 2258b40dacd2942571c8ce136215350c702dc78f
+    repo: leanprover-community/mathlib
 algebra.order.monoid.to_mul_bot:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Monoid/ToMulBot.lean
+  mathlib4_pr: 1024
+  ported: true
+  source:
+    commit: ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
+    repo: leanprover-community/mathlib
 algebra.order.monoid.type_tags:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Monoid/TypeTags.lean
+  mathlib4_pr: 873
+  ported: true
+  source:
+    commit: 2258b40dacd2942571c8ce136215350c702dc78f
+    repo: leanprover-community/mathlib
 algebra.order.monoid.units:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Monoid/Units.lean
+  mathlib4_pr: 873
+  ported: true
+  source:
+    commit: f1a2caaf51ef593799107fe9a8d5e411599f3996
+    repo: leanprover-community/mathlib
 algebra.order.monoid.with_top:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Monoid/WithTop.lean
+  mathlib4_pr: 902
+  ported: true
+  source:
+    commit: 0111834459f5d7400215223ea95ae38a1265a907
+    repo: leanprover-community/mathlib
 algebra.order.monoid.with_zero.basic:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Monoid/WithZero/Basic.lean
+  mathlib4_pr: 851
+  ported: true
+  source:
+    commit: dad7ecf9a1feae63e6e49f07619b7087403fb8d4
+    repo: leanprover-community/mathlib
 algebra.order.monoid.with_zero.defs:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Monoid/WithZero/Defs.lean
+  mathlib4_pr: 851
+  ported: true
+  source:
+    commit: 4dc134b97a3de65ef2ed881f3513d56260971562
+    repo: leanprover-community/mathlib
 algebra.order.nonneg.field:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Nonneg/Field.lean
+  mathlib4_pr: 2200
+  ported: true
+  source:
+    commit: b3f4f007a962e3787aa0f3b5c7942a1317f7d88e
+    repo: leanprover-community/mathlib
 algebra.order.nonneg.floor:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Nonneg/Floor.lean
+  mathlib4_pr: 2911
+  ported: true
+  source:
+    commit: b3f4f007a962e3787aa0f3b5c7942a1317f7d88e
+    repo: leanprover-community/mathlib
 algebra.order.nonneg.ring:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Nonneg/Ring.lean
+  mathlib4_pr: 1260
+  ported: true
+  source:
+    commit: 422e70f7ce183d2900c586a8cda8381e788a0c62
+    repo: leanprover-community/mathlib
 algebra.order.pi:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Pi.lean
+  mathlib4_pr: 1259
+  ported: true
+  source:
+    commit: 422e70f7ce183d2900c586a8cda8381e788a0c62
+    repo: leanprover-community/mathlib
 algebra.order.pointwise:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Pointwise.lean
+  mathlib4_pr: 1533
+  ported: true
+  source:
+    commit: 9003f28797c0664a49e4179487267c494477d853
+    repo: leanprover-community/mathlib
 algebra.order.positive.field:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Positive/Field.lean
+  mathlib4_pr: 1129
+  ported: true
+  source:
+    commit: bbeb185db4ccee8ed07dc48449414ebfa39cb821
+    repo: leanprover-community/mathlib
 algebra.order.positive.ring:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Positive/Ring.lean
+  mathlib4_pr: 911
+  ported: true
+  source:
+    commit: 655994e298904d7e5bbd1e18c95defd7b543eb94
+    repo: leanprover-community/mathlib
 algebra.order.rearrangement:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Rearrangement.lean
+  mathlib4_pr: 2268
+  ported: true
+  source:
+    commit: b3f25363ae62cb169e72cd6b8b1ac97bacf21ca7
+    repo: leanprover-community/mathlib
 algebra.order.ring.abs:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Ring/Abs.lean
+  mathlib4_pr: 929
+  ported: true
+  source:
+    commit: 10b4e499f43088dd3bb7b5796184ad5216648ab1
+    repo: leanprover-community/mathlib
 algebra.order.ring.canonical:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Ring/Canonical.lean
+  mathlib4_pr: 905
+  ported: true
+  source:
+    commit: 824f9ae93a4f5174d2ea948e2d75843dd83447bb
+    repo: leanprover-community/mathlib
 algebra.order.ring.char_zero:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Ring/CharZero.lean
+  mathlib4_pr: 905
+  ported: true
+  source:
+    commit: 655994e298904d7e5bbd1e18c95defd7b543eb94
+    repo: leanprover-community/mathlib
 algebra.order.ring.cone:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Ring/Cone.lean
+  mathlib4_pr: 935
+  ported: true
+  source:
+    commit: 10b4e499f43088dd3bb7b5796184ad5216648ab1
+    repo: leanprover-community/mathlib
 algebra.order.ring.defs:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Ring/Defs.lean
+  mathlib4_pr: 905
+  ported: true
+  source:
+    commit: 44e29dbcff83ba7114a464d592b8c3743987c1e5
+    repo: leanprover-community/mathlib
 algebra.order.ring.inj_surj:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Ring/InjSurj.lean
+  mathlib4_pr: 917
+  ported: true
+  source:
+    commit: 655994e298904d7e5bbd1e18c95defd7b543eb94
+    repo: leanprover-community/mathlib
 algebra.order.ring.lemmas:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Ring/Lemmas.lean
+  mathlib4_pr: 482
+  ported: true
+  source:
+    commit: 44e29dbcff83ba7114a464d592b8c3743987c1e5
+    repo: leanprover-community/mathlib
 algebra.order.ring.with_top:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Ring/WithTop.lean
+  mathlib4_pr: 976
+  ported: true
+  source:
+    commit: 0111834459f5d7400215223ea95ae38a1265a907
+    repo: leanprover-community/mathlib
 algebra.order.smul:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/SMul.lean
+  mathlib4_pr: 1553
+  ported: true
+  source:
+    commit: 9003f28797c0664a49e4179487267c494477d853
+    repo: leanprover-community/mathlib
 algebra.order.sub.basic:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Sub/Basic.lean
+  mathlib4_pr: 936
+  ported: true
+  source:
+    commit: 10b4e499f43088dd3bb7b5796184ad5216648ab1
+    repo: leanprover-community/mathlib
 algebra.order.sub.canonical:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Sub/Canonical.lean
+  mathlib4_pr: 814
+  ported: true
+  source:
+    commit: 62a5626868683c104774de8d85b9855234ac807c
+    repo: leanprover-community/mathlib
 algebra.order.sub.defs:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Sub/Defs.lean
+  mathlib4_pr: 732
+  ported: true
+  source:
+    commit: de29c328903507bb7aff506af9135f4bdaf1849c
+    repo: leanprover-community/mathlib
 algebra.order.sub.with_top:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/Sub/WithTop.lean
+  mathlib4_pr: 932
+  ported: true
+  source:
+    commit: afdb4fa3b32d41106a4a09b371ce549ad7958abd
+    repo: leanprover-community/mathlib
 algebra.order.to_interval_mod:
   comment:
     message: 'mathlib4#3388 can be used to help (re-)port the file.
 
       '
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/ToIntervalMod.lean
+  mathlib4_pr: 2148
+  ported: true
+  source:
+    commit: 213b0cff7bc5ab6696ee07cceec80829ce42efec
+    repo: leanprover-community/mathlib
 algebra.order.upper_lower:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/UpperLower.lean
+  mathlib4_pr: 2008
+  ported: true
+  source:
+    commit: d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
+    repo: leanprover-community/mathlib
 algebra.order.with_zero:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/WithZero.lean
+  mathlib4_pr: 903
+  ported: true
+  source:
+    commit: 655994e298904d7e5bbd1e18c95defd7b543eb94
+    repo: leanprover-community/mathlib
 algebra.order.zero_le_one:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Order/ZeroLEOne.lean
+  mathlib4_pr: 893
+  ported: true
+  source:
+    commit: 07fee0ca54c320250c98bacf31ca5f288b2bcbe2
+    repo: leanprover-community/mathlib
 algebra.parity:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Parity.lean
+  mathlib4_pr: 1092
+  ported: true
+  source:
+    commit: 8631e2d5ea77f6c13054d9151d82b83069680cb1
+    repo: leanprover-community/mathlib
 algebra.pempty_instances:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/PEmptyInstances.lean
+  mathlib4_pr: 615
+  ported: true
+  source:
+    commit: c3019c79074b0619edb4b27553a91b2e82242395
+    repo: leanprover-community/mathlib
 algebra.periodic:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Periodic.lean
+  mathlib4_pr: 1963
+  ported: true
+  source:
+    commit: 30413fc89f202a090a54d78e540963ed3de0056e
+    repo: leanprover-community/mathlib
 algebra.polynomial.big_operators:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Polynomial/BigOperators.lean
+  mathlib4_pr: 2750
+  ported: true
+  source:
+    commit: 47adfab39a11a072db552f47594bf8ed2cf8a722
+    repo: leanprover-community/mathlib
 algebra.polynomial.group_ring_action:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Polynomial/GroupRingAction.lean
+  mathlib4_pr: 2863
+  ported: true
+  source:
+    commit: afad8e438d03f9d89da2914aa06cb4964ba87a18
+    repo: leanprover-community/mathlib
 algebra.punit_instances:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/PUnitInstances.lean
+  mathlib4_pr: 1319
+  ported: true
+  source:
+    commit: 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
+    repo: leanprover-community/mathlib
 algebra.quadratic_discriminant:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/QuadraticDiscriminant.lean
+  mathlib4_pr: 2964
+  ported: true
+  source:
+    commit: e085d1df33274f4b32f611f483aae678ba0b42df
+    repo: leanprover-community/mathlib
 algebra.quandle:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Quandle.lean
+  mathlib4_pr: 1817
+  ported: true
+  source:
+    commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
+    repo: leanprover-community/mathlib
 algebra.quaternion:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Quaternion.lean
+  mathlib4_pr: 3776
+  ported: true
+  source:
+    commit: cf7a7252c1989efe5800e0b3cdfeb4228ac6b40e
+    repo: leanprover-community/mathlib
 algebra.quaternion_basis:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/QuaternionBasis.lean
+  mathlib4_pr: 4199
+  ported: true
+  source:
+    commit: 3aa5b8a9ed7a7cabd36e6e1d022c9858ab8a8c2d
+    repo: leanprover-community/mathlib
 algebra.quotient:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Quotient.lean
+  mathlib4_pr: 643
+  ported: true
+  source:
+    commit: d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
+    repo: leanprover-community/mathlib
 algebra.regular.basic:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Regular/Basic.lean
+  mathlib4_pr: 758
+  ported: true
+  source:
+    commit: 5cd3c25312f210fec96ba1edb2aebfb2ccf2010f
+    repo: leanprover-community/mathlib
 algebra.regular.pow:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Regular/Pow.lean
+  mathlib4_pr: 1248
+  ported: true
+  source:
+    commit: 46a64b5b4268c594af770c44d9e502afc6a515cb
+    repo: leanprover-community/mathlib
 algebra.regular.smul:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Regular/SMul.lean
+  mathlib4_pr: 1154
+  ported: true
+  source:
+    commit: 550b58538991c8977703fdeb7c9d51a5aa27df11
+    repo: leanprover-community/mathlib
 algebra.ring.add_aut:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Ring/AddAut.lean
+  mathlib4_pr: 1284
+  ported: true
+  source:
+    commit: a437a2499163d85d670479f69f625f461cc5fef9
+    repo: leanprover-community/mathlib
 algebra.ring.aut:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Ring/Aut.lean
+  mathlib4_pr: 1228
+  ported: true
+  source:
+    commit: 207cfac9fcd06138865b5d04f7091e46d9320432
+    repo: leanprover-community/mathlib
 algebra.ring.basic:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Ring/Basic.lean
+  mathlib4_pr: 4
+  ported: true
+  source:
+    commit: 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
+    repo: leanprover-community/mathlib
 algebra.ring.boolean_ring:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Ring/BooleanRing.lean
+  mathlib4_pr: 2104
+  ported: true
+  source:
+    commit: e8638a0fcaf73e4500469f368ef9494e495099b3
+    repo: leanprover-community/mathlib
 algebra.ring.commute:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Ring/Commute.lean
+  mathlib4_pr: 759
+  ported: true
+  source:
+    commit: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
+    repo: leanprover-community/mathlib
 algebra.ring.comp_typeclasses:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Ring/CompTypeclasses.lean
+  mathlib4_pr: 1226
+  ported: true
+  source:
+    commit: 207cfac9fcd06138865b5d04f7091e46d9320432
+    repo: leanprover-community/mathlib
 algebra.ring.defs:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Ring/Defs.lean
+  mathlib4_pr: 655
+  ported: true
+  source:
+    commit: 76de8ae01554c3b37d66544866659ff174e66e1f
+    repo: leanprover-community/mathlib
 algebra.ring.divisibility:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Ring/Divisibility.lean
+  mathlib4_pr: 864
+  ported: true
+  source:
+    commit: e8638a0fcaf73e4500469f368ef9494e495099b3
+    repo: leanprover-community/mathlib
 algebra.ring.equiv:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Ring/Equiv.lean
+  mathlib4_pr: 1077
+  ported: true
+  source:
+    commit: 00f91228655eecdcd3ac97a7fd8dbcb139fe990a
+    repo: leanprover-community/mathlib
 algebra.ring.fin:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Ring/Fin.lean
+  mathlib4_pr: 1800
+  ported: true
+  source:
+    commit: 1f0096e6caa61e9c849ec2adbd227e960e9dff58
+    repo: leanprover-community/mathlib
 algebra.ring.idempotents:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Ring/Idempotents.lean
+  mathlib4_pr: 918
+  ported: true
+  source:
+    commit: 655994e298904d7e5bbd1e18c95defd7b543eb94
+    repo: leanprover-community/mathlib
 algebra.ring.inj_surj:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Ring/InjSurj.lean
+  mathlib4_pr: 734
+  ported: true
+  source:
+    commit: a148d797a1094ab554ad4183a4ad6f130358ef64
+    repo: leanprover-community/mathlib
 algebra.ring.opposite:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Ring/Opposite.lean
+  mathlib4_pr: 977
+  ported: true
+  source:
+    commit: 76de8ae01554c3b37d66544866659ff174e66e1f
+    repo: leanprover-community/mathlib
 algebra.ring.order_synonym:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Ring/OrderSynonym.lean
+  mathlib4_pr: 671
+  ported: true
+  source:
+    commit: d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
+    repo: leanprover-community/mathlib
 algebra.ring.pi:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Ring/Pi.lean
+  mathlib4_pr: 1151
+  ported: true
+  source:
+    commit: ba2245edf0c8bb155f1569fd9b9492a9b384cde6
+    repo: leanprover-community/mathlib
 algebra.ring.prod:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Ring/Prod.lean
+  mathlib4_pr: 1229
+  ported: true
+  source:
+    commit: 207cfac9fcd06138865b5d04f7091e46d9320432
+    repo: leanprover-community/mathlib
 algebra.ring.regular:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Ring/Regular.lean
+  mathlib4_pr: 795
+  ported: true
+  source:
+    commit: 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
+    repo: leanprover-community/mathlib
 algebra.ring.semiconj:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Ring/Semiconj.lean
+  mathlib4_pr: 751
+  ported: true
+  source:
+    commit: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
+    repo: leanprover-community/mathlib
 algebra.ring.ulift:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Ring/ULift.lean
+  mathlib4_pr: 1240
+  ported: true
+  source:
+    commit: 13e18cfa070ea337ea960176414f5ae3a1534aae
+    repo: leanprover-community/mathlib
 algebra.ring.units:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Ring/Units.lean
+  mathlib4_pr: 746
+  ported: true
+  source:
+    commit: 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
+    repo: leanprover-community/mathlib
 algebra.ring_quot:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/RingQuot.lean
+  mathlib4_pr: 3383
+  ported: true
+  source:
+    commit: e5820f6c8fcf1b75bcd7738ae4da1c5896191f72
+    repo: leanprover-community/mathlib
 algebra.smul_with_zero:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/SMulWithZero.lean
+  mathlib4_pr: 1183
+  ported: true
+  source:
+    commit: 966e0cf0685c9cedf8a3283ac69eef4d5f2eaca2
+    repo: leanprover-community/mathlib
 algebra.squarefree:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Squarefree.lean
+  mathlib4_pr: 3018
+  ported: true
+  source:
+    commit: 00d163e35035c3577c1c79fa53b68de17781ffc1
+    repo: leanprover-community/mathlib
 algebra.star.basic:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Star/Basic.lean
+  mathlib4_pr: 1331
+  ported: true
+  source:
+    commit: dc7ac07acd84584426773e69e51035bea9a770e7
+    repo: leanprover-community/mathlib
 algebra.star.big_operators:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Star/BigOperators.lean
+  mathlib4_pr: 1648
+  ported: true
+  source:
+    commit: 008205aa645b3f194c1da47025c5f110c8406eab
+    repo: leanprover-community/mathlib
 algebra.star.chsh:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Star/CHSH.lean
+  mathlib4_pr: 3135
+  ported: true
+  source:
+    commit: 468b141b14016d54b479eb7a0fff1e360b7e3cf6
+    repo: leanprover-community/mathlib
 algebra.star.free:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Star/Free.lean
+  mathlib4_pr: 3007
+  ported: true
+  source:
+    commit: 07c3cf2d851866ff7198219ed3fedf42e901f25c
+    repo: leanprover-community/mathlib
 algebra.star.module:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Star/Module.lean
+  mathlib4_pr: 2441
+  ported: true
+  source:
+    commit: aa6669832974f87406a3d9d70fc5707a60546207
+    repo: leanprover-community/mathlib
 algebra.star.pi:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Star/Pi.lean
+  mathlib4_pr: 1432
+  ported: true
+  source:
+    commit: 9abfa6f0727d5adc99067e325e15d1a9de17fd8e
+    repo: leanprover-community/mathlib
 algebra.star.pointwise:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Star/Pointwise.lean
+  mathlib4_pr: 1749
+  ported: true
+  source:
+    commit: 30413fc89f202a090a54d78e540963ed3de0056e
+    repo: leanprover-community/mathlib
 algebra.star.prod:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Star/Prod.lean
+  mathlib4_pr: 1434
+  ported: true
+  source:
+    commit: 9abfa6f0727d5adc99067e325e15d1a9de17fd8e
+    repo: leanprover-community/mathlib
 algebra.star.self_adjoint:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Star/SelfAdjoint.lean
+  mathlib4_pr: 1860
+  ported: true
+  source:
+    commit: a6ece35404f60597c651689c1b46ead86de5ac1b
+    repo: leanprover-community/mathlib
 algebra.star.star_alg_hom:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Star/StarAlgHom.lean
+  mathlib4_pr: 2603
+  ported: true
+  source:
+    commit: 35882ddc66524b6980532a123a4ad4166db34c81
+    repo: leanprover-community/mathlib
 algebra.star.subalgebra:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Star/Subalgebra.lean
+  mathlib4_pr: 2819
+  ported: true
+  source:
+    commit: 160ef3e338a2a4f21a280e4c152d4016156e516d
+    repo: leanprover-community/mathlib
 algebra.star.unitary:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Star/Unitary.lean
+  mathlib4_pr: 1436
+  ported: true
+  source:
+    commit: 247a102b14f3cebfee126293341af5f6bed00237
+    repo: leanprover-community/mathlib
 algebra.support:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Support.lean
+  mathlib4_pr: 1747
+  ported: true
+  source:
+    commit: 29cb56a7b35f72758b05a30490e1f10bd62c35c1
+    repo: leanprover-community/mathlib
 algebra.symmetrized:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Symmetrized.lean
+  mathlib4_pr: 4632
+  ported: true
+  source:
+    commit: 933547832736be61a5de6576e22db351c6c2fbfd
+    repo: leanprover-community/mathlib
 algebra.triv_sq_zero_ext:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/TrivSqZeroExt.lean
+  mathlib4_pr: 2951
+  ported: true
+  source:
+    commit: ce7e9d53d4bbc38065db3b595cd5bd73c323bc1d
+    repo: leanprover-community/mathlib
 algebra.tropical.basic:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Tropical/Basic.lean
+  mathlib4_pr: 1165
+  ported: true
+  source:
+    commit: 9116dd6709f303dcf781632e15fdef382b0fc579
+    repo: leanprover-community/mathlib
 algebra.tropical.big_operators:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Tropical/BigOperators.lean
+  mathlib4_pr: 1760
+  ported: true
+  source:
+    commit: d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
+    repo: leanprover-community/mathlib
 algebra.tropical.lattice:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Tropical/Lattice.lean
+  mathlib4_pr: 1349
+  ported: true
+  source:
+    commit: 6d0adfa76594f304b4650d098273d4366edeb61b
+    repo: leanprover-community/mathlib
 algebraic_geometry.AffineScheme:
   ported: false
 algebraic_geometry.Gamma_Spec_adjunction:
@@ -987,7 +2952,12 @@ algebraic_geometry.gluing:
 algebraic_geometry.limits:
   ported: false
 algebraic_geometry.locally_ringed_space:
-  ported: false
+  mathlib4_file: Mathlib/AlgebraicGeometry/LocallyRingedSpace.lean
+  mathlib4_pr: 4589
+  ported: true
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 algebraic_geometry.locally_ringed_space.has_colimits:
   ported: false
 algebraic_geometry.morphisms.basic:
@@ -1009,109 +2979,324 @@ algebraic_geometry.open_immersion.Scheme:
 algebraic_geometry.open_immersion.basic:
   ported: false
 algebraic_geometry.presheafed_space:
-  ported: false
+  mathlib4_file: Mathlib/AlgebraicGeometry/PresheafedSpace.lean
+  mathlib4_pr: 4093
+  ported: true
+  source:
+    commit: d39590fc8728fbf6743249802486f8c91ffe07bc
+    repo: leanprover-community/mathlib
 algebraic_geometry.presheafed_space.gluing:
   ported: false
 algebraic_geometry.presheafed_space.has_colimits:
-  ported: false
+  mathlib4_file: Mathlib/AlgebraicGeometry/PresheafedSpace/HasColimits.lean
+  mathlib4_pr: 4285
+  ported: true
+  source:
+    commit: 178a32653e369dce2da68dc6b2694e385d484ef1
+    repo: leanprover-community/mathlib
 algebraic_geometry.prime_spectrum.basic:
-  ported: false
+  mathlib4_file: Mathlib/AlgebraicGeometry/PrimeSpectrum/Basic.lean
+  mathlib4_pr: 4276
+  ported: true
+  source:
+    commit: a7c017d750512a352b623b1824d75da5998457d0
+    repo: leanprover-community/mathlib
 algebraic_geometry.prime_spectrum.is_open_comap_C:
-  ported: false
+  mathlib4_file: Mathlib/AlgebraicGeometry/PrimeSpectrum/IsOpenComapC.lean
+  mathlib4_pr: 4302
+  ported: true
+  source:
+    commit: 052f6013363326d50cb99c6939814a4b8eb7b301
+    repo: leanprover-community/mathlib
 algebraic_geometry.prime_spectrum.maximal:
-  ported: false
+  mathlib4_file: Mathlib/AlgebraicGeometry/PrimeSpectrum/Maximal.lean
+  mathlib4_pr: 4323
+  ported: true
+  source:
+    commit: 052f6013363326d50cb99c6939814a4b8eb7b301
+    repo: leanprover-community/mathlib
 algebraic_geometry.prime_spectrum.noetherian:
-  ported: false
+  mathlib4_file: Mathlib/AlgebraicGeometry/PrimeSpectrum/Noetherian.lean
+  mathlib4_pr: 4364
+  ported: true
+  source:
+    commit: 052f6013363326d50cb99c6939814a4b8eb7b301
+    repo: leanprover-community/mathlib
 algebraic_geometry.projective_spectrum.scheme:
   ported: false
 algebraic_geometry.projective_spectrum.structure_sheaf:
   ported: false
 algebraic_geometry.projective_spectrum.topology:
-  ported: false
+  mathlib4_file: Mathlib/AlgebraicGeometry/ProjectiveSpectrum/Topology.lean
+  mathlib4_pr: 4171
+  ported: true
+  source:
+    commit: d39590fc8728fbf6743249802486f8c91ffe07bc
+    repo: leanprover-community/mathlib
 algebraic_geometry.properties:
   ported: false
 algebraic_geometry.pullbacks:
   ported: false
 algebraic_geometry.ringed_space:
-  ported: false
+  mathlib4_file: Mathlib/AlgebraicGeometry/RingedSpace.lean
+  mathlib4_pr: 4499
+  ported: true
+  source:
+    commit: d39590fc8728fbf6743249802486f8c91ffe07bc
+    repo: leanprover-community/mathlib
 algebraic_geometry.sheafed_space:
-  ported: false
+  mathlib4_file: Mathlib/AlgebraicGeometry/SheafedSpace.lean
+  mathlib4_pr: 4405
+  ported: true
+  source:
+    commit: f384f5d1a4e39f36817b8d22afff7b52af8121d1
+    repo: leanprover-community/mathlib
 algebraic_geometry.stalks:
-  ported: false
+  mathlib4_file: Mathlib/AlgebraicGeometry/Stalks.lean
+  mathlib4_pr: 4498
+  ported: true
+  source:
+    commit: d39590fc8728fbf6743249802486f8c91ffe07bc
+    repo: leanprover-community/mathlib
 algebraic_geometry.structure_sheaf:
-  ported: false
+  mathlib4_file: Mathlib/AlgebraicGeometry/StructureSheaf.lean
+  mathlib4_pr: 4522
+  ported: true
+  source:
+    commit: d39590fc8728fbf6743249802486f8c91ffe07bc
+    repo: leanprover-community/mathlib
 algebraic_topology.Moore_complex:
-  ported: false
+  mathlib4_file: Mathlib/AlgebraicTopology/MooreComplex.lean
+  mathlib4_pr: 3467
+  ported: true
+  source:
+    commit: 0bd2ea37bcba5769e14866170f251c9bc64e35d7
+    repo: leanprover-community/mathlib
 algebraic_topology.alternating_face_map_complex:
-  ported: false
+  mathlib4_file: Mathlib/AlgebraicTopology/AlternatingFaceMapComplex.lean
+  mathlib4_pr: 3519
+  ported: true
+  source:
+    commit: 88bca0ce5d22ebfd9e73e682e51d60ea13b48347
+    repo: leanprover-community/mathlib
 algebraic_topology.cech_nerve:
-  ported: false
+  mathlib4_file: Mathlib/AlgebraicTopology/CechNerve.lean
+  mathlib4_pr: 3500
+  ported: true
+  source:
+    commit: 618ea3d5c99240cd7000d8376924906a148bf9ff
+    repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.compatibility:
-  ported: false
+  mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/Compatibility.lean
+  mathlib4_pr: 3188
+  ported: true
+  source:
+    commit: 160f568dcf772b2477791c844fc605f2f91f73d1
+    repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.decomposition:
-  ported: false
+  mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/Decomposition.lean
+  mathlib4_pr: 3544
+  ported: true
+  source:
+    commit: 9af20344b24ef1801b599d296aaed8b9fffdc360
+    repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.degeneracies:
-  ported: false
+  mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/Degeneracies.lean
+  mathlib4_pr: 3561
+  ported: true
+  source:
+    commit: ec1c7d810034d4202b0dd239112d1792be9f6fdc
+    repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.equivalence_additive:
-  ported: false
+  mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/EquivalenceAdditive.lean
+  mathlib4_pr: 3581
+  ported: true
+  source:
+    commit: 19d6240dcc5e5c8bd6e1e3c588b92e837af76f9e
+    repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.faces:
-  ported: false
+  mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/Faces.lean
+  mathlib4_pr: 3526
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.functor_gamma:
-  ported: false
+  mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/FunctorGamma.lean
+  mathlib4_pr: 3566
+  ported: true
+  source:
+    commit: 5b8284148e8149728f4b90624888d98c36284454
+    repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.functor_n:
-  ported: false
+  mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/FunctorN.lean
+  mathlib4_pr: 3543
+  ported: true
+  source:
+    commit: 1995c7bbdbb0adb1b6d5acdc654f6cf46ed96cfa
+    repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.gamma_comp_n:
-  ported: false
+  mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/GammaCompN.lean
+  mathlib4_pr: 3568
+  ported: true
+  source:
+    commit: 5f68029a863bdf76029fa0f7a519e6163c14152e
+    repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.homotopies:
-  ported: false
+  mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/Homotopies.lean
+  mathlib4_pr: 3523
+  ported: true
+  source:
+    commit: b12099d3b7febf4209824444dd836ef5ad96db55
+    repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.homotopy_equivalence:
-  ported: false
+  mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/HomotopyEquivalence.lean
+  mathlib4_pr: 3594
+  ported: true
+  source:
+    commit: f951e201d416fb50cc7826171d80aa510ec20747
+    repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.n_comp_gamma:
-  ported: false
+  mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/NCompGamma.lean
+  mathlib4_pr: 3576
+  ported: true
+  source:
+    commit: 19d6240dcc5e5c8bd6e1e3c588b92e837af76f9e
+    repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.n_reflects_iso:
-  ported: false
+  mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/NReflectsIso.lean
+  mathlib4_pr: 3548
+  ported: true
+  source:
+    commit: 88bca0ce5d22ebfd9e73e682e51d60ea13b48347
+    repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.normalized:
-  ported: false
+  mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/Normalized.lean
+  mathlib4_pr: 3591
+  ported: true
+  source:
+    commit: d1d69e99ed34c95266668af4e288fc1c598b9a7f
+    repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.notations:
-  ported: false
+  mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/Notations.lean
+  mathlib4_pr: 3522
+  ported: true
+  source:
+    commit: 3d7987cda72abc473c7cdbbb075170e9ac620042
+    repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.p_infty:
-  ported: false
+  mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/PInfty.lean
+  mathlib4_pr: 3539
+  ported: true
+  source:
+    commit: 31019c2504b17f85af7e0577585fad996935a317
+    repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.projections:
-  ported: false
+  mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/Projections.lean
+  mathlib4_pr: 3536
+  ported: true
+  source:
+    commit: ed98c07faf6d9de3e52771d5b00394c4294ccb4d
+    repo: leanprover-community/mathlib
 algebraic_topology.dold_kan.split_simplicial_object:
-  ported: false
+  mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/SplitSimplicialObject.lean
+  mathlib4_pr: 3563
+  ported: true
+  source:
+    commit: 31019c2504b17f85af7e0577585fad996935a317
+    repo: leanprover-community/mathlib
 algebraic_topology.extra_degeneracy:
-  ported: false
+  mathlib4_file: Mathlib/AlgebraicTopology/ExtraDegeneracy.lean
+  mathlib4_pr: 3729
+  ported: true
+  source:
+    commit: 324a7502510e835cdbd3de1519b6c66b51fb2467
+    repo: leanprover-community/mathlib
 algebraic_topology.fundamental_groupoid.basic:
-  ported: false
+  mathlib4_file: Mathlib/AlgebraicTopology/FundamentalGroupoid/Basic.lean
+  mathlib4_pr: 3955
+  ported: true
+  source:
+    commit: 3d7987cda72abc473c7cdbbb075170e9ac620042
+    repo: leanprover-community/mathlib
 algebraic_topology.fundamental_groupoid.fundamental_group:
-  ported: false
+  mathlib4_file: Mathlib/AlgebraicTopology/FundamentalGroupoid/FundamentalGroup.lean
+  mathlib4_pr: 4051
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 algebraic_topology.fundamental_groupoid.induced_maps:
   ported: false
 algebraic_topology.fundamental_groupoid.product:
   ported: false
 algebraic_topology.fundamental_groupoid.punit:
-  ported: false
+  mathlib4_file: Mathlib/AlgebraicTopology/FundamentalGroupoid/PUnit.lean
+  mathlib4_pr: 4053
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 algebraic_topology.fundamental_groupoid.simply_connected:
   ported: false
 algebraic_topology.nerve:
-  ported: false
+  mathlib4_file: Mathlib/AlgebraicTopology/Nerve.lean
+  mathlib4_pr: 3693
+  ported: true
+  source:
+    commit: 841aef25c9d7a5a5d63a3dcf7bc43386b2c206d6
+    repo: leanprover-community/mathlib
 algebraic_topology.simplex_category:
-  ported: false
+  mathlib4_file: Mathlib/AlgebraicTopology/SimplexCategory.lean
+  mathlib4_pr: 3286
+  ported: true
+  source:
+    commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
+    repo: leanprover-community/mathlib
 algebraic_topology.simplicial_object:
-  ported: false
+  mathlib4_file: Mathlib/AlgebraicTopology/SimplicialObject.lean
+  mathlib4_pr: 3302
+  ported: true
+  source:
+    commit: 5ed51dc37c6b891b79314ee11a50adc2b1df6fd6
+    repo: leanprover-community/mathlib
 algebraic_topology.simplicial_set:
-  ported: false
+  mathlib4_file: Mathlib/AlgebraicTopology/SimplicialSet.lean
+  mathlib4_pr: 3689
+  ported: true
+  source:
+    commit: 178a32653e369dce2da68dc6b2694e385d484ef1
+    repo: leanprover-community/mathlib
 algebraic_topology.split_simplicial_object:
-  ported: false
+  mathlib4_file: Mathlib/AlgebraicTopology/SplitSimplicialObject.lean
+  mathlib4_pr: 3432
+  ported: true
+  source:
+    commit: dd1f8496baa505636a82748e6b652165ea888733
+    repo: leanprover-community/mathlib
 algebraic_topology.topological_simplex:
-  ported: false
+  mathlib4_file: Mathlib/AlgebraicTopology/TopologicalSimplex.lean
+  mathlib4_pr: 3437
+  ported: true
+  source:
+    commit: 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
+    repo: leanprover-community/mathlib
 analysis.ODE.gronwall:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/ODE/Gronwall.lean
+  mathlib4_pr: 4672
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.ODE.picard_lindelof:
   ported: false
 analysis.analytic.basic:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Analytic/Basic.lean
+  mathlib4_pr: 4275
+  ported: true
+  source:
+    commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
+    repo: leanprover-community/mathlib
 analysis.analytic.composition:
   labels:
   - color: cc317c
@@ -1135,127 +3320,407 @@ analysis.analytic.inverse:
 analysis.analytic.isolated_zeros:
   ported: false
 analysis.analytic.linear:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Analytic/Linear.lean
+  mathlib4_pr: 4566
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.analytic.radius_liminf:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Analytic/RadiusLiminf.lean
+  mathlib4_pr: 4559
+  ported: true
+  source:
+    commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
+    repo: leanprover-community/mathlib
 analysis.analytic.uniqueness:
   ported: false
 analysis.asymptotics.asymptotic_equivalent:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Asymptotics/AsymptoticEquivalent.lean
+  mathlib4_pr: 3417
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.asymptotics.asymptotics:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Asymptotics/Asymptotics.lean
+  mathlib4_pr: 3393
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.asymptotics.specific_asymptotics:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Asymptotics/SpecificAsymptotics.lean
+  mathlib4_pr: 3420
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.asymptotics.superpolynomial_decay:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Asymptotics/SuperpolynomialDecay.lean
+  mathlib4_pr: 3421
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.asymptotics.theta:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Asymptotics/Theta.lean
+  mathlib4_pr: 3416
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.bounded_variation:
   ported: false
 analysis.box_integral.basic:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/BoxIntegral/Basic.lean
+  mathlib4_pr: 4695
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.box_integral.box.basic:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/BoxIntegral/Box/Basic.lean
+  mathlib4_pr: 2625
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.box_integral.box.subbox_induction:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/BoxIntegral/Box/SubboxInduction.lean
+  mathlib4_pr: 3440
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.box_integral.divergence_theorem:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/BoxIntegral/DivergenceTheorem.lean
+  mathlib4_pr: 4741
+  ported: true
+  source:
+    commit: e3fb84046afd187b710170887195d50bada934ee
+    repo: leanprover-community/mathlib
 analysis.box_integral.integrability:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/BoxIntegral/Integrability.lean
+  mathlib4_pr: 4742
+  ported: true
+  source:
+    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    repo: leanprover-community/mathlib
 analysis.box_integral.partition.additive:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/BoxIntegral/Partition/Additive.lean
+  mathlib4_pr: 4054
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 analysis.box_integral.partition.basic:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/BoxIntegral/Partition/Basic.lean
+  mathlib4_pr: 3438
+  ported: true
+  source:
+    commit: 84dc0bd6619acaea625086d6f53cb35cdd554219
+    repo: leanprover-community/mathlib
 analysis.box_integral.partition.filter:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/BoxIntegral/Partition/Filter.lean
+  mathlib4_pr: 4126
+  ported: true
+  source:
+    commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
+    repo: leanprover-community/mathlib
 analysis.box_integral.partition.measure:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/BoxIntegral/Partition/Measure.lean
+  mathlib4_pr: 4611
+  ported: true
+  source:
+    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    repo: leanprover-community/mathlib
 analysis.box_integral.partition.split:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/BoxIntegral/Partition/Split.lean
+  mathlib4_pr: 3658
+  ported: true
+  source:
+    commit: 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
+    repo: leanprover-community/mathlib
 analysis.box_integral.partition.subbox_induction:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/BoxIntegral/Partition/SubboxInduction.lean
+  mathlib4_pr: 4045
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.box_integral.partition.tagged:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/BoxIntegral/Partition/Tagged.lean
+  mathlib4_pr: 3669
+  ported: true
+  source:
+    commit: 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
+    repo: leanprover-community/mathlib
 analysis.calculus.affine_map:
   ported: false
 analysis.calculus.bump_function_findim:
   ported: false
 analysis.calculus.bump_function_inner:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/BumpFunctionInner.lean
+  mathlib4_pr: 4745
+  ported: true
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 analysis.calculus.conformal.inner_product:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/Conformal/InnerProduct.lean
+  mathlib4_pr: 4389
+  ported: true
+  source:
+    commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
+    repo: leanprover-community/mathlib
 analysis.calculus.conformal.normed_space:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/Conformal/NormedSpace.lean
+  mathlib4_pr: 4343
+  ported: true
+  source:
+    commit: e3fb84046afd187b710170887195d50bada934ee
+    repo: leanprover-community/mathlib
 analysis.calculus.cont_diff:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/ContDiff.lean
+  mathlib4_pr: 4532
+  ported: true
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 analysis.calculus.cont_diff_def:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/ContDiffDef.lean
+  mathlib4_pr: 4256
+  ported: true
+  source:
+    commit: 3a69562db5a458db8322b190ec8d9a8bbd8a5b14
+    repo: leanprover-community/mathlib
 analysis.calculus.darboux:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/Darboux.lean
+  mathlib4_pr: 4483
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.calculus.deriv.add:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Add.lean
+  mathlib4_pr: 4435
+  ported: true
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 analysis.calculus.deriv.basic:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Basic.lean
+  mathlib4_pr: 4434
+  ported: true
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 analysis.calculus.deriv.comp:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Comp.lean
+  mathlib4_pr: 4436
+  ported: true
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 analysis.calculus.deriv.inv:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Inv.lean
+  mathlib4_pr: 4443
+  ported: true
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 analysis.calculus.deriv.inverse:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Inverse.lean
+  mathlib4_pr: 4438
+  ported: true
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 analysis.calculus.deriv.linear:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Linear.lean
+  mathlib4_pr: 4439
+  ported: true
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 analysis.calculus.deriv.mul:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Mul.lean
+  mathlib4_pr: 4440
+  ported: true
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 analysis.calculus.deriv.polynomial:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Polynomial.lean
+  mathlib4_pr: 4459
+  ported: true
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 analysis.calculus.deriv.pow:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Pow.lean
+  mathlib4_pr: 4441
+  ported: true
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 analysis.calculus.deriv.prod:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Prod.lean
+  mathlib4_pr: 4437
+  ported: true
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 analysis.calculus.deriv.slope:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Slope.lean
+  mathlib4_pr: 4444
+  ported: true
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 analysis.calculus.deriv.star:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Star.lean
+  mathlib4_pr: 4452
+  ported: true
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 analysis.calculus.deriv.support:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Support.lean
+  mathlib4_pr: 4442
+  ported: true
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 analysis.calculus.deriv.zpow:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/Deriv/ZPow.lean
+  mathlib4_pr: 4447
+  ported: true
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 analysis.calculus.diff_cont_on_cl:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/DiffContOnCl.lean
+  mathlib4_pr: 4492
+  ported: true
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 analysis.calculus.dslope:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/Dslope.lean
+  mathlib4_pr: 4491
+  ported: true
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 analysis.calculus.extend_deriv:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/ExtendDeriv.lean
+  mathlib4_pr: 4562
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.calculus.fderiv.add:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Add.lean
+  mathlib4_pr: 4211
+  ported: true
+  source:
+    commit: e3fb84046afd187b710170887195d50bada934ee
+    repo: leanprover-community/mathlib
 analysis.calculus.fderiv.basic:
   comment:
     message: Please do not port without pinging @urkud
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Basic.lean
+  mathlib4_pr: 4132
+  ported: true
+  source:
+    commit: 3a69562db5a458db8322b190ec8d9a8bbd8a5b14
+    repo: leanprover-community/mathlib
 analysis.calculus.fderiv.bilinear:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Bilinear.lean
+  mathlib4_pr: 4221
+  ported: true
+  source:
+    commit: e3fb84046afd187b710170887195d50bada934ee
+    repo: leanprover-community/mathlib
 analysis.calculus.fderiv.comp:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Comp.lean
+  mathlib4_pr: 4184
+  ported: true
+  source:
+    commit: e3fb84046afd187b710170887195d50bada934ee
+    repo: leanprover-community/mathlib
 analysis.calculus.fderiv.equiv:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Equiv.lean
+  mathlib4_pr: 4210
+  ported: true
+  source:
+    commit: e3fb84046afd187b710170887195d50bada934ee
+    repo: leanprover-community/mathlib
 analysis.calculus.fderiv.linear:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Linear.lean
+  mathlib4_pr: 4177
+  ported: true
+  source:
+    commit: e3fb84046afd187b710170887195d50bada934ee
+    repo: leanprover-community/mathlib
 analysis.calculus.fderiv.mul:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Mul.lean
+  mathlib4_pr: 4241
+  ported: true
+  source:
+    commit: e3fb84046afd187b710170887195d50bada934ee
+    repo: leanprover-community/mathlib
 analysis.calculus.fderiv.prod:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Prod.lean
+  mathlib4_pr: 4208
+  ported: true
+  source:
+    commit: e3fb84046afd187b710170887195d50bada934ee
+    repo: leanprover-community/mathlib
 analysis.calculus.fderiv.restrict_scalars:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/RestrictScalars.lean
+  mathlib4_pr: 4186
+  ported: true
+  source:
+    commit: e3fb84046afd187b710170887195d50bada934ee
+    repo: leanprover-community/mathlib
 analysis.calculus.fderiv.star:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Star.lean
+  mathlib4_pr: 4301
+  ported: true
+  source:
+    commit: ad84a13c884fd19e286fb7abb36f4b9ba7e2f615
+    repo: leanprover-community/mathlib
 analysis.calculus.fderiv_analytic:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/FDerivAnalytic.lean
+  mathlib4_pr: 4568
+  ported: true
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 analysis.calculus.fderiv_measurable:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/FDerivMeasurable.lean
+  mathlib4_pr: 4468
+  ported: true
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 analysis.calculus.fderiv_symmetric:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/FDerivSymmetric.lean
+  mathlib4_pr: 4616
+  ported: true
+  source:
+    commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
+    repo: leanprover-community/mathlib
 analysis.calculus.formal_multilinear_series:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/FormalMultilinearSeries.lean
+  mathlib4_pr: 4114
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.calculus.implicit:
   labels:
   - color: cc317c
@@ -1269,45 +3734,135 @@ analysis.calculus.implicit:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.calculus.inverse:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/Inverse.lean
+  mathlib4_pr: 4644
+  ported: true
+  source:
+    commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
+    repo: leanprover-community/mathlib
 analysis.calculus.iterated_deriv:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/IteratedDeriv.lean
+  mathlib4_pr: 4545
+  ported: true
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 analysis.calculus.lagrange_multipliers:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/LagrangeMultipliers.lean
+  mathlib4_pr: 4663
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.calculus.lhopital:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/LHopital.lean
+  mathlib4_pr: 4556
+  ported: true
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 analysis.calculus.local_extr:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/LocalExtr.lean
+  mathlib4_pr: 4247
+  ported: true
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 analysis.calculus.mean_value:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/MeanValue.lean
+  mathlib4_pr: 4249
+  ported: true
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 analysis.calculus.monotone:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/Monotone.lean
+  mathlib4_pr: 4792
+  ported: true
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 analysis.calculus.parametric_integral:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/ParametricIntegral.lean
+  mathlib4_pr: 4743
+  ported: true
+  source:
+    commit: 8f9fea08977f7e450770933ee6abb20733b47c92
+    repo: leanprover-community/mathlib
 analysis.calculus.parametric_interval_integral:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/ParametricIntervalIntegral.lean
+  mathlib4_pr: 4782
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.calculus.series:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/Series.lean
+  mathlib4_pr: 4657
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.calculus.tangent_cone:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/TangentCone.lean
+  mathlib4_pr: 3636
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.calculus.taylor:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/Taylor.lean
+  mathlib4_pr: 4582
+  ported: true
+  source:
+    commit: 3a69562db5a458db8322b190ec8d9a8bbd8a5b14
+    repo: leanprover-community/mathlib
 analysis.calculus.uniform_limits_deriv:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/UniformLimitsDeriv.lean
+  mathlib4_pr: 4584
+  ported: true
+  source:
+    commit: 3f655f5297b030a87d641ad4e825af8d9679eb0b
+    repo: leanprover-community/mathlib
 analysis.complex.abs_max:
   ported: false
 analysis.complex.arg:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Complex/Arg.lean
+  mathlib4_pr: 4355
+  ported: true
+  source:
+    commit: 45a46f4f03f8ae41491bf3605e8e0e363ba192fd
+    repo: leanprover-community/mathlib
 analysis.complex.basic:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Complex/Basic.lean
+  mathlib4_pr: 3930
+  ported: true
+  source:
+    commit: 3f655f5297b030a87d641ad4e825af8d9679eb0b
+    repo: leanprover-community/mathlib
 analysis.complex.cauchy_integral:
   ported: false
 analysis.complex.circle:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Complex/Circle.lean
+  mathlib4_pr: 4014
+  ported: true
+  source:
+    commit: ad3dfaca9ea2465198bcf58aa114401c324e29d1
+    repo: leanprover-community/mathlib
 analysis.complex.conformal:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Complex/Conformal.lean
+  mathlib4_pr: 4309
+  ported: true
+  source:
+    commit: 468b141b14016d54b479eb7a0fff1e360b7e3cf6
+    repo: leanprover-community/mathlib
 analysis.complex.isometry:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Complex/Isometry.lean
+  mathlib4_pr: 4292
+  ported: true
+  source:
+    commit: ae690b0c236e488a0043f6faa8ce3546e7f2f9c5
+    repo: leanprover-community/mathlib
 analysis.complex.liouville:
   ported: false
 analysis.complex.locally_uniform_limit:
@@ -1315,21 +3870,41 @@ analysis.complex.locally_uniform_limit:
 analysis.complex.open_mapping:
   ported: false
 analysis.complex.operator_norm:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Complex/OperatorNorm.lean
+  mathlib4_pr: 4065
+  ported: true
+  source:
+    commit: 468b141b14016d54b479eb7a0fff1e360b7e3cf6
+    repo: leanprover-community/mathlib
 analysis.complex.phragmen_lindelof:
   ported: false
 analysis.complex.polynomial:
   ported: false
 analysis.complex.re_im_topology:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Complex/ReImTopology.lean
+  mathlib4_pr: 4013
+  ported: true
+  source:
+    commit: 468b141b14016d54b479eb7a0fff1e360b7e3cf6
+    repo: leanprover-community/mathlib
 analysis.complex.real_deriv:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Complex/RealDeriv.lean
+  mathlib4_pr: 4642
+  ported: true
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 analysis.complex.removable_singularity:
   ported: false
 analysis.complex.schwarz:
   ported: false
 analysis.complex.unit_disc.basic:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Complex/UnitDisc/Basic.lean
+  mathlib4_pr: 4180
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 analysis.complex.upper_half_plane.basic:
   labels:
   - color: cc317c
@@ -1353,85 +3928,279 @@ analysis.complex.upper_half_plane.topology:
 analysis.constant_speed:
   ported: false
 analysis.convex.basic:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Convex/Basic.lean
+  mathlib4_pr: 3061
+  ported: true
+  source:
+    commit: 9003f28797c0664a49e4179487267c494477d853
+    repo: leanprover-community/mathlib
 analysis.convex.between:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Convex/Between.lean
+  mathlib4_pr: 3790
+  ported: true
+  source:
+    commit: 571e13cacbed7bf042fd3058ce27157101433842
+    repo: leanprover-community/mathlib
 analysis.convex.body:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Convex/Body.lean
+  mathlib4_pr: 3431
+  ported: true
+  source:
+    commit: 858a10cf68fd6c06872950fc58c4dcc68d465591
+    repo: leanprover-community/mathlib
 analysis.convex.caratheodory:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Convex/Caratheodory.lean
+  mathlib4_pr: 3639
+  ported: true
+  source:
+    commit: e6fab1dc073396d45da082c644642c4f8bff2264
+    repo: leanprover-community/mathlib
 analysis.convex.combination:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Convex/Combination.lean
+  mathlib4_pr: 3598
+  mathlib4_sync_prs:
+  - labels:
+    - color: f9c109
+      name: needs-mathlib-SHA
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3634
+  ported: true
+  source:
+    commit: 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
+    repo: leanprover-community/mathlib
 analysis.convex.complex:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Convex/Complex.lean
+  mathlib4_pr: 3763
+  ported: true
+  source:
+    commit: 15730e8d0af237a2ebafeb8cfbbcf71f6160c2e9
+    repo: leanprover-community/mathlib
 analysis.convex.cone.basic:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Convex/Cone/Basic.lean
+  mathlib4_pr: 4152
+  ported: true
+  source:
+    commit: 915591b2bb3ea303648db07284a161a7f2a9e3d4
+    repo: leanprover-community/mathlib
 analysis.convex.cone.dual:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Convex/Cone/Dual.lean
+  mathlib4_pr: 4410
+  ported: true
+  source:
+    commit: 915591b2bb3ea303648db07284a161a7f2a9e3d4
+    repo: leanprover-community/mathlib
 analysis.convex.cone.proper:
   comment:
     message: Please wait for mathlib3#18913 and mathlib3#19008
   ported: false
 analysis.convex.contractible:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Convex/Contractible.lean
+  mathlib4_pr: 3983
+  ported: true
+  source:
+    commit: 3339976e2bcae9f1c81e620836d1eb736e3c4700
+    repo: leanprover-community/mathlib
 analysis.convex.exposed:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Convex/Exposed.lean
+  mathlib4_pr: 3453
+  ported: true
+  source:
+    commit: 48024901a8e2a462363650c50d62248a77cbcab3
+    repo: leanprover-community/mathlib
 analysis.convex.extrema:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Convex/Extrema.lean
+  mathlib4_pr: 3375
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.convex.extreme:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Convex/Extreme.lean
+  mathlib4_pr: 3167
+  ported: true
+  source:
+    commit: c5773405394e073885e2a144c9ca14637e8eb963
+    repo: leanprover-community/mathlib
 analysis.convex.function:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Convex/Function.lean
+  mathlib4_pr: 3152
+  ported: true
+  source:
+    commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
+    repo: leanprover-community/mathlib
 analysis.convex.gauge:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Convex/Gauge.lean
+  mathlib4_pr: 3942
+  ported: true
+  source:
+    commit: 373b03b5b9d0486534edbe94747f23cb3712f93d
+    repo: leanprover-community/mathlib
 analysis.convex.hull:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Convex/Hull.lean
+  mathlib4_pr: 3147
+  ported: true
+  source:
+    commit: a50170a88a47570ed186b809ca754110590f9476
+    repo: leanprover-community/mathlib
 analysis.convex.independent:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Convex/Independent.lean
+  mathlib4_pr: 3641
+  ported: true
+  source:
+    commit: fefd8a38be7811574cd2ec2f77d3a393a407f112
+    repo: leanprover-community/mathlib
 analysis.convex.integral:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Convex/Integral.lean
+  mathlib4_pr: 4718
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.convex.intrinsic:
   ported: false
 analysis.convex.jensen:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Convex/Jensen.lean
+  mathlib4_pr: 3622
+  mathlib4_sync_prs:
+  - labels:
+    - color: f9c109
+      name: needs-mathlib-SHA
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3634
+  ported: true
+  source:
+    commit: bfad3f455b388fbcc14c49d0cac884f774f14d20
+    repo: leanprover-community/mathlib
 analysis.convex.join:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Convex/Join.lean
+  mathlib4_pr: 3633
+  ported: true
+  source:
+    commit: 951bf1d9e98a2042979ced62c0620bcfb3587cf8
+    repo: leanprover-community/mathlib
 analysis.convex.krein_milman:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Convex/KreinMilman.lean
+  mathlib4_pr: 4347
+  ported: true
+  source:
+    commit: 279297937dede7b1b3451b7b0f1786352ad011fa
+    repo: leanprover-community/mathlib
 analysis.convex.measure:
   ported: false
 analysis.convex.normed:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Convex/Normed.lean
+  mathlib4_pr: 3626
+  ported: true
+  source:
+    commit: a63928c34ec358b5edcda2bf7513c50052a5230f
+    repo: leanprover-community/mathlib
 analysis.convex.partition_of_unity:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Convex/PartitionOfUnity.lean
+  mathlib4_pr: 3868
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.convex.quasiconvex:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Convex/Quasiconvex.lean
+  mathlib4_pr: 3412
+  ported: true
+  source:
+    commit: 9003f28797c0664a49e4179487267c494477d853
+    repo: leanprover-community/mathlib
 analysis.convex.segment:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Convex/Segment.lean
+  mathlib4_pr: 2869
+  ported: true
+  source:
+    commit: c5773405394e073885e2a144c9ca14637e8eb963
+    repo: leanprover-community/mathlib
 analysis.convex.side:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Convex/Side.lean
+  mathlib4_pr: 4250
+  ported: true
+  source:
+    commit: a63928c34ec358b5edcda2bf7513c50052a5230f
+    repo: leanprover-community/mathlib
 analysis.convex.simplicial_complex.basic:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Convex/SimplicialComplex/Basic.lean
+  mathlib4_pr: 3643
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 analysis.convex.slope:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Convex/Slope.lean
+  mathlib4_pr: 3374
+  ported: true
+  source:
+    commit: a8b2226cfb0a79f5986492053fc49b1a0c6aeffb
+    repo: leanprover-community/mathlib
 analysis.convex.specific_functions.basic:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Convex/SpecificFunctions/Basic.lean
+  mathlib4_pr: 4142
+  ported: true
+  source:
+    commit: 8f9fea08977f7e450770933ee6abb20733b47c92
+    repo: leanprover-community/mathlib
 analysis.convex.specific_functions.deriv:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Convex/SpecificFunctions/Deriv.lean
+  mathlib4_pr: 4738
+  ported: true
+  source:
+    commit: a16665637b378379689c566204817ae792ac8b39
+    repo: leanprover-community/mathlib
 analysis.convex.star:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Convex/Star.lean
+  mathlib4_pr: 3050
+  ported: true
+  source:
+    commit: 9003f28797c0664a49e4179487267c494477d853
+    repo: leanprover-community/mathlib
 analysis.convex.stone_separation:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Convex/StoneSeparation.lean
+  mathlib4_pr: 3686
+  ported: true
+  source:
+    commit: 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
+    repo: leanprover-community/mathlib
 analysis.convex.strict:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Convex/Strict.lean
+  mathlib4_pr: 3148
+  ported: true
+  source:
+    commit: 84dc0bd6619acaea625086d6f53cb35cdd554219
+    repo: leanprover-community/mathlib
 analysis.convex.strict_convex_between:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Convex/StrictConvexBetween.lean
+  mathlib4_pr: 4220
+  ported: true
+  source:
+    commit: e1730698f86560a342271c0471e4cb72d021aabf
+    repo: leanprover-community/mathlib
 analysis.convex.strict_convex_space:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Convex/StrictConvexSpace.lean
+  mathlib4_pr: 4120
+  ported: true
+  source:
+    commit: a63928c34ec358b5edcda2bf7513c50052a5230f
+    repo: leanprover-community/mathlib
 analysis.convex.topology:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Convex/Topology.lean
+  mathlib4_pr: 3624
+  ported: true
+  source:
+    commit: 0e3aacdc98d25e0afe035c452d876d28cbffaa7e
+    repo: leanprover-community/mathlib
 analysis.convex.uniform:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Convex/Uniform.lean
+  mathlib4_pr: 4134
+  ported: true
+  source:
+    commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
+    repo: leanprover-community/mathlib
 analysis.convolution:
   ported: false
 analysis.fourier.add_circle:
@@ -1443,41 +4212,130 @@ analysis.fourier.poisson_summation:
 analysis.fourier.riemann_lebesgue_lemma:
   ported: false
 analysis.hofer:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Hofer.lean
+  mathlib4_pr: 3321
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.inner_product_space.adjoint:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/InnerProductSpace/Adjoint.lean
+  mathlib4_pr: 4476
+  ported: true
+  source:
+    commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
+    repo: leanprover-community/mathlib
 analysis.inner_product_space.basic:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/InnerProductSpace/Basic.lean
+  mathlib4_pr: 4280
+  ported: true
+  source:
+    commit: 3f655f5297b030a87d641ad4e825af8d9679eb0b
+    repo: leanprover-community/mathlib
 analysis.inner_product_space.calculus:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/InnerProductSpace/Calculus.lean
+  mathlib4_pr: 4659
+  ported: true
+  source:
+    commit: f9dd3204df14a0749cd456fac1e6849dfe7d2b88
+    repo: leanprover-community/mathlib
 analysis.inner_product_space.conformal_linear_map:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/InnerProductSpace/ConformalLinearMap.lean
+  mathlib4_pr: 4378
+  ported: true
+  source:
+    commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
+    repo: leanprover-community/mathlib
 analysis.inner_product_space.dual:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/InnerProductSpace/Dual.lean
+  mathlib4_pr: 4402
+  ported: true
+  source:
+    commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
+    repo: leanprover-community/mathlib
 analysis.inner_product_space.euclidean_dist:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/InnerProductSpace/EuclideanDist.lean
+  mathlib4_pr: 4675
+  ported: true
+  source:
+    commit: 9425b6f8220e53b059f5a4904786c3c4b50fc057
+    repo: leanprover-community/mathlib
 analysis.inner_product_space.gram_schmidt_ortho:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/InnerProductSpace/GramSchmidtOrtho.lean
+  mathlib4_pr: 4473
+  ported: true
+  source:
+    commit: 1a4df69ca1a9a0e5e26bfe12e2b92814216016d0
+    repo: leanprover-community/mathlib
 analysis.inner_product_space.l2_space:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/InnerProductSpace/l2Space.lean
+  mathlib4_pr: 4555
+  ported: true
+  source:
+    commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
+    repo: leanprover-community/mathlib
 analysis.inner_product_space.lax_milgram:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/InnerProductSpace/LaxMilgram.lean
+  mathlib4_pr: 4415
+  ported: true
+  source:
+    commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
+    repo: leanprover-community/mathlib
 analysis.inner_product_space.orientation:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/InnerProductSpace/Orientation.lean
+  mathlib4_pr: 4503
+  ported: true
+  source:
+    commit: bd65478311e4dfd41f48bf38c7e3b02fb75d0163
+    repo: leanprover-community/mathlib
 analysis.inner_product_space.orthogonal:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/InnerProductSpace/Orthogonal.lean
+  mathlib4_pr: 4363
+  ported: true
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 analysis.inner_product_space.pi_L2:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/InnerProductSpace/PiL2.lean
+  mathlib4_pr: 4420
+  ported: true
+  source:
+    commit: 13bce9a6b6c44f6b4c91ac1c1d2a816e2533d395
+    repo: leanprover-community/mathlib
 analysis.inner_product_space.positive:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/InnerProductSpace/Positive.lean
+  mathlib4_pr: 4553
+  ported: true
+  source:
+    commit: caa58cbf5bfb7f81ccbaca4e8b8ac4bc2b39cc1c
+    repo: leanprover-community/mathlib
 analysis.inner_product_space.projection:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/InnerProductSpace/Projection.lean
+  mathlib4_pr: 4393
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 4699
+  ported: true
+  source:
+    commit: 67e606eaea14c7854bdc556bd53d98aefdf76ec0
+    repo: leanprover-community/mathlib
 analysis.inner_product_space.rayleigh:
   ported: false
 analysis.inner_product_space.spectrum:
   ported: false
 analysis.inner_product_space.symmetric:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/InnerProductSpace/Symmetric.lean
+  mathlib4_pr: 4367
+  ported: true
+  source:
+    commit: 3f655f5297b030a87d641ad4e825af8d9679eb0b
+    repo: leanprover-community/mathlib
 analysis.inner_product_space.two_dim:
   labels:
   - color: cc317c
@@ -1491,23 +4349,68 @@ analysis.inner_product_space.two_dim:
     commit: cd8fafa2fac98e1a67097e8a91ad9901cfde48af
     repo: leanprover-community/mathlib
 analysis.locally_convex.abs_convex:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/LocallyConvex/AbsConvex.lean
+  mathlib4_pr: 4320
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.locally_convex.balanced_core_hull:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/LocallyConvex/BalancedCoreHull.lean
+  mathlib4_pr: 3415
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.locally_convex.basic:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/LocallyConvex/Basic.lean
+  mathlib4_pr: 3398
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.locally_convex.bounded:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/LocallyConvex/Bounded.lean
+  mathlib4_pr: 3656
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.locally_convex.continuous_of_bounded:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/LocallyConvex/ContinuousOfBounded.lean
+  mathlib4_pr: 3944
+  ported: true
+  source:
+    commit: 3f655f5297b030a87d641ad4e825af8d9679eb0b
+    repo: leanprover-community/mathlib
 analysis.locally_convex.polar:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/LocallyConvex/Polar.lean
+  mathlib4_pr: 3367
+  ported: true
+  source:
+    commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
+    repo: leanprover-community/mathlib
 analysis.locally_convex.strong_topology:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/LocallyConvex/StrongTopology.lean
+  mathlib4_pr: 4193
+  ported: true
+  source:
+    commit: 47b12e7f2502f14001f891ca87fbae2b4acaed3f
+    repo: leanprover-community/mathlib
 analysis.locally_convex.weak_dual:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/LocallyConvex/WeakDual.lean
+  mathlib4_pr: 4307
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.locally_convex.with_seminorms:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/LocallyConvex/WithSeminorms.lean
+  mathlib4_pr: 4170
+  ported: true
+  source:
+    commit: b31173ee05c911d61ad6a05bd2196835c932e0ec
+    repo: leanprover-community/mathlib
 analysis.matrix:
   labels:
   - color: cc317c
@@ -1521,17 +4424,42 @@ analysis.matrix:
     commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
     repo: leanprover-community/mathlib
 analysis.mean_inequalities:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/MeanInequalities.lean
+  mathlib4_pr: 4329
+  ported: true
+  source:
+    commit: 8f9fea08977f7e450770933ee6abb20733b47c92
+    repo: leanprover-community/mathlib
 analysis.mean_inequalities_pow:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/MeanInequalitiesPow.lean
+  mathlib4_pr: 4331
+  ported: true
+  source:
+    commit: 8f9fea08977f7e450770933ee6abb20733b47c92
+    repo: leanprover-community/mathlib
 analysis.mellin_transform:
   ported: false
 analysis.normed.field.basic:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Normed/Field/Basic.lean
+  mathlib4_pr: 2792
+  ported: true
+  source:
+    commit: f06058e64b7e8397234455038f3f8aec83aaba5a
+    repo: leanprover-community/mathlib
 analysis.normed.field.infinite_sum:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Normed/Field/InfiniteSum.lean
+  mathlib4_pr: 2860
+  ported: true
+  source:
+    commit: 008205aa645b3f194c1da47025c5f110c8406eab
+    repo: leanprover-community/mathlib
 analysis.normed.field.unit_ball:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Normed/Field/UnitBall.lean
+  mathlib4_pr: 2857
+  ported: true
+  source:
+    commit: 3339976e2bcae9f1c81e620836d1eb736e3c4700
+    repo: leanprover-community/mathlib
 analysis.normed.group.SemiNormedGroup:
   labels:
   - color: f9d0c4
@@ -1549,75 +4477,235 @@ analysis.normed.group.SemiNormedGroup.completion:
 analysis.normed.group.SemiNormedGroup.kernels:
   ported: false
 analysis.normed.group.add_circle:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Normed/Group/AddCircle.lean
+  mathlib4_pr: 4023
+  ported: true
+  source:
+    commit: 084f76e20c88eae536222583331abd9468b08e1c
+    repo: leanprover-community/mathlib
 analysis.normed.group.add_torsor:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Normed/Group/AddTorsor.lean
+  mathlib4_pr: 3063
+  ported: true
+  source:
+    commit: 837f72de63ad6cd96519cde5f1ffd5ed8d280ad0
+    repo: leanprover-community/mathlib
 analysis.normed.group.ball_sphere:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Normed/Group/BallSphere.lean
+  mathlib4_pr: 2771
+  ported: true
+  source:
+    commit: 3339976e2bcae9f1c81e620836d1eb736e3c4700
+    repo: leanprover-community/mathlib
 analysis.normed.group.basic:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Normed/Group/Basic.lean
+  mathlib4_pr: 2736
+  ported: true
+  source:
+    commit: 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
+    repo: leanprover-community/mathlib
 analysis.normed.group.completion:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Normed/Group/Completion.lean
+  mathlib4_pr: 2770
+  ported: true
+  source:
+    commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
+    repo: leanprover-community/mathlib
 analysis.normed.group.controlled_closure:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Normed/Group/ControlledClosure.lean
+  mathlib4_pr: 3880
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.normed.group.hom:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Normed/Group/Hom.lean
+  mathlib4_pr: 2748
+  ported: true
+  source:
+    commit: 3c4225288b55380a90df078ebae0991080b12393
+    repo: leanprover-community/mathlib
 analysis.normed.group.hom_completion:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Normed/Group/HomCompletion.lean
+  mathlib4_pr: 2818
+  ported: true
+  source:
+    commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
+    repo: leanprover-community/mathlib
 analysis.normed.group.infinite_sum:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Normed/Group/InfiniteSum.lean
+  mathlib4_pr: 2753
+  ported: true
+  source:
+    commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
+    repo: leanprover-community/mathlib
 analysis.normed.group.pointwise:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Normed/Group/Pointwise.lean
+  mathlib4_pr: 3331
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.normed.group.quotient:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Normed/Group/Quotient.lean
+  mathlib4_pr: 3457
+  ported: true
+  source:
+    commit: 2196ab363eb097c008d4497125e0dde23fb36db2
+    repo: leanprover-community/mathlib
 analysis.normed.group.seminorm:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Normed/Group/Seminorm.lean
+  mathlib4_pr: 2400
+  ported: true
+  source:
+    commit: 09079525fd01b3dda35e96adaa08d2f943e1648c
+    repo: leanprover-community/mathlib
 analysis.normed.mul_action:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Normed/MulAction.lean
+  mathlib4_pr: 4288
+  ported: true
+  source:
+    commit: bc91ed7093bf098d253401e69df601fc33dde156
+    repo: leanprover-community/mathlib
 analysis.normed.order.basic:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Normed/Order/Basic.lean
+  mathlib4_pr: 3391
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.normed.order.lattice:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Normed/Order/Lattice.lean
+  mathlib4_pr: 2851
+  ported: true
+  source:
+    commit: 5dc275ec639221ca4d5f56938eb966f6ad9bc89f
+    repo: leanprover-community/mathlib
 analysis.normed.order.upper_lower:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Normed/Order/UpperLower.lean
+  mathlib4_pr: 3409
+  ported: true
+  source:
+    commit: 992efbda6f85a5c9074375d3c7cb9764c64d8f72
+    repo: leanprover-community/mathlib
 analysis.normed.ring.seminorm:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Normed/Ring/Seminorm.lean
+  mathlib4_pr: 3211
+  ported: true
+  source:
+    commit: 7ea604785a41a0681eac70c5a82372493dbefc68
+    repo: leanprover-community/mathlib
 analysis.normed_space.M_structure:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/MStructure.lean
+  mathlib4_pr: 2915
+  ported: true
+  source:
+    commit: d11893b411025250c8e61ff2f12ccbd7ee35ab15
+    repo: leanprover-community/mathlib
 analysis.normed_space.add_torsor:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/AddTorsor.lean
+  mathlib4_pr: 3477
+  ported: true
+  source:
+    commit: 837f72de63ad6cd96519cde5f1ffd5ed8d280ad0
+    repo: leanprover-community/mathlib
 analysis.normed_space.add_torsor_bases:
   ported: false
 analysis.normed_space.affine_isometry:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/AffineIsometry.lean
+  mathlib4_pr: 3651
+  ported: true
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 analysis.normed_space.algebra:
   ported: false
 analysis.normed_space.ball_action:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/BallAction.lean
+  mathlib4_pr: 3513
+  ported: true
+  source:
+    commit: 3339976e2bcae9f1c81e620836d1eb736e3c4700
+    repo: leanprover-community/mathlib
 analysis.normed_space.banach:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/Banach.lean
+  mathlib4_pr: 4122
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.normed_space.banach_steinhaus:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/BanachSteinhaus.lean
+  mathlib4_pr: 4111
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.normed_space.basic:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/Basic.lean
+  mathlib4_pr: 3280
+  ported: true
+  source:
+    commit: bc91ed7093bf098d253401e69df601fc33dde156
+    repo: leanprover-community/mathlib
 analysis.normed_space.bounded_linear_maps:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/BoundedLinearMaps.lean
+  mathlib4_pr: 4091
+  ported: true
+  source:
+    commit: ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
+    repo: leanprover-community/mathlib
 analysis.normed_space.compact_operator:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/CompactOperator.lean
+  mathlib4_pr: 3805
+  ported: true
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 analysis.normed_space.complemented:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/Complemented.lean
+  mathlib4_pr: 4131
+  ported: true
+  source:
+    commit: 3397560e65278e5f31acefcdea63138bd53d1cd4
+    repo: leanprover-community/mathlib
 analysis.normed_space.completion:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/Completion.lean
+  mathlib4_pr: 4072
+  ported: true
+  source:
+    commit: d3af0609f6db8691dffdc3e1fb7feb7da72698f2
+    repo: leanprover-community/mathlib
 analysis.normed_space.conformal_linear_map:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/ConformalLinearMap.lean
+  mathlib4_pr: 3648
+  ported: true
+  source:
+    commit: d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
+    repo: leanprover-community/mathlib
 analysis.normed_space.continuous_affine_map:
   ported: false
 analysis.normed_space.continuous_linear_map:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/ContinuousLinearMap.lean
+  mathlib4_pr: 3381
+  ported: true
+  source:
+    commit: e0e2f10d64d8a5fd11140de398eaa1322eb46c07
+    repo: leanprover-community/mathlib
 analysis.normed_space.dual:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/Dual.lean
+  mathlib4_pr: 4310
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.normed_space.dual_number:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/DualNumber.lean
+  mathlib4_pr: 4627
+  ported: true
+  source:
+    commit: 806c0bb86f6128cfa2f702285727518eb5244390
+    repo: leanprover-community/mathlib
 analysis.normed_space.enorm:
   labels:
   - color: cc317c
@@ -1633,63 +4721,183 @@ analysis.normed_space.enorm:
     commit: 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
     repo: leanprover-community/mathlib
 analysis.normed_space.exponential:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/Exponential.lean
+  mathlib4_pr: 4567
+  ported: true
+  source:
+    commit: 62748956a1ece9b26b33243e2e3a2852176666f5
+    repo: leanprover-community/mathlib
 analysis.normed_space.extend:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/Extend.lean
+  mathlib4_pr: 4069
+  ported: true
+  source:
+    commit: 3f655f5297b030a87d641ad4e825af8d9679eb0b
+    repo: leanprover-community/mathlib
 analysis.normed_space.extr:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/Extr.lean
+  mathlib4_pr: 3418
+  ported: true
+  source:
+    commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
+    repo: leanprover-community/mathlib
 analysis.normed_space.finite_dimension:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/FiniteDimension.lean
+  mathlib4_pr: 4123
+  ported: true
+  source:
+    commit: 9425b6f8220e53b059f5a4904786c3c4b50fc057
+    repo: leanprover-community/mathlib
 analysis.normed_space.hahn_banach.extension:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/HahnBanach/Extension.lean
+  mathlib4_pr: 4268
+  ported: true
+  source:
+    commit: 915591b2bb3ea303648db07284a161a7f2a9e3d4
+    repo: leanprover-community/mathlib
 analysis.normed_space.hahn_banach.separation:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/HahnBanach/Separation.lean
+  mathlib4_pr: 4317
+  ported: true
+  source:
+    commit: 915591b2bb3ea303648db07284a161a7f2a9e3d4
+    repo: leanprover-community/mathlib
 analysis.normed_space.indicator_function:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/IndicatorFunction.lean
+  mathlib4_pr: 2774
+  ported: true
+  source:
+    commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
+    repo: leanprover-community/mathlib
 analysis.normed_space.int:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/Int.lean
+  mathlib4_pr: 2848
+  ported: true
+  source:
+    commit: 5cc2dfdd3e92f340411acea4427d701dc7ed26f8
+    repo: leanprover-community/mathlib
 analysis.normed_space.is_R_or_C:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/IsROrC.lean
+  mathlib4_pr: 4055
+  ported: true
+  source:
+    commit: 3f655f5297b030a87d641ad4e825af8d9679eb0b
+    repo: leanprover-community/mathlib
 analysis.normed_space.linear_isometry:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/LinearIsometry.lean
+  mathlib4_pr: 3289
+  ported: true
+  source:
+    commit: 4601791ea62fea875b488dafc4e6dede19e8363f
+    repo: leanprover-community/mathlib
 analysis.normed_space.lp_equiv:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/LpEquiv.lean
+  mathlib4_pr: 4554
+  ported: true
+  source:
+    commit: 6afc9b06856ad973f6a2619e3e8a0a8d537a58f2
+    repo: leanprover-community/mathlib
 analysis.normed_space.lp_space:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/lpSpace.lean
+  mathlib4_pr: 4554
+  ported: true
+  source:
+    commit: de83b43717abe353f425855fcf0cedf9ea0fe8a4
+    repo: leanprover-community/mathlib
 analysis.normed_space.matrix_exponential:
   ported: false
 analysis.normed_space.mazur_ulam:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/MazurUlam.lean
+  mathlib4_pr: 4145
+  ported: true
+  source:
+    commit: 78261225eb5cedc61c5c74ecb44e5b385d13b733
+    repo: leanprover-community/mathlib
 analysis.normed_space.multilinear:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/Multilinear.lean
+  mathlib4_pr: 4057
+  ported: true
+  source:
+    commit: 284fdd2962e67d2932fa3a79ce19fcf92d38e228
+    repo: leanprover-community/mathlib
 analysis.normed_space.operator_norm:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/OperatorNorm.lean
+  mathlib4_pr: 3903
+  ported: true
+  source:
+    commit: f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
+    repo: leanprover-community/mathlib
 analysis.normed_space.pi_Lp:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/PiLp.lean
+  mathlib4_pr: 4345
+  ported: true
+  source:
+    commit: 9d013ad8430ddddd350cff5c3db830278ded3c79
+    repo: leanprover-community/mathlib
 analysis.normed_space.pointwise:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/Pointwise.lean
+  mathlib4_pr: 3479
+  ported: true
+  source:
+    commit: bc91ed7093bf098d253401e69df601fc33dde156
+    repo: leanprover-community/mathlib
 analysis.normed_space.quaternion_exponential:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/QuaternionExponential.lean
+  mathlib4_pr: 4756
+  ported: true
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 analysis.normed_space.ray:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/Ray.lean
+  mathlib4_pr: 3392
+  ported: true
+  source:
+    commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
+    repo: leanprover-community/mathlib
 analysis.normed_space.riesz_lemma:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/RieszLemma.lean
+  mathlib4_pr: 3397
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.normed_space.spectrum:
   ported: false
 analysis.normed_space.star.basic:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/Star/Basic.lean
+  mathlib4_pr: 3650
+  ported: true
+  source:
+    commit: aa6669832974f87406a3d9d70fc5707a60546207
+    repo: leanprover-community/mathlib
 analysis.normed_space.star.continuous_functional_calculus:
   ported: false
 analysis.normed_space.star.exponential:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/Star/Exponential.lean
+  mathlib4_pr: 4587
+  ported: true
+  source:
+    commit: 1e3201306d4d9eb1fd54c60d7c4510ad5126f6f9
+    repo: leanprover-community/mathlib
 analysis.normed_space.star.gelfand_duality:
   ported: false
 analysis.normed_space.star.matrix:
   ported: false
 analysis.normed_space.star.mul:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/Star/Mul.lean
+  mathlib4_pr: 4147
+  ported: true
+  source:
+    commit: b2ff9a3d7a15fd5b0f060b135421d6a89a999c2f
+    repo: leanprover-community/mathlib
 analysis.normed_space.star.multiplier:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/Star/Multiplier.lean
+  mathlib4_pr: 4312
+  ported: true
+  source:
+    commit: ba5ff5ad5d120fb0ef094ad2994967e9bfaf5112
+    repo: leanprover-community/mathlib
 analysis.normed_space.star.spectrum:
   ported: false
 analysis.normed_space.triv_sq_zero_ext:
@@ -1697,15 +4905,40 @@ analysis.normed_space.triv_sq_zero_ext:
     message: 'Please wait for mathlib3#19049
 
       '
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/TrivSqZeroExt.lean
+  mathlib4_pr: 4626
+  ported: true
+  source:
+    commit: 88a563b158f59f2983cfad685664da95502e8cdd
+    repo: leanprover-community/mathlib
 analysis.normed_space.units:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/Units.lean
+  mathlib4_pr: 3856
+  ported: true
+  source:
+    commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
+    repo: leanprover-community/mathlib
 analysis.normed_space.weak_dual:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/WeakDual.lean
+  mathlib4_pr: 4351
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.p_series:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/PSeries.lean
+  mathlib4_pr: 4182
+  ported: true
+  source:
+    commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
+    repo: leanprover-community/mathlib
 analysis.quaternion:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Quaternion.lean
+  mathlib4_pr: 4515
+  ported: true
+  source:
+    commit: 07992a1d1f7a4176c6d3f160209608be4e198566
+    repo: leanprover-community/mathlib
 analysis.schwartz_space:
   labels:
   - color: cc317c
@@ -1719,27 +4952,82 @@ analysis.schwartz_space:
     commit: e137999b2c6f2be388f4cd3bbf8523de1910cd2b
     repo: leanprover-community/mathlib
 analysis.seminorm:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Seminorm.lean
+  mathlib4_pr: 3484
+  ported: true
+  source:
+    commit: 09079525fd01b3dda35e96adaa08d2f943e1648c
+    repo: leanprover-community/mathlib
 analysis.special_functions.arsinh:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Arsinh.lean
+  mathlib4_pr: 4674
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.special_functions.bernstein:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Bernstein.lean
+  mathlib4_pr: 4697
+  ported: true
+  source:
+    commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
+    repo: leanprover-community/mathlib
 analysis.special_functions.compare_exp:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/CompareExp.lean
+  mathlib4_pr: 4412
+  ported: true
+  source:
+    commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
+    repo: leanprover-community/mathlib
 analysis.special_functions.complex.arg:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Complex/Arg.lean
+  mathlib4_pr: 4041
+  ported: true
+  source:
+    commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
+    repo: leanprover-community/mathlib
 analysis.special_functions.complex.circle:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Complex/Circle.lean
+  mathlib4_pr: 4151
+  ported: true
+  source:
+    commit: f333194f5ecd1482191452c5ea60b37d4d6afa08
+    repo: leanprover-community/mathlib
 analysis.special_functions.complex.log:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Complex/Log.lean
+  mathlib4_pr: 4060
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.special_functions.complex.log_deriv:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Complex/LogDeriv.lean
+  mathlib4_pr: 4671
+  ported: true
+  source:
+    commit: 6a5c85000ab93fe5dcfdf620676f614ba8e18c26
+    repo: leanprover-community/mathlib
 analysis.special_functions.exp:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Exp.lean
+  mathlib4_pr: 3988
+  ported: true
+  source:
+    commit: ba5ff5ad5d120fb0ef094ad2994967e9bfaf5112
+    repo: leanprover-community/mathlib
 analysis.special_functions.exp_deriv:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/ExpDeriv.lean
+  mathlib4_pr: 4651
+  ported: true
+  source:
+    commit: 6a5c85000ab93fe5dcfdf620676f614ba8e18c26
+    repo: leanprover-community/mathlib
 analysis.special_functions.exponential:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Exponential.lean
+  mathlib4_pr: 4713
+  ported: true
+  source:
+    commit: e1a18cad9cd462973d760af7de36b05776b8811c
+    repo: leanprover-community/mathlib
 analysis.special_functions.gamma.basic:
   ported: false
 analysis.special_functions.gamma.beta:
@@ -1755,125 +5043,400 @@ analysis.special_functions.integrals:
 analysis.special_functions.japanese_bracket:
   ported: false
 analysis.special_functions.log.base:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Log/Base.lean
+  mathlib4_pr: 4140
+  ported: true
+  source:
+    commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
+    repo: leanprover-community/mathlib
 analysis.special_functions.log.basic:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Log/Basic.lean
+  mathlib4_pr: 4019
+  ported: true
+  source:
+    commit: a8b2226cfb0a79f5986492053fc49b1a0c6aeffb
+    repo: leanprover-community/mathlib
 analysis.special_functions.log.deriv:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Log/Deriv.lean
+  mathlib4_pr: 4669
+  ported: true
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 analysis.special_functions.log.monotone:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Log/Monotone.lean
+  mathlib4_pr: 4144
+  ported: true
+  source:
+    commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
+    repo: leanprover-community/mathlib
 analysis.special_functions.non_integrable:
   ported: false
 analysis.special_functions.polar_coord:
   ported: false
 analysis.special_functions.polynomials:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Polynomials.lean
+  mathlib4_pr: 3478
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.special_functions.pow.asymptotics:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Pow/Asymptotics.lean
+  mathlib4_pr: 4174
+  ported: true
+  source:
+    commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
+    repo: leanprover-community/mathlib
 analysis.special_functions.pow.complex:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Pow/Complex.lean
+  mathlib4_pr: 4070
+  ported: true
+  source:
+    commit: 4fa54b337f7d52805480306db1b1439c741848c8
+    repo: leanprover-community/mathlib
 analysis.special_functions.pow.continuity:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Pow/Continuity.lean
+  mathlib4_pr: 4336
+  ported: true
+  source:
+    commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
+    repo: leanprover-community/mathlib
 analysis.special_functions.pow.deriv:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Pow/Deriv.lean
+  mathlib4_pr: 4689
+  ported: true
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 analysis.special_functions.pow.nnreal:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Pow/NNReal.lean
+  mathlib4_pr: 4161
+  ported: true
+  source:
+    commit: 4fa54b337f7d52805480306db1b1439c741848c8
+    repo: leanprover-community/mathlib
 analysis.special_functions.pow.real:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Pow/Real.lean
+  mathlib4_pr: 4085
+  ported: true
+  source:
+    commit: 4fa54b337f7d52805480306db1b1439c741848c8
+    repo: leanprover-community/mathlib
 analysis.special_functions.sqrt:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Sqrt.lean
+  mathlib4_pr: 4529
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.special_functions.stirling:
   ported: false
 analysis.special_functions.trigonometric.angle:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Angle.lean
+  mathlib4_pr: 4040
+  ported: true
+  source:
+    commit: 213b0cff7bc5ab6696ee07cceec80829ce42efec
+    repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.arctan:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Arctan.lean
+  mathlib4_pr: 4750
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.arctan_deriv:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/ArctanDeriv.lean
+  mathlib4_pr: 4764
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.basic:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Basic.lean
+  mathlib4_pr: 4015
+  ported: true
+  source:
+    commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
+    repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.bounds:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Bounds.lean
+  mathlib4_pr: 4768
+  ported: true
+  source:
+    commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
+    repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.chebyshev:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Chebyshev.lean
+  mathlib4_pr: 3764
+  ported: true
+  source:
+    commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
+    repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.complex:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Complex.lean
+  mathlib4_pr: 4744
+  ported: true
+  source:
+    commit: 8f9fea08977f7e450770933ee6abb20733b47c92
+    repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.complex_deriv:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/ComplexDeriv.lean
+  mathlib4_pr: 4753
+  ported: true
+  source:
+    commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
+    repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.deriv:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Deriv.lean
+  mathlib4_pr: 4653
+  ported: true
+  source:
+    commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
+    repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.euler_sine_prod:
   ported: false
 analysis.special_functions.trigonometric.inverse:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Inverse.lean
+  mathlib4_pr: 4037
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.inverse_deriv:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/InverseDeriv.lean
+  mathlib4_pr: 4676
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.series:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Series.lean
+  mathlib4_pr: 4717
+  ported: true
+  source:
+    commit: ccf84e0d918668460a34aa19d02fe2e0e2286da0
+    repo: leanprover-community/mathlib
 analysis.specific_limits.basic:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/SpecificLimits/Basic.lean
+  mathlib4_pr: 3242
+  ported: true
+  source:
+    commit: 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
+    repo: leanprover-community/mathlib
 analysis.specific_limits.floor_pow:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/SpecificLimits/FloorPow.lean
+  mathlib4_pr: 4396
+  ported: true
+  source:
+    commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
+    repo: leanprover-community/mathlib
 analysis.specific_limits.normed:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/SpecificLimits/Normed.lean
+  mathlib4_pr: 3419
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.subadditive:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Subadditive.lean
+  mathlib4_pr: 2772
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.sum_integral_comparisons:
   ported: false
 analysis.von_neumann_algebra.basic:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/VonNeumannAlgebra/Basic.lean
+  mathlib4_pr: 4569
+  ported: true
+  source:
+    commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
+    repo: leanprover-community/mathlib
 category_theory.Fintype:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/FintypeCat.lean
+  mathlib4_pr: 3365
+  ported: true
+  source:
+    commit: c3019c79074b0619edb4b27553a91b2e82242395
+    repo: leanprover-community/mathlib
 category_theory.abelian.basic:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Abelian/Basic.lean
+  mathlib4_pr: 2769
+  ported: true
+  source:
+    commit: a5ff45a1c92c278b03b52459a620cfd9c49ebc80
+    repo: leanprover-community/mathlib
 category_theory.abelian.diagram_lemmas.four:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Abelian/DiagramLemmas/Four.lean
+  mathlib4_pr: 3935
+  ported: true
+  source:
+    commit: d34cbcf6c94953e965448c933cd9cc485115ebbd
+    repo: leanprover-community/mathlib
 category_theory.abelian.exact:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Abelian/Exact.lean
+  mathlib4_pr: 3638
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.abelian.ext:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Abelian/Ext.lean
+  mathlib4_pr: 4401
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.abelian.functor_category:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Abelian/FunctorCategory.lean
+  mathlib4_pr: 3327
+  ported: true
+  source:
+    commit: 8abfb3ba5e211d8376b855dab5d67f9eba9e0774
+    repo: leanprover-community/mathlib
 category_theory.abelian.generator:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Abelian/Generator.lean
+  mathlib4_pr: 3924
+  ported: true
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 category_theory.abelian.homology:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Abelian/Homology.lean
+  mathlib4_pr: 3882
+  ported: true
+  source:
+    commit: 956af7c76589f444f2e1313911bad16366ea476d
+    repo: leanprover-community/mathlib
 category_theory.abelian.images:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Abelian/Images.lean
+  mathlib4_pr: 2676
+  ported: true
+  source:
+    commit: 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
+    repo: leanprover-community/mathlib
 category_theory.abelian.injective:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Abelian/Injective.lean
+  mathlib4_pr: 4348
+  ported: true
+  source:
+    commit: f8d8465c3c392a93b9ed226956e26dee00975946
+    repo: leanprover-community/mathlib
 category_theory.abelian.injective_resolution:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Abelian/InjectiveResolution.lean
+  mathlib4_pr: 4059
+  ported: true
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 category_theory.abelian.left_derived:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Abelian/LeftDerived.lean
+  mathlib4_pr: 4477
+  ported: true
+  source:
+    commit: 8001ea54ece3bd5c0d0932f1e4f6d0f142ea20d9
+    repo: leanprover-community/mathlib
 category_theory.abelian.non_preadditive:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Abelian/NonPreadditive.lean
+  mathlib4_pr: 2752
+  ported: true
+  source:
+    commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
+    repo: leanprover-community/mathlib
 category_theory.abelian.opposite:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Abelian/Opposite.lean
+  mathlib4_pr: 3595
+  ported: true
+  source:
+    commit: a5ff45a1c92c278b03b52459a620cfd9c49ebc80
+    repo: leanprover-community/mathlib
 category_theory.abelian.projective:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Abelian/Projective.lean
+  mathlib4_pr: 4322
+  ported: true
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 category_theory.abelian.pseudoelements:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Abelian/Pseudoelements.lean
+  mathlib4_pr: 3843
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.abelian.right_derived:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Abelian/RightDerived.lean
+  mathlib4_pr: 4284
+  ported: true
+  source:
+    commit: 024a4231815538ac739f52d08dd20a55da0d6b23
+    repo: leanprover-community/mathlib
 category_theory.abelian.subobject:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Abelian/Subobject.lean
+  mathlib4_pr: 3607
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.abelian.transfer:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Abelian/Transfer.lean
+  mathlib4_pr: 3424
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.action:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Action.lean
+  mathlib4_pr: 3657
+  ported: true
+  source:
+    commit: aa812bd12a4dbbd2c129b38205f222df282df26d
+    repo: leanprover-community/mathlib
 category_theory.adhesive:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Adhesive.lean
+  mathlib4_pr: 4622
+  ported: true
+  source:
+    commit: afff1f24a6b68d0077c9d63782a1d093e337758c
+    repo: leanprover-community/mathlib
 category_theory.adjunction.adjoint_functor_theorems:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Adjunction/AdjointFunctorTheorems.lean
+  mathlib4_pr: 3628
+  ported: true
+  source:
+    commit: 361aa777b4d262212c31d7c4a245ccb23645c156
+    repo: leanprover-community/mathlib
 category_theory.adjunction.basic:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Adjunction/Basic.lean
+  mathlib4_pr: 2198
+  ported: true
+  source:
+    commit: d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
+    repo: leanprover-community/mathlib
 category_theory.adjunction.comma:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Adjunction/Comma.lean
+  mathlib4_pr: 2591
+  ported: true
+  source:
+    commit: 8a318021995877a44630c898d0b2bc376fceef3b
+    repo: leanprover-community/mathlib
 category_theory.adjunction.evaluation:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Adjunction/Evaluation.lean
+  mathlib4_pr: 2698
+  ported: true
+  source:
+    commit: 937c692d73f5130c7fecd3fd32e81419f4e04eb7
+    repo: leanprover-community/mathlib
 category_theory.adjunction.fully_faithful:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Adjunction/FullyFaithful.lean
+  mathlib4_pr: 2418
+  ported: true
+  source:
+    commit: 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
+    repo: leanprover-community/mathlib
 category_theory.adjunction.lifting:
   labels:
   - color: cc317c
@@ -1887,111 +5450,341 @@ category_theory.adjunction.lifting:
     commit: 9bc7dfa6e50f902fb0684c9670a680459ebaed68
     repo: leanprover-community/mathlib
 category_theory.adjunction.limits:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Adjunction/Limits.lean
+  mathlib4_pr: 2683
+  ported: true
+  source:
+    commit: 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
+    repo: leanprover-community/mathlib
 category_theory.adjunction.mates:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Adjunction/Mates.lean
+  mathlib4_pr: 2455
+  ported: true
+  source:
+    commit: cea27692b3fdeb328a2ddba6aabf181754543184
+    repo: leanprover-community/mathlib
 category_theory.adjunction.opposites:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Adjunction/Opposites.lean
+  mathlib4_pr: 2424
+  ported: true
+  source:
+    commit: 0148d455199ed64bf8eb2f493a1e7eb9211ce170
+    repo: leanprover-community/mathlib
 category_theory.adjunction.over:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Adjunction/Over.lean
+  mathlib4_pr: 3562
+  ported: true
+  source:
+    commit: cea27692b3fdeb328a2ddba6aabf181754543184
+    repo: leanprover-community/mathlib
 category_theory.adjunction.reflective:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Adjunction/Reflective.lean
+  mathlib4_pr: 2467
+  ported: true
+  source:
+    commit: 239d882c4fb58361ee8b3b39fb2091320edef10a
+    repo: leanprover-community/mathlib
 category_theory.adjunction.whiskering:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Adjunction/Whiskering.lean
+  mathlib4_pr: 2408
+  ported: true
+  source:
+    commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
+    repo: leanprover-community/mathlib
 category_theory.arrow:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Arrow.lean
+  mathlib4_pr: 2315
+  ported: true
+  source:
+    commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
+    repo: leanprover-community/mathlib
 category_theory.balanced:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Balanced.lean
+  mathlib4_pr: 2313
+  ported: true
+  source:
+    commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
+    repo: leanprover-community/mathlib
 category_theory.bicategory.End:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Bicategory/End.lean
+  mathlib4_pr: 2454
+  ported: true
+  source:
+    commit: 6abb6de90754c5613a3aab6261eea9e5c72d539d
+    repo: leanprover-community/mathlib
 category_theory.bicategory.basic:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Bicategory/Basic.lean
+  mathlib4_pr: 2126
+  ported: true
+  source:
+    commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+    repo: leanprover-community/mathlib
 category_theory.bicategory.coherence:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Bicategory/Coherence.lean
+  mathlib4_pr: 4062
+  ported: true
+  source:
+    commit: f187f1074fa1857c94589cc653c786cadc4c35ff
+    repo: leanprover-community/mathlib
 category_theory.bicategory.coherence_tactic:
-  ported: false
+  mathlib4_file: Mathlib/Tactic/CategoryTheory/BicategoryCoherence.lean
+  mathlib4_pr: 4610
+  ported: true
+  source:
+    commit: 3d7987cda72abc473c7cdbbb075170e9ac620042
+    repo: leanprover-community/mathlib
 category_theory.bicategory.free:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Bicategory/Free.lean
+  mathlib4_pr: 2482
+  ported: true
+  source:
+    commit: 3d7987cda72abc473c7cdbbb075170e9ac620042
+    repo: leanprover-community/mathlib
 category_theory.bicategory.functor:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Bicategory/Functor.lean
+  mathlib4_pr: 2301
+  ported: true
+  source:
+    commit: 369525b73f229ccd76a6ec0e0e0bf2be57599768
+    repo: leanprover-community/mathlib
 category_theory.bicategory.functor_bicategory:
   ported: false
 category_theory.bicategory.locally_discrete:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Bicategory/LocallyDiscrete.lean
+  mathlib4_pr: 2813
+  ported: true
+  source:
+    commit: c9c9fa15fec7ca18e9ec97306fb8764bfe988a7e
+    repo: leanprover-community/mathlib
 category_theory.bicategory.natural_transformation:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Bicategory/NaturalTransformation.lean
+  mathlib4_pr: 4594
+  ported: true
+  source:
+    commit: 4ff75f5b8502275a4c2eb2d2f02bdf84d7fb8993
+    repo: leanprover-community/mathlib
 category_theory.bicategory.single_obj:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Bicategory/SingleObj.lean
+  mathlib4_pr: 4489
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.bicategory.strict:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Bicategory/Strict.lean
+  mathlib4_pr: 2218
+  ported: true
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 category_theory.category.Bipointed:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Category/Bipointed.lean
+  mathlib4_pr: 2931
+  ported: true
+  source:
+    commit: c8ab806ef73c20cab1d87b5157e43a82c205f28e
+    repo: leanprover-community/mathlib
 category_theory.category.Cat:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Category/Cat.lean
+  mathlib4_pr: 2375
+  ported: true
+  source:
+    commit: e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
+    repo: leanprover-community/mathlib
 category_theory.category.Cat.limit:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Category/Cat/Limit.lean
+  mathlib4_pr: 2834
+  ported: true
+  source:
+    commit: 1995c7bbdbb0adb1b6d5acdc654f6cf46ed96cfa
+    repo: leanprover-community/mathlib
 category_theory.category.Groupoid:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Category/Grpd.lean
+  mathlib4_pr: 3761
+  ported: true
+  source:
+    commit: c9c9fa15fec7ca18e9ec97306fb8764bfe988a7e
+    repo: leanprover-community/mathlib
 category_theory.category.Kleisli:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Category/KleisliCat.lean
+  mathlib4_pr: 843
+  ported: true
+  source:
+    commit: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
+    repo: leanprover-community/mathlib
 category_theory.category.PartialFun:
   ported: false
 category_theory.category.Pointed:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Category/Pointed.lean
+  mathlib4_pr: 2864
+  ported: true
+  source:
+    commit: c8ab806ef73c20cab1d87b5157e43a82c205f28e
+    repo: leanprover-community/mathlib
 category_theory.category.Quiv:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Category/QuivCat.lean
+  mathlib4_pr: 2865
+  ported: true
+  source:
+    commit: 350a381705199e9a070f84e98e803c3c25a97a4c
+    repo: leanprover-community/mathlib
 category_theory.category.Rel:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Category/RelCat.lean
+  mathlib4_pr: 822
+  ported: true
+  source:
+    commit: afad8e438d03f9d89da2914aa06cb4964ba87a18
+    repo: leanprover-community/mathlib
 category_theory.category.Twop:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Category/TwoP.lean
+  mathlib4_pr: 3169
+  ported: true
+  source:
+    commit: c8ab806ef73c20cab1d87b5157e43a82c205f28e
+    repo: leanprover-community/mathlib
 category_theory.category.basic:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Category/Basic.lean
+  mathlib4_pr: 749
+  ported: true
+  source:
+    commit: 2efd2423f8d25fa57cf7a179f5d8652ab4d0df44
+    repo: leanprover-community/mathlib
 category_theory.category.galois_connection:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Category/GaloisConnection.lean
+  mathlib4_pr: 2440
+  ported: true
+  source:
+    commit: d82b87871d9a274884dff5263fa4f5d93bcce1d6
+    repo: leanprover-community/mathlib
 category_theory.category.pairwise:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Category/Pairwise.lean
+  mathlib4_pr: 2534
+  ported: true
+  source:
+    commit: d82b87871d9a274884dff5263fa4f5d93bcce1d6
+    repo: leanprover-community/mathlib
 category_theory.category.preorder:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Category/Preorder.lean
+  mathlib4_pr: 2206
+  ported: true
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 category_theory.category.ulift:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Category/ULift.lean
+  mathlib4_pr: 2312
+  ported: true
+  source:
+    commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
+    repo: leanprover-community/mathlib
 category_theory.closed.cartesian:
   ported: false
 category_theory.closed.functor:
   ported: false
 category_theory.closed.functor_category:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Closed/FunctorCategory.lean
+  mathlib4_pr: 4686
+  ported: true
+  source:
+    commit: 0caf3701139ef2e69c215717665361cda205a90b
+    repo: leanprover-community/mathlib
 category_theory.closed.ideal:
   ported: false
 category_theory.closed.monoidal:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Closed/Monoidal.lean
+  mathlib4_pr: 3002
+  ported: true
+  source:
+    commit: 0caf3701139ef2e69c215717665361cda205a90b
+    repo: leanprover-community/mathlib
 category_theory.closed.types:
   ported: false
 category_theory.closed.zero:
   ported: false
 category_theory.cofiltered_system:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/CofilteredSystem.lean
+  mathlib4_pr: 3977
+  ported: true
+  source:
+    commit: 178a32653e369dce2da68dc6b2694e385d484ef1
+    repo: leanprover-community/mathlib
 category_theory.comm_sq:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/CommSq.lean
+  mathlib4_pr: 2322
+  ported: true
+  source:
+    commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
+    repo: leanprover-community/mathlib
 category_theory.comma:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Comma.lean
+  mathlib4_pr: 2260
+  ported: true
+  source:
+    commit: 8a318021995877a44630c898d0b2bc376fceef3b
+    repo: leanprover-community/mathlib
 category_theory.concrete_category.basic:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/ConcreteCategory/Basic.lean
+  mathlib4_pr: 2619
+  ported: true
+  source:
+    commit: 05b820ec79b3c98a7dbf1cb32e181584166da2ca
+    repo: leanprover-community/mathlib
 category_theory.concrete_category.bundled:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/ConcreteCategory/Bundled.lean
+  mathlib4_pr: 514
+  ported: true
+  source:
+    commit: a148d797a1094ab554ad4183a4ad6f130358ef64
+    repo: leanprover-community/mathlib
 category_theory.concrete_category.bundled_hom:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/ConcreteCategory/BundledHom.lean
+  mathlib4_pr: 2740
+  ported: true
+  source:
+    commit: 77ca1ed347337ecbafa9d9f4a55e330e44e9f9f8
+    repo: leanprover-community/mathlib
 category_theory.concrete_category.elementwise:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/ConcreteCategory/Elementwise.lean
+  mathlib4_pr: 2901
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.concrete_category.reflects_isomorphisms:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/ConcreteCategory/ReflectsIso.lean
+  mathlib4_pr: 2739
+  ported: true
+  source:
+    commit: 73dd4b5411ec8fafb18a9d77c9c826907730af80
+    repo: leanprover-community/mathlib
 category_theory.concrete_category.unbundled_hom:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/ConcreteCategory/UnbundledHom.lean
+  mathlib4_pr: 3608
+  ported: true
+  source:
+    commit: f153a85a8dc0a96ce9133fed69e34df72f7f191f
+    repo: leanprover-community/mathlib
 category_theory.conj:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Conj.lean
+  mathlib4_pr: 2316
+  ported: true
+  source:
+    commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
+    repo: leanprover-community/mathlib
 category_theory.connected_components:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/ConnectedComponents.lean
+  mathlib4_pr: 2843
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.core:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Core.lean
+  mathlib4_pr: 2305
+  ported: true
+  source:
+    commit: 369525b73f229ccd76a6ec0e0e0bf2be57599768
+    repo: leanprover-community/mathlib
 category_theory.differential_object:
   labels:
   - color: f9d0c4
@@ -2005,342 +5798,1132 @@ category_theory.differential_object:
     commit: 6876fa15e3158ff3e4a4e2af1fb6e1945c6e8803
     repo: leanprover-community/mathlib
 category_theory.discrete_category:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/DiscreteCategory.lean
+  mathlib4_pr: 2326
+  ported: true
+  source:
+    commit: 369525b73f229ccd76a6ec0e0e0bf2be57599768
+    repo: leanprover-community/mathlib
 category_theory.elements:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Elements.lean
+  mathlib4_pr: 2815
+  ported: true
+  source:
+    commit: 8a318021995877a44630c898d0b2bc376fceef3b
+    repo: leanprover-community/mathlib
 category_theory.elementwise:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Elementwise.lean
+  mathlib4_pr: 2872
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.endofunctor.algebra:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Endofunctor/Algebra.lean
+  mathlib4_pr: 3541
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.endomorphism:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Endomorphism.lean
+  mathlib4_pr: 2310
+  ported: true
+  source:
+    commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
+    repo: leanprover-community/mathlib
 category_theory.enriched.basic:
   ported: false
 category_theory.epi_mono:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/EpiMono.lean
+  mathlib4_pr: 2292
+  ported: true
+  source:
+    commit: 48085f140e684306f9e7da907cd5932056d1aded
+    repo: leanprover-community/mathlib
 category_theory.eq_to_hom:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/EqToHom.lean
+  mathlib4_pr: 2207
+  ported: true
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 category_theory.equivalence:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Equivalence.lean
+  mathlib4_pr: 1287
+  ported: true
+  source:
+    commit: 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
+    repo: leanprover-community/mathlib
 category_theory.essential_image:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/EssentialImage.lean
+  mathlib4_pr: 1132
+  ported: true
+  source:
+    commit: 550b58538991c8977703fdeb7c9d51a5aa27df11
+    repo: leanprover-community/mathlib
 category_theory.essentially_small:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/EssentiallySmall.lean
+  mathlib4_pr: 2452
+  ported: true
+  source:
+    commit: f7707875544ef1f81b32cb68c79e0e24e45a0e76
+    repo: leanprover-community/mathlib
 category_theory.extensive:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Extensive.lean
+  mathlib4_pr: 4022
+  ported: true
+  source:
+    commit: 178a32653e369dce2da68dc6b2694e385d484ef1
+    repo: leanprover-community/mathlib
 category_theory.filtered:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Filtered.lean
+  mathlib4_pr: 2493
+  ported: true
+  source:
+    commit: 14e80e85cbca5872a329fbfd3d1f3fd64e306934
+    repo: leanprover-community/mathlib
 category_theory.fin_category:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/FinCategory.lean
+  mathlib4_pr: 2423
+  ported: true
+  source:
+    commit: 2efd2423f8d25fa57cf7a179f5d8652ab4d0df44
+    repo: leanprover-community/mathlib
 category_theory.full_subcategory:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/FullSubcategory.lean
+  mathlib4_pr: 1126
+  ported: true
+  source:
+    commit: 550b58538991c8977703fdeb7c9d51a5aa27df11
+    repo: leanprover-community/mathlib
 category_theory.functor.basic:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Functor/Basic.lean
+  mathlib4_pr: 749
+  ported: true
+  source:
+    commit: 8350c34a64b9bc3fc64335df8006bffcadc7baa6
+    repo: leanprover-community/mathlib
 category_theory.functor.category:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Functor/Category.lean
+  mathlib4_pr: 749
+  ported: true
+  source:
+    commit: 8350c34a64b9bc3fc64335df8006bffcadc7baa6
+    repo: leanprover-community/mathlib
 category_theory.functor.const:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Functor/Const.lean
+  mathlib4_pr: 2208
+  ported: true
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 category_theory.functor.currying:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Functor/Currying.lean
+  mathlib4_pr: 2298
+  ported: true
+  source:
+    commit: 369525b73f229ccd76a6ec0e0e0bf2be57599768
+    repo: leanprover-community/mathlib
 category_theory.functor.epi_mono:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Functor/EpiMono.lean
+  mathlib4_pr: 2331
+  ported: true
+  source:
+    commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
+    repo: leanprover-community/mathlib
 category_theory.functor.flat:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Functor/Flat.lean
+  mathlib4_pr: 3703
+  ported: true
+  source:
+    commit: 39478763114722f0ec7613cb2f3f7701f9b86c8d
+    repo: leanprover-community/mathlib
 category_theory.functor.fully_faithful:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Functor/FullyFaithful.lean
+  mathlib4_pr: 846
+  ported: true
+  source:
+    commit: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
+    repo: leanprover-community/mathlib
 category_theory.functor.functorial:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Functor/Functorial.lean
+  mathlib4_pr: 822
+  ported: true
+  source:
+    commit: afad8e438d03f9d89da2914aa06cb4964ba87a18
+    repo: leanprover-community/mathlib
 category_theory.functor.hom:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Functor/Hom.lean
+  mathlib4_pr: 2295
+  ported: true
+  source:
+    commit: 369525b73f229ccd76a6ec0e0e0bf2be57599768
+    repo: leanprover-community/mathlib
 category_theory.functor.inv_isos:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Functor/InvIsos.lean
+  mathlib4_pr: 2237
+  ported: true
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 category_theory.functor.left_derived:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Functor/LeftDerived.lean
+  mathlib4_pr: 3751
+  ported: true
+  source:
+    commit: 13ff898b0eee75d3cc75d1c06a491720eaaf911d
+    repo: leanprover-community/mathlib
 category_theory.functor.reflects_isomorphisms:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Functor/ReflectsIso.lean
+  mathlib4_pr: 2332
+  ported: true
+  source:
+    commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
+    repo: leanprover-community/mathlib
 category_theory.generator:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Generator.lean
+  mathlib4_pr: 3623
+  ported: true
+  source:
+    commit: f187f1074fa1857c94589cc653c786cadc4c35ff
+    repo: leanprover-community/mathlib
 category_theory.glue_data:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/GlueData.lean
+  mathlib4_pr: 3099
+  ported: true
+  source:
+    commit: 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
+    repo: leanprover-community/mathlib
 category_theory.graded_object:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/GradedObject.lean
+  mathlib4_pr: 3342
+  ported: true
+  source:
+    commit: 6876fa15e3158ff3e4a4e2af1fb6e1945c6e8803
+    repo: leanprover-community/mathlib
 category_theory.grothendieck:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Grothendieck.lean
+  mathlib4_pr: 3204
+  ported: true
+  source:
+    commit: 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
+    repo: leanprover-community/mathlib
 category_theory.groupoid:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Groupoid.lean
+  mathlib4_pr: 2282
+  ported: true
+  source:
+    commit: 2efd2423f8d25fa57cf7a179f5d8652ab4d0df44
+    repo: leanprover-community/mathlib
 category_theory.groupoid.basic:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Groupoid/Basic.lean
+  mathlib4_pr: 2335
+  ported: true
+  source:
+    commit: 740acc0e6f9adf4423f92a485d0456fc271482da
+    repo: leanprover-community/mathlib
 category_theory.groupoid.free_groupoid:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Groupoid/FreeGroupoid.lean
+  mathlib4_pr: 3347
+  ported: true
+  source:
+    commit: 706d88f2b8fdfeb0b22796433d7a6c1a010af9f2
+    repo: leanprover-community/mathlib
 category_theory.groupoid.subgroupoid:
   ported: false
 category_theory.groupoid.vertex_group:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Groupoid/VertexGroup.lean
+  mathlib4_pr: 2609
+  ported: true
+  source:
+    commit: 47b51515e69f59bca5cf34ef456e6000fe205a69
+    repo: leanprover-community/mathlib
 category_theory.idempotents.basic:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Idempotents/Basic.lean
+  mathlib4_pr: 3290
+  ported: true
+  source:
+    commit: 3a061790136d13594ec10c7c90d202335ac5d854
+    repo: leanprover-community/mathlib
 category_theory.idempotents.biproducts:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Idempotents/Biproducts.lean
+  mathlib4_pr: 3926
+  ported: true
+  source:
+    commit: 362c2263e25ed3b9ed693773f32f91243612e1da
+    repo: leanprover-community/mathlib
 category_theory.idempotents.functor_categories:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Idempotents/FunctorCategories.lean
+  mathlib4_pr: 3301
+  ported: true
+  source:
+    commit: 31019c2504b17f85af7e0577585fad996935a317
+    repo: leanprover-community/mathlib
 category_theory.idempotents.functor_extension:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Idempotents/FunctorExtension.lean
+  mathlib4_pr: 3300
+  ported: true
+  source:
+    commit: 5f68029a863bdf76029fa0f7a519e6163c14152e
+    repo: leanprover-community/mathlib
 category_theory.idempotents.homological_complex:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Idempotents/HomologicalComplex.lean
+  mathlib4_pr: 3532
+  ported: true
+  source:
+    commit: 200eda15d8ff5669854ff6bcc10aaf37cb70498f
+    repo: leanprover-community/mathlib
 category_theory.idempotents.karoubi:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Idempotents/Karoubi.lean
+  mathlib4_pr: 3291
+  ported: true
+  source:
+    commit: 200eda15d8ff5669854ff6bcc10aaf37cb70498f
+    repo: leanprover-community/mathlib
 category_theory.idempotents.karoubi_karoubi:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Idempotents/KaroubiKaroubi.lean
+  mathlib4_pr: 3298
+  ported: true
+  source:
+    commit: 31019c2504b17f85af7e0577585fad996935a317
+    repo: leanprover-community/mathlib
 category_theory.idempotents.simplicial_object:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Idempotents/SimplicialObject.lean
+  mathlib4_pr: 3411
+  ported: true
+  source:
+    commit: 163d1a6d98caf9f0431704169027e49c5c6c6cc0
+    repo: leanprover-community/mathlib
 category_theory.is_connected:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/IsConnected.lean
+  mathlib4_pr: 2443
+  ported: true
+  source:
+    commit: 024a4231815538ac739f52d08dd20a55da0d6b23
+    repo: leanprover-community/mathlib
 category_theory.isomorphism:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Iso.lean
+  mathlib4_pr: 749
+  ported: true
+  source:
+    commit: 8350c34a64b9bc3fc64335df8006bffcadc7baa6
+    repo: leanprover-community/mathlib
 category_theory.isomorphism_classes:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/IsomorphismClasses.lean
+  mathlib4_pr: 2394
+  ported: true
+  source:
+    commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
+    repo: leanprover-community/mathlib
 category_theory.lifting_properties.adjunction:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/LiftingProperties/Adjunction.lean
+  mathlib4_pr: 2329
+  ported: true
+  source:
+    commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
+    repo: leanprover-community/mathlib
 category_theory.lifting_properties.basic:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/LiftingProperties/Basic.lean
+  mathlib4_pr: 2325
+  ported: true
+  source:
+    commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
+    repo: leanprover-community/mathlib
 category_theory.limits.bicones:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Bicones.lean
+  mathlib4_pr: 2775
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.limits.colimit_limit:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/ColimitLimit.lean
+  mathlib4_pr: 2810
+  ported: true
+  source:
+    commit: 59382264386afdbaf1727e617f5fdda511992eb9
+    repo: leanprover-community/mathlib
 category_theory.limits.comma:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Comma.lean
+  mathlib4_pr: 2776
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.limits.concrete_category:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/ConcreteCategory.lean
+  mathlib4_pr: 3023
+  ported: true
+  source:
+    commit: c3019c79074b0619edb4b27553a91b2e82242395
+    repo: leanprover-community/mathlib
 category_theory.limits.cone_category:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/ConeCategory.lean
+  mathlib4_pr: 2767
+  ported: true
+  source:
+    commit: 18302a460eb6a071cf0bfe11a4df025c8f8af244
+    repo: leanprover-community/mathlib
 category_theory.limits.cones:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Cones.lean
+  mathlib4_pr: 2337
+  ported: true
+  source:
+    commit: 740acc0e6f9adf4423f92a485d0456fc271482da
+    repo: leanprover-community/mathlib
 category_theory.limits.connected:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Connected.lean
+  mathlib4_pr: 2830
+  ported: true
+  source:
+    commit: d6814c584384ddf2825ff038e868451a7c956f31
+    repo: leanprover-community/mathlib
 category_theory.limits.constructions.binary_products:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/BinaryProducts.lean
+  mathlib4_pr: 2699
+  ported: true
+  source:
+    commit: 3424a5932a77dcec2c177ce7d805acace6149299
+    repo: leanprover-community/mathlib
 category_theory.limits.constructions.epi_mono:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/EpiMono.lean
+  mathlib4_pr: 2573
+  ported: true
+  source:
+    commit: f7baecbb54bd0f24f228576f97b1752fc3c9b318
+    repo: leanprover-community/mathlib
 category_theory.limits.constructions.equalizers:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/Equalizers.lean
+  mathlib4_pr: 2700
+  ported: true
+  source:
+    commit: 3424a5932a77dcec2c177ce7d805acace6149299
+    repo: leanprover-community/mathlib
 category_theory.limits.constructions.filtered:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/Filtered.lean
+  mathlib4_pr: 2832
+  ported: true
+  source:
+    commit: e4ee4e30418efcb8cf304ba76ad653aeec04ba6e
+    repo: leanprover-community/mathlib
 category_theory.limits.constructions.finite_products_of_binary_products:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/FiniteProductsOfBinaryProducts.lean
+  mathlib4_pr: 2738
+  ported: true
+  source:
+    commit: ac3ae212f394f508df43e37aa093722fa9b65d31
+    repo: leanprover-community/mathlib
 category_theory.limits.constructions.limits_of_products_and_equalizers:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/LimitsOfProductsAndEqualizers.lean
+  mathlib4_pr: 2764
+  ported: true
+  source:
+    commit: c3019c79074b0619edb4b27553a91b2e82242395
+    repo: leanprover-community/mathlib
 category_theory.limits.constructions.over.connected:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/Over/Connected.lean
+  mathlib4_pr: 2831
+  ported: true
+  source:
+    commit: d6814c584384ddf2825ff038e868451a7c956f31
+    repo: leanprover-community/mathlib
 category_theory.limits.constructions.over.default:
   comment:
     message: do not port default files
     should_port: false
   ported: false
 category_theory.limits.constructions.over.products:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/Over/Products.lean
+  mathlib4_pr: 4046
+  ported: true
+  source:
+    commit: ac3ae212f394f508df43e37aa093722fa9b65d31
+    repo: leanprover-community/mathlib
 category_theory.limits.constructions.pullbacks:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/Pullbacks.lean
+  mathlib4_pr: 2658
+  ported: true
+  source:
+    commit: cd7a8a184d7c5635e30083eabc4baf5589c30b7a
+    repo: leanprover-community/mathlib
 category_theory.limits.constructions.weakly_initial:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/WeaklyInitial.lean
+  mathlib4_pr: 3627
+  ported: true
+  source:
+    commit: 239d882c4fb58361ee8b3b39fb2091320edef10a
+    repo: leanprover-community/mathlib
 category_theory.limits.constructions.zero_objects:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/ZeroObjects.lean
+  mathlib4_pr: 2823
+  ported: true
+  source:
+    commit: 52a270e2ea4e342c2587c106f8be904524214a4b
+    repo: leanprover-community/mathlib
 category_theory.limits.creates:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Creates.lean
+  mathlib4_pr: 2646
+  ported: true
+  source:
+    commit: fe5e4ce6c72d96d77ad40ac832a6e7f8040990bc
+    repo: leanprover-community/mathlib
 category_theory.limits.essentially_small:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/EssentiallySmall.lean
+  mathlib4_pr: 2778
+  ported: true
+  source:
+    commit: 952e7ee9eaf835f322f2d01ca6cf06ed0ab6d2c5
+    repo: leanprover-community/mathlib
 category_theory.limits.exact_functor:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/ExactFunctor.lean
+  mathlib4_pr: 2697
+  ported: true
+  source:
+    commit: 9fc53308a90fac244ac715308e1f9c969e6843a4
+    repo: leanprover-community/mathlib
 category_theory.limits.filtered:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Filtered.lean
+  mathlib4_pr: 2541
+  ported: true
+  source:
+    commit: e4ee4e30418efcb8cf304ba76ad653aeec04ba6e
+    repo: leanprover-community/mathlib
 category_theory.limits.filtered_colimit_commutes_finite_limit:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/FilteredColimitCommutesFiniteLimit.lean
+  mathlib4_pr: 3605
+  ported: true
+  source:
+    commit: 3f409bd9df181d26dd223170da7b6830ece18442
+    repo: leanprover-community/mathlib
 category_theory.limits.final:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Final.lean
+  mathlib4_pr: 2820
+  ported: true
+  source:
+    commit: 8a318021995877a44630c898d0b2bc376fceef3b
+    repo: leanprover-community/mathlib
 category_theory.limits.fubini:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Fubini.lean
+  mathlib4_pr: 4416
+  ported: true
+  source:
+    commit: 59382264386afdbaf1727e617f5fdda511992eb9
+    repo: leanprover-community/mathlib
 category_theory.limits.full_subcategory:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/FullSubcategory.lean
+  mathlib4_pr: 2690
+  ported: true
+  source:
+    commit: fe5e4ce6c72d96d77ad40ac832a6e7f8040990bc
+    repo: leanprover-community/mathlib
 category_theory.limits.functor_category:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/FunctorCategory.lean
+  mathlib4_pr: 2380
+  ported: true
+  source:
+    commit: e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
+    repo: leanprover-community/mathlib
 category_theory.limits.has_limits:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/HasLimits.lean
+  mathlib4_pr: 2368
+  ported: true
+  source:
+    commit: 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
+    repo: leanprover-community/mathlib
 category_theory.limits.is_limit:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/IsLimit.lean
+  mathlib4_pr: 2354
+  ported: true
+  source:
+    commit: 740acc0e6f9adf4423f92a485d0456fc271482da
+    repo: leanprover-community/mathlib
 category_theory.limits.kan_extension:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/KanExtension.lean
+  mathlib4_pr: 2601
+  ported: true
+  source:
+    commit: c9c9fa15fec7ca18e9ec97306fb8764bfe988a7e
+    repo: leanprover-community/mathlib
 category_theory.limits.lattice:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Lattice.lean
+  mathlib4_pr: 2787
+  ported: true
+  source:
+    commit: c3019c79074b0619edb4b27553a91b2e82242395
+    repo: leanprover-community/mathlib
 category_theory.limits.mono_coprod:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/MonoCoprod.lean
+  mathlib4_pr: 2803
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.limits.opposites:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Opposites.lean
+  mathlib4_pr: 2805
+  ported: true
+  source:
+    commit: ac3ae212f394f508df43e37aa093722fa9b65d31
+    repo: leanprover-community/mathlib
 category_theory.limits.over:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Over.lean
+  mathlib4_pr: 3172
+  ported: true
+  source:
+    commit: 3e0dd193514c9380edc69f1da92e80c02713c41d
+    repo: leanprover-community/mathlib
 category_theory.limits.pi:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Pi.lean
+  mathlib4_pr: 2854
+  ported: true
+  source:
+    commit: 744d59af0b28d0c42f631038627df9b85ae1d1ce
+    repo: leanprover-community/mathlib
 category_theory.limits.preserves.basic:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Basic.lean
+  mathlib4_pr: 2377
+  ported: true
+  source:
+    commit: e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
+    repo: leanprover-community/mathlib
 category_theory.limits.preserves.filtered:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Filtered.lean
+  mathlib4_pr: 2749
+  ported: true
+  source:
+    commit: c43486ecf2a5a17479a32ce09e4818924145e90e
+    repo: leanprover-community/mathlib
 category_theory.limits.preserves.finite:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Finite.lean
+  mathlib4_pr: 2648
+  ported: true
+  source:
+    commit: 3974a774a707e2e06046a14c0eaef4654584fada
+    repo: leanprover-community/mathlib
 category_theory.limits.preserves.functor_category:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/FunctorCategory.lean
+  mathlib4_pr: 3599
+  ported: true
+  source:
+    commit: 39478763114722f0ec7613cb2f3f7701f9b86c8d
+    repo: leanprover-community/mathlib
 category_theory.limits.preserves.limits:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Limits.lean
+  mathlib4_pr: 2379
+  ported: true
+  source:
+    commit: e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
+    repo: leanprover-community/mathlib
 category_theory.limits.preserves.opposites:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Opposites.lean
+  mathlib4_pr: 2826
+  ported: true
+  source:
+    commit: 9ed4366659f4fcca0ee70310d26ac5518dcb6dd0
+    repo: leanprover-community/mathlib
 category_theory.limits.preserves.shapes.binary_products:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/BinaryProducts.lean
+  mathlib4_pr: 2654
+  ported: true
+  source:
+    commit: 024a4231815538ac739f52d08dd20a55da0d6b23
+    repo: leanprover-community/mathlib
 category_theory.limits.preserves.shapes.biproducts:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/Biproducts.lean
+  mathlib4_pr: 2727
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.limits.preserves.shapes.equalizers:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/Equalizers.lean
+  mathlib4_pr: 2687
+  ported: true
+  source:
+    commit: 4698e35ca56a0d4fa53aa5639c3364e0a77f4eba
+    repo: leanprover-community/mathlib
 category_theory.limits.preserves.shapes.images:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/Images.lean
+  mathlib4_pr: 2824
+  ported: true
+  source:
+    commit: fc78e3c190c72a109699385da6be2725e88df841
+    repo: leanprover-community/mathlib
 category_theory.limits.preserves.shapes.kernels:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/Kernels.lean
+  mathlib4_pr: 2806
+  ported: true
+  source:
+    commit: 956af7c76589f444f2e1313911bad16366ea476d
+    repo: leanprover-community/mathlib
 category_theory.limits.preserves.shapes.products:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/Products.lean
+  mathlib4_pr: 2656
+  ported: true
+  source:
+    commit: 024a4231815538ac739f52d08dd20a55da0d6b23
+    repo: leanprover-community/mathlib
 category_theory.limits.preserves.shapes.pullbacks:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/Pullbacks.lean
+  mathlib4_pr: 2571
+  ported: true
+  source:
+    commit: f11e306adb9f2a393539d2bb4293bf1b42caa7ac
+    repo: leanprover-community/mathlib
 category_theory.limits.preserves.shapes.terminal:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/Terminal.lean
+  mathlib4_pr: 2579
+  ported: true
+  source:
+    commit: bbe25d4d92565a5fd773e52e041a90387eee3c93
+    repo: leanprover-community/mathlib
 category_theory.limits.preserves.shapes.zero:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Preserves/Shapes/Zero.lean
+  mathlib4_pr: 2622
+  ported: true
+  source:
+    commit: bbe25d4d92565a5fd773e52e041a90387eee3c93
+    repo: leanprover-community/mathlib
 category_theory.limits.presheaf:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Presheaf.lean
+  mathlib4_pr: 3208
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.limits.shapes.binary_products:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/BinaryProducts.lean
+  mathlib4_pr: 2507
+  ported: true
+  source:
+    commit: fec1d95fc61c750c1ddbb5b1f7f48b8e811a80d7
+    repo: leanprover-community/mathlib
 category_theory.limits.shapes.biproducts:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Biproducts.lean
+  mathlib4_pr: 2710
+  ported: true
+  source:
+    commit: ac3ae212f394f508df43e37aa093722fa9b65d31
+    repo: leanprover-community/mathlib
 category_theory.limits.shapes.comm_sq:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/CommSq.lean
+  mathlib4_pr: 2867
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.limits.shapes.diagonal:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Diagonal.lean
+  mathlib4_pr: 2881
+  ported: true
+  source:
+    commit: f6bab67886fb92c3e2f539cc90a83815f69a189d
+    repo: leanprover-community/mathlib
 category_theory.limits.shapes.disjoint_coproduct:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/DisjointCoproduct.lean
+  mathlib4_pr: 2689
+  ported: true
+  source:
+    commit: c9c9fa15fec7ca18e9ec97306fb8764bfe988a7e
+    repo: leanprover-community/mathlib
 category_theory.limits.shapes.equalizers:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Equalizers.lean
+  mathlib4_pr: 2562
+  ported: true
+  source:
+    commit: 4698e35ca56a0d4fa53aa5639c3364e0a77f4eba
+    repo: leanprover-community/mathlib
 category_theory.limits.shapes.equivalence:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Equivalence.lean
+  mathlib4_pr: 2694
+  ported: true
+  source:
+    commit: ea74dc9f981009c33b9971f3389509a88c95cf07
+    repo: leanprover-community/mathlib
 category_theory.limits.shapes.finite_limits:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/FiniteLimits.lean
+  mathlib4_pr: 2647
+  ported: true
+  source:
+    commit: c3019c79074b0619edb4b27553a91b2e82242395
+    repo: leanprover-community/mathlib
 category_theory.limits.shapes.finite_products:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/FiniteProducts.lean
+  mathlib4_pr: 2688
+  ported: true
+  source:
+    commit: ac3ae212f394f508df43e37aa093722fa9b65d31
+    repo: leanprover-community/mathlib
 category_theory.limits.shapes.functor_category:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/FunctorCategory.lean
+  mathlib4_pr: 2716
+  ported: true
+  source:
+    commit: 024a4231815538ac739f52d08dd20a55da0d6b23
+    repo: leanprover-community/mathlib
 category_theory.limits.shapes.images:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Images.lean
+  mathlib4_pr: 2615
+  ported: true
+  source:
+    commit: 563aed347eb59dc4181cb732cda0d124d736eaa3
+    repo: leanprover-community/mathlib
 category_theory.limits.shapes.kernel_pair:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/KernelPair.lean
+  mathlib4_pr: 2871
+  ported: true
+  source:
+    commit: f6bab67886fb92c3e2f539cc90a83815f69a189d
+    repo: leanprover-community/mathlib
 category_theory.limits.shapes.kernels:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Kernels.lean
+  mathlib4_pr: 2636
+  ported: true
+  source:
+    commit: 956af7c76589f444f2e1313911bad16366ea476d
+    repo: leanprover-community/mathlib
 category_theory.limits.shapes.multiequalizer:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Multiequalizer.lean
+  mathlib4_pr: 2786
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.limits.shapes.normal_mono.basic:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/NormalMono/Basic.lean
+  mathlib4_pr: 2732
+  ported: true
+  source:
+    commit: bbe25d4d92565a5fd773e52e041a90387eee3c93
+    repo: leanprover-community/mathlib
 category_theory.limits.shapes.normal_mono.equalizers:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/NormalMono/Equalizers.lean
+  mathlib4_pr: 2737
+  ported: true
+  source:
+    commit: 3a061790136d13594ec10c7c90d202335ac5d854
+    repo: leanprover-community/mathlib
 category_theory.limits.shapes.products:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Products.lean
+  mathlib4_pr: 2564
+  ported: true
+  source:
+    commit: e11bafa5284544728bd3b189942e930e0d4701de
+    repo: leanprover-community/mathlib
 category_theory.limits.shapes.pullbacks:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Pullbacks.lean
+  mathlib4_pr: 2522
+  ported: true
+  source:
+    commit: 7316286ff2942aa14e540add9058c6b0aa1c8070
+    repo: leanprover-community/mathlib
 category_theory.limits.shapes.reflexive:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Reflexive.lean
+  mathlib4_pr: 3041
+  ported: true
+  source:
+    commit: d6814c584384ddf2825ff038e868451a7c956f31
+    repo: leanprover-community/mathlib
 category_theory.limits.shapes.regular_mono:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/RegularMono.lean
+  mathlib4_pr: 2686
+  ported: true
+  source:
+    commit: 239d882c4fb58361ee8b3b39fb2091320edef10a
+    repo: leanprover-community/mathlib
 category_theory.limits.shapes.split_coequalizer:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/SplitCoequalizer.lean
+  mathlib4_pr: 2655
+  ported: true
+  source:
+    commit: 024a4231815538ac739f52d08dd20a55da0d6b23
+    repo: leanprover-community/mathlib
 category_theory.limits.shapes.strict_initial:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/StrictInitial.lean
+  mathlib4_pr: 2695
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.limits.shapes.strong_epi:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/StrongEpi.lean
+  mathlib4_pr: 2327
+  ported: true
+  source:
+    commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
+    repo: leanprover-community/mathlib
 category_theory.limits.shapes.terminal:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Terminal.lean
+  mathlib4_pr: 2459
+  ported: true
+  source:
+    commit: 239d882c4fb58361ee8b3b39fb2091320edef10a
+    repo: leanprover-community/mathlib
 category_theory.limits.shapes.types:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Types.lean
+  mathlib4_pr: 2809
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.limits.shapes.wide_equalizers:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/WideEqualizers.lean
+  mathlib4_pr: 2713
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.limits.shapes.wide_pullbacks:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/WidePullbacks.lean
+  mathlib4_pr: 2453
+  ported: true
+  source:
+    commit: f187f1074fa1857c94589cc653c786cadc4c35ff
+    repo: leanprover-community/mathlib
 category_theory.limits.shapes.zero_morphisms:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/ZeroMorphisms.lean
+  mathlib4_pr: 2621
+  ported: true
+  source:
+    commit: f7707875544ef1f81b32cb68c79e0e24e45a0e76
+    repo: leanprover-community/mathlib
 category_theory.limits.shapes.zero_objects:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/ZeroObjects.lean
+  mathlib4_pr: 2594
+  ported: true
+  source:
+    commit: 74333bd53d25b6809203a2bfae80eea5fc1fc076
+    repo: leanprover-community/mathlib
 category_theory.limits.small_complete:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/SmallComplete.lean
+  mathlib4_pr: 2731
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.limits.types:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Types.lean
+  mathlib4_pr: 2712
+  ported: true
+  source:
+    commit: 4aa2a2e17940311e47007f087c9df229e7f12942
+    repo: leanprover-community/mathlib
 category_theory.limits.unit:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Unit.lean
+  mathlib4_pr: 2597
+  ported: true
+  source:
+    commit: c85d2ff93210de84373ab4c9c6dba2b78494961e
+    repo: leanprover-community/mathlib
 category_theory.limits.yoneda:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Limits/Yoneda.lean
+  mathlib4_pr: 2381
+  ported: true
+  source:
+    commit: e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
+    repo: leanprover-community/mathlib
 category_theory.linear.basic:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Linear/Basic.lean
+  mathlib4_pr: 2744
+  ported: true
+  source:
+    commit: 3dec44d0b621a174c56e994da4aae15ba60110a2
+    repo: leanprover-community/mathlib
 category_theory.linear.functor_category:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Linear/FunctorCategory.lean
+  mathlib4_pr: 2793
+  ported: true
+  source:
+    commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
+    repo: leanprover-community/mathlib
 category_theory.linear.linear_functor:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Linear/LinearFunctor.lean
+  mathlib4_pr: 2814
+  ported: true
+  source:
+    commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
+    repo: leanprover-community/mathlib
 category_theory.linear.yoneda:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Linear/Yoneda.lean
+  mathlib4_pr: 3619
+  ported: true
+  source:
+    commit: 09f981f72d43749f1fa072deade828d9c1e185bb
+    repo: leanprover-community/mathlib
 category_theory.localization.construction:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Localization/Construction.lean
+  mathlib4_pr: 2917
+  ported: true
+  source:
+    commit: 1a5e56f2166e4e9d0964c71f4273b1d39227678d
+    repo: leanprover-community/mathlib
 category_theory.localization.opposite:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Localization/Opposite.lean
+  mathlib4_pr: 2949
+  ported: true
+  source:
+    commit: 8efef279998820353694feb6ff5631ed0d309ecc
+    repo: leanprover-community/mathlib
 category_theory.localization.predicate:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Localization/Predicate.lean
+  mathlib4_pr: 2930
+  ported: true
+  source:
+    commit: 8efef279998820353694feb6ff5631ed0d309ecc
+    repo: leanprover-community/mathlib
 category_theory.monad.adjunction:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Monad/Adjunction.lean
+  mathlib4_pr: 3528
+  ported: true
+  source:
+    commit: ea3009f6c1a37dc031f741382dbb3ed93c965620
+    repo: leanprover-community/mathlib
 category_theory.monad.algebra:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Monad/Algebra.lean
+  mathlib4_pr: 3525
+  ported: true
+  source:
+    commit: 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
+    repo: leanprover-community/mathlib
 category_theory.monad.basic:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Monad/Basic.lean
+  mathlib4_pr: 2969
+  ported: true
+  source:
+    commit: 9c6816cab5872990d450d2c2e7832176167b1c07
+    repo: leanprover-community/mathlib
 category_theory.monad.coequalizer:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Monad/Coequalizer.lean
+  mathlib4_pr: 3733
+  ported: true
+  source:
+    commit: 3a061790136d13594ec10c7c90d202335ac5d854
+    repo: leanprover-community/mathlib
 category_theory.monad.equiv_mon:
   ported: false
 category_theory.monad.kleisli:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Monad/Kleisli.lean
+  mathlib4_pr: 3209
+  ported: true
+  source:
+    commit: 545f0fb9837ce297da8eae0fec799d70191e97d4
+    repo: leanprover-community/mathlib
 category_theory.monad.limits:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Monad/Limits.lean
+  mathlib4_pr: 3533
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.monad.monadicity:
   ported: false
 category_theory.monad.products:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Monad/Products.lean
+  mathlib4_pr: 3553
+  ported: true
+  source:
+    commit: d6814c584384ddf2825ff038e868451a7c956f31
+    repo: leanprover-community/mathlib
 category_theory.monad.types:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Monad/Types.lean
+  mathlib4_pr: 3504
+  ported: true
+  source:
+    commit: 7c77279eec0b350e1e15ebda7cc4f74ee3fd58fb
+    repo: leanprover-community/mathlib
 category_theory.monoidal.Bimod:
   ported: false
 category_theory.monoidal.CommMon_:
   ported: false
 category_theory.monoidal.End:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/End.lean
+  mathlib4_pr: 2759
+  ported: true
+  source:
+    commit: 85075bccb68ab7fa49fb05db816233fb790e4fe9
+    repo: leanprover-community/mathlib
 category_theory.monoidal.Mod_:
   ported: false
 category_theory.monoidal.Mon_:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Mon_.lean
+  mathlib4_pr: 4763
+  ported: true
+  source:
+    commit: a836c6dba9bd1ee2a0cdc9af0006a596f243031c
+    repo: leanprover-community/mathlib
 category_theory.monoidal.braided:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Braided.lean
+  mathlib4_pr: 4560
+  ported: true
+  source:
+    commit: 2efd2423f8d25fa57cf7a179f5d8652ab4d0df44
+    repo: leanprover-community/mathlib
 category_theory.monoidal.category:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Category.lean
+  mathlib4_pr: 2318
+  ported: true
+  source:
+    commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
+    repo: leanprover-community/mathlib
 category_theory.monoidal.center:
   ported: false
 category_theory.monoidal.coherence:
-  ported: false
+  mathlib4_file: Mathlib/Tactic/CategoryTheory/Coherence.lean
+  mathlib4_pr: 4357
+  ported: true
+  source:
+    commit: f187f1074fa1857c94589cc653c786cadc4c35ff
+    repo: leanprover-community/mathlib
 category_theory.monoidal.coherence_lemmas:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/CoherenceLemmas.lean
+  mathlib4_pr: 4359
+  ported: true
+  source:
+    commit: b8b8bf3ea0c625fa1f950034a184e07c67f7bcfe
+    repo: leanprover-community/mathlib
 category_theory.monoidal.discrete:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Discrete.lean
+  mathlib4_pr: 3038
+  ported: true
+  source:
+    commit: 8a0e71287eb4c80e87f72e8c174835f360a6ddd9
+    repo: leanprover-community/mathlib
 category_theory.monoidal.free.basic:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Free/Basic.lean
+  mathlib4_pr: 2808
+  ported: true
+  source:
+    commit: 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
+    repo: leanprover-community/mathlib
 category_theory.monoidal.free.coherence:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Free/Coherence.lean
+  mathlib4_pr: 3769
+  ported: true
+  source:
+    commit: f187f1074fa1857c94589cc653c786cadc4c35ff
+    repo: leanprover-community/mathlib
 category_theory.monoidal.functor:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Functor.lean
+  mathlib4_pr: 2445
+  ported: true
+  source:
+    commit: 3d7987cda72abc473c7cdbbb075170e9ac620042
+    repo: leanprover-community/mathlib
 category_theory.monoidal.functor_category:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/FunctorCategory.lean
+  mathlib4_pr: 4646
+  ported: true
+  source:
+    commit: 73dd4b5411ec8fafb18a9d77c9c826907730af80
+    repo: leanprover-community/mathlib
 category_theory.monoidal.functorial:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Functorial.lean
+  mathlib4_pr: 2504
+  ported: true
+  source:
+    commit: 73dd4b5411ec8fafb18a9d77c9c826907730af80
+    repo: leanprover-community/mathlib
 category_theory.monoidal.internal.Module:
   ported: false
 category_theory.monoidal.internal.functor_category:
@@ -2352,57 +6935,167 @@ category_theory.monoidal.internal.types:
 category_theory.monoidal.limits:
   ported: false
 category_theory.monoidal.linear:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Linear.lean
+  mathlib4_pr: 3112
+  ported: true
+  source:
+    commit: 986c4d5761f938b2e1c43c01f001b6d9d88c2055
+    repo: leanprover-community/mathlib
 category_theory.monoidal.natural_transformation:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/NaturalTransformation.lean
+  mathlib4_pr: 2466
+  ported: true
+  source:
+    commit: d047eb4671130d5998b185e49a0443a0d2e9b191
+    repo: leanprover-community/mathlib
 category_theory.monoidal.of_chosen_finite_products.basic:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/OfChosenFiniteProducts/Basic.lean
+  mathlib4_pr: 4115
+  ported: true
+  source:
+    commit: 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
+    repo: leanprover-community/mathlib
 category_theory.monoidal.of_chosen_finite_products.symmetric:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/OfChosenFiniteProducts/Symmetric.lean
+  mathlib4_pr: 4658
+  ported: true
+  source:
+    commit: 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
+    repo: leanprover-community/mathlib
 category_theory.monoidal.of_has_finite_products:
   ported: false
 category_theory.monoidal.opposite:
   ported: false
 category_theory.monoidal.preadditive:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Preadditive.lean
+  mathlib4_pr: 3033
+  ported: true
+  source:
+    commit: 986c4d5761f938b2e1c43c01f001b6d9d88c2055
+    repo: leanprover-community/mathlib
 category_theory.monoidal.rigid.basic:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Rigid/Basic.lean
+  mathlib4_pr: 4563
+  ported: true
+  source:
+    commit: 3d7987cda72abc473c7cdbbb075170e9ac620042
+    repo: leanprover-community/mathlib
 category_theory.monoidal.rigid.functor_category:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Rigid/FunctorCategory.lean
+  mathlib4_pr: 4647
+  ported: true
+  source:
+    commit: a6275694804455fe8995bd530e86b67ddab5cff1
+    repo: leanprover-community/mathlib
 category_theory.monoidal.rigid.of_equivalence:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Rigid/OfEquivalence.lean
+  mathlib4_pr: 4660
+  ported: true
+  source:
+    commit: a6275694804455fe8995bd530e86b67ddab5cff1
+    repo: leanprover-community/mathlib
 category_theory.monoidal.skeleton:
   ported: false
 category_theory.monoidal.subcategory:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Subcategory.lean
+  mathlib4_pr: 4769
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.monoidal.tor:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Tor.lean
+  mathlib4_pr: 3754
+  ported: true
+  source:
+    commit: 09f981f72d43749f1fa072deade828d9c1e185bb
+    repo: leanprover-community/mathlib
 category_theory.monoidal.transport:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Transport.lean
+  mathlib4_pr: 3151
+  ported: true
+  source:
+    commit: 31529827d0f68d1fbd429edc393a928f677f4aba
+    repo: leanprover-community/mathlib
 category_theory.monoidal.types.basic:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Types/Basic.lean
+  mathlib4_pr: 4121
+  ported: true
+  source:
+    commit: 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
+    repo: leanprover-community/mathlib
 category_theory.monoidal.types.coyoneda:
   ported: false
 category_theory.monoidal.types.symmetric:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Types/Symmetric.lean
+  mathlib4_pr: 4662
+  ported: true
+  source:
+    commit: 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
+    repo: leanprover-community/mathlib
 category_theory.morphism_property:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/MorphismProperty.lean
+  mathlib4_pr: 2909
+  ported: true
+  source:
+    commit: 7f963633766aaa3ebc8253100a5229dd463040c7
+    repo: leanprover-community/mathlib
 category_theory.natural_isomorphism:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/NatIso.lean
+  mathlib4_pr: 820
+  ported: true
+  source:
+    commit: 6eb334bd8f3433d5b08ba156b8ec3e6af47e1904
+    repo: leanprover-community/mathlib
 category_theory.natural_transformation:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/NatTrans.lean
+  mathlib4_pr: 749
+  ported: true
+  source:
+    commit: 8350c34a64b9bc3fc64335df8006bffcadc7baa6
+    repo: leanprover-community/mathlib
 category_theory.noetherian:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Noetherian.lean
+  mathlib4_pr: 3685
+  ported: true
+  source:
+    commit: 7c4c90f422a4a4477e4d8bc4dc9f1e634e6b2349
+    repo: leanprover-community/mathlib
 category_theory.opposites:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Opposites.lean
+  mathlib4_pr: 2195
+  ported: true
+  source:
+    commit: dde670c9a3f503647fd5bfdf1037bad526d3397a
+    repo: leanprover-community/mathlib
 category_theory.over:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Over.lean
+  mathlib4_pr: 2496
+  ported: true
+  source:
+    commit: 8a318021995877a44630c898d0b2bc376fceef3b
+    repo: leanprover-community/mathlib
 category_theory.path_category:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/PathCategory.lean
+  mathlib4_pr: 2580
+  ported: true
+  source:
+    commit: c6dd521ebdce53bb372c527569dd7c25de53a08b
+    repo: leanprover-community/mathlib
 category_theory.pempty:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/PEmpty.lean
+  mathlib4_pr: 2363
+  ported: true
+  source:
+    commit: 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
+    repo: leanprover-community/mathlib
 category_theory.pi.basic:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Pi/Basic.lean
+  mathlib4_pr: 2230
+  ported: true
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 category_theory.preadditive.Mat:
   labels:
   - color: e899cd
@@ -2416,263 +7109,893 @@ category_theory.preadditive.Mat:
     commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
     repo: leanprover-community/mathlib
 category_theory.preadditive.additive_functor:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Preadditive/AdditiveFunctor.lean
+  mathlib4_pr: 2779
+  ported: true
+  source:
+    commit: ee89acdf96a0b45afe3eea493bceb2a80a0f2efa
+    repo: leanprover-community/mathlib
 category_theory.preadditive.basic:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Preadditive/Basic.lean
+  mathlib4_pr: 2735
+  ported: true
+  source:
+    commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
+    repo: leanprover-community/mathlib
 category_theory.preadditive.biproducts:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Preadditive/Biproducts.lean
+  mathlib4_pr: 2760
+  ported: true
+  source:
+    commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
+    repo: leanprover-community/mathlib
 category_theory.preadditive.eilenberg_moore:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Preadditive/EilenbergMoore.lean
+  mathlib4_pr: 3546
+  ported: true
+  source:
+    commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
+    repo: leanprover-community/mathlib
 category_theory.preadditive.endo_functor:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Preadditive/EndoFunctor.lean
+  mathlib4_pr: 4042
+  ported: true
+  source:
+    commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
+    repo: leanprover-community/mathlib
 category_theory.preadditive.functor_category:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Preadditive/FunctorCategory.lean
+  mathlib4_pr: 2746
+  ported: true
+  source:
+    commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
+    repo: leanprover-community/mathlib
 category_theory.preadditive.generator:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Preadditive/Generator.lean
+  mathlib4_pr: 3644
+  ported: true
+  source:
+    commit: 09f981f72d43749f1fa072deade828d9c1e185bb
+    repo: leanprover-community/mathlib
 category_theory.preadditive.hom_orthogonal:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Preadditive/HomOrthogonal.lean
+  mathlib4_pr: 3734
+  ported: true
+  source:
+    commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
+    repo: leanprover-community/mathlib
 category_theory.preadditive.injective:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Preadditive/Injective.lean
+  mathlib4_pr: 3859
+  ported: true
+  source:
+    commit: 3974a774a707e2e06046a14c0eaef4654584fada
+    repo: leanprover-community/mathlib
 category_theory.preadditive.injective_resolution:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Preadditive/InjectiveResolution.lean
+  mathlib4_pr: 3860
+  ported: true
+  source:
+    commit: 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
+    repo: leanprover-community/mathlib
 category_theory.preadditive.left_exact:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Preadditive/LeftExact.lean
+  mathlib4_pr: 2853
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.preadditive.of_biproducts:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Preadditive/OfBiproducts.lean
+  mathlib4_pr: 2939
+  ported: true
+  source:
+    commit: 061ea99a5610cfc72c286aa930d3c1f47f74f3d0
+    repo: leanprover-community/mathlib
 category_theory.preadditive.opposite:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Preadditive/Opposite.lean
+  mathlib4_pr: 3505
+  ported: true
+  source:
+    commit: f8d8465c3c392a93b9ed226956e26dee00975946
+    repo: leanprover-community/mathlib
 category_theory.preadditive.projective:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Preadditive/Projective.lean
+  mathlib4_pr: 3615
+  ported: true
+  source:
+    commit: 3974a774a707e2e06046a14c0eaef4654584fada
+    repo: leanprover-community/mathlib
 category_theory.preadditive.projective_resolution:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Preadditive/ProjectiveResolution.lean
+  mathlib4_pr: 3740
+  ported: true
+  source:
+    commit: 324a7502510e835cdbd3de1519b6c66b51fb2467
+    repo: leanprover-community/mathlib
 category_theory.preadditive.schur:
   ported: false
 category_theory.preadditive.single_obj:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Preadditive/SingleObj.lean
+  mathlib4_pr: 3030
+  ported: true
+  source:
+    commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
+    repo: leanprover-community/mathlib
 category_theory.preadditive.yoneda.basic:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Preadditive/Yoneda/Basic.lean
+  mathlib4_pr: 3603
+  ported: true
+  source:
+    commit: 09f981f72d43749f1fa072deade828d9c1e185bb
+    repo: leanprover-community/mathlib
 category_theory.preadditive.yoneda.injective:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Preadditive/Yoneda/Injective.lean
+  mathlib4_pr: 3891
+  ported: true
+  source:
+    commit: f8d8465c3c392a93b9ed226956e26dee00975946
+    repo: leanprover-community/mathlib
 category_theory.preadditive.yoneda.limits:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Preadditive/Yoneda/Limits.lean
+  mathlib4_pr: 4319
+  ported: true
+  source:
+    commit: 09f981f72d43749f1fa072deade828d9c1e185bb
+    repo: leanprover-community/mathlib
 category_theory.preadditive.yoneda.projective:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Preadditive/Yoneda/Projective.lean
+  mathlib4_pr: 3895
+  ported: true
+  source:
+    commit: f8d8465c3c392a93b9ed226956e26dee00975946
+    repo: leanprover-community/mathlib
 category_theory.products.associator:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Products/Associator.lean
+  mathlib4_pr: 2274
+  ported: true
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 category_theory.products.basic:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Products/Basic.lean
+  mathlib4_pr: 2211
+  ported: true
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 category_theory.products.bifunctor:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Products/Bifunctor.lean
+  mathlib4_pr: 2239
+  ported: true
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 category_theory.punit:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/PUnit.lean
+  mathlib4_pr: 2367
+  ported: true
+  source:
+    commit: 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
+    repo: leanprover-community/mathlib
 category_theory.quotient:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Quotient.lean
+  mathlib4_pr: 2339
+  ported: true
+  source:
+    commit: 740acc0e6f9adf4423f92a485d0456fc271482da
+    repo: leanprover-community/mathlib
 category_theory.shift.basic:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Shift/Basic.lean
+  mathlib4_pr: 3039
+  ported: true
+  source:
+    commit: 6876fa15e3158ff3e4a4e2af1fb6e1945c6e8803
+    repo: leanprover-community/mathlib
 category_theory.sigma.basic:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Sigma/Basic.lean
+  mathlib4_pr: 1147
+  ported: true
+  source:
+    commit: ba2245edf0c8bb155f1569fd9b9492a9b384cde6
+    repo: leanprover-community/mathlib
 category_theory.simple:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Simple.lean
+  mathlib4_pr: 3510
+  ported: true
+  source:
+    commit: 4ed0bcaef698011b0692b93a042a2282f490f6b6
+    repo: leanprover-community/mathlib
 category_theory.single_obj:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/SingleObj.lean
+  mathlib4_pr: 3021
+  ported: true
+  source:
+    commit: 56adee5b5eef9e734d82272918300fca4f3e7cef
+    repo: leanprover-community/mathlib
 category_theory.sites.adjunction:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Sites/Adjunction.lean
+  mathlib4_pr: 3663
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.sites.canonical:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Sites/Canonical.lean
+  mathlib4_pr: 3936
+  ported: true
+  source:
+    commit: 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
+    repo: leanprover-community/mathlib
 category_theory.sites.closed:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Sites/Closed.lean
+  mathlib4_pr: 3356
+  ported: true
+  source:
+    commit: 4cfc30e317caad46858393f1a7a33f609296cc30
+    repo: leanprover-community/mathlib
 category_theory.sites.compatible_plus:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Sites/CompatiblePlus.lean
+  mathlib4_pr: 3836
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.sites.compatible_sheafification:
   ported: false
 category_theory.sites.cover_lifting:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Sites/CoverLifting.lean
+  mathlib4_pr: 3898
+  ported: true
+  source:
+    commit: 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
+    repo: leanprover-community/mathlib
 category_theory.sites.cover_preserving:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Sites/CoverPreserving.lean
+  mathlib4_pr: 3884
+  ported: true
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 category_theory.sites.dense_subsite:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Sites/DenseSubsite.lean
+  mathlib4_pr: 3985
+  ported: true
+  source:
+    commit: 1d650c2e131f500f3c17f33b4d19d2ea15987f2c
+    repo: leanprover-community/mathlib
 category_theory.sites.grothendieck:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Sites/Grothendieck.lean
+  mathlib4_pr: 2795
+  ported: true
+  source:
+    commit: 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
+    repo: leanprover-community/mathlib
 category_theory.sites.induced_topology:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Sites/InducedTopology.lean
+  mathlib4_pr: 3995
+  ported: true
+  source:
+    commit: ba43124c37cfe0009bbfc57505f9503ae0e8c1af
+    repo: leanprover-community/mathlib
 category_theory.sites.left_exact:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Sites/LeftExact.lean
+  mathlib4_pr: 3706
+  ported: true
+  source:
+    commit: 59382264386afdbaf1727e617f5fdda511992eb9
+    repo: leanprover-community/mathlib
 category_theory.sites.limits:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Sites/Limits.lean
+  mathlib4_pr: 3463
+  ported: true
+  source:
+    commit: 95e83ced9542828815f53a1096a4d373c1b08a77
+    repo: leanprover-community/mathlib
 category_theory.sites.plus:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Sites/Plus.lean
+  mathlib4_pr: 3352
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.sites.pretopology:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Sites/Pretopology.lean
+  mathlib4_pr: 3093
+  ported: true
+  source:
+    commit: 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
+    repo: leanprover-community/mathlib
 category_theory.sites.pushforward:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Sites/Pushforward.lean
+  mathlib4_pr: 3899
+  ported: true
+  source:
+    commit: e2e38c005fc6f715502490da6cb0ec84df9ed228
+    repo: leanprover-community/mathlib
 category_theory.sites.sheaf:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Sites/Sheaf.lean
+  mathlib4_pr: 3244
+  ported: true
+  source:
+    commit: 2efd2423f8d25fa57cf7a179f5d8652ab4d0df44
+    repo: leanprover-community/mathlib
 category_theory.sites.sheaf_of_types:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Sites/SheafOfTypes.lean
+  mathlib4_pr: 3223
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.sites.sheafification:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Sites/Sheafification.lean
+  mathlib4_pr: 3387
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.sites.sieves:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Sites/Sieves.lean
+  mathlib4_pr: 2691
+  ported: true
+  source:
+    commit: 239d882c4fb58361ee8b3b39fb2091320edef10a
+    repo: leanprover-community/mathlib
 category_theory.sites.spaces:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Sites/Spaces.lean
+  mathlib4_pr: 3111
+  ported: true
+  source:
+    commit: b6fa3beb29f035598cf0434d919694c5e98091eb
+    repo: leanprover-community/mathlib
 category_theory.sites.subsheaf:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Sites/Subsheaf.lean
+  mathlib4_pr: 3997
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.sites.surjective:
   ported: false
 category_theory.sites.types:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Sites/Types.lean
+  mathlib4_pr: 4776
+  ported: true
+  source:
+    commit: 9f9015c645d85695581237cc761981036be8bd37
+    repo: leanprover-community/mathlib
 category_theory.sites.whiskering:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Sites/Whiskering.lean
+  mathlib4_pr: 3461
+  ported: true
+  source:
+    commit: 9f9015c645d85695581237cc761981036be8bd37
+    repo: leanprover-community/mathlib
 category_theory.skeletal:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Skeletal.lean
+  mathlib4_pr: 2432
+  ported: true
+  source:
+    commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
+    repo: leanprover-community/mathlib
 category_theory.structured_arrow:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/StructuredArrow.lean
+  mathlib4_pr: 2486
+  ported: true
+  source:
+    commit: 8a318021995877a44630c898d0b2bc376fceef3b
+    repo: leanprover-community/mathlib
 category_theory.subobject.basic:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Subobject/Basic.lean
+  mathlib4_pr: 3444
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.subobject.comma:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Subobject/Comma.lean
+  mathlib4_pr: 3502
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.subobject.factor_thru:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Subobject/FactorThru.lean
+  mathlib4_pr: 3445
+  ported: true
+  source:
+    commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
+    repo: leanprover-community/mathlib
 category_theory.subobject.lattice:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Subobject/Lattice.lean
+  mathlib4_pr: 3447
+  ported: true
+  source:
+    commit: 024a4231815538ac739f52d08dd20a55da0d6b23
+    repo: leanprover-community/mathlib
 category_theory.subobject.limits:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Subobject/Limits.lean
+  mathlib4_pr: 3450
+  ported: true
+  source:
+    commit: 956af7c76589f444f2e1313911bad16366ea476d
+    repo: leanprover-community/mathlib
 category_theory.subobject.mono_over:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Subobject/MonoOver.lean
+  mathlib4_pr: 3423
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.subobject.types:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Subobject/Types.lean
+  mathlib4_pr: 3503
+  ported: true
+  source:
+    commit: 610955826b3be3caaab5170fef04ecd5458521bf
+    repo: leanprover-community/mathlib
 category_theory.subobject.well_powered:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Subobject/WellPowered.lean
+  mathlib4_pr: 3446
+  ported: true
+  source:
+    commit: 29b834dfbba4ed1b7950628bbf5e69ab98c15b4c
+    repo: leanprover-community/mathlib
 category_theory.subterminal:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Subterminal.lean
+  mathlib4_pr: 3943
+  ported: true
+  source:
+    commit: bb103f356534a9a7d3596a672097e375290a4c3a
+    repo: leanprover-community/mathlib
 category_theory.sums.associator:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Sums/Associator.lean
+  mathlib4_pr: 2447
+  ported: true
+  source:
+    commit: 590f43db91071eb3134fef935ec9d7cd2a3bd4ce
+    repo: leanprover-community/mathlib
 category_theory.sums.basic:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Sums/Basic.lean
+  mathlib4_pr: 2246
+  ported: true
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 category_theory.thin:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Thin.lean
+  mathlib4_pr: 822
+  ported: true
+  source:
+    commit: afad8e438d03f9d89da2914aa06cb4964ba87a18
+    repo: leanprover-community/mathlib
 category_theory.triangulated.basic:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Triangulated/Basic.lean
+  mathlib4_pr: 3046
+  ported: true
+  source:
+    commit: 6876fa15e3158ff3e4a4e2af1fb6e1945c6e8803
+    repo: leanprover-community/mathlib
 category_theory.triangulated.pretriangulated:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Triangulated/Pretriangulated.lean
+  mathlib4_pr: 3070
+  ported: true
+  source:
+    commit: 6876fa15e3158ff3e4a4e2af1fb6e1945c6e8803
+    repo: leanprover-community/mathlib
 category_theory.triangulated.rotate:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Triangulated/Rotate.lean
+  mathlib4_pr: 3047
+  ported: true
+  source:
+    commit: 94d4e70e97c36c896cb70fb42821acfed040de60
+    repo: leanprover-community/mathlib
 category_theory.triangulated.triangulated:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Triangulated/Triangulated.lean
+  mathlib4_pr: 3072
+  ported: true
+  source:
+    commit: 19786714ebe478f40b503acb4705fb058ba47303
+    repo: leanprover-community/mathlib
 category_theory.types:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Types.lean
+  mathlib4_pr: 2294
+  ported: true
+  source:
+    commit: 48085f140e684306f9e7da907cd5932056d1aded
+    repo: leanprover-community/mathlib
 category_theory.whiskering:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Whiskering.lean
+  mathlib4_pr: 1071
+  ported: true
+  source:
+    commit: d012cd09a9b256d870751284dd6a29882b0be105
+    repo: leanprover-community/mathlib
 category_theory.with_terminal:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/WithTerminal.lean
+  mathlib4_pr: 2630
+  ported: true
+  source:
+    commit: 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
+    repo: leanprover-community/mathlib
 category_theory.yoneda:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Yoneda.lean
+  mathlib4_pr: 2299
+  ported: true
+  source:
+    commit: 369525b73f229ccd76a6ec0e0e0bf2be57599768
+    repo: leanprover-community/mathlib
 combinatorics.additive.behrend:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/Additive/Behrend.lean
+  mathlib4_pr: 4730
+  ported: true
+  source:
+    commit: 4fa54b337f7d52805480306db1b1439c741848c8
+    repo: leanprover-community/mathlib
 combinatorics.additive.e_transform:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/Additive/Etransform.lean
+  mathlib4_pr: 3229
+  ported: true
+  source:
+    commit: 207c92594599a06e7c134f8d00a030a83e6c7259
+    repo: leanprover-community/mathlib
 combinatorics.additive.energy:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/Additive/Energy.lean
+  mathlib4_pr: 1702
+  ported: true
+  source:
+    commit: 509de852e1de55e1efa8eacfa11df0823f26f226
+    repo: leanprover-community/mathlib
 combinatorics.additive.pluennecke_ruzsa:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/Additive/PluenneckeRuzsa.lean
+  mathlib4_pr: 2433
+  ported: true
+  source:
+    commit: 4aab2abced69a9e579b1e6dc2856ed3db48e2cbd
+    repo: leanprover-community/mathlib
 combinatorics.additive.ruzsa_covering:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/Additive/RuzsaCovering.lean
+  mathlib4_pr: 2065
+  ported: true
+  source:
+    commit: b363547b3113d350d053abdf2884e9850a56b205
+    repo: leanprover-community/mathlib
 combinatorics.additive.salem_spencer:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/Additive/SalemSpencer.lean
+  mathlib4_pr: 4128
+  ported: true
+  source:
+    commit: acf5258c81d0bc7cb254ed026c1352e685df306c
+    repo: leanprover-community/mathlib
 combinatorics.catalan:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/Catalan.lean
+  mathlib4_pr: 2588
+  ported: true
+  source:
+    commit: 26b40791e4a5772a4e53d0e28e4df092119dc7da
+    repo: leanprover-community/mathlib
 combinatorics.colex:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/Colex.lean
+  mathlib4_pr: 1926
+  ported: true
+  source:
+    commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+    repo: leanprover-community/mathlib
 combinatorics.composition:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/Composition.lean
+  mathlib4_pr: 2043
+  ported: true
+  source:
+    commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
+    repo: leanprover-community/mathlib
 combinatorics.configuration:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/Configuration.lean
+  mathlib4_pr: 4025
+  ported: true
+  source:
+    commit: d2d8742b0c21426362a9dacebc6005db895ca963
+    repo: leanprover-community/mathlib
 combinatorics.derangements.basic:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/Derangements/Basic.lean
+  mathlib4_pr: 2530
+  ported: true
+  source:
+    commit: 9407b03373c8cd201df99d6bc5514fc2db44054f
+    repo: leanprover-community/mathlib
 combinatorics.derangements.exponential:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/Derangements/Exponential.lean
+  mathlib4_pr: 4716
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 combinatorics.derangements.finite:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/Derangements/Finite.lean
+  mathlib4_pr: 3102
+  ported: true
+  source:
+    commit: c3019c79074b0619edb4b27553a91b2e82242395
+    repo: leanprover-community/mathlib
 combinatorics.double_counting:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/DoubleCounting.lean
+  mathlib4_pr: 1715
+  ported: true
+  source:
+    commit: 1126441d6bccf98c81214a0780c73d499f6721fe
+    repo: leanprover-community/mathlib
 combinatorics.hales_jewett:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/HalesJewett.lean
+  mathlib4_pr: 1704
+  ported: true
+  source:
+    commit: 1126441d6bccf98c81214a0780c73d499f6721fe
+    repo: leanprover-community/mathlib
 combinatorics.hall.basic:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/Hall/Basic.lean
+  mathlib4_pr: 3999
+  ported: true
+  source:
+    commit: 8195826f5c428fc283510bc67303dd4472d78498
+    repo: leanprover-community/mathlib
 combinatorics.hall.finite:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/Hall/Finite.lean
+  mathlib4_pr: 1763
+  ported: true
+  source:
+    commit: d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
+    repo: leanprover-community/mathlib
 combinatorics.hindman:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/Hindman.lean
+  mathlib4_pr: 2280
+  ported: true
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 combinatorics.partition:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/Partition.lean
+  mathlib4_pr: 2264
+  ported: true
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 combinatorics.pigeonhole:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/Pigeonhole.lean
+  mathlib4_pr: 1758
+  ported: true
+  source:
+    commit: d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
+    repo: leanprover-community/mathlib
 combinatorics.quiver.arborescence:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/Quiver/Arborescence.lean
+  mathlib4_pr: 997
+  ported: true
+  source:
+    commit: fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
+    repo: leanprover-community/mathlib
 combinatorics.quiver.basic:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/Quiver/Basic.lean
+  mathlib4_pr: 749
+  ported: true
+  source:
+    commit: 56adee5b5eef9e734d82272918300fca4f3e7cef
+    repo: leanprover-community/mathlib
 combinatorics.quiver.cast:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/Quiver/Cast.lean
+  mathlib4_pr: 990
+  ported: true
+  source:
+    commit: fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
+    repo: leanprover-community/mathlib
 combinatorics.quiver.connected_component:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/Quiver/ConnectedComponent.lean
+  mathlib4_pr: 836
+  ported: true
+  source:
+    commit: 18a5306c091183ac90884daa9373fa3b178e8607
+    repo: leanprover-community/mathlib
 combinatorics.quiver.path:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/Quiver/Path.lean
+  mathlib4_pr: 811
+  ported: true
+  source:
+    commit: 18a5306c091183ac90884daa9373fa3b178e8607
+    repo: leanprover-community/mathlib
 combinatorics.quiver.push:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/Quiver/Push.lean
+  mathlib4_pr: 868
+  ported: true
+  source:
+    commit: 2258b40dacd2942571c8ce136215350c702dc78f
+    repo: leanprover-community/mathlib
 combinatorics.quiver.single_obj:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/Quiver/SingleObj.lean
+  mathlib4_pr: 1686
+  ported: true
+  source:
+    commit: 509de852e1de55e1efa8eacfa11df0823f26f226
+    repo: leanprover-community/mathlib
 combinatorics.quiver.subquiver:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/Quiver/Subquiver.lean
+  mathlib4_pr: 828
+  ported: true
+  source:
+    commit: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
+    repo: leanprover-community/mathlib
 combinatorics.quiver.symmetric:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/Quiver/Symmetric.lean
+  mathlib4_pr: 971
+  ported: true
+  source:
+    commit: 706d88f2b8fdfeb0b22796433d7a6c1a010af9f2
+    repo: leanprover-community/mathlib
 combinatorics.set_family.compression.down:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/SetFamily/Compression/Down.lean
+  mathlib4_pr: 1604
+  ported: true
+  source:
+    commit: 9003f28797c0664a49e4179487267c494477d853
+    repo: leanprover-community/mathlib
 combinatorics.set_family.compression.uv:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/SetFamily/Compression/UV.lean
+  mathlib4_pr: 1600
+  ported: true
+  source:
+    commit: 6f8ab7de1c4b78a68ab8cf7dd83d549eb78a68a1
+    repo: leanprover-community/mathlib
 combinatorics.set_family.harris_kleitman:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/SetFamily/HarrisKleitman.lean
+  mathlib4_pr: 2060
+  ported: true
+  source:
+    commit: b363547b3113d350d053abdf2884e9850a56b205
+    repo: leanprover-community/mathlib
 combinatorics.set_family.intersecting:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/SetFamily/Intersecting.lean
+  mathlib4_pr: 2005
+  ported: true
+  source:
+    commit: d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
+    repo: leanprover-community/mathlib
 combinatorics.set_family.kleitman:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/SetFamily/Kleitman.lean
+  mathlib4_pr: 2071
+  ported: true
+  source:
+    commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+    repo: leanprover-community/mathlib
 combinatorics.set_family.lym:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/SetFamily/LYM.lean
+  mathlib4_pr: 1969
+  ported: true
+  source:
+    commit: 861a26926586cd46ff80264d121cdb6fa0e35cc1
+    repo: leanprover-community/mathlib
 combinatorics.set_family.shadow:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/SetFamily/Shadow.lean
+  mathlib4_pr: 1938
+  ported: true
+  source:
+    commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+    repo: leanprover-community/mathlib
 combinatorics.simple_graph.acyclic:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Acyclic.lean
+  mathlib4_pr: 2559
+  ported: true
+  source:
+    commit: b07688016d62f81d14508ff339ea3415558d6353
+    repo: leanprover-community/mathlib
 combinatorics.simple_graph.adj_matrix:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/SimpleGraph/AdjMatrix.lean
+  mathlib4_pr: 3287
+  ported: true
+  source:
+    commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
+    repo: leanprover-community/mathlib
 combinatorics.simple_graph.basic:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Basic.lean
+  mathlib4_pr: 1883
+  ported: true
+  source:
+    commit: c6ef6387ede9983aee397d442974e61f89dfd87b
+    repo: leanprover-community/mathlib
 combinatorics.simple_graph.clique:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Clique.lean
+  mathlib4_pr: 2489
+  ported: true
+  source:
+    commit: cd7f0626a0b04be1dda223a26123313514a55fb4
+    repo: leanprover-community/mathlib
 combinatorics.simple_graph.coloring:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Coloring.lean
+  mathlib4_pr: 2526
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 combinatorics.simple_graph.connectivity:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Connectivity.lean
+  mathlib4_pr: 2514
+  ported: true
+  source:
+    commit: b99e2d58a5e6861833fa8de11e51a81144258db4
+    repo: leanprover-community/mathlib
 combinatorics.simple_graph.degree_sum:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/SimpleGraph/DegreeSum.lean
+  mathlib4_pr: 2895
+  ported: true
+  source:
+    commit: 90659cbe25e59ec302e2fb92b00e9732160cc620
+    repo: leanprover-community/mathlib
 combinatorics.simple_graph.density:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Density.lean
+  mathlib4_pr: 2492
+  ported: true
+  source:
+    commit: a4ec43f53b0bd44c697bcc3f5a62edd56f269ef1
+    repo: leanprover-community/mathlib
 combinatorics.simple_graph.ends.defs:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Ends/Defs.lean
+  mathlib4_pr: 4002
+  ported: true
+  source:
+    commit: b99e2d58a5e6861833fa8de11e51a81144258db4
+    repo: leanprover-community/mathlib
 combinatorics.simple_graph.ends.properties:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Ends/Properties.lean
+  mathlib4_pr: 4034
+  ported: true
+  source:
+    commit: db53863fb135228820ee0b08e8dce9349a3d911b
+    repo: leanprover-community/mathlib
 combinatorics.simple_graph.finsubgraph:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Finsubgraph.lean
+  mathlib4_pr: 4010
+  ported: true
+  source:
+    commit: c6ef6387ede9983aee397d442974e61f89dfd87b
+    repo: leanprover-community/mathlib
 combinatorics.simple_graph.hasse:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Hasse.lean
+  mathlib4_pr: 2582
+  ported: true
+  source:
+    commit: 8a38a697305292b37a61650e2c3bd3502d98c805
+    repo: leanprover-community/mathlib
 combinatorics.simple_graph.inc_matrix:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/SimpleGraph/IncMatrix.lean
+  mathlib4_pr: 3274
+  ported: true
+  source:
+    commit: bb168510ef455e9280a152e7f31673cabd3d7496
+    repo: leanprover-community/mathlib
 combinatorics.simple_graph.matching:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Matching.lean
+  mathlib4_pr: 3071
+  ported: true
+  source:
+    commit: 138448ae98f529ef34eeb61114191975ee2ca508
+    repo: leanprover-community/mathlib
 combinatorics.simple_graph.metric:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Metric.lean
+  mathlib4_pr: 2572
+  ported: true
+  source:
+    commit: 352ecfe114946c903338006dd3287cb5a9955ff2
+    repo: leanprover-community/mathlib
 combinatorics.simple_graph.partition:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Partition.lean
+  mathlib4_pr: 2536
+  ported: true
+  source:
+    commit: 2303b3e299f1c75b07bceaaac130ce23044d1386
+    repo: leanprover-community/mathlib
 combinatorics.simple_graph.prod:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Prod.lean
+  mathlib4_pr: 2565
+  ported: true
+  source:
+    commit: 2985fa3c31a27274aed06c433510bc14b73d6488
+    repo: leanprover-community/mathlib
 combinatorics.simple_graph.regularity.bound:
   labels:
   - color: cc317c
@@ -2688,85 +8011,270 @@ combinatorics.simple_graph.regularity.bound:
 combinatorics.simple_graph.regularity.chunk:
   ported: false
 combinatorics.simple_graph.regularity.energy:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Regularity/Energy.lean
+  mathlib4_pr: 2575
+  ported: true
+  source:
+    commit: bf7ef0e83e5b7e6c1169e97f055e58a2e4e9d52d
+    repo: leanprover-community/mathlib
 combinatorics.simple_graph.regularity.equitabilise:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Regularity/Equitabilise.lean
+  mathlib4_pr: 2087
+  ported: true
+  source:
+    commit: bf7ef0e83e5b7e6c1169e97f055e58a2e4e9d52d
+    repo: leanprover-community/mathlib
 combinatorics.simple_graph.regularity.increment:
   ported: false
 combinatorics.simple_graph.regularity.lemma:
   ported: false
 combinatorics.simple_graph.regularity.uniform:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean
+  mathlib4_pr: 2547
+  ported: true
+  source:
+    commit: bf7ef0e83e5b7e6c1169e97f055e58a2e4e9d52d
+    repo: leanprover-community/mathlib
 combinatorics.simple_graph.strongly_regular:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/SimpleGraph/StronglyRegular.lean
+  mathlib4_pr: 2476
+  ported: true
+  source:
+    commit: 2b35fc7bea4640cb75e477e83f32fbd538920822
+    repo: leanprover-community/mathlib
 combinatorics.simple_graph.subgraph:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Subgraph.lean
+  mathlib4_pr: 2495
+  ported: true
+  source:
+    commit: c6ef6387ede9983aee397d442974e61f89dfd87b
+    repo: leanprover-community/mathlib
 combinatorics.simple_graph.trails:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Trails.lean
+  mathlib4_pr: 2574
+  ported: true
+  source:
+    commit: edaaaa4a5774e6623e0ddd919b2f2db49c65add4
+    repo: leanprover-community/mathlib
 combinatorics.simple_graph.triangle.basic:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Triangle/Basic.lean
+  mathlib4_pr: 2494
+  ported: true
+  source:
+    commit: cd7f0626a0b04be1dda223a26123313514a55fb4
+    repo: leanprover-community/mathlib
 combinatorics.young.semistandard_tableau:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/Young/SemistandardTableau.lean
+  mathlib4_pr: 2067
+  ported: true
+  source:
+    commit: b363547b3113d350d053abdf2884e9850a56b205
+    repo: leanprover-community/mathlib
 combinatorics.young.young_diagram:
-  ported: false
+  mathlib4_file: Mathlib/Combinatorics/Young/YoungDiagram.lean
+  mathlib4_pr: 1994
+  ported: true
+  source:
+    commit: 59694bd07f0a39c5beccba34bd9f413a160782bf
+    repo: leanprover-community/mathlib
 computability.DFA:
-  ported: false
+  mathlib4_file: Mathlib/Computability/DFA.lean
+  mathlib4_pr: 2317
+  ported: true
+  source:
+    commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
+    repo: leanprover-community/mathlib
 computability.NFA:
-  ported: false
+  mathlib4_file: Mathlib/Computability/NFA.lean
+  mathlib4_pr: 2338
+  ported: true
+  source:
+    commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
+    repo: leanprover-community/mathlib
 computability.ackermann:
-  ported: false
+  mathlib4_file: Mathlib/Computability/Ackermann.lean
+  mathlib4_pr: 2922
+  ported: true
+  source:
+    commit: 9b2660e1b25419042c8da10bf411aa3c67f14383
+    repo: leanprover-community/mathlib
 computability.encoding:
-  ported: false
+  mathlib4_file: Mathlib/Computability/Encoding.lean
+  mathlib4_pr: 2799
+  ported: true
+  source:
+    commit: b6395b3a5acd655b16385fa0cdbf1961d6c34b3e
+    repo: leanprover-community/mathlib
 computability.epsilon_NFA:
-  ported: false
+  mathlib4_file: Mathlib/Computability/EpsilonNFA.lean
+  mathlib4_pr: 2386
+  ported: true
+  source:
+    commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
+    repo: leanprover-community/mathlib
 computability.halting:
-  ported: false
+  mathlib4_file: Mathlib/Computability/Halting.lean
+  mathlib4_pr: 3851
+  ported: true
+  source:
+    commit: a50170a88a47570ed186b809ca754110590f9476
+    repo: leanprover-community/mathlib
 computability.language:
-  ported: false
+  mathlib4_file: Mathlib/Computability/Language.lean
+  mathlib4_pr: 1453
+  ported: true
+  source:
+    commit: a239cd3e7ac2c7cde36c913808f9d40c411344f6
+    repo: leanprover-community/mathlib
 computability.partrec:
-  ported: false
+  mathlib4_file: Mathlib/Computability/Partrec.lean
+  mathlib4_pr: 3830
+  ported: true
+  source:
+    commit: 9ee02c6c2208fd7795005aa394107c0374906cca
+    repo: leanprover-community/mathlib
 computability.partrec_code:
-  ported: false
+  mathlib4_file: Mathlib/Computability/PartrecCode.lean
+  mathlib4_pr: 3833
+  ported: true
+  source:
+    commit: 6155d4351090a6fad236e3d2e4e0e4e7342668e8
+    repo: leanprover-community/mathlib
 computability.primrec:
-  ported: false
+  mathlib4_file: Mathlib/Computability/Primrec.lean
+  mathlib4_pr: 2360
+  ported: true
+  source:
+    commit: 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
+    repo: leanprover-community/mathlib
 computability.reduce:
-  ported: false
+  mathlib4_file: Mathlib/Computability/Reduce.lean
+  mathlib4_pr: 3862
+  ported: true
+  source:
+    commit: d13b3a4a392ea7273dfa4727dbd1892e26cfd518
+    repo: leanprover-community/mathlib
 computability.regular_expressions:
-  ported: false
+  mathlib4_file: Mathlib/Computability/RegularExpressions.lean
+  mathlib4_pr: 2306
+  ported: true
+  source:
+    commit: 369525b73f229ccd76a6ec0e0e0bf2be57599768
+    repo: leanprover-community/mathlib
 computability.tm_computable:
-  ported: false
+  mathlib4_file: Mathlib/Computability/TMComputable.lean
+  mathlib4_pr: 2800
+  ported: true
+  source:
+    commit: 6f9cb03e8a39ea345796a13c6639cb330e50869b
+    repo: leanprover-community/mathlib
 computability.tm_to_partrec:
-  ported: false
+  mathlib4_file: Mathlib/Computability/TMToPartrec.lean
+  mathlib4_pr: 3864
+  ported: true
+  source:
+    commit: 6155d4351090a6fad236e3d2e4e0e4e7342668e8
+    repo: leanprover-community/mathlib
 computability.turing_machine:
-  ported: false
+  mathlib4_file: Mathlib/Computability/TuringMachine.lean
+  mathlib4_pr: 2125
+  ported: true
+  source:
+    commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+    repo: leanprover-community/mathlib
 control.applicative:
-  ported: false
+  mathlib4_file: Mathlib/Control/Applicative.lean
+  mathlib4_pr: 798
+  ported: true
+  source:
+    commit: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
+    repo: leanprover-community/mathlib
 control.basic:
-  ported: false
+  mathlib4_file: Mathlib/Control/Basic.lean
+  mathlib4_pr: 588
+  ported: true
+  source:
+    commit: 08aeb33b5b693fb1392a7568ae2c0b253516535e
+    repo: leanprover-community/mathlib
 control.bifunctor:
-  ported: false
+  mathlib4_file: Mathlib/Control/Bifunctor.lean
+  mathlib4_pr: 2439
+  ported: true
+  source:
+    commit: dc1525fb3ef6eb4348fb1749c302d8abc303d34a
+    repo: leanprover-community/mathlib
 control.bitraversable.basic:
-  ported: false
+  mathlib4_file: Mathlib/Control/Bitraversable/Basic.lean
+  mathlib4_pr: 2804
+  ported: true
+  source:
+    commit: 6f1d45dcccf674593073ee4e54da10ba35aedbc0
+    repo: leanprover-community/mathlib
 control.bitraversable.instances:
   ported: false
 control.bitraversable.lemmas:
-  ported: false
+  mathlib4_file: Mathlib/Control/Bitraversable/Lemmas.lean
+  mathlib4_pr: 3460
+  ported: true
+  source:
+    commit: 58581d0fe523063f5651df0619be2bf65012a94a
+    repo: leanprover-community/mathlib
 control.equiv_functor:
-  ported: false
+  mathlib4_file: Mathlib/Control/EquivFunctor.lean
+  mathlib4_pr: 649
+  ported: true
+  source:
+    commit: d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
+    repo: leanprover-community/mathlib
 control.equiv_functor.instances:
-  ported: false
+  mathlib4_file: Mathlib/Control/EquivFunctor/Instances.lean
+  mathlib4_pr: 1613
+  ported: true
+  source:
+    commit: 9003f28797c0664a49e4179487267c494477d853
+    repo: leanprover-community/mathlib
 control.fix:
-  ported: false
+  mathlib4_file: Mathlib/Control/Fix.lean
+  mathlib4_pr: 1194
+  ported: true
+  source:
+    commit: 207cfac9fcd06138865b5d04f7091e46d9320432
+    repo: leanprover-community/mathlib
 control.fold:
-  ported: false
+  mathlib4_file: Mathlib/Control/Fold.lean
+  mathlib4_pr: 2341
+  ported: true
+  source:
+    commit: 740acc0e6f9adf4423f92a485d0456fc271482da
+    repo: leanprover-community/mathlib
 control.functor:
-  ported: false
+  mathlib4_file: Mathlib/Control/Functor.lean
+  mathlib4_pr: 612
+  ported: true
+  source:
+    commit: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
+    repo: leanprover-community/mathlib
 control.functor.multivariate:
-  ported: false
+  mathlib4_file: Mathlib/Control/Functor/Multivariate.lean
+  mathlib4_pr: 1638
+  ported: true
+  source:
+    commit: 008205aa645b3f194c1da47025c5f110c8406eab
+    repo: leanprover-community/mathlib
 control.lawful_fix:
-  ported: false
+  mathlib4_file: Mathlib/Control/LawfulFix.lean
+  mathlib4_pr: 1739
+  ported: true
+  source:
+    commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
+    repo: leanprover-community/mathlib
 control.monad.basic:
-  ported: false
+  mathlib4_file: Mathlib/Control/Monad/Basic.lean
+  mathlib4_pr: 752
+  ported: true
+  source:
+    commit: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
+    repo: leanprover-community/mathlib
 control.monad.cont:
   ported: false
 control.monad.writer:
@@ -2778,48 +8286,133 @@ control.random:
     message: ad hoc port exists
   ported: false
 control.traversable.basic:
-  ported: false
+  mathlib4_file: Mathlib/Control/Traversable/Basic.lean
+  mathlib4_pr: 788
+  ported: true
+  source:
+    commit: 1fc36cc9c8264e6e81253f88be7fb2cb6c92d76a
+    repo: leanprover-community/mathlib
 control.traversable.derive:
   ported: false
 control.traversable.equiv:
-  ported: false
+  mathlib4_file: Mathlib/Control/Traversable/Equiv.lean
+  mathlib4_pr: 1136
+  ported: true
+  source:
+    commit: 706d88f2b8fdfeb0b22796433d7a6c1a010af9f2
+    repo: leanprover-community/mathlib
 control.traversable.instances:
-  ported: false
+  mathlib4_file: Mathlib/Control/Traversable/Instances.lean
+  mathlib4_pr: 1393
+  ported: true
+  source:
+    commit: 18a5306c091183ac90884daa9373fa3b178e8607
+    repo: leanprover-community/mathlib
 control.traversable.lemmas:
-  ported: false
+  mathlib4_file: Mathlib/Control/Traversable/Lemmas.lean
+  mathlib4_pr: 948
+  ported: true
+  source:
+    commit: 3342d1b2178381196f818146ff79bc0e7ccd9e2d
+    repo: leanprover-community/mathlib
 control.ulift:
-  ported: false
+  mathlib4_file: Mathlib/Control/ULift.lean
+  mathlib4_pr: 638
+  ported: true
+  source:
+    commit: 99e8971dc62f1f7ecf693d75e75fbbabd55849de
+    repo: leanprover-community/mathlib
 control.uliftable:
   ported: false
 data.W.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/W/Basic.lean
+  mathlib4_pr: 1743
+  ported: true
+  source:
+    commit: 2445c98ae4b87eabebdde552593519b9b6dc350c
+    repo: leanprover-community/mathlib
 data.W.cardinal:
-  ported: false
+  mathlib4_file: Mathlib/Data/W/Cardinal.lean
+  mathlib4_pr: 2465
+  ported: true
+  source:
+    commit: 6eeb941cf39066417a09b1bbc6e74761cadfcb1a
+    repo: leanprover-community/mathlib
 data.W.constructions:
-  ported: false
+  mathlib4_file: Mathlib/Data/W/Constructions.lean
+  mathlib4_pr: 1961
+  ported: true
+  source:
+    commit: 861a26926586cd46ff80264d121cdb6fa0e35cc1
+    repo: leanprover-community/mathlib
 data.analysis.filter:
-  ported: false
+  mathlib4_file: Mathlib/Data/Analysis/Filter.lean
+  mathlib4_pr: 1918
+  ported: true
+  source:
+    commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+    repo: leanprover-community/mathlib
 data.analysis.topology:
-  ported: false
+  mathlib4_file: Mathlib/Data/Analysis/Topology.lean
+  mathlib4_pr: 2399
+  ported: true
+  source:
+    commit: 55d771df074d0dd020139ee1cd4b95521422df9f
+    repo: leanprover-community/mathlib
 data.array.lemmas:
   comment:
     message: not needed
     should_port: false
   ported: false
 data.bitvec.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/Bitvec/Basic.lean
+  mathlib4_pr: 2179
+  ported: true
+  source:
+    commit: 008af8bb14b3ebef7e04ec3b0d63b947dee4d26a
+    repo: leanprover-community/mathlib
 data.bitvec.core:
-  ported: false
+  mathlib4_file: Mathlib/Data/Bitvec/Core.lean
+  mathlib4_pr: 1731
+  ported: true
+  source:
+    commit: 1126441d6bccf98c81214a0780c73d499f6721fe
+    repo: leanprover-community/mathlib
 data.bool.all_any:
-  ported: false
+  mathlib4_file: Mathlib/Data/Bool/AllAny.lean
+  mathlib4_pr: 1357
+  ported: true
+  source:
+    commit: 5a3e819569b0f12cbec59d740a2613018e7b8eec
+    repo: leanprover-community/mathlib
 data.bool.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/Bool/Basic.lean
+  mathlib4_pr: 534
+  ported: true
+  source:
+    commit: c4658a649d216f57e99621708b09dcb3dcccbd23
+    repo: leanprover-community/mathlib
 data.bool.count:
-  ported: false
+  mathlib4_file: Mathlib/Data/Bool/Count.lean
+  mathlib4_pr: 1761
+  ported: true
+  source:
+    commit: 8631e2d5ea77f6c13054d9151d82b83069680cb1
+    repo: leanprover-community/mathlib
 data.bool.set:
-  ported: false
+  mathlib4_file: Mathlib/Data/Bool/Set.lean
+  mathlib4_pr: 960
+  ported: true
+  source:
+    commit: ed60ee25ed00d7a62a0d1e5808092e1324cee451
+    repo: leanprover-community/mathlib
 data.bracket:
-  ported: false
+  mathlib4_file: Mathlib/Data/Bracket.lean
+  mathlib4_pr: 480
+  ported: true
+  source:
+    commit: c4658a649d216f57e99621708b09dcb3dcccbd23
+    repo: leanprover-community/mathlib
 data.buffer.basic:
   comment:
     message: not needed
@@ -2829,575 +8422,1960 @@ data.buffer.parser.basic:
 data.buffer.parser.numeral:
   ported: false
 data.bundle:
-  ported: false
+  mathlib4_file: Mathlib/Data/Bundle.lean
+  mathlib4_pr: 1288
+  ported: true
+  source:
+    commit: 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
+    repo: leanprover-community/mathlib
 data.char:
-  ported: false
+  mathlib4_file: Mathlib/Data/Char.lean
+  mathlib4_pr: null
+  ported: true
+  source:
+    commit: c4658a649d216f57e99621708b09dcb3dcccbd23
+    repo: leanprover-community/mathlib
 data.complex.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/Complex/Basic.lean
+  mathlib4_pr: 2718
+  ported: true
+  source:
+    commit: caa58cbf5bfb7f81ccbaca4e8b8ac4bc2b39cc1c
+    repo: leanprover-community/mathlib
 data.complex.cardinality:
-  ported: false
+  mathlib4_file: Mathlib/Data/Complex/Cardinality.lean
+  mathlib4_pr: 3506
+  ported: true
+  source:
+    commit: 1c4e18434eeb5546b212e830b2b39de6a83c473c
+    repo: leanprover-community/mathlib
 data.complex.determinant:
-  ported: false
+  mathlib4_file: Mathlib/Data/Complex/Determinant.lean
+  mathlib4_pr: 3765
+  ported: true
+  source:
+    commit: 65ec59902eb17e4ab7da8d7e3d0bd9774d1b8b99
+    repo: leanprover-community/mathlib
 data.complex.exponential:
-  ported: false
+  mathlib4_file: Mathlib/Data/Complex/Exponential.lean
+  mathlib4_pr: 2785
+  ported: true
+  source:
+    commit: a8b2226cfb0a79f5986492053fc49b1a0c6aeffb
+    repo: leanprover-community/mathlib
 data.complex.exponential_bounds:
-  ported: false
+  mathlib4_file: Mathlib/Data/Complex/ExponentialBounds.lean
+  mathlib4_pr: 4682
+  ported: true
+  source:
+    commit: 402f8982dddc1864bd703da2d6e2ee304a866973
+    repo: leanprover-community/mathlib
 data.complex.module:
-  ported: false
+  mathlib4_file: Mathlib/Data/Complex/Module.lean
+  mathlib4_pr: 3737
+  ported: true
+  source:
+    commit: c7bce2818663f456335892ddbdd1809f111a5b72
+    repo: leanprover-community/mathlib
 data.complex.orientation:
-  ported: false
+  mathlib4_file: Mathlib/Data/Complex/Orientation.lean
+  mathlib4_pr: 3849
+  ported: true
+  source:
+    commit: cd8fafa2fac98e1a67097e8a91ad9901cfde48af
+    repo: leanprover-community/mathlib
 data.countable.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/Countable/Basic.lean
+  mathlib4_pr: 1787
+  ported: true
+  source:
+    commit: 1f0096e6caa61e9c849ec2adbd227e960e9dff58
+    repo: leanprover-community/mathlib
 data.countable.defs:
-  ported: false
+  mathlib4_file: Mathlib/Data/Countable/Defs.lean
+  mathlib4_pr: 736
+  ported: true
+  source:
+    commit: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
+    repo: leanprover-community/mathlib
 data.countable.small:
-  ported: false
+  mathlib4_file: Mathlib/Data/Countable/Small.lean
+  mathlib4_pr: 1128
+  ported: true
+  source:
+    commit: bbeb185db4ccee8ed07dc48449414ebfa39cb821
+    repo: leanprover-community/mathlib
 data.dfinsupp.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/Dfinsupp/Basic.lean
+  mathlib4_pr: 1829
+  ported: true
+  source:
+    commit: 6623e6af705e97002a9054c1c05a980180276fc1
+    repo: leanprover-community/mathlib
 data.dfinsupp.interval:
-  ported: false
+  mathlib4_file: Mathlib/Data/Dfinsupp/Interval.lean
+  mathlib4_pr: 2162
+  ported: true
+  source:
+    commit: 98e83c3d541c77cdb7da20d79611a780ff8e7d90
+    repo: leanprover-community/mathlib
 data.dfinsupp.lex:
-  ported: false
+  mathlib4_file: Mathlib/Data/Dfinsupp/Lex.lean
+  mathlib4_pr: 2199
+  ported: true
+  source:
+    commit: dde670c9a3f503647fd5bfdf1037bad526d3397a
+    repo: leanprover-community/mathlib
 data.dfinsupp.multiset:
-  ported: false
+  mathlib4_file: Mathlib/Data/Dfinsupp/Multiset.lean
+  mathlib4_pr: 2345
+  ported: true
+  source:
+    commit: 740acc0e6f9adf4423f92a485d0456fc271482da
+    repo: leanprover-community/mathlib
 data.dfinsupp.ne_locus:
-  ported: false
+  mathlib4_file: Mathlib/Data/Dfinsupp/NeLocus.lean
+  mathlib4_pr: 1937
+  ported: true
+  source:
+    commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+    repo: leanprover-community/mathlib
 data.dfinsupp.order:
-  ported: false
+  mathlib4_file: Mathlib/Data/Dfinsupp/Order.lean
+  mathlib4_pr: 1942
+  ported: true
+  source:
+    commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+    repo: leanprover-community/mathlib
 data.dfinsupp.well_founded:
-  ported: false
+  mathlib4_file: Mathlib/Data/Dfinsupp/WellFounded.lean
+  mathlib4_pr: 2944
+  ported: true
+  source:
+    commit: e9b8651eb1ad354f4de6be35a38ef31efcd2cfaa
+    repo: leanprover-community/mathlib
 data.dlist.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/DList/Basic.lean
+  mathlib4_pr: 616
+  ported: true
+  source:
+    commit: d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
+    repo: leanprover-community/mathlib
 data.dlist.instances:
-  ported: false
+  mathlib4_file: Mathlib/Data/DList/Instances.lean
+  mathlib4_pr: 1932
+  ported: true
+  source:
+    commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+    repo: leanprover-community/mathlib
 data.enat.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/ENat/Basic.lean
+  mathlib4_pr: 1531
+  ported: true
+  source:
+    commit: ceb887ddf3344dab425292e497fa2af91498437c
+    repo: leanprover-community/mathlib
 data.enat.lattice:
-  ported: false
+  mathlib4_file: Mathlib/Data/ENat/Lattice.lean
+  mathlib4_pr: 1890
+  ported: true
+  source:
+    commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+    repo: leanprover-community/mathlib
 data.erased:
-  ported: false
+  mathlib4_file: Mathlib/Data/Erased.lean
+  mathlib4_pr: 937
+  ported: true
+  source:
+    commit: 10b4e499f43088dd3bb7b5796184ad5216648ab1
+    repo: leanprover-community/mathlib
 data.fin.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/Fin/Basic.lean
+  mathlib4_pr: 84
+  ported: true
+  source:
+    commit: 008af8bb14b3ebef7e04ec3b0d63b947dee4d26a
+    repo: leanprover-community/mathlib
 data.fin.fin2:
-  ported: false
+  mathlib4_file: Mathlib/Data/Fin/Fin2.lean
+  mathlib4_pr: 478
+  ported: true
+  source:
+    commit: c4658a649d216f57e99621708b09dcb3dcccbd23
+    repo: leanprover-community/mathlib
 data.fin.interval:
-  ported: false
+  mathlib4_file: Mathlib/Data/Fin/Interval.lean
+  mathlib4_pr: 1846
+  ported: true
+  source:
+    commit: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
+    repo: leanprover-community/mathlib
 data.fin.succ_pred:
-  ported: false
+  mathlib4_file: Mathlib/Data/Fin/SuccPred.lean
+  mathlib4_pr: 1511
+  ported: true
+  source:
+    commit: 7c523cb78f4153682c2929e3006c863bfef463d0
+    repo: leanprover-community/mathlib
 data.fin.tuple.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/Fin/Tuple/Basic.lean
+  mathlib4_pr: 1516
+  ported: true
+  source:
+    commit: ef997baa41b5c428be3fb50089a7139bf4ee886b
+    repo: leanprover-community/mathlib
 data.fin.tuple.bubble_sort_induction:
-  ported: false
+  mathlib4_file: Mathlib/Data/Fin/Tuple/BubbleSortInduction.lean
+  mathlib4_pr: 2107
+  ported: true
+  source:
+    commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+    repo: leanprover-community/mathlib
 data.fin.tuple.monotone:
-  ported: false
+  mathlib4_file: Mathlib/Data/Fin/Tuple/Monotone.lean
+  mathlib4_pr: 1827
+  ported: true
+  source:
+    commit: e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
+    repo: leanprover-community/mathlib
 data.fin.tuple.nat_antidiagonal:
-  ported: false
+  mathlib4_file: Mathlib/Data/Fin/Tuple/NatAntidiagonal.lean
+  mathlib4_pr: 2170
+  ported: true
+  source:
+    commit: 98e83c3d541c77cdb7da20d79611a780ff8e7d90
+    repo: leanprover-community/mathlib
 data.fin.tuple.reflection:
-  ported: false
+  mathlib4_file: Mathlib/Data/Fin/Tuple/Reflection.lean
+  mathlib4_pr: 3237
+  ported: true
+  source:
+    commit: d95bef0d215ea58c0fd7bbc4b151bf3fe952c095
+    repo: leanprover-community/mathlib
 data.fin.tuple.sort:
-  ported: false
+  mathlib4_file: Mathlib/Data/Fin/Tuple/Sort.lean
+  mathlib4_pr: 1811
+  ported: true
+  source:
+    commit: 8631e2d5ea77f6c13054d9151d82b83069680cb1
+    repo: leanprover-community/mathlib
 data.fin.vec_notation:
-  ported: false
+  mathlib4_file: Mathlib/Data/Fin/VecNotation.lean
+  mathlib4_pr: 1741
+  ported: true
+  source:
+    commit: 2445c98ae4b87eabebdde552593519b9b6dc350c
+    repo: leanprover-community/mathlib
 data.fin_enum:
-  ported: false
+  mathlib4_file: Mathlib/Data/FinEnum.lean
+  mathlib4_pr: 1607
+  ported: true
+  source:
+    commit: 9003f28797c0664a49e4179487267c494477d853
+    repo: leanprover-community/mathlib
 data.finite.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finite/Basic.lean
+  mathlib4_pr: 1722
+  ported: true
+  source:
+    commit: 1126441d6bccf98c81214a0780c73d499f6721fe
+    repo: leanprover-community/mathlib
 data.finite.card:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finite/Card.lean
+  mathlib4_pr: 2183
+  ported: true
+  source:
+    commit: dde670c9a3f503647fd5bfdf1037bad526d3397a
+    repo: leanprover-community/mathlib
 data.finite.defs:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finite/Defs.lean
+  mathlib4_pr: 698
+  ported: true
+  source:
+    commit: a148d797a1094ab554ad4183a4ad6f130358ef64
+    repo: leanprover-community/mathlib
 data.finite.set:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finite/Set.lean
+  mathlib4_pr: 1685
+  ported: true
+  source:
+    commit: 509de852e1de55e1efa8eacfa11df0823f26f226
+    repo: leanprover-community/mathlib
 data.finmap:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finmap.lean
+  mathlib4_pr: 1591
+  ported: true
+  source:
+    commit: cea83e192eae2d368ab2b500a0975667da42c920
+    repo: leanprover-community/mathlib
 data.finset.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finset/Basic.lean
+  mathlib4_pr: 429
+  ported: true
+  source:
+    commit: 9ac7c0c8c4d7a535ec3e5b34b8859aab9233b2f4
+    repo: leanprover-community/mathlib
 data.finset.card:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finset/Card.lean
+  mathlib4_pr: 1589
+  ported: true
+  source:
+    commit: 9003f28797c0664a49e4179487267c494477d853
+    repo: leanprover-community/mathlib
 data.finset.fin:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finset/Fin.lean
+  mathlib4_pr: 1597
+  ported: true
+  source:
+    commit: 9003f28797c0664a49e4179487267c494477d853
+    repo: leanprover-community/mathlib
 data.finset.finsupp:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finset/Finsupp.lean
+  mathlib4_pr: 1990
+  ported: true
+  source:
+    commit: 59694bd07f0a39c5beccba34bd9f413a160782bf
+    repo: leanprover-community/mathlib
 data.finset.fold:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finset/Fold.lean
+  mathlib4_pr: 1588
+  ported: true
+  source:
+    commit: 9003f28797c0664a49e4179487267c494477d853
+    repo: leanprover-community/mathlib
 data.finset.functor:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finset/Functor.lean
+  mathlib4_pr: 1974
+  ported: true
+  source:
+    commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
+    repo: leanprover-community/mathlib
 data.finset.image:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finset/Image.lean
+  mathlib4_pr: 1586
+  ported: true
+  source:
+    commit: b685f506164f8d17a6404048bc4d696739c5d976
+    repo: leanprover-community/mathlib
 data.finset.interval:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finset/Interval.lean
+  mathlib4_pr: 2169
+  ported: true
+  source:
+    commit: 98e83c3d541c77cdb7da20d79611a780ff8e7d90
+    repo: leanprover-community/mathlib
 data.finset.lattice:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finset/Lattice.lean
+  mathlib4_pr: 1606
+  ported: true
+  source:
+    commit: 2d44d6823a96f9c79b7d1ab185918377be663424
+    repo: leanprover-community/mathlib
 data.finset.locally_finite:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finset/LocallyFinite.lean
+  mathlib4_pr: 1837
+  ported: true
+  source:
+    commit: 52fa514ec337dd970d71d8de8d0fd68b455a1e54
+    repo: leanprover-community/mathlib
 data.finset.mul_antidiagonal:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finset/MulAntidiagonal.lean
+  mathlib4_pr: 2158
+  ported: true
+  source:
+    commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+    repo: leanprover-community/mathlib
 data.finset.n_ary:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finset/NAry.lean
+  mathlib4_pr: 1610
+  ported: true
+  source:
+    commit: 5e526d18cea33550268dcbbddcb822d5cde40654
+    repo: leanprover-community/mathlib
 data.finset.nat_antidiagonal:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finset/NatAntidiagonal.lean
+  mathlib4_pr: 1598
+  ported: true
+  source:
+    commit: 9003f28797c0664a49e4179487267c494477d853
+    repo: leanprover-community/mathlib
 data.finset.noncomm_prod:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finset/NoncommProd.lean
+  mathlib4_pr: 1681
+  ported: true
+  source:
+    commit: 509de852e1de55e1efa8eacfa11df0823f26f226
+    repo: leanprover-community/mathlib
 data.finset.option:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finset/Option.lean
+  mathlib4_pr: 1596
+  ported: true
+  source:
+    commit: c227d107bbada5d0d9d20287e3282c0a7f1651a0
+    repo: leanprover-community/mathlib
 data.finset.order:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finset/Order.lean
+  mathlib4_pr: 1584
+  ported: true
+  source:
+    commit: 9003f28797c0664a49e4179487267c494477d853
+    repo: leanprover-community/mathlib
 data.finset.pairwise:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finset/Pairwise.lean
+  mathlib4_pr: 1624
+  ported: true
+  source:
+    commit: 9003f28797c0664a49e4179487267c494477d853
+    repo: leanprover-community/mathlib
 data.finset.pi:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finset/Pi.lean
+  mathlib4_pr: 1590
+  ported: true
+  source:
+    commit: b2c89893177f66a48daf993b7ba5ef7cddeff8c9
+    repo: leanprover-community/mathlib
 data.finset.pi_induction:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finset/PiInduction.lean
+  mathlib4_pr: 1859
+  ported: true
+  source:
+    commit: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
+    repo: leanprover-community/mathlib
 data.finset.pimage:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finset/PImage.lean
+  mathlib4_pr: 1965
+  ported: true
+  source:
+    commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+    repo: leanprover-community/mathlib
 data.finset.pointwise:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finset/Pointwise.lean
+  mathlib4_pr: 1911
+  ported: true
+  source:
+    commit: 5e526d18cea33550268dcbbddcb822d5cde40654
+    repo: leanprover-community/mathlib
 data.finset.powerset:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finset/Powerset.lean
+  mathlib4_pr: 1622
+  ported: true
+  source:
+    commit: 9003f28797c0664a49e4179487267c494477d853
+    repo: leanprover-community/mathlib
 data.finset.preimage:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finset/Preimage.lean
+  mathlib4_pr: 1746
+  ported: true
+  source:
+    commit: 2445c98ae4b87eabebdde552593519b9b6dc350c
+    repo: leanprover-community/mathlib
 data.finset.prod:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finset/Prod.lean
+  mathlib4_pr: 1599
+  ported: true
+  source:
+    commit: 9003f28797c0664a49e4179487267c494477d853
+    repo: leanprover-community/mathlib
 data.finset.sigma:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finset/Sigma.lean
+  mathlib4_pr: 1620
+  ported: true
+  source:
+    commit: 9003f28797c0664a49e4179487267c494477d853
+    repo: leanprover-community/mathlib
 data.finset.slice:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finset/Slice.lean
+  mathlib4_pr: 1928
+  ported: true
+  source:
+    commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+    repo: leanprover-community/mathlib
 data.finset.sort:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finset/Sort.lean
+  mathlib4_pr: 1675
+  ported: true
+  source:
+    commit: 509de852e1de55e1efa8eacfa11df0823f26f226
+    repo: leanprover-community/mathlib
 data.finset.sum:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finset/Sum.lean
+  mathlib4_pr: 1601
+  ported: true
+  source:
+    commit: 9003f28797c0664a49e4179487267c494477d853
+    repo: leanprover-community/mathlib
 data.finset.sups:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finset/Sups.lean
+  mathlib4_pr: 1663
+  ported: true
+  source:
+    commit: 20715f4ac6819ef2453d9e5106ecd086a5dc2a5e
+    repo: leanprover-community/mathlib
 data.finset.sym:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finset/Sym.lean
+  mathlib4_pr: 2168
+  ported: true
+  source:
+    commit: 02ba8949f486ebecf93fe7460f1ed0564b5e442c
+    repo: leanprover-community/mathlib
 data.finsupp.alist:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finsupp/AList.lean
+  mathlib4_pr: 1991
+  ported: true
+  source:
+    commit: 59694bd07f0a39c5beccba34bd9f413a160782bf
+    repo: leanprover-community/mathlib
 data.finsupp.antidiagonal:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finsupp/Antidiagonal.lean
+  mathlib4_pr: 2142
+  ported: true
+  source:
+    commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+    repo: leanprover-community/mathlib
 data.finsupp.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finsupp/Basic.lean
+  mathlib4_pr: 1949
+  ported: true
+  source:
+    commit: f69db8cecc668e2d5894d7e9bfc491da60db3b9f
+    repo: leanprover-community/mathlib
 data.finsupp.big_operators:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finsupp/BigOperators.lean
+  mathlib4_pr: 1982
+  ported: true
+  source:
+    commit: 59694bd07f0a39c5beccba34bd9f413a160782bf
+    repo: leanprover-community/mathlib
 data.finsupp.defs:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finsupp/Defs.lean
+  mathlib4_pr: 1807
+  ported: true
+  source:
+    commit: 842328d9df7e96fd90fc424e115679c15fb23a71
+    repo: leanprover-community/mathlib
 data.finsupp.fin:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finsupp/Fin.lean
+  mathlib4_pr: 1895
+  ported: true
+  source:
+    commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+    repo: leanprover-community/mathlib
 data.finsupp.fintype:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finsupp/Fintype.lean
+  mathlib4_pr: 1936
+  ported: true
+  source:
+    commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+    repo: leanprover-community/mathlib
 data.finsupp.indicator:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finsupp/Indicator.lean
+  mathlib4_pr: 1916
+  ported: true
+  source:
+    commit: 842328d9df7e96fd90fc424e115679c15fb23a71
+    repo: leanprover-community/mathlib
 data.finsupp.interval:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finsupp/Interval.lean
+  mathlib4_pr: 2151
+  ported: true
+  source:
+    commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+    repo: leanprover-community/mathlib
 data.finsupp.lex:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finsupp/Lex.lean
+  mathlib4_pr: 2272
+  ported: true
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 data.finsupp.multiset:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finsupp/Multiset.lean
+  mathlib4_pr: 1988
+  ported: true
+  source:
+    commit: 59694bd07f0a39c5beccba34bd9f413a160782bf
+    repo: leanprover-community/mathlib
 data.finsupp.ne_locus:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finsupp/NeLocus.lean
+  mathlib4_pr: 1935
+  ported: true
+  source:
+    commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+    repo: leanprover-community/mathlib
 data.finsupp.order:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finsupp/Order.lean
+  mathlib4_pr: 1891
+  ported: true
+  source:
+    commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+    repo: leanprover-community/mathlib
 data.finsupp.pointwise:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finsupp/Pointwise.lean
+  mathlib4_pr: 1917
+  ported: true
+  source:
+    commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+    repo: leanprover-community/mathlib
 data.finsupp.pwo:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finsupp/Pwo.lean
+  mathlib4_pr: 1989
+  ported: true
+  source:
+    commit: 59694bd07f0a39c5beccba34bd9f413a160782bf
+    repo: leanprover-community/mathlib
 data.finsupp.to_dfinsupp:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finsupp/ToDfinsupp.lean
+  mathlib4_pr: 1995
+  ported: true
+  source:
+    commit: 59694bd07f0a39c5beccba34bd9f413a160782bf
+    repo: leanprover-community/mathlib
 data.finsupp.well_founded:
-  ported: false
+  mathlib4_file: Mathlib/Data/Finsupp/WellFounded.lean
+  mathlib4_pr: 2985
+  ported: true
+  source:
+    commit: 5fd3186f1ec30a75d5f65732e3ce5e623382556f
+    repo: leanprover-community/mathlib
 data.fintype.array:
   comment:
     message: not needed
     should_port: false
   ported: false
 data.fintype.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/Fintype/Basic.lean
+  mathlib4_pr: 429
+  ported: true
+  source:
+    commit: d78597269638367c3863d40d45108f52207e03cf
+    repo: leanprover-community/mathlib
 data.fintype.big_operators:
-  ported: false
+  mathlib4_file: Mathlib/Data/Fintype/BigOperators.lean
+  mathlib4_pr: 1742
+  ported: true
+  source:
+    commit: 2445c98ae4b87eabebdde552593519b9b6dc350c
+    repo: leanprover-community/mathlib
 data.fintype.card:
-  ported: false
+  mathlib4_file: Mathlib/Data/Fintype/Card.lean
+  mathlib4_pr: 1668
+  ported: true
+  source:
+    commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
+    repo: leanprover-community/mathlib
 data.fintype.card_embedding:
-  ported: false
+  mathlib4_file: Mathlib/Data/Fintype/CardEmbedding.lean
+  mathlib4_pr: 2166
+  ported: true
+  source:
+    commit: 98e83c3d541c77cdb7da20d79611a780ff8e7d90
+    repo: leanprover-community/mathlib
 data.fintype.fin:
-  ported: false
+  mathlib4_file: Mathlib/Data/Fintype/Fin.lean
+  mathlib4_pr: 1847
+  ported: true
+  source:
+    commit: 759575657f189ccb424b990164c8b1fa9f55cdfe
+    repo: leanprover-community/mathlib
 data.fintype.lattice:
-  ported: false
+  mathlib4_file: Mathlib/Data/Fintype/Lattice.lean
+  mathlib4_pr: 1674
+  ported: true
+  source:
+    commit: 509de852e1de55e1efa8eacfa11df0823f26f226
+    repo: leanprover-community/mathlib
 data.fintype.list:
-  ported: false
+  mathlib4_file: Mathlib/Data/Fintype/List.lean
+  mathlib4_pr: 1626
+  ported: true
+  source:
+    commit: 9003f28797c0664a49e4179487267c494477d853
+    repo: leanprover-community/mathlib
 data.fintype.option:
-  ported: false
+  mathlib4_file: Mathlib/Data/Fintype/Option.lean
+  mathlib4_pr: 1677
+  ported: true
+  source:
+    commit: 509de852e1de55e1efa8eacfa11df0823f26f226
+    repo: leanprover-community/mathlib
 data.fintype.order:
-  ported: false
+  mathlib4_file: Mathlib/Data/Fintype/Order.lean
+  mathlib4_pr: 1718
+  ported: true
+  source:
+    commit: 1126441d6bccf98c81214a0780c73d499f6721fe
+    repo: leanprover-community/mathlib
 data.fintype.parity:
-  ported: false
+  mathlib4_file: Mathlib/Data/Fintype/Parity.lean
+  mathlib4_pr: 1680
+  ported: true
+  source:
+    commit: 509de852e1de55e1efa8eacfa11df0823f26f226
+    repo: leanprover-community/mathlib
 data.fintype.perm:
-  ported: false
+  mathlib4_file: Mathlib/Data/Fintype/Perm.lean
+  mathlib4_pr: 1691
+  ported: true
+  source:
+    commit: 509de852e1de55e1efa8eacfa11df0823f26f226
+    repo: leanprover-community/mathlib
 data.fintype.pi:
-  ported: false
+  mathlib4_file: Mathlib/Data/Fintype/Pi.lean
+  mathlib4_pr: 1602
+  ported: true
+  source:
+    commit: 9003f28797c0664a49e4179487267c494477d853
+    repo: leanprover-community/mathlib
 data.fintype.powerset:
-  ported: false
+  mathlib4_file: Mathlib/Data/Fintype/Powerset.lean
+  mathlib4_pr: 1678
+  ported: true
+  source:
+    commit: 509de852e1de55e1efa8eacfa11df0823f26f226
+    repo: leanprover-community/mathlib
 data.fintype.prod:
-  ported: false
+  mathlib4_file: Mathlib/Data/Fintype/Prod.lean
+  mathlib4_pr: 1676
+  ported: true
+  source:
+    commit: 509de852e1de55e1efa8eacfa11df0823f26f226
+    repo: leanprover-community/mathlib
 data.fintype.quotient:
-  ported: false
+  mathlib4_file: Mathlib/Data/Fintype/Quotient.lean
+  mathlib4_pr: 3971
+  ported: true
+  source:
+    commit: d78597269638367c3863d40d45108f52207e03cf
+    repo: leanprover-community/mathlib
 data.fintype.sigma:
-  ported: false
+  mathlib4_file: Mathlib/Data/Fintype/Sigma.lean
+  mathlib4_pr: 1625
+  ported: true
+  source:
+    commit: 9003f28797c0664a49e4179487267c494477d853
+    repo: leanprover-community/mathlib
 data.fintype.small:
-  ported: false
+  mathlib4_file: Mathlib/Data/Fintype/Small.lean
+  mathlib4_pr: 1703
+  ported: true
+  source:
+    commit: 1126441d6bccf98c81214a0780c73d499f6721fe
+    repo: leanprover-community/mathlib
 data.fintype.sort:
-  ported: false
+  mathlib4_file: Mathlib/Data/Fintype/Sort.lean
+  mathlib4_pr: 1690
+  ported: true
+  source:
+    commit: 509de852e1de55e1efa8eacfa11df0823f26f226
+    repo: leanprover-community/mathlib
 data.fintype.sum:
-  ported: false
+  mathlib4_file: Mathlib/Data/Fintype/Sum.lean
+  mathlib4_pr: 1679
+  ported: true
+  source:
+    commit: 6623e6af705e97002a9054c1c05a980180276fc1
+    repo: leanprover-community/mathlib
 data.fintype.units:
-  ported: false
+  mathlib4_file: Mathlib/Data/Fintype/Units.lean
+  mathlib4_pr: 1696
+  ported: true
+  source:
+    commit: 509de852e1de55e1efa8eacfa11df0823f26f226
+    repo: leanprover-community/mathlib
 data.fintype.vector:
-  ported: false
+  mathlib4_file: Mathlib/Data/Fintype/Vector.lean
+  mathlib4_pr: 1716
+  ported: true
+  source:
+    commit: 1126441d6bccf98c81214a0780c73d499f6721fe
+    repo: leanprover-community/mathlib
 data.fp.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/FP/Basic.lean
+  mathlib4_pr: 1467
+  ported: true
+  source:
+    commit: 7b78d1776212a91ecc94cf601f83bdcc46b04213
+    repo: leanprover-community/mathlib
 data.fun_like.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/FunLike/Basic.lean
+  mathlib4_pr: 541
+  ported: true
+  source:
+    commit: a148d797a1094ab554ad4183a4ad6f130358ef64
+    repo: leanprover-community/mathlib
 data.fun_like.embedding:
-  ported: false
+  mathlib4_file: Mathlib/Data/FunLike/Embedding.lean
+  mathlib4_pr: 541
+  ported: true
+  source:
+    commit: c4658a649d216f57e99621708b09dcb3dcccbd23
+    repo: leanprover-community/mathlib
 data.fun_like.equiv:
-  ported: false
+  mathlib4_file: Mathlib/Data/FunLike/Equiv.lean
+  mathlib4_pr: 541
+  ported: true
+  source:
+    commit: f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
+    repo: leanprover-community/mathlib
 data.fun_like.fintype:
-  ported: false
+  mathlib4_file: Mathlib/Data/FunLike/Fintype.lean
+  mathlib4_pr: 1933
+  ported: true
+  source:
+    commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+    repo: leanprover-community/mathlib
 data.hash_map:
   ported: false
 data.holor:
-  ported: false
+  mathlib4_file: Mathlib/Data/Holor.lean
+  mathlib4_pr: 1669
+  ported: true
+  source:
+    commit: 509de852e1de55e1efa8eacfa11df0823f26f226
+    repo: leanprover-community/mathlib
 data.int.absolute_value:
-  ported: false
+  mathlib4_file: Mathlib/Data/Int/AbsoluteValue.lean
+  mathlib4_pr: 1289
+  ported: true
+  source:
+    commit: 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
+    repo: leanprover-community/mathlib
 data.int.associated:
-  ported: false
+  mathlib4_file: Mathlib/Data/Int/Associated.lean
+  mathlib4_pr: 1195
+  ported: true
+  source:
+    commit: 207cfac9fcd06138865b5d04f7091e46d9320432
+    repo: leanprover-community/mathlib
 data.int.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/Int/Basic.lean
+  mathlib4_pr: 23
+  ported: true
+  source:
+    commit: 00d163e35035c3577c1c79fa53b68de17781ffc1
+    repo: leanprover-community/mathlib
 data.int.bitwise:
-  ported: false
+  mathlib4_file: Mathlib/Data/Int/Bitwise.lean
+  mathlib4_pr: 1159
+  ported: true
+  source:
+    commit: 0743cc5d9d86bcd1bba10f480e948a257d65056f
+    repo: leanprover-community/mathlib
 data.int.cast.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/Int/Cast/Basic.lean
+  mathlib4_pr: 641
+  ported: true
+  source:
+    commit: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
+    repo: leanprover-community/mathlib
 data.int.cast.defs:
-  ported: false
+  mathlib4_file: Mathlib/Data/Int/Cast/Defs.lean
+  mathlib4_pr: 507
+  ported: true
+  source:
+    commit: acebd8d49928f6ed8920e502a6c90674e75bd441
+    repo: leanprover-community/mathlib
 data.int.cast.field:
-  ported: false
+  mathlib4_file: Mathlib/Data/Int/Cast/Field.lean
+  mathlib4_pr: 1016
+  ported: true
+  source:
+    commit: acee671f47b8e7972a1eb6f4eed74b4b3abce829
+    repo: leanprover-community/mathlib
 data.int.cast.lemmas:
-  ported: false
+  mathlib4_file: Mathlib/Data/Int/Cast/Lemmas.lean
+  mathlib4_pr: 995
+  ported: true
+  source:
+    commit: acebd8d49928f6ed8920e502a6c90674e75bd441
+    repo: leanprover-community/mathlib
 data.int.cast.prod:
-  ported: false
+  mathlib4_file: Mathlib/Data/Int/Cast/Prod.lean
+  mathlib4_pr: 1015
+  ported: true
+  source:
+    commit: ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
+    repo: leanprover-community/mathlib
 data.int.char_zero:
-  ported: false
+  mathlib4_file: Mathlib/Data/Int/CharZero.lean
+  mathlib4_pr: 1029
+  ported: true
+  source:
+    commit: 29cb56a7b35f72758b05a30490e1f10bd62c35c1
+    repo: leanprover-community/mathlib
 data.int.conditionally_complete_order:
-  ported: false
+  mathlib4_file: Mathlib/Data/Int/ConditionallyCompleteOrder.lean
+  mathlib4_pr: 1299
+  ported: true
+  source:
+    commit: 1e05171a5e8cf18d98d9cf7b207540acb044acae
+    repo: leanprover-community/mathlib
 data.int.div:
-  ported: false
+  mathlib4_file: Mathlib/Data/Int/Div.lean
+  mathlib4_pr: 1011
+  ported: true
+  source:
+    commit: ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
+    repo: leanprover-community/mathlib
 data.int.dvd.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/Int/Dvd/Basic.lean
+  mathlib4_pr: 996
+  ported: true
+  source:
+    commit: e8638a0fcaf73e4500469f368ef9494e495099b3
+    repo: leanprover-community/mathlib
 data.int.dvd.pow:
-  ported: false
+  mathlib4_file: Mathlib/Data/Int/Dvd/Pow.lean
+  mathlib4_pr: 1087
+  ported: true
+  source:
+    commit: e8638a0fcaf73e4500469f368ef9494e495099b3
+    repo: leanprover-community/mathlib
 data.int.gcd:
-  ported: false
+  mathlib4_file: Mathlib/Data/Int/GCD.lean
+  mathlib4_pr: 1183
+  ported: true
+  source:
+    commit: 47a1a73351de8dd6c8d3d32b569c8e434b03ca47
+    repo: leanprover-community/mathlib
 data.int.interval:
-  ported: false
+  mathlib4_file: Mathlib/Data/Int/Interval.lean
+  mathlib4_pr: 1869
+  ported: true
+  source:
+    commit: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
+    repo: leanprover-community/mathlib
 data.int.least_greatest:
-  ported: false
+  mathlib4_file: Mathlib/Data/Int/LeastGreatest.lean
+  mathlib4_pr: 1003
+  ported: true
+  source:
+    commit: 3342d1b2178381196f818146ff79bc0e7ccd9e2d
+    repo: leanprover-community/mathlib
 data.int.lemmas:
-  ported: false
+  mathlib4_file: Mathlib/Data/Int/Lemmas.lean
+  mathlib4_pr: 1271
+  ported: true
+  source:
+    commit: 09597669f02422ed388036273d8848119699c22f
+    repo: leanprover-community/mathlib
 data.int.log:
-  ported: false
+  mathlib4_file: Mathlib/Data/Int/Log.lean
+  mathlib4_pr: 1793
+  ported: true
+  source:
+    commit: 1f0096e6caa61e9c849ec2adbd227e960e9dff58
+    repo: leanprover-community/mathlib
 data.int.modeq:
-  ported: false
+  mathlib4_file: Mathlib/Data/Int/ModEq.lean
+  mathlib4_pr: 1285
+  ported: true
+  source:
+    commit: 47a1a73351de8dd6c8d3d32b569c8e434b03ca47
+    repo: leanprover-community/mathlib
 data.int.nat_prime:
-  ported: false
+  mathlib4_file: Mathlib/Data/Int/NatPrime.lean
+  mathlib4_pr: 1264
+  ported: true
+  source:
+    commit: 422e70f7ce183d2900c586a8cda8381e788a0c62
+    repo: leanprover-community/mathlib
 data.int.order.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/Int/Order/Basic.lean
+  mathlib4_pr: 584
+  ported: true
+  source:
+    commit: e8638a0fcaf73e4500469f368ef9494e495099b3
+    repo: leanprover-community/mathlib
 data.int.order.lemmas:
-  ported: false
+  mathlib4_file: Mathlib/Data/Int/Order/Lemmas.lean
+  mathlib4_pr: 1002
+  ported: true
+  source:
+    commit: fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
+    repo: leanprover-community/mathlib
 data.int.order.units:
-  ported: false
+  mathlib4_file: Mathlib/Data/Int/Order/Units.lean
+  mathlib4_pr: 1082
+  ported: true
+  source:
+    commit: d012cd09a9b256d870751284dd6a29882b0be105
+    repo: leanprover-community/mathlib
 data.int.parity:
-  ported: false
+  mathlib4_file: Mathlib/Data/Int/Parity.lean
+  mathlib4_pr: 1836
+  ported: true
+  source:
+    commit: e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
+    repo: leanprover-community/mathlib
 data.int.range:
-  ported: false
+  mathlib4_file: Mathlib/Data/Int/Range.lean
+  mathlib4_pr: 1477
+  ported: true
+  source:
+    commit: 7b78d1776212a91ecc94cf601f83bdcc46b04213
+    repo: leanprover-community/mathlib
 data.int.sqrt:
-  ported: false
+  mathlib4_file: Mathlib/Data/Int/Sqrt.lean
+  mathlib4_pr: 1167
+  ported: true
+  source:
+    commit: ba2245edf0c8bb155f1569fd9b9492a9b384cde6
+    repo: leanprover-community/mathlib
 data.int.succ_pred:
-  ported: false
+  mathlib4_file: Mathlib/Data/Int/SuccPred.lean
+  mathlib4_pr: 1543
+  ported: true
+  source:
+    commit: 9003f28797c0664a49e4179487267c494477d853
+    repo: leanprover-community/mathlib
 data.int.units:
-  ported: false
+  mathlib4_file: Mathlib/Data/Int/Units.lean
+  mathlib4_pr: 807
+  ported: true
+  source:
+    commit: 641b6a82006416ec431b2987b354af9311fed4f2
+    repo: leanprover-community/mathlib
 data.is_R_or_C.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/IsROrC/Basic.lean
+  mathlib4_pr: 3654
+  ported: true
+  source:
+    commit: 3f655f5297b030a87d641ad4e825af8d9679eb0b
+    repo: leanprover-community/mathlib
 data.is_R_or_C.lemmas:
-  ported: false
+  mathlib4_file: Mathlib/Data/IsROrC/Lemmas.lean
+  mathlib4_pr: 4141
+  ported: true
+  source:
+    commit: 468b141b14016d54b479eb7a0fff1e360b7e3cf6
+    repo: leanprover-community/mathlib
 data.json:
   comment:
     message: is ported to `Mathlib.Lean.Json`
     should_port: false
-  ported: false
+  mathlib4_file: Mathlib/Lean/Json.lean
+  mathlib4_pr: 4538
+  ported: true
+  source:
+    commit: b93a64dac6f7e8f10164b867ac329dda0747e075
+    repo: leanprover-community/mathlib
 data.lazy_list:
-  ported: false
+  mathlib4_file: Mathlib/Data/LazyList.lean
+  mathlib4_pr: 686
+  ported: true
+  source:
+    commit: 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
+    repo: leanprover-community/mathlib
 data.lazy_list.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/LazyList/Basic.lean
+  mathlib4_pr: 1776
+  ported: true
+  source:
+    commit: 1f0096e6caa61e9c849ec2adbd227e960e9dff58
+    repo: leanprover-community/mathlib
 data.list.alist:
-  ported: false
+  mathlib4_file: Mathlib/Data/List/AList.lean
+  mathlib4_pr: 1530
+  ported: true
+  source:
+    commit: f808feb6c18afddb25e66a71d317643cf7fb5fbb
+    repo: leanprover-community/mathlib
 data.list.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/List/Basic.lean
+  mathlib4_pr: null
+  ported: true
+  source:
+    commit: 9da1b3534b65d9661eb8f42443598a92bbb49211
+    repo: leanprover-community/mathlib
 data.list.big_operators.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/List/BigOperators/Basic.lean
+  mathlib4_pr: 1380
+  ported: true
+  source:
+    commit: 6c5f73fd6f6cc83122788a80a27cdd54663609f4
+    repo: leanprover-community/mathlib
 data.list.big_operators.lemmas:
-  ported: false
+  mathlib4_file: Mathlib/Data/List/BigOperators/Lemmas.lean
+  mathlib4_pr: 1423
+  ported: true
+  source:
+    commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
+    repo: leanprover-community/mathlib
 data.list.chain:
-  ported: false
+  mathlib4_file: Mathlib/Data/List/Chain.lean
+  mathlib4_pr: 433
+  ported: true
+  source:
+    commit: dd71334db81d0bd444af1ee339a29298bef40734
+    repo: leanprover-community/mathlib
 data.list.count:
-  ported: false
+  mathlib4_file: Mathlib/Data/List/Count.lean
+  mathlib4_pr: 1410
+  ported: true
+  source:
+    commit: 47adfab39a11a072db552f47594bf8ed2cf8a722
+    repo: leanprover-community/mathlib
 data.list.cycle:
-  ported: false
+  mathlib4_file: Mathlib/Data/List/Cycle.lean
+  mathlib4_pr: 1642
+  ported: true
+  source:
+    commit: 7413128c3bcb3b0818e3e18720abc9ea3100fb49
+    repo: leanprover-community/mathlib
 data.list.dedup:
-  ported: false
+  mathlib4_file: Mathlib/Data/List/Dedup.lean
+  mathlib4_pr: 1460
+  ported: true
+  source:
+    commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
+    repo: leanprover-community/mathlib
 data.list.defs:
-  ported: false
+  mathlib4_file: Mathlib/Data/List/Defs.lean
+  mathlib4_pr: 112
+  ported: true
+  source:
+    commit: d2d8742b0c21426362a9dacebc6005db895ca963
+    repo: leanprover-community/mathlib
 data.list.destutter:
-  ported: false
+  mathlib4_file: Mathlib/Data/List/Destutter.lean
+  mathlib4_pr: 1466
+  ported: true
+  source:
+    commit: 7b78d1776212a91ecc94cf601f83bdcc46b04213
+    repo: leanprover-community/mathlib
 data.list.duplicate:
-  ported: false
+  mathlib4_file: Mathlib/Data/List/Duplicate.lean
+  mathlib4_pr: 1465
+  ported: true
+  source:
+    commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
+    repo: leanprover-community/mathlib
 data.list.fin_range:
-  ported: false
+  mathlib4_file: Mathlib/Data/List/FinRange.lean
+  mathlib4_pr: 1635
+  ported: true
+  source:
+    commit: 9003f28797c0664a49e4179487267c494477d853
+    repo: leanprover-community/mathlib
 data.list.forall2:
-  ported: false
+  mathlib4_file: Mathlib/Data/List/Forall2.lean
+  mathlib4_pr: 1359
+  ported: true
+  source:
+    commit: 5a3e819569b0f12cbec59d740a2613018e7b8eec
+    repo: leanprover-community/mathlib
 data.list.func:
-  ported: false
+  mathlib4_file: Mathlib/Data/List/Func.lean
+  mathlib4_pr: 1048
+  ported: true
+  source:
+    commit: d11893b411025250c8e61ff2f12ccbd7ee35ab15
+    repo: leanprover-community/mathlib
 data.list.indexes:
-  ported: false
+  mathlib4_file: Mathlib/Data/List/Indexes.lean
+  mathlib4_pr: 1812
+  ported: true
+  source:
+    commit: 8631e2d5ea77f6c13054d9151d82b83069680cb1
+    repo: leanprover-community/mathlib
 data.list.infix:
-  ported: false
+  mathlib4_file: Mathlib/Data/List/Infix.lean
+  mathlib4_pr: 1350
+  ported: true
+  source:
+    commit: 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
+    repo: leanprover-community/mathlib
 data.list.intervals:
-  ported: false
+  mathlib4_file: Mathlib/Data/List/Intervals.lean
+  mathlib4_pr: 1479
+  ported: true
+  source:
+    commit: 7b78d1776212a91ecc94cf601f83bdcc46b04213
+    repo: leanprover-community/mathlib
 data.list.join:
-  ported: false
+  mathlib4_file: Mathlib/Data/List/Join.lean
+  mathlib4_pr: 1395
+  ported: true
+  source:
+    commit: 18a5306c091183ac90884daa9373fa3b178e8607
+    repo: leanprover-community/mathlib
 data.list.lattice:
-  ported: false
+  mathlib4_file: Mathlib/Data/List/Lattice.lean
+  mathlib4_pr: 1449
+  ported: true
+  source:
+    commit: dd71334db81d0bd444af1ee339a29298bef40734
+    repo: leanprover-community/mathlib
 data.list.lemmas:
-  ported: false
+  mathlib4_file: Mathlib/Data/List/Lemmas.lean
+  mathlib4_pr: 1351
+  ported: true
+  source:
+    commit: 2ec920d35348cb2d13ac0e1a2ad9df0fdf1a76b4
+    repo: leanprover-community/mathlib
 data.list.lex:
-  ported: false
+  mathlib4_file: Mathlib/Data/List/Lex.lean
+  mathlib4_pr: 672
+  ported: true
+  source:
+    commit: d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
+    repo: leanprover-community/mathlib
 data.list.min_max:
-  ported: false
+  mathlib4_file: Mathlib/Data/List/MinMax.lean
+  mathlib4_pr: 1352
+  ported: true
+  source:
+    commit: 6d0adfa76594f304b4650d098273d4366edeb61b
+    repo: leanprover-community/mathlib
 data.list.nat_antidiagonal:
-  ported: false
+  mathlib4_file: Mathlib/Data/List/NatAntidiagonal.lean
+  mathlib4_pr: 1474
+  ported: true
+  source:
+    commit: 7b78d1776212a91ecc94cf601f83bdcc46b04213
+    repo: leanprover-community/mathlib
 data.list.nodup:
-  ported: false
+  mathlib4_file: Mathlib/Data/List/Nodup.lean
+  mathlib4_pr: 433
+  ported: true
+  source:
+    commit: c227d107bbada5d0d9d20287e3282c0a7f1651a0
+    repo: leanprover-community/mathlib
 data.list.nodup_equiv_fin:
-  ported: false
+  mathlib4_file: Mathlib/Data/List/NodupEquivFin.lean
+  mathlib4_pr: 1640
+  ported: true
+  source:
+    commit: 008205aa645b3f194c1da47025c5f110c8406eab
+    repo: leanprover-community/mathlib
 data.list.of_fn:
-  ported: false
+  mathlib4_file: Mathlib/Data/List/OfFn.lean
+  mathlib4_pr: 1630
+  ported: true
+  source:
+    commit: bf27744463e9620ca4e4ebe951fe83530ae6949b
+    repo: leanprover-community/mathlib
 data.list.pairwise:
-  ported: false
+  mathlib4_file: Mathlib/Data/List/Pairwise.lean
+  mathlib4_pr: 429
+  ported: true
+  source:
+    commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
+    repo: leanprover-community/mathlib
 data.list.palindrome:
-  ported: false
+  mathlib4_file: Mathlib/Data/List/Palindrome.lean
+  mathlib4_pr: 1356
+  ported: true
+  source:
+    commit: 5a3e819569b0f12cbec59d740a2613018e7b8eec
+    repo: leanprover-community/mathlib
 data.list.perm:
-  ported: false
+  mathlib4_file: Mathlib/Data/List/Perm.lean
+  mathlib4_pr: 56
+  ported: true
+  source:
+    commit: 47adfab39a11a072db552f47594bf8ed2cf8a722
+    repo: leanprover-community/mathlib
 data.list.permutation:
-  ported: false
+  mathlib4_file: Mathlib/Data/List/Permutation.lean
+  mathlib4_pr: 1445
+  ported: true
+  source:
+    commit: dd71334db81d0bd444af1ee339a29298bef40734
+    repo: leanprover-community/mathlib
 data.list.prime:
-  ported: false
+  mathlib4_file: Mathlib/Data/List/Prime.lean
+  mathlib4_pr: 1492
+  ported: true
+  source:
+    commit: ccad6d5093bd2f5c6ca621fc74674cce51355af6
+    repo: leanprover-community/mathlib
 data.list.prod_sigma:
-  ported: false
+  mathlib4_file: Mathlib/Data/List/ProdSigma.lean
+  mathlib4_pr: 1444
+  ported: true
+  source:
+    commit: dd71334db81d0bd444af1ee339a29298bef40734
+    repo: leanprover-community/mathlib
 data.list.range:
-  ported: false
+  mathlib4_file: Mathlib/Data/List/Range.lean
+  mathlib4_pr: 433
+  ported: true
+  source:
+    commit: 7b78d1776212a91ecc94cf601f83bdcc46b04213
+    repo: leanprover-community/mathlib
 data.list.rdrop:
-  ported: false
+  mathlib4_file: Mathlib/Data/List/Rdrop.lean
+  mathlib4_pr: 1382
+  ported: true
+  source:
+    commit: 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
+    repo: leanprover-community/mathlib
 data.list.rotate:
-  ported: false
+  mathlib4_file: Mathlib/Data/List/Rotate.lean
+  mathlib4_pr: 1490
+  ported: true
+  source:
+    commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
+    repo: leanprover-community/mathlib
 data.list.sections:
-  ported: false
+  mathlib4_file: Mathlib/Data/List/Sections.lean
+  mathlib4_pr: 1381
+  ported: true
+  source:
+    commit: 26f081a2fb920140ed5bc5cc5344e84bcc7cb2b2
+    repo: leanprover-community/mathlib
 data.list.sigma:
-  ported: false
+  mathlib4_file: Mathlib/Data/List/Sigma.lean
+  mathlib4_pr: 1493
+  ported: true
+  source:
+    commit: f808feb6c18afddb25e66a71d317643cf7fb5fbb
+    repo: leanprover-community/mathlib
 data.list.sort:
-  ported: false
+  mathlib4_file: Mathlib/Data/List/Sort.lean
+  mathlib4_pr: 1632
+  ported: true
+  source:
+    commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
+    repo: leanprover-community/mathlib
 data.list.sublists:
-  ported: false
+  mathlib4_file: Mathlib/Data/List/Sublists.lean
+  mathlib4_pr: 1494
+  ported: true
+  source:
+    commit: ccad6d5093bd2f5c6ca621fc74674cce51355af6
+    repo: leanprover-community/mathlib
 data.list.tfae:
-  ported: false
+  mathlib4_file: Mathlib/Data/List/TFAE.lean
+  mathlib4_pr: 1354
+  ported: true
+  source:
+    commit: 5a3e819569b0f12cbec59d740a2613018e7b8eec
+    repo: leanprover-community/mathlib
 data.list.to_finsupp:
-  ported: false
+  mathlib4_file: Mathlib/Data/List/ToFinsupp.lean
+  mathlib4_pr: 3350
+  ported: true
+  source:
+    commit: 06a655b5fcfbda03502f9158bbf6c0f1400886f9
+    repo: leanprover-community/mathlib
 data.list.zip:
-  ported: false
+  mathlib4_file: Mathlib/Data/List/Zip.lean
+  mathlib4_pr: 1416
+  ported: true
+  source:
+    commit: 134625f523e737f650a6ea7f0c82a6177e45e622
+    repo: leanprover-community/mathlib
 data.matrix.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/Matrix/Basic.lean
+  mathlib4_pr: 2960
+  ported: true
+  source:
+    commit: eba5bb3155cab51d80af00e8d7d69fa271b1302b
+    repo: leanprover-community/mathlib
 data.matrix.basis:
-  ported: false
+  mathlib4_file: Mathlib/Data/Matrix/Basis.lean
+  mathlib4_pr: 3243
+  ported: true
+  source:
+    commit: 320df450e9abeb5fc6417971e75acb6ae8bc3794
+    repo: leanprover-community/mathlib
 data.matrix.block:
-  ported: false
+  mathlib4_file: Mathlib/Data/Matrix/Block.lean
+  mathlib4_pr: 3232
+  ported: true
+  source:
+    commit: c060baa79af5ca092c54b8bf04f0f10592f59489
+    repo: leanprover-community/mathlib
 data.matrix.char_p:
-  ported: false
+  mathlib4_file: Mathlib/Data/Matrix/CharP.lean
+  mathlib4_pr: 3250
+  ported: true
+  source:
+    commit: 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
+    repo: leanprover-community/mathlib
 data.matrix.dmatrix:
-  ported: false
+  mathlib4_file: Mathlib/Data/Matrix/DMatrix.lean
+  mathlib4_pr: 1605
+  ported: true
+  source:
+    commit: 9003f28797c0664a49e4179487267c494477d853
+    repo: leanprover-community/mathlib
 data.matrix.dual_number:
-  ported: false
+  mathlib4_file: Mathlib/Data/Matrix/DualNumber.lean
+  mathlib4_pr: 3239
+  ported: true
+  source:
+    commit: eb0cb4511aaef0da2462207b67358a0e1fe1e2ee
+    repo: leanprover-community/mathlib
 data.matrix.hadamard:
-  ported: false
+  mathlib4_file: Mathlib/Data/Matrix/Hadamard.lean
+  mathlib4_pr: 3238
+  ported: true
+  source:
+    commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
+    repo: leanprover-community/mathlib
 data.matrix.kronecker:
-  ported: false
+  mathlib4_file: Mathlib/Data/Matrix/Kronecker.lean
+  mathlib4_pr: 4068
+  ported: true
+  source:
+    commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
+    repo: leanprover-community/mathlib
 data.matrix.notation:
   comment:
     message: Needs the ToLevel construction in mathlib4#3215
-  ported: false
+  mathlib4_file: Mathlib/Data/Matrix/Notation.lean
+  mathlib4_pr: 3427
+  ported: true
+  source:
+    commit: a99f85220eaf38f14f94e04699943e185a5e1d1a
+    repo: leanprover-community/mathlib
 data.matrix.pequiv:
-  ported: false
+  mathlib4_file: Mathlib/Data/Matrix/PEquiv.lean
+  mathlib4_pr: 3234
+  ported: true
+  source:
+    commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
+    repo: leanprover-community/mathlib
 data.matrix.rank:
-  ported: false
+  mathlib4_file: Mathlib/Data/Matrix/Rank.lean
+  mathlib4_pr: 3762
+  ported: true
+  source:
+    commit: 17219820a8aa8abe85adf5dfde19af1dd1bd8ae7
+    repo: leanprover-community/mathlib
 data.matrix.reflection:
-  ported: false
+  mathlib4_file: Mathlib/Data/Matrix/Reflection.lean
+  mathlib4_pr: 3551
+  ported: true
+  source:
+    commit: 820b22968a2bc4a47ce5cf1d2f36a9ebe52510aa
+    repo: leanprover-community/mathlib
 data.mllist:
   comment:
     message: probably not needed
-  ported: false
+  mathlib4_file: Mathlib/Data/ListM/Basic.lean
+  mathlib4_pr: 3221
+  ported: true
+  source:
+    commit: 8f6fd1b69096c6a587f745d354306c0d46396915
+    repo: leanprover-community/mathlib
 data.multiset.antidiagonal:
-  ported: false
+  mathlib4_file: Mathlib/Data/Multiset/Antidiagonal.lean
+  mathlib4_pr: 1562
+  ported: true
+  source:
+    commit: 9003f28797c0664a49e4179487267c494477d853
+    repo: leanprover-community/mathlib
 data.multiset.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/Multiset/Basic.lean
+  mathlib4_pr: 429
+  ported: true
+  source:
+    commit: 06a655b5fcfbda03502f9158bbf6c0f1400886f9
+    repo: leanprover-community/mathlib
 data.multiset.bind:
-  ported: false
+  mathlib4_file: Mathlib/Data/Multiset/Bind.lean
+  mathlib4_pr: 1537
+  ported: true
+  source:
+    commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
+    repo: leanprover-community/mathlib
 data.multiset.dedup:
-  ported: false
+  mathlib4_file: Mathlib/Data/Multiset/Dedup.lean
+  mathlib4_pr: 1541
+  ported: true
+  source:
+    commit: 9003f28797c0664a49e4179487267c494477d853
+    repo: leanprover-community/mathlib
 data.multiset.finset_ops:
-  ported: false
+  mathlib4_file: Mathlib/Data/Multiset/FinsetOps.lean
+  mathlib4_pr: 1547
+  ported: true
+  source:
+    commit: c227d107bbada5d0d9d20287e3282c0a7f1651a0
+    repo: leanprover-community/mathlib
 data.multiset.fintype:
-  ported: false
+  mathlib4_file: Mathlib/Data/Multiset/Fintype.lean
+  mathlib4_pr: 1828
+  ported: true
+  source:
+    commit: e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
+    repo: leanprover-community/mathlib
 data.multiset.fold:
-  ported: false
+  mathlib4_file: Mathlib/Data/Multiset/Fold.lean
+  mathlib4_pr: 1548
+  ported: true
+  source:
+    commit: 9003f28797c0664a49e4179487267c494477d853
+    repo: leanprover-community/mathlib
 data.multiset.functor:
-  ported: false
+  mathlib4_file: Mathlib/Data/Multiset/Functor.lean
+  mathlib4_pr: 1790
+  ported: true
+  source:
+    commit: 1f0096e6caa61e9c849ec2adbd227e960e9dff58
+    repo: leanprover-community/mathlib
 data.multiset.interval:
-  ported: false
+  mathlib4_file: Mathlib/Data/Multiset/Interval.lean
+  mathlib4_pr: 2373
+  ported: true
+  source:
+    commit: e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
+    repo: leanprover-community/mathlib
 data.multiset.lattice:
-  ported: false
+  mathlib4_file: Mathlib/Data/Multiset/Lattice.lean
+  mathlib4_pr: 1556
+  ported: true
+  source:
+    commit: 9003f28797c0664a49e4179487267c494477d853
+    repo: leanprover-community/mathlib
 data.multiset.locally_finite:
-  ported: false
+  mathlib4_file: Mathlib/Data/Multiset/LocallyFinite.lean
+  mathlib4_pr: 1980
+  ported: true
+  source:
+    commit: 59694bd07f0a39c5beccba34bd9f413a160782bf
+    repo: leanprover-community/mathlib
 data.multiset.nat_antidiagonal:
-  ported: false
+  mathlib4_file: Mathlib/Data/Multiset/NatAntidiagonal.lean
+  mathlib4_pr: 1561
+  ported: true
+  source:
+    commit: 9003f28797c0664a49e4179487267c494477d853
+    repo: leanprover-community/mathlib
 data.multiset.nodup:
-  ported: false
+  mathlib4_file: Mathlib/Data/Multiset/Nodup.lean
+  mathlib4_pr: 429
+  ported: true
+  source:
+    commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
+    repo: leanprover-community/mathlib
 data.multiset.pi:
-  ported: false
+  mathlib4_file: Mathlib/Data/Multiset/Pi.lean
+  mathlib4_pr: 1551
+  ported: true
+  source:
+    commit: b2c89893177f66a48daf993b7ba5ef7cddeff8c9
+    repo: leanprover-community/mathlib
 data.multiset.powerset:
-  ported: false
+  mathlib4_file: Mathlib/Data/Multiset/Powerset.lean
+  mathlib4_pr: 1544
+  ported: true
+  source:
+    commit: 9003f28797c0664a49e4179487267c494477d853
+    repo: leanprover-community/mathlib
 data.multiset.range:
-  ported: false
+  mathlib4_file: Mathlib/Data/Multiset/Range.lean
+  mathlib4_pr: 1528
+  ported: true
+  source:
+    commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+    repo: leanprover-community/mathlib
 data.multiset.sections:
-  ported: false
+  mathlib4_file: Mathlib/Data/Multiset/Sections.lean
+  mathlib4_pr: 1554
+  ported: true
+  source:
+    commit: 9003f28797c0664a49e4179487267c494477d853
+    repo: leanprover-community/mathlib
 data.multiset.sort:
-  ported: false
+  mathlib4_file: Mathlib/Data/Multiset/Sort.lean
+  mathlib4_pr: 1639
+  ported: true
+  source:
+    commit: 008205aa645b3f194c1da47025c5f110c8406eab
+    repo: leanprover-community/mathlib
 data.multiset.sum:
-  ported: false
+  mathlib4_file: Mathlib/Data/Multiset/Sum.lean
+  mathlib4_pr: 1546
+  ported: true
+  source:
+    commit: 9003f28797c0664a49e4179487267c494477d853
+    repo: leanprover-community/mathlib
 data.mv_polynomial.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/MvPolynomial/Basic.lean
+  mathlib4_pr: 2861
+  ported: true
+  source:
+    commit: 2f5b500a507264de86d666a5f87ddb976e2d8de4
+    repo: leanprover-community/mathlib
 data.mv_polynomial.cardinal:
-  ported: false
+  mathlib4_file: Mathlib/Data/MvPolynomial/Cardinal.lean
+  mathlib4_pr: 3090
+  ported: true
+  source:
+    commit: 3cd7b577c6acf365f59a6376c5867533124eff6b
+    repo: leanprover-community/mathlib
 data.mv_polynomial.comap:
-  ported: false
+  mathlib4_file: Mathlib/Data/MvPolynomial/Comap.lean
+  mathlib4_pr: 2904
+  ported: true
+  source:
+    commit: aba31c938d3243cc671be7091b28a1e0814647ee
+    repo: leanprover-community/mathlib
 data.mv_polynomial.comm_ring:
-  ported: false
+  mathlib4_file: Mathlib/Data/MvPolynomial/CommRing.lean
+  mathlib4_pr: 2971
+  ported: true
+  source:
+    commit: 2f5b500a507264de86d666a5f87ddb976e2d8de4
+    repo: leanprover-community/mathlib
 data.mv_polynomial.counit:
-  ported: false
+  mathlib4_file: Mathlib/Data/MvPolynomial/Counit.lean
+  mathlib4_pr: 2900
+  ported: true
+  source:
+    commit: abb3121f210743a930dea73cd766d988079bdf8b
+    repo: leanprover-community/mathlib
 data.mv_polynomial.derivation:
-  ported: false
+  mathlib4_file: Mathlib/Data/MvPolynomial/Derivation.lean
+  mathlib4_pr: 4603
+  ported: true
+  source:
+    commit: b608348ffaeb7f557f2fd46876037abafd326ff3
+    repo: leanprover-community/mathlib
 data.mv_polynomial.division:
-  ported: false
+  mathlib4_file: Mathlib/Data/MvPolynomial/Division.lean
+  mathlib4_pr: 3100
+  ported: true
+  source:
+    commit: 72c366d0475675f1309d3027d3d7d47ee4423951
+    repo: leanprover-community/mathlib
 data.mv_polynomial.equiv:
-  ported: false
+  mathlib4_file: Mathlib/Data/MvPolynomial/Equiv.lean
+  mathlib4_pr: 2997
+  ported: true
+  source:
+    commit: 2f5b500a507264de86d666a5f87ddb976e2d8de4
+    repo: leanprover-community/mathlib
 data.mv_polynomial.expand:
-  ported: false
+  mathlib4_file: Mathlib/Data/MvPolynomial/Expand.lean
+  mathlib4_pr: 3261
+  ported: true
+  source:
+    commit: 5da451b4c96b4c2e122c0325a7fce17d62ee46c6
+    repo: leanprover-community/mathlib
 data.mv_polynomial.funext:
-  ported: false
+  mathlib4_file: Mathlib/Data/MvPolynomial/Funext.lean
+  mathlib4_pr: 3225
+  ported: true
+  source:
+    commit: 0b89934139d3be96f9dab477f10c20f9f93da580
+    repo: leanprover-community/mathlib
 data.mv_polynomial.invertible:
-  ported: false
+  mathlib4_file: Mathlib/Data/MvPolynomial/Invertible.lean
+  mathlib4_pr: 2963
+  ported: true
+  source:
+    commit: f6c030fea3c2809bb489bc8901f307bf6b4bf0c0
+    repo: leanprover-community/mathlib
 data.mv_polynomial.monad:
-  ported: false
+  mathlib4_file: Mathlib/Data/MvPolynomial/Monad.lean
+  mathlib4_pr: 2887
+  ported: true
+  source:
+    commit: 2f5b500a507264de86d666a5f87ddb976e2d8de4
+    repo: leanprover-community/mathlib
 data.mv_polynomial.pderiv:
-  ported: false
+  mathlib4_file: Mathlib/Data/MvPolynomial/PDeriv.lean
+  mathlib4_pr: 4612
+  ported: true
+  source:
+    commit: 2f5b500a507264de86d666a5f87ddb976e2d8de4
+    repo: leanprover-community/mathlib
 data.mv_polynomial.polynomial:
-  ported: false
+  mathlib4_file: Mathlib/Data/MvPolynomial/Polynomial.lean
+  mathlib4_pr: 3225
+  ported: true
+  source:
+    commit: 0b89934139d3be96f9dab477f10c20f9f93da580
+    repo: leanprover-community/mathlib
 data.mv_polynomial.rename:
-  ported: false
+  mathlib4_file: Mathlib/Data/MvPolynomial/Rename.lean
+  mathlib4_pr: 2886
+  ported: true
+  source:
+    commit: 2f5b500a507264de86d666a5f87ddb976e2d8de4
+    repo: leanprover-community/mathlib
 data.mv_polynomial.supported:
-  ported: false
+  mathlib4_file: Mathlib/Data/MvPolynomial/Supported.lean
+  mathlib4_pr: 2972
+  ported: true
+  source:
+    commit: 2f5b500a507264de86d666a5f87ddb976e2d8de4
+    repo: leanprover-community/mathlib
 data.mv_polynomial.variables:
-  ported: false
+  mathlib4_file: Mathlib/Data/MvPolynomial/Variables.lean
+  mathlib4_pr: 2961
+  ported: true
+  source:
+    commit: 2f5b500a507264de86d666a5f87ddb976e2d8de4
+    repo: leanprover-community/mathlib
 data.nat.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/Basic.lean
+  mathlib4_pr: null
+  ported: true
+  source:
+    commit: bd835ef554f37ef9b804f0903089211f89cb370b
+    repo: leanprover-community/mathlib
 data.nat.bits:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/Bits.lean
+  mathlib4_pr: 1095
+  ported: true
+  source:
+    commit: d012cd09a9b256d870751284dd6a29882b0be105
+    repo: leanprover-community/mathlib
 data.nat.bitwise:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/Bitwise.lean
+  mathlib4_pr: 1404
+  ported: true
+  source:
+    commit: 6afc9b06856ad973f6a2619e3e8a0a8d537a58f2
+    repo: leanprover-community/mathlib
 data.nat.cast.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/Cast/Basic.lean
+  mathlib4_pr: 830
+  ported: true
+  source:
+    commit: acebd8d49928f6ed8920e502a6c90674e75bd441
+    repo: leanprover-community/mathlib
 data.nat.cast.defs:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/Cast/Defs.lean
+  mathlib4_pr: 641
+  ported: true
+  source:
+    commit: a148d797a1094ab554ad4183a4ad6f130358ef64
+    repo: leanprover-community/mathlib
 data.nat.cast.field:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/Cast/Field.lean
+  mathlib4_pr: 1161
+  ported: true
+  source:
+    commit: acee671f47b8e7972a1eb6f4eed74b4b3abce829
+    repo: leanprover-community/mathlib
 data.nat.cast.prod:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/Cast/Prod.lean
+  mathlib4_pr: 1010
+  ported: true
+  source:
+    commit: ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
+    repo: leanprover-community/mathlib
 data.nat.cast.with_top:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/Cast/WithTop.lean
+  mathlib4_pr: 1019
+  ported: true
+  source:
+    commit: ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
+    repo: leanprover-community/mathlib
 data.nat.choose.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/Choose/Basic.lean
+  mathlib4_pr: 1073
+  ported: true
+  source:
+    commit: 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
+    repo: leanprover-community/mathlib
 data.nat.choose.bounds:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/Choose/Bounds.lean
+  mathlib4_pr: 1139
+  ported: true
+  source:
+    commit: 550b58538991c8977703fdeb7c9d51a5aa27df11
+    repo: leanprover-community/mathlib
 data.nat.choose.cast:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/Choose/Cast.lean
+  mathlib4_pr: 2821
+  ported: true
+  source:
+    commit: bb168510ef455e9280a152e7f31673cabd3d7496
+    repo: leanprover-community/mathlib
 data.nat.choose.central:
   comment:
     message: depends on the decide! tactic
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/Choose/Central.lean
+  mathlib4_pr: 2140
+  ported: true
+  source:
+    commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+    repo: leanprover-community/mathlib
 data.nat.choose.dvd:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/Choose/Dvd.lean
+  mathlib4_pr: 1221
+  ported: true
+  source:
+    commit: 966e0cf0685c9cedf8a3283ac69eef4d5f2eaca2
+    repo: leanprover-community/mathlib
 data.nat.choose.factorization:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/Choose/Factorization.lean
+  mathlib4_pr: 3158
+  ported: true
+  source:
+    commit: dc9db541168768af03fe228703e758e649afdbfc
+    repo: leanprover-community/mathlib
 data.nat.choose.multinomial:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/Choose/Multinomial.lean
+  mathlib4_pr: 2361
+  ported: true
+  source:
+    commit: 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
+    repo: leanprover-community/mathlib
 data.nat.choose.sum:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/Choose/Sum.lean
+  mathlib4_pr: 2121
+  ported: true
+  source:
+    commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+    repo: leanprover-community/mathlib
 data.nat.choose.vandermonde:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/Choose/Vandermonde.lean
+  mathlib4_pr: 2766
+  ported: true
+  source:
+    commit: d6814c584384ddf2825ff038e868451a7c956f31
+    repo: leanprover-community/mathlib
 data.nat.count:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/Count.lean
+  mathlib4_pr: 2209
+  ported: true
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 data.nat.digits:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/Digits.lean
+  mathlib4_pr: 2300
+  ported: true
+  source:
+    commit: 369525b73f229ccd76a6ec0e0e0bf2be57599768
+    repo: leanprover-community/mathlib
 data.nat.dist:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/Dist.lean
+  mathlib4_pr: 1023
+  ported: true
+  source:
+    commit: d50b12ae8e2bd910d08a94823976adae9825718b
+    repo: leanprover-community/mathlib
 data.nat.even_odd_rec:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/EvenOddRec.lean
+  mathlib4_pr: 1148
+  ported: true
+  source:
+    commit: 18a5306c091183ac90884daa9373fa3b178e8607
+    repo: leanprover-community/mathlib
 data.nat.factorial.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/Factorial/Basic.lean
+  mathlib4_pr: 1066
+  ported: true
+  source:
+    commit: d012cd09a9b256d870751284dd6a29882b0be105
+    repo: leanprover-community/mathlib
 data.nat.factorial.big_operators:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/Factorial/BigOperators.lean
+  mathlib4_pr: 1721
+  ported: true
+  source:
+    commit: 1126441d6bccf98c81214a0780c73d499f6721fe
+    repo: leanprover-community/mathlib
 data.nat.factorial.cast:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/Factorial/Cast.lean
+  mathlib4_pr: 2801
+  ported: true
+  source:
+    commit: d50b12ae8e2bd910d08a94823976adae9825718b
+    repo: leanprover-community/mathlib
 data.nat.factorial.double_factorial:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/Factorial/DoubleFactorial.lean
+  mathlib4_pr: 4117
+  ported: true
+  source:
+    commit: 7daeaf3072304c498b653628add84a88d0e78767
+    repo: leanprover-community/mathlib
 data.nat.factorization.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/Factorization/Basic.lean
+  mathlib4_pr: 3043
+  ported: true
+  source:
+    commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
+    repo: leanprover-community/mathlib
 data.nat.factorization.prime_pow:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/Factorization/PrimePow.lean
+  mathlib4_pr: 3157
+  ported: true
+  source:
+    commit: 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
+    repo: leanprover-community/mathlib
 data.nat.factors:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/Factors.lean
+  mathlib4_pr: 1664
+  ported: true
+  source:
+    commit: 008205aa645b3f194c1da47025c5f110c8406eab
+    repo: leanprover-community/mathlib
 data.nat.fib:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/Fib.lean
+  mathlib4_pr: 1644
+  ported: true
+  source:
+    commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
+    repo: leanprover-community/mathlib
 data.nat.gcd.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/GCD/Basic.lean
+  mathlib4_pr: 1183
+  ported: true
+  source:
+    commit: e8638a0fcaf73e4500469f368ef9494e495099b3
+    repo: leanprover-community/mathlib
 data.nat.gcd.big_operators:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/GCD/BigOperators.lean
+  mathlib4_pr: 1649
+  ported: true
+  source:
+    commit: 008205aa645b3f194c1da47025c5f110c8406eab
+    repo: leanprover-community/mathlib
 data.nat.hyperoperation:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/Hyperoperation.lean
+  mathlib4_pr: 1882
+  ported: true
+  source:
+    commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+    repo: leanprover-community/mathlib
 data.nat.interval:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/Interval.lean
+  mathlib4_pr: 1838
+  ported: true
+  source:
+    commit: e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
+    repo: leanprover-community/mathlib
 data.nat.lattice:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/Lattice.lean
+  mathlib4_pr: 1751
+  ported: true
+  source:
+    commit: 52fa514ec337dd970d71d8de8d0fd68b455a1e54
+    repo: leanprover-community/mathlib
 data.nat.log:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/Log.lean
+  mathlib4_pr: 1089
+  ported: true
+  source:
+    commit: 3e00d81bdcbf77c8188bbd18f5524ddc3ed8cac6
+    repo: leanprover-community/mathlib
 data.nat.modeq:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/ModEq.lean
+  mathlib4_pr: 1274
+  ported: true
+  source:
+    commit: 47a1a73351de8dd6c8d3d32b569c8e434b03ca47
+    repo: leanprover-community/mathlib
 data.nat.multiplicity:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/Multiplicity.lean
+  mathlib4_pr: 2974
+  ported: true
+  source:
+    commit: ceb887ddf3344dab425292e497fa2af91498437c
+    repo: leanprover-community/mathlib
 data.nat.nth:
   labels:
   - color: 006B75
@@ -3409,187 +10387,622 @@ data.nat.nth:
     commit: 52fa514ec337dd970d71d8de8d0fd68b455a1e54
     repo: leanprover-community/mathlib
 data.nat.order.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/Order/Basic.lean
+  mathlib4_pr: 907
+  ported: true
+  source:
+    commit: e8638a0fcaf73e4500469f368ef9494e495099b3
+    repo: leanprover-community/mathlib
 data.nat.order.lemmas:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/Order/Lemmas.lean
+  mathlib4_pr: 927
+  ported: true
+  source:
+    commit: e8638a0fcaf73e4500469f368ef9494e495099b3
+    repo: leanprover-community/mathlib
 data.nat.pairing:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/Pairing.lean
+  mathlib4_pr: 1172
+  ported: true
+  source:
+    commit: 207cfac9fcd06138865b5d04f7091e46d9320432
+    repo: leanprover-community/mathlib
 data.nat.parity:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/Parity.lean
+  mathlib4_pr: 1661
+  ported: true
+  source:
+    commit: 8631e2d5ea77f6c13054d9151d82b83069680cb1
+    repo: leanprover-community/mathlib
 data.nat.part_enat:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/PartENat.lean
+  mathlib4_pr: 1892
+  ported: true
+  source:
+    commit: 114ff8a4a7935cb7531062200bff375e7b1d6d85
+    repo: leanprover-community/mathlib
 data.nat.periodic:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/Periodic.lean
+  mathlib4_pr: 2235
+  ported: true
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 data.nat.pow:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/Pow.lean
+  mathlib4_pr: 1050
+  ported: true
+  source:
+    commit: 3e00d81bdcbf77c8188bbd18f5524ddc3ed8cac6
+    repo: leanprover-community/mathlib
 data.nat.prime:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/Prime.lean
+  mathlib4_pr: 1156
+  ported: true
+  source:
+    commit: 8631e2d5ea77f6c13054d9151d82b83069680cb1
+    repo: leanprover-community/mathlib
 data.nat.prime_fin:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/PrimeFin.lean
+  mathlib4_pr: 1759
+  ported: true
+  source:
+    commit: d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
+    repo: leanprover-community/mathlib
 data.nat.prime_norm_num:
   comment:
     message: meta code, do not port directly, instead rewrite the tactic
-  ported: false
+  mathlib4_file: Mathlib/Tactic/NormNum/Prime.lean
+  mathlib4_pr: 3892
+  ported: true
+  source:
+    commit: 10b4e499f43088dd3bb7b5796184ad5216648ab1
+    repo: leanprover-community/mathlib
 data.nat.psub:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/PSub.lean
+  mathlib4_pr: 806
+  ported: true
+  source:
+    commit: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
+    repo: leanprover-community/mathlib
 data.nat.set:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/Set.lean
+  mathlib4_pr: 961
+  ported: true
+  source:
+    commit: cf9386b56953fb40904843af98b7a80757bbe7f9
+    repo: leanprover-community/mathlib
 data.nat.size:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/Size.lean
+  mathlib4_pr: 1140
+  ported: true
+  source:
+    commit: 18a5306c091183ac90884daa9373fa3b178e8607
+    repo: leanprover-community/mathlib
 data.nat.sqrt:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/Sqrt.lean
+  mathlib4_pr: 1142
+  ported: true
+  source:
+    commit: ba2245edf0c8bb155f1569fd9b9492a9b384cde6
+    repo: leanprover-community/mathlib
 data.nat.sqrt_norm_num:
   comment:
     message: meta code, do not port directly, instead rewrite the tactic
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/SqrtNormNum.lean
+  mathlib4_pr: 4678
+  ported: true
+  source:
+    commit: ca80c8b003dcb3f7dbe0017d2e951bc687b9ad3f
+    repo: leanprover-community/mathlib
 data.nat.squarefree:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/Squarefree.lean
+  mathlib4_pr: 4278
+  ported: true
+  source:
+    commit: 3c1368cac4abd5a5cbe44317ba7e87379d51ed88
+    repo: leanprover-community/mathlib
 data.nat.succ_pred:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/SuccPred.lean
+  mathlib4_pr: 1480
+  ported: true
+  source:
+    commit: a2d2e18906e2b62627646b5d5be856e6a642062f
+    repo: leanprover-community/mathlib
 data.nat.totient:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/Totient.lean
+  mathlib4_pr: 3156
+  ported: true
+  source:
+    commit: 5cc2dfdd3e92f340411acea4427d701dc7ed26f8
+    repo: leanprover-community/mathlib
 data.nat.units:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/Units.lean
+  mathlib4_pr: 805
+  ported: true
+  source:
+    commit: 2258b40dacd2942571c8ce136215350c702dc78f
+    repo: leanprover-community/mathlib
 data.nat.upto:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/Upto.lean
+  mathlib4_pr: 1020
+  ported: true
+  source:
+    commit: ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
+    repo: leanprover-community/mathlib
 data.nat.with_bot:
-  ported: false
+  mathlib4_file: Mathlib/Data/Nat/WithBot.lean
+  mathlib4_pr: 1255
+  ported: true
+  source:
+    commit: 966e0cf0685c9cedf8a3283ac69eef4d5f2eaca2
+    repo: leanprover-community/mathlib
 data.num.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/Num/Basic.lean
+  mathlib4_pr: 607
+  ported: true
+  source:
+    commit: c4658a649d216f57e99621708b09dcb3dcccbd23
+    repo: leanprover-community/mathlib
 data.num.bitwise:
-  ported: false
+  mathlib4_file: Mathlib/Data/Num/Bitwise.lean
+  mathlib4_pr: 1919
+  ported: true
+  source:
+    commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+    repo: leanprover-community/mathlib
 data.num.lemmas:
-  ported: false
+  mathlib4_file: Mathlib/Data/Num/Lemmas.lean
+  mathlib4_pr: 2784
+  ported: true
+  source:
+    commit: 2196ab363eb097c008d4497125e0dde23fb36db2
+    repo: leanprover-community/mathlib
 data.num.prime:
-  ported: false
+  mathlib4_file: Mathlib/Data/Num/Prime.lean
+  mathlib4_pr: 3386
+  ported: true
+  source:
+    commit: 58581d0fe523063f5651df0619be2bf65012a94a
+    repo: leanprover-community/mathlib
 data.opposite:
-  ported: false
+  mathlib4_file: Mathlib/Data/Opposite.lean
+  mathlib4_pr: 650
+  ported: true
+  source:
+    commit: 99e8971dc62f1f7ecf693d75e75fbbabd55849de
+    repo: leanprover-community/mathlib
 data.option.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/Option/Basic.lean
+  mathlib4_pr: 137
+  ported: true
+  source:
+    commit: f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
+    repo: leanprover-community/mathlib
 data.option.defs:
-  ported: false
+  mathlib4_file: Mathlib/Data/Option/Defs.lean
+  mathlib4_pr: 137
+  ported: true
+  source:
+    commit: c4658a649d216f57e99621708b09dcb3dcccbd23
+    repo: leanprover-community/mathlib
 data.option.n_ary:
-  ported: false
+  mathlib4_file: Mathlib/Data/Option/NAry.lean
+  mathlib4_pr: 656
+  ported: true
+  source:
+    commit: 995b47e555f1b6297c7cf16855f1023e355219fb
+    repo: leanprover-community/mathlib
 data.ordmap.ordnode:
-  ported: false
+  mathlib4_file: Mathlib/Data/Ordmap/Ordnode.lean
+  mathlib4_pr: 1455
+  ported: true
+  source:
+    commit: dd71334db81d0bd444af1ee339a29298bef40734
+    repo: leanprover-community/mathlib
 data.ordmap.ordset:
-  ported: false
+  mathlib4_file: Mathlib/Data/Ordmap/Ordset.lean
+  mathlib4_pr: 4541
+  ported: true
+  source:
+    commit: 47b51515e69f59bca5cf34ef456e6000fe205a69
+    repo: leanprover-community/mathlib
 data.part:
-  ported: false
+  mathlib4_file: Mathlib/Data/Part.lean
+  mathlib4_pr: 1007
+  ported: true
+  source:
+    commit: 80c43012d26f63026d362c3aba28f3c3bafb07e6
+    repo: leanprover-community/mathlib
 data.pequiv:
-  ported: false
+  mathlib4_file: Mathlib/Data/PEquiv.lean
+  mathlib4_pr: 1008
+  ported: true
+  source:
+    commit: 7c3269ca3fa4c0c19e4d127cd7151edbdbf99ed4
+    repo: leanprover-community/mathlib
 data.pfun:
-  ported: false
+  mathlib4_file: Mathlib/Data/PFun.lean
+  mathlib4_pr: 1179
+  ported: true
+  source:
+    commit: 207cfac9fcd06138865b5d04f7091e46d9320432
+    repo: leanprover-community/mathlib
 data.pfunctor.multivariate.M:
-  ported: false
+  mathlib4_file: Mathlib/Data/PFunctor/Multivariate/M.lean
+  mathlib4_pr: 2362
+  ported: true
+  source:
+    commit: 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
+    repo: leanprover-community/mathlib
 data.pfunctor.multivariate.W:
-  ported: false
+  mathlib4_file: Mathlib/Data/PFunctor/Multivariate/W.lean
+  mathlib4_pr: 2233
+  ported: true
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 data.pfunctor.multivariate.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/PFunctor/Multivariate/Basic.lean
+  mathlib4_pr: 1835
+  ported: true
+  source:
+    commit: e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
+    repo: leanprover-community/mathlib
 data.pfunctor.univariate.M:
-  ported: false
+  mathlib4_file: Mathlib/Data/PFunctor/Univariate/M.lean
+  mathlib4_pr: 1834
+  ported: true
+  source:
+    commit: 8631e2d5ea77f6c13054d9151d82b83069680cb1
+    repo: leanprover-community/mathlib
 data.pfunctor.univariate.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/PFunctor/Univariate/Basic.lean
+  mathlib4_pr: 1823
+  ported: true
+  source:
+    commit: 8631e2d5ea77f6c13054d9151d82b83069680cb1
+    repo: leanprover-community/mathlib
 data.pi.algebra:
-  ported: false
+  mathlib4_file: Mathlib/Data/Pi/Algebra.lean
+  mathlib4_pr: 564
+  ported: true
+  source:
+    commit: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
+    repo: leanprover-community/mathlib
 data.pi.interval:
-  ported: false
+  mathlib4_file: Mathlib/Data/Pi/Interval.lean
+  mathlib4_pr: 2177
+  ported: true
+  source:
+    commit: d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
+    repo: leanprover-community/mathlib
 data.pi.lex:
-  ported: false
+  mathlib4_file: Mathlib/Data/Pi/Lex.lean
+  mathlib4_pr: 1104
+  ported: true
+  source:
+    commit: 6623e6af705e97002a9054c1c05a980180276fc1
+    repo: leanprover-community/mathlib
 data.pnat.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/PNat/Basic.lean
+  mathlib4_pr: 1144
+  ported: true
+  source:
+    commit: 172bf2812857f5e56938cc148b7a539f52f84ca9
+    repo: leanprover-community/mathlib
 data.pnat.defs:
-  ported: false
+  mathlib4_file: Mathlib/Data/PNat/Defs.lean
+  mathlib4_pr: 604
+  ported: true
+  source:
+    commit: c4658a649d216f57e99621708b09dcb3dcccbd23
+    repo: leanprover-community/mathlib
 data.pnat.factors:
-  ported: false
+  mathlib4_file: Mathlib/Data/PNat/Factors.lean
+  mathlib4_pr: 1830
+  ported: true
+  source:
+    commit: e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
+    repo: leanprover-community/mathlib
 data.pnat.find:
-  ported: false
+  mathlib4_file: Mathlib/Data/PNat/Find.lean
+  mathlib4_pr: 1220
+  ported: true
+  source:
+    commit: 207cfac9fcd06138865b5d04f7091e46d9320432
+    repo: leanprover-community/mathlib
 data.pnat.interval:
-  ported: false
+  mathlib4_file: Mathlib/Data/PNat/Interval.lean
+  mathlib4_pr: 1894
+  ported: true
+  source:
+    commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+    repo: leanprover-community/mathlib
 data.pnat.prime:
-  ported: false
+  mathlib4_file: Mathlib/Data/PNat/Prime.lean
+  mathlib4_pr: 1270
+  ported: true
+  source:
+    commit: 09597669f02422ed388036273d8848119699c22f
+    repo: leanprover-community/mathlib
 data.pnat.xgcd:
-  ported: false
+  mathlib4_file: Mathlib/Data/PNat/Xgcd.lean
+  mathlib4_pr: 1408
+  ported: true
+  source:
+    commit: 6afc9b06856ad973f6a2619e3e8a0a8d537a58f2
+    repo: leanprover-community/mathlib
 data.polynomial.algebra_map:
-  ported: false
+  mathlib4_file: Mathlib/Data/Polynomial/AlgebraMap.lean
+  mathlib4_pr: 2822
+  ported: true
+  source:
+    commit: e064a7bf82ad94c3c17b5128bbd860d1ec34874e
+    repo: leanprover-community/mathlib
 data.polynomial.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/Polynomial/Basic.lean
+  mathlib4_pr: 2620
+  ported: true
+  source:
+    commit: 949dc57e616a621462062668c9f39e4e17b64b69
+    repo: leanprover-community/mathlib
 data.polynomial.cancel_leads:
   comment:
     message: Relies on `compute_degree_le` tactic which is not yet implemented
-  ported: false
+  mathlib4_file: Mathlib/Data/Polynomial/CancelLeads.lean
+  mathlib4_pr: 2730
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 data.polynomial.cardinal:
-  ported: false
+  mathlib4_file: Mathlib/Data/Polynomial/Cardinal.lean
+  mathlib4_pr: 2627
+  ported: true
+  source:
+    commit: 62c0a4ef1441edb463095ea02a06e87f3dfe135c
+    repo: leanprover-community/mathlib
 data.polynomial.coeff:
-  ported: false
+  mathlib4_file: Mathlib/Data/Polynomial/Coeff.lean
+  mathlib4_pr: 2624
+  ported: true
+  source:
+    commit: 2651125b48fc5c170ab1111afd0817c903b1fc6c
+    repo: leanprover-community/mathlib
 data.polynomial.degree.card_pow_degree:
-  ported: false
+  mathlib4_file: Mathlib/Data/Polynomial/Degree/CardPowDegree.lean
+  mathlib4_pr: 3134
+  ported: true
+  source:
+    commit: 85d9f2189d9489f9983c0d01536575b0233bd305
+    repo: leanprover-community/mathlib
 data.polynomial.degree.definitions:
-  ported: false
+  mathlib4_file: Mathlib/Data/Polynomial/Degree/Definitions.lean
+  mathlib4_pr: 2631
+  ported: true
+  source:
+    commit: 808ea4ebfabeb599f21ec4ae87d6dc969597887f
+    repo: leanprover-community/mathlib
 data.polynomial.degree.lemmas:
-  ported: false
+  mathlib4_file: Mathlib/Data/Polynomial/Degree/Lemmas.lean
+  mathlib4_pr: 2723
+  ported: true
+  source:
+    commit: 728baa2f54e6062c5879a3e397ac6bac323e506f
+    repo: leanprover-community/mathlib
 data.polynomial.degree.trailing_degree:
-  ported: false
+  mathlib4_file: Mathlib/Data/Polynomial/Degree/TrailingDegree.lean
+  mathlib4_pr: 2722
+  ported: true
+  source:
+    commit: 302eab4f46abb63de520828de78c04cb0f9b5836
+    repo: leanprover-community/mathlib
 data.polynomial.denoms_clearable:
-  ported: false
+  mathlib4_file: Mathlib/Data/Polynomial/DenomsClearable.lean
+  mathlib4_pr: 2978
+  ported: true
+  source:
+    commit: 85d9f2189d9489f9983c0d01536575b0233bd305
+    repo: leanprover-community/mathlib
 data.polynomial.derivative:
-  ported: false
+  mathlib4_file: Mathlib/Data/Polynomial/Derivative.lean
+  mathlib4_pr: 2725
+  ported: true
+  source:
+    commit: bbeb185db4ccee8ed07dc48449414ebfa39cb821
+    repo: leanprover-community/mathlib
 data.polynomial.div:
-  ported: false
+  mathlib4_file: Mathlib/Data/Polynomial/Div.lean
+  mathlib4_pr: 2975
+  ported: true
+  source:
+    commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
+    repo: leanprover-community/mathlib
 data.polynomial.erase_lead:
-  ported: false
+  mathlib4_file: Mathlib/Data/Polynomial/EraseLead.lean
+  mathlib4_pr: 2721
+  ported: true
+  source:
+    commit: fa256f00ce018e7b40e1dc756e403c86680bf448
+    repo: leanprover-community/mathlib
 data.polynomial.eval:
-  ported: false
+  mathlib4_file: Mathlib/Data/Polynomial/Eval.lean
+  mathlib4_pr: 2645
+  ported: true
+  source:
+    commit: 728baa2f54e6062c5879a3e397ac6bac323e506f
+    repo: leanprover-community/mathlib
 data.polynomial.expand:
-  ported: false
+  mathlib4_file: Mathlib/Data/Polynomial/Expand.lean
+  mathlib4_pr: 4083
+  ported: true
+  source:
+    commit: bbeb185db4ccee8ed07dc48449414ebfa39cb821
+    repo: leanprover-community/mathlib
 data.polynomial.field_division:
-  ported: false
+  mathlib4_file: Mathlib/Data/Polynomial/FieldDivision.lean
+  mathlib4_pr: 3057
+  ported: true
+  source:
+    commit: bbeb185db4ccee8ed07dc48449414ebfa39cb821
+    repo: leanprover-community/mathlib
 data.polynomial.hasse_deriv:
-  ported: false
+  mathlib4_file: Mathlib/Data/Polynomial/HasseDeriv.lean
+  mathlib4_pr: 2842
+  ported: true
+  source:
+    commit: a148d797a1094ab554ad4183a4ad6f130358ef64
+    repo: leanprover-community/mathlib
 data.polynomial.identities:
-  ported: false
+  mathlib4_file: Mathlib/Data/Polynomial/Identities.lean
+  mathlib4_pr: 2914
+  ported: true
+  source:
+    commit: 4e1eeebe63ac6d44585297e89c6e7ee5cbda487a
+    repo: leanprover-community/mathlib
 data.polynomial.induction:
-  ported: false
+  mathlib4_file: Mathlib/Data/Polynomial/Induction.lean
+  mathlib4_pr: 2628
+  ported: true
+  source:
+    commit: 63417e01fbc711beaf25fa73b6edb395c0cfddd0
+    repo: leanprover-community/mathlib
 data.polynomial.inductions:
-  ported: false
+  mathlib4_file: Mathlib/Data/Polynomial/Inductions.lean
+  mathlib4_pr: 2747
+  ported: true
+  source:
+    commit: 57e09a1296bfb4330ddf6624f1028ba186117d82
+    repo: leanprover-community/mathlib
 data.polynomial.integral_normalization:
-  ported: false
+  mathlib4_file: Mathlib/Data/Polynomial/IntegralNormalization.lean
+  mathlib4_pr: 2833
+  ported: true
+  source:
+    commit: 6f401acf4faec3ab9ab13a42789c4f68064a61cd
+    repo: leanprover-community/mathlib
 data.polynomial.laurent:
-  ported: false
+  mathlib4_file: Mathlib/Data/Polynomial/Laurent.lean
+  mathlib4_pr: 2953
+  ported: true
+  source:
+    commit: 831c494092374cfe9f50591ed0ac81a25efc5b86
+    repo: leanprover-community/mathlib
 data.polynomial.lifts:
-  ported: false
+  mathlib4_file: Mathlib/Data/Polynomial/Lifts.lean
+  mathlib4_pr: 2835
+  ported: true
+  source:
+    commit: 63417e01fbc711beaf25fa73b6edb395c0cfddd0
+    repo: leanprover-community/mathlib
 data.polynomial.mirror:
-  ported: false
+  mathlib4_file: Mathlib/Data/Polynomial/Mirror.lean
+  mathlib4_pr: 3130
+  ported: true
+  source:
+    commit: 2196ab363eb097c008d4497125e0dde23fb36db2
+    repo: leanprover-community/mathlib
 data.polynomial.module:
-  ported: false
+  mathlib4_file: Mathlib/Data/Polynomial/Module.lean
+  mathlib4_pr: 3407
+  ported: true
+  source:
+    commit: 63417e01fbc711beaf25fa73b6edb395c0cfddd0
+    repo: leanprover-community/mathlib
 data.polynomial.monic:
-  ported: false
+  mathlib4_file: Mathlib/Data/Polynomial/Monic.lean
+  mathlib4_pr: 2745
+  ported: true
+  source:
+    commit: cbdf7b565832144d024caa5a550117c6df0204a5
+    repo: leanprover-community/mathlib
 data.polynomial.monomial:
-  ported: false
+  mathlib4_file: Mathlib/Data/Polynomial/Monomial.lean
+  mathlib4_pr: 2623
+  ported: true
+  source:
+    commit: 220f71ba506c8958c9b41bd82226b3d06b0991e8
+    repo: leanprover-community/mathlib
 data.polynomial.partial_fractions:
-  ported: false
+  mathlib4_file: Mathlib/Data/Polynomial/PartialFractions.lean
+  mathlib4_pr: 3133
+  ported: true
+  source:
+    commit: 6e70e0d419bf686784937d64ed4bfde866ff229e
+    repo: leanprover-community/mathlib
 data.polynomial.reverse:
-  ported: false
+  mathlib4_file: Mathlib/Data/Polynomial/Reverse.lean
+  mathlib4_pr: 2729
+  ported: true
+  source:
+    commit: 44de64f183393284a16016dfb2a48ac97382f2bd
+    repo: leanprover-community/mathlib
 data.polynomial.ring_division:
-  ported: false
+  mathlib4_file: Mathlib/Data/Polynomial/RingDivision.lean
+  mathlib4_pr: 3029
+  ported: true
+  source:
+    commit: 517cc149e0b515d2893baa376226ed10feb319c7
+    repo: leanprover-community/mathlib
 data.polynomial.splits:
-  ported: false
+  mathlib4_file: Mathlib/Data/Polynomial/Splits.lean
+  mathlib4_pr: 3107
+  ported: true
+  source:
+    commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
+    repo: leanprover-community/mathlib
 data.polynomial.taylor:
-  ported: false
+  mathlib4_file: Mathlib/Data/Polynomial/Taylor.lean
+  mathlib4_pr: 2850
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 data.polynomial.unit_trinomial:
   ported: false
 data.prod.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/Prod/Basic.lean
+  mathlib4_pr: 545
+  ported: true
+  source:
+    commit: bd9851ca476957ea4549eb19b40e7b5ade9428cc
+    repo: leanprover-community/mathlib
 data.prod.lex:
-  ported: false
+  mathlib4_file: Mathlib/Data/Prod/Lex.lean
+  mathlib4_pr: 783
+  ported: true
+  source:
+    commit: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
+    repo: leanprover-community/mathlib
 data.prod.pprod:
-  ported: false
+  mathlib4_file: Mathlib/Data/Prod/PProd.lean
+  mathlib4_pr: 496
+  ported: true
+  source:
+    commit: c4658a649d216f57e99621708b09dcb3dcccbd23
+    repo: leanprover-community/mathlib
 data.prod.tprod:
-  ported: false
+  mathlib4_file: Mathlib/Data/Prod/TProd.lean
+  mathlib4_pr: 1464
+  ported: true
+  source:
+    commit: c227d107bbada5d0d9d20287e3282c0a7f1651a0
+    repo: leanprover-community/mathlib
 data.psigma.order:
-  ported: false
+  mathlib4_file: Mathlib/Data/PSigma/Order.lean
+  mathlib4_pr: 815
+  ported: true
+  source:
+    commit: 62a5626868683c104774de8d85b9855234ac807c
+    repo: leanprover-community/mathlib
 data.qpf.multivariate.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/QPF/Multivariate/Basic.lean
+  mathlib4_pr: 2223
+  ported: true
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 data.qpf.multivariate.constructions.cofix:
   labels:
   - color: cc317c
@@ -3605,47 +11018,147 @@ data.qpf.multivariate.constructions.cofix:
     commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
     repo: leanprover-community/mathlib
 data.qpf.multivariate.constructions.comp:
-  ported: false
+  mathlib4_file: Mathlib/Data/QPF/Multivariate/Constructions/Comp.lean
+  mathlib4_pr: 2228
+  ported: true
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 data.qpf.multivariate.constructions.const:
-  ported: false
+  mathlib4_file: Mathlib/Data/QPF/Multivariate/Constructions/Const.lean
+  mathlib4_pr: 2224
+  ported: true
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 data.qpf.multivariate.constructions.fix:
-  ported: false
+  mathlib4_file: Mathlib/Data/QPF/Multivariate/Constructions/Fix.lean
+  mathlib4_pr: 2409
+  ported: true
+  source:
+    commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
+    repo: leanprover-community/mathlib
 data.qpf.multivariate.constructions.prj:
-  ported: false
+  mathlib4_file: Mathlib/Data/QPF/Multivariate/Constructions/Prj.lean
+  mathlib4_pr: 2226
+  ported: true
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 data.qpf.multivariate.constructions.quot:
-  ported: false
+  mathlib4_file: Mathlib/Data/QPF/Multivariate/Constructions/Quot.lean
+  mathlib4_pr: 2227
+  ported: true
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 data.qpf.multivariate.constructions.sigma:
-  ported: false
+  mathlib4_file: Mathlib/Data/QPF/Multivariate/Constructions/Sigma.lean
+  mathlib4_pr: 2225
+  ported: true
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 data.qpf.univariate.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/QPF/Univariate/Basic.lean
+  mathlib4_pr: 3470
+  ported: true
+  source:
+    commit: 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
+    repo: leanprover-community/mathlib
 data.quot:
-  ported: false
+  mathlib4_file: Mathlib/Data/Quot.lean
+  mathlib4_pr: 559
+  ported: true
+  source:
+    commit: 6ed6abbde29b8f630001a1b481603f657a3384f1
+    repo: leanprover-community/mathlib
 data.rat.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/Rat/Basic.lean
+  mathlib4_pr: 998
+  ported: true
+  source:
+    commit: a59dad53320b73ef180174aae867addd707ef00e
+    repo: leanprover-community/mathlib
 data.rat.big_operators:
-  ported: false
+  mathlib4_file: Mathlib/Data/Rat/BigOperators.lean
+  mathlib4_pr: 1660
+  ported: true
+  source:
+    commit: 008205aa645b3f194c1da47025c5f110c8406eab
+    repo: leanprover-community/mathlib
 data.rat.cast:
-  ported: false
+  mathlib4_file: Mathlib/Data/Rat/Cast.lean
+  mathlib4_pr: 1261
+  ported: true
+  source:
+    commit: acebd8d49928f6ed8920e502a6c90674e75bd441
+    repo: leanprover-community/mathlib
 data.rat.defs:
-  ported: false
+  mathlib4_file: Mathlib/Data/Rat/Defs.lean
+  mathlib4_pr: 733
+  ported: true
+  source:
+    commit: 18a5306c091183ac90884daa9373fa3b178e8607
+    repo: leanprover-community/mathlib
 data.rat.denumerable:
-  ported: false
+  mathlib4_file: Mathlib/Data/Rat/Denumerable.lean
+  mathlib4_pr: 2197
+  ported: true
+  source:
+    commit: dde670c9a3f503647fd5bfdf1037bad526d3397a
+    repo: leanprover-community/mathlib
 data.rat.encodable:
-  ported: false
+  mathlib4_file: Mathlib/Data/Rat/Encodable.lean
+  mathlib4_pr: 1569
+  ported: true
+  source:
+    commit: 9003f28797c0664a49e4179487267c494477d853
+    repo: leanprover-community/mathlib
 data.rat.floor:
-  ported: false
+  mathlib4_file: Mathlib/Data/Rat/Floor.lean
+  mathlib4_pr: 1418
+  ported: true
+  source:
+    commit: e1bccd6e40ae78370f01659715d3c948716e3b7e
+    repo: leanprover-community/mathlib
 data.rat.init:
-  ported: false
+  mathlib4_file: Mathlib/Data/Rat/Init.lean
+  mathlib4_pr: 695
+  ported: true
+  source:
+    commit: f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
+    repo: leanprover-community/mathlib
 data.rat.lemmas:
-  ported: false
+  mathlib4_file: Mathlib/Data/Rat/Lemmas.lean
+  mathlib4_pr: 1138
+  ported: true
+  source:
+    commit: 550b58538991c8977703fdeb7c9d51a5aa27df11
+    repo: leanprover-community/mathlib
 data.rat.meta_defs:
   ported: false
 data.rat.nnrat:
-  ported: false
+  mathlib4_file: Mathlib/Data/Rat/NNRat.lean
+  mathlib4_pr: 2392
+  ported: true
+  source:
+    commit: b3f4f007a962e3787aa0f3b5c7942a1317f7d88e
+    repo: leanprover-community/mathlib
 data.rat.order:
-  ported: false
+  mathlib4_file: Mathlib/Data/Rat/Order.lean
+  mathlib4_pr: 733
+  ported: true
+  source:
+    commit: a59dad53320b73ef180174aae867addd707ef00e
+    repo: leanprover-community/mathlib
 data.rat.sqrt:
-  ported: false
+  mathlib4_file: Mathlib/Data/Rat/Sqrt.lean
+  mathlib4_pr: 1252
+  ported: true
+  source:
+    commit: 46a64b5b4268c594af770c44d9e502afc6a515cb
+    repo: leanprover-community/mathlib
 data.rbmap.basic:
   comment:
     message: essentially already ported to Std4
@@ -3692,207 +11205,692 @@ data.rbtree.min_max:
     should_port: false
   ported: false
 data.real.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/Real/Basic.lean
+  mathlib4_pr: 1514
+  ported: true
+  source:
+    commit: cb42593171ba005beaaf4549fcfe0dece9ada4c9
+    repo: leanprover-community/mathlib
 data.real.cardinality:
-  ported: false
+  mathlib4_file: Mathlib/Data/Real/Cardinality.lean
+  mathlib4_pr: 3312
+  ported: true
+  source:
+    commit: 7e7aaccf9b0182576cabdde36cf1b5ad3585b70d
+    repo: leanprover-community/mathlib
 data.real.cau_seq:
-  ported: false
+  mathlib4_file: Mathlib/Data/Real/CauSeq.lean
+  mathlib4_pr: 1124
+  ported: true
+  source:
+    commit: 9116dd6709f303dcf781632e15fdef382b0fc579
+    repo: leanprover-community/mathlib
 data.real.cau_seq_completion:
-  ported: false
+  mathlib4_file: Mathlib/Data/Real/CauSeqCompletion.lean
+  mathlib4_pr: 1440
+  ported: true
+  source:
+    commit: cf4c49c445991489058260d75dae0ff2b1abca28
+    repo: leanprover-community/mathlib
 data.real.conjugate_exponents:
-  ported: false
+  mathlib4_file: Mathlib/Data/Real/ConjugateExponents.lean
+  mathlib4_pr: 2411
+  ported: true
+  source:
+    commit: 2196ab363eb097c008d4497125e0dde23fb36db2
+    repo: leanprover-community/mathlib
 data.real.enat_ennreal:
-  ported: false
+  mathlib4_file: Mathlib/Data/Real/ENatENNReal.lean
+  mathlib4_pr: 2529
+  ported: true
+  source:
+    commit: 53b216bcc1146df1c4a0a86877890ea9f1f01589
+    repo: leanprover-community/mathlib
 data.real.ennreal:
-  ported: false
+  mathlib4_file: Mathlib/Data/Real/ENNReal.lean
+  mathlib4_pr: 2388
+  ported: true
+  source:
+    commit: bc91ed7093bf098d253401e69df601fc33dde156
+    repo: leanprover-community/mathlib
 data.real.ereal:
-  ported: false
+  mathlib4_file: Mathlib/Data/Real/EReal.lean
+  mathlib4_pr: 2501
+  ported: true
+  source:
+    commit: 2196ab363eb097c008d4497125e0dde23fb36db2
+    repo: leanprover-community/mathlib
 data.real.golden_ratio:
-  ported: false
+  mathlib4_file: Mathlib/Data/Real/GoldenRatio.lean
+  mathlib4_pr: 4332
+  ported: true
+  source:
+    commit: 2196ab363eb097c008d4497125e0dde23fb36db2
+    repo: leanprover-community/mathlib
 data.real.hyperreal:
-  ported: false
+  mathlib4_file: Mathlib/Data/Real/Hyperreal.lean
+  mathlib4_pr: 3586
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 data.real.irrational:
-  ported: false
+  mathlib4_file: Mathlib/Data/Real/Irrational.lean
+  mathlib4_pr: 4234
+  ported: true
+  source:
+    commit: 7e7aaccf9b0182576cabdde36cf1b5ad3585b70d
+    repo: leanprover-community/mathlib
 data.real.nnreal:
-  ported: false
+  mathlib4_file: Mathlib/Data/Real/NNReal.lean
+  mathlib4_pr: 2234
+  ported: true
+  source:
+    commit: de29c328903507bb7aff506af9135f4bdaf1849c
+    repo: leanprover-community/mathlib
 data.real.pi.bounds:
   ported: false
 data.real.pi.leibniz:
-  ported: false
+  mathlib4_file: Mathlib/Data/Real/Pi/Leibniz.lean
+  mathlib4_pr: 4766
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 data.real.pi.wallis:
   ported: false
 data.real.pointwise:
-  ported: false
+  mathlib4_file: Mathlib/Data/Real/Pointwise.lean
+  mathlib4_pr: 2196
+  ported: true
+  source:
+    commit: dde670c9a3f503647fd5bfdf1037bad526d3397a
+    repo: leanprover-community/mathlib
 data.real.sign:
-  ported: false
+  mathlib4_file: Mathlib/Data/Real/Sign.lean
+  mathlib4_pr: 1618
+  ported: true
+  source:
+    commit: 9003f28797c0664a49e4179487267c494477d853
+    repo: leanprover-community/mathlib
 data.real.sqrt:
-  ported: false
+  mathlib4_file: Mathlib/Data/Real/Sqrt.lean
+  mathlib4_pr: 2674
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 data.rel:
-  ported: false
+  mathlib4_file: Mathlib/Data/Rel.lean
+  mathlib4_pr: 1134
+  ported: true
+  source:
+    commit: 706d88f2b8fdfeb0b22796433d7a6c1a010af9f2
+    repo: leanprover-community/mathlib
 data.semiquot:
-  ported: false
+  mathlib4_file: Mathlib/Data/Semiquot.lean
+  mathlib4_pr: 1275
+  ported: true
+  source:
+    commit: 09597669f02422ed388036273d8848119699c22f
+    repo: leanprover-community/mathlib
 data.seq.computation:
-  ported: false
+  mathlib4_file: Mathlib/Data/Seq/Computation.lean
+  mathlib4_pr: 1216
+  ported: true
+  source:
+    commit: 1f0096e6caa61e9c849ec2adbd227e960e9dff58
+    repo: leanprover-community/mathlib
 data.seq.parallel:
-  ported: false
+  mathlib4_file: Mathlib/Data/Seq/Parallel.lean
+  mathlib4_pr: 3512
+  ported: true
+  source:
+    commit: a7e36e48519ab281320c4d192da6a7b348ce40ad
+    repo: leanprover-community/mathlib
 data.seq.seq:
-  ported: false
+  mathlib4_file: Mathlib/Data/Seq/Seq.lean
+  mathlib4_pr: 3187
+  ported: true
+  source:
+    commit: a7e36e48519ab281320c4d192da6a7b348ce40ad
+    repo: leanprover-community/mathlib
 data.seq.wseq:
-  ported: false
+  mathlib4_file: Mathlib/Data/Seq/WSeq.lean
+  mathlib4_pr: 3405
+  ported: true
+  source:
+    commit: a7e36e48519ab281320c4d192da6a7b348ce40ad
+    repo: leanprover-community/mathlib
 data.set.Union_lift:
-  ported: false
+  mathlib4_file: Mathlib/Data/Set/UnionLift.lean
+  mathlib4_pr: 1193
+  ported: true
+  source:
+    commit: 5a4ea8453f128345f73cc656e80a49de2a54f481
+    repo: leanprover-community/mathlib
 data.set.accumulate:
-  ported: false
+  mathlib4_file: Mathlib/Data/Set/Accumulate.lean
+  mathlib4_pr: 1210
+  ported: true
+  source:
+    commit: 207cfac9fcd06138865b5d04f7091e46d9320432
+    repo: leanprover-community/mathlib
 data.set.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/Set/Basic.lean
+  mathlib4_pr: 892
+  ported: true
+  source:
+    commit: 9ac7c0c8c4d7a535ec3e5b34b8859aab9233b2f4
+    repo: leanprover-community/mathlib
 data.set.bool_indicator:
-  ported: false
+  mathlib4_file: Mathlib/Data/Set/BoolIndicator.lean
+  mathlib4_pr: 988
+  ported: true
+  source:
+    commit: fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
+    repo: leanprover-community/mathlib
 data.set.constructions:
-  ported: false
+  mathlib4_file: Mathlib/Data/Set/Constructions.lean
+  mathlib4_pr: 1585
+  ported: true
+  source:
+    commit: 9003f28797c0664a49e4179487267c494477d853
+    repo: leanprover-community/mathlib
 data.set.countable:
-  ported: false
+  mathlib4_file: Mathlib/Data/Set/Countable.lean
+  mathlib4_pr: 1788
+  ported: true
+  source:
+    commit: 1f0096e6caa61e9c849ec2adbd227e960e9dff58
+    repo: leanprover-community/mathlib
 data.set.enumerate:
-  ported: false
+  mathlib4_file: Mathlib/Data/Set/Enumerate.lean
+  mathlib4_pr: 1041
+  ported: true
+  source:
+    commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
+    repo: leanprover-community/mathlib
 data.set.equitable:
-  ported: false
+  mathlib4_file: Mathlib/Data/Set/Equitable.lean
+  mathlib4_pr: 1809
+  ported: true
+  source:
+    commit: 8631e2d5ea77f6c13054d9151d82b83069680cb1
+    repo: leanprover-community/mathlib
 data.set.finite:
-  ported: false
+  mathlib4_file: Mathlib/Data/Set/Finite.lean
+  mathlib4_pr: 1734
+  ported: true
+  source:
+    commit: 5bb9fffd23f9f65b367f5d451da18cc60bf47335
+    repo: leanprover-community/mathlib
 data.set.function:
-  ported: false
+  mathlib4_file: Mathlib/Data/Set/Function.lean
+  mathlib4_pr: 1035
+  ported: true
+  source:
+    commit: 996b0ff959da753a555053a480f36e5f264d4207
+    repo: leanprover-community/mathlib
 data.set.functor:
-  ported: false
+  mathlib4_file: Mathlib/Data/Set/Functor.lean
+  mathlib4_pr: 1178
+  ported: true
+  source:
+    commit: 207cfac9fcd06138865b5d04f7091e46d9320432
+    repo: leanprover-community/mathlib
 data.set.image:
-  ported: false
+  mathlib4_file: Mathlib/Data/Set/Image.lean
+  mathlib4_pr: 949
+  ported: true
+  source:
+    commit: 4550138052d0a416b700c27056d492e2ef53214e
+    repo: leanprover-community/mathlib
 data.set.intervals.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/Set/Intervals/Basic.lean
+  mathlib4_pr: 1033
+  ported: true
+  source:
+    commit: 4367b192b58a665b6f18773f73eb492eb4df7990
+    repo: leanprover-community/mathlib
 data.set.intervals.disjoint:
-  ported: false
+  mathlib4_file: Mathlib/Data/Set/Intervals/Disjoint.lean
+  mathlib4_pr: 1198
+  ported: true
+  source:
+    commit: 207cfac9fcd06138865b5d04f7091e46d9320432
+    repo: leanprover-community/mathlib
 data.set.intervals.group:
-  ported: false
+  mathlib4_file: Mathlib/Data/Set/Intervals/Group.lean
+  mathlib4_pr: 1038
+  ported: true
+  source:
+    commit: c227d107bbada5d0d9d20287e3282c0a7f1651a0
+    repo: leanprover-community/mathlib
 data.set.intervals.infinite:
-  ported: false
+  mathlib4_file: Mathlib/Data/Set/Intervals/Infinite.lean
+  mathlib4_pr: 1792
+  ported: true
+  source:
+    commit: 1f0096e6caa61e9c849ec2adbd227e960e9dff58
+    repo: leanprover-community/mathlib
 data.set.intervals.instances:
-  ported: false
+  mathlib4_file: Mathlib/Data/Set/Intervals/Instances.lean
+  mathlib4_pr: 1068
+  ported: true
+  source:
+    commit: d012cd09a9b256d870751284dd6a29882b0be105
+    repo: leanprover-community/mathlib
 data.set.intervals.iso_Ioo:
-  ported: false
+  mathlib4_file: Mathlib/Data/Set/Intervals/IsoIoo.lean
+  mathlib4_pr: 1321
+  ported: true
+  source:
+    commit: 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
+    repo: leanprover-community/mathlib
 data.set.intervals.monoid:
-  ported: false
+  mathlib4_file: Mathlib/Data/Set/Intervals/Monoid.lean
+  mathlib4_pr: 1039
+  ported: true
+  source:
+    commit: aba57d4d3dae35460225919dcd82fe91355162f9
+    repo: leanprover-community/mathlib
 data.set.intervals.monotone:
-  ported: false
+  mathlib4_file: Mathlib/Data/Set/Intervals/Monotone.lean
+  mathlib4_pr: 1294
+  ported: true
+  source:
+    commit: 4d06b17aea8cf2e220f0b0aa46cd0231593c5c97
+    repo: leanprover-community/mathlib
 data.set.intervals.ord_connected:
-  ported: false
+  mathlib4_file: Mathlib/Data/Set/Intervals/OrdConnected.lean
+  mathlib4_pr: 1186
+  ported: true
+  source:
+    commit: 76de8ae01554c3b37d66544866659ff174e66e1f
+    repo: leanprover-community/mathlib
 data.set.intervals.ord_connected_component:
-  ported: false
+  mathlib4_file: Mathlib/Data/Set/Intervals/OrdConnectedComponent.lean
+  mathlib4_pr: 1303
+  ported: true
+  source:
+    commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
+    repo: leanprover-community/mathlib
 data.set.intervals.order_iso:
-  ported: false
+  mathlib4_file: Mathlib/Data/Set/Intervals/OrderIso.lean
+  mathlib4_pr: 1067
+  ported: true
+  source:
+    commit: d012cd09a9b256d870751284dd6a29882b0be105
+    repo: leanprover-community/mathlib
 data.set.intervals.pi:
-  ported: false
+  mathlib4_file: Mathlib/Data/Set/Intervals/Pi.lean
+  mathlib4_pr: 1223
+  ported: true
+  source:
+    commit: e4bc74cbaf429d706cb9140902f7ca6c431e75a4
+    repo: leanprover-community/mathlib
 data.set.intervals.proj_Icc:
-  ported: false
+  mathlib4_file: Mathlib/Data/Set/Intervals/ProjIcc.lean
+  mathlib4_pr: 1051
+  ported: true
+  source:
+    commit: 42e9a1fd3a99e10f82830349ba7f4f10e8961c2a
+    repo: leanprover-community/mathlib
 data.set.intervals.surj_on:
-  ported: false
+  mathlib4_file: Mathlib/Data/Set/Intervals/SurjOn.lean
+  mathlib4_pr: 1064
+  ported: true
+  source:
+    commit: a59dad53320b73ef180174aae867addd707ef00e
+    repo: leanprover-community/mathlib
 data.set.intervals.unordered_interval:
-  ported: false
+  mathlib4_file: Mathlib/Data/Set/Intervals/UnorderedInterval.lean
+  mathlib4_pr: 1062
+  ported: true
+  source:
+    commit: 4020ddee5b4580a409bfda7d2f42726ce86ae674
+    repo: leanprover-community/mathlib
 data.set.intervals.with_bot_top:
-  ported: false
+  mathlib4_file: Mathlib/Data/Set/Intervals/WithBotTop.lean
+  mathlib4_pr: 1072
+  ported: true
+  source:
+    commit: d012cd09a9b256d870751284dd6a29882b0be105
+    repo: leanprover-community/mathlib
 data.set.lattice:
-  ported: false
+  mathlib4_file: Mathlib/Data/Set/Lattice.lean
+  mathlib4_pr: 1121
+  ported: true
+  source:
+    commit: b86832321b586c6ac23ef8cdef6a7a27e42b13bd
+    repo: leanprover-community/mathlib
 data.set.list:
-  ported: false
+  mathlib4_file: Mathlib/Data/Set/List.lean
+  mathlib4_pr: 3203
+  ported: true
+  source:
+    commit: 2ec920d35348cb2d13ac0e1a2ad9df0fdf1a76b4
+    repo: leanprover-community/mathlib
 data.set.mul_antidiagonal:
-  ported: false
+  mathlib4_file: Mathlib/Data/Set/MulAntidiagonal.lean
+  mathlib4_pr: 2152
+  ported: true
+  source:
+    commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+    repo: leanprover-community/mathlib
 data.set.n_ary:
-  ported: false
+  mathlib4_file: Mathlib/Data/Set/NAry.lean
+  mathlib4_pr: 969
+  ported: true
+  source:
+    commit: 5e526d18cea33550268dcbbddcb822d5cde40654
+    repo: leanprover-community/mathlib
 data.set.ncard:
-  ported: false
+  mathlib4_file: Mathlib/Data/Set/Ncard.lean
+  mathlib4_pr: 4591
+  ported: true
+  source:
+    commit: 74c2af38a828107941029b03839882c5c6f87a04
+    repo: leanprover-community/mathlib
 data.set.opposite:
-  ported: false
+  mathlib4_file: Mathlib/Data/Set/Opposite.lean
+  mathlib4_pr: 983
+  ported: true
+  source:
+    commit: fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
+    repo: leanprover-community/mathlib
 data.set.pairwise.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/Set/Pairwise/Basic.lean
+  mathlib4_pr: 3117
+  ported: true
+  source:
+    commit: c227d107bbada5d0d9d20287e3282c0a7f1651a0
+    repo: leanprover-community/mathlib
 data.set.pairwise.lattice:
-  ported: false
+  mathlib4_file: Mathlib/Data/Set/Pairwise/Lattice.lean
+  mathlib4_pr: 3117
+  ported: true
+  source:
+    commit: c227d107bbada5d0d9d20287e3282c0a7f1651a0
+    repo: leanprover-community/mathlib
 data.set.pointwise.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/Set/Pointwise/Basic.lean
+  mathlib4_pr: 1188
+  ported: true
+  source:
+    commit: 5e526d18cea33550268dcbbddcb822d5cde40654
+    repo: leanprover-community/mathlib
 data.set.pointwise.big_operators:
-  ported: false
+  mathlib4_file: Mathlib/Data/Set/Pointwise/BigOperators.lean
+  mathlib4_pr: 1651
+  ported: true
+  source:
+    commit: fa2cb8a9e2b987db233e4e6eb47645feafba8861
+    repo: leanprover-community/mathlib
 data.set.pointwise.finite:
-  ported: false
+  mathlib4_file: Mathlib/Data/Set/Pointwise/Finite.lean
+  mathlib4_pr: 1844
+  ported: true
+  source:
+    commit: c941bb9426d62e266612b6d99e6c9fc93e7a1d07
+    repo: leanprover-community/mathlib
 data.set.pointwise.interval:
-  ported: false
+  mathlib4_file: Mathlib/Data/Set/Pointwise/Interval.lean
+  mathlib4_pr: 1481
+  ported: true
+  source:
+    commit: 2196ab363eb097c008d4497125e0dde23fb36db2
+    repo: leanprover-community/mathlib
 data.set.pointwise.iterate:
-  ported: false
+  mathlib4_file: Mathlib/Data/Set/Pointwise/Iterate.lean
+  mathlib4_pr: 1563
+  ported: true
+  source:
+    commit: 9003f28797c0664a49e4179487267c494477d853
+    repo: leanprover-community/mathlib
 data.set.pointwise.list_of_fn:
-  ported: false
+  mathlib4_file: Mathlib/Data/Set/Pointwise/ListOfFn.lean
+  mathlib4_pr: 1634
+  ported: true
+  source:
+    commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
+    repo: leanprover-community/mathlib
 data.set.pointwise.smul:
   comment:
     message: Only minor fixes to to_additive required
-  ported: false
+  mathlib4_file: Mathlib/Data/Set/Pointwise/SMul.lean
+  mathlib4_pr: 1473
+  ported: true
+  source:
+    commit: 5e526d18cea33550268dcbbddcb822d5cde40654
+    repo: leanprover-community/mathlib
 data.set.pointwise.support:
-  ported: false
+  mathlib4_file: Mathlib/Data/Set/Pointwise/Support.lean
+  mathlib4_pr: 1915
+  ported: true
+  source:
+    commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+    repo: leanprover-community/mathlib
 data.set.prod:
-  ported: false
+  mathlib4_file: Mathlib/Data/Set/Prod.lean
+  mathlib4_pr: 1004
+  ported: true
+  source:
+    commit: 27f315c5591c84687852f816d8ef31fe103d03de
+    repo: leanprover-community/mathlib
 data.set.semiring:
-  ported: false
+  mathlib4_file: Mathlib/Data/Set/Semiring.lean
+  mathlib4_pr: 1535
+  ported: true
+  source:
+    commit: 62e8311c791f02c47451bf14aa2501048e7c2f33
+    repo: leanprover-community/mathlib
 data.set.sigma:
-  ported: false
+  mathlib4_file: Mathlib/Data/Set/Sigma.lean
+  mathlib4_pr: 982
+  ported: true
+  source:
+    commit: 2258b40dacd2942571c8ce136215350c702dc78f
+    repo: leanprover-community/mathlib
 data.set.sups:
-  ported: false
+  mathlib4_file: Mathlib/Data/Set/Sups.lean
+  mathlib4_pr: 2991
+  ported: true
+  source:
+    commit: 20715f4ac6819ef2453d9e5106ecd086a5dc2a5e
+    repo: leanprover-community/mathlib
 data.set_like.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/SetLike/Basic.lean
+  mathlib4_pr: 993
+  ported: true
+  source:
+    commit: feb99064803fd3108e37c18b0f77d0a8344677a3
+    repo: leanprover-community/mathlib
 data.set_like.fintype:
-  ported: false
+  mathlib4_file: Mathlib/Data/SetLike/Fintype.lean
+  mathlib4_pr: 1727
+  ported: true
+  source:
+    commit: 1126441d6bccf98c81214a0780c73d499f6721fe
+    repo: leanprover-community/mathlib
 data.setoid.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/Setoid/Basic.lean
+  mathlib4_pr: 1117
+  ported: true
+  source:
+    commit: bbeb185db4ccee8ed07dc48449414ebfa39cb821
+    repo: leanprover-community/mathlib
 data.setoid.partition:
-  ported: false
+  mathlib4_file: Mathlib/Data/Setoid/Partition.lean
+  mathlib4_pr: 2066
+  ported: true
+  source:
+    commit: b363547b3113d350d053abdf2884e9850a56b205
+    repo: leanprover-community/mathlib
 data.sigma.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/Sigma/Basic.lean
+  mathlib4_pr: 479
+  ported: true
+  source:
+    commit: a148d797a1094ab554ad4183a4ad6f130358ef64
+    repo: leanprover-community/mathlib
 data.sigma.interval:
-  ported: false
+  mathlib4_file: Mathlib/Data/Sigma/Interval.lean
+  mathlib4_pr: 2114
+  ported: true
+  source:
+    commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+    repo: leanprover-community/mathlib
 data.sigma.lex:
-  ported: false
+  mathlib4_file: Mathlib/Data/Sigma/Lex.lean
+  mathlib4_pr: 646
+  ported: true
+  source:
+    commit: 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
+    repo: leanprover-community/mathlib
 data.sigma.order:
-  ported: false
+  mathlib4_file: Mathlib/Data/Sigma/Order.lean
+  mathlib4_pr: 887
+  ported: true
+  source:
+    commit: 1fc36cc9c8264e6e81253f88be7fb2cb6c92d76a
+    repo: leanprover-community/mathlib
 data.sign:
-  ported: false
+  mathlib4_file: Mathlib/Data/Sign.lean
+  mathlib4_pr: 1744
+  ported: true
+  source:
+    commit: 2445c98ae4b87eabebdde552593519b9b6dc350c
+    repo: leanprover-community/mathlib
 data.stream.defs:
-  ported: false
+  mathlib4_file: Mathlib/Data/Stream/Defs.lean
+  mathlib4_pr: 665
+  ported: true
+  source:
+    commit: 39af7d3bf61a98e928812dbc3e16f4ea8b795ca3
+    repo: leanprover-community/mathlib
 data.stream.init:
-  ported: false
+  mathlib4_file: Mathlib/Data/Stream/Init.lean
+  mathlib4_pr: 849
+  ported: true
+  source:
+    commit: 207cfac9fcd06138865b5d04f7091e46d9320432
+    repo: leanprover-community/mathlib
 data.string.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/String/Basic.lean
+  mathlib4_pr: 1054
+  ported: true
+  source:
+    commit: d13b3a4a392ea7273dfa4727dbd1892e26cfd518
+    repo: leanprover-community/mathlib
 data.string.defs:
   comment:
     message: ad hoc port exists, WIP @chabulhwi
-  ported: false
+  mathlib4_file: Mathlib/Data/String/Defs.lean
+  mathlib4_pr: 66
+  ported: true
+  source:
+    commit: e7131068d9696deec51e6cd7668b6d9ac69af6a4
+    repo: leanprover-community/mathlib
 data.subtype:
-  ported: false
+  mathlib4_file: Mathlib/Data/Subtype.lean
+  mathlib4_pr: 29
+  ported: true
+  source:
+    commit: c4658a649d216f57e99621708b09dcb3dcccbd23
+    repo: leanprover-community/mathlib
 data.sum.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/Sum/Basic.lean
+  mathlib4_pr: 497
+  ported: true
+  source:
+    commit: bd9851ca476957ea4549eb19b40e7b5ade9428cc
+    repo: leanprover-community/mathlib
 data.sum.interval:
-  ported: false
+  mathlib4_file: Mathlib/Data/Sum/Interval.lean
+  mathlib4_pr: 1962
+  ported: true
+  source:
+    commit: 861a26926586cd46ff80264d121cdb6fa0e35cc1
+    repo: leanprover-community/mathlib
 data.sum.order:
-  ported: false
+  mathlib4_file: Mathlib/Data/Sum/Order.lean
+  mathlib4_pr: 880
+  ported: true
+  source:
+    commit: f1a2caaf51ef593799107fe9a8d5e411599f3996
+    repo: leanprover-community/mathlib
 data.sym.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/Sym/Basic.lean
+  mathlib4_pr: 1672
+  ported: true
+  source:
+    commit: 509de852e1de55e1efa8eacfa11df0823f26f226
+    repo: leanprover-community/mathlib
 data.sym.card:
-  ported: false
+  mathlib4_file: Mathlib/Data/Sym/Card.lean
+  mathlib4_pr: 3109
+  ported: true
+  source:
+    commit: 0bd2ea37bcba5769e14866170f251c9bc64e35d7
+    repo: leanprover-community/mathlib
 data.sym.sym2:
-  ported: false
+  mathlib4_file: Mathlib/Data/Sym/Sym2.lean
+  mathlib4_pr: 1805
+  ported: true
+  source:
+    commit: 8631e2d5ea77f6c13054d9151d82b83069680cb1
+    repo: leanprover-community/mathlib
 data.tree:
-  ported: false
+  mathlib4_file: Mathlib/Data/Tree.lean
+  mathlib4_pr: 2587
+  ported: true
+  source:
+    commit: ed989ff568099019c6533a4d94b27d852a5710d8
+    repo: leanprover-community/mathlib
 data.two_pointing:
-  ported: false
+  mathlib4_file: Mathlib/Data/TwoPointing.lean
+  mathlib4_pr: 984
+  ported: true
+  source:
+    commit: fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
+    repo: leanprover-community/mathlib
 data.typevec:
-  ported: false
+  mathlib4_file: Mathlib/Data/TypeVec.lean
+  mathlib4_pr: 891
+  ported: true
+  source:
+    commit: 4fcbc82dc2257986c03e113f87bc5ce021243a44
+    repo: leanprover-community/mathlib
 data.ulift:
-  ported: false
+  mathlib4_file: Mathlib/Data/ULift.lean
+  mathlib4_pr: 703
+  ported: true
+  source:
+    commit: 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
+    repo: leanprover-community/mathlib
 data.vector.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/Vector/Basic.lean
+  mathlib4_pr: 1633
+  ported: true
+  source:
+    commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
+    repo: leanprover-community/mathlib
 data.vector.mem:
-  ported: false
+  mathlib4_file: Mathlib/Data/Vector/Mem.lean
+  mathlib4_pr: 1697
+  ported: true
+  source:
+    commit: 509de852e1de55e1efa8eacfa11df0823f26f226
+    repo: leanprover-community/mathlib
 data.vector.zip:
-  ported: false
+  mathlib4_file: Mathlib/Data/Vector/Zip.lean
+  mathlib4_pr: 1705
+  ported: true
+  source:
+    commit: 1126441d6bccf98c81214a0780c73d499f6721fe
+    repo: leanprover-community/mathlib
 data.vector3:
   labels:
   - color: ffee44
@@ -3908,51 +11906,161 @@ data.vector3:
     commit: 3d7987cda72abc473c7cdbbb075170e9ac620042
     repo: leanprover-community/mathlib
 data.zmod.algebra:
-  ported: false
+  mathlib4_file: Mathlib/Data/ZMod/Algebra.lean
+  mathlib4_pr: 2990
+  ported: true
+  source:
+    commit: 972aa4234fa56ce119d19506045158a9d76881fd
+    repo: leanprover-community/mathlib
 data.zmod.basic:
-  ported: false
+  mathlib4_file: Mathlib/Data/ZMod/Basic.lean
+  mathlib4_pr: 2870
+  ported: true
+  source:
+    commit: 74ad1c88c77e799d2fea62801d1dbbd698cff1b7
+    repo: leanprover-community/mathlib
 data.zmod.coprime:
-  ported: false
+  mathlib4_file: Mathlib/Data/ZMod/Coprime.lean
+  mathlib4_pr: 3019
+  ported: true
+  source:
+    commit: 4b4975cf92a1ffe2ddfeff6ff91b0c46a9162bf5
+    repo: leanprover-community/mathlib
 data.zmod.defs:
-  ported: false
+  mathlib4_file: Mathlib/Data/ZMod/Defs.lean
+  mathlib4_pr: 1713
+  ported: true
+  source:
+    commit: 1126441d6bccf98c81214a0780c73d499f6721fe
+    repo: leanprover-community/mathlib
 data.zmod.parity:
-  ported: false
+  mathlib4_file: Mathlib/Data/ZMod/Parity.lean
+  mathlib4_pr: 2893
+  ported: true
+  source:
+    commit: 048240e809f04e2bde02482ab44bc230744cc6c9
+    repo: leanprover-community/mathlib
 data.zmod.quotient:
-  ported: false
+  mathlib4_file: Mathlib/Data/ZMod/Quotient.lean
+  mathlib4_pr: 4074
+  ported: true
+  source:
+    commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
+    repo: leanprover-community/mathlib
 deprecated.group:
-  ported: false
+  mathlib4_file: Mathlib/Deprecated/Group.lean
+  mathlib4_pr: 1368
+  ported: true
+  source:
+    commit: 5a3e819569b0f12cbec59d740a2613018e7b8eec
+    repo: leanprover-community/mathlib
 deprecated.ring:
-  ported: false
+  mathlib4_file: Mathlib/Deprecated/Ring.lean
+  mathlib4_pr: 1368
+  ported: true
+  source:
+    commit: 5a3e819569b0f12cbec59d740a2613018e7b8eec
+    repo: leanprover-community/mathlib
 deprecated.subfield:
-  ported: false
+  mathlib4_file: Mathlib/Deprecated/Subfield.lean
+  mathlib4_pr: 2410
+  ported: true
+  source:
+    commit: bd9851ca476957ea4549eb19b40e7b5ade9428cc
+    repo: leanprover-community/mathlib
 deprecated.subgroup:
-  ported: false
+  mathlib4_file: Mathlib/Deprecated/Subgroup.lean
+  mathlib4_pr: 1876
+  ported: true
+  source:
+    commit: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
+    repo: leanprover-community/mathlib
 deprecated.submonoid:
-  ported: false
+  mathlib4_file: Mathlib/Deprecated/Submonoid.lean
+  mathlib4_pr: 1666
+  ported: true
+  source:
+    commit: 509de852e1de55e1efa8eacfa11df0823f26f226
+    repo: leanprover-community/mathlib
 deprecated.subring:
-  ported: false
+  mathlib4_file: Mathlib/Deprecated/Subring.lean
+  mathlib4_pr: 2355
+  ported: true
+  source:
+    commit: 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
+    repo: leanprover-community/mathlib
 dynamics.circle.rotation_number.translation_number:
-  ported: false
+  mathlib4_file: Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean
+  mathlib4_pr: 3433
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 dynamics.ergodic.add_circle:
   ported: false
 dynamics.ergodic.conservative:
-  ported: false
+  mathlib4_file: Mathlib/Dynamics/Ergodic/Conservative.lean
+  mathlib4_pr: 4230
+  ported: true
+  source:
+    commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+    repo: leanprover-community/mathlib
 dynamics.ergodic.ergodic:
-  ported: false
+  mathlib4_file: Mathlib/Dynamics/Ergodic/Ergodic.lean
+  mathlib4_pr: 3879
+  ported: true
+  source:
+    commit: 809e920edfa343283cea507aedff916ea0f1bd88
+    repo: leanprover-community/mathlib
 dynamics.ergodic.measure_preserving:
-  ported: false
+  mathlib4_file: Mathlib/Dynamics/Ergodic/MeasurePreserving.lean
+  mathlib4_pr: 3821
+  ported: true
+  source:
+    commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
+    repo: leanprover-community/mathlib
 dynamics.fixed_points.basic:
-  ported: false
+  mathlib4_file: Mathlib/Dynamics/FixedPoints/Basic.lean
+  mathlib4_pr: 1131
+  ported: true
+  source:
+    commit: b86832321b586c6ac23ef8cdef6a7a27e42b13bd
+    repo: leanprover-community/mathlib
 dynamics.fixed_points.topology:
-  ported: false
+  mathlib4_file: Mathlib/Dynamics/FixedPoints/Topology.lean
+  mathlib4_pr: 2023
+  ported: true
+  source:
+    commit: d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
+    repo: leanprover-community/mathlib
 dynamics.flow:
-  ported: false
+  mathlib4_file: Mathlib/Dynamics/Flow.lean
+  mathlib4_pr: 2451
+  ported: true
+  source:
+    commit: 717c073262cd9d59b1a1dcda7e8ab570c5b63370
+    repo: leanprover-community/mathlib
 dynamics.minimal:
-  ported: false
+  mathlib4_file: Mathlib/Dynamics/Minimal.lean
+  mathlib4_pr: 2075
+  ported: true
+  source:
+    commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+    repo: leanprover-community/mathlib
 dynamics.omega_limit:
-  ported: false
+  mathlib4_file: Mathlib/Dynamics/OmegaLimit.lean
+  mathlib4_pr: 2490
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 dynamics.periodic_pts:
-  ported: false
+  mathlib4_file: Mathlib/Dynamics/PeriodicPts.lean
+  mathlib4_pr: 1887
+  ported: true
+  source:
+    commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+    repo: leanprover-community/mathlib
 field_theory.abel_ruffini:
   ported: false
 field_theory.adjoin:
@@ -3968,27 +12076,57 @@ field_theory.adjoin:
     commit: df76f43357840485b9d04ed5dee5ab115d420e87
     repo: leanprover-community/mathlib
 field_theory.ax_grothendieck:
-  ported: false
+  mathlib4_file: Mathlib/FieldTheory/AxGrothendieck.lean
+  mathlib4_pr: 4237
+  ported: true
+  source:
+    commit: 4e529b03dd62b7b7d13806c3fb974d9d4848910e
+    repo: leanprover-community/mathlib
 field_theory.cardinality:
   ported: false
 field_theory.chevalley_warning:
-  ported: false
+  mathlib4_file: Mathlib/FieldTheory/ChevalleyWarning.lean
+  mathlib4_pr: 4619
+  ported: true
+  source:
+    commit: e001509c11c4d0f549d91d89da95b4a0b43c714f
+    repo: leanprover-community/mathlib
 field_theory.finite.basic:
-  ported: false
+  mathlib4_file: Mathlib/FieldTheory/Finite/Basic.lean
+  mathlib4_pr: 4583
+  ported: true
+  source:
+    commit: 12a85fac627bea918960da036049d611b1a3ee43
+    repo: leanprover-community/mathlib
 field_theory.finite.galois_field:
   ported: false
 field_theory.finite.polynomial:
-  ported: false
+  mathlib4_file: Mathlib/FieldTheory/Finite/Polynomial.lean
+  mathlib4_pr: 4597
+  ported: true
+  source:
+    commit: 5aa3c1de9f3c642eac76e11071c852766f220fd0
+    repo: leanprover-community/mathlib
 field_theory.finite.trace:
   ported: false
 field_theory.finiteness:
-  ported: false
+  mathlib4_file: Mathlib/FieldTheory/Finiteness.lean
+  mathlib4_pr: 3373
+  ported: true
+  source:
+    commit: 039a089d2a4b93c761b234f3e5f5aeb752bac60f
+    repo: leanprover-community/mathlib
 field_theory.fixed:
   ported: false
 field_theory.galois:
   ported: false
 field_theory.intermediate_field:
-  ported: false
+  mathlib4_file: Mathlib/FieldTheory/IntermediateField.lean
+  mathlib4_pr: 4258
+  ported: true
+  source:
+    commit: c596622fccd6e0321979d94931c964054dea2d26
+    repo: leanprover-community/mathlib
 field_theory.is_alg_closed.algebraic_closure:
   ported: false
 field_theory.is_alg_closed.basic:
@@ -4000,37 +12138,92 @@ field_theory.is_alg_closed.spectrum:
 field_theory.krull_topology:
   ported: false
 field_theory.laurent:
-  ported: false
+  mathlib4_file: Mathlib/FieldTheory/Laurent.lean
+  mathlib4_pr: 4512
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 field_theory.minpoly.basic:
-  ported: false
+  mathlib4_file: Mathlib/FieldTheory/Minpoly/Basic.lean
+  mathlib4_pr: 4216
+  ported: true
+  source:
+    commit: df0098f0db291900600f32070f6abb3e178be2ba
+    repo: leanprover-community/mathlib
 field_theory.minpoly.field:
-  ported: false
+  mathlib4_file: Mathlib/FieldTheory/Minpoly/Field.lean
+  mathlib4_pr: 4232
+  ported: true
+  source:
+    commit: cbdf7b565832144d024caa5a550117c6df0204a5
+    repo: leanprover-community/mathlib
 field_theory.minpoly.is_integrally_closed:
   ported: false
 field_theory.mv_polynomial:
-  ported: false
+  mathlib4_file: Mathlib/FieldTheory/MvPolynomial.lean
+  mathlib4_pr: 3372
+  ported: true
+  source:
+    commit: 039a089d2a4b93c761b234f3e5f5aeb752bac60f
+    repo: leanprover-community/mathlib
 field_theory.normal:
   ported: false
 field_theory.perfect_closure:
-  ported: false
+  mathlib4_file: Mathlib/FieldTheory/PerfectClosure.lean
+  mathlib4_pr: 2879
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 field_theory.polynomial_galois_group:
   ported: false
 field_theory.primitive_element:
   ported: false
 field_theory.ratfunc:
-  ported: false
+  mathlib4_file: Mathlib/FieldTheory/RatFunc.lean
+  mathlib4_pr: 4293
+  ported: true
+  source:
+    commit: 67237461d7cbf410706a6a06f4d40cbb594c32dc
+    repo: leanprover-community/mathlib
 field_theory.separable:
-  ported: false
+  mathlib4_file: Mathlib/FieldTheory/Separable.lean
+  mathlib4_pr: 4272
+  ported: true
+  source:
+    commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
+    repo: leanprover-community/mathlib
 field_theory.separable_degree:
-  ported: false
+  mathlib4_file: Mathlib/FieldTheory/SeparableDegree.lean
+  mathlib4_pr: 4287
+  ported: true
+  source:
+    commit: d11893b411025250c8e61ff2f12ccbd7ee35ab15
+    repo: leanprover-community/mathlib
 field_theory.splitting_field.construction:
   ported: false
 field_theory.splitting_field.is_splitting_field:
-  ported: false
+  mathlib4_file: Mathlib/FieldTheory/SplittingField/IsSplittingField.lean
+  mathlib4_pr: 4714
+  ported: true
+  source:
+    commit: df76f43357840485b9d04ed5dee5ab115d420e87
+    repo: leanprover-community/mathlib
 field_theory.subfield:
-  ported: false
+  mathlib4_file: Mathlib/FieldTheory/Subfield.lean
+  mathlib4_pr: 2395
+  ported: true
+  source:
+    commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
+    repo: leanprover-community/mathlib
 field_theory.tower:
-  ported: false
+  mathlib4_file: Mathlib/FieldTheory/Tower.lean
+  mathlib4_pr: 3716
+  ported: true
+  source:
+    commit: c7bce2818663f456335892ddbdd1809f111a5b72
+    repo: leanprover-community/mathlib
 geometry.euclidean.angle.oriented.affine:
   ported: false
 geometry.euclidean.angle.oriented.basic:
@@ -4042,15 +12235,40 @@ geometry.euclidean.angle.oriented.rotation:
 geometry.euclidean.angle.sphere:
   ported: false
 geometry.euclidean.angle.unoriented.affine:
-  ported: false
+  mathlib4_file: Mathlib/Geometry/Euclidean/Angle/Unoriented/Affine.lean
+  mathlib4_pr: 4400
+  ported: true
+  source:
+    commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
+    repo: leanprover-community/mathlib
 geometry.euclidean.angle.unoriented.basic:
-  ported: false
+  mathlib4_file: Mathlib/Geometry/Euclidean/Angle/Unoriented/Basic.lean
+  mathlib4_pr: 4376
+  ported: true
+  source:
+    commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
+    repo: leanprover-community/mathlib
 geometry.euclidean.angle.unoriented.conformal:
-  ported: false
+  mathlib4_file: Mathlib/Geometry/Euclidean/Angle/Unoriented/Conformal.lean
+  mathlib4_pr: 4397
+  ported: true
+  source:
+    commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
+    repo: leanprover-community/mathlib
 geometry.euclidean.angle.unoriented.right_angle:
-  ported: false
+  mathlib4_file: Mathlib/Geometry/Euclidean/Angle/Unoriented/RightAngle.lean
+  mathlib4_pr: 4767
+  ported: true
+  source:
+    commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
+    repo: leanprover-community/mathlib
 geometry.euclidean.basic:
-  ported: false
+  mathlib4_file: Mathlib/Geometry/Euclidean/Basic.lean
+  mathlib4_pr: 4406
+  ported: true
+  source:
+    commit: 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
+    repo: leanprover-community/mathlib
 geometry.euclidean.circumcenter:
   labels:
   - color: cc317c
@@ -4064,17 +12282,37 @@ geometry.euclidean.circumcenter:
     commit: 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
     repo: leanprover-community/mathlib
 geometry.euclidean.inversion:
-  ported: false
+  mathlib4_file: Mathlib/Geometry/Euclidean/Inversion.lean
+  mathlib4_pr: 4375
+  ported: true
+  source:
+    commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
+    repo: leanprover-community/mathlib
 geometry.euclidean.monge_point:
   ported: false
 geometry.euclidean.sphere.basic:
-  ported: false
+  mathlib4_file: Mathlib/Geometry/Euclidean/Sphere/Basic.lean
+  mathlib4_pr: 4408
+  ported: true
+  source:
+    commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
+    repo: leanprover-community/mathlib
 geometry.euclidean.sphere.power:
-  ported: false
+  mathlib4_file: Mathlib/Geometry/Euclidean/Sphere/Power.lean
+  mathlib4_pr: 4418
+  ported: true
+  source:
+    commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
+    repo: leanprover-community/mathlib
 geometry.euclidean.sphere.ptolemy:
   ported: false
 geometry.euclidean.sphere.second_inter:
-  ported: false
+  mathlib4_file: Mathlib/Geometry/Euclidean/Sphere/SecondInter.lean
+  mathlib4_pr: 4419
+  ported: true
+  source:
+    commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
+    repo: leanprover-community/mathlib
 geometry.euclidean.triangle:
   ported: false
 geometry.manifold.algebra.left_invariant_derivation:
@@ -4090,11 +12328,21 @@ geometry.manifold.algebra.structures:
 geometry.manifold.bump_function:
   ported: false
 geometry.manifold.charted_space:
-  ported: false
+  mathlib4_file: Mathlib/Geometry/Manifold/ChartedSpace.lean
+  mathlib4_pr: 2365
+  ported: true
+  source:
+    commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
+    repo: leanprover-community/mathlib
 geometry.manifold.complex:
   ported: false
 geometry.manifold.conformal_groupoid:
-  ported: false
+  mathlib4_file: Mathlib/Geometry/Manifold/ConformalGroupoid.lean
+  mathlib4_pr: 4372
+  ported: true
+  source:
+    commit: d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
+    repo: leanprover-community/mathlib
 geometry.manifold.cont_mdiff:
   comment:
     message: 'please wait for mathlib3#19094
@@ -4118,21 +12366,46 @@ geometry.manifold.derivation_bundle:
 geometry.manifold.diffeomorph:
   ported: false
 geometry.manifold.instances.real:
-  ported: false
+  mathlib4_file: Mathlib/Geometry/Manifold/Instances/Real.lean
+  mathlib4_pr: 4654
+  ported: true
+  source:
+    commit: 6a033cb3d188a12ca5c509b33e2eaac1c61916cd
+    repo: leanprover-community/mathlib
 geometry.manifold.instances.sphere:
   ported: false
 geometry.manifold.instances.units_of_normed_algebra:
-  ported: false
+  mathlib4_file: Mathlib/Geometry/Manifold/Instances/UnitsOfNormedAlgebra.lean
+  mathlib4_pr: 4681
+  ported: true
+  source:
+    commit: ef901ea68d3bb1dd08f8bc3034ab6b32b2e6ecdf
+    repo: leanprover-community/mathlib
 geometry.manifold.local_invariant_properties:
-  ported: false
+  mathlib4_file: Mathlib/Geometry/Manifold/LocalInvariantProperties.lean
+  mathlib4_pr: 3401
+  ported: true
+  source:
+    commit: be2c24f56783935652cefffb4bfca7e4b25d167e
+    repo: leanprover-community/mathlib
 geometry.manifold.metrizable:
-  ported: false
+  mathlib4_file: Mathlib/Geometry/Manifold/Metrizable.lean
+  mathlib4_pr: 4679
+  ported: true
+  source:
+    commit: d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
+    repo: leanprover-community/mathlib
 geometry.manifold.mfderiv:
   ported: false
 geometry.manifold.partition_of_unity:
   ported: false
 geometry.manifold.smooth_manifold_with_corners:
-  ported: false
+  mathlib4_file: Mathlib/Geometry/Manifold/SmoothManifoldWithCorners.lean
+  mathlib4_pr: 4636
+  ported: true
+  source:
+    commit: ddec54a71a0dd025c05445d467f1a2b7d586a3ba
+    repo: leanprover-community/mathlib
 geometry.manifold.vector_bundle.basic:
   ported: false
 geometry.manifold.vector_bundle.fiberwise_linear:
@@ -4146,121 +12419,406 @@ geometry.manifold.vector_bundle.tangent:
 geometry.manifold.whitney_embedding:
   ported: false
 group_theory.abelianization:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/Abelianization.lean
+  mathlib4_pr: 2215
+  ported: true
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 group_theory.archimedean:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/Archimedean.lean
+  mathlib4_pr: 1856
+  ported: true
+  source:
+    commit: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
+    repo: leanprover-community/mathlib
 group_theory.commensurable:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/Commensurable.lean
+  mathlib4_pr: 2293
+  ported: true
+  source:
+    commit: 48085f140e684306f9e7da907cd5932056d1aded
+    repo: leanprover-community/mathlib
 group_theory.commutator:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/Commutator.lean
+  mathlib4_pr: 2143
+  ported: true
+  source:
+    commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+    repo: leanprover-community/mathlib
 group_theory.commuting_probability:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/CommutingProbability.lean
+  mathlib4_pr: 2284
+  ported: true
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 group_theory.complement:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/Complement.lean
+  mathlib4_pr: 4349
+  ported: true
+  source:
+    commit: 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
+    repo: leanprover-community/mathlib
 group_theory.congruence:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/Congruence.lean
+  mathlib4_pr: 1316
+  ported: true
+  source:
+    commit: 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
+    repo: leanprover-community/mathlib
 group_theory.coset:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/Coset.lean
+  mathlib4_pr: 1874
+  ported: true
+  source:
+    commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+    repo: leanprover-community/mathlib
 group_theory.divisible:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/Divisible.lean
+  mathlib4_pr: 2149
+  ported: true
+  source:
+    commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+    repo: leanprover-community/mathlib
 group_theory.double_coset:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/DoubleCoset.lean
+  mathlib4_pr: 2076
+  ported: true
+  source:
+    commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+    repo: leanprover-community/mathlib
 group_theory.eckmann_hilton:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/EckmannHilton.lean
+  mathlib4_pr: 626
+  ported: true
+  source:
+    commit: 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
+    repo: leanprover-community/mathlib
 group_theory.exponent:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/Exponent.lean
+  mathlib4_pr: 4313
+  ported: true
+  source:
+    commit: 52fa514ec337dd970d71d8de8d0fd68b455a1e54
+    repo: leanprover-community/mathlib
 group_theory.finite_abelian:
   ported: false
 group_theory.finiteness:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/Finiteness.lean
+  mathlib4_pr: 2187
+  ported: true
+  source:
+    commit: dde670c9a3f503647fd5bfdf1037bad526d3397a
+    repo: leanprover-community/mathlib
 group_theory.free_abelian_group:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/FreeAbelianGroup.lean
+  mathlib4_pr: 2247
+  ported: true
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 group_theory.free_abelian_group_finsupp:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/FreeAbelianGroupFinsupp.lean
+  mathlib4_pr: 3441
+  ported: true
+  source:
+    commit: 47b51515e69f59bca5cf34ef456e6000fe205a69
+    repo: leanprover-community/mathlib
 group_theory.free_group:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/FreeGroup.lean
+  mathlib4_pr: 1867
+  ported: true
+  source:
+    commit: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
+    repo: leanprover-community/mathlib
 group_theory.free_product:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/FreeProduct.lean
+  mathlib4_pr: 2979
+  ported: true
+  source:
+    commit: 9114ddffa023340c9ec86965e00cdd6fe26fcdf6
+    repo: leanprover-community/mathlib
 group_theory.group_action.basic:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/GroupAction/Basic.lean
+  mathlib4_pr: 1845
+  ported: true
+  source:
+    commit: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
+    repo: leanprover-community/mathlib
 group_theory.group_action.big_operators:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/GroupAction/BigOperators.lean
+  mathlib4_pr: 1655
+  ported: true
+  source:
+    commit: 008205aa645b3f194c1da47025c5f110c8406eab
+    repo: leanprover-community/mathlib
 group_theory.group_action.conj_act:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/GroupAction/ConjAct.lean
+  mathlib4_pr: 1871
+  ported: true
+  source:
+    commit: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
+    repo: leanprover-community/mathlib
 group_theory.group_action.defs:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/GroupAction/Defs.lean
+  mathlib4_pr: 854
+  ported: true
+  source:
+    commit: dad7ecf9a1feae63e6e49f07619b7087403fb8d4
+    repo: leanprover-community/mathlib
 group_theory.group_action.embedding:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/GroupAction/Embedding.lean
+  mathlib4_pr: 1277
+  ported: true
+  source:
+    commit: a437a2499163d85d670479f69f625f461cc5fef9
+    repo: leanprover-community/mathlib
 group_theory.group_action.fixing_subgroup:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/GroupAction/FixingSubgroup.lean
+  mathlib4_pr: 1868
+  ported: true
+  source:
+    commit: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
+    repo: leanprover-community/mathlib
 group_theory.group_action.group:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/GroupAction/Group.lean
+  mathlib4_pr: 1146
+  ported: true
+  source:
+    commit: ba2245edf0c8bb155f1569fd9b9492a9b384cde6
+    repo: leanprover-community/mathlib
 group_theory.group_action.opposite:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/GroupAction/Opposite.lean
+  mathlib4_pr: 1001
+  ported: true
+  source:
+    commit: 4330aae21f538b862f8aead371cfb6ee556398f1
+    repo: leanprover-community/mathlib
 group_theory.group_action.option:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/GroupAction/Option.lean
+  mathlib4_pr: 884
+  ported: true
+  source:
+    commit: f1a2caaf51ef593799107fe9a8d5e411599f3996
+    repo: leanprover-community/mathlib
 group_theory.group_action.pi:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/GroupAction/Pi.lean
+  mathlib4_pr: 1115
+  ported: true
+  source:
+    commit: bbeb185db4ccee8ed07dc48449414ebfa39cb821
+    repo: leanprover-community/mathlib
 group_theory.group_action.prod:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/GroupAction/Prod.lean
+  mathlib4_pr: 1056
+  ported: true
+  source:
+    commit: aba57d4d3dae35460225919dcd82fe91355162f9
+    repo: leanprover-community/mathlib
 group_theory.group_action.quotient:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/GroupAction/Quotient.lean
+  mathlib4_pr: 2213
+  ported: true
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 group_theory.group_action.sigma:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/GroupAction/Sigma.lean
+  mathlib4_pr: 885
+  ported: true
+  source:
+    commit: f1a2caaf51ef593799107fe9a8d5e411599f3996
+    repo: leanprover-community/mathlib
 group_theory.group_action.sub_mul_action:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/GroupAction/SubMulAction.lean
+  mathlib4_pr: 1872
+  ported: true
+  source:
+    commit: feb99064803fd3108e37c18b0f77d0a8344677a3
+    repo: leanprover-community/mathlib
 group_theory.group_action.sub_mul_action.pointwise:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/GroupAction/SubMulAction/Pointwise.lean
+  mathlib4_pr: 1893
+  ported: true
+  source:
+    commit: 2bbc7e3884ba234309d2a43b19144105a753292e
+    repo: leanprover-community/mathlib
 group_theory.group_action.sum:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/GroupAction/Sum.lean
+  mathlib4_pr: 882
+  ported: true
+  source:
+    commit: f1a2caaf51ef593799107fe9a8d5e411599f3996
+    repo: leanprover-community/mathlib
 group_theory.group_action.support:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/GroupAction/Support.lean
+  mathlib4_pr: 1560
+  ported: true
+  source:
+    commit: 9003f28797c0664a49e4179487267c494477d853
+    repo: leanprover-community/mathlib
 group_theory.group_action.units:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/GroupAction/Units.lean
+  mathlib4_pr: 878
+  ported: true
+  source:
+    commit: f1a2caaf51ef593799107fe9a8d5e411599f3996
+    repo: leanprover-community/mathlib
 group_theory.index:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/Index.lean
+  mathlib4_pr: 2222
+  ported: true
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 group_theory.is_free_group:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/IsFreeGroup.lean
+  mathlib4_pr: 1889
+  ported: true
+  source:
+    commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+    repo: leanprover-community/mathlib
 group_theory.monoid_localization:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/MonoidLocalization.lean
+  mathlib4_pr: 1777
+  ported: true
+  source:
+    commit: 10ee941346c27bdb5e87bb3535100c0b1f08ac41
+    repo: leanprover-community/mathlib
 group_theory.nielsen_schreier:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/NielsenSchreier.lean
+  mathlib4_pr: 3981
+  ported: true
+  source:
+    commit: 1bda4fc53de6ade5ab9da36f2192e24e2084a2ce
+    repo: leanprover-community/mathlib
 group_theory.nilpotent:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/Nilpotent.lean
+  mathlib4_pr: 4472
+  ported: true
+  source:
+    commit: 2bbc7e3884ba234309d2a43b19144105a753292e
+    repo: leanprover-community/mathlib
 group_theory.noncomm_pi_coprod:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/NoncommPiCoprod.lean
+  mathlib4_pr: 2449
+  ported: true
+  source:
+    commit: 6f9f36364eae3f42368b04858fd66d6d9ae730d8
+    repo: leanprover-community/mathlib
 group_theory.order_of_element:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/OrderOfElement.lean
+  mathlib4_pr: 2279
+  ported: true
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 group_theory.p_group:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/PGroup.lean
+  mathlib4_pr: 4318
+  ported: true
+  source:
+    commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
+    repo: leanprover-community/mathlib
 group_theory.perm.basic:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/Perm/Basic.lean
+  mathlib4_pr: 1105
+  ported: true
+  source:
+    commit: b86832321b586c6ac23ef8cdef6a7a27e42b13bd
+    repo: leanprover-community/mathlib
 group_theory.perm.cycle.basic:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/Perm/Cycle/Basic.lean
+  mathlib4_pr: 2528
+  ported: true
+  source:
+    commit: e8638a0fcaf73e4500469f368ef9494e495099b3
+    repo: leanprover-community/mathlib
 group_theory.perm.cycle.concrete:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/Perm/Cycle/Concrete.lean
+  mathlib4_pr: 3472
+  ported: true
+  source:
+    commit: 00638177efd1b2534fc5269363ebf42a7871df9a
+    repo: leanprover-community/mathlib
 group_theory.perm.cycle.type:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/Perm/Cycle/Type.lean
+  mathlib4_pr: 3027
+  ported: true
+  source:
+    commit: 47adfab39a11a072db552f47594bf8ed2cf8a722
+    repo: leanprover-community/mathlib
 group_theory.perm.fin:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/Perm/Fin.lean
+  mathlib4_pr: 3288
+  ported: true
+  source:
+    commit: 7e1c1263b6a25eb90bf16e80d8f47a657e403c4c
+    repo: leanprover-community/mathlib
 group_theory.perm.list:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/Perm/List.lean
+  mathlib4_pr: 1631
+  ported: true
+  source:
+    commit: 9003f28797c0664a49e4179487267c494477d853
+    repo: leanprover-community/mathlib
 group_theory.perm.option:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/Perm/Option.lean
+  mathlib4_pr: 2523
+  ported: true
+  source:
+    commit: c3019c79074b0619edb4b27553a91b2e82242395
+    repo: leanprover-community/mathlib
 group_theory.perm.sign:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/Perm/Sign.lean
+  mathlib4_pr: 2458
+  ported: true
+  source:
+    commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
+    repo: leanprover-community/mathlib
 group_theory.perm.subgroup:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/Perm/Subgroup.lean
+  mathlib4_pr: 2086
+  ported: true
+  source:
+    commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+    repo: leanprover-community/mathlib
 group_theory.perm.support:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/Perm/Support.lean
+  mathlib4_pr: 1614
+  ported: true
+  source:
+    commit: 9003f28797c0664a49e4179487267c494477d853
+    repo: leanprover-community/mathlib
 group_theory.perm.via_embedding:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/Perm/ViaEmbedding.lean
+  mathlib4_pr: 1163
+  ported: true
+  source:
+    commit: 9116dd6709f303dcf781632e15fdef382b0fc579
+    repo: leanprover-community/mathlib
 group_theory.presented_group:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/PresentedGroup.lean
+  mathlib4_pr: 2010
+  ported: true
+  source:
+    commit: d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
+    repo: leanprover-community/mathlib
 group_theory.quotient_group:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/QuotientGroup.lean
+  mathlib4_pr: 1996
+  ported: true
+  source:
+    commit: 59694bd07f0a39c5beccba34bd9f413a160782bf
+    repo: leanprover-community/mathlib
 group_theory.schreier:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/Schreier.lean
+  mathlib4_pr: 4706
+  ported: true
+  source:
+    commit: 8350c34a64b9bc3fc64335df8006bffcadc7baa6
+    repo: leanprover-community/mathlib
 group_theory.schur_zassenhaus:
   labels:
   - color: 006B75
@@ -4272,65 +12830,215 @@ group_theory.schur_zassenhaus:
     commit: d57133e49cf06508700ef69030cd099917e0f0de
     repo: leanprover-community/mathlib
 group_theory.semidirect_product:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/SemidirectProduct.lean
+  mathlib4_pr: 1878
+  ported: true
+  source:
+    commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+    repo: leanprover-community/mathlib
 group_theory.solvable:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/Solvable.lean
+  mathlib4_pr: 2221
+  ported: true
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 group_theory.specific_groups.alternating:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/SpecificGroups/Alternating.lean
+  mathlib4_pr: 3371
+  ported: true
+  source:
+    commit: 0f6670b8af2dff699de1c0b4b49039b31bc13c46
+    repo: leanprover-community/mathlib
 group_theory.specific_groups.cyclic:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/SpecificGroups/Cyclic.lean
+  mathlib4_pr: 4316
+  ported: true
+  source:
+    commit: 0f6670b8af2dff699de1c0b4b49039b31bc13c46
+    repo: leanprover-community/mathlib
 group_theory.specific_groups.dihedral:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/SpecificGroups/Dihedral.lean
+  mathlib4_pr: 4370
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 group_theory.specific_groups.quaternion:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/SpecificGroups/Quaternion.lean
+  mathlib4_pr: 4448
+  ported: true
+  source:
+    commit: 879155bff5af618b9062cbb2915347dafd749ad6
+    repo: leanprover-community/mathlib
 group_theory.subgroup.actions:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/Subgroup/Actions.lean
+  mathlib4_pr: 1850
+  ported: true
+  source:
+    commit: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
+    repo: leanprover-community/mathlib
 group_theory.subgroup.basic:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/Subgroup/Basic.lean
+  mathlib4_pr: 1797
+  ported: true
+  source:
+    commit: 6b60020790e39e77bfd633ba3d5562ff82e52c79
+    repo: leanprover-community/mathlib
 group_theory.subgroup.finite:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/Subgroup/Finite.lean
+  mathlib4_pr: 1864
+  ported: true
+  source:
+    commit: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
+    repo: leanprover-community/mathlib
 group_theory.subgroup.mul_opposite:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/Subgroup/MulOpposite.lean
+  mathlib4_pr: 1857
+  ported: true
+  source:
+    commit: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
+    repo: leanprover-community/mathlib
 group_theory.subgroup.pointwise:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/Subgroup/Pointwise.lean
+  mathlib4_pr: 1981
+  ported: true
+  source:
+    commit: e655e4ea5c6d02854696f97494997ba4c31be802
+    repo: leanprover-community/mathlib
 group_theory.subgroup.saturated:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/Subgroup/Saturated.lean
+  mathlib4_pr: 1884
+  ported: true
+  source:
+    commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+    repo: leanprover-community/mathlib
 group_theory.subgroup.simple:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/Subgroup/Simple.lean
+  mathlib4_pr: 1858
+  ported: true
+  source:
+    commit: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
+    repo: leanprover-community/mathlib
 group_theory.subgroup.zpowers:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/Subgroup/ZPowers.lean
+  mathlib4_pr: 3681
+  ported: true
+  source:
+    commit: e655e4ea5c6d02854696f97494997ba4c31be802
+    repo: leanprover-community/mathlib
 group_theory.submonoid.basic:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/Submonoid/Basic.lean
+  mathlib4_pr: 1224
+  ported: true
+  source:
+    commit: feb99064803fd3108e37c18b0f77d0a8344677a3
+    repo: leanprover-community/mathlib
 group_theory.submonoid.center:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/Submonoid/Center.lean
+  mathlib4_pr: 1315
+  ported: true
+  source:
+    commit: 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
+    repo: leanprover-community/mathlib
 group_theory.submonoid.centralizer:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/Submonoid/Centralizer.lean
+  mathlib4_pr: 1324
+  ported: true
+  source:
+    commit: 44b58b42794e5abe2bf86397c38e26b587e07e59
+    repo: leanprover-community/mathlib
 group_theory.submonoid.inverses:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/Submonoid/Inverses.lean
+  mathlib4_pr: 1987
+  ported: true
+  source:
+    commit: 59694bd07f0a39c5beccba34bd9f413a160782bf
+    repo: leanprover-community/mathlib
 group_theory.submonoid.membership:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/Submonoid/Membership.lean
+  mathlib4_pr: 1699
+  ported: true
+  source:
+    commit: e655e4ea5c6d02854696f97494997ba4c31be802
+    repo: leanprover-community/mathlib
 group_theory.submonoid.operations:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/Submonoid/Operations.lean
+  mathlib4_pr: 1281
+  ported: true
+  source:
+    commit: cf8e77c636317b059a8ce20807a29cf3772a0640
+    repo: leanprover-community/mathlib
 group_theory.submonoid.pointwise:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/Submonoid/Pointwise.lean
+  mathlib4_pr: 1977
+  ported: true
+  source:
+    commit: 2bbc7e3884ba234309d2a43b19144105a753292e
+    repo: leanprover-community/mathlib
 group_theory.subsemigroup.basic:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/Subsemigroup/Basic.lean
+  mathlib4_pr: 1180
+  ported: true
+  source:
+    commit: feb99064803fd3108e37c18b0f77d0a8344677a3
+    repo: leanprover-community/mathlib
 group_theory.subsemigroup.center:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/Subsemigroup/Center.lean
+  mathlib4_pr: 1278
+  ported: true
+  source:
+    commit: a437a2499163d85d670479f69f625f461cc5fef9
+    repo: leanprover-community/mathlib
 group_theory.subsemigroup.centralizer:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/Subsemigroup/Centralizer.lean
+  mathlib4_pr: 1286
+  ported: true
+  source:
+    commit: ffc3730d545623aedf5d5bd46a3153cbf41f6c2c
+    repo: leanprover-community/mathlib
 group_theory.subsemigroup.membership:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/Subsemigroup/Membership.lean
+  mathlib4_pr: 1318
+  ported: true
+  source:
+    commit: 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
+    repo: leanprover-community/mathlib
 group_theory.subsemigroup.operations:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/Subsemigroup/Operations.lean
+  mathlib4_pr: 1235
+  ported: true
+  source:
+    commit: 207cfac9fcd06138865b5d04f7091e46d9320432
+    repo: leanprover-community/mathlib
 group_theory.sylow:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/Sylow.lean
+  mathlib4_pr: 4387
+  ported: true
+  source:
+    commit: c55911f6166b348e1c72b08c8664e3af5f1ce334
+    repo: leanprover-community/mathlib
 group_theory.torsion:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/Torsion.lean
+  mathlib4_pr: 4321
+  ported: true
+  source:
+    commit: 1f4705ccdfe1e557fc54a0ce081a05e33d2e6240
+    repo: leanprover-community/mathlib
 group_theory.transfer:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/Transfer.lean
+  mathlib4_pr: 4482
+  ported: true
+  source:
+    commit: 56489b558d42c30f6aac5947cafc9a594f60813b
+    repo: leanprover-community/mathlib
 information_theory.hamming:
-  ported: false
+  mathlib4_file: Mathlib/InformationTheory/Hamming.lean
+  mathlib4_pr: 2891
+  ported: true
+  source:
+    commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
+    repo: leanprover-community/mathlib
 lean_core.data.buffer.parser:
   ported: false
 lean_core.data.dlist:
@@ -4338,59 +13046,194 @@ lean_core.data.dlist:
     message: Waiting on tactic abstract
   ported: false
 lean_core.data.vector:
-  ported: false
+  mathlib4_file: Mathlib/Data/Vector.lean
+  mathlib4_pr: 834
+  ported: true
+  source:
+    commit: 855e5b74e3a52a40552e8f067169d747d48743fd
+    repo: leanprover-community/lean
 linear_algebra.adic_completion:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/AdicCompletion.lean
+  mathlib4_pr: 4133
+  ported: true
+  source:
+    commit: 2bbc7e3884ba234309d2a43b19144105a753292e
+    repo: leanprover-community/mathlib
 linear_algebra.affine_space.affine_equiv:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/AffineEquiv.lean
+  mathlib4_pr: 2692
+  ported: true
+  source:
+    commit: bd1fc183335ea95a9519a1630bcf901fe9326d83
+    repo: leanprover-community/mathlib
 linear_algebra.affine_space.affine_map:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/AffineMap.lean
+  mathlib4_pr: 2570
+  ported: true
+  source:
+    commit: bd1fc183335ea95a9519a1630bcf901fe9326d83
+    repo: leanprover-community/mathlib
 linear_algebra.affine_space.affine_subspace:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/AffineSubspace.lean
+  mathlib4_pr: 2923
+  ported: true
+  source:
+    commit: e96bdfbd1e8c98a09ff75f7ac6204d142debc840
+    repo: leanprover-community/mathlib
 linear_algebra.affine_space.basic:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/Basic.lean
+  mathlib4_pr: 2165
+  ported: true
+  source:
+    commit: 98e83c3d541c77cdb7da20d79611a780ff8e7d90
+    repo: leanprover-community/mathlib
 linear_algebra.affine_space.basis:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/Basis.lean
+  mathlib4_pr: 3578
+  ported: true
+  source:
+    commit: 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
+    repo: leanprover-community/mathlib
 linear_algebra.affine_space.combination:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/Combination.lean
+  mathlib4_pr: 3051
+  ported: true
+  source:
+    commit: 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
+    repo: leanprover-community/mathlib
 linear_algebra.affine_space.finite_dimensional:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/FiniteDimensional.lean
+  mathlib4_pr: 3670
+  ported: true
+  source:
+    commit: 67e606eaea14c7854bdc556bd53d98aefdf76ec0
+    repo: leanprover-community/mathlib
 linear_algebra.affine_space.independent:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/Independent.lean
+  mathlib4_pr: 3341
+  ported: true
+  source:
+    commit: 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
+    repo: leanprover-community/mathlib
 linear_algebra.affine_space.matrix:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/Matrix.lean
+  mathlib4_pr: 3775
+  ported: true
+  source:
+    commit: 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
+    repo: leanprover-community/mathlib
 linear_algebra.affine_space.midpoint:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/Midpoint.lean
+  mathlib4_pr: 2866
+  ported: true
+  source:
+    commit: 2196ab363eb097c008d4497125e0dde23fb36db2
+    repo: leanprover-community/mathlib
 linear_algebra.affine_space.midpoint_zero:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/MidpointZero.lean
+  mathlib4_pr: 3084
+  ported: true
+  source:
+    commit: 78261225eb5cedc61c5c74ecb44e5b385d13b733
+    repo: leanprover-community/mathlib
 linear_algebra.affine_space.ordered:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/Ordered.lean
+  mathlib4_pr: 3094
+  ported: true
+  source:
+    commit: 78261225eb5cedc61c5c74ecb44e5b385d13b733
+    repo: leanprover-community/mathlib
 linear_algebra.affine_space.pointwise:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/Pointwise.lean
+  mathlib4_pr: 3132
+  ported: true
+  source:
+    commit: e96bdfbd1e8c98a09ff75f7ac6204d142debc840
+    repo: leanprover-community/mathlib
 linear_algebra.affine_space.restrict:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/Restrict.lean
+  mathlib4_pr: 3085
+  ported: true
+  source:
+    commit: 09258fb7f75d741b7eda9fa18d5c869e2135d9f1
+    repo: leanprover-community/mathlib
 linear_algebra.affine_space.slope:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/AffineSpace/Slope.lean
+  mathlib4_pr: 2728
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 linear_algebra.alternating:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Alternating.lean
+  mathlib4_pr: 3337
+  ported: true
+  source:
+    commit: bd65478311e4dfd41f48bf38c7e3b02fb75d0163
+    repo: leanprover-community/mathlib
 linear_algebra.annihilating_polynomial:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/AnnihilatingPolynomial.lean
+  mathlib4_pr: 4252
+  ported: true
+  source:
+    commit: d3e8e0a0237c10c2627bf52c246b15ff8e7df4c0
+    repo: leanprover-community/mathlib
 linear_algebra.basic:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Basic.lean
+  mathlib4_pr: 1979
+  ported: true
+  source:
+    commit: 9d684a893c52e1d6692a504a118bfccbae04feeb
+    repo: leanprover-community/mathlib
 linear_algebra.basis:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Basis.lean
+  mathlib4_pr: 2435
+  ported: true
+  source:
+    commit: 13bce9a6b6c44f6b4c91ac1c1d2a816e2533d395
+    repo: leanprover-community/mathlib
 linear_algebra.basis.bilinear:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Basis/Bilinear.lean
+  mathlib4_pr: 2546
+  ported: true
+  source:
+    commit: 87c54600fe3cdc7d32ff5b50873ac724d86aef8d
+    repo: leanprover-community/mathlib
 linear_algebra.bilinear_form:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/BilinearForm.lean
+  mathlib4_pr: 4202
+  ported: true
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 linear_algebra.bilinear_form.tensor_product:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/BilinearForm/TensorProduct.lean
+  mathlib4_pr: 4233
+  ported: true
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 linear_algebra.bilinear_map:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/BilinearMap.lean
+  mathlib4_pr: 2434
+  ported: true
+  source:
+    commit: 87c54600fe3cdc7d32ff5b50873ac724d86aef8d
+    repo: leanprover-community/mathlib
 linear_algebra.charpoly.basic:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Charpoly/Basic.lean
+  mathlib4_pr: 4251
+  ported: true
+  source:
+    commit: d3e8e0a0237c10c2627bf52c246b15ff8e7df4c0
+    repo: leanprover-community/mathlib
 linear_algebra.charpoly.to_matrix:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Charpoly/ToMatrix.lean
+  mathlib4_pr: 4295
+  ported: true
+  source:
+    commit: baab5d3091555838751562e6caad33c844bea15e
+    repo: leanprover-community/mathlib
 linear_algebra.clifford_algebra.basic:
   comment:
     message: 'If porting is challenging, consider whether mathlib3#18179 will help.
@@ -4415,23 +13258,68 @@ linear_algebra.clifford_algebra.grading:
 linear_algebra.clifford_algebra.star:
   ported: false
 linear_algebra.coevaluation:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Coevaluation.lean
+  mathlib4_pr: 4219
+  ported: true
+  source:
+    commit: d6814c584384ddf2825ff038e868451a7c956f31
+    repo: leanprover-community/mathlib
 linear_algebra.contraction:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Contraction.lean
+  mathlib4_pr: 4124
+  ported: true
+  source:
+    commit: 657df4339ae6ceada048c8a2980fb10e393143ec
+    repo: leanprover-community/mathlib
 linear_algebra.cross_product:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/CrossProduct.lean
+  mathlib4_pr: 3736
+  ported: true
+  source:
+    commit: 91288e351d51b3f0748f0a38faa7613fb0ae2ada
+    repo: leanprover-community/mathlib
 linear_algebra.determinant:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Determinant.lean
+  mathlib4_pr: 3694
+  ported: true
+  source:
+    commit: bd65478311e4dfd41f48bf38c7e3b02fb75d0163
+    repo: leanprover-community/mathlib
 linear_algebra.dfinsupp:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Dfinsupp.lean
+  mathlib4_pr: 2550
+  ported: true
+  source:
+    commit: a148d797a1094ab554ad4183a4ad6f130358ef64
+    repo: leanprover-community/mathlib
 linear_algebra.dimension:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Dimension.lean
+  mathlib4_pr: 3354
+  ported: true
+  source:
+    commit: 47a5f8186becdbc826190ced4312f8199f9db6a5
+    repo: leanprover-community/mathlib
 linear_algebra.direct_sum.finsupp:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/DirectSum/Finsupp.lean
+  mathlib4_pr: 3205
+  ported: true
+  source:
+    commit: 9b9d125b7be0930f564a68f1d73ace10cf46064d
+    repo: leanprover-community/mathlib
 linear_algebra.direct_sum.tensor_product:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/DirectSum/TensorProduct.lean
+  mathlib4_pr: 2977
+  ported: true
+  source:
+    commit: 9b9d125b7be0930f564a68f1d73ace10cf46064d
+    repo: leanprover-community/mathlib
 linear_algebra.dual:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Dual.lean
+  mathlib4_pr: 3659
+  ported: true
+  source:
+    commit: b1c017582e9f18d8494e5c18602a8cb4a6f843ac
+    repo: leanprover-community/mathlib
 linear_algebra.eigenspace.basic:
   ported: false
 linear_algebra.eigenspace.is_alg_closed:
@@ -4445,103 +13333,333 @@ linear_algebra.exterior_algebra.grading:
 linear_algebra.exterior_algebra.of_alternating:
   ported: false
 linear_algebra.finite_dimensional:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/FiniteDimensional.lean
+  mathlib4_pr: 3466
+  ported: true
+  source:
+    commit: e95e4f92c8f8da3c7f693c3ec948bcf9b6683f51
+    repo: leanprover-community/mathlib
 linear_algebra.finrank:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Finrank.lean
+  mathlib4_pr: 3378
+  ported: true
+  source:
+    commit: 347636a7a80595d55bedf6e6fbd996a3c39da69a
+    repo: leanprover-community/mathlib
 linear_algebra.finsupp:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Finsupp.lean
+  mathlib4_pr: 2277
+  ported: true
+  source:
+    commit: 9d684a893c52e1d6692a504a118bfccbae04feeb
+    repo: leanprover-community/mathlib
 linear_algebra.finsupp_vector_space:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/FinsuppVectorSpace.lean
+  mathlib4_pr: 3294
+  ported: true
+  source:
+    commit: 59628387770d82eb6f6dd7b7107308aa2509ec95
+    repo: leanprover-community/mathlib
 linear_algebra.free_algebra:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/FreeAlgebra.lean
+  mathlib4_pr: 3385
+  ported: true
+  source:
+    commit: 039a089d2a4b93c761b234f3e5f5aeb752bac60f
+    repo: leanprover-community/mathlib
 linear_algebra.free_module.basic:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/FreeModule/Basic.lean
+  mathlib4_pr: 3317
+  ported: true
+  source:
+    commit: 4e7e7009099d4a88a750de710909b95487bf0124
+    repo: leanprover-community/mathlib
 linear_algebra.free_module.determinant:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/FreeModule/Determinant.lean
+  mathlib4_pr: 3767
+  ported: true
+  source:
+    commit: 31c458dc7baf3de906b95d9c5c968b6a4d75fee1
+    repo: leanprover-community/mathlib
 linear_algebra.free_module.finite.basic:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/FreeModule/Finite/Basic.lean
+  mathlib4_pr: 3364
+  ported: true
+  source:
+    commit: 59628387770d82eb6f6dd7b7107308aa2509ec95
+    repo: leanprover-community/mathlib
 linear_algebra.free_module.finite.matrix:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/FreeModule/Finite/Matrix.lean
+  mathlib4_pr: 3690
+  ported: true
+  source:
+    commit: b1c23399f01266afe392a0d8f71f599a0dad4f7b
+    repo: leanprover-community/mathlib
 linear_algebra.free_module.finite.rank:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/FreeModule/Finite/Rank.lean
+  mathlib4_pr: 3455
+  ported: true
+  source:
+    commit: e95e4f92c8f8da3c7f693c3ec948bcf9b6683f51
+    repo: leanprover-community/mathlib
 linear_algebra.free_module.ideal_quotient:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/FreeModule/IdealQuotient.lean
+  mathlib4_pr: 4356
+  ported: true
+  source:
+    commit: 6623e6af705e97002a9054c1c05a980180276fc1
+    repo: leanprover-community/mathlib
 linear_algebra.free_module.pid:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/FreeModule/PID.lean
+  mathlib4_pr: 3434
+  ported: true
+  source:
+    commit: 210657c4ea4a4a7b234392f70a3a2a83346dfa90
+    repo: leanprover-community/mathlib
 linear_algebra.free_module.rank:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/FreeModule/Rank.lean
+  mathlib4_pr: 3377
+  ported: true
+  source:
+    commit: 465d4301d8da5945ef1dc1b29fb34c2f2b315ac4
+    repo: leanprover-community/mathlib
 linear_algebra.free_module.strong_rank_condition:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/FreeModule/StrongRankCondition.lean
+  mathlib4_pr: 4262
+  ported: true
+  source:
+    commit: f37e88f3ec14ee5eab18a9330ace717740e9c92c
+    repo: leanprover-community/mathlib
 linear_algebra.general_linear_group:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/GeneralLinearGroup.lean
+  mathlib4_pr: 2035
+  ported: true
+  source:
+    commit: 2705404e701abc6b3127da906f40bae062a169c9
+    repo: leanprover-community/mathlib
 linear_algebra.invariant_basis_number:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/InvariantBasisNumber.lean
+  mathlib4_pr: 3025
+  ported: true
+  source:
+    commit: 5fd3186f1ec30a75d5f65732e3ce5e623382556f
+    repo: leanprover-community/mathlib
 linear_algebra.isomorphisms:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Isomorphisms.lean
+  mathlib4_pr: 2364
+  ported: true
+  source:
+    commit: 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
+    repo: leanprover-community/mathlib
 linear_algebra.lagrange:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Lagrange.lean
+  mathlib4_pr: 3784
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 linear_algebra.linear_independent:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/LinearIndependent.lean
+  mathlib4_pr: 2436
+  ported: true
+  source:
+    commit: 9d684a893c52e1d6692a504a118bfccbae04feeb
+    repo: leanprover-community/mathlib
 linear_algebra.linear_pmap:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/LinearPMap.lean
+  mathlib4_pr: 2422
+  ported: true
+  source:
+    commit: 8709a597a377df3433d863887978b3d01a07c587
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.absolute_value:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/AbsoluteValue.lean
+  mathlib4_pr: 3597
+  ported: true
+  source:
+    commit: ab0a2959c83b06280ef576bc830d4aa5fe8c8e61
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.adjugate:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/Adjugate.lean
+  mathlib4_pr: 3554
+  ported: true
+  source:
+    commit: a99f85220eaf38f14f94e04699943e185a5e1d1a
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.basis:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/Basis.lean
+  mathlib4_pr: 3691
+  ported: true
+  source:
+    commit: 6c263e4bfc2e6714de30f22178b4d0ca4d149a76
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.bilinear_form:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/BilinearForm.lean
+  mathlib4_pr: 4361
+  ported: true
+  source:
+    commit: 075b3f7d19b9da85a0b54b3e33055a74fc388dec
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.block:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/Block.lean
+  mathlib4_pr: 3667
+  ported: true
+  source:
+    commit: 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.charpoly.basic:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/Charpoly/Basic.lean
+  mathlib4_pr: 4118
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.charpoly.coeff:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/Charpoly/Coeff.lean
+  mathlib4_pr: 4169
+  ported: true
+  source:
+    commit: 9745b093210e9dac443af24da9dba0f9e2b6c912
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.charpoly.eigs:
   ported: false
 linear_algebra.matrix.charpoly.finite_field:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/Charpoly/FiniteField.lean
+  mathlib4_pr: 4601
+  ported: true
+  source:
+    commit: b95b8c7a484a298228805c72c142f6b062eb0d70
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.charpoly.linear_map:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/Charpoly/LinearMap.lean
+  mathlib4_pr: 4172
+  ported: true
+  source:
+    commit: 62c0a4ef1441edb463095ea02a06e87f3dfe135c
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.charpoly.minpoly:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/Charpoly/Minpoly.lean
+  mathlib4_pr: 4266
+  ported: true
+  source:
+    commit: 7ae139f966795f684fc689186f9ccbaedd31bf31
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.circulant:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/Circulant.lean
+  mathlib4_pr: 3465
+  ported: true
+  source:
+    commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.determinant:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/Determinant.lean
+  mathlib4_pr: 3540
+  ported: true
+  source:
+    commit: c3019c79074b0619edb4b27553a91b2e82242395
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.diagonal:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/Diagonal.lean
+  mathlib4_pr: 3695
+  ported: true
+  source:
+    commit: b1c23399f01266afe392a0d8f71f599a0dad4f7b
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.dot_product:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/DotProduct.lean
+  mathlib4_pr: 3311
+  ported: true
+  source:
+    commit: 5ac1dab1670014b4c07a82c86a67f3d064a1b3e1
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.dual:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/Dual.lean
+  mathlib4_pr: 4188
+  ported: true
+  source:
+    commit: 738c19f572805cff525a93aa4ffbdf232df05aa8
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.finite_dimensional:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/FiniteDimensional.lean
+  mathlib4_pr: 3698
+  ported: true
+  source:
+    commit: b1c23399f01266afe392a0d8f71f599a0dad4f7b
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.general_linear_group:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/GeneralLinearGroup.lean
+  mathlib4_pr: 4265
+  ported: true
+  source:
+    commit: 2705404e701abc6b3127da906f40bae062a169c9
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.hermitian:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/Hermitian.lean
+  mathlib4_pr: 4467
+  ported: true
+  source:
+    commit: caa58cbf5bfb7f81ccbaca4e8b8ac4bc2b39cc1c
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.invariant_basis_number:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/InvariantBasisNumber.lean
+  mathlib4_pr: 3697
+  ported: true
+  source:
+    commit: 843240b048bbb19942c581fd64caecbbe96337be
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.is_diag:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/IsDiag.lean
+  mathlib4_pr: 4079
+  ported: true
+  source:
+    commit: 55e2dfde0cff928ce5c70926a3f2c7dee3e2dd99
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.ldl:
   ported: false
 linear_algebra.matrix.mv_polynomial:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/MvPolynomial.lean
+  mathlib4_pr: 3547
+  ported: true
+  source:
+    commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.nondegenerate:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/Nondegenerate.lean
+  mathlib4_pr: 3564
+  ported: true
+  source:
+    commit: 2a32c70c78096758af93e997b978a5d461007b4f
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.nonsingular_inverse:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/NonsingularInverse.lean
+  mathlib4_pr: 3647
+  ported: true
+  source:
+    commit: a07a7ae98384cd6485d7825e161e528ba78ef3bc
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.orthogonal:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/Orthogonal.lean
+  mathlib4_pr: 3235
+  ported: true
+  source:
+    commit: 790e98fbb5ec433d89d833320954607e79ae9071
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.polynomial:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/Polynomial.lean
+  mathlib4_pr: 3550
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.pos_def:
   ported: false
 linear_algebra.matrix.reindex:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/Reindex.lean
+  mathlib4_pr: 3549
+  ported: true
+  source:
+    commit: 1cfdf5f34e1044ecb65d10be753008baaf118edf
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.schur_complement:
   comment:
     message: 'Please wait for mathlib3#18843
@@ -4549,182 +13667,597 @@ linear_algebra.matrix.schur_complement:
       '
   ported: false
 linear_algebra.matrix.sesquilinear_form:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/SesquilinearForm.lean
+  mathlib4_pr: 4315
+  ported: true
+  source:
+    commit: 84582d2872fb47c0c17eec7382dc097c9ec7137a
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.special_linear_group:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/SpecialLinearGroup.lean
+  mathlib4_pr: 3710
+  ported: true
+  source:
+    commit: f06058e64b7e8397234455038f3f8aec83aaba5a
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.spectrum:
   ported: false
 linear_algebra.matrix.symmetric:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/Symmetric.lean
+  mathlib4_pr: 3258
+  ported: true
+  source:
+    commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.to_lin:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/ToLin.lean
+  mathlib4_pr: 3552
+  ported: true
+  source:
+    commit: 0e2aab2b0d521f060f62a14d2cf2e2c54e8491d6
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.to_linear_equiv:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/ToLinearEquiv.lean
+  mathlib4_pr: 3702
+  ported: true
+  source:
+    commit: e42cfdb03b7902f8787a1eb552cb8f77766b45b9
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.trace:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/Trace.lean
+  mathlib4_pr: 3231
+  ported: true
+  source:
+    commit: 32b08ef840dd25ca2e47e035c5da03ce16d2dc3c
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.transvection:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/Transvection.lean
+  mathlib4_pr: 3700
+  ported: true
+  source:
+    commit: 0e2aab2b0d521f060f62a14d2cf2e2c54e8491d6
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.zpow:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/ZPow.lean
+  mathlib4_pr: 3671
+  ported: true
+  source:
+    commit: 03fda9112aa6708947da13944a19310684bfdfcb
+    repo: leanprover-community/mathlib
 linear_algebra.multilinear.basic:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Multilinear/Basic.lean
+  mathlib4_pr: 2450
+  ported: true
+  source:
+    commit: 78fdf68dcd2fdb3fe64c0dd6f88926a49418a6ea
+    repo: leanprover-community/mathlib
 linear_algebra.multilinear.basis:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Multilinear/Basis.lean
+  mathlib4_pr: 3330
+  ported: true
+  source:
+    commit: ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
+    repo: leanprover-community/mathlib
 linear_algebra.multilinear.finite_dimensional:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Multilinear/FiniteDimensional.lean
+  mathlib4_pr: 3822
+  ported: true
+  source:
+    commit: ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
+    repo: leanprover-community/mathlib
 linear_algebra.multilinear.tensor_product:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Multilinear/TensorProduct.lean
+  mathlib4_pr: 3328
+  ported: true
+  source:
+    commit: ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
+    repo: leanprover-community/mathlib
 linear_algebra.orientation:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Orientation.lean
+  mathlib4_pr: 3777
+  ported: true
+  source:
+    commit: ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
+    repo: leanprover-community/mathlib
 linear_algebra.pi:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Pi.lean
+  mathlib4_pr: 2250
+  ported: true
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 linear_algebra.pi_tensor_product:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/PiTensorProduct.lean
+  mathlib4_pr: 3361
+  ported: true
+  source:
+    commit: ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
+    repo: leanprover-community/mathlib
 linear_algebra.prod:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Prod.lean
+  mathlib4_pr: 2415
+  ported: true
+  source:
+    commit: bd9851ca476957ea4549eb19b40e7b5ade9428cc
+    repo: leanprover-community/mathlib
 linear_algebra.projection:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Projection.lean
+  mathlib4_pr: 2431
+  ported: true
+  source:
+    commit: 6d584f1709bedbed9175bd9350df46599bdd7213
+    repo: leanprover-community/mathlib
 linear_algebra.projective_space.basic:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/ProjectiveSpace/Basic.lean
+  mathlib4_pr: 3692
+  ported: true
+  source:
+    commit: c4658a649d216f57e99621708b09dcb3dcccbd23
+    repo: leanprover-community/mathlib
 linear_algebra.projective_space.independence:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/ProjectiveSpace/Independence.lean
+  mathlib4_pr: 3728
+  ported: true
+  source:
+    commit: 1e82f5ec4645f6a92bb9e02fce51e44e3bc3e1fe
+    repo: leanprover-community/mathlib
 linear_algebra.projective_space.subspace:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/ProjectiveSpace/Subspace.lean
+  mathlib4_pr: 3832
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 linear_algebra.quadratic_form.basic:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/QuadraticForm/Basic.lean
+  mathlib4_pr: 4432
+  ported: true
+  source:
+    commit: 11b92770e4d49ff3982504c4dab918ac0887fe33
+    repo: leanprover-community/mathlib
 linear_algebra.quadratic_form.complex:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/QuadraticForm/Complex.lean
+  mathlib4_pr: 4733
+  ported: true
+  source:
+    commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
+    repo: leanprover-community/mathlib
 linear_algebra.quadratic_form.isometry:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/QuadraticForm/Isometry.lean
+  mathlib4_pr: 4703
+  ported: true
+  source:
+    commit: 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
+    repo: leanprover-community/mathlib
 linear_algebra.quadratic_form.prod:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/QuadraticForm/Prod.lean
+  mathlib4_pr: 4735
+  ported: true
+  source:
+    commit: 9b2755b951bc323c962bd072cd447b375cf58101
+    repo: leanprover-community/mathlib
 linear_algebra.quadratic_form.real:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/QuadraticForm/Real.lean
+  mathlib4_pr: 4758
+  ported: true
+  source:
+    commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
+    repo: leanprover-community/mathlib
 linear_algebra.quotient:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Quotient.lean
+  mathlib4_pr: 2286
+  ported: true
+  source:
+    commit: 48085f140e684306f9e7da907cd5932056d1aded
+    repo: leanprover-community/mathlib
 linear_algebra.quotient_pi:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/QuotientPi.lean
+  mathlib4_pr: 2378
+  ported: true
+  source:
+    commit: 398f60f60b43ef42154bd2bdadf5133daf1577a4
+    repo: leanprover-community/mathlib
 linear_algebra.ray:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Ray.lean
+  mathlib4_pr: 2468
+  ported: true
+  source:
+    commit: 0f6670b8af2dff699de1c0b4b49039b31bc13c46
+    repo: leanprover-community/mathlib
 linear_algebra.sesquilinear_form:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/SesquilinearForm.lean
+  mathlib4_pr: 2607
+  ported: true
+  source:
+    commit: 87c54600fe3cdc7d32ff5b50873ac724d86aef8d
+    repo: leanprover-community/mathlib
 linear_algebra.smodeq:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/SModEq.lean
+  mathlib4_pr: 2788
+  ported: true
+  source:
+    commit: 146d3d1fa59c091fedaad8a4afa09d6802886d24
+    repo: leanprover-community/mathlib
 linear_algebra.span:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Span.lean
+  mathlib4_pr: 2248
+  ported: true
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 linear_algebra.std_basis:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/StdBasis.lean
+  mathlib4_pr: 3264
+  ported: true
+  source:
+    commit: 13bce9a6b6c44f6b4c91ac1c1d2a816e2533d395
+    repo: leanprover-community/mathlib
 linear_algebra.symplectic_group:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/SymplecticGroup.lean
+  mathlib4_pr: 3696
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 linear_algebra.tensor_algebra.basic:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/TensorAlgebra/Basic.lean
+  mathlib4_pr: 3600
+  ported: true
+  source:
+    commit: b8d2eaa69d69ce8f03179a5cda774fc0cde984e4
+    repo: leanprover-community/mathlib
 linear_algebra.tensor_algebra.grading:
   ported: false
 linear_algebra.tensor_algebra.to_tensor_power:
   ported: false
 linear_algebra.tensor_power:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/TensorPower.lean
+  mathlib4_pr: 4648
+  ported: true
+  source:
+    commit: ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
+    repo: leanprover-community/mathlib
 linear_algebra.tensor_product:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/TensorProduct.lean
+  mathlib4_pr: 2539
+  ported: true
+  source:
+    commit: b0c712376e4ef44c53c3b872157ef44dfe9f9599
+    repo: leanprover-community/mathlib
 linear_algebra.tensor_product.matrix:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/TensorProduct/Matrix.lean
+  mathlib4_pr: 4080
+  ported: true
+  source:
+    commit: f784cc6142443d9ee623a20788c282112c322081
+    repo: leanprover-community/mathlib
 linear_algebra.tensor_product_basis:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/TensorProductBasis.lean
+  mathlib4_pr: 3295
+  ported: true
+  source:
+    commit: f784cc6142443d9ee623a20788c282112c322081
+    repo: leanprover-community/mathlib
 linear_algebra.trace:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Trace.lean
+  mathlib4_pr: 4264
+  ported: true
+  source:
+    commit: 4cf7ca0e69e048b006674cf4499e5c7d296a89e0
+    repo: leanprover-community/mathlib
 linear_algebra.unitary_group:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/UnitaryGroup.lean
+  mathlib4_pr: 3699
+  ported: true
+  source:
+    commit: 2705404e701abc6b3127da906f40bae062a169c9
+    repo: leanprover-community/mathlib
 linear_algebra.vandermonde:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Vandermonde.lean
+  mathlib4_pr: 3596
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 logic.basic:
-  ported: false
+  mathlib4_file: Mathlib/Logic/Basic.lean
+  mathlib4_pr: null
+  ported: true
+  source:
+    commit: d2d8742b0c21426362a9dacebc6005db895ca963
+    repo: leanprover-community/mathlib
 logic.denumerable:
-  ported: false
+  mathlib4_file: Mathlib/Logic/Denumerable.lean
+  mathlib4_pr: 1682
+  ported: true
+  source:
+    commit: 509de852e1de55e1efa8eacfa11df0823f26f226
+    repo: leanprover-community/mathlib
 logic.embedding.basic:
-  ported: false
+  mathlib4_file: Mathlib/Logic/Embedding/Basic.lean
+  mathlib4_pr: 700
+  ported: true
+  source:
+    commit: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
+    repo: leanprover-community/mathlib
 logic.embedding.set:
-  ported: false
+  mathlib4_file: Mathlib/Logic/Embedding/Set.lean
+  mathlib4_pr: 986
+  ported: true
+  source:
+    commit: fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
+    repo: leanprover-community/mathlib
 logic.encodable.basic:
-  ported: false
+  mathlib4_file: Mathlib/Logic/Encodable/Basic.lean
+  mathlib4_pr: 1517
+  ported: true
+  source:
+    commit: 7c523cb78f4153682c2929e3006c863bfef463d0
+    repo: leanprover-community/mathlib
 logic.encodable.lattice:
-  ported: false
+  mathlib4_file: Mathlib/Logic/Encodable/Lattice.lean
+  mathlib4_pr: 1571
+  ported: true
+  source:
+    commit: 9003f28797c0664a49e4179487267c494477d853
+    repo: leanprover-community/mathlib
 logic.equiv.array:
   comment:
     message: not needed
     should_port: false
   ported: false
 logic.equiv.basic:
-  ported: false
+  mathlib4_file: Mathlib/Logic/Equiv/Basic.lean
+  mathlib4_pr: 631
+  ported: true
+  source:
+    commit: d2d8742b0c21426362a9dacebc6005db895ca963
+    repo: leanprover-community/mathlib
 logic.equiv.defs:
-  ported: false
+  mathlib4_file: Mathlib/Logic/Equiv/Defs.lean
+  mathlib4_pr: 550
+  ported: true
+  source:
+    commit: c4658a649d216f57e99621708b09dcb3dcccbd23
+    repo: leanprover-community/mathlib
 logic.equiv.embedding:
-  ported: false
+  mathlib4_file: Mathlib/Logic/Equiv/Embedding.lean
+  mathlib4_pr: 1021
+  ported: true
+  source:
+    commit: ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
+    repo: leanprover-community/mathlib
 logic.equiv.fin:
-  ported: false
+  mathlib4_file: Mathlib/Logic/Equiv/Fin.lean
+  mathlib4_pr: 1745
+  ported: true
+  source:
+    commit: bd835ef554f37ef9b804f0903089211f89cb370b
+    repo: leanprover-community/mathlib
 logic.equiv.fintype:
-  ported: false
+  mathlib4_file: Mathlib/Logic/Equiv/Fintype.lean
+  mathlib4_pr: 2524
+  ported: true
+  source:
+    commit: 9407b03373c8cd201df99d6bc5514fc2db44054f
+    repo: leanprover-community/mathlib
 logic.equiv.functor:
-  ported: false
+  mathlib4_file: Mathlib/Logic/Equiv/Functor.lean
+  mathlib4_pr: 2577
+  ported: true
+  source:
+    commit: 9407b03373c8cd201df99d6bc5514fc2db44054f
+    repo: leanprover-community/mathlib
 logic.equiv.list:
-  ported: false
+  mathlib4_file: Mathlib/Logic/Equiv/List.lean
+  mathlib4_pr: 1709
+  ported: true
+  source:
+    commit: d11893b411025250c8e61ff2f12ccbd7ee35ab15
+    repo: leanprover-community/mathlib
 logic.equiv.local_equiv:
-  ported: false
+  mathlib4_file: Mathlib/Logic/Equiv/LocalEquiv.lean
+  mathlib4_pr: 331
+  ported: true
+  source:
+    commit: aba57d4d3dae35460225919dcd82fe91355162f9
+    repo: leanprover-community/mathlib
 logic.equiv.nat:
-  ported: false
+  mathlib4_file: Mathlib/Logic/Equiv/Nat.lean
+  mathlib4_pr: 1227
+  ported: true
+  source:
+    commit: 207cfac9fcd06138865b5d04f7091e46d9320432
+    repo: leanprover-community/mathlib
 logic.equiv.option:
-  ported: false
+  mathlib4_file: Mathlib/Logic/Equiv/Option.lean
+  mathlib4_pr: 674
+  ported: true
+  source:
+    commit: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
+    repo: leanprover-community/mathlib
 logic.equiv.set:
-  ported: false
+  mathlib4_file: Mathlib/Logic/Equiv/Set.lean
+  mathlib4_pr: 1044
+  ported: true
+  source:
+    commit: aba57d4d3dae35460225919dcd82fe91355162f9
+    repo: leanprover-community/mathlib
 logic.equiv.transfer_instance:
-  ported: false
+  mathlib4_file: Mathlib/Logic/Equiv/TransferInstance.lean
+  mathlib4_pr: 3206
+  ported: true
+  source:
+    commit: ec1c7d810034d4202b0dd239112d1792be9f6fdc
+    repo: leanprover-community/mathlib
 logic.function.basic:
-  ported: false
+  mathlib4_file: Mathlib/Logic/Function/Basic.lean
+  mathlib4_pr: 13
+  ported: true
+  source:
+    commit: 29cb56a7b35f72758b05a30490e1f10bd62c35c1
+    repo: leanprover-community/mathlib
 logic.function.conjugate:
-  ported: false
+  mathlib4_file: Mathlib/Logic/Function/Conjugate.lean
+  mathlib4_pr: 533
+  ported: true
+  source:
+    commit: c4658a649d216f57e99621708b09dcb3dcccbd23
+    repo: leanprover-community/mathlib
 logic.function.iterate:
-  ported: false
+  mathlib4_file: Mathlib/Logic/Function/Iterate.lean
+  mathlib4_pr: 585
+  ported: true
+  source:
+    commit: 792a2a264169d64986541c6f8f7e3bbb6acb6295
+    repo: leanprover-community/mathlib
 logic.hydra:
-  ported: false
+  mathlib4_file: Mathlib/Logic/Hydra.lean
+  mathlib4_pr: 2290
+  ported: true
+  source:
+    commit: 48085f140e684306f9e7da907cd5932056d1aded
+    repo: leanprover-community/mathlib
 logic.is_empty:
-  ported: false
+  mathlib4_file: Mathlib/Logic/IsEmpty.lean
+  mathlib4_pr: 486
+  ported: true
+  source:
+    commit: c4658a649d216f57e99621708b09dcb3dcccbd23
+    repo: leanprover-community/mathlib
 logic.lemmas:
-  ported: false
+  mathlib4_file: Mathlib/Logic/Lemmas.lean
+  mathlib4_pr: 537
+  ported: true
+  source:
+    commit: 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
+    repo: leanprover-community/mathlib
 logic.nonempty:
-  ported: false
+  mathlib4_file: Mathlib/Logic/Nonempty.lean
+  mathlib4_pr: 160
+  ported: true
+  source:
+    commit: d2d8742b0c21426362a9dacebc6005db895ca963
+    repo: leanprover-community/mathlib
 logic.nontrivial:
-  ported: false
+  mathlib4_file: Mathlib/Logic/Nontrivial.lean
+  mathlib4_pr: 520
+  ported: true
+  source:
+    commit: f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
+    repo: leanprover-community/mathlib
 logic.pairwise:
-  ported: false
+  mathlib4_file: Mathlib/Logic/Pairwise.lean
+  mathlib4_pr: 622
+  ported: true
+  source:
+    commit: c4658a649d216f57e99621708b09dcb3dcccbd23
+    repo: leanprover-community/mathlib
 logic.relation:
-  ported: false
+  mathlib4_file: Mathlib/Logic/Relation.lean
+  mathlib4_pr: 565
+  ported: true
+  source:
+    commit: c4658a649d216f57e99621708b09dcb3dcccbd23
+    repo: leanprover-community/mathlib
 logic.relator:
-  ported: false
+  mathlib4_file: Mathlib/Logic/Relator.lean
+  mathlib4_pr: 385
+  ported: true
+  source:
+    commit: c4658a649d216f57e99621708b09dcb3dcccbd23
+    repo: leanprover-community/mathlib
 logic.small.basic:
-  ported: false
+  mathlib4_file: Mathlib/Logic/Small/Basic.lean
+  mathlib4_pr: 1079
+  ported: true
+  source:
+    commit: d012cd09a9b256d870751284dd6a29882b0be105
+    repo: leanprover-community/mathlib
 logic.small.list:
-  ported: false
+  mathlib4_file: Mathlib/Logic/Small/List.lean
+  mathlib4_pr: 1701
+  ported: true
+  source:
+    commit: 509de852e1de55e1efa8eacfa11df0823f26f226
+    repo: leanprover-community/mathlib
 logic.unique:
-  ported: false
+  mathlib4_file: Mathlib/Logic/Unique.lean
+  mathlib4_pr: 512
+  ported: true
+  source:
+    commit: c4658a649d216f57e99621708b09dcb3dcccbd23
+    repo: leanprover-community/mathlib
 measure_theory.card_measurable_space:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/CardMeasurableSpace.lean
+  mathlib4_pr: 2516
+  ported: true
+  source:
+    commit: f2b108e8e97ba393f22bf794989984ddcc1da89b
+    repo: leanprover-community/mathlib
 measure_theory.category.Meas:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Category/MeasCat.lean
+  mathlib4_pr: 4487
+  ported: true
+  source:
+    commit: d6814c584384ddf2825ff038e868451a7c956f31
+    repo: leanprover-community/mathlib
 measure_theory.constructions.borel_space.basic:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Constructions/BorelSpace/Basic.lean
+  mathlib4_pr: 4018
+  ported: true
+  source:
+    commit: 20d5763051978e9bc6428578ed070445df6a18b3
+    repo: leanprover-community/mathlib
 measure_theory.constructions.borel_space.complex:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Constructions/BorelSpace/Complex.lean
+  mathlib4_pr: 4095
+  ported: true
+  source:
+    commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+    repo: leanprover-community/mathlib
 measure_theory.constructions.borel_space.continuous_linear_map:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Constructions/BorelSpace/ContinuousLinearMap.lean
+  mathlib4_pr: 4163
+  ported: true
+  source:
+    commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+    repo: leanprover-community/mathlib
 measure_theory.constructions.borel_space.metrizable:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Constructions/BorelSpace/Metrizable.lean
+  mathlib4_pr: 4222
+  ported: true
+  source:
+    commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+    repo: leanprover-community/mathlib
 measure_theory.constructions.pi:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Constructions/Pi.lean
+  mathlib4_pr: 4501
+  ported: true
+  source:
+    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    repo: leanprover-community/mathlib
 measure_theory.constructions.polish:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Constructions/Polish.lean
+  mathlib4_pr: 4064
+  ported: true
+  source:
+    commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+    repo: leanprover-community/mathlib
 measure_theory.constructions.prod.basic:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Constructions/Prod/Basic.lean
+  mathlib4_pr: 4433
+  ported: true
+  source:
+    commit: 3b88f4005dc2e28d42f974cc1ce838f0dafb39b8
+    repo: leanprover-community/mathlib
 measure_theory.constructions.prod.integral:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Constructions/Prod/Integral.lean
+  mathlib4_pr: 4727
+  ported: true
+  source:
+    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    repo: leanprover-community/mathlib
 measure_theory.covering.besicovitch:
   labels:
   - color: ffee44
@@ -4740,35 +14273,110 @@ measure_theory.covering.besicovitch:
 measure_theory.covering.besicovitch_vector_space:
   ported: false
 measure_theory.covering.density_theorem:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Covering/DensityTheorem.lean
+  mathlib4_pr: 4789
+  ported: true
+  source:
+    commit: 5f6e827d81dfbeb6151d7016586ceeb0099b9655
+    repo: leanprover-community/mathlib
 measure_theory.covering.differentiation:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Covering/Differentiation.lean
+  mathlib4_pr: 4779
+  ported: true
+  source:
+    commit: 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
+    repo: leanprover-community/mathlib
 measure_theory.covering.liminf_limsup:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Covering/LiminfLimsup.lean
+  mathlib4_pr: 4797
+  ported: true
+  source:
+    commit: 5f6e827d81dfbeb6151d7016586ceeb0099b9655
+    repo: leanprover-community/mathlib
 measure_theory.covering.one_dim:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Covering/OneDim.lean
+  mathlib4_pr: 4790
+  ported: true
+  source:
+    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    repo: leanprover-community/mathlib
 measure_theory.covering.vitali:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Covering/Vitali.lean
+  mathlib4_pr: 4178
+  ported: true
+  source:
+    commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+    repo: leanprover-community/mathlib
 measure_theory.covering.vitali_family:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Covering/VitaliFamily.lean
+  mathlib4_pr: 3867
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 measure_theory.decomposition.jordan:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Decomposition/Jordan.lean
+  mathlib4_pr: 4500
+  ported: true
+  source:
+    commit: 70a4f2197832bceab57d7f41379b2592d1110570
+    repo: leanprover-community/mathlib
 measure_theory.decomposition.lebesgue:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Decomposition/Lebesgue.lean
+  mathlib4_pr: 4736
+  ported: true
+  source:
+    commit: b2ff9a3d7a15fd5b0f060b135421d6a89a999c2f
+    repo: leanprover-community/mathlib
 measure_theory.decomposition.radon_nikodym:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Decomposition/RadonNikodym.lean
+  mathlib4_pr: 4781
+  ported: true
+  source:
+    commit: fc75855907eaa8ff39791039710f567f37d4556f
+    repo: leanprover-community/mathlib
 measure_theory.decomposition.signed_hahn:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Decomposition/SignedHahn.lean
+  mathlib4_pr: 4480
+  ported: true
+  source:
+    commit: bc7d81beddb3d6c66f71449c5bc76c38cb77cf9e
+    repo: leanprover-community/mathlib
 measure_theory.decomposition.unsigned_hahn:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Decomposition/UnsignedHahn.lean
+  mathlib4_pr: 3870
+  ported: true
+  source:
+    commit: 0f1becb755b3d008b242c622e248a70556ad19e6
+    repo: leanprover-community/mathlib
 measure_theory.function.ae_eq_fun:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Function/AEEqFun.lean
+  mathlib4_pr: 4286
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 measure_theory.function.ae_eq_of_integral:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Function/AEEqOfIntegral.lean
+  mathlib4_pr: 4711
+  ported: true
+  source:
+    commit: 915591b2bb3ea303648db07284a161a7f2a9e3d4
+    repo: leanprover-community/mathlib
 measure_theory.function.ae_measurable_order:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Function/AEMeasurableOrder.lean
+  mathlib4_pr: 4073
+  ported: true
+  source:
+    commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+    repo: leanprover-community/mathlib
 measure_theory.function.ae_measurable_sequence:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Function/AEMeasurableSequence.lean
+  mathlib4_pr: 3803
+  ported: true
+  source:
+    commit: d003c55042c3cd08aefd1ae9a42ef89441cdaaf3
+    repo: leanprover-community/mathlib
 measure_theory.function.conditional_expectation.basic:
   ported: false
 measure_theory.function.conditional_expectation.indicator:
@@ -4776,15 +14384,40 @@ measure_theory.function.conditional_expectation.indicator:
 measure_theory.function.conditional_expectation.real:
   ported: false
 measure_theory.function.continuous_map_dense:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Function/ContinuousMapDense.lean
+  mathlib4_pr: 4760
+  ported: true
+  source:
+    commit: e0736bb5b48bdadbca19dbd857e12bee38ccfbb8
+    repo: leanprover-community/mathlib
 measure_theory.function.convergence_in_measure:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Function/ConvergenceInMeasure.lean
+  mathlib4_pr: 4484
+  ported: true
+  source:
+    commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
+    repo: leanprover-community/mathlib
 measure_theory.function.egorov:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Function/Egorov.lean
+  mathlib4_pr: 4333
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 measure_theory.function.ess_sup:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Function/EssSup.lean
+  mathlib4_pr: 4098
+  ported: true
+  source:
+    commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+    repo: leanprover-community/mathlib
 measure_theory.function.floor:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Function/Floor.lean
+  mathlib4_pr: 4166
+  ported: true
+  source:
+    commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+    repo: leanprover-community/mathlib
 measure_theory.function.jacobian:
   ported: false
 measure_theory.function.l1_space:
@@ -4792,7 +14425,12 @@ measure_theory.function.l1_space:
     message: 'Please wait for mathlib3#19073
 
       '
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Function/L1Space.lean
+  mathlib4_pr: 4383
+  ported: true
+  source:
+    commit: 13b0d72fd8533ba459ac66e9a885e35ffabb32b2
+    repo: leanprover-community/mathlib
 measure_theory.function.l2_space:
   labels:
   - color: bfd4f2
@@ -4806,43 +14444,133 @@ measure_theory.function.l2_space:
     commit: 83a66c8775fa14ee5180c85cab98e970956401ad
     repo: leanprover-community/mathlib
 measure_theory.function.locally_integrable:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Function/LocallyIntegrable.lean
+  mathlib4_pr: 4524
+  ported: true
+  source:
+    commit: 08a4542bec7242a5c60f179e4e49de8c0d677b1b
+    repo: leanprover-community/mathlib
 measure_theory.function.lp_order:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Function/LpOrder.lean
+  mathlib4_pr: 4374
+  ported: true
+  source:
+    commit: 5dc275ec639221ca4d5f56938eb966f6ad9bc89f
+    repo: leanprover-community/mathlib
 measure_theory.function.lp_seminorm:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Function/LpSeminorm.lean
+  mathlib4_pr: 4445
+  ported: true
+  source:
+    commit: c4015acc0a223449d44061e27ddac1835a3852b9
+    repo: leanprover-community/mathlib
 measure_theory.function.lp_space:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Function/LpSpace.lean
+  mathlib4_pr: 4341
+  ported: true
+  source:
+    commit: c4015acc0a223449d44061e27ddac1835a3852b9
+    repo: leanprover-community/mathlib
 measure_theory.function.simple_func:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Function/SimpleFunc.lean
+  mathlib4_pr: 4043
+  ported: true
+  source:
+    commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+    repo: leanprover-community/mathlib
 measure_theory.function.simple_func_dense:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Function/SimpleFuncDense.lean
+  mathlib4_pr: 4099
+  ported: true
+  source:
+    commit: 7317149f12f55affbc900fc873d0d422485122b9
+    repo: leanprover-community/mathlib
 measure_theory.function.simple_func_dense_lp:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Function/SimpleFuncDenseLp.lean
+  mathlib4_pr: 4521
+  ported: true
+  source:
+    commit: 5a2df4cd59cb31e97a516d4603a14bed5c2f9425
+    repo: leanprover-community/mathlib
 measure_theory.function.special_functions.arctan:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Function/SpecialFunctions/Arctan.lean
+  mathlib4_pr: 4754
+  ported: true
+  source:
+    commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+    repo: leanprover-community/mathlib
 measure_theory.function.special_functions.basic:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Function/SpecialFunctions/Basic.lean
+  mathlib4_pr: 4175
+  ported: true
+  source:
+    commit: 83a66c8775fa14ee5180c85cab98e970956401ad
+    repo: leanprover-community/mathlib
 measure_theory.function.special_functions.inner:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Function/SpecialFunctions/Inner.lean
+  mathlib4_pr: 4377
+  ported: true
+  source:
+    commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+    repo: leanprover-community/mathlib
 measure_theory.function.special_functions.is_R_or_C:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Function/SpecialFunctions/IsROrC.lean
+  mathlib4_pr: 4194
+  ported: true
+  source:
+    commit: 83a66c8775fa14ee5180c85cab98e970956401ad
+    repo: leanprover-community/mathlib
 measure_theory.function.strongly_measurable.basic:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Function/StronglyMeasurable/Basic.lean
+  mathlib4_pr: 4226
+  ported: true
+  source:
+    commit: ef95945cd48c932c9e034872bd25c3c220d9c946
+    repo: leanprover-community/mathlib
 measure_theory.function.strongly_measurable.inner:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Function/StronglyMeasurable/Inner.lean
+  mathlib4_pr: 4371
+  ported: true
+  source:
+    commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
+    repo: leanprover-community/mathlib
 measure_theory.function.strongly_measurable.lp:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Function/StronglyMeasurable/Lp.lean
+  mathlib4_pr: 4578
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 measure_theory.function.uniform_integrable:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Function/UniformIntegrable.lean
+  mathlib4_pr: 4577
+  ported: true
+  source:
+    commit: 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
+    repo: leanprover-community/mathlib
 measure_theory.group.action:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Group/Action.lean
+  mathlib4_pr: 4431
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 measure_theory.group.add_circle:
   ported: false
 measure_theory.group.arithmetic:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Group/Arithmetic.lean
+  mathlib4_pr: 3823
+  ported: true
+  source:
+    commit: a75898643b2d774cced9ae7c0b28c21663b99666
+    repo: leanprover-community/mathlib
 measure_theory.group.fundamental_domain:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Group/FundamentalDomain.lean
+  mathlib4_pr: 4740
+  ported: true
+  source:
+    commit: eb810cf549db839dadf13353dbe69bac55acdbbc
+    repo: leanprover-community/mathlib
 measure_theory.group.geometry_of_numbers:
   ported: false
 measure_theory.group.integration:
@@ -4858,17 +14586,47 @@ measure_theory.group.integration:
     commit: ec247d43814751ffceb33b758e8820df2372bf6f
     repo: leanprover-community/mathlib
 measure_theory.group.measurable_equiv:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Group/MeasurableEquiv.lean
+  mathlib4_pr: 3912
+  ported: true
+  source:
+    commit: 95413e23e3d29b45c701fcd31f2dbadaf1b79cba
+    repo: leanprover-community/mathlib
 measure_theory.group.measure:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Group/Measure.lean
+  mathlib4_pr: 4496
+  ported: true
+  source:
+    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    repo: leanprover-community/mathlib
 measure_theory.group.pointwise:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Group/Pointwise.lean
+  mathlib4_pr: 3914
+  ported: true
+  source:
+    commit: 66f7114a1d5cba41c47d417a034bbb2e96cf564a
+    repo: leanprover-community/mathlib
 measure_theory.group.prod:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Group/Prod.lean
+  mathlib4_pr: 4502
+  ported: true
+  source:
+    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    repo: leanprover-community/mathlib
 measure_theory.integral.average:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Integral/Average.lean
+  mathlib4_pr: 4709
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 measure_theory.integral.bochner:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Integral/Bochner.lean
+  mathlib4_pr: 4590
+  ported: true
+  source:
+    commit: 8f9fea08977f7e450770933ee6abb20733b47c92
+    repo: leanprover-community/mathlib
 measure_theory.integral.circle_integral:
   ported: false
 measure_theory.integral.circle_transform:
@@ -4890,65 +14648,195 @@ measure_theory.integral.fund_thm_calculus:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
 measure_theory.integral.integrable_on:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Integral/IntegrableOn.lean
+  mathlib4_pr: 4520
+  ported: true
+  source:
+    commit: 8b8ba04e2f326f3f7cf24ad129beda58531ada61
+    repo: leanprover-community/mathlib
 measure_theory.integral.integral_eq_improper:
   ported: false
 measure_theory.integral.interval_average:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Integral/IntervalAverage.lean
+  mathlib4_pr: 4783
+  ported: true
+  source:
+    commit: 9003f28797c0664a49e4179487267c494477d853
+    repo: leanprover-community/mathlib
 measure_theory.integral.interval_integral:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Integral/IntervalIntegral.lean
+  mathlib4_pr: 4710
+  ported: true
+  source:
+    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    repo: leanprover-community/mathlib
 measure_theory.integral.layercake:
   ported: false
 measure_theory.integral.lebesgue:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Integral/Lebesgue.lean
+  mathlib4_pr: 4058
+  ported: true
+  source:
+    commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+    repo: leanprover-community/mathlib
 measure_theory.integral.lebesgue_normed_space:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Integral/LebesgueNormedSpace.lean
+  mathlib4_pr: 4189
+  ported: true
+  source:
+    commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+    repo: leanprover-community/mathlib
 measure_theory.integral.mean_inequalities:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Integral/MeanInequalities.lean
+  mathlib4_pr: 4337
+  ported: true
+  source:
+    commit: 13bf7613c96a9fd66a81b9020a82cad9a6ea1fcf
+    repo: leanprover-community/mathlib
 measure_theory.integral.peak_function:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Integral/PeakFunction.lean
+  mathlib4_pr: 4772
+  ported: true
+  source:
+    commit: 13b0d72fd8533ba459ac66e9a885e35ffabb32b2
+    repo: leanprover-community/mathlib
 measure_theory.integral.periodic:
   ported: false
 measure_theory.integral.riesz_markov_kakutani:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Integral/RieszMarkovKakutani.lean
+  mathlib4_pr: 4195
+  ported: true
+  source:
+    commit: b2ff9a3d7a15fd5b0f060b135421d6a89a999c2f
+    repo: leanprover-community/mathlib
 measure_theory.integral.set_integral:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Integral/SetIntegral.lean
+  mathlib4_pr: 4690
+  ported: true
+  source:
+    commit: 24e0c85412ff6adbeca08022c25ba4876eedf37a
+    repo: leanprover-community/mathlib
 measure_theory.integral.set_to_l1:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Integral/SetToL1.lean
+  mathlib4_pr: 4579
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 measure_theory.integral.torus_integral:
   ported: false
 measure_theory.integral.vitali_caratheodory:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Integral/VitaliCaratheodory.lean
+  mathlib4_pr: 4692
+  ported: true
+  source:
+    commit: 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
+    repo: leanprover-community/mathlib
 measure_theory.lattice:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Lattice.lean
+  mathlib4_pr: 3824
+  ported: true
+  source:
+    commit: a95b442734d137aef46c1871e147089877fd0f62
+    repo: leanprover-community/mathlib
 measure_theory.measurable_space:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/MeasurableSpace.lean
+  mathlib4_pr: 2174
+  ported: true
+  source:
+    commit: 3905fa80e62c0898131285baab35559fbc4e5cda
+    repo: leanprover-community/mathlib
 measure_theory.measurable_space_def:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/MeasurableSpaceDef.lean
+  mathlib4_pr: 2108
+  ported: true
+  source:
+    commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+    repo: leanprover-community/mathlib
 measure_theory.measure.ae_disjoint:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Measure/AEDisjoint.lean
+  mathlib4_pr: 3351
+  ported: true
+  source:
+    commit: bc7d81beddb3d6c66f71449c5bc76c38cb77cf9e
+    repo: leanprover-community/mathlib
 measure_theory.measure.ae_measurable:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Measure/AEMeasurable.lean
+  mathlib4_pr: 3819
+  ported: true
+  source:
+    commit: 3310acfa9787aa171db6d4cba3945f6f275fe9f2
+    repo: leanprover-community/mathlib
 measure_theory.measure.complex:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Measure/Complex.lean
+  mathlib4_pr: 4471
+  ported: true
+  source:
+    commit: 17b3357baa47f48697ca9c243e300eb8cdd16a15
+    repo: leanprover-community/mathlib
 measure_theory.measure.content:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Measure/Content.lean
+  mathlib4_pr: 4198
+  ported: true
+  source:
+    commit: d39590fc8728fbf6743249802486f8c91ffe07bc
+    repo: leanprover-community/mathlib
 measure_theory.measure.doubling:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Measure/Doubling.lean
+  mathlib4_pr: 4149
+  ported: true
+  source:
+    commit: 5f6e827d81dfbeb6151d7016586ceeb0099b9655
+    repo: leanprover-community/mathlib
 measure_theory.measure.finite_measure:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Measure/FiniteMeasure.lean
+  mathlib4_pr: 4747
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 measure_theory.measure.giry_monad:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Measure/GiryMonad.lean
+  mathlib4_pr: 4103
+  ported: true
+  source:
+    commit: 56f4cd1ef396e9fd389b5d8371ee9ad91d163625
+    repo: leanprover-community/mathlib
 measure_theory.measure.haar.basic:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Measure/Haar/Basic.lean
+  mathlib4_pr: 4517
+  ported: true
+  source:
+    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    repo: leanprover-community/mathlib
 measure_theory.measure.haar.inner_product_space:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Measure/Haar/InnerProductSpace.lean
+  mathlib4_pr: 4708
+  ported: true
+  source:
+    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    repo: leanprover-community/mathlib
 measure_theory.measure.haar.normed_space:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Measure/Haar/NormedSpace.lean
+  mathlib4_pr: 4704
+  ported: true
+  source:
+    commit: b84aee748341da06a6d78491367e2c0e9f15e8a5
+    repo: leanprover-community/mathlib
 measure_theory.measure.haar.of_basis:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Measure/Haar/OfBasis.lean
+  mathlib4_pr: 4523
+  ported: true
+  source:
+    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    repo: leanprover-community/mathlib
 measure_theory.measure.haar.quotient:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Measure/Haar/Quotient.lean
+  mathlib4_pr: 4770
+  ported: true
+  source:
+    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    repo: leanprover-community/mathlib
 measure_theory.measure.hausdorff:
   comment:
     message: 'Please wait for mathlib3#18981
@@ -4956,11 +14844,26 @@ measure_theory.measure.hausdorff:
       '
   ported: false
 measure_theory.measure.lebesgue.basic:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Measure/Lebesgue/Basic.lean
+  mathlib4_pr: 4552
+  ported: true
+  source:
+    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    repo: leanprover-community/mathlib
 measure_theory.measure.lebesgue.complex:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Measure/Lebesgue/Complex.lean
+  mathlib4_pr: 4598
+  ported: true
+  source:
+    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    repo: leanprover-community/mathlib
 measure_theory.measure.lebesgue.eq_haar:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Measure/Lebesgue/EqHaar.lean
+  mathlib4_pr: 4666
+  ported: true
+  source:
+    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    repo: leanprover-community/mathlib
 measure_theory.measure.lebesgue.integral:
   labels:
   - color: cc317c
@@ -4974,41 +14877,126 @@ measure_theory.measure.lebesgue.integral:
     commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
     repo: leanprover-community/mathlib
 measure_theory.measure.measure_space:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Measure/MeasureSpace.lean
+  mathlib4_pr: 3324
+  ported: true
+  source:
+    commit: 343e80208d29d2d15f8050b929aa50fe4ce71b55
+    repo: leanprover-community/mathlib
 measure_theory.measure.measure_space_def:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Measure/MeasureSpaceDef.lean
+  mathlib4_pr: 3325
+  ported: true
+  source:
+    commit: 146a2eed7ad5887ade571e073d0805d2ac618043
+    repo: leanprover-community/mathlib
 measure_theory.measure.mutually_singular:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Measure/MutuallySingular.lean
+  mathlib4_pr: 3818
+  ported: true
+  source:
+    commit: 70a4f2197832bceab57d7f41379b2592d1110570
+    repo: leanprover-community/mathlib
 measure_theory.measure.null_measurable:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Measure/NullMeasurable.lean
+  mathlib4_pr: 3349
+  ported: true
+  source:
+    commit: e4edb23029fff178210b9945dcb77d293f001e1c
+    repo: leanprover-community/mathlib
 measure_theory.measure.open_pos:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Measure/OpenPos.lean
+  mathlib4_pr: 3820
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 measure_theory.measure.outer_measure:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Measure/OuterMeasure.lean
+  mathlib4_pr: 3674
+  ported: true
+  source:
+    commit: 343e80208d29d2d15f8050b929aa50fe4ce71b55
+    repo: leanprover-community/mathlib
 measure_theory.measure.portmanteau:
   ported: false
 measure_theory.measure.probability_measure:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Measure/ProbabilityMeasure.lean
+  mathlib4_pr: 4765
+  ported: true
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 measure_theory.measure.regular:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Measure/Regular.lean
+  mathlib4_pr: 4101
+  ported: true
+  source:
+    commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+    repo: leanprover-community/mathlib
 measure_theory.measure.stieltjes:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Measure/Stieltjes.lean
+  mathlib4_pr: 4067
+  ported: true
+  source:
+    commit: 20d5763051978e9bc6428578ed070445df6a18b3
+    repo: leanprover-community/mathlib
 measure_theory.measure.sub:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Measure/Sub.lean
+  mathlib4_pr: 3866
+  ported: true
+  source:
+    commit: 562bbf524c595c153470e53d36c57b6f891cc480
+    repo: leanprover-community/mathlib
 measure_theory.measure.vector_measure:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Measure/VectorMeasure.lean
+  mathlib4_pr: 4016
+  ported: true
+  source:
+    commit: 70a4f2197832bceab57d7f41379b2592d1110570
+    repo: leanprover-community/mathlib
 measure_theory.measure.with_density_vector_measure:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Measure/WithDensityVectorMeasure.lean
+  mathlib4_pr: 4715
+  ported: true
+  source:
+    commit: d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
+    repo: leanprover-community/mathlib
 measure_theory.pi_system:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/PiSystem.lean
+  mathlib4_pr: 2160
+  ported: true
+  source:
+    commit: 98e83c3d541c77cdb7da20d79611a780ff8e7d90
+    repo: leanprover-community/mathlib
 measure_theory.tactic:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Tactic.lean
+  mathlib4_pr: 3816
+  ported: true
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 model_theory.basic:
-  ported: false
+  mathlib4_file: Mathlib/ModelTheory/Basic.lean
+  mathlib4_pr: 2296
+  ported: true
+  source:
+    commit: 369525b73f229ccd76a6ec0e0e0bf2be57599768
+    repo: leanprover-community/mathlib
 model_theory.bundled:
-  ported: false
+  mathlib4_file: Mathlib/ModelTheory/Bundled.lean
+  mathlib4_pr: 3933
+  ported: true
+  source:
+    commit: b3951c65c6e797ff162ae8b69eab0063bcfb3d73
+    repo: leanprover-community/mathlib
 model_theory.definability:
-  ported: false
+  mathlib4_file: Mathlib/ModelTheory/Definability.lean
+  mathlib4_pr: 3909
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 model_theory.direct_limit:
   labels:
   - color: e899cd
@@ -5024,11 +15012,26 @@ model_theory.direct_limit:
     commit: f53b23994ac4c13afa38d31195c588a1121d1860
     repo: leanprover-community/mathlib
 model_theory.elementary_maps:
-  ported: false
+  mathlib4_file: Mathlib/ModelTheory/ElementaryMaps.lean
+  mathlib4_pr: 3931
+  ported: true
+  source:
+    commit: d11893b411025250c8e61ff2f12ccbd7ee35ab15
+    repo: leanprover-community/mathlib
 model_theory.encoding:
-  ported: false
+  mathlib4_file: Mathlib/ModelTheory/Encoding.lean
+  mathlib4_pr: 3494
+  ported: true
+  source:
+    commit: 91288e351d51b3f0748f0a38faa7613fb0ae2ada
+    repo: leanprover-community/mathlib
 model_theory.finitely_generated:
-  ported: false
+  mathlib4_file: Mathlib/ModelTheory/FinitelyGenerated.lean
+  mathlib4_pr: 3927
+  ported: true
+  source:
+    commit: 0602c59878ff3d5f71dea69c2d32ccf2e93e5398
+    repo: leanprover-community/mathlib
 model_theory.fraisse:
   labels:
   - color: e899cd
@@ -5044,35 +15047,110 @@ model_theory.fraisse:
     commit: 0602c59878ff3d5f71dea69c2d32ccf2e93e5398
     repo: leanprover-community/mathlib
 model_theory.graph:
-  ported: false
+  mathlib4_file: Mathlib/ModelTheory/Graph.lean
+  mathlib4_pr: 3989
+  ported: true
+  source:
+    commit: e56b8fea84d60fe434632b9d3b829ee685fb0c8f
+    repo: leanprover-community/mathlib
 model_theory.language_map:
-  ported: false
+  mathlib4_file: Mathlib/ModelTheory/LanguageMap.lean
+  mathlib4_pr: 3194
+  ported: true
+  source:
+    commit: b3951c65c6e797ff162ae8b69eab0063bcfb3d73
+    repo: leanprover-community/mathlib
 model_theory.order:
-  ported: false
+  mathlib4_file: Mathlib/ModelTheory/Order.lean
+  mathlib4_pr: 3911
+  ported: true
+  source:
+    commit: 1ed3a113dbc6f5b33eae3b96211d4e26ca3a5e9d
+    repo: leanprover-community/mathlib
 model_theory.quotients:
-  ported: false
+  mathlib4_file: Mathlib/ModelTheory/Quotients.lean
+  mathlib4_pr: 3972
+  ported: true
+  source:
+    commit: d78597269638367c3863d40d45108f52207e03cf
+    repo: leanprover-community/mathlib
 model_theory.satisfiability:
-  ported: false
+  mathlib4_file: Mathlib/ModelTheory/Satisfiability.lean
+  mathlib4_pr: 3980
+  ported: true
+  source:
+    commit: d565b3df44619c1498326936be16f1a935df0728
+    repo: leanprover-community/mathlib
 model_theory.semantics:
-  ported: false
+  mathlib4_file: Mathlib/ModelTheory/Semantics.lean
+  mathlib4_pr: 3196
+  ported: true
+  source:
+    commit: d565b3df44619c1498326936be16f1a935df0728
+    repo: leanprover-community/mathlib
 model_theory.skolem:
-  ported: false
+  mathlib4_file: Mathlib/ModelTheory/Skolem.lean
+  mathlib4_pr: 3951
+  ported: true
+  source:
+    commit: 3d7987cda72abc473c7cdbbb075170e9ac620042
+    repo: leanprover-community/mathlib
 model_theory.substructures:
-  ported: false
+  mathlib4_file: Mathlib/ModelTheory/Substructures.lean
+  mathlib4_pr: 3913
+  ported: true
+  source:
+    commit: 0602c59878ff3d5f71dea69c2d32ccf2e93e5398
+    repo: leanprover-community/mathlib
 model_theory.syntax:
-  ported: false
+  mathlib4_file: Mathlib/ModelTheory/Syntax.lean
+  mathlib4_pr: 3195
+  ported: true
+  source:
+    commit: d565b3df44619c1498326936be16f1a935df0728
+    repo: leanprover-community/mathlib
 model_theory.types:
-  ported: false
+  mathlib4_file: Mathlib/ModelTheory/Types.lean
+  mathlib4_pr: 3991
+  ported: true
+  source:
+    commit: 98bd247d933fb581ff37244a5998bd33d81dd46d
+    repo: leanprover-community/mathlib
 model_theory.ultraproducts:
-  ported: false
+  mathlib4_file: Mathlib/ModelTheory/Ultraproducts.lean
+  mathlib4_pr: 3976
+  ported: true
+  source:
+    commit: f1ae620609496a37534c2ab3640b641d5be8b6f0
+    repo: leanprover-community/mathlib
 number_theory.ADE_inequality:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/ADEInequality.lean
+  mathlib4_pr: 2155
+  ported: true
+  source:
+    commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+    repo: leanprover-community/mathlib
 number_theory.arithmetic_function:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/ArithmeticFunction.lean
+  mathlib4_pr: 4358
+  ported: true
+  source:
+    commit: e8638a0fcaf73e4500469f368ef9494e495099b3
+    repo: leanprover-community/mathlib
 number_theory.basic:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/Basic.lean
+  mathlib4_pr: 2773
+  ported: true
+  source:
+    commit: 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
+    repo: leanprover-community/mathlib
 number_theory.bernoulli:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/Bernoulli.lean
+  mathlib4_pr: 4259
+  ported: true
+  source:
+    commit: 2196ab363eb097c008d4497125e0dde23fb36db2
+    repo: leanprover-community/mathlib
 number_theory.bernoulli_polynomials:
   labels:
   - color: cc317c
@@ -5098,11 +15176,26 @@ number_theory.bertrand:
     commit: a16665637b378379689c566204817ae792ac8b39
     repo: leanprover-community/mathlib
 number_theory.class_number.admissible_abs:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/ClassNumber/AdmissibleAbs.lean
+  mathlib4_pr: 2372
+  ported: true
+  source:
+    commit: e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
+    repo: leanprover-community/mathlib
 number_theory.class_number.admissible_absolute_value:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/ClassNumber/AdmissibleAbsoluteValue.lean
+  mathlib4_pr: 1941
+  ported: true
+  source:
+    commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+    repo: leanprover-community/mathlib
 number_theory.class_number.admissible_card_pow_degree:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/ClassNumber/AdmissibleCardPowDegree.lean
+  mathlib4_pr: 4158
+  ported: true
+  source:
+    commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
+    repo: leanprover-community/mathlib
 number_theory.class_number.finite:
   ported: false
 number_theory.class_number.function_field:
@@ -5122,19 +15215,44 @@ number_theory.dioph:
 number_theory.diophantine_approximation:
   ported: false
 number_theory.divisors:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/Divisors.lean
+  mathlib4_pr: 1912
+  ported: true
+  source:
+    commit: e8638a0fcaf73e4500469f368ef9494e495099b3
+    repo: leanprover-community/mathlib
 number_theory.fermat4:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/Fermat4.lean
+  mathlib4_pr: 3064
+  ported: true
+  source:
+    commit: 10b4e499f43088dd3bb7b5796184ad5216648ab1
+    repo: leanprover-community/mathlib
 number_theory.fermat_psp:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/FermatPsp.lean
+  mathlib4_pr: 4605
+  ported: true
+  source:
+    commit: c0439b4877c24a117bfdd9e32faf62eee9b115eb
+    repo: leanprover-community/mathlib
 number_theory.frobenius_number:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/FrobeniusNumber.lean
+  mathlib4_pr: 1719
+  ported: true
+  source:
+    commit: 1126441d6bccf98c81214a0780c73d499f6721fe
+    repo: leanprover-community/mathlib
 number_theory.function_field:
   ported: false
 number_theory.kummer_dedekind:
   ported: false
 number_theory.l_series:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/LSeries.lean
+  mathlib4_pr: 4495
+  ported: true
+  source:
+    commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
+    repo: leanprover-community/mathlib
 number_theory.legendre_symbol.add_character:
   ported: false
 number_theory.legendre_symbol.gauss_eisenstein_lemmas:
@@ -5144,7 +15262,12 @@ number_theory.legendre_symbol.gauss_sum:
 number_theory.legendre_symbol.jacobi_symbol:
   ported: false
 number_theory.legendre_symbol.mul_character:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/MulCharacter.lean
+  mathlib4_pr: 2994
+  ported: true
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 number_theory.legendre_symbol.norm_num:
   ported: false
 number_theory.legendre_symbol.quadratic_char:
@@ -5152,29 +15275,74 @@ number_theory.legendre_symbol.quadratic_char:
 number_theory.legendre_symbol.quadratic_reciprocity:
   ported: false
 number_theory.legendre_symbol.zmod_char:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/ZModChar.lean
+  mathlib4_pr: 4205
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 number_theory.liouville.basic:
   comment:
     message: please wait for mathlib3#19126
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/Liouville/Basic.lean
+  mathlib4_pr: 4576
+  ported: true
+  source:
+    commit: 04e80bb7e8510958cd9aacd32fe2dc147af0b9f1
+    repo: leanprover-community/mathlib
 number_theory.liouville.liouville_number:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/Liouville/LiouvilleNumber.lean
+  mathlib4_pr: 4615
+  ported: true
+  source:
+    commit: 04e80bb7e8510958cd9aacd32fe2dc147af0b9f1
+    repo: leanprover-community/mathlib
 number_theory.liouville.liouville_with:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/Liouville/LiouvilleWith.lean
+  mathlib4_pr: 4596
+  ported: true
+  source:
+    commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
+    repo: leanprover-community/mathlib
 number_theory.liouville.measure:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/Liouville/Measure.lean
+  mathlib4_pr: 4613
+  ported: true
+  source:
+    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    repo: leanprover-community/mathlib
 number_theory.liouville.residual:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/Liouville/Residual.lean
+  mathlib4_pr: 4592
+  ported: true
+  source:
+    commit: 32b08ef840dd25ca2e47e035c5da03ce16d2dc3c
+    repo: leanprover-community/mathlib
 number_theory.lucas_lehmer:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/LucasLehmer.lean
+  mathlib4_pr: 2988
+  ported: true
+  source:
+    commit: 10b4e499f43088dd3bb7b5796184ad5216648ab1
+    repo: leanprover-community/mathlib
 number_theory.lucas_primality:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/LucasPrimality.lean
+  mathlib4_pr: 3166
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 number_theory.modular:
   ported: false
 number_theory.modular_forms.basic:
   ported: false
 number_theory.modular_forms.congruence_subgroups:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/ModularForms/CongruenceSubgroups.lean
+  mathlib4_pr: 4296
+  ported: true
+  source:
+    commit: ae690b0c236e488a0043f6faa8ce3546e7f2f9c5
+    repo: leanprover-community/mathlib
 number_theory.modular_forms.jacobi_theta:
   ported: false
 number_theory.modular_forms.slash_actions:
@@ -5182,7 +15350,12 @@ number_theory.modular_forms.slash_actions:
 number_theory.modular_forms.slash_invariant_forms:
   ported: false
 number_theory.multiplicity:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/Multiplicity.lean
+  mathlib4_pr: 4044
+  ported: true
+  source:
+    commit: e8638a0fcaf73e4500469f368ef9494e495099b3
+    repo: leanprover-community/mathlib
 number_theory.number_field.basic:
   ported: false
 number_theory.number_field.canonical_embedding:
@@ -5196,29 +15369,74 @@ number_theory.number_field.norm:
 number_theory.number_field.units:
   ported: false
 number_theory.padics.hensel:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/Padics/Hensel.lean
+  mathlib4_pr: 4344
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 number_theory.padics.padic_integers:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/Padics/PadicIntegers.lean
+  mathlib4_pr: 4269
+  ported: true
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 number_theory.padics.padic_norm:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/Padics/PadicNorm.lean
+  mathlib4_pr: 3069
+  ported: true
+  source:
+    commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
+    repo: leanprover-community/mathlib
 number_theory.padics.padic_numbers:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/Padics/PadicNumbers.lean
+  mathlib4_pr: 3095
+  ported: true
+  source:
+    commit: b9b2114f7711fec1c1e055d507f082f8ceb2c3b7
+    repo: leanprover-community/mathlib
 number_theory.padics.padic_val:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/Padics/PadicVal.lean
+  mathlib4_pr: 3020
+  ported: true
+  source:
+    commit: 60fa54e778c9e85d930efae172435f42fb0d71f7
+    repo: leanprover-community/mathlib
 number_theory.padics.ring_homs:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/Padics/RingHoms.lean
+  mathlib4_pr: 4395
+  ported: true
+  source:
+    commit: 565eb991e264d0db702722b4bde52ee5173c9950
+    repo: leanprover-community/mathlib
 number_theory.pell:
   ported: false
 number_theory.pell_matiyasevic:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/PellMatiyasevic.lean
+  mathlib4_pr: 3083
+  ported: true
+  source:
+    commit: 795b501869b9fa7aa716d5fdadd00c03f983a605
+    repo: leanprover-community/mathlib
 number_theory.prime_counting:
   ported: false
 number_theory.primes_congruent_one:
   ported: false
 number_theory.primorial:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/Primorial.lean
+  mathlib4_pr: 2137
+  ported: true
+  source:
+    commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+    repo: leanprover-community/mathlib
 number_theory.pythagorean_triples:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/PythagoreanTriples.lean
+  mathlib4_pr: 3022
+  ported: true
+  source:
+    commit: e8638a0fcaf73e4500469f368ef9494e495099b3
+    repo: leanprover-community/mathlib
 number_theory.ramification_inertia:
   labels:
   - color: e899cd
@@ -5232,11 +15450,21 @@ number_theory.ramification_inertia:
     commit: 039a089d2a4b93c761b234f3e5f5aeb752bac60f
     repo: leanprover-community/mathlib
 number_theory.sum_four_squares:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/SumFourSquares.lean
+  mathlib4_pr: 4604
+  ported: true
+  source:
+    commit: bd9851ca476957ea4549eb19b40e7b5ade9428cc
+    repo: leanprover-community/mathlib
 number_theory.sum_two_squares:
   ported: false
 number_theory.von_mangoldt:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/VonMangoldt.lean
+  mathlib4_pr: 4494
+  ported: true
+  source:
+    commit: c946d6097a6925ad16d7ec55677bbc977f9846de
+    repo: leanprover-community/mathlib
 number_theory.well_approximable:
   ported: false
 number_theory.wilson:
@@ -5246,31 +15474,91 @@ number_theory.zeta_function:
 number_theory.zeta_values:
   ported: false
 number_theory.zsqrtd.basic:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/Zsqrtd/Basic.lean
+  mathlib4_pr: 3034
+  ported: true
+  source:
+    commit: e8638a0fcaf73e4500469f368ef9494e495099b3
+    repo: leanprover-community/mathlib
 number_theory.zsqrtd.gaussian_int:
   ported: false
 number_theory.zsqrtd.to_real:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/Zsqrtd/ToReal.lean
+  mathlib4_pr: 3053
+  ported: true
+  source:
+    commit: e59154361202a34b26176e0de9267ef8e2dcd446
+    repo: leanprover-community/mathlib
 order.antichain:
-  ported: false
+  mathlib4_file: Mathlib/Order/Antichain.lean
+  mathlib4_pr: 1206
+  ported: true
+  source:
+    commit: c227d107bbada5d0d9d20287e3282c0a7f1651a0
+    repo: leanprover-community/mathlib
 order.antisymmetrization:
-  ported: false
+  mathlib4_file: Mathlib/Order/Antisymmetrization.lean
+  mathlib4_pr: 876
+  ported: true
+  source:
+    commit: 3353f661228bd27f632c600cd1a58b874d847c90
+    repo: leanprover-community/mathlib
 order.atoms:
-  ported: false
+  mathlib4_file: Mathlib/Order/Atoms.lean
+  mathlib4_pr: 1257
+  ported: true
+  source:
+    commit: 422e70f7ce183d2900c586a8cda8381e788a0c62
+    repo: leanprover-community/mathlib
 order.atoms.finite:
-  ported: false
+  mathlib4_file: Mathlib/Order/Atoms/Finite.lean
+  mathlib4_pr: 1756
+  ported: true
+  source:
+    commit: d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
+    repo: leanprover-community/mathlib
 order.basic:
-  ported: false
+  mathlib4_file: Mathlib/Order/Basic.lean
+  mathlib4_pr: 348
+  ported: true
+  source:
+    commit: 90df25ded755a2cf9651ea850d1abe429b1e4eb1
+    repo: leanprover-community/mathlib
 order.boolean_algebra:
-  ported: false
+  mathlib4_file: Mathlib/Order/BooleanAlgebra.lean
+  mathlib4_pr: 794
+  ported: true
+  source:
+    commit: 9ac7c0c8c4d7a535ec3e5b34b8859aab9233b2f4
+    repo: leanprover-community/mathlib
 order.bounded:
-  ported: false
+  mathlib4_file: Mathlib/Order/Bounded.lean
+  mathlib4_pr: 1042
+  ported: true
+  source:
+    commit: aba57d4d3dae35460225919dcd82fe91355162f9
+    repo: leanprover-community/mathlib
 order.bounded_order:
-  ported: false
+  mathlib4_file: Mathlib/Order/BoundedOrder.lean
+  mathlib4_pr: 697
+  ported: true
+  source:
+    commit: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
+    repo: leanprover-community/mathlib
 order.bounds.basic:
-  ported: false
+  mathlib4_file: Mathlib/Order/Bounds/Basic.lean
+  mathlib4_pr: 1040
+  ported: true
+  source:
+    commit: 3310acfa9787aa171db6d4cba3945f6f275fe9f2
+    repo: leanprover-community/mathlib
 order.bounds.order_iso:
-  ported: false
+  mathlib4_file: Mathlib/Order/Bounds/OrderIso.lean
+  mathlib4_pr: 1063
+  ported: true
+  source:
+    commit: a59dad53320b73ef180174aae867addd707ef00e
+    repo: leanprover-community/mathlib
 order.category.BddDistLat:
   ported: false
 order.category.BddLat:
@@ -5282,16 +15570,9 @@ order.category.BoolAlg:
 order.category.CompleteLat:
   ported: false
 order.category.DistLat:
-  labels:
-  - color: f9d0c4
-    name: awaiting-author
-  - color: f99094
-    name: merge-conflict
-  - color: E96E5B
-    name: awaiting-CI
-  mathlib4_file: Mathlib/Order/Category/DistLat.lean
-  mathlib4_pr: 3730
-  ported: false
+  mathlib4_file: Mathlib/Order/Category/DistLatCat.lean
+  mathlib4_pr: 3458
+  ported: true
   source:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
     repo: leanprover-community/mathlib
@@ -5300,257 +15581,861 @@ order.category.FinBddDistLat:
 order.category.FinBoolAlg:
   ported: false
 order.category.FinPartOrd:
-  ported: false
+  mathlib4_file: Mathlib/Order/Category/FinPartOrd.lean
+  mathlib4_pr: 3831
+  ported: true
+  source:
+    commit: 937b1c59c58710ef8ed91f8727ef402d49d621a2
+    repo: leanprover-community/mathlib
 order.category.Frm:
-  ported: false
+  mathlib4_file: Mathlib/Order/Category/FrmCat.lean
+  mathlib4_pr: 3970
+  ported: true
+  source:
+    commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
+    repo: leanprover-community/mathlib
 order.category.HeytAlg:
   ported: false
 order.category.Lat:
-  ported: false
+  mathlib4_file: Mathlib/Order/Category/LatCat.lean
+  mathlib4_pr: 3268
+  ported: true
+  source:
+    commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
+    repo: leanprover-community/mathlib
 order.category.LinOrd:
-  ported: false
+  mathlib4_file: Mathlib/Order/Category/LinOrdCat.lean
+  mathlib4_pr: 3281
+  ported: true
+  source:
+    commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
+    repo: leanprover-community/mathlib
 order.category.NonemptyFinLinOrd:
-  ported: false
+  mathlib4_file: Mathlib/Order/Category/NonemptyFinLinOrdCat.lean
+  mathlib4_pr: 3282
+  ported: true
+  source:
+    commit: fa4a805d16a9cd9c96e0f8edeb57dc5a07af1a19
+    repo: leanprover-community/mathlib
 order.category.PartOrd:
-  ported: false
+  mathlib4_file: Mathlib/Order/Category/PartOrdCat.lean
+  mathlib4_pr: 3266
+  ported: true
+  source:
+    commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
+    repo: leanprover-community/mathlib
 order.category.Preord:
-  ported: false
+  mathlib4_file: Mathlib/Order/Category/PreordCat.lean
+  mathlib4_pr: 3265
+  ported: true
+  source:
+    commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
+    repo: leanprover-community/mathlib
 order.category.Semilat:
   ported: false
 order.category.omega_complete_partial_order:
   ported: false
 order.chain:
-  ported: false
+  mathlib4_file: Mathlib/Order/Chain.lean
+  mathlib4_pr: 1205
+  ported: true
+  source:
+    commit: c227d107bbada5d0d9d20287e3282c0a7f1651a0
+    repo: leanprover-community/mathlib
 order.circular:
-  ported: false
+  mathlib4_file: Mathlib/Order/Circular.lean
+  mathlib4_pr: 1489
+  ported: true
+  source:
+    commit: 213b0cff7bc5ab6696ee07cceec80829ce42efec
+    repo: leanprover-community/mathlib
 order.closure:
-  ported: false
+  mathlib4_file: Mathlib/Order/Closure.lean
+  mathlib4_pr: 1263
+  ported: true
+  source:
+    commit: f252872231e87a5db80d9938fc05530e70f23a94
+    repo: leanprover-community/mathlib
 order.compactly_generated:
-  ported: false
+  mathlib4_file: Mathlib/Order/CompactlyGenerated.lean
+  mathlib4_pr: 1976
+  ported: true
+  source:
+    commit: c813ed7de0f5115f956239124e9b30f3a621966f
+    repo: leanprover-community/mathlib
 order.compare:
-  ported: false
+  mathlib4_file: Mathlib/Order/Compare.lean
+  mathlib4_pr: 569
+  ported: true
+  source:
+    commit: c4658a649d216f57e99621708b09dcb3dcccbd23
+    repo: leanprover-community/mathlib
 order.complete_boolean_algebra:
-  ported: false
+  mathlib4_file: Mathlib/Order/CompleteBooleanAlgebra.lean
+  mathlib4_pr: 1107
+  ported: true
+  source:
+    commit: 71b36b6f3bbe3b44e6538673819324d3ee9fcc96
+    repo: leanprover-community/mathlib
 order.complete_lattice:
-  ported: false
+  mathlib4_file: Mathlib/Order/CompleteLattice.lean
+  mathlib4_pr: 1053
+  ported: true
+  source:
+    commit: 5709b0d8725255e76f47debca6400c07b5c2d8e6
+    repo: leanprover-community/mathlib
 order.complete_lattice_intervals:
-  ported: false
+  mathlib4_file: Mathlib/Order/CompleteLatticeIntervals.lean
+  mathlib4_pr: 1242
+  ported: true
+  source:
+    commit: 207cfac9fcd06138865b5d04f7091e46d9320432
+    repo: leanprover-community/mathlib
 order.concept:
-  ported: false
+  mathlib4_file: Mathlib/Order/Concept.lean
+  mathlib4_pr: 1355
+  ported: true
+  source:
+    commit: 1e05171a5e8cf18d98d9cf7b207540acb044acae
+    repo: leanprover-community/mathlib
 order.conditionally_complete_lattice.basic:
-  ported: false
+  mathlib4_file: Mathlib/Order/ConditionallyCompleteLattice/Basic.lean
+  mathlib4_pr: null
+  ported: true
+  source:
+    commit: 29cb56a7b35f72758b05a30490e1f10bd62c35c1
+    repo: leanprover-community/mathlib
 order.conditionally_complete_lattice.finset:
-  ported: false
+  mathlib4_file: Mathlib/Order/ConditionallyCompleteLattice/Finset.lean
+  mathlib4_pr: 1748
+  ported: true
+  source:
+    commit: 2445c98ae4b87eabebdde552593519b9b6dc350c
+    repo: leanprover-community/mathlib
 order.conditionally_complete_lattice.group:
-  ported: false
+  mathlib4_file: Mathlib/Order/ConditionallyCompleteLattice/Group.lean
+  mathlib4_pr: 1253
+  ported: true
+  source:
+    commit: 46a64b5b4268c594af770c44d9e502afc6a515cb
+    repo: leanprover-community/mathlib
 order.copy:
-  ported: false
+  mathlib4_file: Mathlib/Order/Copy.lean
+  mathlib4_pr: 1202
+  ported: true
+  source:
+    commit: 207cfac9fcd06138865b5d04f7091e46d9320432
+    repo: leanprover-community/mathlib
 order.countable_dense_linear_order:
-  ported: false
+  mathlib4_file: Mathlib/Order/CountableDenseLinearOrder.lean
+  mathlib4_pr: 2037
+  ported: true
+  source:
+    commit: 2705404e701abc6b3127da906f40bae062a169c9
+    repo: leanprover-community/mathlib
 order.cover:
-  ported: false
+  mathlib4_file: Mathlib/Order/Cover.lean
+  mathlib4_pr: 1200
+  ported: true
+  source:
+    commit: 207cfac9fcd06138865b5d04f7091e46d9320432
+    repo: leanprover-community/mathlib
 order.directed:
-  ported: false
+  mathlib4_file: Mathlib/Order/Directed.lean
+  mathlib4_pr: 963
+  ported: true
+  source:
+    commit: e8cf0cfec5fcab9baf46dc17d30c5e22048468be
+    repo: leanprover-community/mathlib
 order.disjoint:
-  ported: false
+  mathlib4_file: Mathlib/Order/Disjoint.lean
+  mathlib4_pr: 773
+  mathlib4_sync_prs:
+  - labels:
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E35DA4
+      name: forward-port-placeholder
+    num: 3842
+  ported: true
+  source:
+    commit: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
+    repo: leanprover-community/mathlib
 order.disjointed:
-  ported: false
+  mathlib4_file: Mathlib/Order/Disjointed.lean
+  mathlib4_pr: 1920
+  ported: true
+  source:
+    commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+    repo: leanprover-community/mathlib
 order.extension.linear:
-  ported: false
+  mathlib4_file: Mathlib/Order/Extension/Linear.lean
+  mathlib4_pr: 1309
+  ported: true
+  source:
+    commit: 9830a300340708eaa85d477c3fb96dd25f9468a5
+    repo: leanprover-community/mathlib
 order.extension.well:
-  ported: false
+  mathlib4_file: Mathlib/Order/Extension/Well.lean
+  mathlib4_pr: 2333
+  ported: true
+  source:
+    commit: 740acc0e6f9adf4423f92a485d0456fc271482da
+    repo: leanprover-community/mathlib
 order.filter.archimedean:
-  ported: false
+  mathlib4_file: Mathlib/Order/Filter/Archimedean.lean
+  mathlib4_pr: 1818
+  ported: true
+  source:
+    commit: 8631e2d5ea77f6c13054d9151d82b83069680cb1
+    repo: leanprover-community/mathlib
 order.filter.at_top_bot:
-  ported: false
+  mathlib4_file: Mathlib/Order/Filter/AtTopBot.lean
+  mathlib4_pr: 1795
+  ported: true
+  source:
+    commit: 1f0096e6caa61e9c849ec2adbd227e960e9dff58
+    repo: leanprover-community/mathlib
 order.filter.bases:
-  ported: false
+  mathlib4_file: Mathlib/Order/Filter/Bases.lean
+  mathlib4_pr: 1791
+  ported: true
+  source:
+    commit: 996b0ff959da753a555053a480f36e5f264d4207
+    repo: leanprover-community/mathlib
 order.filter.basic:
-  ported: false
+  mathlib4_file: Mathlib/Order/Filter/Basic.lean
+  mathlib4_pr: 1750
+  ported: true
+  source:
+    commit: d4f691b9e5f94cfc64639973f3544c95f8d5d494
+    repo: leanprover-community/mathlib
 order.filter.cofinite:
-  ported: false
+  mathlib4_file: Mathlib/Order/Filter/Cofinite.lean
+  mathlib4_pr: 1813
+  ported: true
+  source:
+    commit: 8631e2d5ea77f6c13054d9151d82b83069680cb1
+    repo: leanprover-community/mathlib
 order.filter.countable_Inter:
-  ported: false
+  mathlib4_file: Mathlib/Order/Filter/CountableInter.lean
+  mathlib4_pr: 1803
+  ported: true
+  source:
+    commit: b9e46fe101fc897fb2e7edaf0bf1f09ea49eb81a
+    repo: leanprover-community/mathlib
 order.filter.curry:
-  ported: false
+  mathlib4_file: Mathlib/Order/Filter/Curry.lean
+  mathlib4_pr: 1773
+  ported: true
+  source:
+    commit: d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
+    repo: leanprover-community/mathlib
 order.filter.ennreal:
-  ported: false
+  mathlib4_file: Mathlib/Order/Filter/ENNReal.lean
+  mathlib4_pr: 2512
+  ported: true
+  source:
+    commit: 52932b3a083d4142e78a15dc928084a22fea9ba0
+    repo: leanprover-community/mathlib
 order.filter.extr:
-  ported: false
+  mathlib4_file: Mathlib/Order/Filter/Extr.lean
+  mathlib4_pr: 1785
+  ported: true
+  source:
+    commit: 1f0096e6caa61e9c849ec2adbd227e960e9dff58
+    repo: leanprover-community/mathlib
 order.filter.filter_product:
-  ported: false
+  mathlib4_file: Mathlib/Order/Filter/FilterProduct.lean
+  mathlib4_pr: 2366
+  ported: true
+  source:
+    commit: 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
+    repo: leanprover-community/mathlib
 order.filter.germ:
-  ported: false
+  mathlib4_file: Mathlib/Order/Filter/Germ.lean
+  mathlib4_pr: 1799
+  ported: true
+  source:
+    commit: 1f0096e6caa61e9c849ec2adbd227e960e9dff58
+    repo: leanprover-community/mathlib
 order.filter.indicator_function:
-  ported: false
+  mathlib4_file: Mathlib/Order/Filter/IndicatorFunction.lean
+  mathlib4_pr: 1821
+  ported: true
+  source:
+    commit: 8631e2d5ea77f6c13054d9151d82b83069680cb1
+    repo: leanprover-community/mathlib
 order.filter.interval:
-  ported: false
+  mathlib4_file: Mathlib/Order/Filter/Interval.lean
+  mathlib4_pr: 1820
+  ported: true
+  source:
+    commit: 8631e2d5ea77f6c13054d9151d82b83069680cb1
+    repo: leanprover-community/mathlib
 order.filter.lift:
-  ported: false
+  mathlib4_file: Mathlib/Order/Filter/Lift.lean
+  mathlib4_pr: 1804
+  ported: true
+  source:
+    commit: 8631e2d5ea77f6c13054d9151d82b83069680cb1
+    repo: leanprover-community/mathlib
 order.filter.modeq:
-  ported: false
+  mathlib4_file: Mathlib/Order/Filter/ModEq.lean
+  mathlib4_pr: 1929
+  ported: true
+  source:
+    commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+    repo: leanprover-community/mathlib
 order.filter.n_ary:
-  ported: false
+  mathlib4_file: Mathlib/Order/Filter/NAry.lean
+  mathlib4_pr: 1786
+  ported: true
+  source:
+    commit: 78f647f8517f021d839a7553d5dc97e79b508dea
+    repo: leanprover-community/mathlib
 order.filter.partial:
-  ported: false
+  mathlib4_file: Mathlib/Order/Filter/Partial.lean
+  mathlib4_pr: 2059
+  ported: true
+  source:
+    commit: b363547b3113d350d053abdf2884e9850a56b205
+    repo: leanprover-community/mathlib
 order.filter.pi:
-  ported: false
+  mathlib4_file: Mathlib/Order/Filter/Pi.lean
+  mathlib4_pr: 1802
+  ported: true
+  source:
+    commit: 1f0096e6caa61e9c849ec2adbd227e960e9dff58
+    repo: leanprover-community/mathlib
 order.filter.pointwise:
-  ported: false
+  mathlib4_file: Mathlib/Order/Filter/Pointwise.lean
+  mathlib4_pr: 1839
+  ported: true
+  source:
+    commit: e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
+    repo: leanprover-community/mathlib
 order.filter.prod:
-  ported: false
+  mathlib4_file: Mathlib/Order/Filter/Prod.lean
+  mathlib4_pr: 1772
+  ported: true
+  source:
+    commit: d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
+    repo: leanprover-community/mathlib
 order.filter.small_sets:
-  ported: false
+  mathlib4_file: Mathlib/Order/Filter/SmallSets.lean
+  mathlib4_pr: 1810
+  ported: true
+  source:
+    commit: 8631e2d5ea77f6c13054d9151d82b83069680cb1
+    repo: leanprover-community/mathlib
 order.filter.ultrafilter:
-  ported: false
+  mathlib4_file: Mathlib/Order/Filter/Ultrafilter.lean
+  mathlib4_pr: 1814
+  ported: true
+  source:
+    commit: 8631e2d5ea77f6c13054d9151d82b83069680cb1
+    repo: leanprover-community/mathlib
 order.filter.zero_and_bounded_at_filter:
-  ported: false
+  mathlib4_file: Mathlib/Order/Filter/ZeroAndBoundedAtFilter.lean
+  mathlib4_pr: 3435
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 order.fixed_points:
-  ported: false
+  mathlib4_file: Mathlib/Order/FixedPoints.lean
+  mathlib4_pr: 1174
+  ported: true
+  source:
+    commit: ba2245edf0c8bb155f1569fd9b9492a9b384cde6
+    repo: leanprover-community/mathlib
 order.galois_connection:
-  ported: false
+  mathlib4_file: Mathlib/Order/GaloisConnection.lean
+  mathlib4_pr: 1099
+  ported: true
+  source:
+    commit: c5c7e2760814660967bc27f0de95d190a22297f3
+    repo: leanprover-community/mathlib
 order.game_add:
-  ported: false
+  mathlib4_file: Mathlib/Order/GameAdd.lean
+  mathlib4_pr: 645
+  ported: true
+  source:
+    commit: fee218fb033b2fd390c447f8be27754bc9093be9
+    repo: leanprover-community/mathlib
 order.grade:
-  ported: false
+  mathlib4_file: Mathlib/Order/Grade.lean
+  mathlib4_pr: 1594
+  ported: true
+  source:
+    commit: 9003f28797c0664a49e4179487267c494477d853
+    repo: leanprover-community/mathlib
 order.height:
-  ported: false
+  mathlib4_file: Mathlib/Order/Height.lean
+  mathlib4_pr: 2186
+  ported: true
+  source:
+    commit: bf27744463e9620ca4e4ebe951fe83530ae6949b
+    repo: leanprover-community/mathlib
 order.heyting.basic:
-  ported: false
+  mathlib4_file: Mathlib/Order/Heyting/Basic.lean
+  mathlib4_pr: 793
+  ported: true
+  source:
+    commit: 9ac7c0c8c4d7a535ec3e5b34b8859aab9233b2f4
+    repo: leanprover-community/mathlib
 order.heyting.boundary:
-  ported: false
+  mathlib4_file: Mathlib/Order/Heyting/Boundary.lean
+  mathlib4_pr: 844
+  ported: true
+  source:
+    commit: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
+    repo: leanprover-community/mathlib
 order.heyting.hom:
-  ported: false
+  mathlib4_file: Mathlib/Order/Heyting/Hom.lean
+  mathlib4_pr: 2077
+  ported: true
+  source:
+    commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+    repo: leanprover-community/mathlib
 order.heyting.regular:
-  ported: false
+  mathlib4_file: Mathlib/Order/Heyting/Regular.lean
+  mathlib4_pr: 1269
+  ported: true
+  source:
+    commit: 09597669f02422ed388036273d8848119699c22f
+    repo: leanprover-community/mathlib
 order.hom.basic:
-  ported: false
+  mathlib4_file: Mathlib/Order/Hom/Basic.lean
+  mathlib4_pr: 804
+  ported: true
+  source:
+    commit: 62a5626868683c104774de8d85b9855234ac807c
+    repo: leanprover-community/mathlib
 order.hom.bounded:
   comment:
     message: Blocked by type class issue. Impossible to satisfy the linter
-  ported: false
+  mathlib4_file: Mathlib/Order/Hom/Bounded.lean
+  mathlib4_pr: 888
+  ported: true
+  source:
+    commit: f1a2caaf51ef593799107fe9a8d5e411599f3996
+    repo: leanprover-community/mathlib
 order.hom.complete_lattice:
-  ported: false
+  mathlib4_file: Mathlib/Order/Hom/CompleteLattice.lean
+  mathlib4_pr: 2054
+  ported: true
+  source:
+    commit: 9d684a893c52e1d6692a504a118bfccbae04feeb
+    repo: leanprover-community/mathlib
 order.hom.lattice:
-  ported: false
+  mathlib4_file: Mathlib/Order/Hom/Lattice.lean
+  mathlib4_pr: 1636
+  mathlib4_sync_prs:
+  - labels:
+    - color: f9d0c4
+      name: awaiting-author
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3918
+  ported: true
+  source:
+    commit: 9d684a893c52e1d6692a504a118bfccbae04feeb
+    repo: leanprover-community/mathlib
 order.hom.order:
-  ported: false
+  mathlib4_file: Mathlib/Order/Hom/Order.lean
+  mathlib4_pr: 1152
+  ported: true
+  source:
+    commit: ba2245edf0c8bb155f1569fd9b9492a9b384cde6
+    repo: leanprover-community/mathlib
 order.hom.set:
-  ported: false
+  mathlib4_file: Mathlib/Order/Hom/Set.lean
+  mathlib4_pr: 1059
+  ported: true
+  source:
+    commit: 198161d833f2c01498c39c266b0b3dbe2c7a8c07
+    repo: leanprover-community/mathlib
 order.ideal:
-  ported: false
+  mathlib4_file: Mathlib/Order/Ideal.lean
+  mathlib4_pr: 1985
+  ported: true
+  source:
+    commit: 59694bd07f0a39c5beccba34bd9f413a160782bf
+    repo: leanprover-community/mathlib
 order.initial_seg:
-  ported: false
+  mathlib4_file: Mathlib/Order/InitialSeg.lean
+  mathlib4_pr: 1012
+  ported: true
+  source:
+    commit: 730c6d4cab72b9d84fcfb9e95e8796e9cd8f40ba
+    repo: leanprover-community/mathlib
 order.interval:
-  ported: false
+  mathlib4_file: Mathlib/Order/Interval.lean
+  mathlib4_pr: 3360
+  ported: true
+  source:
+    commit: 6623e6af705e97002a9054c1c05a980180276fc1
+    repo: leanprover-community/mathlib
 order.iterate:
-  ported: false
+  mathlib4_file: Mathlib/Order/Iterate.lean
+  mathlib4_pr: 648
+  ported: true
+  source:
+    commit: 2258b40dacd2942571c8ce136215350c702dc78f
+    repo: leanprover-community/mathlib
 order.jordan_holder:
-  ported: false
+  mathlib4_file: Mathlib/Order/JordanHolder.lean
+  mathlib4_pr: 2578
+  ported: true
+  source:
+    commit: 91288e351d51b3f0748f0a38faa7613fb0ae2ada
+    repo: leanprover-community/mathlib
 order.lattice:
-  ported: false
+  mathlib4_file: Mathlib/Order/Lattice.lean
+  mathlib4_pr: 642
+  ported: true
+  source:
+    commit: e4bc74cbaf429d706cb9140902f7ca6c431e75a4
+    repo: leanprover-community/mathlib
 order.lattice_intervals:
-  ported: false
+  mathlib4_file: Mathlib/Order/LatticeIntervals.lean
+  mathlib4_pr: 1070
+  ported: true
+  source:
+    commit: d012cd09a9b256d870751284dd6a29882b0be105
+    repo: leanprover-community/mathlib
 order.liminf_limsup:
-  ported: false
+  mathlib4_file: Mathlib/Order/LiminfLimsup.lean
+  mathlib4_pr: 2078
+  ported: true
+  source:
+    commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+    repo: leanprover-community/mathlib
 order.locally_finite:
-  ported: false
+  mathlib4_file: Mathlib/Order/LocallyFinite.lean
+  mathlib4_pr: 1754
+  ported: true
+  source:
+    commit: 2445c98ae4b87eabebdde552593519b9b6dc350c
+    repo: leanprover-community/mathlib
 order.max:
-  ported: false
+  mathlib4_file: Mathlib/Order/Max.lean
+  mathlib4_pr: 567
+  ported: true
+  source:
+    commit: 6623e6af705e97002a9054c1c05a980180276fc1
+    repo: leanprover-community/mathlib
 order.min_max:
-  ported: false
+  mathlib4_file: Mathlib/Order/MinMax.lean
+  mathlib4_pr: 728
+  ported: true
+  source:
+    commit: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
+    repo: leanprover-community/mathlib
 order.minimal:
-  ported: false
+  mathlib4_file: Mathlib/Order/Minimal.lean
+  mathlib4_pr: 1914
+  ported: true
+  source:
+    commit: 59694bd07f0a39c5beccba34bd9f413a160782bf
+    repo: leanprover-community/mathlib
 order.modular_lattice:
-  ported: false
+  mathlib4_file: Mathlib/Order/ModularLattice.lean
+  mathlib4_pr: 1234
+  ported: true
+  source:
+    commit: 207cfac9fcd06138865b5d04f7091e46d9320432
+    repo: leanprover-community/mathlib
 order.monotone.basic:
-  ported: false
+  mathlib4_file: Mathlib/Order/Monotone/Basic.lean
+  mathlib4_pr: 947
+  ported: true
+  source:
+    commit: 90df25ded755a2cf9651ea850d1abe429b1e4eb1
+    repo: leanprover-community/mathlib
 order.monotone.extension:
-  ported: false
+  mathlib4_file: Mathlib/Order/Monotone/Extension.lean
+  mathlib4_pr: 1262
+  ported: true
+  source:
+    commit: 422e70f7ce183d2900c586a8cda8381e788a0c62
+    repo: leanprover-community/mathlib
 order.monotone.monovary:
-  ported: false
+  mathlib4_file: Mathlib/Order/Monotone/Monovary.lean
+  mathlib4_pr: 1085
+  ported: true
+  source:
+    commit: 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
+    repo: leanprover-community/mathlib
 order.monotone.odd:
-  ported: false
+  mathlib4_file: Mathlib/Order/Monotone/Odd.lean
+  mathlib4_pr: 1162
+  ported: true
+  source:
+    commit: 9116dd6709f303dcf781632e15fdef382b0fc579
+    repo: leanprover-community/mathlib
 order.monotone.union:
-  ported: false
+  mathlib4_file: Mathlib/Order/Monotone/Union.lean
+  mathlib4_pr: 1083
+  ported: true
+  source:
+    commit: d012cd09a9b256d870751284dd6a29882b0be105
+    repo: leanprover-community/mathlib
 order.omega_complete_partial_order:
-  ported: false
+  mathlib4_file: Mathlib/Order/OmegaCompletePartialOrder.lean
+  mathlib4_pr: 1168
+  ported: true
+  source:
+    commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
+    repo: leanprover-community/mathlib
 order.ord_continuous:
-  ported: false
+  mathlib4_file: Mathlib/Order/OrdContinuous.lean
+  mathlib4_pr: 1241
+  ported: true
+  source:
+    commit: 207cfac9fcd06138865b5d04f7091e46d9320432
+    repo: leanprover-community/mathlib
 order.order_iso_nat:
-  ported: false
+  mathlib4_file: Mathlib/Order/OrderIsoNat.lean
+  mathlib4_pr: 1753
+  ported: true
+  source:
+    commit: 210657c4ea4a4a7b234392f70a3a2a83346dfa90
+    repo: leanprover-community/mathlib
 order.partial_sups:
-  ported: false
+  mathlib4_file: Mathlib/Order/PartialSups.lean
+  mathlib4_pr: 1757
+  ported: true
+  source:
+    commit: d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
+    repo: leanprover-community/mathlib
 order.partition.equipartition:
-  ported: false
+  mathlib4_file: Mathlib/Order/Partition/Equipartition.lean
+  mathlib4_pr: 2058
+  ported: true
+  source:
+    commit: b363547b3113d350d053abdf2884e9850a56b205
+    repo: leanprover-community/mathlib
 order.partition.finpartition:
-  ported: false
+  mathlib4_file: Mathlib/Order/Partition/Finpartition.lean
+  mathlib4_pr: 1765
+  ported: true
+  source:
+    commit: d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
+    repo: leanprover-community/mathlib
 order.pfilter:
-  ported: false
+  mathlib4_file: Mathlib/Order/PFilter.lean
+  mathlib4_pr: 2351
+  ported: true
+  source:
+    commit: 740acc0e6f9adf4423f92a485d0456fc271482da
+    repo: leanprover-community/mathlib
 order.prime_ideal:
-  ported: false
+  mathlib4_file: Mathlib/Order/PrimeIdeal.lean
+  mathlib4_pr: 2352
+  ported: true
+  source:
+    commit: 740acc0e6f9adf4423f92a485d0456fc271482da
+    repo: leanprover-community/mathlib
 order.prop_instances:
-  ported: false
+  mathlib4_file: Mathlib/Order/PropInstances.lean
+  mathlib4_pr: 792
+  ported: true
+  source:
+    commit: 6623e6af705e97002a9054c1c05a980180276fc1
+    repo: leanprover-community/mathlib
 order.rel_classes:
-  ported: false
+  mathlib4_file: Mathlib/Order/RelClasses.lean
+  mathlib4_pr: 560
+  ported: true
+  source:
+    commit: 7413128c3bcb3b0818e3e18720abc9ea3100fb49
+    repo: leanprover-community/mathlib
 order.rel_iso.basic:
-  ported: false
+  mathlib4_file: Mathlib/Order/RelIso/Basic.lean
+  mathlib4_pr: 772
+  ported: true
+  source:
+    commit: f29120f82f6e24a6f6579896dfa2de6769fec962
+    repo: leanprover-community/mathlib
 order.rel_iso.group:
-  ported: false
+  mathlib4_file: Mathlib/Order/RelIso/Group.lean
+  mathlib4_pr: 813
+  ported: true
+  source:
+    commit: 62a5626868683c104774de8d85b9855234ac807c
+    repo: leanprover-community/mathlib
 order.rel_iso.set:
-  ported: false
+  mathlib4_file: Mathlib/Order/RelIso/Set.lean
+  mathlib4_pr: 1005
+  ported: true
+  source:
+    commit: ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
+    repo: leanprover-community/mathlib
 order.semiconj_Sup:
-  ported: false
+  mathlib4_file: Mathlib/Order/SemiconjSup.lean
+  mathlib4_pr: 1265
+  ported: true
+  source:
+    commit: 422e70f7ce183d2900c586a8cda8381e788a0c62
+    repo: leanprover-community/mathlib
 order.succ_pred.basic:
-  ported: false
+  mathlib4_file: Mathlib/Order/SuccPred/Basic.lean
+  mathlib4_pr: 1233
+  ported: true
+  source:
+    commit: 0111834459f5d7400215223ea95ae38a1265a907
+    repo: leanprover-community/mathlib
 order.succ_pred.interval_succ:
-  ported: false
+  mathlib4_file: Mathlib/Order/SuccPred/IntervalSucc.lean
+  mathlib4_pr: 1301
+  ported: true
+  source:
+    commit: c227d107bbada5d0d9d20287e3282c0a7f1651a0
+    repo: leanprover-community/mathlib
 order.succ_pred.limit:
-  ported: false
+  mathlib4_file: Mathlib/Order/SuccPred/Limit.lean
+  mathlib4_pr: 1300
+  ported: true
+  source:
+    commit: 1e05171a5e8cf18d98d9cf7b207540acb044acae
+    repo: leanprover-community/mathlib
 order.succ_pred.linear_locally_finite:
-  ported: false
+  mathlib4_file: Mathlib/Order/SuccPred/LinearLocallyFinite.lean
+  mathlib4_pr: 2033
+  ported: true
+  source:
+    commit: 2705404e701abc6b3127da906f40bae062a169c9
+    repo: leanprover-community/mathlib
 order.succ_pred.relation:
-  ported: false
+  mathlib4_file: Mathlib/Order/SuccPred/Relation.lean
+  mathlib4_pr: 1295
+  ported: true
+  source:
+    commit: 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
+    repo: leanprover-community/mathlib
 order.sup_indep:
-  ported: false
+  mathlib4_file: Mathlib/Order/SupIndep.lean
+  mathlib4_pr: 1627
+  ported: true
+  source:
+    commit: 1c857a1f6798cb054be942199463c2cf904cb937
+    repo: leanprover-community/mathlib
 order.symm_diff:
-  ported: false
+  mathlib4_file: Mathlib/Order/SymmDiff.lean
+  mathlib4_pr: 842
+  ported: true
+  source:
+    commit: 6eb334bd8f3433d5b08ba156b8ec3e6af47e1904
+    repo: leanprover-community/mathlib
 order.synonym:
-  ported: false
+  mathlib4_file: Mathlib/Order/Synonym.lean
+  mathlib4_pr: 562
+  ported: true
+  source:
+    commit: c4658a649d216f57e99621708b09dcb3dcccbd23
+    repo: leanprover-community/mathlib
 order.upper_lower.basic:
-  ported: false
+  mathlib4_file: Mathlib/Order/UpperLower/Basic.lean
+  mathlib4_pr: 1978
+  ported: true
+  source:
+    commit: e9ce88cd0d54891c714c604076084f763dd480ed
+    repo: leanprover-community/mathlib
 order.upper_lower.hom:
-  ported: false
+  mathlib4_file: Mathlib/Order/UpperLower/Hom.lean
+  mathlib4_pr: 2154
+  ported: true
+  source:
+    commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+    repo: leanprover-community/mathlib
 order.upper_lower.locally_finite:
-  ported: false
+  mathlib4_file: Mathlib/Order/UpperLower/LocallyFinite.lean
+  mathlib4_pr: 3182
+  ported: true
+  source:
+    commit: 3e175454d8aa6a94734afcb2ae20a2f2b6660ea5
+    repo: leanprover-community/mathlib
 order.well_founded:
-  ported: false
+  mathlib4_file: Mathlib/Order/WellFounded.lean
+  mathlib4_pr: 970
+  ported: true
+  source:
+    commit: 210657c4ea4a4a7b234392f70a3a2a83346dfa90
+    repo: leanprover-community/mathlib
 order.well_founded_set:
-  ported: false
+  mathlib4_file: Mathlib/Order/WellFoundedSet.lean
+  mathlib4_pr: 1975
+  ported: true
+  source:
+    commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
+    repo: leanprover-community/mathlib
 order.with_bot:
-  ported: false
+  mathlib4_file: Mathlib/Order/WithBot.lean
+  mathlib4_pr: 777
+  ported: true
+  source:
+    commit: 0111834459f5d7400215223ea95ae38a1265a907
+    repo: leanprover-community/mathlib
 order.zorn:
-  ported: false
+  mathlib4_file: Mathlib/Order/Zorn.lean
+  mathlib4_pr: 1254
+  ported: true
+  source:
+    commit: 46a64b5b4268c594af770c44d9e502afc6a515cb
+    repo: leanprover-community/mathlib
 order.zorn_atoms:
-  ported: false
+  mathlib4_file: Mathlib/Order/ZornAtoms.lean
+  mathlib4_pr: 1293
+  ported: true
+  source:
+    commit: 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
+    repo: leanprover-community/mathlib
 probability.borel_cantelli:
   ported: false
 probability.cond_count:
-  ported: false
+  mathlib4_file: Mathlib/Probability/CondCount.lean
+  mathlib4_pr: 3889
+  ported: true
+  source:
+    commit: 117e93f82b5f959f8193857370109935291f0cc4
+    repo: leanprover-community/mathlib
 probability.conditional_expectation:
   ported: false
 probability.conditional_probability:
-  ported: false
+  mathlib4_file: Mathlib/Probability/ConditionalProbability.lean
+  mathlib4_pr: 3885
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 probability.density:
   ported: false
 probability.ident_distrib:
   ported: false
 probability.independence.basic:
-  ported: false
+  mathlib4_file: Mathlib/Probability/Independence/Basic.lean
+  mathlib4_pr: 4557
+  ported: true
+  source:
+    commit: 2f8347015b12b0864dfaf366ec4909eb70c78740
+    repo: leanprover-community/mathlib
 probability.independence.zero_one:
-  ported: false
+  mathlib4_file: Mathlib/Probability/Independence/ZeroOne.lean
+  mathlib4_pr: 4606
+  ported: true
+  source:
+    commit: 2f8347015b12b0864dfaf366ec4909eb70c78740
+    repo: leanprover-community/mathlib
 probability.integration:
-  ported: false
+  mathlib4_file: Mathlib/Probability/Integration.lean
+  mathlib4_pr: 4759
+  ported: true
+  source:
+    commit: 2f8347015b12b0864dfaf366ec4909eb70c78740
+    repo: leanprover-community/mathlib
 probability.kernel.basic:
   ported: false
 probability.kernel.composition:
@@ -5588,13 +16473,33 @@ probability.moments:
 probability.notation:
   ported: false
 probability.probability_mass_function.basic:
-  ported: false
+  mathlib4_file: Mathlib/Probability/ProbabilityMassFunction/Basic.lean
+  mathlib4_pr: 3865
+  ported: true
+  source:
+    commit: 4ac69b290818724c159de091daa3acd31da0ee6d
+    repo: leanprover-community/mathlib
 probability.probability_mass_function.constructions:
-  ported: false
+  mathlib4_file: Mathlib/Probability/ProbabilityMassFunction/Constructions.lean
+  mathlib4_pr: 3928
+  ported: true
+  source:
+    commit: 4ac69b290818724c159de091daa3acd31da0ee6d
+    repo: leanprover-community/mathlib
 probability.probability_mass_function.monad:
-  ported: false
+  mathlib4_file: Mathlib/Probability/ProbabilityMassFunction/Monad.lean
+  mathlib4_pr: 3876
+  ported: true
+  source:
+    commit: 4ac69b290818724c159de091daa3acd31da0ee6d
+    repo: leanprover-community/mathlib
 probability.probability_mass_function.uniform:
-  ported: false
+  mathlib4_file: Mathlib/Probability/ProbabilityMassFunction/Uniform.lean
+  mathlib4_pr: 4463
+  ported: true
+  source:
+    commit: e50b8c261b0a000b806ec0e1356b41945eda61f7
+    repo: leanprover-community/mathlib
 probability.process.adapted:
   ported: false
 probability.process.filtration:
@@ -5608,7 +16513,12 @@ probability.strong_law:
 probability.variance:
   ported: false
 representation_theory.Action:
-  ported: false
+  mathlib4_file: Mathlib/RepresentationTheory/Action.lean
+  mathlib4_pr: 4700
+  ported: true
+  source:
+    commit: 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
+    repo: leanprover-community/mathlib
 representation_theory.Rep:
   labels:
   - color: cc317c
@@ -5624,7 +16534,12 @@ representation_theory.Rep:
     commit: 74403a3b2551b0970855e14ef5e8fd0d6af1bfc2
     repo: leanprover-community/mathlib
 representation_theory.basic:
-  ported: false
+  mathlib4_file: Mathlib/RepresentationTheory/Basic.lean
+  mathlib4_pr: 4240
+  ported: true
+  source:
+    commit: c04bc6e93e23aa0182aba53661a2211e80b6feac
+    repo: leanprover-community/mathlib
 representation_theory.character:
   ported: false
 representation_theory.fdRep:
@@ -5636,57 +16551,162 @@ representation_theory.group_cohomology.resolution:
 representation_theory.invariants:
   ported: false
 representation_theory.maschke:
-  ported: false
+  mathlib4_file: Mathlib/RepresentationTheory/Maschke.lean
+  mathlib4_pr: 2986
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 ring_theory.adjoin.basic:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Adjoin/Basic.lean
+  mathlib4_pr: 2817
+  ported: true
+  source:
+    commit: a35ddf20601f85f78cd57e7f5b09ed528d71b7af
+    repo: leanprover-community/mathlib
 ring_theory.adjoin.fg:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Adjoin/FG.lean
+  mathlib4_pr: 3948
+  ported: true
+  source:
+    commit: c4658a649d216f57e99621708b09dcb3dcccbd23
+    repo: leanprover-community/mathlib
 ring_theory.adjoin.field:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Adjoin/Field.lean
+  mathlib4_pr: 4303
+  ported: true
+  source:
+    commit: c4658a649d216f57e99621708b09dcb3dcccbd23
+    repo: leanprover-community/mathlib
 ring_theory.adjoin.power_basis:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Adjoin/PowerBasis.lean
+  mathlib4_pr: 4279
+  ported: true
+  source:
+    commit: 825edd3cd735e87495b0c2a2114fc3929eefce41
+    repo: leanprover-community/mathlib
 ring_theory.adjoin.tower:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Adjoin/Tower.lean
+  mathlib4_pr: 3210
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 ring_theory.adjoin_root:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/AdjoinRoot.lean
+  mathlib4_pr: 4271
+  ported: true
+  source:
+    commit: 5c4b3d41a84bd2a1d79c7d9265e58a891e71be89
+    repo: leanprover-community/mathlib
 ring_theory.algebra_tower:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/AlgebraTower.lean
+  mathlib4_pr: 2586
+  ported: true
+  source:
+    commit: 94825b2b0b982306be14d891c4f063a1eca4f370
+    repo: leanprover-community/mathlib
 ring_theory.algebraic:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Algebraic.lean
+  mathlib4_pr: 4217
+  ported: true
+  source:
+    commit: 2196ab363eb097c008d4497125e0dde23fb36db2
+    repo: leanprover-community/mathlib
 ring_theory.algebraic_independent:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/AlgebraicIndependent.lean
+  mathlib4_pr: 4263
+  ported: true
+  source:
+    commit: 949dc57e616a621462062668c9f39e4e17b64b69
+    repo: leanprover-community/mathlib
 ring_theory.artinian:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Artinian.lean
+  mathlib4_pr: 4104
+  ported: true
+  source:
+    commit: 210657c4ea4a4a7b234392f70a3a2a83346dfa90
+    repo: leanprover-community/mathlib
 ring_theory.bezout:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Bezout.lean
+  mathlib4_pr: 4607
+  ported: true
+  source:
+    commit: 6623e6af705e97002a9054c1c05a980180276fc1
+    repo: leanprover-community/mathlib
 ring_theory.chain_of_divisors:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/ChainOfDivisors.lean
+  mathlib4_pr: 3056
+  ported: true
+  source:
+    commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
+    repo: leanprover-community/mathlib
 ring_theory.class_group:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/ClassGroup.lean
+  mathlib4_pr: 4732
+  ported: true
+  source:
+    commit: 565eb991e264d0db702722b4bde52ee5173c9950
+    repo: leanprover-community/mathlib
 ring_theory.complex:
   ported: false
 ring_theory.congruence:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Congruence.lean
+  mathlib4_pr: 1629
+  ported: true
+  source:
+    commit: 2f39bcbc98f8255490f8d4562762c9467694c809
+    repo: leanprover-community/mathlib
 ring_theory.coprime.basic:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Coprime/Basic.lean
+  mathlib4_pr: 899
+  ported: true
+  source:
+    commit: a95b16cbade0f938fc24abd05412bde1e84bab9b
+    repo: leanprover-community/mathlib
 ring_theory.coprime.ideal:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Coprime/Ideal.lean
+  mathlib4_pr: 2903
+  ported: true
+  source:
+    commit: 2bbc7e3884ba234309d2a43b19144105a753292e
+    repo: leanprover-community/mathlib
 ring_theory.coprime.lemmas:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Coprime/Lemmas.lean
+  mathlib4_pr: 1692
+  ported: true
+  source:
+    commit: 509de852e1de55e1efa8eacfa11df0823f26f226
+    repo: leanprover-community/mathlib
 ring_theory.dedekind_domain.S_integer:
   ported: false
 ring_theory.dedekind_domain.adic_valuation:
   ported: false
 ring_theory.dedekind_domain.basic:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/DedekindDomain/Basic.lean
+  mathlib4_pr: 4608
+  ported: true
+  source:
+    commit: 926daa81fd8acb2a04e15572c4ff20af2753c2ae
+    repo: leanprover-community/mathlib
 ring_theory.dedekind_domain.dvr:
   ported: false
 ring_theory.dedekind_domain.factorization:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/DedekindDomain/Factorization.lean
+  mathlib4_pr: 4721
+  ported: true
+  source:
+    commit: 2f588be38bb5bec02f218ba14f82fc82eb663f87
+    repo: leanprover-community/mathlib
 ring_theory.dedekind_domain.finite_adele_ring:
   ported: false
 ring_theory.dedekind_domain.ideal:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/DedekindDomain/Ideal.lean
+  mathlib4_pr: 4630
+  ported: true
+  source:
+    commit: 2bbc7e3884ba234309d2a43b19144105a753292e
+    repo: leanprover-community/mathlib
 ring_theory.dedekind_domain.integral_closure:
   ported: false
 ring_theory.dedekind_domain.pid:
@@ -5694,89 +16714,274 @@ ring_theory.dedekind_domain.pid:
 ring_theory.dedekind_domain.selmer_group:
   ported: false
 ring_theory.derivation.basic:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Derivation/Basic.lean
+  mathlib4_pr: 4575
+  ported: true
+  source:
+    commit: b608348ffaeb7f557f2fd46876037abafd326ff3
+    repo: leanprover-community/mathlib
 ring_theory.derivation.lie:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Derivation/Lie.lean
+  mathlib4_pr: 4620
+  ported: true
+  source:
+    commit: b608348ffaeb7f557f2fd46876037abafd326ff3
+    repo: leanprover-community/mathlib
 ring_theory.derivation.to_square_zero:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Derivation/ToSquareZero.lean
+  mathlib4_pr: 4614
+  ported: true
+  source:
+    commit: b608348ffaeb7f557f2fd46876037abafd326ff3
+    repo: leanprover-community/mathlib
 ring_theory.discrete_valuation_ring.basic:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/DiscreteValuationRing/Basic.lean
+  mathlib4_pr: 4156
+  ported: true
+  source:
+    commit: c163ec99dfc664628ca15d215fce0a5b9c265b68
+    repo: leanprover-community/mathlib
 ring_theory.discrete_valuation_ring.tfae:
   ported: false
 ring_theory.discriminant:
   ported: false
 ring_theory.eisenstein_criterion:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/EisensteinCriterion.lean
+  mathlib4_pr: 3283
+  ported: true
+  source:
+    commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
+    repo: leanprover-community/mathlib
 ring_theory.etale:
   ported: false
 ring_theory.euclidean_domain:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/EuclideanDomain.lean
+  mathlib4_pr: 3017
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 ring_theory.filtration:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Filtration.lean
+  mathlib4_pr: 4488
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 ring_theory.finite_presentation:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/FinitePresentation.lean
+  mathlib4_pr: 3316
+  ported: true
+  source:
+    commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
+    repo: leanprover-community/mathlib
 ring_theory.finite_type:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/FiniteType.lean
+  mathlib4_pr: 3241
+  ported: true
+  source:
+    commit: bb168510ef455e9280a152e7f31673cabd3d7496
+    repo: leanprover-community/mathlib
 ring_theory.finiteness:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Finiteness.lean
+  mathlib4_pr: 2811
+  ported: true
+  source:
+    commit: c813ed7de0f5115f956239124e9b30f3a621966f
+    repo: leanprover-community/mathlib
 ring_theory.fintype:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Fintype.lean
+  mathlib4_pr: 1712
+  ported: true
+  source:
+    commit: 1126441d6bccf98c81214a0780c73d499f6721fe
+    repo: leanprover-community/mathlib
 ring_theory.flat:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Flat.lean
+  mathlib4_pr: 3009
+  ported: true
+  source:
+    commit: 62c0a4ef1441edb463095ea02a06e87f3dfe135c
+    repo: leanprover-community/mathlib
 ring_theory.fractional_ideal:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/FractionalIdeal.lean
+  mathlib4_pr: 4243
+  ported: true
+  source:
+    commit: ed90a7d327c3a5caf65a6faf7e8a0d63c4605df7
+    repo: leanprover-community/mathlib
 ring_theory.free_comm_ring:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/FreeCommRing.lean
+  mathlib4_pr: 3994
+  ported: true
+  source:
+    commit: 62c0a4ef1441edb463095ea02a06e87f3dfe135c
+    repo: leanprover-community/mathlib
 ring_theory.free_ring:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/FreeRing.lean
+  mathlib4_pr: 2885
+  ported: true
+  source:
+    commit: d6814c584384ddf2825ff038e868451a7c956f31
+    repo: leanprover-community/mathlib
 ring_theory.graded_algebra.basic:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/GradedAlgebra/Basic.lean
+  mathlib4_pr: 4143
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 ring_theory.graded_algebra.homogeneous_ideal:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/GradedAlgebra/HomogeneousIdeal.lean
+  mathlib4_pr: 4159
+  ported: true
+  source:
+    commit: 4e861f25ba5ceef42ba0712d8ffeb32f38ad6441
+    repo: leanprover-community/mathlib
 ring_theory.graded_algebra.homogeneous_localization:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/GradedAlgebra/HomogeneousLocalization.lean
+  mathlib4_pr: 4155
+  ported: true
+  source:
+    commit: 831c494092374cfe9f50591ed0ac81a25efc5b86
+    repo: leanprover-community/mathlib
 ring_theory.graded_algebra.radical:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/GradedAlgebra/Radical.lean
+  mathlib4_pr: 4223
+  ported: true
+  source:
+    commit: f1944b30c97c5eb626e498307dec8b022a05bd0a
+    repo: leanprover-community/mathlib
 ring_theory.hahn_series:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/HahnSeries.lean
+  mathlib4_pr: 4261
+  ported: true
+  source:
+    commit: a484a7d0eade4e1268f4fb402859b6686037f965
+    repo: leanprover-community/mathlib
 ring_theory.henselian:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Henselian.lean
+  mathlib4_pr: 4260
+  ported: true
+  source:
+    commit: d1accf4f9cddb3666c6e8e4da0ac2d19c4ed73f0
+    repo: leanprover-community/mathlib
 ring_theory.ideal.associated_prime:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Ideal/AssociatedPrime.lean
+  mathlib4_pr: 3810
+  ported: true
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 ring_theory.ideal.basic:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Ideal/Basic.lean
+  mathlib4_pr: 2283
+  ported: true
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 ring_theory.ideal.cotangent:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Ideal/Cotangent.lean
+  mathlib4_pr: 4451
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 ring_theory.ideal.idempotent_fg:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Ideal/IdempotentFG.lean
+  mathlib4_pr: 3948
+  ported: true
+  source:
+    commit: 25cf7631da8ddc2d5f957c388bf5e4b25a77d8dc
+    repo: leanprover-community/mathlib
 ring_theory.ideal.local_ring:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Ideal/LocalRing.lean
+  mathlib4_pr: 4066
+  ported: true
+  source:
+    commit: ec1c7d810034d4202b0dd239112d1792be9f6fdc
+    repo: leanprover-community/mathlib
 ring_theory.ideal.minimal_prime:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Ideal/MinimalPrime.lean
+  mathlib4_pr: 4146
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 ring_theory.ideal.norm:
   ported: false
 ring_theory.ideal.operations:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Ideal/Operations.lean
+  mathlib4_pr: 2701
+  ported: true
+  source:
+    commit: e7f0ddbf65bd7181a85edb74b64bdc35ba4bdc74
+    repo: leanprover-community/mathlib
 ring_theory.ideal.over:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Ideal/Over.lean
+  mathlib4_pr: 4270
+  ported: true
+  source:
+    commit: 198cb64d5c961e1a8d0d3e219feb7058d5353861
+    repo: leanprover-community/mathlib
 ring_theory.ideal.prod:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Ideal/Prod.lean
+  mathlib4_pr: 2877
+  ported: true
+  source:
+    commit: 052f6013363326d50cb99c6939814a4b8eb7b301
+    repo: leanprover-community/mathlib
 ring_theory.ideal.quotient:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Ideal/Quotient.lean
+  mathlib4_pr: 2412
+  ported: true
+  source:
+    commit: 949dc57e616a621462062668c9f39e4e17b64b69
+    repo: leanprover-community/mathlib
 ring_theory.ideal.quotient_operations:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Ideal/QuotientOperations.lean
+  mathlib4_pr: 2757
+  ported: true
+  source:
+    commit: b88d81c84530450a8989e918608e5960f015e6c8
+    repo: leanprover-community/mathlib
 ring_theory.int.basic:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Int/Basic.lean
+  mathlib4_pr: 3014
+  ported: true
+  source:
+    commit: e655e4ea5c6d02854696f97494997ba4c31be802
+    repo: leanprover-community/mathlib
 ring_theory.integral_closure:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/IntegralClosure.lean
+  mathlib4_pr: 4196
+  ported: true
+  source:
+    commit: 641b6a82006416ec431b2987b354af9311fed4f2
+    repo: leanprover-community/mathlib
 ring_theory.integral_domain:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/IntegralDomain.lean
+  mathlib4_pr: 4362
+  ported: true
+  source:
+    commit: 6e70e0d419bf686784937d64ed4bfde866ff229e
+    repo: leanprover-community/mathlib
 ring_theory.integrally_closed:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/IntegrallyClosed.lean
+  mathlib4_pr: 4574
+  ported: true
+  source:
+    commit: d35b4ff446f1421bd551fafa4b8efd98ac3ac408
+    repo: leanprover-community/mathlib
 ring_theory.is_adjoin_root:
   ported: false
 ring_theory.is_tensor_product:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/IsTensorProduct.lean
+  mathlib4_pr: 4227
+  ported: true
+  source:
+    commit: c4926d76bb9c5a4a62ed2f03d998081786132105
+    repo: leanprover-community/mathlib
 ring_theory.jacobson:
   labels:
   - color: cc317c
@@ -5794,7 +16999,12 @@ ring_theory.jacobson:
     commit: a7c017d750512a352b623b1824d75da5998457d0
     repo: leanprover-community/mathlib
 ring_theory.jacobson_ideal:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/JacobsonIdeal.lean
+  mathlib4_pr: 4061
+  ported: true
+  source:
+    commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
+    repo: leanprover-community/mathlib
 ring_theory.kaehler:
   labels:
   - color: c5c5c5
@@ -5808,75 +17018,230 @@ ring_theory.kaehler:
     commit: b608348ffaeb7f557f2fd46876037abafd326ff3
     repo: leanprover-community/mathlib
 ring_theory.laurent_series:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/LaurentSeries.lean
+  mathlib4_pr: 4283
+  ported: true
+  source:
+    commit: 831c494092374cfe9f50591ed0ac81a25efc5b86
+    repo: leanprover-community/mathlib
 ring_theory.local_properties:
   ported: false
 ring_theory.localization.as_subring:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Localization/AsSubring.lean
+  mathlib4_pr: 4201
+  ported: true
+  source:
+    commit: 649ca66bf4d62796b5eefef966e622d91aa471f3
+    repo: leanprover-community/mathlib
 ring_theory.localization.at_prime:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Localization/AtPrime.lean
+  mathlib4_pr: 4086
+  ported: true
+  source:
+    commit: b86c528d08a52a1fdb50d999232408e1c7e85d7d
+    repo: leanprover-community/mathlib
 ring_theory.localization.away.adjoin_root:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Localization/Away/AdjoinRoot.lean
+  mathlib4_pr: 4725
+  ported: true
+  source:
+    commit: a7c017d750512a352b623b1824d75da5998457d0
+    repo: leanprover-community/mathlib
 ring_theory.localization.away.basic:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Localization/Away/Basic.lean
+  mathlib4_pr: 4139
+  ported: true
+  source:
+    commit: a7c017d750512a352b623b1824d75da5998457d0
+    repo: leanprover-community/mathlib
 ring_theory.localization.basic:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Localization/Basic.lean
+  mathlib4_pr: 2741
+  ported: true
+  source:
+    commit: b69c9a770ecf37eb21f7b8cf4fa00de3b62694ec
+    repo: leanprover-community/mathlib
 ring_theory.localization.cardinality:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Localization/Cardinality.lean
+  mathlib4_pr: 4192
+  ported: true
+  source:
+    commit: 3b09a2601bb7690643936643e99bba0fedfbf6ed
+    repo: leanprover-community/mathlib
 ring_theory.localization.fraction_ring:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Localization/FractionRing.lean
+  mathlib4_pr: 2763
+  ported: true
+  source:
+    commit: 831c494092374cfe9f50591ed0ac81a25efc5b86
+    repo: leanprover-community/mathlib
 ring_theory.localization.ideal:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Localization/Ideal.lean
+  mathlib4_pr: 3452
+  ported: true
+  source:
+    commit: e7f0ddbf65bd7181a85edb74b64bdc35ba4bdc74
+    repo: leanprover-community/mathlib
 ring_theory.localization.integer:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Localization/Integer.lean
+  mathlib4_pr: 2875
+  ported: true
+  source:
+    commit: 9556784a5b84697562e9c6acb40500d4a82e675a
+    repo: leanprover-community/mathlib
 ring_theory.localization.integral:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Localization/Integral.lean
+  mathlib4_pr: 4231
+  ported: true
+  source:
+    commit: 831c494092374cfe9f50591ed0ac81a25efc5b86
+    repo: leanprover-community/mathlib
 ring_theory.localization.inv_submonoid:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Localization/InvSubmonoid.lean
+  mathlib4_pr: 3384
+  ported: true
+  source:
+    commit: 6e7ca692c98bbf8a64868f61a67fb9c33b10770d
+    repo: leanprover-community/mathlib
 ring_theory.localization.localization_localization:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Localization/LocalizationLocalization.lean
+  mathlib4_pr: 4137
+  ported: true
+  source:
+    commit: 831c494092374cfe9f50591ed0ac81a25efc5b86
+    repo: leanprover-community/mathlib
 ring_theory.localization.module:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Localization/Module.lean
+  mathlib4_pr: 3129
+  ported: true
+  source:
+    commit: 2e59a6de168f95d16b16d217b808a36290398c0a
+    repo: leanprover-community/mathlib
 ring_theory.localization.norm:
   ported: false
 ring_theory.localization.num_denom:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Localization/NumDen.lean
+  mathlib4_pr: 3044
+  ported: true
+  source:
+    commit: 831c494092374cfe9f50591ed0ac81a25efc5b86
+    repo: leanprover-community/mathlib
 ring_theory.localization.submodule:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Localization/Submodule.lean
+  mathlib4_pr: 3514
+  ported: true
+  source:
+    commit: 1ebb20602a8caef435ce47f6373e1aa40851a177
+    repo: leanprover-community/mathlib
 ring_theory.matrix_algebra:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/MatrixAlgebra.lean
+  mathlib4_pr: 4063
+  ported: true
+  source:
+    commit: 6c351a8fb9b06e5a542fdf427bfb9f46724f9453
+    repo: leanprover-community/mathlib
 ring_theory.multiplicity:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Multiplicity.lean
+  mathlib4_pr: 2962
+  ported: true
+  source:
+    commit: e8638a0fcaf73e4500469f368ef9494e495099b3
+    repo: leanprover-community/mathlib
 ring_theory.mv_polynomial.basic:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/MvPolynomial/Basic.lean
+  mathlib4_pr: 3329
+  ported: true
+  source:
+    commit: 2f5b500a507264de86d666a5f87ddb976e2d8de4
+    repo: leanprover-community/mathlib
 ring_theory.mv_polynomial.homogeneous:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/MvPolynomial/Homogeneous.lean
+  mathlib4_pr: 4138
+  ported: true
+  source:
+    commit: 2f5b500a507264de86d666a5f87ddb976e2d8de4
+    repo: leanprover-community/mathlib
 ring_theory.mv_polynomial.ideal:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/MvPolynomial/Ideal.lean
+  mathlib4_pr: 3565
+  ported: true
+  source:
+    commit: 72c366d0475675f1309d3027d3d7d47ee4423951
+    repo: leanprover-community/mathlib
 ring_theory.mv_polynomial.symmetric:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/MvPolynomial/Symmetric.lean
+  mathlib4_pr: 2981
+  ported: true
+  source:
+    commit: 2f5b500a507264de86d666a5f87ddb976e2d8de4
+    repo: leanprover-community/mathlib
 ring_theory.mv_polynomial.tower:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/MvPolynomial/Tower.lean
+  mathlib4_pr: 2897
+  ported: true
+  source:
+    commit: bb168510ef455e9280a152e7f31673cabd3d7496
+    repo: leanprover-community/mathlib
 ring_theory.mv_polynomial.weighted_homogeneous:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/MvPolynomial/WeightedHomogeneous.lean
+  mathlib4_pr: 3192
+  ported: true
+  source:
+    commit: 2f5b500a507264de86d666a5f87ddb976e2d8de4
+    repo: leanprover-community/mathlib
 ring_theory.nakayama:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Nakayama.lean
+  mathlib4_pr: 4084
+  ported: true
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 ring_theory.nilpotent:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Nilpotent.lean
+  mathlib4_pr: 2829
+  ported: true
+  source:
+    commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
+    repo: leanprover-community/mathlib
 ring_theory.noetherian:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Noetherian.lean
+  mathlib4_pr: 2976
+  ported: true
+  source:
+    commit: 210657c4ea4a4a7b234392f70a3a2a83346dfa90
+    repo: leanprover-community/mathlib
 ring_theory.non_unital_subsemiring.basic:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/NonUnitalSubsemiring/Basic.lean
+  mathlib4_pr: 1774
+  ported: true
+  source:
+    commit: feb99064803fd3108e37c18b0f77d0a8344677a3
+    repo: leanprover-community/mathlib
 ring_theory.non_zero_divisors:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/NonZeroDivisors.lean
+  mathlib4_pr: 1717
+  ported: true
+  source:
+    commit: 1126441d6bccf98c81214a0780c73d499f6721fe
+    repo: leanprover-community/mathlib
 ring_theory.norm:
   ported: false
 ring_theory.nullstellensatz:
   ported: false
 ring_theory.ore_localization.basic:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/OreLocalization/Basic.lean
+  mathlib4_pr: 1964
+  ported: true
+  source:
+    commit: 861a26926586cd46ff80264d121cdb6fa0e35cc1
+    repo: leanprover-community/mathlib
 ring_theory.ore_localization.ore_set:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/OreLocalization/OreSet.lean
+  mathlib4_pr: 1266
+  ported: true
+  source:
+    commit: 422e70f7ce183d2900c586a8cda8381e788a0c62
+    repo: leanprover-community/mathlib
 ring_theory.perfection:
   labels:
   - color: e899cd
@@ -5890,13 +17255,33 @@ ring_theory.perfection:
     commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
     repo: leanprover-community/mathlib
 ring_theory.polynomial.basic:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Polynomial/Basic.lean
+  mathlib4_pr: 3067
+  ported: true
+  source:
+    commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
+    repo: leanprover-community/mathlib
 ring_theory.polynomial.bernstein:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Polynomial/Bernstein.lean
+  mathlib4_pr: 4661
+  ported: true
+  source:
+    commit: bbeb185db4ccee8ed07dc48449414ebfa39cb821
+    repo: leanprover-community/mathlib
 ring_theory.polynomial.chebyshev:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Polynomial/Chebyshev.lean
+  mathlib4_pr: 2880
+  ported: true
+  source:
+    commit: d774451114d6045faeb6751c396bea1eb9058946
+    repo: leanprover-community/mathlib
 ring_theory.polynomial.content:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Polynomial/Content.lean
+  mathlib4_pr: 3066
+  ported: true
+  source:
+    commit: 7a030ab8eb5d99f05a891dccc49c5b5b90c947d3
+    repo: leanprover-community/mathlib
 ring_theory.polynomial.cyclotomic.basic:
   ported: false
 ring_theory.polynomial.cyclotomic.eval:
@@ -5906,9 +17291,19 @@ ring_theory.polynomial.cyclotomic.expand:
 ring_theory.polynomial.cyclotomic.roots:
   ported: false
 ring_theory.polynomial.dickson:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Polynomial/Dickson.lean
+  mathlib4_pr: 4382
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 ring_theory.polynomial.eisenstein.basic:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Polynomial/Eisenstein/Basic.lean
+  mathlib4_pr: 3382
+  ported: true
+  source:
+    commit: 2032a878972d5672e7c27c957e7a6e297b044973
+    repo: leanprover-community/mathlib
 ring_theory.polynomial.eisenstein.is_integral:
   ported: false
 ring_theory.polynomial.gauss_lemma:
@@ -5931,39 +17326,119 @@ ring_theory.polynomial.hermite.basic:
 ring_theory.polynomial.hermite.gaussian:
   ported: false
 ring_theory.polynomial.opposites:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Polynomial/Opposites.lean
+  mathlib4_pr: 2868
+  ported: true
+  source:
+    commit: 63417e01fbc711beaf25fa73b6edb395c0cfddd0
+    repo: leanprover-community/mathlib
 ring_theory.polynomial.pochhammer:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Polynomial/Pochhammer.lean
+  mathlib4_pr: 2733
+  ported: true
+  source:
+    commit: 53b216bcc1146df1c4a0a86877890ea9f1f01589
+    repo: leanprover-community/mathlib
 ring_theory.polynomial.quotient:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Polynomial/Quotient.lean
+  mathlib4_pr: 3932
+  ported: true
+  source:
+    commit: 61d8b8248633da198afea97ae7a90ee63bdf8c1c
+    repo: leanprover-community/mathlib
 ring_theory.polynomial.rational_root:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Polynomial/RationalRoot.lean
+  mathlib4_pr: 4585
+  ported: true
+  source:
+    commit: 62c0a4ef1441edb463095ea02a06e87f3dfe135c
+    repo: leanprover-community/mathlib
 ring_theory.polynomial.scale_roots:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Polynomial/ScaleRoots.lean
+  mathlib4_pr: 2841
+  ported: true
+  source:
+    commit: 40ac1b258344e0c2b4568dc37bfad937ec35a727
+    repo: leanprover-community/mathlib
 ring_theory.polynomial.selmer:
   ported: false
 ring_theory.polynomial.tower:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Polynomial/Tower.lean
+  mathlib4_pr: 2840
+  ported: true
+  source:
+    commit: bb168510ef455e9280a152e7f31673cabd3d7496
+    repo: leanprover-community/mathlib
 ring_theory.polynomial.vieta:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Polynomial/Vieta.lean
+  mathlib4_pr: 3137
+  ported: true
+  source:
+    commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
+    repo: leanprover-community/mathlib
 ring_theory.polynomial_algebra:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/PolynomialAlgebra.lean
+  mathlib4_pr: 4106
+  ported: true
+  source:
+    commit: 565eb991e264d0db702722b4bde52ee5173c9950
+    repo: leanprover-community/mathlib
 ring_theory.power_basis:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/PowerBasis.lean
+  mathlib4_pr: 4238
+  ported: true
+  source:
+    commit: d1d69e99ed34c95266668af4e288fc1c598b9a7f
+    repo: leanprover-community/mathlib
 ring_theory.power_series.basic:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/PowerSeries/Basic.lean
+  mathlib4_pr: 4167
+  ported: true
+  source:
+    commit: 2d5739b61641ee4e7e53eca5688a08f66f2e6a60
+    repo: leanprover-community/mathlib
 ring_theory.power_series.well_known:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/PowerSeries/WellKnown.lean
+  mathlib4_pr: 4215
+  ported: true
+  source:
+    commit: 8199f6717c150a7fe91c4534175f4cf99725978f
+    repo: leanprover-community/mathlib
 ring_theory.prime:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Prime.lean
+  mathlib4_pr: 1646
+  ported: true
+  source:
+    commit: 008205aa645b3f194c1da47025c5f110c8406eab
+    repo: leanprover-community/mathlib
 ring_theory.principal_ideal_domain:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/PrincipalIdealDomain.lean
+  mathlib4_pr: 3012
+  ported: true
+  source:
+    commit: 6010cf523816335f7bae7f8584cb2edaace73940
+    repo: leanprover-community/mathlib
 ring_theory.quotient_nilpotent:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/QuotientNilpotent.lean
+  mathlib4_pr: 3293
+  ported: true
+  source:
+    commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
+    repo: leanprover-community/mathlib
 ring_theory.quotient_noetherian:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/QuotientNoetherian.lean
+  mathlib4_pr: 3308
+  ported: true
+  source:
+    commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
+    repo: leanprover-community/mathlib
 ring_theory.rees_algebra:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/ReesAlgebra.lean
+  mathlib4_pr: 3252
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 ring_theory.ring_hom.finite:
   ported: false
 ring_theory.ring_hom.finite_type:
@@ -5985,43 +17460,123 @@ ring_theory.ring_hom_properties:
     commit: a7c017d750512a352b623b1824d75da5998457d0
     repo: leanprover-community/mathlib
 ring_theory.ring_invo:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/RingInvo.lean
+  mathlib4_pr: 1276
+  ported: true
+  source:
+    commit: ec2dfcae3677bcdc0d8e906831b1d251dfcbc0f1
+    repo: leanprover-community/mathlib
 ring_theory.roots_of_unity.basic:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/RootsOfUnity/Basic.lean
+  mathlib4_pr: 4677
+  ported: true
+  source:
+    commit: 7fdeecc0d03cd40f7a165e6cf00a4d2286db599f
+    repo: leanprover-community/mathlib
 ring_theory.roots_of_unity.complex:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/RootsOfUnity/Complex.lean
+  mathlib4_pr: 4798
+  ported: true
+  source:
+    commit: 7fdeecc0d03cd40f7a165e6cf00a4d2286db599f
+    repo: leanprover-community/mathlib
 ring_theory.roots_of_unity.minpoly:
   ported: false
 ring_theory.simple_module:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/SimpleModule.lean
+  mathlib4_pr: 3267
+  ported: true
+  source:
+    commit: cce7f68a7eaadadf74c82bbac20721cdc03a1cc1
+    repo: leanprover-community/mathlib
 ring_theory.subring.basic:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Subring/Basic.lean
+  mathlib4_pr: 1945
+  ported: true
+  source:
+    commit: feb99064803fd3108e37c18b0f77d0a8344677a3
+    repo: leanprover-community/mathlib
 ring_theory.subring.pointwise:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Subring/Pointwise.lean
+  mathlib4_pr: 2212
+  ported: true
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 ring_theory.subsemiring.basic:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Subsemiring/Basic.lean
+  mathlib4_pr: 1862
+  ported: true
+  source:
+    commit: feb99064803fd3108e37c18b0f77d0a8344677a3
+    repo: leanprover-community/mathlib
 ring_theory.subsemiring.pointwise:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Subsemiring/Pointwise.lean
+  mathlib4_pr: 1983
+  ported: true
+  source:
+    commit: 59694bd07f0a39c5beccba34bd9f413a160782bf
+    repo: leanprover-community/mathlib
 ring_theory.tensor_product:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/TensorProduct.lean
+  mathlib4_pr: 4004
+  ported: true
+  source:
+    commit: c4926d76bb9c5a4a62ed2f03d998081786132105
+    repo: leanprover-community/mathlib
 ring_theory.trace:
   ported: false
 ring_theory.unique_factorization_domain:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/UniqueFactorizationDomain.lean
+  mathlib4_pr: 3003
+  ported: true
+  source:
+    commit: 570e9f4877079b3a923135b3027ac3be8695ab8c
+    repo: leanprover-community/mathlib
 ring_theory.valuation.basic:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Valuation/Basic.lean
+  mathlib4_pr: 2846
+  ported: true
+  source:
+    commit: 2196ab363eb097c008d4497125e0dde23fb36db2
+    repo: leanprover-community/mathlib
 ring_theory.valuation.extend_to_localization:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Valuation/ExtendToLocalization.lean
+  mathlib4_pr: 4130
+  ported: true
+  source:
+    commit: 64b3576ff5bbac1387223e93988368644fcbcd7e
+    repo: leanprover-community/mathlib
 ring_theory.valuation.integers:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Valuation/Integers.lean
+  mathlib4_pr: 2966
+  ported: true
+  source:
+    commit: 7b7da89322fe46a16bf03eeb345b0acfc73fe10e
+    repo: leanprover-community/mathlib
 ring_theory.valuation.integral:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Valuation/Integral.lean
+  mathlib4_pr: 4600
+  ported: true
+  source:
+    commit: 9b2660e1b25419042c8da10bf411aa3c67f14383
+    repo: leanprover-community/mathlib
 ring_theory.valuation.quotient:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Valuation/Quotient.lean
+  mathlib4_pr: 3322
+  ported: true
+  source:
+    commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
+    repo: leanprover-community/mathlib
 ring_theory.valuation.ramification_group:
   ported: false
 ring_theory.valuation.valuation_ring:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Valuation/ValuationRing.lean
+  mathlib4_pr: 4720
+  ported: true
+  source:
+    commit: c163ec99dfc664628ca15d215fce0a5b9c265b68
+    repo: leanprover-community/mathlib
 ring_theory.valuation.valuation_subring:
   labels:
   - color: e899cd
@@ -6053,7 +17608,12 @@ ring_theory.witt_vector.basic:
 ring_theory.witt_vector.compare:
   ported: false
 ring_theory.witt_vector.defs:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/WittVector/Defs.lean
+  mathlib4_pr: 4687
+  ported: true
+  source:
+    commit: f1944b30c97c5eb626e498307dec8b022a05bd0a
+    repo: leanprover-community/mathlib
 ring_theory.witt_vector.discrete_valuation_ring:
   ported: false
 ring_theory.witt_vector.domain:
@@ -6075,7 +17635,12 @@ ring_theory.witt_vector.mul_coeff:
 ring_theory.witt_vector.mul_p:
   ported: false
 ring_theory.witt_vector.structure_polynomial:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/WittVector/StructurePolynomial.lean
+  mathlib4_pr: 4633
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 ring_theory.witt_vector.teichmuller:
   ported: false
 ring_theory.witt_vector.truncated:
@@ -6083,23 +17648,68 @@ ring_theory.witt_vector.truncated:
 ring_theory.witt_vector.verschiebung:
   ported: false
 ring_theory.witt_vector.witt_polynomial:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/WittVector/WittPolynomial.lean
+  mathlib4_pr: 3355
+  ported: true
+  source:
+    commit: c3019c79074b0619edb4b27553a91b2e82242395
+    repo: leanprover-community/mathlib
 ring_theory.zmod:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/ZMod.lean
+  mathlib4_pr: 3257
+  ported: true
+  source:
+    commit: 00d163e35035c3577c1c79fa53b68de17781ffc1
+    repo: leanprover-community/mathlib
 set_theory.cardinal.basic:
-  ported: false
+  mathlib4_file: Mathlib/SetTheory/Cardinal/Basic.lean
+  mathlib4_pr: 2084
+  ported: true
+  source:
+    commit: 9bb28972724354ac0574e2b318be896ec252025f
+    repo: leanprover-community/mathlib
 set_theory.cardinal.cofinality:
-  ported: false
+  mathlib4_file: Mathlib/SetTheory/Cardinal/Cofinality.lean
+  mathlib4_pr: 2479
+  ported: true
+  source:
+    commit: 7c2ce0c2da15516b4e65d0c9e254bb6dc93abd1f
+    repo: leanprover-community/mathlib
 set_theory.cardinal.continuum:
-  ported: false
+  mathlib4_file: Mathlib/SetTheory/Cardinal/Continuum.lean
+  mathlib4_pr: 2474
+  ported: true
+  source:
+    commit: e08a42b2dd544cf11eba72e5fc7bf199d4349925
+    repo: leanprover-community/mathlib
 set_theory.cardinal.divisibility:
-  ported: false
+  mathlib4_file: Mathlib/SetTheory/Cardinal/Divisibility.lean
+  mathlib4_pr: 2473
+  ported: true
+  source:
+    commit: ea050b44c0f9aba9d16a948c7cc7d2e7c8493567
+    repo: leanprover-community/mathlib
 set_theory.cardinal.finite:
-  ported: false
+  mathlib4_file: Mathlib/SetTheory/Cardinal/Finite.lean
+  mathlib4_pr: 2182
+  ported: true
+  source:
+    commit: dde670c9a3f503647fd5bfdf1037bad526d3397a
+    repo: leanprover-community/mathlib
 set_theory.cardinal.ordinal:
-  ported: false
+  mathlib4_file: Mathlib/SetTheory/Cardinal/Ordinal.lean
+  mathlib4_pr: 2463
+  ported: true
+  source:
+    commit: 7c2ce0c2da15516b4e65d0c9e254bb6dc93abd1f
+    repo: leanprover-community/mathlib
 set_theory.cardinal.schroeder_bernstein:
-  ported: false
+  mathlib4_file: Mathlib/SetTheory/Cardinal/SchroederBernstein.lean
+  mathlib4_pr: 1296
+  ported: true
+  source:
+    commit: 1e05171a5e8cf18d98d9cf7b207540acb044acae
+    repo: leanprover-community/mathlib
 set_theory.game.basic:
   labels:
   - color: e899cd
@@ -6125,25 +17735,65 @@ set_theory.game.ordinal:
 set_theory.game.pgame:
   comment:
     message: Contains a local tactic `pgame_wf_tac`
-  ported: false
+  mathlib4_file: Mathlib/SetTheory/Game/PGame.lean
+  mathlib4_pr: 1512
+  ported: true
+  source:
+    commit: dc9e5ba64653e017743ba5d2c28e42f9f486bf99
+    repo: leanprover-community/mathlib
 set_theory.game.short:
   ported: false
 set_theory.game.state:
   ported: false
 set_theory.lists:
-  ported: false
+  mathlib4_file: Mathlib/SetTheory/Lists.lean
+  mathlib4_pr: 1575
+  ported: true
+  source:
+    commit: 497d1e06409995dd8ec95301fa8d8f3480187f4c
+    repo: leanprover-community/mathlib
 set_theory.ordinal.arithmetic:
-  ported: false
+  mathlib4_file: Mathlib/SetTheory/Ordinal/Arithmetic.lean
+  mathlib4_pr: 2271
+  ported: true
+  source:
+    commit: e08a42b2dd544cf11eba72e5fc7bf199d4349925
+    repo: leanprover-community/mathlib
 set_theory.ordinal.basic:
-  ported: false
+  mathlib4_file: Mathlib/SetTheory/Ordinal/Basic.lean
+  mathlib4_pr: 2217
+  ported: true
+  source:
+    commit: 8da9e30545433fdd8fe55a0d3da208e5d9263f03
+    repo: leanprover-community/mathlib
 set_theory.ordinal.cantor_normal_form:
-  ported: false
+  mathlib4_file: Mathlib/SetTheory/Ordinal/CantorNormalForm.lean
+  mathlib4_pr: 2471
+  ported: true
+  source:
+    commit: 991ff3b5269848f6dd942ae8e9dd3c946035dc8b
+    repo: leanprover-community/mathlib
 set_theory.ordinal.exponential:
-  ported: false
+  mathlib4_file: Mathlib/SetTheory/Ordinal/Exponential.lean
+  mathlib4_pr: 2330
+  ported: true
+  source:
+    commit: b67044ba53af18680e1dd246861d9584e968495d
+    repo: leanprover-community/mathlib
 set_theory.ordinal.fixed_point:
-  ported: false
+  mathlib4_file: Mathlib/SetTheory/Ordinal/FixedPoint.lean
+  mathlib4_pr: 2416
+  ported: true
+  source:
+    commit: 0dd4319a17376eda5763cd0a7e0d35bbaaa50e83
+    repo: leanprover-community/mathlib
 set_theory.ordinal.natural_ops:
-  ported: false
+  mathlib4_file: Mathlib/SetTheory/Ordinal/NaturalOps.lean
+  mathlib4_pr: 2353
+  ported: true
+  source:
+    commit: 740acc0e6f9adf4423f92a485d0456fc271482da
+    repo: leanprover-community/mathlib
 set_theory.ordinal.notation:
   labels:
   - color: cc317c
@@ -6159,17 +17809,37 @@ set_theory.ordinal.notation:
     commit: b67044ba53af18680e1dd246861d9584e968495d
     repo: leanprover-community/mathlib
 set_theory.ordinal.principal:
-  ported: false
+  mathlib4_file: Mathlib/SetTheory/Ordinal/Principal.lean
+  mathlib4_pr: 2442
+  ported: true
+  source:
+    commit: 9b2660e1b25419042c8da10bf411aa3c67f14383
+    repo: leanprover-community/mathlib
 set_theory.ordinal.topology:
-  ported: false
+  mathlib4_file: Mathlib/SetTheory/Ordinal/Topology.lean
+  mathlib4_pr: 2342
+  ported: true
+  source:
+    commit: 740acc0e6f9adf4423f92a485d0456fc271482da
+    repo: leanprover-community/mathlib
 set_theory.surreal.basic:
   ported: false
 set_theory.surreal.dyadic:
   ported: false
 set_theory.zfc.basic:
-  ported: false
+  mathlib4_file: Mathlib/SetTheory/ZFC/Basic.lean
+  mathlib4_pr: 3334
+  ported: true
+  source:
+    commit: f0b3759a8ef0bd8239ecdaa5e1089add5feebe1a
+    repo: leanprover-community/mathlib
 set_theory.zfc.ordinal:
-  ported: false
+  mathlib4_file: Mathlib/SetTheory/ZFC/Ordinal.lean
+  mathlib4_pr: 3334
+  ported: true
+  source:
+    commit: 98bbc3526516bca903bff09ea10c4206bf079e6b
+    repo: leanprover-community/mathlib
 testing.slim_check.functions:
   ported: false
 testing.slim_check.gen:
@@ -6185,17 +17855,47 @@ testing.slim_check.testable:
     message: already manually ported
   ported: false
 topology.G_delta:
-  ported: false
+  mathlib4_file: Mathlib/Topology/GDelta.lean
+  mathlib4_pr: 2064
+  ported: true
+  source:
+    commit: b9e46fe101fc897fb2e7edaf0bf1f09ea49eb81a
+    repo: leanprover-community/mathlib
 topology.alexandroff:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Compactification/OnePoint.lean
+  mathlib4_pr: 4506
+  ported: true
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 topology.algebra.affine:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/Affine.lean
+  mathlib4_pr: 2693
+  ported: true
+  source:
+    commit: 717c073262cd9d59b1a1dcda7e8ab570c5b63370
+    repo: leanprover-community/mathlib
 topology.algebra.algebra:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/Algebra.lean
+  mathlib4_pr: 3271
+  ported: true
+  source:
+    commit: 43afc5ad87891456c57b5a183e3e617d67c2b1db
+    repo: leanprover-community/mathlib
 topology.algebra.const_mul_action:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/ConstMulAction.lean
+  mathlib4_pr: 2012
+  ported: true
+  source:
+    commit: d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
+    repo: leanprover-community/mathlib
 topology.algebra.constructions:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/Constructions.lean
+  mathlib4_pr: 2011
+  ported: true
+  source:
+    commit: c10e724be91096453ee3db13862b9fb9a992fef2
+    repo: leanprover-community/mathlib
 topology.algebra.continuous_affine_map:
   labels:
   - color: cc317c
@@ -6211,147 +17911,497 @@ topology.algebra.continuous_affine_map:
     commit: bd1fc183335ea95a9519a1630bcf901fe9326d83
     repo: leanprover-community/mathlib
 topology.algebra.continuous_monoid_hom:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/ContinuousMonoidHom.lean
+  mathlib4_pr: 4162
+  ported: true
+  source:
+    commit: 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
+    repo: leanprover-community/mathlib
 topology.algebra.equicontinuity:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/Equicontinuity.lean
+  mathlib4_pr: 3841
+  ported: true
+  source:
+    commit: 01ad394a11bf06b950232720cf7e8fc6b22f0d6a
+    repo: leanprover-community/mathlib
 topology.algebra.field:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/Field.lean
+  mathlib4_pr: 2617
+  ported: true
+  source:
+    commit: c10e724be91096453ee3db13862b9fb9a992fef2
+    repo: leanprover-community/mathlib
 topology.algebra.filter_basis:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/FilterBasis.lean
+  mathlib4_pr: 3279
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.algebra.group.basic:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/Group/Basic.lean
+  mathlib4_pr: 2267
+  ported: true
+  source:
+    commit: 3b1890e71632be9e3b2086ab512c3259a7e9a3ef
+    repo: leanprover-community/mathlib
 topology.algebra.group.compact:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/Group/Compact.lean
+  mathlib4_pr: 2420
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.algebra.group_completion:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/GroupCompletion.lean
+  mathlib4_pr: 2637
+  ported: true
+  source:
+    commit: a148d797a1094ab554ad4183a4ad6f130358ef64
+    repo: leanprover-community/mathlib
 topology.algebra.group_with_zero:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/GroupWithZero.lean
+  mathlib4_pr: 2288
+  ported: true
+  source:
+    commit: c10e724be91096453ee3db13862b9fb9a992fef2
+    repo: leanprover-community/mathlib
 topology.algebra.infinite_sum.basic:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/InfiniteSum/Basic.lean
+  mathlib4_pr: 2500
+  ported: true
+  source:
+    commit: 3b1890e71632be9e3b2086ab512c3259a7e9a3ef
+    repo: leanprover-community/mathlib
 topology.algebra.infinite_sum.module:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/InfiniteSum/Module.lean
+  mathlib4_pr: 3272
+  ported: true
+  source:
+    commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
+    repo: leanprover-community/mathlib
 topology.algebra.infinite_sum.order:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/InfiniteSum/Order.lean
+  mathlib4_pr: 2644
+  ported: true
+  source:
+    commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
+    repo: leanprover-community/mathlib
 topology.algebra.infinite_sum.real:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/InfiniteSum/Real.lean
+  mathlib4_pr: 2673
+  ported: true
+  source:
+    commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
+    repo: leanprover-community/mathlib
 topology.algebra.infinite_sum.ring:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/InfiniteSum/Ring.lean
+  mathlib4_pr: 2640
+  ported: true
+  source:
+    commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
+    repo: leanprover-community/mathlib
 topology.algebra.localization:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/Localization.lean
+  mathlib4_pr: 2802
+  ported: true
+  source:
+    commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
+    repo: leanprover-community/mathlib
 topology.algebra.module.basic:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/Module/Basic.lean
+  mathlib4_pr: 2983
+  ported: true
+  source:
+    commit: f430769b562e0cedef59ee1ed968d67e0e0c86ba
+    repo: leanprover-community/mathlib
 topology.algebra.module.character_space:
   ported: false
 topology.algebra.module.determinant:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/Module/Determinant.lean
+  mathlib4_pr: 3766
+  ported: true
+  source:
+    commit: 4b262b8463002087e407be07080b91d213361e64
+    repo: leanprover-community/mathlib
 topology.algebra.module.finite_dimension:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/Module/FiniteDimension.lean
+  mathlib4_pr: 3796
+  ported: true
+  source:
+    commit: 9425b6f8220e53b059f5a4904786c3c4b50fc057
+    repo: leanprover-community/mathlib
 topology.algebra.module.linear_pmap:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/Module/LinearPMap.lean
+  mathlib4_pr: 3297
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.algebra.module.locally_convex:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/Module/LocallyConvex.lean
+  mathlib4_pr: 3637
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.algebra.module.multilinear:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/Module/Multilinear.lean
+  mathlib4_pr: 3348
+  ported: true
+  source:
+    commit: 284fdd2962e67d2932fa3a79ce19fcf92d38e228
+    repo: leanprover-community/mathlib
 topology.algebra.module.simple:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/Module/Simple.lean
+  mathlib4_pr: 3307
+  ported: true
+  source:
+    commit: f430769b562e0cedef59ee1ed968d67e0e0c86ba
+    repo: leanprover-community/mathlib
 topology.algebra.module.star:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/Module/Star.lean
+  mathlib4_pr: 4135
+  ported: true
+  source:
+    commit: ad84a13c884fd19e286fb7abb36f4b9ba7e2f615
+    repo: leanprover-community/mathlib
 topology.algebra.module.strong_topology:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/Module/StrongTopology.lean
+  mathlib4_pr: 3684
+  ported: true
+  source:
+    commit: f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
+    repo: leanprover-community/mathlib
 topology.algebra.module.weak_dual:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/Module/WeakDual.lean
+  mathlib4_pr: 3366
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.algebra.monoid:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/Monoid.lean
+  mathlib4_pr: 2245
+  ported: true
+  source:
+    commit: 6efec6bb9fcaed3cf1baaddb2eaadd8a2a06679c
+    repo: leanprover-community/mathlib
 topology.algebra.mul_action:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/MulAction.lean
+  mathlib4_pr: 2013
+  ported: true
+  source:
+    commit: d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
+    repo: leanprover-community/mathlib
 topology.algebra.nonarchimedean.adic_topology:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/Nonarchimedean/AdicTopology.lean
+  mathlib4_pr: 3826
+  ported: true
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 topology.algebra.nonarchimedean.bases:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/Nonarchimedean/Bases.lean
+  mathlib4_pr: 3476
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.algebra.nonarchimedean.basic:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/Nonarchimedean/Basic.lean
+  mathlib4_pr: 2958
+  ported: true
+  source:
+    commit: 83f81aea33931a1edb94ce0f32b9a5d484de6978
+    repo: leanprover-community/mathlib
 topology.algebra.open_subgroup:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/OpenSubgroup.lean
+  mathlib4_pr: 2889
+  ported: true
+  source:
+    commit: 83f81aea33931a1edb94ce0f32b9a5d484de6978
+    repo: leanprover-community/mathlib
 topology.algebra.order.archimedean:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/Order/Archimedean.lean
+  mathlib4_pr: 2083
+  ported: true
+  source:
+    commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+    repo: leanprover-community/mathlib
 topology.algebra.order.compact:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/Order/Compact.lean
+  mathlib4_pr: 2089
+  ported: true
+  source:
+    commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+    repo: leanprover-community/mathlib
 topology.algebra.order.extend_from:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/Order/ExtendFrom.lean
+  mathlib4_pr: 2128
+  ported: true
+  source:
+    commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+    repo: leanprover-community/mathlib
 topology.algebra.order.extr_closure:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/Order/ExtrClosure.lean
+  mathlib4_pr: 2096
+  ported: true
+  source:
+    commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+    repo: leanprover-community/mathlib
 topology.algebra.order.field:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/Order/Field.lean
+  mathlib4_pr: 2626
+  ported: true
+  source:
+    commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
+    repo: leanprover-community/mathlib
 topology.algebra.order.filter:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/Order/Filter.lean
+  mathlib4_pr: 2167
+  ported: true
+  source:
+    commit: 98e83c3d541c77cdb7da20d79611a780ff8e7d90
+    repo: leanprover-community/mathlib
 topology.algebra.order.floor:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/Order/Floor.lean
+  mathlib4_pr: 2485
+  ported: true
+  source:
+    commit: 84dc0bd6619acaea625086d6f53cb35cdd554219
+    repo: leanprover-community/mathlib
 topology.algebra.order.group:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/Order/Group.lean
+  mathlib4_pr: 2426
+  ported: true
+  source:
+    commit: 84dc0bd6619acaea625086d6f53cb35cdd554219
+    repo: leanprover-community/mathlib
 topology.algebra.order.intermediate_value:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/Order/IntermediateValue.lean
+  mathlib4_pr: 2085
+  ported: true
+  source:
+    commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+    repo: leanprover-community/mathlib
 topology.algebra.order.left_right:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/Order/LeftRight.lean
+  mathlib4_pr: 1931
+  ported: true
+  source:
+    commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
+    repo: leanprover-community/mathlib
 topology.algebra.order.left_right_lim:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/Order/LeftRightLim.lean
+  mathlib4_pr: 2131
+  ported: true
+  source:
+    commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+    repo: leanprover-community/mathlib
 topology.algebra.order.liminf_limsup:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/Order/LiminfLimsup.lean
+  mathlib4_pr: 2161
+  ported: true
+  source:
+    commit: 52932b3a083d4142e78a15dc928084a22fea9ba0
+    repo: leanprover-community/mathlib
 topology.algebra.order.monotone_continuity:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/Order/MonotoneContinuity.lean
+  mathlib4_pr: 2098
+  ported: true
+  source:
+    commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+    repo: leanprover-community/mathlib
 topology.algebra.order.monotone_convergence:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/Order/MonotoneConvergence.lean
+  mathlib4_pr: 2097
+  ported: true
+  source:
+    commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+    repo: leanprover-community/mathlib
 topology.algebra.order.proj_Icc:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/Order/ProjIcc.lean
+  mathlib4_pr: 2115
+  ported: true
+  source:
+    commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+    repo: leanprover-community/mathlib
 topology.algebra.order.t5:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/Order/T5.lean
+  mathlib4_pr: 2102
+  ported: true
+  source:
+    commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+    repo: leanprover-community/mathlib
 topology.algebra.order.upper_lower:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/Order/UpperLower.lean
+  mathlib4_pr: 2503
+  ported: true
+  source:
+    commit: 992efbda6f85a5c9074375d3c7cb9764c64d8f72
+    repo: leanprover-community/mathlib
 topology.algebra.polynomial:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/Polynomial.lean
+  mathlib4_pr: 3168
+  ported: true
+  source:
+    commit: 565eb991e264d0db702722b4bde52ee5173c9950
+    repo: leanprover-community/mathlib
 topology.algebra.ring.basic:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/Ring/Basic.lean
+  mathlib4_pr: 2614
+  ported: true
+  source:
+    commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
+    repo: leanprover-community/mathlib
 topology.algebra.ring.ideal:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/Ring/Ideal.lean
+  mathlib4_pr: 2754
+  ported: true
+  source:
+    commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
+    repo: leanprover-community/mathlib
 topology.algebra.semigroup:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/Semigroup.lean
+  mathlib4_pr: 2080
+  ported: true
+  source:
+    commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+    repo: leanprover-community/mathlib
 topology.algebra.star:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/Star.lean
+  mathlib4_pr: 2094
+  ported: true
+  source:
+    commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+    repo: leanprover-community/mathlib
 topology.algebra.star_subalgebra:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/StarSubalgebra.lean
+  mathlib4_pr: 3319
+  ported: true
+  source:
+    commit: b7f5a77fa29ad9a3ccc484109b0d7534178e7ecd
+    repo: leanprover-community/mathlib
 topology.algebra.uniform_convergence:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/UniformConvergence.lean
+  mathlib4_pr: 3664
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.algebra.uniform_field:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/UniformField.lean
+  mathlib4_pr: 3049
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.algebra.uniform_filter_basis:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/UniformFilterBasis.lean
+  mathlib4_pr: 3310
+  ported: true
+  source:
+    commit: 531db2ef0fdddf8b3c8dcdcd87138fe969e1a81a
+    repo: leanprover-community/mathlib
 topology.algebra.uniform_group:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/UniformGroup.lean
+  mathlib4_pr: 2480
+  ported: true
+  source:
+    commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
+    repo: leanprover-community/mathlib
 topology.algebra.uniform_mul_action:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/UniformMulAction.lean
+  mathlib4_pr: 2499
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 topology.algebra.uniform_ring:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/UniformRing.lean
+  mathlib4_pr: 2789
+  ported: true
+  source:
+    commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
+    repo: leanprover-community/mathlib
 topology.algebra.valuation:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/Valuation.lean
+  mathlib4_pr: 3499
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.algebra.valued_field:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/ValuedField.lean
+  mathlib4_pr: 3511
+  ported: true
+  source:
+    commit: 3e0c4d76b6ebe9dfafb67d16f7286d2731ed6064
+    repo: leanprover-community/mathlib
 topology.algebra.with_zero_topology:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/WithZeroTopology.lean
+  mathlib4_pr: 2703
+  ported: true
+  source:
+    commit: 3e0c4d76b6ebe9dfafb67d16f7286d2731ed6064
+    repo: leanprover-community/mathlib
 topology.bases:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Bases.lean
+  mathlib4_pr: 1910
+  ported: true
+  source:
+    commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
+    repo: leanprover-community/mathlib
 topology.basic:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Basic.lean
+  mathlib4_pr: 1826
+  ported: true
+  source:
+    commit: e8da5f215e815d9ed3455f0216ef52b53e05438a
+    repo: leanprover-community/mathlib
 topology.bornology.basic:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Bornology/Basic.lean
+  mathlib4_pr: 1822
+  ported: true
+  source:
+    commit: 8631e2d5ea77f6c13054d9151d82b83069680cb1
+    repo: leanprover-community/mathlib
 topology.bornology.constructions:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Bornology/Constructions.lean
+  mathlib4_pr: 1854
+  ported: true
+  source:
+    commit: e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
+    repo: leanprover-community/mathlib
 topology.bornology.hom:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Bornology/Hom.lean
+  mathlib4_pr: 1855
+  ported: true
+  source:
+    commit: e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
+    repo: leanprover-community/mathlib
 topology.category.Born:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Category/Born.lean
+  mathlib4_pr: 2973
+  ported: true
+  source:
+    commit: 2143571557740bf69d0631339deea0d0e479df54
+    repo: leanprover-community/mathlib
 topology.category.CompHaus.basic:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Category/CompHaus/Basic.lean
+  mathlib4_pr: 3688
+  ported: true
+  source:
+    commit: 178a32653e369dce2da68dc6b2694e385d484ef1
+    repo: leanprover-community/mathlib
 topology.category.CompHaus.projective:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Category/CompHaus/Projective.lean
+  mathlib4_pr: 3715
+  ported: true
+  source:
+    commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
+    repo: leanprover-community/mathlib
 topology.category.Compactum:
   labels:
   - color: cc317c
@@ -6365,37 +18415,112 @@ topology.category.Compactum:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 topology.category.Locale:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Category/Locale.lean
+  mathlib4_pr: 4011
+  ported: true
+  source:
+    commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
+    repo: leanprover-community/mathlib
 topology.category.Profinite.as_limit:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Category/Profinite/AsLimit.lean
+  mathlib4_pr: 3875
+  ported: true
+  source:
+    commit: d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
+    repo: leanprover-community/mathlib
 topology.category.Profinite.basic:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Category/Profinite/Basic.lean
+  mathlib4_pr: 3705
+  ported: true
+  source:
+    commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
+    repo: leanprover-community/mathlib
 topology.category.Profinite.cofiltered_limit:
   ported: false
 topology.category.Profinite.projective:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Category/Profinite/Projective.lean
+  mathlib4_pr: 3746
+  ported: true
+  source:
+    commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
+    repo: leanprover-community/mathlib
 topology.category.Top.adjunctions:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Category/TopCat/Adjunctions.lean
+  mathlib4_pr: 4089
+  ported: true
+  source:
+    commit: f7baecbb54bd0f24f228576f97b1752fc3c9b318
+    repo: leanprover-community/mathlib
 topology.category.Top.basic:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Category/TopCat/Basic.lean
+  mathlib4_pr: 4089
+  ported: true
+  source:
+    commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
+    repo: leanprover-community/mathlib
 topology.category.Top.epi_mono:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Category/TopCat/EpiMono.lean
+  mathlib4_pr: 4089
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 topology.category.Top.limits.basic:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Category/TopCat/Limits/Basic.lean
+  mathlib4_pr: 4089
+  ported: true
+  source:
+    commit: 178a32653e369dce2da68dc6b2694e385d484ef1
+    repo: leanprover-community/mathlib
 topology.category.Top.limits.cofiltered:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Category/TopCat/Limits/Cofiltered.lean
+  mathlib4_pr: 4089
+  ported: true
+  source:
+    commit: 8195826f5c428fc283510bc67303dd4472d78498
+    repo: leanprover-community/mathlib
 topology.category.Top.limits.konig:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Category/TopCat/Limits/Konig.lean
+  mathlib4_pr: 4089
+  ported: true
+  source:
+    commit: 8195826f5c428fc283510bc67303dd4472d78498
+    repo: leanprover-community/mathlib
 topology.category.Top.limits.products:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Category/TopCat/Limits/Products.lean
+  mathlib4_pr: 4089
+  ported: true
+  source:
+    commit: 178a32653e369dce2da68dc6b2694e385d484ef1
+    repo: leanprover-community/mathlib
 topology.category.Top.limits.pullbacks:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Category/TopCat/Limits/Pullbacks.lean
+  mathlib4_pr: 4089
+  ported: true
+  source:
+    commit: 178a32653e369dce2da68dc6b2694e385d484ef1
+    repo: leanprover-community/mathlib
 topology.category.Top.open_nhds:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Category/TopCat/OpenNhds.lean
+  mathlib4_pr: 4089
+  ported: true
+  source:
+    commit: 1ec4876214bf9f1ddfbf97ae4b0d777ebd5d6938
+    repo: leanprover-community/mathlib
 topology.category.Top.opens:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Category/TopCat/Opens.lean
+  mathlib4_pr: 4089
+  ported: true
+  source:
+    commit: d39590fc8728fbf6743249802486f8c91ffe07bc
+    repo: leanprover-community/mathlib
 topology.category.TopCommRing:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Category/TopCommRingCat.lean
+  mathlib4_pr: 3975
+  ported: true
+  source:
+    commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
+    repo: leanprover-community/mathlib
 topology.category.UniformSpace:
   labels:
   - color: cc317c
@@ -6411,37 +18536,107 @@ topology.category.UniformSpace:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 topology.compact_open:
-  ported: false
+  mathlib4_file: Mathlib/Topology/CompactOpen.lean
+  mathlib4_pr: 2123
+  ported: true
+  source:
+    commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+    repo: leanprover-community/mathlib
 topology.connected:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Connected.lean
+  mathlib4_pr: 1934
+  ported: true
+  source:
+    commit: d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
+    repo: leanprover-community/mathlib
 topology.constructions:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Constructions.lean
+  mathlib4_pr: 1906
+  ported: true
+  source:
+    commit: f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
+    repo: leanprover-community/mathlib
 topology.continuous_function.algebra:
-  ported: false
+  mathlib4_file: Mathlib/Topology/ContinuousFunction/Algebra.lean
+  mathlib4_pr: 3332
+  ported: true
+  source:
+    commit: 16e59248c0ebafabd5d071b1cd41743eb8698ffb
+    repo: leanprover-community/mathlib
 topology.continuous_function.basic:
-  ported: false
+  mathlib4_file: Mathlib/Topology/ContinuousFunction/Basic.lean
+  mathlib4_pr: 2053
+  ported: true
+  source:
+    commit: 55d771df074d0dd020139ee1cd4b95521422df9f
+    repo: leanprover-community/mathlib
 topology.continuous_function.bounded:
-  ported: false
+  mathlib4_file: Mathlib/Topology/ContinuousFunction/Bounded.lean
+  mathlib4_pr: 4075
+  ported: true
+  source:
+    commit: 5dc275ec639221ca4d5f56938eb966f6ad9bc89f
+    repo: leanprover-community/mathlib
 topology.continuous_function.cocompact_map:
-  ported: false
+  mathlib4_file: Mathlib/Topology/ContinuousFunction/CocompactMap.lean
+  mathlib4_pr: 2130
+  ported: true
+  source:
+    commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+    repo: leanprover-community/mathlib
 topology.continuous_function.compact:
-  ported: false
+  mathlib4_file: Mathlib/Topology/ContinuousFunction/Compact.lean
+  mathlib4_pr: 4183
+  ported: true
+  source:
+    commit: d3af0609f6db8691dffdc3e1fb7feb7da72698f2
+    repo: leanprover-community/mathlib
 topology.continuous_function.ideals:
   ported: false
 topology.continuous_function.locally_constant:
-  ported: false
+  mathlib4_file: Mathlib/Topology/ContinuousFunction/LocallyConstant.lean
+  mathlib4_pr: 3877
+  ported: true
+  source:
+    commit: f0339374016bccf700da0b2e0129d107c4346521
+    repo: leanprover-community/mathlib
 topology.continuous_function.ordered:
-  ported: false
+  mathlib4_file: Mathlib/Topology/ContinuousFunction/Ordered.lean
+  mathlib4_pr: 2448
+  ported: true
+  source:
+    commit: 84dc0bd6619acaea625086d6f53cb35cdd554219
+    repo: leanprover-community/mathlib
 topology.continuous_function.polynomial:
-  ported: false
+  mathlib4_file: Mathlib/Topology/ContinuousFunction/Polynomial.lean
+  mathlib4_pr: 3881
+  ported: true
+  source:
+    commit: a148d797a1094ab554ad4183a4ad6f130358ef64
+    repo: leanprover-community/mathlib
 topology.continuous_function.stone_weierstrass:
-  ported: false
+  mathlib4_file: Mathlib/Topology/ContinuousFunction/StoneWeierstrass.lean
+  mathlib4_pr: 4701
+  ported: true
+  source:
+    commit: 16e59248c0ebafabd5d071b1cd41743eb8698ffb
+    repo: leanprover-community/mathlib
 topology.continuous_function.t0_sierpinski:
-  ported: false
+  mathlib4_file: Mathlib/Topology/ContinuousFunction/T0Sierpinski.lean
+  mathlib4_pr: 2240
+  ported: true
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 topology.continuous_function.units:
   ported: false
 topology.continuous_function.weierstrass:
-  ported: false
+  mathlib4_file: Mathlib/Topology/ContinuousFunction/Weierstrass.lean
+  mathlib4_pr: 4698
+  ported: true
+  source:
+    commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
+    repo: leanprover-community/mathlib
 topology.continuous_function.zero_at_infty:
   labels:
   - color: ffee44
@@ -6455,27 +18650,82 @@ topology.continuous_function.zero_at_infty:
     commit: ba5ff5ad5d120fb0ef094ad2994967e9bfaf5112
     repo: leanprover-community/mathlib
 topology.continuous_on:
-  ported: false
+  mathlib4_file: Mathlib/Topology/ContinuousOn.lean
+  mathlib4_pr: 1907
+  ported: true
+  source:
+    commit: d4f691b9e5f94cfc64639973f3544c95f8d5d494
+    repo: leanprover-community/mathlib
 topology.covering:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Covering.lean
+  mathlib4_pr: 3031
+  ported: true
+  source:
+    commit: b8c810e2aac4a30bf8cda1e1c38d4f2e6065b2e7
+    repo: leanprover-community/mathlib
 topology.dense_embedding:
-  ported: false
+  mathlib4_file: Mathlib/Topology/DenseEmbedding.lean
+  mathlib4_pr: 2003
+  ported: true
+  source:
+    commit: d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
+    repo: leanprover-community/mathlib
 topology.discrete_quotient:
-  ported: false
+  mathlib4_file: Mathlib/Topology/DiscreteQuotient.lean
+  mathlib4_pr: 2157
+  ported: true
+  source:
+    commit: d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
+    repo: leanprover-community/mathlib
 topology.extend_from:
-  ported: false
+  mathlib4_file: Mathlib/Topology/ExtendFrom.lean
+  mathlib4_pr: 2055
+  ported: true
+  source:
+    commit: b363547b3113d350d053abdf2884e9850a56b205
+    repo: leanprover-community/mathlib
 topology.extremally_disconnected:
-  ported: false
+  mathlib4_file: Mathlib/Topology/ExtremallyDisconnected.lean
+  mathlib4_pr: 3616
+  ported: true
+  source:
+    commit: 7e281deff072232a3c5b3e90034bd65dde396312
+    repo: leanprover-community/mathlib
 topology.fiber_bundle.basic:
-  ported: false
+  mathlib4_file: Mathlib/Topology/FiberBundle/Basic.lean
+  mathlib4_pr: 2862
+  ported: true
+  source:
+    commit: f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
+    repo: leanprover-community/mathlib
 topology.fiber_bundle.constructions:
-  ported: false
+  mathlib4_file: Mathlib/Topology/FiberBundle/Constructions.lean
+  mathlib4_pr: 3145
+  ported: true
+  source:
+    commit: be2c24f56783935652cefffb4bfca7e4b25d167e
+    repo: leanprover-community/mathlib
 topology.fiber_bundle.is_homeomorphic_trivial_bundle:
-  ported: false
+  mathlib4_file: Mathlib/Topology/FiberBundle/IsHomeomorphicTrivialBundle.lean
+  mathlib4_pr: 2132
+  ported: true
+  source:
+    commit: be2c24f56783935652cefffb4bfca7e4b25d167e
+    repo: leanprover-community/mathlib
 topology.fiber_bundle.trivialization:
-  ported: false
+  mathlib4_file: Mathlib/Topology/FiberBundle/Trivialization.lean
+  mathlib4_pr: 2707
+  ported: true
+  source:
+    commit: be2c24f56783935652cefffb4bfca7e4b25d167e
+    repo: leanprover-community/mathlib
 topology.filter:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Filter.lean
+  mathlib4_pr: 2117
+  ported: true
+  source:
+    commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+    repo: leanprover-community/mathlib
 topology.gluing:
   labels:
   - color: cc317c
@@ -6489,21 +18739,68 @@ topology.gluing:
     commit: 178a32653e369dce2da68dc6b2694e385d484ef1
     repo: leanprover-community/mathlib
 topology.hom.open:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Hom/Open.lean
+  mathlib4_pr: 2172
+  ported: true
+  source:
+    commit: 98e83c3d541c77cdb7da20d79611a780ff8e7d90
+    repo: leanprover-community/mathlib
 topology.homeomorph:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Homeomorph.lean
+  mathlib4_pr: 2004
+  mathlib4_sync_prs:
+  - labels:
+    - color: f9c109
+      name: needs-mathlib-SHA
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 3874
+  ported: true
+  source:
+    commit: 3b267e70a936eebb21ab546f49a8df34dd300b25
+    repo: leanprover-community/mathlib
 topology.homotopy.H_spaces:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Homotopy/HSpaces.lean
+  mathlib4_pr: 4334
+  ported: true
+  source:
+    commit: 729d23f9e1640e1687141be89b106d3c8f9d10c0
+    repo: leanprover-community/mathlib
 topology.homotopy.basic:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Homotopy/Basic.lean
+  mathlib4_pr: 2825
+  ported: true
+  source:
+    commit: 11c53f174270aa43140c0b26dabce5fc4a253e80
+    repo: leanprover-community/mathlib
 topology.homotopy.contractible:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Homotopy/Contractible.lean
+  mathlib4_pr: 3960
+  ported: true
+  source:
+    commit: 16728b3064a1751103e1dc2815ed8d00560e0d87
+    repo: leanprover-community/mathlib
 topology.homotopy.equiv:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Homotopy/Equiv.lean
+  mathlib4_pr: 2919
+  ported: true
+  source:
+    commit: 3d7987cda72abc473c7cdbbb075170e9ac620042
+    repo: leanprover-community/mathlib
 topology.homotopy.homotopy_group:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Homotopy/HomotopyGroup.lean
+  mathlib4_pr: 4485
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.homotopy.path:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Homotopy/Path.lean
+  mathlib4_pr: 3186
+  ported: true
+  source:
+    commit: bb9d1c5085e0b7ea619806a68c5021927cecb2a6
+    repo: leanprover-community/mathlib
 topology.homotopy.product:
   labels:
   - color: c5c5c5
@@ -6517,83 +18814,278 @@ topology.homotopy.product:
     commit: 6a51706df6baee825ace37c94dc9f75b64d7f035
     repo: leanprover-community/mathlib
 topology.inseparable:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Inseparable.lean
+  mathlib4_pr: 1908
+  ported: true
+  source:
+    commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
+    repo: leanprover-community/mathlib
 topology.instances.add_circle:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Instances/AddCircle.lean
+  mathlib4_pr: 3984
+  ported: true
+  source:
+    commit: 213b0cff7bc5ab6696ee07cceec80829ce42efec
+    repo: leanprover-community/mathlib
 topology.instances.complex:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Instances/Complex.lean
+  mathlib4_pr: 4314
+  ported: true
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 topology.instances.discrete:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Instances/Discrete.lean
+  mathlib4_pr: 4479
+  ported: true
+  source:
+    commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
+    repo: leanprover-community/mathlib
 topology.instances.ennreal:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Instances/ENNReal.lean
+  mathlib4_pr: 2734
+  ported: true
+  source:
+    commit: ec4b2eeb50364487f80421c0b4c41328a611f30d
+    repo: leanprover-community/mathlib
 topology.instances.ereal:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Instances/EReal.lean
+  mathlib4_pr: 2796
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.instances.int:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Instances/Int.lean
+  mathlib4_pr: 2612
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 topology.instances.irrational:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Instances/Irrational.lean
+  mathlib4_pr: 4244
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.instances.matrix:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Instances/Matrix.lean
+  mathlib4_pr: 3655
+  ported: true
+  source:
+    commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
+    repo: leanprover-community/mathlib
 topology.instances.nat:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Instances/Nat.lean
+  mathlib4_pr: 2616
+  ported: true
+  source:
+    commit: 620af85adf5cd4282f962eb060e6e562e3e0c0ba
+    repo: leanprover-community/mathlib
 topology.instances.nnreal:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Instances/NNReal.lean
+  mathlib4_pr: 2672
+  ported: true
+  source:
+    commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
+    repo: leanprover-community/mathlib
 topology.instances.rat:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Instances/Rat.lean
+  mathlib4_pr: 2643
+  ported: true
+  source:
+    commit: 560891c425c743b1a25d4f8447cce6dd60947c1a
+    repo: leanprover-community/mathlib
 topology.instances.rat_lemmas:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Instances/RatLemmas.lean
+  mathlib4_pr: 4277
+  ported: true
+  source:
+    commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
+    repo: leanprover-community/mathlib
 topology.instances.real:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Instances/Real.lean
+  mathlib4_pr: 2633
+  ported: true
+  source:
+    commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
+    repo: leanprover-community/mathlib
 topology.instances.real_vector_space:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Instances/RealVectorSpace.lean
+  mathlib4_pr: 3270
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 topology.instances.sign:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Instances/Sign.lean
+  mathlib4_pr: 2100
+  ported: true
+  source:
+    commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+    repo: leanprover-community/mathlib
 topology.instances.triv_sq_zero_ext:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Instances/TrivSqZeroExt.lean
+  mathlib4_pr: 3275
+  ported: true
+  source:
+    commit: b8d2eaa69d69ce8f03179a5cda774fc0cde984e4
+    repo: leanprover-community/mathlib
 topology.is_locally_homeomorph:
-  ported: false
+  mathlib4_file: Mathlib/Topology/IsLocallyHomeomorph.lean
+  mathlib4_pr: 2382
+  ported: true
+  source:
+    commit: e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
+    repo: leanprover-community/mathlib
 topology.list:
-  ported: false
+  mathlib4_file: Mathlib/Topology/List.lean
+  mathlib4_pr: 2287
+  ported: true
+  source:
+    commit: 48085f140e684306f9e7da907cd5932056d1aded
+    repo: leanprover-community/mathlib
 topology.local_at_target:
-  ported: false
+  mathlib4_file: Mathlib/Topology/LocalAtTarget.lean
+  mathlib4_pr: 2205
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.local_extr:
-  ported: false
+  mathlib4_file: Mathlib/Topology/LocalExtr.lean
+  mathlib4_pr: 1909
+  ported: true
+  source:
+    commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
+    repo: leanprover-community/mathlib
 topology.local_homeomorph:
-  ported: false
+  mathlib4_file: Mathlib/Topology/LocalHomeomorph.lean
+  mathlib4_pr: 2231
+  ported: true
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 topology.locally_constant.algebra:
-  ported: false
+  mathlib4_file: Mathlib/Topology/LocallyConstant/Algebra.lean
+  mathlib4_pr: 2592
+  ported: true
+  source:
+    commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
+    repo: leanprover-community/mathlib
 topology.locally_constant.basic:
-  ported: false
+  mathlib4_file: Mathlib/Topology/LocallyConstant/Basic.lean
+  mathlib4_pr: 2141
+  ported: true
+  source:
+    commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+    repo: leanprover-community/mathlib
 topology.locally_finite:
-  ported: false
+  mathlib4_file: Mathlib/Topology/LocallyFinite.lean
+  mathlib4_pr: 1877
+  ported: true
+  source:
+    commit: 55d771df074d0dd020139ee1cd4b95521422df9f
+    repo: leanprover-community/mathlib
 topology.maps:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Maps.lean
+  mathlib4_pr: 1873
+  ported: true
+  source:
+    commit: d91e7f7a7f1c7e9f0e18fdb6bde4f652004c735d
+    repo: leanprover-community/mathlib
 topology.metric_space.algebra:
-  ported: false
+  mathlib4_file: Mathlib/Topology/MetricSpace/Algebra.lean
+  mathlib4_pr: 2660
+  ported: true
+  source:
+    commit: 14d34b71b6d896b6e5f1ba2ec9124b9cd1f90fca
+    repo: leanprover-community/mathlib
 topology.metric_space.antilipschitz:
-  ported: false
+  mathlib4_file: Mathlib/Topology/MetricSpace/Antilipschitz.lean
+  mathlib4_pr: 2635
+  ported: true
+  source:
+    commit: 97f079b7e89566de3a1143f887713667328c38ba
+    repo: leanprover-community/mathlib
 topology.metric_space.baire:
-  ported: false
+  mathlib4_file: Mathlib/Topology/MetricSpace/Baire.lean
+  mathlib4_pr: 3315
+  ported: true
+  source:
+    commit: b9e46fe101fc897fb2e7edaf0bf1f09ea49eb81a
+    repo: leanprover-community/mathlib
 topology.metric_space.basic:
-  ported: false
+  mathlib4_file: Mathlib/Topology/MetricSpace/Basic.lean
+  mathlib4_pr: 2425
+  ported: true
+  source:
+    commit: 8000bbbe2e9d39b84edb993d88781f536a8a3fa8
+    repo: leanprover-community/mathlib
 topology.metric_space.cantor_scheme:
-  ported: false
+  mathlib4_file: Mathlib/Topology/MetricSpace/CantorScheme.lean
+  mathlib4_pr: 3498
+  ported: true
+  source:
+    commit: 49b7f94aab3a3bdca1f9f34c5d818afb253b3993
+    repo: leanprover-community/mathlib
 topology.metric_space.cau_seq_filter:
-  ported: false
+  mathlib4_file: Mathlib/Topology/MetricSpace/CauSeqFilter.lean
+  mathlib4_pr: 2852
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.metric_space.closeds:
-  ported: false
+  mathlib4_file: Mathlib/Topology/MetricSpace/Closeds.lean
+  mathlib4_pr: 3338
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.metric_space.completion:
-  ported: false
+  mathlib4_file: Mathlib/Topology/MetricSpace/Completion.lean
+  mathlib4_pr: 2756
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.metric_space.contracting:
-  ported: false
+  mathlib4_file: Mathlib/Topology/MetricSpace/Contracting.lean
+  mathlib4_pr: 3323
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.metric_space.emetric_paracompact:
-  ported: false
+  mathlib4_file: Mathlib/Topology/MetricSpace/EMetricParacompact.lean
+  mathlib4_pr: 2599
+  ported: true
+  source:
+    commit: 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
+    repo: leanprover-community/mathlib
 topology.metric_space.emetric_space:
-  ported: false
+  mathlib4_file: Mathlib/Topology/MetricSpace/EMetricSpace.lean
+  mathlib4_pr: 2407
+  ported: true
+  source:
+    commit: 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
+    repo: leanprover-community/mathlib
 topology.metric_space.equicontinuity:
-  ported: false
+  mathlib4_file: Mathlib/Topology/MetricSpace/Equicontinuity.lean
+  mathlib4_pr: 2638
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.metric_space.gluing:
-  ported: false
+  mathlib4_file: Mathlib/Topology/MetricSpace/Gluing.lean
+  mathlib4_pr: 2711
+  ported: true
+  source:
+    commit: e1a7bdeb4fd826b7e71d130d34988f0a2d26a177
+    repo: leanprover-community/mathlib
 topology.metric_space.gromov_hausdorff:
   labels:
   - color: cc317c
@@ -6607,95 +19099,315 @@ topology.metric_space.gromov_hausdorff:
     commit: 0c1f285a9f6e608ae2bdffa3f993eafb01eba829
     repo: leanprover-community/mathlib
 topology.metric_space.gromov_hausdorff_realized:
-  ported: false
+  mathlib4_file: Mathlib/Topology/MetricSpace/GromovHausdorffRealized.lean
+  mathlib4_pr: 4206
+  ported: true
+  source:
+    commit: 0c1f285a9f6e608ae2bdffa3f993eafb01eba829
+    repo: leanprover-community/mathlib
 topology.metric_space.hausdorff_dimension:
   ported: false
 topology.metric_space.hausdorff_distance:
-  ported: false
+  mathlib4_file: Mathlib/Topology/MetricSpace/HausdorffDistance.lean
+  mathlib4_pr: 3313
+  ported: true
+  source:
+    commit: bc91ed7093bf098d253401e69df601fc33dde156
+    repo: leanprover-community/mathlib
 topology.metric_space.holder:
-  ported: false
+  mathlib4_file: Mathlib/Topology/MetricSpace/Holder.lean
+  mathlib4_pr: 4381
+  ported: true
+  source:
+    commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
+    repo: leanprover-community/mathlib
 topology.metric_space.infsep:
-  ported: false
+  mathlib4_file: Mathlib/Topology/MetricSpace/Infsep.lean
+  mathlib4_pr: 2613
+  ported: true
+  source:
+    commit: 5316314b553dcf8c6716541851517c1a9715e22b
+    repo: leanprover-community/mathlib
 topology.metric_space.isometric_smul:
-  ported: false
+  mathlib4_file: Mathlib/Topology/MetricSpace/IsometricSMul.lean
+  mathlib4_pr: 2675
+  ported: true
+  source:
+    commit: bc91ed7093bf098d253401e69df601fc33dde156
+    repo: leanprover-community/mathlib
 topology.metric_space.isometry:
-  ported: false
+  mathlib4_file: Mathlib/Topology/MetricSpace/Isometry.lean
+  mathlib4_pr: 2651
+  ported: true
+  source:
+    commit: b1859b6d4636fdbb78c5d5cefd24530653cfd3eb
+    repo: leanprover-community/mathlib
 topology.metric_space.kuratowski:
-  ported: false
+  mathlib4_file: Mathlib/Topology/MetricSpace/Kuratowski.lean
+  mathlib4_pr: 4544
+  ported: true
+  source:
+    commit: 95d4f6586d313c8c28e00f36621d2a6a66893aa6
+    repo: leanprover-community/mathlib
 topology.metric_space.lipschitz:
-  ported: false
+  mathlib4_file: Mathlib/Topology/MetricSpace/Lipschitz.lean
+  mathlib4_pr: 2634
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.metric_space.metric_separated:
-  ported: false
+  mathlib4_file: Mathlib/Topology/MetricSpace/MetricSeparated.lean
+  mathlib4_pr: 2608
+  ported: true
+  source:
+    commit: 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
+    repo: leanprover-community/mathlib
 topology.metric_space.metrizable:
-  ported: false
+  mathlib4_file: Mathlib/Topology/MetricSpace/Metrizable.lean
+  mathlib4_pr: 4181
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.metric_space.metrizable_uniformity:
-  ported: false
+  mathlib4_file: Mathlib/Topology/MetricSpace/MetrizableUniformity.lean
+  mathlib4_pr: 4229
+  ported: true
+  source:
+    commit: 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
+    repo: leanprover-community/mathlib
 topology.metric_space.partition_of_unity:
-  ported: false
+  mathlib4_file: Mathlib/Topology/MetricSpace/PartitionOfUnity.lean
+  mathlib4_pr: 3883
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.metric_space.pi_nat:
-  ported: false
+  mathlib4_file: Mathlib/Topology/MetricSpace/PiNat.lean
+  mathlib4_pr: 3344
+  ported: true
+  source:
+    commit: 49b7f94aab3a3bdca1f9f34c5d818afb253b3993
+    repo: leanprover-community/mathlib
 topology.metric_space.polish:
-  ported: false
+  mathlib4_file: Mathlib/Topology/MetricSpace/Polish.lean
+  mathlib4_pr: 3357
+  ported: true
+  source:
+    commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
+    repo: leanprover-community/mathlib
 topology.metric_space.shrinking_lemma:
-  ported: false
+  mathlib4_file: Mathlib/Topology/MetricSpace/ShrinkingLemma.lean
+  mathlib4_pr: 2629
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.metric_space.thickened_indicator:
-  ported: false
+  mathlib4_file: Mathlib/Topology/MetricSpace/ThickenedIndicator.lean
+  mathlib4_pr: 4191
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.nhds_set:
-  ported: false
+  mathlib4_file: Mathlib/Topology/NhdsSet.lean
+  mathlib4_pr: 1875
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.noetherian_space:
-  ported: false
+  mathlib4_file: Mathlib/Topology/NoetherianSpace.lean
+  mathlib4_pr: 2219
+  ported: true
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 topology.omega_complete_partial_order:
-  ported: false
+  mathlib4_file: Mathlib/Topology/OmegaCompletePartialOrder.lean
+  mathlib4_pr: 2034
+  ported: true
+  source:
+    commit: 2705404e701abc6b3127da906f40bae062a169c9
+    repo: leanprover-community/mathlib
 topology.order:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Order.lean
+  mathlib4_pr: 1843
+  ported: true
+  source:
+    commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
+    repo: leanprover-community/mathlib
 topology.order.basic:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Order/Basic.lean
+  mathlib4_pr: 2052
+  ported: true
+  source:
+    commit: c985ae9840e06836a71db38de372f20acb49b790
+    repo: leanprover-community/mathlib
 topology.order.hom.basic:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Order/Hom/Basic.lean
+  mathlib4_pr: 2138
+  ported: true
+  source:
+    commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+    repo: leanprover-community/mathlib
 topology.order.hom.esakia:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Order/Hom/Esakia.lean
+  mathlib4_pr: 3108
+  ported: true
+  source:
+    commit: 9822b65bfc4ac74537d77ae318d27df1df662471
+    repo: leanprover-community/mathlib
 topology.order.lattice:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Order/Lattice.lean
+  mathlib4_pr: 2129
+  ported: true
+  source:
+    commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+    repo: leanprover-community/mathlib
 topology.order.lower_topology:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Order/LowerTopology.lean
+  mathlib4_pr: 2163
+  ported: true
+  source:
+    commit: 98e83c3d541c77cdb7da20d79611a780ff8e7d90
+    repo: leanprover-community/mathlib
 topology.order.priestley:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Order/Priestley.lean
+  mathlib4_pr: 2070
+  ported: true
+  source:
+    commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+    repo: leanprover-community/mathlib
 topology.paracompact:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Paracompact.lean
+  mathlib4_pr: 2036
+  ported: true
+  source:
+    commit: 2705404e701abc6b3127da906f40bae062a169c9
+    repo: leanprover-community/mathlib
 topology.partial:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Partial.lean
+  mathlib4_pr: 2081
+  ported: true
+  source:
+    commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+    repo: leanprover-community/mathlib
 topology.partition_of_unity:
-  ported: false
+  mathlib4_file: Mathlib/Topology/PartitionOfUnity.lean
+  mathlib4_pr: 3863
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.path_connected:
-  ported: false
+  mathlib4_file: Mathlib/Topology/PathConnected.lean
+  mathlib4_pr: 2755
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.perfect:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Perfect.lean
+  mathlib4_pr: 2069
+  ported: true
+  source:
+    commit: 3905fa80e62c0898131285baab35559fbc4e5cda
+    repo: leanprover-community/mathlib
 topology.quasi_separated:
-  ported: false
+  mathlib4_file: Mathlib/Topology/QuasiSeparated.lean
+  mathlib4_pr: 2261
+  ported: true
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 topology.semicontinuous:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Semicontinuous.lean
+  mathlib4_pr: 2856
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.separation:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Separation.lean
+  mathlib4_pr: 1940
+  ported: true
+  source:
+    commit: d91e7f7a7f1c7e9f0e18fdb6bde4f652004c735d
+    repo: leanprover-community/mathlib
 topology.sequences:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Sequences.lean
+  mathlib4_pr: 2604
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.sets.closeds:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Sets/Closeds.lean
+  mathlib4_pr: 2216
+  ported: true
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 topology.sets.compacts:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Sets/Compacts.lean
+  mathlib4_pr: 2265
+  ported: true
+  source:
+    commit: 8c1b484d6a214e059531e22f1be9898ed6c1fd47
+    repo: leanprover-community/mathlib
 topology.sets.opens:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Sets/Opens.lean
+  mathlib4_pr: 2118
+  ported: true
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 topology.sets.order:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Sets/Order.lean
+  mathlib4_pr: 2232
+  ported: true
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 topology.sheaves.abelian:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Sheaves/Abelian.lean
+  mathlib4_pr: 3949
+  ported: true
+  source:
+    commit: ac3ae212f394f508df43e37aa093722fa9b65d31
+    repo: leanprover-community/mathlib
 topology.sheaves.forget:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Sheaves/Forget.lean
+  mathlib4_pr: 4407
+  ported: true
+  source:
+    commit: 85d6221d32c37e68f05b2e42cde6cee658dae5e9
+    repo: leanprover-community/mathlib
 topology.sheaves.functors:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Sheaves/Functors.lean
+  mathlib4_pr: 4392
+  ported: true
+  source:
+    commit: 85d6221d32c37e68f05b2e42cde6cee658dae5e9
+    repo: leanprover-community/mathlib
 topology.sheaves.limits:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Sheaves/Limits.lean
+  mathlib4_pr: 4096
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 topology.sheaves.local_predicate:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Sheaves/LocalPredicate.lean
+  mathlib4_pr: 4497
+  ported: true
+  source:
+    commit: b8fb47c4f31648a8273c864e75f06c7b759e468c
+    repo: leanprover-community/mathlib
 topology.sheaves.locally_surjective:
   ported: false
 topology.sheaves.operations:
@@ -6715,27 +19427,82 @@ topology.sheaves.operations:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 topology.sheaves.presheaf:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Sheaves/Presheaf.lean
+  mathlib4_pr: 3828
+  ported: true
+  source:
+    commit: 8a318021995877a44630c898d0b2bc376fceef3b
+    repo: leanprover-community/mathlib
 topology.sheaves.presheaf_of_functions:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Sheaves/PresheafOfFunctions.lean
+  mathlib4_pr: 4092
+  ported: true
+  source:
+    commit: 6c31dd6563a3745bf8e0b80bdd077167583ebb8f
+    repo: leanprover-community/mathlib
 topology.sheaves.punit:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Sheaves/PUnit.lean
+  mathlib4_pr: 4173
+  ported: true
+  source:
+    commit: d39590fc8728fbf6743249802486f8c91ffe07bc
+    repo: leanprover-community/mathlib
 topology.sheaves.sheaf:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Sheaves/Sheaf.lean
+  mathlib4_pr: 4088
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 topology.sheaves.sheaf_condition.equalizer_products:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Sheaves/SheafCondition/EqualizerProducts.lean
+  mathlib4_pr: 4394
+  ported: true
+  source:
+    commit: 85d6221d32c37e68f05b2e42cde6cee658dae5e9
+    repo: leanprover-community/mathlib
 topology.sheaves.sheaf_condition.opens_le_cover:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Sheaves/SheafCondition/OpensLeCover.lean
+  mathlib4_pr: 4273
+  ported: true
+  source:
+    commit: 85d6221d32c37e68f05b2e42cde6cee658dae5e9
+    repo: leanprover-community/mathlib
 topology.sheaves.sheaf_condition.pairwise_intersections:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Sheaves/SheafCondition/PairwiseIntersections.lean
+  mathlib4_pr: 4384
+  ported: true
+  source:
+    commit: 8a318021995877a44630c898d0b2bc376fceef3b
+    repo: leanprover-community/mathlib
 topology.sheaves.sheaf_condition.sites:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Sheaves/SheafCondition/Sites.lean
+  mathlib4_pr: 4150
+  ported: true
+  source:
+    commit: d39590fc8728fbf6743249802486f8c91ffe07bc
+    repo: leanprover-community/mathlib
 topology.sheaves.sheaf_condition.unique_gluing:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Sheaves/SheafCondition/UniqueGluing.lean
+  mathlib4_pr: 4424
+  ported: true
+  source:
+    commit: 618ea3d5c99240cd7000d8376924906a148bf9ff
+    repo: leanprover-community/mathlib
 topology.sheaves.sheaf_of_functions:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Sheaves/SheafOfFunctions.lean
+  mathlib4_pr: 4426
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 topology.sheaves.sheafify:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Sheaves/Sheafify.lean
+  mathlib4_pr: 4624
+  ported: true
+  source:
+    commit: bb103f356534a9a7d3596a672097e375290a4c3a
+    repo: leanprover-community/mathlib
 topology.sheaves.skyscraper:
   labels:
   - color: e899cd
@@ -6749,75 +19516,230 @@ topology.sheaves.skyscraper:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 topology.sheaves.stalks:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Sheaves/Stalks.lean
+  mathlib4_pr: 4449
+  ported: true
+  source:
+    commit: e2e38c005fc6f715502490da6cb0ec84df9ed228
+    repo: leanprover-community/mathlib
 topology.shrinking_lemma:
-  ported: false
+  mathlib4_file: Mathlib/Topology/ShrinkingLemma.lean
+  mathlib4_pr: 2068
+  ported: true
+  source:
+    commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+    repo: leanprover-community/mathlib
 topology.sober:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Sober.lean
+  mathlib4_pr: 2134
+  ported: true
+  source:
+    commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+    repo: leanprover-community/mathlib
 topology.spectral.hom:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Spectral/Hom.lean
+  mathlib4_pr: 2127
+  ported: true
+  source:
+    commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+    repo: leanprover-community/mathlib
 topology.stone_cech:
-  ported: false
+  mathlib4_file: Mathlib/Topology/StoneCech.lean
+  mathlib4_pr: 2147
+  ported: true
+  source:
+    commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
+    repo: leanprover-community/mathlib
 topology.subset_properties:
-  ported: false
+  mathlib4_file: Mathlib/Topology/SubsetProperties.lean
+  mathlib4_pr: 1913
+  ported: true
+  source:
+    commit: 76f9c990d4b7c3dd26b87c4c4b51759e249d9e66
+    repo: leanprover-community/mathlib
 topology.support:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Support.lean
+  mathlib4_pr: 2002
+  ported: true
+  source:
+    commit: d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
+    repo: leanprover-community/mathlib
 topology.tactic:
   comment:
     message: Contains the `continuity` tactic, which is now in `Tactic.Continuity`
     should_port: false
-  ported: false
+  mathlib4_file: Mathlib/Topology/Tactic.lean
+  mathlib4_pr: 2481
+  ported: true
+  source:
+    commit: 79abf670d5f946912964c232736e97a761f29ebb
+    repo: leanprover-community/mathlib
 topology.tietze_extension:
-  ported: false
+  mathlib4_file: Mathlib/Topology/TietzeExtension.lean
+  mathlib4_pr: 4246
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.uniform_space.absolute_value:
-  ported: false
+  mathlib4_file: Mathlib/Topology/UniformSpace/AbsoluteValue.lean
+  mathlib4_pr: 2044
+  ported: true
+  source:
+    commit: e1a7bdeb4fd826b7e71d130d34988f0a2d26a177
+    repo: leanprover-community/mathlib
 topology.uniform_space.abstract_completion:
-  ported: false
+  mathlib4_file: Mathlib/Topology/UniformSpace/AbstractCompletion.lean
+  mathlib4_pr: 2238
+  ported: true
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 topology.uniform_space.basic:
-  ported: false
+  mathlib4_file: Mathlib/Topology/UniformSpace/Basic.lean
+  mathlib4_pr: 1993
+  ported: true
+  source:
+    commit: 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
+    repo: leanprover-community/mathlib
 topology.uniform_space.cauchy:
-  ported: false
+  mathlib4_file: Mathlib/Topology/UniformSpace/Cauchy.lean
+  mathlib4_pr: 2007
+  ported: true
+  source:
+    commit: 22131150f88a2d125713ffa0f4693e3355b1eb49
+    repo: leanprover-community/mathlib
 topology.uniform_space.compact:
-  ported: false
+  mathlib4_file: Mathlib/Topology/UniformSpace/Compact.lean
+  mathlib4_pr: 2472
+  ported: true
+  source:
+    commit: 735b22f8f9ff9792cf4212d7cb051c4c994bc685
+    repo: leanprover-community/mathlib
 topology.uniform_space.compact_convergence:
-  ported: false
+  mathlib4_file: Mathlib/Topology/UniformSpace/CompactConvergence.lean
+  mathlib4_pr: 2281
+  ported: true
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 topology.uniform_space.compare_reals:
-  ported: false
+  mathlib4_file: Mathlib/Topology/UniformSpace/CompareReals.lean
+  mathlib4_pr: 2702
+  ported: true
+  source:
+    commit: e1a7bdeb4fd826b7e71d130d34988f0a2d26a177
+    repo: leanprover-community/mathlib
 topology.uniform_space.complete_separated:
-  ported: false
+  mathlib4_file: Mathlib/Topology/UniformSpace/CompleteSeparated.lean
+  mathlib4_pr: 2063
+  ported: true
+  source:
+    commit: b363547b3113d350d053abdf2884e9850a56b205
+    repo: leanprover-community/mathlib
 topology.uniform_space.completion:
-  ported: false
+  mathlib4_file: Mathlib/Topology/UniformSpace/Completion.lean
+  mathlib4_pr: 2269
+  ported: true
+  source:
+    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    repo: leanprover-community/mathlib
 topology.uniform_space.equicontinuity:
-  ported: false
+  mathlib4_file: Mathlib/Topology/UniformSpace/Equicontinuity.lean
+  mathlib4_pr: 2457
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.uniform_space.equiv:
-  ported: false
+  mathlib4_file: Mathlib/Topology/UniformSpace/Equiv.lean
+  mathlib4_pr: 2092
+  ported: true
+  source:
+    commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+    repo: leanprover-community/mathlib
 topology.uniform_space.matrix:
-  ported: false
+  mathlib4_file: Mathlib/Topology/UniformSpace/Matrix.lean
+  mathlib4_pr: 3262
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.uniform_space.pi:
-  ported: false
+  mathlib4_file: Mathlib/Topology/UniformSpace/Pi.lean
+  mathlib4_pr: 2048
+  ported: true
+  source:
+    commit: 2705404e701abc6b3127da906f40bae062a169c9
+    repo: leanprover-community/mathlib
 topology.uniform_space.separation:
-  ported: false
+  mathlib4_file: Mathlib/Topology/UniformSpace/Separation.lean
+  mathlib4_pr: 2014
+  ported: true
+  source:
+    commit: 0c1f285a9f6e608ae2bdffa3f993eafb01eba829
+    repo: leanprover-community/mathlib
 topology.uniform_space.uniform_convergence:
-  ported: false
+  mathlib4_file: Mathlib/Topology/UniformSpace/UniformConvergence.lean
+  mathlib4_pr: 2051
+  ported: true
+  source:
+    commit: 2705404e701abc6b3127da906f40bae062a169c9
+    repo: leanprover-community/mathlib
 topology.uniform_space.uniform_convergence_topology:
-  ported: false
+  mathlib4_file: Mathlib/Topology/UniformSpace/UniformConvergenceTopology.lean
+  mathlib4_pr: 2159
+  ported: true
+  source:
+    commit: 98e83c3d541c77cdb7da20d79611a780ff8e7d90
+    repo: leanprover-community/mathlib
 topology.uniform_space.uniform_embedding:
-  ported: false
+  mathlib4_file: Mathlib/Topology/UniformSpace/UniformEmbedding.lean
+  mathlib4_pr: 2038
+  ported: true
+  source:
+    commit: 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
+    repo: leanprover-community/mathlib
 topology.unit_interval:
-  ported: false
+  mathlib4_file: Mathlib/Topology/UnitInterval.lean
+  mathlib4_pr: 2684
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.urysohns_bounded:
-  ported: false
+  mathlib4_file: Mathlib/Topology/UrysohnsBounded.lean
+  mathlib4_pr: 4190
+  ported: true
+  source:
+    commit: af683b11d1bd89d1e85a03bf1eb5519379aabdc9
+    repo: leanprover-community/mathlib
 topology.urysohns_lemma:
-  ported: false
+  mathlib4_file: Mathlib/Topology/UrysohnsLemma.lean
+  mathlib4_pr: 3490
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 topology.vector_bundle.basic:
   comment:
     message: '21 May @hrmacbeth is thinking about a definition that may need to be
       changed, please wait 1 week
 
       '
-  ported: false
+  mathlib4_file: Mathlib/Topology/VectorBundle/Basic.lean
+  mathlib4_pr: 4187
+  ported: true
+  source:
+    commit: f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
+    repo: leanprover-community/mathlib
 topology.vector_bundle.constructions:
-  ported: false
+  mathlib4_file: Mathlib/Topology/VectorBundle/Constructions.lean
+  mathlib4_pr: 4207
+  ported: true
+  source:
+    commit: be2c24f56783935652cefffb4bfca7e4b25d167e
+    repo: leanprover-community/mathlib
 topology.vector_bundle.hom:
   comment:
     message: 'mathlib#19107 should be forward-ported before this is ported
