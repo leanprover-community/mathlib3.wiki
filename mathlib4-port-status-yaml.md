@@ -6816,17 +6816,7 @@ category_theory.monoidal.End:
 category_theory.monoidal.Mod_:
   ported: false
 category_theory.monoidal.Mon_:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Mon_.lean
-  mathlib4_pr: 4763
   ported: false
-  source:
-    commit: a836c6dba9bd1ee2a0cdc9af0006a596f243031c
-    repo: leanprover-community/mathlib
 category_theory.monoidal.braided:
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Braided.lean
   mathlib4_pr: 4560
@@ -6967,17 +6957,7 @@ category_theory.monoidal.rigid.of_equivalence:
 category_theory.monoidal.skeleton:
   ported: false
 category_theory.monoidal.subcategory:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Subcategory.lean
-  mathlib4_pr: 4769
   ported: false
-  source:
-    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
-    repo: leanprover-community/mathlib
 category_theory.monoidal.tor:
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Tor.lean
   mathlib4_pr: 3754
@@ -15112,8 +15092,8 @@ number_theory.bernoulli_polynomials:
     repo: leanprover-community/mathlib
 number_theory.bertrand:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/NumberTheory/Bertrand.lean
