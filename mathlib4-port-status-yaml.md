@@ -112,8 +112,10 @@ algebra.algebra.restrict_scalars:
     repo: leanprover-community/mathlib
 algebra.algebra.spectrum:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Algebra/Spectrum.lean
@@ -13917,7 +13919,17 @@ linear_algebra.tensor_algebra.basic:
     commit: b8d2eaa69d69ce8f03179a5cda774fc0cde984e4
     repo: leanprover-community/mathlib
 linear_algebra.tensor_algebra.grading:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/TensorAlgebra/Grading.lean
+  mathlib4_pr: 4803
   ported: false
+  source:
+    commit: 2a7ceb0e411e459553a303d48eecdbb8553bd7ed
+    repo: leanprover-community/mathlib
 linear_algebra.tensor_algebra.to_tensor_power:
   ported: false
 linear_algebra.tensor_power:
