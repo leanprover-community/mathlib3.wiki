@@ -2194,6 +2194,8 @@ algebra.order.interval:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 33DBEC
+    name: meta
   mathlib4_file: Mathlib/Algebra/Order/Interval.lean
   mathlib4_pr: 4464
   ported: false
@@ -7422,10 +7424,10 @@ category_theory.sites.surjective:
   ported: false
 category_theory.sites.types:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Sites/Types.lean
   mathlib4_pr: 4776
   ported: false
@@ -14862,10 +14864,10 @@ measure_theory.measure.portmanteau:
   ported: false
 measure_theory.measure.probability_measure:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Measure/ProbabilityMeasure.lean
   mathlib4_pr: 4765
   ported: false
