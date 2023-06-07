@@ -828,7 +828,7 @@ analysis.special_functions.sqrt: Yes mathlib4#4529 f2ce6086713c78a7f880485f7917e
 analysis.special_functions.stirling: 'No'
 analysis.special_functions.trigonometric.angle: Yes mathlib4#4040 213b0cff7bc5ab6696ee07cceec80829ce42efec
 analysis.special_functions.trigonometric.arctan: Yes mathlib4#4750 f2ce6086713c78a7f880485f7917ea547a215982
-analysis.special_functions.trigonometric.arctan_deriv: No mathlib4#4764 f2ce6086713c78a7f880485f7917ea547a215982
+analysis.special_functions.trigonometric.arctan_deriv: No mathlib4#4766 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.special_functions.trigonometric.basic: Yes mathlib4#4015 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.special_functions.trigonometric.bounds: 'No'
 analysis.special_functions.trigonometric.chebyshev: Yes mathlib4#3764 2c1d8ca2812b64f88992a5294ea3dba144755cd1
@@ -1742,7 +1742,7 @@ data.real.hyperreal: Yes mathlib4#3586 f2ce6086713c78a7f880485f7917ea547a215982
 data.real.irrational: Yes mathlib4#4234 7e7aaccf9b0182576cabdde36cf1b5ad3585b70d
 data.real.nnreal: Yes mathlib4#2234 de29c328903507bb7aff506af9135f4bdaf1849c
 data.real.pi.bounds: 'No'
-data.real.pi.leibniz: 'No'
+data.real.pi.leibniz: No mathlib4#4766 f2ce6086713c78a7f880485f7917ea547a215982
 data.real.pi.wallis: 'No'
 data.real.pointwise: Yes mathlib4#2196 dde670c9a3f503647fd5bfdf1037bad526d3397a
 data.real.sign: Yes mathlib4#1618 9003f28797c0664a49e4179487267c494477d853

@@ -5116,12 +5116,16 @@ analysis.special_functions.trigonometric.arctan:
     repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.arctan_deriv:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/ArctanDeriv.lean
-  mathlib4_pr: 4764
+  mathlib4_pr: 4766
   ported: false
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
@@ -11240,7 +11244,21 @@ data.real.nnreal:
 data.real.pi.bounds:
   ported: false
 data.real.pi.leibniz:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Data/Real/Pi/Leibniz.lean
+  mathlib4_pr: 4766
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 data.real.pi.wallis:
   ported: false
 data.real.pointwise:
@@ -16422,6 +16440,8 @@ representation_theory.Rep:
   labels:
   - color: e899cd
     name: WIP
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/RepresentationTheory/Rep.lean
   mathlib4_pr: 4761
   ported: false
