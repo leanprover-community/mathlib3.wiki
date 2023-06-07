@@ -5116,10 +5116,10 @@ analysis.special_functions.trigonometric.arctan:
     repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.arctan_deriv:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/ArctanDeriv.lean
   mathlib4_pr: 4764
   ported: false
@@ -14708,14 +14708,9 @@ measure_theory.measure.doubling:
     commit: 5f6e827d81dfbeb6151d7016586ceeb0099b9655
     repo: leanprover-community/mathlib
 measure_theory.measure.finite_measure:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Measure/FiniteMeasure.lean
   mathlib4_pr: 4747
-  ported: false
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
@@ -14840,7 +14835,17 @@ measure_theory.measure.outer_measure:
 measure_theory.measure.portmanteau:
   ported: false
 measure_theory.measure.probability_measure:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/MeasureTheory/Measure/ProbabilityMeasure.lean
+  mathlib4_pr: 4765
   ported: false
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 measure_theory.measure.regular:
   mathlib4_file: Mathlib/MeasureTheory/Measure/Regular.lean
   mathlib4_pr: 4101

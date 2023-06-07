@@ -2307,7 +2307,7 @@ measure_theory.measure.ae_measurable: Yes mathlib4#3819 3310acfa9787aa171db6d4cb
 measure_theory.measure.complex: Yes mathlib4#4471 17b3357baa47f48697ca9c243e300eb8cdd16a15
 measure_theory.measure.content: Yes mathlib4#4198 d39590fc8728fbf6743249802486f8c91ffe07bc
 measure_theory.measure.doubling: Yes mathlib4#4149 5f6e827d81dfbeb6151d7016586ceeb0099b9655
-measure_theory.measure.finite_measure: No mathlib4#4747 f2ce6086713c78a7f880485f7917ea547a215982
+measure_theory.measure.finite_measure: Yes mathlib4#4747 f2ce6086713c78a7f880485f7917ea547a215982
 measure_theory.measure.giry_monad: Yes mathlib4#4103 56f4cd1ef396e9fd389b5d8371ee9ad91d163625
 measure_theory.measure.haar.basic: Yes mathlib4#4517 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.measure.haar.inner_product_space: Yes mathlib4#4708 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
@@ -2328,7 +2328,7 @@ measure_theory.measure.null_measurable: Yes mathlib4#3349 e4edb23029fff178210b99
 measure_theory.measure.open_pos: Yes mathlib4#3820 f2ce6086713c78a7f880485f7917ea547a215982
 measure_theory.measure.outer_measure: Yes mathlib4#3674 343e80208d29d2d15f8050b929aa50fe4ce71b55
 measure_theory.measure.portmanteau: 'No'
-measure_theory.measure.probability_measure: 'No'
+measure_theory.measure.probability_measure: No mathlib4#4765 f0c8bf9245297a541f468be517f1bde6195105e9
 measure_theory.measure.regular: Yes mathlib4#4101 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.measure.stieltjes: Yes mathlib4#4067 20d5763051978e9bc6428578ed070445df6a18b3
 measure_theory.measure.sub: Yes mathlib4#3866 562bbf524c595c153470e53d36c57b6f891cc480
