@@ -1179,7 +1179,7 @@ category_theory.sites.sieves: Yes mathlib4#2691 239d882c4fb58361ee8b3b39fb209132
 category_theory.sites.spaces: Yes mathlib4#3111 b6fa3beb29f035598cf0434d919694c5e98091eb
 category_theory.sites.subsheaf: Yes mathlib4#3997 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.sites.surjective: 'No'
-category_theory.sites.types: No mathlib4#4776 9f9015c645d85695581237cc761981036be8bd37
+category_theory.sites.types: Yes mathlib4#4776 9f9015c645d85695581237cc761981036be8bd37
 category_theory.sites.whiskering: Yes mathlib4#3461 9f9015c645d85695581237cc761981036be8bd37
 category_theory.skeletal: Yes mathlib4#2432 28aa996fc6fb4317f0083c4e6daf79878d81be33
 category_theory.structured_arrow: Yes mathlib4#2486 8a318021995877a44630c898d0b2bc376fceef3b
@@ -2328,7 +2328,7 @@ measure_theory.measure.null_measurable: Yes mathlib4#3349 e4edb23029fff178210b99
 measure_theory.measure.open_pos: Yes mathlib4#3820 f2ce6086713c78a7f880485f7917ea547a215982
 measure_theory.measure.outer_measure: Yes mathlib4#3674 343e80208d29d2d15f8050b929aa50fe4ce71b55
 measure_theory.measure.portmanteau: 'No'
-measure_theory.measure.probability_measure: No mathlib4#4765 f0c8bf9245297a541f468be517f1bde6195105e9
+measure_theory.measure.probability_measure: Yes mathlib4#4765 f0c8bf9245297a541f468be517f1bde6195105e9
 measure_theory.measure.regular: Yes mathlib4#4101 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.measure.stieltjes: Yes mathlib4#4067 20d5763051978e9bc6428578ed070445df6a18b3
 measure_theory.measure.sub: Yes mathlib4#3866 562bbf524c595c153470e53d36c57b6f891cc480
