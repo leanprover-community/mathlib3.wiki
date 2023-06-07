@@ -2287,7 +2287,7 @@ measure_theory.integral.fund_thm_calculus: No mathlib4#4773 3bce8d800a6f2b8f63fe
 measure_theory.integral.integrable_on: Yes mathlib4#4520 8b8ba04e2f326f3f7cf24ad129beda58531ada61
 measure_theory.integral.integral_eq_improper: 'No'
 measure_theory.integral.interval_average: 'No'
-measure_theory.integral.interval_integral: No mathlib4#4773 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+measure_theory.integral.interval_integral: Yes mathlib4#4710 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.integral.layercake: 'No'
 measure_theory.integral.lebesgue: Yes mathlib4#4058 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.integral.lebesgue_normed_space: Yes mathlib4#4189 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
