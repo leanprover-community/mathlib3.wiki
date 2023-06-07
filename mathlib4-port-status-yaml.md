@@ -2190,12 +2190,12 @@ algebra.order.hom.ring:
     repo: leanprover-community/mathlib
 algebra.order.interval:
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/Order/Interval.lean
   mathlib4_pr: 4464
   ported: false
@@ -7435,8 +7435,6 @@ category_theory.sites.types:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/CategoryTheory/Sites/Types.lean
   mathlib4_pr: 4776
   ported: false
@@ -14235,7 +14233,17 @@ measure_theory.covering.besicovitch_vector_space:
 measure_theory.covering.density_theorem:
   ported: false
 measure_theory.covering.differentiation:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/MeasureTheory/Covering/Differentiation.lean
+  mathlib4_pr: 4779
   ported: false
+  source:
+    commit: 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
+    repo: leanprover-community/mathlib
 measure_theory.covering.liminf_limsup:
   ported: false
 measure_theory.covering.one_dim:
