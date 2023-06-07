@@ -830,7 +830,7 @@ analysis.special_functions.trigonometric.angle: Yes mathlib4#4040 213b0cff7bc5ab
 analysis.special_functions.trigonometric.arctan: Yes mathlib4#4750 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.special_functions.trigonometric.arctan_deriv: Yes mathlib4#4764 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.special_functions.trigonometric.basic: Yes mathlib4#4015 2c1d8ca2812b64f88992a5294ea3dba144755cd1
-analysis.special_functions.trigonometric.bounds: 'No'
+analysis.special_functions.trigonometric.bounds: No mathlib4#4768 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.special_functions.trigonometric.chebyshev: Yes mathlib4#3764 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.special_functions.trigonometric.complex: Yes mathlib4#4744 8f9fea08977f7e450770933ee6abb20733b47c92
 analysis.special_functions.trigonometric.complex_deriv: Yes mathlib4#4753 2c1d8ca2812b64f88992a5294ea3dba144755cd1
@@ -1111,7 +1111,7 @@ category_theory.monoidal.rigid.basic: Yes mathlib4#4563 3d7987cda72abc473c7cdbbb
 category_theory.monoidal.rigid.functor_category: Yes mathlib4#4647 a6275694804455fe8995bd530e86b67ddab5cff1
 category_theory.monoidal.rigid.of_equivalence: Yes mathlib4#4660 a6275694804455fe8995bd530e86b67ddab5cff1
 category_theory.monoidal.skeleton: 'No'
-category_theory.monoidal.subcategory: 'No'
+category_theory.monoidal.subcategory: No mathlib4#4769 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.monoidal.tor: Yes mathlib4#3754 09f981f72d43749f1fa072deade828d9c1e185bb
 category_theory.monoidal.transport: Yes mathlib4#3151 31529827d0f68d1fbd429edc393a928f677f4aba
 category_theory.monoidal.types.basic: Yes mathlib4#4121 95a87616d63b3cb49d3fe678d416fbe9c4217bf4

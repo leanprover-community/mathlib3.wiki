@@ -5124,7 +5124,19 @@ analysis.special_functions.trigonometric.basic:
     commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
     repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.bounds:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Bounds.lean
+  mathlib4_pr: 4768
   ported: false
+  source:
+    commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
+    repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.chebyshev:
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Chebyshev.lean
   mathlib4_pr: 3764
@@ -6816,8 +6828,6 @@ category_theory.monoidal.Mon_:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Mon_.lean
   mathlib4_pr: 4763
   ported: false
@@ -6964,7 +6974,19 @@ category_theory.monoidal.rigid.of_equivalence:
 category_theory.monoidal.skeleton:
   ported: false
 category_theory.monoidal.subcategory:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Subcategory.lean
+  mathlib4_pr: 4769
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.monoidal.tor:
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Tor.lean
   mathlib4_pr: 3754
@@ -12207,8 +12229,6 @@ geometry.euclidean.angle.unoriented.right_angle:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Geometry/Euclidean/Angle/Unoriented/RightAngle.lean
   mathlib4_pr: 4767
   ported: false
