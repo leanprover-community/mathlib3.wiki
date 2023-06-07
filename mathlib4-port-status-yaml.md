@@ -13240,7 +13240,17 @@ linear_algebra.clifford_algebra.basic:
       If everything is easy, then the mathlib3 PR is probably not needed.
 
       '
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/CliffordAlgebra/Basic.lean
+  mathlib4_pr: 4802
   ported: false
+  source:
+    commit: d46774d43797f5d1f507a63a6e904f7a533ae74a
+    repo: leanprover-community/mathlib
 linear_algebra.clifford_algebra.conjugation:
   ported: false
 linear_algebra.clifford_algebra.contraction:

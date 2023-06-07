@@ -2056,9 +2056,9 @@ linear_algebra.bilinear_form.tensor_product: Yes mathlib4#4233 f0c8bf9245297a541
 linear_algebra.bilinear_map: Yes mathlib4#2434 87c54600fe3cdc7d32ff5b50873ac724d86aef8d
 linear_algebra.charpoly.basic: Yes mathlib4#4251 d3e8e0a0237c10c2627bf52c246b15ff8e7df4c0
 linear_algebra.charpoly.to_matrix: Yes mathlib4#4295 baab5d3091555838751562e6caad33c844bea15e
-linear_algebra.clifford_algebra.basic: 'No If porting is challenging, consider whether
-  mathlib3#18179 will help. If everything is easy, then the mathlib3 PR is probably
-  not needed.
+linear_algebra.clifford_algebra.basic: 'No mathlib4#4802 d46774d43797f5d1f507a63a6e904f7a533ae74a
+  If porting is challenging, consider whether mathlib3#18179 will help. If everything
+  is easy, then the mathlib3 PR is probably not needed.
 
   '
 linear_algebra.clifford_algebra.conjugation: 'No'
