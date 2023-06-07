@@ -1160,7 +1160,7 @@ category_theory.single_obj: Yes mathlib4#3021 56adee5b5eef9e734d82272918300fca4f
 category_theory.sites.adjunction: Yes mathlib4#3663 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.sites.canonical: Yes mathlib4#3936 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
 category_theory.sites.closed: Yes mathlib4#3356 4cfc30e317caad46858393f1a7a33f609296cc30
-category_theory.sites.compatible_plus: No mathlib4#3836 70fd9563a21e7b963887c9360bd29b2393e6225a
+category_theory.sites.compatible_plus: Yes mathlib4#3836 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.sites.compatible_sheafification: 'No'
 category_theory.sites.cover_lifting: Yes mathlib4#3898 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
 category_theory.sites.cover_preserving: Yes mathlib4#3884 f0c8bf9245297a541f468be517f1bde6195105e9
@@ -1179,7 +1179,7 @@ category_theory.sites.sieves: Yes mathlib4#2691 239d882c4fb58361ee8b3b39fb209132
 category_theory.sites.spaces: Yes mathlib4#3111 b6fa3beb29f035598cf0434d919694c5e98091eb
 category_theory.sites.subsheaf: Yes mathlib4#3997 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.sites.surjective: 'No'
-category_theory.sites.types: 'No'
+category_theory.sites.types: No mathlib4#4776 9f9015c645d85695581237cc761981036be8bd37
 category_theory.sites.whiskering: Yes mathlib4#3461 9f9015c645d85695581237cc761981036be8bd37
 category_theory.skeletal: Yes mathlib4#2432 28aa996fc6fb4317f0083c4e6daf79878d81be33
 category_theory.structured_arrow: Yes mathlib4#2486 8a318021995877a44630c898d0b2bc376fceef3b

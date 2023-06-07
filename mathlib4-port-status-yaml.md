@@ -7297,16 +7297,9 @@ category_theory.sites.closed:
     commit: 4cfc30e317caad46858393f1a7a33f609296cc30
     repo: leanprover-community/mathlib
 category_theory.sites.compatible_plus:
-  labels:
-  - color: cc317c
-    name: help-wanted
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Sites/CompatiblePlus.lean
   mathlib4_pr: 3836
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
@@ -7427,7 +7420,19 @@ category_theory.sites.subsheaf:
 category_theory.sites.surjective:
   ported: false
 category_theory.sites.types:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/CategoryTheory/Sites/Types.lean
+  mathlib4_pr: 4776
   ported: false
+  source:
+    commit: 9f9015c645d85695581237cc761981036be8bd37
+    repo: leanprover-community/mathlib
 category_theory.sites.whiskering:
   mathlib4_file: Mathlib/CategoryTheory/Sites/Whiskering.lean
   mathlib4_pr: 3461
