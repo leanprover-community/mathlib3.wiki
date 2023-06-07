@@ -3770,7 +3770,19 @@ analysis.calculus.parametric_integral:
     commit: 8f9fea08977f7e450770933ee6abb20733b47c92
     repo: leanprover-community/mathlib
 analysis.calculus.parametric_interval_integral:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/Calculus/ParametricIntervalIntegral.lean
+  mathlib4_pr: 4782
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.calculus.series:
   mathlib4_file: Mathlib/Analysis/Calculus/Series.lean
   mathlib4_pr: 4657
@@ -14255,14 +14267,9 @@ measure_theory.decomposition.lebesgue:
     commit: b2ff9a3d7a15fd5b0f060b135421d6a89a999c2f
     repo: leanprover-community/mathlib
 measure_theory.decomposition.radon_nikodym:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Decomposition/RadonNikodym.lean
   mathlib4_pr: 4781
-  ported: false
+  ported: true
   source:
     commit: fc75855907eaa8ff39791039710f567f37d4556f
     repo: leanprover-community/mathlib

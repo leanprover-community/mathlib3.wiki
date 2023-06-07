@@ -608,7 +608,7 @@ analysis.calculus.local_extr: Yes mathlib4#4247 3bce8d800a6f2b8f63fe1e588fd76a9f
 analysis.calculus.mean_value: Yes mathlib4#4249 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.monotone: 'No'
 analysis.calculus.parametric_integral: Yes mathlib4#4743 8f9fea08977f7e450770933ee6abb20733b47c92
-analysis.calculus.parametric_interval_integral: 'No'
+analysis.calculus.parametric_interval_integral: No mathlib4#4782 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.calculus.series: Yes mathlib4#4657 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.calculus.tangent_cone: Yes mathlib4#3636 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.calculus.taylor: Yes mathlib4#4582 3a69562db5a458db8322b190ec8d9a8bbd8a5b14
@@ -2231,7 +2231,7 @@ measure_theory.covering.vitali: Yes mathlib4#4178 bf6a01357ff5684b1ebcd0f1a13be3
 measure_theory.covering.vitali_family: Yes mathlib4#3867 f2ce6086713c78a7f880485f7917ea547a215982
 measure_theory.decomposition.jordan: Yes mathlib4#4500 70a4f2197832bceab57d7f41379b2592d1110570
 measure_theory.decomposition.lebesgue: Yes mathlib4#4736 b2ff9a3d7a15fd5b0f060b135421d6a89a999c2f
-measure_theory.decomposition.radon_nikodym: No mathlib4#4781 fc75855907eaa8ff39791039710f567f37d4556f
+measure_theory.decomposition.radon_nikodym: Yes mathlib4#4781 fc75855907eaa8ff39791039710f567f37d4556f
 measure_theory.decomposition.signed_hahn: Yes mathlib4#4480 bc7d81beddb3d6c66f71449c5bc76c38cb77cf9e
 measure_theory.decomposition.unsigned_hahn: Yes mathlib4#3870 0f1becb755b3d008b242c622e248a70556ad19e6
 measure_theory.function.ae_eq_fun: Yes mathlib4#4286 f2ce6086713c78a7f880485f7917ea547a215982
