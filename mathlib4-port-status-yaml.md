@@ -2194,8 +2194,6 @@ algebra.order.interval:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/Order/Interval.lean
   mathlib4_pr: 4464
   ported: false
@@ -3446,16 +3444,9 @@ analysis.calculus.affine_map:
 analysis.calculus.bump_function_findim:
   ported: false
 analysis.calculus.bump_function_inner:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Calculus/BumpFunctionInner.lean
   mathlib4_pr: 4745
-  ported: false
+  ported: true
   source:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
