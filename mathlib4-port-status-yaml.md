@@ -14216,8 +14216,6 @@ measure_theory.covering.differentiation:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Covering/Differentiation.lean
   mathlib4_pr: 4779
   ported: false
@@ -14258,10 +14256,10 @@ measure_theory.decomposition.lebesgue:
     repo: leanprover-community/mathlib
 measure_theory.decomposition.radon_nikodym:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Decomposition/RadonNikodym.lean
   mathlib4_pr: 4781
   ported: false
