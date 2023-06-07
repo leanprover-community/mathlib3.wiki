@@ -14240,8 +14240,6 @@ measure_theory.covering.density_theorem:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Covering/DensityTheorem.lean
   mathlib4_pr: 4790
   ported: false
@@ -14265,8 +14263,6 @@ measure_theory.covering.one_dim:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Covering/OneDim.lean
   mathlib4_pr: 4790
   ported: false
@@ -17555,7 +17551,17 @@ ring_theory.valuation.valuation_ring:
     commit: c163ec99dfc664628ca15d215fce0a5b9c265b68
     repo: leanprover-community/mathlib
 ring_theory.valuation.valuation_subring:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Valuation/ValuationSubring.lean
+  mathlib4_pr: 4791
   ported: false
+  source:
+    commit: 2196ab363eb097c008d4497125e0dde23fb36db2
+    repo: leanprover-community/mathlib
 ring_theory.witt_vector.basic:
   labels:
   - color: e899cd
