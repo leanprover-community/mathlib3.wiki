@@ -3766,7 +3766,12 @@ analysis.calculus.mean_value:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
 analysis.calculus.monotone:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Calculus/Monotone.lean
+  mathlib4_pr: 4792
+  ported: true
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 analysis.calculus.parametric_integral:
   mathlib4_file: Mathlib/Analysis/Calculus/ParametricIntegral.lean
   mathlib4_pr: 4743
@@ -14258,12 +14263,10 @@ measure_theory.covering.differentiation:
     repo: leanprover-community/mathlib
 measure_theory.covering.liminf_limsup:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Covering/LiminfLimsup.lean
   mathlib4_pr: 4797
   ported: false

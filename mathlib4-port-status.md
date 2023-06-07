@@ -606,7 +606,7 @@ analysis.calculus.lagrange_multipliers: Yes mathlib4#4663 f2ce6086713c78a7f88048
 analysis.calculus.lhopital: Yes mathlib4#4556 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.local_extr: Yes mathlib4#4247 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.mean_value: Yes mathlib4#4249 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
-analysis.calculus.monotone: 'No'
+analysis.calculus.monotone: Yes mathlib4#4792 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.parametric_integral: Yes mathlib4#4743 8f9fea08977f7e450770933ee6abb20733b47c92
 analysis.calculus.parametric_interval_integral: Yes mathlib4#4782 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.calculus.series: Yes mathlib4#4657 f2ce6086713c78a7f880485f7917ea547a215982
