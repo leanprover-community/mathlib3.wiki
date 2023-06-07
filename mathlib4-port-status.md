@@ -2225,7 +2225,7 @@ measure_theory.constructions.prod.basic: Yes mathlib4#4433 3b88f4005dc2e28d42f97
 measure_theory.constructions.prod.integral: Yes mathlib4#4727 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.covering.besicovitch: 'No'
 measure_theory.covering.besicovitch_vector_space: 'No'
-measure_theory.covering.density_theorem: 'No'
+measure_theory.covering.density_theorem: No mathlib4#4789 5f6e827d81dfbeb6151d7016586ceeb0099b9655
 measure_theory.covering.differentiation: Yes mathlib4#4779 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
 measure_theory.covering.liminf_limsup: 'No'
 measure_theory.covering.one_dim: 'No'
