@@ -1612,14 +1612,9 @@ algebra.lie.character:
     commit: 132328c4dd48da87adca5d408ca54f315282b719
     repo: leanprover-community/mathlib
 algebra.lie.classical:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Lie/Classical.lean
   mathlib4_pr: 4788
-  ported: false
+  ported: true
   source:
     commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
     repo: leanprover-community/mathlib
