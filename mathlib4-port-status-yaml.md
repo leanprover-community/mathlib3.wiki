@@ -12782,8 +12782,6 @@ group_theory.schur_zassenhaus:
   labels:
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/GroupTheory/SchurZassenhaus.lean
   mathlib4_pr: 4752
   ported: false
@@ -14562,6 +14560,13 @@ measure_theory.integral.divergence_theorem:
 measure_theory.integral.exp_decay:
   ported: false
 measure_theory.integral.fund_thm_calculus:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  - color: '425681'
+    name: after-port
   mathlib4_file: Mathlib/MeasureTheory/Integral/FundThmCalculus.lean
   mathlib4_pr: 4773
   ported: false
@@ -14580,6 +14585,13 @@ measure_theory.integral.integral_eq_improper:
 measure_theory.integral.interval_average:
   ported: false
 measure_theory.integral.interval_integral:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  - color: '425681'
+    name: after-port
   mathlib4_file: Mathlib/MeasureTheory/Integral/IntervalIntegral.lean
   mathlib4_pr: 4773
   ported: false
