@@ -14412,8 +14412,6 @@ measure_theory.function.l2_space:
     name: delegated
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/L2Space.lean
   mathlib4_pr: 4737
   ported: false
@@ -17458,8 +17456,6 @@ ring_theory.roots_of_unity.complex:
     name: delegated
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/RootsOfUnity/Complex.lean
   mathlib4_pr: 4798
   ported: false
