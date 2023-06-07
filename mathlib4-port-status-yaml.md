@@ -16621,8 +16621,6 @@ ring_theory.chain_of_divisors:
     repo: leanprover-community/mathlib
 ring_theory.class_group:
   labels:
-  - color: e899cd
-    name: WIP
   - color: ffee44
     name: awaiting-review
   - color: 006B75
