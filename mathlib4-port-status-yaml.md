@@ -14231,20 +14231,21 @@ measure_theory.constructions.prod.integral:
     commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
     repo: leanprover-community/mathlib
 measure_theory.covering.besicovitch:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/MeasureTheory/Covering/Besicovitch.lean
+  mathlib4_pr: 4794
   ported: false
+  source:
+    commit: 5f6e827d81dfbeb6151d7016586ceeb0099b9655
+    repo: leanprover-community/mathlib
 measure_theory.covering.besicovitch_vector_space:
   ported: false
 measure_theory.covering.density_theorem:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Covering/DensityTheorem.lean
-  mathlib4_pr: 4792
-  ported: false
+  mathlib4_pr: 4789
+  ported: true
   source:
     commit: 5f6e827d81dfbeb6151d7016586ceeb0099b9655
     repo: leanprover-community/mathlib
@@ -16610,8 +16611,12 @@ ring_theory.class_group:
   labels:
   - color: e899cd
     name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/ClassGroup.lean
   mathlib4_pr: 4732
   ported: false
