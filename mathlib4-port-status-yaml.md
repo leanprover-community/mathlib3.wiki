@@ -16626,14 +16626,9 @@ ring_theory.chain_of_divisors:
     commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
     repo: leanprover-community/mathlib
 ring_theory.class_group:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/ClassGroup.lean
   mathlib4_pr: 4732
-  ported: false
+  ported: true
   source:
     commit: 565eb991e264d0db702722b4bde52ee5173c9950
     repo: leanprover-community/mathlib
@@ -17456,14 +17451,9 @@ ring_theory.ring_invo:
     commit: ec2dfcae3677bcdc0d8e906831b1d251dfcbc0f1
     repo: leanprover-community/mathlib
 ring_theory.roots_of_unity.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/RootsOfUnity/Basic.lean
   mathlib4_pr: 4677
-  ported: false
+  ported: true
   source:
     commit: 7fdeecc0d03cd40f7a165e6cf00a4d2286db599f
     repo: leanprover-community/mathlib
