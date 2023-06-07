@@ -14599,7 +14599,19 @@ measure_theory.integral.integrable_on:
 measure_theory.integral.integral_eq_improper:
   ported: false
 measure_theory.integral.interval_average:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/MeasureTheory/Integral/IntervalAverage.lean
+  mathlib4_pr: 4783
   ported: false
+  source:
+    commit: 9003f28797c0664a49e4179487267c494477d853
+    repo: leanprover-community/mathlib
 measure_theory.integral.interval_integral:
   mathlib4_file: Mathlib/MeasureTheory/Integral/IntervalIntegral.lean
   mathlib4_pr: 4710
