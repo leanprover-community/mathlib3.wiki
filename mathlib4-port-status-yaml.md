@@ -14235,10 +14235,12 @@ measure_theory.constructions.prod.integral:
     repo: leanprover-community/mathlib
 measure_theory.covering.besicovitch:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Covering/Besicovitch.lean
   mathlib4_pr: 4794
   ported: false
@@ -14262,14 +14264,9 @@ measure_theory.covering.differentiation:
     commit: 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
     repo: leanprover-community/mathlib
 measure_theory.covering.liminf_limsup:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Covering/LiminfLimsup.lean
   mathlib4_pr: 4797
-  ported: false
+  ported: true
   source:
     commit: 5f6e827d81dfbeb6151d7016586ceeb0099b9655
     repo: leanprover-community/mathlib
