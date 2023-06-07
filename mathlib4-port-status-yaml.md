@@ -420,11 +420,11 @@ algebra.category.Module.adjunctions:
     repo: leanprover-community/mathlib
 algebra.category.Module.algebra:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  mathlib4_file: Mathlib/Algebra/Category/Module/Algebra.lean
+  mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Algebra.lean
   mathlib4_pr: 4801
   ported: false
   source:
@@ -7027,7 +7027,17 @@ category_theory.monoidal.types.basic:
     commit: 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
     repo: leanprover-community/mathlib
 category_theory.monoidal.types.coyoneda:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Types/Coyoneda.lean
+  mathlib4_pr: 4806
   ported: false
+  source:
+    commit: 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
+    repo: leanprover-community/mathlib
 category_theory.monoidal.types.symmetric:
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Types/Symmetric.lean
   mathlib4_pr: 4662
@@ -12823,6 +12833,8 @@ group_theory.schreier:
     repo: leanprover-community/mathlib
 group_theory.schur_zassenhaus:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/GroupTheory/SchurZassenhaus.lean
@@ -17306,8 +17318,8 @@ ring_theory.polynomial.content:
     repo: leanprover-community/mathlib
 ring_theory.polynomial.cyclotomic.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   - color: E96E5B
