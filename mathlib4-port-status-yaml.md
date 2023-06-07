@@ -11252,10 +11252,10 @@ data.real.pi.bounds:
   ported: false
 data.real.pi.leibniz:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Real/Pi/Leibniz.lean
   mathlib4_pr: 4766
   ported: false
@@ -12222,10 +12222,10 @@ geometry.euclidean.angle.unoriented.conformal:
     repo: leanprover-community/mathlib
 geometry.euclidean.angle.unoriented.right_angle:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Geometry/Euclidean/Angle/Unoriented/RightAngle.lean
   mathlib4_pr: 4767
   ported: false
@@ -14583,7 +14583,12 @@ measure_theory.integral.divergence_theorem:
 measure_theory.integral.exp_decay:
   ported: false
 measure_theory.integral.fund_thm_calculus:
+  mathlib4_file: Mathlib/MeasureTheory/Integral/FundThmCalculus.lean
+  mathlib4_pr: 4773
   ported: false
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 measure_theory.integral.integrable_on:
   mathlib4_file: Mathlib/MeasureTheory/Integral/IntegrableOn.lean
   mathlib4_pr: 4520
@@ -14596,15 +14601,8 @@ measure_theory.integral.integral_eq_improper:
 measure_theory.integral.interval_average:
   ported: false
 measure_theory.integral.interval_integral:
-  labels:
-  - color: cc317c
-    name: help-wanted
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Integral/IntervalIntegral.lean
-  mathlib4_pr: 4710
+  mathlib4_pr: 4773
   ported: false
   source:
     commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
@@ -14634,10 +14632,12 @@ measure_theory.integral.mean_inequalities:
     repo: leanprover-community/mathlib
 measure_theory.integral.peak_function:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Integral/PeakFunction.lean
   mathlib4_pr: 4772
   ported: false
@@ -14775,6 +14775,11 @@ measure_theory.measure.haar.of_basis:
     commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
     repo: leanprover-community/mathlib
 measure_theory.measure.haar.quotient:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Measure/Haar/Quotient.lean
   mathlib4_pr: 4770
   ported: false
@@ -16360,10 +16365,10 @@ probability.independence.zero_one:
     repo: leanprover-community/mathlib
 probability.integration:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Probability/Integration.lean
   mathlib4_pr: 4759
   ported: false
