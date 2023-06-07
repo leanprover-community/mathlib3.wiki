@@ -1083,7 +1083,7 @@ category_theory.monoidal.Bimod: 'No'
 category_theory.monoidal.CommMon_: 'No'
 category_theory.monoidal.End: Yes mathlib4#2759 85075bccb68ab7fa49fb05db816233fb790e4fe9
 category_theory.monoidal.Mod_: 'No'
-category_theory.monoidal.Mon_: 'No'
+category_theory.monoidal.Mon_: Yes mathlib4#4763 a836c6dba9bd1ee2a0cdc9af0006a596f243031c
 category_theory.monoidal.braided: Yes mathlib4#4560 2efd2423f8d25fa57cf7a179f5d8652ab4d0df44
 category_theory.monoidal.category: Yes mathlib4#2318 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.monoidal.center: 'No'
@@ -1111,7 +1111,7 @@ category_theory.monoidal.rigid.basic: Yes mathlib4#4563 3d7987cda72abc473c7cdbbb
 category_theory.monoidal.rigid.functor_category: Yes mathlib4#4647 a6275694804455fe8995bd530e86b67ddab5cff1
 category_theory.monoidal.rigid.of_equivalence: Yes mathlib4#4660 a6275694804455fe8995bd530e86b67ddab5cff1
 category_theory.monoidal.skeleton: 'No'
-category_theory.monoidal.subcategory: 'No'
+category_theory.monoidal.subcategory: Yes mathlib4#4769 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.monoidal.tor: Yes mathlib4#3754 09f981f72d43749f1fa072deade828d9c1e185bb
 category_theory.monoidal.transport: Yes mathlib4#3151 31529827d0f68d1fbd429edc393a928f677f4aba
 category_theory.monoidal.types.basic: Yes mathlib4#4121 95a87616d63b3cb49d3fe678d416fbe9c4217bf4

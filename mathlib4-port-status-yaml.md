@@ -6816,7 +6816,12 @@ category_theory.monoidal.End:
 category_theory.monoidal.Mod_:
   ported: false
 category_theory.monoidal.Mon_:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Mon_.lean
+  mathlib4_pr: 4763
+  ported: true
+  source:
+    commit: a836c6dba9bd1ee2a0cdc9af0006a596f243031c
+    repo: leanprover-community/mathlib
 category_theory.monoidal.braided:
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Braided.lean
   mathlib4_pr: 4560
@@ -6957,7 +6962,12 @@ category_theory.monoidal.rigid.of_equivalence:
 category_theory.monoidal.skeleton:
   ported: false
 category_theory.monoidal.subcategory:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Subcategory.lean
+  mathlib4_pr: 4769
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.monoidal.tor:
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Tor.lean
   mathlib4_pr: 3754
