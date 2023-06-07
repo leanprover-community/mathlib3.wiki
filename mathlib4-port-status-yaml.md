@@ -5505,6 +5505,8 @@ category_theory.bicategory.coherence_tactic:
     name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   - color: 33DBEC
     name: meta
   mathlib4_file: Mathlib/Tactic/CategoryTheory/BicategoryCoherence.lean
@@ -14781,7 +14783,12 @@ measure_theory.measure.haar.of_basis:
     commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
     repo: leanprover-community/mathlib
 measure_theory.measure.haar.quotient:
+  mathlib4_file: Mathlib/MeasureTheory/Measure/Haar/Quotient.lean
+  mathlib4_pr: 4770
   ported: false
+  source:
+    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    repo: leanprover-community/mathlib
 measure_theory.measure.hausdorff:
   comment:
     message: 'Please wait for mathlib3#18981
@@ -17527,8 +17534,6 @@ ring_theory.witt_vector.basic:
     name: please-adopt
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   - color: 33DBEC
     name: meta
   mathlib4_file: Mathlib/RingTheory/WittVector/Basic.lean
