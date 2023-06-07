@@ -3771,7 +3771,21 @@ analysis.calculus.mean_value:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
 analysis.calculus.monotone:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/Calculus/Monotone.lean
+  mathlib4_pr: 4792
   ported: false
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 analysis.calculus.parametric_integral:
   mathlib4_file: Mathlib/Analysis/Calculus/ParametricIntegral.lean
   mathlib4_pr: 4743
@@ -14240,8 +14254,10 @@ measure_theory.covering.density_theorem:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Covering/DensityTheorem.lean
-  mathlib4_pr: 4790
+  mathlib4_pr: 4792
   ported: false
   source:
     commit: 5f6e827d81dfbeb6151d7016586ceeb0099b9655
@@ -14263,8 +14279,10 @@ measure_theory.covering.one_dim:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Covering/OneDim.lean
-  mathlib4_pr: 4790
+  mathlib4_pr: 4792
   ported: false
   source:
     commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
