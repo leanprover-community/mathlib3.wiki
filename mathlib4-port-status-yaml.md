@@ -3778,8 +3778,6 @@ analysis.calculus.monotone:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/Calculus/Monotone.lean
   mathlib4_pr: 4792
   ported: false
@@ -14254,8 +14252,6 @@ measure_theory.covering.density_theorem:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Covering/DensityTheorem.lean
   mathlib4_pr: 4792
   ported: false
@@ -14279,8 +14275,6 @@ measure_theory.covering.one_dim:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Covering/OneDim.lean
   mathlib4_pr: 4792
   ported: false
