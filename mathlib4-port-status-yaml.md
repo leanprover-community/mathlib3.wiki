@@ -2206,6 +2206,8 @@ algebra.order.interval:
     name: mathlib-port
   - color: 33DBEC
     name: meta
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/Order/Interval.lean
   mathlib4_pr: 4464
   ported: false
