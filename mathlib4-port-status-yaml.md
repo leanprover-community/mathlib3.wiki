@@ -17453,7 +17453,19 @@ ring_theory.roots_of_unity.basic:
     commit: 7fdeecc0d03cd40f7a165e6cf00a4d2286db599f
     repo: leanprover-community/mathlib
 ring_theory.roots_of_unity.complex:
+  labels:
+  - color: bfd4f2
+    name: delegated
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/RingTheory/RootsOfUnity/Complex.lean
+  mathlib4_pr: 4798
   ported: false
+  source:
+    commit: 7fdeecc0d03cd40f7a165e6cf00a4d2286db599f
+    repo: leanprover-community/mathlib
 ring_theory.roots_of_unity.minpoly:
   ported: false
 ring_theory.simple_module:
