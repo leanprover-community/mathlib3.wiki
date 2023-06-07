@@ -12833,10 +12833,10 @@ group_theory.schreier:
     repo: leanprover-community/mathlib
 group_theory.schur_zassenhaus:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/GroupTheory/SchurZassenhaus.lean
   mathlib4_pr: 4752
   ported: false
@@ -17322,8 +17322,6 @@ ring_theory.polynomial.cyclotomic.basic:
     name: delegated
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/Polynomial/Cyclotomic/Basic.lean
   mathlib4_pr: 4805
   ported: false
@@ -17643,8 +17641,6 @@ ring_theory.witt_vector.basic:
     name: mathlib-port
   - color: 33DBEC
     name: meta
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/WittVector/Basic.lean
   mathlib4_pr: 4688
   ported: false
