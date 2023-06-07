@@ -11233,14 +11233,10 @@ data.real.pi.bounds:
   ported: false
 data.real.pi.leibniz:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Data/Real/Pi/Leibniz.lean
   mathlib4_pr: 4766
   ported: false
@@ -12206,7 +12202,19 @@ geometry.euclidean.angle.unoriented.conformal:
     commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
     repo: leanprover-community/mathlib
 geometry.euclidean.angle.unoriented.right_angle:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Geometry/Euclidean/Angle/Unoriented/RightAngle.lean
+  mathlib4_pr: 4767
   ported: false
+  source:
+    commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
+    repo: leanprover-community/mathlib
 geometry.euclidean.basic:
   mathlib4_file: Mathlib/Geometry/Euclidean/Basic.lean
   mathlib4_pr: 4406
