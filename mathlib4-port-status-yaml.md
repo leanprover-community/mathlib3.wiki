@@ -14239,8 +14239,6 @@ measure_theory.covering.besicovitch:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Covering/Besicovitch.lean
   mathlib4_pr: 4794
   ported: false
@@ -14410,8 +14408,8 @@ measure_theory.function.l1_space:
     repo: leanprover-community/mathlib
 measure_theory.function.l2_space:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   - color: E96E5B
