@@ -2292,7 +2292,7 @@ measure_theory.integral.layercake: 'No'
 measure_theory.integral.lebesgue: Yes mathlib4#4058 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.integral.lebesgue_normed_space: Yes mathlib4#4189 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.integral.mean_inequalities: Yes mathlib4#4337 13bf7613c96a9fd66a81b9020a82cad9a6ea1fcf
-measure_theory.integral.peak_function: 'No'
+measure_theory.integral.peak_function: No mathlib4#4772 13b0d72fd8533ba459ac66e9a885e35ffabb32b2
 measure_theory.integral.periodic: 'No'
 measure_theory.integral.riesz_markov_kakutani: Yes mathlib4#4195 b2ff9a3d7a15fd5b0f060b135421d6a89a999c2f
 measure_theory.integral.set_integral: Yes mathlib4#4690 24e0c85412ff6adbeca08022c25ba4876eedf37a

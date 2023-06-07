@@ -13883,10 +13883,10 @@ linear_algebra.symplectic_group:
     repo: leanprover-community/mathlib
 linear_algebra.tensor_algebra.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/TensorAlgebra/Basic.lean
   mathlib4_pr: 3600
   ported: false
@@ -14619,8 +14619,6 @@ measure_theory.integral.interval_integral:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Integral/IntervalIntegral.lean
   mathlib4_pr: 4710
   ported: false
@@ -14651,7 +14649,17 @@ measure_theory.integral.mean_inequalities:
     commit: 13bf7613c96a9fd66a81b9020a82cad9a6ea1fcf
     repo: leanprover-community/mathlib
 measure_theory.integral.peak_function:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/MeasureTheory/Integral/PeakFunction.lean
+  mathlib4_pr: 4772
   ported: false
+  source:
+    commit: 13b0d72fd8533ba459ac66e9a885e35ffabb32b2
+    repo: leanprover-community/mathlib
 measure_theory.integral.periodic:
   ported: false
 measure_theory.integral.riesz_markov_kakutani:
