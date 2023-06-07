@@ -3767,8 +3767,6 @@ analysis.calculus.mean_value:
     repo: leanprover-community/mathlib
 analysis.calculus.monotone:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -14261,16 +14259,9 @@ measure_theory.covering.differentiation:
 measure_theory.covering.liminf_limsup:
   ported: false
 measure_theory.covering.one_dim:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Covering/OneDim.lean
-  mathlib4_pr: 4792
-  ported: false
+  mathlib4_pr: 4790
+  ported: true
   source:
     commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
     repo: leanprover-community/mathlib
