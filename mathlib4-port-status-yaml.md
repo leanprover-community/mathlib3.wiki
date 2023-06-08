@@ -1938,13 +1938,6 @@ algebra.monoid_algebra.division:
 algebra.monoid_algebra.grading:
   mathlib4_file: Mathlib/Algebra/MonoidAlgebra/Grading.lean
   mathlib4_pr: 4450
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4840
   ported: true
   source:
     commit: feb99064803fd3108e37c18b0f77d0a8344677a3
@@ -2813,16 +2806,9 @@ algebra.squarefree:
 algebra.star.basic:
   mathlib4_file: Mathlib/Algebra/Star/Basic.lean
   mathlib4_pr: 1331
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4840
   ported: true
   source:
-    commit: dc7ac07acd84584426773e69e51035bea9a770e7
+    commit: 31c24aa72e7b3e5ed97a8412470e904f82b81004
     repo: leanprover-community/mathlib
 algebra.star.big_operators:
   mathlib4_file: Mathlib/Algebra/Star/BigOperators.lean
@@ -2834,16 +2820,9 @@ algebra.star.big_operators:
 algebra.star.chsh:
   mathlib4_file: Mathlib/Algebra/Star/CHSH.lean
   mathlib4_pr: 3135
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4840
   ported: true
   source:
-    commit: 468b141b14016d54b479eb7a0fff1e360b7e3cf6
+    commit: 31c24aa72e7b3e5ed97a8412470e904f82b81004
     repo: leanprover-community/mathlib
 algebra.star.free:
   mathlib4_file: Mathlib/Algebra/Star/Free.lean
@@ -2860,14 +2839,9 @@ algebra.star.module:
     commit: aa6669832974f87406a3d9d70fc5707a60546207
     repo: leanprover-community/mathlib
 algebra.star.order:
-  labels:
-  - color: 06e039
-    name: ready-to-merge
-  - color: D4C5F9
-    name: mathlib3-pair
   mathlib4_file: Mathlib/Algebra/Star/Order.lean
   mathlib4_pr: 4840
-  ported: false
+  ported: true
   source:
     commit: 31c24aa72e7b3e5ed97a8412470e904f82b81004
     repo: leanprover-community/mathlib
@@ -5125,8 +5099,6 @@ analysis.special_functions.polar_coord:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/PolarCoord.lean
   mathlib4_pr: 4848
   ported: false
@@ -8530,16 +8502,9 @@ data.char:
 data.complex.basic:
   mathlib4_file: Mathlib/Data/Complex/Basic.lean
   mathlib4_pr: 2718
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4840
   ported: true
   source:
-    commit: caa58cbf5bfb7f81ccbaca4e8b8ac4bc2b39cc1c
+    commit: 31c24aa72e7b3e5ed97a8412470e904f82b81004
     repo: leanprover-community/mathlib
 data.complex.cardinality:
   mathlib4_file: Mathlib/Data/Complex/Cardinality.lean
@@ -11417,16 +11382,9 @@ data.real.sign:
 data.real.sqrt:
   mathlib4_file: Mathlib/Data/Real/Sqrt.lean
   mathlib4_pr: 2674
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4840
   ported: true
   source:
-    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    commit: 31c24aa72e7b3e5ed97a8412470e904f82b81004
     repo: leanprover-community/mathlib
 data.rel:
   mathlib4_file: Mathlib/Data/Rel.lean
@@ -13707,16 +13665,9 @@ linear_algebra.matrix.diagonal:
 linear_algebra.matrix.dot_product:
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/DotProduct.lean
   mathlib4_pr: 3311
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4840
   ported: true
   source:
-    commit: 5ac1dab1670014b4c07a82c86a67f3d064a1b3e1
+    commit: 31c24aa72e7b3e5ed97a8412470e904f82b81004
     repo: leanprover-community/mathlib
 linear_algebra.matrix.dual:
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Dual.lean

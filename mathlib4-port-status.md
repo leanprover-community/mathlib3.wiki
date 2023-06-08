@@ -445,12 +445,12 @@ algebra.ring.units: Yes mathlib4#746 2ed7e4aec72395b6a7c3ac4ac7873a7a43ead17c
 algebra.ring_quot: Yes mathlib4#3383 e5820f6c8fcf1b75bcd7738ae4da1c5896191f72
 algebra.smul_with_zero: Yes mathlib4#1183 966e0cf0685c9cedf8a3283ac69eef4d5f2eaca2
 algebra.squarefree: Yes mathlib4#3018 00d163e35035c3577c1c79fa53b68de17781ffc1
-algebra.star.basic: Yes mathlib4#1331 dc7ac07acd84584426773e69e51035bea9a770e7
+algebra.star.basic: Yes mathlib4#1331 31c24aa72e7b3e5ed97a8412470e904f82b81004
 algebra.star.big_operators: Yes mathlib4#1648 008205aa645b3f194c1da47025c5f110c8406eab
-algebra.star.chsh: Yes mathlib4#3135 468b141b14016d54b479eb7a0fff1e360b7e3cf6
+algebra.star.chsh: Yes mathlib4#3135 31c24aa72e7b3e5ed97a8412470e904f82b81004
 algebra.star.free: Yes mathlib4#3007 07c3cf2d851866ff7198219ed3fedf42e901f25c
 algebra.star.module: Yes mathlib4#2441 aa6669832974f87406a3d9d70fc5707a60546207
-algebra.star.order: No mathlib4#4840 31c24aa72e7b3e5ed97a8412470e904f82b81004
+algebra.star.order: Yes mathlib4#4840 31c24aa72e7b3e5ed97a8412470e904f82b81004
 algebra.star.pi: Yes mathlib4#1432 9abfa6f0727d5adc99067e325e15d1a9de17fd8e
 algebra.star.pointwise: Yes mathlib4#1749 30413fc89f202a090a54d78e540963ed3de0056e
 algebra.star.prod: Yes mathlib4#1434 9abfa6f0727d5adc99067e325e15d1a9de17fd8e
@@ -1327,7 +1327,7 @@ data.buffer.parser.basic: 'No'
 data.buffer.parser.numeral: 'No'
 data.bundle: Yes mathlib4#1288 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
 data.char: Yes _ c4658a649d216f57e99621708b09dcb3dcccbd23
-data.complex.basic: Yes mathlib4#2718 caa58cbf5bfb7f81ccbaca4e8b8ac4bc2b39cc1c
+data.complex.basic: Yes mathlib4#2718 31c24aa72e7b3e5ed97a8412470e904f82b81004
 data.complex.cardinality: Yes mathlib4#3506 1c4e18434eeb5546b212e830b2b39de6a83c473c
 data.complex.determinant: Yes mathlib4#3765 65ec59902eb17e4ab7da8d7e3d0bd9774d1b8b99
 data.complex.exponential: Yes mathlib4#2785 a8b2226cfb0a79f5986492053fc49b1a0c6aeffb
@@ -1749,7 +1749,7 @@ data.real.pi.leibniz: Yes mathlib4#4766 f2ce6086713c78a7f880485f7917ea547a215982
 data.real.pi.wallis: 'No'
 data.real.pointwise: Yes mathlib4#2196 dde670c9a3f503647fd5bfdf1037bad526d3397a
 data.real.sign: Yes mathlib4#1618 9003f28797c0664a49e4179487267c494477d853
-data.real.sqrt: Yes mathlib4#2674 f2ce6086713c78a7f880485f7917ea547a215982
+data.real.sqrt: Yes mathlib4#2674 31c24aa72e7b3e5ed97a8412470e904f82b81004
 data.rel: Yes mathlib4#1134 706d88f2b8fdfeb0b22796433d7a6c1a010af9f2
 data.semiquot: Yes mathlib4#1275 09597669f02422ed388036273d8848119699c22f
 data.seq.computation: Yes mathlib4#1216 1f0096e6caa61e9c849ec2adbd227e960e9dff58
@@ -2120,7 +2120,7 @@ linear_algebra.matrix.charpoly.minpoly: Yes mathlib4#4266 7ae139f966795f684fc689
 linear_algebra.matrix.circulant: Yes mathlib4#3465 3e068ece210655b7b9a9477c3aff38a492400aa1
 linear_algebra.matrix.determinant: Yes mathlib4#3540 c3019c79074b0619edb4b27553a91b2e82242395
 linear_algebra.matrix.diagonal: Yes mathlib4#3695 b1c23399f01266afe392a0d8f71f599a0dad4f7b
-linear_algebra.matrix.dot_product: Yes mathlib4#3311 5ac1dab1670014b4c07a82c86a67f3d064a1b3e1
+linear_algebra.matrix.dot_product: Yes mathlib4#3311 31c24aa72e7b3e5ed97a8412470e904f82b81004
 linear_algebra.matrix.dual: Yes mathlib4#4188 738c19f572805cff525a93aa4ffbdf232df05aa8
 linear_algebra.matrix.finite_dimensional: Yes mathlib4#3698 b1c23399f01266afe392a0d8f71f599a0dad4f7b
 linear_algebra.matrix.general_linear_group: Yes mathlib4#4265 2705404e701abc6b3127da906f40bae062a169c9
