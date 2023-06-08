@@ -18733,6 +18733,8 @@ topology.continuous_function.compact:
     repo: leanprover-community/mathlib
 topology.continuous_function.ideals:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/ContinuousFunction/Ideals.lean
