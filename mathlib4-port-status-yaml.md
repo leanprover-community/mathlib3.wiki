@@ -13972,8 +13972,8 @@ linear_algebra.span:
   mathlib4_pr: 2248
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4816
@@ -16826,8 +16826,6 @@ ring_theory.dedekind_domain.pid:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/DedekindDomain/PID.lean
   mathlib4_pr: 4855
   ported: false
@@ -17477,8 +17475,8 @@ ring_theory.polynomial.quotient:
   mathlib4_pr: 3932
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4817
