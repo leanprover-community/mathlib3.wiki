@@ -11246,14 +11246,9 @@ data.rat.sqrt:
     commit: 46a64b5b4268c594af770c44d9e502afc6a515cb
     repo: leanprover-community/mathlib
 data.rat.star:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Rat/Star.lean
   mathlib4_pr: 4868
-  ported: false
+  ported: true
   source:
     commit: 31c24aa72e7b3e5ed97a8412470e904f82b81004
     repo: leanprover-community/mathlib
@@ -14069,8 +14064,8 @@ linear_algebra.tensor_algebra.grading:
     repo: leanprover-community/mathlib
 linear_algebra.tensor_algebra.to_tensor_power:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/TensorAlgebra/ToTensorPower.lean

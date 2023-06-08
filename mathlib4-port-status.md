@@ -1722,7 +1722,7 @@ data.rat.meta_defs: 'No'
 data.rat.nnrat: Yes mathlib4#2392 b3f4f007a962e3787aa0f3b5c7942a1317f7d88e
 data.rat.order: Yes mathlib4#733 a59dad53320b73ef180174aae867addd707ef00e
 data.rat.sqrt: Yes mathlib4#1252 46a64b5b4268c594af770c44d9e502afc6a515cb
-data.rat.star: No mathlib4#4868 31c24aa72e7b3e5ed97a8412470e904f82b81004
+data.rat.star: Yes mathlib4#4868 31c24aa72e7b3e5ed97a8412470e904f82b81004
 data.rbmap.basic: No essentially already ported to Std4
 data.rbmap.default: No do not port default files
 data.rbtree.basic: No essentially already ported to Std4
