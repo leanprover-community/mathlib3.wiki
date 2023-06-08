@@ -2251,7 +2251,7 @@ measure_theory.function.convergence_in_measure: Yes mathlib4#4484 0b9eaaa7686280
 measure_theory.function.egorov: Yes mathlib4#4333 f2ce6086713c78a7f880485f7917ea547a215982
 measure_theory.function.ess_sup: Yes mathlib4#4098 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.function.floor: Yes mathlib4#4166 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
-measure_theory.function.jacobian: No mathlib4#4839 b84aee748341da06a6d78491367e2c0e9f15e8a5
+measure_theory.function.jacobian: Yes mathlib4#4839 b84aee748341da06a6d78491367e2c0e9f15e8a5
 measure_theory.function.l1_space: 'Yes mathlib4#4383 13b0d72fd8533ba459ac66e9a885e35ffabb32b2
   Please wait for mathlib3#19073
 
@@ -2764,7 +2764,7 @@ ring_theory.ring_hom.finite: 'No'
 ring_theory.ring_hom.finite_type: 'No'
 ring_theory.ring_hom.integral: 'No'
 ring_theory.ring_hom.surjective: 'No'
-ring_theory.ring_hom_properties: No mathlib4#4404 a7c017d750512a352b623b1824d75da5998457d0
+ring_theory.ring_hom_properties: 'No'
 ring_theory.ring_invo: Yes mathlib4#1276 ec2dfcae3677bcdc0d8e906831b1d251dfcbc0f1
 ring_theory.roots_of_unity.basic: Yes mathlib4#4677 7fdeecc0d03cd40f7a165e6cf00a4d2286db599f
 ring_theory.roots_of_unity.complex: Yes mathlib4#4798 7fdeecc0d03cd40f7a165e6cf00a4d2286db599f

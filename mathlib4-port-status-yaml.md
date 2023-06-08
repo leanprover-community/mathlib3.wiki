@@ -14488,14 +14488,9 @@ measure_theory.function.floor:
     commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
     repo: leanprover-community/mathlib
 measure_theory.function.jacobian:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Function/Jacobian.lean
   mathlib4_pr: 4839
-  ported: false
+  ported: true
   source:
     commit: b84aee748341da06a6d78491367e2c0e9f15e8a5
     repo: leanprover-community/mathlib
@@ -17554,17 +17549,7 @@ ring_theory.ring_hom.integral:
 ring_theory.ring_hom.surjective:
   ported: false
 ring_theory.ring_hom_properties:
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/RingTheory/RingHomProperties.lean
-  mathlib4_pr: 4404
   ported: false
-  source:
-    commit: a7c017d750512a352b623b1824d75da5998457d0
-    repo: leanprover-community/mathlib
 ring_theory.ring_invo:
   mathlib4_file: Mathlib/RingTheory/RingInvo.lean
   mathlib4_pr: 1276
