@@ -5078,8 +5078,8 @@ analysis.special_functions.log.monotone:
     repo: leanprover-community/mathlib
 analysis.special_functions.non_integrable:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/NonIntegrable.lean
@@ -18035,8 +18035,8 @@ topology.algebra.constructions:
     repo: leanprover-community/mathlib
 topology.algebra.continuous_affine_map:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/Algebra/ContinuousAffineMap.lean
