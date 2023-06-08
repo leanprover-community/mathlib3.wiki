@@ -12113,8 +12113,8 @@ field_theory.abel_ruffini:
   ported: false
 field_theory.adjoin:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/FieldTheory/Adjoin.lean
@@ -17753,10 +17753,8 @@ ring_theory.witt_vector.init_tail:
   ported: false
 ring_theory.witt_vector.is_poly:
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/WittVector/IsPoly.lean
