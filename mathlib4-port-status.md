@@ -2082,7 +2082,7 @@ linear_algebra.direct_sum.tensor_product: Yes mathlib4#2977 9b9d125b7be0930f564a
 linear_algebra.dual: Yes mathlib4#3659 b1c017582e9f18d8494e5c18602a8cb4a6f843ac
 linear_algebra.eigenspace.basic: Yes mathlib4#4842 6b0169218d01f2837d79ea2784882009a0da1aa1
 linear_algebra.eigenspace.is_alg_closed: 'No'
-linear_algebra.eigenspace.minpoly: 'No'
+linear_algebra.eigenspace.minpoly: No mathlib4#4861 6b0169218d01f2837d79ea2784882009a0da1aa1
 linear_algebra.exterior_algebra.basic: 'No'
 linear_algebra.exterior_algebra.grading: 'No'
 linear_algebra.exterior_algebra.of_alternating: 'No'

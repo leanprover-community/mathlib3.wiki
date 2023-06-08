@@ -615,6 +615,8 @@ algebra.category.Ring.limits:
     repo: leanprover-community/mathlib
 algebra.category.Semigroup.basic:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: e899cd
     name: WIP
   - color: 006B75
@@ -2031,10 +2033,12 @@ algebra.order.chebyshev:
     repo: leanprover-community/mathlib
 algebra.order.complete_field:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/Order/CompleteField.lean
   mathlib4_pr: 4859
   ported: false
@@ -13413,7 +13417,17 @@ linear_algebra.eigenspace.basic:
 linear_algebra.eigenspace.is_alg_closed:
   ported: false
 linear_algebra.eigenspace.minpoly:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/Eigenspace/Minpoly.lean
+  mathlib4_pr: 4861
   ported: false
+  source:
+    commit: 6b0169218d01f2837d79ea2784882009a0da1aa1
+    repo: leanprover-community/mathlib
 linear_algebra.exterior_algebra.basic:
   ported: false
 linear_algebra.exterior_algebra.grading:
