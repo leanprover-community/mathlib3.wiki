@@ -450,7 +450,7 @@ algebra.star.big_operators: Yes mathlib4#1648 008205aa645b3f194c1da47025c5f110c8
 algebra.star.chsh: Yes mathlib4#3135 468b141b14016d54b479eb7a0fff1e360b7e3cf6
 algebra.star.free: Yes mathlib4#3007 07c3cf2d851866ff7198219ed3fedf42e901f25c
 algebra.star.module: Yes mathlib4#2441 aa6669832974f87406a3d9d70fc5707a60546207
-algebra.star.order: 'No'
+algebra.star.order: No mathlib4#4840 31c24aa72e7b3e5ed97a8412470e904f82b81004
 algebra.star.pi: Yes mathlib4#1432 9abfa6f0727d5adc99067e325e15d1a9de17fd8e
 algebra.star.pointwise: Yes mathlib4#1749 30413fc89f202a090a54d78e540963ed3de0056e
 algebra.star.prod: Yes mathlib4#1434 9abfa6f0727d5adc99067e325e15d1a9de17fd8e
@@ -2286,7 +2286,7 @@ measure_theory.integral.average: Yes mathlib4#4709 f2ce6086713c78a7f880485f7917e
 measure_theory.integral.bochner: Yes mathlib4#4590 8f9fea08977f7e450770933ee6abb20733b47c92
 measure_theory.integral.circle_integral: 'No'
 measure_theory.integral.circle_transform: 'No'
-measure_theory.integral.divergence_theorem: No mathlib4#4814 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+measure_theory.integral.divergence_theorem: Yes mathlib4#4814 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 measure_theory.integral.exp_decay: 'No'
 measure_theory.integral.fund_thm_calculus: Yes mathlib4#4773 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 measure_theory.integral.integrable_on: Yes mathlib4#4520 8b8ba04e2f326f3f7cf24ad129beda58531ada61

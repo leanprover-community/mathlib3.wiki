@@ -2796,6 +2796,13 @@ algebra.squarefree:
 algebra.star.basic:
   mathlib4_file: Mathlib/Algebra/Star/Basic.lean
   mathlib4_pr: 1331
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4840
   ported: true
   source:
     commit: dc7ac07acd84584426773e69e51035bea9a770e7
@@ -2810,6 +2817,13 @@ algebra.star.big_operators:
 algebra.star.chsh:
   mathlib4_file: Mathlib/Algebra/Star/CHSH.lean
   mathlib4_pr: 3135
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4840
   ported: true
   source:
     commit: 468b141b14016d54b479eb7a0fff1e360b7e3cf6
@@ -2829,7 +2843,17 @@ algebra.star.module:
     commit: aa6669832974f87406a3d9d70fc5707a60546207
     repo: leanprover-community/mathlib
 algebra.star.order:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: D4C5F9
+    name: mathlib3-pair
+  mathlib4_file: Mathlib/Algebra/Star/Order.lean
+  mathlib4_pr: 4840
   ported: false
+  source:
+    commit: 31c24aa72e7b3e5ed97a8412470e904f82b81004
+    repo: leanprover-community/mathlib
 algebra.star.pi:
   mathlib4_file: Mathlib/Algebra/Star/Pi.lean
   mathlib4_pr: 1432
@@ -8467,6 +8491,13 @@ data.char:
 data.complex.basic:
   mathlib4_file: Mathlib/Data/Complex/Basic.lean
   mathlib4_pr: 2718
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4840
   ported: true
   source:
     commit: caa58cbf5bfb7f81ccbaca4e8b8ac4bc2b39cc1c
@@ -11347,6 +11378,13 @@ data.real.sign:
 data.real.sqrt:
   mathlib4_file: Mathlib/Data/Real/Sqrt.lean
   mathlib4_pr: 2674
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4840
   ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
@@ -13620,6 +13658,13 @@ linear_algebra.matrix.diagonal:
 linear_algebra.matrix.dot_product:
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/DotProduct.lean
   mathlib4_pr: 3311
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4840
   ported: true
   source:
     commit: 5ac1dab1670014b4c07a82c86a67f3d064a1b3e1
@@ -14701,14 +14746,9 @@ measure_theory.integral.circle_integral:
 measure_theory.integral.circle_transform:
   ported: false
 measure_theory.integral.divergence_theorem:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Integral/DivergenceTheorem.lean
   mathlib4_pr: 4814
-  ported: false
+  ported: true
   source:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
