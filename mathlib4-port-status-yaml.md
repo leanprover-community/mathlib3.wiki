@@ -1640,7 +1640,17 @@ algebra.lie.direct_sum:
 algebra.lie.engel:
   ported: false
 algebra.lie.free:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Lie/Free.lean
+  mathlib4_pr: 4863
   ported: false
+  source:
+    commit: 841ac1a3d9162bf51c6327812ecb6e5e71883ac4
+    repo: leanprover-community/mathlib
 algebra.lie.ideal_operations:
   mathlib4_file: Mathlib/Algebra/Lie/IdealOperations.lean
   mathlib4_pr: 4618
@@ -7016,19 +7026,7 @@ category_theory.monoidal.of_chosen_finite_products.symmetric:
     commit: 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
     repo: leanprover-community/mathlib
 category_theory.monoidal.of_has_finite_products:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/CategoryTheory/Monoidal/OfHasFiniteProducts.lean
-  mathlib4_pr: 4826
   ported: false
-  source:
-    commit: f153a85a8dc0a96ce9133fed69e34df72f7f191f
-    repo: leanprover-community/mathlib
 category_theory.monoidal.opposite:
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Opposite.lean
   mathlib4_pr: 4850

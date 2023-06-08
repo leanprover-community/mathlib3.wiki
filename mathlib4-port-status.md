@@ -279,7 +279,7 @@ algebra.lie.character: Yes mathlib4#4683 132328c4dd48da87adca5d408ca54f315282b71
 algebra.lie.classical: Yes mathlib4#4788 3e068ece210655b7b9a9477c3aff38a492400aa1
 algebra.lie.direct_sum: Yes mathlib4#4684 c0cc689babd41c0e9d5f02429211ffbe2403472a
 algebra.lie.engel: 'No'
-algebra.lie.free: 'No'
+algebra.lie.free: No mathlib4#4863 841ac1a3d9162bf51c6327812ecb6e5e71883ac4
 algebra.lie.ideal_operations: Yes mathlib4#4618 8983bec7cdf6cb2dd1f21315c8a34ab00d7b2f6d
 algebra.lie.matrix: Yes mathlib4#4621 55e2dfde0cff928ce5c70926a3f2c7dee3e2dd99
 algebra.lie.nilpotent: 'No'
@@ -1105,7 +1105,7 @@ category_theory.monoidal.linear: Yes mathlib4#3112 986c4d5761f938b2e1c43c01f001b
 category_theory.monoidal.natural_transformation: Yes mathlib4#2466 d047eb4671130d5998b185e49a0443a0d2e9b191
 category_theory.monoidal.of_chosen_finite_products.basic: Yes mathlib4#4115 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
 category_theory.monoidal.of_chosen_finite_products.symmetric: Yes mathlib4#4658 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
-category_theory.monoidal.of_has_finite_products: No mathlib4#4826 f153a85a8dc0a96ce9133fed69e34df72f7f191f
+category_theory.monoidal.of_has_finite_products: 'No'
 category_theory.monoidal.opposite: Yes mathlib4#4850 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
 category_theory.monoidal.preadditive: Yes mathlib4#3033 986c4d5761f938b2e1c43c01f001b6d9d88c2055
 category_theory.monoidal.rigid.basic: Yes mathlib4#4563 3d7987cda72abc473c7cdbbb075170e9ac620042
