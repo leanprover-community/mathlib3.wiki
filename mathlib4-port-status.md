@@ -2290,7 +2290,7 @@ measure_theory.integral.divergence_theorem: Yes mathlib4#4814 3bce8d800a6f2b8f63
 measure_theory.integral.exp_decay: 'No'
 measure_theory.integral.fund_thm_calculus: Yes mathlib4#4773 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 measure_theory.integral.integrable_on: Yes mathlib4#4520 8b8ba04e2f326f3f7cf24ad129beda58531ada61
-measure_theory.integral.integral_eq_improper: 'No'
+measure_theory.integral.integral_eq_improper: No mathlib4#4864 b84aee748341da06a6d78491367e2c0e9f15e8a5
 measure_theory.integral.interval_average: Yes mathlib4#4783 9003f28797c0664a49e4179487267c494477d853
 measure_theory.integral.interval_integral: Yes mathlib4#4710 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.integral.layercake: 'No'
