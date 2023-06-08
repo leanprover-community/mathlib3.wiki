@@ -2794,7 +2794,7 @@ ring_theory.witt_vector.frobenius: 'No'
 ring_theory.witt_vector.frobenius_fraction_field: 'No'
 ring_theory.witt_vector.identities: 'No'
 ring_theory.witt_vector.init_tail: 'No'
-ring_theory.witt_vector.is_poly: No mathlib4#4851 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
+ring_theory.witt_vector.is_poly: Yes mathlib4#4851 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
 ring_theory.witt_vector.isocrystal: 'No'
 ring_theory.witt_vector.mul_coeff: 'No'
 ring_theory.witt_vector.mul_p: 'No'

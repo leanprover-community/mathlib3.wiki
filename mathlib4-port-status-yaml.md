@@ -2038,10 +2038,10 @@ algebra.order.chebyshev:
     repo: leanprover-community/mathlib
 algebra.order.complete_field:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Order/CompleteField.lean
   mathlib4_pr: 4859
   ported: false
@@ -15034,10 +15034,10 @@ measure_theory.measure.lebesgue.eq_haar:
     repo: leanprover-community/mathlib
 measure_theory.measure.lebesgue.integral:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Measure/Lebesgue/Integral.lean
   mathlib4_pr: 4734
   ported: false
@@ -17812,14 +17812,9 @@ ring_theory.witt_vector.identities:
 ring_theory.witt_vector.init_tail:
   ported: false
 ring_theory.witt_vector.is_poly:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/WittVector/IsPoly.lean
   mathlib4_pr: 4851
-  ported: false
+  ported: true
   source:
     commit: 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
     repo: leanprover-community/mathlib
