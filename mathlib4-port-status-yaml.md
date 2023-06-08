@@ -5078,8 +5078,8 @@ analysis.special_functions.log.monotone:
     repo: leanprover-community/mathlib
 analysis.special_functions.non_integrable:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/NonIntegrable.lean
@@ -14348,8 +14348,8 @@ measure_theory.covering.besicovitch_vector_space:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Covering/BesicovitchVectorSpace.lean
@@ -14508,8 +14508,8 @@ measure_theory.function.jacobian:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Function/Jacobian.lean
