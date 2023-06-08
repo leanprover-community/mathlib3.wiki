@@ -5075,14 +5075,9 @@ analysis.special_functions.gaussian:
 analysis.special_functions.improper_integrals:
   ported: false
 analysis.special_functions.integrals:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Integrals.lean
   mathlib4_pr: 4860
-  ported: false
+  ported: true
   source:
     commit: 011cafb4a5bc695875d186e245d6b3df03bf6c40
     repo: leanprover-community/mathlib
