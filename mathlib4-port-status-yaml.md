@@ -13985,7 +13985,7 @@ linear_algebra.span:
   mathlib4_pr: 2248
   ported: true
   source:
-    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    commit: 10878f6bf1dab863445907ab23fbfcefcb5845d0
     repo: leanprover-community/mathlib
 linear_algebra.std_basis:
   mathlib4_file: Mathlib/LinearAlgebra/StdBasis.lean

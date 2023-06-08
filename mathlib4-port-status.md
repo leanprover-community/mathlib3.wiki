@@ -2169,7 +2169,7 @@ linear_algebra.quotient_pi: Yes mathlib4#2378 398f60f60b43ef42154bd2bdadf5133daf
 linear_algebra.ray: Yes mathlib4#2468 0f6670b8af2dff699de1c0b4b49039b31bc13c46
 linear_algebra.sesquilinear_form: Yes mathlib4#2607 87c54600fe3cdc7d32ff5b50873ac724d86aef8d
 linear_algebra.smodeq: Yes mathlib4#2788 146d3d1fa59c091fedaad8a4afa09d6802886d24
-linear_algebra.span: Yes mathlib4#2248 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+linear_algebra.span: Yes mathlib4#2248 10878f6bf1dab863445907ab23fbfcefcb5845d0
 linear_algebra.std_basis: Yes mathlib4#3264 13bce9a6b6c44f6b4c91ac1c1d2a816e2533d395
 linear_algebra.symplectic_group: Yes mathlib4#3696 70fd9563a21e7b963887c9360bd29b2393e6225a
 linear_algebra.tensor_algebra.basic: Yes mathlib4#3600 b8d2eaa69d69ce8f03179a5cda774fc0cde984e4
