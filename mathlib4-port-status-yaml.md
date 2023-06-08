@@ -4351,8 +4351,6 @@ analysis.inner_product_space.projection:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 4699
   ported: true
   source:
@@ -5065,7 +5063,12 @@ analysis.special_functions.gaussian:
 analysis.special_functions.improper_integrals:
   ported: false
 analysis.special_functions.integrals:
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Integrals.lean
+  mathlib4_pr: 4860
   ported: false
+  source:
+    commit: 011cafb4a5bc695875d186e245d6b3df03bf6c40
+    repo: leanprover-community/mathlib
 analysis.special_functions.japanese_bracket:
   ported: false
 analysis.special_functions.log.base:
@@ -14740,8 +14743,8 @@ measure_theory.integral.bochner:
     repo: leanprover-community/mathlib
 measure_theory.integral.circle_integral:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Integral/CircleIntegral.lean

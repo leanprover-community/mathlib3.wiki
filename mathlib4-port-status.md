@@ -810,7 +810,7 @@ analysis.special_functions.gamma.beta: 'No'
 analysis.special_functions.gamma.bohr_mollerup: 'No'
 analysis.special_functions.gaussian: 'No'
 analysis.special_functions.improper_integrals: 'No'
-analysis.special_functions.integrals: 'No'
+analysis.special_functions.integrals: No mathlib4#4860 011cafb4a5bc695875d186e245d6b3df03bf6c40
 analysis.special_functions.japanese_bracket: 'No'
 analysis.special_functions.log.base: Yes mathlib4#4140 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 analysis.special_functions.log.basic: Yes mathlib4#4019 a8b2226cfb0a79f5986492053fc49b1a0c6aeffb
