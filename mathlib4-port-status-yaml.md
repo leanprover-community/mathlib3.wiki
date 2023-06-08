@@ -4720,7 +4720,7 @@ analysis.normed_space.enorm:
     name: mathlib-port
   - color: 06e039
     name: ready-to-merge
-  mathlib4_file: Mathlib/Analysis/NormedSpace/Enorm.lean
+  mathlib4_file: Mathlib/Analysis/NormedSpace/ENorm.lean
   mathlib4_pr: 3469
   ported: false
   source:
@@ -16851,11 +16851,11 @@ ring_theory.discrete_valuation_ring.basic:
     repo: leanprover-community/mathlib
 ring_theory.discrete_valuation_ring.tfae:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  mathlib4_file: Mathlib/RingTheory/DiscreteValuationRing/Tfae.lean
+  - color: 06e039
+    name: ready-to-merge
+  mathlib4_file: Mathlib/RingTheory/DiscreteValuationRing/TFAE.lean
   mathlib4_pr: 4825
   ported: false
   source:
@@ -17728,8 +17728,8 @@ ring_theory.valuation.valuation_subring:
     repo: leanprover-community/mathlib
 ring_theory.witt_vector.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   - color: 33DBEC
@@ -18151,17 +18151,7 @@ topology.algebra.module.basic:
     commit: f430769b562e0cedef59ee1ed968d67e0e0c86ba
     repo: leanprover-community/mathlib
 topology.algebra.module.character_space:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Topology/Algebra/Module/CharacterSpace.lean
-  mathlib4_pr: 4819
   ported: false
-  source:
-    commit: a148d797a1094ab554ad4183a4ad6f130358ef64
-    repo: leanprover-community/mathlib
 topology.algebra.module.determinant:
   mathlib4_file: Mathlib/Topology/Algebra/Module/Determinant.lean
   mathlib4_pr: 3766
@@ -18549,10 +18539,10 @@ topology.category.CompHaus.projective:
     repo: leanprover-community/mathlib
 topology.category.Compactum:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Category/Compactum.lean
   mathlib4_pr: 3872
   ported: false
