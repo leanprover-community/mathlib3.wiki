@@ -2808,8 +2808,8 @@ algebra.star.basic:
   mathlib4_pr: 1331
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4840
@@ -2829,8 +2829,8 @@ algebra.star.chsh:
   mathlib4_pr: 3135
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4840
@@ -2854,8 +2854,8 @@ algebra.star.module:
     repo: leanprover-community/mathlib
 algebra.star.order:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: 06e039
+    name: ready-to-merge
   - color: D4C5F9
     name: mathlib3-pair
   mathlib4_file: Mathlib/Algebra/Star/Order.lean
@@ -8513,8 +8513,8 @@ data.complex.basic:
   mathlib4_pr: 2718
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4840
@@ -11400,8 +11400,8 @@ data.real.sqrt:
   mathlib4_pr: 2674
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4840
@@ -13690,8 +13690,8 @@ linear_algebra.matrix.dot_product:
   mathlib4_pr: 3311
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4840
@@ -17808,7 +17808,19 @@ ring_theory.witt_vector.structure_polynomial:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 ring_theory.witt_vector.teichmuller:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/RingTheory/WittVector/Teichmuller.lean
+  mathlib4_pr: 4845
   ported: false
+  source:
+    commit: c0a51cf2de54089d69301befc4c73bbc2f5c7342
+    repo: leanprover-community/mathlib
 ring_theory.witt_vector.truncated:
   ported: false
 ring_theory.witt_vector.verschiebung:
