@@ -16814,11 +16814,13 @@ ring_theory.dedekind_domain.integral_closure:
   ported: false
 ring_theory.dedekind_domain.pid:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  mathlib4_file: Mathlib/RingTheory/DedekindDomain/Pid.lean
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/RingTheory/DedekindDomain/PID.lean
   mathlib4_pr: 4855
   ported: false
   source:
