@@ -4715,14 +4715,9 @@ analysis.normed_space.dual_number:
     commit: 806c0bb86f6128cfa2f702285727518eb5244390
     repo: leanprover-community/mathlib
 analysis.normed_space.enorm:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/ENorm.lean
   mathlib4_pr: 3469
-  ported: false
+  ported: true
   source:
     commit: 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
     repo: leanprover-community/mathlib
@@ -5077,14 +5072,9 @@ analysis.special_functions.log.monotone:
     commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
     repo: leanprover-community/mathlib
 analysis.special_functions.non_integrable:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/NonIntegrable.lean
   mathlib4_pr: 4823
-  ported: false
+  ported: true
   source:
     commit: 55ec6e9af7d3e0043f57e394cb06a72f6275273e
     repo: leanprover-community/mathlib
@@ -16841,14 +16831,9 @@ ring_theory.discrete_valuation_ring.basic:
     commit: c163ec99dfc664628ca15d215fce0a5b9c265b68
     repo: leanprover-community/mathlib
 ring_theory.discrete_valuation_ring.tfae:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/DiscreteValuationRing/TFAE.lean
   mathlib4_pr: 4825
-  ported: false
+  ported: true
   source:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
@@ -17718,18 +17703,9 @@ ring_theory.valuation.valuation_subring:
     commit: 2196ab363eb097c008d4497125e0dde23fb36db2
     repo: leanprover-community/mathlib
 ring_theory.witt_vector.basic:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  - color: 33DBEC
-    name: meta
   mathlib4_file: Mathlib/RingTheory/WittVector/Basic.lean
   mathlib4_pr: 4688
-  ported: false
+  ported: true
   source:
     commit: 9556784a5b84697562e9c6acb40500d4a82e675a
     repo: leanprover-community/mathlib

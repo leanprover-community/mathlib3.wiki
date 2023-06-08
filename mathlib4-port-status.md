@@ -754,7 +754,7 @@ analysis.normed_space.continuous_affine_map: 'No'
 analysis.normed_space.continuous_linear_map: Yes mathlib4#3381 e0e2f10d64d8a5fd11140de398eaa1322eb46c07
 analysis.normed_space.dual: Yes mathlib4#4310 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.normed_space.dual_number: Yes mathlib4#4627 806c0bb86f6128cfa2f702285727518eb5244390
-analysis.normed_space.enorm: No mathlib4#3469 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
+analysis.normed_space.enorm: Yes mathlib4#3469 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
 analysis.normed_space.exponential: Yes mathlib4#4567 62748956a1ece9b26b33243e2e3a2852176666f5
 analysis.normed_space.extend: Yes mathlib4#4069 3f655f5297b030a87d641ad4e825af8d9679eb0b
 analysis.normed_space.extr: Yes mathlib4#3418 17ef379e997badd73e5eabb4d38f11919ab3c4b3
@@ -816,7 +816,7 @@ analysis.special_functions.log.base: Yes mathlib4#4140 0b9eaaa7686280fad8cce467f
 analysis.special_functions.log.basic: Yes mathlib4#4019 a8b2226cfb0a79f5986492053fc49b1a0c6aeffb
 analysis.special_functions.log.deriv: Yes mathlib4#4669 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.special_functions.log.monotone: Yes mathlib4#4144 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
-analysis.special_functions.non_integrable: No mathlib4#4823 55ec6e9af7d3e0043f57e394cb06a72f6275273e
+analysis.special_functions.non_integrable: Yes mathlib4#4823 55ec6e9af7d3e0043f57e394cb06a72f6275273e
 analysis.special_functions.polar_coord: 'No'
 analysis.special_functions.polynomials: Yes mathlib4#3478 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.special_functions.pow.asymptotics: Yes mathlib4#4174 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
@@ -2651,7 +2651,7 @@ ring_theory.derivation.basic: Yes mathlib4#4575 b608348ffaeb7f557f2fd46876037aba
 ring_theory.derivation.lie: Yes mathlib4#4620 b608348ffaeb7f557f2fd46876037abafd326ff3
 ring_theory.derivation.to_square_zero: Yes mathlib4#4614 b608348ffaeb7f557f2fd46876037abafd326ff3
 ring_theory.discrete_valuation_ring.basic: Yes mathlib4#4156 c163ec99dfc664628ca15d215fce0a5b9c265b68
-ring_theory.discrete_valuation_ring.tfae: No mathlib4#4825 f0c8bf9245297a541f468be517f1bde6195105e9
+ring_theory.discrete_valuation_ring.tfae: Yes mathlib4#4825 f0c8bf9245297a541f468be517f1bde6195105e9
 ring_theory.discriminant: 'No'
 ring_theory.eisenstein_criterion: Yes mathlib4#3283 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 ring_theory.etale: 'No'
@@ -2785,7 +2785,7 @@ ring_theory.valuation.quotient: Yes mathlib4#3322 da420a8c6dd5bdfb85c4ced85c3438
 ring_theory.valuation.ramification_group: 'No'
 ring_theory.valuation.valuation_ring: Yes mathlib4#4720 c163ec99dfc664628ca15d215fce0a5b9c265b68
 ring_theory.valuation.valuation_subring: No mathlib4#4791 2196ab363eb097c008d4497125e0dde23fb36db2
-ring_theory.witt_vector.basic: No mathlib4#4688 9556784a5b84697562e9c6acb40500d4a82e675a
+ring_theory.witt_vector.basic: Yes mathlib4#4688 9556784a5b84697562e9c6acb40500d4a82e675a
 ring_theory.witt_vector.compare: 'No'
 ring_theory.witt_vector.defs: Yes mathlib4#4687 f1944b30c97c5eb626e498307dec8b022a05bd0a
 ring_theory.witt_vector.discrete_valuation_ring: 'No'
