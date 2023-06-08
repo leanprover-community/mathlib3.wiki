@@ -2645,7 +2645,7 @@ ring_theory.dedekind_domain.factorization: Yes mathlib4#4721 2f588be38bb5bec02f2
 ring_theory.dedekind_domain.finite_adele_ring: 'No'
 ring_theory.dedekind_domain.ideal: Yes mathlib4#4630 2bbc7e3884ba234309d2a43b19144105a753292e
 ring_theory.dedekind_domain.integral_closure: 'No'
-ring_theory.dedekind_domain.pid: 'No'
+ring_theory.dedekind_domain.pid: No mathlib4#4855 6010cf523816335f7bae7f8584cb2edaace73940
 ring_theory.dedekind_domain.selmer_group: 'No'
 ring_theory.derivation.basic: Yes mathlib4#4575 b608348ffaeb7f557f2fd46876037abafd326ff3
 ring_theory.derivation.lie: Yes mathlib4#4620 b608348ffaeb7f557f2fd46876037abafd326ff3

@@ -12117,6 +12117,8 @@ field_theory.adjoin:
     name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/FieldTheory/Adjoin.lean
   mathlib4_pr: 4723
   ported: false
@@ -16811,7 +16813,17 @@ ring_theory.dedekind_domain.ideal:
 ring_theory.dedekind_domain.integral_closure:
   ported: false
 ring_theory.dedekind_domain.pid:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/DedekindDomain/Pid.lean
+  mathlib4_pr: 4855
   ported: false
+  source:
+    commit: 6010cf523816335f7bae7f8584cb2edaace73940
+    repo: leanprover-community/mathlib
 ring_theory.dedekind_domain.selmer_group:
   ported: false
 ring_theory.derivation.basic:
