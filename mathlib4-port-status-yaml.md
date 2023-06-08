@@ -2037,8 +2037,6 @@ algebra.order.complete_field:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/Order/CompleteField.lean
   mathlib4_pr: 4859
   ported: false
@@ -17503,13 +17501,6 @@ ring_theory.polynomial.pochhammer:
 ring_theory.polynomial.quotient:
   mathlib4_file: Mathlib/RingTheory/Polynomial/Quotient.lean
   mathlib4_pr: 3932
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4817
   ported: true
   source:
     commit: 61d8b8248633da198afea97ae7a90ee63bdf8c1c
