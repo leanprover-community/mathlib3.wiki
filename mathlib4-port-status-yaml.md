@@ -11387,7 +11387,17 @@ data.real.nnreal:
     commit: de29c328903507bb7aff506af9135f4bdaf1849c
     repo: leanprover-community/mathlib
 data.real.pi.bounds:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Real/Pi/Bounds.lean
+  mathlib4_pr: 4872
   ported: false
+  source:
+    commit: 402f8982dddc1864bd703da2d6e2ee304a866973
+    repo: leanprover-community/mathlib
 data.real.pi.leibniz:
   mathlib4_file: Mathlib/Data/Real/Pi/Leibniz.lean
   mathlib4_pr: 4766
@@ -11397,10 +11407,10 @@ data.real.pi.leibniz:
     repo: leanprover-community/mathlib
 data.real.pi.wallis:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Real/Pi/Wallis.lean
   mathlib4_pr: 4870
   ported: false
@@ -17830,14 +17840,9 @@ ring_theory.witt_vector.isocrystal:
 ring_theory.witt_vector.mul_coeff:
   ported: false
 ring_theory.witt_vector.mul_p:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/WittVector/MulP.lean
   mathlib4_pr: 4869
-  ported: false
+  ported: true
   source:
     commit: 7abfbc92eec87190fba3ed3d5ec58e7c167e7144
     repo: leanprover-community/mathlib
