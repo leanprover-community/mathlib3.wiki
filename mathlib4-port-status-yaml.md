@@ -16846,7 +16846,17 @@ ring_theory.dedekind_domain.basic:
     commit: 926daa81fd8acb2a04e15572c4ff20af2753c2ae
     repo: leanprover-community/mathlib
 ring_theory.dedekind_domain.dvr:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/DedekindDomain/Dvr.lean
+  mathlib4_pr: 4846
   ported: false
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 ring_theory.dedekind_domain.factorization:
   mathlib4_file: Mathlib/RingTheory/DedekindDomain/Factorization.lean
   mathlib4_pr: 4721
@@ -18082,7 +18092,12 @@ topology.algebra.constructions:
     commit: c10e724be91096453ee3db13862b9fb9a992fef2
     repo: leanprover-community/mathlib
 topology.algebra.continuous_affine_map:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/ContinuousAffineMap.lean
+  mathlib4_pr: 3277
+  ported: true
+  source:
+    commit: bd1fc183335ea95a9519a1630bcf901fe9326d83
+    repo: leanprover-community/mathlib
 topology.algebra.continuous_monoid_hom:
   mathlib4_file: Mathlib/Topology/Algebra/ContinuousMonoidHom.lean
   mathlib4_pr: 4162

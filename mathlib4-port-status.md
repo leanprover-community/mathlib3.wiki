@@ -2640,7 +2640,7 @@ ring_theory.coprime.lemmas: Yes mathlib4#1692 509de852e1de55e1efa8eacfa11df0823f
 ring_theory.dedekind_domain.S_integer: 'No'
 ring_theory.dedekind_domain.adic_valuation: 'No'
 ring_theory.dedekind_domain.basic: Yes mathlib4#4608 926daa81fd8acb2a04e15572c4ff20af2753c2ae
-ring_theory.dedekind_domain.dvr: 'No'
+ring_theory.dedekind_domain.dvr: No mathlib4#4846 f0c8bf9245297a541f468be517f1bde6195105e9
 ring_theory.dedekind_domain.factorization: Yes mathlib4#4721 2f588be38bb5bec02f218ba14f82fc82eb663f87
 ring_theory.dedekind_domain.finite_adele_ring: 'No'
 ring_theory.dedekind_domain.ideal: Yes mathlib4#4630 2bbc7e3884ba234309d2a43b19144105a753292e
@@ -2845,7 +2845,7 @@ topology.algebra.affine: Yes mathlib4#2693 717c073262cd9d59b1a1dcda7e8ab570c5b63
 topology.algebra.algebra: Yes mathlib4#3271 43afc5ad87891456c57b5a183e3e617d67c2b1db
 topology.algebra.const_mul_action: Yes mathlib4#2012 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 topology.algebra.constructions: Yes mathlib4#2011 c10e724be91096453ee3db13862b9fb9a992fef2
-topology.algebra.continuous_affine_map: 'No'
+topology.algebra.continuous_affine_map: Yes mathlib4#3277 bd1fc183335ea95a9519a1630bcf901fe9326d83
 topology.algebra.continuous_monoid_hom: Yes mathlib4#4162 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
 topology.algebra.equicontinuity: Yes mathlib4#3841 01ad394a11bf06b950232720cf7e8fc6b22f0d6a
 topology.algebra.field: Yes mathlib4#2617 c10e724be91096453ee3db13862b9fb9a992fef2
