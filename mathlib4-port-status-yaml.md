@@ -6904,8 +6904,6 @@ category_theory.monoidal.End:
     repo: leanprover-community/mathlib
 category_theory.monoidal.Mod_:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Mod_.lean
