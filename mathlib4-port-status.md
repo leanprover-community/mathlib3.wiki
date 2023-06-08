@@ -1858,7 +1858,7 @@ dynamics.minimal: Yes mathlib4#2075 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 dynamics.omega_limit: Yes mathlib4#2490 f2ce6086713c78a7f880485f7917ea547a215982
 dynamics.periodic_pts: Yes mathlib4#1887 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 field_theory.abel_ruffini: 'No'
-field_theory.adjoin: 'No'
+field_theory.adjoin: Yes mathlib4#4723 df76f43357840485b9d04ed5dee5ab115d420e87
 field_theory.ax_grothendieck: Yes mathlib4#4237 4e529b03dd62b7b7d13806c3fb974d9d4848910e
 field_theory.cardinality: 'No'
 field_theory.chevalley_warning: Yes mathlib4#4619 e001509c11c4d0f549d91d89da95b4a0b43c714f
@@ -1880,7 +1880,7 @@ field_theory.minpoly.basic: Yes mathlib4#4216 df0098f0db291900600f32070f6abb3e17
 field_theory.minpoly.field: Yes mathlib4#4232 cbdf7b565832144d024caa5a550117c6df0204a5
 field_theory.minpoly.is_integrally_closed: 'No'
 field_theory.mv_polynomial: Yes mathlib4#3372 039a089d2a4b93c761b234f3e5f5aeb752bac60f
-field_theory.normal: 'No'
+field_theory.normal: No mathlib4#4856 df76f43357840485b9d04ed5dee5ab115d420e87
 field_theory.perfect_closure: Yes mathlib4#2879 70fd9563a21e7b963887c9360bd29b2393e6225a
 field_theory.polynomial_galois_group: 'No'
 field_theory.primitive_element: 'No'

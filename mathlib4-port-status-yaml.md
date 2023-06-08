@@ -12112,7 +12112,12 @@ dynamics.periodic_pts:
 field_theory.abel_ruffini:
   ported: false
 field_theory.adjoin:
-  ported: false
+  mathlib4_file: Mathlib/FieldTheory/Adjoin.lean
+  mathlib4_pr: 4723
+  ported: true
+  source:
+    commit: df76f43357840485b9d04ed5dee5ab115d420e87
+    repo: leanprover-community/mathlib
 field_theory.ax_grothendieck:
   mathlib4_file: Mathlib/FieldTheory/AxGrothendieck.lean
   mathlib4_pr: 4237
@@ -12206,7 +12211,12 @@ field_theory.mv_polynomial:
     commit: 039a089d2a4b93c761b234f3e5f5aeb752bac60f
     repo: leanprover-community/mathlib
 field_theory.normal:
+  mathlib4_file: Mathlib/FieldTheory/Normal.lean
+  mathlib4_pr: 4856
   ported: false
+  source:
+    commit: df76f43357840485b9d04ed5dee5ab115d420e87
+    repo: leanprover-community/mathlib
 field_theory.perfect_closure:
   mathlib4_file: Mathlib/FieldTheory/PerfectClosure.lean
   mathlib4_pr: 2879
