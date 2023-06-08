@@ -5730,8 +5730,8 @@ category_theory.category.ulift:
     repo: leanprover-community/mathlib
 category_theory.closed.cartesian:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Closed/Cartesian.lean
@@ -14068,7 +14068,17 @@ linear_algebra.tensor_algebra.grading:
     commit: 2a7ceb0e411e459553a303d48eecdbb8553bd7ed
     repo: leanprover-community/mathlib
 linear_algebra.tensor_algebra.to_tensor_power:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/TensorAlgebra/ToTensorPower.lean
+  mathlib4_pr: 4876
   ported: false
+  source:
+    commit: d97a0c9f7a7efe6d76d652c5a6b7c9c634b70e0a
+    repo: leanprover-community/mathlib
 linear_algebra.tensor_power:
   mathlib4_file: Mathlib/LinearAlgebra/TensorPower.lean
   mathlib4_pr: 4648
