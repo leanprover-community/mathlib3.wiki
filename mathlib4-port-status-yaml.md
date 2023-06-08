@@ -1653,7 +1653,19 @@ algebra.lie.non_unital_non_assoc_algebra:
     commit: 841ac1a3d9162bf51c6327812ecb6e5e71883ac4
     repo: leanprover-community/mathlib
 algebra.lie.normalizer:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Algebra/Lie/Normalizer.lean
+  mathlib4_pr: 4843
   ported: false
+  source:
+    commit: 938fead7abdc0cbbca8eba7a1052865a169dc102
+    repo: leanprover-community/mathlib
 algebra.lie.of_associative:
   mathlib4_file: Mathlib/Algebra/Lie/OfAssociative.lean
   mathlib4_pr: 4617
@@ -7043,7 +7055,19 @@ category_theory.monoidal.rigid.of_equivalence:
     commit: a6275694804455fe8995bd530e86b67ddab5cff1
     repo: leanprover-community/mathlib
 category_theory.monoidal.skeleton:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Skeleton.lean
+  mathlib4_pr: 4844
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.monoidal.subcategory:
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Subcategory.lean
   mathlib4_pr: 4769

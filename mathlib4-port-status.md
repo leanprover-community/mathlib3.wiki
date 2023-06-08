@@ -284,7 +284,7 @@ algebra.lie.ideal_operations: Yes mathlib4#4618 8983bec7cdf6cb2dd1f21315c8a34ab0
 algebra.lie.matrix: Yes mathlib4#4621 55e2dfde0cff928ce5c70926a3f2c7dee3e2dd99
 algebra.lie.nilpotent: 'No'
 algebra.lie.non_unital_non_assoc_algebra: Yes mathlib4#2602 841ac1a3d9162bf51c6327812ecb6e5e71883ac4
-algebra.lie.normalizer: 'No'
+algebra.lie.normalizer: No mathlib4#4843 938fead7abdc0cbbca8eba7a1052865a169dc102
 algebra.lie.of_associative: Yes mathlib4#4617 f0f3d964763ecd0090c9eb3ae0d15871d08781c4
 algebra.lie.quotient: Yes mathlib4#4822 3d7987cda72abc473c7cdbbb075170e9ac620042
 algebra.lie.semisimple: Yes mathlib4#4680 356447fe00e75e54777321045cdff7c9ea212e60
@@ -1111,7 +1111,7 @@ category_theory.monoidal.preadditive: Yes mathlib4#3033 986c4d5761f938b2e1c43c01
 category_theory.monoidal.rigid.basic: Yes mathlib4#4563 3d7987cda72abc473c7cdbbb075170e9ac620042
 category_theory.monoidal.rigid.functor_category: Yes mathlib4#4647 a6275694804455fe8995bd530e86b67ddab5cff1
 category_theory.monoidal.rigid.of_equivalence: Yes mathlib4#4660 a6275694804455fe8995bd530e86b67ddab5cff1
-category_theory.monoidal.skeleton: 'No'
+category_theory.monoidal.skeleton: No mathlib4#4844 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.monoidal.subcategory: Yes mathlib4#4769 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.monoidal.tor: Yes mathlib4#3754 09f981f72d43749f1fa072deade828d9c1e185bb
 category_theory.monoidal.transport: Yes mathlib4#3151 31529827d0f68d1fbd429edc393a928f677f4aba
