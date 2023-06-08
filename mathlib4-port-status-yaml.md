@@ -11406,14 +11406,9 @@ data.real.pi.leibniz:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 data.real.pi.wallis:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Real/Pi/Wallis.lean
   mathlib4_pr: 4870
-  ported: false
+  ported: true
   source:
     commit: 980755c33b9168bc82f774f665eaa27878140fac
     repo: leanprover-community/mathlib
