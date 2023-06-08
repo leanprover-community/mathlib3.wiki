@@ -284,7 +284,7 @@ algebra.lie.ideal_operations: Yes mathlib4#4618 8983bec7cdf6cb2dd1f21315c8a34ab0
 algebra.lie.matrix: Yes mathlib4#4621 55e2dfde0cff928ce5c70926a3f2c7dee3e2dd99
 algebra.lie.nilpotent: 'No'
 algebra.lie.non_unital_non_assoc_algebra: Yes mathlib4#2602 841ac1a3d9162bf51c6327812ecb6e5e71883ac4
-algebra.lie.normalizer: No mathlib4#4843 938fead7abdc0cbbca8eba7a1052865a169dc102
+algebra.lie.normalizer: Yes mathlib4#4843 938fead7abdc0cbbca8eba7a1052865a169dc102
 algebra.lie.of_associative: Yes mathlib4#4617 f0f3d964763ecd0090c9eb3ae0d15871d08781c4
 algebra.lie.quotient: Yes mathlib4#4822 3d7987cda72abc473c7cdbbb075170e9ac620042
 algebra.lie.semisimple: Yes mathlib4#4680 356447fe00e75e54777321045cdff7c9ea212e60

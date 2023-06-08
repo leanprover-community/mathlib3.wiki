@@ -1653,14 +1653,9 @@ algebra.lie.non_unital_non_assoc_algebra:
     commit: 841ac1a3d9162bf51c6327812ecb6e5e71883ac4
     repo: leanprover-community/mathlib
 algebra.lie.normalizer:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Lie/Normalizer.lean
   mathlib4_pr: 4843
-  ported: false
+  ported: true
   source:
     commit: 938fead7abdc0cbbca8eba7a1052865a169dc102
     repo: leanprover-community/mathlib
