@@ -750,7 +750,7 @@ analysis.normed_space.compact_operator: Yes mathlib4#3805 f0c8bf9245297a541f468b
 analysis.normed_space.complemented: Yes mathlib4#4131 3397560e65278e5f31acefcdea63138bd53d1cd4
 analysis.normed_space.completion: Yes mathlib4#4072 d3af0609f6db8691dffdc3e1fb7feb7da72698f2
 analysis.normed_space.conformal_linear_map: Yes mathlib4#3648 d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
-analysis.normed_space.continuous_affine_map: 'No'
+analysis.normed_space.continuous_affine_map: No mathlib4#4867 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 analysis.normed_space.continuous_linear_map: Yes mathlib4#3381 e0e2f10d64d8a5fd11140de398eaa1322eb46c07
 analysis.normed_space.dual: Yes mathlib4#4310 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.normed_space.dual_number: Yes mathlib4#4627 806c0bb86f6128cfa2f702285727518eb5244390

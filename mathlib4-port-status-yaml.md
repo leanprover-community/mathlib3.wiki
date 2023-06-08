@@ -4722,7 +4722,17 @@ analysis.normed_space.conformal_linear_map:
     commit: d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
     repo: leanprover-community/mathlib
 analysis.normed_space.continuous_affine_map:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/NormedSpace/ContinuousAffineMap.lean
+  mathlib4_pr: 4867
   ported: false
+  source:
+    commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
+    repo: leanprover-community/mathlib
 analysis.normed_space.continuous_linear_map:
   mathlib4_file: Mathlib/Analysis/NormedSpace/ContinuousLinearMap.lean
   mathlib4_pr: 3381
@@ -17803,10 +17813,10 @@ ring_theory.witt_vector.init_tail:
   ported: false
 ring_theory.witt_vector.is_poly:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/WittVector/IsPoly.lean
   mathlib4_pr: 4851
   ported: false
