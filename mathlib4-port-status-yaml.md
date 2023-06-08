@@ -12211,6 +12211,11 @@ field_theory.mv_polynomial:
     commit: 039a089d2a4b93c761b234f3e5f5aeb752bac60f
     repo: leanprover-community/mathlib
 field_theory.normal:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/FieldTheory/Normal.lean
   mathlib4_pr: 4856
   ported: false
