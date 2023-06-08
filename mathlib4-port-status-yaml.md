@@ -17762,8 +17762,6 @@ ring_theory.witt_vector.is_poly:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/RingTheory/WittVector/IsPoly.lean
   mathlib4_pr: 4851
   ported: false
