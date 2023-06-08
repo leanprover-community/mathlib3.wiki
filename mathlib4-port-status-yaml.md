@@ -1716,17 +1716,7 @@ algebra.lie.tensor_product:
     commit: 657df4339ae6ceada048c8a2980fb10e393143ec
     repo: leanprover-community/mathlib
 algebra.lie.universal_enveloping:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Algebra/Lie/UniversalEnveloping.lean
-  mathlib4_pr: 4827
   ported: false
-  source:
-    commit: 32b08ef840dd25ca2e47e035c5da03ce16d2dc3c
-    repo: leanprover-community/mathlib
 algebra.lie.weights:
   ported: false
 algebra.linear_recurrence:
@@ -5089,7 +5079,12 @@ analysis.special_functions.non_integrable:
     commit: 55ec6e9af7d3e0043f57e394cb06a72f6275273e
     repo: leanprover-community/mathlib
 analysis.special_functions.polar_coord:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/PolarCoord.lean
+  mathlib4_pr: 4848
+  ported: true
+  source:
+    commit: 8f9fea08977f7e450770933ee6abb20733b47c92
+    repo: leanprover-community/mathlib
 analysis.special_functions.polynomials:
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Polynomials.lean
   mathlib4_pr: 3478
@@ -6999,7 +6994,12 @@ category_theory.monoidal.of_has_finite_products:
     commit: f153a85a8dc0a96ce9133fed69e34df72f7f191f
     repo: leanprover-community/mathlib
 category_theory.monoidal.opposite:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Opposite.lean
+  mathlib4_pr: 4850
+  ported: true
+  source:
+    commit: 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
+    repo: leanprover-community/mathlib
 category_theory.monoidal.preadditive:
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Preadditive.lean
   mathlib4_pr: 3033
@@ -7029,7 +7029,12 @@ category_theory.monoidal.rigid.of_equivalence:
     commit: a6275694804455fe8995bd530e86b67ddab5cff1
     repo: leanprover-community/mathlib
 category_theory.monoidal.skeleton:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Skeleton.lean
+  mathlib4_pr: 4844
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.monoidal.subcategory:
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Subcategory.lean
   mathlib4_pr: 4769
@@ -16784,7 +16789,12 @@ ring_theory.dedekind_domain.basic:
     commit: 926daa81fd8acb2a04e15572c4ff20af2753c2ae
     repo: leanprover-community/mathlib
 ring_theory.dedekind_domain.dvr:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/DedekindDomain/Dvr.lean
+  mathlib4_pr: 4846
+  ported: true
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 ring_theory.dedekind_domain.factorization:
   mathlib4_file: Mathlib/RingTheory/DedekindDomain/Factorization.lean
   mathlib4_pr: 4721
@@ -17765,7 +17775,12 @@ ring_theory.witt_vector.structure_polynomial:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 ring_theory.witt_vector.teichmuller:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/WittVector/Teichmuller.lean
+  mathlib4_pr: 4845
+  ported: true
+  source:
+    commit: c0a51cf2de54089d69301befc4c73bbc2f5c7342
+    repo: leanprover-community/mathlib
 ring_theory.witt_vector.truncated:
   ported: false
 ring_theory.witt_vector.verschiebung:
@@ -18711,10 +18726,12 @@ topology.continuous_function.compact:
     repo: leanprover-community/mathlib
 topology.continuous_function.ideals:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/ContinuousFunction/Ideals.lean
   mathlib4_pr: 4852
   ported: false

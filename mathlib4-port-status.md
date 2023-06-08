@@ -293,7 +293,7 @@ algebra.lie.solvable: Yes mathlib4#4634 a50170a88a47570ed186b809ca754110590f9476
 algebra.lie.subalgebra: Yes mathlib4#3016 6d584f1709bedbed9175bd9350df46599bdd7213
 algebra.lie.submodule: Yes mathlib4#3045 9822b65bfc4ac74537d77ae318d27df1df662471
 algebra.lie.tensor_product: Yes mathlib4#4638 657df4339ae6ceada048c8a2980fb10e393143ec
-algebra.lie.universal_enveloping: No mathlib4#4827 32b08ef840dd25ca2e47e035c5da03ce16d2dc3c
+algebra.lie.universal_enveloping: 'No'
 algebra.lie.weights: 'No'
 algebra.linear_recurrence: Yes mathlib4#3380 039a089d2a4b93c761b234f3e5f5aeb752bac60f
 algebra.modeq: Yes mathlib4#3921 a07d750983b94c530ab69a726862c2ab6802b38c
@@ -817,7 +817,7 @@ analysis.special_functions.log.basic: Yes mathlib4#4019 a8b2226cfb0a79f598649205
 analysis.special_functions.log.deriv: Yes mathlib4#4669 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.special_functions.log.monotone: Yes mathlib4#4144 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 analysis.special_functions.non_integrable: Yes mathlib4#4823 55ec6e9af7d3e0043f57e394cb06a72f6275273e
-analysis.special_functions.polar_coord: 'No'
+analysis.special_functions.polar_coord: Yes mathlib4#4848 8f9fea08977f7e450770933ee6abb20733b47c92
 analysis.special_functions.polynomials: Yes mathlib4#3478 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.special_functions.pow.asymptotics: Yes mathlib4#4174 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 analysis.special_functions.pow.complex: Yes mathlib4#4070 4fa54b337f7d52805480306db1b1439c741848c8
@@ -1106,12 +1106,12 @@ category_theory.monoidal.natural_transformation: Yes mathlib4#2466 d047eb4671130
 category_theory.monoidal.of_chosen_finite_products.basic: Yes mathlib4#4115 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
 category_theory.monoidal.of_chosen_finite_products.symmetric: Yes mathlib4#4658 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
 category_theory.monoidal.of_has_finite_products: No mathlib4#4826 f153a85a8dc0a96ce9133fed69e34df72f7f191f
-category_theory.monoidal.opposite: 'No'
+category_theory.monoidal.opposite: Yes mathlib4#4850 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
 category_theory.monoidal.preadditive: Yes mathlib4#3033 986c4d5761f938b2e1c43c01f001b6d9d88c2055
 category_theory.monoidal.rigid.basic: Yes mathlib4#4563 3d7987cda72abc473c7cdbbb075170e9ac620042
 category_theory.monoidal.rigid.functor_category: Yes mathlib4#4647 a6275694804455fe8995bd530e86b67ddab5cff1
 category_theory.monoidal.rigid.of_equivalence: Yes mathlib4#4660 a6275694804455fe8995bd530e86b67ddab5cff1
-category_theory.monoidal.skeleton: 'No'
+category_theory.monoidal.skeleton: Yes mathlib4#4844 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.monoidal.subcategory: Yes mathlib4#4769 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.monoidal.tor: Yes mathlib4#3754 09f981f72d43749f1fa072deade828d9c1e185bb
 category_theory.monoidal.transport: Yes mathlib4#3151 31529827d0f68d1fbd429edc393a928f677f4aba
@@ -2640,7 +2640,7 @@ ring_theory.coprime.lemmas: Yes mathlib4#1692 509de852e1de55e1efa8eacfa11df0823f
 ring_theory.dedekind_domain.S_integer: 'No'
 ring_theory.dedekind_domain.adic_valuation: 'No'
 ring_theory.dedekind_domain.basic: Yes mathlib4#4608 926daa81fd8acb2a04e15572c4ff20af2753c2ae
-ring_theory.dedekind_domain.dvr: 'No'
+ring_theory.dedekind_domain.dvr: Yes mathlib4#4846 f0c8bf9245297a541f468be517f1bde6195105e9
 ring_theory.dedekind_domain.factorization: Yes mathlib4#4721 2f588be38bb5bec02f218ba14f82fc82eb663f87
 ring_theory.dedekind_domain.finite_adele_ring: 'No'
 ring_theory.dedekind_domain.ideal: Yes mathlib4#4630 2bbc7e3884ba234309d2a43b19144105a753292e
@@ -2799,7 +2799,7 @@ ring_theory.witt_vector.isocrystal: 'No'
 ring_theory.witt_vector.mul_coeff: 'No'
 ring_theory.witt_vector.mul_p: 'No'
 ring_theory.witt_vector.structure_polynomial: Yes mathlib4#4633 70fd9563a21e7b963887c9360bd29b2393e6225a
-ring_theory.witt_vector.teichmuller: 'No'
+ring_theory.witt_vector.teichmuller: Yes mathlib4#4845 c0a51cf2de54089d69301befc4c73bbc2f5c7342
 ring_theory.witt_vector.truncated: 'No'
 ring_theory.witt_vector.verschiebung: 'No'
 ring_theory.witt_vector.witt_polynomial: Yes mathlib4#3355 c3019c79074b0619edb4b27553a91b2e82242395
