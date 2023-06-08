@@ -6992,6 +6992,8 @@ category_theory.monoidal.of_has_finite_products:
     name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/OfHasFiniteProducts.lean
   mathlib4_pr: 4826
   ported: false
@@ -7146,7 +7148,12 @@ category_theory.pi.basic:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
 category_theory.preadditive.Mat:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Preadditive/Mat.lean
+  mathlib4_pr: 4796
+  ported: true
+  source:
+    commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
+    repo: leanprover-community/mathlib
 category_theory.preadditive.additive_functor:
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/AdditiveFunctor.lean
   mathlib4_pr: 2779
