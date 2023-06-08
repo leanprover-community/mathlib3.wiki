@@ -2037,14 +2037,9 @@ algebra.order.chebyshev:
     commit: b7399344324326918d65d0c74e9571e3a8cb9199
     repo: leanprover-community/mathlib
 algebra.order.complete_field:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Order/CompleteField.lean
   mathlib4_pr: 4859
-  ported: false
+  ported: true
   source:
     commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
     repo: leanprover-community/mathlib

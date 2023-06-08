@@ -334,7 +334,7 @@ algebra.order.absolute_value: Yes mathlib4#974 fc2ed6f838ce7c9b7c7171e58d78eaf7b
 algebra.order.algebra: Yes mathlib4#2535 f5a600f8102c8bfdbd22781968a20a539304c1b4
 algebra.order.archimedean: Yes mathlib4#1462 6f413f3f7330b94c92a5a27488fdc74e6d483a78
 algebra.order.chebyshev: Yes mathlib4#3376 b7399344324326918d65d0c74e9571e3a8cb9199
-algebra.order.complete_field: No mathlib4#4859 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
+algebra.order.complete_field: Yes mathlib4#4859 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 algebra.order.euclidean_absolute_value: Yes mathlib4#1267 422e70f7ce183d2900c586a8cda8381e788a0c62
 algebra.order.field.basic: Yes mathlib4#1065 84771a9f5f0bd5e5d6218811556508ddf476dcbd
 algebra.order.field.canonical.basic: Yes mathlib4#1018 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
