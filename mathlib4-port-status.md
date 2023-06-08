@@ -2917,7 +2917,7 @@ topology.bornology.hom: Yes mathlib4#1855 e3d9ab8faa9dea8f78155c6c27d62a621f4c15
 topology.category.Born: Yes mathlib4#2973 2143571557740bf69d0631339deea0d0e479df54
 topology.category.CompHaus.basic: Yes mathlib4#3688 178a32653e369dce2da68dc6b2694e385d484ef1
 topology.category.CompHaus.projective: Yes mathlib4#3715 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
-topology.category.Compactum: No mathlib4#3872 f2ce6086713c78a7f880485f7917ea547a215982
+topology.category.Compactum: Yes mathlib4#3872 f2ce6086713c78a7f880485f7917ea547a215982
 topology.category.Locale: Yes mathlib4#4011 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 topology.category.Profinite.as_limit: Yes mathlib4#3875 d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
 topology.category.Profinite.basic: Yes mathlib4#3705 bcfa726826abd57587355b4b5b7e78ad6527b7e4
@@ -2949,7 +2949,7 @@ topology.continuous_function.ordered: Yes mathlib4#2448 84dc0bd6619acaea625086d6
 topology.continuous_function.polynomial: Yes mathlib4#3881 a148d797a1094ab554ad4183a4ad6f130358ef64
 topology.continuous_function.stone_weierstrass: Yes mathlib4#4701 16e59248c0ebafabd5d071b1cd41743eb8698ffb
 topology.continuous_function.t0_sierpinski: Yes mathlib4#2240 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
-topology.continuous_function.units: No mathlib4#4818 a148d797a1094ab554ad4183a4ad6f130358ef64
+topology.continuous_function.units: Yes mathlib4#4818 a148d797a1094ab554ad4183a4ad6f130358ef64
 topology.continuous_function.weierstrass: Yes mathlib4#4698 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 topology.continuous_function.zero_at_infty: No mathlib4#4255 ba5ff5ad5d120fb0ef094ad2994967e9bfaf5112
 topology.continuous_on: Yes mathlib4#1907 d4f691b9e5f94cfc64639973f3544c95f8d5d494
