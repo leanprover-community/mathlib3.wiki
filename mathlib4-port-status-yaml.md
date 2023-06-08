@@ -17503,7 +17503,7 @@ ring_theory.polynomial.quotient:
   mathlib4_pr: 3932
   ported: true
   source:
-    commit: 61d8b8248633da198afea97ae7a90ee63bdf8c1c
+    commit: 4f840b8d28320b20c87db17b3a6eef3d325fca87
     repo: leanprover-community/mathlib
 ring_theory.polynomial.rational_root:
   mathlib4_file: Mathlib/RingTheory/Polynomial/RationalRoot.lean
