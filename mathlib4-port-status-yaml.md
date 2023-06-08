@@ -1654,10 +1654,10 @@ algebra.lie.non_unital_non_assoc_algebra:
     repo: leanprover-community/mathlib
 algebra.lie.normalizer:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Lie/Normalizer.lean
   mathlib4_pr: 4843
   ported: false
@@ -1722,8 +1722,8 @@ algebra.lie.tensor_product:
     repo: leanprover-community/mathlib
 algebra.lie.universal_enveloping:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Lie/UniversalEnveloping.lean
@@ -5095,10 +5095,10 @@ analysis.special_functions.non_integrable:
     repo: leanprover-community/mathlib
 analysis.special_functions.polar_coord:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/PolarCoord.lean
   mathlib4_pr: 4848
   ported: false
@@ -7015,12 +7015,10 @@ category_theory.monoidal.of_has_finite_products:
     repo: leanprover-community/mathlib
 category_theory.monoidal.opposite:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Opposite.lean
   mathlib4_pr: 4850
   ported: false
@@ -7057,10 +7055,10 @@ category_theory.monoidal.rigid.of_equivalence:
     repo: leanprover-community/mathlib
 category_theory.monoidal.skeleton:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Skeleton.lean
   mathlib4_pr: 4844
   ported: false
@@ -16822,10 +16820,10 @@ ring_theory.dedekind_domain.basic:
     repo: leanprover-community/mathlib
 ring_theory.dedekind_domain.dvr:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/DedekindDomain/Dvr.lean
   mathlib4_pr: 4846
   ported: false
@@ -17813,10 +17811,10 @@ ring_theory.witt_vector.structure_polynomial:
     repo: leanprover-community/mathlib
 ring_theory.witt_vector.teichmuller:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/WittVector/Teichmuller.lean
   mathlib4_pr: 4845
   ported: false
