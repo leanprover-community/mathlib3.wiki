@@ -15572,14 +15572,9 @@ number_theory.pythagorean_triples:
     commit: e8638a0fcaf73e4500469f368ef9494e495099b3
     repo: leanprover-community/mathlib
 number_theory.ramification_inertia:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/NumberTheory/RamificationInertia.lean
   mathlib4_pr: 4795
-  ported: false
+  ported: true
   source:
     commit: 039a089d2a4b93c761b234f3e5f5aeb752bac60f
     repo: leanprover-community/mathlib
