@@ -11401,8 +11401,6 @@ data.real.pi.wallis:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Data/Real/Pi/Wallis.lean
   mathlib4_pr: 4870
   ported: false
@@ -17833,10 +17831,10 @@ ring_theory.witt_vector.mul_coeff:
   ported: false
 ring_theory.witt_vector.mul_p:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/WittVector/MulP.lean
   mathlib4_pr: 4869
   ported: false
