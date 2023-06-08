@@ -2227,7 +2227,7 @@ measure_theory.constructions.polish: Yes mathlib4#4064 bf6a01357ff5684b1ebcd0f1a
 measure_theory.constructions.prod.basic: Yes mathlib4#4433 3b88f4005dc2e28d42f974cc1ce838f0dafb39b8
 measure_theory.constructions.prod.integral: Yes mathlib4#4727 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.covering.besicovitch: Yes mathlib4#4794 5f6e827d81dfbeb6151d7016586ceeb0099b9655
-measure_theory.covering.besicovitch_vector_space: No mathlib4#4839 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+measure_theory.covering.besicovitch_vector_space: Yes mathlib4#4832 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.covering.density_theorem: Yes mathlib4#4789 5f6e827d81dfbeb6151d7016586ceeb0099b9655
 measure_theory.covering.differentiation: Yes mathlib4#4779 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
 measure_theory.covering.liminf_limsup: Yes mathlib4#4797 5f6e827d81dfbeb6151d7016586ceeb0099b9655
@@ -2861,7 +2861,7 @@ topology.algebra.infinite_sum.real: Yes mathlib4#2673 9a59dcb7a2d06bf55da57b9030
 topology.algebra.infinite_sum.ring: Yes mathlib4#2640 9a59dcb7a2d06bf55da57b9030169219980660cd
 topology.algebra.localization: Yes mathlib4#2802 9a59dcb7a2d06bf55da57b9030169219980660cd
 topology.algebra.module.basic: Yes mathlib4#2983 f430769b562e0cedef59ee1ed968d67e0e0c86ba
-topology.algebra.module.character_space: 'No'
+topology.algebra.module.character_space: Yes mathlib4#4819 a148d797a1094ab554ad4183a4ad6f130358ef64
 topology.algebra.module.determinant: Yes mathlib4#3766 4b262b8463002087e407be07080b91d213361e64
 topology.algebra.module.finite_dimension: Yes mathlib4#3796 9425b6f8220e53b059f5a4904786c3c4b50fc057
 topology.algebra.module.linear_pmap: Yes mathlib4#3297 f2ce6086713c78a7f880485f7917ea547a215982

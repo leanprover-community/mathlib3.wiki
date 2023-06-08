@@ -5078,10 +5078,10 @@ analysis.special_functions.log.monotone:
     repo: leanprover-community/mathlib
 analysis.special_functions.non_integrable:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/NonIntegrable.lean
   mathlib4_pr: 4823
   ported: false
@@ -14345,16 +14345,9 @@ measure_theory.covering.besicovitch:
     commit: 5f6e827d81dfbeb6151d7016586ceeb0099b9655
     repo: leanprover-community/mathlib
 measure_theory.covering.besicovitch_vector_space:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Covering/BesicovitchVectorSpace.lean
-  mathlib4_pr: 4839
-  ported: false
+  mathlib4_pr: 4832
+  ported: true
   source:
     commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
     repo: leanprover-community/mathlib
@@ -14506,8 +14499,6 @@ measure_theory.function.floor:
     repo: leanprover-community/mathlib
 measure_theory.function.jacobian:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: bfd4f2
     name: delegated
   - color: 006B75
@@ -17732,6 +17723,8 @@ ring_theory.witt_vector.basic:
     name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   - color: 33DBEC
     name: meta
   mathlib4_file: Mathlib/RingTheory/WittVector/Basic.lean
@@ -18151,7 +18144,12 @@ topology.algebra.module.basic:
     commit: f430769b562e0cedef59ee1ed968d67e0e0c86ba
     repo: leanprover-community/mathlib
 topology.algebra.module.character_space:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Algebra/Module/CharacterSpace.lean
+  mathlib4_pr: 4819
+  ported: true
+  source:
+    commit: a148d797a1094ab554ad4183a4ad6f130358ef64
+    repo: leanprover-community/mathlib
 topology.algebra.module.determinant:
   mathlib4_file: Mathlib/Topology/Algebra/Module/Determinant.lean
   mathlib4_pr: 3766
