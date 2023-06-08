@@ -13377,10 +13377,10 @@ linear_algebra.dual:
     repo: leanprover-community/mathlib
 linear_algebra.eigenspace.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   - color: E96E5B
     name: awaiting-CI
   mathlib4_file: Mathlib/LinearAlgebra/Eigenspace/Basic.lean
