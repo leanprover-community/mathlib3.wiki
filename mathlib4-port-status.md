@@ -279,7 +279,7 @@ algebra.lie.character: Yes mathlib4#4683 132328c4dd48da87adca5d408ca54f315282b71
 algebra.lie.classical: Yes mathlib4#4788 3e068ece210655b7b9a9477c3aff38a492400aa1
 algebra.lie.direct_sum: Yes mathlib4#4684 c0cc689babd41c0e9d5f02429211ffbe2403472a
 algebra.lie.engel: 'No'
-algebra.lie.free: No mathlib4#4863 841ac1a3d9162bf51c6327812ecb6e5e71883ac4
+algebra.lie.free: Yes mathlib4#4863 841ac1a3d9162bf51c6327812ecb6e5e71883ac4
 algebra.lie.ideal_operations: Yes mathlib4#4618 8983bec7cdf6cb2dd1f21315c8a34ab00d7b2f6d
 algebra.lie.matrix: Yes mathlib4#4621 55e2dfde0cff928ce5c70926a3f2c7dee3e2dd99
 algebra.lie.nilpotent: 'No'

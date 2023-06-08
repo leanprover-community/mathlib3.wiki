@@ -1640,14 +1640,9 @@ algebra.lie.direct_sum:
 algebra.lie.engel:
   ported: false
 algebra.lie.free:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Lie/Free.lean
   mathlib4_pr: 4863
-  ported: false
+  ported: true
   source:
     commit: 841ac1a3d9162bf51c6327812ecb6e5e71883ac4
     repo: leanprover-community/mathlib
