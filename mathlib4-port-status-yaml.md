@@ -1716,7 +1716,12 @@ algebra.lie.tensor_product:
     commit: 657df4339ae6ceada048c8a2980fb10e393143ec
     repo: leanprover-community/mathlib
 algebra.lie.universal_enveloping:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Lie/UniversalEnveloping.lean
+  mathlib4_pr: 4827
+  ported: true
+  source:
+    commit: 32b08ef840dd25ca2e47e035c5da03ce16d2dc3c
+    repo: leanprover-community/mathlib
 algebra.lie.weights:
   ported: false
 algebra.linear_recurrence:
@@ -7141,17 +7146,7 @@ category_theory.pi.basic:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
 category_theory.preadditive.Mat:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/CategoryTheory/Preadditive/Mat.lean
-  mathlib4_pr: 4796
   ported: false
-  source:
-    commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
-    repo: leanprover-community/mathlib
 category_theory.preadditive.additive_functor:
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/AdditiveFunctor.lean
   mathlib4_pr: 2779
@@ -18726,12 +18721,8 @@ topology.continuous_function.compact:
     repo: leanprover-community/mathlib
 topology.continuous_function.ideals:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/ContinuousFunction/Ideals.lean
   mathlib4_pr: 4852
   ported: false

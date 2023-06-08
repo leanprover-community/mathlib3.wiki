@@ -293,7 +293,7 @@ algebra.lie.solvable: Yes mathlib4#4634 a50170a88a47570ed186b809ca754110590f9476
 algebra.lie.subalgebra: Yes mathlib4#3016 6d584f1709bedbed9175bd9350df46599bdd7213
 algebra.lie.submodule: Yes mathlib4#3045 9822b65bfc4ac74537d77ae318d27df1df662471
 algebra.lie.tensor_product: Yes mathlib4#4638 657df4339ae6ceada048c8a2980fb10e393143ec
-algebra.lie.universal_enveloping: 'No'
+algebra.lie.universal_enveloping: Yes mathlib4#4827 32b08ef840dd25ca2e47e035c5da03ce16d2dc3c
 algebra.lie.weights: 'No'
 algebra.linear_recurrence: Yes mathlib4#3380 039a089d2a4b93c761b234f3e5f5aeb752bac60f
 algebra.modeq: Yes mathlib4#3921 a07d750983b94c530ab69a726862c2ab6802b38c
@@ -1127,7 +1127,7 @@ category_theory.over: Yes mathlib4#2496 8a318021995877a44630c898d0b2bc376fceef3b
 category_theory.path_category: Yes mathlib4#2580 c6dd521ebdce53bb372c527569dd7c25de53a08b
 category_theory.pempty: Yes mathlib4#2363 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 category_theory.pi.basic: Yes mathlib4#2230 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
-category_theory.preadditive.Mat: No mathlib4#4796 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
+category_theory.preadditive.Mat: 'No'
 category_theory.preadditive.additive_functor: Yes mathlib4#2779 ee89acdf96a0b45afe3eea493bceb2a80a0f2efa
 category_theory.preadditive.basic: Yes mathlib4#2735 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.preadditive.biproducts: Yes mathlib4#2760 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
