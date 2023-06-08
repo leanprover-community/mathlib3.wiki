@@ -334,7 +334,7 @@ algebra.order.absolute_value: Yes mathlib4#974 fc2ed6f838ce7c9b7c7171e58d78eaf7b
 algebra.order.algebra: Yes mathlib4#2535 f5a600f8102c8bfdbd22781968a20a539304c1b4
 algebra.order.archimedean: Yes mathlib4#1462 6f413f3f7330b94c92a5a27488fdc74e6d483a78
 algebra.order.chebyshev: Yes mathlib4#3376 b7399344324326918d65d0c74e9571e3a8cb9199
-algebra.order.complete_field: 'No'
+algebra.order.complete_field: No mathlib4#4859 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 algebra.order.euclidean_absolute_value: Yes mathlib4#1267 422e70f7ce183d2900c586a8cda8381e788a0c62
 algebra.order.field.basic: Yes mathlib4#1065 84771a9f5f0bd5e5d6218811556508ddf476dcbd
 algebra.order.field.canonical.basic: Yes mathlib4#1018 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
@@ -2284,7 +2284,7 @@ measure_theory.group.pointwise: Yes mathlib4#3914 66f7114a1d5cba41c47d417a034bbb
 measure_theory.group.prod: Yes mathlib4#4502 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.integral.average: Yes mathlib4#4709 f2ce6086713c78a7f880485f7917ea547a215982
 measure_theory.integral.bochner: Yes mathlib4#4590 8f9fea08977f7e450770933ee6abb20733b47c92
-measure_theory.integral.circle_integral: 'No'
+measure_theory.integral.circle_integral: No mathlib4#4858 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 measure_theory.integral.circle_transform: 'No'
 measure_theory.integral.divergence_theorem: Yes mathlib4#4814 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 measure_theory.integral.exp_decay: 'No'

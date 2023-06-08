@@ -2030,7 +2030,17 @@ algebra.order.chebyshev:
     commit: b7399344324326918d65d0c74e9571e3a8cb9199
     repo: leanprover-community/mathlib
 algebra.order.complete_field:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Order/CompleteField.lean
+  mathlib4_pr: 4859
   ported: false
+  source:
+    commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
+    repo: leanprover-community/mathlib
 algebra.order.euclidean_absolute_value:
   mathlib4_file: Mathlib/Algebra/Order/EuclideanAbsoluteValue.lean
   mathlib4_pr: 1267
@@ -13482,8 +13492,8 @@ linear_algebra.free_module.ideal_quotient:
   mathlib4_pr: 4356
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 4821
@@ -14729,7 +14739,17 @@ measure_theory.integral.bochner:
     commit: 8f9fea08977f7e450770933ee6abb20733b47c92
     repo: leanprover-community/mathlib
 measure_theory.integral.circle_integral:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/MeasureTheory/Integral/CircleIntegral.lean
+  mathlib4_pr: 4858
   ported: false
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 measure_theory.integral.circle_transform:
   ported: false
 measure_theory.integral.divergence_theorem:
@@ -14977,10 +14997,12 @@ measure_theory.measure.lebesgue.eq_haar:
     repo: leanprover-community/mathlib
 measure_theory.measure.lebesgue.integral:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Measure/Lebesgue/Integral.lean
   mathlib4_pr: 4734
   ported: false
@@ -17660,8 +17682,8 @@ ring_theory.tensor_product:
   mathlib4_pr: 4004
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4831
