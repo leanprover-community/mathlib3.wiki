@@ -13378,17 +13378,7 @@ linear_algebra.dual:
     commit: b1c017582e9f18d8494e5c18602a8cb4a6f843ac
     repo: leanprover-community/mathlib
 linear_algebra.eigenspace.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/LinearAlgebra/Eigenspace/Basic.lean
-  mathlib4_pr: 4842
   ported: false
-  source:
-    commit: 6b0169218d01f2837d79ea2784882009a0da1aa1
-    repo: leanprover-community/mathlib
 linear_algebra.eigenspace.is_alg_closed:
   ported: false
 linear_algebra.eigenspace.minpoly:
