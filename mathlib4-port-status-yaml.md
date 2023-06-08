@@ -12112,19 +12112,7 @@ dynamics.periodic_pts:
 field_theory.abel_ruffini:
   ported: false
 field_theory.adjoin:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/FieldTheory/Adjoin.lean
-  mathlib4_pr: 4723
   ported: false
-  source:
-    commit: df76f43357840485b9d04ed5dee5ab115d420e87
-    repo: leanprover-community/mathlib
 field_theory.ax_grothendieck:
   mathlib4_file: Mathlib/FieldTheory/AxGrothendieck.lean
   mathlib4_pr: 4237
@@ -13378,7 +13366,12 @@ linear_algebra.dual:
     commit: b1c017582e9f18d8494e5c18602a8cb4a6f843ac
     repo: leanprover-community/mathlib
 linear_algebra.eigenspace.basic:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Eigenspace/Basic.lean
+  mathlib4_pr: 4842
+  ported: true
+  source:
+    commit: 6b0169218d01f2837d79ea2784882009a0da1aa1
+    repo: leanprover-community/mathlib
 linear_algebra.eigenspace.is_alg_closed:
   ported: false
 linear_algebra.eigenspace.minpoly:
