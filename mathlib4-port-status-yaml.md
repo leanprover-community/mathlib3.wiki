@@ -1938,6 +1938,13 @@ algebra.monoid_algebra.division:
 algebra.monoid_algebra.grading:
   mathlib4_file: Mathlib/Algebra/MonoidAlgebra/Grading.lean
   mathlib4_pr: 4450
+  mathlib4_sync_prs:
+  - labels:
+    - color: 06e039
+      name: ready-to-merge
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4840
   ported: true
   source:
     commit: feb99064803fd3108e37c18b0f77d0a8344677a3
@@ -17813,8 +17820,6 @@ ring_theory.witt_vector.teichmuller:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/WittVector/Teichmuller.lean
   mathlib4_pr: 4845
   ported: false
@@ -18077,17 +18082,7 @@ topology.algebra.constructions:
     commit: c10e724be91096453ee3db13862b9fb9a992fef2
     repo: leanprover-community/mathlib
 topology.algebra.continuous_affine_map:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/Topology/Algebra/ContinuousAffineMap.lean
-  mathlib4_pr: 3277
   ported: false
-  source:
-    commit: bd1fc183335ea95a9519a1630bcf901fe9326d83
-    repo: leanprover-community/mathlib
 topology.algebra.continuous_monoid_hom:
   mathlib4_file: Mathlib/Topology/Algebra/ContinuousMonoidHom.lean
   mathlib4_pr: 4162
