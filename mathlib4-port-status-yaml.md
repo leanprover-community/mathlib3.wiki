@@ -16865,14 +16865,9 @@ ring_theory.dedekind_domain.ideal:
 ring_theory.dedekind_domain.integral_closure:
   ported: false
 ring_theory.dedekind_domain.pid:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/DedekindDomain/PID.lean
   mathlib4_pr: 4855
-  ported: false
+  ported: true
   source:
     commit: 6010cf523816335f7bae7f8584cb2edaace73940
     repo: leanprover-community/mathlib
