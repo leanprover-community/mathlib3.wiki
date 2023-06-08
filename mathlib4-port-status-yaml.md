@@ -4716,10 +4716,10 @@ analysis.normed_space.dual_number:
     repo: leanprover-community/mathlib
 analysis.normed_space.enorm:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/Enorm.lean
   mathlib4_pr: 3469
   ported: false
