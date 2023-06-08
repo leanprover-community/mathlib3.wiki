@@ -11396,7 +11396,19 @@ data.real.pi.leibniz:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 data.real.pi.wallis:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Data/Real/Pi/Wallis.lean
+  mathlib4_pr: 4870
   ported: false
+  source:
+    commit: 980755c33b9168bc82f774f665eaa27878140fac
+    repo: leanprover-community/mathlib
 data.real.pointwise:
   mathlib4_file: Mathlib/Data/Real/Pointwise.lean
   mathlib4_pr: 2196

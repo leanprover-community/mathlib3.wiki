@@ -1746,7 +1746,7 @@ data.real.irrational: Yes mathlib4#4234 7e7aaccf9b0182576cabdde36cf1b5ad3585b70d
 data.real.nnreal: Yes mathlib4#2234 de29c328903507bb7aff506af9135f4bdaf1849c
 data.real.pi.bounds: 'No'
 data.real.pi.leibniz: Yes mathlib4#4766 f2ce6086713c78a7f880485f7917ea547a215982
-data.real.pi.wallis: 'No'
+data.real.pi.wallis: No mathlib4#4870 980755c33b9168bc82f774f665eaa27878140fac
 data.real.pointwise: Yes mathlib4#2196 dde670c9a3f503647fd5bfdf1037bad526d3397a
 data.real.sign: Yes mathlib4#1618 9003f28797c0664a49e4179487267c494477d853
 data.real.sqrt: Yes mathlib4#2674 31c24aa72e7b3e5ed97a8412470e904f82b81004
