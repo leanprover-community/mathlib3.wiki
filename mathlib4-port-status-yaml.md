@@ -614,7 +614,17 @@ algebra.category.Ring.limits:
     commit: c43486ecf2a5a17479a32ce09e4818924145e90e
     repo: leanprover-community/mathlib
 algebra.category.Semigroup.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Category/Semigroup/Basic.lean
+  mathlib4_pr: 4857
   ported: false
+  source:
+    commit: 47b51515e69f59bca5cf34ef456e6000fe205a69
+    repo: leanprover-community/mathlib
 algebra.category.fgModule.basic:
   ported: false
 algebra.category.fgModule.limits:
@@ -17716,6 +17726,8 @@ ring_theory.valuation.valuation_ring:
     repo: leanprover-community/mathlib
 ring_theory.valuation.valuation_subring:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: e899cd
     name: WIP
   - color: 006B75

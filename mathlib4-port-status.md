@@ -128,7 +128,7 @@ algebra.category.Ring.constructions: Yes mathlib4#4366 70fd9563a21e7b963887c9360
 algebra.category.Ring.filtered_colimits: Yes mathlib4#4305 c43486ecf2a5a17479a32ce09e4818924145e90e
 algebra.category.Ring.instances: Yes mathlib4#4185 a7c017d750512a352b623b1824d75da5998457d0
 algebra.category.Ring.limits: Yes mathlib4#4235 c43486ecf2a5a17479a32ce09e4818924145e90e
-algebra.category.Semigroup.basic: 'No'
+algebra.category.Semigroup.basic: No mathlib4#4857 47b51515e69f59bca5cf34ef456e6000fe205a69
 algebra.category.fgModule.basic: 'No'
 algebra.category.fgModule.limits: 'No'
 algebra.char_p.algebra: Yes mathlib4#3037 96782a2d6dcded92116d8ac9ae48efb41d46a27c
