@@ -5732,8 +5732,6 @@ category_theory.closed.cartesian:
   labels:
   - color: e899cd
     name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Closed/Cartesian.lean
@@ -7026,7 +7024,12 @@ category_theory.monoidal.of_chosen_finite_products.symmetric:
     commit: 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
     repo: leanprover-community/mathlib
 category_theory.monoidal.of_has_finite_products:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/OfHasFiniteProducts.lean
+  mathlib4_pr: 4826
+  ported: true
+  source:
+    commit: f153a85a8dc0a96ce9133fed69e34df72f7f191f
+    repo: leanprover-community/mathlib
 category_theory.monoidal.opposite:
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Opposite.lean
   mathlib4_pr: 4850

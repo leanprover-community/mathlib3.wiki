@@ -1105,7 +1105,7 @@ category_theory.monoidal.linear: Yes mathlib4#3112 986c4d5761f938b2e1c43c01f001b
 category_theory.monoidal.natural_transformation: Yes mathlib4#2466 d047eb4671130d5998b185e49a0443a0d2e9b191
 category_theory.monoidal.of_chosen_finite_products.basic: Yes mathlib4#4115 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
 category_theory.monoidal.of_chosen_finite_products.symmetric: Yes mathlib4#4658 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
-category_theory.monoidal.of_has_finite_products: 'No'
+category_theory.monoidal.of_has_finite_products: Yes mathlib4#4826 f153a85a8dc0a96ce9133fed69e34df72f7f191f
 category_theory.monoidal.opposite: Yes mathlib4#4850 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
 category_theory.monoidal.preadditive: Yes mathlib4#3033 986c4d5761f938b2e1c43c01f001b6d9d88c2055
 category_theory.monoidal.rigid.basic: Yes mathlib4#4563 3d7987cda72abc473c7cdbbb075170e9ac620042
