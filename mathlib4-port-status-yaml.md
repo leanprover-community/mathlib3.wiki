@@ -4723,8 +4723,8 @@ analysis.normed_space.conformal_linear_map:
     repo: leanprover-community/mathlib
 analysis.normed_space.continuous_affine_map:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/NormedSpace/ContinuousAffineMap.lean
@@ -11254,7 +11254,17 @@ data.rat.sqrt:
     commit: 46a64b5b4268c594af770c44d9e502afc6a515cb
     repo: leanprover-community/mathlib
 data.rat.star:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Rat/Star.lean
+  mathlib4_pr: 4868
   ported: false
+  source:
+    commit: 31c24aa72e7b3e5ed97a8412470e904f82b81004
+    repo: leanprover-community/mathlib
 data.rbmap.basic:
   comment:
     message: essentially already ported to Std4
@@ -15036,12 +15046,12 @@ measure_theory.measure.lebesgue.eq_haar:
     repo: leanprover-community/mathlib
 measure_theory.measure.lebesgue.integral:
   labels:
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Measure/Lebesgue/Integral.lean
-  mathlib4_pr: 4734
+  mathlib4_pr: 4868
   ported: false
   source:
     commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
@@ -16686,8 +16696,6 @@ representation_theory.Action:
     repo: leanprover-community/mathlib
 representation_theory.Rep:
   labels:
-  - color: cc317c
-    name: help-wanted
   - color: e899cd
     name: WIP
   - color: 006B75

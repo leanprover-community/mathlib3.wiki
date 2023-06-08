@@ -1722,7 +1722,7 @@ data.rat.meta_defs: 'No'
 data.rat.nnrat: Yes mathlib4#2392 b3f4f007a962e3787aa0f3b5c7942a1317f7d88e
 data.rat.order: Yes mathlib4#733 a59dad53320b73ef180174aae867addd707ef00e
 data.rat.sqrt: Yes mathlib4#1252 46a64b5b4268c594af770c44d9e502afc6a515cb
-data.rat.star: 'No'
+data.rat.star: No mathlib4#4868 31c24aa72e7b3e5ed97a8412470e904f82b81004
 data.rbmap.basic: No essentially already ported to Std4
 data.rbmap.default: No do not port default files
 data.rbtree.basic: No essentially already ported to Std4
@@ -2325,7 +2325,7 @@ measure_theory.measure.hausdorff: 'No Please wait for mathlib3#18981
 measure_theory.measure.lebesgue.basic: Yes mathlib4#4552 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.measure.lebesgue.complex: Yes mathlib4#4598 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.measure.lebesgue.eq_haar: Yes mathlib4#4666 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
-measure_theory.measure.lebesgue.integral: No mathlib4#4734 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+measure_theory.measure.lebesgue.integral: No mathlib4#4868 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.measure.measure_space: Yes mathlib4#3324 343e80208d29d2d15f8050b929aa50fe4ce71b55
 measure_theory.measure.measure_space_def: Yes mathlib4#3325 146a2eed7ad5887ade571e073d0805d2ac618043
 measure_theory.measure.mutually_singular: Yes mathlib4#3818 70a4f2197832bceab57d7f41379b2592d1110570
