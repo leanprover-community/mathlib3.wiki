@@ -817,7 +817,7 @@ analysis.special_functions.log.basic: Yes mathlib4#4019 a8b2226cfb0a79f598649205
 analysis.special_functions.log.deriv: Yes mathlib4#4669 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.special_functions.log.monotone: Yes mathlib4#4144 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 analysis.special_functions.non_integrable: Yes mathlib4#4823 55ec6e9af7d3e0043f57e394cb06a72f6275273e
-analysis.special_functions.polar_coord: 'No'
+analysis.special_functions.polar_coord: No mathlib4#4848 8f9fea08977f7e450770933ee6abb20733b47c92
 analysis.special_functions.polynomials: Yes mathlib4#3478 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.special_functions.pow.asymptotics: Yes mathlib4#4174 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 analysis.special_functions.pow.complex: Yes mathlib4#4070 4fa54b337f7d52805480306db1b1439c741848c8
