@@ -7014,7 +7014,19 @@ category_theory.monoidal.of_has_finite_products:
     commit: f153a85a8dc0a96ce9133fed69e34df72f7f191f
     repo: leanprover-community/mathlib
 category_theory.monoidal.opposite:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Opposite.lean
+  mathlib4_pr: 4850
   ported: false
+  source:
+    commit: 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
+    repo: leanprover-community/mathlib
 category_theory.monoidal.preadditive:
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Preadditive.lean
   mathlib4_pr: 3033
@@ -17773,7 +17785,19 @@ ring_theory.witt_vector.identities:
 ring_theory.witt_vector.init_tail:
   ported: false
 ring_theory.witt_vector.is_poly:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/WittVector/IsPoly.lean
+  mathlib4_pr: 4851
   ported: false
+  source:
+    commit: 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
+    repo: leanprover-community/mathlib
 ring_theory.witt_vector.isocrystal:
   ported: false
 ring_theory.witt_vector.mul_coeff:
@@ -18743,7 +18767,17 @@ topology.continuous_function.compact:
     commit: d3af0609f6db8691dffdc3e1fb7feb7da72698f2
     repo: leanprover-community/mathlib
 topology.continuous_function.ideals:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/ContinuousFunction/Ideals.lean
+  mathlib4_pr: 4852
   ported: false
+  source:
+    commit: c2258f7bf086b17eac0929d635403780c39e239f
+    repo: leanprover-community/mathlib
 topology.continuous_function.locally_constant:
   mathlib4_file: Mathlib/Topology/ContinuousFunction/LocallyConstant.lean
   mathlib4_pr: 3877

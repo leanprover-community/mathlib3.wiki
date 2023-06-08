@@ -1106,7 +1106,7 @@ category_theory.monoidal.natural_transformation: Yes mathlib4#2466 d047eb4671130
 category_theory.monoidal.of_chosen_finite_products.basic: Yes mathlib4#4115 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
 category_theory.monoidal.of_chosen_finite_products.symmetric: Yes mathlib4#4658 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
 category_theory.monoidal.of_has_finite_products: No mathlib4#4826 f153a85a8dc0a96ce9133fed69e34df72f7f191f
-category_theory.monoidal.opposite: 'No'
+category_theory.monoidal.opposite: No mathlib4#4850 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
 category_theory.monoidal.preadditive: Yes mathlib4#3033 986c4d5761f938b2e1c43c01f001b6d9d88c2055
 category_theory.monoidal.rigid.basic: Yes mathlib4#4563 3d7987cda72abc473c7cdbbb075170e9ac620042
 category_theory.monoidal.rigid.functor_category: Yes mathlib4#4647 a6275694804455fe8995bd530e86b67ddab5cff1
@@ -2794,7 +2794,7 @@ ring_theory.witt_vector.frobenius: 'No'
 ring_theory.witt_vector.frobenius_fraction_field: 'No'
 ring_theory.witt_vector.identities: 'No'
 ring_theory.witt_vector.init_tail: 'No'
-ring_theory.witt_vector.is_poly: 'No'
+ring_theory.witt_vector.is_poly: No mathlib4#4851 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
 ring_theory.witt_vector.isocrystal: 'No'
 ring_theory.witt_vector.mul_coeff: 'No'
 ring_theory.witt_vector.mul_p: 'No'
@@ -2943,7 +2943,7 @@ topology.continuous_function.basic: Yes mathlib4#2053 55d771df074d0dd020139ee1cd
 topology.continuous_function.bounded: Yes mathlib4#4075 5dc275ec639221ca4d5f56938eb966f6ad9bc89f
 topology.continuous_function.cocompact_map: Yes mathlib4#2130 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 topology.continuous_function.compact: Yes mathlib4#4183 d3af0609f6db8691dffdc3e1fb7feb7da72698f2
-topology.continuous_function.ideals: 'No'
+topology.continuous_function.ideals: No mathlib4#4852 c2258f7bf086b17eac0929d635403780c39e239f
 topology.continuous_function.locally_constant: Yes mathlib4#3877 f0339374016bccf700da0b2e0129d107c4346521
 topology.continuous_function.ordered: Yes mathlib4#2448 84dc0bd6619acaea625086d6f53cb35cdd554219
 topology.continuous_function.polynomial: Yes mathlib4#3881 a148d797a1094ab554ad4183a4ad6f130358ef64
