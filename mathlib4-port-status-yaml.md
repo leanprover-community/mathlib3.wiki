@@ -13377,10 +13377,12 @@ linear_algebra.dual:
     repo: leanprover-community/mathlib
 linear_algebra.eigenspace.basic:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/LinearAlgebra/Eigenspace/Basic.lean
   mathlib4_pr: 4842
   ported: false
@@ -13994,10 +13996,10 @@ linear_algebra.tensor_algebra.basic:
     repo: leanprover-community/mathlib
 linear_algebra.tensor_algebra.grading:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/TensorAlgebra/Grading.lean
   mathlib4_pr: 4803
   ported: false
