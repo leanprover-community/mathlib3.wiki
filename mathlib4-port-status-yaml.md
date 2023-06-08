@@ -5720,8 +5720,12 @@ category_theory.category.ulift:
     repo: leanprover-community/mathlib
 category_theory.closed.cartesian:
   labels:
+  - color: e899cd
+    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Closed/Cartesian.lean
   mathlib4_pr: 4829
   ported: false
@@ -7017,8 +7021,8 @@ category_theory.monoidal.of_has_finite_products:
     name: delegated
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/OfHasFiniteProducts.lean
   mathlib4_pr: 4826
   ported: false
