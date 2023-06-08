@@ -17820,7 +17820,19 @@ ring_theory.witt_vector.isocrystal:
 ring_theory.witt_vector.mul_coeff:
   ported: false
 ring_theory.witt_vector.mul_p:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/RingTheory/WittVector/MulP.lean
+  mathlib4_pr: 4869
   ported: false
+  source:
+    commit: 7abfbc92eec87190fba3ed3d5ec58e7c167e7144
+    repo: leanprover-community/mathlib
 ring_theory.witt_vector.structure_polynomial:
   mathlib4_file: Mathlib/RingTheory/WittVector/StructurePolynomial.lean
   mathlib4_pr: 4633

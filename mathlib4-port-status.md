@@ -2797,7 +2797,7 @@ ring_theory.witt_vector.init_tail: 'No'
 ring_theory.witt_vector.is_poly: Yes mathlib4#4851 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
 ring_theory.witt_vector.isocrystal: 'No'
 ring_theory.witt_vector.mul_coeff: 'No'
-ring_theory.witt_vector.mul_p: 'No'
+ring_theory.witt_vector.mul_p: No mathlib4#4869 7abfbc92eec87190fba3ed3d5ec58e7c167e7144
 ring_theory.witt_vector.structure_polynomial: Yes mathlib4#4633 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.witt_vector.teichmuller: Yes mathlib4#4845 c0a51cf2de54089d69301befc4c73bbc2f5c7342
 ring_theory.witt_vector.truncated: 'No'
