@@ -13381,8 +13381,6 @@ linear_algebra.eigenspace.basic:
     name: mathlib-port
   - color: 06e039
     name: ready-to-merge
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/LinearAlgebra/Eigenspace/Basic.lean
   mathlib4_pr: 4842
   ported: false
@@ -13995,14 +13993,9 @@ linear_algebra.tensor_algebra.basic:
     commit: b8d2eaa69d69ce8f03179a5cda774fc0cde984e4
     repo: leanprover-community/mathlib
 linear_algebra.tensor_algebra.grading:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/TensorAlgebra/Grading.lean
   mathlib4_pr: 4803
-  ported: false
+  ported: true
   source:
     commit: 2a7ceb0e411e459553a303d48eecdbb8553bd7ed
     repo: leanprover-community/mathlib
@@ -17757,6 +17750,8 @@ ring_theory.witt_vector.is_poly:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/RingTheory/WittVector/IsPoly.lean
   mathlib4_pr: 4851
   ported: false
