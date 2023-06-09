@@ -18684,7 +18684,17 @@ topology.category.Profinite.basic:
     commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
     repo: leanprover-community/mathlib
 topology.category.Profinite.cofiltered_limit:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/Category/Profinite/CofilteredLimit.lean
+  mathlib4_pr: 4889
   ported: false
+  source:
+    commit: 178a32653e369dce2da68dc6b2694e385d484ef1
+    repo: leanprover-community/mathlib
 topology.category.Profinite.projective:
   mathlib4_file: Mathlib/Topology/Category/Profinite/Projective.lean
   mathlib4_pr: 3746

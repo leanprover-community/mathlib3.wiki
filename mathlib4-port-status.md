@@ -2919,7 +2919,7 @@ topology.category.Compactum: Yes mathlib4#3872 f2ce6086713c78a7f880485f7917ea547
 topology.category.Locale: Yes mathlib4#4011 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 topology.category.Profinite.as_limit: Yes mathlib4#3875 d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
 topology.category.Profinite.basic: Yes mathlib4#3705 bcfa726826abd57587355b4b5b7e78ad6527b7e4
-topology.category.Profinite.cofiltered_limit: 'No'
+topology.category.Profinite.cofiltered_limit: No mathlib4#4889 178a32653e369dce2da68dc6b2694e385d484ef1
 topology.category.Profinite.projective: Yes mathlib4#3746 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 topology.category.Top.adjunctions: Yes mathlib4#4089 f7baecbb54bd0f24f228576f97b1752fc3c9b318
 topology.category.Top.basic: Yes mathlib4#4089 bcfa726826abd57587355b4b5b7e78ad6527b7e4
