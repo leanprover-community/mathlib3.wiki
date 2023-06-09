@@ -14951,7 +14951,12 @@ measure_theory.integral.integrable_on:
     commit: 8b8ba04e2f326f3f7cf24ad129beda58531ada61
     repo: leanprover-community/mathlib
 measure_theory.integral.integral_eq_improper:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean
+  mathlib4_pr: 4864
+  ported: true
+  source:
+    commit: b84aee748341da06a6d78491367e2c0e9f15e8a5
+    repo: leanprover-community/mathlib
 measure_theory.integral.interval_average:
   mathlib4_file: Mathlib/MeasureTheory/Integral/IntervalAverage.lean
   mathlib4_pr: 4783
