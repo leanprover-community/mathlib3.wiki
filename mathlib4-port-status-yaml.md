@@ -5849,6 +5849,11 @@ category_theory.closed.cartesian:
     commit: 239d882c4fb58361ee8b3b39fb2091320edef10a
     repo: leanprover-community/mathlib
 category_theory.closed.functor:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Closed/Functor.lean
   mathlib4_pr: 4922
   ported: false
@@ -8492,8 +8497,6 @@ control.monad.basic:
 control.monad.cont:
   ported: false
 control.monad.writer:
-  comment:
-    message: is ported
   ported: false
 control.random:
   comment:
