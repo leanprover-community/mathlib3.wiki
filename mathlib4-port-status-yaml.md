@@ -3903,7 +3903,12 @@ analysis.calculus.uniform_limits_deriv:
     commit: 3f655f5297b030a87d641ad4e825af8d9679eb0b
     repo: leanprover-community/mathlib
 analysis.complex.abs_max:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Complex/AbsMax.lean
+  mathlib4_pr: 4901
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.complex.arg:
   mathlib4_file: Mathlib/Analysis/Complex/Arg.lean
   mathlib4_pr: 4355
@@ -3995,7 +4000,12 @@ analysis.complex.removable_singularity:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.complex.schwarz:
+  mathlib4_file: Mathlib/Analysis/Complex/Schwarz.lean
+  mathlib4_pr: 4910
   ported: false
+  source:
+    commit: 3f655f5297b030a87d641ad4e825af8d9679eb0b
+    repo: leanprover-community/mathlib
 analysis.complex.unit_disc.basic:
   mathlib4_file: Mathlib/Analysis/Complex/UnitDisc/Basic.lean
   mathlib4_pr: 4180

@@ -614,7 +614,7 @@ analysis.calculus.series: Yes mathlib4#4657 f2ce6086713c78a7f880485f7917ea547a21
 analysis.calculus.tangent_cone: Yes mathlib4#3636 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.calculus.taylor: Yes mathlib4#4582 3a69562db5a458db8322b190ec8d9a8bbd8a5b14
 analysis.calculus.uniform_limits_deriv: Yes mathlib4#4584 3f655f5297b030a87d641ad4e825af8d9679eb0b
-analysis.complex.abs_max: 'No'
+analysis.complex.abs_max: Yes mathlib4#4901 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.complex.arg: Yes mathlib4#4355 45a46f4f03f8ae41491bf3605e8e0e363ba192fd
 analysis.complex.basic: Yes mathlib4#3930 3f655f5297b030a87d641ad4e825af8d9679eb0b
 analysis.complex.cauchy_integral: Yes mathlib4#4880 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
@@ -630,7 +630,7 @@ analysis.complex.polynomial: 'No'
 analysis.complex.re_im_topology: Yes mathlib4#4013 468b141b14016d54b479eb7a0fff1e360b7e3cf6
 analysis.complex.real_deriv: Yes mathlib4#4642 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.complex.removable_singularity: Yes mathlib4#4900 f2ce6086713c78a7f880485f7917ea547a215982
-analysis.complex.schwarz: 'No'
+analysis.complex.schwarz: No mathlib4#4910 3f655f5297b030a87d641ad4e825af8d9679eb0b
 analysis.complex.unit_disc.basic: Yes mathlib4#4180 70fd9563a21e7b963887c9360bd29b2393e6225a
 analysis.complex.upper_half_plane.basic: No mathlib4#4335 34d3797325d202bd7250431275bb871133cdb611
 analysis.complex.upper_half_plane.functions_bounded_at_infty: 'No'
