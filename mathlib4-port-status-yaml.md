@@ -1631,10 +1631,12 @@ algebra.lie.basic:
     repo: leanprover-community/mathlib
 algebra.lie.cartan_matrix:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/Lie/CartanMatrix.lean
   mathlib4_pr: 4930
   ported: false
@@ -4347,6 +4349,9 @@ analysis.convex.uniform:
     commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
     repo: leanprover-community/mathlib
 analysis.convolution:
+  labels:
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Convolution.lean
   mathlib4_pr: 4929
   ported: false
@@ -5198,7 +5203,12 @@ analysis.special_functions.gamma.bohr_mollerup:
 analysis.special_functions.gaussian:
   ported: false
 analysis.special_functions.improper_integrals:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/ImproperIntegrals.lean
+  mathlib4_pr: 4928
+  ported: true
+  source:
+    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    repo: leanprover-community/mathlib
 analysis.special_functions.integrals:
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Integrals.lean
   mathlib4_pr: 4860
@@ -5921,6 +5931,8 @@ category_theory.closed.zero:
     name: mathlib-port
   - color: 06e039
     name: ready-to-merge
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Closed/Zero.lean
   mathlib4_pr: 4921
   ported: false
@@ -12389,7 +12401,12 @@ field_theory.intermediate_field:
 field_theory.is_alg_closed.algebraic_closure:
   ported: false
 field_theory.is_alg_closed.basic:
-  ported: false
+  mathlib4_file: Mathlib/FieldTheory/IsAlgClosed/Basic.lean
+  mathlib4_pr: 4888
+  ported: true
+  source:
+    commit: 00f91228655eecdcd3ac97a7fd8dbcb139fe990a
+    repo: leanprover-community/mathlib
 field_theory.is_alg_closed.classification:
   ported: false
 field_theory.is_alg_closed.spectrum:
