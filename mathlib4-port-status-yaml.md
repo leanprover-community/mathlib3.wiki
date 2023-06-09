@@ -4718,8 +4718,8 @@ analysis.normed_space.conformal_linear_map:
     repo: leanprover-community/mathlib
 analysis.normed_space.continuous_affine_map:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/NormedSpace/ContinuousAffineMap.lean
@@ -14793,10 +14793,10 @@ measure_theory.integral.bochner:
     repo: leanprover-community/mathlib
 measure_theory.integral.circle_integral:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Integral/CircleIntegral.lean
   mathlib4_pr: 4858
   ported: false
