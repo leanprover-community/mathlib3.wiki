@@ -3507,10 +3507,10 @@ analysis.box_integral.partition.tagged:
     repo: leanprover-community/mathlib
 analysis.calculus.affine_map:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Calculus/AffineMap.lean
   mathlib4_pr: 4893
   ported: false
@@ -5217,10 +5217,10 @@ analysis.special_functions.sqrt:
     repo: leanprover-community/mathlib
 analysis.special_functions.stirling:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Stirling.lean
   mathlib4_pr: 4892
   ported: false
