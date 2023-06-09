@@ -4000,6 +4000,11 @@ analysis.complex.removable_singularity:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.complex.schwarz:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Complex/Schwarz.lean
   mathlib4_pr: 4910
   ported: false
@@ -4196,7 +4201,19 @@ analysis.convex.krein_milman:
     commit: 279297937dede7b1b3451b7b0f1786352ad011fa
     repo: leanprover-community/mathlib
 analysis.convex.measure:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/Convex/Measure.lean
+  mathlib4_pr: 4911
   ported: false
+  source:
+    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    repo: leanprover-community/mathlib
 analysis.convex.normed:
   mathlib4_file: Mathlib/Analysis/Convex/Normed.lean
   mathlib4_pr: 3626
