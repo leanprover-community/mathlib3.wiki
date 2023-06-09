@@ -617,7 +617,7 @@ analysis.calculus.uniform_limits_deriv: Yes mathlib4#4584 3f655f5297b030a87d641a
 analysis.complex.abs_max: 'No'
 analysis.complex.arg: Yes mathlib4#4355 45a46f4f03f8ae41491bf3605e8e0e363ba192fd
 analysis.complex.basic: Yes mathlib4#3930 3f655f5297b030a87d641ad4e825af8d9679eb0b
-analysis.complex.cauchy_integral: 'No'
+analysis.complex.cauchy_integral: No mathlib4#4880 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 analysis.complex.circle: Yes mathlib4#4014 ad3dfaca9ea2465198bcf58aa114401c324e29d1
 analysis.complex.conformal: Yes mathlib4#4309 468b141b14016d54b479eb7a0fff1e360b7e3cf6
 analysis.complex.isometry: Yes mathlib4#4292 ae690b0c236e488a0043f6faa8ce3546e7f2f9c5
@@ -836,7 +836,7 @@ analysis.special_functions.trigonometric.chebyshev: Yes mathlib4#3764 2c1d8ca281
 analysis.special_functions.trigonometric.complex: Yes mathlib4#4744 8f9fea08977f7e450770933ee6abb20733b47c92
 analysis.special_functions.trigonometric.complex_deriv: Yes mathlib4#4753 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.special_functions.trigonometric.deriv: Yes mathlib4#4653 2c1d8ca2812b64f88992a5294ea3dba144755cd1
-analysis.special_functions.trigonometric.euler_sine_prod: 'No'
+analysis.special_functions.trigonometric.euler_sine_prod: No mathlib4#4881 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.special_functions.trigonometric.inverse: Yes mathlib4#4037 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.special_functions.trigonometric.inverse_deriv: Yes mathlib4#4676 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.special_functions.trigonometric.series: Yes mathlib4#4717 ccf84e0d918668460a34aa19d02fe2e0e2286da0

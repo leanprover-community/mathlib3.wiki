@@ -3888,7 +3888,12 @@ analysis.complex.basic:
     commit: 3f655f5297b030a87d641ad4e825af8d9679eb0b
     repo: leanprover-community/mathlib
 analysis.complex.cauchy_integral:
+  mathlib4_file: Mathlib/Analysis/Complex/CauchyIntegral.lean
+  mathlib4_pr: 4880
   ported: false
+  source:
+    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    repo: leanprover-community/mathlib
 analysis.complex.circle:
   mathlib4_file: Mathlib/Analysis/Complex/Circle.lean
   mathlib4_pr: 4014
@@ -5259,7 +5264,17 @@ analysis.special_functions.trigonometric.deriv:
     commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
     repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.euler_sine_prod:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/EulerSineProd.lean
+  mathlib4_pr: 4881
   ported: false
+  source:
+    commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
+    repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.inverse:
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Inverse.lean
   mathlib4_pr: 4037
