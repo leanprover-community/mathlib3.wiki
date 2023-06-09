@@ -1630,15 +1630,25 @@ algebra.lie.basic:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
 algebra.lie.cartan_matrix:
-  ported: false
-algebra.lie.cartan_subalgebra:
   labels:
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
+  mathlib4_file: Mathlib/Algebra/Lie/CartanMatrix.lean
+  mathlib4_pr: 4930
+  ported: false
+  source:
+    commit: 65ec59902eb17e4ab7da8d7e3d0bd9774d1b8b99
+    repo: leanprover-community/mathlib
+algebra.lie.cartan_subalgebra:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Lie/CartanSubalgebra.lean
-  mathlib4_pr: 4925
+  mathlib4_pr: 4930
   ported: false
   source:
     commit: 938fead7abdc0cbbca8eba7a1052865a169dc102
@@ -4352,12 +4362,12 @@ analysis.fourier.add_circle:
   ported: false
 analysis.fourier.fourier_transform:
   labels:
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Fourier/FourierTransform.lean
-  mathlib4_pr: 4927
+  mathlib4_pr: 4930
   ported: false
   source:
     commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
@@ -5199,10 +5209,10 @@ analysis.special_functions.gaussian:
   ported: false
 analysis.special_functions.improper_integrals:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/ImproperIntegrals.lean
   mathlib4_pr: 4928
   ported: false
@@ -12395,10 +12405,10 @@ field_theory.is_alg_closed.algebraic_closure:
   ported: false
 field_theory.is_alg_closed.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/FieldTheory/IsAlgClosed/Basic.lean
   mathlib4_pr: 4888
   ported: false
