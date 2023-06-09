@@ -622,7 +622,7 @@ analysis.complex.circle: Yes mathlib4#4014 ad3dfaca9ea2465198bcf58aa114401c324e2
 analysis.complex.conformal: Yes mathlib4#4309 468b141b14016d54b479eb7a0fff1e360b7e3cf6
 analysis.complex.isometry: Yes mathlib4#4292 ae690b0c236e488a0043f6faa8ce3546e7f2f9c5
 analysis.complex.liouville: Yes mathlib4#4894 f2ce6086713c78a7f880485f7917ea547a215982
-analysis.complex.locally_uniform_limit: No mathlib4#4906 fe44cd36149e675eb5dec87acc7e8f1d6568e081
+analysis.complex.locally_uniform_limit: 'No'
 analysis.complex.open_mapping: 'No'
 analysis.complex.operator_norm: Yes mathlib4#4065 468b141b14016d54b479eb7a0fff1e360b7e3cf6
 analysis.complex.phragmen_lindelof: 'No'
@@ -738,7 +738,7 @@ analysis.normed.order.upper_lower: Yes mathlib4#3409 992efbda6f85a5c9074375d3c7c
 analysis.normed.ring.seminorm: Yes mathlib4#3211 7ea604785a41a0681eac70c5a82372493dbefc68
 analysis.normed_space.M_structure: Yes mathlib4#2915 d11893b411025250c8e61ff2f12ccbd7ee35ab15
 analysis.normed_space.add_torsor: Yes mathlib4#3477 837f72de63ad6cd96519cde5f1ffd5ed8d280ad0
-analysis.normed_space.add_torsor_bases: 'No'
+analysis.normed_space.add_torsor_bases: Yes mathlib4#4903 2f4cdce0c2f2f3b8cd58f05d556d03b468e1eb2e
 analysis.normed_space.affine_isometry: Yes mathlib4#3651 f0c8bf9245297a541f468be517f1bde6195105e9
 analysis.normed_space.algebra: 'No'
 analysis.normed_space.ball_action: Yes mathlib4#3513 3339976e2bcae9f1c81e620836d1eb736e3c4700
@@ -2287,7 +2287,7 @@ measure_theory.integral.bochner: Yes mathlib4#4590 8f9fea08977f7e450770933ee6abb
 measure_theory.integral.circle_integral: Yes mathlib4#4858 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 measure_theory.integral.circle_transform: 'No'
 measure_theory.integral.divergence_theorem: Yes mathlib4#4814 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
-measure_theory.integral.exp_decay: No mathlib4#4905 d4817f8867c368d6c5571f7379b3888aaec1d95a
+measure_theory.integral.exp_decay: 'No'
 measure_theory.integral.fund_thm_calculus: Yes mathlib4#4773 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 measure_theory.integral.integrable_on: Yes mathlib4#4520 8b8ba04e2f326f3f7cf24ad129beda58531ada61
 measure_theory.integral.integral_eq_improper: Yes mathlib4#4864 b84aee748341da06a6d78491367e2c0e9f15e8a5
@@ -2919,7 +2919,7 @@ topology.category.Compactum: Yes mathlib4#3872 f2ce6086713c78a7f880485f7917ea547
 topology.category.Locale: Yes mathlib4#4011 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 topology.category.Profinite.as_limit: Yes mathlib4#3875 d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
 topology.category.Profinite.basic: Yes mathlib4#3705 bcfa726826abd57587355b4b5b7e78ad6527b7e4
-topology.category.Profinite.cofiltered_limit: No mathlib4#4889 178a32653e369dce2da68dc6b2694e385d484ef1
+topology.category.Profinite.cofiltered_limit: 'No'
 topology.category.Profinite.projective: Yes mathlib4#3746 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 topology.category.Top.adjunctions: Yes mathlib4#4089 f7baecbb54bd0f24f228576f97b1752fc3c9b318
 topology.category.Top.basic: Yes mathlib4#4089 bcfa726826abd57587355b4b5b7e78ad6527b7e4

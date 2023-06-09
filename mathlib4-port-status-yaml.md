@@ -3959,17 +3959,7 @@ analysis.complex.liouville:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.complex.locally_uniform_limit:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Analysis/Complex/LocallyUniformLimit.lean
-  mathlib4_pr: 4906
   ported: false
-  source:
-    commit: fe44cd36149e675eb5dec87acc7e8f1d6568e081
-    repo: leanprover-community/mathlib
 analysis.complex.open_mapping:
   ported: false
 analysis.complex.operator_norm:
@@ -4716,7 +4706,12 @@ analysis.normed_space.add_torsor:
     commit: 837f72de63ad6cd96519cde5f1ffd5ed8d280ad0
     repo: leanprover-community/mathlib
 analysis.normed_space.add_torsor_bases:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/AddTorsorBases.lean
+  mathlib4_pr: 4903
+  ported: true
+  source:
+    commit: 2f4cdce0c2f2f3b8cd58f05d556d03b468e1eb2e
+    repo: leanprover-community/mathlib
 analysis.normed_space.affine_isometry:
   mathlib4_file: Mathlib/Analysis/NormedSpace/AffineIsometry.lean
   mathlib4_pr: 3651
@@ -14657,8 +14652,8 @@ measure_theory.function.ae_measurable_sequence:
     repo: leanprover-community/mathlib
 measure_theory.function.conditional_expectation.basic:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean
@@ -14932,17 +14927,7 @@ measure_theory.integral.divergence_theorem:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
 measure_theory.integral.exp_decay:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/MeasureTheory/Integral/ExpDecay.lean
-  mathlib4_pr: 4905
   ported: false
-  source:
-    commit: d4817f8867c368d6c5571f7379b3888aaec1d95a
-    repo: leanprover-community/mathlib
 measure_theory.integral.fund_thm_calculus:
   mathlib4_file: Mathlib/MeasureTheory/Integral/FundThmCalculus.lean
   mathlib4_pr: 4773
@@ -18841,17 +18826,7 @@ topology.category.Profinite.basic:
     commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
     repo: leanprover-community/mathlib
 topology.category.Profinite.cofiltered_limit:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Topology/Category/Profinite/CofilteredLimit.lean
-  mathlib4_pr: 4889
   ported: false
-  source:
-    commit: 178a32653e369dce2da68dc6b2694e385d484ef1
-    repo: leanprover-community/mathlib
 topology.category.Profinite.projective:
   mathlib4_file: Mathlib/Topology/Category/Profinite/Projective.lean
   mathlib4_pr: 3746
