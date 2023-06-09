@@ -12227,7 +12227,17 @@ field_theory.finiteness:
     commit: 039a089d2a4b93c761b234f3e5f5aeb752bac60f
     repo: leanprover-community/mathlib
 field_theory.fixed:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/FieldTheory/Fixed.lean
+  mathlib4_pr: 4890
   ported: false
+  source:
+    commit: 039a089d2a4b93c761b234f3e5f5aeb752bac60f
+    repo: leanprover-community/mathlib
 field_theory.galois:
   ported: false
 field_theory.intermediate_field:
