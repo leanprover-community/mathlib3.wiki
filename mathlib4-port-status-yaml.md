@@ -1679,10 +1679,10 @@ algebra.lie.matrix:
     repo: leanprover-community/mathlib
 algebra.lie.nilpotent:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Lie/Nilpotent.lean
   mathlib4_pr: 4919
   ported: false
@@ -14907,10 +14907,10 @@ measure_theory.group.geometry_of_numbers:
     repo: leanprover-community/mathlib
 measure_theory.group.integration:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Group/Integration.lean
   mathlib4_pr: 4694
   ported: false
