@@ -5741,19 +5741,7 @@ category_theory.category.ulift:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
     repo: leanprover-community/mathlib
 category_theory.closed.cartesian:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/CategoryTheory/Closed/Cartesian.lean
-  mathlib4_pr: 4829
   ported: false
-  source:
-    commit: 239d882c4fb58361ee8b3b39fb2091320edef10a
-    repo: leanprover-community/mathlib
 category_theory.closed.functor:
   ported: false
 category_theory.closed.functor_category:
@@ -14801,17 +14789,7 @@ measure_theory.integral.bochner:
     commit: 8f9fea08977f7e450770933ee6abb20733b47c92
     repo: leanprover-community/mathlib
 measure_theory.integral.circle_integral:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/MeasureTheory/Integral/CircleIntegral.lean
-  mathlib4_pr: 4858
   ported: false
-  source:
-    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
-    repo: leanprover-community/mathlib
 measure_theory.integral.circle_transform:
   ported: false
 measure_theory.integral.divergence_theorem:

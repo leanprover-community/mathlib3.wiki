@@ -907,7 +907,7 @@ category_theory.category.galois_connection: Yes mathlib4#2440 d82b87871d9a274884
 category_theory.category.pairwise: Yes mathlib4#2534 d82b87871d9a274884dff5263fa4f5d93bcce1d6
 category_theory.category.preorder: Yes mathlib4#2206 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.category.ulift: Yes mathlib4#2312 32253a1a1071173b33dc7d6a218cf722c6feb514
-category_theory.closed.cartesian: No mathlib4#4829 239d882c4fb58361ee8b3b39fb2091320edef10a
+category_theory.closed.cartesian: 'No'
 category_theory.closed.functor: 'No'
 category_theory.closed.functor_category: Yes mathlib4#4686 0caf3701139ef2e69c215717665361cda205a90b
 category_theory.closed.ideal: 'No'
@@ -2284,7 +2284,7 @@ measure_theory.group.pointwise: Yes mathlib4#3914 66f7114a1d5cba41c47d417a034bbb
 measure_theory.group.prod: Yes mathlib4#4502 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.integral.average: Yes mathlib4#4709 f2ce6086713c78a7f880485f7917ea547a215982
 measure_theory.integral.bochner: Yes mathlib4#4590 8f9fea08977f7e450770933ee6abb20733b47c92
-measure_theory.integral.circle_integral: No mathlib4#4858 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+measure_theory.integral.circle_integral: 'No'
 measure_theory.integral.circle_transform: 'No'
 measure_theory.integral.divergence_theorem: Yes mathlib4#4814 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 measure_theory.integral.exp_decay: 'No'
