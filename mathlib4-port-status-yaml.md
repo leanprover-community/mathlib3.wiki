@@ -1632,7 +1632,17 @@ algebra.lie.basic:
 algebra.lie.cartan_matrix:
   ported: false
 algebra.lie.cartan_subalgebra:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Lie/CartanSubalgebra.lean
+  mathlib4_pr: 4925
   ported: false
+  source:
+    commit: 938fead7abdc0cbbca8eba7a1052865a169dc102
+    repo: leanprover-community/mathlib
 algebra.lie.character:
   mathlib4_file: Mathlib/Algebra/Lie/Character.lean
   mathlib4_pr: 4683
@@ -1655,7 +1665,17 @@ algebra.lie.direct_sum:
     commit: c0cc689babd41c0e9d5f02429211ffbe2403472a
     repo: leanprover-community/mathlib
 algebra.lie.engel:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Lie/Engel.lean
+  mathlib4_pr: 4926
   ported: false
+  source:
+    commit: 210657c4ea4a4a7b234392f70a3a2a83346dfa90
+    repo: leanprover-community/mathlib
 algebra.lie.free:
   mathlib4_file: Mathlib/Algebra/Lie/Free.lean
   mathlib4_pr: 4863
