@@ -5849,7 +5849,12 @@ category_theory.closed.cartesian:
     commit: 239d882c4fb58361ee8b3b39fb2091320edef10a
     repo: leanprover-community/mathlib
 category_theory.closed.functor:
+  mathlib4_file: Mathlib/CategoryTheory/Closed/Functor.lean
+  mathlib4_pr: 4922
   ported: false
+  source:
+    commit: cea27692b3fdeb328a2ddba6aabf181754543184
+    repo: leanprover-community/mathlib
 category_theory.closed.functor_category:
   mathlib4_file: Mathlib/CategoryTheory/Closed/FunctorCategory.lean
   mathlib4_pr: 4686
@@ -5868,6 +5873,8 @@ category_theory.closed.monoidal:
     repo: leanprover-community/mathlib
 category_theory.closed.types:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Closed/Types.lean
@@ -5877,7 +5884,17 @@ category_theory.closed.types:
     commit: 024a4231815538ac739f52d08dd20a55da0d6b23
     repo: leanprover-community/mathlib
 category_theory.closed.zero:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Closed/Zero.lean
+  mathlib4_pr: 4921
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.cofiltered_system:
   mathlib4_file: Mathlib/CategoryTheory/CofilteredSystem.lean
   mathlib4_pr: 3977

@@ -908,12 +908,12 @@ category_theory.category.pairwise: Yes mathlib4#2534 d82b87871d9a274884dff5263fa
 category_theory.category.preorder: Yes mathlib4#2206 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.category.ulift: Yes mathlib4#2312 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.closed.cartesian: Yes mathlib4#4829 239d882c4fb58361ee8b3b39fb2091320edef10a
-category_theory.closed.functor: 'No'
+category_theory.closed.functor: No mathlib4#4922 cea27692b3fdeb328a2ddba6aabf181754543184
 category_theory.closed.functor_category: Yes mathlib4#4686 0caf3701139ef2e69c215717665361cda205a90b
 category_theory.closed.ideal: 'No'
 category_theory.closed.monoidal: Yes mathlib4#3002 0caf3701139ef2e69c215717665361cda205a90b
 category_theory.closed.types: No mathlib4#4918 024a4231815538ac739f52d08dd20a55da0d6b23
-category_theory.closed.zero: 'No'
+category_theory.closed.zero: No mathlib4#4921 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.cofiltered_system: Yes mathlib4#3977 178a32653e369dce2da68dc6b2694e385d484ef1
 category_theory.comm_sq: Yes mathlib4#2322 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.comma: Yes mathlib4#2260 8a318021995877a44630c898d0b2bc376fceef3b
