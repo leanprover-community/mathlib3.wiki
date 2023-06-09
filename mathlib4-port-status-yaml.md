@@ -12289,10 +12289,12 @@ field_theory.finiteness:
     repo: leanprover-community/mathlib
 field_theory.fixed:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/FieldTheory/Fixed.lean
   mathlib4_pr: 4890
   ported: false
@@ -14924,12 +14926,10 @@ measure_theory.integral.circle_integral:
     repo: leanprover-community/mathlib
 measure_theory.integral.circle_transform:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Integral/CircleTransform.lean
   mathlib4_pr: 4908
   ported: false
