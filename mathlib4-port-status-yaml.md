@@ -4006,10 +4006,10 @@ analysis.complex.removable_singularity:
     repo: leanprover-community/mathlib
 analysis.complex.schwarz:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Complex/Schwarz.lean
   mathlib4_pr: 4910
   ported: false
@@ -4207,10 +4207,10 @@ analysis.convex.krein_milman:
     repo: leanprover-community/mathlib
 analysis.convex.measure:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Convex/Measure.lean
   mathlib4_pr: 4911
   ported: false
@@ -15004,7 +15004,17 @@ measure_theory.integral.interval_integral:
     commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
     repo: leanprover-community/mathlib
 measure_theory.integral.layercake:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/MeasureTheory/Integral/Layercake.lean
+  mathlib4_pr: 4913
   ported: false
+  source:
+    commit: 08a4542bec7242a5c60f179e4e49de8c0d677b1b
+    repo: leanprover-community/mathlib
 measure_theory.integral.lebesgue:
   mathlib4_file: Mathlib/MeasureTheory/Integral/Lebesgue.lean
   mathlib4_pr: 4058

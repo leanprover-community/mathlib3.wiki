@@ -2293,7 +2293,7 @@ measure_theory.integral.integrable_on: Yes mathlib4#4520 8b8ba04e2f326f3f7cf24ad
 measure_theory.integral.integral_eq_improper: Yes mathlib4#4864 b84aee748341da06a6d78491367e2c0e9f15e8a5
 measure_theory.integral.interval_average: Yes mathlib4#4783 9003f28797c0664a49e4179487267c494477d853
 measure_theory.integral.interval_integral: Yes mathlib4#4710 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
-measure_theory.integral.layercake: 'No'
+measure_theory.integral.layercake: No mathlib4#4913 08a4542bec7242a5c60f179e4e49de8c0d677b1b
 measure_theory.integral.lebesgue: Yes mathlib4#4058 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.integral.lebesgue_normed_space: Yes mathlib4#4189 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.integral.mean_inequalities: Yes mathlib4#4337 13bf7613c96a9fd66a81b9020a82cad9a6ea1fcf
