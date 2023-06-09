@@ -14839,6 +14839,8 @@ measure_theory.integral.integrable_on:
     repo: leanprover-community/mathlib
 measure_theory.integral.integral_eq_improper:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean
@@ -16628,7 +16630,12 @@ probability.integration:
     commit: 2f8347015b12b0864dfaf366ec4909eb70c78740
     repo: leanprover-community/mathlib
 probability.kernel.basic:
+  mathlib4_file: Mathlib/Probability/Kernel/Basic.lean
+  mathlib4_pr: 4879
   ported: false
+  source:
+    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    repo: leanprover-community/mathlib
 probability.kernel.composition:
   ported: false
 probability.kernel.cond_cdf:
