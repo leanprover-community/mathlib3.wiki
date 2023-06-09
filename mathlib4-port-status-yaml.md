@@ -3959,7 +3959,12 @@ analysis.complex.liouville:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.complex.locally_uniform_limit:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Complex/LocallyUniformLimit.lean
+  mathlib4_pr: 4906
+  ported: true
+  source:
+    commit: fe44cd36149e675eb5dec87acc7e8f1d6568e081
+    repo: leanprover-community/mathlib
 analysis.complex.open_mapping:
   ported: false
 analysis.complex.operator_norm:
@@ -14918,7 +14923,19 @@ measure_theory.integral.circle_integral:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
 measure_theory.integral.circle_transform:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/MeasureTheory/Integral/CircleTransform.lean
+  mathlib4_pr: 4908
   ported: false
+  source:
+    commit: d11893b411025250c8e61ff2f12ccbd7ee35ab15
+    repo: leanprover-community/mathlib
 measure_theory.integral.divergence_theorem:
   mathlib4_file: Mathlib/MeasureTheory/Integral/DivergenceTheorem.lean
   mathlib4_pr: 4814
@@ -14927,7 +14944,12 @@ measure_theory.integral.divergence_theorem:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
 measure_theory.integral.exp_decay:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Integral/ExpDecay.lean
+  mathlib4_pr: 4905
+  ported: true
+  source:
+    commit: d4817f8867c368d6c5571f7379b3888aaec1d95a
+    repo: leanprover-community/mathlib
 measure_theory.integral.fund_thm_calculus:
   mathlib4_file: Mathlib/MeasureTheory/Integral/FundThmCalculus.lean
   mathlib4_pr: 4773
@@ -18826,7 +18848,12 @@ topology.category.Profinite.basic:
     commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
     repo: leanprover-community/mathlib
 topology.category.Profinite.cofiltered_limit:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Category/Profinite/CofilteredLimit.lean
+  mathlib4_pr: 4889
+  ported: true
+  source:
+    commit: 178a32653e369dce2da68dc6b2694e385d484ef1
+    repo: leanprover-community/mathlib
 topology.category.Profinite.projective:
   mathlib4_file: Mathlib/Topology/Category/Profinite/Projective.lean
   mathlib4_pr: 3746
