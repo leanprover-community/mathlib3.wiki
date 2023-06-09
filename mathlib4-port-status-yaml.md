@@ -4347,8 +4347,8 @@ analysis.fourier.add_circle:
   ported: false
 analysis.fourier.fourier_transform:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Fourier/FourierTransform.lean
