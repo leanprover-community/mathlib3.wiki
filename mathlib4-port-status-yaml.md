@@ -15519,17 +15519,7 @@ number_theory.bernoulli:
     commit: 2196ab363eb097c008d4497125e0dde23fb36db2
     repo: leanprover-community/mathlib
 number_theory.bernoulli_polynomials:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/NumberTheory/BernoulliPolynomials.lean
-  mathlib4_pr: 4352
   ported: false
-  source:
-    commit: ca3d21f7f4fd613c2a3c54ac7871163e1e5ecb3a
-    repo: leanprover-community/mathlib
 number_theory.bertrand:
   labels:
   - color: cc317c
