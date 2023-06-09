@@ -2974,6 +2974,8 @@ algebraic_geometry.Spec:
     name: awaiting-author
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/AlgebraicGeometry/Spec.lean
   mathlib4_pr: 4599
   ported: false
