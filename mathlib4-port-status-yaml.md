@@ -624,8 +624,6 @@ algebra.category.Semigroup.basic:
   labels:
   - color: cc317c
     name: help-wanted
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Category/Semigroup/Basic.lean
@@ -3940,14 +3938,9 @@ analysis.complex.isometry:
     commit: ae690b0c236e488a0043f6faa8ce3546e7f2f9c5
     repo: leanprover-community/mathlib
 analysis.complex.liouville:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Complex/Liouville.lean
   mathlib4_pr: 4894
-  ported: false
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
@@ -3981,14 +3974,9 @@ analysis.complex.real_deriv:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
 analysis.complex.removable_singularity:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Complex/RemovableSingularity.lean
   mathlib4_pr: 4900
-  ported: false
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
@@ -5374,14 +5362,9 @@ analysis.subadditive:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.sum_integral_comparisons:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/SumIntegralComparisons.lean
   mathlib4_pr: 4902
-  ported: false
+  ported: true
   source:
     commit: 9003f28797c0664a49e4179487267c494477d853
     repo: leanprover-community/mathlib
@@ -14935,7 +14918,19 @@ measure_theory.integral.divergence_theorem:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
 measure_theory.integral.exp_decay:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/MeasureTheory/Integral/ExpDecay.lean
+  mathlib4_pr: 4905
   ported: false
+  source:
+    commit: d4817f8867c368d6c5571f7379b3888aaec1d95a
+    repo: leanprover-community/mathlib
 measure_theory.integral.fund_thm_calculus:
   mathlib4_file: Mathlib/MeasureTheory/Integral/FundThmCalculus.lean
   mathlib4_pr: 4773
@@ -17321,8 +17316,6 @@ ring_theory.jacobson:
   labels:
   - color: cc317c
     name: help-wanted
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   - color: f99094
@@ -17949,8 +17942,6 @@ ring_theory.valuation.valuation_subring:
   labels:
   - color: cc317c
     name: help-wanted
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   - color: f99094
@@ -19841,8 +19832,6 @@ topology.sheaves.operations:
   labels:
   - color: cc317c
     name: help-wanted
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
