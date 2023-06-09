@@ -3506,7 +3506,19 @@ analysis.box_integral.partition.tagged:
     commit: 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
     repo: leanprover-community/mathlib
 analysis.calculus.affine_map:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/Calculus/AffineMap.lean
+  mathlib4_pr: 4893
   ported: false
+  source:
+    commit: 839b92fedff9981cf3fe1c1f623e04b0d127f57c
+    repo: leanprover-community/mathlib
 analysis.calculus.bump_function_findim:
   ported: false
 analysis.calculus.bump_function_inner:
@@ -3918,7 +3930,17 @@ analysis.complex.isometry:
     commit: ae690b0c236e488a0043f6faa8ce3546e7f2f9c5
     repo: leanprover-community/mathlib
 analysis.complex.liouville:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Complex/Liouville.lean
+  mathlib4_pr: 4894
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.complex.locally_uniform_limit:
   ported: false
 analysis.complex.open_mapping:
@@ -4736,7 +4758,12 @@ analysis.normed_space.conformal_linear_map:
     commit: d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
     repo: leanprover-community/mathlib
 analysis.normed_space.continuous_affine_map:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/ContinuousAffineMap.lean
+  mathlib4_pr: 4867
+  ported: true
+  source:
+    commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
+    repo: leanprover-community/mathlib
 analysis.normed_space.continuous_linear_map:
   mathlib4_file: Mathlib/Analysis/NormedSpace/ContinuousLinearMap.lean
   mathlib4_pr: 3381
@@ -5196,8 +5223,6 @@ analysis.special_functions.stirling:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Stirling.lean
   mathlib4_pr: 4892
   ported: false

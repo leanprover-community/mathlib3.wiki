@@ -560,7 +560,7 @@ analysis.box_integral.partition.measure: Yes mathlib4#4611 fd5edc43dc4f10b85abfe
 analysis.box_integral.partition.split: Yes mathlib4#3658 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
 analysis.box_integral.partition.subbox_induction: Yes mathlib4#4045 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.box_integral.partition.tagged: Yes mathlib4#3669 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
-analysis.calculus.affine_map: 'No'
+analysis.calculus.affine_map: No mathlib4#4893 839b92fedff9981cf3fe1c1f623e04b0d127f57c
 analysis.calculus.bump_function_findim: 'No'
 analysis.calculus.bump_function_inner: Yes mathlib4#4745 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.conformal.inner_product: Yes mathlib4#4389 46b633fd842bef9469441c0209906f6dddd2b4f5
@@ -621,7 +621,7 @@ analysis.complex.cauchy_integral: Yes mathlib4#4880 fd5edc43dc4f10b85abfe544b88f
 analysis.complex.circle: Yes mathlib4#4014 ad3dfaca9ea2465198bcf58aa114401c324e29d1
 analysis.complex.conformal: Yes mathlib4#4309 468b141b14016d54b479eb7a0fff1e360b7e3cf6
 analysis.complex.isometry: Yes mathlib4#4292 ae690b0c236e488a0043f6faa8ce3546e7f2f9c5
-analysis.complex.liouville: 'No'
+analysis.complex.liouville: No mathlib4#4894 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.complex.locally_uniform_limit: 'No'
 analysis.complex.open_mapping: 'No'
 analysis.complex.operator_norm: Yes mathlib4#4065 468b141b14016d54b479eb7a0fff1e360b7e3cf6
@@ -750,7 +750,7 @@ analysis.normed_space.compact_operator: Yes mathlib4#3805 f0c8bf9245297a541f468b
 analysis.normed_space.complemented: Yes mathlib4#4131 3397560e65278e5f31acefcdea63138bd53d1cd4
 analysis.normed_space.completion: Yes mathlib4#4072 d3af0609f6db8691dffdc3e1fb7feb7da72698f2
 analysis.normed_space.conformal_linear_map: Yes mathlib4#3648 d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
-analysis.normed_space.continuous_affine_map: 'No'
+analysis.normed_space.continuous_affine_map: Yes mathlib4#4867 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 analysis.normed_space.continuous_linear_map: Yes mathlib4#3381 e0e2f10d64d8a5fd11140de398eaa1322eb46c07
 analysis.normed_space.dual: Yes mathlib4#4310 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.normed_space.dual_number: Yes mathlib4#4627 806c0bb86f6128cfa2f702285727518eb5244390
