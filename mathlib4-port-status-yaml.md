@@ -3933,10 +3933,10 @@ analysis.complex.isometry:
     repo: leanprover-community/mathlib
 analysis.complex.liouville:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Complex/Liouville.lean
   mathlib4_pr: 4894
   ported: false
@@ -3973,7 +3973,19 @@ analysis.complex.real_deriv:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
 analysis.complex.removable_singularity:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/Complex/RemovableSingularity.lean
+  mathlib4_pr: 4900
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.complex.schwarz:
   ported: false
 analysis.complex.unit_disc.basic:
@@ -14627,7 +14639,17 @@ measure_theory.function.ae_measurable_sequence:
     commit: d003c55042c3cd08aefd1ae9a42ef89441cdaaf3
     repo: leanprover-community/mathlib
 measure_theory.function.conditional_expectation.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean
+  mathlib4_pr: 4898
   ported: false
+  source:
+    commit: 00abe0695d8767201e6d008afa22393978bb324d
+    repo: leanprover-community/mathlib
 measure_theory.function.conditional_expectation.indicator:
   ported: false
 measure_theory.function.conditional_expectation.real:
@@ -14914,6 +14936,8 @@ measure_theory.integral.integral_eq_improper:
     name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean
   mathlib4_pr: 4864
   ported: false
