@@ -5931,8 +5931,6 @@ category_theory.closed.zero:
     name: mathlib-port
   - color: 06e039
     name: ready-to-merge
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/CategoryTheory/Closed/Zero.lean
   mathlib4_pr: 4921
   ported: false
