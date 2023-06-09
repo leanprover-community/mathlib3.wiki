@@ -14951,19 +14951,7 @@ measure_theory.integral.integrable_on:
     commit: 8b8ba04e2f326f3f7cf24ad129beda58531ada61
     repo: leanprover-community/mathlib
 measure_theory.integral.integral_eq_improper:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean
-  mathlib4_pr: 4864
   ported: false
-  source:
-    commit: b84aee748341da06a6d78491367e2c0e9f15e8a5
-    repo: leanprover-community/mathlib
 measure_theory.integral.interval_average:
   mathlib4_file: Mathlib/MeasureTheory/Integral/IntervalAverage.lean
   mathlib4_pr: 4783
@@ -18042,8 +18030,8 @@ ring_theory.witt_vector.truncated:
   ported: false
 ring_theory.witt_vector.verschiebung:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/WittVector/Verschiebung.lean
@@ -18761,6 +18749,15 @@ topology.bases:
 topology.basic:
   mathlib4_file: Mathlib/Topology/Basic.lean
   mathlib4_pr: 1826
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: acff3f
+      name: easy
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4904
   ported: true
   source:
     commit: e8da5f215e815d9ed3455f0216ef52b53e05438a
@@ -18978,6 +18975,8 @@ topology.continuous_function.basic:
   mathlib4_pr: 2053
   mathlib4_sync_prs:
   - labels:
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 4882
@@ -19978,6 +19977,8 @@ topology.subset_properties:
   mathlib4_pr: 1913
   mathlib4_sync_prs:
   - labels:
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 4882
