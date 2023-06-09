@@ -622,7 +622,7 @@ analysis.complex.circle: Yes mathlib4#4014 ad3dfaca9ea2465198bcf58aa114401c324e2
 analysis.complex.conformal: Yes mathlib4#4309 468b141b14016d54b479eb7a0fff1e360b7e3cf6
 analysis.complex.isometry: Yes mathlib4#4292 ae690b0c236e488a0043f6faa8ce3546e7f2f9c5
 analysis.complex.liouville: Yes mathlib4#4894 f2ce6086713c78a7f880485f7917ea547a215982
-analysis.complex.locally_uniform_limit: 'No'
+analysis.complex.locally_uniform_limit: No mathlib4#4906 fe44cd36149e675eb5dec87acc7e8f1d6568e081
 analysis.complex.open_mapping: 'No'
 analysis.complex.operator_norm: Yes mathlib4#4065 468b141b14016d54b479eb7a0fff1e360b7e3cf6
 analysis.complex.phragmen_lindelof: 'No'

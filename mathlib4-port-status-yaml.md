@@ -3734,6 +3734,15 @@ analysis.calculus.fderiv.mul:
 analysis.calculus.fderiv.prod:
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Prod.lean
   mathlib4_pr: 4208
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: acff3f
+      name: easy
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4904
   ported: true
   source:
     commit: e3fb84046afd187b710170887195d50bada934ee
@@ -3945,7 +3954,19 @@ analysis.complex.liouville:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.complex.locally_uniform_limit:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/Complex/LocallyUniformLimit.lean
+  mathlib4_pr: 4906
   ported: false
+  source:
+    commit: fe44cd36149e675eb5dec87acc7e8f1d6568e081
+    repo: leanprover-community/mathlib
 analysis.complex.open_mapping:
   ported: false
 analysis.complex.operator_norm:
@@ -18828,8 +18849,8 @@ topology.category.Profinite.basic:
     repo: leanprover-community/mathlib
 topology.category.Profinite.cofiltered_limit:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/Category/Profinite/CofilteredLimit.lean
