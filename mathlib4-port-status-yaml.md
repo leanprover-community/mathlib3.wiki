@@ -3885,8 +3885,8 @@ analysis.calculus.uniform_limits_deriv:
     repo: leanprover-community/mathlib
 analysis.complex.abs_max:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Complex/AbsMax.lean
@@ -14923,8 +14923,6 @@ measure_theory.integral.exp_decay:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Integral/ExpDecay.lean
   mathlib4_pr: 4905
   ported: false
