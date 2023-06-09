@@ -836,7 +836,7 @@ analysis.special_functions.trigonometric.chebyshev: Yes mathlib4#3764 2c1d8ca281
 analysis.special_functions.trigonometric.complex: Yes mathlib4#4744 8f9fea08977f7e450770933ee6abb20733b47c92
 analysis.special_functions.trigonometric.complex_deriv: Yes mathlib4#4753 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.special_functions.trigonometric.deriv: Yes mathlib4#4653 2c1d8ca2812b64f88992a5294ea3dba144755cd1
-analysis.special_functions.trigonometric.euler_sine_prod: 'No'
+analysis.special_functions.trigonometric.euler_sine_prod: Yes mathlib4#4881 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.special_functions.trigonometric.inverse: Yes mathlib4#4037 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.special_functions.trigonometric.inverse_deriv: Yes mathlib4#4676 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.special_functions.trigonometric.series: Yes mathlib4#4717 ccf84e0d918668460a34aa19d02fe2e0e2286da0

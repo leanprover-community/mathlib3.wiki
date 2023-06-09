@@ -5264,7 +5264,12 @@ analysis.special_functions.trigonometric.deriv:
     commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
     repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.euler_sine_prod:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/EulerSineProd.lean
+  mathlib4_pr: 4881
+  ported: true
+  source:
+    commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
+    repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.inverse:
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Inverse.lean
   mathlib4_pr: 4037
