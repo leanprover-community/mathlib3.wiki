@@ -4699,7 +4699,19 @@ analysis.normed_space.add_torsor:
     commit: 837f72de63ad6cd96519cde5f1ffd5ed8d280ad0
     repo: leanprover-community/mathlib
 analysis.normed_space.add_torsor_bases:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/NormedSpace/AddTorsorBases.lean
+  mathlib4_pr: 4903
   ported: false
+  source:
+    commit: 2f4cdce0c2f2f3b8cd58f05d556d03b468e1eb2e
+    repo: leanprover-community/mathlib
 analysis.normed_space.affine_isometry:
   mathlib4_file: Mathlib/Analysis/NormedSpace/AffineIsometry.lean
   mathlib4_pr: 3651
@@ -5364,8 +5376,6 @@ analysis.sum_integral_comparisons:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/SumIntegralComparisons.lean
   mathlib4_pr: 4902
   ported: false
