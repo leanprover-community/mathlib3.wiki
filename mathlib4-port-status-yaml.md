@@ -15544,8 +15544,6 @@ number_theory.bertrand:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/NumberTheory/Bertrand.lean
   mathlib4_pr: 4777
   ported: false
@@ -18026,8 +18024,6 @@ ring_theory.valuation.valuation_subring:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/RingTheory/Valuation/ValuationSubring.lean
   mathlib4_pr: 4791
   ported: false
