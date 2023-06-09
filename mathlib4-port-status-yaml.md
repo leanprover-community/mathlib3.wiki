@@ -4352,10 +4352,10 @@ analysis.fourier.add_circle:
   ported: false
 analysis.fourier.fourier_transform:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Fourier/FourierTransform.lean
   mathlib4_pr: 4927
   ported: false
@@ -5919,14 +5919,9 @@ category_theory.closed.monoidal:
     commit: 0caf3701139ef2e69c215717665361cda205a90b
     repo: leanprover-community/mathlib
 category_theory.closed.types:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Closed/Types.lean
   mathlib4_pr: 4918
-  ported: false
+  ported: true
   source:
     commit: 024a4231815538ac739f52d08dd20a55da0d6b23
     repo: leanprover-community/mathlib
