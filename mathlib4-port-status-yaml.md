@@ -3888,6 +3888,11 @@ analysis.complex.basic:
     commit: 3f655f5297b030a87d641ad4e825af8d9679eb0b
     repo: leanprover-community/mathlib
 analysis.complex.cauchy_integral:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Complex/CauchyIntegral.lean
   mathlib4_pr: 4880
   ported: false
