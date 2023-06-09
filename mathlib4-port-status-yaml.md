@@ -12017,7 +12017,12 @@ data.vector.zip:
     commit: 1126441d6bccf98c81214a0780c73d499f6721fe
     repo: leanprover-community/mathlib
 data.vector3:
-  ported: false
+  mathlib4_file: Mathlib/Data/Vector3.lean
+  mathlib4_pr: 1204
+  ported: true
+  source:
+    commit: 3d7987cda72abc473c7cdbbb075170e9ac620042
+    repo: leanprover-community/mathlib
 data.zmod.algebra:
   mathlib4_file: Mathlib/Data/ZMod/Algebra.lean
   mathlib4_pr: 2990
@@ -15032,10 +15037,6 @@ measure_theory.measure.haar.quotient:
     commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
     repo: leanprover-community/mathlib
 measure_theory.measure.hausdorff:
-  comment:
-    message: 'Please wait for mathlib3#18981
-
-      '
   ported: false
 measure_theory.measure.lebesgue.basic:
   mathlib4_file: Mathlib/MeasureTheory/Measure/Lebesgue/Basic.lean
