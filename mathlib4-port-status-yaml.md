@@ -15495,8 +15495,8 @@ number_theory.bernoulli:
     repo: leanprover-community/mathlib
 number_theory.bernoulli_polynomials:
   labels:
-  - color: cc317c
-    name: question
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/NumberTheory/BernoulliPolynomials.lean
@@ -16825,6 +16825,8 @@ probability.martingale.borel_cantelli:
 probability.martingale.centering:
   ported: false
 probability.martingale.convergence:
+  ported: false
+probability.martingale.optional_sampling:
   ported: false
 probability.martingale.optional_stopping:
   ported: false
