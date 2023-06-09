@@ -679,7 +679,7 @@ analysis.convex.topology: Yes mathlib4#3624 0e3aacdc98d25e0afe035c452d876d28cbff
 analysis.convex.uniform: Yes mathlib4#4134 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 analysis.convolution: 'No'
 analysis.fourier.add_circle: 'No'
-analysis.fourier.fourier_transform: 'No'
+analysis.fourier.fourier_transform: No mathlib4#4927 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 analysis.fourier.poisson_summation: 'No'
 analysis.fourier.riemann_lebesgue_lemma: 'No'
 analysis.hofer: Yes mathlib4#3321 f2ce6086713c78a7f880485f7917ea547a215982

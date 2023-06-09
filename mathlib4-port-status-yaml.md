@@ -4346,7 +4346,17 @@ analysis.convolution:
 analysis.fourier.add_circle:
   ported: false
 analysis.fourier.fourier_transform:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Fourier/FourierTransform.lean
+  mathlib4_pr: 4927
   ported: false
+  source:
+    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    repo: leanprover-community/mathlib
 analysis.fourier.poisson_summation:
   ported: false
 analysis.fourier.riemann_lebesgue_lemma:
