@@ -12238,7 +12238,15 @@ field_theory.intermediate_field:
 field_theory.is_alg_closed.algebraic_closure:
   ported: false
 field_theory.is_alg_closed.basic:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/FieldTheory/IsAlgClosed/Basic.lean
+  mathlib4_pr: 4888
   ported: false
+  source:
+    commit: 00f91228655eecdcd3ac97a7fd8dbcb139fe990a
+    repo: leanprover-community/mathlib
 field_theory.is_alg_closed.classification:
   ported: false
 field_theory.is_alg_closed.spectrum:

@@ -1871,7 +1871,7 @@ field_theory.fixed: 'No'
 field_theory.galois: 'No'
 field_theory.intermediate_field: Yes mathlib4#4258 c596622fccd6e0321979d94931c964054dea2d26
 field_theory.is_alg_closed.algebraic_closure: 'No'
-field_theory.is_alg_closed.basic: 'No'
+field_theory.is_alg_closed.basic: No mathlib4#4888 00f91228655eecdcd3ac97a7fd8dbcb139fe990a
 field_theory.is_alg_closed.classification: 'No'
 field_theory.is_alg_closed.spectrum: 'No'
 field_theory.krull_topology: 'No'
