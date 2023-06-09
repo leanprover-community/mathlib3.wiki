@@ -282,7 +282,7 @@ algebra.lie.engel: 'No'
 algebra.lie.free: Yes mathlib4#4863 841ac1a3d9162bf51c6327812ecb6e5e71883ac4
 algebra.lie.ideal_operations: Yes mathlib4#4618 8983bec7cdf6cb2dd1f21315c8a34ab00d7b2f6d
 algebra.lie.matrix: Yes mathlib4#4621 55e2dfde0cff928ce5c70926a3f2c7dee3e2dd99
-algebra.lie.nilpotent: No mathlib4#4919 6b0169218d01f2837d79ea2784882009a0da1aa1
+algebra.lie.nilpotent: Yes mathlib4#4919 6b0169218d01f2837d79ea2784882009a0da1aa1
 algebra.lie.non_unital_non_assoc_algebra: Yes mathlib4#2602 841ac1a3d9162bf51c6327812ecb6e5e71883ac4
 algebra.lie.normalizer: Yes mathlib4#4843 938fead7abdc0cbbca8eba7a1052865a169dc102
 algebra.lie.of_associative: Yes mathlib4#4617 f0f3d964763ecd0090c9eb3ae0d15871d08781c4
@@ -812,7 +812,7 @@ analysis.special_functions.gamma.bohr_mollerup: 'No'
 analysis.special_functions.gaussian: 'No'
 analysis.special_functions.improper_integrals: 'No'
 analysis.special_functions.integrals: Yes mathlib4#4860 011cafb4a5bc695875d186e245d6b3df03bf6c40
-analysis.special_functions.japanese_bracket: 'No'
+analysis.special_functions.japanese_bracket: No mathlib4#4924 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 analysis.special_functions.log.base: Yes mathlib4#4140 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 analysis.special_functions.log.basic: Yes mathlib4#4019 a8b2226cfb0a79f5986492053fc49b1a0c6aeffb
 analysis.special_functions.log.deriv: Yes mathlib4#4669 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
@@ -2278,7 +2278,7 @@ measure_theory.group.add_circle: 'No'
 measure_theory.group.arithmetic: Yes mathlib4#3823 a75898643b2d774cced9ae7c0b28c21663b99666
 measure_theory.group.fundamental_domain: Yes mathlib4#4740 eb810cf549db839dadf13353dbe69bac55acdbbc
 measure_theory.group.geometry_of_numbers: Yes mathlib4#4915 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
-measure_theory.group.integration: No mathlib4#4694 ec247d43814751ffceb33b758e8820df2372bf6f
+measure_theory.group.integration: Yes mathlib4#4694 ec247d43814751ffceb33b758e8820df2372bf6f
 measure_theory.group.measurable_equiv: Yes mathlib4#3912 95413e23e3d29b45c701fcd31f2dbadaf1b79cba
 measure_theory.group.measure: Yes mathlib4#4496 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.group.pointwise: Yes mathlib4#3914 66f7114a1d5cba41c47d417a034bbb2e96cf564a

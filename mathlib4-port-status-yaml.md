@@ -1678,14 +1678,9 @@ algebra.lie.matrix:
     commit: 55e2dfde0cff928ce5c70926a3f2c7dee3e2dd99
     repo: leanprover-community/mathlib
 algebra.lie.nilpotent:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Lie/Nilpotent.lean
   mathlib4_pr: 4919
-  ported: false
+  ported: true
   source:
     commit: 6b0169218d01f2837d79ea2784882009a0da1aa1
     repo: leanprover-community/mathlib
@@ -5177,7 +5172,12 @@ analysis.special_functions.integrals:
     commit: 011cafb4a5bc695875d186e245d6b3df03bf6c40
     repo: leanprover-community/mathlib
 analysis.special_functions.japanese_bracket:
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/JapaneseBracket.lean
+  mathlib4_pr: 4924
   ported: false
+  source:
+    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    repo: leanprover-community/mathlib
 analysis.special_functions.log.base:
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Log/Base.lean
   mathlib4_pr: 4140
@@ -14903,14 +14903,9 @@ measure_theory.group.geometry_of_numbers:
     commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
     repo: leanprover-community/mathlib
 measure_theory.group.integration:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Group/Integration.lean
   mathlib4_pr: 4694
-  ported: false
+  ported: true
   source:
     commit: ec247d43814751ffceb33b758e8820df2372bf6f
     repo: leanprover-community/mathlib
@@ -15207,8 +15202,6 @@ measure_theory.measure.hausdorff:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Measure/Hausdorff.lean
   mathlib4_pr: 4886
   ported: false
