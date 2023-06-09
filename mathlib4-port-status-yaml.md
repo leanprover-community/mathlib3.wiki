@@ -6919,7 +6919,12 @@ category_theory.monoidal.End:
     commit: 85075bccb68ab7fa49fb05db816233fb790e4fe9
     repo: leanprover-community/mathlib
 category_theory.monoidal.Mod_:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Mod_.lean
+  mathlib4_pr: 4866
+  ported: true
+  source:
+    commit: 33085c9739c41428651ac461a323fde9a2688d9b
+    repo: leanprover-community/mathlib
 category_theory.monoidal.Mon_:
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Mon_.lean
   mathlib4_pr: 4763
