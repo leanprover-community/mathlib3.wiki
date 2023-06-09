@@ -4005,17 +4005,7 @@ analysis.complex.removable_singularity:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.complex.schwarz:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Analysis/Complex/Schwarz.lean
-  mathlib4_pr: 4910
   ported: false
-  source:
-    commit: 3f655f5297b030a87d641ad4e825af8d9679eb0b
-    repo: leanprover-community/mathlib
 analysis.complex.unit_disc.basic:
   mathlib4_file: Mathlib/Analysis/Complex/UnitDisc/Basic.lean
   mathlib4_pr: 4180
@@ -4206,7 +4196,12 @@ analysis.convex.krein_milman:
     commit: 279297937dede7b1b3451b7b0f1786352ad011fa
     repo: leanprover-community/mathlib
 analysis.convex.measure:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Convex/Measure.lean
+  mathlib4_pr: 4911
+  ported: true
+  source:
+    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    repo: leanprover-community/mathlib
 analysis.convex.normed:
   mathlib4_file: Mathlib/Analysis/Convex/Normed.lean
   mathlib4_pr: 3626
@@ -14875,7 +14870,19 @@ measure_theory.group.fundamental_domain:
     commit: eb810cf549db839dadf13353dbe69bac55acdbbc
     repo: leanprover-community/mathlib
 measure_theory.group.geometry_of_numbers:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/MeasureTheory/Group/GeometryOfNumbers.lean
+  mathlib4_pr: 4915
   ported: false
+  source:
+    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    repo: leanprover-community/mathlib
 measure_theory.group.integration:
   labels:
   - color: cc317c

@@ -630,7 +630,7 @@ analysis.complex.polynomial: 'No'
 analysis.complex.re_im_topology: Yes mathlib4#4013 468b141b14016d54b479eb7a0fff1e360b7e3cf6
 analysis.complex.real_deriv: Yes mathlib4#4642 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.complex.removable_singularity: Yes mathlib4#4900 f2ce6086713c78a7f880485f7917ea547a215982
-analysis.complex.schwarz: No mathlib4#4910 3f655f5297b030a87d641ad4e825af8d9679eb0b
+analysis.complex.schwarz: 'No'
 analysis.complex.unit_disc.basic: Yes mathlib4#4180 70fd9563a21e7b963887c9360bd29b2393e6225a
 analysis.complex.upper_half_plane.basic: No mathlib4#4335 34d3797325d202bd7250431275bb871133cdb611
 analysis.complex.upper_half_plane.functions_bounded_at_infty: 'No'
@@ -659,7 +659,7 @@ analysis.convex.intrinsic: 'No'
 analysis.convex.jensen: Yes mathlib4#3622 bfad3f455b388fbcc14c49d0cac884f774f14d20
 analysis.convex.join: Yes mathlib4#3633 951bf1d9e98a2042979ced62c0620bcfb3587cf8
 analysis.convex.krein_milman: Yes mathlib4#4347 279297937dede7b1b3451b7b0f1786352ad011fa
-analysis.convex.measure: 'No'
+analysis.convex.measure: Yes mathlib4#4911 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 analysis.convex.normed: Yes mathlib4#3626 a63928c34ec358b5edcda2bf7513c50052a5230f
 analysis.convex.partition_of_unity: Yes mathlib4#3868 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.convex.quasiconvex: Yes mathlib4#3412 9003f28797c0664a49e4179487267c494477d853
@@ -2276,7 +2276,7 @@ measure_theory.group.action: Yes mathlib4#4431 f2ce6086713c78a7f880485f7917ea547
 measure_theory.group.add_circle: 'No'
 measure_theory.group.arithmetic: Yes mathlib4#3823 a75898643b2d774cced9ae7c0b28c21663b99666
 measure_theory.group.fundamental_domain: Yes mathlib4#4740 eb810cf549db839dadf13353dbe69bac55acdbbc
-measure_theory.group.geometry_of_numbers: 'No'
+measure_theory.group.geometry_of_numbers: No mathlib4#4915 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.group.integration: No mathlib4#4694 ec247d43814751ffceb33b758e8820df2372bf6f
 measure_theory.group.measurable_equiv: Yes mathlib4#3912 95413e23e3d29b45c701fcd31f2dbadaf1b79cba
 measure_theory.group.measure: Yes mathlib4#4496 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
