@@ -3975,6 +3975,11 @@ analysis.complex.operator_norm:
     commit: 468b141b14016d54b479eb7a0fff1e360b7e3cf6
     repo: leanprover-community/mathlib
 analysis.complex.phragmen_lindelof:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Complex/PhragmenLindelof.lean
   mathlib4_pr: 4912
   ported: false
