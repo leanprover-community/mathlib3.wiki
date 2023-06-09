@@ -4005,7 +4005,12 @@ analysis.complex.removable_singularity:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.complex.schwarz:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Complex/Schwarz.lean
+  mathlib4_pr: 4910
+  ported: true
+  source:
+    commit: 3f655f5297b030a87d641ad4e825af8d9679eb0b
+    repo: leanprover-community/mathlib
 analysis.complex.unit_disc.basic:
   mathlib4_file: Mathlib/Analysis/Complex/UnitDisc/Basic.lean
   mathlib4_pr: 4180
@@ -12299,10 +12304,10 @@ field_theory.finiteness:
     repo: leanprover-community/mathlib
 field_theory.fixed:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/FieldTheory/Fixed.lean
   mathlib4_pr: 4890
   ported: false
@@ -14871,12 +14876,10 @@ measure_theory.group.fundamental_domain:
     repo: leanprover-community/mathlib
 measure_theory.group.geometry_of_numbers:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Group/GeometryOfNumbers.lean
   mathlib4_pr: 4915
   ported: false
