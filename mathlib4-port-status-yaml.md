@@ -15042,7 +15042,17 @@ measure_theory.measure.haar.quotient:
     commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
     repo: leanprover-community/mathlib
 measure_theory.measure.hausdorff:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/MeasureTheory/Measure/Hausdorff.lean
+  mathlib4_pr: 4886
   ported: false
+  source:
+    commit: 3d5c4a7a5fb0d982f97ed953161264f1dbd90ead
+    repo: leanprover-community/mathlib
 measure_theory.measure.lebesgue.basic:
   mathlib4_file: Mathlib/MeasureTheory/Measure/Lebesgue/Basic.lean
   mathlib4_pr: 4552
@@ -16649,8 +16659,6 @@ probability.kernel.invariance:
   ported: false
 probability.kernel.measurable_integral:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Probability/Kernel/MeasurableIntegral.lean

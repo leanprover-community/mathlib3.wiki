@@ -2319,7 +2319,7 @@ measure_theory.measure.haar.inner_product_space: Yes mathlib4#4708 fd5edc43dc4f1
 measure_theory.measure.haar.normed_space: Yes mathlib4#4704 b84aee748341da06a6d78491367e2c0e9f15e8a5
 measure_theory.measure.haar.of_basis: Yes mathlib4#4523 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.measure.haar.quotient: Yes mathlib4#4770 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
-measure_theory.measure.hausdorff: 'No'
+measure_theory.measure.hausdorff: No mathlib4#4886 3d5c4a7a5fb0d982f97ed953161264f1dbd90ead
 measure_theory.measure.lebesgue.basic: Yes mathlib4#4552 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.measure.lebesgue.complex: Yes mathlib4#4598 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.measure.lebesgue.eq_haar: Yes mathlib4#4666 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
