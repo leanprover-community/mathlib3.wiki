@@ -18791,6 +18791,13 @@ topology.continuous_function.algebra:
 topology.continuous_function.basic:
   mathlib4_file: Mathlib/Topology/ContinuousFunction/Basic.lean
   mathlib4_pr: 2053
+  mathlib4_sync_prs:
+  - labels:
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 4882
   ported: true
   source:
     commit: 55d771df074d0dd020139ee1cd4b95521422df9f
@@ -19786,6 +19793,13 @@ topology.stone_cech:
 topology.subset_properties:
   mathlib4_file: Mathlib/Topology/SubsetProperties.lean
   mathlib4_pr: 1913
+  mathlib4_sync_prs:
+  - labels:
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 4882
   ported: true
   source:
     commit: 76f9c990d4b7c3dd26b87c4c4b51759e249d9e66
