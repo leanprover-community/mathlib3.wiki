@@ -1633,10 +1633,10 @@ algebra.lie.cartan_matrix:
   ported: false
 algebra.lie.cartan_subalgebra:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Lie/CartanSubalgebra.lean
   mathlib4_pr: 4925
   ported: false
@@ -4342,7 +4342,12 @@ analysis.convex.uniform:
     commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
     repo: leanprover-community/mathlib
 analysis.convolution:
+  mathlib4_file: Mathlib/Analysis/Convolution.lean
+  mathlib4_pr: 4929
   ported: false
+  source:
+    commit: f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
+    repo: leanprover-community/mathlib
 analysis.fourier.add_circle:
   ported: false
 analysis.fourier.fourier_transform:
@@ -5198,8 +5203,6 @@ analysis.special_functions.improper_integrals:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/ImproperIntegrals.lean
   mathlib4_pr: 4928
   ported: false
@@ -5917,10 +5920,10 @@ category_theory.closed.monoidal:
     repo: leanprover-community/mathlib
 category_theory.closed.types:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Closed/Types.lean
   mathlib4_pr: 4918
   ported: false
@@ -5929,10 +5932,10 @@ category_theory.closed.types:
     repo: leanprover-community/mathlib
 category_theory.closed.zero:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Closed/Zero.lean
   mathlib4_pr: 4921
   ported: false

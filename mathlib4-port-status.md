@@ -677,7 +677,7 @@ analysis.convex.strict_convex_between: Yes mathlib4#4220 e1730698f86560a342271c0
 analysis.convex.strict_convex_space: Yes mathlib4#4120 a63928c34ec358b5edcda2bf7513c50052a5230f
 analysis.convex.topology: Yes mathlib4#3624 0e3aacdc98d25e0afe035c452d876d28cbffaa7e
 analysis.convex.uniform: Yes mathlib4#4134 17ef379e997badd73e5eabb4d38f11919ab3c4b3
-analysis.convolution: 'No'
+analysis.convolution: No mathlib4#4929 f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
 analysis.fourier.add_circle: 'No'
 analysis.fourier.fourier_transform: No mathlib4#4927 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 analysis.fourier.poisson_summation: 'No'
