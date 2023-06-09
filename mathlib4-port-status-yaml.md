@@ -4206,17 +4206,7 @@ analysis.convex.krein_milman:
     commit: 279297937dede7b1b3451b7b0f1786352ad011fa
     repo: leanprover-community/mathlib
 analysis.convex.measure:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Analysis/Convex/Measure.lean
-  mathlib4_pr: 4911
   ported: false
-  source:
-    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
-    repo: leanprover-community/mathlib
 analysis.convex.normed:
   mathlib4_file: Mathlib/Analysis/Convex/Normed.lean
   mathlib4_pr: 3626
@@ -15565,7 +15555,17 @@ number_theory.cyclotomic.primitive_roots:
 number_theory.cyclotomic.rat:
   ported: false
 number_theory.dioph:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/NumberTheory/Dioph.lean
+  mathlib4_pr: 4914
   ported: false
+  source:
+    commit: a66d07e27d5b5b8ac1147cacfe353478e5c14002
+    repo: leanprover-community/mathlib
 number_theory.diophantine_approximation:
   ported: false
 number_theory.divisors:
