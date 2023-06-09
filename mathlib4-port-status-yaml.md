@@ -3506,14 +3506,9 @@ analysis.box_integral.partition.tagged:
     commit: 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
     repo: leanprover-community/mathlib
 analysis.calculus.affine_map:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Calculus/AffineMap.lean
   mathlib4_pr: 4893
-  ported: false
+  ported: true
   source:
     commit: 839b92fedff9981cf3fe1c1f623e04b0d127f57c
     repo: leanprover-community/mathlib
