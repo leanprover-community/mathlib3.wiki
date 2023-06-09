@@ -5193,7 +5193,17 @@ analysis.special_functions.gamma.bohr_mollerup:
 analysis.special_functions.gaussian:
   ported: false
 analysis.special_functions.improper_integrals:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/ImproperIntegrals.lean
+  mathlib4_pr: 4928
   ported: false
+  source:
+    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    repo: leanprover-community/mathlib
 analysis.special_functions.integrals:
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Integrals.lean
   mathlib4_pr: 4860
