@@ -3886,6 +3886,11 @@ analysis.calculus.uniform_limits_deriv:
     commit: 3f655f5297b030a87d641ad4e825af8d9679eb0b
     repo: leanprover-community/mathlib
 analysis.complex.abs_max:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Complex/AbsMax.lean
   mathlib4_pr: 4901
   ported: false
@@ -3977,10 +3982,10 @@ analysis.complex.real_deriv:
     repo: leanprover-community/mathlib
 analysis.complex.removable_singularity:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Complex/RemovableSingularity.lean
   mathlib4_pr: 4900
   ported: false
@@ -4704,8 +4709,6 @@ analysis.normed_space.add_torsor_bases:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/NormedSpace/AddTorsorBases.lean
   mathlib4_pr: 4903
   ported: false
@@ -5372,10 +5375,10 @@ analysis.subadditive:
     repo: leanprover-community/mathlib
 analysis.sum_integral_comparisons:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/SumIntegralComparisons.lean
   mathlib4_pr: 4902
   ported: false
