@@ -11412,10 +11412,12 @@ data.real.nnreal:
     repo: leanprover-community/mathlib
 data.real.pi.bounds:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 33DBEC
+    name: meta
   mathlib4_file: Mathlib/Data/Real/Pi/Bounds.lean
   mathlib4_pr: 4872
   ported: false
@@ -12266,6 +12268,8 @@ field_theory.is_alg_closed.algebraic_closure:
   ported: false
 field_theory.is_alg_closed.basic:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/FieldTheory/IsAlgClosed/Basic.lean
