@@ -5264,17 +5264,7 @@ analysis.special_functions.trigonometric.deriv:
     commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
     repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.euler_sine_prod:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/EulerSineProd.lean
-  mathlib4_pr: 4881
   ported: false
-  source:
-    commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
-    repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.inverse:
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Inverse.lean
   mathlib4_pr: 4037
@@ -15033,8 +15023,8 @@ measure_theory.measure.haar.quotient:
     repo: leanprover-community/mathlib
 measure_theory.measure.hausdorff:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Measure/Hausdorff.lean
