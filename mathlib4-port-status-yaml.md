@@ -126,8 +126,6 @@ algebra.algebra.subalgebra.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 4896
   ported: true
   source:
@@ -3888,7 +3886,12 @@ analysis.calculus.uniform_limits_deriv:
     commit: 3f655f5297b030a87d641ad4e825af8d9679eb0b
     repo: leanprover-community/mathlib
 analysis.complex.abs_max:
+  mathlib4_file: Mathlib/Analysis/Complex/AbsMax.lean
+  mathlib4_pr: 4901
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.complex.arg:
   mathlib4_file: Mathlib/Analysis/Complex/Arg.lean
   mathlib4_pr: 4355
@@ -3978,8 +3981,6 @@ analysis.complex.removable_singularity:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/Complex/RemovableSingularity.lean
   mathlib4_pr: 4900
   ported: false
@@ -5358,7 +5359,19 @@ analysis.subadditive:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.sum_integral_comparisons:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/SumIntegralComparisons.lean
+  mathlib4_pr: 4902
   ported: false
+  source:
+    commit: 9003f28797c0664a49e4179487267c494477d853
+    repo: leanprover-community/mathlib
 analysis.von_neumann_algebra.basic:
   mathlib4_file: Mathlib/Analysis/VonNeumannAlgebra/Basic.lean
   mathlib4_pr: 4569
@@ -13067,8 +13080,6 @@ group_theory.subgroup.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 4896
   ported: true
   source:
@@ -13139,8 +13150,6 @@ group_theory.submonoid.centralizer:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 4896
   ported: true
   source:
@@ -13197,8 +13206,6 @@ group_theory.subsemigroup.centralizer:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 4896
   ported: true
   source:
@@ -17541,8 +17548,6 @@ ring_theory.non_unital_subsemiring.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 4896
   ported: true
   source:
@@ -17834,8 +17839,6 @@ ring_theory.subring.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 4896
   ported: true
   source:
@@ -17857,8 +17860,6 @@ ring_theory.subsemiring.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 4896
   ported: true
   source:

@@ -614,7 +614,7 @@ analysis.calculus.series: Yes mathlib4#4657 f2ce6086713c78a7f880485f7917ea547a21
 analysis.calculus.tangent_cone: Yes mathlib4#3636 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.calculus.taylor: Yes mathlib4#4582 3a69562db5a458db8322b190ec8d9a8bbd8a5b14
 analysis.calculus.uniform_limits_deriv: Yes mathlib4#4584 3f655f5297b030a87d641ad4e825af8d9679eb0b
-analysis.complex.abs_max: 'No'
+analysis.complex.abs_max: No mathlib4#4901 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.complex.arg: Yes mathlib4#4355 45a46f4f03f8ae41491bf3605e8e0e363ba192fd
 analysis.complex.basic: Yes mathlib4#3930 3f655f5297b030a87d641ad4e825af8d9679eb0b
 analysis.complex.cauchy_integral: Yes mathlib4#4880 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
@@ -844,7 +844,7 @@ analysis.specific_limits.basic: Yes mathlib4#3242 57ac39bd365c2f80589a700f9fbb66
 analysis.specific_limits.floor_pow: Yes mathlib4#4396 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 analysis.specific_limits.normed: Yes mathlib4#3419 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.subadditive: Yes mathlib4#2772 f2ce6086713c78a7f880485f7917ea547a215982
-analysis.sum_integral_comparisons: 'No'
+analysis.sum_integral_comparisons: No mathlib4#4902 9003f28797c0664a49e4179487267c494477d853
 analysis.von_neumann_algebra.basic: Yes mathlib4#4569 46b633fd842bef9469441c0209906f6dddd2b4f5
 category_theory.Fintype: Yes mathlib4#3365 c3019c79074b0619edb4b27553a91b2e82242395
 category_theory.abelian.basic: Yes mathlib4#2769 a5ff45a1c92c278b03b52459a620cfd9c49ebc80
