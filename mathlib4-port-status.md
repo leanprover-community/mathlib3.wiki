@@ -2285,7 +2285,7 @@ measure_theory.group.prod: Yes mathlib4#4502 fd5edc43dc4f10b85abfe544b88f82cf13c
 measure_theory.integral.average: Yes mathlib4#4709 f2ce6086713c78a7f880485f7917ea547a215982
 measure_theory.integral.bochner: Yes mathlib4#4590 8f9fea08977f7e450770933ee6abb20733b47c92
 measure_theory.integral.circle_integral: Yes mathlib4#4858 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
-measure_theory.integral.circle_transform: No mathlib4#4908 d11893b411025250c8e61ff2f12ccbd7ee35ab15
+measure_theory.integral.circle_transform: Yes mathlib4#4908 d11893b411025250c8e61ff2f12ccbd7ee35ab15
 measure_theory.integral.divergence_theorem: Yes mathlib4#4814 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 measure_theory.integral.exp_decay: Yes mathlib4#4905 d4817f8867c368d6c5571f7379b3888aaec1d95a
 measure_theory.integral.fund_thm_calculus: Yes mathlib4#4773 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe

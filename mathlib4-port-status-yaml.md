@@ -3335,6 +3335,11 @@ analysis.ODE.gronwall:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.ODE.picard_lindelof:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/ODE/PicardLindelof.lean
   mathlib4_pr: 4907
   ported: false
@@ -3903,6 +3908,8 @@ analysis.complex.abs_max:
     name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Complex/AbsMax.lean
   mathlib4_pr: 4901
   ported: false
@@ -12293,8 +12300,6 @@ field_theory.fixed:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/FieldTheory/Fixed.lean
   mathlib4_pr: 4890
   ported: false
@@ -14925,14 +14930,9 @@ measure_theory.integral.circle_integral:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
 measure_theory.integral.circle_transform:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Integral/CircleTransform.lean
   mathlib4_pr: 4908
-  ported: false
+  ported: true
   source:
     commit: d11893b411025250c8e61ff2f12ccbd7ee35ab15
     repo: leanprover-community/mathlib
