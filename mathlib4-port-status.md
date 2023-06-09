@@ -2788,7 +2788,7 @@ ring_theory.witt_vector.compare: 'No'
 ring_theory.witt_vector.defs: Yes mathlib4#4687 f1944b30c97c5eb626e498307dec8b022a05bd0a
 ring_theory.witt_vector.discrete_valuation_ring: 'No'
 ring_theory.witt_vector.domain: 'No'
-ring_theory.witt_vector.frobenius: 'No'
+ring_theory.witt_vector.frobenius: No mathlib4#4887 2196ab363eb097c008d4497125e0dde23fb36db2
 ring_theory.witt_vector.frobenius_fraction_field: 'No'
 ring_theory.witt_vector.identities: 'No'
 ring_theory.witt_vector.init_tail: 'No'

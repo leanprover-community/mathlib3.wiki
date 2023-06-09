@@ -17852,7 +17852,17 @@ ring_theory.witt_vector.discrete_valuation_ring:
 ring_theory.witt_vector.domain:
   ported: false
 ring_theory.witt_vector.frobenius:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/WittVector/Frobenius.lean
+  mathlib4_pr: 4887
   ported: false
+  source:
+    commit: 2196ab363eb097c008d4497125e0dde23fb36db2
+    repo: leanprover-community/mathlib
 ring_theory.witt_vector.frobenius_fraction_field:
   ported: false
 ring_theory.witt_vector.identities:
