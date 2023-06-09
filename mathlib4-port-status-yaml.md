@@ -14993,10 +14993,10 @@ measure_theory.integral.interval_integral:
     repo: leanprover-community/mathlib
 measure_theory.integral.layercake:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Integral/Layercake.lean
   mathlib4_pr: 4913
   ported: false
@@ -15495,10 +15495,10 @@ number_theory.bernoulli:
     repo: leanprover-community/mathlib
 number_theory.bernoulli_polynomials:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/BernoulliPolynomials.lean
   mathlib4_pr: 4352
   ported: false
