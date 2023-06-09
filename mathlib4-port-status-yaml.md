@@ -5211,14 +5211,9 @@ analysis.special_functions.sqrt:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.special_functions.stirling:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Stirling.lean
   mathlib4_pr: 4892
-  ported: false
+  ported: true
   source:
     commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
     repo: leanprover-community/mathlib
