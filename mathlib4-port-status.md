@@ -750,7 +750,7 @@ analysis.normed_space.compact_operator: Yes mathlib4#3805 f0c8bf9245297a541f468b
 analysis.normed_space.complemented: Yes mathlib4#4131 3397560e65278e5f31acefcdea63138bd53d1cd4
 analysis.normed_space.completion: Yes mathlib4#4072 d3af0609f6db8691dffdc3e1fb7feb7da72698f2
 analysis.normed_space.conformal_linear_map: Yes mathlib4#3648 d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
-analysis.normed_space.continuous_affine_map: No mathlib4#4867 17ef379e997badd73e5eabb4d38f11919ab3c4b3
+analysis.normed_space.continuous_affine_map: 'No'
 analysis.normed_space.continuous_linear_map: Yes mathlib4#3381 e0e2f10d64d8a5fd11140de398eaa1322eb46c07
 analysis.normed_space.dual: Yes mathlib4#4310 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.normed_space.dual_number: Yes mathlib4#4627 806c0bb86f6128cfa2f702285727518eb5244390
@@ -826,7 +826,7 @@ analysis.special_functions.pow.deriv: Yes mathlib4#4689 3bce8d800a6f2b8f63fe1e58
 analysis.special_functions.pow.nnreal: Yes mathlib4#4161 4fa54b337f7d52805480306db1b1439c741848c8
 analysis.special_functions.pow.real: Yes mathlib4#4085 4fa54b337f7d52805480306db1b1439c741848c8
 analysis.special_functions.sqrt: Yes mathlib4#4529 f2ce6086713c78a7f880485f7917ea547a215982
-analysis.special_functions.stirling: 'No'
+analysis.special_functions.stirling: No mathlib4#4892 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.special_functions.trigonometric.angle: Yes mathlib4#4040 213b0cff7bc5ab6696ee07cceec80829ce42efec
 analysis.special_functions.trigonometric.arctan: Yes mathlib4#4750 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.special_functions.trigonometric.arctan_deriv: Yes mathlib4#4764 f2ce6086713c78a7f880485f7917ea547a215982

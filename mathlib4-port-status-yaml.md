@@ -4736,17 +4736,7 @@ analysis.normed_space.conformal_linear_map:
     commit: d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
     repo: leanprover-community/mathlib
 analysis.normed_space.continuous_affine_map:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/Analysis/NormedSpace/ContinuousAffineMap.lean
-  mathlib4_pr: 4867
   ported: false
-  source:
-    commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
-    repo: leanprover-community/mathlib
 analysis.normed_space.continuous_linear_map:
   mathlib4_file: Mathlib/Analysis/NormedSpace/ContinuousLinearMap.lean
   mathlib4_pr: 3381
@@ -5201,7 +5191,19 @@ analysis.special_functions.sqrt:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.special_functions.stirling:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Stirling.lean
+  mathlib4_pr: 4892
   ported: false
+  source:
+    commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
+    repo: leanprover-community/mathlib
 analysis.special_functions.trigonometric.angle:
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Trigonometric/Angle.lean
   mathlib4_pr: 4040
@@ -16674,6 +16676,8 @@ probability.kernel.invariance:
   ported: false
 probability.kernel.measurable_integral:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Probability/Kernel/MeasurableIntegral.lean
