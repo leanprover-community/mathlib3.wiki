@@ -1887,7 +1887,7 @@ field_theory.primitive_element: 'No'
 field_theory.ratfunc: Yes mathlib4#4293 67237461d7cbf410706a6a06f4d40cbb594c32dc
 field_theory.separable: Yes mathlib4#4272 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 field_theory.separable_degree: Yes mathlib4#4287 d11893b411025250c8e61ff2f12ccbd7ee35ab15
-field_theory.splitting_field.construction: 'No'
+field_theory.splitting_field.construction: No mathlib4#4891 df76f43357840485b9d04ed5dee5ab115d420e87
 field_theory.splitting_field.is_splitting_field: Yes mathlib4#4714 df76f43357840485b9d04ed5dee5ab115d420e87
 field_theory.subfield: Yes mathlib4#2395 28aa996fc6fb4317f0083c4e6daf79878d81be33
 field_theory.tower: Yes mathlib4#3716 c7bce2818663f456335892ddbdd1809f111a5b72
