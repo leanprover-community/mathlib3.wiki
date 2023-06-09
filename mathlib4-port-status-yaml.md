@@ -3335,7 +3335,12 @@ analysis.ODE.gronwall:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.ODE.picard_lindelof:
+  mathlib4_file: Mathlib/Analysis/ODE/PicardLindelof.lean
+  mathlib4_pr: 4907
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.analytic.basic:
   mathlib4_file: Mathlib/Analysis/Analytic/Basic.lean
   mathlib4_pr: 4275
@@ -3955,12 +3960,10 @@ analysis.complex.liouville:
     repo: leanprover-community/mathlib
 analysis.complex.locally_uniform_limit:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Complex/LocallyUniformLimit.lean
   mathlib4_pr: 4906
   ported: false
@@ -4714,10 +4717,10 @@ analysis.normed_space.add_torsor:
     repo: leanprover-community/mathlib
 analysis.normed_space.add_torsor_bases:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/AddTorsorBases.lean
   mathlib4_pr: 4903
   ported: false
@@ -14940,10 +14943,10 @@ measure_theory.integral.divergence_theorem:
     repo: leanprover-community/mathlib
 measure_theory.integral.exp_decay:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Integral/ExpDecay.lean
   mathlib4_pr: 4905
   ported: false
