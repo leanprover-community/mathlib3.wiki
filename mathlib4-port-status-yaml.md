@@ -122,8 +122,8 @@ algebra.algebra.subalgebra.basic:
   mathlib4_pr: 2743
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 4896
@@ -3903,19 +3903,7 @@ analysis.calculus.uniform_limits_deriv:
     commit: 3f655f5297b030a87d641ad4e825af8d9679eb0b
     repo: leanprover-community/mathlib
 analysis.complex.abs_max:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Analysis/Complex/AbsMax.lean
-  mathlib4_pr: 4901
   ported: false
-  source:
-    commit: f2ce6086713c78a7f880485f7917ea547a215982
-    repo: leanprover-community/mathlib
 analysis.complex.arg:
   mathlib4_file: Mathlib/Analysis/Complex/Arg.lean
   mathlib4_pr: 4355
@@ -13093,8 +13081,8 @@ group_theory.subgroup.basic:
   mathlib4_pr: 1797
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 4896
@@ -13163,8 +13151,8 @@ group_theory.submonoid.centralizer:
   mathlib4_pr: 1324
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 4896
@@ -13219,8 +13207,8 @@ group_theory.subsemigroup.centralizer:
   mathlib4_pr: 1286
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 4896
@@ -17562,8 +17550,8 @@ ring_theory.non_unital_subsemiring.basic:
   mathlib4_pr: 1774
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 4896
@@ -17680,7 +17668,7 @@ ring_theory.polynomial.hermite.basic:
   mathlib4_pr: 3967
   ported: false
   source:
-    commit: 066ecdb4834c7a4693e0f0e5154935a6f3d3f90c
+    commit: 938d3db9c278f8a52c0f964a405806f0f2b09b74
     repo: leanprover-community/mathlib
 ring_theory.polynomial.hermite.gaussian:
   ported: false
@@ -17853,8 +17841,8 @@ ring_theory.subring.basic:
   mathlib4_pr: 1945
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 4896
@@ -17874,8 +17862,8 @@ ring_theory.subsemiring.basic:
   mathlib4_pr: 1862
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 4896

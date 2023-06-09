@@ -614,7 +614,7 @@ analysis.calculus.series: Yes mathlib4#4657 f2ce6086713c78a7f880485f7917ea547a21
 analysis.calculus.tangent_cone: Yes mathlib4#3636 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.calculus.taylor: Yes mathlib4#4582 3a69562db5a458db8322b190ec8d9a8bbd8a5b14
 analysis.calculus.uniform_limits_deriv: Yes mathlib4#4584 3f655f5297b030a87d641ad4e825af8d9679eb0b
-analysis.complex.abs_max: No mathlib4#4901 f2ce6086713c78a7f880485f7917ea547a215982
+analysis.complex.abs_max: 'No'
 analysis.complex.arg: Yes mathlib4#4355 45a46f4f03f8ae41491bf3605e8e0e363ba192fd
 analysis.complex.basic: Yes mathlib4#3930 3f655f5297b030a87d641ad4e825af8d9679eb0b
 analysis.complex.cauchy_integral: Yes mathlib4#4880 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
@@ -2738,7 +2738,7 @@ ring_theory.polynomial.dickson: Yes mathlib4#4382 70fd9563a21e7b963887c9360bd29b
 ring_theory.polynomial.eisenstein.basic: Yes mathlib4#3382 2032a878972d5672e7c27c957e7a6e297b044973
 ring_theory.polynomial.eisenstein.is_integral: 'No'
 ring_theory.polynomial.gauss_lemma: 'No'
-ring_theory.polynomial.hermite.basic: No mathlib4#3967 066ecdb4834c7a4693e0f0e5154935a6f3d3f90c
+ring_theory.polynomial.hermite.basic: No mathlib4#3967 938d3db9c278f8a52c0f964a405806f0f2b09b74
   Do not port without pinging @lukemantle who is actively developing this new file
 ring_theory.polynomial.hermite.gaussian: 'No'
 ring_theory.polynomial.opposites: Yes mathlib4#2868 63417e01fbc711beaf25fa73b6edb395c0cfddd0
