@@ -4457,7 +4457,12 @@ analysis.inner_product_space.projection:
     commit: 67e606eaea14c7854bdc556bd53d98aefdf76ec0
     repo: leanprover-community/mathlib
 analysis.inner_product_space.rayleigh:
+  mathlib4_file: Mathlib/Analysis/InnerProductSpace/Rayleigh.lean
+  mathlib4_pr: 4920
   ported: false
+  source:
+    commit: 6b0169218d01f2837d79ea2784882009a0da1aa1
+    repo: leanprover-community/mathlib
 analysis.inner_product_space.spectrum:
   ported: false
 analysis.inner_product_space.symmetric:
