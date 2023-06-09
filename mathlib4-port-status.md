@@ -320,6 +320,7 @@ algebra.module.submodule.lattice: Yes mathlib4#1898 f7fc89d5d5ff1db2d1242c7bb0e9
 algebra.module.submodule.pointwise: Yes mathlib4#2285 48085f140e684306f9e7da907cd5932056d1aded
 algebra.module.torsion: Yes mathlib4#4365 cdc34484a07418af43daf8198beaf5c00324bca8
 algebra.module.ulift: Yes mathlib4#1880 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+algebra.module.zlattice: 'No'
 algebra.monoid_algebra.basic: Yes mathlib4#2589 949dc57e616a621462062668c9f39e4e17b64b69
 algebra.monoid_algebra.degree: Yes mathlib4#2918 f694c7dead66f5d4c80f446c796a5aad14707f0e
 algebra.monoid_algebra.division: Yes mathlib4#3068 72c366d0475675f1309d3027d3d7d47ee4423951
@@ -534,7 +535,7 @@ algebraic_topology.simplicial_set: Yes mathlib4#3689 178a32653e369dce2da68dc6b26
 algebraic_topology.split_simplicial_object: Yes mathlib4#3432 dd1f8496baa505636a82748e6b652165ea888733
 algebraic_topology.topological_simplex: Yes mathlib4#3437 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
 analysis.ODE.gronwall: Yes mathlib4#4672 f2ce6086713c78a7f880485f7917ea547a215982
-analysis.ODE.picard_lindelof: No mathlib4#4907 f2ce6086713c78a7f880485f7917ea547a215982
+analysis.ODE.picard_lindelof: Yes mathlib4#4907 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.analytic.basic: Yes mathlib4#4275 32253a1a1071173b33dc7d6a218cf722c6feb514
 analysis.analytic.composition: No mathlib4#4572 ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
 analysis.analytic.inverse: 'No'

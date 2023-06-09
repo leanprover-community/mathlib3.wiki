@@ -1948,6 +1948,8 @@ algebra.module.ulift:
   source:
     commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
     repo: leanprover-community/mathlib
+algebra.module.zlattice:
+  ported: false
 algebra.monoid_algebra.basic:
   mathlib4_file: Mathlib/Algebra/MonoidAlgebra/Basic.lean
   mathlib4_pr: 2589
@@ -3345,14 +3347,9 @@ analysis.ODE.gronwall:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.ODE.picard_lindelof:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/ODE/PicardLindelof.lean
   mathlib4_pr: 4907
-  ported: false
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
@@ -12358,8 +12355,8 @@ field_theory.is_alg_closed.algebraic_closure:
   ported: false
 field_theory.is_alg_closed.basic:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/FieldTheory/IsAlgClosed/Basic.lean
@@ -15210,6 +15207,8 @@ measure_theory.measure.hausdorff:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Measure/Hausdorff.lean
   mathlib4_pr: 4886
   ported: false
