@@ -12303,14 +12303,9 @@ field_theory.finiteness:
     commit: 039a089d2a4b93c761b234f3e5f5aeb752bac60f
     repo: leanprover-community/mathlib
 field_theory.fixed:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/FieldTheory/Fixed.lean
   mathlib4_pr: 4890
-  ported: false
+  ported: true
   source:
     commit: 039a089d2a4b93c761b234f3e5f5aeb752bac60f
     repo: leanprover-community/mathlib
@@ -14868,14 +14863,9 @@ measure_theory.group.fundamental_domain:
     commit: eb810cf549db839dadf13353dbe69bac55acdbbc
     repo: leanprover-community/mathlib
 measure_theory.group.geometry_of_numbers:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Group/GeometryOfNumbers.lean
   mathlib4_pr: 4915
-  ported: false
+  ported: true
   source:
     commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
     repo: leanprover-community/mathlib
