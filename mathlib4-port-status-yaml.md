@@ -1642,14 +1642,9 @@ algebra.lie.cartan_matrix:
     commit: 65ec59902eb17e4ab7da8d7e3d0bd9774d1b8b99
     repo: leanprover-community/mathlib
 algebra.lie.cartan_subalgebra:
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Lie/CartanSubalgebra.lean
-  mathlib4_pr: 4930
-  ported: false
+  mathlib4_pr: 4925
+  ported: true
   source:
     commit: 938fead7abdc0cbbca8eba7a1052865a169dc102
     repo: leanprover-community/mathlib
@@ -4361,14 +4356,9 @@ analysis.convolution:
 analysis.fourier.add_circle:
   ported: false
 analysis.fourier.fourier_transform:
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Fourier/FourierTransform.lean
-  mathlib4_pr: 4930
-  ported: false
+  mathlib4_pr: 4927
+  ported: true
   source:
     commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
     repo: leanprover-community/mathlib
@@ -5208,17 +5198,7 @@ analysis.special_functions.gamma.bohr_mollerup:
 analysis.special_functions.gaussian:
   ported: false
 analysis.special_functions.improper_integrals:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Analysis/SpecialFunctions/ImproperIntegrals.lean
-  mathlib4_pr: 4928
   ported: false
-  source:
-    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
-    repo: leanprover-community/mathlib
 analysis.special_functions.integrals:
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Integrals.lean
   mathlib4_pr: 4860
@@ -8544,7 +8524,12 @@ control.monad.basic:
 control.monad.cont:
   ported: false
 control.monad.writer:
-  ported: false
+  mathlib4_file: Mathlib/Control/Monad/Writer.lean
+  mathlib4_pr: 4540
+  ported: true
+  source:
+    commit: 9407b03373c8cd201df99d6bc5514fc2db44054f
+    repo: leanprover-community/mathlib
 control.random:
   comment:
     message: ad hoc port exists
@@ -12404,17 +12389,7 @@ field_theory.intermediate_field:
 field_theory.is_alg_closed.algebraic_closure:
   ported: false
 field_theory.is_alg_closed.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/FieldTheory/IsAlgClosed/Basic.lean
-  mathlib4_pr: 4888
   ported: false
-  source:
-    commit: 00f91228655eecdcd3ac97a7fd8dbcb139fe990a
-    repo: leanprover-community/mathlib
 field_theory.is_alg_closed.classification:
   ported: false
 field_theory.is_alg_closed.spectrum:

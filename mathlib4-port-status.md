@@ -274,7 +274,7 @@ algebra.lie.abelian: Yes mathlib4#4631 8983bec7cdf6cb2dd1f21315c8a34ab00d7b2f6d
 algebra.lie.base_change: Yes mathlib4#4650 9264b15ee696b7ca83f13c8ad67c83d6eb70b730
 algebra.lie.basic: Yes mathlib4#2262 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 algebra.lie.cartan_matrix: No mathlib4#4930 65ec59902eb17e4ab7da8d7e3d0bd9774d1b8b99
-algebra.lie.cartan_subalgebra: No mathlib4#4930 938fead7abdc0cbbca8eba7a1052865a169dc102
+algebra.lie.cartan_subalgebra: Yes mathlib4#4925 938fead7abdc0cbbca8eba7a1052865a169dc102
 algebra.lie.character: Yes mathlib4#4683 132328c4dd48da87adca5d408ca54f315282b719
 algebra.lie.classical: Yes mathlib4#4788 3e068ece210655b7b9a9477c3aff38a492400aa1
 algebra.lie.direct_sum: Yes mathlib4#4684 c0cc689babd41c0e9d5f02429211ffbe2403472a
@@ -679,7 +679,7 @@ analysis.convex.topology: Yes mathlib4#3624 0e3aacdc98d25e0afe035c452d876d28cbff
 analysis.convex.uniform: Yes mathlib4#4134 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 analysis.convolution: No mathlib4#4929 f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
 analysis.fourier.add_circle: 'No'
-analysis.fourier.fourier_transform: No mathlib4#4930 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+analysis.fourier.fourier_transform: Yes mathlib4#4927 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 analysis.fourier.poisson_summation: 'No'
 analysis.fourier.riemann_lebesgue_lemma: 'No'
 analysis.hofer: Yes mathlib4#3321 f2ce6086713c78a7f880485f7917ea547a215982
@@ -810,7 +810,7 @@ analysis.special_functions.gamma.basic: 'No'
 analysis.special_functions.gamma.beta: 'No'
 analysis.special_functions.gamma.bohr_mollerup: 'No'
 analysis.special_functions.gaussian: 'No'
-analysis.special_functions.improper_integrals: No mathlib4#4928 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+analysis.special_functions.improper_integrals: 'No'
 analysis.special_functions.integrals: Yes mathlib4#4860 011cafb4a5bc695875d186e245d6b3df03bf6c40
 analysis.special_functions.japanese_bracket: No mathlib4#4924 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 analysis.special_functions.log.base: Yes mathlib4#4140 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
@@ -1301,7 +1301,7 @@ control.functor.multivariate: Yes mathlib4#1638 008205aa645b3f194c1da47025c5f110
 control.lawful_fix: Yes mathlib4#1739 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 control.monad.basic: Yes mathlib4#752 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 control.monad.cont: 'No'
-control.monad.writer: 'No'
+control.monad.writer: Yes mathlib4#4540 9407b03373c8cd201df99d6bc5514fc2db44054f
 control.random: No ad hoc port exists
 control.traversable.basic: Yes mathlib4#788 1fc36cc9c8264e6e81253f88be7fb2cb6c92d76a
 control.traversable.derive: 'No'
@@ -1872,7 +1872,7 @@ field_theory.fixed: Yes mathlib4#4890 039a089d2a4b93c761b234f3e5f5aeb752bac60f
 field_theory.galois: 'No'
 field_theory.intermediate_field: Yes mathlib4#4258 c596622fccd6e0321979d94931c964054dea2d26
 field_theory.is_alg_closed.algebraic_closure: 'No'
-field_theory.is_alg_closed.basic: No mathlib4#4888 00f91228655eecdcd3ac97a7fd8dbcb139fe990a
+field_theory.is_alg_closed.basic: 'No'
 field_theory.is_alg_closed.classification: 'No'
 field_theory.is_alg_closed.spectrum: 'No'
 field_theory.krull_topology: 'No'
