@@ -625,7 +625,7 @@ analysis.complex.liouville: Yes mathlib4#4894 f2ce6086713c78a7f880485f7917ea547a
 analysis.complex.locally_uniform_limit: Yes mathlib4#4906 fe44cd36149e675eb5dec87acc7e8f1d6568e081
 analysis.complex.open_mapping: 'No'
 analysis.complex.operator_norm: Yes mathlib4#4065 468b141b14016d54b479eb7a0fff1e360b7e3cf6
-analysis.complex.phragmen_lindelof: 'No'
+analysis.complex.phragmen_lindelof: No mathlib4#4912 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.complex.polynomial: 'No'
 analysis.complex.re_im_topology: Yes mathlib4#4013 468b141b14016d54b479eb7a0fff1e360b7e3cf6
 analysis.complex.real_deriv: Yes mathlib4#4642 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe

@@ -3975,7 +3975,12 @@ analysis.complex.operator_norm:
     commit: 468b141b14016d54b479eb7a0fff1e360b7e3cf6
     repo: leanprover-community/mathlib
 analysis.complex.phragmen_lindelof:
+  mathlib4_file: Mathlib/Analysis/Complex/PhragmenLindelof.lean
+  mathlib4_pr: 4912
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.complex.polynomial:
   ported: false
 analysis.complex.re_im_topology:
@@ -4206,8 +4211,6 @@ analysis.convex.measure:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/Convex/Measure.lean
   mathlib4_pr: 4911
   ported: false
