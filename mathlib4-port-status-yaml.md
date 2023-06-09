@@ -5730,8 +5730,8 @@ category_theory.category.ulift:
     repo: leanprover-community/mathlib
 category_theory.closed.cartesian:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Closed/Cartesian.lean
@@ -6906,10 +6906,10 @@ category_theory.monoidal.End:
     repo: leanprover-community/mathlib
 category_theory.monoidal.Mod_:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Mod_.lean
   mathlib4_pr: 4866
   ported: false
