@@ -282,7 +282,7 @@ algebra.lie.engel: 'No'
 algebra.lie.free: Yes mathlib4#4863 841ac1a3d9162bf51c6327812ecb6e5e71883ac4
 algebra.lie.ideal_operations: Yes mathlib4#4618 8983bec7cdf6cb2dd1f21315c8a34ab00d7b2f6d
 algebra.lie.matrix: Yes mathlib4#4621 55e2dfde0cff928ce5c70926a3f2c7dee3e2dd99
-algebra.lie.nilpotent: 'No'
+algebra.lie.nilpotent: No mathlib4#4919 6b0169218d01f2837d79ea2784882009a0da1aa1
 algebra.lie.non_unital_non_assoc_algebra: Yes mathlib4#2602 841ac1a3d9162bf51c6327812ecb6e5e71883ac4
 algebra.lie.normalizer: Yes mathlib4#4843 938fead7abdc0cbbca8eba7a1052865a169dc102
 algebra.lie.of_associative: Yes mathlib4#4617 f0f3d964763ecd0090c9eb3ae0d15871d08781c4
@@ -912,7 +912,7 @@ category_theory.closed.functor: 'No'
 category_theory.closed.functor_category: Yes mathlib4#4686 0caf3701139ef2e69c215717665361cda205a90b
 category_theory.closed.ideal: 'No'
 category_theory.closed.monoidal: Yes mathlib4#3002 0caf3701139ef2e69c215717665361cda205a90b
-category_theory.closed.types: 'No'
+category_theory.closed.types: No mathlib4#4918 024a4231815538ac739f52d08dd20a55da0d6b23
 category_theory.closed.zero: 'No'
 category_theory.cofiltered_system: Yes mathlib4#3977 178a32653e369dce2da68dc6b2694e385d484ef1
 category_theory.comm_sq: Yes mathlib4#2322 32253a1a1071173b33dc7d6a218cf722c6feb514

@@ -1678,7 +1678,17 @@ algebra.lie.matrix:
     commit: 55e2dfde0cff928ce5c70926a3f2c7dee3e2dd99
     repo: leanprover-community/mathlib
 algebra.lie.nilpotent:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Lie/Nilpotent.lean
+  mathlib4_pr: 4919
   ported: false
+  source:
+    commit: 6b0169218d01f2837d79ea2784882009a0da1aa1
+    repo: leanprover-community/mathlib
 algebra.lie.non_unital_non_assoc_algebra:
   mathlib4_file: Mathlib/Algebra/Lie/NonUnitalNonAssocAlgebra.lean
   mathlib4_pr: 2602
@@ -5857,7 +5867,17 @@ category_theory.closed.monoidal:
     commit: 0caf3701139ef2e69c215717665361cda205a90b
     repo: leanprover-community/mathlib
 category_theory.closed.types:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Closed/Types.lean
+  mathlib4_pr: 4918
   ported: false
+  source:
+    commit: 024a4231815538ac739f52d08dd20a55da0d6b23
+    repo: leanprover-community/mathlib
 category_theory.closed.zero:
   ported: false
 category_theory.cofiltered_system:
