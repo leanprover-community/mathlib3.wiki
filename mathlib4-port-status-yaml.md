@@ -12017,19 +12017,7 @@ data.vector.zip:
     commit: 1126441d6bccf98c81214a0780c73d499f6721fe
     repo: leanprover-community/mathlib
 data.vector3:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  - color: 33DBEC
-    name: meta
-  mathlib4_file: Mathlib/Data/Vector3.lean
-  mathlib4_pr: 1204
   ported: false
-  source:
-    commit: 3d7987cda72abc473c7cdbbb075170e9ac620042
-    repo: leanprover-community/mathlib
 data.zmod.algebra:
   mathlib4_file: Mathlib/Data/ZMod/Algebra.lean
   mathlib4_pr: 2990
@@ -16633,7 +16621,12 @@ probability.integration:
     commit: 2f8347015b12b0864dfaf366ec4909eb70c78740
     repo: leanprover-community/mathlib
 probability.kernel.basic:
-  ported: false
+  mathlib4_file: Mathlib/Probability/Kernel/Basic.lean
+  mathlib4_pr: 4879
+  ported: true
+  source:
+    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    repo: leanprover-community/mathlib
 probability.kernel.composition:
   ported: false
 probability.kernel.cond_cdf:

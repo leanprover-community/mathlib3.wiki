@@ -1833,7 +1833,7 @@ data.ulift: Yes mathlib4#703 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
 data.vector.basic: Yes mathlib4#1633 f694c7dead66f5d4c80f446c796a5aad14707f0e
 data.vector.mem: Yes mathlib4#1697 509de852e1de55e1efa8eacfa11df0823f26f226
 data.vector.zip: Yes mathlib4#1705 1126441d6bccf98c81214a0780c73d499f6721fe
-data.vector3: No mathlib4#1204 3d7987cda72abc473c7cdbbb075170e9ac620042
+data.vector3: 'No'
 data.zmod.algebra: Yes mathlib4#2990 972aa4234fa56ce119d19506045158a9d76881fd
 data.zmod.basic: Yes mathlib4#2870 74ad1c88c77e799d2fea62801d1dbbd698cff1b7
 data.zmod.coprime: Yes mathlib4#3019 4b4975cf92a1ffe2ddfeff6ff91b0c46a9162bf5
@@ -2582,7 +2582,7 @@ probability.ident_distrib: 'No'
 probability.independence.basic: Yes mathlib4#4557 2f8347015b12b0864dfaf366ec4909eb70c78740
 probability.independence.zero_one: Yes mathlib4#4606 2f8347015b12b0864dfaf366ec4909eb70c78740
 probability.integration: Yes mathlib4#4759 2f8347015b12b0864dfaf366ec4909eb70c78740
-probability.kernel.basic: 'No'
+probability.kernel.basic: Yes mathlib4#4879 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 probability.kernel.composition: 'No'
 probability.kernel.cond_cdf: 'No'
 probability.kernel.cond_distrib: 'No'
