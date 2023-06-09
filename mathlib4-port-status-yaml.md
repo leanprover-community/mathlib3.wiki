@@ -1679,8 +1679,8 @@ algebra.lie.matrix:
     repo: leanprover-community/mathlib
 algebra.lie.nilpotent:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Lie/Nilpotent.lean
@@ -5868,8 +5868,6 @@ category_theory.closed.monoidal:
     repo: leanprover-community/mathlib
 category_theory.closed.types:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Closed/Types.lean
@@ -14889,8 +14887,8 @@ measure_theory.group.geometry_of_numbers:
     repo: leanprover-community/mathlib
 measure_theory.group.integration:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Group/Integration.lean
@@ -15514,6 +15512,8 @@ number_theory.bertrand:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/NumberTheory/Bertrand.lean
   mathlib4_pr: 4777
   ported: false
