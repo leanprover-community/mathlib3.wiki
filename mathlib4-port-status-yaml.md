@@ -3889,10 +3889,10 @@ analysis.complex.basic:
     repo: leanprover-community/mathlib
 analysis.complex.cauchy_integral:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Complex/CauchyIntegral.lean
   mathlib4_pr: 4880
   ported: false
@@ -12287,10 +12287,10 @@ field_theory.mv_polynomial:
     repo: leanprover-community/mathlib
 field_theory.normal:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/FieldTheory/Normal.lean
   mathlib4_pr: 4856
   ported: false
@@ -18805,8 +18805,6 @@ topology.continuous_function.basic:
   - labels:
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 4882
   ported: true
   source:
@@ -19807,8 +19805,6 @@ topology.subset_properties:
   - labels:
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 4882
   ported: true
   source:
