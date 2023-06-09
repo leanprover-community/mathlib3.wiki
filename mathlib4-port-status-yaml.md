@@ -3985,7 +3985,12 @@ analysis.complex.operator_norm:
     commit: 468b141b14016d54b479eb7a0fff1e360b7e3cf6
     repo: leanprover-community/mathlib
 analysis.complex.phragmen_lindelof:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Complex/PhragmenLindelof.lean
+  mathlib4_pr: 4912
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.complex.polynomial:
   ported: false
 analysis.complex.re_im_topology:
@@ -11490,7 +11495,12 @@ data.real.nnreal:
     commit: de29c328903507bb7aff506af9135f4bdaf1849c
     repo: leanprover-community/mathlib
 data.real.pi.bounds:
-  ported: false
+  mathlib4_file: Mathlib/Data/Real/Pi/Bounds.lean
+  mathlib4_pr: 4872
+  ported: true
+  source:
+    commit: 402f8982dddc1864bd703da2d6e2ee304a866973
+    repo: leanprover-community/mathlib
 data.real.pi.leibniz:
   mathlib4_file: Mathlib/Data/Real/Pi/Leibniz.lean
   mathlib4_pr: 4766
@@ -14995,7 +15005,12 @@ measure_theory.integral.interval_integral:
     commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
     repo: leanprover-community/mathlib
 measure_theory.integral.layercake:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Integral/Layercake.lean
+  mathlib4_pr: 4913
+  ported: true
+  source:
+    commit: 08a4542bec7242a5c60f179e4e49de8c0d677b1b
+    repo: leanprover-community/mathlib
 measure_theory.integral.lebesgue:
   mathlib4_file: Mathlib/MeasureTheory/Integral/Lebesgue.lean
   mathlib4_pr: 4058

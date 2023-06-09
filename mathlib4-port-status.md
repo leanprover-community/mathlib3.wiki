@@ -625,7 +625,7 @@ analysis.complex.liouville: Yes mathlib4#4894 f2ce6086713c78a7f880485f7917ea547a
 analysis.complex.locally_uniform_limit: Yes mathlib4#4906 fe44cd36149e675eb5dec87acc7e8f1d6568e081
 analysis.complex.open_mapping: 'No'
 analysis.complex.operator_norm: Yes mathlib4#4065 468b141b14016d54b479eb7a0fff1e360b7e3cf6
-analysis.complex.phragmen_lindelof: 'No'
+analysis.complex.phragmen_lindelof: Yes mathlib4#4912 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.complex.polynomial: 'No'
 analysis.complex.re_im_topology: Yes mathlib4#4013 468b141b14016d54b479eb7a0fff1e360b7e3cf6
 analysis.complex.real_deriv: Yes mathlib4#4642 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
@@ -1744,7 +1744,7 @@ data.real.golden_ratio: Yes mathlib4#4332 2196ab363eb097c008d4497125e0dde23fb36d
 data.real.hyperreal: Yes mathlib4#3586 f2ce6086713c78a7f880485f7917ea547a215982
 data.real.irrational: Yes mathlib4#4234 7e7aaccf9b0182576cabdde36cf1b5ad3585b70d
 data.real.nnreal: Yes mathlib4#2234 de29c328903507bb7aff506af9135f4bdaf1849c
-data.real.pi.bounds: 'No'
+data.real.pi.bounds: Yes mathlib4#4872 402f8982dddc1864bd703da2d6e2ee304a866973
 data.real.pi.leibniz: Yes mathlib4#4766 f2ce6086713c78a7f880485f7917ea547a215982
 data.real.pi.wallis: Yes mathlib4#4870 980755c33b9168bc82f774f665eaa27878140fac
 data.real.pointwise: Yes mathlib4#2196 dde670c9a3f503647fd5bfdf1037bad526d3397a
@@ -2293,7 +2293,7 @@ measure_theory.integral.integrable_on: Yes mathlib4#4520 8b8ba04e2f326f3f7cf24ad
 measure_theory.integral.integral_eq_improper: Yes mathlib4#4864 b84aee748341da06a6d78491367e2c0e9f15e8a5
 measure_theory.integral.interval_average: Yes mathlib4#4783 9003f28797c0664a49e4179487267c494477d853
 measure_theory.integral.interval_integral: Yes mathlib4#4710 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
-measure_theory.integral.layercake: 'No'
+measure_theory.integral.layercake: Yes mathlib4#4913 08a4542bec7242a5c60f179e4e49de8c0d677b1b
 measure_theory.integral.lebesgue: Yes mathlib4#4058 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.integral.lebesgue_normed_space: Yes mathlib4#4189 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.integral.mean_inequalities: Yes mathlib4#4337 13bf7613c96a9fd66a81b9020a82cad9a6ea1fcf
