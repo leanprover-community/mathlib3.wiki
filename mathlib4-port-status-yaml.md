@@ -16648,7 +16648,17 @@ probability.kernel.integral_comp_prod:
 probability.kernel.invariance:
   ported: false
 probability.kernel.measurable_integral:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Probability/Kernel/MeasurableIntegral.lean
+  mathlib4_pr: 4884
   ported: false
+  source:
+    commit: 28b2a92f2996d28e580450863c130955de0ed398
+    repo: leanprover-community/mathlib
 probability.kernel.with_density:
   ported: false
 probability.martingale.basic:

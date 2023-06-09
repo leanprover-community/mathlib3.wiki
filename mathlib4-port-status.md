@@ -2588,7 +2588,7 @@ probability.kernel.condexp: 'No'
 probability.kernel.disintegration: 'No'
 probability.kernel.integral_comp_prod: 'No'
 probability.kernel.invariance: 'No'
-probability.kernel.measurable_integral: 'No'
+probability.kernel.measurable_integral: No mathlib4#4884 28b2a92f2996d28e580450863c130955de0ed398
 probability.kernel.with_density: 'No'
 probability.martingale.basic: 'No'
 probability.martingale.borel_cantelli: 'No'
