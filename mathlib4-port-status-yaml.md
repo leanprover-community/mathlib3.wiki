@@ -12018,10 +12018,10 @@ data.vector.zip:
     repo: leanprover-community/mathlib
 data.vector3:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   - color: 33DBEC
     name: meta
   mathlib4_file: Mathlib/Data/Vector3.lean
@@ -14842,8 +14842,8 @@ measure_theory.integral.integrable_on:
     repo: leanprover-community/mathlib
 measure_theory.integral.integral_eq_improper:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Integral/IntegralEqImproper.lean
@@ -16633,17 +16633,7 @@ probability.integration:
     commit: 2f8347015b12b0864dfaf366ec4909eb70c78740
     repo: leanprover-community/mathlib
 probability.kernel.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Probability/Kernel/Basic.lean
-  mathlib4_pr: 4879
   ported: false
-  source:
-    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
-    repo: leanprover-community/mathlib
 probability.kernel.composition:
   ported: false
 probability.kernel.cond_cdf:
