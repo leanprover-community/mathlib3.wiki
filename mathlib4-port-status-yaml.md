@@ -3888,14 +3888,9 @@ analysis.complex.basic:
     commit: 3f655f5297b030a87d641ad4e825af8d9679eb0b
     repo: leanprover-community/mathlib
 analysis.complex.cauchy_integral:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Complex/CauchyIntegral.lean
   mathlib4_pr: 4880
-  ported: false
+  ported: true
   source:
     commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
     repo: leanprover-community/mathlib
@@ -12286,14 +12281,9 @@ field_theory.mv_polynomial:
     commit: 039a089d2a4b93c761b234f3e5f5aeb752bac60f
     repo: leanprover-community/mathlib
 field_theory.normal:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/FieldTheory/Normal.lean
   mathlib4_pr: 4856
-  ported: false
+  ported: true
   source:
     commit: df76f43357840485b9d04ed5dee5ab115d420e87
     repo: leanprover-community/mathlib
