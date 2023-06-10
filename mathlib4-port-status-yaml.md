@@ -5059,7 +5059,17 @@ analysis.normed_space.riesz_lemma:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.normed_space.spectrum:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/NormedSpace/Spectrum.lean
+  mathlib4_pr: 4946
   ported: false
+  source:
+    commit: 58a272265b5e05f258161260dd2c5d247213cbd3
+    repo: leanprover-community/mathlib
 analysis.normed_space.star.basic:
   mathlib4_file: Mathlib/Analysis/NormedSpace/Star/Basic.lean
   mathlib4_pr: 3650
