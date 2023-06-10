@@ -13691,10 +13691,10 @@ linear_algebra.eigenspace.basic:
     repo: leanprover-community/mathlib
 linear_algebra.eigenspace.is_alg_closed:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Eigenspace/IsAlgClosed.lean
   mathlib4_pr: 4943
   ported: false
@@ -13917,14 +13917,10 @@ linear_algebra.matrix.charpoly.coeff:
     repo: leanprover-community/mathlib
 linear_algebra.matrix.charpoly.eigs:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   - color: 06e039
     name: ready-to-merge
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Charpoly/Eigs.lean
   mathlib4_pr: 4936
   ported: false
