@@ -120,13 +120,6 @@ algebra.algebra.spectrum:
 algebra.algebra.subalgebra.basic:
   mathlib4_file: Mathlib/Algebra/Algebra/Subalgebra/Basic.lean
   mathlib4_pr: 2743
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4896
   ported: true
   source:
     commit: 8130e5155d637db35907c272de9aec9dc851c03a
@@ -13251,13 +13244,6 @@ group_theory.subgroup.actions:
 group_theory.subgroup.basic:
   mathlib4_file: Mathlib/GroupTheory/Subgroup/Basic.lean
   mathlib4_pr: 1797
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4896
   ported: true
   source:
     commit: 6b60020790e39e77bfd633ba3d5562ff82e52c79
@@ -13321,13 +13307,6 @@ group_theory.submonoid.center:
 group_theory.submonoid.centralizer:
   mathlib4_file: Mathlib/GroupTheory/Submonoid/Centralizer.lean
   mathlib4_pr: 1324
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4896
   ported: true
   source:
     commit: 44b58b42794e5abe2bf86397c38e26b587e07e59
@@ -13377,13 +13356,6 @@ group_theory.subsemigroup.center:
 group_theory.subsemigroup.centralizer:
   mathlib4_file: Mathlib/GroupTheory/Subsemigroup/Centralizer.lean
   mathlib4_pr: 1286
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4896
   ported: true
   source:
     commit: ffc3730d545623aedf5d5bd46a3153cbf41f6c2c
@@ -17743,13 +17715,6 @@ ring_theory.noetherian:
 ring_theory.non_unital_subsemiring.basic:
   mathlib4_file: Mathlib/RingTheory/NonUnitalSubsemiring/Basic.lean
   mathlib4_pr: 1774
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4896
   ported: true
   source:
     commit: feb99064803fd3108e37c18b0f77d0a8344677a3
@@ -18034,13 +17999,6 @@ ring_theory.simple_module:
 ring_theory.subring.basic:
   mathlib4_file: Mathlib/RingTheory/Subring/Basic.lean
   mathlib4_pr: 1945
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4896
   ported: true
   source:
     commit: feb99064803fd3108e37c18b0f77d0a8344677a3
@@ -18055,13 +18013,6 @@ ring_theory.subring.pointwise:
 ring_theory.subsemiring.basic:
   mathlib4_file: Mathlib/RingTheory/Subsemiring/Basic.lean
   mathlib4_pr: 1862
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4896
   ported: true
   source:
     commit: feb99064803fd3108e37c18b0f77d0a8344677a3
