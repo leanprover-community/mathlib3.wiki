@@ -529,8 +529,8 @@ algebra.category.Module.simple:
   ported: false
 algebra.category.Module.subobject:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Subobject.lean
@@ -17428,8 +17428,6 @@ ring_theory.jacobson:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/RingTheory/Jacobson.lean
   mathlib4_pr: 4338
   ported: false
