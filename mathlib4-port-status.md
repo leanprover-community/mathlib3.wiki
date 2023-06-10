@@ -2331,7 +2331,7 @@ measure_theory.measure.mutually_singular: Yes mathlib4#3818 70a4f2197832bceab57d
 measure_theory.measure.null_measurable: Yes mathlib4#3349 e4edb23029fff178210b9945dcb77d293f001e1c
 measure_theory.measure.open_pos: Yes mathlib4#3820 f2ce6086713c78a7f880485f7917ea547a215982
 measure_theory.measure.outer_measure: Yes mathlib4#3674 343e80208d29d2d15f8050b929aa50fe4ce71b55
-measure_theory.measure.portmanteau: No mathlib4#4938 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+measure_theory.measure.portmanteau: Yes mathlib4#4938 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.measure.probability_measure: Yes mathlib4#4765 f0c8bf9245297a541f468be517f1bde6195105e9
 measure_theory.measure.regular: Yes mathlib4#4101 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.measure.stieltjes: Yes mathlib4#4067 20d5763051978e9bc6428578ed070445df6a18b3

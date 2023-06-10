@@ -15362,14 +15362,9 @@ measure_theory.measure.outer_measure:
     commit: 343e80208d29d2d15f8050b929aa50fe4ce71b55
     repo: leanprover-community/mathlib
 measure_theory.measure.portmanteau:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Measure/Portmanteau.lean
   mathlib4_pr: 4938
-  ported: false
+  ported: true
   source:
     commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
     repo: leanprover-community/mathlib
