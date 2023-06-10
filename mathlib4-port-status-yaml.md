@@ -15360,8 +15360,8 @@ measure_theory.measure.outer_measure:
     repo: leanprover-community/mathlib
 measure_theory.measure.portmanteau:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Measure/Portmanteau.lean
