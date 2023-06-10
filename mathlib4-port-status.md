@@ -1694,7 +1694,7 @@ data.polynomial.reverse: Yes mathlib4#2729 44de64f183393284a16016dfb2a48ac97382f
 data.polynomial.ring_division: Yes mathlib4#3029 517cc149e0b515d2893baa376226ed10feb319c7
 data.polynomial.splits: Yes mathlib4#3107 f694c7dead66f5d4c80f446c796a5aad14707f0e
 data.polynomial.taylor: Yes mathlib4#2850 70fd9563a21e7b963887c9360bd29b2393e6225a
-data.polynomial.unit_trinomial: 'No'
+data.polynomial.unit_trinomial: No mathlib4#4948 302eab4f46abb63de520828de78c04cb0f9b5836
 data.prod.basic: Yes mathlib4#545 bd9851ca476957ea4549eb19b40e7b5ade9428cc
 data.prod.lex: Yes mathlib4#783 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 data.prod.pprod: Yes mathlib4#496 c4658a649d216f57e99621708b09dcb3dcccbd23
