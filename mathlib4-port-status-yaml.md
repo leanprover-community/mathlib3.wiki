@@ -19120,6 +19120,12 @@ topology.continuous_function.basic:
     - color: D4C5F9
       name: mathlib3-pair
     num: 4882
+  - labels:
+    - color: e899cd
+      name: WIP
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4939
   ported: true
   source:
     commit: 55d771df074d0dd020139ee1cd4b95521422df9f
@@ -19352,6 +19358,13 @@ topology.homotopy.equiv:
 topology.homotopy.homotopy_group:
   mathlib4_file: Mathlib/Topology/Homotopy/HomotopyGroup.lean
   mathlib4_pr: 4485
+  mathlib4_sync_prs:
+  - labels:
+    - color: e899cd
+      name: WIP
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4939
   ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
@@ -20120,6 +20133,12 @@ topology.subset_properties:
     - color: D4C5F9
       name: mathlib3-pair
     num: 4882
+  - labels:
+    - color: e899cd
+      name: WIP
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4939
   ported: true
   source:
     commit: 76f9c990d4b7c3dd26b87c4c4b51759e249d9e66
