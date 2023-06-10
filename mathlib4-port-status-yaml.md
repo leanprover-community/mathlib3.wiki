@@ -12428,6 +12428,11 @@ field_theory.is_alg_closed.basic:
 field_theory.is_alg_closed.classification:
   ported: false
 field_theory.is_alg_closed.spectrum:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/FieldTheory/IsAlgClosed/Spectrum.lean
   mathlib4_pr: 4935
   ported: false
