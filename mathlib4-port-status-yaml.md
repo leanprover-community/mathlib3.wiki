@@ -5047,8 +5047,8 @@ analysis.normed_space.riesz_lemma:
     repo: leanprover-community/mathlib
 analysis.normed_space.spectrum:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/NormedSpace/Spectrum.lean
@@ -7216,14 +7216,9 @@ category_theory.monoidal.internal.limits:
 category_theory.monoidal.internal.types:
   ported: false
 category_theory.monoidal.limits:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Limits.lean
   mathlib4_pr: 4956
-  ported: false
+  ported: true
   source:
     commit: 744d59af0b28d0c42f631038627df9b85ae1d1ce
     repo: leanprover-community/mathlib
