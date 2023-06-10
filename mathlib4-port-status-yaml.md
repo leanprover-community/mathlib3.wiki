@@ -4626,9 +4626,6 @@ analysis.mean_inequalities_pow:
     commit: 8f9fea08977f7e450770933ee6abb20733b47c92
     repo: leanprover-community/mathlib
 analysis.mellin_transform:
-  labels:
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/MellinTransform.lean
   mathlib4_pr: 4932
   ported: false
@@ -7137,8 +7134,8 @@ category_theory.monoidal.category:
     repo: leanprover-community/mathlib
 category_theory.monoidal.center:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Center.lean
@@ -13698,8 +13695,6 @@ linear_algebra.eigenspace.is_alg_closed:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/LinearAlgebra/Eigenspace/IsAlgClosed.lean
   mathlib4_pr: 4943
   ported: false
