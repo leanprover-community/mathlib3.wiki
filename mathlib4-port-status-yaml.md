@@ -468,7 +468,17 @@ algebra.category.Module.epi_mono:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 algebra.category.Module.filtered_colimits:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Category/Module/FilteredColimits.lean
+  mathlib4_pr: 4949
   ported: false
+  source:
+    commit: 806bbb0132ba63b93d5edbe4789ea226f8329979
+    repo: leanprover-community/mathlib
 algebra.category.Module.images:
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Images.lean
   mathlib4_pr: 4385
@@ -4386,7 +4396,17 @@ analysis.fourier.fourier_transform:
 analysis.fourier.poisson_summation:
   ported: false
 analysis.fourier.riemann_lebesgue_lemma:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Fourier/RiemannLebesgueLemma.lean
+  mathlib4_pr: 4950
   ported: false
+  source:
+    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    repo: leanprover-community/mathlib
 analysis.hofer:
   mathlib4_file: Mathlib/Analysis/Hofer.lean
   mathlib4_pr: 3321
@@ -4646,8 +4666,8 @@ analysis.normed.field.unit_ball:
     repo: leanprover-community/mathlib
 analysis.normed.group.SemiNormedGroup:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Normed/Group/SemiNormedGroup.lean

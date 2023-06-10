@@ -104,7 +104,7 @@ algebra.category.Module.biproducts: Yes mathlib4#4386 f0c8bf9245297a541f468be517
 algebra.category.Module.change_of_rings: No mathlib4#4300 56b71f0b55c03f70332b862e65c3aa1aa1249ca1
 algebra.category.Module.colimits: Yes mathlib4#4282 5a684ce82399d820475609907c6ef8dba5b1b97c
 algebra.category.Module.epi_mono: Yes mathlib4#3413 70fd9563a21e7b963887c9360bd29b2393e6225a
-algebra.category.Module.filtered_colimits: 'No'
+algebra.category.Module.filtered_colimits: No mathlib4#4949 806bbb0132ba63b93d5edbe4789ea226f8329979
 algebra.category.Module.images: Yes mathlib4#4385 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Module.kernels: Yes mathlib4#3916 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Module.limits: Yes mathlib4#4297 c43486ecf2a5a17479a32ce09e4818924145e90e
@@ -681,7 +681,7 @@ analysis.convolution: No mathlib4#4929 f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
 analysis.fourier.add_circle: 'No'
 analysis.fourier.fourier_transform: Yes mathlib4#4927 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 analysis.fourier.poisson_summation: 'No'
-analysis.fourier.riemann_lebesgue_lemma: 'No'
+analysis.fourier.riemann_lebesgue_lemma: No mathlib4#4950 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 analysis.hofer: Yes mathlib4#3321 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.inner_product_space.adjoint: Yes mathlib4#4476 46b633fd842bef9469441c0209906f6dddd2b4f5
 analysis.inner_product_space.basic: Yes mathlib4#4280 3f655f5297b030a87d641ad4e825af8d9679eb0b
