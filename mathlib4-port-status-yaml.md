@@ -7665,7 +7665,19 @@ category_theory.sites.compatible_plus:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 category_theory.sites.compatible_sheafification:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/CategoryTheory/Sites/CompatibleSheafification.lean
+  mathlib4_pr: 4953
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.sites.cover_lifting:
   mathlib4_file: Mathlib/CategoryTheory/Sites/CoverLifting.lean
   mathlib4_pr: 3898
