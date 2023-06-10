@@ -13802,7 +13802,7 @@ linear_algebra.free_module.pid:
   mathlib4_pr: 3434
   ported: true
   source:
-    commit: 210657c4ea4a4a7b234392f70a3a2a83346dfa90
+    commit: d87199d51218d36a0a42c66c82d147b5a7ff87b3
     repo: leanprover-community/mathlib
 linear_algebra.free_module.rank:
   mathlib4_file: Mathlib/LinearAlgebra/FreeModule/Rank.lean
