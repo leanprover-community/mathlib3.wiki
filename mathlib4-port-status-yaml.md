@@ -1630,7 +1630,12 @@ algebra.lie.basic:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
 algebra.lie.cartan_matrix:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Lie/CartanMatrix.lean
+  mathlib4_pr: 4930
+  ported: true
+  source:
+    commit: 65ec59902eb17e4ab7da8d7e3d0bd9774d1b8b99
+    repo: leanprover-community/mathlib
 algebra.lie.cartan_subalgebra:
   mathlib4_file: Mathlib/Algebra/Lie/CartanSubalgebra.lean
   mathlib4_pr: 4925

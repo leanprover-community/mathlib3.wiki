@@ -273,7 +273,7 @@ algebra.jordan.basic: Yes mathlib4#4625 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.lie.abelian: Yes mathlib4#4631 8983bec7cdf6cb2dd1f21315c8a34ab00d7b2f6d
 algebra.lie.base_change: Yes mathlib4#4650 9264b15ee696b7ca83f13c8ad67c83d6eb70b730
 algebra.lie.basic: Yes mathlib4#2262 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
-algebra.lie.cartan_matrix: 'No'
+algebra.lie.cartan_matrix: Yes mathlib4#4930 65ec59902eb17e4ab7da8d7e3d0bd9774d1b8b99
 algebra.lie.cartan_subalgebra: Yes mathlib4#4925 938fead7abdc0cbbca8eba7a1052865a169dc102
 algebra.lie.character: Yes mathlib4#4683 132328c4dd48da87adca5d408ca54f315282b719
 algebra.lie.classical: Yes mathlib4#4788 3e068ece210655b7b9a9477c3aff38a492400aa1
