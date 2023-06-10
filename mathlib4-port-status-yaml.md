@@ -1967,14 +1967,9 @@ algebra.module.ulift:
     commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
     repo: leanprover-community/mathlib
 algebra.module.zlattice:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Module/Zlattice.lean
   mathlib4_pr: 4944
-  ported: false
+  ported: true
   source:
     commit: a3e83f0fa4391c8740f7d773a7a9b74e311ae2a3
     repo: leanprover-community/mathlib
