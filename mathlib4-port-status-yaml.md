@@ -12441,14 +12441,9 @@ field_theory.is_alg_closed.classification:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 field_theory.is_alg_closed.spectrum:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/FieldTheory/IsAlgClosed/Spectrum.lean
   mathlib4_pr: 4935
-  ported: false
+  ported: true
   source:
     commit: 58a272265b5e05f258161260dd2c5d247213cbd3
     repo: leanprover-community/mathlib
@@ -13905,10 +13900,10 @@ linear_algebra.matrix.charpoly.coeff:
     repo: leanprover-community/mathlib
 linear_algebra.matrix.charpoly.eigs:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Charpoly/Eigs.lean
   mathlib4_pr: 4936
   ported: false
@@ -19128,6 +19123,8 @@ topology.continuous_function.basic:
   - labels:
     - color: e899cd
       name: WIP
+    - color: 1d76db
+      name: blocked-by-other-PR
     - color: D4C5F9
       name: mathlib3-pair
     num: 4939
@@ -19367,6 +19364,8 @@ topology.homotopy.homotopy_group:
   - labels:
     - color: e899cd
       name: WIP
+    - color: 1d76db
+      name: blocked-by-other-PR
     - color: D4C5F9
       name: mathlib3-pair
     num: 4939
@@ -20141,6 +20140,8 @@ topology.subset_properties:
   - labels:
     - color: e899cd
       name: WIP
+    - color: 1d76db
+      name: blocked-by-other-PR
     - color: D4C5F9
       name: mathlib3-pair
     num: 4939
