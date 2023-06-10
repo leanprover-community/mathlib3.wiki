@@ -594,7 +594,7 @@ analysis.calculus.fderiv.comp: Yes mathlib4#4184 e3fb84046afd187b710170887195d50
 analysis.calculus.fderiv.equiv: Yes mathlib4#4210 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.linear: Yes mathlib4#4177 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.mul: Yes mathlib4#4241 e3fb84046afd187b710170887195d50bada934ee
-analysis.calculus.fderiv.prod: Yes mathlib4#4208 e3fb84046afd187b710170887195d50bada934ee
+analysis.calculus.fderiv.prod: Yes mathlib4#4208 e354e865255654389cc46e6032160238df2e0f40
 analysis.calculus.fderiv.restrict_scalars: Yes mathlib4#4186 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.star: Yes mathlib4#4301 ad84a13c884fd19e286fb7abb36f4b9ba7e2f615
 analysis.calculus.fderiv_analytic: Yes mathlib4#4568 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
@@ -911,7 +911,7 @@ category_theory.category.ulift: Yes mathlib4#2312 32253a1a1071173b33dc7d6a218cf7
 category_theory.closed.cartesian: Yes mathlib4#4829 239d882c4fb58361ee8b3b39fb2091320edef10a
 category_theory.closed.functor: No mathlib4#4922 cea27692b3fdeb328a2ddba6aabf181754543184
 category_theory.closed.functor_category: Yes mathlib4#4686 0caf3701139ef2e69c215717665361cda205a90b
-category_theory.closed.ideal: 'No'
+category_theory.closed.ideal: No mathlib4#4951 ac3ae212f394f508df43e37aa093722fa9b65d31
 category_theory.closed.monoidal: Yes mathlib4#3002 0caf3701139ef2e69c215717665361cda205a90b
 category_theory.closed.types: Yes mathlib4#4918 024a4231815538ac739f52d08dd20a55da0d6b23
 category_theory.closed.zero: Yes mathlib4#4921 70fd9563a21e7b963887c9360bd29b2393e6225a
@@ -2910,7 +2910,7 @@ topology.algebra.valuation: Yes mathlib4#3499 f2ce6086713c78a7f880485f7917ea547a
 topology.algebra.valued_field: Yes mathlib4#3511 3e0c4d76b6ebe9dfafb67d16f7286d2731ed6064
 topology.algebra.with_zero_topology: Yes mathlib4#2703 3e0c4d76b6ebe9dfafb67d16f7286d2731ed6064
 topology.bases: Yes mathlib4#1910 bcfa726826abd57587355b4b5b7e78ad6527b7e4
-topology.basic: Yes mathlib4#1826 e8da5f215e815d9ed3455f0216ef52b53e05438a
+topology.basic: Yes mathlib4#1826 e354e865255654389cc46e6032160238df2e0f40
 topology.bornology.basic: Yes mathlib4#1822 8631e2d5ea77f6c13054d9151d82b83069680cb1
 topology.bornology.constructions: Yes mathlib4#1854 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
 topology.bornology.hom: Yes mathlib4#1855 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d

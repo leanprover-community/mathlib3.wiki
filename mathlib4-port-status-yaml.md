@@ -3786,18 +3786,9 @@ analysis.calculus.fderiv.mul:
 analysis.calculus.fderiv.prod:
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Prod.lean
   mathlib4_pr: 4208
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: acff3f
-      name: easy
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4904
   ported: true
   source:
-    commit: e3fb84046afd187b710170887195d50bada934ee
+    commit: e354e865255654389cc46e6032160238df2e0f40
     repo: leanprover-community/mathlib
 analysis.calculus.fderiv.restrict_scalars:
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/RestrictScalars.lean
@@ -5961,7 +5952,17 @@ category_theory.closed.functor_category:
     commit: 0caf3701139ef2e69c215717665361cda205a90b
     repo: leanprover-community/mathlib
 category_theory.closed.ideal:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Closed/Ideal.lean
+  mathlib4_pr: 4951
   ported: false
+  source:
+    commit: ac3ae212f394f508df43e37aa093722fa9b65d31
+    repo: leanprover-community/mathlib
 category_theory.closed.monoidal:
   mathlib4_file: Mathlib/CategoryTheory/Closed/Monoidal.lean
   mathlib4_pr: 3002
@@ -18939,18 +18940,9 @@ topology.bases:
 topology.basic:
   mathlib4_file: Mathlib/Topology/Basic.lean
   mathlib4_pr: 1826
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: acff3f
-      name: easy
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4904
   ported: true
   source:
-    commit: e8da5f215e815d9ed3455f0216ef52b53e05438a
+    commit: e354e865255654389cc46e6032160238df2e0f40
     repo: leanprover-community/mathlib
 topology.bornology.basic:
   mathlib4_file: Mathlib/Topology/Bornology/Basic.lean
