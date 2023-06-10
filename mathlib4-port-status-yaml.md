@@ -17026,8 +17026,12 @@ representation_theory.character:
 representation_theory.fdRep:
   ported: false
 representation_theory.group_cohomology.basic:
+  comment:
+    message: 'Dont port for now, waiting on mathlib3 refactor #19170'
   ported: false
 representation_theory.group_cohomology.resolution:
+  comment:
+    message: 'Dont port for now, waiting on mathlib3 refactor #19170'
   ported: false
 representation_theory.invariants:
   ported: false

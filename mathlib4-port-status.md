@@ -2616,8 +2616,10 @@ representation_theory.Rep: No mathlib4#4761 74403a3b2551b0970855e14ef5e8fd0d6af1
 representation_theory.basic: Yes mathlib4#4240 c04bc6e93e23aa0182aba53661a2211e80b6feac
 representation_theory.character: 'No'
 representation_theory.fdRep: 'No'
-representation_theory.group_cohomology.basic: 'No'
-representation_theory.group_cohomology.resolution: 'No'
+representation_theory.group_cohomology.basic: 'No Dont port for now, waiting on mathlib3
+  refactor #19170'
+representation_theory.group_cohomology.resolution: 'No Dont port for now, waiting
+  on mathlib3 refactor #19170'
 representation_theory.invariants: 'No'
 representation_theory.maschke: Yes mathlib4#2986 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.adjoin.basic: Yes mathlib4#2817 a35ddf20601f85f78cd57e7f5b09ed528d71b7af
