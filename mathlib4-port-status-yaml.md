@@ -7217,6 +7217,8 @@ category_theory.monoidal.internal.types:
   ported: false
 category_theory.monoidal.limits:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Limits.lean
