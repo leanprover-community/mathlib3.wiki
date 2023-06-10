@@ -469,6 +469,8 @@ algebra.category.Module.epi_mono:
     repo: leanprover-community/mathlib
 algebra.category.Module.filtered_colimits:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: e899cd
     name: WIP
   - color: 006B75
@@ -8691,15 +8693,15 @@ data.array.lemmas:
     should_port: false
   ported: false
 data.bitvec.basic:
-  mathlib4_file: Mathlib/Data/Bitvec/Basic.lean
-  mathlib4_pr: 2179
+  mathlib4_file: Mathlib/Data/Bitvec/Lemmas.lean
+  mathlib4_pr: 4899
   ported: true
   source:
     commit: 008af8bb14b3ebef7e04ec3b0d63b947dee4d26a
     repo: leanprover-community/mathlib
 data.bitvec.core:
-  mathlib4_file: Mathlib/Data/Bitvec/Core.lean
-  mathlib4_pr: 1731
+  mathlib4_file: Mathlib/Data/Bitvec/Defs.lean
+  mathlib4_pr: 4899
   ported: true
   source:
     commit: 1126441d6bccf98c81214a0780c73d499f6721fe
