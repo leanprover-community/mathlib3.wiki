@@ -11276,7 +11276,12 @@ data.polynomial.taylor:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 data.polynomial.unit_trinomial:
-  ported: false
+  mathlib4_file: Mathlib/Data/Polynomial/UnitTrinomial.lean
+  mathlib4_pr: 4948
+  ported: true
+  source:
+    commit: 302eab4f46abb63de520828de78c04cb0f9b5836
+    repo: leanprover-community/mathlib
 data.prod.basic:
   mathlib4_file: Mathlib/Data/Prod/Basic.lean
   mathlib4_pr: 545
