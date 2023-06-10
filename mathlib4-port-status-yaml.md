@@ -11137,8 +11137,6 @@ data.polynomial.div:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 4958
   ported: true
   source:
@@ -13802,6 +13800,15 @@ linear_algebra.free_module.finite.rank:
 linear_algebra.free_module.ideal_quotient:
   mathlib4_file: Mathlib/LinearAlgebra/FreeModule/IdealQuotient.lean
   mathlib4_pr: 4356
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 4959
   ported: true
   source:
     commit: d87199d51218d36a0a42c66c82d147b5a7ff87b3
