@@ -12434,17 +12434,7 @@ field_theory.is_alg_closed.basic:
     commit: 00f91228655eecdcd3ac97a7fd8dbcb139fe990a
     repo: leanprover-community/mathlib
 field_theory.is_alg_closed.classification:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/FieldTheory/IsAlgClosed/Classification.lean
-  mathlib4_pr: 4940
   ported: false
-  source:
-    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
-    repo: leanprover-community/mathlib
 field_theory.is_alg_closed.spectrum:
   mathlib4_file: Mathlib/FieldTheory/IsAlgClosed/Spectrum.lean
   mathlib4_pr: 4935
