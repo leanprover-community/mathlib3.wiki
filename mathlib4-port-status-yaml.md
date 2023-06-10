@@ -4011,7 +4011,17 @@ analysis.complex.phragmen_lindelof:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.complex.polynomial:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Complex/Polynomial.lean
+  mathlib4_pr: 4931
   ported: false
+  source:
+    commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
+    repo: leanprover-community/mathlib
 analysis.complex.re_im_topology:
   mathlib4_file: Mathlib/Analysis/Complex/ReImTopology.lean
   mathlib4_pr: 4013
@@ -4601,7 +4611,12 @@ analysis.mean_inequalities_pow:
     commit: 8f9fea08977f7e450770933ee6abb20733b47c92
     repo: leanprover-community/mathlib
 analysis.mellin_transform:
+  mathlib4_file: Mathlib/Analysis/MellinTransform.lean
+  mathlib4_pr: 4932
   ported: false
+  source:
+    commit: 917c3c072e487b3cccdbfeff17e75b40e45f66cb
+    repo: leanprover-community/mathlib
 analysis.normed.field.basic:
   mathlib4_file: Mathlib/Analysis/Normed/Field/Basic.lean
   mathlib4_pr: 2792

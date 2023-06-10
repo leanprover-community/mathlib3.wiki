@@ -627,7 +627,7 @@ analysis.complex.locally_uniform_limit: Yes mathlib4#4906 fe44cd36149e675eb5dec8
 analysis.complex.open_mapping: 'No'
 analysis.complex.operator_norm: Yes mathlib4#4065 468b141b14016d54b479eb7a0fff1e360b7e3cf6
 analysis.complex.phragmen_lindelof: Yes mathlib4#4912 f2ce6086713c78a7f880485f7917ea547a215982
-analysis.complex.polynomial: 'No'
+analysis.complex.polynomial: No mathlib4#4931 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 analysis.complex.re_im_topology: Yes mathlib4#4013 468b141b14016d54b479eb7a0fff1e360b7e3cf6
 analysis.complex.real_deriv: Yes mathlib4#4642 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.complex.removable_singularity: Yes mathlib4#4900 f2ce6086713c78a7f880485f7917ea547a215982
@@ -713,7 +713,7 @@ analysis.locally_convex.with_seminorms: Yes mathlib4#4170 b31173ee05c911d61ad6a0
 analysis.matrix: No mathlib4#4490 46b633fd842bef9469441c0209906f6dddd2b4f5
 analysis.mean_inequalities: Yes mathlib4#4329 8f9fea08977f7e450770933ee6abb20733b47c92
 analysis.mean_inequalities_pow: Yes mathlib4#4331 8f9fea08977f7e450770933ee6abb20733b47c92
-analysis.mellin_transform: 'No'
+analysis.mellin_transform: No mathlib4#4932 917c3c072e487b3cccdbfeff17e75b40e45f66cb
 analysis.normed.field.basic: Yes mathlib4#2792 f06058e64b7e8397234455038f3f8aec83aaba5a
 analysis.normed.field.infinite_sum: Yes mathlib4#2860 008205aa645b3f194c1da47025c5f110c8406eab
 analysis.normed.field.unit_ball: Yes mathlib4#2857 3339976e2bcae9f1c81e620836d1eb736e3c4700
