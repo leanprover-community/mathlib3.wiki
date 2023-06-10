@@ -11131,6 +11131,15 @@ data.polynomial.derivative:
 data.polynomial.div:
   mathlib4_file: Mathlib/Data/Polynomial/Div.lean
   mathlib4_pr: 2975
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 4958
   ported: true
   source:
     commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
