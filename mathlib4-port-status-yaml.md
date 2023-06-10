@@ -471,8 +471,6 @@ algebra.category.Module.filtered_colimits:
   labels:
   - color: cc317c
     name: help-wanted
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/FilteredColimits.lean
@@ -7527,10 +7525,10 @@ category_theory.preadditive.projective_resolution:
     repo: leanprover-community/mathlib
 category_theory.preadditive.schur:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/Schur.lean
   mathlib4_pr: 4952
   ported: false
