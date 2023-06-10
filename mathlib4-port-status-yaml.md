@@ -4368,9 +4368,6 @@ analysis.convex.uniform:
     commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
     repo: leanprover-community/mathlib
 analysis.convolution:
-  labels:
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Convolution.lean
   mathlib4_pr: 4929
   ported: false
@@ -13754,8 +13751,6 @@ linear_algebra.eigenspace.minpoly:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/LinearAlgebra/Eigenspace/Minpoly.lean
   mathlib4_pr: 4861
   ported: false
