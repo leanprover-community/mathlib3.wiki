@@ -12418,7 +12418,12 @@ field_theory.is_alg_closed.basic:
 field_theory.is_alg_closed.classification:
   ported: false
 field_theory.is_alg_closed.spectrum:
+  mathlib4_file: Mathlib/FieldTheory/IsAlgClosed/Spectrum.lean
+  mathlib4_pr: 4935
   ported: false
+  source:
+    commit: 58a272265b5e05f258161260dd2c5d247213cbd3
+    repo: leanprover-community/mathlib
 field_theory.krull_topology:
   ported: false
 field_theory.laurent:
