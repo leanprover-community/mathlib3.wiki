@@ -1971,7 +1971,17 @@ algebra.module.ulift:
     commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
     repo: leanprover-community/mathlib
 algebra.module.zlattice:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Module/Zlattice.lean
+  mathlib4_pr: 4944
   ported: false
+  source:
+    commit: a3e83f0fa4391c8740f7d773a7a9b74e311ae2a3
+    repo: leanprover-community/mathlib
 algebra.monoid_algebra.basic:
   mathlib4_file: Mathlib/Algebra/MonoidAlgebra/Basic.lean
   mathlib4_pr: 2589
@@ -12434,7 +12444,12 @@ field_theory.is_alg_closed.basic:
     commit: 00f91228655eecdcd3ac97a7fd8dbcb139fe990a
     repo: leanprover-community/mathlib
 field_theory.is_alg_closed.classification:
-  ported: false
+  mathlib4_file: Mathlib/FieldTheory/IsAlgClosed/Classification.lean
+  mathlib4_pr: 4940
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 field_theory.is_alg_closed.spectrum:
   mathlib4_file: Mathlib/FieldTheory/IsAlgClosed/Spectrum.lean
   mathlib4_pr: 4935
@@ -13678,7 +13693,19 @@ linear_algebra.eigenspace.basic:
     commit: 6b0169218d01f2837d79ea2784882009a0da1aa1
     repo: leanprover-community/mathlib
 linear_algebra.eigenspace.is_alg_closed:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/LinearAlgebra/Eigenspace/IsAlgClosed.lean
+  mathlib4_pr: 4943
   ported: false
+  source:
+    commit: 6b0169218d01f2837d79ea2784882009a0da1aa1
+    repo: leanprover-community/mathlib
 linear_algebra.eigenspace.minpoly:
   labels:
   - color: cc317c

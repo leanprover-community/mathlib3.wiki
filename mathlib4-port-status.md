@@ -320,7 +320,7 @@ algebra.module.submodule.lattice: Yes mathlib4#1898 f7fc89d5d5ff1db2d1242c7bb0e9
 algebra.module.submodule.pointwise: Yes mathlib4#2285 48085f140e684306f9e7da907cd5932056d1aded
 algebra.module.torsion: Yes mathlib4#4365 cdc34484a07418af43daf8198beaf5c00324bca8
 algebra.module.ulift: Yes mathlib4#1880 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-algebra.module.zlattice: 'No'
+algebra.module.zlattice: No mathlib4#4944 a3e83f0fa4391c8740f7d773a7a9b74e311ae2a3
 algebra.monoid_algebra.basic: Yes mathlib4#2589 949dc57e616a621462062668c9f39e4e17b64b69
 algebra.monoid_algebra.degree: Yes mathlib4#2918 f694c7dead66f5d4c80f446c796a5aad14707f0e
 algebra.monoid_algebra.division: Yes mathlib4#3068 72c366d0475675f1309d3027d3d7d47ee4423951
@@ -1873,7 +1873,7 @@ field_theory.galois: 'No'
 field_theory.intermediate_field: Yes mathlib4#4258 c596622fccd6e0321979d94931c964054dea2d26
 field_theory.is_alg_closed.algebraic_closure: 'No'
 field_theory.is_alg_closed.basic: Yes mathlib4#4888 00f91228655eecdcd3ac97a7fd8dbcb139fe990a
-field_theory.is_alg_closed.classification: 'No'
+field_theory.is_alg_closed.classification: Yes mathlib4#4940 70fd9563a21e7b963887c9360bd29b2393e6225a
 field_theory.is_alg_closed.spectrum: Yes mathlib4#4935 58a272265b5e05f258161260dd2c5d247213cbd3
 field_theory.krull_topology: 'No'
 field_theory.laurent: Yes mathlib4#4512 70fd9563a21e7b963887c9360bd29b2393e6225a
@@ -2082,7 +2082,7 @@ linear_algebra.direct_sum.finsupp: Yes mathlib4#3205 9b9d125b7be0930f564a68f1d73
 linear_algebra.direct_sum.tensor_product: Yes mathlib4#2977 9b9d125b7be0930f564a68f1d73ace10cf46064d
 linear_algebra.dual: Yes mathlib4#3659 b1c017582e9f18d8494e5c18602a8cb4a6f843ac
 linear_algebra.eigenspace.basic: Yes mathlib4#4842 6b0169218d01f2837d79ea2784882009a0da1aa1
-linear_algebra.eigenspace.is_alg_closed: 'No'
+linear_algebra.eigenspace.is_alg_closed: No mathlib4#4943 6b0169218d01f2837d79ea2784882009a0da1aa1
 linear_algebra.eigenspace.minpoly: No mathlib4#4861 6b0169218d01f2837d79ea2784882009a0da1aa1
 linear_algebra.exterior_algebra.basic: 'No'
 linear_algebra.exterior_algebra.grading: 'No'
