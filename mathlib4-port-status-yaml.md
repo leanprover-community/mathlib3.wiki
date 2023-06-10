@@ -7527,7 +7527,17 @@ category_theory.preadditive.projective_resolution:
     commit: 324a7502510e835cdbd3de1519b6c66b51fb2467
     repo: leanprover-community/mathlib
 category_theory.preadditive.schur:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Preadditive/Schur.lean
+  mathlib4_pr: 4952
   ported: false
+  source:
+    commit: 58a272265b5e05f258161260dd2c5d247213cbd3
+    repo: leanprover-community/mathlib
 category_theory.preadditive.single_obj:
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/SingleObj.lean
   mathlib4_pr: 3030
