@@ -1981,8 +1981,6 @@ algebra.module.zlattice:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/Module/Zlattice.lean
   mathlib4_pr: 4944
   ported: false
@@ -7529,6 +7527,8 @@ category_theory.preadditive.projective_resolution:
     repo: leanprover-community/mathlib
 category_theory.preadditive.schur:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/Schur.lean
