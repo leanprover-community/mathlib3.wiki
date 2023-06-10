@@ -11276,8 +11276,8 @@ data.polynomial.taylor:
     repo: leanprover-community/mathlib
 data.polynomial.unit_trinomial:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Polynomial/UnitTrinomial.lean
