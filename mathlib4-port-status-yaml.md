@@ -7216,7 +7216,15 @@ category_theory.monoidal.internal.limits:
 category_theory.monoidal.internal.types:
   ported: false
 category_theory.monoidal.limits:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Limits.lean
+  mathlib4_pr: 4956
   ported: false
+  source:
+    commit: 744d59af0b28d0c42f631038627df9b85ae1d1ce
+    repo: leanprover-community/mathlib
 category_theory.monoidal.linear:
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Linear.lean
   mathlib4_pr: 3112
@@ -19100,14 +19108,6 @@ topology.continuous_function.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    num: 4882
-  - labels:
-    - color: e899cd
-      name: WIP
-    - color: 1d76db
-      name: blocked-by-other-PR
-    - color: D4C5F9
-      name: mathlib3-pair
     num: 4939
   ported: true
   source:
@@ -19343,10 +19343,8 @@ topology.homotopy.homotopy_group:
   mathlib4_pr: 4485
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
-    - color: 1d76db
-      name: blocked-by-other-PR
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 4939
@@ -20115,14 +20113,6 @@ topology.subset_properties:
   - labels:
     - color: ffee44
       name: awaiting-review
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4882
-  - labels:
-    - color: e899cd
-      name: WIP
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: D4C5F9
       name: mathlib3-pair
     num: 4939
