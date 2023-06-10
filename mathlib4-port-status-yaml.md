@@ -473,7 +473,7 @@ algebra.category.Module.filtered_colimits:
     name: WIP
   - color: 006B75
     name: mathlib-port
-  mathlib4_file: Mathlib/Algebra/Category/Module/FilteredColimits.lean
+  mathlib4_file: Mathlib/Algebra/Category/ModuleCat/FilteredColimits.lean
   mathlib4_pr: 4949
   ported: false
   source:
