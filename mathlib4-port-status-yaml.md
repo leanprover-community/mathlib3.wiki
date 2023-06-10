@@ -7530,8 +7530,6 @@ category_theory.preadditive.projective_resolution:
     repo: leanprover-community/mathlib
 category_theory.preadditive.schur:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/Schur.lean
