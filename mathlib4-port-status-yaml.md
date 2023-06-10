@@ -122,7 +122,7 @@ algebra.algebra.subalgebra.basic:
   mathlib4_pr: 2743
   ported: true
   source:
-    commit: 8130e5155d637db35907c272de9aec9dc851c03a
+    commit: b915e9392ecb2a861e1e766f0e1df6ac481188ca
     repo: leanprover-community/mathlib
 algebra.algebra.subalgebra.pointwise:
   mathlib4_file: Mathlib/Algebra/Algebra/Subalgebra/Pointwise.lean
@@ -13246,7 +13246,7 @@ group_theory.subgroup.basic:
   mathlib4_pr: 1797
   ported: true
   source:
-    commit: 6b60020790e39e77bfd633ba3d5562ff82e52c79
+    commit: cc67cd75b4e54191e13c2e8d722289a89e67e4fa
     repo: leanprover-community/mathlib
 group_theory.subgroup.finite:
   mathlib4_file: Mathlib/GroupTheory/Subgroup/Finite.lean
@@ -13309,7 +13309,7 @@ group_theory.submonoid.centralizer:
   mathlib4_pr: 1324
   ported: true
   source:
-    commit: 44b58b42794e5abe2bf86397c38e26b587e07e59
+    commit: cc67cd75b4e54191e13c2e8d722289a89e67e4fa
     repo: leanprover-community/mathlib
 group_theory.submonoid.inverses:
   mathlib4_file: Mathlib/GroupTheory/Submonoid/Inverses.lean
@@ -13358,7 +13358,7 @@ group_theory.subsemigroup.centralizer:
   mathlib4_pr: 1286
   ported: true
   source:
-    commit: ffc3730d545623aedf5d5bd46a3153cbf41f6c2c
+    commit: cc67cd75b4e54191e13c2e8d722289a89e67e4fa
     repo: leanprover-community/mathlib
 group_theory.subsemigroup.membership:
   mathlib4_file: Mathlib/GroupTheory/Subsemigroup/Membership.lean
@@ -17717,7 +17717,7 @@ ring_theory.non_unital_subsemiring.basic:
   mathlib4_pr: 1774
   ported: true
   source:
-    commit: feb99064803fd3108e37c18b0f77d0a8344677a3
+    commit: b915e9392ecb2a861e1e766f0e1df6ac481188ca
     repo: leanprover-community/mathlib
 ring_theory.non_zero_divisors:
   mathlib4_file: Mathlib/RingTheory/NonZeroDivisors.lean
@@ -18001,7 +18001,7 @@ ring_theory.subring.basic:
   mathlib4_pr: 1945
   ported: true
   source:
-    commit: feb99064803fd3108e37c18b0f77d0a8344677a3
+    commit: b915e9392ecb2a861e1e766f0e1df6ac481188ca
     repo: leanprover-community/mathlib
 ring_theory.subring.pointwise:
   mathlib4_file: Mathlib/RingTheory/Subring/Pointwise.lean
@@ -18015,7 +18015,7 @@ ring_theory.subsemiring.basic:
   mathlib4_pr: 1862
   ported: true
   source:
-    commit: feb99064803fd3108e37c18b0f77d0a8344677a3
+    commit: b915e9392ecb2a861e1e766f0e1df6ac481188ca
     repo: leanprover-community/mathlib
 ring_theory.subsemiring.pointwise:
   mathlib4_file: Mathlib/RingTheory/Subsemiring/Pointwise.lean

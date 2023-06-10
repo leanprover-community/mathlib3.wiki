@@ -51,7 +51,7 @@ algebra.algebra.pi: Yes mathlib4#2549 b16045e4bf61c6fd619a1a68854ab3d605dcd017
 algebra.algebra.prod: Yes mathlib4#2383 28aa996fc6fb4317f0083c4e6daf79878d81be33
 algebra.algebra.restrict_scalars: Yes mathlib4#2563 c310cfdc40da4d99a10a58c33a95360ef9e6e0bf
 algebra.algebra.spectrum: Yes mathlib4#4778 58a272265b5e05f258161260dd2c5d247213cbd3
-algebra.algebra.subalgebra.basic: Yes mathlib4#2743 8130e5155d637db35907c272de9aec9dc851c03a
+algebra.algebra.subalgebra.basic: Yes mathlib4#2743 b915e9392ecb2a861e1e766f0e1df6ac481188ca
 algebra.algebra.subalgebra.pointwise: Yes mathlib4#2913 b2c707cd190a58ea0565c86695a19e99ccecc215
 algebra.algebra.subalgebra.tower: Yes mathlib4#2790 a35ddf20601f85f78cd57e7f5b09ed528d71b7af
 algebra.algebra.tower: Yes mathlib4#2548 71150516f28d9826c7341f8815b31f7d8770c212
@@ -2007,7 +2007,7 @@ group_theory.specific_groups.cyclic: Yes mathlib4#4316 0f6670b8af2dff699de1c0b4b
 group_theory.specific_groups.dihedral: Yes mathlib4#4370 70fd9563a21e7b963887c9360bd29b2393e6225a
 group_theory.specific_groups.quaternion: Yes mathlib4#4448 879155bff5af618b9062cbb2915347dafd749ad6
 group_theory.subgroup.actions: Yes mathlib4#1850 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
-group_theory.subgroup.basic: Yes mathlib4#1797 6b60020790e39e77bfd633ba3d5562ff82e52c79
+group_theory.subgroup.basic: Yes mathlib4#1797 cc67cd75b4e54191e13c2e8d722289a89e67e4fa
 group_theory.subgroup.finite: Yes mathlib4#1864 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 group_theory.subgroup.mul_opposite: Yes mathlib4#1857 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 group_theory.subgroup.pointwise: Yes mathlib4#1981 e655e4ea5c6d02854696f97494997ba4c31be802
@@ -2016,14 +2016,14 @@ group_theory.subgroup.simple: Yes mathlib4#1858 f93c11933efbc3c2f0299e47b8ff83e9
 group_theory.subgroup.zpowers: Yes mathlib4#3681 e655e4ea5c6d02854696f97494997ba4c31be802
 group_theory.submonoid.basic: Yes mathlib4#1224 feb99064803fd3108e37c18b0f77d0a8344677a3
 group_theory.submonoid.center: Yes mathlib4#1315 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
-group_theory.submonoid.centralizer: Yes mathlib4#1324 44b58b42794e5abe2bf86397c38e26b587e07e59
+group_theory.submonoid.centralizer: Yes mathlib4#1324 cc67cd75b4e54191e13c2e8d722289a89e67e4fa
 group_theory.submonoid.inverses: Yes mathlib4#1987 59694bd07f0a39c5beccba34bd9f413a160782bf
 group_theory.submonoid.membership: Yes mathlib4#1699 e655e4ea5c6d02854696f97494997ba4c31be802
 group_theory.submonoid.operations: Yes mathlib4#1281 cf8e77c636317b059a8ce20807a29cf3772a0640
 group_theory.submonoid.pointwise: Yes mathlib4#1977 2bbc7e3884ba234309d2a43b19144105a753292e
 group_theory.subsemigroup.basic: Yes mathlib4#1180 feb99064803fd3108e37c18b0f77d0a8344677a3
 group_theory.subsemigroup.center: Yes mathlib4#1278 a437a2499163d85d670479f69f625f461cc5fef9
-group_theory.subsemigroup.centralizer: Yes mathlib4#1286 ffc3730d545623aedf5d5bd46a3153cbf41f6c2c
+group_theory.subsemigroup.centralizer: Yes mathlib4#1286 cc67cd75b4e54191e13c2e8d722289a89e67e4fa
 group_theory.subsemigroup.membership: Yes mathlib4#1318 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
 group_theory.subsemigroup.operations: Yes mathlib4#1235 207cfac9fcd06138865b5d04f7091e46d9320432
 group_theory.sylow: Yes mathlib4#4387 c55911f6166b348e1c72b08c8664e3af5f1ce334
@@ -2721,7 +2721,7 @@ ring_theory.mv_polynomial.weighted_homogeneous: Yes mathlib4#3192 2f5b500a507264
 ring_theory.nakayama: Yes mathlib4#4084 f0c8bf9245297a541f468be517f1bde6195105e9
 ring_theory.nilpotent: Yes mathlib4#2829 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 ring_theory.noetherian: Yes mathlib4#2976 210657c4ea4a4a7b234392f70a3a2a83346dfa90
-ring_theory.non_unital_subsemiring.basic: Yes mathlib4#1774 feb99064803fd3108e37c18b0f77d0a8344677a3
+ring_theory.non_unital_subsemiring.basic: Yes mathlib4#1774 b915e9392ecb2a861e1e766f0e1df6ac481188ca
 ring_theory.non_zero_divisors: Yes mathlib4#1717 1126441d6bccf98c81214a0780c73d499f6721fe
 ring_theory.norm: 'No'
 ring_theory.nullstellensatz: 'No'
@@ -2770,9 +2770,9 @@ ring_theory.roots_of_unity.basic: Yes mathlib4#4677 7fdeecc0d03cd40f7a165e6cf00a
 ring_theory.roots_of_unity.complex: Yes mathlib4#4798 7fdeecc0d03cd40f7a165e6cf00a4d2286db599f
 ring_theory.roots_of_unity.minpoly: 'No'
 ring_theory.simple_module: Yes mathlib4#3267 cce7f68a7eaadadf74c82bbac20721cdc03a1cc1
-ring_theory.subring.basic: Yes mathlib4#1945 feb99064803fd3108e37c18b0f77d0a8344677a3
+ring_theory.subring.basic: Yes mathlib4#1945 b915e9392ecb2a861e1e766f0e1df6ac481188ca
 ring_theory.subring.pointwise: Yes mathlib4#2212 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
-ring_theory.subsemiring.basic: Yes mathlib4#1862 feb99064803fd3108e37c18b0f77d0a8344677a3
+ring_theory.subsemiring.basic: Yes mathlib4#1862 b915e9392ecb2a861e1e766f0e1df6ac481188ca
 ring_theory.subsemiring.pointwise: Yes mathlib4#1983 59694bd07f0a39c5beccba34bd9f413a160782bf
 ring_theory.tensor_product: Yes mathlib4#4004 c4926d76bb9c5a4a62ed2f03d998081786132105
 ring_theory.trace: 'No'
