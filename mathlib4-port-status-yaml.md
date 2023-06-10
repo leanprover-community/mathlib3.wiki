@@ -529,8 +529,8 @@ algebra.category.Module.simple:
   ported: false
 algebra.category.Module.subobject:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Subobject.lean
@@ -1631,10 +1631,10 @@ algebra.lie.basic:
     repo: leanprover-community/mathlib
 algebra.lie.cartan_matrix:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: f9d0c4
     name: awaiting-author
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Lie/CartanMatrix.lean
@@ -15176,7 +15176,12 @@ measure_theory.integral.set_to_l1:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 measure_theory.integral.torus_integral:
+  mathlib4_file: Mathlib/MeasureTheory/Integral/TorusIntegral.lean
+  mathlib4_pr: 4942
   ported: false
+  source:
+    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    repo: leanprover-community/mathlib
 measure_theory.integral.vitali_caratheodory:
   mathlib4_file: Mathlib/MeasureTheory/Integral/VitaliCaratheodory.lean
   mathlib4_pr: 4692
