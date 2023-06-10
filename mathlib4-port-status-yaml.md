@@ -17815,8 +17815,8 @@ ring_theory.polynomial.hermite.basic:
     message: Do not port without pinging @lukemantle who is actively developing this
       new file
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Polynomial/Hermite/Basic.lean
