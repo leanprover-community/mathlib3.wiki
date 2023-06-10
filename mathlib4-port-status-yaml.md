@@ -13800,13 +13800,6 @@ linear_algebra.free_module.ideal_quotient:
 linear_algebra.free_module.pid:
   mathlib4_file: Mathlib/LinearAlgebra/FreeModule/PID.lean
   mathlib4_pr: 3434
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4820
   ported: true
   source:
     commit: 210657c4ea4a4a7b234392f70a3a2a83346dfa90
