@@ -1631,8 +1631,6 @@ algebra.lie.basic:
     repo: leanprover-community/mathlib
 algebra.lie.cartan_matrix:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
   - color: bfd4f2
     name: delegated
   - color: 006B75
