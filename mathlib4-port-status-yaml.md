@@ -15948,7 +15948,12 @@ number_theory.von_mangoldt:
 number_theory.well_approximable:
   ported: false
 number_theory.wilson:
+  mathlib4_file: Mathlib/NumberTheory/Wilson.lean
+  mathlib4_pr: 4961
   ported: false
+  source:
+    commit: e985d48324225202b17a7f9eb50b29ba09b77b44
+    repo: leanprover-community/mathlib
 number_theory.zeta_function:
   ported: false
 number_theory.zeta_values:
@@ -16892,7 +16897,12 @@ probability.conditional_probability:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 probability.density:
+  mathlib4_file: Mathlib/Probability/Density.lean
+  mathlib4_pr: 4962
   ported: false
+  source:
+    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    repo: leanprover-community/mathlib
 probability.ident_distrib:
   ported: false
 probability.independence.basic:

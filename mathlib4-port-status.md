@@ -2432,7 +2432,7 @@ number_theory.sum_four_squares: Yes mathlib4#4604 bd9851ca476957ea4549eb19b40e7b
 number_theory.sum_two_squares: 'No'
 number_theory.von_mangoldt: Yes mathlib4#4494 c946d6097a6925ad16d7ec55677bbc977f9846de
 number_theory.well_approximable: 'No'
-number_theory.wilson: 'No'
+number_theory.wilson: No mathlib4#4961 e985d48324225202b17a7f9eb50b29ba09b77b44
 number_theory.zeta_function: 'No'
 number_theory.zeta_values: 'No'
 number_theory.zsqrtd.basic: Yes mathlib4#3034 e8638a0fcaf73e4500469f368ef9494e495099b3
@@ -2577,7 +2577,7 @@ probability.borel_cantelli: 'No'
 probability.cond_count: Yes mathlib4#3889 117e93f82b5f959f8193857370109935291f0cc4
 probability.conditional_expectation: 'No'
 probability.conditional_probability: Yes mathlib4#3885 70fd9563a21e7b963887c9360bd29b2393e6225a
-probability.density: 'No'
+probability.density: No mathlib4#4962 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 probability.ident_distrib: 'No'
 probability.independence.basic: Yes mathlib4#4557 2f8347015b12b0864dfaf366ec4909eb70c78740
 probability.independence.zero_one: Yes mathlib4#4606 2f8347015b12b0864dfaf366ec4909eb70c78740
