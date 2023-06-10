@@ -1633,10 +1633,10 @@ algebra.lie.cartan_matrix:
   labels:
   - color: ffee44
     name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/Lie/CartanMatrix.lean
   mathlib4_pr: 4930
   ported: false
@@ -4012,10 +4012,10 @@ analysis.complex.phragmen_lindelof:
     repo: leanprover-community/mathlib
 analysis.complex.polynomial:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Complex/Polynomial.lean
   mathlib4_pr: 4931
   ported: false
@@ -12434,8 +12434,6 @@ field_theory.is_alg_closed.classification:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/FieldTheory/IsAlgClosed/Classification.lean
   mathlib4_pr: 4940
   ported: false
@@ -12444,10 +12442,10 @@ field_theory.is_alg_closed.classification:
     repo: leanprover-community/mathlib
 field_theory.is_alg_closed.spectrum:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/FieldTheory/IsAlgClosed/Spectrum.lean
   mathlib4_pr: 4935
   ported: false
