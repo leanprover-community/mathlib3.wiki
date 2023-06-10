@@ -13807,6 +13807,8 @@ linear_algebra.free_module.ideal_quotient:
   source:
     commit: d87199d51218d36a0a42c66c82d147b5a7ff87b3
     repo: leanprover-community/mathlib
+linear_algebra.free_module.norm:
+  ported: false
 linear_algebra.free_module.pid:
   mathlib4_file: Mathlib/LinearAlgebra/FreeModule/PID.lean
   mathlib4_pr: 3434
