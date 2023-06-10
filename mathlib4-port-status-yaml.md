@@ -5060,8 +5060,8 @@ analysis.normed_space.riesz_lemma:
     repo: leanprover-community/mathlib
 analysis.normed_space.spectrum:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/NormedSpace/Spectrum.lean
