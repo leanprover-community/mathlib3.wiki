@@ -4210,7 +4210,17 @@ analysis.convex.integral:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.convex.intrinsic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Convex/Intrinsic.lean
+  mathlib4_pr: 4937
   ported: false
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 analysis.convex.jensen:
   mathlib4_file: Mathlib/Analysis/Convex/Jensen.lean
   mathlib4_pr: 3622

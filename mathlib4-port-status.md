@@ -656,7 +656,7 @@ analysis.convex.gauge: Yes mathlib4#3942 373b03b5b9d0486534edbe94747f23cb3712f93
 analysis.convex.hull: Yes mathlib4#3147 a50170a88a47570ed186b809ca754110590f9476
 analysis.convex.independent: Yes mathlib4#3641 fefd8a38be7811574cd2ec2f77d3a393a407f112
 analysis.convex.integral: Yes mathlib4#4718 f2ce6086713c78a7f880485f7917ea547a215982
-analysis.convex.intrinsic: 'No'
+analysis.convex.intrinsic: No mathlib4#4937 f0c8bf9245297a541f468be517f1bde6195105e9
 analysis.convex.jensen: Yes mathlib4#3622 bfad3f455b388fbcc14c49d0cac884f774f14d20
 analysis.convex.join: Yes mathlib4#3633 951bf1d9e98a2042979ced62c0620bcfb3587cf8
 analysis.convex.krein_milman: Yes mathlib4#4347 279297937dede7b1b3451b7b0f1786352ad011fa
