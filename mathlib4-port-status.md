@@ -627,7 +627,7 @@ analysis.complex.locally_uniform_limit: Yes mathlib4#4906 fe44cd36149e675eb5dec8
 analysis.complex.open_mapping: 'No'
 analysis.complex.operator_norm: Yes mathlib4#4065 468b141b14016d54b479eb7a0fff1e360b7e3cf6
 analysis.complex.phragmen_lindelof: Yes mathlib4#4912 f2ce6086713c78a7f880485f7917ea547a215982
-analysis.complex.polynomial: No mathlib4#4931 17ef379e997badd73e5eabb4d38f11919ab3c4b3
+analysis.complex.polynomial: Yes mathlib4#4931 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 analysis.complex.re_im_topology: Yes mathlib4#4013 468b141b14016d54b479eb7a0fff1e360b7e3cf6
 analysis.complex.real_deriv: Yes mathlib4#4642 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.complex.removable_singularity: Yes mathlib4#4900 f2ce6086713c78a7f880485f7917ea547a215982
@@ -1088,7 +1088,7 @@ category_theory.monoidal.Mod_: Yes mathlib4#4866 33085c9739c41428651ac461a323fde
 category_theory.monoidal.Mon_: Yes mathlib4#4763 a836c6dba9bd1ee2a0cdc9af0006a596f243031c
 category_theory.monoidal.braided: Yes mathlib4#4560 2efd2423f8d25fa57cf7a179f5d8652ab4d0df44
 category_theory.monoidal.category: Yes mathlib4#2318 32253a1a1071173b33dc7d6a218cf722c6feb514
-category_theory.monoidal.center: 'No'
+category_theory.monoidal.center: No mathlib4#4941 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
 category_theory.monoidal.coherence: Yes mathlib4#4357 f187f1074fa1857c94589cc653c786cadc4c35ff
 category_theory.monoidal.coherence_lemmas: Yes mathlib4#4359 b8b8bf3ea0c625fa1f950034a184e07c67f7bcfe
 category_theory.monoidal.discrete: Yes mathlib4#3038 8a0e71287eb4c80e87f72e8c174835f360a6ddd9
