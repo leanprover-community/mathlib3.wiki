@@ -13876,7 +13876,19 @@ linear_algebra.matrix.charpoly.coeff:
     commit: 9745b093210e9dac443af24da9dba0f9e2b6c912
     repo: leanprover-community/mathlib
 linear_algebra.matrix.charpoly.eigs:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/Charpoly/Eigs.lean
+  mathlib4_pr: 4936
   ported: false
+  source:
+    commit: 48dc6abe71248bd6f4bffc9703dc87bdd4e37d0b
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.charpoly.finite_field:
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Charpoly/FiniteField.lean
   mathlib4_pr: 4601
