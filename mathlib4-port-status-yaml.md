@@ -461,21 +461,7 @@ algebra.category.Module.epi_mono:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 algebra.category.Module.filtered_colimits:
-  labels:
-  - color: cc317c
-    name: help-wanted
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Algebra/Category/ModuleCat/FilteredColimits.lean
-  mathlib4_pr: 4949
   ported: false
-  source:
-    commit: 806bbb0132ba63b93d5edbe4789ea226f8329979
-    repo: leanprover-community/mathlib
 algebra.category.Module.images:
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Images.lean
   mathlib4_pr: 4385
@@ -7805,17 +7791,7 @@ category_theory.sites.subsheaf:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 category_theory.sites.surjective:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/CategoryTheory/Sites/Surjective.lean
-  mathlib4_pr: 4969
   ported: false
-  source:
-    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
-    repo: leanprover-community/mathlib
 category_theory.sites.types:
   mathlib4_file: Mathlib/CategoryTheory/Sites/Types.lean
   mathlib4_pr: 4776
@@ -16006,16 +15982,11 @@ number_theory.von_mangoldt:
 number_theory.well_approximable:
   ported: false
 number_theory.wilson:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/Wilson.lean
-  mathlib4_pr: 4970
+  mathlib4_pr: 4961
   ported: false
   source:
-    commit: c471da714c044131b90c133701e51b877c246677
+    commit: e985d48324225202b17a7f9eb50b29ba09b77b44
     repo: leanprover-community/mathlib
 number_theory.zeta_function:
   ported: false
@@ -17826,17 +17797,7 @@ ring_theory.ore_localization.ore_set:
     commit: 422e70f7ce183d2900c586a8cda8381e788a0c62
     repo: leanprover-community/mathlib
 ring_theory.perfection:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/RingTheory/Perfection.lean
-  mathlib4_pr: 4629
   ported: false
-  source:
-    commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
-    repo: leanprover-community/mathlib
 ring_theory.polynomial.basic:
   mathlib4_file: Mathlib/RingTheory/Polynomial/Basic.lean
   mathlib4_pr: 3067
