@@ -4811,14 +4811,12 @@ analysis.normed_space.affine_isometry:
     repo: leanprover-community/mathlib
 analysis.normed_space.algebra:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/NormedSpace/Algebra.lean
-  mathlib4_pr: 4971
+  mathlib4_pr: 4972
   ported: false
   source:
     commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
@@ -5065,14 +5063,12 @@ analysis.normed_space.riesz_lemma:
     repo: leanprover-community/mathlib
 analysis.normed_space.spectrum:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/NormedSpace/Spectrum.lean
-  mathlib4_pr: 4971
+  mathlib4_pr: 4972
   ported: false
   source:
     commit: 58a272265b5e05f258161260dd2c5d247213cbd3
@@ -5094,7 +5090,17 @@ analysis.normed_space.star.exponential:
     commit: 1e3201306d4d9eb1fd54c60d7c4510ad5126f6f9
     repo: leanprover-community/mathlib
 analysis.normed_space.star.gelfand_duality:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/NormedSpace/Star/GelfandDuality.lean
+  mathlib4_pr: 4972
   ported: false
+  source:
+    commit: e65771194f9e923a70dfb49b6ca7be6e400d8b6f
+    repo: leanprover-community/mathlib
 analysis.normed_space.star.matrix:
   ported: false
 analysis.normed_space.star.mul:
@@ -5113,14 +5119,12 @@ analysis.normed_space.star.multiplier:
     repo: leanprover-community/mathlib
 analysis.normed_space.star.spectrum:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/NormedSpace/Star/Spectrum.lean
-  mathlib4_pr: 4964
+  mathlib4_pr: 4972
   ported: false
   source:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
@@ -15367,10 +15371,10 @@ measure_theory.measure.haar.quotient:
     repo: leanprover-community/mathlib
 measure_theory.measure.hausdorff:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Measure/Hausdorff.lean
   mathlib4_pr: 4886
   ported: false
