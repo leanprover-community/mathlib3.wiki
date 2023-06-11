@@ -15716,10 +15716,10 @@ number_theory.cyclotomic.rat:
   ported: false
 number_theory.dioph:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/Dioph.lean
   mathlib4_pr: 4914
   ported: false
@@ -19152,6 +19152,8 @@ topology.continuous_function.basic:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 4939
@@ -19391,6 +19393,8 @@ topology.homotopy.homotopy_group:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 4939
@@ -20159,6 +20163,8 @@ topology.subset_properties:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 4939
