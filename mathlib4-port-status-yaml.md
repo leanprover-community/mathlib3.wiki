@@ -464,6 +464,8 @@ algebra.category.Module.filtered_colimits:
   labels:
   - color: cc317c
     name: help-wanted
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/FilteredColimits.lean
