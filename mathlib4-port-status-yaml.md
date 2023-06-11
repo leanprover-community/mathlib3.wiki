@@ -4810,7 +4810,19 @@ analysis.normed_space.affine_isometry:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
 analysis.normed_space.algebra:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/NormedSpace/Algebra.lean
+  mathlib4_pr: 4971
   ported: false
+  source:
+    commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
+    repo: leanprover-community/mathlib
 analysis.normed_space.ball_action:
   mathlib4_file: Mathlib/Analysis/NormedSpace/BallAction.lean
   mathlib4_pr: 3513
@@ -5060,7 +5072,7 @@ analysis.normed_space.spectrum:
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/NormedSpace/Spectrum.lean
-  mathlib4_pr: 4964
+  mathlib4_pr: 4971
   ported: false
   source:
     commit: 58a272265b5e05f258161260dd2c5d247213cbd3

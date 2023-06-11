@@ -741,7 +741,7 @@ analysis.normed_space.M_structure: Yes mathlib4#2915 d11893b411025250c8e61ff2f12
 analysis.normed_space.add_torsor: Yes mathlib4#3477 837f72de63ad6cd96519cde5f1ffd5ed8d280ad0
 analysis.normed_space.add_torsor_bases: Yes mathlib4#4903 2f4cdce0c2f2f3b8cd58f05d556d03b468e1eb2e
 analysis.normed_space.affine_isometry: Yes mathlib4#3651 f0c8bf9245297a541f468be517f1bde6195105e9
-analysis.normed_space.algebra: 'No'
+analysis.normed_space.algebra: No mathlib4#4971 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 analysis.normed_space.ball_action: Yes mathlib4#3513 3339976e2bcae9f1c81e620836d1eb736e3c4700
 analysis.normed_space.banach: Yes mathlib4#4122 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.normed_space.banach_steinhaus: Yes mathlib4#4111 f2ce6086713c78a7f880485f7917ea547a215982
@@ -777,7 +777,7 @@ analysis.normed_space.pointwise: Yes mathlib4#3479 bc91ed7093bf098d253401e69df60
 analysis.normed_space.quaternion_exponential: Yes mathlib4#4756 f0c8bf9245297a541f468be517f1bde6195105e9
 analysis.normed_space.ray: Yes mathlib4#3392 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 analysis.normed_space.riesz_lemma: Yes mathlib4#3397 f2ce6086713c78a7f880485f7917ea547a215982
-analysis.normed_space.spectrum: No mathlib4#4964 58a272265b5e05f258161260dd2c5d247213cbd3
+analysis.normed_space.spectrum: No mathlib4#4971 58a272265b5e05f258161260dd2c5d247213cbd3
 analysis.normed_space.star.basic: Yes mathlib4#3650 aa6669832974f87406a3d9d70fc5707a60546207
 analysis.normed_space.star.continuous_functional_calculus: 'No'
 analysis.normed_space.star.exponential: Yes mathlib4#4587 1e3201306d4d9eb1fd54c60d7c4510ad5126f6f9
