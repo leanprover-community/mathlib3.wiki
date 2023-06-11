@@ -5081,14 +5081,9 @@ analysis.normed_space.star.exponential:
     commit: 1e3201306d4d9eb1fd54c60d7c4510ad5126f6f9
     repo: leanprover-community/mathlib
 analysis.normed_space.star.gelfand_duality:
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/NormedSpace/Star/GelfandDuality.lean
-  mathlib4_pr: 4977
-  ported: false
+  mathlib4_pr: 4972
+  ported: true
   source:
     commit: e65771194f9e923a70dfb49b6ca7be6e400d8b6f
     repo: leanprover-community/mathlib
