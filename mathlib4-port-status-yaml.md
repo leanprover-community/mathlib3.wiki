@@ -7781,7 +7781,17 @@ category_theory.sites.subsheaf:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 category_theory.sites.surjective:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Sites/Surjective.lean
+  mathlib4_pr: 4969
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.sites.types:
   mathlib4_file: Mathlib/CategoryTheory/Sites/Types.lean
   mathlib4_pr: 4776
