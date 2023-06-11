@@ -962,7 +962,7 @@ category_theory.grothendieck: Yes mathlib4#3204 14b69e9f3c16630440a2cbd46f1ddad0
 category_theory.groupoid: Yes mathlib4#2282 2efd2423f8d25fa57cf7a179f5d8652ab4d0df44
 category_theory.groupoid.basic: Yes mathlib4#2335 740acc0e6f9adf4423f92a485d0456fc271482da
 category_theory.groupoid.free_groupoid: Yes mathlib4#3347 706d88f2b8fdfeb0b22796433d7a6c1a010af9f2
-category_theory.groupoid.subgroupoid: 'No'
+category_theory.groupoid.subgroupoid: No mathlib4#4975 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.groupoid.vertex_group: Yes mathlib4#2609 47b51515e69f59bca5cf34ef456e6000fe205a69
 category_theory.idempotents.basic: Yes mathlib4#3290 3a061790136d13594ec10c7c90d202335ac5d854
 category_theory.idempotents.biproducts: Yes mathlib4#3926 362c2263e25ed3b9ed693773f32f91243612e1da

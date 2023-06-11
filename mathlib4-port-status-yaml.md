@@ -6311,7 +6311,12 @@ category_theory.groupoid.free_groupoid:
     commit: 706d88f2b8fdfeb0b22796433d7a6c1a010af9f2
     repo: leanprover-community/mathlib
 category_theory.groupoid.subgroupoid:
+  mathlib4_file: Mathlib/CategoryTheory/Groupoid/Subgroupoid.lean
+  mathlib4_pr: 4975
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.groupoid.vertex_group:
   mathlib4_file: Mathlib/CategoryTheory/Groupoid/VertexGroup.lean
   mathlib4_pr: 2609
