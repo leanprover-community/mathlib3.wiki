@@ -785,7 +785,7 @@ analysis.normed_space.star.gelfand_duality: No mathlib4#4972 e65771194f9e923a70d
 analysis.normed_space.star.matrix: 'No'
 analysis.normed_space.star.mul: Yes mathlib4#4147 b2ff9a3d7a15fd5b0f060b135421d6a89a999c2f
 analysis.normed_space.star.multiplier: Yes mathlib4#4312 ba5ff5ad5d120fb0ef094ad2994967e9bfaf5112
-analysis.normed_space.star.spectrum: No mathlib4#4972 f0c8bf9245297a541f468be517f1bde6195105e9
+analysis.normed_space.star.spectrum: Yes mathlib4#4964 f0c8bf9245297a541f468be517f1bde6195105e9
 analysis.normed_space.triv_sq_zero_ext: 'Yes mathlib4#4626 88a563b158f59f2983cfad685664da95502e8cdd
   Please wait for mathlib3#19049
 
@@ -2376,7 +2376,7 @@ number_theory.cyclotomic.discriminant: 'No'
 number_theory.cyclotomic.gal: 'No'
 number_theory.cyclotomic.primitive_roots: 'No'
 number_theory.cyclotomic.rat: 'No'
-number_theory.dioph: No mathlib4#4914 a66d07e27d5b5b8ac1147cacfe353478e5c14002
+number_theory.dioph: 'No'
 number_theory.diophantine_approximation: 'No'
 number_theory.divisors: Yes mathlib4#1912 e8638a0fcaf73e4500469f368ef9494e495099b3
 number_theory.fermat4: Yes mathlib4#3064 10b4e499f43088dd3bb7b5796184ad5216648ab1

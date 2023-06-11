@@ -5099,14 +5099,9 @@ analysis.normed_space.star.multiplier:
     commit: ba5ff5ad5d120fb0ef094ad2994967e9bfaf5112
     repo: leanprover-community/mathlib
 analysis.normed_space.star.spectrum:
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/NormedSpace/Star/Spectrum.lean
-  mathlib4_pr: 4972
-  ported: false
+  mathlib4_pr: 4964
+  ported: true
   source:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
@@ -15715,17 +15710,7 @@ number_theory.cyclotomic.primitive_roots:
 number_theory.cyclotomic.rat:
   ported: false
 number_theory.dioph:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/NumberTheory/Dioph.lean
-  mathlib4_pr: 4914
   ported: false
-  source:
-    commit: a66d07e27d5b5b8ac1147cacfe353478e5c14002
-    repo: leanprover-community/mathlib
 number_theory.diophantine_approximation:
   ported: false
 number_theory.divisors:
