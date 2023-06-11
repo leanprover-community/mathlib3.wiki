@@ -4519,8 +4519,6 @@ analysis.inner_product_space.two_dim:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/TwoDim.lean
   mathlib4_pr: 4966
   ported: false
@@ -12616,8 +12614,6 @@ geometry.euclidean.angle.oriented.basic:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Geometry/Euclidean/Angle/Oriented/Basic.lean
   mathlib4_pr: 4966
   ported: false
