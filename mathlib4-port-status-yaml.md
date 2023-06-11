@@ -15351,7 +15351,12 @@ measure_theory.measure.haar.quotient:
     commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
     repo: leanprover-community/mathlib
 measure_theory.measure.hausdorff:
-  ported: false
+  mathlib4_file: Mathlib/MeasureTheory/Measure/Hausdorff.lean
+  mathlib4_pr: 4886
+  ported: true
+  source:
+    commit: 3d5c4a7a5fb0d982f97ed953161264f1dbd90ead
+    repo: leanprover-community/mathlib
 measure_theory.measure.lebesgue.basic:
   mathlib4_file: Mathlib/MeasureTheory/Measure/Lebesgue/Basic.lean
   mathlib4_pr: 4552
