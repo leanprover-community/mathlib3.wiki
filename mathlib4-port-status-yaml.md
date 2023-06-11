@@ -15323,8 +15323,8 @@ measure_theory.measure.haar.quotient:
     repo: leanprover-community/mathlib
 measure_theory.measure.hausdorff:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Measure/Hausdorff.lean
