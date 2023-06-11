@@ -20326,10 +20326,6 @@ topology.vector_bundle.constructions:
     commit: be2c24f56783935652cefffb4bfca7e4b25d167e
     repo: leanprover-community/mathlib
 topology.vector_bundle.hom:
-  comment:
-    message: 'mathlib#19107 should be forward-ported before this is ported
-
-      '
   labels:
   - color: 006B75
     name: mathlib-port
