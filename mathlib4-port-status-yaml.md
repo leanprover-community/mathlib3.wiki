@@ -15222,6 +15222,11 @@ measure_theory.integral.set_to_l1:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 measure_theory.integral.torus_integral:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Integral/TorusIntegral.lean
   mathlib4_pr: 4942
   ported: false
