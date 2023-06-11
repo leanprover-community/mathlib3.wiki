@@ -4639,8 +4639,8 @@ analysis.normed.field.unit_ball:
     repo: leanprover-community/mathlib
 analysis.normed.group.SemiNormedGroup:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Normed/Group/SemiNormedGroupCat.lean
@@ -5062,7 +5062,17 @@ analysis.normed_space.star.basic:
     commit: aa6669832974f87406a3d9d70fc5707a60546207
     repo: leanprover-community/mathlib
 analysis.normed_space.star.continuous_functional_calculus:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/NormedSpace/Star/ContinuousFunctionalCalculus.lean
+  mathlib4_pr: 4977
   ported: false
+  source:
+    commit: 31c24aa72e7b3e5ed97a8412470e904f82b81004
+    repo: leanprover-community/mathlib
 analysis.normed_space.star.exponential:
   mathlib4_file: Mathlib/Analysis/NormedSpace/Star/Exponential.lean
   mathlib4_pr: 4587
@@ -5072,12 +5082,12 @@ analysis.normed_space.star.exponential:
     repo: leanprover-community/mathlib
 analysis.normed_space.star.gelfand_duality:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/NormedSpace/Star/GelfandDuality.lean
-  mathlib4_pr: 4972
+  mathlib4_pr: 4977
   ported: false
   source:
     commit: e65771194f9e923a70dfb49b6ca7be6e400d8b6f
@@ -5798,8 +5808,6 @@ category_theory.bicategory.functor_bicategory:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/CategoryTheory/Bicategory/FunctorBicategory.lean
   mathlib4_pr: 4976
   ported: false
