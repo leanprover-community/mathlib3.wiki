@@ -4513,12 +4513,16 @@ analysis.inner_product_space.symmetric:
     repo: leanprover-community/mathlib
 analysis.inner_product_space.two_dim:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/TwoDim.lean
-  mathlib4_pr: 4602
+  mathlib4_pr: 4966
   ported: false
   source:
     commit: cd8fafa2fac98e1a67097e8a91ad9901cfde48af
@@ -4646,7 +4650,7 @@ analysis.normed.group.SemiNormedGroup:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  mathlib4_file: Mathlib/Analysis/Normed/Group/SemiNormedGroup.lean
+  mathlib4_file: Mathlib/Analysis/Normed/Group/SemiNormedGroupCat.lean
   mathlib4_pr: 4047
   ported: false
   source:
@@ -12605,7 +12609,21 @@ field_theory.tower:
 geometry.euclidean.angle.oriented.affine:
   ported: false
 geometry.euclidean.angle.oriented.basic:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Geometry/Euclidean/Angle/Oriented/Basic.lean
+  mathlib4_pr: 4966
   ported: false
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 geometry.euclidean.angle.oriented.right_angle:
   ported: false
 geometry.euclidean.angle.oriented.rotation:

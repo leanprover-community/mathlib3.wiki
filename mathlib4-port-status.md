@@ -700,7 +700,7 @@ analysis.inner_product_space.projection: Yes mathlib4#4393 67e606eaea14c7854bdc5
 analysis.inner_product_space.rayleigh: No mathlib4#4920 6b0169218d01f2837d79ea2784882009a0da1aa1
 analysis.inner_product_space.spectrum: 'No'
 analysis.inner_product_space.symmetric: Yes mathlib4#4367 3f655f5297b030a87d641ad4e825af8d9679eb0b
-analysis.inner_product_space.two_dim: No mathlib4#4602 cd8fafa2fac98e1a67097e8a91ad9901cfde48af
+analysis.inner_product_space.two_dim: No mathlib4#4966 cd8fafa2fac98e1a67097e8a91ad9901cfde48af
 analysis.locally_convex.abs_convex: Yes mathlib4#4320 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.locally_convex.balanced_core_hull: Yes mathlib4#3415 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.locally_convex.basic: Yes mathlib4#3398 f2ce6086713c78a7f880485f7917ea547a215982
@@ -1893,7 +1893,7 @@ field_theory.splitting_field.is_splitting_field: Yes mathlib4#4714 df76f43357840
 field_theory.subfield: Yes mathlib4#2395 28aa996fc6fb4317f0083c4e6daf79878d81be33
 field_theory.tower: Yes mathlib4#3716 c7bce2818663f456335892ddbdd1809f111a5b72
 geometry.euclidean.angle.oriented.affine: 'No'
-geometry.euclidean.angle.oriented.basic: 'No'
+geometry.euclidean.angle.oriented.basic: No mathlib4#4966 f0c8bf9245297a541f468be517f1bde6195105e9
 geometry.euclidean.angle.oriented.right_angle: 'No'
 geometry.euclidean.angle.oriented.rotation: 'No'
 geometry.euclidean.angle.sphere: 'No'
