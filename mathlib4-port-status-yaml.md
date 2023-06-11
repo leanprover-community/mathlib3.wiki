@@ -17764,8 +17764,8 @@ ring_theory.ore_localization.ore_set:
     repo: leanprover-community/mathlib
 ring_theory.perfection:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Perfection.lean
