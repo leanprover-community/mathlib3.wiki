@@ -5053,8 +5053,10 @@ analysis.normed_space.riesz_lemma:
     repo: leanprover-community/mathlib
 analysis.normed_space.spectrum:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/NormedSpace/Spectrum.lean
@@ -5099,8 +5101,10 @@ analysis.normed_space.star.multiplier:
     repo: leanprover-community/mathlib
 analysis.normed_space.star.spectrum:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/NormedSpace/Star/Spectrum.lean
@@ -7786,10 +7790,10 @@ category_theory.sites.subsheaf:
     repo: leanprover-community/mathlib
 category_theory.sites.surjective:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Sites/Surjective.lean
   mathlib4_pr: 4969
   ported: false
@@ -15987,10 +15991,10 @@ number_theory.well_approximable:
   ported: false
 number_theory.wilson:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/Wilson.lean
   mathlib4_pr: 4970
   ported: false
@@ -17807,10 +17811,10 @@ ring_theory.ore_localization.ore_set:
     repo: leanprover-community/mathlib
 ring_theory.perfection:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Perfection.lean
   mathlib4_pr: 4629
   ported: false
