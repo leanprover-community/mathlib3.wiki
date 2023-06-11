@@ -741,7 +741,7 @@ analysis.normed_space.M_structure: Yes mathlib4#2915 d11893b411025250c8e61ff2f12
 analysis.normed_space.add_torsor: Yes mathlib4#3477 837f72de63ad6cd96519cde5f1ffd5ed8d280ad0
 analysis.normed_space.add_torsor_bases: Yes mathlib4#4903 2f4cdce0c2f2f3b8cd58f05d556d03b468e1eb2e
 analysis.normed_space.affine_isometry: Yes mathlib4#3651 f0c8bf9245297a541f468be517f1bde6195105e9
-analysis.normed_space.algebra: No mathlib4#4972 17ef379e997badd73e5eabb4d38f11919ab3c4b3
+analysis.normed_space.algebra: Yes mathlib4#4971 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 analysis.normed_space.ball_action: Yes mathlib4#3513 3339976e2bcae9f1c81e620836d1eb736e3c4700
 analysis.normed_space.banach: Yes mathlib4#4122 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.normed_space.banach_steinhaus: Yes mathlib4#4111 f2ce6086713c78a7f880485f7917ea547a215982

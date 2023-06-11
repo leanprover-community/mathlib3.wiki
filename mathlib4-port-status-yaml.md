@@ -4801,14 +4801,9 @@ analysis.normed_space.affine_isometry:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
 analysis.normed_space.algebra:
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/NormedSpace/Algebra.lean
-  mathlib4_pr: 4972
-  ported: false
+  mathlib4_pr: 4971
+  ported: true
   source:
     commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
     repo: leanprover-community/mathlib
@@ -15725,8 +15720,6 @@ number_theory.dioph:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/NumberTheory/Dioph.lean
   mathlib4_pr: 4914
   ported: false
