@@ -4347,6 +4347,9 @@ analysis.convex.uniform:
     commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
     repo: leanprover-community/mathlib
 analysis.convolution:
+  labels:
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Convolution.lean
   mathlib4_pr: 4929
   ported: false
@@ -6324,6 +6327,11 @@ category_theory.groupoid.free_groupoid:
     commit: 706d88f2b8fdfeb0b22796433d7a6c1a010af9f2
     repo: leanprover-community/mathlib
 category_theory.groupoid.subgroupoid:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Groupoid/Subgroupoid.lean
   mathlib4_pr: 4975
   ported: false
