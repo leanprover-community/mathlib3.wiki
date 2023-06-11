@@ -19709,7 +19709,17 @@ topology.metric_space.gromov_hausdorff_realized:
     commit: 0c1f285a9f6e608ae2bdffa3f993eafb01eba829
     repo: leanprover-community/mathlib
 topology.metric_space.hausdorff_dimension:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Topology/MetricSpace/HausdorffDimension.lean
+  mathlib4_pr: 4974
   ported: false
+  source:
+    commit: 8f9fea08977f7e450770933ee6abb20733b47c92
+    repo: leanprover-community/mathlib
 topology.metric_space.hausdorff_distance:
   mathlib4_file: Mathlib/Topology/MetricSpace/HausdorffDistance.lean
   mathlib4_pr: 3313
