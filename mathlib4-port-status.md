@@ -2432,7 +2432,7 @@ number_theory.sum_four_squares: Yes mathlib4#4604 bd9851ca476957ea4549eb19b40e7b
 number_theory.sum_two_squares: 'No'
 number_theory.von_mangoldt: Yes mathlib4#4494 c946d6097a6925ad16d7ec55677bbc977f9846de
 number_theory.well_approximable: 'No'
-number_theory.wilson: No mathlib4#4961 e985d48324225202b17a7f9eb50b29ba09b77b44
+number_theory.wilson: No mathlib4#4970 c471da714c044131b90c133701e51b877c246677
 number_theory.zeta_function: 'No'
 number_theory.zeta_values: 'No'
 number_theory.zsqrtd.basic: Yes mathlib4#3034 e8638a0fcaf73e4500469f368ef9494e495099b3

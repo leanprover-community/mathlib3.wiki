@@ -15984,11 +15984,16 @@ number_theory.von_mangoldt:
 number_theory.well_approximable:
   ported: false
 number_theory.wilson:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/NumberTheory/Wilson.lean
-  mathlib4_pr: 4961
+  mathlib4_pr: 4970
   ported: false
   source:
-    commit: e985d48324225202b17a7f9eb50b29ba09b77b44
+    commit: c471da714c044131b90c133701e51b877c246677
     repo: leanprover-community/mathlib
 number_theory.zeta_function:
   ported: false
