@@ -15710,7 +15710,12 @@ number_theory.cyclotomic.primitive_roots:
 number_theory.cyclotomic.rat:
   ported: false
 number_theory.dioph:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/Dioph.lean
+  mathlib4_pr: 4914
+  ported: true
+  source:
+    commit: a66d07e27d5b5b8ac1147cacfe353478e5c14002
+    repo: leanprover-community/mathlib
 number_theory.diophantine_approximation:
   ported: false
 number_theory.divisors:

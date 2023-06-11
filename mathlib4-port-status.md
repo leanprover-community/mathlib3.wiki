@@ -2376,7 +2376,7 @@ number_theory.cyclotomic.discriminant: 'No'
 number_theory.cyclotomic.gal: 'No'
 number_theory.cyclotomic.primitive_roots: 'No'
 number_theory.cyclotomic.rat: 'No'
-number_theory.dioph: 'No'
+number_theory.dioph: Yes mathlib4#4914 a66d07e27d5b5b8ac1147cacfe353478e5c14002
 number_theory.diophantine_approximation: 'No'
 number_theory.divisors: Yes mathlib4#1912 e8638a0fcaf73e4500469f368ef9494e495099b3
 number_theory.fermat4: Yes mathlib4#3064 10b4e499f43088dd3bb7b5796184ad5216648ab1
