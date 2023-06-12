@@ -5070,6 +5070,8 @@ analysis.normed_space.star.continuous_functional_calculus:
     name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/NormedSpace/Star/ContinuousFunctionalCalculus.lean
   mathlib4_pr: 4977
   ported: false
