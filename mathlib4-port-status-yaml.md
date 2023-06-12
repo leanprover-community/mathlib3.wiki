@@ -524,14 +524,9 @@ algebra.category.Module.projective:
     commit: 201a3f4a0e59b5f836fe8a6c1a462ee674327211
     repo: leanprover-community/mathlib
 algebra.category.Module.simple:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Simple.lean
   mathlib4_pr: 4992
-  ported: false
+  ported: true
   source:
     commit: 4ed0bcaef698011b0692b93a042a2282f490f6b6
     repo: leanprover-community/mathlib
@@ -3604,8 +3599,8 @@ analysis.calculus.darboux:
   mathlib4_pr: 4483
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 4993
@@ -6351,6 +6346,8 @@ category_theory.groupoid.subgroupoid:
     name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Groupoid/Subgroupoid.lean
   mathlib4_pr: 4975
   ported: false
@@ -16193,6 +16190,8 @@ order.category.Preord:
     repo: leanprover-community/mathlib
 order.category.Semilat:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -16983,12 +16982,12 @@ probability.conditional_probability:
     repo: leanprover-community/mathlib
 probability.density:
   labels:
-  - color: cc317c
-    name: help-wanted
   - color: bfd4f2
     name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Probability/Density.lean
   mathlib4_pr: 4962
   ported: false
