@@ -13852,16 +13852,9 @@ linear_algebra.free_module.finite.rank:
 linear_algebra.free_module.ideal_quotient:
   mathlib4_file: Mathlib/LinearAlgebra/FreeModule/IdealQuotient.lean
   mathlib4_pr: 4356
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4959
   ported: true
   source:
-    commit: d87199d51218d36a0a42c66c82d147b5a7ff87b3
+    commit: 90b0d53ee6ffa910e5c2a977ce7e2fc704647974
     repo: leanprover-community/mathlib
 linear_algebra.free_module.norm:
   ported: false
