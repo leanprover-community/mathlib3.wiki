@@ -527,8 +527,8 @@ algebra.category.Module.simple:
   ported: false
 algebra.category.Module.subobject:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Subobject.lean
@@ -5801,7 +5801,12 @@ category_theory.bicategory.functor:
     commit: 369525b73f229ccd76a6ec0e0e0bf2be57599768
     repo: leanprover-community/mathlib
 category_theory.bicategory.functor_bicategory:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Bicategory/FunctorBicategory.lean
+  mathlib4_pr: 4976
+  ported: true
+  source:
+    commit: 4ff75f5b8502275a4c2eb2d2f02bdf84d7fb8993
+    repo: leanprover-community/mathlib
 category_theory.bicategory.locally_discrete:
   mathlib4_file: Mathlib/CategoryTheory/Bicategory/LocallyDiscrete.lean
   mathlib4_pr: 2813
