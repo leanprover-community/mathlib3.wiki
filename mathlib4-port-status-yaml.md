@@ -16185,8 +16185,6 @@ order.category.Preord:
     repo: leanprover-community/mathlib
 order.category.Semilat:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
