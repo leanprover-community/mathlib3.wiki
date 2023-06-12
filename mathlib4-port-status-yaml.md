@@ -19077,6 +19077,13 @@ topology.category.Top.limits.basic:
 topology.category.Top.limits.cofiltered:
   mathlib4_file: Mathlib/Topology/Category/TopCat/Limits/Cofiltered.lean
   mathlib4_pr: 4089
+  mathlib4_sync_prs:
+  - labels:
+    - color: f9d0c4
+      name: awaiting-author
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4986
   ported: true
   source:
     commit: 8195826f5c428fc283510bc67303dd4472d78498
