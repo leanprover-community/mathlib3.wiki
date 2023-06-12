@@ -382,7 +382,15 @@ algebra.category.Group.preadditive:
     commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
     repo: leanprover-community/mathlib
 algebra.category.Group.subobject:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Category/GroupCat/Subobject.lean
+  mathlib4_pr: 4996
   ported: false
+  source:
+    commit: 29b834dfbba4ed1b7950628bbf5e69ab98c15b4c
+    repo: leanprover-community/mathlib
 algebra.category.Group.zero:
   mathlib4_file: Mathlib/Algebra/Category/GroupCat/Zero.lean
   mathlib4_pr: 3092
