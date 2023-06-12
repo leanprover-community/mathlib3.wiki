@@ -1658,14 +1658,9 @@ algebra.lie.direct_sum:
     commit: c0cc689babd41c0e9d5f02429211ffbe2403472a
     repo: leanprover-community/mathlib
 algebra.lie.engel:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Lie/Engel.lean
   mathlib4_pr: 4926
-  ported: false
+  ported: true
   source:
     commit: 210657c4ea4a4a7b234392f70a3a2a83346dfa90
     repo: leanprover-community/mathlib
@@ -11171,16 +11166,9 @@ data.polynomial.derivative:
 data.polynomial.div:
   mathlib4_file: Mathlib/Data/Polynomial/Div.lean
   mathlib4_pr: 2975
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4958
   ported: true
   source:
-    commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
+    commit: e1e7190efdcefc925cb36f257a8362ef22944204
     repo: leanprover-community/mathlib
 data.polynomial.erase_lead:
   mathlib4_file: Mathlib/Data/Polynomial/EraseLead.lean

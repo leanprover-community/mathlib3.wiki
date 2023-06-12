@@ -278,7 +278,7 @@ algebra.lie.cartan_subalgebra: Yes mathlib4#4925 938fead7abdc0cbbca8eba7a1052865
 algebra.lie.character: Yes mathlib4#4683 132328c4dd48da87adca5d408ca54f315282b719
 algebra.lie.classical: Yes mathlib4#4788 3e068ece210655b7b9a9477c3aff38a492400aa1
 algebra.lie.direct_sum: Yes mathlib4#4684 c0cc689babd41c0e9d5f02429211ffbe2403472a
-algebra.lie.engel: No mathlib4#4926 210657c4ea4a4a7b234392f70a3a2a83346dfa90
+algebra.lie.engel: Yes mathlib4#4926 210657c4ea4a4a7b234392f70a3a2a83346dfa90
 algebra.lie.free: Yes mathlib4#4863 841ac1a3d9162bf51c6327812ecb6e5e71883ac4
 algebra.lie.ideal_operations: Yes mathlib4#4618 8983bec7cdf6cb2dd1f21315c8a34ab00d7b2f6d
 algebra.lie.matrix: Yes mathlib4#4621 55e2dfde0cff928ce5c70926a3f2c7dee3e2dd99
@@ -1673,7 +1673,7 @@ data.polynomial.degree.lemmas: Yes mathlib4#2723 728baa2f54e6062c5879a3e397ac6ba
 data.polynomial.degree.trailing_degree: Yes mathlib4#2722 302eab4f46abb63de520828de78c04cb0f9b5836
 data.polynomial.denoms_clearable: Yes mathlib4#2978 85d9f2189d9489f9983c0d01536575b0233bd305
 data.polynomial.derivative: Yes mathlib4#2725 bbeb185db4ccee8ed07dc48449414ebfa39cb821
-data.polynomial.div: Yes mathlib4#2975 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
+data.polynomial.div: Yes mathlib4#2975 e1e7190efdcefc925cb36f257a8362ef22944204
 data.polynomial.erase_lead: Yes mathlib4#2721 fa256f00ce018e7b40e1dc756e403c86680bf448
 data.polynomial.eval: Yes mathlib4#2645 728baa2f54e6062c5879a3e397ac6bac323e506f
 data.polynomial.expand: Yes mathlib4#4083 bbeb185db4ccee8ed07dc48449414ebfa39cb821
