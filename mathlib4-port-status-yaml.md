@@ -3401,8 +3401,6 @@ analysis.analytic.composition:
     name: please-adopt
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Analytic/Composition.lean
   mathlib4_pr: 4572
   ported: false
