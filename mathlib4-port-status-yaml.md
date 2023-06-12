@@ -3597,18 +3597,9 @@ analysis.calculus.cont_diff_def:
 analysis.calculus.darboux:
   mathlib4_file: Mathlib/Analysis/Calculus/Darboux.lean
   mathlib4_pr: 4483
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4993
   ported: true
   source:
-    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    commit: 61b5e2755ccb464b68d05a9acf891ae04992d09d
     repo: leanprover-community/mathlib
 analysis.calculus.deriv.add:
   mathlib4_file: Mathlib/Analysis/Calculus/Deriv/Add.lean
