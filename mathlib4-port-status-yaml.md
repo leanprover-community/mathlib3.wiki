@@ -4499,6 +4499,9 @@ analysis.inner_product_space.projection:
     commit: 67e606eaea14c7854bdc556bd53d98aefdf76ec0
     repo: leanprover-community/mathlib
 analysis.inner_product_space.rayleigh:
+  labels:
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/Rayleigh.lean
   mathlib4_pr: 4920
   ported: false
