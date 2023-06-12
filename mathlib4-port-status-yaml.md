@@ -3468,6 +3468,8 @@ analysis.asymptotics.theta:
     repo: leanprover-community/mathlib
 analysis.bounded_variation:
   labels:
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/BoundedVariation.lean
@@ -13781,8 +13783,6 @@ linear_algebra.eigenspace.minpoly:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/LinearAlgebra/Eigenspace/Minpoly.lean
   mathlib4_pr: 4861
   ported: false
