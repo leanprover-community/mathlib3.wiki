@@ -294,7 +294,7 @@ algebra.lie.subalgebra: Yes mathlib4#3016 6d584f1709bedbed9175bd9350df46599bdd72
 algebra.lie.submodule: Yes mathlib4#3045 9822b65bfc4ac74537d77ae318d27df1df662471
 algebra.lie.tensor_product: Yes mathlib4#4638 657df4339ae6ceada048c8a2980fb10e393143ec
 algebra.lie.universal_enveloping: Yes mathlib4#4827 32b08ef840dd25ca2e47e035c5da03ce16d2dc3c
-algebra.lie.weights: 'No'
+algebra.lie.weights: No mathlib4#4988 6b0169218d01f2837d79ea2784882009a0da1aa1
 algebra.linear_recurrence: Yes mathlib4#3380 039a089d2a4b93c761b234f3e5f5aeb752bac60f
 algebra.modeq: Yes mathlib4#3921 a07d750983b94c530ab69a726862c2ab6802b38c
 algebra.module.algebra: Yes mathlib4#2370 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b

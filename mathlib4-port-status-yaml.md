@@ -1770,7 +1770,17 @@ algebra.lie.universal_enveloping:
     commit: 32b08ef840dd25ca2e47e035c5da03ce16d2dc3c
     repo: leanprover-community/mathlib
 algebra.lie.weights:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Lie/Weights.lean
+  mathlib4_pr: 4988
   ported: false
+  source:
+    commit: 6b0169218d01f2837d79ea2784882009a0da1aa1
+    repo: leanprover-community/mathlib
 algebra.linear_recurrence:
   mathlib4_file: Mathlib/Algebra/LinearRecurrence.lean
   mathlib4_pr: 3380
@@ -19765,8 +19775,6 @@ topology.metric_space.hausdorff_dimension:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/MetricSpace/HausdorffDimension.lean
   mathlib4_pr: 4974
   ported: false
