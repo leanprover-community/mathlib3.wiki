@@ -526,17 +526,7 @@ algebra.category.Module.projective:
 algebra.category.Module.simple:
   ported: false
 algebra.category.Module.subobject:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Subobject.lean
-  mathlib4_pr: 4224
   ported: false
-  source:
-    commit: 6d584f1709bedbed9175bd9350df46599bdd7213
-    repo: leanprover-community/mathlib
 algebra.category.Module.tannaka:
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Tannaka.lean
   mathlib4_pr: 3645
