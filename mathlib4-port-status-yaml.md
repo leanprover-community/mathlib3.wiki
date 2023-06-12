@@ -11638,6 +11638,13 @@ data.real.ereal:
 data.real.golden_ratio:
   mathlib4_file: Mathlib/Data/Real/GoldenRatio.lean
   mathlib4_pr: 4332
+  mathlib4_sync_prs:
+  - labels:
+    - color: 06e039
+      name: ready-to-merge
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4831
   ported: true
   source:
     commit: 2196ab363eb097c008d4497125e0dde23fb36db2
@@ -16085,6 +16092,8 @@ order.category.BddLat:
   ported: false
 order.category.BddOrd:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: e899cd
     name: WIP
   - color: 006B75
