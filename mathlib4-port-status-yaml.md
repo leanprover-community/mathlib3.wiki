@@ -3397,8 +3397,6 @@ analysis.analytic.composition:
   labels:
   - color: cc317c
     name: help-wanted
-  - color: e899cd
-    name: WIP
   - color: c5c5c5
     name: please-adopt
   - color: 006B75
