@@ -19091,8 +19091,6 @@ topology.category.Top.limits.cofiltered:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 4986
   ported: true
   source:
@@ -19763,10 +19761,12 @@ topology.metric_space.gromov_hausdorff_realized:
     repo: leanprover-community/mathlib
 topology.metric_space.hausdorff_dimension:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/MetricSpace/HausdorffDimension.lean
   mathlib4_pr: 4974
   ported: false
