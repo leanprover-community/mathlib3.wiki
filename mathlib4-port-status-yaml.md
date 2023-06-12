@@ -525,10 +525,10 @@ algebra.category.Module.projective:
     repo: leanprover-community/mathlib
 algebra.category.Module.simple:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Simple.lean
   mathlib4_pr: 4992
   ported: false
@@ -19791,10 +19791,10 @@ topology.metric_space.gromov_hausdorff_realized:
     repo: leanprover-community/mathlib
 topology.metric_space.hausdorff_dimension:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/MetricSpace/HausdorffDimension.lean
   mathlib4_pr: 4974
   ported: false
