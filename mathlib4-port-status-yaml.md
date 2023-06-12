@@ -6341,16 +6341,9 @@ category_theory.groupoid.free_groupoid:
     commit: 706d88f2b8fdfeb0b22796433d7a6c1a010af9f2
     repo: leanprover-community/mathlib
 category_theory.groupoid.subgroupoid:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Groupoid/Subgroupoid.lean
   mathlib4_pr: 4975
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
