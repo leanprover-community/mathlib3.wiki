@@ -1300,7 +1300,7 @@ control.functor: Yes mathlib4#612 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 control.functor.multivariate: Yes mathlib4#1638 008205aa645b3f194c1da47025c5f110c8406eab
 control.lawful_fix: Yes mathlib4#1739 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 control.monad.basic: Yes mathlib4#752 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-control.monad.cont: 'No'
+control.monad.cont: No mathlib4#4981 d6814c584384ddf2825ff038e868451a7c956f31
 control.monad.writer: Yes mathlib4#4540 9407b03373c8cd201df99d6bc5514fc2db44054f
 control.random: No ad hoc port exists
 control.traversable.basic: Yes mathlib4#788 1fc36cc9c8264e6e81253f88be7fb2cb6c92d76a
