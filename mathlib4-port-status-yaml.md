@@ -13775,10 +13775,10 @@ linear_algebra.eigenspace.is_alg_closed:
     repo: leanprover-community/mathlib
 linear_algebra.eigenspace.minpoly:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Eigenspace/Minpoly.lean
   mathlib4_pr: 4861
   ported: false
@@ -16105,10 +16105,8 @@ order.category.BddLat:
   ported: false
 order.category.BddOrd:
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Order/Category/BddOrdCat.lean
