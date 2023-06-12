@@ -2304,7 +2304,7 @@ measure_theory.integral.periodic: No mathlib4#4815 fd5edc43dc4f10b85abfe544b88f8
 measure_theory.integral.riesz_markov_kakutani: Yes mathlib4#4195 b2ff9a3d7a15fd5b0f060b135421d6a89a999c2f
 measure_theory.integral.set_integral: Yes mathlib4#4690 24e0c85412ff6adbeca08022c25ba4876eedf37a
 measure_theory.integral.set_to_l1: Yes mathlib4#4579 f2ce6086713c78a7f880485f7917ea547a215982
-measure_theory.integral.torus_integral: No mathlib4#4962 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+measure_theory.integral.torus_integral: Yes mathlib4#4942 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.integral.vitali_caratheodory: Yes mathlib4#4692 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
 measure_theory.lattice: Yes mathlib4#3824 a95b442734d137aef46c1871e147089877fd0f62
 measure_theory.measurable_space: Yes mathlib4#2174 3905fa80e62c0898131285baab35559fbc4e5cda
