@@ -1088,7 +1088,7 @@ category_theory.monoidal.Mod_: Yes mathlib4#4866 33085c9739c41428651ac461a323fde
 category_theory.monoidal.Mon_: Yes mathlib4#4763 a836c6dba9bd1ee2a0cdc9af0006a596f243031c
 category_theory.monoidal.braided: Yes mathlib4#4560 2efd2423f8d25fa57cf7a179f5d8652ab4d0df44
 category_theory.monoidal.category: Yes mathlib4#2318 32253a1a1071173b33dc7d6a218cf722c6feb514
-category_theory.monoidal.center: 'No'
+category_theory.monoidal.center: Yes mathlib4#4941 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
 category_theory.monoidal.coherence: Yes mathlib4#4357 f187f1074fa1857c94589cc653c786cadc4c35ff
 category_theory.monoidal.coherence_lemmas: Yes mathlib4#4359 b8b8bf3ea0c625fa1f950034a184e07c67f7bcfe
 category_theory.monoidal.discrete: Yes mathlib4#3038 8a0e71287eb4c80e87f72e8c174835f360a6ddd9
@@ -2450,7 +2450,7 @@ order.bounds.basic: Yes mathlib4#1040 3310acfa9787aa171db6d4cba3945f6f275fe9f2
 order.bounds.order_iso: Yes mathlib4#1063 a59dad53320b73ef180174aae867addd707ef00e
 order.category.BddDistLat: 'No'
 order.category.BddLat: 'No'
-order.category.BddOrd: 'No'
+order.category.BddOrd: No mathlib4#4984 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.BoolAlg: 'No'
 order.category.CompleteLat: 'No'
 order.category.DistLat: Yes mathlib4#3458 e8ac6315bcfcbaf2d19a046719c3b553206dac75
