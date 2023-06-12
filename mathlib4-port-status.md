@@ -888,7 +888,7 @@ category_theory.bicategory.coherence: Yes mathlib4#4062 f187f1074fa1857c94589cc6
 category_theory.bicategory.coherence_tactic: Yes mathlib4#4610 3d7987cda72abc473c7cdbbb075170e9ac620042
 category_theory.bicategory.free: Yes mathlib4#2482 3d7987cda72abc473c7cdbbb075170e9ac620042
 category_theory.bicategory.functor: Yes mathlib4#2301 369525b73f229ccd76a6ec0e0e0bf2be57599768
-category_theory.bicategory.functor_bicategory: No mathlib4#4976 4ff75f5b8502275a4c2eb2d2f02bdf84d7fb8993
+category_theory.bicategory.functor_bicategory: 'No'
 category_theory.bicategory.locally_discrete: Yes mathlib4#2813 c9c9fa15fec7ca18e9ec97306fb8764bfe988a7e
 category_theory.bicategory.natural_transformation: Yes mathlib4#4594 4ff75f5b8502275a4c2eb2d2f02bdf84d7fb8993
 category_theory.bicategory.single_obj: Yes mathlib4#4489 70fd9563a21e7b963887c9360bd29b2393e6225a
