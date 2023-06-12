@@ -529,8 +529,6 @@ algebra.category.Module.simple:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Simple.lean
   mathlib4_pr: 4992
   ported: false
@@ -18136,7 +18134,7 @@ ring_theory.tensor_product:
   mathlib4_pr: 4004
   ported: true
   source:
-    commit: c4926d76bb9c5a4a62ed2f03d998081786132105
+    commit: 69b2e97a276619372b19cf80fc1e91b05ae2baa4
     repo: leanprover-community/mathlib
 ring_theory.trace:
   ported: false
