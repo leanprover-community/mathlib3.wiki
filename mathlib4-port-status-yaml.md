@@ -6330,8 +6330,8 @@ category_theory.groupoid.free_groupoid:
     repo: leanprover-community/mathlib
 category_theory.groupoid.subgroupoid:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Groupoid/Subgroupoid.lean
