@@ -14841,6 +14841,8 @@ measure_theory.function.ae_measurable_sequence:
   source:
     commit: d003c55042c3cd08aefd1ae9a42ef89441cdaaf3
     repo: leanprover-community/mathlib
+measure_theory.function.conditional_expectation.ae_measurable:
+  ported: false
 measure_theory.function.conditional_expectation.basic:
   labels:
   - color: cc317c
@@ -14853,9 +14855,15 @@ measure_theory.function.conditional_expectation.basic:
   source:
     commit: 00abe0695d8767201e6d008afa22393978bb324d
     repo: leanprover-community/mathlib
+measure_theory.function.conditional_expectation.condexp_L1:
+  ported: false
+measure_theory.function.conditional_expectation.condexp_L2:
+  ported: false
 measure_theory.function.conditional_expectation.indicator:
   ported: false
 measure_theory.function.conditional_expectation.real:
+  ported: false
+measure_theory.function.conditional_expectation.unique:
   ported: false
 measure_theory.function.continuous_map_dense:
   mathlib4_file: Mathlib/MeasureTheory/Function/ContinuousMapDense.lean
@@ -19079,10 +19087,12 @@ topology.category.Top.limits.cofiltered:
   mathlib4_pr: 4089
   mathlib4_sync_prs:
   - labels:
-    - color: f9d0c4
-      name: awaiting-author
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 4986
   ported: true
   source:

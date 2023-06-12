@@ -2245,9 +2245,13 @@ measure_theory.function.ae_eq_fun: Yes mathlib4#4286 f2ce6086713c78a7f880485f791
 measure_theory.function.ae_eq_of_integral: Yes mathlib4#4711 915591b2bb3ea303648db07284a161a7f2a9e3d4
 measure_theory.function.ae_measurable_order: Yes mathlib4#4073 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.function.ae_measurable_sequence: Yes mathlib4#3803 d003c55042c3cd08aefd1ae9a42ef89441cdaaf3
+measure_theory.function.conditional_expectation.ae_measurable: 'No'
 measure_theory.function.conditional_expectation.basic: No mathlib4#4898 00abe0695d8767201e6d008afa22393978bb324d
+measure_theory.function.conditional_expectation.condexp_L1: 'No'
+measure_theory.function.conditional_expectation.condexp_L2: 'No'
 measure_theory.function.conditional_expectation.indicator: 'No'
 measure_theory.function.conditional_expectation.real: 'No'
+measure_theory.function.conditional_expectation.unique: 'No'
 measure_theory.function.continuous_map_dense: Yes mathlib4#4760 e0736bb5b48bdadbca19dbd857e12bee38ccfbb8
 measure_theory.function.convergence_in_measure: Yes mathlib4#4484 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 measure_theory.function.egorov: Yes mathlib4#4333 f2ce6086713c78a7f880485f7917ea547a215982
