@@ -18039,8 +18039,8 @@ ring_theory.ring_hom.surjective:
   ported: false
 ring_theory.ring_hom_properties:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/RingHomProperties.lean
