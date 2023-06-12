@@ -524,7 +524,19 @@ algebra.category.Module.projective:
     commit: 201a3f4a0e59b5f836fe8a6c1a462ee674327211
     repo: leanprover-community/mathlib
 algebra.category.Module.simple:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Simple.lean
+  mathlib4_pr: 4992
   ported: false
+  source:
+    commit: 4ed0bcaef698011b0692b93a042a2282f490f6b6
+    repo: leanprover-community/mathlib
 algebra.category.Module.subobject:
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/Subobject.lean
   mathlib4_pr: 4224
@@ -3592,6 +3604,13 @@ analysis.calculus.cont_diff_def:
 analysis.calculus.darboux:
   mathlib4_file: Mathlib/Analysis/Calculus/Darboux.lean
   mathlib4_pr: 4483
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 4993
   ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
@@ -11641,13 +11660,6 @@ data.real.ereal:
 data.real.golden_ratio:
   mathlib4_file: Mathlib/Data/Real/GoldenRatio.lean
   mathlib4_pr: 4332
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4831
   ported: true
   source:
     commit: 2196ab363eb097c008d4497125e0dde23fb36db2
@@ -18122,13 +18134,6 @@ ring_theory.subsemiring.pointwise:
 ring_theory.tensor_product:
   mathlib4_file: Mathlib/RingTheory/TensorProduct.lean
   mathlib4_pr: 4004
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4831
   ported: true
   source:
     commit: c4926d76bb9c5a4a62ed2f03d998081786132105

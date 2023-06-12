@@ -113,7 +113,7 @@ algebra.category.Module.monoidal.closed: Yes mathlib4#4696 74403a3b2551b0970855e
 algebra.category.Module.monoidal.symmetric: Yes mathlib4#4664 74403a3b2551b0970855e14ef5e8fd0d6af1bfc2
 algebra.category.Module.products: Yes mathlib4#3515 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Module.projective: Yes mathlib4#3964 201a3f4a0e59b5f836fe8a6c1a462ee674327211
-algebra.category.Module.simple: 'No'
+algebra.category.Module.simple: No mathlib4#4992 4ed0bcaef698011b0692b93a042a2282f490f6b6
 algebra.category.Module.subobject: Yes mathlib4#4224 6d584f1709bedbed9175bd9350df46599bdd7213
 algebra.category.Module.tannaka: Yes mathlib4#3645 71150516f28d9826c7341f8815b31f7d8770c212
 algebra.category.Mon.adjunctions: 'No'
