@@ -5073,14 +5073,9 @@ analysis.normed_space.star.basic:
     commit: aa6669832974f87406a3d9d70fc5707a60546207
     repo: leanprover-community/mathlib
 analysis.normed_space.star.continuous_functional_calculus:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/Star/ContinuousFunctionalCalculus.lean
   mathlib4_pr: 4977
-  ported: false
+  ported: true
   source:
     commit: 31c24aa72e7b3e5ed97a8412470e904f82b81004
     repo: leanprover-community/mathlib
