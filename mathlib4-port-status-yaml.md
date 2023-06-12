@@ -5074,10 +5074,10 @@ analysis.normed_space.star.basic:
     repo: leanprover-community/mathlib
 analysis.normed_space.star.continuous_functional_calculus:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/Star/ContinuousFunctionalCalculus.lean
   mathlib4_pr: 4977
   ported: false
@@ -18044,8 +18044,8 @@ ring_theory.ring_hom.surjective:
   ported: false
 ring_theory.ring_hom_properties:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/RingHomProperties.lean
