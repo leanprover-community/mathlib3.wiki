@@ -5278,6 +5278,11 @@ analysis.special_functions.integrals:
     commit: 011cafb4a5bc695875d186e245d6b3df03bf6c40
     repo: leanprover-community/mathlib
 analysis.special_functions.japanese_bracket:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/JapaneseBracket.lean
   mathlib4_pr: 4924
   ported: false
@@ -13770,10 +13775,12 @@ linear_algebra.eigenspace.is_alg_closed:
     repo: leanprover-community/mathlib
 linear_algebra.eigenspace.minpoly:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/LinearAlgebra/Eigenspace/Minpoly.lean
   mathlib4_pr: 4861
   ported: false
