@@ -16179,7 +16179,17 @@ order.category.Preord:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
     repo: leanprover-community/mathlib
 order.category.Semilat:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Order/Category/SemilatCat.lean
+  mathlib4_pr: 4990
   ported: false
+  source:
+    commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
+    repo: leanprover-community/mathlib
 order.category.omega_complete_partial_order:
   ported: false
 order.chain:
@@ -18038,8 +18048,8 @@ ring_theory.ring_hom.surjective:
   ported: false
 ring_theory.ring_hom_properties:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/RingHomProperties.lean
