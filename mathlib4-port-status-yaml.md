@@ -7171,8 +7171,6 @@ category_theory.monoidal.category:
     repo: leanprover-community/mathlib
 category_theory.monoidal.center:
   labels:
-  - color: cc317c
-    name: help-wanted
   - color: bfd4f2
     name: delegated
   - color: 006B75
