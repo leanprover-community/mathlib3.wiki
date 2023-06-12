@@ -383,6 +383,8 @@ algebra.category.Group.preadditive:
     repo: leanprover-community/mathlib
 algebra.category.Group.subobject:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Category/GroupCat/Subobject.lean
@@ -19222,8 +19224,6 @@ topology.continuous_function.basic:
   - labels:
     - color: ffee44
       name: awaiting-review
-    - color: f99094
-      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 4939
@@ -19463,8 +19463,6 @@ topology.homotopy.homotopy_group:
   - labels:
     - color: ffee44
       name: awaiting-review
-    - color: f99094
-      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 4939
@@ -20248,8 +20246,6 @@ topology.subset_properties:
   - labels:
     - color: ffee44
       name: awaiting-review
-    - color: f99094
-      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 4939
