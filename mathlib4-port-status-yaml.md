@@ -5802,8 +5802,8 @@ category_theory.bicategory.functor:
     repo: leanprover-community/mathlib
 category_theory.bicategory.functor_bicategory:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Bicategory/FunctorBicategory.lean
