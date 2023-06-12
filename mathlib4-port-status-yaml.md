@@ -13774,7 +13774,12 @@ linear_algebra.eigenspace.is_alg_closed:
     commit: 6b0169218d01f2837d79ea2784882009a0da1aa1
     repo: leanprover-community/mathlib
 linear_algebra.eigenspace.minpoly:
-  ported: false
+  mathlib4_file: Mathlib/LinearAlgebra/Eigenspace/Minpoly.lean
+  mathlib4_pr: 4861
+  ported: true
+  source:
+    commit: 6b0169218d01f2837d79ea2784882009a0da1aa1
+    repo: leanprover-community/mathlib
 linear_algebra.exterior_algebra.basic:
   ported: false
 linear_algebra.exterior_algebra.grading:
