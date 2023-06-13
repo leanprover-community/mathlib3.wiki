@@ -4198,6 +4198,8 @@ analysis.convex.integral:
     repo: leanprover-community/mathlib
 analysis.convex.intrinsic:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Convex/Intrinsic.lean
