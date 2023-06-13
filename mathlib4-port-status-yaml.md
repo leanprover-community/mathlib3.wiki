@@ -12635,7 +12635,21 @@ field_theory.tower:
     commit: c7bce2818663f456335892ddbdd1809f111a5b72
     repo: leanprover-community/mathlib
 geometry.euclidean.angle.oriented.affine:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Geometry/Euclidean/Angle/Oriented/Affine.lean
+  mathlib4_pr: 5016
   ported: false
+  source:
+    commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
+    repo: leanprover-community/mathlib
 geometry.euclidean.angle.oriented.basic:
   mathlib4_file: Mathlib/Geometry/Euclidean/Angle/Oriented/Basic.lean
   mathlib4_pr: 4966
@@ -12647,12 +12661,16 @@ geometry.euclidean.angle.oriented.right_angle:
   ported: false
 geometry.euclidean.angle.oriented.rotation:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Geometry/Euclidean/Angle/Oriented/Rotation.lean
-  mathlib4_pr: 5009
+  mathlib4_pr: 5016
   ported: false
   source:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
