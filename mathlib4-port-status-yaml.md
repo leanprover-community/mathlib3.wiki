@@ -380,14 +380,9 @@ algebra.category.Group.preadditive:
     commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
     repo: leanprover-community/mathlib
 algebra.category.Group.subobject:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/GroupCat/Subobject.lean
   mathlib4_pr: 4996
-  ported: false
+  ported: true
   source:
     commit: 29b834dfbba4ed1b7950628bbf5e69ab98c15b4c
     repo: leanprover-community/mathlib

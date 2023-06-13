@@ -93,7 +93,7 @@ algebra.category.Group.images: Yes mathlib4#4403 70fd9563a21e7b963887c9360bd29b2
 algebra.category.Group.injective: Yes mathlib4#3908 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Group.limits: Yes mathlib4#4148 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Group.preadditive: Yes mathlib4#3144 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
-algebra.category.Group.subobject: No mathlib4#4996 29b834dfbba4ed1b7950628bbf5e69ab98c15b4c
+algebra.category.Group.subobject: Yes mathlib4#4996 29b834dfbba4ed1b7950628bbf5e69ab98c15b4c
 algebra.category.Group.zero: Yes mathlib4#3092 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.GroupWithZero: Yes mathlib4#3962 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Module.abelian: Yes mathlib4#4299 09f981f72d43749f1fa072deade828d9c1e185bb
