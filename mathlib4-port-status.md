@@ -2453,10 +2453,10 @@ order.bounded_order: Yes mathlib4#697 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 order.bounds.basic: Yes mathlib4#1040 3310acfa9787aa171db6d4cba3945f6f275fe9f2
 order.bounds.order_iso: Yes mathlib4#1063 a59dad53320b73ef180174aae867addd707ef00e
 order.category.BddDistLat: No mathlib4#5015 e8ac6315bcfcbaf2d19a046719c3b553206dac75
-order.category.BddLat: No mathlib4#5015 7581030920af3dcb241d1df0e36f6ec8289dd6be
+order.category.BddLat: No mathlib4#5019 7581030920af3dcb241d1df0e36f6ec8289dd6be
 order.category.BddOrd: Yes mathlib4#4984 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.BoolAlg: 'No'
-order.category.CompleteLat: 'No'
+order.category.CompleteLat: No mathlib4#5019 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.DistLat: Yes mathlib4#3458 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.FinBddDistLat: 'No'
 order.category.FinBoolAlg: 'No'
