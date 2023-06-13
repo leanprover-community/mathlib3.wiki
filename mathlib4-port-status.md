@@ -2700,7 +2700,7 @@ ring_theory.jacobson: No mathlib4#4338 a7c017d750512a352b623b1824d75da5998457d0
 ring_theory.jacobson_ideal: Yes mathlib4#4061 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 ring_theory.kaehler: No mathlib4#4668 b608348ffaeb7f557f2fd46876037abafd326ff3
 ring_theory.laurent_series: Yes mathlib4#4283 831c494092374cfe9f50591ed0ac81a25efc5b86
-ring_theory.local_properties: 'No'
+ring_theory.local_properties: No mathlib4#5010 a7c017d750512a352b623b1824d75da5998457d0
 ring_theory.localization.as_subring: Yes mathlib4#4201 649ca66bf4d62796b5eefef966e622d91aa471f3
 ring_theory.localization.at_prime: Yes mathlib4#4086 b86c528d08a52a1fdb50d999232408e1c7e85d7d
 ring_theory.localization.away.adjoin_root: Yes mathlib4#4725 a7c017d750512a352b623b1824d75da5998457d0

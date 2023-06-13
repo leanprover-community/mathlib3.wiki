@@ -17617,7 +17617,17 @@ ring_theory.laurent_series:
     commit: 831c494092374cfe9f50591ed0ac81a25efc5b86
     repo: leanprover-community/mathlib
 ring_theory.local_properties:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/LocalProperties.lean
+  mathlib4_pr: 5010
   ported: false
+  source:
+    commit: a7c017d750512a352b623b1824d75da5998457d0
+    repo: leanprover-community/mathlib
 ring_theory.localization.as_subring:
   mathlib4_file: Mathlib/RingTheory/Localization/AsSubring.lean
   mathlib4_pr: 4201
