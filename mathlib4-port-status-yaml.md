@@ -12597,8 +12597,8 @@ field_theory.separable_degree:
     repo: leanprover-community/mathlib
 field_theory.splitting_field.construction:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/FieldTheory/SplittingField/Construction.lean
@@ -16157,8 +16157,8 @@ order.category.Preord:
     repo: leanprover-community/mathlib
 order.category.Semilat:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Order/Category/SemilatCat.lean
