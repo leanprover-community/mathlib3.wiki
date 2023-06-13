@@ -14829,7 +14829,15 @@ measure_theory.function.ae_measurable_sequence:
     commit: d003c55042c3cd08aefd1ae9a42ef89441cdaaf3
     repo: leanprover-community/mathlib
 measure_theory.function.conditional_expectation.ae_measurable:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/MeasureTheory/Function/ConditionalExpectation/AEMeasurable.lean
+  mathlib4_pr: 5005
   ported: false
+  source:
+    commit: d8bbb04e2d2a44596798a9207ceefc0fb236e41e
+    repo: leanprover-community/mathlib
 measure_theory.function.conditional_expectation.basic:
   labels:
   - color: cc317c
@@ -17999,7 +18007,19 @@ ring_theory.ring_hom.finite:
 ring_theory.ring_hom.finite_type:
   ported: false
 ring_theory.ring_hom.integral:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/RingTheory/RingHom/Integral.lean
+  mathlib4_pr: 5004
   ported: false
+  source:
+    commit: a7c017d750512a352b623b1824d75da5998457d0
+    repo: leanprover-community/mathlib
 ring_theory.ring_hom.surjective:
   ported: false
 ring_theory.ring_hom_properties:
