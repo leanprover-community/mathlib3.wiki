@@ -1789,10 +1789,10 @@ algebra.lie.universal_enveloping:
     repo: leanprover-community/mathlib
 algebra.lie.weights:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/Lie/Weights.lean
   mathlib4_pr: 4988
   ported: false
@@ -18061,10 +18061,12 @@ ring_theory.rees_algebra:
     repo: leanprover-community/mathlib
 ring_theory.ring_hom.finite:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/RingHom/Finite.lean
   mathlib4_pr: 5013
   ported: false
