@@ -2468,7 +2468,7 @@ order.category.LinOrd: Yes mathlib4#3281 e8ac6315bcfcbaf2d19a046719c3b553206dac7
 order.category.NonemptyFinLinOrd: Yes mathlib4#3282 fa4a805d16a9cd9c96e0f8edeb57dc5a07af1a19
 order.category.PartOrd: Yes mathlib4#3266 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.Preord: Yes mathlib4#3265 e8ac6315bcfcbaf2d19a046719c3b553206dac75
-order.category.Semilat: No mathlib4#5007 e8ac6315bcfcbaf2d19a046719c3b553206dac75
+order.category.Semilat: Yes mathlib4#4990 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.omega_complete_partial_order: 'No'
 order.chain: Yes mathlib4#1205 c227d107bbada5d0d9d20287e3282c0a7f1651a0
 order.circular: Yes mathlib4#1489 213b0cff7bc5ab6696ee07cceec80829ce42efec

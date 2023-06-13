@@ -6081,8 +6081,8 @@ category_theory.core:
     repo: leanprover-community/mathlib
 category_theory.differential_object:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/DifferentialObject.lean
@@ -16184,16 +16184,9 @@ order.category.Preord:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
     repo: leanprover-community/mathlib
 order.category.Semilat:
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Order/Category/SemilatCat.lean
-  mathlib4_pr: 5007
-  ported: false
+  mathlib4_pr: 4990
+  ported: true
   source:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
     repo: leanprover-community/mathlib
