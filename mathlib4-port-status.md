@@ -2616,7 +2616,7 @@ probability.process.stopping: 'No'
 probability.strong_law: 'No'
 probability.variance: 'No'
 representation_theory.Action: Yes mathlib4#4700 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
-representation_theory.Rep: No mathlib4#4761 74403a3b2551b0970855e14ef5e8fd0d6af1bfc2
+representation_theory.Rep: 'No'
 representation_theory.basic: Yes mathlib4#4240 c04bc6e93e23aa0182aba53661a2211e80b6feac
 representation_theory.character: 'No'
 representation_theory.fdRep: 'No'

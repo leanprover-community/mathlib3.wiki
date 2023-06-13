@@ -14889,8 +14889,8 @@ measure_theory.function.conditional_expectation.real:
   ported: false
 measure_theory.function.conditional_expectation.unique:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Function/ConditionalExpectation/Unique.lean
@@ -17145,17 +17145,7 @@ representation_theory.Action:
     commit: 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
     repo: leanprover-community/mathlib
 representation_theory.Rep:
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/RepresentationTheory/Rep.lean
-  mathlib4_pr: 4761
   ported: false
-  source:
-    commit: 74403a3b2551b0970855e14ef5e8fd0d6af1bfc2
-    repo: leanprover-community/mathlib
 representation_theory.basic:
   mathlib4_file: Mathlib/RepresentationTheory/Basic.lean
   mathlib4_pr: 4240
@@ -17664,6 +17654,8 @@ ring_theory.laurent_series:
     repo: leanprover-community/mathlib
 ring_theory.local_properties:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/LocalProperties.lean
