@@ -656,7 +656,7 @@ analysis.convex.gauge: Yes mathlib4#3942 373b03b5b9d0486534edbe94747f23cb3712f93
 analysis.convex.hull: Yes mathlib4#3147 a50170a88a47570ed186b809ca754110590f9476
 analysis.convex.independent: Yes mathlib4#3641 fefd8a38be7811574cd2ec2f77d3a393a407f112
 analysis.convex.integral: Yes mathlib4#4718 f2ce6086713c78a7f880485f7917ea547a215982
-analysis.convex.intrinsic: No mathlib4#4937 f0c8bf9245297a541f468be517f1bde6195105e9
+analysis.convex.intrinsic: 'No'
 analysis.convex.jensen: Yes mathlib4#3622 bfad3f455b388fbcc14c49d0cac884f774f14d20
 analysis.convex.join: Yes mathlib4#3633 951bf1d9e98a2042979ced62c0620bcfb3587cf8
 analysis.convex.krein_milman: Yes mathlib4#4347 279297937dede7b1b3451b7b0f1786352ad011fa
@@ -812,7 +812,7 @@ analysis.special_functions.gamma.bohr_mollerup: 'No'
 analysis.special_functions.gaussian: 'No'
 analysis.special_functions.improper_integrals: Yes mathlib4#4928 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 analysis.special_functions.integrals: Yes mathlib4#4860 011cafb4a5bc695875d186e245d6b3df03bf6c40
-analysis.special_functions.japanese_bracket: No mathlib4#4924 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+analysis.special_functions.japanese_bracket: 'No'
 analysis.special_functions.log.base: Yes mathlib4#4140 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 analysis.special_functions.log.basic: Yes mathlib4#4019 a8b2226cfb0a79f5986492053fc49b1a0c6aeffb
 analysis.special_functions.log.deriv: Yes mathlib4#4669 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
@@ -2747,8 +2747,8 @@ ring_theory.polynomial.dickson: Yes mathlib4#4382 70fd9563a21e7b963887c9360bd29b
 ring_theory.polynomial.eisenstein.basic: Yes mathlib4#3382 2032a878972d5672e7c27c957e7a6e297b044973
 ring_theory.polynomial.eisenstein.is_integral: 'No'
 ring_theory.polynomial.gauss_lemma: 'No'
-ring_theory.polynomial.hermite.basic: No mathlib4#3967 938d3db9c278f8a52c0f964a405806f0f2b09b74
-  Do not port without pinging @lukemantle who is actively developing this new file
+ring_theory.polynomial.hermite.basic: No Do not port without pinging @lukemantle who
+  is actively developing this new file
 ring_theory.polynomial.hermite.gaussian: 'No'
 ring_theory.polynomial.opposites: Yes mathlib4#2868 63417e01fbc711beaf25fa73b6edb395c0cfddd0
 ring_theory.polynomial.pochhammer: Yes mathlib4#2733 53b216bcc1146df1c4a0a86877890ea9f1f01589
@@ -2771,7 +2771,7 @@ ring_theory.ring_hom.finite: 'No'
 ring_theory.ring_hom.finite_type: 'No'
 ring_theory.ring_hom.integral: 'No'
 ring_theory.ring_hom.surjective: 'No'
-ring_theory.ring_hom_properties: No mathlib4#4404 a7c017d750512a352b623b1824d75da5998457d0
+ring_theory.ring_hom_properties: 'No'
 ring_theory.ring_invo: Yes mathlib4#1276 ec2dfcae3677bcdc0d8e906831b1d251dfcbc0f1
 ring_theory.roots_of_unity.basic: Yes mathlib4#4677 7fdeecc0d03cd40f7a165e6cf00a4d2286db599f
 ring_theory.roots_of_unity.complex: Yes mathlib4#4798 7fdeecc0d03cd40f7a165e6cf00a4d2286db599f
