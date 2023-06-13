@@ -2767,7 +2767,7 @@ ring_theory.principal_ideal_domain: Yes mathlib4#3012 6010cf523816335f7bae7f8584
 ring_theory.quotient_nilpotent: Yes mathlib4#3293 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 ring_theory.quotient_noetherian: Yes mathlib4#3308 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 ring_theory.rees_algebra: Yes mathlib4#3252 70fd9563a21e7b963887c9360bd29b2393e6225a
-ring_theory.ring_hom.finite: 'No'
+ring_theory.ring_hom.finite: No mathlib4#5013 b5aecf07a179c60b6b37c1ac9da952f3b565c785
 ring_theory.ring_hom.finite_type: 'No'
 ring_theory.ring_hom.integral: Yes mathlib4#5004 a7c017d750512a352b623b1824d75da5998457d0
 ring_theory.ring_hom.surjective: 'No'
