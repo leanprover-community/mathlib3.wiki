@@ -14830,6 +14830,8 @@ measure_theory.function.ae_measurable_sequence:
     repo: leanprover-community/mathlib
 measure_theory.function.conditional_expectation.ae_measurable:
   labels:
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Function/ConditionalExpectation/AEMeasurable.lean
@@ -17887,7 +17889,19 @@ ring_theory.polynomial.hermite.basic:
     commit: 938d3db9c278f8a52c0f964a405806f0f2b09b74
     repo: leanprover-community/mathlib
 ring_theory.polynomial.hermite.gaussian:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/RingTheory/Polynomial/Hermite/Gaussian.lean
+  mathlib4_pr: 5006
   ported: false
+  source:
+    commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+    repo: leanprover-community/mathlib
 ring_theory.polynomial.opposites:
   mathlib4_file: Mathlib/RingTheory/Polynomial/Opposites.lean
   mathlib4_pr: 2868
@@ -18012,8 +18026,6 @@ ring_theory.ring_hom.integral:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/RingHom/Integral.lean
   mathlib4_pr: 5004
   ported: false
