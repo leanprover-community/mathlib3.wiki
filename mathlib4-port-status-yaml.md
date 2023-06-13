@@ -14834,8 +14834,6 @@ measure_theory.function.conditional_expectation.ae_measurable:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/ConditionalExpectation/AEMeasurable.lean
   mathlib4_pr: 5005
   ported: false
@@ -17890,10 +17888,10 @@ ring_theory.polynomial.hermite.basic:
     repo: leanprover-community/mathlib
 ring_theory.polynomial.hermite.gaussian:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Polynomial/Hermite/Gaussian.lean
   mathlib4_pr: 5006
   ported: false
