@@ -3393,7 +3393,12 @@ analysis.analytic.basic:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
     repo: leanprover-community/mathlib
 analysis.analytic.composition:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Analytic/Composition.lean
+  mathlib4_pr: 4572
+  ported: true
+  source:
+    commit: ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
+    repo: leanprover-community/mathlib
 analysis.analytic.inverse:
   ported: false
 analysis.analytic.isolated_zeros:
@@ -11296,6 +11301,13 @@ data.polynomial.reverse:
 data.polynomial.ring_division:
   mathlib4_file: Mathlib/Data/Polynomial/RingDivision.lean
   mathlib4_pr: 3029
+  mathlib4_sync_prs:
+  - labels:
+    - color: e899cd
+      name: WIP
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5024
   ported: true
   source:
     commit: 517cc149e0b515d2893baa376226ed10feb319c7
@@ -12602,6 +12614,8 @@ field_theory.separable_degree:
     repo: leanprover-community/mathlib
 field_theory.splitting_field.construction:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -17099,10 +17113,12 @@ probability.kernel.invariance:
   ported: false
 probability.kernel.measurable_integral:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Probability/Kernel/MeasurableIntegral.lean
   mathlib4_pr: 4884
   ported: false
