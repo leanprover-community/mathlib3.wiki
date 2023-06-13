@@ -14830,10 +14830,10 @@ measure_theory.function.ae_measurable_sequence:
     repo: leanprover-community/mathlib
 measure_theory.function.conditional_expectation.ae_measurable:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Function/ConditionalExpectation/AEMeasurable.lean
   mathlib4_pr: 5005
   ported: false
@@ -16080,7 +16080,19 @@ order.bounds.order_iso:
 order.category.BddDistLat:
   ported: false
 order.category.BddLat:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Order/Category/BddLatCat.lean
+  mathlib4_pr: 5007
   ported: false
+  source:
+    commit: 7581030920af3dcb241d1df0e36f6ec8289dd6be
+    repo: leanprover-community/mathlib
 order.category.BddOrd:
   mathlib4_file: Mathlib/Order/Category/BddOrdCat.lean
   mathlib4_pr: 4984
@@ -16156,12 +16168,14 @@ order.category.Preord:
     repo: leanprover-community/mathlib
 order.category.Semilat:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: e899cd
+    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Order/Category/SemilatCat.lean
-  mathlib4_pr: 4990
+  mathlib4_pr: 5007
   ported: false
   source:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
