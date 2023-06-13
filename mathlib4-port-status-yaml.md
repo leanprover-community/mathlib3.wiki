@@ -14829,17 +14829,7 @@ measure_theory.function.ae_measurable_sequence:
     commit: d003c55042c3cd08aefd1ae9a42ef89441cdaaf3
     repo: leanprover-community/mathlib
 measure_theory.function.conditional_expectation.ae_measurable:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/MeasureTheory/Function/ConditionalExpectation/AEMeasurable.lean
-  mathlib4_pr: 5005
   ported: false
-  source:
-    commit: d8bbb04e2d2a44596798a9207ceefc0fb236e41e
-    repo: leanprover-community/mathlib
 measure_theory.function.conditional_expectation.basic:
   labels:
   - color: 006B75

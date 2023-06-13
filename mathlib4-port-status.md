@@ -2245,7 +2245,7 @@ measure_theory.function.ae_eq_fun: Yes mathlib4#4286 f2ce6086713c78a7f880485f791
 measure_theory.function.ae_eq_of_integral: Yes mathlib4#4711 915591b2bb3ea303648db07284a161a7f2a9e3d4
 measure_theory.function.ae_measurable_order: Yes mathlib4#4073 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.function.ae_measurable_sequence: Yes mathlib4#3803 d003c55042c3cd08aefd1ae9a42ef89441cdaaf3
-measure_theory.function.conditional_expectation.ae_measurable: No mathlib4#5005 d8bbb04e2d2a44596798a9207ceefc0fb236e41e
+measure_theory.function.conditional_expectation.ae_measurable: 'No'
 measure_theory.function.conditional_expectation.basic: No mathlib4#4898 00abe0695d8767201e6d008afa22393978bb324d
 measure_theory.function.conditional_expectation.condexp_L1: 'No'
 measure_theory.function.conditional_expectation.condexp_L2: 'No'
