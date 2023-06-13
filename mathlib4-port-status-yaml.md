@@ -281,8 +281,6 @@ algebra.category.Algebra.basic:
   labels:
   - color: e899cd
     name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Category/AlgebraCat/Basic.lean
@@ -3018,8 +3016,6 @@ algebraic_geometry.Scheme:
   ported: false
 algebraic_geometry.Spec:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: f9d0c4
     name: awaiting-author
   - color: 006B75
@@ -20085,8 +20081,6 @@ topology.sheaves.operations:
   labels:
   - color: cc317c
     name: help-wanted
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/Sheaves/Operations.lean
