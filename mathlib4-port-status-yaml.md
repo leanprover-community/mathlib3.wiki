@@ -14830,10 +14830,12 @@ measure_theory.function.ae_measurable_sequence:
     repo: leanprover-community/mathlib
 measure_theory.function.conditional_expectation.ae_measurable:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/ConditionalExpectation/AEMeasurable.lean
   mathlib4_pr: 5005
   ported: false
@@ -14842,8 +14844,6 @@ measure_theory.function.conditional_expectation.ae_measurable:
     repo: leanprover-community/mathlib
 measure_theory.function.conditional_expectation.basic:
   labels:
-  - color: cc317c
-    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean
