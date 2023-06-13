@@ -4204,7 +4204,12 @@ analysis.convex.integral:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.convex.intrinsic:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Convex/Intrinsic.lean
+  mathlib4_pr: 4937
+  ported: true
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 analysis.convex.jensen:
   mathlib4_file: Mathlib/Analysis/Convex/Jensen.lean
   mathlib4_pr: 3622
@@ -4517,14 +4522,9 @@ analysis.inner_product_space.symmetric:
     commit: 3f655f5297b030a87d641ad4e825af8d9679eb0b
     repo: leanprover-community/mathlib
 analysis.inner_product_space.two_dim:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/TwoDim.lean
-  mathlib4_pr: 4966
-  ported: false
+  mathlib4_pr: 4602
+  ported: true
   source:
     commit: cd8fafa2fac98e1a67097e8a91ad9901cfde48af
     repo: leanprover-community/mathlib
@@ -5267,7 +5267,12 @@ analysis.special_functions.integrals:
     commit: 011cafb4a5bc695875d186e245d6b3df03bf6c40
     repo: leanprover-community/mathlib
 analysis.special_functions.japanese_bracket:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/JapaneseBracket.lean
+  mathlib4_pr: 4924
+  ported: true
+  source:
+    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    repo: leanprover-community/mathlib
 analysis.special_functions.log.base:
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Log/Base.lean
   mathlib4_pr: 4140
@@ -17879,7 +17884,12 @@ ring_theory.polynomial.hermite.basic:
   comment:
     message: Do not port without pinging @lukemantle who is actively developing this
       new file
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Polynomial/Hermite/Basic.lean
+  mathlib4_pr: 3967
+  ported: true
+  source:
+    commit: 938d3db9c278f8a52c0f964a405806f0f2b09b74
+    repo: leanprover-community/mathlib
 ring_theory.polynomial.hermite.gaussian:
   ported: false
 ring_theory.polynomial.opposites:
@@ -18005,7 +18015,12 @@ ring_theory.ring_hom.integral:
 ring_theory.ring_hom.surjective:
   ported: false
 ring_theory.ring_hom_properties:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/RingHomProperties.lean
+  mathlib4_pr: 4404
+  ported: true
+  source:
+    commit: a7c017d750512a352b623b1824d75da5998457d0
+    repo: leanprover-community/mathlib
 ring_theory.ring_invo:
   mathlib4_file: Mathlib/RingTheory/RingInvo.lean
   mathlib4_pr: 1276
