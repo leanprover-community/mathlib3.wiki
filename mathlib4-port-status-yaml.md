@@ -3011,8 +3011,8 @@ algebraic_geometry.Scheme:
   ported: false
 algebraic_geometry.Spec:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicGeometry/Spec.lean
@@ -4193,10 +4193,10 @@ analysis.convex.integral:
     repo: leanprover-community/mathlib
 analysis.convex.intrinsic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Convex/Intrinsic.lean
   mathlib4_pr: 4937
   ported: false
@@ -5268,10 +5268,10 @@ analysis.special_functions.integrals:
     repo: leanprover-community/mathlib
 analysis.special_functions.japanese_bracket:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/JapaneseBracket.lean
   mathlib4_pr: 4924
   ported: false
@@ -18028,10 +18028,10 @@ ring_theory.ring_hom.surjective:
   ported: false
 ring_theory.ring_hom_properties:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/RingHomProperties.lean
   mathlib4_pr: 4404
   ported: false
