@@ -7135,8 +7135,6 @@ category_theory.monoidal.Bimod:
   ported: false
 category_theory.monoidal.CommMon_:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/CommMon_.lean
