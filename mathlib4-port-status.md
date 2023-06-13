@@ -247,7 +247,7 @@ algebra.hom.iterate: Yes mathlib4#1133 792a2a264169d64986541c6f8f7e3bbb6acb6295
 algebra.hom.non_unital_alg: Yes mathlib4#2414 bd9851ca476957ea4549eb19b40e7b5ade9428cc
 algebra.hom.ring: Yes mathlib4#958 cf9386b56953fb40904843af98b7a80757bbe7f9
 algebra.hom.units: Yes mathlib4#745 a07d750983b94c530ab69a726862c2ab6802b38c
-algebra.homology.Module: 'No'
+algebra.homology.Module: No mathlib4#5000 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.homology.additive: Yes mathlib4#3517 200eda15d8ff5669854ff6bcc10aaf37cb70498f
 algebra.homology.augment: Yes mathlib4#3560 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.homology.complex_shape: Yes mathlib4#635 c4658a649d216f57e99621708b09dcb3dcccbd23
