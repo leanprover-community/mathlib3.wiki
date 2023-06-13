@@ -1082,7 +1082,7 @@ category_theory.monad.monadicity: 'No'
 category_theory.monad.products: Yes mathlib4#3553 d6814c584384ddf2825ff038e868451a7c956f31
 category_theory.monad.types: Yes mathlib4#3504 7c77279eec0b350e1e15ebda7cc4f74ee3fd58fb
 category_theory.monoidal.Bimod: 'No'
-category_theory.monoidal.CommMon_: 'No'
+category_theory.monoidal.CommMon_: No mathlib4#5012 a836c6dba9bd1ee2a0cdc9af0006a596f243031c
 category_theory.monoidal.End: Yes mathlib4#2759 85075bccb68ab7fa49fb05db816233fb790e4fe9
 category_theory.monoidal.Mod_: Yes mathlib4#4866 33085c9739c41428651ac461a323fde9a2688d9b
 category_theory.monoidal.Mon_: Yes mathlib4#4763 a836c6dba9bd1ee2a0cdc9af0006a596f243031c

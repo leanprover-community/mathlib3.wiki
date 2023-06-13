@@ -7134,7 +7134,17 @@ category_theory.monad.types:
 category_theory.monoidal.Bimod:
   ported: false
 category_theory.monoidal.CommMon_:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/CommMon_.lean
+  mathlib4_pr: 5012
   ported: false
+  source:
+    commit: a836c6dba9bd1ee2a0cdc9af0006a596f243031c
+    repo: leanprover-community/mathlib
 category_theory.monoidal.End:
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/End.lean
   mathlib4_pr: 2759
@@ -19400,8 +19410,6 @@ topology.gluing:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/Gluing.lean
   mathlib4_pr: 3987
   ported: false
