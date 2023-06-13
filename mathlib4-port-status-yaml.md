@@ -381,10 +381,10 @@ algebra.category.Group.preadditive:
     repo: leanprover-community/mathlib
 algebra.category.Group.subobject:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/GroupCat/Subobject.lean
   mathlib4_pr: 4996
   ported: false
@@ -16094,8 +16094,8 @@ order.category.BddLat:
   ported: false
 order.category.BddOrd:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Order/Category/BddOrdCat.lean
@@ -16172,8 +16172,8 @@ order.category.Preord:
     repo: leanprover-community/mathlib
 order.category.Semilat:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Order/Category/SemilatCat.lean
