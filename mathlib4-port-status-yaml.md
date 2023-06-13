@@ -16098,14 +16098,12 @@ order.category.BddDistLat:
   ported: false
 order.category.BddLat:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Order/Category/BddLatCat.lean
   mathlib4_pr: 5007
   ported: false
