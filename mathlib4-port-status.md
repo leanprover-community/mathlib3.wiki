@@ -1895,7 +1895,7 @@ field_theory.tower: Yes mathlib4#3716 c7bce2818663f456335892ddbdd1809f111a5b72
 geometry.euclidean.angle.oriented.affine: 'No'
 geometry.euclidean.angle.oriented.basic: Yes mathlib4#4966 f0c8bf9245297a541f468be517f1bde6195105e9
 geometry.euclidean.angle.oriented.right_angle: 'No'
-geometry.euclidean.angle.oriented.rotation: 'No'
+geometry.euclidean.angle.oriented.rotation: No mathlib4#5009 f0c8bf9245297a541f468be517f1bde6195105e9
 geometry.euclidean.angle.sphere: 'No'
 geometry.euclidean.angle.unoriented.affine: Yes mathlib4#4400 46b633fd842bef9469441c0209906f6dddd2b4f5
 geometry.euclidean.angle.unoriented.basic: Yes mathlib4#4376 46b633fd842bef9469441c0209906f6dddd2b4f5
@@ -2251,7 +2251,7 @@ measure_theory.function.conditional_expectation.condexp_L1: 'No'
 measure_theory.function.conditional_expectation.condexp_L2: 'No'
 measure_theory.function.conditional_expectation.indicator: 'No'
 measure_theory.function.conditional_expectation.real: 'No'
-measure_theory.function.conditional_expectation.unique: 'No'
+measure_theory.function.conditional_expectation.unique: No mathlib4#5008 d8bbb04e2d2a44596798a9207ceefc0fb236e41e
 measure_theory.function.continuous_map_dense: Yes mathlib4#4760 e0736bb5b48bdadbca19dbd857e12bee38ccfbb8
 measure_theory.function.convergence_in_measure: Yes mathlib4#4484 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 measure_theory.function.egorov: Yes mathlib4#4333 f2ce6086713c78a7f880485f7917ea547a215982
@@ -2769,7 +2769,7 @@ ring_theory.quotient_noetherian: Yes mathlib4#3308 da420a8c6dd5bdfb85c4ced85c343
 ring_theory.rees_algebra: Yes mathlib4#3252 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.ring_hom.finite: 'No'
 ring_theory.ring_hom.finite_type: 'No'
-ring_theory.ring_hom.integral: No mathlib4#5004 a7c017d750512a352b623b1824d75da5998457d0
+ring_theory.ring_hom.integral: Yes mathlib4#5004 a7c017d750512a352b623b1824d75da5998457d0
 ring_theory.ring_hom.surjective: 'No'
 ring_theory.ring_hom_properties: Yes mathlib4#4404 a7c017d750512a352b623b1824d75da5998457d0
 ring_theory.ring_invo: Yes mathlib4#1276 ec2dfcae3677bcdc0d8e906831b1d251dfcbc0f1

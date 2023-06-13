@@ -6085,6 +6085,8 @@ category_theory.differential_object:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/CategoryTheory/DifferentialObject.lean
   mathlib4_pr: 4020
   ported: false
@@ -12638,7 +12640,17 @@ geometry.euclidean.angle.oriented.basic:
 geometry.euclidean.angle.oriented.right_angle:
   ported: false
 geometry.euclidean.angle.oriented.rotation:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Geometry/Euclidean/Angle/Oriented/Rotation.lean
+  mathlib4_pr: 5009
   ported: false
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 geometry.euclidean.angle.sphere:
   ported: false
 geometry.euclidean.angle.unoriented.affine:
@@ -14856,7 +14868,17 @@ measure_theory.function.conditional_expectation.indicator:
 measure_theory.function.conditional_expectation.real:
   ported: false
 measure_theory.function.conditional_expectation.unique:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/MeasureTheory/Function/ConditionalExpectation/Unique.lean
+  mathlib4_pr: 5008
   ported: false
+  source:
+    commit: d8bbb04e2d2a44596798a9207ceefc0fb236e41e
+    repo: leanprover-community/mathlib
 measure_theory.function.continuous_map_dense:
   mathlib4_file: Mathlib/MeasureTheory/Function/ContinuousMapDense.lean
   mathlib4_pr: 4760
@@ -18023,14 +18045,9 @@ ring_theory.ring_hom.finite:
 ring_theory.ring_hom.finite_type:
   ported: false
 ring_theory.ring_hom.integral:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/RingHom/Integral.lean
   mathlib4_pr: 5004
-  ported: false
+  ported: true
   source:
     commit: a7c017d750512a352b623b1824d75da5998457d0
     repo: leanprover-community/mathlib
