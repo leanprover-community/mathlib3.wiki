@@ -2454,7 +2454,7 @@ order.bounds.basic: Yes mathlib4#1040 3310acfa9787aa171db6d4cba3945f6f275fe9f2
 order.bounds.order_iso: Yes mathlib4#1063 a59dad53320b73ef180174aae867addd707ef00e
 order.category.BddDistLat: 'No'
 order.category.BddLat: 'No'
-order.category.BddOrd: No mathlib4#4984 e8ac6315bcfcbaf2d19a046719c3b553206dac75
+order.category.BddOrd: Yes mathlib4#4984 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.BoolAlg: 'No'
 order.category.CompleteLat: 'No'
 order.category.DistLat: Yes mathlib4#3458 e8ac6315bcfcbaf2d19a046719c3b553206dac75
