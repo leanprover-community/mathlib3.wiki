@@ -537,7 +537,7 @@ algebraic_topology.topological_simplex: Yes mathlib4#3437 6ca1a09bc9aa75824bf973
 analysis.ODE.gronwall: Yes mathlib4#4672 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.ODE.picard_lindelof: Yes mathlib4#4907 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.analytic.basic: Yes mathlib4#4275 32253a1a1071173b33dc7d6a218cf722c6feb514
-analysis.analytic.composition: No mathlib4#4572 ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
+analysis.analytic.composition: 'No'
 analysis.analytic.inverse: 'No'
 analysis.analytic.isolated_zeros: 'No'
 analysis.analytic.linear: Yes mathlib4#4566 f2ce6086713c78a7f880485f7917ea547a215982
@@ -2452,17 +2452,17 @@ order.bounded: Yes mathlib4#1042 aba57d4d3dae35460225919dcd82fe91355162f9
 order.bounded_order: Yes mathlib4#697 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 order.bounds.basic: Yes mathlib4#1040 3310acfa9787aa171db6d4cba3945f6f275fe9f2
 order.bounds.order_iso: Yes mathlib4#1063 a59dad53320b73ef180174aae867addd707ef00e
-order.category.BddDistLat: No mathlib4#5021 e8ac6315bcfcbaf2d19a046719c3b553206dac75
-order.category.BddLat: No mathlib4#5021 7581030920af3dcb241d1df0e36f6ec8289dd6be
+order.category.BddDistLat: No mathlib4#5023 e8ac6315bcfcbaf2d19a046719c3b553206dac75
+order.category.BddLat: No mathlib4#5023 7581030920af3dcb241d1df0e36f6ec8289dd6be
 order.category.BddOrd: Yes mathlib4#4984 e8ac6315bcfcbaf2d19a046719c3b553206dac75
-order.category.BoolAlg: 'No'
+order.category.BoolAlg: No mathlib4#5023 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.CompleteLat: No mathlib4#5019 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.DistLat: Yes mathlib4#3458 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.FinBddDistLat: 'No'
 order.category.FinBoolAlg: 'No'
 order.category.FinPartOrd: Yes mathlib4#3831 937b1c59c58710ef8ed91f8727ef402d49d621a2
 order.category.Frm: Yes mathlib4#3970 e8ac6315bcfcbaf2d19a046719c3b553206dac75
-order.category.HeytAlg: No mathlib4#5021 e8ac6315bcfcbaf2d19a046719c3b553206dac75
+order.category.HeytAlg: No mathlib4#5023 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.Lat: Yes mathlib4#3268 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.LinOrd: Yes mathlib4#3281 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.NonemptyFinLinOrd: Yes mathlib4#3282 fa4a805d16a9cd9c96e0f8edeb57dc5a07af1a19

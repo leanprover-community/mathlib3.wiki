@@ -3393,17 +3393,7 @@ analysis.analytic.basic:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
     repo: leanprover-community/mathlib
 analysis.analytic.composition:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Analysis/Analytic/Composition.lean
-  mathlib4_pr: 4572
   ported: false
-  source:
-    commit: ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
-    repo: leanprover-community/mathlib
 analysis.analytic.inverse:
   ported: false
 analysis.analytic.isolated_zeros:
@@ -12565,6 +12555,15 @@ field_theory.mv_polynomial:
 field_theory.normal:
   mathlib4_file: Mathlib/FieldTheory/Normal.lean
   mathlib4_pr: 4856
+  mathlib4_sync_prs:
+  - labels:
+    - color: f9d0c4
+      name: awaiting-author
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5022
   ported: true
   source:
     commit: df76f43357840485b9d04ed5dee5ab115d420e87
@@ -12616,6 +12615,15 @@ field_theory.splitting_field.construction:
 field_theory.splitting_field.is_splitting_field:
   mathlib4_file: Mathlib/FieldTheory/SplittingField/IsSplittingField.lean
   mathlib4_pr: 4714
+  mathlib4_sync_prs:
+  - labels:
+    - color: f9d0c4
+      name: awaiting-author
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5022
   ported: true
   source:
     commit: df76f43357840485b9d04ed5dee5ab115d420e87
@@ -16118,28 +16126,28 @@ order.bounds.order_iso:
     repo: leanprover-community/mathlib
 order.category.BddDistLat:
   labels:
+  - color: e899cd
+    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Order/Category/BddDistLatCat.lean
-  mathlib4_pr: 5021
+  mathlib4_pr: 5023
   ported: false
   source:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
     repo: leanprover-community/mathlib
 order.category.BddLat:
   labels:
+  - color: e899cd
+    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Order/Category/BddLatCat.lean
-  mathlib4_pr: 5021
+  mathlib4_pr: 5023
   ported: false
   source:
     commit: 7581030920af3dcb241d1df0e36f6ec8289dd6be
@@ -16152,7 +16160,19 @@ order.category.BddOrd:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
     repo: leanprover-community/mathlib
 order.category.BoolAlg:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Order/Category/BoolAlgCat.lean
+  mathlib4_pr: 5023
   ported: false
+  source:
+    commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
+    repo: leanprover-community/mathlib
 order.category.CompleteLat:
   labels:
   - color: 1d76db
@@ -16194,14 +16214,14 @@ order.category.Frm:
     repo: leanprover-community/mathlib
 order.category.HeytAlg:
   labels:
+  - color: e899cd
+    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Order/Category/HeytAlgCat.lean
-  mathlib4_pr: 5021
+  mathlib4_pr: 5023
   ported: false
   source:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
