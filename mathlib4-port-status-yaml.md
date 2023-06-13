@@ -3021,8 +3021,8 @@ algebraic_geometry.Scheme:
   ported: false
 algebraic_geometry.Spec:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicGeometry/Spec.lean
