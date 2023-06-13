@@ -6081,8 +6081,8 @@ category_theory.core:
     repo: leanprover-community/mathlib
 category_theory.differential_object:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/DifferentialObject.lean
@@ -14839,6 +14839,8 @@ measure_theory.function.conditional_expectation.basic:
   labels:
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean
   mathlib4_pr: 4898
   ported: false
