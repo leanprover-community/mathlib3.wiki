@@ -3396,10 +3396,8 @@ analysis.analytic.basic:
     repo: leanprover-community/mathlib
 analysis.analytic.composition:
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: c5c5c5
-    name: please-adopt
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Analytic/Composition.lean
@@ -18052,6 +18050,11 @@ ring_theory.rees_algebra:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 ring_theory.ring_hom.finite:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/RingHom/Finite.lean
   mathlib4_pr: 5013
   ported: false
