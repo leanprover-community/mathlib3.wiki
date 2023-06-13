@@ -19091,6 +19091,8 @@ topology.category.Top.limits.cofiltered:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 4986
