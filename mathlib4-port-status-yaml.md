@@ -1791,8 +1791,6 @@ algebra.lie.weights:
   labels:
   - color: e899cd
     name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Lie/Weights.lean
@@ -12631,17 +12629,7 @@ field_theory.tower:
 geometry.euclidean.angle.oriented.affine:
   ported: false
 geometry.euclidean.angle.oriented.basic:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/Geometry/Euclidean/Angle/Oriented/Basic.lean
-  mathlib4_pr: 4966
   ported: false
-  source:
-    commit: f0c8bf9245297a541f468be517f1bde6195105e9
-    repo: leanprover-community/mathlib
 geometry.euclidean.angle.oriented.right_angle:
   ported: false
 geometry.euclidean.angle.oriented.rotation:
