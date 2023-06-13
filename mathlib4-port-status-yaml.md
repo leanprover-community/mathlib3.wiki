@@ -17887,14 +17887,9 @@ ring_theory.polynomial.hermite.basic:
     commit: 938d3db9c278f8a52c0f964a405806f0f2b09b74
     repo: leanprover-community/mathlib
 ring_theory.polynomial.hermite.gaussian:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Polynomial/Hermite/Gaussian.lean
   mathlib4_pr: 5006
-  ported: false
+  ported: true
   source:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
