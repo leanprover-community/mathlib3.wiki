@@ -1789,8 +1789,6 @@ algebra.lie.universal_enveloping:
     repo: leanprover-community/mathlib
 algebra.lie.weights:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   - color: E96E5B
@@ -16105,7 +16103,19 @@ order.bounds.order_iso:
     commit: a59dad53320b73ef180174aae867addd707ef00e
     repo: leanprover-community/mathlib
 order.category.BddDistLat:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Order/Category/BddDistLatCat.lean
+  mathlib4_pr: 5015
   ported: false
+  source:
+    commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
+    repo: leanprover-community/mathlib
 order.category.BddLat:
   labels:
   - color: 1d76db
@@ -16115,7 +16125,7 @@ order.category.BddLat:
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Order/Category/BddLatCat.lean
-  mathlib4_pr: 5007
+  mathlib4_pr: 5015
   ported: false
   source:
     commit: 7581030920af3dcb241d1df0e36f6ec8289dd6be
