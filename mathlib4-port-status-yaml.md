@@ -4553,7 +4553,7 @@ analysis.inner_product_space.rayleigh:
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/Rayleigh.lean
-  mathlib4_pr: 5060
+  mathlib4_pr: 5061
   ported: false
   source:
     commit: 6b0169218d01f2837d79ea2784882009a0da1aa1
@@ -4567,7 +4567,7 @@ analysis.inner_product_space.spectrum:
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/Spectrum.lean
-  mathlib4_pr: 5060
+  mathlib4_pr: 5061
   ported: false
   source:
     commit: 6b0169218d01f2837d79ea2784882009a0da1aa1
@@ -14197,7 +14197,19 @@ linear_algebra.matrix.is_diag:
     commit: 55e2dfde0cff928ce5c70926a3f2c7dee3e2dd99
     repo: leanprover-community/mathlib
 linear_algebra.matrix.ldl:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/LDL.lean
+  mathlib4_pr: 5061
   ported: false
+  source:
+    commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.mv_polynomial:
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/MvPolynomial.lean
   mathlib4_pr: 3547
@@ -14242,7 +14254,7 @@ linear_algebra.matrix.pos_def:
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/PosDef.lean
-  mathlib4_pr: 5060
+  mathlib4_pr: 5061
   ported: false
   source:
     commit: 07992a1d1f7a4176c6d3f160209608be4e198566
@@ -14283,7 +14295,7 @@ linear_algebra.matrix.spectrum:
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Spectrum.lean
-  mathlib4_pr: 5060
+  mathlib4_pr: 5061
   ported: false
   source:
     commit: 46b633fd842bef9469441c0209906f6dddd2b4f5

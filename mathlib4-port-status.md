@@ -697,8 +697,8 @@ analysis.inner_product_space.orthogonal: Yes mathlib4#4363 f0c8bf9245297a541f468
 analysis.inner_product_space.pi_L2: Yes mathlib4#4420 13bce9a6b6c44f6b4c91ac1c1d2a816e2533d395
 analysis.inner_product_space.positive: Yes mathlib4#4553 caa58cbf5bfb7f81ccbaca4e8b8ac4bc2b39cc1c
 analysis.inner_product_space.projection: Yes mathlib4#4393 0b7c740e25651db0ba63648fbae9f9d6f941e31b
-analysis.inner_product_space.rayleigh: No mathlib4#5060 6b0169218d01f2837d79ea2784882009a0da1aa1
-analysis.inner_product_space.spectrum: No mathlib4#5060 6b0169218d01f2837d79ea2784882009a0da1aa1
+analysis.inner_product_space.rayleigh: No mathlib4#5061 6b0169218d01f2837d79ea2784882009a0da1aa1
+analysis.inner_product_space.spectrum: No mathlib4#5061 6b0169218d01f2837d79ea2784882009a0da1aa1
 analysis.inner_product_space.symmetric: Yes mathlib4#4367 3f655f5297b030a87d641ad4e825af8d9679eb0b
 analysis.inner_product_space.two_dim: Yes mathlib4#4602 cd8fafa2fac98e1a67097e8a91ad9901cfde48af
 analysis.locally_convex.abs_convex: Yes mathlib4#4320 f2ce6086713c78a7f880485f7917ea547a215982
@@ -2130,20 +2130,20 @@ linear_algebra.matrix.general_linear_group: Yes mathlib4#4265 2705404e701abc6b31
 linear_algebra.matrix.hermitian: Yes mathlib4#4467 caa58cbf5bfb7f81ccbaca4e8b8ac4bc2b39cc1c
 linear_algebra.matrix.invariant_basis_number: Yes mathlib4#3697 843240b048bbb19942c581fd64caecbbe96337be
 linear_algebra.matrix.is_diag: Yes mathlib4#4079 55e2dfde0cff928ce5c70926a3f2c7dee3e2dd99
-linear_algebra.matrix.ldl: 'No'
+linear_algebra.matrix.ldl: No mathlib4#5061 46b633fd842bef9469441c0209906f6dddd2b4f5
 linear_algebra.matrix.mv_polynomial: Yes mathlib4#3547 3e068ece210655b7b9a9477c3aff38a492400aa1
 linear_algebra.matrix.nondegenerate: Yes mathlib4#3564 2a32c70c78096758af93e997b978a5d461007b4f
 linear_algebra.matrix.nonsingular_inverse: Yes mathlib4#3647 a07a7ae98384cd6485d7825e161e528ba78ef3bc
 linear_algebra.matrix.orthogonal: Yes mathlib4#3235 790e98fbb5ec433d89d833320954607e79ae9071
 linear_algebra.matrix.polynomial: Yes mathlib4#3550 70fd9563a21e7b963887c9360bd29b2393e6225a
-linear_algebra.matrix.pos_def: No mathlib4#5060 07992a1d1f7a4176c6d3f160209608be4e198566
+linear_algebra.matrix.pos_def: No mathlib4#5061 07992a1d1f7a4176c6d3f160209608be4e198566
 linear_algebra.matrix.reindex: Yes mathlib4#3549 1cfdf5f34e1044ecb65d10be753008baaf118edf
 linear_algebra.matrix.schur_complement: 'No Please wait for mathlib3#18843
 
   '
 linear_algebra.matrix.sesquilinear_form: Yes mathlib4#4315 84582d2872fb47c0c17eec7382dc097c9ec7137a
 linear_algebra.matrix.special_linear_group: Yes mathlib4#3710 f06058e64b7e8397234455038f3f8aec83aaba5a
-linear_algebra.matrix.spectrum: No mathlib4#5060 46b633fd842bef9469441c0209906f6dddd2b4f5
+linear_algebra.matrix.spectrum: No mathlib4#5061 46b633fd842bef9469441c0209906f6dddd2b4f5
 linear_algebra.matrix.symmetric: Yes mathlib4#3258 3e068ece210655b7b9a9477c3aff38a492400aa1
 linear_algebra.matrix.to_lin: Yes mathlib4#3552 0e2aab2b0d521f060f62a14d2cf2e2c54e8491d6
 linear_algebra.matrix.to_linear_equiv: Yes mathlib4#3702 e42cfdb03b7902f8787a1eb552cb8f77766b45b9
