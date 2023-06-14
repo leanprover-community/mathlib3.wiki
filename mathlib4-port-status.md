@@ -467,7 +467,7 @@ algebra.tropical.big_operators: Yes mathlib4#1760 d6fad0e5bf2d6f48da9175d25c3dc5
 algebra.tropical.lattice: Yes mathlib4#1349 6d0adfa76594f304b4650d098273d4366edeb61b
 algebraic_geometry.AffineScheme: 'No'
 algebraic_geometry.Gamma_Spec_adjunction: 'No'
-algebraic_geometry.Scheme: No mathlib4#5040 06c75afebd8b612d3b20fe836424298f2387ca53
+algebraic_geometry.Scheme: Yes mathlib4#5040 06c75afebd8b612d3b20fe836424298f2387ca53
 algebraic_geometry.Spec: Yes mathlib4#4599 f0c8bf9245297a541f468be517f1bde6195105e9
 algebraic_geometry.elliptic_curve.point: 'No'
 algebraic_geometry.elliptic_curve.weierstrass: 'No'
@@ -624,7 +624,7 @@ analysis.complex.conformal: Yes mathlib4#4309 468b141b14016d54b479eb7a0fff1e360b
 analysis.complex.isometry: Yes mathlib4#4292 ae690b0c236e488a0043f6faa8ce3546e7f2f9c5
 analysis.complex.liouville: Yes mathlib4#4894 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.complex.locally_uniform_limit: Yes mathlib4#4906 fe44cd36149e675eb5dec87acc7e8f1d6568e081
-analysis.complex.open_mapping: No mathlib4#5050 f9dd3204df14a0749cd456fac1e6849dfe7d2b88
+analysis.complex.open_mapping: Yes mathlib4#5050 f9dd3204df14a0749cd456fac1e6849dfe7d2b88
 analysis.complex.operator_norm: Yes mathlib4#4065 468b141b14016d54b479eb7a0fff1e360b7e3cf6
 analysis.complex.phragmen_lindelof: Yes mathlib4#4912 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.complex.polynomial: Yes mathlib4#4931 17ef379e997badd73e5eabb4d38f11919ab3c4b3
@@ -2453,7 +2453,7 @@ order.bounded_order: Yes mathlib4#697 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 order.bounds.basic: Yes mathlib4#1040 3310acfa9787aa171db6d4cba3945f6f275fe9f2
 order.bounds.order_iso: Yes mathlib4#1063 a59dad53320b73ef180174aae867addd707ef00e
 order.category.BddDistLat: No mathlib4#5053 e8ac6315bcfcbaf2d19a046719c3b553206dac75
-order.category.BddLat: No mathlib4#5053 7581030920af3dcb241d1df0e36f6ec8289dd6be
+order.category.BddLat: Yes mathlib4#5007 7581030920af3dcb241d1df0e36f6ec8289dd6be
 order.category.BddOrd: Yes mathlib4#4984 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.BoolAlg: No mathlib4#5053 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.CompleteLat: No mathlib4#5019 e8ac6315bcfcbaf2d19a046719c3b553206dac75

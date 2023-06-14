@@ -3030,14 +3030,9 @@ algebraic_geometry.AffineScheme:
 algebraic_geometry.Gamma_Spec_adjunction:
   ported: false
 algebraic_geometry.Scheme:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicGeometry/Scheme.lean
   mathlib4_pr: 5040
-  ported: false
+  ported: true
   source:
     commit: 06c75afebd8b612d3b20fe836424298f2387ca53
     repo: leanprover-community/mathlib
@@ -4032,14 +4027,9 @@ analysis.complex.locally_uniform_limit:
     commit: fe44cd36149e675eb5dec87acc7e8f1d6568e081
     repo: leanprover-community/mathlib
 analysis.complex.open_mapping:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Complex/OpenMapping.lean
   mathlib4_pr: 5050
-  ported: false
+  ported: true
   source:
     commit: f9dd3204df14a0749cd456fac1e6849dfe7d2b88
     repo: leanprover-community/mathlib
@@ -16216,16 +16206,9 @@ order.category.BddDistLat:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
     repo: leanprover-community/mathlib
 order.category.BddLat:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Order/Category/BddLatCat.lean
-  mathlib4_pr: 5053
-  ported: false
+  mathlib4_pr: 5007
+  ported: true
   source:
     commit: 7581030920af3dcb241d1df0e36f6ec8289dd6be
     repo: leanprover-community/mathlib
@@ -16252,8 +16235,6 @@ order.category.BoolAlg:
     repo: leanprover-community/mathlib
 order.category.CompleteLat:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: bfd4f2
     name: delegated
   - color: 006B75
