@@ -1939,6 +1939,7 @@ geometry.manifold.vector_bundle.basic: 'No'
 geometry.manifold.vector_bundle.fiberwise_linear: 'No'
 geometry.manifold.vector_bundle.hom: 'No'
 geometry.manifold.vector_bundle.pullback: 'No'
+geometry.manifold.vector_bundle.smooth_section: 'No'
 geometry.manifold.vector_bundle.tangent: 'No'
 geometry.manifold.whitney_embedding: 'No'
 group_theory.abelianization: Yes mathlib4#2215 dc6c365e751e34d100e80fe6e314c3c3e0fd2988

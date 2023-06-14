@@ -2075,10 +2075,12 @@ algebra.order.absolute_value:
   mathlib4_pr: 974
   mathlib4_sync_prs:
   - labels:
-    - color: c5c5c5
-      name: please-adopt
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 3448
   - labels:
     - color: cc317c
@@ -12716,10 +12718,8 @@ geometry.euclidean.angle.oriented.rotation:
     repo: leanprover-community/mathlib
 geometry.euclidean.angle.sphere:
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Geometry/Euclidean/Angle/Sphere.lean
@@ -12779,8 +12779,8 @@ geometry.euclidean.inversion:
     repo: leanprover-community/mathlib
 geometry.euclidean.monge_point:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Geometry/Euclidean/MongePoint.lean
@@ -12919,6 +12919,8 @@ geometry.manifold.vector_bundle.fiberwise_linear:
 geometry.manifold.vector_bundle.hom:
   ported: false
 geometry.manifold.vector_bundle.pullback:
+  ported: false
+geometry.manifold.vector_bundle.smooth_section:
   ported: false
 geometry.manifold.vector_bundle.tangent:
   ported: false
