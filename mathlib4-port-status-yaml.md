@@ -12704,10 +12704,12 @@ geometry.euclidean.angle.oriented.basic:
     repo: leanprover-community/mathlib
 geometry.euclidean.angle.oriented.right_angle:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Geometry/Euclidean/Angle/Oriented/RightAngle.lean
   mathlib4_pr: 5043
   ported: false
@@ -14957,7 +14959,17 @@ measure_theory.function.conditional_expectation.basic:
 measure_theory.function.conditional_expectation.condexp_L1:
   ported: false
 measure_theory.function.conditional_expectation.condexp_L2:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/MeasureTheory/Function/ConditionalExpectation/CondexpL2.lean
+  mathlib4_pr: 5048
   ported: false
+  source:
+    commit: d8bbb04e2d2a44596798a9207ceefc0fb236e41e
+    repo: leanprover-community/mathlib
 measure_theory.function.conditional_expectation.indicator:
   ported: false
 measure_theory.function.conditional_expectation.real:
