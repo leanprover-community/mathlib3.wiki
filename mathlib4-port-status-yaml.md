@@ -4546,8 +4546,10 @@ analysis.inner_product_space.projection:
     repo: leanprover-community/mathlib
 analysis.inner_product_space.rayleigh:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/Rayleigh.lean
@@ -4558,8 +4560,10 @@ analysis.inner_product_space.rayleigh:
     repo: leanprover-community/mathlib
 analysis.inner_product_space.spectrum:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/Spectrum.lean
