@@ -17311,8 +17311,6 @@ representation_theory.Rep:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/RepresentationTheory/Rep.lean
   mathlib4_pr: 5041
   ported: false
@@ -19396,8 +19394,8 @@ topology.category.TopCommRing:
     repo: leanprover-community/mathlib
 topology.category.UniformSpace:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   - color: E96E5B
