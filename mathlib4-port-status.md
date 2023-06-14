@@ -624,7 +624,7 @@ analysis.complex.conformal: Yes mathlib4#4309 468b141b14016d54b479eb7a0fff1e360b
 analysis.complex.isometry: Yes mathlib4#4292 ae690b0c236e488a0043f6faa8ce3546e7f2f9c5
 analysis.complex.liouville: Yes mathlib4#4894 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.complex.locally_uniform_limit: Yes mathlib4#4906 fe44cd36149e675eb5dec87acc7e8f1d6568e081
-analysis.complex.open_mapping: 'No'
+analysis.complex.open_mapping: No mathlib4#5050 f9dd3204df14a0749cd456fac1e6849dfe7d2b88
 analysis.complex.operator_norm: Yes mathlib4#4065 468b141b14016d54b479eb7a0fff1e360b7e3cf6
 analysis.complex.phragmen_lindelof: Yes mathlib4#4912 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.complex.polynomial: Yes mathlib4#4931 17ef379e997badd73e5eabb4d38f11919ab3c4b3
@@ -2452,13 +2452,13 @@ order.bounded: Yes mathlib4#1042 aba57d4d3dae35460225919dcd82fe91355162f9
 order.bounded_order: Yes mathlib4#697 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 order.bounds.basic: Yes mathlib4#1040 3310acfa9787aa171db6d4cba3945f6f275fe9f2
 order.bounds.order_iso: Yes mathlib4#1063 a59dad53320b73ef180174aae867addd707ef00e
-order.category.BddDistLat: No mathlib4#5023 e8ac6315bcfcbaf2d19a046719c3b553206dac75
-order.category.BddLat: No mathlib4#5023 7581030920af3dcb241d1df0e36f6ec8289dd6be
+order.category.BddDistLat: No mathlib4#5051 e8ac6315bcfcbaf2d19a046719c3b553206dac75
+order.category.BddLat: No mathlib4#5051 7581030920af3dcb241d1df0e36f6ec8289dd6be
 order.category.BddOrd: Yes mathlib4#4984 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.BoolAlg: No mathlib4#5023 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.CompleteLat: No mathlib4#5019 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.DistLat: Yes mathlib4#3458 e8ac6315bcfcbaf2d19a046719c3b553206dac75
-order.category.FinBddDistLat: 'No'
+order.category.FinBddDistLat: No mathlib4#5051 937b1c59c58710ef8ed91f8727ef402d49d621a2
 order.category.FinBoolAlg: 'No'
 order.category.FinPartOrd: Yes mathlib4#3831 937b1c59c58710ef8ed91f8727ef402d49d621a2
 order.category.Frm: Yes mathlib4#3970 e8ac6315bcfcbaf2d19a046719c3b553206dac75
