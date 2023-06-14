@@ -2251,7 +2251,7 @@ measure_theory.function.conditional_expectation.condexp_L1: 'No'
 measure_theory.function.conditional_expectation.condexp_L2: 'No'
 measure_theory.function.conditional_expectation.indicator: 'No'
 measure_theory.function.conditional_expectation.real: 'No'
-measure_theory.function.conditional_expectation.unique: No mathlib4#5008 d8bbb04e2d2a44596798a9207ceefc0fb236e41e
+measure_theory.function.conditional_expectation.unique: Yes mathlib4#5008 d8bbb04e2d2a44596798a9207ceefc0fb236e41e
 measure_theory.function.continuous_map_dense: Yes mathlib4#4760 e0736bb5b48bdadbca19dbd857e12bee38ccfbb8
 measure_theory.function.convergence_in_measure: Yes mathlib4#4484 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 measure_theory.function.egorov: Yes mathlib4#4333 f2ce6086713c78a7f880485f7917ea547a215982

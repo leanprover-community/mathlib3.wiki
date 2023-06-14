@@ -14901,14 +14901,9 @@ measure_theory.function.conditional_expectation.indicator:
 measure_theory.function.conditional_expectation.real:
   ported: false
 measure_theory.function.conditional_expectation.unique:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Function/ConditionalExpectation/Unique.lean
   mathlib4_pr: 5008
-  ported: false
+  ported: true
   source:
     commit: d8bbb04e2d2a44596798a9207ceefc0fb236e41e
     repo: leanprover-community/mathlib
@@ -16674,8 +16669,8 @@ order.hom.lattice:
   mathlib4_pr: 1636
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3918
