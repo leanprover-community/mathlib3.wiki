@@ -3023,8 +3023,6 @@ algebraic_geometry.Scheme:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/AlgebraicGeometry/Scheme.lean
   mathlib4_pr: 5040
   ported: false
@@ -3420,6 +3418,8 @@ analysis.analytic.inverse:
     name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Analytic/Inverse.lean
   mathlib4_pr: 5032
   ported: false
@@ -19534,10 +19534,10 @@ topology.filter:
     repo: leanprover-community/mathlib
 topology.gluing:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Gluing.lean
   mathlib4_pr: 3987
   ported: false
