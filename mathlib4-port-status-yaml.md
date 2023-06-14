@@ -12799,7 +12799,12 @@ geometry.euclidean.sphere.power:
     commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
     repo: leanprover-community/mathlib
 geometry.euclidean.sphere.ptolemy:
-  ported: false
+  mathlib4_file: Mathlib/Geometry/Euclidean/Sphere/Ptolemy.lean
+  mathlib4_pr: 5037
+  ported: true
+  source:
+    commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
+    repo: leanprover-community/mathlib
 geometry.euclidean.sphere.second_inter:
   mathlib4_file: Mathlib/Geometry/Euclidean/Sphere/SecondInter.lean
   mathlib4_pr: 4419
