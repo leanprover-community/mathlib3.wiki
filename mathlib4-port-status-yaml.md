@@ -1391,6 +1391,17 @@ algebra.hom.embedding:
 algebra.hom.equiv.basic:
   mathlib4_file: Mathlib/Algebra/Hom/Equiv/Basic.lean
   mathlib4_pr: 835
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: acff3f
+      name: easy
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5057
   ported: true
   source:
     commit: 67f362670ed961bcb80239dc40ca18bcd4289c77
@@ -4537,6 +4548,8 @@ analysis.inner_product_space.projection:
     repo: leanprover-community/mathlib
 analysis.inner_product_space.rayleigh:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/Rayleigh.lean
@@ -13487,6 +13500,17 @@ group_theory.subsemigroup.basic:
 group_theory.subsemigroup.center:
   mathlib4_file: Mathlib/GroupTheory/Subsemigroup/Center.lean
   mathlib4_pr: 1278
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: acff3f
+      name: easy
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5057
   ported: true
   source:
     commit: a437a2499163d85d670479f69f625f461cc5fef9
@@ -18901,6 +18925,17 @@ topology.algebra.module.weak_dual:
 topology.algebra.monoid:
   mathlib4_file: Mathlib/Topology/Algebra/Monoid.lean
   mathlib4_pr: 2245
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: acff3f
+      name: easy
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5057
   ported: true
   source:
     commit: 6efec6bb9fcaed3cf1baaddb2eaadd8a2a06679c
