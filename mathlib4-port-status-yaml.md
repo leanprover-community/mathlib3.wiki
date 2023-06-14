@@ -4548,18 +4548,28 @@ analysis.inner_product_space.projection:
     repo: leanprover-community/mathlib
 analysis.inner_product_space.rayleigh:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/Rayleigh.lean
-  mathlib4_pr: 4920
+  mathlib4_pr: 5058
   ported: false
   source:
     commit: 6b0169218d01f2837d79ea2784882009a0da1aa1
     repo: leanprover-community/mathlib
 analysis.inner_product_space.spectrum:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/InnerProductSpace/Spectrum.lean
+  mathlib4_pr: 5058
   ported: false
+  source:
+    commit: 6b0169218d01f2837d79ea2784882009a0da1aa1
+    repo: leanprover-community/mathlib
 analysis.inner_product_space.symmetric:
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/Symmetric.lean
   mathlib4_pr: 4367
