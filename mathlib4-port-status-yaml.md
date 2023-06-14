@@ -5978,8 +5978,6 @@ category_theory.closed.cartesian:
     repo: leanprover-community/mathlib
 category_theory.closed.functor:
   labels:
-  - color: cc317c
-    name: help-wanted
   - color: bfd4f2
     name: delegated
   - color: 006B75
