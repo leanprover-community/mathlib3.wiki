@@ -16297,7 +16297,12 @@ order.category.BoolAlg:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
     repo: leanprover-community/mathlib
 order.category.CompleteLat:
-  ported: false
+  mathlib4_file: Mathlib/Order/Category/CompleteLatCat.lean
+  mathlib4_pr: 5019
+  ported: true
+  source:
+    commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
+    repo: leanprover-community/mathlib
 order.category.DistLat:
   mathlib4_file: Mathlib/Order/Category/DistLatCat.lean
   mathlib4_pr: 3458
@@ -20299,10 +20304,12 @@ topology.sheaves.local_predicate:
     repo: leanprover-community/mathlib
 topology.sheaves.locally_surjective:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/Sheaves/LocallySurjective.lean
   mathlib4_pr: 4980
   ported: false
