@@ -10774,7 +10774,7 @@ data.nat.nth:
   mathlib4_pr: 2297
   ported: false
   source:
-    commit: 52fa514ec337dd970d71d8de8d0fd68b455a1e54
+    commit: 7fdd4f3746cb059edfdb5d52cba98f66fce418c0
     repo: leanprover-community/mathlib
 data.nat.order.basic:
   mathlib4_file: Mathlib/Data/Nat/Order/Basic.lean
@@ -12707,10 +12707,10 @@ geometry.euclidean.angle.oriented.basic:
     repo: leanprover-community/mathlib
 geometry.euclidean.angle.oriented.right_angle:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Geometry/Euclidean/Angle/Oriented/RightAngle.lean
   mathlib4_pr: 5043
   ported: false
@@ -12763,8 +12763,8 @@ geometry.euclidean.basic:
     repo: leanprover-community/mathlib
 geometry.euclidean.circumcenter:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Geometry/Euclidean/Circumcenter.lean
