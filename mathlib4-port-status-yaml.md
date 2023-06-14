@@ -9445,6 +9445,15 @@ data.fintype.array:
 data.fintype.basic:
   mathlib4_file: Mathlib/Data/Fintype/Basic.lean
   mathlib4_pr: 429
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5034
   ported: true
   source:
     commit: d78597269638367c3863d40d45108f52207e03cf
@@ -12616,16 +12625,9 @@ field_theory.mv_polynomial:
 field_theory.normal:
   mathlib4_file: Mathlib/FieldTheory/Normal.lean
   mathlib4_pr: 4856
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5022
   ported: true
   source:
-    commit: df76f43357840485b9d04ed5dee5ab115d420e87
+    commit: 9fb8964792b4237dac6200193a0d533f1b3f7423
     repo: leanprover-community/mathlib
 field_theory.perfect_closure:
   mathlib4_file: Mathlib/FieldTheory/PerfectClosure.lean
@@ -12661,8 +12663,6 @@ field_theory.separable_degree:
     repo: leanprover-community/mathlib
 field_theory.splitting_field.construction:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -12676,16 +12676,9 @@ field_theory.splitting_field.construction:
 field_theory.splitting_field.is_splitting_field:
   mathlib4_file: Mathlib/FieldTheory/SplittingField/IsSplittingField.lean
   mathlib4_pr: 4714
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5022
   ported: true
   source:
-    commit: df76f43357840485b9d04ed5dee5ab115d420e87
+    commit: 9fb8964792b4237dac6200193a0d533f1b3f7423
     repo: leanprover-community/mathlib
 field_theory.subfield:
   mathlib4_file: Mathlib/FieldTheory/Subfield.lean
@@ -12716,14 +12709,9 @@ geometry.euclidean.angle.oriented.basic:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
 geometry.euclidean.angle.oriented.right_angle:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Geometry/Euclidean/Angle/Oriented/RightAngle.lean
   mathlib4_pr: 5043
-  ported: false
+  ported: true
   source:
     commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
     repo: leanprover-community/mathlib
@@ -12735,7 +12723,19 @@ geometry.euclidean.angle.oriented.rotation:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
 geometry.euclidean.angle.sphere:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Geometry/Euclidean/Angle/Sphere.lean
+  mathlib4_pr: 5054
   ported: false
+  source:
+    commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
+    repo: leanprover-community/mathlib
 geometry.euclidean.angle.unoriented.affine:
   mathlib4_file: Mathlib/Geometry/Euclidean/Angle/Unoriented/Affine.lean
   mathlib4_pr: 4400
@@ -12772,14 +12772,9 @@ geometry.euclidean.basic:
     commit: 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
     repo: leanprover-community/mathlib
 geometry.euclidean.circumcenter:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Geometry/Euclidean/Circumcenter.lean
   mathlib4_pr: 4446
-  ported: false
+  ported: true
   source:
     commit: 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
     repo: leanprover-community/mathlib

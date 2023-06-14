@@ -1881,7 +1881,7 @@ field_theory.minpoly.basic: Yes mathlib4#4216 df0098f0db291900600f32070f6abb3e17
 field_theory.minpoly.field: Yes mathlib4#4232 cbdf7b565832144d024caa5a550117c6df0204a5
 field_theory.minpoly.is_integrally_closed: 'No'
 field_theory.mv_polynomial: Yes mathlib4#3372 039a089d2a4b93c761b234f3e5f5aeb752bac60f
-field_theory.normal: Yes mathlib4#4856 df76f43357840485b9d04ed5dee5ab115d420e87
+field_theory.normal: Yes mathlib4#4856 9fb8964792b4237dac6200193a0d533f1b3f7423
 field_theory.perfect_closure: Yes mathlib4#2879 70fd9563a21e7b963887c9360bd29b2393e6225a
 field_theory.polynomial_galois_group: 'No'
 field_theory.primitive_element: 'No'
@@ -1889,20 +1889,20 @@ field_theory.ratfunc: Yes mathlib4#4293 67237461d7cbf410706a6a06f4d40cbb594c32dc
 field_theory.separable: Yes mathlib4#4272 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 field_theory.separable_degree: Yes mathlib4#4287 d11893b411025250c8e61ff2f12ccbd7ee35ab15
 field_theory.splitting_field.construction: No mathlib4#4891 df76f43357840485b9d04ed5dee5ab115d420e87
-field_theory.splitting_field.is_splitting_field: Yes mathlib4#4714 df76f43357840485b9d04ed5dee5ab115d420e87
+field_theory.splitting_field.is_splitting_field: Yes mathlib4#4714 9fb8964792b4237dac6200193a0d533f1b3f7423
 field_theory.subfield: Yes mathlib4#2395 28aa996fc6fb4317f0083c4e6daf79878d81be33
 field_theory.tower: Yes mathlib4#3716 c7bce2818663f456335892ddbdd1809f111a5b72
 geometry.euclidean.angle.oriented.affine: Yes mathlib4#5016 46b633fd842bef9469441c0209906f6dddd2b4f5
 geometry.euclidean.angle.oriented.basic: Yes mathlib4#4966 f0c8bf9245297a541f468be517f1bde6195105e9
-geometry.euclidean.angle.oriented.right_angle: No mathlib4#5043 46b633fd842bef9469441c0209906f6dddd2b4f5
+geometry.euclidean.angle.oriented.right_angle: Yes mathlib4#5043 46b633fd842bef9469441c0209906f6dddd2b4f5
 geometry.euclidean.angle.oriented.rotation: Yes mathlib4#5009 f0c8bf9245297a541f468be517f1bde6195105e9
-geometry.euclidean.angle.sphere: 'No'
+geometry.euclidean.angle.sphere: No mathlib4#5054 46b633fd842bef9469441c0209906f6dddd2b4f5
 geometry.euclidean.angle.unoriented.affine: Yes mathlib4#4400 46b633fd842bef9469441c0209906f6dddd2b4f5
 geometry.euclidean.angle.unoriented.basic: Yes mathlib4#4376 46b633fd842bef9469441c0209906f6dddd2b4f5
 geometry.euclidean.angle.unoriented.conformal: Yes mathlib4#4397 46b633fd842bef9469441c0209906f6dddd2b4f5
 geometry.euclidean.angle.unoriented.right_angle: Yes mathlib4#4767 46b633fd842bef9469441c0209906f6dddd2b4f5
 geometry.euclidean.basic: Yes mathlib4#4406 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
-geometry.euclidean.circumcenter: No mathlib4#4446 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
+geometry.euclidean.circumcenter: Yes mathlib4#4446 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
 geometry.euclidean.inversion: Yes mathlib4#4375 46b633fd842bef9469441c0209906f6dddd2b4f5
 geometry.euclidean.monge_point: 'No'
 geometry.euclidean.sphere.basic: Yes mathlib4#4408 46b633fd842bef9469441c0209906f6dddd2b4f5
