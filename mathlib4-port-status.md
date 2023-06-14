@@ -79,7 +79,7 @@ algebra.big_operators.ring_equiv: Yes mathlib4#1647 008205aa645b3f194c1da47025c5
 algebra.bounds: Yes mathlib4#1452 dd71334db81d0bd444af1ee339a29298bef40734
 algebra.category.Algebra.basic: No mathlib4#4504 79ffb5563b56fefdea3d60b5736dad168a9494ab
 algebra.category.Algebra.limits: 'No'
-algebra.category.BoolRing: 'No'
+algebra.category.BoolRing: No mathlib4#5053 67779f73e572fd1fec2218648b2078d167d16c0a
 algebra.category.Group.Z_Module_equivalence: Yes mathlib4#3732 bf1b813e20e108e8868341ca94bb3404a2506ae5
 algebra.category.Group.abelian: Yes mathlib4#4380 f7baecbb54bd0f24f228576f97b1752fc3c9b318
 algebra.category.Group.adjunctions: 'No'
@@ -2452,17 +2452,17 @@ order.bounded: Yes mathlib4#1042 aba57d4d3dae35460225919dcd82fe91355162f9
 order.bounded_order: Yes mathlib4#697 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 order.bounds.basic: Yes mathlib4#1040 3310acfa9787aa171db6d4cba3945f6f275fe9f2
 order.bounds.order_iso: Yes mathlib4#1063 a59dad53320b73ef180174aae867addd707ef00e
-order.category.BddDistLat: No mathlib4#5052 e8ac6315bcfcbaf2d19a046719c3b553206dac75
-order.category.BddLat: No mathlib4#5052 7581030920af3dcb241d1df0e36f6ec8289dd6be
+order.category.BddDistLat: No mathlib4#5053 e8ac6315bcfcbaf2d19a046719c3b553206dac75
+order.category.BddLat: No mathlib4#5053 7581030920af3dcb241d1df0e36f6ec8289dd6be
 order.category.BddOrd: Yes mathlib4#4984 e8ac6315bcfcbaf2d19a046719c3b553206dac75
-order.category.BoolAlg: No mathlib4#5052 e8ac6315bcfcbaf2d19a046719c3b553206dac75
+order.category.BoolAlg: No mathlib4#5053 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.CompleteLat: No mathlib4#5019 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.DistLat: Yes mathlib4#3458 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.FinBddDistLat: No mathlib4#5052 937b1c59c58710ef8ed91f8727ef402d49d621a2
 order.category.FinBoolAlg: No mathlib4#5052 937b1c59c58710ef8ed91f8727ef402d49d621a2
 order.category.FinPartOrd: Yes mathlib4#3831 937b1c59c58710ef8ed91f8727ef402d49d621a2
 order.category.Frm: Yes mathlib4#3970 e8ac6315bcfcbaf2d19a046719c3b553206dac75
-order.category.HeytAlg: No mathlib4#5052 e8ac6315bcfcbaf2d19a046719c3b553206dac75
+order.category.HeytAlg: No mathlib4#5053 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.Lat: Yes mathlib4#3268 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.LinOrd: Yes mathlib4#3281 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.NonemptyFinLinOrd: Yes mathlib4#3282 fa4a805d16a9cd9c96e0f8edeb57dc5a07af1a19

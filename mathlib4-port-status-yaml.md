@@ -292,7 +292,19 @@ algebra.category.Algebra.basic:
 algebra.category.Algebra.limits:
   ported: false
 algebra.category.BoolRing:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Category/BoolRingCat.lean
+  mathlib4_pr: 5053
   ported: false
+  source:
+    commit: 67779f73e572fd1fec2218648b2078d167d16c0a
+    repo: leanprover-community/mathlib
 algebra.category.Group.Z_Module_equivalence:
   mathlib4_file: Mathlib/Algebra/Category/GroupCat/ZModuleEquivalence.lean
   mathlib4_pr: 3732
@@ -16196,28 +16208,28 @@ order.bounds.order_iso:
     repo: leanprover-community/mathlib
 order.category.BddDistLat:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Order/Category/BddDistLatCat.lean
-  mathlib4_pr: 5052
+  mathlib4_pr: 5053
   ported: false
   source:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
     repo: leanprover-community/mathlib
 order.category.BddLat:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Order/Category/BddLatCat.lean
-  mathlib4_pr: 5052
+  mathlib4_pr: 5053
   ported: false
   source:
     commit: 7581030920af3dcb241d1df0e36f6ec8289dd6be
@@ -16231,14 +16243,14 @@ order.category.BddOrd:
     repo: leanprover-community/mathlib
 order.category.BoolAlg:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Order/Category/BoolAlgCat.lean
-  mathlib4_pr: 5052
+  mathlib4_pr: 5053
   ported: false
   source:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
@@ -16308,14 +16320,14 @@ order.category.Frm:
     repo: leanprover-community/mathlib
 order.category.HeytAlg:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Order/Category/HeytAlgCat.lean
-  mathlib4_pr: 5052
+  mathlib4_pr: 5053
   ported: false
   source:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
