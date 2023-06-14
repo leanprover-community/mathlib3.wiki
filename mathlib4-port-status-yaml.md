@@ -13496,7 +13496,7 @@ lean_core.data.dlist:
     name: mathlib-port
   - color: E96E5B
     name: awaiting-CI
-  mathlib4_file: Mathlib/Init/Data/DList.lean
+  mathlib4_file: Mathlib/Data/DList/Defs.lean
   mathlib4_pr: 1498
   ported: false
   source:
