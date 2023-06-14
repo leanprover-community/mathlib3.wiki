@@ -4021,10 +4021,12 @@ analysis.complex.locally_uniform_limit:
     repo: leanprover-community/mathlib
 analysis.complex.open_mapping:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/Complex/OpenMapping.lean
   mathlib4_pr: 5050
   ported: false
