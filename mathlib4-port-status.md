@@ -1907,9 +1907,9 @@ geometry.euclidean.inversion: Yes mathlib4#4375 46b633fd842bef9469441c0209906f6d
 geometry.euclidean.monge_point: 'No'
 geometry.euclidean.sphere.basic: Yes mathlib4#4408 46b633fd842bef9469441c0209906f6dddd2b4f5
 geometry.euclidean.sphere.power: Yes mathlib4#4418 46b633fd842bef9469441c0209906f6dddd2b4f5
-geometry.euclidean.sphere.ptolemy: 'No'
+geometry.euclidean.sphere.ptolemy: No mathlib4#5037 46b633fd842bef9469441c0209906f6dddd2b4f5
 geometry.euclidean.sphere.second_inter: Yes mathlib4#4419 46b633fd842bef9469441c0209906f6dddd2b4f5
-geometry.euclidean.triangle: 'No'
+geometry.euclidean.triangle: No mathlib4#5037 46b633fd842bef9469441c0209906f6dddd2b4f5
 geometry.manifold.algebra.left_invariant_derivation: 'No'
 geometry.manifold.algebra.lie_group: 'No'
 geometry.manifold.algebra.monoid: 'No'
