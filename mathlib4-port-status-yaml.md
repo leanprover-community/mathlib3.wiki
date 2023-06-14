@@ -1803,8 +1803,6 @@ algebra.lie.weights:
     name: delegated
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/Lie/Weights.lean
   mathlib4_pr: 4988
   ported: false
@@ -5962,6 +5960,8 @@ category_theory.closed.functor:
   labels:
   - color: cc317c
     name: help-wanted
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Closed/Functor.lean
