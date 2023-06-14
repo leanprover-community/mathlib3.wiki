@@ -3427,14 +3427,9 @@ analysis.analytic.inverse:
     commit: 284fdd2962e67d2932fa3a79ce19fcf92d38e228
     repo: leanprover-community/mathlib
 analysis.analytic.isolated_zeros:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Analytic/IsolatedZeros.lean
   mathlib4_pr: 5038
-  ported: false
+  ported: true
   source:
     commit: a3209ddf94136d36e5e5c624b10b2a347cc9d090
     repo: leanprover-community/mathlib
