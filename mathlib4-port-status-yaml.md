@@ -4408,6 +4408,8 @@ analysis.convex.uniform:
     repo: leanprover-community/mathlib
 analysis.convolution:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Convolution.lean
