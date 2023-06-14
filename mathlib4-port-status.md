@@ -2950,7 +2950,7 @@ topology.continuous_function.basic: Yes mathlib4#2053 55d771df074d0dd020139ee1cd
 topology.continuous_function.bounded: Yes mathlib4#4075 5dc275ec639221ca4d5f56938eb966f6ad9bc89f
 topology.continuous_function.cocompact_map: Yes mathlib4#2130 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 topology.continuous_function.compact: Yes mathlib4#4183 d3af0609f6db8691dffdc3e1fb7feb7da72698f2
-topology.continuous_function.ideals: No mathlib4#4852 c2258f7bf086b17eac0929d635403780c39e239f
+topology.continuous_function.ideals: Yes mathlib4#4852 c2258f7bf086b17eac0929d635403780c39e239f
 topology.continuous_function.locally_constant: Yes mathlib4#3877 f0339374016bccf700da0b2e0129d107c4346521
 topology.continuous_function.ordered: Yes mathlib4#2448 84dc0bd6619acaea625086d6f53cb35cdd554219
 topology.continuous_function.polynomial: Yes mathlib4#3881 a148d797a1094ab554ad4183a4ad6f130358ef64

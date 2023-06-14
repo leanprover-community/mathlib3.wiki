@@ -19330,14 +19330,9 @@ topology.continuous_function.compact:
     commit: d3af0609f6db8691dffdc3e1fb7feb7da72698f2
     repo: leanprover-community/mathlib
 topology.continuous_function.ideals:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/ContinuousFunction/Ideals.lean
   mathlib4_pr: 4852
-  ported: false
+  ported: true
   source:
     commit: c2258f7bf086b17eac0929d635403780c39e239f
     repo: leanprover-community/mathlib
