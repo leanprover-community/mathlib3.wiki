@@ -12667,10 +12667,10 @@ field_theory.tower:
     repo: leanprover-community/mathlib
 geometry.euclidean.angle.oriented.affine:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Geometry/Euclidean/Angle/Oriented/Affine.lean
   mathlib4_pr: 5016
   ported: false
