@@ -3433,17 +3433,7 @@ analysis.analytic.radius_liminf:
     commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
     repo: leanprover-community/mathlib
 analysis.analytic.uniqueness:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Analysis/Analytic/Uniqueness.lean
-  mathlib4_pr: 5029
   ported: false
-  source:
-    commit: a3209ddf94136d36e5e5c624b10b2a347cc9d090
-    repo: leanprover-community/mathlib
 analysis.asymptotics.asymptotic_equivalent:
   mathlib4_file: Mathlib/Analysis/Asymptotics/AsymptoticEquivalent.lean
   mathlib4_pr: 3417
@@ -8637,8 +8627,6 @@ control.monad.basic:
     repo: leanprover-community/mathlib
 control.monad.cont:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Control/Monad/Cont.lean
@@ -12667,8 +12655,6 @@ field_theory.tower:
     repo: leanprover-community/mathlib
 geometry.euclidean.angle.oriented.affine:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -12690,8 +12676,6 @@ geometry.euclidean.angle.oriented.right_angle:
   ported: false
 geometry.euclidean.angle.oriented.rotation:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -17124,17 +17108,7 @@ probability.kernel.measurable_integral:
     commit: 28b2a92f2996d28e580450863c130955de0ed398
     repo: leanprover-community/mathlib
 probability.kernel.with_density:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Probability/Kernel/WithDensity.lean
-  mathlib4_pr: 5027
   ported: false
-  source:
-    commit: c0d694db494dd4f9aa57f2714b6e4c82b4ebc113
-    repo: leanprover-community/mathlib
 probability.martingale.basic:
   ported: false
 probability.martingale.borel_cantelli:
@@ -18134,17 +18108,7 @@ ring_theory.rees_algebra:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 ring_theory.ring_hom.finite:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/RingTheory/RingHom/Finite.lean
-  mathlib4_pr: 5013
   ported: false
-  source:
-    commit: b5aecf07a179c60b6b37c1ac9da952f3b565c785
-    repo: leanprover-community/mathlib
 ring_theory.ring_hom.finite_type:
   ported: false
 ring_theory.ring_hom.integral:
@@ -19316,13 +19280,6 @@ topology.continuous_function.algebra:
 topology.continuous_function.basic:
   mathlib4_file: Mathlib/Topology/ContinuousFunction/Basic.lean
   mathlib4_pr: 2053
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4939
   ported: true
   source:
     commit: 55d771df074d0dd020139ee1cd4b95521422df9f
@@ -19550,13 +19507,6 @@ topology.homotopy.equiv:
 topology.homotopy.homotopy_group:
   mathlib4_file: Mathlib/Topology/Homotopy/HomotopyGroup.lean
   mathlib4_pr: 4485
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4939
   ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
@@ -20331,13 +20281,6 @@ topology.stone_cech:
 topology.subset_properties:
   mathlib4_file: Mathlib/Topology/SubsetProperties.lean
   mathlib4_pr: 1913
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4939
   ported: true
   source:
     commit: 76f9c990d4b7c3dd26b87c4c4b51759e249d9e66

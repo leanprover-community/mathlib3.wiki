@@ -542,7 +542,7 @@ analysis.analytic.inverse: No mathlib4#5032 284fdd2962e67d2932fa3a79ce19fcf92d38
 analysis.analytic.isolated_zeros: 'No'
 analysis.analytic.linear: Yes mathlib4#4566 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.analytic.radius_liminf: Yes mathlib4#4559 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
-analysis.analytic.uniqueness: No mathlib4#5029 a3209ddf94136d36e5e5c624b10b2a347cc9d090
+analysis.analytic.uniqueness: 'No'
 analysis.asymptotics.asymptotic_equivalent: Yes mathlib4#3417 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.asymptotics.asymptotics: Yes mathlib4#3393 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.asymptotics.specific_asymptotics: Yes mathlib4#3420 f2ce6086713c78a7f880485f7917ea547a215982
@@ -2595,7 +2595,7 @@ probability.kernel.disintegration: 'No'
 probability.kernel.integral_comp_prod: 'No'
 probability.kernel.invariance: 'No'
 probability.kernel.measurable_integral: Yes mathlib4#4884 28b2a92f2996d28e580450863c130955de0ed398
-probability.kernel.with_density: No mathlib4#5027 c0d694db494dd4f9aa57f2714b6e4c82b4ebc113
+probability.kernel.with_density: 'No'
 probability.martingale.basic: 'No'
 probability.martingale.borel_cantelli: 'No'
 probability.martingale.centering: 'No'
@@ -2767,7 +2767,7 @@ ring_theory.principal_ideal_domain: Yes mathlib4#3012 6010cf523816335f7bae7f8584
 ring_theory.quotient_nilpotent: Yes mathlib4#3293 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 ring_theory.quotient_noetherian: Yes mathlib4#3308 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 ring_theory.rees_algebra: Yes mathlib4#3252 70fd9563a21e7b963887c9360bd29b2393e6225a
-ring_theory.ring_hom.finite: No mathlib4#5013 b5aecf07a179c60b6b37c1ac9da952f3b565c785
+ring_theory.ring_hom.finite: 'No'
 ring_theory.ring_hom.finite_type: 'No'
 ring_theory.ring_hom.integral: Yes mathlib4#5004 a7c017d750512a352b623b1824d75da5998457d0
 ring_theory.ring_hom.surjective: 'No'
