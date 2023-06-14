@@ -468,7 +468,7 @@ algebra.tropical.lattice: Yes mathlib4#1349 6d0adfa76594f304b4650d098273d4366ede
 algebraic_geometry.AffineScheme: 'No'
 algebraic_geometry.Gamma_Spec_adjunction: 'No'
 algebraic_geometry.Scheme: 'No'
-algebraic_geometry.Spec: 'No'
+algebraic_geometry.Spec: Yes mathlib4#4599 f0c8bf9245297a541f468be517f1bde6195105e9
 algebraic_geometry.elliptic_curve.point: 'No'
 algebraic_geometry.elliptic_curve.weierstrass: 'No'
 algebraic_geometry.function_field: 'No'
@@ -696,7 +696,7 @@ analysis.inner_product_space.orientation: Yes mathlib4#4503 bd65478311e4dfd41f48
 analysis.inner_product_space.orthogonal: Yes mathlib4#4363 f0c8bf9245297a541f468be517f1bde6195105e9
 analysis.inner_product_space.pi_L2: Yes mathlib4#4420 13bce9a6b6c44f6b4c91ac1c1d2a816e2533d395
 analysis.inner_product_space.positive: Yes mathlib4#4553 caa58cbf5bfb7f81ccbaca4e8b8ac4bc2b39cc1c
-analysis.inner_product_space.projection: Yes mathlib4#4393 67e606eaea14c7854bdc556bd53d98aefdf76ec0
+analysis.inner_product_space.projection: Yes mathlib4#4393 0b7c740e25651db0ba63648fbae9f9d6f941e31b
 analysis.inner_product_space.rayleigh: No mathlib4#4920 6b0169218d01f2837d79ea2784882009a0da1aa1
 analysis.inner_product_space.spectrum: 'No'
 analysis.inner_product_space.symmetric: Yes mathlib4#4367 3f655f5297b030a87d641ad4e825af8d9679eb0b

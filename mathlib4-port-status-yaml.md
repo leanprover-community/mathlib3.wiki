@@ -3020,7 +3020,12 @@ algebraic_geometry.Gamma_Spec_adjunction:
 algebraic_geometry.Scheme:
   ported: false
 algebraic_geometry.Spec:
-  ported: false
+  mathlib4_file: Mathlib/AlgebraicGeometry/Spec.lean
+  mathlib4_pr: 4599
+  ported: true
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 algebraic_geometry.elliptic_curve.point:
   ported: false
 algebraic_geometry.elliptic_curve.weierstrass:
@@ -4484,7 +4489,7 @@ analysis.inner_product_space.projection:
   mathlib4_pr: 4393
   ported: true
   source:
-    commit: 67e606eaea14c7854bdc556bd53d98aefdf76ec0
+    commit: 0b7c740e25651db0ba63648fbae9f9d6f941e31b
     repo: leanprover-community/mathlib
 analysis.inner_product_space.rayleigh:
   labels:
