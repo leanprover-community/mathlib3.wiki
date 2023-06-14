@@ -542,7 +542,7 @@ analysis.analytic.inverse: No mathlib4#5032 284fdd2962e67d2932fa3a79ce19fcf92d38
 analysis.analytic.isolated_zeros: 'No'
 analysis.analytic.linear: Yes mathlib4#4566 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.analytic.radius_liminf: Yes mathlib4#4559 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
-analysis.analytic.uniqueness: 'No'
+analysis.analytic.uniqueness: Yes mathlib4#5029 a3209ddf94136d36e5e5c624b10b2a347cc9d090
 analysis.asymptotics.asymptotic_equivalent: Yes mathlib4#3417 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.asymptotics.asymptotics: Yes mathlib4#3393 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.asymptotics.specific_asymptotics: Yes mathlib4#3420 f2ce6086713c78a7f880485f7917ea547a215982
@@ -1895,7 +1895,7 @@ field_theory.tower: Yes mathlib4#3716 c7bce2818663f456335892ddbdd1809f111a5b72
 geometry.euclidean.angle.oriented.affine: No mathlib4#5016 46b633fd842bef9469441c0209906f6dddd2b4f5
 geometry.euclidean.angle.oriented.basic: Yes mathlib4#4966 f0c8bf9245297a541f468be517f1bde6195105e9
 geometry.euclidean.angle.oriented.right_angle: 'No'
-geometry.euclidean.angle.oriented.rotation: No mathlib4#5016 f0c8bf9245297a541f468be517f1bde6195105e9
+geometry.euclidean.angle.oriented.rotation: Yes mathlib4#5009 f0c8bf9245297a541f468be517f1bde6195105e9
 geometry.euclidean.angle.sphere: 'No'
 geometry.euclidean.angle.unoriented.affine: Yes mathlib4#4400 46b633fd842bef9469441c0209906f6dddd2b4f5
 geometry.euclidean.angle.unoriented.basic: Yes mathlib4#4376 46b633fd842bef9469441c0209906f6dddd2b4f5
@@ -2595,7 +2595,7 @@ probability.kernel.disintegration: 'No'
 probability.kernel.integral_comp_prod: 'No'
 probability.kernel.invariance: 'No'
 probability.kernel.measurable_integral: Yes mathlib4#4884 28b2a92f2996d28e580450863c130955de0ed398
-probability.kernel.with_density: 'No'
+probability.kernel.with_density: Yes mathlib4#5027 c0d694db494dd4f9aa57f2714b6e4c82b4ebc113
 probability.martingale.basic: 'No'
 probability.martingale.borel_cantelli: 'No'
 probability.martingale.centering: 'No'
@@ -2767,7 +2767,7 @@ ring_theory.principal_ideal_domain: Yes mathlib4#3012 6010cf523816335f7bae7f8584
 ring_theory.quotient_nilpotent: Yes mathlib4#3293 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 ring_theory.quotient_noetherian: Yes mathlib4#3308 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 ring_theory.rees_algebra: Yes mathlib4#3252 70fd9563a21e7b963887c9360bd29b2393e6225a
-ring_theory.ring_hom.finite: 'No'
+ring_theory.ring_hom.finite: Yes mathlib4#5013 b5aecf07a179c60b6b37c1ac9da952f3b565c785
 ring_theory.ring_hom.finite_type: 'No'
 ring_theory.ring_hom.integral: Yes mathlib4#5004 a7c017d750512a352b623b1824d75da5998457d0
 ring_theory.ring_hom.surjective: 'No'
@@ -2867,7 +2867,7 @@ topology.algebra.infinite_sum.order: Yes mathlib4#2644 32253a1a1071173b33dc7d6a2
 topology.algebra.infinite_sum.real: Yes mathlib4#2673 9a59dcb7a2d06bf55da57b9030169219980660cd
 topology.algebra.infinite_sum.ring: Yes mathlib4#2640 9a59dcb7a2d06bf55da57b9030169219980660cd
 topology.algebra.localization: Yes mathlib4#2802 9a59dcb7a2d06bf55da57b9030169219980660cd
-topology.algebra.module.basic: Yes mathlib4#2983 f430769b562e0cedef59ee1ed968d67e0e0c86ba
+topology.algebra.module.basic: Yes mathlib4#2983 e354e865255654389cc46e6032160238df2e0f40
 topology.algebra.module.character_space: Yes mathlib4#4819 a148d797a1094ab554ad4183a4ad6f130358ef64
 topology.algebra.module.determinant: Yes mathlib4#3766 4b262b8463002087e407be07080b91d213361e64
 topology.algebra.module.finite_dimension: Yes mathlib4#3796 9425b6f8220e53b059f5a4904786c3c4b50fc057
@@ -2977,7 +2977,7 @@ topology.homotopy.H_spaces: Yes mathlib4#4334 729d23f9e1640e1687141be89b106d3c8f
 topology.homotopy.basic: Yes mathlib4#2825 11c53f174270aa43140c0b26dabce5fc4a253e80
 topology.homotopy.contractible: Yes mathlib4#3960 16728b3064a1751103e1dc2815ed8d00560e0d87
 topology.homotopy.equiv: Yes mathlib4#2919 3d7987cda72abc473c7cdbbb075170e9ac620042
-topology.homotopy.homotopy_group: Yes mathlib4#4485 f2ce6086713c78a7f880485f7917ea547a215982
+topology.homotopy.homotopy_group: Yes mathlib4#4485 4c3e1721c58ef9087bbc2c8c38b540f70eda2e53
 topology.homotopy.path: Yes mathlib4#3186 bb9d1c5085e0b7ea619806a68c5021927cecb2a6
 topology.homotopy.product: No mathlib4#3961 6a51706df6baee825ace37c94dc9f75b64d7f035
 topology.inseparable: Yes mathlib4#1908 bcfa726826abd57587355b4b5b7e78ad6527b7e4
@@ -3084,7 +3084,7 @@ topology.shrinking_lemma: Yes mathlib4#2068 4c19a16e4b705bf135cf9a80ac18fcc99c43
 topology.sober: Yes mathlib4#2134 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 topology.spectral.hom: Yes mathlib4#2127 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.stone_cech: Yes mathlib4#2147 0a0ec35061ed9960bf0e7ffb0335f44447b58977
-topology.subset_properties: Yes mathlib4#1913 76f9c990d4b7c3dd26b87c4c4b51759e249d9e66
+topology.subset_properties: Yes mathlib4#1913 4c3e1721c58ef9087bbc2c8c38b540f70eda2e53
 topology.support: Yes mathlib4#2002 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 topology.tactic: Yes mathlib4#2481 79abf670d5f946912964c232736e97a761f29ebb Contains
   the `continuity` tactic, which is now in `Tactic.Continuity`

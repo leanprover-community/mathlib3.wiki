@@ -3433,7 +3433,12 @@ analysis.analytic.radius_liminf:
     commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
     repo: leanprover-community/mathlib
 analysis.analytic.uniqueness:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Analytic/Uniqueness.lean
+  mathlib4_pr: 5029
+  ported: true
+  source:
+    commit: a3209ddf94136d36e5e5c624b10b2a347cc9d090
+    repo: leanprover-community/mathlib
 analysis.asymptotics.asymptotic_equivalent:
   mathlib4_file: Mathlib/Analysis/Asymptotics/AsymptoticEquivalent.lean
   mathlib4_pr: 3417
@@ -11811,6 +11816,13 @@ data.set.equitable:
 data.set.finite:
   mathlib4_file: Mathlib/Data/Set/Finite.lean
   mathlib4_pr: 1734
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5034
   ported: true
   source:
     commit: 5bb9fffd23f9f65b367f5d451da18cc60bf47335
@@ -12675,14 +12687,9 @@ geometry.euclidean.angle.oriented.basic:
 geometry.euclidean.angle.oriented.right_angle:
   ported: false
 geometry.euclidean.angle.oriented.rotation:
-  labels:
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Geometry/Euclidean/Angle/Oriented/Rotation.lean
-  mathlib4_pr: 5016
-  ported: false
+  mathlib4_pr: 5009
+  ported: true
   source:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
@@ -17108,7 +17115,12 @@ probability.kernel.measurable_integral:
     commit: 28b2a92f2996d28e580450863c130955de0ed398
     repo: leanprover-community/mathlib
 probability.kernel.with_density:
-  ported: false
+  mathlib4_file: Mathlib/Probability/Kernel/WithDensity.lean
+  mathlib4_pr: 5027
+  ported: true
+  source:
+    commit: c0d694db494dd4f9aa57f2714b6e4c82b4ebc113
+    repo: leanprover-community/mathlib
 probability.martingale.basic:
   ported: false
 probability.martingale.borel_cantelli:
@@ -18108,7 +18120,12 @@ ring_theory.rees_algebra:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 ring_theory.ring_hom.finite:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/RingHom/Finite.lean
+  mathlib4_pr: 5013
+  ported: true
+  source:
+    commit: b5aecf07a179c60b6b37c1ac9da952f3b565c785
+    repo: leanprover-community/mathlib
 ring_theory.ring_hom.finite_type:
   ported: false
 ring_theory.ring_hom.integral:
@@ -18702,7 +18719,7 @@ topology.algebra.module.basic:
   mathlib4_pr: 2983
   ported: true
   source:
-    commit: f430769b562e0cedef59ee1ed968d67e0e0c86ba
+    commit: e354e865255654389cc46e6032160238df2e0f40
     repo: leanprover-community/mathlib
 topology.algebra.module.character_space:
   mathlib4_file: Mathlib/Topology/Algebra/Module/CharacterSpace.lean
@@ -19509,7 +19526,7 @@ topology.homotopy.homotopy_group:
   mathlib4_pr: 4485
   ported: true
   source:
-    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    commit: 4c3e1721c58ef9087bbc2c8c38b540f70eda2e53
     repo: leanprover-community/mathlib
 topology.homotopy.path:
   mathlib4_file: Mathlib/Topology/Homotopy/Path.lean
@@ -20283,7 +20300,7 @@ topology.subset_properties:
   mathlib4_pr: 1913
   ported: true
   source:
-    commit: 76f9c990d4b7c3dd26b87c4c4b51759e249d9e66
+    commit: 4c3e1721c58ef9087bbc2c8c38b540f70eda2e53
     repo: leanprover-community/mathlib
 topology.support:
   mathlib4_file: Mathlib/Topology/Support.lean
