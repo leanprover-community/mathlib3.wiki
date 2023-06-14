@@ -14902,10 +14902,10 @@ measure_theory.function.conditional_expectation.real:
   ported: false
 measure_theory.function.conditional_expectation.unique:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Function/ConditionalExpectation/Unique.lean
   mathlib4_pr: 5008
   ported: false
@@ -17103,7 +17103,12 @@ probability.kernel.integral_comp_prod:
 probability.kernel.invariance:
   ported: false
 probability.kernel.measurable_integral:
-  ported: false
+  mathlib4_file: Mathlib/Probability/Kernel/MeasurableIntegral.lean
+  mathlib4_pr: 4884
+  ported: true
+  source:
+    commit: 28b2a92f2996d28e580450863c130955de0ed398
+    repo: leanprover-community/mathlib
 probability.kernel.with_density:
   ported: false
 probability.martingale.basic:
