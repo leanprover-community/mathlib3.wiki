@@ -1459,14 +1459,9 @@ algebra.hom.units:
     commit: a07d750983b94c530ab69a726862c2ab6802b38c
     repo: leanprover-community/mathlib
 algebra.homology.Module:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Homology/ModuleCat.lean
   mathlib4_pr: 5000
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
@@ -7149,14 +7144,9 @@ category_theory.monad.types:
 category_theory.monoidal.Bimod:
   ported: false
 category_theory.monoidal.CommMon_:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/CommMon_.lean
   mathlib4_pr: 5012
-  ported: false
+  ported: true
   source:
     commit: a836c6dba9bd1ee2a0cdc9af0006a596f243031c
     repo: leanprover-community/mathlib
