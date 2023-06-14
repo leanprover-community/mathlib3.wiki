@@ -3074,7 +3074,15 @@ algebraic_geometry.morphisms.universally_closed:
 algebraic_geometry.open_immersion.Scheme:
   ported: false
 algebraic_geometry.open_immersion.basic:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/AlgebraicGeometry/OpenImmersion/Basic.lean
+  mathlib4_pr: 5046
   ported: false
+  source:
+    commit: 533f62f4dd62a5aad24a04326e6e787c8f7e98b1
+    repo: leanprover-community/mathlib
 algebraic_geometry.presheafed_space:
   mathlib4_file: Mathlib/AlgebraicGeometry/PresheafedSpace.lean
   mathlib4_pr: 4093
@@ -5259,10 +5267,10 @@ analysis.special_functions.exponential:
     repo: leanprover-community/mathlib
 analysis.special_functions.gamma.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean
   mathlib4_pr: 5042
   ported: false
