@@ -19459,6 +19459,8 @@ topology.continuous_function.zero_at_infty:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/ContinuousFunction/ZeroAtInfty.lean
   mathlib4_pr: 4255
   ported: false
