@@ -1798,17 +1798,7 @@ algebra.lie.universal_enveloping:
     commit: 32b08ef840dd25ca2e47e035c5da03ce16d2dc3c
     repo: leanprover-community/mathlib
 algebra.lie.weights:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/Algebra/Lie/Weights.lean
-  mathlib4_pr: 4988
   ported: false
-  source:
-    commit: 6b0169218d01f2837d79ea2784882009a0da1aa1
-    repo: leanprover-community/mathlib
 algebra.linear_recurrence:
   mathlib4_file: Mathlib/Algebra/LinearRecurrence.lean
   mathlib4_pr: 3380
@@ -12773,8 +12763,6 @@ geometry.euclidean.sphere.power:
     repo: leanprover-community/mathlib
 geometry.euclidean.sphere.ptolemy:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -12794,8 +12782,6 @@ geometry.euclidean.sphere.second_inter:
     repo: leanprover-community/mathlib
 geometry.euclidean.triangle:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
