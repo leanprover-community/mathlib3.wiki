@@ -5258,7 +5258,19 @@ analysis.special_functions.exponential:
     commit: e1a18cad9cd462973d760af7de36b05776b8811c
     repo: leanprover-community/mathlib
 analysis.special_functions.gamma.basic:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean
+  mathlib4_pr: 5042
   ported: false
+  source:
+    commit: cca40788df1b8755d5baf17ab2f27dacc2e17acb
+    repo: leanprover-community/mathlib
 analysis.special_functions.gamma.beta:
   ported: false
 analysis.special_functions.gamma.bohr_mollerup:
