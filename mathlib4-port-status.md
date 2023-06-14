@@ -2031,7 +2031,7 @@ group_theory.torsion: Yes mathlib4#4321 1f4705ccdfe1e557fc54a0ce081a05e33d2e6240
 group_theory.transfer: Yes mathlib4#4482 56489b558d42c30f6aac5947cafc9a594f60813b
 information_theory.hamming: Yes mathlib4#2891 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 lean_core.data.buffer.parser: 'No'
-lean_core.data.dlist: No Waiting on tactic abstract
+lean_core.data.dlist: 'No'
 lean_core.data.vector: Yes mathlib4#834 _
 linear_algebra.adic_completion: Yes mathlib4#4133 2bbc7e3884ba234309d2a43b19144105a753292e
 linear_algebra.affine_space.affine_equiv: Yes mathlib4#2692 bd1fc183335ea95a9519a1630bcf901fe9326d83
@@ -2595,7 +2595,7 @@ probability.kernel.disintegration: 'No'
 probability.kernel.integral_comp_prod: 'No'
 probability.kernel.invariance: 'No'
 probability.kernel.measurable_integral: Yes mathlib4#4884 28b2a92f2996d28e580450863c130955de0ed398
-probability.kernel.with_density: 'No'
+probability.kernel.with_density: No mathlib4#5027 c0d694db494dd4f9aa57f2714b6e4c82b4ebc113
 probability.martingale.basic: 'No'
 probability.martingale.borel_cantelli: 'No'
 probability.martingale.centering: 'No'

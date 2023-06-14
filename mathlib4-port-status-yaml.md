@@ -1460,8 +1460,8 @@ algebra.hom.units:
     repo: leanprover-community/mathlib
 algebra.homology.Module:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Homology/ModuleCat.lean
@@ -3021,10 +3021,10 @@ algebraic_geometry.Scheme:
   ported: false
 algebraic_geometry.Spec:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicGeometry/Spec.lean
   mathlib4_pr: 4599
   ported: false
@@ -4484,8 +4484,8 @@ analysis.inner_product_space.projection:
   mathlib4_pr: 4393
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4699
@@ -13491,8 +13491,6 @@ information_theory.hamming:
 lean_core.data.buffer.parser:
   ported: false
 lean_core.data.dlist:
-  comment:
-    message: Waiting on tactic abstract
   ported: false
 lean_core.data.vector:
   mathlib4_file: Mathlib/Data/Vector.lean
@@ -17105,7 +17103,19 @@ probability.kernel.measurable_integral:
     commit: 28b2a92f2996d28e580450863c130955de0ed398
     repo: leanprover-community/mathlib
 probability.kernel.with_density:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Probability/Kernel/WithDensity.lean
+  mathlib4_pr: 5027
   ported: false
+  source:
+    commit: c0d694db494dd4f9aa57f2714b6e4c82b4ebc113
+    repo: leanprover-community/mathlib
 probability.martingale.basic:
   ported: false
 probability.martingale.borel_cantelli:
