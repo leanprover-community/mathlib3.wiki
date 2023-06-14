@@ -1789,8 +1789,8 @@ algebra.lie.universal_enveloping:
     repo: leanprover-community/mathlib
 algebra.lie.weights:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Lie/Weights.lean
@@ -3418,7 +3418,19 @@ analysis.analytic.radius_liminf:
     commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
     repo: leanprover-community/mathlib
 analysis.analytic.uniqueness:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/Analytic/Uniqueness.lean
+  mathlib4_pr: 5029
   ported: false
+  source:
+    commit: a3209ddf94136d36e5e5c624b10b2a347cc9d090
+    repo: leanprover-community/mathlib
 analysis.asymptotics.asymptotic_equivalent:
   mathlib4_file: Mathlib/Analysis/Asymptotics/AsymptoticEquivalent.lean
   mathlib4_pr: 3417
@@ -7123,8 +7135,8 @@ category_theory.monoidal.Bimod:
   ported: false
 category_theory.monoidal.CommMon_:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/CommMon_.lean
@@ -16665,13 +16677,6 @@ order.hom.complete_lattice:
 order.hom.lattice:
   mathlib4_file: Mathlib/Order/Hom/Lattice.lean
   mathlib4_pr: 1636
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3918
   ported: true
   source:
     commit: 9d684a893c52e1d6692a504a118bfccbae04feeb
@@ -17108,8 +17113,6 @@ probability.kernel.with_density:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Probability/Kernel/WithDensity.lean
   mathlib4_pr: 5027
   ported: false
