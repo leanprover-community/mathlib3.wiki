@@ -4623,6 +4623,8 @@ analysis.mean_inequalities_pow:
     repo: leanprover-community/mathlib
 analysis.mellin_transform:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/MellinTransform.lean
@@ -8636,8 +8638,6 @@ control.monad.cont:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Control/Monad/Cont.lean
   mathlib4_pr: 4981
   ported: false
