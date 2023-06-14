@@ -2031,7 +2031,7 @@ group_theory.torsion: Yes mathlib4#4321 1f4705ccdfe1e557fc54a0ce081a05e33d2e6240
 group_theory.transfer: Yes mathlib4#4482 56489b558d42c30f6aac5947cafc9a594f60813b
 information_theory.hamming: Yes mathlib4#2891 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 lean_core.data.buffer.parser: 'No'
-lean_core.data.dlist: 'No'
+lean_core.data.dlist: No mathlib4#1498 _
 lean_core.data.vector: Yes mathlib4#834 _
 linear_algebra.adic_completion: Yes mathlib4#4133 2bbc7e3884ba234309d2a43b19144105a753292e
 linear_algebra.affine_space.affine_equiv: Yes mathlib4#2692 bd1fc183335ea95a9519a1630bcf901fe9326d83

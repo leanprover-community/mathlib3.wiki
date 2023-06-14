@@ -13489,7 +13489,19 @@ information_theory.hamming:
 lean_core.data.buffer.parser:
   ported: false
 lean_core.data.dlist:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Init/Data/DList.lean
+  mathlib4_pr: 1498
   ported: false
+  source:
+    commit: 855e5b74e3a52a40552e8f067169d747d48743fd
+    repo: leanprover-community/lean
 lean_core.data.vector:
   mathlib4_file: Mathlib/Data/Vector.lean
   mathlib4_pr: 834
