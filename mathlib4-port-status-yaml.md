@@ -12708,8 +12708,6 @@ geometry.euclidean.angle.oriented.right_angle:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Geometry/Euclidean/Angle/Oriented/RightAngle.lean
   mathlib4_pr: 5043
   ported: false
@@ -14960,8 +14958,8 @@ measure_theory.function.conditional_expectation.condexp_L1:
   ported: false
 measure_theory.function.conditional_expectation.condexp_L2:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Function/ConditionalExpectation/CondexpL2.lean
