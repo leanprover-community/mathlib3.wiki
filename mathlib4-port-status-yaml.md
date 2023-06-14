@@ -12848,9 +12848,6 @@ geometry.manifold.cont_mdiff:
     message: 'please wait for mathlib3#19094
 
       '
-  labels:
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Geometry/Manifold/ContMDiff.lean
   mathlib4_pr: 4656
   ported: false
@@ -16201,6 +16198,8 @@ order.category.BddDistLat:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Order/Category/BddDistLatCat.lean
@@ -16213,6 +16212,8 @@ order.category.BddLat:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Order/Category/BddLatCat.lean
@@ -16232,6 +16233,8 @@ order.category.BoolAlg:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Order/Category/BoolAlgCat.lean
@@ -16265,6 +16268,8 @@ order.category.FinBddDistLat:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Order/Category/FinBddDistLatCat.lean
@@ -16277,6 +16282,8 @@ order.category.FinBoolAlg:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Order/Category/FinBoolAlgCat.lean
@@ -16303,6 +16310,8 @@ order.category.HeytAlg:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Order/Category/HeytAlgCat.lean
