@@ -1894,7 +1894,7 @@ field_theory.subfield: Yes mathlib4#2395 28aa996fc6fb4317f0083c4e6daf79878d81be3
 field_theory.tower: Yes mathlib4#3716 c7bce2818663f456335892ddbdd1809f111a5b72
 geometry.euclidean.angle.oriented.affine: Yes mathlib4#5016 46b633fd842bef9469441c0209906f6dddd2b4f5
 geometry.euclidean.angle.oriented.basic: Yes mathlib4#4966 f0c8bf9245297a541f468be517f1bde6195105e9
-geometry.euclidean.angle.oriented.right_angle: 'No'
+geometry.euclidean.angle.oriented.right_angle: No mathlib4#5043 46b633fd842bef9469441c0209906f6dddd2b4f5
 geometry.euclidean.angle.oriented.rotation: Yes mathlib4#5009 f0c8bf9245297a541f468be517f1bde6195105e9
 geometry.euclidean.angle.sphere: 'No'
 geometry.euclidean.angle.unoriented.affine: Yes mathlib4#4400 46b633fd842bef9469441c0209906f6dddd2b4f5
@@ -2587,7 +2587,7 @@ probability.independence.basic: Yes mathlib4#4557 2f8347015b12b0864dfaf366ec4909
 probability.independence.zero_one: Yes mathlib4#4606 2f8347015b12b0864dfaf366ec4909eb70c78740
 probability.integration: Yes mathlib4#4759 2f8347015b12b0864dfaf366ec4909eb70c78740
 probability.kernel.basic: Yes mathlib4#4879 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
-probability.kernel.composition: 'No'
+probability.kernel.composition: No mathlib4#5044 3b92d54a05ee592aa2c6181a4e76b1bb7cc45d0b
 probability.kernel.cond_cdf: 'No'
 probability.kernel.cond_distrib: 'No'
 probability.kernel.condexp: 'No'

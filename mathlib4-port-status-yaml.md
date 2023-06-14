@@ -3424,8 +3424,6 @@ analysis.analytic.isolated_zeros:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/Analytic/IsolatedZeros.lean
   mathlib4_pr: 5038
   ported: false
@@ -12700,7 +12698,17 @@ geometry.euclidean.angle.oriented.basic:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
 geometry.euclidean.angle.oriented.right_angle:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Geometry/Euclidean/Angle/Oriented/RightAngle.lean
+  mathlib4_pr: 5043
   ported: false
+  source:
+    commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
+    repo: leanprover-community/mathlib
 geometry.euclidean.angle.oriented.rotation:
   mathlib4_file: Mathlib/Geometry/Euclidean/Angle/Oriented/Rotation.lean
   mathlib4_pr: 5009
@@ -13843,6 +13851,13 @@ linear_algebra.eigenspace.is_alg_closed:
 linear_algebra.eigenspace.minpoly:
   mathlib4_file: Mathlib/LinearAlgebra/Eigenspace/Minpoly.lean
   mathlib4_pr: 4861
+  mathlib4_sync_prs:
+  - labels:
+    - color: e899cd
+      name: WIP
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5024
   ported: true
   source:
     commit: 6b0169218d01f2837d79ea2784882009a0da1aa1
@@ -17124,7 +17139,17 @@ probability.kernel.basic:
     commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
     repo: leanprover-community/mathlib
 probability.kernel.composition:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Probability/Kernel/Composition.lean
+  mathlib4_pr: 5044
   ported: false
+  source:
+    commit: 3b92d54a05ee592aa2c6181a4e76b1bb7cc45d0b
+    repo: leanprover-community/mathlib
 probability.kernel.cond_cdf:
   ported: false
 probability.kernel.cond_distrib:
