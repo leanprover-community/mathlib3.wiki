@@ -468,7 +468,7 @@ algebra.tropical.lattice: Yes mathlib4#1349 6d0adfa76594f304b4650d098273d4366ede
 algebraic_geometry.AffineScheme: 'No'
 algebraic_geometry.Gamma_Spec_adjunction: 'No'
 algebraic_geometry.Scheme: 'No'
-algebraic_geometry.Spec: No mathlib4#4599 f0c8bf9245297a541f468be517f1bde6195105e9
+algebraic_geometry.Spec: 'No'
 algebraic_geometry.elliptic_curve.point: 'No'
 algebraic_geometry.elliptic_curve.weierstrass: 'No'
 algebraic_geometry.function_field: 'No'

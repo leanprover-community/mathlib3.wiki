@@ -3020,17 +3020,7 @@ algebraic_geometry.Gamma_Spec_adjunction:
 algebraic_geometry.Scheme:
   ported: false
 algebraic_geometry.Spec:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/AlgebraicGeometry/Spec.lean
-  mathlib4_pr: 4599
   ported: false
-  source:
-    commit: f0c8bf9245297a541f468be517f1bde6195105e9
-    repo: leanprover-community/mathlib
 algebraic_geometry.elliptic_curve.point:
   ported: false
 algebraic_geometry.elliptic_curve.weierstrass:
@@ -3419,10 +3409,10 @@ analysis.analytic.radius_liminf:
     repo: leanprover-community/mathlib
 analysis.analytic.uniqueness:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Analytic/Uniqueness.lean
   mathlib4_pr: 5029
   ported: false
@@ -4492,13 +4482,6 @@ analysis.inner_product_space.positive:
 analysis.inner_product_space.projection:
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/Projection.lean
   mathlib4_pr: 4393
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4699
   ported: true
   source:
     commit: 67e606eaea14c7854bdc556bd53d98aefdf76ec0
