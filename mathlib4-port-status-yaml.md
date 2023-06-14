@@ -4025,8 +4025,6 @@ analysis.complex.open_mapping:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/Complex/OpenMapping.lean
   mathlib4_pr: 5050
   ported: false
@@ -16236,10 +16234,10 @@ order.category.BddOrd:
     repo: leanprover-community/mathlib
 order.category.BoolAlg:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Order/Category/BoolAlgCat.lean
@@ -16301,10 +16299,10 @@ order.category.Frm:
     repo: leanprover-community/mathlib
 order.category.HeytAlg:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Order/Category/HeytAlgCat.lean
