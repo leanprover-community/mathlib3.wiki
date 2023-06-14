@@ -4622,14 +4622,9 @@ analysis.mean_inequalities_pow:
     commit: 8f9fea08977f7e450770933ee6abb20733b47c92
     repo: leanprover-community/mathlib
 analysis.mellin_transform:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/MellinTransform.lean
   mathlib4_pr: 4932
-  ported: false
+  ported: true
   source:
     commit: 917c3c072e487b3cccdbfeff17e75b40e45f66cb
     repo: leanprover-community/mathlib

@@ -713,7 +713,7 @@ analysis.locally_convex.with_seminorms: Yes mathlib4#4170 b31173ee05c911d61ad6a0
 analysis.matrix: No mathlib4#4490 46b633fd842bef9469441c0209906f6dddd2b4f5
 analysis.mean_inequalities: Yes mathlib4#4329 8f9fea08977f7e450770933ee6abb20733b47c92
 analysis.mean_inequalities_pow: Yes mathlib4#4331 8f9fea08977f7e450770933ee6abb20733b47c92
-analysis.mellin_transform: No mathlib4#4932 917c3c072e487b3cccdbfeff17e75b40e45f66cb
+analysis.mellin_transform: Yes mathlib4#4932 917c3c072e487b3cccdbfeff17e75b40e45f66cb
 analysis.normed.field.basic: Yes mathlib4#2792 f06058e64b7e8397234455038f3f8aec83aaba5a
 analysis.normed.field.infinite_sum: Yes mathlib4#2860 008205aa645b3f194c1da47025c5f110c8406eab
 analysis.normed.field.unit_ball: Yes mathlib4#2857 3339976e2bcae9f1c81e620836d1eb736e3c4700
