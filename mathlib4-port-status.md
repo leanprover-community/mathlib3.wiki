@@ -251,7 +251,7 @@ algebra.homology.Module: No mathlib4#5000 70fd9563a21e7b963887c9360bd29b2393e622
 algebra.homology.additive: Yes mathlib4#3517 200eda15d8ff5669854ff6bcc10aaf37cb70498f
 algebra.homology.augment: Yes mathlib4#3560 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.homology.complex_shape: Yes mathlib4#635 c4658a649d216f57e99621708b09dcb3dcccbd23
-algebra.homology.differential_object: 'No'
+algebra.homology.differential_object: No mathlib4#5033 b535c2d5d996acd9b0554b76395d9c920e186f4f
 algebra.homology.exact: Yes mathlib4#3468 3feb151caefe53df080ca6ca67a0c6685cfd1b82
 algebra.homology.flip: Yes mathlib4#3492 ff511590476ef357b6132a45816adc120d5d7b1d
 algebra.homology.functor: Yes mathlib4#3493 8e25bb6c1645bb80670e13848b79a54aa45cb84f
@@ -538,7 +538,7 @@ analysis.ODE.gronwall: Yes mathlib4#4672 f2ce6086713c78a7f880485f7917ea547a21598
 analysis.ODE.picard_lindelof: Yes mathlib4#4907 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.analytic.basic: Yes mathlib4#4275 32253a1a1071173b33dc7d6a218cf722c6feb514
 analysis.analytic.composition: Yes mathlib4#4572 ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
-analysis.analytic.inverse: 'No'
+analysis.analytic.inverse: No mathlib4#5032 284fdd2962e67d2932fa3a79ce19fcf92d38e228
 analysis.analytic.isolated_zeros: 'No'
 analysis.analytic.linear: Yes mathlib4#4566 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.analytic.radius_liminf: Yes mathlib4#4559 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8

@@ -1492,7 +1492,17 @@ algebra.homology.complex_shape:
     commit: c4658a649d216f57e99621708b09dcb3dcccbd23
     repo: leanprover-community/mathlib
 algebra.homology.differential_object:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Homology/DifferentialObject.lean
+  mathlib4_pr: 5033
   ported: false
+  source:
+    commit: b535c2d5d996acd9b0554b76395d9c920e186f4f
+    repo: leanprover-community/mathlib
 algebra.homology.exact:
   mathlib4_file: Mathlib/Algebra/Homology/Exact.lean
   mathlib4_pr: 3468
@@ -3395,7 +3405,17 @@ analysis.analytic.composition:
     commit: ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
     repo: leanprover-community/mathlib
 analysis.analytic.inverse:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Analytic/Inverse.lean
+  mathlib4_pr: 5032
   ported: false
+  source:
+    commit: 284fdd2962e67d2932fa3a79ce19fcf92d38e228
+    repo: leanprover-community/mathlib
 analysis.analytic.isolated_zeros:
   ported: false
 analysis.analytic.linear:
