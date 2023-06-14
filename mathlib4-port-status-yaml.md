@@ -1798,7 +1798,12 @@ algebra.lie.universal_enveloping:
     commit: 32b08ef840dd25ca2e47e035c5da03ce16d2dc3c
     repo: leanprover-community/mathlib
 algebra.lie.weights:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Lie/Weights.lean
+  mathlib4_pr: 4988
+  ported: true
+  source:
+    commit: 6b0169218d01f2837d79ea2784882009a0da1aa1
+    repo: leanprover-community/mathlib
 algebra.linear_recurrence:
   mathlib4_file: Mathlib/Algebra/LinearRecurrence.lean
   mathlib4_pr: 3380
@@ -3018,7 +3023,17 @@ algebraic_geometry.AffineScheme:
 algebraic_geometry.Gamma_Spec_adjunction:
   ported: false
 algebraic_geometry.Scheme:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/AlgebraicGeometry/Scheme.lean
+  mathlib4_pr: 5040
   ported: false
+  source:
+    commit: 06c75afebd8b612d3b20fe836424298f2387ca53
+    repo: leanprover-community/mathlib
 algebraic_geometry.Spec:
   mathlib4_file: Mathlib/AlgebraicGeometry/Spec.lean
   mathlib4_pr: 4599
@@ -12781,14 +12796,9 @@ geometry.euclidean.sphere.second_inter:
     commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
     repo: leanprover-community/mathlib
 geometry.euclidean.triangle:
-  labels:
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Geometry/Euclidean/Triangle.lean
-  mathlib4_pr: 5037
-  ported: false
+  mathlib4_pr: 5036
+  ported: true
   source:
     commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
     repo: leanprover-community/mathlib

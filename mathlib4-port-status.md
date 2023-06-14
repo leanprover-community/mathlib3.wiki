@@ -294,7 +294,7 @@ algebra.lie.subalgebra: Yes mathlib4#3016 6d584f1709bedbed9175bd9350df46599bdd72
 algebra.lie.submodule: Yes mathlib4#3045 9822b65bfc4ac74537d77ae318d27df1df662471
 algebra.lie.tensor_product: Yes mathlib4#4638 657df4339ae6ceada048c8a2980fb10e393143ec
 algebra.lie.universal_enveloping: Yes mathlib4#4827 32b08ef840dd25ca2e47e035c5da03ce16d2dc3c
-algebra.lie.weights: 'No'
+algebra.lie.weights: Yes mathlib4#4988 6b0169218d01f2837d79ea2784882009a0da1aa1
 algebra.linear_recurrence: Yes mathlib4#3380 039a089d2a4b93c761b234f3e5f5aeb752bac60f
 algebra.modeq: Yes mathlib4#3921 a07d750983b94c530ab69a726862c2ab6802b38c
 algebra.module.algebra: Yes mathlib4#2370 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
@@ -467,7 +467,7 @@ algebra.tropical.big_operators: Yes mathlib4#1760 d6fad0e5bf2d6f48da9175d25c3dc5
 algebra.tropical.lattice: Yes mathlib4#1349 6d0adfa76594f304b4650d098273d4366edeb61b
 algebraic_geometry.AffineScheme: 'No'
 algebraic_geometry.Gamma_Spec_adjunction: 'No'
-algebraic_geometry.Scheme: 'No'
+algebraic_geometry.Scheme: No mathlib4#5040 06c75afebd8b612d3b20fe836424298f2387ca53
 algebraic_geometry.Spec: Yes mathlib4#4599 f0c8bf9245297a541f468be517f1bde6195105e9
 algebraic_geometry.elliptic_curve.point: 'No'
 algebraic_geometry.elliptic_curve.weierstrass: 'No'
@@ -1909,7 +1909,7 @@ geometry.euclidean.sphere.basic: Yes mathlib4#4408 46b633fd842bef9469441c0209906
 geometry.euclidean.sphere.power: Yes mathlib4#4418 46b633fd842bef9469441c0209906f6dddd2b4f5
 geometry.euclidean.sphere.ptolemy: No mathlib4#5037 46b633fd842bef9469441c0209906f6dddd2b4f5
 geometry.euclidean.sphere.second_inter: Yes mathlib4#4419 46b633fd842bef9469441c0209906f6dddd2b4f5
-geometry.euclidean.triangle: No mathlib4#5037 46b633fd842bef9469441c0209906f6dddd2b4f5
+geometry.euclidean.triangle: Yes mathlib4#5036 46b633fd842bef9469441c0209906f6dddd2b4f5
 geometry.manifold.algebra.left_invariant_derivation: 'No'
 geometry.manifold.algebra.lie_group: 'No'
 geometry.manifold.algebra.monoid: 'No'
