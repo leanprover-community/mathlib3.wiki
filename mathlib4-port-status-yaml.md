@@ -17845,8 +17845,8 @@ ring_theory.laurent_series:
     repo: leanprover-community/mathlib
 ring_theory.local_properties:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/LocalProperties.lean
@@ -20308,8 +20308,6 @@ topology.sheaves.locally_surjective:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/Sheaves/LocallySurjective.lean
   mathlib4_pr: 4980
   ported: false
