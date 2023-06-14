@@ -3428,10 +3428,10 @@ analysis.analytic.inverse:
     repo: leanprover-community/mathlib
 analysis.analytic.isolated_zeros:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Analytic/IsolatedZeros.lean
   mathlib4_pr: 5038
   ported: false
@@ -12800,10 +12800,10 @@ geometry.euclidean.sphere.power:
     repo: leanprover-community/mathlib
 geometry.euclidean.sphere.ptolemy:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Geometry/Euclidean/Sphere/Ptolemy.lean
   mathlib4_pr: 5037
   ported: false
