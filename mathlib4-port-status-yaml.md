@@ -5261,14 +5261,9 @@ analysis.special_functions.exponential:
     commit: e1a18cad9cd462973d760af7de36b05776b8811c
     repo: leanprover-community/mathlib
 analysis.special_functions.gamma.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Gamma/Basic.lean
   mathlib4_pr: 5042
-  ported: false
+  ported: true
   source:
     commit: cca40788df1b8755d5baf17ab2f27dacc2e17acb
     repo: leanprover-community/mathlib
@@ -19545,14 +19540,9 @@ topology.filter:
     commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
     repo: leanprover-community/mathlib
 topology.gluing:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Gluing.lean
   mathlib4_pr: 3987
-  ported: false
+  ported: true
   source:
     commit: 178a32653e369dce2da68dc6b2694e385d484ef1
     repo: leanprover-community/mathlib

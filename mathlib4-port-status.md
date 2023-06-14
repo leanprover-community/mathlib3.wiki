@@ -806,7 +806,7 @@ analysis.special_functions.complex.log_deriv: Yes mathlib4#4671 6a5c85000ab93fe5
 analysis.special_functions.exp: Yes mathlib4#3988 ba5ff5ad5d120fb0ef094ad2994967e9bfaf5112
 analysis.special_functions.exp_deriv: Yes mathlib4#4651 6a5c85000ab93fe5dcfdf620676f614ba8e18c26
 analysis.special_functions.exponential: Yes mathlib4#4713 e1a18cad9cd462973d760af7de36b05776b8811c
-analysis.special_functions.gamma.basic: No mathlib4#5042 cca40788df1b8755d5baf17ab2f27dacc2e17acb
+analysis.special_functions.gamma.basic: Yes mathlib4#5042 cca40788df1b8755d5baf17ab2f27dacc2e17acb
 analysis.special_functions.gamma.beta: 'No'
 analysis.special_functions.gamma.bohr_mollerup: 'No'
 analysis.special_functions.gaussian: 'No'
@@ -2970,7 +2970,7 @@ topology.fiber_bundle.constructions: Yes mathlib4#3145 be2c24f56783935652cefffb4
 topology.fiber_bundle.is_homeomorphic_trivial_bundle: Yes mathlib4#2132 be2c24f56783935652cefffb4bfca7e4b25d167e
 topology.fiber_bundle.trivialization: Yes mathlib4#2707 be2c24f56783935652cefffb4bfca7e4b25d167e
 topology.filter: Yes mathlib4#2117 4c19a16e4b705bf135cf9a80ac18fcc99c438514
-topology.gluing: No mathlib4#3987 178a32653e369dce2da68dc6b2694e385d484ef1
+topology.gluing: Yes mathlib4#3987 178a32653e369dce2da68dc6b2694e385d484ef1
 topology.hom.open: Yes mathlib4#2172 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 topology.homeomorph: Yes mathlib4#2004 4c3e1721c58ef9087bbc2c8c38b540f70eda2e53
 topology.homotopy.H_spaces: Yes mathlib4#4334 729d23f9e1640e1687141be89b106d3c8f9d10c0
