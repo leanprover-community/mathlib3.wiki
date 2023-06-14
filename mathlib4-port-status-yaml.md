@@ -12568,8 +12568,6 @@ field_theory.normal:
       name: awaiting-author
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 5022
   ported: true
   source:
@@ -12630,8 +12628,6 @@ field_theory.splitting_field.is_splitting_field:
       name: awaiting-author
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 5022
   ported: true
   source:
