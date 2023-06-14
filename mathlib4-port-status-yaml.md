@@ -17307,10 +17307,12 @@ representation_theory.Action:
     repo: leanprover-community/mathlib
 representation_theory.Rep:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/RepresentationTheory/Rep.lean
   mathlib4_pr: 5041
   ported: false
@@ -20302,8 +20304,6 @@ topology.sheaves.operations:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/Sheaves/Operations.lean
   mathlib4_pr: 4731
   ported: false
