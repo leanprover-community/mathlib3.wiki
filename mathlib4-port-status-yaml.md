@@ -12670,14 +12670,9 @@ field_theory.tower:
     commit: c7bce2818663f456335892ddbdd1809f111a5b72
     repo: leanprover-community/mathlib
 geometry.euclidean.angle.oriented.affine:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Geometry/Euclidean/Angle/Oriented/Affine.lean
   mathlib4_pr: 5016
-  ported: false
+  ported: true
   source:
     commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
     repo: leanprover-community/mathlib

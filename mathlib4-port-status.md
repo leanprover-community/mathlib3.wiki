@@ -1892,7 +1892,7 @@ field_theory.splitting_field.construction: No mathlib4#4891 df76f43357840485b9d0
 field_theory.splitting_field.is_splitting_field: Yes mathlib4#4714 df76f43357840485b9d04ed5dee5ab115d420e87
 field_theory.subfield: Yes mathlib4#2395 28aa996fc6fb4317f0083c4e6daf79878d81be33
 field_theory.tower: Yes mathlib4#3716 c7bce2818663f456335892ddbdd1809f111a5b72
-geometry.euclidean.angle.oriented.affine: No mathlib4#5016 46b633fd842bef9469441c0209906f6dddd2b4f5
+geometry.euclidean.angle.oriented.affine: Yes mathlib4#5016 46b633fd842bef9469441c0209906f6dddd2b4f5
 geometry.euclidean.angle.oriented.basic: Yes mathlib4#4966 f0c8bf9245297a541f468be517f1bde6195105e9
 geometry.euclidean.angle.oriented.right_angle: 'No'
 geometry.euclidean.angle.oriented.rotation: Yes mathlib4#5009 f0c8bf9245297a541f468be517f1bde6195105e9
