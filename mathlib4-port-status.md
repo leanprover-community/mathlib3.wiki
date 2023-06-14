@@ -2463,7 +2463,7 @@ order.category.FinBddDistLat: No mathlib4#5052 937b1c59c58710ef8ed91f8727ef402d4
 order.category.FinBoolAlg: No mathlib4#5052 937b1c59c58710ef8ed91f8727ef402d49d621a2
 order.category.FinPartOrd: Yes mathlib4#3831 937b1c59c58710ef8ed91f8727ef402d49d621a2
 order.category.Frm: Yes mathlib4#3970 e8ac6315bcfcbaf2d19a046719c3b553206dac75
-order.category.HeytAlg: No mathlib4#5053 e8ac6315bcfcbaf2d19a046719c3b553206dac75
+order.category.HeytAlg: Yes mathlib4#5021 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.Lat: Yes mathlib4#3268 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.LinOrd: Yes mathlib4#3281 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.NonemptyFinLinOrd: Yes mathlib4#3282 fa4a805d16a9cd9c96e0f8edeb57dc5a07af1a19

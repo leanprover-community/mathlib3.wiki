@@ -4709,8 +4709,6 @@ analysis.normed.group.SemiNormedGroup:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/Normed/Group/SemiNormedGroupCat.lean
   mathlib4_pr: 4047
   ported: false
@@ -16371,18 +16369,9 @@ order.category.Frm:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
     repo: leanprover-community/mathlib
 order.category.HeytAlg:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Order/Category/HeytAlgCat.lean
-  mathlib4_pr: 5053
-  ported: false
+  mathlib4_pr: 5021
+  ported: true
   source:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
     repo: leanprover-community/mathlib
