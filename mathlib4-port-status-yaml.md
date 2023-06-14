@@ -3423,8 +3423,6 @@ analysis.analytic.uniqueness:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/Analytic/Uniqueness.lean
   mathlib4_pr: 5029
   ported: false
@@ -16679,7 +16677,7 @@ order.hom.lattice:
   mathlib4_pr: 1636
   ported: true
   source:
-    commit: 9d684a893c52e1d6692a504a118bfccbae04feeb
+    commit: 7581030920af3dcb241d1df0e36f6ec8289dd6be
     repo: leanprover-community/mathlib
 order.hom.order:
   mathlib4_file: Mathlib/Order/Hom/Order.lean
@@ -17109,10 +17107,10 @@ probability.kernel.measurable_integral:
     repo: leanprover-community/mathlib
 probability.kernel.with_density:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Probability/Kernel/WithDensity.lean
   mathlib4_pr: 5027
   ported: false
@@ -18119,10 +18117,10 @@ ring_theory.rees_algebra:
     repo: leanprover-community/mathlib
 ring_theory.ring_hom.finite:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/RingHom/Finite.lean
   mathlib4_pr: 5013
   ported: false
@@ -19302,8 +19300,8 @@ topology.continuous_function.basic:
   mathlib4_pr: 2053
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4939
@@ -19536,8 +19534,8 @@ topology.homotopy.homotopy_group:
   mathlib4_pr: 4485
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4939
@@ -20317,8 +20315,8 @@ topology.subset_properties:
   mathlib4_pr: 1913
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4939
