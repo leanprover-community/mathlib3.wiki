@@ -4553,7 +4553,7 @@ analysis.inner_product_space.rayleigh:
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/Rayleigh.lean
-  mathlib4_pr: 5058
+  mathlib4_pr: 5059
   ported: false
   source:
     commit: 6b0169218d01f2837d79ea2784882009a0da1aa1
@@ -4567,7 +4567,7 @@ analysis.inner_product_space.spectrum:
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/Spectrum.lean
-  mathlib4_pr: 5058
+  mathlib4_pr: 5059
   ported: false
   source:
     commit: 6b0169218d01f2837d79ea2784882009a0da1aa1
@@ -14263,7 +14263,19 @@ linear_algebra.matrix.special_linear_group:
     commit: f06058e64b7e8397234455038f3f8aec83aaba5a
     repo: leanprover-community/mathlib
 linear_algebra.matrix.spectrum:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/Spectrum.lean
+  mathlib4_pr: 5059
   ported: false
+  source:
+    commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.symmetric:
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Symmetric.lean
   mathlib4_pr: 3258
