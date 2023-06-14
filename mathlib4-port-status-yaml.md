@@ -1803,6 +1803,8 @@ algebra.lie.weights:
     name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/Lie/Weights.lean
   mathlib4_pr: 4988
   ported: false
@@ -3417,7 +3419,17 @@ analysis.analytic.inverse:
     commit: 284fdd2962e67d2932fa3a79ce19fcf92d38e228
     repo: leanprover-community/mathlib
 analysis.analytic.isolated_zeros:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Analytic/IsolatedZeros.lean
+  mathlib4_pr: 5038
   ported: false
+  source:
+    commit: a3209ddf94136d36e5e5c624b10b2a347cc9d090
+    repo: leanprover-community/mathlib
 analysis.analytic.linear:
   mathlib4_file: Mathlib/Analysis/Analytic/Linear.lean
   mathlib4_pr: 4566
@@ -12767,8 +12779,6 @@ geometry.euclidean.sphere.ptolemy:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Geometry/Euclidean/Sphere/Ptolemy.lean
   mathlib4_pr: 5037
   ported: false
@@ -12790,8 +12800,6 @@ geometry.euclidean.triangle:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Geometry/Euclidean/Triangle.lean
   mathlib4_pr: 5037
   ported: false

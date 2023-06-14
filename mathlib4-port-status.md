@@ -539,7 +539,7 @@ analysis.ODE.picard_lindelof: Yes mathlib4#4907 f2ce6086713c78a7f880485f7917ea54
 analysis.analytic.basic: Yes mathlib4#4275 32253a1a1071173b33dc7d6a218cf722c6feb514
 analysis.analytic.composition: Yes mathlib4#4572 ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
 analysis.analytic.inverse: No mathlib4#5032 284fdd2962e67d2932fa3a79ce19fcf92d38e228
-analysis.analytic.isolated_zeros: 'No'
+analysis.analytic.isolated_zeros: No mathlib4#5038 a3209ddf94136d36e5e5c624b10b2a347cc9d090
 analysis.analytic.linear: Yes mathlib4#4566 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.analytic.radius_liminf: Yes mathlib4#4559 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 analysis.analytic.uniqueness: Yes mathlib4#5029 a3209ddf94136d36e5e5c624b10b2a347cc9d090
