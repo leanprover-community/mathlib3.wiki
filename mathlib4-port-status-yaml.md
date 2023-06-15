@@ -18074,7 +18074,17 @@ ring_theory.polynomial.eisenstein.basic:
 ring_theory.polynomial.eisenstein.is_integral:
   ported: false
 ring_theory.polynomial.gauss_lemma:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Polynomial/GaussLemma.lean
+  mathlib4_pr: 5069
   ported: false
+  source:
+    commit: df76f43357840485b9d04ed5dee5ab115d420e87
+    repo: leanprover-community/mathlib
 ring_theory.polynomial.hermite.basic:
   comment:
     message: Do not port without pinging @lukemantle who is actively developing this
