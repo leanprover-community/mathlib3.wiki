@@ -805,7 +805,17 @@ algebra.continued_fractions.computation.correctness_terminating:
     commit: d6814c584384ddf2825ff038e868451a7c956f31
     repo: leanprover-community/mathlib
 algebra.continued_fractions.computation.terminates_iff_rat:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/ContinuedFractions/Computation/TerminatesIffRat.lean
+  mathlib4_pr: 5106
   ported: false
+  source:
+    commit: a7e36e48519ab281320c4d192da6a7b348ce40ad
+    repo: leanprover-community/mathlib
 algebra.continued_fractions.computation.translations:
   mathlib4_file: Mathlib/Algebra/ContinuedFractions/Computation/Translations.lean
   mathlib4_pr: 3794

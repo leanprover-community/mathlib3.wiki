@@ -153,7 +153,7 @@ algebra.continued_fractions.computation.approximations: Yes mathlib4#3917 a7e36e
 algebra.continued_fractions.computation.basic: Yes mathlib4#3788 a7e36e48519ab281320c4d192da6a7b348ce40ad
 algebra.continued_fractions.computation.correctness_terminating: Yes mathlib4#3846
   d6814c584384ddf2825ff038e868451a7c956f31
-algebra.continued_fractions.computation.terminates_iff_rat: 'No'
+algebra.continued_fractions.computation.terminates_iff_rat: No mathlib4#5106 a7e36e48519ab281320c4d192da6a7b348ce40ad
 algebra.continued_fractions.computation.translations: Yes mathlib4#3794 a7e36e48519ab281320c4d192da6a7b348ce40ad
 algebra.continued_fractions.continuants_recurrence: Yes mathlib4#3791 5f11361a98ae4acd77f5c1837686f6f0102cdc25
 algebra.continued_fractions.convergents_equiv: Yes mathlib4#3795 a7e36e48519ab281320c4d192da6a7b348ce40ad
