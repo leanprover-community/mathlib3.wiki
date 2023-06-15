@@ -17299,8 +17299,8 @@ representation_theory.Action:
     repo: leanprover-community/mathlib
 representation_theory.Rep:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RepresentationTheory/Rep.lean
@@ -18252,14 +18252,9 @@ ring_theory.ring_hom.integral:
     commit: a7c017d750512a352b623b1824d75da5998457d0
     repo: leanprover-community/mathlib
 ring_theory.ring_hom.surjective:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/RingHom/Surjective.lean
   mathlib4_pr: 5066
-  ported: false
+  ported: true
   source:
     commit: 831c494092374cfe9f50591ed0ac81a25efc5b86
     repo: leanprover-community/mathlib
