@@ -7143,7 +7143,17 @@ category_theory.monad.coequalizer:
     commit: 3a061790136d13594ec10c7c90d202335ac5d854
     repo: leanprover-community/mathlib
 category_theory.monad.equiv_mon:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Monad/EquivMon.lean
+  mathlib4_pr: 5086
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.monad.kleisli:
   mathlib4_file: Mathlib/CategoryTheory/Monad/Kleisli.lean
   mathlib4_pr: 3209
@@ -15088,6 +15098,13 @@ measure_theory.function.l1_space:
       '
   mathlib4_file: Mathlib/MeasureTheory/Function/L1Space.lean
   mathlib4_pr: 4383
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5084
   ported: true
   source:
     commit: 13b0d72fd8533ba459ac66e9a885e35ffabb32b2

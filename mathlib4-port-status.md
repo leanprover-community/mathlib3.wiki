@@ -1075,7 +1075,7 @@ category_theory.monad.adjunction: Yes mathlib4#3528 ea3009f6c1a37dc031f741382dbb
 category_theory.monad.algebra: Yes mathlib4#3525 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
 category_theory.monad.basic: Yes mathlib4#2969 9c6816cab5872990d450d2c2e7832176167b1c07
 category_theory.monad.coequalizer: Yes mathlib4#3733 3a061790136d13594ec10c7c90d202335ac5d854
-category_theory.monad.equiv_mon: 'No'
+category_theory.monad.equiv_mon: No mathlib4#5086 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.monad.kleisli: Yes mathlib4#3209 545f0fb9837ce297da8eae0fec799d70191e97d4
 category_theory.monad.limits: Yes mathlib4#3533 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.monad.monadicity: 'No'
