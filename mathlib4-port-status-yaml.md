@@ -775,8 +775,8 @@ algebra.continued_fractions.computation.approximation_corollaries:
   ported: false
 algebra.continued_fractions.computation.approximations:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/ContinuedFractions/Computation/Approximations.lean
@@ -4692,7 +4692,17 @@ analysis.normed.group.SemiNormedGroup:
 analysis.normed.group.SemiNormedGroup.completion:
   ported: false
 analysis.normed.group.SemiNormedGroup.kernels:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Normed/Group/SemiNormedGroupCat/Kernels.lean
+  mathlib4_pr: 5085
   ported: false
+  source:
+    commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
+    repo: leanprover-community/mathlib
 analysis.normed.group.add_circle:
   mathlib4_file: Mathlib/Analysis/Normed/Group/AddCircle.lean
   mathlib4_pr: 4023
@@ -11660,6 +11670,15 @@ data.real.enat_ennreal:
 data.real.ennreal:
   mathlib4_file: Mathlib/Data/Real/ENNReal.lean
   mathlib4_pr: 2388
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5084
   ported: true
   source:
     commit: bc91ed7093bf098d253401e69df601fc33dde156
