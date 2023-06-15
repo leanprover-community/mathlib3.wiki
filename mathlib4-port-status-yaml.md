@@ -12730,7 +12730,7 @@ field_theory.splitting_field.construction:
   mathlib4_pr: 4891
   ported: true
   source:
-    commit: df76f43357840485b9d04ed5dee5ab115d420e87
+    commit: e3f4be1fcb5376c4948d7f095bec45350bfb9d1a
     repo: leanprover-community/mathlib
 field_theory.splitting_field.is_splitting_field:
   mathlib4_file: Mathlib/FieldTheory/SplittingField/IsSplittingField.lean
@@ -14847,8 +14847,8 @@ measure_theory.constructions.borel_space.basic:
   mathlib4_pr: 4018
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5080
@@ -14889,8 +14889,8 @@ measure_theory.constructions.polish:
   mathlib4_pr: 4064
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5080
@@ -16350,8 +16350,8 @@ order.category.FinBddDistLat:
     repo: leanprover-community/mathlib
 order.category.FinBoolAlg:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Order/Category/FinBoolAlgCat.lean
