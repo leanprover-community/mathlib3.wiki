@@ -5986,7 +5986,12 @@ category_theory.closed.cartesian:
     commit: 239d882c4fb58361ee8b3b39fb2091320edef10a
     repo: leanprover-community/mathlib
 category_theory.closed.functor:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Closed/Functor.lean
+  mathlib4_pr: 4922
+  ported: true
+  source:
+    commit: cea27692b3fdeb328a2ddba6aabf181754543184
+    repo: leanprover-community/mathlib
 category_theory.closed.functor_category:
   mathlib4_file: Mathlib/CategoryTheory/Closed/FunctorCategory.lean
   mathlib4_pr: 4686
@@ -12649,7 +12654,12 @@ field_theory.separable_degree:
     commit: d11893b411025250c8e61ff2f12ccbd7ee35ab15
     repo: leanprover-community/mathlib
 field_theory.splitting_field.construction:
-  ported: false
+  mathlib4_file: Mathlib/FieldTheory/SplittingField/Construction.lean
+  mathlib4_pr: 4891
+  ported: true
+  source:
+    commit: df76f43357840485b9d04ed5dee5ab115d420e87
+    repo: leanprover-community/mathlib
 field_theory.splitting_field.is_splitting_field:
   mathlib4_file: Mathlib/FieldTheory/SplittingField/IsSplittingField.lean
   mathlib4_pr: 4714
@@ -14244,16 +14254,9 @@ linear_algebra.matrix.special_linear_group:
     commit: f06058e64b7e8397234455038f3f8aec83aaba5a
     repo: leanprover-community/mathlib
 linear_algebra.matrix.spectrum:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Spectrum.lean
-  mathlib4_pr: 5061
-  ported: false
+  mathlib4_pr: 5059
+  ported: true
   source:
     commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
     repo: leanprover-community/mathlib

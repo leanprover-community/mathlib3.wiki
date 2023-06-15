@@ -909,7 +909,7 @@ category_theory.category.pairwise: Yes mathlib4#2534 d82b87871d9a274884dff5263fa
 category_theory.category.preorder: Yes mathlib4#2206 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.category.ulift: Yes mathlib4#2312 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.closed.cartesian: Yes mathlib4#4829 239d882c4fb58361ee8b3b39fb2091320edef10a
-category_theory.closed.functor: 'No'
+category_theory.closed.functor: Yes mathlib4#4922 cea27692b3fdeb328a2ddba6aabf181754543184
 category_theory.closed.functor_category: Yes mathlib4#4686 0caf3701139ef2e69c215717665361cda205a90b
 category_theory.closed.ideal: No mathlib4#4951 ac3ae212f394f508df43e37aa093722fa9b65d31
 category_theory.closed.monoidal: Yes mathlib4#3002 0caf3701139ef2e69c215717665361cda205a90b
@@ -1888,7 +1888,7 @@ field_theory.primitive_element: 'No'
 field_theory.ratfunc: Yes mathlib4#4293 67237461d7cbf410706a6a06f4d40cbb594c32dc
 field_theory.separable: Yes mathlib4#4272 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 field_theory.separable_degree: Yes mathlib4#4287 d11893b411025250c8e61ff2f12ccbd7ee35ab15
-field_theory.splitting_field.construction: 'No'
+field_theory.splitting_field.construction: Yes mathlib4#4891 df76f43357840485b9d04ed5dee5ab115d420e87
 field_theory.splitting_field.is_splitting_field: Yes mathlib4#4714 9fb8964792b4237dac6200193a0d533f1b3f7423
 field_theory.subfield: Yes mathlib4#2395 28aa996fc6fb4317f0083c4e6daf79878d81be33
 field_theory.tower: Yes mathlib4#3716 c7bce2818663f456335892ddbdd1809f111a5b72
@@ -2143,7 +2143,7 @@ linear_algebra.matrix.schur_complement: 'No Please wait for mathlib3#18843
   '
 linear_algebra.matrix.sesquilinear_form: Yes mathlib4#4315 84582d2872fb47c0c17eec7382dc097c9ec7137a
 linear_algebra.matrix.special_linear_group: Yes mathlib4#3710 f06058e64b7e8397234455038f3f8aec83aaba5a
-linear_algebra.matrix.spectrum: No mathlib4#5061 46b633fd842bef9469441c0209906f6dddd2b4f5
+linear_algebra.matrix.spectrum: Yes mathlib4#5059 46b633fd842bef9469441c0209906f6dddd2b4f5
 linear_algebra.matrix.symmetric: Yes mathlib4#3258 3e068ece210655b7b9a9477c3aff38a492400aa1
 linear_algebra.matrix.to_lin: Yes mathlib4#3552 0e2aab2b0d521f060f62a14d2cf2e2c54e8491d6
 linear_algebra.matrix.to_linear_equiv: Yes mathlib4#3702 e42cfdb03b7902f8787a1eb552cb8f77766b45b9
