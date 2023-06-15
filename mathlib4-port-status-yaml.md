@@ -3097,8 +3097,12 @@ algebraic_geometry.open_immersion.Scheme:
   ported: false
 algebraic_geometry.open_immersion.basic:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/AlgebraicGeometry/OpenImmersion/Basic.lean
   mathlib4_pr: 5046
   ported: false
@@ -12694,10 +12698,10 @@ field_theory.polynomial_galois_group:
   ported: false
 field_theory.primitive_element:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/FieldTheory/PrimitiveElement.lean
   mathlib4_pr: 5071
   ported: false
@@ -18143,6 +18147,8 @@ ring_theory.polynomial.gauss_lemma:
   labels:
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Polynomial/GaussLemma.lean
   mathlib4_pr: 5069
   ported: false
