@@ -11359,8 +11359,6 @@ data.polynomial.ring_division:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 5024
   ported: true
   source:
@@ -12571,7 +12569,17 @@ field_theory.intermediate_field:
     commit: c596622fccd6e0321979d94931c964054dea2d26
     repo: leanprover-community/mathlib
 field_theory.is_alg_closed.algebraic_closure:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/FieldTheory/IsAlgClosed/AlgebraicClosure.lean
+  mathlib4_pr: 5074
   ported: false
+  source:
+    commit: df76f43357840485b9d04ed5dee5ab115d420e87
+    repo: leanprover-community/mathlib
 field_theory.is_alg_closed.basic:
   mathlib4_file: Mathlib/FieldTheory/IsAlgClosed/Basic.lean
   mathlib4_pr: 4888
@@ -12690,8 +12698,6 @@ field_theory.splitting_field.is_splitting_field:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 5024
   ported: true
   source:
@@ -13893,8 +13899,6 @@ linear_algebra.eigenspace.minpoly:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 5024
   ported: true
   source:
@@ -18256,7 +18260,17 @@ ring_theory.ring_hom.finite:
     commit: b5aecf07a179c60b6b37c1ac9da952f3b565c785
     repo: leanprover-community/mathlib
 ring_theory.ring_hom.finite_type:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/RingHom/FiniteType.lean
+  mathlib4_pr: 5075
   ported: false
+  source:
+    commit: 64fc7238fb41b1a4f12ff05e3d5edfa360dd768c
+    repo: leanprover-community/mathlib
 ring_theory.ring_hom.integral:
   mathlib4_file: Mathlib/RingTheory/RingHom/Integral.lean
   mathlib4_pr: 5004

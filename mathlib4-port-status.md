@@ -1871,7 +1871,7 @@ field_theory.finiteness: Yes mathlib4#3373 039a089d2a4b93c761b234f3e5f5aeb752bac
 field_theory.fixed: Yes mathlib4#4890 039a089d2a4b93c761b234f3e5f5aeb752bac60f
 field_theory.galois: 'No'
 field_theory.intermediate_field: Yes mathlib4#4258 c596622fccd6e0321979d94931c964054dea2d26
-field_theory.is_alg_closed.algebraic_closure: 'No'
+field_theory.is_alg_closed.algebraic_closure: No mathlib4#5074 df76f43357840485b9d04ed5dee5ab115d420e87
 field_theory.is_alg_closed.basic: Yes mathlib4#4888 00f91228655eecdcd3ac97a7fd8dbcb139fe990a
 field_theory.is_alg_closed.classification: Yes mathlib4#4940 70fd9563a21e7b963887c9360bd29b2393e6225a
 field_theory.is_alg_closed.spectrum: Yes mathlib4#4935 58a272265b5e05f258161260dd2c5d247213cbd3
@@ -2769,7 +2769,7 @@ ring_theory.quotient_nilpotent: Yes mathlib4#3293 da420a8c6dd5bdfb85c4ced85c3438
 ring_theory.quotient_noetherian: Yes mathlib4#3308 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 ring_theory.rees_algebra: Yes mathlib4#3252 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.ring_hom.finite: Yes mathlib4#5013 b5aecf07a179c60b6b37c1ac9da952f3b565c785
-ring_theory.ring_hom.finite_type: 'No'
+ring_theory.ring_hom.finite_type: No mathlib4#5075 64fc7238fb41b1a4f12ff05e3d5edfa360dd768c
 ring_theory.ring_hom.integral: Yes mathlib4#5004 a7c017d750512a352b623b1824d75da5998457d0
 ring_theory.ring_hom.surjective: Yes mathlib4#5066 831c494092374cfe9f50591ed0ac81a25efc5b86
 ring_theory.ring_hom_properties: Yes mathlib4#4404 a7c017d750512a352b623b1824d75da5998457d0
