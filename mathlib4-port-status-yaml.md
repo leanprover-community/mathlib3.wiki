@@ -12742,7 +12742,12 @@ geometry.euclidean.angle.oriented.rotation:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
 geometry.euclidean.angle.sphere:
-  ported: false
+  mathlib4_file: Mathlib/Geometry/Euclidean/Angle/Sphere.lean
+  mathlib4_pr: 5054
+  ported: true
+  source:
+    commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
+    repo: leanprover-community/mathlib
 geometry.euclidean.angle.unoriented.affine:
   mathlib4_file: Mathlib/Geometry/Euclidean/Angle/Unoriented/Affine.lean
   mathlib4_pr: 4400
