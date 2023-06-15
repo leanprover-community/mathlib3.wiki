@@ -17200,8 +17200,8 @@ probability.kernel.basic:
     repo: leanprover-community/mathlib
 probability.kernel.composition:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Probability/Kernel/Composition.lean
@@ -18108,8 +18108,8 @@ ring_theory.polynomial.eisenstein.is_integral:
   ported: false
 ring_theory.polynomial.gauss_lemma:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Polynomial/GaussLemma.lean
