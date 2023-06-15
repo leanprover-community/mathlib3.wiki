@@ -20286,6 +20286,8 @@ topology.sheaves.operations:
     name: mathlib-port
   - color: 06e039
     name: ready-to-merge
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Topology/Sheaves/Operations.lean
   mathlib4_pr: 4731
   ported: false
