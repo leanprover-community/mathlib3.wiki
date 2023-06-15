@@ -2082,8 +2082,8 @@ algebra.order.absolute_value:
   mathlib4_pr: 974
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 3448
@@ -18265,8 +18265,6 @@ ring_theory.ring_hom.surjective:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/RingHom/Surjective.lean
   mathlib4_pr: 5066
   ported: false
@@ -20303,10 +20301,10 @@ topology.sheaves.locally_surjective:
     repo: leanprover-community/mathlib
 topology.sheaves.operations:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Sheaves/Operations.lean
   mathlib4_pr: 4731
   ported: false
