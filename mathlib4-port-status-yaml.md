@@ -4544,18 +4544,9 @@ analysis.inner_product_space.rayleigh:
     commit: 6b0169218d01f2837d79ea2784882009a0da1aa1
     repo: leanprover-community/mathlib
 analysis.inner_product_space.spectrum:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/Spectrum.lean
-  mathlib4_pr: 5061
-  ported: false
+  mathlib4_pr: 5058
+  ported: true
   source:
     commit: 6b0169218d01f2837d79ea2784882009a0da1aa1
     repo: leanprover-community/mathlib
@@ -12667,10 +12658,10 @@ field_theory.separable_degree:
     repo: leanprover-community/mathlib
 field_theory.splitting_field.construction:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/FieldTheory/SplittingField/Construction.lean
   mathlib4_pr: 4891
   ported: false
