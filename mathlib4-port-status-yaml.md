@@ -3022,7 +3022,17 @@ algebra.tropical.lattice:
 algebraic_geometry.AffineScheme:
   ported: false
 algebraic_geometry.Gamma_Spec_adjunction:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/AlgebraicGeometry/GammaSpecAdjunction.lean
+  mathlib4_pr: 5079
   ported: false
+  source:
+    commit: d39590fc8728fbf6743249802486f8c91ffe07bc
+    repo: leanprover-community/mathlib
 algebraic_geometry.Scheme:
   mathlib4_file: Mathlib/AlgebraicGeometry/Scheme.lean
   mathlib4_pr: 5040
@@ -17289,10 +17299,12 @@ representation_theory.Action:
     repo: leanprover-community/mathlib
 representation_theory.Rep:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/RepresentationTheory/Rep.lean
   mathlib4_pr: 5041
   ported: false

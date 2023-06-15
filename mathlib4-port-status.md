@@ -466,7 +466,7 @@ algebra.tropical.basic: Yes mathlib4#1165 9116dd6709f303dcf781632e15fdef382b0fc5
 algebra.tropical.big_operators: Yes mathlib4#1760 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 algebra.tropical.lattice: Yes mathlib4#1349 6d0adfa76594f304b4650d098273d4366edeb61b
 algebraic_geometry.AffineScheme: 'No'
-algebraic_geometry.Gamma_Spec_adjunction: 'No'
+algebraic_geometry.Gamma_Spec_adjunction: No mathlib4#5079 d39590fc8728fbf6743249802486f8c91ffe07bc
 algebraic_geometry.Scheme: Yes mathlib4#5040 06c75afebd8b612d3b20fe836424298f2387ca53
 algebraic_geometry.Spec: Yes mathlib4#4599 f0c8bf9245297a541f468be517f1bde6195105e9
 algebraic_geometry.elliptic_curve.point: 'No'
