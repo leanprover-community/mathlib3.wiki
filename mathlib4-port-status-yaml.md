@@ -1389,15 +1389,6 @@ algebra.hom.embedding:
 algebra.hom.equiv.basic:
   mathlib4_file: Mathlib/Algebra/Hom/Equiv/Basic.lean
   mathlib4_pr: 835
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: acff3f
-      name: easy
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5057
   ported: true
   source:
     commit: 67f362670ed961bcb80239dc40ca18bcd4289c77
@@ -12626,6 +12617,8 @@ field_theory.minpoly.field:
     repo: leanprover-community/mathlib
 field_theory.minpoly.is_integrally_closed:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/FieldTheory/Minpoly/IsIntegrallyClosed.lean
@@ -13523,15 +13516,6 @@ group_theory.subsemigroup.basic:
 group_theory.subsemigroup.center:
   mathlib4_file: Mathlib/GroupTheory/Subsemigroup/Center.lean
   mathlib4_pr: 1278
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: acff3f
-      name: easy
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5057
   ported: true
   source:
     commit: a437a2499163d85d670479f69f625f461cc5fef9
@@ -18119,10 +18103,12 @@ ring_theory.polynomial.eisenstein.is_integral:
   ported: false
 ring_theory.polynomial.gauss_lemma:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Polynomial/GaussLemma.lean
-  mathlib4_pr: 5076
+  mathlib4_pr: 5069
   ported: false
   source:
     commit: df76f43357840485b9d04ed5dee5ab115d420e87
@@ -18948,15 +18934,6 @@ topology.algebra.module.weak_dual:
 topology.algebra.monoid:
   mathlib4_file: Mathlib/Topology/Algebra/Monoid.lean
   mathlib4_pr: 2245
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: acff3f
-      name: easy
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5057
   ported: true
   source:
     commit: 6efec6bb9fcaed3cf1baaddb2eaadd8a2a06679c
