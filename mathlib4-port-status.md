@@ -1896,7 +1896,7 @@ geometry.euclidean.angle.oriented.affine: Yes mathlib4#5016 46b633fd842bef946944
 geometry.euclidean.angle.oriented.basic: Yes mathlib4#4966 f0c8bf9245297a541f468be517f1bde6195105e9
 geometry.euclidean.angle.oriented.right_angle: Yes mathlib4#5043 46b633fd842bef9469441c0209906f6dddd2b4f5
 geometry.euclidean.angle.oriented.rotation: Yes mathlib4#5009 f0c8bf9245297a541f468be517f1bde6195105e9
-geometry.euclidean.angle.sphere: No mathlib4#5054 46b633fd842bef9469441c0209906f6dddd2b4f5
+geometry.euclidean.angle.sphere: 'No'
 geometry.euclidean.angle.unoriented.affine: Yes mathlib4#4400 46b633fd842bef9469441c0209906f6dddd2b4f5
 geometry.euclidean.angle.unoriented.basic: Yes mathlib4#4376 46b633fd842bef9469441c0209906f6dddd2b4f5
 geometry.euclidean.angle.unoriented.conformal: Yes mathlib4#4397 46b633fd842bef9469441c0209906f6dddd2b4f5

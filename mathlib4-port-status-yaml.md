@@ -12742,17 +12742,7 @@ geometry.euclidean.angle.oriented.rotation:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
 geometry.euclidean.angle.sphere:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Geometry/Euclidean/Angle/Sphere.lean
-  mathlib4_pr: 5054
   ported: false
-  source:
-    commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
-    repo: leanprover-community/mathlib
 geometry.euclidean.angle.unoriented.affine:
   mathlib4_file: Mathlib/Geometry/Euclidean/Angle/Unoriented/Affine.lean
   mathlib4_pr: 4400
@@ -17852,10 +17842,10 @@ ring_theory.laurent_series:
     repo: leanprover-community/mathlib
 ring_theory.local_properties:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/LocalProperties.lean
   mathlib4_pr: 5010
   ported: false
@@ -20311,10 +20301,10 @@ topology.sheaves.local_predicate:
     repo: leanprover-community/mathlib
 topology.sheaves.locally_surjective:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Sheaves/LocallySurjective.lean
   mathlib4_pr: 4980
   ported: false
