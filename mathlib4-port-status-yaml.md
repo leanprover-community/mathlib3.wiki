@@ -5986,17 +5986,7 @@ category_theory.closed.cartesian:
     commit: 239d882c4fb58361ee8b3b39fb2091320edef10a
     repo: leanprover-community/mathlib
 category_theory.closed.functor:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/CategoryTheory/Closed/Functor.lean
-  mathlib4_pr: 4922
   ported: false
-  source:
-    commit: cea27692b3fdeb328a2ddba6aabf181754543184
-    repo: leanprover-community/mathlib
 category_theory.closed.functor_category:
   mathlib4_file: Mathlib/CategoryTheory/Closed/FunctorCategory.lean
   mathlib4_pr: 4686
@@ -12659,17 +12649,7 @@ field_theory.separable_degree:
     commit: d11893b411025250c8e61ff2f12ccbd7ee35ab15
     repo: leanprover-community/mathlib
 field_theory.splitting_field.construction:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/FieldTheory/SplittingField/Construction.lean
-  mathlib4_pr: 4891
   ported: false
-  source:
-    commit: df76f43357840485b9d04ed5dee5ab115d420e87
-    repo: leanprover-community/mathlib
 field_theory.splitting_field.is_splitting_field:
   mathlib4_file: Mathlib/FieldTheory/SplittingField/IsSplittingField.lean
   mathlib4_pr: 4714
