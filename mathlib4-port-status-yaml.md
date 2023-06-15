@@ -9452,15 +9452,6 @@ data.fintype.array:
 data.fintype.basic:
   mathlib4_file: Mathlib/Data/Fintype/Basic.lean
   mathlib4_pr: 429
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5034
   ported: true
   source:
     commit: d78597269638367c3863d40d45108f52207e03cf
@@ -10798,6 +10789,8 @@ data.nat.nth:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Data/Nat/Nth.lean
   mathlib4_pr: 2297
   ported: false
@@ -11870,18 +11863,9 @@ data.set.equitable:
 data.set.finite:
   mathlib4_file: Mathlib/Data/Set/Finite.lean
   mathlib4_pr: 1734
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5034
   ported: true
   source:
-    commit: 5bb9fffd23f9f65b367f5d451da18cc60bf47335
+    commit: 7fdd4f3746cb059edfdb5d52cba98f66fce418c0
     repo: leanprover-community/mathlib
 data.set.function:
   mathlib4_file: Mathlib/Data/Set/Function.lean

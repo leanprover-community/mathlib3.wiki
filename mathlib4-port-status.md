@@ -1765,7 +1765,7 @@ data.set.constructions: Yes mathlib4#1585 9003f28797c0664a49e4179487267c494477d8
 data.set.countable: Yes mathlib4#1788 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 data.set.enumerate: Yes mathlib4#1041 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 data.set.equitable: Yes mathlib4#1809 8631e2d5ea77f6c13054d9151d82b83069680cb1
-data.set.finite: Yes mathlib4#1734 5bb9fffd23f9f65b367f5d451da18cc60bf47335
+data.set.finite: Yes mathlib4#1734 7fdd4f3746cb059edfdb5d52cba98f66fce418c0
 data.set.function: Yes mathlib4#1035 996b0ff959da753a555053a480f36e5f264d4207
 data.set.functor: Yes mathlib4#1178 207cfac9fcd06138865b5d04f7091e46d9320432
 data.set.image: Yes mathlib4#949 4550138052d0a416b700c27056d492e2ef53214e
