@@ -774,14 +774,9 @@ algebra.continued_fractions.basic:
 algebra.continued_fractions.computation.approximation_corollaries:
   ported: false
 algebra.continued_fractions.computation.approximations:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/ContinuedFractions/Computation/Approximations.lean
   mathlib4_pr: 3917
-  ported: false
+  ported: true
   source:
     commit: a7e36e48519ab281320c4d192da6a7b348ce40ad
     repo: leanprover-community/mathlib
