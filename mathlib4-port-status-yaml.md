@@ -14181,8 +14181,6 @@ linear_algebra.matrix.ldl:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/LDL.lean
   mathlib4_pr: 5061
   ported: false
@@ -14232,8 +14230,6 @@ linear_algebra.matrix.pos_def:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/PosDef.lean
   mathlib4_pr: 5061
   ported: false
@@ -14275,8 +14271,6 @@ linear_algebra.matrix.spectrum:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Spectrum.lean
   mathlib4_pr: 5061
   ported: false
