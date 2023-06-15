@@ -12570,8 +12570,8 @@ field_theory.intermediate_field:
     repo: leanprover-community/mathlib
 field_theory.is_alg_closed.algebraic_closure:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/FieldTheory/IsAlgClosed/AlgebraicClosure.lean
@@ -12625,7 +12625,15 @@ field_theory.minpoly.field:
     commit: cbdf7b565832144d024caa5a550117c6df0204a5
     repo: leanprover-community/mathlib
 field_theory.minpoly.is_integrally_closed:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/FieldTheory/Minpoly/IsIntegrallyClosed.lean
+  mathlib4_pr: 5076
   ported: false
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 field_theory.mv_polynomial:
   mathlib4_file: Mathlib/FieldTheory/MvPolynomial.lean
   mathlib4_pr: 3372
@@ -18111,12 +18119,10 @@ ring_theory.polynomial.eisenstein.is_integral:
   ported: false
 ring_theory.polynomial.gauss_lemma:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Polynomial/GaussLemma.lean
-  mathlib4_pr: 5069
+  mathlib4_pr: 5076
   ported: false
   source:
     commit: df76f43357840485b9d04ed5dee5ab115d420e87
