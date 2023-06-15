@@ -235,7 +235,7 @@ algebra.hom.aut: Yes mathlib4#1111 d4f69d96f3532729da8ebb763f4bc26fcf640f06
 algebra.hom.centroid: Yes mathlib4#1325 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
 algebra.hom.commute: Yes mathlib4#831 6eb334bd8f3433d5b08ba156b8ec3e6af47e1904
 algebra.hom.embedding: Yes mathlib4#764 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-algebra.hom.equiv.basic: Yes mathlib4#835 67f362670ed961bcb80239dc40ca18bcd4289c77
+algebra.hom.equiv.basic: Yes mathlib4#835 1ac8d4304efba9d03fa720d06516fac845aa5353
 algebra.hom.equiv.type_tags: Yes mathlib4#943 3342d1b2178381196f818146ff79bc0e7ccd9e2d
 algebra.hom.equiv.units.basic: Yes mathlib4#895 a95b16cbade0f938fc24abd05412bde1e84bab9b
 algebra.hom.equiv.units.group_with_zero: Yes mathlib4#901 655994e298904d7e5bbd1e18c95defd7b543eb94
@@ -2023,7 +2023,7 @@ group_theory.submonoid.membership: Yes mathlib4#1699 e655e4ea5c6d02854696f974949
 group_theory.submonoid.operations: Yes mathlib4#1281 cf8e77c636317b059a8ce20807a29cf3772a0640
 group_theory.submonoid.pointwise: Yes mathlib4#1977 2bbc7e3884ba234309d2a43b19144105a753292e
 group_theory.subsemigroup.basic: Yes mathlib4#1180 feb99064803fd3108e37c18b0f77d0a8344677a3
-group_theory.subsemigroup.center: Yes mathlib4#1278 a437a2499163d85d670479f69f625f461cc5fef9
+group_theory.subsemigroup.center: Yes mathlib4#1278 1ac8d4304efba9d03fa720d06516fac845aa5353
 group_theory.subsemigroup.centralizer: Yes mathlib4#1286 cc67cd75b4e54191e13c2e8d722289a89e67e4fa
 group_theory.subsemigroup.membership: Yes mathlib4#1318 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
 group_theory.subsemigroup.operations: Yes mathlib4#1235 207cfac9fcd06138865b5d04f7091e46d9320432
@@ -2879,7 +2879,7 @@ topology.algebra.module.simple: Yes mathlib4#3307 f430769b562e0cedef59ee1ed968d6
 topology.algebra.module.star: Yes mathlib4#4135 ad84a13c884fd19e286fb7abb36f4b9ba7e2f615
 topology.algebra.module.strong_topology: Yes mathlib4#3684 f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
 topology.algebra.module.weak_dual: Yes mathlib4#3366 f2ce6086713c78a7f880485f7917ea547a215982
-topology.algebra.monoid: Yes mathlib4#2245 6efec6bb9fcaed3cf1baaddb2eaadd8a2a06679c
+topology.algebra.monoid: Yes mathlib4#2245 1ac8d4304efba9d03fa720d06516fac845aa5353
 topology.algebra.mul_action: Yes mathlib4#2013 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 topology.algebra.nonarchimedean.adic_topology: Yes mathlib4#3826 f0c8bf9245297a541f468be517f1bde6195105e9
 topology.algebra.nonarchimedean.bases: Yes mathlib4#3476 f2ce6086713c78a7f880485f7917ea547a215982

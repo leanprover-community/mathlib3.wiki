@@ -1391,7 +1391,7 @@ algebra.hom.equiv.basic:
   mathlib4_pr: 835
   ported: true
   source:
-    commit: 67f362670ed961bcb80239dc40ca18bcd4289c77
+    commit: 1ac8d4304efba9d03fa720d06516fac845aa5353
     repo: leanprover-community/mathlib
 algebra.hom.equiv.type_tags:
   mathlib4_file: Mathlib/Algebra/Hom/Equiv/TypeTags.lean
@@ -13518,7 +13518,7 @@ group_theory.subsemigroup.center:
   mathlib4_pr: 1278
   ported: true
   source:
-    commit: a437a2499163d85d670479f69f625f461cc5fef9
+    commit: 1ac8d4304efba9d03fa720d06516fac845aa5353
     repo: leanprover-community/mathlib
 group_theory.subsemigroup.centralizer:
   mathlib4_file: Mathlib/GroupTheory/Subsemigroup/Centralizer.lean
@@ -18253,10 +18253,12 @@ ring_theory.ring_hom.finite:
     repo: leanprover-community/mathlib
 ring_theory.ring_hom.finite_type:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/RingHom/FiniteType.lean
   mathlib4_pr: 5075
   ported: false
@@ -18936,7 +18938,7 @@ topology.algebra.monoid:
   mathlib4_pr: 2245
   ported: true
   source:
-    commit: 6efec6bb9fcaed3cf1baaddb2eaadd8a2a06679c
+    commit: 1ac8d4304efba9d03fa720d06516fac845aa5353
     repo: leanprover-community/mathlib
 topology.algebra.mul_action:
   mathlib4_file: Mathlib/Topology/Algebra/MulAction.lean
