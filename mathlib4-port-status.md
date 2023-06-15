@@ -1691,7 +1691,7 @@ data.polynomial.monic: Yes mathlib4#2745 cbdf7b565832144d024caa5a550117c6df0204a
 data.polynomial.monomial: Yes mathlib4#2623 220f71ba506c8958c9b41bd82226b3d06b0991e8
 data.polynomial.partial_fractions: Yes mathlib4#3133 6e70e0d419bf686784937d64ed4bfde866ff229e
 data.polynomial.reverse: Yes mathlib4#2729 44de64f183393284a16016dfb2a48ac97382f2bd
-data.polynomial.ring_division: Yes mathlib4#3029 517cc149e0b515d2893baa376226ed10feb319c7
+data.polynomial.ring_division: Yes mathlib4#3029 8efcf8022aac8e01df8d302dcebdbc25d6a886c8
 data.polynomial.splits: Yes mathlib4#3107 f694c7dead66f5d4c80f446c796a5aad14707f0e
 data.polynomial.taylor: Yes mathlib4#2850 70fd9563a21e7b963887c9360bd29b2393e6225a
 data.polynomial.unit_trinomial: Yes mathlib4#4948 302eab4f46abb63de520828de78c04cb0f9b5836
@@ -2084,7 +2084,7 @@ linear_algebra.direct_sum.tensor_product: Yes mathlib4#2977 9b9d125b7be0930f564a
 linear_algebra.dual: Yes mathlib4#3659 b1c017582e9f18d8494e5c18602a8cb4a6f843ac
 linear_algebra.eigenspace.basic: Yes mathlib4#4842 6b0169218d01f2837d79ea2784882009a0da1aa1
 linear_algebra.eigenspace.is_alg_closed: Yes mathlib4#4943 6b0169218d01f2837d79ea2784882009a0da1aa1
-linear_algebra.eigenspace.minpoly: Yes mathlib4#4861 6b0169218d01f2837d79ea2784882009a0da1aa1
+linear_algebra.eigenspace.minpoly: Yes mathlib4#4861 8efcf8022aac8e01df8d302dcebdbc25d6a886c8
 linear_algebra.exterior_algebra.basic: 'No'
 linear_algebra.exterior_algebra.grading: 'No'
 linear_algebra.exterior_algebra.of_alternating: 'No'

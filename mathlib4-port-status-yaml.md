@@ -11343,16 +11343,9 @@ data.polynomial.reverse:
 data.polynomial.ring_division:
   mathlib4_file: Mathlib/Data/Polynomial/RingDivision.lean
   mathlib4_pr: 3029
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5024
   ported: true
   source:
-    commit: 517cc149e0b515d2893baa376226ed10feb319c7
+    commit: 8efcf8022aac8e01df8d302dcebdbc25d6a886c8
     repo: leanprover-community/mathlib
 data.polynomial.splits:
   mathlib4_file: Mathlib/Data/Polynomial/Splits.lean
@@ -12692,13 +12685,6 @@ field_theory.splitting_field.construction:
 field_theory.splitting_field.is_splitting_field:
   mathlib4_file: Mathlib/FieldTheory/SplittingField/IsSplittingField.lean
   mathlib4_pr: 4714
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5024
   ported: true
   source:
     commit: 9fb8964792b4237dac6200193a0d533f1b3f7423
@@ -13884,16 +13870,9 @@ linear_algebra.eigenspace.is_alg_closed:
 linear_algebra.eigenspace.minpoly:
   mathlib4_file: Mathlib/LinearAlgebra/Eigenspace/Minpoly.lean
   mathlib4_pr: 4861
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5024
   ported: true
   source:
-    commit: 6b0169218d01f2837d79ea2784882009a0da1aa1
+    commit: 8efcf8022aac8e01df8d302dcebdbc25d6a886c8
     repo: leanprover-community/mathlib
 linear_algebra.exterior_algebra.basic:
   ported: false
