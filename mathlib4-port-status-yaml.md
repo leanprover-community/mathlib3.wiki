@@ -7307,6 +7307,8 @@ category_theory.monoidal.internal.Module:
   ported: false
 category_theory.monoidal.internal.functor_category:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Internal/FunctorCategory.lean
