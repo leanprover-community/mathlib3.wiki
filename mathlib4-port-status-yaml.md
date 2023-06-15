@@ -4650,6 +4650,15 @@ analysis.mean_inequalities:
 analysis.mean_inequalities_pow:
   mathlib4_file: Mathlib/Analysis/MeanInequalitiesPow.lean
   mathlib4_pr: 4331
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5084
   ported: true
   source:
     commit: 8f9fea08977f7e450770933ee6abb20733b47c92
