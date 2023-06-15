@@ -4700,8 +4700,8 @@ analysis.normed.group.SemiNormedGroup.completion:
   ported: false
 analysis.normed.group.SemiNormedGroup.kernels:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Normed/Group/SemiNormedGroupCat/Kernels.lean
