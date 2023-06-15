@@ -3424,8 +3424,6 @@ analysis.analytic.composition:
     repo: leanprover-community/mathlib
 analysis.analytic.inverse:
   labels:
-  - color: cc317c
-    name: help-wanted
   - color: e899cd
     name: WIP
   - color: 006B75
