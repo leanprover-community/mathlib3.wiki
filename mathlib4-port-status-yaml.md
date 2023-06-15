@@ -10400,6 +10400,15 @@ data.multiset.sum:
 data.mv_polynomial.basic:
   mathlib4_file: Mathlib/Data/MvPolynomial/Basic.lean
   mathlib4_pr: 2861
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5070
   ported: true
   source:
     commit: 2f5b500a507264de86d666a5f87ddb976e2d8de4
@@ -12631,7 +12640,17 @@ field_theory.perfect_closure:
 field_theory.polynomial_galois_group:
   ported: false
 field_theory.primitive_element:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/FieldTheory/PrimitiveElement.lean
+  mathlib4_pr: 5071
   ported: false
+  source:
+    commit: df76f43357840485b9d04ed5dee5ab115d420e87
+    repo: leanprover-community/mathlib
 field_theory.ratfunc:
   mathlib4_file: Mathlib/FieldTheory/RatFunc.lean
   mathlib4_pr: 4293

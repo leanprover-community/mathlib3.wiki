@@ -1884,7 +1884,7 @@ field_theory.mv_polynomial: Yes mathlib4#3372 039a089d2a4b93c761b234f3e5f5aeb752
 field_theory.normal: Yes mathlib4#4856 9fb8964792b4237dac6200193a0d533f1b3f7423
 field_theory.perfect_closure: Yes mathlib4#2879 70fd9563a21e7b963887c9360bd29b2393e6225a
 field_theory.polynomial_galois_group: 'No'
-field_theory.primitive_element: 'No'
+field_theory.primitive_element: No mathlib4#5071 df76f43357840485b9d04ed5dee5ab115d420e87
 field_theory.ratfunc: Yes mathlib4#4293 67237461d7cbf410706a6a06f4d40cbb594c32dc
 field_theory.separable: Yes mathlib4#4272 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 field_theory.separable_degree: Yes mathlib4#4287 d11893b411025250c8e61ff2f12ccbd7ee35ab15
