@@ -12686,6 +12686,15 @@ field_theory.separable_degree:
 field_theory.splitting_field.construction:
   mathlib4_file: Mathlib/FieldTheory/SplittingField/Construction.lean
   mathlib4_pr: 4891
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5070
   ported: true
   source:
     commit: df76f43357840485b9d04ed5dee5ab115d420e87
