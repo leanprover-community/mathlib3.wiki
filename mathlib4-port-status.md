@@ -147,7 +147,8 @@ algebra.char_zero.infinite: Yes mathlib4#1694 0a0ec35061ed9960bf0e7ffb0335f44447
 algebra.char_zero.lemmas: Yes mathlib4#1164 acee671f47b8e7972a1eb6f4eed74b4b3abce829
 algebra.char_zero.quotient: Yes mathlib4#2022 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 algebra.continued_fractions.basic: Yes mathlib4#3379 a7e36e48519ab281320c4d192da6a7b348ce40ad
-algebra.continued_fractions.computation.approximation_corollaries: 'No'
+algebra.continued_fractions.computation.approximation_corollaries: No mathlib4#5103
+  f0c8bf9245297a541f468be517f1bde6195105e9
 algebra.continued_fractions.computation.approximations: Yes mathlib4#3917 a7e36e48519ab281320c4d192da6a7b348ce40ad
 algebra.continued_fractions.computation.basic: Yes mathlib4#3788 a7e36e48519ab281320c4d192da6a7b348ce40ad
 algebra.continued_fractions.computation.correctness_terminating: Yes mathlib4#3846

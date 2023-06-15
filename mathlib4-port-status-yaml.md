@@ -772,7 +772,19 @@ algebra.continued_fractions.basic:
     commit: a7e36e48519ab281320c4d192da6a7b348ce40ad
     repo: leanprover-community/mathlib
 algebra.continued_fractions.computation.approximation_corollaries:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Algebra/ContinuedFractions/Computation/ApproximationCorollaries.lean
+  mathlib4_pr: 5103
   ported: false
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 algebra.continued_fractions.computation.approximations:
   mathlib4_file: Mathlib/Algebra/ContinuedFractions/Computation/Approximations.lean
   mathlib4_pr: 3917
