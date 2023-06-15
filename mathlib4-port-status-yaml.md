@@ -10391,13 +10391,6 @@ data.multiset.sum:
 data.mv_polynomial.basic:
   mathlib4_file: Mathlib/Data/MvPolynomial/Basic.lean
   mathlib4_pr: 2861
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5070
   ported: true
   source:
     commit: 2f5b500a507264de86d666a5f87ddb976e2d8de4
@@ -12650,10 +12643,10 @@ field_theory.polynomial_galois_group:
   ported: false
 field_theory.primitive_element:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/FieldTheory/PrimitiveElement.lean
   mathlib4_pr: 5071
   ported: false
@@ -12684,13 +12677,6 @@ field_theory.separable_degree:
 field_theory.splitting_field.construction:
   mathlib4_file: Mathlib/FieldTheory/SplittingField/Construction.lean
   mathlib4_pr: 4891
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5070
   ported: true
   source:
     commit: df76f43357840485b9d04ed5dee5ab115d420e87
@@ -18108,8 +18094,6 @@ ring_theory.polynomial.eisenstein.is_integral:
   ported: false
 ring_theory.polynomial.gauss_lemma:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Polynomial/GaussLemma.lean
