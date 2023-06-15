@@ -11355,10 +11355,12 @@ data.polynomial.ring_division:
   mathlib4_pr: 3029
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 5024
   ported: true
   source:
@@ -12682,6 +12684,15 @@ field_theory.splitting_field.construction:
 field_theory.splitting_field.is_splitting_field:
   mathlib4_file: Mathlib/FieldTheory/SplittingField/IsSplittingField.lean
   mathlib4_pr: 4714
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5024
   ported: true
   source:
     commit: 9fb8964792b4237dac6200193a0d533f1b3f7423
@@ -13878,10 +13889,12 @@ linear_algebra.eigenspace.minpoly:
   mathlib4_pr: 4861
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 5024
   ported: true
   source:
@@ -18094,8 +18107,8 @@ ring_theory.polynomial.eisenstein.is_integral:
   ported: false
 ring_theory.polynomial.gauss_lemma:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Polynomial/GaussLemma.lean
