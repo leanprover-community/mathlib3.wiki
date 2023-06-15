@@ -3066,7 +3066,7 @@ topology.sheaves.forget: Yes mathlib4#4407 85d6221d32c37e68f05b2e42cde6cee658dae
 topology.sheaves.functors: Yes mathlib4#4392 85d6221d32c37e68f05b2e42cde6cee658dae5e9
 topology.sheaves.limits: Yes mathlib4#4096 70fd9563a21e7b963887c9360bd29b2393e6225a
 topology.sheaves.local_predicate: Yes mathlib4#4497 b8fb47c4f31648a8273c864e75f06c7b759e468c
-topology.sheaves.locally_surjective: 'No'
+topology.sheaves.locally_surjective: Yes mathlib4#4980 fb7698eb37544cbb66292b68b40e54d001f8d1a9
 topology.sheaves.operations: No mathlib4#4731 70fd9563a21e7b963887c9360bd29b2393e6225a
 topology.sheaves.presheaf: Yes mathlib4#3828 8a318021995877a44630c898d0b2bc376fceef3b
 topology.sheaves.presheaf_of_functions: Yes mathlib4#4092 6c31dd6563a3745bf8e0b80bdd077167583ebb8f
