@@ -777,8 +777,6 @@ algebra.continued_fractions.computation.approximation_corollaries:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/ContinuedFractions/Computation/ApproximationCorollaries.lean
   mathlib4_pr: 5103
   ported: false
