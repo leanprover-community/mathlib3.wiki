@@ -14810,8 +14810,6 @@ measure_theory.constructions.borel_space.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 5080
   ported: true
   source:
@@ -14854,8 +14852,6 @@ measure_theory.constructions.polish:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 5080
   ported: true
   source:
@@ -16306,8 +16302,8 @@ order.category.FinBddDistLat:
     repo: leanprover-community/mathlib
 order.category.FinBoolAlg:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Order/Category/FinBoolAlgCat.lean
@@ -20291,8 +20287,6 @@ topology.sheaves.operations:
     name: mathlib-port
   - color: 06e039
     name: ready-to-merge
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Topology/Sheaves/Operations.lean
   mathlib4_pr: 4731
   ported: false
