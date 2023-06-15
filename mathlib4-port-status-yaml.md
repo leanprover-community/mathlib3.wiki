@@ -293,8 +293,6 @@ algebra.category.Algebra.limits:
   ported: false
 algebra.category.BoolRing:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -3091,8 +3089,6 @@ algebraic_geometry.open_immersion.Scheme:
   ported: false
 algebraic_geometry.open_immersion.basic:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicGeometry/OpenImmersion/Basic.lean
@@ -3436,6 +3432,8 @@ analysis.analytic.inverse:
   labels:
   - color: cc317c
     name: help-wanted
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Analytic/Inverse.lean
@@ -4707,8 +4705,8 @@ analysis.normed.field.unit_ball:
     repo: leanprover-community/mathlib
 analysis.normed.group.SemiNormedGroup:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Normed/Group/SemiNormedGroupCat.lean
@@ -16292,18 +16290,9 @@ order.category.BddOrd:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
     repo: leanprover-community/mathlib
 order.category.BoolAlg:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Order/Category/BoolAlgCat.lean
-  mathlib4_pr: 5053
-  ported: false
+  mathlib4_pr: 5023
+  ported: true
   source:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
     repo: leanprover-community/mathlib
@@ -16322,18 +16311,9 @@ order.category.DistLat:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
     repo: leanprover-community/mathlib
 order.category.FinBddDistLat:
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Order/Category/FinBddDistLatCat.lean
-  mathlib4_pr: 5052
-  ported: false
+  mathlib4_pr: 5051
+  ported: true
   source:
     commit: 937b1c59c58710ef8ed91f8727ef402d49d621a2
     repo: leanprover-community/mathlib
@@ -16341,8 +16321,6 @@ order.category.FinBoolAlg:
   labels:
   - color: e899cd
     name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   - color: f99094
