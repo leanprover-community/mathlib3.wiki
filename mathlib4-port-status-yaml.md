@@ -10397,8 +10397,6 @@ data.mv_polynomial.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 5070
   ported: true
   source:
@@ -12692,8 +12690,6 @@ field_theory.splitting_field.construction:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 5070
   ported: true
   source:
@@ -18266,8 +18262,6 @@ ring_theory.ring_hom.finite_type:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/RingHom/FiniteType.lean
   mathlib4_pr: 5075
   ported: false
