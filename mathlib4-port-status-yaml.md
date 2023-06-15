@@ -14825,6 +14825,15 @@ measure_theory.category.Meas:
 measure_theory.constructions.borel_space.basic:
   mathlib4_file: Mathlib/MeasureTheory/Constructions/BorelSpace/Basic.lean
   mathlib4_pr: 4018
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5080
   ported: true
   source:
     commit: 20d5763051978e9bc6428578ed070445df6a18b3
@@ -14860,6 +14869,15 @@ measure_theory.constructions.pi:
 measure_theory.constructions.polish:
   mathlib4_file: Mathlib/MeasureTheory/Constructions/Polish.lean
   mathlib4_pr: 4064
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5080
   ported: true
   source:
     commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
@@ -16313,8 +16331,6 @@ order.category.FinBoolAlg:
     name: WIP
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Order/Category/FinBoolAlgCat.lean
   mathlib4_pr: 5052
   ported: false
