@@ -1554,7 +1554,7 @@ data.multiset.range: Yes mathlib4#1528 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 data.multiset.sections: Yes mathlib4#1554 9003f28797c0664a49e4179487267c494477d853
 data.multiset.sort: Yes mathlib4#1639 008205aa645b3f194c1da47025c5f110c8406eab
 data.multiset.sum: Yes mathlib4#1546 9003f28797c0664a49e4179487267c494477d853
-data.mv_polynomial.basic: Yes mathlib4#2861 2f5b500a507264de86d666a5f87ddb976e2d8de4
+data.mv_polynomial.basic: Yes mathlib4#2861 c8734e8953e4b439147bd6f75c2163f6d27cdce6
 data.mv_polynomial.cardinal: Yes mathlib4#3090 3cd7b577c6acf365f59a6376c5867533124eff6b
 data.mv_polynomial.comap: Yes mathlib4#2904 aba31c938d3243cc671be7091b28a1e0814647ee
 data.mv_polynomial.comm_ring: Yes mathlib4#2971 2f5b500a507264de86d666a5f87ddb976e2d8de4

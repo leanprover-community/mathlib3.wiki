@@ -10393,7 +10393,7 @@ data.mv_polynomial.basic:
   mathlib4_pr: 2861
   ported: true
   source:
-    commit: 2f5b500a507264de86d666a5f87ddb976e2d8de4
+    commit: c8734e8953e4b439147bd6f75c2163f6d27cdce6
     repo: leanprover-community/mathlib
 data.mv_polynomial.cardinal:
   mathlib4_file: Mathlib/Data/MvPolynomial/Cardinal.lean
@@ -11337,8 +11337,8 @@ data.polynomial.ring_division:
   mathlib4_pr: 3029
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5024
@@ -12686,8 +12686,8 @@ field_theory.splitting_field.is_splitting_field:
   mathlib4_pr: 4714
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5024
@@ -13878,8 +13878,8 @@ linear_algebra.eigenspace.minpoly:
   mathlib4_pr: 4861
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5024
