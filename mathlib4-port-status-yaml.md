@@ -10785,8 +10785,6 @@ data.nat.multiplicity:
     repo: leanprover-community/mathlib
 data.nat.nth:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   - color: f99094
