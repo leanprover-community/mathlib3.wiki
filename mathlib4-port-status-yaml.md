@@ -14246,16 +14246,9 @@ linear_algebra.matrix.polynomial:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 linear_algebra.matrix.pos_def:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/PosDef.lean
-  mathlib4_pr: 5061
-  ported: false
+  mathlib4_pr: 5060
+  ported: true
   source:
     commit: 07992a1d1f7a4176c6d3f160209608be4e198566
     repo: leanprover-community/mathlib

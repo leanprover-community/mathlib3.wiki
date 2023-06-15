@@ -2136,7 +2136,7 @@ linear_algebra.matrix.nondegenerate: Yes mathlib4#3564 2a32c70c78096758af93e997b
 linear_algebra.matrix.nonsingular_inverse: Yes mathlib4#3647 a07a7ae98384cd6485d7825e161e528ba78ef3bc
 linear_algebra.matrix.orthogonal: Yes mathlib4#3235 790e98fbb5ec433d89d833320954607e79ae9071
 linear_algebra.matrix.polynomial: Yes mathlib4#3550 70fd9563a21e7b963887c9360bd29b2393e6225a
-linear_algebra.matrix.pos_def: No mathlib4#5061 07992a1d1f7a4176c6d3f160209608be4e198566
+linear_algebra.matrix.pos_def: Yes mathlib4#5060 07992a1d1f7a4176c6d3f160209608be4e198566
 linear_algebra.matrix.reindex: Yes mathlib4#3549 1cfdf5f34e1044ecb65d10be753008baaf118edf
 linear_algebra.matrix.schur_complement: 'No Please wait for mathlib3#18843
 
