@@ -1393,8 +1393,8 @@ algebra.hom.equiv.basic:
   mathlib4_pr: 835
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: acff3f
       name: easy
     - color: D4C5F9
@@ -13518,8 +13518,8 @@ group_theory.subsemigroup.center:
   mathlib4_pr: 1278
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: acff3f
       name: easy
     - color: D4C5F9
@@ -18952,8 +18952,8 @@ topology.algebra.monoid:
   mathlib4_pr: 2245
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: acff3f
       name: easy
     - color: D4C5F9
