@@ -4403,8 +4403,6 @@ analysis.convolution:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/Convolution.lean
   mathlib4_pr: 4929
   ported: false
@@ -4686,12 +4684,12 @@ analysis.normed.field.unit_ball:
     repo: leanprover-community/mathlib
 analysis.normed.group.SemiNormedGroup:
   labels:
-  - color: bfd4f2
-    name: delegated
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Normed/Group/SemiNormedGroupCat.lean
-  mathlib4_pr: 4047
+  mathlib4_pr: 5060
   ported: false
   source:
     commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
