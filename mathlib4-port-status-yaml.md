@@ -18260,7 +18260,19 @@ ring_theory.ring_hom.integral:
     commit: a7c017d750512a352b623b1824d75da5998457d0
     repo: leanprover-community/mathlib
 ring_theory.ring_hom.surjective:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/RingTheory/RingHom/Surjective.lean
+  mathlib4_pr: 5066
   ported: false
+  source:
+    commit: 831c494092374cfe9f50591ed0ac81a25efc5b86
+    repo: leanprover-community/mathlib
 ring_theory.ring_hom_properties:
   mathlib4_file: Mathlib/RingTheory/RingHomProperties.lean
   mathlib4_pr: 4404
