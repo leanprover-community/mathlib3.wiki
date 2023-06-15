@@ -2082,12 +2082,6 @@ algebra.order.absolute_value:
   mathlib4_pr: 974
   mathlib4_sync_prs:
   - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3448
-  - labels:
     - color: cc317c
       name: help-wanted
     - color: f99094
@@ -2099,7 +2093,7 @@ algebra.order.absolute_value:
     num: 1238
   ported: true
   source:
-    commit: fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
+    commit: 0013240bce820e3096cebb7ccf6d17e3f35f77ca
     repo: leanprover-community/mathlib
 algebra.order.algebra:
   mathlib4_file: Mathlib/Algebra/Order/Algebra.lean
