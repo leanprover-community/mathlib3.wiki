@@ -19417,10 +19417,10 @@ topology.category.TopCommRing:
     repo: leanprover-community/mathlib
 topology.category.UniformSpace:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Category/UniformSpace.lean
   mathlib4_pr: 4531
   ported: false
