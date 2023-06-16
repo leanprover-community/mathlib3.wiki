@@ -18136,14 +18136,9 @@ ring_theory.polynomial.cyclotomic.eval:
 ring_theory.polynomial.cyclotomic.expand:
   ported: false
 ring_theory.polynomial.cyclotomic.roots:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Polynomial/Cyclotomic/Roots.lean
   mathlib4_pr: 5138
-  ported: false
+  ported: true
   source:
     commit: 7fdeecc0d03cd40f7a165e6cf00a4d2286db599f
     repo: leanprover-community/mathlib
