@@ -12666,6 +12666,8 @@ field_theory.minpoly.field:
     repo: leanprover-community/mathlib
 field_theory.minpoly.is_integrally_closed:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/FieldTheory/Minpoly/IsIntegrallyClosed.lean
@@ -16337,12 +16339,14 @@ order.category.FinBddDistLat:
     repo: leanprover-community/mathlib
 order.category.FinBoolAlg:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Order/Category/FinBoolAlgCat.lean
-  mathlib4_pr: 5052
+  mathlib4_pr: 5117
   ported: false
   source:
     commit: 937b1c59c58710ef8ed91f8727ef402d49d621a2
@@ -18290,12 +18294,14 @@ ring_theory.ring_hom.finite:
     repo: leanprover-community/mathlib
 ring_theory.ring_hom.finite_type:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/RingHom/FiniteType.lean
-  mathlib4_pr: 5075
+  mathlib4_pr: 5117
   ported: false
   source:
     commit: 64fc7238fb41b1a4f12ff05e3d5edfa360dd768c

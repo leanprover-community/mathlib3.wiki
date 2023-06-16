@@ -2464,7 +2464,7 @@ order.category.BoolAlg: Yes mathlib4#5023 e8ac6315bcfcbaf2d19a046719c3b553206dac
 order.category.CompleteLat: Yes mathlib4#5019 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.DistLat: Yes mathlib4#3458 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.FinBddDistLat: Yes mathlib4#5051 937b1c59c58710ef8ed91f8727ef402d49d621a2
-order.category.FinBoolAlg: No mathlib4#5052 937b1c59c58710ef8ed91f8727ef402d49d621a2
+order.category.FinBoolAlg: No mathlib4#5117 937b1c59c58710ef8ed91f8727ef402d49d621a2
 order.category.FinPartOrd: Yes mathlib4#3831 937b1c59c58710ef8ed91f8727ef402d49d621a2
 order.category.Frm: Yes mathlib4#3970 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.HeytAlg: Yes mathlib4#5021 e8ac6315bcfcbaf2d19a046719c3b553206dac75
@@ -2773,7 +2773,7 @@ ring_theory.quotient_nilpotent: Yes mathlib4#3293 da420a8c6dd5bdfb85c4ced85c3438
 ring_theory.quotient_noetherian: Yes mathlib4#3308 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 ring_theory.rees_algebra: Yes mathlib4#3252 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.ring_hom.finite: Yes mathlib4#5013 b5aecf07a179c60b6b37c1ac9da952f3b565c785
-ring_theory.ring_hom.finite_type: No mathlib4#5075 64fc7238fb41b1a4f12ff05e3d5edfa360dd768c
+ring_theory.ring_hom.finite_type: No mathlib4#5117 64fc7238fb41b1a4f12ff05e3d5edfa360dd768c
 ring_theory.ring_hom.integral: Yes mathlib4#5004 a7c017d750512a352b623b1824d75da5998457d0
 ring_theory.ring_hom.surjective: Yes mathlib4#5066 831c494092374cfe9f50591ed0ac81a25efc5b86
 ring_theory.ring_hom_properties: Yes mathlib4#4404 a7c017d750512a352b623b1824d75da5998457d0
