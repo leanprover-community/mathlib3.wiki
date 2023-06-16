@@ -2444,7 +2444,7 @@ number_theory.wilson: Yes mathlib4#4970 c471da714c044131b90c133701e51b877c246677
 number_theory.zeta_function: 'No'
 number_theory.zeta_values: 'No'
 number_theory.zsqrtd.basic: Yes mathlib4#3034 e8638a0fcaf73e4500469f368ef9494e495099b3
-number_theory.zsqrtd.gaussian_int: 'No'
+number_theory.zsqrtd.gaussian_int: No mathlib4#5134 e8638a0fcaf73e4500469f368ef9494e495099b3
 number_theory.zsqrtd.quadratic_reciprocity: 'No'
 number_theory.zsqrtd.to_real: Yes mathlib4#3053 e59154361202a34b26176e0de9267ef8e2dcd446
 order.antichain: Yes mathlib4#1206 c227d107bbada5d0d9d20287e3282c0a7f1651a0

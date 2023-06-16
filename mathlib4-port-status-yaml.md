@@ -16203,7 +16203,17 @@ number_theory.zsqrtd.basic:
     commit: e8638a0fcaf73e4500469f368ef9494e495099b3
     repo: leanprover-community/mathlib
 number_theory.zsqrtd.gaussian_int:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/NumberTheory/Zsqrtd/GaussianInt.lean
+  mathlib4_pr: 5134
   ported: false
+  source:
+    commit: e8638a0fcaf73e4500469f368ef9494e495099b3
+    repo: leanprover-community/mathlib
 number_theory.zsqrtd.quadratic_reciprocity:
   ported: false
 number_theory.zsqrtd.to_real:
