@@ -3442,10 +3442,10 @@ analysis.analytic.inverse:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Analytic/Inverse.lean
   mathlib4_pr: 5032
   ported: false
@@ -12591,8 +12591,8 @@ field_theory.fixed:
     repo: leanprover-community/mathlib
 field_theory.galois:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   - color: E96E5B
@@ -18190,8 +18190,8 @@ ring_theory.polynomial.scale_roots:
     repo: leanprover-community/mathlib
 ring_theory.polynomial.selmer:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Polynomial/Selmer.lean
@@ -18286,10 +18286,10 @@ ring_theory.ring_hom.finite:
     repo: leanprover-community/mathlib
 ring_theory.ring_hom.finite_type:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/RingHom/FiniteType.lean
   mathlib4_pr: 5075
   ported: false
