@@ -17238,12 +17238,14 @@ probability.kernel.basic:
     repo: leanprover-community/mathlib
 probability.kernel.composition:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: e899cd
+    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Probability/Kernel/Composition.lean
-  mathlib4_pr: 5044
+  mathlib4_pr: 5140
   ported: false
   source:
     commit: 3b92d54a05ee592aa2c6181a4e76b1bb7cc45d0b
@@ -17257,7 +17259,19 @@ probability.kernel.condexp:
 probability.kernel.disintegration:
   ported: false
 probability.kernel.integral_comp_prod:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Probability/Kernel/IntegralCompProd.lean
+  mathlib4_pr: 5140
   ported: false
+  source:
+    commit: c0d694db494dd4f9aa57f2714b6e4c82b4ebc113
+    repo: leanprover-community/mathlib
 probability.kernel.invariance:
   ported: false
 probability.kernel.measurable_integral:
