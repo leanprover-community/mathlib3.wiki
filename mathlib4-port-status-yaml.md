@@ -292,17 +292,7 @@ algebra.category.Algebra.basic:
 algebra.category.Algebra.limits:
   ported: false
 algebra.category.BoolRing:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Algebra/Category/BoolRingCat.lean
-  mathlib4_pr: 5053
   ported: false
-  source:
-    commit: 67779f73e572fd1fec2218648b2078d167d16c0a
-    repo: leanprover-community/mathlib
 algebra.category.Group.Z_Module_equivalence:
   mathlib4_file: Mathlib/Algebra/Category/GroupCat/ZModuleEquivalence.lean
   mathlib4_pr: 3732
@@ -3038,8 +3028,8 @@ algebraic_geometry.AffineScheme:
   ported: false
 algebraic_geometry.Gamma_Spec_adjunction:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicGeometry/GammaSpecAdjunction.lean
