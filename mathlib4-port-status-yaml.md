@@ -12564,7 +12564,12 @@ field_theory.finite.basic:
     commit: 12a85fac627bea918960da036049d611b1a3ee43
     repo: leanprover-community/mathlib
 field_theory.finite.galois_field:
+  mathlib4_file: Mathlib/FieldTheory/Finite/GaloisField.lean
+  mathlib4_pr: 5139
   ported: false
+  source:
+    commit: 4b05d3f4f0601dca8abf99c4ec99187682ed0bba
+    repo: leanprover-community/mathlib
 field_theory.finite.polynomial:
   mathlib4_file: Mathlib/FieldTheory/Finite/Polynomial.lean
   mathlib4_pr: 4597
