@@ -18142,7 +18142,17 @@ ring_theory.polynomial.cyclotomic.eval:
 ring_theory.polynomial.cyclotomic.expand:
   ported: false
 ring_theory.polynomial.cyclotomic.roots:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Polynomial/Cyclotomic/Roots.lean
+  mathlib4_pr: 5138
   ported: false
+  source:
+    commit: 7fdeecc0d03cd40f7a165e6cf00a4d2286db599f
+    repo: leanprover-community/mathlib
 ring_theory.polynomial.dickson:
   mathlib4_file: Mathlib/RingTheory/Polynomial/Dickson.lean
   mathlib4_pr: 4382
