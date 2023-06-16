@@ -12717,7 +12717,17 @@ field_theory.perfect_closure:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 field_theory.polynomial_galois_group:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/FieldTheory/PolynomialGaloisGroup.lean
+  mathlib4_pr: 5159
   ported: false
+  source:
+    commit: e3f4be1fcb5376c4948d7f095bec45350bfb9d1a
+    repo: leanprover-community/mathlib
 field_theory.primitive_element:
   mathlib4_file: Mathlib/FieldTheory/PrimitiveElement.lean
   mathlib4_pr: 5071
