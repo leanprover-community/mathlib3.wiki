@@ -934,7 +934,7 @@ category_theory.elements: Yes mathlib4#2815 8a318021995877a44630c898d0b2bc376fce
 category_theory.elementwise: Yes mathlib4#2872 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.endofunctor.algebra: Yes mathlib4#3541 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.endomorphism: Yes mathlib4#2310 32253a1a1071173b33dc7d6a218cf722c6feb514
-category_theory.enriched.basic: 'No'
+category_theory.enriched.basic: No mathlib4#5154 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
 category_theory.epi_mono: Yes mathlib4#2292 48085f140e684306f9e7da907cd5932056d1aded
 category_theory.eq_to_hom: Yes mathlib4#2207 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.equivalence: Yes mathlib4#1287 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
