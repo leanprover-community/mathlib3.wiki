@@ -283,6 +283,8 @@ algebra.category.Algebra.basic:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Algebra/Category/AlgebraCat/Basic.lean
   mathlib4_pr: 4504
   ported: false
@@ -16140,12 +16142,10 @@ number_theory.padics.ring_homs:
     repo: leanprover-community/mathlib
 number_theory.pell:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/Pell.lean
   mathlib4_pr: 5137
   ported: false
