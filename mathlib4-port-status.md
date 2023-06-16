@@ -2598,7 +2598,7 @@ probability.kernel.cond_distrib: 'No'
 probability.kernel.condexp: 'No'
 probability.kernel.disintegration: 'No'
 probability.kernel.integral_comp_prod: No mathlib4#5140 c0d694db494dd4f9aa57f2714b6e4c82b4ebc113
-probability.kernel.invariance: No mathlib4#5145 3b92d54a05ee592aa2c6181a4e76b1bb7cc45d0b
+probability.kernel.invariance: Yes mathlib4#5142 3b92d54a05ee592aa2c6181a4e76b1bb7cc45d0b
 probability.kernel.measurable_integral: Yes mathlib4#4884 28b2a92f2996d28e580450863c130955de0ed398
 probability.kernel.with_density: Yes mathlib4#5027 c0d694db494dd4f9aa57f2714b6e4c82b4ebc113
 probability.martingale.basic: 'No'
@@ -2745,7 +2745,7 @@ ring_theory.polynomial.bernstein: Yes mathlib4#4661 bbeb185db4ccee8ed07dc4844941
 ring_theory.polynomial.chebyshev: Yes mathlib4#2880 d774451114d6045faeb6751c396bea1eb9058946
 ring_theory.polynomial.content: Yes mathlib4#3066 7a030ab8eb5d99f05a891dccc49c5b5b90c947d3
 ring_theory.polynomial.cyclotomic.basic: Yes mathlib4#4805 7fdeecc0d03cd40f7a165e6cf00a4d2286db599f
-ring_theory.polynomial.cyclotomic.eval: No mathlib4#5146 5bfbcca0a7ffdd21cf1682e59106d6c942434a32
+ring_theory.polynomial.cyclotomic.eval: Yes mathlib4#5144 5bfbcca0a7ffdd21cf1682e59106d6c942434a32
 ring_theory.polynomial.cyclotomic.expand: No mathlib4#5145 5bfbcca0a7ffdd21cf1682e59106d6c942434a32
 ring_theory.polynomial.cyclotomic.roots: Yes mathlib4#5138 7fdeecc0d03cd40f7a165e6cf00a4d2286db599f
 ring_theory.polynomial.dickson: Yes mathlib4#4382 70fd9563a21e7b963887c9360bd29b2393e6225a
@@ -2963,7 +2963,7 @@ topology.continuous_function.stone_weierstrass: Yes mathlib4#4701 16e59248c0ebaf
 topology.continuous_function.t0_sierpinski: Yes mathlib4#2240 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.continuous_function.units: Yes mathlib4#4818 a148d797a1094ab554ad4183a4ad6f130358ef64
 topology.continuous_function.weierstrass: Yes mathlib4#4698 17ef379e997badd73e5eabb4d38f11919ab3c4b3
-topology.continuous_function.zero_at_infty: No mathlib4#4255 ba5ff5ad5d120fb0ef094ad2994967e9bfaf5112
+topology.continuous_function.zero_at_infty: 'No'
 topology.continuous_on: Yes mathlib4#1907 d4f691b9e5f94cfc64639973f3544c95f8d5d494
 topology.covering: Yes mathlib4#3031 b8c810e2aac4a30bf8cda1e1c38d4f2e6065b2e7
 topology.dense_embedding: Yes mathlib4#2003 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46

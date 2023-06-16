@@ -17291,14 +17291,9 @@ probability.kernel.integral_comp_prod:
     commit: c0d694db494dd4f9aa57f2714b6e4c82b4ebc113
     repo: leanprover-community/mathlib
 probability.kernel.invariance:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Probability/Kernel/Invariance.lean
-  mathlib4_pr: 5145
-  ported: false
+  mathlib4_pr: 5142
+  ported: true
   source:
     commit: 3b92d54a05ee592aa2c6181a4e76b1bb7cc45d0b
     repo: leanprover-community/mathlib
@@ -18172,14 +18167,9 @@ ring_theory.polynomial.cyclotomic.basic:
     commit: 7fdeecc0d03cd40f7a165e6cf00a4d2286db599f
     repo: leanprover-community/mathlib
 ring_theory.polynomial.cyclotomic.eval:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Polynomial/Cyclotomic/Eval.lean
-  mathlib4_pr: 5146
-  ported: false
+  mathlib4_pr: 5144
+  ported: true
   source:
     commit: 5bfbcca0a7ffdd21cf1682e59106d6c942434a32
     repo: leanprover-community/mathlib
@@ -19636,17 +19626,7 @@ topology.continuous_function.weierstrass:
     commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
     repo: leanprover-community/mathlib
 topology.continuous_function.zero_at_infty:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Topology/ContinuousFunction/ZeroAtInfty.lean
-  mathlib4_pr: 4255
   ported: false
-  source:
-    commit: ba5ff5ad5d120fb0ef094ad2994967e9bfaf5112
-    repo: leanprover-community/mathlib
 topology.continuous_on:
   mathlib4_file: Mathlib/Topology/ContinuousOn.lean
   mathlib4_pr: 1907
