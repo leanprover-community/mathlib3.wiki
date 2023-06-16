@@ -12668,6 +12668,8 @@ field_theory.minpoly.is_integrally_closed:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/FieldTheory/Minpoly/IsIntegrallyClosed.lean
@@ -18338,6 +18340,8 @@ ring_theory.roots_of_unity.minpoly:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/RootsOfUnity/Minpoly.lean
