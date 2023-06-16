@@ -17256,14 +17256,9 @@ probability.kernel.composition:
     commit: 3b92d54a05ee592aa2c6181a4e76b1bb7cc45d0b
     repo: leanprover-community/mathlib
 probability.kernel.cond_cdf:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Probability/Kernel/CondCdf.lean
   mathlib4_pr: 5143
-  ported: false
+  ported: true
   source:
     commit: 3b88f4005dc2e28d42f974cc1ce838f0dafb39b8
     repo: leanprover-community/mathlib
