@@ -773,10 +773,10 @@ algebra.continued_fractions.basic:
     repo: leanprover-community/mathlib
 algebra.continued_fractions.computation.approximation_corollaries:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/ContinuedFractions/Computation/ApproximationCorollaries.lean
   mathlib4_pr: 5103
   ported: false
@@ -12595,6 +12595,8 @@ field_theory.galois:
     name: mathlib-port
   - color: 06e039
     name: ready-to-merge
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/FieldTheory/Galois.lean
   mathlib4_pr: 5115
   ported: false
@@ -18188,10 +18190,10 @@ ring_theory.polynomial.scale_roots:
     repo: leanprover-community/mathlib
 ring_theory.polynomial.selmer:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Polynomial/Selmer.lean
   mathlib4_pr: 5116
   ported: false
