@@ -293,10 +293,10 @@ algebra.category.Algebra.limits:
   ported: false
 algebra.category.BoolRing:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/BoolRingCat.lean
   mathlib4_pr: 5053
   ported: false
@@ -18138,8 +18138,8 @@ ring_theory.polynomial.cyclotomic.expand:
   ported: false
 ring_theory.polynomial.cyclotomic.roots:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Polynomial/Cyclotomic/Roots.lean
