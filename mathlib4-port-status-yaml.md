@@ -12584,6 +12584,11 @@ field_theory.finite.basic:
     commit: 12a85fac627bea918960da036049d611b1a3ee43
     repo: leanprover-community/mathlib
 field_theory.finite.galois_field:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/FieldTheory/Finite/GaloisField.lean
   mathlib4_pr: 5139
   ported: false
@@ -15058,8 +15063,8 @@ measure_theory.function.conditional_expectation.condexp_L1:
   ported: false
 measure_theory.function.conditional_expectation.condexp_L2:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Function/ConditionalExpectation/CondexpL2.lean
