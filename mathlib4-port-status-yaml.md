@@ -15936,12 +15936,12 @@ number_theory.dioph:
     repo: leanprover-community/mathlib
 number_theory.diophantine_approximation:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/NumberTheory/DiophantineApproximation.lean
-  mathlib4_pr: 5126
+  mathlib4_pr: 5137
   ported: false
   source:
     commit: e25a317463bd37d88e33da164465d8c47922b1cd
@@ -16147,7 +16147,17 @@ number_theory.padics.ring_homs:
     commit: 565eb991e264d0db702722b4bde52ee5173c9950
     repo: leanprover-community/mathlib
 number_theory.pell:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/NumberTheory/Pell.lean
+  mathlib4_pr: 5137
   ported: false
+  source:
+    commit: 7ad820c4997738e2f542f8a20f32911f52020e26
+    repo: leanprover-community/mathlib
 number_theory.pell_matiyasevic:
   mathlib4_file: Mathlib/NumberTheory/PellMatiyasevic.lean
   mathlib4_pr: 3083
@@ -18356,19 +18366,7 @@ ring_theory.roots_of_unity.complex:
     commit: 7fdeecc0d03cd40f7a165e6cf00a4d2286db599f
     repo: leanprover-community/mathlib
 ring_theory.roots_of_unity.minpoly:
-  labels:
-  - color: cc317c
-    name: help-wanted
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/RingTheory/RootsOfUnity/Minpoly.lean
-  mathlib4_pr: 5119
   ported: false
-  source:
-    commit: 7fdeecc0d03cd40f7a165e6cf00a4d2286db599f
-    repo: leanprover-community/mathlib
 ring_theory.simple_module:
   mathlib4_file: Mathlib/RingTheory/SimpleModule.lean
   mathlib4_pr: 3267

@@ -2383,7 +2383,7 @@ number_theory.cyclotomic.gal: 'No'
 number_theory.cyclotomic.primitive_roots: 'No'
 number_theory.cyclotomic.rat: 'No'
 number_theory.dioph: Yes mathlib4#4914 a66d07e27d5b5b8ac1147cacfe353478e5c14002
-number_theory.diophantine_approximation: No mathlib4#5126 e25a317463bd37d88e33da164465d8c47922b1cd
+number_theory.diophantine_approximation: No mathlib4#5137 e25a317463bd37d88e33da164465d8c47922b1cd
 number_theory.divisors: Yes mathlib4#1912 e8638a0fcaf73e4500469f368ef9494e495099b3
 number_theory.fermat4: Yes mathlib4#3064 10b4e499f43088dd3bb7b5796184ad5216648ab1
 number_theory.fermat_psp: Yes mathlib4#4605 c0439b4877c24a117bfdd9e32faf62eee9b115eb
@@ -2429,7 +2429,7 @@ number_theory.padics.padic_norm: Yes mathlib4#3069 92ca63f0fb391a9ca5f22d2409a60
 number_theory.padics.padic_numbers: Yes mathlib4#3095 b9b2114f7711fec1c1e055d507f082f8ceb2c3b7
 number_theory.padics.padic_val: Yes mathlib4#3020 60fa54e778c9e85d930efae172435f42fb0d71f7
 number_theory.padics.ring_homs: Yes mathlib4#4395 565eb991e264d0db702722b4bde52ee5173c9950
-number_theory.pell: 'No'
+number_theory.pell: No mathlib4#5137 7ad820c4997738e2f542f8a20f32911f52020e26
 number_theory.pell_matiyasevic: Yes mathlib4#3083 795b501869b9fa7aa716d5fdadd00c03f983a605
 number_theory.prime_counting: 'No'
 number_theory.primes_congruent_one: 'No'
@@ -2780,7 +2780,7 @@ ring_theory.ring_hom_properties: Yes mathlib4#4404 a7c017d750512a352b623b1824d75
 ring_theory.ring_invo: Yes mathlib4#1276 ec2dfcae3677bcdc0d8e906831b1d251dfcbc0f1
 ring_theory.roots_of_unity.basic: Yes mathlib4#4677 7fdeecc0d03cd40f7a165e6cf00a4d2286db599f
 ring_theory.roots_of_unity.complex: Yes mathlib4#4798 7fdeecc0d03cd40f7a165e6cf00a4d2286db599f
-ring_theory.roots_of_unity.minpoly: No mathlib4#5119 7fdeecc0d03cd40f7a165e6cf00a4d2286db599f
+ring_theory.roots_of_unity.minpoly: 'No'
 ring_theory.simple_module: Yes mathlib4#3267 cce7f68a7eaadadf74c82bbac20721cdc03a1cc1
 ring_theory.subring.basic: Yes mathlib4#1945 b915e9392ecb2a861e1e766f0e1df6ac481188ca
 ring_theory.subring.pointwise: Yes mathlib4#2212 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
