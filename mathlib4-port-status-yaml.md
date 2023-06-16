@@ -7329,7 +7329,17 @@ category_theory.monoidal.internal.functor_category:
     commit: f153a85a8dc0a96ce9133fed69e34df72f7f191f
     repo: leanprover-community/mathlib
 category_theory.monoidal.internal.limits:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Internal/Limits.lean
+  mathlib4_pr: 5150
   ported: false
+  source:
+    commit: 12921e9eaa574d0087ae4856860e6dda8690a438
+    repo: leanprover-community/mathlib
 category_theory.monoidal.internal.types:
   ported: false
 category_theory.monoidal.limits:

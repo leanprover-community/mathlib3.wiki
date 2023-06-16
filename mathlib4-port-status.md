@@ -1100,7 +1100,7 @@ category_theory.monoidal.functor_category: Yes mathlib4#4646 73dd4b5411ec8fafb18
 category_theory.monoidal.functorial: Yes mathlib4#2504 73dd4b5411ec8fafb18a9d77c9c826907730af80
 category_theory.monoidal.internal.Module: 'No'
 category_theory.monoidal.internal.functor_category: Yes mathlib4#5093 f153a85a8dc0a96ce9133fed69e34df72f7f191f
-category_theory.monoidal.internal.limits: 'No'
+category_theory.monoidal.internal.limits: No mathlib4#5150 12921e9eaa574d0087ae4856860e6dda8690a438
 category_theory.monoidal.internal.types: 'No'
 category_theory.monoidal.limits: Yes mathlib4#4956 744d59af0b28d0c42f631038627df9b85ae1d1ce
 category_theory.monoidal.linear: Yes mathlib4#3112 986c4d5761f938b2e1c43c01f001b6d9d88c2055
