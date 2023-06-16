@@ -2746,7 +2746,7 @@ ring_theory.polynomial.chebyshev: Yes mathlib4#2880 d774451114d6045faeb6751c396b
 ring_theory.polynomial.content: Yes mathlib4#3066 7a030ab8eb5d99f05a891dccc49c5b5b90c947d3
 ring_theory.polynomial.cyclotomic.basic: Yes mathlib4#4805 7fdeecc0d03cd40f7a165e6cf00a4d2286db599f
 ring_theory.polynomial.cyclotomic.eval: Yes mathlib4#5144 5bfbcca0a7ffdd21cf1682e59106d6c942434a32
-ring_theory.polynomial.cyclotomic.expand: No mathlib4#5145 5bfbcca0a7ffdd21cf1682e59106d6c942434a32
+ring_theory.polynomial.cyclotomic.expand: No mathlib4#5146 5bfbcca0a7ffdd21cf1682e59106d6c942434a32
 ring_theory.polynomial.cyclotomic.roots: Yes mathlib4#5138 7fdeecc0d03cd40f7a165e6cf00a4d2286db599f
 ring_theory.polynomial.dickson: Yes mathlib4#4382 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.polynomial.eisenstein.basic: Yes mathlib4#3382 2032a878972d5672e7c27c957e7a6e297b044973
@@ -2963,7 +2963,7 @@ topology.continuous_function.stone_weierstrass: Yes mathlib4#4701 16e59248c0ebaf
 topology.continuous_function.t0_sierpinski: Yes mathlib4#2240 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.continuous_function.units: Yes mathlib4#4818 a148d797a1094ab554ad4183a4ad6f130358ef64
 topology.continuous_function.weierstrass: Yes mathlib4#4698 17ef379e997badd73e5eabb4d38f11919ab3c4b3
-topology.continuous_function.zero_at_infty: 'No'
+topology.continuous_function.zero_at_infty: Yes mathlib4#4255 ba5ff5ad5d120fb0ef094ad2994967e9bfaf5112
 topology.continuous_on: Yes mathlib4#1907 d4f691b9e5f94cfc64639973f3544c95f8d5d494
 topology.covering: Yes mathlib4#3031 b8c810e2aac4a30bf8cda1e1c38d4f2e6065b2e7
 topology.dense_embedding: Yes mathlib4#2003 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
