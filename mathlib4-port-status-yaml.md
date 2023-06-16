@@ -17257,10 +17257,10 @@ probability.kernel.composition:
     repo: leanprover-community/mathlib
 probability.kernel.cond_cdf:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Probability/Kernel/CondCdf.lean
   mathlib4_pr: 5143
   ported: false
