@@ -16168,7 +16168,12 @@ number_theory.pell_matiyasevic:
 number_theory.prime_counting:
   ported: false
 number_theory.primes_congruent_one:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/PrimesCongruentOne.lean
+  mathlib4_pr: 5146
+  ported: true
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 number_theory.primorial:
   mathlib4_file: Mathlib/NumberTheory/Primorial.lean
   mathlib4_pr: 2137
