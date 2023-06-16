@@ -18174,14 +18174,9 @@ ring_theory.polynomial.cyclotomic.eval:
     commit: 5bfbcca0a7ffdd21cf1682e59106d6c942434a32
     repo: leanprover-community/mathlib
 ring_theory.polynomial.cyclotomic.expand:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Polynomial/Cyclotomic/Expand.lean
-  mathlib4_pr: 5146
-  ported: false
+  mathlib4_pr: 5145
+  ported: true
   source:
     commit: 5bfbcca0a7ffdd21cf1682e59106d6c942434a32
     repo: leanprover-community/mathlib
