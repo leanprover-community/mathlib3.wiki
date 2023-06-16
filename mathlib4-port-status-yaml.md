@@ -18366,7 +18366,12 @@ ring_theory.roots_of_unity.complex:
     commit: 7fdeecc0d03cd40f7a165e6cf00a4d2286db599f
     repo: leanprover-community/mathlib
 ring_theory.roots_of_unity.minpoly:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/RootsOfUnity/Minpoly.lean
+  mathlib4_pr: 5119
+  ported: true
+  source:
+    commit: 7fdeecc0d03cd40f7a165e6cf00a4d2286db599f
+    repo: leanprover-community/mathlib
 ring_theory.simple_module:
   mathlib4_file: Mathlib/RingTheory/SimpleModule.lean
   mathlib4_pr: 3267
