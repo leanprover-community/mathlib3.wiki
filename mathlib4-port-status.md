@@ -2432,7 +2432,7 @@ number_theory.padics.ring_homs: Yes mathlib4#4395 565eb991e264d0db702722b4bde52e
 number_theory.pell: Yes mathlib4#5137 7ad820c4997738e2f542f8a20f32911f52020e26
 number_theory.pell_matiyasevic: Yes mathlib4#3083 795b501869b9fa7aa716d5fdadd00c03f983a605
 number_theory.prime_counting: 'No'
-number_theory.primes_congruent_one: No mathlib4#5146 f0c8bf9245297a541f468be517f1bde6195105e9
+number_theory.primes_congruent_one: 'No'
 number_theory.primorial: Yes mathlib4#2137 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 number_theory.pythagorean_triples: Yes mathlib4#3022 e8638a0fcaf73e4500469f368ef9494e495099b3
 number_theory.ramification_inertia: Yes mathlib4#4795 039a089d2a4b93c761b234f3e5f5aeb752bac60f
