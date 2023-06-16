@@ -18157,7 +18157,19 @@ ring_theory.polynomial.cyclotomic.basic:
     commit: 7fdeecc0d03cd40f7a165e6cf00a4d2286db599f
     repo: leanprover-community/mathlib
 ring_theory.polynomial.cyclotomic.eval:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/RingTheory/Polynomial/Cyclotomic/Eval.lean
+  mathlib4_pr: 5144
   ported: false
+  source:
+    commit: 5bfbcca0a7ffdd21cf1682e59106d6c942434a32
+    repo: leanprover-community/mathlib
 ring_theory.polynomial.cyclotomic.expand:
   ported: false
 ring_theory.polynomial.cyclotomic.roots:

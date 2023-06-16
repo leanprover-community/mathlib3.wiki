@@ -2745,7 +2745,7 @@ ring_theory.polynomial.bernstein: Yes mathlib4#4661 bbeb185db4ccee8ed07dc4844941
 ring_theory.polynomial.chebyshev: Yes mathlib4#2880 d774451114d6045faeb6751c396bea1eb9058946
 ring_theory.polynomial.content: Yes mathlib4#3066 7a030ab8eb5d99f05a891dccc49c5b5b90c947d3
 ring_theory.polynomial.cyclotomic.basic: Yes mathlib4#4805 7fdeecc0d03cd40f7a165e6cf00a4d2286db599f
-ring_theory.polynomial.cyclotomic.eval: 'No'
+ring_theory.polynomial.cyclotomic.eval: No mathlib4#5144 5bfbcca0a7ffdd21cf1682e59106d6c942434a32
 ring_theory.polynomial.cyclotomic.expand: 'No'
 ring_theory.polynomial.cyclotomic.roots: Yes mathlib4#5138 7fdeecc0d03cd40f7a165e6cf00a4d2286db599f
 ring_theory.polynomial.dickson: Yes mathlib4#4382 70fd9563a21e7b963887c9360bd29b2393e6225a
