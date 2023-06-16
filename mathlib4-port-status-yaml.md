@@ -16160,7 +16160,21 @@ number_theory.pell_matiyasevic:
 number_theory.prime_counting:
   ported: false
 number_theory.primes_congruent_one:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/NumberTheory/PrimesCongruentOne.lean
+  mathlib4_pr: 5146
   ported: false
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 number_theory.primorial:
   mathlib4_file: Mathlib/NumberTheory/Primorial.lean
   mathlib4_pr: 2137
@@ -17249,8 +17263,6 @@ probability.kernel.cond_cdf:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Probability/Kernel/CondCdf.lean
   mathlib4_pr: 5143
   ported: false
@@ -18160,12 +18172,16 @@ ring_theory.polynomial.cyclotomic.basic:
     repo: leanprover-community/mathlib
 ring_theory.polynomial.cyclotomic.eval:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/Polynomial/Cyclotomic/Eval.lean
-  mathlib4_pr: 5144
+  mathlib4_pr: 5146
   ported: false
   source:
     commit: 5bfbcca0a7ffdd21cf1682e59106d6c942434a32
@@ -18176,8 +18192,6 @@ ring_theory.polynomial.cyclotomic.expand:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/Polynomial/Cyclotomic/Expand.lean
   mathlib4_pr: 5145
   ported: false
