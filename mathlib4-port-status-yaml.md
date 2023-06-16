@@ -4415,8 +4415,8 @@ analysis.convex.uniform:
     repo: leanprover-community/mathlib
 analysis.convolution:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Convolution.lean
