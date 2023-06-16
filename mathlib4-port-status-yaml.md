@@ -12595,8 +12595,6 @@ field_theory.galois:
     name: mathlib-port
   - color: 06e039
     name: ready-to-merge
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/FieldTheory/Galois.lean
   mathlib4_pr: 5115
   ported: false
@@ -15978,6 +15976,8 @@ number_theory.l_series:
     repo: leanprover-community/mathlib
 number_theory.legendre_symbol.add_character:
   ported: false
+number_theory.legendre_symbol.basic:
+  ported: false
 number_theory.legendre_symbol.gauss_eisenstein_lemmas:
   ported: false
 number_theory.legendre_symbol.gauss_sum:
@@ -15993,7 +15993,9 @@ number_theory.legendre_symbol.mul_character:
     repo: leanprover-community/mathlib
 number_theory.legendre_symbol.norm_num:
   ported: false
-number_theory.legendre_symbol.quadratic_char:
+number_theory.legendre_symbol.quadratic_char.basic:
+  ported: false
+number_theory.legendre_symbol.quadratic_char.gauss_sum:
   ported: false
 number_theory.legendre_symbol.quadratic_reciprocity:
   ported: false
@@ -16204,6 +16206,8 @@ number_theory.zsqrtd.basic:
     commit: e8638a0fcaf73e4500469f368ef9494e495099b3
     repo: leanprover-community/mathlib
 number_theory.zsqrtd.gaussian_int:
+  ported: false
+number_theory.zsqrtd.quadratic_reciprocity:
   ported: false
 number_theory.zsqrtd.to_real:
   mathlib4_file: Mathlib/NumberTheory/Zsqrtd/ToReal.lean

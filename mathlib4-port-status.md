@@ -2392,12 +2392,14 @@ number_theory.function_field: 'No'
 number_theory.kummer_dedekind: 'No'
 number_theory.l_series: Yes mathlib4#4495 32253a1a1071173b33dc7d6a218cf722c6feb514
 number_theory.legendre_symbol.add_character: 'No'
+number_theory.legendre_symbol.basic: 'No'
 number_theory.legendre_symbol.gauss_eisenstein_lemmas: 'No'
 number_theory.legendre_symbol.gauss_sum: 'No'
 number_theory.legendre_symbol.jacobi_symbol: 'No'
 number_theory.legendre_symbol.mul_character: Yes mathlib4#2994 f0c8bf9245297a541f468be517f1bde6195105e9
 number_theory.legendre_symbol.norm_num: 'No'
-number_theory.legendre_symbol.quadratic_char: 'No'
+number_theory.legendre_symbol.quadratic_char.basic: 'No'
+number_theory.legendre_symbol.quadratic_char.gauss_sum: 'No'
 number_theory.legendre_symbol.quadratic_reciprocity: 'No'
 number_theory.legendre_symbol.zmod_char: Yes mathlib4#4205 70fd9563a21e7b963887c9360bd29b2393e6225a
 number_theory.liouville.basic: Yes mathlib4#4576 04e80bb7e8510958cd9aacd32fe2dc147af0b9f1
@@ -2443,6 +2445,7 @@ number_theory.zeta_function: 'No'
 number_theory.zeta_values: 'No'
 number_theory.zsqrtd.basic: Yes mathlib4#3034 e8638a0fcaf73e4500469f368ef9494e495099b3
 number_theory.zsqrtd.gaussian_int: 'No'
+number_theory.zsqrtd.quadratic_reciprocity: 'No'
 number_theory.zsqrtd.to_real: Yes mathlib4#3053 e59154361202a34b26176e0de9267ef8e2dcd446
 order.antichain: Yes mathlib4#1206 c227d107bbada5d0d9d20287e3282c0a7f1651a0
 order.antisymmetrization: Yes mathlib4#876 3353f661228bd27f632c600cd1a58b874d847c90
