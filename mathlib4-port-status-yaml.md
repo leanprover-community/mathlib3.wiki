@@ -16171,8 +16171,8 @@ number_theory.primes_congruent_one:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/NumberTheory/PrimesCongruentOne.lean
@@ -17294,10 +17294,10 @@ probability.kernel.integral_comp_prod:
     repo: leanprover-community/mathlib
 probability.kernel.invariance:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Probability/Kernel/Invariance.lean
   mathlib4_pr: 5142
   ported: false
@@ -18177,8 +18177,8 @@ ring_theory.polynomial.cyclotomic.eval:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Polynomial/Cyclotomic/Eval.lean
@@ -19641,10 +19641,10 @@ topology.continuous_function.weierstrass:
     repo: leanprover-community/mathlib
 topology.continuous_function.zero_at_infty:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/ContinuousFunction/ZeroAtInfty.lean
   mathlib4_pr: 4255
   ported: false
