@@ -17266,7 +17266,19 @@ probability.kernel.integral_comp_prod:
     commit: c0d694db494dd4f9aa57f2714b6e4c82b4ebc113
     repo: leanprover-community/mathlib
 probability.kernel.invariance:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Probability/Kernel/Invariance.lean
+  mathlib4_pr: 5142
   ported: false
+  source:
+    commit: 3b92d54a05ee592aa2c6181a4e76b1bb7cc45d0b
+    repo: leanprover-community/mathlib
 probability.kernel.measurable_integral:
   mathlib4_file: Mathlib/Probability/Kernel/MeasurableIntegral.lean
   mathlib4_pr: 4884

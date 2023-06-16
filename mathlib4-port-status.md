@@ -2598,7 +2598,7 @@ probability.kernel.cond_distrib: 'No'
 probability.kernel.condexp: 'No'
 probability.kernel.disintegration: 'No'
 probability.kernel.integral_comp_prod: No mathlib4#5140 c0d694db494dd4f9aa57f2714b6e4c82b4ebc113
-probability.kernel.invariance: 'No'
+probability.kernel.invariance: No mathlib4#5142 3b92d54a05ee592aa2c6181a4e76b1bb7cc45d0b
 probability.kernel.measurable_integral: Yes mathlib4#4884 28b2a92f2996d28e580450863c130955de0ed398
 probability.kernel.with_density: Yes mathlib4#5027 c0d694db494dd4f9aa57f2714b6e4c82b4ebc113
 probability.martingale.basic: 'No'
