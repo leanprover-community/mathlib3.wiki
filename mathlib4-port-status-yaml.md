@@ -15935,14 +15935,9 @@ number_theory.dioph:
     commit: a66d07e27d5b5b8ac1147cacfe353478e5c14002
     repo: leanprover-community/mathlib
 number_theory.diophantine_approximation:
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/NumberTheory/DiophantineApproximation.lean
-  mathlib4_pr: 5137
-  ported: false
+  mathlib4_pr: 5126
+  ported: true
   source:
     commit: e25a317463bd37d88e33da164465d8c47922b1cd
     repo: leanprover-community/mathlib
