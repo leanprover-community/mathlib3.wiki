@@ -772,14 +772,9 @@ algebra.continued_fractions.basic:
     commit: a7e36e48519ab281320c4d192da6a7b348ce40ad
     repo: leanprover-community/mathlib
 algebra.continued_fractions.computation.approximation_corollaries:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/ContinuedFractions/Computation/ApproximationCorollaries.lean
   mathlib4_pr: 5103
-  ported: false
+  ported: true
   source:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
@@ -12590,14 +12585,9 @@ field_theory.fixed:
     commit: 039a089d2a4b93c761b234f3e5f5aeb752bac60f
     repo: leanprover-community/mathlib
 field_theory.galois:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/FieldTheory/Galois.lean
   mathlib4_pr: 5115
-  ported: false
+  ported: true
   source:
     commit: 9fb8964792b4237dac6200193a0d533f1b3f7423
     repo: leanprover-community/mathlib
@@ -18192,14 +18182,9 @@ ring_theory.polynomial.scale_roots:
     commit: 40ac1b258344e0c2b4568dc37bfad937ec35a727
     repo: leanprover-community/mathlib
 ring_theory.polynomial.selmer:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Polynomial/Selmer.lean
   mathlib4_pr: 5116
-  ported: false
+  ported: true
   source:
     commit: 3e00d81bdcbf77c8188bbd18f5524ddc3ed8cac6
     repo: leanprover-community/mathlib

@@ -147,7 +147,7 @@ algebra.char_zero.infinite: Yes mathlib4#1694 0a0ec35061ed9960bf0e7ffb0335f44447
 algebra.char_zero.lemmas: Yes mathlib4#1164 acee671f47b8e7972a1eb6f4eed74b4b3abce829
 algebra.char_zero.quotient: Yes mathlib4#2022 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 algebra.continued_fractions.basic: Yes mathlib4#3379 a7e36e48519ab281320c4d192da6a7b348ce40ad
-algebra.continued_fractions.computation.approximation_corollaries: No mathlib4#5103
+algebra.continued_fractions.computation.approximation_corollaries: Yes mathlib4#5103
   f0c8bf9245297a541f468be517f1bde6195105e9
 algebra.continued_fractions.computation.approximations: Yes mathlib4#3917 a7e36e48519ab281320c4d192da6a7b348ce40ad
 algebra.continued_fractions.computation.basic: Yes mathlib4#3788 a7e36e48519ab281320c4d192da6a7b348ce40ad
@@ -1870,7 +1870,7 @@ field_theory.finite.polynomial: Yes mathlib4#4597 5aa3c1de9f3c642eac76e11071c852
 field_theory.finite.trace: 'No'
 field_theory.finiteness: Yes mathlib4#3373 039a089d2a4b93c761b234f3e5f5aeb752bac60f
 field_theory.fixed: Yes mathlib4#4890 039a089d2a4b93c761b234f3e5f5aeb752bac60f
-field_theory.galois: No mathlib4#5115 9fb8964792b4237dac6200193a0d533f1b3f7423
+field_theory.galois: Yes mathlib4#5115 9fb8964792b4237dac6200193a0d533f1b3f7423
 field_theory.intermediate_field: Yes mathlib4#4258 c596622fccd6e0321979d94931c964054dea2d26
 field_theory.is_alg_closed.algebraic_closure: No mathlib4#5074 df76f43357840485b9d04ed5dee5ab115d420e87
 field_theory.is_alg_closed.basic: Yes mathlib4#4888 00f91228655eecdcd3ac97a7fd8dbcb139fe990a
@@ -2760,7 +2760,7 @@ ring_theory.polynomial.pochhammer: Yes mathlib4#2733 53b216bcc1146df1c4a0a868778
 ring_theory.polynomial.quotient: Yes mathlib4#3932 4f840b8d28320b20c87db17b3a6eef3d325fca87
 ring_theory.polynomial.rational_root: Yes mathlib4#4585 62c0a4ef1441edb463095ea02a06e87f3dfe135c
 ring_theory.polynomial.scale_roots: Yes mathlib4#2841 40ac1b258344e0c2b4568dc37bfad937ec35a727
-ring_theory.polynomial.selmer: No mathlib4#5116 3e00d81bdcbf77c8188bbd18f5524ddc3ed8cac6
+ring_theory.polynomial.selmer: Yes mathlib4#5116 3e00d81bdcbf77c8188bbd18f5524ddc3ed8cac6
 ring_theory.polynomial.tower: Yes mathlib4#2840 bb168510ef455e9280a152e7f31673cabd3d7496
 ring_theory.polynomial.vieta: Yes mathlib4#3137 f694c7dead66f5d4c80f446c796a5aad14707f0e
 ring_theory.polynomial_algebra: Yes mathlib4#4106 565eb991e264d0db702722b4bde52ee5173c9950
