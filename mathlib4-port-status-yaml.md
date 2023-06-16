@@ -283,8 +283,6 @@ algebra.category.Algebra.basic:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Algebra/Category/AlgebraCat/Basic.lean
   mathlib4_pr: 4504
   ported: false
@@ -16141,7 +16139,12 @@ number_theory.padics.ring_homs:
     commit: 565eb991e264d0db702722b4bde52ee5173c9950
     repo: leanprover-community/mathlib
 number_theory.pell:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/Pell.lean
+  mathlib4_pr: 5137
+  ported: true
+  source:
+    commit: 7ad820c4997738e2f542f8a20f32911f52020e26
+    repo: leanprover-community/mathlib
 number_theory.pell_matiyasevic:
   mathlib4_file: Mathlib/NumberTheory/PellMatiyasevic.lean
   mathlib4_pr: 3083
