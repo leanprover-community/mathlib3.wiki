@@ -12695,17 +12695,7 @@ field_theory.perfect_closure:
 field_theory.polynomial_galois_group:
   ported: false
 field_theory.primitive_element:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/FieldTheory/PrimitiveElement.lean
-  mathlib4_pr: 5071
   ported: false
-  source:
-    commit: df76f43357840485b9d04ed5dee5ab115d420e87
-    repo: leanprover-community/mathlib
 field_theory.ratfunc:
   mathlib4_file: Mathlib/FieldTheory/RatFunc.lean
   mathlib4_pr: 4293
@@ -14847,13 +14837,6 @@ measure_theory.category.Meas:
 measure_theory.constructions.borel_space.basic:
   mathlib4_file: Mathlib/MeasureTheory/Constructions/BorelSpace/Basic.lean
   mathlib4_pr: 4018
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5080
   ported: true
   source:
     commit: 20d5763051978e9bc6428578ed070445df6a18b3
@@ -14889,13 +14872,6 @@ measure_theory.constructions.pi:
 measure_theory.constructions.polish:
   mathlib4_file: Mathlib/MeasureTheory/Constructions/Polish.lean
   mathlib4_pr: 4064
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5080
   ported: true
   source:
     commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
@@ -18142,17 +18118,7 @@ ring_theory.polynomial.eisenstein.basic:
 ring_theory.polynomial.eisenstein.is_integral:
   ported: false
 ring_theory.polynomial.gauss_lemma:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/RingTheory/Polynomial/GaussLemma.lean
-  mathlib4_pr: 5069
   ported: false
-  source:
-    commit: df76f43357840485b9d04ed5dee5ab115d420e87
-    repo: leanprover-community/mathlib
 ring_theory.polynomial.hermite.basic:
   comment:
     message: Do not port without pinging @lukemantle who is actively developing this

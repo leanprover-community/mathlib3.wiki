@@ -1885,7 +1885,7 @@ field_theory.mv_polynomial: Yes mathlib4#3372 039a089d2a4b93c761b234f3e5f5aeb752
 field_theory.normal: Yes mathlib4#4856 9fb8964792b4237dac6200193a0d533f1b3f7423
 field_theory.perfect_closure: Yes mathlib4#2879 70fd9563a21e7b963887c9360bd29b2393e6225a
 field_theory.polynomial_galois_group: 'No'
-field_theory.primitive_element: No mathlib4#5071 df76f43357840485b9d04ed5dee5ab115d420e87
+field_theory.primitive_element: 'No'
 field_theory.ratfunc: Yes mathlib4#4293 67237461d7cbf410706a6a06f4d40cbb594c32dc
 field_theory.separable: Yes mathlib4#4272 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 field_theory.separable_degree: Yes mathlib4#4287 d11893b411025250c8e61ff2f12ccbd7ee35ab15
@@ -2748,7 +2748,7 @@ ring_theory.polynomial.cyclotomic.roots: 'No'
 ring_theory.polynomial.dickson: Yes mathlib4#4382 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.polynomial.eisenstein.basic: Yes mathlib4#3382 2032a878972d5672e7c27c957e7a6e297b044973
 ring_theory.polynomial.eisenstein.is_integral: 'No'
-ring_theory.polynomial.gauss_lemma: No mathlib4#5069 df76f43357840485b9d04ed5dee5ab115d420e87
+ring_theory.polynomial.gauss_lemma: 'No'
 ring_theory.polynomial.hermite.basic: Yes mathlib4#3967 938d3db9c278f8a52c0f964a405806f0f2b09b74
   Do not port without pinging @lukemantle who is actively developing this new file
 ring_theory.polynomial.hermite.gaussian: Yes mathlib4#5006 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
