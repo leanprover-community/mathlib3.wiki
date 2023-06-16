@@ -17245,10 +17245,12 @@ probability.kernel.composition:
     repo: leanprover-community/mathlib
 probability.kernel.cond_cdf:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Probability/Kernel/CondCdf.lean
   mathlib4_pr: 5143
   ported: false
@@ -18162,8 +18164,6 @@ ring_theory.polynomial.cyclotomic.eval:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/Polynomial/Cyclotomic/Eval.lean
   mathlib4_pr: 5144
   ported: false
