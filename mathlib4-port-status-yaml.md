@@ -15922,10 +15922,12 @@ number_theory.dioph:
     repo: leanprover-community/mathlib
 number_theory.diophantine_approximation:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/NumberTheory/DiophantineApproximation.lean
   mathlib4_pr: 5126
   ported: false
