@@ -16169,8 +16169,6 @@ number_theory.prime_counting:
   ported: false
 number_theory.primes_congruent_one:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: bfd4f2
     name: delegated
   - color: 006B75
@@ -17299,7 +17297,7 @@ probability.kernel.invariance:
   - color: 06e039
     name: ready-to-merge
   mathlib4_file: Mathlib/Probability/Kernel/Invariance.lean
-  mathlib4_pr: 5142
+  mathlib4_pr: 5145
   ported: false
   source:
     commit: 3b92d54a05ee592aa2c6181a4e76b1bb7cc45d0b
@@ -18175,8 +18173,6 @@ ring_theory.polynomial.cyclotomic.basic:
     repo: leanprover-community/mathlib
 ring_theory.polynomial.cyclotomic.eval:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: bfd4f2
     name: delegated
   - color: 006B75
