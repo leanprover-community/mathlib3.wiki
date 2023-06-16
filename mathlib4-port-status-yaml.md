@@ -16141,17 +16141,7 @@ number_theory.padics.ring_homs:
     commit: 565eb991e264d0db702722b4bde52ee5173c9950
     repo: leanprover-community/mathlib
 number_theory.pell:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/NumberTheory/Pell.lean
-  mathlib4_pr: 5137
   ported: false
-  source:
-    commit: 7ad820c4997738e2f542f8a20f32911f52020e26
-    repo: leanprover-community/mathlib
 number_theory.pell_matiyasevic:
   mathlib4_file: Mathlib/NumberTheory/PellMatiyasevic.lean
   mathlib4_pr: 3083
@@ -17240,8 +17230,8 @@ probability.kernel.basic:
     repo: leanprover-community/mathlib
 probability.kernel.composition:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Probability/Kernel/Composition.lean
