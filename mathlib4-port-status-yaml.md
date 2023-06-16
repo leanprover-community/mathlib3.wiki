@@ -798,10 +798,12 @@ algebra.continued_fractions.computation.correctness_terminating:
     repo: leanprover-community/mathlib
 algebra.continued_fractions.computation.terminates_iff_rat:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/ContinuedFractions/Computation/TerminatesIffRat.lean
   mathlib4_pr: 5106
   ported: false
