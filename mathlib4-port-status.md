@@ -2757,7 +2757,7 @@ ring_theory.polynomial.pochhammer: Yes mathlib4#2733 53b216bcc1146df1c4a0a868778
 ring_theory.polynomial.quotient: Yes mathlib4#3932 4f840b8d28320b20c87db17b3a6eef3d325fca87
 ring_theory.polynomial.rational_root: Yes mathlib4#4585 62c0a4ef1441edb463095ea02a06e87f3dfe135c
 ring_theory.polynomial.scale_roots: Yes mathlib4#2841 40ac1b258344e0c2b4568dc37bfad937ec35a727
-ring_theory.polynomial.selmer: 'No'
+ring_theory.polynomial.selmer: No mathlib4#5116 3e00d81bdcbf77c8188bbd18f5524ddc3ed8cac6
 ring_theory.polynomial.tower: Yes mathlib4#2840 bb168510ef455e9280a152e7f31673cabd3d7496
 ring_theory.polynomial.vieta: Yes mathlib4#3137 f694c7dead66f5d4c80f446c796a5aad14707f0e
 ring_theory.polynomial_algebra: Yes mathlib4#4106 565eb991e264d0db702722b4bde52ee5173c9950

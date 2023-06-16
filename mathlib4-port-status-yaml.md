@@ -18189,7 +18189,12 @@ ring_theory.polynomial.scale_roots:
     commit: 40ac1b258344e0c2b4568dc37bfad937ec35a727
     repo: leanprover-community/mathlib
 ring_theory.polynomial.selmer:
+  mathlib4_file: Mathlib/RingTheory/Polynomial/Selmer.lean
+  mathlib4_pr: 5116
   ported: false
+  source:
+    commit: 3e00d81bdcbf77c8188bbd18f5524ddc3ed8cac6
+    repo: leanprover-community/mathlib
 ring_theory.polynomial.tower:
   mathlib4_file: Mathlib/RingTheory/Polynomial/Tower.lean
   mathlib4_pr: 2840
