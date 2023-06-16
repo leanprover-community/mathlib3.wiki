@@ -7324,10 +7324,10 @@ category_theory.monoidal.internal.Module:
   ported: false
 category_theory.monoidal.internal.functor_category:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Internal/FunctorCategory.lean
   mathlib4_pr: 5093
   ported: false
@@ -12661,8 +12661,6 @@ field_theory.minpoly.field:
     repo: leanprover-community/mathlib
 field_theory.minpoly.is_integrally_closed:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/FieldTheory/Minpoly/IsIntegrallyClosed.lean
@@ -12695,7 +12693,12 @@ field_theory.perfect_closure:
 field_theory.polynomial_galois_group:
   ported: false
 field_theory.primitive_element:
-  ported: false
+  mathlib4_file: Mathlib/FieldTheory/PrimitiveElement.lean
+  mathlib4_pr: 5071
+  ported: true
+  source:
+    commit: df76f43357840485b9d04ed5dee5ab115d420e87
+    repo: leanprover-community/mathlib
 field_theory.ratfunc:
   mathlib4_file: Mathlib/FieldTheory/RatFunc.lean
   mathlib4_pr: 4293
@@ -14839,7 +14842,7 @@ measure_theory.constructions.borel_space.basic:
   mathlib4_pr: 4018
   ported: true
   source:
-    commit: 20d5763051978e9bc6428578ed070445df6a18b3
+    commit: 9f55d0d4363ae59948c33864cbc52e0b12e0e8ce
     repo: leanprover-community/mathlib
 measure_theory.constructions.borel_space.complex:
   mathlib4_file: Mathlib/MeasureTheory/Constructions/BorelSpace/Complex.lean
@@ -14874,7 +14877,7 @@ measure_theory.constructions.polish:
   mathlib4_pr: 4064
   ported: true
   source:
-    commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
+    commit: 9f55d0d4363ae59948c33864cbc52e0b12e0e8ce
     repo: leanprover-community/mathlib
 measure_theory.constructions.prod.basic:
   mathlib4_file: Mathlib/MeasureTheory/Constructions/Prod/Basic.lean
@@ -18118,7 +18121,12 @@ ring_theory.polynomial.eisenstein.basic:
 ring_theory.polynomial.eisenstein.is_integral:
   ported: false
 ring_theory.polynomial.gauss_lemma:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Polynomial/GaussLemma.lean
+  mathlib4_pr: 5069
+  ported: true
+  source:
+    commit: df76f43357840485b9d04ed5dee5ab115d420e87
+    repo: leanprover-community/mathlib
 ring_theory.polynomial.hermite.basic:
   comment:
     message: Do not port without pinging @lukemantle who is actively developing this
