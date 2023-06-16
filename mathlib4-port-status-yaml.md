@@ -292,7 +292,12 @@ algebra.category.Algebra.basic:
 algebra.category.Algebra.limits:
   ported: false
 algebra.category.BoolRing:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Category/BoolRingCat.lean
+  mathlib4_pr: 5053
+  ported: true
+  source:
+    commit: 67779f73e572fd1fec2218648b2078d167d16c0a
+    repo: leanprover-community/mathlib
 algebra.category.Group.Z_Module_equivalence:
   mathlib4_file: Mathlib/Algebra/Category/GroupCat/ZModuleEquivalence.lean
   mathlib4_pr: 3732
@@ -641,6 +646,8 @@ algebra.category.fgModule.basic:
     name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Algebra/Category/FGModuleCat/Basic.lean
   mathlib4_pr: 4878
   ported: false
@@ -16133,10 +16140,12 @@ number_theory.padics.ring_homs:
     repo: leanprover-community/mathlib
 number_theory.pell:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/NumberTheory/Pell.lean
   mathlib4_pr: 5137
   ported: false
@@ -18128,10 +18137,10 @@ ring_theory.polynomial.cyclotomic.expand:
   ported: false
 ring_theory.polynomial.cyclotomic.roots:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Polynomial/Cyclotomic/Roots.lean
   mathlib4_pr: 5138
   ported: false

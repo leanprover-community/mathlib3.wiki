@@ -79,7 +79,7 @@ algebra.big_operators.ring_equiv: Yes mathlib4#1647 008205aa645b3f194c1da47025c5
 algebra.bounds: Yes mathlib4#1452 dd71334db81d0bd444af1ee339a29298bef40734
 algebra.category.Algebra.basic: No mathlib4#4504 79ffb5563b56fefdea3d60b5736dad168a9494ab
 algebra.category.Algebra.limits: 'No'
-algebra.category.BoolRing: 'No'
+algebra.category.BoolRing: Yes mathlib4#5053 67779f73e572fd1fec2218648b2078d167d16c0a
 algebra.category.Group.Z_Module_equivalence: Yes mathlib4#3732 bf1b813e20e108e8868341ca94bb3404a2506ae5
 algebra.category.Group.abelian: Yes mathlib4#4380 f7baecbb54bd0f24f228576f97b1752fc3c9b318
 algebra.category.Group.adjunctions: 'No'
