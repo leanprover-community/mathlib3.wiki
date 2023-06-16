@@ -1880,7 +1880,7 @@ field_theory.krull_topology: 'No'
 field_theory.laurent: Yes mathlib4#4512 70fd9563a21e7b963887c9360bd29b2393e6225a
 field_theory.minpoly.basic: Yes mathlib4#4216 df0098f0db291900600f32070f6abb3e178be2ba
 field_theory.minpoly.field: Yes mathlib4#4232 cbdf7b565832144d024caa5a550117c6df0204a5
-field_theory.minpoly.is_integrally_closed: No mathlib4#5076 f0c8bf9245297a541f468be517f1bde6195105e9
+field_theory.minpoly.is_integrally_closed: No mathlib4#5119 f0c8bf9245297a541f468be517f1bde6195105e9
 field_theory.mv_polynomial: Yes mathlib4#3372 039a089d2a4b93c761b234f3e5f5aeb752bac60f
 field_theory.normal: Yes mathlib4#4856 9fb8964792b4237dac6200193a0d533f1b3f7423
 field_theory.perfect_closure: Yes mathlib4#2879 70fd9563a21e7b963887c9360bd29b2393e6225a
@@ -2464,7 +2464,7 @@ order.category.BoolAlg: Yes mathlib4#5023 e8ac6315bcfcbaf2d19a046719c3b553206dac
 order.category.CompleteLat: Yes mathlib4#5019 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.DistLat: Yes mathlib4#3458 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.FinBddDistLat: Yes mathlib4#5051 937b1c59c58710ef8ed91f8727ef402d49d621a2
-order.category.FinBoolAlg: No mathlib4#5117 937b1c59c58710ef8ed91f8727ef402d49d621a2
+order.category.FinBoolAlg: Yes mathlib4#5052 937b1c59c58710ef8ed91f8727ef402d49d621a2
 order.category.FinPartOrd: Yes mathlib4#3831 937b1c59c58710ef8ed91f8727ef402d49d621a2
 order.category.Frm: Yes mathlib4#3970 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.HeytAlg: Yes mathlib4#5021 e8ac6315bcfcbaf2d19a046719c3b553206dac75
@@ -2773,14 +2773,14 @@ ring_theory.quotient_nilpotent: Yes mathlib4#3293 da420a8c6dd5bdfb85c4ced85c3438
 ring_theory.quotient_noetherian: Yes mathlib4#3308 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 ring_theory.rees_algebra: Yes mathlib4#3252 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.ring_hom.finite: Yes mathlib4#5013 b5aecf07a179c60b6b37c1ac9da952f3b565c785
-ring_theory.ring_hom.finite_type: No mathlib4#5117 64fc7238fb41b1a4f12ff05e3d5edfa360dd768c
+ring_theory.ring_hom.finite_type: Yes mathlib4#5075 64fc7238fb41b1a4f12ff05e3d5edfa360dd768c
 ring_theory.ring_hom.integral: Yes mathlib4#5004 a7c017d750512a352b623b1824d75da5998457d0
 ring_theory.ring_hom.surjective: Yes mathlib4#5066 831c494092374cfe9f50591ed0ac81a25efc5b86
 ring_theory.ring_hom_properties: Yes mathlib4#4404 a7c017d750512a352b623b1824d75da5998457d0
 ring_theory.ring_invo: Yes mathlib4#1276 ec2dfcae3677bcdc0d8e906831b1d251dfcbc0f1
 ring_theory.roots_of_unity.basic: Yes mathlib4#4677 7fdeecc0d03cd40f7a165e6cf00a4d2286db599f
 ring_theory.roots_of_unity.complex: Yes mathlib4#4798 7fdeecc0d03cd40f7a165e6cf00a4d2286db599f
-ring_theory.roots_of_unity.minpoly: 'No'
+ring_theory.roots_of_unity.minpoly: No mathlib4#5119 7fdeecc0d03cd40f7a165e6cf00a4d2286db599f
 ring_theory.simple_module: Yes mathlib4#3267 cce7f68a7eaadadf74c82bbac20721cdc03a1cc1
 ring_theory.subring.basic: Yes mathlib4#1945 b915e9392ecb2a861e1e766f0e1df6ac481188ca
 ring_theory.subring.pointwise: Yes mathlib4#2212 dc6c365e751e34d100e80fe6e314c3c3e0fd2988

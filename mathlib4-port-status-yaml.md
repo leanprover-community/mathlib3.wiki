@@ -12666,12 +12666,12 @@ field_theory.minpoly.field:
     repo: leanprover-community/mathlib
 field_theory.minpoly.is_integrally_closed:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/FieldTheory/Minpoly/IsIntegrallyClosed.lean
-  mathlib4_pr: 5076
+  mathlib4_pr: 5119
   ported: false
   source:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
@@ -16338,16 +16338,9 @@ order.category.FinBddDistLat:
     commit: 937b1c59c58710ef8ed91f8727ef402d49d621a2
     repo: leanprover-community/mathlib
 order.category.FinBoolAlg:
-  labels:
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Order/Category/FinBoolAlgCat.lean
-  mathlib4_pr: 5117
-  ported: false
+  mathlib4_pr: 5052
+  ported: true
   source:
     commit: 937b1c59c58710ef8ed91f8727ef402d49d621a2
     repo: leanprover-community/mathlib
@@ -18293,16 +18286,9 @@ ring_theory.ring_hom.finite:
     commit: b5aecf07a179c60b6b37c1ac9da952f3b565c785
     repo: leanprover-community/mathlib
 ring_theory.ring_hom.finite_type:
-  labels:
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/RingHom/FiniteType.lean
-  mathlib4_pr: 5117
-  ported: false
+  mathlib4_pr: 5075
+  ported: true
   source:
     commit: 64fc7238fb41b1a4f12ff05e3d5edfa360dd768c
     repo: leanprover-community/mathlib
@@ -18349,7 +18335,17 @@ ring_theory.roots_of_unity.complex:
     commit: 7fdeecc0d03cd40f7a165e6cf00a4d2286db599f
     repo: leanprover-community/mathlib
 ring_theory.roots_of_unity.minpoly:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/RootsOfUnity/Minpoly.lean
+  mathlib4_pr: 5119
   ported: false
+  source:
+    commit: 7fdeecc0d03cd40f7a165e6cf00a4d2286db599f
+    repo: leanprover-community/mathlib
 ring_theory.simple_module:
   mathlib4_file: Mathlib/RingTheory/SimpleModule.lean
   mathlib4_pr: 3267
