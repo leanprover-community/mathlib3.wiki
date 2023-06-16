@@ -1880,7 +1880,7 @@ field_theory.krull_topology: 'No'
 field_theory.laurent: Yes mathlib4#4512 70fd9563a21e7b963887c9360bd29b2393e6225a
 field_theory.minpoly.basic: Yes mathlib4#4216 df0098f0db291900600f32070f6abb3e178be2ba
 field_theory.minpoly.field: Yes mathlib4#4232 cbdf7b565832144d024caa5a550117c6df0204a5
-field_theory.minpoly.is_integrally_closed: No mathlib4#5119 f0c8bf9245297a541f468be517f1bde6195105e9
+field_theory.minpoly.is_integrally_closed: Yes mathlib4#5076 f0c8bf9245297a541f468be517f1bde6195105e9
 field_theory.mv_polynomial: Yes mathlib4#3372 039a089d2a4b93c761b234f3e5f5aeb752bac60f
 field_theory.normal: Yes mathlib4#4856 9fb8964792b4237dac6200193a0d533f1b3f7423
 field_theory.perfect_closure: Yes mathlib4#2879 70fd9563a21e7b963887c9360bd29b2393e6225a
@@ -2383,7 +2383,7 @@ number_theory.cyclotomic.gal: 'No'
 number_theory.cyclotomic.primitive_roots: 'No'
 number_theory.cyclotomic.rat: 'No'
 number_theory.dioph: Yes mathlib4#4914 a66d07e27d5b5b8ac1147cacfe353478e5c14002
-number_theory.diophantine_approximation: 'No'
+number_theory.diophantine_approximation: No mathlib4#5126 e25a317463bd37d88e33da164465d8c47922b1cd
 number_theory.divisors: Yes mathlib4#1912 e8638a0fcaf73e4500469f368ef9494e495099b3
 number_theory.fermat4: Yes mathlib4#3064 10b4e499f43088dd3bb7b5796184ad5216648ab1
 number_theory.fermat_psp: Yes mathlib4#4605 c0439b4877c24a117bfdd9e32faf62eee9b115eb

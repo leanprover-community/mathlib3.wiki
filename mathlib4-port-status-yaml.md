@@ -12655,16 +12655,9 @@ field_theory.minpoly.field:
     commit: cbdf7b565832144d024caa5a550117c6df0204a5
     repo: leanprover-community/mathlib
 field_theory.minpoly.is_integrally_closed:
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/FieldTheory/Minpoly/IsIntegrallyClosed.lean
-  mathlib4_pr: 5119
-  ported: false
+  mathlib4_pr: 5076
+  ported: true
   source:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
@@ -15928,7 +15921,17 @@ number_theory.dioph:
     commit: a66d07e27d5b5b8ac1147cacfe353478e5c14002
     repo: leanprover-community/mathlib
 number_theory.diophantine_approximation:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/NumberTheory/DiophantineApproximation.lean
+  mathlib4_pr: 5126
   ported: false
+  source:
+    commit: e25a317463bd37d88e33da164465d8c47922b1cd
+    repo: leanprover-community/mathlib
 number_theory.divisors:
   mathlib4_file: Mathlib/NumberTheory/Divisors.lean
   mathlib4_pr: 1912
@@ -18323,8 +18326,8 @@ ring_theory.roots_of_unity.complex:
     repo: leanprover-community/mathlib
 ring_theory.roots_of_unity.minpoly:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
