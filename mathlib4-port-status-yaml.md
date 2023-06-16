@@ -6187,8 +6187,8 @@ category_theory.endomorphism:
     repo: leanprover-community/mathlib
 category_theory.enriched.basic:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Enriched/Basic.lean
