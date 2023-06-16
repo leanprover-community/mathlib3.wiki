@@ -12590,7 +12590,19 @@ field_theory.fixed:
     commit: 039a089d2a4b93c761b234f3e5f5aeb752bac60f
     repo: leanprover-community/mathlib
 field_theory.galois:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/FieldTheory/Galois.lean
+  mathlib4_pr: 5115
   ported: false
+  source:
+    commit: 9fb8964792b4237dac6200193a0d533f1b3f7423
+    repo: leanprover-community/mathlib
 field_theory.intermediate_field:
   mathlib4_file: Mathlib/FieldTheory/IntermediateField.lean
   mathlib4_pr: 4258
@@ -14210,14 +14222,9 @@ linear_algebra.matrix.is_diag:
     commit: 55e2dfde0cff928ce5c70926a3f2c7dee3e2dd99
     repo: leanprover-community/mathlib
 linear_algebra.matrix.ldl:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/LDL.lean
   mathlib4_pr: 5061
-  ported: false
+  ported: true
   source:
     commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
     repo: leanprover-community/mathlib
@@ -19409,14 +19416,9 @@ topology.category.TopCommRing:
     commit: 9a59dcb7a2d06bf55da57b9030169219980660cd
     repo: leanprover-community/mathlib
 topology.category.UniformSpace:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/Category/UniformSpace.lean
   mathlib4_pr: 4531
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib

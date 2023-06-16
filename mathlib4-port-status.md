@@ -1870,7 +1870,7 @@ field_theory.finite.polynomial: Yes mathlib4#4597 5aa3c1de9f3c642eac76e11071c852
 field_theory.finite.trace: 'No'
 field_theory.finiteness: Yes mathlib4#3373 039a089d2a4b93c761b234f3e5f5aeb752bac60f
 field_theory.fixed: Yes mathlib4#4890 039a089d2a4b93c761b234f3e5f5aeb752bac60f
-field_theory.galois: 'No'
+field_theory.galois: No mathlib4#5115 9fb8964792b4237dac6200193a0d533f1b3f7423
 field_theory.intermediate_field: Yes mathlib4#4258 c596622fccd6e0321979d94931c964054dea2d26
 field_theory.is_alg_closed.algebraic_closure: No mathlib4#5074 df76f43357840485b9d04ed5dee5ab115d420e87
 field_theory.is_alg_closed.basic: Yes mathlib4#4888 00f91228655eecdcd3ac97a7fd8dbcb139fe990a
@@ -2131,7 +2131,7 @@ linear_algebra.matrix.general_linear_group: Yes mathlib4#4265 2705404e701abc6b31
 linear_algebra.matrix.hermitian: Yes mathlib4#4467 caa58cbf5bfb7f81ccbaca4e8b8ac4bc2b39cc1c
 linear_algebra.matrix.invariant_basis_number: Yes mathlib4#3697 843240b048bbb19942c581fd64caecbbe96337be
 linear_algebra.matrix.is_diag: Yes mathlib4#4079 55e2dfde0cff928ce5c70926a3f2c7dee3e2dd99
-linear_algebra.matrix.ldl: No mathlib4#5061 46b633fd842bef9469441c0209906f6dddd2b4f5
+linear_algebra.matrix.ldl: Yes mathlib4#5061 46b633fd842bef9469441c0209906f6dddd2b4f5
 linear_algebra.matrix.mv_polynomial: Yes mathlib4#3547 3e068ece210655b7b9a9477c3aff38a492400aa1
 linear_algebra.matrix.nondegenerate: Yes mathlib4#3564 2a32c70c78096758af93e997b978a5d461007b4f
 linear_algebra.matrix.nonsingular_inverse: Yes mathlib4#3647 a07a7ae98384cd6485d7825e161e528ba78ef3bc
@@ -2943,7 +2943,7 @@ topology.category.Top.limits.pullbacks: Yes mathlib4#4089 178a32653e369dce2da68d
 topology.category.Top.open_nhds: Yes mathlib4#4089 1ec4876214bf9f1ddfbf97ae4b0d777ebd5d6938
 topology.category.Top.opens: Yes mathlib4#4089 d39590fc8728fbf6743249802486f8c91ffe07bc
 topology.category.TopCommRing: Yes mathlib4#3975 9a59dcb7a2d06bf55da57b9030169219980660cd
-topology.category.UniformSpace: No mathlib4#4531 70fd9563a21e7b963887c9360bd29b2393e6225a
+topology.category.UniformSpace: Yes mathlib4#4531 70fd9563a21e7b963887c9360bd29b2393e6225a
 topology.compact_open: Yes mathlib4#2123 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.connected: Yes mathlib4#1934 d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
 topology.constructions: Yes mathlib4#1906 f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
