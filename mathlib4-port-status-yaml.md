@@ -14216,10 +14216,10 @@ linear_algebra.matrix.is_diag:
     repo: leanprover-community/mathlib
 linear_algebra.matrix.ldl:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/LDL.lean
   mathlib4_pr: 5061
   ported: false
@@ -18129,8 +18129,6 @@ ring_theory.polynomial.gauss_lemma:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 5112
   ported: true
   source:
