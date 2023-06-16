@@ -16167,8 +16167,6 @@ number_theory.primes_congruent_one:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/NumberTheory/PrimesCongruentOne.lean
   mathlib4_pr: 5146
   ported: false
@@ -18178,8 +18176,6 @@ ring_theory.polynomial.cyclotomic.eval:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/Polynomial/Cyclotomic/Eval.lean
   mathlib4_pr: 5146
   ported: false
