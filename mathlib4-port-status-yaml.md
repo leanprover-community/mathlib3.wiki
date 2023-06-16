@@ -7330,6 +7330,8 @@ category_theory.monoidal.internal.functor_category:
     repo: leanprover-community/mathlib
 category_theory.monoidal.internal.limits:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Internal/Limits.lean
