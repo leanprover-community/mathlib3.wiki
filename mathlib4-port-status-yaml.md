@@ -947,6 +947,13 @@ algebra.dual_quaternion:
 algebra.euclidean_domain.basic:
   mathlib4_file: Mathlib/Algebra/EuclideanDomain/Basic.lean
   mathlib4_pr: 919
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5136
   ported: true
   source:
     commit: e8638a0fcaf73e4500469f368ef9494e495099b3
@@ -12694,6 +12701,13 @@ field_theory.primitive_element:
 field_theory.ratfunc:
   mathlib4_file: Mathlib/FieldTheory/RatFunc.lean
   mathlib4_pr: 4293
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5136
   ported: true
   source:
     commit: 67237461d7cbf410706a6a06f4d40cbb594c32dc
@@ -15926,8 +15940,6 @@ number_theory.diophantine_approximation:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/NumberTheory/DiophantineApproximation.lean
   mathlib4_pr: 5126
   ported: false
@@ -17580,6 +17592,13 @@ ring_theory.etale:
 ring_theory.euclidean_domain:
   mathlib4_file: Mathlib/RingTheory/EuclideanDomain.lean
   mathlib4_pr: 3017
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5136
   ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
