@@ -17237,16 +17237,9 @@ probability.kernel.basic:
     commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
     repo: leanprover-community/mathlib
 probability.kernel.composition:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Probability/Kernel/Composition.lean
-  mathlib4_pr: 5140
-  ported: false
+  mathlib4_pr: 5044
+  ported: true
   source:
     commit: 3b92d54a05ee592aa2c6181a4e76b1bb7cc45d0b
     repo: leanprover-community/mathlib

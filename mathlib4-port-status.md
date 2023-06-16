@@ -2592,7 +2592,7 @@ probability.independence.basic: Yes mathlib4#4557 2f8347015b12b0864dfaf366ec4909
 probability.independence.zero_one: Yes mathlib4#4606 2f8347015b12b0864dfaf366ec4909eb70c78740
 probability.integration: Yes mathlib4#4759 2f8347015b12b0864dfaf366ec4909eb70c78740
 probability.kernel.basic: Yes mathlib4#4879 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
-probability.kernel.composition: No mathlib4#5140 3b92d54a05ee592aa2c6181a4e76b1bb7cc45d0b
+probability.kernel.composition: Yes mathlib4#5044 3b92d54a05ee592aa2c6181a4e76b1bb7cc45d0b
 probability.kernel.cond_cdf: 'No'
 probability.kernel.cond_distrib: 'No'
 probability.kernel.condexp: 'No'
