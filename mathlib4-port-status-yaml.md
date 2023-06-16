@@ -18123,6 +18123,15 @@ ring_theory.polynomial.eisenstein.is_integral:
 ring_theory.polynomial.gauss_lemma:
   mathlib4_file: Mathlib/RingTheory/Polynomial/GaussLemma.lean
   mathlib4_pr: 5069
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5112
   ported: true
   source:
     commit: df76f43357840485b9d04ed5dee5ab115d420e87
