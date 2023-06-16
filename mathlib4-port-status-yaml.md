@@ -15936,8 +15936,8 @@ number_theory.dioph:
     repo: leanprover-community/mathlib
 number_theory.diophantine_approximation:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/NumberTheory/DiophantineApproximation.lean
@@ -16148,8 +16148,8 @@ number_theory.padics.ring_homs:
     repo: leanprover-community/mathlib
 number_theory.pell:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/NumberTheory/Pell.lean
