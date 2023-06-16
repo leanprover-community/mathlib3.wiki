@@ -18328,8 +18328,8 @@ ring_theory.roots_of_unity.minpoly:
   labels:
   - color: cc317c
     name: help-wanted
-  - color: 1d76db
-    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/RootsOfUnity/Minpoly.lean
