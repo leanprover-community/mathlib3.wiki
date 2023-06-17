@@ -2043,19 +2043,19 @@ imo.imo1962_q4: Yes mathlib4#5130 5f25c089cb34db4db112556f23c50d12da81b297
 imo.imo1964_q1: Yes mathlib4#5152 2d6f88c296da8df484d7f5b9ee1d10910ab473a2
 imo.imo1969_q1: Yes mathlib4#5153 2d6f88c296da8df484d7f5b9ee1d10910ab473a2
 imo.imo1972_q5: Yes mathlib4#5090 5f25c089cb34db4db112556f23c50d12da81b297
-imo.imo1975_q1: No mathlib4#5179 308826471968962c6b59c7ff82a22757386603e3
+imo.imo1975_q1: 'No'
 imo.imo1977_q6: Yes mathlib4#5131 308826471968962c6b59c7ff82a22757386603e3
-imo.imo1981_q3: No mathlib4#5185 2d6f88c296da8df484d7f5b9ee1d10910ab473a2
+imo.imo1981_q3: 'No'
 imo.imo1987_q1: No mathlib4#5091 5f25c089cb34db4db112556f23c50d12da81b297
 imo.imo1988_q6: 'No'
 imo.imo1994_q1: Yes mathlib4#5125 308826471968962c6b59c7ff82a22757386603e3
 imo.imo1998_q2: No mathlib4#5157 308826471968962c6b59c7ff82a22757386603e3
-imo.imo2001_q2: No mathlib4#5182 308826471968962c6b59c7ff82a22757386603e3
+imo.imo2001_q2: 'No'
 imo.imo2001_q6: Yes mathlib4#5096 5f25c089cb34db4db112556f23c50d12da81b297
 imo.imo2005_q3: Yes mathlib4#5118 308826471968962c6b59c7ff82a22757386603e3
 imo.imo2005_q4: No mathlib4#5094 308826471968962c6b59c7ff82a22757386603e3
 imo.imo2006_q3: Yes mathlib4#5123 308826471968962c6b59c7ff82a22757386603e3
-imo.imo2006_q5: No mathlib4#5178 308826471968962c6b59c7ff82a22757386603e3
+imo.imo2006_q5: Yes mathlib4#5178 308826471968962c6b59c7ff82a22757386603e3
 imo.imo2008_q2: 'No'
 imo.imo2008_q3: 'No'
 imo.imo2008_q4: No mathlib4#5183 308826471968962c6b59c7ff82a22757386603e3
@@ -2290,7 +2290,7 @@ measure_theory.function.ae_measurable_order: Yes mathlib4#4073 bf6a01357ff5684b1
 measure_theory.function.ae_measurable_sequence: Yes mathlib4#3803 d003c55042c3cd08aefd1ae9a42ef89441cdaaf3
 measure_theory.function.conditional_expectation.ae_measurable: Yes mathlib4#5005 d8bbb04e2d2a44596798a9207ceefc0fb236e41e
 measure_theory.function.conditional_expectation.basic: No mathlib4#4898 00abe0695d8767201e6d008afa22393978bb324d
-measure_theory.function.conditional_expectation.condexp_L1: No mathlib4#5174 d8bbb04e2d2a44596798a9207ceefc0fb236e41e
+measure_theory.function.conditional_expectation.condexp_L1: Yes mathlib4#5174 d8bbb04e2d2a44596798a9207ceefc0fb236e41e
 measure_theory.function.conditional_expectation.condexp_L2: Yes mathlib4#5048 d8bbb04e2d2a44596798a9207ceefc0fb236e41e
 measure_theory.function.conditional_expectation.indicator: 'No'
 measure_theory.function.conditional_expectation.real: 'No'
@@ -2439,7 +2439,7 @@ number_theory.legendre_symbol.gauss_sum: 'No'
 number_theory.legendre_symbol.jacobi_symbol: 'No'
 number_theory.legendre_symbol.mul_character: Yes mathlib4#2994 f0c8bf9245297a541f468be517f1bde6195105e9
 number_theory.legendre_symbol.norm_num: 'No'
-number_theory.legendre_symbol.quadratic_char.basic: No mathlib4#5175 5b2fe80501ff327b9109fb09b7cc8c325cd0d7d9
+number_theory.legendre_symbol.quadratic_char.basic: Yes mathlib4#5175 5b2fe80501ff327b9109fb09b7cc8c325cd0d7d9
 number_theory.legendre_symbol.quadratic_char.gauss_sum: 'No'
 number_theory.legendre_symbol.quadratic_reciprocity: 'No'
 number_theory.legendre_symbol.zmod_char: Yes mathlib4#4205 70fd9563a21e7b963887c9360bd29b2393e6225a
@@ -3173,9 +3173,9 @@ wiedijk_100_theorems.ballot_problem: 'No'
 wiedijk_100_theorems.birthday_problem: 'No'
 wiedijk_100_theorems.cubing_a_cube: 'No'
 wiedijk_100_theorems.friendship_graphs: 'No'
-wiedijk_100_theorems.herons_formula: No mathlib4#5177 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
+wiedijk_100_theorems.herons_formula: 'No'
 wiedijk_100_theorems.inverse_triangle_sum: Yes mathlib4#5172 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
-wiedijk_100_theorems.konigsberg: No mathlib4#5181 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
+wiedijk_100_theorems.konigsberg: 'No'
 wiedijk_100_theorems.partition: No mathlib4#5173 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
 wiedijk_100_theorems.perfect_numbers: No mathlib4#5184 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
 wiedijk_100_theorems.solution_of_cubic: 'No'
