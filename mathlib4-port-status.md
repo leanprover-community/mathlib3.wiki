@@ -3185,7 +3185,7 @@ wiedijk_100_theorems.cubing_a_cube: 'No'
 wiedijk_100_theorems.friendship_graphs: 'No'
 wiedijk_100_theorems.herons_formula: No mathlib4#5177 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
 wiedijk_100_theorems.inverse_triangle_sum: No mathlib4#5172 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
-wiedijk_100_theorems.konigsberg: 'No'
+wiedijk_100_theorems.konigsberg: No mathlib4#5181 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
 wiedijk_100_theorems.partition: No mathlib4#5173 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
 wiedijk_100_theorems.perfect_numbers: 'No'
 wiedijk_100_theorems.solution_of_cubic: 'No'
