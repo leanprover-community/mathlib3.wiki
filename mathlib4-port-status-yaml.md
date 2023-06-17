@@ -13753,8 +13753,6 @@ imo.imo1998_q2:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Archive/Imo/Imo1998Q2.lean
   mathlib4_pr: 5157
   ported: false
@@ -15331,7 +15329,19 @@ measure_theory.function.conditional_expectation.condexp_L2:
     commit: d8bbb04e2d2a44596798a9207ceefc0fb236e41e
     repo: leanprover-community/mathlib
 measure_theory.function.conditional_expectation.indicator:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/MeasureTheory/Function/ConditionalExpectation/Indicator.lean
+  mathlib4_pr: 5188
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 measure_theory.function.conditional_expectation.real:
   ported: false
 measure_theory.function.conditional_expectation.unique:
@@ -21072,8 +21082,6 @@ wiedijk_100_theorems.partition:
     name: delegated
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Archive/Wiedijk100Theorems/Partition.lean
   mathlib4_pr: 5173
   ported: false
