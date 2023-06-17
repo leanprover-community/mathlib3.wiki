@@ -13736,8 +13736,6 @@ imo.imo1981_q3:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Archive/Imo/Imo1981Q3.lean
   mathlib4_pr: 5185
   ported: false
@@ -15346,8 +15344,8 @@ measure_theory.function.conditional_expectation.basic:
     repo: leanprover-community/mathlib
 measure_theory.function.conditional_expectation.condexp_L1:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/MeasureTheory/Function/ConditionalExpectation/CondexpL1.lean
