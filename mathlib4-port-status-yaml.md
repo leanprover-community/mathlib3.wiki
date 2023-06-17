@@ -12677,14 +12677,9 @@ field_theory.is_alg_closed.spectrum:
     commit: 58a272265b5e05f258161260dd2c5d247213cbd3
     repo: leanprover-community/mathlib
 field_theory.krull_topology:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/FieldTheory/KrullTopology.lean
   mathlib4_pr: 5170
-  ported: false
+  ported: true
   source:
     commit: 039a089d2a4b93c761b234f3e5f5aeb752bac60f
     repo: leanprover-community/mathlib
@@ -13736,7 +13731,19 @@ imo.imo1977_q6:
     commit: 308826471968962c6b59c7ff82a22757386603e3
     repo: leanprover-community/mathlib
 imo.imo1981_q3:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Archive/Imo/Imo1981Q3.lean
+  mathlib4_pr: 5185
   ported: false
+  source:
+    commit: 2d6f88c296da8df484d7f5b9ee1d10910ab473a2
+    repo: leanprover-community/mathlib
 imo.imo1987_q1:
   labels:
   - color: bfd4f2
@@ -21118,8 +21125,6 @@ wiedijk_100_theorems.partition:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Archive/Wiedijk100Theorems/Partition.lean
   mathlib4_pr: 5173
   ported: false
