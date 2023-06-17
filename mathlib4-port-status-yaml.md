@@ -16308,10 +16308,12 @@ number_theory.legendre_symbol.norm_num:
   ported: false
 number_theory.legendre_symbol.quadratic_char.basic:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/QuadraticChar/Basic.lean
   mathlib4_pr: 5175
   ported: false
