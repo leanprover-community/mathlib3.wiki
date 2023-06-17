@@ -21125,7 +21125,17 @@ wiedijk_100_theorems.birthday_problem:
     commit: 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
     repo: leanprover-community/mathlib
 wiedijk_100_theorems.cubing_a_cube:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Archive/Wiedijk100Theorems/CubingACube.lean
+  mathlib4_pr: 5201
   ported: false
+  source:
+    commit: 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
+    repo: leanprover-community/mathlib
 wiedijk_100_theorems.friendship_graphs:
   labels:
   - color: e899cd

@@ -3171,7 +3171,7 @@ wiedijk_100_theorems.area_of_a_circle: Yes mathlib4#5114 5563b1b49e86e135e8c7b55
 wiedijk_100_theorems.ascending_descending_sequences: 'No'
 wiedijk_100_theorems.ballot_problem: 'No'
 wiedijk_100_theorems.birthday_problem: No mathlib4#5199 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
-wiedijk_100_theorems.cubing_a_cube: 'No'
+wiedijk_100_theorems.cubing_a_cube: No mathlib4#5201 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
 wiedijk_100_theorems.friendship_graphs: No mathlib4#5189 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
 wiedijk_100_theorems.herons_formula: Yes mathlib4#5177 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
 wiedijk_100_theorems.inverse_triangle_sum: Yes mathlib4#5172 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
