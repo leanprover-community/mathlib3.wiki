@@ -17483,17 +17483,7 @@ probability.cond_count:
     commit: 117e93f82b5f959f8193857370109935291f0cc4
     repo: leanprover-community/mathlib
 probability.conditional_expectation:
-  labels:
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/Probability/ConditionalExpectation.lean
-  mathlib4_pr: 5192
   ported: false
-  source:
-    commit: 2f8347015b12b0864dfaf366ec4909eb70c78740
-    repo: leanprover-community/mathlib
 probability.conditional_probability:
   mathlib4_file: Mathlib/Probability/ConditionalProbability.lean
   mathlib4_pr: 3885
