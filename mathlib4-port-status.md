@@ -2293,7 +2293,7 @@ measure_theory.function.conditional_expectation.basic: Yes mathlib4#4898 d8bbb04
 measure_theory.function.conditional_expectation.condexp_L1: Yes mathlib4#5174 d8bbb04e2d2a44596798a9207ceefc0fb236e41e
 measure_theory.function.conditional_expectation.condexp_L2: Yes mathlib4#5048 d8bbb04e2d2a44596798a9207ceefc0fb236e41e
 measure_theory.function.conditional_expectation.indicator: Yes mathlib4#5188 f2ce6086713c78a7f880485f7917ea547a215982
-measure_theory.function.conditional_expectation.real: No mathlib4#5193 b2ff9a3d7a15fd5b0f060b135421d6a89a999c2f
+measure_theory.function.conditional_expectation.real: No mathlib4#5195 b2ff9a3d7a15fd5b0f060b135421d6a89a999c2f
 measure_theory.function.conditional_expectation.unique: Yes mathlib4#5008 d8bbb04e2d2a44596798a9207ceefc0fb236e41e
 measure_theory.function.continuous_map_dense: Yes mathlib4#4760 e0736bb5b48bdadbca19dbd857e12bee38ccfbb8
 measure_theory.function.convergence_in_measure: Yes mathlib4#4484 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
@@ -2657,7 +2657,7 @@ probability.probability_mass_function.constructions: Yes mathlib4#3928 4ac69b290
 probability.probability_mass_function.monad: Yes mathlib4#3876 4ac69b290818724c159de091daa3acd31da0ee6d
 probability.probability_mass_function.uniform: Yes mathlib4#4463 e50b8c261b0a000b806ec0e1356b41945eda61f7
 probability.process.adapted: 'No'
-probability.process.filtration: 'No'
+probability.process.filtration: No mathlib4#5195 f2ce6086713c78a7f880485f7917ea547a215982
 probability.process.hitting_time: 'No'
 probability.process.stopping: 'No'
 probability.strong_law: 'No'

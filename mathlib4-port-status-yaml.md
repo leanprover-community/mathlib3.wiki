@@ -15337,12 +15337,16 @@ measure_theory.function.conditional_expectation.indicator:
     repo: leanprover-community/mathlib
 measure_theory.function.conditional_expectation.real:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/ConditionalExpectation/Real.lean
-  mathlib4_pr: 5193
+  mathlib4_pr: 5195
   ported: false
   source:
     commit: b2ff9a3d7a15fd5b0f060b135421d6a89a999c2f
@@ -16845,6 +16849,12 @@ order.disjoint:
   mathlib4_pr: 773
   mathlib4_sync_prs:
   - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5194
+  - labels:
     - color: D4C5F9
       name: mathlib3-pair
     - color: E35DA4
@@ -17654,7 +17664,21 @@ probability.probability_mass_function.uniform:
 probability.process.adapted:
   ported: false
 probability.process.filtration:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Probability/Process/Filtration.lean
+  mathlib4_pr: 5195
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 probability.process.hitting_time:
   ported: false
 probability.process.stopping:
