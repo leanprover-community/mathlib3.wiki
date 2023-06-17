@@ -17483,7 +17483,19 @@ probability.cond_count:
     commit: 117e93f82b5f959f8193857370109935291f0cc4
     repo: leanprover-community/mathlib
 probability.conditional_expectation:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Probability/ConditionalExpectation.lean
+  mathlib4_pr: 5192
   ported: false
+  source:
+    commit: 2f8347015b12b0864dfaf366ec4909eb70c78740
+    repo: leanprover-community/mathlib
 probability.conditional_probability:
   mathlib4_file: Mathlib/Probability/ConditionalProbability.lean
   mathlib4_pr: 3885
@@ -21090,14 +21102,9 @@ wiedijk_100_theorems.partition:
     commit: 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
     repo: leanprover-community/mathlib
 wiedijk_100_theorems.perfect_numbers:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Archive/Wiedijk100Theorems/PerfectNumbers.lean
   mathlib4_pr: 5184
-  ported: false
+  ported: true
   source:
     commit: 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
     repo: leanprover-community/mathlib
