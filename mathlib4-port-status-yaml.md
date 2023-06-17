@@ -13858,14 +13858,9 @@ imo.imo2011_q5:
     commit: 5f25c089cb34db4db112556f23c50d12da81b297
     repo: leanprover-community/mathlib
 imo.imo2013_q1:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Archive/Imo/Imo2013Q1.lean
   mathlib4_pr: 5186
-  ported: false
+  ported: true
   source:
     commit: 308826471968962c6b59c7ff82a22757386603e3
     repo: leanprover-community/mathlib
