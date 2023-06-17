@@ -16290,10 +16290,12 @@ number_theory.legendre_symbol.add_character:
   ported: false
 number_theory.legendre_symbol.basic:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/Basic.lean
   mathlib4_pr: 5197
   ported: false
@@ -17691,14 +17693,9 @@ probability.probability_mass_function.uniform:
 probability.process.adapted:
   ported: false
 probability.process.filtration:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Probability/Process/Filtration.lean
   mathlib4_pr: 5195
-  ported: false
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
