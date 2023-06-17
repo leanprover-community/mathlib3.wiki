@@ -4659,16 +4659,9 @@ analysis.mean_inequalities:
 analysis.mean_inequalities_pow:
   mathlib4_file: Mathlib/Analysis/MeanInequalitiesPow.lean
   mathlib4_pr: 4331
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5084
   ported: true
   source:
-    commit: 8f9fea08977f7e450770933ee6abb20733b47c92
+    commit: ccdbfb6e5614667af5aa3ab2d50885e0ef44a46f
     repo: leanprover-community/mathlib
 analysis.mellin_transform:
   mathlib4_file: Mathlib/Analysis/MellinTransform.lean
@@ -11735,16 +11728,9 @@ data.real.enat_ennreal:
 data.real.ennreal:
   mathlib4_file: Mathlib/Data/Real/ENNReal.lean
   mathlib4_pr: 2388
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5084
   ported: true
   source:
-    commit: bc91ed7093bf098d253401e69df601fc33dde156
+    commit: ccdbfb6e5614667af5aa3ab2d50885e0ef44a46f
     repo: leanprover-community/mathlib
 data.real.ereal:
   mathlib4_file: Mathlib/Data/Real/EReal.lean
@@ -13712,14 +13698,9 @@ imo.imo1962_q4:
     commit: 5f25c089cb34db4db112556f23c50d12da81b297
     repo: leanprover-community/mathlib
 imo.imo1964_q1:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Archive/Imo/Imo1964Q1.lean
   mathlib4_pr: 5152
-  ported: false
+  ported: true
   source:
     commit: 2d6f88c296da8df484d7f5b9ee1d10910ab473a2
     repo: leanprover-community/mathlib
@@ -15417,16 +15398,9 @@ measure_theory.function.l1_space:
       '
   mathlib4_file: Mathlib/MeasureTheory/Function/L1Space.lean
   mathlib4_pr: 4383
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5084
   ported: true
   source:
-    commit: 13b0d72fd8533ba459ac66e9a885e35ffabb32b2
+    commit: ccdbfb6e5614667af5aa3ab2d50885e0ef44a46f
     repo: leanprover-community/mathlib
 measure_theory.function.l2_space:
   mathlib4_file: Mathlib/MeasureTheory/Function/L2Space.lean
@@ -21114,8 +21088,6 @@ wiedijk_100_theorems.konigsberg:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Archive/Wiedijk100Theorems/Konigsberg.lean
   mathlib4_pr: 5181
   ported: false

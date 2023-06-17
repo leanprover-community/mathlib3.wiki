@@ -713,7 +713,7 @@ analysis.locally_convex.weak_dual: Yes mathlib4#4307 f2ce6086713c78a7f880485f791
 analysis.locally_convex.with_seminorms: Yes mathlib4#4170 b31173ee05c911d61ad6a05bd2196835c932e0ec
 analysis.matrix: No mathlib4#4490 46b633fd842bef9469441c0209906f6dddd2b4f5
 analysis.mean_inequalities: Yes mathlib4#4329 8f9fea08977f7e450770933ee6abb20733b47c92
-analysis.mean_inequalities_pow: Yes mathlib4#4331 8f9fea08977f7e450770933ee6abb20733b47c92
+analysis.mean_inequalities_pow: Yes mathlib4#4331 ccdbfb6e5614667af5aa3ab2d50885e0ef44a46f
 analysis.mellin_transform: Yes mathlib4#4932 917c3c072e487b3cccdbfeff17e75b40e45f66cb
 analysis.normed.field.basic: Yes mathlib4#2792 f06058e64b7e8397234455038f3f8aec83aaba5a
 analysis.normed.field.infinite_sum: Yes mathlib4#2860 008205aa645b3f194c1da47025c5f110c8406eab
@@ -1744,7 +1744,7 @@ data.real.cau_seq: Yes mathlib4#1124 9116dd6709f303dcf781632e15fdef382b0fc579
 data.real.cau_seq_completion: Yes mathlib4#1440 cf4c49c445991489058260d75dae0ff2b1abca28
 data.real.conjugate_exponents: Yes mathlib4#2411 2196ab363eb097c008d4497125e0dde23fb36db2
 data.real.enat_ennreal: Yes mathlib4#2529 53b216bcc1146df1c4a0a86877890ea9f1f01589
-data.real.ennreal: Yes mathlib4#2388 bc91ed7093bf098d253401e69df601fc33dde156
+data.real.ennreal: Yes mathlib4#2388 ccdbfb6e5614667af5aa3ab2d50885e0ef44a46f
 data.real.ereal: Yes mathlib4#2501 2196ab363eb097c008d4497125e0dde23fb36db2
 data.real.golden_ratio: Yes mathlib4#4332 2196ab363eb097c008d4497125e0dde23fb36db2
 data.real.hyperreal: Yes mathlib4#3586 f2ce6086713c78a7f880485f7917ea547a215982
@@ -2044,7 +2044,7 @@ imo.imo1959_q1: No mathlib4#5089 5f25c089cb34db4db112556f23c50d12da81b297
 imo.imo1960_q1: Yes mathlib4#5165 2d6f88c296da8df484d7f5b9ee1d10910ab473a2
 imo.imo1962_q1: 'No'
 imo.imo1962_q4: Yes mathlib4#5130 5f25c089cb34db4db112556f23c50d12da81b297
-imo.imo1964_q1: No mathlib4#5152 2d6f88c296da8df484d7f5b9ee1d10910ab473a2
+imo.imo1964_q1: Yes mathlib4#5152 2d6f88c296da8df484d7f5b9ee1d10910ab473a2
 imo.imo1969_q1: Yes mathlib4#5153 2d6f88c296da8df484d7f5b9ee1d10910ab473a2
 imo.imo1972_q5: Yes mathlib4#5090 5f25c089cb34db4db112556f23c50d12da81b297
 imo.imo1975_q1: No mathlib4#5179 308826471968962c6b59c7ff82a22757386603e3
@@ -2305,7 +2305,7 @@ measure_theory.function.egorov: Yes mathlib4#4333 f2ce6086713c78a7f880485f7917ea
 measure_theory.function.ess_sup: Yes mathlib4#4098 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.function.floor: Yes mathlib4#4166 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.function.jacobian: Yes mathlib4#4839 b84aee748341da06a6d78491367e2c0e9f15e8a5
-measure_theory.function.l1_space: 'Yes mathlib4#4383 13b0d72fd8533ba459ac66e9a885e35ffabb32b2
+measure_theory.function.l1_space: 'Yes mathlib4#4383 ccdbfb6e5614667af5aa3ab2d50885e0ef44a46f
   Please wait for mathlib3#19073
 
   '
