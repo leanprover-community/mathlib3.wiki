@@ -13841,8 +13841,6 @@ imo.imo2008_q4:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Archive/Imo/Imo2008Q4.lean
   mathlib4_pr: 5183
   ported: false
@@ -21116,8 +21114,8 @@ wiedijk_100_theorems.konigsberg:
     repo: leanprover-community/mathlib
 wiedijk_100_theorems.partition:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Archive/Wiedijk100Theorems/Partition.lean
@@ -21127,7 +21125,17 @@ wiedijk_100_theorems.partition:
     commit: 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
     repo: leanprover-community/mathlib
 wiedijk_100_theorems.perfect_numbers:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Archive/Wiedijk100Theorems/PerfectNumbers.lean
+  mathlib4_pr: 5184
   ported: false
+  source:
+    commit: 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
+    repo: leanprover-community/mathlib
 wiedijk_100_theorems.solution_of_cubic:
   ported: false
 wiedijk_100_theorems.sum_of_prime_reciprocals_diverges:

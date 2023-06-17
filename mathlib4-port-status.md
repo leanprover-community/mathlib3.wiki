@@ -3187,7 +3187,7 @@ wiedijk_100_theorems.herons_formula: No mathlib4#5177 5563b1b49e86e135e8c7b556da
 wiedijk_100_theorems.inverse_triangle_sum: No mathlib4#5172 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
 wiedijk_100_theorems.konigsberg: No mathlib4#5181 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
 wiedijk_100_theorems.partition: No mathlib4#5173 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
-wiedijk_100_theorems.perfect_numbers: 'No'
+wiedijk_100_theorems.perfect_numbers: No mathlib4#5184 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
 wiedijk_100_theorems.solution_of_cubic: 'No'
 wiedijk_100_theorems.sum_of_prime_reciprocals_diverges: 'No'
 zero_divisors_in_add_monoid_algebras: Yes mathlib4#5163 328375597f2c0dd00522d9c2e5a33b6a6128feeb
