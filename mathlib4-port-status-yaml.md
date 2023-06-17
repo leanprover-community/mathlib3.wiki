@@ -3443,8 +3443,6 @@ analysis.analytic.inverse:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Analytic/Inverse.lean
   mathlib4_pr: 5032
   ported: false
