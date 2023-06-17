@@ -798,10 +798,10 @@ algebra.continued_fractions.computation.correctness_terminating:
     repo: leanprover-community/mathlib
 algebra.continued_fractions.computation.terminates_iff_rat:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/ContinuedFractions/Computation/TerminatesIffRat.lean
   mathlib4_pr: 5106
   ported: false
@@ -6185,10 +6185,10 @@ category_theory.endomorphism:
     repo: leanprover-community/mathlib
 category_theory.enriched.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Enriched/Basic.lean
   mathlib4_pr: 5154
   ported: false
@@ -7338,10 +7338,10 @@ category_theory.monoidal.internal.functor_category:
     repo: leanprover-community/mathlib
 category_theory.monoidal.internal.limits:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Internal/Limits.lean
   mathlib4_pr: 5150
   ported: false
@@ -15071,10 +15071,10 @@ measure_theory.function.conditional_expectation.condexp_L1:
   ported: false
 measure_theory.function.conditional_expectation.condexp_L2:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Function/ConditionalExpectation/CondexpL2.lean
   mathlib4_pr: 5048
   ported: false
@@ -18187,26 +18187,11 @@ ring_theory.polynomial.cyclotomic.basic:
     commit: 7fdeecc0d03cd40f7a165e6cf00a4d2286db599f
     repo: leanprover-community/mathlib
 ring_theory.polynomial.cyclotomic.eval:
-  mathlib4_file: Mathlib/RingTheory/Polynomial/Cyclotomic/Eval.lean
-  mathlib4_pr: 5144
-  ported: true
-  source:
-    commit: 5bfbcca0a7ffdd21cf1682e59106d6c942434a32
-    repo: leanprover-community/mathlib
+  ported: false
 ring_theory.polynomial.cyclotomic.expand:
-  mathlib4_file: Mathlib/RingTheory/Polynomial/Cyclotomic/Expand.lean
-  mathlib4_pr: 5145
-  ported: true
-  source:
-    commit: 5bfbcca0a7ffdd21cf1682e59106d6c942434a32
-    repo: leanprover-community/mathlib
+  ported: false
 ring_theory.polynomial.cyclotomic.roots:
-  mathlib4_file: Mathlib/RingTheory/Polynomial/Cyclotomic/Roots.lean
-  mathlib4_pr: 5138
-  ported: true
-  source:
-    commit: 7fdeecc0d03cd40f7a165e6cf00a4d2286db599f
-    repo: leanprover-community/mathlib
+  ported: false
 ring_theory.polynomial.dickson:
   mathlib4_file: Mathlib/RingTheory/Polynomial/Dickson.lean
   mathlib4_pr: 4382
@@ -18224,19 +18209,7 @@ ring_theory.polynomial.eisenstein.basic:
 ring_theory.polynomial.eisenstein.is_integral:
   ported: false
 ring_theory.polynomial.gauss_lemma:
-  mathlib4_file: Mathlib/RingTheory/Polynomial/GaussLemma.lean
-  mathlib4_pr: 5069
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5112
-  ported: true
-  source:
-    commit: df76f43357840485b9d04ed5dee5ab115d420e87
-    repo: leanprover-community/mathlib
+  ported: false
 ring_theory.polynomial.hermite.basic:
   comment:
     message: Do not port without pinging @lukemantle who is actively developing this
@@ -18290,12 +18263,7 @@ ring_theory.polynomial.scale_roots:
     commit: 40ac1b258344e0c2b4568dc37bfad937ec35a727
     repo: leanprover-community/mathlib
 ring_theory.polynomial.selmer:
-  mathlib4_file: Mathlib/RingTheory/Polynomial/Selmer.lean
-  mathlib4_pr: 5116
-  ported: true
-  source:
-    commit: 3e00d81bdcbf77c8188bbd18f5524ddc3ed8cac6
-    repo: leanprover-community/mathlib
+  ported: false
 ring_theory.polynomial.tower:
   mathlib4_file: Mathlib/RingTheory/Polynomial/Tower.lean
   mathlib4_pr: 2840
@@ -18381,12 +18349,7 @@ ring_theory.ring_hom.finite:
     commit: b5aecf07a179c60b6b37c1ac9da952f3b565c785
     repo: leanprover-community/mathlib
 ring_theory.ring_hom.finite_type:
-  mathlib4_file: Mathlib/RingTheory/RingHom/FiniteType.lean
-  mathlib4_pr: 5075
-  ported: true
-  source:
-    commit: 64fc7238fb41b1a4f12ff05e3d5edfa360dd768c
-    repo: leanprover-community/mathlib
+  ported: false
 ring_theory.ring_hom.integral:
   mathlib4_file: Mathlib/RingTheory/RingHom/Integral.lean
   mathlib4_pr: 5004

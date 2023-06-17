@@ -2745,13 +2745,13 @@ ring_theory.polynomial.bernstein: Yes mathlib4#4661 bbeb185db4ccee8ed07dc4844941
 ring_theory.polynomial.chebyshev: Yes mathlib4#2880 d774451114d6045faeb6751c396bea1eb9058946
 ring_theory.polynomial.content: Yes mathlib4#3066 7a030ab8eb5d99f05a891dccc49c5b5b90c947d3
 ring_theory.polynomial.cyclotomic.basic: Yes mathlib4#4805 7fdeecc0d03cd40f7a165e6cf00a4d2286db599f
-ring_theory.polynomial.cyclotomic.eval: Yes mathlib4#5144 5bfbcca0a7ffdd21cf1682e59106d6c942434a32
-ring_theory.polynomial.cyclotomic.expand: Yes mathlib4#5145 5bfbcca0a7ffdd21cf1682e59106d6c942434a32
-ring_theory.polynomial.cyclotomic.roots: Yes mathlib4#5138 7fdeecc0d03cd40f7a165e6cf00a4d2286db599f
+ring_theory.polynomial.cyclotomic.eval: 'No'
+ring_theory.polynomial.cyclotomic.expand: 'No'
+ring_theory.polynomial.cyclotomic.roots: 'No'
 ring_theory.polynomial.dickson: Yes mathlib4#4382 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.polynomial.eisenstein.basic: Yes mathlib4#3382 2032a878972d5672e7c27c957e7a6e297b044973
 ring_theory.polynomial.eisenstein.is_integral: 'No'
-ring_theory.polynomial.gauss_lemma: Yes mathlib4#5069 df76f43357840485b9d04ed5dee5ab115d420e87
+ring_theory.polynomial.gauss_lemma: 'No'
 ring_theory.polynomial.hermite.basic: Yes mathlib4#3967 938d3db9c278f8a52c0f964a405806f0f2b09b74
   Do not port without pinging @lukemantle who is actively developing this new file
 ring_theory.polynomial.hermite.gaussian: Yes mathlib4#5006 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
@@ -2760,7 +2760,7 @@ ring_theory.polynomial.pochhammer: Yes mathlib4#2733 53b216bcc1146df1c4a0a868778
 ring_theory.polynomial.quotient: Yes mathlib4#3932 4f840b8d28320b20c87db17b3a6eef3d325fca87
 ring_theory.polynomial.rational_root: Yes mathlib4#4585 62c0a4ef1441edb463095ea02a06e87f3dfe135c
 ring_theory.polynomial.scale_roots: Yes mathlib4#2841 40ac1b258344e0c2b4568dc37bfad937ec35a727
-ring_theory.polynomial.selmer: Yes mathlib4#5116 3e00d81bdcbf77c8188bbd18f5524ddc3ed8cac6
+ring_theory.polynomial.selmer: 'No'
 ring_theory.polynomial.tower: Yes mathlib4#2840 bb168510ef455e9280a152e7f31673cabd3d7496
 ring_theory.polynomial.vieta: Yes mathlib4#3137 f694c7dead66f5d4c80f446c796a5aad14707f0e
 ring_theory.polynomial_algebra: Yes mathlib4#4106 565eb991e264d0db702722b4bde52ee5173c9950
@@ -2773,7 +2773,7 @@ ring_theory.quotient_nilpotent: Yes mathlib4#3293 da420a8c6dd5bdfb85c4ced85c3438
 ring_theory.quotient_noetherian: Yes mathlib4#3308 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 ring_theory.rees_algebra: Yes mathlib4#3252 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.ring_hom.finite: Yes mathlib4#5013 b5aecf07a179c60b6b37c1ac9da952f3b565c785
-ring_theory.ring_hom.finite_type: Yes mathlib4#5075 64fc7238fb41b1a4f12ff05e3d5edfa360dd768c
+ring_theory.ring_hom.finite_type: 'No'
 ring_theory.ring_hom.integral: Yes mathlib4#5004 a7c017d750512a352b623b1824d75da5998457d0
 ring_theory.ring_hom.surjective: Yes mathlib4#5066 831c494092374cfe9f50591ed0ac81a25efc5b86
 ring_theory.ring_hom_properties: Yes mathlib4#4404 a7c017d750512a352b623b1824d75da5998457d0
