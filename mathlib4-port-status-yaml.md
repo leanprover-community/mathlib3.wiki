@@ -12590,8 +12590,6 @@ field_theory.finite.basic:
     repo: leanprover-community/mathlib
 field_theory.finite.galois_field:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/FieldTheory/Finite/GaloisField.lean
@@ -13755,6 +13753,8 @@ imo.imo1998_q2:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Archive/Imo/Imo1998Q2.lean
   mathlib4_pr: 5157
   ported: false
