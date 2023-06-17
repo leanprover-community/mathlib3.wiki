@@ -5574,14 +5574,9 @@ analysis.von_neumann_algebra.basic:
 arithcc:
   ported: false
 canonically_ordered_comm_semiring_two_mul:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Counterexamples/CanonicallyOrderedCommSemiringTwoMul.lean
   mathlib4_pr: 5162
-  ported: false
+  ported: true
   source:
     commit: 328375597f2c0dd00522d9c2e5a33b6a6128feeb
     repo: leanprover-community/mathlib
@@ -6193,14 +6188,9 @@ category_theory.endomorphism:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
     repo: leanprover-community/mathlib
 category_theory.enriched.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Enriched/Basic.lean
   mathlib4_pr: 5154
-  ported: false
+  ported: true
   source:
     commit: 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
     repo: leanprover-community/mathlib

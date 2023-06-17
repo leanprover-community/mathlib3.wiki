@@ -849,7 +849,7 @@ analysis.subadditive: Yes mathlib4#2772 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.sum_integral_comparisons: Yes mathlib4#4902 9003f28797c0664a49e4179487267c494477d853
 analysis.von_neumann_algebra.basic: Yes mathlib4#4569 46b633fd842bef9469441c0209906f6dddd2b4f5
 arithcc: 'No'
-canonically_ordered_comm_semiring_two_mul: No mathlib4#5162 328375597f2c0dd00522d9c2e5a33b6a6128feeb
+canonically_ordered_comm_semiring_two_mul: Yes mathlib4#5162 328375597f2c0dd00522d9c2e5a33b6a6128feeb
 category_theory.Fintype: Yes mathlib4#3365 c3019c79074b0619edb4b27553a91b2e82242395
 category_theory.abelian.basic: Yes mathlib4#2769 a5ff45a1c92c278b03b52459a620cfd9c49ebc80
 category_theory.abelian.diagram_lemmas.four: Yes mathlib4#3935 d34cbcf6c94953e965448c933cd9cc485115ebbd
@@ -936,7 +936,7 @@ category_theory.elements: Yes mathlib4#2815 8a318021995877a44630c898d0b2bc376fce
 category_theory.elementwise: Yes mathlib4#2872 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.endofunctor.algebra: Yes mathlib4#3541 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.endomorphism: Yes mathlib4#2310 32253a1a1071173b33dc7d6a218cf722c6feb514
-category_theory.enriched.basic: No mathlib4#5154 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
+category_theory.enriched.basic: Yes mathlib4#5154 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
 category_theory.epi_mono: Yes mathlib4#2292 48085f140e684306f9e7da907cd5932056d1aded
 category_theory.eq_to_hom: Yes mathlib4#2207 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.equivalence: Yes mathlib4#1287 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
