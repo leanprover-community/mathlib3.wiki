@@ -12556,8 +12556,6 @@ examples.prop_encodable:
   labels:
   - color: ffee44
     name: awaiting-review
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Archive/Examples/PropEncodable.lean
   mathlib4_pr: 5098
   ported: false
@@ -13775,7 +13773,19 @@ imo.imo1998_q2:
     commit: 308826471968962c6b59c7ff82a22757386603e3
     repo: leanprover-community/mathlib
 imo.imo2001_q2:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Archive/Imo/Imo2001Q2.lean
+  mathlib4_pr: 5182
   ported: false
+  source:
+    commit: 308826471968962c6b59c7ff82a22757386603e3
+    repo: leanprover-community/mathlib
 imo.imo2001_q6:
   mathlib4_file: Archive/Imo/Imo2001Q6.lean
   mathlib4_pr: 5096
