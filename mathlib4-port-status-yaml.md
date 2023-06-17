@@ -21118,6 +21118,8 @@ wiedijk_100_theorems.partition:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Archive/Wiedijk100Theorems/Partition.lean
   mathlib4_pr: 5173
   ported: false
@@ -21130,8 +21132,6 @@ wiedijk_100_theorems.perfect_numbers:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Archive/Wiedijk100Theorems/PerfectNumbers.lean
   mathlib4_pr: 5184
   ported: false
