@@ -13821,7 +13821,17 @@ imo.imo2006_q3:
     commit: 308826471968962c6b59c7ff82a22757386603e3
     repo: leanprover-community/mathlib
 imo.imo2006_q5:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Archive/Imo/Imo2006Q5.lean
+  mathlib4_pr: 5178
   ported: false
+  source:
+    commit: 308826471968962c6b59c7ff82a22757386603e3
+    repo: leanprover-community/mathlib
 imo.imo2008_q2:
   ported: false
 imo.imo2008_q3:
@@ -21068,8 +21078,6 @@ wiedijk_100_theorems.herons_formula:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Archive/Wiedijk100Theorems/HeronsFormula.lean
   mathlib4_pr: 5177
   ported: false
