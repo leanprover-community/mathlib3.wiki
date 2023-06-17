@@ -13761,10 +13761,12 @@ imo.imo1994_q1:
     repo: leanprover-community/mathlib
 imo.imo1998_q2:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Archive/Imo/Imo1998Q2.lean
   mathlib4_pr: 5157
   ported: false
