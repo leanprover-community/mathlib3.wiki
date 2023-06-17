@@ -797,14 +797,9 @@ algebra.continued_fractions.computation.correctness_terminating:
     commit: d6814c584384ddf2825ff038e868451a7c956f31
     repo: leanprover-community/mathlib
 algebra.continued_fractions.computation.terminates_iff_rat:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/ContinuedFractions/Computation/TerminatesIffRat.lean
   mathlib4_pr: 5106
-  ported: false
+  ported: true
   source:
     commit: a7e36e48519ab281320c4d192da6a7b348ce40ad
     repo: leanprover-community/mathlib
@@ -7351,14 +7346,9 @@ category_theory.monoidal.internal.functor_category:
     commit: f153a85a8dc0a96ce9133fed69e34df72f7f191f
     repo: leanprover-community/mathlib
 category_theory.monoidal.internal.limits:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Internal/Limits.lean
   mathlib4_pr: 5150
-  ported: false
+  ported: true
   source:
     commit: 12921e9eaa574d0087ae4856860e6dda8690a438
     repo: leanprover-community/mathlib
@@ -13834,14 +13824,9 @@ imo.imo2005_q4:
     commit: 308826471968962c6b59c7ff82a22757386603e3
     repo: leanprover-community/mathlib
 imo.imo2006_q3:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Archive/Imo/Imo2006Q3.lean
   mathlib4_pr: 5123
-  ported: false
+  ported: true
   source:
     commit: 308826471968962c6b59c7ff82a22757386603e3
     repo: leanprover-community/mathlib

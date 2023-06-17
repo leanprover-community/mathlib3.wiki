@@ -153,7 +153,7 @@ algebra.continued_fractions.computation.approximations: Yes mathlib4#3917 a7e36e
 algebra.continued_fractions.computation.basic: Yes mathlib4#3788 a7e36e48519ab281320c4d192da6a7b348ce40ad
 algebra.continued_fractions.computation.correctness_terminating: Yes mathlib4#3846
   d6814c584384ddf2825ff038e868451a7c956f31
-algebra.continued_fractions.computation.terminates_iff_rat: No mathlib4#5106 a7e36e48519ab281320c4d192da6a7b348ce40ad
+algebra.continued_fractions.computation.terminates_iff_rat: Yes mathlib4#5106 a7e36e48519ab281320c4d192da6a7b348ce40ad
 algebra.continued_fractions.computation.translations: Yes mathlib4#3794 a7e36e48519ab281320c4d192da6a7b348ce40ad
 algebra.continued_fractions.continuants_recurrence: Yes mathlib4#3791 5f11361a98ae4acd77f5c1837686f6f0102cdc25
 algebra.continued_fractions.convergents_equiv: Yes mathlib4#3795 a7e36e48519ab281320c4d192da6a7b348ce40ad
@@ -1102,7 +1102,7 @@ category_theory.monoidal.functor_category: Yes mathlib4#4646 73dd4b5411ec8fafb18
 category_theory.monoidal.functorial: Yes mathlib4#2504 73dd4b5411ec8fafb18a9d77c9c826907730af80
 category_theory.monoidal.internal.Module: 'No'
 category_theory.monoidal.internal.functor_category: Yes mathlib4#5093 f153a85a8dc0a96ce9133fed69e34df72f7f191f
-category_theory.monoidal.internal.limits: No mathlib4#5150 12921e9eaa574d0087ae4856860e6dda8690a438
+category_theory.monoidal.internal.limits: Yes mathlib4#5150 12921e9eaa574d0087ae4856860e6dda8690a438
 category_theory.monoidal.internal.types: 'No'
 category_theory.monoidal.limits: Yes mathlib4#4956 744d59af0b28d0c42f631038627df9b85ae1d1ce
 category_theory.monoidal.linear: Yes mathlib4#3112 986c4d5761f938b2e1c43c01f001b6d9d88c2055
@@ -2058,7 +2058,7 @@ imo.imo2001_q2: 'No'
 imo.imo2001_q6: Yes mathlib4#5096 5f25c089cb34db4db112556f23c50d12da81b297
 imo.imo2005_q3: Yes mathlib4#5118 308826471968962c6b59c7ff82a22757386603e3
 imo.imo2005_q4: No mathlib4#5094 308826471968962c6b59c7ff82a22757386603e3
-imo.imo2006_q3: No mathlib4#5123 308826471968962c6b59c7ff82a22757386603e3
+imo.imo2006_q3: Yes mathlib4#5123 308826471968962c6b59c7ff82a22757386603e3
 imo.imo2006_q5: 'No'
 imo.imo2008_q2: 'No'
 imo.imo2008_q3: 'No'
