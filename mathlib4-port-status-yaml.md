@@ -15334,8 +15334,6 @@ measure_theory.function.conditional_expectation.indicator:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/ConditionalExpectation/Indicator.lean
   mathlib4_pr: 5188
   ported: false
@@ -17614,8 +17612,6 @@ probability.notation:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Probability/Notation.lean
   mathlib4_pr: 5187
   ported: false
@@ -18153,7 +18149,17 @@ ring_theory.integrally_closed:
     commit: d35b4ff446f1421bd551fafa4b8efd98ac3ac408
     repo: leanprover-community/mathlib
 ring_theory.is_adjoin_root:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/IsAdjoinRoot.lean
+  mathlib4_pr: 5190
   ported: false
+  source:
+    commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+    repo: leanprover-community/mathlib
 ring_theory.is_tensor_product:
   mathlib4_file: Mathlib/RingTheory/IsTensorProduct.lean
   mathlib4_pr: 4227
@@ -21054,7 +21060,17 @@ wiedijk_100_theorems.birthday_problem:
 wiedijk_100_theorems.cubing_a_cube:
   ported: false
 wiedijk_100_theorems.friendship_graphs:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Archive/Wiedijk100Theorems/FriendshipGraphs.lean
+  mathlib4_pr: 5189
   ported: false
+  source:
+    commit: 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
+    repo: leanprover-community/mathlib
 wiedijk_100_theorems.herons_formula:
   mathlib4_file: Archive/Wiedijk100Theorems/HeronsFormula.lean
   mathlib4_pr: 5177
