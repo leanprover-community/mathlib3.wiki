@@ -16294,7 +16294,17 @@ number_theory.l_series:
 number_theory.legendre_symbol.add_character:
   ported: false
 number_theory.legendre_symbol.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/Basic.lean
+  mathlib4_pr: 5197
   ported: false
+  source:
+    commit: 5b2fe80501ff327b9109fb09b7cc8c325cd0d7d9
+    repo: leanprover-community/mathlib
 number_theory.legendre_symbol.gauss_eisenstein_lemmas:
   ported: false
 number_theory.legendre_symbol.gauss_sum:
