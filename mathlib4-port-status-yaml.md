@@ -13719,14 +13719,9 @@ imo.imo1964_q1:
     commit: 2d6f88c296da8df484d7f5b9ee1d10910ab473a2
     repo: leanprover-community/mathlib
 imo.imo1969_q1:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Archive/Imo/Imo1969Q1.lean
   mathlib4_pr: 5153
-  ported: false
+  ported: true
   source:
     commit: 2d6f88c296da8df484d7f5b9ee1d10910ab473a2
     repo: leanprover-community/mathlib
@@ -21026,7 +21021,17 @@ topology.vector_bundle.hom:
 wiedijk_100_theorems.abel_ruffini:
   ported: false
 wiedijk_100_theorems.area_of_a_circle:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Archive/Wiedijk100Theorems/AreaOfACircle.lean
+  mathlib4_pr: 5114
   ported: false
+  source:
+    commit: 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
+    repo: leanprover-community/mathlib
 wiedijk_100_theorems.ascending_descending_sequences:
   ported: false
 wiedijk_100_theorems.ballot_problem:
@@ -21053,8 +21058,8 @@ wiedijk_100_theorems.sum_of_prime_reciprocals_diverges:
   ported: false
 zero_divisors_in_add_monoid_algebras:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Counterexamples/ZeroDivisorsInAddMonoidAlgebras.lean

@@ -2045,7 +2045,7 @@ imo.imo1960_q1: No mathlib4#5165 2d6f88c296da8df484d7f5b9ee1d10910ab473a2
 imo.imo1962_q1: 'No'
 imo.imo1962_q4: Yes mathlib4#5130 5f25c089cb34db4db112556f23c50d12da81b297
 imo.imo1964_q1: No mathlib4#5152 2d6f88c296da8df484d7f5b9ee1d10910ab473a2
-imo.imo1969_q1: No mathlib4#5153 2d6f88c296da8df484d7f5b9ee1d10910ab473a2
+imo.imo1969_q1: Yes mathlib4#5153 2d6f88c296da8df484d7f5b9ee1d10910ab473a2
 imo.imo1972_q5: Yes mathlib4#5090 5f25c089cb34db4db112556f23c50d12da81b297
 imo.imo1975_q1: 'No'
 imo.imo1977_q6: Yes mathlib4#5131 308826471968962c6b59c7ff82a22757386603e3
@@ -3177,7 +3177,7 @@ topology.vector_bundle.basic: 'Yes mathlib4#4187 f7ebde7ee0d1505dfccac8644ae1237
 topology.vector_bundle.constructions: Yes mathlib4#4207 be2c24f56783935652cefffb4bfca7e4b25d167e
 topology.vector_bundle.hom: No mathlib4#4514 f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
 wiedijk_100_theorems.abel_ruffini: 'No'
-wiedijk_100_theorems.area_of_a_circle: 'No'
+wiedijk_100_theorems.area_of_a_circle: No mathlib4#5114 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
 wiedijk_100_theorems.ascending_descending_sequences: 'No'
 wiedijk_100_theorems.ballot_problem: 'No'
 wiedijk_100_theorems.birthday_problem: 'No'
