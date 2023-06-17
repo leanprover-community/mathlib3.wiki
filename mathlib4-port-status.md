@@ -2626,7 +2626,7 @@ oxford_invariants.2021summer.week3_p1: 'No'
 phillips: 'No'
 probability.borel_cantelli: 'No'
 probability.cond_count: Yes mathlib4#3889 117e93f82b5f959f8193857370109935291f0cc4
-probability.conditional_expectation: 'No'
+probability.conditional_expectation: Yes mathlib4#5192 2f8347015b12b0864dfaf366ec4909eb70c78740
 probability.conditional_probability: Yes mathlib4#3885 70fd9563a21e7b963887c9360bd29b2393e6225a
 probability.density: Yes mathlib4#4962 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 probability.ident_distrib: 'No'

@@ -17483,7 +17483,12 @@ probability.cond_count:
     commit: 117e93f82b5f959f8193857370109935291f0cc4
     repo: leanprover-community/mathlib
 probability.conditional_expectation:
-  ported: false
+  mathlib4_file: Mathlib/Probability/ConditionalExpectation.lean
+  mathlib4_pr: 5192
+  ported: true
+  source:
+    commit: 2f8347015b12b0864dfaf366ec4909eb70c78740
+    repo: leanprover-community/mathlib
 probability.conditional_probability:
   mathlib4_file: Mathlib/Probability/ConditionalProbability.lean
   mathlib4_pr: 3885
