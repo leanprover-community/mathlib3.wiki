@@ -12698,8 +12698,6 @@ field_theory.krull_topology:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/FieldTheory/KrullTopology.lean
   mathlib4_pr: 5170
   ported: false
@@ -21033,14 +21031,9 @@ topology.vector_bundle.hom:
 wiedijk_100_theorems.abel_ruffini:
   ported: false
 wiedijk_100_theorems.area_of_a_circle:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Archive/Wiedijk100Theorems/AreaOfACircle.lean
   mathlib4_pr: 5114
-  ported: false
+  ported: true
   source:
     commit: 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
     repo: leanprover-community/mathlib

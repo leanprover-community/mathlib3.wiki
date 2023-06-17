@@ -3177,7 +3177,7 @@ topology.vector_bundle.basic: 'Yes mathlib4#4187 f7ebde7ee0d1505dfccac8644ae1237
 topology.vector_bundle.constructions: Yes mathlib4#4207 be2c24f56783935652cefffb4bfca7e4b25d167e
 topology.vector_bundle.hom: No mathlib4#4514 f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
 wiedijk_100_theorems.abel_ruffini: 'No'
-wiedijk_100_theorems.area_of_a_circle: No mathlib4#5114 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
+wiedijk_100_theorems.area_of_a_circle: Yes mathlib4#5114 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
 wiedijk_100_theorems.ascending_descending_sequences: 'No'
 wiedijk_100_theorems.ballot_problem: 'No'
 wiedijk_100_theorems.birthday_problem: 'No'
