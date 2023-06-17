@@ -5576,6 +5576,20 @@ analysis.von_neumann_algebra.basic:
   source:
     commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
     repo: leanprover-community/mathlib
+arithcc:
+  ported: false
+canonically_ordered_comm_semiring_two_mul:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
+  mathlib4_file: Counterexamples/CanonicallyOrderedCommSemiringTwoMul.lean
+  mathlib4_pr: 5162
+  ported: false
+  source:
+    commit: 328375597f2c0dd00522d9c2e5a33b6a6128feeb
+    repo: leanprover-community/mathlib
 category_theory.Fintype:
   mathlib4_file: Mathlib/CategoryTheory/FintypeCat.lean
   mathlib4_pr: 3365
@@ -8078,6 +8092,13 @@ category_theory.yoneda:
   source:
     commit: 369525b73f229ccd76a6ec0e0e0bf2be57599768
     repo: leanprover-community/mathlib
+char_p_zero_ne_char_zero:
+  mathlib4_file: Counterexamples/CharPZeroNeCharZero.lean
+  mathlib4_pr: 5120
+  ported: true
+  source:
+    commit: 328375597f2c0dd00522d9c2e5a33b6a6128feeb
+    repo: leanprover-community/mathlib
 combinatorics.additive.behrend:
   mathlib4_file: Mathlib/Combinatorics/Additive/Behrend.lean
   mathlib4_pr: 4730
@@ -8790,6 +8811,13 @@ control.ulift:
     repo: leanprover-community/mathlib
 control.uliftable:
   ported: false
+cyclotomic_105:
+  mathlib4_file: Counterexamples/Cyclotomic105.lean
+  mathlib4_pr: 5117
+  ported: true
+  source:
+    commit: 328375597f2c0dd00522d9c2e5a33b6a6128feeb
+    repo: leanprover-community/mathlib
 data.W.basic:
   mathlib4_file: Mathlib/Data/W/Basic.lean
   mathlib4_pr: 1743
@@ -12477,6 +12505,13 @@ deprecated.subring:
   source:
     commit: 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
     repo: leanprover-community/mathlib
+direct_sum_is_internal:
+  mathlib4_file: Counterexamples/DirectSumIsInternal.lean
+  mathlib4_pr: 4812
+  ported: true
+  source:
+    commit: 328375597f2c0dd00522d9c2e5a33b6a6128feeb
+    repo: leanprover-community/mathlib
 dynamics.circle.rotation_number.translation_number:
   mathlib4_file: Mathlib/Dynamics/Circle/RotationNumber/TranslationNumber.lean
   mathlib4_pr: 3433
@@ -12548,6 +12583,20 @@ dynamics.periodic_pts:
   ported: true
   source:
     commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+    repo: leanprover-community/mathlib
+examples.mersenne_primes:
+  ported: false
+examples.prop_encodable:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: f99094
+    name: merge-conflict
+  mathlib4_file: Archive/Examples/PropEncodable.lean
+  mathlib4_pr: 5098
+  ported: false
+  source:
+    commit: 328375597f2c0dd00522d9c2e5a33b6a6128feeb
     repo: leanprover-community/mathlib
 field_theory.abel_ruffini:
   ported: false
@@ -13022,6 +13071,13 @@ geometry.manifold.vector_bundle.tangent:
   ported: false
 geometry.manifold.whitney_embedding:
   ported: false
+girard:
+  mathlib4_file: Counterexamples/Girard.lean
+  mathlib4_pr: 5099
+  ported: true
+  source:
+    commit: 328375597f2c0dd00522d9c2e5a33b6a6128feeb
+    repo: leanprover-community/mathlib
 group_theory.abelianization:
   mathlib4_file: Mathlib/GroupTheory/Abelianization.lean
   mathlib4_pr: 2215
@@ -13633,6 +13689,208 @@ group_theory.transfer:
   source:
     commit: 56489b558d42c30f6aac5947cafc9a594f60813b
     repo: leanprover-community/mathlib
+homogeneous_prime_not_prime:
+  ported: false
+imo.imo1959_q1:
+  labels:
+  - color: bfd4f2
+    name: delegated
+  - color: 006B75
+    name: mathlib-port
+  - color: f99094
+    name: merge-conflict
+  mathlib4_file: Archive/Imo/Imo1959Q1.lean
+  mathlib4_pr: 5089
+  ported: false
+  source:
+    commit: 5f25c089cb34db4db112556f23c50d12da81b297
+    repo: leanprover-community/mathlib
+imo.imo1960_q1:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Archive/Imo/Imo1960Q1.lean
+  mathlib4_pr: 5165
+  ported: false
+  source:
+    commit: 2d6f88c296da8df484d7f5b9ee1d10910ab473a2
+    repo: leanprover-community/mathlib
+imo.imo1962_q1:
+  ported: false
+imo.imo1962_q4:
+  mathlib4_file: Archive/Imo/Imo1962Q4.lean
+  mathlib4_pr: 5130
+  ported: true
+  source:
+    commit: 5f25c089cb34db4db112556f23c50d12da81b297
+    repo: leanprover-community/mathlib
+imo.imo1964_q1:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
+  mathlib4_file: Archive/Imo/Imo1964Q1.lean
+  mathlib4_pr: 5152
+  ported: false
+  source:
+    commit: 2d6f88c296da8df484d7f5b9ee1d10910ab473a2
+    repo: leanprover-community/mathlib
+imo.imo1969_q1:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
+  mathlib4_file: Archive/Imo/Imo1969Q1.lean
+  mathlib4_pr: 5153
+  ported: false
+  source:
+    commit: 2d6f88c296da8df484d7f5b9ee1d10910ab473a2
+    repo: leanprover-community/mathlib
+imo.imo1972_q5:
+  mathlib4_file: Archive/Imo/Imo1972Q5.lean
+  mathlib4_pr: 5090
+  ported: true
+  source:
+    commit: 5f25c089cb34db4db112556f23c50d12da81b297
+    repo: leanprover-community/mathlib
+imo.imo1975_q1:
+  ported: false
+imo.imo1977_q6:
+  mathlib4_file: Archive/Imo/Imo1977Q6.lean
+  mathlib4_pr: 5131
+  ported: true
+  source:
+    commit: 308826471968962c6b59c7ff82a22757386603e3
+    repo: leanprover-community/mathlib
+imo.imo1981_q3:
+  ported: false
+imo.imo1987_q1:
+  labels:
+  - color: bfd4f2
+    name: delegated
+  - color: 006B75
+    name: mathlib-port
+  - color: f99094
+    name: merge-conflict
+  mathlib4_file: Archive/Imo/Imo1987Q1.lean
+  mathlib4_pr: 5091
+  ported: false
+  source:
+    commit: 5f25c089cb34db4db112556f23c50d12da81b297
+    repo: leanprover-community/mathlib
+imo.imo1988_q6:
+  ported: false
+imo.imo1994_q1:
+  mathlib4_file: Archive/Imo/Imo1994Q1.lean
+  mathlib4_pr: 5125
+  ported: true
+  source:
+    commit: 308826471968962c6b59c7ff82a22757386603e3
+    repo: leanprover-community/mathlib
+imo.imo1998_q2:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Archive/Imo/Imo1998Q2.lean
+  mathlib4_pr: 5157
+  ported: false
+  source:
+    commit: 308826471968962c6b59c7ff82a22757386603e3
+    repo: leanprover-community/mathlib
+imo.imo2001_q2:
+  ported: false
+imo.imo2001_q6:
+  mathlib4_file: Archive/Imo/Imo2001Q6.lean
+  mathlib4_pr: 5096
+  ported: true
+  source:
+    commit: 5f25c089cb34db4db112556f23c50d12da81b297
+    repo: leanprover-community/mathlib
+imo.imo2005_q3:
+  mathlib4_file: Archive/Imo/Imo2005Q3.lean
+  mathlib4_pr: 5118
+  ported: true
+  source:
+    commit: 308826471968962c6b59c7ff82a22757386603e3
+    repo: leanprover-community/mathlib
+imo.imo2005_q4:
+  labels:
+  - color: f9d0c4
+    name: awaiting-author
+  - color: 006B75
+    name: mathlib-port
+  - color: f99094
+    name: merge-conflict
+  mathlib4_file: Archive/Imo/Imo2005Q4.lean
+  mathlib4_pr: 5094
+  ported: false
+  source:
+    commit: 308826471968962c6b59c7ff82a22757386603e3
+    repo: leanprover-community/mathlib
+imo.imo2006_q3:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
+  mathlib4_file: Archive/Imo/Imo2006Q3.lean
+  mathlib4_pr: 5123
+  ported: false
+  source:
+    commit: 308826471968962c6b59c7ff82a22757386603e3
+    repo: leanprover-community/mathlib
+imo.imo2006_q5:
+  ported: false
+imo.imo2008_q2:
+  ported: false
+imo.imo2008_q3:
+  ported: false
+imo.imo2008_q4:
+  ported: false
+imo.imo2011_q3:
+  mathlib4_file: Archive/Imo/Imo2011Q3.lean
+  mathlib4_pr: 5097
+  ported: true
+  source:
+    commit: 5f25c089cb34db4db112556f23c50d12da81b297
+    repo: leanprover-community/mathlib
+imo.imo2011_q5:
+  mathlib4_file: Archive/Imo/Imo2011Q5.lean
+  mathlib4_pr: 5095
+  ported: true
+  source:
+    commit: 5f25c089cb34db4db112556f23c50d12da81b297
+    repo: leanprover-community/mathlib
+imo.imo2013_q1:
+  ported: false
+imo.imo2013_q5:
+  ported: false
+imo.imo2019_q1:
+  ported: false
+imo.imo2019_q2:
+  ported: false
+imo.imo2019_q4:
+  mathlib4_file: Archive/Imo/Imo2019Q4.lean
+  mathlib4_pr: 5149
+  ported: true
+  source:
+    commit: 308826471968962c6b59c7ff82a22757386603e3
+    repo: leanprover-community/mathlib
+imo.imo2020_q2:
+  mathlib4_file: Archive/Imo/Imo2020Q2.lean
+  mathlib4_pr: 5135
+  ported: true
+  source:
+    commit: 5f25c089cb34db4db112556f23c50d12da81b297
+    repo: leanprover-community/mathlib
+imo.imo2021_q1:
+  ported: false
 information_theory.hamming:
   mathlib4_file: Mathlib/InformationTheory/Hamming.lean
   mathlib4_pr: 2891
@@ -13640,6 +13898,10 @@ information_theory.hamming:
   source:
     commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
     repo: leanprover-community/mathlib
+lean_core..basic:
+  ported: false
+lean_core..decision_nec:
+  ported: false
 lean_core.data.buffer.parser:
   ported: false
 lean_core.data.dlist:
@@ -14630,6 +14892,13 @@ linear_algebra.vandermonde:
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
+linear_order_with_pos_mul_pos_eq_zero:
+  mathlib4_file: Counterexamples/LinearOrderWithPosMulPosEqZero.lean
+  mathlib4_pr: 5124
+  ported: true
+  source:
+    commit: 328375597f2c0dd00522d9c2e5a33b6a6128feeb
+    repo: leanprover-community/mathlib
 logic.basic:
   mathlib4_file: Mathlib/Logic/Basic.lean
   mathlib4_pr: null
@@ -14859,6 +15128,13 @@ logic.unique:
   source:
     commit: c4658a649d216f57e99621708b09dcb3dcccbd23
     repo: leanprover-community/mathlib
+map_floor:
+  mathlib4_file: Counterexamples/MapFloor.lean
+  mathlib4_pr: 5147
+  ported: true
+  source:
+    commit: 328375597f2c0dd00522d9c2e5a33b6a6128feeb
+    repo: leanprover-community/mathlib
 measure_theory.card_measurable_space:
   mathlib4_file: Mathlib/MeasureTheory/CardMeasurableSpace.lean
   mathlib4_pr: 2516
@@ -15070,14 +15346,9 @@ measure_theory.function.conditional_expectation.basic:
 measure_theory.function.conditional_expectation.condexp_L1:
   ported: false
 measure_theory.function.conditional_expectation.condexp_L2:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Function/ConditionalExpectation/CondexpL2.lean
   mathlib4_pr: 5048
-  ported: false
+  ported: true
   source:
     commit: d8bbb04e2d2a44596798a9207ceefc0fb236e41e
     repo: leanprover-community/mathlib
@@ -15733,6 +16004,12 @@ measure_theory.tactic:
   source:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
+miu_language.basic:
+  ported: false
+miu_language.decision_nec:
+  ported: false
+miu_language.decision_suf:
+  ported: false
 model_theory.basic:
   mathlib4_file: Mathlib/ModelTheory/Basic.lean
   mathlib4_pr: 2296
@@ -17219,6 +17496,10 @@ order.zorn_atoms:
   source:
     commit: 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
     repo: leanprover-community/mathlib
+oxford_invariants.2021summer.week3_p1:
+  ported: false
+phillips:
+  ported: false
 probability.borel_cantelli:
   ported: false
 probability.cond_count:
@@ -17389,6 +17670,15 @@ probability.strong_law:
   ported: false
 probability.variance:
   ported: false
+pseudoelement:
+  ported: false
+quadratic_form:
+  mathlib4_file: Counterexamples/QuadraticForm.lean
+  mathlib4_pr: 5121
+  ported: true
+  source:
+    commit: 328375597f2c0dd00522d9c2e5a33b6a6128feeb
+    repo: leanprover-community/mathlib
 representation_theory.Action:
   mathlib4_file: Mathlib/RepresentationTheory/Action.lean
   mathlib4_pr: 4700
@@ -18187,11 +18477,26 @@ ring_theory.polynomial.cyclotomic.basic:
     commit: 7fdeecc0d03cd40f7a165e6cf00a4d2286db599f
     repo: leanprover-community/mathlib
 ring_theory.polynomial.cyclotomic.eval:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Polynomial/Cyclotomic/Eval.lean
+  mathlib4_pr: 5144
+  ported: true
+  source:
+    commit: 5bfbcca0a7ffdd21cf1682e59106d6c942434a32
+    repo: leanprover-community/mathlib
 ring_theory.polynomial.cyclotomic.expand:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Polynomial/Cyclotomic/Expand.lean
+  mathlib4_pr: 5145
+  ported: true
+  source:
+    commit: 5bfbcca0a7ffdd21cf1682e59106d6c942434a32
+    repo: leanprover-community/mathlib
 ring_theory.polynomial.cyclotomic.roots:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Polynomial/Cyclotomic/Roots.lean
+  mathlib4_pr: 5138
+  ported: true
+  source:
+    commit: 7fdeecc0d03cd40f7a165e6cf00a4d2286db599f
+    repo: leanprover-community/mathlib
 ring_theory.polynomial.dickson:
   mathlib4_file: Mathlib/RingTheory/Polynomial/Dickson.lean
   mathlib4_pr: 4382
@@ -18209,7 +18514,19 @@ ring_theory.polynomial.eisenstein.basic:
 ring_theory.polynomial.eisenstein.is_integral:
   ported: false
 ring_theory.polynomial.gauss_lemma:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Polynomial/GaussLemma.lean
+  mathlib4_pr: 5069
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5112
+  ported: true
+  source:
+    commit: df76f43357840485b9d04ed5dee5ab115d420e87
+    repo: leanprover-community/mathlib
 ring_theory.polynomial.hermite.basic:
   comment:
     message: Do not port without pinging @lukemantle who is actively developing this
@@ -18263,7 +18580,12 @@ ring_theory.polynomial.scale_roots:
     commit: 40ac1b258344e0c2b4568dc37bfad937ec35a727
     repo: leanprover-community/mathlib
 ring_theory.polynomial.selmer:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Polynomial/Selmer.lean
+  mathlib4_pr: 5116
+  ported: true
+  source:
+    commit: 3e00d81bdcbf77c8188bbd18f5524ddc3ed8cac6
+    repo: leanprover-community/mathlib
 ring_theory.polynomial.tower:
   mathlib4_file: Mathlib/RingTheory/Polynomial/Tower.lean
   mathlib4_pr: 2840
@@ -18349,7 +18671,12 @@ ring_theory.ring_hom.finite:
     commit: b5aecf07a179c60b6b37c1ac9da952f3b565c785
     repo: leanprover-community/mathlib
 ring_theory.ring_hom.finite_type:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/RingHom/FiniteType.lean
+  mathlib4_pr: 5075
+  ported: true
+  source:
+    commit: 64fc7238fb41b1a4f12ff05e3d5edfa360dd768c
+    repo: leanprover-community/mathlib
 ring_theory.ring_hom.integral:
   mathlib4_file: Mathlib/RingTheory/RingHom/Integral.lean
   mathlib4_pr: 5004
@@ -18604,6 +18931,15 @@ ring_theory.zmod:
   source:
     commit: 00d163e35035c3577c1c79fa53b68de17781ffc1
     repo: leanprover-community/mathlib
+seminorm_lattice_not_distrib:
+  mathlib4_file: Counterexamples/SeminormLatticeNotDistrib.lean
+  mathlib4_pr: 5122
+  ported: true
+  source:
+    commit: 328375597f2c0dd00522d9c2e5a33b6a6128feeb
+    repo: leanprover-community/mathlib
+sensitivity:
+  ported: false
 set_theory.cardinal.basic:
   mathlib4_file: Mathlib/SetTheory/Cardinal/Basic.lean
   mathlib4_pr: 2084
@@ -18784,6 +19120,16 @@ set_theory.zfc.ordinal:
   ported: true
   source:
     commit: 98bbc3526516bca903bff09ea10c4206bf079e6b
+    repo: leanprover-community/mathlib
+sorgenfrey_line:
+  labels:
+  - color: f99094
+    name: merge-conflict
+  mathlib4_file: Counterexamples/SorgenfreyLine.lean
+  mathlib4_pr: 4978
+  ported: false
+  source:
+    commit: 328375597f2c0dd00522d9c2e5a33b6a6128feeb
     repo: leanprover-community/mathlib
 testing.slim_check.functions:
   ported: false
@@ -20701,5 +21047,45 @@ topology.vector_bundle.hom:
   ported: false
   source:
     commit: f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
+    repo: leanprover-community/mathlib
+wiedijk_100_theorems.abel_ruffini:
+  ported: false
+wiedijk_100_theorems.area_of_a_circle:
+  ported: false
+wiedijk_100_theorems.ascending_descending_sequences:
+  ported: false
+wiedijk_100_theorems.ballot_problem:
+  ported: false
+wiedijk_100_theorems.birthday_problem:
+  ported: false
+wiedijk_100_theorems.cubing_a_cube:
+  ported: false
+wiedijk_100_theorems.friendship_graphs:
+  ported: false
+wiedijk_100_theorems.herons_formula:
+  ported: false
+wiedijk_100_theorems.inverse_triangle_sum:
+  ported: false
+wiedijk_100_theorems.konigsberg:
+  ported: false
+wiedijk_100_theorems.partition:
+  ported: false
+wiedijk_100_theorems.perfect_numbers:
+  ported: false
+wiedijk_100_theorems.solution_of_cubic:
+  ported: false
+wiedijk_100_theorems.sum_of_prime_reciprocals_diverges:
+  ported: false
+zero_divisors_in_add_monoid_algebras:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Counterexamples/ZeroDivisorsInAddMonoidAlgebras.lean
+  mathlib4_pr: 5163
+  ported: false
+  source:
+    commit: 328375597f2c0dd00522d9c2e5a33b6a6128feeb
     repo: leanprover-community/mathlib
 ```
