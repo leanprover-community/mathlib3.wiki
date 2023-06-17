@@ -4661,8 +4661,8 @@ analysis.mean_inequalities_pow:
   mathlib4_pr: 4331
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5084
@@ -11737,8 +11737,8 @@ data.real.ennreal:
   mathlib4_pr: 2388
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5084
@@ -13713,8 +13713,6 @@ imo.imo1962_q4:
     repo: leanprover-community/mathlib
 imo.imo1964_q1:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   - color: 06e039
@@ -15401,8 +15399,8 @@ measure_theory.function.l1_space:
   mathlib4_pr: 4383
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5084
@@ -16299,7 +16297,17 @@ number_theory.legendre_symbol.mul_character:
 number_theory.legendre_symbol.norm_num:
   ported: false
 number_theory.legendre_symbol.quadratic_char.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/QuadraticChar/Basic.lean
+  mathlib4_pr: 5175
   ported: false
+  source:
+    commit: 5b2fe80501ff327b9109fb09b7cc8c325cd0d7d9
+    repo: leanprover-community/mathlib
 number_theory.legendre_symbol.quadratic_char.gauss_sum:
   ported: false
 number_theory.legendre_symbol.quadratic_reciprocity:
@@ -21055,7 +21063,19 @@ wiedijk_100_theorems.cubing_a_cube:
 wiedijk_100_theorems.friendship_graphs:
   ported: false
 wiedijk_100_theorems.herons_formula:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Archive/Wiedijk100Theorems/HeronsFormula.lean
+  mathlib4_pr: 5177
   ported: false
+  source:
+    commit: 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
+    repo: leanprover-community/mathlib
 wiedijk_100_theorems.inverse_triangle_sum:
   labels:
   - color: ffee44

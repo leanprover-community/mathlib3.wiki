@@ -2446,7 +2446,7 @@ number_theory.legendre_symbol.gauss_sum: 'No'
 number_theory.legendre_symbol.jacobi_symbol: 'No'
 number_theory.legendre_symbol.mul_character: Yes mathlib4#2994 f0c8bf9245297a541f468be517f1bde6195105e9
 number_theory.legendre_symbol.norm_num: 'No'
-number_theory.legendre_symbol.quadratic_char.basic: 'No'
+number_theory.legendre_symbol.quadratic_char.basic: No mathlib4#5175 5b2fe80501ff327b9109fb09b7cc8c325cd0d7d9
 number_theory.legendre_symbol.quadratic_char.gauss_sum: 'No'
 number_theory.legendre_symbol.quadratic_reciprocity: 'No'
 number_theory.legendre_symbol.zmod_char: Yes mathlib4#4205 70fd9563a21e7b963887c9360bd29b2393e6225a
@@ -3183,7 +3183,7 @@ wiedijk_100_theorems.ballot_problem: 'No'
 wiedijk_100_theorems.birthday_problem: 'No'
 wiedijk_100_theorems.cubing_a_cube: 'No'
 wiedijk_100_theorems.friendship_graphs: 'No'
-wiedijk_100_theorems.herons_formula: 'No'
+wiedijk_100_theorems.herons_formula: No mathlib4#5177 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
 wiedijk_100_theorems.inverse_triangle_sum: No mathlib4#5172 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
 wiedijk_100_theorems.konigsberg: 'No'
 wiedijk_100_theorems.partition: No mathlib4#5173 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
