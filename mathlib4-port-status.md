@@ -1883,7 +1883,7 @@ field_theory.is_alg_closed.algebraic_closure: No mathlib4#5074 df76f43357840485b
 field_theory.is_alg_closed.basic: Yes mathlib4#4888 00f91228655eecdcd3ac97a7fd8dbcb139fe990a
 field_theory.is_alg_closed.classification: Yes mathlib4#4940 70fd9563a21e7b963887c9360bd29b2393e6225a
 field_theory.is_alg_closed.spectrum: Yes mathlib4#4935 58a272265b5e05f258161260dd2c5d247213cbd3
-field_theory.krull_topology: 'No'
+field_theory.krull_topology: No mathlib4#5170 039a089d2a4b93c761b234f3e5f5aeb752bac60f
 field_theory.laurent: Yes mathlib4#4512 70fd9563a21e7b963887c9360bd29b2393e6225a
 field_theory.minpoly.basic: Yes mathlib4#4216 df0098f0db291900600f32070f6abb3e178be2ba
 field_theory.minpoly.field: Yes mathlib4#4232 cbdf7b565832144d024caa5a550117c6df0204a5
