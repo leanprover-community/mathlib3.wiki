@@ -12694,10 +12694,10 @@ field_theory.is_alg_closed.spectrum:
     repo: leanprover-community/mathlib
 field_theory.krull_topology:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/FieldTheory/KrullTopology.lean
   mathlib4_pr: 5170
   ported: false
@@ -13738,7 +13738,19 @@ imo.imo1972_q5:
     commit: 5f25c089cb34db4db112556f23c50d12da81b297
     repo: leanprover-community/mathlib
 imo.imo1975_q1:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Archive/Imo/Imo1975Q1.lean
+  mathlib4_pr: 5179
   ported: false
+  source:
+    commit: 308826471968962c6b59c7ff82a22757386603e3
+    repo: leanprover-community/mathlib
 imo.imo1977_q6:
   mathlib4_file: Archive/Imo/Imo1977Q6.lean
   mathlib4_pr: 5131
@@ -13822,10 +13834,12 @@ imo.imo2006_q3:
     repo: leanprover-community/mathlib
 imo.imo2006_q5:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Archive/Imo/Imo2006Q5.lean
   mathlib4_pr: 5178
   ported: false
