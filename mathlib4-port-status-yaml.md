@@ -15329,14 +15329,9 @@ measure_theory.function.conditional_expectation.condexp_L2:
     commit: d8bbb04e2d2a44596798a9207ceefc0fb236e41e
     repo: leanprover-community/mathlib
 measure_theory.function.conditional_expectation.indicator:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Function/ConditionalExpectation/Indicator.lean
   mathlib4_pr: 5188
-  ported: false
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
