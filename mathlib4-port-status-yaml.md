@@ -17607,14 +17607,9 @@ probability.martingale.upcrossing:
 probability.moments:
   ported: false
 probability.notation:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Probability/Notation.lean
   mathlib4_pr: 5187
-  ported: false
+  ported: true
   source:
     commit: 00abe0695d8767201e6d008afa22393978bb324d
     repo: leanprover-community/mathlib
