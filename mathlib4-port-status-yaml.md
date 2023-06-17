@@ -12594,8 +12594,6 @@ field_theory.finite.galois_field:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/FieldTheory/Finite/GaloisField.lean
   mathlib4_pr: 5139
   ported: false
@@ -13838,7 +13836,17 @@ imo.imo2011_q5:
     commit: 5f25c089cb34db4db112556f23c50d12da81b297
     repo: leanprover-community/mathlib
 imo.imo2013_q1:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Archive/Imo/Imo2013Q1.lean
+  mathlib4_pr: 5186
   ported: false
+  source:
+    commit: 308826471968962c6b59c7ff82a22757386603e3
+    repo: leanprover-community/mathlib
 imo.imo2013_q5:
   ported: false
 imo.imo2019_q1:
@@ -15302,14 +15310,9 @@ measure_theory.function.conditional_expectation.ae_measurable:
     commit: d8bbb04e2d2a44596798a9207ceefc0fb236e41e
     repo: leanprover-community/mathlib
 measure_theory.function.conditional_expectation.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Function/ConditionalExpectation/Basic.lean
   mathlib4_pr: 4898
-  ported: false
+  ported: true
   source:
     commit: d8bbb04e2d2a44596798a9207ceefc0fb236e41e
     repo: leanprover-community/mathlib

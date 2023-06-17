@@ -2061,7 +2061,7 @@ imo.imo2008_q3: 'No'
 imo.imo2008_q4: Yes mathlib4#5183 308826471968962c6b59c7ff82a22757386603e3
 imo.imo2011_q3: Yes mathlib4#5097 5f25c089cb34db4db112556f23c50d12da81b297
 imo.imo2011_q5: Yes mathlib4#5095 5f25c089cb34db4db112556f23c50d12da81b297
-imo.imo2013_q1: 'No'
+imo.imo2013_q1: No mathlib4#5186 308826471968962c6b59c7ff82a22757386603e3
 imo.imo2013_q5: 'No'
 imo.imo2019_q1: 'No'
 imo.imo2019_q2: 'No'
@@ -2289,7 +2289,7 @@ measure_theory.function.ae_eq_of_integral: Yes mathlib4#4711 915591b2bb3ea303648
 measure_theory.function.ae_measurable_order: Yes mathlib4#4073 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.function.ae_measurable_sequence: Yes mathlib4#3803 d003c55042c3cd08aefd1ae9a42ef89441cdaaf3
 measure_theory.function.conditional_expectation.ae_measurable: Yes mathlib4#5005 d8bbb04e2d2a44596798a9207ceefc0fb236e41e
-measure_theory.function.conditional_expectation.basic: No mathlib4#4898 d8bbb04e2d2a44596798a9207ceefc0fb236e41e
+measure_theory.function.conditional_expectation.basic: Yes mathlib4#4898 d8bbb04e2d2a44596798a9207ceefc0fb236e41e
 measure_theory.function.conditional_expectation.condexp_L1: Yes mathlib4#5174 d8bbb04e2d2a44596798a9207ceefc0fb236e41e
 measure_theory.function.conditional_expectation.condexp_L2: Yes mathlib4#5048 d8bbb04e2d2a44596798a9207ceefc0fb236e41e
 measure_theory.function.conditional_expectation.indicator: 'No'
