@@ -21093,17 +21093,7 @@ wiedijk_100_theorems.konigsberg:
     commit: 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
     repo: leanprover-community/mathlib
 wiedijk_100_theorems.partition:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Archive/Wiedijk100Theorems/Partition.lean
-  mathlib4_pr: 5173
   ported: false
-  source:
-    commit: 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
-    repo: leanprover-community/mathlib
 wiedijk_100_theorems.perfect_numbers:
   labels:
   - color: bfd4f2
