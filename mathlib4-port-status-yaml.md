@@ -13707,10 +13707,10 @@ imo.imo1972_q5:
     repo: leanprover-community/mathlib
 imo.imo1975_q1:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Archive/Imo/Imo1975Q1.lean
   mathlib4_pr: 5179
   ported: false
@@ -13726,10 +13726,10 @@ imo.imo1977_q6:
     repo: leanprover-community/mathlib
 imo.imo1981_q3:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Archive/Imo/Imo1981Q3.lean
   mathlib4_pr: 5185
   ported: false
@@ -13773,10 +13773,10 @@ imo.imo1998_q2:
     repo: leanprover-community/mathlib
 imo.imo2001_q2:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Archive/Imo/Imo2001Q2.lean
   mathlib4_pr: 5182
   ported: false
@@ -13820,10 +13820,10 @@ imo.imo2006_q3:
     repo: leanprover-community/mathlib
 imo.imo2006_q5:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Archive/Imo/Imo2006Q5.lean
   mathlib4_pr: 5178
   ported: false
@@ -13836,10 +13836,10 @@ imo.imo2008_q3:
   ported: false
 imo.imo2008_q4:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Archive/Imo/Imo2008Q4.lean
   mathlib4_pr: 5183
   ported: false
@@ -15338,10 +15338,10 @@ measure_theory.function.conditional_expectation.basic:
     repo: leanprover-community/mathlib
 measure_theory.function.conditional_expectation.condexp_L1:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Function/ConditionalExpectation/CondexpL1.lean
   mathlib4_pr: 5174
   ported: false
@@ -16305,10 +16305,10 @@ number_theory.legendre_symbol.norm_num:
   ported: false
 number_theory.legendre_symbol.quadratic_char.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/QuadraticChar/Basic.lean
   mathlib4_pr: 5175
   ported: false
@@ -21065,10 +21065,10 @@ wiedijk_100_theorems.friendship_graphs:
   ported: false
 wiedijk_100_theorems.herons_formula:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Archive/Wiedijk100Theorems/HeronsFormula.lean
   mathlib4_pr: 5177
   ported: false
@@ -21077,10 +21077,10 @@ wiedijk_100_theorems.herons_formula:
     repo: leanprover-community/mathlib
 wiedijk_100_theorems.inverse_triangle_sum:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   - color: acff3f
     name: easy
   mathlib4_file: Archive/Wiedijk100Theorems/InverseTriangleSum.lean
@@ -21091,10 +21091,10 @@ wiedijk_100_theorems.inverse_triangle_sum:
     repo: leanprover-community/mathlib
 wiedijk_100_theorems.konigsberg:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Archive/Wiedijk100Theorems/Konigsberg.lean
   mathlib4_pr: 5181
   ported: false
@@ -21103,8 +21103,8 @@ wiedijk_100_theorems.konigsberg:
     repo: leanprover-community/mathlib
 wiedijk_100_theorems.partition:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Archive/Wiedijk100Theorems/Partition.lean
@@ -21115,8 +21115,8 @@ wiedijk_100_theorems.partition:
     repo: leanprover-community/mathlib
 wiedijk_100_theorems.perfect_numbers:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Archive/Wiedijk100Theorems/PerfectNumbers.lean
