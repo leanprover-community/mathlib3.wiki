@@ -21076,16 +21076,9 @@ wiedijk_100_theorems.herons_formula:
     commit: 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
     repo: leanprover-community/mathlib
 wiedijk_100_theorems.inverse_triangle_sum:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  - color: acff3f
-    name: easy
   mathlib4_file: Archive/Wiedijk100Theorems/InverseTriangleSum.lean
   mathlib4_pr: 5172
-  ported: false
+  ported: true
   source:
     commit: 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
     repo: leanprover-community/mathlib
