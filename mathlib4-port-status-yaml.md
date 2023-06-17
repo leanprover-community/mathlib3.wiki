@@ -13859,10 +13859,10 @@ imo.imo2011_q5:
     repo: leanprover-community/mathlib
 imo.imo2013_q1:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Archive/Imo/Imo2013Q1.lean
   mathlib4_pr: 5186
   ported: false
@@ -17697,10 +17697,10 @@ probability.process.adapted:
   ported: false
 probability.process.filtration:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Probability/Process/Filtration.lean
   mathlib4_pr: 5195
   ported: false
