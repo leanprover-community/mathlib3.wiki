@@ -21054,8 +21054,6 @@ wiedijk_100_theorems.inverse_triangle_sum:
     name: mathlib-port
   - color: acff3f
     name: easy
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Archive/Wiedijk100Theorems/InverseTriangleSum.lean
   mathlib4_pr: 5172
   ported: false
