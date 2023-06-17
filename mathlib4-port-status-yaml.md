@@ -13706,7 +13706,12 @@ imo.imo1972_q5:
     commit: 5f25c089cb34db4db112556f23c50d12da81b297
     repo: leanprover-community/mathlib
 imo.imo1975_q1:
-  ported: false
+  mathlib4_file: Archive/Imo/Imo1975Q1.lean
+  mathlib4_pr: 5179
+  ported: true
+  source:
+    commit: 308826471968962c6b59c7ff82a22757386603e3
+    repo: leanprover-community/mathlib
 imo.imo1977_q6:
   mathlib4_file: Archive/Imo/Imo1977Q6.lean
   mathlib4_pr: 5131
@@ -13715,7 +13720,12 @@ imo.imo1977_q6:
     commit: 308826471968962c6b59c7ff82a22757386603e3
     repo: leanprover-community/mathlib
 imo.imo1981_q3:
-  ported: false
+  mathlib4_file: Archive/Imo/Imo1981Q3.lean
+  mathlib4_pr: 5185
+  ported: true
+  source:
+    commit: 2d6f88c296da8df484d7f5b9ee1d10910ab473a2
+    repo: leanprover-community/mathlib
 imo.imo1987_q1:
   labels:
   - color: bfd4f2
@@ -13752,7 +13762,12 @@ imo.imo1998_q2:
     commit: 308826471968962c6b59c7ff82a22757386603e3
     repo: leanprover-community/mathlib
 imo.imo2001_q2:
-  ported: false
+  mathlib4_file: Archive/Imo/Imo2001Q2.lean
+  mathlib4_pr: 5182
+  ported: true
+  source:
+    commit: 308826471968962c6b59c7ff82a22757386603e3
+    repo: leanprover-community/mathlib
 imo.imo2001_q6:
   mathlib4_file: Archive/Imo/Imo2001Q6.lean
   mathlib4_pr: 5096
@@ -15299,7 +15314,7 @@ measure_theory.function.conditional_expectation.basic:
   mathlib4_pr: 4898
   ported: false
   source:
-    commit: 00abe0695d8767201e6d008afa22393978bb324d
+    commit: d8bbb04e2d2a44596798a9207ceefc0fb236e41e
     repo: leanprover-community/mathlib
 measure_theory.function.conditional_expectation.condexp_L1:
   mathlib4_file: Mathlib/MeasureTheory/Function/ConditionalExpectation/CondexpL1.lean
@@ -21019,7 +21034,12 @@ wiedijk_100_theorems.cubing_a_cube:
 wiedijk_100_theorems.friendship_graphs:
   ported: false
 wiedijk_100_theorems.herons_formula:
-  ported: false
+  mathlib4_file: Archive/Wiedijk100Theorems/HeronsFormula.lean
+  mathlib4_pr: 5177
+  ported: true
+  source:
+    commit: 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
+    repo: leanprover-community/mathlib
 wiedijk_100_theorems.inverse_triangle_sum:
   mathlib4_file: Archive/Wiedijk100Theorems/InverseTriangleSum.lean
   mathlib4_pr: 5172
@@ -21028,7 +21048,12 @@ wiedijk_100_theorems.inverse_triangle_sum:
     commit: 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
     repo: leanprover-community/mathlib
 wiedijk_100_theorems.konigsberg:
-  ported: false
+  mathlib4_file: Archive/Wiedijk100Theorems/Konigsberg.lean
+  mathlib4_pr: 5181
+  ported: true
+  source:
+    commit: 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
+    repo: leanprover-community/mathlib
 wiedijk_100_theorems.partition:
   labels:
   - color: bfd4f2
