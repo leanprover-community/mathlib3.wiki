@@ -15336,7 +15336,19 @@ measure_theory.function.conditional_expectation.indicator:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 measure_theory.function.conditional_expectation.real:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/MeasureTheory/Function/ConditionalExpectation/Real.lean
+  mathlib4_pr: 5193
   ported: false
+  source:
+    commit: b2ff9a3d7a15fd5b0f060b135421d6a89a999c2f
+    repo: leanprover-community/mathlib
 measure_theory.function.conditional_expectation.unique:
   mathlib4_file: Mathlib/MeasureTheory/Function/ConditionalExpectation/Unique.lean
   mathlib4_pr: 5008
