@@ -15321,7 +15321,17 @@ measure_theory.function.conditional_expectation.basic:
     commit: 00abe0695d8767201e6d008afa22393978bb324d
     repo: leanprover-community/mathlib
 measure_theory.function.conditional_expectation.condexp_L1:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/MeasureTheory/Function/ConditionalExpectation/CondexpL1.lean
+  mathlib4_pr: 5174
   ported: false
+  source:
+    commit: d8bbb04e2d2a44596798a9207ceefc0fb236e41e
+    repo: leanprover-community/mathlib
 measure_theory.function.conditional_expectation.condexp_L2:
   mathlib4_file: Mathlib/MeasureTheory/Function/ConditionalExpectation/CondexpL2.lean
   mathlib4_pr: 5048
