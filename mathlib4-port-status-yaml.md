@@ -15343,8 +15343,6 @@ measure_theory.function.conditional_expectation.real:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Function/ConditionalExpectation/Real.lean
   mathlib4_pr: 5195
   ported: false
@@ -17671,8 +17669,6 @@ probability.process.filtration:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Probability/Process/Filtration.lean
   mathlib4_pr: 5195
   ported: false
