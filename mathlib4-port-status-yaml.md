@@ -12754,8 +12754,6 @@ field_theory.perfect_closure:
     repo: leanprover-community/mathlib
 field_theory.polynomial_galois_group:
   labels:
-  - color: cc317c
-    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/FieldTheory/PolynomialGaloisGroup.lean
@@ -21104,8 +21102,8 @@ wiedijk_100_theorems.ballot_problem:
   ported: false
 wiedijk_100_theorems.birthday_problem:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Archive/Wiedijk100Theorems/BirthdayProblem.lean
