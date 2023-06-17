@@ -13696,14 +13696,9 @@ imo.imo1959_q1:
     commit: 5f25c089cb34db4db112556f23c50d12da81b297
     repo: leanprover-community/mathlib
 imo.imo1960_q1:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Archive/Imo/Imo1960Q1.lean
   mathlib4_pr: 5165
-  ported: false
+  ported: true
   source:
     commit: 2d6f88c296da8df484d7f5b9ee1d10910ab473a2
     repo: leanprover-community/mathlib
@@ -13718,6 +13713,8 @@ imo.imo1962_q4:
     repo: leanprover-community/mathlib
 imo.imo1964_q1:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   - color: 06e039
@@ -21050,11 +21047,35 @@ wiedijk_100_theorems.friendship_graphs:
 wiedijk_100_theorems.herons_formula:
   ported: false
 wiedijk_100_theorems.inverse_triangle_sum:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: acff3f
+    name: easy
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Archive/Wiedijk100Theorems/InverseTriangleSum.lean
+  mathlib4_pr: 5172
   ported: false
+  source:
+    commit: 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
+    repo: leanprover-community/mathlib
 wiedijk_100_theorems.konigsberg:
   ported: false
 wiedijk_100_theorems.partition:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Archive/Wiedijk100Theorems/Partition.lean
+  mathlib4_pr: 5173
   ported: false
+  source:
+    commit: 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
+    repo: leanprover-community/mathlib
 wiedijk_100_theorems.perfect_numbers:
   ported: false
 wiedijk_100_theorems.solution_of_cubic:
@@ -21062,14 +21083,9 @@ wiedijk_100_theorems.solution_of_cubic:
 wiedijk_100_theorems.sum_of_prime_reciprocals_diverges:
   ported: false
 zero_divisors_in_add_monoid_algebras:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Counterexamples/ZeroDivisorsInAddMonoidAlgebras.lean
   mathlib4_pr: 5163
-  ported: false
+  ported: true
   source:
     commit: 328375597f2c0dd00522d9c2e5a33b6a6128feeb
     repo: leanprover-community/mathlib

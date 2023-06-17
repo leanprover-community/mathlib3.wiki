@@ -2041,7 +2041,7 @@ group_theory.torsion: Yes mathlib4#4321 1f4705ccdfe1e557fc54a0ce081a05e33d2e6240
 group_theory.transfer: Yes mathlib4#4482 56489b558d42c30f6aac5947cafc9a594f60813b
 homogeneous_prime_not_prime: 'No'
 imo.imo1959_q1: No mathlib4#5089 5f25c089cb34db4db112556f23c50d12da81b297
-imo.imo1960_q1: No mathlib4#5165 2d6f88c296da8df484d7f5b9ee1d10910ab473a2
+imo.imo1960_q1: Yes mathlib4#5165 2d6f88c296da8df484d7f5b9ee1d10910ab473a2
 imo.imo1962_q1: 'No'
 imo.imo1962_q4: Yes mathlib4#5130 5f25c089cb34db4db112556f23c50d12da81b297
 imo.imo1964_q1: No mathlib4#5152 2d6f88c296da8df484d7f5b9ee1d10910ab473a2
@@ -3184,11 +3184,11 @@ wiedijk_100_theorems.birthday_problem: 'No'
 wiedijk_100_theorems.cubing_a_cube: 'No'
 wiedijk_100_theorems.friendship_graphs: 'No'
 wiedijk_100_theorems.herons_formula: 'No'
-wiedijk_100_theorems.inverse_triangle_sum: 'No'
+wiedijk_100_theorems.inverse_triangle_sum: No mathlib4#5172 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
 wiedijk_100_theorems.konigsberg: 'No'
-wiedijk_100_theorems.partition: 'No'
+wiedijk_100_theorems.partition: No mathlib4#5173 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
 wiedijk_100_theorems.perfect_numbers: 'No'
 wiedijk_100_theorems.solution_of_cubic: 'No'
 wiedijk_100_theorems.sum_of_prime_reciprocals_diverges: 'No'
-zero_divisors_in_add_monoid_algebras: No mathlib4#5163 328375597f2c0dd00522d9c2e5a33b6a6128feeb
+zero_divisors_in_add_monoid_algebras: Yes mathlib4#5163 328375597f2c0dd00522d9c2e5a33b6a6128feeb
 ```
