@@ -13835,8 +13835,8 @@ imo.imo2011_q5:
     repo: leanprover-community/mathlib
 imo.imo2013_q1:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Archive/Imo/Imo2013Q1.lean
@@ -15330,10 +15330,10 @@ measure_theory.function.conditional_expectation.condexp_L2:
     repo: leanprover-community/mathlib
 measure_theory.function.conditional_expectation.indicator:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Function/ConditionalExpectation/Indicator.lean
   mathlib4_pr: 5188
   ported: false
@@ -17608,10 +17608,10 @@ probability.moments:
   ported: false
 probability.notation:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Probability/Notation.lean
   mathlib4_pr: 5187
   ported: false
@@ -21093,15 +21093,18 @@ wiedijk_100_theorems.konigsberg:
     commit: 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
     repo: leanprover-community/mathlib
 wiedijk_100_theorems.partition:
-  ported: false
+  mathlib4_file: Archive/Wiedijk100Theorems/Partition.lean
+  mathlib4_pr: 5173
+  ported: true
+  source:
+    commit: 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
+    repo: leanprover-community/mathlib
 wiedijk_100_theorems.perfect_numbers:
   labels:
   - color: bfd4f2
     name: delegated
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Archive/Wiedijk100Theorems/PerfectNumbers.lean
   mathlib4_pr: 5184
   ported: false
