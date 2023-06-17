@@ -647,7 +647,7 @@ analysis.convex.combination: Yes mathlib4#3598 2de9c37fa71dde2f1c6feff19876dd6a7
 analysis.convex.complex: Yes mathlib4#3763 15730e8d0af237a2ebafeb8cfbbcf71f6160c2e9
 analysis.convex.cone.basic: Yes mathlib4#4152 915591b2bb3ea303648db07284a161a7f2a9e3d4
 analysis.convex.cone.dual: Yes mathlib4#4410 915591b2bb3ea303648db07284a161a7f2a9e3d4
-analysis.convex.cone.proper: No Please wait for mathlib3#18913 and mathlib3#19008
+analysis.convex.cone.proper: No Please wait for mathlib3#19008
 analysis.convex.contractible: Yes mathlib4#3983 3339976e2bcae9f1c81e620836d1eb736e3c4700
 analysis.convex.exposed: Yes mathlib4#3453 48024901a8e2a462363650c50d62248a77cbcab3
 analysis.convex.extrema: Yes mathlib4#3375 f2ce6086713c78a7f880485f7917ea547a215982
@@ -787,10 +787,7 @@ analysis.normed_space.star.matrix: 'No'
 analysis.normed_space.star.mul: Yes mathlib4#4147 b2ff9a3d7a15fd5b0f060b135421d6a89a999c2f
 analysis.normed_space.star.multiplier: Yes mathlib4#4312 ba5ff5ad5d120fb0ef094ad2994967e9bfaf5112
 analysis.normed_space.star.spectrum: Yes mathlib4#4964 f0c8bf9245297a541f468be517f1bde6195105e9
-analysis.normed_space.triv_sq_zero_ext: 'Yes mathlib4#4626 88a563b158f59f2983cfad685664da95502e8cdd
-  Please wait for mathlib3#19049
-
-  '
+analysis.normed_space.triv_sq_zero_ext: Yes mathlib4#4626 88a563b158f59f2983cfad685664da95502e8cdd
 analysis.normed_space.units: Yes mathlib4#3856 9a59dcb7a2d06bf55da57b9030169219980660cd
 analysis.normed_space.weak_dual: Yes mathlib4#4351 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.p_series: Yes mathlib4#4182 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
@@ -1533,8 +1530,7 @@ data.matrix.dmatrix: Yes mathlib4#1605 9003f28797c0664a49e4179487267c494477d853
 data.matrix.dual_number: Yes mathlib4#3239 eb0cb4511aaef0da2462207b67358a0e1fe1e2ee
 data.matrix.hadamard: Yes mathlib4#3238 3e068ece210655b7b9a9477c3aff38a492400aa1
 data.matrix.kronecker: Yes mathlib4#4068 3e068ece210655b7b9a9477c3aff38a492400aa1
-data.matrix.notation: Yes mathlib4#3427 a99f85220eaf38f14f94e04699943e185a5e1d1a Needs
-  the ToLevel construction in mathlib4#3215
+data.matrix.notation: Yes mathlib4#3427 a99f85220eaf38f14f94e04699943e185a5e1d1a
 data.matrix.pequiv: Yes mathlib4#3234 3e068ece210655b7b9a9477c3aff38a492400aa1
 data.matrix.rank: Yes mathlib4#3762 17219820a8aa8abe85adf5dfde19af1dd1bd8ae7
 data.matrix.reflection: Yes mathlib4#3551 820b22968a2bc4a47ce5cf1d2f36a9ebe52510aa
@@ -2305,10 +2301,7 @@ measure_theory.function.egorov: Yes mathlib4#4333 f2ce6086713c78a7f880485f7917ea
 measure_theory.function.ess_sup: Yes mathlib4#4098 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.function.floor: Yes mathlib4#4166 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.function.jacobian: Yes mathlib4#4839 b84aee748341da06a6d78491367e2c0e9f15e8a5
-measure_theory.function.l1_space: 'Yes mathlib4#4383 ccdbfb6e5614667af5aa3ab2d50885e0ef44a46f
-  Please wait for mathlib3#19073
-
-  '
+measure_theory.function.l1_space: Yes mathlib4#4383 ccdbfb6e5614667af5aa3ab2d50885e0ef44a46f
 measure_theory.function.l2_space: Yes mathlib4#4737 83a66c8775fa14ee5180c85cab98e970956401ad
 measure_theory.function.locally_integrable: Yes mathlib4#4524 08a4542bec7242a5c60f179e4e49de8c0d677b1b
 measure_theory.function.lp_order: Yes mathlib4#4374 5dc275ec639221ca4d5f56938eb966f6ad9bc89f
@@ -2451,7 +2444,6 @@ number_theory.legendre_symbol.quadratic_char.gauss_sum: 'No'
 number_theory.legendre_symbol.quadratic_reciprocity: 'No'
 number_theory.legendre_symbol.zmod_char: Yes mathlib4#4205 70fd9563a21e7b963887c9360bd29b2393e6225a
 number_theory.liouville.basic: Yes mathlib4#4576 04e80bb7e8510958cd9aacd32fe2dc147af0b9f1
-  please wait for mathlib3#19126
 number_theory.liouville.liouville_number: Yes mathlib4#4615 04e80bb7e8510958cd9aacd32fe2dc147af0b9f1
 number_theory.liouville.liouville_with: Yes mathlib4#4596 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 number_theory.liouville.measure: Yes mathlib4#4613 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
@@ -2677,10 +2669,8 @@ representation_theory.Rep: No mathlib4#5041 cec81510e48e579bde6acd8568c06a87af04
 representation_theory.basic: Yes mathlib4#4240 c04bc6e93e23aa0182aba53661a2211e80b6feac
 representation_theory.character: 'No'
 representation_theory.fdRep: 'No'
-representation_theory.group_cohomology.basic: 'No Dont port for now, waiting on mathlib3
-  refactor #19170'
-representation_theory.group_cohomology.resolution: 'No Dont port for now, waiting
-  on mathlib3 refactor #19170'
+representation_theory.group_cohomology.basic: 'No'
+representation_theory.group_cohomology.resolution: 'No'
 representation_theory.invariants: 'No'
 representation_theory.maschke: Yes mathlib4#2986 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.adjoin.basic: Yes mathlib4#2817 a35ddf20601f85f78cd57e7f5b09ed528d71b7af

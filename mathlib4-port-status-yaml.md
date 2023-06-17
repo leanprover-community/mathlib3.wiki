@@ -4187,7 +4187,7 @@ analysis.convex.cone.dual:
     repo: leanprover-community/mathlib
 analysis.convex.cone.proper:
   comment:
-    message: Please wait for mathlib3#18913 and mathlib3#19008
+    message: Please wait for mathlib3#19008
   ported: false
 analysis.convex.contractible:
   mathlib4_file: Mathlib/Analysis/Convex/Contractible.lean
@@ -5165,10 +5165,6 @@ analysis.normed_space.star.spectrum:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
 analysis.normed_space.triv_sq_zero_ext:
-  comment:
-    message: 'Please wait for mathlib3#19049
-
-      '
   mathlib4_file: Mathlib/Analysis/NormedSpace/TrivSqZeroExt.lean
   mathlib4_pr: 4626
   ported: true
@@ -10292,8 +10288,6 @@ data.matrix.kronecker:
     commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
     repo: leanprover-community/mathlib
 data.matrix.notation:
-  comment:
-    message: Needs the ToLevel construction in mathlib4#3215
   mathlib4_file: Mathlib/Data/Matrix/Notation.lean
   mathlib4_pr: 3427
   ported: true
@@ -15415,10 +15409,6 @@ measure_theory.function.jacobian:
     commit: b84aee748341da06a6d78491367e2c0e9f15e8a5
     repo: leanprover-community/mathlib
 measure_theory.function.l1_space:
-  comment:
-    message: 'Please wait for mathlib3#19073
-
-      '
   mathlib4_file: Mathlib/MeasureTheory/Function/L1Space.lean
   mathlib4_pr: 4383
   ported: true
@@ -16337,8 +16327,6 @@ number_theory.legendre_symbol.zmod_char:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 number_theory.liouville.basic:
-  comment:
-    message: please wait for mathlib3#19126
   mathlib4_file: Mathlib/NumberTheory/Liouville/Basic.lean
   mathlib4_pr: 4576
   ported: true
@@ -17722,12 +17710,8 @@ representation_theory.character:
 representation_theory.fdRep:
   ported: false
 representation_theory.group_cohomology.basic:
-  comment:
-    message: 'Dont port for now, waiting on mathlib3 refactor #19170'
   ported: false
 representation_theory.group_cohomology.resolution:
-  comment:
-    message: 'Dont port for now, waiting on mathlib3 refactor #19170'
   ported: false
 representation_theory.invariants:
   ported: false
