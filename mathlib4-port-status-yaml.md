@@ -17664,14 +17664,10 @@ probability.kernel.disintegration:
   ported: false
 probability.kernel.integral_comp_prod:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Probability/Kernel/IntegralCompProd.lean
   mathlib4_pr: 5140
   ported: false
