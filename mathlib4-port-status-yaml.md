@@ -21201,10 +21201,12 @@ wiedijk_100_theorems.area_of_a_circle:
     repo: leanprover-community/mathlib
 wiedijk_100_theorems.ascending_descending_sequences:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Archive/Wiedijk100Theorems/AscendingDescendingSequences.lean
   mathlib4_pr: 5212
   ported: false
@@ -21249,8 +21251,12 @@ wiedijk_100_theorems.cubing_a_cube:
     repo: leanprover-community/mathlib
 wiedijk_100_theorems.friendship_graphs:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Archive/Wiedijk100Theorems/FriendshipGraphs.lean
   mathlib4_pr: 5189
   ported: false
