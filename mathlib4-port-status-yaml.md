@@ -8720,10 +8720,10 @@ control.monad.basic:
     repo: leanprover-community/mathlib
 control.monad.cont:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Control/Monad/Cont.lean
   mathlib4_pr: 4981
   ported: false
@@ -13917,7 +13917,17 @@ imo.imo2020_q2:
     commit: 5f25c089cb34db4db112556f23c50d12da81b297
     repo: leanprover-community/mathlib
 imo.imo2021_q1:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Archive/Imo/Imo2021Q1.lean
+  mathlib4_pr: 5221
   ported: false
+  source:
+    commit: 308826471968962c6b59c7ff82a22757386603e3
+    repo: leanprover-community/mathlib
 information_theory.hamming:
   mathlib4_file: Mathlib/InformationTheory/Hamming.lean
   mathlib4_pr: 2891
@@ -13933,10 +13943,10 @@ lean_core.data.buffer.parser:
   ported: false
 lean_core.data.dlist:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/DList/Defs.lean
   mathlib4_pr: 1498
   ported: false
@@ -21239,8 +21249,6 @@ wiedijk_100_theorems.cubing_a_cube:
     repo: leanprover-community/mathlib
 wiedijk_100_theorems.friendship_graphs:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Archive/Wiedijk100Theorems/FriendshipGraphs.lean
