@@ -17758,6 +17758,8 @@ probability.variance:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Probability/Variance.lean
   mathlib4_pr: 5200
   ported: false
@@ -21268,6 +21270,8 @@ wiedijk_100_theorems.solution_of_cubic:
     name: awaiting-author
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Archive/Wiedijk100Theorems/SolutionOfCubic.lean
   mathlib4_pr: 5203
   ported: false
