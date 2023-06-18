@@ -13703,10 +13703,10 @@ imo.imo1960_q1:
     repo: leanprover-community/mathlib
 imo.imo1962_q1:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Archive/Imo/Imo1962Q1.lean
   mathlib4_pr: 5210
   ported: false
@@ -13890,8 +13890,8 @@ imo.imo2013_q5:
   ported: false
 imo.imo2019_q1:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Archive/Imo/Imo2019Q1.lean
@@ -21191,8 +21191,8 @@ wiedijk_100_theorems.area_of_a_circle:
     repo: leanprover-community/mathlib
 wiedijk_100_theorems.ascending_descending_sequences:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Archive/Wiedijk100Theorems/AscendingDescendingSequences.lean
@@ -21298,10 +21298,10 @@ wiedijk_100_theorems.solution_of_cubic:
     repo: leanprover-community/mathlib
 wiedijk_100_theorems.sum_of_prime_reciprocals_diverges:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Archive/Wiedijk100Theorems/SumOfPrimeReciprocalsDiverges.lean
   mathlib4_pr: 5208
   ported: false
