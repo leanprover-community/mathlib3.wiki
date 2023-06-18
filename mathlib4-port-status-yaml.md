@@ -21205,8 +21205,6 @@ wiedijk_100_theorems.ascending_descending_sequences:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Archive/Wiedijk100Theorems/AscendingDescendingSequences.lean
   mathlib4_pr: 5212
   ported: false
@@ -21255,8 +21253,6 @@ wiedijk_100_theorems.friendship_graphs:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Archive/Wiedijk100Theorems/FriendshipGraphs.lean
   mathlib4_pr: 5189
   ported: false
