@@ -494,7 +494,7 @@ algebraic_geometry.prime_spectrum.is_open_comap_C: Yes mathlib4#4302 052f6013363
 algebraic_geometry.prime_spectrum.maximal: Yes mathlib4#4323 052f6013363326d50cb99c6939814a4b8eb7b301
 algebraic_geometry.prime_spectrum.noetherian: Yes mathlib4#4364 052f6013363326d50cb99c6939814a4b8eb7b301
 algebraic_geometry.projective_spectrum.scheme: 'No'
-algebraic_geometry.projective_spectrum.structure_sheaf: 'No'
+algebraic_geometry.projective_spectrum.structure_sheaf: No mathlib4#5224 486cb2f3bda4a67557c6285f5bd0c3348c1eea81
 algebraic_geometry.projective_spectrum.topology: Yes mathlib4#4171 d39590fc8728fbf6743249802486f8c91ffe07bc
 algebraic_geometry.properties: 'No'
 algebraic_geometry.pullbacks: 'No'
@@ -1310,7 +1310,7 @@ control.traversable.equiv: Yes mathlib4#1136 706d88f2b8fdfeb0b22796433d7a6c1a010
 control.traversable.instances: Yes mathlib4#1393 18a5306c091183ac90884daa9373fa3b178e8607
 control.traversable.lemmas: Yes mathlib4#948 3342d1b2178381196f818146ff79bc0e7ccd9e2d
 control.ulift: Yes mathlib4#638 99e8971dc62f1f7ecf693d75e75fbbabd55849de
-control.uliftable: 'No'
+control.uliftable: No mathlib4#5223 cc8c90d4ac61725a8f6c92691d8abcd2dec88115
 cyclotomic_105: Yes mathlib4#5117 328375597f2c0dd00522d9c2e5a33b6a6128feeb
 data.W.basic: Yes mathlib4#1743 2445c98ae4b87eabebdde552593519b9b6dc350c
 data.W.cardinal: Yes mathlib4#2465 6eeb941cf39066417a09b1bbc6e74761cadfcb1a

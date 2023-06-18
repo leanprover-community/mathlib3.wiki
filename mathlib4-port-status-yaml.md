@@ -3148,7 +3148,17 @@ algebraic_geometry.prime_spectrum.noetherian:
 algebraic_geometry.projective_spectrum.scheme:
   ported: false
 algebraic_geometry.projective_spectrum.structure_sheaf:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/AlgebraicGeometry/ProjectiveSpectrum/StructureSheaf.lean
+  mathlib4_pr: 5224
   ported: false
+  source:
+    commit: 486cb2f3bda4a67557c6285f5bd0c3348c1eea81
+    repo: leanprover-community/mathlib
 algebraic_geometry.projective_spectrum.topology:
   mathlib4_file: Mathlib/AlgebraicGeometry/ProjectiveSpectrum/Topology.lean
   mathlib4_pr: 4171
@@ -8774,7 +8784,17 @@ control.ulift:
     commit: 99e8971dc62f1f7ecf693d75e75fbbabd55849de
     repo: leanprover-community/mathlib
 control.uliftable:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Control/Uliftable.lean
+  mathlib4_pr: 5223
   ported: false
+  source:
+    commit: cc8c90d4ac61725a8f6c92691d8abcd2dec88115
+    repo: leanprover-community/mathlib
 cyclotomic_105:
   mathlib4_file: Counterexamples/Cyclotomic105.lean
   mathlib4_pr: 5117
@@ -17745,8 +17765,6 @@ probability.process.hitting_time:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Probability/Process/HittingTime.lean
   mathlib4_pr: 5222
   ported: false
