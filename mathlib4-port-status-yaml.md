@@ -13907,8 +13907,6 @@ imo.imo2013_q5:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Archive/Imo/Imo2013Q5.lean
   mathlib4_pr: 5226
   ported: false
