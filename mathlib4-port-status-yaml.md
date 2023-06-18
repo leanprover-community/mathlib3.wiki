@@ -17726,8 +17726,6 @@ probability.process.adapted:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Probability/Process/Adapted.lean
   mathlib4_pr: 5213
   ported: false
@@ -17751,8 +17749,6 @@ probability.process.stopping:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Probability/Process/Stopping.lean
   mathlib4_pr: 5213
   ported: false
