@@ -21168,10 +21168,8 @@ wiedijk_100_theorems.cubing_a_cube:
     repo: leanprover-community/mathlib
 wiedijk_100_theorems.friendship_graphs:
   labels:
-  - color: ee0701
-    name: bug
-  - color: e899cd
-    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Archive/Wiedijk100Theorems/FriendshipGraphs.lean
