@@ -8664,7 +8664,17 @@ control.bitraversable.basic:
     commit: 6f1d45dcccf674593073ee4e54da10ba35aedbc0
     repo: leanprover-community/mathlib
 control.bitraversable.instances:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Control/Bitraversable/Instances.lean
+  mathlib4_pr: 5225
   ported: false
+  source:
+    commit: 1e7f6b9a746d445350890f3ad5236f3fc686c103
+    repo: leanprover-community/mathlib
 control.bitraversable.lemmas:
   mathlib4_file: Mathlib/Control/Bitraversable/Lemmas.lean
   mathlib4_pr: 3460
@@ -8789,8 +8799,6 @@ control.uliftable:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Control/ULiftable.lean
   mathlib4_pr: 5223
   ported: false
