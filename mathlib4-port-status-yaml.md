@@ -18305,10 +18305,12 @@ ring_theory.integrally_closed:
     repo: leanprover-community/mathlib
 ring_theory.is_adjoin_root:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/IsAdjoinRoot.lean
   mathlib4_pr: 5190
   ported: false
