@@ -13838,8 +13838,6 @@ imo.imo2008_q2:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Archive/Imo/Imo2008Q2.lean
   mathlib4_pr: 5206
   ported: false
@@ -17706,8 +17704,6 @@ probability.process.adapted:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Probability/Process/Adapted.lean
   mathlib4_pr: 5205
   ported: false
