@@ -12576,8 +12576,10 @@ examples.mersenne_primes:
   ported: false
 examples.prop_encodable:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Archive/Examples/PropEncodable.lean
   mathlib4_pr: 5098
   ported: false
