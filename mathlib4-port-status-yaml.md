@@ -21196,10 +21196,12 @@ wiedijk_100_theorems.area_of_a_circle:
     repo: leanprover-community/mathlib
 wiedijk_100_theorems.ascending_descending_sequences:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Archive/Wiedijk100Theorems/AscendingDescendingSequences.lean
   mathlib4_pr: 5212
   ported: false
