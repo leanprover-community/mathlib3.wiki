@@ -8719,14 +8719,9 @@ control.monad.basic:
     commit: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
     repo: leanprover-community/mathlib
 control.monad.cont:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Control/Monad/Cont.lean
   mathlib4_pr: 4981
-  ported: false
+  ported: true
   source:
     commit: d6814c584384ddf2825ff038e868451a7c956f31
     repo: leanprover-community/mathlib
@@ -12575,14 +12570,9 @@ dynamics.periodic_pts:
 examples.mersenne_primes:
   ported: false
 examples.prop_encodable:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Archive/Examples/PropEncodable.lean
   mathlib4_pr: 5098
-  ported: false
+  ported: true
   source:
     commit: 328375597f2c0dd00522d9c2e5a33b6a6128feeb
     repo: leanprover-community/mathlib
@@ -13702,14 +13692,9 @@ imo.imo1960_q1:
     commit: 2d6f88c296da8df484d7f5b9ee1d10910ab473a2
     repo: leanprover-community/mathlib
 imo.imo1962_q1:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Archive/Imo/Imo1962Q1.lean
   mathlib4_pr: 5210
-  ported: false
+  ported: true
   source:
     commit: 2d6f88c296da8df484d7f5b9ee1d10910ab473a2
     repo: leanprover-community/mathlib
@@ -13942,14 +13927,9 @@ lean_core..decision_nec:
 lean_core.data.buffer.parser:
   ported: false
 lean_core.data.dlist:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/DList/Defs.lean
   mathlib4_pr: 1498
-  ported: false
+  ported: true
   source:
     commit: 855e5b74e3a52a40552e8f067169d747d48743fd
     repo: leanprover-community/lean
@@ -17691,8 +17671,6 @@ probability.kernel.with_density:
     repo: leanprover-community/mathlib
 probability.martingale.basic:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -17769,16 +17747,9 @@ probability.process.filtration:
 probability.process.hitting_time:
   ported: false
 probability.process.stopping:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Probability/Process/Stopping.lean
-  mathlib4_pr: 5215
-  ported: false
+  mathlib4_pr: 5213
+  ported: true
   source:
     commit: ba074af83b6cf54c3104e59402b39410ddbd6dca
     repo: leanprover-community/mathlib
@@ -21307,14 +21278,9 @@ wiedijk_100_theorems.solution_of_cubic:
     commit: 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
     repo: leanprover-community/mathlib
 wiedijk_100_theorems.sum_of_prime_reciprocals_diverges:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Archive/Wiedijk100Theorems/SumOfPrimeReciprocalsDiverges.lean
   mathlib4_pr: 5208
-  ported: false
+  ported: true
   source:
     commit: 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
     repo: leanprover-community/mathlib

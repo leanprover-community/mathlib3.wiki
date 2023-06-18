@@ -1301,7 +1301,7 @@ control.functor: Yes mathlib4#612 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 control.functor.multivariate: Yes mathlib4#1638 008205aa645b3f194c1da47025c5f110c8406eab
 control.lawful_fix: Yes mathlib4#1739 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 control.monad.basic: Yes mathlib4#752 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-control.monad.cont: No mathlib4#4981 d6814c584384ddf2825ff038e868451a7c956f31
+control.monad.cont: Yes mathlib4#4981 d6814c584384ddf2825ff038e868451a7c956f31
 control.monad.writer: Yes mathlib4#4540 9407b03373c8cd201df99d6bc5514fc2db44054f
 control.random: No ad hoc port exists
 control.traversable.basic: Yes mathlib4#788 1fc36cc9c8264e6e81253f88be7fb2cb6c92d76a
@@ -1861,7 +1861,7 @@ dynamics.minimal: Yes mathlib4#2075 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 dynamics.omega_limit: Yes mathlib4#2490 f2ce6086713c78a7f880485f7917ea547a215982
 dynamics.periodic_pts: Yes mathlib4#1887 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 examples.mersenne_primes: 'No'
-examples.prop_encodable: No mathlib4#5098 328375597f2c0dd00522d9c2e5a33b6a6128feeb
+examples.prop_encodable: Yes mathlib4#5098 328375597f2c0dd00522d9c2e5a33b6a6128feeb
 field_theory.abel_ruffini: 'No'
 field_theory.adjoin: Yes mathlib4#4723 df76f43357840485b9d04ed5dee5ab115d420e87
 field_theory.ax_grothendieck: Yes mathlib4#4237 4e529b03dd62b7b7d13806c3fb974d9d4848910e
@@ -2038,7 +2038,7 @@ group_theory.transfer: Yes mathlib4#4482 56489b558d42c30f6aac5947cafc9a594f60813
 homogeneous_prime_not_prime: 'No'
 imo.imo1959_q1: No mathlib4#5089 5f25c089cb34db4db112556f23c50d12da81b297
 imo.imo1960_q1: Yes mathlib4#5165 2d6f88c296da8df484d7f5b9ee1d10910ab473a2
-imo.imo1962_q1: No mathlib4#5210 2d6f88c296da8df484d7f5b9ee1d10910ab473a2
+imo.imo1962_q1: Yes mathlib4#5210 2d6f88c296da8df484d7f5b9ee1d10910ab473a2
 imo.imo1962_q4: Yes mathlib4#5130 5f25c089cb34db4db112556f23c50d12da81b297
 imo.imo1964_q1: Yes mathlib4#5152 2d6f88c296da8df484d7f5b9ee1d10910ab473a2
 imo.imo1969_q1: Yes mathlib4#5153 2d6f88c296da8df484d7f5b9ee1d10910ab473a2
@@ -2072,7 +2072,7 @@ information_theory.hamming: Yes mathlib4#2891 17ef379e997badd73e5eabb4d38f11919a
 lean_core..basic: 'No'
 lean_core..decision_nec: 'No'
 lean_core.data.buffer.parser: 'No'
-lean_core.data.dlist: No mathlib4#1498 _
+lean_core.data.dlist: Yes mathlib4#1498 _
 lean_core.data.vector: Yes mathlib4#834 _
 linear_algebra.adic_completion: Yes mathlib4#4133 2bbc7e3884ba234309d2a43b19144105a753292e
 linear_algebra.affine_space.affine_equiv: Yes mathlib4#2692 bd1fc183335ea95a9519a1630bcf901fe9326d83
@@ -2659,7 +2659,7 @@ probability.probability_mass_function.uniform: Yes mathlib4#4463 e50b8c261b0a000
 probability.process.adapted: Yes mathlib4#5205 f2ce6086713c78a7f880485f7917ea547a215982
 probability.process.filtration: Yes mathlib4#5195 f2ce6086713c78a7f880485f7917ea547a215982
 probability.process.hitting_time: 'No'
-probability.process.stopping: No mathlib4#5215 ba074af83b6cf54c3104e59402b39410ddbd6dca
+probability.process.stopping: Yes mathlib4#5213 ba074af83b6cf54c3104e59402b39410ddbd6dca
 probability.strong_law: 'No'
 probability.variance: No mathlib4#5200 f0c8bf9245297a541f468be517f1bde6195105e9
 pseudoelement: No mathlib4#5209 328375597f2c0dd00522d9c2e5a33b6a6128feeb
@@ -3179,6 +3179,6 @@ wiedijk_100_theorems.konigsberg: Yes mathlib4#5181 5563b1b49e86e135e8c7b556da5ad
 wiedijk_100_theorems.partition: Yes mathlib4#5173 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
 wiedijk_100_theorems.perfect_numbers: Yes mathlib4#5184 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
 wiedijk_100_theorems.solution_of_cubic: No mathlib4#5203 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
-wiedijk_100_theorems.sum_of_prime_reciprocals_diverges: No mathlib4#5208 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
+wiedijk_100_theorems.sum_of_prime_reciprocals_diverges: Yes mathlib4#5208 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
 zero_divisors_in_add_monoid_algebras: Yes mathlib4#5163 328375597f2c0dd00522d9c2e5a33b6a6128feeb
 ```
