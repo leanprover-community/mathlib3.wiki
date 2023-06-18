@@ -12689,8 +12689,8 @@ field_theory.intermediate_field:
     repo: leanprover-community/mathlib
 field_theory.is_alg_closed.algebraic_closure:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/FieldTheory/IsAlgClosed/AlgebraicClosure.lean
