@@ -2433,7 +2433,7 @@ number_theory.function_field: 'No'
 number_theory.kummer_dedekind: 'No'
 number_theory.l_series: Yes mathlib4#4495 32253a1a1071173b33dc7d6a218cf722c6feb514
 number_theory.legendre_symbol.add_character: 'No'
-number_theory.legendre_symbol.basic: No mathlib4#5197 5b2fe80501ff327b9109fb09b7cc8c325cd0d7d9
+number_theory.legendre_symbol.basic: Yes mathlib4#5197 5b2fe80501ff327b9109fb09b7cc8c325cd0d7d9
 number_theory.legendre_symbol.gauss_eisenstein_lemmas: 'No'
 number_theory.legendre_symbol.gauss_sum: 'No'
 number_theory.legendre_symbol.jacobi_symbol: 'No'
