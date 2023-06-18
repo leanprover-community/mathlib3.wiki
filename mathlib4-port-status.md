@@ -2038,7 +2038,7 @@ group_theory.transfer: Yes mathlib4#4482 56489b558d42c30f6aac5947cafc9a594f60813
 homogeneous_prime_not_prime: 'No'
 imo.imo1959_q1: No mathlib4#5089 5f25c089cb34db4db112556f23c50d12da81b297
 imo.imo1960_q1: Yes mathlib4#5165 2d6f88c296da8df484d7f5b9ee1d10910ab473a2
-imo.imo1962_q1: 'No'
+imo.imo1962_q1: No mathlib4#5210 2d6f88c296da8df484d7f5b9ee1d10910ab473a2
 imo.imo1962_q4: Yes mathlib4#5130 5f25c089cb34db4db112556f23c50d12da81b297
 imo.imo1964_q1: Yes mathlib4#5152 2d6f88c296da8df484d7f5b9ee1d10910ab473a2
 imo.imo1969_q1: Yes mathlib4#5153 2d6f88c296da8df484d7f5b9ee1d10910ab473a2

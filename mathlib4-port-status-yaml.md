@@ -13700,7 +13700,19 @@ imo.imo1960_q1:
     commit: 2d6f88c296da8df484d7f5b9ee1d10910ab473a2
     repo: leanprover-community/mathlib
 imo.imo1962_q1:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Archive/Imo/Imo1962Q1.lean
+  mathlib4_pr: 5210
   ported: false
+  source:
+    commit: 2d6f88c296da8df484d7f5b9ee1d10910ab473a2
+    repo: leanprover-community/mathlib
 imo.imo1962_q4:
   mathlib4_file: Archive/Imo/Imo1962Q4.lean
   mathlib4_pr: 5130
@@ -21237,10 +21249,12 @@ wiedijk_100_theorems.solution_of_cubic:
     repo: leanprover-community/mathlib
 wiedijk_100_theorems.sum_of_prime_reciprocals_diverges:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Archive/Wiedijk100Theorems/SumOfPrimeReciprocalsDiverges.lean
   mathlib4_pr: 5208
   ported: false
