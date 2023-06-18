@@ -13785,8 +13785,8 @@ imo.imo1994_q1:
     repo: leanprover-community/mathlib
 imo.imo1998_q2:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Archive/Imo/Imo1998Q2.lean
@@ -13846,8 +13846,8 @@ imo.imo2006_q5:
     repo: leanprover-community/mathlib
 imo.imo2008_q2:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Archive/Imo/Imo2008Q2.lean
@@ -21227,8 +21227,8 @@ wiedijk_100_theorems.birthday_problem:
     repo: leanprover-community/mathlib
 wiedijk_100_theorems.cubing_a_cube:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Archive/Wiedijk100Theorems/CubingACube.lean
@@ -21286,8 +21286,8 @@ wiedijk_100_theorems.perfect_numbers:
     repo: leanprover-community/mathlib
 wiedijk_100_theorems.solution_of_cubic:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Archive/Wiedijk100Theorems/SolutionOfCubic.lean
