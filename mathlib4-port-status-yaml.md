@@ -8669,8 +8669,6 @@ control.bitraversable.instances:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Control/Bitraversable/Instances.lean
   mathlib4_pr: 5225
   ported: false
@@ -21320,8 +21318,6 @@ wiedijk_100_theorems.solution_of_cubic:
     name: awaiting-author
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Archive/Wiedijk100Theorems/SolutionOfCubic.lean
   mathlib4_pr: 5203
   ported: false
