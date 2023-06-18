@@ -17720,12 +17720,16 @@ probability.probability_mass_function.uniform:
     repo: leanprover-community/mathlib
 probability.process.adapted:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Probability/Process/Adapted.lean
-  mathlib4_pr: 5205
+  mathlib4_pr: 5213
   ported: false
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
@@ -17740,7 +17744,21 @@ probability.process.filtration:
 probability.process.hitting_time:
   ported: false
 probability.process.stopping:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Probability/Process/Stopping.lean
+  mathlib4_pr: 5213
   ported: false
+  source:
+    commit: ba074af83b6cf54c3104e59402b39410ddbd6dca
+    repo: leanprover-community/mathlib
 probability.strong_law:
   ported: false
 probability.variance:

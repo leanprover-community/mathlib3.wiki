@@ -2656,10 +2656,10 @@ probability.probability_mass_function.basic: Yes mathlib4#3865 4ac69b290818724c1
 probability.probability_mass_function.constructions: Yes mathlib4#3928 4ac69b290818724c159de091daa3acd31da0ee6d
 probability.probability_mass_function.monad: Yes mathlib4#3876 4ac69b290818724c159de091daa3acd31da0ee6d
 probability.probability_mass_function.uniform: Yes mathlib4#4463 e50b8c261b0a000b806ec0e1356b41945eda61f7
-probability.process.adapted: No mathlib4#5205 f2ce6086713c78a7f880485f7917ea547a215982
+probability.process.adapted: No mathlib4#5213 f2ce6086713c78a7f880485f7917ea547a215982
 probability.process.filtration: Yes mathlib4#5195 f2ce6086713c78a7f880485f7917ea547a215982
 probability.process.hitting_time: 'No'
-probability.process.stopping: 'No'
+probability.process.stopping: No mathlib4#5213 ba074af83b6cf54c3104e59402b39410ddbd6dca
 probability.strong_law: 'No'
 probability.variance: No mathlib4#5200 f0c8bf9245297a541f468be517f1bde6195105e9
 pseudoelement: No mathlib4#5209 328375597f2c0dd00522d9c2e5a33b6a6128feeb
