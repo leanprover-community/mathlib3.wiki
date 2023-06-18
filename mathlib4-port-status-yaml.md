@@ -13705,8 +13705,6 @@ imo.imo1962_q1:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Archive/Imo/Imo1962Q1.lean
   mathlib4_pr: 5210
   ported: false
@@ -13889,7 +13887,19 @@ imo.imo2013_q1:
 imo.imo2013_q5:
   ported: false
 imo.imo2019_q1:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Archive/Imo/Imo2019Q1.lean
+  mathlib4_pr: 5211
   ported: false
+  source:
+    commit: 308826471968962c6b59c7ff82a22757386603e3
+    repo: leanprover-community/mathlib
 imo.imo2019_q2:
   ported: false
 imo.imo2019_q4:
@@ -21253,8 +21263,6 @@ wiedijk_100_theorems.sum_of_prime_reciprocals_diverges:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Archive/Wiedijk100Theorems/SumOfPrimeReciprocalsDiverges.lean
   mathlib4_pr: 5208
   ported: false
