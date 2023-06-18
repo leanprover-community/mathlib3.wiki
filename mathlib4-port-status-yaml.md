@@ -18309,8 +18309,6 @@ ring_theory.is_adjoin_root:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/IsAdjoinRoot.lean
   mathlib4_pr: 5190
   ported: false
