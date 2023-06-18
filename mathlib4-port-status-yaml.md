@@ -13902,7 +13902,19 @@ imo.imo2013_q1:
     commit: 308826471968962c6b59c7ff82a22757386603e3
     repo: leanprover-community/mathlib
 imo.imo2013_q5:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Archive/Imo/Imo2013Q5.lean
+  mathlib4_pr: 5226
   ported: false
+  source:
+    commit: 308826471968962c6b59c7ff82a22757386603e3
+    repo: leanprover-community/mathlib
 imo.imo2019_q1:
   mathlib4_file: Archive/Imo/Imo2019Q1.lean
   mathlib4_pr: 5211
