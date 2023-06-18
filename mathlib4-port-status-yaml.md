@@ -13892,8 +13892,6 @@ imo.imo2019_q1:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Archive/Imo/Imo2019Q1.lean
   mathlib4_pr: 5211
   ported: false
@@ -21161,7 +21159,17 @@ wiedijk_100_theorems.area_of_a_circle:
     commit: 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
     repo: leanprover-community/mathlib
 wiedijk_100_theorems.ascending_descending_sequences:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Archive/Wiedijk100Theorems/AscendingDescendingSequences.lean
+  mathlib4_pr: 5212
   ported: false
+  source:
+    commit: 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
+    repo: leanprover-community/mathlib
 wiedijk_100_theorems.ballot_problem:
   labels:
   - color: cc317c
