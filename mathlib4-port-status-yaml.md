@@ -13831,8 +13831,8 @@ imo.imo2006_q5:
     repo: leanprover-community/mathlib
 imo.imo2008_q2:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Archive/Imo/Imo2008Q2.lean
@@ -17740,7 +17740,19 @@ probability.process.filtration:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 probability.process.hitting_time:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Probability/Process/HittingTime.lean
+  mathlib4_pr: 5222
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 probability.process.stopping:
   mathlib4_file: Mathlib/Probability/Process/Stopping.lean
   mathlib4_pr: 5213
