@@ -21226,7 +21226,17 @@ wiedijk_100_theorems.solution_of_cubic:
     commit: 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
     repo: leanprover-community/mathlib
 wiedijk_100_theorems.sum_of_prime_reciprocals_diverges:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Archive/Wiedijk100Theorems/SumOfPrimeReciprocalsDiverges.lean
+  mathlib4_pr: 5208
   ported: false
+  source:
+    commit: 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
+    repo: leanprover-community/mathlib
 zero_divisors_in_add_monoid_algebras:
   mathlib4_file: Counterexamples/ZeroDivisorsInAddMonoidAlgebras.lean
   mathlib4_pr: 5163
