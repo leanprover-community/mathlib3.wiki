@@ -2056,7 +2056,7 @@ imo.imo2005_q3: Yes mathlib4#5118 308826471968962c6b59c7ff82a22757386603e3
 imo.imo2005_q4: No mathlib4#5094 308826471968962c6b59c7ff82a22757386603e3
 imo.imo2006_q3: Yes mathlib4#5123 308826471968962c6b59c7ff82a22757386603e3
 imo.imo2006_q5: Yes mathlib4#5178 308826471968962c6b59c7ff82a22757386603e3
-imo.imo2008_q2: 'No'
+imo.imo2008_q2: No mathlib4#5206 5f25c089cb34db4db112556f23c50d12da81b297
 imo.imo2008_q3: 'No'
 imo.imo2008_q4: Yes mathlib4#5183 308826471968962c6b59c7ff82a22757386603e3
 imo.imo2011_q3: Yes mathlib4#5097 5f25c089cb34db4db112556f23c50d12da81b297
@@ -2656,7 +2656,7 @@ probability.probability_mass_function.basic: Yes mathlib4#3865 4ac69b290818724c1
 probability.probability_mass_function.constructions: Yes mathlib4#3928 4ac69b290818724c159de091daa3acd31da0ee6d
 probability.probability_mass_function.monad: Yes mathlib4#3876 4ac69b290818724c159de091daa3acd31da0ee6d
 probability.probability_mass_function.uniform: Yes mathlib4#4463 e50b8c261b0a000b806ec0e1356b41945eda61f7
-probability.process.adapted: 'No'
+probability.process.adapted: No mathlib4#5205 f2ce6086713c78a7f880485f7917ea547a215982
 probability.process.filtration: Yes mathlib4#5195 f2ce6086713c78a7f880485f7917ea547a215982
 probability.process.hitting_time: 'No'
 probability.process.stopping: 'No'

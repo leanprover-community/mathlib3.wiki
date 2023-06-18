@@ -13833,7 +13833,19 @@ imo.imo2006_q5:
     commit: 308826471968962c6b59c7ff82a22757386603e3
     repo: leanprover-community/mathlib
 imo.imo2008_q2:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Archive/Imo/Imo2008Q2.lean
+  mathlib4_pr: 5206
   ported: false
+  source:
+    commit: 5f25c089cb34db4db112556f23c50d12da81b297
+    repo: leanprover-community/mathlib
 imo.imo2008_q3:
   ported: false
 imo.imo2008_q4:
@@ -17689,7 +17701,19 @@ probability.probability_mass_function.uniform:
     commit: e50b8c261b0a000b806ec0e1356b41945eda61f7
     repo: leanprover-community/mathlib
 probability.process.adapted:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Probability/Process/Adapted.lean
+  mathlib4_pr: 5205
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 probability.process.filtration:
   mathlib4_file: Mathlib/Probability/Process/Filtration.lean
   mathlib4_pr: 5195
