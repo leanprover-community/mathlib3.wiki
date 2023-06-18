@@ -8785,11 +8785,13 @@ control.ulift:
     repo: leanprover-community/mathlib
 control.uliftable:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  mathlib4_file: Mathlib/Control/Uliftable.lean
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Control/ULiftable.lean
   mathlib4_pr: 5223
   ported: false
   source:
