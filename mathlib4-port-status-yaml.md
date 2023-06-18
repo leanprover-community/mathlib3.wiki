@@ -16330,8 +16330,8 @@ number_theory.legendre_symbol.add_character:
   ported: false
 number_theory.legendre_symbol.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/Basic.lean
@@ -17741,16 +17741,9 @@ probability.probability_mass_function.uniform:
     commit: e50b8c261b0a000b806ec0e1356b41945eda61f7
     repo: leanprover-community/mathlib
 probability.process.adapted:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Probability/Process/Adapted.lean
-  mathlib4_pr: 5215
-  ported: false
+  mathlib4_pr: 5205
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
@@ -21200,8 +21193,6 @@ wiedijk_100_theorems.ascending_descending_sequences:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Archive/Wiedijk100Theorems/AscendingDescendingSequences.lean
   mathlib4_pr: 5212
   ported: false
