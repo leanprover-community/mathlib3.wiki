@@ -13874,14 +13874,9 @@ imo.imo2013_q1:
 imo.imo2013_q5:
   ported: false
 imo.imo2019_q1:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Archive/Imo/Imo2019Q1.lean
   mathlib4_pr: 5211
-  ported: false
+  ported: true
   source:
     commit: 308826471968962c6b59c7ff82a22757386603e3
     repo: leanprover-community/mathlib
