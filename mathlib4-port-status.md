@@ -2385,7 +2385,7 @@ measure_theory.measure.vector_measure: Yes mathlib4#4016 70a4f2197832bceab57d7f4
 measure_theory.measure.with_density_vector_measure: Yes mathlib4#4715 d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
 measure_theory.pi_system: Yes mathlib4#2160 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 measure_theory.tactic: Yes mathlib4#3816 f0c8bf9245297a541f468be517f1bde6195105e9
-miu_language.basic: 'No'
+miu_language.basic: No mathlib4#5214 7e3fa4c114f6f12380cf3b181fd4bd03a2f05b79
 miu_language.decision_nec: 'No'
 miu_language.decision_suf: 'No'
 model_theory.basic: Yes mathlib4#2296 369525b73f229ccd76a6ec0e0e0bf2be57599768
@@ -2643,7 +2643,7 @@ probability.kernel.integral_comp_prod: No mathlib4#5140 c0d694db494dd4f9aa57f271
 probability.kernel.invariance: Yes mathlib4#5142 3b92d54a05ee592aa2c6181a4e76b1bb7cc45d0b
 probability.kernel.measurable_integral: Yes mathlib4#4884 28b2a92f2996d28e580450863c130955de0ed398
 probability.kernel.with_density: Yes mathlib4#5027 c0d694db494dd4f9aa57f2714b6e4c82b4ebc113
-probability.martingale.basic: 'No'
+probability.martingale.basic: No mathlib4#5215 ba074af83b6cf54c3104e59402b39410ddbd6dca
 probability.martingale.borel_cantelli: 'No'
 probability.martingale.centering: 'No'
 probability.martingale.convergence: 'No'
@@ -2656,10 +2656,10 @@ probability.probability_mass_function.basic: Yes mathlib4#3865 4ac69b290818724c1
 probability.probability_mass_function.constructions: Yes mathlib4#3928 4ac69b290818724c159de091daa3acd31da0ee6d
 probability.probability_mass_function.monad: Yes mathlib4#3876 4ac69b290818724c159de091daa3acd31da0ee6d
 probability.probability_mass_function.uniform: Yes mathlib4#4463 e50b8c261b0a000b806ec0e1356b41945eda61f7
-probability.process.adapted: No mathlib4#5213 f2ce6086713c78a7f880485f7917ea547a215982
+probability.process.adapted: No mathlib4#5215 f2ce6086713c78a7f880485f7917ea547a215982
 probability.process.filtration: Yes mathlib4#5195 f2ce6086713c78a7f880485f7917ea547a215982
 probability.process.hitting_time: 'No'
-probability.process.stopping: No mathlib4#5213 ba074af83b6cf54c3104e59402b39410ddbd6dca
+probability.process.stopping: No mathlib4#5215 ba074af83b6cf54c3104e59402b39410ddbd6dca
 probability.strong_law: 'No'
 probability.variance: No mathlib4#5200 f0c8bf9245297a541f468be517f1bde6195105e9
 pseudoelement: No mathlib4#5209 328375597f2c0dd00522d9c2e5a33b6a6128feeb

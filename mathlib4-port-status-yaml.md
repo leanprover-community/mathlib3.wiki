@@ -16029,7 +16029,17 @@ measure_theory.tactic:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
 miu_language.basic:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Archive/MiuLanguage/Basic.lean
+  mathlib4_pr: 5214
   ported: false
+  source:
+    commit: 7e3fa4c114f6f12380cf3b181fd4bd03a2f05b79
+    repo: leanprover-community/mathlib
 miu_language.decision_nec:
   ported: false
 miu_language.decision_suf:
@@ -17668,7 +17678,21 @@ probability.kernel.with_density:
     commit: c0d694db494dd4f9aa57f2714b6e4c82b4ebc113
     repo: leanprover-community/mathlib
 probability.martingale.basic:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Probability/Martingale/Basic.lean
+  mathlib4_pr: 5215
   ported: false
+  source:
+    commit: ba074af83b6cf54c3104e59402b39410ddbd6dca
+    repo: leanprover-community/mathlib
 probability.martingale.borel_cantelli:
   ported: false
 probability.martingale.centering:
@@ -17726,8 +17750,10 @@ probability.process.adapted:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Probability/Process/Adapted.lean
-  mathlib4_pr: 5213
+  mathlib4_pr: 5215
   ported: false
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
@@ -17749,8 +17775,10 @@ probability.process.stopping:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Probability/Process/Stopping.lean
-  mathlib4_pr: 5213
+  mathlib4_pr: 5215
   ported: false
   source:
     commit: ba074af83b6cf54c3104e59402b39410ddbd6dca
