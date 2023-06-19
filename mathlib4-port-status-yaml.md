@@ -15773,7 +15773,7 @@ measure_theory.integral.periodic:
   mathlib4_pr: 4815
   ported: false
   source:
-    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    commit: 9f55d0d4363ae59948c33864cbc52e0b12e0e8ce
     repo: leanprover-community/mathlib
 measure_theory.integral.riesz_markov_kakutani:
   mathlib4_file: Mathlib/MeasureTheory/Integral/RieszMarkovKakutani.lean
