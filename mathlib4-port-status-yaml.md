@@ -9303,8 +9303,8 @@ data.finset.pairwise:
   mathlib4_pr: 1624
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 5196
@@ -12110,8 +12110,8 @@ data.set.pairwise.basic:
   mathlib4_pr: 3117
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 5196
@@ -12124,8 +12124,8 @@ data.set.pairwise.lattice:
   mathlib4_pr: 3117
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 5196
@@ -12196,8 +12196,8 @@ data.set.prod:
   mathlib4_pr: 1004
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 5196
@@ -17481,8 +17481,8 @@ order.sup_indep:
   mathlib4_pr: 1627
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 5196
@@ -17682,7 +17682,19 @@ probability.martingale.basic:
 probability.martingale.borel_cantelli:
   ported: false
 probability.martingale.centering:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Probability/Martingale/Centering.lean
+  mathlib4_pr: 5252
   ported: false
+  source:
+    commit: bea6c853b6edbd15e9d0941825abd04d77933ed0
+    repo: leanprover-community/mathlib
 probability.martingale.convergence:
   ported: false
 probability.martingale.optional_sampling:
@@ -21217,10 +21229,10 @@ wiedijk_100_theorems.cubing_a_cube:
     repo: leanprover-community/mathlib
 wiedijk_100_theorems.friendship_graphs:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Archive/Wiedijk100Theorems/FriendshipGraphs.lean
   mathlib4_pr: 5189
   ported: false
