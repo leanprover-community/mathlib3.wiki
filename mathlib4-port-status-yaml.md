@@ -941,7 +941,7 @@ algebra.euclidean_domain.basic:
   mathlib4_pr: 919
   ported: true
   source:
-    commit: e8638a0fcaf73e4500469f368ef9494e495099b3
+    commit: bf9bbbcf0c1c1ead18280b0d010e417b10abb1b6
     repo: leanprover-community/mathlib
 algebra.euclidean_domain.defs:
   mathlib4_file: Mathlib/Algebra/EuclideanDomain/Defs.lean
@@ -2071,17 +2071,6 @@ algebra.opposites:
 algebra.order.absolute_value:
   mathlib4_file: Mathlib/Algebra/Order/AbsoluteValue.lean
   mathlib4_pr: 974
-  mathlib4_sync_prs:
-  - labels:
-    - color: cc317c
-      name: help-wanted
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
-    num: 1238
   ported: true
   source:
     commit: 0013240bce820e3096cebb7ccf6d17e3f35f77ca
@@ -2273,16 +2262,6 @@ algebra.order.hom.basic:
     - color: D4C5F9
       name: mathlib3-pair
     num: 3449
-  - labels:
-    - color: cc317c
-      name: help-wanted
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
-    num: 1238
   ported: true
   source:
     commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
@@ -12791,7 +12770,7 @@ field_theory.ratfunc:
   mathlib4_pr: 4293
   ported: true
   source:
-    commit: 67237461d7cbf410706a6a06f4d40cbb594c32dc
+    commit: bf9bbbcf0c1c1ead18280b0d010e417b10abb1b6
     repo: leanprover-community/mathlib
 field_theory.separable:
   mathlib4_file: Mathlib/FieldTheory/Separable.lean
@@ -16571,12 +16550,10 @@ number_theory.von_mangoldt:
     repo: leanprover-community/mathlib
 number_theory.well_approximable:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/NumberTheory/WellApproximable.lean
   mathlib4_pr: 5255
   ported: false
@@ -16930,17 +16907,11 @@ order.disjoint:
   mathlib4_pr: 773
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5194
-  - labels:
-    - color: D4C5F9
-      name: mathlib3-pair
-    - color: E35DA4
-      name: forward-port-placeholder
-    num: 3842
   ported: true
   source:
     commit: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
@@ -18081,7 +18052,7 @@ ring_theory.euclidean_domain:
   mathlib4_pr: 3017
   ported: true
   source:
-    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    commit: bf9bbbcf0c1c1ead18280b0d010e417b10abb1b6
     repo: leanprover-community/mathlib
 ring_theory.filtration:
   mathlib4_file: Mathlib/RingTheory/Filtration.lean
@@ -21246,14 +21217,9 @@ wiedijk_100_theorems.cubing_a_cube:
     commit: 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
     repo: leanprover-community/mathlib
 wiedijk_100_theorems.friendship_graphs:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Archive/Wiedijk100Theorems/FriendshipGraphs.lean
   mathlib4_pr: 5189
-  ported: false
+  ported: true
   source:
     commit: 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
     repo: leanprover-community/mathlib

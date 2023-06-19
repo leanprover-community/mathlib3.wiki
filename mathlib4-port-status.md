@@ -173,7 +173,7 @@ algebra.divisibility.basic: Yes mathlib4#833 e8638a0fcaf73e4500469f368ef9494e495
 algebra.divisibility.units: Yes mathlib4#848 e574b1a4e891376b0ef974b926da39e05da12a06
 algebra.dual_number: Yes mathlib4#2987 b8d2eaa69d69ce8f03179a5cda774fc0cde984e4
 algebra.dual_quaternion: Yes mathlib4#4225 536c256e5de12c1dc0352b6b60b44f3c6c5ef340
-algebra.euclidean_domain.basic: Yes mathlib4#919 e8638a0fcaf73e4500469f368ef9494e495099b3
+algebra.euclidean_domain.basic: Yes mathlib4#919 bf9bbbcf0c1c1ead18280b0d010e417b10abb1b6
 algebra.euclidean_domain.defs: Yes mathlib4#871 ee7b9f9a9ac2a8d9f04ea39bbfe6b1a3be053b38
 algebra.euclidean_domain.instances: Yes mathlib4#959 e1bccd6e40ae78370f01659715d3c948716e3b7e
 algebra.field.basic: Yes mathlib4#975 05101c3df9d9cfe9430edc205860c79b6d660102
@@ -1889,7 +1889,7 @@ field_theory.normal: Yes mathlib4#4856 9fb8964792b4237dac6200193a0d533f1b3f7423
 field_theory.perfect_closure: Yes mathlib4#2879 70fd9563a21e7b963887c9360bd29b2393e6225a
 field_theory.polynomial_galois_group: No mathlib4#5159 e3f4be1fcb5376c4948d7f095bec45350bfb9d1a
 field_theory.primitive_element: Yes mathlib4#5071 df76f43357840485b9d04ed5dee5ab115d420e87
-field_theory.ratfunc: Yes mathlib4#4293 67237461d7cbf410706a6a06f4d40cbb594c32dc
+field_theory.ratfunc: Yes mathlib4#4293 bf9bbbcf0c1c1ead18280b0d010e417b10abb1b6
 field_theory.separable: Yes mathlib4#4272 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 field_theory.separable_degree: Yes mathlib4#4287 d11893b411025250c8e61ff2f12ccbd7ee35ab15
 field_theory.splitting_field.construction: Yes mathlib4#4891 e3f4be1fcb5376c4948d7f095bec45350bfb9d1a
@@ -2709,7 +2709,7 @@ ring_theory.discrete_valuation_ring.tfae: Yes mathlib4#4825 f0c8bf9245297a541f46
 ring_theory.discriminant: 'No'
 ring_theory.eisenstein_criterion: Yes mathlib4#3283 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 ring_theory.etale: 'No'
-ring_theory.euclidean_domain: Yes mathlib4#3017 70fd9563a21e7b963887c9360bd29b2393e6225a
+ring_theory.euclidean_domain: Yes mathlib4#3017 bf9bbbcf0c1c1ead18280b0d010e417b10abb1b6
 ring_theory.filtration: Yes mathlib4#4488 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.finite_presentation: Yes mathlib4#3316 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 ring_theory.finite_type: Yes mathlib4#3241 bb168510ef455e9280a152e7f31673cabd3d7496
@@ -3172,7 +3172,7 @@ wiedijk_100_theorems.ascending_descending_sequences: Yes mathlib4#5212 5563b1b49
 wiedijk_100_theorems.ballot_problem: No mathlib4#5204 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
 wiedijk_100_theorems.birthday_problem: No mathlib4#5199 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
 wiedijk_100_theorems.cubing_a_cube: Yes mathlib4#5201 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
-wiedijk_100_theorems.friendship_graphs: No mathlib4#5189 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
+wiedijk_100_theorems.friendship_graphs: Yes mathlib4#5189 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
 wiedijk_100_theorems.herons_formula: Yes mathlib4#5177 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
 wiedijk_100_theorems.inverse_triangle_sum: Yes mathlib4#5172 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
 wiedijk_100_theorems.konigsberg: Yes mathlib4#5181 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
