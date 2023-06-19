@@ -5211,10 +5211,10 @@ analysis.quaternion:
     repo: leanprover-community/mathlib
 analysis.schwartz_space:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/SchwartzSpace.lean
   mathlib4_pr: 4762
   ported: false
@@ -13933,10 +13933,10 @@ imo.imo2020_q2:
     repo: leanprover-community/mathlib
 imo.imo2021_q1:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Archive/Imo/Imo2021Q1.lean
   mathlib4_pr: 5221
   ported: false
@@ -15590,8 +15590,6 @@ measure_theory.group.action:
     repo: leanprover-community/mathlib
 measure_theory.group.add_circle:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -15773,18 +15771,9 @@ measure_theory.integral.peak_function:
     commit: 13b0d72fd8533ba459ac66e9a885e35ffabb32b2
     repo: leanprover-community/mathlib
 measure_theory.integral.periodic:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Integral/Periodic.lean
-  mathlib4_pr: 5245
-  ported: false
+  mathlib4_pr: 4815
+  ported: true
   source:
     commit: 9f55d0d4363ae59948c33864cbc52e0b12e0e8ce
     repo: leanprover-community/mathlib
@@ -17677,10 +17666,10 @@ probability.kernel.disintegration:
   ported: false
 probability.kernel.integral_comp_prod:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Probability/Kernel/IntegralCompProd.lean
   mathlib4_pr: 5140
   ported: false
@@ -18318,10 +18307,10 @@ ring_theory.integrally_closed:
     repo: leanprover-community/mathlib
 ring_theory.is_adjoin_root:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/IsAdjoinRoot.lean
   mathlib4_pr: 5190
   ported: false
@@ -21221,10 +21210,10 @@ wiedijk_100_theorems.area_of_a_circle:
     repo: leanprover-community/mathlib
 wiedijk_100_theorems.ascending_descending_sequences:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Archive/Wiedijk100Theorems/AscendingDescendingSequences.lean
   mathlib4_pr: 5212
   ported: false
