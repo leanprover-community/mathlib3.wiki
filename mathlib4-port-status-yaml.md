@@ -13792,8 +13792,8 @@ imo.imo1994_q1:
     repo: leanprover-community/mathlib
 imo.imo1998_q2:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Archive/Imo/Imo1998Q2.lean
@@ -13894,14 +13894,9 @@ imo.imo2013_q1:
     commit: 308826471968962c6b59c7ff82a22757386603e3
     repo: leanprover-community/mathlib
 imo.imo2013_q5:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Archive/Imo/Imo2013Q5.lean
   mathlib4_pr: 5226
-  ported: false
+  ported: true
   source:
     commit: 308826471968962c6b59c7ff82a22757386603e3
     repo: leanprover-community/mathlib
@@ -15581,14 +15576,9 @@ measure_theory.group.action:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 measure_theory.group.add_circle:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Group/AddCircle.lean
   mathlib4_pr: 5245
-  ported: false
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
@@ -16339,7 +16329,17 @@ number_theory.frobenius_number:
 number_theory.function_field:
   ported: false
 number_theory.kummer_dedekind:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/NumberTheory/KummerDedekind.lean
+  mathlib4_pr: 5249
   ported: false
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 number_theory.l_series:
   mathlib4_file: Mathlib/NumberTheory/LSeries.lean
   mathlib4_pr: 4495
@@ -21290,10 +21290,10 @@ wiedijk_100_theorems.perfect_numbers:
     repo: leanprover-community/mathlib
 wiedijk_100_theorems.solution_of_cubic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Archive/Wiedijk100Theorems/SolutionOfCubic.lean
   mathlib4_pr: 5203
   ported: false

@@ -2062,7 +2062,7 @@ imo.imo2008_q4: Yes mathlib4#5183 308826471968962c6b59c7ff82a22757386603e3
 imo.imo2011_q3: Yes mathlib4#5097 5f25c089cb34db4db112556f23c50d12da81b297
 imo.imo2011_q5: Yes mathlib4#5095 5f25c089cb34db4db112556f23c50d12da81b297
 imo.imo2013_q1: Yes mathlib4#5186 308826471968962c6b59c7ff82a22757386603e3
-imo.imo2013_q5: No mathlib4#5226 308826471968962c6b59c7ff82a22757386603e3
+imo.imo2013_q5: Yes mathlib4#5226 308826471968962c6b59c7ff82a22757386603e3
 imo.imo2019_q1: Yes mathlib4#5211 308826471968962c6b59c7ff82a22757386603e3
 imo.imo2019_q2: 'No'
 imo.imo2019_q4: Yes mathlib4#5149 308826471968962c6b59c7ff82a22757386603e3
@@ -2319,7 +2319,7 @@ measure_theory.function.strongly_measurable.inner: Yes mathlib4#4371 46b633fd842
 measure_theory.function.strongly_measurable.lp: Yes mathlib4#4578 f2ce6086713c78a7f880485f7917ea547a215982
 measure_theory.function.uniform_integrable: Yes mathlib4#4577 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
 measure_theory.group.action: Yes mathlib4#4431 f2ce6086713c78a7f880485f7917ea547a215982
-measure_theory.group.add_circle: No mathlib4#5245 f2ce6086713c78a7f880485f7917ea547a215982
+measure_theory.group.add_circle: Yes mathlib4#5245 f2ce6086713c78a7f880485f7917ea547a215982
 measure_theory.group.arithmetic: Yes mathlib4#3823 a75898643b2d774cced9ae7c0b28c21663b99666
 measure_theory.group.fundamental_domain: Yes mathlib4#4740 eb810cf549db839dadf13353dbe69bac55acdbbc
 measure_theory.group.geometry_of_numbers: Yes mathlib4#4915 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
@@ -2430,7 +2430,7 @@ number_theory.fermat4: Yes mathlib4#3064 10b4e499f43088dd3bb7b5796184ad5216648ab
 number_theory.fermat_psp: Yes mathlib4#4605 c0439b4877c24a117bfdd9e32faf62eee9b115eb
 number_theory.frobenius_number: Yes mathlib4#1719 1126441d6bccf98c81214a0780c73d499f6721fe
 number_theory.function_field: 'No'
-number_theory.kummer_dedekind: 'No'
+number_theory.kummer_dedekind: No mathlib4#5249 f0c8bf9245297a541f468be517f1bde6195105e9
 number_theory.l_series: Yes mathlib4#4495 32253a1a1071173b33dc7d6a218cf722c6feb514
 number_theory.legendre_symbol.add_character: 'No'
 number_theory.legendre_symbol.basic: Yes mathlib4#5197 5b2fe80501ff327b9109fb09b7cc8c325cd0d7d9
