@@ -21288,8 +21288,8 @@ wiedijk_100_theorems.perfect_numbers:
     repo: leanprover-community/mathlib
 wiedijk_100_theorems.solution_of_cubic:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Archive/Wiedijk100Theorems/SolutionOfCubic.lean
