@@ -7312,14 +7312,9 @@ category_theory.monoidal.internal.limits:
     commit: 12921e9eaa574d0087ae4856860e6dda8690a438
     repo: leanprover-community/mathlib
 category_theory.monoidal.internal.types:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Internal/Types.lean
   mathlib4_pr: 5253
-  ported: false
+  ported: true
   source:
     commit: 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
     repo: leanprover-community/mathlib
@@ -16311,14 +16306,9 @@ number_theory.frobenius_number:
 number_theory.function_field:
   ported: false
 number_theory.kummer_dedekind:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/KummerDedekind.lean
   mathlib4_pr: 5249
-  ported: false
+  ported: true
   source:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib

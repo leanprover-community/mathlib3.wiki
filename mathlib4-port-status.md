@@ -1100,7 +1100,7 @@ category_theory.monoidal.functorial: Yes mathlib4#2504 73dd4b5411ec8fafb18a9d77c
 category_theory.monoidal.internal.Module: 'No'
 category_theory.monoidal.internal.functor_category: Yes mathlib4#5093 f153a85a8dc0a96ce9133fed69e34df72f7f191f
 category_theory.monoidal.internal.limits: Yes mathlib4#5150 12921e9eaa574d0087ae4856860e6dda8690a438
-category_theory.monoidal.internal.types: No mathlib4#5253 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
+category_theory.monoidal.internal.types: Yes mathlib4#5253 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
 category_theory.monoidal.limits: Yes mathlib4#4956 744d59af0b28d0c42f631038627df9b85ae1d1ce
 category_theory.monoidal.linear: Yes mathlib4#3112 986c4d5761f938b2e1c43c01f001b6d9d88c2055
 category_theory.monoidal.natural_transformation: Yes mathlib4#2466 d047eb4671130d5998b185e49a0443a0d2e9b191
@@ -2430,7 +2430,7 @@ number_theory.fermat4: Yes mathlib4#3064 10b4e499f43088dd3bb7b5796184ad5216648ab
 number_theory.fermat_psp: Yes mathlib4#4605 c0439b4877c24a117bfdd9e32faf62eee9b115eb
 number_theory.frobenius_number: Yes mathlib4#1719 1126441d6bccf98c81214a0780c73d499f6721fe
 number_theory.function_field: 'No'
-number_theory.kummer_dedekind: No mathlib4#5249 f0c8bf9245297a541f468be517f1bde6195105e9
+number_theory.kummer_dedekind: Yes mathlib4#5249 f0c8bf9245297a541f468be517f1bde6195105e9
 number_theory.l_series: Yes mathlib4#4495 32253a1a1071173b33dc7d6a218cf722c6feb514
 number_theory.legendre_symbol.add_character: 'No'
 number_theory.legendre_symbol.basic: Yes mathlib4#5197 5b2fe80501ff327b9109fb09b7cc8c325cd0d7d9
