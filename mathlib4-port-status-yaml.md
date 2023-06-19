@@ -16038,8 +16038,6 @@ miu_language.basic:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Archive/MiuLanguage/Basic.lean
   mathlib4_pr: 5214
   ported: false
