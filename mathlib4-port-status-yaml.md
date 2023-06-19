@@ -17672,7 +17672,12 @@ probability.martingale.basic:
 probability.martingale.borel_cantelli:
   ported: false
 probability.martingale.centering:
-  ported: false
+  mathlib4_file: Mathlib/Probability/Martingale/Centering.lean
+  mathlib4_pr: 5252
+  ported: true
+  source:
+    commit: bea6c853b6edbd15e9d0941825abd04d77933ed0
+    repo: leanprover-community/mathlib
 probability.martingale.convergence:
   ported: false
 probability.martingale.optional_sampling:
