@@ -18510,6 +18510,8 @@ ring_theory.non_zero_divisors:
     repo: leanprover-community/mathlib
 ring_theory.norm:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   - color: E96E5B
