@@ -15589,7 +15589,21 @@ measure_theory.group.action:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 measure_theory.group.add_circle:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/MeasureTheory/Group/AddCircle.lean
+  mathlib4_pr: 5245
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 measure_theory.group.arithmetic:
   mathlib4_file: Mathlib/MeasureTheory/Group/Arithmetic.lean
   mathlib4_pr: 3823
@@ -15760,12 +15774,16 @@ measure_theory.integral.peak_function:
     repo: leanprover-community/mathlib
 measure_theory.integral.periodic:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/MeasureTheory/Integral/Periodic.lean
-  mathlib4_pr: 4815
+  mathlib4_pr: 5245
   ported: false
   source:
     commit: 9f55d0d4363ae59948c33864cbc52e0b12e0e8ce
@@ -17692,10 +17710,10 @@ probability.kernel.with_density:
     repo: leanprover-community/mathlib
 probability.martingale.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Probability/Martingale/Basic.lean
   mathlib4_pr: 5215
   ported: false
@@ -17767,10 +17785,10 @@ probability.process.filtration:
     repo: leanprover-community/mathlib
 probability.process.hitting_time:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Probability/Process/HittingTime.lean
   mathlib4_pr: 5222
   ported: false

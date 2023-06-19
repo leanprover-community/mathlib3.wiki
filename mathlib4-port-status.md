@@ -2319,7 +2319,7 @@ measure_theory.function.strongly_measurable.inner: Yes mathlib4#4371 46b633fd842
 measure_theory.function.strongly_measurable.lp: Yes mathlib4#4578 f2ce6086713c78a7f880485f7917ea547a215982
 measure_theory.function.uniform_integrable: Yes mathlib4#4577 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
 measure_theory.group.action: Yes mathlib4#4431 f2ce6086713c78a7f880485f7917ea547a215982
-measure_theory.group.add_circle: 'No'
+measure_theory.group.add_circle: No mathlib4#5245 f2ce6086713c78a7f880485f7917ea547a215982
 measure_theory.group.arithmetic: Yes mathlib4#3823 a75898643b2d774cced9ae7c0b28c21663b99666
 measure_theory.group.fundamental_domain: Yes mathlib4#4740 eb810cf549db839dadf13353dbe69bac55acdbbc
 measure_theory.group.geometry_of_numbers: Yes mathlib4#4915 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
@@ -2344,7 +2344,7 @@ measure_theory.integral.lebesgue: Yes mathlib4#4058 bf6a01357ff5684b1ebcd0f1a13b
 measure_theory.integral.lebesgue_normed_space: Yes mathlib4#4189 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.integral.mean_inequalities: Yes mathlib4#4337 13bf7613c96a9fd66a81b9020a82cad9a6ea1fcf
 measure_theory.integral.peak_function: Yes mathlib4#4772 13b0d72fd8533ba459ac66e9a885e35ffabb32b2
-measure_theory.integral.periodic: No mathlib4#4815 9f55d0d4363ae59948c33864cbc52e0b12e0e8ce
+measure_theory.integral.periodic: No mathlib4#5245 9f55d0d4363ae59948c33864cbc52e0b12e0e8ce
 measure_theory.integral.riesz_markov_kakutani: Yes mathlib4#4195 b2ff9a3d7a15fd5b0f060b135421d6a89a999c2f
 measure_theory.integral.set_integral: Yes mathlib4#4690 24e0c85412ff6adbeca08022c25ba4876eedf37a
 measure_theory.integral.set_to_l1: Yes mathlib4#4579 f2ce6086713c78a7f880485f7917ea547a215982
