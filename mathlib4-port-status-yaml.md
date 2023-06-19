@@ -10841,10 +10841,8 @@ data.nat.multiplicity:
     repo: leanprover-community/mathlib
 data.nat.nth:
   labels:
-  - color: ee0701
-    name: bug
-  - color: e899cd
-    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Nat/Nth.lean
