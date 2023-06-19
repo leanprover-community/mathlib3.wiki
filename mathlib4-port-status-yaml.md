@@ -16310,10 +16310,12 @@ number_theory.function_field:
   ported: false
 number_theory.kummer_dedekind:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/NumberTheory/KummerDedekind.lean
   mathlib4_pr: 5249
   ported: false
@@ -18515,6 +18517,11 @@ ring_theory.non_zero_divisors:
     commit: 1126441d6bccf98c81214a0780c73d499f6721fe
     repo: leanprover-community/mathlib
 ring_theory.norm:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Norm.lean
   mathlib4_pr: 5262
   ported: false
