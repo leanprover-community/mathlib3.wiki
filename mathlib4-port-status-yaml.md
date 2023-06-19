@@ -4402,6 +4402,13 @@ analysis.convolution:
     commit: f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
     repo: leanprover-community/mathlib
 analysis.fourier.add_circle:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Fourier/AddCircle.lean
   mathlib4_pr: 5273
   ported: false
@@ -9293,6 +9300,8 @@ data.finset.pairwise:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5196
@@ -12102,6 +12111,8 @@ data.set.pairwise.basic:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5196
@@ -12116,6 +12127,8 @@ data.set.pairwise.lattice:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5196
@@ -12188,6 +12201,8 @@ data.set.prod:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5196
@@ -17462,6 +17477,8 @@ order.sup_indep:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5196
