@@ -2777,7 +2777,7 @@ ring_theory.nilpotent: Yes mathlib4#2829 da420a8c6dd5bdfb85c4ced85c34388f633bc6f
 ring_theory.noetherian: Yes mathlib4#2976 210657c4ea4a4a7b234392f70a3a2a83346dfa90
 ring_theory.non_unital_subsemiring.basic: Yes mathlib4#1774 b915e9392ecb2a861e1e766f0e1df6ac481188ca
 ring_theory.non_zero_divisors: Yes mathlib4#1717 1126441d6bccf98c81214a0780c73d499f6721fe
-ring_theory.norm: 'No'
+ring_theory.norm: No mathlib4#5262 fecd3520d2a236856f254f27714b80dcfe28ea57
 ring_theory.nullstellensatz: 'No'
 ring_theory.ore_localization.basic: Yes mathlib4#1964 861a26926586cd46ff80264d121cdb6fa0e35cc1
 ring_theory.ore_localization.ore_set: Yes mathlib4#1266 422e70f7ce183d2900c586a8cda8381e788a0c62

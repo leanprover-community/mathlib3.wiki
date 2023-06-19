@@ -18515,7 +18515,12 @@ ring_theory.non_zero_divisors:
     commit: 1126441d6bccf98c81214a0780c73d499f6721fe
     repo: leanprover-community/mathlib
 ring_theory.norm:
+  mathlib4_file: Mathlib/RingTheory/Norm.lean
+  mathlib4_pr: 5262
   ported: false
+  source:
+    commit: fecd3520d2a236856f254f27714b80dcfe28ea57
+    repo: leanprover-community/mathlib
 ring_theory.nullstellensatz:
   ported: false
 ring_theory.ore_localization.basic:
