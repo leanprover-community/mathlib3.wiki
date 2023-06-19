@@ -16312,10 +16312,10 @@ number_theory.function_field:
   ported: false
 number_theory.kummer_dedekind:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/KummerDedekind.lean
   mathlib4_pr: 5249
   ported: false
