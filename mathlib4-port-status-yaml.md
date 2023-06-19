@@ -16051,6 +16051,8 @@ miu_language.basic:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Archive/MiuLanguage/Basic.lean
   mathlib4_pr: 5214
   ported: false
@@ -17694,7 +17696,19 @@ probability.martingale.centering:
 probability.martingale.convergence:
   ported: false
 probability.martingale.optional_sampling:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Probability/Martingale/OptionalSampling.lean
+  mathlib4_pr: 5247
   ported: false
+  source:
+    commit: ba074af83b6cf54c3104e59402b39410ddbd6dca
+    repo: leanprover-community/mathlib
 probability.martingale.optional_stopping:
   ported: false
 probability.martingale.upcrossing:
@@ -21189,6 +21203,8 @@ wiedijk_100_theorems.ballot_problem:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Archive/Wiedijk100Theorems/BallotProblem.lean
   mathlib4_pr: 5204
   ported: false
@@ -21201,6 +21217,8 @@ wiedijk_100_theorems.birthday_problem:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Archive/Wiedijk100Theorems/BirthdayProblem.lean
   mathlib4_pr: 5199
   ported: false
@@ -21225,6 +21243,8 @@ wiedijk_100_theorems.friendship_graphs:
     name: mathlib-port
   - color: 06e039
     name: ready-to-merge
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Archive/Wiedijk100Theorems/FriendshipGraphs.lean
   mathlib4_pr: 5189
   ported: false
