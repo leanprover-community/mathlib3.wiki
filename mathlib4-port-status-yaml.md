@@ -3494,6 +3494,8 @@ analysis.asymptotics.theta:
     repo: leanprover-community/mathlib
 analysis.bounded_variation:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: e899cd
     name: WIP
   - color: 006B75
