@@ -13893,10 +13893,10 @@ imo.imo2013_q1:
     repo: leanprover-community/mathlib
 imo.imo2013_q5:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Archive/Imo/Imo2013Q5.lean
   mathlib4_pr: 5226
   ported: false
@@ -15585,10 +15585,10 @@ measure_theory.group.action:
     repo: leanprover-community/mathlib
 measure_theory.group.add_circle:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/MeasureTheory/Group/AddCircle.lean
   mathlib4_pr: 5245
   ported: false
@@ -21219,10 +21219,10 @@ wiedijk_100_theorems.birthday_problem:
     repo: leanprover-community/mathlib
 wiedijk_100_theorems.cubing_a_cube:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Archive/Wiedijk100Theorems/CubingACube.lean
   mathlib4_pr: 5201
   ported: false
@@ -21231,10 +21231,10 @@ wiedijk_100_theorems.cubing_a_cube:
     repo: leanprover-community/mathlib
 wiedijk_100_theorems.friendship_graphs:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Archive/Wiedijk100Theorems/FriendshipGraphs.lean
   mathlib4_pr: 5189
   ported: false
