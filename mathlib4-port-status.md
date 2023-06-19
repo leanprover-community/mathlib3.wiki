@@ -2067,7 +2067,7 @@ imo.imo2019_q1: Yes mathlib4#5211 308826471968962c6b59c7ff82a22757386603e3
 imo.imo2019_q2: 'No'
 imo.imo2019_q4: Yes mathlib4#5149 308826471968962c6b59c7ff82a22757386603e3
 imo.imo2020_q2: Yes mathlib4#5135 5f25c089cb34db4db112556f23c50d12da81b297
-imo.imo2021_q1: No mathlib4#5221 308826471968962c6b59c7ff82a22757386603e3
+imo.imo2021_q1: 'No'
 information_theory.hamming: Yes mathlib4#2891 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 lean_core..basic: 'No'
 lean_core..decision_nec: 'No'
@@ -3168,7 +3168,7 @@ topology.vector_bundle.constructions: Yes mathlib4#4207 be2c24f56783935652cefffb
 topology.vector_bundle.hom: No mathlib4#4514 f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
 wiedijk_100_theorems.abel_ruffini: 'No'
 wiedijk_100_theorems.area_of_a_circle: Yes mathlib4#5114 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
-wiedijk_100_theorems.ascending_descending_sequences: No mathlib4#5212 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
+wiedijk_100_theorems.ascending_descending_sequences: 'No'
 wiedijk_100_theorems.ballot_problem: No mathlib4#5204 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
 wiedijk_100_theorems.birthday_problem: No mathlib4#5199 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
 wiedijk_100_theorems.cubing_a_cube: No mathlib4#5201 5563b1b49e86e135e8c7b556da5ad2f5ff881cad

@@ -13927,17 +13927,7 @@ imo.imo2020_q2:
     commit: 5f25c089cb34db4db112556f23c50d12da81b297
     repo: leanprover-community/mathlib
 imo.imo2021_q1:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Archive/Imo/Imo2021Q1.lean
-  mathlib4_pr: 5221
   ported: false
-  source:
-    commit: 308826471968962c6b59c7ff82a22757386603e3
-    repo: leanprover-community/mathlib
 information_theory.hamming:
   mathlib4_file: Mathlib/InformationTheory/Hamming.lean
   mathlib4_pr: 2891
@@ -21182,17 +21172,7 @@ wiedijk_100_theorems.area_of_a_circle:
     commit: 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
     repo: leanprover-community/mathlib
 wiedijk_100_theorems.ascending_descending_sequences:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Archive/Wiedijk100Theorems/AscendingDescendingSequences.lean
-  mathlib4_pr: 5212
   ported: false
-  source:
-    commit: 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
-    repo: leanprover-community/mathlib
 wiedijk_100_theorems.ballot_problem:
   labels:
   - color: cc317c
