@@ -4404,7 +4404,12 @@ analysis.convolution:
     commit: f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
     repo: leanprover-community/mathlib
 analysis.fourier.add_circle:
+  mathlib4_file: Mathlib/Analysis/Fourier/AddCircle.lean
+  mathlib4_pr: 5273
   ported: false
+  source:
+    commit: 8f9fea08977f7e450770933ee6abb20733b47c92
+    repo: leanprover-community/mathlib
 analysis.fourier.fourier_transform:
   mathlib4_file: Mathlib/Analysis/Fourier/FourierTransform.lean
   mathlib4_pr: 4927
