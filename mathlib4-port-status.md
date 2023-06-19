@@ -2479,7 +2479,7 @@ number_theory.ramification_inertia: Yes mathlib4#4795 039a089d2a4b93c761b234f3e5
 number_theory.sum_four_squares: Yes mathlib4#4604 bd9851ca476957ea4549eb19b40e7b5ade9428cc
 number_theory.sum_two_squares: 'No'
 number_theory.von_mangoldt: Yes mathlib4#4494 c946d6097a6925ad16d7ec55677bbc977f9846de
-number_theory.well_approximable: No mathlib4#5255 f0c8bf9245297a541f468be517f1bde6195105e9
+number_theory.well_approximable: 'No'
 number_theory.wilson: Yes mathlib4#4970 c471da714c044131b90c133701e51b877c246677
 number_theory.zeta_function: 'No'
 number_theory.zeta_values: 'No'

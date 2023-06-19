@@ -16549,17 +16549,7 @@ number_theory.von_mangoldt:
     commit: c946d6097a6925ad16d7ec55677bbc977f9846de
     repo: leanprover-community/mathlib
 number_theory.well_approximable:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/NumberTheory/WellApproximable.lean
-  mathlib4_pr: 5255
   ported: false
-  source:
-    commit: f0c8bf9245297a541f468be517f1bde6195105e9
-    repo: leanprover-community/mathlib
 number_theory.wilson:
   mathlib4_file: Mathlib/NumberTheory/Wilson.lean
   mathlib4_pr: 4970
@@ -16905,13 +16895,6 @@ order.directed:
 order.disjoint:
   mathlib4_file: Mathlib/Order/Disjoint.lean
   mathlib4_pr: 773
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5194
   ported: true
   source:
     commit: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
