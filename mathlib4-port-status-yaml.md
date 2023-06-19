@@ -7305,8 +7305,6 @@ category_theory.monoidal.internal.limits:
     repo: leanprover-community/mathlib
 category_theory.monoidal.internal.types:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Internal/Types.lean
@@ -10843,6 +10841,10 @@ data.nat.multiplicity:
     repo: leanprover-community/mathlib
 data.nat.nth:
   labels:
+  - color: ee0701
+    name: bug
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Nat/Nth.lean
@@ -17670,17 +17672,7 @@ probability.martingale.basic:
 probability.martingale.borel_cantelli:
   ported: false
 probability.martingale.centering:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/Probability/Martingale/Centering.lean
-  mathlib4_pr: 5252
   ported: false
-  source:
-    commit: bea6c853b6edbd15e9d0941825abd04d77933ed0
-    repo: leanprover-community/mathlib
 probability.martingale.convergence:
   ported: false
 probability.martingale.optional_sampling:
