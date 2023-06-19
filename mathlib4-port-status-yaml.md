@@ -21241,12 +21241,12 @@ wiedijk_100_theorems.cubing_a_cube:
     repo: leanprover-community/mathlib
 wiedijk_100_theorems.friendship_graphs:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Archive/Wiedijk100Theorems/FriendshipGraphs.lean
   mathlib4_pr: 5189
   ported: false
