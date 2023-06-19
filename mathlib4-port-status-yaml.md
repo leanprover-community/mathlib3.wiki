@@ -21244,8 +21244,8 @@ wiedijk_100_theorems.birthday_problem:
     repo: leanprover-community/mathlib
 wiedijk_100_theorems.cubing_a_cube:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Archive/Wiedijk100Theorems/CubingACube.lean
