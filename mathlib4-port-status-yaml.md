@@ -3002,8 +3002,8 @@ algebraic_geometry.AffineScheme:
   ported: false
 algebraic_geometry.Gamma_Spec_adjunction:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicGeometry/GammaSpecAdjunction.lean
@@ -7315,6 +7315,8 @@ category_theory.monoidal.internal.types:
   labels:
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Internal/Types.lean
   mathlib4_pr: 5253
   ported: false
@@ -18628,8 +18630,8 @@ ring_theory.polynomial.gauss_lemma:
   mathlib4_pr: 5069
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: f9d0c4
+      name: awaiting-author
     - color: D4C5F9
       name: mathlib3-pair
     num: 5112
