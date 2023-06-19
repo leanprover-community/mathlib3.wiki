@@ -3044,7 +3044,15 @@ algebraic_geometry.locally_ringed_space:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
 algebraic_geometry.locally_ringed_space.has_colimits:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/AlgebraicGeometry/LocallyRingedSpace/HasColimits.lean
+  mathlib4_pr: 5260
   ported: false
+  source:
+    commit: 533f62f4dd62a5aad24a04326e6e787c8f7e98b1
+    repo: leanprover-community/mathlib
 algebraic_geometry.morphisms.basic:
   ported: false
 algebraic_geometry.morphisms.finite_type:
