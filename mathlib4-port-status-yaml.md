@@ -9298,7 +9298,7 @@ data.finset.pairwise:
   mathlib4_pr: 1624
   ported: true
   source:
-    commit: 9003f28797c0664a49e4179487267c494477d853
+    commit: c4c2ed622f43768eff32608d4a0f8a6cec1c047d
     repo: leanprover-community/mathlib
 data.finset.pi:
   mathlib4_file: Mathlib/Data/Finset/Pi.lean
@@ -12100,14 +12100,14 @@ data.set.pairwise.basic:
   mathlib4_pr: 3117
   ported: true
   source:
-    commit: c227d107bbada5d0d9d20287e3282c0a7f1651a0
+    commit: c4c2ed622f43768eff32608d4a0f8a6cec1c047d
     repo: leanprover-community/mathlib
 data.set.pairwise.lattice:
   mathlib4_file: Mathlib/Data/Set/Pairwise/Lattice.lean
   mathlib4_pr: 3117
   ported: true
   source:
-    commit: c227d107bbada5d0d9d20287e3282c0a7f1651a0
+    commit: c4c2ed622f43768eff32608d4a0f8a6cec1c047d
     repo: leanprover-community/mathlib
 data.set.pointwise.basic:
   mathlib4_file: Mathlib/Data/Set/Pointwise/Basic.lean
@@ -12172,7 +12172,7 @@ data.set.prod:
   mathlib4_pr: 1004
   ported: true
   source:
-    commit: 27f315c5591c84687852f816d8ef31fe103d03de
+    commit: c4c2ed622f43768eff32608d4a0f8a6cec1c047d
     repo: leanprover-community/mathlib
 data.set.semiring:
   mathlib4_file: Mathlib/Data/Set/Semiring.lean
@@ -17437,7 +17437,7 @@ order.sup_indep:
   mathlib4_pr: 1627
   ported: true
   source:
-    commit: 1c857a1f6798cb054be942199463c2cf904cb937
+    commit: c4c2ed622f43768eff32608d4a0f8a6cec1c047d
     repo: leanprover-community/mathlib
 order.symm_diff:
   mathlib4_file: Mathlib/Order/SymmDiff.lean
