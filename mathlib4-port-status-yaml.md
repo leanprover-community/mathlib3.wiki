@@ -939,13 +939,6 @@ algebra.dual_quaternion:
 algebra.euclidean_domain.basic:
   mathlib4_file: Mathlib/Algebra/EuclideanDomain/Basic.lean
   mathlib4_pr: 919
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5136
   ported: true
   source:
     commit: e8638a0fcaf73e4500469f368ef9494e495099b3
@@ -11509,8 +11502,6 @@ data.qpf.multivariate.constructions.cofix:
     name: mathlib-port
   - color: 33DBEC
     name: meta
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Data/QPF/Multivariate/Constructions/Cofix.lean
   mathlib4_pr: 2444
   ported: false
@@ -12798,13 +12789,6 @@ field_theory.primitive_element:
 field_theory.ratfunc:
   mathlib4_file: Mathlib/FieldTheory/RatFunc.lean
   mathlib4_pr: 4293
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5136
   ported: true
   source:
     commit: 67237461d7cbf410706a6a06f4d40cbb594c32dc
@@ -14252,6 +14236,15 @@ linear_algebra.eigenspace.is_alg_closed:
 linear_algebra.eigenspace.minpoly:
   mathlib4_file: Mathlib/LinearAlgebra/Eigenspace/Minpoly.lean
   mathlib4_pr: 4861
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: acff3f
+      name: easy
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5254
   ported: true
   source:
     commit: 8efcf8022aac8e01df8d302dcebdbc25d6a886c8
@@ -16577,7 +16570,19 @@ number_theory.von_mangoldt:
     commit: c946d6097a6925ad16d7ec55677bbc977f9846de
     repo: leanprover-community/mathlib
 number_theory.well_approximable:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/NumberTheory/WellApproximable.lean
+  mathlib4_pr: 5255
   ported: false
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 number_theory.wilson:
   mathlib4_file: Mathlib/NumberTheory/Wilson.lean
   mathlib4_pr: 4970
@@ -17695,12 +17700,10 @@ probability.martingale.borel_cantelli:
   ported: false
 probability.martingale.centering:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Probability/Martingale/Centering.lean
   mathlib4_pr: 5252
   ported: false
@@ -18076,13 +18079,6 @@ ring_theory.etale:
 ring_theory.euclidean_domain:
   mathlib4_file: Mathlib/RingTheory/EuclideanDomain.lean
   mathlib4_pr: 3017
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5136
   ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
@@ -18909,7 +18905,17 @@ ring_theory.tensor_product:
     commit: 69b2e97a276619372b19cf80fc1e91b05ae2baa4
     repo: leanprover-community/mathlib
 ring_theory.trace:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Trace.lean
+  mathlib4_pr: 5256
   ported: false
+  source:
+    commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
+    repo: leanprover-community/mathlib
 ring_theory.unique_factorization_domain:
   mathlib4_file: Mathlib/RingTheory/UniqueFactorizationDomain.lean
   mathlib4_pr: 3003

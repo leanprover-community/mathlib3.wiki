@@ -2479,7 +2479,7 @@ number_theory.ramification_inertia: Yes mathlib4#4795 039a089d2a4b93c761b234f3e5
 number_theory.sum_four_squares: Yes mathlib4#4604 bd9851ca476957ea4549eb19b40e7b5ade9428cc
 number_theory.sum_two_squares: 'No'
 number_theory.von_mangoldt: Yes mathlib4#4494 c946d6097a6925ad16d7ec55677bbc977f9846de
-number_theory.well_approximable: 'No'
+number_theory.well_approximable: No mathlib4#5255 f0c8bf9245297a541f468be517f1bde6195105e9
 number_theory.wilson: Yes mathlib4#4970 c471da714c044131b90c133701e51b877c246677
 number_theory.zeta_function: 'No'
 number_theory.zeta_values: 'No'
@@ -2829,7 +2829,7 @@ ring_theory.subring.pointwise: Yes mathlib4#2212 dc6c365e751e34d100e80fe6e314c3c
 ring_theory.subsemiring.basic: Yes mathlib4#1862 b915e9392ecb2a861e1e766f0e1df6ac481188ca
 ring_theory.subsemiring.pointwise: Yes mathlib4#1983 59694bd07f0a39c5beccba34bd9f413a160782bf
 ring_theory.tensor_product: Yes mathlib4#4004 69b2e97a276619372b19cf80fc1e91b05ae2baa4
-ring_theory.trace: 'No'
+ring_theory.trace: No mathlib4#5256 3e068ece210655b7b9a9477c3aff38a492400aa1
 ring_theory.unique_factorization_domain: Yes mathlib4#3003 570e9f4877079b3a923135b3027ac3be8695ab8c
 ring_theory.valuation.basic: Yes mathlib4#2846 2196ab363eb097c008d4497125e0dde23fb36db2
 ring_theory.valuation.extend_to_localization: Yes mathlib4#4130 64b3576ff5bbac1387223e93988368644fcbcd7e
