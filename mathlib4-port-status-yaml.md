@@ -12529,10 +12529,10 @@ dynamics.circle.rotation_number.translation_number:
     repo: leanprover-community/mathlib
 dynamics.ergodic.add_circle:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Dynamics/Ergodic/AddCircle.lean
   mathlib4_pr: 5251
   ported: false
