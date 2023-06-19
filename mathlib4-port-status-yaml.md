@@ -7332,7 +7332,17 @@ category_theory.monoidal.internal.limits:
     commit: 12921e9eaa574d0087ae4856860e6dda8690a438
     repo: leanprover-community/mathlib
 category_theory.monoidal.internal.types:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Internal/Types.lean
+  mathlib4_pr: 5253
   ported: false
+  source:
+    commit: 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
+    repo: leanprover-community/mathlib
 category_theory.monoidal.limits:
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Limits.lean
   mathlib4_pr: 4956
@@ -11493,12 +11503,14 @@ data.qpf.multivariate.basic:
     repo: leanprover-community/mathlib
 data.qpf.multivariate.constructions.cofix:
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 33DBEC
+    name: meta
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Data/QPF/Multivariate/Constructions/Cofix.lean
   mathlib4_pr: 2444
   ported: false
