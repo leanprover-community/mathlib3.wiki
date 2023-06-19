@@ -16549,7 +16549,12 @@ number_theory.von_mangoldt:
     commit: c946d6097a6925ad16d7ec55677bbc977f9846de
     repo: leanprover-community/mathlib
 number_theory.well_approximable:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/WellApproximable.lean
+  mathlib4_pr: 5255
+  ported: true
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 number_theory.wilson:
   mathlib4_file: Mathlib/NumberTheory/Wilson.lean
   mathlib4_pr: 4970
@@ -16897,7 +16902,7 @@ order.disjoint:
   mathlib4_pr: 773
   ported: true
   source:
-    commit: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
+    commit: 22c4d2ff43714b6ff724b2745ccfdc0f236a4a76
     repo: leanprover-community/mathlib
 order.disjointed:
   mathlib4_file: Mathlib/Order/Disjointed.lean
