@@ -9296,15 +9296,6 @@ data.finset.order:
 data.finset.pairwise:
   mathlib4_file: Mathlib/Data/Finset/Pairwise.lean
   mathlib4_pr: 1624
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5196
   ported: true
   source:
     commit: 9003f28797c0664a49e4179487267c494477d853
@@ -12107,15 +12098,6 @@ data.set.opposite:
 data.set.pairwise.basic:
   mathlib4_file: Mathlib/Data/Set/Pairwise/Basic.lean
   mathlib4_pr: 3117
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5196
   ported: true
   source:
     commit: c227d107bbada5d0d9d20287e3282c0a7f1651a0
@@ -12123,15 +12105,6 @@ data.set.pairwise.basic:
 data.set.pairwise.lattice:
   mathlib4_file: Mathlib/Data/Set/Pairwise/Lattice.lean
   mathlib4_pr: 3117
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5196
   ported: true
   source:
     commit: c227d107bbada5d0d9d20287e3282c0a7f1651a0
@@ -12197,15 +12170,6 @@ data.set.pointwise.support:
 data.set.prod:
   mathlib4_file: Mathlib/Data/Set/Prod.lean
   mathlib4_pr: 1004
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5196
   ported: true
   source:
     commit: 27f315c5591c84687852f816d8ef31fe103d03de
@@ -17471,15 +17435,6 @@ order.succ_pred.relation:
 order.sup_indep:
   mathlib4_file: Mathlib/Order/SupIndep.lean
   mathlib4_pr: 1627
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5196
   ported: true
   source:
     commit: 1c857a1f6798cb054be942199463c2cf904cb937
