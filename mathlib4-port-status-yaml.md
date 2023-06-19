@@ -18510,10 +18510,10 @@ ring_theory.non_zero_divisors:
     repo: leanprover-community/mathlib
 ring_theory.norm:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/Norm.lean
   mathlib4_pr: 5262
   ported: false
