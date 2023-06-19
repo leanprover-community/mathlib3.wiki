@@ -646,8 +646,6 @@ algebra.category.fgModule.basic:
     name: WIP
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Algebra/Category/FGModuleCat/Basic.lean
   mathlib4_pr: 4878
   ported: false
@@ -18874,6 +18872,8 @@ ring_theory.trace:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Trace.lean
