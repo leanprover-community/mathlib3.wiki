@@ -2046,7 +2046,7 @@ imo.imo1972_q5: Yes mathlib4#5090 5f25c089cb34db4db112556f23c50d12da81b297
 imo.imo1975_q1: Yes mathlib4#5179 308826471968962c6b59c7ff82a22757386603e3
 imo.imo1977_q6: Yes mathlib4#5131 308826471968962c6b59c7ff82a22757386603e3
 imo.imo1981_q3: Yes mathlib4#5185 2d6f88c296da8df484d7f5b9ee1d10910ab473a2
-imo.imo1987_q1: No mathlib4#5091 5f25c089cb34db4db112556f23c50d12da81b297
+imo.imo1987_q1: Yes mathlib4#5091 5f25c089cb34db4db112556f23c50d12da81b297
 imo.imo1988_q6: 'No'
 imo.imo1994_q1: Yes mathlib4#5125 308826471968962c6b59c7ff82a22757386603e3
 imo.imo1998_q2: No mathlib4#5157 308826471968962c6b59c7ff82a22757386603e3
@@ -2647,7 +2647,7 @@ probability.martingale.basic: Yes mathlib4#5215 ba074af83b6cf54c3104e59402b39410
 probability.martingale.borel_cantelli: 'No'
 probability.martingale.centering: 'No'
 probability.martingale.convergence: 'No'
-probability.martingale.optional_sampling: No mathlib4#5247 ba074af83b6cf54c3104e59402b39410ddbd6dca
+probability.martingale.optional_sampling: Yes mathlib4#5247 ba074af83b6cf54c3104e59402b39410ddbd6dca
 probability.martingale.optional_stopping: 'No'
 probability.martingale.upcrossing: 'No'
 probability.moments: 'No'
@@ -3178,7 +3178,7 @@ wiedijk_100_theorems.inverse_triangle_sum: Yes mathlib4#5172 5563b1b49e86e135e8c
 wiedijk_100_theorems.konigsberg: Yes mathlib4#5181 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
 wiedijk_100_theorems.partition: Yes mathlib4#5173 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
 wiedijk_100_theorems.perfect_numbers: Yes mathlib4#5184 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
-wiedijk_100_theorems.solution_of_cubic: No mathlib4#5203 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
+wiedijk_100_theorems.solution_of_cubic: Yes mathlib4#5203 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
 wiedijk_100_theorems.sum_of_prime_reciprocals_diverges: Yes mathlib4#5208 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
 zero_divisors_in_add_monoid_algebras: Yes mathlib4#5163 328375597f2c0dd00522d9c2e5a33b6a6128feeb
 ```

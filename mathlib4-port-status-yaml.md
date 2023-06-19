@@ -13778,16 +13778,9 @@ imo.imo1981_q3:
     commit: 2d6f88c296da8df484d7f5b9ee1d10910ab473a2
     repo: leanprover-community/mathlib
 imo.imo1987_q1:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Archive/Imo/Imo1987Q1.lean
   mathlib4_pr: 5091
-  ported: false
+  ported: true
   source:
     commit: 5f25c089cb34db4db112556f23c50d12da81b297
     repo: leanprover-community/mathlib
@@ -17708,14 +17701,9 @@ probability.martingale.centering:
 probability.martingale.convergence:
   ported: false
 probability.martingale.optional_sampling:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Probability/Martingale/OptionalSampling.lean
   mathlib4_pr: 5247
-  ported: false
+  ported: true
   source:
     commit: ba074af83b6cf54c3104e59402b39410ddbd6dca
     repo: leanprover-community/mathlib
@@ -21297,14 +21285,9 @@ wiedijk_100_theorems.perfect_numbers:
     commit: 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
     repo: leanprover-community/mathlib
 wiedijk_100_theorems.solution_of_cubic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Archive/Wiedijk100Theorems/SolutionOfCubic.lean
   mathlib4_pr: 5203
-  ported: false
+  ported: true
   source:
     commit: 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
     repo: leanprover-community/mathlib
