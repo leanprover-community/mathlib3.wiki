@@ -941,8 +941,8 @@ algebra.euclidean_domain.basic:
   mathlib4_pr: 919
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5136
@@ -3090,17 +3090,7 @@ algebraic_geometry.morphisms.universally_closed:
 algebraic_geometry.open_immersion.Scheme:
   ported: false
 algebraic_geometry.open_immersion.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/AlgebraicGeometry/OpenImmersion/Basic.lean
-  mathlib4_pr: 5046
   ported: false
-  source:
-    commit: 533f62f4dd62a5aad24a04326e6e787c8f7e98b1
-    repo: leanprover-community/mathlib
 algebraic_geometry.presheafed_space:
   mathlib4_file: Mathlib/AlgebraicGeometry/PresheafedSpace.lean
   mathlib4_pr: 4093
@@ -12528,17 +12518,7 @@ dynamics.circle.rotation_number.translation_number:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 dynamics.ergodic.add_circle:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Dynamics/Ergodic/AddCircle.lean
-  mathlib4_pr: 5251
   ported: false
-  source:
-    commit: 5f6e827d81dfbeb6151d7016586ceeb0099b9655
-    repo: leanprover-community/mathlib
 dynamics.ergodic.conservative:
   mathlib4_file: Mathlib/Dynamics/Ergodic/Conservative.lean
   mathlib4_pr: 4230
@@ -12691,17 +12671,7 @@ field_theory.intermediate_field:
     commit: c596622fccd6e0321979d94931c964054dea2d26
     repo: leanprover-community/mathlib
 field_theory.is_alg_closed.algebraic_closure:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/FieldTheory/IsAlgClosed/AlgebraicClosure.lean
-  mathlib4_pr: 5074
   ported: false
-  source:
-    commit: df76f43357840485b9d04ed5dee5ab115d420e87
-    repo: leanprover-community/mathlib
 field_theory.is_alg_closed.basic:
   mathlib4_file: Mathlib/FieldTheory/IsAlgClosed/Basic.lean
   mathlib4_pr: 4888
@@ -12803,8 +12773,8 @@ field_theory.ratfunc:
   mathlib4_pr: 4293
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5136
@@ -18069,8 +18039,8 @@ ring_theory.euclidean_domain:
   mathlib4_pr: 3017
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5136
@@ -21224,17 +21194,7 @@ wiedijk_100_theorems.birthday_problem:
     commit: 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
     repo: leanprover-community/mathlib
 wiedijk_100_theorems.cubing_a_cube:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Archive/Wiedijk100Theorems/CubingACube.lean
-  mathlib4_pr: 5201
   ported: false
-  source:
-    commit: 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
-    repo: leanprover-community/mathlib
 wiedijk_100_theorems.friendship_graphs:
   labels:
   - color: 1d76db

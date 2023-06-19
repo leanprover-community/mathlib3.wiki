@@ -485,7 +485,7 @@ algebraic_geometry.morphisms.quasi_separated: 'No'
 algebraic_geometry.morphisms.ring_hom_properties: 'No'
 algebraic_geometry.morphisms.universally_closed: 'No'
 algebraic_geometry.open_immersion.Scheme: 'No'
-algebraic_geometry.open_immersion.basic: No mathlib4#5046 533f62f4dd62a5aad24a04326e6e787c8f7e98b1
+algebraic_geometry.open_immersion.basic: 'No'
 algebraic_geometry.presheafed_space: Yes mathlib4#4093 d39590fc8728fbf6743249802486f8c91ffe07bc
 algebraic_geometry.presheafed_space.gluing: 'No'
 algebraic_geometry.presheafed_space.has_colimits: Yes mathlib4#4285 178a32653e369dce2da68dc6b2694e385d484ef1
@@ -1850,7 +1850,7 @@ deprecated.submonoid: Yes mathlib4#1666 509de852e1de55e1efa8eacfa11df0823f26f226
 deprecated.subring: Yes mathlib4#2355 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 direct_sum_is_internal: Yes mathlib4#4812 328375597f2c0dd00522d9c2e5a33b6a6128feeb
 dynamics.circle.rotation_number.translation_number: Yes mathlib4#3433 f2ce6086713c78a7f880485f7917ea547a215982
-dynamics.ergodic.add_circle: No mathlib4#5251 5f6e827d81dfbeb6151d7016586ceeb0099b9655
+dynamics.ergodic.add_circle: 'No'
 dynamics.ergodic.conservative: Yes mathlib4#4230 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 dynamics.ergodic.ergodic: Yes mathlib4#3879 809e920edfa343283cea507aedff916ea0f1bd88
 dynamics.ergodic.measure_preserving: Yes mathlib4#3821 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
@@ -1875,7 +1875,7 @@ field_theory.finiteness: Yes mathlib4#3373 039a089d2a4b93c761b234f3e5f5aeb752bac
 field_theory.fixed: Yes mathlib4#4890 039a089d2a4b93c761b234f3e5f5aeb752bac60f
 field_theory.galois: Yes mathlib4#5115 9fb8964792b4237dac6200193a0d533f1b3f7423
 field_theory.intermediate_field: Yes mathlib4#4258 c596622fccd6e0321979d94931c964054dea2d26
-field_theory.is_alg_closed.algebraic_closure: No mathlib4#5074 df76f43357840485b9d04ed5dee5ab115d420e87
+field_theory.is_alg_closed.algebraic_closure: 'No'
 field_theory.is_alg_closed.basic: Yes mathlib4#4888 00f91228655eecdcd3ac97a7fd8dbcb139fe990a
 field_theory.is_alg_closed.classification: Yes mathlib4#4940 70fd9563a21e7b963887c9360bd29b2393e6225a
 field_theory.is_alg_closed.spectrum: Yes mathlib4#4935 58a272265b5e05f258161260dd2c5d247213cbd3
@@ -3171,7 +3171,7 @@ wiedijk_100_theorems.area_of_a_circle: Yes mathlib4#5114 5563b1b49e86e135e8c7b55
 wiedijk_100_theorems.ascending_descending_sequences: Yes mathlib4#5212 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
 wiedijk_100_theorems.ballot_problem: No mathlib4#5204 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
 wiedijk_100_theorems.birthday_problem: No mathlib4#5199 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
-wiedijk_100_theorems.cubing_a_cube: No mathlib4#5201 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
+wiedijk_100_theorems.cubing_a_cube: 'No'
 wiedijk_100_theorems.friendship_graphs: No mathlib4#5189 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
 wiedijk_100_theorems.herons_formula: Yes mathlib4#5177 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
 wiedijk_100_theorems.inverse_triangle_sum: Yes mathlib4#5172 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
