@@ -792,7 +792,7 @@ analysis.normed_space.units: Yes mathlib4#3856 9a59dcb7a2d06bf55da57b90301692199
 analysis.normed_space.weak_dual: Yes mathlib4#4351 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.p_series: Yes mathlib4#4182 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 analysis.quaternion: Yes mathlib4#4515 07992a1d1f7a4176c6d3f160209608be4e198566
-analysis.schwartz_space: 'No'
+analysis.schwartz_space: Yes mathlib4#4762 e137999b2c6f2be388f4cd3bbf8523de1910cd2b
 analysis.seminorm: Yes mathlib4#3484 09079525fd01b3dda35e96adaa08d2f943e1648c
 analysis.special_functions.arsinh: Yes mathlib4#4674 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.special_functions.bernstein: Yes mathlib4#4697 2c1d8ca2812b64f88992a5294ea3dba144755cd1
@@ -2639,11 +2639,11 @@ probability.kernel.cond_cdf: Yes mathlib4#5143 3b88f4005dc2e28d42f974cc1ce838f0d
 probability.kernel.cond_distrib: 'No'
 probability.kernel.condexp: 'No'
 probability.kernel.disintegration: 'No'
-probability.kernel.integral_comp_prod: 'No'
+probability.kernel.integral_comp_prod: Yes mathlib4#5140 c0d694db494dd4f9aa57f2714b6e4c82b4ebc113
 probability.kernel.invariance: Yes mathlib4#5142 3b92d54a05ee592aa2c6181a4e76b1bb7cc45d0b
 probability.kernel.measurable_integral: Yes mathlib4#4884 28b2a92f2996d28e580450863c130955de0ed398
 probability.kernel.with_density: Yes mathlib4#5027 c0d694db494dd4f9aa57f2714b6e4c82b4ebc113
-probability.martingale.basic: 'No'
+probability.martingale.basic: Yes mathlib4#5215 ba074af83b6cf54c3104e59402b39410ddbd6dca
 probability.martingale.borel_cantelli: 'No'
 probability.martingale.centering: 'No'
 probability.martingale.convergence: 'No'
@@ -2658,7 +2658,7 @@ probability.probability_mass_function.monad: Yes mathlib4#3876 4ac69b290818724c1
 probability.probability_mass_function.uniform: Yes mathlib4#4463 e50b8c261b0a000b806ec0e1356b41945eda61f7
 probability.process.adapted: Yes mathlib4#5205 f2ce6086713c78a7f880485f7917ea547a215982
 probability.process.filtration: Yes mathlib4#5195 f2ce6086713c78a7f880485f7917ea547a215982
-probability.process.hitting_time: 'No'
+probability.process.hitting_time: Yes mathlib4#5222 f2ce6086713c78a7f880485f7917ea547a215982
 probability.process.stopping: Yes mathlib4#5213 ba074af83b6cf54c3104e59402b39410ddbd6dca
 probability.strong_law: 'No'
 probability.variance: No mathlib4#5200 f0c8bf9245297a541f468be517f1bde6195105e9
@@ -2741,7 +2741,7 @@ ring_theory.int.basic: Yes mathlib4#3014 e655e4ea5c6d02854696f97494997ba4c31be80
 ring_theory.integral_closure: Yes mathlib4#4196 641b6a82006416ec431b2987b354af9311fed4f2
 ring_theory.integral_domain: Yes mathlib4#4362 6e70e0d419bf686784937d64ed4bfde866ff229e
 ring_theory.integrally_closed: Yes mathlib4#4574 d35b4ff446f1421bd551fafa4b8efd98ac3ac408
-ring_theory.is_adjoin_root: 'No'
+ring_theory.is_adjoin_root: Yes mathlib4#5190 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 ring_theory.is_tensor_product: Yes mathlib4#4227 c4926d76bb9c5a4a62ed2f03d998081786132105
 ring_theory.jacobson: No mathlib4#4338 a7c017d750512a352b623b1824d75da5998457d0
 ring_theory.jacobson_ideal: Yes mathlib4#4061 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff

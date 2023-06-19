@@ -5210,7 +5210,12 @@ analysis.quaternion:
     commit: 07992a1d1f7a4176c6d3f160209608be4e198566
     repo: leanprover-community/mathlib
 analysis.schwartz_space:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/SchwartzSpace.lean
+  mathlib4_pr: 4762
+  ported: true
+  source:
+    commit: e137999b2c6f2be388f4cd3bbf8523de1910cd2b
+    repo: leanprover-community/mathlib
 analysis.seminorm:
   mathlib4_file: Mathlib/Analysis/Seminorm.lean
   mathlib4_pr: 3484
@@ -17653,7 +17658,12 @@ probability.kernel.condexp:
 probability.kernel.disintegration:
   ported: false
 probability.kernel.integral_comp_prod:
-  ported: false
+  mathlib4_file: Mathlib/Probability/Kernel/IntegralCompProd.lean
+  mathlib4_pr: 5140
+  ported: true
+  source:
+    commit: c0d694db494dd4f9aa57f2714b6e4c82b4ebc113
+    repo: leanprover-community/mathlib
 probability.kernel.invariance:
   mathlib4_file: Mathlib/Probability/Kernel/Invariance.lean
   mathlib4_pr: 5142
@@ -17676,7 +17686,12 @@ probability.kernel.with_density:
     commit: c0d694db494dd4f9aa57f2714b6e4c82b4ebc113
     repo: leanprover-community/mathlib
 probability.martingale.basic:
-  ported: false
+  mathlib4_file: Mathlib/Probability/Martingale/Basic.lean
+  mathlib4_pr: 5215
+  ported: true
+  source:
+    commit: ba074af83b6cf54c3104e59402b39410ddbd6dca
+    repo: leanprover-community/mathlib
 probability.martingale.borel_cantelli:
   ported: false
 probability.martingale.centering:
@@ -17741,7 +17756,12 @@ probability.process.filtration:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 probability.process.hitting_time:
-  ported: false
+  mathlib4_file: Mathlib/Probability/Process/HittingTime.lean
+  mathlib4_pr: 5222
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 probability.process.stopping:
   mathlib4_file: Mathlib/Probability/Process/Stopping.lean
   mathlib4_pr: 5213
@@ -18264,7 +18284,12 @@ ring_theory.integrally_closed:
     commit: d35b4ff446f1421bd551fafa4b8efd98ac3ac408
     repo: leanprover-community/mathlib
 ring_theory.is_adjoin_root:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/IsAdjoinRoot.lean
+  mathlib4_pr: 5190
+  ported: true
+  source:
+    commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+    repo: leanprover-community/mathlib
 ring_theory.is_tensor_product:
   mathlib4_file: Mathlib/RingTheory/IsTensorProduct.lean
   mathlib4_pr: 4227
