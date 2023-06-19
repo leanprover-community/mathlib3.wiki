@@ -12528,7 +12528,19 @@ dynamics.circle.rotation_number.translation_number:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 dynamics.ergodic.add_circle:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Dynamics/Ergodic/AddCircle.lean
+  mathlib4_pr: 5251
   ported: false
+  source:
+    commit: 5f6e827d81dfbeb6151d7016586ceeb0099b9655
+    repo: leanprover-community/mathlib
 dynamics.ergodic.conservative:
   mathlib4_file: Mathlib/Dynamics/Ergodic/Conservative.lean
   mathlib4_pr: 4230
@@ -21227,8 +21239,6 @@ wiedijk_100_theorems.birthday_problem:
     repo: leanprover-community/mathlib
 wiedijk_100_theorems.cubing_a_cube:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   - color: 06e039

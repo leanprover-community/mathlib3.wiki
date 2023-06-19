@@ -1850,7 +1850,7 @@ deprecated.submonoid: Yes mathlib4#1666 509de852e1de55e1efa8eacfa11df0823f26f226
 deprecated.subring: Yes mathlib4#2355 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 direct_sum_is_internal: Yes mathlib4#4812 328375597f2c0dd00522d9c2e5a33b6a6128feeb
 dynamics.circle.rotation_number.translation_number: Yes mathlib4#3433 f2ce6086713c78a7f880485f7917ea547a215982
-dynamics.ergodic.add_circle: 'No'
+dynamics.ergodic.add_circle: No mathlib4#5251 5f6e827d81dfbeb6151d7016586ceeb0099b9655
 dynamics.ergodic.conservative: Yes mathlib4#4230 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 dynamics.ergodic.ergodic: Yes mathlib4#3879 809e920edfa343283cea507aedff916ea0f1bd88
 dynamics.ergodic.measure_preserving: Yes mathlib4#3821 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
