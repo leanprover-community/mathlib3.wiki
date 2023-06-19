@@ -3091,10 +3091,10 @@ algebraic_geometry.open_immersion.Scheme:
   ported: false
 algebraic_geometry.open_immersion.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicGeometry/OpenImmersion/Basic.lean
   mathlib4_pr: 5046
   ported: false
@@ -12692,10 +12692,10 @@ field_theory.intermediate_field:
     repo: leanprover-community/mathlib
 field_theory.is_alg_closed.algebraic_closure:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/FieldTheory/IsAlgClosed/AlgebraicClosure.lean
   mathlib4_pr: 5074
   ported: false
