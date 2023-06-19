@@ -13773,6 +13773,8 @@ imo.imo1987_q1:
     name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Archive/Imo/Imo1987Q1.lean
   mathlib4_pr: 5091
   ported: false
@@ -17697,10 +17699,10 @@ probability.martingale.convergence:
   ported: false
 probability.martingale.optional_sampling:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Probability/Martingale/OptionalSampling.lean
   mathlib4_pr: 5247
   ported: false
