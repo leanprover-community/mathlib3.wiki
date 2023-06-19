@@ -17701,8 +17701,6 @@ probability.martingale.optional_sampling:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Probability/Martingale/OptionalSampling.lean
   mathlib4_pr: 5247
   ported: false
@@ -21227,6 +21225,8 @@ wiedijk_100_theorems.birthday_problem:
     repo: leanprover-community/mathlib
 wiedijk_100_theorems.cubing_a_cube:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   - color: 06e039
