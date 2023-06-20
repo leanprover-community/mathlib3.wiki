@@ -3035,8 +3035,6 @@ algebraic_geometry.elliptic_curve.weierstrass:
     name: WIP
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean
   mathlib4_pr: 5294
   ported: false
@@ -13073,6 +13071,8 @@ geometry.manifold.metrizable:
 geometry.manifold.mfderiv:
   ported: false
 geometry.manifold.partition_of_unity:
+  ported: false
+geometry.manifold.sheaf.basic:
   ported: false
 geometry.manifold.smooth_manifold_with_corners:
   mathlib4_file: Mathlib/Geometry/Manifold/SmoothManifoldWithCorners.lean
