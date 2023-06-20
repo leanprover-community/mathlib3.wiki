@@ -17648,10 +17648,10 @@ probability.martingale.optional_sampling:
     repo: leanprover-community/mathlib
 probability.martingale.optional_stopping:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Probability/Martingale/OptionalStopping.lean
   mathlib4_pr: 5274
   ported: false
@@ -19174,6 +19174,8 @@ set_theory.ordinal.notation:
   labels:
   - color: cc317c
     name: help-wanted
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/SetTheory/Ordinal/Notation.lean
