@@ -4443,6 +4443,11 @@ analysis.fourier.fourier_transform:
     commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
     repo: leanprover-community/mathlib
 analysis.fourier.poisson_summation:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Fourier/PoissonSummation.lean
   mathlib4_pr: 5306
   ported: false
@@ -16470,7 +16475,21 @@ number_theory.multiplicity:
     commit: e8638a0fcaf73e4500469f368ef9494e495099b3
     repo: leanprover-community/mathlib
 number_theory.number_field.basic:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/NumberTheory/NumberField/Basic.lean
+  mathlib4_pr: 5309
   ported: false
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 number_theory.number_field.canonical_embedding:
   ported: false
 number_theory.number_field.class_number:
@@ -18073,6 +18092,8 @@ ring_theory.dedekind_domain.ideal:
     repo: leanprover-community/mathlib
 ring_theory.dedekind_domain.integral_closure:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -18080,7 +18101,7 @@ ring_theory.dedekind_domain.integral_closure:
   - color: E96E5B
     name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/DedekindDomain/IntegralClosure.lean
-  mathlib4_pr: 5304
+  mathlib4_pr: 5309
   ported: false
   source:
     commit: 4cf7ca0e69e048b006674cf4499e5c7d296a89e0
