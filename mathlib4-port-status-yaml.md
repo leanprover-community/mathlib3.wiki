@@ -21237,8 +21237,8 @@ wiedijk_100_theorems.ballot_problem:
     repo: leanprover-community/mathlib
 wiedijk_100_theorems.birthday_problem:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Archive/Wiedijk100Theorems/BirthdayProblem.lean
