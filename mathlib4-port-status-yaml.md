@@ -16586,8 +16586,6 @@ number_theory.zsqrtd.basic:
     repo: leanprover-community/mathlib
 number_theory.zsqrtd.gaussian_int:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/NumberTheory/Zsqrtd/GaussianInt.lean
