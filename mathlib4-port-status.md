@@ -2648,7 +2648,7 @@ probability.martingale.borel_cantelli: 'No'
 probability.martingale.centering: Yes mathlib4#5252 bea6c853b6edbd15e9d0941825abd04d77933ed0
 probability.martingale.convergence: 'No'
 probability.martingale.optional_sampling: Yes mathlib4#5247 ba074af83b6cf54c3104e59402b39410ddbd6dca
-probability.martingale.optional_stopping: No mathlib4#5274 70fd9563a21e7b963887c9360bd29b2393e6225a
+probability.martingale.optional_stopping: 'No'
 probability.martingale.upcrossing: 'No'
 probability.moments: 'No'
 probability.notation: Yes mathlib4#5187 00abe0695d8767201e6d008afa22393978bb324d
