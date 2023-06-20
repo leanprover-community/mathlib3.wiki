@@ -18573,6 +18573,8 @@ ring_theory.norm:
   labels:
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Norm.lean
   mathlib4_pr: 5262
   ported: false
@@ -18935,6 +18937,8 @@ ring_theory.trace:
     name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/RingTheory/Trace.lean
   mathlib4_pr: 5256
   ported: false
@@ -19256,8 +19260,6 @@ set_theory.ordinal.notation:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/SetTheory/Ordinal/Notation.lean
   mathlib4_pr: 2470
   ported: false
