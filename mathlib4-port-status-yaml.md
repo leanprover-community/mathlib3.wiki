@@ -12613,13 +12613,15 @@ field_theory.finite.basic:
     repo: leanprover-community/mathlib
 field_theory.finite.galois_field:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/FieldTheory/Finite/GaloisField.lean
   mathlib4_pr: 5139
   ported: false
   source:
-    commit: 4b05d3f4f0601dca8abf99c4ec99187682ed0bba
+    commit: 0723536a0522d24fc2f159a096fb3304bef77472
     repo: leanprover-community/mathlib
 field_theory.finite.polynomial:
   mathlib4_file: Mathlib/FieldTheory/Finite/Polynomial.lean
@@ -17553,14 +17555,9 @@ phillips:
     commit: 328375597f2c0dd00522d9c2e5a33b6a6128feeb
     repo: leanprover-community/mathlib
 probability.borel_cantelli:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Probability/BorelCantelli.lean
   mathlib4_pr: 5286
-  ported: false
+  ported: true
   source:
     commit: 2f8347015b12b0864dfaf366ec4909eb70c78740
     repo: leanprover-community/mathlib

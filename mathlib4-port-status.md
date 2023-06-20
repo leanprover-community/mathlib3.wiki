@@ -1868,7 +1868,7 @@ field_theory.ax_grothendieck: Yes mathlib4#4237 4e529b03dd62b7b7d13806c3fb974d9d
 field_theory.cardinality: 'No'
 field_theory.chevalley_warning: Yes mathlib4#4619 e001509c11c4d0f549d91d89da95b4a0b43c714f
 field_theory.finite.basic: Yes mathlib4#4583 12a85fac627bea918960da036049d611b1a3ee43
-field_theory.finite.galois_field: No mathlib4#5139 4b05d3f4f0601dca8abf99c4ec99187682ed0bba
+field_theory.finite.galois_field: No mathlib4#5139 0723536a0522d24fc2f159a096fb3304bef77472
 field_theory.finite.polynomial: Yes mathlib4#4597 5aa3c1de9f3c642eac76e11071c852766f220fd0
 field_theory.finite.trace: 'No'
 field_theory.finiteness: Yes mathlib4#3373 039a089d2a4b93c761b234f3e5f5aeb752bac60f
@@ -2624,7 +2624,7 @@ order.zorn: Yes mathlib4#1254 46a64b5b4268c594af770c44d9e502afc6a515cb
 order.zorn_atoms: Yes mathlib4#1293 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
 oxford_invariants.2021summer.week3_p1: 'No'
 phillips: No mathlib4#5282 328375597f2c0dd00522d9c2e5a33b6a6128feeb
-probability.borel_cantelli: No mathlib4#5286 2f8347015b12b0864dfaf366ec4909eb70c78740
+probability.borel_cantelli: Yes mathlib4#5286 2f8347015b12b0864dfaf366ec4909eb70c78740
 probability.cond_count: Yes mathlib4#3889 117e93f82b5f959f8193857370109935291f0cc4
 probability.conditional_expectation: Yes mathlib4#5192 2f8347015b12b0864dfaf366ec4909eb70c78740
 probability.conditional_probability: Yes mathlib4#3885 70fd9563a21e7b963887c9360bd29b2393e6225a
