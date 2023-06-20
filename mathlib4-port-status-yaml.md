@@ -12969,6 +12969,9 @@ geometry.manifold.cont_mdiff:
     message: 'please wait for mathlib3#19094
 
       '
+  labels:
+  - color: cc317c
+    name: help-wanted
   mathlib4_file: Mathlib/Geometry/Manifold/ContMDiff.lean
   mathlib4_pr: 4656
   ported: false
@@ -21132,6 +21135,8 @@ topology.vector_bundle.constructions:
     repo: leanprover-community/mathlib
 topology.vector_bundle.hom:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   - color: E96E5B
