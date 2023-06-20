@@ -17993,7 +17993,19 @@ ring_theory.class_group:
     commit: 565eb991e264d0db702722b4bde52ee5173c9950
     repo: leanprover-community/mathlib
 ring_theory.complex:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/RingTheory/Complex.lean
+  mathlib4_pr: 5303
   ported: false
+  source:
+    commit: 9015c511549dc77a0f8d6eba021d8ac4bba20c82
+    repo: leanprover-community/mathlib
 ring_theory.congruence:
   mathlib4_file: Mathlib/RingTheory/Congruence.lean
   mathlib4_pr: 1629
@@ -18483,7 +18495,12 @@ ring_theory.localization.module:
     commit: 2e59a6de168f95d16b16d217b808a36290398c0a
     repo: leanprover-community/mathlib
 ring_theory.localization.norm:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Localization/Norm.lean
+  mathlib4_pr: 5299
+  ported: true
+  source:
+    commit: 2e59a6de168f95d16b16d217b808a36290398c0a
+    repo: leanprover-community/mathlib
 ring_theory.localization.num_denom:
   mathlib4_file: Mathlib/RingTheory/Localization/NumDen.lean
   mathlib4_pr: 3044

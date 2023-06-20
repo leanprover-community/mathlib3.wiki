@@ -2686,7 +2686,7 @@ ring_theory.artinian: Yes mathlib4#4104 210657c4ea4a4a7b234392f70a3a2a83346dfa90
 ring_theory.bezout: Yes mathlib4#4607 6623e6af705e97002a9054c1c05a980180276fc1
 ring_theory.chain_of_divisors: Yes mathlib4#3056 f694c7dead66f5d4c80f446c796a5aad14707f0e
 ring_theory.class_group: Yes mathlib4#4732 565eb991e264d0db702722b4bde52ee5173c9950
-ring_theory.complex: 'No'
+ring_theory.complex: No mathlib4#5303 9015c511549dc77a0f8d6eba021d8ac4bba20c82
 ring_theory.congruence: Yes mathlib4#1629 2f39bcbc98f8255490f8d4562762c9467694c809
 ring_theory.coprime.basic: Yes mathlib4#899 a95b16cbade0f938fc24abd05412bde1e84bab9b
 ring_theory.coprime.ideal: Yes mathlib4#2903 2bbc7e3884ba234309d2a43b19144105a753292e
@@ -2761,7 +2761,7 @@ ring_theory.localization.integral: Yes mathlib4#4231 831c494092374cfe9f50591ed0a
 ring_theory.localization.inv_submonoid: Yes mathlib4#3384 6e7ca692c98bbf8a64868f61a67fb9c33b10770d
 ring_theory.localization.localization_localization: Yes mathlib4#4137 831c494092374cfe9f50591ed0ac81a25efc5b86
 ring_theory.localization.module: Yes mathlib4#3129 2e59a6de168f95d16b16d217b808a36290398c0a
-ring_theory.localization.norm: 'No'
+ring_theory.localization.norm: Yes mathlib4#5299 2e59a6de168f95d16b16d217b808a36290398c0a
 ring_theory.localization.num_denom: Yes mathlib4#3044 831c494092374cfe9f50591ed0ac81a25efc5b86
 ring_theory.localization.submodule: Yes mathlib4#3514 1ebb20602a8caef435ce47f6373e1aa40851a177
 ring_theory.matrix_algebra: Yes mathlib4#4063 6c351a8fb9b06e5a542fdf427bfb9f46724f9453
