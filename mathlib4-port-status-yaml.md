@@ -3511,14 +3511,9 @@ analysis.asymptotics.theta:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.bounded_variation:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/BoundedVariation.lean
   mathlib4_pr: 4824
-  ported: false
+  ported: true
   source:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
     repo: leanprover-community/mathlib
@@ -15237,8 +15232,8 @@ measure_theory.constructions.prod.basic:
   mathlib4_pr: 4433
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5291
