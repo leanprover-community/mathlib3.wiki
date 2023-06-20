@@ -2261,15 +2261,6 @@ algebra.order.group.with_top:
 algebra.order.hom.basic:
   mathlib4_file: Mathlib/Algebra/Order/Hom/Basic.lean
   mathlib4_pr: 627
-  mathlib4_sync_prs:
-  - labels:
-    - color: f9d0c4
-      name: awaiting-author
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 3449
   ported: true
   source:
     commit: 28aa996fc6fb4317f0083c4e6daf79878d81be33
