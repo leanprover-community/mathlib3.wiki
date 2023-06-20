@@ -17658,8 +17658,6 @@ probability.kernel.cond_distrib:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Probability/Kernel/CondDistrib.lean
   mathlib4_pr: 5293
   ported: false
