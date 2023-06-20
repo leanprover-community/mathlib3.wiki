@@ -4446,10 +4446,10 @@ analysis.fourier.fourier_transform:
     repo: leanprover-community/mathlib
 analysis.fourier.poisson_summation:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Fourier/PoissonSummation.lean
   mathlib4_pr: 5306
   ported: false
@@ -16620,8 +16620,8 @@ number_theory.zeta_function:
   ported: false
 number_theory.zeta_values:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/NumberTheory/ZetaValues.lean
