@@ -19018,7 +19018,7 @@ ring_theory.witt_vector.frobenius:
   mathlib4_pr: 4887
   ported: false
   source:
-    commit: 2196ab363eb097c008d4497125e0dde23fb36db2
+    commit: 0723536a0522d24fc2f159a096fb3304bef77472
     repo: leanprover-community/mathlib
 ring_theory.witt_vector.frobenius_fraction_field:
   ported: false
