@@ -18483,17 +18483,7 @@ ring_theory.localization.module:
     commit: 2e59a6de168f95d16b16d217b808a36290398c0a
     repo: leanprover-community/mathlib
 ring_theory.localization.norm:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/RingTheory/Localization/Norm.lean
-  mathlib4_pr: 5299
   ported: false
-  source:
-    commit: 2e59a6de168f95d16b16d217b808a36290398c0a
-    repo: leanprover-community/mathlib
 ring_theory.localization.num_denom:
   mathlib4_file: Mathlib/RingTheory/Localization/NumDen.lean
   mathlib4_pr: 3044
