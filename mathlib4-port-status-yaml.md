@@ -18463,7 +18463,19 @@ ring_theory.localization.module:
     commit: 2e59a6de168f95d16b16d217b808a36290398c0a
     repo: leanprover-community/mathlib
 ring_theory.localization.norm:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/RingTheory/Localization/Norm.lean
+  mathlib4_pr: 5299
   ported: false
+  source:
+    commit: 2e59a6de168f95d16b16d217b808a36290398c0a
+    repo: leanprover-community/mathlib
 ring_theory.localization.num_denom:
   mathlib4_file: Mathlib/RingTheory/Localization/NumDen.lean
   mathlib4_pr: 3044
@@ -18571,12 +18583,14 @@ ring_theory.non_zero_divisors:
     repo: leanprover-community/mathlib
 ring_theory.norm:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/Norm.lean
-  mathlib4_pr: 5262
+  mathlib4_pr: 5299
   ported: false
   source:
     commit: fecd3520d2a236856f254f27714b80dcfe28ea57

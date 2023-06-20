@@ -2761,7 +2761,7 @@ ring_theory.localization.integral: Yes mathlib4#4231 831c494092374cfe9f50591ed0a
 ring_theory.localization.inv_submonoid: Yes mathlib4#3384 6e7ca692c98bbf8a64868f61a67fb9c33b10770d
 ring_theory.localization.localization_localization: Yes mathlib4#4137 831c494092374cfe9f50591ed0ac81a25efc5b86
 ring_theory.localization.module: Yes mathlib4#3129 2e59a6de168f95d16b16d217b808a36290398c0a
-ring_theory.localization.norm: 'No'
+ring_theory.localization.norm: No mathlib4#5299 2e59a6de168f95d16b16d217b808a36290398c0a
 ring_theory.localization.num_denom: Yes mathlib4#3044 831c494092374cfe9f50591ed0ac81a25efc5b86
 ring_theory.localization.submodule: Yes mathlib4#3514 1ebb20602a8caef435ce47f6373e1aa40851a177
 ring_theory.matrix_algebra: Yes mathlib4#4063 6c351a8fb9b06e5a542fdf427bfb9f46724f9453
@@ -2777,7 +2777,7 @@ ring_theory.nilpotent: Yes mathlib4#2829 da420a8c6dd5bdfb85c4ced85c34388f633bc6f
 ring_theory.noetherian: Yes mathlib4#2976 210657c4ea4a4a7b234392f70a3a2a83346dfa90
 ring_theory.non_unital_subsemiring.basic: Yes mathlib4#1774 b915e9392ecb2a861e1e766f0e1df6ac481188ca
 ring_theory.non_zero_divisors: Yes mathlib4#1717 1126441d6bccf98c81214a0780c73d499f6721fe
-ring_theory.norm: No mathlib4#5262 fecd3520d2a236856f254f27714b80dcfe28ea57
+ring_theory.norm: No mathlib4#5299 fecd3520d2a236856f254f27714b80dcfe28ea57
 ring_theory.nullstellensatz: 'No'
 ring_theory.ore_localization.basic: Yes mathlib4#1964 861a26926586cd46ff80264d121cdb6fa0e35cc1
 ring_theory.ore_localization.ore_set: Yes mathlib4#1266 422e70f7ce183d2900c586a8cda8381e788a0c62
