@@ -3492,10 +3492,10 @@ analysis.asymptotics.theta:
     repo: leanprover-community/mathlib
 analysis.bounded_variation:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/BoundedVariation.lean
   mathlib4_pr: 4824
   ported: false
@@ -17634,10 +17634,10 @@ probability.kernel.condexp:
   ported: false
 probability.kernel.disintegration:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Probability/Kernel/Disintegration.lean
   mathlib4_pr: 5289
   ported: false
@@ -17790,8 +17790,8 @@ probability.strong_law:
   ported: false
 probability.variance:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Probability/Variance.lean
