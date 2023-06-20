@@ -17536,8 +17536,6 @@ probability.borel_cantelli:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Probability/BorelCantelli.lean
   mathlib4_pr: 5286
   ported: false
@@ -17665,8 +17663,6 @@ probability.martingale.borel_cantelli:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Probability/Martingale/BorelCantelli.lean
   mathlib4_pr: 5286
   ported: false
@@ -17688,8 +17684,6 @@ probability.martingale.convergence:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Probability/Martingale/Convergence.lean
   mathlib4_pr: 5286
   ported: false
@@ -17711,18 +17705,9 @@ probability.martingale.optional_stopping:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 probability.martingale.upcrossing:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Probability/Martingale/Upcrossing.lean
-  mathlib4_pr: 5286
-  ported: false
+  mathlib4_pr: 5281
+  ported: true
   source:
     commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
     repo: leanprover-community/mathlib
