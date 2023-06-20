@@ -17688,8 +17688,8 @@ probability.kernel.cond_cdf:
     repo: leanprover-community/mathlib
 probability.kernel.cond_distrib:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Probability/Kernel/CondDistrib.lean
@@ -18759,10 +18759,10 @@ ring_theory.polynomial.eisenstein.basic:
     repo: leanprover-community/mathlib
 ring_theory.polynomial.eisenstein.is_integral:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Polynomial/Eisenstein/IsIntegral.lean
   mathlib4_pr: 5302
   ported: false
