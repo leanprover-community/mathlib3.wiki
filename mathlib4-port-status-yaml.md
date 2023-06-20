@@ -3047,8 +3047,6 @@ algebraic_geometry.locally_ringed_space.has_colimits:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/AlgebraicGeometry/LocallyRingedSpace/HasColimits.lean
   mathlib4_pr: 5260
   ported: false
