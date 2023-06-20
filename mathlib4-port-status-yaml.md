@@ -16585,7 +16585,17 @@ number_theory.wilson:
 number_theory.zeta_function:
   ported: false
 number_theory.zeta_values:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/NumberTheory/ZetaValues.lean
+  mathlib4_pr: 5300
   ported: false
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 number_theory.zsqrtd.basic:
   mathlib4_file: Mathlib/NumberTheory/Zsqrtd/Basic.lean
   mathlib4_pr: 3034
@@ -18582,16 +18592,9 @@ ring_theory.non_zero_divisors:
     commit: 1126441d6bccf98c81214a0780c73d499f6721fe
     repo: leanprover-community/mathlib
 ring_theory.norm:
-  labels:
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/Norm.lean
-  mathlib4_pr: 5299
-  ported: false
+  mathlib4_pr: 5262
+  ported: true
   source:
     commit: fecd3520d2a236856f254f27714b80dcfe28ea57
     repo: leanprover-community/mathlib
@@ -18947,12 +18950,10 @@ ring_theory.tensor_product:
     repo: leanprover-community/mathlib
 ring_theory.trace:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/RingTheory/Trace.lean
   mathlib4_pr: 5256
   ported: false

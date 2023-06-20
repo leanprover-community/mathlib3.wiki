@@ -2482,7 +2482,7 @@ number_theory.von_mangoldt: Yes mathlib4#4494 c946d6097a6925ad16d7ec55677bbc977f
 number_theory.well_approximable: Yes mathlib4#5255 f0c8bf9245297a541f468be517f1bde6195105e9
 number_theory.wilson: Yes mathlib4#4970 c471da714c044131b90c133701e51b877c246677
 number_theory.zeta_function: 'No'
-number_theory.zeta_values: 'No'
+number_theory.zeta_values: No mathlib4#5300 f0c8bf9245297a541f468be517f1bde6195105e9
 number_theory.zsqrtd.basic: Yes mathlib4#3034 e8638a0fcaf73e4500469f368ef9494e495099b3
 number_theory.zsqrtd.gaussian_int: No mathlib4#5134 e8638a0fcaf73e4500469f368ef9494e495099b3
 number_theory.zsqrtd.quadratic_reciprocity: 'No'
@@ -2777,7 +2777,7 @@ ring_theory.nilpotent: Yes mathlib4#2829 da420a8c6dd5bdfb85c4ced85c34388f633bc6f
 ring_theory.noetherian: Yes mathlib4#2976 210657c4ea4a4a7b234392f70a3a2a83346dfa90
 ring_theory.non_unital_subsemiring.basic: Yes mathlib4#1774 b915e9392ecb2a861e1e766f0e1df6ac481188ca
 ring_theory.non_zero_divisors: Yes mathlib4#1717 1126441d6bccf98c81214a0780c73d499f6721fe
-ring_theory.norm: No mathlib4#5299 fecd3520d2a236856f254f27714b80dcfe28ea57
+ring_theory.norm: Yes mathlib4#5262 fecd3520d2a236856f254f27714b80dcfe28ea57
 ring_theory.nullstellensatz: 'No'
 ring_theory.ore_localization.basic: Yes mathlib4#1964 861a26926586cd46ff80264d121cdb6fa0e35cc1
 ring_theory.ore_localization.ore_set: Yes mathlib4#1266 422e70f7ce183d2900c586a8cda8381e788a0c62
