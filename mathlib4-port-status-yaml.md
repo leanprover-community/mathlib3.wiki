@@ -17647,7 +17647,19 @@ probability.martingale.optional_sampling:
     commit: ba074af83b6cf54c3104e59402b39410ddbd6dca
     repo: leanprover-community/mathlib
 probability.martingale.optional_stopping:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Probability/Martingale/OptionalStopping.lean
+  mathlib4_pr: 5274
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 probability.martingale.upcrossing:
   ported: false
 probability.moments:
