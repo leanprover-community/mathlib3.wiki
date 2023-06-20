@@ -679,7 +679,7 @@ analysis.convex.strict_convex_space: Yes mathlib4#4120 a63928c34ec358b5edcda2bf7
 analysis.convex.topology: Yes mathlib4#3624 0e3aacdc98d25e0afe035c452d876d28cbffaa7e
 analysis.convex.uniform: Yes mathlib4#4134 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 analysis.convolution: No mathlib4#4929 f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
-analysis.fourier.add_circle: 'No'
+analysis.fourier.add_circle: Yes mathlib4#5273 8f9fea08977f7e450770933ee6abb20733b47c92
 analysis.fourier.fourier_transform: Yes mathlib4#4927 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 analysis.fourier.poisson_summation: 'No'
 analysis.fourier.riemann_lebesgue_lemma: No mathlib4#4950 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
@@ -2638,7 +2638,7 @@ probability.kernel.composition: Yes mathlib4#5044 3b92d54a05ee592aa2c6181a4e76b1
 probability.kernel.cond_cdf: Yes mathlib4#5143 3b88f4005dc2e28d42f974cc1ce838f0dafb39b8
 probability.kernel.cond_distrib: 'No'
 probability.kernel.condexp: 'No'
-probability.kernel.disintegration: 'No'
+probability.kernel.disintegration: No mathlib4#5289 6315581f5650ffa2fbdbbbedc41243c8d7070981
 probability.kernel.integral_comp_prod: Yes mathlib4#5140 c0d694db494dd4f9aa57f2714b6e4c82b4ebc113
 probability.kernel.invariance: Yes mathlib4#5142 3b92d54a05ee592aa2c6181a4e76b1bb7cc45d0b
 probability.kernel.measurable_integral: Yes mathlib4#4884 28b2a92f2996d28e580450863c130955de0ed398

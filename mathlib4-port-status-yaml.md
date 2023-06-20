@@ -4406,7 +4406,12 @@ analysis.convolution:
     commit: f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
     repo: leanprover-community/mathlib
 analysis.fourier.add_circle:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Fourier/AddCircle.lean
+  mathlib4_pr: 5273
+  ported: true
+  source:
+    commit: 8f9fea08977f7e450770933ee6abb20733b47c92
+    repo: leanprover-community/mathlib
 analysis.fourier.fourier_transform:
   mathlib4_file: Mathlib/Analysis/Fourier/FourierTransform.lean
   mathlib4_pr: 4927
@@ -17626,7 +17631,19 @@ probability.kernel.cond_distrib:
 probability.kernel.condexp:
   ported: false
 probability.kernel.disintegration:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Probability/Kernel/Disintegration.lean
+  mathlib4_pr: 5289
   ported: false
+  source:
+    commit: 6315581f5650ffa2fbdbbbedc41243c8d7070981
+    repo: leanprover-community/mathlib
 probability.kernel.integral_comp_prod:
   mathlib4_file: Mathlib/Probability/Kernel/IntegralCompProd.lean
   mathlib4_pr: 5140
