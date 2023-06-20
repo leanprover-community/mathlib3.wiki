@@ -18484,10 +18484,10 @@ ring_theory.localization.module:
     repo: leanprover-community/mathlib
 ring_theory.localization.norm:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Localization/Norm.lean
   mathlib4_pr: 5299
   ported: false
@@ -18967,14 +18967,9 @@ ring_theory.tensor_product:
     commit: 69b2e97a276619372b19cf80fc1e91b05ae2baa4
     repo: leanprover-community/mathlib
 ring_theory.trace:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Trace.lean
   mathlib4_pr: 5256
-  ported: false
+  ported: true
   source:
     commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
     repo: leanprover-community/mathlib
