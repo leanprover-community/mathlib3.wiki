@@ -17785,10 +17785,12 @@ probability.strong_law:
   ported: false
 probability.variance:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Probability/Variance.lean
   mathlib4_pr: 5200
   ported: false
