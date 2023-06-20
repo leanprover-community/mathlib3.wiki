@@ -5953,8 +5953,6 @@ category_theory.category.Kleisli:
     repo: leanprover-community/mathlib
 category_theory.category.PartialFun:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Category/PartialFun.lean
@@ -18313,8 +18311,8 @@ ring_theory.ideal.minimal_prime:
     repo: leanprover-community/mathlib
 ring_theory.ideal.norm:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Ideal/Norm.lean
