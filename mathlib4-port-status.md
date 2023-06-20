@@ -2644,7 +2644,7 @@ probability.kernel.invariance: Yes mathlib4#5142 3b92d54a05ee592aa2c6181a4e76b1b
 probability.kernel.measurable_integral: Yes mathlib4#4884 28b2a92f2996d28e580450863c130955de0ed398
 probability.kernel.with_density: Yes mathlib4#5027 c0d694db494dd4f9aa57f2714b6e4c82b4ebc113
 probability.martingale.basic: Yes mathlib4#5215 ba074af83b6cf54c3104e59402b39410ddbd6dca
-probability.martingale.borel_cantelli: No mathlib4#5286 2196ab363eb097c008d4497125e0dde23fb36db2
+probability.martingale.borel_cantelli: Yes mathlib4#5285 2196ab363eb097c008d4497125e0dde23fb36db2
 probability.martingale.centering: Yes mathlib4#5252 bea6c853b6edbd15e9d0941825abd04d77933ed0
 probability.martingale.convergence: Yes mathlib4#5283 f2ce6086713c78a7f880485f7917ea547a215982
 probability.martingale.optional_sampling: Yes mathlib4#5247 ba074af83b6cf54c3104e59402b39410ddbd6dca

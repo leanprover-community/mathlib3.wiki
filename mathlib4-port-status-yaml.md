@@ -12398,6 +12398,13 @@ data.vector3:
 data.zmod.algebra:
   mathlib4_file: Mathlib/Data/ZMod/Algebra.lean
   mathlib4_pr: 2990
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5284
   ported: true
   source:
     commit: 972aa4234fa56ce119d19506045158a9d76881fd
@@ -12668,6 +12675,13 @@ field_theory.is_alg_closed.basic:
 field_theory.is_alg_closed.classification:
   mathlib4_file: Mathlib/FieldTheory/IsAlgClosed/Classification.lean
   mathlib4_pr: 4940
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5284
   ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
@@ -17530,8 +17544,6 @@ phillips:
     repo: leanprover-community/mathlib
 probability.borel_cantelli:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -17656,16 +17668,9 @@ probability.martingale.basic:
     commit: ba074af83b6cf54c3104e59402b39410ddbd6dca
     repo: leanprover-community/mathlib
 probability.martingale.borel_cantelli:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Probability/Martingale/BorelCantelli.lean
-  mathlib4_pr: 5286
-  ported: false
+  mathlib4_pr: 5285
+  ported: true
   source:
     commit: 2196ab363eb097c008d4497125e0dde23fb36db2
     repo: leanprover-community/mathlib
@@ -18613,6 +18618,13 @@ ring_theory.polynomial.cyclotomic.eval:
 ring_theory.polynomial.cyclotomic.expand:
   mathlib4_file: Mathlib/RingTheory/Polynomial/Cyclotomic/Expand.lean
   mathlib4_pr: 5145
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5284
   ported: true
   source:
     commit: 5bfbcca0a7ffdd21cf1682e59106d6c942434a32
@@ -18645,8 +18657,8 @@ ring_theory.polynomial.gauss_lemma:
   mathlib4_pr: 5069
   mathlib4_sync_prs:
   - labels:
-    - color: f9d0c4
-      name: awaiting-author
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 5112
