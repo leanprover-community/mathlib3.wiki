@@ -17517,7 +17517,17 @@ order.zorn_atoms:
 oxford_invariants.2021summer.week3_p1:
   ported: false
 phillips:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Counterexamples/Phillips.lean
+  mathlib4_pr: 5282
   ported: false
+  source:
+    commit: 328375597f2c0dd00522d9c2e5a33b6a6128feeb
+    repo: leanprover-community/mathlib
 probability.borel_cantelli:
   ported: false
 probability.cond_count:
@@ -17664,8 +17674,6 @@ probability.martingale.upcrossing:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Probability/Martingale/Upcrossing.lean
   mathlib4_pr: 5281
   ported: false
@@ -21197,8 +21205,6 @@ wiedijk_100_theorems.birthday_problem:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Archive/Wiedijk100Theorems/BirthdayProblem.lean
   mathlib4_pr: 5199
   ported: false
