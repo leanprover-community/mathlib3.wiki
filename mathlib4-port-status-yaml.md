@@ -3000,8 +3000,8 @@ algebraic_geometry.AffineScheme:
   ported: false
 algebraic_geometry.Gamma_Spec_adjunction:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicGeometry/GammaSpecAdjunction.lean
@@ -14232,8 +14232,8 @@ linear_algebra.eigenspace.minpoly:
   mathlib4_pr: 4861
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: acff3f
       name: easy
     - color: D4C5F9
@@ -17633,14 +17633,9 @@ probability.kernel.cond_distrib:
 probability.kernel.condexp:
   ported: false
 probability.kernel.disintegration:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Probability/Kernel/Disintegration.lean
   mathlib4_pr: 5289
-  ported: false
+  ported: true
   source:
     commit: 6315581f5650ffa2fbdbbbedc41243c8d7070981
     repo: leanprover-community/mathlib
@@ -21244,10 +21239,10 @@ wiedijk_100_theorems.ballot_problem:
     repo: leanprover-community/mathlib
 wiedijk_100_theorems.birthday_problem:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Archive/Wiedijk100Theorems/BirthdayProblem.lean
   mathlib4_pr: 5199
   ported: false
