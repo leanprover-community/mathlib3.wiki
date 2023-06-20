@@ -17651,7 +17651,21 @@ probability.kernel.cond_cdf:
     commit: 3b88f4005dc2e28d42f974cc1ce838f0dafb39b8
     repo: leanprover-community/mathlib
 probability.kernel.cond_distrib:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Probability/Kernel/CondDistrib.lean
+  mathlib4_pr: 5293
   ported: false
+  source:
+    commit: 00abe0695d8767201e6d008afa22393978bb324d
+    repo: leanprover-community/mathlib
 probability.kernel.condexp:
   ported: false
 probability.kernel.disintegration:
