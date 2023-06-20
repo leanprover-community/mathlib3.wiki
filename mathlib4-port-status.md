@@ -898,7 +898,7 @@ category_theory.category.Cat: Yes mathlib4#2375 e97cf15cd1aec9bd5c193b2ffac5a6dc
 category_theory.category.Cat.limit: Yes mathlib4#2834 1995c7bbdbb0adb1b6d5acdc654f6cf46ed96cfa
 category_theory.category.Groupoid: Yes mathlib4#3761 c9c9fa15fec7ca18e9ec97306fb8764bfe988a7e
 category_theory.category.Kleisli: Yes mathlib4#843 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-category_theory.category.PartialFun: 'No'
+category_theory.category.PartialFun: No mathlib4#5301 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
 category_theory.category.Pointed: Yes mathlib4#2864 c8ab806ef73c20cab1d87b5157e43a82c205f28e
 category_theory.category.Quiv: Yes mathlib4#2865 350a381705199e9a070f84e98e803c3c25a97a4c
 category_theory.category.Rel: Yes mathlib4#822 afad8e438d03f9d89da2914aa06cb4964ba87a18

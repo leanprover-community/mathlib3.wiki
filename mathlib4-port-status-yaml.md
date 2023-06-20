@@ -3138,8 +3138,8 @@ algebraic_geometry.projective_spectrum.scheme:
   ported: false
 algebraic_geometry.projective_spectrum.structure_sheaf:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicGeometry/ProjectiveSpectrum/StructureSheaf.lean
@@ -5942,7 +5942,17 @@ category_theory.category.Kleisli:
     commit: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
     repo: leanprover-community/mathlib
 category_theory.category.PartialFun:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Category/PartialFun.lean
+  mathlib4_pr: 5301
   ported: false
+  source:
+    commit: 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
+    repo: leanprover-community/mathlib
 category_theory.category.Pointed:
   mathlib4_file: Mathlib/CategoryTheory/Category/Pointed.lean
   mathlib4_pr: 2864
