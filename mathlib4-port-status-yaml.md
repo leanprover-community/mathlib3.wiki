@@ -313,7 +313,17 @@ algebra.category.Group.abelian:
     commit: f7baecbb54bd0f24f228576f97b1752fc3c9b318
     repo: leanprover-community/mathlib
 algebra.category.Group.adjunctions:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Category/GroupCat/Adjunctions.lean
+  mathlib4_pr: 5292
   ported: false
+  source:
+    commit: ecef68622cf98f6d42c459e5b5a079aeecdd9842
+    repo: leanprover-community/mathlib
 algebra.category.Group.basic:
   mathlib4_file: Mathlib/Algebra/Category/GroupCat/Basic.lean
   mathlib4_pr: 3036
@@ -3043,10 +3053,10 @@ algebraic_geometry.locally_ringed_space:
     repo: leanprover-community/mathlib
 algebraic_geometry.locally_ringed_space.has_colimits:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicGeometry/LocallyRingedSpace/HasColimits.lean
   mathlib4_pr: 5260
   ported: false
@@ -15231,8 +15241,6 @@ measure_theory.constructions.prod.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 5291
   ported: true
   source:
