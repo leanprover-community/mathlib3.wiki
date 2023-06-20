@@ -4120,8 +4120,6 @@ analysis.constant_speed:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/ConstantSpeed.lean
   mathlib4_pr: 5298
   ported: false
@@ -17553,6 +17551,8 @@ oxford_invariants.2021summer.week3_p1:
   ported: false
 phillips:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: e899cd
     name: WIP
   - color: 006B75
@@ -18571,8 +18571,6 @@ ring_theory.non_zero_divisors:
     repo: leanprover-community/mathlib
 ring_theory.norm:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Norm.lean
@@ -18935,8 +18933,6 @@ ring_theory.trace:
   labels:
   - color: e899cd
     name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Trace.lean
