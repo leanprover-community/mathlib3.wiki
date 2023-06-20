@@ -16622,8 +16622,6 @@ number_theory.zeta_values:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/NumberTheory/ZetaValues.lean
   mathlib4_pr: 5300
   ported: false
@@ -18314,7 +18312,17 @@ ring_theory.ideal.minimal_prime:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 ring_theory.ideal.norm:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Ideal/Norm.lean
+  mathlib4_pr: 5311
   ported: false
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 ring_theory.ideal.operations:
   mathlib4_file: Mathlib/RingTheory/Ideal/Operations.lean
   mathlib4_pr: 2701
