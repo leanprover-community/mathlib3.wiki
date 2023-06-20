@@ -17649,8 +17649,6 @@ probability.martingale.borel_cantelli:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Probability/Martingale/BorelCantelli.lean
   mathlib4_pr: 5285
   ported: false
@@ -17670,8 +17668,6 @@ probability.martingale.convergence:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Probability/Martingale/Convergence.lean
   mathlib4_pr: 5285
   ported: false
@@ -17698,8 +17694,6 @@ probability.martingale.upcrossing:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Probability/Martingale/Upcrossing.lean
   mathlib4_pr: 5285
   ported: false
