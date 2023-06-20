@@ -18073,10 +18073,12 @@ ring_theory.dedekind_domain.ideal:
     repo: leanprover-community/mathlib
 ring_theory.dedekind_domain.integral_closure:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/DedekindDomain/IntegralClosure.lean
   mathlib4_pr: 5304
   ported: false
