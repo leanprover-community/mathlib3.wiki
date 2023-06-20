@@ -4443,7 +4443,12 @@ analysis.fourier.fourier_transform:
     commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
     repo: leanprover-community/mathlib
 analysis.fourier.poisson_summation:
+  mathlib4_file: Mathlib/Analysis/Fourier/PoissonSummation.lean
+  mathlib4_pr: 5306
   ported: false
+  source:
+    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    repo: leanprover-community/mathlib
 analysis.fourier.riemann_lebesgue_lemma:
   labels:
   - color: cc317c
