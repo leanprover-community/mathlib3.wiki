@@ -3053,14 +3053,9 @@ algebraic_geometry.locally_ringed_space:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
 algebraic_geometry.locally_ringed_space.has_colimits:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicGeometry/LocallyRingedSpace/HasColimits.lean
   mathlib4_pr: 5260
-  ported: false
+  ported: true
   source:
     commit: 533f62f4dd62a5aad24a04326e6e787c8f7e98b1
     repo: leanprover-community/mathlib
@@ -14246,15 +14241,6 @@ linear_algebra.eigenspace.is_alg_closed:
 linear_algebra.eigenspace.minpoly:
   mathlib4_file: Mathlib/LinearAlgebra/Eigenspace/Minpoly.lean
   mathlib4_pr: 4861
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: acff3f
-      name: easy
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5254
   ported: true
   source:
     commit: 8efcf8022aac8e01df8d302dcebdbc25d6a886c8
@@ -21273,14 +21259,9 @@ wiedijk_100_theorems.ballot_problem:
     commit: 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
     repo: leanprover-community/mathlib
 wiedijk_100_theorems.birthday_problem:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Archive/Wiedijk100Theorems/BirthdayProblem.lean
   mathlib4_pr: 5199
-  ported: false
+  ported: true
   source:
     commit: 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
     repo: leanprover-community/mathlib

@@ -476,7 +476,7 @@ algebraic_geometry.function_field: 'No'
 algebraic_geometry.gluing: 'No'
 algebraic_geometry.limits: 'No'
 algebraic_geometry.locally_ringed_space: Yes mathlib4#4589 f0c8bf9245297a541f468be517f1bde6195105e9
-algebraic_geometry.locally_ringed_space.has_colimits: No mathlib4#5260 533f62f4dd62a5aad24a04326e6e787c8f7e98b1
+algebraic_geometry.locally_ringed_space.has_colimits: Yes mathlib4#5260 533f62f4dd62a5aad24a04326e6e787c8f7e98b1
 algebraic_geometry.morphisms.basic: 'No'
 algebraic_geometry.morphisms.finite_type: 'No'
 algebraic_geometry.morphisms.open_immersion: 'No'
@@ -3170,7 +3170,7 @@ wiedijk_100_theorems.abel_ruffini: 'No'
 wiedijk_100_theorems.area_of_a_circle: Yes mathlib4#5114 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
 wiedijk_100_theorems.ascending_descending_sequences: Yes mathlib4#5212 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
 wiedijk_100_theorems.ballot_problem: No mathlib4#5204 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
-wiedijk_100_theorems.birthday_problem: No mathlib4#5199 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
+wiedijk_100_theorems.birthday_problem: Yes mathlib4#5199 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
 wiedijk_100_theorems.cubing_a_cube: Yes mathlib4#5201 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
 wiedijk_100_theorems.friendship_graphs: Yes mathlib4#5189 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
 wiedijk_100_theorems.herons_formula: Yes mathlib4#5177 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
