@@ -4444,8 +4444,8 @@ analysis.fourier.fourier_transform:
     repo: leanprover-community/mathlib
 analysis.fourier.poisson_summation:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Fourier/PoissonSummation.lean
@@ -18751,8 +18751,6 @@ ring_theory.polynomial.eisenstein.is_integral:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/Polynomial/Eisenstein/IsIntegral.lean
   mathlib4_pr: 5302
   ported: false
