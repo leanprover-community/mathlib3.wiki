@@ -18952,6 +18952,8 @@ ring_theory.witt_vector.domain:
   ported: false
 ring_theory.witt_vector.frobenius:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: e899cd
     name: WIP
   - color: 006B75
@@ -20195,6 +20197,8 @@ topology.homotopy.path:
     repo: leanprover-community/mathlib
 topology.homotopy.product:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: c5c5c5
     name: please-adopt
   - color: 006B75
