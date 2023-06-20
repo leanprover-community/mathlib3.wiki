@@ -17677,16 +17677,9 @@ probability.martingale.centering:
     commit: bea6c853b6edbd15e9d0941825abd04d77933ed0
     repo: leanprover-community/mathlib
 probability.martingale.convergence:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Probability/Martingale/Convergence.lean
-  mathlib4_pr: 5286
-  ported: false
+  mathlib4_pr: 5283
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
