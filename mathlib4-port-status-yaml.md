@@ -3068,7 +3068,15 @@ algebraic_geometry.morphisms.ring_hom_properties:
 algebraic_geometry.morphisms.universally_closed:
   ported: false
 algebraic_geometry.open_immersion.Scheme:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/AlgebraicGeometry/OpenImmersion/Scheme.lean
+  mathlib4_pr: 5290
   ported: false
+  source:
+    commit: 533f62f4dd62a5aad24a04326e6e787c8f7e98b1
+    repo: leanprover-community/mathlib
 algebraic_geometry.open_immersion.basic:
   mathlib4_file: Mathlib/AlgebraicGeometry/OpenImmersion/Basic.lean
   mathlib4_pr: 5046
