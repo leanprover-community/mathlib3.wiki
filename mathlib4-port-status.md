@@ -638,7 +638,7 @@ analysis.complex.upper_half_plane.basic: No mathlib4#4335 34d3797325d202bd725043
 analysis.complex.upper_half_plane.functions_bounded_at_infty: 'No'
 analysis.complex.upper_half_plane.metric: 'No'
 analysis.complex.upper_half_plane.topology: 'No'
-analysis.constant_speed: 'No'
+analysis.constant_speed: No mathlib4#5298 f0c8bf9245297a541f468be517f1bde6195105e9
 analysis.convex.basic: Yes mathlib4#3061 9003f28797c0664a49e4179487267c494477d853
 analysis.convex.between: Yes mathlib4#3790 571e13cacbed7bf042fd3058ce27157101433842
 analysis.convex.body: Yes mathlib4#3431 858a10cf68fd6c06872950fc58c4dcc68d465591
@@ -2269,7 +2269,7 @@ measure_theory.constructions.borel_space.continuous_linear_map: Yes mathlib4#416
 measure_theory.constructions.borel_space.metrizable: Yes mathlib4#4222 bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
 measure_theory.constructions.pi: Yes mathlib4#4501 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.constructions.polish: Yes mathlib4#4064 9f55d0d4363ae59948c33864cbc52e0b12e0e8ce
-measure_theory.constructions.prod.basic: Yes mathlib4#4433 3b88f4005dc2e28d42f974cc1ce838f0dafb39b8
+measure_theory.constructions.prod.basic: Yes mathlib4#4433 00abe0695d8767201e6d008afa22393978bb324d
 measure_theory.constructions.prod.integral: Yes mathlib4#4727 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.covering.besicovitch: Yes mathlib4#4794 5f6e827d81dfbeb6151d7016586ceeb0099b9655
 measure_theory.covering.besicovitch_vector_space: Yes mathlib4#4832 fd5edc43dc4f10b85abfe544b88f82cf13c5f844

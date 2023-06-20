@@ -4115,7 +4115,19 @@ analysis.complex.upper_half_plane.metric:
 analysis.complex.upper_half_plane.topology:
   ported: false
 analysis.constant_speed:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/ConstantSpeed.lean
+  mathlib4_pr: 5298
   ported: false
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 analysis.convex.basic:
   mathlib4_file: Mathlib/Analysis/Convex/Basic.lean
   mathlib4_pr: 3061
@@ -15217,16 +15229,9 @@ measure_theory.constructions.polish:
 measure_theory.constructions.prod.basic:
   mathlib4_file: Mathlib/MeasureTheory/Constructions/Prod/Basic.lean
   mathlib4_pr: 4433
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5291
   ported: true
   source:
-    commit: 3b88f4005dc2e28d42f974cc1ce838f0dafb39b8
+    commit: 00abe0695d8767201e6d008afa22393978bb324d
     repo: leanprover-community/mathlib
 measure_theory.constructions.prod.integral:
   mathlib4_file: Mathlib/MeasureTheory/Constructions/Prod/Integral.lean
@@ -17639,8 +17644,6 @@ probability.kernel.cond_cdf:
     repo: leanprover-community/mathlib
 probability.kernel.cond_distrib:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -19253,10 +19256,12 @@ set_theory.ordinal.natural_ops:
     repo: leanprover-community/mathlib
 set_theory.ordinal.notation:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/SetTheory/Ordinal/Notation.lean
   mathlib4_pr: 2470
   ported: false
