@@ -19176,12 +19176,12 @@ set_theory.ordinal.natural_ops:
     repo: leanprover-community/mathlib
 set_theory.ordinal.notation:
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/SetTheory/Ordinal/Notation.lean
   mathlib4_pr: 2470
   ported: false
