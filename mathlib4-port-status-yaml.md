@@ -17653,7 +17653,19 @@ probability.martingale.centering:
     commit: bea6c853b6edbd15e9d0941825abd04d77933ed0
     repo: leanprover-community/mathlib
 probability.martingale.convergence:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Probability/Martingale/Convergence.lean
+  mathlib4_pr: 5283
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 probability.martingale.optional_sampling:
   mathlib4_file: Mathlib/Probability/Martingale/OptionalSampling.lean
   mathlib4_pr: 5247
@@ -17674,8 +17686,10 @@ probability.martingale.upcrossing:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Probability/Martingale/Upcrossing.lean
-  mathlib4_pr: 5281
+  mathlib4_pr: 5283
   ported: false
   source:
     commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
