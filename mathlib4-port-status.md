@@ -2792,7 +2792,7 @@ ring_theory.polynomial.cyclotomic.expand: Yes mathlib4#5145 5bfbcca0a7ffdd21cf16
 ring_theory.polynomial.cyclotomic.roots: Yes mathlib4#5138 7fdeecc0d03cd40f7a165e6cf00a4d2286db599f
 ring_theory.polynomial.dickson: Yes mathlib4#4382 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.polynomial.eisenstein.basic: Yes mathlib4#3382 2032a878972d5672e7c27c957e7a6e297b044973
-ring_theory.polynomial.eisenstein.is_integral: 'No'
+ring_theory.polynomial.eisenstein.is_integral: No mathlib4#5302 5bfbcca0a7ffdd21cf1682e59106d6c942434a32
 ring_theory.polynomial.gauss_lemma: Yes mathlib4#5069 e3f4be1fcb5376c4948d7f095bec45350bfb9d1a
 ring_theory.polynomial.hermite.basic: Yes mathlib4#3967 938d3db9c278f8a52c0f964a405806f0f2b09b74
   Do not port without pinging @lukemantle who is actively developing this new file
