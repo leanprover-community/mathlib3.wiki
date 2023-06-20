@@ -3005,8 +3005,6 @@ algebraic_geometry.Gamma_Spec_adjunction:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/AlgebraicGeometry/GammaSpecAdjunction.lean
   mathlib4_pr: 5079
   ported: false
@@ -16484,8 +16482,6 @@ number_theory.number_field.basic:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/NumberTheory/NumberField/Basic.lean
   mathlib4_pr: 5309
   ported: false
@@ -18100,8 +18096,6 @@ ring_theory.dedekind_domain.integral_closure:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/DedekindDomain/IntegralClosure.lean
   mathlib4_pr: 5309
   ported: false
