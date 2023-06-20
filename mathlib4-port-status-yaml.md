@@ -13672,7 +13672,17 @@ group_theory.transfer:
     commit: 56489b558d42c30f6aac5947cafc9a594f60813b
     repo: leanprover-community/mathlib
 homogeneous_prime_not_prime:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Counterexamples/HomogeneousPrimeNotPrime.lean
+  mathlib4_pr: 5287
   ported: false
+  source:
+    commit: 328375597f2c0dd00522d9c2e5a33b6a6128feeb
+    repo: leanprover-community/mathlib
 imo.imo1959_q1:
   mathlib4_file: Archive/Imo/Imo1959Q1.lean
   mathlib4_pr: 5089
@@ -17544,8 +17554,8 @@ phillips:
     repo: leanprover-community/mathlib
 probability.borel_cantelli:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Probability/BorelCantelli.lean
@@ -18657,8 +18667,8 @@ ring_theory.polynomial.gauss_lemma:
   mathlib4_pr: 5069
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 5112
