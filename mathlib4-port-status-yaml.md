@@ -18662,16 +18662,9 @@ ring_theory.polynomial.eisenstein.is_integral:
 ring_theory.polynomial.gauss_lemma:
   mathlib4_file: Mathlib/RingTheory/Polynomial/GaussLemma.lean
   mathlib4_pr: 5069
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5112
   ported: true
   source:
-    commit: df76f43357840485b9d04ed5dee5ab115d420e87
+    commit: e3f4be1fcb5376c4948d7f095bec45350bfb9d1a
     repo: leanprover-community/mathlib
 ring_theory.polynomial.hermite.basic:
   comment:
@@ -19017,6 +19010,8 @@ ring_theory.witt_vector.frobenius:
     name: help-wanted
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/WittVector/Frobenius.lean

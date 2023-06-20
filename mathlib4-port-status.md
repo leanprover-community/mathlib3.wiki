@@ -2793,7 +2793,7 @@ ring_theory.polynomial.cyclotomic.roots: Yes mathlib4#5138 7fdeecc0d03cd40f7a165
 ring_theory.polynomial.dickson: Yes mathlib4#4382 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.polynomial.eisenstein.basic: Yes mathlib4#3382 2032a878972d5672e7c27c957e7a6e297b044973
 ring_theory.polynomial.eisenstein.is_integral: 'No'
-ring_theory.polynomial.gauss_lemma: Yes mathlib4#5069 df76f43357840485b9d04ed5dee5ab115d420e87
+ring_theory.polynomial.gauss_lemma: Yes mathlib4#5069 e3f4be1fcb5376c4948d7f095bec45350bfb9d1a
 ring_theory.polynomial.hermite.basic: Yes mathlib4#3967 938d3db9c278f8a52c0f964a405806f0f2b09b74
   Do not port without pinging @lukemantle who is actively developing this new file
 ring_theory.polynomial.hermite.gaussian: Yes mathlib4#5006 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
