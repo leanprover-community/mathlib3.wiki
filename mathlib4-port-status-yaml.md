@@ -17529,7 +17529,21 @@ phillips:
     commit: 328375597f2c0dd00522d9c2e5a33b6a6128feeb
     repo: leanprover-community/mathlib
 probability.borel_cantelli:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Probability/BorelCantelli.lean
+  mathlib4_pr: 5286
   ported: false
+  source:
+    commit: 2f8347015b12b0864dfaf366ec4909eb70c78740
+    repo: leanprover-community/mathlib
 probability.cond_count:
   mathlib4_file: Mathlib/Probability/CondCount.lean
   mathlib4_pr: 3889
@@ -17645,12 +17659,16 @@ probability.martingale.basic:
     repo: leanprover-community/mathlib
 probability.martingale.borel_cantelli:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Probability/Martingale/BorelCantelli.lean
-  mathlib4_pr: 5285
+  mathlib4_pr: 5286
   ported: false
   source:
     commit: 2196ab363eb097c008d4497125e0dde23fb36db2
@@ -17664,12 +17682,16 @@ probability.martingale.centering:
     repo: leanprover-community/mathlib
 probability.martingale.convergence:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Probability/Martingale/Convergence.lean
-  mathlib4_pr: 5285
+  mathlib4_pr: 5286
   ported: false
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
@@ -17690,12 +17712,16 @@ probability.martingale.optional_stopping:
     repo: leanprover-community/mathlib
 probability.martingale.upcrossing:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Probability/Martingale/Upcrossing.lean
-  mathlib4_pr: 5285
+  mathlib4_pr: 5286
   ported: false
   source:
     commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
