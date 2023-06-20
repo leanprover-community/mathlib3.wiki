@@ -17658,8 +17658,6 @@ probability.martingale.convergence:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Probability/Martingale/Convergence.lean
   mathlib4_pr: 5283
   ported: false
@@ -17686,8 +17684,6 @@ probability.martingale.upcrossing:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Probability/Martingale/Upcrossing.lean
   mathlib4_pr: 5283
   ported: false
