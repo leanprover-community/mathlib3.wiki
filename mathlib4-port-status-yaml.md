@@ -17998,8 +17998,6 @@ ring_theory.complex:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/Complex.lean
   mathlib4_pr: 5303
   ported: false
@@ -18069,7 +18067,17 @@ ring_theory.dedekind_domain.ideal:
     commit: 2bbc7e3884ba234309d2a43b19144105a753292e
     repo: leanprover-community/mathlib
 ring_theory.dedekind_domain.integral_closure:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/DedekindDomain/IntegralClosure.lean
+  mathlib4_pr: 5304
   ported: false
+  source:
+    commit: 4cf7ca0e69e048b006674cf4499e5c7d296a89e0
+    repo: leanprover-community/mathlib
 ring_theory.dedekind_domain.pid:
   mathlib4_file: Mathlib/RingTheory/DedekindDomain/PID.lean
   mathlib4_pr: 4855
