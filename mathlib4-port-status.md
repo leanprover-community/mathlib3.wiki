@@ -681,7 +681,7 @@ analysis.convex.uniform: Yes mathlib4#4134 17ef379e997badd73e5eabb4d38f11919ab3c
 analysis.convolution: No mathlib4#4929 f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
 analysis.fourier.add_circle: Yes mathlib4#5273 8f9fea08977f7e450770933ee6abb20733b47c92
 analysis.fourier.fourier_transform: Yes mathlib4#4927 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
-analysis.fourier.poisson_summation: No mathlib4#5306 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+analysis.fourier.poisson_summation: Yes mathlib4#5306 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 analysis.fourier.riemann_lebesgue_lemma: No mathlib4#4950 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 analysis.hofer: Yes mathlib4#3321 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.inner_product_space.adjoint: Yes mathlib4#4476 46b633fd842bef9469441c0209906f6dddd2b4f5
@@ -2699,7 +2699,7 @@ ring_theory.dedekind_domain.dvr: Yes mathlib4#4846 f0c8bf9245297a541f468be517f1b
 ring_theory.dedekind_domain.factorization: Yes mathlib4#4721 2f588be38bb5bec02f218ba14f82fc82eb663f87
 ring_theory.dedekind_domain.finite_adele_ring: 'No'
 ring_theory.dedekind_domain.ideal: Yes mathlib4#4630 2bbc7e3884ba234309d2a43b19144105a753292e
-ring_theory.dedekind_domain.integral_closure: No mathlib4#5309 4cf7ca0e69e048b006674cf4499e5c7d296a89e0
+ring_theory.dedekind_domain.integral_closure: Yes mathlib4#5304 4cf7ca0e69e048b006674cf4499e5c7d296a89e0
 ring_theory.dedekind_domain.pid: Yes mathlib4#4855 6010cf523816335f7bae7f8584cb2edaace73940
 ring_theory.dedekind_domain.selmer_group: 'No'
 ring_theory.derivation.basic: Yes mathlib4#4575 b608348ffaeb7f557f2fd46876037abafd326ff3

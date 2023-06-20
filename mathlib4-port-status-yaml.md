@@ -314,8 +314,8 @@ algebra.category.Group.abelian:
     repo: leanprover-community/mathlib
 algebra.category.Group.adjunctions:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Category/GroupCat/Adjunctions.lean
@@ -4445,14 +4445,9 @@ analysis.fourier.fourier_transform:
     commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
     repo: leanprover-community/mathlib
 analysis.fourier.poisson_summation:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Fourier/PoissonSummation.lean
   mathlib4_pr: 5306
-  ported: false
+  ported: true
   source:
     commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
     repo: leanprover-community/mathlib
@@ -16478,8 +16473,6 @@ number_theory.multiplicity:
     repo: leanprover-community/mathlib
 number_theory.number_field.basic:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -18091,16 +18084,9 @@ ring_theory.dedekind_domain.ideal:
     commit: 2bbc7e3884ba234309d2a43b19144105a753292e
     repo: leanprover-community/mathlib
 ring_theory.dedekind_domain.integral_closure:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/DedekindDomain/IntegralClosure.lean
-  mathlib4_pr: 5309
-  ported: false
+  mathlib4_pr: 5304
+  ported: true
   source:
     commit: 4cf7ca0e69e048b006674cf4499e5c7d296a89e0
     repo: leanprover-community/mathlib
