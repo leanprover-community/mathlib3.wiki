@@ -15227,6 +15227,15 @@ measure_theory.constructions.polish:
 measure_theory.constructions.prod.basic:
   mathlib4_file: Mathlib/MeasureTheory/Constructions/Prod/Basic.lean
   mathlib4_pr: 4433
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5291
   ported: true
   source:
     commit: 3b88f4005dc2e28d42f974cc1ce838f0dafb39b8
