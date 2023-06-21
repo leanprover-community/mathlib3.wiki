@@ -16341,8 +16341,6 @@ number_theory.function_field:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/NumberTheory/FunctionField.lean
   mathlib4_pr: 5332
   ported: false
