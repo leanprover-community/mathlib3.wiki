@@ -19035,14 +19035,9 @@ ring_theory.valuation.valuation_ring:
     commit: c163ec99dfc664628ca15d215fce0a5b9c265b68
     repo: leanprover-community/mathlib
 ring_theory.valuation.valuation_subring:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Valuation/ValuationSubring.lean
   mathlib4_pr: 4791
-  ported: false
+  ported: true
   source:
     commit: 2196ab363eb097c008d4497125e0dde23fb36db2
     repo: leanprover-community/mathlib
