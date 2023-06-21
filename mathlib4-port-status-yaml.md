@@ -4407,7 +4407,12 @@ analysis.convex.uniform:
     commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
     repo: leanprover-community/mathlib
 analysis.convolution:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Convolution.lean
+  mathlib4_pr: 4929
+  ported: true
+  source:
+    commit: f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
+    repo: leanprover-community/mathlib
 analysis.fourier.add_circle:
   mathlib4_file: Mathlib/Analysis/Fourier/AddCircle.lean
   mathlib4_pr: 5273
