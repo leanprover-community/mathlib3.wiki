@@ -12615,17 +12615,7 @@ field_theory.finite.basic:
     commit: 12a85fac627bea918960da036049d611b1a3ee43
     repo: leanprover-community/mathlib
 field_theory.finite.galois_field:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/FieldTheory/Finite/GaloisField.lean
-  mathlib4_pr: 5139
   ported: false
-  source:
-    commit: 0723536a0522d24fc2f159a096fb3304bef77472
-    repo: leanprover-community/mathlib
 field_theory.finite.polynomial:
   mathlib4_file: Mathlib/FieldTheory/Finite/Polynomial.lean
   mathlib4_pr: 4597
@@ -19036,6 +19026,8 @@ ring_theory.valuation.valuation_ring:
     repo: leanprover-community/mathlib
 ring_theory.valuation.valuation_subring:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   - color: E96E5B
