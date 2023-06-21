@@ -1529,6 +1529,7 @@ data.matrix.char_p: Yes mathlib4#3250 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
 data.matrix.dmatrix: Yes mathlib4#1605 9003f28797c0664a49e4179487267c494477d853
 data.matrix.dual_number: Yes mathlib4#3239 eb0cb4511aaef0da2462207b67358a0e1fe1e2ee
 data.matrix.hadamard: Yes mathlib4#3238 3e068ece210655b7b9a9477c3aff38a492400aa1
+data.matrix.invertible: 'No'
 data.matrix.kronecker: Yes mathlib4#4068 3e068ece210655b7b9a9477c3aff38a492400aa1
 data.matrix.notation: Yes mathlib4#3427 a99f85220eaf38f14f94e04699943e185a5e1d1a
 data.matrix.pequiv: Yes mathlib4#3234 3e068ece210655b7b9a9477c3aff38a492400aa1

@@ -10322,6 +10322,8 @@ data.matrix.hadamard:
   source:
     commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
     repo: leanprover-community/mathlib
+data.matrix.invertible:
+  ported: false
 data.matrix.kronecker:
   mathlib4_file: Mathlib/Data/Matrix/Kronecker.lean
   mathlib4_pr: 4068
