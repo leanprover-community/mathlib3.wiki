@@ -17591,7 +17591,12 @@ order.zorn_atoms:
 oxford_invariants.2021summer.week3_p1:
   ported: false
 phillips:
-  ported: false
+  mathlib4_file: Counterexamples/Phillips.lean
+  mathlib4_pr: 5282
+  ported: true
+  source:
+    commit: 328375597f2c0dd00522d9c2e5a33b6a6128feeb
+    repo: leanprover-community/mathlib
 probability.borel_cantelli:
   mathlib4_file: Mathlib/Probability/BorelCantelli.lean
   mathlib4_pr: 5286
@@ -17628,14 +17633,9 @@ probability.density:
     commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
     repo: leanprover-community/mathlib
 probability.ident_distrib:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Probability/IdentDistrib.lean
-  mathlib4_pr: 5336
-  ported: false
+  mathlib4_pr: 5331
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
@@ -17780,7 +17780,12 @@ probability.martingale.upcrossing:
     commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
     repo: leanprover-community/mathlib
 probability.moments:
-  ported: false
+  mathlib4_file: Mathlib/Probability/Moments.lean
+  mathlib4_pr: 5338
+  ported: true
+  source:
+    commit: 85453a2a14be8da64caf15ca50930cf4c6e5d8de
+    repo: leanprover-community/mathlib
 probability.notation:
   mathlib4_file: Mathlib/Probability/Notation.lean
   mathlib4_pr: 5187
@@ -17890,7 +17895,12 @@ representation_theory.Action:
     commit: 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
     repo: leanprover-community/mathlib
 representation_theory.Rep:
-  ported: false
+  mathlib4_file: Mathlib/RepresentationTheory/Rep.lean
+  mathlib4_pr: 5041
+  ported: true
+  source:
+    commit: cec81510e48e579bde6acd8568c06a87af045b63
+    repo: leanprover-community/mathlib
 representation_theory.basic:
   mathlib4_file: Mathlib/RepresentationTheory/Basic.lean
   mathlib4_pr: 4240
