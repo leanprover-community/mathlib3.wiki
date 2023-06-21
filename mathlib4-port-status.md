@@ -2463,7 +2463,7 @@ number_theory.number_field.basic: Yes mathlib4#5309 f0c8bf9245297a541f468be517f1
 number_theory.number_field.canonical_embedding: 'No'
 number_theory.number_field.class_number: 'No'
 number_theory.number_field.embeddings: 'No'
-number_theory.number_field.norm: 'No'
+number_theory.number_field.norm: No mathlib4#5353 00f91228655eecdcd3ac97a7fd8dbcb139fe990a
 number_theory.number_field.units: 'No'
 number_theory.padics.hensel: Yes mathlib4#4344 f2ce6086713c78a7f880485f7917ea547a215982
 number_theory.padics.padic_integers: Yes mathlib4#4269 f0c8bf9245297a541f468be517f1bde6195105e9

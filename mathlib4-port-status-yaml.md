@@ -16494,7 +16494,19 @@ number_theory.number_field.class_number:
 number_theory.number_field.embeddings:
   ported: false
 number_theory.number_field.norm:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/NumberTheory/NumberField/Norm.lean
+  mathlib4_pr: 5353
   ported: false
+  source:
+    commit: 00f91228655eecdcd3ac97a7fd8dbcb139fe990a
+    repo: leanprover-community/mathlib
 number_theory.number_field.units:
   ported: false
 number_theory.padics.hensel:
