@@ -12410,8 +12410,8 @@ data.zmod.algebra:
   mathlib4_pr: 2990
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5284
@@ -12689,8 +12689,8 @@ field_theory.is_alg_closed.classification:
   mathlib4_pr: 4940
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5284
@@ -18712,8 +18712,8 @@ ring_theory.polynomial.cyclotomic.expand:
   mathlib4_pr: 5145
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5284
