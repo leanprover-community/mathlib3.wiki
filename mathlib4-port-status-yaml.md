@@ -17643,8 +17643,8 @@ probability.ident_distrib:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Probability/IdentDistrib.lean
@@ -17795,12 +17795,10 @@ probability.martingale.upcrossing:
     repo: leanprover-community/mathlib
 probability.moments:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Probability/Moments.lean
   mathlib4_pr: 5338
   ported: false
@@ -17874,8 +17872,8 @@ probability.strong_law:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Probability/StrongLaw.lean
