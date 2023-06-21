@@ -1291,7 +1291,7 @@ control.applicative: Yes mathlib4#798 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 control.basic: Yes mathlib4#588 08aeb33b5b693fb1392a7568ae2c0b253516535e
 control.bifunctor: Yes mathlib4#2439 dc1525fb3ef6eb4348fb1749c302d8abc303d34a
 control.bitraversable.basic: Yes mathlib4#2804 6f1d45dcccf674593073ee4e54da10ba35aedbc0
-control.bitraversable.instances: No mathlib4#5225 1e7f6b9a746d445350890f3ad5236f3fc686c103
+control.bitraversable.instances: 'No'
 control.bitraversable.lemmas: Yes mathlib4#3460 58581d0fe523063f5651df0619be2bf65012a94a
 control.equiv_functor: Yes mathlib4#649 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 control.equiv_functor.instances: Yes mathlib4#1613 9003f28797c0664a49e4179487267c494477d853
@@ -1310,7 +1310,7 @@ control.traversable.equiv: Yes mathlib4#1136 706d88f2b8fdfeb0b22796433d7a6c1a010
 control.traversable.instances: Yes mathlib4#1393 18a5306c091183ac90884daa9373fa3b178e8607
 control.traversable.lemmas: Yes mathlib4#948 3342d1b2178381196f818146ff79bc0e7ccd9e2d
 control.ulift: Yes mathlib4#638 99e8971dc62f1f7ecf693d75e75fbbabd55849de
-control.uliftable: No mathlib4#5223 cc8c90d4ac61725a8f6c92691d8abcd2dec88115
+control.uliftable: 'No'
 cyclotomic_105: Yes mathlib4#5117 328375597f2c0dd00522d9c2e5a33b6a6128feeb
 data.W.basic: Yes mathlib4#1743 2445c98ae4b87eabebdde552593519b9b6dc350c
 data.W.cardinal: Yes mathlib4#2465 6eeb941cf39066417a09b1bbc6e74761cadfcb1a
@@ -2639,7 +2639,7 @@ probability.kernel.basic: Yes mathlib4#4879 fd5edc43dc4f10b85abfe544b88f82cf13c5
 probability.kernel.composition: Yes mathlib4#5044 3b92d54a05ee592aa2c6181a4e76b1bb7cc45d0b
 probability.kernel.cond_cdf: Yes mathlib4#5143 3b88f4005dc2e28d42f974cc1ce838f0dafb39b8
 probability.kernel.cond_distrib: Yes mathlib4#5293 00abe0695d8767201e6d008afa22393978bb324d
-probability.kernel.condexp: No mathlib4#5324 00abe0695d8767201e6d008afa22393978bb324d
+probability.kernel.condexp: 'No'
 probability.kernel.disintegration: Yes mathlib4#5289 6315581f5650ffa2fbdbbbedc41243c8d7070981
 probability.kernel.integral_comp_prod: Yes mathlib4#5140 c0d694db494dd4f9aa57f2714b6e4c82b4ebc113
 probability.kernel.invariance: Yes mathlib4#5142 3b92d54a05ee592aa2c6181a4e76b1bb7cc45d0b
@@ -2886,7 +2886,7 @@ set_theory.ordinal.cantor_normal_form: Yes mathlib4#2471 991ff3b5269848f6dd942ae
 set_theory.ordinal.exponential: Yes mathlib4#2330 b67044ba53af18680e1dd246861d9584e968495d
 set_theory.ordinal.fixed_point: Yes mathlib4#2416 0dd4319a17376eda5763cd0a7e0d35bbaaa50e83
 set_theory.ordinal.natural_ops: Yes mathlib4#2353 740acc0e6f9adf4423f92a485d0456fc271482da
-set_theory.ordinal.notation: No mathlib4#2470 b67044ba53af18680e1dd246861d9584e968495d
+set_theory.ordinal.notation: 'No'
 set_theory.ordinal.principal: Yes mathlib4#2442 9b2660e1b25419042c8da10bf411aa3c67f14383
 set_theory.ordinal.topology: Yes mathlib4#2342 740acc0e6f9adf4423f92a485d0456fc271482da
 set_theory.surreal.basic: 'No'

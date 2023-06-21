@@ -4099,6 +4099,8 @@ analysis.complex.upper_half_plane.basic:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Complex/UpperHalfPlane/Basic.lean
   mathlib4_pr: 4335
   ported: false
@@ -5940,6 +5942,8 @@ category_theory.category.Kleisli:
     repo: leanprover-community/mathlib
 category_theory.category.PartialFun:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Category/PartialFun.lean
@@ -8674,17 +8678,7 @@ control.bitraversable.basic:
     commit: 6f1d45dcccf674593073ee4e54da10ba35aedbc0
     repo: leanprover-community/mathlib
 control.bitraversable.instances:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Control/Bitraversable/Instances.lean
-  mathlib4_pr: 5225
   ported: false
-  source:
-    commit: 1e7f6b9a746d445350890f3ad5236f3fc686c103
-    repo: leanprover-community/mathlib
 control.bitraversable.lemmas:
   mathlib4_file: Mathlib/Control/Bitraversable/Lemmas.lean
   mathlib4_pr: 3460
@@ -8804,17 +8798,7 @@ control.ulift:
     commit: 99e8971dc62f1f7ecf693d75e75fbbabd55849de
     repo: leanprover-community/mathlib
 control.uliftable:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Control/ULiftable.lean
-  mathlib4_pr: 5223
   ported: false
-  source:
-    commit: cc8c90d4ac61725a8f6c92691d8abcd2dec88115
-    repo: leanprover-community/mathlib
 cyclotomic_105:
   mathlib4_file: Counterexamples/Cyclotomic105.lean
   mathlib4_pr: 5117
@@ -10876,8 +10860,12 @@ data.nat.multiplicity:
     repo: leanprover-community/mathlib
 data.nat.nth:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Data/Nat/Nth.lean
   mathlib4_pr: 2297
   ported: false
@@ -17677,17 +17665,7 @@ probability.kernel.cond_distrib:
     commit: 00abe0695d8767201e6d008afa22393978bb324d
     repo: leanprover-community/mathlib
 probability.kernel.condexp:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Probability/Kernel/Condexp.lean
-  mathlib4_pr: 5324
   ported: false
-  source:
-    commit: 00abe0695d8767201e6d008afa22393978bb324d
-    repo: leanprover-community/mathlib
 probability.kernel.disintegration:
   mathlib4_file: Mathlib/Probability/Kernel/Disintegration.lean
   mathlib4_pr: 5289
@@ -19310,17 +19288,7 @@ set_theory.ordinal.natural_ops:
     commit: 740acc0e6f9adf4423f92a485d0456fc271482da
     repo: leanprover-community/mathlib
 set_theory.ordinal.notation:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/SetTheory/Ordinal/Notation.lean
-  mathlib4_pr: 2470
   ported: false
-  source:
-    commit: b67044ba53af18680e1dd246861d9584e968495d
-    repo: leanprover-community/mathlib
 set_theory.ordinal.principal:
   mathlib4_file: Mathlib/SetTheory/Ordinal/Principal.lean
   mathlib4_pr: 2442
