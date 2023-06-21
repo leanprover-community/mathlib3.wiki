@@ -2996,10 +2996,12 @@ algebraic_geometry.AffineScheme:
   ported: false
 algebraic_geometry.Gamma_Spec_adjunction:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/AlgebraicGeometry/GammaSpecAdjunction.lean
   mathlib4_pr: 5079
   ported: false
