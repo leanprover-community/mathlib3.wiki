@@ -314,10 +314,10 @@ algebra.category.Group.abelian:
     repo: leanprover-community/mathlib
 algebra.category.Group.adjunctions:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/GroupCat/Adjunctions.lean
   mathlib4_pr: 5292
   ported: false
@@ -4457,6 +4457,8 @@ analysis.fourier.riemann_lebesgue_lemma:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Fourier/RiemannLebesgueLemma.lean
   mathlib4_pr: 4950
   ported: false
@@ -16473,10 +16475,10 @@ number_theory.multiplicity:
     repo: leanprover-community/mathlib
 number_theory.number_field.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/NumberField/Basic.lean
   mathlib4_pr: 5309
   ported: false
@@ -16617,6 +16619,8 @@ number_theory.zeta_values:
     name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/NumberTheory/ZetaValues.lean
   mathlib4_pr: 5300
   ported: false
