@@ -1837,7 +1837,7 @@ data.vector.basic: Yes mathlib4#1633 f694c7dead66f5d4c80f446c796a5aad14707f0e
 data.vector.mem: Yes mathlib4#1697 509de852e1de55e1efa8eacfa11df0823f26f226
 data.vector.zip: Yes mathlib4#1705 1126441d6bccf98c81214a0780c73d499f6721fe
 data.vector3: Yes mathlib4#1204 3d7987cda72abc473c7cdbbb075170e9ac620042
-data.zmod.algebra: Yes mathlib4#2990 972aa4234fa56ce119d19506045158a9d76881fd
+data.zmod.algebra: Yes mathlib4#2990 0723536a0522d24fc2f159a096fb3304bef77472
 data.zmod.basic: Yes mathlib4#2870 74ad1c88c77e799d2fea62801d1dbbd698cff1b7
 data.zmod.coprime: Yes mathlib4#3019 4b4975cf92a1ffe2ddfeff6ff91b0c46a9162bf5
 data.zmod.defs: Yes mathlib4#1713 1126441d6bccf98c81214a0780c73d499f6721fe
@@ -1878,7 +1878,7 @@ field_theory.galois: Yes mathlib4#5115 9fb8964792b4237dac6200193a0d533f1b3f7423
 field_theory.intermediate_field: Yes mathlib4#4258 c596622fccd6e0321979d94931c964054dea2d26
 field_theory.is_alg_closed.algebraic_closure: Yes mathlib4#5074 df76f43357840485b9d04ed5dee5ab115d420e87
 field_theory.is_alg_closed.basic: Yes mathlib4#4888 00f91228655eecdcd3ac97a7fd8dbcb139fe990a
-field_theory.is_alg_closed.classification: Yes mathlib4#4940 70fd9563a21e7b963887c9360bd29b2393e6225a
+field_theory.is_alg_closed.classification: Yes mathlib4#4940 0723536a0522d24fc2f159a096fb3304bef77472
 field_theory.is_alg_closed.spectrum: Yes mathlib4#4935 58a272265b5e05f258161260dd2c5d247213cbd3
 field_theory.krull_topology: Yes mathlib4#5170 039a089d2a4b93c761b234f3e5f5aeb752bac60f
 field_theory.laurent: Yes mathlib4#4512 70fd9563a21e7b963887c9360bd29b2393e6225a
@@ -2790,7 +2790,7 @@ ring_theory.polynomial.chebyshev: Yes mathlib4#2880 d774451114d6045faeb6751c396b
 ring_theory.polynomial.content: Yes mathlib4#3066 7a030ab8eb5d99f05a891dccc49c5b5b90c947d3
 ring_theory.polynomial.cyclotomic.basic: Yes mathlib4#4805 7fdeecc0d03cd40f7a165e6cf00a4d2286db599f
 ring_theory.polynomial.cyclotomic.eval: Yes mathlib4#5144 5bfbcca0a7ffdd21cf1682e59106d6c942434a32
-ring_theory.polynomial.cyclotomic.expand: Yes mathlib4#5145 5bfbcca0a7ffdd21cf1682e59106d6c942434a32
+ring_theory.polynomial.cyclotomic.expand: Yes mathlib4#5145 0723536a0522d24fc2f159a096fb3304bef77472
 ring_theory.polynomial.cyclotomic.roots: Yes mathlib4#5138 7fdeecc0d03cd40f7a165e6cf00a4d2286db599f
 ring_theory.polynomial.dickson: Yes mathlib4#4382 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.polynomial.eisenstein.basic: Yes mathlib4#3382 2032a878972d5672e7c27c957e7a6e297b044973

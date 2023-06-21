@@ -12408,16 +12408,9 @@ data.vector3:
 data.zmod.algebra:
   mathlib4_file: Mathlib/Data/ZMod/Algebra.lean
   mathlib4_pr: 2990
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5284
   ported: true
   source:
-    commit: 972aa4234fa56ce119d19506045158a9d76881fd
+    commit: 0723536a0522d24fc2f159a096fb3304bef77472
     repo: leanprover-community/mathlib
 data.zmod.basic:
   mathlib4_file: Mathlib/Data/ZMod/Basic.lean
@@ -12623,8 +12616,6 @@ field_theory.finite.basic:
     repo: leanprover-community/mathlib
 field_theory.finite.galois_field:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/FieldTheory/Finite/GaloisField.lean
@@ -12687,16 +12678,9 @@ field_theory.is_alg_closed.basic:
 field_theory.is_alg_closed.classification:
   mathlib4_file: Mathlib/FieldTheory/IsAlgClosed/Classification.lean
   mathlib4_pr: 4940
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5284
   ported: true
   source:
-    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    commit: 0723536a0522d24fc2f159a096fb3304bef77472
     repo: leanprover-community/mathlib
 field_theory.is_alg_closed.spectrum:
   mathlib4_file: Mathlib/FieldTheory/IsAlgClosed/Spectrum.lean
@@ -18710,16 +18694,9 @@ ring_theory.polynomial.cyclotomic.eval:
 ring_theory.polynomial.cyclotomic.expand:
   mathlib4_file: Mathlib/RingTheory/Polynomial/Cyclotomic/Expand.lean
   mathlib4_pr: 5145
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5284
   ported: true
   source:
-    commit: 5bfbcca0a7ffdd21cf1682e59106d6c942434a32
+    commit: 0723536a0522d24fc2f159a096fb3304bef77472
     repo: leanprover-community/mathlib
 ring_theory.polynomial.cyclotomic.roots:
   mathlib4_file: Mathlib/RingTheory/Polynomial/Cyclotomic/Roots.lean
@@ -19093,8 +19070,6 @@ ring_theory.witt_vector.frobenius:
     name: help-wanted
   - color: e899cd
     name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/WittVector/Frobenius.lean
