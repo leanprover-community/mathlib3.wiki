@@ -18001,14 +18001,9 @@ ring_theory.class_group:
     commit: 565eb991e264d0db702722b4bde52ee5173c9950
     repo: leanprover-community/mathlib
 ring_theory.complex:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Complex.lean
   mathlib4_pr: 5303
-  ported: false
+  ported: true
   source:
     commit: 9015c511549dc77a0f8d6eba021d8ac4bba20c82
     repo: leanprover-community/mathlib
