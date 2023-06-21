@@ -2996,8 +2996,8 @@ algebraic_geometry.AffineScheme:
   ported: false
 algebraic_geometry.Gamma_Spec_adjunction:
   labels:
-  - color: 1d76db
-    name: blocked-by-core-PR
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicGeometry/GammaSpecAdjunction.lean
@@ -8678,7 +8678,12 @@ control.bitraversable.basic:
     commit: 6f1d45dcccf674593073ee4e54da10ba35aedbc0
     repo: leanprover-community/mathlib
 control.bitraversable.instances:
-  ported: false
+  mathlib4_file: Mathlib/Control/Bitraversable/Instances.lean
+  mathlib4_pr: 5225
+  ported: true
+  source:
+    commit: 1e7f6b9a746d445350890f3ad5236f3fc686c103
+    repo: leanprover-community/mathlib
 control.bitraversable.lemmas:
   mathlib4_file: Mathlib/Control/Bitraversable/Lemmas.lean
   mathlib4_pr: 3460
@@ -8798,7 +8803,12 @@ control.ulift:
     commit: 99e8971dc62f1f7ecf693d75e75fbbabd55849de
     repo: leanprover-community/mathlib
 control.uliftable:
-  ported: false
+  mathlib4_file: Mathlib/Control/ULiftable.lean
+  mathlib4_pr: 5223
+  ported: true
+  source:
+    commit: cc8c90d4ac61725a8f6c92691d8abcd2dec88115
+    repo: leanprover-community/mathlib
 cyclotomic_105:
   mathlib4_file: Counterexamples/Cyclotomic105.lean
   mathlib4_pr: 5117
@@ -10864,8 +10874,6 @@ data.nat.nth:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Data/Nat/Nth.lean
   mathlib4_pr: 2297
   ported: false
@@ -17665,7 +17673,12 @@ probability.kernel.cond_distrib:
     commit: 00abe0695d8767201e6d008afa22393978bb324d
     repo: leanprover-community/mathlib
 probability.kernel.condexp:
-  ported: false
+  mathlib4_file: Mathlib/Probability/Kernel/Condexp.lean
+  mathlib4_pr: 5324
+  ported: true
+  source:
+    commit: 00abe0695d8767201e6d008afa22393978bb324d
+    repo: leanprover-community/mathlib
 probability.kernel.disintegration:
   mathlib4_file: Mathlib/Probability/Kernel/Disintegration.lean
   mathlib4_pr: 5289
@@ -19288,7 +19301,12 @@ set_theory.ordinal.natural_ops:
     commit: 740acc0e6f9adf4423f92a485d0456fc271482da
     repo: leanprover-community/mathlib
 set_theory.ordinal.notation:
-  ported: false
+  mathlib4_file: Mathlib/SetTheory/Ordinal/Notation.lean
+  mathlib4_pr: 2470
+  ported: true
+  source:
+    commit: b67044ba53af18680e1dd246861d9584e968495d
+    repo: leanprover-community/mathlib
 set_theory.ordinal.principal:
   mathlib4_file: Mathlib/SetTheory/Ordinal/Principal.lean
   mathlib4_pr: 2442
