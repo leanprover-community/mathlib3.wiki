@@ -16291,8 +16291,8 @@ number_theory.class_number.function_field:
   ported: false
 number_theory.cyclotomic.basic:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/NumberTheory/Cyclotomic/Basic.lean
