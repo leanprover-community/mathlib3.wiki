@@ -3099,7 +3099,15 @@ algebraic_geometry.presheafed_space:
     commit: d39590fc8728fbf6743249802486f8c91ffe07bc
     repo: leanprover-community/mathlib
 algebraic_geometry.presheafed_space.gluing:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/AlgebraicGeometry/PresheafedSpace/Gluing.lean
+  mathlib4_pr: 5356
   ported: false
+  source:
+    commit: 533f62f4dd62a5aad24a04326e6e787c8f7e98b1
+    repo: leanprover-community/mathlib
 algebraic_geometry.presheafed_space.has_colimits:
   mathlib4_file: Mathlib/AlgebraicGeometry/PresheafedSpace/HasColimits.lean
   mathlib4_pr: 4285
@@ -16297,8 +16305,8 @@ number_theory.cyclotomic.basic:
   labels:
   - color: e899cd
     name: WIP
-  - color: 006B75
-    name: mathlib-port
+  - color: ffee44
+    name: awaiting-review
   mathlib4_file: Mathlib/NumberTheory/Cyclotomic/Basic.lean
   mathlib4_pr: 5335
   ported: false
