@@ -16276,7 +16276,17 @@ number_theory.class_number.admissible_card_pow_degree:
     commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
     repo: leanprover-community/mathlib
 number_theory.class_number.finite:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/NumberTheory/ClassNumber/Finite.lean
+  mathlib4_pr: 5337
   ported: false
+  source:
+    commit: ea0bcd84221246c801a6f8fbe8a4372f6d04b176
+    repo: leanprover-community/mathlib
 number_theory.class_number.function_field:
   ported: false
 number_theory.cyclotomic.basic:

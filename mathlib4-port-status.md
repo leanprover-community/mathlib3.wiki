@@ -2418,7 +2418,7 @@ number_theory.bertrand: No mathlib4#4777 a16665637b378379689c566204817ae792ac8b3
 number_theory.class_number.admissible_abs: Yes mathlib4#2372 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
 number_theory.class_number.admissible_absolute_value: Yes mathlib4#1941 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 number_theory.class_number.admissible_card_pow_degree: Yes mathlib4#4158 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
-number_theory.class_number.finite: 'No'
+number_theory.class_number.finite: No mathlib4#5337 ea0bcd84221246c801a6f8fbe8a4372f6d04b176
 number_theory.class_number.function_field: 'No'
 number_theory.cyclotomic.basic: No mathlib4#5335 4b05d3f4f0601dca8abf99c4ec99187682ed0bba
 number_theory.cyclotomic.discriminant: 'No'
