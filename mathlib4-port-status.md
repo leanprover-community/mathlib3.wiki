@@ -898,7 +898,7 @@ category_theory.category.Cat: Yes mathlib4#2375 e97cf15cd1aec9bd5c193b2ffac5a6dc
 category_theory.category.Cat.limit: Yes mathlib4#2834 1995c7bbdbb0adb1b6d5acdc654f6cf46ed96cfa
 category_theory.category.Groupoid: Yes mathlib4#3761 c9c9fa15fec7ca18e9ec97306fb8764bfe988a7e
 category_theory.category.Kleisli: Yes mathlib4#843 70d50ecfd4900dd6d328da39ab7ebd516abe4025
-category_theory.category.PartialFun: 'No'
+category_theory.category.PartialFun: Yes mathlib4#5301 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
 category_theory.category.Pointed: Yes mathlib4#2864 c8ab806ef73c20cab1d87b5157e43a82c205f28e
 category_theory.category.Quiv: Yes mathlib4#2865 350a381705199e9a070f84e98e803c3c25a97a4c
 category_theory.category.Rel: Yes mathlib4#822 afad8e438d03f9d89da2914aa06cb4964ba87a18
@@ -2463,7 +2463,7 @@ number_theory.number_field.basic: Yes mathlib4#5309 f0c8bf9245297a541f468be517f1
 number_theory.number_field.canonical_embedding: 'No'
 number_theory.number_field.class_number: 'No'
 number_theory.number_field.embeddings: 'No'
-number_theory.number_field.norm: 'No'
+number_theory.number_field.norm: Yes mathlib4#5353 00f91228655eecdcd3ac97a7fd8dbcb139fe990a
 number_theory.number_field.units: 'No'
 number_theory.padics.hensel: Yes mathlib4#4344 f2ce6086713c78a7f880485f7917ea547a215982
 number_theory.padics.padic_integers: Yes mathlib4#4269 f0c8bf9245297a541f468be517f1bde6195105e9
@@ -2838,7 +2838,7 @@ ring_theory.valuation.extend_to_localization: Yes mathlib4#4130 64b3576ff5bbac13
 ring_theory.valuation.integers: Yes mathlib4#2966 7b7da89322fe46a16bf03eeb345b0acfc73fe10e
 ring_theory.valuation.integral: Yes mathlib4#4600 9b2660e1b25419042c8da10bf411aa3c67f14383
 ring_theory.valuation.quotient: Yes mathlib4#3322 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
-ring_theory.valuation.ramification_group: 'No'
+ring_theory.valuation.ramification_group: Yes mathlib4#5351 88b76e4c78d85d9ac31d991aa05ff22c09da889b
 ring_theory.valuation.valuation_ring: Yes mathlib4#4720 c163ec99dfc664628ca15d215fce0a5b9c265b68
 ring_theory.valuation.valuation_subring: Yes mathlib4#4791 2196ab363eb097c008d4497125e0dde23fb36db2
 ring_theory.witt_vector.basic: Yes mathlib4#4688 9556784a5b84697562e9c6acb40500d4a82e675a
