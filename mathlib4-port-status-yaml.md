@@ -21324,8 +21324,6 @@ wiedijk_100_theorems.ballot_problem:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Archive/Wiedijk100Theorems/BallotProblem.lean
   mathlib4_pr: 5204
   ported: false
