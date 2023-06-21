@@ -19045,8 +19045,6 @@ ring_theory.valuation.valuation_subring:
     name: mathlib-port
   - color: 06e039
     name: ready-to-merge
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/Valuation/ValuationSubring.lean
   mathlib4_pr: 4791
   ported: false
