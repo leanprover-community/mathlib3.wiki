@@ -4408,10 +4408,10 @@ analysis.convex.uniform:
     repo: leanprover-community/mathlib
 analysis.convolution:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Convolution.lean
   mathlib4_pr: 4929
   ported: false
@@ -12639,14 +12639,9 @@ field_theory.finite.polynomial:
     commit: 5aa3c1de9f3c642eac76e11071c852766f220fd0
     repo: leanprover-community/mathlib
 field_theory.finite.trace:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/FieldTheory/Finite/Trace.lean
   mathlib4_pr: 5344
-  ported: false
+  ported: true
   source:
     commit: 0723536a0522d24fc2f159a096fb3304bef77472
     repo: leanprover-community/mathlib

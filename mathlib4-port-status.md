@@ -1871,7 +1871,7 @@ field_theory.chevalley_warning: Yes mathlib4#4619 e001509c11c4d0f549d91d89da95b4
 field_theory.finite.basic: Yes mathlib4#4583 12a85fac627bea918960da036049d611b1a3ee43
 field_theory.finite.galois_field: Yes mathlib4#5139 0723536a0522d24fc2f159a096fb3304bef77472
 field_theory.finite.polynomial: Yes mathlib4#4597 5aa3c1de9f3c642eac76e11071c852766f220fd0
-field_theory.finite.trace: No mathlib4#5344 0723536a0522d24fc2f159a096fb3304bef77472
+field_theory.finite.trace: Yes mathlib4#5344 0723536a0522d24fc2f159a096fb3304bef77472
 field_theory.finiteness: Yes mathlib4#3373 039a089d2a4b93c761b234f3e5f5aeb752bac60f
 field_theory.fixed: Yes mathlib4#4890 039a089d2a4b93c761b234f3e5f5aeb752bac60f
 field_theory.galois: Yes mathlib4#5115 9fb8964792b4237dac6200193a0d533f1b3f7423
