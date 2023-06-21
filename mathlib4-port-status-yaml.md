@@ -4417,8 +4417,6 @@ analysis.convolution:
     name: awaiting-author
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Convolution.lean
   mathlib4_pr: 4929
   ported: false
@@ -17582,8 +17580,8 @@ oxford_invariants.2021summer.week3_p1:
   ported: false
 phillips:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Counterexamples/Phillips.lean
