@@ -4407,17 +4407,7 @@ analysis.convex.uniform:
     commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
     repo: leanprover-community/mathlib
 analysis.convolution:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Analysis/Convolution.lean
-  mathlib4_pr: 4929
   ported: false
-  source:
-    commit: f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
-    repo: leanprover-community/mathlib
 analysis.fourier.add_circle:
   mathlib4_file: Mathlib/Analysis/Fourier/AddCircle.lean
   mathlib4_pr: 5273
