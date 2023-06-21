@@ -16347,10 +16347,10 @@ number_theory.frobenius_number:
     repo: leanprover-community/mathlib
 number_theory.function_field:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/FunctionField.lean
   mathlib4_pr: 5332
   ported: false
