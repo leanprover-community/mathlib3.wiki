@@ -17832,14 +17832,9 @@ probability.process.stopping:
 probability.strong_law:
   ported: false
 probability.variance:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Probability/Variance.lean
   mathlib4_pr: 5200
-  ported: false
+  ported: true
   source:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
@@ -19308,10 +19303,10 @@ set_theory.ordinal.natural_ops:
     repo: leanprover-community/mathlib
 set_theory.ordinal.notation:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/SetTheory/Ordinal/Notation.lean
   mathlib4_pr: 2470
   ported: false
