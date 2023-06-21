@@ -5937,10 +5937,10 @@ category_theory.category.Kleisli:
     repo: leanprover-community/mathlib
 category_theory.category.PartialFun:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Category/PartialFun.lean
   mathlib4_pr: 5301
   ported: false
