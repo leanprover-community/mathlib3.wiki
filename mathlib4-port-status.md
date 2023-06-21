@@ -2652,7 +2652,7 @@ probability.martingale.convergence: Yes mathlib4#5283 f2ce6086713c78a7f880485f79
 probability.martingale.optional_sampling: Yes mathlib4#5247 ba074af83b6cf54c3104e59402b39410ddbd6dca
 probability.martingale.optional_stopping: Yes mathlib4#5274 70fd9563a21e7b963887c9360bd29b2393e6225a
 probability.martingale.upcrossing: Yes mathlib4#5281 2c1d8ca2812b64f88992a5294ea3dba144755cd1
-probability.moments: 'No'
+probability.moments: No mathlib4#5338 85453a2a14be8da64caf15ca50930cf4c6e5d8de
 probability.notation: Yes mathlib4#5187 00abe0695d8767201e6d008afa22393978bb324d
 probability.probability_mass_function.basic: Yes mathlib4#3865 4ac69b290818724c159de091daa3acd31da0ee6d
 probability.probability_mass_function.constructions: Yes mathlib4#3928 4ac69b290818724c159de091daa3acd31da0ee6d

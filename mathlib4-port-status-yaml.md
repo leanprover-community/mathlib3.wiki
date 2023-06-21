@@ -5942,8 +5942,8 @@ category_theory.category.Kleisli:
     repo: leanprover-community/mathlib
 category_theory.category.PartialFun:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Category/PartialFun.lean
@@ -17794,7 +17794,19 @@ probability.martingale.upcrossing:
     commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
     repo: leanprover-community/mathlib
 probability.moments:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Probability/Moments.lean
+  mathlib4_pr: 5338
   ported: false
+  source:
+    commit: 85453a2a14be8da64caf15ca50930cf4c6e5d8de
+    repo: leanprover-community/mathlib
 probability.notation:
   mathlib4_file: Mathlib/Probability/Notation.lean
   mathlib4_pr: 5187
