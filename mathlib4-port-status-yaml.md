@@ -4440,8 +4440,6 @@ analysis.fourier.riemann_lebesgue_lemma:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Fourier/RiemannLebesgueLemma.lean
   mathlib4_pr: 4950
   ported: false
