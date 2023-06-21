@@ -16284,7 +16284,12 @@ number_theory.class_number.finite:
 number_theory.class_number.function_field:
   ported: false
 number_theory.cyclotomic.basic:
+  mathlib4_file: Mathlib/NumberTheory/Cyclotomic/Basic.lean
+  mathlib4_pr: 5335
   ported: false
+  source:
+    commit: 4b05d3f4f0601dca8abf99c4ec99187682ed0bba
+    repo: leanprover-community/mathlib
 number_theory.cyclotomic.discriminant:
   ported: false
 number_theory.cyclotomic.gal:
@@ -19177,8 +19182,6 @@ seminorm_lattice_not_distrib:
     repo: leanprover-community/mathlib
 sensitivity:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Archive/Sensitivity.lean

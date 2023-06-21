@@ -2420,7 +2420,7 @@ number_theory.class_number.admissible_absolute_value: Yes mathlib4#1941 f7fc89d5
 number_theory.class_number.admissible_card_pow_degree: Yes mathlib4#4158 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 number_theory.class_number.finite: 'No'
 number_theory.class_number.function_field: 'No'
-number_theory.cyclotomic.basic: 'No'
+number_theory.cyclotomic.basic: No mathlib4#5335 4b05d3f4f0601dca8abf99c4ec99187682ed0bba
 number_theory.cyclotomic.discriminant: 'No'
 number_theory.cyclotomic.gal: 'No'
 number_theory.cyclotomic.primitive_roots: 'No'
