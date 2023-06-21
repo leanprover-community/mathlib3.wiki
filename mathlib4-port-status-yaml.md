@@ -16559,8 +16559,6 @@ number_theory.prime_counting:
     name: mathlib-port
   - color: 06e039
     name: ready-to-merge
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/NumberTheory/PrimeCounting.lean
   mathlib4_pr: 5342
   ported: false
@@ -21315,14 +21313,9 @@ wiedijk_100_theorems.ascending_descending_sequences:
     commit: 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
     repo: leanprover-community/mathlib
 wiedijk_100_theorems.ballot_problem:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Archive/Wiedijk100Theorems/BallotProblem.lean
   mathlib4_pr: 5204
-  ported: false
+  ported: true
   source:
     commit: 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
     repo: leanprover-community/mathlib
