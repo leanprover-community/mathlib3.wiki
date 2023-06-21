@@ -2631,7 +2631,7 @@ probability.cond_count: Yes mathlib4#3889 117e93f82b5f959f8193857370109935291f0c
 probability.conditional_expectation: Yes mathlib4#5192 2f8347015b12b0864dfaf366ec4909eb70c78740
 probability.conditional_probability: Yes mathlib4#3885 70fd9563a21e7b963887c9360bd29b2393e6225a
 probability.density: Yes mathlib4#4962 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
-probability.ident_distrib: 'No'
+probability.ident_distrib: No mathlib4#5331 f2ce6086713c78a7f880485f7917ea547a215982
 probability.independence.basic: Yes mathlib4#4557 2f8347015b12b0864dfaf366ec4909eb70c78740
 probability.independence.zero_one: Yes mathlib4#4606 2f8347015b12b0864dfaf366ec4909eb70c78740
 probability.integration: Yes mathlib4#4759 2f8347015b12b0864dfaf366ec4909eb70c78740

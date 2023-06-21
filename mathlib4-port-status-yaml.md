@@ -17624,7 +17624,19 @@ probability.density:
     commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
     repo: leanprover-community/mathlib
 probability.ident_distrib:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Probability/IdentDistrib.lean
+  mathlib4_pr: 5331
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 probability.independence.basic:
   mathlib4_file: Mathlib/Probability/Independence/Basic.lean
   mathlib4_pr: 4557
