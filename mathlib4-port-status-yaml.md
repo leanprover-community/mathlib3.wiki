@@ -16554,7 +16554,19 @@ number_theory.pell_matiyasevic:
     commit: 795b501869b9fa7aa716d5fdadd00c03f983a605
     repo: leanprover-community/mathlib
 number_theory.prime_counting:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/NumberTheory/PrimeCounting.lean
+  mathlib4_pr: 5342
   ported: false
+  source:
+    commit: 7fdd4f3746cb059edfdb5d52cba98f66fce418c0
+    repo: leanprover-community/mathlib
 number_theory.primes_congruent_one:
   mathlib4_file: Mathlib/NumberTheory/PrimesCongruentOne.lean
   mathlib4_pr: 5146
@@ -17845,14 +17857,9 @@ probability.process.stopping:
     commit: ba074af83b6cf54c3104e59402b39410ddbd6dca
     repo: leanprover-community/mathlib
 probability.strong_law:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Probability/StrongLaw.lean
   mathlib4_pr: 5336
-  ported: false
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib

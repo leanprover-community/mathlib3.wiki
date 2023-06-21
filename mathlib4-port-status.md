@@ -2473,7 +2473,7 @@ number_theory.padics.padic_val: Yes mathlib4#3020 60fa54e778c9e85d930efae172435f
 number_theory.padics.ring_homs: Yes mathlib4#4395 565eb991e264d0db702722b4bde52ee5173c9950
 number_theory.pell: Yes mathlib4#5137 7ad820c4997738e2f542f8a20f32911f52020e26
 number_theory.pell_matiyasevic: Yes mathlib4#3083 795b501869b9fa7aa716d5fdadd00c03f983a605
-number_theory.prime_counting: 'No'
+number_theory.prime_counting: No mathlib4#5342 7fdd4f3746cb059edfdb5d52cba98f66fce418c0
 number_theory.primes_congruent_one: Yes mathlib4#5146 f0c8bf9245297a541f468be517f1bde6195105e9
 number_theory.primorial: Yes mathlib4#2137 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 number_theory.pythagorean_triples: Yes mathlib4#3022 e8638a0fcaf73e4500469f368ef9494e495099b3
@@ -2662,7 +2662,7 @@ probability.process.adapted: Yes mathlib4#5205 f2ce6086713c78a7f880485f7917ea547
 probability.process.filtration: Yes mathlib4#5195 f2ce6086713c78a7f880485f7917ea547a215982
 probability.process.hitting_time: Yes mathlib4#5222 f2ce6086713c78a7f880485f7917ea547a215982
 probability.process.stopping: Yes mathlib4#5213 ba074af83b6cf54c3104e59402b39410ddbd6dca
-probability.strong_law: No mathlib4#5336 f2ce6086713c78a7f880485f7917ea547a215982
+probability.strong_law: Yes mathlib4#5336 f2ce6086713c78a7f880485f7917ea547a215982
 probability.variance: Yes mathlib4#5200 f0c8bf9245297a541f468be517f1bde6195105e9
 pseudoelement: No mathlib4#5209 328375597f2c0dd00522d9c2e5a33b6a6128feeb
 quadratic_form: Yes mathlib4#5121 328375597f2c0dd00522d9c2e5a33b6a6128feeb
