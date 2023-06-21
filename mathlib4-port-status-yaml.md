@@ -4646,10 +4646,12 @@ analysis.locally_convex.with_seminorms:
     repo: leanprover-community/mathlib
 analysis.matrix:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/Matrix.lean
   mathlib4_pr: 4490
   ported: false
@@ -16495,10 +16497,10 @@ number_theory.number_field.embeddings:
   ported: false
 number_theory.number_field.norm:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/NumberField/Norm.lean
   mathlib4_pr: 5353
   ported: false
@@ -16652,7 +16654,7 @@ number_theory.zsqrtd.gaussian_int:
   mathlib4_pr: 5134
   ported: false
   source:
-    commit: e8638a0fcaf73e4500469f368ef9494e495099b3
+    commit: 5b2fe80501ff327b9109fb09b7cc8c325cd0d7d9
     repo: leanprover-community/mathlib
 number_theory.zsqrtd.quadratic_reciprocity:
   ported: false
@@ -19051,10 +19053,10 @@ ring_theory.valuation.quotient:
     repo: leanprover-community/mathlib
 ring_theory.valuation.ramification_group:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Valuation/RamificationGroup.lean
   mathlib4_pr: 5351
   ported: false
