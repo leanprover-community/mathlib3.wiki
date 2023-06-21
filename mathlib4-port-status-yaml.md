@@ -10865,14 +10865,9 @@ data.nat.multiplicity:
     commit: ceb887ddf3344dab425292e497fa2af91498437c
     repo: leanprover-community/mathlib
 data.nat.nth:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Nat/Nth.lean
   mathlib4_pr: 2297
-  ported: false
+  ported: true
   source:
     commit: 7fdd4f3746cb059edfdb5d52cba98f66fce418c0
     repo: leanprover-community/mathlib
@@ -21314,10 +21309,10 @@ wiedijk_100_theorems.ascending_descending_sequences:
     repo: leanprover-community/mathlib
 wiedijk_100_theorems.ballot_problem:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Archive/Wiedijk100Theorems/BallotProblem.lean
   mathlib4_pr: 5204
   ported: false

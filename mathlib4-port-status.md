@@ -1611,7 +1611,7 @@ data.nat.lattice: Yes mathlib4#1751 52fa514ec337dd970d71d8de8d0fd68b455a1e54
 data.nat.log: Yes mathlib4#1089 3e00d81bdcbf77c8188bbd18f5524ddc3ed8cac6
 data.nat.modeq: Yes mathlib4#1274 47a1a73351de8dd6c8d3d32b569c8e434b03ca47
 data.nat.multiplicity: Yes mathlib4#2974 ceb887ddf3344dab425292e497fa2af91498437c
-data.nat.nth: No mathlib4#2297 7fdd4f3746cb059edfdb5d52cba98f66fce418c0
+data.nat.nth: Yes mathlib4#2297 7fdd4f3746cb059edfdb5d52cba98f66fce418c0
 data.nat.order.basic: Yes mathlib4#907 e8638a0fcaf73e4500469f368ef9494e495099b3
 data.nat.order.lemmas: Yes mathlib4#927 e8638a0fcaf73e4500469f368ef9494e495099b3
 data.nat.pairing: Yes mathlib4#1172 207cfac9fcd06138865b5d04f7091e46d9320432
