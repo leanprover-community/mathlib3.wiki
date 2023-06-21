@@ -3000,8 +3000,6 @@ algebraic_geometry.Gamma_Spec_adjunction:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/AlgebraicGeometry/GammaSpecAdjunction.lean
   mathlib4_pr: 5079
   ported: false
@@ -12618,10 +12616,10 @@ field_theory.finite.basic:
     repo: leanprover-community/mathlib
 field_theory.finite.galois_field:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/FieldTheory/Finite/GaloisField.lean
   mathlib4_pr: 5139
   ported: false
@@ -19038,10 +19036,10 @@ ring_theory.valuation.valuation_ring:
     repo: leanprover-community/mathlib
 ring_theory.valuation.valuation_subring:
   labels:
-  - color: cc317c
-    name: help-wanted
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/Valuation/ValuationSubring.lean
   mathlib4_pr: 4791
   ported: false
