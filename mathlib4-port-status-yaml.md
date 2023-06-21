@@ -12599,17 +12599,7 @@ field_theory.ax_grothendieck:
     commit: 4e529b03dd62b7b7d13806c3fb974d9d4848910e
     repo: leanprover-community/mathlib
 field_theory.cardinality:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/FieldTheory/Cardinality.lean
-  mathlib4_pr: 5345
   ported: false
-  source:
-    commit: 0723536a0522d24fc2f159a096fb3304bef77472
-    repo: leanprover-community/mathlib
 field_theory.chevalley_warning:
   mathlib4_file: Mathlib/FieldTheory/ChevalleyWarning.lean
   mathlib4_pr: 4619
