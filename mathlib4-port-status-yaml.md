@@ -3072,8 +3072,12 @@ algebraic_geometry.morphisms.universally_closed:
   ported: false
 algebraic_geometry.open_immersion.Scheme:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/AlgebraicGeometry/OpenImmersion/Scheme.lean
   mathlib4_pr: 5290
   ported: false
