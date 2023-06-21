@@ -4112,14 +4112,9 @@ analysis.complex.upper_half_plane.metric:
 analysis.complex.upper_half_plane.topology:
   ported: false
 analysis.constant_speed:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/ConstantSpeed.lean
   mathlib4_pr: 5298
-  ported: false
+  ported: true
   source:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
@@ -10881,8 +10876,6 @@ data.nat.multiplicity:
     repo: leanprover-community/mathlib
 data.nat.nth:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Nat/Nth.lean
@@ -17591,8 +17584,6 @@ phillips:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Counterexamples/Phillips.lean
   mathlib4_pr: 5282
   ported: false
