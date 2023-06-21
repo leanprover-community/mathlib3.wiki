@@ -16611,8 +16611,6 @@ number_theory.zeta_values:
     name: delegated
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/NumberTheory/ZetaValues.lean
   mathlib4_pr: 5300
   ported: false
@@ -19300,10 +19298,12 @@ set_theory.ordinal.natural_ops:
     repo: leanprover-community/mathlib
 set_theory.ordinal.notation:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/SetTheory/Ordinal/Notation.lean
   mathlib4_pr: 2470
   ported: false
