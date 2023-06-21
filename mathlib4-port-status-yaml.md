@@ -15654,6 +15654,13 @@ measure_theory.group.prod:
 measure_theory.integral.average:
   mathlib4_file: Mathlib/MeasureTheory/Integral/Average.lean
   mathlib4_pr: 4709
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5326
   ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
