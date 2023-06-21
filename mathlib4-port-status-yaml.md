@@ -16657,8 +16657,6 @@ number_theory.zsqrtd.gaussian_int:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/NumberTheory/Zsqrtd/GaussianInt.lean
   mathlib4_pr: 5134
   ported: false
