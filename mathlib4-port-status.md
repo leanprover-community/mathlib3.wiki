@@ -1925,7 +1925,7 @@ geometry.manifold.charted_space: Yes mathlib4#2365 bcfa726826abd57587355b4b5b7e7
 geometry.manifold.complex: 'No'
 geometry.manifold.conformal_groupoid: Yes mathlib4#4372 d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
 geometry.manifold.cont_mdiff: 'No mathlib4#4656 0187644979f2d3e10a06e916a869c994facd9a87
-  please wait for mathlib3#19094
+  please wait for mathlib3#19209
 
   '
 geometry.manifold.cont_mdiff_map: 'No'
@@ -2431,7 +2431,7 @@ number_theory.divisors: Yes mathlib4#1912 e8638a0fcaf73e4500469f368ef9494e495099
 number_theory.fermat4: Yes mathlib4#3064 10b4e499f43088dd3bb7b5796184ad5216648ab1
 number_theory.fermat_psp: Yes mathlib4#4605 c0439b4877c24a117bfdd9e32faf62eee9b115eb
 number_theory.frobenius_number: Yes mathlib4#1719 1126441d6bccf98c81214a0780c73d499f6721fe
-number_theory.function_field: No mathlib4#5332 70fd9563a21e7b963887c9360bd29b2393e6225a
+number_theory.function_field: 'No'
 number_theory.kummer_dedekind: Yes mathlib4#5249 f0c8bf9245297a541f468be517f1bde6195105e9
 number_theory.l_series: Yes mathlib4#4495 32253a1a1071173b33dc7d6a218cf722c6feb514
 number_theory.legendre_symbol.add_character: 'No'
@@ -2484,7 +2484,7 @@ number_theory.von_mangoldt: Yes mathlib4#4494 c946d6097a6925ad16d7ec55677bbc977f
 number_theory.well_approximable: Yes mathlib4#5255 f0c8bf9245297a541f468be517f1bde6195105e9
 number_theory.wilson: Yes mathlib4#4970 c471da714c044131b90c133701e51b877c246677
 number_theory.zeta_function: 'No'
-number_theory.zeta_values: No mathlib4#5300 f0c8bf9245297a541f468be517f1bde6195105e9
+number_theory.zeta_values: 'No'
 number_theory.zsqrtd.basic: Yes mathlib4#3034 e8638a0fcaf73e4500469f368ef9494e495099b3
 number_theory.zsqrtd.gaussian_int: No mathlib4#5134 e8638a0fcaf73e4500469f368ef9494e495099b3
 number_theory.zsqrtd.quadratic_reciprocity: 'No'

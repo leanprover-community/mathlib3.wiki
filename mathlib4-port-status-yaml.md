@@ -13001,7 +13001,7 @@ geometry.manifold.conformal_groupoid:
     repo: leanprover-community/mathlib
 geometry.manifold.cont_mdiff:
   comment:
-    message: 'please wait for mathlib3#19094
+    message: 'please wait for mathlib3#19209
 
       '
   labels:
@@ -16346,17 +16346,7 @@ number_theory.frobenius_number:
     commit: 1126441d6bccf98c81214a0780c73d499f6721fe
     repo: leanprover-community/mathlib
 number_theory.function_field:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/NumberTheory/FunctionField.lean
-  mathlib4_pr: 5332
   ported: false
-  source:
-    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
-    repo: leanprover-community/mathlib
 number_theory.kummer_dedekind:
   mathlib4_file: Mathlib/NumberTheory/KummerDedekind.lean
   mathlib4_pr: 5249
@@ -16622,17 +16612,7 @@ number_theory.wilson:
 number_theory.zeta_function:
   ported: false
 number_theory.zeta_values:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/NumberTheory/ZetaValues.lean
-  mathlib4_pr: 5300
   ported: false
-  source:
-    commit: f0c8bf9245297a541f468be517f1bde6195105e9
-    repo: leanprover-community/mathlib
 number_theory.zsqrtd.basic:
   mathlib4_file: Mathlib/NumberTheory/Zsqrtd/Basic.lean
   mathlib4_pr: 3034
@@ -17645,10 +17625,10 @@ probability.density:
     repo: leanprover-community/mathlib
 probability.ident_distrib:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Probability/IdentDistrib.lean
   mathlib4_pr: 5331
   ported: false
@@ -17897,10 +17877,10 @@ representation_theory.Action:
     repo: leanprover-community/mathlib
 representation_theory.Rep:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RepresentationTheory/Rep.lean
   mathlib4_pr: 5041
   ported: false
