@@ -82,7 +82,7 @@ algebra.category.Algebra.limits: 'No'
 algebra.category.BoolRing: Yes mathlib4#5053 67779f73e572fd1fec2218648b2078d167d16c0a
 algebra.category.Group.Z_Module_equivalence: Yes mathlib4#3732 bf1b813e20e108e8868341ca94bb3404a2506ae5
 algebra.category.Group.abelian: Yes mathlib4#4380 f7baecbb54bd0f24f228576f97b1752fc3c9b318
-algebra.category.Group.adjunctions: No mathlib4#5292 ecef68622cf98f6d42c459e5b5a079aeecdd9842
+algebra.category.Group.adjunctions: Yes mathlib4#5292 ecef68622cf98f6d42c459e5b5a079aeecdd9842
 algebra.category.Group.basic: Yes mathlib4#3036 524793de15bc4c52ee32d254e7d7867c7176b3af
 algebra.category.Group.biproducts: Yes mathlib4#4411 234ddfeaa5572bc13716dd215c6444410a679a8e
 algebra.category.Group.colimits: Yes mathlib4#3217 70fd9563a21e7b963887c9360bd29b2393e6225a
@@ -2458,7 +2458,7 @@ number_theory.modular_forms.jacobi_theta: 'No'
 number_theory.modular_forms.slash_actions: 'No'
 number_theory.modular_forms.slash_invariant_forms: 'No'
 number_theory.multiplicity: Yes mathlib4#4044 e8638a0fcaf73e4500469f368ef9494e495099b3
-number_theory.number_field.basic: No mathlib4#5309 f0c8bf9245297a541f468be517f1bde6195105e9
+number_theory.number_field.basic: Yes mathlib4#5309 f0c8bf9245297a541f468be517f1bde6195105e9
 number_theory.number_field.canonical_embedding: 'No'
 number_theory.number_field.class_number: 'No'
 number_theory.number_field.embeddings: 'No'

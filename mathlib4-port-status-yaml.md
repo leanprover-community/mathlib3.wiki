@@ -313,14 +313,9 @@ algebra.category.Group.abelian:
     commit: f7baecbb54bd0f24f228576f97b1752fc3c9b318
     repo: leanprover-community/mathlib
 algebra.category.Group.adjunctions:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/GroupCat/Adjunctions.lean
   mathlib4_pr: 5292
-  ported: false
+  ported: true
   source:
     commit: ecef68622cf98f6d42c459e5b5a079aeecdd9842
     repo: leanprover-community/mathlib
@@ -16474,14 +16469,9 @@ number_theory.multiplicity:
     commit: e8638a0fcaf73e4500469f368ef9494e495099b3
     repo: leanprover-community/mathlib
 number_theory.number_field.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/NumberField/Basic.lean
   mathlib4_pr: 5309
-  ported: false
+  ported: true
   source:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
@@ -18010,10 +18000,10 @@ ring_theory.class_group:
     repo: leanprover-community/mathlib
 ring_theory.complex:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Complex.lean
   mathlib4_pr: 5303
   ported: false
