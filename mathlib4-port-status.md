@@ -2639,7 +2639,7 @@ probability.kernel.basic: Yes mathlib4#4879 fd5edc43dc4f10b85abfe544b88f82cf13c5
 probability.kernel.composition: Yes mathlib4#5044 3b92d54a05ee592aa2c6181a4e76b1bb7cc45d0b
 probability.kernel.cond_cdf: Yes mathlib4#5143 3b88f4005dc2e28d42f974cc1ce838f0dafb39b8
 probability.kernel.cond_distrib: Yes mathlib4#5293 00abe0695d8767201e6d008afa22393978bb324d
-probability.kernel.condexp: 'No'
+probability.kernel.condexp: No mathlib4#5324 00abe0695d8767201e6d008afa22393978bb324d
 probability.kernel.disintegration: Yes mathlib4#5289 6315581f5650ffa2fbdbbbedc41243c8d7070981
 probability.kernel.integral_comp_prod: Yes mathlib4#5140 c0d694db494dd4f9aa57f2714b6e4c82b4ebc113
 probability.kernel.invariance: Yes mathlib4#5142 3b92d54a05ee592aa2c6181a4e76b1bb7cc45d0b
