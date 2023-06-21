@@ -5944,17 +5944,7 @@ category_theory.category.Kleisli:
     commit: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
     repo: leanprover-community/mathlib
 category_theory.category.PartialFun:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/CategoryTheory/Category/PartialFun.lean
-  mathlib4_pr: 5301
   ported: false
-  source:
-    commit: 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
-    repo: leanprover-community/mathlib
 category_theory.category.Pointed:
   mathlib4_file: Mathlib/CategoryTheory/Category/Pointed.lean
   mathlib4_pr: 2864
@@ -16513,17 +16503,7 @@ number_theory.number_field.class_number:
 number_theory.number_field.embeddings:
   ported: false
 number_theory.number_field.norm:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/NumberTheory/NumberField/Norm.lean
-  mathlib4_pr: 5353
   ported: false
-  source:
-    commit: 00f91228655eecdcd3ac97a7fd8dbcb139fe990a
-    repo: leanprover-community/mathlib
 number_theory.number_field.units:
   ported: false
 number_theory.padics.hensel:
@@ -19071,17 +19051,7 @@ ring_theory.valuation.quotient:
     commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
     repo: leanprover-community/mathlib
 ring_theory.valuation.ramification_group:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/RingTheory/Valuation/RamificationGroup.lean
-  mathlib4_pr: 5351
   ported: false
-  source:
-    commit: 88b76e4c78d85d9ac31d991aa05ff22c09da889b
-    repo: leanprover-community/mathlib
 ring_theory.valuation.valuation_ring:
   mathlib4_file: Mathlib/RingTheory/Valuation/ValuationRing.lean
   mathlib4_pr: 4720
