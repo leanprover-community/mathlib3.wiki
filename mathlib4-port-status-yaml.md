@@ -17678,12 +17678,10 @@ probability.kernel.cond_distrib:
     repo: leanprover-community/mathlib
 probability.kernel.condexp:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Probability/Kernel/Condexp.lean
   mathlib4_pr: 5324
   ported: false
