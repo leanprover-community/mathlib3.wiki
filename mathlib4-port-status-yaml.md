@@ -14125,8 +14125,12 @@ linear_algebra.clifford_algebra.basic:
 
       '
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/LinearAlgebra/CliffordAlgebra/Basic.lean
   mathlib4_pr: 5349
   ported: false
@@ -14147,8 +14151,12 @@ linear_algebra.clifford_algebra.fold:
   ported: false
 linear_algebra.clifford_algebra.grading:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/LinearAlgebra/CliffordAlgebra/Grading.lean
   mathlib4_pr: 5349
   ported: false
