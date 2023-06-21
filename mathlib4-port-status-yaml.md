@@ -19040,7 +19040,19 @@ ring_theory.valuation.quotient:
     commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
     repo: leanprover-community/mathlib
 ring_theory.valuation.ramification_group:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/RingTheory/Valuation/RamificationGroup.lean
+  mathlib4_pr: 5351
   ported: false
+  source:
+    commit: 88b76e4c78d85d9ac31d991aa05ff22c09da889b
+    repo: leanprover-community/mathlib
 ring_theory.valuation.valuation_ring:
   mathlib4_file: Mathlib/RingTheory/Valuation/ValuationRing.lean
   mathlib4_pr: 4720
