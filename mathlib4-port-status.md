@@ -1866,12 +1866,12 @@ examples.prop_encodable: Yes mathlib4#5098 328375597f2c0dd00522d9c2e5a33b6a6128f
 field_theory.abel_ruffini: 'No'
 field_theory.adjoin: Yes mathlib4#4723 df76f43357840485b9d04ed5dee5ab115d420e87
 field_theory.ax_grothendieck: Yes mathlib4#4237 4e529b03dd62b7b7d13806c3fb974d9d4848910e
-field_theory.cardinality: 'No'
+field_theory.cardinality: No mathlib4#5345 0723536a0522d24fc2f159a096fb3304bef77472
 field_theory.chevalley_warning: Yes mathlib4#4619 e001509c11c4d0f549d91d89da95b4a0b43c714f
 field_theory.finite.basic: Yes mathlib4#4583 12a85fac627bea918960da036049d611b1a3ee43
-field_theory.finite.galois_field: 'No'
+field_theory.finite.galois_field: Yes mathlib4#5139 0723536a0522d24fc2f159a096fb3304bef77472
 field_theory.finite.polynomial: Yes mathlib4#4597 5aa3c1de9f3c642eac76e11071c852766f220fd0
-field_theory.finite.trace: 'No'
+field_theory.finite.trace: No mathlib4#5344 0723536a0522d24fc2f159a096fb3304bef77472
 field_theory.finiteness: Yes mathlib4#3373 039a089d2a4b93c761b234f3e5f5aeb752bac60f
 field_theory.fixed: Yes mathlib4#4890 039a089d2a4b93c761b234f3e5f5aeb752bac60f
 field_theory.galois: Yes mathlib4#5115 9fb8964792b4237dac6200193a0d533f1b3f7423

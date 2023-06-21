@@ -12599,7 +12599,19 @@ field_theory.ax_grothendieck:
     commit: 4e529b03dd62b7b7d13806c3fb974d9d4848910e
     repo: leanprover-community/mathlib
 field_theory.cardinality:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/FieldTheory/Cardinality.lean
+  mathlib4_pr: 5345
   ported: false
+  source:
+    commit: 0723536a0522d24fc2f159a096fb3304bef77472
+    repo: leanprover-community/mathlib
 field_theory.chevalley_warning:
   mathlib4_file: Mathlib/FieldTheory/ChevalleyWarning.lean
   mathlib4_pr: 4619
@@ -12615,7 +12627,12 @@ field_theory.finite.basic:
     commit: 12a85fac627bea918960da036049d611b1a3ee43
     repo: leanprover-community/mathlib
 field_theory.finite.galois_field:
-  ported: false
+  mathlib4_file: Mathlib/FieldTheory/Finite/GaloisField.lean
+  mathlib4_pr: 5139
+  ported: true
+  source:
+    commit: 0723536a0522d24fc2f159a096fb3304bef77472
+    repo: leanprover-community/mathlib
 field_theory.finite.polynomial:
   mathlib4_file: Mathlib/FieldTheory/Finite/Polynomial.lean
   mathlib4_pr: 4597
@@ -12624,7 +12641,19 @@ field_theory.finite.polynomial:
     commit: 5aa3c1de9f3c642eac76e11071c852766f220fd0
     repo: leanprover-community/mathlib
 field_theory.finite.trace:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/FieldTheory/Finite/Trace.lean
+  mathlib4_pr: 5344
   ported: false
+  source:
+    commit: 0723536a0522d24fc2f159a096fb3304bef77472
+    repo: leanprover-community/mathlib
 field_theory.finiteness:
   mathlib4_file: Mathlib/FieldTheory/Finiteness.lean
   mathlib4_pr: 3373
