@@ -14125,12 +14125,10 @@ linear_algebra.clifford_algebra.basic:
 
       '
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/CliffordAlgebra/Basic.lean
-  mathlib4_pr: 4802
+  mathlib4_pr: 5349
   ported: false
   source:
     commit: d46774d43797f5d1f507a63a6e904f7a533ae74a
@@ -14148,7 +14146,15 @@ linear_algebra.clifford_algebra.even_equiv:
 linear_algebra.clifford_algebra.fold:
   ported: false
 linear_algebra.clifford_algebra.grading:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/CliffordAlgebra/Grading.lean
+  mathlib4_pr: 5349
   ported: false
+  source:
+    commit: 34020e531ebc4e8aac6d449d9eecbcd1508ea8d0
+    repo: leanprover-community/mathlib
 linear_algebra.clifford_algebra.star:
   ported: false
 linear_algebra.coevaluation:
