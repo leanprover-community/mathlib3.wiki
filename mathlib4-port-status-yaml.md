@@ -16499,8 +16499,6 @@ number_theory.number_field.norm:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/NumberTheory/NumberField/Norm.lean
   mathlib4_pr: 5353
   ported: false
