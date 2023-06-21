@@ -18744,7 +18744,12 @@ ring_theory.polynomial.eisenstein.basic:
     commit: 2032a878972d5672e7c27c957e7a6e297b044973
     repo: leanprover-community/mathlib
 ring_theory.polynomial.eisenstein.is_integral:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Polynomial/Eisenstein/IsIntegral.lean
+  mathlib4_pr: 5302
+  ported: true
+  source:
+    commit: 5bfbcca0a7ffdd21cf1682e59106d6c942434a32
+    repo: leanprover-community/mathlib
 ring_theory.polynomial.gauss_lemma:
   mathlib4_file: Mathlib/RingTheory/Polynomial/GaussLemma.lean
   mathlib4_pr: 5069
