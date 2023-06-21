@@ -10866,10 +10866,10 @@ data.nat.multiplicity:
     repo: leanprover-community/mathlib
 data.nat.nth:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Nat/Nth.lean
   mathlib4_pr: 2297
   ported: false
@@ -17591,17 +17591,7 @@ order.zorn_atoms:
 oxford_invariants.2021summer.week3_p1:
   ported: false
 phillips:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Counterexamples/Phillips.lean
-  mathlib4_pr: 5282
   ported: false
-  source:
-    commit: 328375597f2c0dd00522d9c2e5a33b6a6128feeb
-    repo: leanprover-community/mathlib
 probability.borel_cantelli:
   mathlib4_file: Mathlib/Probability/BorelCantelli.lean
   mathlib4_pr: 5286
@@ -17639,8 +17629,6 @@ probability.density:
     repo: leanprover-community/mathlib
 probability.ident_distrib:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: bfd4f2
     name: delegated
   - color: 006B75
@@ -17792,17 +17780,7 @@ probability.martingale.upcrossing:
     commit: 2c1d8ca2812b64f88992a5294ea3dba144755cd1
     repo: leanprover-community/mathlib
 probability.moments:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/Probability/Moments.lean
-  mathlib4_pr: 5338
   ported: false
-  source:
-    commit: 85453a2a14be8da64caf15ca50930cf4c6e5d8de
-    repo: leanprover-community/mathlib
 probability.notation:
   mathlib4_file: Mathlib/Probability/Notation.lean
   mathlib4_pr: 5187
@@ -17868,8 +17846,6 @@ probability.process.stopping:
     repo: leanprover-community/mathlib
 probability.strong_law:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: bfd4f2
     name: delegated
   - color: 006B75
@@ -17914,17 +17890,7 @@ representation_theory.Action:
     commit: 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
     repo: leanprover-community/mathlib
 representation_theory.Rep:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/RepresentationTheory/Rep.lean
-  mathlib4_pr: 5041
   ported: false
-  source:
-    commit: cec81510e48e579bde6acd8568c06a87af045b63
-    repo: leanprover-community/mathlib
 representation_theory.basic:
   mathlib4_file: Mathlib/RepresentationTheory/Basic.lean
   mathlib4_pr: 4240
@@ -21338,8 +21304,8 @@ wiedijk_100_theorems.ascending_descending_sequences:
     repo: leanprover-community/mathlib
 wiedijk_100_theorems.ballot_problem:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Archive/Wiedijk100Theorems/BallotProblem.lean
