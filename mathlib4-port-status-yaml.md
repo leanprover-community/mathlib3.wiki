@@ -2996,8 +2996,6 @@ algebraic_geometry.AffineScheme:
   ported: false
 algebraic_geometry.Gamma_Spec_adjunction:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: f9d0c4
     name: awaiting-author
   - color: 006B75
