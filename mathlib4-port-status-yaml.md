@@ -4408,8 +4408,8 @@ analysis.convex.uniform:
     repo: leanprover-community/mathlib
 analysis.convolution:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Convolution.lean
@@ -12600,12 +12600,10 @@ field_theory.ax_grothendieck:
     repo: leanprover-community/mathlib
 field_theory.cardinality:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/FieldTheory/Cardinality.lean
   mathlib4_pr: 5345
   ported: false
@@ -12642,12 +12640,10 @@ field_theory.finite.polynomial:
     repo: leanprover-community/mathlib
 field_theory.finite.trace:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/FieldTheory/Finite/Trace.lean
   mathlib4_pr: 5344
   ported: false
