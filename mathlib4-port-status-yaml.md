@@ -12599,7 +12599,12 @@ field_theory.ax_grothendieck:
     commit: 4e529b03dd62b7b7d13806c3fb974d9d4848910e
     repo: leanprover-community/mathlib
 field_theory.cardinality:
-  ported: false
+  mathlib4_file: Mathlib/FieldTheory/Cardinality.lean
+  mathlib4_pr: 5345
+  ported: true
+  source:
+    commit: 0723536a0522d24fc2f159a096fb3304bef77472
+    repo: leanprover-community/mathlib
 field_theory.chevalley_warning:
   mathlib4_file: Mathlib/FieldTheory/ChevalleyWarning.lean
   mathlib4_pr: 4619
@@ -16270,8 +16275,8 @@ number_theory.class_number.function_field:
   ported: false
 number_theory.cyclotomic.basic:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/NumberTheory/Cyclotomic/Basic.lean
@@ -19036,10 +19041,10 @@ ring_theory.valuation.valuation_ring:
     repo: leanprover-community/mathlib
 ring_theory.valuation.valuation_subring:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   - color: E96E5B
     name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/Valuation/ValuationSubring.lean
