@@ -4101,8 +4101,6 @@ analysis.complex.upper_half_plane.basic:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Complex/UpperHalfPlane/Basic.lean
   mathlib4_pr: 4335
   ported: false
@@ -16346,7 +16344,12 @@ number_theory.frobenius_number:
     commit: 1126441d6bccf98c81214a0780c73d499f6721fe
     repo: leanprover-community/mathlib
 number_theory.function_field:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/FunctionField.lean
+  mathlib4_pr: 5332
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 number_theory.kummer_dedekind:
   mathlib4_file: Mathlib/NumberTheory/KummerDedekind.lean
   mathlib4_pr: 5249
@@ -16612,7 +16615,12 @@ number_theory.wilson:
 number_theory.zeta_function:
   ported: false
 number_theory.zeta_values:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/ZetaValues.lean
+  mathlib4_pr: 5300
+  ported: true
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 number_theory.zsqrtd.basic:
   mathlib4_file: Mathlib/NumberTheory/Zsqrtd/Basic.lean
   mathlib4_pr: 3034
@@ -17578,10 +17586,10 @@ oxford_invariants.2021summer.week3_p1:
   ported: false
 phillips:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Counterexamples/Phillips.lean
   mathlib4_pr: 5282
   ported: false
@@ -17625,12 +17633,16 @@ probability.density:
     repo: leanprover-community/mathlib
 probability.ident_distrib:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Probability/IdentDistrib.lean
-  mathlib4_pr: 5331
+  mathlib4_pr: 5336
   ported: false
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
@@ -17841,7 +17853,21 @@ probability.process.stopping:
     commit: ba074af83b6cf54c3104e59402b39410ddbd6dca
     repo: leanprover-community/mathlib
 probability.strong_law:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Probability/StrongLaw.lean
+  mathlib4_pr: 5336
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 probability.variance:
   mathlib4_file: Mathlib/Probability/Variance.lean
   mathlib4_pr: 5200
