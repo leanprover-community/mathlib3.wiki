@@ -1629,8 +1629,6 @@ algebra.invertible:
       name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 5369
   ported: true
   source:
@@ -5070,6 +5068,8 @@ analysis.normed_space.matrix_exponential:
     name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/NormedSpace/MatrixExponential.lean
   mathlib4_pr: 5381
   ported: false
@@ -18233,6 +18233,8 @@ ring_theory.discriminant:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Discriminant.lean
