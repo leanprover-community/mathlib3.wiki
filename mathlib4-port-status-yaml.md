@@ -18166,7 +18166,19 @@ ring_theory.coprime.lemmas:
     commit: 509de852e1de55e1efa8eacfa11df0823f26f226
     repo: leanprover-community/mathlib
 ring_theory.dedekind_domain.S_integer:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/RingTheory/DedekindDomain/SInteger.lean
+  mathlib4_pr: 5401
   ported: false
+  source:
+    commit: 00ab77614e085c9ef49479babba1a7d826d3232e
+    repo: leanprover-community/mathlib
 ring_theory.dedekind_domain.adic_valuation:
   mathlib4_file: Mathlib/RingTheory/DedekindDomain/AdicValuation.lean
   mathlib4_pr: 5372
