@@ -5054,7 +5054,12 @@ analysis.normed_space.lp_space:
     commit: de83b43717abe353f425855fcf0cedf9ea0fe8a4
     repo: leanprover-community/mathlib
 analysis.normed_space.matrix_exponential:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/MatrixExponential.lean
+  mathlib4_pr: 5381
+  ported: true
+  source:
+    commit: 1e3201306d4d9eb1fd54c60d7c4510ad5126f6f9
+    repo: leanprover-community/mathlib
 analysis.normed_space.mazur_ulam:
   mathlib4_file: Mathlib/Analysis/NormedSpace/MazurUlam.lean
   mathlib4_pr: 4145
@@ -9204,8 +9209,8 @@ data.finset.basic:
   mathlib4_pr: 429
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5385
@@ -9288,8 +9293,8 @@ data.finset.n_ary:
   mathlib4_pr: 1610
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5385
@@ -9358,8 +9363,8 @@ data.finset.pointwise:
   mathlib4_pr: 1911
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5385
