@@ -3098,6 +3098,8 @@ algebraic_geometry.presheafed_space:
     repo: leanprover-community/mathlib
 algebraic_geometry.presheafed_space.gluing:
   labels:
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   - color: 06e039
@@ -16577,14 +16579,9 @@ number_theory.number_field.canonical_embedding:
 number_theory.number_field.class_number:
   ported: false
 number_theory.number_field.embeddings:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/NumberField/Embeddings.lean
   mathlib4_pr: 5367
-  ported: false
+  ported: true
   source:
     commit: caa58cbf5bfb7f81ccbaca4e8b8ac4bc2b39cc1c
     repo: leanprover-community/mathlib
@@ -18167,8 +18164,8 @@ ring_theory.coprime.lemmas:
     repo: leanprover-community/mathlib
 ring_theory.dedekind_domain.S_integer:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   - color: E96E5B
@@ -18209,12 +18206,10 @@ ring_theory.dedekind_domain.factorization:
     repo: leanprover-community/mathlib
 ring_theory.dedekind_domain.finite_adele_ring:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/DedekindDomain/FiniteAdeleRing.lean
   mathlib4_pr: 5402
   ported: false
