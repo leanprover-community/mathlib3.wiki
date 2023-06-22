@@ -711,7 +711,7 @@ analysis.locally_convex.polar: Yes mathlib4#3367 bcfa726826abd57587355b4b5b7e78a
 analysis.locally_convex.strong_topology: Yes mathlib4#4193 47b12e7f2502f14001f891ca87fbae2b4acaed3f
 analysis.locally_convex.weak_dual: Yes mathlib4#4307 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.locally_convex.with_seminorms: Yes mathlib4#4170 b31173ee05c911d61ad6a05bd2196835c932e0ec
-analysis.matrix: No mathlib4#4490 46b633fd842bef9469441c0209906f6dddd2b4f5
+analysis.matrix: 'No'
 analysis.mean_inequalities: Yes mathlib4#4329 8f9fea08977f7e450770933ee6abb20733b47c92
 analysis.mean_inequalities_pow: Yes mathlib4#4331 ccdbfb6e5614667af5aa3ab2d50885e0ef44a46f
 analysis.mellin_transform: Yes mathlib4#4932 917c3c072e487b3cccdbfeff17e75b40e45f66cb
