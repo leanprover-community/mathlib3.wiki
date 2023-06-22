@@ -10320,8 +10320,8 @@ data.matrix.hadamard:
     repo: leanprover-community/mathlib
 data.matrix.invertible:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Matrix/Invertible.lean
