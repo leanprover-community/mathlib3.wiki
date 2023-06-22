@@ -17041,6 +17041,13 @@ order.cover:
 order.directed:
   mathlib4_file: Mathlib/Order/Directed.lean
   mathlib4_pr: 963
+  mathlib4_sync_prs:
+  - labels:
+    - color: e899cd
+      name: WIP
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5388
   ported: true
   source:
     commit: e8cf0cfec5fcab9baf46dc17d30c5e22048468be
@@ -19755,6 +19762,13 @@ topology.algebra.order.archimedean:
 topology.algebra.order.compact:
   mathlib4_file: Mathlib/Topology/Algebra/Order/Compact.lean
   mathlib4_pr: 2089
+  mathlib4_sync_prs:
+  - labels:
+    - color: e899cd
+      name: WIP
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5388
   ported: true
   source:
     commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
@@ -20886,6 +20900,13 @@ topology.order:
 topology.order.basic:
   mathlib4_file: Mathlib/Topology/Order/Basic.lean
   mathlib4_pr: 2052
+  mathlib4_sync_prs:
+  - labels:
+    - color: e899cd
+      name: WIP
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5388
   ported: true
   source:
     commit: c985ae9840e06836a71db38de372f20acb49b790
@@ -21194,6 +21215,13 @@ topology.stone_cech:
 topology.subset_properties:
   mathlib4_file: Mathlib/Topology/SubsetProperties.lean
   mathlib4_pr: 1913
+  mathlib4_sync_prs:
+  - labels:
+    - color: e899cd
+      name: WIP
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5388
   ported: true
   source:
     commit: 4c3e1721c58ef9087bbc2c8c38b540f70eda2e53
