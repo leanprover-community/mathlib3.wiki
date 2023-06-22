@@ -13004,8 +13004,8 @@ geometry.manifold.charted_space:
   mathlib4_pr: 2365
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5371
@@ -13023,10 +13023,6 @@ geometry.manifold.conformal_groupoid:
     commit: d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
     repo: leanprover-community/mathlib
 geometry.manifold.cont_mdiff:
-  comment:
-    message: 'please wait for mathlib3#19209
-
-      '
   labels:
   - color: cc317c
     name: help-wanted
@@ -13034,7 +13030,7 @@ geometry.manifold.cont_mdiff:
   mathlib4_pr: 4656
   ported: false
   source:
-    commit: 0187644979f2d3e10a06e916a869c994facd9a87
+    commit: e5ab837fc252451f3eb9124ae6e7b6f57455e7b9
     repo: leanprover-community/mathlib
 geometry.manifold.cont_mdiff_map:
   ported: false
@@ -13065,8 +13061,8 @@ geometry.manifold.local_invariant_properties:
   mathlib4_pr: 3401
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5371
@@ -20628,8 +20624,8 @@ topology.local_homeomorph:
   mathlib4_pr: 2231
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5371
