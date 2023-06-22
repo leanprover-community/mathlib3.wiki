@@ -2127,7 +2127,7 @@ linear_algebra.dual: Yes mathlib4#3659 b1c017582e9f18d8494e5c18602a8cb4a6f843ac
 linear_algebra.eigenspace.basic: Yes mathlib4#4842 6b0169218d01f2837d79ea2784882009a0da1aa1
 linear_algebra.eigenspace.is_alg_closed: Yes mathlib4#4943 6b0169218d01f2837d79ea2784882009a0da1aa1
 linear_algebra.eigenspace.minpoly: Yes mathlib4#4861 c3216069e5f9369e6be586ccbfcde2592b3cec92
-linear_algebra.exterior_algebra.basic: 'No'
+linear_algebra.exterior_algebra.basic: No mathlib4#5375 b8d2eaa69d69ce8f03179a5cda774fc0cde984e4
 linear_algebra.exterior_algebra.grading: 'No'
 linear_algebra.exterior_algebra.of_alternating: 'No'
 linear_algebra.finite_dimensional: Yes mathlib4#3466 e95e4f92c8f8da3c7f693c3ec948bcf9b6683f51

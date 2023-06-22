@@ -13083,8 +13083,6 @@ geometry.manifold.sheaf.basic:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Geometry/Manifold/Sheaf/Basic.lean
   mathlib4_pr: 5373
   ported: false
@@ -14302,7 +14300,17 @@ linear_algebra.eigenspace.minpoly:
     commit: c3216069e5f9369e6be586ccbfcde2592b3cec92
     repo: leanprover-community/mathlib
 linear_algebra.exterior_algebra.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/ExteriorAlgebra/Basic.lean
+  mathlib4_pr: 5375
   ported: false
+  source:
+    commit: b8d2eaa69d69ce8f03179a5cda774fc0cde984e4
+    repo: leanprover-community/mathlib
 linear_algebra.exterior_algebra.grading:
   ported: false
 linear_algebra.exterior_algebra.of_alternating:
