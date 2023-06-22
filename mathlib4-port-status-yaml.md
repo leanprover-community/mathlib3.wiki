@@ -18144,10 +18144,12 @@ ring_theory.dedekind_domain.S_integer:
   ported: false
 ring_theory.dedekind_domain.adic_valuation:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/DedekindDomain/AdicValuation.lean
   mathlib4_pr: 5372
   ported: false
