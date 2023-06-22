@@ -1625,6 +1625,8 @@ algebra.invertible:
   - labels:
     - color: e899cd
       name: WIP
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 5369
