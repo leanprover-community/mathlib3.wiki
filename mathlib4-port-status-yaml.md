@@ -16347,17 +16347,7 @@ number_theory.cyclotomic.discriminant:
 number_theory.cyclotomic.gal:
   ported: false
 number_theory.cyclotomic.primitive_roots:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/NumberTheory/Cyclotomic/PrimitiveRoots.lean
-  mathlib4_pr: 5384
   ported: false
-  source:
-    commit: 5bfbcca0a7ffdd21cf1682e59106d6c942434a32
-    repo: leanprover-community/mathlib
 number_theory.cyclotomic.rat:
   ported: false
 number_theory.dioph:
@@ -17992,7 +17982,17 @@ representation_theory.fdRep:
 representation_theory.group_cohomology.basic:
   ported: false
 representation_theory.group_cohomology.resolution:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RepresentationTheory/GroupCohomology/Resolution.lean
+  mathlib4_pr: 5391
   ported: false
+  source:
+    commit: cec81510e48e579bde6acd8568c06a87af045b63
+    repo: leanprover-community/mathlib
 representation_theory.invariants:
   ported: false
 representation_theory.maschke:

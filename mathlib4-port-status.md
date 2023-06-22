@@ -2423,7 +2423,7 @@ number_theory.class_number.function_field: 'No'
 number_theory.cyclotomic.basic: Yes mathlib4#5335 4b05d3f4f0601dca8abf99c4ec99187682ed0bba
 number_theory.cyclotomic.discriminant: 'No'
 number_theory.cyclotomic.gal: 'No'
-number_theory.cyclotomic.primitive_roots: No mathlib4#5384 5bfbcca0a7ffdd21cf1682e59106d6c942434a32
+number_theory.cyclotomic.primitive_roots: 'No'
 number_theory.cyclotomic.rat: 'No'
 number_theory.dioph: Yes mathlib4#4914 a66d07e27d5b5b8ac1147cacfe353478e5c14002
 number_theory.diophantine_approximation: Yes mathlib4#5126 e25a317463bd37d88e33da164465d8c47922b1cd
@@ -2672,7 +2672,7 @@ representation_theory.basic: Yes mathlib4#4240 c04bc6e93e23aa0182aba53661a2211e8
 representation_theory.character: 'No'
 representation_theory.fdRep: 'No'
 representation_theory.group_cohomology.basic: 'No'
-representation_theory.group_cohomology.resolution: 'No'
+representation_theory.group_cohomology.resolution: No mathlib4#5391 cec81510e48e579bde6acd8568c06a87af045b63
 representation_theory.invariants: 'No'
 representation_theory.maschke: Yes mathlib4#2986 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.adjoin.basic: Yes mathlib4#2817 a35ddf20601f85f78cd57e7f5b09ed528d71b7af
