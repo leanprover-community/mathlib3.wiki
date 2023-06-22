@@ -4653,7 +4653,12 @@ analysis.locally_convex.with_seminorms:
     commit: b31173ee05c911d61ad6a05bd2196835c932e0ec
     repo: leanprover-community/mathlib
 analysis.matrix:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Matrix.lean
+  mathlib4_pr: 4490
+  ported: true
+  source:
+    commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
+    repo: leanprover-community/mathlib
 analysis.mean_inequalities:
   mathlib4_file: Mathlib/Analysis/MeanInequalities.lean
   mathlib4_pr: 4329
@@ -5147,7 +5152,19 @@ analysis.normed_space.star.gelfand_duality:
     commit: e65771194f9e923a70dfb49b6ca7be6e400d8b6f
     repo: leanprover-community/mathlib
 analysis.normed_space.star.matrix:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/NormedSpace/Star/Matrix.lean
+  mathlib4_pr: 5360
   ported: false
+  source:
+    commit: 468b141b14016d54b479eb7a0fff1e360b7e3cf6
+    repo: leanprover-community/mathlib
 analysis.normed_space.star.mul:
   mathlib4_file: Mathlib/Analysis/NormedSpace/Star/Mul.lean
   mathlib4_pr: 4147

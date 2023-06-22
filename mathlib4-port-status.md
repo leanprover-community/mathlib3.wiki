@@ -711,7 +711,7 @@ analysis.locally_convex.polar: Yes mathlib4#3367 bcfa726826abd57587355b4b5b7e78a
 analysis.locally_convex.strong_topology: Yes mathlib4#4193 47b12e7f2502f14001f891ca87fbae2b4acaed3f
 analysis.locally_convex.weak_dual: Yes mathlib4#4307 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.locally_convex.with_seminorms: Yes mathlib4#4170 b31173ee05c911d61ad6a05bd2196835c932e0ec
-analysis.matrix: 'No'
+analysis.matrix: Yes mathlib4#4490 46b633fd842bef9469441c0209906f6dddd2b4f5
 analysis.mean_inequalities: Yes mathlib4#4329 8f9fea08977f7e450770933ee6abb20733b47c92
 analysis.mean_inequalities_pow: Yes mathlib4#4331 ccdbfb6e5614667af5aa3ab2d50885e0ef44a46f
 analysis.mellin_transform: Yes mathlib4#4932 917c3c072e487b3cccdbfeff17e75b40e45f66cb
@@ -783,7 +783,7 @@ analysis.normed_space.star.basic: Yes mathlib4#3650 aa6669832974f87406a3d9d70fc5
 analysis.normed_space.star.continuous_functional_calculus: Yes mathlib4#4977 31c24aa72e7b3e5ed97a8412470e904f82b81004
 analysis.normed_space.star.exponential: Yes mathlib4#4587 1e3201306d4d9eb1fd54c60d7c4510ad5126f6f9
 analysis.normed_space.star.gelfand_duality: Yes mathlib4#4972 e65771194f9e923a70dfb49b6ca7be6e400d8b6f
-analysis.normed_space.star.matrix: 'No'
+analysis.normed_space.star.matrix: No mathlib4#5360 468b141b14016d54b479eb7a0fff1e360b7e3cf6
 analysis.normed_space.star.mul: Yes mathlib4#4147 b2ff9a3d7a15fd5b0f060b135421d6a89a999c2f
 analysis.normed_space.star.multiplier: Yes mathlib4#4312 ba5ff5ad5d120fb0ef094ad2994967e9bfaf5112
 analysis.normed_space.star.spectrum: Yes mathlib4#4964 f0c8bf9245297a541f468be517f1bde6195105e9
