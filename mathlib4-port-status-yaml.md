@@ -5065,7 +5065,17 @@ analysis.normed_space.lp_space:
     commit: de83b43717abe353f425855fcf0cedf9ea0fe8a4
     repo: leanprover-community/mathlib
 analysis.normed_space.matrix_exponential:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/NormedSpace/MatrixExponential.lean
+  mathlib4_pr: 5381
   ported: false
+  source:
+    commit: 1e3201306d4d9eb1fd54c60d7c4510ad5126f6f9
+    repo: leanprover-community/mathlib
 analysis.normed_space.mazur_ulam:
   mathlib4_file: Mathlib/Analysis/NormedSpace/MazurUlam.lean
   mathlib4_pr: 4145
