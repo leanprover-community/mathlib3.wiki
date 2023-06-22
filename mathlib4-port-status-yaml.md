@@ -18203,14 +18203,9 @@ ring_theory.dedekind_domain.factorization:
     commit: 2f588be38bb5bec02f218ba14f82fc82eb663f87
     repo: leanprover-community/mathlib
 ring_theory.dedekind_domain.finite_adele_ring:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/DedekindDomain/FiniteAdeleRing.lean
   mathlib4_pr: 5402
-  ported: false
+  ported: true
   source:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
