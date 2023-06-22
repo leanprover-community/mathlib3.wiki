@@ -18209,10 +18209,12 @@ ring_theory.dedekind_domain.factorization:
     repo: leanprover-community/mathlib
 ring_theory.dedekind_domain.finite_adele_ring:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/DedekindDomain/FiniteAdeleRing.lean
   mathlib4_pr: 5402
   ported: false
@@ -18278,7 +18280,12 @@ ring_theory.discrete_valuation_ring.tfae:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
 ring_theory.discriminant:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Discriminant.lean
+  mathlib4_pr: 5374
+  ported: true
+  source:
+    commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
+    repo: leanprover-community/mathlib
 ring_theory.eisenstein_criterion:
   mathlib4_file: Mathlib/RingTheory/EisensteinCriterion.lean
   mathlib4_pr: 3283
