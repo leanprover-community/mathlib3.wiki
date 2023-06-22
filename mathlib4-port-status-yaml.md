@@ -18323,10 +18323,10 @@ ring_theory.ideal.minimal_prime:
     repo: leanprover-community/mathlib
 ring_theory.ideal.norm:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Ideal/Norm.lean
   mathlib4_pr: 5311
   ported: false
