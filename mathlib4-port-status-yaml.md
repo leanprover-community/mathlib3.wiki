@@ -18225,10 +18225,10 @@ ring_theory.discrete_valuation_ring.tfae:
     repo: leanprover-community/mathlib
 ring_theory.discriminant:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Discriminant.lean
