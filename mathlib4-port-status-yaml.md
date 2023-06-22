@@ -14250,7 +14250,7 @@ linear_algebra.eigenspace.minpoly:
   mathlib4_pr: 4861
   ported: true
   source:
-    commit: 8efcf8022aac8e01df8d302dcebdbc25d6a886c8
+    commit: c3216069e5f9369e6be586ccbfcde2592b3cec92
     repo: leanprover-community/mathlib
 linear_algebra.exterior_algebra.basic:
   ported: false
