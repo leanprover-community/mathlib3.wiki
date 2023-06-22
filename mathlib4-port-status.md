@@ -268,7 +268,7 @@ algebra.homology.short_exact.abelian: Yes mathlib4#3940 356447fe00e75e5477732104
 algebra.homology.short_exact.preadditive: Yes mathlib4#3611 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
 algebra.homology.single: Yes mathlib4#3495 324a7502510e835cdbd3de1519b6c66b51fb2467
 algebra.indicator_function: Yes mathlib4#1752 2445c98ae4b87eabebdde552593519b9b6dc350c
-algebra.invertible: Yes mathlib4#930 10b4e499f43088dd3bb7b5796184ad5216648ab1
+algebra.invertible: Yes mathlib4#930 722b3b152ddd5e0cf21c0a29787c76596cb6b422
 algebra.is_prime_pow: Yes mathlib4#1925 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.jordan.basic: Yes mathlib4#4625 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.lie.abelian: Yes mathlib4#4631 8983bec7cdf6cb2dd1f21315c8a34ab00d7b2f6d
@@ -2127,7 +2127,7 @@ linear_algebra.dual: Yes mathlib4#3659 b1c017582e9f18d8494e5c18602a8cb4a6f843ac
 linear_algebra.eigenspace.basic: Yes mathlib4#4842 6b0169218d01f2837d79ea2784882009a0da1aa1
 linear_algebra.eigenspace.is_alg_closed: Yes mathlib4#4943 6b0169218d01f2837d79ea2784882009a0da1aa1
 linear_algebra.eigenspace.minpoly: Yes mathlib4#4861 c3216069e5f9369e6be586ccbfcde2592b3cec92
-linear_algebra.exterior_algebra.basic: No mathlib4#5375 b8d2eaa69d69ce8f03179a5cda774fc0cde984e4
+linear_algebra.exterior_algebra.basic: Yes mathlib4#5375 b8d2eaa69d69ce8f03179a5cda774fc0cde984e4
 linear_algebra.exterior_algebra.grading: 'No'
 linear_algebra.exterior_algebra.of_alternating: 'No'
 linear_algebra.finite_dimensional: Yes mathlib4#3466 e95e4f92c8f8da3c7f693c3ec948bcf9b6683f51

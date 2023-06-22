@@ -1621,18 +1621,9 @@ algebra.indicator_function:
 algebra.invertible:
   mathlib4_file: Mathlib/Algebra/Invertible.lean
   mathlib4_pr: 930
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5369
   ported: true
   source:
-    commit: 10b4e499f43088dd3bb7b5796184ad5216648ab1
+    commit: 722b3b152ddd5e0cf21c0a29787c76596cb6b422
     repo: leanprover-community/mathlib
 algebra.is_prime_pow:
   mathlib4_file: Mathlib/Algebra/IsPrimePow.lean
@@ -10331,8 +10322,8 @@ data.matrix.hadamard:
     repo: leanprover-community/mathlib
 data.matrix.invertible:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Matrix/Invertible.lean
@@ -14310,14 +14301,9 @@ linear_algebra.eigenspace.minpoly:
     commit: c3216069e5f9369e6be586ccbfcde2592b3cec92
     repo: leanprover-community/mathlib
 linear_algebra.exterior_algebra.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/ExteriorAlgebra/Basic.lean
   mathlib4_pr: 5375
-  ported: false
+  ported: true
   source:
     commit: b8d2eaa69d69ce8f03179a5cda774fc0cde984e4
     repo: leanprover-community/mathlib
