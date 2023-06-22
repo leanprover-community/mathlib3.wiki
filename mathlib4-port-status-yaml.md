@@ -3090,8 +3090,12 @@ algebraic_geometry.presheafed_space:
     repo: leanprover-community/mathlib
 algebraic_geometry.presheafed_space.gluing:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/AlgebraicGeometry/PresheafedSpace/Gluing.lean
   mathlib4_pr: 5356
   ported: false
