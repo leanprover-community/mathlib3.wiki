@@ -10321,12 +10321,12 @@ data.matrix.hadamard:
     repo: leanprover-community/mathlib
 data.matrix.invertible:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Data/Matrix/Invertible.lean
   mathlib4_pr: 5366
   ported: false
