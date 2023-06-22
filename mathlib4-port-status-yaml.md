@@ -2995,14 +2995,9 @@ algebra.tropical.lattice:
 algebraic_geometry.AffineScheme:
   ported: false
 algebraic_geometry.Gamma_Spec_adjunction:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicGeometry/GammaSpecAdjunction.lean
   mathlib4_pr: 5079
-  ported: false
+  ported: true
   source:
     commit: d39590fc8728fbf6743249802486f8c91ffe07bc
     repo: leanprover-community/mathlib
@@ -3071,14 +3066,9 @@ algebraic_geometry.morphisms.ring_hom_properties:
 algebraic_geometry.morphisms.universally_closed:
   ported: false
 algebraic_geometry.open_immersion.Scheme:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicGeometry/OpenImmersion/Scheme.lean
   mathlib4_pr: 5290
-  ported: false
+  ported: true
   source:
     commit: 533f62f4dd62a5aad24a04326e6e787c8f7e98b1
     repo: leanprover-community/mathlib
@@ -9224,16 +9214,9 @@ data.finmap:
 data.finset.basic:
   mathlib4_file: Mathlib/Data/Finset/Basic.lean
   mathlib4_pr: 429
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5385
   ported: true
   source:
-    commit: 9ac7c0c8c4d7a535ec3e5b34b8859aab9233b2f4
+    commit: eba7871095e834365616b5e43c8c7bb0b37058d0
     repo: leanprover-community/mathlib
 data.finset.card:
   mathlib4_file: Mathlib/Data/Finset/Card.lean
@@ -9308,16 +9291,9 @@ data.finset.mul_antidiagonal:
 data.finset.n_ary:
   mathlib4_file: Mathlib/Data/Finset/NAry.lean
   mathlib4_pr: 1610
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5385
   ported: true
   source:
-    commit: 5e526d18cea33550268dcbbddcb822d5cde40654
+    commit: eba7871095e834365616b5e43c8c7bb0b37058d0
     repo: leanprover-community/mathlib
 data.finset.nat_antidiagonal:
   mathlib4_file: Mathlib/Data/Finset/NatAntidiagonal.lean
@@ -9378,16 +9354,9 @@ data.finset.pimage:
 data.finset.pointwise:
   mathlib4_file: Mathlib/Data/Finset/Pointwise.lean
   mathlib4_pr: 1911
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5385
   ported: true
   source:
-    commit: 5e526d18cea33550268dcbbddcb822d5cde40654
+    commit: eba7871095e834365616b5e43c8c7bb0b37058d0
     repo: leanprover-community/mathlib
 data.finset.powerset:
   mathlib4_file: Mathlib/Data/Finset/Powerset.lean
@@ -18162,14 +18131,9 @@ ring_theory.coprime.lemmas:
 ring_theory.dedekind_domain.S_integer:
   ported: false
 ring_theory.dedekind_domain.adic_valuation:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/DedekindDomain/AdicValuation.lean
   mathlib4_pr: 5372
-  ported: false
+  ported: true
   source:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
@@ -18256,8 +18220,6 @@ ring_theory.discrete_valuation_ring.tfae:
     repo: leanprover-community/mathlib
 ring_theory.discriminant:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75

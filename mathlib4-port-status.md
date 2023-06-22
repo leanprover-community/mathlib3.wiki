@@ -467,7 +467,7 @@ algebra.tropical.basic: Yes mathlib4#1165 9116dd6709f303dcf781632e15fdef382b0fc5
 algebra.tropical.big_operators: Yes mathlib4#1760 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 algebra.tropical.lattice: Yes mathlib4#1349 6d0adfa76594f304b4650d098273d4366edeb61b
 algebraic_geometry.AffineScheme: 'No'
-algebraic_geometry.Gamma_Spec_adjunction: No mathlib4#5079 d39590fc8728fbf6743249802486f8c91ffe07bc
+algebraic_geometry.Gamma_Spec_adjunction: Yes mathlib4#5079 d39590fc8728fbf6743249802486f8c91ffe07bc
 algebraic_geometry.Scheme: Yes mathlib4#5040 06c75afebd8b612d3b20fe836424298f2387ca53
 algebraic_geometry.Spec: Yes mathlib4#4599 f0c8bf9245297a541f468be517f1bde6195105e9
 algebraic_geometry.elliptic_curve.point: 'No'
@@ -484,7 +484,7 @@ algebraic_geometry.morphisms.quasi_compact: 'No'
 algebraic_geometry.morphisms.quasi_separated: 'No'
 algebraic_geometry.morphisms.ring_hom_properties: 'No'
 algebraic_geometry.morphisms.universally_closed: 'No'
-algebraic_geometry.open_immersion.Scheme: No mathlib4#5290 533f62f4dd62a5aad24a04326e6e787c8f7e98b1
+algebraic_geometry.open_immersion.Scheme: Yes mathlib4#5290 533f62f4dd62a5aad24a04326e6e787c8f7e98b1
 algebraic_geometry.open_immersion.basic: Yes mathlib4#5046 533f62f4dd62a5aad24a04326e6e787c8f7e98b1
 algebraic_geometry.presheafed_space: Yes mathlib4#4093 d39590fc8728fbf6743249802486f8c91ffe07bc
 algebraic_geometry.presheafed_space.gluing: No mathlib4#5356 533f62f4dd62a5aad24a04326e6e787c8f7e98b1
@@ -1369,7 +1369,7 @@ data.finite.card: Yes mathlib4#2183 dde670c9a3f503647fd5bfdf1037bad526d3397a
 data.finite.defs: Yes mathlib4#698 a148d797a1094ab554ad4183a4ad6f130358ef64
 data.finite.set: Yes mathlib4#1685 509de852e1de55e1efa8eacfa11df0823f26f226
 data.finmap: Yes mathlib4#1591 cea83e192eae2d368ab2b500a0975667da42c920
-data.finset.basic: Yes mathlib4#429 9ac7c0c8c4d7a535ec3e5b34b8859aab9233b2f4
+data.finset.basic: Yes mathlib4#429 eba7871095e834365616b5e43c8c7bb0b37058d0
 data.finset.card: Yes mathlib4#1589 9003f28797c0664a49e4179487267c494477d853
 data.finset.fin: Yes mathlib4#1597 9003f28797c0664a49e4179487267c494477d853
 data.finset.finsupp: Yes mathlib4#1990 59694bd07f0a39c5beccba34bd9f413a160782bf
@@ -1380,7 +1380,7 @@ data.finset.interval: Yes mathlib4#2169 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 data.finset.lattice: Yes mathlib4#1606 2d44d6823a96f9c79b7d1ab185918377be663424
 data.finset.locally_finite: Yes mathlib4#1837 52fa514ec337dd970d71d8de8d0fd68b455a1e54
 data.finset.mul_antidiagonal: Yes mathlib4#2158 0a0ec35061ed9960bf0e7ffb0335f44447b58977
-data.finset.n_ary: Yes mathlib4#1610 5e526d18cea33550268dcbbddcb822d5cde40654
+data.finset.n_ary: Yes mathlib4#1610 eba7871095e834365616b5e43c8c7bb0b37058d0
 data.finset.nat_antidiagonal: Yes mathlib4#1598 9003f28797c0664a49e4179487267c494477d853
 data.finset.noncomm_prod: Yes mathlib4#1681 509de852e1de55e1efa8eacfa11df0823f26f226
 data.finset.option: Yes mathlib4#1596 c227d107bbada5d0d9d20287e3282c0a7f1651a0
@@ -1389,7 +1389,7 @@ data.finset.pairwise: Yes mathlib4#1624 c4c2ed622f43768eff32608d4a0f8a6cec1c047d
 data.finset.pi: Yes mathlib4#1590 b2c89893177f66a48daf993b7ba5ef7cddeff8c9
 data.finset.pi_induction: Yes mathlib4#1859 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 data.finset.pimage: Yes mathlib4#1965 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-data.finset.pointwise: Yes mathlib4#1911 5e526d18cea33550268dcbbddcb822d5cde40654
+data.finset.pointwise: Yes mathlib4#1911 eba7871095e834365616b5e43c8c7bb0b37058d0
 data.finset.powerset: Yes mathlib4#1622 9003f28797c0664a49e4179487267c494477d853
 data.finset.preimage: Yes mathlib4#1746 2445c98ae4b87eabebdde552593519b9b6dc350c
 data.finset.prod: Yes mathlib4#1599 9003f28797c0664a49e4179487267c494477d853
@@ -2694,7 +2694,7 @@ ring_theory.coprime.basic: Yes mathlib4#899 a95b16cbade0f938fc24abd05412bde1e84b
 ring_theory.coprime.ideal: Yes mathlib4#2903 2bbc7e3884ba234309d2a43b19144105a753292e
 ring_theory.coprime.lemmas: Yes mathlib4#1692 509de852e1de55e1efa8eacfa11df0823f26f226
 ring_theory.dedekind_domain.S_integer: 'No'
-ring_theory.dedekind_domain.adic_valuation: No mathlib4#5372 f0c8bf9245297a541f468be517f1bde6195105e9
+ring_theory.dedekind_domain.adic_valuation: Yes mathlib4#5372 f0c8bf9245297a541f468be517f1bde6195105e9
 ring_theory.dedekind_domain.basic: Yes mathlib4#4608 926daa81fd8acb2a04e15572c4ff20af2753c2ae
 ring_theory.dedekind_domain.dvr: Yes mathlib4#4846 f0c8bf9245297a541f468be517f1bde6195105e9
 ring_theory.dedekind_domain.factorization: Yes mathlib4#4721 2f588be38bb5bec02f218ba14f82fc82eb663f87
