@@ -10335,17 +10335,7 @@ data.matrix.hadamard:
     commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
     repo: leanprover-community/mathlib
 data.matrix.invertible:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Data/Matrix/Invertible.lean
-  mathlib4_pr: 5366
   ported: false
-  source:
-    commit: 722b3b152ddd5e0cf21c0a29787c76596cb6b422
-    repo: leanprover-community/mathlib
 data.matrix.kronecker:
   mathlib4_file: Mathlib/Data/Matrix/Kronecker.lean
   mathlib4_pr: 4068
@@ -18144,10 +18134,10 @@ ring_theory.dedekind_domain.S_integer:
   ported: false
 ring_theory.dedekind_domain.adic_valuation:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/DedekindDomain/AdicValuation.lean
   mathlib4_pr: 5372
   ported: false
