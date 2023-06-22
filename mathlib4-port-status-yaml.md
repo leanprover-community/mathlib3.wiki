@@ -10335,8 +10335,6 @@ data.matrix.invertible:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Data/Matrix/Invertible.lean
   mathlib4_pr: 5366
   ported: false
@@ -16368,7 +16366,17 @@ number_theory.cyclotomic.discriminant:
 number_theory.cyclotomic.gal:
   ported: false
 number_theory.cyclotomic.primitive_roots:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/NumberTheory/Cyclotomic/PrimitiveRoots.lean
+  mathlib4_pr: 5384
   ported: false
+  source:
+    commit: 5bfbcca0a7ffdd21cf1682e59106d6c942434a32
+    repo: leanprover-community/mathlib
 number_theory.cyclotomic.rat:
   ported: false
 number_theory.dioph:
