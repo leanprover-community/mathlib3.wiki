@@ -1625,6 +1625,8 @@ algebra.invertible:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
@@ -14301,10 +14303,10 @@ linear_algebra.eigenspace.minpoly:
     repo: leanprover-community/mathlib
 linear_algebra.exterior_algebra.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/ExteriorAlgebra/Basic.lean
   mathlib4_pr: 5375
   ported: false
