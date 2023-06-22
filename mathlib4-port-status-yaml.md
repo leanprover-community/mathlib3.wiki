@@ -5153,10 +5153,10 @@ analysis.normed_space.star.gelfand_duality:
     repo: leanprover-community/mathlib
 analysis.normed_space.star.matrix:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/NormedSpace/Star/Matrix.lean
   mathlib4_pr: 5360
   ported: false
@@ -14255,8 +14255,8 @@ linear_algebra.eigenspace.minpoly:
   mathlib4_pr: 4861
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: acff3f
       name: easy
     - color: D4C5F9
