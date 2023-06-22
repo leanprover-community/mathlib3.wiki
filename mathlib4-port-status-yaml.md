@@ -4042,8 +4042,8 @@ analysis.complex.open_mapping:
   mathlib4_pr: 5050
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 5388
@@ -16548,12 +16548,10 @@ number_theory.number_field.class_number:
   ported: false
 number_theory.number_field.embeddings:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/NumberTheory/NumberField/Embeddings.lean
   mathlib4_pr: 5367
   ported: false
@@ -17028,8 +17026,8 @@ order.directed:
   mathlib4_pr: 963
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 5388
@@ -19752,8 +19750,8 @@ topology.algebra.order.compact:
   mathlib4_pr: 2089
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 5388
@@ -20661,8 +20659,8 @@ topology.metric_space.basic:
   mathlib4_pr: 2425
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 5388
@@ -20897,8 +20895,8 @@ topology.order.basic:
   mathlib4_pr: 2052
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 5388
@@ -21212,8 +21210,8 @@ topology.subset_properties:
   mathlib4_pr: 1913
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     num: 5388
