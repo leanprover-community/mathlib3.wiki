@@ -769,7 +769,7 @@ analysis.normed_space.is_R_or_C: Yes mathlib4#4055 3f655f5297b030a87d641ad4e825a
 analysis.normed_space.linear_isometry: Yes mathlib4#3289 4601791ea62fea875b488dafc4e6dede19e8363f
 analysis.normed_space.lp_equiv: Yes mathlib4#4554 6afc9b06856ad973f6a2619e3e8a0a8d537a58f2
 analysis.normed_space.lp_space: Yes mathlib4#4554 de83b43717abe353f425855fcf0cedf9ea0fe8a4
-analysis.normed_space.matrix_exponential: No mathlib4#5381 1e3201306d4d9eb1fd54c60d7c4510ad5126f6f9
+analysis.normed_space.matrix_exponential: 'No'
 analysis.normed_space.mazur_ulam: Yes mathlib4#4145 78261225eb5cedc61c5c74ecb44e5b385d13b733
 analysis.normed_space.multilinear: Yes mathlib4#4057 284fdd2962e67d2932fa3a79ce19fcf92d38e228
 analysis.normed_space.operator_norm: Yes mathlib4#3903 f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
