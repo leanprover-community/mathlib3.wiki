@@ -2993,7 +2993,15 @@ algebra.tropical.lattice:
     commit: 6d0adfa76594f304b4650d098273d4366edeb61b
     repo: leanprover-community/mathlib
 algebraic_geometry.AffineScheme:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/AlgebraicGeometry/AffineScheme.lean
+  mathlib4_pr: 5394
   ported: false
+  source:
+    commit: 88474d1b5af6d37c2ab728b757771bced7f5194c
+    repo: leanprover-community/mathlib
 algebraic_geometry.Gamma_Spec_adjunction:
   mathlib4_file: Mathlib/AlgebraicGeometry/GammaSpecAdjunction.lean
   mathlib4_pr: 5079
