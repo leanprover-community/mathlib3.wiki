@@ -5152,7 +5152,12 @@ analysis.normed_space.star.gelfand_duality:
     commit: e65771194f9e923a70dfb49b6ca7be6e400d8b6f
     repo: leanprover-community/mathlib
 analysis.normed_space.star.matrix:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/NormedSpace/Star/Matrix.lean
+  mathlib4_pr: 5360
+  ported: true
+  source:
+    commit: 468b141b14016d54b479eb7a0fff1e360b7e3cf6
+    repo: leanprover-community/mathlib
 analysis.normed_space.star.mul:
   mathlib4_file: Mathlib/Analysis/NormedSpace/Star/Mul.lean
   mathlib4_pr: 4147
