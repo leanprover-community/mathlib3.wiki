@@ -14396,7 +14396,17 @@ linear_algebra.free_module.ideal_quotient:
     commit: 90b0d53ee6ffa910e5c2a977ce7e2fc704647974
     repo: leanprover-community/mathlib
 linear_algebra.free_module.norm:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/FreeModule/Norm.lean
+  mathlib4_pr: 5399
   ported: false
+  source:
+    commit: 90b0d53ee6ffa910e5c2a977ce7e2fc704647974
+    repo: leanprover-community/mathlib
 linear_algebra.free_module.pid:
   mathlib4_file: Mathlib/LinearAlgebra/FreeModule/PID.lean
   mathlib4_pr: 3434
@@ -16568,10 +16578,12 @@ number_theory.number_field.class_number:
   ported: false
 number_theory.number_field.embeddings:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/NumberTheory/NumberField/Embeddings.lean
   mathlib4_pr: 5367
   ported: false
