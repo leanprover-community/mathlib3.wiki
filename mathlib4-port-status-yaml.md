@@ -14248,15 +14248,6 @@ linear_algebra.eigenspace.is_alg_closed:
 linear_algebra.eigenspace.minpoly:
   mathlib4_file: Mathlib/LinearAlgebra/Eigenspace/Minpoly.lean
   mathlib4_pr: 4861
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: acff3f
-      name: easy
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5354
   ported: true
   source:
     commit: 8efcf8022aac8e01df8d302dcebdbc25d6a886c8
