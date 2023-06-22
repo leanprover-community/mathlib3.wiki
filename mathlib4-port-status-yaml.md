@@ -3098,10 +3098,10 @@ algebraic_geometry.presheafed_space:
     repo: leanprover-community/mathlib
 algebraic_geometry.presheafed_space.gluing:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicGeometry/PresheafedSpace/Gluing.lean
   mathlib4_pr: 5356
   ported: false
@@ -16578,10 +16578,10 @@ number_theory.number_field.class_number:
   ported: false
 number_theory.number_field.embeddings:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/NumberField/Embeddings.lean
   mathlib4_pr: 5367
   ported: false
@@ -18269,10 +18269,10 @@ ring_theory.discrete_valuation_ring.tfae:
     repo: leanprover-community/mathlib
 ring_theory.discriminant:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Discriminant.lean
   mathlib4_pr: 5374
   ported: false
