@@ -3875,14 +3875,9 @@ analysis.calculus.formal_multilinear_series:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.calculus.implicit:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Calculus/Implicit.lean
   mathlib4_pr: 4665
-  ported: false
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
@@ -16498,6 +16493,11 @@ number_theory.number_field.canonical_embedding:
 number_theory.number_field.class_number:
   ported: false
 number_theory.number_field.embeddings:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/NumberTheory/NumberField/Embeddings.lean
   mathlib4_pr: 5367
   ported: false
@@ -16512,14 +16512,9 @@ number_theory.number_field.norm:
     commit: 00f91228655eecdcd3ac97a7fd8dbcb139fe990a
     repo: leanprover-community/mathlib
 number_theory.number_field.units:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/NumberField/Units.lean
   mathlib4_pr: 5359
-  ported: false
+  ported: true
   source:
     commit: 00f91228655eecdcd3ac97a7fd8dbcb139fe990a
     repo: leanprover-community/mathlib
@@ -18332,8 +18327,6 @@ ring_theory.ideal.norm:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/Ideal/Norm.lean
   mathlib4_pr: 5311
   ported: false

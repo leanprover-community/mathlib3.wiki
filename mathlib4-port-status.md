@@ -602,7 +602,7 @@ analysis.calculus.fderiv_analytic: Yes mathlib4#4568 3bce8d800a6f2b8f63fe1e588fd
 analysis.calculus.fderiv_measurable: Yes mathlib4#4468 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.fderiv_symmetric: Yes mathlib4#4616 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.calculus.formal_multilinear_series: Yes mathlib4#4114 f2ce6086713c78a7f880485f7917ea547a215982
-analysis.calculus.implicit: No mathlib4#4665 f2ce6086713c78a7f880485f7917ea547a215982
+analysis.calculus.implicit: Yes mathlib4#4665 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.calculus.inverse: Yes mathlib4#4644 2c1d8ca2812b64f88992a5294ea3dba144755cd1
 analysis.calculus.iterated_deriv: Yes mathlib4#4545 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.lagrange_multipliers: Yes mathlib4#4663 f2ce6086713c78a7f880485f7917ea547a215982
@@ -2464,7 +2464,7 @@ number_theory.number_field.canonical_embedding: 'No'
 number_theory.number_field.class_number: 'No'
 number_theory.number_field.embeddings: No mathlib4#5367 caa58cbf5bfb7f81ccbaca4e8b8ac4bc2b39cc1c
 number_theory.number_field.norm: Yes mathlib4#5353 00f91228655eecdcd3ac97a7fd8dbcb139fe990a
-number_theory.number_field.units: No mathlib4#5359 00f91228655eecdcd3ac97a7fd8dbcb139fe990a
+number_theory.number_field.units: Yes mathlib4#5359 00f91228655eecdcd3ac97a7fd8dbcb139fe990a
 number_theory.padics.hensel: Yes mathlib4#4344 f2ce6086713c78a7f880485f7917ea547a215982
 number_theory.padics.padic_integers: Yes mathlib4#4269 f0c8bf9245297a541f468be517f1bde6195105e9
 number_theory.padics.padic_norm: Yes mathlib4#3069 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
