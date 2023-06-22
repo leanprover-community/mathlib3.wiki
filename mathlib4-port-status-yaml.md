@@ -18163,14 +18163,9 @@ ring_theory.coprime.lemmas:
     commit: 509de852e1de55e1efa8eacfa11df0823f26f226
     repo: leanprover-community/mathlib
 ring_theory.dedekind_domain.S_integer:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/DedekindDomain/SInteger.lean
   mathlib4_pr: 5401
-  ported: false
+  ported: true
   source:
     commit: 00ab77614e085c9ef49479babba1a7d826d3232e
     repo: leanprover-community/mathlib
