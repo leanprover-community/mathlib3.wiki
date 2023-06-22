@@ -10335,7 +10335,12 @@ data.matrix.hadamard:
     commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
     repo: leanprover-community/mathlib
 data.matrix.invertible:
-  ported: false
+  mathlib4_file: Mathlib/Data/Matrix/Invertible.lean
+  mathlib4_pr: 5366
+  ported: true
+  source:
+    commit: 722b3b152ddd5e0cf21c0a29787c76596cb6b422
+    repo: leanprover-community/mathlib
 data.matrix.kronecker:
   mathlib4_file: Mathlib/Data/Matrix/Kronecker.lean
   mathlib4_pr: 4068
@@ -14630,7 +14635,7 @@ linear_algebra.matrix.nonsingular_inverse:
   mathlib4_pr: 3647
   ported: true
   source:
-    commit: a07a7ae98384cd6485d7825e161e528ba78ef3bc
+    commit: 722b3b152ddd5e0cf21c0a29787c76596cb6b422
     repo: leanprover-community/mathlib
 linear_algebra.matrix.orthogonal:
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/Orthogonal.lean
