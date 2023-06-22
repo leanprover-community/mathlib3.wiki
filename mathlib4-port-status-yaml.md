@@ -14301,8 +14301,8 @@ linear_algebra.eigenspace.minpoly:
     repo: leanprover-community/mathlib
 linear_algebra.exterior_algebra.basic:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/ExteriorAlgebra/Basic.lean
@@ -16344,10 +16344,10 @@ number_theory.class_number.function_field:
   ported: false
 number_theory.cyclotomic.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/Cyclotomic/Basic.lean
   mathlib4_pr: 5335
   ported: false
