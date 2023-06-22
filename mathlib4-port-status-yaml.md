@@ -16498,7 +16498,12 @@ number_theory.number_field.canonical_embedding:
 number_theory.number_field.class_number:
   ported: false
 number_theory.number_field.embeddings:
+  mathlib4_file: Mathlib/NumberTheory/NumberField/Embeddings.lean
+  mathlib4_pr: 5367
   ported: false
+  source:
+    commit: caa58cbf5bfb7f81ccbaca4e8b8ac4bc2b39cc1c
+    repo: leanprover-community/mathlib
 number_theory.number_field.norm:
   mathlib4_file: Mathlib/NumberTheory/NumberField/Norm.lean
   mathlib4_pr: 5353
