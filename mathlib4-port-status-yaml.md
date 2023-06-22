@@ -3612,7 +3612,17 @@ analysis.calculus.affine_map:
     commit: 839b92fedff9981cf3fe1c1f623e04b0d127f57c
     repo: leanprover-community/mathlib
 analysis.calculus.bump_function_findim:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/Calculus/BumpFunctionFindim.lean
+  mathlib4_pr: 5389
   ported: false
+  source:
+    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    repo: leanprover-community/mathlib
 analysis.calculus.bump_function_inner:
   mathlib4_file: Mathlib/Analysis/Calculus/BumpFunctionInner.lean
   mathlib4_pr: 4745
@@ -4038,6 +4048,13 @@ analysis.complex.locally_uniform_limit:
 analysis.complex.open_mapping:
   mathlib4_file: Mathlib/Analysis/Complex/OpenMapping.lean
   mathlib4_pr: 5050
+  mathlib4_sync_prs:
+  - labels:
+    - color: e899cd
+      name: WIP
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5388
   ported: true
   source:
     commit: f9dd3204df14a0749cd456fac1e6849dfe7d2b88
@@ -16362,10 +16379,10 @@ number_theory.cyclotomic.gal:
   ported: false
 number_theory.cyclotomic.primitive_roots:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/Cyclotomic/PrimitiveRoots.lean
   mathlib4_pr: 5384
   ported: false
@@ -20671,6 +20688,13 @@ topology.metric_space.baire:
 topology.metric_space.basic:
   mathlib4_file: Mathlib/Topology/MetricSpace/Basic.lean
   mathlib4_pr: 2425
+  mathlib4_sync_prs:
+  - labels:
+    - color: e899cd
+      name: WIP
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5388
   ported: true
   source:
     commit: 8000bbbe2e9d39b84edb993d88781f536a8a3fa8
