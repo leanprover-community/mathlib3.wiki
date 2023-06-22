@@ -16336,6 +16336,8 @@ number_theory.class_number.finite:
     name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/NumberTheory/ClassNumber/Finite.lean
   mathlib4_pr: 5337
   ported: false
@@ -17943,8 +17945,6 @@ pseudoelement:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Counterexamples/Pseudoelement.lean
   mathlib4_pr: 5209
   ported: false
