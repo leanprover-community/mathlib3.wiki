@@ -16431,7 +16431,17 @@ number_theory.l_series:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
     repo: leanprover-community/mathlib
 number_theory.legendre_symbol.add_character:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/AddCharacter.lean
+  mathlib4_pr: 5397
   ported: false
+  source:
+    commit: 0723536a0522d24fc2f159a096fb3304bef77472
+    repo: leanprover-community/mathlib
 number_theory.legendre_symbol.basic:
   mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/Basic.lean
   mathlib4_pr: 5197
