@@ -12996,8 +12996,6 @@ geometry.manifold.charted_space:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 5371
   ported: true
   source:
@@ -13059,8 +13057,6 @@ geometry.manifold.local_invariant_properties:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 5371
   ported: true
   source:
@@ -18217,7 +18213,17 @@ ring_theory.discrete_valuation_ring.tfae:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
 ring_theory.discriminant:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Discriminant.lean
+  mathlib4_pr: 5374
   ported: false
+  source:
+    commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
+    repo: leanprover-community/mathlib
 ring_theory.eisenstein_criterion:
   mathlib4_file: Mathlib/RingTheory/EisensteinCriterion.lean
   mathlib4_pr: 3283
@@ -20574,8 +20580,6 @@ topology.local_homeomorph:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 5371
   ported: true
   source:

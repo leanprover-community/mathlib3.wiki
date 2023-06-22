@@ -2708,7 +2708,7 @@ ring_theory.derivation.lie: Yes mathlib4#4620 b608348ffaeb7f557f2fd46876037abafd
 ring_theory.derivation.to_square_zero: Yes mathlib4#4614 b608348ffaeb7f557f2fd46876037abafd326ff3
 ring_theory.discrete_valuation_ring.basic: Yes mathlib4#4156 c163ec99dfc664628ca15d215fce0a5b9c265b68
 ring_theory.discrete_valuation_ring.tfae: Yes mathlib4#4825 f0c8bf9245297a541f468be517f1bde6195105e9
-ring_theory.discriminant: 'No'
+ring_theory.discriminant: No mathlib4#5374 3e068ece210655b7b9a9477c3aff38a492400aa1
 ring_theory.eisenstein_criterion: Yes mathlib4#3283 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 ring_theory.etale: 'No'
 ring_theory.euclidean_domain: Yes mathlib4#3017 bf9bbbcf0c1c1ead18280b0d010e417b10abb1b6
