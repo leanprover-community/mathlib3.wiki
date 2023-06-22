@@ -14127,16 +14127,9 @@ linear_algebra.clifford_algebra.basic:
       If everything is easy, then the mathlib3 PR is probably not needed.
 
       '
-  labels:
-  - color: cc317c
-    name: help-wanted
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/CliffordAlgebra/Basic.lean
-  mathlib4_pr: 5349
-  ported: false
+  mathlib4_pr: 4802
+  ported: true
   source:
     commit: d46774d43797f5d1f507a63a6e904f7a533ae74a
     repo: leanprover-community/mathlib
@@ -14156,8 +14149,6 @@ linear_algebra.clifford_algebra.grading:
   labels:
   - color: cc317c
     name: help-wanted
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/CliffordAlgebra/Grading.lean
