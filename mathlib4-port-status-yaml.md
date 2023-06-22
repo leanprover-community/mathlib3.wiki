@@ -9212,6 +9212,13 @@ data.finmap:
 data.finset.basic:
   mathlib4_file: Mathlib/Data/Finset/Basic.lean
   mathlib4_pr: 429
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5385
   ported: true
   source:
     commit: 9ac7c0c8c4d7a535ec3e5b34b8859aab9233b2f4
@@ -9289,6 +9296,13 @@ data.finset.mul_antidiagonal:
 data.finset.n_ary:
   mathlib4_file: Mathlib/Data/Finset/NAry.lean
   mathlib4_pr: 1610
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5385
   ported: true
   source:
     commit: 5e526d18cea33550268dcbbddcb822d5cde40654
@@ -9352,6 +9366,13 @@ data.finset.pimage:
 data.finset.pointwise:
   mathlib4_file: Mathlib/Data/Finset/Pointwise.lean
   mathlib4_pr: 1911
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5385
   ported: true
   source:
     commit: 5e526d18cea33550268dcbbddcb822d5cde40654
@@ -10320,10 +10341,10 @@ data.matrix.hadamard:
     repo: leanprover-community/mathlib
 data.matrix.invertible:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Matrix/Invertible.lean
   mathlib4_pr: 5366
   ported: false
