@@ -1939,7 +1939,7 @@ geometry.manifold.local_invariant_properties: Yes mathlib4#3401 be2c24f567839356
 geometry.manifold.metrizable: Yes mathlib4#4679 d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
 geometry.manifold.mfderiv: 'No'
 geometry.manifold.partition_of_unity: 'No'
-geometry.manifold.sheaf.basic: 'No'
+geometry.manifold.sheaf.basic: No mathlib4#5373 431589bce478b2229eba14b14a283250428217db
 geometry.manifold.smooth_manifold_with_corners: Yes mathlib4#4636 ddec54a71a0dd025c05445d467f1a2b7d586a3ba
 geometry.manifold.vector_bundle.basic: 'No'
 geometry.manifold.vector_bundle.fiberwise_linear: 'No'

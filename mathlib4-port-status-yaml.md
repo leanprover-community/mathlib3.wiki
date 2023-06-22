@@ -12780,6 +12780,8 @@ field_theory.polynomial_galois_group:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/FieldTheory/PolynomialGaloisGroup.lean
   mathlib4_pr: 5159
   ported: false
@@ -13076,7 +13078,21 @@ geometry.manifold.mfderiv:
 geometry.manifold.partition_of_unity:
   ported: false
 geometry.manifold.sheaf.basic:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Geometry/Manifold/Sheaf/Basic.lean
+  mathlib4_pr: 5373
   ported: false
+  source:
+    commit: 431589bce478b2229eba14b14a283250428217db
+    repo: leanprover-community/mathlib
 geometry.manifold.smooth_manifold_with_corners:
   mathlib4_file: Mathlib/Geometry/Manifold/SmoothManifoldWithCorners.lean
   mathlib4_pr: 4636
