@@ -12988,6 +12988,15 @@ geometry.manifold.bump_function:
 geometry.manifold.charted_space:
   mathlib4_file: Mathlib/Geometry/Manifold/ChartedSpace.lean
   mathlib4_pr: 2365
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5371
   ported: true
   source:
     commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
@@ -13042,6 +13051,15 @@ geometry.manifold.instances.units_of_normed_algebra:
 geometry.manifold.local_invariant_properties:
   mathlib4_file: Mathlib/Geometry/Manifold/LocalInvariantProperties.lean
   mathlib4_pr: 3401
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5371
   ported: true
   source:
     commit: be2c24f56783935652cefffb4bfca7e4b25d167e
@@ -18088,7 +18106,19 @@ ring_theory.coprime.lemmas:
 ring_theory.dedekind_domain.S_integer:
   ported: false
 ring_theory.dedekind_domain.adic_valuation:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/RingTheory/DedekindDomain/AdicValuation.lean
+  mathlib4_pr: 5372
   ported: false
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 ring_theory.dedekind_domain.basic:
   mathlib4_file: Mathlib/RingTheory/DedekindDomain/Basic.lean
   mathlib4_pr: 4608
@@ -20522,6 +20552,15 @@ topology.local_extr:
 topology.local_homeomorph:
   mathlib4_file: Mathlib/Topology/LocalHomeomorph.lean
   mathlib4_pr: 2231
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5371
   ported: true
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988

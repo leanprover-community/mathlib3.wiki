@@ -2694,7 +2694,7 @@ ring_theory.coprime.basic: Yes mathlib4#899 a95b16cbade0f938fc24abd05412bde1e84b
 ring_theory.coprime.ideal: Yes mathlib4#2903 2bbc7e3884ba234309d2a43b19144105a753292e
 ring_theory.coprime.lemmas: Yes mathlib4#1692 509de852e1de55e1efa8eacfa11df0823f26f226
 ring_theory.dedekind_domain.S_integer: 'No'
-ring_theory.dedekind_domain.adic_valuation: 'No'
+ring_theory.dedekind_domain.adic_valuation: No mathlib4#5372 f0c8bf9245297a541f468be517f1bde6195105e9
 ring_theory.dedekind_domain.basic: Yes mathlib4#4608 926daa81fd8acb2a04e15572c4ff20af2753c2ae
 ring_theory.dedekind_domain.dvr: Yes mathlib4#4846 f0c8bf9245297a541f468be517f1bde6195105e9
 ring_theory.dedekind_domain.factorization: Yes mathlib4#4721 2f588be38bb5bec02f218ba14f82fc82eb663f87
