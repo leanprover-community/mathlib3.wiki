@@ -16345,14 +16345,9 @@ number_theory.class_number.finite:
 number_theory.class_number.function_field:
   ported: false
 number_theory.cyclotomic.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/Cyclotomic/Basic.lean
   mathlib4_pr: 5335
-  ported: false
+  ported: true
   source:
     commit: 4b05d3f4f0601dca8abf99c4ec99187682ed0bba
     repo: leanprover-community/mathlib
