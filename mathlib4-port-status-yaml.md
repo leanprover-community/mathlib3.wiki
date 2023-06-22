@@ -3025,6 +3025,8 @@ algebraic_geometry.elliptic_curve.weierstrass:
     name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean
   mathlib4_pr: 5294
   ported: false
@@ -16347,7 +16349,12 @@ number_theory.cyclotomic.discriminant:
 number_theory.cyclotomic.gal:
   ported: false
 number_theory.cyclotomic.primitive_roots:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/Cyclotomic/PrimitiveRoots.lean
+  mathlib4_pr: 5384
+  ported: true
+  source:
+    commit: 5bfbcca0a7ffdd21cf1682e59106d6c942434a32
+    repo: leanprover-community/mathlib
 number_theory.cyclotomic.rat:
   ported: false
 number_theory.dioph:
@@ -16541,10 +16548,12 @@ number_theory.number_field.class_number:
   ported: false
 number_theory.number_field.embeddings:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/NumberTheory/NumberField/Embeddings.lean
   mathlib4_pr: 5367
   ported: false
