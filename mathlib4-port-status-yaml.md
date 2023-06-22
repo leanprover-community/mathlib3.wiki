@@ -16362,8 +16362,8 @@ number_theory.cyclotomic.gal:
   ported: false
 number_theory.cyclotomic.primitive_roots:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/NumberTheory/Cyclotomic/PrimitiveRoots.lean
