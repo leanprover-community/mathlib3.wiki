@@ -2733,7 +2733,7 @@ ring_theory.ideal.cotangent: Yes mathlib4#4451 70fd9563a21e7b963887c9360bd29b239
 ring_theory.ideal.idempotent_fg: Yes mathlib4#3948 25cf7631da8ddc2d5f957c388bf5e4b25a77d8dc
 ring_theory.ideal.local_ring: Yes mathlib4#4066 ec1c7d810034d4202b0dd239112d1792be9f6fdc
 ring_theory.ideal.minimal_prime: Yes mathlib4#4146 70fd9563a21e7b963887c9360bd29b2393e6225a
-ring_theory.ideal.norm: No mathlib4#5311 f0c8bf9245297a541f468be517f1bde6195105e9
+ring_theory.ideal.norm: 'No'
 ring_theory.ideal.operations: Yes mathlib4#2701 e7f0ddbf65bd7181a85edb74b64bdc35ba4bdc74
 ring_theory.ideal.over: Yes mathlib4#4270 198cb64d5c961e1a8d0d3e219feb7058d5353861
 ring_theory.ideal.prod: Yes mathlib4#2877 052f6013363326d50cb99c6939814a4b8eb7b301
