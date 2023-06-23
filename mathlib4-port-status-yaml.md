@@ -4047,8 +4047,8 @@ analysis.complex.open_mapping:
   mathlib4_pr: 5050
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5388
@@ -4962,8 +4962,8 @@ analysis.normed_space.continuous_linear_map:
   mathlib4_pr: 3381
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5410
@@ -17092,8 +17092,8 @@ order.directed:
   mathlib4_pr: 963
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5388
@@ -19695,8 +19695,8 @@ topology.algebra.module.basic:
   mathlib4_pr: 2983
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5410
@@ -19828,8 +19828,8 @@ topology.algebra.order.compact:
   mathlib4_pr: 2089
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5388
@@ -20730,8 +20730,8 @@ topology.metric_space.basic:
   mathlib4_pr: 2425
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5388
@@ -20966,8 +20966,8 @@ topology.order.basic:
   mathlib4_pr: 2052
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5388
@@ -21281,8 +21281,8 @@ topology.subset_properties:
   mathlib4_pr: 1913
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5388
