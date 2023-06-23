@@ -16469,10 +16469,10 @@ number_theory.l_series:
     repo: leanprover-community/mathlib
 number_theory.legendre_symbol.add_character:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/AddCharacter.lean
   mathlib4_pr: 5397
   ported: false
@@ -17489,6 +17489,15 @@ order.modular_lattice:
 order.monotone.basic:
   mathlib4_file: Mathlib/Order/Monotone/Basic.lean
   mathlib4_pr: 947
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5415
   ported: true
   source:
     commit: 90df25ded755a2cf9651ea850d1abe429b1e4eb1
