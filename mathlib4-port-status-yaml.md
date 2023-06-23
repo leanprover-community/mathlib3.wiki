@@ -3608,10 +3608,10 @@ analysis.calculus.affine_map:
     repo: leanprover-community/mathlib
 analysis.calculus.bump_function_findim:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Calculus/BumpFunctionFindim.lean
   mathlib4_pr: 5389
   ported: false
@@ -12603,7 +12603,17 @@ examples.prop_encodable:
     commit: 328375597f2c0dd00522d9c2e5a33b6a6128feeb
     repo: leanprover-community/mathlib
 field_theory.abel_ruffini:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/FieldTheory/AbelRuffini.lean
+  mathlib4_pr: 5424
   ported: false
+  source:
+    commit: e3f4be1fcb5376c4948d7f095bec45350bfb9d1a
+    repo: leanprover-community/mathlib
 field_theory.adjoin:
   mathlib4_file: Mathlib/FieldTheory/Adjoin.lean
   mathlib4_pr: 4723

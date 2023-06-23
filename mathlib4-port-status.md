@@ -1864,7 +1864,7 @@ dynamics.omega_limit: Yes mathlib4#2490 f2ce6086713c78a7f880485f7917ea547a215982
 dynamics.periodic_pts: Yes mathlib4#1887 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 examples.mersenne_primes: 'No'
 examples.prop_encodable: Yes mathlib4#5098 328375597f2c0dd00522d9c2e5a33b6a6128feeb
-field_theory.abel_ruffini: 'No'
+field_theory.abel_ruffini: No mathlib4#5424 e3f4be1fcb5376c4948d7f095bec45350bfb9d1a
 field_theory.adjoin: Yes mathlib4#4723 df76f43357840485b9d04ed5dee5ab115d420e87
 field_theory.ax_grothendieck: Yes mathlib4#4237 4e529b03dd62b7b7d13806c3fb974d9d4848910e
 field_theory.cardinality: Yes mathlib4#5345 0723536a0522d24fc2f159a096fb3304bef77472
