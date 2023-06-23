@@ -13001,8 +13001,10 @@ geometry.manifold.conformal_groupoid:
     repo: leanprover-community/mathlib
 geometry.manifold.cont_mdiff:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Geometry/Manifold/ContMDiff.lean
   mathlib4_pr: 4656
   ported: false
