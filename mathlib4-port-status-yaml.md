@@ -3097,16 +3097,9 @@ algebraic_geometry.presheafed_space:
     commit: d39590fc8728fbf6743249802486f8c91ffe07bc
     repo: leanprover-community/mathlib
 algebraic_geometry.presheafed_space.gluing:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicGeometry/PresheafedSpace/Gluing.lean
   mathlib4_pr: 5356
-  ported: false
+  ported: true
   source:
     commit: 533f62f4dd62a5aad24a04326e6e787c8f7e98b1
     repo: leanprover-community/mathlib
@@ -13077,14 +13070,9 @@ geometry.manifold.mfderiv:
 geometry.manifold.partition_of_unity:
   ported: false
 geometry.manifold.sheaf.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Geometry/Manifold/Sheaf/Basic.lean
   mathlib4_pr: 5373
-  ported: false
+  ported: true
   source:
     commit: 431589bce478b2229eba14b14a283250428217db
     repo: leanprover-community/mathlib
@@ -14229,14 +14217,9 @@ linear_algebra.clifford_algebra.fold:
     commit: 446eb51ce0a90f8385f260d2b52e760e2004246b
     repo: leanprover-community/mathlib
 linear_algebra.clifford_algebra.grading:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/CliffordAlgebra/Grading.lean
-  mathlib4_pr: 5408
-  ported: false
+  mathlib4_pr: 5349
+  ported: true
   source:
     commit: 34020e531ebc4e8aac6d449d9eecbcd1508ea8d0
     repo: leanprover-community/mathlib

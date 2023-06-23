@@ -487,7 +487,7 @@ algebraic_geometry.morphisms.universally_closed: 'No'
 algebraic_geometry.open_immersion.Scheme: Yes mathlib4#5290 533f62f4dd62a5aad24a04326e6e787c8f7e98b1
 algebraic_geometry.open_immersion.basic: Yes mathlib4#5046 533f62f4dd62a5aad24a04326e6e787c8f7e98b1
 algebraic_geometry.presheafed_space: Yes mathlib4#4093 d39590fc8728fbf6743249802486f8c91ffe07bc
-algebraic_geometry.presheafed_space.gluing: No mathlib4#5356 533f62f4dd62a5aad24a04326e6e787c8f7e98b1
+algebraic_geometry.presheafed_space.gluing: Yes mathlib4#5356 533f62f4dd62a5aad24a04326e6e787c8f7e98b1
 algebraic_geometry.presheafed_space.has_colimits: Yes mathlib4#4285 178a32653e369dce2da68dc6b2694e385d484ef1
 algebraic_geometry.prime_spectrum.basic: Yes mathlib4#4276 a7c017d750512a352b623b1824d75da5998457d0
 algebraic_geometry.prime_spectrum.is_open_comap_C: Yes mathlib4#4302 052f6013363326d50cb99c6939814a4b8eb7b301
@@ -1937,7 +1937,7 @@ geometry.manifold.local_invariant_properties: Yes mathlib4#3401 431589bce478b222
 geometry.manifold.metrizable: Yes mathlib4#4679 d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
 geometry.manifold.mfderiv: 'No'
 geometry.manifold.partition_of_unity: 'No'
-geometry.manifold.sheaf.basic: No mathlib4#5373 431589bce478b2229eba14b14a283250428217db
+geometry.manifold.sheaf.basic: Yes mathlib4#5373 431589bce478b2229eba14b14a283250428217db
 geometry.manifold.smooth_manifold_with_corners: Yes mathlib4#4636 ddec54a71a0dd025c05445d467f1a2b7d586a3ba
 geometry.manifold.vector_bundle.basic: 'No'
 geometry.manifold.vector_bundle.fiberwise_linear: 'No'
@@ -2111,7 +2111,7 @@ linear_algebra.clifford_algebra.equivs: 'No'
 linear_algebra.clifford_algebra.even: No mathlib4#5408 9264b15ee696b7ca83f13c8ad67c83d6eb70b730
 linear_algebra.clifford_algebra.even_equiv: 'No'
 linear_algebra.clifford_algebra.fold: No mathlib4#5408 446eb51ce0a90f8385f260d2b52e760e2004246b
-linear_algebra.clifford_algebra.grading: No mathlib4#5408 34020e531ebc4e8aac6d449d9eecbcd1508ea8d0
+linear_algebra.clifford_algebra.grading: Yes mathlib4#5349 34020e531ebc4e8aac6d449d9eecbcd1508ea8d0
 linear_algebra.clifford_algebra.star: No mathlib4#5405 4d66277cfec381260ba05c68f9ae6ce2a118031d
 linear_algebra.coevaluation: Yes mathlib4#4219 d6814c584384ddf2825ff038e868451a7c956f31
 linear_algebra.contraction: Yes mathlib4#4124 657df4339ae6ceada048c8a2980fb10e393143ec
