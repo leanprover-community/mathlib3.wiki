@@ -20713,6 +20713,8 @@ topology.metric_space.contracting:
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
+topology.metric_space.dilation:
+  ported: false
 topology.metric_space.emetric_paracompact:
   mathlib4_file: Mathlib/Topology/MetricSpace/EMetricParacompact.lean
   mathlib4_pr: 2599
