@@ -13004,7 +13004,7 @@ geometry.manifold.charted_space:
   mathlib4_pr: 2365
   ported: true
   source:
-    commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
+    commit: 431589bce478b2229eba14b14a283250428217db
     repo: leanprover-community/mathlib
 geometry.manifold.complex:
   ported: false
@@ -13054,7 +13054,7 @@ geometry.manifold.local_invariant_properties:
   mathlib4_pr: 3401
   ported: true
   source:
-    commit: be2c24f56783935652cefffb4bfca7e4b25d167e
+    commit: 431589bce478b2229eba14b14a283250428217db
     repo: leanprover-community/mathlib
 geometry.manifold.metrizable:
   mathlib4_file: Mathlib/Geometry/Manifold/Metrizable.lean
@@ -14178,7 +14178,17 @@ linear_algebra.clifford_algebra.basic:
     commit: d46774d43797f5d1f507a63a6e904f7a533ae74a
     repo: leanprover-community/mathlib
 linear_algebra.clifford_algebra.conjugation:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/CliffordAlgebra/Conjugation.lean
+  mathlib4_pr: 5404
   ported: false
+  source:
+    commit: 34020e531ebc4e8aac6d449d9eecbcd1508ea8d0
+    repo: leanprover-community/mathlib
 linear_algebra.clifford_algebra.contraction:
   ported: false
 linear_algebra.clifford_algebra.equivs:
@@ -14191,12 +14201,12 @@ linear_algebra.clifford_algebra.fold:
   ported: false
 linear_algebra.clifford_algebra.grading:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/CliffordAlgebra/Grading.lean
-  mathlib4_pr: 5349
+  mathlib4_pr: 5404
   ported: false
   source:
     commit: 34020e531ebc4e8aac6d449d9eecbcd1508ea8d0
@@ -20606,7 +20616,7 @@ topology.local_homeomorph:
   mathlib4_pr: 2231
   ported: true
   source:
-    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    commit: 431589bce478b2229eba14b14a283250428217db
     repo: leanprover-community/mathlib
 topology.locally_constant.algebra:
   mathlib4_file: Mathlib/Topology/LocallyConstant/Algebra.lean

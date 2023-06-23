@@ -1921,7 +1921,7 @@ geometry.manifold.algebra.monoid: 'No'
 geometry.manifold.algebra.smooth_functions: 'No'
 geometry.manifold.algebra.structures: 'No'
 geometry.manifold.bump_function: 'No'
-geometry.manifold.charted_space: Yes mathlib4#2365 bcfa726826abd57587355b4b5b7e78ad6527b7e4
+geometry.manifold.charted_space: Yes mathlib4#2365 431589bce478b2229eba14b14a283250428217db
 geometry.manifold.complex: 'No'
 geometry.manifold.conformal_groupoid: Yes mathlib4#4372 d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
 geometry.manifold.cont_mdiff: No mathlib4#4656 e5ab837fc252451f3eb9124ae6e7b6f57455e7b9
@@ -1932,7 +1932,7 @@ geometry.manifold.diffeomorph: 'No'
 geometry.manifold.instances.real: Yes mathlib4#4654 6a033cb3d188a12ca5c509b33e2eaac1c61916cd
 geometry.manifold.instances.sphere: 'No'
 geometry.manifold.instances.units_of_normed_algebra: Yes mathlib4#4681 ef901ea68d3bb1dd08f8bc3034ab6b32b2e6ecdf
-geometry.manifold.local_invariant_properties: Yes mathlib4#3401 be2c24f56783935652cefffb4bfca7e4b25d167e
+geometry.manifold.local_invariant_properties: Yes mathlib4#3401 431589bce478b2229eba14b14a283250428217db
 geometry.manifold.metrizable: Yes mathlib4#4679 d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
 geometry.manifold.mfderiv: 'No'
 geometry.manifold.partition_of_unity: 'No'
@@ -2104,13 +2104,13 @@ linear_algebra.clifford_algebra.basic: 'Yes mathlib4#4802 d46774d43797f5d1f507a6
   is easy, then the mathlib3 PR is probably not needed.
 
   '
-linear_algebra.clifford_algebra.conjugation: 'No'
+linear_algebra.clifford_algebra.conjugation: No mathlib4#5404 34020e531ebc4e8aac6d449d9eecbcd1508ea8d0
 linear_algebra.clifford_algebra.contraction: 'No'
 linear_algebra.clifford_algebra.equivs: 'No'
 linear_algebra.clifford_algebra.even: 'No'
 linear_algebra.clifford_algebra.even_equiv: 'No'
 linear_algebra.clifford_algebra.fold: 'No'
-linear_algebra.clifford_algebra.grading: No mathlib4#5349 34020e531ebc4e8aac6d449d9eecbcd1508ea8d0
+linear_algebra.clifford_algebra.grading: No mathlib4#5404 34020e531ebc4e8aac6d449d9eecbcd1508ea8d0
 linear_algebra.clifford_algebra.star: 'No'
 linear_algebra.coevaluation: Yes mathlib4#4219 d6814c584384ddf2825ff038e868451a7c956f31
 linear_algebra.contraction: Yes mathlib4#4124 657df4339ae6ceada048c8a2980fb10e393143ec
@@ -3050,7 +3050,7 @@ topology.is_locally_homeomorph: Yes mathlib4#2382 e97cf15cd1aec9bd5c193b2ffac5a6
 topology.list: Yes mathlib4#2287 48085f140e684306f9e7da907cd5932056d1aded
 topology.local_at_target: Yes mathlib4#2205 f2ce6086713c78a7f880485f7917ea547a215982
 topology.local_extr: Yes mathlib4#1909 bcfa726826abd57587355b4b5b7e78ad6527b7e4
-topology.local_homeomorph: Yes mathlib4#2231 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+topology.local_homeomorph: Yes mathlib4#2231 431589bce478b2229eba14b14a283250428217db
 topology.locally_constant.algebra: Yes mathlib4#2592 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.locally_constant.basic: Yes mathlib4#2141 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 topology.locally_finite: Yes mathlib4#1877 55d771df074d0dd020139ee1cd4b95521422df9f
