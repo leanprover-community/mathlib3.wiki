@@ -4133,6 +4133,8 @@ analysis.complex.upper_half_plane.basic:
     repo: leanprover-community/mathlib
 analysis.complex.upper_half_plane.functions_bounded_at_infty:
   ported: false
+analysis.complex.upper_half_plane.manifold:
+  ported: false
 analysis.complex.upper_half_plane.metric:
   ported: false
 analysis.complex.upper_half_plane.topology:
@@ -14179,8 +14181,10 @@ linear_algebra.clifford_algebra.basic:
     repo: leanprover-community/mathlib
 linear_algebra.clifford_algebra.conjugation:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/CliffordAlgebra/Conjugation.lean
@@ -14201,8 +14205,10 @@ linear_algebra.clifford_algebra.fold:
   ported: false
 linear_algebra.clifford_algebra.grading:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/CliffordAlgebra/Grading.lean
@@ -16542,7 +16548,9 @@ number_theory.modular_forms.congruence_subgroups:
   source:
     commit: ae690b0c236e488a0043f6faa8ce3546e7f2f9c5
     repo: leanprover-community/mathlib
-number_theory.modular_forms.jacobi_theta:
+number_theory.modular_forms.jacobi_theta.basic:
+  ported: false
+number_theory.modular_forms.jacobi_theta.manifold:
   ported: false
 number_theory.modular_forms.slash_actions:
   ported: false
