@@ -12774,10 +12774,10 @@ field_theory.perfect_closure:
     repo: leanprover-community/mathlib
 field_theory.polynomial_galois_group:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/FieldTheory/PolynomialGaloisGroup.lean
   mathlib4_pr: 5159
   ported: false
