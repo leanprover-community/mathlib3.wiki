@@ -13000,21 +13000,19 @@ geometry.manifold.conformal_groupoid:
     commit: d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
     repo: leanprover-community/mathlib
 geometry.manifold.cont_mdiff:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Geometry/Manifold/ContMDiff.lean
-  mathlib4_pr: 4656
+  mathlib4_pr: 5436
   ported: false
   source:
     commit: e5ab837fc252451f3eb9124ae6e7b6f57455e7b9
     repo: leanprover-community/mathlib
 geometry.manifold.cont_mdiff_map:
+  mathlib4_file: Mathlib/Geometry/Manifold/ContMDiffMap.lean
+  mathlib4_pr: 5436
   ported: false
+  source:
+    commit: 86c29aefdba50b3f33e86e52e3b2f51a0d8f0282
+    repo: leanprover-community/mathlib
 geometry.manifold.cont_mdiff_mfderiv:
   ported: false
 geometry.manifold.derivation_bundle:
