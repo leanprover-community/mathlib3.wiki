@@ -14181,14 +14181,10 @@ linear_algebra.clifford_algebra.basic:
     repo: leanprover-community/mathlib
 linear_algebra.clifford_algebra.conjugation:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/CliffordAlgebra/Conjugation.lean
-  mathlib4_pr: 5404
+  mathlib4_pr: 5406
   ported: false
   source:
     commit: 34020e531ebc4e8aac6d449d9eecbcd1508ea8d0
@@ -14202,8 +14198,26 @@ linear_algebra.clifford_algebra.even:
 linear_algebra.clifford_algebra.even_equiv:
   ported: false
 linear_algebra.clifford_algebra.fold:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/CliffordAlgebra/Fold.lean
+  mathlib4_pr: 5406
   ported: false
+  source:
+    commit: 446eb51ce0a90f8385f260d2b52e760e2004246b
+    repo: leanprover-community/mathlib
 linear_algebra.clifford_algebra.grading:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/CliffordAlgebra/Grading.lean
+  mathlib4_pr: 5406
+  ported: false
+  source:
+    commit: 34020e531ebc4e8aac6d449d9eecbcd1508ea8d0
+    repo: leanprover-community/mathlib
+linear_algebra.clifford_algebra.star:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
@@ -14211,14 +14225,14 @@ linear_algebra.clifford_algebra.grading:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  mathlib4_file: Mathlib/LinearAlgebra/CliffordAlgebra/Grading.lean
-  mathlib4_pr: 5404
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/LinearAlgebra/CliffordAlgebra/Star.lean
+  mathlib4_pr: 5405
   ported: false
   source:
-    commit: 34020e531ebc4e8aac6d449d9eecbcd1508ea8d0
+    commit: 4d66277cfec381260ba05c68f9ae6ce2a118031d
     repo: leanprover-community/mathlib
-linear_algebra.clifford_algebra.star:
-  ported: false
 linear_algebra.coevaluation:
   mathlib4_file: Mathlib/LinearAlgebra/Coevaluation.lean
   mathlib4_pr: 4219
