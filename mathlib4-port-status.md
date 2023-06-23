@@ -2419,7 +2419,7 @@ number_theory.class_number.admissible_card_pow_degree: Yes mathlib4#4158 0b9eaaa
 number_theory.class_number.finite: No mathlib4#5337 ea0bcd84221246c801a6f8fbe8a4372f6d04b176
 number_theory.class_number.function_field: 'No'
 number_theory.cyclotomic.basic: Yes mathlib4#5335 4b05d3f4f0601dca8abf99c4ec99187682ed0bba
-number_theory.cyclotomic.discriminant: No mathlib4#5413 3e068ece210655b7b9a9477c3aff38a492400aa1
+number_theory.cyclotomic.discriminant: 'No'
 number_theory.cyclotomic.gal: 'No'
 number_theory.cyclotomic.primitive_roots: Yes mathlib4#5384 5bfbcca0a7ffdd21cf1682e59106d6c942434a32
 number_theory.cyclotomic.rat: 'No'

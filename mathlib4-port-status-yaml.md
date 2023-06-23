@@ -13078,10 +13078,10 @@ geometry.manifold.partition_of_unity:
   ported: false
 geometry.manifold.sheaf.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Geometry/Manifold/Sheaf/Basic.lean
   mathlib4_pr: 5373
   ported: false
@@ -16398,17 +16398,7 @@ number_theory.cyclotomic.basic:
     commit: 4b05d3f4f0601dca8abf99c4ec99187682ed0bba
     repo: leanprover-community/mathlib
 number_theory.cyclotomic.discriminant:
-  labels:
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/NumberTheory/Cyclotomic/Discriminant.lean
-  mathlib4_pr: 5413
   ported: false
-  source:
-    commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
-    repo: leanprover-community/mathlib
 number_theory.cyclotomic.gal:
   ported: false
 number_theory.cyclotomic.primitive_roots:
