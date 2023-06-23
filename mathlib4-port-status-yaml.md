@@ -18016,8 +18016,6 @@ representation_theory.group_cohomology.basic:
   ported: false
 representation_theory.group_cohomology.resolution:
   labels:
-  - color: cc317c
-    name: help-wanted
   - color: e899cd
     name: WIP
   - color: 006B75
