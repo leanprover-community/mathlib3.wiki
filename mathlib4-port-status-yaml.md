@@ -4967,6 +4967,13 @@ analysis.normed_space.continuous_affine_map:
 analysis.normed_space.continuous_linear_map:
   mathlib4_file: Mathlib/Analysis/NormedSpace/ContinuousLinearMap.lean
   mathlib4_pr: 3381
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5410
   ported: true
   source:
     commit: e0e2f10d64d8a5fd11140de398eaa1322eb46c07
@@ -19680,6 +19687,13 @@ topology.algebra.localization:
 topology.algebra.module.basic:
   mathlib4_file: Mathlib/Topology/Algebra/Module/Basic.lean
   mathlib4_pr: 2983
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5410
   ported: true
   source:
     commit: e354e865255654389cc46e6032160238df2e0f40
