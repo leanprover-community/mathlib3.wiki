@@ -14384,14 +14384,9 @@ linear_algebra.free_module.ideal_quotient:
     commit: 90b0d53ee6ffa910e5c2a977ce7e2fc704647974
     repo: leanprover-community/mathlib
 linear_algebra.free_module.norm:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/FreeModule/Norm.lean
   mathlib4_pr: 5399
-  ported: false
+  ported: true
   source:
     commit: 90b0d53ee6ffa910e5c2a977ce7e2fc704647974
     repo: leanprover-community/mathlib
