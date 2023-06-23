@@ -12778,8 +12778,6 @@ field_theory.polynomial_galois_group:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/FieldTheory/PolynomialGaloisGroup.lean
   mathlib4_pr: 5159
   ported: false
@@ -14208,10 +14206,10 @@ linear_algebra.clifford_algebra.grading:
     repo: leanprover-community/mathlib
 linear_algebra.clifford_algebra.star:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/CliffordAlgebra/Star.lean
   mathlib4_pr: 5405
   ported: false
