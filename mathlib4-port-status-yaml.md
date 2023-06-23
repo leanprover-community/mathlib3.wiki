@@ -16572,10 +16572,10 @@ number_theory.number_field.basic:
     repo: leanprover-community/mathlib
 number_theory.number_field.canonical_embedding:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/NumberField/CanonicalEmbedding.lean
   mathlib4_pr: 5414
   ported: false
