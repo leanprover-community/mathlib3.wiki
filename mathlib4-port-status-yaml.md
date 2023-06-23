@@ -3033,8 +3033,6 @@ algebraic_geometry.elliptic_curve.weierstrass:
     name: WIP
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean
   mathlib4_pr: 5294
   ported: false
@@ -16471,8 +16469,8 @@ number_theory.l_series:
     repo: leanprover-community/mathlib
 number_theory.legendre_symbol.add_character:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/AddCharacter.lean
