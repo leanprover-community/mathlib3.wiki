@@ -14180,6 +14180,8 @@ linear_algebra.clifford_algebra.conjugation:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/LinearAlgebra/CliffordAlgebra/Conjugation.lean
   mathlib4_pr: 5408
   ported: false
@@ -14196,6 +14198,8 @@ linear_algebra.clifford_algebra.even:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/LinearAlgebra/CliffordAlgebra/Even.lean
   mathlib4_pr: 5408
   ported: false
@@ -14210,6 +14214,8 @@ linear_algebra.clifford_algebra.fold:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/LinearAlgebra/CliffordAlgebra/Fold.lean
   mathlib4_pr: 5408
   ported: false
@@ -14231,6 +14237,8 @@ linear_algebra.clifford_algebra.star:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   - color: E96E5B
     name: awaiting-CI
   mathlib4_file: Mathlib/LinearAlgebra/CliffordAlgebra/Star.lean
