@@ -12774,10 +12774,12 @@ field_theory.perfect_closure:
     repo: leanprover-community/mathlib
 field_theory.polynomial_galois_group:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/FieldTheory/PolynomialGaloisGroup.lean
   mathlib4_pr: 5159
   ported: false
@@ -14210,10 +14212,6 @@ linear_algebra.clifford_algebra.star:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/LinearAlgebra/CliffordAlgebra/Star.lean
   mathlib4_pr: 5405
   ported: false
