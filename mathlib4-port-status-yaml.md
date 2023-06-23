@@ -4953,7 +4953,7 @@ analysis.normed_space.continuous_linear_map:
   mathlib4_pr: 3381
   ported: true
   source:
-    commit: e0e2f10d64d8a5fd11140de398eaa1322eb46c07
+    commit: 6285167a053ad0990fc88e56c48ccd9fae6550eb
     repo: leanprover-community/mathlib
 analysis.normed_space.dual:
   mathlib4_file: Mathlib/Analysis/NormedSpace/Dual.lean
@@ -12774,8 +12774,6 @@ field_theory.perfect_closure:
     repo: leanprover-community/mathlib
 field_theory.polynomial_galois_group:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   - color: f99094
@@ -14159,16 +14157,9 @@ linear_algebra.clifford_algebra.basic:
     commit: d46774d43797f5d1f507a63a6e904f7a533ae74a
     repo: leanprover-community/mathlib
 linear_algebra.clifford_algebra.conjugation:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/LinearAlgebra/CliffordAlgebra/Conjugation.lean
-  mathlib4_pr: 5408
-  ported: false
+  mathlib4_pr: 5404
+  ported: true
   source:
     commit: 34020e531ebc4e8aac6d449d9eecbcd1508ea8d0
     repo: leanprover-community/mathlib
@@ -14215,8 +14206,6 @@ linear_algebra.clifford_algebra.grading:
     repo: leanprover-community/mathlib
 linear_algebra.clifford_algebra.star:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -16454,7 +16443,12 @@ number_theory.l_series:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
     repo: leanprover-community/mathlib
 number_theory.legendre_symbol.add_character:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/AddCharacter.lean
+  mathlib4_pr: 5397
+  ported: true
+  source:
+    commit: 0723536a0522d24fc2f159a096fb3304bef77472
+    repo: leanprover-community/mathlib
 number_theory.legendre_symbol.basic:
   mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/Basic.lean
   mathlib4_pr: 5197
@@ -17066,7 +17060,7 @@ order.directed:
   mathlib4_pr: 963
   ported: true
   source:
-    commit: e8cf0cfec5fcab9baf46dc17d30c5e22048468be
+    commit: 3efd324a3a31eaa40c9d5bfc669c4fafee5f9423
     repo: leanprover-community/mathlib
 order.disjoint:
   mathlib4_file: Mathlib/Order/Disjoint.lean
@@ -19669,7 +19663,7 @@ topology.algebra.module.basic:
   mathlib4_pr: 2983
   ported: true
   source:
-    commit: e354e865255654389cc46e6032160238df2e0f40
+    commit: 6285167a053ad0990fc88e56c48ccd9fae6550eb
     repo: leanprover-community/mathlib
 topology.algebra.module.character_space:
   mathlib4_file: Mathlib/Topology/Algebra/Module/CharacterSpace.lean
@@ -19795,7 +19789,7 @@ topology.algebra.order.compact:
   mathlib4_pr: 2089
   ported: true
   source:
-    commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+    commit: 3efd324a3a31eaa40c9d5bfc669c4fafee5f9423
     repo: leanprover-community/mathlib
 topology.algebra.order.extend_from:
   mathlib4_file: Mathlib/Topology/Algebra/Order/ExtendFrom.lean
@@ -20919,7 +20913,7 @@ topology.order.basic:
   mathlib4_pr: 2052
   ported: true
   source:
-    commit: c985ae9840e06836a71db38de372f20acb49b790
+    commit: 3efd324a3a31eaa40c9d5bfc669c4fafee5f9423
     repo: leanprover-community/mathlib
 topology.order.hom.basic:
   mathlib4_file: Mathlib/Topology/Order/Hom/Basic.lean
@@ -21227,7 +21221,7 @@ topology.subset_properties:
   mathlib4_pr: 1913
   ported: true
   source:
-    commit: 4c3e1721c58ef9087bbc2c8c38b540f70eda2e53
+    commit: 3efd324a3a31eaa40c9d5bfc669c4fafee5f9423
     repo: leanprover-community/mathlib
 topology.support:
   mathlib4_file: Mathlib/Topology/Support.lean

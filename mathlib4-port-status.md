@@ -754,7 +754,7 @@ analysis.normed_space.complemented: Yes mathlib4#4131 3397560e65278e5f31acefcdea
 analysis.normed_space.completion: Yes mathlib4#4072 d3af0609f6db8691dffdc3e1fb7feb7da72698f2
 analysis.normed_space.conformal_linear_map: Yes mathlib4#3648 d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
 analysis.normed_space.continuous_affine_map: Yes mathlib4#4867 17ef379e997badd73e5eabb4d38f11919ab3c4b3
-analysis.normed_space.continuous_linear_map: Yes mathlib4#3381 e0e2f10d64d8a5fd11140de398eaa1322eb46c07
+analysis.normed_space.continuous_linear_map: Yes mathlib4#3381 6285167a053ad0990fc88e56c48ccd9fae6550eb
 analysis.normed_space.dual: Yes mathlib4#4310 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.normed_space.dual_number: Yes mathlib4#4627 806c0bb86f6128cfa2f702285727518eb5244390
 analysis.normed_space.enorm: Yes mathlib4#3469 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
@@ -2105,7 +2105,7 @@ linear_algebra.clifford_algebra.basic: 'Yes mathlib4#4802 d46774d43797f5d1f507a6
   is easy, then the mathlib3 PR is probably not needed.
 
   '
-linear_algebra.clifford_algebra.conjugation: No mathlib4#5408 34020e531ebc4e8aac6d449d9eecbcd1508ea8d0
+linear_algebra.clifford_algebra.conjugation: Yes mathlib4#5404 34020e531ebc4e8aac6d449d9eecbcd1508ea8d0
 linear_algebra.clifford_algebra.contraction: 'No'
 linear_algebra.clifford_algebra.equivs: 'No'
 linear_algebra.clifford_algebra.even: No mathlib4#5408 9264b15ee696b7ca83f13c8ad67c83d6eb70b730
@@ -2432,7 +2432,7 @@ number_theory.frobenius_number: Yes mathlib4#1719 1126441d6bccf98c81214a0780c73d
 number_theory.function_field: Yes mathlib4#5332 70fd9563a21e7b963887c9360bd29b2393e6225a
 number_theory.kummer_dedekind: Yes mathlib4#5249 f0c8bf9245297a541f468be517f1bde6195105e9
 number_theory.l_series: Yes mathlib4#4495 32253a1a1071173b33dc7d6a218cf722c6feb514
-number_theory.legendre_symbol.add_character: 'No'
+number_theory.legendre_symbol.add_character: Yes mathlib4#5397 0723536a0522d24fc2f159a096fb3304bef77472
 number_theory.legendre_symbol.basic: Yes mathlib4#5197 5b2fe80501ff327b9109fb09b7cc8c325cd0d7d9
 number_theory.legendre_symbol.gauss_eisenstein_lemmas: 'No'
 number_theory.legendre_symbol.gauss_sum: 'No'
@@ -2531,7 +2531,7 @@ order.conditionally_complete_lattice.group: Yes mathlib4#1253 46a64b5b4268c594af
 order.copy: Yes mathlib4#1202 207cfac9fcd06138865b5d04f7091e46d9320432
 order.countable_dense_linear_order: Yes mathlib4#2037 2705404e701abc6b3127da906f40bae062a169c9
 order.cover: Yes mathlib4#1200 207cfac9fcd06138865b5d04f7091e46d9320432
-order.directed: Yes mathlib4#963 e8cf0cfec5fcab9baf46dc17d30c5e22048468be
+order.directed: Yes mathlib4#963 3efd324a3a31eaa40c9d5bfc669c4fafee5f9423
 order.disjoint: Yes mathlib4#773 22c4d2ff43714b6ff724b2745ccfdc0f236a4a76
 order.disjointed: Yes mathlib4#1920 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 order.extension.linear: Yes mathlib4#1309 9830a300340708eaa85d477c3fb96dd25f9468a5
@@ -2918,7 +2918,7 @@ topology.algebra.infinite_sum.order: Yes mathlib4#2644 32253a1a1071173b33dc7d6a2
 topology.algebra.infinite_sum.real: Yes mathlib4#2673 9a59dcb7a2d06bf55da57b9030169219980660cd
 topology.algebra.infinite_sum.ring: Yes mathlib4#2640 9a59dcb7a2d06bf55da57b9030169219980660cd
 topology.algebra.localization: Yes mathlib4#2802 9a59dcb7a2d06bf55da57b9030169219980660cd
-topology.algebra.module.basic: Yes mathlib4#2983 e354e865255654389cc46e6032160238df2e0f40
+topology.algebra.module.basic: Yes mathlib4#2983 6285167a053ad0990fc88e56c48ccd9fae6550eb
 topology.algebra.module.character_space: Yes mathlib4#4819 a148d797a1094ab554ad4183a4ad6f130358ef64
 topology.algebra.module.determinant: Yes mathlib4#3766 4b262b8463002087e407be07080b91d213361e64
 topology.algebra.module.finite_dimension: Yes mathlib4#3796 9425b6f8220e53b059f5a4904786c3c4b50fc057
@@ -2936,7 +2936,7 @@ topology.algebra.nonarchimedean.bases: Yes mathlib4#3476 f2ce6086713c78a7f880485
 topology.algebra.nonarchimedean.basic: Yes mathlib4#2958 83f81aea33931a1edb94ce0f32b9a5d484de6978
 topology.algebra.open_subgroup: Yes mathlib4#2889 83f81aea33931a1edb94ce0f32b9a5d484de6978
 topology.algebra.order.archimedean: Yes mathlib4#2083 4c19a16e4b705bf135cf9a80ac18fcc99c438514
-topology.algebra.order.compact: Yes mathlib4#2089 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+topology.algebra.order.compact: Yes mathlib4#2089 3efd324a3a31eaa40c9d5bfc669c4fafee5f9423
 topology.algebra.order.extend_from: Yes mathlib4#2128 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 topology.algebra.order.extr_closure: Yes mathlib4#2096 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.order.field: Yes mathlib4#2626 9a59dcb7a2d06bf55da57b9030169219980660cd
@@ -3092,7 +3092,7 @@ topology.nhds_set: Yes mathlib4#1875 f2ce6086713c78a7f880485f7917ea547a215982
 topology.noetherian_space: Yes mathlib4#2219 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.omega_complete_partial_order: Yes mathlib4#2034 2705404e701abc6b3127da906f40bae062a169c9
 topology.order: Yes mathlib4#1843 bcfa726826abd57587355b4b5b7e78ad6527b7e4
-topology.order.basic: Yes mathlib4#2052 c985ae9840e06836a71db38de372f20acb49b790
+topology.order.basic: Yes mathlib4#2052 3efd324a3a31eaa40c9d5bfc669c4fafee5f9423
 topology.order.hom.basic: Yes mathlib4#2138 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 topology.order.hom.esakia: Yes mathlib4#3108 9822b65bfc4ac74537d77ae318d27df1df662471
 topology.order.lattice: Yes mathlib4#2129 0a0ec35061ed9960bf0e7ffb0335f44447b58977
@@ -3135,7 +3135,7 @@ topology.shrinking_lemma: Yes mathlib4#2068 4c19a16e4b705bf135cf9a80ac18fcc99c43
 topology.sober: Yes mathlib4#2134 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 topology.spectral.hom: Yes mathlib4#2127 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.stone_cech: Yes mathlib4#2147 0a0ec35061ed9960bf0e7ffb0335f44447b58977
-topology.subset_properties: Yes mathlib4#1913 4c3e1721c58ef9087bbc2c8c38b540f70eda2e53
+topology.subset_properties: Yes mathlib4#1913 3efd324a3a31eaa40c9d5bfc669c4fafee5f9423
 topology.support: Yes mathlib4#2002 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 topology.tactic: Yes mathlib4#2481 79abf670d5f946912964c232736e97a761f29ebb Contains
   the `continuity` tactic, which is now in `Tactic.Continuity`
