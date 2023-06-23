@@ -16365,6 +16365,8 @@ number_theory.cyclotomic.rat:
   labels:
   - color: e899cd
     name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/NumberTheory/Cyclotomic/Rat.lean
@@ -16581,8 +16583,6 @@ number_theory.number_field.canonical_embedding:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/NumberTheory/NumberField/CanonicalEmbedding.lean
   mathlib4_pr: 5414
   ported: false
