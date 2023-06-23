@@ -4043,13 +4043,6 @@ analysis.complex.locally_uniform_limit:
 analysis.complex.open_mapping:
   mathlib4_file: Mathlib/Analysis/Complex/OpenMapping.lean
   mathlib4_pr: 5050
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5388
   ported: true
   source:
     commit: f9dd3204df14a0749cd456fac1e6849dfe7d2b88
@@ -4958,13 +4951,6 @@ analysis.normed_space.continuous_affine_map:
 analysis.normed_space.continuous_linear_map:
   mathlib4_file: Mathlib/Analysis/NormedSpace/ContinuousLinearMap.lean
   mathlib4_pr: 3381
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5410
   ported: true
   source:
     commit: e0e2f10d64d8a5fd11140de398eaa1322eb46c07
@@ -16468,17 +16454,7 @@ number_theory.l_series:
     commit: 32253a1a1071173b33dc7d6a218cf722c6feb514
     repo: leanprover-community/mathlib
 number_theory.legendre_symbol.add_character:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/AddCharacter.lean
-  mathlib4_pr: 5397
   ported: false
-  source:
-    commit: 0723536a0522d24fc2f159a096fb3304bef77472
-    repo: leanprover-community/mathlib
 number_theory.legendre_symbol.basic:
   mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/Basic.lean
   mathlib4_pr: 5197
@@ -17088,13 +17064,6 @@ order.cover:
 order.directed:
   mathlib4_file: Mathlib/Order/Directed.lean
   mathlib4_pr: 963
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5388
   ported: true
   source:
     commit: e8cf0cfec5fcab9baf46dc17d30c5e22048468be
@@ -19698,13 +19667,6 @@ topology.algebra.localization:
 topology.algebra.module.basic:
   mathlib4_file: Mathlib/Topology/Algebra/Module/Basic.lean
   mathlib4_pr: 2983
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5410
   ported: true
   source:
     commit: e354e865255654389cc46e6032160238df2e0f40
@@ -19831,13 +19793,6 @@ topology.algebra.order.archimedean:
 topology.algebra.order.compact:
   mathlib4_file: Mathlib/Topology/Algebra/Order/Compact.lean
   mathlib4_pr: 2089
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5388
   ported: true
   source:
     commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
@@ -20733,13 +20688,6 @@ topology.metric_space.baire:
 topology.metric_space.basic:
   mathlib4_file: Mathlib/Topology/MetricSpace/Basic.lean
   mathlib4_pr: 2425
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5388
   ported: true
   source:
     commit: 8000bbbe2e9d39b84edb993d88781f536a8a3fa8
@@ -20969,13 +20917,6 @@ topology.order:
 topology.order.basic:
   mathlib4_file: Mathlib/Topology/Order/Basic.lean
   mathlib4_pr: 2052
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5388
   ported: true
   source:
     commit: c985ae9840e06836a71db38de372f20acb49b790
@@ -21284,13 +21225,6 @@ topology.stone_cech:
 topology.subset_properties:
   mathlib4_file: Mathlib/Topology/SubsetProperties.lean
   mathlib4_pr: 1913
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5388
   ported: true
   source:
     commit: 4c3e1721c58ef9087bbc2c8c38b540f70eda2e53
