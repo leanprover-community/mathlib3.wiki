@@ -16398,7 +16398,12 @@ number_theory.cyclotomic.basic:
     commit: 4b05d3f4f0601dca8abf99c4ec99187682ed0bba
     repo: leanprover-community/mathlib
 number_theory.cyclotomic.discriminant:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/Cyclotomic/Discriminant.lean
+  mathlib4_pr: 5413
+  ported: true
+  source:
+    commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
+    repo: leanprover-community/mathlib
 number_theory.cyclotomic.gal:
   ported: false
 number_theory.cyclotomic.primitive_roots:
@@ -16608,7 +16613,17 @@ number_theory.number_field.basic:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
 number_theory.number_field.canonical_embedding:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/NumberTheory/NumberField/CanonicalEmbedding.lean
+  mathlib4_pr: 5414
   ported: false
+  source:
+    commit: 60da01b41bbe4206f05d34fd70c8dd7498717a30
+    repo: leanprover-community/mathlib
 number_theory.number_field.class_number:
   ported: false
 number_theory.number_field.embeddings:
