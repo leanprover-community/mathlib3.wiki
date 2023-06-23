@@ -12982,7 +12982,12 @@ geometry.manifold.algebra.smooth_functions:
 geometry.manifold.algebra.structures:
   ported: false
 geometry.manifold.bump_function:
+  mathlib4_file: Mathlib/Geometry/Manifold/BumpFunction.lean
+  mathlib4_pr: 5437
   ported: false
+  source:
+    commit: b018406ad2f2a73223a3a9e198ccae61e6f05318
+    repo: leanprover-community/mathlib
 geometry.manifold.charted_space:
   mathlib4_file: Mathlib/Geometry/Manifold/ChartedSpace.lean
   mathlib4_pr: 2365
@@ -13001,12 +13006,15 @@ geometry.manifold.conformal_groupoid:
     repo: leanprover-community/mathlib
 geometry.manifold.cont_mdiff:
   mathlib4_file: Mathlib/Geometry/Manifold/ContMDiff.lean
-  mathlib4_pr: 5436
+  mathlib4_pr: 5437
   ported: false
   source:
     commit: e5ab837fc252451f3eb9124ae6e7b6f57455e7b9
     repo: leanprover-community/mathlib
 geometry.manifold.cont_mdiff_map:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   mathlib4_file: Mathlib/Geometry/Manifold/ContMDiffMap.lean
   mathlib4_pr: 5436
   ported: false

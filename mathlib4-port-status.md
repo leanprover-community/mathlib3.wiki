@@ -1921,11 +1921,11 @@ geometry.manifold.algebra.lie_group: 'No'
 geometry.manifold.algebra.monoid: 'No'
 geometry.manifold.algebra.smooth_functions: 'No'
 geometry.manifold.algebra.structures: 'No'
-geometry.manifold.bump_function: 'No'
+geometry.manifold.bump_function: No mathlib4#5437 b018406ad2f2a73223a3a9e198ccae61e6f05318
 geometry.manifold.charted_space: Yes mathlib4#2365 431589bce478b2229eba14b14a283250428217db
 geometry.manifold.complex: 'No'
 geometry.manifold.conformal_groupoid: Yes mathlib4#4372 d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
-geometry.manifold.cont_mdiff: No mathlib4#5436 e5ab837fc252451f3eb9124ae6e7b6f57455e7b9
+geometry.manifold.cont_mdiff: No mathlib4#5437 e5ab837fc252451f3eb9124ae6e7b6f57455e7b9
 geometry.manifold.cont_mdiff_map: No mathlib4#5436 86c29aefdba50b3f33e86e52e3b2f51a0d8f0282
 geometry.manifold.cont_mdiff_mfderiv: 'No'
 geometry.manifold.derivation_bundle: 'No'
