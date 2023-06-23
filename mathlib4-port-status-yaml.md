@@ -12604,8 +12604,8 @@ examples.prop_encodable:
     repo: leanprover-community/mathlib
 field_theory.abel_ruffini:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/FieldTheory/AbelRuffini.lean
