@@ -16364,7 +16364,17 @@ number_theory.cyclotomic.primitive_roots:
     commit: 5bfbcca0a7ffdd21cf1682e59106d6c942434a32
     repo: leanprover-community/mathlib
 number_theory.cyclotomic.rat:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/NumberTheory/Cyclotomic/Rat.lean
+  mathlib4_pr: 5417
   ported: false
+  source:
+    commit: b353176c24d96c23f0ce1cc63efc3f55019702d9
+    repo: leanprover-community/mathlib
 number_theory.dioph:
   mathlib4_file: Mathlib/NumberTheory/Dioph.lean
   mathlib4_pr: 4914
