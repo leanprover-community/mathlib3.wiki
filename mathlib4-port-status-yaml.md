@@ -12773,14 +12773,9 @@ field_theory.perfect_closure:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 field_theory.polynomial_galois_group:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/FieldTheory/PolynomialGaloisGroup.lean
   mathlib4_pr: 5159
-  ported: false
+  ported: true
   source:
     commit: e3f4be1fcb5376c4948d7f095bec45350bfb9d1a
     repo: leanprover-community/mathlib
@@ -17458,16 +17453,9 @@ order.modular_lattice:
 order.monotone.basic:
   mathlib4_file: Mathlib/Order/Monotone/Basic.lean
   mathlib4_pr: 947
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5415
   ported: true
   source:
-    commit: 90df25ded755a2cf9651ea850d1abe429b1e4eb1
+    commit: 554bb38de8ded0dafe93b7f18f0bfee6ef77dc5d
     repo: leanprover-community/mathlib
 order.monotone.extension:
   mathlib4_file: Mathlib/Order/Monotone/Extension.lean

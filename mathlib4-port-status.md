@@ -1889,7 +1889,7 @@ field_theory.minpoly.is_integrally_closed: Yes mathlib4#5076 f0c8bf9245297a541f4
 field_theory.mv_polynomial: Yes mathlib4#3372 039a089d2a4b93c761b234f3e5f5aeb752bac60f
 field_theory.normal: Yes mathlib4#4856 9fb8964792b4237dac6200193a0d533f1b3f7423
 field_theory.perfect_closure: Yes mathlib4#2879 70fd9563a21e7b963887c9360bd29b2393e6225a
-field_theory.polynomial_galois_group: No mathlib4#5159 e3f4be1fcb5376c4948d7f095bec45350bfb9d1a
+field_theory.polynomial_galois_group: Yes mathlib4#5159 e3f4be1fcb5376c4948d7f095bec45350bfb9d1a
 field_theory.primitive_element: Yes mathlib4#5071 df76f43357840485b9d04ed5dee5ab115d420e87
 field_theory.ratfunc: Yes mathlib4#4293 bf9bbbcf0c1c1ead18280b0d010e417b10abb1b6
 field_theory.separable: Yes mathlib4#4272 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
@@ -2588,7 +2588,7 @@ order.max: Yes mathlib4#567 6623e6af705e97002a9054c1c05a980180276fc1
 order.min_max: Yes mathlib4#728 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 order.minimal: Yes mathlib4#1914 59694bd07f0a39c5beccba34bd9f413a160782bf
 order.modular_lattice: Yes mathlib4#1234 207cfac9fcd06138865b5d04f7091e46d9320432
-order.monotone.basic: Yes mathlib4#947 90df25ded755a2cf9651ea850d1abe429b1e4eb1
+order.monotone.basic: Yes mathlib4#947 554bb38de8ded0dafe93b7f18f0bfee6ef77dc5d
 order.monotone.extension: Yes mathlib4#1262 422e70f7ce183d2900c586a8cda8381e788a0c62
 order.monotone.monovary: Yes mathlib4#1085 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
 order.monotone.odd: Yes mathlib4#1162 9116dd6709f303dcf781632e15fdef382b0fc579
