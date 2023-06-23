@@ -16453,7 +16453,17 @@ number_theory.legendre_symbol.basic:
 number_theory.legendre_symbol.gauss_eisenstein_lemmas:
   ported: false
 number_theory.legendre_symbol.gauss_sum:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/GaussSum.lean
+  mathlib4_pr: 5419
   ported: false
+  source:
+    commit: e3f4be1fcb5376c4948d7f095bec45350bfb9d1a
+    repo: leanprover-community/mathlib
 number_theory.legendre_symbol.jacobi_symbol:
   ported: false
 number_theory.legendre_symbol.mul_character:
@@ -16567,10 +16577,12 @@ number_theory.number_field.basic:
     repo: leanprover-community/mathlib
 number_theory.number_field.canonical_embedding:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/NumberTheory/NumberField/CanonicalEmbedding.lean
   mathlib4_pr: 5414
   ported: false
@@ -17448,8 +17460,8 @@ order.monotone.basic:
   mathlib4_pr: 947
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5415
