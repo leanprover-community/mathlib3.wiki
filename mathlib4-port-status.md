@@ -2112,7 +2112,7 @@ linear_algebra.clifford_algebra.even: No mathlib4#5408 9264b15ee696b7ca83f13c8ad
 linear_algebra.clifford_algebra.even_equiv: 'No'
 linear_algebra.clifford_algebra.fold: No mathlib4#5408 446eb51ce0a90f8385f260d2b52e760e2004246b
 linear_algebra.clifford_algebra.grading: Yes mathlib4#5349 34020e531ebc4e8aac6d449d9eecbcd1508ea8d0
-linear_algebra.clifford_algebra.star: No mathlib4#5405 4d66277cfec381260ba05c68f9ae6ce2a118031d
+linear_algebra.clifford_algebra.star: Yes mathlib4#5405 4d66277cfec381260ba05c68f9ae6ce2a118031d
 linear_algebra.coevaluation: Yes mathlib4#4219 d6814c584384ddf2825ff038e868451a7c956f31
 linear_algebra.contraction: Yes mathlib4#4124 657df4339ae6ceada048c8a2980fb10e393143ec
 linear_algebra.cross_product: Yes mathlib4#3736 91288e351d51b3f0748f0a38faa7613fb0ae2ada

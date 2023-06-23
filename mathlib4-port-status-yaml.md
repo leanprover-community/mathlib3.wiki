@@ -14205,14 +14205,9 @@ linear_algebra.clifford_algebra.grading:
     commit: 34020e531ebc4e8aac6d449d9eecbcd1508ea8d0
     repo: leanprover-community/mathlib
 linear_algebra.clifford_algebra.star:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/CliffordAlgebra/Star.lean
   mathlib4_pr: 5405
-  ported: false
+  ported: true
   source:
     commit: 4d66277cfec381260ba05c68f9ae6ce2a118031d
     repo: leanprover-community/mathlib
