@@ -12974,10 +12974,21 @@ geometry.euclidean.triangle:
 geometry.manifold.algebra.left_invariant_derivation:
   ported: false
 geometry.manifold.algebra.lie_group:
+  labels:
+  - color: f99094
+    name: merge-conflict
+  mathlib4_file: Mathlib/Geometry/Manifold/Algebra/LieGroup.lean
+  mathlib4_pr: 5439
   ported: false
+  source:
+    commit: f9ec187127cc5b381dfcf5f4a22dacca4c20b63d
+    repo: leanprover-community/mathlib
 geometry.manifold.algebra.monoid:
+  labels:
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Geometry/Manifold/Algebra/Monoid.lean
-  mathlib4_pr: 5438
+  mathlib4_pr: 5439
   ported: false
   source:
     commit: e354e865255654389cc46e6032160238df2e0f40
@@ -13017,8 +13028,11 @@ geometry.manifold.cont_mdiff:
     commit: e5ab837fc252451f3eb9124ae6e7b6f57455e7b9
     repo: leanprover-community/mathlib
 geometry.manifold.cont_mdiff_map:
+  labels:
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Geometry/Manifold/ContMDiffMap.lean
-  mathlib4_pr: 5438
+  mathlib4_pr: 5439
   ported: false
   source:
     commit: 86c29aefdba50b3f33e86e52e3b2f51a0d8f0282
