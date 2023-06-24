@@ -13131,7 +13131,7 @@ geometry.manifold.vector_bundle.pullback:
   - color: 06e039
     name: ready-to-merge
   mathlib4_file: Mathlib/Geometry/Manifold/VectorBundle/Pullback.lean
-  mathlib4_pr: 5451
+  mathlib4_pr: 5448
   ported: false
   source:
     commit: be2c24f56783935652cefffb4bfca7e4b25d167e
@@ -21506,7 +21506,7 @@ wiedijk_100_theorems.abel_ruffini:
   - color: 06e039
     name: ready-to-merge
   mathlib4_file: Archive/Wiedijk100Theorems/AbelRuffini.lean
-  mathlib4_pr: 5457
+  mathlib4_pr: 5448
   ported: false
   source:
     commit: 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
