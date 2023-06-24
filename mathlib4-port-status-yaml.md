@@ -12926,8 +12926,6 @@ geometry.euclidean.inversion:
     repo: leanprover-community/mathlib
 geometry.euclidean.monge_point:
   labels:
-  - color: cc317c
-    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Geometry/Euclidean/MongePoint.lean
@@ -12977,8 +12975,6 @@ geometry.manifold.algebra.lie_group:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Geometry/Manifold/Algebra/LieGroup.lean
   mathlib4_pr: 5439
   ported: false
@@ -12989,8 +12985,6 @@ geometry.manifold.algebra.monoid:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Geometry/Manifold/Algebra/Monoid.lean
   mathlib4_pr: 5439
   ported: false
@@ -13040,8 +13034,6 @@ geometry.manifold.cont_mdiff_map:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Geometry/Manifold/ContMDiffMap.lean
   mathlib4_pr: 5439
   ported: false
