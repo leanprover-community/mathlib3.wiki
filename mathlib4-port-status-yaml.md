@@ -14243,16 +14243,9 @@ linear_algebra.clifford_algebra.even:
 linear_algebra.clifford_algebra.even_equiv:
   ported: false
 linear_algebra.clifford_algebra.fold:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/CliffordAlgebra/Fold.lean
-  mathlib4_pr: 5408
-  ported: false
+  mathlib4_pr: 5406
+  ported: true
   source:
     commit: 446eb51ce0a90f8385f260d2b52e760e2004246b
     repo: leanprover-community/mathlib
