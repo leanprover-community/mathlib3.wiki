@@ -12975,6 +12975,8 @@ geometry.manifold.algebra.left_invariant_derivation:
   ported: false
 geometry.manifold.algebra.lie_group:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: f99094
     name: merge-conflict
   mathlib4_file: Mathlib/Geometry/Manifold/Algebra/LieGroup.lean
@@ -12985,6 +12987,8 @@ geometry.manifold.algebra.lie_group:
     repo: leanprover-community/mathlib
 geometry.manifold.algebra.monoid:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: f99094
     name: merge-conflict
   mathlib4_file: Mathlib/Geometry/Manifold/Algebra/Monoid.lean
@@ -13034,6 +13038,8 @@ geometry.manifold.cont_mdiff:
     repo: leanprover-community/mathlib
 geometry.manifold.cont_mdiff_map:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: f99094
     name: merge-conflict
   mathlib4_file: Mathlib/Geometry/Manifold/ContMDiffMap.lean
