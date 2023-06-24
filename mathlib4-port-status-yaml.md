@@ -13097,6 +13097,11 @@ geometry.manifold.smooth_manifold_with_corners:
 geometry.manifold.vector_bundle.basic:
   ported: false
 geometry.manifold.vector_bundle.fiberwise_linear:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Geometry/Manifold/VectorBundle/FiberwiseLinear.lean
   mathlib4_pr: 5440
   ported: false
