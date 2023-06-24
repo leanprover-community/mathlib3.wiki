@@ -12985,8 +12985,6 @@ geometry.manifold.algebra.lie_group:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Geometry/Manifold/Algebra/LieGroup.lean
   mathlib4_pr: 5439
   ported: false
@@ -12999,8 +12997,6 @@ geometry.manifold.algebra.monoid:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Geometry/Manifold/Algebra/Monoid.lean
   mathlib4_pr: 5439
   ported: false
@@ -13103,11 +13099,8 @@ geometry.manifold.smooth_manifold_with_corners:
     commit: ddec54a71a0dd025c05445d467f1a2b7d586a3ba
     repo: leanprover-community/mathlib
 geometry.manifold.vector_bundle.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Geometry/Manifold/VectorBundle/Basic.lean
-  mathlib4_pr: 5448
+  mathlib4_pr: 5451
   ported: false
   source:
     commit: f9ec187127cc5b381dfcf5f4a22dacca4c20b63d
@@ -13122,7 +13115,12 @@ geometry.manifold.vector_bundle.fiberwise_linear:
 geometry.manifold.vector_bundle.hom:
   ported: false
 geometry.manifold.vector_bundle.pullback:
+  mathlib4_file: Mathlib/Geometry/Manifold/VectorBundle/Pullback.lean
+  mathlib4_pr: 5451
   ported: false
+  source:
+    commit: be2c24f56783935652cefffb4bfca7e4b25d167e
+    repo: leanprover-community/mathlib
 geometry.manifold.vector_bundle.smooth_section:
   ported: false
 geometry.manifold.vector_bundle.tangent:
