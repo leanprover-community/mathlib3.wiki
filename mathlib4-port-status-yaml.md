@@ -14222,6 +14222,8 @@ linear_algebra.clifford_algebra.even:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/LinearAlgebra/CliffordAlgebra/Even.lean
   mathlib4_pr: 5408
   ported: false
@@ -14236,6 +14238,8 @@ linear_algebra.clifford_algebra.fold:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/LinearAlgebra/CliffordAlgebra/Fold.lean
   mathlib4_pr: 5408
   ported: false
@@ -16144,6 +16148,8 @@ miu_language.basic:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Archive/MiuLanguage/Basic.lean
   mathlib4_pr: 5214
   ported: false
