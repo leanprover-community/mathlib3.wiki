@@ -16394,17 +16394,7 @@ number_theory.cyclotomic.primitive_roots:
     commit: 5bfbcca0a7ffdd21cf1682e59106d6c942434a32
     repo: leanprover-community/mathlib
 number_theory.cyclotomic.rat:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/NumberTheory/Cyclotomic/Rat.lean
-  mathlib4_pr: 5417
   ported: false
-  source:
-    commit: b353176c24d96c23f0ce1cc63efc3f55019702d9
-    repo: leanprover-community/mathlib
 number_theory.dioph:
   mathlib4_file: Mathlib/NumberTheory/Dioph.lean
   mathlib4_pr: 4914
@@ -20751,8 +20741,6 @@ topology.metric_space.dilation:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Topology/MetricSpace/Dilation.lean
   mathlib4_pr: 5442
   ported: false
