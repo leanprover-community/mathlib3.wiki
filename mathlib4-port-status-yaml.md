@@ -13082,6 +13082,8 @@ geometry.manifold.metrizable:
     repo: leanprover-community/mathlib
 geometry.manifold.mfderiv:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Geometry/Manifold/MFDeriv.lean
@@ -13138,6 +13140,8 @@ geometry.manifold.vector_bundle.smooth_section:
   ported: false
 geometry.manifold.vector_bundle.tangent:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Geometry/Manifold/VectorBundle/Tangent.lean
@@ -16401,14 +16405,9 @@ number_theory.class_number.finite:
     commit: ea0bcd84221246c801a6f8fbe8a4372f6d04b176
     repo: leanprover-community/mathlib
 number_theory.class_number.function_field:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/ClassNumber/FunctionField.lean
   mathlib4_pr: 5455
-  ported: false
+  ported: true
   source:
     commit: d0259b01c82eed3f50390a60404c63faf9e60b1f
     repo: leanprover-community/mathlib
@@ -16662,14 +16661,9 @@ number_theory.number_field.canonical_embedding:
     commit: 60da01b41bbe4206f05d34fd70c8dd7498717a30
     repo: leanprover-community/mathlib
 number_theory.number_field.class_number:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/NumberField/ClassNumber.lean
   mathlib4_pr: 5456
-  ported: false
+  ported: true
   source:
     commit: d0259b01c82eed3f50390a60404c63faf9e60b1f
     repo: leanprover-community/mathlib
