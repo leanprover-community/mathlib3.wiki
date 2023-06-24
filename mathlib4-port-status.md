@@ -1918,7 +1918,7 @@ geometry.euclidean.sphere.second_inter: Yes mathlib4#4419 46b633fd842bef9469441c
 geometry.euclidean.triangle: Yes mathlib4#5036 46b633fd842bef9469441c0209906f6dddd2b4f5
 geometry.manifold.algebra.left_invariant_derivation: 'No'
 geometry.manifold.algebra.lie_group: No mathlib4#5453 f9ec187127cc5b381dfcf5f4a22dacca4c20b63d
-geometry.manifold.algebra.monoid: No mathlib4#5453 e354e865255654389cc46e6032160238df2e0f40
+geometry.manifold.algebra.monoid: Yes mathlib4#5438 e354e865255654389cc46e6032160238df2e0f40
 geometry.manifold.algebra.smooth_functions: 'No'
 geometry.manifold.algebra.structures: No mathlib4#5453 d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
 geometry.manifold.bump_function: Yes mathlib4#5437 b018406ad2f2a73223a3a9e198ccae61e6f05318
@@ -1939,7 +1939,7 @@ geometry.manifold.mfderiv: No mathlib4#5454 e354e865255654389cc46e6032160238df2e
 geometry.manifold.partition_of_unity: 'No'
 geometry.manifold.sheaf.basic: Yes mathlib4#5373 431589bce478b2229eba14b14a283250428217db
 geometry.manifold.smooth_manifold_with_corners: Yes mathlib4#4636 ddec54a71a0dd025c05445d467f1a2b7d586a3ba
-geometry.manifold.vector_bundle.basic: No mathlib4#5454 f9ec187127cc5b381dfcf5f4a22dacca4c20b63d
+geometry.manifold.vector_bundle.basic: Yes mathlib4#5444 f9ec187127cc5b381dfcf5f4a22dacca4c20b63d
 geometry.manifold.vector_bundle.fiberwise_linear: Yes mathlib4#5440 be2c24f56783935652cefffb4bfca7e4b25d167e
 geometry.manifold.vector_bundle.hom: 'No'
 geometry.manifold.vector_bundle.pullback: No mathlib4#5451 be2c24f56783935652cefffb4bfca7e4b25d167e
@@ -2416,7 +2416,7 @@ number_theory.bertrand: No mathlib4#4777 a16665637b378379689c566204817ae792ac8b3
 number_theory.class_number.admissible_abs: Yes mathlib4#2372 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
 number_theory.class_number.admissible_absolute_value: Yes mathlib4#1941 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 number_theory.class_number.admissible_card_pow_degree: Yes mathlib4#4158 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
-number_theory.class_number.finite: No mathlib4#5337 ea0bcd84221246c801a6f8fbe8a4372f6d04b176
+number_theory.class_number.finite: Yes mathlib4#5337 ea0bcd84221246c801a6f8fbe8a4372f6d04b176
 number_theory.class_number.function_field: 'No'
 number_theory.cyclotomic.basic: Yes mathlib4#5335 4b05d3f4f0601dca8abf99c4ec99187682ed0bba
 number_theory.cyclotomic.discriminant: Yes mathlib4#5413 3e068ece210655b7b9a9477c3aff38a492400aa1

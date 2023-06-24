@@ -3031,8 +3031,6 @@ algebraic_geometry.elliptic_curve.weierstrass:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean
   mathlib4_pr: 5294
   ported: false
@@ -12987,12 +12985,9 @@ geometry.manifold.algebra.lie_group:
     commit: f9ec187127cc5b381dfcf5f4a22dacca4c20b63d
     repo: leanprover-community/mathlib
 geometry.manifold.algebra.monoid:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   mathlib4_file: Mathlib/Geometry/Manifold/Algebra/Monoid.lean
-  mathlib4_pr: 5453
-  ported: false
+  mathlib4_pr: 5438
+  ported: true
   source:
     commit: e354e865255654389cc46e6032160238df2e0f40
     repo: leanprover-community/mathlib
@@ -13106,8 +13101,8 @@ geometry.manifold.smooth_manifold_with_corners:
     repo: leanprover-community/mathlib
 geometry.manifold.vector_bundle.basic:
   mathlib4_file: Mathlib/Geometry/Manifold/VectorBundle/Basic.lean
-  mathlib4_pr: 5454
-  ported: false
+  mathlib4_pr: 5444
+  ported: true
   source:
     commit: f9ec187127cc5b381dfcf5f4a22dacca4c20b63d
     repo: leanprover-community/mathlib
@@ -13121,9 +13116,6 @@ geometry.manifold.vector_bundle.fiberwise_linear:
 geometry.manifold.vector_bundle.hom:
   ported: false
 geometry.manifold.vector_bundle.pullback:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   mathlib4_file: Mathlib/Geometry/Manifold/VectorBundle/Pullback.lean
   mathlib4_pr: 5451
   ported: false
@@ -16387,14 +16379,9 @@ number_theory.class_number.admissible_card_pow_degree:
     commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
     repo: leanprover-community/mathlib
 number_theory.class_number.finite:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/ClassNumber/Finite.lean
   mathlib4_pr: 5337
-  ported: false
+  ported: true
   source:
     commit: ea0bcd84221246c801a6f8fbe8a4372f6d04b176
     repo: leanprover-community/mathlib
