@@ -12991,9 +12991,6 @@ geometry.manifold.algebra.monoid:
 geometry.manifold.algebra.smooth_functions:
   ported: false
 geometry.manifold.algebra.structures:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   mathlib4_file: Mathlib/Geometry/Manifold/Algebra/Structures.lean
   mathlib4_pr: 5453
   ported: false
@@ -18095,8 +18092,6 @@ representation_theory.group_cohomology.resolution:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/RepresentationTheory/GroupCohomology/Resolution.lean
   mathlib4_pr: 5391
   ported: false
