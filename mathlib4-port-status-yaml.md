@@ -16396,8 +16396,6 @@ number_theory.cyclotomic.primitive_roots:
     repo: leanprover-community/mathlib
 number_theory.cyclotomic.rat:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
