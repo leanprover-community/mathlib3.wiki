@@ -2420,7 +2420,7 @@ number_theory.class_number.finite: Yes mathlib4#5337 ea0bcd84221246c801a6f8fbe8a
 number_theory.class_number.function_field: Yes mathlib4#5455 d0259b01c82eed3f50390a60404c63faf9e60b1f
 number_theory.cyclotomic.basic: Yes mathlib4#5335 4b05d3f4f0601dca8abf99c4ec99187682ed0bba
 number_theory.cyclotomic.discriminant: Yes mathlib4#5413 3e068ece210655b7b9a9477c3aff38a492400aa1
-number_theory.cyclotomic.gal: 'No'
+number_theory.cyclotomic.gal: Yes mathlib4#5447 e3f4be1fcb5376c4948d7f095bec45350bfb9d1a
 number_theory.cyclotomic.primitive_roots: Yes mathlib4#5384 5bfbcca0a7ffdd21cf1682e59106d6c942434a32
 number_theory.cyclotomic.rat: Yes mathlib4#5417 b353176c24d96c23f0ce1cc63efc3f55019702d9
 number_theory.dioph: Yes mathlib4#4914 a66d07e27d5b5b8ac1147cacfe353478e5c14002

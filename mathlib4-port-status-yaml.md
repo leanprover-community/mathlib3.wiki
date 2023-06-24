@@ -16411,7 +16411,12 @@ number_theory.cyclotomic.discriminant:
     commit: 3e068ece210655b7b9a9477c3aff38a492400aa1
     repo: leanprover-community/mathlib
 number_theory.cyclotomic.gal:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/Cyclotomic/Gal.lean
+  mathlib4_pr: 5447
+  ported: true
+  source:
+    commit: e3f4be1fcb5376c4948d7f095bec45350bfb9d1a
+    repo: leanprover-community/mathlib
 number_theory.cyclotomic.primitive_roots:
   mathlib4_file: Mathlib/NumberTheory/Cyclotomic/PrimitiveRoots.lean
   mathlib4_pr: 5384
