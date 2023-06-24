@@ -12975,14 +12975,9 @@ geometry.euclidean.triangle:
 geometry.manifold.algebra.left_invariant_derivation:
   ported: false
 geometry.manifold.algebra.lie_group:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Geometry/Manifold/Algebra/LieGroup.lean
-  mathlib4_pr: 5453
-  ported: false
+  mathlib4_pr: 5439
+  ported: true
   source:
     commit: f9ec187127cc5b381dfcf5f4a22dacca4c20b63d
     repo: leanprover-community/mathlib
@@ -12999,8 +12994,6 @@ geometry.manifold.algebra.structures:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Geometry/Manifold/Algebra/Structures.lean
   mathlib4_pr: 5453
   ported: false
@@ -13086,6 +13079,8 @@ geometry.manifold.mfderiv:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Geometry/Manifold/MFDeriv.lean
   mathlib4_pr: 5454
   ported: false
@@ -13139,6 +13134,8 @@ geometry.manifold.vector_bundle.tangent:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Geometry/Manifold/VectorBundle/Tangent.lean
   mathlib4_pr: 5454
   ported: false
