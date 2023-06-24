@@ -12977,6 +12977,8 @@ geometry.manifold.algebra.lie_group:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Geometry/Manifold/Algebra/LieGroup.lean
   mathlib4_pr: 5439
   ported: false
@@ -12989,6 +12991,8 @@ geometry.manifold.algebra.monoid:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Geometry/Manifold/Algebra/Monoid.lean
   mathlib4_pr: 5439
   ported: false
@@ -13035,6 +13039,8 @@ geometry.manifold.cont_mdiff_map:
     name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Geometry/Manifold/ContMDiffMap.lean
   mathlib4_pr: 5439
   ported: false
