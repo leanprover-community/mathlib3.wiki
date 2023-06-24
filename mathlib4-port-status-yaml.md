@@ -12998,6 +12998,11 @@ geometry.manifold.algebra.smooth_functions:
 geometry.manifold.algebra.structures:
   ported: false
 geometry.manifold.bump_function:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Geometry/Manifold/BumpFunction.lean
   mathlib4_pr: 5437
   ported: false
