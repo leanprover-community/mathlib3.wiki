@@ -13034,16 +13034,9 @@ geometry.manifold.cont_mdiff:
     commit: e5ab837fc252451f3eb9124ae6e7b6f57455e7b9
     repo: leanprover-community/mathlib
 geometry.manifold.cont_mdiff_map:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Geometry/Manifold/ContMDiffMap.lean
-  mathlib4_pr: 5439
-  ported: false
+  mathlib4_pr: 5436
+  ported: true
   source:
     commit: 86c29aefdba50b3f33e86e52e3b2f51a0d8f0282
     repo: leanprover-community/mathlib
