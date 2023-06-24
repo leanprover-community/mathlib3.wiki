@@ -12608,14 +12608,9 @@ examples.prop_encodable:
     commit: 328375597f2c0dd00522d9c2e5a33b6a6128feeb
     repo: leanprover-community/mathlib
 field_theory.abel_ruffini:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/FieldTheory/AbelRuffini.lean
   mathlib4_pr: 5424
-  ported: false
+  ported: true
   source:
     commit: e3f4be1fcb5376c4948d7f095bec45350bfb9d1a
     repo: leanprover-community/mathlib
@@ -12985,10 +12980,8 @@ geometry.manifold.algebra.lie_group:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Geometry/Manifold/Algebra/LieGroup.lean
-  mathlib4_pr: 5439
+  mathlib4_pr: 5453
   ported: false
   source:
     commit: f9ec187127cc5b381dfcf5f4a22dacca4c20b63d
@@ -12997,10 +12990,8 @@ geometry.manifold.algebra.monoid:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Geometry/Manifold/Algebra/Monoid.lean
-  mathlib4_pr: 5439
+  mathlib4_pr: 5453
   ported: false
   source:
     commit: e354e865255654389cc46e6032160238df2e0f40
@@ -13008,7 +12999,15 @@ geometry.manifold.algebra.monoid:
 geometry.manifold.algebra.smooth_functions:
   ported: false
 geometry.manifold.algebra.structures:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  mathlib4_file: Mathlib/Geometry/Manifold/Algebra/Structures.lean
+  mathlib4_pr: 5453
   ported: false
+  source:
+    commit: d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
+    repo: leanprover-community/mathlib
 geometry.manifold.bump_function:
   mathlib4_file: Mathlib/Geometry/Manifold/BumpFunction.lean
   mathlib4_pr: 5437
@@ -13083,7 +13082,12 @@ geometry.manifold.metrizable:
     commit: d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
     repo: leanprover-community/mathlib
 geometry.manifold.mfderiv:
+  mathlib4_file: Mathlib/Geometry/Manifold/Mfderiv.lean
+  mathlib4_pr: 5454
   ported: false
+  source:
+    commit: e354e865255654389cc46e6032160238df2e0f40
+    repo: leanprover-community/mathlib
 geometry.manifold.partition_of_unity:
   ported: false
 geometry.manifold.sheaf.basic:
@@ -13102,7 +13106,7 @@ geometry.manifold.smooth_manifold_with_corners:
     repo: leanprover-community/mathlib
 geometry.manifold.vector_bundle.basic:
   mathlib4_file: Mathlib/Geometry/Manifold/VectorBundle/Basic.lean
-  mathlib4_pr: 5451
+  mathlib4_pr: 5454
   ported: false
   source:
     commit: f9ec187127cc5b381dfcf5f4a22dacca4c20b63d
@@ -13117,6 +13121,9 @@ geometry.manifold.vector_bundle.fiberwise_linear:
 geometry.manifold.vector_bundle.hom:
   ported: false
 geometry.manifold.vector_bundle.pullback:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   mathlib4_file: Mathlib/Geometry/Manifold/VectorBundle/Pullback.lean
   mathlib4_pr: 5451
   ported: false
@@ -13126,13 +13133,8 @@ geometry.manifold.vector_bundle.pullback:
 geometry.manifold.vector_bundle.smooth_section:
   ported: false
 geometry.manifold.vector_bundle.tangent:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Geometry/Manifold/VectorBundle/Tangent.lean
-  mathlib4_pr: 5448
+  mathlib4_pr: 5454
   ported: false
   source:
     commit: e354e865255654389cc46e6032160238df2e0f40

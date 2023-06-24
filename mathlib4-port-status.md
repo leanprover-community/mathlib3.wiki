@@ -1864,7 +1864,7 @@ dynamics.omega_limit: Yes mathlib4#2490 f2ce6086713c78a7f880485f7917ea547a215982
 dynamics.periodic_pts: Yes mathlib4#1887 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 examples.mersenne_primes: 'No'
 examples.prop_encodable: Yes mathlib4#5098 328375597f2c0dd00522d9c2e5a33b6a6128feeb
-field_theory.abel_ruffini: No mathlib4#5424 e3f4be1fcb5376c4948d7f095bec45350bfb9d1a
+field_theory.abel_ruffini: Yes mathlib4#5424 e3f4be1fcb5376c4948d7f095bec45350bfb9d1a
 field_theory.adjoin: Yes mathlib4#4723 df76f43357840485b9d04ed5dee5ab115d420e87
 field_theory.ax_grothendieck: Yes mathlib4#4237 4e529b03dd62b7b7d13806c3fb974d9d4848910e
 field_theory.cardinality: Yes mathlib4#5345 0723536a0522d24fc2f159a096fb3304bef77472
@@ -1917,10 +1917,10 @@ geometry.euclidean.sphere.ptolemy: Yes mathlib4#5037 46b633fd842bef9469441c02099
 geometry.euclidean.sphere.second_inter: Yes mathlib4#4419 46b633fd842bef9469441c0209906f6dddd2b4f5
 geometry.euclidean.triangle: Yes mathlib4#5036 46b633fd842bef9469441c0209906f6dddd2b4f5
 geometry.manifold.algebra.left_invariant_derivation: 'No'
-geometry.manifold.algebra.lie_group: No mathlib4#5439 f9ec187127cc5b381dfcf5f4a22dacca4c20b63d
-geometry.manifold.algebra.monoid: No mathlib4#5439 e354e865255654389cc46e6032160238df2e0f40
+geometry.manifold.algebra.lie_group: No mathlib4#5453 f9ec187127cc5b381dfcf5f4a22dacca4c20b63d
+geometry.manifold.algebra.monoid: No mathlib4#5453 e354e865255654389cc46e6032160238df2e0f40
 geometry.manifold.algebra.smooth_functions: 'No'
-geometry.manifold.algebra.structures: 'No'
+geometry.manifold.algebra.structures: No mathlib4#5453 d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
 geometry.manifold.bump_function: Yes mathlib4#5437 b018406ad2f2a73223a3a9e198ccae61e6f05318
 geometry.manifold.charted_space: Yes mathlib4#2365 431589bce478b2229eba14b14a283250428217db
 geometry.manifold.complex: 'No'
@@ -1935,16 +1935,16 @@ geometry.manifold.instances.sphere: 'No'
 geometry.manifold.instances.units_of_normed_algebra: Yes mathlib4#4681 ef901ea68d3bb1dd08f8bc3034ab6b32b2e6ecdf
 geometry.manifold.local_invariant_properties: Yes mathlib4#3401 431589bce478b2229eba14b14a283250428217db
 geometry.manifold.metrizable: Yes mathlib4#4679 d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
-geometry.manifold.mfderiv: 'No'
+geometry.manifold.mfderiv: No mathlib4#5454 e354e865255654389cc46e6032160238df2e0f40
 geometry.manifold.partition_of_unity: 'No'
 geometry.manifold.sheaf.basic: Yes mathlib4#5373 431589bce478b2229eba14b14a283250428217db
 geometry.manifold.smooth_manifold_with_corners: Yes mathlib4#4636 ddec54a71a0dd025c05445d467f1a2b7d586a3ba
-geometry.manifold.vector_bundle.basic: No mathlib4#5451 f9ec187127cc5b381dfcf5f4a22dacca4c20b63d
+geometry.manifold.vector_bundle.basic: No mathlib4#5454 f9ec187127cc5b381dfcf5f4a22dacca4c20b63d
 geometry.manifold.vector_bundle.fiberwise_linear: Yes mathlib4#5440 be2c24f56783935652cefffb4bfca7e4b25d167e
 geometry.manifold.vector_bundle.hom: 'No'
 geometry.manifold.vector_bundle.pullback: No mathlib4#5451 be2c24f56783935652cefffb4bfca7e4b25d167e
 geometry.manifold.vector_bundle.smooth_section: 'No'
-geometry.manifold.vector_bundle.tangent: No mathlib4#5448 e354e865255654389cc46e6032160238df2e0f40
+geometry.manifold.vector_bundle.tangent: No mathlib4#5454 e354e865255654389cc46e6032160238df2e0f40
 geometry.manifold.whitney_embedding: 'No'
 girard: Yes mathlib4#5099 328375597f2c0dd00522d9c2e5a33b6a6128feeb
 group_theory.abelianization: Yes mathlib4#2215 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
