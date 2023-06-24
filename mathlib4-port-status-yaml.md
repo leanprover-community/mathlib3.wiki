@@ -16402,10 +16402,10 @@ number_theory.class_number.finite:
     repo: leanprover-community/mathlib
 number_theory.class_number.function_field:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/ClassNumber/FunctionField.lean
   mathlib4_pr: 5455
   ported: false
@@ -16663,10 +16663,10 @@ number_theory.number_field.canonical_embedding:
     repo: leanprover-community/mathlib
 number_theory.number_field.class_number:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/NumberField/ClassNumber.lean
   mathlib4_pr: 5456
   ported: false
@@ -21507,10 +21507,10 @@ topology.vector_bundle.hom:
     repo: leanprover-community/mathlib
 wiedijk_100_theorems.abel_ruffini:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Archive/Wiedijk100Theorems/AbelRuffini.lean
   mathlib4_pr: 5457
   ported: false
