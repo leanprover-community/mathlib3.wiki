@@ -12992,6 +12992,8 @@ geometry.manifold.algebra.smooth_functions:
   ported: false
 geometry.manifold.algebra.structures:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Geometry/Manifold/Algebra/Structures.lean
