@@ -19334,8 +19334,12 @@ seminorm_lattice_not_distrib:
     repo: leanprover-community/mathlib
 sensitivity:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Archive/Sensitivity.lean
   mathlib4_pr: 5322
   ported: false
