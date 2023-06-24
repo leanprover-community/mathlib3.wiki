@@ -2107,7 +2107,7 @@ linear_algebra.clifford_algebra.basic: 'Yes mathlib4#4802 d46774d43797f5d1f507a6
   '
 linear_algebra.clifford_algebra.conjugation: Yes mathlib4#5404 34020e531ebc4e8aac6d449d9eecbcd1508ea8d0
 linear_algebra.clifford_algebra.contraction: 'No'
-linear_algebra.clifford_algebra.equivs: No mathlib4#5443 cf7a7252c1989efe5800e0b3cdfeb4228ac6b40e
+linear_algebra.clifford_algebra.equivs: Yes mathlib4#5443 cf7a7252c1989efe5800e0b3cdfeb4228ac6b40e
 linear_algebra.clifford_algebra.even: No mathlib4#5408 9264b15ee696b7ca83f13c8ad67c83d6eb70b730
 linear_algebra.clifford_algebra.even_equiv: 'No'
 linear_algebra.clifford_algebra.fold: No mathlib4#5408 446eb51ce0a90f8385f260d2b52e760e2004246b
