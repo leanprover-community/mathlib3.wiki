@@ -16395,7 +16395,19 @@ number_theory.class_number.finite:
     commit: ea0bcd84221246c801a6f8fbe8a4372f6d04b176
     repo: leanprover-community/mathlib
 number_theory.class_number.function_field:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/NumberTheory/ClassNumber/FunctionField.lean
+  mathlib4_pr: 5455
   ported: false
+  source:
+    commit: d0259b01c82eed3f50390a60404c63faf9e60b1f
+    repo: leanprover-community/mathlib
 number_theory.cyclotomic.basic:
   mathlib4_file: Mathlib/NumberTheory/Cyclotomic/Basic.lean
   mathlib4_pr: 5335
@@ -16646,7 +16658,19 @@ number_theory.number_field.canonical_embedding:
     commit: 60da01b41bbe4206f05d34fd70c8dd7498717a30
     repo: leanprover-community/mathlib
 number_theory.number_field.class_number:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/NumberTheory/NumberField/ClassNumber.lean
+  mathlib4_pr: 5456
   ported: false
+  source:
+    commit: d0259b01c82eed3f50390a60404c63faf9e60b1f
+    repo: leanprover-community/mathlib
 number_theory.number_field.embeddings:
   mathlib4_file: Mathlib/NumberTheory/NumberField/Embeddings.lean
   mathlib4_pr: 5367

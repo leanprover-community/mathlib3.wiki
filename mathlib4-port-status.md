@@ -2417,7 +2417,7 @@ number_theory.class_number.admissible_abs: Yes mathlib4#2372 e97cf15cd1aec9bd5c1
 number_theory.class_number.admissible_absolute_value: Yes mathlib4#1941 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 number_theory.class_number.admissible_card_pow_degree: Yes mathlib4#4158 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 number_theory.class_number.finite: Yes mathlib4#5337 ea0bcd84221246c801a6f8fbe8a4372f6d04b176
-number_theory.class_number.function_field: 'No'
+number_theory.class_number.function_field: No mathlib4#5455 d0259b01c82eed3f50390a60404c63faf9e60b1f
 number_theory.cyclotomic.basic: Yes mathlib4#5335 4b05d3f4f0601dca8abf99c4ec99187682ed0bba
 number_theory.cyclotomic.discriminant: Yes mathlib4#5413 3e068ece210655b7b9a9477c3aff38a492400aa1
 number_theory.cyclotomic.gal: No mathlib4#5447 e3f4be1fcb5376c4948d7f095bec45350bfb9d1a
@@ -2460,7 +2460,7 @@ number_theory.modular_forms.slash_invariant_forms: 'No'
 number_theory.multiplicity: Yes mathlib4#4044 e8638a0fcaf73e4500469f368ef9494e495099b3
 number_theory.number_field.basic: Yes mathlib4#5309 f0c8bf9245297a541f468be517f1bde6195105e9
 number_theory.number_field.canonical_embedding: Yes mathlib4#5414 60da01b41bbe4206f05d34fd70c8dd7498717a30
-number_theory.number_field.class_number: 'No'
+number_theory.number_field.class_number: No mathlib4#5456 d0259b01c82eed3f50390a60404c63faf9e60b1f
 number_theory.number_field.embeddings: Yes mathlib4#5367 caa58cbf5bfb7f81ccbaca4e8b8ac4bc2b39cc1c
 number_theory.number_field.norm: Yes mathlib4#5353 00f91228655eecdcd3ac97a7fd8dbcb139fe990a
 number_theory.number_field.units: Yes mathlib4#5359 00f91228655eecdcd3ac97a7fd8dbcb139fe990a
