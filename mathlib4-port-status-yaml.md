@@ -21511,8 +21511,6 @@ wiedijk_100_theorems.abel_ruffini:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Archive/Wiedijk100Theorems/AbelRuffini.lean
   mathlib4_pr: 5457
   ported: false
