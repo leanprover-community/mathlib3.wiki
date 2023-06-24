@@ -12975,6 +12975,8 @@ geometry.manifold.algebra.lie_group:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Geometry/Manifold/Algebra/LieGroup.lean
   mathlib4_pr: 5439
   ported: false
@@ -12985,6 +12987,8 @@ geometry.manifold.algebra.monoid:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Geometry/Manifold/Algebra/Monoid.lean
   mathlib4_pr: 5439
   ported: false
@@ -12997,10 +13001,10 @@ geometry.manifold.algebra.structures:
   ported: false
 geometry.manifold.bump_function:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Geometry/Manifold/BumpFunction.lean
   mathlib4_pr: 5437
   ported: false
@@ -13034,6 +13038,8 @@ geometry.manifold.cont_mdiff_map:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Geometry/Manifold/ContMDiffMap.lean
   mathlib4_pr: 5439
   ported: false
@@ -13098,10 +13104,10 @@ geometry.manifold.vector_bundle.basic:
   ported: false
 geometry.manifold.vector_bundle.fiberwise_linear:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Geometry/Manifold/VectorBundle/FiberwiseLinear.lean
   mathlib4_pr: 5440
   ported: false
