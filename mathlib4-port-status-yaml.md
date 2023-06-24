@@ -16386,10 +16386,10 @@ number_theory.class_number.admissible_card_pow_degree:
     repo: leanprover-community/mathlib
 number_theory.class_number.finite:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/ClassNumber/Finite.lean
   mathlib4_pr: 5337
   ported: false
@@ -16414,8 +16414,8 @@ number_theory.cyclotomic.discriminant:
     repo: leanprover-community/mathlib
 number_theory.cyclotomic.gal:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/NumberTheory/Cyclotomic/Gal.lean
