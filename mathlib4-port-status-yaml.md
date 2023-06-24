@@ -13124,10 +13124,10 @@ geometry.manifold.vector_bundle.hom:
   ported: false
 geometry.manifold.vector_bundle.pullback:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Geometry/Manifold/VectorBundle/Pullback.lean
   mathlib4_pr: 5451
   ported: false
@@ -16428,10 +16428,10 @@ number_theory.cyclotomic.discriminant:
     repo: leanprover-community/mathlib
 number_theory.cyclotomic.gal:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/Cyclotomic/Gal.lean
   mathlib4_pr: 5447
   ported: false
@@ -18105,8 +18105,8 @@ representation_theory.group_cohomology.basic:
   ported: false
 representation_theory.group_cohomology.resolution:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RepresentationTheory/GroupCohomology/Resolution.lean
