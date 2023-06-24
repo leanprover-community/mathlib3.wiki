@@ -13095,7 +13095,17 @@ geometry.manifold.smooth_manifold_with_corners:
     commit: ddec54a71a0dd025c05445d467f1a2b7d586a3ba
     repo: leanprover-community/mathlib
 geometry.manifold.vector_bundle.basic:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Geometry/Manifold/VectorBundle/Basic.lean
+  mathlib4_pr: 5444
   ported: false
+  source:
+    commit: f9ec187127cc5b381dfcf5f4a22dacca4c20b63d
+    repo: leanprover-community/mathlib
 geometry.manifold.vector_bundle.fiberwise_linear:
   mathlib4_file: Mathlib/Geometry/Manifold/VectorBundle/FiberwiseLinear.lean
   mathlib4_pr: 5440
@@ -19338,8 +19348,6 @@ sensitivity:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Archive/Sensitivity.lean
   mathlib4_pr: 5322
   ported: false
