@@ -18105,8 +18105,8 @@ representation_theory.group_cohomology.basic:
   ported: false
 representation_theory.group_cohomology.resolution:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RepresentationTheory/GroupCohomology/Resolution.lean
