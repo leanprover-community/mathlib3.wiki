@@ -12989,15 +12989,15 @@ geometry.manifold.algebra.monoid:
     commit: e354e865255654389cc46e6032160238df2e0f40
     repo: leanprover-community/mathlib
 geometry.manifold.algebra.smooth_functions:
+  mathlib4_file: Mathlib/Geometry/Manifold/Algebra/SmoothFunctions.lean
+  mathlib4_pr: 5461
   ported: false
+  source:
+    commit: e5ab837fc252451f3eb9124ae6e7b6f57455e7b9
+    repo: leanprover-community/mathlib
 geometry.manifold.algebra.structures:
-  labels:
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Geometry/Manifold/Algebra/Structures.lean
-  mathlib4_pr: 5453
+  mathlib4_pr: 5461
   ported: false
   source:
     commit: d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
@@ -13086,7 +13086,12 @@ geometry.manifold.mfderiv:
     commit: e354e865255654389cc46e6032160238df2e0f40
     repo: leanprover-community/mathlib
 geometry.manifold.partition_of_unity:
+  mathlib4_file: Mathlib/Geometry/Manifold/PartitionOfUnity.lean
+  mathlib4_pr: 5460
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 geometry.manifold.sheaf.basic:
   mathlib4_file: Mathlib/Geometry/Manifold/Sheaf/Basic.lean
   mathlib4_pr: 5373
