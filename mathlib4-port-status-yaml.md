@@ -13000,14 +13000,9 @@ geometry.manifold.algebra.smooth_functions:
 geometry.manifold.algebra.structures:
   ported: false
 geometry.manifold.bump_function:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Geometry/Manifold/BumpFunction.lean
   mathlib4_pr: 5437
-  ported: false
+  ported: true
   source:
     commit: b018406ad2f2a73223a3a9e198ccae61e6f05318
     repo: leanprover-community/mathlib

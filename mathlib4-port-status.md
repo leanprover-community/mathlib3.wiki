@@ -1921,7 +1921,7 @@ geometry.manifold.algebra.lie_group: No mathlib4#5439 f9ec187127cc5b381dfcf5f4a2
 geometry.manifold.algebra.monoid: No mathlib4#5439 e354e865255654389cc46e6032160238df2e0f40
 geometry.manifold.algebra.smooth_functions: 'No'
 geometry.manifold.algebra.structures: 'No'
-geometry.manifold.bump_function: No mathlib4#5437 b018406ad2f2a73223a3a9e198ccae61e6f05318
+geometry.manifold.bump_function: Yes mathlib4#5437 b018406ad2f2a73223a3a9e198ccae61e6f05318
 geometry.manifold.charted_space: Yes mathlib4#2365 431589bce478b2229eba14b14a283250428217db
 geometry.manifold.complex: 'No'
 geometry.manifold.conformal_groupoid: Yes mathlib4#4372 d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
