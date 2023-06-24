@@ -14201,10 +14201,12 @@ linear_algebra.clifford_algebra.contraction:
   ported: false
 linear_algebra.clifford_algebra.equivs:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/LinearAlgebra/CliffordAlgebra/Equivs.lean
   mathlib4_pr: 5443
   ported: false
