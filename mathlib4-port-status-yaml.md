@@ -13098,14 +13098,9 @@ geometry.manifold.smooth_manifold_with_corners:
 geometry.manifold.vector_bundle.basic:
   ported: false
 geometry.manifold.vector_bundle.fiberwise_linear:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Geometry/Manifold/VectorBundle/FiberwiseLinear.lean
   mathlib4_pr: 5440
-  ported: false
+  ported: true
   source:
     commit: be2c24f56783935652cefffb4bfca7e4b25d167e
     repo: leanprover-community/mathlib
