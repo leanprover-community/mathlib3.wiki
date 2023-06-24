@@ -13081,6 +13081,9 @@ geometry.manifold.metrizable:
     commit: d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
     repo: leanprover-community/mathlib
 geometry.manifold.mfderiv:
+  labels:
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Geometry/Manifold/MFDeriv.lean
   mathlib4_pr: 5454
   ported: false
@@ -13134,6 +13137,9 @@ geometry.manifold.vector_bundle.pullback:
 geometry.manifold.vector_bundle.smooth_section:
   ported: false
 geometry.manifold.vector_bundle.tangent:
+  labels:
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Geometry/Manifold/VectorBundle/Tangent.lean
   mathlib4_pr: 5454
   ported: false
@@ -16400,8 +16406,6 @@ number_theory.class_number.function_field:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/NumberTheory/ClassNumber/FunctionField.lean
   mathlib4_pr: 5455
   ported: false
@@ -16663,8 +16667,6 @@ number_theory.number_field.class_number:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/NumberTheory/NumberField/ClassNumber.lean
   mathlib4_pr: 5456
   ported: false
