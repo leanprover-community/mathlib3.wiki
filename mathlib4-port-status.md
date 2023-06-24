@@ -3066,7 +3066,7 @@ topology.metric_space.cau_seq_filter: Yes mathlib4#2852 f2ce6086713c78a7f880485f
 topology.metric_space.closeds: Yes mathlib4#3338 f2ce6086713c78a7f880485f7917ea547a215982
 topology.metric_space.completion: Yes mathlib4#2756 f2ce6086713c78a7f880485f7917ea547a215982
 topology.metric_space.contracting: Yes mathlib4#3323 f2ce6086713c78a7f880485f7917ea547a215982
-topology.metric_space.dilation: 'No'
+topology.metric_space.dilation: No mathlib4#5442 93f880918cb51905fd51b76add8273cbc27718ab
 topology.metric_space.emetric_paracompact: Yes mathlib4#2599 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
 topology.metric_space.emetric_space: Yes mathlib4#2407 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
 topology.metric_space.equicontinuity: Yes mathlib4#2638 f2ce6086713c78a7f880485f7917ea547a215982
