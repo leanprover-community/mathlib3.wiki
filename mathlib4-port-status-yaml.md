@@ -14200,7 +14200,17 @@ linear_algebra.clifford_algebra.conjugation:
 linear_algebra.clifford_algebra.contraction:
   ported: false
 linear_algebra.clifford_algebra.equivs:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/CliffordAlgebra/Equivs.lean
+  mathlib4_pr: 5443
   ported: false
+  source:
+    commit: cf7a7252c1989efe5800e0b3cdfeb4228ac6b40e
+    repo: leanprover-community/mathlib
 linear_algebra.clifford_algebra.even:
   labels:
   - color: 1d76db
@@ -20742,10 +20752,10 @@ topology.metric_space.contracting:
     repo: leanprover-community/mathlib
 topology.metric_space.dilation:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/MetricSpace/Dilation.lean
   mathlib4_pr: 5442
   ported: false
