@@ -1939,12 +1939,12 @@ geometry.manifold.mfderiv: 'No'
 geometry.manifold.partition_of_unity: 'No'
 geometry.manifold.sheaf.basic: Yes mathlib4#5373 431589bce478b2229eba14b14a283250428217db
 geometry.manifold.smooth_manifold_with_corners: Yes mathlib4#4636 ddec54a71a0dd025c05445d467f1a2b7d586a3ba
-geometry.manifold.vector_bundle.basic: No mathlib4#5444 f9ec187127cc5b381dfcf5f4a22dacca4c20b63d
+geometry.manifold.vector_bundle.basic: No mathlib4#5448 f9ec187127cc5b381dfcf5f4a22dacca4c20b63d
 geometry.manifold.vector_bundle.fiberwise_linear: Yes mathlib4#5440 be2c24f56783935652cefffb4bfca7e4b25d167e
 geometry.manifold.vector_bundle.hom: 'No'
 geometry.manifold.vector_bundle.pullback: 'No'
 geometry.manifold.vector_bundle.smooth_section: 'No'
-geometry.manifold.vector_bundle.tangent: 'No'
+geometry.manifold.vector_bundle.tangent: No mathlib4#5448 e354e865255654389cc46e6032160238df2e0f40
 geometry.manifold.whitney_embedding: 'No'
 girard: Yes mathlib4#5099 328375597f2c0dd00522d9c2e5a33b6a6128feeb
 group_theory.abelianization: Yes mathlib4#2215 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
