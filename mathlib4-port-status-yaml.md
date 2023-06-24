@@ -19343,14 +19343,9 @@ seminorm_lattice_not_distrib:
     commit: 328375597f2c0dd00522d9c2e5a33b6a6128feeb
     repo: leanprover-community/mathlib
 sensitivity:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Archive/Sensitivity.lean
   mathlib4_pr: 5322
-  ported: false
+  ported: true
   source:
     commit: 328375597f2c0dd00522d9c2e5a33b6a6128feeb
     repo: leanprover-community/mathlib

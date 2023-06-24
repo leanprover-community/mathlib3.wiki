@@ -2860,7 +2860,7 @@ ring_theory.witt_vector.verschiebung: No mathlib4#4897 32b08ef840dd25ca2e47e035c
 ring_theory.witt_vector.witt_polynomial: Yes mathlib4#3355 c3019c79074b0619edb4b27553a91b2e82242395
 ring_theory.zmod: Yes mathlib4#3257 00d163e35035c3577c1c79fa53b68de17781ffc1
 seminorm_lattice_not_distrib: Yes mathlib4#5122 328375597f2c0dd00522d9c2e5a33b6a6128feeb
-sensitivity: No mathlib4#5322 328375597f2c0dd00522d9c2e5a33b6a6128feeb
+sensitivity: Yes mathlib4#5322 328375597f2c0dd00522d9c2e5a33b6a6128feeb
 set_theory.cardinal.basic: Yes mathlib4#2084 9bb28972724354ac0574e2b318be896ec252025f
 set_theory.cardinal.cofinality: Yes mathlib4#2479 7c2ce0c2da15516b4e65d0c9e254bb6dc93abd1f
 set_theory.cardinal.continuum: Yes mathlib4#2474 e08a42b2dd544cf11eba72e5fc7bf199d4349925
