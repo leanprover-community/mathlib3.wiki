@@ -14220,10 +14220,10 @@ linear_algebra.clifford_algebra.even:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/LinearAlgebra/CliffordAlgebra/Even.lean
   mathlib4_pr: 5408
   ported: false
@@ -14236,10 +14236,10 @@ linear_algebra.clifford_algebra.fold:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/LinearAlgebra/CliffordAlgebra/Fold.lean
   mathlib4_pr: 5408
   ported: false
