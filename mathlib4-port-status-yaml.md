@@ -13077,12 +13077,8 @@ geometry.manifold.metrizable:
     repo: leanprover-community/mathlib
 geometry.manifold.mfderiv:
   labels:
-  - color: cc317c
-    name: help-wanted
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Geometry/Manifold/MFDeriv.lean
   mathlib4_pr: 5454
   ported: false
@@ -14361,7 +14357,12 @@ linear_algebra.exterior_algebra.basic:
     commit: b8d2eaa69d69ce8f03179a5cda774fc0cde984e4
     repo: leanprover-community/mathlib
 linear_algebra.exterior_algebra.grading:
+  mathlib4_file: Mathlib/LinearAlgebra/ExteriorAlgebra/Grading.lean
+  mathlib4_pr: 5459
   ported: false
+  source:
+    commit: 34020e531ebc4e8aac6d449d9eecbcd1508ea8d0
+    repo: leanprover-community/mathlib
 linear_algebra.exterior_algebra.of_alternating:
   ported: false
 linear_algebra.finite_dimensional:
@@ -18081,8 +18082,8 @@ representation_theory.group_cohomology.basic:
   ported: false
 representation_theory.group_cohomology.resolution:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RepresentationTheory/GroupCohomology/Resolution.lean
