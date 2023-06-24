@@ -16378,10 +16378,8 @@ number_theory.class_number.admissible_card_pow_degree:
     repo: leanprover-community/mathlib
 number_theory.class_number.finite:
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/NumberTheory/ClassNumber/Finite.lean
