@@ -13125,14 +13125,9 @@ geometry.manifold.vector_bundle.fiberwise_linear:
 geometry.manifold.vector_bundle.hom:
   ported: false
 geometry.manifold.vector_bundle.pullback:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Geometry/Manifold/VectorBundle/Pullback.lean
-  mathlib4_pr: 5448
-  ported: false
+  mathlib4_pr: 5451
+  ported: true
   source:
     commit: be2c24f56783935652cefffb4bfca7e4b25d167e
     repo: leanprover-community/mathlib
@@ -18099,10 +18094,12 @@ representation_theory.group_cohomology.basic:
   ported: false
 representation_theory.group_cohomology.resolution:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/RepresentationTheory/GroupCohomology/Resolution.lean
   mathlib4_pr: 5391
   ported: false
@@ -21500,14 +21497,9 @@ topology.vector_bundle.hom:
     commit: f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
     repo: leanprover-community/mathlib
 wiedijk_100_theorems.abel_ruffini:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Archive/Wiedijk100Theorems/AbelRuffini.lean
-  mathlib4_pr: 5448
-  ported: false
+  mathlib4_pr: 5457
+  ported: true
   source:
     commit: 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
     repo: leanprover-community/mathlib
