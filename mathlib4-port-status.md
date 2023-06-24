@@ -1944,7 +1944,7 @@ geometry.manifold.vector_bundle.fiberwise_linear: Yes mathlib4#5440 be2c24f56783
 geometry.manifold.vector_bundle.hom: 'No'
 geometry.manifold.vector_bundle.pullback: Yes mathlib4#5451 be2c24f56783935652cefffb4bfca7e4b25d167e
 geometry.manifold.vector_bundle.smooth_section: 'No'
-geometry.manifold.vector_bundle.tangent: No mathlib4#5454 e354e865255654389cc46e6032160238df2e0f40
+geometry.manifold.vector_bundle.tangent: Yes mathlib4#5448 e354e865255654389cc46e6032160238df2e0f40
 geometry.manifold.whitney_embedding: 'No'
 girard: Yes mathlib4#5099 328375597f2c0dd00522d9c2e5a33b6a6128feeb
 group_theory.abelianization: Yes mathlib4#2215 dc6c365e751e34d100e80fe6e314c3c3e0fd2988

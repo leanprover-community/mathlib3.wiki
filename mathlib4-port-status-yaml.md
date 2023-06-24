@@ -13126,16 +13126,9 @@ geometry.manifold.vector_bundle.pullback:
 geometry.manifold.vector_bundle.smooth_section:
   ported: false
 geometry.manifold.vector_bundle.tangent:
-  labels:
-  - color: cc317c
-    name: help-wanted
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Geometry/Manifold/VectorBundle/Tangent.lean
-  mathlib4_pr: 5454
-  ported: false
+  mathlib4_pr: 5448
+  ported: true
   source:
     commit: e354e865255654389cc46e6032160238df2e0f40
     repo: leanprover-community/mathlib
