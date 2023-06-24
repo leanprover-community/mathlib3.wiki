@@ -13103,6 +13103,9 @@ geometry.manifold.smooth_manifold_with_corners:
     commit: ddec54a71a0dd025c05445d467f1a2b7d586a3ba
     repo: leanprover-community/mathlib
 geometry.manifold.vector_bundle.basic:
+  labels:
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Geometry/Manifold/VectorBundle/Basic.lean
   mathlib4_pr: 5448
   ported: false
@@ -13123,6 +13126,9 @@ geometry.manifold.vector_bundle.pullback:
 geometry.manifold.vector_bundle.smooth_section:
   ported: false
 geometry.manifold.vector_bundle.tangent:
+  labels:
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Geometry/Manifold/VectorBundle/Tangent.lean
   mathlib4_pr: 5448
   ported: false
