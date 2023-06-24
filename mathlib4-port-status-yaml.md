@@ -12978,6 +12978,8 @@ geometry.manifold.algebra.lie_group:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Geometry/Manifold/Algebra/LieGroup.lean
   mathlib4_pr: 5453
   ported: false
@@ -12997,6 +12999,8 @@ geometry.manifold.algebra.structures:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Geometry/Manifold/Algebra/Structures.lean
   mathlib4_pr: 5453
   ported: false
@@ -13077,7 +13081,7 @@ geometry.manifold.metrizable:
     commit: d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
     repo: leanprover-community/mathlib
 geometry.manifold.mfderiv:
-  mathlib4_file: Mathlib/Geometry/Manifold/Mfderiv.lean
+  mathlib4_file: Mathlib/Geometry/Manifold/MFDeriv.lean
   mathlib4_pr: 5454
   ported: false
   source:
@@ -13116,6 +13120,11 @@ geometry.manifold.vector_bundle.fiberwise_linear:
 geometry.manifold.vector_bundle.hom:
   ported: false
 geometry.manifold.vector_bundle.pullback:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Geometry/Manifold/VectorBundle/Pullback.lean
   mathlib4_pr: 5451
   ported: false
