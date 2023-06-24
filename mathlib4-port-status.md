@@ -2385,7 +2385,7 @@ measure_theory.measure.vector_measure: Yes mathlib4#4016 70a4f2197832bceab57d7f4
 measure_theory.measure.with_density_vector_measure: Yes mathlib4#4715 d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
 measure_theory.pi_system: Yes mathlib4#2160 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 measure_theory.tactic: Yes mathlib4#3816 f0c8bf9245297a541f468be517f1bde6195105e9
-miu_language.basic: No mathlib4#5214 7e3fa4c114f6f12380cf3b181fd4bd03a2f05b79
+miu_language.basic: 'No'
 miu_language.decision_nec: 'No'
 miu_language.decision_suf: 'No'
 model_theory.basic: Yes mathlib4#2296 369525b73f229ccd76a6ec0e0e0bf2be57599768
