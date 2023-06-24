@@ -3042,7 +3042,17 @@ algebraic_geometry.elliptic_curve.weierstrass:
 algebraic_geometry.function_field:
   ported: false
 algebraic_geometry.gluing:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/AlgebraicGeometry/Gluing.lean
+  mathlib4_pr: 5446
   ported: false
+  source:
+    commit: 533f62f4dd62a5aad24a04326e6e787c8f7e98b1
+    repo: leanprover-community/mathlib
 algebraic_geometry.limits:
   ported: false
 algebraic_geometry.locally_ringed_space:
