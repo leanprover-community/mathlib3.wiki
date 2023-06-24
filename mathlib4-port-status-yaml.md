@@ -20751,14 +20751,9 @@ topology.metric_space.contracting:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 topology.metric_space.dilation:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/MetricSpace/Dilation.lean
   mathlib4_pr: 5442
-  ported: false
+  ported: true
   source:
     commit: 93f880918cb51905fd51b76add8273cbc27718ab
     repo: leanprover-community/mathlib
