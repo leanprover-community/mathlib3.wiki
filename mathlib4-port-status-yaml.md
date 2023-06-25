@@ -13001,6 +13001,9 @@ geometry.manifold.algebra.monoid:
     commit: e354e865255654389cc46e6032160238df2e0f40
     repo: leanprover-community/mathlib
 geometry.manifold.algebra.smooth_functions:
+  labels:
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Geometry/Manifold/Algebra/SmoothFunctions.lean
   mathlib4_pr: 5461
   ported: false
@@ -13103,6 +13106,8 @@ geometry.manifold.partition_of_unity:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Geometry/Manifold/PartitionOfUnity.lean
   mathlib4_pr: 5460
   ported: false
