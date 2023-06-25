@@ -13086,6 +13086,11 @@ geometry.manifold.mfderiv:
     commit: e354e865255654389cc46e6032160238df2e0f40
     repo: leanprover-community/mathlib
 geometry.manifold.partition_of_unity:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Geometry/Manifold/PartitionOfUnity.lean
   mathlib4_pr: 5460
   ported: false
