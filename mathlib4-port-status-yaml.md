@@ -16390,8 +16390,8 @@ number_theory.bernoulli_polynomials:
     repo: leanprover-community/mathlib
 number_theory.bertrand:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/NumberTheory/Bertrand.lean
