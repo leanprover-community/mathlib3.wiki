@@ -14398,8 +14398,8 @@ linear_algebra.exterior_algebra.grading:
     repo: leanprover-community/mathlib
 linear_algebra.exterior_algebra.of_alternating:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/ExteriorAlgebra/OfAlternating.lean
