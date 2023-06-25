@@ -118,7 +118,7 @@ algebra.category.Module.subobject: Yes mathlib4#4224 6d584f1709bedbed9175bd9350d
 algebra.category.Module.tannaka: Yes mathlib4#3645 71150516f28d9826c7341f8815b31f7d8770c212
 algebra.category.Mon.adjunctions: 'No'
 algebra.category.Mon.basic: Yes mathlib4#2902 0caf3701139ef2e69c215717665361cda205a90b
-algebra.category.Mon.colimits: 'No'
+algebra.category.Mon.colimits: No mathlib4#5466 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Mon.filtered_colimits: Yes mathlib4#4094 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Mon.limits: Yes mathlib4#3073 c43486ecf2a5a17479a32ce09e4818924145e90e
 algebra.category.Ring.adjunctions: Yes mathlib4#4413 79ffb5563b56fefdea3d60b5736dad168a9494ab
