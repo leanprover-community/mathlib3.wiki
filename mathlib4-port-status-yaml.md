@@ -16172,10 +16172,12 @@ measure_theory.tactic:
     repo: leanprover-community/mathlib
 miu_language.basic:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Archive/MiuLanguage/Basic.lean
   mathlib4_pr: 5214
   ported: false
