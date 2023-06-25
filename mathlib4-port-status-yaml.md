@@ -568,8 +568,8 @@ algebra.category.Mon.basic:
     repo: leanprover-community/mathlib
 algebra.category.Mon.colimits:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Category/MonCat/Colimits.lean
