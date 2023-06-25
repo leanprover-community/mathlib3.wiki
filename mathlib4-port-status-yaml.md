@@ -18116,6 +18116,8 @@ representation_theory.fdRep:
   ported: false
 representation_theory.group_cohomology.basic:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: e899cd
     name: WIP
   - color: 006B75
