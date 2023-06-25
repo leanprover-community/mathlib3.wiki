@@ -5331,6 +5331,8 @@ analysis.special_functions.gamma.bohr_mollerup:
   ported: false
 analysis.special_functions.gaussian:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: e899cd
     name: WIP
   - color: 006B75
