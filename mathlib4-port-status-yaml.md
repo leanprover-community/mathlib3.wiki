@@ -451,8 +451,6 @@ algebra.category.Module.change_of_rings:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/ChangeOfRings.lean
   mathlib4_pr: 4300
   ported: false
