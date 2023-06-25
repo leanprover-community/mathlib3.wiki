@@ -14240,7 +14240,17 @@ linear_algebra.clifford_algebra.conjugation:
     commit: 34020e531ebc4e8aac6d449d9eecbcd1508ea8d0
     repo: leanprover-community/mathlib
 linear_algebra.clifford_algebra.contraction:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/CliffordAlgebra/Contraction.lean
+  mathlib4_pr: 5467
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 linear_algebra.clifford_algebra.equivs:
   mathlib4_file: Mathlib/LinearAlgebra/CliffordAlgebra/Equivs.lean
   mathlib4_pr: 5443
