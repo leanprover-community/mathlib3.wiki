@@ -14372,7 +14372,17 @@ linear_algebra.exterior_algebra.grading:
     commit: 34020e531ebc4e8aac6d449d9eecbcd1508ea8d0
     repo: leanprover-community/mathlib
 linear_algebra.exterior_algebra.of_alternating:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/ExteriorAlgebra/OfAlternating.lean
+  mathlib4_pr: 5465
   ported: false
+  source:
+    commit: ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
+    repo: leanprover-community/mathlib
 linear_algebra.finite_dimensional:
   mathlib4_file: Mathlib/LinearAlgebra/FiniteDimensional.lean
   mathlib4_pr: 3466
