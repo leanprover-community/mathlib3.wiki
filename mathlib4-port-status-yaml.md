@@ -13007,8 +13007,8 @@ geometry.manifold.algebra.smooth_functions:
     repo: leanprover-community/mathlib
 geometry.manifold.algebra.structures:
   mathlib4_file: Mathlib/Geometry/Manifold/Algebra/Structures.lean
-  mathlib4_pr: 5461
-  ported: false
+  mathlib4_pr: 5453
+  ported: true
   source:
     commit: d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
     repo: leanprover-community/mathlib
