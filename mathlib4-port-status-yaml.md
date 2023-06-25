@@ -16181,7 +16181,12 @@ measure_theory.tactic:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
 miu_language.basic:
-  ported: false
+  mathlib4_file: Archive/MiuLanguage/Basic.lean
+  mathlib4_pr: 5214
+  ported: true
+  source:
+    commit: 7e3fa4c114f6f12380cf3b181fd4bd03a2f05b79
+    repo: leanprover-community/mathlib
 miu_language.decision_nec:
   ported: false
 miu_language.decision_suf:
