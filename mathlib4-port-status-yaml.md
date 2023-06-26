@@ -13045,7 +13045,12 @@ geometry.manifold.charted_space:
     commit: 431589bce478b2229eba14b14a283250428217db
     repo: leanprover-community/mathlib
 geometry.manifold.complex:
+  mathlib4_file: Mathlib/Geometry/Manifold/Complex.lean
+  mathlib4_pr: 5498
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 geometry.manifold.conformal_groupoid:
   mathlib4_file: Mathlib/Geometry/Manifold/ConformalGroupoid.lean
   mathlib4_pr: 4372
@@ -13112,11 +13117,8 @@ geometry.manifold.metrizable:
     commit: d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
     repo: leanprover-community/mathlib
 geometry.manifold.mfderiv:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   mathlib4_file: Mathlib/Geometry/Manifold/MFDeriv.lean
-  mathlib4_pr: 5496
+  mathlib4_pr: 5498
   ported: false
   source:
     commit: e354e865255654389cc46e6032160238df2e0f40
