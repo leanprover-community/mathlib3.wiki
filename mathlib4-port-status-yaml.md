@@ -16179,14 +16179,9 @@ miu_language.basic:
     commit: 7e3fa4c114f6f12380cf3b181fd4bd03a2f05b79
     repo: leanprover-community/mathlib
 miu_language.decision_nec:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Archive/MiuLanguage/DecisionNec.lean
   mathlib4_pr: 5472
-  ported: false
+  ported: true
   source:
     commit: 3813d4ea1c6a34dbb472de66e73b8c6855b03964
     repo: leanprover-community/mathlib
@@ -16375,14 +16370,9 @@ number_theory.bernoulli_polynomials:
     commit: ca3d21f7f4fd613c2a3c54ac7871163e1e5ecb3a
     repo: leanprover-community/mathlib
 number_theory.bertrand:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/NumberTheory/Bertrand.lean
   mathlib4_pr: 4777
-  ported: false
+  ported: true
   source:
     commit: a16665637b378379689c566204817ae792ac8b39
     repo: leanprover-community/mathlib

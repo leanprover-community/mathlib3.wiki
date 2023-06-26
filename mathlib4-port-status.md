@@ -2386,7 +2386,7 @@ measure_theory.measure.with_density_vector_measure: Yes mathlib4#4715 d1bd9c5df2
 measure_theory.pi_system: Yes mathlib4#2160 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 measure_theory.tactic: Yes mathlib4#3816 f0c8bf9245297a541f468be517f1bde6195105e9
 miu_language.basic: Yes mathlib4#5214 7e3fa4c114f6f12380cf3b181fd4bd03a2f05b79
-miu_language.decision_nec: No mathlib4#5472 3813d4ea1c6a34dbb472de66e73b8c6855b03964
+miu_language.decision_nec: Yes mathlib4#5472 3813d4ea1c6a34dbb472de66e73b8c6855b03964
 miu_language.decision_suf: 'No'
 model_theory.basic: Yes mathlib4#2296 369525b73f229ccd76a6ec0e0e0bf2be57599768
 model_theory.bundled: Yes mathlib4#3933 b3951c65c6e797ff162ae8b69eab0063bcfb3d73
@@ -2412,7 +2412,7 @@ number_theory.arithmetic_function: Yes mathlib4#4358 e8638a0fcaf73e4500469f368ef
 number_theory.basic: Yes mathlib4#2773 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
 number_theory.bernoulli: Yes mathlib4#4259 2196ab363eb097c008d4497125e0dde23fb36db2
 number_theory.bernoulli_polynomials: Yes mathlib4#4352 ca3d21f7f4fd613c2a3c54ac7871163e1e5ecb3a
-number_theory.bertrand: No mathlib4#4777 a16665637b378379689c566204817ae792ac8b39
+number_theory.bertrand: Yes mathlib4#4777 a16665637b378379689c566204817ae792ac8b39
 number_theory.class_number.admissible_abs: Yes mathlib4#2372 e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
 number_theory.class_number.admissible_absolute_value: Yes mathlib4#1941 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 number_theory.class_number.admissible_card_pow_degree: Yes mathlib4#4158 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
