@@ -2442,7 +2442,7 @@ number_theory.legendre_symbol.mul_character: Yes mathlib4#2994 f0c8bf9245297a541
 number_theory.legendre_symbol.norm_num: 'No'
 number_theory.legendre_symbol.quadratic_char.basic: Yes mathlib4#5175 5b2fe80501ff327b9109fb09b7cc8c325cd0d7d9
 number_theory.legendre_symbol.quadratic_char.gauss_sum: No mathlib4#5481 5b2fe80501ff327b9109fb09b7cc8c325cd0d7d9
-number_theory.legendre_symbol.quadratic_reciprocity: 'No'
+number_theory.legendre_symbol.quadratic_reciprocity: No mathlib4#5483 5b2fe80501ff327b9109fb09b7cc8c325cd0d7d9
 number_theory.legendre_symbol.zmod_char: Yes mathlib4#4205 70fd9563a21e7b963887c9360bd29b2393e6225a
 number_theory.liouville.basic: Yes mathlib4#4576 04e80bb7e8510958cd9aacd32fe2dc147af0b9f1
 number_theory.liouville.liouville_number: Yes mathlib4#4615 04e80bb7e8510958cd9aacd32fe2dc147af0b9f1
