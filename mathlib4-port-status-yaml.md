@@ -19460,12 +19460,12 @@ set_theory.cardinal.schroeder_bernstein:
     repo: leanprover-community/mathlib
 set_theory.game.basic:
   labels:
-  - color: cc317c
-    name: help-wanted
   - color: e899cd
     name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/SetTheory/Game/Basic.lean
   mathlib4_pr: 4311
   ported: false
