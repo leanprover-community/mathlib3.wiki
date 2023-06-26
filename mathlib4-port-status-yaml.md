@@ -8479,12 +8479,10 @@ combinatorics.simple_graph.regularity.bound:
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.regularity.chunk:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Regularity/Chunk.lean
   mathlib4_pr: 5474
   ported: false
@@ -16198,7 +16196,17 @@ miu_language.decision_nec:
     commit: 3813d4ea1c6a34dbb472de66e73b8c6855b03964
     repo: leanprover-community/mathlib
 miu_language.decision_suf:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Archive/MiuLanguage/DecisionSuf.lean
+  mathlib4_pr: 5475
   ported: false
+  source:
+    commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
+    repo: leanprover-community/mathlib
 model_theory.basic:
   mathlib4_file: Mathlib/ModelTheory/Basic.lean
   mathlib4_pr: 2296
