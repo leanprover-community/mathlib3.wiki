@@ -18386,10 +18386,12 @@ ring_theory.dedekind_domain.pid:
     repo: leanprover-community/mathlib
 ring_theory.dedekind_domain.selmer_group:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/DedekindDomain/SelmerGroup.lean
   mathlib4_pr: 5478
   ported: false
@@ -19537,14 +19539,9 @@ set_theory.game.impartial:
 set_theory.game.nim:
   ported: false
 set_theory.game.ordinal:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/SetTheory/Game/Ordinal.lean
   mathlib4_pr: 5480
-  ported: false
+  ported: true
   source:
     commit: b90e72c7eebbe8de7c8293a80208ea2ba135c834
     repo: leanprover-community/mathlib

@@ -2874,7 +2874,7 @@ set_theory.game.birthday: 'No'
 set_theory.game.domineering: 'No'
 set_theory.game.impartial: 'No'
 set_theory.game.nim: 'No'
-set_theory.game.ordinal: No mathlib4#5480 b90e72c7eebbe8de7c8293a80208ea2ba135c834
+set_theory.game.ordinal: Yes mathlib4#5480 b90e72c7eebbe8de7c8293a80208ea2ba135c834
 set_theory.game.pgame: Yes mathlib4#1512 dc9e5ba64653e017743ba5d2c28e42f9f486bf99
   Contains a local tactic `pgame_wf_tac`
 set_theory.game.short: 'No'
