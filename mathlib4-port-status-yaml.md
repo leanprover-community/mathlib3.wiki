@@ -13958,8 +13958,6 @@ imo.imo2008_q3:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Archive/Imo/Imo2008Q3.lean
   mathlib4_pr: 5484
   ported: false
@@ -16880,7 +16878,19 @@ number_theory.zsqrtd.gaussian_int:
     commit: 5b2fe80501ff327b9109fb09b7cc8c325cd0d7d9
     repo: leanprover-community/mathlib
 number_theory.zsqrtd.quadratic_reciprocity:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/NumberTheory/Zsqrtd/QuadraticReciprocity.lean
+  mathlib4_pr: 5485
   ported: false
+  source:
+    commit: 5b2fe80501ff327b9109fb09b7cc8c325cd0d7d9
+    repo: leanprover-community/mathlib
 number_theory.zsqrtd.to_real:
   mathlib4_file: Mathlib/NumberTheory/Zsqrtd/ToReal.lean
   mathlib4_pr: 3053
