@@ -8507,10 +8507,10 @@ combinatorics.simple_graph.regularity.increment:
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.regularity.lemma:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Regularity/Lemma.lean
   mathlib4_pr: 5477
   ported: false
@@ -16569,10 +16569,10 @@ number_theory.legendre_symbol.gauss_eisenstein_lemmas:
   ported: false
 number_theory.legendre_symbol.gauss_sum:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/GaussSum.lean
   mathlib4_pr: 5419
   ported: false
