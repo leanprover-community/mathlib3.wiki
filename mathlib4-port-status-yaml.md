@@ -8478,17 +8478,7 @@ combinatorics.simple_graph.regularity.bound:
     commit: bf7ef0e83e5b7e6c1169e97f055e58a2e4e9d52d
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.regularity.chunk:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Regularity/Chunk.lean
-  mathlib4_pr: 5474
   ported: false
-  source:
-    commit: bf7ef0e83e5b7e6c1169e97f055e58a2e4e9d52d
-    repo: leanprover-community/mathlib
 combinatorics.simple_graph.regularity.energy:
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Regularity/Energy.lean
   mathlib4_pr: 2575
