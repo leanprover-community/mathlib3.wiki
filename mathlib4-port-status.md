@@ -1264,8 +1264,8 @@ combinatorics.simple_graph.regularity.bound: Yes mathlib4#4409 bf7ef0e83e5b7e6c1
 combinatorics.simple_graph.regularity.chunk: Yes mathlib4#5474 bf7ef0e83e5b7e6c1169e97f055e58a2e4e9d52d
 combinatorics.simple_graph.regularity.energy: Yes mathlib4#2575 bf7ef0e83e5b7e6c1169e97f055e58a2e4e9d52d
 combinatorics.simple_graph.regularity.equitabilise: Yes mathlib4#2087 bf7ef0e83e5b7e6c1169e97f055e58a2e4e9d52d
-combinatorics.simple_graph.regularity.increment: No mathlib4#5476 bf7ef0e83e5b7e6c1169e97f055e58a2e4e9d52d
-combinatorics.simple_graph.regularity.lemma: 'No'
+combinatorics.simple_graph.regularity.increment: No mathlib4#5477 bf7ef0e83e5b7e6c1169e97f055e58a2e4e9d52d
+combinatorics.simple_graph.regularity.lemma: No mathlib4#5477 1d4d3ca5ec44693640c4f5e407a6b611f77accc8
 combinatorics.simple_graph.regularity.uniform: Yes mathlib4#2547 bf7ef0e83e5b7e6c1169e97f055e58a2e4e9d52d
 combinatorics.simple_graph.strongly_regular: Yes mathlib4#2476 2b35fc7bea4640cb75e477e83f32fbd538920822
 combinatorics.simple_graph.subgraph: Yes mathlib4#2495 c6ef6387ede9983aee397d442974e61f89dfd87b
@@ -2701,7 +2701,7 @@ ring_theory.dedekind_domain.finite_adele_ring: Yes mathlib4#5402 f0c8bf9245297a5
 ring_theory.dedekind_domain.ideal: Yes mathlib4#4630 2bbc7e3884ba234309d2a43b19144105a753292e
 ring_theory.dedekind_domain.integral_closure: Yes mathlib4#5304 4cf7ca0e69e048b006674cf4499e5c7d296a89e0
 ring_theory.dedekind_domain.pid: Yes mathlib4#4855 6010cf523816335f7bae7f8584cb2edaace73940
-ring_theory.dedekind_domain.selmer_group: 'No'
+ring_theory.dedekind_domain.selmer_group: No mathlib4#5478 2032a878972d5672e7c27c957e7a6e297b044973
 ring_theory.derivation.basic: Yes mathlib4#4575 b608348ffaeb7f557f2fd46876037abafd326ff3
 ring_theory.derivation.lie: Yes mathlib4#4620 b608348ffaeb7f557f2fd46876037abafd326ff3
 ring_theory.derivation.to_square_zero: Yes mathlib4#4614 b608348ffaeb7f557f2fd46876037abafd326ff3

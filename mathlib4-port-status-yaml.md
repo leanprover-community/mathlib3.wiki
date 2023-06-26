@@ -8500,18 +8500,36 @@ combinatorics.simple_graph.regularity.equitabilise:
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.regularity.increment:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Regularity/Increment.lean
-  mathlib4_pr: 5476
+  mathlib4_pr: 5477
   ported: false
   source:
     commit: bf7ef0e83e5b7e6c1169e97f055e58a2e4e9d52d
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.regularity.lemma:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Regularity/Lemma.lean
+  mathlib4_pr: 5477
   ported: false
+  source:
+    commit: 1d4d3ca5ec44693640c4f5e407a6b611f77accc8
+    repo: leanprover-community/mathlib
 combinatorics.simple_graph.regularity.uniform:
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Regularity/Uniform.lean
   mathlib4_pr: 2547
@@ -16556,8 +16574,6 @@ number_theory.legendre_symbol.gauss_sum:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/GaussSum.lean
   mathlib4_pr: 5419
   ported: false
@@ -18337,7 +18353,17 @@ ring_theory.dedekind_domain.pid:
     commit: 6010cf523816335f7bae7f8584cb2edaace73940
     repo: leanprover-community/mathlib
 ring_theory.dedekind_domain.selmer_group:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/DedekindDomain/SelmerGroup.lean
+  mathlib4_pr: 5478
   ported: false
+  source:
+    commit: 2032a878972d5672e7c27c957e7a6e297b044973
+    repo: leanprover-community/mathlib
 ring_theory.derivation.basic:
   mathlib4_file: Mathlib/RingTheory/Derivation/Basic.lean
   mathlib4_pr: 4575
