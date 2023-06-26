@@ -647,7 +647,12 @@ algebra.category.Semigroup.basic:
     commit: 47b51515e69f59bca5cf34ef456e6000fe205a69
     repo: leanprover-community/mathlib
 algebra.category.fgModule.basic:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Category/FGModuleCat/Basic.lean
+  mathlib4_pr: 4878
+  ported: true
+  source:
+    commit: 74403a3b2551b0970855e14ef5e8fd0d6af1bfc2
+    repo: leanprover-community/mathlib
 algebra.category.fgModule.limits:
   ported: false
 algebra.char_p.algebra:
@@ -16185,8 +16190,8 @@ miu_language.basic:
     repo: leanprover-community/mathlib
 miu_language.decision_nec:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Archive/MiuLanguage/DecisionNec.lean
