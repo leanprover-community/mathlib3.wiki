@@ -13069,6 +13069,9 @@ geometry.manifold.cont_mdiff_map:
     commit: 86c29aefdba50b3f33e86e52e3b2f51a0d8f0282
     repo: leanprover-community/mathlib
 geometry.manifold.cont_mdiff_mfderiv:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   mathlib4_file: Mathlib/Geometry/Manifold/ContMdiffMfderiv.lean
   mathlib4_pr: 5496
   ported: false
@@ -13110,6 +13113,9 @@ geometry.manifold.metrizable:
     commit: d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
     repo: leanprover-community/mathlib
 geometry.manifold.mfderiv:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   mathlib4_file: Mathlib/Geometry/Manifold/MFDeriv.lean
   mathlib4_pr: 5496
   ported: false
