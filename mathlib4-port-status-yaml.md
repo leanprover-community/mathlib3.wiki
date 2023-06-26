@@ -16561,7 +16561,12 @@ number_theory.legendre_symbol.basic:
 number_theory.legendre_symbol.gauss_eisenstein_lemmas:
   ported: false
 number_theory.legendre_symbol.gauss_sum:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/GaussSum.lean
+  mathlib4_pr: 5419
+  ported: true
+  source:
+    commit: e3f4be1fcb5376c4948d7f095bec45350bfb9d1a
+    repo: leanprover-community/mathlib
 number_theory.legendre_symbol.jacobi_symbol:
   ported: false
 number_theory.legendre_symbol.mul_character:
