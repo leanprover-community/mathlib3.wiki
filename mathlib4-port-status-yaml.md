@@ -16590,17 +16590,7 @@ number_theory.legendre_symbol.basic:
     commit: 5b2fe80501ff327b9109fb09b7cc8c325cd0d7d9
     repo: leanprover-community/mathlib
 number_theory.legendre_symbol.gauss_eisenstein_lemmas:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/GaussEisensteinLemmas.lean
-  mathlib4_pr: 5492
   ported: false
-  source:
-    commit: c471da714c044131b90c133701e51b877c246677
-    repo: leanprover-community/mathlib
 number_theory.legendre_symbol.gauss_sum:
   mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/GaussSum.lean
   mathlib4_pr: 5419
