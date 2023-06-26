@@ -13118,8 +13118,8 @@ geometry.manifold.metrizable:
     repo: leanprover-community/mathlib
 geometry.manifold.mfderiv:
   mathlib4_file: Mathlib/Geometry/Manifold/MFDeriv.lean
-  mathlib4_pr: 5498
-  ported: false
+  mathlib4_pr: 5454
+  ported: true
   source:
     commit: e354e865255654389cc46e6032160238df2e0f40
     repo: leanprover-community/mathlib
