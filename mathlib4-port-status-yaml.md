@@ -5316,17 +5316,7 @@ analysis.special_functions.gamma.basic:
 analysis.special_functions.gamma.beta:
   ported: false
 analysis.special_functions.gamma.bohr_mollerup:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Gamma/BohrMollerup.lean
-  mathlib4_pr: 5486
   ported: false
-  source:
-    commit: a3209ddf94136d36e5e5c624b10b2a347cc9d090
-    repo: leanprover-community/mathlib
 analysis.special_functions.gaussian:
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Gaussian.lean
   mathlib4_pr: 5370
@@ -13963,17 +13953,7 @@ imo.imo2008_q2:
     commit: 5f25c089cb34db4db112556f23c50d12da81b297
     repo: leanprover-community/mathlib
 imo.imo2008_q3:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Archive/Imo/Imo2008Q3.lean
-  mathlib4_pr: 5484
   ported: false
-  source:
-    commit: 308826471968962c6b59c7ff82a22757386603e3
-    repo: leanprover-community/mathlib
 imo.imo2008_q4:
   mathlib4_file: Archive/Imo/Imo2008Q4.lean
   mathlib4_pr: 5183
@@ -16231,17 +16211,7 @@ miu_language.decision_nec:
     commit: 3813d4ea1c6a34dbb472de66e73b8c6855b03964
     repo: leanprover-community/mathlib
 miu_language.decision_suf:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Archive/MiuLanguage/DecisionSuf.lean
-  mathlib4_pr: 5475
   ported: false
-  source:
-    commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
-    repo: leanprover-community/mathlib
 model_theory.basic:
   mathlib4_file: Mathlib/ModelTheory/Basic.lean
   mathlib4_pr: 2296
@@ -16842,17 +16812,7 @@ number_theory.sum_four_squares:
     commit: bd9851ca476957ea4549eb19b40e7b5ade9428cc
     repo: leanprover-community/mathlib
 number_theory.sum_two_squares:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/NumberTheory/SumTwoSquares.lean
-  mathlib4_pr: 5487
   ported: false
-  source:
-    commit: 5b2fe80501ff327b9109fb09b7cc8c325cd0d7d9
-    repo: leanprover-community/mathlib
 number_theory.von_mangoldt:
   mathlib4_file: Mathlib/NumberTheory/VonMangoldt.lean
   mathlib4_pr: 4494
@@ -18390,8 +18350,6 @@ ring_theory.dedekind_domain.selmer_group:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/DedekindDomain/SelmerGroup.lean
   mathlib4_pr: 5478
   ported: false

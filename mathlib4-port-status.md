@@ -807,7 +807,7 @@ analysis.special_functions.exp_deriv: Yes mathlib4#4651 6a5c85000ab93fe5dcfdf620
 analysis.special_functions.exponential: Yes mathlib4#4713 e1a18cad9cd462973d760af7de36b05776b8811c
 analysis.special_functions.gamma.basic: Yes mathlib4#5042 cca40788df1b8755d5baf17ab2f27dacc2e17acb
 analysis.special_functions.gamma.beta: 'No'
-analysis.special_functions.gamma.bohr_mollerup: No mathlib4#5486 a3209ddf94136d36e5e5c624b10b2a347cc9d090
+analysis.special_functions.gamma.bohr_mollerup: 'No'
 analysis.special_functions.gaussian: Yes mathlib4#5370 7982767093ae38cba236487f9c9dd9cd99f63c16
 analysis.special_functions.improper_integrals: Yes mathlib4#4928 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 analysis.special_functions.integrals: Yes mathlib4#4860 011cafb4a5bc695875d186e245d6b3df03bf6c40
@@ -2058,7 +2058,7 @@ imo.imo2005_q4: No mathlib4#5094 308826471968962c6b59c7ff82a22757386603e3
 imo.imo2006_q3: Yes mathlib4#5123 308826471968962c6b59c7ff82a22757386603e3
 imo.imo2006_q5: Yes mathlib4#5178 308826471968962c6b59c7ff82a22757386603e3
 imo.imo2008_q2: No mathlib4#5206 5f25c089cb34db4db112556f23c50d12da81b297
-imo.imo2008_q3: No mathlib4#5484 308826471968962c6b59c7ff82a22757386603e3
+imo.imo2008_q3: 'No'
 imo.imo2008_q4: Yes mathlib4#5183 308826471968962c6b59c7ff82a22757386603e3
 imo.imo2011_q3: Yes mathlib4#5097 5f25c089cb34db4db112556f23c50d12da81b297
 imo.imo2011_q5: Yes mathlib4#5095 5f25c089cb34db4db112556f23c50d12da81b297
@@ -2388,7 +2388,7 @@ measure_theory.pi_system: Yes mathlib4#2160 98e83c3d541c77cdb7da20d79611a780ff8e
 measure_theory.tactic: Yes mathlib4#3816 f0c8bf9245297a541f468be517f1bde6195105e9
 miu_language.basic: Yes mathlib4#5214 7e3fa4c114f6f12380cf3b181fd4bd03a2f05b79
 miu_language.decision_nec: Yes mathlib4#5472 3813d4ea1c6a34dbb472de66e73b8c6855b03964
-miu_language.decision_suf: No mathlib4#5475 f694c7dead66f5d4c80f446c796a5aad14707f0e
+miu_language.decision_suf: 'No'
 model_theory.basic: Yes mathlib4#2296 369525b73f229ccd76a6ec0e0e0bf2be57599768
 model_theory.bundled: Yes mathlib4#3933 b3951c65c6e797ff162ae8b69eab0063bcfb3d73
 model_theory.definability: Yes mathlib4#3909 70fd9563a21e7b963887c9360bd29b2393e6225a
@@ -2479,7 +2479,7 @@ number_theory.primorial: Yes mathlib4#2137 0a0ec35061ed9960bf0e7ffb0335f44447b58
 number_theory.pythagorean_triples: Yes mathlib4#3022 e8638a0fcaf73e4500469f368ef9494e495099b3
 number_theory.ramification_inertia: Yes mathlib4#4795 039a089d2a4b93c761b234f3e5f5aeb752bac60f
 number_theory.sum_four_squares: Yes mathlib4#4604 bd9851ca476957ea4549eb19b40e7b5ade9428cc
-number_theory.sum_two_squares: No mathlib4#5487 5b2fe80501ff327b9109fb09b7cc8c325cd0d7d9
+number_theory.sum_two_squares: 'No'
 number_theory.von_mangoldt: Yes mathlib4#4494 c946d6097a6925ad16d7ec55677bbc977f9846de
 number_theory.well_approximable: Yes mathlib4#5255 f0c8bf9245297a541f468be517f1bde6195105e9
 number_theory.wilson: Yes mathlib4#4970 c471da714c044131b90c133701e51b877c246677
