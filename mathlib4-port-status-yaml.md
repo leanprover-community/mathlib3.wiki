@@ -647,17 +647,7 @@ algebra.category.Semigroup.basic:
     commit: 47b51515e69f59bca5cf34ef456e6000fe205a69
     repo: leanprover-community/mathlib
 algebra.category.fgModule.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Algebra/Category/FGModuleCat/Basic.lean
-  mathlib4_pr: 4878
   ported: false
-  source:
-    commit: 74403a3b2551b0970855e14ef5e8fd0d6af1bfc2
-    repo: leanprover-community/mathlib
 algebra.category.fgModule.limits:
   ported: false
 algebra.char_p.algebra:
