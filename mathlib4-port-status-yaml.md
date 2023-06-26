@@ -16893,8 +16893,6 @@ number_theory.zsqrtd.quadratic_reciprocity:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/NumberTheory/Zsqrtd/QuadraticReciprocity.lean
   mathlib4_pr: 5485
   ported: false
