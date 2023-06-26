@@ -1264,7 +1264,7 @@ combinatorics.simple_graph.regularity.bound: Yes mathlib4#4409 bf7ef0e83e5b7e6c1
 combinatorics.simple_graph.regularity.chunk: Yes mathlib4#5474 bf7ef0e83e5b7e6c1169e97f055e58a2e4e9d52d
 combinatorics.simple_graph.regularity.energy: Yes mathlib4#2575 bf7ef0e83e5b7e6c1169e97f055e58a2e4e9d52d
 combinatorics.simple_graph.regularity.equitabilise: Yes mathlib4#2087 bf7ef0e83e5b7e6c1169e97f055e58a2e4e9d52d
-combinatorics.simple_graph.regularity.increment: No mathlib4#5477 bf7ef0e83e5b7e6c1169e97f055e58a2e4e9d52d
+combinatorics.simple_graph.regularity.increment: Yes mathlib4#5476 bf7ef0e83e5b7e6c1169e97f055e58a2e4e9d52d
 combinatorics.simple_graph.regularity.lemma: No mathlib4#5477 1d4d3ca5ec44693640c4f5e407a6b611f77accc8
 combinatorics.simple_graph.regularity.uniform: Yes mathlib4#2547 bf7ef0e83e5b7e6c1169e97f055e58a2e4e9d52d
 combinatorics.simple_graph.strongly_regular: Yes mathlib4#2476 2b35fc7bea4640cb75e477e83f32fbd538920822
@@ -1732,7 +1732,8 @@ data.rbmap.default: No do not port default files
 data.rbtree.basic: No essentially already ported to Std4
 data.rbtree.default_lt: No essentially already ported to Std4
 data.rbtree.find: No essentially already ported to Std4
-data.rbtree.init: No essentially already ported to Std4
+data.rbtree.init: No mathlib4#5479 fcc158e986d4896605e97fb3ad17d5cfed49a242 essentially
+  already ported to Std4
 data.rbtree.insert: No essentially already ported to Std4
 data.rbtree.main: No essentially already ported to Std4
 data.rbtree.min_max: No essentially already ported to Std4

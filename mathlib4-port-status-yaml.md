@@ -8499,31 +8499,18 @@ combinatorics.simple_graph.regularity.equitabilise:
     commit: bf7ef0e83e5b7e6c1169e97f055e58a2e4e9d52d
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.regularity.increment:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Regularity/Increment.lean
-  mathlib4_pr: 5477
-  ported: false
+  mathlib4_pr: 5476
+  ported: true
   source:
     commit: bf7ef0e83e5b7e6c1169e97f055e58a2e4e9d52d
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.regularity.lemma:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Regularity/Lemma.lean
   mathlib4_pr: 5477
   ported: false
@@ -11729,7 +11716,19 @@ data.rbtree.init:
   comment:
     message: essentially already ported to Std4
     should_port: false
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Data/RBTree/Init.lean
+  mathlib4_pr: 5479
   ported: false
+  source:
+    commit: fcc158e986d4896605e97fb3ad17d5cfed49a242
+    repo: leanprover-community/mathlib
 data.rbtree.insert:
   comment:
     message: essentially already ported to Std4
