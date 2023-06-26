@@ -1265,7 +1265,7 @@ combinatorics.simple_graph.regularity.chunk: Yes mathlib4#5474 bf7ef0e83e5b7e6c1
 combinatorics.simple_graph.regularity.energy: Yes mathlib4#2575 bf7ef0e83e5b7e6c1169e97f055e58a2e4e9d52d
 combinatorics.simple_graph.regularity.equitabilise: Yes mathlib4#2087 bf7ef0e83e5b7e6c1169e97f055e58a2e4e9d52d
 combinatorics.simple_graph.regularity.increment: Yes mathlib4#5476 bf7ef0e83e5b7e6c1169e97f055e58a2e4e9d52d
-combinatorics.simple_graph.regularity.lemma: No mathlib4#5477 1d4d3ca5ec44693640c4f5e407a6b611f77accc8
+combinatorics.simple_graph.regularity.lemma: Yes mathlib4#5477 1d4d3ca5ec44693640c4f5e407a6b611f77accc8
 combinatorics.simple_graph.regularity.uniform: Yes mathlib4#2547 bf7ef0e83e5b7e6c1169e97f055e58a2e4e9d52d
 combinatorics.simple_graph.strongly_regular: Yes mathlib4#2476 2b35fc7bea4640cb75e477e83f32fbd538920822
 combinatorics.simple_graph.subgraph: Yes mathlib4#2495 c6ef6387ede9983aee397d442974e61f89dfd87b
@@ -2874,7 +2874,7 @@ set_theory.game.birthday: 'No'
 set_theory.game.domineering: 'No'
 set_theory.game.impartial: 'No'
 set_theory.game.nim: 'No'
-set_theory.game.ordinal: 'No'
+set_theory.game.ordinal: No mathlib4#5480 b90e72c7eebbe8de7c8293a80208ea2ba135c834
 set_theory.game.pgame: Yes mathlib4#1512 dc9e5ba64653e017743ba5d2c28e42f9f486bf99
   Contains a local tactic `pgame_wf_tac`
 set_theory.game.short: 'No'

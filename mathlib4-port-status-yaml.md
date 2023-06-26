@@ -8506,14 +8506,9 @@ combinatorics.simple_graph.regularity.increment:
     commit: bf7ef0e83e5b7e6c1169e97f055e58a2e4e9d52d
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.regularity.lemma:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Regularity/Lemma.lean
   mathlib4_pr: 5477
-  ported: false
+  ported: true
   source:
     commit: 1d4d3ca5ec44693640c4f5e407a6b611f77accc8
     repo: leanprover-community/mathlib
@@ -19504,7 +19499,17 @@ set_theory.game.impartial:
 set_theory.game.nim:
   ported: false
 set_theory.game.ordinal:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/SetTheory/Game/Ordinal.lean
+  mathlib4_pr: 5480
   ported: false
+  source:
+    commit: b90e72c7eebbe8de7c8293a80208ea2ba135c834
+    repo: leanprover-community/mathlib
 set_theory.game.pgame:
   comment:
     message: Contains a local tactic `pgame_wf_tac`
