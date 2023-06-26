@@ -5323,8 +5323,6 @@ analysis.special_functions.gaussian:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Gaussian.lean
   mathlib4_pr: 5370
   ported: false
@@ -16191,6 +16189,8 @@ miu_language.decision_nec:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Archive/MiuLanguage/DecisionNec.lean
   mathlib4_pr: 5472
   ported: false
