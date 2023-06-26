@@ -807,7 +807,7 @@ analysis.special_functions.exp_deriv: Yes mathlib4#4651 6a5c85000ab93fe5dcfdf620
 analysis.special_functions.exponential: Yes mathlib4#4713 e1a18cad9cd462973d760af7de36b05776b8811c
 analysis.special_functions.gamma.basic: Yes mathlib4#5042 cca40788df1b8755d5baf17ab2f27dacc2e17acb
 analysis.special_functions.gamma.beta: 'No'
-analysis.special_functions.gamma.bohr_mollerup: 'No'
+analysis.special_functions.gamma.bohr_mollerup: No mathlib4#5486 a3209ddf94136d36e5e5c624b10b2a347cc9d090
 analysis.special_functions.gaussian: Yes mathlib4#5370 7982767093ae38cba236487f9c9dd9cd99f63c16
 analysis.special_functions.improper_integrals: Yes mathlib4#4928 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 analysis.special_functions.integrals: Yes mathlib4#4860 011cafb4a5bc695875d186e245d6b3df03bf6c40

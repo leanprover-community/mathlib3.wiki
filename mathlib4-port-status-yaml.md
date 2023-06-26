@@ -5316,7 +5316,17 @@ analysis.special_functions.gamma.basic:
 analysis.special_functions.gamma.beta:
   ported: false
 analysis.special_functions.gamma.bohr_mollerup:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Gamma/BohrMollerup.lean
+  mathlib4_pr: 5486
   ported: false
+  source:
+    commit: a3209ddf94136d36e5e5c624b10b2a347cc9d090
+    repo: leanprover-community/mathlib
 analysis.special_functions.gaussian:
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Gaussian.lean
   mathlib4_pr: 5370
