@@ -8487,8 +8487,8 @@ combinatorics.simple_graph.prod:
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.regularity.bound:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Regularity/Bound.lean
