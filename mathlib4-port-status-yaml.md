@@ -8504,8 +8504,6 @@ combinatorics.simple_graph.regularity.increment:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Regularity/Increment.lean
   mathlib4_pr: 5476
   ported: false
@@ -16554,10 +16552,12 @@ number_theory.legendre_symbol.gauss_eisenstein_lemmas:
   ported: false
 number_theory.legendre_symbol.gauss_sum:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/GaussSum.lean
   mathlib4_pr: 5419
   ported: false
