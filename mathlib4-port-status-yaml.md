@@ -19493,8 +19493,8 @@ set_theory.game.nim:
   ported: false
 set_theory.game.ordinal:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/SetTheory/Game/Ordinal.lean
