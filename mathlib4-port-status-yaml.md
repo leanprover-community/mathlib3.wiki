@@ -16587,10 +16587,10 @@ number_theory.legendre_symbol.quadratic_char.basic:
     repo: leanprover-community/mathlib
 number_theory.legendre_symbol.quadratic_char.gauss_sum:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/QuadraticChar/GaussSum.lean
   mathlib4_pr: 5481
   ported: false
