@@ -7242,14 +7242,9 @@ category_theory.monad.types:
     commit: 7c77279eec0b350e1e15ebda7cc4f74ee3fd58fb
     repo: leanprover-community/mathlib
 category_theory.monoidal.Bimod:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Bimod.lean
   mathlib4_pr: 5490
-  ported: false
+  ported: true
   source:
     commit: 4698e35ca56a0d4fa53aa5639c3364e0a77f4eba
     repo: leanprover-community/mathlib
@@ -13325,8 +13320,6 @@ group_theory.group_action.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 5497
   ported: true
   source:
@@ -13348,8 +13341,6 @@ group_theory.group_action.conj_act:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 5497
   ported: true
   source:
@@ -13679,8 +13670,6 @@ group_theory.subgroup.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 5497
   ported: true
   source:
