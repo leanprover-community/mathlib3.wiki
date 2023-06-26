@@ -4529,6 +4529,8 @@ analysis.inner_product_space.lax_milgram:
   source:
     commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
     repo: leanprover-community/mathlib
+analysis.inner_product_space.linear_pmap:
+  ported: false
 analysis.inner_product_space.orientation:
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/Orientation.lean
   mathlib4_pr: 4503
@@ -7241,6 +7243,8 @@ category_theory.monad.types:
     repo: leanprover-community/mathlib
 category_theory.monoidal.Bimod:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Bimod.lean
