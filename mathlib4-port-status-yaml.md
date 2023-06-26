@@ -5317,10 +5317,10 @@ analysis.special_functions.gamma.beta:
   ported: false
 analysis.special_functions.gamma.bohr_mollerup:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Gamma/BohrMollerup.lean
   mathlib4_pr: 5486
   ported: false
@@ -13964,10 +13964,10 @@ imo.imo2008_q2:
     repo: leanprover-community/mathlib
 imo.imo2008_q3:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Archive/Imo/Imo2008Q3.lean
   mathlib4_pr: 5484
   ported: false
@@ -16232,10 +16232,10 @@ miu_language.decision_nec:
     repo: leanprover-community/mathlib
 miu_language.decision_suf:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Archive/MiuLanguage/DecisionSuf.lean
   mathlib4_pr: 5475
   ported: false
@@ -16843,10 +16843,10 @@ number_theory.sum_four_squares:
     repo: leanprover-community/mathlib
 number_theory.sum_two_squares:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/SumTwoSquares.lean
   mathlib4_pr: 5487
   ported: false
@@ -19538,10 +19538,10 @@ set_theory.game.nim:
   ported: false
 set_theory.game.ordinal:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/SetTheory/Game/Ordinal.lean
   mathlib4_pr: 5480
   ported: false
