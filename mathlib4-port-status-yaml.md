@@ -5318,17 +5318,7 @@ analysis.special_functions.gamma.beta:
 analysis.special_functions.gamma.bohr_mollerup:
   ported: false
 analysis.special_functions.gaussian:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Gaussian.lean
-  mathlib4_pr: 5370
   ported: false
-  source:
-    commit: 7982767093ae38cba236487f9c9dd9cd99f63c16
-    repo: leanprover-community/mathlib
 analysis.special_functions.improper_integrals:
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/ImproperIntegrals.lean
   mathlib4_pr: 4928
