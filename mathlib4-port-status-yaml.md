@@ -11716,8 +11716,6 @@ data.rbtree.init:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Data/RBTree/Init.lean
   mathlib4_pr: 5479
   ported: false
@@ -16214,8 +16212,8 @@ miu_language.decision_nec:
     repo: leanprover-community/mathlib
 miu_language.decision_suf:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Archive/MiuLanguage/DecisionSuf.lean
@@ -16563,17 +16561,7 @@ number_theory.legendre_symbol.basic:
 number_theory.legendre_symbol.gauss_eisenstein_lemmas:
   ported: false
 number_theory.legendre_symbol.gauss_sum:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/GaussSum.lean
-  mathlib4_pr: 5419
   ported: false
-  source:
-    commit: e3f4be1fcb5376c4948d7f095bec45350bfb9d1a
-    repo: leanprover-community/mathlib
 number_theory.legendre_symbol.jacobi_symbol:
   ported: false
 number_theory.legendre_symbol.mul_character:
