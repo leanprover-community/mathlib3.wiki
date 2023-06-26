@@ -19561,7 +19561,17 @@ set_theory.game.basic:
     commit: 6623e6af705e97002a9054c1c05a980180276fc1
     repo: leanprover-community/mathlib
 set_theory.game.birthday:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/SetTheory/Game/Birthday.lean
+  mathlib4_pr: 5500
   ported: false
+  source:
+    commit: a347076985674932c0e91da09b9961ed0a79508c
+    repo: leanprover-community/mathlib
 set_theory.game.domineering:
   ported: false
 set_theory.game.impartial:
