@@ -7241,8 +7241,6 @@ category_theory.monad.types:
     repo: leanprover-community/mathlib
 category_theory.monoidal.Bimod:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Bimod.lean
