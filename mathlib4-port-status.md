@@ -2058,7 +2058,7 @@ imo.imo2005_q4: No mathlib4#5094 308826471968962c6b59c7ff82a22757386603e3
 imo.imo2006_q3: Yes mathlib4#5123 308826471968962c6b59c7ff82a22757386603e3
 imo.imo2006_q5: Yes mathlib4#5178 308826471968962c6b59c7ff82a22757386603e3
 imo.imo2008_q2: No mathlib4#5206 5f25c089cb34db4db112556f23c50d12da81b297
-imo.imo2008_q3: 'No'
+imo.imo2008_q3: No mathlib4#5484 308826471968962c6b59c7ff82a22757386603e3
 imo.imo2008_q4: Yes mathlib4#5183 308826471968962c6b59c7ff82a22757386603e3
 imo.imo2011_q3: Yes mathlib4#5097 5f25c089cb34db4db112556f23c50d12da81b297
 imo.imo2011_q5: Yes mathlib4#5095 5f25c089cb34db4db112556f23c50d12da81b297
@@ -2442,7 +2442,7 @@ number_theory.legendre_symbol.mul_character: Yes mathlib4#2994 f0c8bf9245297a541
 number_theory.legendre_symbol.norm_num: 'No'
 number_theory.legendre_symbol.quadratic_char.basic: Yes mathlib4#5175 5b2fe80501ff327b9109fb09b7cc8c325cd0d7d9
 number_theory.legendre_symbol.quadratic_char.gauss_sum: Yes mathlib4#5481 5b2fe80501ff327b9109fb09b7cc8c325cd0d7d9
-number_theory.legendre_symbol.quadratic_reciprocity: No mathlib4#5483 5b2fe80501ff327b9109fb09b7cc8c325cd0d7d9
+number_theory.legendre_symbol.quadratic_reciprocity: Yes mathlib4#5483 5b2fe80501ff327b9109fb09b7cc8c325cd0d7d9
 number_theory.legendre_symbol.zmod_char: Yes mathlib4#4205 70fd9563a21e7b963887c9360bd29b2393e6225a
 number_theory.liouville.basic: Yes mathlib4#4576 04e80bb7e8510958cd9aacd32fe2dc147af0b9f1
 number_theory.liouville.liouville_number: Yes mathlib4#4615 04e80bb7e8510958cd9aacd32fe2dc147af0b9f1

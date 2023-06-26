@@ -13953,7 +13953,19 @@ imo.imo2008_q2:
     commit: 5f25c089cb34db4db112556f23c50d12da81b297
     repo: leanprover-community/mathlib
 imo.imo2008_q3:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Archive/Imo/Imo2008Q3.lean
+  mathlib4_pr: 5484
   ported: false
+  source:
+    commit: 308826471968962c6b59c7ff82a22757386603e3
+    repo: leanprover-community/mathlib
 imo.imo2008_q4:
   mathlib4_file: Archive/Imo/Imo2008Q4.lean
   mathlib4_pr: 5183
@@ -16593,14 +16605,9 @@ number_theory.legendre_symbol.quadratic_char.gauss_sum:
     commit: 5b2fe80501ff327b9109fb09b7cc8c325cd0d7d9
     repo: leanprover-community/mathlib
 number_theory.legendre_symbol.quadratic_reciprocity:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/QuadraticReciprocity.lean
   mathlib4_pr: 5483
-  ported: false
+  ported: true
   source:
     commit: 5b2fe80501ff327b9109fb09b7cc8c325cd0d7d9
     repo: leanprover-community/mathlib
