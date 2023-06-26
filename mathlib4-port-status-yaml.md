@@ -14383,6 +14383,9 @@ linear_algebra.exterior_algebra.basic:
     commit: b8d2eaa69d69ce8f03179a5cda774fc0cde984e4
     repo: leanprover-community/mathlib
 linear_algebra.exterior_algebra.grading:
+  labels:
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/LinearAlgebra/ExteriorAlgebra/Grading.lean
   mathlib4_pr: 5459
   ported: false
