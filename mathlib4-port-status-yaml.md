@@ -565,17 +565,7 @@ algebra.category.Mon.basic:
     commit: 0caf3701139ef2e69c215717665361cda205a90b
     repo: leanprover-community/mathlib
 algebra.category.Mon.colimits:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Algebra/Category/MonCat/Colimits.lean
-  mathlib4_pr: 5466
   ported: false
-  source:
-    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
-    repo: leanprover-community/mathlib
 algebra.category.Mon.filtered_colimits:
   mathlib4_file: Mathlib/Algebra/Category/Mon/FilteredColimits.lean
   mathlib4_pr: 4094
@@ -14395,17 +14385,7 @@ linear_algebra.exterior_algebra.grading:
     commit: 34020e531ebc4e8aac6d449d9eecbcd1508ea8d0
     repo: leanprover-community/mathlib
 linear_algebra.exterior_algebra.of_alternating:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/LinearAlgebra/ExteriorAlgebra/OfAlternating.lean
-  mathlib4_pr: 5465
   ported: false
-  source:
-    commit: ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
-    repo: leanprover-community/mathlib
 linear_algebra.finite_dimensional:
   mathlib4_file: Mathlib/LinearAlgebra/FiniteDimensional.lean
   mathlib4_pr: 3466
@@ -19460,12 +19440,10 @@ set_theory.cardinal.schroeder_bernstein:
     repo: leanprover-community/mathlib
 set_theory.game.basic:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/SetTheory/Game/Basic.lean
   mathlib4_pr: 4311
   ported: false

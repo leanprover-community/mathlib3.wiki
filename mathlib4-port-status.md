@@ -118,7 +118,7 @@ algebra.category.Module.subobject: Yes mathlib4#4224 6d584f1709bedbed9175bd9350d
 algebra.category.Module.tannaka: Yes mathlib4#3645 71150516f28d9826c7341f8815b31f7d8770c212
 algebra.category.Mon.adjunctions: 'No'
 algebra.category.Mon.basic: Yes mathlib4#2902 0caf3701139ef2e69c215717665361cda205a90b
-algebra.category.Mon.colimits: No mathlib4#5466 70fd9563a21e7b963887c9360bd29b2393e6225a
+algebra.category.Mon.colimits: 'No'
 algebra.category.Mon.filtered_colimits: Yes mathlib4#4094 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.category.Mon.limits: Yes mathlib4#3073 c43486ecf2a5a17479a32ce09e4818924145e90e
 algebra.category.Ring.adjunctions: Yes mathlib4#4413 79ffb5563b56fefdea3d60b5736dad168a9494ab
@@ -2127,7 +2127,7 @@ linear_algebra.eigenspace.is_alg_closed: Yes mathlib4#4943 6b0169218d01f2837d79e
 linear_algebra.eigenspace.minpoly: Yes mathlib4#4861 c3216069e5f9369e6be586ccbfcde2592b3cec92
 linear_algebra.exterior_algebra.basic: Yes mathlib4#5375 b8d2eaa69d69ce8f03179a5cda774fc0cde984e4
 linear_algebra.exterior_algebra.grading: No mathlib4#5459 34020e531ebc4e8aac6d449d9eecbcd1508ea8d0
-linear_algebra.exterior_algebra.of_alternating: No mathlib4#5465 ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
+linear_algebra.exterior_algebra.of_alternating: 'No'
 linear_algebra.finite_dimensional: Yes mathlib4#3466 e95e4f92c8f8da3c7f693c3ec948bcf9b6683f51
 linear_algebra.finrank: Yes mathlib4#3378 347636a7a80595d55bedf6e6fbd996a3c39da69a
 linear_algebra.finsupp: Yes mathlib4#2277 9d684a893c52e1d6692a504a118bfccbae04feeb
