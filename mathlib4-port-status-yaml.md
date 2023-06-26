@@ -648,10 +648,10 @@ algebra.category.Semigroup.basic:
     repo: leanprover-community/mathlib
 algebra.category.fgModule.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/FGModuleCat/Basic.lean
   mathlib4_pr: 4878
   ported: false
@@ -8482,10 +8482,10 @@ combinatorics.simple_graph.prod:
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.regularity.bound:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Regularity/Bound.lean
   mathlib4_pr: 4409
   ported: false
