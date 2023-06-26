@@ -16888,14 +16888,9 @@ number_theory.zsqrtd.gaussian_int:
     commit: 5b2fe80501ff327b9109fb09b7cc8c325cd0d7d9
     repo: leanprover-community/mathlib
 number_theory.zsqrtd.quadratic_reciprocity:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/Zsqrtd/QuadraticReciprocity.lean
   mathlib4_pr: 5485
-  ported: false
+  ported: true
   source:
     commit: 5b2fe80501ff327b9109fb09b7cc8c325cd0d7d9
     repo: leanprover-community/mathlib
