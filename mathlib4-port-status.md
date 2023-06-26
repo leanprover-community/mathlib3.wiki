@@ -2868,7 +2868,7 @@ set_theory.cardinal.divisibility: Yes mathlib4#2473 ea050b44c0f9aba9d16a948c7cc7
 set_theory.cardinal.finite: Yes mathlib4#2182 dde670c9a3f503647fd5bfdf1037bad526d3397a
 set_theory.cardinal.ordinal: Yes mathlib4#2463 7c2ce0c2da15516b4e65d0c9e254bb6dc93abd1f
 set_theory.cardinal.schroeder_bernstein: Yes mathlib4#1296 1e05171a5e8cf18d98d9cf7b207540acb044acae
-set_theory.game.basic: No mathlib4#4311 6623e6af705e97002a9054c1c05a980180276fc1
+set_theory.game.basic: Yes mathlib4#4311 6623e6af705e97002a9054c1c05a980180276fc1
 set_theory.game.birthday: 'No'
 set_theory.game.domineering: 'No'
 set_theory.game.impartial: 'No'

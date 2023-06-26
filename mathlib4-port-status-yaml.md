@@ -19450,14 +19450,9 @@ set_theory.cardinal.schroeder_bernstein:
     commit: 1e05171a5e8cf18d98d9cf7b207540acb044acae
     repo: leanprover-community/mathlib
 set_theory.game.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/SetTheory/Game/Basic.lean
   mathlib4_pr: 4311
-  ported: false
+  ported: true
   source:
     commit: 6623e6af705e97002a9054c1c05a980180276fc1
     repo: leanprover-community/mathlib
