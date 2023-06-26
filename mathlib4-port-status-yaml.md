@@ -5319,10 +5319,12 @@ analysis.special_functions.gamma.bohr_mollerup:
   ported: false
 analysis.special_functions.gaussian:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Gaussian.lean
   mathlib4_pr: 5370
   ported: false
@@ -16185,6 +16187,8 @@ miu_language.basic:
     repo: leanprover-community/mathlib
 miu_language.decision_nec:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Archive/MiuLanguage/DecisionNec.lean
