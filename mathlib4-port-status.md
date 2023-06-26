@@ -1264,7 +1264,7 @@ combinatorics.simple_graph.regularity.bound: Yes mathlib4#4409 bf7ef0e83e5b7e6c1
 combinatorics.simple_graph.regularity.chunk: Yes mathlib4#5474 bf7ef0e83e5b7e6c1169e97f055e58a2e4e9d52d
 combinatorics.simple_graph.regularity.energy: Yes mathlib4#2575 bf7ef0e83e5b7e6c1169e97f055e58a2e4e9d52d
 combinatorics.simple_graph.regularity.equitabilise: Yes mathlib4#2087 bf7ef0e83e5b7e6c1169e97f055e58a2e4e9d52d
-combinatorics.simple_graph.regularity.increment: 'No'
+combinatorics.simple_graph.regularity.increment: No mathlib4#5476 bf7ef0e83e5b7e6c1169e97f055e58a2e4e9d52d
 combinatorics.simple_graph.regularity.lemma: 'No'
 combinatorics.simple_graph.regularity.uniform: Yes mathlib4#2547 bf7ef0e83e5b7e6c1169e97f055e58a2e4e9d52d
 combinatorics.simple_graph.strongly_regular: Yes mathlib4#2476 2b35fc7bea4640cb75e477e83f32fbd538920822

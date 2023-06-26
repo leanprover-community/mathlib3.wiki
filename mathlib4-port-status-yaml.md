@@ -8499,7 +8499,19 @@ combinatorics.simple_graph.regularity.equitabilise:
     commit: bf7ef0e83e5b7e6c1169e97f055e58a2e4e9d52d
     repo: leanprover-community/mathlib
 combinatorics.simple_graph.regularity.increment:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Combinatorics/SimpleGraph/Regularity/Increment.lean
+  mathlib4_pr: 5476
   ported: false
+  source:
+    commit: bf7ef0e83e5b7e6c1169e97f055e58a2e4e9d52d
+    repo: leanprover-community/mathlib
 combinatorics.simple_graph.regularity.lemma:
   ported: false
 combinatorics.simple_graph.regularity.uniform:
