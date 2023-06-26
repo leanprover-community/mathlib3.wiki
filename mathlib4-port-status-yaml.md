@@ -13072,7 +13072,7 @@ geometry.manifold.cont_mdiff_mfderiv:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
-  mathlib4_file: Mathlib/Geometry/Manifold/ContMdiffMfderiv.lean
+  mathlib4_file: Mathlib/Geometry/Manifold/ContMDiffMFDeriv.lean
   mathlib4_pr: 5496
   ported: false
   source:
