@@ -13315,6 +13315,15 @@ group_theory.free_product:
 group_theory.group_action.basic:
   mathlib4_file: Mathlib/GroupTheory/GroupAction/Basic.lean
   mathlib4_pr: 1845
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5497
   ported: true
   source:
     commit: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
@@ -13329,6 +13338,15 @@ group_theory.group_action.big_operators:
 group_theory.group_action.conj_act:
   mathlib4_file: Mathlib/GroupTheory/GroupAction/ConjAct.lean
   mathlib4_pr: 1871
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5497
   ported: true
   source:
     commit: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
@@ -13651,6 +13669,15 @@ group_theory.subgroup.actions:
 group_theory.subgroup.basic:
   mathlib4_file: Mathlib/GroupTheory/Subgroup/Basic.lean
   mathlib4_pr: 1797
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5497
   ported: true
   source:
     commit: cc67cd75b4e54191e13c2e8d722289a89e67e4fa
