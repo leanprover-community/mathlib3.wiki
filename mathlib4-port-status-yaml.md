@@ -8882,8 +8882,7 @@ data.analysis.topology:
     repo: leanprover-community/mathlib
 data.array.lemmas:
   comment:
-    message: not needed
-    should_port: false
+    message: port (perhaps already in Std), but in terms of the new Array
   ported: false
 data.bitvec.basic:
   mathlib4_file: Mathlib/Data/Bitvec/Lemmas.lean
@@ -9560,8 +9559,7 @@ data.finsupp.well_founded:
     repo: leanprover-community/mathlib
 data.fintype.array:
   comment:
-    message: not needed
-    should_port: false
+    message: port, but completely rewrite in terms of the new array
   ported: false
 data.fintype.basic:
   mathlib4_file: Mathlib/Data/Fintype/Basic.lean
@@ -13073,9 +13071,6 @@ geometry.manifold.cont_mdiff_map:
     commit: 86c29aefdba50b3f33e86e52e3b2f51a0d8f0282
     repo: leanprover-community/mathlib
 geometry.manifold.cont_mdiff_mfderiv:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   mathlib4_file: Mathlib/Geometry/Manifold/ContMDiffMFDeriv.lean
   mathlib4_pr: 5496
   ported: false
@@ -15191,8 +15186,7 @@ logic.encodable.lattice:
     repo: leanprover-community/mathlib
 logic.equiv.array:
   comment:
-    message: not needed
-    should_port: false
+    message: port, but rewrite in terms of the new array
   ported: false
 logic.equiv.basic:
   mathlib4_file: Mathlib/Logic/Equiv/Basic.lean
@@ -19562,8 +19556,8 @@ set_theory.game.basic:
     repo: leanprover-community/mathlib
 set_theory.game.birthday:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/SetTheory/Game/Birthday.lean
