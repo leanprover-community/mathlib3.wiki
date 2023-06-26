@@ -14793,6 +14793,8 @@ linear_algebra.matrix.schur_complement:
     name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/SchurComplement.lean
   mathlib4_pr: 5491
   ported: false
@@ -16589,10 +16591,10 @@ number_theory.legendre_symbol.basic:
     repo: leanprover-community/mathlib
 number_theory.legendre_symbol.gauss_eisenstein_lemmas:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/GaussEisensteinLemmas.lean
   mathlib4_pr: 5492
   ported: false
