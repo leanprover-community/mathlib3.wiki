@@ -2179,7 +2179,8 @@ linear_algebra.matrix.orthogonal: Yes mathlib4#3235 790e98fbb5ec433d89d833320954
 linear_algebra.matrix.polynomial: Yes mathlib4#3550 70fd9563a21e7b963887c9360bd29b2393e6225a
 linear_algebra.matrix.pos_def: Yes mathlib4#5060 07992a1d1f7a4176c6d3f160209608be4e198566
 linear_algebra.matrix.reindex: Yes mathlib4#3549 1cfdf5f34e1044ecb65d10be753008baaf118edf
-linear_algebra.matrix.schur_complement: 'No Please wait for mathlib3#18843
+linear_algebra.matrix.schur_complement: 'No mathlib4#5491 96aa788f3e443efb3dace8a634258a9259364f43
+  Please wait for mathlib3#18843
 
   '
 linear_algebra.matrix.sesquilinear_form: Yes mathlib4#4315 84582d2872fb47c0c17eec7382dc097c9ec7137a
@@ -2435,7 +2436,7 @@ number_theory.kummer_dedekind: Yes mathlib4#5249 f0c8bf9245297a541f468be517f1bde
 number_theory.l_series: Yes mathlib4#4495 32253a1a1071173b33dc7d6a218cf722c6feb514
 number_theory.legendre_symbol.add_character: Yes mathlib4#5397 0723536a0522d24fc2f159a096fb3304bef77472
 number_theory.legendre_symbol.basic: Yes mathlib4#5197 5b2fe80501ff327b9109fb09b7cc8c325cd0d7d9
-number_theory.legendre_symbol.gauss_eisenstein_lemmas: 'No'
+number_theory.legendre_symbol.gauss_eisenstein_lemmas: No mathlib4#5492 c471da714c044131b90c133701e51b877c246677
 number_theory.legendre_symbol.gauss_sum: Yes mathlib4#5419 e3f4be1fcb5376c4948d7f095bec45350bfb9d1a
 number_theory.legendre_symbol.jacobi_symbol: 'No'
 number_theory.legendre_symbol.mul_character: Yes mathlib4#2994 f0c8bf9245297a541f468be517f1bde6195105e9
@@ -2702,7 +2703,7 @@ ring_theory.dedekind_domain.finite_adele_ring: Yes mathlib4#5402 f0c8bf9245297a5
 ring_theory.dedekind_domain.ideal: Yes mathlib4#4630 2bbc7e3884ba234309d2a43b19144105a753292e
 ring_theory.dedekind_domain.integral_closure: Yes mathlib4#5304 4cf7ca0e69e048b006674cf4499e5c7d296a89e0
 ring_theory.dedekind_domain.pid: Yes mathlib4#4855 6010cf523816335f7bae7f8584cb2edaace73940
-ring_theory.dedekind_domain.selmer_group: No mathlib4#5478 2032a878972d5672e7c27c957e7a6e297b044973
+ring_theory.dedekind_domain.selmer_group: Yes mathlib4#5478 2032a878972d5672e7c27c957e7a6e297b044973
 ring_theory.derivation.basic: Yes mathlib4#4575 b608348ffaeb7f557f2fd46876037abafd326ff3
 ring_theory.derivation.lie: Yes mathlib4#4620 b608348ffaeb7f557f2fd46876037abafd326ff3
 ring_theory.derivation.to_square_zero: Yes mathlib4#4614 b608348ffaeb7f557f2fd46876037abafd326ff3

@@ -13963,6 +13963,8 @@ imo.imo2008_q2:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Archive/Imo/Imo2008Q2.lean
   mathlib4_pr: 5206
   ported: false
@@ -14786,7 +14788,17 @@ linear_algebra.matrix.schur_complement:
     message: 'Please wait for mathlib3#18843
 
       '
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/Matrix/SchurComplement.lean
+  mathlib4_pr: 5491
   ported: false
+  source:
+    commit: 96aa788f3e443efb3dace8a634258a9259364f43
+    repo: leanprover-community/mathlib
 linear_algebra.matrix.sesquilinear_form:
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/SesquilinearForm.lean
   mathlib4_pr: 4315
@@ -16576,7 +16588,19 @@ number_theory.legendre_symbol.basic:
     commit: 5b2fe80501ff327b9109fb09b7cc8c325cd0d7d9
     repo: leanprover-community/mathlib
 number_theory.legendre_symbol.gauss_eisenstein_lemmas:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/GaussEisensteinLemmas.lean
+  mathlib4_pr: 5492
   ported: false
+  source:
+    commit: c471da714c044131b90c133701e51b877c246677
+    repo: leanprover-community/mathlib
 number_theory.legendre_symbol.gauss_sum:
   mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/GaussSum.lean
   mathlib4_pr: 5419
@@ -18377,14 +18401,9 @@ ring_theory.dedekind_domain.pid:
     commit: 6010cf523816335f7bae7f8584cb2edaace73940
     repo: leanprover-community/mathlib
 ring_theory.dedekind_domain.selmer_group:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/DedekindDomain/SelmerGroup.lean
   mathlib4_pr: 5478
-  ported: false
+  ported: true
   source:
     commit: 2032a878972d5672e7c27c957e7a6e297b044973
     repo: leanprover-community/mathlib
