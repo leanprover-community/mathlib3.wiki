@@ -4537,8 +4537,8 @@ analysis.inner_product_space.linear_pmap:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/LinearPMap.lean
@@ -14602,8 +14602,8 @@ linear_algebra.linear_pmap:
   mathlib4_pr: 2422
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: acff3f
       name: easy
     - color: D4C5F9
@@ -19500,17 +19500,7 @@ ring_theory.witt_vector.teichmuller:
 ring_theory.witt_vector.truncated:
   ported: false
 ring_theory.witt_vector.verschiebung:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/RingTheory/WittVector/Verschiebung.lean
-  mathlib4_pr: 4897
   ported: false
-  source:
-    commit: 32b08ef840dd25ca2e47e035c5da03ce16d2dc3c
-    repo: leanprover-community/mathlib
 ring_theory.witt_vector.witt_polynomial:
   mathlib4_file: Mathlib/RingTheory/WittVector/WittPolynomial.lean
   mathlib4_pr: 3355
@@ -19601,8 +19591,6 @@ set_theory.game.birthday:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/SetTheory/Game/Birthday.lean
   mathlib4_pr: 5500
   ported: false

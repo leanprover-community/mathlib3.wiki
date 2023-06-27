@@ -2842,7 +2842,7 @@ ring_theory.witt_vector.mul_p: Yes mathlib4#4869 7abfbc92eec87190fba3ed3d5ec58e7
 ring_theory.witt_vector.structure_polynomial: Yes mathlib4#4633 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.witt_vector.teichmuller: Yes mathlib4#4845 c0a51cf2de54089d69301befc4c73bbc2f5c7342
 ring_theory.witt_vector.truncated: 'No'
-ring_theory.witt_vector.verschiebung: No mathlib4#4897 32b08ef840dd25ca2e47e035c5da03ce16d2dc3c
+ring_theory.witt_vector.verschiebung: 'No'
 ring_theory.witt_vector.witt_polynomial: Yes mathlib4#3355 c3019c79074b0619edb4b27553a91b2e82242395
 ring_theory.zmod: Yes mathlib4#3257 00d163e35035c3577c1c79fa53b68de17781ffc1
 seminorm_lattice_not_distrib: Yes mathlib4#5122 328375597f2c0dd00522d9c2e5a33b6a6128feeb
