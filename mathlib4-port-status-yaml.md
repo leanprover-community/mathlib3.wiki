@@ -19726,9 +19726,19 @@ sorgenfrey_line:
 testing.slim_check.functions:
   ported: false
 testing.slim_check.gen:
-  ported: false
+  mathlib4_file: Mathlib/Testing/SlimCheck/Gen.lean
+  mathlib4_pr: 254
+  ported: true
+  source:
+    commit: fdc286cc6967a012f41b87f76dcd2797b53152af
+    repo: leanprover-community/mathlib
 testing.slim_check.sampleable:
-  ported: false
+  mathlib4_file: Mathlib/Testing/SlimCheck/Sampleable.lean
+  mathlib4_pr: 254
+  ported: true
+  source:
+    commit: fdc286cc6967a012f41b87f76dcd2797b53152af
+    repo: leanprover-community/mathlib
 testing.slim_check.testable:
   mathlib4_file: Mathlib/Testing/SlimCheck/Testable.lean
   mathlib4_pr: 254

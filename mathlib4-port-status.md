@@ -2879,8 +2879,8 @@ set_theory.zfc.basic: Yes mathlib4#3334 f0b3759a8ef0bd8239ecdaa5e1089add5feebe1a
 set_theory.zfc.ordinal: Yes mathlib4#3334 98bbc3526516bca903bff09ea10c4206bf079e6b
 sorgenfrey_line: No mathlib4#4978 328375597f2c0dd00522d9c2e5a33b6a6128feeb
 testing.slim_check.functions: 'No'
-testing.slim_check.gen: 'No'
-testing.slim_check.sampleable: 'No'
+testing.slim_check.gen: Yes mathlib4#254 fdc286cc6967a012f41b87f76dcd2797b53152af
+testing.slim_check.sampleable: Yes mathlib4#254 fdc286cc6967a012f41b87f76dcd2797b53152af
 testing.slim_check.testable: Yes mathlib4#254 fdc286cc6967a012f41b87f76dcd2797b53152af
 topology.G_delta: Yes mathlib4#2064 b9e46fe101fc897fb2e7edaf0bf1f09ea49eb81a
 topology.alexandroff: Yes mathlib4#4506 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
