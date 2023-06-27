@@ -19581,8 +19581,6 @@ set_theory.game.impartial:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/SetTheory/Game/Impartial.lean
   mathlib4_pr: 5517
   ported: false
@@ -19685,8 +19683,6 @@ set_theory.surreal.basic:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/SetTheory/Surreal/Basic.lean
   mathlib4_pr: 5515
   ported: false
