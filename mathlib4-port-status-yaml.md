@@ -6063,10 +6063,10 @@ category_theory.closed.functor_category:
     repo: leanprover-community/mathlib
 category_theory.closed.ideal:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Closed/Ideal.lean
   mathlib4_pr: 4951
   ported: false
