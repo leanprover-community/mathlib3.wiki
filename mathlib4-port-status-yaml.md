@@ -11681,110 +11681,65 @@ data.rat.star:
     commit: 31c24aa72e7b3e5ed97a8412470e904f82b81004
     repo: leanprover-community/mathlib
 data.rbmap.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Rbmap/Basic.lean
   mathlib4_pr: 5504
-  ported: false
+  ported: true
   source:
     commit: d13b3a4a392ea7273dfa4727dbd1892e26cfd518
     repo: leanprover-community/mathlib
 data.rbmap.default:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Rbmap/Default.lean
   mathlib4_pr: 5504
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 data.rbtree.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Rbtree/Basic.lean
   mathlib4_pr: 5504
-  ported: false
+  ported: true
   source:
     commit: 5cb17dd1617d2dc55eb17777c3dcded3306fadb5
     repo: leanprover-community/mathlib
 data.rbtree.default_lt:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Rbtree/DefaultLt.lean
   mathlib4_pr: 5504
-  ported: false
+  ported: true
   source:
     commit: fcc158e986d4896605e97fb3ad17d5cfed49a242
     repo: leanprover-community/mathlib
 data.rbtree.find:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Rbtree/Find.lean
   mathlib4_pr: 5504
-  ported: false
+  ported: true
   source:
     commit: 8f6fd1b69096c6a587f745d354306c0d46396915
     repo: leanprover-community/mathlib
 data.rbtree.init:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Rbtree/Init.lean
   mathlib4_pr: 5504
-  ported: false
+  ported: true
   source:
     commit: fcc158e986d4896605e97fb3ad17d5cfed49a242
     repo: leanprover-community/mathlib
 data.rbtree.insert:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Rbtree/Insert.lean
   mathlib4_pr: 5504
-  ported: false
+  ported: true
   source:
     commit: 4d4167104581a21259f7f448e1972a63a4546be7
     repo: leanprover-community/mathlib
 data.rbtree.main:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Rbtree/Main.lean
   mathlib4_pr: 5504
-  ported: false
+  ported: true
   source:
     commit: 4d4167104581a21259f7f448e1972a63a4546be7
     repo: leanprover-community/mathlib
 data.rbtree.min_max:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Rbtree/MinMax.lean
   mathlib4_pr: 5504
-  ported: false
+  ported: true
   source:
     commit: 8f6fd1b69096c6a587f745d354306c0d46396915
     repo: leanprover-community/mathlib
@@ -13360,16 +13315,9 @@ group_theory.free_product:
 group_theory.group_action.basic:
   mathlib4_file: Mathlib/GroupTheory/GroupAction/Basic.lean
   mathlib4_pr: 1845
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5497
   ported: true
   source:
-    commit: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
+    commit: d30d31261cdb4d2f5e612eabc3c4bf45556350d5
     repo: leanprover-community/mathlib
 group_theory.group_action.big_operators:
   mathlib4_file: Mathlib/GroupTheory/GroupAction/BigOperators.lean
@@ -13381,16 +13329,9 @@ group_theory.group_action.big_operators:
 group_theory.group_action.conj_act:
   mathlib4_file: Mathlib/GroupTheory/GroupAction/ConjAct.lean
   mathlib4_pr: 1871
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5497
   ported: true
   source:
-    commit: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
+    commit: d30d31261cdb4d2f5e612eabc3c4bf45556350d5
     repo: leanprover-community/mathlib
 group_theory.group_action.defs:
   mathlib4_file: Mathlib/GroupTheory/GroupAction/Defs.lean
@@ -13710,16 +13651,9 @@ group_theory.subgroup.actions:
 group_theory.subgroup.basic:
   mathlib4_file: Mathlib/GroupTheory/Subgroup/Basic.lean
   mathlib4_pr: 1797
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5497
   ported: true
   source:
-    commit: cc67cd75b4e54191e13c2e8d722289a89e67e4fa
+    commit: d30d31261cdb4d2f5e612eabc3c4bf45556350d5
     repo: leanprover-community/mathlib
 group_theory.subgroup.finite:
   mathlib4_file: Mathlib/GroupTheory/Subgroup/Finite.lean
