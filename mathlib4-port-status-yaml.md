@@ -14600,18 +14600,9 @@ linear_algebra.linear_independent:
 linear_algebra.linear_pmap:
   mathlib4_file: Mathlib/LinearAlgebra/LinearPMap.lean
   mathlib4_pr: 2422
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: acff3f
-      name: easy
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5521
   ported: true
   source:
-    commit: 8709a597a377df3433d863887978b3d01a07c587
+    commit: 8b981918a93bc45a8600de608cde7944a80d92b9
     repo: leanprover-community/mathlib
 linear_algebra.matrix.absolute_value:
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/AbsoluteValue.lean

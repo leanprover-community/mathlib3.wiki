@@ -2134,7 +2134,7 @@ linear_algebra.invariant_basis_number: Yes mathlib4#3025 5fd3186f1ec30a75d5f6573
 linear_algebra.isomorphisms: Yes mathlib4#2364 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
 linear_algebra.lagrange: Yes mathlib4#3784 70fd9563a21e7b963887c9360bd29b2393e6225a
 linear_algebra.linear_independent: Yes mathlib4#2436 9d684a893c52e1d6692a504a118bfccbae04feeb
-linear_algebra.linear_pmap: Yes mathlib4#2422 8709a597a377df3433d863887978b3d01a07c587
+linear_algebra.linear_pmap: Yes mathlib4#2422 8b981918a93bc45a8600de608cde7944a80d92b9
 linear_algebra.matrix.absolute_value: Yes mathlib4#3597 ab0a2959c83b06280ef576bc830d4aa5fe8c8e61
 linear_algebra.matrix.adjugate: Yes mathlib4#3554 a99f85220eaf38f14f94e04699943e185a5e1d1a
 linear_algebra.matrix.basis: Yes mathlib4#3691 6c263e4bfc2e6714de30f22178b4d0ca4d149a76
