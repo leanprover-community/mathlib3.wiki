@@ -4109,7 +4109,12 @@ analysis.complex.unit_disc.basic:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 analysis.complex.upper_half_plane.basic:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Complex/UpperHalfPlane/Basic.lean
+  mathlib4_pr: 4335
+  ported: true
+  source:
+    commit: 34d3797325d202bd7250431275bb871133cdb611
+    repo: leanprover-community/mathlib
 analysis.complex.upper_half_plane.functions_bounded_at_infty:
   ported: false
 analysis.complex.upper_half_plane.manifold:
