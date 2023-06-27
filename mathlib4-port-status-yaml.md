@@ -6612,9 +6612,6 @@ category_theory.limits.constructions.over.connected:
     commit: d6814c584384ddf2825ff038e868451a7c956f31
     repo: leanprover-community/mathlib
 category_theory.limits.constructions.over.default:
-  comment:
-    message: do not port default files
-    should_port: false
   ported: false
 category_theory.limits.constructions.over.products:
   mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/Over/Products.lean
@@ -9974,9 +9971,6 @@ data.is_R_or_C.lemmas:
     commit: 468b141b14016d54b479eb7a0fff1e360b7e3cf6
     repo: leanprover-community/mathlib
 data.json:
-  comment:
-    message: is ported to `Mathlib.Lean.Json`
-    should_port: false
   mathlib4_file: Mathlib/Lean/Json.lean
   mathlib4_pr: 4538
   ported: true
@@ -10383,8 +10377,6 @@ data.matrix.reflection:
     commit: 820b22968a2bc4a47ce5cf1d2f36a9ebe52510aa
     repo: leanprover-community/mathlib
 data.mllist:
-  comment:
-    message: probably not needed
   mathlib4_file: Mathlib/Data/ListM/Basic.lean
   mathlib4_pr: 3221
   ported: true
@@ -11691,9 +11683,6 @@ data.rat.star:
     commit: 31c24aa72e7b3e5ed97a8412470e904f82b81004
     repo: leanprover-community/mathlib
 data.rbmap.basic:
-  comment:
-    message: essentially already ported to Std4
-    should_port: false
   labels:
   - color: 006B75
     name: mathlib-port
@@ -11706,9 +11695,6 @@ data.rbmap.basic:
     commit: d13b3a4a392ea7273dfa4727dbd1892e26cfd518
     repo: leanprover-community/mathlib
 data.rbmap.default:
-  comment:
-    message: do not port default files
-    should_port: false
   labels:
   - color: 006B75
     name: mathlib-port
@@ -11721,9 +11707,6 @@ data.rbmap.default:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 data.rbtree.basic:
-  comment:
-    message: essentially already ported to Std4
-    should_port: false
   labels:
   - color: 006B75
     name: mathlib-port
@@ -11736,9 +11719,6 @@ data.rbtree.basic:
     commit: 5cb17dd1617d2dc55eb17777c3dcded3306fadb5
     repo: leanprover-community/mathlib
 data.rbtree.default_lt:
-  comment:
-    message: essentially already ported to Std4
-    should_port: false
   labels:
   - color: 006B75
     name: mathlib-port
@@ -11751,9 +11731,6 @@ data.rbtree.default_lt:
     commit: fcc158e986d4896605e97fb3ad17d5cfed49a242
     repo: leanprover-community/mathlib
 data.rbtree.find:
-  comment:
-    message: essentially already ported to Std4
-    should_port: false
   labels:
   - color: 006B75
     name: mathlib-port
@@ -11766,9 +11743,6 @@ data.rbtree.find:
     commit: 8f6fd1b69096c6a587f745d354306c0d46396915
     repo: leanprover-community/mathlib
 data.rbtree.init:
-  comment:
-    message: essentially already ported to Std4
-    should_port: false
   labels:
   - color: 006B75
     name: mathlib-port
@@ -11781,9 +11755,6 @@ data.rbtree.init:
     commit: fcc158e986d4896605e97fb3ad17d5cfed49a242
     repo: leanprover-community/mathlib
 data.rbtree.insert:
-  comment:
-    message: essentially already ported to Std4
-    should_port: false
   labels:
   - color: 006B75
     name: mathlib-port
@@ -11796,9 +11767,6 @@ data.rbtree.insert:
     commit: 4d4167104581a21259f7f448e1972a63a4546be7
     repo: leanprover-community/mathlib
 data.rbtree.main:
-  comment:
-    message: essentially already ported to Std4
-    should_port: false
   labels:
   - color: 006B75
     name: mathlib-port
@@ -11811,9 +11779,6 @@ data.rbtree.main:
     commit: 4d4167104581a21259f7f448e1972a63a4546be7
     repo: leanprover-community/mathlib
 data.rbtree.min_max:
-  comment:
-    message: essentially already ported to Std4
-    should_port: false
   labels:
   - color: 006B75
     name: mathlib-port
@@ -12288,8 +12253,6 @@ data.set.pointwise.list_of_fn:
     commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
     repo: leanprover-community/mathlib
 data.set.pointwise.smul:
-  comment:
-    message: Only minor fixes to to_additive required
   mathlib4_file: Mathlib/Data/Set/Pointwise/SMul.lean
   mathlib4_pr: 1473
   ported: true
@@ -12416,8 +12379,6 @@ data.string.basic:
     commit: d13b3a4a392ea7273dfa4727dbd1892e26cfd518
     repo: leanprover-community/mathlib
 data.string.defs:
-  comment:
-    message: ad hoc port exists, WIP @chabulhwi
   mathlib4_file: Mathlib/Data/String/Defs.lean
   mathlib4_pr: 66
   ported: true
@@ -19675,8 +19636,6 @@ set_theory.game.ordinal:
     commit: b90e72c7eebbe8de7c8293a80208ea2ba135c834
     repo: leanprover-community/mathlib
 set_theory.game.pgame:
-  comment:
-    message: Contains a local tactic `pgame_wf_tac`
   mathlib4_file: Mathlib/SetTheory/Game/PGame.lean
   mathlib4_pr: 1512
   ported: true
@@ -21520,9 +21479,6 @@ topology.support:
     commit: d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
     repo: leanprover-community/mathlib
 topology.tactic:
-  comment:
-    message: Contains the `continuity` tactic, which is now in `Tactic.Continuity`
-    should_port: false
   mathlib4_file: Mathlib/Topology/Tactic.lean
   mathlib4_pr: 2481
   ported: true
