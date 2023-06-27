@@ -6063,8 +6063,8 @@ category_theory.closed.functor_category:
     repo: leanprover-community/mathlib
 category_theory.closed.ideal:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Closed/Ideal.lean
@@ -14595,6 +14595,13 @@ linear_algebra.linear_independent:
 linear_algebra.linear_pmap:
   mathlib4_file: Mathlib/LinearAlgebra/LinearPMap.lean
   mathlib4_pr: 2422
+  mathlib4_sync_prs:
+  - labels:
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5521
   ported: true
   source:
     commit: 8709a597a377df3433d863887978b3d01a07c587
