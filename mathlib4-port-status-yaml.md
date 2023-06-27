@@ -4110,8 +4110,8 @@ analysis.complex.unit_disc.basic:
     repo: leanprover-community/mathlib
 analysis.complex.upper_half_plane.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Complex/UpperHalfPlane/Basic.lean
@@ -16612,10 +16612,10 @@ number_theory.legendre_symbol.gauss_sum:
     repo: leanprover-community/mathlib
 number_theory.legendre_symbol.jacobi_symbol:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/JacobiSymbol.lean
   mathlib4_pr: 5502
   ported: false
@@ -19411,6 +19411,8 @@ ring_theory.witt_vector.identities:
     name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/RingTheory/WittVector/Identities.lean
   mathlib4_pr: 5527
   ported: false
