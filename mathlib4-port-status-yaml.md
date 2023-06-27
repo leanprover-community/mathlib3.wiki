@@ -2565,10 +2565,6 @@ algebra.order.sub.with_top:
     commit: afdb4fa3b32d41106a4a09b371ce549ad7958abd
     repo: leanprover-community/mathlib
 algebra.order.to_interval_mod:
-  comment:
-    message: 'mathlib4#3388 can be used to help (re-)port the file.
-
-      '
   mathlib4_file: Mathlib/Algebra/Order/ToIntervalMod.lean
   mathlib4_pr: 2148
   ported: true
@@ -3788,8 +3784,6 @@ analysis.calculus.fderiv.add:
     commit: e3fb84046afd187b710170887195d50bada934ee
     repo: leanprover-community/mathlib
 analysis.calculus.fderiv.basic:
-  comment:
-    message: Please do not port without pinging @urkud
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Basic.lean
   mathlib4_pr: 4132
   ported: true
@@ -8791,8 +8785,6 @@ control.monad.writer:
     commit: 9407b03373c8cd201df99d6bc5514fc2db44054f
     repo: leanprover-community/mathlib
 control.random:
-  comment:
-    message: ad hoc port exists
   ported: false
 control.traversable.basic:
   mathlib4_file: Mathlib/Control/Traversable/Basic.lean
@@ -10729,8 +10721,6 @@ data.nat.choose.cast:
     commit: bb168510ef455e9280a152e7f31673cabd3d7496
     repo: leanprover-community/mathlib
 data.nat.choose.central:
-  comment:
-    message: depends on the decide! tactic
   mathlib4_file: Mathlib/Data/Nat/Choose/Central.lean
   mathlib4_pr: 2140
   ported: true
@@ -10983,8 +10973,6 @@ data.nat.prime_fin:
     commit: d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
     repo: leanprover-community/mathlib
 data.nat.prime_norm_num:
-  comment:
-    message: meta code, do not port directly, instead rewrite the tactic
   mathlib4_file: Mathlib/Tactic/NormNum/Prime.lean
   mathlib4_pr: 3892
   ported: true
@@ -11020,8 +11008,6 @@ data.nat.sqrt:
     commit: ba2245edf0c8bb155f1569fd9b9492a9b384cde6
     repo: leanprover-community/mathlib
 data.nat.sqrt_norm_num:
-  comment:
-    message: meta code, do not port directly, instead rewrite the tactic
   mathlib4_file: Mathlib/Data/Nat/SqrtNormNum.lean
   mathlib4_pr: 4678
   ported: true
@@ -11709,10 +11695,10 @@ data.rbmap.basic:
     message: essentially already ported to Std4
     should_port: false
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Rbmap/Basic.lean
   mathlib4_pr: 5504
   ported: false
@@ -11724,10 +11710,10 @@ data.rbmap.default:
     message: do not port default files
     should_port: false
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Rbmap/Default.lean
   mathlib4_pr: 5504
   ported: false
@@ -11739,10 +11725,10 @@ data.rbtree.basic:
     message: essentially already ported to Std4
     should_port: false
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Rbtree/Basic.lean
   mathlib4_pr: 5504
   ported: false
@@ -11754,10 +11740,10 @@ data.rbtree.default_lt:
     message: essentially already ported to Std4
     should_port: false
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Rbtree/DefaultLt.lean
   mathlib4_pr: 5504
   ported: false
@@ -11769,10 +11755,10 @@ data.rbtree.find:
     message: essentially already ported to Std4
     should_port: false
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Rbtree/Find.lean
   mathlib4_pr: 5504
   ported: false
@@ -11784,10 +11770,10 @@ data.rbtree.init:
     message: essentially already ported to Std4
     should_port: false
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Rbtree/Init.lean
   mathlib4_pr: 5504
   ported: false
@@ -11799,10 +11785,10 @@ data.rbtree.insert:
     message: essentially already ported to Std4
     should_port: false
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Rbtree/Insert.lean
   mathlib4_pr: 5504
   ported: false
@@ -11814,10 +11800,10 @@ data.rbtree.main:
     message: essentially already ported to Std4
     should_port: false
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Rbtree/Main.lean
   mathlib4_pr: 5504
   ported: false
@@ -11829,10 +11815,10 @@ data.rbtree.min_max:
     message: essentially already ported to Std4
     should_port: false
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Rbtree/MinMax.lean
   mathlib4_pr: 5504
   ported: false
@@ -14369,11 +14355,6 @@ linear_algebra.charpoly.to_matrix:
     commit: baab5d3091555838751562e6caad33c844bea15e
     repo: leanprover-community/mathlib
 linear_algebra.clifford_algebra.basic:
-  comment:
-    message: 'If porting is challenging, consider whether mathlib3#18179 will help.
-      If everything is easy, then the mathlib3 PR is probably not needed.
-
-      '
   mathlib4_file: Mathlib/LinearAlgebra/CliffordAlgebra/Basic.lean
   mathlib4_pr: 4802
   ported: true
@@ -17624,8 +17605,6 @@ order.hom.basic:
     commit: 62a5626868683c104774de8d85b9855234ac807c
     repo: leanprover-community/mathlib
 order.hom.bounded:
-  comment:
-    message: Blocked by type class issue. Impossible to satisfy the linter
   mathlib4_file: Mathlib/Order/Hom/Bounded.lean
   mathlib4_pr: 888
   ported: true
@@ -19193,9 +19172,6 @@ ring_theory.polynomial.gauss_lemma:
     commit: e3f4be1fcb5376c4948d7f095bec45350bfb9d1a
     repo: leanprover-community/mathlib
 ring_theory.polynomial.hermite.basic:
-  comment:
-    message: Do not port without pinging @lukemantle who is actively developing this
-      new file
   mathlib4_file: Mathlib/RingTheory/Polynomial/Hermite/Basic.lean
   mathlib4_pr: 3967
   ported: true
@@ -19812,16 +19788,10 @@ sorgenfrey_line:
 testing.slim_check.functions:
   ported: false
 testing.slim_check.gen:
-  comment:
-    message: already manually ported
   ported: false
 testing.slim_check.sampleable:
-  comment:
-    message: already manually ported
   ported: false
 testing.slim_check.testable:
-  comment:
-    message: already manually ported
   ported: false
 topology.G_delta:
   mathlib4_file: Mathlib/Topology/GDelta.lean
@@ -21707,11 +21677,6 @@ topology.urysohns_lemma:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 topology.vector_bundle.basic:
-  comment:
-    message: '21 May @hrmacbeth is thinking about a definition that may need to be
-      changed, please wait 1 week
-
-      '
   mathlib4_file: Mathlib/Topology/VectorBundle/Basic.lean
   mathlib4_pr: 4187
   ported: true

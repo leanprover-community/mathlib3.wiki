@@ -403,10 +403,7 @@ algebra.order.sub.basic: Yes mathlib4#936 10b4e499f43088dd3bb7b5796184ad5216648a
 algebra.order.sub.canonical: Yes mathlib4#814 62a5626868683c104774de8d85b9855234ac807c
 algebra.order.sub.defs: Yes mathlib4#732 de29c328903507bb7aff506af9135f4bdaf1849c
 algebra.order.sub.with_top: Yes mathlib4#932 afdb4fa3b32d41106a4a09b371ce549ad7958abd
-algebra.order.to_interval_mod: 'Yes mathlib4#2148 213b0cff7bc5ab6696ee07cceec80829ce42efec
-  mathlib4#3388 can be used to help (re-)port the file.
-
-  '
+algebra.order.to_interval_mod: Yes mathlib4#2148 213b0cff7bc5ab6696ee07cceec80829ce42efec
 algebra.order.upper_lower: Yes mathlib4#2008 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
 algebra.order.with_zero: Yes mathlib4#903 655994e298904d7e5bbd1e18c95defd7b543eb94
 algebra.order.zero_le_one: Yes mathlib4#893 07fee0ca54c320250c98bacf31ca5f288b2bcbe2
@@ -589,7 +586,6 @@ analysis.calculus.dslope: Yes mathlib4#4491 3bce8d800a6f2b8f63fe1e588fd76a9ff4ad
 analysis.calculus.extend_deriv: Yes mathlib4#4562 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.calculus.fderiv.add: Yes mathlib4#4211 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.basic: Yes mathlib4#4132 3a69562db5a458db8322b190ec8d9a8bbd8a5b14
-  Please do not port without pinging @urkud
 analysis.calculus.fderiv.bilinear: Yes mathlib4#4221 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.comp: Yes mathlib4#4184 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.fderiv.equiv: Yes mathlib4#4210 e3fb84046afd187b710170887195d50bada934ee
@@ -1305,7 +1301,7 @@ control.lawful_fix: Yes mathlib4#1739 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 control.monad.basic: Yes mathlib4#752 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 control.monad.cont: Yes mathlib4#4981 d6814c584384ddf2825ff038e868451a7c956f31
 control.monad.writer: Yes mathlib4#4540 9407b03373c8cd201df99d6bc5514fc2db44054f
-control.random: No ad hoc port exists
+control.random: 'No'
 control.traversable.basic: Yes mathlib4#788 1fc36cc9c8264e6e81253f88be7fb2cb6c92d76a
 control.traversable.derive: 'No'
 control.traversable.equiv: Yes mathlib4#1136 706d88f2b8fdfeb0b22796433d7a6c1a010af9f2
@@ -1588,7 +1584,6 @@ data.nat.choose.basic: Yes mathlib4#1073 2f3994e1b117b1e1da49bcfb67334f33460c3ce
 data.nat.choose.bounds: Yes mathlib4#1139 550b58538991c8977703fdeb7c9d51a5aa27df11
 data.nat.choose.cast: Yes mathlib4#2821 bb168510ef455e9280a152e7f31673cabd3d7496
 data.nat.choose.central: Yes mathlib4#2140 0a0ec35061ed9960bf0e7ffb0335f44447b58977
-  depends on the decide! tactic
 data.nat.choose.dvd: Yes mathlib4#1221 966e0cf0685c9cedf8a3283ac69eef4d5f2eaca2
 data.nat.choose.factorization: Yes mathlib4#3158 dc9db541168768af03fe228703e758e649afdbfc
 data.nat.choose.multinomial: Yes mathlib4#2361 2738d2ca56cbc63be80c3bd48e9ed90ad94e947d
@@ -1625,13 +1620,11 @@ data.nat.pow: Yes mathlib4#1050 3e00d81bdcbf77c8188bbd18f5524ddc3ed8cac6
 data.nat.prime: Yes mathlib4#1156 8631e2d5ea77f6c13054d9151d82b83069680cb1
 data.nat.prime_fin: Yes mathlib4#1759 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 data.nat.prime_norm_num: Yes mathlib4#3892 10b4e499f43088dd3bb7b5796184ad5216648ab1
-  meta code, do not port directly, instead rewrite the tactic
 data.nat.psub: Yes mathlib4#806 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 data.nat.set: Yes mathlib4#961 cf9386b56953fb40904843af98b7a80757bbe7f9
 data.nat.size: Yes mathlib4#1140 18a5306c091183ac90884daa9373fa3b178e8607
 data.nat.sqrt: Yes mathlib4#1142 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 data.nat.sqrt_norm_num: Yes mathlib4#4678 ca80c8b003dcb3f7dbe0017d2e951bc687b9ad3f
-  meta code, do not port directly, instead rewrite the tactic
 data.nat.squarefree: Yes mathlib4#4278 3c1368cac4abd5a5cbe44317ba7e87379d51ed88
 data.nat.succ_pred: Yes mathlib4#1480 a2d2e18906e2b62627646b5d5be856e6a642062f
 data.nat.totient: Yes mathlib4#3156 5cc2dfdd3e92f340411acea4427d701dc7ed26f8
@@ -2111,11 +2104,7 @@ linear_algebra.bilinear_form.tensor_product: Yes mathlib4#4233 f0c8bf9245297a541
 linear_algebra.bilinear_map: Yes mathlib4#2434 87c54600fe3cdc7d32ff5b50873ac724d86aef8d
 linear_algebra.charpoly.basic: Yes mathlib4#4251 d3e8e0a0237c10c2627bf52c246b15ff8e7df4c0
 linear_algebra.charpoly.to_matrix: Yes mathlib4#4295 baab5d3091555838751562e6caad33c844bea15e
-linear_algebra.clifford_algebra.basic: 'Yes mathlib4#4802 d46774d43797f5d1f507a63a6e904f7a533ae74a
-  If porting is challenging, consider whether mathlib3#18179 will help. If everything
-  is easy, then the mathlib3 PR is probably not needed.
-
-  '
+linear_algebra.clifford_algebra.basic: Yes mathlib4#4802 d46774d43797f5d1f507a63a6e904f7a533ae74a
 linear_algebra.clifford_algebra.conjugation: Yes mathlib4#5404 34020e531ebc4e8aac6d449d9eecbcd1508ea8d0
 linear_algebra.clifford_algebra.contraction: No mathlib4#5467 70fd9563a21e7b963887c9360bd29b2393e6225a
 linear_algebra.clifford_algebra.equivs: Yes mathlib4#5443 cf7a7252c1989efe5800e0b3cdfeb4228ac6b40e
@@ -2582,8 +2571,7 @@ order.heyting.boundary: Yes mathlib4#844 70d50ecfd4900dd6d328da39ab7ebd516abe402
 order.heyting.hom: Yes mathlib4#2077 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 order.heyting.regular: Yes mathlib4#1269 09597669f02422ed388036273d8848119699c22f
 order.hom.basic: Yes mathlib4#804 62a5626868683c104774de8d85b9855234ac807c
-order.hom.bounded: Yes mathlib4#888 f1a2caaf51ef593799107fe9a8d5e411599f3996 Blocked
-  by type class issue. Impossible to satisfy the linter
+order.hom.bounded: Yes mathlib4#888 f1a2caaf51ef593799107fe9a8d5e411599f3996
 order.hom.complete_lattice: Yes mathlib4#2054 9d684a893c52e1d6692a504a118bfccbae04feeb
 order.hom.lattice: Yes mathlib4#1636 7581030920af3dcb241d1df0e36f6ec8289dd6be
 order.hom.order: Yes mathlib4#1152 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
@@ -2809,7 +2797,6 @@ ring_theory.polynomial.eisenstein.basic: Yes mathlib4#3382 2032a878972d5672e7c27
 ring_theory.polynomial.eisenstein.is_integral: Yes mathlib4#5302 5bfbcca0a7ffdd21cf1682e59106d6c942434a32
 ring_theory.polynomial.gauss_lemma: Yes mathlib4#5069 e3f4be1fcb5376c4948d7f095bec45350bfb9d1a
 ring_theory.polynomial.hermite.basic: Yes mathlib4#3967 938d3db9c278f8a52c0f964a405806f0f2b09b74
-  Do not port without pinging @lukemantle who is actively developing this new file
 ring_theory.polynomial.hermite.gaussian: Yes mathlib4#5006 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 ring_theory.polynomial.opposites: Yes mathlib4#2868 63417e01fbc711beaf25fa73b6edb395c0cfddd0
 ring_theory.polynomial.pochhammer: Yes mathlib4#2733 53b216bcc1146df1c4a0a86877890ea9f1f01589
@@ -2907,9 +2894,9 @@ set_theory.zfc.basic: Yes mathlib4#3334 f0b3759a8ef0bd8239ecdaa5e1089add5feebe1a
 set_theory.zfc.ordinal: Yes mathlib4#3334 98bbc3526516bca903bff09ea10c4206bf079e6b
 sorgenfrey_line: No mathlib4#4978 328375597f2c0dd00522d9c2e5a33b6a6128feeb
 testing.slim_check.functions: 'No'
-testing.slim_check.gen: No already manually ported
-testing.slim_check.sampleable: No already manually ported
-testing.slim_check.testable: No already manually ported
+testing.slim_check.gen: 'No'
+testing.slim_check.sampleable: 'No'
+testing.slim_check.testable: 'No'
 topology.G_delta: Yes mathlib4#2064 b9e46fe101fc897fb2e7edaf0bf1f09ea49eb81a
 topology.alexandroff: Yes mathlib4#4506 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.algebra.affine: Yes mathlib4#2693 717c073262cd9d59b1a1dcda7e8ab570c5b63370
@@ -3174,11 +3161,7 @@ topology.uniform_space.uniform_embedding: Yes mathlib4#2038 195fcd60ff2bfe392543
 topology.unit_interval: Yes mathlib4#2684 f2ce6086713c78a7f880485f7917ea547a215982
 topology.urysohns_bounded: Yes mathlib4#4190 af683b11d1bd89d1e85a03bf1eb5519379aabdc9
 topology.urysohns_lemma: Yes mathlib4#3490 f2ce6086713c78a7f880485f7917ea547a215982
-topology.vector_bundle.basic: 'Yes mathlib4#4187 f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
-  21 May @hrmacbeth is thinking about a definition that may need to be changed, please
-  wait 1 week
-
-  '
+topology.vector_bundle.basic: Yes mathlib4#4187 f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
 topology.vector_bundle.constructions: Yes mathlib4#4207 be2c24f56783935652cefffb4bfca7e4b25d167e
 topology.vector_bundle.hom: No mathlib4#4514 f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
 wiedijk_100_theorems.abel_ruffini: Yes mathlib4#5457 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
