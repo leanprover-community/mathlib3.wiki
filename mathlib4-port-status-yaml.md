@@ -19577,10 +19577,10 @@ set_theory.game.domineering:
   ported: false
 set_theory.game.impartial:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/SetTheory/Game/Impartial.lean
   mathlib4_pr: 5517
   ported: false
@@ -19679,10 +19679,10 @@ set_theory.ordinal.topology:
     repo: leanprover-community/mathlib
 set_theory.surreal.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/SetTheory/Surreal/Basic.lean
   mathlib4_pr: 5515
   ported: false
