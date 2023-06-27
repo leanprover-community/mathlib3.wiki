@@ -19424,14 +19424,10 @@ ring_theory.witt_vector.identities:
   ported: false
 ring_theory.witt_vector.init_tail:
   labels:
-  - color: e899cd
-    name: WIP
   - color: ffee44
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/WittVector/InitTail.lean
   mathlib4_pr: 5520
   ported: false
