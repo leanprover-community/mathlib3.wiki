@@ -14600,6 +14600,10 @@ linear_algebra.linear_pmap:
   mathlib4_pr: 2422
   mathlib4_sync_prs:
   - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: acff3f
+      name: easy
     - color: D4C5F9
       name: mathlib3-pair
     num: 5521
