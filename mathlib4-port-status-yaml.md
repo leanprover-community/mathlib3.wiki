@@ -13081,9 +13081,6 @@ geometry.manifold.cont_mdiff_map:
     commit: 86c29aefdba50b3f33e86e52e3b2f51a0d8f0282
     repo: leanprover-community/mathlib
 geometry.manifold.cont_mdiff_mfderiv:
-  labels:
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Geometry/Manifold/ContMDiffMFDeriv.lean
   mathlib4_pr: 5496
   ported: false
@@ -19424,8 +19421,8 @@ ring_theory.witt_vector.identities:
   ported: false
 ring_theory.witt_vector.init_tail:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/WittVector/InitTail.lean
