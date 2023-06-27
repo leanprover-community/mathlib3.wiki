@@ -11713,8 +11713,6 @@ data.rbmap.basic:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Data/Rbmap/Basic.lean
   mathlib4_pr: 5504
   ported: false
@@ -11730,8 +11728,6 @@ data.rbmap.default:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Data/Rbmap/Default.lean
   mathlib4_pr: 5504
   ported: false
@@ -11747,8 +11743,6 @@ data.rbtree.basic:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Data/Rbtree/Basic.lean
   mathlib4_pr: 5504
   ported: false
@@ -11764,8 +11758,6 @@ data.rbtree.default_lt:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Data/Rbtree/DefaultLt.lean
   mathlib4_pr: 5504
   ported: false
@@ -11781,8 +11773,6 @@ data.rbtree.find:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Data/Rbtree/Find.lean
   mathlib4_pr: 5504
   ported: false
@@ -11798,8 +11788,6 @@ data.rbtree.init:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Data/Rbtree/Init.lean
   mathlib4_pr: 5504
   ported: false
@@ -11815,8 +11803,6 @@ data.rbtree.insert:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Data/Rbtree/Insert.lean
   mathlib4_pr: 5504
   ported: false
@@ -11832,8 +11818,6 @@ data.rbtree.main:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Data/Rbtree/Main.lean
   mathlib4_pr: 5504
   ported: false
@@ -11849,8 +11833,6 @@ data.rbtree.min_max:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Data/Rbtree/MinMax.lean
   mathlib4_pr: 5504
   ported: false
