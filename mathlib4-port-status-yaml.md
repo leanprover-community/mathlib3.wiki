@@ -6062,14 +6062,9 @@ category_theory.closed.functor_category:
     commit: 0caf3701139ef2e69c215717665361cda205a90b
     repo: leanprover-community/mathlib
 category_theory.closed.ideal:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Closed/Ideal.lean
   mathlib4_pr: 4951
-  ported: false
+  ported: true
   source:
     commit: ac3ae212f394f508df43e37aa093722fa9b65d31
     repo: leanprover-community/mathlib

@@ -909,7 +909,7 @@ category_theory.category.ulift: Yes mathlib4#2312 32253a1a1071173b33dc7d6a218cf7
 category_theory.closed.cartesian: Yes mathlib4#4829 239d882c4fb58361ee8b3b39fb2091320edef10a
 category_theory.closed.functor: Yes mathlib4#4922 cea27692b3fdeb328a2ddba6aabf181754543184
 category_theory.closed.functor_category: Yes mathlib4#4686 0caf3701139ef2e69c215717665361cda205a90b
-category_theory.closed.ideal: No mathlib4#4951 ac3ae212f394f508df43e37aa093722fa9b65d31
+category_theory.closed.ideal: Yes mathlib4#4951 ac3ae212f394f508df43e37aa093722fa9b65d31
 category_theory.closed.monoidal: Yes mathlib4#3002 0caf3701139ef2e69c215717665361cda205a90b
 category_theory.closed.types: Yes mathlib4#4918 024a4231815538ac739f52d08dd20a55da0d6b23
 category_theory.closed.zero: Yes mathlib4#4921 70fd9563a21e7b963887c9360bd29b2393e6225a
