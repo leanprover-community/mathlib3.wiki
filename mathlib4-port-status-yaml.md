@@ -16619,8 +16619,8 @@ number_theory.legendre_symbol.gauss_sum:
     repo: leanprover-community/mathlib
 number_theory.legendre_symbol.jacobi_symbol:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/JacobiSymbol.lean
@@ -19404,14 +19404,9 @@ ring_theory.witt_vector.discrete_valuation_ring:
 ring_theory.witt_vector.domain:
   ported: false
 ring_theory.witt_vector.frobenius:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/WittVector/Frobenius.lean
   mathlib4_pr: 4887
-  ported: false
+  ported: true
   source:
     commit: 0723536a0522d24fc2f159a096fb3304bef77472
     repo: leanprover-community/mathlib
