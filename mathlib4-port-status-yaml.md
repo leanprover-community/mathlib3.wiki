@@ -5310,7 +5310,19 @@ analysis.special_functions.gamma.basic:
     commit: cca40788df1b8755d5baf17ab2f27dacc2e17acb
     repo: leanprover-community/mathlib
 analysis.special_functions.gamma.beta:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean
+  mathlib4_pr: 5514
   ported: false
+  source:
+    commit: a3209ddf94136d36e5e5c624b10b2a347cc9d090
+    repo: leanprover-community/mathlib
 analysis.special_functions.gamma.bohr_mollerup:
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Gamma/BohrMollerup.lean
   mathlib4_pr: 5486
