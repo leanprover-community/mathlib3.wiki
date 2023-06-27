@@ -3029,10 +3029,8 @@ algebraic_geometry.elliptic_curve.point:
   ported: false
 algebraic_geometry.elliptic_curve.weierstrass:
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean
