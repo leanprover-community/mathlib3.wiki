@@ -4539,6 +4539,8 @@ analysis.inner_product_space.linear_pmap:
     name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/LinearPMap.lean
   mathlib4_pr: 5523
   ported: false
