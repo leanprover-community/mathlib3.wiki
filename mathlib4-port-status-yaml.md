@@ -654,7 +654,17 @@ algebra.category.fgModule.basic:
     commit: 74403a3b2551b0970855e14ef5e8fd0d6af1bfc2
     repo: leanprover-community/mathlib
 algebra.category.fgModule.limits:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Algebra/Category/FGModuleCat/Limits.lean
+  mathlib4_pr: 5519
   ported: false
+  source:
+    commit: 19a70dceb9dff0994b92d2dd049de7d84d28112b
+    repo: leanprover-community/mathlib
 algebra.char_p.algebra:
   mathlib4_file: Mathlib/Algebra/CharP/Algebra.lean
   mathlib4_pr: 3037
@@ -19471,6 +19481,8 @@ ring_theory.witt_vector.verschiebung:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/RingTheory/WittVector/Verschiebung.lean
   mathlib4_pr: 4897
   ported: false
