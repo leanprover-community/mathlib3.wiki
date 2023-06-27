@@ -5311,10 +5311,10 @@ analysis.special_functions.gamma.basic:
     repo: leanprover-community/mathlib
 analysis.special_functions.gamma.beta:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean
   mathlib4_pr: 5514
   ported: false
@@ -8883,8 +8883,8 @@ data.array.lemmas:
   comment:
     message: port (perhaps already in Std), but in terms of the new Array
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   - color: f99094
@@ -19673,8 +19673,6 @@ set_theory.surreal.basic:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/SetTheory/Surreal/Basic.lean
   mathlib4_pr: 5515
   ported: false
