@@ -13147,6 +13147,8 @@ geometry.manifold.mfderiv:
     repo: leanprover-community/mathlib
 geometry.manifold.partition_of_unity:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -15076,17 +15078,7 @@ linear_algebra.tensor_algebra.grading:
     commit: 2a7ceb0e411e459553a303d48eecdbb8553bd7ed
     repo: leanprover-community/mathlib
 linear_algebra.tensor_algebra.to_tensor_power:
-  labels:
-  - color: cc317c
-    name: help-wanted
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/LinearAlgebra/TensorAlgebra/ToTensorPower.lean
-  mathlib4_pr: 4876
   ported: false
-  source:
-    commit: d97a0c9f7a7efe6d76d652c5a6b7c9c634b70e0a
-    repo: leanprover-community/mathlib
 linear_algebra.tensor_power:
   mathlib4_file: Mathlib/LinearAlgebra/TensorPower.lean
   mathlib4_pr: 4648
@@ -19426,8 +19418,8 @@ ring_theory.witt_vector.domain:
   ported: false
 ring_theory.witt_vector.frobenius:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   - color: E96E5B
@@ -19444,8 +19436,6 @@ ring_theory.witt_vector.identities:
   ported: false
 ring_theory.witt_vector.init_tail:
   labels:
-  - color: cc317c
-    name: help-wanted
   - color: e899cd
     name: WIP
   - color: 006B75
