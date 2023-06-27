@@ -13053,19 +13053,7 @@ geometry.manifold.charted_space:
     commit: 431589bce478b2229eba14b14a283250428217db
     repo: leanprover-community/mathlib
 geometry.manifold.complex:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  - color: 4EC2C4
-    name: new-feature
-  mathlib4_file: Mathlib/Geometry/Manifold/Complex.lean
-  mathlib4_pr: 5498
   ported: false
-  source:
-    commit: f2ce6086713c78a7f880485f7917ea547a215982
-    repo: leanprover-community/mathlib
 geometry.manifold.conformal_groupoid:
   mathlib4_file: Mathlib/Geometry/Manifold/ConformalGroupoid.lean
   mathlib4_pr: 4372
@@ -13142,10 +13130,12 @@ geometry.manifold.partition_of_unity:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Geometry/Manifold/PartitionOfUnity.lean
   mathlib4_pr: 5460
   ported: false
