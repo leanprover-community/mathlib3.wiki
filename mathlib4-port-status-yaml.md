@@ -4534,7 +4534,17 @@ analysis.inner_product_space.lax_milgram:
     commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
     repo: leanprover-community/mathlib
 analysis.inner_product_space.linear_pmap:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Analysis/InnerProductSpace/LinearPMap.lean
+  mathlib4_pr: 5523
   ported: false
+  source:
+    commit: 8b981918a93bc45a8600de608cde7944a80d92b9
+    repo: leanprover-community/mathlib
 analysis.inner_product_space.orientation:
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/Orientation.lean
   mathlib4_pr: 4503
@@ -19585,6 +19595,8 @@ set_theory.game.birthday:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/SetTheory/Game/Birthday.lean
   mathlib4_pr: 5500
   ported: false
