@@ -19669,8 +19669,12 @@ set_theory.ordinal.topology:
     repo: leanprover-community/mathlib
 set_theory.surreal.basic:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/SetTheory/Surreal/Basic.lean
   mathlib4_pr: 5515
   ported: false
