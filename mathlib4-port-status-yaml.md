@@ -19428,10 +19428,12 @@ ring_theory.witt_vector.domain:
   ported: false
 ring_theory.witt_vector.frobenius:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/WittVector/Frobenius.lean
   mathlib4_pr: 4887
   ported: false
