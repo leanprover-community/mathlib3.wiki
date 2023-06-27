@@ -1301,7 +1301,7 @@ control.lawful_fix: Yes mathlib4#1739 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 control.monad.basic: Yes mathlib4#752 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 control.monad.cont: Yes mathlib4#4981 d6814c584384ddf2825ff038e868451a7c956f31
 control.monad.writer: Yes mathlib4#4540 9407b03373c8cd201df99d6bc5514fc2db44054f
-control.random: 'No'
+control.random: Yes mathlib4#218 fdc286cc6967a012f41b87f76dcd2797b53152af
 control.traversable.basic: Yes mathlib4#788 1fc36cc9c8264e6e81253f88be7fb2cb6c92d76a
 control.traversable.derive: 'No'
 control.traversable.equiv: Yes mathlib4#1136 706d88f2b8fdfeb0b22796433d7a6c1a010af9f2
@@ -2857,7 +2857,7 @@ set_theory.cardinal.schroeder_bernstein: Yes mathlib4#1296 1e05171a5e8cf18d98d9c
 set_theory.game.basic: Yes mathlib4#4311 6623e6af705e97002a9054c1c05a980180276fc1
 set_theory.game.birthday: No mathlib4#5500 a347076985674932c0e91da09b9961ed0a79508c
 set_theory.game.domineering: 'No'
-set_theory.game.impartial: 'No'
+set_theory.game.impartial: No mathlib4#5517 2e0975f6a25dd3fbfb9e41556a77f075f6269748
 set_theory.game.nim: 'No'
 set_theory.game.ordinal: Yes mathlib4#5480 b90e72c7eebbe8de7c8293a80208ea2ba135c834
 set_theory.game.pgame: Yes mathlib4#1512 dc9e5ba64653e017743ba5d2c28e42f9f486bf99
@@ -2881,7 +2881,7 @@ sorgenfrey_line: No mathlib4#4978 328375597f2c0dd00522d9c2e5a33b6a6128feeb
 testing.slim_check.functions: 'No'
 testing.slim_check.gen: 'No'
 testing.slim_check.sampleable: 'No'
-testing.slim_check.testable: 'No'
+testing.slim_check.testable: Yes mathlib4#254 fdc286cc6967a012f41b87f76dcd2797b53152af
 topology.G_delta: Yes mathlib4#2064 b9e46fe101fc897fb2e7edaf0bf1f09ea49eb81a
 topology.alexandroff: Yes mathlib4#4506 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 topology.algebra.affine: Yes mathlib4#2693 717c073262cd9d59b1a1dcda7e8ab570c5b63370

@@ -8787,7 +8787,12 @@ control.monad.writer:
     commit: 9407b03373c8cd201df99d6bc5514fc2db44054f
     repo: leanprover-community/mathlib
 control.random:
-  ported: false
+  mathlib4_file: Mathlib/Control/Random.lean
+  mathlib4_pr: 218
+  ported: true
+  source:
+    commit: fdc286cc6967a012f41b87f76dcd2797b53152af
+    repo: leanprover-community/mathlib
 control.traversable.basic:
   mathlib4_file: Mathlib/Control/Traversable/Basic.lean
   mathlib4_pr: 788
@@ -19571,7 +19576,19 @@ set_theory.game.birthday:
 set_theory.game.domineering:
   ported: false
 set_theory.game.impartial:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/SetTheory/Game/Impartial.lean
+  mathlib4_pr: 5517
   ported: false
+  source:
+    commit: 2e0975f6a25dd3fbfb9e41556a77f075f6269748
+    repo: leanprover-community/mathlib
 set_theory.game.nim:
   ported: false
 set_theory.game.ordinal:
@@ -19668,6 +19685,8 @@ set_theory.surreal.basic:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/SetTheory/Surreal/Basic.lean
   mathlib4_pr: 5515
   ported: false
@@ -19707,7 +19726,12 @@ testing.slim_check.gen:
 testing.slim_check.sampleable:
   ported: false
 testing.slim_check.testable:
-  ported: false
+  mathlib4_file: Mathlib/Testing/SlimCheck/Testable.lean
+  mathlib4_pr: 254
+  ported: true
+  source:
+    commit: fdc286cc6967a012f41b87f76dcd2797b53152af
+    repo: leanprover-community/mathlib
 topology.G_delta:
   mathlib4_file: Mathlib/Topology/GDelta.lean
   mathlib4_pr: 2064
