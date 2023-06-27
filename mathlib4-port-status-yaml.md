@@ -19440,7 +19440,17 @@ ring_theory.witt_vector.frobenius_fraction_field:
 ring_theory.witt_vector.identities:
   ported: false
 ring_theory.witt_vector.init_tail:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/WittVector/InitTail.lean
+  mathlib4_pr: 5520
   ported: false
+  source:
+    commit: 0798037604b2d91748f9b43925fb7570a5f3256c
+    repo: leanprover-community/mathlib
 ring_theory.witt_vector.is_poly:
   mathlib4_file: Mathlib/RingTheory/WittVector/IsPoly.lean
   mathlib4_pr: 4851
@@ -19481,8 +19491,6 @@ ring_theory.witt_vector.verschiebung:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/RingTheory/WittVector/Verschiebung.lean
   mathlib4_pr: 4897
   ported: false
