@@ -19401,14 +19401,9 @@ ring_theory.witt_vector.frobenius:
 ring_theory.witt_vector.frobenius_fraction_field:
   ported: false
 ring_theory.witt_vector.identities:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/WittVector/Identities.lean
   mathlib4_pr: 5527
-  ported: false
+  ported: true
   source:
     commit: 0798037604b2d91748f9b43925fb7570a5f3256c
     repo: leanprover-community/mathlib
