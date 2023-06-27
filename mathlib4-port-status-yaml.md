@@ -11708,27 +11708,87 @@ data.rbmap.basic:
   comment:
     message: essentially already ported to Std4
     should_port: false
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Data/Rbmap/Basic.lean
+  mathlib4_pr: 5504
   ported: false
+  source:
+    commit: d13b3a4a392ea7273dfa4727dbd1892e26cfd518
+    repo: leanprover-community/mathlib
 data.rbmap.default:
   comment:
     message: do not port default files
     should_port: false
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Data/Rbmap/Default.lean
+  mathlib4_pr: 5504
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 data.rbtree.basic:
   comment:
     message: essentially already ported to Std4
     should_port: false
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Data/Rbtree/Basic.lean
+  mathlib4_pr: 5504
   ported: false
+  source:
+    commit: 5cb17dd1617d2dc55eb17777c3dcded3306fadb5
+    repo: leanprover-community/mathlib
 data.rbtree.default_lt:
   comment:
     message: essentially already ported to Std4
     should_port: false
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Data/Rbtree/DefaultLt.lean
+  mathlib4_pr: 5504
   ported: false
+  source:
+    commit: fcc158e986d4896605e97fb3ad17d5cfed49a242
+    repo: leanprover-community/mathlib
 data.rbtree.find:
   comment:
     message: essentially already ported to Std4
     should_port: false
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Data/Rbtree/Find.lean
+  mathlib4_pr: 5504
   ported: false
+  source:
+    commit: 8f6fd1b69096c6a587f745d354306c0d46396915
+    repo: leanprover-community/mathlib
 data.rbtree.init:
   comment:
     message: essentially already ported to Std4
@@ -11738,8 +11798,10 @@ data.rbtree.init:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  mathlib4_file: Mathlib/Data/RBTree/Init.lean
-  mathlib4_pr: 5479
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Data/Rbtree/Init.lean
+  mathlib4_pr: 5504
   ported: false
   source:
     commit: fcc158e986d4896605e97fb3ad17d5cfed49a242
@@ -11748,17 +11810,53 @@ data.rbtree.insert:
   comment:
     message: essentially already ported to Std4
     should_port: false
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Data/Rbtree/Insert.lean
+  mathlib4_pr: 5504
   ported: false
+  source:
+    commit: 4d4167104581a21259f7f448e1972a63a4546be7
+    repo: leanprover-community/mathlib
 data.rbtree.main:
   comment:
     message: essentially already ported to Std4
     should_port: false
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Data/Rbtree/Main.lean
+  mathlib4_pr: 5504
   ported: false
+  source:
+    commit: 4d4167104581a21259f7f448e1972a63a4546be7
+    repo: leanprover-community/mathlib
 data.rbtree.min_max:
   comment:
     message: essentially already ported to Std4
     should_port: false
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Data/Rbtree/MinMax.lean
+  mathlib4_pr: 5504
   ported: false
+  source:
+    commit: 8f6fd1b69096c6a587f745d354306c0d46396915
+    repo: leanprover-community/mathlib
 data.real.basic:
   mathlib4_file: Mathlib/Data/Real/Basic.lean
   mathlib4_pr: 1514
@@ -13328,8 +13426,8 @@ group_theory.group_action.basic:
   mathlib4_pr: 1845
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5497
@@ -13349,8 +13447,8 @@ group_theory.group_action.conj_act:
   mathlib4_pr: 1871
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5497
@@ -13678,8 +13776,8 @@ group_theory.subgroup.basic:
   mathlib4_pr: 1797
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5497
