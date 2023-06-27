@@ -19733,15 +19733,7 @@ set_theory.zfc.ordinal:
     commit: 98bbc3526516bca903bff09ea10c4206bf079e6b
     repo: leanprover-community/mathlib
 sorgenfrey_line:
-  labels:
-  - color: f99094
-    name: merge-conflict
-  mathlib4_file: Counterexamples/SorgenfreyLine.lean
-  mathlib4_pr: 4978
   ported: false
-  source:
-    commit: 328375597f2c0dd00522d9c2e5a33b6a6128feeb
-    repo: leanprover-community/mathlib
 testing.slim_check.functions:
   ported: false
 testing.slim_check.gen:

@@ -2877,7 +2877,7 @@ set_theory.surreal.basic: 'No'
 set_theory.surreal.dyadic: 'No'
 set_theory.zfc.basic: Yes mathlib4#3334 f0b3759a8ef0bd8239ecdaa5e1089add5feebe1a
 set_theory.zfc.ordinal: Yes mathlib4#3334 98bbc3526516bca903bff09ea10c4206bf079e6b
-sorgenfrey_line: No mathlib4#4978 328375597f2c0dd00522d9c2e5a33b6a6128feeb
+sorgenfrey_line: 'No'
 testing.slim_check.functions: 'No'
 testing.slim_check.gen: 'No'
 testing.slim_check.sampleable: 'No'
