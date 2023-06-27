@@ -13061,12 +13061,10 @@ geometry.manifold.charted_space:
     repo: leanprover-community/mathlib
 geometry.manifold.complex:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   - color: 4EC2C4
     name: new-feature
   mathlib4_file: Mathlib/Geometry/Manifold/Complex.lean
@@ -19446,6 +19444,8 @@ ring_theory.witt_vector.identities:
   ported: false
 ring_theory.witt_vector.init_tail:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: e899cd
     name: WIP
   - color: 006B75
