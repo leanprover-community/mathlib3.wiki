@@ -5310,17 +5310,7 @@ analysis.special_functions.gamma.basic:
     commit: cca40788df1b8755d5baf17ab2f27dacc2e17acb
     repo: leanprover-community/mathlib
 analysis.special_functions.gamma.beta:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean
-  mathlib4_pr: 5514
   ported: false
-  source:
-    commit: a3209ddf94136d36e5e5c624b10b2a347cc9d090
-    repo: leanprover-community/mathlib
 analysis.special_functions.gamma.bohr_mollerup:
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Gamma/BohrMollerup.lean
   mathlib4_pr: 5486
@@ -6614,6 +6604,8 @@ category_theory.limits.constructions.limits_of_products_and_equalizers:
   source:
     commit: c3019c79074b0619edb4b27553a91b2e82242395
     repo: leanprover-community/mathlib
+category_theory.limits.constructions.over.basic:
+  ported: false
 category_theory.limits.constructions.over.connected:
   mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/Over/Connected.lean
   mathlib4_pr: 2831
@@ -6621,8 +6613,6 @@ category_theory.limits.constructions.over.connected:
   source:
     commit: d6814c584384ddf2825ff038e868451a7c956f31
     repo: leanprover-community/mathlib
-category_theory.limits.constructions.over.default:
-  ported: false
 category_theory.limits.constructions.over.products:
   mathlib4_file: Mathlib/CategoryTheory/Limits/Constructions/Over/Products.lean
   mathlib4_pr: 4046

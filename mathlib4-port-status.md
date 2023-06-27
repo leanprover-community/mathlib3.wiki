@@ -803,7 +803,7 @@ analysis.special_functions.exp: Yes mathlib4#3988 ba5ff5ad5d120fb0ef094ad2994967
 analysis.special_functions.exp_deriv: Yes mathlib4#4651 6a5c85000ab93fe5dcfdf620676f614ba8e18c26
 analysis.special_functions.exponential: Yes mathlib4#4713 e1a18cad9cd462973d760af7de36b05776b8811c
 analysis.special_functions.gamma.basic: Yes mathlib4#5042 cca40788df1b8755d5baf17ab2f27dacc2e17acb
-analysis.special_functions.gamma.beta: No mathlib4#5514 a3209ddf94136d36e5e5c624b10b2a347cc9d090
+analysis.special_functions.gamma.beta: 'No'
 analysis.special_functions.gamma.bohr_mollerup: Yes mathlib4#5486 a3209ddf94136d36e5e5c624b10b2a347cc9d090
 analysis.special_functions.gaussian: Yes mathlib4#5370 7982767093ae38cba236487f9c9dd9cd99f63c16
 analysis.special_functions.improper_integrals: Yes mathlib4#4928 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
@@ -990,8 +990,8 @@ category_theory.limits.constructions.finite_products_of_binary_products: Yes mat
   ac3ae212f394f508df43e37aa093722fa9b65d31
 category_theory.limits.constructions.limits_of_products_and_equalizers: Yes mathlib4#2764
   c3019c79074b0619edb4b27553a91b2e82242395
+category_theory.limits.constructions.over.basic: 'No'
 category_theory.limits.constructions.over.connected: Yes mathlib4#2831 d6814c584384ddf2825ff038e868451a7c956f31
-category_theory.limits.constructions.over.default: 'No'
 category_theory.limits.constructions.over.products: Yes mathlib4#4046 ac3ae212f394f508df43e37aa093722fa9b65d31
 category_theory.limits.constructions.pullbacks: Yes mathlib4#2658 cd7a8a184d7c5635e30083eabc4baf5589c30b7a
 category_theory.limits.constructions.weakly_initial: Yes mathlib4#3627 239d882c4fb58361ee8b3b39fb2091320edef10a
