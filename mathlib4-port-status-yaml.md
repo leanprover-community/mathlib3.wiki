@@ -19402,12 +19402,14 @@ ring_theory.witt_vector.frobenius_fraction_field:
   ported: false
 ring_theory.witt_vector.identities:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   - color: f99094
     name: merge-conflict
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/WittVector/Identities.lean
   mathlib4_pr: 5527
   ported: false
