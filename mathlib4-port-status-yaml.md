@@ -5315,8 +5315,6 @@ analysis.special_functions.gamma.beta:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean
   mathlib4_pr: 5514
   ported: false
