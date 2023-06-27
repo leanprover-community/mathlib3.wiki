@@ -13053,7 +13053,12 @@ geometry.manifold.charted_space:
     commit: 431589bce478b2229eba14b14a283250428217db
     repo: leanprover-community/mathlib
 geometry.manifold.complex:
-  ported: false
+  mathlib4_file: Mathlib/Geometry/Manifold/Complex.lean
+  mathlib4_pr: 5498
+  ported: true
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 geometry.manifold.conformal_groupoid:
   mathlib4_file: Mathlib/Geometry/Manifold/ConformalGroupoid.lean
   mathlib4_pr: 4372
@@ -13134,8 +13139,6 @@ geometry.manifold.partition_of_unity:
     name: delegated
   - color: 006B75
     name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Geometry/Manifold/PartitionOfUnity.lean
   mathlib4_pr: 5460
   ported: false
@@ -15172,14 +15175,10 @@ logic.equiv.array:
   comment:
     message: port, but rewrite in terms of the new array
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: e899cd
-    name: WIP
-  - color: c5c5c5
-    name: please-adopt
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Logic/Equiv/Array.lean
   mathlib4_pr: 1733
   ported: false
@@ -19427,8 +19426,12 @@ ring_theory.witt_vector.init_tail:
   labels:
   - color: e899cd
     name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/WittVector/InitTail.lean
   mathlib4_pr: 5520
   ported: false
