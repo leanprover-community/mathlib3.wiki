@@ -4534,16 +4534,9 @@ analysis.inner_product_space.lax_milgram:
     commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
     repo: leanprover-community/mathlib
 analysis.inner_product_space.linear_pmap:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/LinearPMap.lean
   mathlib4_pr: 5523
-  ported: false
+  ported: true
   source:
     commit: 8b981918a93bc45a8600de608cde7944a80d92b9
     repo: leanprover-community/mathlib
@@ -13061,10 +13054,10 @@ geometry.manifold.charted_space:
     repo: leanprover-community/mathlib
 geometry.manifold.complex:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   - color: 4EC2C4
     name: new-feature
   mathlib4_file: Mathlib/Geometry/Manifold/Complex.lean
@@ -13153,8 +13146,6 @@ geometry.manifold.partition_of_unity:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Geometry/Manifold/PartitionOfUnity.lean
   mathlib4_pr: 5460
   ported: false
@@ -15078,7 +15069,17 @@ linear_algebra.tensor_algebra.grading:
     commit: 2a7ceb0e411e459553a303d48eecdbb8553bd7ed
     repo: leanprover-community/mathlib
 linear_algebra.tensor_algebra.to_tensor_power:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/TensorAlgebra/ToTensorPower.lean
+  mathlib4_pr: 4876
   ported: false
+  source:
+    commit: d97a0c9f7a7efe6d76d652c5a6b7c9c634b70e0a
+    repo: leanprover-community/mathlib
 linear_algebra.tensor_power:
   mathlib4_file: Mathlib/LinearAlgebra/TensorPower.lean
   mathlib4_pr: 4648
@@ -19422,8 +19423,6 @@ ring_theory.witt_vector.frobenius:
     name: delegated
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/WittVector/Frobenius.lean
   mathlib4_pr: 4887
   ported: false
