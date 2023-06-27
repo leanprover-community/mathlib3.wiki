@@ -4535,8 +4535,6 @@ analysis.inner_product_space.lax_milgram:
     repo: leanprover-community/mathlib
 analysis.inner_product_space.linear_pmap:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: bfd4f2
     name: delegated
   - color: 006B75
