@@ -16611,17 +16611,7 @@ number_theory.legendre_symbol.gauss_sum:
     commit: e3f4be1fcb5376c4948d7f095bec45350bfb9d1a
     repo: leanprover-community/mathlib
 number_theory.legendre_symbol.jacobi_symbol:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/JacobiSymbol.lean
-  mathlib4_pr: 5502
   ported: false
-  source:
-    commit: 74a27133cf29446a0983779e37c8f829a85368f3
-    repo: leanprover-community/mathlib
 number_theory.legendre_symbol.mul_character:
   mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/MulCharacter.lean
   mathlib4_pr: 2994

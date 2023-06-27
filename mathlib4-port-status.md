@@ -2424,7 +2424,7 @@ number_theory.legendre_symbol.add_character: Yes mathlib4#5397 0723536a0522d24fc
 number_theory.legendre_symbol.basic: Yes mathlib4#5197 5b2fe80501ff327b9109fb09b7cc8c325cd0d7d9
 number_theory.legendre_symbol.gauss_eisenstein_lemmas: Yes mathlib4#5492 c471da714c044131b90c133701e51b877c246677
 number_theory.legendre_symbol.gauss_sum: Yes mathlib4#5419 e3f4be1fcb5376c4948d7f095bec45350bfb9d1a
-number_theory.legendre_symbol.jacobi_symbol: No mathlib4#5502 74a27133cf29446a0983779e37c8f829a85368f3
+number_theory.legendre_symbol.jacobi_symbol: 'No'
 number_theory.legendre_symbol.mul_character: Yes mathlib4#2994 f0c8bf9245297a541f468be517f1bde6195105e9
 number_theory.legendre_symbol.norm_num: 'No'
 number_theory.legendre_symbol.quadratic_char.basic: Yes mathlib4#5175 5b2fe80501ff327b9109fb09b7cc8c325cd0d7d9
