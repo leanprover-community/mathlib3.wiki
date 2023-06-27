@@ -2833,8 +2833,8 @@ ring_theory.witt_vector.discrete_valuation_ring: 'No'
 ring_theory.witt_vector.domain: 'No'
 ring_theory.witt_vector.frobenius: Yes mathlib4#4887 0723536a0522d24fc2f159a096fb3304bef77472
 ring_theory.witt_vector.frobenius_fraction_field: 'No'
-ring_theory.witt_vector.identities: 'No'
-ring_theory.witt_vector.init_tail: No mathlib4#5520 0798037604b2d91748f9b43925fb7570a5f3256c
+ring_theory.witt_vector.identities: No mathlib4#5527 0798037604b2d91748f9b43925fb7570a5f3256c
+ring_theory.witt_vector.init_tail: Yes mathlib4#5520 0798037604b2d91748f9b43925fb7570a5f3256c
 ring_theory.witt_vector.is_poly: Yes mathlib4#4851 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
 ring_theory.witt_vector.isocrystal: 'No'
 ring_theory.witt_vector.mul_coeff: 'No'
