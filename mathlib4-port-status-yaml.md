@@ -13130,8 +13130,6 @@ geometry.manifold.mfderiv:
     repo: leanprover-community/mathlib
 geometry.manifold.partition_of_unity:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: bfd4f2
     name: delegated
   - color: 006B75
@@ -15171,17 +15169,7 @@ logic.encodable.lattice:
 logic.equiv.array:
   comment:
     message: port, but rewrite in terms of the new array
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Logic/Equiv/Array.lean
-  mathlib4_pr: 1733
   ported: false
-  source:
-    commit: 1126441d6bccf98c81214a0780c73d499f6721fe
-    repo: leanprover-community/mathlib
 logic.equiv.basic:
   mathlib4_file: Mathlib/Logic/Equiv/Basic.lean
   mathlib4_pr: 631
