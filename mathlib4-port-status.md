@@ -1660,7 +1660,6 @@ data.pnat.xgcd: Yes mathlib4#1408 6afc9b06856ad973f6a2619e3e8a0a8d537a58f2
 data.polynomial.algebra_map: Yes mathlib4#2822 e064a7bf82ad94c3c17b5128bbd860d1ec34874e
 data.polynomial.basic: Yes mathlib4#2620 949dc57e616a621462062668c9f39e4e17b64b69
 data.polynomial.cancel_leads: Yes mathlib4#2730 70fd9563a21e7b963887c9360bd29b2393e6225a
-  Relies on `compute_degree_le` tactic which is not yet implemented
 data.polynomial.cardinal: Yes mathlib4#2627 62c0a4ef1441edb463095ea02a06e87f3dfe135c
 data.polynomial.coeff: Yes mathlib4#2624 2651125b48fc5c170ab1111afd0817c903b1fc6c
 data.polynomial.degree.card_pow_degree: Yes mathlib4#3134 85d9f2189d9489f9983c0d01536575b0233bd305

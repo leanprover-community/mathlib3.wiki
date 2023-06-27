@@ -11259,8 +11259,6 @@ data.polynomial.basic:
     commit: 949dc57e616a621462062668c9f39e4e17b64b69
     repo: leanprover-community/mathlib
 data.polynomial.cancel_leads:
-  comment:
-    message: Relies on `compute_degree_le` tactic which is not yet implemented
   mathlib4_file: Mathlib/Data/Polynomial/CancelLeads.lean
   mathlib4_pr: 2730
   ported: true
