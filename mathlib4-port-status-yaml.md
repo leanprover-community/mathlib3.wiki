@@ -19500,7 +19500,12 @@ ring_theory.witt_vector.teichmuller:
 ring_theory.witt_vector.truncated:
   ported: false
 ring_theory.witt_vector.verschiebung:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/WittVector/Verschiebung.lean
+  mathlib4_pr: 4897
+  ported: true
+  source:
+    commit: 32b08ef840dd25ca2e47e035c5da03ce16d2dc3c
+    repo: leanprover-community/mathlib
 ring_theory.witt_vector.witt_polynomial:
   mathlib4_file: Mathlib/RingTheory/WittVector/WittPolynomial.lean
   mathlib4_pr: 3355
