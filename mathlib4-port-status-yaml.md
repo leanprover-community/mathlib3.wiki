@@ -15169,7 +15169,12 @@ logic.encodable.lattice:
 logic.equiv.array:
   comment:
     message: port, but rewrite in terms of the new array
-  ported: false
+  mathlib4_file: Mathlib/Logic/Equiv/Array.lean
+  mathlib4_pr: 1733
+  ported: true
+  source:
+    commit: 1126441d6bccf98c81214a0780c73d499f6721fe
+    repo: leanprover-community/mathlib
 logic.equiv.basic:
   mathlib4_file: Mathlib/Logic/Equiv/Basic.lean
   mathlib4_pr: 631
