@@ -2873,7 +2873,7 @@ set_theory.ordinal.natural_ops: Yes mathlib4#2353 740acc0e6f9adf4423f92a485d0456
 set_theory.ordinal.notation: Yes mathlib4#2470 b67044ba53af18680e1dd246861d9584e968495d
 set_theory.ordinal.principal: Yes mathlib4#2442 9b2660e1b25419042c8da10bf411aa3c67f14383
 set_theory.ordinal.topology: Yes mathlib4#2342 740acc0e6f9adf4423f92a485d0456fc271482da
-set_theory.surreal.basic: 'No'
+set_theory.surreal.basic: No mathlib4#5515 ee02a30e209a2a77b93eac1254e8c66e76192f54
 set_theory.surreal.dyadic: 'No'
 set_theory.zfc.basic: Yes mathlib4#3334 f0b3759a8ef0bd8239ecdaa5e1089add5feebe1a
 set_theory.zfc.ordinal: Yes mathlib4#3334 98bbc3526516bca903bff09ea10c4206bf079e6b

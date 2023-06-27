@@ -19668,7 +19668,15 @@ set_theory.ordinal.topology:
     commit: 740acc0e6f9adf4423f92a485d0456fc271482da
     repo: leanprover-community/mathlib
 set_theory.surreal.basic:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/SetTheory/Surreal/Basic.lean
+  mathlib4_pr: 5515
   ported: false
+  source:
+    commit: ee02a30e209a2a77b93eac1254e8c66e76192f54
+    repo: leanprover-community/mathlib
 set_theory.surreal.dyadic:
   ported: false
 set_theory.zfc.basic:
