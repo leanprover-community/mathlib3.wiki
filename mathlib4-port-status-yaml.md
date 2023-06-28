@@ -11542,8 +11542,8 @@ data.qpf.multivariate.basic:
     repo: leanprover-community/mathlib
 data.qpf.multivariate.constructions.cofix:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   - color: 33DBEC
@@ -15838,8 +15838,8 @@ measure_theory.integral.average:
   mathlib4_pr: 4709
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: f9d0c4
+      name: awaiting-author
     - color: D4C5F9
       name: mathlib3-pair
     num: 5326
@@ -19468,8 +19468,8 @@ ring_theory.witt_vector.teichmuller:
     repo: leanprover-community/mathlib
 ring_theory.witt_vector.truncated:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/WittVector/Truncated.lean
