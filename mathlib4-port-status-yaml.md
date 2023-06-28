@@ -19442,7 +19442,12 @@ ring_theory.witt_vector.basic:
     commit: 9556784a5b84697562e9c6acb40500d4a82e675a
     repo: leanprover-community/mathlib
 ring_theory.witt_vector.compare:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/WittVector/Compare.lean
+  mathlib4_pr: 5555
+  ported: true
+  source:
+    commit: 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
+    repo: leanprover-community/mathlib
 ring_theory.witt_vector.defs:
   mathlib4_file: Mathlib/RingTheory/WittVector/Defs.lean
   mathlib4_pr: 4687
