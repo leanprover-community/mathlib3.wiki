@@ -13047,6 +13047,8 @@ geometry.manifold.algebra.monoid:
     repo: leanprover-community/mathlib
 geometry.manifold.algebra.smooth_functions:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: f99094
     name: merge-conflict
   mathlib4_file: Mathlib/Geometry/Manifold/Algebra/SmoothFunctions.lean
@@ -13106,8 +13108,8 @@ geometry.manifold.cont_mdiff_map:
     repo: leanprover-community/mathlib
 geometry.manifold.cont_mdiff_mfderiv:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Geometry/Manifold/ContMDiffMFDeriv.lean
@@ -14445,6 +14447,8 @@ linear_algebra.exterior_algebra.basic:
     repo: leanprover-community/mathlib
 linear_algebra.exterior_algebra.grading:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: f99094
     name: merge-conflict
   mathlib4_file: Mathlib/LinearAlgebra/ExteriorAlgebra/Grading.lean
@@ -19488,8 +19492,6 @@ ring_theory.witt_vector.mul_coeff:
     name: delegated
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/WittVector/MulCoeff.lean
   mathlib4_pr: 5554
   ported: false
