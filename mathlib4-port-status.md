@@ -2827,7 +2827,7 @@ ring_theory.valuation.ramification_group: Yes mathlib4#5351 88b76e4c78d85d9ac31d
 ring_theory.valuation.valuation_ring: Yes mathlib4#4720 c163ec99dfc664628ca15d215fce0a5b9c265b68
 ring_theory.valuation.valuation_subring: Yes mathlib4#4791 2196ab363eb097c008d4497125e0dde23fb36db2
 ring_theory.witt_vector.basic: Yes mathlib4#4688 9556784a5b84697562e9c6acb40500d4a82e675a
-ring_theory.witt_vector.compare: No mathlib4#5555 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
+ring_theory.witt_vector.compare: 'No'
 ring_theory.witt_vector.defs: Yes mathlib4#4687 f1944b30c97c5eb626e498307dec8b022a05bd0a
 ring_theory.witt_vector.discrete_valuation_ring: Yes mathlib4#5557 c163ec99dfc664628ca15d215fce0a5b9c265b68
 ring_theory.witt_vector.domain: Yes mathlib4#5533 b1d911acd60ab198808e853292106ee352b648ea

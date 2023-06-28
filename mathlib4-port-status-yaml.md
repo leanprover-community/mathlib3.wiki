@@ -19442,17 +19442,7 @@ ring_theory.witt_vector.basic:
     commit: 9556784a5b84697562e9c6acb40500d4a82e675a
     repo: leanprover-community/mathlib
 ring_theory.witt_vector.compare:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/RingTheory/WittVector/Compare.lean
-  mathlib4_pr: 5555
   ported: false
-  source:
-    commit: 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
-    repo: leanprover-community/mathlib
 ring_theory.witt_vector.defs:
   mathlib4_file: Mathlib/RingTheory/WittVector/Defs.lean
   mathlib4_pr: 4687
