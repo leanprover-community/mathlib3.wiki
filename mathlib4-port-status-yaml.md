@@ -4140,17 +4140,7 @@ analysis.complex.upper_half_plane.functions_bounded_at_infty:
 analysis.complex.upper_half_plane.manifold:
   ported: false
 analysis.complex.upper_half_plane.metric:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean
-  mathlib4_pr: 5544
   ported: false
-  source:
-    commit: caa58cbf5bfb7f81ccbaca4e8b8ac4bc2b39cc1c
-    repo: leanprover-community/mathlib
 analysis.complex.upper_half_plane.topology:
   mathlib4_file: Mathlib/Analysis/Complex/UpperHalfPlane/Topology.lean
   mathlib4_pr: 5530
