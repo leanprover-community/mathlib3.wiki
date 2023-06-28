@@ -234,7 +234,19 @@ algebra.big_operators.norm_num:
     message: '@Vierkantor work in progress on `norm_num-bigop` branch
 
       '
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 33DBEC
+    name: meta
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Tactic/NormNum/BigOperators.lean
+  mathlib4_pr: 4350
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 algebra.big_operators.option:
   mathlib4_file: Mathlib/Algebra/BigOperators/Option.lean
   mathlib4_pr: 1653
@@ -4486,8 +4498,6 @@ analysis.fourier.riemann_lebesgue_lemma:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/Fourier/RiemannLebesgueLemma.lean
   mathlib4_pr: 4950
   ported: false

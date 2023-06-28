@@ -67,8 +67,8 @@ algebra.big_operators.intervals: Yes mathlib4#1901 f7fc89d5d5ff1db2d1242c7bb0e90
 algebra.big_operators.multiset.basic: Yes mathlib4#1526 6c5f73fd6f6cc83122788a80a27cdd54663609f4
 algebra.big_operators.multiset.lemmas: Yes mathlib4#1536 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 algebra.big_operators.nat_antidiagonal: Yes mathlib4#1656 008205aa645b3f194c1da47025c5f110c8406eab
-algebra.big_operators.norm_num: 'No @Vierkantor work in progress on `norm_num-bigop`
-  branch
+algebra.big_operators.norm_num: 'No mathlib4#4350 70fd9563a21e7b963887c9360bd29b2393e6225a
+  @Vierkantor work in progress on `norm_num-bigop` branch
 
   '
 algebra.big_operators.option: Yes mathlib4#1653 008205aa645b3f194c1da47025c5f110c8406eab
