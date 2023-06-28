@@ -2470,7 +2470,7 @@ number_theory.sum_two_squares: Yes mathlib4#5487 5b2fe80501ff327b9109fb09b7cc8c3
 number_theory.von_mangoldt: Yes mathlib4#4494 c946d6097a6925ad16d7ec55677bbc977f9846de
 number_theory.well_approximable: Yes mathlib4#5255 f0c8bf9245297a541f468be517f1bde6195105e9
 number_theory.wilson: Yes mathlib4#4970 c471da714c044131b90c133701e51b877c246677
-number_theory.zeta_function: 'No'
+number_theory.zeta_function: No mathlib4#5556 57f9349f2fe19d2de7207e99b0341808d977cdcf
 number_theory.zeta_values: Yes mathlib4#5300 f0c8bf9245297a541f468be517f1bde6195105e9
 number_theory.zsqrtd.basic: Yes mathlib4#3034 e8638a0fcaf73e4500469f368ef9494e495099b3
 number_theory.zsqrtd.gaussian_int: Yes mathlib4#5134 5b2fe80501ff327b9109fb09b7cc8c325cd0d7d9
@@ -2827,7 +2827,7 @@ ring_theory.valuation.ramification_group: Yes mathlib4#5351 88b76e4c78d85d9ac31d
 ring_theory.valuation.valuation_ring: Yes mathlib4#4720 c163ec99dfc664628ca15d215fce0a5b9c265b68
 ring_theory.valuation.valuation_subring: Yes mathlib4#4791 2196ab363eb097c008d4497125e0dde23fb36db2
 ring_theory.witt_vector.basic: Yes mathlib4#4688 9556784a5b84697562e9c6acb40500d4a82e675a
-ring_theory.witt_vector.compare: 'No'
+ring_theory.witt_vector.compare: No mathlib4#5555 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
 ring_theory.witt_vector.defs: Yes mathlib4#4687 f1944b30c97c5eb626e498307dec8b022a05bd0a
 ring_theory.witt_vector.discrete_valuation_ring: 'No'
 ring_theory.witt_vector.domain: Yes mathlib4#5533 b1d911acd60ab198808e853292106ee352b648ea

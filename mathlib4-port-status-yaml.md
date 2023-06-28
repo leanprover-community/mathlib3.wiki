@@ -16958,7 +16958,17 @@ number_theory.wilson:
     commit: c471da714c044131b90c133701e51b877c246677
     repo: leanprover-community/mathlib
 number_theory.zeta_function:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/NumberTheory/ZetaFunction.lean
+  mathlib4_pr: 5556
   ported: false
+  source:
+    commit: 57f9349f2fe19d2de7207e99b0341808d977cdcf
+    repo: leanprover-community/mathlib
 number_theory.zeta_values:
   mathlib4_file: Mathlib/NumberTheory/ZetaValues.lean
   mathlib4_pr: 5300
@@ -19437,7 +19447,17 @@ ring_theory.witt_vector.basic:
     commit: 9556784a5b84697562e9c6acb40500d4a82e675a
     repo: leanprover-community/mathlib
 ring_theory.witt_vector.compare:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/WittVector/Compare.lean
+  mathlib4_pr: 5555
   ported: false
+  source:
+    commit: 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
+    repo: leanprover-community/mathlib
 ring_theory.witt_vector.defs:
   mathlib4_file: Mathlib/RingTheory/WittVector/Defs.lean
   mathlib4_pr: 4687
