@@ -468,7 +468,7 @@ algebraic_geometry.Gamma_Spec_adjunction: Yes mathlib4#5079 d39590fc8728fbf67432
 algebraic_geometry.Scheme: Yes mathlib4#5040 06c75afebd8b612d3b20fe836424298f2387ca53
 algebraic_geometry.Spec: Yes mathlib4#4599 f0c8bf9245297a541f468be517f1bde6195105e9
 algebraic_geometry.elliptic_curve.point: 'No'
-algebraic_geometry.elliptic_curve.weierstrass: 'No'
+algebraic_geometry.elliptic_curve.weierstrass: Yes mathlib4#5294 e2e7f2ac359e7514e4d40061d7c08bb69487ba4e
 algebraic_geometry.function_field: 'No'
 algebraic_geometry.gluing: No mathlib4#5446 533f62f4dd62a5aad24a04326e6e787c8f7e98b1
 algebraic_geometry.limits: 'No'

@@ -3028,7 +3028,12 @@ algebraic_geometry.Spec:
 algebraic_geometry.elliptic_curve.point:
   ported: false
 algebraic_geometry.elliptic_curve.weierstrass:
-  ported: false
+  mathlib4_file: Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean
+  mathlib4_pr: 5294
+  ported: true
+  source:
+    commit: e2e7f2ac359e7514e4d40061d7c08bb69487ba4e
+    repo: leanprover-community/mathlib
 algebraic_geometry.function_field:
   ported: false
 algebraic_geometry.gluing:
