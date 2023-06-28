@@ -2438,7 +2438,7 @@ number_theory.liouville.measure: Yes mathlib4#4613 fd5edc43dc4f10b85abfe544b88f8
 number_theory.liouville.residual: Yes mathlib4#4592 32b08ef840dd25ca2e47e035c5da03ce16d2dc3c
 number_theory.lucas_lehmer: Yes mathlib4#2988 10b4e499f43088dd3bb7b5796184ad5216648ab1
 number_theory.lucas_primality: Yes mathlib4#3166 70fd9563a21e7b963887c9360bd29b2393e6225a
-number_theory.modular: No mathlib4#5540 2196ab363eb097c008d4497125e0dde23fb36db2
+number_theory.modular: 'No'
 number_theory.modular_forms.basic: 'No'
 number_theory.modular_forms.congruence_subgroups: Yes mathlib4#4296 ae690b0c236e488a0043f6faa8ce3546e7f2f9c5
 number_theory.modular_forms.jacobi_theta.basic: No mathlib4#5547 57f9349f2fe19d2de7207e99b0341808d977cdcf
@@ -2861,7 +2861,7 @@ set_theory.game.impartial: Yes mathlib4#5517 2e0975f6a25dd3fbfb9e41556a77f075f62
 set_theory.game.nim: No mathlib4#5550 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 set_theory.game.ordinal: Yes mathlib4#5480 b90e72c7eebbe8de7c8293a80208ea2ba135c834
 set_theory.game.pgame: Yes mathlib4#1512 dc9e5ba64653e017743ba5d2c28e42f9f486bf99
-set_theory.game.short: 'No'
+set_theory.game.short: No mathlib4#5551 70fd9563a21e7b963887c9360bd29b2393e6225a
 set_theory.game.state: 'No'
 set_theory.lists: Yes mathlib4#1575 497d1e06409995dd8ec95301fa8d8f3480187f4c
 set_theory.ordinal.arithmetic: Yes mathlib4#2271 e08a42b2dd544cf11eba72e5fc7bf199d4349925

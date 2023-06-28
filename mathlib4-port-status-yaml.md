@@ -16750,17 +16750,7 @@ number_theory.lucas_primality:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 number_theory.modular:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/NumberTheory/Modular.lean
-  mathlib4_pr: 5540
   ported: false
-  source:
-    commit: 2196ab363eb097c008d4497125e0dde23fb36db2
-    repo: leanprover-community/mathlib
 number_theory.modular_forms.basic:
   ported: false
 number_theory.modular_forms.congruence_subgroups:
@@ -19668,7 +19658,17 @@ set_theory.game.pgame:
     commit: dc9e5ba64653e017743ba5d2c28e42f9f486bf99
     repo: leanprover-community/mathlib
 set_theory.game.short:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/SetTheory/Game/Short.lean
+  mathlib4_pr: 5551
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 set_theory.game.state:
   ported: false
 set_theory.lists:
