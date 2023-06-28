@@ -4112,10 +4112,10 @@ analysis.complex.upper_half_plane.basic:
     repo: leanprover-community/mathlib
 analysis.complex.upper_half_plane.functions_bounded_at_infty:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Complex/UpperHalfPlane/FunctionsBoundedAtInfty.lean
   mathlib4_pr: 5531
   ported: false
@@ -4128,10 +4128,10 @@ analysis.complex.upper_half_plane.metric:
   ported: false
 analysis.complex.upper_half_plane.topology:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Complex/UpperHalfPlane/Topology.lean
   mathlib4_pr: 5530
   ported: false
@@ -16725,10 +16725,10 @@ number_theory.modular_forms.jacobi_theta.manifold:
   ported: false
 number_theory.modular_forms.slash_actions:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/ModularForms/SlashActions.lean
   mathlib4_pr: 5532
   ported: false
@@ -19406,10 +19406,10 @@ ring_theory.witt_vector.discrete_valuation_ring:
   ported: false
 ring_theory.witt_vector.domain:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/WittVector/Domain.lean
   mathlib4_pr: 5533
   ported: false
