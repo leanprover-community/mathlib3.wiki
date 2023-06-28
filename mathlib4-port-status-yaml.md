@@ -4127,14 +4127,9 @@ analysis.complex.upper_half_plane.manifold:
 analysis.complex.upper_half_plane.metric:
   ported: false
 analysis.complex.upper_half_plane.topology:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Complex/UpperHalfPlane/Topology.lean
   mathlib4_pr: 5530
-  ported: false
+  ported: true
   source:
     commit: 57f9349f2fe19d2de7207e99b0341808d977cdcf
     repo: leanprover-community/mathlib
