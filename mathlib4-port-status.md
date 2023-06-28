@@ -2443,7 +2443,7 @@ number_theory.modular_forms.basic: 'No'
 number_theory.modular_forms.congruence_subgroups: Yes mathlib4#4296 ae690b0c236e488a0043f6faa8ce3546e7f2f9c5
 number_theory.modular_forms.jacobi_theta.basic: 'No'
 number_theory.modular_forms.jacobi_theta.manifold: 'No'
-number_theory.modular_forms.slash_actions: No mathlib4#5532 738054fa93d43512da144ec45ce799d18fd44248
+number_theory.modular_forms.slash_actions: Yes mathlib4#5532 738054fa93d43512da144ec45ce799d18fd44248
 number_theory.modular_forms.slash_invariant_forms: 'No'
 number_theory.multiplicity: Yes mathlib4#4044 e8638a0fcaf73e4500469f368ef9494e495099b3
 number_theory.number_field.basic: Yes mathlib4#5309 f0c8bf9245297a541f468be517f1bde6195105e9
@@ -2830,7 +2830,7 @@ ring_theory.witt_vector.basic: Yes mathlib4#4688 9556784a5b84697562e9c6acb40500d
 ring_theory.witt_vector.compare: 'No'
 ring_theory.witt_vector.defs: Yes mathlib4#4687 f1944b30c97c5eb626e498307dec8b022a05bd0a
 ring_theory.witt_vector.discrete_valuation_ring: 'No'
-ring_theory.witt_vector.domain: No mathlib4#5533 b1d911acd60ab198808e853292106ee352b648ea
+ring_theory.witt_vector.domain: Yes mathlib4#5533 b1d911acd60ab198808e853292106ee352b648ea
 ring_theory.witt_vector.frobenius: Yes mathlib4#4887 0723536a0522d24fc2f159a096fb3304bef77472
 ring_theory.witt_vector.frobenius_fraction_field: 'No'
 ring_theory.witt_vector.identities: Yes mathlib4#5527 0798037604b2d91748f9b43925fb7570a5f3256c

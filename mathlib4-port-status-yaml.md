@@ -16719,14 +16719,9 @@ number_theory.modular_forms.jacobi_theta.basic:
 number_theory.modular_forms.jacobi_theta.manifold:
   ported: false
 number_theory.modular_forms.slash_actions:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/ModularForms/SlashActions.lean
   mathlib4_pr: 5532
-  ported: false
+  ported: true
   source:
     commit: 738054fa93d43512da144ec45ce799d18fd44248
     repo: leanprover-community/mathlib
@@ -19400,14 +19395,9 @@ ring_theory.witt_vector.defs:
 ring_theory.witt_vector.discrete_valuation_ring:
   ported: false
 ring_theory.witt_vector.domain:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/WittVector/Domain.lean
   mathlib4_pr: 5533
-  ported: false
+  ported: true
   source:
     commit: b1d911acd60ab198808e853292106ee352b648ea
     repo: leanprover-community/mathlib
