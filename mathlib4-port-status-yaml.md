@@ -19443,6 +19443,8 @@ ring_theory.witt_vector.basic:
     repo: leanprover-community/mathlib
 ring_theory.witt_vector.compare:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/WittVector/Compare.lean
