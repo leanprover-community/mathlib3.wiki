@@ -7216,17 +7216,7 @@ category_theory.monad.coequalizer:
     commit: 3a061790136d13594ec10c7c90d202335ac5d854
     repo: leanprover-community/mathlib
 category_theory.monad.equiv_mon:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/CategoryTheory/Monad/EquivMon.lean
-  mathlib4_pr: 5086
   ported: false
-  source:
-    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
-    repo: leanprover-community/mathlib
 category_theory.monad.kleisli:
   mathlib4_file: Mathlib/CategoryTheory/Monad/Kleisli.lean
   mathlib4_pr: 3209
@@ -19448,10 +19438,10 @@ ring_theory.witt_vector.basic:
     repo: leanprover-community/mathlib
 ring_theory.witt_vector.compare:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/WittVector/Compare.lean
   mathlib4_pr: 5555
   ported: false
@@ -19507,17 +19497,7 @@ ring_theory.witt_vector.is_poly:
 ring_theory.witt_vector.isocrystal:
   ported: false
 ring_theory.witt_vector.mul_coeff:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/RingTheory/WittVector/MulCoeff.lean
-  mathlib4_pr: 5554
   ported: false
-  source:
-    commit: 2f5b500a507264de86d666a5f87ddb976e2d8de4
-    repo: leanprover-community/mathlib
 ring_theory.witt_vector.mul_p:
   mathlib4_file: Mathlib/RingTheory/WittVector/MulP.lean
   mathlib4_pr: 4869

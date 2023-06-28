@@ -1073,7 +1073,7 @@ category_theory.monad.adjunction: Yes mathlib4#3528 ea3009f6c1a37dc031f741382dbb
 category_theory.monad.algebra: Yes mathlib4#3525 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
 category_theory.monad.basic: Yes mathlib4#2969 9c6816cab5872990d450d2c2e7832176167b1c07
 category_theory.monad.coequalizer: Yes mathlib4#3733 3a061790136d13594ec10c7c90d202335ac5d854
-category_theory.monad.equiv_mon: No mathlib4#5086 70fd9563a21e7b963887c9360bd29b2393e6225a
+category_theory.monad.equiv_mon: 'No'
 category_theory.monad.kleisli: Yes mathlib4#3209 545f0fb9837ce297da8eae0fec799d70191e97d4
 category_theory.monad.limits: Yes mathlib4#3533 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.monad.monadicity: No mathlib4#5088 4bd8c855d6ba8f0d5eefbf80c20fa00ee034dec9
@@ -2837,7 +2837,7 @@ ring_theory.witt_vector.identities: Yes mathlib4#5527 0798037604b2d91748f9b43925
 ring_theory.witt_vector.init_tail: Yes mathlib4#5520 0798037604b2d91748f9b43925fb7570a5f3256c
 ring_theory.witt_vector.is_poly: Yes mathlib4#4851 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
 ring_theory.witt_vector.isocrystal: 'No'
-ring_theory.witt_vector.mul_coeff: No mathlib4#5554 2f5b500a507264de86d666a5f87ddb976e2d8de4
+ring_theory.witt_vector.mul_coeff: 'No'
 ring_theory.witt_vector.mul_p: Yes mathlib4#4869 7abfbc92eec87190fba3ed3d5ec58e7c167e7144
 ring_theory.witt_vector.structure_polynomial: Yes mathlib4#4633 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.witt_vector.teichmuller: Yes mathlib4#4845 c0a51cf2de54089d69301befc4c73bbc2f5c7342
