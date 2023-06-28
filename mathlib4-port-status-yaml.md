@@ -239,8 +239,6 @@ algebra.big_operators.norm_num:
     name: awaiting-review
   - color: 33DBEC
     name: meta
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Tactic/NormNum/BigOperators.lean
   mathlib4_pr: 4350
   ported: false
