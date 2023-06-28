@@ -1073,7 +1073,7 @@ category_theory.monad.adjunction: Yes mathlib4#3528 ea3009f6c1a37dc031f741382dbb
 category_theory.monad.algebra: Yes mathlib4#3525 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
 category_theory.monad.basic: Yes mathlib4#2969 9c6816cab5872990d450d2c2e7832176167b1c07
 category_theory.monad.coequalizer: Yes mathlib4#3733 3a061790136d13594ec10c7c90d202335ac5d854
-category_theory.monad.equiv_mon: 'No'
+category_theory.monad.equiv_mon: Yes mathlib4#5086 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.monad.kleisli: Yes mathlib4#3209 545f0fb9837ce297da8eae0fec799d70191e97d4
 category_theory.monad.limits: Yes mathlib4#3533 70fd9563a21e7b963887c9360bd29b2393e6225a
 category_theory.monad.monadicity: No mathlib4#5088 4bd8c855d6ba8f0d5eefbf80c20fa00ee034dec9
@@ -2829,7 +2829,7 @@ ring_theory.valuation.valuation_subring: Yes mathlib4#4791 2196ab363eb097c008d44
 ring_theory.witt_vector.basic: Yes mathlib4#4688 9556784a5b84697562e9c6acb40500d4a82e675a
 ring_theory.witt_vector.compare: No mathlib4#5555 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
 ring_theory.witt_vector.defs: Yes mathlib4#4687 f1944b30c97c5eb626e498307dec8b022a05bd0a
-ring_theory.witt_vector.discrete_valuation_ring: 'No'
+ring_theory.witt_vector.discrete_valuation_ring: No mathlib4#5557 c163ec99dfc664628ca15d215fce0a5b9c265b68
 ring_theory.witt_vector.domain: Yes mathlib4#5533 b1d911acd60ab198808e853292106ee352b648ea
 ring_theory.witt_vector.frobenius: Yes mathlib4#4887 0723536a0522d24fc2f159a096fb3304bef77472
 ring_theory.witt_vector.frobenius_fraction_field: 'No'
@@ -2837,7 +2837,7 @@ ring_theory.witt_vector.identities: Yes mathlib4#5527 0798037604b2d91748f9b43925
 ring_theory.witt_vector.init_tail: Yes mathlib4#5520 0798037604b2d91748f9b43925fb7570a5f3256c
 ring_theory.witt_vector.is_poly: Yes mathlib4#4851 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
 ring_theory.witt_vector.isocrystal: 'No'
-ring_theory.witt_vector.mul_coeff: 'No'
+ring_theory.witt_vector.mul_coeff: Yes mathlib4#5554 2f5b500a507264de86d666a5f87ddb976e2d8de4
 ring_theory.witt_vector.mul_p: Yes mathlib4#4869 7abfbc92eec87190fba3ed3d5ec58e7c167e7144
 ring_theory.witt_vector.structure_polynomial: Yes mathlib4#4633 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.witt_vector.teichmuller: Yes mathlib4#4845 c0a51cf2de54089d69301befc4c73bbc2f5c7342

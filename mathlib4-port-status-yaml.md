@@ -7216,7 +7216,12 @@ category_theory.monad.coequalizer:
     commit: 3a061790136d13594ec10c7c90d202335ac5d854
     repo: leanprover-community/mathlib
 category_theory.monad.equiv_mon:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Monad/EquivMon.lean
+  mathlib4_pr: 5086
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 category_theory.monad.kleisli:
   mathlib4_file: Mathlib/CategoryTheory/Monad/Kleisli.lean
   mathlib4_pr: 3209
@@ -19456,7 +19461,19 @@ ring_theory.witt_vector.defs:
     commit: f1944b30c97c5eb626e498307dec8b022a05bd0a
     repo: leanprover-community/mathlib
 ring_theory.witt_vector.discrete_valuation_ring:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/RingTheory/WittVector/DiscreteValuationRing.lean
+  mathlib4_pr: 5557
   ported: false
+  source:
+    commit: c163ec99dfc664628ca15d215fce0a5b9c265b68
+    repo: leanprover-community/mathlib
 ring_theory.witt_vector.domain:
   mathlib4_file: Mathlib/RingTheory/WittVector/Domain.lean
   mathlib4_pr: 5533
@@ -19497,7 +19514,12 @@ ring_theory.witt_vector.is_poly:
 ring_theory.witt_vector.isocrystal:
   ported: false
 ring_theory.witt_vector.mul_coeff:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/WittVector/MulCoeff.lean
+  mathlib4_pr: 5554
+  ported: true
+  source:
+    commit: 2f5b500a507264de86d666a5f87ddb976e2d8de4
+    repo: leanprover-community/mathlib
 ring_theory.witt_vector.mul_p:
   mathlib4_file: Mathlib/RingTheory/WittVector/MulP.lean
   mathlib4_pr: 4869
