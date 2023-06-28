@@ -19410,7 +19410,19 @@ ring_theory.witt_vector.defs:
 ring_theory.witt_vector.discrete_valuation_ring:
   ported: false
 ring_theory.witt_vector.domain:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/RingTheory/WittVector/Domain.lean
+  mathlib4_pr: 5533
   ported: false
+  source:
+    commit: b1d911acd60ab198808e853292106ee352b648ea
+    repo: leanprover-community/mathlib
 ring_theory.witt_vector.frobenius:
   mathlib4_file: Mathlib/RingTheory/WittVector/Frobenius.lean
   mathlib4_pr: 4887
