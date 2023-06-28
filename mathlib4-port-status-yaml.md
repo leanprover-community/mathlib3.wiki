@@ -19754,7 +19754,19 @@ set_theory.surreal.basic:
     commit: ee02a30e209a2a77b93eac1254e8c66e76192f54
     repo: leanprover-community/mathlib
 set_theory.surreal.dyadic:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/SetTheory/Surreal/Dyadic.lean
+  mathlib4_pr: 5552
   ported: false
+  source:
+    commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
+    repo: leanprover-community/mathlib
 set_theory.zfc.basic:
   mathlib4_file: Mathlib/SetTheory/ZFC/Basic.lean
   mathlib4_pr: 3334
