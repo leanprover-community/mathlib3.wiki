@@ -3028,17 +3028,7 @@ algebraic_geometry.Spec:
 algebraic_geometry.elliptic_curve.point:
   ported: false
 algebraic_geometry.elliptic_curve.weierstrass:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean
-  mathlib4_pr: 5294
   ported: false
-  source:
-    commit: e2e7f2ac359e7514e4d40061d7c08bb69487ba4e
-    repo: leanprover-community/mathlib
 algebraic_geometry.function_field:
   ported: false
 algebraic_geometry.gluing:
@@ -16732,8 +16722,6 @@ number_theory.modular_forms.slash_actions:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/NumberTheory/ModularForms/SlashActions.lean
   mathlib4_pr: 5532
   ported: false
