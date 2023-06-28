@@ -19472,7 +19472,17 @@ ring_theory.witt_vector.frobenius:
     commit: 0723536a0522d24fc2f159a096fb3304bef77472
     repo: leanprover-community/mathlib
 ring_theory.witt_vector.frobenius_fraction_field:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/WittVector/FrobeniusFractionField.lean
+  mathlib4_pr: 5561
   ported: false
+  source:
+    commit: cead93130da7100f8a9fe22ee210f7636a91168f
+    repo: leanprover-community/mathlib
 ring_theory.witt_vector.identities:
   mathlib4_file: Mathlib/RingTheory/WittVector/Identities.lean
   mathlib4_pr: 5527
