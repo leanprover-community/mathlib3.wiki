@@ -4124,12 +4124,16 @@ analysis.complex.upper_half_plane.basic:
     repo: leanprover-community/mathlib
 analysis.complex.upper_half_plane.functions_bounded_at_infty:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/Complex/UpperHalfPlane/FunctionsBoundedAtInfty.lean
-  mathlib4_pr: 5531
+  mathlib4_pr: 5547
   ported: false
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
@@ -16755,7 +16759,21 @@ number_theory.modular_forms.congruence_subgroups:
     commit: ae690b0c236e488a0043f6faa8ce3546e7f2f9c5
     repo: leanprover-community/mathlib
 number_theory.modular_forms.jacobi_theta.basic:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: bfd4f2
+    name: delegated
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/NumberTheory/ModularForms/JacobiTheta/Basic.lean
+  mathlib4_pr: 5547
   ported: false
+  source:
+    commit: 57f9349f2fe19d2de7207e99b0341808d977cdcf
+    repo: leanprover-community/mathlib
 number_theory.modular_forms.jacobi_theta.manifold:
   ported: false
 number_theory.modular_forms.slash_actions:
@@ -16766,7 +16784,12 @@ number_theory.modular_forms.slash_actions:
     commit: 738054fa93d43512da144ec45ce799d18fd44248
     repo: leanprover-community/mathlib
 number_theory.modular_forms.slash_invariant_forms:
-  ported: false
+  mathlib4_file: Mathlib/NumberTheory/ModularForms/SlashInvariantForms.lean
+  mathlib4_pr: 5543
+  ported: true
+  source:
+    commit: 738054fa93d43512da144ec45ce799d18fd44248
+    repo: leanprover-community/mathlib
 number_theory.multiplicity:
   mathlib4_file: Mathlib/NumberTheory/Multiplicity.lean
   mathlib4_pr: 4044
