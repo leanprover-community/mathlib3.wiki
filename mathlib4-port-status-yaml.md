@@ -19462,10 +19462,10 @@ ring_theory.witt_vector.defs:
     repo: leanprover-community/mathlib
 ring_theory.witt_vector.discrete_valuation_ring:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/WittVector/DiscreteValuationRing.lean
   mathlib4_pr: 5557
   ported: false
