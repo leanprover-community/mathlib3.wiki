@@ -4119,8 +4119,6 @@ analysis.complex.upper_half_plane.functions_bounded_at_infty:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/Complex/UpperHalfPlane/FunctionsBoundedAtInfty.lean
   mathlib4_pr: 5531
   ported: false
