@@ -7228,10 +7228,12 @@ category_theory.monad.coequalizer:
     repo: leanprover-community/mathlib
 category_theory.monad.equiv_mon:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/CategoryTheory/Monad/EquivMon.lean
   mathlib4_pr: 5086
   ported: false
@@ -16660,7 +16662,19 @@ number_theory.legendre_symbol.mul_character:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
 number_theory.legendre_symbol.norm_num:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  - color: 33DBEC
+    name: meta
+  mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/NormNum.lean
+  mathlib4_pr: 5548
   ported: false
+  source:
+    commit: e2621d935895abe70071ab828a4ee6e26a52afe4
+    repo: leanprover-community/mathlib
 number_theory.legendre_symbol.quadratic_char.basic:
   mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/QuadraticChar/Basic.lean
   mathlib4_pr: 5175
