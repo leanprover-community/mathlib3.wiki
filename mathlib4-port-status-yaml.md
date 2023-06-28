@@ -12978,14 +12978,9 @@ geometry.euclidean.inversion:
     commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
     repo: leanprover-community/mathlib
 geometry.euclidean.monge_point:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Geometry/Euclidean/MongePoint.lean
   mathlib4_pr: 5056
-  ported: false
+  ported: true
   source:
     commit: 1a4df69ca1a9a0e5e26bfe12e2b92814216016d0
     repo: leanprover-community/mathlib
