@@ -19477,8 +19477,6 @@ ring_theory.witt_vector.frobenius_fraction_field:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/WittVector/FrobeniusFractionField.lean
   mathlib4_pr: 5561
   ported: false
@@ -19652,12 +19650,10 @@ set_theory.game.impartial:
     repo: leanprover-community/mathlib
 set_theory.game.nim:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/SetTheory/Game/Nim.lean
   mathlib4_pr: 5550
   ported: false
@@ -19771,12 +19767,10 @@ set_theory.surreal.basic:
     repo: leanprover-community/mathlib
 set_theory.surreal.dyadic:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/SetTheory/Surreal/Dyadic.lean
   mathlib4_pr: 5552
   ported: false
