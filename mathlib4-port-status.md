@@ -631,7 +631,7 @@ analysis.complex.removable_singularity: Yes mathlib4#4900 f2ce6086713c78a7f88048
 analysis.complex.schwarz: Yes mathlib4#4910 3f655f5297b030a87d641ad4e825af8d9679eb0b
 analysis.complex.unit_disc.basic: Yes mathlib4#4180 70fd9563a21e7b963887c9360bd29b2393e6225a
 analysis.complex.upper_half_plane.basic: Yes mathlib4#4335 34d3797325d202bd7250431275bb871133cdb611
-analysis.complex.upper_half_plane.functions_bounded_at_infty: No mathlib4#5547 f2ce6086713c78a7f880485f7917ea547a215982
+analysis.complex.upper_half_plane.functions_bounded_at_infty: Yes mathlib4#5531 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.complex.upper_half_plane.manifold: 'No'
 analysis.complex.upper_half_plane.metric: No mathlib4#5544 caa58cbf5bfb7f81ccbaca4e8b8ac4bc2b39cc1c
 analysis.complex.upper_half_plane.topology: Yes mathlib4#5530 57f9349f2fe19d2de7207e99b0341808d977cdcf
@@ -2841,7 +2841,7 @@ ring_theory.witt_vector.mul_coeff: 'No'
 ring_theory.witt_vector.mul_p: Yes mathlib4#4869 7abfbc92eec87190fba3ed3d5ec58e7c167e7144
 ring_theory.witt_vector.structure_polynomial: Yes mathlib4#4633 70fd9563a21e7b963887c9360bd29b2393e6225a
 ring_theory.witt_vector.teichmuller: Yes mathlib4#4845 c0a51cf2de54089d69301befc4c73bbc2f5c7342
-ring_theory.witt_vector.truncated: No mathlib4#5538 acbe099ced8be9c9754d62860110295cde0d7181
+ring_theory.witt_vector.truncated: Yes mathlib4#5538 acbe099ced8be9c9754d62860110295cde0d7181
 ring_theory.witt_vector.verschiebung: Yes mathlib4#4897 32b08ef840dd25ca2e47e035c5da03ce16d2dc3c
 ring_theory.witt_vector.witt_polynomial: Yes mathlib4#3355 c3019c79074b0619edb4b27553a91b2e82242395
 ring_theory.zmod: Yes mathlib4#3257 00d163e35035c3577c1c79fa53b68de17781ffc1
@@ -2855,7 +2855,7 @@ set_theory.cardinal.finite: Yes mathlib4#2182 dde670c9a3f503647fd5bfdf1037bad526
 set_theory.cardinal.ordinal: Yes mathlib4#2463 7c2ce0c2da15516b4e65d0c9e254bb6dc93abd1f
 set_theory.cardinal.schroeder_bernstein: Yes mathlib4#1296 1e05171a5e8cf18d98d9cf7b207540acb044acae
 set_theory.game.basic: Yes mathlib4#4311 6623e6af705e97002a9054c1c05a980180276fc1
-set_theory.game.birthday: No mathlib4#5500 a347076985674932c0e91da09b9961ed0a79508c
+set_theory.game.birthday: Yes mathlib4#5500 a347076985674932c0e91da09b9961ed0a79508c
 set_theory.game.domineering: 'No'
 set_theory.game.impartial: Yes mathlib4#5517 2e0975f6a25dd3fbfb9e41556a77f075f6269748
 set_theory.game.nim: 'No'

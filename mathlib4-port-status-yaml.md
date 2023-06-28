@@ -4131,16 +4131,9 @@ analysis.complex.upper_half_plane.basic:
     commit: 34d3797325d202bd7250431275bb871133cdb611
     repo: leanprover-community/mathlib
 analysis.complex.upper_half_plane.functions_bounded_at_infty:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Complex/UpperHalfPlane/FunctionsBoundedAtInfty.lean
-  mathlib4_pr: 5547
-  ported: false
+  mathlib4_pr: 5531
+  ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
@@ -4148,8 +4141,6 @@ analysis.complex.upper_half_plane.manifold:
   ported: false
 analysis.complex.upper_half_plane.metric:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: bfd4f2
     name: delegated
   - color: 006B75
@@ -16783,8 +16774,6 @@ number_theory.modular_forms.congruence_subgroups:
     repo: leanprover-community/mathlib
 number_theory.modular_forms.jacobi_theta.basic:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: bfd4f2
     name: delegated
   - color: 006B75
@@ -19539,14 +19528,9 @@ ring_theory.witt_vector.teichmuller:
     commit: c0a51cf2de54089d69301befc4c73bbc2f5c7342
     repo: leanprover-community/mathlib
 ring_theory.witt_vector.truncated:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/WittVector/Truncated.lean
   mathlib4_pr: 5538
-  ported: false
+  ported: true
   source:
     commit: acbe099ced8be9c9754d62860110295cde0d7181
     repo: leanprover-community/mathlib
@@ -19642,14 +19626,9 @@ set_theory.game.basic:
     commit: 6623e6af705e97002a9054c1c05a980180276fc1
     repo: leanprover-community/mathlib
 set_theory.game.birthday:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/SetTheory/Game/Birthday.lean
   mathlib4_pr: 5500
-  ported: false
+  ported: true
   source:
     commit: a347076985674932c0e91da09b9961ed0a79508c
     repo: leanprover-community/mathlib
