@@ -1509,10 +1509,12 @@ algebra.homology.complex_shape:
     repo: leanprover-community/mathlib
 algebra.homology.differential_object:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/Homology/DifferentialObject.lean
   mathlib4_pr: 5033
   ported: false
@@ -16751,8 +16753,6 @@ number_theory.modular_forms.slash_invariant_forms:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/NumberTheory/ModularForms/SlashInvariantForms.lean
   mathlib4_pr: 5543
   ported: false
