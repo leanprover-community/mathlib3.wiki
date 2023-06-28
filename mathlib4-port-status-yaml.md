@@ -4144,8 +4144,6 @@ analysis.complex.upper_half_plane.metric:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean
   mathlib4_pr: 5544
   ported: false
