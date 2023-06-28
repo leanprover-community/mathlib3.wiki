@@ -2444,7 +2444,7 @@ number_theory.modular_forms.congruence_subgroups: Yes mathlib4#4296 ae690b0c236e
 number_theory.modular_forms.jacobi_theta.basic: 'No'
 number_theory.modular_forms.jacobi_theta.manifold: 'No'
 number_theory.modular_forms.slash_actions: Yes mathlib4#5532 738054fa93d43512da144ec45ce799d18fd44248
-number_theory.modular_forms.slash_invariant_forms: 'No'
+number_theory.modular_forms.slash_invariant_forms: No mathlib4#5543 738054fa93d43512da144ec45ce799d18fd44248
 number_theory.multiplicity: Yes mathlib4#4044 e8638a0fcaf73e4500469f368ef9494e495099b3
 number_theory.number_field.basic: Yes mathlib4#5309 f0c8bf9245297a541f468be517f1bde6195105e9
 number_theory.number_field.canonical_embedding: Yes mathlib4#5414 60da01b41bbe4206f05d34fd70c8dd7498717a30
