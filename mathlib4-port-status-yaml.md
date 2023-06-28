@@ -3029,8 +3029,8 @@ algebraic_geometry.elliptic_curve.point:
   ported: false
 algebraic_geometry.elliptic_curve.weierstrass:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean
@@ -4114,7 +4114,19 @@ analysis.complex.upper_half_plane.basic:
     commit: 34d3797325d202bd7250431275bb871133cdb611
     repo: leanprover-community/mathlib
 analysis.complex.upper_half_plane.functions_bounded_at_infty:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/Complex/UpperHalfPlane/FunctionsBoundedAtInfty.lean
+  mathlib4_pr: 5531
   ported: false
+  source:
+    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    repo: leanprover-community/mathlib
 analysis.complex.upper_half_plane.manifold:
   ported: false
 analysis.complex.upper_half_plane.metric:
@@ -4125,8 +4137,6 @@ analysis.complex.upper_half_plane.topology:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/Complex/UpperHalfPlane/Topology.lean
   mathlib4_pr: 5530
   ported: false

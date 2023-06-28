@@ -631,7 +631,7 @@ analysis.complex.removable_singularity: Yes mathlib4#4900 f2ce6086713c78a7f88048
 analysis.complex.schwarz: Yes mathlib4#4910 3f655f5297b030a87d641ad4e825af8d9679eb0b
 analysis.complex.unit_disc.basic: Yes mathlib4#4180 70fd9563a21e7b963887c9360bd29b2393e6225a
 analysis.complex.upper_half_plane.basic: Yes mathlib4#4335 34d3797325d202bd7250431275bb871133cdb611
-analysis.complex.upper_half_plane.functions_bounded_at_infty: 'No'
+analysis.complex.upper_half_plane.functions_bounded_at_infty: No mathlib4#5531 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.complex.upper_half_plane.manifold: 'No'
 analysis.complex.upper_half_plane.metric: 'No'
 analysis.complex.upper_half_plane.topology: No mathlib4#5530 57f9349f2fe19d2de7207e99b0341808d977cdcf
