@@ -4140,7 +4140,12 @@ analysis.complex.upper_half_plane.functions_bounded_at_infty:
 analysis.complex.upper_half_plane.manifold:
   ported: false
 analysis.complex.upper_half_plane.metric:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Complex/UpperHalfPlane/Metric.lean
+  mathlib4_pr: 5544
+  ported: true
+  source:
+    commit: caa58cbf5bfb7f81ccbaca4e8b8ac4bc2b39cc1c
+    repo: leanprover-community/mathlib
 analysis.complex.upper_half_plane.topology:
   mathlib4_file: Mathlib/Analysis/Complex/UpperHalfPlane/Topology.lean
   mathlib4_pr: 5530

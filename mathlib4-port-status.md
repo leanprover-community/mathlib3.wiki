@@ -633,7 +633,7 @@ analysis.complex.unit_disc.basic: Yes mathlib4#4180 70fd9563a21e7b963887c9360bd2
 analysis.complex.upper_half_plane.basic: Yes mathlib4#4335 34d3797325d202bd7250431275bb871133cdb611
 analysis.complex.upper_half_plane.functions_bounded_at_infty: Yes mathlib4#5531 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.complex.upper_half_plane.manifold: 'No'
-analysis.complex.upper_half_plane.metric: 'No'
+analysis.complex.upper_half_plane.metric: Yes mathlib4#5544 caa58cbf5bfb7f81ccbaca4e8b8ac4bc2b39cc1c
 analysis.complex.upper_half_plane.topology: Yes mathlib4#5530 57f9349f2fe19d2de7207e99b0341808d977cdcf
 analysis.constant_speed: Yes mathlib4#5298 f0c8bf9245297a541f468be517f1bde6195105e9
 analysis.convex.basic: Yes mathlib4#3061 9003f28797c0664a49e4179487267c494477d853
