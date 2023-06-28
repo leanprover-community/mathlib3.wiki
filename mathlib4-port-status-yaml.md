@@ -16754,10 +16754,10 @@ number_theory.lucas_primality:
     repo: leanprover-community/mathlib
 number_theory.modular:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/Modular.lean
   mathlib4_pr: 5540
   ported: false
