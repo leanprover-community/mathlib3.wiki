@@ -19445,8 +19445,6 @@ ring_theory.witt_vector.compare:
   labels:
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/WittVector/Compare.lean
   mathlib4_pr: 5555
   ported: false
@@ -19466,8 +19464,6 @@ ring_theory.witt_vector.discrete_valuation_ring:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/WittVector/DiscreteValuationRing.lean
   mathlib4_pr: 5557
   ported: false
