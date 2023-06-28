@@ -4130,8 +4130,6 @@ analysis.complex.upper_half_plane.functions_bounded_at_infty:
     name: delegated
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/Complex/UpperHalfPlane/FunctionsBoundedAtInfty.lean
   mathlib4_pr: 5547
   ported: false
@@ -13118,6 +13116,11 @@ geometry.manifold.cont_mdiff_map:
     commit: 86c29aefdba50b3f33e86e52e3b2f51a0d8f0282
     repo: leanprover-community/mathlib
 geometry.manifold.cont_mdiff_mfderiv:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Geometry/Manifold/ContMDiffMFDeriv.lean
   mathlib4_pr: 5496
   ported: false
@@ -16764,8 +16767,6 @@ number_theory.modular_forms.jacobi_theta.basic:
     name: delegated
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/NumberTheory/ModularForms/JacobiTheta/Basic.lean
   mathlib4_pr: 5547
   ported: false
