@@ -8910,6 +8910,8 @@ data.array.lemmas:
   comment:
     message: port (perhaps already in Std), but in terms of the new Array
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   - color: f99094
@@ -18761,8 +18763,6 @@ ring_theory.jacobson_ideal:
     repo: leanprover-community/mathlib
 ring_theory.kaehler:
   labels:
-  - color: c5c5c5
-    name: please-adopt
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Kaehler.lean
