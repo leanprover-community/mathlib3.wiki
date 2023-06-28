@@ -19483,7 +19483,19 @@ ring_theory.witt_vector.is_poly:
 ring_theory.witt_vector.isocrystal:
   ported: false
 ring_theory.witt_vector.mul_coeff:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/RingTheory/WittVector/MulCoeff.lean
+  mathlib4_pr: 5554
   ported: false
+  source:
+    commit: 2f5b500a507264de86d666a5f87ddb976e2d8de4
+    repo: leanprover-community/mathlib
 ring_theory.witt_vector.mul_p:
   mathlib4_file: Mathlib/RingTheory/WittVector/MulP.lean
   mathlib4_pr: 4869
