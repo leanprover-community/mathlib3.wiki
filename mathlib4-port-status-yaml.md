@@ -19472,7 +19472,19 @@ ring_theory.witt_vector.teichmuller:
     commit: c0a51cf2de54089d69301befc4c73bbc2f5c7342
     repo: leanprover-community/mathlib
 ring_theory.witt_vector.truncated:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/RingTheory/WittVector/Truncated.lean
+  mathlib4_pr: 5538
   ported: false
+  source:
+    commit: acbe099ced8be9c9754d62860110295cde0d7181
+    repo: leanprover-community/mathlib
 ring_theory.witt_vector.verschiebung:
   mathlib4_file: Mathlib/RingTheory/WittVector/Verschiebung.lean
   mathlib4_pr: 4897
