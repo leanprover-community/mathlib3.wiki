@@ -679,7 +679,7 @@ analysis.convolution: Yes mathlib4#4929 f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
 analysis.fourier.add_circle: Yes mathlib4#5273 8f9fea08977f7e450770933ee6abb20733b47c92
 analysis.fourier.fourier_transform: Yes mathlib4#4927 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 analysis.fourier.poisson_summation: Yes mathlib4#5306 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
-analysis.fourier.riemann_lebesgue_lemma: No mathlib4#4950 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+analysis.fourier.riemann_lebesgue_lemma: Yes mathlib4#4950 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 analysis.hofer: Yes mathlib4#3321 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.inner_product_space.adjoint: Yes mathlib4#4476 46b633fd842bef9469441c0209906f6dddd2b4f5
 analysis.inner_product_space.basic: Yes mathlib4#4280 3f655f5297b030a87d641ad4e825af8d9679eb0b

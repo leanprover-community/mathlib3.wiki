@@ -4477,14 +4477,9 @@ analysis.fourier.poisson_summation:
     commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
     repo: leanprover-community/mathlib
 analysis.fourier.riemann_lebesgue_lemma:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Fourier/RiemannLebesgueLemma.lean
   mathlib4_pr: 4950
-  ported: false
+  ported: true
   source:
     commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
     repo: leanprover-community/mathlib
