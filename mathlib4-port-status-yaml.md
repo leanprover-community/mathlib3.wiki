@@ -3028,7 +3028,17 @@ algebraic_geometry.Spec:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
 algebraic_geometry.elliptic_curve.point:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/AlgebraicGeometry/EllipticCurve/Point.lean
+  mathlib4_pr: 5541
   ported: false
+  source:
+    commit: e2e7f2ac359e7514e4d40061d7c08bb69487ba4e
+    repo: leanprover-community/mathlib
 algebraic_geometry.elliptic_curve.weierstrass:
   mathlib4_file: Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean
   mathlib4_pr: 5294
@@ -16704,7 +16714,17 @@ number_theory.lucas_primality:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 number_theory.modular:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/NumberTheory/Modular.lean
+  mathlib4_pr: 5540
   ported: false
+  source:
+    commit: 2196ab363eb097c008d4497125e0dde23fb36db2
+    repo: leanprover-community/mathlib
 number_theory.modular_forms.basic:
   ported: false
 number_theory.modular_forms.congruence_subgroups:

@@ -467,7 +467,7 @@ algebraic_geometry.AffineScheme: No mathlib4#5394 88474d1b5af6d37c2ab728b757771b
 algebraic_geometry.Gamma_Spec_adjunction: Yes mathlib4#5079 d39590fc8728fbf6743249802486f8c91ffe07bc
 algebraic_geometry.Scheme: Yes mathlib4#5040 06c75afebd8b612d3b20fe836424298f2387ca53
 algebraic_geometry.Spec: Yes mathlib4#4599 f0c8bf9245297a541f468be517f1bde6195105e9
-algebraic_geometry.elliptic_curve.point: 'No'
+algebraic_geometry.elliptic_curve.point: No mathlib4#5541 e2e7f2ac359e7514e4d40061d7c08bb69487ba4e
 algebraic_geometry.elliptic_curve.weierstrass: Yes mathlib4#5294 e2e7f2ac359e7514e4d40061d7c08bb69487ba4e
 algebraic_geometry.function_field: 'No'
 algebraic_geometry.gluing: No mathlib4#5446 533f62f4dd62a5aad24a04326e6e787c8f7e98b1
@@ -2438,7 +2438,7 @@ number_theory.liouville.measure: Yes mathlib4#4613 fd5edc43dc4f10b85abfe544b88f8
 number_theory.liouville.residual: Yes mathlib4#4592 32b08ef840dd25ca2e47e035c5da03ce16d2dc3c
 number_theory.lucas_lehmer: Yes mathlib4#2988 10b4e499f43088dd3bb7b5796184ad5216648ab1
 number_theory.lucas_primality: Yes mathlib4#3166 70fd9563a21e7b963887c9360bd29b2393e6225a
-number_theory.modular: 'No'
+number_theory.modular: No mathlib4#5540 2196ab363eb097c008d4497125e0dde23fb36db2
 number_theory.modular_forms.basic: 'No'
 number_theory.modular_forms.congruence_subgroups: Yes mathlib4#4296 ae690b0c236e488a0043f6faa8ce3546e7f2f9c5
 number_theory.modular_forms.jacobi_theta.basic: 'No'
