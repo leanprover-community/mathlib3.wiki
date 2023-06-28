@@ -16727,7 +16727,19 @@ number_theory.modular_forms.jacobi_theta.basic:
 number_theory.modular_forms.jacobi_theta.manifold:
   ported: false
 number_theory.modular_forms.slash_actions:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/NumberTheory/ModularForms/SlashActions.lean
+  mathlib4_pr: 5532
   ported: false
+  source:
+    commit: 738054fa93d43512da144ec45ce799d18fd44248
+    repo: leanprover-community/mathlib
 number_theory.modular_forms.slash_invariant_forms:
   ported: false
 number_theory.multiplicity:
