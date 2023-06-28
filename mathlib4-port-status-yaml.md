@@ -19478,8 +19478,8 @@ ring_theory.witt_vector.teichmuller:
     repo: leanprover-community/mathlib
 ring_theory.witt_vector.truncated:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/WittVector/Truncated.lean
