@@ -3064,8 +3064,12 @@ algebraic_geometry.gluing:
     repo: leanprover-community/mathlib
 algebraic_geometry.limits:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/AlgebraicGeometry/Limits.lean
   mathlib4_pr: 5598
   ported: false
@@ -3087,7 +3091,15 @@ algebraic_geometry.locally_ringed_space.has_colimits:
     commit: 533f62f4dd62a5aad24a04326e6e787c8f7e98b1
     repo: leanprover-community/mathlib
 algebraic_geometry.morphisms.basic:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/AlgebraicGeometry/Morphisms/Basic.lean
+  mathlib4_pr: 5599
   ported: false
+  source:
+    commit: 434e2fd21c1900747afc6d13d8be7f4eedba7218
+    repo: leanprover-community/mathlib
 algebraic_geometry.morphisms.finite_type:
   ported: false
 algebraic_geometry.morphisms.open_immersion:
@@ -14343,7 +14355,17 @@ linear_algebra.clifford_algebra.even:
     commit: 9264b15ee696b7ca83f13c8ad67c83d6eb70b730
     repo: leanprover-community/mathlib
 linear_algebra.clifford_algebra.even_equiv:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/LinearAlgebra/CliffordAlgebra/EvenEquiv.lean
+  mathlib4_pr: 5600
   ported: false
+  source:
+    commit: 2196ab363eb097c008d4497125e0dde23fb36db2
+    repo: leanprover-community/mathlib
 linear_algebra.clifford_algebra.fold:
   mathlib4_file: Mathlib/LinearAlgebra/CliffordAlgebra/Fold.lean
   mathlib4_pr: 5406
