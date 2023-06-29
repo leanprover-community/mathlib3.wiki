@@ -14050,14 +14050,9 @@ imo.imo2019_q1:
     commit: 308826471968962c6b59c7ff82a22757386603e3
     repo: leanprover-community/mathlib
 imo.imo2019_q2:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Archive/Imo/Imo2019Q2.lean
   mathlib4_pr: 5573
-  ported: false
+  ported: true
   source:
     commit: 308826471968962c6b59c7ff82a22757386603e3
     repo: leanprover-community/mathlib
@@ -19525,7 +19520,17 @@ ring_theory.witt_vector.is_poly:
     commit: 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
     repo: leanprover-community/mathlib
 ring_theory.witt_vector.isocrystal:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/WittVector/Isocrystal.lean
+  mathlib4_pr: 5579
   ported: false
+  source:
+    commit: 6d584f1709bedbed9175bd9350df46599bdd7213
+    repo: leanprover-community/mathlib
 ring_theory.witt_vector.mul_coeff:
   mathlib4_file: Mathlib/RingTheory/WittVector/MulCoeff.lean
   mathlib4_pr: 5554
