@@ -3189,8 +3189,6 @@ algebraic_geometry.pullbacks:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/AlgebraicGeometry/Pullbacks.lean
   mathlib4_pr: 5583
   ported: false
@@ -14342,14 +14340,9 @@ linear_algebra.clifford_algebra.equivs:
     commit: cf7a7252c1989efe5800e0b3cdfeb4228ac6b40e
     repo: leanprover-community/mathlib
 linear_algebra.clifford_algebra.even:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/CliffordAlgebra/Even.lean
   mathlib4_pr: 5408
-  ported: false
+  ported: true
   source:
     commit: 9264b15ee696b7ca83f13c8ad67c83d6eb70b730
     repo: leanprover-community/mathlib
