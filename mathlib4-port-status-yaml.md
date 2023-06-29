@@ -665,12 +665,10 @@ algebra.category.fgModule.basic:
     repo: leanprover-community/mathlib
 algebra.category.fgModule.limits:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/Category/FGModuleCat/Limits.lean
   mathlib4_pr: 5519
   ported: false
