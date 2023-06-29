@@ -3061,17 +3061,7 @@ algebraic_geometry.elliptic_curve.weierstrass:
 algebraic_geometry.function_field:
   ported: false
 algebraic_geometry.gluing:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/AlgebraicGeometry/Gluing.lean
-  mathlib4_pr: 5446
   ported: false
-  source:
-    commit: 533f62f4dd62a5aad24a04326e6e787c8f7e98b1
-    repo: leanprover-community/mathlib
 algebraic_geometry.limits:
   ported: false
 algebraic_geometry.locally_ringed_space:
@@ -14055,7 +14045,19 @@ imo.imo2019_q1:
     commit: 308826471968962c6b59c7ff82a22757386603e3
     repo: leanprover-community/mathlib
 imo.imo2019_q2:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Archive/Imo/Imo2019Q2.lean
+  mathlib4_pr: 5573
   ported: false
+  source:
+    commit: 308826471968962c6b59c7ff82a22757386603e3
+    repo: leanprover-community/mathlib
 imo.imo2019_q4:
   mathlib4_file: Archive/Imo/Imo2019Q4.lean
   mathlib4_pr: 5149
