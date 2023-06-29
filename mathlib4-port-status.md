@@ -491,7 +491,7 @@ algebraic_geometry.projective_spectrum.scheme: 'No'
 algebraic_geometry.projective_spectrum.structure_sheaf: No mathlib4#5224 486cb2f3bda4a67557c6285f5bd0c3348c1eea81
 algebraic_geometry.projective_spectrum.topology: Yes mathlib4#4171 d39590fc8728fbf6743249802486f8c91ffe07bc
 algebraic_geometry.properties: 'No'
-algebraic_geometry.pullbacks: 'No'
+algebraic_geometry.pullbacks: No mathlib4#5583 7316286ff2942aa14e540add9058c6b0aa1c8070
 algebraic_geometry.ringed_space: Yes mathlib4#4499 d39590fc8728fbf6743249802486f8c91ffe07bc
 algebraic_geometry.sheafed_space: Yes mathlib4#4405 f384f5d1a4e39f36817b8d22afff7b52af8121d1
 algebraic_geometry.stalks: Yes mathlib4#4498 d39590fc8728fbf6743249802486f8c91ffe07bc
@@ -2467,7 +2467,7 @@ number_theory.sum_two_squares: Yes mathlib4#5487 5b2fe80501ff327b9109fb09b7cc8c3
 number_theory.von_mangoldt: Yes mathlib4#4494 c946d6097a6925ad16d7ec55677bbc977f9846de
 number_theory.well_approximable: Yes mathlib4#5255 f0c8bf9245297a541f468be517f1bde6195105e9
 number_theory.wilson: Yes mathlib4#4970 c471da714c044131b90c133701e51b877c246677
-number_theory.zeta_function: No mathlib4#4391 57f9349f2fe19d2de7207e99b0341808d977cdcf
+number_theory.zeta_function: Yes mathlib4#5556 57f9349f2fe19d2de7207e99b0341808d977cdcf
 number_theory.zeta_values: Yes mathlib4#5300 f0c8bf9245297a541f468be517f1bde6195105e9
 number_theory.zsqrtd.basic: Yes mathlib4#3034 e8638a0fcaf73e4500469f368ef9494e495099b3
 number_theory.zsqrtd.gaussian_int: Yes mathlib4#5134 5b2fe80501ff327b9109fb09b7cc8c325cd0d7d9
@@ -2500,7 +2500,7 @@ order.category.NonemptyFinLinOrd: Yes mathlib4#3282 fa4a805d16a9cd9c96e0f8edeb57
 order.category.PartOrd: Yes mathlib4#3266 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.Preord: Yes mathlib4#3265 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.Semilat: Yes mathlib4#4990 e8ac6315bcfcbaf2d19a046719c3b553206dac75
-order.category.omega_complete_partial_order: No mathlib4#4391 70fd9563a21e7b963887c9360bd29b2393e6225a
+order.category.omega_complete_partial_order: Yes mathlib4#5578 70fd9563a21e7b963887c9360bd29b2393e6225a
 order.chain: Yes mathlib4#1205 c227d107bbada5d0d9d20287e3282c0a7f1651a0
 order.circular: Yes mathlib4#1489 213b0cff7bc5ab6696ee07cceec80829ce42efec
 order.closure: Yes mathlib4#1263 f252872231e87a5db80d9938fc05530e70f23a94

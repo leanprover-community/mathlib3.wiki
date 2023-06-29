@@ -3177,7 +3177,15 @@ algebraic_geometry.projective_spectrum.topology:
 algebraic_geometry.properties:
   ported: false
 algebraic_geometry.pullbacks:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/AlgebraicGeometry/Pullbacks.lean
+  mathlib4_pr: 5583
   ported: false
+  source:
+    commit: 7316286ff2942aa14e540add9058c6b0aa1c8070
+    repo: leanprover-community/mathlib
 algebraic_geometry.ringed_space:
   mathlib4_file: Mathlib/AlgebraicGeometry/RingedSpace.lean
   mathlib4_pr: 4499
@@ -16947,14 +16955,9 @@ number_theory.wilson:
     commit: c471da714c044131b90c133701e51b877c246677
     repo: leanprover-community/mathlib
 number_theory.zeta_function:
-  labels:
-  - color: cc317c
-    name: help-wanted
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/NumberTheory/ZetaFunction.lean
-  mathlib4_pr: 4391
-  ported: false
+  mathlib4_pr: 5556
+  ported: true
   source:
     commit: 57f9349f2fe19d2de7207e99b0341808d977cdcf
     repo: leanprover-community/mathlib
@@ -17183,14 +17186,9 @@ order.category.Semilat:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
     repo: leanprover-community/mathlib
 order.category.omega_complete_partial_order:
-  labels:
-  - color: cc317c
-    name: help-wanted
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Order/Category/OmegaCompletePartialOrder.lean
-  mathlib4_pr: 4391
-  ported: false
+  mathlib4_pr: 5578
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
