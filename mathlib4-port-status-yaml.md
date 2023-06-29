@@ -16647,13 +16647,15 @@ number_theory.legendre_symbol.mul_character:
     repo: leanprover-community/mathlib
 number_theory.legendre_symbol.norm_num:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   - color: 33DBEC
     name: meta
-  mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/NormNum.lean
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Tactic/NormNum/LegendreSymbol.lean
   mathlib4_pr: 5548
   ported: false
   source:
