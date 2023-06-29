@@ -14449,8 +14449,6 @@ linear_algebra.exterior_algebra.grading:
   labels:
   - color: cc317c
     name: help-wanted
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/LinearAlgebra/ExteriorAlgebra/Grading.lean
   mathlib4_pr: 5459
   ported: false
