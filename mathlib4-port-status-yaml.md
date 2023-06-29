@@ -1514,14 +1514,9 @@ algebra.homology.complex_shape:
     commit: c4658a649d216f57e99621708b09dcb3dcccbd23
     repo: leanprover-community/mathlib
 algebra.homology.differential_object:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Homology/DifferentialObject.lean
   mathlib4_pr: 5033
-  ported: false
+  ported: true
   source:
     commit: b535c2d5d996acd9b0554b76395d9c920e186f4f
     repo: leanprover-community/mathlib

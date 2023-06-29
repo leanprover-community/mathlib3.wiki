@@ -249,7 +249,7 @@ algebra.homology.Module: Yes mathlib4#5000 70fd9563a21e7b963887c9360bd29b2393e62
 algebra.homology.additive: Yes mathlib4#3517 200eda15d8ff5669854ff6bcc10aaf37cb70498f
 algebra.homology.augment: Yes mathlib4#3560 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.homology.complex_shape: Yes mathlib4#635 c4658a649d216f57e99621708b09dcb3dcccbd23
-algebra.homology.differential_object: No mathlib4#5033 b535c2d5d996acd9b0554b76395d9c920e186f4f
+algebra.homology.differential_object: Yes mathlib4#5033 b535c2d5d996acd9b0554b76395d9c920e186f4f
 algebra.homology.exact: Yes mathlib4#3468 3feb151caefe53df080ca6ca67a0c6685cfd1b82
 algebra.homology.flip: Yes mathlib4#3492 ff511590476ef357b6132a45816adc120d5d7b1d
 algebra.homology.functor: Yes mathlib4#3493 8e25bb6c1645bb80670e13848b79a54aa45cb84f
