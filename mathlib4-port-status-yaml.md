@@ -3167,7 +3167,12 @@ algebraic_geometry.projective_spectrum.topology:
     commit: d39590fc8728fbf6743249802486f8c91ffe07bc
     repo: leanprover-community/mathlib
 algebraic_geometry.properties:
-  ported: false
+  mathlib4_file: Mathlib/AlgebraicGeometry/Properties.lean
+  mathlib4_pr: 5585
+  ported: true
+  source:
+    commit: 88474d1b5af6d37c2ab728b757771bced7f5194c
+    repo: leanprover-community/mathlib
 algebraic_geometry.pullbacks:
   labels:
   - color: 006B75
@@ -19644,17 +19649,7 @@ set_theory.game.impartial:
     commit: 2e0975f6a25dd3fbfb9e41556a77f075f6269748
     repo: leanprover-community/mathlib
 set_theory.game.nim:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/SetTheory/Game/Nim.lean
-  mathlib4_pr: 5550
   ported: false
-  source:
-    commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
-    repo: leanprover-community/mathlib
 set_theory.game.ordinal:
   mathlib4_file: Mathlib/SetTheory/Game/Ordinal.lean
   mathlib4_pr: 5480

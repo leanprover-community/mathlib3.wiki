@@ -490,7 +490,7 @@ algebraic_geometry.prime_spectrum.noetherian: Yes mathlib4#4364 052f6013363326d5
 algebraic_geometry.projective_spectrum.scheme: 'No'
 algebraic_geometry.projective_spectrum.structure_sheaf: No mathlib4#5224 486cb2f3bda4a67557c6285f5bd0c3348c1eea81
 algebraic_geometry.projective_spectrum.topology: Yes mathlib4#4171 d39590fc8728fbf6743249802486f8c91ffe07bc
-algebraic_geometry.properties: 'No'
+algebraic_geometry.properties: Yes mathlib4#5585 88474d1b5af6d37c2ab728b757771bced7f5194c
 algebraic_geometry.pullbacks: No mathlib4#5583 7316286ff2942aa14e540add9058c6b0aa1c8070
 algebraic_geometry.ringed_space: Yes mathlib4#4499 d39590fc8728fbf6743249802486f8c91ffe07bc
 algebraic_geometry.sheafed_space: Yes mathlib4#4405 f384f5d1a4e39f36817b8d22afff7b52af8121d1
@@ -2853,7 +2853,7 @@ set_theory.game.basic: Yes mathlib4#4311 6623e6af705e97002a9054c1c05a980180276fc
 set_theory.game.birthday: Yes mathlib4#5500 a347076985674932c0e91da09b9961ed0a79508c
 set_theory.game.domineering: 'No'
 set_theory.game.impartial: Yes mathlib4#5517 2e0975f6a25dd3fbfb9e41556a77f075f6269748
-set_theory.game.nim: No mathlib4#5550 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
+set_theory.game.nim: 'No'
 set_theory.game.ordinal: Yes mathlib4#5480 b90e72c7eebbe8de7c8293a80208ea2ba135c834
 set_theory.game.pgame: Yes mathlib4#1512 dc9e5ba64653e017743ba5d2c28e42f9f486bf99
 set_theory.game.short: No mathlib4#5551 70fd9563a21e7b963887c9360bd29b2393e6225a
