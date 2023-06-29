@@ -5625,17 +5625,7 @@ analysis.von_neumann_algebra.basic:
     commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
     repo: leanprover-community/mathlib
 arithcc:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Archive/Arithcc.lean
-  mathlib4_pr: 5595
   ported: false
-  source:
-    commit: eb3595ed8610db8107b75b75ab64ab6390684155
-    repo: leanprover-community/mathlib
 canonically_ordered_comm_semiring_two_mul:
   mathlib4_file: Counterexamples/CanonicallyOrderedCommSemiringTwoMul.lean
   mathlib4_pr: 5162
