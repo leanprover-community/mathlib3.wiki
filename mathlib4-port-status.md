@@ -127,7 +127,7 @@ algebra.category.Ring.instances: Yes mathlib4#4185 a7c017d750512a352b623b1824d75
 algebra.category.Ring.limits: Yes mathlib4#4235 c43486ecf2a5a17479a32ce09e4818924145e90e
 algebra.category.Semigroup.basic: No mathlib4#4857 47b51515e69f59bca5cf34ef456e6000fe205a69
 algebra.category.fgModule.basic: Yes mathlib4#4878 74403a3b2551b0970855e14ef5e8fd0d6af1bfc2
-algebra.category.fgModule.limits: 'No'
+algebra.category.fgModule.limits: Yes mathlib4#5519 19a70dceb9dff0994b92d2dd049de7d84d28112b
 algebra.char_p.algebra: Yes mathlib4#3037 96782a2d6dcded92116d8ac9ae48efb41d46a27c
 algebra.char_p.basic: Yes mathlib4#2845 47a1a73351de8dd6c8d3d32b569c8e434b03ca47
 algebra.char_p.char_and_card: Yes mathlib4#3285 2fae5fd7f90711febdadf19c44dc60fae8834d1b
@@ -2421,7 +2421,7 @@ number_theory.legendre_symbol.gauss_eisenstein_lemmas: Yes mathlib4#5492 c471da7
 number_theory.legendre_symbol.gauss_sum: Yes mathlib4#5419 e3f4be1fcb5376c4948d7f095bec45350bfb9d1a
 number_theory.legendre_symbol.jacobi_symbol: Yes mathlib4#5502 74a27133cf29446a0983779e37c8f829a85368f3
 number_theory.legendre_symbol.mul_character: Yes mathlib4#2994 f0c8bf9245297a541f468be517f1bde6195105e9
-number_theory.legendre_symbol.norm_num: 'No'
+number_theory.legendre_symbol.norm_num: Yes mathlib4#5548 e2621d935895abe70071ab828a4ee6e26a52afe4
 number_theory.legendre_symbol.quadratic_char.basic: Yes mathlib4#5175 5b2fe80501ff327b9109fb09b7cc8c325cd0d7d9
 number_theory.legendre_symbol.quadratic_char.gauss_sum: Yes mathlib4#5481 5b2fe80501ff327b9109fb09b7cc8c325cd0d7d9
 number_theory.legendre_symbol.quadratic_reciprocity: Yes mathlib4#5483 5b2fe80501ff327b9109fb09b7cc8c325cd0d7d9

@@ -233,6 +233,8 @@ algebra.big_operators.norm_num:
   labels:
   - color: ffee44
     name: awaiting-review
+  - color: f99094
+    name: merge-conflict
   - color: 33DBEC
     name: meta
   mathlib4_file: Mathlib/Tactic/NormNum/BigOperators.lean
@@ -660,7 +662,12 @@ algebra.category.fgModule.basic:
     commit: 74403a3b2551b0970855e14ef5e8fd0d6af1bfc2
     repo: leanprover-community/mathlib
 algebra.category.fgModule.limits:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Category/FGModuleCat/Limits.lean
+  mathlib4_pr: 5519
+  ported: true
+  source:
+    commit: 19a70dceb9dff0994b92d2dd049de7d84d28112b
+    repo: leanprover-community/mathlib
 algebra.char_p.algebra:
   mathlib4_file: Mathlib/Algebra/CharP/Algebra.lean
   mathlib4_pr: 3037
@@ -16645,7 +16652,12 @@ number_theory.legendre_symbol.mul_character:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
 number_theory.legendre_symbol.norm_num:
-  ported: false
+  mathlib4_file: Mathlib/Tactic/NormNum/LegendreSymbol.lean
+  mathlib4_pr: 5548
+  ported: true
+  source:
+    commit: e2621d935895abe70071ab828a4ee6e26a52afe4
+    repo: leanprover-community/mathlib
 number_theory.legendre_symbol.quadratic_char.basic:
   mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/QuadraticChar/Basic.lean
   mathlib4_pr: 5175
