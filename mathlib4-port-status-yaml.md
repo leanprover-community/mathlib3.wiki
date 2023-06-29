@@ -3042,6 +3042,8 @@ algebraic_geometry.elliptic_curve.point:
     name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/AlgebraicGeometry/EllipticCurve/Point.lean
   mathlib4_pr: 5541
   ported: false
