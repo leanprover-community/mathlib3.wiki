@@ -1941,6 +1941,8 @@ algebra.module.pid:
   labels:
   - color: cc317c
     name: help-wanted
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Module/PID.lean
@@ -17200,8 +17202,12 @@ order.category.Semilat:
     repo: leanprover-community/mathlib
 order.category.omega_complete_partial_order:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Order/Category/OmegaCompletePartialOrder.lean
   mathlib4_pr: 5578
   ported: false
