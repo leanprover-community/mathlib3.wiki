@@ -16646,8 +16646,8 @@ number_theory.legendre_symbol.mul_character:
     repo: leanprover-community/mathlib
 number_theory.legendre_symbol.norm_num:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   - color: 33DBEC
@@ -19657,8 +19657,8 @@ set_theory.game.impartial:
     repo: leanprover-community/mathlib
 set_theory.game.nim:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/SetTheory/Game/Nim.lean
