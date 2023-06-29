@@ -468,7 +468,7 @@ algebraic_geometry.elliptic_curve.point: No mathlib4#5541 e2e7f2ac359e7514e4d400
 algebraic_geometry.elliptic_curve.weierstrass: Yes mathlib4#5294 e2e7f2ac359e7514e4d40061d7c08bb69487ba4e
 algebraic_geometry.function_field: No mathlib4#5596 d39590fc8728fbf6743249802486f8c91ffe07bc
 algebraic_geometry.gluing: Yes mathlib4#5446 533f62f4dd62a5aad24a04326e6e787c8f7e98b1
-algebraic_geometry.limits: 'No'
+algebraic_geometry.limits: Yes mathlib4#5598 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebraic_geometry.locally_ringed_space: Yes mathlib4#4589 f0c8bf9245297a541f468be517f1bde6195105e9
 algebraic_geometry.locally_ringed_space.has_colimits: Yes mathlib4#5260 533f62f4dd62a5aad24a04326e6e787c8f7e98b1
 algebraic_geometry.morphisms.basic: No mathlib4#5599 434e2fd21c1900747afc6d13d8be7f4eedba7218
@@ -3110,7 +3110,7 @@ topology.sheaves.sheaf_condition.sites: Yes mathlib4#4150 d39590fc8728fbf6743249
 topology.sheaves.sheaf_condition.unique_gluing: Yes mathlib4#4424 618ea3d5c99240cd7000d8376924906a148bf9ff
 topology.sheaves.sheaf_of_functions: Yes mathlib4#4426 70fd9563a21e7b963887c9360bd29b2393e6225a
 topology.sheaves.sheafify: Yes mathlib4#4624 bb103f356534a9a7d3596a672097e375290a4c3a
-topology.sheaves.skyscraper: 'No'
+topology.sheaves.skyscraper: Yes mathlib4#4751 70fd9563a21e7b963887c9360bd29b2393e6225a
 topology.sheaves.stalks: Yes mathlib4#4449 e2e38c005fc6f715502490da6cb0ec84df9ed228
 topology.shrinking_lemma: Yes mathlib4#2068 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.sober: Yes mathlib4#2134 0a0ec35061ed9960bf0e7ffb0335f44447b58977

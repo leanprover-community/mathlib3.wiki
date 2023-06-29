@@ -3063,7 +3063,12 @@ algebraic_geometry.gluing:
     commit: 533f62f4dd62a5aad24a04326e6e787c8f7e98b1
     repo: leanprover-community/mathlib
 algebraic_geometry.limits:
-  ported: false
+  mathlib4_file: Mathlib/AlgebraicGeometry/Limits.lean
+  mathlib4_pr: 5598
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 algebraic_geometry.locally_ringed_space:
   mathlib4_file: Mathlib/AlgebraicGeometry/LocallyRingedSpace.lean
   mathlib4_pr: 4589
@@ -21503,7 +21508,12 @@ topology.sheaves.sheafify:
     commit: bb103f356534a9a7d3596a672097e375290a4c3a
     repo: leanprover-community/mathlib
 topology.sheaves.skyscraper:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Sheaves/Skyscraper.lean
+  mathlib4_pr: 4751
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 topology.sheaves.stalks:
   mathlib4_file: Mathlib/Topology/Sheaves/Stalks.lean
   mathlib4_pr: 4449
