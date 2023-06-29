@@ -14317,8 +14317,8 @@ linear_algebra.clifford_algebra.equivs:
     repo: leanprover-community/mathlib
 linear_algebra.clifford_algebra.even:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/CliffordAlgebra/Even.lean
