@@ -19769,8 +19769,8 @@ set_theory.surreal.basic:
     repo: leanprover-community/mathlib
 set_theory.surreal.dyadic:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/SetTheory/Surreal/Dyadic.lean
