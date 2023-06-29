@@ -840,7 +840,7 @@ analysis.specific_limits.normed: Yes mathlib4#3419 f2ce6086713c78a7f880485f7917e
 analysis.subadditive: Yes mathlib4#2772 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.sum_integral_comparisons: Yes mathlib4#4902 9003f28797c0664a49e4179487267c494477d853
 analysis.von_neumann_algebra.basic: Yes mathlib4#4569 46b633fd842bef9469441c0209906f6dddd2b4f5
-arithcc: 'No'
+arithcc: No mathlib4#5595 eb3595ed8610db8107b75b75ab64ab6390684155
 canonically_ordered_comm_semiring_two_mul: Yes mathlib4#5162 328375597f2c0dd00522d9c2e5a33b6a6128feeb
 category_theory.Fintype: Yes mathlib4#3365 c3019c79074b0619edb4b27553a91b2e82242395
 category_theory.abelian.basic: Yes mathlib4#2769 a5ff45a1c92c278b03b52459a620cfd9c49ebc80
