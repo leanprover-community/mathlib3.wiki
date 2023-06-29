@@ -17197,7 +17197,15 @@ order.category.Semilat:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
     repo: leanprover-community/mathlib
 order.category.omega_complete_partial_order:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Order/Category/OmegaCompletePartialOrder.lean
+  mathlib4_pr: 5578
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 order.chain:
   mathlib4_file: Mathlib/Order/Chain.lean
   mathlib4_pr: 1205

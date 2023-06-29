@@ -2503,7 +2503,7 @@ order.category.NonemptyFinLinOrd: Yes mathlib4#3282 fa4a805d16a9cd9c96e0f8edeb57
 order.category.PartOrd: Yes mathlib4#3266 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.Preord: Yes mathlib4#3265 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.Semilat: Yes mathlib4#4990 e8ac6315bcfcbaf2d19a046719c3b553206dac75
-order.category.omega_complete_partial_order: 'No'
+order.category.omega_complete_partial_order: No mathlib4#5578 70fd9563a21e7b963887c9360bd29b2393e6225a
 order.chain: Yes mathlib4#1205 c227d107bbada5d0d9d20287e3282c0a7f1651a0
 order.circular: Yes mathlib4#1489 213b0cff7bc5ab6696ee07cceec80829ce42efec
 order.closure: Yes mathlib4#1263 f252872231e87a5db80d9938fc05530e70f23a94
