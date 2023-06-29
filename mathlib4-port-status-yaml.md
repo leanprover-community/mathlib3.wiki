@@ -13122,7 +13122,15 @@ geometry.manifold.instances.real:
     commit: 6a033cb3d188a12ca5c509b33e2eaac1c61916cd
     repo: leanprover-community/mathlib
 geometry.manifold.instances.sphere:
+  labels:
+  - color: e899cd
+    name: WIP
+  mathlib4_file: Mathlib/Geometry/Manifold/Instances/Sphere.lean
+  mathlib4_pr: 5571
   ported: false
+  source:
+    commit: 0dc4079202c28226b2841a51eb6d3cc2135bb80f
+    repo: leanprover-community/mathlib
 geometry.manifold.instances.units_of_normed_algebra:
   mathlib4_file: Mathlib/Geometry/Manifold/Instances/UnitsOfNormedAlgebra.lean
   mathlib4_pr: 4681

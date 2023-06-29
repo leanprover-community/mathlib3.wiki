@@ -1921,7 +1921,7 @@ geometry.manifold.cont_mdiff_mfderiv: No mathlib4#5496 e354e865255654389cc46e603
 geometry.manifold.derivation_bundle: 'No'
 geometry.manifold.diffeomorph: 'No'
 geometry.manifold.instances.real: Yes mathlib4#4654 6a033cb3d188a12ca5c509b33e2eaac1c61916cd
-geometry.manifold.instances.sphere: 'No'
+geometry.manifold.instances.sphere: No mathlib4#5571 0dc4079202c28226b2841a51eb6d3cc2135bb80f
 geometry.manifold.instances.units_of_normed_algebra: Yes mathlib4#4681 ef901ea68d3bb1dd08f8bc3034ab6b32b2e6ecdf
 geometry.manifold.local_invariant_properties: Yes mathlib4#3401 431589bce478b2229eba14b14a283250428217db
 geometry.manifold.metrizable: Yes mathlib4#4679 d1bd9c5df2867c1cb463bc6364446d57bdd9f7f1
