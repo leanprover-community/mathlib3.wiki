@@ -468,7 +468,7 @@ algebraic_geometry.elliptic_curve.point: No mathlib4#5541 e2e7f2ac359e7514e4d400
 algebraic_geometry.elliptic_curve.weierstrass: Yes mathlib4#5294 e2e7f2ac359e7514e4d40061d7c08bb69487ba4e
 algebraic_geometry.function_field: No mathlib4#5596 d39590fc8728fbf6743249802486f8c91ffe07bc
 algebraic_geometry.gluing: Yes mathlib4#5446 533f62f4dd62a5aad24a04326e6e787c8f7e98b1
-algebraic_geometry.limits: 'No'
+algebraic_geometry.limits: No mathlib4#5598 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebraic_geometry.locally_ringed_space: Yes mathlib4#4589 f0c8bf9245297a541f468be517f1bde6195105e9
 algebraic_geometry.locally_ringed_space.has_colimits: Yes mathlib4#5260 533f62f4dd62a5aad24a04326e6e787c8f7e98b1
 algebraic_geometry.morphisms.basic: 'No'
@@ -840,7 +840,7 @@ analysis.specific_limits.normed: Yes mathlib4#3419 f2ce6086713c78a7f880485f7917e
 analysis.subadditive: Yes mathlib4#2772 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.sum_integral_comparisons: Yes mathlib4#4902 9003f28797c0664a49e4179487267c494477d853
 analysis.von_neumann_algebra.basic: Yes mathlib4#4569 46b633fd842bef9469441c0209906f6dddd2b4f5
-arithcc: 'No'
+arithcc: Yes mathlib4#5595 eb3595ed8610db8107b75b75ab64ab6390684155
 canonically_ordered_comm_semiring_two_mul: Yes mathlib4#5162 328375597f2c0dd00522d9c2e5a33b6a6128feeb
 category_theory.Fintype: Yes mathlib4#3365 c3019c79074b0619edb4b27553a91b2e82242395
 category_theory.abelian.basic: Yes mathlib4#2769 a5ff45a1c92c278b03b52459a620cfd9c49ebc80
