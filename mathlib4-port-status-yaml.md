@@ -660,19 +660,7 @@ algebra.category.fgModule.basic:
     commit: 74403a3b2551b0970855e14ef5e8fd0d6af1bfc2
     repo: leanprover-community/mathlib
 algebra.category.fgModule.limits:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Algebra/Category/FGModuleCat/Limits.lean
-  mathlib4_pr: 5519
   ported: false
-  source:
-    commit: 19a70dceb9dff0994b92d2dd049de7d84d28112b
-    repo: leanprover-community/mathlib
 algebra.char_p.algebra:
   mathlib4_file: Mathlib/Algebra/CharP/Algebra.lean
   mathlib4_pr: 3037
@@ -16657,19 +16645,7 @@ number_theory.legendre_symbol.mul_character:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
 number_theory.legendre_symbol.norm_num:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 33DBEC
-    name: meta
-  mathlib4_file: Mathlib/Tactic/NormNum/LegendreSymbol.lean
-  mathlib4_pr: 5548
   ported: false
-  source:
-    commit: e2621d935895abe70071ab828a4ee6e26a52afe4
-    repo: leanprover-community/mathlib
 number_theory.legendre_symbol.quadratic_char.basic:
   mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/QuadraticChar/Basic.lean
   mathlib4_pr: 5175
