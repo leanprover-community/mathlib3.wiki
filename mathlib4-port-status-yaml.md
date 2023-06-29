@@ -16655,8 +16655,6 @@ number_theory.legendre_symbol.norm_num:
     name: mathlib-port
   - color: 33DBEC
     name: meta
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Tactic/NormNum/LegendreSymbol.lean
   mathlib4_pr: 5548
   ported: false
