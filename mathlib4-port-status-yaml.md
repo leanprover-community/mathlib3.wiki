@@ -14051,10 +14051,10 @@ imo.imo2019_q1:
     repo: leanprover-community/mathlib
 imo.imo2019_q2:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Archive/Imo/Imo2019Q2.lean
   mathlib4_pr: 5573
   ported: false
