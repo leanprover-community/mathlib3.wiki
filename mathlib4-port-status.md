@@ -470,7 +470,7 @@ algebraic_geometry.Spec: Yes mathlib4#4599 f0c8bf9245297a541f468be517f1bde619510
 algebraic_geometry.elliptic_curve.point: No mathlib4#5541 e2e7f2ac359e7514e4d40061d7c08bb69487ba4e
 algebraic_geometry.elliptic_curve.weierstrass: Yes mathlib4#5294 e2e7f2ac359e7514e4d40061d7c08bb69487ba4e
 algebraic_geometry.function_field: 'No'
-algebraic_geometry.gluing: 'No'
+algebraic_geometry.gluing: Yes mathlib4#5446 533f62f4dd62a5aad24a04326e6e787c8f7e98b1
 algebraic_geometry.limits: 'No'
 algebraic_geometry.locally_ringed_space: Yes mathlib4#4589 f0c8bf9245297a541f468be517f1bde6195105e9
 algebraic_geometry.locally_ringed_space.has_colimits: Yes mathlib4#5260 533f62f4dd62a5aad24a04326e6e787c8f7e98b1
