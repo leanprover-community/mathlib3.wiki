@@ -14808,9 +14808,7 @@ linear_algebra.matrix.reindex:
     repo: leanprover-community/mathlib
 linear_algebra.matrix.schur_complement:
   comment:
-    message: 'Please wait for mathlib3#19156
-
-      '
+    message: Please wait for mathlib3#19156
   labels:
   - color: e899cd
     name: WIP

@@ -2161,10 +2161,8 @@ linear_algebra.matrix.orthogonal: Yes mathlib4#3235 790e98fbb5ec433d89d833320954
 linear_algebra.matrix.polynomial: Yes mathlib4#3550 70fd9563a21e7b963887c9360bd29b2393e6225a
 linear_algebra.matrix.pos_def: Yes mathlib4#5060 07992a1d1f7a4176c6d3f160209608be4e198566
 linear_algebra.matrix.reindex: Yes mathlib4#3549 1cfdf5f34e1044ecb65d10be753008baaf118edf
-linear_algebra.matrix.schur_complement: 'No mathlib4#5491 96aa788f3e443efb3dace8a634258a9259364f43
+linear_algebra.matrix.schur_complement: No mathlib4#5491 96aa788f3e443efb3dace8a634258a9259364f43
   Please wait for mathlib3#19156
-
-  '
 linear_algebra.matrix.sesquilinear_form: Yes mathlib4#4315 84582d2872fb47c0c17eec7382dc097c9ec7137a
 linear_algebra.matrix.special_linear_group: Yes mathlib4#3710 f06058e64b7e8397234455038f3f8aec83aaba5a
 linear_algebra.matrix.spectrum: Yes mathlib4#5059 46b633fd842bef9469441c0209906f6dddd2b4f5
