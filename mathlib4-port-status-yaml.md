@@ -3184,14 +3184,9 @@ algebraic_geometry.properties:
     commit: 88474d1b5af6d37c2ab728b757771bced7f5194c
     repo: leanprover-community/mathlib
 algebraic_geometry.pullbacks:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicGeometry/Pullbacks.lean
   mathlib4_pr: 5583
-  ported: false
+  ported: true
   source:
     commit: 7316286ff2942aa14e540add9058c6b0aa1c8070
     repo: leanprover-community/mathlib

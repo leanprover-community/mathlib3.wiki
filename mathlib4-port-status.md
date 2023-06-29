@@ -491,7 +491,7 @@ algebraic_geometry.projective_spectrum.scheme: 'No'
 algebraic_geometry.projective_spectrum.structure_sheaf: No mathlib4#5224 486cb2f3bda4a67557c6285f5bd0c3348c1eea81
 algebraic_geometry.projective_spectrum.topology: Yes mathlib4#4171 d39590fc8728fbf6743249802486f8c91ffe07bc
 algebraic_geometry.properties: Yes mathlib4#5585 88474d1b5af6d37c2ab728b757771bced7f5194c
-algebraic_geometry.pullbacks: No mathlib4#5583 7316286ff2942aa14e540add9058c6b0aa1c8070
+algebraic_geometry.pullbacks: Yes mathlib4#5583 7316286ff2942aa14e540add9058c6b0aa1c8070
 algebraic_geometry.ringed_space: Yes mathlib4#4499 d39590fc8728fbf6743249802486f8c91ffe07bc
 algebraic_geometry.sheafed_space: Yes mathlib4#4405 f384f5d1a4e39f36817b8d22afff7b52af8121d1
 algebraic_geometry.stalks: Yes mathlib4#4498 d39590fc8728fbf6743249802486f8c91ffe07bc
