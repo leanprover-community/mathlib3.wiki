@@ -665,6 +665,8 @@ algebra.category.fgModule.limits:
     name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/FGModuleCat/Limits.lean
   mathlib4_pr: 5519
   ported: false
@@ -3170,7 +3172,17 @@ algebraic_geometry.projective_spectrum.topology:
     commit: d39590fc8728fbf6743249802486f8c91ffe07bc
     repo: leanprover-community/mathlib
 algebraic_geometry.properties:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/AlgebraicGeometry/Properties.lean
+  mathlib4_pr: 5585
   ported: false
+  source:
+    commit: 88474d1b5af6d37c2ab728b757771bced7f5194c
+    repo: leanprover-community/mathlib
 algebraic_geometry.pullbacks:
   labels:
   - color: 006B75
@@ -3455,6 +3467,8 @@ analysis.analytic.composition:
     repo: leanprover-community/mathlib
 analysis.analytic.inverse:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Analytic/Inverse.lean
