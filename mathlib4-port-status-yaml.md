@@ -19487,14 +19487,9 @@ ring_theory.witt_vector.frobenius:
     commit: 0723536a0522d24fc2f159a096fb3304bef77472
     repo: leanprover-community/mathlib
 ring_theory.witt_vector.frobenius_fraction_field:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/WittVector/FrobeniusFractionField.lean
   mathlib4_pr: 5561
-  ported: false
+  ported: true
   source:
     commit: cead93130da7100f8a9fe22ee210f7636a91168f
     repo: leanprover-community/mathlib
@@ -19781,14 +19776,9 @@ set_theory.surreal.basic:
     commit: ee02a30e209a2a77b93eac1254e8c66e76192f54
     repo: leanprover-community/mathlib
 set_theory.surreal.dyadic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/SetTheory/Surreal/Dyadic.lean
   mathlib4_pr: 5552
-  ported: false
+  ported: true
   source:
     commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
     repo: leanprover-community/mathlib

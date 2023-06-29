@@ -2832,7 +2832,7 @@ ring_theory.witt_vector.defs: Yes mathlib4#4687 f1944b30c97c5eb626e498307dec8b02
 ring_theory.witt_vector.discrete_valuation_ring: Yes mathlib4#5557 c163ec99dfc664628ca15d215fce0a5b9c265b68
 ring_theory.witt_vector.domain: Yes mathlib4#5533 b1d911acd60ab198808e853292106ee352b648ea
 ring_theory.witt_vector.frobenius: Yes mathlib4#4887 0723536a0522d24fc2f159a096fb3304bef77472
-ring_theory.witt_vector.frobenius_fraction_field: No mathlib4#5561 cead93130da7100f8a9fe22ee210f7636a91168f
+ring_theory.witt_vector.frobenius_fraction_field: Yes mathlib4#5561 cead93130da7100f8a9fe22ee210f7636a91168f
 ring_theory.witt_vector.identities: Yes mathlib4#5527 0798037604b2d91748f9b43925fb7570a5f3256c
 ring_theory.witt_vector.init_tail: Yes mathlib4#5520 0798037604b2d91748f9b43925fb7570a5f3256c
 ring_theory.witt_vector.is_poly: Yes mathlib4#4851 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
@@ -2874,7 +2874,7 @@ set_theory.ordinal.notation: Yes mathlib4#2470 b67044ba53af18680e1dd246861d9584e
 set_theory.ordinal.principal: Yes mathlib4#2442 9b2660e1b25419042c8da10bf411aa3c67f14383
 set_theory.ordinal.topology: Yes mathlib4#2342 740acc0e6f9adf4423f92a485d0456fc271482da
 set_theory.surreal.basic: Yes mathlib4#5515 ee02a30e209a2a77b93eac1254e8c66e76192f54
-set_theory.surreal.dyadic: No mathlib4#5552 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
+set_theory.surreal.dyadic: Yes mathlib4#5552 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 set_theory.zfc.basic: Yes mathlib4#3334 f0b3759a8ef0bd8239ecdaa5e1089add5feebe1a
 set_theory.zfc.ordinal: Yes mathlib4#3334 98bbc3526516bca903bff09ea10c4206bf079e6b
 sorgenfrey_line: No mathlib4#4978 328375597f2c0dd00522d9c2e5a33b6a6128feeb
