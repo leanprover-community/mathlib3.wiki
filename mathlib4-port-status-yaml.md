@@ -3185,10 +3185,10 @@ algebraic_geometry.properties:
     repo: leanprover-community/mathlib
 algebraic_geometry.pullbacks:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicGeometry/Pullbacks.lean
   mathlib4_pr: 5583
   ported: false
@@ -5631,12 +5631,10 @@ analysis.von_neumann_algebra.basic:
     repo: leanprover-community/mathlib
 arithcc:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Archive/Arithcc.lean
   mathlib4_pr: 5595
   ported: false
