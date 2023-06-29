@@ -2162,7 +2162,7 @@ linear_algebra.matrix.polynomial: Yes mathlib4#3550 70fd9563a21e7b963887c9360bd2
 linear_algebra.matrix.pos_def: Yes mathlib4#5060 07992a1d1f7a4176c6d3f160209608be4e198566
 linear_algebra.matrix.reindex: Yes mathlib4#3549 1cfdf5f34e1044ecb65d10be753008baaf118edf
 linear_algebra.matrix.schur_complement: 'No mathlib4#5491 96aa788f3e443efb3dace8a634258a9259364f43
-  Please wait for mathlib3#18843
+  Please wait for mathlib3#19156
 
   '
 linear_algebra.matrix.sesquilinear_form: Yes mathlib4#4315 84582d2872fb47c0c17eec7382dc097c9ec7137a
