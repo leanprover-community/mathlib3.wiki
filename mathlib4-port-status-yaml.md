@@ -3062,10 +3062,10 @@ algebraic_geometry.function_field:
   ported: false
 algebraic_geometry.gluing:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicGeometry/Gluing.lean
   mathlib4_pr: 5446
   ported: false
@@ -19483,10 +19483,10 @@ ring_theory.witt_vector.frobenius:
     repo: leanprover-community/mathlib
 ring_theory.witt_vector.frobenius_fraction_field:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/WittVector/FrobeniusFractionField.lean
   mathlib4_pr: 5561
   ported: false
@@ -19777,10 +19777,10 @@ set_theory.surreal.basic:
     repo: leanprover-community/mathlib
 set_theory.surreal.dyadic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/SetTheory/Surreal/Dyadic.lean
   mathlib4_pr: 5552
   ported: false
