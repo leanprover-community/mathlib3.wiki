@@ -3168,10 +3168,10 @@ algebraic_geometry.projective_spectrum.topology:
     repo: leanprover-community/mathlib
 algebraic_geometry.properties:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicGeometry/Properties.lean
   mathlib4_pr: 5585
   ported: false
@@ -19657,10 +19657,10 @@ set_theory.game.impartial:
     repo: leanprover-community/mathlib
 set_theory.game.nim:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/SetTheory/Game/Nim.lean
   mathlib4_pr: 5550
   ported: false
