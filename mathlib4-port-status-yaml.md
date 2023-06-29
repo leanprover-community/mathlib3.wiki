@@ -16968,8 +16968,6 @@ number_theory.zeta_function:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/NumberTheory/ZetaFunction.lean
   mathlib4_pr: 5556
   ported: false
@@ -17206,8 +17204,6 @@ order.category.omega_complete_partial_order:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Order/Category/OmegaCompletePartialOrder.lean
   mathlib4_pr: 5578
   ported: false
