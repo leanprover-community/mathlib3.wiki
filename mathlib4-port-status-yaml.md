@@ -3044,7 +3044,17 @@ algebraic_geometry.elliptic_curve.weierstrass:
     commit: e2e7f2ac359e7514e4d40061d7c08bb69487ba4e
     repo: leanprover-community/mathlib
 algebraic_geometry.function_field:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/AlgebraicGeometry/FunctionField.lean
+  mathlib4_pr: 5596
   ported: false
+  source:
+    commit: d39590fc8728fbf6743249802486f8c91ffe07bc
+    repo: leanprover-community/mathlib
 algebraic_geometry.gluing:
   mathlib4_file: Mathlib/AlgebraicGeometry/Gluing.lean
   mathlib4_pr: 5446
@@ -3175,8 +3185,12 @@ algebraic_geometry.properties:
     repo: leanprover-community/mathlib
 algebraic_geometry.pullbacks:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/AlgebraicGeometry/Pullbacks.lean
   mathlib4_pr: 5583
   ported: false
@@ -14329,10 +14343,10 @@ linear_algebra.clifford_algebra.equivs:
     repo: leanprover-community/mathlib
 linear_algebra.clifford_algebra.even:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/CliffordAlgebra/Even.lean
   mathlib4_pr: 5408
   ported: false
