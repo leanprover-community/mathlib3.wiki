@@ -490,7 +490,7 @@ algebraic_geometry.prime_spectrum.noetherian: Yes mathlib4#4364 052f6013363326d5
 algebraic_geometry.projective_spectrum.scheme: 'No'
 algebraic_geometry.projective_spectrum.structure_sheaf: No mathlib4#5224 486cb2f3bda4a67557c6285f5bd0c3348c1eea81
 algebraic_geometry.projective_spectrum.topology: Yes mathlib4#4171 d39590fc8728fbf6743249802486f8c91ffe07bc
-algebraic_geometry.properties: No mathlib4#5585 88474d1b5af6d37c2ab728b757771bced7f5194c
+algebraic_geometry.properties: 'No'
 algebraic_geometry.pullbacks: No mathlib4#5583 7316286ff2942aa14e540add9058c6b0aa1c8070
 algebraic_geometry.ringed_space: Yes mathlib4#4499 d39590fc8728fbf6743249802486f8c91ffe07bc
 algebraic_geometry.sheafed_space: Yes mathlib4#4405 f384f5d1a4e39f36817b8d22afff7b52af8121d1
@@ -641,7 +641,7 @@ analysis.convex.combination: Yes mathlib4#3598 2de9c37fa71dde2f1c6feff19876dd6a7
 analysis.convex.complex: Yes mathlib4#3763 15730e8d0af237a2ebafeb8cfbbcf71f6160c2e9
 analysis.convex.cone.basic: Yes mathlib4#4152 915591b2bb3ea303648db07284a161a7f2a9e3d4
 analysis.convex.cone.dual: Yes mathlib4#4410 915591b2bb3ea303648db07284a161a7f2a9e3d4
-analysis.convex.cone.proper: No Please wait for mathlib3#19008
+analysis.convex.cone.proper: 'No'
 analysis.convex.contractible: Yes mathlib4#3983 3339976e2bcae9f1c81e620836d1eb736e3c4700
 analysis.convex.exposed: Yes mathlib4#3453 48024901a8e2a462363650c50d62248a77cbcab3
 analysis.convex.extrema: Yes mathlib4#3375 f2ce6086713c78a7f880485f7917ea547a215982

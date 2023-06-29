@@ -3167,17 +3167,7 @@ algebraic_geometry.projective_spectrum.topology:
     commit: d39590fc8728fbf6743249802486f8c91ffe07bc
     repo: leanprover-community/mathlib
 algebraic_geometry.properties:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/AlgebraicGeometry/Properties.lean
-  mathlib4_pr: 5585
   ported: false
-  source:
-    commit: 88474d1b5af6d37c2ab728b757771bced7f5194c
-    repo: leanprover-community/mathlib
 algebraic_geometry.pullbacks:
   labels:
   - color: 006B75
@@ -4226,8 +4216,6 @@ analysis.convex.cone.dual:
     commit: 915591b2bb3ea303648db07284a161a7f2a9e3d4
     repo: leanprover-community/mathlib
 analysis.convex.cone.proper:
-  comment:
-    message: Please wait for mathlib3#19008
   ported: false
 analysis.convex.contractible:
   mathlib4_file: Mathlib/Analysis/Convex/Contractible.lean
