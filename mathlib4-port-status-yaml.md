@@ -665,10 +665,12 @@ algebra.category.fgModule.basic:
     repo: leanprover-community/mathlib
 algebra.category.fgModule.limits:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/Category/FGModuleCat/Limits.lean
   mathlib4_pr: 5519
   ported: false
@@ -16959,10 +16961,10 @@ number_theory.wilson:
     repo: leanprover-community/mathlib
 number_theory.zeta_function:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/ZetaFunction.lean
   mathlib4_pr: 5556
   ported: false
@@ -17195,10 +17197,10 @@ order.category.Semilat:
     repo: leanprover-community/mathlib
 order.category.omega_complete_partial_order:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Order/Category/OmegaCompletePartialOrder.lean
   mathlib4_pr: 5578
   ported: false
