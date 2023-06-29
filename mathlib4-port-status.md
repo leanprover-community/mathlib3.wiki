@@ -463,7 +463,7 @@ algebra.triv_sq_zero_ext: Yes mathlib4#2951 ce7e9d53d4bbc38065db3b595cd5bd73c323
 algebra.tropical.basic: Yes mathlib4#1165 9116dd6709f303dcf781632e15fdef382b0fc579
 algebra.tropical.big_operators: Yes mathlib4#1760 d6fad0e5bf2d6f48da9175d25c3dc5706b3834ce
 algebra.tropical.lattice: Yes mathlib4#1349 6d0adfa76594f304b4650d098273d4366edeb61b
-algebraic_geometry.AffineScheme: No mathlib4#5394 88474d1b5af6d37c2ab728b757771bced7f5194c
+algebraic_geometry.AffineScheme: Yes mathlib4#5394 88474d1b5af6d37c2ab728b757771bced7f5194c
 algebraic_geometry.Gamma_Spec_adjunction: Yes mathlib4#5079 d39590fc8728fbf6743249802486f8c91ffe07bc
 algebraic_geometry.Scheme: Yes mathlib4#5040 06c75afebd8b612d3b20fe836424298f2387ca53
 algebraic_geometry.Spec: Yes mathlib4#4599 f0c8bf9245297a541f468be517f1bde6195105e9
