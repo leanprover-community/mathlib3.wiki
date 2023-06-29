@@ -230,10 +230,6 @@ algebra.big_operators.nat_antidiagonal:
     commit: 008205aa645b3f194c1da47025c5f110c8406eab
     repo: leanprover-community/mathlib
 algebra.big_operators.norm_num:
-  comment:
-    message: '@Vierkantor work in progress on `norm_num-bigop` branch
-
-      '
   labels:
   - color: ffee44
     name: awaiting-review
@@ -1523,8 +1519,6 @@ algebra.homology.differential_object:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/Homology/DifferentialObject.lean
   mathlib4_pr: 5033
   ported: false
@@ -16954,12 +16948,12 @@ number_theory.wilson:
     repo: leanprover-community/mathlib
 number_theory.zeta_function:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/ZetaFunction.lean
-  mathlib4_pr: 5556
+  mathlib4_pr: 4391
   ported: false
   source:
     commit: 57f9349f2fe19d2de7207e99b0341808d977cdcf
@@ -17190,12 +17184,12 @@ order.category.Semilat:
     repo: leanprover-community/mathlib
 order.category.omega_complete_partial_order:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Order/Category/OmegaCompletePartialOrder.lean
-  mathlib4_pr: 5578
+  mathlib4_pr: 4391
   ported: false
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a

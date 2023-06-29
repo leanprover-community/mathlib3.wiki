@@ -67,10 +67,7 @@ algebra.big_operators.intervals: Yes mathlib4#1901 f7fc89d5d5ff1db2d1242c7bb0e90
 algebra.big_operators.multiset.basic: Yes mathlib4#1526 6c5f73fd6f6cc83122788a80a27cdd54663609f4
 algebra.big_operators.multiset.lemmas: Yes mathlib4#1536 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 algebra.big_operators.nat_antidiagonal: Yes mathlib4#1656 008205aa645b3f194c1da47025c5f110c8406eab
-algebra.big_operators.norm_num: 'No mathlib4#4350 70fd9563a21e7b963887c9360bd29b2393e6225a
-  @Vierkantor work in progress on `norm_num-bigop` branch
-
-  '
+algebra.big_operators.norm_num: No mathlib4#4350 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebra.big_operators.option: Yes mathlib4#1653 008205aa645b3f194c1da47025c5f110c8406eab
 algebra.big_operators.order: Yes mathlib4#1673 824f9ae93a4f5174d2ea948e2d75843dd83447bb
 algebra.big_operators.pi: Yes mathlib4#1687 fa2309577c7009ea243cffdf990cd6c84f0ad497
@@ -2470,7 +2467,7 @@ number_theory.sum_two_squares: Yes mathlib4#5487 5b2fe80501ff327b9109fb09b7cc8c3
 number_theory.von_mangoldt: Yes mathlib4#4494 c946d6097a6925ad16d7ec55677bbc977f9846de
 number_theory.well_approximable: Yes mathlib4#5255 f0c8bf9245297a541f468be517f1bde6195105e9
 number_theory.wilson: Yes mathlib4#4970 c471da714c044131b90c133701e51b877c246677
-number_theory.zeta_function: No mathlib4#5556 57f9349f2fe19d2de7207e99b0341808d977cdcf
+number_theory.zeta_function: No mathlib4#4391 57f9349f2fe19d2de7207e99b0341808d977cdcf
 number_theory.zeta_values: Yes mathlib4#5300 f0c8bf9245297a541f468be517f1bde6195105e9
 number_theory.zsqrtd.basic: Yes mathlib4#3034 e8638a0fcaf73e4500469f368ef9494e495099b3
 number_theory.zsqrtd.gaussian_int: Yes mathlib4#5134 5b2fe80501ff327b9109fb09b7cc8c325cd0d7d9
@@ -2503,7 +2500,7 @@ order.category.NonemptyFinLinOrd: Yes mathlib4#3282 fa4a805d16a9cd9c96e0f8edeb57
 order.category.PartOrd: Yes mathlib4#3266 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.Preord: Yes mathlib4#3265 e8ac6315bcfcbaf2d19a046719c3b553206dac75
 order.category.Semilat: Yes mathlib4#4990 e8ac6315bcfcbaf2d19a046719c3b553206dac75
-order.category.omega_complete_partial_order: No mathlib4#5578 70fd9563a21e7b963887c9360bd29b2393e6225a
+order.category.omega_complete_partial_order: No mathlib4#4391 70fd9563a21e7b963887c9360bd29b2393e6225a
 order.chain: Yes mathlib4#1205 c227d107bbada5d0d9d20287e3282c0a7f1651a0
 order.circular: Yes mathlib4#1489 213b0cff7bc5ab6696ee07cceec80829ce42efec
 order.closure: Yes mathlib4#1263 f252872231e87a5db80d9938fc05530e70f23a94
