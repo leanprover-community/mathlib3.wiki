@@ -3086,7 +3086,12 @@ algebraic_geometry.locally_ringed_space.has_colimits:
     commit: 533f62f4dd62a5aad24a04326e6e787c8f7e98b1
     repo: leanprover-community/mathlib
 algebraic_geometry.morphisms.basic:
-  ported: false
+  mathlib4_file: Mathlib/AlgebraicGeometry/Morphisms/Basic.lean
+  mathlib4_pr: 5599
+  ported: true
+  source:
+    commit: 434e2fd21c1900747afc6d13d8be7f4eedba7218
+    repo: leanprover-community/mathlib
 algebraic_geometry.morphisms.finite_type:
   ported: false
 algebraic_geometry.morphisms.open_immersion:
