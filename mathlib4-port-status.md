@@ -913,7 +913,7 @@ category_theory.closed.zero: Yes mathlib4#4921 70fd9563a21e7b963887c9360bd29b239
 category_theory.cofiltered_system: Yes mathlib4#3977 178a32653e369dce2da68dc6b2694e385d484ef1
 category_theory.comm_sq: Yes mathlib4#2322 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.comma: Yes mathlib4#2260 8a318021995877a44630c898d0b2bc376fceef3b
-category_theory.concrete_category.basic: Yes mathlib4#2619 05b820ec79b3c98a7dbf1cb32e181584166da2ca
+category_theory.concrete_category.basic: Yes mathlib4#2619 311ef8c4b4ae2804ea76b8a611bc5ea1d9c16872
 category_theory.concrete_category.bundled: Yes mathlib4#514 a148d797a1094ab554ad4183a4ad6f130358ef64
 category_theory.concrete_category.bundled_hom: Yes mathlib4#2740 77ca1ed347337ecbafa9d9f4a55e330e44e9f9f8
 category_theory.concrete_category.elementwise: Yes mathlib4#2901 70fd9563a21e7b963887c9360bd29b2393e6225a
