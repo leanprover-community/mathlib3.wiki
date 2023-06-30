@@ -5414,6 +5414,13 @@ analysis.special_functions.japanese_bracket:
 analysis.special_functions.log.base:
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Log/Base.lean
   mathlib4_pr: 4140
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5609
   ported: true
   source:
     commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
@@ -5421,6 +5428,13 @@ analysis.special_functions.log.base:
 analysis.special_functions.log.basic:
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Log/Basic.lean
   mathlib4_pr: 4019
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5609
   ported: true
   source:
     commit: a8b2226cfb0a79f5986492053fc49b1a0c6aeffb
