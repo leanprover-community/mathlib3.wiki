@@ -13107,8 +13107,8 @@ geometry.manifold.algebra.smooth_functions:
   labels:
   - color: cc317c
     name: help-wanted
-  - color: f99094
-    name: merge-conflict
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Geometry/Manifold/Algebra/SmoothFunctions.lean
   mathlib4_pr: 5461
   ported: false
