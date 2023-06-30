@@ -3047,8 +3047,8 @@ algebraic_geometry.elliptic_curve.weierstrass:
     repo: leanprover-community/mathlib
 algebraic_geometry.function_field:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicGeometry/FunctionField.lean
