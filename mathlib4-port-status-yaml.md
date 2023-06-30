@@ -13984,8 +13984,8 @@ imo.imo1987_q1:
     repo: leanprover-community/mathlib
 imo.imo1988_q6:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Archive/Imo/Imo1988Q6.lean
