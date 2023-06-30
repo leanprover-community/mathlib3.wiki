@@ -3046,14 +3046,9 @@ algebraic_geometry.elliptic_curve.weierstrass:
     commit: e2e7f2ac359e7514e4d40061d7c08bb69487ba4e
     repo: leanprover-community/mathlib
 algebraic_geometry.function_field:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicGeometry/FunctionField.lean
   mathlib4_pr: 5596
-  ported: false
+  ported: true
   source:
     commit: d39590fc8728fbf6743249802486f8c91ffe07bc
     repo: leanprover-community/mathlib
@@ -13188,6 +13183,8 @@ geometry.manifold.instances.sphere:
   labels:
   - color: e899cd
     name: WIP
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Geometry/Manifold/Instances/Sphere.lean
   mathlib4_pr: 5571
   ported: false
