@@ -3087,8 +3087,8 @@ algebraic_geometry.locally_ringed_space.has_colimits:
     repo: leanprover-community/mathlib
 algebraic_geometry.morphisms.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicGeometry/Morphisms/Basic.lean
@@ -19586,10 +19586,10 @@ ring_theory.witt_vector.is_poly:
     repo: leanprover-community/mathlib
 ring_theory.witt_vector.isocrystal:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/WittVector/Isocrystal.lean
   mathlib4_pr: 5579
   ported: false
