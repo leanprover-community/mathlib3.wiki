@@ -644,11 +644,13 @@ algebra.category.Ring.limits:
     repo: leanprover-community/mathlib
 algebra.category.Semigroup.basic:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  mathlib4_file: Mathlib/Algebra/Category/Semigroup/Basic.lean
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Algebra/Category/SemigroupCat/Basic.lean
   mathlib4_pr: 4857
   ported: false
   source:
