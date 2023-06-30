@@ -3047,10 +3047,10 @@ algebraic_geometry.elliptic_curve.weierstrass:
     repo: leanprover-community/mathlib
 algebraic_geometry.function_field:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicGeometry/FunctionField.lean
   mathlib4_pr: 5596
   ported: false
