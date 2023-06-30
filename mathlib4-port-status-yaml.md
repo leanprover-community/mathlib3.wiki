@@ -19581,8 +19581,8 @@ ring_theory.witt_vector.is_poly:
     repo: leanprover-community/mathlib
 ring_theory.witt_vector.isocrystal:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/WittVector/Isocrystal.lean
