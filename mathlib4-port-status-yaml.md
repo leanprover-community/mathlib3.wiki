@@ -5136,13 +5136,6 @@ analysis.normed_space.mazur_ulam:
 analysis.normed_space.multilinear:
   mathlib4_file: Mathlib/Analysis/NormedSpace/Multilinear.lean
   mathlib4_pr: 4057
-  mathlib4_sync_prs:
-  - labels:
-    - color: e899cd
-      name: WIP
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5610
   ported: true
   source:
     commit: 284fdd2962e67d2932fa3a79ce19fcf92d38e228
@@ -20103,13 +20096,6 @@ topology.algebra.module.locally_convex:
 topology.algebra.module.multilinear:
   mathlib4_file: Mathlib/Topology/Algebra/Module/Multilinear.lean
   mathlib4_pr: 3348
-  mathlib4_sync_prs:
-  - labels:
-    - color: e899cd
-      name: WIP
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5610
   ported: true
   source:
     commit: 284fdd2962e67d2932fa3a79ce19fcf92d38e228
