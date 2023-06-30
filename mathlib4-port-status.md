@@ -2831,7 +2831,7 @@ ring_theory.witt_vector.frobenius_fraction_field: Yes mathlib4#5561 cead93130da7
 ring_theory.witt_vector.identities: Yes mathlib4#5527 0798037604b2d91748f9b43925fb7570a5f3256c
 ring_theory.witt_vector.init_tail: Yes mathlib4#5520 0798037604b2d91748f9b43925fb7570a5f3256c
 ring_theory.witt_vector.is_poly: Yes mathlib4#4851 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
-ring_theory.witt_vector.isocrystal: 'No'
+ring_theory.witt_vector.isocrystal: Yes mathlib4#5579 6d584f1709bedbed9175bd9350df46599bdd7213
 ring_theory.witt_vector.mul_coeff: Yes mathlib4#5554 2f5b500a507264de86d666a5f87ddb976e2d8de4
 ring_theory.witt_vector.mul_p: Yes mathlib4#4869 7abfbc92eec87190fba3ed3d5ec58e7c167e7144
 ring_theory.witt_vector.structure_polynomial: Yes mathlib4#4633 70fd9563a21e7b963887c9360bd29b2393e6225a

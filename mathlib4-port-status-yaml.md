@@ -19585,7 +19585,12 @@ ring_theory.witt_vector.is_poly:
     commit: 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
     repo: leanprover-community/mathlib
 ring_theory.witt_vector.isocrystal:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/WittVector/Isocrystal.lean
+  mathlib4_pr: 5579
+  ported: true
+  source:
+    commit: 6d584f1709bedbed9175bd9350df46599bdd7213
+    repo: leanprover-community/mathlib
 ring_theory.witt_vector.mul_coeff:
   mathlib4_file: Mathlib/RingTheory/WittVector/MulCoeff.lean
   mathlib4_pr: 5554
