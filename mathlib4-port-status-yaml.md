@@ -13962,7 +13962,17 @@ imo.imo1987_q1:
     commit: 5f25c089cb34db4db112556f23c50d12da81b297
     repo: leanprover-community/mathlib
 imo.imo1988_q6:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Archive/Imo/Imo1988Q6.lean
+  mathlib4_pr: 5608
   ported: false
+  source:
+    commit: 308826471968962c6b59c7ff82a22757386603e3
+    repo: leanprover-community/mathlib
 imo.imo1994_q1:
   mathlib4_file: Archive/Imo/Imo1994Q1.lean
   mathlib4_pr: 5125
