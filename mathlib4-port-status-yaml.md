@@ -18343,10 +18343,12 @@ representation_theory.group_cohomology.resolution:
     repo: leanprover-community/mathlib
 representation_theory.invariants:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/RepresentationTheory/Invariants.lean
   mathlib4_pr: 5655
   ported: false
@@ -19725,12 +19727,12 @@ set_theory.game.birthday:
     repo: leanprover-community/mathlib
 set_theory.game.domineering:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/SetTheory/Game/Domineering.lean
   mathlib4_pr: 5654
   ported: false
@@ -19773,16 +19775,9 @@ set_theory.game.short:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 set_theory.game.state:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/SetTheory/Game/State.lean
-  mathlib4_pr: 5654
-  ported: false
+  mathlib4_pr: 5653
+  ported: true
   source:
     commit: b134b2f5cf6dd25d4bbfd3c498b6e36c11a17225
     repo: leanprover-community/mathlib

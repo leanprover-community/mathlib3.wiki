@@ -2857,7 +2857,7 @@ set_theory.game.nim: Yes mathlib4#5550 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 set_theory.game.ordinal: Yes mathlib4#5480 b90e72c7eebbe8de7c8293a80208ea2ba135c834
 set_theory.game.pgame: Yes mathlib4#1512 dc9e5ba64653e017743ba5d2c28e42f9f486bf99
 set_theory.game.short: Yes mathlib4#5551 70fd9563a21e7b963887c9360bd29b2393e6225a
-set_theory.game.state: No mathlib4#5654 b134b2f5cf6dd25d4bbfd3c498b6e36c11a17225
+set_theory.game.state: Yes mathlib4#5653 b134b2f5cf6dd25d4bbfd3c498b6e36c11a17225
 set_theory.lists: Yes mathlib4#1575 497d1e06409995dd8ec95301fa8d8f3480187f4c
 set_theory.ordinal.arithmetic: Yes mathlib4#2271 e08a42b2dd544cf11eba72e5fc7bf199d4349925
 set_theory.ordinal.basic: Yes mathlib4#2217 8da9e30545433fdd8fe55a0d3da208e5d9263f03
