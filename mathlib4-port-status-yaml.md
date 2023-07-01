@@ -19719,10 +19719,10 @@ set_theory.game.birthday:
     repo: leanprover-community/mathlib
 set_theory.game.domineering:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/SetTheory/Game/Domineering.lean
@@ -19768,10 +19768,10 @@ set_theory.game.short:
     repo: leanprover-community/mathlib
 set_theory.game.state:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 1d76db
     name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/SetTheory/Game/State.lean
