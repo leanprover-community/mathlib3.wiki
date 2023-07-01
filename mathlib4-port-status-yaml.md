@@ -642,10 +642,10 @@ algebra.category.Ring.limits:
     repo: leanprover-community/mathlib
 algebra.category.Semigroup.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/SemigroupCat/Basic.lean
   mathlib4_pr: 4857
   ported: false
@@ -3087,10 +3087,10 @@ algebraic_geometry.morphisms.finite_type:
   ported: false
 algebraic_geometry.morphisms.open_immersion:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicGeometry/Morphisms/OpenImmersion.lean
   mathlib4_pr: 5638
   ported: false
@@ -3105,10 +3105,10 @@ algebraic_geometry.morphisms.ring_hom_properties:
   ported: false
 algebraic_geometry.morphisms.universally_closed:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicGeometry/Morphisms/UniversallyClosed.lean
   mathlib4_pr: 5637
   ported: false
@@ -20887,17 +20887,7 @@ topology.homotopy.path:
     commit: bb9d1c5085e0b7ea619806a68c5021927cecb2a6
     repo: leanprover-community/mathlib
 topology.homotopy.product:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Topology/Homotopy/Product.lean
-  mathlib4_pr: 3961
   ported: false
-  source:
-    commit: 6a51706df6baee825ace37c94dc9f75b64d7f035
-    repo: leanprover-community/mathlib
 topology.inseparable:
   mathlib4_file: Mathlib/Topology/Inseparable.lean
   mathlib4_pr: 1908
