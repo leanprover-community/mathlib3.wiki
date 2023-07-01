@@ -18347,8 +18347,6 @@ representation_theory.invariants:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/RepresentationTheory/Invariants.lean
   mathlib4_pr: 5655
   ported: false
