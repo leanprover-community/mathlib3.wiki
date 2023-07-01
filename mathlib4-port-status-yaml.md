@@ -13096,14 +13096,9 @@ geometry.manifold.algebra.monoid:
     commit: e354e865255654389cc46e6032160238df2e0f40
     repo: leanprover-community/mathlib
 geometry.manifold.algebra.smooth_functions:
-  labels:
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Geometry/Manifold/Algebra/SmoothFunctions.lean
-  mathlib4_pr: 5640
-  ported: false
+  mathlib4_pr: 5461
+  ported: true
   source:
     commit: e5ab837fc252451f3eb9124ae6e7b6f57455e7b9
     repo: leanprover-community/mathlib
