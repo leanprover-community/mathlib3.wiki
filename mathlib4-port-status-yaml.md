@@ -19758,7 +19758,17 @@ set_theory.game.short:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 set_theory.game.state:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/SetTheory/Game/State.lean
+  mathlib4_pr: 5653
   ported: false
+  source:
+    commit: b134b2f5cf6dd25d4bbfd3c498b6e36c11a17225
+    repo: leanprover-community/mathlib
 set_theory.lists:
   mathlib4_file: Mathlib/SetTheory/Lists.lean
   mathlib4_pr: 1575
