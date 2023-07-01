@@ -5149,8 +5149,8 @@ analysis.normed_space.multilinear:
   mathlib4_pr: 4057
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5610
@@ -5436,8 +5436,8 @@ analysis.special_functions.log.base:
   mathlib4_pr: 4140
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5609
@@ -5450,8 +5450,8 @@ analysis.special_functions.log.basic:
   mathlib4_pr: 4019
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5609
@@ -20127,8 +20127,8 @@ topology.algebra.module.multilinear:
   mathlib4_pr: 3348
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5610
