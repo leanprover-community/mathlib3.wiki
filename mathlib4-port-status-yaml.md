@@ -4248,6 +4248,15 @@ analysis.convex.cone.dual:
 analysis.convex.cone.proper:
   mathlib4_file: Mathlib/Analysis/Convex/Cone/Proper.lean
   mathlib4_pr: 5607
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5646
   ported: true
   source:
     commit: 74f1d61944a5a793e8c939d47608178c0a0cb0c2
