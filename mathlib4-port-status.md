@@ -766,7 +766,7 @@ analysis.normed_space.lp_equiv: Yes mathlib4#4554 6afc9b06856ad973f6a2619e3e8a0a
 analysis.normed_space.lp_space: Yes mathlib4#4554 de83b43717abe353f425855fcf0cedf9ea0fe8a4
 analysis.normed_space.matrix_exponential: Yes mathlib4#5381 1e3201306d4d9eb1fd54c60d7c4510ad5126f6f9
 analysis.normed_space.mazur_ulam: Yes mathlib4#4145 78261225eb5cedc61c5c74ecb44e5b385d13b733
-analysis.normed_space.multilinear: Yes mathlib4#4057 284fdd2962e67d2932fa3a79ce19fcf92d38e228
+analysis.normed_space.multilinear: Yes mathlib4#4057 f40476639bac089693a489c9e354ebd75dc0f886
 analysis.normed_space.operator_norm: Yes mathlib4#3903 f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
 analysis.normed_space.pi_Lp: Yes mathlib4#4345 9d013ad8430ddddd350cff5c3db830278ded3c79
 analysis.normed_space.pointwise: Yes mathlib4#3479 bc91ed7093bf098d253401e69df601fc33dde156
@@ -806,8 +806,8 @@ analysis.special_functions.gaussian: Yes mathlib4#5370 7982767093ae38cba236487f9
 analysis.special_functions.improper_integrals: Yes mathlib4#4928 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 analysis.special_functions.integrals: Yes mathlib4#4860 011cafb4a5bc695875d186e245d6b3df03bf6c40
 analysis.special_functions.japanese_bracket: Yes mathlib4#4924 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
-analysis.special_functions.log.base: Yes mathlib4#4140 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
-analysis.special_functions.log.basic: Yes mathlib4#4019 a8b2226cfb0a79f5986492053fc49b1a0c6aeffb
+analysis.special_functions.log.base: Yes mathlib4#4140 f23a09ce6d3f367220dc3cecad6b7eb69eb01690
+analysis.special_functions.log.basic: Yes mathlib4#4019 f23a09ce6d3f367220dc3cecad6b7eb69eb01690
 analysis.special_functions.log.deriv: Yes mathlib4#4669 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.special_functions.log.monotone: Yes mathlib4#4144 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
 analysis.special_functions.non_integrable: Yes mathlib4#4823 55ec6e9af7d3e0043f57e394cb06a72f6275273e
@@ -2904,7 +2904,7 @@ topology.algebra.module.determinant: Yes mathlib4#3766 4b262b8463002087e407be070
 topology.algebra.module.finite_dimension: Yes mathlib4#3796 9425b6f8220e53b059f5a4904786c3c4b50fc057
 topology.algebra.module.linear_pmap: Yes mathlib4#3297 f2ce6086713c78a7f880485f7917ea547a215982
 topology.algebra.module.locally_convex: Yes mathlib4#3637 f2ce6086713c78a7f880485f7917ea547a215982
-topology.algebra.module.multilinear: Yes mathlib4#3348 284fdd2962e67d2932fa3a79ce19fcf92d38e228
+topology.algebra.module.multilinear: Yes mathlib4#3348 f40476639bac089693a489c9e354ebd75dc0f886
 topology.algebra.module.simple: Yes mathlib4#3307 f430769b562e0cedef59ee1ed968d67e0e0c86ba
 topology.algebra.module.star: Yes mathlib4#4135 ad84a13c884fd19e286fb7abb36f4b9ba7e2f615
 topology.algebra.module.strong_topology: Yes mathlib4#3684 f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f

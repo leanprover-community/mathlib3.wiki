@@ -5147,16 +5147,9 @@ analysis.normed_space.mazur_ulam:
 analysis.normed_space.multilinear:
   mathlib4_file: Mathlib/Analysis/NormedSpace/Multilinear.lean
   mathlib4_pr: 4057
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5610
   ported: true
   source:
-    commit: 284fdd2962e67d2932fa3a79ce19fcf92d38e228
+    commit: f40476639bac089693a489c9e354ebd75dc0f886
     repo: leanprover-community/mathlib
 analysis.normed_space.operator_norm:
   mathlib4_file: Mathlib/Analysis/NormedSpace/OperatorNorm.lean
@@ -5434,30 +5427,16 @@ analysis.special_functions.japanese_bracket:
 analysis.special_functions.log.base:
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Log/Base.lean
   mathlib4_pr: 4140
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5609
   ported: true
   source:
-    commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
+    commit: f23a09ce6d3f367220dc3cecad6b7eb69eb01690
     repo: leanprover-community/mathlib
 analysis.special_functions.log.basic:
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Log/Basic.lean
   mathlib4_pr: 4019
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5609
   ported: true
   source:
-    commit: a8b2226cfb0a79f5986492053fc49b1a0c6aeffb
+    commit: f23a09ce6d3f367220dc3cecad6b7eb69eb01690
     repo: leanprover-community/mathlib
 analysis.special_functions.log.deriv:
   mathlib4_file: Mathlib/Analysis/SpecialFunctions/Log/Deriv.lean
@@ -20125,16 +20104,9 @@ topology.algebra.module.locally_convex:
 topology.algebra.module.multilinear:
   mathlib4_file: Mathlib/Topology/Algebra/Module/Multilinear.lean
   mathlib4_pr: 3348
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5610
   ported: true
   source:
-    commit: 284fdd2962e67d2932fa3a79ce19fcf92d38e228
+    commit: f40476639bac089693a489c9e354ebd75dc0f886
     repo: leanprover-community/mathlib
 topology.algebra.module.simple:
   mathlib4_file: Mathlib/Topology/Algebra/Module/Simple.lean
