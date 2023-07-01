@@ -3090,7 +3090,19 @@ algebraic_geometry.morphisms.basic:
 algebraic_geometry.morphisms.finite_type:
   ported: false
 algebraic_geometry.morphisms.open_immersion:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/AlgebraicGeometry/Morphisms/OpenImmersion.lean
+  mathlib4_pr: 5638
   ported: false
+  source:
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
+    repo: leanprover-community/mathlib
 algebraic_geometry.morphisms.quasi_compact:
   ported: false
 algebraic_geometry.morphisms.quasi_separated:
