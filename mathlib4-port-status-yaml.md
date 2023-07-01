@@ -13097,8 +13097,6 @@ geometry.manifold.algebra.monoid:
     repo: leanprover-community/mathlib
 geometry.manifold.algebra.smooth_functions:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
@@ -13172,8 +13170,6 @@ geometry.manifold.cont_mdiff_mfderiv:
     repo: leanprover-community/mathlib
 geometry.manifold.derivation_bundle:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
