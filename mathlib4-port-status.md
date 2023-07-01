@@ -2645,7 +2645,7 @@ probability.process.hitting_time: Yes mathlib4#5222 f2ce6086713c78a7f880485f7917
 probability.process.stopping: Yes mathlib4#5213 ba074af83b6cf54c3104e59402b39410ddbd6dca
 probability.strong_law: Yes mathlib4#5336 f2ce6086713c78a7f880485f7917ea547a215982
 probability.variance: Yes mathlib4#5200 f0c8bf9245297a541f468be517f1bde6195105e9
-pseudoelement: No mathlib4#5209 328375597f2c0dd00522d9c2e5a33b6a6128feeb
+pseudoelement: 'No'
 quadratic_form: Yes mathlib4#5121 328375597f2c0dd00522d9c2e5a33b6a6128feeb
 representation_theory.Action: Yes mathlib4#4700 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
 representation_theory.Rep: Yes mathlib4#5041 cec81510e48e579bde6acd8568c06a87af045b63
