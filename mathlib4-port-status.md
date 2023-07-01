@@ -641,7 +641,7 @@ analysis.convex.combination: Yes mathlib4#3598 2de9c37fa71dde2f1c6feff19876dd6a7
 analysis.convex.complex: Yes mathlib4#3763 15730e8d0af237a2ebafeb8cfbbcf71f6160c2e9
 analysis.convex.cone.basic: Yes mathlib4#4152 915591b2bb3ea303648db07284a161a7f2a9e3d4
 analysis.convex.cone.dual: Yes mathlib4#4410 915591b2bb3ea303648db07284a161a7f2a9e3d4
-analysis.convex.cone.proper: No mathlib4#5607 74f1d61944a5a793e8c939d47608178c0a0cb0c2
+analysis.convex.cone.proper: 'No'
 analysis.convex.contractible: Yes mathlib4#3983 3339976e2bcae9f1c81e620836d1eb736e3c4700
 analysis.convex.exposed: Yes mathlib4#3453 48024901a8e2a462363650c50d62248a77cbcab3
 analysis.convex.extrema: Yes mathlib4#3375 f2ce6086713c78a7f880485f7917ea547a215982
@@ -3010,7 +3010,7 @@ topology.homotopy.contractible: Yes mathlib4#3960 16728b3064a1751103e1dc2815ed8d
 topology.homotopy.equiv: Yes mathlib4#2919 3d7987cda72abc473c7cdbbb075170e9ac620042
 topology.homotopy.homotopy_group: Yes mathlib4#4485 4c3e1721c58ef9087bbc2c8c38b540f70eda2e53
 topology.homotopy.path: Yes mathlib4#3186 bb9d1c5085e0b7ea619806a68c5021927cecb2a6
-topology.homotopy.product: 'No'
+topology.homotopy.product: Yes mathlib4#3961 6a51706df6baee825ace37c94dc9f75b64d7f035
 topology.inseparable: Yes mathlib4#1908 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.instances.add_circle: Yes mathlib4#3984 213b0cff7bc5ab6696ee07cceec80829ce42efec
 topology.instances.complex: Yes mathlib4#4314 f0c8bf9245297a541f468be517f1bde6195105e9

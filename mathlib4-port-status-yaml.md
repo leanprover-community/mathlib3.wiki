@@ -4251,17 +4251,7 @@ analysis.convex.cone.dual:
     commit: 915591b2bb3ea303648db07284a161a7f2a9e3d4
     repo: leanprover-community/mathlib
 analysis.convex.cone.proper:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/Analysis/Convex/Cone/Proper.lean
-  mathlib4_pr: 5607
   ported: false
-  source:
-    commit: 74f1d61944a5a793e8c939d47608178c0a0cb0c2
-    repo: leanprover-community/mathlib
 analysis.convex.contractible:
   mathlib4_file: Mathlib/Analysis/Convex/Contractible.lean
   mathlib4_pr: 3983
@@ -20887,7 +20877,12 @@ topology.homotopy.path:
     commit: bb9d1c5085e0b7ea619806a68c5021927cecb2a6
     repo: leanprover-community/mathlib
 topology.homotopy.product:
-  ported: false
+  mathlib4_file: Mathlib/Topology/Homotopy/Product.lean
+  mathlib4_pr: 3961
+  ported: true
+  source:
+    commit: 6a51706df6baee825ace37c94dc9f75b64d7f035
+    repo: leanprover-community/mathlib
 topology.inseparable:
   mathlib4_file: Mathlib/Topology/Inseparable.lean
   mathlib4_pr: 1908
