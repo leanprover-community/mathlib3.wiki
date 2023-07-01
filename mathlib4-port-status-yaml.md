@@ -563,6 +563,8 @@ algebra.category.Module.tannaka:
     repo: leanprover-community/mathlib
 algebra.category.Mon.adjunctions:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Category/MonCat/Adjunctions.lean
