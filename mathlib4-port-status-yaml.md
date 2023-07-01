@@ -4254,8 +4254,6 @@ analysis.convex.cone.proper:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 5646
   ported: true
   source:
