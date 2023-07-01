@@ -562,14 +562,9 @@ algebra.category.Module.tannaka:
     commit: 71150516f28d9826c7341f8815b31f7d8770c212
     repo: leanprover-community/mathlib
 algebra.category.Mon.adjunctions:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/MonCat/Adjunctions.lean
   mathlib4_pr: 5648
-  ported: false
+  ported: true
   source:
     commit: 4bcba0da3d97399ce99260794213e69ccdf886ee
     repo: leanprover-community/mathlib
