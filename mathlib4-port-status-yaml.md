@@ -233,8 +233,6 @@ algebra.big_operators.norm_num:
   labels:
   - color: ffee44
     name: awaiting-review
-  - color: f99094
-    name: merge-conflict
   - color: 33DBEC
     name: meta
   mathlib4_file: Mathlib/Tactic/NormNum/BigOperators.lean
