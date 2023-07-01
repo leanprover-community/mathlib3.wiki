@@ -3088,7 +3088,17 @@ algebraic_geometry.morphisms.open_immersion:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
 algebraic_geometry.morphisms.quasi_compact:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/AlgebraicGeometry/Morphisms/QuasiCompact.lean
+  mathlib4_pr: 5642
   ported: false
+  source:
+    commit: 13361559d66b84f80b6d5a1c4a26aa5054766725
+    repo: leanprover-community/mathlib
 algebraic_geometry.morphisms.quasi_separated:
   ported: false
 algebraic_geometry.morphisms.ring_hom_properties:

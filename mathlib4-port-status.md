@@ -474,7 +474,7 @@ algebraic_geometry.locally_ringed_space.has_colimits: Yes mathlib4#5260 533f62f4
 algebraic_geometry.morphisms.basic: Yes mathlib4#5599 434e2fd21c1900747afc6d13d8be7f4eedba7218
 algebraic_geometry.morphisms.finite_type: 'No'
 algebraic_geometry.morphisms.open_immersion: Yes mathlib4#5638 f0c8bf9245297a541f468be517f1bde6195105e9
-algebraic_geometry.morphisms.quasi_compact: 'No'
+algebraic_geometry.morphisms.quasi_compact: No mathlib4#5642 13361559d66b84f80b6d5a1c4a26aa5054766725
 algebraic_geometry.morphisms.quasi_separated: 'No'
 algebraic_geometry.morphisms.ring_hom_properties: 'No'
 algebraic_geometry.morphisms.universally_closed: Yes mathlib4#5637 a8ae1b3f7979249a0af6bc7cf20c1f6bf656ca73
