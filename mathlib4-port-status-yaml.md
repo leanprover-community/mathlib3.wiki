@@ -18316,17 +18316,7 @@ representation_theory.basic:
 representation_theory.character:
   ported: false
 representation_theory.fdRep:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/RepresentationTheory/FdRep.lean
-  mathlib4_pr: 5612
   ported: false
-  source:
-    commit: 19a70dceb9dff0994b92d2dd049de7d84d28112b
-    repo: leanprover-community/mathlib
 representation_theory.group_cohomology.basic:
   labels:
   - color: cc317c
