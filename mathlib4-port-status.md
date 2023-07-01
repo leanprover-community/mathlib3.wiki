@@ -473,7 +473,7 @@ algebraic_geometry.locally_ringed_space: Yes mathlib4#4589 f0c8bf9245297a541f468
 algebraic_geometry.locally_ringed_space.has_colimits: Yes mathlib4#5260 533f62f4dd62a5aad24a04326e6e787c8f7e98b1
 algebraic_geometry.morphisms.basic: Yes mathlib4#5599 434e2fd21c1900747afc6d13d8be7f4eedba7218
 algebraic_geometry.morphisms.finite_type: 'No'
-algebraic_geometry.morphisms.open_immersion: No mathlib4#5638 f0c8bf9245297a541f468be517f1bde6195105e9
+algebraic_geometry.morphisms.open_immersion: Yes mathlib4#5638 f0c8bf9245297a541f468be517f1bde6195105e9
 algebraic_geometry.morphisms.quasi_compact: 'No'
 algebraic_geometry.morphisms.quasi_separated: 'No'
 algebraic_geometry.morphisms.ring_hom_properties: 'No'
@@ -2645,7 +2645,7 @@ probability.process.hitting_time: Yes mathlib4#5222 f2ce6086713c78a7f880485f7917
 probability.process.stopping: Yes mathlib4#5213 ba074af83b6cf54c3104e59402b39410ddbd6dca
 probability.strong_law: Yes mathlib4#5336 f2ce6086713c78a7f880485f7917ea547a215982
 probability.variance: Yes mathlib4#5200 f0c8bf9245297a541f468be517f1bde6195105e9
-pseudoelement: 'No'
+pseudoelement: No mathlib4#5209 328375597f2c0dd00522d9c2e5a33b6a6128feeb
 quadratic_form: Yes mathlib4#5121 328375597f2c0dd00522d9c2e5a33b6a6128feeb
 representation_theory.Action: Yes mathlib4#4700 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
 representation_theory.Rep: Yes mathlib4#5041 cec81510e48e579bde6acd8568c06a87af045b63
