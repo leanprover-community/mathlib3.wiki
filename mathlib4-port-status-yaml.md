@@ -3099,17 +3099,7 @@ algebraic_geometry.morphisms.quasi_separated:
 algebraic_geometry.morphisms.ring_hom_properties:
   ported: false
 algebraic_geometry.morphisms.universally_closed:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/AlgebraicGeometry/Morphisms/UniversallyClosed.lean
-  mathlib4_pr: 5637
   ported: false
-  source:
-    commit: a8ae1b3f7979249a0af6bc7cf20c1f6bf656ca73
-    repo: leanprover-community/mathlib
 algebraic_geometry.open_immersion.Scheme:
   mathlib4_file: Mathlib/AlgebraicGeometry/OpenImmersion/Scheme.lean
   mathlib4_pr: 5290
