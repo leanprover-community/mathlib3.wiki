@@ -289,8 +289,6 @@ algebra.category.Algebra.basic:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/Category/AlgebraCat/Basic.lean
   mathlib4_pr: 4504
   ported: false
@@ -18319,8 +18317,8 @@ representation_theory.character:
   ported: false
 representation_theory.fdRep:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RepresentationTheory/FdRep.lean
@@ -19753,7 +19751,12 @@ set_theory.game.pgame:
     commit: dc9e5ba64653e017743ba5d2c28e42f9f486bf99
     repo: leanprover-community/mathlib
 set_theory.game.short:
-  ported: false
+  mathlib4_file: Mathlib/SetTheory/Game/Short.lean
+  mathlib4_pr: 5551
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 set_theory.game.state:
   ported: false
 set_theory.lists:
