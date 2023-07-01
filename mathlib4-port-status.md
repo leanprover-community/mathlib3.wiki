@@ -1915,7 +1915,7 @@ geometry.manifold.conformal_groupoid: Yes mathlib4#4372 d1bd9c5df2867c1cb463bc63
 geometry.manifold.cont_mdiff: Yes mathlib4#4656 e5ab837fc252451f3eb9124ae6e7b6f57455e7b9
 geometry.manifold.cont_mdiff_map: Yes mathlib4#5436 86c29aefdba50b3f33e86e52e3b2f51a0d8f0282
 geometry.manifold.cont_mdiff_mfderiv: No mathlib4#5496 e354e865255654389cc46e6032160238df2e0f40
-geometry.manifold.derivation_bundle: No mathlib4#5640 86c29aefdba50b3f33e86e52e3b2f51a0d8f0282
+geometry.manifold.derivation_bundle: Yes mathlib4#5640 86c29aefdba50b3f33e86e52e3b2f51a0d8f0282
 geometry.manifold.diffeomorph: 'No'
 geometry.manifold.instances.real: Yes mathlib4#4654 6a033cb3d188a12ca5c509b33e2eaac1c61916cd
 geometry.manifold.instances.sphere: No mathlib4#5571 0dc4079202c28226b2841a51eb6d3cc2135bb80f

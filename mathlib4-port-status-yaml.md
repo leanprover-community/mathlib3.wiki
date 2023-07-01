@@ -13161,14 +13161,9 @@ geometry.manifold.cont_mdiff_mfderiv:
     commit: e354e865255654389cc46e6032160238df2e0f40
     repo: leanprover-community/mathlib
 geometry.manifold.derivation_bundle:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Geometry/Manifold/DerivationBundle.lean
   mathlib4_pr: 5640
-  ported: false
+  ported: true
   source:
     commit: 86c29aefdba50b3f33e86e52e3b2f51a0d8f0282
     repo: leanprover-community/mathlib
