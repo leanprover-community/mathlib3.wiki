@@ -18330,6 +18330,8 @@ representation_theory.group_cohomology.basic:
     name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/RepresentationTheory/GroupCohomology/Basic.lean
   mathlib4_pr: 5468
   ported: false
@@ -19754,10 +19756,10 @@ set_theory.game.short:
     repo: leanprover-community/mathlib
 set_theory.game.state:
   labels:
-  - color: e899cd
-    name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/SetTheory/Game/State.lean
   mathlib4_pr: 5653
   ported: false
