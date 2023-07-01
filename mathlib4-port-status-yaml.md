@@ -3099,6 +3099,8 @@ algebraic_geometry.morphisms.ring_hom_properties:
   ported: false
 algebraic_geometry.morphisms.universally_closed:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicGeometry/Morphisms/UniversallyClosed.lean
