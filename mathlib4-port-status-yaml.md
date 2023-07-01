@@ -19718,7 +19718,19 @@ set_theory.game.birthday:
     commit: a347076985674932c0e91da09b9961ed0a79508c
     repo: leanprover-community/mathlib
 set_theory.game.domineering:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/SetTheory/Game/Domineering.lean
+  mathlib4_pr: 5654
   ported: false
+  source:
+    commit: b134b2f5cf6dd25d4bbfd3c498b6e36c11a17225
+    repo: leanprover-community/mathlib
 set_theory.game.impartial:
   mathlib4_file: Mathlib/SetTheory/Game/Impartial.lean
   mathlib4_pr: 5517
@@ -19756,12 +19768,14 @@ set_theory.game.short:
     repo: leanprover-community/mathlib
 set_theory.game.state:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: e899cd
+    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/SetTheory/Game/State.lean
-  mathlib4_pr: 5653
+  mathlib4_pr: 5654
   ported: false
   source:
     commit: b134b2f5cf6dd25d4bbfd3c498b6e36c11a17225

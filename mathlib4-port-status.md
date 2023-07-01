@@ -2851,13 +2851,13 @@ set_theory.cardinal.ordinal: Yes mathlib4#2463 7c2ce0c2da15516b4e65d0c9e254bb6dc
 set_theory.cardinal.schroeder_bernstein: Yes mathlib4#1296 1e05171a5e8cf18d98d9cf7b207540acb044acae
 set_theory.game.basic: Yes mathlib4#4311 6623e6af705e97002a9054c1c05a980180276fc1
 set_theory.game.birthday: Yes mathlib4#5500 a347076985674932c0e91da09b9961ed0a79508c
-set_theory.game.domineering: 'No'
+set_theory.game.domineering: No mathlib4#5654 b134b2f5cf6dd25d4bbfd3c498b6e36c11a17225
 set_theory.game.impartial: Yes mathlib4#5517 2e0975f6a25dd3fbfb9e41556a77f075f6269748
 set_theory.game.nim: Yes mathlib4#5550 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 set_theory.game.ordinal: Yes mathlib4#5480 b90e72c7eebbe8de7c8293a80208ea2ba135c834
 set_theory.game.pgame: Yes mathlib4#1512 dc9e5ba64653e017743ba5d2c28e42f9f486bf99
 set_theory.game.short: Yes mathlib4#5551 70fd9563a21e7b963887c9360bd29b2393e6225a
-set_theory.game.state: No mathlib4#5653 b134b2f5cf6dd25d4bbfd3c498b6e36c11a17225
+set_theory.game.state: No mathlib4#5654 b134b2f5cf6dd25d4bbfd3c498b6e36c11a17225
 set_theory.lists: Yes mathlib4#1575 497d1e06409995dd8ec95301fa8d8f3480187f4c
 set_theory.ordinal.arithmetic: Yes mathlib4#2271 e08a42b2dd544cf11eba72e5fc7bf199d4349925
 set_theory.ordinal.basic: Yes mathlib4#2217 8da9e30545433fdd8fe55a0d3da208e5d9263f03
