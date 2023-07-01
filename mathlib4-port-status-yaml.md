@@ -19756,6 +19756,8 @@ set_theory.game.short:
     repo: leanprover-community/mathlib
 set_theory.game.state:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   - color: E96E5B
