@@ -4163,6 +4163,11 @@ analysis.complex.upper_half_plane.functions_bounded_at_infty:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.complex.upper_half_plane.manifold:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Complex/UpperHalfPlane/Manifold.lean
   mathlib4_pr: 5662
   ported: false
@@ -13173,6 +13178,11 @@ geometry.manifold.derivation_bundle:
     commit: 86c29aefdba50b3f33e86e52e3b2f51a0d8f0282
     repo: leanprover-community/mathlib
 geometry.manifold.diffeomorph:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Geometry/Manifold/Diffeomorph.lean
   mathlib4_pr: 5660
   ported: false
@@ -16822,6 +16832,11 @@ number_theory.modular:
     commit: 2196ab363eb097c008d4497125e0dde23fb36db2
     repo: leanprover-community/mathlib
 number_theory.modular_forms.basic:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/NumberTheory/ModularForms/Basic.lean
   mathlib4_pr: 5662
   ported: false
