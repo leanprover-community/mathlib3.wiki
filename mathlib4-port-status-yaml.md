@@ -16892,8 +16892,6 @@ number_theory.modular_forms.jacobi_theta.manifold:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/NumberTheory/ModularForms/JacobiTheta/Manifold.lean
   mathlib4_pr: 5670
   ported: false
