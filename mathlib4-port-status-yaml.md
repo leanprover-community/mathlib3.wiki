@@ -18386,8 +18386,8 @@ representation_theory.fdRep:
     repo: leanprover-community/mathlib
 representation_theory.group_cohomology.basic:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RepresentationTheory/GroupCohomology/Basic.lean
