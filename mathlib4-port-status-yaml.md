@@ -4173,14 +4173,9 @@ analysis.complex.upper_half_plane.functions_bounded_at_infty:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
     repo: leanprover-community/mathlib
 analysis.complex.upper_half_plane.manifold:
-  labels:
-  - color: cc317c
-    name: help-wanted
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Complex/UpperHalfPlane/Manifold.lean
-  mathlib4_pr: 5662
-  ported: false
+  mathlib4_pr: 5658
+  ported: true
   source:
     commit: 57f9349f2fe19d2de7207e99b0341808d977cdcf
     repo: leanprover-community/mathlib
