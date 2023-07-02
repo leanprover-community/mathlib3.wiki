@@ -18377,6 +18377,8 @@ representation_theory.basic:
     repo: leanprover-community/mathlib
 representation_theory.character:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RepresentationTheory/Character.lean
