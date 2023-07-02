@@ -13097,6 +13097,11 @@ geometry.euclidean.triangle:
     commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
     repo: leanprover-community/mathlib
 geometry.manifold.algebra.left_invariant_derivation:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Geometry/Manifold/Algebra/LeftInvariantDerivation.lean
   mathlib4_pr: 5665
   ported: false
