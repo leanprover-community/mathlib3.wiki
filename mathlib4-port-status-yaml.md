@@ -19784,14 +19784,9 @@ set_theory.game.birthday:
     commit: a347076985674932c0e91da09b9961ed0a79508c
     repo: leanprover-community/mathlib
 set_theory.game.domineering:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/SetTheory/Game/Domineering.lean
   mathlib4_pr: 5654
-  ported: false
+  ported: true
   source:
     commit: b134b2f5cf6dd25d4bbfd3c498b6e36c11a17225
     repo: leanprover-community/mathlib
