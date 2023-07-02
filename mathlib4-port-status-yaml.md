@@ -3107,7 +3107,17 @@ algebraic_geometry.morphisms.quasi_compact:
 algebraic_geometry.morphisms.quasi_separated:
   ported: false
 algebraic_geometry.morphisms.ring_hom_properties:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/AlgebraicGeometry/Morphisms/RingHomProperties.lean
+  mathlib4_pr: 5663
   ported: false
+  source:
+    commit: d39590fc8728fbf6743249802486f8c91ffe07bc
+    repo: leanprover-community/mathlib
 algebraic_geometry.morphisms.universally_closed:
   mathlib4_file: Mathlib/AlgebraicGeometry/Morphisms/UniversallyClosed.lean
   mathlib4_pr: 5637
