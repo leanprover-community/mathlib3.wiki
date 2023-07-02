@@ -19785,10 +19785,10 @@ set_theory.game.birthday:
     repo: leanprover-community/mathlib
 set_theory.game.domineering:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/SetTheory/Game/Domineering.lean
   mathlib4_pr: 5654
   ported: false
