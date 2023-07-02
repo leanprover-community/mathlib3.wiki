@@ -4164,7 +4164,7 @@ analysis.complex.upper_half_plane.functions_bounded_at_infty:
     repo: leanprover-community/mathlib
 analysis.complex.upper_half_plane.manifold:
   mathlib4_file: Mathlib/Analysis/Complex/UpperHalfPlane/Manifold.lean
-  mathlib4_pr: 5658
+  mathlib4_pr: 5662
   ported: false
   source:
     commit: 57f9349f2fe19d2de7207e99b0341808d977cdcf
@@ -16822,7 +16822,12 @@ number_theory.modular:
     commit: 2196ab363eb097c008d4497125e0dde23fb36db2
     repo: leanprover-community/mathlib
 number_theory.modular_forms.basic:
+  mathlib4_file: Mathlib/NumberTheory/ModularForms/Basic.lean
+  mathlib4_pr: 5662
   ported: false
+  source:
+    commit: 57f9349f2fe19d2de7207e99b0341808d977cdcf
+    repo: leanprover-community/mathlib
 number_theory.modular_forms.congruence_subgroups:
   mathlib4_file: Mathlib/NumberTheory/ModularForms/CongruenceSubgroups.lean
   mathlib4_pr: 4296

@@ -629,7 +629,7 @@ analysis.complex.schwarz: Yes mathlib4#4910 3f655f5297b030a87d641ad4e825af8d9679
 analysis.complex.unit_disc.basic: Yes mathlib4#4180 70fd9563a21e7b963887c9360bd29b2393e6225a
 analysis.complex.upper_half_plane.basic: Yes mathlib4#4335 34d3797325d202bd7250431275bb871133cdb611
 analysis.complex.upper_half_plane.functions_bounded_at_infty: Yes mathlib4#5531 f2ce6086713c78a7f880485f7917ea547a215982
-analysis.complex.upper_half_plane.manifold: No mathlib4#5658 57f9349f2fe19d2de7207e99b0341808d977cdcf
+analysis.complex.upper_half_plane.manifold: No mathlib4#5662 57f9349f2fe19d2de7207e99b0341808d977cdcf
 analysis.complex.upper_half_plane.metric: Yes mathlib4#5544 caa58cbf5bfb7f81ccbaca4e8b8ac4bc2b39cc1c
 analysis.complex.upper_half_plane.topology: Yes mathlib4#5530 57f9349f2fe19d2de7207e99b0341808d977cdcf
 analysis.constant_speed: Yes mathlib4#5298 f0c8bf9245297a541f468be517f1bde6195105e9
@@ -2434,7 +2434,7 @@ number_theory.liouville.residual: Yes mathlib4#4592 32b08ef840dd25ca2e47e035c5da
 number_theory.lucas_lehmer: Yes mathlib4#2988 10b4e499f43088dd3bb7b5796184ad5216648ab1
 number_theory.lucas_primality: Yes mathlib4#3166 70fd9563a21e7b963887c9360bd29b2393e6225a
 number_theory.modular: Yes mathlib4#5540 2196ab363eb097c008d4497125e0dde23fb36db2
-number_theory.modular_forms.basic: 'No'
+number_theory.modular_forms.basic: No mathlib4#5662 57f9349f2fe19d2de7207e99b0341808d977cdcf
 number_theory.modular_forms.congruence_subgroups: Yes mathlib4#4296 ae690b0c236e488a0043f6faa8ce3546e7f2f9c5
 number_theory.modular_forms.jacobi_theta.basic: Yes mathlib4#5547 57f9349f2fe19d2de7207e99b0341808d977cdcf
 number_theory.modular_forms.jacobi_theta.manifold: 'No'
