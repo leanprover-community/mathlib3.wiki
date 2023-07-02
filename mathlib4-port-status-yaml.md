@@ -16886,10 +16886,10 @@ number_theory.modular_forms.jacobi_theta.basic:
     repo: leanprover-community/mathlib
 number_theory.modular_forms.jacobi_theta.manifold:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/ModularForms/JacobiTheta/Manifold.lean
   mathlib4_pr: 5670
   ported: false
@@ -18410,10 +18410,10 @@ representation_theory.group_cohomology.resolution:
     repo: leanprover-community/mathlib
 representation_theory.invariants:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RepresentationTheory/Invariants.lean
   mathlib4_pr: 5655
   ported: false
