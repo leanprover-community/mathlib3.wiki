@@ -3026,8 +3026,6 @@ algebraic_geometry.elliptic_curve.point:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   - color: E96E5B
     name: awaiting-CI
   mathlib4_file: Mathlib/AlgebraicGeometry/EllipticCurve/Point.lean
