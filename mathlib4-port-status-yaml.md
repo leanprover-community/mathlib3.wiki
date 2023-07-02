@@ -16887,7 +16887,19 @@ number_theory.modular_forms.jacobi_theta.basic:
     commit: 57f9349f2fe19d2de7207e99b0341808d977cdcf
     repo: leanprover-community/mathlib
 number_theory.modular_forms.jacobi_theta.manifold:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/NumberTheory/ModularForms/JacobiTheta/Manifold.lean
+  mathlib4_pr: 5670
   ported: false
+  source:
+    commit: 57f9349f2fe19d2de7207e99b0341808d977cdcf
+    repo: leanprover-community/mathlib
 number_theory.modular_forms.slash_actions:
   mathlib4_file: Mathlib/NumberTheory/ModularForms/SlashActions.lean
   mathlib4_pr: 5532
