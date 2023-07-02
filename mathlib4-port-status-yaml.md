@@ -13173,7 +13173,12 @@ geometry.manifold.derivation_bundle:
     commit: 86c29aefdba50b3f33e86e52e3b2f51a0d8f0282
     repo: leanprover-community/mathlib
 geometry.manifold.diffeomorph:
+  mathlib4_file: Mathlib/Geometry/Manifold/Diffeomorph.lean
+  mathlib4_pr: 5660
   ported: false
+  source:
+    commit: e354e865255654389cc46e6032160238df2e0f40
+    repo: leanprover-community/mathlib
 geometry.manifold.instances.real:
   mathlib4_file: Mathlib/Geometry/Manifold/Instances/Real.lean
   mathlib4_pr: 4654
