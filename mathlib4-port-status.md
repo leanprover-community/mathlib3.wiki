@@ -1903,7 +1903,7 @@ geometry.euclidean.sphere.power: Yes mathlib4#4418 46b633fd842bef9469441c0209906
 geometry.euclidean.sphere.ptolemy: Yes mathlib4#5037 46b633fd842bef9469441c0209906f6dddd2b4f5
 geometry.euclidean.sphere.second_inter: Yes mathlib4#4419 46b633fd842bef9469441c0209906f6dddd2b4f5
 geometry.euclidean.triangle: Yes mathlib4#5036 46b633fd842bef9469441c0209906f6dddd2b4f5
-geometry.manifold.algebra.left_invariant_derivation: 'No'
+geometry.manifold.algebra.left_invariant_derivation: No mathlib4#5665 b608348ffaeb7f557f2fd46876037abafd326ff3
 geometry.manifold.algebra.lie_group: Yes mathlib4#5439 f9ec187127cc5b381dfcf5f4a22dacca4c20b63d
 geometry.manifold.algebra.monoid: Yes mathlib4#5438 e354e865255654389cc46e6032160238df2e0f40
 geometry.manifold.algebra.smooth_functions: Yes mathlib4#5461 e5ab837fc252451f3eb9124ae6e7b6f57455e7b9
