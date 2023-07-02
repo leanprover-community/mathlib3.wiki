@@ -18409,17 +18409,7 @@ representation_theory.group_cohomology.resolution:
     commit: cec81510e48e579bde6acd8568c06a87af045b63
     repo: leanprover-community/mathlib
 representation_theory.invariants:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/RepresentationTheory/Invariants.lean
-  mathlib4_pr: 5655
   ported: false
-  source:
-    commit: 55b3f8206b8596db8bb1804d8a92814a0b6670c9
-    repo: leanprover-community/mathlib
 representation_theory.maschke:
   mathlib4_file: Mathlib/RepresentationTheory/Maschke.lean
   mathlib4_pr: 2986
