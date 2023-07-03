@@ -16835,17 +16835,7 @@ number_theory.modular:
     commit: 2196ab363eb097c008d4497125e0dde23fb36db2
     repo: leanprover-community/mathlib
 number_theory.modular_forms.basic:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/NumberTheory/ModularForms/Basic.lean
-  mathlib4_pr: 5662
   ported: false
-  source:
-    commit: 57f9349f2fe19d2de7207e99b0341808d977cdcf
-    repo: leanprover-community/mathlib
 number_theory.modular_forms.congruence_subgroups:
   mathlib4_file: Mathlib/NumberTheory/ModularForms/CongruenceSubgroups.lean
   mathlib4_pr: 4296
