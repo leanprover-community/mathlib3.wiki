@@ -3108,6 +3108,8 @@ algebraic_geometry.morphisms.ring_hom_properties:
     name: help-wanted
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/AlgebraicGeometry/Morphisms/RingHomProperties.lean
   mathlib4_pr: 5663
   ported: false
@@ -16834,10 +16836,10 @@ number_theory.modular:
     repo: leanprover-community/mathlib
 number_theory.modular_forms.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/NumberTheory/ModularForms/Basic.lean
   mathlib4_pr: 5662
   ported: false
