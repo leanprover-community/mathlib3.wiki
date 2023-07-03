@@ -13304,6 +13304,8 @@ geometry.manifold.instances.sphere:
   labels:
   - color: e899cd
     name: WIP
+  - color: 006B75
+    name: mathlib-port
   - color: f99094
     name: merge-conflict
   mathlib4_file: Mathlib/Geometry/Manifold/Instances/Sphere.lean
@@ -14182,12 +14184,14 @@ imo.imo2006_q5:
     repo: leanprover-community/mathlib
 imo.imo2008_q2:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   - color: f99094
     name: merge-conflict
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Archive/Imo/Imo2008Q2.lean
   mathlib4_pr: 5206
   ported: false
@@ -14648,6 +14652,8 @@ linear_algebra.exterior_algebra.grading:
   labels:
   - color: cc317c
     name: help-wanted
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/LinearAlgebra/ExteriorAlgebra/Grading.lean
   mathlib4_pr: 5459
   ported: false
