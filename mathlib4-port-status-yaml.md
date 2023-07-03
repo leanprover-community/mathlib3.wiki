@@ -14018,7 +14018,12 @@ imo.imo1994_q1:
     commit: 308826471968962c6b59c7ff82a22757386603e3
     repo: leanprover-community/mathlib
 imo.imo1998_q2:
-  ported: false
+  mathlib4_file: Archive/Imo/Imo1998Q2.lean
+  mathlib4_pr: 5157
+  ported: true
+  source:
+    commit: 308826471968962c6b59c7ff82a22757386603e3
+    repo: leanprover-community/mathlib
 imo.imo2001_q2:
   mathlib4_file: Archive/Imo/Imo2001Q2.lean
   mathlib4_pr: 5182
