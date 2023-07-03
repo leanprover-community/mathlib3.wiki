@@ -4297,16 +4297,9 @@ analysis.convex.cone.dual:
 analysis.convex.cone.proper:
   mathlib4_file: Mathlib/Analysis/Convex/Cone/Proper.lean
   mathlib4_pr: 5607
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5646
   ported: true
   source:
-    commit: 74f1d61944a5a793e8c939d47608178c0a0cb0c2
+    commit: 147b294346843885f952c5171e9606616a8fd869
     repo: leanprover-community/mathlib
 analysis.convex.contractible:
   mathlib4_file: Mathlib/Analysis/Convex/Contractible.lean
