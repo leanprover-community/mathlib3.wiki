@@ -14022,8 +14022,8 @@ group_theory.transfer:
     repo: leanprover-community/mathlib
 homogeneous_prime_not_prime:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Counterexamples/HomogeneousPrimeNotPrime.lean
@@ -14125,8 +14125,8 @@ imo.imo1994_q1:
     repo: leanprover-community/mathlib
 imo.imo1998_q2:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Archive/Imo/Imo1998Q2.lean
