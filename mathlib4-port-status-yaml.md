@@ -18507,17 +18507,7 @@ representation_theory.fdRep:
     commit: 19a70dceb9dff0994b92d2dd049de7d84d28112b
     repo: leanprover-community/mathlib
 representation_theory.group_cohomology.basic:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/RepresentationTheory/GroupCohomology/Basic.lean
-  mathlib4_pr: 5468
   ported: false
-  source:
-    commit: cc5dd6244981976cc9da7afc4eee5682b037a013
-    repo: leanprover-community/mathlib
 representation_theory.group_cohomology.resolution:
   mathlib4_file: Mathlib/RepresentationTheory/GroupCohomology/Resolution.lean
   mathlib4_pr: 5391
