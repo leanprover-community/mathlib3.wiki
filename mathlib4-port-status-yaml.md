@@ -19285,7 +19285,15 @@ ring_theory.norm:
     commit: fecd3520d2a236856f254f27714b80dcfe28ea57
     repo: leanprover-community/mathlib
 ring_theory.nullstellensatz:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Nullstellensatz.lean
+  mathlib4_pr: 5686
   ported: false
+  source:
+    commit: 9556784a5b84697562e9c6acb40500d4a82e675a
+    repo: leanprover-community/mathlib
 ring_theory.ore_localization.basic:
   mathlib4_file: Mathlib/RingTheory/OreLocalization/Basic.lean
   mathlib4_pr: 1964
