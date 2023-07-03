@@ -714,7 +714,7 @@ analysis.normed.field.basic: Yes mathlib4#2792 f06058e64b7e8397234455038f3f8aec8
 analysis.normed.field.infinite_sum: Yes mathlib4#2860 008205aa645b3f194c1da47025c5f110c8406eab
 analysis.normed.field.unit_ball: Yes mathlib4#2857 3339976e2bcae9f1c81e620836d1eb736e3c4700
 analysis.normed.group.SemiNormedGroup: Yes mathlib4#4047 17ef379e997badd73e5eabb4d38f11919ab3c4b3
-analysis.normed.group.SemiNormedGroup.completion: 'No'
+analysis.normed.group.SemiNormedGroup.completion: No mathlib4#5697 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 analysis.normed.group.SemiNormedGroup.kernels: No mathlib4#5085 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 analysis.normed.group.add_circle: Yes mathlib4#4023 084f76e20c88eae536222583331abd9468b08e1c
 analysis.normed.group.add_torsor: Yes mathlib4#3063 837f72de63ad6cd96519cde5f1ffd5ed8d280ad0
