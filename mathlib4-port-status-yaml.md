@@ -18454,8 +18454,8 @@ probability.variance:
     repo: leanprover-community/mathlib
 pseudoelement:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Counterexamples/Pseudoelement.lean
