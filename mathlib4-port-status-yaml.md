@@ -3022,10 +3022,10 @@ algebraic_geometry.Spec:
     repo: leanprover-community/mathlib
 algebraic_geometry.elliptic_curve.point:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicGeometry/EllipticCurve/Point.lean
   mathlib4_pr: 5541
   ported: false
@@ -18396,8 +18396,8 @@ representation_theory.fdRep:
     repo: leanprover-community/mathlib
 representation_theory.group_cohomology.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RepresentationTheory/GroupCohomology/Basic.lean
