@@ -1142,7 +1142,7 @@ algebra.group.defs:
     num: 862
   ported: true
   source:
-    commit: 2e0975f6a25dd3fbfb9e41556a77f075f6269748
+    commit: 48fb5b5280e7c81672afc9524185ae994553ebf4
     repo: leanprover-community/mathlib
 algebra.group.ext:
   mathlib4_file: Mathlib/Algebra/Group/Ext.lean
@@ -8761,7 +8761,7 @@ control.basic:
   mathlib4_pr: 588
   ported: true
   source:
-    commit: 08aeb33b5b693fb1392a7568ae2c0b253516535e
+    commit: 48fb5b5280e7c81672afc9524185ae994553ebf4
     repo: leanprover-community/mathlib
 control.bifunctor:
   mathlib4_file: Mathlib/Control/Bifunctor.lean
@@ -8845,7 +8845,7 @@ control.monad.basic:
   mathlib4_pr: 752
   ported: true
   source:
-    commit: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
+    commit: 48fb5b5280e7c81672afc9524185ae994553ebf4
     repo: leanprover-community/mathlib
 control.monad.cont:
   mathlib4_file: Mathlib/Control/Monad/Cont.lean
@@ -10058,7 +10058,7 @@ data.is_R_or_C.basic:
   mathlib4_pr: 3654
   ported: true
   source:
-    commit: 3f655f5297b030a87d641ad4e825af8d9679eb0b
+    commit: 48fb5b5280e7c81672afc9524185ae994553ebf4
     repo: leanprover-community/mathlib
 data.is_R_or_C.lemmas:
   mathlib4_file: Mathlib/Data/IsROrC/Lemmas.lean
@@ -11024,7 +11024,7 @@ data.nat.parity:
   mathlib4_pr: 1661
   ported: true
   source:
-    commit: 8631e2d5ea77f6c13054d9151d82b83069680cb1
+    commit: 48fb5b5280e7c81672afc9524185ae994553ebf4
     repo: leanprover-community/mathlib
 data.nat.part_enat:
   mathlib4_file: Mathlib/Data/Nat/PartENat.lean
@@ -11577,7 +11577,7 @@ data.prod.basic:
   mathlib4_pr: 545
   ported: true
   source:
-    commit: bd9851ca476957ea4549eb19b40e7b5ade9428cc
+    commit: 48fb5b5280e7c81672afc9524185ae994553ebf4
     repo: leanprover-community/mathlib
 data.prod.lex:
   mathlib4_file: Mathlib/Data/Prod/Lex.lean
@@ -12020,7 +12020,7 @@ data.set.basic:
   mathlib4_pr: 892
   ported: true
   source:
-    commit: 9ac7c0c8c4d7a535ec3e5b34b8859aab9233b2f4
+    commit: 48fb5b5280e7c81672afc9524185ae994553ebf4
     repo: leanprover-community/mathlib
 data.set.bool_indicator:
   mathlib4_file: Mathlib/Data/Set/BoolIndicator.lean
@@ -12083,7 +12083,7 @@ data.set.image:
   mathlib4_pr: 949
   ported: true
   source:
-    commit: 4550138052d0a416b700c27056d492e2ef53214e
+    commit: 48fb5b5280e7c81672afc9524185ae994553ebf4
     repo: leanprover-community/mathlib
 data.set.intervals.basic:
   mathlib4_file: Mathlib/Data/Set/Intervals/Basic.lean
@@ -12314,7 +12314,7 @@ data.set.prod:
   mathlib4_pr: 1004
   ported: true
   source:
-    commit: c4c2ed622f43768eff32608d4a0f8a6cec1c047d
+    commit: 48fb5b5280e7c81672afc9524185ae994553ebf4
     repo: leanprover-community/mathlib
 data.set.semiring:
   mathlib4_file: Mathlib/Data/Set/Semiring.lean
@@ -12433,7 +12433,7 @@ data.subtype:
   mathlib4_pr: 29
   ported: true
   source:
-    commit: c4658a649d216f57e99621708b09dcb3dcccbd23
+    commit: 48fb5b5280e7c81672afc9524185ae994553ebf4
     repo: leanprover-community/mathlib
 data.sum.basic:
   mathlib4_file: Mathlib/Data/Sum/Basic.lean
@@ -12496,7 +12496,7 @@ data.typevec:
   mathlib4_pr: 891
   ported: true
   source:
-    commit: 4fcbc82dc2257986c03e113f87bc5ce021243a44
+    commit: 48fb5b5280e7c81672afc9524185ae994553ebf4
     repo: leanprover-community/mathlib
 data.ulift:
   mathlib4_file: Mathlib/Data/ULift.lean
@@ -15243,7 +15243,7 @@ logic.basic:
   mathlib4_pr: null
   ported: true
   source:
-    commit: d2d8742b0c21426362a9dacebc6005db895ca963
+    commit: 48fb5b5280e7c81672afc9524185ae994553ebf4
     repo: leanprover-community/mathlib
 logic.denumerable:
   mathlib4_file: Mathlib/Logic/Denumerable.lean
@@ -15301,7 +15301,7 @@ logic.equiv.defs:
   mathlib4_pr: 550
   ported: true
   source:
-    commit: c4658a649d216f57e99621708b09dcb3dcccbd23
+    commit: 48fb5b5280e7c81672afc9524185ae994553ebf4
     repo: leanprover-community/mathlib
 logic.equiv.embedding:
   mathlib4_file: Mathlib/Logic/Equiv/Embedding.lean
@@ -15343,7 +15343,7 @@ logic.equiv.local_equiv:
   mathlib4_pr: 331
   ported: true
   source:
-    commit: aba57d4d3dae35460225919dcd82fe91355162f9
+    commit: 48fb5b5280e7c81672afc9524185ae994553ebf4
     repo: leanprover-community/mathlib
 logic.equiv.nat:
   mathlib4_file: Mathlib/Logic/Equiv/Nat.lean
@@ -15427,7 +15427,7 @@ logic.nontrivial:
   mathlib4_pr: 520
   ported: true
   source:
-    commit: f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
+    commit: 48fb5b5280e7c81672afc9524185ae994553ebf4
     repo: leanprover-community/mathlib
 logic.pairwise:
   mathlib4_file: Mathlib/Logic/Pairwise.lean
@@ -15966,7 +15966,7 @@ measure_theory.integral.bochner:
   mathlib4_pr: 4590
   ported: true
   source:
-    commit: 8f9fea08977f7e450770933ee6abb20733b47c92
+    commit: 48fb5b5280e7c81672afc9524185ae994553ebf4
     repo: leanprover-community/mathlib
 measure_theory.integral.circle_integral:
   mathlib4_file: Mathlib/MeasureTheory/Integral/CircleIntegral.lean
@@ -18307,7 +18307,12 @@ probability.variance:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
 pseudoelement:
-  ported: false
+  mathlib4_file: Counterexamples/Pseudoelement.lean
+  mathlib4_pr: 5209
+  ported: true
+  source:
+    commit: 328375597f2c0dd00522d9c2e5a33b6a6128feeb
+    repo: leanprover-community/mathlib
 quadratic_form:
   mathlib4_file: Counterexamples/QuadraticForm.lean
   mathlib4_pr: 5121
@@ -19607,7 +19612,7 @@ ring_theory.witt_vector.is_poly:
   mathlib4_pr: 4851
   ported: true
   source:
-    commit: 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00
+    commit: 48fb5b5280e7c81672afc9524185ae994553ebf4
     repo: leanprover-community/mathlib
 ring_theory.witt_vector.isocrystal:
   mathlib4_file: Mathlib/RingTheory/WittVector/Isocrystal.lean
