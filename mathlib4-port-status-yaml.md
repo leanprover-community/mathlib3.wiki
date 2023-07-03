@@ -4793,7 +4793,7 @@ analysis.normed.group.SemiNormedGroup:
     commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
     repo: leanprover-community/mathlib
 analysis.normed.group.SemiNormedGroup.completion:
-  mathlib4_file: Mathlib/Analysis/Normed/Group/SemiNormedGroup/Completion.lean
+  mathlib4_file: Mathlib/Analysis/Normed/Group/SemiNormedGroupCat/Completion.lean
   mathlib4_pr: 5697
   ported: false
   source:
