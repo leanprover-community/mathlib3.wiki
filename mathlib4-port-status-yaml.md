@@ -11703,6 +11703,8 @@ data.qpf.multivariate.constructions.cofix:
     name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   - color: 33DBEC
     name: meta
   mathlib4_file: Mathlib/Data/QPF/Multivariate/Constructions/Cofix.lean
