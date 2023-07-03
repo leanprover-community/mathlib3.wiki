@@ -3055,7 +3055,12 @@ algebraic_geometry.Spec:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
 algebraic_geometry.elliptic_curve.point:
-  ported: false
+  mathlib4_file: Mathlib/AlgebraicGeometry/EllipticCurve/Point.lean
+  mathlib4_pr: 5541
+  ported: true
+  source:
+    commit: e2e7f2ac359e7514e4d40061d7c08bb69487ba4e
+    repo: leanprover-community/mathlib
 algebraic_geometry.elliptic_curve.weierstrass:
   mathlib4_file: Mathlib/AlgebraicGeometry/EllipticCurve/Weierstrass.lean
   mathlib4_pr: 5294
