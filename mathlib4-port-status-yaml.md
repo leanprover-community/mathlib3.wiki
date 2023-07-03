@@ -11691,7 +11691,12 @@ data.qpf.multivariate.basic:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
 data.qpf.multivariate.constructions.cofix:
-  ported: false
+  mathlib4_file: Mathlib/Data/QPF/Multivariate/Constructions/Cofix.lean
+  mathlib4_pr: 2444
+  ported: true
+  source:
+    commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
+    repo: leanprover-community/mathlib
 data.qpf.multivariate.constructions.comp:
   mathlib4_file: Mathlib/Data/QPF/Multivariate/Constructions/Comp.lean
   mathlib4_pr: 2228
@@ -18493,8 +18498,6 @@ representation_theory.character:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/RepresentationTheory/Character.lean
   mathlib4_pr: 5679
   ported: false
