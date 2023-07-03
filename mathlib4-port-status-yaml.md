@@ -3135,6 +3135,8 @@ algebraic_geometry.morphisms.quasi_compact:
     name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/AlgebraicGeometry/Morphisms/QuasiCompact.lean
   mathlib4_pr: 5642
   ported: false
