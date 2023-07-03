@@ -1133,6 +1133,12 @@ algebra.group.defs:
   mathlib4_pr: 4
   mathlib4_sync_prs:
   - labels:
+    - color: e899cd
+      name: WIP
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5681
+  - labels:
     - color: f9d0c4
       name: awaiting-author
     - color: f99094
@@ -1217,6 +1223,13 @@ algebra.group.unique_prods:
 algebra.group.units:
   mathlib4_file: Mathlib/Algebra/Group/Units.lean
   mathlib4_pr: 457
+  mathlib4_sync_prs:
+  - labels:
+    - color: e899cd
+      name: WIP
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5681
   ported: true
   source:
     commit: e8638a0fcaf73e4500469f368ef9494e495099b3
@@ -1315,6 +1328,13 @@ algebra.group_with_zero.commute:
 algebra.group_with_zero.defs:
   mathlib4_file: Mathlib/Algebra/GroupWithZero/Defs.lean
   mathlib4_pr: 4
+  mathlib4_sync_prs:
+  - labels:
+    - color: e899cd
+      name: WIP
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5681
   ported: true
   source:
     commit: 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
@@ -2064,6 +2084,13 @@ algebra.monoid_algebra.to_direct_sum:
 algebra.ne_zero:
   mathlib4_file: Mathlib/Algebra/NeZero.lean
   mathlib4_pr: 557
+  mathlib4_sync_prs:
+  - labels:
+    - color: e899cd
+      name: WIP
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5681
   ported: true
   source:
     commit: f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
@@ -2603,6 +2630,13 @@ algebra.order.zero_le_one:
 algebra.parity:
   mathlib4_file: Mathlib/Algebra/Parity.lean
   mathlib4_pr: 1092
+  mathlib4_sync_prs:
+  - labels:
+    - color: e899cd
+      name: WIP
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5681
   ported: true
   source:
     commit: 8631e2d5ea77f6c13054d9151d82b83069680cb1
@@ -8771,6 +8805,13 @@ control.applicative:
 control.basic:
   mathlib4_file: Mathlib/Control/Basic.lean
   mathlib4_pr: 588
+  mathlib4_sync_prs:
+  - labels:
+    - color: e899cd
+      name: WIP
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5681
   ported: true
   source:
     commit: 08aeb33b5b693fb1392a7568ae2c0b253516535e
@@ -8834,6 +8875,13 @@ control.fold:
 control.functor:
   mathlib4_file: Mathlib/Control/Functor.lean
   mathlib4_pr: 612
+  mathlib4_sync_prs:
+  - labels:
+    - color: e899cd
+      name: WIP
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5681
   ported: true
   source:
     commit: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
@@ -8855,6 +8903,13 @@ control.lawful_fix:
 control.monad.basic:
   mathlib4_file: Mathlib/Control/Monad/Basic.lean
   mathlib4_pr: 752
+  mathlib4_sync_prs:
+  - labels:
+    - color: e899cd
+      name: WIP
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5681
   ported: true
   source:
     commit: 70d50ecfd4900dd6d328da39ab7ebd516abe4025
@@ -10068,6 +10123,13 @@ data.int.units:
 data.is_R_or_C.basic:
   mathlib4_file: Mathlib/Data/IsROrC/Basic.lean
   mathlib4_pr: 3654
+  mathlib4_sync_prs:
+  - labels:
+    - color: e899cd
+      name: WIP
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5681
   ported: true
   source:
     commit: 3f655f5297b030a87d641ad4e825af8d9679eb0b
@@ -11034,6 +11096,13 @@ data.nat.pairing:
 data.nat.parity:
   mathlib4_file: Mathlib/Data/Nat/Parity.lean
   mathlib4_pr: 1661
+  mathlib4_sync_prs:
+  - labels:
+    - color: e899cd
+      name: WIP
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5681
   ported: true
   source:
     commit: 8631e2d5ea77f6c13054d9151d82b83069680cb1
@@ -11587,6 +11656,13 @@ data.polynomial.unit_trinomial:
 data.prod.basic:
   mathlib4_file: Mathlib/Data/Prod/Basic.lean
   mathlib4_pr: 545
+  mathlib4_sync_prs:
+  - labels:
+    - color: e899cd
+      name: WIP
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5681
   ported: true
   source:
     commit: bd9851ca476957ea4549eb19b40e7b5ade9428cc
@@ -12037,6 +12113,13 @@ data.set.accumulate:
 data.set.basic:
   mathlib4_file: Mathlib/Data/Set/Basic.lean
   mathlib4_pr: 892
+  mathlib4_sync_prs:
+  - labels:
+    - color: e899cd
+      name: WIP
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5681
   ported: true
   source:
     commit: 9ac7c0c8c4d7a535ec3e5b34b8859aab9233b2f4
@@ -12100,6 +12183,13 @@ data.set.functor:
 data.set.image:
   mathlib4_file: Mathlib/Data/Set/Image.lean
   mathlib4_pr: 949
+  mathlib4_sync_prs:
+  - labels:
+    - color: e899cd
+      name: WIP
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5681
   ported: true
   source:
     commit: 4550138052d0a416b700c27056d492e2ef53214e
@@ -12331,6 +12421,13 @@ data.set.pointwise.support:
 data.set.prod:
   mathlib4_file: Mathlib/Data/Set/Prod.lean
   mathlib4_pr: 1004
+  mathlib4_sync_prs:
+  - labels:
+    - color: e899cd
+      name: WIP
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5681
   ported: true
   source:
     commit: c4c2ed622f43768eff32608d4a0f8a6cec1c047d
@@ -12450,6 +12547,13 @@ data.string.defs:
 data.subtype:
   mathlib4_file: Mathlib/Data/Subtype.lean
   mathlib4_pr: 29
+  mathlib4_sync_prs:
+  - labels:
+    - color: e899cd
+      name: WIP
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5681
   ported: true
   source:
     commit: c4658a649d216f57e99621708b09dcb3dcccbd23
@@ -12513,6 +12617,13 @@ data.two_pointing:
 data.typevec:
   mathlib4_file: Mathlib/Data/TypeVec.lean
   mathlib4_pr: 891
+  mathlib4_sync_prs:
+  - labels:
+    - color: e899cd
+      name: WIP
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5681
   ported: true
   source:
     commit: 4fcbc82dc2257986c03e113f87bc5ce021243a44
@@ -15270,6 +15381,13 @@ linear_order_with_pos_mul_pos_eq_zero:
 logic.basic:
   mathlib4_file: Mathlib/Logic/Basic.lean
   mathlib4_pr: null
+  mathlib4_sync_prs:
+  - labels:
+    - color: e899cd
+      name: WIP
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5681
   ported: true
   source:
     commit: d2d8742b0c21426362a9dacebc6005db895ca963
@@ -15328,6 +15446,13 @@ logic.equiv.basic:
 logic.equiv.defs:
   mathlib4_file: Mathlib/Logic/Equiv/Defs.lean
   mathlib4_pr: 550
+  mathlib4_sync_prs:
+  - labels:
+    - color: e899cd
+      name: WIP
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5681
   ported: true
   source:
     commit: c4658a649d216f57e99621708b09dcb3dcccbd23
@@ -15370,6 +15495,13 @@ logic.equiv.list:
 logic.equiv.local_equiv:
   mathlib4_file: Mathlib/Logic/Equiv/LocalEquiv.lean
   mathlib4_pr: 331
+  mathlib4_sync_prs:
+  - labels:
+    - color: e899cd
+      name: WIP
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5681
   ported: true
   source:
     commit: aba57d4d3dae35460225919dcd82fe91355162f9
@@ -15454,6 +15586,13 @@ logic.nonempty:
 logic.nontrivial:
   mathlib4_file: Mathlib/Logic/Nontrivial.lean
   mathlib4_pr: 520
+  mathlib4_sync_prs:
+  - labels:
+    - color: e899cd
+      name: WIP
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5681
   ported: true
   source:
     commit: f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
@@ -15993,6 +16132,13 @@ measure_theory.integral.average:
 measure_theory.integral.bochner:
   mathlib4_file: Mathlib/MeasureTheory/Integral/Bochner.lean
   mathlib4_pr: 4590
+  mathlib4_sync_prs:
+  - labels:
+    - color: e899cd
+      name: WIP
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5681
   ported: true
   source:
     commit: 8f9fea08977f7e450770933ee6abb20733b47c92
@@ -19695,6 +19841,13 @@ ring_theory.witt_vector.truncated:
 ring_theory.witt_vector.verschiebung:
   mathlib4_file: Mathlib/RingTheory/WittVector/Verschiebung.lean
   mathlib4_pr: 4897
+  mathlib4_sync_prs:
+  - labels:
+    - color: e899cd
+      name: WIP
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5681
   ported: true
   source:
     commit: 32b08ef840dd25ca2e47e035c5da03ce16d2dc3c
