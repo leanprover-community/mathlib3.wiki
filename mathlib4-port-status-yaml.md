@@ -13408,7 +13408,12 @@ geometry.manifold.vector_bundle.tangent:
     commit: e354e865255654389cc46e6032160238df2e0f40
     repo: leanprover-community/mathlib
 geometry.manifold.whitney_embedding:
-  ported: false
+  mathlib4_file: Mathlib/Geometry/Manifold/WhitneyEmbedding.lean
+  mathlib4_pr: 5666
+  ported: true
+  source:
+    commit: 86c29aefdba50b3f33e86e52e3b2f51a0d8f0282
+    repo: leanprover-community/mathlib
 girard:
   mathlib4_file: Counterexamples/Girard.lean
   mathlib4_pr: 5099
