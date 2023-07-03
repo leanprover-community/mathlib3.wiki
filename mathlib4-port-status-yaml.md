@@ -18510,10 +18510,12 @@ representation_theory.basic:
     repo: leanprover-community/mathlib
 representation_theory.character:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/RepresentationTheory/Character.lean
   mathlib4_pr: 5679
   ported: false
