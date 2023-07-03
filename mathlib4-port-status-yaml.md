@@ -18507,7 +18507,12 @@ representation_theory.fdRep:
     commit: 19a70dceb9dff0994b92d2dd049de7d84d28112b
     repo: leanprover-community/mathlib
 representation_theory.group_cohomology.basic:
-  ported: false
+  mathlib4_file: Mathlib/RepresentationTheory/GroupCohomology/Basic.lean
+  mathlib4_pr: 5468
+  ported: true
+  source:
+    commit: cc5dd6244981976cc9da7afc4eee5682b037a013
+    repo: leanprover-community/mathlib
 representation_theory.group_cohomology.resolution:
   mathlib4_file: Mathlib/RepresentationTheory/GroupCohomology/Resolution.lean
   mathlib4_pr: 5391
@@ -19756,6 +19761,13 @@ ring_theory.witt_vector.init_tail:
 ring_theory.witt_vector.is_poly:
   mathlib4_file: Mathlib/RingTheory/WittVector/IsPoly.lean
   mathlib4_pr: 4851
+  mathlib4_sync_prs:
+  - labels:
+    - color: e899cd
+      name: WIP
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5681
   ported: true
   source:
     commit: 168ad7fc5d8173ad38be9767a22d50b8ecf1cd00

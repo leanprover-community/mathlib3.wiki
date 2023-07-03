@@ -2652,7 +2652,7 @@ representation_theory.Rep: Yes mathlib4#5041 cec81510e48e579bde6acd8568c06a87af0
 representation_theory.basic: Yes mathlib4#4240 c04bc6e93e23aa0182aba53661a2211e80b6feac
 representation_theory.character: Yes mathlib4#5679 55b3f8206b8596db8bb1804d8a92814a0b6670c9
 representation_theory.fdRep: Yes mathlib4#5612 19a70dceb9dff0994b92d2dd049de7d84d28112b
-representation_theory.group_cohomology.basic: 'No'
+representation_theory.group_cohomology.basic: Yes mathlib4#5468 cc5dd6244981976cc9da7afc4eee5682b037a013
 representation_theory.group_cohomology.resolution: Yes mathlib4#5391 cec81510e48e579bde6acd8568c06a87af045b63
 representation_theory.invariants: Yes mathlib4#5655 55b3f8206b8596db8bb1804d8a92814a0b6670c9
 representation_theory.maschke: Yes mathlib4#2986 70fd9563a21e7b963887c9360bd29b2393e6225a
