@@ -3413,6 +3413,11 @@ algebraic_topology.fundamental_groupoid.fundamental_group:
 algebraic_topology.fundamental_groupoid.induced_maps:
   ported: false
 algebraic_topology.fundamental_groupoid.product:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicTopology/FundamentalGroupoid/Product.lean
   mathlib4_pr: 5696
   ported: false
