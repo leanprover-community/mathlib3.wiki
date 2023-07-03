@@ -18493,14 +18493,9 @@ representation_theory.basic:
     commit: c04bc6e93e23aa0182aba53661a2211e80b6feac
     repo: leanprover-community/mathlib
 representation_theory.character:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RepresentationTheory/Character.lean
   mathlib4_pr: 5679
-  ported: false
+  ported: true
   source:
     commit: 55b3f8206b8596db8bb1804d8a92814a0b6670c9
     repo: leanprover-community/mathlib
