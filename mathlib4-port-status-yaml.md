@@ -3086,19 +3086,22 @@ algebraic_geometry.morphisms.open_immersion:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
 algebraic_geometry.morphisms.quasi_compact:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicGeometry/Morphisms/QuasiCompact.lean
   mathlib4_pr: 5642
-  ported: false
+  ported: true
   source:
     commit: 13361559d66b84f80b6d5a1c4a26aa5054766725
     repo: leanprover-community/mathlib
 algebraic_geometry.morphisms.quasi_separated:
+  labels:
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/AlgebraicGeometry/Morphisms/QuasiSeparated.lean
+  mathlib4_pr: 5691
   ported: false
+  source:
+    commit: 13361559d66b84f80b6d5a1c4a26aa5054766725
+    repo: leanprover-community/mathlib
 algebraic_geometry.morphisms.ring_hom_properties:
   labels:
   - color: cc317c
