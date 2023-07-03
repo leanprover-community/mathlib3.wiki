@@ -3121,8 +3121,8 @@ algebraic_geometry.morphisms.open_immersion:
     repo: leanprover-community/mathlib
 algebraic_geometry.morphisms.quasi_compact:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicGeometry/Morphisms/QuasiCompact.lean
@@ -14188,10 +14188,6 @@ imo.imo2008_q2:
     name: delegated
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Archive/Imo/Imo2008Q2.lean
   mathlib4_pr: 5206
   ported: false
@@ -18458,10 +18454,10 @@ probability.variance:
     repo: leanprover-community/mathlib
 pseudoelement:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Counterexamples/Pseudoelement.lean
   mathlib4_pr: 5209
   ported: false
