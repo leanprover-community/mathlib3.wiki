@@ -1133,8 +1133,8 @@ algebra.group.defs:
   mathlib4_pr: 4
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 5681
@@ -1225,8 +1225,8 @@ algebra.group.units:
   mathlib4_pr: 457
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 5681
@@ -1330,8 +1330,8 @@ algebra.group_with_zero.defs:
   mathlib4_pr: 4
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 5681
@@ -2086,8 +2086,8 @@ algebra.ne_zero:
   mathlib4_pr: 557
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 5681
@@ -2632,8 +2632,8 @@ algebra.parity:
   mathlib4_pr: 1092
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 5681
@@ -8795,8 +8795,8 @@ control.basic:
   mathlib4_pr: 588
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 5681
@@ -8865,8 +8865,8 @@ control.functor:
   mathlib4_pr: 612
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 5681
@@ -8893,8 +8893,8 @@ control.monad.basic:
   mathlib4_pr: 752
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 5681
@@ -10113,8 +10113,8 @@ data.is_R_or_C.basic:
   mathlib4_pr: 3654
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 5681
@@ -11086,8 +11086,8 @@ data.nat.parity:
   mathlib4_pr: 1661
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 5681
@@ -11646,8 +11646,8 @@ data.prod.basic:
   mathlib4_pr: 545
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 5681
@@ -12096,8 +12096,8 @@ data.set.basic:
   mathlib4_pr: 892
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 5681
@@ -12166,8 +12166,8 @@ data.set.image:
   mathlib4_pr: 949
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 5681
@@ -12404,8 +12404,8 @@ data.set.prod:
   mathlib4_pr: 1004
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 5681
@@ -12530,8 +12530,8 @@ data.subtype:
   mathlib4_pr: 29
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 5681
@@ -12600,8 +12600,8 @@ data.typevec:
   mathlib4_pr: 891
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 5681
@@ -14024,8 +14024,6 @@ homogeneous_prime_not_prime:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Counterexamples/HomogeneousPrimeNotPrime.lean
   mathlib4_pr: 5287
   ported: false
@@ -14162,8 +14160,6 @@ imo.imo2005_q4:
     name: awaiting-author
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Archive/Imo/Imo2005Q4.lean
   mathlib4_pr: 5094
   ported: false
@@ -15356,8 +15352,8 @@ logic.basic:
   mathlib4_pr: null
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 5681
@@ -15421,8 +15417,8 @@ logic.equiv.defs:
   mathlib4_pr: 550
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 5681
@@ -15470,8 +15466,8 @@ logic.equiv.local_equiv:
   mathlib4_pr: 331
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 5681
@@ -15561,8 +15557,8 @@ logic.nontrivial:
   mathlib4_pr: 520
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 5681
@@ -16107,8 +16103,8 @@ measure_theory.integral.bochner:
   mathlib4_pr: 4590
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 5681
@@ -19765,8 +19761,8 @@ ring_theory.witt_vector.is_poly:
   mathlib4_pr: 4851
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 5681
@@ -19821,8 +19817,8 @@ ring_theory.witt_vector.verschiebung:
   mathlib4_pr: 4897
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 5681
