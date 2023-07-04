@@ -3093,14 +3093,9 @@ algebraic_geometry.morphisms.quasi_compact:
     commit: 5dc6092d09e5e489106865241986f7f2ad28d4c8
     repo: leanprover-community/mathlib
 algebraic_geometry.morphisms.quasi_separated:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicGeometry/Morphisms/QuasiSeparated.lean
   mathlib4_pr: 5691
-  ported: false
+  ported: true
   source:
     commit: 13361559d66b84f80b6d5a1c4a26aa5054766725
     repo: leanprover-community/mathlib
@@ -16447,6 +16442,8 @@ model_theory.fraisse:
     name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/ModelTheory/Fraisse.lean
   mathlib4_pr: 4565
   ported: false
