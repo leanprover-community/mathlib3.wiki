@@ -18877,7 +18877,12 @@ ring_theory.is_tensor_product:
     commit: c4926d76bb9c5a4a62ed2f03d998081786132105
     repo: leanprover-community/mathlib
 ring_theory.jacobson:
-  ported: false
+  mathlib4_file: Mathlib/RingTheory/Jacobson.lean
+  mathlib4_pr: 4338
+  ported: true
+  source:
+    commit: a7c017d750512a352b623b1824d75da5998457d0
+    repo: leanprover-community/mathlib
 ring_theory.jacobson_ideal:
   mathlib4_file: Mathlib/RingTheory/JacobsonIdeal.lean
   mathlib4_pr: 4061
@@ -19900,7 +19905,12 @@ set_theory.zfc.ordinal:
     commit: 98bbc3526516bca903bff09ea10c4206bf079e6b
     repo: leanprover-community/mathlib
 sorgenfrey_line:
-  ported: false
+  mathlib4_file: Counterexamples/SorgenfreyLine.lean
+  mathlib4_pr: 4978
+  ported: true
+  source:
+    commit: 328375597f2c0dd00522d9c2e5a33b6a6128feeb
+    repo: leanprover-community/mathlib
 testing.slim_check.functions:
   ported: false
 testing.slim_check.gen:

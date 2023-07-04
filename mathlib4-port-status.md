@@ -2726,7 +2726,7 @@ ring_theory.integral_domain: Yes mathlib4#4362 6e70e0d419bf686784937d64ed4bfde86
 ring_theory.integrally_closed: Yes mathlib4#4574 d35b4ff446f1421bd551fafa4b8efd98ac3ac408
 ring_theory.is_adjoin_root: Yes mathlib4#5190 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 ring_theory.is_tensor_product: Yes mathlib4#4227 c4926d76bb9c5a4a62ed2f03d998081786132105
-ring_theory.jacobson: 'No'
+ring_theory.jacobson: Yes mathlib4#4338 a7c017d750512a352b623b1824d75da5998457d0
 ring_theory.jacobson_ideal: Yes mathlib4#4061 da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
 ring_theory.kaehler: No mathlib4#4668 b608348ffaeb7f557f2fd46876037abafd326ff3
 ring_theory.laurent_series: Yes mathlib4#4283 831c494092374cfe9f50591ed0ac81a25efc5b86
@@ -2872,7 +2872,7 @@ set_theory.surreal.basic: Yes mathlib4#5515 ee02a30e209a2a77b93eac1254e8c66e7619
 set_theory.surreal.dyadic: Yes mathlib4#5552 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
 set_theory.zfc.basic: Yes mathlib4#3334 f0b3759a8ef0bd8239ecdaa5e1089add5feebe1a
 set_theory.zfc.ordinal: Yes mathlib4#3334 98bbc3526516bca903bff09ea10c4206bf079e6b
-sorgenfrey_line: 'No'
+sorgenfrey_line: Yes mathlib4#4978 328375597f2c0dd00522d9c2e5a33b6a6128feeb
 testing.slim_check.functions: 'No'
 testing.slim_check.gen: Yes mathlib4#254 fdc286cc6967a012f41b87f76dcd2797b53152af
 testing.slim_check.sampleable: Yes mathlib4#254 fdc286cc6967a012f41b87f76dcd2797b53152af
