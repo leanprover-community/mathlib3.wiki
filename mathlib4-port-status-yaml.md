@@ -3097,7 +3097,7 @@ algebraic_geometry.morphisms.quasi_compact:
   mathlib4_pr: 5642
   ported: true
   source:
-    commit: 13361559d66b84f80b6d5a1c4a26aa5054766725
+    commit: 5dc6092d09e5e489106865241986f7f2ad28d4c8
     repo: leanprover-community/mathlib
 algebraic_geometry.morphisms.quasi_separated:
   labels:
@@ -3231,7 +3231,7 @@ algebraic_geometry.ringed_space:
   mathlib4_pr: 4499
   ported: true
   source:
-    commit: d39590fc8728fbf6743249802486f8c91ffe07bc
+    commit: 5dc6092d09e5e489106865241986f7f2ad28d4c8
     repo: leanprover-community/mathlib
 algebraic_geometry.sheafed_space:
   mathlib4_file: Mathlib/AlgebraicGeometry/SheafedSpace.lean
@@ -3252,7 +3252,7 @@ algebraic_geometry.structure_sheaf:
   mathlib4_pr: 4522
   ported: true
   source:
-    commit: d39590fc8728fbf6743249802486f8c91ffe07bc
+    commit: 5dc6092d09e5e489106865241986f7f2ad28d4c8
     repo: leanprover-community/mathlib
 algebraic_topology.Moore_complex:
   mathlib4_file: Mathlib/AlgebraicTopology/MooreComplex.lean
@@ -7158,7 +7158,7 @@ category_theory.limits.shapes.types:
   mathlib4_pr: 2809
   ported: true
   source:
-    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    commit: 5dc6092d09e5e489106865241986f7f2ad28d4c8
     repo: leanprover-community/mathlib
 category_theory.limits.shapes.wide_equalizers:
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/WideEqualizers.lean
@@ -21442,7 +21442,7 @@ topology.quasi_separated:
   mathlib4_pr: 2261
   ported: true
   source:
-    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    commit: 5dc6092d09e5e489106865241986f7f2ad28d4c8
     repo: leanprover-community/mathlib
 topology.semicontinuous:
   mathlib4_file: Mathlib/Topology/Semicontinuous.lean
@@ -21505,7 +21505,7 @@ topology.sheaves.forget:
   mathlib4_pr: 4407
   ported: true
   source:
-    commit: 85d6221d32c37e68f05b2e42cde6cee658dae5e9
+    commit: 5dc6092d09e5e489106865241986f7f2ad28d4c8
     repo: leanprover-community/mathlib
 topology.sheaves.functors:
   mathlib4_file: Mathlib/Topology/Sheaves/Functors.lean
@@ -21526,7 +21526,7 @@ topology.sheaves.local_predicate:
   mathlib4_pr: 4497
   ported: true
   source:
-    commit: b8fb47c4f31648a8273c864e75f06c7b759e468c
+    commit: 5dc6092d09e5e489106865241986f7f2ad28d4c8
     repo: leanprover-community/mathlib
 topology.sheaves.locally_surjective:
   mathlib4_file: Mathlib/Topology/Sheaves/LocallySurjective.lean
@@ -21547,14 +21547,14 @@ topology.sheaves.presheaf:
   mathlib4_pr: 3828
   ported: true
   source:
-    commit: 8a318021995877a44630c898d0b2bc376fceef3b
+    commit: 5dc6092d09e5e489106865241986f7f2ad28d4c8
     repo: leanprover-community/mathlib
 topology.sheaves.presheaf_of_functions:
   mathlib4_file: Mathlib/Topology/Sheaves/PresheafOfFunctions.lean
   mathlib4_pr: 4092
   ported: true
   source:
-    commit: 6c31dd6563a3745bf8e0b80bdd077167583ebb8f
+    commit: 5dc6092d09e5e489106865241986f7f2ad28d4c8
     repo: leanprover-community/mathlib
 topology.sheaves.punit:
   mathlib4_file: Mathlib/Topology/Sheaves/PUnit.lean
@@ -21603,14 +21603,14 @@ topology.sheaves.sheaf_condition.unique_gluing:
   mathlib4_pr: 4424
   ported: true
   source:
-    commit: 618ea3d5c99240cd7000d8376924906a148bf9ff
+    commit: 5dc6092d09e5e489106865241986f7f2ad28d4c8
     repo: leanprover-community/mathlib
 topology.sheaves.sheaf_of_functions:
   mathlib4_file: Mathlib/Topology/Sheaves/SheafOfFunctions.lean
   mathlib4_pr: 4426
   ported: true
   source:
-    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    commit: 5dc6092d09e5e489106865241986f7f2ad28d4c8
     repo: leanprover-community/mathlib
 topology.sheaves.sheafify:
   mathlib4_file: Mathlib/Topology/Sheaves/Sheafify.lean
@@ -21631,7 +21631,7 @@ topology.sheaves.stalks:
   mathlib4_pr: 4449
   ported: true
   source:
-    commit: e2e38c005fc6f715502490da6cb0ec84df9ed228
+    commit: 5dc6092d09e5e489106865241986f7f2ad28d4c8
     repo: leanprover-community/mathlib
 topology.shrinking_lemma:
   mathlib4_file: Mathlib/Topology/ShrinkingLemma.lean
