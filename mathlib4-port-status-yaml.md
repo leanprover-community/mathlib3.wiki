@@ -3094,10 +3094,10 @@ algebraic_geometry.morphisms.quasi_compact:
     repo: leanprover-community/mathlib
 algebraic_geometry.morphisms.quasi_separated:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicGeometry/Morphisms/QuasiSeparated.lean
   mathlib4_pr: 5691
   ported: false
@@ -12726,10 +12726,10 @@ dynamics.periodic_pts:
     repo: leanprover-community/mathlib
 examples.mersenne_primes:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   - color: 33DBEC
     name: meta
   mathlib4_file: Archive/Examples/MersennePrimes.lean
