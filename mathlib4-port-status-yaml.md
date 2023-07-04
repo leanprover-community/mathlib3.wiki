@@ -3011,8 +3011,8 @@ algebraic_geometry.Scheme:
   mathlib4_pr: 5040
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5709
@@ -18058,10 +18058,12 @@ order.zorn_atoms:
     repo: leanprover-community/mathlib
 oxford_invariants.2021summer.week3_p1:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Archive/OxfordInvariants/Summer2021/Week3P1.lean
   mathlib4_pr: 5705
   ported: false
@@ -19153,10 +19155,10 @@ ring_theory.norm:
     repo: leanprover-community/mathlib
 ring_theory.nullstellensatz:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Nullstellensatz.lean
   mathlib4_pr: 5686
   ported: false
