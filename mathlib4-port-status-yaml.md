@@ -3101,8 +3101,6 @@ algebraic_geometry.morphisms.quasi_compact:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 5712
   ported: true
   source:
@@ -3246,8 +3244,6 @@ algebraic_geometry.ringed_space:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 5712
   ported: true
   source:
@@ -3276,8 +3272,6 @@ algebraic_geometry.structure_sheaf:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 5712
   ported: true
   source:
@@ -7191,8 +7185,6 @@ category_theory.limits.shapes.types:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 5712
   ported: true
   source:
@@ -21472,8 +21464,6 @@ topology.quasi_separated:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 5712
   ported: true
   source:
@@ -21544,8 +21534,6 @@ topology.sheaves.forget:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 5712
   ported: true
   source:
@@ -21574,8 +21562,6 @@ topology.sheaves.local_predicate:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 5712
   ported: true
   source:
@@ -21604,8 +21590,6 @@ topology.sheaves.presheaf:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 5712
   ported: true
   source:
@@ -21620,8 +21604,6 @@ topology.sheaves.presheaf_of_functions:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 5712
   ported: true
   source:
@@ -21678,8 +21660,6 @@ topology.sheaves.sheaf_condition.unique_gluing:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 5712
   ported: true
   source:
@@ -21694,8 +21674,6 @@ topology.sheaves.sheaf_of_functions:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 5712
   ported: true
   source:
@@ -21724,8 +21702,6 @@ topology.sheaves.stalks:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 5712
   ported: true
   source:
