@@ -19177,8 +19177,6 @@ ring_theory.nullstellensatz:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/RingTheory/Nullstellensatz.lean
   mathlib4_pr: 5686
   ported: false
