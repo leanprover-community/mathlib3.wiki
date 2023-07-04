@@ -3095,6 +3095,15 @@ algebraic_geometry.morphisms.open_immersion:
 algebraic_geometry.morphisms.quasi_compact:
   mathlib4_file: Mathlib/AlgebraicGeometry/Morphisms/QuasiCompact.lean
   mathlib4_pr: 5642
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5712
   ported: true
   source:
     commit: 13361559d66b84f80b6d5a1c4a26aa5054766725
@@ -3231,6 +3240,15 @@ algebraic_geometry.pullbacks:
 algebraic_geometry.ringed_space:
   mathlib4_file: Mathlib/AlgebraicGeometry/RingedSpace.lean
   mathlib4_pr: 4499
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5712
   ported: true
   source:
     commit: d39590fc8728fbf6743249802486f8c91ffe07bc
@@ -3252,6 +3270,15 @@ algebraic_geometry.stalks:
 algebraic_geometry.structure_sheaf:
   mathlib4_file: Mathlib/AlgebraicGeometry/StructureSheaf.lean
   mathlib4_pr: 4522
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5712
   ported: true
   source:
     commit: d39590fc8728fbf6743249802486f8c91ffe07bc
@@ -7158,6 +7185,15 @@ category_theory.limits.shapes.terminal:
 category_theory.limits.shapes.types:
   mathlib4_file: Mathlib/CategoryTheory/Limits/Shapes/Types.lean
   mathlib4_pr: 2809
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5712
   ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
@@ -21430,6 +21466,15 @@ topology.perfect:
 topology.quasi_separated:
   mathlib4_file: Mathlib/Topology/QuasiSeparated.lean
   mathlib4_pr: 2261
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5712
   ported: true
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
@@ -21493,6 +21538,15 @@ topology.sheaves.abelian:
 topology.sheaves.forget:
   mathlib4_file: Mathlib/Topology/Sheaves/Forget.lean
   mathlib4_pr: 4407
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5712
   ported: true
   source:
     commit: 85d6221d32c37e68f05b2e42cde6cee658dae5e9
@@ -21514,6 +21568,15 @@ topology.sheaves.limits:
 topology.sheaves.local_predicate:
   mathlib4_file: Mathlib/Topology/Sheaves/LocalPredicate.lean
   mathlib4_pr: 4497
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5712
   ported: true
   source:
     commit: b8fb47c4f31648a8273c864e75f06c7b759e468c
@@ -21535,6 +21598,15 @@ topology.sheaves.operations:
 topology.sheaves.presheaf:
   mathlib4_file: Mathlib/Topology/Sheaves/Presheaf.lean
   mathlib4_pr: 3828
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5712
   ported: true
   source:
     commit: 8a318021995877a44630c898d0b2bc376fceef3b
@@ -21542,6 +21614,15 @@ topology.sheaves.presheaf:
 topology.sheaves.presheaf_of_functions:
   mathlib4_file: Mathlib/Topology/Sheaves/PresheafOfFunctions.lean
   mathlib4_pr: 4092
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5712
   ported: true
   source:
     commit: 6c31dd6563a3745bf8e0b80bdd077167583ebb8f
@@ -21591,6 +21672,15 @@ topology.sheaves.sheaf_condition.sites:
 topology.sheaves.sheaf_condition.unique_gluing:
   mathlib4_file: Mathlib/Topology/Sheaves/SheafCondition/UniqueGluing.lean
   mathlib4_pr: 4424
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5712
   ported: true
   source:
     commit: 618ea3d5c99240cd7000d8376924906a148bf9ff
@@ -21598,6 +21688,15 @@ topology.sheaves.sheaf_condition.unique_gluing:
 topology.sheaves.sheaf_of_functions:
   mathlib4_file: Mathlib/Topology/Sheaves/SheafOfFunctions.lean
   mathlib4_pr: 4426
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5712
   ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
@@ -21619,6 +21718,15 @@ topology.sheaves.skyscraper:
 topology.sheaves.stalks:
   mathlib4_file: Mathlib/Topology/Sheaves/Stalks.lean
   mathlib4_pr: 4449
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5712
   ported: true
   source:
     commit: e2e38c005fc6f715502490da6cb0ec84df9ed228
