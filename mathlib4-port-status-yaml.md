@@ -3098,6 +3098,8 @@ algebraic_geometry.morphisms.quasi_separated:
     name: mathlib-port
   - color: 06e039
     name: ready-to-merge
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/AlgebraicGeometry/Morphisms/QuasiSeparated.lean
   mathlib4_pr: 5691
   ported: false
