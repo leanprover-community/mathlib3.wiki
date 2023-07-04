@@ -12726,14 +12726,10 @@ dynamics.periodic_pts:
     repo: leanprover-community/mathlib
 examples.mersenne_primes:
   labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  - color: 33DBEC
-    name: meta
+  - color: bfd4f2
+    name: delegated
   mathlib4_file: Archive/Examples/MersennePrimes.lean
-  mathlib4_pr: 5704
+  mathlib4_pr: 5713
   ported: false
   source:
     commit: 58581d0fe523063f5651df0619be2bf65012a94a
