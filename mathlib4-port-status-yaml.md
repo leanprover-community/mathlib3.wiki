@@ -16414,16 +16414,9 @@ model_theory.definability:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 model_theory.direct_limit:
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/ModelTheory/DirectLimit.lean
-  mathlib4_pr: 4565
-  ported: false
+  mathlib4_pr: 4391
+  ported: true
   source:
     commit: f53b23994ac4c13afa38d31195c588a1121d1860
     repo: leanprover-community/mathlib
@@ -16452,8 +16445,6 @@ model_theory.fraisse:
   labels:
   - color: e899cd
     name: WIP
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/ModelTheory/Fraisse.lean
