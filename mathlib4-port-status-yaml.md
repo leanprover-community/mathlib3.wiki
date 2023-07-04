@@ -3009,6 +3009,15 @@ algebraic_geometry.Gamma_Spec_adjunction:
 algebraic_geometry.Scheme:
   mathlib4_file: Mathlib/AlgebraicGeometry/Scheme.lean
   mathlib4_pr: 5040
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5709
   ported: true
   source:
     commit: 06c75afebd8b612d3b20fe836424298f2387ca53
