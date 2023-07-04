@@ -18875,10 +18875,10 @@ ring_theory.is_tensor_product:
     repo: leanprover-community/mathlib
 ring_theory.jacobson:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Jacobson.lean
   mathlib4_pr: 4338
   ported: false
