@@ -3009,16 +3009,9 @@ algebraic_geometry.Gamma_Spec_adjunction:
 algebraic_geometry.Scheme:
   mathlib4_file: Mathlib/AlgebraicGeometry/Scheme.lean
   mathlib4_pr: 5040
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5709
   ported: true
   source:
-    commit: 06c75afebd8b612d3b20fe836424298f2387ca53
+    commit: 88474d1b5af6d37c2ab728b757771bced7f5194c
     repo: leanprover-community/mathlib
 algebraic_geometry.Spec:
   mathlib4_file: Mathlib/AlgebraicGeometry/Spec.lean
@@ -18061,16 +18054,9 @@ order.zorn_atoms:
     commit: 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
     repo: leanprover-community/mathlib
 oxford_invariants.2021summer.week3_p1:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Archive/OxfordInvariants/Summer2021/Week3P1.lean
   mathlib4_pr: 5705
-  ported: false
+  ported: true
   source:
     commit: 328375597f2c0dd00522d9c2e5a33b6a6128feeb
     repo: leanprover-community/mathlib
@@ -19158,14 +19144,9 @@ ring_theory.norm:
     commit: fecd3520d2a236856f254f27714b80dcfe28ea57
     repo: leanprover-community/mathlib
 ring_theory.nullstellensatz:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Nullstellensatz.lean
   mathlib4_pr: 5686
-  ported: false
+  ported: true
   source:
     commit: 9556784a5b84697562e9c6acb40500d4a82e675a
     repo: leanprover-community/mathlib

@@ -462,7 +462,7 @@ algebra.tropical.big_operators: Yes mathlib4#1760 d6fad0e5bf2d6f48da9175d25c3dc5
 algebra.tropical.lattice: Yes mathlib4#1349 6d0adfa76594f304b4650d098273d4366edeb61b
 algebraic_geometry.AffineScheme: Yes mathlib4#5394 88474d1b5af6d37c2ab728b757771bced7f5194c
 algebraic_geometry.Gamma_Spec_adjunction: Yes mathlib4#5079 d39590fc8728fbf6743249802486f8c91ffe07bc
-algebraic_geometry.Scheme: Yes mathlib4#5040 06c75afebd8b612d3b20fe836424298f2387ca53
+algebraic_geometry.Scheme: Yes mathlib4#5040 88474d1b5af6d37c2ab728b757771bced7f5194c
 algebraic_geometry.Spec: Yes mathlib4#4599 f0c8bf9245297a541f468be517f1bde6195105e9
 algebraic_geometry.elliptic_curve.point: Yes mathlib4#5541 e2e7f2ac359e7514e4d40061d7c08bb69487ba4e
 algebraic_geometry.elliptic_curve.weierstrass: Yes mathlib4#5294 e2e7f2ac359e7514e4d40061d7c08bb69487ba4e
@@ -2605,7 +2605,7 @@ order.well_founded_set: Yes mathlib4#1975 bcfa726826abd57587355b4b5b7e78ad6527b7
 order.with_bot: Yes mathlib4#777 0111834459f5d7400215223ea95ae38a1265a907
 order.zorn: Yes mathlib4#1254 46a64b5b4268c594af770c44d9e502afc6a515cb
 order.zorn_atoms: Yes mathlib4#1293 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
-oxford_invariants.2021summer.week3_p1: No mathlib4#5705 328375597f2c0dd00522d9c2e5a33b6a6128feeb
+oxford_invariants.2021summer.week3_p1: Yes mathlib4#5705 328375597f2c0dd00522d9c2e5a33b6a6128feeb
 phillips: Yes mathlib4#5282 328375597f2c0dd00522d9c2e5a33b6a6128feeb
 probability.borel_cantelli: Yes mathlib4#5286 2f8347015b12b0864dfaf366ec4909eb70c78740
 probability.cond_count: Yes mathlib4#3889 117e93f82b5f959f8193857370109935291f0cc4
@@ -2761,7 +2761,7 @@ ring_theory.noetherian: Yes mathlib4#2976 210657c4ea4a4a7b234392f70a3a2a83346dfa
 ring_theory.non_unital_subsemiring.basic: Yes mathlib4#1774 b915e9392ecb2a861e1e766f0e1df6ac481188ca
 ring_theory.non_zero_divisors: Yes mathlib4#1717 1126441d6bccf98c81214a0780c73d499f6721fe
 ring_theory.norm: Yes mathlib4#5262 fecd3520d2a236856f254f27714b80dcfe28ea57
-ring_theory.nullstellensatz: No mathlib4#5686 9556784a5b84697562e9c6acb40500d4a82e675a
+ring_theory.nullstellensatz: Yes mathlib4#5686 9556784a5b84697562e9c6acb40500d4a82e675a
 ring_theory.ore_localization.basic: Yes mathlib4#1964 861a26926586cd46ff80264d121cdb6fa0e35cc1
 ring_theory.ore_localization.ore_set: Yes mathlib4#1266 422e70f7ce183d2900c586a8cda8381e788a0c62
 ring_theory.perfection: Yes mathlib4#4629 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
