@@ -1849,7 +1849,7 @@ dynamics.flow: Yes mathlib4#2451 717c073262cd9d59b1a1dcda7e8ab570c5b63370
 dynamics.minimal: Yes mathlib4#2075 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 dynamics.omega_limit: Yes mathlib4#2490 f2ce6086713c78a7f880485f7917ea547a215982
 dynamics.periodic_pts: Yes mathlib4#1887 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-examples.mersenne_primes: No mathlib4#5713 58581d0fe523063f5651df0619be2bf65012a94a
+examples.mersenne_primes: Yes mathlib4#5704 58581d0fe523063f5651df0619be2bf65012a94a
 examples.prop_encodable: Yes mathlib4#5098 328375597f2c0dd00522d9c2e5a33b6a6128feeb
 field_theory.abel_ruffini: Yes mathlib4#5424 e3f4be1fcb5376c4948d7f095bec45350bfb9d1a
 field_theory.adjoin: Yes mathlib4#4723 df76f43357840485b9d04ed5dee5ab115d420e87

@@ -12725,12 +12725,9 @@ dynamics.periodic_pts:
     commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
     repo: leanprover-community/mathlib
 examples.mersenne_primes:
-  labels:
-  - color: bfd4f2
-    name: delegated
   mathlib4_file: Archive/Examples/MersennePrimes.lean
-  mathlib4_pr: 5713
-  ported: false
+  mathlib4_pr: 5704
+  ported: true
   source:
     commit: 58581d0fe523063f5651df0619be2bf65012a94a
     repo: leanprover-community/mathlib
