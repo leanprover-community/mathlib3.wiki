@@ -12733,6 +12733,8 @@ examples.mersenne_primes:
   labels:
   - color: cc317c
     name: help-wanted
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   - color: 33DBEC
