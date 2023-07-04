@@ -3098,8 +3098,6 @@ algebraic_geometry.morphisms.quasi_separated:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/AlgebraicGeometry/Morphisms/QuasiSeparated.lean
   mathlib4_pr: 5691
   ported: false
@@ -12728,10 +12726,8 @@ dynamics.periodic_pts:
     repo: leanprover-community/mathlib
 examples.mersenne_primes:
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: bfd4f2
-    name: delegated
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   - color: 33DBEC
