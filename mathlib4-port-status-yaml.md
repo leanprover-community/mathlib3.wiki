@@ -3101,6 +3101,8 @@ algebraic_geometry.morphisms.quasi_compact:
     repo: leanprover-community/mathlib
 algebraic_geometry.morphisms.quasi_separated:
   labels:
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicGeometry/Morphisms/QuasiSeparated.lean
