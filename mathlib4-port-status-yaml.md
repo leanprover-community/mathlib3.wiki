@@ -3097,8 +3097,8 @@ algebraic_geometry.morphisms.quasi_compact:
   mathlib4_pr: 5642
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5712
@@ -3240,8 +3240,8 @@ algebraic_geometry.ringed_space:
   mathlib4_pr: 4499
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5712
@@ -3268,8 +3268,8 @@ algebraic_geometry.structure_sheaf:
   mathlib4_pr: 4522
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5712
@@ -7181,8 +7181,8 @@ category_theory.limits.shapes.types:
   mathlib4_pr: 2809
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5712
@@ -21460,8 +21460,8 @@ topology.quasi_separated:
   mathlib4_pr: 2261
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5712
@@ -21530,8 +21530,8 @@ topology.sheaves.forget:
   mathlib4_pr: 4407
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5712
@@ -21558,8 +21558,8 @@ topology.sheaves.local_predicate:
   mathlib4_pr: 4497
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5712
@@ -21586,8 +21586,8 @@ topology.sheaves.presheaf:
   mathlib4_pr: 3828
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5712
@@ -21600,8 +21600,8 @@ topology.sheaves.presheaf_of_functions:
   mathlib4_pr: 4092
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5712
@@ -21656,8 +21656,8 @@ topology.sheaves.sheaf_condition.unique_gluing:
   mathlib4_pr: 4424
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5712
@@ -21670,8 +21670,8 @@ topology.sheaves.sheaf_of_functions:
   mathlib4_pr: 4426
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5712
@@ -21698,8 +21698,8 @@ topology.sheaves.stalks:
   mathlib4_pr: 4449
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5712
