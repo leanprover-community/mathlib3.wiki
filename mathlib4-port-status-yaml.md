@@ -14004,14 +14004,9 @@ group_theory.transfer:
     commit: 56489b558d42c30f6aac5947cafc9a594f60813b
     repo: leanprover-community/mathlib
 homogeneous_prime_not_prime:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Counterexamples/HomogeneousPrimeNotPrime.lean
   mathlib4_pr: 5287
-  ported: false
+  ported: true
   source:
     commit: 328375597f2c0dd00522d9c2e5a33b6a6128feeb
     repo: leanprover-community/mathlib

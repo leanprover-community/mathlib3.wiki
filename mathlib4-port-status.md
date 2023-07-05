@@ -2022,7 +2022,7 @@ group_theory.subsemigroup.operations: Yes mathlib4#1235 207cfac9fcd06138865b5d04
 group_theory.sylow: Yes mathlib4#4387 c55911f6166b348e1c72b08c8664e3af5f1ce334
 group_theory.torsion: Yes mathlib4#4321 1f4705ccdfe1e557fc54a0ce081a05e33d2e6240
 group_theory.transfer: Yes mathlib4#4482 56489b558d42c30f6aac5947cafc9a594f60813b
-homogeneous_prime_not_prime: No mathlib4#5287 328375597f2c0dd00522d9c2e5a33b6a6128feeb
+homogeneous_prime_not_prime: Yes mathlib4#5287 328375597f2c0dd00522d9c2e5a33b6a6128feeb
 imo.imo1959_q1: Yes mathlib4#5089 5f25c089cb34db4db112556f23c50d12da81b297
 imo.imo1960_q1: Yes mathlib4#5165 2d6f88c296da8df484d7f5b9ee1d10910ab473a2
 imo.imo1962_q1: Yes mathlib4#5210 2d6f88c296da8df484d7f5b9ee1d10910ab473a2
