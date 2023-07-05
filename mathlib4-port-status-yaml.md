@@ -15001,7 +15001,7 @@ linear_algebra.matrix.schur_complement:
   mathlib4_pr: 5491
   ported: false
   source:
-    commit: 96aa788f3e443efb3dace8a634258a9259364f43
+    commit: a176cb1219e300e85793d44583dede42377b51af
     repo: leanprover-community/mathlib
 linear_algebra.matrix.sesquilinear_form:
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/SesquilinearForm.lean
