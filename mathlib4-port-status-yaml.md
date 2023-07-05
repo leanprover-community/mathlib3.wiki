@@ -296,6 +296,8 @@ algebra.category.Algebra.limits:
     name: WIP
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Algebra/Category/AlgebraCat/Limits.lean
   mathlib4_pr: 5716
   ported: false
