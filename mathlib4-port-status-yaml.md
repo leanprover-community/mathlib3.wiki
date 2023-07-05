@@ -9070,6 +9070,13 @@ data.buffer.parser.numeral:
 data.bundle:
   mathlib4_file: Mathlib/Data/Bundle.lean
   mathlib4_pr: 1288
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5720
   ported: true
   source:
     commit: 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
@@ -13260,6 +13267,13 @@ geometry.manifold.metrizable:
 geometry.manifold.mfderiv:
   mathlib4_file: Mathlib/Geometry/Manifold/MFDeriv.lean
   mathlib4_pr: 5454
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5720
   ported: true
   source:
     commit: e354e865255654389cc46e6032160238df2e0f40
@@ -13288,6 +13302,13 @@ geometry.manifold.smooth_manifold_with_corners:
 geometry.manifold.vector_bundle.basic:
   mathlib4_file: Mathlib/Geometry/Manifold/VectorBundle/Basic.lean
   mathlib4_pr: 5444
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5720
   ported: true
   source:
     commit: f9ec187127cc5b381dfcf5f4a22dacca4c20b63d
@@ -13304,6 +13325,13 @@ geometry.manifold.vector_bundle.hom:
 geometry.manifold.vector_bundle.pullback:
   mathlib4_file: Mathlib/Geometry/Manifold/VectorBundle/Pullback.lean
   mathlib4_pr: 5451
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5720
   ported: true
   source:
     commit: be2c24f56783935652cefffb4bfca7e4b25d167e
@@ -13313,6 +13341,13 @@ geometry.manifold.vector_bundle.smooth_section:
 geometry.manifold.vector_bundle.tangent:
   mathlib4_file: Mathlib/Geometry/Manifold/VectorBundle/Tangent.lean
   mathlib4_pr: 5448
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5720
   ported: true
   source:
     commit: e354e865255654389cc46e6032160238df2e0f40
@@ -20760,6 +20795,13 @@ topology.continuous_on:
 topology.covering:
   mathlib4_file: Mathlib/Topology/Covering.lean
   mathlib4_pr: 3031
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5720
   ported: true
   source:
     commit: b8c810e2aac4a30bf8cda1e1c38d4f2e6065b2e7
@@ -20795,6 +20837,13 @@ topology.extremally_disconnected:
 topology.fiber_bundle.basic:
   mathlib4_file: Mathlib/Topology/FiberBundle/Basic.lean
   mathlib4_pr: 2862
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5720
   ported: true
   source:
     commit: f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
@@ -20802,6 +20851,13 @@ topology.fiber_bundle.basic:
 topology.fiber_bundle.constructions:
   mathlib4_file: Mathlib/Topology/FiberBundle/Constructions.lean
   mathlib4_pr: 3145
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5720
   ported: true
   source:
     commit: be2c24f56783935652cefffb4bfca7e4b25d167e
@@ -20816,6 +20872,13 @@ topology.fiber_bundle.is_homeomorphic_trivial_bundle:
 topology.fiber_bundle.trivialization:
   mathlib4_file: Mathlib/Topology/FiberBundle/Trivialization.lean
   mathlib4_pr: 2707
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5720
   ported: true
   source:
     commit: be2c24f56783935652cefffb4bfca7e4b25d167e
@@ -21808,6 +21871,13 @@ topology.urysohns_lemma:
 topology.vector_bundle.basic:
   mathlib4_file: Mathlib/Topology/VectorBundle/Basic.lean
   mathlib4_pr: 4187
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5720
   ported: true
   source:
     commit: f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
@@ -21815,6 +21885,13 @@ topology.vector_bundle.basic:
 topology.vector_bundle.constructions:
   mathlib4_file: Mathlib/Topology/VectorBundle/Constructions.lean
   mathlib4_pr: 4207
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5720
   ported: true
   source:
     commit: be2c24f56783935652cefffb4bfca7e4b25d167e
