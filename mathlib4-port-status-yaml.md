@@ -14975,10 +14975,12 @@ linear_algebra.matrix.schur_complement:
   comment:
     message: Please wait for mathlib3#19156
   labels:
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/SchurComplement.lean
   mathlib4_pr: 5491
   ported: false
