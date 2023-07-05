@@ -1928,8 +1928,10 @@ algebra.module.pi:
     repo: leanprover-community/mathlib
 algebra.module.pid:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Module/PID.lean
@@ -13462,8 +13464,10 @@ group_theory.exponent:
     repo: leanprover-community/mathlib
 group_theory.finite_abelian:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/GroupTheory/FiniteAbelian.lean
