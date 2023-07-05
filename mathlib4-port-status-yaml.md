@@ -13464,6 +13464,8 @@ group_theory.finite_abelian:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/GroupTheory/FiniteAbelian.lean
   mathlib4_pr: 5730
   ported: false
@@ -14615,8 +14617,6 @@ linear_algebra.exterior_algebra.grading:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/LinearAlgebra/ExteriorAlgebra/Grading.lean
   mathlib4_pr: 5459
   ported: false
