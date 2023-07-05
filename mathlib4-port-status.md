@@ -1928,7 +1928,7 @@ geometry.manifold.sheaf.basic: Yes mathlib4#5373 431589bce478b2229eba14b14a28325
 geometry.manifold.smooth_manifold_with_corners: Yes mathlib4#4636 ddec54a71a0dd025c05445d467f1a2b7d586a3ba
 geometry.manifold.vector_bundle.basic: Yes mathlib4#5444 f9ec187127cc5b381dfcf5f4a22dacca4c20b63d
 geometry.manifold.vector_bundle.fiberwise_linear: Yes mathlib4#5440 be2c24f56783935652cefffb4bfca7e4b25d167e
-geometry.manifold.vector_bundle.hom: 'No'
+geometry.manifold.vector_bundle.hom: No mathlib4#5727 e473c3198bb41f68560cab68a0529c854b618833
 geometry.manifold.vector_bundle.pullback: Yes mathlib4#5451 be2c24f56783935652cefffb4bfca7e4b25d167e
 geometry.manifold.vector_bundle.smooth_section: 'No'
 geometry.manifold.vector_bundle.tangent: Yes mathlib4#5448 e354e865255654389cc46e6032160238df2e0f40
@@ -3142,7 +3142,7 @@ topology.urysohns_bounded: Yes mathlib4#4190 af683b11d1bd89d1e85a03bf1eb5519379a
 topology.urysohns_lemma: Yes mathlib4#3490 f2ce6086713c78a7f880485f7917ea547a215982
 topology.vector_bundle.basic: Yes mathlib4#4187 f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
 topology.vector_bundle.constructions: Yes mathlib4#4207 be2c24f56783935652cefffb4bfca7e4b25d167e
-topology.vector_bundle.hom: No mathlib4#4514 e473c3198bb41f68560cab68a0529c854b618833
+topology.vector_bundle.hom: No mathlib4#5727 e473c3198bb41f68560cab68a0529c854b618833
 wiedijk_100_theorems.abel_ruffini: Yes mathlib4#5457 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
 wiedijk_100_theorems.area_of_a_circle: Yes mathlib4#5114 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
 wiedijk_100_theorems.ascending_descending_sequences: Yes mathlib4#5212 5563b1b49e86e135e8c7b556da5ad2f5ff881cad

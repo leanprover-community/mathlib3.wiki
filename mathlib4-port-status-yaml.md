@@ -13328,7 +13328,12 @@ geometry.manifold.vector_bundle.fiberwise_linear:
     commit: be2c24f56783935652cefffb4bfca7e4b25d167e
     repo: leanprover-community/mathlib
 geometry.manifold.vector_bundle.hom:
+  mathlib4_file: Mathlib/Geometry/Manifold/VectorBundle/Hom.lean
+  mathlib4_pr: 5727
   ported: false
+  source:
+    commit: e473c3198bb41f68560cab68a0529c854b618833
+    repo: leanprover-community/mathlib
 geometry.manifold.vector_bundle.pullback:
   mathlib4_file: Mathlib/Geometry/Manifold/VectorBundle/Pullback.lean
   mathlib4_pr: 5451
@@ -21906,15 +21911,8 @@ topology.vector_bundle.constructions:
     commit: be2c24f56783935652cefffb4bfca7e4b25d167e
     repo: leanprover-community/mathlib
 topology.vector_bundle.hom:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Topology/VectorBundle/Hom.lean
-  mathlib4_pr: 4514
+  mathlib4_pr: 5727
   ported: false
   source:
     commit: e473c3198bb41f68560cab68a0529c854b618833
