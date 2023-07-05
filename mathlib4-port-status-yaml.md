@@ -7450,7 +7450,17 @@ category_theory.monoidal.functorial:
     commit: 73dd4b5411ec8fafb18a9d77c9c826907730af80
     repo: leanprover-community/mathlib
 category_theory.monoidal.internal.Module:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/CategoryTheory/Monoidal/Internal/Module.lean
+  mathlib4_pr: 5725
   ported: false
+  source:
+    commit: 74403a3b2551b0970855e14ef5e8fd0d6af1bfc2
+    repo: leanprover-community/mathlib
 category_theory.monoidal.internal.functor_category:
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Internal/FunctorCategory.lean
   mathlib4_pr: 5093
@@ -21895,15 +21905,17 @@ topology.vector_bundle.constructions:
     repo: leanprover-community/mathlib
 topology.vector_bundle.hom:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/VectorBundle/Hom.lean
   mathlib4_pr: 4514
   ported: false
   source:
-    commit: f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
+    commit: e473c3198bb41f68560cab68a0529c854b618833
     repo: leanprover-community/mathlib
 wiedijk_100_theorems.abel_ruffini:
   mathlib4_file: Archive/Wiedijk100Theorems/AbelRuffini.lean

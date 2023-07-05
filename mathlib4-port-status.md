@@ -1092,7 +1092,7 @@ category_theory.monoidal.free.coherence: Yes mathlib4#3769 f187f1074fa1857c94589
 category_theory.monoidal.functor: Yes mathlib4#2445 3d7987cda72abc473c7cdbbb075170e9ac620042
 category_theory.monoidal.functor_category: Yes mathlib4#4646 73dd4b5411ec8fafb18a9d77c9c826907730af80
 category_theory.monoidal.functorial: Yes mathlib4#2504 73dd4b5411ec8fafb18a9d77c9c826907730af80
-category_theory.monoidal.internal.Module: 'No'
+category_theory.monoidal.internal.Module: No mathlib4#5725 74403a3b2551b0970855e14ef5e8fd0d6af1bfc2
 category_theory.monoidal.internal.functor_category: Yes mathlib4#5093 f153a85a8dc0a96ce9133fed69e34df72f7f191f
 category_theory.monoidal.internal.limits: Yes mathlib4#5150 12921e9eaa574d0087ae4856860e6dda8690a438
 category_theory.monoidal.internal.types: Yes mathlib4#5253 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
@@ -3142,7 +3142,7 @@ topology.urysohns_bounded: Yes mathlib4#4190 af683b11d1bd89d1e85a03bf1eb5519379a
 topology.urysohns_lemma: Yes mathlib4#3490 f2ce6086713c78a7f880485f7917ea547a215982
 topology.vector_bundle.basic: Yes mathlib4#4187 f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
 topology.vector_bundle.constructions: Yes mathlib4#4207 be2c24f56783935652cefffb4bfca7e4b25d167e
-topology.vector_bundle.hom: No mathlib4#4514 f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
+topology.vector_bundle.hom: No mathlib4#4514 e473c3198bb41f68560cab68a0529c854b618833
 wiedijk_100_theorems.abel_ruffini: Yes mathlib4#5457 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
 wiedijk_100_theorems.area_of_a_circle: Yes mathlib4#5114 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
 wiedijk_100_theorems.ascending_descending_sequences: Yes mathlib4#5212 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
