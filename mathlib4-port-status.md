@@ -308,7 +308,7 @@ algebra.module.linear_map: Yes mathlib4#1587 cc8e88c7c8c7bc80f91f84d11adb584bf9b
 algebra.module.localized_module: Yes mathlib4#3993 831c494092374cfe9f50591ed0ac81a25efc5b86
 algebra.module.opposites: Yes mathlib4#1879 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.module.pi: Yes mathlib4#1283 a437a2499163d85d670479f69f625f461cc5fef9
-algebra.module.pid: No mathlib4#4707 cdc34484a07418af43daf8198beaf5c00324bca8
+algebra.module.pid: No mathlib4#5730 cdc34484a07418af43daf8198beaf5c00324bca8
 algebra.module.pointwise_pi: Yes mathlib4#1557 9003f28797c0664a49e4179487267c494477d853
 algebra.module.prod: Yes mathlib4#1282 a437a2499163d85d670479f69f625f461cc5fef9
 algebra.module.projective: Yes mathlib4#3335 405ea5cee7a7070ff8fb8dcb4cfb003532e34bce
@@ -1946,7 +1946,7 @@ group_theory.divisible: Yes mathlib4#2149 0a0ec35061ed9960bf0e7ffb0335f44447b589
 group_theory.double_coset: Yes mathlib4#2076 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 group_theory.eckmann_hilton: Yes mathlib4#626 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
 group_theory.exponent: Yes mathlib4#4313 52fa514ec337dd970d71d8de8d0fd68b455a1e54
-group_theory.finite_abelian: 'No'
+group_theory.finite_abelian: No mathlib4#5730 879155bff5af618b9062cbb2915347dafd749ad6
 group_theory.finiteness: Yes mathlib4#2187 dde670c9a3f503647fd5bfdf1037bad526d3397a
 group_theory.free_abelian_group: Yes mathlib4#2247 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 group_theory.free_abelian_group_finsupp: Yes mathlib4#3441 47b51515e69f59bca5cf34ef456e6000fe205a69
