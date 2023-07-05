@@ -13467,17 +13467,7 @@ group_theory.exponent:
     commit: 52fa514ec337dd970d71d8de8d0fd68b455a1e54
     repo: leanprover-community/mathlib
 group_theory.finite_abelian:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/GroupTheory/FiniteAbelian.lean
-  mathlib4_pr: 5730
   ported: false
-  source:
-    commit: 879155bff5af618b9062cbb2915347dafd749ad6
-    repo: leanprover-community/mathlib
 group_theory.finiteness:
   mathlib4_file: Mathlib/GroupTheory/Finiteness.lean
   mathlib4_pr: 2187
@@ -21260,6 +21250,8 @@ topology.metric_space.gromov_hausdorff:
     name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/MetricSpace/GromovHausdorff.lean
   mathlib4_pr: 4635
   ported: false
