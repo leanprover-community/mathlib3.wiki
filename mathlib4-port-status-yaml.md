@@ -13345,7 +13345,15 @@ geometry.manifold.vector_bundle.pullback:
     commit: be2c24f56783935652cefffb4bfca7e4b25d167e
     repo: leanprover-community/mathlib
 geometry.manifold.vector_bundle.smooth_section:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  mathlib4_file: Mathlib/Geometry/Manifold/VectorBundle/SmoothSection.lean
+  mathlib4_pr: 5736
   ported: false
+  source:
+    commit: e473c3198bb41f68560cab68a0529c854b618833
+    repo: leanprover-community/mathlib
 geometry.manifold.vector_bundle.tangent:
   mathlib4_file: Mathlib/Geometry/Manifold/VectorBundle/Tangent.lean
   mathlib4_pr: 5448
@@ -14613,10 +14621,10 @@ linear_algebra.exterior_algebra.basic:
     repo: leanprover-community/mathlib
 linear_algebra.exterior_algebra.grading:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/ExteriorAlgebra/Grading.lean
   mathlib4_pr: 5459
   ported: false
@@ -21260,8 +21268,8 @@ topology.metric_space.gluing:
     repo: leanprover-community/mathlib
 topology.metric_space.gromov_hausdorff:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Topology/MetricSpace/GromovHausdorff.lean
