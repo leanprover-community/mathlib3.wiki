@@ -13472,8 +13472,6 @@ group_theory.finite_abelian:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/GroupTheory/FiniteAbelian.lean
   mathlib4_pr: 5730
   ported: false
@@ -14620,17 +14618,7 @@ linear_algebra.exterior_algebra.basic:
     commit: b8d2eaa69d69ce8f03179a5cda774fc0cde984e4
     repo: leanprover-community/mathlib
 linear_algebra.exterior_algebra.grading:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/LinearAlgebra/ExteriorAlgebra/Grading.lean
-  mathlib4_pr: 5459
   ported: false
-  source:
-    commit: 34020e531ebc4e8aac6d449d9eecbcd1508ea8d0
-    repo: leanprover-community/mathlib
 linear_algebra.exterior_algebra.of_alternating:
   mathlib4_file: Mathlib/LinearAlgebra/ExteriorAlgebra/OfAlternating.lean
   mathlib4_pr: 5465
