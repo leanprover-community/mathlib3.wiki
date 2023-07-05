@@ -13460,8 +13460,6 @@ group_theory.exponent:
     repo: leanprover-community/mathlib
 group_theory.finite_abelian:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
