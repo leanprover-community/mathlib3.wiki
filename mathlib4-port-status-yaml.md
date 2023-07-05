@@ -284,14 +284,9 @@ algebra.bounds:
     commit: dd71334db81d0bd444af1ee339a29298bef40734
     repo: leanprover-community/mathlib
 algebra.category.Algebra.basic:
-  labels:
-  - color: e899cd
-    name: WIP
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Category/AlgebraCat/Basic.lean
-  mathlib4_pr: 5716
-  ported: false
+  mathlib4_pr: 4504
+  ported: true
   source:
     commit: 79ffb5563b56fefdea3d60b5736dad168a9494ab
     repo: leanprover-community/mathlib
