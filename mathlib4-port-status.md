@@ -308,7 +308,7 @@ algebra.module.linear_map: Yes mathlib4#1587 cc8e88c7c8c7bc80f91f84d11adb584bf9b
 algebra.module.localized_module: Yes mathlib4#3993 831c494092374cfe9f50591ed0ac81a25efc5b86
 algebra.module.opposites: Yes mathlib4#1879 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 algebra.module.pi: Yes mathlib4#1283 a437a2499163d85d670479f69f625f461cc5fef9
-algebra.module.pid: No mathlib4#5730 cdc34484a07418af43daf8198beaf5c00324bca8
+algebra.module.pid: Yes mathlib4#4707 cdc34484a07418af43daf8198beaf5c00324bca8
 algebra.module.pointwise_pi: Yes mathlib4#1557 9003f28797c0664a49e4179487267c494477d853
 algebra.module.prod: Yes mathlib4#1282 a437a2499163d85d670479f69f625f461cc5fef9
 algebra.module.projective: Yes mathlib4#3335 405ea5cee7a7070ff8fb8dcb4cfb003532e34bce

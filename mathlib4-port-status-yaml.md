@@ -1927,16 +1927,9 @@ algebra.module.pi:
     commit: a437a2499163d85d670479f69f625f461cc5fef9
     repo: leanprover-community/mathlib
 algebra.module.pid:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Module/PID.lean
-  mathlib4_pr: 5730
-  ported: false
+  mathlib4_pr: 4707
+  ported: true
   source:
     commit: cdc34484a07418af43daf8198beaf5c00324bca8
     repo: leanprover-community/mathlib
@@ -14620,10 +14613,12 @@ linear_algebra.exterior_algebra.basic:
     repo: leanprover-community/mathlib
 linear_algebra.exterior_algebra.grading:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/LinearAlgebra/ExteriorAlgebra/Grading.lean
   mathlib4_pr: 5459
   ported: false
