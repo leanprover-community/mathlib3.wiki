@@ -13467,7 +13467,12 @@ group_theory.exponent:
     commit: 52fa514ec337dd970d71d8de8d0fd68b455a1e54
     repo: leanprover-community/mathlib
 group_theory.finite_abelian:
-  ported: false
+  mathlib4_file: Mathlib/GroupTheory/FiniteAbelian.lean
+  mathlib4_pr: 5730
+  ported: true
+  source:
+    commit: 879155bff5af618b9062cbb2915347dafd749ad6
+    repo: leanprover-community/mathlib
 group_theory.finiteness:
   mathlib4_file: Mathlib/GroupTheory/Finiteness.lean
   mathlib4_pr: 2187
