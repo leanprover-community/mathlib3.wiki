@@ -15197,8 +15197,6 @@ linear_algebra.tensor_algebra.to_tensor_power:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/LinearAlgebra/TensorAlgebra/ToTensorPower.lean
   mathlib4_pr: 4876
   ported: false
