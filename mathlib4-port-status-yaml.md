@@ -458,8 +458,8 @@ algebra.category.Module.biproducts:
     repo: leanprover-community/mathlib
 algebra.category.Module.change_of_rings:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/ChangeOfRings.lean
