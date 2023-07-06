@@ -21814,14 +21814,9 @@ topology.vector_bundle.constructions:
     commit: e473c3198bb41f68560cab68a0529c854b618833
     repo: leanprover-community/mathlib
 topology.vector_bundle.hom:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Topology/VectorBundle/Hom.lean
-  mathlib4_pr: 5727
-  ported: false
+  mathlib4_pr: 4514
+  ported: true
   source:
     commit: e473c3198bb41f68560cab68a0529c854b618833
     repo: leanprover-community/mathlib

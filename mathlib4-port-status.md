@@ -3142,7 +3142,7 @@ topology.urysohns_bounded: Yes mathlib4#4190 af683b11d1bd89d1e85a03bf1eb5519379a
 topology.urysohns_lemma: Yes mathlib4#3490 f2ce6086713c78a7f880485f7917ea547a215982
 topology.vector_bundle.basic: Yes mathlib4#4187 e473c3198bb41f68560cab68a0529c854b618833
 topology.vector_bundle.constructions: Yes mathlib4#4207 e473c3198bb41f68560cab68a0529c854b618833
-topology.vector_bundle.hom: No mathlib4#5727 e473c3198bb41f68560cab68a0529c854b618833
+topology.vector_bundle.hom: Yes mathlib4#4514 e473c3198bb41f68560cab68a0529c854b618833
 wiedijk_100_theorems.abel_ruffini: Yes mathlib4#5457 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
 wiedijk_100_theorems.area_of_a_circle: Yes mathlib4#5114 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
 wiedijk_100_theorems.ascending_descending_sequences: Yes mathlib4#5212 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
