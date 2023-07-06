@@ -1092,7 +1092,7 @@ category_theory.monoidal.free.coherence: Yes mathlib4#3769 f187f1074fa1857c94589
 category_theory.monoidal.functor: Yes mathlib4#2445 3d7987cda72abc473c7cdbbb075170e9ac620042
 category_theory.monoidal.functor_category: Yes mathlib4#4646 73dd4b5411ec8fafb18a9d77c9c826907730af80
 category_theory.monoidal.functorial: Yes mathlib4#2504 73dd4b5411ec8fafb18a9d77c9c826907730af80
-category_theory.monoidal.internal.Module: No mathlib4#5631 74403a3b2551b0970855e14ef5e8fd0d6af1bfc2
+category_theory.monoidal.internal.Module: Yes mathlib4#5725 74403a3b2551b0970855e14ef5e8fd0d6af1bfc2
 category_theory.monoidal.internal.functor_category: Yes mathlib4#5093 f153a85a8dc0a96ce9133fed69e34df72f7f191f
 category_theory.monoidal.internal.limits: Yes mathlib4#5150 12921e9eaa574d0087ae4856860e6dda8690a438
 category_theory.monoidal.internal.types: Yes mathlib4#5253 95a87616d63b3cb49d3fe678d416fbe9c4217bf4
