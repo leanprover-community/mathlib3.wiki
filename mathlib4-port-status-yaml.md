@@ -4802,10 +4802,12 @@ analysis.normed.group.SemiNormedGroup.completion:
     repo: leanprover-community/mathlib
 analysis.normed.group.SemiNormedGroup.kernels:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/Normed/Group/SemiNormedGroupCat/Kernels.lean
   mathlib4_pr: 5085
   ported: false
@@ -15193,10 +15195,12 @@ linear_algebra.tensor_algebra.grading:
     repo: leanprover-community/mathlib
 linear_algebra.tensor_algebra.to_tensor_power:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/LinearAlgebra/TensorAlgebra/ToTensorPower.lean
   mathlib4_pr: 4876
   ported: false
