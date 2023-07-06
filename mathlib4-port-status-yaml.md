@@ -4801,14 +4801,9 @@ analysis.normed.group.SemiNormedGroup.completion:
     commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
     repo: leanprover-community/mathlib
 analysis.normed.group.SemiNormedGroup.kernels:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Normed/Group/SemiNormedGroupCat/Kernels.lean
   mathlib4_pr: 5085
-  ported: false
+  ported: true
   source:
     commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
     repo: leanprover-community/mathlib
@@ -15192,14 +15187,9 @@ linear_algebra.tensor_algebra.grading:
     commit: 2a7ceb0e411e459553a303d48eecdbb8553bd7ed
     repo: leanprover-community/mathlib
 linear_algebra.tensor_algebra.to_tensor_power:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/TensorAlgebra/ToTensorPower.lean
   mathlib4_pr: 4876
-  ported: false
+  ported: true
   source:
     commit: d97a0c9f7a7efe6d76d652c5a6b7c9c634b70e0a
     repo: leanprover-community/mathlib
