@@ -13312,6 +13312,9 @@ geometry.manifold.vector_bundle.pullback:
     commit: e473c3198bb41f68560cab68a0529c854b618833
     repo: leanprover-community/mathlib
 geometry.manifold.vector_bundle.smooth_section:
+  labels:
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Geometry/Manifold/VectorBundle/SmoothSection.lean
   mathlib4_pr: 5736
   ported: false
