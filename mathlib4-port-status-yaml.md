@@ -14415,10 +14415,12 @@ linear_algebra.clifford_algebra.conjugation:
     repo: leanprover-community/mathlib
 linear_algebra.clifford_algebra.contraction:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/LinearAlgebra/CliffordAlgebra/Contraction.lean
   mathlib4_pr: 5467
   ported: false
