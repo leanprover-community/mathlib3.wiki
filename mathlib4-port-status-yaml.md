@@ -9067,7 +9067,7 @@ data.bundle:
   mathlib4_pr: 1288
   ported: true
   source:
-    commit: 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
+    commit: e473c3198bb41f68560cab68a0529c854b618833
     repo: leanprover-community/mathlib
 data.char:
   mathlib4_file: Mathlib/Data/Char.lean
@@ -13257,7 +13257,7 @@ geometry.manifold.mfderiv:
   mathlib4_pr: 5454
   ported: true
   source:
-    commit: e354e865255654389cc46e6032160238df2e0f40
+    commit: e473c3198bb41f68560cab68a0529c854b618833
     repo: leanprover-community/mathlib
 geometry.manifold.partition_of_unity:
   mathlib4_file: Mathlib/Geometry/Manifold/PartitionOfUnity.lean
@@ -13285,7 +13285,7 @@ geometry.manifold.vector_bundle.basic:
   mathlib4_pr: 5444
   ported: true
   source:
-    commit: f9ec187127cc5b381dfcf5f4a22dacca4c20b63d
+    commit: e473c3198bb41f68560cab68a0529c854b618833
     repo: leanprover-community/mathlib
 geometry.manifold.vector_bundle.fiberwise_linear:
   mathlib4_file: Mathlib/Geometry/Manifold/VectorBundle/FiberwiseLinear.lean
@@ -13309,7 +13309,7 @@ geometry.manifold.vector_bundle.pullback:
   mathlib4_pr: 5451
   ported: true
   source:
-    commit: be2c24f56783935652cefffb4bfca7e4b25d167e
+    commit: e473c3198bb41f68560cab68a0529c854b618833
     repo: leanprover-community/mathlib
 geometry.manifold.vector_bundle.smooth_section:
   mathlib4_file: Mathlib/Geometry/Manifold/VectorBundle/SmoothSection.lean
@@ -13323,7 +13323,7 @@ geometry.manifold.vector_bundle.tangent:
   mathlib4_pr: 5448
   ported: true
   source:
-    commit: e354e865255654389cc46e6032160238df2e0f40
+    commit: e473c3198bb41f68560cab68a0529c854b618833
     repo: leanprover-community/mathlib
 geometry.manifold.whitney_embedding:
   mathlib4_file: Mathlib/Geometry/Manifold/WhitneyEmbedding.lean
@@ -20756,7 +20756,7 @@ topology.covering:
   mathlib4_pr: 3031
   ported: true
   source:
-    commit: b8c810e2aac4a30bf8cda1e1c38d4f2e6065b2e7
+    commit: e473c3198bb41f68560cab68a0529c854b618833
     repo: leanprover-community/mathlib
 topology.dense_embedding:
   mathlib4_file: Mathlib/Topology/DenseEmbedding.lean
@@ -20791,14 +20791,14 @@ topology.fiber_bundle.basic:
   mathlib4_pr: 2862
   ported: true
   source:
-    commit: f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
+    commit: e473c3198bb41f68560cab68a0529c854b618833
     repo: leanprover-community/mathlib
 topology.fiber_bundle.constructions:
   mathlib4_file: Mathlib/Topology/FiberBundle/Constructions.lean
   mathlib4_pr: 3145
   ported: true
   source:
-    commit: be2c24f56783935652cefffb4bfca7e4b25d167e
+    commit: e473c3198bb41f68560cab68a0529c854b618833
     repo: leanprover-community/mathlib
 topology.fiber_bundle.is_homeomorphic_trivial_bundle:
   mathlib4_file: Mathlib/Topology/FiberBundle/IsHomeomorphicTrivialBundle.lean
@@ -20812,7 +20812,7 @@ topology.fiber_bundle.trivialization:
   mathlib4_pr: 2707
   ported: true
   source:
-    commit: be2c24f56783935652cefffb4bfca7e4b25d167e
+    commit: e473c3198bb41f68560cab68a0529c854b618833
     repo: leanprover-community/mathlib
 topology.filter:
   mathlib4_file: Mathlib/Topology/Filter.lean
@@ -21799,14 +21799,14 @@ topology.vector_bundle.basic:
   mathlib4_pr: 4187
   ported: true
   source:
-    commit: f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
+    commit: e473c3198bb41f68560cab68a0529c854b618833
     repo: leanprover-community/mathlib
 topology.vector_bundle.constructions:
   mathlib4_file: Mathlib/Topology/VectorBundle/Constructions.lean
   mathlib4_pr: 4207
   ported: true
   source:
-    commit: be2c24f56783935652cefffb4bfca7e4b25d167e
+    commit: e473c3198bb41f68560cab68a0529c854b618833
     repo: leanprover-community/mathlib
 topology.vector_bundle.hom:
   labels:
