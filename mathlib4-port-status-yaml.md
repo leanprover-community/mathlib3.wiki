@@ -4794,6 +4794,8 @@ analysis.normed.group.SemiNormedGroup.completion:
   labels:
   - color: 006B75
     name: mathlib-port
+  - color: f99094
+    name: merge-conflict
   mathlib4_file: Mathlib/Analysis/Normed/Group/SemiNormedGroupCat/Completion.lean
   mathlib4_pr: 5697
   ported: false
