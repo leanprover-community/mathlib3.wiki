@@ -16492,12 +16492,10 @@ model_theory.finitely_generated:
     repo: leanprover-community/mathlib
 model_theory.fraisse:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/ModelTheory/Fraisse.lean
   mathlib4_pr: 4565
   ported: false
