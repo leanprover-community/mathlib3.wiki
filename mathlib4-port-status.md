@@ -2161,7 +2161,7 @@ linear_algebra.matrix.orthogonal: Yes mathlib4#3235 790e98fbb5ec433d89d833320954
 linear_algebra.matrix.polynomial: Yes mathlib4#3550 70fd9563a21e7b963887c9360bd29b2393e6225a
 linear_algebra.matrix.pos_def: Yes mathlib4#5060 07992a1d1f7a4176c6d3f160209608be4e198566
 linear_algebra.matrix.reindex: Yes mathlib4#3549 1cfdf5f34e1044ecb65d10be753008baaf118edf
-linear_algebra.matrix.schur_complement: No mathlib4#5491 a176cb1219e300e85793d44583dede42377b51af
+linear_algebra.matrix.schur_complement: Yes mathlib4#5491 a176cb1219e300e85793d44583dede42377b51af
   Please wait for mathlib3#19156
 linear_algebra.matrix.sesquilinear_form: Yes mathlib4#4315 84582d2872fb47c0c17eec7382dc097c9ec7137a
 linear_algebra.matrix.special_linear_group: Yes mathlib4#3710 f06058e64b7e8397234455038f3f8aec83aaba5a
@@ -3051,7 +3051,7 @@ topology.metric_space.emetric_paracompact: Yes mathlib4#2599 57ac39bd365c2f80589
 topology.metric_space.emetric_space: Yes mathlib4#2407 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
 topology.metric_space.equicontinuity: Yes mathlib4#2638 f2ce6086713c78a7f880485f7917ea547a215982
 topology.metric_space.gluing: Yes mathlib4#2711 e1a7bdeb4fd826b7e71d130d34988f0a2d26a177
-topology.metric_space.gromov_hausdorff: No mathlib4#4635 0c1f285a9f6e608ae2bdffa3f993eafb01eba829
+topology.metric_space.gromov_hausdorff: Yes mathlib4#4635 0c1f285a9f6e608ae2bdffa3f993eafb01eba829
 topology.metric_space.gromov_hausdorff_realized: Yes mathlib4#4206 0c1f285a9f6e608ae2bdffa3f993eafb01eba829
 topology.metric_space.hausdorff_dimension: Yes mathlib4#4974 8f9fea08977f7e450770933ee6abb20733b47c92
 topology.metric_space.hausdorff_distance: Yes mathlib4#3313 bc91ed7093bf098d253401e69df601fc33dde156

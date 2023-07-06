@@ -14969,14 +14969,9 @@ linear_algebra.matrix.reindex:
 linear_algebra.matrix.schur_complement:
   comment:
     message: Please wait for mathlib3#19156
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/SchurComplement.lean
   mathlib4_pr: 5491
-  ported: false
+  ported: true
   source:
     commit: a176cb1219e300e85793d44583dede42377b51af
     repo: leanprover-community/mathlib
@@ -21243,16 +21238,9 @@ topology.metric_space.gluing:
     commit: e1a7bdeb4fd826b7e71d130d34988f0a2d26a177
     repo: leanprover-community/mathlib
 topology.metric_space.gromov_hausdorff:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Topology/MetricSpace/GromovHausdorff.lean
   mathlib4_pr: 4635
-  ported: false
+  ported: true
   source:
     commit: 0c1f285a9f6e608ae2bdffa3f993eafb01eba829
     repo: leanprover-community/mathlib
