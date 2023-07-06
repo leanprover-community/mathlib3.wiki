@@ -9067,8 +9067,8 @@ data.bundle:
   mathlib4_pr: 1288
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5720
@@ -13264,8 +13264,8 @@ geometry.manifold.mfderiv:
   mathlib4_pr: 5454
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5720
@@ -13299,8 +13299,8 @@ geometry.manifold.vector_bundle.basic:
   mathlib4_pr: 5444
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5720
@@ -13330,8 +13330,8 @@ geometry.manifold.vector_bundle.pullback:
   mathlib4_pr: 5451
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5720
@@ -13354,8 +13354,8 @@ geometry.manifold.vector_bundle.tangent:
   mathlib4_pr: 5448
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5720
@@ -20794,8 +20794,8 @@ topology.covering:
   mathlib4_pr: 3031
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5720
@@ -20836,8 +20836,8 @@ topology.fiber_bundle.basic:
   mathlib4_pr: 2862
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5720
@@ -20850,8 +20850,8 @@ topology.fiber_bundle.constructions:
   mathlib4_pr: 3145
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5720
@@ -20871,8 +20871,8 @@ topology.fiber_bundle.trivialization:
   mathlib4_pr: 2707
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5720
@@ -21865,8 +21865,8 @@ topology.vector_bundle.basic:
   mathlib4_pr: 4187
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5720
@@ -21879,8 +21879,8 @@ topology.vector_bundle.constructions:
   mathlib4_pr: 4207
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5720
