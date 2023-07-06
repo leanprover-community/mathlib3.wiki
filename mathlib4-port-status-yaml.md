@@ -7446,8 +7446,6 @@ category_theory.monoidal.internal.Module:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Internal/Module.lean
   mathlib4_pr: 5725
   ported: false
