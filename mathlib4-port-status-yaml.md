@@ -4806,8 +4806,6 @@ analysis.normed.group.SemiNormedGroup.kernels:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/Normed/Group/SemiNormedGroupCat/Kernels.lean
   mathlib4_pr: 5085
   ported: false
@@ -18900,6 +18898,10 @@ ring_theory.jacobson_ideal:
     repo: leanprover-community/mathlib
 ring_theory.kaehler:
   labels:
+  - color: cc317c
+    name: help-wanted
+  - color: c5c5c5
+    name: please-adopt
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Kaehler.lean
