@@ -7442,10 +7442,10 @@ category_theory.monoidal.functorial:
     repo: leanprover-community/mathlib
 category_theory.monoidal.internal.Module:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Internal/Module.lean
   mathlib4_pr: 5725
   ported: false
@@ -14975,10 +14975,10 @@ linear_algebra.matrix.schur_complement:
   comment:
     message: Please wait for mathlib3#19156
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/SchurComplement.lean
   mathlib4_pr: 5491
   ported: false
