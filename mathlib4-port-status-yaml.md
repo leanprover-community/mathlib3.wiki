@@ -14419,8 +14419,6 @@ linear_algebra.clifford_algebra.contraction:
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/LinearAlgebra/CliffordAlgebra/Contraction.lean
   mathlib4_pr: 5467
   ported: false
@@ -20518,8 +20516,6 @@ topology.category.Profinite.cofiltered_limit:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 4985
   ported: true
   source:
@@ -20587,8 +20583,6 @@ topology.category.Top.limits.konig:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 4985
   ported: true
   source:
