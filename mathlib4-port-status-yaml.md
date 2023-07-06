@@ -7442,12 +7442,12 @@ category_theory.monoidal.functorial:
     repo: leanprover-community/mathlib
 category_theory.monoidal.internal.Module:
   labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
+  - color: ffee44
+    name: awaiting-review
+  - color: 4EC2C4
+    name: new-feature
   mathlib4_file: Mathlib/CategoryTheory/Monoidal/Internal/Module.lean
-  mathlib4_pr: 5725
+  mathlib4_pr: 5631
   ported: false
   source:
     commit: 74403a3b2551b0970855e14ef5e8fd0d6af1bfc2
