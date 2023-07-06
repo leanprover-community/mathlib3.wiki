@@ -779,7 +779,7 @@ analysis.normed_space.star.continuous_functional_calculus: Yes mathlib4#4977 31c
 analysis.normed_space.star.exponential: Yes mathlib4#4587 1e3201306d4d9eb1fd54c60d7c4510ad5126f6f9
 analysis.normed_space.star.gelfand_duality: Yes mathlib4#4972 e65771194f9e923a70dfb49b6ca7be6e400d8b6f
 analysis.normed_space.star.matrix: Yes mathlib4#5360 468b141b14016d54b479eb7a0fff1e360b7e3cf6
-analysis.normed_space.star.mul: Yes mathlib4#4147 b2ff9a3d7a15fd5b0f060b135421d6a89a999c2f
+analysis.normed_space.star.mul: Yes mathlib4#5743 b2ff9a3d7a15fd5b0f060b135421d6a89a999c2f
 analysis.normed_space.star.multiplier: Yes mathlib4#4312 ba5ff5ad5d120fb0ef094ad2994967e9bfaf5112
 analysis.normed_space.star.spectrum: Yes mathlib4#4964 f0c8bf9245297a541f468be517f1bde6195105e9
 analysis.normed_space.triv_sq_zero_ext: Yes mathlib4#4626 88a563b158f59f2983cfad685664da95502e8cdd

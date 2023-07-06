@@ -5251,8 +5251,8 @@ analysis.normed_space.star.matrix:
     commit: 468b141b14016d54b479eb7a0fff1e360b7e3cf6
     repo: leanprover-community/mathlib
 analysis.normed_space.star.mul:
-  mathlib4_file: Mathlib/Analysis/NormedSpace/Star/Mul.lean
-  mathlib4_pr: 4147
+  mathlib4_file: Mathlib/Analysis/NormedSpace/Star/Unitization.lean
+  mathlib4_pr: 5743
   ported: true
   source:
     commit: b2ff9a3d7a15fd5b0f060b135421d6a89a999c2f
