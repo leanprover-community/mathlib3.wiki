@@ -2089,7 +2089,7 @@ linear_algebra.charpoly.basic: Yes mathlib4#4251 d3e8e0a0237c10c2627bf52c246b15f
 linear_algebra.charpoly.to_matrix: Yes mathlib4#4295 baab5d3091555838751562e6caad33c844bea15e
 linear_algebra.clifford_algebra.basic: Yes mathlib4#4802 d46774d43797f5d1f507a63a6e904f7a533ae74a
 linear_algebra.clifford_algebra.conjugation: Yes mathlib4#5404 34020e531ebc4e8aac6d449d9eecbcd1508ea8d0
-linear_algebra.clifford_algebra.contraction: No mathlib4#5467 70fd9563a21e7b963887c9360bd29b2393e6225a
+linear_algebra.clifford_algebra.contraction: Yes mathlib4#5467 70fd9563a21e7b963887c9360bd29b2393e6225a
 linear_algebra.clifford_algebra.equivs: Yes mathlib4#5443 cf7a7252c1989efe5800e0b3cdfeb4228ac6b40e
 linear_algebra.clifford_algebra.even: Yes mathlib4#5408 9264b15ee696b7ca83f13c8ad67c83d6eb70b730
 linear_algebra.clifford_algebra.even_equiv: No mathlib4#5600 2196ab363eb097c008d4497125e0dde23fb36db2
