@@ -8903,8 +8903,6 @@ control.traversable.derive:
     name: mathlib-port
   - color: 33DBEC
     name: meta
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Tactic/DeriveTraversable.lean
   mathlib4_pr: 5606
   ported: false
