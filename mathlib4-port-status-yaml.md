@@ -20508,6 +20508,17 @@ topology.category.Profinite.basic:
 topology.category.Profinite.cofiltered_limit:
   mathlib4_file: Mathlib/Topology/Category/Profinite/CofilteredLimit.lean
   mathlib4_pr: 4889
+  mathlib4_sync_prs:
+  - labels:
+    - color: cc317c
+      name: help-wanted
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 4985
   ported: true
   source:
     commit: 178a32653e369dce2da68dc6b2694e385d484ef1
