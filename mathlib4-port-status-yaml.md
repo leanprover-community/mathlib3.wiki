@@ -292,10 +292,10 @@ algebra.category.Algebra.basic:
     repo: leanprover-community/mathlib
 algebra.category.Algebra.limits:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/AlgebraCat/Limits.lean
   mathlib4_pr: 5716
   ported: false
