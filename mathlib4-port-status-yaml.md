@@ -3408,7 +3408,12 @@ algebraic_topology.fundamental_groupoid.fundamental_group:
 algebraic_topology.fundamental_groupoid.induced_maps:
   ported: false
 algebraic_topology.fundamental_groupoid.product:
-  ported: false
+  mathlib4_file: Mathlib/AlgebraicTopology/FundamentalGroupoid/Product.lean
+  mathlib4_pr: 5696
+  ported: true
+  source:
+    commit: 178a32653e369dce2da68dc6b2694e385d484ef1
+    repo: leanprover-community/mathlib
 algebraic_topology.fundamental_groupoid.punit:
   mathlib4_file: Mathlib/AlgebraicTopology/FundamentalGroupoid/PUnit.lean
   mathlib4_pr: 4053
