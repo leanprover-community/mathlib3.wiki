@@ -291,7 +291,12 @@ algebra.category.Algebra.basic:
     commit: 79ffb5563b56fefdea3d60b5736dad168a9494ab
     repo: leanprover-community/mathlib
 algebra.category.Algebra.limits:
-  ported: false
+  mathlib4_file: Mathlib/Algebra/Category/AlgebraCat/Limits.lean
+  mathlib4_pr: 5716
+  ported: true
+  source:
+    commit: c43486ecf2a5a17479a32ce09e4818924145e90e
+    repo: leanprover-community/mathlib
 algebra.category.BoolRing:
   mathlib4_file: Mathlib/Algebra/Category/BoolRingCat.lean
   mathlib4_pr: 5053
