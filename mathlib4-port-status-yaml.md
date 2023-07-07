@@ -20490,8 +20490,6 @@ topology.category.Profinite.cofiltered_limit:
   mathlib4_pr: 4889
   mathlib4_sync_prs:
   - labels:
-    - color: cc317c
-      name: help-wanted
     - color: ffee44
       name: awaiting-review
     - color: D4C5F9
@@ -20557,8 +20555,6 @@ topology.category.Top.limits.konig:
   mathlib4_pr: 4089
   mathlib4_sync_prs:
   - labels:
-    - color: cc317c
-      name: help-wanted
     - color: ffee44
       name: awaiting-review
     - color: D4C5F9
