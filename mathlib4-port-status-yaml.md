@@ -292,12 +292,12 @@ algebra.category.Algebra.basic:
     repo: leanprover-community/mathlib
 algebra.category.Algebra.limits:
   labels:
-  - color: cc317c
-    name: help-wanted
-  - color: e899cd
-    name: WIP
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/Category/AlgebraCat/Limits.lean
   mathlib4_pr: 5716
   ported: false
@@ -8903,8 +8903,6 @@ control.traversable.derive:
     name: mathlib-port
   - color: 33DBEC
     name: meta
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Tactic/DeriveTraversable.lean
   mathlib4_pr: 5606
   ported: false
