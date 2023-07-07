@@ -519,7 +519,7 @@ algebraic_topology.dold_kan.split_simplicial_object: Yes mathlib4#3563 31019c250
 algebraic_topology.extra_degeneracy: Yes mathlib4#3729 324a7502510e835cdbd3de1519b6c66b51fb2467
 algebraic_topology.fundamental_groupoid.basic: Yes mathlib4#3955 3d7987cda72abc473c7cdbbb075170e9ac620042
 algebraic_topology.fundamental_groupoid.fundamental_group: Yes mathlib4#4051 70fd9563a21e7b963887c9360bd29b2393e6225a
-algebraic_topology.fundamental_groupoid.induced_maps: No mathlib4#5756 e5470580a62bf043e10976760edfe73c913eb71e
+algebraic_topology.fundamental_groupoid.induced_maps: 'No'
 algebraic_topology.fundamental_groupoid.product: Yes mathlib4#5696 178a32653e369dce2da68dc6b2694e385d484ef1
 algebraic_topology.fundamental_groupoid.punit: Yes mathlib4#4053 70fd9563a21e7b963887c9360bd29b2393e6225a
 algebraic_topology.fundamental_groupoid.simply_connected: 'No'
