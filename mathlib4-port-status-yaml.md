@@ -16416,10 +16416,12 @@ model_theory.finitely_generated:
     repo: leanprover-community/mathlib
 model_theory.fraisse:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/ModelTheory/Fraisse.lean
   mathlib4_pr: 4565
   ported: false
