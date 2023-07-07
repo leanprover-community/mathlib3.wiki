@@ -460,10 +460,10 @@ algebra.category.Module.biproducts:
     repo: leanprover-community/mathlib
 algebra.category.Module.change_of_rings:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Algebra/Category/ModuleCat/ChangeOfRings.lean
   mathlib4_pr: 4300
   ported: false
@@ -3408,17 +3408,7 @@ algebraic_topology.fundamental_groupoid.fundamental_group:
 algebraic_topology.fundamental_groupoid.induced_maps:
   ported: false
 algebraic_topology.fundamental_groupoid.product:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/AlgebraicTopology/FundamentalGroupoid/Product.lean
-  mathlib4_pr: 5696
   ported: false
-  source:
-    commit: 178a32653e369dce2da68dc6b2694e385d484ef1
-    repo: leanprover-community/mathlib
 algebraic_topology.fundamental_groupoid.punit:
   mathlib4_file: Mathlib/AlgebraicTopology/FundamentalGroupoid/PUnit.lean
   mathlib4_pr: 4053
@@ -5877,10 +5867,10 @@ category_theory.adjunction.fully_faithful:
     repo: leanprover-community/mathlib
 category_theory.adjunction.lifting:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Adjunction/Lifting.lean
   mathlib4_pr: 4414
   ported: false
