@@ -3185,10 +3185,10 @@ algebraic_geometry.projective_spectrum.scheme:
   ported: false
 algebraic_geometry.projective_spectrum.structure_sheaf:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicGeometry/ProjectiveSpectrum/StructureSheaf.lean
   mathlib4_pr: 5224
   ported: false
@@ -3409,10 +3409,10 @@ algebraic_topology.fundamental_groupoid.induced_maps:
   ported: false
 algebraic_topology.fundamental_groupoid.product:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicTopology/FundamentalGroupoid/Product.lean
   mathlib4_pr: 5696
   ported: false
