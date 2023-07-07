@@ -5877,8 +5877,8 @@ category_theory.adjunction.fully_faithful:
     repo: leanprover-community/mathlib
 category_theory.adjunction.lifting:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Adjunction/Lifting.lean
