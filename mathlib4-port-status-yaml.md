@@ -3390,10 +3390,12 @@ algebraic_topology.fundamental_groupoid.fundamental_group:
     repo: leanprover-community/mathlib
 algebraic_topology.fundamental_groupoid.induced_maps:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/AlgebraicTopology/FundamentalGroupoid/InducedMaps.lean
   mathlib4_pr: 5756
   ported: false
