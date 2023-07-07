@@ -3394,6 +3394,8 @@ algebraic_topology.fundamental_groupoid.induced_maps:
     name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicTopology/FundamentalGroupoid/InducedMaps.lean
   mathlib4_pr: 5756
   ported: false
