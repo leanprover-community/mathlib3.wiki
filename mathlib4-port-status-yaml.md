@@ -3410,7 +3410,19 @@ algebraic_topology.fundamental_groupoid.punit:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 algebraic_topology.fundamental_groupoid.simply_connected:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean
+  mathlib4_pr: 5759
   ported: false
+  source:
+    commit: 38341f11ded9e2bc1371eb42caad69ecacf8f541
+    repo: leanprover-community/mathlib
 algebraic_topology.nerve:
   mathlib4_file: Mathlib/AlgebraicTopology/Nerve.lean
   mathlib4_pr: 3693
