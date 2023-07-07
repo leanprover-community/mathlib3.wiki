@@ -16415,14 +16415,9 @@ model_theory.finitely_generated:
     commit: 0602c59878ff3d5f71dea69c2d32ccf2e93e5398
     repo: leanprover-community/mathlib
 model_theory.fraisse:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/ModelTheory/Fraisse.lean
   mathlib4_pr: 4565
-  ported: false
+  ported: true
   source:
     commit: 0602c59878ff3d5f71dea69c2d32ccf2e93e5398
     repo: leanprover-community/mathlib
