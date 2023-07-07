@@ -3410,14 +3410,9 @@ algebraic_topology.fundamental_groupoid.punit:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 algebraic_topology.fundamental_groupoid.simply_connected:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicTopology/FundamentalGroupoid/SimplyConnected.lean
   mathlib4_pr: 5759
-  ported: false
+  ported: true
   source:
     commit: 38341f11ded9e2bc1371eb42caad69ecacf8f541
     repo: leanprover-community/mathlib
