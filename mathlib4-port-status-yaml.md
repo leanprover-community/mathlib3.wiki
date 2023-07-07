@@ -3184,14 +3184,9 @@ algebraic_geometry.prime_spectrum.noetherian:
 algebraic_geometry.projective_spectrum.scheme:
   ported: false
 algebraic_geometry.projective_spectrum.structure_sheaf:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicGeometry/ProjectiveSpectrum/StructureSheaf.lean
   mathlib4_pr: 5224
-  ported: false
+  ported: true
   source:
     commit: 486cb2f3bda4a67557c6285f5bd0c3348c1eea81
     repo: leanprover-community/mathlib
@@ -5871,14 +5866,9 @@ category_theory.adjunction.fully_faithful:
     commit: 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
     repo: leanprover-community/mathlib
 category_theory.adjunction.lifting:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/CategoryTheory/Adjunction/Lifting.lean
   mathlib4_pr: 4414
-  ported: false
+  ported: true
   source:
     commit: 9bc7dfa6e50f902fb0684c9670a680459ebaed68
     repo: leanprover-community/mathlib

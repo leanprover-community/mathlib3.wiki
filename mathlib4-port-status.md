@@ -488,7 +488,7 @@ algebraic_geometry.prime_spectrum.is_open_comap_C: Yes mathlib4#4302 052f6013363
 algebraic_geometry.prime_spectrum.maximal: Yes mathlib4#4323 052f6013363326d50cb99c6939814a4b8eb7b301
 algebraic_geometry.prime_spectrum.noetherian: Yes mathlib4#4364 052f6013363326d50cb99c6939814a4b8eb7b301
 algebraic_geometry.projective_spectrum.scheme: 'No'
-algebraic_geometry.projective_spectrum.structure_sheaf: No mathlib4#5224 486cb2f3bda4a67557c6285f5bd0c3348c1eea81
+algebraic_geometry.projective_spectrum.structure_sheaf: Yes mathlib4#5224 486cb2f3bda4a67557c6285f5bd0c3348c1eea81
 algebraic_geometry.projective_spectrum.topology: Yes mathlib4#4171 d39590fc8728fbf6743249802486f8c91ffe07bc
 algebraic_geometry.properties: Yes mathlib4#5585 88474d1b5af6d37c2ab728b757771bced7f5194c
 algebraic_geometry.pullbacks: Yes mathlib4#5583 7316286ff2942aa14e540add9058c6b0aa1c8070
@@ -868,7 +868,7 @@ category_theory.adjunction.basic: Yes mathlib4#2198 d101e93197bb5f6ea89bd7ba386b
 category_theory.adjunction.comma: Yes mathlib4#2591 8a318021995877a44630c898d0b2bc376fceef3b
 category_theory.adjunction.evaluation: Yes mathlib4#2698 937c692d73f5130c7fecd3fd32e81419f4e04eb7
 category_theory.adjunction.fully_faithful: Yes mathlib4#2418 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
-category_theory.adjunction.lifting: No mathlib4#4414 9bc7dfa6e50f902fb0684c9670a680459ebaed68
+category_theory.adjunction.lifting: Yes mathlib4#4414 9bc7dfa6e50f902fb0684c9670a680459ebaed68
 category_theory.adjunction.limits: Yes mathlib4#2683 9e7c80f638149bfb3504ba8ff48dfdbfc949fb1a
 category_theory.adjunction.mates: Yes mathlib4#2455 cea27692b3fdeb328a2ddba6aabf181754543184
 category_theory.adjunction.opposites: Yes mathlib4#2424 0148d455199ed64bf8eb2f493a1e7eb9211ce170
