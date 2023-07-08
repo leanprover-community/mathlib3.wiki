@@ -18869,14 +18869,9 @@ ring_theory.jacobson_ideal:
     commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
     repo: leanprover-community/mathlib
 ring_theory.kaehler:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/RingTheory/Kaehler.lean
   mathlib4_pr: 4668
-  ported: false
+  ported: true
   source:
     commit: b608348ffaeb7f557f2fd46876037abafd326ff3
     repo: leanprover-community/mathlib
