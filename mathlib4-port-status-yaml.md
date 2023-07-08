@@ -3178,10 +3178,10 @@ algebraic_geometry.prime_spectrum.noetherian:
     repo: leanprover-community/mathlib
 algebraic_geometry.projective_spectrum.scheme:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/AlgebraicGeometry/ProjectiveSpectrum/Scheme.lean
   mathlib4_pr: 5767
   ported: false
@@ -13101,10 +13101,12 @@ geometry.euclidean.triangle:
     repo: leanprover-community/mathlib
 geometry.manifold.algebra.left_invariant_derivation:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Geometry/Manifold/Algebra/LeftInvariantDerivation.lean
   mathlib4_pr: 5665
   ported: false
