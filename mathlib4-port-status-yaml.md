@@ -3177,7 +3177,17 @@ algebraic_geometry.prime_spectrum.noetherian:
     commit: 052f6013363326d50cb99c6939814a4b8eb7b301
     repo: leanprover-community/mathlib
 algebraic_geometry.projective_spectrum.scheme:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/AlgebraicGeometry/ProjectiveSpectrum/Scheme.lean
+  mathlib4_pr: 5767
   ported: false
+  source:
+    commit: d39590fc8728fbf6743249802486f8c91ffe07bc
+    repo: leanprover-community/mathlib
 algebraic_geometry.projective_spectrum.structure_sheaf:
   mathlib4_file: Mathlib/AlgebraicGeometry/ProjectiveSpectrum/StructureSheaf.lean
   mathlib4_pr: 5224
