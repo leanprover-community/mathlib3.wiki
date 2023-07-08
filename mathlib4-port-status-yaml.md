@@ -14425,14 +14425,9 @@ linear_algebra.clifford_algebra.even:
     commit: 9264b15ee696b7ca83f13c8ad67c83d6eb70b730
     repo: leanprover-community/mathlib
 linear_algebra.clifford_algebra.even_equiv:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/LinearAlgebra/CliffordAlgebra/EvenEquiv.lean
   mathlib4_pr: 5600
-  ported: false
+  ported: true
   source:
     commit: 2196ab363eb097c008d4497125e0dde23fb36db2
     repo: leanprover-community/mathlib
@@ -19896,7 +19891,17 @@ sorgenfrey_line:
     commit: 328375597f2c0dd00522d9c2e5a33b6a6128feeb
     repo: leanprover-community/mathlib
 testing.slim_check.functions:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: c5c5c5
+    name: please-adopt
+  mathlib4_file: Mathlib/Testing/SlimCheck/Functions.lean
+  mathlib4_pr: 5768
   ported: false
+  source:
+    commit: f9c300047a57aeda7c2fe15a3ac2455eb05ec225
+    repo: leanprover-community/mathlib
 testing.slim_check.gen:
   mathlib4_file: Mathlib/Testing/SlimCheck/Gen.lean
   mathlib4_pr: 254

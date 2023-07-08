@@ -2092,7 +2092,7 @@ linear_algebra.clifford_algebra.conjugation: Yes mathlib4#5404 34020e531ebc4e8aa
 linear_algebra.clifford_algebra.contraction: Yes mathlib4#5467 70fd9563a21e7b963887c9360bd29b2393e6225a
 linear_algebra.clifford_algebra.equivs: Yes mathlib4#5443 cf7a7252c1989efe5800e0b3cdfeb4228ac6b40e
 linear_algebra.clifford_algebra.even: Yes mathlib4#5408 9264b15ee696b7ca83f13c8ad67c83d6eb70b730
-linear_algebra.clifford_algebra.even_equiv: No mathlib4#5600 2196ab363eb097c008d4497125e0dde23fb36db2
+linear_algebra.clifford_algebra.even_equiv: Yes mathlib4#5600 2196ab363eb097c008d4497125e0dde23fb36db2
 linear_algebra.clifford_algebra.fold: Yes mathlib4#5406 446eb51ce0a90f8385f260d2b52e760e2004246b
 linear_algebra.clifford_algebra.grading: Yes mathlib4#5349 34020e531ebc4e8aac6d449d9eecbcd1508ea8d0
 linear_algebra.clifford_algebra.star: Yes mathlib4#5405 4d66277cfec381260ba05c68f9ae6ce2a118031d
@@ -2873,7 +2873,7 @@ set_theory.surreal.dyadic: Yes mathlib4#5552 92ca63f0fb391a9ca5f22d2409a6080e786
 set_theory.zfc.basic: Yes mathlib4#3334 f0b3759a8ef0bd8239ecdaa5e1089add5feebe1a
 set_theory.zfc.ordinal: Yes mathlib4#3334 98bbc3526516bca903bff09ea10c4206bf079e6b
 sorgenfrey_line: Yes mathlib4#4978 328375597f2c0dd00522d9c2e5a33b6a6128feeb
-testing.slim_check.functions: 'No'
+testing.slim_check.functions: No mathlib4#5768 f9c300047a57aeda7c2fe15a3ac2455eb05ec225
 testing.slim_check.gen: Yes mathlib4#254 fdc286cc6967a012f41b87f76dcd2797b53152af
 testing.slim_check.sampleable: Yes mathlib4#254 fdc286cc6967a012f41b87f76dcd2797b53152af
 testing.slim_check.testable: Yes mathlib4#254 fdc286cc6967a012f41b87f76dcd2797b53152af
