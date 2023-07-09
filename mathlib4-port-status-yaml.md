@@ -1900,10 +1900,12 @@ algebra.module.localized_module:
   mathlib4_pr: 3993
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    - color: 4EC2C4
+      name: new-feature
     num: 5766
   ported: true
   source:
@@ -15187,10 +15189,12 @@ linear_algebra.tensor_product:
   mathlib4_pr: 2539
   mathlib4_sync_prs:
   - labels:
-    - color: e899cd
-      name: WIP
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    - color: 4EC2C4
+      name: new-feature
     num: 5766
   ported: true
   source:
