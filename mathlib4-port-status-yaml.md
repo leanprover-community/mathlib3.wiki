@@ -1900,6 +1900,8 @@ algebra.module.localized_module:
   mathlib4_pr: 3993
   mathlib4_sync_prs:
   - labels:
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     - color: 4EC2C4
@@ -15187,6 +15189,8 @@ linear_algebra.tensor_product:
   mathlib4_pr: 2539
   mathlib4_sync_prs:
   - labels:
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
     - color: 4EC2C4
