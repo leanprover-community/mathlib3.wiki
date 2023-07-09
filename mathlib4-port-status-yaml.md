@@ -18615,7 +18615,17 @@ ring_theory.eisenstein_criterion:
     commit: da420a8c6dd5bdfb85c4ced85c34388f633bc6ff
     repo: leanprover-community/mathlib
 ring_theory.etale:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/RingTheory/Etale.lean
+  mathlib4_pr: 5781
   ported: false
+  source:
+    commit: 73f96237417835f148a1f7bc1ff55f67119b7166
+    repo: leanprover-community/mathlib
 ring_theory.euclidean_domain:
   mathlib4_file: Mathlib/RingTheory/EuclideanDomain.lean
   mathlib4_pr: 3017
