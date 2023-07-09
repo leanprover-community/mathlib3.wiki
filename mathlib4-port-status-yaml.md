@@ -1902,8 +1902,6 @@ algebra.module.localized_module:
   - labels:
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     - color: 4EC2C4
       name: new-feature
     num: 5766
@@ -15191,8 +15189,6 @@ linear_algebra.tensor_product:
   - labels:
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     - color: 4EC2C4
       name: new-feature
     num: 5766
