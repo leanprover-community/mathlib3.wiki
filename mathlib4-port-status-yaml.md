@@ -14072,10 +14072,12 @@ imo.imo2005_q3:
     repo: leanprover-community/mathlib
 imo.imo2005_q4:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Archive/Imo/Imo2005Q4.lean
   mathlib4_pr: 5094
   ported: false
