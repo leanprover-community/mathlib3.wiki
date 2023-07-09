@@ -4794,6 +4794,8 @@ analysis.normed.group.SemiNormedGroup:
     repo: leanprover-community/mathlib
 analysis.normed.group.SemiNormedGroup.completion:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   - color: f99094
