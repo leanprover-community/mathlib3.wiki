@@ -18616,8 +18616,8 @@ ring_theory.eisenstein_criterion:
     repo: leanprover-community/mathlib
 ring_theory.etale:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/RingTheory/Etale.lean
