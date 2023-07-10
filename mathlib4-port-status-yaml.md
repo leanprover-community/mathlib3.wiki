@@ -4796,10 +4796,10 @@ analysis.normed.group.SemiNormedGroup:
     repo: leanprover-community/mathlib
 analysis.normed.group.SemiNormedGroup.completion:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Normed/Group/SemiNormedGroupCat/Completion.lean
   mathlib4_pr: 5697
   ported: false
@@ -14072,10 +14072,10 @@ imo.imo2005_q3:
     repo: leanprover-community/mathlib
 imo.imo2005_q4:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Archive/Imo/Imo2005Q4.lean
   mathlib4_pr: 5094
   ported: false
