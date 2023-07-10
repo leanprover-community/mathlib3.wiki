@@ -1126,7 +1126,7 @@ category_theory.pi.basic: Yes mathlib4#2230 dc6c365e751e34d100e80fe6e314c3c3e0fd
 category_theory.preadditive.Mat: Yes mathlib4#4796 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.preadditive.additive_functor: Yes mathlib4#2779 ee89acdf96a0b45afe3eea493bceb2a80a0f2efa
 category_theory.preadditive.basic: Yes mathlib4#2735 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
-category_theory.preadditive.biproducts: Yes mathlib4#2760 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
+category_theory.preadditive.biproducts: Yes mathlib4#2760 a176cb1219e300e85793d44583dede42377b51af
 category_theory.preadditive.eilenberg_moore: Yes mathlib4#3546 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.preadditive.endo_functor: Yes mathlib4#4042 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
 category_theory.preadditive.functor_category: Yes mathlib4#2746 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
