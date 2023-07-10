@@ -231,8 +231,8 @@ algebra.big_operators.nat_antidiagonal:
     repo: leanprover-community/mathlib
 algebra.big_operators.norm_num:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 33DBEC
     name: meta
   mathlib4_file: Mathlib/Tactic/NormNum/BigOperators.lean
@@ -6397,6 +6397,13 @@ category_theory.functor.currying:
   source:
     commit: 369525b73f229ccd76a6ec0e0e0bf2be57599768
     repo: leanprover-community/mathlib
+category_theory.functor.default:
+  mathlib4_file: Mathlib/CategoryTheory/Functor/Default.lean
+  mathlib4_pr: 822
+  ported: true
+  source:
+    commit: afad8e438d03f9d89da2914aa06cb4964ba87a18
+    repo: leanprover-community/mathlib
 category_theory.functor.epi_mono:
   mathlib4_file: Mathlib/CategoryTheory/Functor/EpiMono.lean
   mathlib4_pr: 2331
@@ -9054,6 +9061,8 @@ data.buffer.basic:
   comment:
     message: not needed
   ported: false
+data.buffer.parser:
+  ported: false
 data.buffer.parser.basic:
   ported: false
 data.buffer.parser.numeral:
@@ -9191,6 +9200,13 @@ data.dfinsupp.well_founded:
   source:
     commit: e9b8651eb1ad354f4de6be35a38ef31efcd2cfaa
     repo: leanprover-community/mathlib
+data.dlist:
+  mathlib4_file: Mathlib/Data/DList/Defs.lean
+  mathlib4_pr: 1498
+  ported: true
+  source:
+    commit: 855e5b74e3a52a40552e8f067169d747d48743fd
+    repo: leanprover-community/lean
 data.dlist.basic:
   mathlib4_file: Mathlib/Data/DList/Basic.lean
   mathlib4_pr: 616
@@ -12529,6 +12545,13 @@ data.ulift:
   source:
     commit: 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
     repo: leanprover-community/mathlib
+data.vector:
+  mathlib4_file: Mathlib/Data/Vector.lean
+  mathlib4_pr: 834
+  ported: true
+  source:
+    commit: 855e5b74e3a52a40552e8f067169d747d48743fd
+    repo: leanprover-community/lean
 data.vector.basic:
   mathlib4_file: Mathlib/Data/Vector/Basic.lean
   mathlib4_pr: 1633
@@ -14187,18 +14210,82 @@ information_theory.hamming:
   source:
     commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
     repo: leanprover-community/mathlib
-lean_core.data.buffer.parser:
-  ported: false
-lean_core.data.dlist:
-  mathlib4_file: Mathlib/Data/DList/Defs.lean
-  mathlib4_pr: 1498
+init.algebra.order:
+  mathlib4_file: Mathlib/Init/Algebra/Order.lean
+  mathlib4_pr: 35
+  ported: true
+  source:
+    commit: c2bcdbcbe741ed37c361a30d38e179182b989f76
+    repo: leanprover-community/lean
+init.control.lawful:
+  mathlib4_file: Mathlib/Init/Control/Lawful.lean
+  mathlib4_pr: 4999
+  ported: true
+  source:
+    commit: 9af482290ef68e8aaa5ead01aa7b09b7be7019fd
+    repo: leanprover-community/lean
+init.data.int.bitwise:
+  mathlib4_file: Mathlib/Init/Data/Int/Bitwise.lean
+  mathlib4_pr: 1159
   ported: true
   source:
     commit: 855e5b74e3a52a40552e8f067169d747d48743fd
     repo: leanprover-community/lean
-lean_core.data.vector:
-  mathlib4_file: Mathlib/Data/Vector.lean
-  mathlib4_pr: 834
+init.data.int.comp_lemmas:
+  mathlib4_file: Mathlib/Init/Data/Int/CompLemmas.lean
+  mathlib4_pr: 5269
+  ported: true
+  source:
+    commit: 4a03bdeb31b3688c31d02d7ff8e0ff2e5d6174db
+    repo: leanprover-community/lean
+init.data.list.instances:
+  comment:
+    message: already ported
+    should_port: false
+  mathlib4_file: Mathlib/Init/Data/List/Instances.lean
+  mathlib4_pr: 137
+  ported: true
+  source:
+    commit: 9af482290ef68e8aaa5ead01aa7b09b7be7019fd
+    repo: leanprover-community/lean
+init.data.nat.bitwise:
+  mathlib4_file: Mathlib/Init/Data/Nat/Bitwise.lean
+  mathlib4_pr: 1095
+  ported: true
+  source:
+    commit: 53e8520d8964c7632989880372d91ba0cecbaf00
+    repo: leanprover-community/lean
+init.data.nat.gcd:
+  mathlib4_file: Mathlib/Init/Data/Nat/GCD.lean
+  mathlib4_pr: 1644
+  ported: true
+  source:
+    commit: 855e5b74e3a52a40552e8f067169d747d48743fd
+    repo: leanprover-community/lean
+init.data.ordering.lemmas:
+  mathlib4_file: Mathlib/Init/Data/Ordering/Lemmas.lean
+  mathlib4_pr: 4281
+  ported: true
+  source:
+    commit: 4bd314f7bd5e0c9e813fc201f1279a23f13f9f1d
+    repo: leanprover-community/lean
+init.data.subtype.basic:
+  mathlib4_file: Mathlib/Init/Data/Subtype/Basic.lean
+  mathlib4_pr: 1863
+  ported: true
+  source:
+    commit: 855e5b74e3a52a40552e8f067169d747d48743fd
+    repo: leanprover-community/lean
+init.ite_simp:
+  mathlib4_file: Mathlib/Init/IteSimp.lean
+  mathlib4_pr: 3368
+  ported: true
+  source:
+    commit: 4a03bdeb31b3688c31d02d7ff8e0ff2e5d6174db
+    repo: leanprover-community/lean
+init.meta.well_founded_tactics:
+  mathlib4_file: Mathlib/Init/Meta/WellFoundedTactics.lean
+  mathlib4_pr: 1392
   ported: true
   source:
     commit: 855e5b74e3a52a40552e8f067169d747d48743fd
@@ -19885,6 +19972,13 @@ sorgenfrey_line:
   ported: true
   source:
     commit: 328375597f2c0dd00522d9c2e5a33b6a6128feeb
+    repo: leanprover-community/mathlib
+tactic.group:
+  mathlib4_file: Mathlib/Tactic/Group.lean
+  mathlib4_pr: 2122
+  ported: true
+  source:
+    commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
     repo: leanprover-community/mathlib
 testing.slim_check.functions:
   labels:

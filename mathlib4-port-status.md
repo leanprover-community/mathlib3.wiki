@@ -942,6 +942,7 @@ category_theory.functor.basic: Yes mathlib4#749 8350c34a64b9bc3fc64335df8006bffc
 category_theory.functor.category: Yes mathlib4#749 8350c34a64b9bc3fc64335df8006bffcadc7baa6
 category_theory.functor.const: Yes mathlib4#2208 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 category_theory.functor.currying: Yes mathlib4#2298 369525b73f229ccd76a6ec0e0e0bf2be57599768
+category_theory.functor.default: Yes mathlib4#822 afad8e438d03f9d89da2914aa06cb4964ba87a18
 category_theory.functor.epi_mono: Yes mathlib4#2331 32253a1a1071173b33dc7d6a218cf722c6feb514
 category_theory.functor.flat: Yes mathlib4#3703 39478763114722f0ec7613cb2f3f7701f9b86c8d
 category_theory.functor.fully_faithful: Yes mathlib4#846 70d50ecfd4900dd6d328da39ab7ebd516abe4025
@@ -1322,6 +1323,7 @@ data.bool.count: Yes mathlib4#1761 8631e2d5ea77f6c13054d9151d82b83069680cb1
 data.bool.set: Yes mathlib4#960 ed60ee25ed00d7a62a0d1e5808092e1324cee451
 data.bracket: Yes mathlib4#480 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.buffer.basic: No not needed
+data.buffer.parser: 'No'
 data.buffer.parser.basic: 'No'
 data.buffer.parser.numeral: 'No'
 data.bundle: Yes mathlib4#1288 e473c3198bb41f68560cab68a0529c854b618833
@@ -1343,6 +1345,7 @@ data.dfinsupp.multiset: Yes mathlib4#2345 740acc0e6f9adf4423f92a485d0456fc271482
 data.dfinsupp.ne_locus: Yes mathlib4#1937 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.dfinsupp.order: Yes mathlib4#1942 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.dfinsupp.well_founded: Yes mathlib4#2944 e9b8651eb1ad354f4de6be35a38ef31efcd2cfaa
+data.dlist: Yes mathlib4#1498 _
 data.dlist.basic: Yes mathlib4#616 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 data.dlist.instances: Yes mathlib4#1932 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 data.enat.basic: Yes mathlib4#1531 ceb887ddf3344dab425292e497fa2af91498437c
@@ -1822,6 +1825,7 @@ data.tree: Yes mathlib4#2587 ed989ff568099019c6533a4d94b27d852a5710d8
 data.two_pointing: Yes mathlib4#984 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 data.typevec: Yes mathlib4#891 48fb5b5280e7c81672afc9524185ae994553ebf4
 data.ulift: Yes mathlib4#703 41cf0cc2f528dd40a8f2db167ea4fb37b8fde7f3
+data.vector: Yes mathlib4#834 _
 data.vector.basic: Yes mathlib4#1633 f694c7dead66f5d4c80f446c796a5aad14707f0e
 data.vector.mem: Yes mathlib4#1697 509de852e1de55e1efa8eacfa11df0823f26f226
 data.vector.zip: Yes mathlib4#1705 1126441d6bccf98c81214a0780c73d499f6721fe
@@ -2057,9 +2061,17 @@ imo.imo2019_q4: Yes mathlib4#5149 308826471968962c6b59c7ff82a22757386603e3
 imo.imo2020_q2: Yes mathlib4#5135 5f25c089cb34db4db112556f23c50d12da81b297
 imo.imo2021_q1: Yes mathlib4#5221 308826471968962c6b59c7ff82a22757386603e3
 information_theory.hamming: Yes mathlib4#2891 17ef379e997badd73e5eabb4d38f11919ab3c4b3
-lean_core.data.buffer.parser: 'No'
-lean_core.data.dlist: Yes mathlib4#1498 _
-lean_core.data.vector: Yes mathlib4#834 _
+init.algebra.order: Yes mathlib4#35 _
+init.control.lawful: Yes mathlib4#4999 _
+init.data.int.bitwise: Yes mathlib4#1159 _
+init.data.int.comp_lemmas: Yes mathlib4#5269 _
+init.data.list.instances: Yes mathlib4#137 _ already ported
+init.data.nat.bitwise: Yes mathlib4#1095 _
+init.data.nat.gcd: Yes mathlib4#1644 _
+init.data.ordering.lemmas: Yes mathlib4#4281 _
+init.data.subtype.basic: Yes mathlib4#1863 _
+init.ite_simp: Yes mathlib4#3368 _
+init.meta.well_founded_tactics: Yes mathlib4#1392 _
 linear_algebra.adic_completion: Yes mathlib4#4133 2bbc7e3884ba234309d2a43b19144105a753292e
 linear_algebra.affine_space.affine_equiv: Yes mathlib4#2692 bd1fc183335ea95a9519a1630bcf901fe9326d83
 linear_algebra.affine_space.affine_map: Yes mathlib4#2570 bd1fc183335ea95a9519a1630bcf901fe9326d83
@@ -2872,6 +2884,7 @@ set_theory.surreal.dyadic: Yes mathlib4#5552 92ca63f0fb391a9ca5f22d2409a6080e786
 set_theory.zfc.basic: Yes mathlib4#3334 f0b3759a8ef0bd8239ecdaa5e1089add5feebe1a
 set_theory.zfc.ordinal: Yes mathlib4#3334 98bbc3526516bca903bff09ea10c4206bf079e6b
 sorgenfrey_line: Yes mathlib4#4978 328375597f2c0dd00522d9c2e5a33b6a6128feeb
+tactic.group: Yes mathlib4#2122 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 testing.slim_check.functions: No mathlib4#5768 f9c300047a57aeda7c2fe15a3ac2455eb05ec225
 testing.slim_check.gen: Yes mathlib4#254 fdc286cc6967a012f41b87f76dcd2797b53152af
 testing.slim_check.sampleable: Yes mathlib4#254 fdc286cc6967a012f41b87f76dcd2797b53152af
