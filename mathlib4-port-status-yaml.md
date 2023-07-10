@@ -19892,6 +19892,8 @@ testing.slim_check.functions:
     name: help-wanted
   - color: c5c5c5
     name: please-adopt
+  - color: 006B75
+    name: mathlib-port
   mathlib4_file: Mathlib/Testing/SlimCheck/Functions.lean
   mathlib4_pr: 5768
   ported: false
