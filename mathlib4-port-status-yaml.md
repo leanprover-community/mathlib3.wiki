@@ -13313,8 +13313,12 @@ geometry.manifold.vector_bundle.fiberwise_linear:
     repo: leanprover-community/mathlib
 geometry.manifold.vector_bundle.hom:
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Geometry/Manifold/VectorBundle/Hom.lean
   mathlib4_pr: 5727
   ported: false
