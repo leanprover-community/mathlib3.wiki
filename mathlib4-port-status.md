@@ -714,7 +714,7 @@ analysis.normed.field.basic: Yes mathlib4#2792 f06058e64b7e8397234455038f3f8aec8
 analysis.normed.field.infinite_sum: Yes mathlib4#2860 008205aa645b3f194c1da47025c5f110c8406eab
 analysis.normed.field.unit_ball: Yes mathlib4#2857 3339976e2bcae9f1c81e620836d1eb736e3c4700
 analysis.normed.group.SemiNormedGroup: Yes mathlib4#4047 17ef379e997badd73e5eabb4d38f11919ab3c4b3
-analysis.normed.group.SemiNormedGroup.completion: No mathlib4#5697 17ef379e997badd73e5eabb4d38f11919ab3c4b3
+analysis.normed.group.SemiNormedGroup.completion: 'No'
 analysis.normed.group.SemiNormedGroup.kernels: Yes mathlib4#5085 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 analysis.normed.group.add_circle: Yes mathlib4#4023 084f76e20c88eae536222583331abd9468b08e1c
 analysis.normed.group.add_torsor: Yes mathlib4#3063 837f72de63ad6cd96519cde5f1ffd5ed8d280ad0
@@ -2040,7 +2040,7 @@ imo.imo1998_q2: Yes mathlib4#5157 308826471968962c6b59c7ff82a22757386603e3
 imo.imo2001_q2: Yes mathlib4#5182 308826471968962c6b59c7ff82a22757386603e3
 imo.imo2001_q6: Yes mathlib4#5096 5f25c089cb34db4db112556f23c50d12da81b297
 imo.imo2005_q3: Yes mathlib4#5118 308826471968962c6b59c7ff82a22757386603e3
-imo.imo2005_q4: No mathlib4#5094 308826471968962c6b59c7ff82a22757386603e3
+imo.imo2005_q4: 'No'
 imo.imo2006_q3: Yes mathlib4#5123 308826471968962c6b59c7ff82a22757386603e3
 imo.imo2006_q5: Yes mathlib4#5178 308826471968962c6b59c7ff82a22757386603e3
 imo.imo2008_q2: Yes mathlib4#5206 5f25c089cb34db4db112556f23c50d12da81b297
