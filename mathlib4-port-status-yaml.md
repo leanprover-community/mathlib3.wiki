@@ -4795,7 +4795,12 @@ analysis.normed.group.SemiNormedGroup:
     commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
     repo: leanprover-community/mathlib
 analysis.normed.group.SemiNormedGroup.completion:
-  ported: false
+  mathlib4_file: Mathlib/Analysis/Normed/Group/SemiNormedGroupCat/Completion.lean
+  mathlib4_pr: 5697
+  ported: true
+  source:
+    commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
+    repo: leanprover-community/mathlib
 analysis.normed.group.SemiNormedGroup.kernels:
   mathlib4_file: Mathlib/Analysis/Normed/Group/SemiNormedGroupCat/Kernels.lean
   mathlib4_pr: 5085
@@ -14059,7 +14064,12 @@ imo.imo2005_q3:
     commit: 308826471968962c6b59c7ff82a22757386603e3
     repo: leanprover-community/mathlib
 imo.imo2005_q4:
-  ported: false
+  mathlib4_file: Archive/Imo/Imo2005Q4.lean
+  mathlib4_pr: 5094
+  ported: true
+  source:
+    commit: 308826471968962c6b59c7ff82a22757386603e3
+    repo: leanprover-community/mathlib
 imo.imo2006_q3:
   mathlib4_file: Archive/Imo/Imo2006Q3.lean
   mathlib4_pr: 5123
