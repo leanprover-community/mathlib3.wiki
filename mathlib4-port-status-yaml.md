@@ -4510,16 +4510,9 @@ analysis.convex.uniform:
 analysis.convolution:
   mathlib4_file: Mathlib/Analysis/Convolution.lean
   mathlib4_pr: 4929
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5791
   ported: true
   source:
-    commit: f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
+    commit: 8905e5ed90859939681a725b00f6063e65096d95
     repo: leanprover-community/mathlib
 analysis.fourier.add_circle:
   mathlib4_file: Mathlib/Analysis/Fourier/AddCircle.lean
@@ -20242,16 +20235,9 @@ topology.algebra.module.star:
 topology.algebra.module.strong_topology:
   mathlib4_file: Mathlib/Topology/Algebra/Module/StrongTopology.lean
   mathlib4_pr: 3684
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5791
   ported: true
   source:
-    commit: f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
+    commit: 8905e5ed90859939681a725b00f6063e65096d95
     repo: leanprover-community/mathlib
 topology.algebra.module.weak_dual:
   mathlib4_file: Mathlib/Topology/Algebra/Module/WeakDual.lean
@@ -21917,16 +21903,9 @@ topology.vector_bundle.constructions:
 topology.vector_bundle.hom:
   mathlib4_file: Mathlib/Topology/VectorBundle/Hom.lean
   mathlib4_pr: 4514
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5791
   ported: true
   source:
-    commit: e473c3198bb41f68560cab68a0529c854b618833
+    commit: 8905e5ed90859939681a725b00f6063e65096d95
     repo: leanprover-community/mathlib
 wiedijk_100_theorems.abel_ruffini:
   mathlib4_file: Archive/Wiedijk100Theorems/AbelRuffini.lean

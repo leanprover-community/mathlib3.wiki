@@ -672,7 +672,7 @@ analysis.convex.strict_convex_between: Yes mathlib4#4220 e1730698f86560a342271c0
 analysis.convex.strict_convex_space: Yes mathlib4#4120 a63928c34ec358b5edcda2bf7513c50052a5230f
 analysis.convex.topology: Yes mathlib4#3624 0e3aacdc98d25e0afe035c452d876d28cbffaa7e
 analysis.convex.uniform: Yes mathlib4#4134 17ef379e997badd73e5eabb4d38f11919ab3c4b3
-analysis.convolution: Yes mathlib4#4929 f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
+analysis.convolution: Yes mathlib4#4929 8905e5ed90859939681a725b00f6063e65096d95
 analysis.fourier.add_circle: Yes mathlib4#5273 8f9fea08977f7e450770933ee6abb20733b47c92
 analysis.fourier.fourier_transform: Yes mathlib4#4927 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 analysis.fourier.poisson_summation: Yes mathlib4#5306 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
@@ -2920,7 +2920,7 @@ topology.algebra.module.locally_convex: Yes mathlib4#3637 f2ce6086713c78a7f88048
 topology.algebra.module.multilinear: Yes mathlib4#3348 f40476639bac089693a489c9e354ebd75dc0f886
 topology.algebra.module.simple: Yes mathlib4#3307 f430769b562e0cedef59ee1ed968d67e0e0c86ba
 topology.algebra.module.star: Yes mathlib4#4135 ad84a13c884fd19e286fb7abb36f4b9ba7e2f615
-topology.algebra.module.strong_topology: Yes mathlib4#3684 f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
+topology.algebra.module.strong_topology: Yes mathlib4#3684 8905e5ed90859939681a725b00f6063e65096d95
 topology.algebra.module.weak_dual: Yes mathlib4#3366 f2ce6086713c78a7f880485f7917ea547a215982
 topology.algebra.monoid: Yes mathlib4#2245 1ac8d4304efba9d03fa720d06516fac845aa5353
 topology.algebra.mul_action: Yes mathlib4#2013 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
@@ -3155,7 +3155,7 @@ topology.urysohns_bounded: Yes mathlib4#4190 af683b11d1bd89d1e85a03bf1eb5519379a
 topology.urysohns_lemma: Yes mathlib4#3490 f2ce6086713c78a7f880485f7917ea547a215982
 topology.vector_bundle.basic: Yes mathlib4#4187 e473c3198bb41f68560cab68a0529c854b618833
 topology.vector_bundle.constructions: Yes mathlib4#4207 e473c3198bb41f68560cab68a0529c854b618833
-topology.vector_bundle.hom: Yes mathlib4#4514 e473c3198bb41f68560cab68a0529c854b618833
+topology.vector_bundle.hom: Yes mathlib4#4514 8905e5ed90859939681a725b00f6063e65096d95
 wiedijk_100_theorems.abel_ruffini: Yes mathlib4#5457 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
 wiedijk_100_theorems.area_of_a_circle: Yes mathlib4#5114 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
 wiedijk_100_theorems.ascending_descending_sequences: Yes mathlib4#5212 5563b1b49e86e135e8c7b556da5ad2f5ff881cad
