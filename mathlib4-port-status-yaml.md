@@ -4505,8 +4505,8 @@ analysis.convolution:
   mathlib4_pr: 4929
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 5791
@@ -20136,8 +20136,8 @@ topology.algebra.module.strong_topology:
   mathlib4_pr: 3684
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 5791
@@ -21811,8 +21811,8 @@ topology.vector_bundle.hom:
   mathlib4_pr: 4514
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 5791
