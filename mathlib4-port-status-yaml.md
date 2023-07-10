@@ -4503,6 +4503,13 @@ analysis.convex.uniform:
 analysis.convolution:
   mathlib4_file: Mathlib/Analysis/Convolution.lean
   mathlib4_pr: 4929
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5791
   ported: true
   source:
     commit: f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
@@ -20124,6 +20131,13 @@ topology.algebra.module.star:
 topology.algebra.module.strong_topology:
   mathlib4_file: Mathlib/Topology/Algebra/Module/StrongTopology.lean
   mathlib4_pr: 3684
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5791
   ported: true
   source:
     commit: f7ebde7ee0d1505dfccac8644ae12371aa3c1c9f
@@ -21792,6 +21806,13 @@ topology.vector_bundle.constructions:
 topology.vector_bundle.hom:
   mathlib4_file: Mathlib/Topology/VectorBundle/Hom.lean
   mathlib4_pr: 4514
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5791
   ported: true
   source:
     commit: e473c3198bb41f68560cab68a0529c854b618833
