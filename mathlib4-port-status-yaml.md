@@ -1569,6 +1569,13 @@ algebra.homology.image_to_kernel:
 algebra.homology.local_cohomology:
   mathlib4_file: Mathlib/Algebra/Homology/LocalCohomology.lean
   mathlib4_pr: 4749
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5749
   ported: true
   source:
     commit: 5a684ce82399d820475609907c6ef8dba5b1b97c
