@@ -13175,8 +13175,6 @@ geometry.manifold.cont_mdiff_map:
     repo: leanprover-community/mathlib
 geometry.manifold.cont_mdiff_mfderiv:
   labels:
-  - color: cc317c
-    name: help-wanted
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Geometry/Manifold/ContMDiffMFDeriv.lean
