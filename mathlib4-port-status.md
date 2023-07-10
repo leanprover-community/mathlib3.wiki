@@ -2068,6 +2068,7 @@ init.data.int.comp_lemmas: Yes mathlib4#5269 _
 init.data.list.instances: Yes mathlib4#137 _ already ported
 init.data.nat.bitwise: Yes mathlib4#1095 _
 init.data.nat.gcd: Yes mathlib4#1644 _
+init.data.nat.lemmas: Yes mathlib4#48 _
 init.data.ordering.lemmas: Yes mathlib4#4281 _
 init.data.subtype.basic: Yes mathlib4#1863 _
 init.ite_simp: Yes mathlib4#3368 _

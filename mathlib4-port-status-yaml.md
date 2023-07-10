@@ -14269,6 +14269,13 @@ init.data.nat.gcd:
   source:
     commit: 855e5b74e3a52a40552e8f067169d747d48743fd
     repo: leanprover-community/lean
+init.data.nat.lemmas:
+  mathlib4_file: Mathlib/Init/Data/Nat/Lemmas.lean
+  mathlib4_pr: 48
+  ported: true
+  source:
+    commit: 38b59111b2b4e6c572582b27e8937e92fc70ac02
+    repo: leanprover-community/lean
 init.data.ordering.lemmas:
   mathlib4_file: Mathlib/Init/Data/Ordering/Lemmas.lean
   mathlib4_pr: 4281
