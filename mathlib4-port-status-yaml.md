@@ -14196,10 +14196,6 @@ information_theory.hamming:
   source:
     commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
     repo: leanprover-community/mathlib
-lean_core..basic:
-  ported: false
-lean_core..decision_nec:
-  ported: false
 lean_core.data.buffer.parser:
   ported: false
 lean_core.data.dlist:
