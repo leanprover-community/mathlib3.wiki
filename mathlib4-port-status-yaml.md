@@ -7679,6 +7679,15 @@ category_theory.preadditive.basic:
 category_theory.preadditive.biproducts:
   mathlib4_file: Mathlib/CategoryTheory/Preadditive/Biproducts.lean
   mathlib4_pr: 2760
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: acff3f
+      name: easy
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5793
   ported: true
   source:
     commit: 829895f162a1f29d0133f4b3538f4cd1fb5bffd3
