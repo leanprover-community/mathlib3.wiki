@@ -1412,7 +1412,8 @@ data.finsupp.pointwise: Yes mathlib4#1917 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef4
 data.finsupp.pwo: Yes mathlib4#1989 59694bd07f0a39c5beccba34bd9f413a160782bf
 data.finsupp.to_dfinsupp: Yes mathlib4#1995 59694bd07f0a39c5beccba34bd9f413a160782bf
 data.finsupp.well_founded: Yes mathlib4#2985 5fd3186f1ec30a75d5f65732e3ce5e623382556f
-data.fintype.array: No port, but completely rewrite in terms of the new array
+data.fintype.array: No mathlib4#5792 78314d08d707a6338079f00094bbdb90bf11fc41 port,
+  but completely rewrite in terms of the new array
 data.fintype.basic: Yes mathlib4#429 d78597269638367c3863d40d45108f52207e03cf
 data.fintype.big_operators: Yes mathlib4#1742 2445c98ae4b87eabebdde552593519b9b6dc350c
 data.fintype.card: Yes mathlib4#1668 92ca63f0fb391a9ca5f22d2409a6080e786d99f7

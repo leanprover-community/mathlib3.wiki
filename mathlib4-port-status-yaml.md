@@ -9677,7 +9677,17 @@ data.finsupp.well_founded:
 data.fintype.array:
   comment:
     message: port, but completely rewrite in terms of the new array
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Fintype/Array.lean
+  mathlib4_pr: 5792
   ported: false
+  source:
+    commit: 78314d08d707a6338079f00094bbdb90bf11fc41
+    repo: leanprover-community/mathlib
 data.fintype.basic:
   mathlib4_file: Mathlib/Data/Fintype/Basic.lean
   mathlib4_pr: 429
