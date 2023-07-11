@@ -231,8 +231,8 @@ algebra.big_operators.nat_antidiagonal:
     repo: leanprover-community/mathlib
 algebra.big_operators.norm_num:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 33DBEC
     name: meta
   mathlib4_file: Mathlib/Tactic/NormNum/BigOperators.lean
