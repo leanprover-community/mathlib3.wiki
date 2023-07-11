@@ -230,16 +230,9 @@ algebra.big_operators.nat_antidiagonal:
     commit: 008205aa645b3f194c1da47025c5f110c8406eab
     repo: leanprover-community/mathlib
 algebra.big_operators.norm_num:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 06e039
-    name: ready-to-merge
-  - color: 33DBEC
-    name: meta
   mathlib4_file: Mathlib/Tactic/NormNum/BigOperators.lean
   mathlib4_pr: 4350
-  ported: false
+  ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
