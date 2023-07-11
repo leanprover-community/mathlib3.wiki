@@ -233,6 +233,8 @@ algebra.big_operators.norm_num:
   labels:
   - color: bfd4f2
     name: delegated
+  - color: 06e039
+    name: ready-to-merge
   - color: 33DBEC
     name: meta
   mathlib4_file: Mathlib/Tactic/NormNum/BigOperators.lean
