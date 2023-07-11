@@ -5308,8 +5308,8 @@ analysis.quaternion:
     commit: 07992a1d1f7a4176c6d3f160209608be4e198566
     repo: leanprover-community/mathlib
 analysis.schwartz_space:
-  mathlib4_file: Mathlib/Analysis/SchwartzSpace.lean
-  mathlib4_pr: 4762
+  mathlib4_file: Mathlib/Analysis/Distribution/SchwartzSpace.lean
+  mathlib4_pr: 5813
   ported: true
   source:
     commit: e137999b2c6f2be388f4cd3bbf8523de1910cd2b
