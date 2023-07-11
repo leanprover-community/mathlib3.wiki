@@ -8991,10 +8991,12 @@ data.array.lemmas:
   comment:
     message: port (perhaps already in Std), but in terms of the new Array
   labels:
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Data/Array/Lemmas.lean
-  mathlib4_pr: 5819
+  mathlib4_pr: 5821
   ported: false
   source:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
