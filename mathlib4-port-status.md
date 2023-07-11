@@ -1932,7 +1932,7 @@ geometry.manifold.sheaf.basic: Yes mathlib4#5373 431589bce478b2229eba14b14a28325
 geometry.manifold.smooth_manifold_with_corners: Yes mathlib4#4636 ddec54a71a0dd025c05445d467f1a2b7d586a3ba
 geometry.manifold.vector_bundle.basic: Yes mathlib4#5444 e473c3198bb41f68560cab68a0529c854b618833
 geometry.manifold.vector_bundle.fiberwise_linear: Yes mathlib4#5440 be2c24f56783935652cefffb4bfca7e4b25d167e
-geometry.manifold.vector_bundle.hom: No mathlib4#5727 e473c3198bb41f68560cab68a0529c854b618833
+geometry.manifold.vector_bundle.hom: Yes mathlib4#5727 e473c3198bb41f68560cab68a0529c854b618833
 geometry.manifold.vector_bundle.pullback: Yes mathlib4#5451 e473c3198bb41f68560cab68a0529c854b618833
 geometry.manifold.vector_bundle.smooth_section: Yes mathlib4#5736 e473c3198bb41f68560cab68a0529c854b618833
 geometry.manifold.vector_bundle.tangent: Yes mathlib4#5448 e473c3198bb41f68560cab68a0529c854b618833
