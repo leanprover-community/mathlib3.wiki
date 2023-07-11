@@ -20014,6 +20014,8 @@ testing.slim_check.functions:
     name: delegated
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Testing/SlimCheck/Functions.lean
   mathlib4_pr: 5768
   ported: false
