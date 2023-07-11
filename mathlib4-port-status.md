@@ -2883,7 +2883,7 @@ set_theory.zfc.basic: Yes mathlib4#3334 f0b3759a8ef0bd8239ecdaa5e1089add5feebe1a
 set_theory.zfc.ordinal: Yes mathlib4#3334 98bbc3526516bca903bff09ea10c4206bf079e6b
 sorgenfrey_line: Yes mathlib4#4978 328375597f2c0dd00522d9c2e5a33b6a6128feeb
 tactic.group: Yes mathlib4#2122 4c19a16e4b705bf135cf9a80ac18fcc99c438514
-testing.slim_check.functions: No mathlib4#5768 f9c300047a57aeda7c2fe15a3ac2455eb05ec225
+testing.slim_check.functions: 'No'
 testing.slim_check.gen: Yes mathlib4#254 fdc286cc6967a012f41b87f76dcd2797b53152af
 testing.slim_check.sampleable: Yes mathlib4#254 fdc286cc6967a012f41b87f76dcd2797b53152af
 testing.slim_check.testable: Yes mathlib4#254 fdc286cc6967a012f41b87f76dcd2797b53152af
