@@ -1415,8 +1415,7 @@ data.finsupp.pointwise: Yes mathlib4#1917 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef4
 data.finsupp.pwo: Yes mathlib4#1989 59694bd07f0a39c5beccba34bd9f413a160782bf
 data.finsupp.to_dfinsupp: Yes mathlib4#1995 59694bd07f0a39c5beccba34bd9f413a160782bf
 data.finsupp.well_founded: Yes mathlib4#2985 5fd3186f1ec30a75d5f65732e3ce5e623382556f
-data.fintype.array: Yes mathlib4#5792 78314d08d707a6338079f00094bbdb90bf11fc41 port,
-  but completely rewrite in terms of the new array
+data.fintype.array: Yes mathlib4#5792 78314d08d707a6338079f00094bbdb90bf11fc41
 data.fintype.basic: Yes mathlib4#429 d78597269638367c3863d40d45108f52207e03cf
 data.fintype.big_operators: Yes mathlib4#1742 2445c98ae4b87eabebdde552593519b9b6dc350c
 data.fintype.card: Yes mathlib4#1668 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
@@ -2065,7 +2064,7 @@ init.algebra.order: Yes mathlib4#35 _
 init.control.lawful: Yes mathlib4#4999 _
 init.data.int.bitwise: Yes mathlib4#1159 _
 init.data.int.comp_lemmas: Yes mathlib4#5269 _
-init.data.list.instances: Yes mathlib4#137 _ already ported
+init.data.list.instances: Yes mathlib4#137 _
 init.data.nat.bitwise: Yes mathlib4#1095 _
 init.data.nat.gcd: Yes mathlib4#1644 _
 init.data.nat.lemmas: Yes mathlib4#48 _
@@ -2174,7 +2173,6 @@ linear_algebra.matrix.polynomial: Yes mathlib4#3550 70fd9563a21e7b963887c9360bd2
 linear_algebra.matrix.pos_def: Yes mathlib4#5060 07992a1d1f7a4176c6d3f160209608be4e198566
 linear_algebra.matrix.reindex: Yes mathlib4#3549 1cfdf5f34e1044ecb65d10be753008baaf118edf
 linear_algebra.matrix.schur_complement: Yes mathlib4#5491 a176cb1219e300e85793d44583dede42377b51af
-  Please wait for mathlib3#19156
 linear_algebra.matrix.sesquilinear_form: Yes mathlib4#4315 84582d2872fb47c0c17eec7382dc097c9ec7137a
 linear_algebra.matrix.special_linear_group: Yes mathlib4#3710 f06058e64b7e8397234455038f3f8aec83aaba5a
 linear_algebra.matrix.spectrum: Yes mathlib4#5059 46b633fd842bef9469441c0209906f6dddd2b4f5
@@ -2226,8 +2224,7 @@ logic.embedding.basic: Yes mathlib4#700 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 logic.embedding.set: Yes mathlib4#986 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 logic.encodable.basic: Yes mathlib4#1517 7c523cb78f4153682c2929e3006c863bfef463d0
 logic.encodable.lattice: Yes mathlib4#1571 9003f28797c0664a49e4179487267c494477d853
-logic.equiv.array: Yes mathlib4#1733 1126441d6bccf98c81214a0780c73d499f6721fe port,
-  but rewrite in terms of the new array
+logic.equiv.array: Yes mathlib4#1733 1126441d6bccf98c81214a0780c73d499f6721fe
 logic.equiv.basic: Yes mathlib4#631 d2d8742b0c21426362a9dacebc6005db895ca963
 logic.equiv.defs: Yes mathlib4#550 48fb5b5280e7c81672afc9524185ae994553ebf4
 logic.equiv.embedding: Yes mathlib4#1021 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865

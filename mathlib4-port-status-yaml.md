@@ -9693,8 +9693,6 @@ data.finsupp.well_founded:
     commit: 5fd3186f1ec30a75d5f65732e3ce5e623382556f
     repo: leanprover-community/mathlib
 data.fintype.array:
-  comment:
-    message: port, but completely rewrite in terms of the new array
   mathlib4_file: Mathlib/Data/Fintype/Array.lean
   mathlib4_pr: 5792
   ported: true
@@ -14243,9 +14241,6 @@ init.data.int.comp_lemmas:
     commit: 4a03bdeb31b3688c31d02d7ff8e0ff2e5d6174db
     repo: leanprover-community/lean
 init.data.list.instances:
-  comment:
-    message: already ported
-    should_port: false
   mathlib4_file: Mathlib/Init/Data/List/Instances.lean
   mathlib4_pr: 137
   ported: true
@@ -15002,8 +14997,6 @@ linear_algebra.matrix.reindex:
     commit: 1cfdf5f34e1044ecb65d10be753008baaf118edf
     repo: leanprover-community/mathlib
 linear_algebra.matrix.schur_complement:
-  comment:
-    message: Please wait for mathlib3#19156
   mathlib4_file: Mathlib/LinearAlgebra/Matrix/SchurComplement.lean
   mathlib4_pr: 5491
   ported: true
@@ -15377,8 +15370,6 @@ logic.encodable.lattice:
     commit: 9003f28797c0664a49e4179487267c494477d853
     repo: leanprover-community/mathlib
 logic.equiv.array:
-  comment:
-    message: port, but rewrite in terms of the new array
   mathlib4_file: Mathlib/Logic/Equiv/Array.lean
   mathlib4_pr: 1733
   ported: true
