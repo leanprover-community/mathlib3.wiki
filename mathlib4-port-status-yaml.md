@@ -20009,7 +20009,12 @@ tactic.group:
     commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
     repo: leanprover-community/mathlib
 testing.slim_check.functions:
-  ported: false
+  mathlib4_file: Mathlib/Testing/SlimCheck/Functions.lean
+  mathlib4_pr: 5768
+  ported: true
+  source:
+    commit: f9c300047a57aeda7c2fe15a3ac2455eb05ec225
+    repo: leanprover-community/mathlib
 testing.slim_check.gen:
   mathlib4_file: Mathlib/Testing/SlimCheck/Gen.lean
   mathlib4_pr: 254
