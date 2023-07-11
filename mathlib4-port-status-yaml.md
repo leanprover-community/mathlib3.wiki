@@ -11912,6 +11912,15 @@ data.real.enat_ennreal:
 data.real.ennreal:
   mathlib4_file: Mathlib/Data/Real/ENNReal.lean
   mathlib4_pr: 2388
+  mathlib4_sync_prs:
+  - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5810
   ported: true
   source:
     commit: ccdbfb6e5614667af5aa3ab2d50885e0ef44a46f
@@ -16028,6 +16037,14 @@ measure_theory.integral.average:
   mathlib4_pr: 4709
   mathlib4_sync_prs:
   - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5810
+  - labels:
     - color: f9d0c4
       name: awaiting-author
     - color: D4C5F9
@@ -16194,6 +16211,15 @@ measure_theory.lattice:
 measure_theory.measurable_space:
   mathlib4_file: Mathlib/MeasureTheory/MeasurableSpace.lean
   mathlib4_pr: 2174
+  mathlib4_sync_prs:
+  - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5810
   ported: true
   source:
     commit: 3905fa80e62c0898131285baab35559fbc4e5cda
@@ -16334,6 +16360,15 @@ measure_theory.measure.measure_space:
 measure_theory.measure.measure_space_def:
   mathlib4_file: Mathlib/MeasureTheory/Measure/MeasureSpaceDef.lean
   mathlib4_pr: 3325
+  mathlib4_sync_prs:
+  - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5810
   ported: true
   source:
     commit: 146a2eed7ad5887ade571e073d0805d2ac618043
@@ -18133,6 +18168,15 @@ probability.conditional_probability:
 probability.density:
   mathlib4_file: Mathlib/Probability/Density.lean
   mathlib4_pr: 4962
+  mathlib4_sync_prs:
+  - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5810
   ported: true
   source:
     commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
