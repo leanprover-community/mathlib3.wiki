@@ -8991,17 +8991,13 @@ data.array.lemmas:
   comment:
     message: port (perhaps already in Std), but in terms of the new Array
   labels:
-  - color: cc317c
-    name: help-wanted
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Data/Array/Lemmas.lean
-  mathlib4_pr: 2194
+  mathlib4_pr: 5819
   ported: false
   source:
-    commit: 78314d08d707a6338079f00094bbdb90bf11fc41
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
 data.bitvec.basic:
   mathlib4_file: Mathlib/Data/Bitvec/Lemmas.lean
