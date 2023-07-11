@@ -20021,8 +20021,6 @@ testing.slim_check.functions:
     name: delegated
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Testing/SlimCheck/Functions.lean
   mathlib4_pr: 5768
   ported: false
