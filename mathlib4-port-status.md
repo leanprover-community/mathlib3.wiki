@@ -1363,7 +1363,7 @@ data.fin.tuple.sort: Yes mathlib4#1811 8631e2d5ea77f6c13054d9151d82b83069680cb1
 data.fin.vec_notation: Yes mathlib4#1741 2445c98ae4b87eabebdde552593519b9b6dc350c
 data.fin_enum: Yes mathlib4#1607 9003f28797c0664a49e4179487267c494477d853
 data.finite.basic: Yes mathlib4#1722 1126441d6bccf98c81214a0780c73d499f6721fe
-data.finite.card: Yes mathlib4#2183 dde670c9a3f503647fd5bfdf1037bad526d3397a
+data.finite.card: Yes mathlib4#2183 3ff3f2d6a3118b8711063de7111a0d77a53219a8
 data.finite.defs: Yes mathlib4#698 a148d797a1094ab554ad4183a4ad6f130358ef64
 data.finite.set: Yes mathlib4#1685 509de852e1de55e1efa8eacfa11df0823f26f226
 data.finmap: Yes mathlib4#1591 cea83e192eae2d368ab2b500a0975667da42c920
@@ -1611,7 +1611,7 @@ data.nat.order.basic: Yes mathlib4#907 e8638a0fcaf73e4500469f368ef9494e495099b3
 data.nat.order.lemmas: Yes mathlib4#927 e8638a0fcaf73e4500469f368ef9494e495099b3
 data.nat.pairing: Yes mathlib4#1172 207cfac9fcd06138865b5d04f7091e46d9320432
 data.nat.parity: Yes mathlib4#1661 48fb5b5280e7c81672afc9524185ae994553ebf4
-data.nat.part_enat: Yes mathlib4#1892 114ff8a4a7935cb7531062200bff375e7b1d6d85
+data.nat.part_enat: Yes mathlib4#1892 3ff3f2d6a3118b8711063de7111a0d77a53219a8
 data.nat.periodic: Yes mathlib4#2235 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 data.nat.pow: Yes mathlib4#1050 3e00d81bdcbf77c8188bbd18f5524ddc3ed8cac6
 data.nat.prime: Yes mathlib4#1156 8631e2d5ea77f6c13054d9151d82b83069680cb1
@@ -2850,11 +2850,11 @@ ring_theory.witt_vector.witt_polynomial: Yes mathlib4#3355 c3019c79074b0619edb4b
 ring_theory.zmod: Yes mathlib4#3257 00d163e35035c3577c1c79fa53b68de17781ffc1
 seminorm_lattice_not_distrib: Yes mathlib4#5122 328375597f2c0dd00522d9c2e5a33b6a6128feeb
 sensitivity: Yes mathlib4#5322 328375597f2c0dd00522d9c2e5a33b6a6128feeb
-set_theory.cardinal.basic: Yes mathlib4#2084 9bb28972724354ac0574e2b318be896ec252025f
+set_theory.cardinal.basic: Yes mathlib4#2084 3ff3f2d6a3118b8711063de7111a0d77a53219a8
 set_theory.cardinal.cofinality: Yes mathlib4#2479 7c2ce0c2da15516b4e65d0c9e254bb6dc93abd1f
 set_theory.cardinal.continuum: Yes mathlib4#2474 e08a42b2dd544cf11eba72e5fc7bf199d4349925
 set_theory.cardinal.divisibility: Yes mathlib4#2473 ea050b44c0f9aba9d16a948c7cc7d2e7c8493567
-set_theory.cardinal.finite: Yes mathlib4#2182 dde670c9a3f503647fd5bfdf1037bad526d3397a
+set_theory.cardinal.finite: Yes mathlib4#2182 3ff3f2d6a3118b8711063de7111a0d77a53219a8
 set_theory.cardinal.ordinal: Yes mathlib4#2463 7c2ce0c2da15516b4e65d0c9e254bb6dc93abd1f
 set_theory.cardinal.schroeder_bernstein: Yes mathlib4#1296 1e05171a5e8cf18d98d9cf7b207540acb044acae
 set_theory.game.basic: Yes mathlib4#4311 6623e6af705e97002a9054c1c05a980180276fc1

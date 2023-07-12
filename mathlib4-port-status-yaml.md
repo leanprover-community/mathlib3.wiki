@@ -7304,8 +7304,8 @@ category_theory.monad.limits:
     repo: leanprover-community/mathlib
 category_theory.monad.monadicity:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: f9d0c4
+    name: awaiting-author
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Monad/Monadicity.lean
@@ -9325,7 +9325,7 @@ data.finite.card:
   mathlib4_pr: 2183
   ported: true
   source:
-    commit: dde670c9a3f503647fd5bfdf1037bad526d3397a
+    commit: 3ff3f2d6a3118b8711063de7111a0d77a53219a8
     repo: leanprover-community/mathlib
 data.finite.defs:
   mathlib4_file: Mathlib/Data/Finite/Defs.lean
@@ -11056,7 +11056,7 @@ data.nat.part_enat:
   mathlib4_pr: 1892
   ported: true
   source:
-    commit: 114ff8a4a7935cb7531062200bff375e7b1d6d85
+    commit: 3ff3f2d6a3118b8711063de7111a0d77a53219a8
     repo: leanprover-community/mathlib
 data.nat.periodic:
   mathlib4_file: Mathlib/Data/Nat/Periodic.lean
@@ -19787,7 +19787,7 @@ set_theory.cardinal.basic:
   mathlib4_pr: 2084
   ported: true
   source:
-    commit: 9bb28972724354ac0574e2b318be896ec252025f
+    commit: 3ff3f2d6a3118b8711063de7111a0d77a53219a8
     repo: leanprover-community/mathlib
 set_theory.cardinal.cofinality:
   mathlib4_file: Mathlib/SetTheory/Cardinal/Cofinality.lean
@@ -19815,7 +19815,7 @@ set_theory.cardinal.finite:
   mathlib4_pr: 2182
   ported: true
   source:
-    commit: dde670c9a3f503647fd5bfdf1037bad526d3397a
+    commit: 3ff3f2d6a3118b8711063de7111a0d77a53219a8
     repo: leanprover-community/mathlib
 set_theory.cardinal.ordinal:
   mathlib4_file: Mathlib/SetTheory/Cardinal/Ordinal.lean
