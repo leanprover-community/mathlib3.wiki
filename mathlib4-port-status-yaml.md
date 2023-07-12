@@ -7304,8 +7304,8 @@ category_theory.monad.limits:
     repo: leanprover-community/mathlib
 category_theory.monad.monadicity:
   labels:
-  - color: f9d0c4
-    name: awaiting-author
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/CategoryTheory/Monad/Monadicity.lean
