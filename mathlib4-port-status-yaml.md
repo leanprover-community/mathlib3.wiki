@@ -4567,6 +4567,8 @@ analysis.inner_product_space.linear_pmap:
   source:
     commit: 8b981918a93bc45a8600de608cde7944a80d92b9
     repo: leanprover-community/mathlib
+analysis.inner_product_space.of_norm:
+  ported: false
 analysis.inner_product_space.orientation:
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/Orientation.lean
   mathlib4_pr: 4503
