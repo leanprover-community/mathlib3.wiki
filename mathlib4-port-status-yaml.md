@@ -11014,6 +11014,13 @@ data.nat.nth:
 data.nat.order.basic:
   mathlib4_file: Mathlib/Data/Nat/Order/Basic.lean
   mathlib4_pr: 907
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5828
   ported: true
   source:
     commit: e8638a0fcaf73e4500469f368ef9494e495099b3
