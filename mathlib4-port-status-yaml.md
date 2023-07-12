@@ -1121,15 +1121,6 @@ algebra.group.conj_finite:
 algebra.group.defs:
   mathlib4_file: Mathlib/Algebra/Group/Defs.lean
   mathlib4_pr: 4
-  mathlib4_sync_prs:
-  - labels:
-    - color: f9d0c4
-      name: awaiting-author
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 862
   ported: true
   source:
     commit: 48fb5b5280e7c81672afc9524185ae994553ebf4
@@ -1564,13 +1555,6 @@ algebra.homology.image_to_kernel:
 algebra.homology.local_cohomology:
   mathlib4_file: Mathlib/Algebra/Homology/LocalCohomology.lean
   mathlib4_pr: 4749
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5749
   ported: true
   source:
     commit: 5a684ce82399d820475609907c6ef8dba5b1b97c
@@ -1900,15 +1884,6 @@ algebra.module.linear_map:
 algebra.module.localized_module:
   mathlib4_file: Mathlib/Algebra/Module/LocalizedModule.lean
   mathlib4_pr: 3993
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: D4C5F9
-      name: mathlib3-pair
-    - color: 4EC2C4
-      name: new-feature
-    num: 5766
   ported: true
   source:
     commit: 831c494092374cfe9f50591ed0ac81a25efc5b86
@@ -4238,17 +4213,6 @@ analysis.convex.caratheodory:
 analysis.convex.combination:
   mathlib4_file: Mathlib/Analysis/Convex/Combination.lean
   mathlib4_pr: 3598
-  mathlib4_sync_prs:
-  - labels:
-    - color: f9c109
-      name: needs-mathlib-SHA
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    - color: E35DA4
-      name: forward-port-placeholder
-    num: 3634
   ported: true
   source:
     commit: 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
@@ -4354,17 +4318,6 @@ analysis.convex.intrinsic:
 analysis.convex.jensen:
   mathlib4_file: Mathlib/Analysis/Convex/Jensen.lean
   mathlib4_pr: 3622
-  mathlib4_sync_prs:
-  - labels:
-    - color: f9c109
-      name: needs-mathlib-SHA
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    - color: E35DA4
-      name: forward-port-placeholder
-    num: 3634
   ported: true
   source:
     commit: bfad3f455b388fbcc14c49d0cac884f774f14d20
@@ -11014,13 +10967,6 @@ data.nat.nth:
 data.nat.order.basic:
   mathlib4_file: Mathlib/Data/Nat/Order/Basic.lean
   mathlib4_pr: 907
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5828
   ported: true
   source:
     commit: e8638a0fcaf73e4500469f368ef9494e495099b3
@@ -11898,15 +11844,6 @@ data.real.enat_ennreal:
 data.real.ennreal:
   mathlib4_file: Mathlib/Data/Real/ENNReal.lean
   mathlib4_pr: 2388
-  mathlib4_sync_prs:
-  - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
-    - color: ffee44
-      name: awaiting-review
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5810
   ported: true
   source:
     commit: ccdbfb6e5614667af5aa3ab2d50885e0ef44a46f
@@ -15256,15 +15193,6 @@ linear_algebra.tensor_power:
 linear_algebra.tensor_product:
   mathlib4_file: Mathlib/LinearAlgebra/TensorProduct.lean
   mathlib4_pr: 2539
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: D4C5F9
-      name: mathlib3-pair
-    - color: 4EC2C4
-      name: new-feature
-    num: 5766
   ported: true
   source:
     commit: b0c712376e4ef44c53c3b872157ef44dfe9f9599
@@ -16021,21 +15949,6 @@ measure_theory.group.prod:
 measure_theory.integral.average:
   mathlib4_file: Mathlib/MeasureTheory/Integral/Average.lean
   mathlib4_pr: 4709
-  mathlib4_sync_prs:
-  - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
-    - color: ffee44
-      name: awaiting-review
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5810
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5326
   ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
@@ -16197,15 +16110,6 @@ measure_theory.lattice:
 measure_theory.measurable_space:
   mathlib4_file: Mathlib/MeasureTheory/MeasurableSpace.lean
   mathlib4_pr: 2174
-  mathlib4_sync_prs:
-  - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
-    - color: ffee44
-      name: awaiting-review
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5810
   ported: true
   source:
     commit: 3905fa80e62c0898131285baab35559fbc4e5cda
@@ -16346,15 +16250,6 @@ measure_theory.measure.measure_space:
 measure_theory.measure.measure_space_def:
   mathlib4_file: Mathlib/MeasureTheory/Measure/MeasureSpaceDef.lean
   mathlib4_pr: 3325
-  mathlib4_sync_prs:
-  - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
-    - color: ffee44
-      name: awaiting-review
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5810
   ported: true
   source:
     commit: 146a2eed7ad5887ade571e073d0805d2ac618043
@@ -18154,15 +18049,6 @@ probability.conditional_probability:
 probability.density:
   mathlib4_file: Mathlib/Probability/Density.lean
   mathlib4_pr: 4962
-  mathlib4_sync_prs:
-  - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
-    - color: ffee44
-      name: awaiting-review
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5810
   ported: true
   source:
     commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
@@ -20606,13 +20492,6 @@ topology.category.Profinite.basic:
 topology.category.Profinite.cofiltered_limit:
   mathlib4_file: Mathlib/Topology/Category/Profinite/CofilteredLimit.lean
   mathlib4_pr: 4889
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4985
   ported: true
   source:
     commit: 178a32653e369dce2da68dc6b2694e385d484ef1
@@ -20655,15 +20534,6 @@ topology.category.Top.limits.basic:
 topology.category.Top.limits.cofiltered:
   mathlib4_file: Mathlib/Topology/Category/TopCat/Limits/Cofiltered.lean
   mathlib4_pr: 4089
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: f99094
-      name: merge-conflict
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4986
   ported: true
   source:
     commit: 8195826f5c428fc283510bc67303dd4472d78498
@@ -20671,13 +20541,6 @@ topology.category.Top.limits.cofiltered:
 topology.category.Top.limits.konig:
   mathlib4_file: Mathlib/Topology/Category/TopCat/Limits/Konig.lean
   mathlib4_pr: 4089
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4985
   ported: true
   source:
     commit: 8195826f5c428fc283510bc67303dd4472d78498
