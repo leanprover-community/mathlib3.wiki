@@ -9132,50 +9132,50 @@ data.countable.small:
     commit: bbeb185db4ccee8ed07dc48449414ebfa39cb821
     repo: leanprover-community/mathlib
 data.dfinsupp.basic:
-  mathlib4_file: Mathlib/Data/Dfinsupp/Basic.lean
-  mathlib4_pr: 1829
+  mathlib4_file: Mathlib/Data/DFinsupp/Basic.lean
+  mathlib4_pr: 5822
   ported: true
   source:
     commit: 6623e6af705e97002a9054c1c05a980180276fc1
     repo: leanprover-community/mathlib
 data.dfinsupp.interval:
-  mathlib4_file: Mathlib/Data/Dfinsupp/Interval.lean
-  mathlib4_pr: 2162
+  mathlib4_file: Mathlib/Data/DFinsupp/Interval.lean
+  mathlib4_pr: 5822
   ported: true
   source:
     commit: 98e83c3d541c77cdb7da20d79611a780ff8e7d90
     repo: leanprover-community/mathlib
 data.dfinsupp.lex:
-  mathlib4_file: Mathlib/Data/Dfinsupp/Lex.lean
-  mathlib4_pr: 2199
+  mathlib4_file: Mathlib/Data/DFinsupp/Lex.lean
+  mathlib4_pr: 5822
   ported: true
   source:
     commit: dde670c9a3f503647fd5bfdf1037bad526d3397a
     repo: leanprover-community/mathlib
 data.dfinsupp.multiset:
-  mathlib4_file: Mathlib/Data/Dfinsupp/Multiset.lean
-  mathlib4_pr: 2345
+  mathlib4_file: Mathlib/Data/DFinsupp/Multiset.lean
+  mathlib4_pr: 5822
   ported: true
   source:
     commit: 740acc0e6f9adf4423f92a485d0456fc271482da
     repo: leanprover-community/mathlib
 data.dfinsupp.ne_locus:
-  mathlib4_file: Mathlib/Data/Dfinsupp/NeLocus.lean
-  mathlib4_pr: 1937
+  mathlib4_file: Mathlib/Data/DFinsupp/NeLocus.lean
+  mathlib4_pr: 5822
   ported: true
   source:
     commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
     repo: leanprover-community/mathlib
 data.dfinsupp.order:
-  mathlib4_file: Mathlib/Data/Dfinsupp/Order.lean
-  mathlib4_pr: 1942
+  mathlib4_file: Mathlib/Data/DFinsupp/Order.lean
+  mathlib4_pr: 5822
   ported: true
   source:
     commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
     repo: leanprover-community/mathlib
 data.dfinsupp.well_founded:
-  mathlib4_file: Mathlib/Data/Dfinsupp/WellFounded.lean
-  mathlib4_pr: 2944
+  mathlib4_file: Mathlib/Data/DFinsupp/WellFounded.lean
+  mathlib4_pr: 5822
   ported: true
   source:
     commit: e9b8651eb1ad354f4de6be35a38ef31efcd2cfaa
@@ -9657,8 +9657,8 @@ data.finsupp.pwo:
     commit: 59694bd07f0a39c5beccba34bd9f413a160782bf
     repo: leanprover-community/mathlib
 data.finsupp.to_dfinsupp:
-  mathlib4_file: Mathlib/Data/Finsupp/ToDfinsupp.lean
-  mathlib4_pr: 1995
+  mathlib4_file: Mathlib/Data/Finsupp/ToDFinsupp.lean
+  mathlib4_pr: 5822
   ported: true
   source:
     commit: 59694bd07f0a39c5beccba34bd9f413a160782bf
@@ -14552,8 +14552,8 @@ linear_algebra.determinant:
     commit: bd65478311e4dfd41f48bf38c7e3b02fb75d0163
     repo: leanprover-community/mathlib
 linear_algebra.dfinsupp:
-  mathlib4_file: Mathlib/LinearAlgebra/Dfinsupp.lean
-  mathlib4_pr: 2550
+  mathlib4_file: Mathlib/LinearAlgebra/DFinsupp.lean
+  mathlib4_pr: 5822
   ported: true
   source:
     commit: a148d797a1094ab554ad4183a4ad6f130358ef64
