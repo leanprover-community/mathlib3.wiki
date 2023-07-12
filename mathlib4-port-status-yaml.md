@@ -7303,17 +7303,7 @@ category_theory.monad.limits:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 category_theory.monad.monadicity:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
-  mathlib4_file: Mathlib/CategoryTheory/Monad/Monadicity.lean
-  mathlib4_pr: 5088
   ported: false
-  source:
-    commit: 4bd8c855d6ba8f0d5eefbf80c20fa00ee034dec9
-    repo: leanprover-community/mathlib
 category_theory.monad.products:
   mathlib4_file: Mathlib/CategoryTheory/Monad/Products.lean
   mathlib4_pr: 3553
