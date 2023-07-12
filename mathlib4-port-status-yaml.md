@@ -8898,10 +8898,10 @@ control.traversable.basic:
     repo: leanprover-community/mathlib
 control.traversable.derive:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   - color: 33DBEC
     name: meta
   mathlib4_file: Mathlib/Tactic/DeriveTraversable.lean
@@ -8988,8 +8988,6 @@ data.analysis.topology:
     commit: 55d771df074d0dd020139ee1cd4b95521422df9f
     repo: leanprover-community/mathlib
 data.array.lemmas:
-  comment:
-    message: port (perhaps already in Std), but in terms of the new Array
   mathlib4_file: Mathlib/Data/Array/Lemmas.lean
   mathlib4_pr: 5821
   ported: true
