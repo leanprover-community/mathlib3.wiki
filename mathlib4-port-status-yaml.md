@@ -7303,7 +7303,12 @@ category_theory.monad.limits:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 category_theory.monad.monadicity:
-  ported: false
+  mathlib4_file: Mathlib/CategoryTheory/Monad/Monadicity.lean
+  mathlib4_pr: 5088
+  ported: true
+  source:
+    commit: 4bd8c855d6ba8f0d5eefbf80c20fa00ee034dec9
+    repo: leanprover-community/mathlib
 category_theory.monad.products:
   mathlib4_file: Mathlib/CategoryTheory/Monad/Products.lean
   mathlib4_pr: 3553
