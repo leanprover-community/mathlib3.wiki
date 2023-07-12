@@ -8897,7 +8897,12 @@ control.traversable.basic:
     commit: 1fc36cc9c8264e6e81253f88be7fb2cb6c92d76a
     repo: leanprover-community/mathlib
 control.traversable.derive:
-  ported: false
+  mathlib4_file: Mathlib/Tactic/DeriveTraversable.lean
+  mathlib4_pr: 5606
+  ported: true
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 control.traversable.equiv:
   mathlib4_file: Mathlib/Control/Traversable/Equiv.lean
   mathlib4_pr: 1136
