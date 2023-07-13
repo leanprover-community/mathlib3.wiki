@@ -3478,14 +3478,9 @@ analysis.analytic.composition:
     commit: ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
     repo: leanprover-community/mathlib
 analysis.analytic.inverse:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Analytic/Inverse.lean
   mathlib4_pr: 5032
-  ported: false
+  ported: true
   source:
     commit: 284fdd2962e67d2932fa3a79ce19fcf92d38e228
     repo: leanprover-community/mathlib
