@@ -9080,7 +9080,21 @@ data.buffer.basic:
     commit: 2220b0cbab795e73674b8191170b0cc68c6b54a8
     repo: leanprover-community/mathlib
 data.buffer.parser:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: acff3f
+    name: easy
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Data/Buffer/Parser/Defs.lean
+  mathlib4_pr: 5864
   ported: false
+  source:
+    commit: 2220b0cbab795e73674b8191170b0cc68c6b54a8
+    repo: leanprover-community/mathlib
 data.buffer.parser.basic:
   mathlib4_file: Mathlib/Data/Buffer/Parser/Basic.lean
   mathlib4_pr: 5848
