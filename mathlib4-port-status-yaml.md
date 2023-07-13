@@ -16109,8 +16109,8 @@ measure_theory.integral.average:
       name: mathlib3-pair
     num: 5810
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 5326
