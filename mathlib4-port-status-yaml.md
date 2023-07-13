@@ -3854,8 +3854,6 @@ analysis.calculus.fderiv.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 5855
   ported: true
   source:
@@ -4866,8 +4864,6 @@ analysis.normed.group.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 5855
   ported: true
   source:
@@ -5078,8 +5074,6 @@ analysis.normed_space.continuous_linear_map:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 5855
   ported: true
   source:
@@ -14038,8 +14032,8 @@ group_theory.sylow:
   mathlib4_pr: 4387
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5831
