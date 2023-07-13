@@ -3848,6 +3848,15 @@ analysis.calculus.fderiv.add:
 analysis.calculus.fderiv.basic:
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Basic.lean
   mathlib4_pr: 4132
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5855
   ported: true
   source:
     commit: 3a69562db5a458db8322b190ec8d9a8bbd8a5b14
@@ -4205,6 +4214,13 @@ analysis.constant_speed:
 analysis.convex.basic:
   mathlib4_file: Mathlib/Analysis/Convex/Basic.lean
   mathlib4_pr: 3061
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5854
   ported: true
   source:
     commit: 9003f28797c0664a49e4179487267c494477d853
@@ -4244,6 +4260,12 @@ analysis.convex.combination:
     - color: E35DA4
       name: forward-port-placeholder
     num: 3634
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5854
   ported: true
   source:
     commit: 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
@@ -4321,6 +4343,13 @@ analysis.convex.gauge:
 analysis.convex.hull:
   mathlib4_file: Mathlib/Analysis/Convex/Hull.lean
   mathlib4_pr: 3147
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5854
   ported: true
   source:
     commit: a50170a88a47570ed186b809ca754110590f9476
@@ -4831,6 +4860,15 @@ analysis.normed.group.ball_sphere:
 analysis.normed.group.basic:
   mathlib4_file: Mathlib/Analysis/Normed/Group/Basic.lean
   mathlib4_pr: 2736
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5855
   ported: true
   source:
     commit: 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
@@ -5034,6 +5072,15 @@ analysis.normed_space.continuous_affine_map:
 analysis.normed_space.continuous_linear_map:
   mathlib4_file: Mathlib/Analysis/NormedSpace/ContinuousLinearMap.lean
   mathlib4_pr: 3381
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5855
   ported: true
   source:
     commit: 6285167a053ad0990fc88e56c48ccd9fae6550eb
@@ -16344,6 +16391,13 @@ measure_theory.measure.haar.normed_space:
 measure_theory.measure.haar.of_basis:
   mathlib4_file: Mathlib/MeasureTheory/Measure/Haar/OfBasis.lean
   mathlib4_pr: 4523
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5854
   ported: true
   source:
     commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
