@@ -18946,6 +18946,8 @@ ring_theory.ideal.cotangent:
   mathlib4_pr: 4451
   mathlib4_sync_prs:
   - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
@@ -19081,6 +19083,8 @@ ring_theory.kaehler:
   mathlib4_pr: 4668
   mathlib4_sync_prs:
   - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
