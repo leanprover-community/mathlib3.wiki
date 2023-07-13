@@ -9080,40 +9080,25 @@ data.buffer.basic:
   comment:
     message: not needed
     should_port: false
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Buffer/Basic.lean
   mathlib4_pr: 5848
-  ported: false
+  ported: true
   source:
     commit: 2220b0cbab795e73674b8191170b0cc68c6b54a8
     repo: leanprover-community/mathlib
 data.buffer.parser:
   ported: false
 data.buffer.parser.basic:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Buffer/Parser/Basic.lean
   mathlib4_pr: 5848
-  ported: false
+  ported: true
   source:
     commit: 2220b0cbab795e73674b8191170b0cc68c6b54a8
     repo: leanprover-community/mathlib
 data.buffer.parser.numeral:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Buffer/Parser/Numeral.lean
   mathlib4_pr: 5848
-  ported: false
+  ported: true
   source:
     commit: 2220b0cbab795e73674b8191170b0cc68c6b54a8
     repo: leanprover-community/mathlib
@@ -14033,16 +14018,9 @@ group_theory.subsemigroup.operations:
 group_theory.sylow:
   mathlib4_file: Mathlib/GroupTheory/Sylow.lean
   mathlib4_pr: 4387
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5831
   ported: true
   source:
-    commit: c55911f6166b348e1c72b08c8664e3af5f1ce334
+    commit: bd365b1a4901dbd878e86cb146c2bd86533df468
     repo: leanprover-community/mathlib
 group_theory.torsion:
   mathlib4_file: Mathlib/GroupTheory/Torsion.lean

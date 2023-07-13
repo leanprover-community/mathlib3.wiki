@@ -1322,10 +1322,11 @@ data.bool.basic: Yes mathlib4#534 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.bool.count: Yes mathlib4#1761 8631e2d5ea77f6c13054d9151d82b83069680cb1
 data.bool.set: Yes mathlib4#960 ed60ee25ed00d7a62a0d1e5808092e1324cee451
 data.bracket: Yes mathlib4#480 c4658a649d216f57e99621708b09dcb3dcccbd23
-data.buffer.basic: No mathlib4#5848 2220b0cbab795e73674b8191170b0cc68c6b54a8 not needed
+data.buffer.basic: Yes mathlib4#5848 2220b0cbab795e73674b8191170b0cc68c6b54a8 not
+  needed
 data.buffer.parser: 'No'
-data.buffer.parser.basic: No mathlib4#5848 2220b0cbab795e73674b8191170b0cc68c6b54a8
-data.buffer.parser.numeral: No mathlib4#5848 2220b0cbab795e73674b8191170b0cc68c6b54a8
+data.buffer.parser.basic: Yes mathlib4#5848 2220b0cbab795e73674b8191170b0cc68c6b54a8
+data.buffer.parser.numeral: Yes mathlib4#5848 2220b0cbab795e73674b8191170b0cc68c6b54a8
 data.bundle: Yes mathlib4#1288 e473c3198bb41f68560cab68a0529c854b618833
 data.char: Yes _ c4658a649d216f57e99621708b09dcb3dcccbd23
 data.complex.basic: Yes mathlib4#2718 31c24aa72e7b3e5ed97a8412470e904f82b81004
@@ -2023,7 +2024,7 @@ group_theory.subsemigroup.center: Yes mathlib4#1278 1ac8d4304efba9d03fa720d06516
 group_theory.subsemigroup.centralizer: Yes mathlib4#1286 cc67cd75b4e54191e13c2e8d722289a89e67e4fa
 group_theory.subsemigroup.membership: Yes mathlib4#1318 6cb77a8eaff0ddd100e87b1591c6d3ad319514ff
 group_theory.subsemigroup.operations: Yes mathlib4#1235 207cfac9fcd06138865b5d04f7091e46d9320432
-group_theory.sylow: Yes mathlib4#4387 c55911f6166b348e1c72b08c8664e3af5f1ce334
+group_theory.sylow: Yes mathlib4#4387 bd365b1a4901dbd878e86cb146c2bd86533df468
 group_theory.torsion: Yes mathlib4#4321 1f4705ccdfe1e557fc54a0ce081a05e33d2e6240
 group_theory.transfer: Yes mathlib4#4482 56489b558d42c30f6aac5947cafc9a594f60813b
 homogeneous_prime_not_prime: Yes mathlib4#5287 328375597f2c0dd00522d9c2e5a33b6a6128feeb
