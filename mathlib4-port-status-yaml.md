@@ -3479,10 +3479,10 @@ analysis.analytic.composition:
     repo: leanprover-community/mathlib
 analysis.analytic.inverse:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Analysis/Analytic/Inverse.lean
   mathlib4_pr: 5032
   ported: false
