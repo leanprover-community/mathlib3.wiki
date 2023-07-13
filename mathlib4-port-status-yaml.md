@@ -9035,6 +9035,8 @@ data.buffer.basic:
   labels:
   - color: bfd4f2
     name: delegated
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Buffer/Basic.lean
   mathlib4_pr: 5848
   ported: false
@@ -9047,6 +9049,8 @@ data.buffer.parser.basic:
   labels:
   - color: bfd4f2
     name: delegated
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Buffer/Parser/Basic.lean
   mathlib4_pr: 5848
   ported: false
@@ -9057,6 +9061,8 @@ data.buffer.parser.numeral:
   labels:
   - color: bfd4f2
     name: delegated
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Buffer/Parser/Numeral.lean
   mathlib4_pr: 5848
   ported: false
