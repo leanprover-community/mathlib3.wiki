@@ -1322,10 +1322,10 @@ data.bool.basic: Yes mathlib4#534 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.bool.count: Yes mathlib4#1761 8631e2d5ea77f6c13054d9151d82b83069680cb1
 data.bool.set: Yes mathlib4#960 ed60ee25ed00d7a62a0d1e5808092e1324cee451
 data.bracket: Yes mathlib4#480 c4658a649d216f57e99621708b09dcb3dcccbd23
-data.buffer.basic: No not needed
+data.buffer.basic: No mathlib4#5848 2220b0cbab795e73674b8191170b0cc68c6b54a8 not needed
 data.buffer.parser: 'No'
-data.buffer.parser.basic: 'No'
-data.buffer.parser.numeral: 'No'
+data.buffer.parser.basic: No mathlib4#5848 2220b0cbab795e73674b8191170b0cc68c6b54a8
+data.buffer.parser.numeral: No mathlib4#5848 2220b0cbab795e73674b8191170b0cc68c6b54a8
 data.bundle: Yes mathlib4#1288 e473c3198bb41f68560cab68a0529c854b618833
 data.char: Yes _ c4658a649d216f57e99621708b09dcb3dcccbd23
 data.complex.basic: Yes mathlib4#2718 31c24aa72e7b3e5ed97a8412470e904f82b81004
