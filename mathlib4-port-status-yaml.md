@@ -13170,8 +13170,6 @@ geometry.manifold.instances.sphere:
     name: WIP
   - color: 006B75
     name: mathlib-port
-  - color: f99094
-    name: merge-conflict
   mathlib4_file: Mathlib/Geometry/Manifold/Instances/Sphere.lean
   mathlib4_pr: 5571
   ported: false
