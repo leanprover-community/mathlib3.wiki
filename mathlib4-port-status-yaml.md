@@ -18944,6 +18944,15 @@ ring_theory.ideal.basic:
 ring_theory.ideal.cotangent:
   mathlib4_file: Mathlib/RingTheory/Ideal/Cotangent.lean
   mathlib4_pr: 4451
+  mathlib4_sync_prs:
+  - labels:
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    - color: E35DA4
+      name: forward-port-placeholder
+    num: 5879
   ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
@@ -19070,6 +19079,15 @@ ring_theory.jacobson_ideal:
 ring_theory.kaehler:
   mathlib4_file: Mathlib/RingTheory/Kaehler.lean
   mathlib4_pr: 4668
+  mathlib4_sync_prs:
+  - labels:
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    - color: E35DA4
+      name: forward-port-placeholder
+    num: 5879
   ported: true
   source:
     commit: b608348ffaeb7f557f2fd46876037abafd326ff3
