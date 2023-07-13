@@ -9080,7 +9080,12 @@ data.buffer.basic:
     commit: 2220b0cbab795e73674b8191170b0cc68c6b54a8
     repo: leanprover-community/mathlib
 data.buffer.parser:
-  ported: false
+  mathlib4_file: Mathlib/Init/Data/Buffer/Parser.lean
+  mathlib4_pr: 5864
+  ported: true
+  source:
+    commit: 549e2fed50b361d0d49a3dd1e7ccb6de9440059b
+    repo: leanprover-community/lean
 data.buffer.parser.basic:
   mathlib4_file: Mathlib/Data/Buffer/Parser/Basic.lean
   mathlib4_pr: 5848
