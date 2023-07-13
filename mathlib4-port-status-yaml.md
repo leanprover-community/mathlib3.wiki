@@ -9033,10 +9033,8 @@ data.buffer.basic:
     message: not needed
     should_port: false
   labels:
-  - color: ffee44
-    name: awaiting-review
-  - color: E96E5B
-    name: awaiting-CI
+  - color: bfd4f2
+    name: delegated
   mathlib4_file: Mathlib/Data/Buffer/Basic.lean
   mathlib4_pr: 5848
   ported: false
@@ -9047,10 +9045,8 @@ data.buffer.parser:
   ported: false
 data.buffer.parser.basic:
   labels:
-  - color: ffee44
-    name: awaiting-review
-  - color: E96E5B
-    name: awaiting-CI
+  - color: bfd4f2
+    name: delegated
   mathlib4_file: Mathlib/Data/Buffer/Parser/Basic.lean
   mathlib4_pr: 5848
   ported: false
@@ -9059,10 +9055,8 @@ data.buffer.parser.basic:
     repo: leanprover-community/mathlib
 data.buffer.parser.numeral:
   labels:
-  - color: ffee44
-    name: awaiting-review
-  - color: E96E5B
-    name: awaiting-CI
+  - color: bfd4f2
+    name: delegated
   mathlib4_file: Mathlib/Data/Buffer/Parser/Numeral.lean
   mathlib4_pr: 5848
   ported: false
@@ -9247,6 +9241,15 @@ data.erased:
 data.fin.basic:
   mathlib4_file: Mathlib/Data/Fin/Basic.lean
   mathlib4_pr: 84
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5852
   ported: true
   source:
     commit: 008af8bb14b3ebef7e04ec3b0d63b947dee4d26a
@@ -12627,6 +12630,15 @@ data.zmod.coprime:
 data.zmod.defs:
   mathlib4_file: Mathlib/Data/ZMod/Defs.lean
   mathlib4_pr: 1713
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5852
   ported: true
   source:
     commit: 1126441d6bccf98c81214a0780c73d499f6721fe
