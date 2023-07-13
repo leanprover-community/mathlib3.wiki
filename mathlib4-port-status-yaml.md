@@ -3479,8 +3479,6 @@ analysis.analytic.composition:
     repo: leanprover-community/mathlib
 analysis.analytic.inverse:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/Analysis/Analytic/Inverse.lean
