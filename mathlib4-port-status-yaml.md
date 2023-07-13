@@ -13132,7 +13132,12 @@ geometry.manifold.cont_mdiff_map:
     commit: 86c29aefdba50b3f33e86e52e3b2f51a0d8f0282
     repo: leanprover-community/mathlib
 geometry.manifold.cont_mdiff_mfderiv:
-  ported: false
+  mathlib4_file: Mathlib/Geometry/Manifold/ContMDiffMFDeriv.lean
+  mathlib4_pr: 5496
+  ported: true
+  source:
+    commit: e473c3198bb41f68560cab68a0529c854b618833
+    repo: leanprover-community/mathlib
 geometry.manifold.derivation_bundle:
   mathlib4_file: Mathlib/Geometry/Manifold/DerivationBundle.lean
   mathlib4_pr: 5640
