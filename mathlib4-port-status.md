@@ -1324,7 +1324,7 @@ data.bool.set: Yes mathlib4#960 ed60ee25ed00d7a62a0d1e5808092e1324cee451
 data.bracket: Yes mathlib4#480 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.buffer.basic: Yes mathlib4#5848 2220b0cbab795e73674b8191170b0cc68c6b54a8 not
   needed
-data.buffer.parser: No mathlib4#5864 _
+data.buffer.parser: 'No'
 data.buffer.parser.basic: Yes mathlib4#5848 2220b0cbab795e73674b8191170b0cc68c6b54a8
 data.buffer.parser.numeral: Yes mathlib4#5848 2220b0cbab795e73674b8191170b0cc68c6b54a8
 data.bundle: Yes mathlib4#1288 e473c3198bb41f68560cab68a0529c854b618833
