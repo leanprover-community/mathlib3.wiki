@@ -8932,16 +8932,9 @@ control.traversable.basic:
 control.traversable.derive:
   mathlib4_file: Mathlib/Tactic/DeriveTraversable.lean
   mathlib4_pr: 5606
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5843
   ported: true
   source:
-    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    commit: b01d6eb9d0a308807af54319b264d0994b91774b
     repo: leanprover-community/mathlib
 control.traversable.equiv:
   mathlib4_file: Mathlib/Control/Traversable/Equiv.lean
@@ -9922,7 +9915,12 @@ data.fun_like.fintype:
     commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
     repo: leanprover-community/mathlib
 data.hash_map:
-  ported: false
+  mathlib4_file: Mathlib/Data/HashMap.lean
+  mathlib4_pr: 526
+  ported: true
+  source:
+    commit: 2220b0cbab795e73674b8191170b0cc68c6b54a8
+    repo: leanprover-community/mathlib
 data.holor:
   mathlib4_file: Mathlib/Data/Holor.lean
   mathlib4_pr: 1669

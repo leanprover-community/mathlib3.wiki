@@ -1302,7 +1302,7 @@ control.monad.cont: Yes mathlib4#4981 d6814c584384ddf2825ff038e868451a7c956f31
 control.monad.writer: Yes mathlib4#4540 9407b03373c8cd201df99d6bc5514fc2db44054f
 control.random: Yes mathlib4#218 fdc286cc6967a012f41b87f76dcd2797b53152af
 control.traversable.basic: Yes mathlib4#788 1fc36cc9c8264e6e81253f88be7fb2cb6c92d76a
-control.traversable.derive: Yes mathlib4#5606 70fd9563a21e7b963887c9360bd29b2393e6225a
+control.traversable.derive: Yes mathlib4#5606 b01d6eb9d0a308807af54319b264d0994b91774b
 control.traversable.equiv: Yes mathlib4#1136 706d88f2b8fdfeb0b22796433d7a6c1a010af9f2
 control.traversable.instances: Yes mathlib4#1393 18a5306c091183ac90884daa9373fa3b178e8607
 control.traversable.lemmas: Yes mathlib4#948 3342d1b2178381196f818146ff79bc0e7ccd9e2d
@@ -1443,7 +1443,7 @@ data.fun_like.basic: Yes mathlib4#541 a148d797a1094ab554ad4183a4ad6f130358ef64
 data.fun_like.embedding: Yes mathlib4#541 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.fun_like.equiv: Yes mathlib4#541 f340f229b1f461aa1c8ee11e0a172d0a3b301a4a
 data.fun_like.fintype: Yes mathlib4#1933 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
-data.hash_map: 'No'
+data.hash_map: Yes mathlib4#526 2220b0cbab795e73674b8191170b0cc68c6b54a8
 data.holor: Yes mathlib4#1669 509de852e1de55e1efa8eacfa11df0823f26f226
 data.int.absolute_value: Yes mathlib4#1289 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
 data.int.associated: Yes mathlib4#1195 207cfac9fcd06138865b5d04f7091e46d9320432
