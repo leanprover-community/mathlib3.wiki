@@ -8932,6 +8932,13 @@ control.traversable.basic:
 control.traversable.derive:
   mathlib4_file: Mathlib/Tactic/DeriveTraversable.lean
   mathlib4_pr: 5606
+  mathlib4_sync_prs:
+  - labels:
+    - color: bfd4f2
+      name: delegated
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5843
   ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
@@ -9294,8 +9301,6 @@ data.fin.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 5852
   ported: true
   source:
@@ -12685,8 +12690,6 @@ data.zmod.defs:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 5852
   ported: true
   source:
