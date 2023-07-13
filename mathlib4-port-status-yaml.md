@@ -11099,10 +11099,12 @@ data.nat.order.basic:
   mathlib4_pr: 907
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 5828
   ported: true
   source:
@@ -12286,8 +12288,8 @@ data.set.intervals.proj_Icc:
   mathlib4_pr: 1051
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
     num: 5829
