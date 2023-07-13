@@ -3100,8 +3100,8 @@ algebraic_geometry.morphisms.quasi_separated:
     repo: leanprover-community/mathlib
 algebraic_geometry.morphisms.ring_hom_properties:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: e899cd
+    name: WIP
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicGeometry/Morphisms/RingHomProperties.lean
