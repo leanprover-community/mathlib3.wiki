@@ -18950,8 +18950,6 @@ ring_theory.ideal.cotangent:
       name: blocked-by-other-PR
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     - color: E35DA4
       name: forward-port-placeholder
     num: 5879
@@ -19087,8 +19085,6 @@ ring_theory.kaehler:
       name: blocked-by-other-PR
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     - color: E35DA4
       name: forward-port-placeholder
     num: 5879
