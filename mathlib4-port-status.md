@@ -1609,7 +1609,7 @@ data.nat.log: Yes mathlib4#1089 3e00d81bdcbf77c8188bbd18f5524ddc3ed8cac6
 data.nat.modeq: Yes mathlib4#1274 47a1a73351de8dd6c8d3d32b569c8e434b03ca47
 data.nat.multiplicity: Yes mathlib4#2974 ceb887ddf3344dab425292e497fa2af91498437c
 data.nat.nth: Yes mathlib4#2297 7fdd4f3746cb059edfdb5d52cba98f66fce418c0
-data.nat.order.basic: Yes mathlib4#907 e8638a0fcaf73e4500469f368ef9494e495099b3
+data.nat.order.basic: Yes mathlib4#907 3ed3f98a1e836241990d3d308f1577e434977130
 data.nat.order.lemmas: Yes mathlib4#927 e8638a0fcaf73e4500469f368ef9494e495099b3
 data.nat.pairing: Yes mathlib4#1172 207cfac9fcd06138865b5d04f7091e46d9320432
 data.nat.parity: Yes mathlib4#1661 48fb5b5280e7c81672afc9524185ae994553ebf4
@@ -1933,7 +1933,7 @@ geometry.manifold.sheaf.basic: Yes mathlib4#5373 431589bce478b2229eba14b14a28325
 geometry.manifold.smooth_manifold_with_corners: Yes mathlib4#4636 ddec54a71a0dd025c05445d467f1a2b7d586a3ba
 geometry.manifold.vector_bundle.basic: Yes mathlib4#5444 e473c3198bb41f68560cab68a0529c854b618833
 geometry.manifold.vector_bundle.fiberwise_linear: Yes mathlib4#5440 be2c24f56783935652cefffb4bfca7e4b25d167e
-geometry.manifold.vector_bundle.hom: Yes mathlib4#5727 e473c3198bb41f68560cab68a0529c854b618833
+geometry.manifold.vector_bundle.hom: Yes mathlib4#5727 8905e5ed90859939681a725b00f6063e65096d95
 geometry.manifold.vector_bundle.pullback: Yes mathlib4#5451 e473c3198bb41f68560cab68a0529c854b618833
 geometry.manifold.vector_bundle.smooth_section: Yes mathlib4#5736 e473c3198bb41f68560cab68a0529c854b618833
 geometry.manifold.vector_bundle.tangent: Yes mathlib4#5448 e473c3198bb41f68560cab68a0529c854b618833
@@ -2321,7 +2321,7 @@ measure_theory.group.measurable_equiv: Yes mathlib4#3912 95413e23e3d29b45c701fcd
 measure_theory.group.measure: Yes mathlib4#4496 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.group.pointwise: Yes mathlib4#3914 66f7114a1d5cba41c47d417a034bbb2e96cf564a
 measure_theory.group.prod: Yes mathlib4#4502 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
-measure_theory.integral.average: Yes mathlib4#4709 f2ce6086713c78a7f880485f7917ea547a215982
+measure_theory.integral.average: Yes mathlib4#4709 ccdbfb6e5614667af5aa3ab2d50885e0ef44a46f
 measure_theory.integral.bochner: Yes mathlib4#4590 48fb5b5280e7c81672afc9524185ae994553ebf4
 measure_theory.integral.circle_integral: Yes mathlib4#4858 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 measure_theory.integral.circle_transform: Yes mathlib4#4908 d11893b411025250c8e61ff2f12ccbd7ee35ab15

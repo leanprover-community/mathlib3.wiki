@@ -11166,7 +11166,7 @@ data.nat.order.basic:
   mathlib4_pr: 907
   ported: true
   source:
-    commit: e8638a0fcaf73e4500469f368ef9494e495099b3
+    commit: 3ed3f98a1e836241990d3d308f1577e434977130
     repo: leanprover-community/mathlib
 data.nat.order.lemmas:
   mathlib4_file: Mathlib/Data/Nat/Order/Lemmas.lean
@@ -12043,8 +12043,6 @@ data.real.ennreal:
   mathlib4_pr: 2388
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: ffee44
       name: awaiting-review
     - color: D4C5F9
@@ -13450,7 +13448,7 @@ geometry.manifold.vector_bundle.hom:
   mathlib4_pr: 5727
   ported: true
   source:
-    commit: e473c3198bb41f68560cab68a0529c854b618833
+    commit: 8905e5ed90859939681a725b00f6063e65096d95
     repo: leanprover-community/mathlib
 geometry.manifold.vector_bundle.pullback:
   mathlib4_file: Mathlib/Geometry/Manifold/VectorBundle/Pullback.lean
@@ -16184,8 +16182,6 @@ measure_theory.integral.average:
   mathlib4_pr: 4709
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: ffee44
       name: awaiting-review
     - color: D4C5F9
@@ -16193,7 +16189,7 @@ measure_theory.integral.average:
     num: 5810
   ported: true
   source:
-    commit: f2ce6086713c78a7f880485f7917ea547a215982
+    commit: ccdbfb6e5614667af5aa3ab2d50885e0ef44a46f
     repo: leanprover-community/mathlib
 measure_theory.integral.bochner:
   mathlib4_file: Mathlib/MeasureTheory/Integral/Bochner.lean
@@ -16277,8 +16273,6 @@ measure_theory.integral.lebesgue:
   mathlib4_pr: 4058
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: ffee44
       name: awaiting-review
     - color: D4C5F9
@@ -16363,8 +16357,6 @@ measure_theory.measurable_space:
   mathlib4_pr: 2174
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: ffee44
       name: awaiting-review
     - color: D4C5F9
@@ -16519,8 +16511,6 @@ measure_theory.measure.measure_space_def:
   mathlib4_pr: 3325
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: ffee44
       name: awaiting-review
     - color: D4C5F9
@@ -18327,8 +18317,6 @@ probability.density:
   mathlib4_pr: 4962
   mathlib4_sync_prs:
   - labels:
-    - color: 1d76db
-      name: blocked-by-other-PR
     - color: ffee44
       name: awaiting-review
     - color: D4C5F9
