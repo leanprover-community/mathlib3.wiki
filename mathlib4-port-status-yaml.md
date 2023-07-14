@@ -3107,8 +3107,8 @@ algebraic_geometry.morphisms.quasi_separated:
   mathlib4_pr: 5691
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: acff3f
       name: easy
     - color: D4C5F9
@@ -6474,8 +6474,8 @@ category_theory.functor.default:
   mathlib4_pr: 822
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: acff3f
       name: easy
     - color: D4C5F9
