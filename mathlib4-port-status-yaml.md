@@ -10198,13 +10198,6 @@ data.int.units:
 data.is_R_or_C.basic:
   mathlib4_file: Mathlib/Data/IsROrC/Basic.lean
   mathlib4_pr: 3654
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5892
   ported: true
   source:
     commit: 48fb5b5280e7c81672afc9524185ae994553ebf4
