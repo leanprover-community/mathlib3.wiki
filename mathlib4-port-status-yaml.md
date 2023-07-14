@@ -4638,8 +4638,8 @@ analysis.inner_product_space.linear_pmap:
     repo: leanprover-community/mathlib
 analysis.inner_product_space.of_norm:
   labels:
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   - color: E96E5B
