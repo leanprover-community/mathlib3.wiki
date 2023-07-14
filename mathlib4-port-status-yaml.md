@@ -9118,6 +9118,13 @@ data.buffer.basic:
     should_port: false
   mathlib4_file: Mathlib/Data/Buffer/Basic.lean
   mathlib4_pr: 5848
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5894
   ported: true
   source:
     commit: 2220b0cbab795e73674b8191170b0cc68c6b54a8
@@ -9447,6 +9454,17 @@ data.finmap:
 data.finset.basic:
   mathlib4_file: Mathlib/Data/Finset/Basic.lean
   mathlib4_pr: 429
+  mathlib4_sync_prs:
+  - labels:
+    - color: cc317c
+      name: help-wanted
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5893
   ported: true
   source:
     commit: eba7871095e834365616b5e43c8c7bb0b37058d0
@@ -10182,6 +10200,15 @@ data.int.units:
 data.is_R_or_C.basic:
   mathlib4_file: Mathlib/Data/IsROrC/Basic.lean
   mathlib4_pr: 3654
+  mathlib4_sync_prs:
+  - labels:
+    - color: bfd4f2
+      name: delegated
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5892
   ported: true
   source:
     commit: 48fb5b5280e7c81672afc9524185ae994553ebf4
@@ -10266,6 +10293,17 @@ data.list.cycle:
 data.list.dedup:
   mathlib4_file: Mathlib/Data/List/Dedup.lean
   mathlib4_pr: 1460
+  mathlib4_sync_prs:
+  - labels:
+    - color: cc317c
+      name: help-wanted
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5893
   ported: true
   source:
     commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
