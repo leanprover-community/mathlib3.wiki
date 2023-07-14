@@ -11164,13 +11164,6 @@ data.nat.nth:
 data.nat.order.basic:
   mathlib4_file: Mathlib/Data/Nat/Order/Basic.lean
   mathlib4_pr: 907
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5828
   ported: true
   source:
     commit: e8638a0fcaf73e4500469f368ef9494e495099b3
@@ -13455,13 +13448,6 @@ geometry.manifold.vector_bundle.fiberwise_linear:
 geometry.manifold.vector_bundle.hom:
   mathlib4_file: Mathlib/Geometry/Manifold/VectorBundle/Hom.lean
   mathlib4_pr: 5727
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5905
   ported: true
   source:
     commit: e473c3198bb41f68560cab68a0529c854b618833
@@ -16205,12 +16191,6 @@ measure_theory.integral.average:
     - color: D4C5F9
       name: mathlib3-pair
     num: 5810
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5326
   ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
@@ -16295,6 +16275,15 @@ measure_theory.integral.layercake:
 measure_theory.integral.lebesgue:
   mathlib4_file: Mathlib/MeasureTheory/Integral/Lebesgue.lean
   mathlib4_pr: 4058
+  mathlib4_sync_prs:
+  - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5810
   ported: true
   source:
     commit: bf6a01357ff5684b1ebcd0f1a13be314fc82c0bf
