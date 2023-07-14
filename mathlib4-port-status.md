@@ -2070,6 +2070,7 @@ init.data.nat.gcd: Yes mathlib4#1644 _
 init.data.nat.lemmas: Yes mathlib4#48 _
 init.data.ordering.lemmas: Yes mathlib4#4281 _
 init.data.subtype.basic: Yes mathlib4#1863 _
+init.function: Yes mathlib4#78 _
 init.ite_simp: Yes mathlib4#3368 _
 init.meta.well_founded_tactics: Yes mathlib4#1392 _
 linear_algebra.adic_completion: Yes mathlib4#4133 2bbc7e3884ba234309d2a43b19144105a753292e

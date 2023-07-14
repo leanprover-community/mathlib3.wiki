@@ -14409,6 +14409,13 @@ init.data.subtype.basic:
   source:
     commit: 855e5b74e3a52a40552e8f067169d747d48743fd
     repo: leanprover-community/lean
+init.function:
+  mathlib4_file: Mathlib/Init/Function.lean
+  mathlib4_pr: 78
+  ported: true
+  source:
+    commit: 03a6a6015c0b12dce7b36b4a1f7205a92dfaa592
+    repo: leanprover-community/lean
 init.ite_simp:
   mathlib4_file: Mathlib/Init/IteSimp.lean
   mathlib4_pr: 3368
