@@ -4637,7 +4637,19 @@ analysis.inner_product_space.linear_pmap:
     commit: 8b981918a93bc45a8600de608cde7944a80d92b9
     repo: leanprover-community/mathlib
 analysis.inner_product_space.of_norm:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/Analysis/InnerProductSpace/OfNorm.lean
+  mathlib4_pr: 5885
   ported: false
+  source:
+    commit: baa88307f3e699fa7054ef04ec79fa4f056169cb
+    repo: leanprover-community/mathlib
 analysis.inner_product_space.orientation:
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/Orientation.lean
   mathlib4_pr: 4503
