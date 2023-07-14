@@ -12355,7 +12355,7 @@ data.set.intervals.proj_Icc:
   mathlib4_pr: 1051
   ported: true
   source:
-    commit: 42e9a1fd3a99e10f82830349ba7f4f10e8961c2a
+    commit: 4e24c4bfcff371c71f7ba22050308aa17815626c
     repo: leanprover-community/mathlib
 data.set.intervals.surj_on:
   mathlib4_file: Mathlib/Data/Set/Intervals/SurjOn.lean
