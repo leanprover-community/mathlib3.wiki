@@ -6469,13 +6469,6 @@ category_theory.functor.currying:
   source:
     commit: 369525b73f229ccd76a6ec0e0e0bf2be57599768
     repo: leanprover-community/mathlib
-category_theory.functor.default:
-  mathlib4_file: Mathlib/CategoryTheory/Functor/Default.lean
-  mathlib4_pr: 822
-  ported: true
-  source:
-    commit: afad8e438d03f9d89da2914aa06cb4964ba87a18
-    repo: leanprover-community/mathlib
 category_theory.functor.epi_mono:
   mathlib4_file: Mathlib/CategoryTheory/Functor/EpiMono.lean
   mathlib4_pr: 2331
