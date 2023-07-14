@@ -12353,13 +12353,6 @@ data.set.intervals.pi:
 data.set.intervals.proj_Icc:
   mathlib4_file: Mathlib/Data/Set/Intervals/ProjIcc.lean
   mathlib4_pr: 1051
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5829
   ported: true
   source:
     commit: 42e9a1fd3a99e10f82830349ba7f4f10e8961c2a
