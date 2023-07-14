@@ -1129,6 +1129,8 @@ algebra.group.defs:
       name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E35DA4
+      name: forward-port-placeholder
     num: 862
   ported: true
   source:
@@ -1910,6 +1912,8 @@ algebra.module.localized_module:
       name: mathlib3-pair
     - color: 4EC2C4
       name: new-feature
+    - color: E35DA4
+      name: forward-port-placeholder
     num: 5766
   ported: true
   source:
@@ -3907,8 +3911,6 @@ analysis.calculus.fderiv.mul:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 5889
   ported: true
   source:
@@ -5281,8 +5283,6 @@ analysis.normed_space.spectrum:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 5889
   ported: true
   source:
@@ -15435,6 +15435,8 @@ linear_algebra.tensor_product:
       name: mathlib3-pair
     - color: 4EC2C4
       name: new-feature
+    - color: E35DA4
+      name: forward-port-placeholder
     num: 5766
   ported: true
   source:
