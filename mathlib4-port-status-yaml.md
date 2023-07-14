@@ -10200,7 +10200,7 @@ data.is_R_or_C.basic:
   mathlib4_pr: 3654
   ported: true
   source:
-    commit: 48fb5b5280e7c81672afc9524185ae994553ebf4
+    commit: baa88307f3e699fa7054ef04ec79fa4f056169cb
     repo: leanprover-community/mathlib
 data.is_R_or_C.lemmas:
   mathlib4_file: Mathlib/Data/IsROrC/Lemmas.lean
