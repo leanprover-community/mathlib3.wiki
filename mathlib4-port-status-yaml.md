@@ -9122,6 +9122,8 @@ data.buffer.basic:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: acff3f
+      name: easy
     - color: D4C5F9
       name: mathlib3-pair
     num: 5894
@@ -9983,6 +9985,15 @@ data.fun_like.fintype:
 data.hash_map:
   mathlib4_file: Mathlib/Data/HashMap.lean
   mathlib4_pr: 526
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: acff3f
+      name: easy
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5895
   ported: true
   source:
     commit: 2220b0cbab795e73674b8191170b0cc68c6b54a8
