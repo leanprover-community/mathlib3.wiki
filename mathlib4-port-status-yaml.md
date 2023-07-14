@@ -3908,6 +3908,15 @@ analysis.calculus.fderiv.linear:
 analysis.calculus.fderiv.mul:
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Mul.lean
   mathlib4_pr: 4241
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5889
   ported: true
   source:
     commit: e3fb84046afd187b710170887195d50bada934ee
@@ -5273,6 +5282,15 @@ analysis.normed_space.riesz_lemma:
 analysis.normed_space.spectrum:
   mathlib4_file: Mathlib/Analysis/NormedSpace/Spectrum.lean
   mathlib4_pr: 4946
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5889
   ported: true
   source:
     commit: 58a272265b5e05f258161260dd2c5d247213cbd3
