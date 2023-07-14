@@ -3087,7 +3087,19 @@ algebraic_geometry.morphisms.basic:
     commit: 434e2fd21c1900747afc6d13d8be7f4eedba7218
     repo: leanprover-community/mathlib
 algebraic_geometry.morphisms.finite_type:
+  labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/AlgebraicGeometry/Morphisms/FiniteType.lean
+  mathlib4_pr: 5913
   ported: false
+  source:
+    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
+    repo: leanprover-community/mathlib
 algebraic_geometry.morphisms.open_immersion:
   mathlib4_file: Mathlib/AlgebraicGeometry/Morphisms/OpenImmersion.lean
   mathlib4_pr: 5638
@@ -3120,12 +3132,14 @@ algebraic_geometry.morphisms.quasi_separated:
     repo: leanprover-community/mathlib
 algebraic_geometry.morphisms.ring_hom_properties:
   labels:
-  - color: cc317c
-    name: help-wanted
+  - color: 1d76db
+    name: blocked-by-other-PR
+  - color: ffee44
+    name: awaiting-review
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicGeometry/Morphisms/RingHomProperties.lean
-  mathlib4_pr: 5663
+  mathlib4_pr: 5913
   ported: false
   source:
     commit: d39590fc8728fbf6743249802486f8c91ffe07bc
