@@ -1575,10 +1575,12 @@ algebra.homology.local_cohomology:
   mathlib4_pr: 4749
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 5749
   ported: true
   source:
