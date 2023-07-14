@@ -13459,6 +13459,13 @@ geometry.manifold.vector_bundle.fiberwise_linear:
 geometry.manifold.vector_bundle.hom:
   mathlib4_file: Mathlib/Geometry/Manifold/VectorBundle/Hom.lean
   mathlib4_pr: 5727
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5905
   ported: true
   source:
     commit: e473c3198bb41f68560cab68a0529c854b618833
