@@ -1172,6 +1172,15 @@ algebra.group.pi:
 algebra.group.prod:
   mathlib4_file: Mathlib/Algebra/Group/Prod.lean
   mathlib4_pr: 968
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5887
   ported: true
   source:
     commit: cf9386b56953fb40904843af98b7a80757bbe7f9
@@ -2805,6 +2814,15 @@ algebra.ring.pi:
 algebra.ring.prod:
   mathlib4_file: Mathlib/Algebra/Ring/Prod.lean
   mathlib4_pr: 1229
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5887
   ported: true
   source:
     commit: 207cfac9fcd06138865b5d04f7091e46d9320432
@@ -15188,6 +15206,15 @@ linear_algebra.pi_tensor_product:
 linear_algebra.prod:
   mathlib4_file: Mathlib/LinearAlgebra/Prod.lean
   mathlib4_pr: 2415
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5887
   ported: true
   source:
     commit: bd9851ca476957ea4549eb19b40e7b5ade9428cc
@@ -15449,6 +15476,15 @@ logic.equiv.array:
 logic.equiv.basic:
   mathlib4_file: Mathlib/Logic/Equiv/Basic.lean
   mathlib4_pr: 631
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5887
   ported: true
   source:
     commit: d2d8742b0c21426362a9dacebc6005db895ca963
