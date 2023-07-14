@@ -6472,15 +6472,6 @@ category_theory.functor.currying:
 category_theory.functor.default:
   mathlib4_file: Mathlib/CategoryTheory/Functor/Default.lean
   mathlib4_pr: 822
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: acff3f
-      name: easy
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5902
   ported: true
   source:
     commit: afad8e438d03f9d89da2914aa06cb4964ba87a18
