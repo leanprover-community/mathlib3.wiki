@@ -4642,8 +4642,6 @@ analysis.inner_product_space.of_norm:
     name: delegated
   - color: 006B75
     name: mathlib-port
-  - color: E96E5B
-    name: awaiting-CI
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/OfNorm.lean
   mathlib4_pr: 5885
   ported: false
