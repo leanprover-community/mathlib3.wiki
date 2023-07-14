@@ -3105,6 +3105,15 @@ algebraic_geometry.morphisms.quasi_compact:
 algebraic_geometry.morphisms.quasi_separated:
   mathlib4_file: Mathlib/AlgebraicGeometry/Morphisms/QuasiSeparated.lean
   mathlib4_pr: 5691
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: acff3f
+      name: easy
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5907
   ported: true
   source:
     commit: 13361559d66b84f80b6d5a1c4a26aa5054766725
