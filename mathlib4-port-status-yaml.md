@@ -9449,8 +9449,6 @@ data.finset.basic:
   mathlib4_pr: 429
   mathlib4_sync_prs:
   - labels:
-    - color: cc317c
-      name: help-wanted
     - color: ffee44
       name: awaiting-review
     - color: D4C5F9
@@ -10295,8 +10293,6 @@ data.list.dedup:
   mathlib4_pr: 1460
   mathlib4_sync_prs:
   - labels:
-    - color: cc317c
-      name: help-wanted
     - color: ffee44
       name: awaiting-review
     - color: D4C5F9
