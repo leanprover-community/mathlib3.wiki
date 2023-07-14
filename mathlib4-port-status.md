@@ -688,7 +688,7 @@ analysis.inner_product_space.gram_schmidt_ortho: Yes mathlib4#4473 1a4df69ca1a9a
 analysis.inner_product_space.l2_space: Yes mathlib4#4555 46b633fd842bef9469441c0209906f6dddd2b4f5
 analysis.inner_product_space.lax_milgram: Yes mathlib4#4415 46b633fd842bef9469441c0209906f6dddd2b4f5
 analysis.inner_product_space.linear_pmap: Yes mathlib4#5523 8b981918a93bc45a8600de608cde7944a80d92b9
-analysis.inner_product_space.of_norm: No mathlib4#5885 baa88307f3e699fa7054ef04ec79fa4f056169cb
+analysis.inner_product_space.of_norm: Yes mathlib4#5885 baa88307f3e699fa7054ef04ec79fa4f056169cb
 analysis.inner_product_space.orientation: Yes mathlib4#4503 bd65478311e4dfd41f48bf38c7e3b02fb75d0163
 analysis.inner_product_space.orthogonal: Yes mathlib4#4363 f0c8bf9245297a541f468be517f1bde6195105e9
 analysis.inner_product_space.pi_L2: Yes mathlib4#4420 13bce9a6b6c44f6b4c91ac1c1d2a816e2533d395

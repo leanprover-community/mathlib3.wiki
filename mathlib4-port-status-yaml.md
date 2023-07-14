@@ -4637,14 +4637,9 @@ analysis.inner_product_space.linear_pmap:
     commit: 8b981918a93bc45a8600de608cde7944a80d92b9
     repo: leanprover-community/mathlib
 analysis.inner_product_space.of_norm:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/Analysis/InnerProductSpace/OfNorm.lean
   mathlib4_pr: 5885
-  ported: false
+  ported: true
   source:
     commit: baa88307f3e699fa7054ef04ec79fa4f056169cb
     repo: leanprover-community/mathlib
