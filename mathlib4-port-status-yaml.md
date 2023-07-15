@@ -3133,16 +3133,9 @@ algebraic_geometry.morphisms.quasi_separated:
     commit: 13361559d66b84f80b6d5a1c4a26aa5054766725
     repo: leanprover-community/mathlib
 algebraic_geometry.morphisms.ring_hom_properties:
-  labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicGeometry/Morphisms/RingHomProperties.lean
-  mathlib4_pr: 5913
-  ported: false
+  mathlib4_pr: 5663
+  ported: true
   source:
     commit: d39590fc8728fbf6743249802486f8c91ffe07bc
     repo: leanprover-community/mathlib
