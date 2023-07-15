@@ -13205,8 +13205,8 @@ geometry.euclidean.circumcenter:
     commit: 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
     repo: leanprover-community/mathlib
 geometry.euclidean.inversion:
-  mathlib4_file: Mathlib/Geometry/Euclidean/Inversion.lean
-  mathlib4_pr: 4375
+  mathlib4_file: Mathlib/Geometry/Euclidean/Inversion/Basic.lean
+  mathlib4_pr: 5868
   ported: true
   source:
     commit: 46b633fd842bef9469441c0209906f6dddd2b4f5
