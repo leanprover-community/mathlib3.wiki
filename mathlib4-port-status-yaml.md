@@ -957,6 +957,8 @@ algebra.euclidean_domain.instances:
   source:
     commit: e1bccd6e40ae78370f01659715d3c948716e3b7e
     repo: leanprover-community/mathlib
+algebra.expr:
+  ported: false
 algebra.field.basic:
   mathlib4_file: Mathlib/Algebra/Field/Basic.lean
   mathlib4_pr: 975
@@ -10543,6 +10545,8 @@ data.list.zip:
   source:
     commit: 134625f523e737f650a6ea7f0c82a6177e45e622
     repo: leanprover-community/mathlib
+data.matrix.auto:
+  ported: false
 data.matrix.basic:
   mathlib4_file: Mathlib/Data/Matrix/Basic.lean
   mathlib4_pr: 2960

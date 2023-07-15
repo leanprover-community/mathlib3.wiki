@@ -173,6 +173,7 @@ algebra.dual_quaternion: Yes mathlib4#4225 536c256e5de12c1dc0352b6b60b44f3c6c5ef
 algebra.euclidean_domain.basic: Yes mathlib4#919 bf9bbbcf0c1c1ead18280b0d010e417b10abb1b6
 algebra.euclidean_domain.defs: Yes mathlib4#871 ee7b9f9a9ac2a8d9f04ea39bbfe6b1a3be053b38
 algebra.euclidean_domain.instances: Yes mathlib4#959 e1bccd6e40ae78370f01659715d3c948716e3b7e
+algebra.expr: 'No'
 algebra.field.basic: Yes mathlib4#975 05101c3df9d9cfe9430edc205860c79b6d660102
 algebra.field.defs: Yes mathlib4#668 2651125b48fc5c170ab1111afd0817c903b1fc6c
 algebra.field.opposite: Yes mathlib4#1049 76de8ae01554c3b37d66544866659ff174e66e1f
@@ -1520,6 +1521,7 @@ data.list.sublists: Yes mathlib4#1494 ccad6d5093bd2f5c6ca621fc74674cce51355af6
 data.list.tfae: Yes mathlib4#1354 5a3e819569b0f12cbec59d740a2613018e7b8eec
 data.list.to_finsupp: Yes mathlib4#3350 06a655b5fcfbda03502f9158bbf6c0f1400886f9
 data.list.zip: Yes mathlib4#1416 134625f523e737f650a6ea7f0c82a6177e45e622
+data.matrix.auto: 'No'
 data.matrix.basic: Yes mathlib4#2960 eba5bb3155cab51d80af00e8d7d69fa271b1302b
 data.matrix.basis: Yes mathlib4#3243 320df450e9abeb5fc6417971e75acb6ae8bc3794
 data.matrix.block: Yes mathlib4#3232 c060baa79af5ca092c54b8bf04f0f10592f59489
