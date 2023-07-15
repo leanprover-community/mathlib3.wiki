@@ -3089,17 +3089,7 @@ algebraic_geometry.morphisms.basic:
     commit: 434e2fd21c1900747afc6d13d8be7f4eedba7218
     repo: leanprover-community/mathlib
 algebraic_geometry.morphisms.finite_type:
-  labels:
-  - color: bfd4f2
-    name: delegated
-  - color: 006B75
-    name: mathlib-port
-  mathlib4_file: Mathlib/AlgebraicGeometry/Morphisms/FiniteType.lean
-  mathlib4_pr: 5913
   ported: false
-  source:
-    commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
-    repo: leanprover-community/mathlib
 algebraic_geometry.morphisms.open_immersion:
   mathlib4_file: Mathlib/AlgebraicGeometry/Morphisms/OpenImmersion.lean
   mathlib4_pr: 5638
