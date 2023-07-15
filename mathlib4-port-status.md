@@ -173,7 +173,7 @@ algebra.dual_quaternion: Yes mathlib4#4225 536c256e5de12c1dc0352b6b60b44f3c6c5ef
 algebra.euclidean_domain.basic: Yes mathlib4#919 bf9bbbcf0c1c1ead18280b0d010e417b10abb1b6
 algebra.euclidean_domain.defs: Yes mathlib4#871 ee7b9f9a9ac2a8d9f04ea39bbfe6b1a3be053b38
 algebra.euclidean_domain.instances: Yes mathlib4#959 e1bccd6e40ae78370f01659715d3c948716e3b7e
-algebra.expr: No mathlib4#5925 6b711d2ba5d470c040677ddda0c26b0d72283886
+algebra.expr: No mathlib4#5926 6b711d2ba5d470c040677ddda0c26b0d72283886
 algebra.field.basic: Yes mathlib4#975 05101c3df9d9cfe9430edc205860c79b6d660102
 algebra.field.defs: Yes mathlib4#668 2651125b48fc5c170ab1111afd0817c903b1fc6c
 algebra.field.opposite: Yes mathlib4#1049 76de8ae01554c3b37d66544866659ff174e66e1f

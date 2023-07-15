@@ -959,14 +959,16 @@ algebra.euclidean_domain.instances:
     repo: leanprover-community/mathlib
 algebra.expr:
   labels:
+  - color: 1d76db
+    name: blocked-by-other-PR
   - color: ffee44
     name: awaiting-review
   - color: 006B75
     name: mathlib-port
-  - color: 33DBEC
-    name: meta
+  - color: E96E5B
+    name: awaiting-CI
   mathlib4_file: Mathlib/Algebra/Expr.lean
-  mathlib4_pr: 5925
+  mathlib4_pr: 5926
   ported: false
   source:
     commit: 6b711d2ba5d470c040677ddda0c26b0d72283886
