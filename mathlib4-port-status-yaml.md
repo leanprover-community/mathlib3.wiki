@@ -3090,8 +3090,6 @@ algebraic_geometry.morphisms.basic:
     repo: leanprover-community/mathlib
 algebraic_geometry.morphisms.finite_type:
   labels:
-  - color: 1d76db
-    name: blocked-by-other-PR
   - color: bfd4f2
     name: delegated
   - color: 006B75
