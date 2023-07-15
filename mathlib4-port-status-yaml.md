@@ -3090,8 +3090,8 @@ algebraic_geometry.morphisms.finite_type:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicGeometry/Morphisms/FiniteType.lean
@@ -3134,8 +3134,8 @@ algebraic_geometry.morphisms.ring_hom_properties:
   labels:
   - color: 1d76db
     name: blocked-by-other-PR
-  - color: ffee44
-    name: awaiting-review
+  - color: bfd4f2
+    name: delegated
   - color: 006B75
     name: mathlib-port
   mathlib4_file: Mathlib/AlgebraicGeometry/Morphisms/RingHomProperties.lean
