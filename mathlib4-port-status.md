@@ -2063,6 +2063,7 @@ imo.imo2020_q2: Yes mathlib4#5135 5f25c089cb34db4db112556f23c50d12da81b297
 imo.imo2021_q1: Yes mathlib4#5221 308826471968962c6b59c7ff82a22757386603e3
 information_theory.hamming: Yes mathlib4#2891 17ef379e997badd73e5eabb4d38f11919ab3c4b3
 init.algebra.classes: Yes mathlib4#476 _
+init.algebra.functions: Yes mathlib4#45 _
 init.algebra.order: Yes mathlib4#35 _
 init.control.lawful: Yes mathlib4#4999 _
 init.data.int.bitwise: Yes mathlib4#1159 _

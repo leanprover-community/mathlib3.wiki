@@ -14346,6 +14346,13 @@ init.algebra.classes:
   source:
     commit: 31f3a46d7c18d6b2255a72df4f9d62644145d83b
     repo: leanprover-community/lean
+init.algebra.functions:
+  mathlib4_file: Mathlib/Init/Algebra/Functions.lean
+  mathlib4_pr: 45
+  ported: true
+  source:
+    commit: c2bcdbcbe741ed37c361a30d38e179182b989f76
+    repo: leanprover-community/lean
 init.algebra.order:
   mathlib4_file: Mathlib/Init/Algebra/Order.lean
   mathlib4_pr: 35
