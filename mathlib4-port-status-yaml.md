@@ -14341,6 +14341,13 @@ information_theory.hamming:
   source:
     commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
     repo: leanprover-community/mathlib
+init.algebra.classes:
+  mathlib4_file: Mathlib/Init/Algebra/Classes.lean
+  mathlib4_pr: 476
+  ported: true
+  source:
+    commit: 31f3a46d7c18d6b2255a72df4f9d62644145d83b
+    repo: leanprover-community/lean
 init.algebra.order:
   mathlib4_file: Mathlib/Init/Algebra/Order.lean
   mathlib4_pr: 35
