@@ -10537,14 +10537,9 @@ data.list.zip:
     commit: 134625f523e737f650a6ea7f0c82a6177e45e622
     repo: leanprover-community/mathlib
 data.matrix.auto:
-  labels:
-  - color: 006B75
-    name: mathlib-port
-  - color: 06e039
-    name: ready-to-merge
   mathlib4_file: Mathlib/Data/Matrix/Auto.lean
   mathlib4_pr: 5926
-  ported: false
+  ported: true
   source:
     commit: 6b711d2ba5d470c040677ddda0c26b0d72283886
     repo: leanprover-community/mathlib
