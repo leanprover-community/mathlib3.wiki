@@ -11902,7 +11902,17 @@ data.rat.lemmas:
     commit: 550b58538991c8977703fdeb7c9d51a5aa27df11
     repo: leanprover-community/mathlib
 data.rat.meta_defs:
+  labels:
+  - color: e899cd
+    name: WIP
+  - color: 006B75
+    name: mathlib-port
+  mathlib4_file: Mathlib/Data/Rat/MetaDefs.lean
+  mathlib4_pr: 5934
   ported: false
+  source:
+    commit: c18a48e9f71115845326e03443913f0c3694c153
+    repo: leanprover-community/mathlib
 data.rat.nnrat:
   mathlib4_file: Mathlib/Data/Rat/NNRat.lean
   mathlib4_pr: 2392
