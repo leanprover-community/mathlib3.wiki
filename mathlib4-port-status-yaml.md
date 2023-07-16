@@ -1902,15 +1902,6 @@ algebra.module.linear_map:
 algebra.module.localized_module:
   mathlib4_file: Mathlib/Algebra/Module/LocalizedModule.lean
   mathlib4_pr: 3993
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: D4C5F9
-      name: mathlib3-pair
-    - color: 4EC2C4
-      name: new-feature
-    num: 5766
   ported: true
   source:
     commit: 831c494092374cfe9f50591ed0ac81a25efc5b86
@@ -15301,15 +15292,6 @@ linear_algebra.tensor_power:
 linear_algebra.tensor_product:
   mathlib4_file: Mathlib/LinearAlgebra/TensorProduct.lean
   mathlib4_pr: 2539
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: D4C5F9
-      name: mathlib3-pair
-    - color: 4EC2C4
-      name: new-feature
-    num: 5766
   ported: true
   source:
     commit: b0c712376e4ef44c53c3b872157ef44dfe9f9599
