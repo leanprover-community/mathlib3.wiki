@@ -9144,6 +9144,13 @@ data.dfinsupp.basic:
 data.dfinsupp.interval:
   mathlib4_file: Mathlib/Data/DFinsupp/Interval.lean
   mathlib4_pr: 5822
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5946
   ported: true
   source:
     commit: 98e83c3d541c77cdb7da20d79611a780ff8e7d90
@@ -9158,6 +9165,13 @@ data.dfinsupp.lex:
 data.dfinsupp.multiset:
   mathlib4_file: Mathlib/Data/DFinsupp/Multiset.lean
   mathlib4_pr: 5822
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5946
   ported: true
   source:
     commit: 740acc0e6f9adf4423f92a485d0456fc271482da
@@ -9172,6 +9186,13 @@ data.dfinsupp.ne_locus:
 data.dfinsupp.order:
   mathlib4_file: Mathlib/Data/DFinsupp/Order.lean
   mathlib4_pr: 5822
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5946
   ported: true
   source:
     commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
@@ -9242,6 +9263,13 @@ data.fin.fin2:
 data.fin.interval:
   mathlib4_file: Mathlib/Data/Fin/Interval.lean
   mathlib4_pr: 1846
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5946
   ported: true
   source:
     commit: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
@@ -9403,6 +9431,13 @@ data.finset.interval:
 data.finset.lattice:
   mathlib4_file: Mathlib/Data/Finset/Lattice.lean
   mathlib4_pr: 1606
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5946
   ported: true
   source:
     commit: 2d44d6823a96f9c79b7d1ab185918377be663424
@@ -9613,6 +9648,13 @@ data.finsupp.indicator:
 data.finsupp.interval:
   mathlib4_file: Mathlib/Data/Finsupp/Interval.lean
   mathlib4_pr: 2151
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5946
   ported: true
   source:
     commit: 0a0ec35061ed9960bf0e7ffb0335f44447b58977
@@ -9641,6 +9683,13 @@ data.finsupp.ne_locus:
 data.finsupp.order:
   mathlib4_file: Mathlib/Data/Finsupp/Order.lean
   mathlib4_pr: 1891
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5946
   ported: true
   source:
     commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
@@ -9984,6 +10033,13 @@ data.int.gcd:
 data.int.interval:
   mathlib4_file: Mathlib/Data/Int/Interval.lean
   mathlib4_pr: 1869
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5946
   ported: true
   source:
     commit: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
@@ -10572,6 +10628,13 @@ data.multiset.functor:
 data.multiset.interval:
   mathlib4_file: Mathlib/Data/Multiset/Interval.lean
   mathlib4_pr: 2373
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5946
   ported: true
   source:
     commit: e97cf15cd1aec9bd5c193b2ffac5a6dc9118912b
@@ -10992,6 +11055,13 @@ data.nat.hyperoperation:
 data.nat.interval:
   mathlib4_file: Mathlib/Data/Nat/Interval.lean
   mathlib4_pr: 1838
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5946
   ported: true
   source:
     commit: e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
@@ -11314,6 +11384,13 @@ data.pi.algebra:
 data.pi.interval:
   mathlib4_file: Mathlib/Data/Pi/Interval.lean
   mathlib4_pr: 2177
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5946
   ported: true
   source:
     commit: d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
@@ -11356,6 +11433,13 @@ data.pnat.find:
 data.pnat.interval:
   mathlib4_file: Mathlib/Data/PNat/Interval.lean
   mathlib4_pr: 1894
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5946
   ported: true
   source:
     commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
@@ -17862,6 +17946,13 @@ order.liminf_limsup:
 order.locally_finite:
   mathlib4_file: Mathlib/Order/LocallyFinite.lean
   mathlib4_pr: 1754
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5946
   ported: true
   source:
     commit: 2445c98ae4b87eabebdde552593519b9b6dc350c
