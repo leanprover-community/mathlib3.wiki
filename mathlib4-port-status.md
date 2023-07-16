@@ -1369,7 +1369,7 @@ data.finite.card: Yes mathlib4#2183 3ff3f2d6a3118b8711063de7111a0d77a53219a8
 data.finite.defs: Yes mathlib4#698 a148d797a1094ab554ad4183a4ad6f130358ef64
 data.finite.set: Yes mathlib4#1685 509de852e1de55e1efa8eacfa11df0823f26f226
 data.finmap: Yes mathlib4#1591 cea83e192eae2d368ab2b500a0975667da42c920
-data.finset.basic: Yes mathlib4#429 eba7871095e834365616b5e43c8c7bb0b37058d0
+data.finset.basic: Yes mathlib4#429 d9e96a3e3e0894e93e10aff5244f4c96655bac1c
 data.finset.card: Yes mathlib4#1589 9003f28797c0664a49e4179487267c494477d853
 data.finset.fin: Yes mathlib4#1597 9003f28797c0664a49e4179487267c494477d853
 data.finset.finsupp: Yes mathlib4#1990 59694bd07f0a39c5beccba34bd9f413a160782bf
@@ -1486,7 +1486,7 @@ data.list.big_operators.lemmas: Yes mathlib4#1423 f694c7dead66f5d4c80f446c796a5a
 data.list.chain: Yes mathlib4#433 dd71334db81d0bd444af1ee339a29298bef40734
 data.list.count: Yes mathlib4#1410 47adfab39a11a072db552f47594bf8ed2cf8a722
 data.list.cycle: Yes mathlib4#1642 7413128c3bcb3b0818e3e18720abc9ea3100fb49
-data.list.dedup: Yes mathlib4#1460 f694c7dead66f5d4c80f446c796a5aad14707f0e
+data.list.dedup: Yes mathlib4#1460 d9e96a3e3e0894e93e10aff5244f4c96655bac1c
 data.list.defs: Yes mathlib4#112 d2d8742b0c21426362a9dacebc6005db895ca963
 data.list.destutter: Yes mathlib4#1466 7b78d1776212a91ecc94cf601f83bdcc46b04213
 data.list.duplicate: Yes mathlib4#1465 f694c7dead66f5d4c80f446c796a5aad14707f0e

@@ -9456,16 +9456,9 @@ data.finmap:
 data.finset.basic:
   mathlib4_file: Mathlib/Data/Finset/Basic.lean
   mathlib4_pr: 429
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5893
   ported: true
   source:
-    commit: eba7871095e834365616b5e43c8c7bb0b37058d0
+    commit: d9e96a3e3e0894e93e10aff5244f4c96655bac1c
     repo: leanprover-community/mathlib
 data.finset.card:
   mathlib4_file: Mathlib/Data/Finset/Card.lean
@@ -10291,16 +10284,9 @@ data.list.cycle:
 data.list.dedup:
   mathlib4_file: Mathlib/Data/List/Dedup.lean
   mathlib4_pr: 1460
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5893
   ported: true
   source:
-    commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
+    commit: d9e96a3e3e0894e93e10aff5244f4c96655bac1c
     repo: leanprover-community/mathlib
 data.list.defs:
   mathlib4_file: Mathlib/Data/List/Defs.lean
