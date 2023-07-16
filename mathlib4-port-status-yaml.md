@@ -1910,8 +1910,6 @@ algebra.module.localized_module:
       name: mathlib3-pair
     - color: 4EC2C4
       name: new-feature
-    - color: E35DA4
-      name: forward-port-placeholder
     num: 5766
   ported: true
   source:
@@ -15311,8 +15309,6 @@ linear_algebra.tensor_product:
       name: mathlib3-pair
     - color: 4EC2C4
       name: new-feature
-    - color: E35DA4
-      name: forward-port-placeholder
     num: 5766
   ported: true
   source:
