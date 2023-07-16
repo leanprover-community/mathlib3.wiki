@@ -11736,6 +11736,15 @@ data.polynomial.unit_trinomial:
 data.prod.basic:
   mathlib4_file: Mathlib/Data/Prod/Basic.lean
   mathlib4_pr: 545
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5936
   ported: true
   source:
     commit: 48fb5b5280e7c81672afc9524185ae994553ebf4
@@ -12893,6 +12902,15 @@ dynamics.omega_limit:
 dynamics.periodic_pts:
   mathlib4_file: Mathlib/Dynamics/PeriodicPts.lean
   mathlib4_pr: 1887
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5936
   ported: true
   source:
     commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
@@ -13789,6 +13807,15 @@ group_theory.noncomm_pi_coprod:
 group_theory.order_of_element:
   mathlib4_file: Mathlib/GroupTheory/OrderOfElement.lean
   mathlib4_pr: 2279
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5936
   ported: true
   source:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
