@@ -11742,8 +11742,6 @@ data.prod.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 5936
   ported: true
   source:
@@ -12908,8 +12906,6 @@ dynamics.periodic_pts:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 5936
   ported: true
   source:
@@ -13813,8 +13809,6 @@ group_theory.order_of_element:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 5936
   ported: true
   source:
