@@ -11936,10 +11936,12 @@ data.real.ennreal:
   mathlib4_pr: 2388
   mathlib4_sync_prs:
   - labels:
-    - color: f9d0c4
-      name: awaiting-author
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 5810
   ported: true
   source:
@@ -16070,10 +16072,12 @@ measure_theory.integral.average:
   mathlib4_pr: 4709
   mathlib4_sync_prs:
   - labels:
-    - color: f9d0c4
-      name: awaiting-author
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 5810
   ported: true
   source:
@@ -16161,10 +16165,12 @@ measure_theory.integral.lebesgue:
   mathlib4_pr: 4058
   mathlib4_sync_prs:
   - labels:
-    - color: f9d0c4
-      name: awaiting-author
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 5810
   ported: true
   source:
@@ -16245,10 +16251,12 @@ measure_theory.measurable_space:
   mathlib4_pr: 2174
   mathlib4_sync_prs:
   - labels:
-    - color: f9d0c4
-      name: awaiting-author
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 5810
   ported: true
   source:
@@ -16392,10 +16400,12 @@ measure_theory.measure.measure_space_def:
   mathlib4_pr: 3325
   mathlib4_sync_prs:
   - labels:
-    - color: f9d0c4
-      name: awaiting-author
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 5810
   ported: true
   source:
@@ -18216,10 +18226,12 @@ probability.density:
   mathlib4_pr: 4962
   mathlib4_sync_prs:
   - labels:
-    - color: f9d0c4
-      name: awaiting-author
+    - color: ffee44
+      name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 5810
   ported: true
   source:
