@@ -1183,8 +1183,8 @@ algebra.group.prod:
   mathlib4_pr: 968
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5887
@@ -2818,8 +2818,8 @@ algebra.ring.prod:
   mathlib4_pr: 1229
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5887
@@ -3119,8 +3119,8 @@ algebraic_geometry.morphisms.quasi_separated:
   mathlib4_pr: 5691
   mathlib4_sync_prs:
   - labels:
-    - color: 06e039
-      name: ready-to-merge
+    - color: ffee44
+      name: awaiting-review
     - color: acff3f
       name: easy
     - color: D4C5F9
@@ -9979,8 +9979,8 @@ data.hash_map:
   mathlib4_pr: 526
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: acff3f
       name: easy
     - color: D4C5F9
@@ -15296,8 +15296,8 @@ linear_algebra.prod:
   mathlib4_pr: 2415
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5887
@@ -15566,8 +15566,8 @@ logic.equiv.basic:
   mathlib4_pr: 631
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5887
