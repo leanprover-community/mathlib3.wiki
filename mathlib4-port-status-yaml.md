@@ -3123,8 +3123,8 @@ algebraic_geometry.morphisms.quasi_separated:
   mathlib4_pr: 5691
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: f9d0c4
+      name: awaiting-author
     - color: acff3f
       name: easy
     - color: D4C5F9
@@ -3923,8 +3923,8 @@ analysis.calculus.fderiv.mul:
   mathlib4_pr: 4241
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5889
@@ -5295,8 +5295,8 @@ analysis.normed_space.spectrum:
   mathlib4_pr: 4946
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5889
@@ -9120,8 +9120,8 @@ data.buffer.basic:
   mathlib4_pr: 5848
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: acff3f
       name: easy
     - color: D4C5F9
@@ -20852,10 +20852,10 @@ topology.category.Profinite.cofiltered_limit:
   mathlib4_pr: 4889
   mathlib4_sync_prs:
   - labels:
+    - color: f9d0c4
+      name: awaiting-author
     - color: bfd4f2
       name: delegated
-    - color: 06e039
-      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4985
@@ -20919,10 +20919,10 @@ topology.category.Top.limits.konig:
   mathlib4_pr: 4089
   mathlib4_sync_prs:
   - labels:
+    - color: f9d0c4
+      name: awaiting-author
     - color: bfd4f2
       name: delegated
-    - color: 06e039
-      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4985
