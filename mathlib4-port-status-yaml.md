@@ -3117,18 +3117,9 @@ algebraic_geometry.morphisms.quasi_compact:
 algebraic_geometry.morphisms.quasi_separated:
   mathlib4_file: Mathlib/AlgebraicGeometry/Morphisms/QuasiSeparated.lean
   mathlib4_pr: 5691
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: acff3f
-      name: easy
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5907
   ported: true
   source:
-    commit: 13361559d66b84f80b6d5a1c4a26aa5054766725
+    commit: 1a51edf13debfcbe223fa06b1cb353b9ed9751cc
     repo: leanprover-community/mathlib
 algebraic_geometry.morphisms.ring_hom_properties:
   mathlib4_file: Mathlib/AlgebraicGeometry/Morphisms/RingHomProperties.lean
@@ -3875,16 +3866,9 @@ analysis.calculus.fderiv.add:
 analysis.calculus.fderiv.basic:
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Basic.lean
   mathlib4_pr: 4132
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5855
   ported: true
   source:
-    commit: 3a69562db5a458db8322b190ec8d9a8bbd8a5b14
+    commit: 41bef4ae1254365bc190aee63b947674d2977f01
     repo: leanprover-community/mathlib
 analysis.calculus.fderiv.bilinear:
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Bilinear.lean
@@ -3917,16 +3901,9 @@ analysis.calculus.fderiv.linear:
 analysis.calculus.fderiv.mul:
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Mul.lean
   mathlib4_pr: 4241
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5889
   ported: true
   source:
-    commit: e3fb84046afd187b710170887195d50bada934ee
+    commit: d608fc5d4e69d4cc21885913fb573a88b0deb521
     repo: leanprover-community/mathlib
 analysis.calculus.fderiv.prod:
   mathlib4_file: Mathlib/Analysis/Calculus/FDeriv/Prod.lean
@@ -4246,16 +4223,9 @@ analysis.constant_speed:
 analysis.convex.basic:
   mathlib4_file: Mathlib/Analysis/Convex/Basic.lean
   mathlib4_pr: 3061
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5854
   ported: true
   source:
-    commit: 9003f28797c0664a49e4179487267c494477d853
+    commit: 92bd7b1ffeb306a89f450bee126ddd8a284c259d
     repo: leanprover-community/mathlib
 analysis.convex.between:
   mathlib4_file: Mathlib/Analysis/Convex/Between.lean
@@ -4292,15 +4262,9 @@ analysis.convex.combination:
     - color: E35DA4
       name: forward-port-placeholder
     num: 3634
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5854
   ported: true
   source:
-    commit: 2de9c37fa71dde2f1c6feff19876dd6a7b1519f0
+    commit: 92bd7b1ffeb306a89f450bee126ddd8a284c259d
     repo: leanprover-community/mathlib
 analysis.convex.complex:
   mathlib4_file: Mathlib/Analysis/Convex/Complex.lean
@@ -4375,16 +4339,9 @@ analysis.convex.gauge:
 analysis.convex.hull:
   mathlib4_file: Mathlib/Analysis/Convex/Hull.lean
   mathlib4_pr: 3147
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5854
   ported: true
   source:
-    commit: a50170a88a47570ed186b809ca754110590f9476
+    commit: 92bd7b1ffeb306a89f450bee126ddd8a284c259d
     repo: leanprover-community/mathlib
 analysis.convex.independent:
   mathlib4_file: Mathlib/Analysis/Convex/Independent.lean
@@ -4897,16 +4854,9 @@ analysis.normed.group.ball_sphere:
 analysis.normed.group.basic:
   mathlib4_file: Mathlib/Analysis/Normed/Group/Basic.lean
   mathlib4_pr: 2736
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5855
   ported: true
   source:
-    commit: 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
+    commit: 41bef4ae1254365bc190aee63b947674d2977f01
     repo: leanprover-community/mathlib
 analysis.normed.group.completion:
   mathlib4_file: Mathlib/Analysis/Normed/Group/Completion.lean
@@ -5107,16 +5057,9 @@ analysis.normed_space.continuous_affine_map:
 analysis.normed_space.continuous_linear_map:
   mathlib4_file: Mathlib/Analysis/NormedSpace/ContinuousLinearMap.lean
   mathlib4_pr: 3381
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5855
   ported: true
   source:
-    commit: 6285167a053ad0990fc88e56c48ccd9fae6550eb
+    commit: 41bef4ae1254365bc190aee63b947674d2977f01
     repo: leanprover-community/mathlib
 analysis.normed_space.dual:
   mathlib4_file: Mathlib/Analysis/NormedSpace/Dual.lean
@@ -5289,16 +5232,9 @@ analysis.normed_space.riesz_lemma:
 analysis.normed_space.spectrum:
   mathlib4_file: Mathlib/Analysis/NormedSpace/Spectrum.lean
   mathlib4_pr: 4946
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5889
   ported: true
   source:
-    commit: 58a272265b5e05f258161260dd2c5d247213cbd3
+    commit: d608fc5d4e69d4cc21885913fb573a88b0deb521
     repo: leanprover-community/mathlib
 analysis.normed_space.star.basic:
   mathlib4_file: Mathlib/Analysis/NormedSpace/Star/Basic.lean
@@ -9114,18 +9050,9 @@ data.buffer.basic:
     should_port: false
   mathlib4_file: Mathlib/Data/Buffer/Basic.lean
   mathlib4_pr: 5848
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: acff3f
-      name: easy
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5894
   ported: true
   source:
-    commit: 2220b0cbab795e73674b8191170b0cc68c6b54a8
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
 data.buffer.parser:
   mathlib4_file: Mathlib/Init/Data/Buffer/Parser.lean
@@ -9326,16 +9253,9 @@ data.erased:
 data.fin.basic:
   mathlib4_file: Mathlib/Data/Fin/Basic.lean
   mathlib4_pr: 84
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5852
   ported: true
   source:
-    commit: 008af8bb14b3ebef7e04ec3b0d63b947dee4d26a
+    commit: 3a2b5524a138b5d0b818b858b516d4ac8a484b03
     repo: leanprover-community/mathlib
 data.fin.fin2:
   mathlib4_file: Mathlib/Data/Fin/Fin2.lean
@@ -9970,18 +9890,9 @@ data.fun_like.fintype:
 data.hash_map:
   mathlib4_file: Mathlib/Data/HashMap.lean
   mathlib4_pr: 526
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: acff3f
-      name: easy
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5895
   ported: true
   source:
-    commit: 2220b0cbab795e73674b8191170b0cc68c6b54a8
+    commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
 data.holor:
   mathlib4_file: Mathlib/Data/Holor.lean
@@ -11722,16 +11633,9 @@ data.polynomial.unit_trinomial:
 data.prod.basic:
   mathlib4_file: Mathlib/Data/Prod/Basic.lean
   mathlib4_pr: 545
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5936
   ported: true
   source:
-    commit: 48fb5b5280e7c81672afc9524185ae994553ebf4
+    commit: d07245fd37786daa997af4f1a73a49fa3b748408
     repo: leanprover-community/mathlib
 data.prod.lex:
   mathlib4_file: Mathlib/Data/Prod/Lex.lean
@@ -12739,16 +12643,9 @@ data.zmod.coprime:
 data.zmod.defs:
   mathlib4_file: Mathlib/Data/ZMod/Defs.lean
   mathlib4_pr: 1713
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5852
   ported: true
   source:
-    commit: 1126441d6bccf98c81214a0780c73d499f6721fe
+    commit: 3a2b5524a138b5d0b818b858b516d4ac8a484b03
     repo: leanprover-community/mathlib
 data.zmod.parity:
   mathlib4_file: Mathlib/Data/ZMod/Parity.lean
@@ -12886,16 +12783,9 @@ dynamics.omega_limit:
 dynamics.periodic_pts:
   mathlib4_file: Mathlib/Dynamics/PeriodicPts.lean
   mathlib4_pr: 1887
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5936
   ported: true
   source:
-    commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+    commit: d07245fd37786daa997af4f1a73a49fa3b748408
     repo: leanprover-community/mathlib
 examples.mersenne_primes:
   mathlib4_file: Archive/Examples/MersennePrimes.lean
@@ -13789,16 +13679,9 @@ group_theory.noncomm_pi_coprod:
 group_theory.order_of_element:
   mathlib4_file: Mathlib/GroupTheory/OrderOfElement.lean
   mathlib4_pr: 2279
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5936
   ported: true
   source:
-    commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
+    commit: d07245fd37786daa997af4f1a73a49fa3b748408
     repo: leanprover-community/mathlib
 group_theory.p_group:
   mathlib4_file: Mathlib/GroupTheory/PGroup.lean
@@ -16487,16 +16370,9 @@ measure_theory.measure.haar.normed_space:
 measure_theory.measure.haar.of_basis:
   mathlib4_file: Mathlib/MeasureTheory/Measure/Haar/OfBasis.lean
   mathlib4_pr: 4523
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5854
   ported: true
   source:
-    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    commit: 92bd7b1ffeb306a89f450bee126ddd8a284c259d
     repo: leanprover-community/mathlib
 measure_theory.measure.haar.quotient:
   mathlib4_file: Mathlib/MeasureTheory/Measure/Haar/Quotient.lean
