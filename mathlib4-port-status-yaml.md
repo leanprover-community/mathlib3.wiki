@@ -11903,8 +11903,8 @@ data.rat.lemmas:
     repo: leanprover-community/mathlib
 data.rat.meta_defs:
   labels:
-  - color: e899cd
-    name: WIP
+  - color: cc317c
+    name: help-wanted
   - color: 006B75
     name: mathlib-port
   - color: 33DBEC
