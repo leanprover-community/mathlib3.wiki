@@ -11915,7 +11915,7 @@ data.rat.meta_defs:
   - color: 006B75
     name: mathlib-port
   - color: 33DBEC
-    name: meta
+    name: t-meta
   mathlib4_file: Mathlib/Data/Rat/MetaDefs.lean
   mathlib4_pr: 5934
   ported: false
