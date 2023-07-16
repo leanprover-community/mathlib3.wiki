@@ -11952,8 +11952,6 @@ data.real.ennreal:
   - labels:
     - color: f9d0c4
       name: awaiting-author
-    - color: f99094
-      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 5810
@@ -16102,8 +16100,6 @@ measure_theory.integral.average:
   - labels:
     - color: f9d0c4
       name: awaiting-author
-    - color: f99094
-      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 5810
@@ -16195,8 +16191,6 @@ measure_theory.integral.lebesgue:
   - labels:
     - color: f9d0c4
       name: awaiting-author
-    - color: f99094
-      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 5810
@@ -16281,8 +16275,6 @@ measure_theory.measurable_space:
   - labels:
     - color: f9d0c4
       name: awaiting-author
-    - color: f99094
-      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 5810
@@ -16430,8 +16422,6 @@ measure_theory.measure.measure_space_def:
   - labels:
     - color: f9d0c4
       name: awaiting-author
-    - color: f99094
-      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 5810
@@ -18238,8 +18228,6 @@ probability.density:
   - labels:
     - color: f9d0c4
       name: awaiting-author
-    - color: f99094
-      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 5810
