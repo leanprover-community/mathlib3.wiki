@@ -1183,7 +1183,7 @@ algebra.group.prod:
   mathlib4_pr: 968
   ported: true
   source:
-    commit: cf9386b56953fb40904843af98b7a80757bbe7f9
+    commit: cd391184c85986113f8c00844cfe6dda1d34be3d
     repo: leanprover-community/mathlib
 algebra.group.semiconj:
   mathlib4_file: Mathlib/Algebra/Group/Semiconj.lean
@@ -2811,7 +2811,7 @@ algebra.ring.prod:
   mathlib4_pr: 1229
   ported: true
   source:
-    commit: 207cfac9fcd06138865b5d04f7091e46d9320432
+    commit: cd391184c85986113f8c00844cfe6dda1d34be3d
     repo: leanprover-community/mathlib
 algebra.ring.regular:
   mathlib4_file: Mathlib/Algebra/Ring/Regular.lean
@@ -15149,7 +15149,7 @@ linear_algebra.prod:
   mathlib4_pr: 2415
   ported: true
   source:
-    commit: bd9851ca476957ea4549eb19b40e7b5ade9428cc
+    commit: cd391184c85986113f8c00844cfe6dda1d34be3d
     repo: leanprover-community/mathlib
 linear_algebra.projection:
   mathlib4_file: Mathlib/LinearAlgebra/Projection.lean
@@ -15412,7 +15412,7 @@ logic.equiv.basic:
   mathlib4_pr: 631
   ported: true
   source:
-    commit: d2d8742b0c21426362a9dacebc6005db895ca963
+    commit: cd391184c85986113f8c00844cfe6dda1d34be3d
     repo: leanprover-community/mathlib
 logic.equiv.defs:
   mathlib4_file: Mathlib/Logic/Equiv/Defs.lean

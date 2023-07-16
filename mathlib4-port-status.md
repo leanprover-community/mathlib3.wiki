@@ -203,7 +203,7 @@ algebra.group.inj_surj: Yes mathlib4#707 d6fad0e5bf2d6f48da9175d25c3dc5706b3834c
 algebra.group.opposite: Yes mathlib4#912 0372d31fb681ef40a687506bc5870fd55ebc8bb9
 algebra.group.order_synonym: Yes mathlib4#651 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 algebra.group.pi: Yes mathlib4#1088 e4bc74cbaf429d706cb9140902f7ca6c431e75a4
-algebra.group.prod: Yes mathlib4#968 cf9386b56953fb40904843af98b7a80757bbe7f9
+algebra.group.prod: Yes mathlib4#968 cd391184c85986113f8c00844cfe6dda1d34be3d
 algebra.group.semiconj: Yes mathlib4#457 a148d797a1094ab554ad4183a4ad6f130358ef64
 algebra.group.type_tags: Yes mathlib4#832 2e0975f6a25dd3fbfb9e41556a77f075f6269748
 algebra.group.ulift: Yes mathlib4#906 564bcc44d2b394a50c0cd6340c14a6b02a50a99a
@@ -434,7 +434,7 @@ algebra.ring.inj_surj: Yes mathlib4#734 a148d797a1094ab554ad4183a4ad6f130358ef64
 algebra.ring.opposite: Yes mathlib4#977 76de8ae01554c3b37d66544866659ff174e66e1f
 algebra.ring.order_synonym: Yes mathlib4#671 d6aae1bcbd04b8de2022b9b83a5b5b10e10c777d
 algebra.ring.pi: Yes mathlib4#1151 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
-algebra.ring.prod: Yes mathlib4#1229 207cfac9fcd06138865b5d04f7091e46d9320432
+algebra.ring.prod: Yes mathlib4#1229 cd391184c85986113f8c00844cfe6dda1d34be3d
 algebra.ring.regular: Yes mathlib4#795 2f3994e1b117b1e1da49bcfb67334f33460c3ce4
 algebra.ring.semiconj: Yes mathlib4#751 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 algebra.ring.ulift: Yes mathlib4#1240 13e18cfa070ea337ea960176414f5ae3a1534aae
@@ -2194,7 +2194,7 @@ linear_algebra.multilinear.tensor_product: Yes mathlib4#3328 ce11c3c2a285bbe6937
 linear_algebra.orientation: Yes mathlib4#3777 ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
 linear_algebra.pi: Yes mathlib4#2250 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 linear_algebra.pi_tensor_product: Yes mathlib4#3361 ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
-linear_algebra.prod: Yes mathlib4#2415 bd9851ca476957ea4549eb19b40e7b5ade9428cc
+linear_algebra.prod: Yes mathlib4#2415 cd391184c85986113f8c00844cfe6dda1d34be3d
 linear_algebra.projection: Yes mathlib4#2431 6d584f1709bedbed9175bd9350df46599bdd7213
 linear_algebra.projective_space.basic: Yes mathlib4#3692 c4658a649d216f57e99621708b09dcb3dcccbd23
 linear_algebra.projective_space.independence: Yes mathlib4#3728 1e82f5ec4645f6a92bb9e02fce51e44e3bc3e1fe
@@ -2230,7 +2230,7 @@ logic.embedding.set: Yes mathlib4#986 fc2ed6f838ce7c9b7c7171e58d78eaf7b438fb0e
 logic.encodable.basic: Yes mathlib4#1517 7c523cb78f4153682c2929e3006c863bfef463d0
 logic.encodable.lattice: Yes mathlib4#1571 9003f28797c0664a49e4179487267c494477d853
 logic.equiv.array: Yes mathlib4#1733 1126441d6bccf98c81214a0780c73d499f6721fe
-logic.equiv.basic: Yes mathlib4#631 d2d8742b0c21426362a9dacebc6005db895ca963
+logic.equiv.basic: Yes mathlib4#631 cd391184c85986113f8c00844cfe6dda1d34be3d
 logic.equiv.defs: Yes mathlib4#550 48fb5b5280e7c81672afc9524185ae994553ebf4
 logic.equiv.embedding: Yes mathlib4#1021 ee0c179cd3c8a45aa5bffbf1b41d8dbede452865
 logic.equiv.fin: Yes mathlib4#1745 bd835ef554f37ef9b804f0903089211f89cb370b
