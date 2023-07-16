@@ -1183,10 +1183,12 @@ algebra.group.prod:
   mathlib4_pr: 968
   mathlib4_sync_prs:
   - labels:
-    - color: 06e039
-      name: ready-to-merge
+    - color: f9d0c4
+      name: awaiting-author
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 5887
   ported: true
   source:
@@ -2818,10 +2820,12 @@ algebra.ring.prod:
   mathlib4_pr: 1229
   mathlib4_sync_prs:
   - labels:
-    - color: 06e039
-      name: ready-to-merge
+    - color: f9d0c4
+      name: awaiting-author
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 5887
   ported: true
   source:
@@ -3877,8 +3881,8 @@ analysis.calculus.fderiv.basic:
   mathlib4_pr: 4132
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5855
@@ -4248,8 +4252,8 @@ analysis.convex.basic:
   mathlib4_pr: 3061
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5854
@@ -4293,8 +4297,8 @@ analysis.convex.combination:
       name: forward-port-placeholder
     num: 3634
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5854
@@ -4377,8 +4381,8 @@ analysis.convex.hull:
   mathlib4_pr: 3147
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5854
@@ -4899,8 +4903,8 @@ analysis.normed.group.basic:
   mathlib4_pr: 2736
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5855
@@ -5109,8 +5113,8 @@ analysis.normed_space.continuous_linear_map:
   mathlib4_pr: 3381
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5855
@@ -9328,8 +9332,8 @@ data.fin.basic:
   mathlib4_pr: 84
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5852
@@ -12060,8 +12064,8 @@ data.real.ennreal:
   mathlib4_pr: 2388
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: f9d0c4
+      name: awaiting-author
     - color: f99094
       name: merge-conflict
     - color: D4C5F9
@@ -12755,8 +12759,8 @@ data.zmod.defs:
   mathlib4_pr: 1713
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5852
@@ -15296,10 +15300,12 @@ linear_algebra.prod:
   mathlib4_pr: 2415
   mathlib4_sync_prs:
   - labels:
-    - color: 06e039
-      name: ready-to-merge
+    - color: f9d0c4
+      name: awaiting-author
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 5887
   ported: true
   source:
@@ -15566,10 +15572,12 @@ logic.equiv.basic:
   mathlib4_pr: 631
   mathlib4_sync_prs:
   - labels:
-    - color: 06e039
-      name: ready-to-merge
+    - color: f9d0c4
+      name: awaiting-author
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     num: 5887
   ported: true
   source:
@@ -16231,8 +16239,8 @@ measure_theory.integral.average:
   mathlib4_pr: 4709
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: f9d0c4
+      name: awaiting-author
     - color: f99094
       name: merge-conflict
     - color: D4C5F9
@@ -16324,8 +16332,8 @@ measure_theory.integral.lebesgue:
   mathlib4_pr: 4058
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: f9d0c4
+      name: awaiting-author
     - color: f99094
       name: merge-conflict
     - color: D4C5F9
@@ -16410,8 +16418,8 @@ measure_theory.measurable_space:
   mathlib4_pr: 2174
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: f9d0c4
+      name: awaiting-author
     - color: f99094
       name: merge-conflict
     - color: D4C5F9
@@ -16503,8 +16511,8 @@ measure_theory.measure.haar.of_basis:
   mathlib4_pr: 4523
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5854
@@ -16566,8 +16574,8 @@ measure_theory.measure.measure_space_def:
   mathlib4_pr: 3325
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: f9d0c4
+      name: awaiting-author
     - color: f99094
       name: merge-conflict
     - color: D4C5F9
@@ -18374,8 +18382,8 @@ probability.density:
   mathlib4_pr: 4962
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: f9d0c4
+      name: awaiting-author
     - color: f99094
       name: merge-conflict
     - color: D4C5F9
@@ -20848,8 +20856,6 @@ topology.category.Profinite.cofiltered_limit:
       name: delegated
     - color: 06e039
       name: ready-to-merge
-    - color: f99094
-      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 4985
@@ -20917,8 +20923,6 @@ topology.category.Top.limits.konig:
       name: delegated
     - color: 06e039
       name: ready-to-merge
-    - color: f99094
-      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 4985
