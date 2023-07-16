@@ -3123,8 +3123,8 @@ algebraic_geometry.morphisms.quasi_separated:
   mathlib4_pr: 5691
   mathlib4_sync_prs:
   - labels:
-    - color: f9d0c4
-      name: awaiting-author
+    - color: 06e039
+      name: ready-to-merge
     - color: acff3f
       name: easy
     - color: D4C5F9
