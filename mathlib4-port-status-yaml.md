@@ -9454,8 +9454,8 @@ data.finset.basic:
   mathlib4_pr: 429
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5893
@@ -10289,8 +10289,8 @@ data.list.dedup:
   mathlib4_pr: 1460
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5893
@@ -11738,8 +11738,8 @@ data.prod.basic:
   mathlib4_pr: 545
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5936
@@ -12902,8 +12902,8 @@ dynamics.periodic_pts:
   mathlib4_pr: 1887
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5936
@@ -13805,8 +13805,8 @@ group_theory.order_of_element:
   mathlib4_pr: 2279
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5936
@@ -20846,6 +20846,8 @@ topology.category.Profinite.cofiltered_limit:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: f99094
       name: merge-conflict
     - color: D4C5F9
@@ -20895,8 +20897,8 @@ topology.category.Top.limits.cofiltered:
   mathlib4_pr: 4089
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: f9d0c4
+      name: awaiting-author
     - color: f99094
       name: merge-conflict
     - color: D4C5F9
@@ -20913,6 +20915,8 @@ topology.category.Top.limits.konig:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: f99094
       name: merge-conflict
     - color: D4C5F9
