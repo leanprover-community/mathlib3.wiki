@@ -18119,6 +18119,15 @@ order.upper_lower.locally_finite:
 order.well_founded:
   mathlib4_file: Mathlib/Order/WellFounded.lean
   mathlib4_pr: 970
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5943
   ported: true
   source:
     commit: 210657c4ea4a4a7b234392f70a3a2a83346dfa90
@@ -18126,6 +18135,15 @@ order.well_founded:
 order.well_founded_set:
   mathlib4_file: Mathlib/Order/WellFoundedSet.lean
   mathlib4_pr: 1975
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5943
   ported: true
   source:
     commit: bcfa726826abd57587355b4b5b7e78ad6527b7e4
