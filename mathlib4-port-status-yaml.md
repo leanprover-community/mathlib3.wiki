@@ -1187,8 +1187,6 @@ algebra.group.prod:
       name: awaiting-author
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 5887
   ported: true
   source:
@@ -2824,8 +2822,6 @@ algebra.ring.prod:
       name: awaiting-author
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 5887
   ported: true
   source:
@@ -15290,8 +15286,6 @@ linear_algebra.prod:
       name: awaiting-author
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 5887
   ported: true
   source:
@@ -15562,8 +15556,6 @@ logic.equiv.basic:
       name: awaiting-author
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 5887
   ported: true
   source:
