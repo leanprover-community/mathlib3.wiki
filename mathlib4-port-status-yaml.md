@@ -20575,10 +20575,10 @@ topology.category.Profinite.cofiltered_limit:
   mathlib4_pr: 4889
   mathlib4_sync_prs:
   - labels:
-    - color: f9d0c4
-      name: awaiting-author
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4985
@@ -20626,8 +20626,8 @@ topology.category.Top.limits.cofiltered:
   mathlib4_pr: 4089
   mathlib4_sync_prs:
   - labels:
-    - color: f9d0c4
-      name: awaiting-author
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4986
@@ -20640,10 +20640,10 @@ topology.category.Top.limits.konig:
   mathlib4_pr: 4089
   mathlib4_sync_prs:
   - labels:
-    - color: f9d0c4
-      name: awaiting-author
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 4985
