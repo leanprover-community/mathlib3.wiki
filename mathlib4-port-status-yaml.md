@@ -19866,16 +19866,9 @@ set_theory.lists:
 set_theory.ordinal.arithmetic:
   mathlib4_file: Mathlib/SetTheory/Ordinal/Arithmetic.lean
   mathlib4_pr: 2271
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5954
   ported: true
   source:
-    commit: e08a42b2dd544cf11eba72e5fc7bf199d4349925
+    commit: 31b269b60935483943542d547a6dd83a66b37dc7
     repo: leanprover-community/mathlib
 set_theory.ordinal.basic:
   mathlib4_file: Mathlib/SetTheory/Ordinal/Basic.lean
@@ -19908,13 +19901,6 @@ set_theory.ordinal.fixed_point:
 set_theory.ordinal.natural_ops:
   mathlib4_file: Mathlib/SetTheory/Ordinal/NaturalOps.lean
   mathlib4_pr: 2353
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5954
   ported: true
   source:
     commit: 740acc0e6f9adf4423f92a485d0456fc271482da
@@ -19929,16 +19915,9 @@ set_theory.ordinal.notation:
 set_theory.ordinal.principal:
   mathlib4_file: Mathlib/SetTheory/Ordinal/Principal.lean
   mathlib4_pr: 2442
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5954
   ported: true
   source:
-    commit: 9b2660e1b25419042c8da10bf411aa3c67f14383
+    commit: 31b269b60935483943542d547a6dd83a66b37dc7
     repo: leanprover-community/mathlib
 set_theory.ordinal.topology:
   mathlib4_file: Mathlib/SetTheory/Ordinal/Topology.lean

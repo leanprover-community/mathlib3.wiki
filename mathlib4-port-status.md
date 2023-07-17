@@ -2874,14 +2874,14 @@ set_theory.game.pgame: Yes mathlib4#1512 dc9e5ba64653e017743ba5d2c28e42f9f486bf9
 set_theory.game.short: Yes mathlib4#5551 70fd9563a21e7b963887c9360bd29b2393e6225a
 set_theory.game.state: Yes mathlib4#5653 b134b2f5cf6dd25d4bbfd3c498b6e36c11a17225
 set_theory.lists: Yes mathlib4#1575 497d1e06409995dd8ec95301fa8d8f3480187f4c
-set_theory.ordinal.arithmetic: Yes mathlib4#2271 e08a42b2dd544cf11eba72e5fc7bf199d4349925
+set_theory.ordinal.arithmetic: Yes mathlib4#2271 31b269b60935483943542d547a6dd83a66b37dc7
 set_theory.ordinal.basic: Yes mathlib4#2217 8da9e30545433fdd8fe55a0d3da208e5d9263f03
 set_theory.ordinal.cantor_normal_form: Yes mathlib4#2471 991ff3b5269848f6dd942ae8e9dd3c946035dc8b
 set_theory.ordinal.exponential: Yes mathlib4#2330 b67044ba53af18680e1dd246861d9584e968495d
 set_theory.ordinal.fixed_point: Yes mathlib4#2416 0dd4319a17376eda5763cd0a7e0d35bbaaa50e83
 set_theory.ordinal.natural_ops: Yes mathlib4#2353 740acc0e6f9adf4423f92a485d0456fc271482da
 set_theory.ordinal.notation: Yes mathlib4#2470 b67044ba53af18680e1dd246861d9584e968495d
-set_theory.ordinal.principal: Yes mathlib4#2442 9b2660e1b25419042c8da10bf411aa3c67f14383
+set_theory.ordinal.principal: Yes mathlib4#2442 31b269b60935483943542d547a6dd83a66b37dc7
 set_theory.ordinal.topology: Yes mathlib4#2342 740acc0e6f9adf4423f92a485d0456fc271482da
 set_theory.surreal.basic: Yes mathlib4#5515 ee02a30e209a2a77b93eac1254e8c66e76192f54
 set_theory.surreal.dyadic: Yes mathlib4#5552 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
