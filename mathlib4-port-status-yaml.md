@@ -20628,8 +20628,6 @@ topology.category.Top.limits.cofiltered:
   - labels:
     - color: f9d0c4
       name: awaiting-author
-    - color: f99094
-      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     num: 4986
