@@ -20617,14 +20617,14 @@ topology.category.Top.limits.cofiltered:
   mathlib4_pr: 4089
   ported: true
   source:
-    commit: 8195826f5c428fc283510bc67303dd4472d78498
+    commit: dbdf71cee7bb20367cb7e37279c08b0c218cf967
     repo: leanprover-community/mathlib
 topology.category.Top.limits.konig:
   mathlib4_file: Mathlib/Topology/Category/TopCat/Limits/Konig.lean
   mathlib4_pr: 4089
   ported: true
   source:
-    commit: 8195826f5c428fc283510bc67303dd4472d78498
+    commit: dbdf71cee7bb20367cb7e37279c08b0c218cf967
     repo: leanprover-community/mathlib
 topology.category.Top.limits.products:
   mathlib4_file: Mathlib/Topology/Category/TopCat/Limits/Products.lean

@@ -2981,8 +2981,8 @@ topology.category.Top.adjunctions: Yes mathlib4#4089 f7baecbb54bd0f24f228576f97b
 topology.category.Top.basic: Yes mathlib4#4089 bcfa726826abd57587355b4b5b7e78ad6527b7e4
 topology.category.Top.epi_mono: Yes mathlib4#4089 70fd9563a21e7b963887c9360bd29b2393e6225a
 topology.category.Top.limits.basic: Yes mathlib4#4089 178a32653e369dce2da68dc6b2694e385d484ef1
-topology.category.Top.limits.cofiltered: Yes mathlib4#4089 8195826f5c428fc283510bc67303dd4472d78498
-topology.category.Top.limits.konig: Yes mathlib4#4089 8195826f5c428fc283510bc67303dd4472d78498
+topology.category.Top.limits.cofiltered: Yes mathlib4#4089 dbdf71cee7bb20367cb7e37279c08b0c218cf967
+topology.category.Top.limits.konig: Yes mathlib4#4089 dbdf71cee7bb20367cb7e37279c08b0c218cf967
 topology.category.Top.limits.products: Yes mathlib4#4089 178a32653e369dce2da68dc6b2694e385d484ef1
 topology.category.Top.limits.pullbacks: Yes mathlib4#4089 178a32653e369dce2da68dc6b2694e385d484ef1
 topology.category.Top.open_nhds: Yes mathlib4#4089 1ec4876214bf9f1ddfbf97ae4b0d777ebd5d6938
