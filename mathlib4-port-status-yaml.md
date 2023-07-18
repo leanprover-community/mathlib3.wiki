@@ -17766,10 +17766,10 @@ order.interval:
     repo: leanprover-community/mathlib
 order.irreducible:
   labels:
-  - color: ffee44
-    name: awaiting-review
   - color: 006B75
     name: mathlib-port
+  - color: 06e039
+    name: ready-to-merge
   mathlib4_file: Mathlib/Order/Irreducible.lean
   mathlib4_pr: 5976
   ported: false
