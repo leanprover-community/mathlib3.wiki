@@ -9227,16 +9227,9 @@ data.fin.tuple.basic:
 data.fin.tuple.bubble_sort_induction:
   mathlib4_file: Mathlib/Data/Fin/Tuple/BubbleSortInduction.lean
   mathlib4_pr: 2107
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5974
   ported: true
   source:
-    commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+    commit: bf2428c9486c407ca38b5b3fb10b87dad0bc99fa
     repo: leanprover-community/mathlib
 data.fin.tuple.monotone:
   mathlib4_file: Mathlib/Data/Fin/Tuple/Monotone.lean
@@ -9668,16 +9661,9 @@ data.fintype.big_operators:
 data.fintype.card:
   mathlib4_file: Mathlib/Data/Fintype/Card.lean
   mathlib4_pr: 1668
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5974
   ported: true
   source:
-    commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
+    commit: bf2428c9486c407ca38b5b3fb10b87dad0bc99fa
     repo: leanprover-community/mathlib
 data.fintype.card_embedding:
   mathlib4_file: Mathlib/Data/Fintype/CardEmbedding.lean

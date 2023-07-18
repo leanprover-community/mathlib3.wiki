@@ -1356,7 +1356,7 @@ data.fin.fin2: Yes mathlib4#478 c4658a649d216f57e99621708b09dcb3dcccbd23
 data.fin.interval: Yes mathlib4#1846 1d29de43a5ba4662dd33b5cfeecfc2a27a5a8a29
 data.fin.succ_pred: Yes mathlib4#1511 7c523cb78f4153682c2929e3006c863bfef463d0
 data.fin.tuple.basic: Yes mathlib4#1516 ef997baa41b5c428be3fb50089a7139bf4ee886b
-data.fin.tuple.bubble_sort_induction: Yes mathlib4#2107 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+data.fin.tuple.bubble_sort_induction: Yes mathlib4#2107 bf2428c9486c407ca38b5b3fb10b87dad0bc99fa
 data.fin.tuple.monotone: Yes mathlib4#1827 e3d9ab8faa9dea8f78155c6c27d62a621f4c152d
 data.fin.tuple.nat_antidiagonal: Yes mathlib4#2170 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 data.fin.tuple.reflection: Yes mathlib4#3237 d95bef0d215ea58c0fd7bbc4b151bf3fe952c095
@@ -1418,7 +1418,7 @@ data.finsupp.well_founded: Yes mathlib4#2985 5fd3186f1ec30a75d5f65732e3ce5e62338
 data.fintype.array: Yes mathlib4#5792 78314d08d707a6338079f00094bbdb90bf11fc41
 data.fintype.basic: Yes mathlib4#429 d78597269638367c3863d40d45108f52207e03cf
 data.fintype.big_operators: Yes mathlib4#1742 2445c98ae4b87eabebdde552593519b9b6dc350c
-data.fintype.card: Yes mathlib4#1668 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
+data.fintype.card: Yes mathlib4#1668 bf2428c9486c407ca38b5b3fb10b87dad0bc99fa
 data.fintype.card_embedding: Yes mathlib4#2166 98e83c3d541c77cdb7da20d79611a780ff8e7d90
 data.fintype.fin: Yes mathlib4#1847 759575657f189ccb424b990164c8b1fa9f55cdfe
 data.fintype.lattice: Yes mathlib4#1674 509de852e1de55e1efa8eacfa11df0823f26f226
