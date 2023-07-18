@@ -2879,7 +2879,7 @@ set_theory.ordinal.basic: Yes mathlib4#2217 8da9e30545433fdd8fe55a0d3da208e5d926
 set_theory.ordinal.cantor_normal_form: Yes mathlib4#2471 991ff3b5269848f6dd942ae8e9dd3c946035dc8b
 set_theory.ordinal.exponential: Yes mathlib4#2330 b67044ba53af18680e1dd246861d9584e968495d
 set_theory.ordinal.fixed_point: Yes mathlib4#2416 0dd4319a17376eda5763cd0a7e0d35bbaaa50e83
-set_theory.ordinal.natural_ops: Yes mathlib4#2353 740acc0e6f9adf4423f92a485d0456fc271482da
+set_theory.ordinal.natural_ops: Yes mathlib4#2353 31b269b60935483943542d547a6dd83a66b37dc7
 set_theory.ordinal.notation: Yes mathlib4#2470 b67044ba53af18680e1dd246861d9584e968495d
 set_theory.ordinal.principal: Yes mathlib4#2442 31b269b60935483943542d547a6dd83a66b37dc7
 set_theory.ordinal.topology: Yes mathlib4#2342 740acc0e6f9adf4423f92a485d0456fc271482da

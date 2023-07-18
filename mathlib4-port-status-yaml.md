@@ -19927,7 +19927,7 @@ set_theory.ordinal.natural_ops:
   mathlib4_pr: 2353
   ported: true
   source:
-    commit: 740acc0e6f9adf4423f92a485d0456fc271482da
+    commit: 31b269b60935483943542d547a6dd83a66b37dc7
     repo: leanprover-community/mathlib
 set_theory.ordinal.notation:
   mathlib4_file: Mathlib/SetTheory/Ordinal/Notation.lean
