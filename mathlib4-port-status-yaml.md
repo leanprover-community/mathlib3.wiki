@@ -20573,15 +20573,6 @@ topology.category.Profinite.basic:
 topology.category.Profinite.cofiltered_limit:
   mathlib4_file: Mathlib/Topology/Category/Profinite/CofilteredLimit.lean
   mathlib4_pr: 4889
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4985
   ported: true
   source:
     commit: 178a32653e369dce2da68dc6b2694e385d484ef1
@@ -20624,13 +20615,6 @@ topology.category.Top.limits.basic:
 topology.category.Top.limits.cofiltered:
   mathlib4_file: Mathlib/Topology/Category/TopCat/Limits/Cofiltered.lean
   mathlib4_pr: 4089
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4986
   ported: true
   source:
     commit: 8195826f5c428fc283510bc67303dd4472d78498
@@ -20638,15 +20622,6 @@ topology.category.Top.limits.cofiltered:
 topology.category.Top.limits.konig:
   mathlib4_file: Mathlib/Topology/Category/TopCat/Limits/Konig.lean
   mathlib4_pr: 4089
-  mathlib4_sync_prs:
-  - labels:
-    - color: bfd4f2
-      name: delegated
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 4985
   ported: true
   source:
     commit: 8195826f5c428fc283510bc67303dd4472d78498
