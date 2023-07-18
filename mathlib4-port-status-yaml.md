@@ -9233,8 +9233,6 @@ data.fin.tuple.bubble_sort_induction:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 5974
   ported: true
   source:
@@ -9676,8 +9674,6 @@ data.fintype.card:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 5974
   ported: true
   source:
