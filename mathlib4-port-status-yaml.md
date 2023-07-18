@@ -9227,6 +9227,15 @@ data.fin.tuple.basic:
 data.fin.tuple.bubble_sort_induction:
   mathlib4_file: Mathlib/Data/Fin/Tuple/BubbleSortInduction.lean
   mathlib4_pr: 2107
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5974
   ported: true
   source:
     commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
@@ -9661,6 +9670,15 @@ data.fintype.big_operators:
 data.fintype.card:
   mathlib4_file: Mathlib/Data/Fintype/Card.lean
   mathlib4_pr: 1668
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 5974
   ported: true
   source:
     commit: 92ca63f0fb391a9ca5f22d2409a6080e786d99f7
