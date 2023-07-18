@@ -3653,15 +3653,15 @@ analysis.calculus.affine_map:
     commit: 839b92fedff9981cf3fe1c1f623e04b0d127f57c
     repo: leanprover-community/mathlib
 analysis.calculus.bump_function_findim:
-  mathlib4_file: Mathlib/Analysis/Calculus/BumpFunctionFindim.lean
-  mathlib4_pr: 5389
+  mathlib4_file: Mathlib/Analysis/Calculus/BumpFunction/FiniteDimension.lean
+  mathlib4_pr: 5940
   ported: true
   source:
     commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
     repo: leanprover-community/mathlib
 analysis.calculus.bump_function_inner:
-  mathlib4_file: Mathlib/Analysis/Calculus/BumpFunctionInner.lean
-  mathlib4_pr: 4745
+  mathlib4_file: Mathlib/Analysis/Calculus/BumpFunction/InnerProduct.lean
+  mathlib4_pr: 5940
   ported: true
   source:
     commit: 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe

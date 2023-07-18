@@ -558,8 +558,8 @@ analysis.box_integral.partition.split: Yes mathlib4#3658 6ca1a09bc9aa75824bf9738
 analysis.box_integral.partition.subbox_induction: Yes mathlib4#4045 f2ce6086713c78a7f880485f7917ea547a215982
 analysis.box_integral.partition.tagged: Yes mathlib4#3669 6ca1a09bc9aa75824bf97388c9e3b441fc4ccf3f
 analysis.calculus.affine_map: Yes mathlib4#4893 839b92fedff9981cf3fe1c1f623e04b0d127f57c
-analysis.calculus.bump_function_findim: Yes mathlib4#5389 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
-analysis.calculus.bump_function_inner: Yes mathlib4#4745 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
+analysis.calculus.bump_function_findim: Yes mathlib4#5940 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+analysis.calculus.bump_function_inner: Yes mathlib4#5940 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
 analysis.calculus.conformal.inner_product: Yes mathlib4#4389 46b633fd842bef9469441c0209906f6dddd2b4f5
 analysis.calculus.conformal.normed_space: Yes mathlib4#4343 e3fb84046afd187b710170887195d50bada934ee
 analysis.calculus.cont_diff: Yes mathlib4#4532 3bce8d800a6f2b8f63fe1e588fd76a9ff4adcebe
