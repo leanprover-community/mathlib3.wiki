@@ -17751,7 +17751,12 @@ order.interval:
     commit: 6623e6af705e97002a9054c1c05a980180276fc1
     repo: leanprover-community/mathlib
 order.irreducible:
-  ported: false
+  mathlib4_file: Mathlib/Order/Irreducible.lean
+  mathlib4_pr: 5976
+  ported: true
+  source:
+    commit: bf2428c9486c407ca38b5b3fb10b87dad0bc99fa
+    repo: leanprover-community/mathlib
 order.iterate:
   mathlib4_file: Mathlib/Order/Iterate.lean
   mathlib4_pr: 648
