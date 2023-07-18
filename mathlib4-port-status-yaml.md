@@ -9229,8 +9229,8 @@ data.fin.tuple.bubble_sort_induction:
   mathlib4_pr: 2107
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5974
@@ -9670,8 +9670,8 @@ data.fintype.card:
   mathlib4_pr: 1668
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 5974
