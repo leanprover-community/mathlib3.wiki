@@ -19925,13 +19925,6 @@ set_theory.ordinal.fixed_point:
 set_theory.ordinal.natural_ops:
   mathlib4_file: Mathlib/SetTheory/Ordinal/NaturalOps.lean
   mathlib4_pr: 2353
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5973
   ported: true
   source:
     commit: 740acc0e6f9adf4423f92a485d0456fc271482da
