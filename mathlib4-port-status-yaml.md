@@ -17739,6 +17739,13 @@ order.ideal:
 order.initial_seg:
   mathlib4_file: Mathlib/Order/InitialSeg.lean
   mathlib4_pr: 1012
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5581
   ported: true
   source:
     commit: 730c6d4cab72b9d84fcfb9e95e8796e9cd8f40ba
@@ -19878,6 +19885,13 @@ set_theory.ordinal.arithmetic:
 set_theory.ordinal.basic:
   mathlib4_file: Mathlib/SetTheory/Ordinal/Basic.lean
   mathlib4_pr: 2217
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 5581
   ported: true
   source:
     commit: 8da9e30545433fdd8fe55a0d3da208e5d9263f03
