@@ -4458,8 +4458,8 @@ analysis.convex.uniform:
     commit: 17ef379e997badd73e5eabb4d38f11919ab3c4b3
     repo: leanprover-community/mathlib
 analysis.convolution:
-  mathlib4_file: Mathlib/Analysis/Convolution.lean
-  mathlib4_pr: 4929
+  mathlib4_file: Mathlib/Analysis/Calculus/BumpFunction/Convolution.lean
+  mathlib4_pr: 5940
   ported: true
   source:
     commit: 8905e5ed90859939681a725b00f6063e65096d95
