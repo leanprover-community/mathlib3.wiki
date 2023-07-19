@@ -2620,7 +2620,8 @@ order.well_founded_set: Yes mathlib4#1975 2c84c2c5496117349007d97104e7bbb4713815
 order.with_bot: Yes mathlib4#777 0111834459f5d7400215223ea95ae38a1265a907
 order.zorn: Yes mathlib4#1254 46a64b5b4268c594af770c44d9e502afc6a515cb
 order.zorn_atoms: Yes mathlib4#1293 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
-oxford_invariants.2021summer.week3_p1: Yes mathlib4#5705 328375597f2c0dd00522d9c2e5a33b6a6128feeb
+oxford_invariants.2021summer.week3_p1: 'No'
+"oxford_invariants.\xAB2021summer\xBB.week3_p1": Yes mathlib4#5705 328375597f2c0dd00522d9c2e5a33b6a6128feeb
 phillips: Yes mathlib4#5282 328375597f2c0dd00522d9c2e5a33b6a6128feeb
 probability.borel_cantelli: Yes mathlib4#5286 2f8347015b12b0864dfaf366ec4909eb70c78740
 probability.cond_count: Yes mathlib4#3889 117e93f82b5f959f8193857370109935291f0cc4

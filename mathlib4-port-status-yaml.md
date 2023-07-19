@@ -18080,6 +18080,8 @@ order.zorn_atoms:
     commit: 9aba7801eeecebb61f58a5763c2b6dd1b47dc6ef
     repo: leanprover-community/mathlib
 oxford_invariants.2021summer.week3_p1:
+  ported: false
+"oxford_invariants.\xAB2021summer\xBB.week3_p1":
   mathlib4_file: Archive/OxfordInvariants/Summer2021/Week3P1.lean
   mathlib4_pr: 5705
   ported: true
