@@ -17741,6 +17741,8 @@ order.initial_seg:
   mathlib4_pr: 1012
   mathlib4_sync_prs:
   - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
     - color: ffee44
       name: awaiting-review
     - color: D4C5F9
@@ -19887,6 +19889,8 @@ set_theory.ordinal.basic:
   mathlib4_pr: 2217
   mathlib4_sync_prs:
   - labels:
+    - color: 1d76db
+      name: blocked-by-other-PR
     - color: ffee44
       name: awaiting-review
     - color: D4C5F9
