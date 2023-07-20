@@ -44,6 +44,10 @@ gitGraph
 
 <summary><a href="https://leanprover.zulipchat.com/#narrow/stream/287929-mathlib4/topic/putting.20mathlib3.20in.20the.20git.20history/near/355283250">Zulip message</a>:</summary>
 
+Note that the `fix-hist` branch can happen in parallel to further mathlib4 development; as shown in the diagram, we merge the histories at the `port-complete` tags, and then can re-merge any changes that happened while we were working on the history merge.
+This subsequent merge is trivial, since the previous one should be a no-op.
+This means we do not need to rush into doing this.
+
 ```
 * "Combine the mathlib3 and mathlib4 repos"
 |\
