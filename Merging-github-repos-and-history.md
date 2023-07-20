@@ -44,6 +44,8 @@ Note that the `fix-hist` branch can happen in parallel to further mathlib4 devel
 This subsequent merge is trivial, since the previous one should be a no-op.
 This means we do not need to rush into doing this.
 
+The final commit of `fix-hist` is then pushed directly to master: crucially, without going through `bors` which would flatten the history we spent all the effort creating.
+
 <details>
 
 <summary><a href="https://leanprover.zulipchat.com/#narrow/stream/287929-mathlib4/topic/putting.20mathlib3.20in.20the.20git.20history/near/355283250">Zulip message</a>:</summary>
