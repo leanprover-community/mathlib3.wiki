@@ -40,10 +40,17 @@ gitGraph
    commit id: "last forward-porting commit in mathlib4" tag: "port-complete"
    checkout mathlib3
    branch fix-hist
-   commit id: "mathport output"
-   merge main id: "Merge of last mathport output into master, discarding all changes from mathport"
+   checkout main
+   branch _
    checkout main
    commit
+   checkout fix-hist
+   commit id: "mathport output"
+   checkout main
+   commit
+   checkout fix-hist
+   merge _ id: "Merge of last mathport output into master, discarding all changes from mathport"
+   checkout main
    commit
    checkout fix-hist
    merge main id: "Combine the mathlib3 and mathlib4 repos"
