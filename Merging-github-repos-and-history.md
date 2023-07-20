@@ -2,7 +2,9 @@
 
 Reasons to do this:
 * It makes `git blame` trace back to mathlib3
-* It make the github contributor stats reflect not just the porting effort, but also the mathlib3 effort
+* It make the github contributor stats reflect not just the porting effort, but also the mathlib3 effort:
+   * past contributors to mathlib3 are still recognized in the total contributor count, even if they no longer contribute
+   * the age of the project is clearer; the history goes back much further
 * It gives us the option of merging the repos without breaking links to commits.
 
 The approach I suggested is to avoid rewriting any history, and instead carefully structure merge commits to produce
