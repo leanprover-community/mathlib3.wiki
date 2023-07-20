@@ -70,6 +70,8 @@ gitGraph
 
 # Merging the repos
 
+There is a [Zulip Poll here](https://leanprover.zulipchat.com/#narrow/stream/287929-mathlib4/topic/putting.20mathlib3.20in.20the.20git.20history/near/376926767). Note that option 1 has a typo in the poll, and the corrected version is shown as the fourth option!
+
 ## Option 1: do all future work in `leanprover-community/mathlib4`
 
 This is the "do nothing" option, where the merged history is pushed to `mathlib4`, and `mathlib3` is left alone.
