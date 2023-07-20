@@ -5,28 +5,7 @@ Reasons to do this:
 * It make the github contributor stats reflect not just the porting effort, but also the mathlib3 effort
 * It gives us the option of merging the repos without breaking links to commits.
 
-[Zulip message](https://leanprover.zulipchat.com/#narrow/stream/287929-mathlib4/topic/putting.20mathlib3.20in.20the.20git.20history/near/355283250):
-```
-* "Combine the mathlib3 and mathlib4 repos"
-|\
-| * Merge of last mathport output into master, discarding all changes from mathport
-| |\
-| | * automated fixed (Mathbin -> Mathlib)
-| | * mathport output for last commit in mathlib3, with lean3 versions deleted
-| | * last commit in mathlib3
-| | |
-| |
-* | misc mathlib4 features that happen
-* | misc mathlib4 features that happen
-|/
-/
-|
-* last forward-porting commit in mathlib4
-* last porting commit in mathlib4
-* misc mathlib4 commits
-|
-```
-
+The approach I suggested is to avoid rewriting any history, and instead carefully structure merge commits to produce
 
 ```mermaid
 gitGraph
@@ -60,6 +39,34 @@ gitGraph
    checkout fix-hist
    merge main id: "Combine the mathlib3 and mathlib4 repos"
 ```
+
+<details>
+
+<summary><a href="https://leanprover.zulipchat.com/#narrow/stream/287929-mathlib4/topic/putting.20mathlib3.20in.20the.20git.20history/near/355283250">Zulip message</a>:</summary>
+
+```
+* "Combine the mathlib3 and mathlib4 repos"
+|\
+| * Merge of last mathport output into master, discarding all changes from mathport
+| |\
+| | * automated fixed (Mathbin -> Mathlib)
+| | * mathport output for last commit in mathlib3, with lean3 versions deleted
+| | * last commit in mathlib3
+| | |
+| |
+* | misc mathlib4 features that happen
+* | misc mathlib4 features that happen
+|/
+/
+|
+* last forward-porting commit in mathlib4
+* last porting commit in mathlib4
+* misc mathlib4 commits
+|
+```
+
+</details>
+
 
 # Merging the repos
 
