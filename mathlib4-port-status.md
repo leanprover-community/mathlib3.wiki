@@ -2572,7 +2572,7 @@ order.hom.lattice: Yes mathlib4#1636 7581030920af3dcb241d1df0e36f6ec8289dd6be
 order.hom.order: Yes mathlib4#1152 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
 order.hom.set: Yes mathlib4#1059 198161d833f2c01498c39c266b0b3dbe2c7a8c07
 order.ideal: Yes mathlib4#1985 59694bd07f0a39c5beccba34bd9f413a160782bf
-order.initial_seg: Yes mathlib4#1012 730c6d4cab72b9d84fcfb9e95e8796e9cd8f40ba
+order.initial_seg: Yes mathlib4#1012 8ea5598db6caeddde6cb734aa179cc2408dbd345
 order.interval: Yes mathlib4#3360 6623e6af705e97002a9054c1c05a980180276fc1
 order.irreducible: Yes mathlib4#5976 bf2428c9486c407ca38b5b3fb10b87dad0bc99fa
 order.iterate: Yes mathlib4#648 2258b40dacd2942571c8ce136215350c702dc78f
@@ -2876,7 +2876,7 @@ set_theory.game.short: Yes mathlib4#5551 70fd9563a21e7b963887c9360bd29b2393e6225
 set_theory.game.state: Yes mathlib4#5653 b134b2f5cf6dd25d4bbfd3c498b6e36c11a17225
 set_theory.lists: Yes mathlib4#1575 497d1e06409995dd8ec95301fa8d8f3480187f4c
 set_theory.ordinal.arithmetic: Yes mathlib4#2271 31b269b60935483943542d547a6dd83a66b37dc7
-set_theory.ordinal.basic: Yes mathlib4#2217 8da9e30545433fdd8fe55a0d3da208e5d9263f03
+set_theory.ordinal.basic: Yes mathlib4#2217 8ea5598db6caeddde6cb734aa179cc2408dbd345
 set_theory.ordinal.cantor_normal_form: Yes mathlib4#2471 991ff3b5269848f6dd942ae8e9dd3c946035dc8b
 set_theory.ordinal.exponential: Yes mathlib4#2330 b67044ba53af18680e1dd246861d9584e968495d
 set_theory.ordinal.fixed_point: Yes mathlib4#2416 0dd4319a17376eda5763cd0a7e0d35bbaaa50e83

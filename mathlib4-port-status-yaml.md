@@ -17739,16 +17739,9 @@ order.ideal:
 order.initial_seg:
   mathlib4_file: Mathlib/Order/InitialSeg.lean
   mathlib4_pr: 1012
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5581
   ported: true
   source:
-    commit: 730c6d4cab72b9d84fcfb9e95e8796e9cd8f40ba
+    commit: 8ea5598db6caeddde6cb734aa179cc2408dbd345
     repo: leanprover-community/mathlib
 order.interval:
   mathlib4_file: Mathlib/Order/Interval.lean
@@ -19891,16 +19884,9 @@ set_theory.ordinal.arithmetic:
 set_theory.ordinal.basic:
   mathlib4_file: Mathlib/SetTheory/Ordinal/Basic.lean
   mathlib4_pr: 2217
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 5581
   ported: true
   source:
-    commit: 8da9e30545433fdd8fe55a0d3da208e5d9263f03
+    commit: 8ea5598db6caeddde6cb734aa179cc2408dbd345
     repo: leanprover-community/mathlib
 set_theory.ordinal.cantor_normal_form:
   mathlib4_file: Mathlib/SetTheory/Ordinal/CantorNormalForm.lean
