@@ -1,5 +1,10 @@
 # Merging the git history
 
+Reasons to do this:
+* It makes `git blame` trace back to mathlib3
+* It make the github contributor stats reflect not just the porting effort, but also the mathlib3 effort
+* It gives us the option of merging the repos without breaking links to commits.
+
 [Zulip message](https://leanprover.zulipchat.com/#narrow/stream/287929-mathlib4/topic/putting.20mathlib3.20in.20the.20git.20history/near/355283250):
 ```
 * "Combine the mathlib3 and mathlib4 repos"
@@ -60,7 +65,7 @@ gitGraph
 
 ## Option 1: do all future work in `leanprover-community/mathlib4`
 
-This is the "do nothing" option, where the merged history is pushed to `mathlib4`
+This is the "do nothing" option, where the merged history is pushed to `mathlib4`, and `mathlib3` is left alone.
 
 Advantages:
 * Mathlib4 commit messages of the form `feat: some feature (#XXXX)` still auto-link to the right PR
