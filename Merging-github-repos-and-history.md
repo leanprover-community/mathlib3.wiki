@@ -93,6 +93,7 @@ Disadvantages:
 ## Option 3: rename `leanprover-community/mathlib` to `leanprover-community/mathlib3`, `leanprover-community/mathlib4` to `leanprover-community/mathlib`
 
 Advantages:
+* Mathlib4 commit messages of the form `feat: some feature (#XXXX)` still auto-link to the right PR
 * We don't have to type a 4
 * Full URLs to `mathlib4` issues and PRs automatically redirect to urls without the 4
 
