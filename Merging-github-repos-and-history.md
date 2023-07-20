@@ -1,6 +1,6 @@
 # Merging the git history
 
-Zulip message:
+[Zulip message](https://leanprover.zulipchat.com/#narrow/stream/287929-mathlib4/topic/putting.20mathlib3.20in.20the.20git.20history/near/355283250):
 ```
 * "Combine the mathlib3 and mathlib4 repos"
 |\
