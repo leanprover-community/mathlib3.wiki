@@ -105,6 +105,7 @@ Disadvantages:
 * Mathlib4 commit messages of the form `feat: some feature (#XXXX)` do not link correctly
 * Open PRs have to be re-opened, and discussion is discontinuous  as a result.
 * We inherit all the old lean3 issues and PRs
+* Downstream lean3 projects have to add `branch = "lean3-main"` to the `mathlib` entry in their `leanpkg.toml`
 
 
 ## Option 3: rename `leanprover-community/mathlib` to `leanprover-community/mathlib3`, `leanprover-community/mathlib4` to `leanprover-community/mathlib`
