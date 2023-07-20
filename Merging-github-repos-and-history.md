@@ -69,6 +69,7 @@ This is the "do nothing" option, where the merged history is pushed to `mathlib4
 
 Advantages:
 * Mathlib4 commit messages of the form `feat: some feature (#XXXX)` still auto-link to the right PR
+* We continue with a "clean" issue tracker that doesn't have ancient lean3 issues in it
 
 Disadvantages:
 * Mathlib3 commit messages of the form `feat: some feature (#XXXX)` do not link correctly
@@ -81,10 +82,12 @@ We then transfer all the open issues, copy across all the branches, and then ask
 Advantages:
 * Mathlib3 commit messages of the form `feat: some feature (#XXXX)` still auto-link to the right PR
 * We don't have to type a 4
+* Existing mathlib3 PRs can be revived by merging master!
 
 Disadvantages:
 * Mathlib4 commit messages of the form `feat: some feature (#XXXX)` do not link correctly
 * Open PRs have to be re-opened, and discussion is discontinuous  as a result.
+* We inherit all the old lean3 issues and PRs
 
 
 ## Option 3: rename `leanprover-community/mathlib` to `leanprover-community/mathlib3`, `leanprover-community/mathlib4` to `leanprover-community/mathlib`
