@@ -93,7 +93,7 @@ Disadvantages:
 
 ## Option 2: do all future work in `leanprover-community/mathlib`
 
-In this option we push the merged history to `mathlib3`, and rename the current mathlib3 `master` branch to `lean3-master`.
+In this option we push the merged history to `mathlib/main`, and rename the current `mathlib/master` branch to `lean3-main` (by dropping the `master` branch entirely we avoid confusion between the two; and `main` is now the git default anyway).
 We then transfer all the open issues, copy across all the branches, and then ask contributors to re-open their PRs (we can write a bot that gives them a link to do this)
 
 Advantages:
