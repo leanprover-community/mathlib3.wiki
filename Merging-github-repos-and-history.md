@@ -26,18 +26,25 @@
 ```mermaid
 gitGraph
    branch mathlib3
+   commit
    checkout main
-   commit id: "misc mathlib4 commits 1"
+   commit
+   checkout mathlib3
+   commit
+   checkout main
    commit id: "last porting commit in mathlib4"
-   commit id: "last forward-porting commit in mathlib4" tag: "port-complete"
+   commit
    checkout mathlib3
    commit id: "last commit in mathlib3" tag: "port-complete"
+   checkout main
+   commit id: "last forward-porting commit in mathlib4" tag: "port-complete"
+   checkout mathlib3
    branch fix-hist
    commit id: "mathport output"
    merge main id: "Merge of last mathport output into master, discarding all changes from mathport"
    checkout main
-   commit id: "misc mathlib4 commits 2"
-   commit id: "misc mathlib4 commits 3"
+   commit
+   commit
    checkout fix-hist
    merge main id: "Combine the mathlib3 and mathlib4 repos"
 ```
