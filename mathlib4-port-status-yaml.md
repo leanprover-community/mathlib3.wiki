@@ -2602,6 +2602,15 @@ algebra.order.to_interval_mod:
 algebra.order.upper_lower:
   mathlib4_file: Mathlib/Algebra/Order/UpperLower.lean
   mathlib4_pr: 2008
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: 33DBEC
+      name: t-order
+    num: 6816
   ported: true
   source:
     commit: d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
@@ -18189,6 +18198,15 @@ order.synonym:
 order.upper_lower.basic:
   mathlib4_file: Mathlib/Order/UpperLower/Basic.lean
   mathlib4_pr: 1978
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: 33DBEC
+      name: t-order
+    num: 6816
   ported: true
   source:
     commit: e9ce88cd0d54891c714c604076084f763dd480ed
@@ -20545,6 +20563,15 @@ topology.algebra.order.t5:
 topology.algebra.order.upper_lower:
   mathlib4_file: Mathlib/Topology/Algebra/Order/UpperLower.lean
   mathlib4_pr: 2503
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: 33DBEC
+      name: t-order
+    num: 6816
   ported: true
   source:
     commit: 992efbda6f85a5c9074375d3c7cb9764c64d8f72
@@ -20972,6 +20999,15 @@ topology.covering:
 topology.dense_embedding:
   mathlib4_file: Mathlib/Topology/DenseEmbedding.lean
   mathlib4_pr: 2003
+  mathlib4_sync_prs:
+  - labels:
+    - color: 2CBBD9
+      name: documentation
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 6817
   ported: true
   source:
     commit: d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
