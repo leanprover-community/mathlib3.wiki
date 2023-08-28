@@ -3291,6 +3291,15 @@ algebraic_topology.cech_nerve:
 algebraic_topology.dold_kan.compatibility:
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/Compatibility.lean
   mathlib4_pr: 3188
+  mathlib4_sync_prs:
+  - labels:
+    - color: 06e039
+      name: ready-to-merge
+    - color: acff3f
+      name: easy
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 6834
   ported: true
   source:
     commit: 18ee599842a5d17f189fe572f0ed8cb1d064d772
@@ -3298,6 +3307,15 @@ algebraic_topology.dold_kan.compatibility:
 algebraic_topology.dold_kan.decomposition:
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/Decomposition.lean
   mathlib4_pr: 3544
+  mathlib4_sync_prs:
+  - labels:
+    - color: 06e039
+      name: ready-to-merge
+    - color: acff3f
+      name: easy
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 6834
   ported: true
   source:
     commit: 9af20344b24ef1801b599d296aaed8b9fffdc360
@@ -3305,6 +3323,15 @@ algebraic_topology.dold_kan.decomposition:
 algebraic_topology.dold_kan.degeneracies:
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/Degeneracies.lean
   mathlib4_pr: 3561
+  mathlib4_sync_prs:
+  - labels:
+    - color: 06e039
+      name: ready-to-merge
+    - color: acff3f
+      name: easy
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 6834
   ported: true
   source:
     commit: ec1c7d810034d4202b0dd239112d1792be9f6fdc
@@ -3319,6 +3346,15 @@ algebraic_topology.dold_kan.equivalence:
 algebraic_topology.dold_kan.equivalence_additive:
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/EquivalenceAdditive.lean
   mathlib4_pr: 3581
+  mathlib4_sync_prs:
+  - labels:
+    - color: 06e039
+      name: ready-to-merge
+    - color: acff3f
+      name: easy
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 6834
   ported: true
   source:
     commit: 19d6240dcc5e5c8bd6e1e3c588b92e837af76f9e
@@ -3326,6 +3362,15 @@ algebraic_topology.dold_kan.equivalence_additive:
 algebraic_topology.dold_kan.equivalence_pseudoabelian:
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/EquivalencePseudoabelian.lean
   mathlib4_pr: 6293
+  mathlib4_sync_prs:
+  - labels:
+    - color: 06e039
+      name: ready-to-merge
+    - color: acff3f
+      name: easy
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 6834
   ported: true
   source:
     commit: 63721b2c3eba6c325ecf8ae8cca27155a4f6306f
@@ -3333,6 +3378,15 @@ algebraic_topology.dold_kan.equivalence_pseudoabelian:
 algebraic_topology.dold_kan.faces:
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/Faces.lean
   mathlib4_pr: 3526
+  mathlib4_sync_prs:
+  - labels:
+    - color: 06e039
+      name: ready-to-merge
+    - color: acff3f
+      name: easy
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 6834
   ported: true
   source:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
@@ -3340,6 +3394,15 @@ algebraic_topology.dold_kan.faces:
 algebraic_topology.dold_kan.functor_gamma:
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/FunctorGamma.lean
   mathlib4_pr: 3566
+  mathlib4_sync_prs:
+  - labels:
+    - color: 06e039
+      name: ready-to-merge
+    - color: acff3f
+      name: easy
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 6834
   ported: true
   source:
     commit: 5b8284148e8149728f4b90624888d98c36284454
@@ -3347,6 +3410,15 @@ algebraic_topology.dold_kan.functor_gamma:
 algebraic_topology.dold_kan.functor_n:
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/FunctorN.lean
   mathlib4_pr: 3543
+  mathlib4_sync_prs:
+  - labels:
+    - color: 06e039
+      name: ready-to-merge
+    - color: acff3f
+      name: easy
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 6834
   ported: true
   source:
     commit: 1995c7bbdbb0adb1b6d5acdc654f6cf46ed96cfa
@@ -3354,6 +3426,15 @@ algebraic_topology.dold_kan.functor_n:
 algebraic_topology.dold_kan.gamma_comp_n:
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/GammaCompN.lean
   mathlib4_pr: 3568
+  mathlib4_sync_prs:
+  - labels:
+    - color: 06e039
+      name: ready-to-merge
+    - color: acff3f
+      name: easy
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 6834
   ported: true
   source:
     commit: 5f68029a863bdf76029fa0f7a519e6163c14152e
@@ -3375,6 +3456,15 @@ algebraic_topology.dold_kan.homotopy_equivalence:
 algebraic_topology.dold_kan.n_comp_gamma:
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/NCompGamma.lean
   mathlib4_pr: 3576
+  mathlib4_sync_prs:
+  - labels:
+    - color: 06e039
+      name: ready-to-merge
+    - color: acff3f
+      name: easy
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 6834
   ported: true
   source:
     commit: 19d6240dcc5e5c8bd6e1e3c588b92e837af76f9e
@@ -3382,6 +3472,15 @@ algebraic_topology.dold_kan.n_comp_gamma:
 algebraic_topology.dold_kan.n_reflects_iso:
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/NReflectsIso.lean
   mathlib4_pr: 3548
+  mathlib4_sync_prs:
+  - labels:
+    - color: 06e039
+      name: ready-to-merge
+    - color: acff3f
+      name: easy
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 6834
   ported: true
   source:
     commit: 88bca0ce5d22ebfd9e73e682e51d60ea13b48347
@@ -3389,6 +3488,15 @@ algebraic_topology.dold_kan.n_reflects_iso:
 algebraic_topology.dold_kan.normalized:
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/Normalized.lean
   mathlib4_pr: 3591
+  mathlib4_sync_prs:
+  - labels:
+    - color: 06e039
+      name: ready-to-merge
+    - color: acff3f
+      name: easy
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 6834
   ported: true
   source:
     commit: d1d69e99ed34c95266668af4e288fc1c598b9a7f
@@ -3396,6 +3504,15 @@ algebraic_topology.dold_kan.normalized:
 algebraic_topology.dold_kan.notations:
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/Notations.lean
   mathlib4_pr: 3522
+  mathlib4_sync_prs:
+  - labels:
+    - color: 06e039
+      name: ready-to-merge
+    - color: acff3f
+      name: easy
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 6834
   ported: true
   source:
     commit: 3d7987cda72abc473c7cdbbb075170e9ac620042
@@ -3403,6 +3520,15 @@ algebraic_topology.dold_kan.notations:
 algebraic_topology.dold_kan.p_infty:
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/PInfty.lean
   mathlib4_pr: 3539
+  mathlib4_sync_prs:
+  - labels:
+    - color: 06e039
+      name: ready-to-merge
+    - color: acff3f
+      name: easy
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 6834
   ported: true
   source:
     commit: 31019c2504b17f85af7e0577585fad996935a317
@@ -3410,6 +3536,15 @@ algebraic_topology.dold_kan.p_infty:
 algebraic_topology.dold_kan.projections:
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/Projections.lean
   mathlib4_pr: 3536
+  mathlib4_sync_prs:
+  - labels:
+    - color: 06e039
+      name: ready-to-merge
+    - color: acff3f
+      name: easy
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 6834
   ported: true
   source:
     commit: ed98c07faf6d9de3e52771d5b00394c4294ccb4d
@@ -3417,6 +3552,15 @@ algebraic_topology.dold_kan.projections:
 algebraic_topology.dold_kan.split_simplicial_object:
   mathlib4_file: Mathlib/AlgebraicTopology/DoldKan/SplitSimplicialObject.lean
   mathlib4_pr: 3563
+  mathlib4_sync_prs:
+  - labels:
+    - color: 06e039
+      name: ready-to-merge
+    - color: acff3f
+      name: easy
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 6834
   ported: true
   source:
     commit: 31019c2504b17f85af7e0577585fad996935a317
@@ -6408,6 +6552,15 @@ category_theory.functor.basic:
 category_theory.functor.category:
   mathlib4_file: Mathlib/CategoryTheory/Functor/Category.lean
   mathlib4_pr: 749
+  mathlib4_sync_prs:
+  - labels:
+    - color: 06e039
+      name: ready-to-merge
+    - color: acff3f
+      name: easy
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 6834
   ported: true
   source:
     commit: 8350c34a64b9bc3fc64335df8006bffcadc7baa6
