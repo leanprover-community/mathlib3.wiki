@@ -12154,6 +12154,15 @@ data.set.equitable:
 data.set.finite:
   mathlib4_file: Mathlib/Data/Set/Finite.lean
   mathlib4_pr: 1734
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: 33DBEC
+      name: t-order
+    num: 6846
   ported: true
   source:
     commit: 7fdd4f3746cb059edfdb5d52cba98f66fce418c0
@@ -17340,6 +17349,15 @@ order.bounded_order:
 order.bounds.basic:
   mathlib4_file: Mathlib/Order/Bounds/Basic.lean
   mathlib4_pr: 1040
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: 33DBEC
+      name: t-order
+    num: 6846
   ported: true
   source:
     commit: 3310acfa9787aa171db6d4cba3945f6f275fe9f2
@@ -17585,6 +17603,15 @@ order.cover:
 order.directed:
   mathlib4_file: Mathlib/Order/Directed.lean
   mathlib4_pr: 963
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: 33DBEC
+      name: t-order
+    num: 6846
   ported: true
   source:
     commit: 3efd324a3a31eaa40c9d5bfc669c4fafee5f9423
@@ -17953,6 +17980,15 @@ order.lattice_intervals:
 order.liminf_limsup:
   mathlib4_file: Mathlib/Order/LiminfLimsup.lean
   mathlib4_pr: 2078
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: 33DBEC
+      name: t-order
+    num: 6846
   ported: true
   source:
     commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
@@ -20514,6 +20550,15 @@ topology.algebra.order.left_right_lim:
 topology.algebra.order.liminf_limsup:
   mathlib4_file: Mathlib/Topology/Algebra/Order/LiminfLimsup.lean
   mathlib4_pr: 2161
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: 33DBEC
+      name: t-order
+    num: 6846
   ported: true
   source:
     commit: 52932b3a083d4142e78a15dc928084a22fea9ba0
