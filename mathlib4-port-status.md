@@ -2326,7 +2326,7 @@ measure_theory.group.add_circle: Yes mathlib4#5245 f2ce6086713c78a7f880485f7917e
 measure_theory.group.arithmetic: Yes mathlib4#3823 a75898643b2d774cced9ae7c0b28c21663b99666
 measure_theory.group.fundamental_domain: Yes mathlib4#4740 eb810cf549db839dadf13353dbe69bac55acdbbc
 measure_theory.group.geometry_of_numbers: Yes mathlib4#4915 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
-measure_theory.group.integration: Yes mathlib4#4694 ec247d43814751ffceb33b758e8820df2372bf6f
+measure_theory.group.integration: Yes mathlib4#6715 ec247d43814751ffceb33b758e8820df2372bf6f
 measure_theory.group.measurable_equiv: Yes mathlib4#3912 95413e23e3d29b45c701fcd31f2dbadaf1b79cba
 measure_theory.group.measure: Yes mathlib4#4496 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.group.pointwise: Yes mathlib4#3914 66f7114a1d5cba41c47d417a034bbb2e96cf564a

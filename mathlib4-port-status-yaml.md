@@ -16136,8 +16136,8 @@ measure_theory.group.geometry_of_numbers:
     commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
     repo: leanprover-community/mathlib
 measure_theory.group.integration:
-  mathlib4_file: Mathlib/MeasureTheory/Group/Integration.lean
-  mathlib4_pr: 4694
+  mathlib4_file: Mathlib/MeasureTheory/Group/Integral.lean
+  mathlib4_pr: 6715
   ported: true
   source:
     commit: ec247d43814751ffceb33b758e8820df2372bf6f
