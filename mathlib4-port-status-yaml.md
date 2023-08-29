@@ -7619,6 +7619,15 @@ category_theory.monoidal.types.symmetric:
 category_theory.morphism_property:
   mathlib4_file: Mathlib/CategoryTheory/MorphismProperty.lean
   mathlib4_pr: 2909
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: 33DBEC
+      name: t-order
+    num: 6846
   ported: true
   source:
     commit: 7f963633766aaa3ebc8253100a5229dd463040c7
@@ -16374,6 +16383,15 @@ measure_theory.measure.doubling:
 measure_theory.measure.finite_measure:
   mathlib4_file: Mathlib/MeasureTheory/Measure/FiniteMeasure.lean
   mathlib4_pr: 4747
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: 33DBEC
+      name: t-order
+    num: 6846
   ported: true
   source:
     commit: f2ce6086713c78a7f880485f7917ea547a215982
@@ -16509,6 +16527,15 @@ measure_theory.measure.outer_measure:
 measure_theory.measure.portmanteau:
   mathlib4_file: Mathlib/MeasureTheory/Measure/Portmanteau.lean
   mathlib4_pr: 4938
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: 33DBEC
+      name: t-order
+    num: 6846
   ported: true
   source:
     commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
@@ -16516,6 +16543,15 @@ measure_theory.measure.portmanteau:
 measure_theory.measure.probability_measure:
   mathlib4_file: Mathlib/MeasureTheory/Measure/ProbabilityMeasure.lean
   mathlib4_pr: 4765
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: 33DBEC
+      name: t-order
+    num: 6846
   ported: true
   source:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
