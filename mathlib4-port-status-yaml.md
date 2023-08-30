@@ -14545,6 +14545,15 @@ linear_algebra.affine_space.slope:
 linear_algebra.alternating:
   mathlib4_file: Mathlib/LinearAlgebra/Alternating.lean
   mathlib4_pr: 3337
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 6889
   ported: true
   source:
     commit: bd65478311e4dfd41f48bf38c7e3b02fb75d0163
@@ -14699,6 +14708,15 @@ linear_algebra.cross_product:
 linear_algebra.determinant:
   mathlib4_file: Mathlib/LinearAlgebra/Determinant.lean
   mathlib4_pr: 3694
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 6889
   ported: true
   source:
     commit: bd65478311e4dfd41f48bf38c7e3b02fb75d0163
@@ -15231,6 +15249,15 @@ linear_algebra.multilinear.tensor_product:
 linear_algebra.orientation:
   mathlib4_file: Mathlib/LinearAlgebra/Orientation.lean
   mathlib4_pr: 3777
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    num: 6889
   ported: true
   source:
     commit: ce11c3c2a285bbe6937e26d9792fda4e51f3fe1a
