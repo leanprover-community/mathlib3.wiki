@@ -15299,7 +15299,19 @@ linear_algebra.quadratic_form.complex:
     commit: 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
     repo: leanprover-community/mathlib
 linear_algebra.quadratic_form.dual:
+  labels:
+  - color: ffee44
+    name: awaiting-review
+  - color: 006B75
+    name: mathlib-port
+  - color: E96E5B
+    name: awaiting-CI
+  mathlib4_file: Mathlib/LinearAlgebra/QuadraticForm/Dual.lean
+  mathlib4_pr: 6885
   ported: false
+  source:
+    commit: d11f435d4e34a6cea0a1797d6b625b0c170be845
+    repo: leanprover-community/mathlib
 linear_algebra.quadratic_form.isometry:
   mathlib4_file: Mathlib/LinearAlgebra/QuadraticForm/IsometryEquiv.lean
   mathlib4_pr: 6305

@@ -2206,7 +2206,7 @@ linear_algebra.projective_space.independence: Yes mathlib4#3728 1e82f5ec4645f6a9
 linear_algebra.projective_space.subspace: Yes mathlib4#3832 70fd9563a21e7b963887c9360bd29b2393e6225a
 linear_algebra.quadratic_form.basic: Yes mathlib4#4432 11b92770e4d49ff3982504c4dab918ac0887fe33
 linear_algebra.quadratic_form.complex: Yes mathlib4#4733 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
-linear_algebra.quadratic_form.dual: 'No'
+linear_algebra.quadratic_form.dual: No mathlib4#6885 d11f435d4e34a6cea0a1797d6b625b0c170be845
 linear_algebra.quadratic_form.isometry: Yes mathlib4#6305 14b69e9f3c16630440a2cbd46f1ddad0d561dee7
 linear_algebra.quadratic_form.prod: Yes mathlib4#4735 9b2755b951bc323c962bd072cd447b375cf58101
 linear_algebra.quadratic_form.real: Yes mathlib4#4758 0b9eaaa7686280fad8cce467f5c3c57ee6ce77f8
