@@ -21495,15 +21495,15 @@ topology.metric_space.dilation:
     commit: 93f880918cb51905fd51b76add8273cbc27718ab
     repo: leanprover-community/mathlib
 topology.metric_space.emetric_paracompact:
-  mathlib4_file: Mathlib/Topology/MetricSpace/EMetricParacompact.lean
-  mathlib4_pr: 2599
+  mathlib4_file: Mathlib/Topology/EMetricSpace/Paracompact.lean
+  mathlib4_pr: 6853
   ported: true
   source:
     commit: 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
     repo: leanprover-community/mathlib
 topology.metric_space.emetric_space:
-  mathlib4_file: Mathlib/Topology/MetricSpace/EMetricSpace.lean
-  mathlib4_pr: 2407
+  mathlib4_file: Mathlib/Topology/EMetricSpace/Basic.lean
+  mathlib4_pr: 6853
   ported: true
   source:
     commit: 195fcd60ff2bfe392543bceb0ec2adcdb472db4c

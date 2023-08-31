@@ -3070,8 +3070,8 @@ topology.metric_space.closeds: Yes mathlib4#3338 f2ce6086713c78a7f880485f7917ea5
 topology.metric_space.completion: Yes mathlib4#2756 f2ce6086713c78a7f880485f7917ea547a215982
 topology.metric_space.contracting: Yes mathlib4#3323 f2ce6086713c78a7f880485f7917ea547a215982
 topology.metric_space.dilation: Yes mathlib4#5442 93f880918cb51905fd51b76add8273cbc27718ab
-topology.metric_space.emetric_paracompact: Yes mathlib4#2599 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
-topology.metric_space.emetric_space: Yes mathlib4#2407 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
+topology.metric_space.emetric_paracompact: Yes mathlib4#6853 57ac39bd365c2f80589a700f9fbb664d3a1a30c2
+topology.metric_space.emetric_space: Yes mathlib4#6853 195fcd60ff2bfe392543bceb0ec2adcdb472db4c
 topology.metric_space.equicontinuity: Yes mathlib4#2638 f2ce6086713c78a7f880485f7917ea547a215982
 topology.metric_space.gluing: Yes mathlib4#2711 e1a7bdeb4fd826b7e71d130d34988f0a2d26a177
 topology.metric_space.gromov_hausdorff: Yes mathlib4#4635 0c1f285a9f6e608ae2bdffa3f993eafb01eba829
