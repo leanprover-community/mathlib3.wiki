@@ -14551,8 +14551,6 @@ linear_algebra.alternating:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 6889
   ported: true
   source:
@@ -14714,8 +14712,6 @@ linear_algebra.determinant:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 6889
   ported: true
   source:
@@ -15255,8 +15251,6 @@ linear_algebra.orientation:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     num: 6889
   ported: true
   source:
