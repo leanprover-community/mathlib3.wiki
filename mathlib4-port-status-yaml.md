@@ -21097,15 +21097,6 @@ topology.covering:
 topology.dense_embedding:
   mathlib4_file: Mathlib/Topology/DenseEmbedding.lean
   mathlib4_pr: 2003
-  mathlib4_sync_prs:
-  - labels:
-    - color: 2CBBD9
-      name: documentation
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    num: 6817
   ported: true
   source:
     commit: d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
