@@ -21101,8 +21101,8 @@ topology.dense_embedding:
   - labels:
     - color: 2CBBD9
       name: documentation
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     num: 6817
