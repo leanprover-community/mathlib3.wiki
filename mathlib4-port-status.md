@@ -3015,7 +3015,7 @@ topology.continuous_function.weierstrass: Yes mathlib4#4698 17ef379e997badd73e5e
 topology.continuous_function.zero_at_infty: Yes mathlib4#4255 ba5ff5ad5d120fb0ef094ad2994967e9bfaf5112
 topology.continuous_on: Yes mathlib4#1907 d4f691b9e5f94cfc64639973f3544c95f8d5d494
 topology.covering: Yes mathlib4#3031 e473c3198bb41f68560cab68a0529c854b618833
-topology.dense_embedding: Yes mathlib4#2003 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
+topology.dense_embedding: Yes mathlib4#2003 148aefbd371a25f1cff33c85f20c661ce3155def
 topology.discrete_quotient: Yes mathlib4#2157 d101e93197bb5f6ea89bd7ba386b7f7dff1f3903
 topology.extend_from: Yes mathlib4#2055 b363547b3113d350d053abdf2884e9850a56b205
 topology.extremally_disconnected: Yes mathlib4#3616 7e281deff072232a3c5b3e90034bd65dde396312

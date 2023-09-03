@@ -21099,7 +21099,7 @@ topology.dense_embedding:
   mathlib4_pr: 2003
   ported: true
   source:
-    commit: d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
+    commit: 148aefbd371a25f1cff33c85f20c661ce3155def
     repo: leanprover-community/mathlib
 topology.discrete_quotient:
   mathlib4_file: Mathlib/Topology/DiscreteQuotient.lean
