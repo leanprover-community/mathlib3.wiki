@@ -1960,7 +1960,7 @@ group_theory.finiteness: Yes mathlib4#2187 dde670c9a3f503647fd5bfdf1037bad526d33
 group_theory.free_abelian_group: Yes mathlib4#2247 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 group_theory.free_abelian_group_finsupp: Yes mathlib4#3441 47b51515e69f59bca5cf34ef456e6000fe205a69
 group_theory.free_group: Yes mathlib4#1867 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
-group_theory.free_product: Yes mathlib4#6055 9114ddffa023340c9ec86965e00cdd6fe26fcdf6
+group_theory.free_product: Yes mathlib4#6828 9114ddffa023340c9ec86965e00cdd6fe26fcdf6
 group_theory.group_action.basic: Yes mathlib4#1845 d30d31261cdb4d2f5e612eabc3c4bf45556350d5
 group_theory.group_action.big_operators: Yes mathlib4#1655 008205aa645b3f194c1da47025c5f110c8406eab
 group_theory.group_action.conj_act: Yes mathlib4#1871 4be589053caf347b899a494da75410deb55fb3ef
