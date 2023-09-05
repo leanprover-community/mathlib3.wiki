@@ -15668,8 +15668,8 @@ logic.nonempty:
     commit: d2d8742b0c21426362a9dacebc6005db895ca963
     repo: leanprover-community/mathlib
 logic.nontrivial:
-  mathlib4_file: Mathlib/Logic/Nontrivial.lean
-  mathlib4_pr: 520
+  mathlib4_file: Mathlib/Logic/Nontrivial/Defs.lean
+  mathlib4_pr: 6959
   ported: true
   source:
     commit: 48fb5b5280e7c81672afc9524185ae994553ebf4
