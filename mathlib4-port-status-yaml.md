@@ -7621,8 +7621,8 @@ category_theory.morphism_property:
   mathlib4_pr: 2909
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: f9d0c4
+      name: awaiting-author
     - color: D4C5F9
       name: mathlib3-pair
     - color: 33DBEC
@@ -12165,8 +12165,8 @@ data.set.finite:
   mathlib4_pr: 1734
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: f9d0c4
+      name: awaiting-author
     - color: D4C5F9
       name: mathlib3-pair
     - color: 33DBEC
@@ -16416,8 +16416,8 @@ measure_theory.measure.finite_measure:
   mathlib4_pr: 4747
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: f9d0c4
+      name: awaiting-author
     - color: D4C5F9
       name: mathlib3-pair
     - color: 33DBEC
@@ -16560,8 +16560,8 @@ measure_theory.measure.portmanteau:
   mathlib4_pr: 4938
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: f9d0c4
+      name: awaiting-author
     - color: D4C5F9
       name: mathlib3-pair
     - color: 33DBEC
@@ -16576,8 +16576,8 @@ measure_theory.measure.probability_measure:
   mathlib4_pr: 4765
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: f9d0c4
+      name: awaiting-author
     - color: D4C5F9
       name: mathlib3-pair
     - color: 33DBEC
@@ -17418,8 +17418,8 @@ order.bounds.basic:
   mathlib4_pr: 1040
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: f9d0c4
+      name: awaiting-author
     - color: D4C5F9
       name: mathlib3-pair
     - color: 33DBEC
@@ -17672,8 +17672,8 @@ order.directed:
   mathlib4_pr: 963
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: f9d0c4
+      name: awaiting-author
     - color: D4C5F9
       name: mathlib3-pair
     - color: 33DBEC
@@ -18049,8 +18049,8 @@ order.liminf_limsup:
   mathlib4_pr: 2078
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: f9d0c4
+      name: awaiting-author
     - color: D4C5F9
       name: mathlib3-pair
     - color: 33DBEC
@@ -20619,8 +20619,8 @@ topology.algebra.order.liminf_limsup:
   mathlib4_pr: 2161
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: f9d0c4
+      name: awaiting-author
     - color: D4C5F9
       name: mathlib3-pair
     - color: 33DBEC
