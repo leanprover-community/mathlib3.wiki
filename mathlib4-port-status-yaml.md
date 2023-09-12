@@ -1105,8 +1105,8 @@ algebra.group.commutator:
     commit: c4658a649d216f57e99621708b09dcb3dcccbd23
     repo: leanprover-community/mathlib
 algebra.group.commute:
-  mathlib4_file: Mathlib/Algebra/Group/Commute.lean
-  mathlib4_pr: 457
+  mathlib4_file: Mathlib/Algebra/Group/Commute/Defs.lean
+  mathlib4_pr: 7098
   ported: true
   source:
     commit: 05101c3df9d9cfe9430edc205860c79b6d660102
@@ -1175,8 +1175,8 @@ algebra.group.prod:
     commit: cd391184c85986113f8c00844cfe6dda1d34be3d
     repo: leanprover-community/mathlib
 algebra.group.semiconj:
-  mathlib4_file: Mathlib/Algebra/Group/Semiconj.lean
-  mathlib4_pr: 457
+  mathlib4_file: Mathlib/Algebra/Group/Semiconj/Defs.lean
+  mathlib4_pr: 7098
   ported: true
   source:
     commit: a148d797a1094ab554ad4183a4ad6f130358ef64
@@ -1420,8 +1420,8 @@ algebra.hom.freiman:
     commit: f694c7dead66f5d4c80f446c796a5aad14707f0e
     repo: leanprover-community/mathlib
 algebra.hom.group:
-  mathlib4_file: Mathlib/Algebra/Hom/Group.lean
-  mathlib4_pr: 659
+  mathlib4_file: Mathlib/Algebra/Hom/Group/Defs.lean
+  mathlib4_pr: 7094
   ported: true
   source:
     commit: a148d797a1094ab554ad4183a4ad6f130358ef64
@@ -1455,8 +1455,8 @@ algebra.hom.non_unital_alg:
     commit: bd9851ca476957ea4549eb19b40e7b5ade9428cc
     repo: leanprover-community/mathlib
 algebra.hom.ring:
-  mathlib4_file: Mathlib/Algebra/Hom/Ring.lean
-  mathlib4_pr: 958
+  mathlib4_file: Mathlib/Algebra/Hom/Ring/Defs.lean
+  mathlib4_pr: 7094
   ported: true
   source:
     commit: cf9386b56953fb40904843af98b7a80757bbe7f9
@@ -6364,8 +6364,8 @@ category_theory.extensive:
     commit: 178a32653e369dce2da68dc6b2694e385d484ef1
     repo: leanprover-community/mathlib
 category_theory.filtered:
-  mathlib4_file: Mathlib/CategoryTheory/Filtered.lean
-  mathlib4_pr: 2493
+  mathlib4_file: Mathlib/CategoryTheory/Filtered/Basic.lean
+  mathlib4_pr: 6212
   ported: true
   source:
     commit: 14e80e85cbca5872a329fbfd3d1f3fd64e306934
@@ -9189,7 +9189,7 @@ data.dfinsupp.multiset:
   mathlib4_pr: 5822
   ported: true
   source:
-    commit: 1d29de43a5ba4662dd33b5cfeecfc2a27a5a8a29
+    commit: 442a83d738cb208d3600056c489be16900ba701d
     repo: leanprover-community/mathlib
 data.dfinsupp.ne_locus:
   mathlib4_file: Mathlib/Data/DFinsupp/NeLocus.lean
@@ -9378,7 +9378,7 @@ data.finset.basic:
   mathlib4_pr: 429
   ported: true
   source:
-    commit: d9e96a3e3e0894e93e10aff5244f4c96655bac1c
+    commit: 442a83d738cb208d3600056c489be16900ba701d
     repo: leanprover-community/mathlib
 data.finset.card:
   mathlib4_file: Mathlib/Data/Finset/Card.lean
@@ -9434,14 +9434,14 @@ data.finset.lattice:
   mathlib4_pr: 1606
   ported: true
   source:
-    commit: 1d29de43a5ba4662dd33b5cfeecfc2a27a5a8a29
+    commit: 442a83d738cb208d3600056c489be16900ba701d
     repo: leanprover-community/mathlib
 data.finset.locally_finite:
   mathlib4_file: Mathlib/Data/Finset/LocallyFinite.lean
   mathlib4_pr: 1837
   ported: true
   source:
-    commit: 1d29de43a5ba4662dd33b5cfeecfc2a27a5a8a29
+    commit: 442a83d738cb208d3600056c489be16900ba701d
     repo: leanprover-community/mathlib
 data.finset.mul_antidiagonal:
   mathlib4_file: Mathlib/Data/Finset/MulAntidiagonal.lean
@@ -11760,8 +11760,8 @@ data.rat.big_operators:
     commit: 008205aa645b3f194c1da47025c5f110c8406eab
     repo: leanprover-community/mathlib
 data.rat.cast:
-  mathlib4_file: Mathlib/Data/Rat/Cast.lean
-  mathlib4_pr: 1261
+  mathlib4_file: Mathlib/Data/Rat/Cast/Lemmas.lean
+  mathlib4_pr: 7092
   ported: true
   source:
     commit: acebd8d49928f6ed8920e502a6c90674e75bd441
@@ -11809,7 +11809,19 @@ data.rat.lemmas:
     commit: 550b58538991c8977703fdeb7c9d51a5aa27df11
     repo: leanprover-community/mathlib
 data.rat.meta_defs:
+  labels:
+  - color: cc317c
+    name: help-wanted
+  - color: 006B75
+    name: mathlib-port
+  - color: 33DBEC
+    name: t-meta
+  mathlib4_file: Mathlib/Data/Rat/MetaDefs.lean
+  mathlib4_pr: 5934
   ported: false
+  source:
+    commit: c18a48e9f71115845326e03443913f0c3694c153
+    repo: leanprover-community/mathlib
 data.rat.nnrat:
   mathlib4_file: Mathlib/Data/Rat/NNRat.lean
   mathlib4_pr: 2392
@@ -12274,17 +12286,6 @@ data.set.intervals.surj_on:
 data.set.intervals.unordered_interval:
   mathlib4_file: Mathlib/Data/Set/Intervals/UnorderedInterval.lean
   mathlib4_pr: 1062
-  mathlib4_sync_prs:
-  - labels:
-    - color: ffee44
-      name: awaiting-review
-    - color: D4C5F9
-      name: mathlib3-pair
-    - color: 33DBEC
-      name: t-analysis
-    - color: 33DBEC
-      name: t-order
-    num: 6339
   ported: true
   source:
     commit: 4020ddee5b4580a409bfda7d2f42726ce86ae674
@@ -15663,8 +15664,8 @@ map_floor:
     commit: 328375597f2c0dd00522d9c2e5a33b6a6128feeb
     repo: leanprover-community/mathlib
 measure_theory.card_measurable_space:
-  mathlib4_file: Mathlib/MeasureTheory/CardMeasurableSpace.lean
-  mathlib4_pr: 2516
+  mathlib4_file: Mathlib/MeasureTheory/MeasurableSpace/Card.lean
+  mathlib4_pr: 7045
   ported: true
   source:
     commit: f2b108e8e97ba393f22bf794989984ddcc1da89b
@@ -16302,15 +16303,15 @@ measure_theory.lattice:
     commit: a95b442734d137aef46c1871e147089877fd0f62
     repo: leanprover-community/mathlib
 measure_theory.measurable_space:
-  mathlib4_file: Mathlib/MeasureTheory/MeasurableSpace.lean
-  mathlib4_pr: 2174
+  mathlib4_file: Mathlib/MeasureTheory/MeasurableSpace/Basic.lean
+  mathlib4_pr: 7045
   ported: true
   source:
     commit: c14c8fcde993801fca8946b0d80131a1a81d1520
     repo: leanprover-community/mathlib
 measure_theory.measurable_space_def:
-  mathlib4_file: Mathlib/MeasureTheory/MeasurableSpaceDef.lean
-  mathlib4_pr: 2108
+  mathlib4_file: Mathlib/MeasureTheory/MeasurableSpace/Defs.lean
+  mathlib4_pr: 7045
   ported: true
   source:
     commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
@@ -16896,7 +16897,7 @@ number_theory.legendre_symbol.gauss_eisenstein_lemmas:
   mathlib4_pr: 5492
   ported: true
   source:
-    commit: c471da714c044131b90c133701e51b877c246677
+    commit: 442a83d738cb208d3600056c489be16900ba701d
     repo: leanprover-community/mathlib
 number_theory.legendre_symbol.gauss_sum:
   mathlib4_file: Mathlib/NumberTheory/LegendreSymbol/GaussSum.lean
