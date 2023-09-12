@@ -1236,6 +1236,7 @@ combinatorics.quiver.push: Yes mathlib4#868 2258b40dacd2942571c8ce136215350c702d
 combinatorics.quiver.single_obj: Yes mathlib4#1686 509de852e1de55e1efa8eacfa11df0823f26f226
 combinatorics.quiver.subquiver: Yes mathlib4#828 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 combinatorics.quiver.symmetric: Yes mathlib4#971 706d88f2b8fdfeb0b22796433d7a6c1a010af9f2
+combinatorics.set_family.ahlswede_zhang: 'No'
 combinatorics.set_family.compression.down: Yes mathlib4#1604 9003f28797c0664a49e4179487267c494477d853
 combinatorics.set_family.compression.uv: Yes mathlib4#1600 6f8ab7de1c4b78a68ab8cf7dd83d549eb78a68a1
 combinatorics.set_family.harris_kleitman: Yes mathlib4#2060 b363547b3113d350d053abdf2884e9850a56b205

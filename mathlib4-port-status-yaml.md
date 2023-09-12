@@ -8421,6 +8421,8 @@ combinatorics.quiver.symmetric:
   source:
     commit: 706d88f2b8fdfeb0b22796433d7a6c1a010af9f2
     repo: leanprover-community/mathlib
+combinatorics.set_family.ahlswede_zhang:
+  ported: false
 combinatorics.set_family.compression.down:
   mathlib4_file: Mathlib/Combinatorics/SetFamily/Compression/Down.lean
   mathlib4_pr: 1604
