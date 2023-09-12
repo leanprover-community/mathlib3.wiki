@@ -16837,8 +16837,8 @@ number_theory.divisors:
     commit: e8638a0fcaf73e4500469f368ef9494e495099b3
     repo: leanprover-community/mathlib
 number_theory.fermat4:
-  mathlib4_file: Mathlib/NumberTheory/Fermat4.lean
-  mathlib4_pr: 3064
+  mathlib4_file: Mathlib/NumberTheory/FLT/Four.lean
+  mathlib4_pr: 6508
   ported: true
   source:
     commit: 10b4e499f43088dd3bb7b5796184ad5216648ab1
