@@ -9569,8 +9569,8 @@ data.finset.sum:
   mathlib4_pr: 1601
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: f9d0c4
+      name: awaiting-author
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
@@ -12549,8 +12549,8 @@ data.sum.interval:
   mathlib4_pr: 1962
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: f9d0c4
+      name: awaiting-author
     - color: D4C5F9
       name: mathlib3-pair
     - color: E96E5B
