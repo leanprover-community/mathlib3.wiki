@@ -2602,8 +2602,6 @@ algebra.order.upper_lower:
       name: delegated
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     - color: 33DBEC
       name: t-order
     num: 6816
@@ -18210,8 +18208,6 @@ order.upper_lower.basic:
       name: delegated
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     - color: 33DBEC
       name: t-order
     num: 6816
@@ -20586,8 +20582,6 @@ topology.algebra.order.upper_lower:
       name: delegated
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     - color: 33DBEC
       name: t-order
     num: 6816
