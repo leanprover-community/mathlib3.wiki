@@ -402,7 +402,7 @@ algebra.order.sub.canonical: Yes mathlib4#814 62a5626868683c104774de8d85b9855234
 algebra.order.sub.defs: Yes mathlib4#732 de29c328903507bb7aff506af9135f4bdaf1849c
 algebra.order.sub.with_top: Yes mathlib4#932 afdb4fa3b32d41106a4a09b371ce549ad7958abd
 algebra.order.to_interval_mod: Yes mathlib4#2148 213b0cff7bc5ab6696ee07cceec80829ce42efec
-algebra.order.upper_lower: Yes mathlib4#2008 d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
+algebra.order.upper_lower: Yes mathlib4#2008 c0c52abb75074ed8b73a948341f50521fbf43b4c
 algebra.order.with_zero: Yes mathlib4#903 655994e298904d7e5bbd1e18c95defd7b543eb94
 algebra.order.zero_le_one: Yes mathlib4#893 07fee0ca54c320250c98bacf31ca5f288b2bcbe2
 algebra.parity: Yes mathlib4#1092 8631e2d5ea77f6c13054d9151d82b83069680cb1
@@ -2619,7 +2619,7 @@ order.succ_pred.relation: Yes mathlib4#1295 9aba7801eeecebb61f58a5763c2b6dd1b47d
 order.sup_indep: Yes mathlib4#1627 c4c2ed622f43768eff32608d4a0f8a6cec1c047d
 order.symm_diff: Yes mathlib4#842 6eb334bd8f3433d5b08ba156b8ec3e6af47e1904
 order.synonym: Yes mathlib4#562 c4658a649d216f57e99621708b09dcb3dcccbd23
-order.upper_lower.basic: Yes mathlib4#1978 e9ce88cd0d54891c714c604076084f763dd480ed
+order.upper_lower.basic: Yes mathlib4#1978 c0c52abb75074ed8b73a948341f50521fbf43b4c
 order.upper_lower.hom: Yes mathlib4#2154 0a0ec35061ed9960bf0e7ffb0335f44447b58977
 order.upper_lower.locally_finite: Yes mathlib4#3182 3e175454d8aa6a94734afcb2ae20a2f2b6660ea5
 order.well_founded: Yes mathlib4#970 2c84c2c5496117349007d97104e7bbb471381592
@@ -2955,7 +2955,7 @@ topology.algebra.order.monotone_continuity: Yes mathlib4#2098 4c19a16e4b705bf135
 topology.algebra.order.monotone_convergence: Yes mathlib4#2097 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.order.proj_Icc: Yes mathlib4#2115 4c19a16e4b705bf135cf9a80ac18fcc99c438514
 topology.algebra.order.t5: Yes mathlib4#2102 4c19a16e4b705bf135cf9a80ac18fcc99c438514
-topology.algebra.order.upper_lower: Yes mathlib4#2503 992efbda6f85a5c9074375d3c7cb9764c64d8f72
+topology.algebra.order.upper_lower: Yes mathlib4#2503 c0c52abb75074ed8b73a948341f50521fbf43b4c
 topology.algebra.polynomial: Yes mathlib4#3168 565eb991e264d0db702722b4bde52ee5173c9950
 topology.algebra.ring.basic: Yes mathlib4#2614 9a59dcb7a2d06bf55da57b9030169219980660cd
 topology.algebra.ring.ideal: Yes mathlib4#2754 9a59dcb7a2d06bf55da57b9030169219980660cd

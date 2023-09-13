@@ -2598,7 +2598,7 @@ algebra.order.upper_lower:
   mathlib4_pr: 2008
   ported: true
   source:
-    commit: d90e4e186f1d18e375dcd4e5b5f6364b01cb3e46
+    commit: c0c52abb75074ed8b73a948341f50521fbf43b4c
     repo: leanprover-community/mathlib
 algebra.order.with_zero:
   mathlib4_file: Mathlib/Algebra/Order/WithZero.lean
@@ -18159,7 +18159,7 @@ order.upper_lower.basic:
   mathlib4_pr: 1978
   ported: true
   source:
-    commit: e9ce88cd0d54891c714c604076084f763dd480ed
+    commit: c0c52abb75074ed8b73a948341f50521fbf43b4c
     repo: leanprover-community/mathlib
 order.upper_lower.hom:
   mathlib4_file: Mathlib/Order/UpperLower/Hom.lean
@@ -20515,7 +20515,7 @@ topology.algebra.order.upper_lower:
   mathlib4_pr: 2503
   ported: true
   source:
-    commit: 992efbda6f85a5c9074375d3c7cb9764c64d8f72
+    commit: c0c52abb75074ed8b73a948341f50521fbf43b4c
     repo: leanprover-community/mathlib
 topology.algebra.polynomial:
   mathlib4_file: Mathlib/Topology/Algebra/Polynomial.lean
