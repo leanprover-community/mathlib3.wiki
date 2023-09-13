@@ -2600,6 +2600,8 @@ algebra.order.upper_lower:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     - color: 33DBEC
@@ -18170,6 +18172,8 @@ order.upper_lower.basic:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     - color: 33DBEC
@@ -20535,6 +20539,8 @@ topology.algebra.order.upper_lower:
   - labels:
     - color: bfd4f2
       name: delegated
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     - color: 33DBEC
