@@ -12142,18 +12142,9 @@ data.set.equitable:
 data.set.finite:
   mathlib4_file: Mathlib/Data/Set/Finite.lean
   mathlib4_pr: 1734
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    - color: 33DBEC
-      name: t-order
-    num: 6846
   ported: true
   source:
-    commit: 7fdd4f3746cb059edfdb5d52cba98f66fce418c0
+    commit: ffde2d8a6e689149e44fd95fa862c23a57f8c780
     repo: leanprover-community/mathlib
 data.set.function:
   mathlib4_file: Mathlib/Data/Set/Function.lean
@@ -17331,18 +17322,9 @@ order.bounded_order:
 order.bounds.basic:
   mathlib4_file: Mathlib/Order/Bounds/Basic.lean
   mathlib4_pr: 1040
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    - color: 33DBEC
-      name: t-order
-    num: 6846
   ported: true
   source:
-    commit: 3310acfa9787aa171db6d4cba3945f6f275fe9f2
+    commit: ffde2d8a6e689149e44fd95fa862c23a57f8c780
     repo: leanprover-community/mathlib
 order.bounds.order_iso:
   mathlib4_file: Mathlib/Order/Bounds/OrderIso.lean
@@ -17585,18 +17567,9 @@ order.cover:
 order.directed:
   mathlib4_file: Mathlib/Order/Directed.lean
   mathlib4_pr: 963
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    - color: 33DBEC
-      name: t-order
-    num: 6846
   ported: true
   source:
-    commit: 3efd324a3a31eaa40c9d5bfc669c4fafee5f9423
+    commit: ffde2d8a6e689149e44fd95fa862c23a57f8c780
     repo: leanprover-community/mathlib
 order.disjoint:
   mathlib4_file: Mathlib/Order/Disjoint.lean
@@ -17962,18 +17935,9 @@ order.lattice_intervals:
 order.liminf_limsup:
   mathlib4_file: Mathlib/Order/LiminfLimsup.lean
   mathlib4_pr: 2078
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    - color: 33DBEC
-      name: t-order
-    num: 6846
   ported: true
   source:
-    commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+    commit: ffde2d8a6e689149e44fd95fa862c23a57f8c780
     repo: leanprover-community/mathlib
 order.locally_finite:
   mathlib4_file: Mathlib/Order/LocallyFinite.lean
@@ -20532,18 +20496,9 @@ topology.algebra.order.left_right_lim:
 topology.algebra.order.liminf_limsup:
   mathlib4_file: Mathlib/Topology/Algebra/Order/LiminfLimsup.lean
   mathlib4_pr: 2161
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    - color: 33DBEC
-      name: t-order
-    num: 6846
   ported: true
   source:
-    commit: 52932b3a083d4142e78a15dc928084a22fea9ba0
+    commit: ffde2d8a6e689149e44fd95fa862c23a57f8c780
     repo: leanprover-community/mathlib
 topology.algebra.order.monotone_continuity:
   mathlib4_file: Mathlib/Topology/Algebra/Order/MonotoneContinuity.lean
