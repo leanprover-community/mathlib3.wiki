@@ -2598,10 +2598,12 @@ algebra.order.upper_lower:
   mathlib4_pr: 2008
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     - color: 33DBEC
       name: t-order
     num: 6816
@@ -12144,8 +12146,8 @@ data.set.finite:
   mathlib4_pr: 1734
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     - color: 33DBEC
@@ -17333,8 +17335,8 @@ order.bounds.basic:
   mathlib4_pr: 1040
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     - color: 33DBEC
@@ -17587,8 +17589,8 @@ order.directed:
   mathlib4_pr: 963
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     - color: 33DBEC
@@ -17964,8 +17966,8 @@ order.liminf_limsup:
   mathlib4_pr: 2078
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     - color: 33DBEC
@@ -18204,10 +18206,12 @@ order.upper_lower.basic:
   mathlib4_pr: 1978
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     - color: 33DBEC
       name: t-order
     num: 6816
@@ -20534,8 +20538,8 @@ topology.algebra.order.liminf_limsup:
   mathlib4_pr: 2161
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     - color: 33DBEC
@@ -20578,10 +20582,12 @@ topology.algebra.order.upper_lower:
   mathlib4_pr: 2503
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: bfd4f2
+      name: delegated
     - color: D4C5F9
       name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
     - color: 33DBEC
       name: t-order
     num: 6816
