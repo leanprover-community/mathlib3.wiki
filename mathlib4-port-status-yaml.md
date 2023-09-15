@@ -8760,6 +8760,17 @@ computability.regular_expressions:
 computability.tm_computable:
   mathlib4_file: Mathlib/Computability/TMComputable.lean
   mathlib4_pr: 2800
+  mathlib4_sync_prs:
+  - labels:
+    - color: 1FC6A4
+      name: good first issue
+    - color: e899cd
+      name: WIP
+    - color: c5c5c5
+      name: please-adopt
+    - color: D4C5F9
+      name: mathlib3-pair
+    num: 7172
   ported: true
   source:
     commit: 6f9cb03e8a39ea345796a13c6639cb330e50869b
