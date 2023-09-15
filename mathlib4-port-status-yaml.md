@@ -13529,8 +13529,8 @@ group_theory.free_group:
     commit: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
     repo: leanprover-community/mathlib
 group_theory.free_product:
-  mathlib4_file: Mathlib/GroupTheory/Coprod.lean
-  mathlib4_pr: 6828
+  mathlib4_file: Mathlib/GroupTheory/CoprodI.lean
+  mathlib4_pr: 6055
   ported: true
   source:
     commit: 9114ddffa023340c9ec86965e00cdd6fe26fcdf6
