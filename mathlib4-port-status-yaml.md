@@ -9587,6 +9587,15 @@ data.finset.sum:
 data.finset.sups:
   mathlib4_file: Mathlib/Data/Finset/Sups.lean
   mathlib4_pr: 1663
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: 33DBEC
+      name: t-order
+    num: 7254
   ported: true
   source:
     commit: 20715f4ac6819ef2453d9e5106ecd086a5dc2a5e
