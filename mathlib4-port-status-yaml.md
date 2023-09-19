@@ -12102,6 +12102,17 @@ data.set.accumulate:
 data.set.basic:
   mathlib4_file: Mathlib/Data/Set/Basic.lean
   mathlib4_pr: 892
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    - color: 33DBEC
+      name: t-measure-probability
+    num: 2513
   ported: true
   source:
     commit: 48fb5b5280e7c81672afc9524185ae994553ebf4
@@ -12165,6 +12176,17 @@ data.set.functor:
 data.set.image:
   mathlib4_file: Mathlib/Data/Set/Image.lean
   mathlib4_pr: 949
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    - color: 33DBEC
+      name: t-measure-probability
+    num: 2513
   ported: true
   source:
     commit: 48fb5b5280e7c81672afc9524185ae994553ebf4
@@ -16300,6 +16322,17 @@ measure_theory.lattice:
 measure_theory.measurable_space:
   mathlib4_file: Mathlib/MeasureTheory/MeasurableSpace/Basic.lean
   mathlib4_pr: 7045
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    - color: 33DBEC
+      name: t-measure-probability
+    num: 2513
   ported: true
   source:
     commit: c14c8fcde993801fca8946b0d80131a1a81d1520
@@ -16307,6 +16340,17 @@ measure_theory.measurable_space:
 measure_theory.measurable_space_def:
   mathlib4_file: Mathlib/MeasureTheory/MeasurableSpace/Defs.lean
   mathlib4_pr: 7045
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    - color: 33DBEC
+      name: t-measure-probability
+    num: 2513
   ported: true
   source:
     commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
