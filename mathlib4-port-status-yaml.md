@@ -13611,15 +13611,6 @@ group_theory.group_action.fixing_subgroup:
 group_theory.group_action.group:
   mathlib4_file: Mathlib/GroupTheory/GroupAction/Group.lean
   mathlib4_pr: 1146
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    - color: 33DBEC
-      name: t-measure-probability
-    num: 6223
   ported: true
   source:
     commit: ba2245edf0c8bb155f1569fd9b9492a9b384cde6
@@ -16112,15 +16103,6 @@ measure_theory.group.arithmetic:
 measure_theory.group.fundamental_domain:
   mathlib4_file: Mathlib/MeasureTheory/Group/FundamentalDomain.lean
   mathlib4_pr: 4740
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    - color: 33DBEC
-      name: t-measure-probability
-    num: 6223
   ported: true
   source:
     commit: eb810cf549db839dadf13353dbe69bac55acdbbc
@@ -16444,15 +16426,6 @@ measure_theory.measure.haar.of_basis:
 measure_theory.measure.haar.quotient:
   mathlib4_file: Mathlib/MeasureTheory/Measure/Haar/Quotient.lean
   mathlib4_pr: 4770
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    - color: 33DBEC
-      name: t-measure-probability
-    num: 6223
   ported: true
   source:
     commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
@@ -20295,15 +20268,6 @@ topology.algebra.group_with_zero:
 topology.algebra.infinite_sum.basic:
   mathlib4_file: Mathlib/Topology/Algebra/InfiniteSum/Basic.lean
   mathlib4_pr: 2500
-  mathlib4_sync_prs:
-  - labels:
-    - color: 06e039
-      name: ready-to-merge
-    - color: D4C5F9
-      name: mathlib3-pair
-    - color: 33DBEC
-      name: t-measure-probability
-    num: 6223
   ported: true
   source:
     commit: 3b1890e71632be9e3b2086ab512c3259a7e9a3ef
