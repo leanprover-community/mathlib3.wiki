@@ -13613,8 +13613,8 @@ group_theory.group_action.group:
   mathlib4_pr: 1146
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     - color: 33DBEC
@@ -16114,8 +16114,8 @@ measure_theory.group.fundamental_domain:
   mathlib4_pr: 4740
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     - color: 33DBEC
@@ -16446,8 +16446,8 @@ measure_theory.measure.haar.quotient:
   mathlib4_pr: 4770
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     - color: 33DBEC
@@ -20297,8 +20297,8 @@ topology.algebra.infinite_sum.basic:
   mathlib4_pr: 2500
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     - color: 33DBEC
