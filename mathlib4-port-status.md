@@ -1968,7 +1968,7 @@ group_theory.group_action.conj_act: Yes mathlib4#1871 4be589053caf347b899a494da7
 group_theory.group_action.defs: Yes mathlib4#854 dad7ecf9a1feae63e6e49f07619b7087403fb8d4
 group_theory.group_action.embedding: Yes mathlib4#1277 a437a2499163d85d670479f69f625f461cc5fef9
 group_theory.group_action.fixing_subgroup: Yes mathlib4#1868 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
-group_theory.group_action.group: Yes mathlib4#1146 ba2245edf0c8bb155f1569fd9b9492a9b384cde6
+group_theory.group_action.group: Yes mathlib4#1146 3b52265189f3fb43aa631edffce5d060fafaf82f
 group_theory.group_action.opposite: Yes mathlib4#1001 4330aae21f538b862f8aead371cfb6ee556398f1
 group_theory.group_action.option: Yes mathlib4#884 f1a2caaf51ef593799107fe9a8d5e411599f3996
 group_theory.group_action.pi: Yes mathlib4#1115 bbeb185db4ccee8ed07dc48449414ebfa39cb821
@@ -2325,7 +2325,7 @@ measure_theory.function.uniform_integrable: Yes mathlib4#4577 57ac39bd365c2f8058
 measure_theory.group.action: Yes mathlib4#4431 f2ce6086713c78a7f880485f7917ea547a215982
 measure_theory.group.add_circle: Yes mathlib4#5245 f2ce6086713c78a7f880485f7917ea547a215982
 measure_theory.group.arithmetic: Yes mathlib4#3823 a75898643b2d774cced9ae7c0b28c21663b99666
-measure_theory.group.fundamental_domain: Yes mathlib4#4740 eb810cf549db839dadf13353dbe69bac55acdbbc
+measure_theory.group.fundamental_domain: Yes mathlib4#4740 3b52265189f3fb43aa631edffce5d060fafaf82f
 measure_theory.group.geometry_of_numbers: Yes mathlib4#4915 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.group.integration: Yes mathlib4#6715 ec247d43814751ffceb33b758e8820df2372bf6f
 measure_theory.group.measurable_equiv: Yes mathlib4#3912 95413e23e3d29b45c701fcd31f2dbadaf1b79cba
@@ -2368,7 +2368,7 @@ measure_theory.measure.haar.basic: Yes mathlib4#4517 fd5edc43dc4f10b85abfe544b88
 measure_theory.measure.haar.inner_product_space: Yes mathlib4#4708 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.measure.haar.normed_space: Yes mathlib4#4704 b84aee748341da06a6d78491367e2c0e9f15e8a5
 measure_theory.measure.haar.of_basis: Yes mathlib4#4523 92bd7b1ffeb306a89f450bee126ddd8a284c259d
-measure_theory.measure.haar.quotient: Yes mathlib4#4770 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+measure_theory.measure.haar.quotient: Yes mathlib4#4770 3b52265189f3fb43aa631edffce5d060fafaf82f
 measure_theory.measure.hausdorff: Yes mathlib4#4886 3d5c4a7a5fb0d982f97ed953161264f1dbd90ead
 measure_theory.measure.lebesgue.basic: Yes mathlib4#4552 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
 measure_theory.measure.lebesgue.complex: Yes mathlib4#4598 fd5edc43dc4f10b85abfe544b88f82cf13c5f844
@@ -2916,7 +2916,7 @@ topology.algebra.group.basic: Yes mathlib4#2267 3b1890e71632be9e3b2086ab512c3259
 topology.algebra.group.compact: Yes mathlib4#2420 f2ce6086713c78a7f880485f7917ea547a215982
 topology.algebra.group_completion: Yes mathlib4#2637 a148d797a1094ab554ad4183a4ad6f130358ef64
 topology.algebra.group_with_zero: Yes mathlib4#2288 c10e724be91096453ee3db13862b9fb9a992fef2
-topology.algebra.infinite_sum.basic: Yes mathlib4#2500 3b1890e71632be9e3b2086ab512c3259a7e9a3ef
+topology.algebra.infinite_sum.basic: Yes mathlib4#2500 3b52265189f3fb43aa631edffce5d060fafaf82f
 topology.algebra.infinite_sum.module: Yes mathlib4#3272 32253a1a1071173b33dc7d6a218cf722c6feb514
 topology.algebra.infinite_sum.order: Yes mathlib4#2644 32253a1a1071173b33dc7d6a218cf722c6feb514
 topology.algebra.infinite_sum.real: Yes mathlib4#2673 9a59dcb7a2d06bf55da57b9030169219980660cd

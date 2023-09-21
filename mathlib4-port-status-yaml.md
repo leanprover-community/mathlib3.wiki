@@ -13613,7 +13613,7 @@ group_theory.group_action.group:
   mathlib4_pr: 1146
   ported: true
   source:
-    commit: ba2245edf0c8bb155f1569fd9b9492a9b384cde6
+    commit: 3b52265189f3fb43aa631edffce5d060fafaf82f
     repo: leanprover-community/mathlib
 group_theory.group_action.opposite:
   mathlib4_file: Mathlib/GroupTheory/GroupAction/Opposite.lean
@@ -16105,7 +16105,7 @@ measure_theory.group.fundamental_domain:
   mathlib4_pr: 4740
   ported: true
   source:
-    commit: eb810cf549db839dadf13353dbe69bac55acdbbc
+    commit: 3b52265189f3fb43aa631edffce5d060fafaf82f
     repo: leanprover-community/mathlib
 measure_theory.group.geometry_of_numbers:
   mathlib4_file: Mathlib/MeasureTheory/Group/GeometryOfNumbers.lean
@@ -16428,7 +16428,7 @@ measure_theory.measure.haar.quotient:
   mathlib4_pr: 4770
   ported: true
   source:
-    commit: fd5edc43dc4f10b85abfe544b88f82cf13c5f844
+    commit: 3b52265189f3fb43aa631edffce5d060fafaf82f
     repo: leanprover-community/mathlib
 measure_theory.measure.hausdorff:
   mathlib4_file: Mathlib/MeasureTheory/Measure/Hausdorff.lean
@@ -20270,7 +20270,7 @@ topology.algebra.infinite_sum.basic:
   mathlib4_pr: 2500
   ported: true
   source:
-    commit: 3b1890e71632be9e3b2086ab512c3259a7e9a3ef
+    commit: 3b52265189f3fb43aa631edffce5d060fafaf82f
     repo: leanprover-community/mathlib
 topology.algebra.infinite_sum.module:
   mathlib4_file: Mathlib/Topology/Algebra/InfiniteSum/Module.lean
