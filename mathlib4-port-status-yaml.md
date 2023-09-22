@@ -293,8 +293,8 @@ algebra.category.Algebra.limits:
     commit: c43486ecf2a5a17479a32ce09e4818924145e90e
     repo: leanprover-community/mathlib
 algebra.category.BoolRing:
-  mathlib4_file: Mathlib/Algebra/Category/BoolRingCat.lean
-  mathlib4_pr: 5053
+  mathlib4_file: Mathlib/Algebra/Category/BoolRing.lean
+  mathlib4_pr: 3730
   ported: true
   source:
     commit: 67779f73e572fd1fec2218648b2078d167d16c0a
@@ -6075,8 +6075,8 @@ category_theory.category.Pointed:
     commit: c8ab806ef73c20cab1d87b5157e43a82c205f28e
     repo: leanprover-community/mathlib
 category_theory.category.Quiv:
-  mathlib4_file: Mathlib/CategoryTheory/Category/QuivCat.lean
-  mathlib4_pr: 2865
+  mathlib4_file: Mathlib/CategoryTheory/Category/Quiv.lean
+  mathlib4_pr: 3730
   ported: true
   source:
     commit: 350a381705199e9a070f84e98e803c3c25a97a4c
@@ -17362,57 +17362,57 @@ order.bounds.order_iso:
     commit: a59dad53320b73ef180174aae867addd707ef00e
     repo: leanprover-community/mathlib
 order.category.BddDistLat:
-  mathlib4_file: Mathlib/Order/Category/BddDistLatCat.lean
-  mathlib4_pr: 5015
+  mathlib4_file: Mathlib/Order/Category/BddDistLat.lean
+  mathlib4_pr: 3730
   ported: true
   source:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
     repo: leanprover-community/mathlib
 order.category.BddLat:
-  mathlib4_file: Mathlib/Order/Category/BddLatCat.lean
-  mathlib4_pr: 5007
+  mathlib4_file: Mathlib/Order/Category/BddLat.lean
+  mathlib4_pr: 3730
   ported: true
   source:
     commit: 7581030920af3dcb241d1df0e36f6ec8289dd6be
     repo: leanprover-community/mathlib
 order.category.BddOrd:
-  mathlib4_file: Mathlib/Order/Category/BddOrdCat.lean
-  mathlib4_pr: 4984
+  mathlib4_file: Mathlib/Order/Category/BddOrd.lean
+  mathlib4_pr: 3730
   ported: true
   source:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
     repo: leanprover-community/mathlib
 order.category.BoolAlg:
-  mathlib4_file: Mathlib/Order/Category/BoolAlgCat.lean
-  mathlib4_pr: 5023
+  mathlib4_file: Mathlib/Order/Category/BoolAlg.lean
+  mathlib4_pr: 3730
   ported: true
   source:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
     repo: leanprover-community/mathlib
 order.category.CompleteLat:
-  mathlib4_file: Mathlib/Order/Category/CompleteLatCat.lean
-  mathlib4_pr: 5019
+  mathlib4_file: Mathlib/Order/Category/CompleteLat.lean
+  mathlib4_pr: 3730
   ported: true
   source:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
     repo: leanprover-community/mathlib
 order.category.DistLat:
-  mathlib4_file: Mathlib/Order/Category/DistLatCat.lean
-  mathlib4_pr: 3458
+  mathlib4_file: Mathlib/Order/Category/DistLat.lean
+  mathlib4_pr: 3730
   ported: true
   source:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
     repo: leanprover-community/mathlib
 order.category.FinBddDistLat:
-  mathlib4_file: Mathlib/Order/Category/FinBddDistLatCat.lean
-  mathlib4_pr: 5051
+  mathlib4_file: Mathlib/Order/Category/FinBddDistLat.lean
+  mathlib4_pr: 3730
   ported: true
   source:
     commit: 937b1c59c58710ef8ed91f8727ef402d49d621a2
     repo: leanprover-community/mathlib
 order.category.FinBoolAlg:
-  mathlib4_file: Mathlib/Order/Category/FinBoolAlgCat.lean
-  mathlib4_pr: 5052
+  mathlib4_file: Mathlib/Order/Category/FinBoolAlg.lean
+  mathlib4_pr: 3730
   ported: true
   source:
     commit: 937b1c59c58710ef8ed91f8727ef402d49d621a2
@@ -17425,57 +17425,57 @@ order.category.FinPartOrd:
     commit: 937b1c59c58710ef8ed91f8727ef402d49d621a2
     repo: leanprover-community/mathlib
 order.category.Frm:
-  mathlib4_file: Mathlib/Order/Category/FrmCat.lean
-  mathlib4_pr: 3970
+  mathlib4_file: Mathlib/Order/Category/Frm.lean
+  mathlib4_pr: 3730
   ported: true
   source:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
     repo: leanprover-community/mathlib
 order.category.HeytAlg:
-  mathlib4_file: Mathlib/Order/Category/HeytAlgCat.lean
-  mathlib4_pr: 5021
+  mathlib4_file: Mathlib/Order/Category/HeytAlg.lean
+  mathlib4_pr: 3730
   ported: true
   source:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
     repo: leanprover-community/mathlib
 order.category.Lat:
-  mathlib4_file: Mathlib/Order/Category/LatCat.lean
-  mathlib4_pr: 3268
+  mathlib4_file: Mathlib/Order/Category/Lat.lean
+  mathlib4_pr: 3730
   ported: true
   source:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
     repo: leanprover-community/mathlib
 order.category.LinOrd:
-  mathlib4_file: Mathlib/Order/Category/LinOrdCat.lean
-  mathlib4_pr: 3281
+  mathlib4_file: Mathlib/Order/Category/LinOrd.lean
+  mathlib4_pr: 3730
   ported: true
   source:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
     repo: leanprover-community/mathlib
 order.category.NonemptyFinLinOrd:
-  mathlib4_file: Mathlib/Order/Category/NonemptyFinLinOrdCat.lean
-  mathlib4_pr: 3282
+  mathlib4_file: Mathlib/Order/Category/NonemptyFinLinOrd.lean
+  mathlib4_pr: 3730
   ported: true
   source:
     commit: fa4a805d16a9cd9c96e0f8edeb57dc5a07af1a19
     repo: leanprover-community/mathlib
 order.category.PartOrd:
-  mathlib4_file: Mathlib/Order/Category/PartOrdCat.lean
-  mathlib4_pr: 3266
+  mathlib4_file: Mathlib/Order/Category/PartOrd.lean
+  mathlib4_pr: 3730
   ported: true
   source:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
     repo: leanprover-community/mathlib
 order.category.Preord:
-  mathlib4_file: Mathlib/Order/Category/PreordCat.lean
-  mathlib4_pr: 3265
+  mathlib4_file: Mathlib/Order/Category/Preord.lean
+  mathlib4_pr: 3730
   ported: true
   source:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
     repo: leanprover-community/mathlib
 order.category.Semilat:
-  mathlib4_file: Mathlib/Order/Category/SemilatCat.lean
-  mathlib4_pr: 4990
+  mathlib4_file: Mathlib/Order/Category/Semilat.lean
+  mathlib4_pr: 3730
   ported: true
   source:
     commit: e8ac6315bcfcbaf2d19a046719c3b553206dac75
