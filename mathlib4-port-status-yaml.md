@@ -3070,15 +3070,15 @@ algebraic_geometry.limits:
     commit: 70fd9563a21e7b963887c9360bd29b2393e6225a
     repo: leanprover-community/mathlib
 algebraic_geometry.locally_ringed_space:
-  mathlib4_file: Mathlib/AlgebraicGeometry/LocallyRingedSpace.lean
-  mathlib4_pr: 4589
+  mathlib4_file: Mathlib/Geometry/RingedSpace/LocallyRingedSpace.lean
+  mathlib4_pr: 7330
   ported: true
   source:
     commit: f0c8bf9245297a541f468be517f1bde6195105e9
     repo: leanprover-community/mathlib
 algebraic_geometry.locally_ringed_space.has_colimits:
-  mathlib4_file: Mathlib/AlgebraicGeometry/LocallyRingedSpace/HasColimits.lean
-  mathlib4_pr: 5260
+  mathlib4_file: Mathlib/Geometry/RingedSpace/LocallyRingedSpace/HasColimits.lean
+  mathlib4_pr: 7330
   ported: true
   source:
     commit: 533f62f4dd62a5aad24a04326e6e787c8f7e98b1
@@ -3133,36 +3133,36 @@ algebraic_geometry.morphisms.universally_closed:
     commit: a8ae1b3f7979249a0af6bc7cf20c1f6bf656ca73
     repo: leanprover-community/mathlib
 algebraic_geometry.open_immersion.Scheme:
-  mathlib4_file: Mathlib/AlgebraicGeometry/OpenImmersion/Scheme.lean
-  mathlib4_pr: 5290
+  mathlib4_file: Mathlib/AlgebraicGeometry/OpenImmersion.lean
+  mathlib4_pr: 7330
   ported: true
   source:
     commit: 533f62f4dd62a5aad24a04326e6e787c8f7e98b1
     repo: leanprover-community/mathlib
 algebraic_geometry.open_immersion.basic:
-  mathlib4_file: Mathlib/AlgebraicGeometry/OpenImmersion/Basic.lean
-  mathlib4_pr: 5046
+  mathlib4_file: Mathlib/Geometry/RingedSpace/OpenImmersion.lean
+  mathlib4_pr: 7330
   ported: true
   source:
     commit: 533f62f4dd62a5aad24a04326e6e787c8f7e98b1
     repo: leanprover-community/mathlib
 algebraic_geometry.presheafed_space:
-  mathlib4_file: Mathlib/AlgebraicGeometry/PresheafedSpace.lean
-  mathlib4_pr: 4093
+  mathlib4_file: Mathlib/Geometry/RingedSpace/PresheafedSpace.lean
+  mathlib4_pr: 7330
   ported: true
   source:
     commit: d39590fc8728fbf6743249802486f8c91ffe07bc
     repo: leanprover-community/mathlib
 algebraic_geometry.presheafed_space.gluing:
-  mathlib4_file: Mathlib/AlgebraicGeometry/PresheafedSpace/Gluing.lean
-  mathlib4_pr: 5356
+  mathlib4_file: Mathlib/Geometry/RingedSpace/PresheafedSpace/Gluing.lean
+  mathlib4_pr: 7330
   ported: true
   source:
     commit: 533f62f4dd62a5aad24a04326e6e787c8f7e98b1
     repo: leanprover-community/mathlib
 algebraic_geometry.presheafed_space.has_colimits:
-  mathlib4_file: Mathlib/AlgebraicGeometry/PresheafedSpace/HasColimits.lean
-  mathlib4_pr: 4285
+  mathlib4_file: Mathlib/Geometry/RingedSpace/PresheafedSpace/HasColimits.lean
+  mathlib4_pr: 7330
   ported: true
   source:
     commit: 178a32653e369dce2da68dc6b2694e385d484ef1
@@ -3231,22 +3231,22 @@ algebraic_geometry.pullbacks:
     commit: 7316286ff2942aa14e540add9058c6b0aa1c8070
     repo: leanprover-community/mathlib
 algebraic_geometry.ringed_space:
-  mathlib4_file: Mathlib/AlgebraicGeometry/RingedSpace.lean
-  mathlib4_pr: 4499
+  mathlib4_file: Mathlib/Geometry/RingedSpace/Basic.lean
+  mathlib4_pr: 7330
   ported: true
   source:
     commit: 5dc6092d09e5e489106865241986f7f2ad28d4c8
     repo: leanprover-community/mathlib
 algebraic_geometry.sheafed_space:
-  mathlib4_file: Mathlib/AlgebraicGeometry/SheafedSpace.lean
-  mathlib4_pr: 4405
+  mathlib4_file: Mathlib/Geometry/RingedSpace/SheafedSpace.lean
+  mathlib4_pr: 7330
   ported: true
   source:
     commit: f384f5d1a4e39f36817b8d22afff7b52af8121d1
     repo: leanprover-community/mathlib
 algebraic_geometry.stalks:
-  mathlib4_file: Mathlib/AlgebraicGeometry/Stalks.lean
-  mathlib4_pr: 4498
+  mathlib4_file: Mathlib/Geometry/RingedSpace/Stalks.lean
+  mathlib4_pr: 7330
   ported: true
   source:
     commit: d39590fc8728fbf6743249802486f8c91ffe07bc
