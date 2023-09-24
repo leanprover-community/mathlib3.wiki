@@ -14395,6 +14395,17 @@ init.data.subtype.basic:
 init.function:
   mathlib4_file: Mathlib/Init/Function.lean
   mathlib4_pr: 78
+  mathlib4_sync_prs:
+  - labels:
+    - color: ffee44
+      name: awaiting-review
+    - color: D4C5F9
+      name: mathlib3-pair
+    - color: E96E5B
+      name: awaiting-CI
+    - color: 33DBEC
+      name: t-measure-probability
+    num: 2513
   ported: true
   source:
     commit: 03a6a6015c0b12dce7b36b4a1f7205a92dfaa592
