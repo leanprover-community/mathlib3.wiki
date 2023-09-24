@@ -1960,7 +1960,7 @@ group_theory.finite_abelian: Yes mathlib4#5730 879155bff5af618b9062cbb2915347daf
 group_theory.finiteness: Yes mathlib4#2187 dde670c9a3f503647fd5bfdf1037bad526d3397a
 group_theory.free_abelian_group: Yes mathlib4#2247 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
 group_theory.free_abelian_group_finsupp: Yes mathlib4#3441 47b51515e69f59bca5cf34ef456e6000fe205a69
-group_theory.free_group: Yes mathlib4#1867 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
+group_theory.free_group: Yes mathlib4#7334 f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
 group_theory.free_product: Yes mathlib4#6055 9114ddffa023340c9ec86965e00cdd6fe26fcdf6
 group_theory.group_action.basic: Yes mathlib4#1845 d30d31261cdb4d2f5e612eabc3c4bf45556350d5
 group_theory.group_action.big_operators: Yes mathlib4#1655 008205aa645b3f194c1da47025c5f110c8406eab
@@ -1981,9 +1981,9 @@ group_theory.group_action.sum: Yes mathlib4#882 f1a2caaf51ef593799107fe9a8d5e411
 group_theory.group_action.support: Yes mathlib4#1560 9003f28797c0664a49e4179487267c494477d853
 group_theory.group_action.units: Yes mathlib4#878 f1a2caaf51ef593799107fe9a8d5e411599f3996
 group_theory.index: Yes mathlib4#2222 dc6c365e751e34d100e80fe6e314c3c3e0fd2988
-group_theory.is_free_group: Yes mathlib4#1889 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
+group_theory.is_free_group: Yes mathlib4#7334 f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
 group_theory.monoid_localization: Yes mathlib4#1777 10ee941346c27bdb5e87bb3535100c0b1f08ac41
-group_theory.nielsen_schreier: Yes mathlib4#3981 1bda4fc53de6ade5ab9da36f2192e24e2084a2ce
+group_theory.nielsen_schreier: Yes mathlib4#7334 1bda4fc53de6ade5ab9da36f2192e24e2084a2ce
 group_theory.nilpotent: Yes mathlib4#4472 2bbc7e3884ba234309d2a43b19144105a753292e
 group_theory.noncomm_pi_coprod: Yes mathlib4#2449 6f9f36364eae3f42368b04858fd66d6d9ae730d8
 group_theory.order_of_element: Yes mathlib4#2279 d07245fd37786daa997af4f1a73a49fa3b748408

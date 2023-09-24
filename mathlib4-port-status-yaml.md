@@ -12117,8 +12117,6 @@ data.set.basic:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     - color: 33DBEC
       name: t-measure-probability
     num: 2513
@@ -12191,8 +12189,6 @@ data.set.image:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     - color: 33DBEC
       name: t-measure-probability
     num: 2513
@@ -13553,8 +13549,8 @@ group_theory.free_abelian_group_finsupp:
     commit: 47b51515e69f59bca5cf34ef456e6000fe205a69
     repo: leanprover-community/mathlib
 group_theory.free_group:
-  mathlib4_file: Mathlib/GroupTheory/FreeGroup.lean
-  mathlib4_pr: 1867
+  mathlib4_file: Mathlib/GroupTheory/FreeGroup/Basic.lean
+  mathlib4_pr: 7334
   ported: true
   source:
     commit: f93c11933efbc3c2f0299e47b8ff83e9b539cbf6
@@ -13700,8 +13696,8 @@ group_theory.index:
     commit: dc6c365e751e34d100e80fe6e314c3c3e0fd2988
     repo: leanprover-community/mathlib
 group_theory.is_free_group:
-  mathlib4_file: Mathlib/GroupTheory/IsFreeGroup.lean
-  mathlib4_pr: 1889
+  mathlib4_file: Mathlib/GroupTheory/FreeGroup/IsFreeGroup.lean
+  mathlib4_pr: 7334
   ported: true
   source:
     commit: f7fc89d5d5ff1db2d1242c7bb0e9062ce47ef47c
@@ -13714,8 +13710,8 @@ group_theory.monoid_localization:
     commit: 10ee941346c27bdb5e87bb3535100c0b1f08ac41
     repo: leanprover-community/mathlib
 group_theory.nielsen_schreier:
-  mathlib4_file: Mathlib/GroupTheory/NielsenSchreier.lean
-  mathlib4_pr: 3981
+  mathlib4_file: Mathlib/GroupTheory/FreeGroup/NielsenSchreier.lean
+  mathlib4_pr: 7334
   ported: true
   source:
     commit: 1bda4fc53de6ade5ab9da36f2192e24e2084a2ce
@@ -14401,8 +14397,6 @@ init.function:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     - color: 33DBEC
       name: t-measure-probability
     num: 2513
@@ -16330,8 +16324,6 @@ measure_theory.measurable_space:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     - color: 33DBEC
       name: t-measure-probability
     num: 2513
@@ -16348,8 +16340,6 @@ measure_theory.measurable_space_def:
       name: awaiting-review
     - color: D4C5F9
       name: mathlib3-pair
-    - color: E96E5B
-      name: awaiting-CI
     - color: 33DBEC
       name: t-measure-probability
     num: 2513
