@@ -426,7 +426,7 @@ algebra.ring.boolean_ring: Yes mathlib4#2104 e8638a0fcaf73e4500469f368ef9494e495
 algebra.ring.commute: Yes mathlib4#759 70d50ecfd4900dd6d328da39ab7ebd516abe4025
 algebra.ring.comp_typeclasses: Yes mathlib4#1226 207cfac9fcd06138865b5d04f7091e46d9320432
 algebra.ring.defs: Yes mathlib4#655 76de8ae01554c3b37d66544866659ff174e66e1f
-algebra.ring.divisibility: Yes mathlib4#864 e8638a0fcaf73e4500469f368ef9494e495099b3
+algebra.ring.divisibility: Yes mathlib4#7355 e8638a0fcaf73e4500469f368ef9494e495099b3
 algebra.ring.equiv: Yes mathlib4#1077 00f91228655eecdcd3ac97a7fd8dbcb139fe990a
 algebra.ring.fin: Yes mathlib4#1800 1f0096e6caa61e9c849ec2adbd227e960e9dff58
 algebra.ring.idempotents: Yes mathlib4#918 655994e298904d7e5bbd1e18c95defd7b543eb94

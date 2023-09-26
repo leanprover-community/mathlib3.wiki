@@ -2762,8 +2762,8 @@ algebra.ring.defs:
     commit: 76de8ae01554c3b37d66544866659ff174e66e1f
     repo: leanprover-community/mathlib
 algebra.ring.divisibility:
-  mathlib4_file: Mathlib/Algebra/Ring/Divisibility.lean
-  mathlib4_pr: 864
+  mathlib4_file: Mathlib/Algebra/Ring/Divisibility/Basic.lean
+  mathlib4_pr: 7355
   ported: true
   source:
     commit: e8638a0fcaf73e4500469f368ef9494e495099b3
