@@ -12113,7 +12113,7 @@ data.set.basic:
   mathlib4_pr: 892
   ported: true
   source:
-    commit: 48fb5b5280e7c81672afc9524185ae994553ebf4
+    commit: 001ffdc42920050657fd45bd2b8bfbec8eaaeb29
     repo: leanprover-community/mathlib
 data.set.bool_indicator:
   mathlib4_file: Mathlib/Data/Set/BoolIndicator.lean
@@ -12176,7 +12176,7 @@ data.set.image:
   mathlib4_pr: 949
   ported: true
   source:
-    commit: 48fb5b5280e7c81672afc9524185ae994553ebf4
+    commit: 001ffdc42920050657fd45bd2b8bfbec8eaaeb29
     repo: leanprover-community/mathlib
 data.set.intervals.basic:
   mathlib4_file: Mathlib/Data/Set/Intervals/Basic.lean
@@ -16293,14 +16293,14 @@ measure_theory.measurable_space:
   mathlib4_pr: 7045
   ported: true
   source:
-    commit: c14c8fcde993801fca8946b0d80131a1a81d1520
+    commit: 001ffdc42920050657fd45bd2b8bfbec8eaaeb29
     repo: leanprover-community/mathlib
 measure_theory.measurable_space_def:
   mathlib4_file: Mathlib/MeasureTheory/MeasurableSpace/Defs.lean
   mathlib4_pr: 7045
   ported: true
   source:
-    commit: 4c19a16e4b705bf135cf9a80ac18fcc99c438514
+    commit: 001ffdc42920050657fd45bd2b8bfbec8eaaeb29
     repo: leanprover-community/mathlib
 measure_theory.measure.ae_disjoint:
   mathlib4_file: Mathlib/MeasureTheory/Measure/AEDisjoint.lean
