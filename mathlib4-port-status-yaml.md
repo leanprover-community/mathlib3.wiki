@@ -12113,8 +12113,8 @@ data.set.basic:
   mathlib4_pr: 892
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     - color: 33DBEC
@@ -12185,8 +12185,8 @@ data.set.image:
   mathlib4_pr: 949
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     - color: 33DBEC
@@ -14393,8 +14393,8 @@ init.function:
   mathlib4_pr: 78
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     - color: 33DBEC
@@ -16320,8 +16320,8 @@ measure_theory.measurable_space:
   mathlib4_pr: 7045
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     - color: 33DBEC
@@ -16336,8 +16336,8 @@ measure_theory.measurable_space_def:
   mathlib4_pr: 7045
   mathlib4_sync_prs:
   - labels:
-    - color: ffee44
-      name: awaiting-review
+    - color: 06e039
+      name: ready-to-merge
     - color: D4C5F9
       name: mathlib3-pair
     - color: 33DBEC
