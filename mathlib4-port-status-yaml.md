@@ -2294,6 +2294,8 @@ algebra.order.module:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     - color: 33DBEC
@@ -2347,6 +2349,8 @@ algebra.order.monoid.lemmas:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     - color: 33DBEC
@@ -2547,6 +2551,8 @@ algebra.order.smul:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     - color: 33DBEC
@@ -12187,6 +12193,8 @@ data.set.intervals.basic:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     - color: 33DBEC
@@ -17900,6 +17908,8 @@ order.lattice:
   - labels:
     - color: ffee44
       name: awaiting-review
+    - color: f99094
+      name: merge-conflict
     - color: D4C5F9
       name: mathlib3-pair
     - color: 33DBEC
