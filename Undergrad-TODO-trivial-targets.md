@@ -21,10 +21,6 @@ There is also another page listing [low hanging](https://github.com/leanprover-c
 
 * ~~[rank of a matrix](https://en.wikipedia.org/wiki/Rank_(linear_algebra)) -- PR: #10826~~
 
-### Endomorphism polynomials
-
-* [annihilating polynomials](https://en.wikipedia.org/wiki/Minimal_polynomial_(linear_algebra)#Formal_definition) This is a very easy target, adding one declaration. This is in progress at https://github.com/leanprover-community/mathlib/pull/12140.
-
 ### Structure theory of endomorphisms
 
 The first three items below are only definitions. We should have a look at how the spectral theorem is currently stated.
