@@ -10,16 +10,11 @@ There is also another page listing [low hanging](https://github.com/leanprover-c
 
 ### Finite-dimensional vector spaces
 
-* ~~[rank of a set of vectors](https://encyclopediaofmath.org/wiki/Rank)~~
 * [rank of a system of linear equations](https://www.math.tamu.edu/~fnarc/psfiles/rank2005.pdf)
 
 ### Multilinearity
 
 * [special linear group](https://en.wikipedia.org/wiki/Special_linear_group) We have the matrix version but need the endomorphism versions
-
-### Matrices
-
-* ~~[rank of a matrix](https://en.wikipedia.org/wiki/Rank_(linear_algebra)) -- PR: #10826~~
 
 ### Structure theory of endomorphisms
 
