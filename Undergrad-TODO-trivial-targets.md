@@ -70,7 +70,6 @@ We need both the matrix and endomorphism versions of these eventually, but note 
 
 ### Integration
 
-* [antiderivatives](https://en.wikipedia.org/wiki/Antiderivative): we already have this
 * change of variable: we already have it, need to find the declaration (note this is in the *single variable* section)
 
 ### Sequences and series of functions
