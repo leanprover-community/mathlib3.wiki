@@ -94,8 +94,6 @@ We need both the matrix and endomorphism versions of these eventually, but note 
 * gradient vector
 * Hessian matrix
 * $k$-th order partial derivatives
-* Taylor's theorem with little-o remainder
-* Taylor's theorem with integral form for remainder
 
 ### Differential equations
 
